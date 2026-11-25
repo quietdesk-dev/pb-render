@@ -1,0 +1,98 @@
+{
+ "s193_001": {
+  "start": 0.0,
+  "end": 3.746,
+  "onsets": [],
+  "text": "This guy held in a sneeze. Now he's in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s193_002": {
+  "start": 3.922,
+  "end": 7.979,
+  "onsets": [],
+  "text": "A big sneeze was coming. So he pinched his nose and shut his mouth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s193_003": {
+  "start": 7.979,
+  "end": 11.571,
+  "onsets": [],
+  "text": "His lungs pushed anyway. All that air had nowhere to go.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s193_004": {
+  "start": 11.571,
+  "end": 15.39,
+  "onsets": [],
+  "text": "It slammed into the back of his throat. He felt a pop in his neck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s193_005": {
+  "start": 15.39,
+  "end": 17.072,
+  "onsets": [],
+  "text": "But the pop was just the start.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s193_006": {
+  "start": 17.072,
+  "end": 20.6,
+  "onsets": [],
+  "text": "Swallowing hurt. His voice changed. Then his neck swelled up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s193_007": {
+  "start": 20.6,
+  "end": 24.96,
+  "onsets": [],
+  "text": "The sneeze had torn the back of his throat. Air was leaking into his neck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s193_008": {
+  "start": 24.96,
+  "end": 29.247,
+  "onsets": [],
+  "text": "Doctors say never block a sneeze. This guy tried to hold in a hurricane.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ }
+}

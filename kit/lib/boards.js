@@ -208,3 +208,63 @@ export function snowBoard(g, u, o = {}) { const L = [0.15, 0.55, 0.9], land = (i
   // a landing puff of snow
   for (const i of [1, 2]) { const k = cl((u - L[i] - 0.35) / 0.5); if (k <= 0 || k >= 1) continue; for (let j = 0; j < 8; j++) { const a = PI + j / 7 * PI; g.fillStyle = `rgba(255,255,255,${0.9 * (1 - k)})`; g.beginPath(); g.arc(BX + cos(a) * (R[i] + 80 * k), Y[i] + R[i] * 0.9 + sin(a) * 40 * k, 26 * (1 - k * 0.5), 0, 7); g.fill(); } }
   grain(g, u); vig(g, 0.3, 600, 1300); }
+
+// =============================================================== LUNGS (a pressure chamber: the lungs squeeze, the air jams against a shut nose + mouth) ===============================================================
+// o.mode 'push' (blocked sneeze: air packs up the windpipe, the dial climbs) | 'breathe' (calm in/out) | 'collapse' (o.side lung deflates)
+export function lungsBoard(g, u, o = {}) { const mode = o.mode || 'push', k = ss((u + 0.4) / 0.7), CX = 540, push = mode === 'push' ? ss(u / 1.6) : 0;
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#0B2A3A'], [0.5, '#12475A'], [1, '#08202C']]); g.fillRect(0, 0, 1080, 1920);
+  g.strokeStyle = 'rgba(120,220,240,0.08)'; g.lineWidth = 2; for (let x = 0; x <= 1080; x += 60) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 1920); g.stroke(); } for (let y = 0; y <= 1920; y += 60) { g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }
+  // the head in profile at the top: a shut mouth, a fist pinching the nose (the cap on the system)
+  g.save(); g.translate(CX - 40, 330); g.fillStyle = '#0E0E10'; g.beginPath(); g.ellipse(0, 0, 230, 250, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(190, 60, 70, 80, 0, 0, 7); g.fill();
+  g.fillStyle = '#FFF'; g.beginPath(); g.ellipse(120, -40, 34, 44, 0, 0, 7); g.fill(); g.fillStyle = '#111'; g.beginPath(); g.arc(128 + 4 * push, -34, 16 + 6 * push, 0, 7); g.fill();
+  const puff = 1 + 0.25 * push + 0.05 * sin(u * 30) * push; g.fillStyle = '#1C1C20'; g.beginPath(); g.ellipse(150, 110, 70 * puff, 55 * puff, 0, 0, 7); g.fill();   // the cheek puffs
+  g.fillStyle = shade(o.shirt || '#E8503A', -0.1); g.beginPath(); g.roundRect(230, -10 + 2 * sin(u * 40) * push, 120, 90, 30); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();   // the fist on the nose
+  g.strokeStyle = '#FF5A4E'; g.lineWidth = 8; g.beginPath(); g.moveTo(205, 140); g.lineTo(255, 140); g.stroke(); g.restore();
+  // the windpipe from the throat down to the split + the bronchial tree
+  const TP = [[CX + 40, 560], [CX + 20, 760], [CX, 960], [CX, 1080]], bulge = 1 + 0.35 * push * (0.8 + 0.2 * sin(u * 20));
+  const P = spline(TP, 30); strokeP(g, P, 92 * bulge + 16, INK); strokeP(g, P, 92 * bulge, '#E8C6C0'); for (let i = 2; i < 30; i += 3) { const p = P[i]; g.strokeStyle = 'rgba(160,110,110,0.6)'; g.lineWidth = 7; g.beginPath(); g.ellipse(p[0], p[1], 44 * bulge, 8, 0, 0, PI); g.stroke(); }
+  // the two lungs (squeezing in on the push)
+  const sq = mode === 'push' ? 1 - 0.12 * push * (0.6 + 0.4 * sin(u * 6)) : mode === 'breathe' ? 1 + 0.06 * sin(u * 2 * PI * 0.4) : 1;
+  for (const sd of [-1, 1]) { const col = mode === 'collapse' && sd === (o.side || 1) ? 1 - 0.55 * ss(u / 1.4) : 1; g.save(); g.translate(CX + sd * 250, 1350); g.scale(sd * sq * col * k, sq * (0.6 + 0.4 * col) * k);
+    g.beginPath(); g.moveTo(-40, -380); g.bezierCurveTo(110, -420, 230, -170, 240, 80); g.bezierCurveTo(245, 330, 140, 430, -20, 410); g.bezierCurveTo(-120, 390, -150, 210, -130, 0); g.bezierCurveTo(-120, -220, -140, -350, -40, -380); g.closePath();
+    g.fillStyle = rad(g, 40, -140, 20, 460, [[0, '#FFC4CC'], [0.6, '#E87A90'], [1, '#8A2E4A']]); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+    g.save(); g.clip(); g.lineCap = 'round'; const tree = (x, y, a, len, w, d) => { if (d > 4) return; const x2 = x + cos(a) * len, y2 = y + sin(a) * len; g.strokeStyle = `rgba(150,40,70,${0.75 - d * 0.1})`; g.lineWidth = w; g.beginPath(); g.moveTo(x, y); g.lineTo(x2, y2); g.stroke(); tree(x2, y2, a - 0.45, len * 0.72, w * 0.68, d + 1); tree(x2, y2, a + 0.4, len * 0.72, w * 0.68, d + 1); };
+    tree(-110, -260, 1.2, 150, 22, 0); g.fillStyle = 'rgba(255,255,255,0.25)'; g.beginPath(); g.ellipse(60, -200, 50, 110, 0.3, 0, 7); g.fill(); g.restore(); g.restore(); }
+  // the air: particles race up the windpipe and PACK under the shut mouth (denser + faster with the push), arrows bounce back
+  if (mode === 'push') { for (let i = 0; i < 46; i++) { const ph = fr(rnd(i) + u * (0.5 + 0.9 * push)), lane = (rnd(i + 9) - 0.5) * 50 * bulge, pk = min(1, ph * (1 + push)); const p = along(TP.slice().reverse(), pk), y = max(560 + (i % 9) * 10 * (1 - push), p[1]);
+      g.fillStyle = 'rgba(220,250,255,0.85)'; g.beginPath(); g.arc(p[0] + lane, y, 9, 0, 7); g.fill(); }
+    for (const sd of [-1, 1]) { const a = 0.4 + 0.6 * push * (0.5 + 0.5 * sin(u * 9 + sd)); g.strokeStyle = `rgba(255,240,120,${a})`; g.lineWidth = 14; g.beginPath(); g.moveTo(CX + 40 + sd * 70, 600); g.lineTo(CX + 40 + sd * 130, 520); g.lineTo(CX + 40 + sd * 110, 560); g.stroke(); } }
+  if (mode === 'breathe') for (let i = 0; i < 20; i++) { const ph = fr(rnd(i) + u * 0.4), p = along(TP, sin(u * 2 * PI * 0.4) > 0 ? ph : 1 - ph); g.fillStyle = 'rgba(220,250,255,0.7)'; g.beginPath(); g.arc(p[0] + (rnd(i + 3) - 0.5) * 40, p[1], 7, 0, 7); g.fill(); }
+  // the pressure dial (no numbers): the needle climbs into the red
+  { const x = 860, y = 1700, r = 120, a = PI * (1.15 + 0.7 * (mode === 'push' ? push : 0.2) + 0.03 * sin(u * 40) * push); g.fillStyle = '#E8EEF2'; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+    for (const [a0, a1, c] of [[1.1, 1.45, '#3CF08A'], [1.45, 1.7, '#FFD21F'], [1.7, 1.9, '#FF4A4A']]) { g.strokeStyle = c; g.lineWidth = 22; g.beginPath(); g.arc(x, y, r - 26, PI * a0, PI * a1); g.stroke(); }
+    g.strokeStyle = INK; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y); g.lineTo(x + cos(a) * (r - 30), y + sin(a) * (r - 30)); g.stroke(); g.fillStyle = INK; g.beginPath(); g.arc(x, y, 14, 0, 7); g.fill(); }
+  grain(g, u); vig(g, 0.5, 520, 1250); }
+
+// =============================================================== HURRICANE (gag: a hurricane trapped in a jar he's holding shut, on a stormy beach) ===============================================================
+export function hurricaneBoard(g, u, o = {}) { const shirt = o.shirt || '#E8503A', strain = 0.5 + 0.5 * sin(u * 23), pop = o.popAt != null ? ss((u - o.popAt) / 0.25) : 0;
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#1A2238'], [0.45, '#3A4A6A'], [0.62, '#5A6A80'], [1, '#C8B488']]); g.fillRect(0, 0, 1080, 1920);
+  if (fr(u * 0.7) < 0.06) { g.fillStyle = 'rgba(230,240,255,0.35)'; g.fillRect(0, 0, 1080, 1920); }   // a far lightning flash (slow: under 3 per second)
+  for (let i = 0; i < 6; i++) { const x = fr(rnd(i) - u * 0.08) * 1400 - 160, y = 160 + i * 90; g.fillStyle = 'rgba(20,26,44,0.55)'; g.beginPath(); g.ellipse(x, y, 260, 60, 0, 0, 7); g.fill(); }
+  for (let r2 = 0; r2 < 5; r2++) { const y = 1150 + r2 * 60; g.fillStyle = ['#2A4A62', '#2E5670', '#33627E', '#3A6E8A', '#C8B488'][r2]; g.beginPath(); g.moveTo(0, 1920); for (let x = 0; x <= 1080; x += 20) g.lineTo(x, y + 18 * sin(x * 0.012 + u * (2 + r2 * 0.4) + r2)); g.lineTo(1080, 1920); g.closePath(); g.fill(); }
+  for (const [x, s] of [[110, 1], [980, 0.8]]) { const b = 0.35 + 0.1 * sin(u * 3 + x); g.save(); g.translate(x, 1330); g.scale(s, s); g.strokeStyle = '#5A3E26'; g.lineWidth = 34; g.lineCap = 'round'; g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(60 * b, -260, 220 * b, -460); g.stroke();
+    for (let i = 0; i < 6; i++) { const a = -0.2 + i * 0.55 + b * 1.2; g.strokeStyle = '#2E6A3A'; g.lineWidth = 26; g.beginPath(); g.moveTo(220 * b, -460); g.quadraticCurveTo(220 * b + cos(a) * 120, -460 + sin(a) * 40 - 60, 220 * b + cos(a) * 230, -460 + sin(a) * 120 + 40); g.stroke(); } g.restore(); }
+  g.strokeStyle = 'rgba(200,220,255,0.45)'; g.lineWidth = 3; for (let i = 0; i < 80; i++) { const x = fr(rnd(i) + u * 0.9) * 1300 - 100, y = fr(rnd(i + 40) + u * 1.6) * 1920; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 40, y + 70); g.stroke(); }
+  // HIM behind the jar: the black head (strained eyes, puffed cheeks), the hoodie shoulders, both fists clamping the lid
+  const JX = 540, JY = 1250, jr = 250 * (1 + 0.03 * strain);
+  g.fillStyle = shirt; g.beginPath(); g.moveTo(170, 1920); g.lineTo(220, 1080); g.quadraticCurveTo(540, 980, 860, 1080); g.lineTo(910, 1920); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(JX, 640, 230, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = 'rgba(255,255,255,0.7)'; g.stroke();
+  for (const sd of [-1, 1]) { g.fillStyle = '#FFF'; g.beginPath(); g.ellipse(JX + sd * 80, 600, 44, 54 + 6 * strain, 0, 0, 7); g.fill(); g.fillStyle = '#111'; g.beginPath(); g.arc(JX + sd * 80, 610, 16, 0, 7); g.fill(); g.strokeStyle = '#FFF'; g.lineWidth = 9; g.beginPath(); g.moveTo(JX + sd * 130, 520); g.lineTo(JX + sd * 40, 545); g.stroke(); }
+  g.fillStyle = '#1C1C20'; for (const sd of [-1, 1]) { g.beginPath(); g.ellipse(JX + sd * 150, 720, 70 + 10 * strain, 56, 0, 0, 7); g.fill(); }
+  g.save(); g.translate(JX + 4 * sin(u * 37), JY); g.fillStyle = 'rgba(190,220,240,0.25)'; g.beginPath(); g.roundRect(-jr, -jr * 1.05, 2 * jr, 2.1 * jr, 60); g.fill(); g.lineWidth = 12; g.strokeStyle = 'rgba(230,245,255,0.9)'; g.stroke();
+  g.save(); g.beginPath(); g.roundRect(-jr + 10, -jr * 1.05 + 10, 2 * jr - 20, 2.1 * jr - 20, 52); g.clip();
+  for (let b2 = 0; b2 < 5; b2++) { g.strokeStyle = `rgba(235,240,250,${0.75 - b2 * 0.1})`; g.lineWidth = 34 - b2 * 4; g.beginPath(); for (let i = 0; i < 80; i++) { const a = i * 0.13 + u * 6 + b2 * 1.26, r = 30 + i * 3.2, x = cos(a) * r, y = sin(a) * r * 0.8; if (i) g.lineTo(x, y); else g.moveTo(x, y); } g.stroke(); }
+  g.fillStyle = '#2A3448'; g.beginPath(); g.arc(0, 0, 26, 0, 7); g.fill();
+  if (fr(u * 2.3) < 0.12) { g.strokeStyle = '#FFF27A'; g.lineWidth = 6; g.beginPath(); g.moveTo(-120, -160); g.lineTo(-60, -60); g.lineTo(-100, -40); g.lineTo(-20, 80); g.stroke(); }
+  g.restore();
+  const crack = ss((u - 0.6) / 1.4); if (crack > 0) { g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 5; for (let c = 0; c < 4; c++) { g.beginPath(); let x = -jr + 30 + c * 140, y = -jr * 0.9; g.moveTo(x, y); for (let s2 = 0; s2 < 6 * crack; s2++) { x += 30 * (rnd(c * 9 + s2) - 0.5); y += 40; g.lineTo(x, y); } g.stroke(); } }
+  const lift = 14 * strain + 300 * pop; g.save(); g.translate(0, -jr * 1.05 - 30 - lift); g.rotate(pop * 0.8);
+  g.fillStyle = lin(g, -jr, 0, jr, 0, [[0, '#8A94A0'], [0.5, '#E8EEF4'], [1, '#7A8490']]); g.beginPath(); g.moveTo(-jr - 20, 30); g.quadraticCurveTo(0, -40 - 30 * strain, jr + 20, 30); g.lineTo(jr + 20, 60); g.lineTo(-jr - 20, 60); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); g.restore();
+  for (const sd of [-1, 1]) { g.fillStyle = '#0E0E10'; g.beginPath(); g.roundRect(sd * 150 - 70, -jr * 1.05 - 90 - lift * (1 - pop), 140, 100, 40); g.fill(); g.fillStyle = shirt; g.beginPath(); g.roundRect(sd * 150 - 60, -jr * 1.05 + 4 - lift * (1 - pop), 120, 120, 30); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); }
+  for (let i = 0; i < 6; i++) { const ph = fr(u * 2 + i / 6), sd = i % 2 ? 1 : -1; g.strokeStyle = `rgba(230,240,255,${0.8 * (1 - ph) * (0.3 + strain * 0.7)})`; g.lineWidth = 8; g.beginPath(); g.moveTo(sd * (jr + 10), -jr * 1.05); g.quadraticCurveTo(sd * (jr + 120 * ph), -jr * 1.05 - 120 * ph, sd * (jr + 260 * ph), -jr * 1.05 - 40); g.stroke(); }
+  g.restore(); grain(g, u); vig(g, 0.45, 560, 1300); }
