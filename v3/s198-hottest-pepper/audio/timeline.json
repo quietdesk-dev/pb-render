@@ -1,0 +1,122 @@
+{
+ "s198_001": {
+  "start": 0.0,
+  "end": 2.549,
+  "onsets": [],
+  "text": "What happens if you eat the hottest pepper in the world?",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_002": {
+  "start": 2.715,
+  "end": 5.112,
+  "onsets": [],
+  "text": "This guy found out at an eating contest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_003": {
+  "start": 5.25,
+  "end": 6.885,
+  "onsets": [],
+  "text": "Right away, he started gagging.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_004": {
+  "start": 6.885,
+  "end": 9.045,
+  "onsets": [],
+  "text": "But the burning mouth was the easy part.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_005": {
+  "start": 9.045,
+  "end": 12.394,
+  "onsets": [],
+  "text": "Over the next few days, his neck hurt worse and worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_006": {
+  "start": 12.563,
+  "end": 15.729,
+  "onsets": [],
+  "text": "Then the headaches hit. Each one struck like a clap of thunder.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_007": {
+  "start": 16.23,
+  "end": 18.88,
+  "onsets": [],
+  "text": "They only lasted seconds, but they kept coming back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_008": {
+  "start": 19.046,
+  "end": 21.642,
+  "onsets": [],
+  "text": "The pain got so bad, he went to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_009": {
+  "start": 21.833,
+  "end": 24.825,
+  "onsets": [],
+  "text": "A scan showed blood vessels in his brain had squeezed tight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s198_010": {
+  "start": 24.825,
+  "end": 31.115,
+  "onsets": [],
+  "text": "That pepper is over three hundred times hotter than a jalapeño. This guy ate it like a breath mint.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ }
+}

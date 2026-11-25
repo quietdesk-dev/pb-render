@@ -91,5 +91,7 @@ CAST.guyR = { ...CAST.you, top: '#E8503A', kind: 'hoodie', pants: '#2F3A5A', s: 
 CAST.hunter = { ...CAST.you, top: '#F28C28', kind: 'hoodie', pants: '#4A5A3A', s: 1 };                    // s196: the hunter (blaze-orange hoodie)
 CAST.doctorL = { top: '#F4F4F4', kind: 'coat', inner: '#5C8AC9', pants: '#30343C', shoe: '#2A2A2E', sole: '#4A4A50', s: 0.98 };   // = acts12's doctor (loaded here so any --ep works)
 CAST.nurseL = { top: '#5FB8A8', kind: 'coat', inner: '#4A9A8C', pants: '#3E8C7E', shoe: '#F4F4F4', sole: '#C3C9D0', s: 0.96 };  // a nurse in teal scrubs  // a nurse in teal scrubs
+CAST.guyG = { ...CAST.you, top: '#3FAF6A', kind: 'hoodie', pants: '#2F3A5A', s: 1 };                       // s198 hero (green hoodie)
+CAST.guyN = { ...CAST.you, top: '#3A4A8A', kind: 'hoodie', pants: '#2A2E3A', s: 1 };                       // s199 'you' (navy hoodie)
 CAST.contestL = { ...CAST.you, top: '#F2C230', kind: 'hoodie', pants: '#3A3F58', s: 1 };                  // diner contestants (calm, background)
 CAST.contestR = { ...CAST.you, top: '#7A5AC8', kind: 'hoodie', pants: '#2A2E3A', s: 1 };
