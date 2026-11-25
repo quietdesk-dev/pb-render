@@ -27,13 +27,13 @@ export default function spec() {
   const cE = pt(er, 'clock'), rE = 1.45 * hypot(pt(er, 'clockR')[0] - cE[0], pt(er, 'clockR')[1] - cE[1]);
   const camB = X.KC(tNow, [[tNow, pE.hx, pE.hy, zM], [tNow + 0.65, pE.hx - 180, pE.hy - 1.0 * pE.r, zE * 0.82], [tWhy - 0.05, pE.hx - 200, pE.hy - 1.3 * pE.r, zE * 0.84], [tWhy + 0.45, cE[0], cE[1] + 60, 1080 / (rE * 3.4)], [tB, cE[0], cE[1], 1080 / (rE * 2.6)]]);
   X.shot(er, tNow, tB, { label: 'B ER: match cut, swollen neck, the clock spins back', cam: camB, people: [X.who('guy', pE, [[tNow - 1, 'bedHead', { exAt: [[0, 'pain'], [1.0, 'scared']], lookAt: [[0, 0], [0.9, 1]], gasp: 1.0 }]], { clipBelow: pE.hy + pE.r * 0.95 })],
-    fore: [(g, tl, v, t) => swell(g, [pE.hx + 0.15 * pE.r, pE.hy + 0.95 * pE.r], pE.r, 1, t), layer(er, 'blanket', { tf: (t) => ({ ax: 600, ay: 2400, sy: 1 + 0.01 * sin(t * 2 * PI * 0.5) }) }), layer(er, 'rails')] });
+    fore: [(g, tl, v, t) => swell(g, [pE.hx + 0.1 * pE.r, pE.hy + 1.2 * pE.r], pE.r * 0.7, 1, t), layer(er, 'blanket', { tf: (t) => ({ ax: 600, ay: 2400, sy: 1 + 0.01 * sin(t * 2 * PI * 0.5) }) }), layer(er, 'rails')] });
   X.whip(tWhy + 0.25, { dy: 150 });
   // ===== C. hours earlier, his room: clock-to-clock MATCH CUT, pull back; "a big sneeze was coming" (ah-ah); "pinched his nose and shut his mouth" =====
   const cR = pt(bed, 'clock'), rR = 1.45 * hypot(pt(bed, 'clockR')[0] - cR[0], pt(bed, 'clockR')[1] - cR[1]), PC = { joltAt: tPush - (tPinch - 0.2) + 0.1 };
   const camC = X.KC(tB, [[tB, cR[0], cR[1], 1080 / (rR * 2.6)], [tB + 0.9, gx + 40, gy + 1.9 * guy.r, zG * 0.98], [tPinch, gx + 20, gy + 1.6 * guy.r, zG * 1.08], [L0(3), gx + 10, gy + 1.8 * guy.r, zG * 1.1], [tLung, guy.chest[0], guy.chest[1], zG * 2.6]]);
   X.shot(bed, tB, tLung, { label: 'C his room: ah-ah, he pinches + shuts his mouth, push into the chest', cam: camC,
-    people: [X.who('guy', guy, [[tB - 1.0, 'sneezeUp', {}], [tPinch - 0.2, 'pinch', PC]], { clipBelow: chestY - 4 })], fore: [layer(bed, 'mid')] });
+    people: [X.who('guy', guy, [[tB - 1.0, 'sneezeHold', { pinchAt: tPinch - 0.2 - (tB - 1.0), joltAt: tPush + 0.1 - (tB - 1.0) }]], { clipBelow: chestY - 4 })], fore: [layer(bed, 'mid')] });
   X.portal({ t0: tPush - 0.3, t1: tLung, at: (t) => X.scr(t, guy.chest), fn: (t) => X.pic(B.lungsBoard, t - (tPush - 0.3), { mode: 'push', shirt: SHIRT }) });
   // ===== D. line 3: the lungs push; the air packs up the windpipe against the shut nose + mouth (the dial climbs) =====
   X.board(B.lungsBoard, tLung, tThroat, { tl0: tPush - 0.3, o: { mode: 'push', shirt: SHIRT }, label: 'D the lungs push, the air has nowhere to go', bg: '#0B2A3A' });
@@ -44,25 +44,25 @@ export default function spec() {
   const NG0 = tStart - 0.3, neckF = neckOf('neckGrab', NG0, {});
   X.portal({ t0: tStart, t1: tStart + 0.45, open: false, at: (t) => X.scr(t, neckF(t)), fn: (t) => X.pic(B.throatBoard, t - (tThroat - 0.1), { mode: 'air', tear: 1, tearAt: tPop - tThroat + 0.05, shirt: SHIRT }) });
   // ===== G. line 6 (same room, the evening runs on, the light fades to night): he sips water and winces; his voice cracks (a jagged wave); the neck swells =====
-  const SW0 = tSw - 1.25, neckG = neckOf('sipWince', SW0, { prop: 'cup' }), neckH = neckOf('neckGrab', tVoice - 0.2, {});
+  const SW0 = tSw - 1.25, neckG = neckOf('sipWince', SW0, { prop: 'cup' });
   const camF = X.KC(tStart, [[tStart, neckF(tStart)[0], neckF(tStart)[1], zG * 2.4], [tStart + 0.7, gx + 20, gy + 1.5 * guy.r, zG * 1.12], [tSw, gx + 10, gy + 1.3 * guy.r, zG * 1.2], [tVoice, gx, gy + 1.0 * guy.r, zG * 1.3], [tSwell, gx - 10, gy + 1.0 * guy.r, zG * 1.45], [tTorn, gx - 10, gy + 0.6 * guy.r, zG * 1.7]]);
-  const neckAt = (t) => (t < SW0 + 0.2 ? neckF(t) : t < tVoice - 0.2 ? neckG(t) : neckH(t));
+  const neckAt = (t) => (t < SW0 + 0.2 ? neckF(t) : neckG(t));
   X.shot(bed, tStart, tTorn, { label: 'F-G his room: grabs his neck; sip + wince; voice cracks; the neck swells (day -> night)', cam: camF, so: { dark },
-    people: [X.who('guy', guy, [[NG0, 'neckGrab', {}], [SW0, 'sipWince', { prop: 'cup' }], [tVoice - 0.2, 'neckGrab', {}]], { clipBelow: chestY - 4 })],
+    people: [X.who('guy', guy, [[NG0, 'neckGrab', {}], [SW0, 'sipWince', { prop: 'cup' }]], { clipBelow: chestY - 4 })],
     fore: [(g, tl, v, t) => { const k = ss((t - tSwell + 0.1) / 0.9); if (k > 0) swell(g, neckAt(t), guy.r, k, t); voiceWave(g, guy, t, tVoice); }, layer(bed, 'mid', { after: (g, tl, v, t) => { const k = dark(t); if (k > 0) { g.save(); g.globalAlpha = k; g.drawImage(PL['bed_teen_a_dark'].img.mid, 0, 0, PW, PH); g.restore(); } } })] });
   // ===== H. line 7: the ER again (same angle as B: a match cut on his head), push INTO his neck: the tear, the air leaking into the neck =====
-  const zM2 = X.matchZ(guy, zG * 1.7, pE), neckE = [pE.hx + 0.15 * pE.r, pE.hy + 0.95 * pE.r];
+  const zM2 = X.matchZ(guy, zG * 1.7, pE), neckE = [pE.hx + 0.1 * pE.r, pE.hy + 1.2 * pE.r];
   X.shot(er, tTorn, tAir, { label: 'H ER: match cut, push into his neck', cam: X.KC(tTorn, [[tTorn, pE.hx, pE.hy, zM2], [tTorn + 0.8, pE.hx - 60, pE.hy, zE * 1.0], [tAir, neckE[0], neckE[1], zE * 2.4]]),
     people: [X.who('guy', pE, [[tTorn - 1, 'bedHead', { ex: 'pain', lookAt: [[0, 0]] }]], { clipBelow: pE.hy + pE.r * 0.95 })],
-    fore: [(g, tl, v, t) => swell(g, neckE, pE.r, 1, t), layer(er, 'blanket'), layer(er, 'rails')] });
+    fore: [(g, tl, v, t) => swell(g, neckE, pE.r * 0.7, 1, t), layer(er, 'blanket'), layer(er, 'rails')] });
   X.portal({ t0: tAir - 0.45, t1: tAir, at: (t) => X.scr(t, neckE), fn: (t) => X.pic(B.throatBoard, t - (tAir - 0.45) + 1.2, { mode: 'air', tear: 1, tearAt: 0.2, shirt: SHIRT }) });
   X.board(B.throatBoard, tAir, tDocs, { tl0: tAir - 0.45 - 1.2, o: { mode: 'air', tear: 1, tearAt: 0.2, shirt: SHIRT }, label: 'I air leaking into his neck', bg: '#141C30' });
   // ===== J. line 8a: the doctor behind his bed: "never block a sneeze" (a wagging finger) =====
   const erB = 'er_adult_b', doc = X.place(erB, 'doc', 'doctorL', 'point', {}, 0.25, 1), pB = X.place(erB, [0, 0.95, -2.28], 'guyR', 'bedHead', {}, 0.25, -1), zD = X.headZ(doc, 380);
   X.whip(tDocs, { dx: 120 });
-  X.shot(erB, tDocs, tThis, { label: 'J the doctor: never block a sneeze', cam: X.KC(tDocs, [[tDocs, lerp(doc.hx, pB.hx, 0.35), doc.hy + 1.6 * doc.r, zD * 0.9], [tThis, lerp(doc.hx, pB.hx, 0.3), doc.hy + 1.4 * doc.r, zD * 0.98]]),
+  X.shot(erB, tDocs, tThis, { label: 'J the doctor: never block a sneeze', cam: X.KC(tDocs, [[tDocs, lerp(doc.hx, pB.hx, 0.12) + 60, doc.hy + 1.6 * doc.r, zD * 0.85], [tThis, lerp(doc.hx, pB.hx, 0.1) + 60, doc.hy + 1.4 * doc.r, zD * 0.9]]),
     people: [X.who('doc', doc, [[tDocs - 0.4, 'point', {}]], { z: 1 }), X.who('guy', pB, [[tDocs - 1, 'bedHead', { ex: 'sad', lookAt: [[0, 0]] }]], { clipBelow: pB.hy + pB.r * 0.95, z: 2 })],
-    fore: [(g, tl, v, t) => swell(g, [pB.hx + 0.15 * pB.r, pB.hy + 0.95 * pB.r], pB.r, 1, t), layer(erB, 'mid')] });
+    fore: [(g, tl, v, t) => swell(g, [pB.hx + 0.1 * pB.r, pB.hy + 1.2 * pB.r], pB.r * 0.7, 1, t), layer(erB, 'mid')] });
   // ===== K. THE TWIST: music stops + a low hit + a push-in: on a stormy beach he holds a HURRICANE shut in a jar (the lid pops at the end) =====
   X.board(B.hurricaneBoard, tThis, END, { label: 'K twist: a hurricane in a jar', diagram: false, o: { shirt: SHIRT, popAt: END - tThis - 0.45 }, cam: X.KC(tThis, [[tThis, 540, 980, 1.0], [END, 540, 960, 1.07]], false) });
   X.shake(END - 0.45, 14, 0.4);

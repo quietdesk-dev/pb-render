@@ -83,7 +83,13 @@ A.docScope = (t, o = {}) => { const P = base(t, 'talk1'), at = o.at ?? 0.2, k = 
 A.holdShow = (t, o = {}) => { const P = base(t, 'idle2'), nm = o.prop || 'gumball', at = o.at ?? 0.2, k = clamp(p2p(t, at, 0.4, 0.15, 0.1), -0.3, 1.15), kk = clamp(k, 0, 1), S = shoulderOf(P);
   holdAt(P, 'F', nm, [S[0] + lerp(24, 40, kk), S[1] + lerp(46, 8, kk) + 1.5 * sin(t * 2) * kk], lerp(-1.4, -0.2, kk)); restArm(P, 'B', t, 1);
   P.ex = exAt(o.exAt, t, o.ex || 'determined'); P.lookCam = o.lookCam ?? 0.6; P.head = -0.04 * kk; return P; };
-LIB.push('popGum', 'chewing', 'bellyClutch', 'rubEye', 'sneeze', 'lieAwake', 'yawn', 'gag', 'blank', 'calmWatch', 'docScope', 'holdShow');
+// sneezeHold {pinchAt, joltAt}: ONE act for "a sneeze was coming, so he pinched his nose and shut his mouth": the ah-ah (head back, chest up)
+// while both hands rise to the face, then the kit's pinch from pinchAt (the same hand targets: no blend between acts, no elbow snap)
+A.sneezeHold = (t, o = {}) => { const pa = o.pinchAt ?? 1.2; if (t >= pa) return A.pinch(t - pa, { ...o, joltAt: o.joltAt != null ? o.joltAt - pa : null });
+  const P = A.pinch(0.3, {}), F0 = P.aF.slice(), B0 = P.aB.slice(), R = base(t, 'idle2'), up = ss((t - pa + 0.45) / 0.45), ah = ss(t / 0.6) * (1 - 0.3 * up);
+  for (const k of ['rx', 'ry', 'lF', 'lB']) P[k] = R[k]; P.head = R.head - 0.38 * ah + (P.head - R.head) * up; P.lean = R.lean - 0.08 * ah; P.ex = 'scared'; P.mouth = 0.55 * ah * (1 - up); P.puff = up > 0.8 ? 1 : 0;
+  P.aF = R.aF.map((v, i) => lerp(v, F0[i], up)); P.aB = R.aB.map((v, i) => lerp(v, B0[i], up)); P.hF = up > 0.5 ? 'fist' : 'open'; P.hB = up > 0.5 ? 'palm' : 'open'; P.grips = []; P.targets = []; return P; };
+LIB.push('sneezeHold', 'popGum', 'chewing', 'bellyClutch', 'rubEye', 'sneeze', 'lieAwake', 'yawn', 'gag', 'blank', 'calmWatch', 'docScope', 'holdShow');
 
 // ---------- library cast (black heads; new looks get their own entry the moment they're invented) ----------
 CAST.kidL = { ...CAST.you, top: '#3F8FE0', kind: 'hoodie', pants: '#3A3F58', s: 0.68 };                  // s194: the boy (blue hoodie)
