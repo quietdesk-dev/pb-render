@@ -105,7 +105,7 @@ export function stomachBoard(g, u, o = {}) { const mode = o.mode || 'ball', cam 
   grain(g, u); vig(g, 0.6, 420, 1150, CX, CY); }
 
 // =============================================================== SCAN (a CT slice on a radiology screen) ===============================================================
-export function scanBoard(g, u, o = {}) { const sweep = cl(u / 1.1), q = ss((u - 1.25) / 0.6), CX = 540, CY = 860;
+export function scanBoard(g, u, o = {}) { const FA = o.fillAt ?? 1.5, sweep = cl(u / (o.sweep ?? 1.1)), q = ss((u - FA + 0.25) / 0.6), CX = 540, CY = 860;
   g.fillStyle = '#05070C'; g.fillRect(0, 0, 1080, 1920);
   // the screen bezel (the frame-in-frame lines up with the ER monitor) + reading-room glow
   g.fillStyle = lin(g, 0, 160, 0, 1700, [[0, '#1A2030'], [1, '#0B0E16']]); g.beginPath(); g.roundRect(40, 170, 1000, 1360, 36); g.fill(); g.lineWidth = 8; g.strokeStyle = '#2A3448'; g.stroke();
@@ -130,7 +130,7 @@ export function scanBoard(g, u, o = {}) { const sweep = cl(u / 1.1), q = ss((u -
     g.save(); smooth(g, SOUT); g.clip(); g.globalCompositeOperation = 'source-atop'; g.fillStyle = 'rgba(255,90,160,0.55)'; g.beginPath(); g.ellipse(sx + 70, sy + 30, 125, 112, 0.3, 0, 7); g.fill(); g.restore();
     const px = 300, py = 1280, pr = 120 * back(q, 1.4); g.fillStyle = 'rgba(56,216,255,0.15)'; g.beginPath(); g.arc(px, py, pr, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = '#38D8FF'; g.stroke();
     for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(px, py); g.lineTo(px + cos(-PI / 2 + i * PI / 2) * pr, py + sin(-PI / 2 + i * PI / 2) * pr); g.stroke(); }
-    const fill = ss((u - 1.5) / 0.5); if (fill > 0) { g.fillStyle = '#FF5AA0'; g.beginPath(); g.moveTo(px, py); g.arc(px, py, pr - 6, -PI / 2, -PI / 2 + PI / 2 * fill); g.closePath(); g.fill(); }
+    const fill = ss((u - FA) / 0.5); if (fill > 0) { g.fillStyle = '#FF5AA0'; g.beginPath(); g.moveTo(px, py); g.arc(px, py, pr - 6, -PI / 2, -PI / 2 + PI / 2 * fill); g.closePath(); g.fill(); }
     g.strokeStyle = 'rgba(255,90,160,0.8)'; g.lineWidth = 6; g.setLineDash([10, 10]); g.beginPath(); g.moveTo(px + pr * 0.6, py - pr * 0.6); g.quadraticCurveTo(sx - 60, py - 140, sx + 40, sy + 150); g.stroke(); g.setLineDash([]); g.restore(); }
   // scanner UI: corner ticks, a slice index bar (no numbers), scan lines
   g.strokeStyle = 'rgba(160,220,255,0.6)'; g.lineWidth = 5; for (const [x, y, dx, dy] of [[100, 230, 1, 1], [980, 230, -1, 1], [100, 1470, 1, -1], [980, 1470, -1, -1]]) { g.beginPath(); g.moveTo(x, y + dy * 50); g.lineTo(x, y); g.lineTo(x + dx * 50, y); g.stroke(); }

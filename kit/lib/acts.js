@@ -20,7 +20,7 @@ import { SIZE } from '../sizes.js';
 import { p2p } from '../wide/v3cacts.js';
 import '../wide/v3dacts.js';
 const { sin, cos, max, min, PI, abs } = Math, A = ACTIONS;
-const ss = (x) => { const u = clamp(x); return u * u * u * (u * (u * 6 - 15) + 10); };
+const cl = (x) => clamp(x), ss = (x) => { const u = clamp(x); return u * u * u * (u * (u * 6 - 15) + 10); };
 const base = (t, clip = 'idle') => { const p = sampleClip(clip, t) || { rx: 0, ry: -98, lean: 0, head: 0, aF: [0.05, 0.35, 0], aB: [-0.05, 0.3, 0], lF: [0.05, -0.05, 0], lB: [-0.05, -0.08, 0] };
   return { ...p, hF: 'open', hB: 'open', ex: 'neutral', look: 0, mouth: 0, hold: {}, back: [], front: [], grips: [], targets: [], dx: 0 }; };
 const restArm = (P, side, t, k = 0) => { P['a' + side] = [0.06 + 0.04 * sin(t * 1.3 + k), 0.32 + 0.05 * sin(t * 1.3 + k + 0.5), 0.1]; };
@@ -44,11 +44,12 @@ addProp('pepper', 2.2, 'w', { rot: -PI / 2, use: [-4, 0], band: 3, draw(g) { g.b
 addProp('mint', 0.7, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.beginPath(); g.arc(0, 0, 3, 0, 7); g.fillStyle = '#F4F8F4'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#120e18'; g.stroke(); g.strokeStyle = '#E8303A'; for (let i = 0; i < 6; i++) { g.beginPath(); g.moveTo(0, 0); g.lineTo(cos(i) * 2.6, sin(i) * 2.6); g.stroke(); } } });
 
 // ---------- the acts ----------
-A.popGum = (t, o = {}) => { const P = base(t, 'idle'), per = o.per || 0.62, n = o.n || 99, i = Math.floor(t / per), u = t - i * per, live = i < n;
-  const near = live ? ss(u / (per * 0.42)) * (1 - ss((u - per * 0.55) / (per * 0.3))) : 0, open = live ? ss((u - per * 0.18) / (per * 0.16)) * (1 - ss((u - per * 0.4) / (per * 0.1))) : 0;
+A.popGum = (t, o = {}) => { const P = base(t, 'idle'), per = o.per || 0.62, n = o.n || 99, i = Math.floor(t / per), u = (t - i * per) / per, live = i < n;
+  // one cycle: up to the mouth (0-0.4), the mouth opens + closes on the piece (0.3-0.55), back down (0.55-1); near is smooth + periodic (no snaps)
+  const near = live ? 0.5 - 0.5 * cos(2 * PI * min(1, u / 0.95)) : 0, open = live ? max(0, sin(PI * cl((u - 0.3) / 0.25))) : 0;
   P.head = 0.08 * near - 0.02; P.lean += 0.04 * near; P.mouth = 0.55 * open; P.chew = 1 - open; P.chewT = t; P.ex = exAt(o.exAt, t, o.ex || 'happy');
   const M0 = mouthOf(P), S = shoulderOf(P), rest = [S[0] + 26, S[1] + 44], M = [lerp(rest[0], M0[0] + 2, near), lerp(rest[1], M0[1], near)];
-  if (near > 0.02 && u < per * 0.5) useAt(P, 'F', 'gum', M, -0.1, near > 0.97); else { reach(P, 'F', [rest[0] + 2 * sin(t * 3), rest[1]], 1.1); P.hF = 'fist'; }
+  useAt(P, 'F', 'gum', M, -0.1, near > 0.97);
   // the other hand holds the next piece low, at the ready
   holdAt(P, 'B', 'gum', [S[0] + 30, S[1] + 56 + 2 * sin(t * 2.3)], -1.2); return P; };
 A.chewing = (t, o = {}) => { const P = base(t, 'idle'); P.chew = 1; P.chewT = t; P.ex = exAt(o.exAt, t, o.ex || 'calm'); P.head = 0.03 * sin(t * 1.4); restArm(P, 'F', t); restArm(P, 'B', t, 1); return P; };
