@@ -232,4 +232,7 @@ export const angles = {
   bed_teen_a: bedA({ theme: 'teen', lit: 1 }), bed_teen_a_dark: bedA({ theme: 'teen' }), bed_teen_b_dark: bedB({ theme: 'teen' }), bed_teen_b: bedB({ theme: 'teen', lit: 1 }),
   diner_a: dinerA(), diner_b: dinerB(),
   camp_a: campA(), camp_a_day: campA({ day: 1 }), camp_b: campB(),
+  // variants so a batch never repeats a room (s198: an adult's room in terracotta + teal; a night ER in violet + green)
+  bed_adult_a: bedA({ theme: 'teen', lit: 1, wall: '#B0705A', blanket: '#3A7A6A' }), bed_adult_a_dark: bedA({ theme: 'teen', wall: '#5A3A44', blanket: '#2A5A50' }),
+  er_alt_a: erA({ wall: '#8E8AB8', curtain: '#5E9A6A', curtain2: '#7AB88A', blanket: '#C88A5A', trim: '#5A5A8A', accent: '#FFE0C0' }), er_alt_b: erB({ wall: '#8E8AB8', curtain: '#5E9A6A', curtain2: '#7AB88A', blanket: '#C88A5A', trim: '#5A5A8A', accent: '#FFE0C0' }),
 };
