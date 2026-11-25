@@ -1,0 +1,122 @@
+{
+ "s199_001": {
+  "start": 0.0,
+  "end": 4.109,
+  "onsets": [],
+  "text": "Stay awake for eleven days, and you start seeing things that aren't there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_002": {
+  "start": 4.109,
+  "end": 5.94,
+  "onsets": [],
+  "text": "Day two. Your eyes won't focus.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_003": {
+  "start": 5.944,
+  "end": 9.739,
+  "onsets": [],
+  "text": "Day three. You're grumpy, and you can't say a simple tongue twister.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_004": {
+  "start": 9.739,
+  "end": 11.828,
+  "onsets": [],
+  "text": "Day four. Your memory keeps slipping.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_005": {
+  "start": 11.828,
+  "end": 14.37,
+  "onsets": [],
+  "text": "Then you look at a street sign, and see a person.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_006": {
+  "start": 14.37,
+  "end": 16.311,
+  "onsets": [],
+  "text": "Soon, you think you're a famous football player.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_007": {
+  "start": 16.799,
+  "end": 20.365,
+  "onsets": [],
+  "text": "Day eleven. Your face goes blank, and your words come out slurred.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_008": {
+  "start": 20.558,
+  "end": 23.515,
+  "onsets": [],
+  "text": "Someone asks you to count back from a hundred by sevens.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_009": {
+  "start": 23.694,
+  "end": 26.603,
+  "onsets": [],
+  "text": "You stop at sixty-five, because you forget what you're doing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s199_010": {
+  "start": 26.905,
+  "end": 31.699,
+  "onsets": [],
+  "text": "Doctors say adults need seven hours of sleep a night. You went full Seven-Eleven.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ }
+}
