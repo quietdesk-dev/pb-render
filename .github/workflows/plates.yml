@@ -1,0 +1,64 @@
+name: plates
+# Library set plates (kit/lib/sets.js) rendered with the TrialStudio three-kit (studio/engine) + toon/ink (kit/plates) on software WebGL.
+# Run: gh workflow run plates.yml -f only=er_kid_a,bed_kid_a -f tag=wave1   -> artifact plates-<tag>-<run id> with <angle>/{back,mid,...}.png + meta.json
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "comma list of angles (empty = all)"
+        required: false
+        default: ""
+      sets:
+        description: "set file: lib = kit/lib/sets.js"
+        required: false
+        default: lib
+      tag:
+        description: "artifact tag"
+        required: false
+        default: plates
+permissions:
+  contents: read
+  actions: read
+jobs:
+  plates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      PB_BROWSER_CHANNEL: chromium
+      PB_STUDIO: ${{ github.workspace }}/studio
+      PB_PLAYWRIGHT: ${{ github.workspace }}/node_modules/playwright/index.mjs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Fonts (Arial / Arial Black)
+        run: |
+          set -euo pipefail
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ttf-mscorefonts-installer fontconfig > /dev/null
+          sudo fc-cache -f > /dev/null
+          fc-match "Arial Black"
+      - name: Install Playwright + three 0.169.0
+        run: |
+          set -euo pipefail
+          npm install --no-audit --no-fund --silent
+          npx playwright install --with-deps chromium > /dev/null
+          mkdir -p studio && cd studio && npm init -y > /dev/null && npm install --no-audit --no-fund --silent three@0.169.0
+      - name: Render plates
+        run: |
+          set -euo pipefail
+          T0=$(date +%s)
+          ARGS=(--sets "${{ inputs.sets }}" --px 1 --out out/plates)
+          [ -n "${{ inputs.only }}" ] && ARGS+=(--only "${{ inputs.only }}")
+          node kit/lib/plates.mjs "${ARGS[@]}" 2>&1 | tee out.log
+          echo "PLATES_SECONDS=$(( $(date +%s) - T0 ))" | tee -a out.log
+          grep -q "^DONE" out.log || { echo "::error::plates failed"; exit 1; }
+          cp out.log out/plates/plates.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plates-${{ inputs.tag }}-${{ github.run_id }}
+          path: out/plates/
+          retention-days: 3
+          if-no-files-found: error
