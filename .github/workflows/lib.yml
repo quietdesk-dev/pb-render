@@ -1,0 +1,64 @@
+name: lib
+# Look-checks in the cloud (the laptop has no free RAM): board peeks, spec stills, engine dry runs.
+#   gh workflow run lib.yml -f mode=peek  -f args="kit/lib/boards.js 'stomachBoard@0,1@{\"mode\":\"ball\"}'"
+#   gh workflow run lib.yml -f mode=stills -f spec=v3l194 -f stub=s194-swallowed-gum -f args="0,0.5,1,2"
+#   gh workflow run lib.yml -f mode=dry    -f spec=v3l194 -f stub=s194-swallowed-gum
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "peek | stills | dry", required: true, default: peek }
+      args: { description: "peek: module + jobs; stills: comma list of times", required: false, default: "" }
+      spec: { description: "spec in kit/wide (stills/dry)", required: false, default: "" }
+      stub: { description: "v3 stub (stills/dry)", required: false, default: "" }
+      plates: { description: "plate set folder in plates/", required: false, default: lib }
+      tag: { description: "artifact tag", required: false, default: look }
+permissions:
+  contents: read
+  actions: read
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      MODE: ${{ inputs.mode }}
+      ARGS: ${{ inputs.args }}
+      SPEC: ${{ inputs.spec }}
+      STUB: ${{ inputs.stub }}
+      PLATES: ${{ inputs.plates }}
+      PB_BROWSER_CHANNEL: chromium
+      PB_PLATES_BASE: ${{ github.workspace }}/plates
+      PB_PLAYWRIGHT: ${{ github.workspace }}/node_modules/playwright/index.mjs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "24" }
+      - name: Fonts
+        run: |
+          set -euo pipefail
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ttf-mscorefonts-installer fontconfig > /dev/null
+          sudo fc-cache -f > /dev/null
+      - name: Playwright
+        run: |
+          set -euo pipefail
+          npm install --no-audit --no-fund --silent
+          npx playwright install --with-deps chromium > /dev/null
+      - name: Run
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          case "$MODE" in
+            peek)   eval "node kit/lib/peek.mjs out/peek.png $ARGS" 2>&1 | tee out/run.log ;;
+            stills) node kit/wide/filmc.mjs --spec "$SPEC" --plates "$PLATES" --portrait 1 --v3 1 --ep p05 --stub "$STUB" --stills "$ARGS" --dir out/stills 2>&1 | tee out/run.log ;;
+            dry)    node kit/wide/filmc.mjs --spec "$SPEC" --plates "$PLATES" --portrait 1 --v3 1 --ep p05 --stub "$STUB" --dry out/dry.json ${ARGS:+--step $ARGS} 2>&1 | tee out/run.log ;;
+            *) echo "::error::bad mode"; exit 1 ;;
+          esac
+          if grep -qE '^\[pageerror\]|BOOT ERROR' out/run.log; then echo "::error::page error"; exit 1; fi
+          rm -f out/dry.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: look-${{ inputs.tag }}-${{ github.run_id }}
+          path: out/
+          retention-days: 2

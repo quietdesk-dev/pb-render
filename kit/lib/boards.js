@@ -1,0 +1,210 @@
+// kit/lib/boards.js (Shorts library, 2026-11-25): REUSABLE one-of-a-kind diagram boards for the HYBRID D look. Screen space 1080x1920,
+// board(g, u, o): u = seconds since the board starts (negative = still opening inside a portal), o = parameters. Every board is its OWN world
+// (own palette, light, texture, depth, particles, secondary motion); they share only low-level helpers (grain, vignette, gradients), never a layout.
+// Truth: no number appears that the script doesn't say; no label repeats the caption. Medical = clean cutaways, no gore.
+//   stomachBoard {mode: 'ball' | 'stick' | 'blocked' | 'one', shirt}   a belly cutaway (torn hoodie edge -> warm cavity -> the stomach in acid)
+//   scanBoard    {quarter: 1}                                             a CT slice on a radiology screen: sweep, the bright gum ball, a quarter-fill pie
+//   throatBoard  {mode: 'scope' | 'pull' | 'air' | 'burn', ...}          a profile cutaway of the head + neck: the gullet down to the stomach
+//   snowBoard    {}                                                       the gum-snowman gag: a snowy hill, three pink balls roll in + stack, a bubble pops
+// More boards (eye, vessels, day counter, comparison) are added as the next Shorts need them; the D boards are re-exported below for reuse.
+import { glow } from '../wide/v3cplates.js';
+export { cafeBoard, chestBoard, wiresBoard, stormBoard, clipDBoard, savannaBoard, monitorScreenD, anatomicalHeart, SAV_LAND } from '../wide/v3d195gfx.js';
+const { sin, cos, max, min, PI, abs, floor, exp, hypot, atan2, sqrt } = Math;
+export const INK = '#120e18';
+export const cl = (x) => max(0, min(1, x)), ss = (x) => { const u = cl(x); return u * u * u * (u * (u * 6 - 15) + 10); }, lerp = (a, b, k) => a + (b - a) * k;
+export const back = (x, s = 1.70158) => { const u = cl(x) - 1; return 1 + (s + 1) * u * u * u + s * u * u; };
+export const fr = (x) => ((x % 1) + 1) % 1;
+export const rnd = (i) => { const x = sin(i * 127.1 + 311.7) * 43758.5453; return x - floor(x); };
+const grainC = (a = 16) => { const c = new OffscreenCanvas(256, 256), g = c.getContext('2d'), d = g.createImageData(256, 256); let s = 7; for (let i = 0; i < d.data.length; i += 4) { s = (s * 16807) % 2147483647; const v = s % 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = a; } g.putImageData(d, 0, 0); return c; };
+const GR = grainC(15); let GP = null;
+export const grain = (g, u) => { if (!GP) GP = g.createPattern(GR, 'repeat'); g.save(); g.translate(floor(rnd(floor(u * 24)) * 256), floor(rnd(floor(u * 24) + 9) * 256)); g.fillStyle = GP; g.fillRect(-512, -512, 2200, 3000); g.restore(); };
+export const vig = (g, a = 0.55, r0 = 480, r1 = 1250, cx = 540, cy = 900) => { const r = g.createRadialGradient(cx, cy, r0, cx, cy, r1); r.addColorStop(0, 'rgba(0,0,0,0)'); r.addColorStop(1, `rgba(0,0,0,${a})`); g.fillStyle = r; g.fillRect(-200, -200, 1480, 2320); };
+export const lin = (g, x0, y0, x1, y1, stops) => { const gr = g.createLinearGradient(x0, y0, x1, y1); stops.forEach(([o, c]) => gr.addColorStop(o, c)); return gr; };
+export const rad = (g, x, y, r0, r1, stops, x1 = x, y1 = y) => { const gr = g.createRadialGradient(x, y, r0, x1, y1, r1); stops.forEach(([o, c]) => gr.addColorStop(o, c)); return gr; };
+const path = (g, P, close = true) => { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); if (close) g.closePath(); };
+// a smooth closed blob through control points (midpoint quadratic)
+const smooth = (g, K) => { g.beginPath(); const n = K.length; for (let i = 0; i < n; i++) { const a = K[i], b = K[(i + 1) % n], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; if (!i) { const z = K[n - 1]; g.moveTo((z[0] + a[0]) / 2, (z[1] + a[1]) / 2); } g.quadraticCurveTo(a[0], a[1], m[0], m[1]); } g.closePath(); };
+const along = (pts, k) => { const n = pts.length - 1, f = cl(k) * n, i = min(n - 1, floor(f)), t = f - i; return [lerp(pts[i][0], pts[i + 1][0], t), lerp(pts[i][1], pts[i + 1][1], t)]; };
+// a smooth polyline sampled (for tubes)
+const spline = (K, n = 60) => { const P = []; for (let i = 0; i < n; i++) { const f = i / (n - 1) * (K.length - 1), j = min(K.length - 2, floor(f)), t = f - j, a = K[max(0, j - 1)], b = K[j], c = K[j + 1], d = K[min(K.length - 1, j + 2)];
+  const cr = (p0, p1, p2, p3) => 0.5 * (2 * p1 + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t + (-p0 + 3 * p1 - 3 * p2 + p3) * t * t * t); P.push([cr(a[0], b[0], c[0], d[0]), cr(a[1], b[1], c[1], d[1])]); } return P; };
+const strokeP = (g, P, w, col) => { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.lineWidth = w; g.strokeStyle = col; g.lineCap = g.lineJoin = 'round'; g.stroke(); };
+// a gum piece (stick) or a clump; col pink / mint
+export function gumPiece(g, x, y, s, rot, col = '#FF8FB8', o = {}) { g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s);
+  g.beginPath(); g.roundRect(-34, -13, 68, 26, 11); g.fillStyle = lin(g, 0, -13, 0, 13, [[0, '#FFFFFF'], [0.25, col], [1, shade(col, -0.25)]]); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke();
+  g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 4; g.beginPath(); g.moveTo(-24, -6); g.lineTo(14, -6); g.stroke();
+  if (o.sizzle) { for (let i = 0; i < 4; i++) { const a = o.sizzle * 6 + i * 1.7; g.fillStyle = `rgba(220,255,140,${0.7 * (1 - fr(o.sizzle * 3 + i * 0.25))})`; g.beginPath(); g.arc(cos(a) * 40, sin(a) * 22 - 10 - 30 * fr(o.sizzle * 3 + i * 0.25), 5, 0, 7); g.fill(); } }
+  g.restore(); }
+export function shade(c, k) { const n = parseInt(c.slice(1), 16), r = n >> 16, gg = (n >> 8) & 255, b = n & 255, f = (v) => Math.round(k < 0 ? v * (1 + k) : v + (255 - v) * k); return `rgb(${f(r)},${f(gg)},${f(b)})`; }
+// the gum BALL: a lumpy pink sphere made of squashed pieces (wrinkle lines, a wet highlight); wob = squash wobble
+export function gumBall(g, x, y, r, u = 0, o = {}) { g.save(); g.translate(x, y); const wob = o.wob || 0; g.scale(1 + 0.05 * wob * sin(u * 9), 1 - 0.05 * wob * sin(u * 9)); g.rotate(o.rot || 0);
+  const K = []; for (let i = 0; i < 14; i++) { const a = i / 14 * PI * 2, rr2 = r * (1 + 0.07 * sin(i * 2.7) + 0.04 * sin(i * 5.1)); K.push([cos(a) * rr2, sin(a) * rr2]); }
+  smooth(g, K); g.fillStyle = rad(g, -r * 0.35, -r * 0.4, r * 0.1, r * 1.15, [[0, '#FFD3E6'], [0.45, '#FF85B4'], [1, '#C2366E']]); g.fill(); g.lineWidth = max(5, r * 0.05); g.strokeStyle = INK; g.stroke();
+  g.save(); g.clip(); g.lineCap = 'round';
+  for (let i = 0; i < 11; i++) { const a = rnd(i * 3.3) * PI * 2, d = r * 0.65 * sqrt(rnd(i * 7.1)), px = cos(a) * d, py = sin(a) * d; g.strokeStyle = 'rgba(150,30,80,0.45)'; g.lineWidth = r * 0.05; g.beginPath(); g.arc(px, py, r * (0.18 + 0.12 * rnd(i)), a, a + 2.2); g.stroke();
+    g.strokeStyle = i % 3 ? 'rgba(120,230,190,0.4)' : 'rgba(255,255,255,0.35)'; g.lineWidth = r * 0.03; g.beginPath(); g.arc(px + 4, py - 3, r * (0.12 + 0.1 * rnd(i + 2)), a + 0.4, a + 1.6); g.stroke(); }
+  g.restore(); g.fillStyle = 'rgba(255,255,255,0.75)'; g.beginPath(); g.ellipse(-r * 0.38, -r * 0.45, r * 0.22, r * 0.11, -0.6, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,0.4)'; g.beginPath(); g.arc(-r * 0.12, -r * 0.62, r * 0.05, 0, 7); g.fill();
+  g.restore(); }
+
+// =============================================================== STOMACH (belly cutaway) ===============================================================
+// the stomach (J-shape, opening right-down to the exit) in local coords around (0,0), ~ 700 x 620
+const STOM = [[-120, -300], [60, -310], [250, -230], [330, -60], [300, 120], [180, 250], [20, 300], [-170, 250], [-290, 110], [-300, -60], [-230, -200]];
+const GULLET = [[-70, -900], [-80, -650], [-90, -430], [-70, -300]];                      // the esophagus from above into the top-left
+const EXIT = [[250, 170], [330, 250], [380, 380], [330, 520], [180, 600], [40, 640], [-120, 690]];   // the exit -> the small intestine
+export function stomachBoard(g, u, o = {}) { const mode = o.mode || 'ball', cam = ss((u + 0.6) / 1.5), shirt = o.shirt || '#3F8FE0', CX = 540, CY = 900;
+  // the deep warm cavity + a soft back wall of folds
+  g.fillStyle = rad(g, CX, CY - 80, 60, 1200, [[0, '#7A2A1E'], [0.55, '#3A0E12'], [1, '#12040A']]); g.fillRect(-200, -200, 1480, 2320);
+  g.save(); g.translate(CX, CY); g.scale(1 + 0.06 * cam, 1 + 0.06 * cam); g.strokeStyle = 'rgba(255,140,110,0.12)'; g.lineWidth = 26; g.lineCap = 'round';
+  for (let i = 0; i < 9; i++) { g.beginPath(); g.moveTo(-700, -900 + i * 230); g.bezierCurveTo(-200, -1000 + i * 230 + 60 * sin(u * 0.8 + i), 200, -780 + i * 230, 700, -900 + i * 230); g.stroke(); } g.restore();
+  // the coiled intestine below (depth 0.4)
+  g.save(); g.translate(CX, CY + 640 + 30 * (1 - cam)); g.scale(1 + 0.3 * cam, 1 + 0.3 * cam);
+  for (let r2 = 0; r2 < 2; r2++) for (let i = 0; i < 7; i++) { const x = -330 + i * 110, y = r2 * 150 + 40 * sin(i * 1.3 + u * 1.2); g.beginPath(); g.ellipse(x, y, 90, 62, 0.4 * sin(i), 0, 7); g.fillStyle = rad(g, x - 20, y - 20, 8, 110, [[0, '#F7B0A6'], [1, '#B0505A']]); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke(); g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 5; g.beginPath(); g.ellipse(x - 14, y - 16, 44, 22, 0.4 * sin(i), PI * 1.1, PI * 1.7); g.stroke(); }
+  g.restore();
+  // THE STOMACH (depth 0.7): churning wall, acid inside, contents by mode
+  const churn = sin(u * 2 * PI * 0.55), sz = 1 + 0.22 * cam, squeeze = mode === 'blocked' ? 0.04 * sin(u * 2 * PI * 1.1) : 0.025 * churn;
+  g.save(); g.translate(CX + 10, CY - 20); g.scale(sz * (1 - squeeze), sz * (1 + squeeze));
+  // the gullet in, the exit out (tubes behind the stomach wall)
+  const tube = (K, w, col) => { const P = spline(K, 40); strokeP(g, P, w + 16, INK); strokeP(g, P, w, col); strokeP(g, P.map((p) => [p[0] - w * 0.2, p[1] - w * 0.15]), w * 0.18, 'rgba(255,255,255,0.3)'); };
+  tube(GULLET, 92, '#E88A8A'); tube(EXIT, 84, '#E89A90');
+  smooth(g, STOM); g.fillStyle = rad(g, -60, -120, 30, 520, [[0, '#FFB4A4'], [0.6, '#E06A6A'], [1, '#8A2A3A']]); g.fill(); g.lineWidth = 12; g.strokeStyle = INK; g.stroke();
+  // the window into the stomach (the inner lining cut away): a darker cavity with the acid pool
+  g.save(); smooth(g, STOM.map((p) => [p[0] * 0.86 + 6, p[1] * 0.84 + 8])); g.clip();
+  g.fillStyle = rad(g, 0, -40, 20, 420, [[0, '#7A2A2A'], [1, '#3A0C14']]); g.fillRect(-500, -500, 1000, 1000);
+  g.strokeStyle = 'rgba(255,150,140,0.35)'; g.lineWidth = 10; for (let i = 0; i < 8; i++) { g.beginPath(); g.moveTo(-320, -220 + i * 64); g.bezierCurveTo(-100, -240 + i * 64 + 20 * sin(u * 2 + i), 100, -200 + i * 64, 330, -230 + i * 64); g.stroke(); }   // rugae folds
+  // the acid: a green-yellow pool with a sloshing surface + rising bubbles
+  const lev = mode === 'one' ? 40 : 60, wv = (x) => lev + 14 * sin(x * 0.02 + u * 3.1) + 9 * sin(x * 0.045 - u * 2.3) + 18 * churn * (x / 300);
+  g.beginPath(); g.moveTo(-400, 400); for (let x = -400; x <= 400; x += 10) g.lineTo(x, wv(x)); g.lineTo(400, 400); g.closePath();
+  g.fillStyle = lin(g, 0, lev - 20, 0, 320, [[0, 'rgba(200,240,90,0.85)'], [1, 'rgba(110,170,40,0.95)']]); g.fill(); g.strokeStyle = 'rgba(240,255,180,0.9)'; g.lineWidth = 6; g.beginPath(); for (let x = -400; x <= 400; x += 10) (x === -400 ? g.moveTo(x, wv(x)) : g.lineTo(x, wv(x))); g.stroke();
+  for (let i = 0; i < 16; i++) { const ph = fr(u * (0.4 + 0.3 * rnd(i)) + rnd(i + 3)), x = -260 + 520 * rnd(i + 7) + 12 * sin(u * 3 + i), y = 280 - (280 - lev) * ph; g.strokeStyle = `rgba(240,255,190,${0.8 * (1 - ph)})`; g.lineWidth = 3; g.beginPath(); g.arc(x, y, 5 + 7 * rnd(i), 0, 7); g.stroke(); }
+  // contents
+  if (mode === 'ball') { const r = 190 + 6 * sin(u * 2.1), bx = -10 + 22 * churn, by = 40 + 10 * sin(u * 1.7); gumBall(g, bx, by, r, u, { wob: 1, rot: 0.15 * churn });
+    for (let i = 0; i < 6; i++) { const a = u * 1.6 + i, rr2 = r + 40 + 20 * sin(u * 3 + i); g.fillStyle = `rgba(230,255,150,${0.5 + 0.3 * sin(u * 5 + i)})`; g.beginPath(); g.arc(bx + cos(a) * rr2, by + sin(a) * rr2 * 0.7, 6, 0, 7); g.fill(); } }   // acid drops sliding off it
+  if (mode === 'stick') {   // pieces drop in from the gullet, acid splashes them (they stay whole: sizzle, no shrink), then they drift together and glue
+    const N = 9, gather = ss((u - (o.glueAt ?? 2.2)) / 1.4), C = [0, 60];
+    for (let i = 0; i < N; i++) { const t0 = 0.15 + i * 0.16, k = cl((u - t0) / 0.5); if (k <= 0) continue; const tx = -230 + 460 * rnd(i * 2.3), ty = 60 + 160 * rnd(i * 4.1), fall = back(k, 1.2);
+      const x0 = lerp(-70, tx, fall), y0 = lerp(-300, ty, fall), ang = i * 1.3 + u * 0.3 * (1 - gather), gx = C[0] + cos(i * 2.4) * 70 * (1 - gather * 0.6), gy = C[1] + sin(i * 2.4) * 50 * (1 - gather * 0.6);
+      const x = lerp(x0, gx, gather), y = lerp(y0, gy, gather); gumPiece(g, x, y, 1.6, lerp(ang, i * 0.7, gather), i % 3 === 2 ? '#7EE0B8' : '#FF8FB8', { sizzle: k >= 1 && gather < 0.5 ? u + i : 0 }); }
+    if (gather > 0.05) { g.strokeStyle = `rgba(255,150,190,${0.8 * gather})`; g.lineWidth = 6; for (let i = 0; i < N; i++) { const a = i * 2.4, b2 = (i + 3) * 2.4; g.beginPath(); g.moveTo(C[0] + cos(a) * 70 * (1 - gather * 0.6), C[1] + sin(a) * 50 * (1 - gather * 0.6)); g.quadraticCurveTo(C[0], C[1] + 40 * sin(u * 4 + i), C[0] + cos(b2) * 70 * (1 - gather * 0.6), C[1] + sin(b2) * 50 * (1 - gather * 0.6)); g.stroke(); } }   // stretchy gum strings
+    if (gather > 0.6) gumBall(g, C[0], C[1], 40 + 120 * ss((gather - 0.6) / 0.4), u, { wob: 1 });
+    for (let i = 0; i < 7; i++) { const t0 = 0.5 + i * 0.35, ph = cl((u - t0) / 0.6); if (ph <= 0 || ph >= 1) continue; const x = -200 + 400 * rnd(i + 20), y = -260 + 300 * ph; g.fillStyle = `rgba(220,255,120,${1 - ph})`; g.beginPath(); g.ellipse(x, y, 9, 14, 0, 0, 7); g.fill(); } }   // acid drips
+  if (mode === 'blocked') { const bx = 200, by = 150; // the ball wedged in the exit; food bits pile against it, bounce back
+    for (let i = 0; i < 14; i++) { const t0 = i * 0.13, k = cl((u - t0) / 0.7); if (k <= 0) continue; const tx = 90 - 46 * (i % 5) - 20 * floor(i / 5), ty = 40 + 44 * floor(i / 5) - 20 * (i % 2), x = lerp(-120, tx, back(k, 2)), y = lerp(-280, ty, back(k, 2));
+      g.save(); g.translate(x, y); g.rotate(i + u * 0.5); g.fillStyle = ['#F2C46A', '#8ED46A', '#E8803A', '#F2E2B0', '#C8A0E8'][i % 5]; g.beginPath(); g.roundRect(-22, -16, 44, 32, 10); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke(); g.restore(); }
+    gumBall(g, bx + 4 * sin(u * 20) * cl(u), by, 150, u, { wob: 0.5, rot: 0.3 });
+    const p = 0.5 + 0.5 * sin(u * 2 * PI * 1.1); g.strokeStyle = `rgba(255,60,60,${0.5 + 0.4 * p})`; g.lineWidth = 12; g.beginPath(); g.arc(bx + 110, by + 110, 60 + 14 * p, 0, 7); g.stroke(); }   // the blocked exit pulses red
+  g.restore();
+  if (mode === 'one') {   // a single small piece slides down the gullet, through the stomach, out the exit and along the gut, easy, a calm green trail
+    const route = [...GULLET, [-40, -120], [80, 40], ...EXIT].map((p) => [p[0], p[1]]), k = ss(u / 2.0), P = spline(route, 80), n = floor(k * 79), pos = P[n], nx = P[min(79, n + 1)];
+    g.strokeStyle = 'rgba(120,255,170,0.55)'; g.lineWidth = 16; g.setLineDash([2, 26]); g.beginPath(); P.slice(0, n + 1).forEach((p, i) => (i ? g.lineTo(...p) : g.moveTo(...p))); g.stroke(); g.setLineDash([]);
+    glow(g, pos[0], pos[1], 120, 'rgba(120,255,170,0.8)', 0.6); gumPiece(g, pos[0], pos[1], 1.0, atan2(nx[1] - pos[1], nx[0] - pos[0]), '#FF8FB8'); }
+  g.restore();
+  // the hoodie cutaway edge (depth 3, the near frame: torn + stitched)
+  { const ez = 1 + 3.2 * cam; g.save(); g.translate(CX, CY); g.scale(ez, ez); g.beginPath(); g.rect(-3000, -3000, 6000, 6000); g.moveTo(600, 0); for (let i = 0; i <= 48; i++) { const a = i / 48 * PI * 2, r = 600 + 24 * sin(i * 7.3) + 12 * sin(i * 3.1); g.lineTo(cos(a) * r, sin(a) * r * 1.35); }
+    g.fillStyle = shirt; g.fill('evenodd'); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); g.setLineDash([18, 16]); g.lineWidth = 5; g.strokeStyle = 'rgba(255,255,255,0.5)'; g.beginPath(); for (let i = 0; i <= 48; i++) { const a = i / 48 * PI * 2, r = 640 + 24 * sin(i * 7.3); (i ? g.lineTo : g.moveTo).call(g, cos(a) * r, sin(a) * r * 1.35); } g.stroke(); g.setLineDash([]); g.restore(); }
+  if (mode === 'blocked') { g.save(); g.globalAlpha = 0.18 + 0.12 * sin(u * 2 * PI * 1.1); g.globalCompositeOperation = 'multiply'; g.fillStyle = '#FF3A3A'; g.fillRect(0, 0, 1080, 1920); g.restore(); }
+  grain(g, u); vig(g, 0.6, 420, 1150, CX, CY); }
+
+// =============================================================== SCAN (a CT slice on a radiology screen) ===============================================================
+export function scanBoard(g, u, o = {}) { const sweep = cl(u / 1.1), q = ss((u - 1.25) / 0.6), CX = 540, CY = 860;
+  g.fillStyle = '#05070C'; g.fillRect(0, 0, 1080, 1920);
+  // the screen bezel (the frame-in-frame lines up with the ER monitor) + reading-room glow
+  g.fillStyle = lin(g, 0, 160, 0, 1700, [[0, '#1A2030'], [1, '#0B0E16']]); g.beginPath(); g.roundRect(40, 170, 1000, 1360, 36); g.fill(); g.lineWidth = 8; g.strokeStyle = '#2A3448'; g.stroke();
+  g.fillStyle = '#000'; g.beginPath(); g.roundRect(70, 200, 940, 1300, 18); g.fill();
+  g.save(); g.beginPath(); g.roundRect(70, 200, 940, 1300, 18); g.clip();
+  // the slice (grayscale): body oval, fat ring, spine, ribs, liver (left), the stomach (right) with the bright gum ball
+  const reveal = (y) => y < 200 + 1300 * sweep;
+  g.save(); g.beginPath(); g.rect(0, 0, 1080, 200 + 1300 * sweep); g.clip();
+  g.fillStyle = rad(g, CX, CY, 100, 470, [[0, '#7A7A7A'], [0.85, '#5A5A5A'], [1, '#2A2A2A']]); g.beginPath(); g.ellipse(CX, CY, 420, 330, 0, 0, 7); g.fill(); g.lineWidth = 16; g.strokeStyle = '#9A9A9A'; g.stroke();
+  g.fillStyle = '#3A3A3A'; g.beginPath(); g.ellipse(CX, CY, 380, 292, 0, 0, 7); g.fill();
+  g.fillStyle = '#E8E8E8'; g.beginPath(); g.arc(CX, CY + 220, 58, 0, 7); g.fill(); g.fillStyle = '#5A5A5A'; g.beginPath(); g.arc(CX, CY + 220, 22, 0, 7); g.fill(); g.fillStyle = '#D8D8D8'; g.fillRect(CX - 14, CY + 270, 28, 50);   // the spine
+  g.strokeStyle = '#D0D0D0'; g.lineWidth = 16; for (const s of [-1, 1]) for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(CX, CY + 30, 300 - i * 6, s < 0 ? PI * (0.62 + i * 0.1) : PI * (0.02 + i * 0.1), s < 0 ? PI * (0.7 + i * 0.1) : PI * (0.1 + i * 0.1)); g.stroke(); }   // rib slivers
+  g.fillStyle = '#8A8A8A'; smooth(g, [[CX - 330, CY - 60], [CX - 160, CY - 220], [CX - 40, CY - 180], [CX - 70, CY + 60], [CX - 220, CY + 150], [CX - 340, CY + 80]]); g.fill();   // liver
+  const sx = CX + 150, sy = CY - 30, SOUT = [[-170, -120], [10, -190], [180, -110], [200, 60], [90, 170], [-100, 150], [-190, 40]].map((p) => [sx + p[0], sy + p[1]]);
+  g.fillStyle = '#4E4E4E'; smooth(g, SOUT); g.fill(); g.lineWidth = 10; g.strokeStyle = '#B0B0B0'; g.stroke();
+  g.save(); smooth(g, SOUT); g.clip(); const bx = sx + 70, by = sy + 30; g.fillStyle = rad(g, bx - 30, by - 30, 10, 140, [[0, '#FFFFFF'], [0.7, '#E6E6E6'], [1, '#9A9A9A']]); g.beginPath(); g.ellipse(bx, by, 125, 112, 0.3, 0, 7); g.fill(); g.restore();   // the gum ball: bright
+  g.restore();
+  // the sweep line
+  if (sweep < 1) { const y = 200 + 1300 * sweep; g.fillStyle = lin(g, 0, y - 70, 0, y, [[0, 'rgba(80,200,255,0)'], [1, 'rgba(80,200,255,0.45)']]); g.fillRect(70, y - 70, 940, 70); g.fillStyle = '#9FE6FF'; g.fillRect(70, y - 3, 940, 6); }
+  // the highlight: the stomach outline turns cyan, the ball pink; a pie beside it fills ONE quarter
+  if (q > 0) { g.save(); g.globalAlpha = q; g.lineWidth = 12; g.strokeStyle = '#38D8FF'; g.setLineDash([26, 14]); g.lineDashOffset = -u * 60; smooth(g, SOUT); g.stroke(); g.setLineDash([]);
+    g.save(); smooth(g, SOUT); g.clip(); g.globalCompositeOperation = 'source-atop'; g.fillStyle = 'rgba(255,90,160,0.55)'; g.beginPath(); g.ellipse(sx + 70, sy + 30, 125, 112, 0.3, 0, 7); g.fill(); g.restore();
+    const px = 300, py = 1280, pr = 120 * back(q, 1.4); g.fillStyle = 'rgba(56,216,255,0.15)'; g.beginPath(); g.arc(px, py, pr, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = '#38D8FF'; g.stroke();
+    for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(px, py); g.lineTo(px + cos(-PI / 2 + i * PI / 2) * pr, py + sin(-PI / 2 + i * PI / 2) * pr); g.stroke(); }
+    const fill = ss((u - 1.5) / 0.5); if (fill > 0) { g.fillStyle = '#FF5AA0'; g.beginPath(); g.moveTo(px, py); g.arc(px, py, pr - 6, -PI / 2, -PI / 2 + PI / 2 * fill); g.closePath(); g.fill(); }
+    g.strokeStyle = 'rgba(255,90,160,0.8)'; g.lineWidth = 6; g.setLineDash([10, 10]); g.beginPath(); g.moveTo(px + pr * 0.6, py - pr * 0.6); g.quadraticCurveTo(sx - 60, py - 140, sx + 40, sy + 150); g.stroke(); g.setLineDash([]); g.restore(); }
+  // scanner UI: corner ticks, a slice index bar (no numbers), scan lines
+  g.strokeStyle = 'rgba(160,220,255,0.6)'; g.lineWidth = 5; for (const [x, y, dx, dy] of [[100, 230, 1, 1], [980, 230, -1, 1], [100, 1470, 1, -1], [980, 1470, -1, -1]]) { g.beginPath(); g.moveTo(x, y + dy * 50); g.lineTo(x, y); g.lineTo(x + dx * 50, y); g.stroke(); }
+  for (let i = 0; i < 24; i++) { g.fillStyle = i === floor(fr(u * 0.5) * 24) ? '#9FE6FF' : 'rgba(160,220,255,0.25)'; g.fillRect(960, 380 + i * 34, 22, 20); }
+  g.globalAlpha = 0.08; g.fillStyle = '#9FE6FF'; for (let y = 200; y < 1500; y += 6) g.fillRect(70, y, 940, 1); g.globalAlpha = 1;
+  g.restore();
+  grain(g, u); vig(g, 0.5, 520, 1250, CX, CY); }
+
+// =============================================================== THROAT (profile cutaway: mouth -> gullet -> stomach) ===============================================================
+// the gullet path in screen coords (mouth at the top right, down the neck to the stomach)
+export const THROAT_PATH = spline([[700, 690], [610, 760], [560, 900], [548, 1100], [545, 1300], [560, 1480], [610, 1620]], 60);
+export function throatBoard(g, u, o = {}) { const mode = o.mode || 'scope', open = ss((u + 0.4) / 0.6), shirt = o.shirt || '#3F8FE0';
+  g.fillStyle = rad(g, 520, 900, 80, 1300, [[0, '#2A3A5A'], [0.6, '#141C30'], [1, '#070A12']]); g.fillRect(-200, -200, 1480, 2320);
+  for (let i = 0; i < 30; i++) { const x = rnd(i + 11) * 1080, y = rnd(i + 31) * 1900; g.fillStyle = `rgba(140,180,255,${0.15 + 0.15 * sin(u * 2 + i)})`; g.beginPath(); g.arc(x, y, 3, 0, 7); g.fill(); }
+  // the body in profile: shoulders (the hoodie), the neck, the black head facing right
+  g.fillStyle = shirt; g.beginPath(); g.moveTo(140, 1920); g.lineTo(170, 1300); g.quadraticCurveTo(260, 1080, 440, 1040); g.lineTo(700, 1040); g.quadraticCurveTo(880, 1080, 930, 1300); g.lineTo(960, 1920); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = '#0E0E10'; g.beginPath(); g.moveTo(440, 1060); g.lineTo(450, 820); g.lineTo(660, 820); g.lineTo(680, 1060); g.closePath(); g.fill();
+  g.beginPath(); g.ellipse(540, 560, 300, 330, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(790, 660, 80, 90, 0, 0, 7); g.fill();   // head + snout/jaw
+  g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(690, 470, 40, 54, 0, 0, 7); g.fill(); g.fillStyle = '#111'; const eyeK = mode === 'air' || mode === 'burn' ? 1 : 0.6; g.beginPath(); g.arc(705, 482, 20 * eyeK + 4, 0, 7); g.fill();
+  // the cutaway window: the mouth, the throat and the gullet down the neck + chest (pink inner tissue)
+  g.save(); g.beginPath(); g.ellipse(600, 700 + 300 * (1 - open), 170 * open + 1, 230 * open + 1, 0.1, 0, 7); g.rect(470, 760, 160 * open, 1200); g.clip();
+  g.fillStyle = rad(g, 590, 820, 20, 600, [[0, '#F2A0A0'], [1, '#A0404E']]); g.fillRect(300, 400, 600, 1600);
+  g.fillStyle = '#C24A5A'; g.beginPath(); g.ellipse(650, 740, 120, 38, 0.15, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();   // the tongue
+  strokeP(g, THROAT_PATH, 96, INK); strokeP(g, THROAT_PATH, 80, '#7A1E30'); strokeP(g, THROAT_PATH.map((p) => [p[0] - 14, p[1]]), 14, 'rgba(255,190,190,0.35)');   // the gullet (dark inside)
+  for (let i = 0; i < 10; i++) { const p = THROAT_PATH[6 + i * 5]; if (!p) break; g.strokeStyle = 'rgba(255,170,170,0.3)'; g.lineWidth = 5; g.beginPath(); g.ellipse(p[0], p[1], 34, 9, 0, 0, PI); g.stroke(); }   // rings
+  if (mode === 'air') { const k = cl(u / 0.6), hit = ss((u - 0.5) / 0.2); for (let i = 0; i < 8; i++) { const ph = fr(u * 1.6 + i / 8), y = lerp(1500, 860, ph * k); g.strokeStyle = `rgba(200,240,255,${0.8 * (1 - ph)})`; g.lineWidth = 10; g.beginPath(); g.arc(560 + 20 * sin(i), y, 26, PI * 1.1, PI * 1.9); g.stroke(); }   // the air shoves up
+    if (hit > 0) { g.fillStyle = `rgba(255,240,200,${0.8 * (1 - hit)})`; g.beginPath(); g.arc(565, 820, 40 + 160 * hit, 0, 7); g.fill(); }
+    if (o.tear) { const tk = ss((u - (o.tearAt ?? 0.8)) / 0.4); if (tk > 0) { g.strokeStyle = '#FFE14A'; g.lineWidth = 9; g.beginPath(); g.moveTo(520, 800); g.lineTo(500, 840); g.lineTo(530, 860); g.lineTo(505, 900); g.stroke();
+      for (let i = 0; i < 12; i++) { const ph = fr(u * 0.8 + i / 12) * tk, a = PI * (0.6 + 0.8 * rnd(i)); g.strokeStyle = `rgba(220,245,255,${0.9 * (1 - ph)})`; g.lineWidth = 4; g.beginPath(); g.arc(510 + cos(a) * 200 * ph, 850 + sin(a) * 260 * ph, 10 + 8 * rnd(i), 0, 7); g.stroke(); } } } }   // air leaks into the neck: bubbles
+  g.restore();
+  // the scope: a black tube with a light at its tip, fed in from the mouth (mode scope); the claw pulls the ball up + out (mode pull)
+  const ballR = 62, mouth = [760, 700], ext = [920, 610];
+  if (mode === 'scope' || mode === 'pull') { const depth = mode === 'scope' ? ss(u / 1.6) : 1 - ss((u - 0.35) / 1.1), n = floor(depth * (THROAT_PATH.length - 1)), tip = THROAT_PATH[n];
+    const P = [[1180, 520], ext, mouth, ...THROAT_PATH.slice(0, n + 1)]; strokeP(g, P, 30, INK); strokeP(g, P, 20, '#2B2F38'); strokeP(g, P.map((p) => [p[0] - 4, p[1] - 4]), 5, 'rgba(255,255,255,0.35)');
+    glow(g, tip[0], tip[1], 120, 'rgba(255,250,210,0.95)', 0.9); g.fillStyle = '#FFFBE6'; g.beginPath(); g.arc(tip[0], tip[1], 12, 0, 7); g.fill();
+    if (mode === 'pull') { const clamp2 = ss(u / 0.3), out = ss((u - 1.45) / 0.35), bp = out > 0 ? [lerp(mouth[0], 1000, out), lerp(mouth[1], 560, out)] : [tip[0], tip[1] + ballR * 0.7];
+      if (out <= 0 && n > 2) { const bulge = THROAT_PATH[max(0, n - 1)]; g.save(); g.strokeStyle = 'rgba(255,120,150,0.5)'; g.lineWidth = 8; g.beginPath(); g.ellipse(bulge[0], bulge[1] + 20, 64, 40, 0, 0, 7); g.stroke(); g.restore(); }   // the throat stretches as it passes
+      gumBall(g, bp[0], bp[1], ballR * (out > 0 ? 1 + 0.6 * out : 1), u, { wob: 1 });
+      g.strokeStyle = '#C9CED6'; g.lineWidth = 7; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(tip[0], tip[1]); g.quadraticCurveTo(tip[0] + s * 40 * (1 - 0.5 * clamp2), tip[1] + 30, bp[0] + s * ballR * 0.6, bp[1]); g.stroke(); }
+      if (out > 0.6) { const pk = ss((out - 0.6) / 0.4); for (let i = 0; i < 10; i++) { const a = i / 10 * PI * 2; g.strokeStyle = `rgba(255,230,120,${1 - pk})`; g.lineWidth = 8; g.beginPath(); g.moveTo(1000 + cos(a) * 120 * pk, 560 + sin(a) * 120 * pk); g.lineTo(1000 + cos(a) * 170 * pk, 560 + sin(a) * 170 * pk); g.stroke(); } } }
+    else if (n >= THROAT_PATH.length - 3) gumBall(g, THROAT_PATH.at(-1)[0] + 30, THROAT_PATH.at(-1)[1] + 70, 120, u, { wob: 0.4 });
+    // the camera view (fisheye inset, top-left): a pink tunnel rushing by, then the pink wall of gum
+    if (mode === 'scope') { const cx = 250, cy = 380, R = 170; g.save(); g.beginPath(); g.arc(cx, cy, R, 0, 7); g.clip(); g.fillStyle = '#3A0A14'; g.fillRect(cx - R, cy - R, 2 * R, 2 * R);
+      for (let i = 0; i < 9; i++) { const ph = fr(i / 9 + u * 1.3 * (1 - depth * 0.6)), r = R * 1.6 * ph * ph; g.strokeStyle = `rgba(255,${150 + 60 * ph},${160 + 40 * ph},${0.9 * ph})`; g.lineWidth = 6 + 18 * ph; g.beginPath(); g.ellipse(cx + 14 * sin(u * 2), cy + 10 * cos(u * 1.6), r, r * 0.92, 0, 0, 7); g.stroke(); }
+      glow(g, cx, cy, R, 'rgba(255,240,200,0.6)', 0.6); if (depth > 0.85) { g.globalAlpha = ss((depth - 0.85) / 0.15); gumBall(g, cx, cy + 20, R * 0.9, u); g.globalAlpha = 1; } g.restore();
+      g.lineWidth = 12; g.strokeStyle = INK; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke(); g.lineWidth = 5; g.strokeStyle = '#E8EEF4'; g.beginPath(); g.arc(cx, cy, R + 10, 0, 7); g.stroke();
+      g.fillStyle = '#FF3A3A'; g.beginPath(); g.arc(cx + R * 0.62, cy - R * 0.62, 12 * (0.6 + 0.4 * (sin(u * 8) > 0)), 0, 7); g.fill(); }   // REC dot
+  }
+  if (mode === 'burn') { const k = cl(u / 0.5); for (let i = 0; i < 16; i++) { const ph = fr(u * 1.2 + i / 16), p = THROAT_PATH[floor(ph * 25)]; g.fillStyle = `rgba(255,${120 + 100 * rnd(i)},40,${0.85 * k * (1 - ph)})`; g.beginPath(); g.ellipse(p[0] + 30 * sin(i + u * 5), p[1], 18, 30, 0, 0, 7); g.fill(); } glow(g, 640, 760, 300, 'rgba(255,90,30,0.8)', 0.7 * k); }
+  grain(g, u); vig(g, 0.55, 460, 1200, 560, 900); }
+
+// =============================================================== SNOW (the gum-snowman gag) ===============================================================
+export function snowBoard(g, u, o = {}) { const L = [0.15, 0.55, 0.9], land = (i) => cl((u - L[i]) / 0.35);
+  g.fillStyle = lin(g, 0, 0, 0, 1300, [[0, '#7FB6E8'], [0.6, '#BFDDF5'], [1, '#EAF4FB']]); g.fillRect(0, 0, 1080, 1920);
+  // far mountains, near hill, pines
+  g.fillStyle = '#D8E6F2'; path(g, [[-50, 1150], [180, 760], [330, 950], [520, 700], [760, 980], [920, 820], [1130, 1150]]); g.fill(); g.fillStyle = '#FFFFFF'; path(g, [[150, 800], [180, 760], [215, 805], [195, 820]]); g.fill(); path(g, [[490, 740], [520, 700], [555, 748]]); g.fill();
+  for (let i = 0; i < 9; i++) { const x = 40 + i * 125 + 30 * rnd(i), y = 1150 - 20 * rnd(i + 3), s = 0.7 + 0.5 * rnd(i + 5); g.fillStyle = '#2E6A5A'; path(g, [[x, y - 220 * s], [x - 70 * s, y], [x + 70 * s, y]]); g.fill(); g.fillStyle = '#FFFFFF'; path(g, [[x, y - 220 * s], [x - 28 * s, y - 140 * s], [x + 28 * s, y - 140 * s]]); g.fill(); }
+  g.fillStyle = lin(g, 0, 1100, 0, 1920, [[0, '#FFFFFF'], [1, '#D6E6F4']]); g.beginPath(); g.moveTo(0, 1180); g.quadraticCurveTo(540, 1060, 1080, 1180); g.lineTo(1080, 1920); g.lineTo(0, 1920); g.closePath(); g.fill();
+  // the snowman of GUM: three pink balls roll in from the right and stack (squash on landing), the snow trail behind the first
+  const BX = 540, R = [230, 170, 120], Y = [1460, 1460 - 230 - 150, 1460 - 230 - 300 - 115];
+  { const k = land(0), x = lerp(1400, BX, ss(k)); if (k < 1) { g.strokeStyle = 'rgba(190,210,230,0.8)'; g.lineWidth = 60; g.beginPath(); g.moveTo(1200, 1690); g.lineTo(x, 1690); g.stroke(); }
+    g.fillStyle = 'rgba(120,150,190,0.35)'; g.beginPath(); g.ellipse(x, 1690, 230, 40, 0, 0, 7); g.fill(); gumBall(g, x, Y[0], R[0], u, { rot: (1 - ss(k)) * 6 }); }
+  for (const i of [1, 2]) { const k = land(i); if (k <= 0) continue; const drop = back(k, 1.6), y = lerp(Y[i] - 900, Y[i], min(1, drop)), sq = k >= 1 ? 0.12 * exp(-(u - L[i] - 0.35) * 7) * sin((u - L[i]) * 30) : 0;
+    g.save(); g.translate(BX, y); g.scale(1 + sq, 1 - sq); gumBall(g, 0, 0, R[i], u); g.restore(); }
+  if (land(2) >= 1) { const h = ss((u - 1.3) / 0.3), hy = Y[2] - R[2] - 20;
+    // a silver wrapper hat, button eyes, a smile, stick arms, a scarf
+    g.save(); g.translate(BX, hy - 40 * (1 - h)); g.globalAlpha = h; g.fillStyle = lin(g, -90, 0, 90, 0, [[0, '#9AA4B0'], [0.5, '#F4F8FB'], [1, '#8A94A0']]); g.beginPath(); g.moveTo(-110, 0); g.lineTo(110, 0); g.lineTo(80, -24); g.lineTo(70, -150); g.lineTo(-70, -150); g.lineTo(-80, -24); g.closePath(); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); g.restore();
+    g.fillStyle = INK; for (const s of [-1, 1]) { g.beginPath(); g.arc(BX + s * 42, Y[2] - 20, 16, 0, 7); g.fill(); } g.lineWidth = 8; g.strokeStyle = INK; g.beginPath(); g.arc(BX, Y[2] + 20, 46, 0.2 * PI, 0.8 * PI); g.stroke();
+    g.strokeStyle = '#6A4A2E'; g.lineWidth = 16; g.lineCap = 'round'; for (const s of [-1, 1]) { const wv = 0.2 * sin(u * 4 + s); g.beginPath(); g.moveTo(BX + s * 150, Y[1]); g.lineTo(BX + s * 330, Y[1] - 120 + 40 * wv); g.lineTo(BX + s * 380, Y[1] - 170 + 40 * wv); g.stroke(); }
+    // the bubble: it grows from his smile and POPS
+    const b = cl((u - 1.6) / 0.9); if (b > 0 && b < 1) { const r = 30 + 150 * ss(b); g.fillStyle = 'rgba(255,140,190,0.65)'; g.beginPath(); g.arc(BX, Y[2] + 40 + r * 0.3, r, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); g.fillStyle = 'rgba(255,255,255,0.7)'; g.beginPath(); g.ellipse(BX - r * 0.4, Y[2] + 40 - r * 0.15, r * 0.2, r * 0.1, -0.6, 0, 7); g.fill(); }
+    if (b >= 1) { const pk = cl((u - 2.5) / 0.35); for (let i = 0; i < 12; i++) { const a = i / 12 * PI * 2; g.fillStyle = `rgba(255,120,180,${1 - pk})`; g.beginPath(); g.ellipse(BX + cos(a) * 200 * pk, Y[2] + 90 + sin(a) * 200 * pk, 26, 12, a, 0, 7); g.fill(); } } }
+  // snow falling (two depths)
+  for (let i = 0; i < 70; i++) { const d = i % 2 ? 1 : 0.6, x = fr(rnd(i) + 0.05 * sin(u + i)) * 1080, y = fr(rnd(i + 50) + u * 0.12 * d) * 1920; g.fillStyle = `rgba(255,255,255,${0.6 + 0.3 * d})`; g.beginPath(); g.arc(x, y, 4 + 5 * d, 0, 7); g.fill(); }
+  // a landing puff of snow
+  for (const i of [1, 2]) { const k = cl((u - L[i] - 0.35) / 0.5); if (k <= 0 || k >= 1) continue; for (let j = 0; j < 8; j++) { const a = PI + j / 7 * PI; g.fillStyle = `rgba(255,255,255,${0.9 * (1 - k)})`; g.beginPath(); g.arc(BX + cos(a) * (R[i] + 80 * k), Y[i] + R[i] * 0.9 + sin(a) * 40 * k, 26 * (1 - k * 0.5), 0, 7); g.fill(); } }
+  grain(g, u); vig(g, 0.3, 600, 1300); }
