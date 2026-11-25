@@ -44,11 +44,11 @@ export default function spec() {
   const NG0 = tStart - 0.3, neckF = neckOf('neckGrab', NG0, {});
   X.portal({ t0: tStart, t1: tStart + 0.45, open: false, at: (t) => X.scr(t, neckF(t)), fn: (t) => X.pic(B.throatBoard, t - (tThroat - 0.1), { mode: 'air', tear: 1, tearAt: tPop - tThroat + 0.05, shirt: SHIRT }) });
   // ===== G. line 6 (same room, the evening runs on, the light fades to night): he sips water and winces; his voice cracks (a jagged wave); the neck swells =====
-  const SW0 = tSw - 1.25, neckG = neckOf('sipWince', SW0, { prop: 'cup' });
+  const SW0 = tSw - 1.25, neckG = neckOf('sipHurt', SW0, { prop: 'cup' });
   const camF = X.KC(tStart, [[tStart, neckF(tStart)[0], neckF(tStart)[1], zG * 2.4], [tStart + 0.7, gx + 20, gy + 1.5 * guy.r, zG * 1.12], [tSw, gx + 10, gy + 1.3 * guy.r, zG * 1.2], [tVoice, gx, gy + 1.0 * guy.r, zG * 1.3], [tSwell, gx - 10, gy + 1.0 * guy.r, zG * 1.45], [tTorn, gx - 10, gy + 0.6 * guy.r, zG * 1.7]]);
   const neckAt = (t) => (t < SW0 + 0.2 ? neckF(t) : neckG(t));
   X.shot(bed, tStart, tTorn, { label: 'F-G his room: grabs his neck; sip + wince; voice cracks; the neck swells (day -> night)', cam: camF, so: { dark },
-    people: [X.who('guy', guy, [[NG0, 'neckGrab', {}], [SW0, 'sipWince', { prop: 'cup' }]], { clipBelow: chestY - 4 })],
+    people: [X.who('guy', guy, [[NG0, 'neckGrab', {}], [SW0, 'sipHurt', { prop: 'cup' }]], { clipBelow: chestY - 4 })],
     fore: [(g, tl, v, t) => { const k = ss((t - tSwell + 0.1) / 0.9); if (k > 0) swell(g, neckAt(t), guy.r, k, t); voiceWave(g, guy, t, tVoice); }, layer(bed, 'mid', { after: (g, tl, v, t) => { const k = dark(t); if (k > 0) { g.save(); g.globalAlpha = k; g.drawImage(PL['bed_teen_a_dark'].img.mid, 0, 0, PW, PH); g.restore(); } } })] });
   // ===== H. line 7: the ER again (same angle as B: a match cut on his head), push INTO his neck: the tear, the air leaking into the neck =====
   const zM2 = X.matchZ(guy, zG * 1.7, pE), neckE = [pE.hx + 0.1 * pE.r, pE.hy + 1.2 * pE.r];

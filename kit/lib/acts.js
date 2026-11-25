@@ -86,10 +86,13 @@ A.holdShow = (t, o = {}) => { const P = base(t, 'idle2'), nm = o.prop || 'gumbal
 // sneezeHold {pinchAt, joltAt}: ONE act for "a sneeze was coming, so he pinched his nose and shut his mouth": the ah-ah (head back, chest up)
 // while both hands rise to the face, then the kit's pinch from pinchAt (the same hand targets: no blend between acts, no elbow snap)
 A.sneezeHold = (t, o = {}) => { const pa = o.pinchAt ?? 1.2; if (t >= pa) return A.pinch(t - pa, { ...o, joltAt: o.joltAt != null ? o.joltAt - pa : null });
-  const P = A.pinch(0.3, {}), F0 = P.aF.slice(), B0 = P.aB.slice(), R = base(t, 'idle2'), up = ss((t - pa + 0.45) / 0.45), ah = ss(t / 0.6) * (1 - 0.3 * up);
-  for (const k of ['rx', 'ry', 'lF', 'lB']) P[k] = R[k]; P.head = R.head - 0.38 * ah + (P.head - R.head) * up; P.lean = R.lean - 0.08 * ah; P.ex = 'scared'; P.mouth = 0.55 * ah * (1 - up); P.puff = up > 0.8 ? 1 : 0;
-  P.aF = R.aF.map((v, i) => lerp(v, F0[i], up)); P.aB = R.aB.map((v, i) => lerp(v, B0[i], up)); P.hF = up > 0.5 ? 'fist' : 'open'; P.hB = up > 0.5 ? 'palm' : 'open'; P.grips = []; P.targets = []; return P; };
-LIB.push('sneezeHold', 'popGum', 'chewing', 'bellyClutch', 'rubEye', 'sneeze', 'lieAwake', 'yawn', 'gag', 'blank', 'calmWatch', 'docScope', 'holdShow');
+  const P = base(t, 'idle2'), up = ss((t - pa + 0.45) / 0.45), ah = ss(t / 0.6) * (1 - 0.3 * up); P.head -= 0.38 * ah; P.lean -= 0.08 * ah; P.ex = 'scared'; P.mouth = 0.55 * ah * (1 - up);
+  const S = shoulderOf(P), Hd = headOf(P);   // IK the hands along a path to the pinch's own targets (no angle lerp: no elbow snap / hyperextension)
+  reach(P, 'F', [lerp(S[0] + 26, Hd[0] + 18, up), lerp(S[1] + 62, Hd[1] + 13, up)], lerp(1.1, 1.6, up)); reach(P, 'B', [lerp(S[0] + 22, Hd[0] + 24, up), lerp(S[1] + 60, Hd[1] + 26, up)], lerp(1.1, 1.8, up));
+  P.hF = up > 0.5 ? 'fist' : 'open'; P.hB = up > 0.5 ? 'palm' : 'open'; P.puff = up > 0.8 ? 1 : 0; return P; };
+// sipHurt {prop}: drinks, then the free hand goes to the throat (the neckGrab target: a natural elbow), a wince (s193 "swallowing hurt")
+A.sipHurt = (t, o = {}) => { const P = A.drink(t, { prop: o.prop || 'cup' }); if (t > 1.5) { const k = ss((t - 1.5) / 0.3), S = shoulderOf(P), Hd = headOf(P); reach(P, 'B', [lerp(S[0] + 20, Hd[0] + 22, k), lerp(S[1] + 60, Hd[1] + 40, k)], 1.1); P.hB = 'palm'; P.ex = 'pain'; P.head += 0.1 * k; } return P; };
+LIB.push('sneezeHold', 'sipHurt', 'popGum', 'chewing', 'bellyClutch', 'rubEye', 'sneeze', 'lieAwake', 'yawn', 'gag', 'blank', 'calmWatch', 'docScope', 'holdShow');
 
 // ---------- library cast (black heads; new looks get their own entry the moment they're invented) ----------
 CAST.kidL = { ...CAST.you, top: '#3F8FE0', kind: 'hoodie', pants: '#3A3F58', s: 0.68 };                  // s194: the boy (blue hoodie)
