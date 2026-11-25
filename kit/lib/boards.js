@@ -48,9 +48,9 @@ export function gumBall(g, x, y, r, u = 0, o = {}) { g.save(); g.translate(x, y)
 
 // =============================================================== STOMACH (belly cutaway) ===============================================================
 // the stomach (J-shape, opening right-down to the exit) in local coords around (0,0), ~ 700 x 620
-const STOM = [[-120, -300], [60, -310], [250, -230], [330, -60], [300, 120], [180, 250], [20, 300], [-170, 250], [-290, 110], [-300, -60], [-230, -200]];
-const GULLET = [[-70, -900], [-80, -650], [-90, -430], [-70, -300]];                      // the esophagus from above into the top-left
-const EXIT = [[250, 170], [330, 250], [380, 380], [330, 520], [180, 600], [40, 640], [-120, 690]];   // the exit -> the small intestine
+const STOM = [[-170, -330], [10, -360], [110, -270], [100, -130], [160, -30], [290, 30], [370, 140], [320, 260], [140, 310], [-80, 290], [-250, 190], [-340, 10], [-320, -190]];
+const GULLET = [[-60, -1000], [-50, -720], [-10, -480], [40, -330]];                      // the esophagus from above into the top-left
+const EXIT = [[330, 160], [410, 120], [470, 210], [430, 380], [280, 520], [80, 600], [-120, 660]];   // the exit -> the small intestine
 export function stomachBoard(g, u, o = {}) { const mode = o.mode || 'ball', cam = ss((u + 0.6) / 1.5), shirt = o.shirt || '#3F8FE0', CX = 540, CY = 900;
   // the deep warm cavity + a soft back wall of folds
   g.fillStyle = rad(g, CX, CY - 80, 60, 1200, [[0, '#7A2A1E'], [0.55, '#3A0E12'], [1, '#12040A']]); g.fillRect(-200, -200, 1480, 2320);
@@ -61,8 +61,8 @@ export function stomachBoard(g, u, o = {}) { const mode = o.mode || 'ball', cam 
   for (let r2 = 0; r2 < 2; r2++) for (let i = 0; i < 7; i++) { const x = -330 + i * 110, y = r2 * 150 + 40 * sin(i * 1.3 + u * 1.2); g.beginPath(); g.ellipse(x, y, 90, 62, 0.4 * sin(i), 0, 7); g.fillStyle = rad(g, x - 20, y - 20, 8, 110, [[0, '#F7B0A6'], [1, '#B0505A']]); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke(); g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 5; g.beginPath(); g.ellipse(x - 14, y - 16, 44, 22, 0.4 * sin(i), PI * 1.1, PI * 1.7); g.stroke(); }
   g.restore();
   // THE STOMACH (depth 0.7): churning wall, acid inside, contents by mode
-  const churn = sin(u * 2 * PI * 0.55), sz = 1 + 0.22 * cam, squeeze = mode === 'blocked' ? 0.04 * sin(u * 2 * PI * 1.1) : 0.025 * churn;
-  g.save(); g.translate(CX + 10, CY - 20); g.scale(sz * (1 - squeeze), sz * (1 + squeeze));
+  const churn = sin(u * 2 * PI * 0.55), sz = 1.22 + 0.2 * cam, squeeze = mode === 'blocked' ? 0.04 * sin(u * 2 * PI * 1.1) : 0.025 * churn;
+  g.save(); g.translate(CX - 40, CY - 40); g.scale(sz * (1 - squeeze), sz * (1 + squeeze));
   // the gullet in, the exit out (tubes behind the stomach wall)
   const tube = (K, w, col) => { const P = spline(K, 40); strokeP(g, P, w + 16, INK); strokeP(g, P, w, col); strokeP(g, P.map((p) => [p[0] - w * 0.2, p[1] - w * 0.15]), w * 0.18, 'rgba(255,255,255,0.3)'); };
   tube(GULLET, 92, '#E88A8A'); tube(EXIT, 84, '#E89A90');
@@ -77,7 +77,7 @@ export function stomachBoard(g, u, o = {}) { const mode = o.mode || 'ball', cam 
   g.fillStyle = lin(g, 0, lev - 20, 0, 320, [[0, 'rgba(200,240,90,0.85)'], [1, 'rgba(110,170,40,0.95)']]); g.fill(); g.strokeStyle = 'rgba(240,255,180,0.9)'; g.lineWidth = 6; g.beginPath(); for (let x = -400; x <= 400; x += 10) (x === -400 ? g.moveTo(x, wv(x)) : g.lineTo(x, wv(x))); g.stroke();
   for (let i = 0; i < 16; i++) { const ph = fr(u * (0.4 + 0.3 * rnd(i)) + rnd(i + 3)), x = -260 + 520 * rnd(i + 7) + 12 * sin(u * 3 + i), y = 280 - (280 - lev) * ph; g.strokeStyle = `rgba(240,255,190,${0.8 * (1 - ph)})`; g.lineWidth = 3; g.beginPath(); g.arc(x, y, 5 + 7 * rnd(i), 0, 7); g.stroke(); }
   // contents
-  if (mode === 'ball') { const r = 190 + 6 * sin(u * 2.1), bx = -10 + 22 * churn, by = 40 + 10 * sin(u * 1.7); gumBall(g, bx, by, r, u, { wob: 1, rot: 0.15 * churn });
+  if (mode === 'ball') { const r = 175 + 6 * sin(u * 2.1), bx = -60 + 22 * churn, by = 70 + 10 * sin(u * 1.7); gumBall(g, bx, by, r, u, { wob: 1, rot: 0.15 * churn });
     for (let i = 0; i < 6; i++) { const a = u * 1.6 + i, rr2 = r + 40 + 20 * sin(u * 3 + i); g.fillStyle = `rgba(230,255,150,${0.5 + 0.3 * sin(u * 5 + i)})`; g.beginPath(); g.arc(bx + cos(a) * rr2, by + sin(a) * rr2 * 0.7, 6, 0, 7); g.fill(); } }   // acid drops sliding off it
   if (mode === 'stick') {   // pieces drop in from the gullet, acid splashes them (they stay whole: sizzle, no shrink), then they drift together and glue
     const N = 9, gather = ss((u - (o.glueAt ?? 2.2)) / 1.4), C = [0, 60];
@@ -87,14 +87,14 @@ export function stomachBoard(g, u, o = {}) { const mode = o.mode || 'ball', cam 
     if (gather > 0.05) { g.strokeStyle = `rgba(255,150,190,${0.8 * gather})`; g.lineWidth = 6; for (let i = 0; i < N; i++) { const a = i * 2.4, b2 = (i + 3) * 2.4; g.beginPath(); g.moveTo(C[0] + cos(a) * 70 * (1 - gather * 0.6), C[1] + sin(a) * 50 * (1 - gather * 0.6)); g.quadraticCurveTo(C[0], C[1] + 40 * sin(u * 4 + i), C[0] + cos(b2) * 70 * (1 - gather * 0.6), C[1] + sin(b2) * 50 * (1 - gather * 0.6)); g.stroke(); } }   // stretchy gum strings
     if (gather > 0.6) gumBall(g, C[0], C[1], 40 + 120 * ss((gather - 0.6) / 0.4), u, { wob: 1 });
     for (let i = 0; i < 7; i++) { const t0 = 0.5 + i * 0.35, ph = cl((u - t0) / 0.6); if (ph <= 0 || ph >= 1) continue; const x = -200 + 400 * rnd(i + 20), y = -260 + 300 * ph; g.fillStyle = `rgba(220,255,120,${1 - ph})`; g.beginPath(); g.ellipse(x, y, 9, 14, 0, 0, 7); g.fill(); } }   // acid drips
-  if (mode === 'blocked') { const bx = 200, by = 150; // the ball wedged in the exit; food bits pile against it, bounce back
-    for (let i = 0; i < 14; i++) { const t0 = i * 0.13, k = cl((u - t0) / 0.7); if (k <= 0) continue; const tx = 90 - 46 * (i % 5) - 20 * floor(i / 5), ty = 40 + 44 * floor(i / 5) - 20 * (i % 2), x = lerp(-120, tx, back(k, 2)), y = lerp(-280, ty, back(k, 2));
+  if (mode === 'blocked') { const bx = 230, by = 150; // the ball wedged in the exit; food bits pile against it, bounce back
+    for (let i = 0; i < 14; i++) { const t0 = i * 0.13, k = cl((u - t0) / 0.7); if (k <= 0) continue; const tx = 70 - 50 * (i % 5) - 24 * floor(i / 5), ty = 90 + 46 * floor(i / 5) - 20 * (i % 2), x = lerp(-120, tx, back(k, 2)), y = lerp(-280, ty, back(k, 2));
       g.save(); g.translate(x, y); g.rotate(i + u * 0.5); g.fillStyle = ['#F2C46A', '#8ED46A', '#E8803A', '#F2E2B0', '#C8A0E8'][i % 5]; g.beginPath(); g.roundRect(-22, -16, 44, 32, 10); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke(); g.restore(); }
-    gumBall(g, bx + 4 * sin(u * 20) * cl(u), by, 150, u, { wob: 0.5, rot: 0.3 });
-    const p = 0.5 + 0.5 * sin(u * 2 * PI * 1.1); g.strokeStyle = `rgba(255,60,60,${0.5 + 0.4 * p})`; g.lineWidth = 12; g.beginPath(); g.arc(bx + 110, by + 110, 60 + 14 * p, 0, 7); g.stroke(); }   // the blocked exit pulses red
+    gumBall(g, bx + 4 * sin(u * 20) * cl(u), by, 130, u, { wob: 0.5, rot: 0.3 });
+    const p = 0.5 + 0.5 * sin(u * 2 * PI * 1.1); g.strokeStyle = `rgba(255,60,60,${0.5 + 0.4 * p})`; g.lineWidth = 12; g.beginPath(); g.arc(bx + 120, by - 10, 56 + 14 * p, 0, 7); g.stroke(); }   // the blocked exit pulses red
   g.restore();
   if (mode === 'one') {   // a single small piece slides down the gullet, through the stomach, out the exit and along the gut, easy, a calm green trail
-    const route = [...GULLET, [-40, -120], [80, 40], ...EXIT].map((p) => [p[0], p[1]]), k = ss(u / 2.0), P = spline(route, 80), n = floor(k * 79), pos = P[n], nx = P[min(79, n + 1)];
+    const route = [...GULLET, [20, -150], [180, 60], ...EXIT].map((p) => [p[0], p[1]]), k = ss(u / 2.0), P = spline(route, 80), n = floor(k * 79), pos = P[n], nx = P[min(79, n + 1)];
     g.strokeStyle = 'rgba(120,255,170,0.55)'; g.lineWidth = 16; g.setLineDash([2, 26]); g.beginPath(); P.slice(0, n + 1).forEach((p, i) => (i ? g.lineTo(...p) : g.moveTo(...p))); g.stroke(); g.setLineDash([]);
     glow(g, pos[0], pos[1], 120, 'rgba(120,255,170,0.8)', 0.6); gumPiece(g, pos[0], pos[1], 1.0, atan2(nx[1] - pos[1], nx[0] - pos[0]), '#FF8FB8'); }
   g.restore();

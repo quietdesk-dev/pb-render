@@ -1,0 +1,98 @@
+// kit/lib/short.js (Shorts library, 2026-11-25): the building blocks of a HYBRID D Short spec, pulled out of kit/wide/v3d195.js (untouched)
+// so a new Short = its timeline + picking sets, boards and transitions per line. A spec (kit/wide/v3l<id>.js) does:
+//   import { S0 } from '../lib/short.js';  const X = await S0('s194-swallowed-gum', ['bed_kid_a', 'er_kid_a']);
+//   X.w(1, 'forty')  X.L0(3)                    word / line times (letter estimates inside a line; throws if a word is missing = re-voice safe)
+//   X.place(ang, 'head', who, act, o, headM)    a person on a plate point at REAL size (head ~ headM metres); by: 'hip' puts the hip on a 3D seat
+//   X.KC(t0, keys)                              a keyed camera [[t, x, y, z], ...] (smootherstep, log-zoom), clamped inside the plate
+//   X.headZ(p, px)                              the zoom that makes person p's head `px` wide on screen (the 300-470 px rule)
+//   X.shot(ang, t0, t1, {people, cam, fore, label, so})   a plate scene;  X.board(fn, t0, t1, {o, cam, label, bg, tl0})   a full-screen board
+//   X.portal({t0, t1, at, fn, open})            the push INTO the body (an iris that grows from a world point) / back out (open: false)
+//   X.whip(t, {dx, dy, zoom}) / X.shake(t, amp, len) / X.roll(t0, t1, amt)   camera FX on the film picture (never on captions)
+//   X.caps({em, yAt})                           burned-in captions + the caption-band MASKS for subject_motion --short-v2 (in sound.masks)
+//   X.sf(t, name, gain)                         a code-made SFX at t;  X.done({music, beds})  -> the spec object for filmc
+// Transitions in a word: frame 0 = action already happening; ONE continuous move in the intro; then ONE flowing transition per new place:
+//   push into the body (portal) | match cut head-to-head (X.matchZ) | clock spin + match cut | whip-zoom into an object | frame in frame | pull-back reveal
+//   | the twist (music stops at t, X.sf(t,'lowhit'), a push-in). See kit/lib/SHORT-TEMPLATE.md.
+import { tl, wAt, P, SC, caps } from '../wide/v3lib.js';
+import { PL, loadPlates, regPlate, layer, pt, ppm, quad, contact, glow, onQuad, clockHands, PW, PH } from '../wide/v3cplates.js';
+import { ACTIONS, joints, CAST } from '../wide/people.js';
+import './acts.js';
+const { sin, cos, max, min, PI, abs, exp, hypot, tan, floor } = Math;
+export const cl = (x) => max(0, min(1, x)), ss = (x) => { const u = cl(x); return u * u * u * (u * (u * 6 - 15) + 10); }, lerp = (a, b, k) => a + (b - a) * k;
+export { P, SC, PL, layer, pt, ppm, quad, contact, glow, onQuad, clockHands, regPlate, ACTIONS, joints, CAST, PW, PH };
+export const INK = '#120e18';
+
+export async function S0(stub, angles) {
+  await loadPlates(angles); SC.n = 0;
+  const T = await tl(globalThis.V3_STUB || stub), X = { T, dur: T.dur, S: [], sfx: [], portals: [], whips: [], shakes: [], rolls: [], live: {}, K: {} };
+  X.L0 = (n) => T.lines[n - 1].t0; X.L1 = (n) => T.lines[n - 1].t1; X.w = (n, s, k) => wAt(T, n, s, k);
+  // ---------- projection of a 3D set point into a plate (meta.cam) -> [x, y, px per metre] ----------
+  X.proj = (ang, p) => { const c = PL[ang].meta.cam, P0 = c.pos, L = c.look, n = (v) => { const l = hypot(...v); return v.map((q) => q / l); }, cr = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+    const f = n([L[0] - P0[0], L[1] - P0[1], L[2] - P0[2]]), r = n(cr(f, [0, 1, 0])), u = cr(r, f), v = [p[0] - P0[0], p[1] - P0[1], p[2] - P0[2]], z = dot(v, f), th = tan((c.fov || 40) * PI / 360);
+    return [(dot(v, r) / (z * th * (PW / PH)) + 1) / 2 * PW, (1 - dot(v, u) / (z * th)) / 2 * PH, PH / 2 / (z * th)]; };
+  // ---------- people at real size ----------
+  // place(ang, key | [x,y,z] | [px,py,ppm], who, act0, o0, headM, f, {by: 'head' | 'hip'}): head on the point, or the HIP on it (a seat)
+  X.place = (ang, key, who, act0, o0 = {}, headM = 0.25, f = 1, opt = {}) => { let hx, hy, pp;
+    if (typeof key === 'string') { [hx, hy] = pt(ang, key); pp = ppm(ang, key); } else if (key.length === 3 && key[2] > 50) [hx, hy, pp] = key; else [hx, hy, pp] = X.proj(ang, key);
+    const cs = (CAST[who] || CAST.you).s || 1, s = headM * pp / (62 * 2.4 * cs), sc = s * cs * 2.4, J = joints(ACTIONS[act0](o0._t0 || 0, o0)), anchor = opt.by === 'hip' ? J.H : J.Hd;
+    const x = hx - anchor[0] * sc * f, y = hy - anchor[1] * sc, Hx = x + J.Hd[0] * sc * f, Hy = y + J.Hd[1] * sc, cx = x + lerp(J.S[0], J.H[0], 0.3) * sc * f, cy = y + lerp(J.S[1], J.H[1], 0.3) * sc;
+    return { x, y, s, f, sc, r: 31 * sc, hx: Hx, hy: Hy, chest: [cx, cy], belly: [x + J.H[0] * sc * f, y + lerp(J.S[1], J.H[1], 0.78) * sc], who }; };
+  // a world joint of a placed person at time t (for props drawn by the spec: a scope tube from his hands, a pile at his mouth)
+  X.jointAt = (p, act, t, o = {}, name = 'CF') => { const J = joints(ACTIONS[act](t, o)); return [p.x + J[name][0] * p.sc * p.f, p.y + J[name][1] * p.sc]; };
+  // ---------- cameras ----------
+  const CAMS = []; const clampC = (c) => { const hw = 540 / c.z, hh = 960 / c.z; return { x: min(max(c.x, hw), PW - hw), y: min(max(c.y, hh), PH - hh), z: c.z }; };
+  X.KC = (t0, keys, plate = true) => { const f0 = (tA) => { let i = 0; while (i + 1 < keys.length && tA >= keys[i + 1][0]) i++; const a = keys[i], b = keys[min(i + 1, keys.length - 1)]; if (a === b || tA <= a[0]) return { x: a[1], y: a[2], z: a[3] };
+      const u = (b[4] || ss)((tA - a[0]) / (b[0] - a[0])); return { x: lerp(a[1], b[1], u), y: lerp(a[2], b[2], u), z: exp(lerp(Math.log(a[3]), Math.log(b[3]), u)) }; };
+    const f = plate ? (tA) => clampC(f0(tA)) : f0; CAMS.push({ t0, f }); return (tl2) => f(t0 + tl2); };
+  X.camNow = (t) => { let c = CAMS[0]; for (const q of CAMS) if (t >= q.t0 && (c.t0 > t || q.t0 >= c.t0)) c = q; return c.f(t); };   // the latest camera that has started (order-free)
+  X.scr = (t, p) => { const c = X.camNow(t); return [(p[0] - c.x) * c.z + 540, (p[1] - c.y) * c.z + 960, c.z]; };
+  X.headZ = (p, px = 380) => px / (2 * p.r);                       // head width on screen = 2 r z
+  X.matchZ = (pA, zA, pB) => pA.r * zA / pB.r;                      // a match cut: the same head size after the cut
+  // ---------- scenes ----------
+  X.shot = (ang, t0, t1, o) => { X.S.push(SC(ang, t0, t1, () => ({ people: o.people || [], so: { part: o.label, ...(o.so || {}) }, fore: o.fore || [], beats: [[t0, t1, o.cam, o.label || ang]] }))); };
+  X.board = (fn, t0, t1, o = {}) => { const tl0 = o.tl0 ?? t0, cam = o.cam || X.KC(t0, [[t0, 540, 960, 1], [t1, 540, 960 + (o.drift ?? 30), o.push ?? 1.06]], false);
+    X.S.push(SC('board', t0, t1, () => ({ so: { bg: o.bg || '#000', diagram: o.diagram !== false, part: o.label, draw: (g, tl2) => fn(g, tl2 + (t0 - tl0), o.o || {}) }, beats: [[t0, t1, cam, o.label || fn.name]] }))); };
+  // a person spec for X.shot (wraps v3lib P): p = X.place(...), acts [[tAbs, act, o]], extra = {clipBelow, air, z, ...}
+  X.who = (id, p, acts, extra = {}) => ({ ...P(id, p.who, p.x, acts, { y: p.y, s: p.s, f: p.f, z: extra.z, touch: extra.touch ?? true }), air: extra.air ?? true, ...(extra.clipBelow != null ? { clipBelow: extra.clipBelow } : {}) });
+  // ---------- an offscreen board picture (portals, frame in frame, a screen in the set) ----------
+  const OC = new OffscreenCanvas(1080, 1920), og = OC.getContext('2d');
+  X.pic = (fn, u, o = {}) => { og.setTransform(1, 0, 0, 1, 0, 0); og.globalAlpha = 1; og.clearRect(0, 0, 1080, 1920); fn(og, u, o); return OC; };
+  // ---------- portals: the push INTO the body ----------
+  X.portal = (q) => X.portals.push(q);
+  const drawPortals = (g, t, log) => { for (const q of X.portals) { if (t < q.t0 || t >= q.t1) continue; const u = (t - q.t0) / (q.t1 - q.t0), k = q.open !== false ? ss(u) : 1 - ss(u), [x, y] = q.at(t), r = 30 + 2300 * k * k;
+    g.save(); g.beginPath(); g.arc(x, y, r, 0, 2 * PI); g.clip(); g.drawImage(q.fn(t), 0, 0); g.restore(); const ra = cl(min(u, 1 - u) / 0.12); g.save(); g.globalAlpha = ra; g.lineWidth = 14; g.strokeStyle = INK; g.beginPath(); g.arc(x, y, r, 0, 2 * PI); g.stroke();
+    g.lineWidth = 5; g.strokeStyle = 'rgba(255,240,220,0.9)'; g.beginPath(); g.arc(x, y, r + 8, 0, 2 * PI); g.stroke(); g.restore(); log.zt = 1; } };
+  // ---------- camera FX ----------
+  X.whip = (t, o = {}) => X.whips.push({ t, n: o.n || 6, dx: o.dx || 0, dy: o.dy || 0, zoom: o.zoom || 0 });
+  X.shake = (t, amp, len = 0.24) => X.shakes.push([t, amp, len]);
+  X.roll = (t0, t1, amt, hold = 0) => X.rolls.push([t0, t1, amt, hold]);
+  const fx = (t) => { const o = {}; for (const q of X.whips) { const d = abs(t - q.t); if (d < 0.14) { const a = 1 - d / 0.14; o.smear = { n: q.n, dx: q.dx * a, dy: q.dy * a, zoom: q.zoom * a }; } }
+    let roll = 0; for (const [t0, t1, amt, hold] of X.rolls) if (t >= t0 && t < t1 + hold) roll += amt * ss((t - t0) / (t1 - t0)); o.roll = roll;
+    let a = 0; for (const [t0, amp, len] of X.shakes) if (t >= t0 && t < t0 + len) a += amp * (1 - (t - t0) / len); o.shake = [a * sin(t * 97), a * cos(t * 83)]; return o; };
+  // ---------- captions + masks ----------
+  let CB = null, capY = () => 1400; const masks = [];
+  X.caps = (o = {}) => { capY = o.yAt || capY; CB = caps(T, { col: '#3CF08A', px: 80, ...o, yAt: capY }); };
+  const maskList = () => { const out = []; let cur = null; for (let t = 0; t < X.dur; t += 1 / 30) { const y = Math.round(capY(t)); if (!cur || cur[2] !== y - 115) { if (cur) cur[1] = +t.toFixed(2); cur = [+t.toFixed(2), 0, y - 115, y + 115]; out.push(cur); } } if (cur) cur[1] = +X.dur.toFixed(2); return out; };
+  // ---------- sound ----------
+  X.sf = (t, name, gain = -10) => X.sfx.push({ t: +max(0, t).toFixed(3), name, gain });
+  // ---------- post: portals, extra overlays (X.over), captions last ----------
+  X.over = [];
+  X.done = (o = {}) => { const post = (g, t, log) => { drawPortals(g, t, log); for (const f of X.over) f(g, t, log); if (CB) CB(g, max(t, 0.2), log); };
+    return { dur: X.dur, scenes: X.S, lines: [], fx, post, sound: { duration: X.dur, sfx: X.sfx, music: o.music || { t0: 0, t1: X.dur, gainRel: -18 }, beds: o.beds || [], masks: maskList() },
+      exempt: X.S.filter((s) => s.set === 'board').flatMap((s) => s.beats.map((b) => b.n)) }; };
+  return X;
+}
+
+// ---------- set-dressing helpers (2D, drawn in plate world px) ----------
+export function clockFace(g, c, r) { contact(g, c[0] + r * 0.12, c[1] + r * 0.16, r * 1.25, r * 1.25, 0.5); g.save(); g.fillStyle = '#22262E'; g.beginPath(); g.arc(c[0], c[1], r * 1.1, 0, 7); g.fill(); const fg2 = g.createRadialGradient(c[0] - r * 0.3, c[1] - r * 0.35, r * 0.1, c[0], c[1], r * 1.05); fg2.addColorStop(0, '#FFFFFF'); fg2.addColorStop(1, '#D6D2C6'); g.fillStyle = fg2;
+  g.beginPath(); g.arc(c[0], c[1], r, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.beginPath(); g.arc(c[0], c[1], r * 1.1, 0, 7); g.stroke(); g.restore(); }
+// the ER look around a head on the pillow (D): the IV drip beside it, the warm pool on the pillow vs a cool falloff, dust in the beam
+export function erLook(g, p, t, o = {}) { const ix = p.hx + (o.ivSide ?? 1) * 1.55 * p.r, top = p.hy - 5.2 * p.r, bag = [ix - 0.42 * p.r, top + 0.25 * p.r, 0.84 * p.r, 1.15 * p.r];
+  if (o.iv !== false) { g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 16; g.beginPath(); g.moveTo(ix, top); g.lineTo(ix, p.hy + 3 * p.r); g.stroke(); g.strokeStyle = '#C9CED6'; g.lineWidth = 9; g.stroke();
+    g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.moveTo(ix - 0.5 * p.r, top); g.lineTo(ix + 0.5 * p.r, top); g.stroke();
+    g.fillStyle = 'rgba(214,238,250,0.85)'; g.beginPath(); g.roundRect(...bag, 0.2 * p.r); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke(); g.fillStyle = 'rgba(150,200,235,0.8)'; g.beginPath(); g.roundRect(bag[0] + 6, bag[1] + bag[3] * 0.35, bag[2] - 12, bag[3] * 0.6, 0.15 * p.r); g.fill();
+    const dk = (t * 1.3) % 1; g.fillStyle = '#7FC4F0'; g.beginPath(); g.arc(ix, bag[1] + bag[3] + 0.08 * p.r + dk * 0.22 * p.r, 5, 0, 7); g.fill(); g.restore(); }
+  g.save(); g.globalCompositeOperation = 'multiply'; const cg = g.createRadialGradient(p.hx, p.hy - p.r, p.r * 2, p.hx, p.hy - p.r, p.r * 9); cg.addColorStop(0, 'rgba(255,255,255,0)'); cg.addColorStop(1, o.cool || 'rgba(70,110,170,0.5)'); g.fillStyle = cg; g.fillRect(0, 0, PW, PH); g.restore();
+  g.save(); g.globalCompositeOperation = 'multiply'; const wg = g.createRadialGradient(p.hx, p.hy, p.r * 0.5, p.hx, p.hy, p.r * 4.5); wg.addColorStop(0, 'rgba(255,214,160,0.9)'); wg.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = wg; g.fillRect(0, 0, PW, PH); g.restore();
+  glow(g, p.hx, p.hy - p.r * 0.4, p.r * 3.2, 'rgba(255,196,128,0.55)', 0.5); contact(g, p.hx + 6, p.hy + p.r * 0.75, p.r * 1.5, p.r * 0.55, 0.9);
+  for (let i = 0; i < 7; i++) { const ph = (t * 0.04 + i * 0.143) % 1, x = p.hx - 500 + 900 * ((i * 0.41) % 1) + 30 * sin(t * 0.5 + i), y = p.hy - 900 * ph; g.fillStyle = `rgba(200,225,255,${0.45 * sin(ph * PI)})`; g.beginPath(); g.arc(x, y, 3 + (i % 3), 0, 7); g.fill(); } }
