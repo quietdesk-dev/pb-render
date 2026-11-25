@@ -16,7 +16,7 @@ export default function spec() {
   //       shadow shapes with glowing eyes creep up the wall; a push to the tally marks -> a whip-zoom into the calendar =====
   const bd = 'bed_teen_b_dark', me = X.place(bd, 'lieHead', 'guyN', 'lieAwake', {}, 0.25, 1), zM = X.headZ(me, 420);
   const TALLY = [me.hx + 2.2 * me.r, me.hy - 3.2 * me.r];
-  const camA = X.KC(0, [[0, me.hx + 1.0 * me.r, me.hy - 0.6 * me.r, zM * 1.0], [tEleven + 0.4, me.hx + 1.4 * me.r, me.hy - 1.4 * me.r, zM * 0.9], [tSee, me.hx + 1.6 * me.r, me.hy - 1.8 * me.r, zM * 0.86], [L0(2) - 0.3, TALLY[0], TALLY[1] + 60, zM * 1.0], [L0(2), TALLY[0], TALLY[1], zM * 2.2]]);
+  const camA = X.KC(0, [[0, me.hx + 0.3 * me.r, me.hy - 0.5 * me.r, zM * 1.0], [tEleven + 0.4, me.hx + 1.0 * me.r, me.hy - 1.3 * me.r, zM * 0.9], [tSee, me.hx + 1.6 * me.r, me.hy - 1.8 * me.r, zM * 0.86], [L0(2) - 0.3, TALLY[0], TALLY[1] + 60, zM * 1.0], [L0(2), TALLY[0], TALLY[1], zM * 2.2]]);
   const wall = (g, tl, v, t) => { // the tally marks (scratched on one by one on "eleven days")
     for (let i = 0; i < 11; i++) { const k = cl((t - tEleven + 0.2 - i * 0.07) / 0.1); if (k <= 0) continue; const x = TALLY[0] - 260 + i * 46 + (i % 5 === 4 ? -180 : 0), y = TALLY[1]; g.save(); g.lineCap = 'round'; g.strokeStyle = 'rgba(255,240,210,0.85)'; g.lineWidth = 12;
       g.beginPath(); if (i % 5 === 4) { g.moveTo(x - 10, y + 60); g.lineTo(lerp(x - 10, x + 200, k), lerp(y + 60, y - 60, k)); } else { g.moveTo(x, y - 70); g.lineTo(x, lerp(y - 70, y + 70, k)); } g.stroke(); g.restore(); }
@@ -33,7 +33,7 @@ export default function spec() {
     cam: X.KC(L0(2), [[L0(2), 460, 860, 1.12], [t3 - 0.3, 640, 1180, 1.18], [t3 + 0.2, 470, 840, 1.12], [t4 - 0.3, 640, 1200, 1.2], [t4 + 0.2, 480, 860, 1.12], [L0(5), 650, 1230, 1.22]], false) });
   // ===== C. line 5: a night street: the street sign bends into a waving person =====
   X.whip(L0(5), { dx: 130 });
-  X.board(B.signBoard, L0(5), L0(6), { o: { morphAt: tSign - L0(5) }, label: 'C the street sign becomes a person', bg: '#0A0E24' });
+  X.board(B.signBoard, L0(5), L0(6), { o: { morphAt: w(5, 'person') - L0(5) - 0.8 }, label: 'C the street sign becomes a person', bg: '#0A0E24' });
   // ===== D. line 6: he thinks he's a famous football player: stadium lights, flashes, a helmet, a spike =====
   X.whip(L0(6), { zoom: 0.18 });
   X.board(B.footballBoard, L0(6), t11, { o: { shirt: SHIRT }, label: 'D the football player', bg: '#0A1030' });
