@@ -68,14 +68,33 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install ffmpeg + fonts (Arial / Arial Black via ttf-mscorefonts-installer, EULA accepted non-interactively)
+      # ffmpeg 9.0 like the laptop (gyan 9.0.x). Ubuntu's apt ffmpeg 6.1 only TAGS the JPEG frames' BT.601 colours as BT.709 in the mixer
+      # (no conversion), which shifted saturated reds (MAX stamp G +21) in the first cloud test. 9.x converts, like local.
+      - name: Cache ffmpeg 9.0
+        id: ffcache
+        uses: actions/cache@v4
+        with:
+          path: ~/ffmpeg
+          key: ffmpeg-btbn-n9.0-linux64-gpl-v1
+
+      - name: Get ffmpeg 9.0 (BtbN static build)
+        if: steps.ffcache.outputs.cache-hit != 'true'
         run: |
           set -euo pipefail
+          mkdir -p ~/ffmpeg
+          curl -sSL -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.0-latest-linux64-gpl-9.0.tar.xz
+          tar -xJf /tmp/ff.tar.xz -C ~/ffmpeg --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+          rm /tmp/ff.tar.xz
+
+      - name: Install fonts (Arial / Arial Black via ttf-mscorefonts-installer, EULA accepted non-interactively)
+        run: |
+          set -euo pipefail
+          echo "$HOME/ffmpeg" >> "$GITHUB_PATH"
+          "$HOME/ffmpeg/ffmpeg" -version | head -1
           echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
           sudo apt-get update -qq
-          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg ttf-mscorefonts-installer fontconfig > /dev/null
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ttf-mscorefonts-installer fontconfig > /dev/null
           sudo fc-cache -f > /dev/null
-          ffmpeg -version | head -1
           for f in "Arial Black" "Arial"; do
             m=$(fc-match "$f" --format '%{family}')
             echo "fc-match $f -> $m"
@@ -94,6 +113,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p out
+          echo "ffmpeg: $(command -v ffmpeg) $(ffmpeg -version | head -1)" | tee out/tools.txt
           T0=$(date +%s)
           node kit/wide/filmc.mjs --spec "$SPEC" --plates "$PLATES" --portrait 1 --v3 1 --ep "$EP" --stub "$STUB" --ffthreads 2 --out "out/silent.mp4" 2>&1 | tee out/render.log
           T1=$(date +%s)
