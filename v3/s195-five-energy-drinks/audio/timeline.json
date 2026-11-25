@@ -1,0 +1,98 @@
+{
+ "s195_001": {
+  "start": 0.0,
+  "end": 5.16,
+  "onsets": [],
+  "text": "This guy drank five energy drinks in an hour. Now he's in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s195_002": {
+  "start": 5.322,
+  "end": 8.255,
+  "onsets": [],
+  "text": "He had a big test in the morning, so he kept chugging them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s195_003": {
+  "start": 8.255,
+  "end": 9.884,
+  "onsets": [],
+  "text": "That's like fifteen cups of coffee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s195_004": {
+  "start": 10.164,
+  "end": 13.487,
+  "onsets": [],
+  "text": "At minute twenty, his heart starts pounding. His hands shake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s195_005": {
+  "start": 14.013,
+  "end": 15.745,
+  "onsets": [],
+  "text": "Minute forty. This is where it gets bad.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s195_006": {
+  "start": 15.745,
+  "end": 17.837,
+  "onsets": [],
+  "text": "His heart starts beating all wrong.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s195_007": {
+  "start": 17.837,
+  "end": 22.244,
+  "onsets": [],
+  "text": "Then his whole body starts shaking, and he can't stop it. That's a seizure.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s195_008": {
+  "start": 22.465,
+  "end": 27.906,
+  "onsets": [],
+  "text": "Doctors say four cups of coffee is the most you should have in a day. This guy drank like an elephant.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ }
+}

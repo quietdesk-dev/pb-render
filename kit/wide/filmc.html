@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// route A hybrid (2026-11-25): film.html + the v3c acts, then a frame wrapper for whole-picture camera FX the engine has no hook for:
+//   sp.fx(t) -> { roll (rad), shake [dx, dy] px, smear { n, dx, dy, zoom } }  (applied to the film picture only)
+//   sp.post(g, t, log)  -> captions / HUD drawn after, never rolled or smeared
+try {
+  const q = new URLSearchParams(location.search);
+  await import('/kit/wide/acts11.js'); await import('/kit/wide/p11sets.js');
+  const ep = q.get('ep');
+  if (q.get('v3')) { if (q.get('stub')) globalThis.V3_STUB = q.get('stub'); await import('/kit/wide/v3acts.js'); await import('/kit/wide/v3sets.js'); }
+  if (ep && ep !== 'p11') { await import('/kit/wide/acts' + ep.slice(1) + '.js'); await import('/kit/wide/' + ep + 'sets.js'); }
+  await import('/kit/wide/v3cacts.js');
+  const { loadClips } = await import('/kit/wide/people.js'); await loadClips();
+  const { makeFilm, setFrame } = await import('/kit/wide/film.js');
+  setFrame(1080, 1920); window.PORTRAIT = true; const W = 1080, H = 1920;
+  const mod = await import('/kit/wide/' + q.get('spec') + '.js?v=' + Date.now());
+  const sp = mod.default(); window.SOUND = sp.sound || null; window.EXEMPT = sp.exempt || null; const film = makeFilm(sp);
+  const c = document.getElementById('c'), g = c.getContext('2d');
+  await document.fonts.load('900 30px "Arial Black", Arial');
+  window.FPS = +(q.get('fps') || 30); window.TOTAL_FRAMES = Math.round(film.dur * window.FPS); window.DUR = film.dur; window.BEATS = film.beats;
+  window.SCENES = film.scenes.map((s) => ({ set: s.set, t0: s.t0, t1: s.t1, trans: s.trans || 'cut', n0: s.n0, n1: s.n1 }));
+  const BUF = new OffscreenCanvas(W, H), bg = BUF.getContext('2d');
+  window.renderAt = (t) => { g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';
+    const log = { fails: [], acts: [], heads: [], gb: [], gx: [], hud: [], bodies: [], tf: [], lo: [], fh: [], cab: [], tagb: [], sit: [] };
+    const fx = (sp.fx && sp.fx(t)) || {}, roll = fx.roll || 0, sh = fx.shake || [0, 0];
+    if (roll || sh[0] || sh[1]) { const k = 1 + Math.abs(Math.sin(roll)) * 1.8; g.translate(W / 2 + sh[0], H / 2 + sh[1]); g.rotate(roll); g.scale(k, k); g.translate(-W / 2, -H / 2); }
+    film.frame(g, t, log); g.setTransform(1, 0, 0, 1, 0, 0);
+    const sm = fx.smear; if (sm && sm.n > 0) {   // a whip: the frame + fading copies along the move (motion smear), one buffer
+      bg.setTransform(1, 0, 0, 1, 0, 0); bg.globalAlpha = 1; bg.clearRect(0, 0, W, H); bg.drawImage(c, 0, 0);
+      for (let i = 1; i <= sm.n; i++) { const k = i / sm.n; g.save(); g.globalAlpha = 0.42 * (1 - k * 0.7); if (sm.zoom) { const z = 1 + sm.zoom * k; g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); } g.drawImage(BUF, -(sm.dx || 0) * k, -(sm.dy || 0) * k); g.restore(); } }
+    if (sp.post) sp.post(g, t, log);
+    return log; };
+  window.renderFrame = (i) => window.renderAt(i / window.FPS);
+  window.READY = true;
+} catch (e) { window.BOOT_ERROR = String(e && e.stack || e); }
+</script></body></html>

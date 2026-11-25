@@ -1,0 +1,131 @@
+name: render
+# One Short: filmc.mjs silent render -> --sound plan -> mixer (SFX + music + loudnorm) -> mp4 artifact (kept 3 days).
+# Run: gh workflow run render.yml -f spec=v3c195 -f stub=s195-five-energy-drinks -f plates=plates -f out_name="My Title"
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "spec file in kit/wide without .js (e.g. v3c195)"
+        required: true
+        default: v3c195
+      stub:
+        description: "folder in v3/ with audio/_take.wav + audio/timeline.json"
+        required: true
+        default: s195-five-energy-drinks
+      plates:
+        description: "plate set folder in plates/ (e.g. plates, plates_d)"
+        required: true
+        default: plates
+      out_name:
+        description: "final mp4 name without .mp4 (= the Short's title)"
+        required: true
+        default: cloud-test
+      mixer:
+        description: "mixer script in kit/wide"
+        required: false
+        default: v3cmix.py
+      ep:
+        description: "engine --ep value"
+        required: false
+        default: p05
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      SPEC: ${{ inputs.spec }}
+      STUB: ${{ inputs.stub }}
+      PLATES: ${{ inputs.plates }}
+      OUT_NAME: ${{ inputs.out_name }}
+      MIXER: ${{ inputs.mixer }}
+      EP: ${{ inputs.ep }}
+      PB_BROWSER_CHANNEL: chromium
+      PB_PLATES_BASE: ${{ github.workspace }}/plates
+      PB_PLAYWRIGHT: ${{ github.workspace }}/node_modules/playwright/index.mjs
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - name: Check inputs
+        run: |
+          set -euo pipefail
+          for p in "kit/wide/$SPEC.js" "kit/wide/$MIXER" "v3/$STUB/audio/timeline.json" "plates/$PLATES"; do
+            [ -e "$p" ] || { echo "::error::missing $p"; exit 1; }
+          done
+          case "$OUT_NAME" in */*|*\\*) echo "::error::out_name may not contain slashes"; exit 1;; esac
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg + fonts (Arial / Arial Black via ttf-mscorefonts-installer, EULA accepted non-interactively)
+        run: |
+          set -euo pipefail
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg ttf-mscorefonts-installer fontconfig > /dev/null
+          sudo fc-cache -f > /dev/null
+          ffmpeg -version | head -1
+          for f in "Arial Black" "Arial"; do
+            m=$(fc-match "$f" --format '%{family}')
+            echo "fc-match $f -> $m"
+            case "$m" in "$f"*) ;; *) echo "::error::font $f falls back to $m"; exit 1;; esac
+          done
+
+      - name: Install numpy + Playwright
+        run: |
+          set -euo pipefail
+          pip install -q numpy==2.5.4
+          npm install --no-audit --no-fund --silent
+          npx playwright install --with-deps chromium > /dev/null
+          npx playwright --version
+
+      - name: Render (silent)
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          T0=$(date +%s)
+          node kit/wide/filmc.mjs --spec "$SPEC" --plates "$PLATES" --portrait 1 --v3 1 --ep "$EP" --stub "$STUB" --ffthreads 2 --out "out/silent.mp4" 2>&1 | tee out/render.log
+          T1=$(date +%s)
+          echo "RENDER_SECONDS=$((T1 - T0))" | tee -a out/render.log
+          echo "### Render: $((T1 - T0)) s wall" >> "$GITHUB_STEP_SUMMARY"
+          if grep -qE '^\[pageerror\]|BOOT ERROR' out/render.log; then echo "::error::page error during render"; exit 1; fi
+          [ -s out/silent.mp4 ] || { echo "::error::no silent.mp4"; exit 1; }
+
+      - name: Sound plan
+        run: |
+          set -euo pipefail
+          node kit/wide/filmc.mjs --spec "$SPEC" --plates "$PLATES" --portrait 1 --v3 1 --ep "$EP" --stub "$STUB" --sound out/sound.json 2>&1 | tee out/sound.log
+          if grep -qE '^\[pageerror\]|BOOT ERROR' out/sound.log; then echo "::error::page error"; exit 1; fi
+          [ -s out/sound.json ]
+
+      - name: Mix + mux
+        run: |
+          set -euo pipefail
+          python -X utf8 -I "kit/wide/$MIXER" "v3/$STUB" out/sound.json out/silent.mp4 "out/$OUT_NAME.mp4" 2>&1 | tee out/mix.log
+          [ -s "out/$OUT_NAME.mp4" ]
+
+      - name: Loudness + file check
+        run: |
+          set -euo pipefail
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,sample_rate,channels -show_entries format=duration -of compact "out/$OUT_NAME.mp4" | tee out/probe.txt
+          ffmpeg -nostats -v info -i "out/$OUT_NAME.mp4" -af ebur128=peak=true -f null - 2>&1 | sed -n '/Summary:/,$p' | tee out/loudness.txt
+          { echo '### Mix'; tail -2 out/mix.log; echo; echo '```'; cat out/probe.txt out/loudness.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          rm -f out/silent.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: render-${{ inputs.spec }}-${{ github.run_id }}
+          path: out/
+          retention-days: 3
+          if-no-files-found: error
