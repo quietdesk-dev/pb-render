@@ -77,7 +77,7 @@ function erRoom(K, o = {}) {
   const bl = o.blanket || '#6E9BD8';
   const blanketM = [box(1.04, 0.06, 1.62, mat('#ffffff', { map: o.stars ? starTex(K, bl, '#FFE58A') : noiseTex(K, bl, 0.05, [2, 2]) }), 0, 0.73, -1.27), blob(K, 0.34, 0.1, 0.8, bl, 0, 0.77, -1.38), blob(K, 0.13, 0.07, 0.1, bl, -0.13, 0.79, -0.66), blob(K, 0.13, 0.07, 0.1, bl, 0.13, 0.79, -0.66), box(1.06, 0.1, 0.22, mat('#F2F5F8'), 0, 0.79, -2.03)];
   const rails = [box(0.03, 0.05, 0.9, steel, 0.55, 0.95, -1.95), box(0.03, 0.05, 0.9, steel, 0.55, 0.83, -1.95), ...[-2.35, -1.55].map((z) => cyl(0.012, 0.012, 0.22, steel, 0.55, 0.86, z)), box(1.1, 0.62, 0.07, bedM, 0, 0.74, -0.45), box(1.16, 0.06, 0.09, steel, 0, 1.06, -0.45)];
-  const warm = o.day ? 11 : 16;
+  const warm = o.day ? 7.5 : 16;
   const lights = [light(K, 'spot', '#FFC27A', warm, [0.15, 2.9, -1.9], { at: [0, 0.75, -2.2], angle: 0.42, pen: 0.55, dist: 6, shadow: true }), light(K, 'point', '#FFB060', 0.5, [0, 2.1, -2.7], { dist: 2.5 }), light(K, 'dir', o.day ? '#FFF0D8' : '#7FB2FF', o.day ? 1.6 : 1.2, [-3.5, 2.8, -3.6], { at: [0.5, 0.6, -1.5] }), light(K, 'point', '#3CF08A', 1.4, [-0.72, 1.26, -2.3], { dist: 1.6 })];
   return { B: [...B, ...bedBack, ...lights], bedBody, blanketM, rails };
 }
@@ -87,9 +87,9 @@ const ER_PTS = { head: [0, 0.92, -2.32], chest: [0, 0.85, -1.85], belly: [0, 0.8
 const ER_Q = { monitor: [[-0.98, 1.44, -2.44], [-0.46, 1.44, -2.44], [-0.46, 1.08, -2.44], [-0.98, 1.08, -2.44]] };
 // a = three-quarter (head big on the pillow, monitor beside; the blanket + rails are cut layers over the head: D's er_c);
 // b = the doctor's side: the bed + blanket in FRONT of a doctor standing on the far side (his legs hidden by the bed), head on the pillow to the right
-const erA = (o) => (K) => { const R = erRoom(K, o); return { stage: erStage(o), layers: ['blanket', 'rails'], add: [...R.B, ...R.bedBody, grp(K.THREE, 'blanket', R.blanketM), grp(K.THREE, 'rails', R.rails)], cam: { pos: [1.3, 1.5, -0.6], look: [-0.2, 1.38, -2.6], fov: 50 }, focus: 2.15, exposure: o.day ? 0.9 : 0.82, points: ER_PTS, quads: ER_Q, notes: 'ER three-quarter: head on the pillow, monitor beside, clock above' }; };
-const erB = (o) => (K) => { const R = erRoom(K, o); return { stage: erStage(o), layers: ['mid'], add: [...R.B, grp(K.THREE, 'mid', R.bedBody, R.blanketM, R.rails)], cam: { pos: [1.75, 1.5, 0.05], look: [-0.45, 1.12, -2.1], fov: 48 }, focus: 2.9, exposure: o.day ? 0.92 : 0.84, points: ER_PTS, quads: ER_Q, notes: 'ER doctor side: a doctor (point doc) behind the bed (mid layer), the patient head on the pillow' }; };
-const ER_KID = { wall: '#A6CFC4', curtain: '#E7A26E', curtain2: '#F2C46A', blanket: '#7FC4E8', stars: 1, day: 1, accent: '#FFE7B8', trim: '#5C9A8A', toy: '#C98A4A', balloon: '#FF6F8A' };
+const erA = (o) => (K) => { const R = erRoom(K, o); return { stage: erStage(o), layers: ['blanket', 'rails'], add: [...R.B, ...R.bedBody, grp(K.THREE, 'blanket', R.blanketM), grp(K.THREE, 'rails', R.rails)], cam: { pos: [1.3, 1.5, -0.6], look: [-0.2, 1.38, -2.6], fov: 50 }, focus: 2.15, exposure: o.day ? 0.8 : 0.82, points: ER_PTS, quads: ER_Q, notes: 'ER three-quarter: head on the pillow, monitor beside, clock above' }; };
+const erB = (o) => (K) => { const R = erRoom(K, o); return { stage: erStage(o), layers: ['mid'], add: [...R.B, grp(K.THREE, 'mid', R.bedBody, R.blanketM, R.rails)], cam: { pos: [2.05, 1.55, 0.55], look: [-0.42, 1.18, -2.05], fov: 46 }, focus: 3.4, exposure: o.day ? 0.92 : 0.84, points: ER_PTS, quads: ER_Q, notes: 'ER doctor side: a doctor (point doc) behind the bed (mid layer), the patient head on the pillow' }; };
+const ER_KID = { wall: '#A6CFC4', curtain: '#E89A7A', curtain2: '#E8B88A', blanket: '#7FC4E8', stars: 1, day: 1, accent: '#FFE7B8', trim: '#5C9A8A', toy: '#C98A4A', balloon: '#FF6F8A' };
 const ER_ADULT = { wall: '#8FA7C8', curtain: '#6C7FB8', curtain2: '#8A9AD0', blanket: '#5FAF9A', trim: '#4F6A8E', accent: '#E8F0FF' };
 
 // ================= THE BEDROOM (kid or teen; lit or dark): sit on the bed edge (a) or lie awake in bed (b) =================
@@ -102,11 +102,13 @@ function bedroom(K, o = {}) {
   B.push(box(8, 3.0, 0.15, wallM, 0, 1.5, -2.3), box(0.15, 3.0, 8, wallM, -2.3, 1.5, 0), box(0.15, 3.0, 8, wallM, 2.3, 1.5, 0), box(8, 0.12, 8, mat(kid ? '#F2EEE6' : '#3E3456'), 0, 3.0, 0), box(8, 0.12, 0.04, mat(kid ? '#F2EEE6' : '#2E2A44'), 0, 0.06, -2.22));
   // a rug
   B.push(cyl(1.05, 1.05, 0.012, mat('#ffffff', { map: kid ? starTex(K, '#3F7FC4', '#FFE58A', [3, 3]) : noiseTex(K, '#8A3F4E', 0.08, [3, 3]) }), 0.2, 0.007, -0.6, 40));
-  B.push(...backWindow(K, 0.75, 1.75, -2.21, 1.1, 0.95, { day: lit, curtain: kid ? '#F2D35A' : '#B65A5A', frame: kid ? '#FFFFFF' : '#E0D8EE' }));
+  B.push(...backWindow(K, 0.55, 1.6, -2.21, 1.0, 0.9, { day: lit, curtain: kid ? '#F2D35A' : '#B65A5A', frame: kid ? '#FFFFFF' : '#E0D8EE' }));
+  // a cork board with pinned drawings / photos just left of the head (the area the camera sees around the subject)
+  B.push(box(0.62, 0.46, 0.03, mat('#C89A62'), -0.95, 1.38, -2.2)); { const r2 = rng(kid ? 3 : 8); for (let i = 0; i < 6; i++) B.push(box(0.13 + r2() * 0.06, 0.1 + r2() * 0.06, 0.01, mat(['#FFFFFF', '#FFE58A', '#9FD8FF', '#FF9AC2', '#B8F0A0', '#FFFFFF'][i]), -1.16 + (i % 3) * 0.2, 1.47 - Math.floor(i / 3) * 0.19, -2.18)); }
   B.push(...wallClock(K, -0.55, 2.2, -2.2, 0.16));
   if (kid) {   // posters (a rocket, a dinosaur shape, a planet), a toy shelf with blocks + a ball, a robot
     B.push(K.plane(0.42, 0.58, mat('#ffffff', { map: posterTex(K, '#1F2A60', (g, w, h) => { g.fillStyle = '#F2F2F2'; g.beginPath(); g.moveTo(w / 2, 22); g.quadraticCurveTo(w / 2 + 26, 70, w / 2 + 18, 120); g.lineTo(w / 2 - 18, 120); g.quadraticCurveTo(w / 2 - 26, 70, w / 2, 22); g.fill(); g.fillStyle = '#FF6F4A'; g.beginPath(); g.moveTo(w / 2 - 12, 122); g.lineTo(w / 2, 158); g.lineTo(w / 2 + 12, 122); g.fill(); g.fillStyle = '#FFE58A'; for (let i = 0; i < 9; i++) g.fillRect((i * 37) % w, (i * 53) % h, 3, 3); }) }), -1.5, 1.85, -2.21));
-    B.push(K.plane(0.5, 0.4, mat('#ffffff', { map: posterTex(K, '#9AD96A', (g, w, h) => { g.fillStyle = '#2E8B4E'; g.beginPath(); g.ellipse(w * 0.5, h * 0.6, 40, 22, 0, 0, 7); g.fill(); g.beginPath(); g.moveTo(w * 0.75, h * 0.55); g.quadraticCurveTo(w * 0.95, h * 0.2, w * 0.85, h * 0.12); g.lineWidth = 12; g.strokeStyle = '#2E8B4E'; g.stroke(); g.fillRect(w * 0.32, h * 0.66, 9, 30); g.fillRect(w * 0.58, h * 0.66, 9, 30); }) }), -0.85, 1.6, -2.21));
+    B.push(K.plane(0.5, 0.4, mat('#ffffff', { map: posterTex(K, '#9AD96A', (g, w, h) => { g.fillStyle = '#2E8B4E'; g.beginPath(); g.ellipse(w * 0.5, h * 0.6, 40, 22, 0, 0, 7); g.fill(); g.beginPath(); g.moveTo(w * 0.75, h * 0.55); g.quadraticCurveTo(w * 0.95, h * 0.2, w * 0.85, h * 0.12); g.lineWidth = 12; g.strokeStyle = '#2E8B4E'; g.stroke(); g.fillRect(w * 0.32, h * 0.66, 9, 30); g.fillRect(w * 0.58, h * 0.66, 9, 30); }) }), -1.6, 1.15, -2.21));
     B.push(box(0.8, 0.04, 0.25, mat('#FFFFFF'), 1.75, 1.25, -2.1)); for (let i = 0; i < 6; i++) B.push(box(0.09, 0.09, 0.09, mat(['#D84A3A', '#2F6FB8', '#E8C23A', '#2F9E5B', '#F28C28', '#9B59B6'][i]), 1.45 + i * 0.11, 1.32 + (i % 2) * 0.0, -2.1));
     B.push(K.sphere(0.12, mat('#E8503A'), 1.9, 0.12, -1.6), box(0.22, 0.3, 0.18, mat('#9AA6B8'), 1.6, 0.15, -1.9), box(0.16, 0.14, 0.14, mat('#B8C4D6'), 1.6, 0.37, -1.9), K.sphere(0.025, emis(K, '#4AE0FF', 2.2), 1.57, 0.39, -1.82), K.sphere(0.025, emis(K, '#4AE0FF', 2.2), 1.63, 0.39, -1.82));
   } else {   // a teen room: posters (abstract), a desk with a laptop on the right, string lights, a hoodie on the chair, a game controller
@@ -121,7 +123,7 @@ function bedroom(K, o = {}) {
   const bedBack = [box(0.08, 0.95, Dp + 0.06, mat(frameC), bx - L / 2 - 0.02, 0.48, bz), blob(K, 0.22, 0.09, 0.34, '#F4F0F8', bx - L / 2 + 0.28, 0.62, bz)];
   if (kid) bedBack.push(K.sphere(0.06, mat('#FFE58A'), bx - L / 2 - 0.02, 1.0, bz - 0.3), K.sphere(0.06, mat('#FF8A6A'), bx - L / 2 - 0.02, 1.0, bz + 0.3));
   const bedBody = [box(L, 0.3, Dp, mat(frameC), bx, 0.2, bz), box(L - 0.04, 0.18, Dp - 0.04, mat('#EEE8F2'), bx, 0.44, bz), box(0.06, 0.55, Dp + 0.06, mat(frameC), bx + L / 2 + 0.01, 0.3, bz)];
-  const blanket = [box(L * 0.72, 0.06, Dp + 0.02, mat('#ffffff', { map: kid ? starTex(K, bl, '#FFFFFF') : noiseTex(K, bl, 0.06, [2, 2]) }), bx + L * 0.12, 0.56, bz), blob(K, 0.75, 0.1, 0.36, bl, bx + 0.25, 0.6, bz), box(0.16, 0.08, Dp + 0.03, mat('#F2F0F6'), bx - L * 0.22, 0.59, bz)];
+  const blanket = [box(L * 0.72, 0.06, Dp + 0.02, mat('#ffffff', { map: kid ? starTex(K, bl, '#FFFFFF') : noiseTex(K, bl, 0.06, [2, 2]) }), bx + L * 0.12, 0.56, bz), blob(K, 0.75, 0.1, 0.36, bl, bx + 0.25, 0.6, bz), blob(K, 0.1, 0.05, Dp / 2 + 0.01, '#F2F0F6', bx - L * 0.22, 0.6, bz)];
   // the toy chest / nightstand in FRONT of the bed (mid layer): hides the hips + legs of someone sitting on the bed edge (angle a)
   const chestC = kid ? '#E8503A' : '#6A4A3A';
   const chest = [box(0.95, 0.56, 0.42, mat('#ffffff', { map: woodTex(K, kid ? '#D8603A' : '#7A5A40') }), -0.3, 0.28, -0.55), box(0.99, 0.05, 0.46, mat(chestC), -0.3, 0.58, -0.55)];
@@ -138,7 +140,7 @@ const bedStage = (o) => o.lit ? { mood: 'interiorWarm', fov: 46, fog: [6, 16], f
 const BED_PTS = { head: [-0.3, 1.14, -1.05], chest: [-0.3, 0.88, -1.05], belly: [-0.3, 0.7, -1.02], chestTop: [-0.3, 0.6, -0.55], chestL: [-0.62, 0.6, -0.5], chestR: [0.02, 0.6, -0.52], clock: [-0.55, 2.2, -2.18], clockR: [-0.37, 2.2, -2.18],
   lieHead: [-1.27, 0.7, -1.45], lieChest: [-0.9, 0.62, -1.45], lamp: [0.72, 0.85, -1.95], window: [0.75, 1.75, -2.2], floor: [-0.3, 0, -1.0] };
 const bedA = (o) => (K) => { const R = bedroom(K, o); return { stage: bedStage(o), layers: ['mid'], add: [...R.B, ...R.bedBack, ...R.bedBody, ...R.blanket, grp(K.THREE, 'mid', R.chest)], cam: { pos: [-0.15, 1.12, 1.7], look: [-0.25, 1.02, -1.2], fov: 46 }, focus: 2.75, exposure: o.lit ? 1.02 : 1.1, points: BED_PTS, quads: {}, notes: `bedroom ${o.theme} ${o.lit ? 'lit' : 'night'}: sitting on the bed edge behind the toy chest` }; };
-const bedB = (o) => (K) => { const R = bedroom(K, o); return { stage: bedStage(o), layers: ['blanket'], add: [...R.B, ...R.bedBack, ...R.bedBody, grp(K.THREE, 'blanket', R.blanket), ...R.chest], cam: { pos: [-0.35, 1.45, 0.25], look: [-1.0, 0.62, -1.5], fov: 50 }, focus: 1.95, exposure: o.lit ? 1.0 : 1.12, points: BED_PTS, quads: {}, notes: `bedroom ${o.theme} ${o.lit ? 'lit' : 'night'}: lying in bed, head on the pillow (lieHead), blanket layer` }; };
+const bedB = (o) => (K) => { const R = bedroom(K, o); return { stage: bedStage(o), layers: ['blanket'], add: [...R.B, ...R.bedBack, ...R.bedBody, grp(K.THREE, 'blanket', R.blanket), ...R.chest], cam: { pos: [-0.2, 1.5, 0.55], look: [-1.0, 0.66, -1.55], fov: 50 }, focus: 2.2, exposure: o.lit ? 1.0 : 1.12, points: BED_PTS, quads: {}, notes: `bedroom ${o.theme} ${o.lit ? 'lit' : 'night'}: lying in bed, head on the pillow (lieHead), blanket layer` }; };
 
 // ================= THE DINER: an eating-contest table (mid) with the contestants behind it =================
 function diner(K, o = {}) {
@@ -151,17 +153,19 @@ function diner(K, o = {}) {
   B.push(box(4.6, 0.95, 0.6, mat('#E8E2D6'), 0.2, 0.48, -2.55), box(4.7, 0.06, 0.7, mat('#C9CED6', { metalness: 0.5, roughness: 0.3 }), 0.2, 0.98, -2.55));
   for (let i = 0; i < 6; i++) { const x = -1.8 + i * 0.75; B.push(cyl(0.2, 0.2, 0.08, mat('#D8323C'), x, 0.72, -2.05, 24), cyl(0.03, 0.03, 0.68, mat('#C9CED6', { metalness: 0.6, roughness: 0.3 }), x, 0.36, -2.05)); }
   B.push(box(0.7, 0.45, 0.4, mat('#DDEEF2', { transparent: true, opacity: 0.7 }), 1.6, 1.25, -2.6)); for (let i = 0; i < 3; i++) B.push(cyl(0.12, 0.12, 0.06, mat(['#E8A040', '#C84A6A', '#F2D06A'][i]), 1.4 + i * 0.2, 1.1, -2.6, 20));
-  B.push(box(0.4, 0.5, 0.35, mat('#3A3F4A'), -1.3, 1.25, -2.65), box(0.2, 0.06, 0.2, mat('#C9CED6'), -1.3, 1.02, -2.5));
+  B.push(box(0.4, 0.5, 0.35, mat('#3A3F4A'), -2.1, 1.25, -2.65), box(0.2, 0.06, 0.2, mat('#C9CED6'), -1.3, 1.02, -2.5));
   // the neon sign over the counter + a banner (the place in the picture)
   B.push(K.plane(1.9, 0.42, new THREE.MeshBasicMaterial({ map: signTex(K, o.banner || 'HOT PEPPER CHALLENGE', '#1A1420', '#FFD24A', 1024, 220, 96) }), 0, 2.45, -3.1));
   B.push(fairy(K, -2.8, 2.8, 2.95, -3.08, 0.08, 26, ['#FF4A5A', '#FFD24A', '#4AE0FF']));
   for (const x of [-2.0, 2.0]) B.push(K.plane(0.9, 0.3, new THREE.MeshBasicMaterial({ map: signTex(K, x < 0 ? 'EAT' : 'OPEN', '#120E18', x < 0 ? '#FF5A6A' : '#4AE0FF', 256, 96, 64) }), x, 2.0, -3.1));
+  B.push(box(1.3, 0.75, 0.04, mat('#22262E'), -0.9, 1.75, -3.1)); for (let i = 0; i < 5; i++) B.push(box(0.9 - (i % 2) * 0.25, 0.05, 0.01, mat('#F2EDE4'), -1.0, 1.98 - i * 0.11, -3.07));   // a menu board (lines, no words)
+  B.push(...backWindow(K, 1.05, 1.75, -3.1, 1.1, 0.75, { sky: { top: '#0b1230', mid: '#3a2f6a', low: '#d06a5a' }, frame: '#C9CED6' }));
   // pendant lamps
   for (const x of [-1.4, 0, 1.4]) B.push(cyl(0.005, 0.005, 0.7, mat('#2B2F38'), x, 2.85, -1.2), K.cone(0.2, 0.18, mat('#D8323C'), x, 2.45, -1.2, 20).rotateX(Math.PI), K.sphere(0.06, emis(K, '#fff3c0', 2.6), x, 2.38, -1.2));
   // booths on the side walls (far)
   for (const s of [-1, 1]) B.push(box(0.6, 0.9, 1.3, mat('#D8323C'), s * 2.55, 0.45, -1.5), box(0.15, 0.6, 1.3, mat('#B02A33'), s * 2.82, 1.0, -1.5), box(0.8, 0.05, 1.0, mat('#F2EDE4'), s * 2.1, 0.78, -1.5));
   // MID: the contest table (long, in front of the contestants) + plates, peppers, milk, water, a timer
-  const T = [box(2.6, 0.06, 0.8, mat('#ffffff', { map: noiseTex(K, '#F2EEE6', 0.03) }), 0, 0.76, -0.55), box(2.62, 0.7, 0.04, mat('#ffffff', { map: checkTex(K, '#D8323C', '#F2EDE4', 8, [6, 1]) }), 0, 0.42, -0.16)];
+  const T = [box(2.6, 0.06, 0.8, mat('#ffffff', { map: checkTex(K, '#E8404A', '#F7F2EA', 8, [10, 3]) }), 0, 0.76, -0.55), box(2.62, 0.7, 0.04, mat('#ffffff', { map: checkTex(K, '#D8323C', '#F2EDE4', 8, [6, 1]) }), 0, 0.42, -0.16)];
   for (const sx of [-0.85, 0, 0.85]) { T.push(cyl(0.17, 0.15, 0.025, mat('#FFFFFF'), sx, 0.8, -0.5, 28), cyl(0.04, 0.035, 0.16, mat('#F7F7F2', { transparent: true, opacity: 0.85 }), sx + 0.3, 0.87, -0.62, 16), cyl(0.038, 0.033, 0.11, mat('#FFFFFF'), sx + 0.3, 0.86, -0.62, 16));
     if (sx) for (let k = 0; k < 2; k++) { const p = blob(K, 0.05, 0.035, 0.035, '#D8203A', sx - 0.04 + k * 0.08, 0.83, -0.48 + k * 0.03, 0.4); T.push(p, cyl(0.006, 0.008, 0.03, mat('#2E8B3E'), sx - 0.09 + k * 0.08, 0.84, -0.48 + k * 0.03).rotateZ(1.3)); } }
   T.push(box(0.22, 0.12, 0.12, mat('#2B2F38'), 1.15, 0.85, -0.75), box(0.18, 0.07, 0.01, emis(K, '#FF3A2A', 1.6), 1.15, 0.86, -0.688));
@@ -179,31 +183,34 @@ function camp(K, o = {}) {
   const { THREE, box, cyl, mat, ground } = K, B = [], night = !o.day;
   { const f = ground(40, 40, '#ffffff'); f.material = mat('#ffffff', { map: noiseTex(K, night ? '#3A4A36' : '#5A7A46', 0.1, [10, 10], 8) }); B.push(f); }
   const r = rng(31);
-  for (let i = 0; i < 34; i++) { const a = r() * Math.PI - Math.PI, d = 4 + r() * 12, x = Math.cos(a) * d * 1.3, z = -2 + Math.sin(a) * d; if (z > -2.5 && Math.abs(x) < 4) continue; const s = 0.8 + r() * 0.9;
+  for (let i = 0; i < 40; i++) { const a = r() * Math.PI - Math.PI, d = 6 + r() * 12, x = Math.cos(a) * d * 1.3, z = -2 + Math.sin(a) * d; if (z > -2.5 && Math.abs(x) < 4) continue; const s = 0.8 + r() * 0.9;
     B.push(K.cone(0.9 * s, 3.6 * s, mat(night ? ['#1E3A34', '#24433A', '#183028'][i % 3] : ['#2E6A4A', '#3A7A52', '#285E42'][i % 3], { flat: true }), x, 1.8 * s, z, 7), cyl(0.09 * s, 0.12 * s, 0.6 * s, mat('#4A3426'), x, 0.3 * s, z, 6)); }
+  if (night) { const sky = K.canvasTex(1024, 512, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#05081c'); gr.addColorStop(1, '#25305e'); g.fillStyle = gr; g.fillRect(0, 0, w, h); const q = rng(4); for (let i = 0; i < 260; i++) { g.fillStyle = `rgba(255,255,240,${0.3 + 0.7 * q()})`; g.fillRect(q() * w, q() * h * 0.85, 1 + q() * 2.2, 1 + q() * 2.2); } g.fillStyle = '#FFF3D0'; g.beginPath(); g.arc(w * 0.66, h * 0.22, 26, 0, 7); g.fill(); });
+    const sp = new THREE.Mesh(new THREE.PlaneGeometry(60, 30), new THREE.MeshBasicMaterial({ map: sky, fog: false })); sp.position.set(0, 12, -24); B.push(sp); }
   // rocks + grass tufts
   for (let i = 0; i < 14; i++) { const x = -3 + r() * 6, z = -3.2 + r() * 2.6; B.push(blob(K, 0.12 + r() * 0.18, 0.08 + r() * 0.1, 0.12 + r() * 0.15, night ? '#5A5E6A' : '#8A8E96', x, 0.04, z)); }
   // the tent (A-frame) behind-left, door open, a lantern glow inside
-  { const tc = o.tent || '#E8792E', tx = -0.9, tz = -2.3, w = 1.8, h = 1.3, d = 2.0, sh = new THREE.Shape(); sh.moveTo(-w / 2, 0); sh.lineTo(0, h); sh.lineTo(w / 2, 0); sh.lineTo(-w / 2, 0);
+  { const tc = o.tent || '#E8792E', tx = -1.35, tz = -3.0, w = 1.8, h = 1.3, d = 2.0, sh = new THREE.Shape(); sh.moveTo(-w / 2, 0); sh.lineTo(0, h); sh.lineTo(w / 2, 0); sh.lineTo(-w / 2, 0);
     const geo = new THREE.ExtrudeGeometry(sh, { depth: d, bevelEnabled: false }), m = new THREE.Mesh(geo, mat(tc)); m.position.set(tx, 0, tz - d / 2); m.castShadow = m.receiveShadow = true; B.push(m);
     const door = new THREE.Shape(); door.moveTo(-0.38, 0); door.lineTo(0, 0.95); door.lineTo(0.38, 0); door.lineTo(-0.38, 0); const dm = new THREE.Mesh(new THREE.ShapeGeometry(door), emis(K, '#3A1A10', night ? 0.8 : 0.1, { emissive: new THREE.Color(night ? '#FFB060' : '#2A1A10') })); dm.position.set(tx, 0.005, tz + d / 2 + 0.005); B.push(dm);
     B.push(cyl(0.015, 0.015, 1.45, mat('#5A606A'), tx, 0.72, tz + d / 2 + 0.05)); }
   // the campfire (center front), log seat behind it, gear: a backpack, a cooler, an orange hunter cap on the log, binoculars
-  const fire = [], fx = 0.15, fz = -0.55;
+  const fire = [], fx = 0.62, fz = -0.7;
   for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; fire.push(blob(K, 0.09, 0.07, 0.08, '#6A6E78', fx + Math.cos(a) * 0.3, 0.05, fz + Math.sin(a) * 0.3)); }
   for (let i = 0; i < 3; i++) fire.push(cyl(0.04, 0.05, 0.5, mat('#5A3A26'), fx, 0.08, fz).rotateZ(Math.PI / 2).rotateY(i * 1.05));
-  for (const [s, c, I] of [[1, '#FF7A1A', 2.6], [0.7, '#FFB02A', 3.0], [0.4, '#FFE58A', 3.4]]) fire.push(K.cone(0.16 * s + 0.02, 0.5 * s, emis(K, c, I), fx, 0.12 + 0.25 * s, fz, 8));
+  for (const [s, c, I, dx] of [[0.8, '#E8501A', 1.1, 0], [0.6, '#FF8A1A', 1.3, 0.06], [0.5, '#FF7A1A', 1.2, -0.07], [0.32, '#FFC84A', 1.5, 0.01]]) fire.push(K.cone(0.13 * s + 0.02, 0.45 * s, emis(K, c, I), fx + dx, 0.1 + 0.22 * s, fz, 7));
+  fire.push(cyl(0.005, 0.005, 0.9, mat('#3A3F4A'), fx - 0.3, 0.45, fz), cyl(0.005, 0.005, 0.9, mat('#3A3F4A'), fx + 0.3, 0.45, fz), cyl(0.006, 0.006, 0.66, mat('#3A3F4A'), fx, 0.88, fz).rotateZ(Math.PI / 2), cyl(0.1, 0.09, 0.12, mat('#2B2F38'), fx, 0.74, fz, 16));   // a pot on a tripod bar
   B.push(cyl(0.2, 0.2, 1.7, mat('#ffffff', { map: woodTex(K, '#7A5236') }), 0.1, 0.2, -1.3).rotateZ(Math.PI / 2), cyl(0.2, 0.2, 0.02, mat('#C9A070'), 0.96, 0.2, -1.3).rotateZ(Math.PI / 2));
   B.push(box(0.36, 0.5, 0.24, mat('#4A6A3A'), 1.35, 0.25, -1.6), box(0.3, 0.2, 0.06, mat('#3A5A2E'), 1.35, 0.3, -1.47), box(0.55, 0.36, 0.36, mat('#2F6FB8'), -1.6, 0.18, -0.9), box(0.57, 0.05, 0.38, mat('#F2F2F2'), -1.6, 0.38, -0.9));
   B.push(blob(K, 0.09, 0.05, 0.09, '#FF6A1A', 0.78, 0.43, -1.3), box(0.12, 0.07, 0.06, mat('#22262E'), -0.6, 0.43, -1.3));
-  const Ls = night ? [light(K, 'point', '#FF9A40', 7, [fx, 0.6, fz], { dist: 6, shadow: true }), light(K, 'point', '#FFB060', 1.4, [-0.9, 0.6, -2.0], { dist: 2.5 }), light(K, 'dir', '#6A88FF', 1.0, [-3, 6, -8], { at: [0, 0, -1] })]
+  const Ls = night ? [light(K, 'point', '#FF9A40', 4.5, [fx, 0.55, fz], { dist: 6, shadow: true }), light(K, 'point', '#FFB060', 1.4, [-0.9, 0.6, -2.0], { dist: 2.5 }), light(K, 'dir', '#6A88FF', 1.0, [-3, 6, -8], { at: [0, 0, -1] })]
     : [light(K, 'dir', '#FFE8C0', 2.4, [3, 7, 4], { at: [0, 0, -1.5], shadow: true }), light(K, 'point', '#FF9A40', 2, [fx, 0.5, fz], { dist: 3 })];
   return { B: [...B, ...Ls], fire };
 }
 const campStage = (o) => o.day ? { mood: 'golden', fov: 46, fog: [8, 30], fogColor: '#9ab8c8', sky: ['#5a9ae8', '#a8d0f0', '#f2e2c0'], ambient: 1.4, ambientSky: '#d0e4ff', keyColor: '#ffe8c0', keyIntensity: 2.0, keyPos: [3, 7, 4], shadowSize: 6, bloom: 0.5, bloomThreshold: 0.82, dof: 0.012, sat: 1.2, con: 1.05, shadowTint: '#2a4a6a', highTint: '#ffe0b0' }
-  : { mood: 'night', fov: 46, fog: [5, 22], fogColor: '#141a36', sky: ['#060a20', '#141c44', '#2a2a5a'], ambient: 0.7, ambientSky: '#6a7ad8', keyColor: '#8aa0ff', keyIntensity: 0.5, keyPos: [-3, 6, -8], shadowSize: 6, bloom: 0.8, bloomThreshold: 0.7, dof: 0.014, sat: 1.25, con: 1.08, shadowTint: '#1a2a6a', highTint: '#ffb070' };
-const CAMP_PTS = { head: [0.15, 1.02, -1.3], chest: [0.15, 0.78, -1.3], seat: [0.15, 0.4, -1.3], fire: [0.15, 0.3, -0.55], tent: [-0.9, 0.6, -1.3], cap: [0.78, 0.45, -1.3], floor: [0.15, 0, -1.3] };
-const campA = (o = {}) => (K) => { const R = camp(K, o); return { stage: campStage(o), layers: ['mid'], add: [...R.B, grp(K.THREE, 'mid', R.fire)], cam: { pos: [0.3, 1.2, 1.55], look: [0.0, 0.85, -1.6], fov: 50 }, focus: 2.85, exposure: o.day ? 1.0 : 1.15, points: CAMP_PTS, quads: {}, notes: `hunting camp ${o.day ? 'day' : 'night'}: sitting on the log behind the fire, the tent behind-left` }; };
+  : { mood: 'night', fov: 46, fog: [5, 22], fogColor: '#141a36', sky: ['#060a20', '#141c44', '#2a2a5a'], ambient: 0.85, ambientSky: '#6a7ad8', keyColor: '#8aa0ff', keyIntensity: 0.5, keyPos: [-3, 6, -8], shadowSize: 6, bloom: 0.8, bloomThreshold: 0.7, dof: 0.014, sat: 1.25, con: 1.08, shadowTint: '#1a2a6a', highTint: '#ffb070' };
+const CAMP_PTS = { head: [0.05, 1.02, -1.3], chest: [0.05, 0.78, -1.3], seat: [0.05, 0.4, -1.3], fire: [0.62, 0.3, -0.7], tent: [-1.35, 0.6, -2.0], cap: [0.78, 0.45, -1.3], floor: [0.05, 0, -1.3] };
+const campA = (o = {}) => (K) => { const R = camp(K, o); return { stage: campStage(o), layers: ['mid'], add: [...R.B, grp(K.THREE, 'mid', R.fire)], cam: { pos: [0.15, 1.3, 1.6], look: [-0.05, 0.9, -1.6], fov: 50 }, focus: 2.9, exposure: o.day ? 1.0 : 1.15, points: CAMP_PTS, quads: {}, notes: `hunting camp ${o.day ? 'day' : 'night'}: sitting on the log behind the fire, the tent behind-left` }; };
 // b: inside the tent: sloped orange walls, a sleeping bag (blanket layer), a lantern, the door flap open to the dark forest
 function tentIn(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [], tc = o.tent || '#E8792E';
   { const f = ground(4, 4, '#ffffff'); f.material = mat('#ffffff', { map: noiseTex(K, '#6A5A4A', 0.08, [3, 3]) }); f.position.y = 0.002; B.push(f); }
@@ -212,10 +219,10 @@ function tentIn(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [],
   B.push(box(0.03, 1.4, 0.03, mat('#5A606A'), 0, 0.7, -2.35), box(0.02, 0.02, 2.6, mat('#5A606A'), 0, 1.38, -1.2));
   B.push(cyl(0.07, 0.08, 0.2, mat('#2B2F38'), 0.42, 0.1, -1.9), K.sphere(0.06, emis(K, '#FFD28A', 3.2), 0.42, 0.24, -1.9));
   B.push(blob(K, 0.3, 0.1, 0.18, '#E8E2D0', -0.05, 0.12, -2.05));   // the pillow (jacket roll)
-  const bag = [blob(K, 0.32, 0.14, 0.9, o.bag || '#3A6AA8', 0, 0.13, -1.25), box(0.5, 0.06, 1.6, mat(o.bag || '#3A6AA8'), 0, 0.06, -1.2), blob(K, 0.3, 0.09, 0.12, '#2A5A98', 0, 0.2, -1.85)];
+  const bag = [blob(K, 0.32, 0.14, 0.9, o.bag || '#3A6AA8', 0, 0.13, -1.25), ...[0, 1, 2, 3, 4].map((i) => blob(K, 0.3, 0.02, 0.012, '#2A5A98', 0, 0.255 - Math.abs(i - 2) * 0.012, -1.6 + i * 0.18)), box(0.5, 0.06, 1.6, mat(o.bag || '#3A6AA8'), 0, 0.06, -1.2), blob(K, 0.3, 0.09, 0.12, '#2A5A98', 0, 0.2, -1.85)];
   const Ls = [light(K, 'point', '#FFC070', 3.2, [0.42, 0.5, -1.9], { dist: 4, shadow: true }), light(K, 'dir', '#5A78E8', 0.6, [0, 2, 3], { at: [0, 0, -1.5] })];
   return { B: [...B, ...Ls], bag }; }
-const campB = (o = {}) => (K) => { const R = tentIn(K, o); return { stage: { ...campStage({}), fog: [3, 12], ambient: 0.9 }, layers: ['blanket'], add: [...R.B, grp(K.THREE, 'blanket', R.bag)], cam: { pos: [0.35, 0.78, -0.25], look: [-0.05, 0.12, -1.9], fov: 52 }, focus: 1.6, exposure: 1.1,
+const campB = (o = {}) => (K) => { const R = tentIn(K, o); return { stage: { ...campStage({}), fog: [3, 12], ambient: 0.9 }, layers: ['blanket'], add: [...R.B, grp(K.THREE, 'blanket', R.bag)], cam: { pos: [0.28, 0.92, 0.15], look: [-0.02, 0.15, -1.85], fov: 52 }, focus: 1.95, exposure: 1.1,
   points: { lieHead: [0, 0.2, -1.92], lieChest: [0, 0.17, -1.55], lantern: [0.42, 0.24, -1.9] }, quads: {}, notes: 'inside the tent: asleep in the sleeping bag (lieHead), lantern glow' }; };
 
 // ================= the D sets, kept for reuse (copies of sets195d's dorm + hall would go here; for now import their plates from _work/plates_d) =================
