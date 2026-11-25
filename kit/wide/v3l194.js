@@ -17,7 +17,7 @@ export default function spec() {
   // ===== A. FRAME 0 -> "giant ball": ONE continuous move in his room. He's popping gum, mid-chew, wrappers everywhere; a creep in;
   //       on "forty" the wrapper pile bursts up; on "giant ball" a push INTO his belly (portal) -> the stomach with the gum ball =====
   const bed = 'bed_kid_a', seat = X.proj(bed, [-0.3, 0.54, -1.08]);
-  const kid = X.place(bed, seat, 'kidL', 'popGum', {}, 0.21, 1, { by: 'hip' }), chestY = pt(bed, 'chestTop')[1];
+  const EAT = { prop: 'gum', bites: 7, gap: 0.62 }, kid = X.place(bed, seat, 'kidL', 'eat', EAT, 0.21, 1, { by: 'hip' }), chestY = pt(bed, 'chestTop')[1];
   const zK = X.headZ(kid, 400), hx = kid.hx, hy = kid.hy;
   const camA = X.KC(0, [[0, hx + 60, hy + 2.2 * kid.r, zK * 0.96], [tForty + 0.4, hx + 40, hy + 2.1 * kid.r, zK * 1.02], [tGiant - 0.4, hx + 20, hy + 2.2 * kid.r, zK * 1.06], [tBall + 0.25, kid.belly[0], kid.belly[1], zK * 2.6]]);
   const wrappers = (g, t, n) => { const [x0, y0] = pt(bed, 'chestTop'), pp = 1500; for (let i = 0; i < n; i++) { const a = i * 2.39996, r = 0.06 * pp * Math.sqrt(i / n) * 3.2, x = x0 + cos(a) * r * 1.6, y = y0 - 4 - 0.012 * pp * (1 - i / n) * 2 + sin(a) * r * 0.25;
@@ -26,7 +26,7 @@ export default function spec() {
     g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(x - 52, y - 110, 104, 56, 10); g.fill(); g.fillStyle = '#3FC8A0'; g.beginPath(); g.arc(x, y - 82, 18, 0, 7); g.fill(); g.fillStyle = '#E0E6EE'; g.beginPath(); g.ellipse(x - 80, y - 8, 60, 16, -0.2, 0, 7); g.fill(); g.stroke(); g.restore(); };   // the gum tub, its lid off
   const nW = (t) => (t < tForty ? 14 + floor(t * 4) : 14 + floor(tForty * 4) + floor(22 * ss((t - tForty) / 0.5)));
   const kidPeople = (t0, acts) => [X.who('kid', kid, acts, { clipBelow: chestY - 4 })];
-  X.shot(bed, 0, tBall + 0.25, { label: 'A his room: popping gum, push into the belly', cam: camA, people: kidPeople(0, [[-1.0, 'popGum', { per: 0.6, ex: 'happy' }]]),
+  X.shot(bed, 0, tBall + 0.25, { label: 'A his room: popping gum, push into the belly', cam: camA, people: kidPeople(0, [[-0.8, 'eat', EAT]]),
     fore: [layer(bed, 'mid', { after: (g, tl, v, t) => { wrappers(g, t, nW(t)); tub(g); if (t > tForty && t < tForty + 0.6) glow(g, pt(bed, 'chestTop')[0], pt(bed, 'chestTop')[1] - 40, 300, 'rgba(255,140,190,0.9)', 1 - (t - tForty) / 0.6); } })] });
   X.portal({ t0: tGiant - 0.25, t1: tBall + 0.25, at: (t) => X.scr(t, kid.belly), fn: (t) => X.pic(B.stomachBoard, t - (tGiant - 0.25), { mode: 'ball', shirt: SHIRT }) });
   // ===== B. the gum ball in his stomach (the portal's board, full screen) =====
@@ -36,13 +36,14 @@ export default function spec() {
   X.board(B.stomachBoard, L0(2), L0(3) + 0.45, { o: { mode: 'stick', shirt: SHIRT, glueAt: w(2, 'So') - L0(2) }, label: 'C acid vs gum: the pieces glue', bg: '#3A0E12' });
   // ===== D. line 3: back OUT of the belly (the portal closes onto it), he clutches his belly; on "rushed": a MATCH CUT on his head into the ER bed =====
   X.portal({ t0: L0(3), t1: L0(3) + 0.45, open: false, at: (t) => X.scr(t, kid.belly), fn: (t) => X.pic(B.stomachBoard, t - L0(2), { mode: 'stick', shirt: SHIRT, glueAt: w(2, 'So') - L0(2) }) });
-  const zFace = zK * 1.5, camD = X.KC(L0(3), [[L0(3), kid.belly[0], kid.belly[1], zK * 2.6], [L0(3) + 0.75, hx, hy + 2.0 * kid.r, zK * 1.05], [tRush - 0.3, hx, hy + 1.2 * kid.r, zK * 1.15], [tRush, hx, hy + 0.2 * kid.r, zFace]]);
-  X.shot(bed, L0(3), tRush, { label: 'D belly ache, push to his face', cam: camD, people: kidPeople(L0(3), [[L0(3) - 1.2, 'bellyClutch', { at: tHurt - (L0(3) - 1.2) - 0.25 }]]),
+  const zFace = zK * 1.5, BC0 = L0(3) - 1.2, BCO = { at: tHurt - BC0 - 0.25 }, hR = X.jointAt(kid, 'bellyClutch', tRush - BC0, BCO, 'Hd');
+  const camD = X.KC(L0(3), [[L0(3), kid.belly[0], kid.belly[1], zK * 2.6], [L0(3) + 0.75, hx, hy + 2.0 * kid.r, zK * 1.05], [tRush - 0.3, hR[0], hR[1] + 1.2 * kid.r, zK * 1.15], [tRush, hR[0], hR[1], zFace]]);
+  X.shot(bed, L0(3), tRush, { label: 'D belly ache, push to his face', cam: camD, people: kidPeople(L0(3), [[BC0, 'bellyClutch', BCO]]),
     fore: [layer(bed, 'mid', { after: (g, tl, v, t) => { wrappers(g, t, nW(t)); tub(g); } })] });
   // ===== E. the kids' ER (day): match cut on his head, pull back (monitor, IV, the teddy + balloon); "a scan": whip-zoom INTO the monitor =====
-  const er = 'er_kid_a', kE = X.place(er, [0, 0.88, -2.16], 'kidL', 'bedHead', {}, 0.2, -1), Q = quad(er, 'monitor'), mC = [(Q[0][0] + Q[2][0]) / 2, (Q[0][1] + Q[2][1]) / 2], zE = X.headZ(kE, 400);
+  const er = 'er_kid_a', kE = X.place(er, [0, 0.92, -2.26], 'kidL', 'bedHead', {}, 0.2, -1), Q = quad(er, 'monitor'), mC = [(Q[0][0] + Q[2][0]) / 2, (Q[0][1] + Q[2][1]) / 2], zE = X.headZ(kE, 400);
   const zMc = X.matchZ(kid, zFace, kE);
-  const camE = X.KC(tRush, [[tRush, kE.hx, kE.hy, zMc], [tRush + 0.7, (kE.hx + mC[0]) / 2 + 60, kE.hy - 0.4 * kE.r, zE * 0.95], [tScan - 0.3, (kE.hx + mC[0]) / 2 + 30, (kE.hy + mC[1]) / 2 + 40, zE * 0.92], [tScanCut, mC[0], mC[1], 1920 / (Q[2][1] - Q[0][1]) * 0.98]]);
+  const camE = X.KC(tRush, [[tRush, kE.hx, kE.hy, zMc], [tRush + 0.7, kE.hx - 210, kE.hy - 1.2 * kE.r, zE * 0.82], [tScan - 0.3, kE.hx - 250, kE.hy - 1.6 * kE.r, zE * 0.8], [tScanCut, mC[0], mC[1], 1920 / (Q[2][1] - Q[0][1]) * 0.98]]);
   X.shot(er, tRush, tScanCut, { label: 'E the kids ER: match cut, pull back, into the monitor', cam: camE, people: [X.who('kid', kE, [[tRush - 1, 'bedHead', { exAt: [[0, 'pain'], [1.4, 'scared']], lookAt: [[0, 0], [1.0, 1]], gasp: 1.0 }]], { clipBelow: kE.hy + kE.r * 0.95 })],
     fore: [layer(er, 'blanket', { tf: (t) => ({ ax: 600, ay: 2400, sy: 1 + 0.01 * sin(t * 2 * PI * 0.6) }) }), layer(er, 'rails')] });
   // ===== F. line 4: the CT scan (full screen), the ball lights up, ONE quarter of the pie fills on "quarter" =====
@@ -52,8 +53,8 @@ export default function spec() {
   X.whip(L0(5), { zoom: 0.16 });
   X.board(B.stomachBoard, L0(5), tDoc, { tl0: L0(5) - 0.1, o: { mode: 'blocked', shirt: SHIRT }, label: 'G stuck: nothing gets past', bg: '#3A0E12' });
   // ===== H. line 6: the doctor (behind the bed) feeds the scope; follow the tube to the boy's mouth; push INTO his throat (portal) =====
-  const erB = 'er_kid_b', doc = X.place(erB, 'doc', 'doctorL', 'docScope', {}, 0.25, 1), kB = X.place(erB, [0, 0.88, -2.16], 'kidL', 'bedHead', {}, 0.2, -1), zD = X.headZ(doc, 380), mouthB = [kB.hx - 0.75 * kB.r, kB.hy + 0.35 * kB.r];
-  const camH = X.KC(tDoc, [[tDoc, doc.hx + 0.6 * doc.r, doc.hy + 2.2 * doc.r, zD], [tSlid + 0.1, doc.hx + 2.0 * doc.r, doc.hy + 2.5 * doc.r, zD * 1.02], [tDown - 0.2, (doc.hx + kB.hx) / 2 + 80, (doc.hy + kB.hy) / 2 + 120, zD * 1.0], [tThr, mouthB[0], mouthB[1], zD * 2.4]]);
+  const erB = 'er_kid_b', doc = X.place(erB, 'doc', 'doctorL', 'docScope', {}, 0.25, 1), kB = X.place(erB, [0, 0.92, -2.26], 'kidL', 'bedHead', {}, 0.2, -1), zD = X.headZ(doc, 380), mouthB = [kB.hx - 0.75 * kB.r, kB.hy + 0.35 * kB.r];
+  const camH = X.KC(tDoc, [[tDoc, doc.hx + 0.6 * doc.r, doc.hy + 2.2 * doc.r, zD], [tSlid + 0.1, doc.hx + 2.0 * doc.r, doc.hy + 2.5 * doc.r, zD * 1.02], [tDown - 0.25, lerp(doc.hx, kB.hx, 0.72), lerp(doc.hy, kB.hy, 0.75), zD * 1.0], [tThr, mouthB[0], mouthB[1], zD * 2.4]]);
   const docAct = { at: 0.5 }, docT0 = tDoc - 0.4;
   const scope = (g, tl, v, t) => { const h1 = X.jointAt(doc, 'docScope', t - docT0, docAct, 'CF'), h2 = X.jointAt(doc, 'docScope', t - docT0, docAct, 'CB'), m = mouthB, k = cl((t - tDoc - 0.2) / 0.5);
     if (k <= 0) return; g.save(); g.lineCap = 'round'; const P2 = [[h2[0] - 60, h2[1] + 160], h2, h1, [lerp(h1[0], m[0], 0.5), min(h1[1], m[1]) - 60], m];
