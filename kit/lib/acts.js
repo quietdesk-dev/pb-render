@@ -91,7 +91,7 @@ A.sneezeHold = (t, o = {}) => { const pa = o.pinchAt ?? 1.2; if (t >= pa) return
   reach(P, 'F', [lerp(S[0] + 26, Hd[0] + 18, up), lerp(S[1] + 62, Hd[1] + 13, up)], lerp(1.1, 1.6, up)); reach(P, 'B', [lerp(S[0] + 22, Hd[0] + 24, up), lerp(S[1] + 60, Hd[1] + 26, up)], lerp(1.1, 1.8, up));
   P.hF = up > 0.5 ? 'fist' : 'open'; P.hB = up > 0.5 ? 'palm' : 'open'; P.puff = up > 0.8 ? 1 : 0; return P; };
 // sipHurt {prop}: drinks, then the free hand goes to the throat (the neckGrab target: a natural elbow), a wince (s193 "swallowing hurt")
-A.sipHurt = (t, o = {}) => { const P = A.drink(t, { prop: o.prop || 'cup' }); if (t > 1.5) { const k = ss((t - 1.5) / 0.3), S = shoulderOf(P), Hd = headOf(P); reach(P, 'B', [lerp(S[0] + 20, Hd[0] + 22, k), lerp(S[1] + 60, Hd[1] + 40, k)], 1.1); P.hB = 'palm'; P.ex = 'pain'; P.head += 0.1 * k; } return P; };
+A.sipHurt = (t, o = {}) => { const P = A.drink(t, { prop: o.prop || 'cup' }); if (t > 1.5) { const k = ss((t - 1.5) / 0.3), S = shoulderOf(P), Hd = headOf(P); reach(P, 'B', [lerp(S[0] + 20, S[0] + 32, k), lerp(S[1] + 60, S[1] + 4, k)], 1.0); P.hB = 'palm'; P.ex = 'pain'; P.head += 0.1 * k; } return P; };   // the hand at the front of the throat, from the shoulder (an open elbow)
 LIB.push('sneezeHold', 'sipHurt', 'popGum', 'chewing', 'bellyClutch', 'rubEye', 'sneeze', 'lieAwake', 'yawn', 'gag', 'blank', 'calmWatch', 'docScope', 'holdShow');
 
 // ---------- library cast (black heads; new looks get their own entry the moment they're invented) ----------
