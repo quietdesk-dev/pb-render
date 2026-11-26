@@ -1,0 +1,122 @@
+{
+ "s203_001": {
+  "start": 0.0,
+  "end": 2.396,
+  "onsets": [],
+  "text": "What happens if you wake up on the operating table?",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_002": {
+  "start": 2.699,
+  "end": 5.726,
+  "onsets": [],
+  "text": "You can't move a muscle, and the surgeons haven't started cutting yet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_003": {
+  "start": 6.225,
+  "end": 8.524,
+  "onsets": [],
+  "text": "You can hear them talking, right above your face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_004": {
+  "start": 8.928,
+  "end": 11.269,
+  "onsets": [],
+  "text": "You try to yell, but there's a tube down your throat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_005": {
+  "start": 11.578,
+  "end": 14.443,
+  "onsets": [],
+  "text": "You can't even breathe. A machine is breathing for you.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_006": {
+  "start": 15.157,
+  "end": 18.211,
+  "onsets": [],
+  "text": "One drug froze your body. But there's not enough sleep drug in you.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_007": {
+  "start": 18.539,
+  "end": 20.188,
+  "onsets": [],
+  "text": "Then the cutting starts, and you feel it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_008": {
+  "start": 20.532,
+  "end": 23.166,
+  "onsets": [],
+  "text": "Your heart pounds. A tear rolls down your cheek.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_009": {
+  "start": 23.449,
+  "end": 26.057,
+  "onsets": [],
+  "text": "Nobody notices. The surgeons just keep going.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s203_010": {
+  "start": 26.421,
+  "end": 31.445,
+  "onsets": [],
+  "text": "Doctors report this in one in nineteen thousand surgeries. Yours came with a podcast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "drape"
+ ],
+ "cam": {
+  "pos": [
+   0,
+   1.17,
+   -0.36
+  ],
+  "look": [
+   0,
+   1.78,
+   -1.8
+  ],
+  "fov": 70
+ },
+ "focus": 1.4,
+ "points": {
+  "patientHead": [
+   810,
+   11087.1,
+   -6.8598
+  ],
+  "mouth": [
+   405.2,
+   3849.9,
+   -0.9684
+  ],
+  "chest": [
+   810,
+   2524.4,
+   0.6185
+  ],
+  "belly": [
+   810,
+   2436.4,
+   0.7762
+  ],
+  "screenTop": [
+   810,
+   1784.5,
+   0.5716
+  ],
+  "surgLHead": [
+   220.2,
+   1519,
+   0.8494
+  ],
+  "surgLFeet": [
+   -330.2,
+   6123.7,
+   0.7085
+  ],
+  "surgRHead": [
+   1327.8,
+   1615.7,
+   0.8679
+  ],
+  "surgRFeet": [
+   1708.7,
+   5316.2,
+   0.7704
+  ],
+  "anesHead": [
+   5255.3,
+   4676.7,
+   1.4328
+  ],
+  "anesFeet": [
+   2662.5,
+   -42.7,
+   1.1806
+  ],
+  "bellows": [
+   5252.8,
+   3252.6,
+   1.5274
+  ],
+  "lamp1": [
+   326,
+   734.3,
+   0.8533
+  ],
+  "lamp2": [
+   1266.2,
+   1096.2,
+   0.8948
+  ],
+  "scalpel": [
+   1666,
+   2218.2,
+   0.8616
+  ],
+  "tray": [
+   1671.7,
+   2250.8,
+   0.8652
+  ],
+  "clock": [
+   742.7,
+   1449,
+   0.935
+  ],
+  "clockR": [
+   877.3,
+   1449,
+   0.935
+  ],
+  "floor": [
+   -6179.7,
+   -8790.7,
+   1.8503
+  ]
+ },
+ "ppm": {
+  "patientHead": 13613.6,
+  "mouth": 5772.3,
+  "chest": 2535.1,
+  "belly": 1780.1,
+  "screenTop": 2367.7,
+  "surgLHead": 1130,
+  "surgLFeet": 3484.1,
+  "surgRHead": 1038.6,
+  "surgRFeet": 2717.9,
+  "anesHead": 49617.8,
+  "anesFeet": 2084.1,
+  "bellows": 298008.7,
+  "lamp1": 931.2,
+  "lamp2": 774.4,
+  "scalpel": 1213.5,
+  "tray": 1195.5,
+  "clock": 550.5,
+  "clockR": 550.5,
+  "floor": 22236.3
+ },
+ "quads": {
+  "monitor": [
+   [
+    13218.7,
+    8422.4,
+    2.4039
+   ],
+   [
+    -6432.5,
+    -1255.7,
+    0.1812
+   ],
+   [
+    -12292.3,
+    491.1,
+    -0.4815
+   ],
+   [
+    7835.4,
+    3287.1,
+    1.795
+   ]
+  ]
+ },
+ "notes": "operating room: PATIENT POV (you on the table): looking up along your draped body: the drape screen + tube at the bottom (layer drape), the masked surgeons (surgL/surgR) leaning in, the lights above"
+}
