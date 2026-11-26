@@ -280,9 +280,11 @@ export const angles = {
 // Layout (1 m units): back wall z -2.6 (counter run x -2.3..0.5, the window over the sink at x -0.65, the fridge at x 1.0), the table centre (0.2, -0.6),
 // HIS chair behind the table (0, -1.22) facing the camera, the KEY chair pulled out at the left (-0.9, -0.42) facing +x (its back rail at x -1.1).
 // Leftovers, the steak plate, a phone are 2D props drawn by the spec (points counterL / plate / phone). Layers: 'mid' = the table + the end chair, 'chair' = the key chair.
-function kChair(K, x, z, ry, col) { const { THREE, box, mat } = K, g = new THREE.Group(), m = mat(col), d = mat('#7A2418');
-  for (const p of [box(0.44, 0.05, 0.44, m, 0, 0.46, 0), box(0.4, 0.02, 0.4, mat('#F2D7A8'), 0.01, 0.495, 0), ...[[-0.19, -0.19], [0.19, -0.19], [-0.19, 0.19], [0.19, 0.19]].map(([a, b]) => box(0.045, 0.46, 0.045, d, a, 0.23, b)),
-    box(0.045, 0.54, 0.045, m, -0.2, 0.72, -0.19), box(0.045, 0.54, 0.045, m, -0.2, 0.72, 0.19), box(0.06, 0.1, 0.44, m, -0.2, 0.94, 0), box(0.035, 0.06, 0.4, m, -0.2, 0.74, 0)]) g.add(p);
+function kChair(K, x, z, ry, col, solid = false) { const { THREE, box, mat } = K, g = new THREE.Group(), m = mat(col), d = mat('#7A2418');
+  for (const p of [box(0.44, 0.05, 0.44, m, 0, 0.46, 0), box(0.4, 0.02, 0.4, mat('#F2D7A8'), 0.01, 0.495, 0), ...[[-0.19, -0.19], [0.19, -0.19], [-0.19, 0.19], [0.19, 0.19]].map(([a, b]) => box(0.045, 0.46, 0.045, d, a, 0.23, b))]) g.add(p);
+  // solid = the KEY chair (builder 5, 11-26): a SOLID back panel seat-to-rail, 0.52 wide, so a standing big-head rig hung on the rail has its legs hidden behind it
+  if (solid) for (const p of [box(0.05, 0.47, 0.52, m, -0.2, 0.735, 0), box(0.012, 0.34, 0.38, mat(shadeC(col, 0.16)), -0.172, 0.72, 0), box(0.07, 0.07, 0.56, m, -0.2, 0.955, 0)]) g.add(p);
+  else for (const p of [box(0.045, 0.54, 0.045, m, -0.2, 0.72, -0.19), box(0.045, 0.54, 0.045, m, -0.2, 0.72, 0.19), box(0.06, 0.1, 0.44, m, -0.2, 0.94, 0), box(0.035, 0.06, 0.4, m, -0.2, 0.74, 0)]) g.add(p);
   g.position.set(x, 0, z); g.rotation.y = ry; return g; }
 const shadeC = (hex, k) => { const n = parseInt(hex.slice(1), 16), f = (v) => Math.max(0, Math.min(255, Math.round(k > 0 ? v + (255 - v) * k : v * (1 + k)))); return '#' + [n >> 16, (n >> 8) & 255, n & 255].map((v) => f(v).toString(16).padStart(2, '0')).join(''); };
 const hypot3 = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
@@ -323,7 +325,7 @@ function kitchen(K, o = {}) {
   const T = [box(1.3, 0.05, 0.86, mat('#ffffff', { map: woodTex(K, '#B0763E', [2, 1]) }), 0.2, 0.75, -0.6), box(1.32, 0.008, 0.3, mat('#ffffff', { map: checkTex(K, '#E8402A', '#F7F2EA', 8, [6, 2]) }), 0.2, 0.778, -0.6)];
   for (const [a, b] of [[-0.58, -0.36], [0.58, -0.36], [-0.58, 0.36], [0.58, 0.36]]) T.push(box(0.06, 0.73, 0.06, mat('#6A3E22'), 0.2 + a, 0.365, -0.6 + b));
   T.push(kChair(K, 1.02, -0.6, Math.PI, chairC));
-  const hisChair = kChair(K, 0.0, -1.22, -Math.PI / 2, chairC), keyChair = [kChair(K, -0.9, -0.42, 0.12, chairC)];
+  const hisChair = kChair(K, 0.0, -1.22, -Math.PI / 2, chairC), keyChair = [kChair(K, -0.9, -0.42, 0.12, chairC, true)];
   const Ls = nt ? [light(K, 'spot', '#FFC070', 7.5, [0.2, 2.1, -0.6], { at: [0.0, 0.7, -0.6], angle: 0.85, pen: 0.7, dist: 5, shadow: true }), light(K, 'point', '#FFB070', 1.6, [0.2, 1.9, -0.6], { dist: 4 }), light(K, 'dir', '#7E8CFF', 1.5, [-0.6, 2.5, -6], { at: [-0.4, 0.5, -1] }), light(K, 'point', '#4AFFB0', 0.5, [-1.85, 1.1, -1.9], { dist: 1.6 }), light(K, 'point', '#B07AFF', 1.2, [-1.6, 2.2, 0.8], { dist: 6 })]
     : [light(K, 'point', '#FFE6C0', 6.5, [0, 2.6, -0.6], { dist: 10 }), light(K, 'spot', '#FFD8A0', 5.5, [0.2, 2.1, -0.6], { at: [0.0, 0.7, -0.6], angle: 0.8, pen: 0.7, dist: 5, shadow: true }), light(K, 'dir', '#FFC8A8', 1.2, [-0.6, 2.5, -6], { at: [-0.4, 0.5, -1] }), light(K, 'point', '#FFF0D8', 3.5, [-0.9, 1.6, -1.6], { dist: 4 })];
   return { B: [...B, ...Ls, hisChair], T, keyChair };
@@ -334,7 +336,7 @@ const kitStage = (o) => o.night ? { mood: 'interiorWarm', fov: 48, fog: [5, 14],
 // chairBack = the KEY chair's top rail (upper-belly height); chairFeet / chairHead = standing LEFT of it, facing +x (right);
 // counterL = leftovers on the counter; counterHead / counterFeet = standing at the counter (in front of the microwave); mw = the microwave door
 const KIT_PTS = { seatHead: [0.0, 1.3, -1.18], seatChest: [0.0, 1.02, -1.18], seatHip: [0.0, 0.52, -1.2], plate: [0.0, 0.785, -0.84], table: [0.2, 0.78, -0.6], tableL: [-0.4, 0.78, -0.6], phone: [0.55, 0.785, -0.5],
-  chairBack: [-1.1, 0.99, -0.44], chairSeat: [-0.88, 0.5, -0.42], chairFeet: [-1.42, 0, -0.42], chairHead: [-1.42, 1.62, -0.42], floor: [-0.3, 0, -0.1], floorFar: [1.6, 0, -0.9],
+  chairBack: [-1.1, 0.99, -0.40], chairRailA: [-1.07, 0.99, -0.12], chairRailB: [-1.13, 0.99, -0.67], chairPanelBot: [-1.1, 0.5, -0.40], slamBody: [-1.32, 0.95, -0.5], chairSeat: [-0.88, 0.5, -0.42], chairFeet: [-1.42, 0, -0.42], chairHead: [-1.42, 1.62, -0.42], floor: [-0.3, 0, -0.1], floorFar: [1.6, 0, -0.9],
   counterL: [-1.25, 0.93, -2.22], counterHead: [-1.3, 1.62, -1.55], counterFeet: [-1.3, 0, -1.55], counterChest: [-1.3, 1.3, -1.55], mw: [-1.93, 1.08, -2.15], mwClock: [-1.66, 1.17, -2.14],
   fridge: [1.0, 1.2, -1.91], fridgeHead: [0.6, 1.62, -1.3], clock: [1.85, 2.0, -2.58], clockR: [2.02, 2.0, -2.58], window: [-0.65, 1.78, -2.58] };
 const KIT_CAMS = {
@@ -343,6 +345,8 @@ const KIT_CAMS = {
   e: { pos: [0.15, 1.45, 0.25], look: [0.7, 1.2, -2.0], fov: 50, notes: 'FRIDGE medium: the mint fridge, the counter end + cooktop, the clock; stand at fridgeHead' },
   b: { pos: [0.1, 1.32, 1.55], look: [-0.1, 0.98, -1.1], fov: 50, notes: 'TABLE medium from the front: sitting behind the table (seatHead; the table = mid), the key chair at the left, the fridge behind-right' },
   c: { pos: [-0.8, 1.25, 2.0], look: [-1.12, 1.0, -0.5], fov: 46, notes: 'the KEY CHAIR side-on: its back rail (chairBack) in profile; stand at chairHead facing right and bend over it; the table end at the right' },
+  f: { pos: [0.7, 1.25, 0.84], look: [-1.2, 0.92, -0.75], fov: 46, notes: 'SLAM three-quarter (55 deg off the rail): the key chair SOLID back faces the lens, he stands BEHIND it (legs hidden), folds over the rail (chairRailA-B), the counter + microwave behind' },
+  g: { pos: [-0.12, 1.15, 0.97], look: [-1.15, 0.9, -0.5], fov: 46, notes: 'SLAM closer + lower (35 deg off the rail): the solid back in front of his legs, the window + counter behind' },
   d: { pos: [-0.75, 1.25, -0.55], look: [-1.75, 1.04, -2.3], fov: 46, notes: 'MICROWAVE three-quarter close: the microwave + the counter (counterL), the backsplash' },
 };
 const kitA = (o, c) => (K) => { const R = kitchen(K, o); return { stage: kitStage(o), layers: ['mid', 'chair'], add: [...R.B, grp(K.THREE, 'mid', R.T), grp(K.THREE, 'chair', R.keyChair)], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.8, exposure: o.night ? 1.08 : 0.9, points: KIT_PTS, quads: {}, notes: `kitchen ${o.night ? 'night' : 'evening'}: ${c.notes}` }; };
