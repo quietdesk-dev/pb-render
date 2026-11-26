@@ -15,13 +15,14 @@ const GOWN = '#9AD0F0', BONE = 'rgba(214,246,255,0.92)';
 export function tubeBoard(g, u, o = {}) {
   g.fillStyle = rad(g, 540, 820, 60, 1300, [[0, '#4A1C7A'], [0.6, '#22093E'], [1, '#0C0318']]); g.fillRect(-200, -200, 1480, 2320);
   g.fillStyle = rad(g, 520, 560, 40, 620, [[0, '#E0B8FF'], [0.55, '#9A5AD8'], [1, 'rgba(60,20,100,0)']]); g.fillRect(-200, -200, 1480, 1600);   // the light box behind the head
+  g.save(); g.translate(600, 760); g.scale(1.28, 1.28); g.translate(-600, -760);
   g.beginPath(); g.moveTo(450, 880); g.quadraticCurveTo(300, 900, 262, 1050); g.lineTo(225, 2100); g.lineTo(905, 2100); g.lineTo(890, 1250); g.quadraticCurveTo(885, 960, 690, 880); g.closePath(); g.fillStyle = GOWN; g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
   g.strokeStyle = 'rgba(40,90,130,0.5)'; g.lineWidth = 6; for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(330 + (i % 3) * 200, 1150 + floor(i / 3) * 230, 14, 0, 7); g.stroke(); }   // the gown's dots
   g.fillStyle = '#0E0E10'; g.beginPath(); g.moveTo(440, 690); g.lineTo(660, 690); g.lineTo(680, 900); g.lineTo(450, 900); g.closePath(); g.fill();
   g.beginPath(); g.ellipse(500, 470, 290, 300, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(782, 515, 46, 58, 0.2, 0, 7); g.fill();
   const dart = 10 * sin(u * 7); g.fillStyle = '#FFF'; g.beginPath(); g.ellipse(655, 405, 44, 58, 0, 0, 7); g.fill(); g.fillStyle = '#111'; g.beginPath(); g.arc(674 + dart, 412, 17, 0, 7); g.fill();   // the eye, darting
   // the X-ray lens: the mouth + throat + neck
-  const win = () => { g.beginPath(); g.arc(615, 690, 165, 0, 7); g.rect(452, 690, 222, 280); };
+  const win = (nb) => { if (!nb) g.beginPath(); g.moveTo(780, 690); g.arc(615, 690, 165, 0, 7); g.rect(452, 690, 222, 280); };
   g.save(); win(); g.clip(); g.fillStyle = 'rgba(14,10,40,0.92)'; g.fillRect(300, 480, 600, 600);
   for (let y = 600; y < 1000; y += 50) { g.fillStyle = 'rgba(190,232,250,0.5)'; g.beginPath(); g.roundRect(470 - (y - 600) * 0.03 - 34, y, 68, 38, 12); g.fill(); }   // the neck spine
   g.strokeStyle = BONE; g.lineWidth = 20; g.lineCap = 'round'; g.beginPath(); g.moveTo(520, 560); g.quadraticCurveTo(560, 740, 760, 700); g.stroke();   // the jaw
@@ -31,18 +32,19 @@ export function tubeBoard(g, u, o = {}) {
   tube(g, AIR, 54, 'rgba(8,6,24,0.95)'); tube(g, AIR, 40, '#F3D6E2');   // the throat
   const VB = 800; g.fillStyle = '#E2506E'; for (const sd of [-1, 1]) { g.beginPath(); g.moveTo(592 + sd * 22, VB - 18); g.lineTo(592 + sd * 6, VB); g.lineTo(592 + sd * 22, VB + 18); g.closePath(); g.fill(); }   // the voice box folds
   // the voice: rings born at the voice box, they hit the tube and die (red flash), none reach the mouth
-  let hit = 0; for (let i = 0; i < 4; i++) { const ph = fr(u * 1.6 + i / 4), r = 18 + 70 * ph; if (ph > 0.55 && ph < 0.62) hit = 1;
-    g.strokeStyle = `rgba(255,200,60,${0.95 * (1 - ph)})`; g.lineWidth = 7; g.beginPath(); g.arc(592, VB, r, -PI * 0.9, -PI * 0.1); g.stroke(); }
+  let hit = 0; for (let i = 0; i < 4; i++) { const ph = fr(u * 1.6 + i / 4), r = 24 + 60 * ph; if (ph > 0.55 && ph < 0.62) hit = 1;
+    g.strokeStyle = `rgba(255,210,60,${0.95 * (1 - 0.7 * ph)})`; g.lineWidth = 11; g.beginPath(); g.arc(592, VB, r, -PI * 0.9, -PI * 0.1); g.stroke(); }
   // the breathing tube: in at the mouth from the machine, down past the folds (clear blue plastic, a white stripe, the cuff)
   const TB = [[1100, 300], [930, 520], [800, 630], [700, 652], [632, 672], [604, 712], [594, 790], [592, 900], [592, 990]];
   tube(g, TB, 30, 'rgba(10,30,60,0.9)'); tube(g, TB, 22, 'rgba(110,200,255,0.92)'); tube(g, TB.map(([x, y]) => [x - 4, y - 2]), 5, 'rgba(255,255,255,0.85)');
   g.fillStyle = 'rgba(140,215,255,0.7)'; g.beginPath(); g.ellipse(592, 950, 26, 34, 0, 0, 7); g.fill(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke();
   if (hit) glow(g, 592, VB - 30, 120, 'rgba(255,70,70,0.9)', 0.7);
-  g.restore(); g.save(); g.beginPath(); g.rect(0, 0, 1080, 1920); win(); g.clip('evenodd');
+  g.restore(); g.save(); g.beginPath(); g.rect(-400, -400, 2000, 2800); g.arc(615, 690, 165, 0, 7, true); g.clip();
   const TO = [[1100, 300], [930, 520], [800, 630]]; tube(g, TO, 30, 'rgba(10,30,60,0.9)'); tube(g, TO, 22, 'rgba(110,200,255,0.92)'); tube(g, TO.map(([x, y]) => [x - 4, y - 2]), 5, 'rgba(255,255,255,0.85)'); g.restore();
   g.fillStyle = '#E8F4FA'; g.beginPath(); g.roundRect(935, 470, 70, 46, 10); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();   // the tube connector (to the machine)
+  g.restore();
   // the empty speech bubble at his mouth: the dots try, then fade
-  const bk = ss((u - 0.15) / 0.3), sh = 6 * sin(u * 30) * ss((u - 0.5) / 0.2); if (bk > 0) { g.save(); g.globalAlpha = bk; g.translate(860 + sh, 760); g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(0, 0, 120, 80, 0, 0, 7); g.fill(); g.beginPath(); g.moveTo(-90, 40); g.lineTo(-130, 95); g.lineTo(-40, 66); g.closePath(); g.fill();
+  const bk = ss((u - 0.15) / 0.3), sh = 6 * sin(u * 30) * ss((u - 0.5) / 0.2); if (bk > 0) { g.save(); g.globalAlpha = bk; g.translate(905 + sh, 790); g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(0, 0, 120, 80, 0, 0, 7); g.fill(); g.beginPath(); g.moveTo(-80, -40); g.lineTo(-120, -120); g.lineTo(-20, -70); g.closePath(); g.fill();
     g.lineWidth = 8; g.strokeStyle = INK; g.beginPath(); g.ellipse(0, 0, 120, 80, 0, 0, 7); g.stroke();
     for (let i = 0; i < 3; i++) { g.fillStyle = `rgba(30,20,50,${cl(1 - (u - 0.6 - i * 0.12) / 0.3)})`; g.beginPath(); g.arc(-40 + i * 40, 0, 13, 0, 7); g.fill(); } g.restore(); }
   grain(g, u); vig(g, 0.45, 520, 1250, 560, 900); }
@@ -70,7 +72,9 @@ export function drugBoard(g, u, o = {}) { const k = ss((u - 0.15) / 0.95);
   for (let i = 0; i < 8; i++) { const p = along(LINE, fr(u * 0.9 + i / 8)); g.fillStyle = '#E8FBFF'; g.beginPath(); g.arc(p[0], p[1], 7, 0, 7); g.fill(); }
   // the body, freezing joint by joint
   bodyOut(g, GOWN, INK, 10);
-  g.save(); g.globalCompositeOperation = 'source-atop'; for (const [, x, y, t0] of JOINTS) { const f = ss((k - t0) / 0.18); if (f <= 0) continue; g.fillStyle = `rgba(90,200,255,${0.75 * f})`; g.beginPath(); g.arc(x, y, 170 * f, 0, 7); g.fill(); } g.restore();
+  const fp = (part) => max(0, ...JOINTS.filter((j) => j[0] === part).map((j) => ss((k - j[3]) / 0.18)));
+  for (const part of ['armL', 'armR', 'legL', 'legR']) { const f = fp(part); if (f > 0) tube(g, PARTS[part], part[0] === 'a' ? 72 : 92, `rgba(80,205,255,${0.9 * f})`); }
+  { const f = fp('torso'); if (f > 0) { g.beginPath(); PARTS.torso.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath(); g.fillStyle = `rgba(80,205,255,${0.9 * f})`; g.fill(); } }
   for (const [, x, y, t0] of JOINTS) { const f = ss((k - t0) / 0.18); if (f <= 0) continue; for (let i = 0; i < 5; i++) { const a = i * 1.26 + x, r = 30 + 30 * rnd(i + x); g.strokeStyle = `rgba(255,255,255,${0.8 * f})`; g.lineWidth = 4; g.beginPath(); g.moveTo(x + cos(a) * r, y + sin(a) * r); g.lineTo(x + cos(a) * (r + 22), y + sin(a) * (r + 22)); g.stroke(); }
     const pop = f < 1 ? 0.6 + 0.6 * f : 1 + 0.06 * sin(u * 8 + x); lock(g, x + 46, y - 10, 0.75 * pop, f); }
   const [hx, hy] = PARTS.head; g.fillStyle = '#FFF'; for (const sd of [-1, 1]) { g.beginPath(); g.ellipse(hx + sd * 40, hy - 10, 26, 34, 0, 0, 7); g.fill(); } g.fillStyle = '#111'; for (const sd of [-1, 1]) { g.beginPath(); g.arc(hx + sd * 40 + 6 * sin(u * 9), hy - 6, 11, 0, 7); g.fill(); }   // the eyes still dart (the mind is awake)
@@ -96,18 +100,19 @@ export function nerveBoard(g, u, o = {}) { const run = ss((u - 0.08) / 0.5), bur
 
 // ---------------- 1 in 19,000: zoom out over the tables ----------------
 const COLS = 100, ROWS = 190;
-export function oddsBoard(g, u, o = {}) { const z = ss(u / 2.1), cell = 120 * exp(-z * Math.log(120 / 9.6)), cx = 50, cy = 95;
+export function oddsBoard(g, u, o = {}) { const z = ss(u / 2.1), cell = 200 * exp(-z * Math.log(200 / 9.6)), cx = 50, cy = 95;
   g.fillStyle = rad(g, 540, 960, 80, 1300, [[0, '#2A1452'], [0.6, '#160A30'], [1, '#08040F']]); g.fillRect(-200, -200, 1480, 2320);
   const ox = 540 - (cx + 0.5) * cell, oy = 1000 - (cy + 0.5) * cell, c0 = max(0, floor(-ox / cell) - 1), c1 = min(COLS, floor((1080 - ox) / cell) + 2), r0 = max(0, floor(-oy / cell) - 1), r1 = min(ROWS, floor((1920 - oy) / cell) + 2);
   for (let r = r0; r < r1; r++) for (let c = c0; c < c1; c++) { if (c === cx && r === cy) continue; const x = ox + c * cell, y = oy + r * cell, tw = 0.5 + 0.5 * sin(u * 3 + c * 0.7 + r * 1.3);
-    if (cell > 34) { const s = cell / 120; g.fillStyle = '#3FB8A8'; g.fillRect(x + 22 * s, y + 66 * s, 76 * s, 22 * s); g.fillStyle = '#9AD0F0'; g.fillRect(x + 26 * s, y + 58 * s, 68 * s, 12 * s); g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(x + 30 * s, y + 54 * s, 9 * s, 0, 7); g.fill();
-      g.fillStyle = `rgba(255,244,200,${0.5 + 0.3 * tw})`; g.beginPath(); g.ellipse(x + 60 * s, y + 24 * s, 26 * s, 9 * s, 0, 0, 7); g.fill(); }
+    if (cell > 34) { const s = cell / 120; g.fillStyle = `rgba(255,240,190,${0.12 + 0.08 * tw})`; g.beginPath(); g.moveTo(x + 50 * s, y + 26 * s); g.lineTo(x + 70 * s, y + 26 * s); g.lineTo(x + 100 * s, y + 80 * s); g.lineTo(x + 20 * s, y + 80 * s); g.closePath(); g.fill();
+      g.fillStyle = '#5A6470'; g.fillRect(x + 56 * s, y + 84 * s, 8 * s, 22 * s); g.fillStyle = '#3FB8A8'; g.beginPath(); g.roundRect(x + 14 * s, y + 70 * s, 92 * s, 16 * s, 5 * s); g.fill(); g.fillStyle = '#9AD0F0'; g.beginPath(); g.roundRect(x + 30 * s, y + 60 * s, 72 * s, 14 * s, 6 * s); g.fill();
+      g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(x + 26 * s, y + 60 * s, 12 * s, 0, 7); g.fill(); g.fillStyle = `rgba(255,248,215,${0.75 + 0.25 * tw})`; g.beginPath(); g.ellipse(x + 60 * s, y + 22 * s, 24 * s, 9 * s, 0, 0, 7); g.fill(); }
     else { g.fillStyle = `rgba(80,210,190,${0.45 + 0.25 * tw})`; g.fillRect(x + cell * 0.15, y + cell * 0.25, cell * 0.7, cell * 0.5); } }
   const x = ox + cx * cell, y = oy + cy * cell, s = max(cell, 24) / 120, pul = 1 + 0.1 * sin(u * 10);   // the ONE: red, glowing, a ring
   glow(g, x + cell / 2, y + cell / 2, max(90, 3 * cell) * pul, 'rgba(255,50,50,0.9)', 0.9);
   g.fillStyle = '#FF3A3A'; g.fillRect(x + cell / 2 - 38 * s, y + cell / 2 + 6 * s, 76 * s, 22 * s); g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(x + cell / 2 - 30 * s, y + cell / 2 - 4 * s, 9 * s, 0, 7); g.fill();
   g.strokeStyle = '#FFFFFF'; g.lineWidth = 6; g.beginPath(); g.arc(x + cell / 2, y + cell / 2, max(46, 1.2 * cell) * pul, 0, 7); g.stroke();
-  const n = min(19000, round(19000 * ss((u - 0.1) / 2.0) ** 1.4)); g.font = '900 150px Arial Black, Arial'; g.textAlign = 'center'; g.lineWidth = 18; g.strokeStyle = INK; g.strokeText(n.toLocaleString('en-US'), 540, 330); g.fillStyle = '#FFE14A'; g.fillText(n.toLocaleString('en-US'), 540, 330);
+  const n = max(1, min(19000, round(19000 * ss((u - 0.1) / 2.0) ** 1.4))); g.font = '900 150px Arial Black, Arial'; g.textAlign = 'center'; g.lineWidth = 18; g.strokeStyle = INK; g.strokeText(n.toLocaleString('en-US'), 540, 330); g.fillStyle = '#FFE14A'; g.fillText(n.toLocaleString('en-US'), 540, 330);
   grain(g, u); vig(g, 0.5, 520, 1300, 540, 1000); }
 
 // ---------------- the gag: your surgery has a podcast ----------------
@@ -133,10 +138,11 @@ export function podcastBoard(g, u, o = {}) { const bob = (p) => 8 * sin(u * 7 + 
   g.fillStyle = '#F4F7FA'; g.beginPath(); g.ellipse(300, 1380, 120, 50, 0, 0, 7); g.fill(); g.stroke();
   g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(310, 1320, 95, 0, 7); g.fill(); const bl = fr(u * 0.9) < 0.12 ? 0.15 : 1;
   g.fillStyle = '#FFF'; for (const dx of [-30, 40]) { g.beginPath(); g.ellipse(310 + dx, 1300, 20, 26 * bl, 0, 0, 7); g.fill(); } g.fillStyle = '#111'; for (const dx of [-30, 40]) { g.beginPath(); g.arc(310 + dx + 8 * sin(u * 2), 1300, 9 * bl, 0, 7); g.fill(); }
-  // the two hosts + mics
+  // the two hosts + mics (booms come down between the heads)
   const talkA = u < 1.2 ? 0.5 + 0.5 * sin(u * 16) : laugh, talkB = u < 1.2 ? 0.5 + 0.5 * sin(u * 13 + 2) : laugh;
   surgeonBust(g, 250, 860 + bob(0) - 30 * laugh * abs(sin(u * 14)), 1.0, '#5FC8E0', '#2F9AC0', talkA, 1);
   surgeonBust(g, 830, 880 + bob(1.5) - 30 * laugh * abs(sin(u * 13)), 0.97, '#7FE0C0', '#3FB89A', talkB, -1);
-  mic(g, 420, 1010, 1, -20); mic(g, 660, 1030, 1, 1100);
+  mic(g, 430, 1010, 1, 520); mic(g, 650, 1030, 1, 560);
+  g.fillStyle = '#C8102E'; g.beginPath(); g.roundRect(330, 180, 420, 140, 26); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); g.fillStyle = `rgba(255,240,240,${0.85 + 0.15 * on})`; g.fillText('ON AIR', 540, 284);
   for (const [x, y, d, p] of [[440, 920, 1, 0], [640, 940, -1, 1.3]]) for (let i = 0; i < 3; i++) { const ph = fr(u * 1.8 + i / 3 + p); g.strokeStyle = `rgba(255,225,90,${0.9 * (1 - ph)})`; g.lineWidth = 7; g.beginPath(); g.arc(x, y, 30 + 60 * ph, d > 0 ? -0.6 : PI - 0.6, d > 0 ? 0.6 : PI + 0.6); g.stroke(); }
   grain(g, u); vig(g, 0.4, 560, 1300, 540, 960); }
