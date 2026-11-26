@@ -775,8 +775,8 @@ function street(K, o = {}) { const { box, cyl, mat, THREE } = K, nt = o.out === 
 const stStage = (o) => { const s = carStage(o), nt = o.out === 'night'; return { ...s, fog: [s.fog[0] * ST_S, s.fog[1] * ST_S], shadowSize: 4, sat: nt ? 1.3 : 1.45, ...(nt ? { ambient: 1.35, ambientSky: '#9a9af0', keyIntensity: 0.9 } : {}) }; };
 // points (FINAL metres = real x 0.5): xFeet = where a standing rig's feet go (on the sidewalk, top y 0.06), xHead = about where that head lands
 const ST_PTS = { carFeet: [1.15, 0.06, -2.8], carHead: [1.15, 0.74, -2.8], curbFeet: [1.08, 0.06, -4.1], curbHead: [1.08, 0.74, -4.1], walkFeet: [1.35, 0.06, -4.9], walkHead: [1.35, 0.74, -4.9],
-  farFeet: [1.4, 0.06, -3.0], farHead: [1.4, 0.74, -3.0], hoodFeet: [1.15, 0.06, -2.2], hoodHead: [1.15, 0.89, -2.2], strollFeet: [1.35, 0.06, -5.3], strollHead: [1.35, 0.89, -5.3],
-  xwStartFeet: [-0.6, 0.006, -5.25], xwStartHead: [-0.6, 0.84, -5.25], xwFeet: [-0.4, 0.006, -5.25], xwHead: [-0.4, 0.69, -5.25], carRoof: [0.43, 0.72, -1.25], carHood: [0.43, 0.47, -2.1], carDoor: [0.88, 0.4, -1.3],
+  farFeet: [1.62, 0.06, -3.9], farHead: [1.62, 0.89, -3.9], hoodFeet: [1.15, 0.06, -2.2], hoodHead: [1.15, 0.89, -2.2], strollFeet: [1.35, 0.06, -5.35], strollHead: [1.35, 0.89, -5.35],
+  xwStartFeet: [0.0, 0.006, -5.25], xwStartHead: [0.0, 0.84, -5.25], xwFeet: [-0.4, 0.006, -5.25], xwHead: [-0.4, 0.69, -5.25], carRoof: [0.43, 0.72, -1.25], carHood: [0.43, 0.47, -2.1], carDoor: [0.88, 0.4, -1.3],
   pedSig: [1.15, 1.2, -4.24], button: [1.15, 0.58, -4.35], hydrant: [1.2, 0.3, -6.8], mailbox: [1.97, 0.54, -0.2], sign: [1.2, 1.0, -8], crosswalk: [-0.9, 0.006, -5.25], road: [-0.9, 0, -3], floor: [1.35, 0.06, -3] };
 const ST_CAMS = {
   w: { pos: [1.5, 0.9, 2.6], look: [0.7, 0.5, -5.0], fov: 56, layers: ['car'], notes: 'WIDE on the sidewalk down the block: the cobalt car parked at the curb (layer car: a walker on the crosswalk passes BEHIND it), the crosswalk + the corner signal ahead, the fence, houses, trees (people at carFeet + farFeet, a walker from xwStart; heads ~160 px, feet in view: an establishing beat <= 1.5 s)' },
@@ -806,7 +806,7 @@ const boardTex = (K, base, rep) => K.canvasTex(256, 256, (g, w, h) => { g.fillSt
 const sidingTex = (K, base, rep) => K.canvasTex(256, 256, (g, w, h) => { g.fillStyle = base; g.fillRect(0, 0, w, h); for (let i = 0; i < 12; i++) { g.fillStyle = 'rgba(20,30,80,0.22)'; g.fillRect(0, i * h / 12, w, 3); g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(0, i * h / 12 + 3, w, 3); } }, rep);
 const ginghamTex = (K, c) => K.canvasTex(128, 128, (g, w, h) => { g.fillStyle = '#FFFFFF'; g.fillRect(0, 0, w, h); g.fillStyle = c + '99'; for (let i = 0; i < 8; i += 2) { g.fillRect(i * 16, 0, 16, h); g.fillRect(0, i * 16, w, 16); } }, [4, 2]);
 function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out === 'dusk', B = [], P = [], GR = [], BED = [], r = rng(77);
-  const wood = mat('#B0703E', { map: boardTex(K, '#B0703E', [6, 1]) }), white = mat('#F6F2EA'), steel = mat('#1C1E26', { roughness: 0.4, metalness: 0.3 });
+  const wood = mat('#B0703E', { map: boardTex(K, '#B0703E', [6, 1]) }), white = mat('#F6F2EA'), steel = mat('#C8302A', { roughness: 0.45 });   // b12: a RED cart (black read as a hole)
   { const f = K.ground(160, 160, '#ffffff'); f.material = mat('#ffffff', { map: lawnTex(K, dk ? '#2E7A3A' : '#47A844', dk ? '#3A8A44' : '#5CBF56') }); B.push(f); }
   // the HOUSE back wall (z 6, facing -z): cornflower clapboard, white trim, 2 windows, the back door + step + porch light, a dark shingle roof edge
   const sid = mat('#6A9AE0', { map: sidingTex(K, '#6A9AE0', [8, 2]) });
@@ -825,9 +825,9 @@ function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out ==
   const chair = (x, z, ry) => { const g = new THREE.Group(); g.add(box(0.48, 0.06, 0.46, chairM, 0, 0.45, 0), box(0.48, 0.5, 0.05, chairM, 0, 0.75, -0.22)); for (const sx of [-0.2, 0.2]) for (const sz of [-0.2, 0.2]) g.add(cyl(0.02, 0.02, 0.45, chairM, sx, 0.22, sz, 8)); g.position.set(x, 0, z); g.rotation.y = ry; return g; };
   B.push(chair(TX, TZ - 0.78, 0), chair(TX - 0.8, TZ + 0.1, Math.PI / 2), chair(TX + 0.8, TZ + 0.1, -Math.PI / 2));   // the yard-side chair (a seat for the person facing the house)
   // STRING LIGHTS on 4 posts round the patio
-  const posts = [[-6.6, 1.2], [1.2, 1.2], [-6.6, 5.6], [1.2, 5.6]]; for (const [x, z] of posts) B.push(cyl(0.06, 0.07, 2.6, mat('#5A3A22'), x, 1.3, z, 8));
+  const posts = [[-6.6, 1.2], [-0.4, 1.2], [-6.6, 5.6], [-0.4, 5.6]]; for (const [x, z] of posts) B.push(cyl(0.06, 0.07, 2.6, mat('#5A3A22'), x, 1.3, z, 8));
   const bulbM = (i) => emis(K, ['#FFD27A', '#FFB060', '#FFE9A8'][i % 3], dk ? 3.0 : 0.6);
-  for (const [[x0, z0], [x1, z1]] of [[posts[0], posts[1]], [posts[0], posts[3]], [posts[2], posts[1]]]) for (let i = 0; i <= 14; i++) { const u = i / 14; B.push(K.sphere(0.05, bulbM(i), x0 + (x1 - x0) * u, 2.55 - 0.45 * 4 * u * (1 - u), z0 + (z1 - z0) * u)); }
+  for (const [[x0, z0], [x1, z1]] of [[posts[0], posts[1]], [posts[0], posts[3]], [posts[2], posts[1]]]) { const q = (u) => [x0 + (x1 - x0) * u, 2.55 - 0.45 * 4 * u * (1 - u), z0 + (z1 - z0) * u]; for (let i = 0; i <= 14; i++) { const u = i / 14; B.push(K.sphere(0.035, bulbM(i), ...q(u)).translateY(-0.05)); if (i < 14) B.push(carBar(K, q(u), q((i + 1) / 14), 0.015, mat('#1C1C22'))); } }   // b12: a black cable carries the bulbs
   // the GRIDDLE CART (layer grill): black steel body to the ground, red side shelves, a flat-top with burgers + hot dogs, knobs facing the cook (+z), a propane tank
   const GX = 2.4, GZ = 3.6;
   GR.push(box(1.05, 0.78, 0.58, steel, GX, 0.47, GZ), box(1.1, 0.05, 0.62, mat('#2A2C34'), GX, 0.89, GZ), box(1.0, 0.03, 0.52, mat('#3A3C44', { metalness: 0.5, roughness: 0.3 }), GX, 0.925, GZ));
@@ -861,16 +861,16 @@ function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out ==
   const G = new THREE.Group(); G.add(W(B), W(P, 'patio'), W(GR, 'grill'), W(BED, 'bed')); G.scale.setScalar(BY_S); return G; }
 const byStage = (o) => o.out === 'dusk'
   ? { mood: 'night', fov: 40, fog: [14, 60], fogColor: '#4a2e6a', sky: ['#1e1a5a', '#6a3a8a', '#ff9a5a'], ambient: 1.3, ambientSky: '#b8a0ff', keyColor: '#ffb070', keyIntensity: 1.0, keyPos: [-6, 4, -8], shadowSize: 4, bloom: 0.4, bloomThreshold: 0.82, dof: 0.008, sat: 1.32, con: 1.08, shadowTint: '#2a1e6a', highTint: '#ffb070' }
-  : { mood: 'golden', fov: 40, fog: [16, 70], fogColor: '#a8d0f0', sky: ['#2f6fe0', '#6fb0f0', '#ffe8c0'], ambient: 1.0, ambientSky: '#dfeaff', keyColor: '#fff0c8', keyIntensity: 1.35, keyPos: [-4, 7, 3], shadowSize: 4, bloom: 0.2, bloomThreshold: 0.92, dof: 0.008, sat: 1.4, con: 1.06, shadowTint: '#2a3a7a', highTint: '#ffd8a8' };
+  : { mood: 'golden', fov: 40, fog: [16, 70], fogColor: '#a8d0f0', sky: ['#2f6fe0', '#6fb0f0', '#ffe8c0'], ambient: 1.25, ambientSky: '#dfeaff', keyColor: '#fff0c8', keyIntensity: 1.35, keyPos: [-4, 7, 3], shadowSize: 4, bloom: 0.2, bloomThreshold: 0.92, dof: 0.008, sat: 1.4, con: 1.06, shadowTint: '#2a3a7a', highTint: '#ffd8a8' };
 // points (FINAL metres): standing = xFeet (ground) + xHead (about where the head lands; standOn lands the feet); seated = xHip (by: 'hip') + xHead
 const BY_PTS = { tblHip: [-1.5, 0.275, 0.92], tblHead: [-1.5, 0.71, 0.92], tableTop: [-1.5, 0.385, 1.3], pitcher: [-1.43, 0.45, 1.35], cookFeet: [1.2, 0.006, 2.12], cookHead: [1.2, 0.89, 2.12], griddle: [1.2, 0.47, 1.8],
   bedFeet: [1.5, 0.006, -2.55], bedHead: [1.5, 0.89, -2.55], bedTop: [1.5, 0.25, -2.1], tomato: [1.2, 0.4, -2.05], lawnFeet: [-0.2, 0.006, -1.6], lawnHead: [-0.2, 0.89, -1.6], swingFeet: [-1.1, 0.006, -3.3], swingHead: [-1.1, 0.89, -3.3],
   tire: [-1.45, 0.5, -3.83], doghouse: [-3.8, 0.2, -1.6], shed: [3.0, 0.6, -5.0], door: [0.5, 0.55, 2.98], window: [2.7, 0.82, 2.99], floor: [-0.2, 0, -1.6] };
 const BY_CAMS = {
   w: { pos: [-0.5, 1.5, 2.7], look: [0.2, 0.25, -2.6], fov: 58, layers: ['bed'], notes: 'WIDE from the back porch (high, the fence line stays above the heads): the lawn, the tree + tire swing (left), the garden bed (right, layer bed: a person behind it), the shed, the fence + the neighbors (a person at lawnFeet / swingFeet with feet in view: an establishing beat <= 1.5 s)' },
-  a: { pos: [-1.1, 0.52, 2.35], look: [-1.6, 0.6, 0.6], fov: 62, layers: ['patio'], notes: 'PATIO TABLE: seated at the gingham table facing the house (tblHip; the cloth hides the legs), lemonade in front, the lawn + tree + shed + fence behind' },
-  b: { pos: [1.3, 0.6, 0.55], look: [1.1, 0.66, 2.3], fov: 60, layers: ['grill'], notes: 'GRIDDLE: the cook behind the flat-top (cookFeet; the cart hides the legs), burgers + hot dogs in front, the house: back door, window, porch light, string lights behind' },
-  c: { pos: [1.35, 0.55, -0.5], look: [1.5, 0.55, -2.6], fov: 46, layers: ['bed'], notes: 'GARDEN: standing behind the raised bed (bedFeet; tomatoes in cages, marigolds, sunflowers hide the legs), the lawn, the shed + fence + neighbors behind' },
+  a: { pos: [-1.1, 0.6, 2.6], look: [-1.6, 0.58, 0.6], fov: 56, layers: ['patio'], notes: 'PATIO TABLE: seated at the gingham table facing the house (tblHip; the cloth hides the legs), lemonade in front, the lawn + tree + shed + fence behind' },
+  b: { pos: [1.3, 0.62, 0.3], look: [1.1, 0.64, 2.3], fov: 54, layers: ['grill'], notes: 'GRIDDLE: the cook behind the flat-top (cookFeet; the cart hides the legs), burgers + hot dogs in front, the house: back door, window, porch light, string lights behind' },
+  c: { pos: [1.35, 0.8, -0.55], look: [1.5, 0.6, -2.6], fov: 48, layers: ['bed'], notes: 'GARDEN: standing behind the raised bed (bedFeet; tomatoes in cages, marigolds, sunflowers hide the legs), the lawn, the shed + fence + neighbors behind' },
 };
 const byA = (o, c) => (K) => ({ stage: byStage(o), layers: c.layers, add: [backyard(K, { ...o, layers: c.layers })], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: o.out === 'dusk' ? 1.35 : 0.92, points: BY_PTS, quads: {}, notes: `backyard ${o.out || 'day'}: ${c.notes}` });
 export const anglesBackyard = {};

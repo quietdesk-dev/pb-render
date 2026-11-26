@@ -62,14 +62,14 @@
    0.9035
   ],
   "hoodFeet": [
-   991.5,
-   2581.1,
-   0.9007
+   810,
+   2592.9,
+   0.8995
   ],
   "hoodHead": [
-   988.2,
-   1038.6,
-   0.9025
+   810,
+   1031.9,
+   0.9014
   ],
   "strollFeet": [
    -7174.5,
@@ -166,8 +166,8 @@
   "walkHead": 2332.1,
   "farFeet": 1827,
   "farHead": 1774.1,
-  "hoodFeet": 1851.6,
-  "hoodHead": 1785.6,
+  "hoodFeet": 1873.7,
+  "hoodHead": 1806.1,
   "strollFeet": 2587,
   "strollHead": 2460.1,
   "xwStartFeet": 9151.9,
