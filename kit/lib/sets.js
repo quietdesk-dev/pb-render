@@ -77,7 +77,7 @@ function erRoom(K, o = {}) {
   const bl = o.blanket || '#6E9BD8';
   const blanketM = [box(1.04, 0.06, 1.62, mat('#ffffff', { map: o.stars ? starTex(K, bl, '#FFE58A') : noiseTex(K, bl, 0.05, [2, 2]) }), 0, 0.73, -1.27), blob(K, 0.34, 0.1, 0.8, bl, 0, 0.77, -1.38), blob(K, 0.13, 0.07, 0.1, bl, -0.13, 0.79, -0.66), blob(K, 0.13, 0.07, 0.1, bl, 0.13, 0.79, -0.66), box(1.06, 0.1, 0.22, mat('#F2F5F8'), 0, 0.79, -(o.fold ?? 2.03))];
   const rails = [box(0.03, 0.05, 0.9, steel, 0.55, 0.95, -1.95), box(0.03, 0.05, 0.9, steel, 0.55, 0.83, -1.95), ...[-2.35, -1.55].map((z) => cyl(0.012, 0.012, 0.22, steel, 0.55, 0.86, z)), box(1.1, 0.62, 0.07, bedM, 0, 0.74, -0.45), box(1.16, 0.06, 0.09, steel, 0, 1.06, -0.45)];
-  const warm = o.day ? 7.5 : 16;
+  const warm = o.warm ?? (o.day ? 7.5 : 16);
   const lights = [light(K, 'spot', '#FFC27A', warm, [0.15, 2.9, -1.9], { at: [0, 0.75, -2.2], angle: 0.42, pen: 0.55, dist: 6, shadow: true }), light(K, 'point', '#FFB060', 0.5, [0, 2.1, -2.7], { dist: 2.5 }), light(K, 'dir', o.day ? '#FFF0D8' : '#7FB2FF', o.day ? 1.6 : 1.2, [-3.5, 2.8, -3.6], { at: [0.5, 0.6, -1.5] }), light(K, 'point', '#3CF08A', 1.4, [-0.72, 1.26, -2.3], { dist: 1.6 })];
   return { B: [...B, ...bedBack, ...lights], bedBody, blanketM, rails };
 }
@@ -248,7 +248,7 @@ function erDress(K, o = {}) { const { THREE, box, cyl, mat } = K, B = [];
 const ER2_PTS = { ...ER_PTS, head: [0, 0.93, -2.26], chest: [0, 0.86, -1.9], nurse: [1.0, 1.62, -0.85], nurseFeet: [1.0, 0, -0.85], cart: [-0.9, 1.34, -1.37] };
 const er2 = (o, cam, layers, notes) => (K) => { const R = erRoom(K, { ...o, fold: 2.12 }), D = erDress(K, o), mid = layers[0] === 'mid';
   return { stage: erStage(o), layers, add: [...R.B, ...D, ...(mid ? [...R.rails, grp(K.THREE, 'mid', R.bedBody, R.blanketM)] : [...R.bedBody, grp(K.THREE, 'blanket', R.blanketM), grp(K.THREE, 'rails', R.rails)])], cam, focus: o.focus || 2.3, exposure: o.day ? 0.86 : 0.84, points: ER2_PTS, quads: ER_Q, notes }; };
-const ER2 = { wall: '#8FB8B0', curtain: '#4E86A8', curtain2: '#6A9AC0', blanket: '#5E8FD0', trim: '#4F7A74', accent: '#FFE8C8', day: 1 }, ER2N = { ...ER2, day: 0, night: 1 };
+const ER2 = { wall: '#8FB8B0', curtain: '#4E86A8', curtain2: '#6A9AC0', blanket: '#5E8FD0', trim: '#4F7A74', accent: '#FFE8C8', day: 1, warm: 4.5 }, ER2N = { ...ER2, day: 0, night: 1, warm: 7 };   // a softer warm pool: the bed was blown out at 7.5-16
 const ER2_CAMS = { a: { pos: [1.3, 1.5, -0.6], look: [-0.2, 1.38, -2.6], fov: 50 }, b: { pos: [2.05, 1.55, 0.55], look: [-0.42, 1.18, -2.05], fov: 46 }, c: { pos: [1.5, 1.42, -1.3], look: [-0.35, 1.0, -2.45], fov: 52 }, w: { pos: [2.3, 1.75, 1.9], look: [-0.1, 1.05, -1.8], fov: 52 } };
 export const anglesER2 = {};
 for (const [k, c] of Object.entries(ER2_CAMS)) for (const [sfx, o] of [['', ER2], ['_night', ER2N]]) anglesER2['er2_' + k + sfx] = er2({ ...o, focus: k === 'w' ? 3.6 : k === 'b' ? 3.4 : 2.2 }, c, k === 'b' || k === 'w' ? ['mid'] : ['blanket', 'rails'], `ER v2 ${k}${sfx}`);
