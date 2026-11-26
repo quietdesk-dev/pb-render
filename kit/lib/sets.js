@@ -75,7 +75,7 @@ function erRoom(K, o = {}) {
   const bedBody = [box(1.05, 0.3, 2.15, steel, 0, 0.36, -1.55), box(1.0, 0.2, 2.05, mat('#EEF3F7'), 0, 0.6, -1.55)];
   for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) bedBody.push(cyl(0.025, 0.025, 0.2, steel, a * 0.45, 0.12, -1.55 + b * 0.95), cyl(0.05, 0.05, 0.04, mat('#2B2F38'), a * 0.45, 0.05, -1.55 + b * 0.95));
   const bl = o.blanket || '#6E9BD8';
-  const blanketM = [box(1.04, 0.06, 1.62, mat('#ffffff', { map: o.stars ? starTex(K, bl, '#FFE58A') : noiseTex(K, bl, 0.05, [2, 2]) }), 0, 0.73, -1.27), blob(K, 0.34, 0.1, 0.8, bl, 0, 0.77, -1.38), blob(K, 0.13, 0.07, 0.1, bl, -0.13, 0.79, -0.66), blob(K, 0.13, 0.07, 0.1, bl, 0.13, 0.79, -0.66), box(1.06, 0.1, 0.22, mat('#F2F5F8'), 0, 0.79, -2.03)];
+  const blanketM = [box(1.04, 0.06, 1.62, mat('#ffffff', { map: o.stars ? starTex(K, bl, '#FFE58A') : noiseTex(K, bl, 0.05, [2, 2]) }), 0, 0.73, -1.27), blob(K, 0.34, 0.1, 0.8, bl, 0, 0.77, -1.38), blob(K, 0.13, 0.07, 0.1, bl, -0.13, 0.79, -0.66), blob(K, 0.13, 0.07, 0.1, bl, 0.13, 0.79, -0.66), box(1.06, 0.1, 0.22, mat('#F2F5F8'), 0, 0.79, -(o.fold ?? 2.03))];
   const rails = [box(0.03, 0.05, 0.9, steel, 0.55, 0.95, -1.95), box(0.03, 0.05, 0.9, steel, 0.55, 0.83, -1.95), ...[-2.35, -1.55].map((z) => cyl(0.012, 0.012, 0.22, steel, 0.55, 0.86, z)), box(1.1, 0.62, 0.07, bedM, 0, 0.74, -0.45), box(1.16, 0.06, 0.09, steel, 0, 1.06, -0.45)];
   const warm = o.day ? 7.5 : 16;
   const lights = [light(K, 'spot', '#FFC27A', warm, [0.15, 2.9, -1.9], { at: [0, 0.75, -2.2], angle: 0.42, pen: 0.55, dist: 6, shadow: true }), light(K, 'point', '#FFB060', 0.5, [0, 2.1, -2.7], { dist: 2.5 }), light(K, 'dir', o.day ? '#FFF0D8' : '#7FB2FF', o.day ? 1.6 : 1.2, [-3.5, 2.8, -3.6], { at: [0.5, 0.6, -1.5] }), light(K, 'point', '#3CF08A', 1.4, [-0.72, 1.26, -2.3], { dist: 1.6 })];
@@ -166,7 +166,7 @@ function diner(K, o = {}) {
   for (const s of [-1, 1]) B.push(box(0.6, 0.9, 1.3, mat('#D8323C'), s * 2.55, 0.45, -1.5), box(0.15, 0.6, 1.3, mat('#B02A33'), s * 2.82, 1.0, -1.5), box(0.8, 0.05, 1.0, mat('#F2EDE4'), s * 2.1, 0.78, -1.5));
   // MID: the contest table (long, in front of the contestants) + plates, peppers, milk, water, a timer
   const T = [box(2.6, 0.06, 0.8, mat('#ffffff', { map: checkTex(K, '#E8404A', '#F7F2EA', 8, [10, 3]) }), 0, 0.76, -0.55), box(2.62, 0.7, 0.04, mat('#ffffff', { map: checkTex(K, '#D8323C', '#F2EDE4', 8, [6, 1]) }), 0, 0.42, -0.16)];
-  for (const sx of [-0.85, 0, 0.85]) { T.push(cyl(0.17, 0.15, 0.025, mat('#FFFFFF'), sx, 0.8, -0.5, 28), cyl(0.04, 0.035, 0.16, mat('#F7F7F2', { transparent: true, opacity: 0.85 }), sx + 0.3, 0.87, -0.62, 16), cyl(0.038, 0.033, 0.11, mat('#FFFFFF'), sx + 0.3, 0.86, -0.62, 16));
+  for (const sx of [-(o.seat ?? 0.85), 0, o.seat ?? 0.85]) { T.push(cyl(0.17, 0.15, 0.025, mat('#FFFFFF'), sx, 0.8, -0.5, 28), cyl(0.04, 0.035, 0.16, mat('#F7F7F2', { transparent: true, opacity: 0.85 }), sx + 0.3, 0.87, -0.62, 16), cyl(0.038, 0.033, 0.11, mat('#FFFFFF'), sx + 0.3, 0.86, -0.62, 16));
     if (sx) for (let k = 0; k < 2; k++) { const p = blob(K, 0.05, 0.035, 0.035, '#D8203A', sx - 0.04 + k * 0.08, 0.83, -0.48 + k * 0.03, 0.4); T.push(p, cyl(0.006, 0.008, 0.03, mat('#2E8B3E'), sx - 0.09 + k * 0.08, 0.84, -0.48 + k * 0.03).rotateZ(1.3)); } }
   T.push(box(0.22, 0.12, 0.12, mat('#2B2F38'), 1.15, 0.85, -0.75), box(0.18, 0.07, 0.01, emis(K, '#FF3A2A', 1.6), 1.15, 0.86, -0.688));
   // the crowd stand-ins far back are drawn in 2D by the spec (calm); here only the room
@@ -225,6 +225,34 @@ function tentIn(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [],
 const campB = (o = {}) => (K) => { const R = tentIn(K, o); return { stage: { ...campStage({}), fog: [3, 12], ambient: 0.9 }, layers: ['blanket'], add: [...R.B, grp(K.THREE, 'blanket', R.bag)], cam: { pos: [0.28, 0.92, 0.15], look: [-0.02, 0.15, -1.85], fov: 52 }, focus: 1.95, exposure: 1.1,
   points: { lieHead: [0, 0.2, -1.92], lieChest: [0, 0.17, -1.55], lantern: [0.42, 0.24, -1.9] }, quads: {}, notes: 'inside the tent: asleep in the sleeping bag (lieHead), lantern glow' }; };
 
+
+// ================= ER v2 (BUILD ORDER #0, boss 11-25: "the best set in the library"): the same room, fully dressed, the head point ON the pillow,
+// the blanket folded up to the chin, 4 angles (three-quarter, doctor side, low side, wide establishing with a nurse spot) x day / night =================
+function erDress(K, o = {}) { const { THREE, box, cyl, mat } = K, B = [];
+  for (let i = 0; i < 12; i++) B.push(box(1.22, 0.035, 0.02, mat('#F2F4F6'), -1.45, 2.36 - i * 0.115, -2.9).rotateX(0.5));   // window blinds, half open
+  B.push(box(0.04, 0.9, 0.02, mat('#C9CED6'), -2.0, 1.9, -2.88));
+  // headwall equipment: an oxygen flowmeter, a suction canister, a BP cuff basket, the nurse-call cord
+  B.push(box(0.12, 0.2, 0.08, mat('#E8EEF0'), -0.42, 1.68, -2.92), cyl(0.03, 0.03, 0.12, mat('#9FE8C0', { transparent: true, opacity: 0.8 }), -0.42, 1.72, -2.86), K.sphere(0.02, mat('#2F9E5B'), -0.42, 1.78, -2.85));
+  B.push(cyl(0.07, 0.07, 0.2, mat('#DDEFF8', { transparent: true, opacity: 0.85 }), 0.42, 1.7, -2.88), cyl(0.075, 0.075, 0.03, mat('#5A606A'), 0.42, 1.81, -2.88), box(0.24, 0.14, 0.12, mat('#4A6A8A'), 0.75, 1.62, -2.9));
+  B.push(cyl(0.006, 0.006, 0.7, mat('#8F98A3'), 0.3, 1.1, -2.6).rotateX(0.6));
+  // a rolling bedside table across the foot of the bed with a cup + a tray, a visitor jacket on the chair, a wall TV, a sanitizer dispenser, a whiteboard
+  B.push(box(0.75, 0.04, 0.38, mat('#E2D2B8'), 0.75, 1.0, -1.15), cyl(0.02, 0.02, 0.95, mat('#8F98A3'), 1.08, 0.5, -1.15), box(0.5, 0.04, 0.4, mat('#5A606A'), 1.08, 0.04, -1.15), cyl(0.035, 0.03, 0.1, mat('#F2F2F2'), 0.6, 1.07, -1.1), box(0.3, 0.02, 0.22, mat('#7FB0D8'), 0.85, 1.03, -1.18));
+  { const j = K.sphere(1, mat(o.jacket || '#C8502E'), 1.9, 0.56, -1.42); j.scale.set(0.24, 0.1, 0.22); B.push(j); }
+  B.push(box(0.05, 0.05, 0.4, mat('#3A3F4A'), 1.75, 2.35, -2.75), box(0.62, 0.38, 0.05, mat('#1A1D24'), 1.75, 2.28, -2.52), box(0.56, 0.32, 0.01, emis(K, o.night ? '#3A5A9A' : '#4A7AB8', o.night ? 1.0 : 0.5), 1.75, 2.28, -2.495));
+  B.push(box(0.1, 0.18, 0.08, mat('#F2F2F2'), 2.5, 1.3, -2.0), box(0.06, 0.04, 0.06, mat('#3FA8D8'), 2.5, 1.2, -1.97));
+  { const wb = K.plane(0.9, 0.6, mat('#ffffff', { map: K.canvasTex(256, 170, (g, w, h) => { g.fillStyle = '#FAFAF6'; g.fillRect(0, 0, w, h); g.lineWidth = 5; for (const [c, y] of [['#2F6FB8', 30], ['#2F9E5B', 70], ['#D84A3A', 110]]) { g.strokeStyle = c; g.beginPath(); g.moveTo(20, y); for (let x = 20; x < w - 20; x += 12) g.lineTo(x, y + 6 * Math.sin(x * 0.3)); g.stroke(); } g.strokeStyle = '#9AA3AD'; g.lineWidth = 6; g.strokeRect(3, 3, w - 6, h - 6); }) }), 2.52, 1.6, -0.9); wb.rotation.y = -Math.PI / 2; B.push(wb); }
+  // ceiling light panels + a vitals cart by the bed (left)
+  for (const z of [-0.6, -2.0]) B.push(box(0.8, 0.03, 0.5, emis(K, '#FFF8E8', o.night ? 0.3 : 1.2), 0.3, 2.93, z));
+  B.push(box(0.36, 0.5, 0.3, mat('#D6DEE4'), -0.9, 0.95, -1.4), box(0.3, 0.22, 0.05, mat('#2B2F38'), -0.9, 1.34, -1.4), box(0.26, 0.17, 0.01, emis(K, '#0d4a24', 1.2), -0.9, 1.34, -1.37), cyl(0.02, 0.02, 0.7, mat('#8F98A3'), -0.9, 0.35, -1.4));
+  return B; }
+const ER2_PTS = { ...ER_PTS, head: [0, 0.93, -2.26], chest: [0, 0.86, -1.9], nurse: [1.0, 1.62, -0.85], nurseFeet: [1.0, 0, -0.85], cart: [-0.9, 1.34, -1.37] };
+const er2 = (o, cam, layers, notes) => (K) => { const R = erRoom(K, { ...o, fold: 2.12 }), D = erDress(K, o), mid = layers[0] === 'mid';
+  return { stage: erStage(o), layers, add: [...R.B, ...D, ...(mid ? [...R.rails, grp(K.THREE, 'mid', R.bedBody, R.blanketM)] : [...R.bedBody, grp(K.THREE, 'blanket', R.blanketM), grp(K.THREE, 'rails', R.rails)])], cam, focus: o.focus || 2.3, exposure: o.day ? 0.86 : 0.84, points: ER2_PTS, quads: ER_Q, notes }; };
+const ER2 = { wall: '#8FB8B0', curtain: '#4E86A8', curtain2: '#6A9AC0', blanket: '#5E8FD0', trim: '#4F7A74', accent: '#FFE8C8', day: 1 }, ER2N = { ...ER2, day: 0, night: 1 };
+const ER2_CAMS = { a: { pos: [1.3, 1.5, -0.6], look: [-0.2, 1.38, -2.6], fov: 50 }, b: { pos: [2.05, 1.55, 0.55], look: [-0.42, 1.18, -2.05], fov: 46 }, c: { pos: [1.5, 1.42, -1.3], look: [-0.35, 1.0, -2.45], fov: 52 }, w: { pos: [2.3, 1.75, 1.9], look: [-0.1, 1.05, -1.8], fov: 52 } };
+export const anglesER2 = {};
+for (const [k, c] of Object.entries(ER2_CAMS)) for (const [sfx, o] of [['', ER2], ['_night', ER2N]]) anglesER2['er2_' + k + sfx] = er2({ ...o, focus: k === 'w' ? 3.6 : k === 'b' ? 3.4 : 2.2 }, c, k === 'b' || k === 'w' ? ['mid'] : ['blanket', 'rails'], `ER v2 ${k}${sfx}`);
+// the diner with the side seats INSIDE this camera's view (diner_a's +-0.85 m seats were off the plate): seats at +-0.5 m
 // ================= the D sets, kept for reuse (copies of sets195d's dorm + hall would go here; for now import their plates from _work/plates_d) =================
 export const angles = {
   er_kid_a: erA(ER_KID), er_kid_b: erB(ER_KID), er_adult_a: erA(ER_ADULT), er_adult_b: erB(ER_ADULT),
@@ -234,5 +262,7 @@ export const angles = {
   camp_a: campA(), camp_a_day: campA({ day: 1 }), camp_b: campB(),
   // variants so a batch never repeats a room (s198: an adult's room in terracotta + teal; a night ER in violet + green)
   bed_adult_a: bedA({ theme: 'teen', lit: 1, wall: '#B0705A', blanket: '#3A7A6A' }), bed_adult_a_dark: bedA({ theme: 'teen', wall: '#5A3A44', blanket: '#2A5A50' }),
+  ...anglesER2,
+  diner2_a: (K) => { const A = dinerA({ seat: 0.5 })(K); return { ...A, points: { ...A.points, headL: [-0.5, 1.3, -1.0], headR: [0.5, 1.3, -1.0], plateL: [-0.5, 0.81, -0.5], plateR: [0.5, 0.81, -0.5] }, notes: 'diner v2: three seats in view (+-0.5 m)' }; },
   er_alt_a: erA({ wall: '#8E8AB8', curtain: '#5E9A6A', curtain2: '#7AB88A', blanket: '#C88A5A', trim: '#5A5A8A', accent: '#FFE0C0' }), er_alt_b: erB({ wall: '#8E8AB8', curtain: '#5E9A6A', curtain2: '#7AB88A', blanket: '#C88A5A', trim: '#5A5A8A', accent: '#FFE0C0' }),
 };
