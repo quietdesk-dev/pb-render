@@ -22,7 +22,6 @@ const poly = (g, P) => { g.beginPath(); P.forEach((p, i) => (i ? g.lineTo(p[0], 
 const ellOf = (P) => { let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; for (const [x, y] of P) { x0 = min(x0, x); x1 = max(x1, x); y0 = min(y0, y); y1 = max(y1, y); } return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, rx: (x1 - x0) / 2, ry: (y1 - y0) / 2 }; };
 const pjOf = (ang) => (p) => X.proj(ang, p);
 const faceOf = (ang) => { const c = PL[ang].meta.cam.pos; return Math.atan2(c[0] - TUB.x, c[2] - TUB.z); };
-const mid = (ang, cx, cy, z) => [cx, cy, z];   // a camera key helper (x, y, zoom)
 export default function spec() {
   const { w, L0 } = X, END = X.dur;
   const tFreeze = w(1, 'freezing'), tFill = w(2, 'fill'), tTub = w(2, 'tub'), tLight = w(2, 'light'), tFire = w(2, 'fire');
@@ -59,7 +58,7 @@ export default function spec() {
     if (hk) { g.save(); g.lineCap = 'round'; const x0 = HO[0] + 4, y0 = HO[1] + 4; for (const [c, wd] of [['#120e18', 16], ['#9FE6F2', 10], ['rgba(255,255,255,0.8)', 3]]) { g.strokeStyle = c; g.lineWidth = wd; g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo(x0 + 20, y0 + 6, hit[0], hit[1]); g.stroke(); } g.restore(); }
     g.restore(); if (t > tBut3) G.steam(g, e.cx, e.cy, e.rx * 1.2, t, ss((t - tBut3) / 0.5), { n: 16, rise: 900, r: 70 * e.rx / 400, life: 1.3 }); };
   const YW = 'yard200_w', youW = X.place(YW, 'you', 'you05', 'calmWatch', { ex: 'proud' }, 0.27, 1), FW = pt(YW, 'fire'), eW = ellOf(ring(YW, TUB.r, TUB.rim)), bW = tubBox(pjOf(YW));
-  const zW0 = 0.74, cxW = (bW[0] + bW[2]) / 2 - 90, zW1 = 1.12;
+  const fitZ = (x0, x1) => Math.max(0.68, Math.min(1.3, 1080 * 0.86 / (x1 - x0))), zW0 = fitZ(youW.hx - 1.6 * youW.r, bW[2]), cxW = (youW.hx - 1.6 * youW.r + bW[2]) / 2, zW1 = 1.12;
   X.shot(YW, L0(2), tClever, { label: '3+4 WIDE yard: fill the tub, then push in: the fire', cam: X.KC(L0(2), [[L0(2), cxW, (bW[1] + bW[3]) / 2 - 120, zW0], [tLight - 0.2, cxW + 10, (bW[1] + bW[3]) / 2 - 100, zW0 * 1.04], [tFire + 0.15, (bW[0] + bW[2]) / 2 + 20, (bW[1] + bW[3]) / 2 + 60, zW1], [tClever, (bW[0] + bW[2]) / 2 + 20, (bW[1] + bW[3]) / 2 + 50, zW1 * 1.03]]),
     people: [X.who('you', youW, [[2.0, 'calmWatch', { ex: 'proud' }]], {})],
     fore: [layer(YW, 'mid', { after: (g, tl, v, t) => { const kf = t < tFire ? 0 : min(1.15, 1.15 * ss((t - tFire) / 0.3)) - 0.15 * ss((t - tFire - 0.3) / 0.3); if (kf > 0) G.fire(g, FW[0], FW[1] + 12, 1.0, t, kf, { spread: 1.3 }); else G.glow(g, FW[0], FW[1], 70, 'rgba(255,110,40,0.35)', 0.6); } })] });
@@ -68,7 +67,7 @@ export default function spec() {
   X.whip(L0(2), { dx: 150 });
   // ===== 5. "Clever." MEDIUM: YOU beside the tub, a proud nod; "But it gets so hot": the water boils, steam pours up -> a steam wipe =====
   const YA = 'yard200_a', you = X.place(YA, 'you', 'you05', 'calmWatch', { ex: 'proud' }, 0.27, 1), zY = X.headZ(you, 320), eA = ellOf(ring(YA, TUB.r, TUB.rim)), tSteam = tBut3 + 0.78;
-  X.shot(YA, tClever, tSteam, { label: '5 MEDIUM Clever: YOU nods, the water boils', cam: X.KC(tClever, [[tClever, you.hx + 2.6 * you.r, you.hy + 2.2 * you.r, zY], [tBut3, you.hx + 2.8 * you.r, you.hy + 2.3 * you.r, zY * 1.02], [tSteam, you.hx + 3.2 * you.r, you.hy + 2.6 * you.r, zY * 0.98]]),
+  X.shot(YA, tClever, tSteam, { label: '5 MEDIUM Clever: YOU nods, the water boils', cam: X.KC(tClever, [[tClever, you.hx + 1.3 * you.r, you.hy + 2.2 * you.r, zY], [tBut3, you.hx + 1.5 * you.r, you.hy + 2.3 * you.r, zY * 1.02], [tSteam, you.hx + 2.2 * you.r, you.hy + 2.6 * you.r, zY * 0.98]]),
     people: [X.who('you', you, [[tClever - 0.2, 'proudNod', { at: 0.45 }]], {})], fore: [layer(YA, 'mid')] });
   regPlate(YA, waterFx(YA, false));
   X.over.push((g, t) => { const u = (t - (tSteam - 0.3)) / 0.55; if (u <= 0 || u >= 1) return; const k = sin(PI * u); g.save(); for (let i = 0; i < 18; i++) { const x = (i * 131) % 1180 - 50, y = 2100 - 2200 * k + ((i * 97) % 500), r = 260 + (i % 4) * 60; g.fillStyle = `rgba(250,252,255,${(0.92 * k).toFixed(3)})`; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } g.restore(); });
@@ -81,15 +80,15 @@ export default function spec() {
   X.shake(tLeap, 22, 0.35);
   // ===== 7+8. WIDE x-ray yard: the scan line opens the real tub; the fire slides from under it into the side box; push in: heat flows through the pipes =====
   const YX = 'yard200_x', youX = X.place(YX, 'you', 'you05', 'calmWatch', { ex: 'proud' }, 0.27, 1), bX = tubBox(pjOf(YX)), ST = pt(YX, 'stove'), pjX = pjOf(YX);
-  const zX0 = 0.74, zX1 = 1.15, tPush = tBox - 0.55;
-  X.shot(YX, tSo4, tExc, { label: '7+8 WIDE x-ray: the fire moves into a box on the side', so: { diagram: true }, cam: X.KC(tSo4, [[tSo4, (bX[0] + bX[2]) / 2 - 60, (bX[1] + bX[3]) / 2 - 140, zX0], [tPush, (bX[0] + bX[2]) / 2 - 40, (bX[1] + bX[3]) / 2 - 120, zX0 * 1.04], [tBox + 0.2, (bX[2] + ST[0]) / 2 - 60, (bX[1] + bX[3]) / 2 - 40, zX1], [tExc, (bX[2] + ST[0]) / 2 - 50, (bX[1] + bX[3]) / 2 - 40, zX1 * 1.03]]),
+  const zX0 = fitZ(youX.hx - 1.6 * youX.r, ST[0] + 0.3 * (ST[0] - bX[2]) + 60), cX0 = (youX.hx - 1.6 * youX.r + ST[0] + 60) / 2, zX1 = 1.15, tPush = tBox - 0.55;
+  X.shot(YX, tSo4, tExc, { label: '7+8 WIDE x-ray: the fire moves into a box on the side', so: { diagram: true }, cam: X.KC(tSo4, [[tSo4, cX0, (bX[1] + bX[3]) / 2 - 140, zX0], [tPush, cX0 + 20, (bX[1] + bX[3]) / 2 - 120, zX0 * 1.04], [tBox + 0.2, (bX[2] + ST[0]) / 2 - 60, (bX[1] + bX[3]) / 2 - 40, zX1], [tExc, (bX[2] + ST[0]) / 2 - 50, (bX[1] + bX[3]) / 2 - 40, zX1 * 1.03]]),
     people: [X.who('you', youX, [[tSo4 - 1, 'calmWatch', { ex: 'proud' }], [tSide - 0.2, 'proudNod', { at: 0.3 }]], {})], fore: [layer(YX, 'mid')] });
   regPlate(YX, (g, tl, v, so, t) => { if (t < tSo4 - 0.05 || t > tExc + 0.05) return; xray(g, pjX, t, { k: ss((t - tSo4 - 0.05) / 0.5), fireX: ss((t - tMove) / (tBox - tMove + 0.2)), heat: t < tBox ? 'under' : 'mix', flowK: ss((t - tBox - 0.1) / 0.4) }); });
   X.key(tSo4, tPush, 'tub', () => bX);
   X.sf(tSo4 + 0.05, 'scan', -13);
   // ===== 9. MEDIUM-WIDE her in the tub, the x-ray stays on: hot (red) at the stove end, frozen blue at her end, she shivers =====
-  const YM = 'yard200_m', gmC = X.place(YM, [TUB.x - 0.38, TUB.water + 0.3, TUB.z - 0.22], 'gf200', 'lakeShock', {}, 0.25, 1), wMC = X.proj(YM, [TUB.x - 0.38, TUB.water, TUB.z - 0.22])[1], pjM = pjOf(YM), faceM = faceOf(YM), bM = tubBox(pjM), zM = X.headZ(gmC, 230);
-  X.shot(YM, tExc, tSo6, { label: '9 MEDIUM-WIDE x-ray: only hot at one end, she shivers', so: { diagram: true }, cam: X.KC(tExc, [[tExc, (bM[0] + bM[2]) / 2 + 40, gmC.hy + 2.4 * gmC.r, zM], [tSo6, (bM[0] + bM[2]) / 2 + 20, gmC.hy + 2.3 * gmC.r, zM * 1.05]]),
+  const YM = 'yard200_m', gmC = X.place(YM, [TUB.x - 0.38, TUB.water + 0.3, TUB.z - 0.22], 'gf200', 'lakeShock', {}, 0.25, 1), wMC = X.proj(YM, [TUB.x - 0.38, TUB.water, TUB.z - 0.22])[1], pjM = pjOf(YM), faceM = faceOf(YM), bM = tubBox(pjM), STM = pt(YM, 'stove'), zM = fitZ(bM[0] - 40, STM[0] + 120), cM = (bM[0] - 40 + STM[0] + 120) / 2;
+  X.shot(YM, tExc, tSo6, { label: '9 MEDIUM-WIDE x-ray: only hot at one end, she shivers', so: { diagram: true }, cam: X.KC(tExc, [[tExc, cM, (gmC.hy + bM[3]) / 2, zM], [tSo6, cM - 10, (gmC.hy + bM[3]) / 2 - 10, zM * 1.05]]),
     people: [X.who('gf', gmC, [[tExc - 1.0, 'lakeShock', { at: 0.75 }]], { clipBelow: wMC })],
     fore: [layer(YM, 'mid', { after: (g, tl, v, t) => xray(g, pjM, t, { k: ss((t - tExc + 0.05) / 0.35), face: faceM, fireX: 1, heat: 'oneEnd', ice: ss((t - tOne + 0.3) / 0.5), flowK: 1 }) })] });
   // ===== 10+11. night: the pump on its crate, the x-ray pipes flowing in a loop -> pull back: YOU yawning, the moon arcs over, dawn; "Genius." a gleam =====

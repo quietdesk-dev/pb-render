@@ -43,7 +43,7 @@ export function xray(g, pj, t, o = {}) {
   const heat = o.heat || 'under', gr = heat === 'oneEnd' ? g.createLinearGradient(wx1, 0, wx0, 0) : g.createLinearGradient(0, wy1, 0, wy0);
   if (heat === 'oneEnd') { gr.addColorStop(0, 'rgba(255,90,40,0.9)'); gr.addColorStop(0.35, 'rgba(255,170,60,0.75)'); gr.addColorStop(0.65, 'rgba(80,170,255,0.7)'); gr.addColorStop(1, 'rgba(60,120,255,0.85)'); }
   else if (heat === 'mix') { const p = 0.5 + 0.5 * sin(t * 2); gr.addColorStop(0, `rgba(255,${150 + 20 * p},70,0.8)`); gr.addColorStop(1, 'rgba(255,190,110,0.7)'); }
-  else if (heat === 'cool') { gr.addColorStop(0, 'rgba(70,190,230,0.75)'); gr.addColorStop(1, 'rgba(120,220,245,0.7)'); }
+  else if (heat === 'cool') { gr.addColorStop(0, 'rgba(20,90,140,0.7)'); gr.addColorStop(1, 'rgba(60,160,210,0.55)'); }
   else { gr.addColorStop(0, 'rgba(255,80,30,0.95)'); gr.addColorStop(0.5, 'rgba(255,150,60,0.75)'); gr.addColorStop(1, 'rgba(110,190,255,0.7)'); }
   g.fillStyle = gr; path(g, water); g.fill();
   // the surface line (wavy) + rising heat shimmer
