@@ -566,6 +566,19 @@ function car(K, o = {}) { const { THREE, box, cyl, mat } = K, C = { ...CARC, ...
     if (!o.noD) DASH.push(g, carBar(K, [-0.34, 0.68, -0.12], [-0.34, 0.6, -0.42], 0.05, blk)); }
   // the interior rear-view mirror (in DASH: it sits between the heads in the front views)
   DASH.push(carBar(K, [0, 1.25, -0.36], [0, 1.17, -0.37], 0.02, blk), box(0.22, 0.06, 0.02, blk, 0, 1.15, -0.37), box(0.2, 0.045, 0.005, mat('#BFD8F0'), 0, 1.15, -0.358));
+  // FRONT-VIEW detail (builder 10, o.front: car_d / car_p / car_w only, so the s / ps / v plates stay as accepted): the close front cameras see only the dash TOP pad
+  // (the vents + gauges face the driver), so the band gets: a two-tone pad (navy + a plum-red leather top with cream stitching), a glowing ambient strip on the cabin
+  // edge (the dashboard light; cyan, brighter at night), round speaker grilles, a phone on a mount right of the wheel (yellow case, its back to us),
+  // the sun visors (driver's down) under the roof edge and a round tag hanging from the mirror (the wide)
+  if (o.front) { const pad = mat('#6A2440'), stitch = mat('#F2E6CC'), grille = mat('#151826');
+    DASH.push(box(1.5, 0.012, 0.36, pad, 0, 0.786, -0.62), box(1.48, 0.004, 0.006, stitch, 0, 0.7935, -0.46), box(1.48, 0.004, 0.006, stitch, 0, 0.7935, -0.79));
+    DASH.push(box(1.46, 0.01, 0.014, emis(K, '#3AE0E8', nt ? 2.6 : 1.3), 0, 0.787, -0.428));
+    for (const sx of [-1, 1]) { const s = cyl(0.06, 0.06, 0.006, grille, sx * 0.56, 0.794, -0.5, 24); DASH.push(s); for (let i = -2; i <= 2; i++) DASH.push(box(0.1 - Math.abs(i) * 0.016, 0.002, 0.006, mat('#2E3450'), sx * 0.56, 0.798, -0.5 + i * 0.02)); }
+    { const g = new THREE.Group(); g.position.set(-0.17, 0.79, -0.47); g.add(cyl(0.022, 0.026, 0.012, blk, 0, 0.006, 0, 16), cyl(0.008, 0.008, 0.05, blk, 0, 0.035, 0, 8), box(0.05, 0.03, 0.02, blk, 0, 0.06, 0.0));
+      const ph = new THREE.Group(); ph.position.set(0, 0.125, 0.005); ph.rotation.x = -0.12; ph.add(box(0.078, 0.15, 0.012, mat('#F2C230'), 0, 0, 0), box(0.026, 0.03, 0.004, mat('#1C1E28'), 0.018, 0.05, -0.008), K.sphere(0.006, mat('#3A4270'), 0.012, 0.055, -0.011), box(0.07, 0.008, 0.016, blk, 0, -0.07, 0.0));
+      g.add(ph); DASH.push(g); }
+    { const vD = box(0.36, 0.13, 0.022, mat(C.liner), -0.36, 1.185, -0.33); vD.rotation.x = 0.25; DASH.push(vD, box(0.12, 0.05, 0.004, mat('#E8F0FF'), -0.42, 1.17, -0.345), box(0.36, 0.022, 0.13, mat(C.liner), 0.36, 1.24, -0.28)); }
+    DASH.push(cyl(0.002, 0.002, 0.09, mat('#F2E6CC'), 0, 1.08, -0.37, 6), cyl(0.035, 0.035, 0.006, mat('#E2603C'), 0, 1.02, -0.37, 20).rotateX(Math.PI / 2)); }
   const Ls = nt ? [light(K, 'dir', '#8A9AFF', 0.8, [4, 6, 6], { at: [0, 0.5, 0] }), light(K, 'point', '#5AC8FF', 0.7, [-0.2, 0.75, -0.3], { dist: 1.4 }), light(K, 'point', '#FFB070', 0.9, [0.5, 1.6, -0.2], { dist: 2.6 }), light(K, 'point', '#C88AFF', 0.5, [0, 1.15, 0.7], { dist: 2.2 })]
     : [light(K, 'dir', '#FFE2B0', 2.4, [-4, 6, -8], { at: [0, 0.5, 0], shadow: true }), light(K, 'dir', '#A8C8FF', 0.8, [4, 5, 6], { at: [0, 0.5, 0] }), light(K, 'point', '#FFE8C8', 0.55, [0, 1.15, 0.15], { dist: 2.4 }), light(K, 'point', '#FFD8B0', 0.35, [0, 1.0, -0.7], { dist: 1.8 })];
   return { B: [...B, ...Ls], W: carWorld(K, o), DASH, CON }; }
@@ -582,14 +595,16 @@ const CAR_PTS = { dHip: [-0.34, 0.55, 0.12], dHead: [-0.34, 0.98, 0.08], dChest:
 const CAR_Q = { windshield: [[-0.72, 1.25, -0.37], [0.72, 1.25, -0.37], [0.74, 0.8, -0.9], [-0.74, 0.8, -0.9]], gauges: [[-0.51, 0.675, -0.405], [-0.17, 0.675, -0.405], [-0.17, 0.525, -0.405], [-0.51, 0.525, -0.405]],
   screen: [[-0.1, 0.685, -0.405], [0.1, 0.685, -0.405], [0.1, 0.555, -0.405], [-0.1, 0.555, -0.405]], windowD: [[-0.76, 1.24, 0.4], [-0.76, 1.24, -0.75], [-0.76, 0.89, -0.75], [-0.76, 0.89, 0.4]] };
 const CAR_CAMS = {
-  d: { pos: [-0.34, 1.0, -2.6], look: [-0.34, 0.9, 0.1], fov: 30, layers: ['dash'], notes: 'DRIVER medium from the front, through the windshield: the driver (dHip) behind the wheel (layer dash = hood, cowl, A-pillars, dash, wheel, mirror; hands at gripL/gripR go UNDER it), the headrest + the rear window behind' },
-  w: { pos: [0, 1.08, -3.7], look: [0, 0.88, 0.2], fov: 34, layers: ['dash'], notes: 'WIDE front through the windshield: both front seats (dHip + pHip), the dash + wheel (layer dash), the back seat + rear window, the road behind; heads ~210 px at z 0.67 (a <1.5 s establishing beat)' },
-  p: { pos: [0.34, 1.0, -2.6], look: [0.34, 0.9, 0.1], fov: 30, layers: ['dash'], notes: 'PASSENGER medium from the front: the passenger (pHip) behind the dash (layer dash; the passenger airbag door at airbagP), the driver cut at the frame edge' },
+  // builder 10 (boss review of cart3): the front cameras moved CLOSER + a little higher (was d/p pos z -2.6 y 1.0 fov 30, w pos [0,1.08,-3.7] fov 34): the dash band went
+  // from ~39-51% of the frame to ~22-25% with the head at the frame middle (frame cy = p.hy + 0.15 r); the grips now sit ABOVE the dash edge (fists on the rim, the rim drawn over them)
+  d: { pos: [-0.34, 1.12, -1.6], look: [-0.34, 0.96, 0.1], fov: 44, front: 1, layers: ['dash'], notes: 'DRIVER medium from the front, through the windshield: the driver (dHip) behind the wheel (layer dash = hood, cowl, A-pillars, dash, wheel, mirror; hands at gripL/gripR go UNDER it), the headrest + the rear window behind' },
+  w: { pos: [0, 1.22, -1.4], look: [0, 1.08, 0.1], fov: 74, front: 1, layers: ['dash'], notes: 'WIDE front through the windshield: both front seats (dHip + pHip), the dash + wheel (layer dash), the back seat + rear window, the road behind; heads ~230 px (a <1.5 s establishing beat), frame the heads at y ~1040 (cy = p.hy - 80 / z)' },
+  p: { pos: [0.34, 1.12, -1.6], look: [0.34, 0.96, 0.1], fov: 44, front: 1, layers: ['dash'], notes: 'PASSENGER medium from the front: the passenger (pHip) behind the dash (layer dash; the passenger airbag door at airbagP), the driver cut at the frame edge' },
   ps: { pos: [-0.62, 1.0, 0.0], look: [0.34, 0.86, -0.02], fov: 76, layers: ['console'], noD: 1, notes: 'PASSENGER profile from the driver seat (no driver seat, no wheel): faces screen LEFT (f -1) to the windshield, the console hides hip + thighs, his window + the roadside behind (feet on the dash: dashTopP)' },
   v: { pos: [-0.34, 1.06, 0.15], look: [-0.34, 0.5, -3], fov: 76, layers: ['dash'], pov: 1, notes: 'DRIVER POV over the wheel: the back plate is the OUTSIDE ONLY (road, sign, cars ahead); the whole car (roof, pillars, dash, wheel, gauges, mirror) is layer dash, so a deer / water / ice / a crash goes BETWEEN. No person: an INSERT (<= 3 s) or draw hands on the wheel' },
   s: { pos: [0.62, 1.0, 0.0], look: [-0.34, 0.86, -0.02], fov: 76, layers: ['console'], noP: 1, notes: 'DRIVER profile from the passenger seat (no passenger seat): he faces screen RIGHT (f 1) at the wheel (hands over the rim), the console (layer console) hides hip + thighs, his window + the road behind him, the windshield at the right' },
 };
-const carA = (o, c) => (K) => { const R = car(K, { ...o, noP: c.noP, noD: c.noD }), L = c.layers, add = [...R.W];
+const carA = (o, c) => (K) => { const R = car(K, { ...o, noP: c.noP, noD: c.noD, front: c.front }), L = c.layers, add = [...R.W];
   if (c.pov) add.push(grp(K.THREE, 'dash', R.B, R.DASH, R.CON));   // POV: the back plate = the outside only; the WHOLE car is the fore (draw a deer / water / ice between)
   else { add.push(...R.B); add.push(L.includes('dash') ? grp(K.THREE, 'dash', R.DASH) : grp(K.THREE, null, R.DASH)); add.push(L.includes('console') ? grp(K.THREE, 'console', R.CON) : grp(K.THREE, null, R.CON)); }
   return { stage: carStage(o), layers: L, add, cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.95, exposure: o.out === 'night' ? 1.0 : 0.85, points: CAR_PTS, quads: CAR_Q, notes: `car ${o.out || 'road'}: ${c.notes}` }; };
