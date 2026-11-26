@@ -260,6 +260,9 @@ export const angles = {
   bed_teen_a: bedA({ theme: 'teen', lit: 1 }), bed_teen_a_dark: bedA({ theme: 'teen' }), bed_teen_b_dark: bedB({ theme: 'teen' }), bed_teen_b: bedB({ theme: 'teen', lit: 1 }),
   diner_a: dinerA(), diner_b: dinerB(),
   camp_a: campA(), camp_a_day: campA({ day: 1 }), camp_b: campB(),
+  // camp_c: the same camp from the right, closer (a second angle so a camp scene can change pictures every phrase)
+  camp_c: (K) => ({ ...campA()(K), cam: { pos: [1.25, 1.12, 0.15], look: [-0.05, 0.98, -1.4], fov: 48 }, focus: 2.0, notes: 'hunting camp night, from the right, closer' }),
+  camp_c_day: (K) => ({ ...campA({ day: 1 })(K), cam: { pos: [1.25, 1.12, 0.15], look: [-0.05, 0.98, -1.4], fov: 48 }, focus: 2.0, notes: 'hunting camp day, from the right, closer' }),
   // variants so a batch never repeats a room (s198: an adult's room in terracotta + teal; a night ER in violet + green)
   bed_adult_a: bedA({ theme: 'teen', lit: 1, wall: '#B0705A', blanket: '#3A7A6A' }), bed_adult_a_dark: bedA({ theme: 'teen', wall: '#5A3A44', blanket: '#2A5A50' }),
   ...anglesER2,
