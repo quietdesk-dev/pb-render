@@ -171,3 +171,21 @@ A.sickBed = (t, o = {}) => { const P = baseS(t, o), ga = o.gagAt ?? 0.9, k0 = cl
   const tF = [lerp(lerp(S[0] + 26, Hd[0] + 22, kp), S[0] + 46, kg), lerp(lerp(S[1] + 60, Hd[1] + 4, kp), S[1] + 74, kg)], tB = [lerp(lerp(S[0] + 18, Hd[0] - 16, kp), S[0] + 30, kg), lerp(lerp(S[1] + 62, Hd[1] + 2, kp), S[1] + 78, kg)];
   reach(P, 'F', tF, 1.1); reach(P, 'B', tB, 1.1); P.hF = P.hB = 'palm'; P.ex = 'pain'; P.puff = heave > 0.2 ? 1 : 0; P.mouth = kg > 0.5 ? 0 : 0.15 + 0.15 * th; return P; };
 LIB.push('sickBed');
+
+// ---------- CAR (builder 9, 2026-11-26) ----------
+//   drive {gF, gB, hub, sq, steer, shake, jolt, ex, exAt, look}   SEATED at the wheel, both hands ON the rim (IK to the grip points), always seated.
+//     gF / gB / hub = rig units RELATIVE TO THE HIP (make them with driveGrips(p, gripF, gripB, hub, sq) from the plate points of the car set);
+//     sq = the rim squash in screen x (1 = the front views, ~0.35 = the profile car_s); steer = a wobble amplitude (rad) or keys [[t, rad], ...] (the grips turn round the hub);
+//     shake = white-knuckle tremble (0..1); jolt = [t, ...] a hard brake: the body lurches toward the wheel and back (0.55 s); ex / exAt = the face; look = the eyes.
+const exAt2 = (list, t, def) => { let e = def; for (const [t0, x] of list || []) if (t >= t0) e = x; return e; };
+const steerAt = (s, t) => { if (!s) return 0; if (typeof s === 'number') return s * sin(t * 1.15) * 0.6 + s * 0.4 * sin(t * 0.47 + 1); let i = 0; while (i + 1 < s.length && t >= s[i + 1][0]) i++;
+  const a = s[i], b = s[Math.min(i + 1, s.length - 1)]; if (a === b || t <= a[0]) return a[1]; return lerp(a[1], b[1], ss((t - a[0]) / (b[0] - a[0]))); };
+A.drive = (t, o = {}) => { const P = A.seated(t, { furn: false }), hub = o.hub || [44, -40], sq = o.sq ?? 1, gF = o.gF || [56, -52], gB = o.gB || [64, -36], ang = steerAt(o.steer, t);
+  let jk = 0; for (const tj of o.jolt || []) { const u = (t - tj) / 0.55; if (u > -0.1 && u < 1) jk = max(jk, u < 0 ? -0.15 * sin(PI * (u + 0.1) / 0.1) : sin(PI * u) * Math.exp(-1.2 * u)); }
+  P.lean += 0.2 * jk; P.head += 0.12 * jk - 0.02 + 0.02 * sin(t * 0.8); const sh = (o.shake || 0) * 1.6;
+  const rot = (g, k) => { const dx = (g[0] - hub[0]) / sq, dy = g[1] - hub[1], c = cos(ang), s = sin(ang); return [P.rx + hub[0] + sq * (dx * c - dy * s) + sh * sin(t * 31 + k), P.ry + hub[1] + dx * s + dy * c + sh * cos(t * 27 + k)]; };
+  for (const [side, g, k] of [['F', gF, 0], ['B', gB, 2]]) { const T = rot(g, k), S = shoulderOf(P); reach(P, side, T, Math.atan2(T[0] - S[0], T[1] - S[1]), true); }
+  P.hF = P.hB = 'grip'; P.ex = exAt2(o.exAt, t, o.ex || 'calm'); if (o.look != null) P.look = o.look; P.mouth = jk > 0.3 ? 0.35 * jk : P.mouth; return P; };
+LIB.push('drive');
+// the grip points of a placed driver (p = X.place(ang, 'dHip', who, 'drive', {}, 0.25, f, {by: 'hip'})) from plate px points -> the drive options (rig units from the hip)
+export function driveGrips(p, gF, gB, hub, sq = 1) { const P = A.drive(0, {}), f = (q) => [(q[0] - p.x) / (p.sc * p.f) - P.rx, (q[1] - p.y) / p.sc - P.ry]; return { gF: f(gF), gB: f(gB), hub: f(hub), sq }; }
