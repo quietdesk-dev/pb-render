@@ -861,11 +861,11 @@ function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out ==
   const L = o.layers || [], W = (arr, layer) => { const g = new THREE.Group(); arr.forEach((m) => g.add(m)); if (layer && L.includes(layer)) g.userData.layer = layer; return g; };
   const G = new THREE.Group(); G.add(W(B), W(P, 'patio'), W(GR, 'grill'), W(BED, 'bed')); G.scale.setScalar(BY_S); return G; }
 const byStage = (o) => o.out === 'dusk'
-  ? { mood: 'night', fov: 40, fog: [14, 60], fogColor: '#4a2e6a', sky: ['#1e1a5a', '#6a3a8a', '#ff9a5a'], ambient: 1.8, ambientSky: '#b8a0ff', keyColor: '#ffb070', keyIntensity: 1.0, keyPos: [-6, 4, -8], shadowSize: 4, bloom: 0.4, bloomThreshold: 0.82, dof: 0.008, sat: 1.32, con: 1.08, shadowTint: '#2a1e6a', highTint: '#ffb070' }
+  ? { mood: 'night', fov: 40, fog: [14, 60], fogColor: '#4a2e6a', sky: ['#1e1a5a', '#6a3a8a', '#ff9a5a'], ambient: 2.1, ambientSky: '#b8a0ff', keyColor: '#ffb070', keyIntensity: 1.0, keyPos: [-6, 4, -8], shadowSize: 4, bloom: 0.4, bloomThreshold: 0.82, dof: 0.008, sat: 1.32, con: 1.08, shadowTint: '#2a1e6a', highTint: '#ffb070' }
   : { mood: 'golden', fov: 40, fog: [16, 70], fogColor: '#a8d0f0', sky: ['#2f6fe0', '#6fb0f0', '#ffe8c0'], ambient: 1.25, ambientSky: '#dfeaff', keyColor: '#fff0c8', keyIntensity: 1.35, keyPos: [-4, 7, 3], shadowSize: 4, bloom: 0.2, bloomThreshold: 0.92, dof: 0.008, sat: 1.4, con: 1.06, shadowTint: '#2a3a7a', highTint: '#ffd8a8' };
 // points (FINAL metres): standing = xFeet (ground) + xHead (about where the head lands; standOn lands the feet); seated = xHip (by: 'hip') + xHead
 const BY_PTS = { tblHip: [-1.5, 0.275, 0.92], tblHead: [-1.5, 0.71, 0.92], tableTop: [-1.5, 0.385, 1.3], pitcher: [-1.275, 0.45, 1.325], cookFeet: [1.2, 0.006, 2.12], cookHead: [1.2, 0.89, 2.12], griddle: [1.2, 0.47, 1.8],
-  bedFeet: [1.5, 0.006, -2.55], bedHead: [1.5, 0.89, -2.55], bedTop: [1.5, 0.25, -2.1], tomato: [1.2, 0.4, -2.05], lawnFeet: [0.15, 0.006, -1.6], lawnHead: [0.15, 0.89, -1.6], swingFeet: [-1.1, 0.006, -3.3], swingHead: [-1.1, 0.89, -3.3],
+  bedFeet: [1.5, 0.006, -2.55], bedHead: [1.5, 0.89, -2.55], bedTop: [1.5, 0.25, -2.1], tomato: [1.2, 0.4, -2.05], lawnFeet: [-0.3, 0.006, -1.8], lawnHead: [-0.3, 0.89, -1.8], swingFeet: [-1.1, 0.006, -3.3], swingHead: [-1.1, 0.89, -3.3],
   tire: [-1.45, 0.5, -3.83], doghouse: [-3.8, 0.2, -1.6], shed: [3.0, 0.6, -5.0], door: [0.5, 0.55, 2.98], window: [2.7, 0.82, 2.99], floor: [-0.2, 0, -1.6] };
 const BY_CAMS = {
   w: { pos: [-0.5, 1.5, 2.7], look: [0.2, 0.25, -2.6], fov: 58, layers: ['bed'], notes: 'WIDE from the back porch (high, the fence line stays above the heads): the lawn, the tree + tire swing (left), the garden bed (right, layer bed: a person behind it), the shed, the fence + the neighbors (a person at lawnFeet / swingFeet with feet in view: an establishing beat <= 1.5 s)' },
@@ -873,7 +873,8 @@ const BY_CAMS = {
   b: { pos: [1.3, 0.95, 0.6], look: [1.1, 0.6, 2.2], fov: 54, layers: ['grill'], notes: 'GRIDDLE: the cook behind the flat-top (cookFeet; the cart hides the legs), burgers + hot dogs in front, the house: back door, window, porch light, string lights behind' },
   c: { pos: [1.35, 0.8, -0.55], look: [1.5, 0.6, -2.6], fov: 48, layers: ['bed'], notes: 'GARDEN: standing behind the raised bed (bedFeet; tomatoes in cages, marigolds, sunflowers hide the legs), the lawn, the shed + fence + neighbors behind' },
 };
-const byA = (o, c) => (K) => ({ stage: byStage(o), layers: c.layers, add: [backyard(K, { ...o, layers: c.layers })], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: o.out === 'dusk' ? 2.0 : 1.1, points: BY_PTS, quads: {}, notes: `backyard ${o.out || 'day'}: ${c.notes}` });
+const byA = (o, c) => (K) => ({ stage: byStage(o), layers: c.layers, add: [backyard(K, { ...o, layers: c.layers }), light(K, 'dir', o.out === 'dusk' ? '#c8a0ff' : '#fff0d8', o.out === 'dusk' ? 0.6 : 0.9, [0.5, 2.5, -3], { at: [1.1, 0.5, 2.5] }), light(K, 'dir', o.out === 'dusk' ? '#ffc890' : '#fff4e0', o.out === 'dusk' ? 1.0 : 0.5, [-0.5, 2.0, 3.5], { at: [0, 0.4, -2.5] })],   // + a fill from the house side (dusk: the string-light glow) onto the yard faces w / a / c see   // b13: a fill from the yard side (the key grazed the house wall: yard_b saw only unlit faces)
+  cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: o.out === 'dusk' ? 2.0 : 1.1, points: BY_PTS, quads: {}, notes: `backyard ${o.out || 'day'}: ${c.notes}` });
 export const anglesBackyard = {};
 for (const [k, c] of Object.entries(BY_CAMS)) for (const [sfx, o] of [['', {}], ['_dusk', { out: 'dusk' }]]) anglesBackyard['yard_' + k + sfx] = byA(o, c);
 Object.assign(angles, anglesBackyard);
@@ -888,7 +889,7 @@ Object.assign(angles, anglesBackyard);
 // Angle m is the MIRROR POV: the camera stands in the mirror (the left wall is not built for m), so a person at the sink looks straight into the lens.
 // Variants: '' = day (frosted window bright), '_night' (window navy + moon, warmer light). Named points / cameras in FINAL metres (= real x 0.5).
 const BA_S = 0.5;
-const BAC = { wall: '#24A89E', tile: '#EE6A94', tileLine: '#B23C6A', stall: '#3A78E0', stallLine: '#1C449A', floorA: '#2A3A8A', floorB: '#EFE2C8', vanity: '#6A2E7A', counter: '#F0E4CC', lid: '#F29A2A', towel: '#F2A23A', towel2: '#F2C230', robe: '#8A5AE0', mat: '#F2C230' };
+const BAC = { wall: '#24A89E', tile: '#EE6A94', tileLine: '#B23C6A', stall: '#3A78E0', stallLine: '#1C449A', floorA: '#22307A', floorB: '#4FC0B0', vanity: '#6A2E7A', counter: '#F0E4CC', lid: '#F29A2A', towel: '#F2A23A', towel2: '#F2C230', robe: '#8A5AE0', mat: '#F2C230' };
 const mirrorTex = (K) => K.canvasTex(256, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#CDEEFA'); gr.addColorStop(0.5, '#96CFEA'); gr.addColorStop(1, '#78B0DC'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
   g.fillStyle = 'rgba(255,255,255,0.55)'; for (const [x, d] of [[60, 34], [130, 16], [170, 10]]) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x + d, 0); g.lineTo(x + d - 110, h); g.lineTo(x - 110, h); g.fill(); } });
 const frostTex = (K, base) => K.canvasTex(128, 256, (g, w, h) => { g.fillStyle = base; g.fillRect(0, 0, w, h); const r = rng(8); for (let i = 0; i < 40; i++) { g.fillStyle = `rgba(255,255,255,${0.1 + 0.18 * r()})`; g.fillRect(r() * w, 0, 2 + r() * 4, h); } });
@@ -906,7 +907,7 @@ function bathroom(K, o = {}) { const { THREE, box, cyl, mat } = K, nt = o.out ==
   B.push(box(0.02, 1.1, 2.75, tileM([2.3, 0.9]), 1.74, 0.55, 0.225), trim(0.06, 2.75, 1.73, 1.12, 0.225));   // right wainscot
   if (!o.noLeft) B.push(box(0.02, 1.9, 0.75, tileM([0.6, 1.6]), -1.74, 0.95, -1.825), box(0.02, 1.1, 3.05, tileM([2.5, 0.9]), -1.74, 0.55, 0.08), trim(0.06, 3.05, -1.73, 1.12, 0.08));
   // the window over the tub (frosted day / navy night + moon), a plant on the sill
-  { const wx = -0.9, win = nt ? emis(K, '#22306A', 0.35) : emis(K, '#CDEBFA', 0.55); B.push(box(1.0, 0.72, 0.06, white, wx, 1.9, -2.18), box(0.9, 0.62, 0.02, win, wx, 1.9, -2.15), box(0.04, 0.62, 0.03, white, wx, 1.9, -2.14), box(1.1, 0.05, 0.16, white, wx, 1.56, -2.12));
+  { const wx = -0.9, win = nt ? emis(K, '#22306A', 0.35) : mat('#ffffff', { map: skyline(K, { sun: true, top: '#3a80e0', mid: '#8cc4f0', low: '#e0ecf4' }), emissive: new THREE.Color('#ffffff'), emissiveMap: skyline(K, { sun: true, top: '#3a80e0', mid: '#8cc4f0', low: '#e0ecf4' }), emissiveIntensity: 0.3 }); B.push(box(1.0, 0.72, 0.06, white, wx, 1.9, -2.18), box(0.9, 0.62, 0.02, win, wx, 1.9, -2.15), box(0.04, 0.62, 0.03, white, wx, 1.9, -2.14), box(1.1, 0.05, 0.16, white, wx, 1.56, -2.12));
     if (nt) B.push(K.sphere(0.06, emis(K, '#FFF3C8', 1.6), wx + 0.25, 2.06, -2.13));
     B.push(cyl(0.07, 0.05, 0.12, mat('#C8642E'), wx + 0.35, 1.64, -2.1, 12), blob(K, 0.12, 0.1, 0.09, '#2FA048', wx + 0.35, 1.76, -2.1)); }
   // the TUB (x -1.75..-0.05, z -2.2..-1.45, rim 0.56): back + ends + water + foam behind the bather = back plate; apron + front rim + front water/foam = layer 'tub'
@@ -921,14 +922,15 @@ function bathroom(K, o = {}) { const { THREE, box, cyl, mat } = K, nt = o.out ==
     B.push(cyl(0.04, 0.04, 0.2, mat('#1FB0C0'), -0.25, 0.67, -2.12, 12), cyl(0.035, 0.035, 0.16, mat('#F2662A'), -0.15, 0.65, -2.1, 12), cyl(0.012, 0.012, 0.04, mat('#ffffff'), -0.25, 0.79, -2.12, 6), blob(K, 0.07, 0.05, 0.06, '#FF7AB0', -0.42, 0.6, -2.12));
     B.push(rot(cyl(0.025, 0.025, 0.16, chrome, -1.66, 0.72, -1.825, 10), 'z', Math.PI / 2), cyl(0.035, 0.035, 0.03, chrome, -1.72, 0.72, -1.825, 10)); for (const dz of [-0.14, 0.14]) B.push(cyl(0.03, 0.03, 0.06, chrome, -1.72, 0.86, -1.825 + dz, 8), box(0.02, 0.02, 0.08, chrome, -1.69, 0.9, -1.825 + dz)); }
   // the SHOWER STALL (x 0.45..1.75, z -2.2..-1.15): tray, head on an arm, valve, soap niche; layer 'glass' = the frosted band (to 1.5 m) + chrome frame + a towel over the rail
-  { B.push(box(1.3, 0.08, 1.05, white, 1.1, 0.04, -1.675), carBar(K, [1.1, 2.0, -2.18], [1.1, 2.12, -1.98], 0.03, chrome)); const sh = cyl(0.1, 0.06, 0.05, chrome, 1.1, 2.08, -1.93, 18); sh.rotation.x = 0.5; B.push(sh, box(0.012, 0.012, 0.01, mat('#4A5060'), 1.1, 2.05, -1.9));
+  { B.push(box(1.3, 0.08, 1.05, white, 1.1, 0.04, -1.675), carBar(K, [1.1, 2.12, -2.18], [1.1, 2.26, -1.98], 0.03, chrome)); const sh = cyl(0.1, 0.06, 0.05, chrome, 1.1, 2.22, -1.93, 18);   // b13: the head higher (it sat behind the bather's head top)
+    sh.rotation.x = 0.5; B.push(sh, box(0.012, 0.012, 0.01, mat('#4A5060'), 1.1, 2.19, -1.9));
     B.push(rot(cyl(0.05, 0.05, 0.03, chrome, 1.1, 1.15, -2.18, 16), 'x', Math.PI / 2), box(0.12, 0.025, 0.04, chrome, 1.1, 1.15, -2.15), box(0.36, 0.3, 0.02, mat('#12306A'), 1.48, 1.32, -2.19));
     B.push(cyl(0.035, 0.035, 0.15, mat('#F2C230'), 1.4, 1.25, -2.17, 10), cyl(0.03, 0.03, 0.12, mat('#FF5A7A'), 1.52, 1.24, -2.17, 10));
-    const fr = mat('#ffffff', { map: frostTex(K, '#9ED8EE'), emissive: new THREE.Color('#9ED8EE'), emissiveIntensity: 0.25, roughness: 0.2 });
+    const fr = mat('#ffffff', { map: frostTex(K, '#5FB4DC'), roughness: 0.3 });   // b13: a deeper aqua, no glow (v1 read as a white sheet)
     GL.push(box(1.3, 1.42, 0.02, fr, 1.1, 0.79, -1.15), box(0.02, 1.42, 1.05, fr, 0.45, 0.79, -1.675));
-    for (const [w, d, x, y, z] of [[1.32, 0.04, 1.1, 1.5, -1.15], [0.04, 1.07, 0.45, 1.5, -1.675], [1.32, 0.04, 1.1, 2.0, -1.15], [0.04, 1.07, 0.45, 2.0, -1.675], [1.32, 0.04, 1.1, 0.1, -1.15]]) GL.push(box(w, 0.035, d, chrome, x, y, z));
-    for (const [x, z] of [[0.45, -1.15], [1.75, -1.15], [0.45, -2.2]]) GL.push(box(0.04, 2.0, 0.04, chrome, x, 1.0, z));
-    GL.push(box(0.035, 0.03, 0.025, chrome, 0.98, 1.0, -1.13), box(0.035, 0.03, 0.025, chrome, 0.98, 1.2, -1.13), box(0.02, 0.24, 0.02, chrome, 0.98, 1.1, -1.11), box(0.02, 1.9, 0.03, chrome, 1.2, 1.0, -1.14));
+    for (const [w, d, x, y, z] of [[1.32, 0.04, 1.1, 1.5, -1.15], [0.04, 1.07, 0.45, 1.5, -1.675], [1.32, 0.04, 1.1, 2.3, -1.15], [0.04, 1.07, 0.45, 2.3, -1.675], [1.32, 0.04, 1.1, 0.1, -1.15]]) GL.push(box(w, 0.035, d, chrome, x, y, z));
+    for (const [x, z] of [[0.45, -1.15], [1.75, -1.15], [0.45, -2.2]]) GL.push(box(0.04, 2.3, 0.04, chrome, x, 1.15, z));
+    GL.push(box(0.035, 0.03, 0.025, chrome, 0.98, 1.0, -1.13), box(0.035, 0.03, 0.025, chrome, 0.98, 1.2, -1.13), box(0.02, 0.24, 0.02, chrome, 0.98, 1.1, -1.11), box(0.02, 1.42, 0.03, chrome, 1.2, 0.79, -1.14));   // b13: the door edge stops at the glass top (it crossed the bather's head)
     GL.push(box(0.36, 0.42, 0.03, mat(C.towel), 0.66, 1.3, -1.12), box(0.36, 0.2, 0.03, mat(C.towel), 0.66, 1.42, -1.18), box(0.36, 0.04, 0.09, mat(C.towel), 0.66, 1.53, -1.15)); }
   // the TOILET on the right wall (faces -x), closed orange lid; a shelf + towels + a plant + candle above, a framed print, toilet paper, a plunger, a waste bin
   { const tz = -0.55; B.push(box(0.2, 0.38, 0.5, white, 1.62, 0.62, tz), box(0.23, 0.04, 0.53, white, 1.62, 0.83, tz), box(0.03, 0.02, 0.08, chrome, 1.5, 0.76, tz - 0.2));
@@ -957,24 +959,108 @@ function bathroom(K, o = {}) { const { THREE, box, cyl, mat } = K, nt = o.out ==
       for (const dz2 of [-0.32, 0, 0.32]) B.push(K.sphere(0.06, emis(K, '#FFE8B0', nt ? 2.2 : 1.2), -1.64, 2.08, vz + dz2)); } }
   const L = o.layers || [], W = (arr, layer) => { const g = new THREE.Group(); arr.forEach((m) => g.add(m)); if (layer && L.includes(layer)) g.userData.layer = layer; return g; };
   const G = new THREE.Group(); G.add(W(B), W(TUB, 'tub'), W(VAN, 'vanity'), W(GL, 'glass')); G.scale.setScalar(BA_S);
-  const Ls = [light(K, 'point', nt ? '#FFD8A8' : '#FFF0D8', nt ? 2.6 : 2.4, [0, 1.4, -0.3], { dist: 5 }), light(K, 'point', '#FFE8C0', nt ? 1.3 : 0.9, [-0.7, 1.05, -0.12], { dist: 2.2 }), light(K, 'point', '#DDF2FF', 0.9, [0.55, 1.15, -0.85], { dist: 1.6 }),
-    light(K, 'spot', '#FFE6C8', 2.4, [0.3, 1.5, 1.8], { at: [0, 0.45, -0.6], angle: 0.8, pen: 0.7, dist: 6, shadow: true }), light(K, 'dir', nt ? '#8AA0FF' : '#D8E8FF', nt ? 0.5 : 0.9, [-1, 3, 2], { at: [0, 0.4, -0.6] })];
+  const Ls = [light(K, 'point', nt ? '#FFD8A8' : '#FFF0D8', nt ? 1.6 : 1.4, [0, 1.4, -0.3], { dist: 5 }), light(K, 'point', '#FFE8C0', nt ? 0.9 : 0.6, [-0.7, 1.05, -0.12], { dist: 2.2 }), light(K, 'point', '#DDF2FF', 0.6, [0.55, 1.15, -0.85], { dist: 1.6 }),   // b13: v1 was washed out (S 0.21-0.37, V 0.9)
+    light(K, 'spot', '#FFE6C8', 1.6, [0.3, 1.5, 1.8], { at: [0, 0.45, -0.6], angle: 0.8, pen: 0.7, dist: 6, shadow: true }), light(K, 'dir', nt ? '#8AA0FF' : '#D8E8FF', nt ? 0.4 : 0.6, [-1, 3, 2], { at: [0, 0.4, -0.6] })];
   return [G, ...Ls]; }
-const baStage = (o) => ({ mood: 'interiorWarm', fov: 40, fog: [8, 20], fogColor: o.out === 'night' ? '#2a1e5a' : '#1e4a6a', ambient: o.out === 'night' ? 1.35 : 1.5, ambientSky: '#f0e8ff', keyColor: '#fff0d8', keyIntensity: 1.3, keyPos: [1.2, 4.0, 3.0], shadowSize: 4, bloom: 0.25, bloomThreshold: 0.9, dof: 0.008, sat: 1.3, con: 1.06, shadowTint: '#2a2a7a', highTint: '#ffe0b8' });
+const baStage = (o) => ({ mood: 'interiorWarm', fov: 40, fog: [8, 20], fogColor: o.out === 'night' ? '#2a1e5a' : '#1e4a6a', ambient: o.out === 'night' ? 1.0 : 1.1, ambientSky: '#e8e0ff', keyColor: '#fff0d8', keyIntensity: 1.3, keyPos: [1.2, 4.0, 3.0], shadowSize: 4, bloom: 0.25, bloomThreshold: 0.9, dof: 0.008, sat: 1.3, con: 1.06, shadowTint: '#2a2a7a', highTint: '#ffe0b8' });
 // points (FINAL metres): standing = xFeet (floor) + xHead (standOn lands the feet); seated = xHip (by: 'hip') + xHead
 const BA_PTS = { tubHip: [-0.45, 0.075, -0.95], tubHead: [-0.45, 0.51, -0.95], foam: [-0.45, 0.3, -0.82], duck: [-0.17, 0.35, -0.81], spout: [-0.83, 0.36, -0.91], window: [-0.45, 0.95, -1.09],
   mirFeet: [-0.48, 0.0, -0.12], mirHead: [-0.48, 0.83, -0.12], sink: [-0.735, 0.46, -0.125], counter: [-0.6, 0.445, -0.12], cup: [-0.81, 0.48, 0.07], mirror: [-0.86, 0.76, -0.125],
   loHip: [0.65, 0.235, -0.275], loHead: [0.65, 0.67, -0.275], lid: [0.645, 0.225, -0.275], tp: [0.83, 0.325, -0.025], shelf: [0.81, 0.8, -0.275], plunger: [0.75, 0.15, -0.49],
-  shFeet: [0.55, 0.04, -0.85], shHead: [0.55, 0.87, -0.85], showerhead: [0.55, 1.04, -0.965], glassTop: [0.55, 0.75, -0.575],
+  shFeet: [0.55, 0.04, -0.85], shHead: [0.55, 0.87, -0.85], showerhead: [0.55, 1.11, -0.965], glassTop: [0.55, 0.75, -0.575],
   midFeet: [0.05, 0.0, -0.15], midHead: [0.05, 0.83, -0.15], mat: [-0.375, 0.0, -0.525], door: [0.86, 0.55, 0.45], floor: [0, 0, -0.3] };
 const BA_CAMS = {
-  w: { pos: [0.7, 1.4, 2.4], look: [-0.15, 0.32, -0.5], fov: 58, layers: ['tub', 'glass'], notes: 'WIDE from the doorway side (high, no front wall): the tub + window (back left), the shower stall (back right), the toilet + door (right), the vanity + mirror (left); a person standing on the bath mat (midFeet, feet in view: <= 1.5 s), someone may sit in the tub (layer tub) or stand in the stall (layer glass)' },
+  w: { pos: [0.7, 1.4, 2.4], look: [0.05, 0.42, -0.6], fov: 58, layers: [], notes: 'WIDE from the doorway side (high, no front wall): the tub + window (back left), the shower stall (back right), the toilet + door (right), the vanity + mirror (left); a person standing on the bath mat (midFeet, feet in view: <= 1.5 s) + one seated on the toilet lid (loHip). NO cut layers in the wide (the tub / glass layers would cover the standing person): nobody in the tub or the stall here' },
   m: { pos: [-3.2, 0.82, -0.12], look: [0, 0.7, -0.12], fov: 40, layers: ['vanity'], mirror: 1, notes: 'MIRROR POV (the camera is the mirror): standing at the sink (mirFeet) WAIST-UP behind the vanity counter (layer vanity: sink, faucet, toothbrush cup), looking into the lens; the toilet + shelf + print behind' },
-  t: { pos: [-0.3, 0.68, 1.7], look: [-0.45, 0.42, -0.95], fov: 40, layers: ['tub'], notes: 'TUB: sitting in the bath (tubHip, CLOTHED: shoulders up over the foam; layer tub = apron + rim + front foam + the duck), the pink tiles + frosted window behind' },
+  t: { pos: [-0.12, 0.68, 1.7], look: [-0.45, 0.42, -0.95], fov: 40, layers: ['tub'], notes: 'TUB: sitting in the bath (tubHip, CLOTHED: shoulders up over the foam; layer tub = apron + rim + front foam + the duck), the pink tiles + frosted window behind' },
   s: { pos: [-0.35, 0.72, 2.1], look: [0.62, 0.5, -0.28], fov: 40, layers: [], notes: 'TOILET: sitting on the closed orange lid (loHip, facing left), the tank + the shelf of towels + the print behind, toilet paper at the right' },
   h: { pos: [0.1, 0.84, 1.7], look: [0.55, 0.78, -0.85], fov: 40, layers: ['glass'], notes: 'SHOWER: standing in the stall (shFeet) behind the frosted glass band (layer glass): only the HEAD shows over it, the shower head right above, blue mosaic behind' },
 };
-const baA = (o, c) => (K) => ({ stage: baStage(o), layers: c.layers, add: bathroom(K, { ...o, layers: c.layers, noLeft: !!c.mirror }), cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: 1.0, points: BA_PTS, quads: {}, notes: `bathroom ${o.out || 'day'}: ${c.notes}` });
+const baA = (o, c) => (K) => ({ stage: baStage(o), layers: c.layers, add: bathroom(K, { ...o, layers: c.layers, noLeft: !!c.mirror }), cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: 0.8, points: BA_PTS, quads: {}, notes: `bathroom ${o.out || 'day'}: ${c.notes}` });
 export const anglesBath = {};
 for (const [k, c] of Object.entries(BA_CAMS)) for (const [sfx, o] of [['', {}], ['_night', { out: 'night' }]]) anglesBath['bath_' + k + sfx] = baA(o, c);
 Object.assign(angles, anglesBath);
+
+// ================= LIVING ROOM (builder 13, 2026-11-26; BUILD ORDER 7, 13 titles: stroke, heart attack, restart a heart, hickey, cat bite, helium, inherited debt, memory ...) =================
+// RIG-SCALE (real metres in a group scaled LV_S = 0.5, like the street / yard / bathroom), no front wall (the cameras stand there; the TV is the "fourth wall" and is
+// only built for angle c), walls 3.6 m. A US living room: violet walls + white trim, warm wood floor, a magenta/mustard rug, a CORAL couch floated off the back wall
+// (layer 'couch' = its back + arms: a person STANDING BEHIND it reads waist-up), a walnut COFFEE TABLE with chips, soda, the remote, a magazine (layer 'table': the
+// occluder in front of a seated person), a TEAL ARMCHAIR at the right facing the couch, a brass floor lamp, a side table + table lamp, a window with gold curtains,
+// a big framed print over the couch, a white bookshelf, plants. Angle c sees the TV (a black flat screen on a media console, quad 'tv' for the spec to draw on).
+// Variants: '' = evening (lamps lit, the window dusk-blue, the TV glow), '_day' (sunny window), '_party' (day + balloons, streamers, a HAPPY BIRTHDAY banner, a pizza
+// box, a helium tank). Named points / cameras in FINAL metres (= real x 0.5).
+const LV_S = 0.5;
+const LVC = { wall: '#5A48B8', trim: '#F4EEE0', floor: '#B0703E', rug: '#C8307A', rug2: '#F2B830', couch: '#E8603A', arm: '#14A0A0', wood: '#6A3A22', shade: '#F6E6C0', curtain: '#E8B030' };
+const rugTex = (K, a, b) => K.canvasTex(256, 256, (g, w, h) => { g.fillStyle = a; g.fillRect(0, 0, w, h); g.strokeStyle = b; g.lineWidth = 10; g.strokeRect(14, 14, w - 28, h - 28); g.lineWidth = 4; g.strokeRect(30, 30, w - 60, h - 60);
+  g.fillStyle = b; for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) { const x = 60 + i * 46, y = 60 + j * 46; g.beginPath(); g.moveTo(x, y - 14); g.lineTo(x + 14, y); g.lineTo(x, y + 14); g.lineTo(x - 14, y); g.fill(); } });
+const booksTex = (K) => K.canvasTex(256, 64, (g, w, h) => { const r = rng(19), cols = ['#E8302A', '#1F6AE0', '#F2C230', '#2AA05A', '#E8603A', '#8A4AD0', '#14A0A0', '#F4EEE0']; let x = 0; while (x < w) { const bw = 8 + r() * 12, bh = h * (0.7 + 0.3 * r()); g.fillStyle = cols[Math.floor(r() * cols.length)]; g.fillRect(x, h - bh, bw - 1, bh); x += bw; } });
+const artTex = (K) => K.canvasTex(256, 192, (g, w, h) => { g.fillStyle = '#F2E6CC'; g.fillRect(0, 0, w, h); g.fillStyle = '#F28A2A'; g.beginPath(); g.arc(w * 0.7, h * 0.35, 36, 0, 7); g.fill(); g.fillStyle = '#1F6AE0'; g.beginPath(); g.moveTo(0, h); g.lineTo(w * 0.35, h * 0.4); g.lineTo(w * 0.65, h); g.fill(); g.fillStyle = '#14A0A0'; g.beginPath(); g.moveTo(w * 0.35, h); g.lineTo(w * 0.7, h * 0.55); g.lineTo(w, h); g.fill(); });
+function livingRoom(K, o = {}) { const { THREE, box, cyl, mat } = K, ev = !o.out, party = o.out === 'party', C = LVC, B = [], CO = [], TB = [], r = rng(83);
+  const rot = (m, ax, a) => { m.rotation[ax] = a; return m; };
+  const trimM = mat(C.trim), wallM = mat('#ffffff', { map: noiseTex(K, C.wall, 0.04, [3, 2], 15) }), woodM = mat('#ffffff', { map: woodTex(K, C.wood, [1, 1]) }), brass = mat('#D8A838', { metalness: 0.55, roughness: 0.35 });
+  { const f = K.ground(16, 16, '#ffffff'); f.material = mat('#ffffff', { map: woodTex(K, C.floor, [6, 12]) }); B.push(f); }
+  // WALLS: back z -2.6, left x -2.6, right x 2.6 (3.6 m tall), white baseboards + a picture rail
+  B.push(box(5.6, 3.6, 0.15, wallM, 0, 1.8, -2.68), box(0.15, 3.6, 5.0, wallM, -2.68, 1.8, -0.2), box(0.15, 3.6, 5.0, wallM, 2.68, 1.8, -0.2));
+  B.push(box(5.4, 0.14, 0.03, trimM, 0, 0.07, -2.59), box(0.03, 0.14, 5.0, trimM, -2.59, 0.07, -0.2), box(0.03, 0.14, 5.0, trimM, 2.59, 0.07, -0.2), box(5.4, 0.05, 0.03, trimM, 0, 2.5, -2.59), box(0.03, 0.05, 5.0, trimM, -2.59, 2.5, -0.2), box(0.03, 0.05, 5.0, trimM, 2.59, 2.5, -0.2));
+  // the RUG under the couch + coffee table
+  B.push(box(3.0, 0.012, 2.2, mat('#ffffff', { map: rugTex(K, C.rug, C.rug2) }), 0, 0.006, -0.9));
+  // the COUCH (x -1.1..1.1, z -1.9..-1.0, seat 0.42): base + seat cushions = back plate (a seated person sits ON them); back + arms = layer 'couch'
+  { const cz = -1.45, cM = mat(C.couch, { roughness: 0.85 }), cD = mat(shadeC(C.couch, -0.22), { roughness: 0.9 });
+    B.push(box(2.2, 0.26, 0.86, cD, 0, 0.2, cz), box(2.24, 0.06, 0.9, mat('#3A2418'), 0, 0.04, cz)); for (const x of [-0.53, 0.53]) B.push(box(1.02, 0.14, 0.72, cM, x, 0.39, cz + 0.06), box(1.0, 0.012, 0.02, cD, x, 0.39, cz + 0.42));
+    CO.push(box(2.2, 0.5, 0.2, cM, 0, 0.62, cz - 0.36)); for (const x of [-0.53, 0.53]) CO.push(blob(K, 0.48, 0.2, 0.09, C.couch, x, 0.66, cz - 0.25));
+    for (const s of [-1, 1]) CO.push(box(0.2, 0.32, 0.9, cM, s * 1.0, 0.46, cz), blob(K, 0.1, 0.06, 0.45, C.couch, s * 1.0, 0.62, cz));
+    B.push(rot(box(0.38, 0.34, 0.12, mat(C.rug2), -0.72, 0.6, cz - 0.15), 'z', 0.2), rot(box(0.36, 0.32, 0.12, mat('#14A0A0'), 0.74, 0.6, cz - 0.15), 'z', -0.2));   // throw pillows
+    for (const [x, z] of [[-1.0, cz - 0.35], [1.0, cz - 0.35], [-1.0, cz + 0.35], [1.0, cz + 0.35]]) B.push(cyl(0.03, 0.02, 0.06, brass, x, 0.03, z, 8)); }
+  // the COFFEE TABLE (x -0.6..0.6, z -0.65..-0.15, top 0.45) = layer 'table': chips bowl, a soda can, the remote, a magazine (party: a pizza box + cups)
+  { const tz = -0.4, dkW = mat(shadeC(C.wood, -0.25)); TB.push(box(1.24, 0.05, 0.58, woodM, 0, 0.5, tz), box(1.16, 0.44, 0.52, woodM, 0, 0.255, tz), box(1.0, 0.012, 0.01, dkW, 0, 0.36, tz + 0.262), box(0.16, 0.025, 0.02, mat('#D8A838', { metalness: 0.5 }), 0, 0.3, tz + 0.27), box(1.18, 0.04, 0.54, dkW, 0, 0.02, tz));   // b13: a SOLID storage table (top 0.52 real) = the occluder in front of a seated person
+    TB.push(cyl(0.13, 0.08, 0.08, mat('#E8302A'), -0.25, 0.565, tz, 18)); for (let i = 0; i < 6; i++) TB.push(blob(K, 0.05, 0.015, 0.04, '#F2C230', -0.27 + (r() - 0.5) * 0.12, 0.61, tz + (r() - 0.5) * 0.1));
+    TB.push(cyl(0.033, 0.033, 0.12, mat('#1F6AE0'), 0.12, 0.585, tz + 0.08, 14), box(0.05, 0.02, 0.17, mat('#1C1C22'), 0.3, 0.535, tz - 0.05), box(0.24, 0.01, 0.3, mat('#F2E6CC'), 0.38, 0.53, tz + 0.08), box(0.2, 0.005, 0.12, mat('#E8603A'), 0.38, 0.536, tz + 0.02));
+    if (party) TB.push(box(0.42, 0.05, 0.42, mat('#F4F0E4'), 0.05, 0.55, tz - 0.05), box(0.1, 0.005, 0.18, mat('#D8302A'), 0.05, 0.577, tz - 0.05), cyl(0.04, 0.035, 0.11, mat('#E8302A'), -0.45, 0.58, tz + 0.12, 12), cyl(0.04, 0.035, 0.11, mat('#1F6AE0'), 0.5, 0.58, tz + 0.15, 12)); }
+  // the ARMCHAIR (teal, x 1.85, z -0.4, faces -x toward the couch) + the side table + table lamp (right of the couch) + the brass FLOOR LAMP (left of the couch)
+  { const ax = 1.85, az = -0.4, aM = mat(C.arm, { roughness: 0.85 }); B.push(box(0.85, 0.3, 0.85, mat(shadeC(C.arm, -0.2)), ax, 0.22, az), box(0.75, 0.12, 0.7, aM, ax - 0.03, 0.42, az), box(0.2, 0.62, 0.85, aM, ax + 0.34, 0.6, az));
+    for (const s of [-1, 1]) B.push(box(0.8, 0.22, 0.16, aM, ax, 0.48, az + s * 0.36)); }
+  { const sx = 1.45, sz = -1.75; B.push(cyl(0.25, 0.25, 0.04, woodM, sx, 0.58, sz, 24), cyl(0.04, 0.04, 0.56, mat(shadeC(C.wood, -0.2)), sx, 0.29, sz, 10), cyl(0.18, 0.18, 0.03, woodM, sx, 0.02, sz, 20));
+    B.push(cyl(0.09, 0.07, 0.24, mat('#14A0A0'), sx, 0.72, sz, 14), cyl(0.13, 0.17, 0.2, ev ? emis(K, C.shade, 0.9) : mat(C.shade), sx, 0.96, sz, 20), cyl(0.07, 0.06, 0.03, mat('#F2F2F2'), sx - 0.1, 0.61, sz + 0.12, 14)); }
+  { const fx = -1.55, fz = -1.85; B.push(cyl(0.16, 0.18, 0.03, brass, fx, 0.015, fz, 20), cyl(0.018, 0.018, 1.6, brass, fx, 0.8, fz, 8), cyl(0.18, 0.24, 0.3, ev ? emis(K, C.shade, 1.0) : mat(C.shade), fx, 1.68, fz, 22)); }
+  // BACK WALL: a big framed print over the couch, the WINDOW (right) with gold curtains, plants; LEFT WALL: a white bookshelf with books + a plant
+  B.push(box(1.3, 0.95, 0.05, mat('#1C1C22'), 0, 1.65, -2.59), K.plane(1.18, 0.83, mat('#ffffff', { map: artTex(K) }), 0, 1.65, -2.56));
+  { const wx = 1.75, sky = skyline(K, ev ? { moon: true, top: '#1a1e5a', mid: '#4a3a8a', low: '#e88a5a' } : { sun: true, top: '#4a90e8', mid: '#9cd0f5', low: '#f0e8d0' }); B.push(K.plane(1.1, 1.3, mat('#ffffff', { map: sky, emissive: new THREE.Color('#ffffff'), emissiveMap: sky, emissiveIntensity: ev ? 0.5 : 0.35 }), wx, 1.55, -2.58), box(1.24, 1.44, 0.05, trimM, wx, 1.55, -2.6), box(0.04, 1.3, 0.04, trimM, wx, 1.55, -2.56), box(1.1, 0.04, 0.04, trimM, wx, 1.55, -2.56), box(1.4, 0.06, 0.16, trimM, wx, 0.88, -2.54));
+    for (const s of [-1, 1]) { const cu = curtain(K, 0.42, 2.0, C.curtain, 5, 0.04); cu.position.set(wx + s * 0.78, 1.45, -2.5); B.push(cu); } B.push(cyl(0.015, 0.015, 1.9, brass, wx, 2.47, -2.5, 8).rotateZ(Math.PI / 2)); }
+  B.push(cyl(0.16, 0.13, 0.32, mat('#E8603A'), -2.25, 0.16, -2.25, 16), blob(K, 0.32, 0.5, 0.32, '#2FA048', -2.25, 0.75, -2.25), blob(K, 0.22, 0.3, 0.22, '#52C45A', -2.15, 1.15, -2.2));
+  { const bx = -2.45, bz = -0.3; B.push(box(0.36, 1.9, 1.1, trimM, bx, 0.95, bz)); for (let i = 0; i < 4; i++) { B.push(box(0.32, 0.03, 1.04, mat('#E4DCCC'), bx + 0.02, 0.1 + i * 0.47, bz)); const bk = K.plane(1.0, 0.3, mat('#ffffff', { map: booksTex(K) }), bx + 0.16, 0.28 + i * 0.47, bz); bk.rotation.y = Math.PI / 2; B.push(bk); }
+    B.push(cyl(0.07, 0.06, 0.12, mat('#F2C230'), bx + 0.05, 1.97, bz - 0.3, 12), blob(K, 0.12, 0.12, 0.12, '#3DB04A', bx + 0.05, 2.1, bz - 0.3)); }
+  // RIGHT WALL behind the armchair: a gallery of 3 frames + a wall clock (points clock + clockR: the spec draws the hands)
+  for (const [z, y, w, h, c] of [[-1.05, 1.5, 0.45, 0.6, '#F2C230'], [-0.45, 1.62, 0.5, 0.38, '#1F6AE0'], [0.2, 1.48, 0.4, 0.5, '#E8302A']]) B.push(box(0.04, h, w, mat('#1C1C22'), 2.58, y, z), box(0.01, h - 0.08, w - 0.08, mat(c), 2.555, y, z));
+  { const ck = wallClock(K, 0, 0, 0, 0.17); const g = new THREE.Group(); ck.forEach((m) => g.add(m)); g.rotation.y = -Math.PI / 2; g.position.set(2.57, 2.12, -0.4); B.push(g); }
+  // the TV (angle v only: o.tv): a front wall (z 2.0), a black 55-inch flat screen on a walnut media console (z 1.7, faces -z), a soundbar, a game console, a plant
+  if (o.tv) { const tz = 1.7, tvx = 0.0; B.push(box(5.6, 3.6, 0.15, wallM, 0, 1.8, 2.08), box(5.4, 0.14, 0.03, trimM, 0, 0.07, 1.99), box(5.4, 0.05, 0.03, trimM, 0, 2.5, 1.99), box(1.8, 0.5, 0.45, woodM, tvx, 0.25, tz), box(1.28, 0.74, 0.06, mat('#121218'), tvx, 1.0, tz - 0.05), K.plane(1.2, 0.67, ev ? emis(K, '#2A5AE0', 0.55) : mat('#1E2A4A', { roughness: 0.2 }), tvx, 1.0, tz - 0.085).rotateY(Math.PI), cyl(0.14, 0.11, 0.3, mat('#E8603A'), 1.25, 0.15, tz, 16), blob(K, 0.26, 0.42, 0.26, '#3DB04A', 1.25, 0.6, tz));
+    B.push(box(0.9, 0.08, 0.1, mat('#1C1C22'), tvx, 0.55, tz - 0.12), box(0.3, 0.06, 0.25, mat('#F4F4F4'), tvx + 0.6, 0.53, tz), box(0.04, 0.3, 0.3, mat('#121218'), tvx, 0.62, tz - 0.05)); }
+  // PARTY: balloons on strings tied to the couch arm + the armchair, paper streamers across the back wall, a HAPPY BIRTHDAY banner, a helium tank
+  if (party) { const bal = (x, y, z, c) => { B.push(blob(K, 0.15, 0.18, 0.15, c, x, y, z), carBar(K, [x, y - 0.18, z], [x + 0.05, 0.62, z + 0.05], 0.006, mat('#F4F4F4'))); };
+    [[-1.15, 1.55, -1.5, '#E8302A'], [-0.95, 1.75, -1.6, '#1F6AE0'], [-1.3, 1.85, -1.3, '#F2C230'], [1.75, 1.5, -0.55, '#2AA05A'], [2.0, 1.7, -0.3, '#FF6AB0']].forEach(([x, y, z, c]) => bal(x, y, z, c));
+    for (let i = 0; i < 9; i++) { const x0 = -2.4 + i * 0.55; B.push(carBar(K, [x0, 2.45, -2.55], [x0 + 0.27, 2.2, -2.55], 0.03, mat(['#F2C230', '#1F6AE0', '#E8302A'][i % 3])), carBar(K, [x0 + 0.27, 2.2, -2.55], [x0 + 0.55, 2.45, -2.55], 0.03, mat(['#F2C230', '#1F6AE0', '#E8302A'][(i + 1) % 3]))); }
+    B.push(K.plane(1.5, 0.28, mat('#ffffff', { map: signTex(K, 'HAPPY BIRTHDAY', '#E8302A', '#FFF4D0', 768, 128, 70) }), 0, 2.3, -2.55));
+    B.push(cyl(0.1, 0.1, 0.65, mat('#9AA4B4', { metalness: 0.5 }), -1.3, 0.33, -0.75, 16), K.sphere(0.1, mat('#9AA4B4', { metalness: 0.5 }), -1.3, 0.66, -0.75), cyl(0.025, 0.025, 0.1, mat('#2A2E3A'), -1.3, 0.78, -0.75, 8), box(0.12, 0.12, 0.004, mat('#2AA05A'), -1.3, 0.38, -0.65)); }
+  const L = o.layers || [], W = (arr, layer) => { const g = new THREE.Group(); arr.forEach((m) => g.add(m)); if (layer && L.includes(layer)) g.userData.layer = layer; return g; };
+  const G = new THREE.Group(); G.add(W(B), W(CO, 'couch'), W(TB, 'table')); G.scale.setScalar(LV_S);
+  const Ls = [light(K, 'point', ev ? '#FFC890' : '#FFF0D8', ev ? 1.8 : 1.4, [0, 1.5, -0.4], { dist: 6 }), light(K, 'point', '#FFD8A0', ev ? 1.1 : 0.4, [-0.78, 0.84, -0.92], { dist: 2 }), light(K, 'point', '#FFD8A0', ev ? 0.8 : 0.3, [0.72, 0.5, -0.87], { dist: 1.6 }),
+    light(K, 'spot', '#FFE6C8', ev ? 1.5 : 1.7, [0.4, 1.6, 2.0], { at: [0, 0.35, -0.7], angle: 0.85, pen: 0.7, dist: 7, shadow: true }), light(K, 'dir', ev ? '#8A90FF' : '#FFF4DC', ev ? 0.5 : 1.0, [1.5, 3, -2], { at: [0, 0.3, -0.5] })];
+  if (o.tv && ev) Ls.push(light(K, 'point', '#5A8AFF', 1.2, [0, 0.55, 0.7], { dist: 2.2 }));
+  return [G, ...Ls]; }
+const lvStage = (o) => ({ mood: 'interiorWarm', fov: 40, fog: [8, 22], fogColor: !o.out ? '#2a1e5a' : '#4a3a7a', ambient: !o.out ? 1.05 : 1.2, ambientSky: '#e8e0ff', keyColor: '#fff0d8', keyIntensity: 1.3, keyPos: [1.2, 4.0, 3.0], shadowSize: 5, bloom: 0.25, bloomThreshold: 0.9, dof: 0.008, sat: 1.3, con: 1.06, shadowTint: '#2a2a7a', highTint: '#ffe0b8' });
+// points (FINAL metres): seated = xHip (by: 'hip') + xHead; standing = xFeet + xHead (standOn)
+const LV_PTS = { couchHip: [-0.2, 0.22, -0.7], couchHead: [-0.2, 0.655, -0.7], couchHip2: [0.25, 0.22, -0.7], couchHead2: [0.25, 0.655, -0.7], behindFeet: [0.1, 0, -1.12], behindHead: [0.1, 0.83, -1.12],
+  armHip: [0.9, 0.24, -0.2], armHead: [0.9, 0.675, -0.2], standFeet: [-0.55, 0, -0.1], standHead: [-0.55, 0.83, -0.1], floorFeet: [0.0, 0.0, 0.1], floorHead: [0.0, 0.83, 0.1],
+  tableTop: [0, 0.265, -0.2], chips: [-0.125, 0.285, -0.2], remote: [0.15, 0.27, -0.225], soda: [0.06, 0.295, -0.16], lamp: [-0.775, 0.84, -0.925], window: [0.875, 0.78, -1.29], art: [0, 0.825, -1.28], tv: [0, 0.5, 0.807], clock: [1.27, 1.06, -0.2], clockR: [1.27, 1.06, -0.115], gallery: [1.29, 0.78, -0.22], tank: [-0.65, 0.2, -0.375], floor: [0, 0, -0.3] };
+const LV_Q = { tv: [[0.3, 0.668, 0.807], [-0.3, 0.668, 0.807], [-0.3, 0.332, 0.807], [0.3, 0.332, 0.807]] };
+const LV_CAMS = {
+  w: { pos: [1.3, 1.45, 2.4], look: [-0.1, 0.32, -0.75], fov: 56, layers: ['table'], notes: 'WIDE from the front-right (high, no front wall): the couch + coffee table on the rug, the armchair (right), the floor lamp + plant (left), the print, the window + curtains, the bookshelf; a person seated on the couch + one standing on the rug (standFeet, feet in view: <= 1.5 s)' },
+  a: { pos: [0.1, 0.5, 2.0], look: [-0.12, 0.44, -0.75], fov: 40, layers: ['table'], notes: 'COUCH: seated on the coral couch (couchHip, or couchHip2 for a 2nd person) behind the coffee table (layer table: chips, soda, remote), the print + floor lamp behind' },
+  b: { pos: [-0.3, 0.86, 2.1], look: [0.1, 0.72, -1.12], fov: 40, layers: ['couch'], notes: 'BEHIND THE COUCH: standing behind the couch back (behindFeet; layer couch = back + arms hide him below the hip), the print + window + side-table lamp behind' },
+  c: { pos: [-1.3, 0.78, -0.3], look: [0.9, 0.62, -0.2], fov: 40, layers: [], notes: 'ARMCHAIR: seated in the teal armchair (armHip, facing the couch = toward the lens, f -1), the gallery frames + wall clock (2D hands) behind' },
+  v: { pos: [0.0, 0.66, -0.8], look: [0, 0.36, 0.85], fov: 60, layers: [], tv: 1, notes: 'TV POV INSERT (no person, like car_v: <= 3 s): from the couch across the coffee table to the TV (quad tv for the spec to draw the show / the news), the console, a plant' },
+};
+const lvA = (o, c) => (K) => ({ stage: lvStage(o), layers: c.layers, add: livingRoom(K, { ...o, layers: c.layers, tv: !!c.tv }), cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: o.out ? 0.85 : 0.95, points: LV_PTS, quads: c.tv ? LV_Q : {}, notes: `living room ${o.out || 'evening'}: ${c.notes}` });
+export const anglesLiving = {};
+for (const [k, c] of Object.entries(LV_CAMS)) for (const [sfx, o] of [['', {}], ['_day', { out: 'day' }], ['_party', { out: 'party' }]]) anglesLiving['living_' + k + sfx] = lvA(o, c);
+Object.assign(angles, anglesLiving);
