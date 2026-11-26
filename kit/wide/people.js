@@ -440,7 +440,7 @@ export function checkPose(a, t, P, J) {
 }
 
 // ---------- drawing ----------
-const EX = { neutral: [1, 0, 0], calm: [0.9, 0, 0.3], happy: [0.85, 0.1, 0.8], grin: [0.95, 0.25, 1], shocked: [1.3, 0.45, -0.2], determined: [0.82, -0.3, 0.1], focus: [0.75, -0.1, 0], pain: [0.35, 0.35, -0.6], dizzy: [0.7, 0.1, -0.2], proud: [0.85, 0.05, 0.6], scared: [1.25, 0.4, -0.6], angry: [0.78, -0.55, -0.55], sad: [0.72, 0.25, -0.55], flat: [0.55, 0, -0.1], tired: [0.5, 0.15, -0.3], curious: [1.08, 0.3, 0.15], worried: [1.05, 0.38, -0.35], sly: [0.62, -0.25, 0.55] };
+const EX = { neutral: [1, 0, 0], calm: [0.9, 0, 0.3], happy: [0.85, 0.1, 0.8], grin: [0.95, 0.25, 1], shocked: [1.3, 0.45, -0.2], determined: [0.82, -0.3, 0.1], focus: [0.75, -0.1, 0], pain: [0.35, 0.35, -0.6], dizzy: [0.7, 0.1, -0.2], proud: [0.85, 0.05, 0.6], scared: [1.25, 0.4, -0.6], angry: [0.78, -0.55, -0.55], sad: [0.72, 0.25, -0.55], flat: [0.55, 0, -0.1], tired: [0.5, 0.15, -0.3], curious: [1.08, 0.3, 0.15], worried: [1.05, 0.38, -0.35], sly: [0.62, -0.25, 0.55], asleep: [0.04, 0, 0.1] };   // asleep (s201, builder 8): eyes shut
 export function drawPerson(g, a, t, opt = {}) {
   setPropScale(a);
   const P = opt.P || poseAt(a, t), J = joints(P), C = CAST[a.who] || CAST.you, s = SC(a), f = P.f;

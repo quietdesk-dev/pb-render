@@ -425,7 +425,7 @@ Object.assign(angles, anglesOR);
 // KITCHEN 2 = the same room as kitchen() in emerald walls + mustard cabinets + terracotta tiles, cobalt chairs, a pink fridge (a visibly different variant from s202's),
 // the key chair taken out and an ISLAND added (layer 'island', top 0.98 m, x -2.0..-0.9, z -1.3..-0.7): a standing big-head rig at islandHead (1.62 m) has its feet at ~0.8 m,
 // hidden by construction behind the island top (angle i: the island's back edge hides everything below ~0.95 m at his depth). He faces the lens, the microwave behind him.
-const K2 = { wall: '#2E9E6E', cab: '#F2C94C', tile: '#D2583A', chair: '#2A62C8', fridge: '#F4A6B8' }, K2N = { night: 1, wall: '#1C5A54', cab: '#B8902A', tile: '#A8402A', chair: '#2A52A8', fridge: '#C88AA8' };
+const K2 = { wall: '#2E9E6E', cab: '#6A2E7A', tile: '#D2583A', chair: '#F2C230', fridge: '#F4A6B8' }, K2N = { night: 1, wall: '#1C5A54', cab: '#3E1E5A', tile: '#A8402A', chair: '#C89A20', fridge: '#C88AA8' };   // emerald walls, plum cabinets, terracotta tiles, mustard chairs (v1 mustard cabinets bloomed to a washed yellow)
 function island(K, o) { const { box, mat } = K, cab = o.cab, top = mat('#ffffff', { map: woodTex(K, '#D89A5A', [2, 1]) });
   const I = [box(1.1, 0.92, 0.6, mat(shadeC(cab, -0.12)), -1.45, 0.46, -1.0), box(1.16, 0.06, 0.66, top, -1.45, 0.95, -1.0), box(1.04, 0.08, 0.54, mat('#2A2420'), -1.45, 0.04, -0.98)];
   for (let i = 0; i < 2; i++) I.push(box(0.5, 0.7, 0.02, mat(shadeC(cab, 0.05)), -1.72 + i * 0.54, 0.5, -0.695), box(0.12, 0.025, 0.03, mat('#2B2F38'), -1.72 + i * 0.54, 0.78, -0.68));
@@ -462,14 +462,14 @@ angles.field_a = (K) => ({ stage: FIELD_STAGE, add: field(K).B, cam: { pos: [0.5
 // hides the parents' legs at the door by construction (their feet at ~0.8 m; the footboard line sits at ~0.97 m at the door). His shape = the duvet mound (no face).
 const bedDoor = (o) => (K) => { const R = bedroom(K, o), { THREE, box, mat } = K, wallM = mat('#ffffff', { map: noiseTex(K, o.lit ? '#6F7FB0' : '#3A4272', 0.05, [3, 2], 7) }), frameC = '#4A3D66', bl = o.blanket || '#5E6A8A';
   const B = R.B.filter((m) => !(m.isMesh && Math.abs(m.position.x - 2.3) < 0.01 && Math.abs(m.position.z) < 0.01 && m.geometry && m.geometry.parameters && m.geometry.parameters.depth === 8));
-  const dz0 = -1.3, dz1 = -0.2, dh = 2.08, x = 2.3;   // the door opening in the right wall + a warm hallway behind it
+  const dz0 = -1.45, dz1 = -0.35, dh = 2.08, x = 2.3;   // the door opening in the right wall + a warm hallway behind it
   B.push(box(0.15, 3.0, dz0 + 4, wallM, x, 1.5, (-4 + dz0) / 2), box(0.15, 3.0, 4 - dz1, wallM, x, 1.5, (dz1 + 4) / 2), box(0.15, 3.0 - dh, dz1 - dz0, wallM, x, (dh + 3.0) / 2, (dz0 + dz1) / 2));
   for (const [w, h, d, px, py, pz] of [[0.2, dh + 0.08, 0.08, x - 0.03, dh / 2, dz0 - 0.02], [0.2, dh + 0.08, 0.08, x - 0.03, dh / 2, dz1 + 0.02], [0.2, 0.08, dz1 - dz0 + 0.2, x - 0.03, dh + 0.04, (dz0 + dz1) / 2]]) B.push(box(w, h, d, mat('#F4F0E8'), px, py, pz));
   B.push(box(0.1, 3, 3, mat('#E8B87A'), x + 1.5, 1.5, (dz0 + dz1) / 2), box(3, 3, 0.1, mat('#E0A870'), x + 0.75, 1.5, dz0 - 0.9), box(3, 3, 0.1, mat('#E0A870'), x + 0.75, 1.5, dz1 + 0.9), box(3, 0.02, 3, mat('#9A6A42'), x + 0.75, 0.01, (dz0 + dz1) / 2));
   B.push(box(0.02, 0.5, 0.4, mat('#3A7AC8'), x + 1.44, 1.55, (dz0 + dz1) / 2 + 0.2), light(K, 'point', '#FFD8A0', 2.2, [x + 0.8, 2.2, (dz0 + dz1) / 2], { dist: 4 }));
-  B.push(light(K, 'spot', '#FFE2A8', 6, [0.6, 2.4, -1.6], { at: [-0.6, 0.6, -1.4], angle: 0.9, pen: 0.7, dist: 5, shadow: true }));   // morning sun across the duvet
+  B.push(light(K, 'spot', '#FFE2A8', 3.5, [0.6, 2.4, -1.6], { at: [-0.6, 0.6, -1.4], angle: 0.9, pen: 0.7, dist: 5, shadow: true }));   // morning sun across the duvet
   const foot = [box(0.08, 1.06, 1.13, mat(frameC), 0.47, 0.53, -1.45), box(0.12, 0.07, 1.17, mat(shadeC(frameC, 0.18)), 0.47, 1.06, -1.45), box(0.02, 0.6, 0.85, mat(shadeC(frameC, 0.1)), 0.425, 0.62, -1.45)];
   const body = K.sphere(1, mat(bl), -0.85, 0.6, -1.42); body.scale.set(0.62, 0.17, 0.32);   // his shape under the duvet
-  return { stage: bedStage(o), layers: ['foot'], add: [...B, ...R.bedBack, ...R.bedBody, ...R.blanket, ...R.duvet, body, grp(THREE, 'foot', foot)], cam: { pos: [-1.95, 1.22, -1.2], look: [2.2, 1.02, -0.9], fov: 52 }, focus: 3.9, exposure: o.lit ? 1.0 : 1.1,
-    points: { ...BED_PTS, momHead: [2.0, 1.6, -1.0], dadHead: [2.08, 1.68, -0.52], footTop: [0.47, 1.06, -1.45], footTopL: [0.47, 1.06, -2.0], footTopR: [0.47, 1.06, -0.9], phoneD: [-0.95, 0.72, -1.2], door: [2.3, 1.1, -0.75] }, quads: {}, notes: `bedroom door ${o.lit ? 'morning' : 'night'}: from behind the headboard down the bed to the door (parents at momHead / dadHead behind the footboard layer)` }; };
+  return { stage: bedStage(o), layers: ['foot'], add: [...B, ...R.bedBack, ...R.bedBody, ...R.blanket, ...R.duvet, body, grp(THREE, 'foot', foot)], cam: { pos: [-1.95, 1.15, -1.45], look: [2.2, 1.05, -0.95], fov: 52 }, focus: 3.9, exposure: o.lit ? 1.0 : 1.1,
+    points: { ...BED_PTS, momHead: [2.0, 1.6, -1.2], dadHead: [2.08, 1.68, -0.8], footTop: [0.47, 1.06, -1.45], footTopL: [0.47, 1.06, -2.0], footTopR: [0.47, 1.06, -0.9], phoneD: [-0.95, 0.72, -1.2], door: [2.3, 1.1, -0.9] }, quads: {}, notes: `bedroom door ${o.lit ? 'morning' : 'night'}: from behind the headboard down the bed to the door (parents at momHead / dadHead behind the footboard layer)` }; };
 angles.bed_door = bedDoor({ theme: 'teen', lit: 1 });
