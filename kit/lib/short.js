@@ -53,7 +53,7 @@ export async function S0(stub, angles) {
   X.board = (fn, t0, t1, o = {}) => { const tl0 = o.tl0 ?? t0, cam = o.cam || X.KC(t0, [[t0, 540, 960, 1], [t1, 540, 960 + (o.drift ?? 30), o.push ?? 1.06]], false);
     X.S.push(SC('board', t0, t1, () => ({ so: { bg: o.bg || '#000', diagram: o.diagram !== false, part: o.label, draw: (g, tl2) => fn(g, tl2 + (t0 - tl0), o.o || {}) }, beats: [[t0, t1, cam, o.label || fn.name]] }))); };
   // a person spec for X.shot (wraps v3lib P): p = X.place(...), acts [[tAbs, act, o]], extra = {clipBelow, air, z, ...}
-  X.who = (id, p, acts, extra = {}) => ({ ...P(id, p.who, p.x, acts, { y: p.y, s: p.s, f: p.f, z: extra.z, touch: extra.touch ?? true }), air: extra.air ?? true, ...(extra.clipBelow != null ? { clipBelow: extra.clipBelow } : {}) });
+  X.who = (id, p, acts, extra = {}) => ({ ...P(id, p.who, p.x, acts, { y: p.y, s: p.s, f: p.f, z: extra.z, touch: extra.touch ?? true }), air: extra.air ?? true, autoChair: false, ...(extra.clipBelow != null ? { clipBelow: extra.clipBelow } : {}) });
   // ---------- an offscreen board picture (portals, frame in frame, a screen in the set) ----------
   const OC = new OffscreenCanvas(1080, 1920), og = OC.getContext('2d');
   X.pic = (fn, u, o = {}) => { og.setTransform(1, 0, 0, 1, 0, 0); og.globalAlpha = 1; og.clearRect(0, 0, 1080, 1920); fn(og, u, o); return OC; };
@@ -77,7 +77,10 @@ export async function S0(stub, angles) {
   X.sf = (t, name, gain = -10) => X.sfx.push({ t: +max(0, t).toFixed(3), name, gain });
   // ---------- post: portals, extra overlays (X.over), captions last ----------
   X.over = [];
-  X.done = (o = {}) => { const post = (g, t, log) => { drawPortals(g, t, log); for (const f of X.over) f(g, t, log); if (CB) CB(g, max(t, 0.2), log); };
+  // key props for tools/framing_check.py (2026-11-26): X.key(t0, t1, name, (t) => [x0, y0, x1, y1] in plate-world px) -> logged per frame as screen boxes (log.kp)
+  X.keys = []; X.key = (t0, t1, name, box) => X.keys.push({ t0, t1, name, box });
+  const logKeys = (t, log) => { if (!log) return; for (const k of X.keys) if (t >= k.t0 && t < k.t1) { const b = k.box(t), a = X.scr(t, [b[0], b[1]]), c = X.scr(t, [b[2], b[3]]); (log.kp || (log.kp = [])).push([a[0], a[1], c[0], c[1], k.name]); } };
+  X.done = (o = {}) => { const post = (g, t, log) => { drawPortals(g, t, log); logKeys(t, log); for (const f of X.over) f(g, t, log); if (CB) CB(g, max(t, 0.2), log); };
     return { dur: X.dur, scenes: X.S, lines: [], fx, post, sound: { duration: X.dur, sfx: X.sfx, music: o.music || { t0: 0, t1: X.dur, gainRel: -18 }, beds: o.beds || [], masks: maskList() },
       exempt: X.S.filter((s) => s.set === 'board').flatMap((s) => s.beats.map((b) => b.n)) }; };
   return X;
