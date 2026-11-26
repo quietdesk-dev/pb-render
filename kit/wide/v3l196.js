@@ -23,10 +23,12 @@ export default function spec() {
   const clipA = huA.belly[1] + 0.6 * huA.r, clipC = huC.belly[1] + 0.6 * huC.r;
   // 1. frame 0: dozing by the fire at night (camp side), the lenses still in (glints), zz; push INTO his eye on "Now"
   const D1 = { ex: 'tired', ph: 0.2 }, eyeA = [huC.hx + 0.32 * huC.r, huC.hy - 0.12 * huC.r];
-  X.shot('camp_c', 0, tNow + 0.3, { label: '1 dozing by the fire, lenses in', cam: X.KC(0, [[0, huC.hx + 40, huC.hy + 1.6 * huC.r, zCC * 0.95], [tNow - 0.25, huC.hx + 20, huC.hy + 1.0 * huC.r, zCC * 1.15], [tNow + 0.3, eyeA[0], eyeA[1], zCC * 2.8]]),
+  const tP = Math.max(tHole - 0.2, 3.1);   // a person on screen for the first 3 s (OPENING check); a new framing on "Now" (picture pace)
+  X.whip(tNow, { zoom: 0.14 });
+  X.shot('camp_c', 0, tP, { label: '1 dozing by the fire, lenses in; on Now a close-up', cam: X.KC(0, [[0, huC.hx + 40, huC.hy + 1.6 * huC.r, zCC * 0.95], [tNow - 0.12, huC.hx + 20, huC.hy + 1.0 * huC.r, zCC * 1.15], [tNow + 0.12, huC.hx + 0.2 * huC.r, huC.hy + 0.2 * huC.r, zCC * 1.9], [tP - 0.35, huC.hx + 0.25 * huC.r, huC.hy + 0.1 * huC.r, zCC * 2.0], [tP, eyeA[0], eyeA[1], zCC * 2.8]]),
     people: [X.who('hu', huC, [[-1, 'calmWatch', D1]], { clipBelow: clipC })], fore: [glint(huC), (g, tl, v, t) => { for (let i = 0; i < 3; i++) { const ph = (t * 0.6 + i / 3) % 1; g.fillStyle = `rgba(255,255,255,${1 - ph})`; g.font = `900 ${50 + 50 * ph}px "Arial Black", Arial`; g.fillText('z', huC.hx + 1.0 * huC.r + 80 * ph, huC.hy - 1.2 * huC.r - 200 * ph); } }, layer('camp_c', 'mid')] });
-  X.portal({ t0: tNow - 0.1, t1: tNow + 0.3, at: (t) => X.scr(t, eyeA), fn: (t) => X.pic(B.eyeBoard, t - (tNow - 0.1), { mode: 'hole', popAt: tHole - (tNow - 0.1) }) });
-  X.board(B.eyeBoard, tNow + 0.3, L0(2), { tl0: tNow - 0.1, o: { mode: 'hole', popAt: tHole - (tNow - 0.1) }, label: '2 the hole in his eye', bg: '#1E0E18' });
+  X.portal({ t0: tP - 0.35, t1: tP, at: (t) => X.scr(t, eyeA), fn: (t) => X.pic(B.eyeBoard, t - (tP - 0.35), { mode: 'hole', popAt: tHole - (tP - 0.35) }) });
+  X.board(B.eyeBoard, tP, L0(2), { tl0: tP - 0.35, o: { mode: 'hole', popAt: tHole - (tP - 0.35) }, label: '2 the hole in his eye', bg: '#1E0E18' });
   // 3. camp wide, day
   X.whip(L0(2), { dx: 130 });
   X.shot('camp_a_day', L0(2), tSo, { label: '3 hunting for two days', so: { sun: 1 }, cam: X.KC(L0(2), [[L0(2), huA.hx + 80, huA.hy + 3.0 * huA.r, zCA * 0.72], [tSo, huA.hx + 60, huA.hy + 2.6 * huA.r, zCA * 0.8]]),
@@ -85,9 +87,14 @@ export default function spec() {
   X.whip(tFor, { zoom: 0.16 });
   X.board(B.eyeBoard, tFor, tRisk, { o: { mode: 'lens' }, label: '14 a donor front', bg: '#1E0E18', push: 1.1 });
   X.whip(tRisk, { dx: 130 });
-  X.board(B.riskBoard, tRisk, tUp, { tl0: tRisk - 0.1, o: { ratio: 8 }, label: '15 the bars: 1 vs 8', bg: '#0E1636', cam: X.KC(tRisk, [[tRisk, 540, 960, 1.0], [tUp, 560, 900, 1.12]], false) });
-  X.whip(tUp, { zoom: 0.18 });
-  X.board(B.riskBoard, tUp, tThis, { tl0: tRisk - 0.1, o: { ratio: 8 }, label: '16 the germs swarm the lens sleeper', bg: '#0E1636', cam: X.KC(tUp, [[tUp, 780, 1330, 2.3], [tThis, 780, 1360, 2.45]], false) });
+  // 15. "Sleeping in contact lenses makes eye infections": back in the tent, asleep, germs swarm round the glinting lens (a person picture)
+  X.shot(tb, tRisk, tUp, { label: '15 asleep in lenses, germs gather', cam: X.KC(tRisk, [[tRisk, me.hx - 0.1 * me.r, me.hy + 0.1 * me.r, zA * 1.25], [tUp, me.hx - 0.2 * me.r, me.hy, zA * 1.4]]),
+    people: [X.who('me', me, [[tRisk - 1, 'bedHead', { ex: 'tired', lookAt: [[0, 0]], shake: [[0, 99, 0.2]], shakeEx: 'tired' }]], { clipBelow: me.hy + me.r * 0.95 })],
+    fore: [glint(me), (g, tl, v, t) => { const n = 3 + Math.floor(9 * cl((t - tRisk) / 1.6)); for (let i = 0; i < n; i++) { const a = i * 2.4 + t * (i % 2 ? 1.6 : -1.2), rr = me.r * (0.75 + 0.2 * sin(t * 3 + i)), x = me.hx - 0.3 * me.r + cos(a) * rr, y = me.hy - 0.1 * me.r + sin(a) * rr * 0.8; g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = '#8AD84A'; g.beginPath(); g.ellipse(0, 0, 0.14 * me.r, 0.08 * me.r, 0, 0, 7); g.fill(); g.lineWidth = 3; g.strokeStyle = B.INK; g.stroke(); g.restore(); } },
+      (g, tl, v, t) => { g.save(); g.beginPath(); g.rect(-1e5, me.hy + 0.75 * me.r, 2e5, 1e5); g.clip(); layer(tb, 'blanket')(g, tl, v, t); g.restore(); }] });
+  // 16. "up to eight times more likely": the honest bars (1 vs 8) rise
+  X.whip(tUp, { zoom: 0.16 });
+  X.board(B.riskBoard, tUp, tThis, { tl0: tUp - 0.2, o: { ratio: 8 }, label: '16 the bars: 1 vs 8', bg: '#0E1636', cam: X.KC(tUp, [[tUp, 540, 900, 1.05], [tThis, 560, 860, 1.12]], false) });
   const tPB = (tThis + END) / 2;
   X.board(B.dreamBoard, tThis, END, { o: { shirt: SHIRT }, label: '17 twist: dreams in HD', diagram: false, cam: X.KC(tThis, [[tThis, 540, 680, 1.55], [tPB - 0.2, 540, 660, 1.6], [tPB + 0.4, 540, 1000, 1.0], [END, 540, 980, 1.03]], false) });
   // ---------- living details ----------
