@@ -25,8 +25,8 @@ const base = (t, clip = 'idle') => { const p = sampleClip(clip, t) || { rx: 0, r
   return { ...p, hF: 'open', hB: 'open', ex: 'neutral', look: 0, mouth: 0, hold: {}, back: [], front: [], grips: [], targets: [], dx: 0 }; };
 const baseS = (t, o, clip = 'idle') => (o && o.seated ? A.seated(t, { furn: false }) : base(t, clip));   // o.seated: the same act sitting (on a bed edge / a log / a seat in the plate)
 // o.dangle (builder 11, the clinic exam table): a seated act with the shins HANGING (thighs forward, shins near vertical, a slow small swing) instead of the
-// low-chair feet that stick out level on a tall seat (table edge, counter, bed edge). Only the acts built on baseS: chewing bellyClutch rubEye gag calmWatch choke headPound sickBed.
-const baseSD = (t, o, clip) => { const P = baseS(t, o, clip); return o && o.seated && o.dangle ? dangleLegs(P, t, o) : P; }, dangleLegs = (P, t, o) => { const sw = 0.07 * sin(t * 1.6 + (o.ph || 0)); P.lF = [1.42, 0.16 + sw, 0]; P.lB = [1.3, 0.04 - sw, 0]; return P; };
+// low-chair feet that stick out level on a tall seat (table edge, counter, bed edge). o.swing = an optional slow leg swing (rad, e.g. 0.05 for a bored patient; never on a doctor). Only the acts built on baseS: chewing bellyClutch rubEye gag calmWatch choke headPound sickBed.
+const baseSD = (t, o, clip) => { const P = baseS(t, o, clip); return o && o.seated && o.dangle ? dangleLegs(P, t, o) : P; }, dangleLegs = (P, t, o) => { const sw = (o.swing || 0) * sin(t * 1.6 + (o.ph || 0)); P.lF = [1.42, 0.16 + sw, 0]; P.lB = [1.3, 0.04 - sw, 0]; return P; };
 const restArm = (P, side, t, k = 0) => { P['a' + side] = [0.06 + 0.04 * sin(t * 1.3 + k), 0.32 + 0.05 * sin(t * 1.3 + k + 0.5), 0.1]; };
 const exAt = (list, t, def) => { let e = def; for (const [t0, x] of list || []) if (t >= t0) e = x; return e; };
 

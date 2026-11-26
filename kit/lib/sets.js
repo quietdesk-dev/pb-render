@@ -661,8 +661,8 @@ function clinic(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, C = o.a
   for (const zz of [tz - 0.25, tz + 0.25]) B.push(box(0.03, 0.14, 0.02, chrome, -1.06, 0.8, zz));   // roll brackets
   B.push(blob(K, 0.15, 0.05, 0.2, '#F4F7FB', -0.88, 0.84, tz));   // pillow on the wedge
   B.push(box(0.2, 0.32, 0.44, mat(C.base), -0.04, 0.16, tz), box(0.22, 0.03, 0.46, blk, -0.04, 0.335, tz), box(0.22, 0.02, 0.02, chrome, -0.04, 0.33, tz + 0.235));   // the pull-out STEP (top 0.36)
-  // ---- the doctor's rolling STOOL (seat top 0.56, a chrome foot ring at 0.3, five casters) at x 0.28 z -1.33 ----
-  { const sx = 0.28, sz = -1.33; B.push(cyl(0.17, 0.16, 0.06, mat('#20232E', { roughness: 0.5 }), sx, 0.53, sz, 24), cyl(0.025, 0.025, 0.45, chrome, sx, 0.28, sz, 10));
+  // ---- the doctor's rolling STOOL (seat top 0.56, a chrome foot ring at 0.3, five casters) at x 0.28 z -1.1 (forward of the table: the wide keeps the patient's 2D feet off him) ----
+  { const sx = 0.28, sz = -1.1; B.push(cyl(0.17, 0.16, 0.06, mat('#20232E', { roughness: 0.5 }), sx, 0.53, sz, 24), cyl(0.025, 0.025, 0.45, chrome, sx, 0.28, sz, 10));
     const ring = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.012, 8, 28), chrome); ring.position.set(sx, 0.3, sz); ring.rotation.x = Math.PI / 2; B.push(ring);
     for (let i = 0; i < 5; i++) { const a = i * 2 * Math.PI / 5, lg = box(0.24, 0.025, 0.04, blk, sx + Math.cos(a) * 0.12, 0.06, sz + Math.sin(a) * 0.12); lg.rotation.y = -a; B.push(lg, K.sphere(0.03, blk, sx + Math.cos(a) * 0.23, 0.03, sz + Math.sin(a) * 0.23)); } }
   // ---- a side chair (left, under the eye chart) ----
@@ -710,7 +710,7 @@ function clinic(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, C = o.a
   const Ls = [light(K, 'point', '#FFF0D8', 4.0, [-0.5, 2.5, -0.6], { dist: 8 }), light(K, 'spot', '#FFE2C0', 3.0, [-0.2, 2.6, 0.9], { at: [-0.3, 0.9, -1.5], angle: 0.9, pen: 0.7, dist: 7, shadow: true }), light(K, 'point', '#BFE4FF', 0.4, [1.25, 1.62, -2.2], { dist: 2 }), light(K, 'dir', '#C8D8FF', 0.9, [3, 4, 2], { at: [0, 1, -1] })];
   return { B: [...B, ...Ls], S }; }
 const clStage = (o) => ({ mood: 'interiorWarm', fov: 46, fog: [7, 18], fogColor: o.alt ? '#1a4a3a' : '#2a2a6a', ambient: 1.5, ambientSky: '#f0e8ff', keyColor: '#fff0d8', keyIntensity: 1.6, keyPos: [1.2, 4.2, 2.5], shadowSize: 5, bloom: 0.3, bloomThreshold: 0.9, dof: 0.01, sat: 1.25, con: 1.06, shadowTint: '#2a2a7a', highTint: '#ffe0b8' });
-const CL_PTS = { patHip: [-0.3, 0.72, -1.5], patHead: [-0.3, 1.15, -1.52], patChest: [-0.3, 0.97, -1.51], docHip: [0.28, 0.6, -1.33], docHead: [0.28, 1.03, -1.35], docChest: [0.28, 0.85, -1.34],
+const CL_PTS = { patHip: [-0.3, 0.72, -1.5], patHead: [-0.3, 1.15, -1.52], patChest: [-0.3, 0.97, -1.51], docHip: [0.28, 0.6, -1.1], docHead: [0.28, 1.03, -1.12], docChest: [0.28, 0.85, -1.11],
   lieHead: [-0.86, 0.93, -1.5], lieChest: [-0.62, 0.8, -1.5], drapeTop: [-0.72, 0.8, -1.5], tableTop: [-0.5, 0.69, -1.5], tableEnd: [-0.15, 0.68, -1.5], step: [-0.04, 0.36, -1.5], roll: [-1.06, 0.86, -1.5], wedge: [-0.84, 0.8, -1.5],
   xray: [1.25, 1.62, -2.54], chart: [-1.6, 1.5, -2.58], poster: [-0.55, 1.72, -2.58], cuff: [-1.08, 1.48, -2.55], diag: [0.05, 1.42, -2.55], gloves: [0.62, 1.49, -2.5], clock: [-0.25, 2.2, -2.56], clockR: [-0.11, 2.2, -2.56],
   sink: [1.95, 0.95, -2.3], window: [2.36, 1.6, -0.6], chairSeat: [-1.75, 0.48, -1.75], door: [0.9, 1.0, 1.8], floor: [0, 0, -1.0] };
