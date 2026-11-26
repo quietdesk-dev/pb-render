@@ -6,7 +6,7 @@
 // people in medium shots (head ~25-35% of the width), and ONE living X-ray of the REAL tub in the yard (kit/wide/v3s200xray.js) replaces the 3 abstract
 // boards: it wipes over the tub in the scene (the fire moves from under the tub into the side box, hot at one end, the pump loop, the air jets). No full-screen boards.
 // Innocent pictures only: a normal one-piece swimsuit, nobody touches, the bubbles hit her UPPER BACK, smiles only.
-import { S0, ss, cl, lerp, pt, layer, regPlate, PL, PW, PH } from '../lib/short.js';
+import { S0, ss, cl, lerp, pt, ppm, layer, regPlate, PL, PW, PH } from '../lib/short.js';
 import * as G from './v3s200gfx.js';
 import { xray, tubBox } from './v3s200xray.js';
 import './v3s200acts.js';
@@ -94,9 +94,10 @@ export default function spec() {
   regPlate(YS, (g, tl, v, so, t) => { (globalThis.SEATS = globalThis.SEATS || []).push([SEAT[0] - 260, SEAT[0] + 260, SEAT[1]]); g.save(); poly(g, wS); g.clip(); G.boil(g, eWS.cx, eWS.cy, eWS.rx, eWS.ry, t, 0.8); g.restore(); G.steam(g, eWS.cx, eWS.cy, eWS.rx * 1.6, t, 0.8, { n: 14, rise: 800, r: 60, life: 1.5, alpha: 0.8 }); });
   X.shake(tLeap, 22, 0.35);
   // ===== P11 the X-RAY of the real tub (whole tub + stove; a board INSIDE the story): the scan opens it, the fire under it -> P12 glide (no push onto the stove): the fire slides into the side box, heat flows in the pipes =====
-  const YX = 'yard200_x', bX = tubBox(pjOf(YX)), ST = pt(YX, 'stove'), pjX = pjOf(YX), xL = bX[0] - 60, xR = ST[0] + 200, zX0 = fitZ(xL, xR), cX0 = (xL + xR) / 2, cyX = (bX[1] + bX[3]) / 2 - 60, cX1 = (bX[0] + bX[2]) / 2 + 0.6 * (ST[0] - (bX[0] + bX[2]) / 2);
-  X.shot(YX, tSo4, tExc, { label: 'P11 x-ray: the scan opens the tub -> P12 the fire moves into the box ' + CUT(tSo4, tExc), so: { diagram: true }, cam: X.KC(tSo4, [[tSo4, cX0, cyX, zX0], [tBox - 0.5, cX0 + 10, cyX + 10, zX0 * 1.04], [tBox + 0.05, cX1, cyX + 60, 1.08], [tExc, cX1 + 10, cyX + 50, 1.11]]), people: [], fore: [layer(YX, 'mid')] });
-  regPlate(YX, (g, tl, v, so, t) => { if (t < tSo4 - 0.05 || t > tExc + 0.05) return; xray(g, pjX, t, { k: ss((t - tSo4 - 0.05) / 0.5), fireX: ss((t - tMove) / (tBox - tMove + 0.2)), heat: t < tBox ? 'under' : 'mix', flowK: ss((t - tBox - 0.1) / 0.4) }); });
+  const YX = 'yard200_x', youX = X.place(YX, 'you', 'you05', 'calmWatch', { ex: 'proud' }, 0.27, 1), bX = tubBox(pjOf(YX)), ST = pt(YX, 'stove'), pjX = pjOf(YX), xL = youX.hx - 1.8 * youX.r, xR = ST[0] + 200, zX0 = fitZ(xL, xR), cX0 = (xL + xR) / 2, cyX = (bX[1] + bX[3]) / 2 - 60, cX1 = (bX[0] + bX[2]) / 2 + 0.6 * (ST[0] - (bX[0] + bX[2]) / 2);
+  X.shot(YX, tSo4, tExc, { label: 'P11 x-ray: the scan opens the tub -> P12 the fire moves into the box ' + CUT(tSo4, tExc), so: { diagram: true }, cam: X.KC(tSo4, [[tSo4, cX0, cyX, zX0], [tBox - 0.5, cX0 + 10, cyX + 10, zX0 * 1.04], [tBox + 0.05, cX1, cyX + 60, 1.08], [tExc, cX1 + 10, cyX + 50, 1.11]]), people: [X.who('you', youX, [[tSo4 - 1, 'proudNod', { at: tMove - tSo4 + 1.1 }]], {})], fore: [layer(YX, 'mid')] });   // YOU beside the whole tub in the wide (EMPTY FRAME), he leaves on the glide
+  regPlate(YX, (g, tl, v, so, t) => { if (t < tSo4 - 0.05 || t > tExc + 0.05) return; xray(g, pjX, t, { k: ss((t - tSo4 - 0.05) / 0.5), fireX: ss((t - tMove) / (tBox - tMove + 0.2)), heat: t < tBox ? 'under' : 'mix', flowK: ss((t - tBox - 0.1) / 0.4) });
+    const sr = 0.42 * ppm(YX, 'stove'); g.save(); g.globalCompositeOperation = 'multiply'; const og = g.createRadialGradient(ST[0], ST[1] - 0.3 * sr, 0, ST[0], ST[1] - 0.3 * sr, sr); og.addColorStop(0, 'rgba(255,120,40,1)'); og.addColorStop(0.6, 'rgba(255,150,70,1)'); og.addColorStop(1, 'rgba(255,255,255,1)'); g.fillStyle = og; g.fillRect(ST[0] - sr, ST[1] - 1.3 * sr, 2 * sr, 2 * sr); g.restore(); });   // the stove window read as a white blow-out: tint it fire-orange
   X.key(tSo4, tBox - 0.5, 'tub', () => bX);
   X.sf(tSo4 + 0.05, 'scan', -13);
   // ===== P13 x-ray MEDIUM-WIDE her in the whole tub: red at the stove end, blue at hers -> P14 push in: she shivers in the frost (head ~260 px) =====
@@ -121,10 +122,10 @@ export default function spec() {
   // ===== P18 dawn MEDIUM: her in the tub, unimpressed, a firm nod on "harder" -> P19 the x-ray wipes on + pull back to the whole tub: the blower, the air pipe -> P20 push to the tiny jets: bubble streams to her UPPER BACK =====
   const gm = X.place(YM, 'head', 'gf200', 'tubMeh', {}, 0.25, 1), wM = pt(YM, 'water')[1], zM2 = X.headZ(gm, 270), BACK = [TUB.x - Math.sin(faceM) * 0.48, TUB.water - 0.12, TUB.z - Math.cos(faceM) * 0.48], BK = X.proj(YM, BACK), zJ = 1.3, cyJ = BK[1] - (1000 - 960) / zJ;
   const dawnTint = (g, tl, v, so, t) => { g.save(); const gr = g.createLinearGradient(0, 0, 0, PH * 0.45); gr.addColorStop(0, 'rgba(255,160,120,0.30)'); gr.addColorStop(1, 'rgba(255,200,130,0.12)'); g.fillStyle = gr; g.fillRect(0, 0, PW, PH * 0.45); g.restore(); G.steam(g, gm.hx + 3.5 * gm.r, wM - 20, gm.r * 6, t, 0.35, { n: 6, rise: 600, r: 50, life: 2.6, alpha: 0.5 }); };
-  X.shot(YM, tBut7, tAnd8, { label: 'P18 MEDIUM harder -> P19 x-ray: air pipe -> P20 the tiny jets ' + CUT(tSo8, tAnd8), so: { diagram: true, dawn: 1 }, cam: X.KC(tBut7, [[tBut7, gm.hx + 30, gm.hy + 2.0 * gm.r, zM2], [tSo8 - 0.05, gm.hx + 20, gm.hy + 1.9 * gm.r, zM2 * 1.05], [tSo8 + 0.4, cM, (gm.hy + bM[3]) / 2, zM], [tTiny - 0.1, cM + 10, (gm.hy + bM[3]) / 2, zM * 1.04], [tTiny + 0.3, (BK[0] + gm.hx) / 2, cyJ, zJ], [tAnd8, (BK[0] + gm.hx) / 2 + 10, cyJ - 10, zJ * 1.03]]),
+  X.shot(YM, tBut7, tAnd8, { label: 'P18 MEDIUM harder -> P19 x-ray: air pipe -> P20 the tiny jets ' + CUT(tSo8, tAnd8), so: { diagram: true, dawn: 1 }, cam: X.KC(tBut7, [[tBut7, gm.hx + 30, gm.hy + 2.0 * gm.r, zM2], [tSo8 - 0.05, gm.hx + 20, gm.hy + 1.9 * gm.r, zM2 * 1.05], [tSo8 + 0.35, cM, (gm.hy + bM[3]) / 2, zM], [tTiny - 0.4, cM + 10, (gm.hy + bM[3]) / 2, zM * 1.03], [tTiny + 0.05, (BK[0] + gm.hx) / 2, cyJ, zJ], [tAnd8, (BK[0] + gm.hx) / 2 + 10, cyJ - 10, zJ * 1.03]]),
     people: [X.who('gf', gm, [[tBut7 - 0.5, 'tubMeh', { hardAt: tHarder - tBut7 + 0.5 }]], { clipBelow: wM })],
     fore: [layer(YM, 'mid', { after: (g, tl, v, t) => { G.ripples(g, gm.hx + 0.2 * gm.r, wM + 6, gm.r * 2.0, gm.r * 0.42, t, 0.9); if (t > tSo8 - 0.05) xray(g, pjM, t, { k: ss((t - tSo8 + 0.05) / 0.5), face: faceM, fireX: 1, heat: 'cool', jets: ss((t - tJets + 0.45) / 0.4), jetAt: BACK }); } })] });
-  X.key(tSo8 + 0.4, tTiny - 0.1, 'tub', () => bM);
+  X.key(tSo8 + 0.35, tTiny - 0.4, 'tub', () => bM);
   regPlate(YM, (g, tl, v, so, t) => { if (t > tBut7 - 0.1 && t < tAnd8 + 0.1) dawnTint(g, tl, v, so, t); });
   X.whip(tBut7, { dx: -150 });
   // ===== P21 MEDIUM: the bubbles hit her UPPER BACK, she relaxes -> P22 push in: a spa-happy smile =====
