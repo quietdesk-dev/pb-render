@@ -1,0 +1,198 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid",
+  "chair"
+ ],
+ "cam": {
+  "pos": [
+   -0.12,
+   1.15,
+   0.97
+  ],
+  "look": [
+   -1.15,
+   0.9,
+   -0.5
+  ],
+  "fov": 46
+ },
+ "focus": 1.4498110221680618,
+ "points": {
+  "seatHead": [
+   3540.3,
+   657.1,
+   0.8795
+  ],
+  "seatChest": [
+   3478,
+   1230.4,
+   0.8823
+  ],
+  "seatHip": [
+   3372.1,
+   2180.5,
+   0.8879
+  ],
+  "plate": [
+   3469.4,
+   1829.5,
+   0.8625
+  ],
+  "table": [
+   4262.8,
+   2076.6,
+   0.8253
+  ],
+  "tableL": [
+   2345.6,
+   1821.7,
+   0.8656
+  ],
+  "phone": [
+   6289.7,
+   2417.9,
+   0.7683
+  ],
+  "chairBack": [
+   777,
+   1291.7,
+   0.8821
+  ],
+  "chairRailA": [
+   452.2,
+   1346.5,
+   0.8621
+  ],
+  "chairRailB": [
+   1010.6,
+   1252,
+   0.8966
+  ],
+  "chairPanelBot": [
+   778.3,
+   2234,
+   0.8866
+  ],
+  "slamBody": [
+   561.7,
+   1327.7,
+   0.8952
+  ],
+  "chairSeat": [
+   1170.4,
+   2317.5,
+   0.8791
+  ],
+  "chairFeet": [
+   362.6,
+   2912.7,
+   0.9016
+  ],
+  "chairHead": [
+   307.2,
+   73.9,
+   0.8894
+  ],
+  "floor": [
+   2212.2,
+   4456.8,
+   0.8232
+  ],
+  "floorFar": [
+   12873.1,
+   6611.4,
+   0.7138
+  ],
+  "counterL": [
+   1751.8,
+   1198.6,
+   0.939
+  ],
+  "counterHead": [
+   1424.1,
+   360,
+   0.9249
+  ],
+  "counterFeet": [
+   1376.3,
+   2338.3,
+   0.9308
+  ],
+  "counterChest": [
+   1414,
+   776.8,
+   0.9261
+  ],
+  "mw": [
+   1102.8,
+   1034.7,
+   0.9444
+  ],
+  "mwClock": [
+   1333,
+   947.3,
+   0.9415
+  ],
+  "fridge": [
+   5960.7,
+   866.3,
+   0.8822
+  ],
+  "fridgeHead": [
+   5505.1,
+   -209.9,
+   0.8541
+  ],
+  "clock": [
+   8349.1,
+   -804.9,
+   0.8786
+  ],
+  "clockR": [
+   9125.7,
+   -915.7,
+   0.871
+  ],
+  "window": [
+   2567.8,
+   270,
+   0.9357
+  ]
+ },
+ "ppm": {
+  "seatHead": 2299.4,
+  "seatChest": 2191.1,
+  "seatHip": 1997,
+  "plate": 2534.8,
+  "table": 3291.1,
+  "tableL": 2462.7,
+  "phone": 4575.3,
+  "chairBack": 2177.6,
+  "chairRailA": 2578.6,
+  "chairRailB": 1893.4,
+  "chairPanelBot": 2006.5,
+  "slamBody": 1913.6,
+  "chairSeat": 2143.6,
+  "chairFeet": 1673.2,
+  "chairHead": 2133.5,
+  "floor": 2977.2,
+  "floorFar": 5583.1,
+  "counterL": 1087.6,
+  "counterHead": 1397.3,
+  "counterFeet": 1183.3,
+  "counterChest": 1350.7,
+  "mw": 995.7,
+  "mwClock": 1052.6,
+  "fridge": 2258.8,
+  "fridgeHead": 2965.7,
+  "clock": 2534.9,
+  "clockR": 2740.9,
+  "window": 1194.1
+ },
+ "quads": {},
+ "notes": "kitchen evening: SLAM closer + lower (35 deg off the rail): the solid back in front of his legs, the window + counter behind"
+}

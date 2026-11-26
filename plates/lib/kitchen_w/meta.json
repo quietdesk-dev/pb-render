@@ -1,0 +1,198 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid",
+  "chair"
+ ],
+ "cam": {
+  "pos": [
+   1.35,
+   2,
+   3.3
+  ],
+  "look": [
+   -0.3,
+   0.95,
+   -1.25
+  ],
+  "fov": 60
+ },
+ "focus": 3.962019686977843,
+ "points": {
+  "seatHead": [
+   946.6,
+   1277.9,
+   0.958
+  ],
+  "seatChest": [
+   944.9,
+   1422.9,
+   0.9585
+  ],
+  "seatHip": [
+   944.9,
+   1670.1,
+   0.9596
+  ],
+  "plate": [
+   888.7,
+   1586.3,
+   0.9561
+  ],
+  "table": [
+   956.7,
+   1635.9,
+   0.9531
+  ],
+  "tableL": [
+   632.1,
+   1602.6,
+   0.9552
+  ],
+  "phone": [
+   1147.5,
+   1671.2,
+   0.9506
+  ],
+  "chairBack": [
+   223.4,
+   1480.8,
+   0.9552
+  ],
+  "chairRailA": [
+   145.4,
+   1518.2,
+   0.9523
+  ],
+  "chairRailB": [
+   289.6,
+   1448.8,
+   0.9577
+  ],
+  "chairPanelBot": [
+   236.8,
+   1743.3,
+   0.9563
+  ],
+  "slamBody": [
+   151.9,
+   1481,
+   0.9569
+  ],
+  "chairSeat": [
+   348.8,
+   1753.7,
+   0.9557
+  ],
+  "chairFeet": [
+   110.7,
+   1970.2,
+   0.9584
+  ],
+  "chairHead": [
+   56.4,
+   1118.3,
+   0.9552
+  ],
+  "floor": [
+   571.4,
+   2144.7,
+   0.9516
+  ],
+  "floorFar": [
+   1800,
+   2114.4,
+   0.9528
+  ],
+  "counterL": [
+   582.4,
+   1341.9,
+   0.9679
+  ],
+  "counterHead": [
+   424.4,
+   1077.9,
+   0.9635
+  ],
+  "counterFeet": [
+   447.4,
+   1784.7,
+   0.9657
+  ],
+  "counterChest": [
+   429.2,
+   1224.5,
+   0.9639
+  ],
+  "mw": [
+   324.4,
+   1271.9,
+   0.9686
+  ],
+  "mwClock": [
+   416.2,
+   1241.9,
+   0.968
+  ],
+  "fridge": [
+   1521.5,
+   1301.4,
+   0.961
+  ],
+  "fridgeHead": [
+   1282.5,
+   1111.7,
+   0.9565
+  ],
+  "clock": [
+   1988.9,
+   898.9,
+   0.9622
+  ],
+  "clockR": [
+   2078.7,
+   898.9,
+   0.9618
+  ],
+  "window": [
+   860.7,
+   990.7,
+   0.9677
+  ]
+ },
+ "ppm": {
+  "seatHead": 549.1,
+  "seatChest": 535.2,
+  "seatHip": 509.8,
+  "plate": 559.8,
+  "table": 597.1,
+  "tableL": 570.5,
+  "phone": 628.3,
+  "chairBack": 576.6,
+  "chairRailA": 613.8,
+  "chairRailB": 544.8,
+  "chairPanelBot": 549.8,
+  "slamBody": 553.9,
+  "chairSeat": 556.2,
+  "chairFeet": 511.7,
+  "chairHead": 596.5,
+  "floor": 589,
+  "floorFar": 577.8,
+  "counterL": 413.1,
+  "counterHead": 483.2,
+  "counterFeet": 426.2,
+  "counterChest": 470.9,
+  "mw": 407,
+  "mwClock": 415.9,
+  "fridge": 508.5,
+  "fridgeHead": 577.5,
+  "clock": 510.4,
+  "clockR": 516.7,
+  "window": 429
+ },
+ "quads": {},
+ "notes": "kitchen evening: WIDE establishing from the front-right corner: the table + chairs front, the counter + microwave back-left, the fridge back-right"
+}

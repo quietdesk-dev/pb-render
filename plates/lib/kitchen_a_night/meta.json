@@ -1,0 +1,198 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid",
+  "chair"
+ ],
+ "cam": {
+  "pos": [
+   -1.05,
+   1.5,
+   0.45
+  ],
+  "look": [
+   -1.75,
+   1.1,
+   -2.3
+  ],
+  "fov": 50
+ },
+ "focus": 2.292596780945136,
+ "points": {
+  "seatHead": [
+   4092.4,
+   1471.7,
+   0.8506
+  ],
+  "seatChest": [
+   3999.1,
+   2093.6,
+   0.8549
+  ],
+  "seatHip": [
+   3815.6,
+   3092.8,
+   0.8637
+  ],
+  "plate": [
+   4625.1,
+   3067,
+   0.8154
+  ],
+  "table": [
+   6466.4,
+   3801.8,
+   0.7512
+  ],
+  "tableL": [
+   3701.6,
+   3370,
+   0.7897
+  ],
+  "phone": [
+   9691.5,
+   4597.7,
+   0.6781
+  ],
+  "chairBack": [
+   1363.8,
+   2773.8,
+   0.7779
+  ],
+  "chairRailA": [
+   1410.8,
+   3557.5,
+   0.6793
+  ],
+  "chairRailB": [
+   1336.6,
+   2369.4,
+   0.8288
+  ],
+  "chairPanelBot": [
+   1324.6,
+   4228.2,
+   0.7936
+  ],
+  "slamBody": [
+   730,
+   2631.5,
+   0.8107
+  ],
+  "chairSeat": [
+   2065.7,
+   4347.6,
+   0.786
+  ],
+  "chairFeet": [
+   418.2,
+   5127.6,
+   0.8241
+  ],
+  "chairHead": [
+   320.7,
+   592.8,
+   0.7802
+  ],
+  "floor": [
+   5618.1,
+   9449.3,
+   0.6393
+  ],
+  "floorFar": [
+   11257.2,
+   6459.7,
+   0.7671
+  ],
+  "counterL": [
+   1343.5,
+   1665.4,
+   0.9261
+  ],
+  "counterHead": [
+   1204.9,
+   814.1,
+   0.8985
+  ],
+  "counterFeet": [
+   1164.1,
+   3141.1,
+   0.909
+  ],
+  "counterChest": [
+   1196.1,
+   1315.3,
+   0.9008
+  ],
+  "mw": [
+   574.2,
+   1477.8,
+   0.9281
+  ],
+  "mwClock": [
+   865,
+   1388.6,
+   0.9258
+  ],
+  "fridge": [
+   5202.9,
+   1522.8,
+   0.8896
+  ],
+  "fridgeHead": [
+   5788.8,
+   707.6,
+   0.8416
+  ],
+  "clock": [
+   5969.5,
+   272.4,
+   0.9065
+  ],
+  "clockR": [
+   6315.7,
+   257.9,
+   0.9046
+  ],
+  "window": [
+   2075,
+   689.6,
+   0.9282
+  ]
+ },
+ "ppm": {
+  "seatHead": 2581.6,
+  "seatChest": 2428.8,
+  "seatHip": 2158.6,
+  "plate": 3058.9,
+  "table": 4282.6,
+  "tableL": 3479.6,
+  "phone": 6020.2,
+  "chairBack": 3782.5,
+  "chairRailA": 5716.1,
+  "chairRailB": 2855.1,
+  "chairPanelBot": 3224.7,
+  "slamBody": 3160.9,
+  "chairSeat": 3350.2,
+  "chairFeet": 2556.4,
+  "chairHead": 4131.7,
+  "floor": 4953.8,
+  "floorFar": 3860.6,
+  "counterL": 1186.8,
+  "counterHead": 1724.7,
+  "counterFeet": 1376,
+  "counterChest": 1646,
+  "mw": 1161.2,
+  "mwClock": 1206.2,
+  "fridge": 1865,
+  "fridgeHead": 2889,
+  "clock": 1658.6,
+  "clockR": 1700.6,
+  "window": 1203.9
+ },
+ "quads": {},
+ "notes": "kitchen night: COUNTER medium: the counter, the microwave (left), the window + sink; stand at counterHead"
+}

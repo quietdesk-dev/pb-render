@@ -1,0 +1,110 @@
+{
+ "s202_001": {
+  "start": 0.0,
+  "end": 3.972,
+  "onsets": [],
+  "text": "This guy choked on steak, home alone, and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s202_002": {
+  "start": 4.363,
+  "end": 6.899,
+  "onsets": [],
+  "text": "He tries to cough, but no air goes in or out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s202_003": {
+  "start": 7.255,
+  "end": 9.708,
+  "onsets": [],
+  "text": "He calls nine one one, but he can't say a word.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s202_004": {
+  "start": 10.033,
+  "end": 14.121,
+  "onsets": [],
+  "text": "An ambulance takes about six minutes. Brain damage can start in four.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s202_005": {
+  "start": 14.868,
+  "end": 17.179,
+  "onsets": [],
+  "text": "His face turns blue, and he starts to pass out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s202_006": {
+  "start": 17.613,
+  "end": 20.889,
+  "onsets": [],
+  "text": "So he slams his stomach onto the back of a kitchen chair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s202_007": {
+  "start": 21.127,
+  "end": 22.191,
+  "onsets": [],
+  "text": "Once. Nothing. Twice. Nothing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s202_008": {
+  "start": 22.429,
+  "end": 25.897,
+  "onsets": [],
+  "text": "On the third slam, the steak flies out across the room.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ },
+ "s202_009": {
+  "start": 26.265,
+  "end": 30.908,
+  "onsets": [],
+  "text": "Choking kills about six thousand Americans a year. This guy chewed like a pelican.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true
+ }
+}

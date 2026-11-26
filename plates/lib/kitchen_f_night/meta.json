@@ -1,0 +1,198 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid",
+  "chair"
+ ],
+ "cam": {
+  "pos": [
+   0.7,
+   1.25,
+   0.84
+  ],
+  "look": [
+   -1.2,
+   0.92,
+   -0.75
+  ],
+  "fov": 46
+ },
+ "focus": 1.9995199423861718,
+ "points": {
+  "seatHead": [
+   2870.9,
+   893.6,
+   0.8899
+  ],
+  "seatChest": [
+   2829.6,
+   1414.2,
+   0.8921
+  ],
+  "seatHip": [
+   2774.1,
+   2285.1,
+   0.8966
+  ],
+  "plate": [
+   2522.6,
+   1945.5,
+   0.8801
+  ],
+  "table": [
+   2766.8,
+   2172.4,
+   0.8531
+  ],
+  "tableL": [
+   1554.9,
+   1874.7,
+   0.8901
+  ],
+  "phone": [
+   3884,
+   2536.4,
+   0.8058
+  ],
+  "chairBack": [
+   493.8,
+   1394.2,
+   0.9091
+  ],
+  "chairRailA": [
+   128.8,
+   1435.2,
+   0.8999
+  ],
+  "chairRailB": [
+   786.6,
+   1361.1,
+   0.9166
+  ],
+  "chairPanelBot": [
+   502.9,
+   2125.8,
+   0.9117
+  ],
+  "slamBody": [
+   434.5,
+   1411.1,
+   0.918
+  ],
+  "chairSeat": [
+   733,
+   2209.4,
+   0.9052
+  ],
+  "chairFeet": [
+   291.2,
+   2647.4,
+   0.9228
+  ],
+  "chairHead": [
+   244.3,
+   452.5,
+   0.9158
+  ],
+  "floor": [
+   986.2,
+   3796.7,
+   0.8691
+  ],
+  "floorFar": [
+   11845.2,
+   8266.3,
+   0.6601
+  ],
+  "counterL": [
+   1880.4,
+   1303.6,
+   0.9428
+  ],
+  "counterHead": [
+   1432.9,
+   564.9,
+   0.9335
+  ],
+  "counterFeet": [
+   1391.3,
+   2322.6,
+   0.938
+  ],
+  "counterChest": [
+   1424.2,
+   931.7,
+   0.9345
+  ],
+  "mw": [
+   1333.2,
+   1136.4,
+   0.9494
+  ],
+  "mwClock": [
+   1516.6,
+   1062.1,
+   0.9463
+  ],
+  "fridge": [
+   5919.8,
+   1100.1,
+   0.8695
+  ],
+  "fridgeHead": [
+   4662.8,
+   76.2,
+   0.8563
+  ],
+  "clock": [
+   10292.1,
+   -1146.6,
+   0.834
+  ],
+  "clockR": [
+   11778.8,
+   -1403.6,
+   0.814
+  ],
+  "window": [
+   2712.5,
+   409,
+   0.9365
+  ]
+ },
+ "ppm": {
+  "seatHead": 2052.7,
+  "seatChest": 1968.4,
+  "seatHip": 1817.8,
+  "plate": 2159,
+  "table": 2671.9,
+  "tableL": 1965.7,
+  "phone": 3620.6,
+  "chairBack": 1635.9,
+  "chairRailA": 1810.3,
+  "chairRailB": 1496.5,
+  "chairPanelBot": 1540.6,
+  "slamBody": 1466.8,
+  "chairSeat": 1655.7,
+  "chairFeet": 1309.8,
+  "chairHead": 1565.2,
+  "floor": 2193.6,
+  "floorFar": 6276.1,
+  "counterL": 1013.3,
+  "counterHead": 1216.5,
+  "counterFeet": 1056.4,
+  "counterChest": 1182.1,
+  "mw": 897.6,
+  "mwClock": 956.7,
+  "fridge": 2488.5,
+  "fridgeHead": 2848.5,
+  "clock": 3653,
+  "clockR": 4259.7,
+  "window": 1169.4
+ },
+ "quads": {},
+ "notes": "kitchen night: SLAM three-quarter (55 deg off the rail): the key chair SOLID back faces the lens, he stands BEHIND it (legs hidden), folds over the rail (chairRailA-B), the counter + microwave behind"
+}

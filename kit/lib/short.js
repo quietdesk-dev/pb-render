@@ -103,3 +103,10 @@ export function erLook(g, p, t, o = {}) { const ix = p.hx + (o.ivSide ?? 1) * 1.
       g.fillStyle = '#0E0E10'; g.beginPath(); g.ellipse(x1, y1 + 0.15 * r, 0.26 * r, 0.2 * r, 0, 0, 7); g.fill(); }
     g.restore(); }
   for (let i = 0; i < 7; i++) { const ph = (t * 0.04 + i * 0.143) % 1, x = p.hx - 500 + 900 * ((i * 0.41) % 1) + 30 * sin(t * 0.5 + i), y = p.hy - 900 * ph; g.fillStyle = `rgba(200,225,255,${0.45 * sin(ph * PI)})`; g.beginPath(); g.arc(x, y, 3 + (i % 3), 0, 7); g.fill(); } }
+// a surgical cap + mask over a placed person's head (s203 surgeons): the black head + eyes stay visible; follows the act's head (position, tilt, facing)
+export function scrubs(g, p, act, o, t0, t, cap = '#5FC8E0', mask = '#CFEFF8') { const P = ACTIONS[act](t - t0, o), J = joints(P), sc = p.sc, f = p.f, R = 31;
+  g.save(); g.translate(p.x + J.Hd[0] * sc * f, p.y + J.Hd[1] * sc); g.scale(f * sc, sc); g.rotate(P.lean + P.head);
+  g.fillStyle = cap; g.beginPath(); g.ellipse(-2, -17, R * 1.1, R * 0.72, 0, Math.PI * 1.0, Math.PI * 2.0); g.closePath(); g.fill(); g.lineWidth = 2.2; g.strokeStyle = INK; g.stroke();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 1.6; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(-2, -17, R * (0.45 + i * 0.22), Math.PI * 1.15, Math.PI * 1.85); g.stroke(); }
+  g.save(); g.beginPath(); g.arc(0, 0, R * 1.01, 0, 7); g.clip(); g.fillStyle = mask; g.beginPath(); g.roundRect(-3, 7, R * 1.25, 26, 6); g.fill(); g.strokeStyle = 'rgba(70,120,140,0.7)'; g.lineWidth = 1.3; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(1, 12 + i * 6); g.lineTo(R, 12 + i * 6); g.stroke(); } g.restore();
+  g.strokeStyle = mask; g.lineWidth = 2.2; g.beginPath(); g.moveTo(-3, 11); g.lineTo(-R * 0.92, 2); g.moveTo(-3, 26); g.lineTo(-R * 0.8, 20); g.stroke(); g.restore(); }

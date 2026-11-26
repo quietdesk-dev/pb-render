@@ -110,3 +110,34 @@ CAST.guyG = { ...CAST.you, top: '#3FAF6A', kind: 'hoodie', pants: '#2F3A5A', s: 
 CAST.guyN = { ...CAST.you, top: '#3A4A8A', kind: 'hoodie', pants: '#2A2E3A', s: 1 };                       // s199 'you' (navy hoodie)
 CAST.contestL = { ...CAST.you, top: '#F2C230', kind: 'hoodie', pants: '#3A3F58', s: 1 };                  // diner contestants (calm, background)
 CAST.contestR = { ...CAST.you, top: '#7A5AC8', kind: 'hoodie', pants: '#2A2E3A', s: 1 };
+
+// ---------- builder 4 (2026-11-26): choking + the chair slam (s202); the surgeons (s203) ----------
+//   choke     {at, cough: [t..], phone, seated, ex}   both hands fly to the throat (the choking sign), eyes wide, mouth open, a shudder;
+//                                                    cough = dry spasms that move no air; phone = the back hand holds a phone at the ear instead
+//   fadeOut   {at, seated}                           passing out: the eyes droop, the head lolls, a slow sway, one hand still at the throat
+//   chairSlam {slams: [t..], base}                   bent over a chair back, both hands on the rail (chairRail(o) = the rail point in rig units):
+//                                                    each slam = a lift (anticipation), a hard drop of the belly onto the rail, a rebound
+//   gasp      {at}                                   after the steak flies out: upright, big heaving breaths, relief
+const neckOf = (P) => { const S = shoulderOf(P), Hd = headOf(P); return [lerp(S[0], Hd[0], 0.55) + 8, lerp(S[1], Hd[1], 0.55) + 4]; };
+A.choke = (t, o = {}) => { const P = baseS(t, o), at = o.at ?? 0, k = clamp(p2p(t, at, 0.25, 0.1, 0.12), -0.3, 1.2), kk = clamp(k, 0, 1); let sp = 0;
+  for (const c of o.cough || []) { const d = t - c; if (d > 0 && d < 0.42) sp = max(sp, sin(d / 0.42 * PI)); }
+  P.lean += 0.08 * kk + 0.14 * sp; P.head += 0.08 * kk + 0.16 * sp + 0.035 * sin(t * 9) * kk; const N = neckOf(P), S = shoulderOf(P), Hd = headOf(P);
+  reach(P, 'F', [lerp(S[0] + 26, N[0] + 12, kk), lerp(S[1] + 62, N[1] + 4, kk)], 1.1);
+  if (o.phone) { reach(P, 'B', [Hd[0] - 4, Hd[1] + 12], 1.1); } else reach(P, 'B', [lerp(S[0] + 20, N[0] + 2, kk), lerp(S[1] + 60, N[1] + 12, kk)], 1.1);
+  P.hF = P.hB = 'palm'; P.ex = o.ex || (kk > 0.3 ? 'scared' : 'worried'); P.mouth = 0.4 + 0.35 * sp + 0.08 * sin(t * 5); P.mouthO = 1; return P; };
+A.fadeOut = (t, o = {}) => { const P = A.choke(t, { ...o, at: -1 }), k = ss((t - (o.at ?? 0)) / 1.2); P.ex = k > 0.4 ? 'tired' : 'scared'; P.head += 0.18 * k * (0.6 + 0.4 * sin(t * 2.2)); P.lean += 0.06 * k;
+  if (!o.seated) P.rx += 5 * k * sin(t * 2.6); const S = shoulderOf(P); reach(P, 'B', [S[0] + 14, S[1] + 70 + 10 * k], 1.1); P.mouth = 0.3; return P; };
+const SLAM_LEAN = 1.05;
+const slamBase = (t, o) => { const P = base(t); P.lean += o.base ?? SLAM_LEAN; return P; };
+// the rail point (rig units, relative to the rig origin) = the belly at the full slam: the spec places the rig so this lands on the plate's chairBack point
+export const chairRail = (o = {}) => { const P = slamBase(0, o); P.lean += 0.2; const S = shoulderOf(P); return [lerp(S[0], P.rx, 0.72) + 6, lerp(S[1], P.ry, 0.72) + 10]; };
+A.chairSlam = (t, o = {}) => { const P = slamBase(t, o), R = chairRail(o); let d = 0, up = 0;
+  for (const s of o.slams || [0.3]) { const u = t - s; if (u > -0.3 && u < 0) up = max(up, sin((u + 0.3) / 0.3 * PI / 2)); if (u >= 0 && u < 0.6) d = max(d, u < 0.1 ? ss(u / 0.1) : Math.exp(-(u - 0.1) * 6)); }
+  P.lean += -0.28 * up + 0.2 * d; P.head += 0.05 - 0.12 * up + 0.22 * d; reach(P, 'F', [R[0] + 12, R[1] + 2], 1.1); reach(P, 'B', [R[0] + 4, R[1] + 6], 1.1); P.hF = P.hB = 'palm';
+  P.ex = o.ex || 'pain'; P.mouth = 0.35 + 0.5 * d; P.mouthO = 1; return P; };
+A.gasp = (t, o = {}) => { const P = base(t), k = ss((t - (o.at ?? 0)) / 0.5), br = 0.5 + 0.5 * sin(t * 2 * PI * 0.9); P.lean += 0.32 * (1 - k) + 0.18 + 0.05 * br; P.head -= 0.12 * k * br;
+  const S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 92], 1.1); reach(P, 'B', [S[0] + 18, S[1] + 96], 1.1); P.hF = P.hB = 'palm'; P.ex = k > 0.5 ? 'tired' : 'shocked'; P.mouth = 0.3 + 0.4 * br; P.mouthO = 1; return P; };
+CAST.chokeGuy = { ...CAST.you, top: '#F2C230', kind: 'hoodie', pants: '#2F3A5A', s: 1 };                    // s202 hero (sunflower hoodie: pops on the teal cabinets)
+CAST.surgeonA = { top: '#2F9AC0', kind: 'coat', inner: '#2F9AC0', pants: '#2A86A8', shoe: '#E8EEF2', sole: '#B8C4CE', s: 1 };     // s203 surgeons: cerulean gowns (cap + mask drawn by the spec, kit/lib/short.js scrubs())
+CAST.surgeonB = { top: '#3FB89A', kind: 'coat', inner: '#3FB89A', pants: '#2F9A80', shoe: '#E8EEF2', sole: '#B8C4CE', s: 0.97 };
+CAST.patientG = { ...CAST.you, top: '#9AD0F0', kind: 'shirt', pants: '#9AD0F0', s: 1 };                    // s203 you on the table (a pale hospital gown)
