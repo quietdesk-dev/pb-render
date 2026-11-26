@@ -99,14 +99,14 @@ export default function spec() {
   X.whip(tA5, { dx: -150 });
   S('or_m', tA5, L0(6), { label: '10 the machine breathes for you', so: { pump: 1 }, cam: X.KC(tA5, [[tA5, 860, 1380, 1.0], [tA5 + 1.3, 830, 1370, 1.06], [tA5 + 1.65, bel[0] + 40, bel[1] - 10, zB], [L0(6), bel[0] + 20, bel[1] - 20, zB * 1.1]]),
     people: [you(mM, tA5 - 1, { ex: 'scared', lookAt: [[0, 1]] })], fore: [layer('or_m', 'mid')] }, [tubeEnd('or_m', mM)]);
-  X.key(tA5, L0(6), 'bellows', () => [bel[0] - 95, bel[1] - 150, bel[0] + 95, bel[1] + 130]);
+  X.key(tA5 + 1.65, L0(6), 'bellows', () => [bel[0] - 95, bel[1] - 150, bel[0] + 95, bel[1] + 130]);
   // ---------- 11. [board] one drug froze your body (whip-zoom into the machine) ----------
   X.whip(L0(6), { zoom: 0.16 });
   X.board(B3.drugBoard, L0(6), tBut6, { label: '11 board: one drug froze your body', bg: '#0B3A44', push: 1.08 });
   // ---------- 12. not enough sleep drug (POV up-right): frame in frame out of the board onto the real bag; nearly EMPTY, a slow drip; the surgeon chats under it ----------
   const ivP = X.proj('or_q', [0.4, 2.0, -1.2]), d12 = doc('sR', qR, 'calmWatch', { talk: 1, ph: 0.4 }, tBut6 - 2, clipQ);
   X.portal({ t0: tBut6, t1: tBut6 + 0.35, open: false, at: (t) => X.scr(t, ivP), fn: (t) => X.pic(B3.drugBoard, t - L0(6)) });
-  S('or_q', tBut6, L0(7), { label: '12 not enough sleep drug: the bag runs low', cam: X.KC(tBut6, [[tBut6, ivP[0] - 60, ivP[1] + 260, 1.25], [tBut6 + 0.9, ivP[0] - 120, ivP[1] + 420, 1.08], [L0(7), 940, 1700, 0.88]]), people: [d12.who],
+  S('or_q', tBut6, L0(7), { label: '12 not enough sleep drug: the bag runs low', cam: X.KC(tBut6, [[tBut6, ivP[0] - 60, ivP[1] + 514, 1.15], [tBut6 + 0.9, ivP[0] - 120, ivP[1] + 560, 1.05], [L0(7), 940, 1700, 0.88]]), people: [d12.who],
     fore: [ivBag('or_q', [0.4, 2.0, -1.2], ivLv), layer('or_q', 'drape')] }, [d12.cap, talkArcs(qR, 0.2)]);
   X.key(tBut6, L0(7), 'ivbag', () => { const s = ivP[2] / 1000; return [ivP[0] - 80 * s, ivP[1] - 270 * s, ivP[0] + 80 * s, ivP[1] + 160 * s]; });
   // ---------- 13. then the cutting starts (POV): the right surgeon's hands go down BEHIND the drape screen, the left one nods ----------
@@ -123,9 +123,9 @@ export default function spec() {
   S('or_m', L0(8), tA8, { label: '15 your heart pounds (the monitor)', so: { hr: L0(8) + 0.2 }, cam: X.KC(L0(8), [[L0(8), 870, 1330, 1.0], [tA8, 860, 1300, 1.04]]),
     people: [you(mM, L0(8) - 1, { ex: 'pain', lookAt: [[0, 1]] })], fore: [layer('or_m', 'mid')] }, [tubeEnd('or_m', mM)]);
   // ---------- 16. a tear rolls down your cheek (side, push to your face) ----------
-  const tear = (p, t0) => (g, tl, v, t) => { const u = cl((t - t0) / 1.1), r = p.r, x = p.hx - 0.38 * r - 0.1 * r * u, y = p.hy - 0.05 * r + 0.9 * r * ss(u); if (t < t0) return;
-    g.save(); g.fillStyle = 'rgba(170,225,255,0.95)'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 0.14 * r); g.quadraticCurveTo(x + 0.09 * r, y, x, y + 0.07 * r); g.quadraticCurveTo(x - 0.09 * r, y, x, y - 0.14 * r); g.fill(); g.stroke();
-    g.strokeStyle = 'rgba(170,225,255,0.6)'; g.lineWidth = 0.05 * r; g.beginPath(); g.moveTo(p.hx - 0.38 * r, p.hy - 0.05 * r); g.lineTo(x, y - 0.12 * r); g.stroke(); glow(g, x, y, 0.3 * r, 'rgba(255,255,255,0.9)', 0.6); g.restore(); };
+  const tear = (p, t0) => (g, tl, v, t) => { const u = cl((t - t0) / 1.1), r = p.r, ex = p.hx + 0.3 * r, x = ex + 0.06 * r * u, y = p.hy - 0.05 * r + 0.9 * r * ss(u); if (t < t0) return;
+    g.save(); g.fillStyle = 'rgba(170,225,255,0.95)'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 0.22 * r); g.quadraticCurveTo(x + 0.14 * r, y, x, y + 0.11 * r); g.quadraticCurveTo(x - 0.14 * r, y, x, y - 0.22 * r); g.fill(); g.stroke();
+    g.strokeStyle = 'rgba(170,225,255,0.6)'; g.lineWidth = 0.05 * r; g.beginPath(); g.moveTo(ex, p.hy - 0.05 * r); g.lineTo(x, y - 0.18 * r); g.stroke(); glow(g, x, y, 0.3 * r, 'rgba(255,255,255,0.9)', 0.6); g.restore(); };
   const d16 = doc('sL', sL, 'calmWatch', { ph: 0.1 }, tA8 - 2, clipS);
   X.whip(tA8, { dx: 150 });
   S('or_s', tA8, L0(9), { label: '16 a tear rolls down your cheek', cam: X.KC(tA8, [[tA8, sx, 1380, zS * 1.0], [tA8 + 0.6, 560, 1450, zS * 1.3], [L0(9), 550, 1460, zS * 1.4]]),
