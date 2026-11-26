@@ -15,8 +15,8 @@ export default function spec() {
   // ===== A. FRAME 0: awake in bed at night, eyes wide at the ceiling; on "eleven days" eleven tally marks scratch onto the wall; on "seeing things"
   //       shadow shapes with glowing eyes creep up the wall; a push to the tally marks -> a whip-zoom into the calendar =====
   const bd = 'bed_teen_b_dark', me = X.place(bd, 'lieHead', 'guyN', 'lieAwake', {}, 0.25, 1), zM = X.headZ(me, 420);
-  const TALLY = [me.hx + 2.2 * me.r, me.hy - 3.2 * me.r];
-  const camA = X.KC(0, [[0, me.hx + 0.3 * me.r, me.hy - 0.5 * me.r, zM * 1.0], [tEleven + 0.4, me.hx + 1.0 * me.r, me.hy - 1.3 * me.r, zM * 0.9], [tSee, me.hx + 1.6 * me.r, me.hy - 1.8 * me.r, zM * 0.86], [L0(2) - 0.3, TALLY[0], TALLY[1] + 60, zM * 1.0], [L0(2), TALLY[0], TALLY[1], zM * 2.2]]);
+  const TALLY = [me.hx + 1.6 * me.r, me.hy - 2.3 * me.r];
+  const camA = X.KC(0, [[0, me.hx + 0.3 * me.r, me.hy - 0.5 * me.r, zM * 1.0], [tEleven + 0.4, me.hx + 1.0 * me.r, me.hy - 1.3 * me.r, zM * 0.9], [tSee, me.hx + 1.2 * me.r, me.hy - 1.5 * me.r, zM * 0.86], [L0(2) - 0.15, TALLY[0] - 0.4 * me.r, TALLY[1] + 0.9 * me.r, zM * 0.95], [L0(2), TALLY[0], TALLY[1], zM * 2.2]]);
   const wall = (g, tl, v, t) => { // the tally marks (scratched on one by one on "eleven days")
     for (let i = 0; i < 11; i++) { const k = cl((t - tEleven + 0.2 - i * 0.07) / 0.1); if (k <= 0) continue; const x = TALLY[0] - 260 + i * 46 + (i % 5 === 4 ? -180 : 0), y = TALLY[1]; g.save(); g.lineCap = 'round'; g.strokeStyle = 'rgba(255,240,210,0.85)'; g.lineWidth = 12;
       g.beginPath(); if (i % 5 === 4) { g.moveTo(x - 10, y + 60); g.lineTo(lerp(x - 10, x + 200, k), lerp(y + 60, y - 60, k)); } else { g.moveTo(x, y - 70); g.lineTo(x, lerp(y - 70, y + 70, k)); } g.stroke(); g.restore(); }
@@ -58,7 +58,7 @@ export default function spec() {
   X.board(B.sevenElevenBoard, tYou, END, { o: { shirt: SHIRT }, label: 'I twist: Seven-Eleven', diagram: false, cam: X.KC(tYou, [[tYou, 540, 960, 1.0], [END, 540, 900, 1.1]], false) });
   regPlate(bd, (g, tl, v, so, t) => { for (let i = 0; i < 7; i++) { const ph = (t * 0.03 + i * 0.14) % 1, x = me.hx - 400 + 1400 * ((i * 0.41) % 1) + 30 * sin(t * 0.5 + i), y = me.hy + 600 - 1300 * ph; g.fillStyle = `rgba(160,180,255,${0.35 * sin(ph * PI)})`; g.beginPath(); g.arc(x, y, 3 + (i % 3), 0, 7); g.fill(); } });
   // ---------- captions + sound ----------
-  X.caps({ em: ['eleven', 'there', 'focus', 'grumpy', 'slipping', 'person', 'football', 'blank', 'sevens', 'sixtyfive', 'seven', 'seveneleven'], yAt: () => 1400 });
+  X.caps({ em: ['eleven', 'there', 'focus', 'grumpy', 'slipping', 'person', 'football', 'blank', 'sevens', 'sixtyfive', 'seven', 'seveneleven'], yAt: (t) => (t < L0(2) ? 340 : 1400) });   // in bed his head sits low in the frame: captions at the top there
   for (let i = 0; i < 11; i++) X.sf(tEleven - 0.2 + i * 0.07, 'tick', -20); X.sf(tSee, 'strain', -16); X.sf(L0(2) - 0.1, 'whoosh', -11);
   X.sf(t3, 'towel', -12); X.sf(t4, 'towel', -12); X.sf(L0(5) - 0.1, 'whoosh', -12); X.sf(tSign + 0.3, 'boing', -12); X.sf(L0(6) - 0.1, 'whoosh', -12); X.sf(L0(6) + 0.3, 'cheer', -16); X.sf(L0(6) + 1.3, 'thump', -9);
   X.sf(t11 - 0.1, 'whoosh', -12); X.sf(t11 + 0.3, 'towel', -12); X.sf(tAsk - 0.1, 'whoosh', -12); X.sf(tClip, 'whoosh', -14); for (let i = 0; i < 6; i++) X.sf(cnt0 + i * 0.3, 'tick', -16);
