@@ -95,4 +95,8 @@ export function erLook(g, p, t, o = {}) { const ix = p.hx + (o.ivSide ?? 1) * 1.
   g.save(); g.globalCompositeOperation = 'multiply'; const cg = g.createRadialGradient(p.hx, p.hy - p.r, p.r * 2, p.hx, p.hy - p.r, p.r * 9); cg.addColorStop(0, 'rgba(255,255,255,0)'); cg.addColorStop(1, o.cool || 'rgba(70,110,170,0.5)'); g.fillStyle = cg; g.fillRect(0, 0, PW, PH); g.restore();
   g.save(); g.globalCompositeOperation = 'multiply'; const wg = g.createRadialGradient(p.hx, p.hy, p.r * 0.5, p.hx, p.hy, p.r * 4.5); wg.addColorStop(0, 'rgba(255,214,160,0.9)'); wg.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = wg; g.fillRect(0, 0, PW, PH); g.restore();
   glow(g, p.hx, p.hy - p.r * 0.4, p.r * 3.2, 'rgba(255,196,128,0.55)', 0.5); contact(g, p.hx + 6, p.hy + p.r * 0.75, p.r * 1.5, p.r * 0.55, 0.9);
+  if (o.arms) { const r = p.r, col = o.arms; g.save(); g.lineCap = 'round';   // the patient's arms resting ON the blanket (sleeves + hands): not just a head on a pillow
+    for (const [sx, ex, ey] of [[-0.9, -1.9, 2.6], [0.9, 1.6, 2.8]]) { const x0 = p.hx + sx * r, y0 = p.hy + 1.25 * r, x1 = p.hx + ex * r, y1 = p.hy + ey * r; g.strokeStyle = '#120e18'; g.lineWidth = 0.62 * r; g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo((x0 + x1) / 2, y0 + 0.4 * r, x1, y1); g.stroke(); g.strokeStyle = col; g.lineWidth = 0.48 * r; g.stroke();
+      g.fillStyle = '#0E0E10'; g.beginPath(); g.ellipse(x1, y1 + 0.15 * r, 0.26 * r, 0.2 * r, 0, 0, 7); g.fill(); }
+    g.restore(); }
   for (let i = 0; i < 7; i++) { const ph = (t * 0.04 + i * 0.143) % 1, x = p.hx - 500 + 900 * ((i * 0.41) % 1) + 30 * sin(t * 0.5 + i), y = p.hy - 900 * ph; g.fillStyle = `rgba(200,225,255,${0.45 * sin(ph * PI)})`; g.beginPath(); g.arc(x, y, 3 + (i % 3), 0, 7); g.fill(); } }
