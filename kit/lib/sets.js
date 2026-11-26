@@ -811,10 +811,10 @@ function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out ==
   // the HOUSE back wall (z 6, facing -z): cornflower clapboard, white trim, 2 windows, the back door + step + porch light, a dark shingle roof edge
   const sid = mat('#6A9AE0', { map: sidingTex(K, '#6A9AE0', [8, 2]) });
   B.push(box(22, 3.3, 0.3, sid, 0, 1.65, 6.15), box(22, 0.25, 0.4, white, 0, 3.3, 6.0), box(22.6, 0.22, 2.0, mat('#3A3550'), 0, 3.55, 5.6).rotateX(0.32), box(22, 0.35, 0.32, mat('#E8E4DC'), 0, 0.17, 5.98));
-  for (const x of [-5.2, 5.4]) { B.push(box(1.5, 1.2, 0.06, dk ? emis(K, '#FFC870', 1.5) : mat('#BFE4F8', { roughness: 0.2 }), x, 1.65, 5.99), box(1.66, 0.1, 0.12, white, x, 2.3, 5.97), box(1.7, 0.1, 0.2, white, x, 1.0, 5.95), box(0.08, 1.2, 0.1, white, x, 1.65, 5.97));
+  for (const x of [-5.2, 5.4]) { B.push(box(1.5, 1.2, 0.06, dk ? emis(K, '#FFC870', 0.7) : mat('#BFE4F8', { roughness: 0.2 }), x, 1.65, 5.99), box(1.66, 0.1, 0.12, white, x, 2.3, 5.97), box(1.7, 0.1, 0.2, white, x, 1.0, 5.95), box(0.08, 1.2, 0.1, white, x, 1.65, 5.97));
     for (const s of [-1, 1]) B.push(box(0.4, 1.3, 0.05, mat('#2A3A6A'), x + s * 1.0, 1.65, 5.97)); }   // shutters
-  B.push(box(1.0, 2.15, 0.08, mat('#C8382E'), 1.0, 1.1, 5.97), box(0.55, 0.7, 0.04, dk ? emis(K, '#FFD890', 1.0) : mat('#BFE4F8'), 1.0, 1.55, 5.92), box(1.2, 0.1, 0.12, white, 1.0, 2.2, 5.95), cyl(0.04, 0.04, 0.06, mat('#E8C040'), 1.38, 1.05, 5.9).rotateX(Math.PI / 2));
-  B.push(box(1.6, 0.2, 0.8, mat('#D8D2C8'), 1.0, 0.1, 5.6), box(0.16, 0.24, 0.14, dk ? emis(K, '#FFE2A0', 2.4) : mat('#F4E6B8'), 1.75, 2.0, 5.92));   // step, porch light
+  B.push(box(1.0, 2.15, 0.08, mat('#C8382E'), 1.0, 1.1, 5.97), box(0.55, 0.7, 0.04, dk ? emis(K, '#FFD890', 0.35) : mat('#BFE4F8'), 1.0, 1.55, 5.92), box(1.2, 0.1, 0.12, white, 1.0, 2.2, 5.95), cyl(0.04, 0.04, 0.06, mat('#E8C040'), 1.38, 1.05, 5.9).rotateX(Math.PI / 2));
+  B.push(box(1.6, 0.2, 0.8, mat('#D8D2C8'), 1.0, 0.1, 5.6), box(0.16, 0.24, 0.14, dk ? emis(K, '#FFE2A0', 1.1) : mat('#F4E6B8'), 1.75, 2.0, 5.92));   // step, porch light
   { const hr = cyl(0.28, 0.28, 0.16, mat('#2A9A5A'), 6.6, 0.5, 5.85, 18); hr.rotation.x = Math.PI / 2; B.push(hr, box(0.6, 0.1, 0.3, mat('#2A9A5A'), 6.6, 0.05, 5.85)); }   // hose reel
   // the PATIO (pavers) + the round TABLE in a gingham cloth to the ground (layer patio) + teal chairs + lemonade
   { const t = K.plane(11, 5, mat('#ffffff', { map: tileTex(K, '#C87850', '#8A4A2E', 8, [6, 3]) }), -1.5, 0.012, 3.5); t.rotation.x = -Math.PI / 2; B.push(t); }
@@ -830,23 +830,25 @@ function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out ==
   for (const [[x0, z0], [x1, z1]] of [[posts[0], posts[1]], [posts[0], posts[3]], [posts[2], posts[1]]]) { const q = (u) => [x0 + (x1 - x0) * u, 2.55 - 0.45 * 4 * u * (1 - u), z0 + (z1 - z0) * u]; for (let i = 0; i <= 14; i++) { const u = i / 14; B.push(K.sphere(0.035, bulbM(i), ...q(u)).translateY(-0.05)); if (i < 14) B.push(carBar(K, q(u), q((i + 1) / 14), 0.015, mat('#1C1C22'))); } }   // b12: a black cable carries the bulbs
   // the GRIDDLE CART (layer grill): black steel body to the ground, red side shelves, a flat-top with burgers + hot dogs, knobs facing the cook (+z), a propane tank
   const GX = 2.4, GZ = 3.6;
-  GR.push(box(1.05, 0.78, 0.58, steel, GX, 0.47, GZ), box(1.1, 0.05, 0.62, mat('#2A2C34'), GX, 0.89, GZ), box(1.0, 0.03, 0.52, mat('#3A3C44', { metalness: 0.5, roughness: 0.3 }), GX, 0.925, GZ));
+  GR.push(box(1.05, 0.78, 0.58, steel, GX, 0.47, GZ), box(1.1, 0.05, 0.62, mat('#2A2C34'), GX, 0.89, GZ), box(1.0, 0.03, 0.52, mat('#9AA2AE', { metalness: 0.45, roughness: 0.35 }), GX, 0.925, GZ));
   for (const s of [-1, 1]) GR.push(box(0.4, 0.04, 0.5, mat('#D8302A'), GX + s * 0.75, 0.88, GZ));
   for (let i = 0; i < 4; i++) GR.push(cyl(0.025, 0.025, 0.04, mat('#E0E0E0'), GX - 0.36 + i * 0.24, 0.8, GZ + 0.3, 10).rotateX(Math.PI / 2));
   for (const sx of [-1, 1]) for (const sz of [-1, 1]) GR.push(cyl(0.06, 0.06, 0.05, mat('#111111'), GX + sx * 0.45, 0.06, GZ + sz * 0.22, 12).rotateZ(Math.PI / 2));
-  for (let i = 0; i < 5; i++) GR.push(cyl(0.075, 0.075, 0.035, mat('#5A2E1A'), GX - 0.38 + (i % 3) * 0.2, 0.955, GZ - 0.12 + Math.floor(i / 3) * 0.2, 16));
+  for (let i = 0; i < 5; i++) { const px = GX - 0.38 + (i % 3) * 0.2, pz = GZ - 0.12 + Math.floor(i / 3) * 0.2; GR.push(cyl(0.075, 0.075, 0.035, mat('#8A421E'), px, 0.955, pz, 16)); if (i % 2 === 0) GR.push(box(0.11, 0.008, 0.11, mat('#FFC81E'), px, 0.975, pz).rotateY(Math.PI / 4)); }   // b13: lighter steel top, browner patties, cheese slices
+  for (let i = 0; i < 3; i++) { const bn = K.sphere(0.075, mat('#E8A04A'), GX + 0.75, 0.92, GZ - 0.14 + i * 0.14); bn.scale.set(1, 0.5, 1); GR.push(bn); }   // b13: buns on the right shelf
+  GR.push(box(0.05, 0.005, 0.1, mat('#C8CCD4', { metalness: 0.6 }), GX - 0.05, 0.96, GZ + 0.18), box(0.02, 0.02, 0.18, mat('#1C1C22'), GX - 0.05, 0.965, GZ + 0.3));   // a spatula
   for (let i = 0; i < 3; i++) { const d = cyl(0.025, 0.025, 0.2, mat('#C8442A'), GX + 0.28, 0.96, GZ - 0.15 + i * 0.1, 10); d.rotation.z = Math.PI / 2; GR.push(d); }
   GR.push(cyl(0.15, 0.15, 0.45, mat('#F4F4F4'), GX - 0.75, 0.25, GZ, 16));
   // the RAISED GARDEN BED (layer bed): a wood box 2.6 x 1.1, 0.5 tall; tomatoes in wire cages, sunflowers at the ends, marigolds along the front
   const BX = 3.0, BZ = -4.2;
   BED.push(box(2.6, 0.5, 0.08, wood, BX, 0.25, BZ + 0.55), box(2.6, 0.5, 0.08, wood, BX, 0.25, BZ - 0.55), box(0.08, 0.5, 1.1, wood, BX - 1.3, 0.25, BZ), box(0.08, 0.5, 1.1, wood, BX + 1.3, 0.25, BZ), box(2.5, 0.04, 1.0, mat('#5A3A24'), BX, 0.46, BZ));
-  for (let i = 0; i < 7; i++) { const x = BX - 1.05 + i * 0.35; BED.push(blob(K, 0.27, 0.36 + 0.06 * (i % 2), 0.3, ['#2F9A3E', '#3FB24A', '#248A48'][i % 3], x, 0.82, BZ - 0.05));   // a dense row of tomato plants (no gaps: they hide the legs)
+  for (let i = 0; i < 7; i++) { const x = BX - 1.05 + i * 0.35; BED.push(blob(K, 0.27, 0.36 + 0.06 * (i % 2), 0.3, ['#3DB04A', '#52C45A', '#34A050'][i % 3], x, 0.82, BZ - 0.05));   // a dense row of tomato plants (no gaps: they hide the legs)
     if (i % 2 === 0) BED.push(cyl(0.012, 0.012, 1.0, mat('#C8A878'), x, 0.95, BZ - 0.2, 6));   // stakes
     for (let k = 0; k < 2; k++) BED.push(K.sphere(0.055, mat('#E8302A'), x + (r() - 0.5) * 0.3, 0.68 + r() * 0.35, BZ + 0.2 + r() * 0.06)); }
-  for (const x of [BX - 1.15, BX + 1.15]) { BED.push(cyl(0.025, 0.03, 1.6, mat('#3A8A3A'), x, 1.25, BZ - 0.3, 8)); const fl = cyl(0.16, 0.16, 0.05, mat('#F2C230'), x, 2.05, BZ - 0.27, 16); fl.rotation.x = Math.PI / 2 - 0.3; BED.push(fl, K.sphere(0.08, mat('#5A3A1A'), x, 2.05, BZ - 0.22), blob(K, 0.14, 0.06, 0.1, '#3FB24A', x + 0.1, 1.4, BZ - 0.3)); }
+  for (const x of [BX - 1.15, BX + 1.15]) { BED.push(cyl(0.025, 0.03, 1.6, mat('#3A8A3A'), x, 1.25, BZ - 0.3, 8)); const fl = cyl(0.16, 0.16, 0.05, mat('#F2C230'), x, 2.05, BZ - 0.27, 16); fl.rotation.x = Math.PI / 2 - 0.3; BED.push(fl, K.sphere(0.08, mat('#5A3A1A'), x, 2.05, BZ - 0.22), blob(K, 0.14, 0.06, 0.1, '#52C45A', x + 0.1, 1.4, BZ - 0.3)); }
   for (let i = 0; i < 9; i++) BED.push(K.sphere(0.07, mat(['#FF8A1A', '#F2C230', '#FF5A2A'][i % 3]), BX - 1.1 + i * 0.27, 0.56, BZ + 0.38));
   // the TREE + tire swing (left back), the red SHED (right back corner), a DOGHOUSE (left fence), the privacy FENCE + the neighbors trees + roofs
-  B.push(cyl(0.28, 0.4, 3.6, mat('#6A4428'), -4.6, 1.8, -8), blob(K, 2.4, 1.8, 2.4, '#2F9A3E', -4.6, 4.4, -8), blob(K, 1.7, 1.4, 1.7, '#4FC25A', -3.4, 5.0, -7.4), blob(K, 1.6, 1.3, 1.6, '#248A48', -5.8, 4.9, -8.6));
+  B.push(cyl(0.28, 0.4, 3.6, mat('#6A4428'), -4.6, 1.8, -8), blob(K, 2.4, 1.8, 2.4, '#3DB04A', -4.6, 4.4, -8), blob(K, 1.7, 1.4, 1.7, '#5FD068', -3.4, 5.0, -7.4), blob(K, 1.6, 1.3, 1.6, '#34A050', -5.8, 4.9, -8.6));
   { const br = carBar(K, [-4.6, 3.6, -8], [-2.6, 3.9, -7.6], 0.16, mat('#6A4428')); B.push(br); for (const dz of [-0.12, 0.12]) B.push(cyl(0.012, 0.012, 2.6, mat('#D8C8A0'), -2.9, 2.5, -7.66 + dz, 6)); const tire = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.11, 10, 24), mat('#1C1C22')); tire.position.set(-2.9, 1.0, -7.66); tire.rotation.y = Math.PI / 2; B.push(tire); }
   { const SX = 6.0, SZ = -11.5, sh = mat('#C8382E'); B.push(box(3.2, 2.2, 3.0, sh, SX, 1.1, SZ)); const rf = K.cone(2.5, 1.2, mat('#3A3550'), SX, 2.8, SZ, 4); rf.rotation.y = Math.PI / 4; rf.scale.set(1, 1, 0.95); B.push(rf);
     B.push(box(1.6, 1.8, 0.06, mat('#B02A22'), SX, 0.95, SZ + 1.52), box(0.08, 1.8, 0.08, white, SX, 0.95, SZ + 1.55), box(1.7, 0.08, 0.08, white, SX, 1.88, SZ + 1.55), carBar(K, [SX - 0.8, 0.1, SZ + 1.56], [SX + 0.8, 1.8, SZ + 1.56], 0.07, white), carBar(K, [SX + 0.8, 0.1, SZ + 1.56], [SX - 0.8, 1.8, SZ + 1.56], 0.07, white)); }
@@ -854,7 +856,7 @@ function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out ==
   const fence = mat('#A8683C', { map: boardTex(K, '#A8683C', [20, 1]) });
   B.push(box(18.4, 1.8, 0.08, fence, 0, 0.9, -14), box(0.08, 1.8, 20, fence, -9.2, 0.9, -4), box(0.08, 1.8, 20, fence, 9.2, 0.9, -4));
   for (let x = -9; x <= 9; x += 2.4) B.push(box(0.12, 1.9, 0.12, mat('#7A4A28'), x, 0.95, -13.95));
-  for (let i = 0; i < 9; i++) { const x = -14 + i * 3.6 + r() * 1.5, z = -17 - r() * 3, s = 1 + r() * 0.8; B.push(cyl(0.15 * s, 0.2 * s, 2.5 * s, mat('#6A4428'), x, 1.25 * s, z), blob(K, 1.6 * s, 1.4 * s, 1.6 * s, ['#2F9A3E', '#3FB24A', '#248A48'][i % 3], x, 3.2 * s, z)); }
+  for (let i = 0; i < 9; i++) { const x = -14 + i * 3.6 + r() * 1.5, z = -17 - r() * 3, s = 1 + r() * 0.8; B.push(cyl(0.15 * s, 0.2 * s, 2.5 * s, mat('#6A4428'), x, 1.25 * s, z), blob(K, 1.6 * s, 1.4 * s, 1.6 * s, ['#3DB04A', '#52C45A', '#34A050'][i % 3], x, 3.2 * s, z)); }
   for (const [x, c] of [[-8, '#F07A5A'], [4, '#F2E6CC'], [14, '#B48AE8']]) { B.push(box(7, 3.6, 5, mat(c), x, 1.8, -24)); const rf = K.cone(5.2, 2, mat('#2A3A6A'), x, 4.6, -24, 4); rf.rotation.y = Math.PI / 4; rf.scale.set(1, 1, 0.75); B.push(rf); }
   const L = o.layers || [], W = (arr, layer) => { const g = new THREE.Group(); arr.forEach((m) => g.add(m)); if (layer && L.includes(layer)) g.userData.layer = layer; return g; };
   const G = new THREE.Group(); G.add(W(B), W(P, 'patio'), W(GR, 'grill'), W(BED, 'bed')); G.scale.setScalar(BY_S); return G; }
@@ -863,7 +865,7 @@ const byStage = (o) => o.out === 'dusk'
   : { mood: 'golden', fov: 40, fog: [16, 70], fogColor: '#a8d0f0', sky: ['#2f6fe0', '#6fb0f0', '#ffe8c0'], ambient: 1.25, ambientSky: '#dfeaff', keyColor: '#fff0c8', keyIntensity: 1.35, keyPos: [-4, 7, 3], shadowSize: 4, bloom: 0.2, bloomThreshold: 0.92, dof: 0.008, sat: 1.4, con: 1.06, shadowTint: '#2a3a7a', highTint: '#ffd8a8' };
 // points (FINAL metres): standing = xFeet (ground) + xHead (about where the head lands; standOn lands the feet); seated = xHip (by: 'hip') + xHead
 const BY_PTS = { tblHip: [-1.5, 0.275, 0.92], tblHead: [-1.5, 0.71, 0.92], tableTop: [-1.5, 0.385, 1.3], pitcher: [-1.275, 0.45, 1.325], cookFeet: [1.2, 0.006, 2.12], cookHead: [1.2, 0.89, 2.12], griddle: [1.2, 0.47, 1.8],
-  bedFeet: [1.5, 0.006, -2.55], bedHead: [1.5, 0.89, -2.55], bedTop: [1.5, 0.25, -2.1], tomato: [1.2, 0.4, -2.05], lawnFeet: [0.35, 0.006, -1.6], lawnHead: [0.35, 0.89, -1.6], swingFeet: [-1.1, 0.006, -3.3], swingHead: [-1.1, 0.89, -3.3],
+  bedFeet: [1.5, 0.006, -2.55], bedHead: [1.5, 0.89, -2.55], bedTop: [1.5, 0.25, -2.1], tomato: [1.2, 0.4, -2.05], lawnFeet: [0.15, 0.006, -1.6], lawnHead: [0.15, 0.89, -1.6], swingFeet: [-1.1, 0.006, -3.3], swingHead: [-1.1, 0.89, -3.3],
   tire: [-1.45, 0.5, -3.83], doghouse: [-3.8, 0.2, -1.6], shed: [3.0, 0.6, -5.0], door: [0.5, 0.55, 2.98], window: [2.7, 0.82, 2.99], floor: [-0.2, 0, -1.6] };
 const BY_CAMS = {
   w: { pos: [-0.5, 1.5, 2.7], look: [0.2, 0.25, -2.6], fov: 58, layers: ['bed'], notes: 'WIDE from the back porch (high, the fence line stays above the heads): the lawn, the tree + tire swing (left), the garden bed (right, layer bed: a person behind it), the shed, the fence + the neighbors (a person at lawnFeet / swingFeet with feet in view: an establishing beat <= 1.5 s)' },
@@ -875,3 +877,104 @@ const byA = (o, c) => (K) => ({ stage: byStage(o), layers: c.layers, add: [backy
 export const anglesBackyard = {};
 for (const [k, c] of Object.entries(BY_CAMS)) for (const [sfx, o] of [['', {}], ['_dusk', { out: 'dusk' }]]) anglesBackyard['yard_' + k + sfx] = byA(o, c);
 Object.assign(angles, anglesBackyard);
+
+// ================= BATHROOM (builder 13, 2026-11-26; BUILD ORDER 6, 13 titles: phone in the bath, showering in a storm, slipped in the shower, pimple at the mirror, kidney stone, snake up the toilet ...) =================
+// The street/yard RIG-SCALE trick: built in REAL metres inside a group scaled BA_S = 0.5 (the big-head rig reads as an adult). A US bathroom, no front wall (the cameras
+// stand where it would be) and walls 3.6 m high (no ceiling in view): flamingo-pink tile wainscot + teal paint, a navy/cream checker floor. Back-left: a TUB (pink tile
+// apron, white rim, foam; layer 'tub' = the apron + front rim + the front water/foam: sitting in it = shoulders up over the rim, CLOTHED). Back-right: a walk-in SHOWER
+// stall (blue mosaic, a frosted glass band up to 1.5 m real, layer 'glass': standing inside = the head above the glass, nothing else). Right wall: the TOILET facing -x
+// (closed orange lid: sit on the lid), a shelf with towels + a plant, a framed print, toilet paper, a plunger, the DOOR (a purple robe on its hook). Left wall: the
+// plum VANITY + sink (layer 'vanity': standing behind it = waist-up) under a gold-framed MIRROR + a globe light bar, a towel bar with towels near the front.
+// Angle m is the MIRROR POV: the camera stands in the mirror (the left wall is not built for m), so a person at the sink looks straight into the lens.
+// Variants: '' = day (frosted window bright), '_night' (window navy + moon, warmer light). Named points / cameras in FINAL metres (= real x 0.5).
+const BA_S = 0.5;
+const BAC = { wall: '#24A89E', tile: '#EE6A94', tileLine: '#B23C6A', stall: '#3A78E0', stallLine: '#1C449A', floorA: '#2A3A8A', floorB: '#EFE2C8', vanity: '#6A2E7A', counter: '#F0E4CC', lid: '#F29A2A', towel: '#F2A23A', towel2: '#F2C230', robe: '#8A5AE0', mat: '#F2C230' };
+const mirrorTex = (K) => K.canvasTex(256, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#CDEEFA'); gr.addColorStop(0.5, '#96CFEA'); gr.addColorStop(1, '#78B0DC'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  g.fillStyle = 'rgba(255,255,255,0.55)'; for (const [x, d] of [[60, 34], [130, 16], [170, 10]]) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x + d, 0); g.lineTo(x + d - 110, h); g.lineTo(x - 110, h); g.fill(); } });
+const frostTex = (K, base) => K.canvasTex(128, 256, (g, w, h) => { g.fillStyle = base; g.fillRect(0, 0, w, h); const r = rng(8); for (let i = 0; i < 40; i++) { g.fillStyle = `rgba(255,255,255,${0.1 + 0.18 * r()})`; g.fillRect(r() * w, 0, 2 + r() * 4, h); } });
+const printTex = (K) => posterTex(K, '#FFB86A', (g, w, h) => { g.fillStyle = '#FF6A3A'; g.beginPath(); g.arc(w / 2, h * 0.42, 30, 0, 7); g.fill(); g.fillStyle = '#1E6AC8'; g.fillRect(0, h * 0.55, w, h * 0.45); g.fillStyle = '#5FC8F0'; for (let i = 0; i < 4; i++) g.fillRect(10 + i * 30, h * 0.62 + (i % 2) * 18, 22, 5); g.fillStyle = '#123A7A'; g.beginPath(); g.ellipse(w * 0.62, h * 0.8, 26, 9, 0, 0, 7); g.fill(); g.fillRect(w * 0.62 - 34, h * 0.8 - 12, 10, 14); });
+function bathroom(K, o = {}) { const { THREE, box, cyl, mat } = K, nt = o.out === 'night', C = BAC, B = [], TUB = [], VAN = [], GL = [];
+  const rot = (m, ax, a) => { m.rotation[ax] = a; return m; };
+  const white = mat('#F4F2EC', { roughness: 0.3 }), chrome = mat('#E0E6EC', { metalness: 0.7, roughness: 0.25 }), wallM = mat('#ffffff', { map: noiseTex(K, C.wall, 0.04, [3, 2], 12) });
+  const tileM = (rep) => mat('#ffffff', { map: tileTex(K, C.tile, C.tileLine, 8, rep) }), stallM = (rep) => mat('#ffffff', { map: tileTex(K, C.stall, C.stallLine, 12, rep) }), trim = (w, d, x, y, z) => box(w, 0.05, d, white, x, y, z);
+  { const f = K.ground(14, 14, '#ffffff'); f.material = mat('#ffffff', { map: checkTex(K, C.floorA, C.floorB, 8, [5, 5]) }); B.push(f); }
+  // WALLS (3.6 m, no front wall): back z -2.2, right x 1.75, left x -1.75 (not built for the mirror POV)
+  B.push(box(3.8, 3.6, 0.15, wallM, 0, 1.8, -2.28), box(0.15, 3.6, 4.2, wallM, 1.83, 1.8, -0.1));
+  if (!o.noLeft) B.push(box(0.15, 3.6, 4.2, wallM, -1.83, 1.8, -0.1));
+  B.push(box(2.2, 1.9, 0.02, tileM([1.8, 1.6]), -0.65, 0.95, -2.2), trim(2.2, 0.06, -0.65, 1.92, -2.19));   // tub tiles (back)
+  B.push(box(1.3, 2.3, 0.02, stallM([1.1, 2]), 1.1, 1.15, -2.2), box(0.02, 2.3, 1.05, stallM([0.9, 2]), 1.74, 1.15, -1.675));   // stall mosaic
+  B.push(box(0.02, 1.1, 2.75, tileM([2.3, 0.9]), 1.74, 0.55, 0.225), trim(0.06, 2.75, 1.73, 1.12, 0.225));   // right wainscot
+  if (!o.noLeft) B.push(box(0.02, 1.9, 0.75, tileM([0.6, 1.6]), -1.74, 0.95, -1.825), box(0.02, 1.1, 3.05, tileM([2.5, 0.9]), -1.74, 0.55, 0.08), trim(0.06, 3.05, -1.73, 1.12, 0.08));
+  // the window over the tub (frosted day / navy night + moon), a plant on the sill
+  { const wx = -0.9, win = nt ? emis(K, '#22306A', 0.35) : emis(K, '#CDEBFA', 0.55); B.push(box(1.0, 0.72, 0.06, white, wx, 1.9, -2.18), box(0.9, 0.62, 0.02, win, wx, 1.9, -2.15), box(0.04, 0.62, 0.03, white, wx, 1.9, -2.14), box(1.1, 0.05, 0.16, white, wx, 1.56, -2.12));
+    if (nt) B.push(K.sphere(0.06, emis(K, '#FFF3C8', 1.6), wx + 0.25, 2.06, -2.13));
+    B.push(cyl(0.07, 0.05, 0.12, mat('#C8642E'), wx + 0.35, 1.64, -2.1, 12), blob(K, 0.12, 0.1, 0.09, '#2FA048', wx + 0.35, 1.76, -2.1)); }
+  // the TUB (x -1.75..-0.05, z -2.2..-1.45, rim 0.56): back + ends + water + foam behind the bather = back plate; apron + front rim + front water/foam = layer 'tub'
+  { const tx = -0.9, foam = (x, y, z, s, arr) => arr.push(blob(K, 0.13 * s, 0.07 * s, 0.1 * s, '#F1F0FF', x, y, z)), water = mat('#6CC8EC', { roughness: 0.15 });
+    B.push(box(1.72, 0.08, 0.12, white, tx, 0.53, -2.14), box(0.12, 0.08, 0.75, white, -1.69, 0.53, -1.825), box(0.12, 0.08, 0.75, white, -0.11, 0.53, -1.825), box(1.5, 0.42, 0.02, white, tx, 0.3, -2.08), box(1.5, 0.02, 0.55, white, tx, 0.1, -1.825));
+    B.push(box(1.5, 0.01, 0.2, water, tx, 0.45, -1.98)); for (let i = 0; i < 9; i++) foam(-1.55 + i * 0.17, 0.48, -2.02 + (i % 2) * 0.04, 1 + (i % 3) * 0.2, B);
+    TUB.push(box(1.72, 0.5, 0.06, tileM([1.4, 0.4]), tx, 0.25, -1.47), box(1.72, 0.08, 0.12, white, tx, 0.53, -1.5), box(1.5, 0.01, 0.34, water, tx, 0.45, -1.72));
+    for (let i = 0; i < 11; i++) foam(-1.6 + i * 0.15, 0.52 + (i % 3) * 0.03, -1.64 + (i % 2) * 0.06, 1.1 + (i % 4) * 0.2, TUB);
+    for (const [x, s] of [[-1.25, 1.5], [-0.62, 1.4], [-0.32, 1.2]]) foam(x, 0.58, -1.62, s, TUB);
+    // a rubber duck on the foam (front right), shampoo bottles + a pink loofah on the back right corner, the chrome spout + handles at the left end
+    TUB.push(K.sphere(0.07, mat('#F7D21E'), -0.35, 0.66, -1.62), K.sphere(0.045, mat('#F7D21E'), -0.3, 0.74, -1.62), rot(K.cone(0.02, 0.05, mat('#F27A1E'), -0.25, 0.74, -1.62, 8), 'z', -Math.PI / 2));
+    B.push(cyl(0.04, 0.04, 0.2, mat('#1FB0C0'), -0.25, 0.67, -2.12, 12), cyl(0.035, 0.035, 0.16, mat('#F2662A'), -0.15, 0.65, -2.1, 12), cyl(0.012, 0.012, 0.04, mat('#ffffff'), -0.25, 0.79, -2.12, 6), blob(K, 0.07, 0.05, 0.06, '#FF7AB0', -0.42, 0.6, -2.12));
+    B.push(rot(cyl(0.025, 0.025, 0.16, chrome, -1.66, 0.72, -1.825, 10), 'z', Math.PI / 2), cyl(0.035, 0.035, 0.03, chrome, -1.72, 0.72, -1.825, 10)); for (const dz of [-0.14, 0.14]) B.push(cyl(0.03, 0.03, 0.06, chrome, -1.72, 0.86, -1.825 + dz, 8), box(0.02, 0.02, 0.08, chrome, -1.69, 0.9, -1.825 + dz)); }
+  // the SHOWER STALL (x 0.45..1.75, z -2.2..-1.15): tray, head on an arm, valve, soap niche; layer 'glass' = the frosted band (to 1.5 m) + chrome frame + a towel over the rail
+  { B.push(box(1.3, 0.08, 1.05, white, 1.1, 0.04, -1.675), carBar(K, [1.1, 2.0, -2.18], [1.1, 2.12, -1.98], 0.03, chrome)); const sh = cyl(0.1, 0.06, 0.05, chrome, 1.1, 2.08, -1.93, 18); sh.rotation.x = 0.5; B.push(sh, box(0.012, 0.012, 0.01, mat('#4A5060'), 1.1, 2.05, -1.9));
+    B.push(rot(cyl(0.05, 0.05, 0.03, chrome, 1.1, 1.15, -2.18, 16), 'x', Math.PI / 2), box(0.12, 0.025, 0.04, chrome, 1.1, 1.15, -2.15), box(0.36, 0.3, 0.02, mat('#12306A'), 1.48, 1.32, -2.19));
+    B.push(cyl(0.035, 0.035, 0.15, mat('#F2C230'), 1.4, 1.25, -2.17, 10), cyl(0.03, 0.03, 0.12, mat('#FF5A7A'), 1.52, 1.24, -2.17, 10));
+    const fr = mat('#ffffff', { map: frostTex(K, '#9ED8EE'), emissive: new THREE.Color('#9ED8EE'), emissiveIntensity: 0.25, roughness: 0.2 });
+    GL.push(box(1.3, 1.42, 0.02, fr, 1.1, 0.79, -1.15), box(0.02, 1.42, 1.05, fr, 0.45, 0.79, -1.675));
+    for (const [w, d, x, y, z] of [[1.32, 0.04, 1.1, 1.5, -1.15], [0.04, 1.07, 0.45, 1.5, -1.675], [1.32, 0.04, 1.1, 2.0, -1.15], [0.04, 1.07, 0.45, 2.0, -1.675], [1.32, 0.04, 1.1, 0.1, -1.15]]) GL.push(box(w, 0.035, d, chrome, x, y, z));
+    for (const [x, z] of [[0.45, -1.15], [1.75, -1.15], [0.45, -2.2]]) GL.push(box(0.04, 2.0, 0.04, chrome, x, 1.0, z));
+    GL.push(box(0.035, 0.03, 0.025, chrome, 0.98, 1.0, -1.13), box(0.035, 0.03, 0.025, chrome, 0.98, 1.2, -1.13), box(0.02, 0.24, 0.02, chrome, 0.98, 1.1, -1.11), box(0.02, 1.9, 0.03, chrome, 1.2, 1.0, -1.14));
+    GL.push(box(0.36, 0.42, 0.03, mat(C.towel), 0.66, 1.3, -1.12), box(0.36, 0.2, 0.03, mat(C.towel), 0.66, 1.42, -1.18), box(0.36, 0.04, 0.09, mat(C.towel), 0.66, 1.53, -1.15)); }
+  // the TOILET on the right wall (faces -x), closed orange lid; a shelf + towels + a plant + candle above, a framed print, toilet paper, a plunger, a waste bin
+  { const tz = -0.55; B.push(box(0.2, 0.38, 0.5, white, 1.62, 0.62, tz), box(0.23, 0.04, 0.53, white, 1.62, 0.83, tz), box(0.03, 0.02, 0.08, chrome, 1.5, 0.76, tz - 0.2));
+    B.push(cyl(0.15, 0.12, 0.38, white, 1.36, 0.19, tz, 20)); const bowl = cyl(0.19, 0.16, 0.08, white, 1.3, 0.39, tz, 24); bowl.scale.set(1.3, 1, 1); const lid = cyl(0.2, 0.2, 0.035, mat(C.lid, { roughness: 0.9 }), 1.29, 0.445, tz, 24); lid.scale.set(1.3, 1, 1);
+    B.push(bowl, lid, box(0.05, 0.08, 0.36, mat(C.lid, { roughness: 0.9 }), 1.53, 0.47, tz));
+    B.push(box(0.26, 0.03, 0.8, white, 1.62, 1.55, tz), box(0.22, 0.08, 0.3, mat(C.towel), 1.62, 1.61, tz - 0.18), box(0.22, 0.08, 0.3, mat(C.towel2), 1.62, 1.69, tz - 0.18), box(0.22, 0.08, 0.3, mat('#1FB0C0'), 1.62, 1.77, tz - 0.18));
+    B.push(cyl(0.07, 0.06, 0.12, mat('#F2F0E8'), 1.62, 1.63, tz + 0.22, 12), blob(K, 0.12, 0.1, 0.1, '#2FA048', 1.62, 1.76, tz + 0.22), blob(K, 0.05, 0.16, 0.05, '#3FB24A', 1.62, 1.55, tz + 0.3), cyl(0.04, 0.04, 0.08, mat('#E8302A'), 1.62, 1.6, tz + 0.05, 12));
+    B.push(box(0.04, 0.6, 0.48, mat('#F2C230'), 1.73, 2.08, tz), K.plane(0.4, 0.52, mat('#ffffff', { map: printTex(K) }), 1.705, 2.08, tz).rotateY(-Math.PI / 2));
+    B.push(rot(cyl(0.065, 0.065, 0.11, mat('#FAFAF4'), 1.66, 0.65, -0.05, 16), 'x', Math.PI / 2), box(0.1, 0.02, 0.02, chrome, 1.7, 0.72, -0.05));
+    B.push(cyl(0.012, 0.012, 0.5, mat('#C8945A'), 1.5, 0.3, -0.98, 8), cyl(0.09, 0.07, 0.07, mat('#D8302A'), 1.5, 0.04, -0.98, 16), cyl(0.12, 0.1, 0.28, mat('#8A5AE0'), 1.55, 0.14, 0.18, 16)); }
+  // the DOOR on the right wall near the front (white panels, gold knob) + a purple robe on its hook; a yellow bath mat; a towel bar with towels + a wicker hamper (left front)
+  { const dz = 0.9; B.push(box(0.05, 2.1, 0.86, white, 1.74, 1.05, dz), box(0.03, 2.02, 0.78, mat('#F6EEDC'), 1.72, 1.03, dz)); for (const y of [0.55, 1.45]) B.push(box(0.02, 0.6, 0.6, mat('#E8DCC4'), 1.7, y, dz));
+    B.push(K.sphere(0.035, mat('#E8C040', { metalness: 0.5 }), 1.68, 1.0, dz + 0.32), blob(K, 0.05, 0.42, 0.2, C.robe, 1.66, 1.45, dz - 0.1), blob(K, 0.06, 0.14, 0.16, shadeC(C.robe, -0.2), 1.66, 1.78, dz - 0.1)); }
+  B.push(box(1.1, 0.012, 0.6, mat(C.mat, { roughness: 1 }), -0.75, 0.006, -1.05), box(1.0, 0.014, 0.5, mat('#F28A2A', { roughness: 1 }), -0.75, 0.008, -1.05));
+  if (!o.noLeft) { B.push(box(0.05, 0.03, 0.8, chrome, -1.7, 1.25, 1.0)); for (const [z, c] of [[0.8, C.towel], [1.2, C.towel2]]) B.push(box(0.04, 0.6, 0.36, mat(c), -1.69, 0.97, z), box(0.08, 0.05, 0.36, mat(c), -1.69, 1.27, z)); }
+  B.push(cyl(0.2, 0.17, 0.5, mat('#C8924A', { map: woodTex(K, '#C8924A', [3, 1]) }), -1.45, 0.25, 0.95, 16), blob(K, 0.18, 0.06, 0.14, '#F2F0E8', -1.45, 0.52, 0.95));
+  // the VANITY (left wall: x -1.75..-1.2, z -0.9..0.4, counter 0.89) = layer 'vanity'; the MIRROR + globe light bar above it (left wall, not built for m)
+  { const vz = -0.25, vM = mat(C.vanity), vD = mat(shadeC(C.vanity, -0.25)), gold = mat('#E8B830', { metalness: 0.5, roughness: 0.35 });
+    VAN.push(box(0.55, 0.8, 1.3, vM, -1.475, 0.44, vz), box(0.5, 0.06, 1.25, vD, -1.5, 0.03, vz)); for (const dz2 of [-0.32, 0.32]) VAN.push(box(0.01, 0.6, 0.58, vD, -1.195, 0.45, vz + dz2), K.sphere(0.022, gold, -1.18, 0.62, vz + dz2 + (dz2 < 0 ? 0.22 : -0.22)));
+    VAN.push(box(0.6, 0.05, 1.38, mat('#ffffff', { map: noiseTex(K, C.counter, 0.08, [2, 2], 4) }), -1.45, 0.885, vz));
+    const sink = cyl(0.2, 0.17, 0.03, white, -1.47, 0.9, vz, 28); sink.scale.set(1, 1, 1.3); const bas = cyl(0.16, 0.14, 0.01, mat('#BFD6E2'), -1.47, 0.915, vz, 28); bas.scale.set(1, 1, 1.3); VAN.push(sink, bas, cyl(0.02, 0.02, 0.012, mat('#5A6070'), -1.47, 0.922, vz, 10));
+    VAN.push(cyl(0.025, 0.025, 0.18, chrome, -1.69, 0.98, vz, 10), carBar(K, [-1.69, 1.06, vz], [-1.56, 1.04, vz], 0.035, chrome)); for (const dz2 of [-0.13, 0.13]) VAN.push(cyl(0.025, 0.025, 0.06, chrome, -1.69, 0.94, vz + dz2, 8));
+    VAN.push(cyl(0.045, 0.04, 0.11, mat('#1FB0C0'), -1.62, 0.965, 0.14, 12), rot(cyl(0.008, 0.008, 0.2, mat('#F2662A'), -1.63, 1.05, 0.12, 6), 'z', 0.25), rot(cyl(0.008, 0.008, 0.2, mat('#3AD06A'), -1.6, 1.05, 0.16, 6), 'z', -0.2));
+    VAN.push(rot(box(0.05, 0.035, 0.18, mat('#F2F2F2'), -1.38, 0.925, 0.22), 'y', 0.5), box(0.02, 0.04, 0.04, mat('#E8302A'), -1.38, 0.925, 0.12), cyl(0.04, 0.045, 0.13, mat('#FF7AB0'), -1.62, 0.975, -0.65, 12), cyl(0.008, 0.008, 0.05, chrome, -1.62, 1.06, -0.63, 6));
+    if (!o.noLeft) { B.push(box(0.04, 1.0, 1.2, gold, -1.73, 1.52, vz), K.plane(1.08, 0.88, mat('#ffffff', { map: mirrorTex(K), roughness: 0.1 }), -1.705, 1.52, vz).rotateY(Math.PI / 2), box(0.06, 0.06, 0.9, chrome, -1.69, 2.1, vz));
+      for (const dz2 of [-0.32, 0, 0.32]) B.push(K.sphere(0.06, emis(K, '#FFE8B0', nt ? 2.2 : 1.2), -1.64, 2.08, vz + dz2)); } }
+  const L = o.layers || [], W = (arr, layer) => { const g = new THREE.Group(); arr.forEach((m) => g.add(m)); if (layer && L.includes(layer)) g.userData.layer = layer; return g; };
+  const G = new THREE.Group(); G.add(W(B), W(TUB, 'tub'), W(VAN, 'vanity'), W(GL, 'glass')); G.scale.setScalar(BA_S);
+  const Ls = [light(K, 'point', nt ? '#FFD8A8' : '#FFF0D8', nt ? 2.6 : 2.4, [0, 1.4, -0.3], { dist: 5 }), light(K, 'point', '#FFE8C0', nt ? 1.3 : 0.9, [-0.7, 1.05, -0.12], { dist: 2.2 }), light(K, 'point', '#DDF2FF', 0.9, [0.55, 1.15, -0.85], { dist: 1.6 }),
+    light(K, 'spot', '#FFE6C8', 2.4, [0.3, 1.5, 1.8], { at: [0, 0.45, -0.6], angle: 0.8, pen: 0.7, dist: 6, shadow: true }), light(K, 'dir', nt ? '#8AA0FF' : '#D8E8FF', nt ? 0.5 : 0.9, [-1, 3, 2], { at: [0, 0.4, -0.6] })];
+  return [G, ...Ls]; }
+const baStage = (o) => ({ mood: 'interiorWarm', fov: 40, fog: [8, 20], fogColor: o.out === 'night' ? '#2a1e5a' : '#1e4a6a', ambient: o.out === 'night' ? 1.35 : 1.5, ambientSky: '#f0e8ff', keyColor: '#fff0d8', keyIntensity: 1.3, keyPos: [1.2, 4.0, 3.0], shadowSize: 4, bloom: 0.25, bloomThreshold: 0.9, dof: 0.008, sat: 1.3, con: 1.06, shadowTint: '#2a2a7a', highTint: '#ffe0b8' });
+// points (FINAL metres): standing = xFeet (floor) + xHead (standOn lands the feet); seated = xHip (by: 'hip') + xHead
+const BA_PTS = { tubHip: [-0.45, 0.075, -0.95], tubHead: [-0.45, 0.51, -0.95], foam: [-0.45, 0.3, -0.82], duck: [-0.17, 0.35, -0.81], spout: [-0.83, 0.36, -0.91], window: [-0.45, 0.95, -1.09],
+  mirFeet: [-0.48, 0.0, -0.12], mirHead: [-0.48, 0.83, -0.12], sink: [-0.735, 0.46, -0.125], counter: [-0.6, 0.445, -0.12], cup: [-0.81, 0.48, 0.07], mirror: [-0.86, 0.76, -0.125],
+  loHip: [0.65, 0.235, -0.275], loHead: [0.65, 0.67, -0.275], lid: [0.645, 0.225, -0.275], tp: [0.83, 0.325, -0.025], shelf: [0.81, 0.8, -0.275], plunger: [0.75, 0.15, -0.49],
+  shFeet: [0.55, 0.04, -0.85], shHead: [0.55, 0.87, -0.85], showerhead: [0.55, 1.04, -0.965], glassTop: [0.55, 0.75, -0.575],
+  midFeet: [0.05, 0.0, -0.15], midHead: [0.05, 0.83, -0.15], mat: [-0.375, 0.0, -0.525], door: [0.86, 0.55, 0.45], floor: [0, 0, -0.3] };
+const BA_CAMS = {
+  w: { pos: [0.7, 1.4, 2.4], look: [-0.15, 0.32, -0.5], fov: 58, layers: ['tub', 'glass'], notes: 'WIDE from the doorway side (high, no front wall): the tub + window (back left), the shower stall (back right), the toilet + door (right), the vanity + mirror (left); a person standing on the bath mat (midFeet, feet in view: <= 1.5 s), someone may sit in the tub (layer tub) or stand in the stall (layer glass)' },
+  m: { pos: [-3.2, 0.82, -0.12], look: [0, 0.7, -0.12], fov: 40, layers: ['vanity'], mirror: 1, notes: 'MIRROR POV (the camera is the mirror): standing at the sink (mirFeet) WAIST-UP behind the vanity counter (layer vanity: sink, faucet, toothbrush cup), looking into the lens; the toilet + shelf + print behind' },
+  t: { pos: [-0.3, 0.68, 1.7], look: [-0.45, 0.42, -0.95], fov: 40, layers: ['tub'], notes: 'TUB: sitting in the bath (tubHip, CLOTHED: shoulders up over the foam; layer tub = apron + rim + front foam + the duck), the pink tiles + frosted window behind' },
+  s: { pos: [-0.35, 0.72, 2.1], look: [0.62, 0.5, -0.28], fov: 40, layers: [], notes: 'TOILET: sitting on the closed orange lid (loHip, facing left), the tank + the shelf of towels + the print behind, toilet paper at the right' },
+  h: { pos: [0.1, 0.84, 1.7], look: [0.55, 0.78, -0.85], fov: 40, layers: ['glass'], notes: 'SHOWER: standing in the stall (shFeet) behind the frosted glass band (layer glass): only the HEAD shows over it, the shower head right above, blue mosaic behind' },
+};
+const baA = (o, c) => (K) => ({ stage: baStage(o), layers: c.layers, add: bathroom(K, { ...o, layers: c.layers, noLeft: !!c.mirror }), cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: 1.0, points: BA_PTS, quads: {}, notes: `bathroom ${o.out || 'day'}: ${c.notes}` });
+export const anglesBath = {};
+for (const [k, c] of Object.entries(BA_CAMS)) for (const [sfx, o] of [['', {}], ['_night', { out: 'night' }]]) anglesBath['bath_' + k + sfx] = baA(o, c);
+Object.assign(angles, anglesBath);
