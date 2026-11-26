@@ -3,7 +3,7 @@
 // 1 unit = 1 m, y up. userData.layer: 'mid' / 'blanket' / 'fg' = cut-out layers drawn OVER the people (the rest = the back plate).
 // Every set is a FUNCTION with options (palette, props, light), so each Short can get a visibly different variant of the same room.
 // Every angle exports NAMED points (projected into meta.json): head (where the subject's head goes), chest, props, clock + clockR, ...
-// and quads (flat screens). See kit/lib/SETS.md for the list (angle, what it shows, points, which Short uses it).
+// and quads (flat screens). The angle list (what each shows, its points) is in kit/lib/SHORT-TEMPLATE.md.
 const grp = (THREE, layer, ...objs) => { const g = new THREE.Group(); objs.flat().forEach((o) => g.add(o)); if (layer) g.userData.layer = layer; return g; };
 const rng = (seed) => { let s = seed; return () => ((s = (s * 16807) % 2147483647) / 2147483647); };
 // ---------- code-drawn textures ----------
