@@ -3,176 +3,177 @@
  "h": 2880,
  "px": 1,
  "layers": [
-  "back"
+  "back",
+  "arm"
  ],
  "cam": {
   "pos": [
-   -1.3,
-   0.78,
-   -0.3
+   0.3,
+   0.72,
+   1.9
   ],
   "look": [
    0.9,
-   0.62,
+   0.5,
    -0.2
   ],
   "fov": 40
  },
- "focus": 1.9872684770810414,
+ "focus": 1.975576877775198,
  "points": {
   "couchHip": [
-   -780.2,
-   3138.7,
-   0.8215
+   -1159.3,
+   1869.6,
+   0.9171
   ],
   "couchHead": [
-   -826.3,
-   1608.8,
-   0.8164
+   -1195.8,
+   1151.1,
+   0.9155
   ],
   "couchHip2": [
-   -376.7,
-   2570.4,
-   0.8727
+   -385.1,
+   1829.2,
+   0.9211
   ],
   "couchHead2": [
-   -401.1,
-   1475.5,
-   0.8701
+   -406.1,
+   1145.7,
+   0.9197
   ],
   "behindFeet": [
-   -1659.4,
-   3340.3,
-   0.859
+   -581,
+   2026.4,
+   0.9316
   ],
   "behindHead": [
-   -1769.1,
-   1006.1,
-   0.8527
+   -622,
+   886.6,
+   0.9296
   ],
   "armHip": [
    810,
-   2110.7,
-   0.9109
+   1900.8,
+   0.9103
   ],
   "armHead": [
    810,
-   1341.5,
-   0.9096
+   1123.6,
+   0.9085
   ],
   "standFeet": [
-   1616.7,
-   4959.1,
-   0.7543
+   -2274.3,
+   2674.5,
+   0.8863
   ],
   "standHead": [
-   1681.2,
-   889.1,
-   0.7346
+   -2427.9,
+   779.6,
+   0.8806
   ],
   "floorFeet": [
-   1793.6,
-   3411.2,
-   0.8544
+   -999.2,
+   2713.6,
+   0.8836
   ],
   "floorHead": [
-   1838.7,
-   1001.1,
-   0.8477
+   -1091.6,
+   773,
+   0.8776
   ],
   "tableTop": [
-   930.9,
-   2680.4,
-   0.8508
+   -925.6,
+   1958.6,
+   0.899
   ],
   "chips": [
-   962,
-   2773.9,
-   0.8352
+   -1203.6,
+   1934.7,
+   0.8971
   ],
   "remote": [
-   834.2,
-   2514.9,
-   0.8657
+   -603.9,
+   1919.9,
+   0.9022
   ],
   "soda": [
-   1031.3,
-   2530.2,
-   0.8572
+   -808.3,
+   1909.1,
+   0.8977
   ],
   "lamp": [
-   -4419.1,
-   667.3,
-   0.5925
+   -2177.3,
+   842.4,
+   0.9169
   ],
   "window": [
-   -1217.8,
-   1152.6,
-   0.9061
+   410.4,
+   967,
+   0.9379
   ],
   "art": [
-   -2481.7,
-   1009.5,
-   0.8401
+   -748.6,
+   899.9,
+   0.9326
   ],
   "tv": [
-   3842.7,
-   1965.9,
-   0.8539
+   -1553,
+   1929,
+   0.7975
   ],
   "clock": [
-   783.9,
-   716.1,
-   0.9218
+   1438.3,
+   437.9,
+   0.9111
   ],
   "clockR": [
-   915.7,
-   716.8,
-   0.9219
+   1504.8,
+   415.2,
+   0.9077
   ],
   "gallery": [
-   752.3,
-   1152.6,
-   0.923
+   1447.6,
+   937.4,
+   0.9132
   ],
   "tank": [
-   207.9,
-   4505.2,
-   0.7089
+   -2281.4,
+   2091.7,
+   0.8988
   ],
   "floor": [
-   637.2,
-   3441.5,
-   0.8524
+   -876.2,
+   2408.1,
+   0.9049
   ]
  },
  "ppm": {
-  "couchHip": 3656.5,
-  "couchHead": 3879.5,
-  "couchHip2": 2586.4,
-  "couchHead2": 2696.4,
-  "behindFeet": 2841.2,
-  "behindHead": 3106.7,
-  "armHip": 1801.7,
-  "armHead": 1854.5,
-  "standFeet": 4985.9,
-  "standHead": 5860.4,
-  "floorFeet": 2931.8,
-  "floorHead": 3215.5,
-  "tableTop": 3049.1,
-  "chips": 3380.7,
-  "remote": 2738.3,
-  "soda": 2920.6,
-  "lamp": 9617.7,
-  "window": 1936.6,
-  "art": 3390.5,
-  "tv": 3026.7,
-  "clock": 1617.2,
-  "clockR": 1614.7,
-  "gallery": 1579.4,
-  "tank": 6067.4,
-  "floor": 2971.1
+  "couchHip": 1694.5,
+  "couchHead": 1759.2,
+  "couchHip2": 1608.9,
+  "couchHead2": 1667.2,
+  "behindFeet": 1382.6,
+  "behindHead": 1466.8,
+  "armHip": 1834.2,
+  "armHead": 1910.2,
+  "standFeet": 2314.2,
+  "standHead": 2558.3,
+  "floorFeet": 2365.5,
+  "floorHead": 2621.7,
+  "tableTop": 2076.6,
+  "chips": 2119.6,
+  "remote": 2008.9,
+  "soda": 2107,
+  "lamp": 1745.1,
+  "window": 1284.1,
+  "art": 1401.5,
+  "tv": 4398.4,
+  "clock": 1886.7,
+  "clockR": 1962.4,
+  "gallery": 1818.5,
+  "tank": 2078.2,
+  "floor": 1926.7
  },
  "quads": {},
- "notes": "living room day: ARMCHAIR: seated in the teal armchair (armHip, facing the couch = toward the lens, f -1), the gallery frames + wall clock (2D hands) behind"
+ "notes": "living room day: ARMCHAIR 3/4 from the open front: seated in the teal armchair in PROFILE (armHip, f -1 = facing the couch, screen left), the near arm = layer arm hides the hip + thighs, the knees + shins over the seat front; the right wall gallery + clock behind (v1 looked at the chair front: the profile legs crossed the armrest)"
 }
