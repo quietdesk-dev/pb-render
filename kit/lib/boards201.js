@@ -32,8 +32,8 @@ export function pastaBowl(g, x, y, s, u, o = {}) { const W = 300 * s, H = 110 * 
     g.fillStyle = `rgba(210,230,200,${0.7 * k})`; g.beginPath(); g.arc(cos(a) * rr - 4 * s, sin(a) * rr * 0.34 - 4 * s, 5 * s * k, 0, 7); g.fill(); }
   g.restore();
   g.lineWidth = 6 * s; g.strokeStyle = INK; g.beginPath(); g.ellipse(0, 0, W / 2, H * 0.32, 0, 0, 7); g.stroke();
-  const pz = cl(o.poison || 0); if (pz > 0) for (let i = 0; i < 7; i++) { const a = rnd(i + 41) * 6.28 + (o.spin || 0), rr = (0.15 + 0.6 * rnd(i + 43)) * W * 0.45; g.globalAlpha = cl(pz * 7 - i); crystal(g, cos(a) * rr, sin(a) * rr * 0.34 - 6 * s, 13 * s, u, o.hot || 0); }
-  g.globalAlpha = 1; const gm = cl(o.germs || 0); if (gm > 0) for (let i = 0; i < 6; i++) { const a = rnd(i + 61) * 6.28 + (o.spin || 0), rr = (0.2 + 0.6 * rnd(i + 63)) * W * 0.42; g.globalAlpha = gm; germ(g, cos(a) * rr, sin(a) * rr * 0.34 - 10 * s, 18 * s, u, { die: o.die, pop: cl(((o.pop || 0) - rnd(i + 5) * 0.4) / 0.6) }); }
+  const pz = cl(o.poison || 0); if (pz > 0) for (let i = 0; i < 7; i++) { const a = rnd(i + 41) * 6.28 + (o.spin || 0), rr = (0.15 + 0.6 * rnd(i + 43)) * W * 0.45; g.globalAlpha = cl(pz * 7 - i); crystal(g, cos(a) * rr, sin(a) * rr * 0.34 - 6 * s, 16 * s, u, o.hot || 0); }
+  g.globalAlpha = 1; const gm = cl(o.germs || 0); if (gm > 0) for (let i = 0; i < 6; i++) { const a = rnd(i + 61) * 6.28 + (o.spin || 0), rr = (0.2 + 0.6 * rnd(i + 63)) * W * 0.42; g.globalAlpha = gm; germ(g, cos(a) * rr, sin(a) * rr * 0.34 - 10 * s, 22 * s, u, { die: o.die, pop: cl(((o.pop || 0) - rnd(i + 5) * 0.4) / 0.6) }); }
   g.globalAlpha = 1; const st = cl(o.steam || 0); if (st > 0) { g.lineCap = 'round'; for (let i = 0; i < 4; i++) { const ph = fr(u * 0.7 + i * 0.25), sx = (-0.3 + 0.2 * i) * W; g.strokeStyle = `rgba(255,255,255,${0.6 * st * sin(ph * PI)})`; g.lineWidth = 10 * s; g.beginPath();
     for (let k = 0; k < 8; k++) { const yy = -H * 0.2 - ph * 220 * s - k * 22 * s, xx = sx + 18 * s * sin(k * 0.9 + u * 3 + i); k ? g.lineTo(xx, yy) : g.moveTo(xx, yy); } g.stroke(); } }
   if (o.tag) { g.save(); g.translate(W * 0.38, H * 0.55); g.rotate(-0.12); g.fillStyle = '#FFE14A'; g.fillRect(-58 * s, -26 * s, 116 * s, 52 * s); g.lineWidth = 3 * s; g.strokeStyle = INK; g.strokeRect(-58 * s, -26 * s, 116 * s, 52 * s);
@@ -111,31 +111,27 @@ export function microBoard(g, u, o = {}) { const PA = o.poisonAt ?? 1.3, PO = o.
   // the turntable (glass) + the bowl spinning on it
   g.fillStyle = 'rgba(230,245,255,0.35)'; g.beginPath(); g.ellipse(CX, CY + 150, 380, 95, 0, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = 'rgba(255,255,255,0.7)'; g.stroke();
   const die = ss((u - 0.3) / 1.4), pop = cl((u - PO) / 0.9), hot = ss((u - PO) / 0.6);
-  pastaBowl(g, CX, CY + 60, 1.55, u, { spin, steam: ss(u / 0.6), fuzz: 0.6 * (1 - die), germs: 1, die, pop, poison: ss((u - PA) / 0.7), hot });
+  pastaBowl(g, CX, CY + 60, 2.0, u, { spin, steam: ss(u / 0.6), fuzz: 0.6 * (1 - die), germs: 1, die, pop, poison: ss((u - PA) / 0.7), hot });
   // the heat: wavy orange lines rising from the tray + over the bowl
   g.lineCap = 'round'; for (let i = 0; i < 7; i++) { const ph = fr(u * 0.9 + i / 7), x0 = 200 + i * 115; g.strokeStyle = `rgba(255,${160 + 60 * sin(i)},70,${0.75 * sin(ph * PI)})`; g.lineWidth = 12; g.beginPath();
     for (let k = 0; k < 10; k++) { const yy = 1500 - ph * 900 - k * 34, xx = x0 + 22 * sin(k * 0.8 + u * 4 + i); k ? g.lineTo(xx, yy) : g.moveTo(xx, yy); } g.stroke(); }
   // the door frame (the window we look through): dark rim + the mesh dots at the edges
   g.lineWidth = 60; g.strokeStyle = '#1C1F26'; g.strokeRect(30, 230, 1020, 1460); g.lineWidth = 8; g.strokeStyle = '#4A505C'; g.strokeRect(60, 260, 960, 1400);
   vig(g, 0.5, 520, 1250, 540, 1000); grain(g, u); }
-// ---------- the gag board: a TV sign-up page ----------
-export function trialBoard(g, u, o = {}) { const pop = ss(u / 0.35), CX = 540;
-  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A1446'], [1, '#120A24']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 700, 900, 'rgba(120,90,255,0.45)', 0.8);
-  g.fillStyle = '#5A3A2A'; g.fillRect(0, 1480, 1080, 440); g.fillStyle = '#3A2418'; g.fillRect(0, 1480, 1080, 24);   // the TV stand / cabinet
-  const tw = 980, th = 620, tx = CX - tw / 2, ty = 640 - th / 2 + 40 * (1 - pop); g.save(); g.globalAlpha = pop;
-  g.fillStyle = '#0A0A10'; g.beginPath(); g.roundRect(tx - 22, ty - 22, tw + 44, th + 44, 22); g.fill(); g.fillStyle = '#16122E'; g.fillRect(tx, ty, tw, th);
-  g.fillRect(CX - 60, ty + th + 22, 120, 60); g.fillStyle = '#0A0A10'; g.fillRect(CX - 200, ty + th + 78, 400, 22);
-  // the poster card: the fuzzy pasta, "LEFTOVERS"
-  const px = tx + 50, py = ty + 60, pw = 330, ph = 480; g.fillStyle = lin(g, 0, py, 0, py + ph, [[0, '#2A9E6E'], [1, '#0E4A3A']]); g.beginPath(); g.roundRect(px, py, pw, ph, 18); g.fill();
-  pastaBowl(g, px + pw / 2, py + 220, 0.95, u, { fuzz: 0.4 + 0.6 * ss((u - 0.6) / 1.2), steam: 0 }); fly(g, px + pw * 0.6, py + 120, 1.2, u);
-  g.fillStyle = '#FFFFFF'; g.font = '900 50px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('LEFTOVERS', px + pw / 2, py + ph - 70);
-  // the headline + the button (pulses, the cursor clicks it at ~1.0 s)
-  const rx = px + pw + 60; g.textAlign = 'left'; g.fillStyle = '#FFFFFF'; g.font = '900 64px Arial'; g.fillText('5-DAY', rx, ty + 140); g.fillText('FREE TRIAL', rx, ty + 220);
-  const click = u > 1.0 && u < 1.25, bw = 470, bh = 110, bx = rx, by = ty + 330, bp = 1 + 0.04 * sin(u * 9) - (click ? 0.06 : 0);
-  g.save(); g.translate(bx + bw / 2, by + bh / 2); g.scale(bp, bp); g.fillStyle = '#FFD24A'; g.beginPath(); g.roundRect(-bw / 2, -bh / 2, bw, bh, bh / 2); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = INK; g.font = '900 40px Arial'; g.textAlign = 'center'; g.fillText('START TRIAL', 0, 2); g.restore();
-  g.fillStyle = 'rgba(255,255,255,0.6)'; g.font = '700 30px Arial'; g.textAlign = 'left'; g.fillText('Cancel anytime*', rx, ty + 500);
-  const cu = ss((u - 0.3) / 0.65), cx = lerp(tx + tw - 40, bx + bw * 0.62, cu), cy = lerp(ty + th - 30, by + bh * 0.7, cu);
-  if (u > 1.0) { const q = cl((u - 1.0) / 0.4); g.strokeStyle = `rgba(255,255,255,${1 - q})`; g.lineWidth = 6; g.beginPath(); g.arc(cx, cy, 20 + 70 * q, 0, 7); g.stroke(); }
-  g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 4; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx, cy + 64); g.lineTo(cx + 16, cy + 50); g.lineTo(cx + 30, cy + 78); g.lineTo(cx + 42, cy + 72); g.lineTo(cx + 28, cy + 46); g.lineTo(cx + 48, cy + 44); g.closePath(); g.fill(); g.stroke();
-  g.restore(); vig(g, 0.45, 600, 1300, 540, 800); grain(g, u); }
+// ---------- the gag board: a giant phone with a sign-up page (no real brand): the fuzzy "LEFTOVERS" poster, FREE TRIAL, a finger tap ----------
+export function trialBoard(g, u, o = {}) { const pop = ss(u / 0.3), CX = 540;
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#3A1466'], [1, '#14082A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 820, 1000, 'rgba(140,90,255,0.5)', 0.8);
+  for (let i = 0; i < 14; i++) { const q = fr(u * 0.15 + rnd(i)); g.fillStyle = `rgba(255,220,120,${0.5 * sin(q * PI)})`; g.beginPath(); g.arc(80 + rnd(i + 9) * 920, 1900 - q * 1900, 4 + 4 * rnd(i + 2), 0, 7); g.fill(); }
+  const sc = lerp(0.9, 1, pop), pw = 780, ph = 1560; g.save(); g.translate(CX, 930); g.scale(sc, sc); g.rotate(-0.03 + 0.01 * sin(u * 2)); g.globalAlpha = pop;
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-pw / 2 - 24, -ph / 2 - 24, pw + 48, ph + 48, 80); g.fill(); g.fillStyle = '#0E0A1E'; g.beginPath(); g.roundRect(-pw / 2, -ph / 2, pw, ph, 60); g.fill();
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-90, -ph / 2 + 18, 180, 40, 20); g.fill();
+  // the poster: the fuzzy leftovers
+  const px = -pw / 2 + 50, py = -ph / 2 + 110, qw = pw - 100, qh = 720; g.fillStyle = lin(g, 0, py, 0, py + qh, [[0, '#2FB07A'], [1, '#0E4A3A']]); g.beginPath(); g.roundRect(px, py, qw, qh, 34); g.fill();
+  glow(g, 0, py + 330, 360, 'rgba(255,240,180,0.6)', 0.6); pastaBowl(g, 0, py + 340, 1.75, u, { fuzz: 0.45 + 0.55 * ss((u - 0.5) / 1.1), steam: 0 }); fly(g, 120, py + 150, 2.2, u); fly(g, -150, py + 230, 1.8, u + 1.3);
+  g.fillStyle = '#FFFFFF'; g.font = '900 96px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('LEFTOVERS', 0, py + qh - 90);
+  // the offer + the button (pulses; a fingertip taps it at ~0.9 s)
+  g.fillStyle = '#FFD24A'; g.font = '900 84px Arial'; g.fillText('5 DAYS FREE', 0, py + qh + 110);
+  const tap = u > 0.9 && u < 1.15, bp = 1 + 0.04 * sin(u * 9) - (tap ? 0.07 : 0), by = py + qh + 270; g.save(); g.translate(0, by); g.scale(bp, bp); g.fillStyle = '#3CF0B0'; g.beginPath(); g.roundRect(-300, -70, 600, 140, 70); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = INK; g.font = '900 58px Arial'; g.fillText('START TRIAL', 0, 4); g.restore();
+  if (u > 0.9) { const q = cl((u - 0.9) / 0.45); g.strokeStyle = `rgba(255,255,255,${1 - q})`; g.lineWidth = 10; g.beginPath(); g.arc(90, by + 20, 40 + 120 * q, 0, 7); g.stroke(); }
+  g.restore(); vig(g, 0.45, 600, 1300, 540, 900); grain(g, u); }

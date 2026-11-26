@@ -1,0 +1,228 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid",
+  "island"
+ ],
+ "cam": {
+  "pos": [
+   -0.95,
+   1.15,
+   0.55
+  ],
+  "look": [
+   -1.45,
+   1.2,
+   -2.3
+  ],
+  "fov": 50
+ },
+ "focus": 2.3151673805580453,
+ "points": {
+  "seatHead": [
+   3282.3,
+   1193,
+   0.8707
+  ],
+  "seatChest": [
+   3290.1,
+   1754.5,
+   0.8703
+  ],
+  "seatHip": [
+   3279.3,
+   2750,
+   0.8712
+  ],
+  "plate": [
+   3840,
+   2434,
+   0.8335
+  ],
+  "table": [
+   5243.2,
+   2725.5,
+   0.7847
+  ],
+  "tableL": [
+   3027.6,
+   2601.6,
+   0.8064
+  ],
+  "phone": [
+   7475.2,
+   2960.1,
+   0.7401
+  ],
+  "chairBack": [
+   862.9,
+   2008.8,
+   0.7917
+  ],
+  "chairRailA": [
+   799,
+   2222.4,
+   0.7053
+  ],
+  "chairRailB": [
+   894.2,
+   1895.2,
+   0.8377
+  ],
+  "chairPanelBot": [
+   863.3,
+   3606,
+   0.7899
+  ],
+  "slamBody": [
+   293.7,
+   2057.7,
+   0.8176
+  ],
+  "chairSeat": [
+   1593.9,
+   3647.5,
+   0.7858
+  ],
+  "chairFeet": [
+   -87.1,
+   4987.2,
+   0.8036
+  ],
+  "chairHead": [
+   -63,
+   103.7,
+   0.8089
+  ],
+  "floor": [
+   5385,
+   8485.8,
+   0.6066
+  ],
+  "floorFar": [
+   9626.2,
+   5164.4,
+   0.7936
+  ],
+  "counterL": [
+   1013.8,
+   1738.1,
+   0.9283
+  ],
+  "counterHead": [
+   836.2,
+   814,
+   0.9068
+  ],
+  "counterFeet": [
+   836.6,
+   3177.7,
+   0.9055
+  ],
+  "counterChest": [
+   836.3,
+   1276,
+   0.9065
+  ],
+  "mw": [
+   265.3,
+   1569.8,
+   0.9296
+  ],
+  "mwClock": [
+   548.8,
+   1471.1,
+   0.9282
+  ],
+  "fridge": [
+   4281.6,
+   1419.4,
+   0.9045
+  ],
+  "fridgeHead": [
+   4459.8,
+   564.2,
+   0.8724
+  ],
+  "clock": [
+   4708,
+   488.8,
+   0.9239
+  ],
+  "clockR": [
+   4952.4,
+   477.4,
+   0.923
+  ],
+  "window": [
+   1659.2,
+   853.6,
+   0.9346
+  ],
+  "islandHead": [
+   921.7,
+   832.6,
+   0.9093
+  ],
+  "islandFeet": [
+   923.2,
+   3130.9,
+   0.9082
+  ],
+  "islandTop": [
+   379.1,
+   1819.5,
+   0.8761
+  ],
+  "islandBack": [
+   529.9,
+   1768.9,
+   0.8954
+  ],
+  "bowlI": [
+   937.3,
+   1820.8,
+   0.8678
+  ]
+ },
+ "ppm": {
+  "seatHead": 1977.4,
+  "seatChest": 1989.8,
+  "seatHip": 1986.7,
+  "plate": 2554.3,
+  "table": 3292.8,
+  "tableL": 2964.4,
+  "phone": 3965.1,
+  "chairBack": 3173.6,
+  "chairRailA": 4461.6,
+  "chairRailB": 2482.2,
+  "chairPanelBot": 3229.9,
+  "slamBody": 2786.7,
+  "chairSeat": 3293,
+  "chairFeet": 3045.7,
+  "chairHead": 2886,
+  "floor": 6112.3,
+  "floorFar": 3204.3,
+  "counterL": 1107.2,
+  "counterHead": 1428.5,
+  "counterFeet": 1466.4,
+  "counterChest": 1435.9,
+  "mw": 1086.3,
+  "mwClock": 1107.1,
+  "fridge": 1467.8,
+  "fridgeHead": 1945.7,
+  "clock": 1167.8,
+  "clockR": 1180.9,
+  "window": 1006.1,
+  "islandHead": 1389.7,
+  "islandFeet": 1425.6,
+  "islandTop": 1901.6,
+  "islandBack": 1608.9,
+  "bowlI": 2027.2
+ },
+ "quads": {},
+ "notes": "kitchen 2 night: ISLAND medium: he stands BEHIND the island (islandHead) facing the lens, the microwave behind him at the left, the window + sink right"
+}

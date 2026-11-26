@@ -80,7 +80,15 @@ export async function S0(stub, angles) {
   // key props for tools/framing_check.py (2026-11-26): X.key(t0, t1, name, (t) => [x0, y0, x1, y1] in plate-world px) -> logged per frame as screen boxes (log.kp)
   X.keys = []; X.key = (t0, t1, name, box) => X.keys.push({ t0, t1, name, box });
   const logKeys = (t, log) => { if (!log) return; for (const k of X.keys) if (t >= k.t0 && t < k.t1) { const b = k.box(t), a = X.scr(t, [b[0], b[1]]), c = X.scr(t, [b[2], b[3]]); (log.kp || (log.kp = [])).push([a[0], a[1], c[0], c[1], k.name]); } };
-  X.done = (o = {}) => { const post = (g, t, log) => { drawPortals(g, t, log); logKeys(t, log); for (const f of X.over) f(g, t, log); if (CB) CB(g, max(t, 0.2), log); };
+  // ---------- TOPS (opt-in, from s203, builder 8 2026-11-26): drawings ON a face (caps, masks, a tube in the mouth, a tear) without tripping FACE-HIDDEN ----------
+  // Mark the person `front: true` (X.front(X.who(...))) so it is drawn after the fore layers and skipped by the face check, hide the body with clipBelow, and register the
+  // on-face drawings with X.tops(t0, t1, [fn(g, null, null, t) in plate-world px]): they are drawn in the post pass through the live camera, clipped OUT of any open portal disc.
+  X.front = (who) => ({ ...who, front: true });
+  const TOPS = []; X.tops = (t0, t1, fns) => { if (fns && fns.length) TOPS.push([t0, t1, fns]); };
+  const drawTops = (g, t) => { for (const [t0, t1, fns] of TOPS) { if (t < t0 || t >= t1) continue; const c = X.camNow(t); g.save(); g.beginPath(); g.rect(0, 0, 1080, 1920);
+    for (const q of X.portals) if (t >= q.t0 && t < q.t1) { const u = (t - q.t0) / (q.t1 - q.t0), k = q.open !== false ? ss(u) : 1 - ss(u), [x, y] = q.at(t), r = 30 + 2300 * k * k + 20; g.moveTo(x + r, y); g.arc(x, y, r, 0, 2 * PI, true); }
+    g.clip('evenodd'); g.translate(540, 960); g.scale(c.z, c.z); g.translate(-c.x, -c.y); for (const f of fns) f(g, null, null, t); g.restore(); } };
+  X.done = (o = {}) => { const post = (g, t, log) => { drawPortals(g, t, log); logKeys(t, log); if (TOPS.length) drawTops(g, t); for (const f of X.over) f(g, t, log); if (CB) CB(g, max(t, 0.2), log); };
     return { dur: X.dur, scenes: X.S, lines: [], fx, post, sound: { duration: X.dur, sfx: X.sfx, music: o.music || { t0: 0, t1: X.dur, gainRel: -18 }, beds: o.beds || [], masks: maskList() },
       exempt: X.S.filter((s) => s.set === 'board').flatMap((s) => s.beats.map((b) => b.n)) }; };
   return X;
