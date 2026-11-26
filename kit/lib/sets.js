@@ -420,3 +420,56 @@ const orA = (o, c) => (K) => { const R = orRoom(K, o), pov = c.layers[0] === 'dr
 export const anglesOR = {};
 for (const [k, c] of Object.entries(OR_CAMS)) anglesOR['or_' + k] = orA({}, c);
 Object.assign(angles, anglesOR);
+
+// ================= s201 (builder 8, 2026-11-26): KITCHEN 2 (a new palette + an ISLAND fore layer), the SOCCER FIELD at dusk, the BEDROOM DOOR angle =================
+// KITCHEN 2 = the same room as kitchen() in emerald walls + mustard cabinets + terracotta tiles, cobalt chairs, a pink fridge (a visibly different variant from s202's),
+// the key chair taken out and an ISLAND added (layer 'island', top 0.98 m, x -2.0..-0.9, z -1.3..-0.7): a standing big-head rig at islandHead (1.62 m) has its feet at ~0.8 m,
+// hidden by construction behind the island top (angle i: the island's back edge hides everything below ~0.95 m at his depth). He faces the lens, the microwave behind him.
+const K2 = { wall: '#2E9E6E', cab: '#F2C94C', tile: '#D2583A', chair: '#2A62C8', fridge: '#F4A6B8' }, K2N = { night: 1, wall: '#1C5A54', cab: '#B8902A', tile: '#A8402A', chair: '#2A52A8', fridge: '#C88AA8' };
+function island(K, o) { const { box, mat } = K, cab = o.cab, top = mat('#ffffff', { map: woodTex(K, '#D89A5A', [2, 1]) });
+  const I = [box(1.1, 0.92, 0.6, mat(shadeC(cab, -0.12)), -1.45, 0.46, -1.0), box(1.16, 0.06, 0.66, top, -1.45, 0.95, -1.0), box(1.04, 0.08, 0.54, mat('#2A2420'), -1.45, 0.04, -0.98)];
+  for (let i = 0; i < 2; i++) I.push(box(0.5, 0.7, 0.02, mat(shadeC(cab, 0.05)), -1.72 + i * 0.54, 0.5, -0.695), box(0.12, 0.025, 0.03, mat('#2B2F38'), -1.72 + i * 0.54, 0.78, -0.68));
+  return I; }
+const K2_PTS = { ...KIT_PTS, islandHead: [-1.25, 1.62, -1.62], islandFeet: [-1.25, 0, -1.62], islandTop: [-1.45, 0.98, -1.0], islandBack: [-1.45, 0.98, -1.3], bowlI: [-1.15, 0.99, -0.95] };
+const K2_CAMS = { w: KIT_CAMS.w, b: KIT_CAMS.b, e: KIT_CAMS.e,
+  d: { pos: [-0.7, 1.42, -0.5], look: [-1.75, 1.04, -2.3], fov: 46, notes: 'MICROWAVE three-quarter close, from over the island corner: the microwave + the counter (counterL), the backsplash' },
+  i: { pos: [-0.95, 1.15, 0.55], look: [-1.45, 1.2, -2.3], fov: 50, notes: 'ISLAND medium: he stands BEHIND the island (islandHead) facing the lens, the microwave behind him at the left, the window + sink right' } };
+const kit2A = (o, c) => (K) => { const R = kitchen(K, o); return { stage: kitStage(o), layers: ['mid', 'island'], add: [...R.B, grp(K.THREE, 'mid', R.T), grp(K.THREE, 'island', island(K, o))], cam: { pos: c.pos, look: c.look, fov: c.fov },
+  focus: hypot3(c.pos, c.look) * 0.8, exposure: o.night ? 1.08 : 0.9, points: K2_PTS, quads: {}, notes: `kitchen 2 ${o.night ? 'night' : 'evening'}: ${c.notes}` }; };
+export const anglesKitchen2 = {};
+for (const [k, c] of Object.entries(K2_CAMS)) for (const [sfx, o] of [['', K2], ['_night', K2N]]) anglesKitchen2['kitchen2_' + k + sfx] = kit2A(o, c);
+Object.assign(angles, anglesKitchen2);
+
+// SOCCER FIELD at dusk: striped grass, white lines, a goal far back, bleachers + floodlights, a tree line, a violet-to-orange sky. The big-head rig stands ON the grass
+// at its real size (feet at fieldFeet, head ~0.83 m): no furniture near him to compare, the camera low (0.75 m).
+function field(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [];
+  { const f = ground(80, 80, '#ffffff'); f.material = mat('#ffffff', { map: K.canvasTex(512, 512, (g, w, h) => { for (let i = 0; i < 8; i++) { g.fillStyle = i % 2 ? '#3FA24A' : '#2F8A3E'; g.fillRect(0, i * h / 8, w, h / 8); } const r = rng(12); for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${r() > 0.5 ? '20,60,20' : '120,200,90'},0.25)`; g.fillRect(r() * w, r() * h, 2, 3); } }, [10, 10]) }); B.push(f); }
+  const W = mat('#F4F4EE');
+  B.push(box(14, 0.012, 0.09, W, 0, 0.006, -4.0), box(0.09, 0.012, 9, W, -4.5, 0.006, -8.5), cyl(1.8, 1.8, 0.012, W, 0, 0.004, -4.0, 48), cyl(1.7, 1.7, 0.014, mat('#2F8A3E'), 0, 0.006, -4.0, 48), box(6, 0.012, 0.09, W, 0, 0.006, -11.5), box(0.09, 0.012, 2.6, W, -3, 0.006, -12.8), box(0.09, 0.012, 2.6, W, 3, 0.006, -12.8));
+  { const gx = -0.8, gz = -14.2; B.push(cyl(0.06, 0.06, 2.44, W, gx - 3.66, 1.22, gz), cyl(0.06, 0.06, 2.44, W, gx + 3.66, 1.22, gz), cyl(0.06, 0.06, 7.44, W, gx, 2.44, gz).rotateZ(Math.PI / 2));
+    B.push(box(7.3, 2.4, 0.02, mat('#E8ECF2', { transparent: true, opacity: 0.35 }), gx, 1.2, gz - 1.2), box(7.3, 0.02, 1.2, mat('#E8ECF2', { transparent: true, opacity: 0.3 }), gx, 2.42, gz - 0.6)); }
+  for (let i = 0; i < 5; i++) B.push(box(9, 0.35, 0.7, mat(i % 2 ? '#2A52C4' : '#E8ECF2'), 9.5, 0.18 + i * 0.35, -6 - i * 0.7), box(9, 0.04, 0.7, mat('#1A2A60'), 9.5, 0.37 + i * 0.35, -6 - i * 0.7));
+  for (const [x, z] of [[-11, -16], [11, -16], [-12, -2], [13, -3]]) B.push(cyl(0.12, 0.16, 12, mat('#5A606A'), x, 6, z), box(1.6, 0.9, 0.3, mat('#3A3F48'), x, 12.2, z), box(1.4, 0.7, 0.05, emis(K, '#FFF4C8', 2.6), x, 12.2, z + 0.17));
+  const r = rng(17); for (let i = 0; i < 46; i++) { const x = -30 + i * 1.35 + r() * 0.6, z = -22 - r() * 4, s = 1.2 + r() * 1.4; B.push(K.cone(1.1 * s, 3.8 * s, mat(['#1E4A3A', '#2A5A40', '#173A30'][i % 3]), x, 1.9 * s, z, 7)); }
+  B.push(box(0.5, 0.24, 0.26, mat('#D6336C'), 1.35, 0.12, -1.6), box(0.5, 0.03, 0.04, mat('#1A1A22'), 1.35, 0.25, -1.6), cyl(0.04, 0.04, 0.22, mat('#3FC8E8'), 1.0, 0.11, -1.45, 12));
+  const Ls = [light(K, 'dir', '#FFB878', 2.6, [-6, 4, -12], { at: [0, 0.5, -1], shadow: true }), light(K, 'dir', '#A8B8FF', 0.9, [4, 6, 6], { at: [0, 0.5, -1] }), light(K, 'point', '#FFF0D0', 1.2, [0.5, 1.6, 0.8], { dist: 4 })];
+  return { B: [...B, ...Ls] }; }
+const FIELD_STAGE = { mood: 'golden', fov: 50, fog: [14, 60], fogColor: '#8a5a8a', sky: ['#2a2a78', '#b05a9a', '#ffb070'], ambient: 1.3, ambientSky: '#ffd8c8', keyColor: '#ffb878', keyIntensity: 2.2, keyPos: [-6, 4, -12], shadowSize: 6, bloom: 0.55, bloomThreshold: 0.8, dof: 0.01, sat: 1.25, con: 1.06, shadowTint: '#3a2a7a', highTint: '#ffc890' };
+const FIELD_PTS = { fieldFeet: [0, 0, -0.6], fieldHead: [0, 0.83, -0.6], ball: [0.35, 0.11, -0.55], goal: [-0.8, 1.2, -14.2], bag: [1.35, 0.12, -1.6] };
+angles.field_a = (K) => ({ stage: FIELD_STAGE, add: field(K).B, cam: { pos: [0.55, 0.75, 1.5], look: [-0.15, 0.7, -1.4], fov: 50 }, focus: 2.2, exposure: 0.95, points: FIELD_PTS, quads: {}, notes: 'soccer field at dusk: he stands on the grass (fieldFeet), the goal + floodlights + bleachers behind' });
+
+// BEDROOM DOOR (morning): the teen bedroom from BEHIND the headboard, looking down the bed at a door in the right wall. A tall sleigh FOOTBOARD (layer 'foot', top 1.06 m)
+// hides the parents' legs at the door by construction (their feet at ~0.8 m; the footboard line sits at ~0.97 m at the door). His shape = the duvet mound (no face).
+const bedDoor = (o) => (K) => { const R = bedroom(K, o), { THREE, box, mat } = K, wallM = mat('#ffffff', { map: noiseTex(K, o.lit ? '#6F7FB0' : '#3A4272', 0.05, [3, 2], 7) }), frameC = '#4A3D66', bl = o.blanket || '#5E6A8A';
+  const B = R.B.filter((m) => !(m.isMesh && Math.abs(m.position.x - 2.3) < 0.01 && Math.abs(m.position.z) < 0.01 && m.geometry && m.geometry.parameters && m.geometry.parameters.depth === 8));
+  const dz0 = -1.3, dz1 = -0.2, dh = 2.08, x = 2.3;   // the door opening in the right wall + a warm hallway behind it
+  B.push(box(0.15, 3.0, dz0 + 4, wallM, x, 1.5, (-4 + dz0) / 2), box(0.15, 3.0, 4 - dz1, wallM, x, 1.5, (dz1 + 4) / 2), box(0.15, 3.0 - dh, dz1 - dz0, wallM, x, (dh + 3.0) / 2, (dz0 + dz1) / 2));
+  for (const [w, h, d, px, py, pz] of [[0.2, dh + 0.08, 0.08, x - 0.03, dh / 2, dz0 - 0.02], [0.2, dh + 0.08, 0.08, x - 0.03, dh / 2, dz1 + 0.02], [0.2, 0.08, dz1 - dz0 + 0.2, x - 0.03, dh + 0.04, (dz0 + dz1) / 2]]) B.push(box(w, h, d, mat('#F4F0E8'), px, py, pz));
+  B.push(box(0.1, 3, 3, mat('#E8B87A'), x + 1.5, 1.5, (dz0 + dz1) / 2), box(3, 3, 0.1, mat('#E0A870'), x + 0.75, 1.5, dz0 - 0.9), box(3, 3, 0.1, mat('#E0A870'), x + 0.75, 1.5, dz1 + 0.9), box(3, 0.02, 3, mat('#9A6A42'), x + 0.75, 0.01, (dz0 + dz1) / 2));
+  B.push(box(0.02, 0.5, 0.4, mat('#3A7AC8'), x + 1.44, 1.55, (dz0 + dz1) / 2 + 0.2), light(K, 'point', '#FFD8A0', 2.2, [x + 0.8, 2.2, (dz0 + dz1) / 2], { dist: 4 }));
+  B.push(light(K, 'spot', '#FFE2A8', 6, [0.6, 2.4, -1.6], { at: [-0.6, 0.6, -1.4], angle: 0.9, pen: 0.7, dist: 5, shadow: true }));   // morning sun across the duvet
+  const foot = [box(0.08, 1.06, 1.13, mat(frameC), 0.47, 0.53, -1.45), box(0.12, 0.07, 1.17, mat(shadeC(frameC, 0.18)), 0.47, 1.06, -1.45), box(0.02, 0.6, 0.85, mat(shadeC(frameC, 0.1)), 0.425, 0.62, -1.45)];
+  const body = K.sphere(1, mat(bl), -0.85, 0.6, -1.42); body.scale.set(0.62, 0.17, 0.32);   // his shape under the duvet
+  return { stage: bedStage(o), layers: ['foot'], add: [...B, ...R.bedBack, ...R.bedBody, ...R.blanket, ...R.duvet, body, grp(THREE, 'foot', foot)], cam: { pos: [-1.95, 1.22, -1.2], look: [2.2, 1.02, -0.9], fov: 52 }, focus: 3.9, exposure: o.lit ? 1.0 : 1.1,
+    points: { ...BED_PTS, momHead: [2.0, 1.6, -1.0], dadHead: [2.08, 1.68, -0.52], footTop: [0.47, 1.06, -1.45], footTopL: [0.47, 1.06, -2.0], footTopR: [0.47, 1.06, -0.9], phoneD: [-0.95, 0.72, -1.2], door: [2.3, 1.1, -0.75] }, quads: {}, notes: `bedroom door ${o.lit ? 'morning' : 'night'}: from behind the headboard down the bed to the door (parents at momHead / dadHead behind the footboard layer)` }; };
+angles.bed_door = bedDoor({ theme: 'teen', lit: 1 });
