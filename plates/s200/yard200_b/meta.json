@@ -1,0 +1,53 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid"
+ ],
+ "cam": {
+  "pos": [
+   0.45,
+   1.78,
+   0.5
+  ],
+  "look": [
+   0,
+   1.12,
+   -1.95
+  ],
+  "fov": 50
+ },
+ "focus": 2.5,
+ "points": {
+  "head": [
+   720.1,
+   1176.8,
+   0.9196
+  ],
+  "water": [
+   722.8,
+   1535.6,
+   0.922
+  ],
+  "back": [
+   723.2,
+   1585.5,
+   0.9277
+  ],
+  "rimC": [
+   721.7,
+   1387.6,
+   0.9099
+  ]
+ },
+ "ppm": {
+  "head": 1375.6,
+  "water": 1289.5,
+  "back": 1181.3,
+  "rimC": 1533.9
+ },
+ "quads": {},
+ "notes": "her in the tub (clip at water), leaning on the back wall; the jet is at `back`"
+}

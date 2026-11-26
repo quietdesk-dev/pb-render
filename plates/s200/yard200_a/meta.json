@@ -1,0 +1,65 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid"
+ ],
+ "cam": {
+  "pos": [
+   -0.3,
+   1.75,
+   1
+  ],
+  "look": [
+   -0.7,
+   0.95,
+   -1.4
+  ],
+  "fov": 50
+ },
+ "focus": 2.4,
+ "points": {
+  "you": [
+   304.5,
+   582.9,
+   0.9119
+  ],
+  "hose": [
+   1051.2,
+   1230.4,
+   0.9178
+  ],
+  "rimC": [
+   1687.5,
+   1063.1,
+   0.9218
+  ],
+  "water": [
+   1666.5,
+   1297.1,
+   0.9237
+  ],
+  "fire": [
+   1074.4,
+   2751.2,
+   0.9115
+  ],
+  "pileTop": [
+   168.1,
+   1700.7,
+   0.8984
+  ]
+ },
+ "ppm": {
+  "you": 1645.8,
+  "hose": 1422.9,
+  "rimC": 1371.7,
+  "water": 1302.5,
+  "fire": 1303.6,
+  "pileTop": 1733.7
+ },
+ "quads": {},
+ "notes": "YOU beside the tub (woodpile mid hides his legs), hose over the rim, fire pit opening at `fire`"
+}

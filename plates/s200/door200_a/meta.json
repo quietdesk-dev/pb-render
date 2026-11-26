@@ -1,0 +1,65 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid"
+ ],
+ "cam": {
+  "pos": [
+   0.06,
+   1.52,
+   6.6
+  ],
+  "look": [
+   0,
+   1.36,
+   1.6
+  ],
+  "fov": 46
+ },
+ "focus": 3.3,
+ "points": {
+  "head": [
+   789.9,
+   1301,
+   0.9406
+  ],
+  "chest": [
+   790,
+   1604.4,
+   0.9408
+  ],
+  "doorTop": [
+   783,
+   1771,
+   0.934
+  ],
+  "porchLamp": [
+   1632.2,
+   886.3,
+   0.9364
+  ],
+  "tub": [
+   825.9,
+   1381.1,
+   0.976
+  ],
+  "sky": [
+   612.7,
+   914.5,
+   0.9949
+  ]
+ },
+ "ppm": {
+  "head": 1023.9,
+  "chest": 1018,
+  "doorTop": 1134.5,
+  "porchLamp": 1101.4,
+  "tub": 415.3,
+  "sky": 93.6
+ },
+ "quads": {},
+ "notes": "from inside: the Dutch door (bottom half closed) frames her on the porch at night"
+}
