@@ -859,11 +859,11 @@ function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out ==
   const L = o.layers || [], W = (arr, layer) => { const g = new THREE.Group(); arr.forEach((m) => g.add(m)); if (layer && L.includes(layer)) g.userData.layer = layer; return g; };
   const G = new THREE.Group(); G.add(W(B), W(P, 'patio'), W(GR, 'grill'), W(BED, 'bed')); G.scale.setScalar(BY_S); return G; }
 const byStage = (o) => o.out === 'dusk'
-  ? { mood: 'night', fov: 40, fog: [14, 60], fogColor: '#4a2e6a', sky: ['#1e1a5a', '#6a3a8a', '#ff9a5a'], ambient: 1.3, ambientSky: '#b8a0ff', keyColor: '#ffb070', keyIntensity: 1.0, keyPos: [-6, 4, -8], shadowSize: 4, bloom: 0.4, bloomThreshold: 0.82, dof: 0.008, sat: 1.32, con: 1.08, shadowTint: '#2a1e6a', highTint: '#ffb070' }
+  ? { mood: 'night', fov: 40, fog: [14, 60], fogColor: '#4a2e6a', sky: ['#1e1a5a', '#6a3a8a', '#ff9a5a'], ambient: 1.8, ambientSky: '#b8a0ff', keyColor: '#ffb070', keyIntensity: 1.0, keyPos: [-6, 4, -8], shadowSize: 4, bloom: 0.4, bloomThreshold: 0.82, dof: 0.008, sat: 1.32, con: 1.08, shadowTint: '#2a1e6a', highTint: '#ffb070' }
   : { mood: 'golden', fov: 40, fog: [16, 70], fogColor: '#a8d0f0', sky: ['#2f6fe0', '#6fb0f0', '#ffe8c0'], ambient: 1.25, ambientSky: '#dfeaff', keyColor: '#fff0c8', keyIntensity: 1.35, keyPos: [-4, 7, 3], shadowSize: 4, bloom: 0.2, bloomThreshold: 0.92, dof: 0.008, sat: 1.4, con: 1.06, shadowTint: '#2a3a7a', highTint: '#ffd8a8' };
 // points (FINAL metres): standing = xFeet (ground) + xHead (about where the head lands; standOn lands the feet); seated = xHip (by: 'hip') + xHead
 const BY_PTS = { tblHip: [-1.5, 0.275, 0.92], tblHead: [-1.5, 0.71, 0.92], tableTop: [-1.5, 0.385, 1.3], pitcher: [-1.43, 0.45, 1.35], cookFeet: [1.2, 0.006, 2.12], cookHead: [1.2, 0.89, 2.12], griddle: [1.2, 0.47, 1.8],
-  bedFeet: [1.5, 0.006, -2.55], bedHead: [1.5, 0.89, -2.55], bedTop: [1.5, 0.25, -2.1], tomato: [1.2, 0.4, -2.05], lawnFeet: [0.6, 0.006, -1.7], lawnHead: [0.6, 0.89, -1.7], swingFeet: [-1.1, 0.006, -3.3], swingHead: [-1.1, 0.89, -3.3],
+  bedFeet: [1.5, 0.006, -2.55], bedHead: [1.5, 0.89, -2.55], bedTop: [1.5, 0.25, -2.1], tomato: [1.2, 0.4, -2.05], lawnFeet: [0.35, 0.006, -1.6], lawnHead: [0.35, 0.89, -1.6], swingFeet: [-1.1, 0.006, -3.3], swingHead: [-1.1, 0.89, -3.3],
   tire: [-1.45, 0.5, -3.83], doghouse: [-3.8, 0.2, -1.6], shed: [3.0, 0.6, -5.0], door: [0.5, 0.55, 2.98], window: [2.7, 0.82, 2.99], floor: [-0.2, 0, -1.6] };
 const BY_CAMS = {
   w: { pos: [-0.5, 1.5, 2.7], look: [0.2, 0.25, -2.6], fov: 58, layers: ['bed'], notes: 'WIDE from the back porch (high, the fence line stays above the heads): the lawn, the tree + tire swing (left), the garden bed (right, layer bed: a person behind it), the shed, the fence + the neighbors (a person at lawnFeet / swingFeet with feet in view: an establishing beat <= 1.5 s)' },
@@ -871,7 +871,7 @@ const BY_CAMS = {
   b: { pos: [1.3, 0.95, 0.6], look: [1.1, 0.6, 2.2], fov: 54, layers: ['grill'], notes: 'GRIDDLE: the cook behind the flat-top (cookFeet; the cart hides the legs), burgers + hot dogs in front, the house: back door, window, porch light, string lights behind' },
   c: { pos: [1.35, 0.8, -0.55], look: [1.5, 0.6, -2.6], fov: 48, layers: ['bed'], notes: 'GARDEN: standing behind the raised bed (bedFeet; tomatoes in cages, marigolds, sunflowers hide the legs), the lawn, the shed + fence + neighbors behind' },
 };
-const byA = (o, c) => (K) => ({ stage: byStage(o), layers: c.layers, add: [backyard(K, { ...o, layers: c.layers })], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: o.out === 'dusk' ? 1.5 : 0.92, points: BY_PTS, quads: {}, notes: `backyard ${o.out || 'day'}: ${c.notes}` });
+const byA = (o, c) => (K) => ({ stage: byStage(o), layers: c.layers, add: [backyard(K, { ...o, layers: c.layers })], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: o.out === 'dusk' ? 2.0 : 1.1, points: BY_PTS, quads: {}, notes: `backyard ${o.out || 'day'}: ${c.notes}` });
 export const anglesBackyard = {};
 for (const [k, c] of Object.entries(BY_CAMS)) for (const [sfx, o] of [['', {}], ['_dusk', { out: 'dusk' }]]) anglesBackyard['yard_' + k + sfx] = byA(o, c);
 Object.assign(angles, anglesBackyard);
