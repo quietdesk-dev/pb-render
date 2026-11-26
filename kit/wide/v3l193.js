@@ -61,7 +61,7 @@ export default function spec() {
   const erB = 'er_adult_b', doc = X.place(erB, 'doc', 'doctorL', 'point', {}, 0.25, 1), pB = X.place(erB, [0, 0.95, -2.28], 'guyR', 'bedHead', {}, 0.25, -1), zD = X.headZ(doc, 380);
   X.whip(tDocs, { dx: 120 });
   X.shot(erB, tDocs, tThis, { label: 'J the doctor: never block a sneeze', cam: X.KC(tDocs, [[tDocs, lerp(doc.hx, pB.hx, 0.12) + 60, doc.hy + 1.6 * doc.r, zD * 0.85], [tThis, lerp(doc.hx, pB.hx, 0.1) + 60, doc.hy + 1.4 * doc.r, zD * 0.9]]),
-    people: [X.who('doc', doc, [[tDocs - 0.4, 'point', {}]], { z: 1 }), X.who('guy', pB, [[tDocs - 1, 'bedHead', { ex: 'sad', lookAt: [[0, 0]] }]], { clipBelow: pB.hy + pB.r * 0.95, z: 2 })],
+    people: [X.who('doc', doc, [[tDocs - 0.4, 'wag', {}]], { z: 1 }), X.who('guy', pB, [[tDocs - 1, 'bedHead', { exAt: [[0, 'sad'], [1.6, 'worried']], lookAt: [[0, 0], [1.2, 1]] }]], { clipBelow: pB.hy + pB.r * 0.95, z: 2 })],
     fore: [(g, tl, v, t) => swell(g, [pB.hx + 0.1 * pB.r, pB.hy + 1.2 * pB.r], pB.r * 0.7, 1, t), layer(erB, 'mid')] });
   // ===== K. THE TWIST: music stops + a low hit + a push-in: on a stormy beach he holds a HURRICANE shut in a jar (the lid pops at the end) =====
   X.board(B.hurricaneBoard, tThis, END, { label: 'K twist: a hurricane in a jar', diagram: false, o: { shirt: SHIRT, popAt: END - tThis - 0.45 }, cam: X.KC(tThis, [[tThis, 540, 980, 1.0], [END, 540, 960, 1.07]], false) });

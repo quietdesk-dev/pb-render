@@ -93,7 +93,10 @@ A.sneezeHold = (t, o = {}) => { const pa = o.pinchAt ?? 1.2; if (t >= pa) return
   P.hF = up > 0.5 ? 'fist' : 'open'; P.hB = up > 0.5 ? 'palm' : 'open'; P.puff = up > 0.8 ? 1 : 0; return P; };
 // sipHurt {prop}: drinks, then the free hand goes to the throat (the neckGrab target: a natural elbow), a wince (s193 "swallowing hurt")
 A.sipHurt = (t, o = {}) => { const P = A.drink(t, { prop: o.prop || 'cup' }); if (t > 1.5) { const k = ss((t - 1.5) / 0.3), S = shoulderOf(P), Hd = headOf(P); reach(P, 'B', [lerp(S[0] + 20, S[0] + 32, k), lerp(S[1] + 60, S[1] + 4, k)], 1.0); P.hB = 'palm'; P.ex = 'pain'; P.head += 0.1 * k; } return P; };   // the hand at the front of the throat, from the shoulder (an open elbow)
-LIB.push('sneezeHold', 'sipHurt', 'popGum', 'chewing', 'bellyClutch', 'rubEye', 'sneeze', 'lieAwake', 'yawn', 'gag', 'blank', 'calmWatch', 'docScope', 'holdShow');
+// wag {}: a doctor's warning: the pointing finger wags side to side while he talks (s193 "never block a sneeze")
+A.wag = (t, o = {}) => { const P = A.point(t, o), S = shoulderOf(P), k = ss((t - 0.4) / 0.3); if (k > 0) { reach(P, 'F', [S[0] + 62 + 4 * k * Math.sin(t * 13), S[1] - 6 + 9 * k * Math.sin(t * 13)], PI / 2 + 0.05); P.hF = 'point'; }
+  P.mouth = 0.15 + 0.3 * Math.max(0, Math.sin(t * 9)); P.ex = 'determined'; P.head += 0.04 * Math.sin(t * 6.5) * k; return P; };
+LIB.push('wag', 'sneezeHold', 'sipHurt', 'popGum', 'chewing', 'bellyClutch', 'rubEye', 'sneeze', 'lieAwake', 'yawn', 'gag', 'blank', 'calmWatch', 'docScope', 'holdShow');
 
 // ---------- library cast (black heads; new looks get their own entry the moment they're invented) ----------
 CAST.kidL = { ...CAST.you, top: '#3F8FE0', kind: 'hoodie', pants: '#3A3F58', s: 0.68 };                  // s194: the boy (blue hoodie)
