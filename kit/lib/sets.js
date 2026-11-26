@@ -886,7 +886,7 @@ Object.assign(angles, anglesBackyard);
 // stall (blue mosaic, a frosted glass band up to 1.5 m real, layer 'glass': standing inside = the head above the glass, nothing else). Right wall: the TOILET facing -x
 // (closed orange lid: sit on the lid), a shelf with towels + a plant, a framed print, toilet paper, a plunger, the DOOR (a purple robe on its hook). Left wall: the
 // plum VANITY + sink (layer 'vanity': standing behind it = waist-up) under a gold-framed MIRROR + a globe light bar, a towel bar with towels near the front.
-// Angle m is the MIRROR POV: the camera stands in the mirror (the left wall is not built for m), so a person at the sink looks straight into the lens.
+// Angle m is the MIRROR POV: the camera stands in the mirror (the left wall is not built for m), so a person at the sink faces the lens (calmWatch looks off to the side: a lens-facing act/expression is not tested).
 // Variants: '' = day (frosted window bright), '_night' (window navy + moon, warmer light). Named points / cameras in FINAL metres (= real x 0.5).
 const BA_S = 0.5;
 const BAC = { wall: '#24A89E', tile: '#EE6A94', tileLine: '#B23C6A', stall: '#3A78E0', stallLine: '#1C449A', floorA: '#22307A', floorB: '#4FC0B0', vanity: '#6A2E7A', counter: '#F0E4CC', lid: '#F29A2A', towel: '#F2A23A', towel2: '#F2C230', robe: '#8A5AE0', mat: '#F2C230' };
@@ -971,7 +971,7 @@ const BA_PTS = { tubHip: [-0.45, 0.075, -0.95], tubHead: [-0.45, 0.51, -0.95], f
   midFeet: [0.05, 0.0, -0.15], midHead: [0.05, 0.83, -0.15], mat: [-0.375, 0.0, -0.525], door: [0.86, 0.55, 0.45], floor: [0, 0, -0.3] };
 const BA_CAMS = {
   w: { pos: [0.7, 1.4, 2.4], look: [0.05, 0.42, -0.6], fov: 58, layers: [], notes: 'WIDE from the doorway side (high, no front wall): the tub + window (back left), the shower stall (back right), the toilet + door (right), the vanity + mirror (left); a person standing on the bath mat (midFeet, feet in view: <= 1.5 s) + one seated on the toilet lid (loHip). NO cut layers in the wide (the tub / glass layers would cover the standing person): nobody in the tub or the stall here' },
-  m: { pos: [-3.2, 0.82, -0.12], look: [0, 0.7, -0.12], fov: 40, layers: ['vanity'], mirror: 1, notes: 'MIRROR POV (the camera is the mirror): standing at the sink (mirFeet) WAIST-UP behind the vanity counter (layer vanity: sink, faucet, toothbrush cup), looking into the lens; the toilet + shelf + print behind' },
+  m: { pos: [-3.2, 0.82, -0.12], look: [0, 0.7, -0.12], fov: 40, layers: ['vanity'], mirror: 1, notes: 'MIRROR POV (the camera is the mirror): standing at the sink (mirFeet) WAIST-UP behind the vanity counter (layer vanity: sink, faucet, toothbrush cup), the toilet + shelf + print behind (calmWatch looks to the side; a look-at-lens act not tested)' },
   t: { pos: [-0.12, 0.68, 1.7], look: [-0.45, 0.42, -0.95], fov: 40, layers: ['tub'], notes: 'TUB: sitting in the bath (tubHip, CLOTHED: shoulders up over the foam; layer tub = apron + rim + front foam + the duck), the pink tiles + frosted window behind' },
   s: { pos: [-0.35, 0.72, 2.1], look: [0.62, 0.5, -0.28], fov: 40, layers: [], notes: 'TOILET: sitting on the closed orange lid (loHip, facing left), the tank + the shelf of towels + the print behind, toilet paper at the right' },
   h: { pos: [0.1, 0.84, 1.7], look: [0.55, 0.78, -0.85], fov: 40, layers: ['glass'], notes: 'SHOWER: standing in the stall (shFeet) behind the frosted glass band (layer glass): only the HEAD shows over it, the shower head right above, blue mosaic behind' },
