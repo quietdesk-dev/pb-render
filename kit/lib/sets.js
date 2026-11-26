@@ -412,7 +412,7 @@ const OR_CAMS = {
   p: { pos: [0, 1.17, -0.36], look: [0, 1.78, -1.8], fov: 70, layers: ['drape'], notes: 'PATIENT POV (you on the table): looking up along your draped body: the drape screen + tube at the bottom (layer drape), the masked surgeons (surgL/surgR) leaning in, the lights above' },
   q: { pos: [0.05, 1.15, -0.34], look: [0.3, 1.95, -1.6], fov: 66, layers: ['drape'], notes: 'PATIENT POV tilted up-right: the right surgeon (surgR) + both lights blazing, the ceiling' },
   s: { pos: [1.87, 1.49, 0.47], look: [-0.15, 1.1, -0.75], fov: 52, layers: ['mid'], notes: 'SIDE medium: the patient head on the pillow (left), the sheet + drape screen, the far surgeon (surgL) behind the table (mid), the machine + monitor behind the head' },
-  m: { pos: [0.6, 1.55, 1.1], look: [-0.42, 1.15, -0.35], fov: 50, layers: ['mid'], notes: 'HEAD END from the head-right corner: the anesthesia machine, the bellows, the monitor (quad monitor), the tube into the mouth, the patient head' },
+  m: { pos: [1.1, 1.85, 2.0], look: [-0.45, 1.15, -0.2], fov: 64, layers: ['mid'], notes: 'HEAD END from the head-right corner: the anesthesia machine, the bellows, the monitor (quad monitor), the tube into the mouth, the patient head' },
   w: { pos: [2.4, 2.3, 2.3], look: [-0.3, 1.0, -1.4], fov: 60, layers: ['mid'], notes: 'WIDE establishing from the head-right corner: the whole table, both lights, the machine, the back wall (cabinets, x-ray viewer, door, clock)' },
 };
 const orA = (o, c) => (K) => { const R = orRoom(K, o), pov = c.layers[0] === 'drape'; return { stage: OR_STAGE, layers: c.layers, add: pov ? [...R.B, grp(K.THREE, 'drape', R.M, R.D)] : [...R.B, ...R.D, grp(K.THREE, 'mid', R.M)],
