@@ -8,7 +8,7 @@ import * as B2 from '../lib/boards202.js';
 const ANG = ['kitchen_b', 'kitchen_w', 'kitchen_w_night', 'kitchen_e', 'kitchen_f', 'kitchen_g', 'kitchen_g_night', 'kitchen_d'];
 const X = await S0('s202-choking-alone', ANG);
 const { sin, cos, max, min, PI, exp, abs } = Math;
-const SEATY = 1.21, WHO = 'chokeGuy', SHIRT = '#F2C230';
+const SEATY = 1.12, WHO = 'chokeGuy', SHIRT = '#F2C230';
 const railMan = (ang, act, o) => { const R = chairRail(), [rx, ry] = pt(ang, 'chairBack'), pp = X.proj(ang, [-1.32, 0.95, -0.5])[2], p = X.place(ang, [rx, ry, pp], WHO, act, o, 0.25, 1);
   const dx = rx - (p.x + R[0] * p.sc * p.f), dy = ry - (p.y + R[1] * p.sc); p.x += dx; p.y += dy; p.hx += dx; p.hy += dy; p.chest = [p.chest[0] + dx, p.chest[1] + dy]; p.belly = [p.belly[0] + dx, p.belly[1] + dy]; return p; };
 const chairFore = (ang) => (g, tl, v, t) => { const a = pt(ang, 'chairRailA'), b = pt(ang, 'chairRailB'), k = (b[1] - a[1]) / (b[0] - a[0]), y = (x) => a[1] + k * (x - a[0]) - 6;

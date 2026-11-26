@@ -69,17 +69,17 @@ export function chokeBoard(g, u, o = {}) { const shirt = o.shirt || '#F2C230', [
   g.strokeStyle = BONE; g.lineWidth = 26; g.beginPath(); g.moveTo(852, 1010); g.lineTo(846, 1420); g.stroke(); g.lineWidth = 22; g.beginPath(); g.moveTo(500, 960); g.quadraticCurveTo(680, 925, 848, 958); g.stroke();
   // air: up from the lung + in from the mouth, both bounce off the steak plug (red flash on each hit)
   const plugY = 870; let hit = 0;
-  for (let i = 0; i < 6; i++) { const ph = fr(u * 1.1 + i / 6), b = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4, y = lerp(1150, plugY + 44, b); if (abs(ph - 0.6) < 0.05) hit = 1;
+  for (let i = 0; i < 6; i++) { const ph = fr(u * 1.1 + i / 6), b = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4, y = lerp(1150, plugY + 58, b); if (abs(ph - 0.6) < 0.05) hit = 1;
     g.fillStyle = `rgba(235,252,255,${0.95 - 0.4 * (ph > 0.6)})`; g.beginPath(); g.ellipse(593 + 5 * sin(i * 3), y, 13, 10, 0, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 3; g.stroke(); }
-  const IN = [[880, 640], ...AIR.slice(0, 5), [592, plugY - 44]];
+  const IN = [[880, 640], ...AIR.slice(0, 5), [592, plugY - 58]];
   for (let i = 0; i < 4; i++) { const ph = fr(u * 1.3 + i / 4 + 0.3), b = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4, p = along(IN, b); if (abs(ph - 0.6) < 0.05) hit = 1;
     g.fillStyle = `rgba(235,252,255,${0.9 - 0.4 * (ph > 0.6)})`; g.beginPath(); g.ellipse(p[0], p[1], 13, 10, 0, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 3; g.stroke(); }
-  g.fillStyle = 'rgba(10,20,40,0.95)'; g.beginPath(); g.ellipse(592, plugY, 36, 54, 0, 0, 7); g.fill();   // the windpipe stretched round the plug
-  steak(g, 592, plugY, 0.66, PI / 2 + 0.08 * sin(u * 3));
+  g.fillStyle = 'rgba(10,20,40,0.95)'; g.beginPath(); g.ellipse(592, plugY, 44, 68, 0, 0, 7); g.fill();   // the windpipe stretched round the plug
+  steak(g, 592, plugY, 0.86, PI / 2 + 0.08 * sin(u * 3));
   if (hit) glow(g, 592, plugY, 150, 'rgba(255,80,60,0.9)', 0.7);
   const sy = 520 + fr(u * 0.6) * 1100; g.fillStyle = lin(g, 0, sy - 40, 0, sy + 4, [[0, 'rgba(120,230,255,0)'], [1, 'rgba(160,240,255,0.35)']]); g.fillRect(250, sy - 40, 700, 44);   // the scan line
   g.restore();
-  g.strokeStyle = 'rgba(140,230,255,0.9)'; g.lineWidth = 5; win(); g.stroke();
+  g.strokeStyle = 'rgba(140,230,255,0.9)'; g.lineWidth = 5; g.beginPath(); g.roundRect(320, 930, 560, 640, 60); g.stroke();   // only the chest window's rim (the lens + neck stay seamless)
   g.fillStyle = '#2A0A12'; g.beginPath(); g.ellipse(758, 646, 22, 30, 0.1, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();   // the open mouth
   g.restore();
   // big arrows beside him: up (out) + down (in), each stopped (no air in or out)
