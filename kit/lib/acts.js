@@ -88,7 +88,8 @@ A.holdShow = (t, o = {}) => { const P = base(t, 'idle2'), nm = o.prop || 'gumbal
 A.sneezeHold = (t, o = {}) => { const pa = o.pinchAt ?? 1.2; if (t >= pa) return A.pinch(t - pa, { ...o, joltAt: o.joltAt != null ? o.joltAt - pa : null });
   const P = base(t, 'idle2'), up = ss((t - pa + 0.45) / 0.45), ah = ss(t / 0.6) * (1 - 0.3 * up); P.head -= 0.38 * ah; P.lean -= 0.08 * ah; P.ex = 'scared'; P.mouth = 0.55 * ah * (1 - up);
   const S = shoulderOf(P), Hd = headOf(P);   // IK the hands along a path to the pinch's own targets (no angle lerp: no elbow snap / hyperextension)
-  reach(P, 'F', [lerp(S[0] + 26, Hd[0] + 18, up), lerp(S[1] + 62, Hd[1] + 13, up)], lerp(1.1, 1.6, up)); reach(P, 'B', [lerp(S[0] + 22, Hd[0] + 24, up), lerp(S[1] + 60, Hd[1] + 26, up)], lerp(1.1, 1.8, up));
+  const arc = Math.sin(Math.PI * up);   // the hands travel on an arc in FRONT of the chest (a straight path passes near the shoulder: the elbow over-bends)
+  reach(P, 'F', [lerp(S[0] + 26, Hd[0] + 18, up) + 24 * arc, lerp(S[1] + 62, Hd[1] + 13, up)], lerp(1.1, 1.6, up)); reach(P, 'B', [lerp(S[0] + 22, Hd[0] + 24, up) + 20 * arc, lerp(S[1] + 60, Hd[1] + 26, up)], lerp(1.1, 1.8, up));
   P.hF = up > 0.5 ? 'fist' : 'open'; P.hB = up > 0.5 ? 'palm' : 'open'; P.puff = up > 0.8 ? 1 : 0; return P; };
 // sipHurt {prop}: drinks, then the free hand goes to the throat (the neckGrab target: a natural elbow), a wince (s193 "swallowing hurt")
 A.sipHurt = (t, o = {}) => { const P = A.drink(t, { prop: o.prop || 'cup' }); if (t > 1.5) { const k = ss((t - 1.5) / 0.3), S = shoulderOf(P), Hd = headOf(P); reach(P, 'B', [lerp(S[0] + 20, S[0] + 32, k), lerp(S[1] + 60, S[1] + 4, k)], 1.0); P.hB = 'palm'; P.ex = 'pain'; P.head += 0.1 * k; } return P; };   // the hand at the front of the throat, from the shoulder (an open elbow)
