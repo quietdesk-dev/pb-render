@@ -19,6 +19,7 @@ export default function spec() {
     X.shot(ang, t0 + 1, t1, { label: `T slam ${ang}`, cam: X.KC(t0 + 1, [[t0 + 1, p.belly[0] + 60, p.belly[1] - 0.6 * p.r, z]]), people: [X.who('me', p, [[t0 + 1, 'chairSlam', { slams: [0.6, 1.6] }]], { clipBelow: cb })], fore: [chairFore(ang)] }); }
   { const ang = 'kitchen_a', p = X.place(ang, 'counterHead', 'chokeGuy', 'gasp', {}, 0.25, 1), z = X.headZ(p, 380);
     X.shot(ang, 10, END, { label: 'T counter', cam: X.KC(10, [[10, p.hx, p.hy + 1.6 * p.r, z]]), people: [X.who('me', p, [[9, 'gasp', { at: 0.3 }]])], fore: [layer(ang, 'mid')] }); }
+  for (const a of ANG) regPlate(a);
   X.caps({ yAt: () => 1400 });
   return X.done({});
 }

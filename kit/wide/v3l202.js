@@ -120,6 +120,7 @@ export default function spec() {
   regPlate('kitchen_b', (g, tl, v, so, t) => { const l = X.proj('kitchen_b', [0.2, 2.1, -0.6]); glow(g, l[0], l[1], 380, 'rgba(255,220,150,0.6)', 0.55 + 0.05 * sin(t * 3)); });
   regPlate('kitchen_w_night', (g, tl, v, so, t) => { if (so.red != null) { const k = ss((t - so.red) / 0.25); g.save(); g.globalAlpha = 0.25 * k * (0.6 + 0.4 * sin(t * 9)); g.fillStyle = '#FF2A2A'; g.fillRect(0, 0, PW, PH); g.restore(); } });
   regPlate('kitchen_e', (g, tl, v, so, t) => { const c = pt('kitchen_e', 'clock'), r = (pt('kitchen_e', 'clockR')[0] - c[0]) * 0.95; clockFace(g, c, r); const u = so.spin != null ? max(0, t - so.spin) : 0; clockHands(g, c, r, 19 * 60 + 12 - 600 * u * u); });
+  for (const a of ['kitchen_w', 'kitchen_f', 'kitchen_g', 'kitchen_g_night']) regPlate(a);
   regPlate('kitchen_d', (g, tl, v, so, t) => { const m = pt('kitchen_d', 'mwClock'); glow(g, m[0], m[1], 60, 'rgba(80,255,140,0.8)', 0.7); });
   // ---------- captions + sound ----------
   X.caps({ em: ['steak', 'alone', 'died', 'cough', 'air', 'nine', 'word', 'six', 'four', 'blue', 'out', 'slams', 'chair', 'once', 'twice', 'third', 'flies', 'six', 'pelican'], yAt: () => 1400 });
