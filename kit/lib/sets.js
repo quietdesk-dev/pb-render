@@ -123,6 +123,7 @@ function bedroom(K, o = {}) {
   const bedBack = [box(0.08, 0.95, Dp + 0.06, mat(frameC), bx - L / 2 - 0.02, 0.48, bz), blob(K, 0.22, 0.09, 0.34, '#F4F0F8', bx - L / 2 + 0.28, 0.62, bz)];
   if (kid) bedBack.push(K.sphere(0.06, mat('#FFE58A'), bx - L / 2 - 0.02, 1.0, bz - 0.3), K.sphere(0.06, mat('#FF8A6A'), bx - L / 2 - 0.02, 1.0, bz + 0.3));
   const bedBody = [box(L, 0.3, Dp, mat(frameC), bx, 0.2, bz), box(L - 0.04, 0.18, Dp - 0.04, mat('#EEE8F2'), bx, 0.44, bz), box(0.06, 0.55, Dp + 0.06, mat(frameC), bx + L / 2 + 0.01, 0.3, bz)];
+  const duvet = [blob(K, 0.5, 0.07, 0.3, bl, bx + 0.45, 0.62, bz - 0.15, 0.3), blob(K, 0.35, 0.06, 0.25, bl, bx - 0.05, 0.63, bz + 0.2, -0.4), box(L * 0.7, 0.26, 0.03, mat('#ffffff', { map: kid ? starTex(K, bl, '#FFFFFF') : noiseTex(K, bl, 0.06, [2, 1]) }), bx + L * 0.12, 0.45, bz + Dp / 2 + 0.02), blob(K, 0.2, 0.08, 0.3, '#F4F0F8', bx - L / 2 + 0.3, 0.68, bz - 0.2), blob(K, 0.18, 0.07, 0.26, kid ? '#FFE58A' : '#C8D0E8', bx - L / 2 + 0.3, 0.75, bz + 0.18)];   // folds, the edge hanging over the front, two pillows
   const blanket = [box(L * 0.72, 0.06, Dp + 0.02, mat('#ffffff', { map: kid ? starTex(K, bl, '#FFFFFF') : noiseTex(K, bl, 0.06, [2, 2]) }), bx + L * 0.12, 0.56, bz), blob(K, 0.75, 0.1, 0.36, bl, bx + 0.25, 0.6, bz), blob(K, 0.1, 0.05, Dp / 2 + 0.01, '#F2F0F6', bx - L * 0.22, 0.6, bz)];
   // the toy chest / nightstand in FRONT of the bed (mid layer): hides the hips + legs of someone sitting on the bed edge (angle a)
   const chestC = kid ? '#E8503A' : '#6A4A3A';
@@ -132,7 +133,7 @@ function bedroom(K, o = {}) {
   B.push(box(0.4, 0.5, 0.36, mat(kid ? '#FFFFFF' : '#5A4A3A'), 0.72, 0.25, -1.95), cyl(0.06, 0.08, 0.03, mat('#2B2F38'), 0.72, 0.515, -1.95), cyl(0.012, 0.012, 0.3, mat('#2B2F38'), 0.72, 0.67, -1.95), (() => { const s = K.cone(0.13, 0.16, mat(kid ? '#FFD24A' : '#E8C23A'), 0.72, 0.87, -1.95, 20); return s; })(), K.sphere(0.04, emis(K, '#fff3c0', 3.0), 0.72, 0.8, -1.95));
   const Ls = lit ? [light(K, 'point', '#FFE6C0', 5.5, [0, 2.7, -0.4], { dist: 9 }), light(K, 'dir', '#FFF2D8', 1.4, [1.5, 3.5, -6], { at: [0, 0.5, -1] }), light(K, 'spot', '#FFC890', 1.2, [0.72, 0.85, -1.95], { at: [0, 0.6, -1.4], angle: 1.0, pen: 0.8, dist: 3 })]
     : [light(K, 'spot', '#FFB870', 2.6, [0.72, 0.9, -1.9], { at: [-0.8, 0.6, -1.4], angle: 1.1, pen: 0.85, dist: 4, shadow: true }), light(K, 'point', '#FFB070', 0.8, [0.6, 1.0, -1.7], { dist: 2.5 }), light(K, 'dir', '#7E96FF', 1.2, [0.8, 3.2, -6], { at: [-0.4, 0.5, -1] })];
-  return { B: [...B, ...Ls], bedBack, bedBody, blanket, chest, bx, bz, L };
+  return { B: [...B, ...Ls], bedBack, bedBody, blanket, duvet, chest, bx, bz, L };
 }
 const bedStage = (o) => o.lit ? { mood: 'interiorWarm', fov: 46, fog: [6, 16], fogColor: o.theme === 'kid' ? '#6a8a8a' : '#5a467a', ambient: 2.0, ambientSky: '#f0e0d0', keyColor: '#ffe0b8', keyIntensity: 2.2, keyPos: [1.6, 4.2, 2.6], shadowSize: 4, bloom: 0.55, bloomThreshold: 0.8, dof: 0.01, sat: 1.22, con: 1.05, shadowTint: '#3a4a8a', highTint: '#ffd8a8' }
   : { mood: 'interiorWarm', fov: 46, fog: [4.5, 13], fogColor: '#1e1a40', ambient: 0.85, ambientSky: '#7f88d8', keyColor: '#8aa0ff', keyIntensity: 0.5, keyPos: [-1.0, 4.0, -5.0], shadowSize: 4, bloom: 0.7, bloomThreshold: 0.72, dof: 0.012, sat: 1.25, con: 1.08, shadowTint: '#2a2a7a', highTint: '#ffc890' };
@@ -140,6 +141,9 @@ const bedStage = (o) => o.lit ? { mood: 'interiorWarm', fov: 46, fog: [6, 16], f
 const BED_PTS = { head: [-0.3, 1.14, -1.05], chest: [-0.3, 0.88, -1.05], belly: [-0.3, 0.7, -1.02], chestTop: [-0.3, 0.6, -0.55], chestL: [-0.62, 0.6, -0.5], chestR: [0.02, 0.6, -0.52], clock: [-0.55, 2.2, -2.18], clockR: [-0.37, 2.2, -2.18],
   lieHead: [-1.27, 0.7, -1.45], lieChest: [-0.9, 0.62, -1.45], lamp: [0.72, 0.85, -1.95], window: [0.75, 1.75, -2.2], floor: [-0.3, 0, -1.0] };
 const bedA = (o) => (K) => { const R = bedroom(K, o); return { stage: bedStage(o), layers: ['mid'], add: [...R.B, ...R.bedBack, ...R.bedBody, ...R.blanket, grp(K.THREE, 'mid', R.chest)], cam: { pos: [-0.15, 1.12, 1.7], look: [-0.25, 1.02, -1.2], fov: 46 }, focus: 2.75, exposure: o.lit ? 1.02 : 1.1, points: BED_PTS, quads: {}, notes: `bedroom ${o.theme} ${o.lit ? 'lit' : 'night'}: sitting on the bed edge behind the toy chest` }; };
+// s = SITTING on the bed edge with the legs + feet in view (no toy chest; the people use seated poses): a wider, lower camera
+const bedS = (o) => (K) => { const R = bedroom(K, o); return { stage: bedStage(o), add: [...R.B, ...R.bedBack, ...R.bedBody, ...R.blanket, ...R.duvet], cam: { pos: [-0.1, 1.05, 2.3], look: [-0.3, 0.82, -1.2], fov: 50 }, focus: 3.2, exposure: o.lit ? 1.0 : 1.1,
+  points: { ...BED_PTS, seat: [-0.3, 0.54, -0.95], feet: [-0.3, 0, -0.6] }, quads: {}, notes: `bedroom ${o.theme} ${o.lit ? 'lit' : 'night'}: sitting on the bed edge (seat), legs + feet in view` }; };
 const bedB = (o) => (K) => { const R = bedroom(K, o); return { stage: bedStage(o), layers: ['blanket'], add: [...R.B, ...R.bedBack, ...R.bedBody, grp(K.THREE, 'blanket', R.blanket), ...R.chest], cam: { pos: [-0.2, 1.5, 0.55], look: [-1.0, 0.66, -1.55], fov: 50 }, focus: 2.2, exposure: o.lit ? 1.0 : 1.12, points: BED_PTS, quads: {}, notes: `bedroom ${o.theme} ${o.lit ? 'lit' : 'night'}: lying in bed, head on the pillow (lieHead), blanket layer` }; };
 
 // ================= THE DINER: an eating-contest table (mid) with the contestants behind it =================
@@ -267,5 +271,6 @@ export const angles = {
   bed_adult_a: bedA({ theme: 'teen', lit: 1, wall: '#B0705A', blanket: '#3A7A6A' }), bed_adult_a_dark: bedA({ theme: 'teen', wall: '#5A3A44', blanket: '#2A5A50' }),
   ...anglesER2,
   diner2_a: (K) => { const A = dinerA({ seat: 0.5 })(K); return { ...A, points: { ...A.points, headL: [-0.5, 1.3, -1.0], headR: [0.5, 1.3, -1.0], plateL: [-0.5, 0.81, -0.5], plateR: [0.5, 0.81, -0.5] }, notes: 'diner v2: three seats in view (+-0.5 m)' }; },
+  bed_kid_s: bedS({ theme: 'kid', lit: 1 }), bed_teen_s: bedS({ theme: 'teen', lit: 1 }), bed_teen_s_dark: bedS({ theme: 'teen' }), bed_adult_s: bedS({ theme: 'teen', lit: 1, wall: '#B0705A', blanket: '#3A7A6A' }),
   er_alt_a: erA({ wall: '#8E8AB8', curtain: '#5E9A6A', curtain2: '#7AB88A', blanket: '#C88A5A', trim: '#5A5A8A', accent: '#FFE0C0' }), er_alt_b: erB({ wall: '#8E8AB8', curtain: '#5E9A6A', curtain2: '#7AB88A', blanket: '#C88A5A', trim: '#5A5A8A', accent: '#FFE0C0' }),
 };
