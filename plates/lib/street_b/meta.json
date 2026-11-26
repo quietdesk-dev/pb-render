@@ -1,0 +1,154 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   -0.5,
+   0.62,
+   -2.2
+  ],
+  "look": [
+   1.15,
+   0.72,
+   -4.3
+  ],
+  "fov": 46
+ },
+ "focus": 2.4052910426806986,
+ "points": {
+  "carFeet": [
+   2949.9,
+   2861,
+   0.8642
+  ],
+  "carHead": [
+   2913.4,
+   1294.5,
+   0.8666
+  ],
+  "curbFeet": [
+   905,
+   2343.8,
+   0.9187
+  ],
+  "curbHead": [
+   904,
+   1402.3,
+   0.9195
+  ],
+  "walkFeet": [
+   586.7,
+   2153.3,
+   0.9387
+  ],
+  "walkHead": [
+   588.5,
+   1442.4,
+   0.9392
+  ],
+  "farFeet": [
+   2714.6,
+   2634.6,
+   0.8881
+  ],
+  "farHead": [
+   2687.8,
+   1341.5,
+   0.8896
+  ],
+  "xwFeet": [
+   -1705.4,
+   2422.9,
+   0.9183
+  ],
+  "xwHead": [
+   -1679.2,
+   1470.5,
+   0.9191
+  ],
+  "carRoof": [
+   -25719.2,
+   3581,
+   2.1871
+  ],
+  "carHood": [
+   6300.8,
+   2606.3,
+   0.5921
+  ],
+  "carDoor": [
+   41575.6,
+   7035.5,
+   -0.4643
+  ],
+  "pedSig": [
+   857.4,
+   504.8,
+   0.925
+  ],
+  "button": [
+   771.3,
+   1617.2,
+   0.9265
+  ],
+  "hydrant": [
+   -287.7,
+   1800.5,
+   0.9574
+  ],
+  "mailbox": [
+   -216636.9,
+   -3910.9,
+   5.0352
+  ],
+  "sign": [
+   -545.8,
+   1337.5,
+   0.9648
+  ],
+  "crosswalk": [
+   -2697.6,
+   2547.2,
+   0.9063
+  ],
+  "road": [
+   -6844.3,
+   7438.8,
+   0.4423
+  ],
+  "floor": [
+   2672,
+   2653.5,
+   0.8861
+  ]
+ },
+ "ppm": {
+  "carFeet": 2286,
+  "carHead": 2209.8,
+  "curbFeet": 1377.9,
+  "curbHead": 1349.9,
+  "walkFeet": 1041.6,
+  "walkHead": 1025.6,
+  "farFeet": 1889.5,
+  "farHead": 1837.3,
+  "xwFeet": 1386.3,
+  "xwHead": 1357.9,
+  "carRoof": 27521.1,
+  "carHood": 6522.2,
+  "carDoor": 22468.2,
+  "pedSig": 1247.1,
+  "button": 1237.9,
+  "hydrant": 725.8,
+  "mailbox": 718648.7,
+  "sign": 598.5,
+  "crosswalk": 1586.9,
+  "road": 9159,
+  "floor": 1922.6
+ },
+ "quads": {},
+ "notes": "street day: CROSSWALK curb: a person waiting at the curb (curbFeet, feet visible) beside the signal pole + the pedestrian signal (orange hand / WALK), the zebra stripes in front"
+}

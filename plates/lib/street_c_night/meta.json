@@ -1,0 +1,154 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   -0.9,
+   0.7,
+   -4.9
+  ],
+  "look": [
+   1.4,
+   0.62,
+   -4.9
+  ],
+  "fov": 50
+ },
+ "focus": 2.0712517954126195,
+ "points": {
+  "carFeet": [
+   3941.3,
+   2287.5,
+   0.9038
+  ],
+  "carHead": [
+   3977.5,
+   1272.2,
+   0.9027
+  ],
+  "curbFeet": [
+   2044.6,
+   2320.9,
+   0.9004
+  ],
+  "curbHead": [
+   2059.3,
+   1270.1,
+   0.8992
+  ],
+  "walkFeet": [
+   810,
+   2203.4,
+   0.9123
+  ],
+  "walkHead": [
+   810,
+   1277.6,
+   0.9114
+  ],
+  "farFeet": [
+   3338.1,
+   2184.7,
+   0.9142
+  ],
+  "farHead": [
+   3364.1,
+   1278.8,
+   0.9133
+  ],
+  "xwFeet": [
+   -1253.4,
+   5426.4,
+   0.6185
+  ],
+  "xwHead": [
+   -1351.5,
+   1394.4,
+   0.6004
+  ],
+  "carRoof": [
+   9294.4,
+   1286.1,
+   0.8498
+  ],
+  "carHood": [
+   7276.3,
+   1864.1,
+   0.8508
+  ],
+  "carDoor": [
+   7022.9,
+   1850.6,
+   0.8886
+  ],
+  "pedSig": [
+   1817.6,
+   186.9,
+   0.9015
+  ],
+  "button": [
+   1637.3,
+   1513.2,
+   0.903
+  ],
+  "hydrant": [
+   -1967.3,
+   1917.6,
+   0.9057
+  ],
+  "mailbox": [
+   5860.4,
+   1504.6,
+   0.9308
+  ],
+  "sign": [
+   -3774.1,
+   888.7,
+   0.9046
+  ],
+  "crosswalk": [
+   -43992.2,
+   90222.6,
+   -7.2916
+  ],
+  "road": [
+   241937,
+   90222.6,
+   -7.2205
+  ],
+  "floor": [
+   3393.7,
+   2203.4,
+   0.9123
+  ]
+ },
+ "ppm": {
+  "carFeet": 1502.2,
+  "carHead": 1537.3,
+  "curbFeet": 1554.2,
+  "curbHead": 1591.9,
+  "walkFeet": 1368.3,
+  "walkHead": 1397.5,
+  "farFeet": 1339.3,
+  "farHead": 1367.2,
+  "xwFeet": 6029,
+  "xwHead": 6638.4,
+  "carRoof": 2400.6,
+  "carHood": 2364.6,
+  "carDoor": 1755.1,
+  "pedSig": 1574.5,
+  "button": 1528.1,
+  "hydrant": 1478,
+  "mailbox": 1088,
+  "sign": 1514.2,
+  "crosswalk": 146412.3,
+  "road": 803756.7,
+  "floor": 1368.9
+ },
+ "quads": {},
+ "notes": "street night: SIDEWALK PROFILE from across the lane: a person walking / standing on the sidewalk (walkFeet), the fence + mailboxes + trees + houses behind; a walk crosses screen left-right along z"
+}
