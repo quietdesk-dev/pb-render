@@ -1,0 +1,155 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "bed"
+ ],
+ "cam": {
+  "pos": [
+   -0.5,
+   1.5,
+   2.7
+  ],
+  "look": [
+   0.2,
+   0.25,
+   -2.6
+  ],
+  "fov": 58
+ },
+ "focus": 4.941196717395494,
+ "points": {
+  "tblHip": [
+   -891.3,
+   2580.5,
+   0.8934
+  ],
+  "tblHead": [
+   -986.4,
+   2022.9,
+   0.8874
+  ],
+  "tableTop": [
+   -1254.9,
+   2845.4,
+   0.865
+  ],
+  "pitcher": [
+   -1194.9,
+   2800.2,
+   0.8599
+  ],
+  "cookFeet": [
+   4553.7,
+   4401.5,
+   0.8213
+  ],
+  "cookHead": [
+   5376.7,
+   2610.1,
+   0.7819
+  ],
+  "griddle": [
+   3894.8,
+   2914.2,
+   0.8489
+  ],
+  "bedFeet": [
+   1404.2,
+   1536.4,
+   0.9651
+  ],
+  "bedHead": [
+   1426.1,
+   1130.5,
+   0.9638
+  ],
+  "bedTop": [
+   1490.1,
+   1477.2,
+   0.9617
+  ],
+  "tomato": [
+   1356.8,
+   1413.4,
+   0.9608
+  ],
+  "lawnFeet": [
+   657.7,
+   1712.6,
+   0.9562
+  ],
+  "lawnHead": [
+   650.6,
+   1208.6,
+   0.9542
+  ],
+  "swingFeet": [
+   217.8,
+   1490.8,
+   0.9674
+  ],
+  "swingHead": [
+   197.4,
+   1110.6,
+   0.9662
+  ],
+  "tire": [
+   81.8,
+   1248.8,
+   0.9692
+  ],
+  "doghouse": [
+   -1664.2,
+   1694,
+   0.9507
+  ],
+  "shed": [
+   1601,
+   1129.6,
+   0.9757
+  ],
+  "door": [
+   37148.9,
+   35318.3,
+   -1.7214
+  ],
+  "window": [
+   30294.3,
+   7246.1,
+   0.2932
+  ],
+  "floor": [
+   657.7,
+   1715.8,
+   0.9562
+  ]
+ },
+ "ppm": {
+  "tblHip": 1402.4,
+  "tblHead": 1575.9,
+  "tableTop": 1807,
+  "pitcher": 1894.9,
+  "cookFeet": 2296.3,
+  "cookHead": 3620.8,
+  "griddle": 2108.8,
+  "bedFeet": 462.1,
+  "bedHead": 497.4,
+  "bedTop": 510.8,
+  "tomato": 526.1,
+  "lawnFeet": 573.7,
+  "lawnHead": 629.9,
+  "swingFeet": 432.7,
+  "swingHead": 463.6,
+  "tire": 417.1,
+  "doghouse": 667.4,
+  "shed": 331.8,
+  "door": 63322.9,
+  "window": 123587.6,
+  "floor": 573.3
+ },
+ "quads": {},
+ "notes": "backyard dusk: WIDE from the back porch (high, the fence line stays above the heads): the lawn, the tree + tire swing (left), the garden bed (right, layer bed: a person behind it), the shed, the fence + the neighbors (a person at lawnFeet / swingFeet with feet in view: an establishing beat <= 1.5 s)"
+}

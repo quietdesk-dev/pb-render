@@ -1,0 +1,155 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "patio"
+ ],
+ "cam": {
+  "pos": [
+   -1.1,
+   0.6,
+   2.6
+  ],
+  "look": [
+   -1.6,
+   0.58,
+   0.6
+  ],
+  "fov": 56
+ },
+ "focus": 1.8554848422986374,
+ "points": {
+  "tblHip": [
+   840.4,
+   1922.5,
+   0.8848
+  ],
+  "tblHead": [
+   840.4,
+   1241.1,
+   0.8845
+  ],
+  "tableTop": [
+   665.1,
+   1841.8,
+   0.8533
+  ],
+  "pitcher": [
+   774.5,
+   1727.7,
+   0.8458
+  ],
+  "cookFeet": [
+   -72783.8,
+   -17207,
+   3.3158
+  ],
+  "cookHead": [
+   -66138.6,
+   9683.8,
+   3.1067
+  ],
+  "griddle": [
+   30730.2,
+   3017.5,
+   0.0892
+  ],
+  "bedFeet": [
+   3146.6,
+   1781.8,
+   0.9546
+  ],
+  "bedHead": [
+   3151.2,
+   1233.7,
+   0.9545
+  ],
+  "bedTop": [
+   3332.3,
+   1654.8,
+   0.9495
+  ],
+  "tomato": [
+   3110.2,
+   1550.7,
+   0.9498
+  ],
+  "lawnFeet": [
+   2136.7,
+   1830.3,
+   0.9486
+  ],
+  "lawnHead": [
+   2139.6,
+   1209.9,
+   0.9485
+  ],
+  "swingFeet": [
+   1486.4,
+   1694.5,
+   0.9655
+  ],
+  "swingHead": [
+   1487.4,
+   1276.4,
+   0.9654
+  ],
+  "tire": [
+   1332.5,
+   1456.6,
+   0.9688
+  ],
+  "doghouse": [
+   -105.9,
+   1642.6,
+   0.9581
+  ],
+  "shed": [
+   3281.5,
+   1413.7,
+   0.969
+  ],
+  "door": [
+   -4419.1,
+   1234.6,
+   1.2649
+  ],
+  "window": [
+   -6661.1,
+   1871.3,
+   1.154
+  ],
+  "floor": [
+   2136.6,
+   1834.5,
+   0.9486
+  ]
+ },
+ "ppm": {
+  "tblHip": 1571.5,
+  "tblHead": 1579.3,
+  "tableTop": 2002.3,
+  "pitcher": 2106.3,
+  "cookFeet": 30967.5,
+  "cookHead": 25863.3,
+  "griddle": 12907.5,
+  "bedFeet": 620.2,
+  "bedHead": 622.6,
+  "bedTop": 689.9,
+  "tomato": 686.1,
+  "lawnFeet": 702,
+  "lawnHead": 705.2,
+  "swingFeet": 473,
+  "swingHead": 474.4,
+  "tire": 428.9,
+  "doghouse": 572.9,
+  "shed": 425.2,
+  "door": 3539.2,
+  "window": 2062,
+  "floor": 702
+ },
+ "quads": {},
+ "notes": "backyard dusk: PATIO TABLE: seated at the gingham table facing the house (tblHip; the cloth hides the legs), lemonade in front, the lawn + tree + shed + fence behind"
+}

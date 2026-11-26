@@ -3,7 +3,8 @@
  "h": 2880,
  "px": 1,
  "layers": [
-  "back"
+  "back",
+  "car"
  ],
  "cam": {
   "pos": [
@@ -51,14 +52,44 @@
    0.9736
   ],
   "farFeet": [
-   1044.7,
-   1703.9,
-   0.9648
+   1143.9,
+   1649.4,
+   0.9696
   ],
   "farHead": [
-   1046.2,
-   1376,
-   0.9646
+   1146.2,
+   1302.5,
+   0.9694
+  ],
+  "hoodFeet": [
+   896.3,
+   1768.2,
+   0.9591
+  ],
+  "hoodHead": [
+   897,
+   1303.9,
+   0.9588
+  ],
+  "strollFeet": [
+   1042.5,
+   1584.6,
+   0.9753
+  ],
+  "strollHead": [
+   1043.8,
+   1301.7,
+   0.9751
+  ],
+  "xwStartFeet": [
+   583.2,
+   1601.3,
+   0.9754
+  ],
+  "xwStartHead": [
+   581.9,
+   1318.7,
+   0.9753
   ],
   "xwFeet": [
    450.4,
@@ -86,8 +117,8 @@
    0.9499
   ],
   "pedSig": [
-   956.5,
-   1078.9,
+   956.2,
+   1178.8,
    0.971
   ],
   "button": [
@@ -133,14 +164,20 @@
   "curbHead": 407,
   "walkFeet": 361.7,
   "walkHead": 365.1,
-  "farFeet": 483.6,
-  "farHead": 489.8,
+  "farFeet": 418.6,
+  "farHead": 424.3,
+  "hoodFeet": 560.4,
+  "hoodHead": 570.7,
+  "strollFeet": 341.3,
+  "strollHead": 345.1,
+  "xwStartFeet": 339.2,
+  "xwStartHead": 343,
   "xwFeet": 337.4,
   "xwHead": 340.5,
   "carRoof": 695,
   "carHood": 568.3,
   "carDoor": 688.7,
-  "pedSig": 403.5,
+  "pedSig": 402,
   "button": 391.9,
   "hydrant": 289.2,
   "mailbox": 998.3,
@@ -150,5 +187,5 @@
   "floor": 483.2
  },
  "quads": {},
- "notes": "street day: WIDE on the sidewalk down the block: the cobalt car parked at the curb, the crosswalk + the corner signal ahead, the fence, houses, trees (stand people at carFeet / curbFeet: heads small, a short establishing beat)"
+ "notes": "street day: WIDE on the sidewalk down the block: the cobalt car parked at the curb (layer car: a walker on the crosswalk passes BEHIND it), the crosswalk + the corner signal ahead, the fence, houses, trees (people at carFeet + farFeet, a walker from xwStart; heads ~160 px, feet in view: an establishing beat <= 1.5 s)"
 }
