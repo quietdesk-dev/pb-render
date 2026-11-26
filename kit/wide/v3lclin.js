@@ -3,12 +3,12 @@
 // (clinicScope), angle d = lying on the table (lieHead, sleepHead/bedHead + clipBelow at the drape hem, the drape = layer 'sheet'). v1 (tall desk) kept in v3lclin.js.v1.
 // The stub only lends a timeline (no captions drawn). Framing per kind: see row() (the SHORT-TEMPLATE clinic row repeats it).
 import { S0, layer, regPlate, pt, clinicScope, clinicSeat } from '../lib/short.js';
-const PALS = [''], ANG = PALS.flatMap((s) => ['w', 'a', 'b', 'c', 'd'].map((k) => 'clinic_' + k + s));
+const PALS = ['', '_b'], ANG = PALS.flatMap((s) => ['w', 'a', 'b', 'c', 'd'].map((k) => 'clinic_' + k + s));
 const X = await S0('s202-choking-alone', ANG);
 const SEATS_BY = {};
 // one seated person: [id, who, kind, act, f, extra]; kind 'pat' | 'doc' (seated by hip)
 function person(ang, ts, [id, who, kind, act, f, extra = {}]) {
-  const o = { seated: 1, ...extra }, p = X.place(ang, kind === 'pat' ? 'patHip' : 'docHip', who, act, o, 0.25, f, { by: 'hip' }), q = { p, act, o };
+  const o = { seated: 1, dangle: 1, ...extra }, p = X.place(ang, kind === 'pat' ? 'patHip' : 'docHip', who, act, o, 0.25, f, { by: 'hip' }), q = { p, act, o };
   (SEATS_BY[ang] = SEATS_BY[ang] || []).push(clinicSeat(X, q));
   return { p, q, kind, ts, who: X.who(id, p, [[ts, act, o]]) }; }
 function row(ang, t0, t1, people, kind) { const ts = t0 - 0.5, Q = people.map((q) => person(ang, ts, q)), p = Q[0].p, mx = Q.reduce((a, q) => a + q.p.hx, 0) / Q.length, my = Q.reduce((a, q) => a + q.p.hy, 0) / Q.length;
