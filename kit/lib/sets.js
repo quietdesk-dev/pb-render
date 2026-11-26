@@ -473,3 +473,104 @@ const bedDoor = (o) => (K) => { const R = bedroom(K, o), { THREE, box, mat } = K
   return { stage: bedStage(o), layers: ['foot'], add: [...B, ...R.bedBack, ...R.bedBody, ...R.blanket, ...R.duvet, body, grp(THREE, 'foot', foot)], cam: { pos: [-1.95, 1.15, -1.45], look: [2.2, 1.05, -0.95], fov: 52 }, focus: 3.9, exposure: o.lit ? 1.0 : 1.1,
     points: { ...BED_PTS, momHead: [2.0, 1.6, -1.2], dadHead: [2.08, 1.68, -0.8], footTop: [0.47, 1.06, -1.45], footTopL: [0.47, 1.06, -2.0], footTopR: [0.47, 1.06, -0.9], phoneD: [-0.95, 0.72, -1.2], door: [2.3, 1.1, -0.9] }, quads: {}, notes: `bedroom door ${o.lit ? 'morning' : 'night'}: from behind the headboard down the bed to the door (parents at momHead / dadHead behind the footboard layer)` }; };
 angles.bed_door = bedDoor({ theme: 'teen', lit: 1 });
+
+// ================= CAR INTERIOR (builder 9, 2026-11-26): a US sedan (LEFT-hand drive), driving on the RIGHT of a 2-lane suburban road (double yellow on the driver's left) =================
+// RIG SCALE, not real metres: the 2D rig sits hip -> head centre 0.43 m, shoulder 0.29 m above the hip, arm reach ~0.30 m, head 0.25 m wide with the chin AT shoulder height.
+// So the seat, wheel and dash are placed for the rig: hip on the cushion (dHip / pHip, X.place by: 'hip'), the wheel 0.25 m ahead of the shoulder with its TOP below the
+// shoulders (the wheel never crosses the face in the front views), the dash top under the grips. Forward = -z; driver x -0.34, passenger x +0.34.
+// Colour (GOLD structure): cobalt paint + navy dash vs TOMATO seats (the teal YOU pops on them; a black head on a mid-tone orange headrest still reads), cream headliner,
+// a saturated outside (blue sky, green lawns, coral/yellow/mint houses). No glass anywhere (a pane in a cut layer would paste over the people): glints are 2D (the spec).
+const CARC = { paint: '#2F5FD0', seat: '#E2603C', seat2: '#F08A5A', dash: '#25305E', trim: '#F2E6CC', liner: '#E8D6B0', carpet: '#2A2440' };
+function carBar(K, p0, p1, t, m) { const { THREE } = K, a = new THREE.Vector3(...p0), b = new THREE.Vector3(...p1), d = b.clone().sub(a), L = Math.max(d.length(), 1e-4), e = K.box(t, L, t, m, (p0[0] + p1[0]) / 2, (p0[1] + p1[1]) / 2, (p0[2] + p1[2]) / 2);
+  if (d.length() > 1e-6) e.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); return e; }
+// the outside world: o.out = 'road' (day, default) | 'night' (streetlights); the road runs along z, the car in the right lane at x 0, the centre line at x -1.8
+function carWorld(K, o = {}) { const { box, cyl, mat, ground } = K, B = [], nt = o.out === 'night', r = rng(31);
+  { const f = ground(160, 260, '#ffffff'); f.material = mat('#ffffff', { map: noiseTex(K, nt ? '#1E4A3A' : '#4FAE4A', 0.08, [40, 60], 4) }); f.position.z = -60; B.push(f); }
+  const road = K.plane(7.2, 260, mat('#ffffff', { map: K.canvasTex(256, 512, (g, w, h) => { g.fillStyle = nt ? '#2A2C3A' : '#4A4E5E'; g.fillRect(0, 0, w, h); const q = rng(8);
+    for (let i = 0; i < 1400; i++) { g.fillStyle = `rgba(${q() < 0.5 ? '0,0,0' : '255,255,255'},${0.06 * q()})`; g.fillRect(q() * w, q() * h, 2 + q() * 3, 2 + q() * 3); }
+    g.fillStyle = '#F2C230'; g.fillRect(w / 2 - 9, 0, 5, h); g.fillRect(w / 2 + 4, 0, 5, h); g.fillStyle = '#F4F4EE'; g.fillRect(7, 0, 5, h); g.fillRect(w - 12, 0, 5, h); }, [1, 26]) }), -1.8, 0.005, -60);
+  road.rotation.x = -Math.PI / 2; B.push(road);
+  for (const sx of [1, -1]) B.push(box(1.7, 0.12, 260, mat(nt ? '#6A6E80' : '#C8CCD6'), sx > 0 ? 2.75 : -6.35, 0.06, -60), box(0.08, 0.13, 260, mat('#9AA0AE'), sx > 0 ? 1.9 : -5.5, 0.065, -60));
+  // houses both sides (gable roofs), trees, mailboxes, telephone poles; colours vary per house
+  const HC = ['#F2C230', '#F07A5A', '#7AD6B8', '#B48AE8', '#F4A6B8', '#8AC8F4', '#F2E6CC'], RC = ['#8A2A2A', '#2A3A6A', '#3A2A4A', '#7A3A1A'];
+  for (const sx of [1, -1]) for (let i = 0; i < 12; i++) { const z = 26 - i * 13 - (sx < 0 ? 6 : 0) + r() * 3, x = sx > 0 ? 10.5 + r() * 2 : -14 - r() * 2, w = 6 + r() * 2, hh = 3.2 + r() * 1.2, c = HC[(i * 3 + (sx > 0 ? 0 : 2)) % HC.length];
+    B.push(box(5.5, hh, w, mat(c), x, hh / 2, z), box(0.08, 1.5, 0.8, mat('#5A3A2A'), x - sx * 2.76, 0.75, z));
+    const roof = K.cone(4.3, 1.8, mat(RC[i % RC.length]), x, hh + 0.9, z, 4); roof.rotation.y = Math.PI / 4; roof.scale.set(1, 1, w / 5.6); B.push(roof);
+    for (const dz of [-1.6, 1.6]) B.push(box(0.06, 0.8, 0.9, nt ? emis(K, '#FFC870', 1.6) : mat('#CFE8F8'), x - sx * 2.77, 1.6, z + dz));
+    if (sx > 0) B.push(cyl(0.04, 0.04, 1.0, mat('#3A3A44'), 3.95, 0.5, z + 3.2), box(0.2, 0.22, 0.42, mat(['#2A52C4', '#D8302A', '#F4F4F4'][i % 3]), 3.95, 1.08, z + 3.2)); }
+  for (let i = 0; i < 26; i++) { const sx = i % 2 ? 1 : -1, z = 30 - i * 6.5 + r() * 2, x = sx > 0 ? 5.2 + r() * 1.5 : -8.6 - r() * 1.5, s = 0.9 + r() * 0.7;
+    B.push(cyl(0.12 * s, 0.16 * s, 2.2 * s, mat('#6A4428'), x, 1.1 * s, z), blob(K, 1.3 * s, 1.15 * s, 1.3 * s, ['#2F9A3E', '#3FB24A', '#248A48'][i % 3], x, 2.6 * s, z), blob(K, 0.9 * s, 0.8 * s, 0.9 * s, ['#4FC25A', '#2F9A3E'][i % 2], x + 0.5, 3.2 * s, z + 0.3)); }
+  for (let i = 0; i < 10; i++) { const z = 20 - i * 22; B.push(cyl(0.11, 0.13, 8, mat('#7A5A3A'), 4.6, 4, z), box(1.6, 0.1, 0.1, mat('#7A5A3A'), 4.6, 7.4, z)); }
+  { const t = K.canvasTex(256, 320, (g, w, h) => { g.fillStyle = '#F7F7F2'; g.fillRect(0, 0, w, h); g.strokeStyle = '#111'; g.lineWidth = 10; g.strokeRect(12, 12, w - 24, h - 24); g.fillStyle = '#111'; g.textAlign = 'center';
+      g.font = '900 46px Arial'; g.fillText('SPEED', w / 2, 82); g.fillText('LIMIT', w / 2, 132); g.font = '900 150px Arial'; g.fillText('45', w / 2, 278); });
+    B.push(K.plane(0.62, 0.78, mat('#ffffff', { map: t }), 2.4, 2.0, -16), cyl(0.035, 0.035, 2.0, mat('#9AA0AE'), 2.4, 1.0, -16.03)); }
+  // two cars far ahead (oncoming in the left lane, one ahead in ours): simple saturated boxes
+  for (const [x, z, c] of [[-3.6, -34, '#F2C230'], [0, -48, '#D8302A']]) B.push(box(1.7, 0.7, 4.2, mat(c), x, 0.6, z), box(1.4, 0.5, 2.0, mat(shadeC(c, -0.2)), x, 1.15, z + 0.3), box(1.5, 0.12, 0.05, nt ? emis(K, x < 0 ? '#FFF4D0' : '#FF3A2A', 3) : mat('#2A2A30'), x, 0.72, z + (x < 0 ? -2.12 : 2.12)));
+  if (nt) for (let i = 0; i < 8; i++) { const z = 12 - i * 16; B.push(cyl(0.07, 0.09, 6.5, mat('#4A4E5A'), 2.2, 3.25, z), box(1.0, 0.08, 0.1, mat('#4A4E5A'), 1.75, 6.5, z), box(0.5, 0.1, 0.25, emis(K, '#FFC070', 3), 1.3, 6.42, z));
+    if (i < 4) B.push(light(K, 'point', '#FFB060', 9, [1.3, 6.2, z], { dist: 18 })); }
+  return B; }
+// the car: B = the cabin + body that sit BEHIND people, DASH = the front-view fore pieces (hood, cowl, A-pillars, roof edge, wipers, dash, wheel, mirror),
+// CON = the centre console (the profile fore: hides the driver's hip + thighs), the passenger seat is left out with o.noP (the profile camera sits there)
+function car(K, o = {}) { const { THREE, box, cyl, mat } = K, C = { ...CARC, ...(o.col || {}) }, nt = o.out === 'night';
+  const paint = mat(C.paint, { metalness: 0.25, roughness: 0.35 }), seatM = mat(C.seat), seat2 = mat(C.seat2), dashM = mat(C.dash), trimM = mat(C.trim), chrome = mat('#E0E6EC', { metalness: 0.7, roughness: 0.25 }), blk = mat('#1C1E28');
+  const B = [], DASH = [], CON = [];
+  // floor, outer body skins (paint) + inner door panels (navy, a tomato armrest, a chrome handle, a speaker), the sills at y 0.88, B + C pillars
+  B.push(box(1.56, 0.06, 2.5, mat(C.carpet), 0, 0.21, 0.3));
+  for (const sx of [-1, 1]) { B.push(box(0.04, 0.66, 2.6, paint, sx * 0.80, 0.55, 0.35), box(0.03, 0.62, 1.5, dashM, sx * 0.755, 0.57, 0.0), box(0.07, 0.05, 1.6, trimM, sx * 0.76, 0.885, 0.0),
+      box(0.08, 0.06, 0.5, seatM, sx * 0.72, 0.66, 0.05), box(0.02, 0.05, 0.14, chrome, sx * 0.735, 0.76, -0.22), cyl(0.06, 0.06, 0.01, mat('#3A4270'), sx * 0.735, 0.38, -0.25, 20).rotateZ(Math.PI / 2),
+      box(0.03, 0.62, 0.7, dashM, sx * 0.755, 0.57, 0.95), box(0.07, 0.05, 0.7, trimM, sx * 0.76, 0.885, 0.95));
+    B.push(carBar(K, [sx * 0.78, 1.25, 0.42], [sx * 0.78, 0.86, 0.42], 0.09, paint), carBar(K, [sx * 0.78, 1.25, 0.95], [sx * 0.79, 0.88, 1.38], 0.16, paint)); }
+  // roof (paint outside, cream headliner inside, a dome light), the rear deck + trunk, the rear seat bench + headrests
+  B.push(box(1.64, 0.04, 1.34, paint, 0, 1.285, 0.3), box(1.5, 0.02, 1.3, mat(C.liner), 0, 1.255, 0.3), box(0.22, 0.03, 0.12, mat('#F4F0E4'), 0, 1.235, 0.05));
+  B.push(box(1.6, 0.05, 0.5, dashM, 0, 0.9, 1.43), box(1.64, 0.18, 0.7, paint, 0, 0.8, 1.75));
+  B.push(box(1.36, 0.13, 0.48, seatM, 0, 0.47, 0.98));
+  { const bk = box(1.36, 0.46, 0.1, seatM, 0, 0.76, 1.26); bk.rotation.x = 0.2; B.push(bk); for (const x of [-0.42, 0.42]) B.push(box(0.26, 0.15, 0.08, seat2, x, 1.08, 1.32)); }
+  // the front seats: cushion (hip at y 0.55), back (front face z ~0.22), a headrest behind the head (0.95..1.12), cream piping, a dark base
+  const fseat = (x) => { const S = [box(0.5, 0.12, 0.5, seatM, x, 0.47, 0.15), box(0.5, 0.012, 0.46, trimM, x, 0.533, 0.15)]; const bk = box(0.5, 0.42, 0.1, seatM, x, 0.74, 0.28); bk.rotation.x = 0.1; S.push(bk);
+    const pip = box(0.32, 0.36, 0.012, seat2, x, 0.75, 0.226); pip.rotation.x = 0.1; S.push(pip, box(0.28, 0.19, 0.09, seat2, x, 1.035, 0.32), cyl(0.008, 0.008, 0.1, chrome, x - 0.08, 0.92, 0.32), cyl(0.008, 0.008, 0.1, chrome, x + 0.08, 0.92, 0.32), box(0.5, 0.16, 0.48, blk, x, 0.33, 0.15)); return S; };
+  B.push(...fseat(-0.34)); if (!o.noP) B.push(...fseat(0.34));
+  // the centre console (CON): a chunky bin + armrest up to ~0.8 between the seats, the shifter, cup holders
+  CON.push(box(0.26, 0.54, 0.86, dashM, 0, 0.49, 0.02), box(0.28, 0.05, 0.5, seatM, 0, 0.785, 0.2), box(0.24, 0.02, 0.3, mat('#3A4270'), 0, 0.765, -0.24), cyl(0.012, 0.012, 0.1, chrome, 0.0, 0.81, -0.28), K.sphere(0.03, blk, 0, 0.87, -0.28));
+  for (const z of [-0.14, -0.06]) CON.push(cyl(0.032, 0.032, 0.01, blk, 0.05, 0.772, z, 16));
+  // the DASH: navy slab, a darker top pad (0.74-0.78), vents, the glovebox, the centre screen + the gauge cluster (facing the driver), the cowl + A-pillars + the roof front edge, side mirrors
+  DASH.push(box(1.5, 0.44, 0.48, dashM, 0, 0.52, -0.66), box(1.5, 0.05, 0.5, mat(shadeC(C.dash, -0.25)), 0, 0.755, -0.67), box(1.46, 0.025, 0.02, trimM, 0, 0.72, -0.418));
+  for (const x of [-0.62, -0.12, 0.12, 0.62]) DASH.push(box(0.12, 0.05, 0.02, blk, x, 0.66, -0.415));
+  DASH.push(box(0.36, 0.14, 0.01, mat(shadeC(C.dash, 0.12)), 0.34, 0.52, -0.415), box(0.06, 0.012, 0.012, chrome, 0.34, 0.565, -0.41));
+  DASH.push(box(0.2, 0.13, 0.012, emis(K, nt ? '#1A6AA8' : '#2A4A8A', nt ? 1.6 : 0.8), 0, 0.62, -0.412));
+  DASH.push(box(0.34, 0.15, 0.012, mat('#141826'), -0.34, 0.6, -0.413)); for (const x of [-0.42, -0.26]) DASH.push(cyl(0.055, 0.055, 0.01, emis(K, nt ? '#3AD8F8' : '#F4F4F2', nt ? 1.4 : 0.6), x, 0.6, -0.405, 28).rotateX(Math.PI / 2));
+  DASH.push(carBar(K, [-0.8, 0.79, -0.9], [0.8, 0.79, -0.9], 0.07, paint), carBar(K, [-0.8, 1.27, -0.36], [0.8, 1.27, -0.36], 0.08, paint));
+  for (const sx of [-1, 1]) DASH.push(carBar(K, [sx * 0.78, 0.8, -0.9], [sx * 0.75, 1.27, -0.36], 0.07, paint), box(0.14, 0.1, 0.06, paint, sx * 0.9, 0.9, -0.78), box(0.11, 0.07, 0.01, mat('#BFD8F0'), sx * 0.9, 0.9, -0.745));
+  for (const x of [-0.5, 0.1]) DASH.push(carBar(K, [x, 0.81, -0.93], [x + 0.42, 0.85, -0.95], 0.018, blk));   // the wipers, parked
+  // the hood + fenders + the nose (front views), headlights
+  DASH.push(box(1.62, 0.1, 1.2, paint, 0, 0.7, -1.5), box(1.66, 0.36, 1.24, paint, 0, 0.47, -1.5), box(1.66, 0.42, 0.1, paint, 0, 0.5, -2.12), box(0.9, 0.16, 0.02, blk, 0, 0.46, -2.175));
+  for (const sx of [-1, 1]) DASH.push(box(0.36, 0.12, 0.02, emis(K, '#FFF8E0', nt ? 2.4 : 0.9), sx * 0.58, 0.6, -2.175));
+  // the STEERING WHEEL (in DASH): centre (-0.34, 0.68, -0.10), r 0.15, tilted 25 deg, a navy hub (the airbag) + 3 spokes; the column into the dash
+  { const g = new THREE.Group(); g.position.set(-0.34, 0.68, -0.1); g.rotation.x = -0.44; const ring = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.022, 12, 40), blk); ring.castShadow = true; g.add(ring);
+    const hub = cyl(0.055, 0.06, 0.05, mat('#2A3366'), 0, 0, 0, 24); hub.rotation.x = Math.PI / 2; g.add(hub); for (const a of [Math.PI / 2, -Math.PI / 2, Math.PI]) { const sp = box(0.12, 0.022, 0.016, blk, 0.085 * Math.cos(a), 0.085 * Math.sin(a), 0); sp.rotation.z = a; g.add(sp); }
+    DASH.push(g, carBar(K, [-0.34, 0.68, -0.12], [-0.34, 0.6, -0.42], 0.05, blk)); }
+  // the interior rear-view mirror (in DASH: it sits between the heads in the front views)
+  DASH.push(carBar(K, [0, 1.25, -0.36], [0, 1.17, -0.37], 0.02, blk), box(0.22, 0.06, 0.02, blk, 0, 1.15, -0.37), box(0.2, 0.045, 0.005, mat('#BFD8F0'), 0, 1.15, -0.358));
+  const Ls = nt ? [light(K, 'dir', '#8A9AFF', 0.8, [4, 6, 6], { at: [0, 0.5, 0] }), light(K, 'point', '#5AC8FF', 1.6, [-0.2, 0.75, -0.3], { dist: 1.6 }), light(K, 'point', '#FFB070', 2.2, [0.5, 1.6, -0.2], { dist: 3 }), light(K, 'point', '#C88AFF', 1.2, [0, 1.15, 0.7], { dist: 2.4 })]
+    : [light(K, 'dir', '#FFE2B0', 2.4, [-4, 6, -8], { at: [0, 0.5, 0], shadow: true }), light(K, 'dir', '#A8C8FF', 0.8, [4, 5, 6], { at: [0, 0.5, 0] }), light(K, 'point', '#FFE8C8', 1.8, [0, 1.15, 0.15], { dist: 2.6 }), light(K, 'point', '#FFF0E0', 1.1, [0, 0.95, -0.6], { dist: 2.2 })];
+  return { B: [...B, ...Ls, ...carWorld(K, o)], DASH, CON }; }
+const carStage = (o) => o.out === 'night' ? { mood: 'night', fov: 40, fog: [18, 80], fogColor: '#1a1640', sky: ['#0a0a2a', '#2a1e5e', '#6a3a7a'], ambient: 0.95, ambientSky: '#8a8ae0', keyColor: '#8aa0ff', keyIntensity: 0.6, keyPos: [-3, 6, -8], shadowSize: 6, bloom: 0.7, bloomThreshold: 0.72, dof: 0.008, sat: 1.28, con: 1.08, shadowTint: '#1a2a6a', highTint: '#ffb070' }
+  : { mood: 'golden', fov: 40, fog: [28, 110], fogColor: '#a8c8e8', sky: ['#2f6fe0', '#6fb0f0', '#ffe2b8'], ambient: 1.35, ambientSky: '#dfeaff', keyColor: '#ffe2b0', keyIntensity: 1.6, keyPos: [-4, 6, -8], shadowSize: 6, bloom: 0.4, bloomThreshold: 0.86, dof: 0.008, sat: 1.25, con: 1.06, shadowTint: '#2a3a7a', highTint: '#ffd8a8' };
+// points: dHip / pHip = the rig HIP on the cushion (X.place ..., {by: 'hip'}), dHead / pHead = where that hip puts the head; gripL / gripR = the 10 + 2 o'clock rim points;
+// hub = the wheel centre (the driver airbag), airbagP = the passenger airbag door; beltTop* / beltLow* = the seatbelt ends (draw the belt in 2D across the chest);
+// gauge / screen / mirror / shifter; windowD / windowP = the side window centres; dashTopP = the passenger dash top (feet-on-dash); road* + sign = outside
+const CAR_PTS = { dHip: [-0.34, 0.55, 0.12], dHead: [-0.34, 0.98, 0.08], dChest: [-0.34, 0.8, 0.1], pHip: [0.34, 0.55, 0.12], pHead: [0.34, 0.98, 0.08], pChest: [0.34, 0.8, 0.1],
+  hub: [-0.34, 0.68, -0.08], gripL: [-0.47, 0.748, -0.132], gripR: [-0.21, 0.748, -0.132], wheelTop: [-0.34, 0.816, -0.163], airbagP: [0.34, 0.7, -0.45], dashTopD: [-0.34, 0.76, -0.55], dashTopP: [0.34, 0.76, -0.55],
+  beltTopD: [-0.7, 1.08, 0.4], beltLowD: [-0.1, 0.6, 0.28], beltTopP: [0.7, 1.08, 0.4], beltLowP: [0.1, 0.6, 0.28], gauge: [-0.34, 0.6, -0.41], screen: [0, 0.62, -0.41], mirror: [0, 1.15, -0.36], shifter: [0, 0.87, -0.28],
+  consoleTop: [0, 0.81, 0.1], windowD: [-0.78, 1.06, 0.0], windowP: [0.78, 1.06, 0.0], rHead: [0.42, 0.96, 0.98], rHip: [0.42, 0.53, 1.02], roadNear: [0, 0, -6], roadFar: [0, 0, -40], sign: [2.4, 2.0, -16] };
+const CAR_Q = { windshield: [[-0.72, 1.25, -0.37], [0.72, 1.25, -0.37], [0.74, 0.8, -0.9], [-0.74, 0.8, -0.9]], gauges: [[-0.51, 0.675, -0.405], [-0.17, 0.675, -0.405], [-0.17, 0.525, -0.405], [-0.51, 0.525, -0.405]],
+  screen: [[-0.1, 0.685, -0.405], [0.1, 0.685, -0.405], [0.1, 0.555, -0.405], [-0.1, 0.555, -0.405]], windowD: [[-0.76, 1.24, 0.4], [-0.76, 1.24, -0.75], [-0.76, 0.89, -0.75], [-0.76, 0.89, 0.4]] };
+const CAR_CAMS = {
+  d: { pos: [-0.34, 1.0, -2.6], look: [-0.34, 0.9, 0.1], fov: 30, layers: ['dash'], notes: 'DRIVER medium from the front, through the windshield: the driver (dHip) behind the wheel (layer dash = hood, cowl, A-pillars, dash, wheel, mirror; hands at gripL/gripR go UNDER it), the headrest + the rear window behind' },
+  s: { pos: [0.62, 1.0, 0.0], look: [-0.34, 0.86, -0.02], fov: 76, layers: ['console'], noP: 1, notes: 'DRIVER profile from the passenger seat (no passenger seat): he faces screen RIGHT (f 1) at the wheel (hands over the rim), the console (layer console) hides hip + thighs, his window + the road behind him, the windshield at the right' },
+};
+const carA = (o, c) => (K) => { const R = car(K, { ...o, noP: c.noP }), L = c.layers, add = [...R.B];
+  add.push(L.includes('dash') ? grp(K.THREE, 'dash', R.DASH) : grp(K.THREE, null, R.DASH)); add.push(L.includes('console') ? grp(K.THREE, 'console', R.CON) : grp(K.THREE, null, R.CON));
+  return { stage: carStage(o), layers: L, add, cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.95, exposure: o.out === 'night' ? 1.1 : 0.95, points: CAR_PTS, quads: CAR_Q, notes: `car ${o.out || 'road'}: ${c.notes}` }; };
+export const anglesCar = {};
+for (const [k, c] of Object.entries(CAR_CAMS)) for (const [sfx, o] of [['', {}], ['_night', { out: 'night' }]]) anglesCar['car_' + k + sfx] = carA(o, c);
+Object.assign(angles, anglesCar);
