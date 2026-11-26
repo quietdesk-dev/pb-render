@@ -1,5 +1,5 @@
 // kit/lib/boards202.js (builder 5, 2026-11-26): the s202 choking boards + props (kit/lib so cloud_sync.sh copies it). 1080x1920, u = s since the board started.
-//   chokeBoard   the neck X-ray: the steak plug in the WINDPIPE (in front of the gullet), air bounces off it both ways (from the lungs + from the mouth)
+//   chokeBoard   the neck + chest X-ray in side profile (builder 6): the windpipe from the mouth into ONE lung inside the ribcage, the steak plug in the windpipe, air bounces both ways; lobe() = a side-view lung
 //   phoneBoard   frame in frame: the call screen in his hand (911, connected timer, the operator's voice wave pulsing, HIS mic meter flat)
 //   raceBoard    a top-down town at dusk: the ambulance leaves the station, lights flashing, a 6 MIN tag rides on it, his house pulses far away
 //   usBoard      the lower 48 at night fills with small lights while a counter rolls to 6,000 (no label that repeats the caption)
@@ -19,39 +19,74 @@ export function steak(g, x, y, s = 1, rot = 0, o = {}) { g.save(); g.translate(x
   g.strokeStyle = 'rgba(40,14,8,0.85)'; g.lineWidth = 6; for (let i = -2; i <= 2; i++) { g.beginPath(); g.moveTo(-40 + i * 18, -22); g.lineTo(-10 + i * 18, 22); g.stroke(); }   // grill marks
   g.restore(); }
 
-// ---------------- the neck X-ray (mode 'block': air bounces both ways) ----------------
-const PIPE = [[648, 800], [652, 900], [656, 1040], [654, 1180], [650, 1290]], GUL = [[560, 780], [548, 940], [545, 1120], [548, 1320], [560, 1520]];
-export function chokeBoard(g, u, o = {}) { const shirt = o.shirt || '#F2C230', open = ss((u + 0.4) / 0.6), plugY = 905;
+// ---------------- the neck + chest X-ray (builder 6, 11-26: side profile, the windpipe into a lung INSIDE the ribcage; replaces the pink tube + two lobes that could misread) ----------------
+// o.at = [x, y] where the steak plug sits (screen px; default = the neck in shots 5/7). Everything is drawn relative to it. o.squeeze 0..1 squeezes the lung.
+const BONE = 'rgba(214,246,255,0.92)', PIPEC = '#DDF4FF';
+// one lung in side view: a pointed apex at -y, a concave base (the diaphragm), the bronchial tree + alveoli texture inside. Centered on the origin, w x h.
+export function lobe(g, w, h, sq = 0, o = {}) { g.save(); g.scale(1 - 0.18 * sq, 1 - 0.12 * sq);
+  const P = () => { g.beginPath(); g.moveTo(-0.06 * w, -0.5 * h); g.bezierCurveTo(0.2 * w, -0.5 * h, 0.5 * w, -0.16 * h, 0.5 * w, 0.18 * h); g.bezierCurveTo(0.5 * w, 0.42 * h, 0.42 * w, 0.5 * h, 0.3 * w, 0.5 * h);
+    g.quadraticCurveTo(0, 0.3 * h, -0.42 * w, 0.5 * h); g.bezierCurveTo(-0.54 * w, 0.28 * h, -0.5 * w, -0.2 * h, -0.06 * w, -0.5 * h); g.closePath(); };
+  P(); g.fillStyle = o.fill || 'rgba(236,96,140,0.62)'; g.fill(); g.lineWidth = o.lw || 7; g.strokeStyle = o.edge || 'rgba(255,190,215,0.95)'; g.stroke();
+  g.save(); P(); g.clip();
+  g.fillStyle = 'rgba(255,215,230,0.35)'; for (let i = 0; i < 70; i++) { g.beginPath(); g.arc((rnd(i + 3) - 0.5) * w, (rnd(i + 41) - 0.45) * h, (0.012 + 0.012 * rnd(i + 7)) * w, 0, 7); g.fill(); }   // alveoli
+  const br = (x, y, a, len, lw, d) => { const x1 = x + cos(a) * len, y1 = y + sin(a) * len; g.lineWidth = lw; g.beginPath(); g.moveTo(x, y); g.lineTo(x1, y1); g.stroke(); if (d > 0) { br(x1, y1, a - 0.42, len * 0.72, lw * 0.66, d - 1); br(x1, y1, a + 0.38, len * 0.7, lw * 0.66, d - 1); } };
+  g.strokeStyle = 'rgba(255,240,246,0.9)'; g.lineCap = 'round'; g.lineWidth = 0.05 * w; g.beginPath(); g.moveTo(0, -0.62 * h); g.lineTo(0, -0.12 * h); g.stroke();   // the main bronchus to the hilum
+  for (const a of [-1.3, -0.75, -0.25, 0.25, 0.75, 1.3]) br(0, -0.12 * h, PI / 2 + a, 0.17 * h, 0.03 * w, 3);
+  for (const a of [-0.55, 0.45]) br(0, -0.16 * h, -PI / 2 + a, 0.12 * h, 0.022 * w, 2);
+  g.restore(); g.restore(); }
+export function chokeBoard(g, u, o = {}) { const shirt = o.shirt || '#F2C230', [ax, ay] = o.at || [560, 880], sq = o.squeeze || 0;
   g.fillStyle = rad(g, 540, 900, 80, 1300, [[0, '#123E5A'], [0.6, '#0A1E34'], [1, '#050A14']]); g.fillRect(-200, -200, 1480, 2320);
   for (let i = 0; i < 30; i++) { g.fillStyle = `rgba(120,220,255,${0.12 + 0.12 * sin(u * 2 + i)})`; g.beginPath(); g.arc(rnd(i + 11) * 1080, rnd(i + 31) * 1900, 3, 0, 7); g.fill(); }
-  g.fillStyle = shirt; g.beginPath(); g.moveTo(120, 1920); g.lineTo(160, 1300); g.quadraticCurveTo(250, 1080, 430, 1040); g.lineTo(720, 1040); g.quadraticCurveTo(900, 1080, 950, 1300); g.lineTo(980, 1920); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = shade2(shirt); g.beginPath(); g.moveTo(430, 1040); g.quadraticCurveTo(575, 1140, 720, 1040); g.lineTo(700, 1090); g.quadraticCurveTo(575, 1180, 450, 1090); g.closePath(); g.fill();   // the hood
-  g.fillStyle = '#0E0E10'; g.beginPath(); g.moveTo(440, 1060); g.lineTo(450, 820); g.lineTo(680, 820); g.lineTo(700, 1060); g.closePath(); g.fill();
-  g.beginPath(); g.ellipse(540, 560, 300, 330, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(790, 660, 80, 90, 0, 0, 7); g.fill();
-  g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(690, 470, 46, 60, 0, 0, 7); g.fill(); g.fillStyle = '#111'; g.beginPath(); g.arc(700, 476, 16, 0, 7); g.fill();   // eyes wide
-  // the cutaway window: mouth, throat, the windpipe (front, ringed) + the gullet (behind), the lungs
-  g.save(); g.beginPath(); g.ellipse(620, 700 + 300 * (1 - open), 190 * open + 1, 240 * open + 1, 0.1, 0, 7); g.rect(400, 760, 520 * open, 1000); g.clip();
-  g.fillStyle = rad(g, 600, 820, 20, 700, [[0, '#F7B0A8'], [1, '#A84858']]); g.fillRect(300, 400, 700, 1600);
-  g.fillStyle = '#C24A5A'; g.beginPath(); g.ellipse(680, 735, 120, 36, 0.15, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
-  tube(g, GUL, 70, INK); tube(g, GUL, 56, '#8A3040');                                                  // the gullet (food pipe, behind)
-  const sq = o.squeeze || 0;
-  for (const [cx, sd] of [[520, -1], [780, 1]]) { g.fillStyle = '#F28AA0'; g.beginPath(); g.ellipse(cx, 1500, 150 * (1 - 0.15 * sq), 210 * (1 - 0.15 * sq), sd * 0.12, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
-    g.fillStyle = 'rgba(255,200,215,0.6)'; g.beginPath(); g.ellipse(cx - sd * 30, 1430, 60, 90, 0, 0, 7); g.fill(); }
-  tube(g, [[650, 1290], [600, 1370], [540, 1420]], 34, INK); tube(g, [[650, 1290], [700, 1370], [760, 1420]], 34, INK); tube(g, [[650, 1290], [600, 1370], [540, 1420]], 22, '#F7E6E0'); tube(g, [[650, 1290], [700, 1370], [760, 1420]], 22, '#F7E6E0');
-  tube(g, PIPE, 64, INK); tube(g, PIPE, 50, '#F7E6E0'); for (let i = 0; i < 9; i++) { const p = along(PIPE, 0.12 + i * 0.1); g.strokeStyle = 'rgba(200,120,130,0.8)'; g.lineWidth = 6; g.beginPath(); g.moveTo(p[0] - 24, p[1]); g.lineTo(p[0] + 24, p[1]); g.stroke(); }   // the windpipe rings
-  // air: up from the lungs + down from the mouth, both bounce off the plug (red flash on each hit)
-  let hit = 0; for (let i = 0; i < 7; i++) { const ph = fr(u * 1.1 + i / 7), b = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4, y = lerp(1280, plugY + 50, b); if (abs(ph - 0.6) < 0.05) hit = 1;
-    g.fillStyle = `rgba(225,250,255,${0.95 - 0.4 * (ph > 0.6)})`; g.beginPath(); g.ellipse(652 + 8 * sin(i * 3), y, 20, 14, 0, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 3; g.stroke(); }
-  for (let i = 0; i < 4; i++) { const ph = fr(u * 1.3 + i / 4 + 0.3), b = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4, x = lerp(880, 660, b), y = lerp(690, plugY - 60, b);
-    g.fillStyle = `rgba(225,250,255,${0.9 - 0.4 * (ph > 0.6)})`; g.beginPath(); g.ellipse(x, y, 20, 14, 0, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 3; g.stroke(); }
-  steak(g, 652, plugY, 0.62, PI / 2 + 0.1 * sin(u * 3));
+  g.save(); g.translate(ax - 592, ay - 870);
+  g.fillStyle = rad(g, 520, 560, 40, 620, [[0, '#8FE0F0'], [0.55, '#3A9DBA'], [1, 'rgba(18,62,90,0)']]); g.fillRect(-300, -300, 1700, 1600);   // the light box behind the head (the black profile separates)
+  // the body: shirt (side view, facing right), the neck, the head in profile
+  g.beginPath(); g.moveTo(450, 880); g.quadraticCurveTo(300, 900, 262, 1050); g.lineTo(225, 2100); g.lineTo(905, 2100); g.lineTo(890, 1250); g.quadraticCurveTo(885, 960, 690, 880); g.closePath();
+  g.fillStyle = shirt; g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = shade2(shirt); g.beginPath(); g.moveTo(450, 880); g.quadraticCurveTo(570, 930, 690, 880); g.lineTo(700, 920); g.quadraticCurveTo(570, 975, 440, 920); g.closePath(); g.fill();   // the collar
+  g.fillStyle = '#0E0E10'; g.beginPath(); g.moveTo(440, 690); g.lineTo(660, 690); g.lineTo(680, 900); g.lineTo(450, 900); g.closePath(); g.fill();
+  g.beginPath(); g.ellipse(500, 470, 290, 300, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(782, 515, 46, 58, 0.2, 0, 7); g.fill();   // head + nose
+  g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(655, 405, 44, 58, 0, 0, 7); g.fill(); g.fillStyle = '#111'; g.beginPath(); g.arc(676, 410, 17, 0, 7); g.fill();   // the eye, wide
+  g.strokeStyle = '#FFFFFF'; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.moveTo(600, 325); g.quadraticCurveTo(650, 300, 705, 318); g.stroke();   // the brow, up
+  // the X-ray window: the mouth + throat (a lens in the lower head), the neck, the chest (a rounded window inside the shirt)
+  const win = () => { g.beginPath(); g.arc(612, 680, 150, 0, 7); g.rect(452, 690, 222, 250); g.roundRect(320, 930, 560, 640, 60); };
+  g.save(); win(); g.clip();
+  g.fillStyle = 'rgba(6,28,56,0.9)'; g.fillRect(250, 500, 700, 1100);
+  g.strokeStyle = 'rgba(120,220,255,0.1)'; g.lineWidth = 2; for (let y = 520; y < 1600; y += 40) { g.beginPath(); g.moveTo(250, y); g.lineTo(950, y); g.stroke(); }
+  // spine (behind everything), the jaw
+  const spX = (y) => y < 900 ? 470 - (y - 600) * 0.03 : lerp(461, 350, cl((y - 900) / 500));
+  for (let y = 610; y < 1600; y += 50) { g.fillStyle = 'rgba(190,232,250,0.55)'; g.beginPath(); g.roundRect(spX(y) - 34, y, 68, 38, 12); g.fill(); }
+  g.strokeStyle = BONE; g.lineWidth = 20; g.lineCap = 'round'; g.beginPath(); g.moveTo(520, 560); g.quadraticCurveTo(560, 740, 760, 700); g.stroke();
+  // the lung, then the windpipe (pale, ringed) from the mouth down into it
+  g.save(); g.translate(600, 1250); lobe(g, 430, 560, sq); g.restore();
+  const AIR = [[748, 640], [690, 646], [632, 664], [602, 702], [593, 780], [592, 880], [592, 980], [594, 1062]];
+  g.fillStyle = '#4A1020'; g.beginPath(); g.moveTo(752, 620); g.quadraticCurveTo(660, 604, 606, 650); g.lineTo(592, 712); g.lineTo(620, 712); g.quadraticCurveTo(660, 690, 752, 672); g.closePath(); g.fill();   // the mouth cavity
+  g.fillStyle = '#D85A74'; g.beginPath(); g.ellipse(676, 684, 66, 22, -0.12, 0, 7); g.fill();   // the tongue
+  tube(g, AIR, 50, 'rgba(10,20,40,0.95)'); tube(g, AIR, 36, PIPEC);
+  g.strokeStyle = 'rgba(120,200,240,0.95)'; g.lineWidth = 6; for (let y = 790; y < 1060; y += 26) { g.beginPath(); g.moveTo(574, y); g.quadraticCurveTo(593, y + 7, 612, y); g.stroke(); }   // the windpipe rings
+  // the ribcage OVER the lung (the brightest shapes): 7 ribs from the spine to the breastbone, the breastbone, the collarbone
+  for (let i = 0; i < 7; i++) { const y0 = 985 + i * 70, x0 = spX(y0) + 26, y1 = y0 + 95 + i * 6; g.strokeStyle = 'rgba(10,20,40,0.6)'; g.lineWidth = 24; g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo(620, y0 - 70, 846, y1); g.stroke();
+    g.strokeStyle = BONE; g.lineWidth = 15; g.stroke(); }
+  g.strokeStyle = BONE; g.lineWidth = 26; g.beginPath(); g.moveTo(852, 1010); g.lineTo(846, 1420); g.stroke(); g.lineWidth = 22; g.beginPath(); g.moveTo(500, 960); g.quadraticCurveTo(680, 925, 848, 958); g.stroke();
+  // air: up from the lung + in from the mouth, both bounce off the steak plug (red flash on each hit)
+  const plugY = 870; let hit = 0;
+  for (let i = 0; i < 6; i++) { const ph = fr(u * 1.1 + i / 6), b = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4, y = lerp(1150, plugY + 44, b); if (abs(ph - 0.6) < 0.05) hit = 1;
+    g.fillStyle = `rgba(235,252,255,${0.95 - 0.4 * (ph > 0.6)})`; g.beginPath(); g.ellipse(593 + 5 * sin(i * 3), y, 13, 10, 0, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 3; g.stroke(); }
+  const IN = [[880, 640], ...AIR.slice(0, 5), [592, plugY - 44]];
+  for (let i = 0; i < 4; i++) { const ph = fr(u * 1.3 + i / 4 + 0.3), b = ph < 0.6 ? ph / 0.6 : 1 - (ph - 0.6) / 0.4, p = along(IN, b); if (abs(ph - 0.6) < 0.05) hit = 1;
+    g.fillStyle = `rgba(235,252,255,${0.9 - 0.4 * (ph > 0.6)})`; g.beginPath(); g.ellipse(p[0], p[1], 13, 10, 0, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 3; g.stroke(); }
+  g.fillStyle = 'rgba(10,20,40,0.95)'; g.beginPath(); g.ellipse(592, plugY, 36, 54, 0, 0, 7); g.fill();   // the windpipe stretched round the plug
+  steak(g, 592, plugY, 0.66, PI / 2 + 0.08 * sin(u * 3));
+  if (hit) glow(g, 592, plugY, 150, 'rgba(255,80,60,0.9)', 0.7);
+  const sy = 520 + fr(u * 0.6) * 1100; g.fillStyle = lin(g, 0, sy - 40, 0, sy + 4, [[0, 'rgba(120,230,255,0)'], [1, 'rgba(160,240,255,0.35)']]); g.fillRect(250, sy - 40, 700, 44);   // the scan line
   g.restore();
-  // big arrows: up + down, each turned back (no air in or out)
-  const k = ss((u - 0.3) / 0.4); if (k > 0) for (const [x, y0, y1, dir] of [[860, 1250, 1000, -1], [880, 520, 760, 1]]) { const a = k * (0.75 + 0.25 * sin(u * 6)), yy = lerp(y0, y1, k);
-    g.save(); g.globalAlpha = a; g.strokeStyle = INK; g.lineWidth = 26; g.beginPath(); g.moveTo(x, y0); g.lineTo(x, yy); g.stroke(); g.strokeStyle = '#7FE8FF'; g.lineWidth = 14; g.stroke();
-    g.fillStyle = '#FF4A4A'; g.beginPath(); g.arc(x, yy - dir * 6, 40, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); g.strokeStyle = '#FFF'; g.lineWidth = 9; g.beginPath(); g.moveTo(x - 18, yy - dir * 6 - 18); g.lineTo(x + 18, yy - dir * 6 + 18); g.moveTo(x + 18, yy - dir * 6 - 18); g.lineTo(x - 18, yy - dir * 6 + 18); g.stroke(); g.restore(); }
-  if (hit) glow(g, 652, plugY, 170, 'rgba(255,80,60,0.9)', 0.7);
-  grain(g, u); vig(g, 0.5, 460, 1200, 600, 900); }
+  g.strokeStyle = 'rgba(140,230,255,0.9)'; g.lineWidth = 5; win(); g.stroke();
+  g.fillStyle = '#2A0A12'; g.beginPath(); g.ellipse(758, 646, 22, 30, 0.1, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();   // the open mouth
+  g.restore();
+  // big arrows beside him: up (out) + down (in), each stopped (no air in or out)
+  const k = ss((u - 0.3) / 0.4), xx = min(1030, 975 + ax - 592); if (k > 0) for (const [y0, y1, dir] of [[ay + 380, ay + 140, -1], [ay - 380, ay - 140, 1]]) { const a = k * (0.75 + 0.25 * sin(u * 6)), yy = lerp(y0, y1, k);
+    g.save(); g.globalAlpha = a; g.strokeStyle = INK; g.lineWidth = 26; g.beginPath(); g.moveTo(xx, y0); g.lineTo(xx, yy); g.stroke(); g.strokeStyle = '#7FE8FF'; g.lineWidth = 14; g.stroke();
+    g.fillStyle = '#FF4A4A'; g.beginPath(); g.arc(xx, yy - dir * 6, 40, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); g.strokeStyle = '#FFF'; g.lineWidth = 9; g.beginPath(); g.moveTo(xx - 18, yy - dir * 6 - 18); g.lineTo(xx + 18, yy - dir * 6 + 18); g.moveTo(xx + 18, yy - dir * 6 - 18); g.lineTo(xx - 18, yy - dir * 6 + 18); g.stroke(); g.restore(); }
+  grain(g, u); vig(g, 0.45, 520, 1250, 560, 900); }
 const shade2 = (c) => { const n = parseInt(c.slice(1), 16), f = (v) => Math.round(v * 0.78).toString(16).padStart(2, '0'); return '#' + f(n >> 16) + f((n >> 8) & 255) + f(n & 255); };
 
 // ---------------- the call screen (frame in frame: a phone in his hand) ----------------
@@ -116,10 +151,10 @@ export function xraySlam(g, p, J, k, o = {}) { if (k <= 0) return; const H = J('
   g.beginPath(); g.arc(C[0], C[1], R, 0, 7); g.clip(); g.fillStyle = 'rgba(6,26,58,0.86)'; g.fillRect(C[0] - R, C[1] - R, 2 * R, 2 * R);
   for (let i = 0; i < 6; i++) { g.strokeStyle = 'rgba(120,220,255,0.12)'; g.lineWidth = 2; g.beginPath(); g.moveTo(C[0] - R, C[1] - R + i * R / 3); g.lineTo(C[0] + R, C[1] - R + i * R / 3); g.stroke(); }
   g.translate(H[0], H[1]); g.rotate(a);   // +x = up the torso (hip -> shoulder)
-  g.strokeStyle = 'rgba(200,240,255,0.55)'; g.lineWidth = 0.08 * r; for (let i = 0; i < 6; i++) { const x = L * (0.45 + i * 0.1); g.beginPath(); g.ellipse(x, 0, 0.12 * r, 0.62 * r, 0, -PI / 2, PI / 2); g.stroke(); }   // the ribs
-  for (const sd of [-1, 1]) { g.fillStyle = 'rgba(255,140,170,0.85)'; g.beginPath(); g.ellipse(L * 0.72, sd * 0.3 * r, L * 0.26 * (1 - 0.25 * d), 0.28 * r * (1 - 0.3 * d), 0, 0, 7); g.fill(); g.lineWidth = 0.05 * r; g.strokeStyle = INK; g.stroke(); }   // the lungs, squeezed on each slam
+  g.save(); g.translate(L * 0.72, 0); g.rotate(PI / 2); lobe(g, 0.72 * r, L * 0.5, d, { lw: 0.05 * r }); g.restore();   // ONE lung in side view (apex up the torso), squeezed on each slam
+  g.strokeStyle = 'rgba(214,246,255,0.9)'; g.lineWidth = 0.08 * r; for (let i = 0; i < 6; i++) { const x = L * (0.48 + i * 0.09); g.beginPath(); g.ellipse(x, 0, 0.12 * r, 0.5 * r, 0, -PI / 2, PI / 2); g.stroke(); }   // the ribs OVER the lung
   const top = [hypot(Hd[0] - H[0], Hd[1] - H[1]) - 0.5 * r, 0];
-  g.strokeStyle = INK; g.lineWidth = 0.26 * r; g.beginPath(); g.moveTo(L * 0.6, 0); g.lineTo(top[0], top[1] + 0.1 * r); g.stroke(); g.strokeStyle = '#F7E6E0'; g.lineWidth = 0.17 * r; g.stroke();   // the windpipe
+  g.strokeStyle = INK; g.lineWidth = 0.26 * r; g.beginPath(); g.moveTo(L * 0.95, 0); g.lineTo(top[0], top[1] + 0.1 * r); g.stroke(); g.strokeStyle = '#DDF4FF'; g.lineWidth = 0.17 * r; g.stroke();   // the windpipe
   if (d > 0.05) for (let i = 0; i < 4; i++) { const ph = fr(i / 4 + d * 0.8), x = lerp(L * 0.65, top[0] - 0.2 * r, ph); g.fillStyle = `rgba(230,252,255,${0.9 * d})`; g.beginPath(); g.ellipse(x, 0.1 * r, 0.12 * r, 0.08 * r, 0, 0, 7); g.fill(); }   // the air blast
   const sx = lerp(top[0] - 0.75 * r, top[0] - 0.4 * r, o.steakUp || 0); g.restore(); g.save(); g.globalAlpha = k; g.beginPath(); g.arc(C[0], C[1], R, 0, 7); g.clip();
   const sp = [H[0] + cos(a) * sx - sin(a) * 0.1 * r, H[1] + sin(a) * sx + cos(a) * 0.1 * r]; steak(g, sp[0], sp[1], 0.0042 * r, a);
