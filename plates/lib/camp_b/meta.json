@@ -1,0 +1,47 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "blanket"
+ ],
+ "cam": {
+  "pos": [
+   0.28,
+   0.92,
+   0.15
+  ],
+  "look": [
+   -0.02,
+   0.15,
+   -1.85
+  ],
+  "fov": 52
+ },
+ "focus": 1.95,
+ "points": {
+  "lieHead": [
+   850.3,
+   1346,
+   0.9098
+  ],
+  "lieChest": [
+   771.1,
+   1578.3,
+   0.8938
+  ],
+  "lantern": [
+   1427.1,
+   1330.6,
+   0.9059
+  ]
+ },
+ "ppm": {
+  "lieHead": 1507.7,
+  "lieChest": 1781.7,
+  "lantern": 1593.6
+ },
+ "quads": {},
+ "notes": "inside the tent: asleep in the sleeping bag (lieHead), lantern glow"
+}

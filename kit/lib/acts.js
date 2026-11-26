@@ -4,7 +4,7 @@
 //   popGum    {per, n, ex}      pops pieces of gum into the mouth one after another, chewing between (s194 "swallowed forty pieces")
 //   chewing   {ex}              hands at rest, the jaw chews (gum, a mint)
 //   bellyClutch {at, rock}      both hands fly to the belly, hunch forward, pain, a slow rock
-//   rubEye    {at, side}        a fist rubs one eye in small circles, the face squints (contacts)
+//   rubEye    {at, until, at2, side}  a fist rubs one eye in small circles, the face squints (contacts); until = hand down; at2 = rubs again
 //   sneeze    {at, held}        held = pinch nose + clamp mouth, the body jolts at `at` (the sneeze slams inside); else ah-ah-CHOO forward
 //   lieAwake  {ex, toss}        a head on the pillow, eyes wide open at the ceiling, slow blinks, a small toss (use with clipBelow like bedHead)
 //   yawn      {at}              a big yawn: the head tips back, the mouth opens wide, one hand covers it
@@ -57,10 +57,10 @@ A.bellyClutch = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.2, k 
   P.lean += 0.16 * kk + 0.04 * rock; P.head += 0.14 * kk - 0.04 * rock; const by = S[1] + lerp(62, 74, kk);
   reach(P, 'F', [S[0] + lerp(28, 22, kk), lerp(S[1] + 62, by, kk)], 1.1); reach(P, 'B', [S[0] + lerp(24, 14, kk), lerp(S[1] + 60, by + 6, kk)], 1.1); P.hF = P.hB = 'palm';
   P.ex = k > 0.3 ? 'pain' : o.ex || 'worried'; P.mouth = 0.3 * kk * (0.7 + 0.3 * sin(t * 7)); return P; };
-A.rubEye = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.15, k = clamp(p2p(t, at, 0.3, 0.12, 0.12), -0.3, 1.15), kk = clamp(k, 0, 1), side = o.side || 'F';
+A.rubEye = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.15, k0 = clamp(p2p(t, at, 0.3, 0.12, 0.12), -0.3, 1.15) * (o.until != null ? 1 - ss((t - o.until) / 0.35) : 1), k2 = o.at2 != null ? clamp(p2p(t, o.at2, 0.3, 0.12, 0.12), 0, 1.15) : 0, k = max(k0, k2), kk = clamp(k, 0, 1), side = o.side || 'F';   // until: the hand comes down; at2: rubs again
   P.head += 0.08 * kk; const H = headOf(P), c = kk * (t > at + 0.3 ? 1 : 0), E2 = [H[0] + 12 + 2.5 * cos(t * 14) * c, H[1] - 4 + 2.5 * sin(t * 14) * c], S = shoulderOf(P);
   reach(P, side, [lerp(S[0] + 26, E2[0], kk), lerp(S[1] + 62, E2[1], kk)], 1.6); P['h' + side] = 'fist'; restArm(P, side === 'F' ? 'B' : 'F', t, 1);
-  P.ex = kk > 0.4 ? 'pain' : o.ex || 'worried'; P.mouth = 0.15 * kk; return P; };
+  P.ex = kk > 0.4 ? 'pain' : exAt(o.exAt, t, o.ex || 'worried'); P.mouth = 0.15 * kk; return P; };
 A.sneeze = (t, o = {}) => { if (o.held) return A.pinch(t, { ...o, joltAt: o.at ?? 0.6, ahAt: o.ahAt ?? null });
   const P = base(t, 'idle2'), at = o.at ?? 0.9, ah = ss((t - at + 0.8) / 0.6) * (1 - ss((t - at) / 0.06)), hit = max(0, sin(clamp((t - at) / 0.4) * PI)), S = shoulderOf(P);
   P.head -= 0.38 * ah - 0.42 * hit; P.lean += -0.08 * ah + 0.24 * hit; P.mouth = 0.6 * ah + 0.8 * hit; P.ex = t < at ? 'scared' : t < at + 0.5 ? 'pain' : 'flat';

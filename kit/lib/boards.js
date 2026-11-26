@@ -472,3 +472,44 @@ export function sevenElevenBoard(g, u, o = {}) { const shirt = o.shirt || '#3A4A
   g.strokeStyle = '#FFF'; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath(); g.moveTo(-90, 190 + 6 * sin(u * 20)); g.lineTo(90, 190 - 6 * sin(u * 20)); g.stroke();   // a twitchy mouth line
   g.restore(); for (let i = 0; i < 6; i++) { const ph = fr(u * 1.2 + i / 6); g.strokeStyle = `rgba(255,255,255,${0.6 * (1 - ph)})`; g.lineWidth = 6; const a = -PI / 2 + (i - 2.5) * 0.4; g.beginPath(); g.moveTo(540 + cos(a) * (400 + 100 * ph), 860 + sin(a) * (400 + 100 * ph)); g.lineTo(540 + cos(a) * (450 + 130 * ph), 860 + sin(a) * (450 + 130 * ph)); g.stroke(); }   // buzz lines
   grain(g, u); vig(g, 0.55, 520, 1250); }
+
+// =============================================================== RISK (two sleepers side by side: lenses out vs lenses in; an honest bar from zero over each, 1 vs o.ratio; germs swarm the risky one) ===============================================================
+export function riskBoard(g, u, o = {}) { const ratio = o.ratio || 8, grow = ss((u - 0.3) / 1.2), CX = [300, 780];
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#0E1636'], [1, '#1A1030']]); g.fillRect(0, 0, 1080, 1920);
+  for (let i = 0; i < 60; i++) { g.fillStyle = `rgba(255,255,240,${0.3 * rnd(i)})`; g.fillRect(rnd(i + 1) * 1080, rnd(i + 2) * 700, 3, 3); }
+  // the bars (same zero line, honest): 1 unit vs ratio units
+  const base = 1120, H = 760 * grow, unit = H / ratio;
+  g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 6; g.beginPath(); g.moveTo(120, base); g.lineTo(960, base); g.stroke();
+  for (const [i, h, c1, c2] of [[0, unit, '#8AE8C0', '#3AA87A'], [1, H, '#FF8A6A', '#D8323C']]) { g.fillStyle = lin(g, 0, base - h, 0, base, [[0, c1], [1, c2]]); g.beginPath(); g.roundRect(CX[i] - 80, base - h, 160, h, [18, 18, 0, 0]); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke(); }
+  for (let k = 1; k < ratio && grow > 0.95; k++) { g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 3; g.beginPath(); g.moveTo(CX[1] - 80, base - k * unit); g.lineTo(CX[1] + 80, base - k * unit); g.stroke(); }   // the bar split into 8 equal steps
+  // the two sleepers on pillows (black heads, eyes shut), a lens glint on the right one, germs swarming it
+  for (let i = 0; i < 2; i++) { const x = CX[i], y = 1400 + 6 * sin(u * 2 + i); g.fillStyle = '#F2EEF8'; g.beginPath(); g.ellipse(x, y + 70, 170, 60, 0, 0, 7); g.fill(); g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(x, y, 110, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = 'rgba(255,255,255,0.6)'; g.stroke();
+    g.strokeStyle = '#FFF'; g.lineWidth = 7; for (const sd of [-1, 1]) { g.beginPath(); g.arc(x + sd * 40, y - 6, 20, 0.15 * PI, 0.85 * PI); g.stroke(); }
+    g.fillStyle = i ? '#C24E3A' : '#3F7FC4'; g.beginPath(); g.moveTo(x - 200, y + 70); g.quadraticCurveTo(x, y + 20, x + 200, y + 70); g.lineTo(x + 200, y + 260); g.lineTo(x - 200, y + 260); g.closePath(); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke(); }
+  { const x = CX[1] + 40, y = 1394; g.strokeStyle = `rgba(120,220,255,${0.6 + 0.4 * sin(u * 6)})`; g.lineWidth = 6; g.beginPath(); g.arc(x, y, 30, 0, 7); g.stroke(); glow(g, x, y, 60, 'rgba(120,220,255,0.8)', 0.5); }
+  const n = floor(2 + 14 * grow); for (let i = 0; i < n; i++) { const a = i * 2.4 + u * (i % 2 ? 1.4 : -1.1), r = 150 + 40 * sin(u * 3 + i), x = CX[1] + cos(a) * r, y = 1400 + sin(a) * r * 0.8; g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = '#8AD84A'; g.beginPath(); g.ellipse(0, 0, 18, 10, 0, 0, 7); g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(); g.restore(); }
+  { const a = u * 1.2, x = CX[0] + cos(a) * 150, y = 1400 + sin(a) * 120; g.fillStyle = '#8AD84A'; g.beginPath(); g.ellipse(x, y, 18, 10, a, 0, 7); g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(); }   // just one near the lens-free sleeper
+  grain(g, u); vig(g, 0.45, 560, 1300); }
+
+// =============================================================== DREAM (gag: asleep on a cloud, contacts glinting; his dream plays on a giant crisp HD screen above, ultra sharp) ===============================================================
+export function dreamBoard(g, u, o = {}) { const shirt = o.shirt || '#F28C28', on = ss((u - 0.2) / 0.4), sharp = ss((u - 0.6) / 0.6);
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#6A5AC8'], [0.6, '#B89AE8'], [1, '#F2C8E8']]); g.fillRect(0, 0, 1080, 1920);
+  for (let i = 0; i < 9; i++) { const x = fr(rnd(i) + u * 0.02 * (i % 3 + 1)) * 1300 - 110, y = 200 + i * 170, s = 0.6 + rnd(i + 2); g.fillStyle = 'rgba(255,255,255,0.55)'; g.beginPath(); g.ellipse(x, y, 160 * s, 50 * s, 0, 0, 7); g.ellipse(x + 80 * s, y - 30 * s, 90 * s, 50 * s, 0, 0, 7); g.fill(); }
+  // the giant screen: a frame, then a crisp scene snaps from blur to razor sharp (a sunny meadow + a deer), HD badge
+  g.save(); g.translate(540, 640); g.scale(0.7 + 0.3 * back(on, 1.4), 0.7 + 0.3 * back(on, 1.4)); g.fillStyle = '#16161A'; g.beginPath(); g.roundRect(-420, -280, 840, 520, 30); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+  g.save(); g.beginPath(); g.roundRect(-395, -255, 790, 470, 14); g.clip(); g.fillStyle = lin(g, 0, -255, 0, 215, [[0, '#6FC0F8'], [0.6, '#BFE8FF'], [0.61, '#6AC85A'], [1, '#3E9A3A']]); g.fillRect(-400, -260, 800, 480);
+  g.fillStyle = '#FFE14A'; g.beginPath(); g.arc(250, -160, 50, 0, 7); g.fill(); g.filter = `blur(${(1 - sharp) * 14}px)`;
+  for (let i = 0; i < 40; i++) { g.strokeStyle = '#2E7A2E'; g.lineWidth = 4; const x = -390 + i * 20; g.beginPath(); g.moveTo(x, 215); g.lineTo(x + 6 * sin(u * 3 + i), 160 + 20 * rnd(i)); g.stroke(); }
+  g.fillStyle = '#B8743A'; g.beginPath(); g.ellipse(-60, 60, 110, 60, 0, 0, 7); g.fill(); g.fillRect(-140, 90, 18, 110); g.fillRect(10, 90, 18, 110); g.beginPath(); g.ellipse(70, -10, 44, 36, 0, 0, 7); g.fill(); g.strokeStyle = '#6A4A2E'; g.lineWidth = 6; g.beginPath(); g.moveTo(70, -40); g.lineTo(50, -100); g.moveTo(80, -40); g.lineTo(110, -100); g.stroke();
+  g.filter = 'none'; g.restore();
+  if (sharp > 0.5) { g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(250, 140, 120, 64, 12); g.fill(); g.font = '900 46px "Arial Black", Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#D8323C'; g.fillText('HD', 310, 174); }
+  g.restore();
+  // a dream trail of bubbles from him up to the screen
+  for (let i = 0; i < 4; i++) { const k = fr(u * 0.8 + i / 4), x = lerp(560, 540, k), y = lerp(1300, 960, k); g.fillStyle = 'rgba(255,255,255,0.8)'; g.beginPath(); g.arc(x + 20 * sin(u * 3 + i), y, 14 + 22 * (i / 4), 0, 7); g.fill(); }
+  // HIM asleep on a cloud, contacts glinting
+  g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(540, 1600, 420, 120, 0, 0, 7); g.ellipse(360, 1540, 200, 100, 0, 0, 7); g.ellipse(720, 1550, 220, 100, 0, 0, 7); g.fill();
+  g.fillStyle = shirt; g.beginPath(); g.ellipse(600, 1500, 240, 80, 0, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(380, 1440, 110, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = 'rgba(255,255,255,0.6)'; g.stroke();
+  g.strokeStyle = '#FFF'; g.lineWidth = 7; for (const sd of [-1, 1]) { g.beginPath(); g.arc(380 + sd * 40, 1430, 20, 0.15 * PI, 0.85 * PI); g.stroke(); const gl = 0.5 + 0.5 * sin(u * 5 + sd); g.strokeStyle = `rgba(120,220,255,${0.6 + 0.4 * gl})`; g.beginPath(); g.arc(380 + sd * 40, 1424, 26, 0, 7); g.stroke(); g.strokeStyle = '#FFF'; }
+  g.strokeStyle = '#FFF'; g.lineWidth = 7; g.beginPath(); g.arc(380, 1490, 30, 0.2 * PI, 0.8 * PI); g.stroke();   // a happy sleeping smile
+  grain(g, u); vig(g, 0.25, 600, 1300); }
