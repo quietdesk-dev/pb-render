@@ -16,14 +16,14 @@ export default function spec() {
   // ===== A. FRAME 0 -> line 2: ONE continuous move at the contest table: tight on him lifting the glowing pepper (frame 0), the bite on "world",
   //       then a PULL-BACK REVEAL on "at an eating contest" (the banner, the timer, two calm contestants); line 3 he gags =====
   const dn = 'diner_a', hero = X.place(dn, 'head', 'guyG', 'eat', { prop: 'pepper', bites: 1 }, 0.25, 1), cL = X.place(dn, 'headL', 'contestL', 'calmWatch', {}, 0.23, 1), cR = X.place(dn, 'headR', 'contestR', 'calmWatch', {}, 0.23, -1);
-  const zH = X.headZ(hero, 420), tbl = pt(dn, 'tableTop')[1], EAT = { prop: 'pepper', bites: 1, gap: 1 }, eat0 = tWorld - 0.85;
+  const zH = X.headZ(hero, 420), tbl = pt(dn, 'tableTop')[1], tEat = w(1, 'eat'), eat0 = tEat - 0.85, EAT = { prop: 'pepper', bites: 2, gap: tWorld - tEat };   // a bite on "eat", the big bite on "world" (frame 0 = the pepper rising to his mouth)
   const mouthAt = (t) => { const H = X.jointAt(hero, t < tGag - 0.1 ? 'eat' : 'gag', t < tGag - 0.1 ? t - eat0 : t - (tGag - 0.1), t < tGag - 0.1 ? EAT : {}, 'Hd'); return [H[0] + 0.5 * hero.r, H[1] + 0.45 * hero.r]; };
   const camA = X.KC(0, [[0, hero.hx + 40, hero.hy + 0.9 * hero.r, zH * 1.25], [tWorld, hero.hx + 30, hero.hy + 1.0 * hero.r, zH * 1.32], [tContest - 0.2, hero.hx + 10, hero.hy + 1.4 * hero.r, zH * 1.2], [L0(3), hero.hx, hero.hy + 3.2 * hero.r, zH * 0.56],
     [tGag + 0.4, hero.hx, hero.hy + 2.2 * hero.r, zH * 0.8], [tBurn - 0.1, hero.hx + 10, hero.hy + 1.2 * hero.r, zH * 1.15], [tMouth, mouthAt(tMouth)[0], mouthAt(tMouth)[1], zH * 2.6]]);
   X.shot(dn, 0, tMouth, { label: 'A the contest: the bite, pull back, he gags, push into his mouth', cam: camA,
     people: [X.who('cL', cL, [[-1, 'calmWatch', { ph: 0.2, exAt: [[tGag, 'worried']] }]], { clipBelow: tbl - 2, z: 1 }), X.who('cR', cR, [[-1, 'calmWatch', { ph: 0.6, exAt: [[tGag + 0.2, 'shocked']] }]], { clipBelow: tbl - 2, z: 1 }),
-      X.who('hero', hero, [[-1, 'holdShow', { prop: 'pepper', at: 0.1, ex: 'determined', lookCam: 0 }], [eat0, 'eat', EAT], [tGag - 0.1, 'gag', { at: 0.15 }]], { clipBelow: tbl - 2, z: 3 })],
-    fore: [(g, tl, v, t) => { if (t > tWorld + 0.1) return; const h = t < eat0 ? X.jointAt(hero, 'holdShow', t + 1, { prop: 'pepper', at: 0.1 }, 'CF') : X.jointAt(hero, 'eat', t - eat0, EAT, 'CF'); glow(g, h[0], h[1], hero.r * 1.3, 'rgba(255,70,30,0.9)', 0.7 + 0.2 * sin(t * 9));
+      X.who('hero', hero, [[eat0, 'eat', EAT], [tGag - 0.1, 'gag', { at: 0.15 }]], { clipBelow: tbl - 2, z: 3 })],
+    fore: [(g, tl, v, t) => { if (t > tWorld + 0.1) return; const h = X.jointAt(hero, 'eat', t - eat0, EAT, 'CF'); glow(g, h[0], h[1], hero.r * 1.3, 'rgba(255,70,30,0.9)', 0.7 + 0.2 * sin(t * 9));
       g.save(); g.strokeStyle = 'rgba(255,150,80,0.6)'; g.lineWidth = 6; for (let i = 0; i < 3; i++) { const ph = (t * 1.4 + i / 3) % 1; g.beginPath(); g.moveTo(h[0] - 20 + i * 20, h[1] - 30 - 120 * ph); g.quadraticCurveTo(h[0] + 10 * sin(t * 6 + i), h[1] - 60 - 120 * ph, h[0] - 20 + i * 20, h[1] - 90 - 120 * ph); g.stroke(); } g.restore(); },
       layer(dn, 'mid', { after: (g, tl, v, t) => { const pl = pt(dn, 'plate'); glow(g, pl[0], pl[1] - 20, 160, 'rgba(255,90,40,0.7)', 0.5 + 0.2 * sin(t * 5)); timer(g, t); } })] });
   X.portal({ t0: tBurn - 0.1, t1: tMouth, at: (t) => X.scr(t, mouthAt(t)), fn: (t) => X.pic(B.throatBoard, t - (tBurn - 0.1), { mode: 'burn', shirt: SHIRT }) });
@@ -36,7 +36,7 @@ export default function spec() {
   const PAIN = (g, tl, v, t) => { if (t >= L0(6)) return; const day = Math.floor(1.5 * (t - tDays) / (L0(6) - tDays) * 2) + 1, p = 0.5 + 0.5 * sin(t * 9), c = neck(t), r = guy.r * (0.22 + 0.07 * day) * (1 + 0.15 * p);
     g.save(); g.globalAlpha = 0.35 + 0.15 * p; g.fillStyle = '#FF4A3A'; g.beginPath(); g.arc(c[0], c[1], r, 0, 7); g.fill(); g.restore(); for (let i = 0; i < 6; i++) { const a = i * PI / 3 + t; g.strokeStyle = 'rgba(255,90,60,0.8)'; g.lineWidth = 9; g.beginPath(); g.moveTo(c[0] + cos(a) * r * 1.2, c[1] + sin(a) * r * 1.2); g.lineTo(c[0] + cos(a) * r * (1.5 + 0.2 * p), c[1] + sin(a) * r * (1.5 + 0.2 * p)); g.stroke(); } };
   X.shot(rm, tDays, tEach, { label: 'C his room: days of neck pain (time-lapse), then the headache hits', cam: camC, so: { dark: (t) => (t < L0(6) ? cycle(t) : 1), flash: [tHit, tThunder] },
-    people: [X.who('guy', guy, [[tDays - 0.3, 'neckGrab', {}], [tHit - 0.25, 'handsHead', { ex: 'pain' }]], { clipBelow: chestY - 4 })],
+    people: [X.who('guy', guy, [[tDays - 0.3, 'neckGrab', {}]], { clipBelow: chestY - 4 })],
     fore: [PAIN, layer(rm, 'mid', { after: (g, tl, v, t) => { const k = t < L0(6) ? cycle(t) : 1; if (k > 0) { g.save(); g.globalAlpha = k; g.drawImage(PL['bed_adult_a_dark'].img.mid, 0, 0, PW, PH); g.restore(); } } })] });
   // ===== D. line 6 end + line 7: INSIDE his head: the brain storm, a thunderclap flash on "thunder", again on "seconds" and "back" =====
   X.portal({ t0: tHit + 0.1, t1: tEach, at: (t) => X.scr(t, [guy.hx, guy.hy - 0.2 * guy.r]), fn: (t) => X.pic(B.stormBoard, t - (tHit + 0.1)) });
