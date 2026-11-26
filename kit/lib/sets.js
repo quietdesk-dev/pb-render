@@ -485,7 +485,7 @@ function carBar(K, p0, p1, t, m) { const { THREE } = K, a = new THREE.Vector3(..
   if (d.length() > 1e-6) e.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); return e; }
 // the outside world: o.out = 'road' (day, default) | 'night' (streetlights); the road runs along z, the car in the right lane at x 0, the centre line at x -1.8
 // o.out = 'lot': parked in a sunny supermarket lot at noon (the hot-car titles): asphalt + white stalls, parked cars both sides, a store front ahead, light poles, a hot pale sky
-function carLot(K) { const { box, cyl, mat, ground } = K, B = [], r = rng(44);
+function carLot(K, o = {}) { const { box, cyl, mat, ground } = K, B = [], r = rng(44);
   { const f = ground(160, 200, '#ffffff'); f.material = mat('#ffffff', { map: K.canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#5A5E6E'; g.fillRect(0, 0, w, h); const q = rng(9);
       for (let i = 0; i < 1800; i++) { g.fillStyle = `rgba(${q() < 0.5 ? '0,0,0' : '255,255,255'},${0.07 * q()})`; g.fillRect(q() * w, q() * h, 2 + q() * 3, 2 + q() * 3); }
       g.fillStyle = '#F4F4EE'; for (let i = 0; i < 4; i++) g.fillRect(i * w / 4, 0, 6, h * 0.42); for (let i = 0; i < 4; i++) g.fillRect(i * w / 4, h * 0.58, 6, h * 0.42); }, [16, 20]) }); f.position.z = -40; B.push(f); }
@@ -500,8 +500,22 @@ function carLot(K) { const { box, cyl, mat, ground } = K, B = [], r = rng(44);
   for (const x of [-8, 8]) for (const z of [-5, -18]) B.push(cyl(0.12, 0.14, 9, mat('#9AA0AE'), x, 4.5, z), box(1.2, 0.2, 0.5, mat('#E8ECF2'), x, 9, z));
   for (const [x, z] of [[-14, -16], [14, -16], [-20, -4], [20, -6]]) B.push(cyl(0.18, 0.2, 2.6, mat('#6A4428'), x, 1.3, z), blob(K, 1.8, 1.5, 1.8, '#3FB24A', x, 3.4, z));
   B.push(box(0.9, 0.9, 0.6, mat('#C8CED8', { metalness: 0.5 }), 4.6, 0.6, -4.2));   // a shopping cart left in the lane
+  if (o.front) B.push(...carBehind(K, o));
   return B; }
-function carWorld(K, o = {}) { if (o.out === 'lot') return carLot(K); const { box, cyl, mat, ground } = K, B = [], nt = o.out === 'night', r = rng(31);
+// carBehind (builder 10, front views only): the close front cameras look back over the roof into the sky BEHIND the car, so it gets dressing at z > 0:
+// big tree crowns overhanging both verges, a signal mast arm across the road (heads facing us; red at night glows), power lines; in the lot: tall lamp posts + an island tree
+function carBehind(K, o) { const { box, cyl, mat } = K, B = [], nt = o.out === 'night', lot = o.out === 'lot';
+  const crown = (x, z, s, c, h) => B.push(blob(K, 2.2 * s, 1.3 * s, 2.0 * s, c, x, h, z), blob(K, 1.5 * s, 1.0 * s, 1.4 * s, shadeC(c, 0.12), x + 0.6 * Math.sign(-x || 1), h + 0.7 * s, z - 0.4), cyl(0.22 * s, 0.3 * s, h, mat('#5A3A24'), x + 1.4 * Math.sign(x || 1), h / 2, z));   // crowns low enough to sit in the sky gap over the roof
+  if (lot) { for (const [x, z] of [[-2.4, 7], [2.6, 12]]) B.push(cyl(0.12, 0.14, 9, mat('#9AA0AE'), x, 4.5, z), box(1.4, 0.22, 0.5, mat('#E8ECF2'), x, 9, z), box(1.2, 0.05, 0.4, emis(K, '#FFF6D8', 1.2), x, 8.88, z));
+    B.push(box(3.2, 0.25, 1.6, mat('#C8CCD6'), 0.6, 0.12, 16)); crown(0.6, 16, 1.1, '#3FB24A', 4.2); return B; }
+  const G = nt ? ['#1E5A3A', '#2A6A44'] : ['#2F9A3E', '#3FB24A'];
+  crown(2.4, 6, 0.9, G[0], 3.0); crown(-3.6, 9, 1.0, G[1], 3.4); crown(3.0, 17, 1.2, G[1], 4.4); crown(-4.4, 22, 1.2, G[0], 5.0);
+  B.push(cyl(0.13, 0.16, 4.8, mat('#5A6070'), 3.4, 2.4, 12), carBar(K, [3.4, 4.75, 12], [-2.6, 4.75, 12], 0.12, mat('#5A6070')));
+  for (const x of [1.4, -1.2]) { B.push(box(0.36, 0.95, 0.3, mat('#E8B820'), x, 4.15, 12), box(0.42, 1.05, 0.04, mat('#1C1E28'), x, 4.15, 11.84));
+    [['#FF3A2A', 4.45], ['#FFB020', 4.15], ['#2AE070', 3.85]].forEach(([c, y], i) => B.push(K.sphere(0.1, i === 0 ? emis(K, c, nt ? 3 : 1.6) : mat(shadeC(c, -0.45)), x, y, 11.8))); }
+  for (const y of [7.0, 7.25]) B.push(carBar(K, [4.6, y, 20], [-6.5, y + 0.3, 26], 0.025, mat('#2A2A30')));
+  return B; }
+function carWorld(K, o = {}) { if (o.out === 'lot') return carLot(K, o); const { box, cyl, mat, ground } = K, B = [], nt = o.out === 'night', r = rng(31);
   { const f = ground(160, 260, '#ffffff'); f.material = mat('#ffffff', { map: noiseTex(K, nt ? '#1E4A3A' : '#4FAE4A', 0.08, [40, 60], 4) }); f.position.z = -60; B.push(f); }
   const road = K.plane(7.2, 260, mat('#ffffff', { map: K.canvasTex(256, 512, (g, w, h) => { g.fillStyle = nt ? '#2A2C3A' : '#4A4E5E'; g.fillRect(0, 0, w, h); const q = rng(8);
     for (let i = 0; i < 1400; i++) { g.fillStyle = `rgba(${q() < 0.5 ? '0,0,0' : '255,255,255'},${0.06 * q()})`; g.fillRect(q() * w, q() * h, 2 + q() * 3, 2 + q() * 3); }
@@ -525,6 +539,7 @@ function carWorld(K, o = {}) { if (o.out === 'lot') return carLot(K); const { bo
   for (const [x, z, c] of [[-3.6, -34, '#F2C230'], [0, -48, '#D8302A']]) B.push(box(1.7, 0.7, 4.2, mat(c), x, 0.6, z), box(1.4, 0.5, 2.0, mat(shadeC(c, -0.2)), x, 1.15, z + 0.3), box(1.5, 0.12, 0.05, nt ? emis(K, x < 0 ? '#FFF4D0' : '#FF3A2A', 3) : mat('#2A2A30'), x, 0.72, z + (x < 0 ? -2.12 : 2.12)));
   if (nt) for (let i = 0; i < 8; i++) { const z = 12 - i * 16; B.push(cyl(0.07, 0.09, 6.5, mat('#4A4E5A'), 2.2, 3.25, z), box(1.0, 0.08, 0.1, mat('#4A4E5A'), 1.75, 6.5, z), box(0.5, 0.1, 0.25, emis(K, '#FFC070', 3), 1.3, 6.42, z));
     if (i < 4) B.push(light(K, 'point', '#FFB060', 9, [1.3, 6.2, z], { dist: 18 })); }
+  if (o.front) B.push(...carBehind(K, o));
   return B; }
 // the car: B = the cabin + body that sit BEHIND people, DASH = the front-view fore pieces (hood, cowl, A-pillars, roof edge, wipers, dash, wheel, mirror),
 // CON = the centre console (the profile fore: hides the driver's hip + thighs), the passenger seat is left out with o.noP (the profile camera sits there)
@@ -598,7 +613,7 @@ const CAR_CAMS = {
   // builder 10 (boss review of cart3): the front cameras moved CLOSER + a little higher (was d/p pos z -2.6 y 1.0 fov 30, w pos [0,1.08,-3.7] fov 34): the dash band went
   // from ~39-51% of the frame to ~22-25% with the head at the frame middle (frame cy = p.hy + 0.15 r); the grips now sit ABOVE the dash edge (fists on the rim, the rim drawn over them)
   d: { pos: [-0.34, 1.12, -1.6], look: [-0.34, 0.96, 0.1], fov: 44, front: 1, layers: ['dash'], notes: 'DRIVER medium from the front, through the windshield: the driver (dHip) behind the wheel (layer dash = hood, cowl, A-pillars, dash, wheel, mirror; hands at gripL/gripR go UNDER it), the headrest + the rear window behind' },
-  w: { pos: [0, 1.22, -1.4], look: [0, 1.08, 0.1], fov: 74, front: 1, layers: ['dash'], notes: 'WIDE front through the windshield: both front seats (dHip + pHip), the dash + wheel (layer dash), the back seat + rear window, the road behind; heads ~230 px (a <1.5 s establishing beat), frame the heads at y ~1040 (cy = p.hy - 80 / z)' },
+  w: { pos: [0, 1.22, -1.4], look: [0, 1.08, 0.1], fov: 74, front: 1, layers: ['dash'], notes: 'WIDE front through the windshield: both front seats (dHip + pHip), the dash + wheel (layer dash), the back seat + rear window, the road behind; heads ~230 px (a <1.5 s establishing beat), frame the heads at y ~1010 (cy = p.hy - 50 / z)' },
   p: { pos: [0.34, 1.12, -1.6], look: [0.34, 0.96, 0.1], fov: 44, front: 1, layers: ['dash'], notes: 'PASSENGER medium from the front: the passenger (pHip) behind the dash (layer dash; the passenger airbag door at airbagP), the driver cut at the frame edge' },
   ps: { pos: [-0.62, 1.0, 0.0], look: [0.34, 0.86, -0.02], fov: 76, layers: ['console'], noD: 1, notes: 'PASSENGER profile from the driver seat (no driver seat, no wheel): faces screen LEFT (f -1) to the windshield, the console hides hip + thighs, his window + the roadside behind (feet on the dash: dashTopP)' },
   v: { pos: [-0.34, 1.06, 0.15], look: [-0.34, 0.5, -3], fov: 76, layers: ['dash'], pov: 1, notes: 'DRIVER POV over the wheel: the back plate is the OUTSIDE ONLY (road, sign, cars ahead); the whole car (roof, pillars, dash, wheel, gauges, mirror) is layer dash, so a deer / water / ice / a crash goes BETWEEN. No person: an INSERT (<= 3 s) or draw hands on the wheel' },

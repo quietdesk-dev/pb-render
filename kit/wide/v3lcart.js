@@ -11,7 +11,7 @@ const local = (o, ts) => ({ ...o, ...(o.jolt ? { jolt: o.jolt.map((q) => q - ts)
 function row(ang, t0, t1, people, wide = false) { const ts = t0 - 0.5, fl = isProf(ang) ? 'console' : 'dash', fore = [], ppl = [];
   let main = null; for (const [id, kind, f, extra, bt, bl] of people) { const q0 = kind === 'drive' ? carDriver(X, ang, 'you', f, extra) : carRider(X, ang, 'jax', f, 'calmWatch', extra), o = local(q0.o, ts), q = { ...q0, o }; main = main || q.p; (SEATS_BY[ang] = SEATS_BY[ang] || []).push(carSeat(X, q));
     if (bt) fore.push(carBelt(X, ang, q, ts, bt, bl)); ppl.push(X.who(id, q.p, [[ts, q.act, o]])); }
-  fore.push(layer(ang, fl)); const p = main, z = X.headZ(p, wide ? 230 : 400), dx = isProf(ang) ? 0.9 * p.r * p.f : 0, cx = wide ? 810 : p.hx + dx, cy = wide ? p.hy - 80 / z : p.hy + (isProf(ang) ? 1.5 : 0.15) * p.r;   // builder 10: front mediums put the head at y ~930 (dash band ~24%), the wide at y ~1040
+  fore.push(layer(ang, fl)); const p = main, z = X.headZ(p, wide ? 230 : 400), dx = isProf(ang) ? 0.9 * p.r * p.f : 0, cx = wide ? 810 : p.hx + dx, cy = wide ? p.hy - 50 / z : p.hy + (isProf(ang) ? 1.5 : 0.15) * p.r;   // builder 10: front mediums put the head at y ~930 (dash band ~24%), the wide at y ~1040
   X.shot(ang, t0, t1, { label: `T ${ang}`, cam: X.KC(t0, [[t0, cx, cy, z], [t1, cx, cy - 0.1 * p.r, z * 1.04]]), people: ppl, fore }); }
 export default function spec() {
   // builder 10: the re-aimed FRONT plates (d / p / w x day / night / lot), the 5 untested plates (p_night, p_lot, ps_night) + the POV hands (car_v*, so.pov: holds > 3 s)

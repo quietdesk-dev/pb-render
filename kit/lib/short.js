@@ -144,7 +144,7 @@ export const carPovHands = (ang, o = {}) => (g, tl, v, t) => { const T = t - (o.
   const Rx = Math.abs(gr[0] - gl[0]) / 2 / Math.cos(PI / 6), Ry = 2 * (gl[1] - top[1]), cx = top[0], cy = top[1] + Ry, s = o.size || Rx * 0.5;
   const sh = (o.shake || 0) * s * 0.035, jl = (o.jolt || []).reduce((a, q) => { const u = t - q; return a + (u > 0 && u < 0.6 ? Math.sin(u / 0.6 * PI) * (1 - u / 0.6) : 0); }, 0);
   const sq = (o.grip || []).reduce((a, [q, k]) => (t >= q ? k : a), 0), sl = typeof o.slide === 'function' ? o.slide(t) : (o.slide || 0);
-  for (const side of [-1, 1]) { const A = PI / 2 - side * (0.62 + 0.08 * Math.sin(T * 0.9)) + sl, P = [cx + Rx * Math.cos(A) + sh * Math.sin(T * 37 + side), cy - Ry * Math.sin(A) + sh * Math.cos(T * 41) - jl * s * 0.5];
+  for (const side of [-1, 1]) { const A = PI / 2 - side * (0.5 + 0.06 * Math.sin(T * 0.9)) + sl, P = [cx + Rx * Math.cos(A) + sh * Math.sin(T * 37 + side), cy - Ry * Math.sin(A) + sh * Math.cos(T * 41) - jl * s * 0.5];
     const E = [P[0] + side * s * 1.45, P[1] + s * 2.6], wv = s * 0.78;   // the sleeve comes up from below the frame, outside the fist
     g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
     const dx = P[0] - E[0], dy = P[1] - E[1], L = Math.hypot(dx, dy), nx = -dy / L, ny = dx / L, W = [P[0] - dx / L * s * 0.42, P[1] - dy / L * s * 0.42];
