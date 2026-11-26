@@ -75,6 +75,7 @@ A.gag = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.15, k = clamp
   reach(P, 'B', [S[0] + 24, S[1] + lerp(60, 66, kk)], 1.1); P.hB = 'palm'; return P; };
 A.blank = (t, o = {}) => { const P = base(t, 'idle'); P.ex = o.ex || 'flat'; P.mouth = 0.18 + 0.05 * sin(t * 0.8); P.head = 0.06 + 0.05 * sin(t * 0.9); P.lean += 0.02 * sin(t * 0.6); P.lookCam = o.lookCam ?? 0.6; restArm(P, 'F', t); restArm(P, 'B', t, 1); return P; };
 A.calmWatch = (t, o = {}) => { const P = base(t, 'idle'), ph = o.ph || 0; P.head = 0.05 * sin((t * 0.55 + ph) * 2 * PI) - 0.02; P.lean += 0.015 * sin((t * 0.3 + ph) * 2 * PI);
+  if (o.doze) { const d = max(0, sin(t * 2.6)) ** 2; P.head += 0.32 * d; P.lean += 0.06 * d; }   // dozing off: the head drops and jerks back up
   P.ex = exAt(o.exAt, t, o.ex || 'curious'); P.mouth = o.talk ? 0.2 + 0.2 * max(0, sin(t * 7 + ph)) : 0; restArm(P, 'F', t, ph); restArm(P, 'B', t, ph + 1);
   if (o.arms === 'crossed') { const S = shoulderOf(P); reach(P, 'F', [S[0] + 22, S[1] + 40], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 44], 1.0); } return P; };
 A.docScope = (t, o = {}) => { const P = base(t, 'talk1'), at = o.at ?? 0.2, k = clamp(p2p(t, at, 0.35, 0.15, 0.1), -0.3, 1.15), kk = clamp(k, 0, 1), feed = kk * 5 * sin(max(0, t - at - 0.4) * 2 * PI * 0.9), S = shoulderOf(P);

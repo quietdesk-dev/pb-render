@@ -22,7 +22,7 @@ export default function spec() {
   const huA = X.place('camp_a_day', seatA, 'hunter', 'calmWatch', {}, 0.25, 1, { by: 'hip' }), huC = X.place('camp_c', seatC, 'hunter', 'rubEye', {}, 0.25, 1, { by: 'hip' }), zCA = X.headZ(huA, 380), zCC = X.headZ(huC, 400);
   const clipA = huA.belly[1] + 0.6 * huA.r, clipC = huC.belly[1] + 0.6 * huC.r;
   // 1. frame 0: dozing by the fire at night (camp side), the lenses still in (glints), zz; push INTO his eye on "Now"
-  const D1 = { ex: 'tired', ph: 0.2 }, eyeA = [huC.hx + 0.32 * huC.r, huC.hy - 0.12 * huC.r];
+  const D1 = { ex: 'tired', ph: 0.2, doze: 1 }, eyeA = [huC.hx + 0.32 * huC.r, huC.hy - 0.12 * huC.r];
   const tP = Math.max(tHole - 0.2, 3.1);   // a person on screen for the first 3 s (OPENING check); a new framing on "Now" (picture pace)
   X.whip(tNow, { zoom: 0.14 });
   X.shot('camp_c', 0, tP, { label: '1 dozing by the fire, lenses in; on Now a close-up', cam: X.KC(0, [[0, huC.hx + 40, huC.hy + 1.6 * huC.r, zCC * 0.95], [tNow - 0.12, huC.hx + 20, huC.hy + 1.0 * huC.r, zCC * 1.15], [tNow + 0.12, huC.hx + 0.2 * huC.r, huC.hy + 0.2 * huC.r, zCC * 1.9], [tP - 0.35, huC.hx + 0.25 * huC.r, huC.hy + 0.1 * huC.r, zCC * 2.0], [tP, eyeA[0], eyeA[1], zCC * 2.8]]),
