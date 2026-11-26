@@ -39,7 +39,7 @@ export default function spec() {
   X.shot('kitchen_w_night', tAnd, tWhy, { label: '3 almost died: light drop + push', so: { red: tAnd }, cam: X.KC(tAnd, [[tAnd, sWN.hx - 30, sWN.hy + 180, 1.06], [tAnd + 0.7, sWN.hx, sWN.hy + 1.4 * sWN.r, zWN], [tWhy, sWN.hx, sWN.hy + 1.3 * sWN.r, zWN * 1.05]]),
     people: [X.who('me', sWN, [[tAnd - 2, 'fadeOut', { seated: 1, at: 2.2 }]], { clipBelow: X.proj('kitchen_w_night', [0, 0.78, -1.03])[1] })], fore: [layer('kitchen_w_night', 'mid')] });
   // 4. Here's why: the fridge + clock, push onto the clock, the hands spin BACK
-  const ck = pt('kitchen_e', 'clock');
+  const ck = X.proj('kitchen_e', [1.0, 2.28, -2.6]);
   X.whip(tWhy, { dx: -140 });
   X.shot('kitchen_e', tWhy, tCough, { label: '4 here is why: the clock spins back', so: { spin: tWhy }, cam: X.KC(tWhy, [[tWhy, ck[0] - 220, ck[1] + 520, 1.0], [tCough, ck[0], ck[1] + 120, 1.9]]) });
   // 5. he tries to cough (the table again, closer)
@@ -66,7 +66,7 @@ export default function spec() {
   // 10. brain damage in four: he staggers up behind the key chair, the two timers race (HUD)
   X.whip(tBrain, { dx: -150 });
   const T10 = tBrain - 0.6, O10 = { at: 0.2, cough: [1.3] }, t10m = (tBrain + tBlue) / 2;
-  X.shot('kitchen_g', tBrain, tBlue, { label: '10 brain damage in four (the timers)', cam: X.KC(tBrain, [[tBrain, mG.hx + 0.6 * mG.r, mG.hy + 2.4 * mG.r, zG * 0.88], [t10m, mG.hx + 0.5 * mG.r, mG.hy + 2.1 * mG.r, zG * 0.95], [t10m + 0.4, mG.hx + 0.3 * mG.r, mG.hy + 1.5 * mG.r, zG * 1.12], [tBlue, mG.hx + 0.3 * mG.r, mG.hy + 1.4 * mG.r, zG * 1.16]]),
+  X.shot('kitchen_g', tBrain, tBlue, { label: '10 brain damage in four (the timers)', cam: X.KC(tBrain, [[tBrain, mG.hx + 0.6 * mG.r, mG.hy + 1.1 * mG.r, zG * 0.88], [t10m, mG.hx + 0.5 * mG.r, mG.hy + 1.0 * mG.r, zG * 0.95], [t10m + 0.4, mG.hx + 0.3 * mG.r, mG.hy + 0.8 * mG.r, zG * 1.12], [tBlue, mG.hx + 0.3 * mG.r, mG.hy + 0.7 * mG.r, zG * 1.16]]),
     people: [X.who('me', mG, [[T10, 'choke', O10]], { clipBelow: cbG })], fore: [chairFore('kitchen_g')] });
   X.over.push((g, t) => { if (t >= tBrain && t < tBlue) B2.timers(g, t - tBrain, { burnAt: 0.9 }); });
   // 11-12. his face turns blue (the cold night light), he starts to pass out (push to his face, the vignette closes)
@@ -78,28 +78,28 @@ export default function spec() {
     const r = g.createRadialGradient(540, 820, lerp(900, 360, v), 540, 820, lerp(1400, 900, v)); r.addColorStop(0, 'rgba(0,0,10,0)'); r.addColorStop(1, `rgba(0,0,10,${0.85 * v})`); g.fillStyle = r; g.fillRect(0, 0, 1080, 1920); });
   // 13. SLAM (hard cut on the punch, back to the warm light): he throws his stomach onto the chair back
   const S13 = tSlam - 0.5, SL13 = [tSlams - S13 + 0.05, tBack - S13 + 0.05], O13 = { slams: SL13 };
-  X.shot('kitchen_f', tSlam, tOnto, { label: '13 he slams his stomach', cam: X.KC(tSlam, [[tSlam, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.3 * mF.r, zF * 0.9], [tOnto, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.4 * mF.r, zF * 0.98]]),
+  X.shot('kitchen_f', tSlam, tOnto, { label: '13 he slams his stomach', cam: X.KC(tSlam, [[tSlam, mF.belly[0] + 2.3 * mF.r, mF.belly[1] - 0.9 * mF.r, zF * 0.9], [tOnto, mF.belly[0] + 2.3 * mF.r, mF.belly[1] - 1.0 * mF.r, zF * 0.98]]),
     people: [X.who('me', mF, [[S13, 'chairSlam', O13]], { clipBelow: cbF })], fore: [chairFore('kitchen_f')] });
   // 14. [cutaway] the body X-ray over the same framing: the push squeezes the lungs, an air blast shoves the steak up
   const JF = (t, n) => X.jointAt(mF, 'chairSlam', t - S13, O13, n);
-  X.shot('kitchen_f', tOnto, tOnce, { label: `14 [cutaway] how the chair helps`, cam: X.KC(tOnto, [[tOnto, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.4 * mF.r, zF * 0.98], [tOnce, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.7 * mF.r, zF * 1.15]]),
+  X.shot('kitchen_f', tOnto, tOnce, { label: `14 [cutaway] how the chair helps`, cam: X.KC(tOnto, [[tOnto, mF.belly[0] + 2.3 * mF.r, mF.belly[1] - 1.0 * mF.r, zF * 0.98], [tOnce, mF.belly[0] + 2.3 * mF.r, mF.belly[1] - 1.3 * mF.r, zF * 1.15]]),
     people: [X.who('me', mF, [[S13, 'chairSlam', O13]], { clipBelow: cbF })], fore: [chairFore('kitchen_f'), (g, tl, v, t) => { const d = slamD(SL13, t - S13); B2.xraySlam(g, mF, (n) => JF(t, n), ss((t - tOnto) / 0.3), { d, steakUp: 0.5 * d }); }] });
   // 15. Once. Nothing. (the other angle)
   const S15 = tOnce - 0.5, O15 = { slams: [0.55] };
   X.whip(tOnce, { dx: 130 });
-  X.shot('kitchen_g', tOnce, tTwice, { label: '15 once: nothing', cam: X.KC(tOnce, [[tOnce, mG.belly[0] + 1.25 * mG.r, mG.belly[1] - 0.4 * mG.r, zG * 0.92], [tTwice, mG.belly[0] + 1.25 * mG.r, mG.belly[1] - 0.5 * mG.r, zG * 1.0]]),
+  X.shot('kitchen_g', tOnce, tTwice, { label: '15 once: nothing', cam: X.KC(tOnce, [[tOnce, mG.belly[0] + 2.3 * mG.r, mG.belly[1] - 1.0 * mG.r, zG * 0.92], [tTwice, mG.belly[0] + 2.3 * mG.r, mG.belly[1] - 1.1 * mG.r, zG * 1.0]]),
     people: [X.who('me', mG, [[S15, 'chairSlam', O15]], { clipBelow: cbG })], fore: [chairFore('kitchen_g')] });
   // 16. Twice. Nothing. (closer, kitchen_f)
   const S16 = tTwice - 0.5, O16 = { slams: [0.55] };
   X.whip(tTwice, { dx: -130 });
-  X.shot('kitchen_f', tTwice, tThird, { label: '16 twice: nothing', cam: X.KC(tTwice, [[tTwice, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.6 * mF.r, zF * 1.15], [tThird, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.7 * mF.r, zF * 1.22]]),
+  X.shot('kitchen_f', tTwice, tThird, { label: '16 twice: nothing', cam: X.KC(tTwice, [[tTwice, mF.belly[0] + 2.3 * mF.r, mF.belly[1] - 1.2 * mF.r, zF * 1.15], [tThird, mF.belly[0] + 2.3 * mF.r, mF.belly[1] - 1.3 * mF.r, zF * 1.22]]),
     people: [X.who('me', mF, [[S16, 'chairSlam', O16]], { clipBelow: cbF })], fore: [chairFore('kitchen_f')] });
   // 17. the third slam: the steak SHOOTS out of his mouth, the camera follows it
   const S17 = tThird - 0.4, O17 = { slams: [tThirdW - S17] }, tOut = tThirdW + 0.12;
   const mouth = (t) => { const H = X.jointAt(mG, 'chairSlam', t - S17, O17, 'Hd'); return [H[0] + 0.85 * mG.r, H[1] + 0.3 * mG.r]; };
   const m0 = mouth(tOut), fl = (t) => { const u = max(0, t - tOut); return [m0[0] + 2200 * u, m0[1] - 900 * u + 1400 * u * u]; };
   X.whip(tThird, { dx: 130 });
-  X.shot('kitchen_g', tThird, tAcross, { label: '17 the third slam: the steak flies out', cam: X.KC(tThird, [[tThird, mG.belly[0] + 1.25 * mG.r, mG.belly[1] - 0.5 * mG.r, zG * 1.0], [tOut, mG.belly[0] + 1.25 * mG.r, mG.belly[1] - 0.6 * mG.r, zG * 1.08], [tAcross, fl(tAcross)[0], fl(tAcross)[1] + 200, zG * 0.95]]),
+  X.shot('kitchen_g', tThird, tAcross, { label: '17 the third slam: the steak flies out', cam: X.KC(tThird, [[tThird, mG.belly[0] + 2.3 * mG.r, mG.belly[1] - 1.1 * mG.r, zG * 1.0], [tOut, mG.belly[0] + 2.3 * mG.r, mG.belly[1] - 1.2 * mG.r, zG * 1.08], [tAcross, fl(tAcross)[0], fl(tAcross)[1] + 200, zG * 0.95]]),
     people: [X.who('me', mG, [[S17, 'chairSlam', O17]], { clipBelow: cbG })], fore: [chairFore('kitchen_g'), (g, tl, v, t) => { if (t < tOut) return; const p = fl(t), u = t - tOut; for (let i = 1; i < 5; i++) { const q = fl(t - i * 0.035); g.fillStyle = `rgba(255,255,255,${0.45 - i * 0.09})`; g.beginPath(); g.arc(q[0], q[1], 0.4 * mG.r - i * 6, 0, 7); g.fill(); } B2.steak(g, p[0], p[1], 0.0042 * mG.r * 1.3, u * 14);
       if (u < 0.25) glow(g, m0[0], m0[1], 1.5 * mG.r, 'rgba(255,240,170,0.9)', 1 - u / 0.25); }] });
   X.key(tOut, tAcross, 'steak', (t) => { const p = fl(t), s = 0.0042 * mG.r * 1.3 * 66; return [p[0] - s, p[1] - s, p[0] + s, p[1] + s]; });
@@ -119,7 +119,7 @@ export default function spec() {
   // ---------- living details ----------
   regPlate('kitchen_b', (g, tl, v, so, t) => { const l = X.proj('kitchen_b', [0.2, 2.1, -0.6]); glow(g, l[0], l[1], 380, 'rgba(255,220,150,0.6)', 0.55 + 0.05 * sin(t * 3)); });
   regPlate('kitchen_w_night', (g, tl, v, so, t) => { if (so.red != null) { const k = ss((t - so.red) / 0.25); g.save(); g.globalAlpha = 0.25 * k * (0.6 + 0.4 * sin(t * 9)); g.fillStyle = '#FF2A2A'; g.fillRect(0, 0, PW, PH); g.restore(); } });
-  regPlate('kitchen_e', (g, tl, v, so, t) => { const c = pt('kitchen_e', 'clock'), r = (pt('kitchen_e', 'clockR')[0] - c[0]) * 0.95; clockFace(g, c, r); const u = so.spin != null ? max(0, t - so.spin) : 0; clockHands(g, c, r, 19 * 60 + 12 - 600 * u * u); });
+  regPlate('kitchen_e', (g, tl, v, so, t) => { const c = ck, r = 0.19 * ck[2]; clockFace(g, c, r); const u = so.spin != null ? max(0, t - so.spin) : 0; clockHands(g, c, r, 19 * 60 + 12 - 600 * u * u); });
   for (const a of ['kitchen_w', 'kitchen_f', 'kitchen_g', 'kitchen_g_night']) regPlate(a);
   regPlate('kitchen_d', (g, tl, v, so, t) => { const m = pt('kitchen_d', 'mwClock'); glow(g, m[0], m[1], 60, 'rgba(80,255,140,0.8)', 0.7); });
   // ---------- captions + sound ----------
