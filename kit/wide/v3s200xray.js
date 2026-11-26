@@ -37,13 +37,13 @@ export function xray(g, pj, t, o = {}) {
   if (o.shell !== false) {
   g.save(); g.beginPath(); g.rect(-1e4, -1e4, sx + 1e4, 3e4); g.clip(); path(g, shell); g.clip();
   // the see-through shell: deep x-ray glass + a faint grid
-  g.fillStyle = 'rgba(6,26,44,0.86)'; g.fillRect(x0 - 10, y0 - 10, W + 20, y1 - y0 + 20);
+  g.fillStyle = o.heat === 'cool' ? 'rgba(6,26,44,0.5)' : 'rgba(6,26,44,0.86)'; g.fillRect(x0 - 10, y0 - 10, W + 20, y1 - y0 + 20);
   g.strokeStyle = 'rgba(120,220,255,0.12)'; g.lineWidth = 2; for (let x = x0 - (x0 % 40); x < x1; x += 40) { g.beginPath(); g.moveTo(x, y0); g.lineTo(x, y1); g.stroke(); } for (let y = y0 - (y0 % 40); y < y1; y += 40) { g.beginPath(); g.moveTo(x0, y); g.lineTo(x1, y); g.stroke(); }
   // the water volume: heat colours (hot = orange/red, cold = blue)
   const heat = o.heat || 'under', gr = heat === 'oneEnd' ? g.createLinearGradient(wx1, 0, wx0, 0) : g.createLinearGradient(0, wy1, 0, wy0);
   if (heat === 'oneEnd') { gr.addColorStop(0, 'rgba(255,90,40,0.9)'); gr.addColorStop(0.35, 'rgba(255,170,60,0.75)'); gr.addColorStop(0.65, 'rgba(80,170,255,0.7)'); gr.addColorStop(1, 'rgba(60,120,255,0.85)'); }
   else if (heat === 'mix') { const p = 0.5 + 0.5 * sin(t * 2); gr.addColorStop(0, `rgba(255,${150 + 20 * p},70,0.8)`); gr.addColorStop(1, 'rgba(255,190,110,0.7)'); }
-  else if (heat === 'cool') { gr.addColorStop(0, 'rgba(20,90,140,0.7)'); gr.addColorStop(1, 'rgba(60,160,210,0.55)'); }
+  else if (heat === 'cool') { gr.addColorStop(0, 'rgba(30,120,190,0.38)'); gr.addColorStop(1, 'rgba(80,190,240,0.3)'); }
   else { gr.addColorStop(0, 'rgba(255,80,30,0.95)'); gr.addColorStop(0.5, 'rgba(255,150,60,0.75)'); gr.addColorStop(1, 'rgba(110,190,255,0.7)'); }
   g.fillStyle = gr; path(g, water); g.fill();
   // the surface line (wavy) + rising heat shimmer
@@ -59,7 +59,7 @@ export function xray(g, pj, t, o = {}) {
   g.restore(); }
   // outside the shell (still inside the scan): the stove box glowing + the 2 heat pipes, the pump loop, the jets
   g.save(); g.beginPath(); g.rect(-1e4, -1e4, sx + 1e4, 3e4); g.clip();
-  if (fx > 0.5) { const sp = pj(STOVE); G.glow(g, sp[0], sp[1], 260 * (sp[2] / 1100), 'rgba(255,120,40,0.85)', cl((fx - 0.5) * 2)); if (fx > 0.95) G.fire(g, sp[0], sp[1] + 10, 1.1 * (sp[2] / 1100), t, 1, { spread: 0.8 }); }
+  if (fx > 0.5) { const sp = pj(STOVE); G.glow(g, sp[0], sp[1], 200 * (sp[2] / 1100), 'rgba(255,110,30,0.5)', cl((fx - 0.5) * 2)); if (fx > 0.95) G.fire(g, sp[0], sp[1] + 10, 1.1 * (sp[2] / 1100), t, 1, { spread: 0.8 }); }
   if (o.flowK) for (const [ya, dir] of [[TUB.base + 0.18, 1], [TUB.base + 0.58, -1]]) { const a = pj([STOVE[0] - 0.05, ya, TUB.z + 0.05]), b = pj([TUB.x + TUB.r * 0.2, ya, TUB.z + 0.05]); g.save(); g.globalAlpha = o.flowK; flow(g, dir > 0 ? [b, a] : [a, b], t, dir > 0 ? 'rgba(120,200,255,0.95)' : 'rgba(255,150,60,0.95)', 16); g.restore(); }
   if (o.pump) { const [px, , pz] = PUMP, a = [[px + 0.22, 1.0, pz], [px + 0.5, 0.9, pz - 0.05], [TUB.x - TUB.r - 0.25, 0.5, TUB.z + 0.25], [TUB.x - TUB.r + 0.02, 0.55, TUB.z + 0.2], [TUB.x + 0.1, 0.6, TUB.z + 0.1]].map(pj),
       b = [[TUB.x + 0.1, 0.95, TUB.z - 0.15], [TUB.x - TUB.r + 0.02, 1.0, TUB.z - 0.2], [TUB.x - TUB.r - 0.2, 0.9, TUB.z - 0.25], [px + 0.4, 0.4, pz - 0.35], [px + 0.1, 0.92, pz - 0.2]].map(pj);
@@ -71,7 +71,7 @@ export function xray(g, pj, t, o = {}) {
     flow(g, [blower, into, ...ring2.slice(3, 9)], t, 'rgba(230,250,255,0.95)', 12, 300, 38);
     // tiny nozzles + bubble streams toward her back
     const tj = pj(j); for (let i = 0; i < 5; i++) { const n = ring2[3 + i]; g.fillStyle = '#E8F6FF'; g.beginPath(); g.arc(n[0], n[1], 7, 0, 7); g.fill();
-      for (let b = 0; b < 6; b++) { const ph = (t * 1.8 + b / 6 + i * 0.13) % 1, x = lerp(n[0], tj[0] + (i - 2) * 18, ph), y = lerp(n[1], tj[1], ph) - 30 * sin(PI * ph); g.strokeStyle = `rgba(240,252,255,${(o.jets * (1 - ph * 0.6)).toFixed(3)})`; g.lineWidth = 3; g.beginPath(); g.arc(x, y, 4 + 8 * ph, 0, 7); g.stroke(); } }
+      for (let b = 0; b < 6; b++) { const ph = (t * 1.8 + b / 6 + i * 0.13) % 1, x = lerp(n[0], tj[0] + (i - 2) * 18, ph), y = lerp(n[1], tj[1], ph) - 30 * sin(PI * ph); g.strokeStyle = `rgba(240,252,255,${(o.jets * (1 - ph * 0.6)).toFixed(3)})`; g.lineWidth = 5; g.beginPath(); g.arc(x, y, 7 + 15 * ph, 0, 7); g.stroke(); g.fillStyle = `rgba(200,245,255,${(0.35 * o.jets * (1 - ph)).toFixed(3)})`; g.fill(); } }
     g.restore(); }
   g.restore();
   // the glowing x-ray outline of the shell + the scan line
