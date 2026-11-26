@@ -173,3 +173,7 @@ export const clinicScope = (X, q, t0 = 0, so = {}) => (g, tl, v, t) => { const {
   g.fillStyle = '#F4F8FC'; g.beginPath(); g.arc(A2[0] - 0.03 * r, A2[1] + 0.03 * r, 0.06 * r, 0, 7); g.fill(); g.restore(); };
 // clinicSeat(X, q): the engine SIT check wants a seat under a seated hip (the exam table pad / the stool are in the plate): regPlate(ang, () => seats.forEach((f) => f()))
 export const clinicSeat = (X, q) => carSeat(X, q);
+// standOn(X, ang, key, who, act, o, f, headM): a STANDING person with the FEET ON a named floor point (the rig-scale street_* sets: `<key>Feet` + `<key>Head`):
+//   placed by the head at <key>Head, then shifted so the back ankle (+ the sole) lands on <key>Feet. Returns p (use it like X.place).
+export const standOn = (X, ang, key, who, act = 'calmWatch', o = {}, f = 1, headM = 0.25) => { const p = X.place(ang, key + 'Head', who, act, o, headM, f), a = X.jointAt(p, act, 0, o, 'AB'), fl = pt(ang, key + 'Feet'), dy = fl[1] - a[1] - 0.12 * p.r;
+  p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };

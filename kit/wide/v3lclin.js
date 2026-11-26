@@ -8,13 +8,13 @@ const X = await S0('s202-choking-alone', ANG);
 const SEATS_BY = {};
 // one seated person: [id, who, kind, act, f, extra]; kind 'pat' | 'doc' (seated by hip)
 function person(ang, ts, [id, who, kind, act, f, extra = {}]) {
-  const o = { seated: 1, dangle: 1, ...extra }, p = X.place(ang, kind === 'pat' ? 'patHip' : 'docHip', who, act, o, 0.25, f, { by: 'hip' }), q = { p, act, o };
+  const o = { seated: 1, dangle: 1, ...(kind === 'pat' ? { swing: 0.05 } : {}), ...extra }, p = X.place(ang, kind === 'pat' ? 'patHip' : 'docHip', who, act, o, 0.25, f, { by: 'hip' }), q = { p, act, o };
   (SEATS_BY[ang] = SEATS_BY[ang] || []).push(clinicSeat(X, q));
   return { p, q, kind, ts, who: X.who(id, p, [[ts, act, o]]) }; }
 function row(ang, t0, t1, people, kind) { const ts = t0 - 0.5, Q = people.map((q) => person(ang, ts, q)), p = Q[0].p, mx = Q.reduce((a, q) => a + q.p.hx, 0) / Q.length, my = Q.reduce((a, q) => a + q.p.hy, 0) / Q.length;
   let z, cx, cy;
   if (kind === 'wide') { const d = Q.find((q) => q.kind === 'doc').p, x0 = pt(ang, 'roll')[0] - 40, x1 = d.hx + 1.3 * d.r; z = 1040 / (x1 - x0); cx = (x0 + x1) / 2; cy = my + 140 / z; }
-  else if (kind === 'two') { z = X.headZ(p, 270); cx = mx; cy = my + 1.0 * p.r; }
+  else if (kind === 'two') { const d = Q[1].p; z = X.headZ(p, 280); cx = (p.hx - p.r + d.hx + d.r) / 2; cy = my + 1.0 * p.r; }
   else if (kind === 'doc') { z = X.headZ(p, 330); cx = p.hx + 0.5 * p.r; cy = p.hy + 1.6 * p.r; }
   else { z = X.headZ(p, 320); cx = p.hx - 0.6 * p.r; cy = p.hy + 2.0 * p.r; }
   const fore = Q.filter((q) => q.kind === 'doc').map((q) => clinicScope(X, q.q, q.ts));

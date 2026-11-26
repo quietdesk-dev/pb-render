@@ -727,3 +727,62 @@ const clA = (o, c) => (K) => { const R = clinic(K, o); return { stage: clStage(o
 export const anglesClinic = {};
 for (const [k, c] of Object.entries(CL_CAMS)) for (const [sfx, o] of [['', {}], ['_b', { alt: 1 }]]) anglesClinic['clinic_' + k + sfx] = clA(o, c);
 Object.assign(angles, anglesClinic);
+
+// ================= ROAD / STREET OUTSIDE (builder 11, 2026-11-26; BUILD ORDER 4, 13 titles) =================
+// A RIG-SCALE suburban street: the car set's outside world (carWorld: road, double yellow, houses, trees, mailboxes, poles, SPEED LIMIT 45) is built in real metres
+// and wrapped in a group scaled ST_S = 0.5, so a STANDING rig (head-to-feet ~0.68 m, ~0.8 m tall) reads as an adult: a car roof lands at his shoulder, a mailbox at
+// his waist. People stand with their FEET ON THE SIDEWALK (place by head, then land the feet: short.js standOn). Added (also real metres, inside the same group):
+// our COBALT sedan parked at the right curb (the car set's paint), a yellow car further down, a zebra CROSSWALK + a corner signal with a pedestrian signal
+// (orange hand; o.walk = the white walking figure), a push button, a fire hydrant, a white picket fence + hedges along the yards, a trash can.
+// All named points / cameras below are in FINAL (scaled) metres. Variants: '' = day, '_night' (streetlights, glowing windows).
+const ST_S = 0.5;
+function sedanX(K, col, o = {}) { const { box, cyl, mat } = K, g = new K.THREE.Group(), glass = mat(o.night ? '#2A3A6A' : '#9ACFE8', { roughness: 0.2, metalness: 0.3 }), body = mat(col, { roughness: 0.35, metalness: 0.2 }), dk = mat(shadeC(col, -0.35)), blkM = mat('#1C1E28'), chromeM = mat('#E0E6EC', { metalness: 0.7, roughness: 0.25 });
+  g.add(box(1.8, 0.55, 4.6, body, 0, 0.62, 0), box(1.82, 0.12, 4.62, dk, 0, 0.36, 0), box(1.6, 0.06, 1.3, body, 0, 0.92, -1.55), box(1.6, 0.06, 0.9, body, 0, 0.92, 1.75));   // body, rocker, hood, trunk lid
+  const cab = box(1.56, 0.5, 2.3, body, 0, 1.17, 0.15); g.add(cab, box(1.5, 0.04, 2.0, body, 0, 1.43, 0.15));
+  { const ws = box(1.46, 0.04, 0.85, glass, 0, 1.15, -1.12); ws.rotation.x = -0.95; const rw = box(1.46, 0.04, 0.7, glass, 0, 1.15, 1.42); rw.rotation.x = 0.9; g.add(ws, rw); }
+  for (const s of [-1, 1]) { g.add(box(0.02, 0.36, 0.95, glass, s * 0.785, 1.18, -0.42), box(0.02, 0.36, 0.85, glass, s * 0.785, 1.18, 0.62), box(0.03, 0.4, 0.06, blkM, s * 0.79, 1.18, 0.12));   // windows + B pillar
+    g.add(box(0.02, 0.5, 0.012, dk, s * 0.905, 0.62, -0.25), box(0.02, 0.5, 0.012, dk, s * 0.905, 0.62, 0.95), box(0.03, 0.04, 0.16, chromeM, s * 0.915, 0.78, -0.05), box(0.03, 0.04, 0.16, chromeM, s * 0.915, 0.78, 1.15));   // door seams + handles
+    g.add(box(0.14, 0.1, 0.2, body, s * 0.98, 1.0, -0.75));   // mirrors
+    for (const z of [-1.45, 1.45]) { const w = cyl(0.34, 0.34, 0.24, blkM, s * 0.82, 0.34, z, 20); w.rotation.z = Math.PI / 2; const hb = cyl(0.17, 0.17, 0.25, chromeM, s * 0.83, 0.34, z, 16); hb.rotation.z = Math.PI / 2; g.add(w, hb); } }
+  g.add(box(1.4, 0.1, 0.05, chromeM, 0, 0.5, -2.31), box(0.36, 0.14, 0.04, emis(K, '#FFF6D8', o.night ? 2.2 : 0.6), -0.62, 0.72, -2.3), box(0.36, 0.14, 0.04, emis(K, '#FFF6D8', o.night ? 2.2 : 0.6), 0.62, 0.72, -2.3));   // grille, headlights
+  g.add(box(0.4, 0.12, 0.04, emis(K, '#FF2A2A', o.night ? 2.4 : 0.9), -0.62, 0.78, 2.31), box(0.4, 0.12, 0.04, emis(K, '#FF2A2A', o.night ? 2.4 : 0.9), 0.62, 0.78, 2.31), box(0.5, 0.14, 0.02, mat('#F4F0E0'), 0, 0.6, 2.32));   // tail lights + plate
+  return g; }
+function street(K, o = {}) { const { box, cyl, mat, THREE } = K, nt = o.out === 'night', R = [], r = rng(57);
+  R.push(...carWorld(K, { out: o.out }));
+  // the parked cars at the right curb (lane edge x 1.8): ours (cobalt, nose toward -z) + a yellow one down the block
+  { const a = sedanX(K, '#2456C8', { night: nt }); a.position.set(0.85, 0, -2.6); R.push(a); const b = sedanX(K, '#F2C230', { night: nt }); b.position.set(0.85, 0, -15); R.push(b); }
+  // the zebra CROSSWALK (z -9 .. -12) + white stop bars
+  for (let x = -5.0; x <= 1.4; x += 1.0) R.push(box(0.5, 0.012, 3.0, mat('#F4F4EE'), x, 0.012, -10.5));
+  R.push(box(3.4, 0.012, 0.35, mat('#F4F4EE'), 0.1, 0.012, -8.4));
+  // the corner SIGNAL (pole at the curb, a mast arm over the road, 3 heads) + the PEDESTRIAN signal (faces +z, down the sidewalk) + push button
+  const pole = mat('#4A5060'); R.push(cyl(0.12, 0.15, 5.2, pole, 2.3, 2.6, -8.9), carBar(K, [2.3, 5.0, -8.9], [-3.4, 5.0, -8.9], 0.1, pole));
+  for (const x of [-0.4, -3.0]) { R.push(box(0.4, 1.0, 0.32, mat('#E8B820'), x, 4.45, -8.9), box(0.46, 1.08, 0.04, mat('#1C1E28'), x, 4.45, -8.72));
+    [['#FF3A2A', 4.75], ['#FFB020', 4.45], ['#2AE070', 4.15]].forEach(([c, y], i) => R.push(K.sphere(0.11, i === (o.walk ? 2 : 0) ? emis(K, c, nt ? 3 : 1.8) : mat(shadeC(c, -0.45)), x, y, -8.7))); }
+  { const ped = K.canvasTex(200, 200, (g, w, h) => { g.fillStyle = '#121418'; g.fillRect(0, 0, w, h); g.fillStyle = o.walk ? '#F4F8FF' : '#FF8A1A'; g.strokeStyle = g.fillStyle; g.lineCap = 'round';
+      if (o.walk) { g.beginPath(); g.arc(100, 46, 16, 0, 7); g.fill(); g.lineWidth = 20; g.beginPath(); g.moveTo(100, 70); g.lineTo(96, 120); g.moveTo(96, 120); g.lineTo(72, 168); g.moveTo(96, 120); g.lineTo(124, 166); g.moveTo(100, 82); g.lineTo(70, 108); g.moveTo(100, 82); g.lineTo(128, 104); g.stroke(); }
+      else { g.beginPath(); g.roundRect(64, 80, 74, 86, 18); g.fill(); for (let i = 0; i < 4; i++) { g.beginPath(); g.roundRect(64 + i * 19, 28 + (i === 0 || i === 3 ? 14 : 0), 15, 70, 8); g.fill(); } g.beginPath(); g.roundRect(30, 96, 44, 18, 9); g.fill(); } });
+    R.push(box(0.5, 0.5, 0.36, mat('#E8B820'), 2.3, 2.9, -8.66), K.plane(0.4, 0.4, mat('#ffffff', { map: ped, emissive: new THREE.Color('#ffffff'), emissiveMap: ped, emissiveIntensity: nt ? 1.6 : 0.9 }), 2.3, 2.9, -8.475)); }
+  R.push(box(0.16, 0.26, 0.12, mat('#E8B820'), 2.3, 1.15, -8.74), cyl(0.045, 0.045, 0.03, mat('#2A2E3A'), 2.3, 1.17, -8.67).rotateX(Math.PI / 2));
+  // a fire hydrant, a green trash can, a white PICKET FENCE + hedges along the yards (x 4.95), a gate gap at each front walk
+  R.push(cyl(0.16, 0.18, 0.6, mat('#D8302A'), 2.4, 0.42, -5.2, 16), K.sphere(0.17, mat('#D8302A'), 2.4, 0.74, -5.2), cyl(0.06, 0.06, 0.42, mat('#F2C230'), 2.4, 0.5, -5.2, 10).rotateZ(Math.PI / 2), cyl(0.24, 0.24, 0.06, mat('#F2C230'), 2.4, 0.13, -5.2, 16));
+  R.push(cyl(0.3, 0.27, 1.0, mat('#2A8A4A'), 3.3, 0.62, 1.5, 18), cyl(0.32, 0.32, 0.06, mat('#1E6A38'), 3.3, 1.14, 1.5, 18));
+  const white = mat('#F7F4EC');
+  for (let z = 12; z > -40; z -= 0.22) { if (((z % 13) + 13) % 13 < 1.2) continue; R.push(box(0.04, 1.0, 0.12, white, 4.95, 0.62, z), K.cone(0.07, 0.12, white, 4.95, 1.18, z, 4)); }
+  for (const y of [0.4, 0.9]) R.push(box(0.04, 0.07, 52, white, 4.92, y + 0.12, -14));
+  for (let i = 0; i < 9; i++) { const z = 10 - i * 6 + r() * 2; R.push(blob(K, 0.6, 0.55, 1.5, ['#2F9A3E', '#3FB24A', '#248A48'][i % 3], 5.6, 0.65, z)); }
+  const G = new THREE.Group(); R.forEach((m) => G.add(m)); G.scale.setScalar(ST_S); return G; }
+const stStage = (o) => { const s = carStage(o); return { ...s, fog: [s.fog[0] * ST_S, s.fog[1] * ST_S], shadowSize: 4 }; };
+// points (FINAL metres = real x 0.5): xFeet = where a standing rig's feet go (on the sidewalk, top y 0.06), xHead = about where that head lands
+const ST_PTS = { carFeet: [1.15, 0.06, -2.8], carHead: [1.15, 0.74, -2.8], curbFeet: [1.08, 0.06, -4.1], curbHead: [1.08, 0.74, -4.1], walkFeet: [1.35, 0.06, -4.9], walkHead: [1.35, 0.74, -4.9],
+  farFeet: [1.4, 0.06, -3.0], farHead: [1.4, 0.74, -3.0], xwFeet: [-0.4, 0.006, -5.25], xwHead: [-0.4, 0.69, -5.25], carRoof: [0.43, 0.72, -1.25], carHood: [0.43, 0.47, -2.1], carDoor: [0.88, 0.4, -1.3],
+  pedSig: [1.15, 1.45, -4.24], button: [1.15, 0.58, -4.35], hydrant: [1.2, 0.3, -2.6], mailbox: [1.97, 0.54, -0.2], sign: [1.2, 1.0, -8], crosswalk: [-0.9, 0.006, -5.25], road: [-0.9, 0, -3], floor: [1.35, 0.06, -3] };
+const ST_CAMS = {
+  w: { pos: [1.5, 0.9, 2.6], look: [0.7, 0.5, -5.0], fov: 56, notes: 'WIDE on the sidewalk down the block: the cobalt car parked at the curb, the crosswalk + the corner signal ahead, the fence, houses, trees (stand people at carFeet / curbFeet: heads small, a short establishing beat)' },
+  a: { pos: [-0.75, 0.72, -2.95], look: [1.2, 0.48, -2.55], fov: 42, notes: 'BY THE CAR: from the road, abeam: a person standing on the sidewalk (carFeet, feet visible) just ahead of the parked cobalt car (its nose, headlight, hood at his right), the picket fence + hedges + a house behind' },
+  b: { pos: [-0.5, 0.62, -2.2], look: [1.15, 0.72, -4.3], fov: 46, notes: 'CROSSWALK curb: a person waiting at the curb (curbFeet, feet visible) beside the signal pole + the pedestrian signal (orange hand / WALK), the zebra stripes in front' },
+  c: { pos: [-0.9, 0.7, -4.9], look: [1.4, 0.62, -4.9], fov: 50, notes: 'SIDEWALK PROFILE from across the lane: a person walking / standing on the sidewalk (walkFeet), the fence + mailboxes + trees + houses behind; a walk crosses screen left-right along z' },
+};
+const stA = (o, c) => (K) => ({ stage: stStage(o), add: [street(K, o)], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: o.out === 'night' ? 1.0 : 0.9, points: ST_PTS, quads: {}, notes: `street ${o.out || 'day'}: ${c.notes}` });
+export const anglesStreet = {};
+for (const [k, c] of Object.entries(ST_CAMS)) for (const [sfx, o] of [['', {}], ['_night', { out: 'night' }]]) anglesStreet['street_' + k + sfx] = stA(o, c);
+Object.assign(angles, anglesStreet);
