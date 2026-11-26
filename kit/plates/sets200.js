@@ -113,9 +113,8 @@ const lakeA = (K) => { const W = world(K, {}); return A(K, W, { ...stage(), fog:
 // 2. YOU beside the tub's left side (a woodpile = mid hides his legs), the hose over the rim, the fire pit opening toward the camera-left
 const YA_CAM = { pos: [-0.3, 1.75, 1.0], look: [-0.7, 0.95, -1.4], fov: 50 }, YA_FIRE = -0.5;
 const yardA = (K) => { const W = world(K, { fire: 'under', hose: 1, fireFace: YA_FIRE }); const { box, mat } = K, pile = [];
-  for (let i = 0; i < 15; i++) { const row = Math.floor(i / 5), l = sh(K.cyl(0.085, 0.085, 0.62, mat('#ffffff', { map: woodTex(K, i % 2 ? '#7A5236' : '#8A6040') }), -1.12 + (i % 5) * 0.17 - (row % 2) * 0.08, 0.1 + row * 0.165, -0.72)); l.rotation.x = Math.PI / 2; pile.push(l); }
-  for (let i = 0; i < 6; i++) { const l = sh(K.cyl(0.085, 0.085, 0.62, mat('#ffffff', { map: woodTex(K, '#7A5236') }), -1.32 + i * 0.17, 0.6 + (i % 2) * 0.165, -0.72)); l.rotation.x = Math.PI / 2; pile.push(l); }
-  pile.push(sh(box(0.06, 0.95, 0.06, mat('#5A4030'), -1.5, 0.47, -0.72)), sh(box(0.06, 0.95, 0.06, mat('#5A4030'), -0.4, 0.47, -0.72)));
+  for (let row = 0; row < 6; row++) for (let i = 0; i < 4; i++) { const l = sh(K.cyl(0.062, 0.062, 0.42, mat('#ffffff', { map: woodTex(K, (i + row) % 2 ? '#7A5236' : '#8A6040') }), -1.25 + i * 0.13 + (row % 2) * 0.06, 0.066 + row * 0.122, -0.95)); l.rotation.x = Math.PI / 2; pile.push(l); }
+  pile.push(sh(box(0.04, 0.8, 0.04, mat('#5A4030'), -1.36, 0.4, -0.95)), sh(box(0.04, 0.8, 0.04, mat('#5A4030'), -0.77, 0.4, -0.95)));
   W.mid.push(...pile);
   return A(K, W, stage(), YA_CAM, { focus: 2.4, points: { you: [-1.05, 1.64, -1.25], hose: HOSE, rimC: [TUB.x, RIM, TUB.z], water: [TUB.x, TUB.water, TUB.z], fire: [TUB.x + Math.sin(YA_FIRE) * 0.86, 0.14, TUB.z + Math.cos(YA_FIRE) * 0.86], pileTop: [-1.0, 0.98, -0.72] }, notes: 'YOU beside the tub (woodpile mid hides his legs), hose over the rim, fire pit opening at `fire`' }); };
 // 3. close on the tub's back rim (she sits there in line 3, feet in the water); fire under (out of frame), split tub, 3D water
@@ -129,7 +128,8 @@ const yardB = (K) => { const fa = faceOf(YB_CAM.pos), W = world(K, { fire: 'box'
 // 5. night: YOU behind the pump crate (mid hides his legs), the pipes to the tub, the moon (2D)
 const YC_CAM = { pos: [PUMP[0] + 0.55, 1.55, PUMP[2] + 1.95], look: [PUMP[0] + 0.15, 1.25, PUMP[2] - 1.0], fov: 50 };
 const yardC = (K) => { const W = world(K, { sky: 'night', fire: 'box', pump: 1, split: 1, water: 1, face: faceOf(YC_CAM.pos) });
-  return A(K, W, stage({ night: 1 }), YC_CAM, { focus: 2.3, exposure: 1.1, points: { you: [PUMP[0] - 0.05, 1.62, PUMP[2] - 0.55], pump: PUMP, fan: [PUMP[0] + 0.14, PUMP[1], PUMP[2]], pipeIn: [TUB.x - TUB.r + 0.02, 0.55, TUB.z + 0.2] }, notes: 'night: YOU behind the pump crate, pipes to the tub' }); };
+  W.mid.push(sh(K.cyl(0.06, 0.07, 0.16, K.mat('#2B2F38'), PUMP[0] - 0.26, 0.96, PUMP[2] + 0.12, 12)), K.sphere(0.055, emis(K, '#FFD28A', 3.0), PUMP[0] - 0.26, 1.07, PUMP[2] + 0.12)); W.B.push(light(K, 'point', '#FFC070', 2.6, [PUMP[0] - 0.2, 1.25, PUMP[2] + 0.35], { dist: 4, shadow: true }), light(K, 'dir', '#9AB0FF', 0.9, [2, 6, 6], { at: [PUMP[0], 0.5, PUMP[2]] }));
+  return A(K, W, { ...stage({ night: 1 }), ambient: 1.35 }, YC_CAM, { focus: 2.3, exposure: 1.3, points: { you: [PUMP[0] - 0.05, 1.62, PUMP[2] - 0.55], pump: PUMP, fan: [PUMP[0] + 0.14, PUMP[1], PUMP[2]], pipeIn: [TUB.x - TUB.r + 0.02, 0.55, TUB.z + 0.2] }, notes: 'night: YOU behind the pump crate, pipes to the tub' }); };
 // 6. inside the house: the Dutch back door (bottom half closed = mid, hides her legs; top half open) frames her on the porch; night yard behind
 const DZ = 3.6;
 const doorA = (K) => { const { box, mat } = K, W = world(K, { sky: 'night', fire: 'box', split: 1, water: 1, face: faceOf([0, 1.5, DZ]) }), D = [], wallIn = mat('#ffffff', { map: noiseTex(K, '#6A5A6A', 0.05, [2, 2]) }), trim = mat('#E8E0D0'), leaf = mat('#ffffff', { map: woodTex(K, '#9A5A3A', [1, 2]) });
@@ -138,8 +138,8 @@ const doorA = (K) => { const { box, mat } = K, W = world(K, { sky: 'night', fire
   D.push(sh(box(0.94, 1.04, 0.05, leaf, 0, 0.56, DZ + 0.02)), sh(box(1.0, 0.06, 0.12, trim, 0, 1.1, DZ + 0.03)), sh(box(0.7, 0.04, 0.02, mat('#7A3E28'), 0, 0.82, DZ + 0.055)), sh(box(0.7, 0.04, 0.02, mat('#7A3E28'), 0, 0.32, DZ + 0.055)));
   const up = sh(box(0.94, 1.08, 0.05, leaf, -0.5, 1.66, DZ + 0.49)); up.rotation.y = -1.45; D.push(up);
   W.B.push(sh(box(3, 0.1, 3, mat('#ffffff', { map: woodTex(K, '#7A5A3A', [3, 3]) }), 0, 0.05, DZ + 1.5)), sh(box(2.6, 0.12, 2.2, mat('#ffffff', { map: woodTex(K, '#9A7A5A', [3, 1]) }), 0, 0.06, DZ - 1.1)),
-    sh(K.cyl(0.07, 0.09, 0.2, mat('#2B2F38'), 0.78, 2.05, DZ - 0.15, 12)), K.sphere(0.07, emis(K, '#FFE0A0', 3.2), 0.78, 1.93, DZ - 0.15),
-    light(K, 'point', '#FFD08A', 3.2, [0.7, 1.95, DZ - 0.45], { dist: 4, shadow: true }), light(K, 'point', '#FFB870', 1.4, [0, 2.2, DZ + 1.4], { dist: 3 }));
+    sh(K.cyl(0.07, 0.09, 0.2, mat('#2B2F38'), 0.78, 2.05, DZ - 0.15, 12)), K.sphere(0.07, emis(K, '#FFE0A0', 1.4), 0.78, 1.93, DZ - 0.15),
+    light(K, 'point', '#FFD08A', 2.4, [0.7, 1.95, DZ - 0.45], { dist: 4, shadow: true }), light(K, 'point', '#FFB870', 1.4, [0, 2.2, DZ + 1.4], { dist: 3 }));
   W.B.push(...W.mid); W.mid.length = 0; W.mid.push(...D);
   return A(K, W, { ...stage({ night: 1 }), fog: [7, 50] }, { pos: [0.06, 1.52, DZ + 3.0], look: [0, 1.36, DZ - 2.0], fov: 46 },
     { focus: 3.3, exposure: 1.05, points: { head: [0, 1.55, DZ - 0.35], chest: [0, 1.25, DZ - 0.35], doorTop: [0, 1.13, DZ], porchLamp: [0.78, 1.93, DZ - 0.15], tub: [TUB.x, 1.4, TUB.z], sky: [-2.5, 6, -30] }, notes: 'from inside: the Dutch door (bottom half closed) frames her on the porch at night' }); };
