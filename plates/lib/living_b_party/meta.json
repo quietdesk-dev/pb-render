@@ -1,0 +1,179 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "couch"
+ ],
+ "cam": {
+  "pos": [
+   -0.3,
+   0.86,
+   2.1
+  ],
+  "look": [
+   0.1,
+   0.72,
+   -1.12
+  ],
+  "fov": 40
+ },
+ "focus": 2.9229916181884614,
+ "points": {
+  "couchHip": [
+   464.5,
+   2169.3,
+   0.9294
+  ],
+  "couchHead": [
+   462.1,
+   1559.5,
+   0.9289
+  ],
+  "couchHip2": [
+   1086.4,
+   2151.9,
+   0.9307
+  ],
+  "couchHead2": [
+   1088.3,
+   1553.9,
+   0.9303
+  ],
+  "behindFeet": [
+   810,
+   2308,
+   0.9394
+  ],
+  "behindHead": [
+   810,
+   1305.9,
+   0.9387
+  ],
+  "armHip": [
+   2272.3,
+   2269.4,
+   0.9189
+  ],
+  "armHead": [
+   2283.5,
+   1570,
+   0.9183
+  ],
+  "standFeet": [
+   -129.2,
+   2826.2,
+   0.909
+  ],
+  "standHead": [
+   -144.8,
+   1324.5,
+   0.9074
+  ],
+  "floorFeet": [
+   908.4,
+   2925,
+   0.9031
+  ],
+  "floorHead": [
+   910.1,
+   1328.1,
+   0.9014
+  ],
+  "tableTop": [
+   833.9,
+   2275,
+   0.915
+  ],
+  "chips": [
+   623.2,
+   2248,
+   0.9144
+  ],
+  "remote": [
+   1075.2,
+   2248.5,
+   0.9166
+  ],
+  "soda": [
+   944.7,
+   2238.1,
+   0.9138
+  ],
+  "lamp": [
+   -325.6,
+   1296.2,
+   0.9324
+  ],
+  "window": [
+   1653.5,
+   1359.6,
+   0.9434
+  ],
+  "art": [
+   671.1,
+   1310.2,
+   0.9414
+  ],
+  "tv": [
+   1220.1,
+   2337.6,
+   0.8505
+  ],
+  "clock": [
+   2855.5,
+   948,
+   0.9193
+  ],
+  "clockR": [
+   2945.3,
+   936.6,
+   0.9164
+  ],
+  "gallery": [
+   2854.9,
+   1396,
+   0.9204
+  ],
+  "tank": [
+   -248.3,
+   2340.8,
+   0.9184
+  ],
+  "floor": [
+   813,
+   2657.4,
+   0.9189
+  ]
+ },
+ "ppm": {
+  "couchHip": 1414.1,
+  "couchHead": 1433.3,
+  "couchHip2": 1386.7,
+  "couchHead2": 1405.2,
+  "behindFeet": 1210,
+  "behindHead": 1237,
+  "armHip": 1624.3,
+  "armHead": 1649.6,
+  "standFeet": 1815.5,
+  "standHead": 1877,
+  "floorFeet": 1931,
+  "floorHead": 2000.8,
+  "tableTop": 1703.1,
+  "chips": 1715.7,
+  "remote": 1672.2,
+  "soda": 1728.9,
+  "lamp": 1366,
+  "window": 1141.4,
+  "art": 1182.8,
+  "tv": 3031,
+  "clock": 1641.2,
+  "clockR": 1700.6,
+  "gallery": 1610.3,
+  "tank": 1633.5,
+  "floor": 1618.1
+ },
+ "quads": {},
+ "notes": "living room party: BEHIND THE COUCH: standing behind the couch back (behindFeet; layer couch = back + arms hide him below the hip), the print + window + side-table lamp behind"
+}

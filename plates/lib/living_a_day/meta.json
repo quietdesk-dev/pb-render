@@ -1,0 +1,179 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "table"
+ ],
+ "cam": {
+  "pos": [
+   0.1,
+   0.5,
+   2
+  ],
+  "look": [
+   -0.12,
+   0.44,
+   -0.75
+  ],
+  "fov": 40
+ },
+ "focus": 2.483494513784961,
+ "points": {
+  "couchHip": [
+   688.2,
+   1761.2,
+   0.9269
+  ],
+  "couchHead": [
+   687.8,
+   1127.7,
+   0.9266
+  ],
+  "couchHip2": [
+   1347.6,
+   1766.7,
+   0.9259
+  ],
+  "couchHead2": [
+   1349.5,
+   1124.7,
+   0.9256
+  ],
+  "behindFeet": [
+   1125.5,
+   1988.1,
+   0.9363
+  ],
+  "behindHead": [
+   1127.3,
+   933,
+   0.9359
+  ],
+  "armHip": [
+   2613.4,
+   1836,
+   0.9067
+  ],
+  "armHead": [
+   2621.4,
+   1028,
+   0.9063
+  ],
+  "standFeet": [
+   -71.9,
+   2271.9,
+   0.9076
+  ],
+  "standHead": [
+   -79.3,
+   743,
+   0.9068
+  ],
+  "floorFeet": [
+   917.2,
+   2388.6,
+   0.8958
+  ],
+  "floorHead": [
+   918.3,
+   664.6,
+   0.8948
+  ],
+  "tableTop": [
+   945.9,
+   1775.6,
+   0.9097
+  ],
+  "chips": [
+   722.8,
+   1738.1,
+   0.9101
+  ],
+  "remote": [
+   1215.3,
+   1764.2,
+   0.9102
+  ],
+  "soda": [
+   1052.4,
+   1729.5,
+   0.9078
+  ],
+  "lamp": [
+   -39.1,
+   902,
+   0.9332
+  ],
+  "window": [
+   2085.2,
+   1008.9,
+   0.9381
+  ],
+  "art": [
+   1005.9,
+   960.6,
+   0.9392
+  ],
+  "tv": [
+   795,
+   1354,
+   0.8333
+  ],
+  "clock": [
+   3353.5,
+   292.1,
+   0.9046
+  ],
+  "clockR": [
+   3447.7,
+   247.2,
+   0.9005
+  ],
+  "gallery": [
+   3364.4,
+   829.2,
+   0.9057
+  ],
+  "tank": [
+   -97.7,
+   1841.9,
+   0.9182
+  ],
+  "floor": [
+   953.3,
+   2210.2,
+   0.9138
+  ]
+ },
+ "ppm": {
+  "couchHip": 1462.9,
+  "couchHead": 1473.2,
+  "couchHip2": 1482.6,
+  "couchHead2": 1493.1,
+  "behindFeet": 1272.7,
+  "behindHead": 1287.7,
+  "armHip": 1868.3,
+  "armHead": 1885,
+  "standFeet": 1845.3,
+  "standHead": 1876.7,
+  "floorFeet": 2081.2,
+  "floorHead": 2121.4,
+  "tableTop": 1807.9,
+  "chips": 1800.5,
+  "remote": 1797.4,
+  "soda": 1846.7,
+  "lamp": 1342.2,
+  "window": 1243.3,
+  "art": 1221,
+  "tv": 3367.5,
+  "clock": 1927.5,
+  "clockR": 2010.4,
+  "gallery": 1899.4,
+  "tank": 1636.7,
+  "floor": 1720.6
+ },
+ "quads": {},
+ "notes": "living room day: COUCH: seated on the coral couch (couchHip, or couchHip2 for a 2nd person) behind the coffee table (layer table: chips, soda, remote), the print + floor lamp behind"
+}
