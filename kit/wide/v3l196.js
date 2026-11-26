@@ -49,7 +49,7 @@ export default function spec() {
   const redEye = (eyeFn, t0) => (g, tl, v, t) => { const e = eyeFn(t), r = huC.r, red = ss((t - t0) / 0.4); g.save(); g.globalAlpha = 0.55 * red; g.fillStyle = '#FF3A3A'; g.beginPath(); g.ellipse(e[0], e[1], 0.26 * r, 0.2 * r, 0, 0, 7); g.fill(); g.restore(); glow(g, e[0], e[1], 0.5 * r, 'rgba(255,60,60,0.7)', 0.6 * red);
     for (let i = 0; i < 3; i++) { const ph = (t * 0.9 + i / 3) % 1; g.fillStyle = 'rgba(160,220,255,0.9)'; g.beginPath(); g.ellipse(e[0] + 0.05 * r, e[1] + 0.2 * r + ph * 0.9 * r, 0.05 * r, 0.08 * r, 0, 0, 7); g.fill(); } };
   X.whip(tRed, { zoom: 0.16 });
-  X.shot('camp_c_day', tRed, tEven, { label: '6 the eye turns red, waters', cam: X.KC(tRed, [[tRed, e6(tRed)[0] - 0.5 * huC.r, e6(tRed)[1] + 0.6 * huC.r, zCC * 1.8], [tEven, e6(tEven)[0] - 0.4 * huC.r, e6(tEven)[1] + 0.5 * huC.r, zCC * 1.95]]),
+  X.shot('camp_c_day', tRed, tEven, { label: '6 the eye turns red, waters', cam: X.KC(tRed, [[tRed, e6(tRed)[0] - 0.5 * huC.r, e6(tRed)[1] + 0.6 * huC.r, zCC * 1.3], [tEven, e6(tEven)[0] - 0.4 * huC.r, e6(tEven)[1] + 0.5 * huC.r, zCC * 1.42]]),
     people: [X.who('hu', huC, [[C6, 'rubEye', O6]], { clipBelow: clipC })], fore: [redEye(e6, tRed), layer('camp_c_day', 'mid')] });
   // 7. camp wide: the sun flares, he recoils
   X.whip(tEven, { dx: 130 });
@@ -88,7 +88,7 @@ export default function spec() {
   X.board(B.eyeBoard, tFor, tRisk, { o: { mode: 'lens' }, label: '14 a donor front', bg: '#1E0E18', push: 1.1 });
   X.whip(tRisk, { dx: 130 });
   // 15. "Sleeping in contact lenses makes eye infections": back in the tent, asleep, germs swarm round the glinting lens (a person picture)
-  X.shot(tb, tRisk, tUp, { label: '15 asleep in lenses, germs gather', cam: X.KC(tRisk, [[tRisk, me.hx - 0.1 * me.r, me.hy + 0.1 * me.r, zA * 1.25], [tUp, me.hx - 0.2 * me.r, me.hy, zA * 1.4]]),
+  X.shot(tb, tRisk, tUp, { label: '15 asleep in lenses, germs gather', cam: X.KC(tRisk, [[tRisk, me.hx - 0.1 * me.r, me.hy + 0.1 * me.r, zA * 1.0], [tUp, me.hx - 0.2 * me.r, me.hy, zA * 1.12]]),
     people: [X.who('me', me, [[tRisk - 1, 'bedHead', { ex: 'tired', lookAt: [[0, 0]], shake: [[0, 99, 0.2]], shakeEx: 'tired' }]], { clipBelow: me.hy + me.r * 0.95 })],
     fore: [glint(me), (g, tl, v, t) => { const n = 3 + Math.floor(9 * cl((t - tRisk) / 1.6)); for (let i = 0; i < n; i++) { const a = i * 2.4 + t * (i % 2 ? 1.6 : -1.2), rr = me.r * (0.75 + 0.2 * sin(t * 3 + i)), x = me.hx - 0.3 * me.r + cos(a) * rr, y = me.hy - 0.1 * me.r + sin(a) * rr * 0.8; g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = '#8AD84A'; g.beginPath(); g.ellipse(0, 0, 0.14 * me.r, 0.08 * me.r, 0, 0, 7); g.fill(); g.lineWidth = 3; g.strokeStyle = B.INK; g.stroke(); g.restore(); } },
       (g, tl, v, t) => { g.save(); g.beginPath(); g.rect(-1e5, me.hy + 0.75 * me.r, 2e5, 1e5); g.clip(); layer(tb, 'blanket')(g, tl, v, t); g.restore(); }] });

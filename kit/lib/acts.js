@@ -23,6 +23,7 @@ const { sin, cos, max, min, PI, abs } = Math, A = ACTIONS;
 const cl = (x) => clamp(x), ss = (x) => { const u = clamp(x); return u * u * u * (u * (u * 6 - 15) + 10); };
 const base = (t, clip = 'idle') => { const p = sampleClip(clip, t) || { rx: 0, ry: -98, lean: 0, head: 0, aF: [0.05, 0.35, 0], aB: [-0.05, 0.3, 0], lF: [0.05, -0.05, 0], lB: [-0.05, -0.08, 0] };
   return { ...p, hF: 'open', hB: 'open', ex: 'neutral', look: 0, mouth: 0, hold: {}, back: [], front: [], grips: [], targets: [], dx: 0 }; };
+const baseS = (t, o, clip = 'idle') => (o && o.seated ? A.seated(t, { furn: false }) : base(t, clip));   // o.seated: the same act sitting (on a bed edge / a log / a seat in the plate)
 const restArm = (P, side, t, k = 0) => { P['a' + side] = [0.06 + 0.04 * sin(t * 1.3 + k), 0.32 + 0.05 * sin(t * 1.3 + k + 0.5), 0.1]; };
 const exAt = (list, t, def) => { let e = def; for (const [t0, x] of list || []) if (t >= t0) e = x; return e; };
 
@@ -52,12 +53,12 @@ A.popGum = (t, o = {}) => { const P = base(t, 'idle'), per = o.per || 0.62, n = 
   useAt(P, 'F', 'gum', M, -0.1, near > 0.97);
   // the other hand holds the next piece low, at the ready
   holdAt(P, 'B', 'gum', [S[0] + 30, S[1] + 56 + 2 * sin(t * 2.3)], -1.2); return P; };
-A.chewing = (t, o = {}) => { const P = base(t, 'idle'); P.chew = 1; P.chewT = t; P.ex = exAt(o.exAt, t, o.ex || 'calm'); P.head = 0.03 * sin(t * 1.4); restArm(P, 'F', t); restArm(P, 'B', t, 1); return P; };
-A.bellyClutch = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.2, k = clamp(p2p(t, at, 0.32, 0.14, 0.15), -0.3, 1.2), kk = clamp(k, 0, 1), S = shoulderOf(P), rock = (o.rock ?? 1) * kk * sin((t - at) * 2 * PI * 0.9);
+A.chewing = (t, o = {}) => { const P = baseS(t, o); P.chew = 1; P.chewT = t; P.ex = exAt(o.exAt, t, o.ex || 'calm'); P.head = 0.03 * sin(t * 1.4); restArm(P, 'F', t); restArm(P, 'B', t, 1); return P; };
+A.bellyClutch = (t, o = {}) => { const P = baseS(t, o), at = o.at ?? 0.2, k = clamp(p2p(t, at, 0.32, 0.14, 0.15), -0.3, 1.2), kk = clamp(k, 0, 1), S = shoulderOf(P), rock = (o.rock ?? 1) * kk * sin((t - at) * 2 * PI * 0.9);
   P.lean += 0.16 * kk + 0.04 * rock; P.head += 0.14 * kk - 0.04 * rock; const by = S[1] + lerp(62, 74, kk);
   reach(P, 'F', [S[0] + lerp(28, 22, kk), lerp(S[1] + 62, by, kk)], 1.1); reach(P, 'B', [S[0] + lerp(24, 14, kk), lerp(S[1] + 60, by + 6, kk)], 1.1); P.hF = P.hB = 'palm';
   P.ex = k > 0.3 ? 'pain' : o.ex || 'worried'; P.mouth = 0.3 * kk * (0.7 + 0.3 * sin(t * 7)); return P; };
-A.rubEye = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.15, k0 = ss((t - at) / 0.55) * (o.until != null ? 1 - ss((t - o.until) / 0.5) : 1), k2 = o.at2 != null ? ss((t - o.at2) / 0.55) : 0,   /* smooth reach, no overshoot (p2p snapped the forearm: FLOP) */ k = max(k0, k2), kk = clamp(k, 0, 1), side = o.side || 'F';   // until: the hand comes down; at2: rubs again
+A.rubEye = (t, o = {}) => { const P = baseS(t, o), at = o.at ?? 0.15, k0 = ss((t - at) / 0.55) * (o.until != null ? 1 - ss((t - o.until) / 0.5) : 1), k2 = o.at2 != null ? ss((t - o.at2) / 0.55) : 0,   /* smooth reach, no overshoot (p2p snapped the forearm: FLOP) */ k = max(k0, k2), kk = clamp(k, 0, 1), side = o.side || 'F';   // until: the hand comes down; at2: rubs again
   P.head += 0.08 * kk + (o.look ? 0.07 * sin(t * 1.6) * (1 - kk) : 0); const H = headOf(P), c = kk * (t > at + 0.55 ? 1 : 0), E2 = [H[0] + 17 + 1.8 * cos(t * 9) * c, H[1] - 4 + 1.8 * sin(t * 9) * c], S = shoulderOf(P);
   reach(P, side, [lerp(S[0] + 26, E2[0], kk), lerp(S[1] + 62, E2[1], kk)], 1.6); P['h' + side] = 'fist'; restArm(P, side === 'F' ? 'B' : 'F', t, 1);
   P.ex = kk > 0.4 ? 'pain' : exAt(o.exAt, t, o.ex || 'worried'); P.mouth = 0.15 * kk; return P; };
@@ -69,12 +70,12 @@ A.lieAwake = (t, o = {}) => { const P = A.bedHead(t, { ex: o.ex || 'tired', look
 A.yawn = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.2, k = ss((t - at) / 0.5) * (1 - ss((t - at - 1.4) / 0.4)), S = shoulderOf(P);
   P.head -= 0.28 * k; P.lean -= 0.05 * k; P.mouth = 0.95 * k; P.ex = k > 0.3 ? 'tired' : o.ex || 'tired'; const M = mouthOf(P);
   reach(P, 'F', [lerp(S[0] + 26, M[0] + 6, k), lerp(S[1] + 62, M[1] + 2, k)], 1.5); P.hF = 'palm'; restArm(P, 'B', t, 1); return P; };
-A.gag = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.15, k = clamp(p2p(t, at, 0.25, 0.1, 0.12), -0.3, 1.2), kk = clamp(k, 0, 1), heave = kk * max(0, sin((t - at) * 2 * PI * 1.6)) ** 3, S = shoulderOf(P);
+A.gag = (t, o = {}) => { const P = baseS(t, o), at = o.at ?? 0.15, k = clamp(p2p(t, at, 0.25, 0.1, 0.12), -0.3, 1.2), kk = clamp(k, 0, 1), heave = kk * max(0, sin((t - at) * 2 * PI * 1.6)) ** 3, S = shoulderOf(P);
   P.lean += 0.12 * kk + 0.12 * heave; P.head += 0.16 * kk + 0.1 * heave; P.puff = kk > 0.3 ? 1 : 0; P.ex = 'pain'; P.mouth = 0;
   const M = mouthOf(P); reach(P, 'F', [lerp(S[0] + 26, M[0] + 6, kk), lerp(S[1] + 62, M[1] + 4, kk)], 1.5); P.hF = 'palm';
   reach(P, 'B', [S[0] + 24, S[1] + lerp(60, 66, kk)], 1.1); P.hB = 'palm'; return P; };
 A.blank = (t, o = {}) => { const P = base(t, 'idle'); P.ex = o.ex || 'flat'; P.mouth = 0.18 + 0.05 * sin(t * 0.8); P.head = 0.06 + 0.05 * sin(t * 0.9); P.lean += 0.02 * sin(t * 0.6); P.lookCam = o.lookCam ?? 0.6; restArm(P, 'F', t); restArm(P, 'B', t, 1); return P; };
-A.calmWatch = (t, o = {}) => { const P = base(t, 'idle'), ph = o.ph || 0; P.head = 0.05 * sin((t * 0.55 + ph) * 2 * PI) - 0.02; P.lean += 0.015 * sin((t * 0.3 + ph) * 2 * PI);
+A.calmWatch = (t, o = {}) => { const P = baseS(t, o), ph = o.ph || 0; P.head = 0.05 * sin((t * 0.55 + ph) * 2 * PI) - 0.02; P.lean += 0.015 * sin((t * 0.3 + ph) * 2 * PI);
   if (o.doze) { const d = max(0, sin(t * 2.6)) ** 2; P.head += 0.32 * d; P.lean += 0.06 * d; }   // dozing off: the head drops and jerks back up
   P.ex = exAt(o.exAt, t, o.ex || 'curious'); P.mouth = o.talk ? 0.2 + 0.2 * max(0, sin(t * 7 + ph)) : 0; restArm(P, 'F', t, ph); restArm(P, 'B', t, ph + 1);
   if (o.arms === 'crossed') { const S = shoulderOf(P); reach(P, 'F', [S[0] + 22, S[1] + 40], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 44], 1.0); } return P; };
