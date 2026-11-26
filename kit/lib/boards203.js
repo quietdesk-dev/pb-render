@@ -107,11 +107,11 @@ export function oddsBoard(g, u, o = {}) { const z = ss(u / 2.1), cell = 200 * ex
     if (cell > 34) { const s = cell / 120; g.fillStyle = `rgba(255,240,190,${0.12 + 0.08 * tw})`; g.beginPath(); g.moveTo(x + 50 * s, y + 26 * s); g.lineTo(x + 70 * s, y + 26 * s); g.lineTo(x + 100 * s, y + 80 * s); g.lineTo(x + 20 * s, y + 80 * s); g.closePath(); g.fill();
       g.fillStyle = '#5A6470'; g.fillRect(x + 56 * s, y + 84 * s, 8 * s, 22 * s); g.fillStyle = '#3FB8A8'; g.beginPath(); g.roundRect(x + 14 * s, y + 70 * s, 92 * s, 16 * s, 5 * s); g.fill(); g.fillStyle = '#9AD0F0'; g.beginPath(); g.roundRect(x + 30 * s, y + 60 * s, 72 * s, 14 * s, 6 * s); g.fill();
       g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(x + 26 * s, y + 60 * s, 12 * s, 0, 7); g.fill(); g.fillStyle = `rgba(255,248,215,${0.75 + 0.25 * tw})`; g.beginPath(); g.ellipse(x + 60 * s, y + 22 * s, 24 * s, 9 * s, 0, 0, 7); g.fill(); }
-    else { g.fillStyle = `rgba(80,210,190,${0.45 + 0.25 * tw})`; g.fillRect(x + cell * 0.15, y + cell * 0.25, cell * 0.7, cell * 0.5); } }
-  const x = ox + cx * cell, y = oy + cy * cell, s = max(cell, 24) / 120, pul = 1 + 0.1 * sin(u * 10);   // the ONE: red, glowing, a ring
-  glow(g, x + cell / 2, y + cell / 2, max(90, 3 * cell) * pul, 'rgba(255,50,50,0.9)', 0.9);
+    else { g.fillStyle = ['#3FE0C8', '#5AA8FF', '#B07AFF'][(c + 2 * r) % 3]; g.globalAlpha = 0.7 + 0.25 * tw; g.fillRect(x + cell * 0.15, y + cell * 0.25, cell * 0.7, cell * 0.5); g.globalAlpha = 1; } }   // vivid hues when tiny (a dull grey field read flat, colour gate)
+  const x = ox + cx * cell, y = oy + cy * cell, s = max(cell, 44) / 120, pul = 1 + 0.1 * sin(u * 10);   // the ONE: red, glowing, a ring
+  glow(g, x + cell / 2, y + cell / 2, max(190, 3 * cell) * pul, 'rgba(255,50,50,0.95)', 0.95);
   g.fillStyle = '#FF3A3A'; g.fillRect(x + cell / 2 - 38 * s, y + cell / 2 + 6 * s, 76 * s, 22 * s); g.fillStyle = '#0E0E10'; g.beginPath(); g.arc(x + cell / 2 - 30 * s, y + cell / 2 - 4 * s, 9 * s, 0, 7); g.fill();
-  g.strokeStyle = '#FFFFFF'; g.lineWidth = 6; g.beginPath(); g.arc(x + cell / 2, y + cell / 2, max(46, 1.2 * cell) * pul, 0, 7); g.stroke();
+  g.strokeStyle = '#FFFFFF'; g.lineWidth = 6; g.beginPath(); g.arc(x + cell / 2, y + cell / 2, max(88, 1.2 * cell) * pul, 0, 7); g.stroke();
   const n = max(1, min(19000, round(19000 * ss((u - 0.1) / 2.0) ** 1.4))); g.font = '900 150px Arial Black, Arial'; g.textAlign = 'center'; g.lineWidth = 18; g.strokeStyle = INK; g.strokeText(n.toLocaleString('en-US'), 540, 330); g.fillStyle = '#FFE14A'; g.fillText(n.toLocaleString('en-US'), 540, 330);
   grain(g, u); vig(g, 0.5, 520, 1300, 540, 1000); }
 

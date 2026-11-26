@@ -106,9 +106,9 @@ export default function spec() {
   // ---------- 12. not enough sleep drug (POV up-right): frame in frame out of the board onto the real bag; nearly EMPTY, a slow drip; the surgeon chats under it ----------
   const ivP = X.proj('or_q', [0.4, 2.0, -1.2]), d12 = doc('sR', qR, 'calmWatch', { talk: 1, ph: 0.4 }, tBut6 - 2, clipQ);
   X.portal({ t0: tBut6, t1: tBut6 + 0.35, open: false, at: (t) => X.scr(t, ivP), fn: (t) => X.pic(B3.drugBoard, t - L0(6)) });
-  S('or_q', tBut6, L0(7), { label: '12 not enough sleep drug: the bag runs low', cam: X.KC(tBut6, [[tBut6, ivP[0] - 60, ivP[1] + 514, 1.15], [tBut6 + 0.9, ivP[0] - 120, ivP[1] + 560, 1.05], [L0(7), 940, 1700, 0.88]]), people: [d12.who],
+  S('or_q', tBut6, L0(7), { label: '12 not enough sleep drug: the bag runs low', cam: X.KC(tBut6, [[tBut6, ivP[0] - 60, ivP[1] + 514, 1.15], [tBut6 + 0.9, ivP[0] - 120, ivP[1] + 560, 1.05], [L0(7), 940, 1600, 0.88]]), people: [d12.who],
     fore: [ivBag('or_q', [0.4, 2.0, -1.2], ivLv), layer('or_q', 'drape')] }, [d12.cap, talkArcs(qR, 0.2)]);
-  X.key(tBut6, L0(7), 'ivbag', () => { const s = ivP[2] / 1000; return [ivP[0] - 80 * s, ivP[1] - 270 * s, ivP[0] + 80 * s, ivP[1] + 160 * s]; });
+  X.key(tBut6, L0(7), 'ivbag', () => { const s = ivP[2] / 1000; return [ivP[0] - 80 * s, ivP[1] - 110 * s, ivP[0] + 80 * s, ivP[1] + 170 * s]; });
   // ---------- 13. then the cutting starts (POV): the right surgeon's hands go down BEHIND the drape screen, the left one nods ----------
   const d13L = doc('sL', pL, 'calmWatch', { ph: 0.8 }, L0(7) - 2, clipP), d13R = doc('sR', pR, 'docScope', { at: 0.15 }, L0(7) - 0.1, clipP), D13 = docs([d13L, d13R]);
   X.whip(L0(7), { dx: 150 });
@@ -167,6 +167,8 @@ export default function spec() {
     g.beginPath(); g.moveTo(0, 0); g.lineTo(1080, 0); g.lineTo(1080, h); g.quadraticCurveTo(540, h * 2.1, 0, h); g.closePath(); g.fill();
     g.beginPath(); g.moveTo(0, 1920); g.lineTo(1080, 1920); g.lineTo(1080, 1920 - h); g.quadraticCurveTo(540, 1920 - h * 2.1, 0, 1920 - h); g.closePath(); g.fill();
     g.fillStyle = `rgba(255,248,226,${0.45 * (1 - k)})`; g.fillRect(0, 0, 1080, 1920); g.restore(); });
+  // the colour grade (gate: colourfulness >= 65; render 1 = 62): a light saturate over the film picture, before the captions
+  X.over.push((g) => { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.filter = 'saturate(1.2)'; g.drawImage(g.canvas, 0, 0); g.restore(); });
   // ---------- captions + sound ----------
   X.caps({ em: ['wake', 'operating', 'muscle', 'cutting', 'hear', 'face', 'yell', 'tube', 'breathe', 'machine', 'froze', 'sleep', 'feel', 'heart', 'tear', 'nobody', 'keep', 'nineteen', 'podcast'], yAt: () => 1400 });
   X.sf(0.05, 'heartbeat', -16); X.sf(0.3, 'beep', -22); X.sf(tOn - 0.1, 'whoosh', -12); X.sf(tOn + 0.5, 'lowhit', -16); X.sf(L0(2) + 0.2, 'scan', -18); X.sf(tAnd2 - 0.1, 'whoosh', -12); X.sf(tAnd2 + 0.6, 'pop', -18);
