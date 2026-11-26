@@ -7,13 +7,14 @@ CODE-MADE sound effects for this Short (numpy only, zero licence risk; no voices
   hum      an electric pump motor (a 60 Hz buzz with harmonics + a soft chug)
   doorbell a two-tone ding-dong
 Usage (same as the library mixer):  python -X utf8 -I kit/wide/v3s200mix.py <v3 folder> <sound.json> <silent.mp4> <out.mp4>"""
+import importlib.util
 import pathlib
-import runpy
 
 import numpy as np
 
-M = runpy.run_path(str(pathlib.Path(__file__).resolve().parent.parent / "lib" / "mix.py"), run_name="s200_lib_mix")
-SR, env, noise, lp, base = M["SR"], M["env"], M["noise"], M["lp"], M["synth"]
+_sp = importlib.util.spec_from_file_location("s200_lib_mix", str(pathlib.Path(__file__).resolve().parent.parent / "lib" / "mix.py"))
+LIBMIX = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(LIBMIX)   # a real module: its main() reads synth from THIS namespace
+SR, env, noise, lp, base = LIBMIX.SR, LIBMIX.env, LIBMIX.noise, LIBMIX.lp, LIBMIX.synth
 rng = np.random.default_rng(200)
 
 
@@ -52,6 +53,6 @@ def synth(name, sec=None):
     return base(name, sec)
 
 
-M["synth"] = synth                      # the library's main() looks synth up in its own globals at call time
+LIBMIX.synth = synth                    # the library's main() looks synth up in its module globals at call time
 if __name__ == "__main__":
-    M["main"]()
+    LIBMIX.main()
