@@ -538,7 +538,7 @@ function car(K, o = {}) { const { THREE, box, cyl, mat } = K, C = { ...CARC, ...
       box(0.03, 0.62, 0.7, dashM, sx * 0.755, 0.57, 0.95), box(0.07, 0.05, 0.7, trimM, sx * 0.76, 0.885, 0.95));
     B.push(carBar(K, [sx * 0.78, 1.25, 0.42], [sx * 0.78, 0.86, 0.42], 0.09, paint), carBar(K, [sx * 0.78, 1.25, 0.95], [sx * 0.79, 0.88, 1.38], 0.16, paint)); }
   // roof (paint outside, cream headliner inside, a dome light), the rear deck + trunk, the rear seat bench + headrests
-  B.push(box(1.64, 0.04, 1.34, paint, 0, 1.285, 0.3), box(1.5, 0.02, 1.3, mat(C.liner), 0, 1.255, 0.3), box(0.22, 0.03, 0.12, mat('#F4F0E4'), 0, 1.235, 0.05));
+  B.push(box(1.64, 0.04, 1.34, paint, 0, 1.285, 0.3), box(1.5, 0.02, 1.3, mat(C.liner), 0, 1.255, 0.3), box(0.12, 0.02, 0.07, mat('#E8C890'), 0, 1.24, 0.05));
   B.push(box(1.6, 0.05, 0.5, dashM, 0, 0.9, 1.43), box(1.64, 0.18, 0.7, paint, 0, 0.8, 1.75));
   B.push(box(1.36, 0.13, 0.48, seatM, 0, 0.47, 0.98));
   { const bk = box(1.36, 0.46, 0.1, seatM, 0, 0.76, 1.26); bk.rotation.x = 0.2; B.push(bk); for (const x of [-0.42, 0.42]) B.push(box(0.26, 0.15, 0.08, seat2, x, 1.08, 1.32)); }
@@ -550,11 +550,11 @@ function car(K, o = {}) { const { THREE, box, cyl, mat } = K, C = { ...CARC, ...
   CON.push(box(0.26, 0.54, 0.86, dashM, 0, 0.49, 0.02), box(0.28, 0.05, 0.5, seatM, 0, 0.785, 0.2), box(0.24, 0.02, 0.3, mat('#3A4270'), 0, 0.765, -0.24), cyl(0.012, 0.012, 0.1, chrome, 0.0, 0.81, -0.28), K.sphere(0.03, blk, 0, 0.87, -0.28));
   for (const z of [-0.14, -0.06]) CON.push(cyl(0.032, 0.032, 0.01, blk, 0.05, 0.772, z, 16));
   // the DASH: navy slab, a darker top pad (0.74-0.78), vents, the glovebox, the centre screen + the gauge cluster (facing the driver), the cowl + A-pillars + the roof front edge, side mirrors
-  DASH.push(box(1.5, 0.44, 0.48, dashM, 0, 0.52, -0.66), box(1.5, 0.05, 0.5, mat(shadeC(C.dash, -0.25)), 0, 0.755, -0.67), box(1.46, 0.025, 0.02, trimM, 0, 0.72, -0.418));
+  DASH.push(box(1.5, 0.44, 0.48, dashM, 0, 0.52, -0.66), box(1.5, 0.05, 0.5, mat(shadeC(C.dash, -0.25)), 0, 0.755, -0.67), box(1.46, 0.02, 0.02, seatM, 0, 0.72, -0.418));
   for (const x of [-0.62, -0.12, 0.12, 0.62]) DASH.push(box(0.12, 0.05, 0.02, blk, x, 0.66, -0.415));
   DASH.push(box(0.36, 0.14, 0.01, mat(shadeC(C.dash, 0.12)), 0.34, 0.52, -0.415), box(0.06, 0.012, 0.012, chrome, 0.34, 0.565, -0.41));
   DASH.push(box(0.2, 0.13, 0.012, emis(K, nt ? '#1A6AA8' : '#2A4A8A', nt ? 1.6 : 0.8), 0, 0.62, -0.412));
-  DASH.push(box(0.34, 0.15, 0.012, mat('#141826'), -0.34, 0.6, -0.413)); for (const x of [-0.42, -0.26]) DASH.push(cyl(0.055, 0.055, 0.01, emis(K, nt ? '#3AD8F8' : '#DDE4EE', nt ? 1.4 : 0.2), x, 0.6, -0.405, 28).rotateX(Math.PI / 2));
+  DASH.push(box(0.34, 0.15, 0.012, mat('#141826'), -0.34, 0.6, -0.413)); for (const x of [-0.42, -0.26]) DASH.push(cyl(0.055, 0.055, 0.008, emis(K, nt ? '#1FA8C8' : '#E2603C', nt ? 1.0 : 0.35), x, 0.6, -0.407, 28).rotateX(Math.PI / 2), cyl(0.045, 0.045, 0.01, mat('#0E1220'), x, 0.6, -0.403, 28).rotateX(Math.PI / 2));   // dark dials + a ring (white discs read as eyes)
   DASH.push(carBar(K, [-0.8, 0.735, -0.92], [0.8, 0.735, -0.92], 0.06, paint), carBar(K, [-0.8, 1.27, -0.36], [0.8, 1.27, -0.36], 0.08, paint));
   for (const sx of [-1, 1]) DASH.push(carBar(K, [sx * 0.78, 0.75, -0.92], [sx * 0.75, 1.27, -0.36], 0.07, paint), box(0.14, 0.1, 0.06, paint, sx * 0.9, 0.9, -0.78), box(0.11, 0.07, 0.01, mat('#BFD8F0'), sx * 0.9, 0.9, -0.745));
   // the hood + fenders + the nose (front views), headlights

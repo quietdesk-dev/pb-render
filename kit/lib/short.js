@@ -16,7 +16,7 @@
 import { tl, wAt, P, SC, caps } from '../wide/v3lib.js';
 import { PL, loadPlates, regPlate, layer, pt, ppm, quad, contact, glow, onQuad, clockHands, PW, PH } from '../wide/v3cplates.js';
 import { ACTIONS, joints, CAST } from '../wide/people.js';
-import './acts.js';
+import { driveGrips } from './acts.js';
 const { sin, cos, max, min, PI, abs, exp, hypot, tan, floor } = Math;
 export const cl = (x) => max(0, min(1, x)), ss = (x) => { const u = cl(x); return u * u * u * (u * (u * 6 - 15) + 10); }, lerp = (a, b, k) => a + (b - a) * k;
 export { P, SC, PL, layer, pt, ppm, quad, contact, glow, onQuad, clockHands, regPlate, ACTIONS, joints, CAST, PW, PH };
@@ -118,3 +118,18 @@ export function scrubs(g, p, act, o, t0, t, cap = '#5FC8E0', mask = '#CFEFF8') {
   g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 1.6; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(-2, -17, R * (0.45 + i * 0.22), Math.PI * 1.15, Math.PI * 1.85); g.stroke(); }
   g.save(); g.beginPath(); g.arc(0, 0, R * 1.01, 0, 7); g.clip(); g.fillStyle = mask; g.beginPath(); g.roundRect(-3, 7, R * 1.25, 26, 6); g.fill(); g.strokeStyle = 'rgba(70,120,140,0.7)'; g.lineWidth = 1.3; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(1, 12 + i * 6); g.lineTo(R, 12 + i * 6); g.stroke(); } g.restore();
   g.strokeStyle = mask; g.lineWidth = 2.2; g.beginPath(); g.moveTo(-3, 11); g.lineTo(-R * 0.92, 2); g.moveTo(-3, 26); g.lineTo(-R * 0.8, 20); g.stroke(); g.restore(); }
+
+// ---------- CAR helpers (builder 9, 2026-11-26; the car_* sets in sets.js) ----------
+// carDriver(X, ang, who, f, o): the driver seated on dHip with both hands ON the rim (act 'drive', grips from the plate; profile angles car_s* get the rim squash 0.35)
+// carRider(X, ang, who, f, act, o, hip): a seated passenger on pHip (any act with o.seated: calmWatch, bellyClutch, gag, headPound, ...)
+// carBelt(X, ang, q, t0, top, low): the seatbelt as a 2D strap for a placed person q = {p, act, o} (act started at t0): a short stub from behind the near shoulder
+//   (front views; the B-pillar anchor is BEHIND him) or the full pillar strap (profiles), across the chest to the buckle. Put it in `fore` BEFORE layer(ang, 'dash'|'console').
+const carProf = (ang) => /^car_(s|ps)(_|$)/.test(ang);
+export function carDriver(X, ang, who, f, o = {}) { const p = X.place(ang, 'dHip', who, 'drive', {}, 0.25, f, { by: 'hip' }), sq = carProf(ang) ? 0.35 : 1, [a, b] = sq < 1 || f === 1 ? ['gripL', 'gripR'] : ['gripR', 'gripL'];
+  return { p, act: 'drive', o: { ...driveGrips(p, pt(ang, a), pt(ang, b), pt(ang, 'hub'), sq), ...o } }; }
+export function carRider(X, ang, who, f, act = 'calmWatch', o = {}, hip = 'pHip') { const oo = { seated: 1, ...o }; return { p: X.place(ang, hip, who, act, oo, 0.25, f, { by: 'hip' }), act, o: oo }; }
+export const carBelt = (X, ang, q, t0, top, low, w = 0.16) => (g, tl, v, t) => { const { p, act, o } = q, S = X.jointAt(p, act, t - t0, o, 'S'), H = X.jointAt(p, act, t - t0, o, 'H'), r = p.r, B = pt(ang, low);
+  let A = pt(ang, top); const side = Math.sign(A[0] - S[0]) || 1, sh = [S[0] + side * 0.55 * r, S[1] - 0.05 * r], hip = [H[0] - side * 0.5 * r, H[1] - 0.1 * r];
+  if (!carProf(ang)) A = [sh[0] + side * 0.35 * r, sh[1] - 0.55 * r];   // front views: the strap disappears behind the shoulder (the pillar is behind him)
+  g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; for (const [col, lw] of [['#120e18', w * r * 1.35], ['#3A3F52', w * r]]) { g.strokeStyle = col; g.lineWidth = lw; g.beginPath(); g.moveTo(...A); g.lineTo(...sh); g.lineTo(...hip); g.lineTo(...B); g.stroke(); }
+  g.strokeStyle = 'rgba(255,255,255,0.25)'; g.lineWidth = w * r * 0.25; g.beginPath(); g.moveTo(...sh); g.lineTo(...hip); g.stroke(); g.restore(); };
