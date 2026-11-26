@@ -1,5 +1,8 @@
 // kit/lib/spec-skeleton.js: COPY to kit/wide/v3l<id>.js (the cloud workflow loads specs from kit/wide). Read kit/lib/SHORT-TEMPLATE.md first.
 // <id> "<Title>" (HYBRID D library build, <date>). Journey: <one line>. Continuity: <time of day, what only grows>.
+// PICTURE PACE (creator rule, gate tools/picture_pace.py): one new picture per spoken PHRASE (1.5-2.5 s), max 3 s per picture (never > 4),
+// the first picture changes by ~2.5 s, no A-B-A, ~10+ pictures per 30 s, at least ~4 places/sets. Write the per-phrase shot list FIRST:
+//   phrase | t | picture (set_angle or board) | what changes | transition in
 import { S0, ss, cl, lerp, clockFace, erLook, glow, contact, onQuad, quad, pt, layer, regPlate, CAST } from '../lib/short.js';
 import * as B from '../lib/boards.js';
 const ANG = ['<set_a>', '<set_b>'];                      // only the plates this Short uses

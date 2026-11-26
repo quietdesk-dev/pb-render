@@ -22,6 +22,7 @@ mj = out / 'masks.json'; mj.write_text(json.dumps(masks))
 sm = str(STUDIO / 'tools' / 'subject_motion.py')
 run([sys.executable, '-X', 'utf8', sm, str(mp4), '--short'], 'subject_motion (default)')
 run([sys.executable, '-X', 'utf8', sm, str(mp4), '--short-v2', '--masks', str(mj), '--shots', str(frames)], 'subject_motion --short-v2')
+run([sys.executable, '-X', 'utf8', str(STUDIO / 'tools' / 'picture_pace.py'), str(mp4), '--quiet'], 'picture_pace (creator rule: a new picture every 1.5-2.5 s)')
 fz = run(['ffmpeg', '-v', 'info', '-i', str(mp4), '-vf', 'freezedetect=n=-60dB:d=0.4,blackdetect=d=0.1:pix_th=0.05', '-an', '-f', 'null', '-'], 'freeze + black (raw)')
 nf, nb = fz.count('freeze_start'), fz.count('black_start')
 rep.append(f'FREEZE (>= 0.4 s): {nf} hit(s) | BLACK: {nb} hit(s) -> {"PASS" if nf == 0 and nb == 0 else "CHECK"}\n')
@@ -39,5 +40,5 @@ run([sys.executable, '-X', 'utf8', sheet, str(mp4), str(out / 'first3s_10fps.jpg
 txt = '\n'.join(rep)
 (out / 'finalcheck.txt').write_text(txt, encoding='utf-8')
 for line in txt.splitlines():
-    if any(k in line for k in ('PASS', 'FAIL', 'LOUDNESS', 'FREEZE', 'FRAME', 'active', 'Active', 'longest', 'Longest', 'events', 'codec', 'SHEET')):
+    if any(k in line for k in ('PASS', 'FAIL', 'LOUDNESS', 'FREEZE', 'FRAME', 'PICTURE PACE', 'active', 'Active', 'longest', 'Longest', 'events', 'codec', 'SHEET')):
         print(line)
