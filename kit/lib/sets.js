@@ -290,7 +290,7 @@ function kitchen(K, o = {}) {
   const { THREE, box, cyl, mat, ground } = K, B = [], nt = !!o.night;
   const wall = o.wall || (nt ? '#5B3C78' : '#E9A23B'), cab = o.cab || (nt ? '#17566A' : '#16756E'), tile = o.tile || (nt ? '#2440A0' : '#2A52C4'), chairC = o.chair || '#D9452F', fridgeC = o.fridge || '#8FD8C4';
   const gold = mat('#F2D27A', { metalness: 0.6, roughness: 0.3 }), chrome = mat('#E8EEF2', { metalness: 0.7, roughness: 0.25 });
-  { const f = ground(9, 9, '#ffffff'); f.material = mat('#ffffff', { map: checkTex(K, nt ? '#8A3A3A' : '#C8553A', nt ? '#C8B8C8' : '#F4E6CC', 8, [7, 7]) }); B.push(f); }
+  { const f = ground(9, 9, '#ffffff'); f.material = mat('#ffffff', { map: checkTex(K, nt ? '#8A3A3A' : '#C04A30', nt ? '#C8B8C8' : '#E8C48E', 8, [7, 7]) }); B.push(f); }
   const wallM = mat('#ffffff', { map: noiseTex(K, wall, 0.05, [3, 2], 11) });
   B.push(box(9, 2.8, 0.15, wallM, 0, 1.4, -2.68), box(0.15, 2.8, 9, wallM, -2.45, 1.4, 0), box(0.15, 2.8, 9, wallM, 2.45, 1.4, 0), box(9, 0.12, 9, mat(nt ? '#2A2040' : '#F4EADA'), 0, 2.8, 0));
   B.push(K.plane(2.8, 0.55, mat('#ffffff', { map: tileTex(K, tile, '#F4F0FF', 8, [6, 1.2]) }), -0.9, 1.2, -2.6));          // the cobalt backsplash
@@ -339,13 +339,13 @@ const KIT_PTS = { seatHead: [0.0, 1.3, -1.18], seatChest: [0.0, 1.02, -1.18], se
   fridge: [1.0, 1.2, -1.91], fridgeHead: [0.6, 1.62, -1.3], clock: [1.85, 2.0, -2.58], clockR: [2.02, 2.0, -2.58], window: [-0.65, 1.78, -2.58] };
 const KIT_CAMS = {
   w: { pos: [1.35, 2.0, 3.3], look: [-0.3, 0.95, -1.25], fov: 60, notes: 'WIDE establishing from the front-right corner: the table + chairs front, the counter + microwave back-left, the fridge back-right' },
-  a: { pos: [-0.85, 1.5, 0.45], look: [-1.55, 1.1, -2.3], fov: 50, notes: 'COUNTER medium: the counter, the microwave (left), the window + sink; stand at counterHead' },
+  a: { pos: [-1.05, 1.5, 0.45], look: [-1.75, 1.1, -2.3], fov: 50, notes: 'COUNTER medium: the counter, the microwave (left), the window + sink; stand at counterHead' },
   e: { pos: [0.15, 1.45, 0.25], look: [0.7, 1.2, -2.0], fov: 50, notes: 'FRIDGE medium: the mint fridge, the counter end + cooktop, the clock; stand at fridgeHead' },
   b: { pos: [0.1, 1.32, 1.55], look: [-0.1, 0.98, -1.1], fov: 50, notes: 'TABLE medium from the front: sitting behind the table (seatHead; the table = mid), the key chair at the left, the fridge behind-right' },
-  c: { pos: [-1.05, 1.22, 1.75], look: [-1.15, 1.0, -0.6], fov: 46, notes: 'the KEY CHAIR side-on: its back rail (chairBack) in profile; stand at chairHead facing right and bend over it; the table end at the right' },
+  c: { pos: [-0.8, 1.25, 2.0], look: [-1.12, 1.0, -0.5], fov: 46, notes: 'the KEY CHAIR side-on: its back rail (chairBack) in profile; stand at chairHead facing right and bend over it; the table end at the right' },
   d: { pos: [-0.75, 1.25, -0.55], look: [-1.75, 1.04, -2.3], fov: 46, notes: 'MICROWAVE three-quarter close: the microwave + the counter (counterL), the backsplash' },
 };
-const kitA = (o, c) => (K) => { const R = kitchen(K, o); return { stage: kitStage(o), layers: ['mid', 'chair'], add: [...R.B, grp(K.THREE, 'mid', R.T), grp(K.THREE, 'chair', R.keyChair)], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.8, exposure: o.night ? 1.08 : 0.98, points: KIT_PTS, quads: {}, notes: `kitchen ${o.night ? 'night' : 'evening'}: ${c.notes}` }; };
+const kitA = (o, c) => (K) => { const R = kitchen(K, o); return { stage: kitStage(o), layers: ['mid', 'chair'], add: [...R.B, grp(K.THREE, 'mid', R.T), grp(K.THREE, 'chair', R.keyChair)], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.8, exposure: o.night ? 1.08 : 0.9, points: KIT_PTS, quads: {}, notes: `kitchen ${o.night ? 'night' : 'evening'}: ${c.notes}` }; };
 export const anglesKitchen = {};
 for (const [k, c] of Object.entries(KIT_CAMS)) for (const [sfx, o] of [['', {}], ['_night', { night: 1 }]]) anglesKitchen['kitchen_' + k + sfx] = kitA(o, c);
 Object.assign(angles, anglesKitchen);
@@ -358,7 +358,7 @@ Object.assign(angles, anglesKitchen);
 function orRoom(K, o = {}) {
   const { THREE, box, cyl, mat, ground } = K, B = [], M = [], D = [];   // B = back plate, M = the table + patient (mid / drape layer), D = the drape screen + tube (POV front)
   const wall = o.wall || '#17695F', drape = o.drape || '#2F7FD8', chrome = mat('#D8E0E6', { metalness: 0.65, roughness: 0.3 });
-  { const f = ground(10, 10, '#ffffff'); f.material = mat('#ffffff', { map: tileTex(K, '#1F4E5E', '#2E6A7A', 8, [8, 8]) }); B.push(f); }
+  { const f = ground(10, 10, '#ffffff'); f.material = mat('#ffffff', { map: tileTex(K, '#3A1E4A', '#5A2E6A', 8, [8, 8]) }); B.push(f); }
   const wallM = mat('#ffffff', { map: tileTex(K, wall, shadeC(wall, 0.22), 10, [6, 3]) });
   B.push(box(10, 3.0, 0.15, wallM, 0, 1.5, -3.3), box(0.15, 3.0, 10, wallM, -2.6, 1.5, 0), box(0.15, 3.0, 10, wallM, 2.6, 1.5, 0), box(10, 0.12, 10, mat('#CFE4E0'), 0, 3.0, 0), box(10, 0.3, 0.05, mat(shadeC(wall, -0.35)), 0, 0.15, -3.22));
   for (const [x, z] of [[-1.2, -1.0], [1.2, -1.0], [-1.2, -2.4], [1.2, -2.4], [0, 0.4]]) B.push(box(0.9, 0.02, 0.6, emis(K, '#E8FFF8', 0.7), x, 2.93, z));   // ceiling light panels
@@ -376,11 +376,11 @@ function orRoom(K, o = {}) {
   M.push(blob(K, 0.25, 0.12, 0.3, drape, 0, 1.06, -0.92), blob(K, 0.23, 0.1, 0.3, drape, 0, 1.05, -1.32), blob(K, 0.2, 0.08, 0.45, drape, 0, 1.02, -1.85), blob(K, 0.08, 0.09, 0.08, drape, -0.09, 1.09, -2.25), blob(K, 0.08, 0.09, 0.08, drape, 0.09, 1.09, -2.25));
   M.push(blob(K, 0.27, 0.05, 0.12, '#9AD0F0', 0, 1.06, -0.64));                     // a pale gown edge at the shoulders
   // the drape SCREEN across the chest (hides the surgical field) on a bar, + the breathing tube from the machine to the mouth
-  D.push(box(0.95, 0.3, 0.02, mat(shadeC(drape, 0.1)), 0, 1.13, -0.82), cyl(0.012, 0.012, 1.0, chrome, 0, 1.28, -0.82).rotateZ(Math.PI / 2));
+  D.push(box(0.8, 0.2, 0.02, mat(shadeC(drape, 0.1)), 0, 1.12, -0.86), cyl(0.012, 0.012, 0.86, chrome, 0, 1.22, -0.86).rotateZ(Math.PI / 2));
   { const C3 = new THREE.CatmullRomCurve3([[-0.74, 1.2, 0.08], [-0.52, 1.34, -0.05], [-0.22, 1.24, -0.32], [-0.02, 1.1, -0.5]].map((p) => new THREE.Vector3(...p))); const tube = new THREE.Mesh(new THREE.TubeGeometry(C3, 48, 0.026, 10), mat('#8FD0F0', { roughness: 0.35 })); tube.castShadow = true; D.push(tube);
     for (let i = 1; i < 12; i++) { const p = C3.getPoint(i / 12); D.push(K.sphere(0.029, mat('#6FB8E0'), p.x, p.y, p.z)); } }   // corrugated rings
   // the anesthesia machine at the head end left: a cart, gas bottles, dials, the bellows in a clear cylinder, its monitor on top (facing +x)
-  B.push(box(0.5, 1.1, 0.6, mat('#E4E8EC'), -0.98, 0.6, -0.22), box(0.52, 0.04, 0.62, mat('#9AA6B0'), -0.98, 1.16, -0.22), box(0.02, 0.5, 0.5, mat('#C8D0D8'), -0.725, 0.62, -0.22));
+  B.push(box(0.5, 1.1, 0.6, mat('#F2B83A'), -0.98, 0.6, -0.22), box(0.52, 0.04, 0.62, mat('#9AA6B0'), -0.98, 1.16, -0.22), box(0.02, 0.5, 0.5, mat('#C8D0D8'), -0.725, 0.62, -0.22));
   for (let i = 0; i < 3; i++) B.push(cyl(0.035, 0.035, 0.012, mat(['#3FAF6A', '#F2F2F2', '#3A8AE8'][i]), -0.72, 0.95, -0.38 + i * 0.12, 18).rotateZ(Math.PI / 2));
   B.push(cyl(0.07, 0.07, 0.7, mat('#3FAF6A'), -1.28, 0.4, 0.02, 18), cyl(0.07, 0.07, 0.7, mat('#3A6AE8'), -1.28, 0.4, -0.18, 18));
   B.push(cyl(0.1, 0.1, 0.3, mat('#DDF4FF', { transparent: true, opacity: 0.4 }), -0.82, 1.33, 0.12, 24)); for (let i = 0; i < 4; i++) B.push(cyl(0.075, 0.075, 0.04, mat('#2F7FD8'), -0.82, 1.22 + i * 0.05, 0.12, 20));
@@ -389,15 +389,15 @@ function orRoom(K, o = {}) {
   B.push(box(0.5, 0.02, 0.34, chrome, 0.62, 1.2, -1.95), cyl(0.015, 0.015, 1.2, chrome, 0.85, 0.6, -1.95), box(0.48, 0.005, 0.32, mat('#3A8FD0'), 0.62, 1.212, -1.95));
   for (let i = 0; i < 5; i++) B.push(box(0.24, 0.012, 0.018, chrome, 0.62, 1.222, -2.08 + i * 0.065));
   // the big round surgical LIGHTS on ceiling arms, tilted at the table
-  const lamp = (x, y, z, rx, rz) => { const g = new THREE.Group(); g.add(cyl(0.4, 0.44, 0.12, mat('#EEF4F6'), 0, 0, 0, 40), cyl(0.35, 0.35, 0.012, emis(K, '#FFFBEA', 2.8), 0, -0.066, 0, 40), cyl(0.06, 0.06, 0.05, mat('#C8D0D8'), 0, -0.09, 0, 16));
-    for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; g.add(K.sphere(0.05, emis(K, '#FFFFFF', 3.2), 0.22 * Math.cos(a), -0.07, 0.22 * Math.sin(a))); }
+  const lamp = (x, y, z, rx, rz) => { const g = new THREE.Group(); g.add(cyl(0.4, 0.44, 0.12, mat('#EEF4F6'), 0, 0, 0, 40), cyl(0.35, 0.35, 0.012, emis(K, '#FFE8B8', 1.7), 0, -0.066, 0, 40), cyl(0.06, 0.06, 0.05, mat('#C8D0D8'), 0, -0.09, 0, 16));
+    for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; g.add(K.sphere(0.05, emis(K, '#FFF2D0', 2.0), 0.22 * Math.cos(a), -0.07, 0.22 * Math.sin(a))); }
     g.position.set(x, y, z); g.rotation.x = rx; g.rotation.z = rz; return [g, cyl(0.03, 0.03, 3.0 - y, chrome, x * 0.6, (3.0 + y) / 2, z)]; };
   B.push(...lamp(-0.32, 2.2, -1.45, 0.35, -0.3), ...lamp(0.42, 2.28, -2.0, 0.5, 0.35));
   const Ls = [light(K, 'spot', '#FFF6E0', 9, [-0.32, 2.1, -1.4], { at: [0, 0.95, -1.15], angle: 0.55, pen: 0.55, dist: 5, shadow: true }), light(K, 'spot', '#FFF0D0', 6, [0.42, 2.18, -1.95], { at: [0, 0.95, -1.5], angle: 0.6, pen: 0.6, dist: 5 }),
-    light(K, 'point', '#6FFFE0', 1.6, [0, 2.6, 0.5], { dist: 6 }), light(K, 'point', '#4A9AFF', 1.2, [-1.8, 2.0, -2.4], { dist: 5 }), light(K, 'point', '#FFE8C0', 1.0, [0, 1.6, -0.2], { dist: 2.5 })];
+    light(K, 'point', '#FF9A5A', 1.4, [1.6, 2.4, 0.8], { dist: 6 }), light(K, 'point', '#4A9AFF', 1.2, [-1.8, 2.0, -2.4], { dist: 5 }), light(K, 'point', '#FFE8C0', 1.0, [0, 1.6, -0.2], { dist: 2.5 })];
   return { B: [...B, ...Ls], M, D };
 }
-const OR_STAGE = { mood: 'interiorCool', fov: 50, fog: [4.5, 13], fogColor: '#0c3a40', ambient: 1.0, ambientSky: '#a8f0e4', keyColor: '#fff2d8', keyIntensity: 1.0, keyPos: [0.5, 4.5, -1.0], shadowSize: 5, bloom: 0.5, bloomThreshold: 0.86, dof: 0.01, sat: 1.3, con: 1.08, shadowTint: '#0a3a4a', highTint: '#fff0c8' };
+const OR_STAGE = { mood: 'interiorCool', fov: 50, fog: [5, 14], fogColor: '#0c2a40', ambient: 0.75, ambientSky: '#ffd8c0', keyColor: '#fff2d8', keyIntensity: 1.0, keyPos: [0.5, 4.5, -1.0], shadowSize: 5, bloom: 0.5, bloomThreshold: 0.86, dof: 0.01, sat: 1.3, con: 1.08, shadowTint: '#0a3a4a', highTint: '#fff0c8' };
 // points: patientHead (the 2D head on the pillow), mouth (the tube end), chest / belly (under the sheet), screenTop (the drape screen),
 // surgLHead/Feet (far side), surgRHead/Feet (right side), anesHead (the anesthesiologist behind the machine), bellows, lamp1/lamp2 (the light faces), scalpel, tray, clock
 const OR_PTS = { patientHead: [0, 1.07, -0.43], mouth: [-0.02, 1.1, -0.5], chest: [0, 1.12, -0.95], belly: [0, 1.12, -1.35], screenTop: [0, 1.28, -0.82],
@@ -407,12 +407,12 @@ const OR_Q = { monitor: [[-0.86, 1.56, -0.04], [-0.86, 1.56, -0.46], [-0.86, 1.2
 const OR_CAMS = {
   p: { pos: [0, 1.17, -0.36], look: [0, 1.78, -1.8], fov: 70, layers: ['drape'], notes: 'PATIENT POV (you on the table): looking up along your draped body: the drape screen + tube at the bottom (layer drape), the masked surgeons (surgL/surgR) leaning in, the lights above' },
   q: { pos: [0.05, 1.15, -0.34], look: [0.3, 1.95, -1.6], fov: 66, layers: ['drape'], notes: 'PATIENT POV tilted up-right: the right surgeon (surgR) + both lights blazing, the ceiling' },
-  s: { pos: [1.65, 1.45, 0.0], look: [-0.25, 1.12, -1.0], fov: 52, layers: ['mid'], notes: 'SIDE medium: the patient head on the pillow (left), the sheet + drape screen, the far surgeon (surgL) behind the table (mid), the machine + monitor behind the head' },
-  m: { pos: [1.45, 1.45, -1.95], look: [-0.62, 1.18, -0.2], fov: 48, layers: ['mid'], notes: 'HEAD END from the foot-right: the anesthesia machine, the bellows, the monitor (quad monitor), the tube into the mouth, the patient head' },
-  w: { pos: [1.7, 2.05, 1.6], look: [-0.4, 1.0, -1.35], fov: 58, layers: ['mid'], notes: 'WIDE establishing from the head-right corner: the whole table, both lights, the machine, the back wall (cabinets, x-ray viewer, door, clock)' },
+  s: { pos: [1.5, 1.42, 0.25], look: [-0.15, 1.1, -0.75], fov: 52, layers: ['mid'], notes: 'SIDE medium: the patient head on the pillow (left), the sheet + drape screen, the far surgeon (surgL) behind the table (mid), the machine + monitor behind the head' },
+  m: { pos: [0.6, 1.55, 1.1], look: [-0.42, 1.15, -0.35], fov: 50, layers: ['mid'], notes: 'HEAD END from the head-right corner: the anesthesia machine, the bellows, the monitor (quad monitor), the tube into the mouth, the patient head' },
+  w: { pos: [2.4, 2.3, 2.3], look: [-0.3, 1.0, -1.4], fov: 60, layers: ['mid'], notes: 'WIDE establishing from the head-right corner: the whole table, both lights, the machine, the back wall (cabinets, x-ray viewer, door, clock)' },
 };
 const orA = (o, c) => (K) => { const R = orRoom(K, o), pov = c.layers[0] === 'drape'; return { stage: OR_STAGE, layers: c.layers, add: pov ? [...R.B, grp(K.THREE, 'drape', R.M, R.D)] : [...R.B, ...R.D, grp(K.THREE, 'mid', R.M)],
-  cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: pov ? 1.4 : hypot3(c.pos, c.look) * 0.9, exposure: o.expo ?? 0.95, points: OR_PTS, quads: OR_Q, notes: `operating room: ${c.notes}` }; };
+  cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: pov ? 1.4 : hypot3(c.pos, c.look) * 0.9, exposure: o.expo ?? 0.85, points: OR_PTS, quads: OR_Q, notes: `operating room: ${c.notes}` }; };
 export const anglesOR = {};
 for (const [k, c] of Object.entries(OR_CAMS)) anglesOR['or_' + k] = orA({}, c);
 Object.assign(angles, anglesOR);
