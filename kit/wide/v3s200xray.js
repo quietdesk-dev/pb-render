@@ -31,6 +31,7 @@ export function xray(g, pj, t, o = {}) {
   const front = (P, f) => P.filter((q, i) => { const a = i / P.length * 2 * PI; return cos(a - f) > -0.05; });
   const F = o.face, wTop = ring(pj, TUB.r * 0.96, TUB.water), wBot = ring(pj, TUB.r * 0.96, TUB.base + 0.05);
   const shell = F == null ? hull([...ring(pj, TUB.r + 0.04, RIM), ...ring(pj, TUB.r + 0.07, 0)]) : hull([...front(ring(pj, TUB.r + 0.04, TUB.water + 0.02), F), ...ring(pj, TUB.r + 0.07, 0)]);
+  const fx = o.fireX ?? 0;
   const [x0, y0, x1, y1] = bbox(shell), W = x1 - x0, sx = x0 - 40 + (W + 80) * k;   // the scan edge
   const water = F == null ? hull([...wTop, ...wBot]) : hull([...front(wTop, F), ...wBot]), [wx0, wy0, wx1, wy1] = bbox(water);
   if (o.shell !== false) {
@@ -53,7 +54,7 @@ export function xray(g, pj, t, o = {}) {
   // cold end frost
   if (o.ice) { const c = pj([TUB.x - TUB.r * 0.55, (TUB.water + TUB.base) / 2, TUB.z]); G.frost(g, c[0], c[1], (wx1 - wx0) * 0.22, (wy1 - wy0) * 0.35, o.ice, t, wy0); for (let i = 0; i < 4; i++) G.snowflake(g, c[0] + 60 * sin(i * 2.1 + t * 0.6), c[1] - 40 + 60 * cos(i * 1.7 + t * 0.5), 16, 'rgba(230,248,255,0.95)', 4); }
   // the fire: under the tub (0) -> through the base -> into the stove box (1)
-  const fx = o.fireX ?? 0, f0 = pj([TUB.x, 0.12, TUB.z]), f1 = pj([STOVE[0], STOVE[1] - 0.12, STOVE[2] - 0.3]), fp = [lerp(f0[0], f1[0], ss(fx)), lerp(f0[1], f1[1], ss(fx)) - 30 * sin(PI * cl(fx))];
+  const f0 = pj([TUB.x, 0.12, TUB.z]), f1 = pj([STOVE[0], STOVE[1] - 0.12, STOVE[2] - 0.3]), fp = [lerp(f0[0], f1[0], ss(fx)), lerp(f0[1], f1[1], ss(fx)) - 30 * sin(PI * cl(fx))];
   if (fx < 0.98) G.fire(g, fp[0], fp[1], 1.6 * (f0[2] / 1100), t, 1, { spread: 1.2 });
   g.restore(); }
   // outside the shell (still inside the scan): the stove box glowing + the 2 heat pipes, the pump loop, the jets
