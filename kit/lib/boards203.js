@@ -83,16 +83,16 @@ export function drugBoard(g, u, o = {}) { const k = ss((u - 0.15) / 0.95);
 // ---------------- the pain nerve ----------------
 export function nerveBoard(g, u, o = {}) { const run = ss((u - 0.08) / 0.5), burst = ss((u - 0.55) / 0.15) * (1 - 0.35 * ss((u - 0.9) / 0.3));
   g.fillStyle = rad(g, 540, 1000, 80, 1250, [[0, '#4A0E26'], [0.6, '#22061A'], [1, '#0A0208']]); g.fillRect(-200, -200, 1480, 2320);
-  bodyOut(g, 'rgba(255,190,210,0.16)', 'rgba(255,170,200,0.75)', 8);
+  bodyOut(g, 'rgba(154,208,240,0.2)', 'rgba(154,208,240,0.8)', 8);   // the gown blue (not skin: no bare body read)
   const [hx, hy, hr] = PARTS.head;
   g.fillStyle = lerp(0, 1, burst) > 0.5 ? '#FF7A9A' : '#C86A8A'; for (const [dx, dy, r] of [[-45, -20, 48], [0, -45, 52], [45, -20, 48], [-30, 25, 42], [30, 25, 42]]) { g.beginPath(); g.arc(hx + dx, hy + dy, r, 0, 7); g.fill(); }   // the brain (lobes)
   g.strokeStyle = 'rgba(90,20,40,0.8)'; g.lineWidth = 5; g.beginPath(); g.moveTo(hx, hy - 90); g.lineTo(hx, hy + 60); g.stroke();
   for (let y = 720; y < 1180; y += 40) { g.fillStyle = 'rgba(255,220,230,0.35)'; g.beginPath(); g.roundRect(hx - 18, y, 36, 26, 8); g.fill(); }   // the spine
-  const N = [[600, 1080], [570, 1040], [545, 980], [540, 860], [540, 700], [540, 600]];
+  const N = [[595, 920], [570, 895], [548, 850], [540, 780], [540, 700], [540, 600]];   // the spark sits at the UPPER belly (well above the hips)
   tube(g, N, 12, 'rgba(255,200,120,0.35)'); tube(g, N.slice(0, 1 + max(1, floor(run * 5))), 12, '#FFB23A');
   for (let i = 0; i < 6; i++) { const q = run - i * 0.04; if (q <= 0 || q >= 1) continue; const p = along(N, q); glow(g, p[0], p[1], 70 - i * 8, 'rgba(255,230,120,0.95)', 1 - i * 0.15); }
-  const sp = 1 + 0.25 * sin(u * 30); glow(g, 600, 1080, 120 * sp, 'rgba(255,60,40,0.95)', 0.9);
-  g.save(); g.translate(600, 1080); g.rotate(u * 3); g.fillStyle = '#FFE14A'; g.beginPath(); for (let i = 0; i < 16; i++) { const r = (i % 2 ? 22 : 56) * sp; g.lineTo(cos(i * PI / 8) * r, sin(i * PI / 8) * r); } g.closePath(); g.fill(); g.restore();   // the spark at the belly
+  const sp = 1 + 0.25 * sin(u * 30); glow(g, 595, 920, 120 * sp, 'rgba(255,60,40,0.95)', 0.9);
+  g.save(); g.translate(595, 920); g.rotate(u * 3); g.fillStyle = '#FFE14A'; g.beginPath(); for (let i = 0; i < 16; i++) { const r = (i % 2 ? 22 : 56) * sp; g.lineTo(cos(i * PI / 8) * r, sin(i * PI / 8) * r); } g.closePath(); g.fill(); g.restore();   // the spark at the belly
   if (burst > 0) { glow(g, hx, hy, 320 * burst, 'rgba(255,90,60,0.9)', burst); g.save(); g.translate(hx, hy - 10); g.scale(burst, burst); g.rotate(-u); g.lineWidth = 14; g.strokeStyle = '#FFE14A'; g.fillStyle = 'rgba(255,70,50,0.35)'; g.beginPath();
     for (let i = 0; i < 24; i++) { const r = i % 2 ? 190 : 270 + 20 * sin(u * 20 + i); g.lineTo(cos(i * PI / 12) * r, sin(i * PI / 12) * r); } g.closePath(); g.fill(); g.stroke(); g.restore(); }
   g.fillStyle = '#FFF'; for (const sd of [-1, 1]) { g.beginPath(); g.ellipse(hx + sd * 42, hy + 70, 20, 26 + 10 * burst, 0, 0, 7); g.fill(); } g.fillStyle = '#111'; for (const sd of [-1, 1]) { g.beginPath(); g.arc(hx + sd * 42, hy + 72, 9, 0, 7); g.fill(); }

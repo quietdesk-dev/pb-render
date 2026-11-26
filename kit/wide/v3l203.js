@@ -13,8 +13,8 @@ export default function spec() {
   const tOn = w(1, 'on'), tAnd2 = w(2, 'and'), tRight = w(3, 'right'), tBut4 = w(4, 'but'), tA5 = w(5, 'a'), tBut6 = w(6, 'but'), tAnd7 = w(7, 'and'), tA8 = w(8, 'a'), tThe9 = w(9, 'the'), tYours = w(10, 'yours');
   // ---------- the people ----------
   const SA = 'surgeonA', SB = 'surgeonB';
-  const pL = X.place('or_p', [-0.2, 1.6, -1.3], SA, 'calmWatch', {}, 0.25, 1), pR = X.place('or_p', [0.24, 1.62, -1.45], SB, 'calmWatch', {}, 0.25, -1);
-  const qR = X.place('or_q', [0.3, 1.62, -1.55], SB, 'calmWatch', {}, 0.25, -1);
+  const pL = X.place('or_p', [-0.15, 1.6, -1.35], SA, 'calmWatch', {}, 0.25, 1), pR = X.place('or_p', [0.19, 1.62, -1.5], SB, 'calmWatch', {}, 0.25, -1);
+  const qR = X.place('or_q', [0.3, 1.75, -1.45], SB, 'calmWatch', {}, 0.25, -1);
   const sL = X.place('or_s', [-0.45, 1.6, -0.95], SA, 'calmWatch', {}, 0.25, 1);
   const me = (ang) => X.place(ang, [0, 1.07, -0.43], 'patientG', 'bedHead', {}, 0.25, -1);
   const mS = me('or_s'), mM = me('or_m');
@@ -58,23 +58,23 @@ export default function spec() {
   // ---------- 3. can't move a muscle: frost creeps over the sheet, only the eyes dart (push) ----------
   const frost = (ang, t0) => (g, tl, v, t) => { const k = ss((t - t0) / 1.0); if (k <= 0) return; g.save();
     const P = [[0, 1.1, -1.85], [0, 1.12, -1.35], [0, 1.15, -0.95], [0, 1.1, -0.66]].map((q) => X.proj(ang, q));
-    P.forEach(([x, y, pp], i) => { const a = cl(k * 4 - i); if (a <= 0) return; g.globalAlpha = 0.55 * a; const r = 0.3 * pp; const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, 'rgba(210,245,255,0.95)'); gr.addColorStop(1, 'rgba(120,200,255,0)'); g.fillStyle = gr; g.beginPath(); g.ellipse(x, y, r, r * 0.55, 0, 0, 2 * PI); g.fill();
+    P.forEach(([x, y, pp], i) => { const a = cl(k * 4 - i); if (a <= 0) return; g.globalAlpha = 0.8 * a; const r = 0.34 * pp; const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, 'rgba(210,245,255,0.95)'); gr.addColorStop(1, 'rgba(120,200,255,0)'); g.fillStyle = gr; g.beginPath(); g.ellipse(x, y, r, r * 0.55, 0, 0, 2 * PI); g.fill();
       g.globalAlpha = a; g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 3; for (let j = 0; j < 5; j++) { const cx = x + ((j * 53) % 9 - 4) * 0.05 * pp, cy = y + ((j * 31) % 5 - 2) * 0.03 * pp, s = 0.025 * pp * (0.6 + 0.4 * sin(t * 3 + j)); for (let b = 0; b < 3; b++) { const an = b * PI / 3; g.beginPath(); g.moveTo(cx - cos(an) * s, cy - sin(an) * s); g.lineTo(cx + cos(an) * s, cy + sin(an) * s); g.stroke(); } } });
     g.restore(); };
   const T3 = L0(2) - 0.5, O3 = { ex: 'scared', lookAt: [[0, 1], [0.6, 0], [1.0, 1], [1.4, 0], [1.8, 1], [2.2, 0], [2.6, 1]] };
-  X.shot('or_s', L0(2), tAnd2, { label: '3 frozen: frost creeps over the sheet', cam: X.KC(L0(2), [[L0(2), sx - 20, 1260, zS * 1.04], [tAnd2, mS.hx + 60, mS.hy - 40, zS * 1.3]]),
+  X.shot('or_s', L0(2), tAnd2, { label: '3 frozen: frost creeps over the sheet', cam: X.KC(L0(2), [[L0(2), sx - 20, 1260, zS * 1.04], [tAnd2, 650, 1230, zS * 1.3]]),
     people: [dS2.who, you(mS, T3, O3)], fore: [layer('or_s', 'mid'), frost('or_s', L0(2) + 0.1), tubeEnd('or_s', mS), dS2.cap] });
   // ---------- 4. (POV up-right) the surgeons haven't started: the right surgeon lifts a silver tool, holds it, waits ----------
   const O4 = { at: 0.3 }, d4 = doc('sR', qR, 'docScope', O4, tAnd2 - 0.1, clipQ);
   const ivLv = (t) => (t < L0(6) ? 0.55 : lerp(0.55, 0.1, ss((t - tBut6) / 1.2)));
   X.whip(tAnd2, { dx: -150 });
-  X.shot('or_q', tAnd2, L0(3), { label: '4 the surgeon lifts a tool, waits', cam: X.KC(tAnd2, [[tAnd2, 900, 1560, 0.84], [L0(3), 880, 1640, 0.92]]), people: [d4.who],
+  X.shot('or_q', tAnd2, L0(3), { label: '4 the surgeon lifts a tool, waits', cam: X.KC(tAnd2, [[tAnd2, 900, 1700, 0.84], [L0(3), 880, 1690, 0.9]]), people: [d4.who],
     fore: [ivBag('or_q', [0.4, 2.0, -1.2], ivLv), layer('or_q', 'drape'), d4.cap, tool(qR, 'docScope', O4, tAnd2 - 0.1)] });
   X.key(tAnd2, L0(3), 'tool', (t) => { const h = X.jointAt(qR, 'docScope', t - tAnd2 + 0.1, O4, 'CF'); return [h[0] - 0.2 * qR.r, h[1] - 0.6 * qR.r, h[0] + 0.9 * qR.r, h[1] + 0.6 * qR.r]; });
   // ---------- 5. you can hear them talking (POV, both surgeons chat: sound arcs from the masks) ----------
   const d5L = doc('sL', pL, 'calmWatch', { talk: 1, ph: 0.6 }, L0(3) - 2, clipP), d5R = doc('sR', pR, 'calmWatch', { talk: 1, ph: 0.1 }, L0(3) - 1, clipP), D5 = docs([d5L, d5R]);
   X.whip(L0(3), { dx: 150 });
-  X.shot('or_p', L0(3), tRight, { label: '5 you hear them talking', cam: X.KC(L0(3), [[L0(3), 830, 1500, 0.92], [tRight, 830, 1470, 1.0]]), people: D5.people,
+  X.shot('or_p', L0(3), tRight, { label: '5 you hear them talking', cam: X.KC(L0(3), [[L0(3), 825, 1500, 0.92], [tRight, 825, 1470, 0.97]]), people: D5.people,
     fore: [layer('or_p', 'drape'), ...D5.caps, talkArcs(pL, 0), talkArcs(pR, 0.5)] });
   // ---------- 6. right above your face (side): MATCH CUT head-to-head onto the far surgeon leaning over your head ----------
   const zM6 = X.matchZ(pL, 1.0, sL), d6 = doc('sL', sL, 'docScope', { at: 0.2 }, tRight - 0.1, clipS);
@@ -94,12 +94,12 @@ export default function spec() {
   // ---------- 9. you can't even breathe (side, portal out): the sheet over your chest stays flat, eyes wide ----------
   X.portal({ t0: L0(5), t1: L0(5) + 0.35, open: false, at: (t) => X.scr(t, mouthS), fn: (t) => X.pic(B3.tubeBoard, t - (tBut4 - 0.3)) });
   const d9 = doc('sL', sL, 'calmWatch', { ph: 0.3, talk: 1 }, L0(5) - 3, clipS);
-  X.shot('or_s', L0(5), tA5, { label: '9 you cannot breathe: the chest stays flat', cam: X.KC(L0(5), [[L0(5), mS.hx + 120, mS.hy - 30, zS * 1.12], [tA5, mS.hx + 180, mS.hy - 60, zS * 1.0]]),
+  X.shot('or_s', L0(5), tA5, { label: '9 you cannot breathe: the chest stays flat', cam: X.KC(L0(5), [[L0(5), 670, 1230, zS * 1.2], [tA5, 690, 1240, zS * 1.04]]),
     people: [d9.who, you(mS, L0(5) - 1, { ex: 'scared', lookAt: [[0, 1], [0.5, 0], [0.9, 1]] })], fore: [layer('or_s', 'mid'), tubeEnd('or_s', mS), d9.cap] });
   // ---------- 10. a machine breathes for you (head end): the bellows pump, the monitor's breath wave; push to the bellows ----------
   const bel = pt('or_m', 'bellows'), zB = 1.75;
   X.whip(tA5, { dx: -150 });
-  X.shot('or_m', tA5, L0(6), { label: '10 the machine breathes for you', so: { pump: 1 }, cam: X.KC(tA5, [[tA5, 820, 1380, 1.0], [tA5 + 1.0, 760, 1360, 1.08], [L0(6) - 0.5, bel[0] + 40, bel[1] - 10, zB], [L0(6), bel[0] + 20, bel[1] - 20, zB * 1.1]]),
+  X.shot('or_m', tA5, L0(6), { label: '10 the machine breathes for you', so: { pump: 1 }, cam: X.KC(tA5, [[tA5, 860, 1380, 1.0], [tA5 + 1.0, 820, 1360, 1.06], [L0(6) - 0.5, bel[0] + 40, bel[1] - 10, zB], [L0(6), bel[0] + 20, bel[1] - 20, zB * 1.1]]),
     people: [you(mM, tA5 - 1, { ex: 'scared', lookAt: [[0, 1]] })], fore: [layer('or_m', 'mid'), tubeEnd('or_m', mM)] });
   X.key(tA5, L0(6), 'bellows', () => [bel[0] - 95, bel[1] - 150, bel[0] + 95, bel[1] + 130]);
   // ---------- 11. [board] one drug froze your body (whip-zoom into the machine) ----------
@@ -108,13 +108,13 @@ export default function spec() {
   // ---------- 12. not enough sleep drug (POV up-right): frame in frame out of the board onto the real bag; nearly EMPTY, a slow drip; the surgeon chats under it ----------
   const ivP = X.proj('or_q', [0.4, 2.0, -1.2]), d12 = doc('sR', qR, 'calmWatch', { talk: 1, ph: 0.4 }, tBut6 - 2, clipQ);
   X.portal({ t0: tBut6, t1: tBut6 + 0.35, open: false, at: (t) => X.scr(t, ivP), fn: (t) => X.pic(B3.drugBoard, t - L0(6)) });
-  X.shot('or_q', tBut6, L0(7), { label: '12 not enough sleep drug: the bag runs low', cam: X.KC(tBut6, [[tBut6, ivP[0] - 60, ivP[1] + 260, 1.25], [tBut6 + 0.9, ivP[0] - 120, ivP[1] + 420, 1.08], [L0(7), 960, 1520, 0.9]]), people: [d12.who],
+  X.shot('or_q', tBut6, L0(7), { label: '12 not enough sleep drug: the bag runs low', cam: X.KC(tBut6, [[tBut6, ivP[0] - 60, ivP[1] + 260, 1.25], [tBut6 + 0.9, ivP[0] - 120, ivP[1] + 420, 1.08], [L0(7), 940, 1700, 0.88]]), people: [d12.who],
     fore: [ivBag('or_q', [0.4, 2.0, -1.2], ivLv), layer('or_q', 'drape'), d12.cap, talkArcs(qR, 0.2)] });
   X.key(tBut6, L0(7), 'ivbag', () => { const s = ivP[2] / 1000; return [ivP[0] - 80 * s, ivP[1] - 270 * s, ivP[0] + 80 * s, ivP[1] + 160 * s]; });
   // ---------- 13. then the cutting starts (POV): the right surgeon's hands go down BEHIND the drape screen, the left one nods ----------
   const d13L = doc('sL', pL, 'calmWatch', { ph: 0.8 }, L0(7) - 2, clipP), d13R = doc('sR', pR, 'docScope', { at: 0.15 }, L0(7) - 0.1, clipP), D13 = docs([d13L, d13R]);
   X.whip(L0(7), { dx: 150 });
-  X.shot('or_p', L0(7), tAnd7, { label: '13 the cutting starts (behind the screen)', cam: X.KC(L0(7), [[L0(7), 900, 1560, 0.95], [tAnd7, 920, 1660, 1.05]]), people: D13.people, fore: [layer('or_p', 'drape'), ...D13.caps] });
+  X.shot('or_p', L0(7), tAnd7, { label: '13 the cutting starts (behind the screen)', cam: X.KC(L0(7), [[L0(7), 830, 1560, 0.92], [tAnd7, 830, 1640, 0.98]]), people: D13.people, fore: [layer('or_p', 'drape'), ...D13.caps] });
   // ---------- 14. [board] and you feel it (push into the body at the drape) ----------
   const bellyP = X.proj('or_p', [0, 1.14, -1.1]);
   X.portal({ t0: tAnd7 - 0.3, t1: tAnd7 + 0.05, at: (t) => X.scr(t, bellyP), fn: (t) => X.pic(B3.nerveBoard, t - (tAnd7 - 0.3)) });
@@ -122,7 +122,7 @@ export default function spec() {
   // ---------- 15. your heart pounds (head end, portal out): the monitor jumps 72 -> 140, the ECG spikes ----------
   const chestM = X.proj('or_m', [0, 1.12, -0.85]);
   X.portal({ t0: L0(8), t1: L0(8) + 0.35, open: false, at: (t) => X.scr(t, chestM), fn: (t) => X.pic(B3.nerveBoard, t - (tAnd7 - 0.3)) });
-  X.shot('or_m', L0(8), tA8, { label: '15 your heart pounds (the monitor)', so: { hr: L0(8) + 0.2 }, cam: X.KC(L0(8), [[L0(8), 880, 1330, 1.08], [tA8, 820, 1280, 1.2]]),
+  X.shot('or_m', L0(8), tA8, { label: '15 your heart pounds (the monitor)', so: { hr: L0(8) + 0.2 }, cam: X.KC(L0(8), [[L0(8), 870, 1330, 1.0], [tA8, 860, 1300, 1.04]]),
     people: [you(mM, L0(8) - 1, { ex: 'pain', lookAt: [[0, 1]] })], fore: [layer('or_m', 'mid'), tubeEnd('or_m', mM)] });
   // ---------- 16. a tear rolls down your cheek (side, push to your face) ----------
   const tear = (p, t0) => (g, tl, v, t) => { const u = cl((t - t0) / 1.1), r = p.r, x = p.hx - 0.38 * r - 0.1 * r * u, y = p.hy - 0.05 * r + 0.9 * r * ss(u); if (t < t0) return;
@@ -130,16 +130,18 @@ export default function spec() {
     g.strokeStyle = 'rgba(170,225,255,0.6)'; g.lineWidth = 0.05 * r; g.beginPath(); g.moveTo(p.hx - 0.38 * r, p.hy - 0.05 * r); g.lineTo(x, y - 0.12 * r); g.stroke(); glow(g, x, y, 0.3 * r, 'rgba(255,255,255,0.9)', 0.6); g.restore(); };
   const d16 = doc('sL', sL, 'calmWatch', { ph: 0.1 }, tA8 - 2, clipS);
   X.whip(tA8, { dx: 150 });
-  X.shot('or_s', tA8, L0(9), { label: '16 a tear rolls down your cheek', cam: X.KC(tA8, [[tA8, sx, 1260, zS * 1.0], [tA8 + 0.6, mS.hx + 30, mS.hy - 10, zS * 1.3], [L0(9), mS.hx + 20, mS.hy, zS * 1.42]]),
+  X.shot('or_s', tA8, L0(9), { label: '16 a tear rolls down your cheek', cam: X.KC(tA8, [[tA8, sx, 1260, zS * 1.0], [tA8 + 0.6, 670, 1215, zS * 1.3], [L0(9), 663, 1207, zS * 1.4]]),
     people: [d16.who, you(mS, tA8 - 1, { ex: 'sad', lookAt: [[0, 1]] })], fore: [layer('or_s', 'mid'), tubeEnd('or_s', mS), d16.cap, tear(mS, tA8 + 0.35)] });
   // ---------- 17. nobody notices (POV): the surgeons laugh at their own chat, looking at each other ----------
-  const d17L = doc('sL', pL, 'laugh', { dur: 3 }, L0(9) - 0.1, clipP), d17R = doc('sR', pR, 'laugh', { dur: 3 }, L0(9), clipP), D17 = docs([d17L, d17R]);
+  const d17L = doc('sL', pL, 'calmWatch', { talk: 1, ex: 'grin', ph: 0.3 }, L0(9) - 2, clipP), d17R = doc('sR', pR, 'calmWatch', { talk: 1, ex: 'grin', ph: 0.8 }, L0(9) - 1, clipP), D17 = docs([d17L, d17R]);
+  const haha = (p, ph) => (g, tl, v, t) => { const r = p.r; g.save(); g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const u = (t * 2.2 + i / 3 + ph) % 1, a = -PI / 2 + p.f * (0.5 + 0.35 * i); g.strokeStyle = `rgba(255,226,90,${0.95 * (1 - u)})`; g.lineWidth = 10;
+    const x0 = p.hx + cos(a) * (1.15 + 0.4 * u) * r, y0 = p.hy + sin(a) * (1.15 + 0.4 * u) * r; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x0 + cos(a) * 0.35 * r, y0 + sin(a) * 0.35 * r); g.stroke(); } g.restore(); };
   X.whip(L0(9), { dx: -150 });
-  X.shot('or_p', L0(9), tThe9, { label: '17 nobody notices (they laugh)', cam: X.KC(L0(9), [[L0(9), 820, 1400, 0.84], [tThe9, 820, 1380, 0.9]]), people: D17.people, fore: [layer('or_p', 'drape'), ...D17.caps] });
+  X.shot('or_p', L0(9), tThe9, { label: '17 nobody notices (they laugh)', cam: X.KC(L0(9), [[L0(9), 820, 1400, 0.84], [tThe9, 820, 1380, 0.9]]), people: D17.people, fore: [layer('or_p', 'drape'), ...D17.caps, haha(pL, 0), haha(pR, 0.5)] });
   // ---------- 18. the surgeons keep going (POV up-right): the lights blaze, he works behind the screen, the clock ticks on ----------
   const ckQ = X.proj('or_q', [-0.1, 2.35, -3.18]), d18 = doc('sR', qR, 'docScope', { at: 0.1 }, tThe9 - 0.2, clipQ);
   X.whip(tThe9, { dx: 150 });
-  X.shot('or_q', tThe9, L0(10), { label: '18 they keep going, the clock ticks on', so: { clock: 1 }, cam: X.KC(tThe9, [[tThe9, 700, 1700, 0.86], [L0(10), 640, 1660, 0.96]]), people: [d18.who],
+  X.shot('or_q', tThe9, L0(10), { label: '18 they keep going, the clock ticks on', so: { clock: 1 }, cam: X.KC(tThe9, [[tThe9, 820, 1720, 0.86], [L0(10), 800, 1700, 0.92]]), people: [d18.who],
     fore: [ivBag('or_q', [0.4, 2.0, -1.2], ivLv), layer('or_q', 'drape'), d18.cap] });
   // ---------- 19. [board] one in nineteen thousand ----------
   X.whip(L0(10), { dx: -150 });
