@@ -3,7 +3,8 @@
  "h": 2880,
  "px": 1,
  "layers": [
-  "back"
+  "back",
+  "car"
  ],
  "cam": {
   "pos": [
@@ -60,6 +61,36 @@
    1376,
    0.9646
   ],
+  "hoodFeet": [
+   892.1,
+   1778,
+   0.9583
+  ],
+  "hoodHead": [
+   892.9,
+   1304,
+   0.9579
+  ],
+  "strollFeet": [
+   1042.2,
+   1586.4,
+   0.9751
+  ],
+  "strollHead": [
+   1043.5,
+   1301.7,
+   0.975
+  ],
+  "xwStartFeet": [
+   384.5,
+   1599,
+   0.9756
+  ],
+  "xwStartHead": [
+   382.2,
+   1318.5,
+   0.9755
+  ],
   "xwFeet": [
    450.4,
    1599.7,
@@ -86,8 +117,8 @@
    0.9499
   ],
   "pedSig": [
-   956.5,
-   1078.9,
+   956.2,
+   1178.8,
    0.971
   ],
   "button": [
@@ -135,12 +166,18 @@
   "walkHead": 365.1,
   "farFeet": 483.6,
   "farHead": 489.8,
+  "hoodFeet": 572.2,
+  "hoodHead": 582.8,
+  "strollFeet": 343.4,
+  "strollHead": 347.2,
+  "xwStartFeet": 336.6,
+  "xwStartHead": 340.2,
   "xwFeet": 337.4,
   "xwHead": 340.5,
   "carRoof": 695,
   "carHood": 568.3,
   "carDoor": 688.7,
-  "pedSig": 403.5,
+  "pedSig": 402,
   "button": 391.9,
   "hydrant": 289.2,
   "mailbox": 998.3,
@@ -150,5 +187,5 @@
   "floor": 483.2
  },
  "quads": {},
- "notes": "street night: WIDE on the sidewalk down the block: the cobalt car parked at the curb, the crosswalk + the corner signal ahead, the fence, houses, trees (stand people at carFeet / curbFeet: heads small, a short establishing beat)"
+ "notes": "street night: WIDE on the sidewalk down the block: the cobalt car parked at the curb (layer car: a walker on the crosswalk passes BEHIND it), the crosswalk + the corner signal ahead, the fence, houses, trees (people at carFeet + farFeet, a walker from xwStart; heads ~160 px, feet in view: an establishing beat <= 1.5 s)"
 }

@@ -174,6 +174,7 @@ export const clinicScope = (X, q, t0 = 0, so = {}) => (g, tl, v, t) => { const {
 // clinicSeat(X, q): the engine SIT check wants a seat under a seated hip (the exam table pad / the stool are in the plate): regPlate(ang, () => seats.forEach((f) => f()))
 export const clinicSeat = (X, q) => carSeat(X, q);
 // standOn(X, ang, key, who, act, o, f, headM): a STANDING person with the FEET ON a named floor point (the rig-scale street_* sets: `<key>Feet` + `<key>Head`):
-//   placed by the head at <key>Head, then shifted so the back ankle (+ the sole) lands on <key>Feet. Returns p (use it like X.place).
-export const standOn = (X, ang, key, who, act = 'calmWatch', o = {}, f = 1, headM = 0.25) => { const p = X.place(ang, key + 'Head', who, act, o, headM, f), a = X.jointAt(p, act, 0, o, 'AB'), fl = pt(ang, key + 'Feet'), dy = fl[1] - a[1] - 0.12 * p.r;
+//   placed by the head at <key>Head, then shifted so the back ankle (+ the sole) lands on <key>Feet (walk/run: the cycle's LOWEST ankle, b12). Returns p (use it like X.place).
+//   Boss 11-26: feet show only in WIDES <= 1.5 s; street MEDIUMS are framed WAIST-UP (camera crop or the car layer in street_a).
+export const standOn = (X, ang, key, who, act = 'calmWatch', o = {}, f = 1, headM = 0.25) => { const p = X.place(ang, key + 'Head', who, act, o, headM, f), a = /^(walk|run)$/.test(act) ? [0, p.y + 0.02 * p.r] : X.jointAt(p, act, 0, o, 'AB'), fl = pt(ang, key + 'Feet'), dy = fl[1] - a[1] - 0.12 * p.r;
   p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };

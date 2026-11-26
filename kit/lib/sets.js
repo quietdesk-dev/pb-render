@@ -789,3 +789,89 @@ export const anglesStreet = {};
 for (const [k, c] of Object.entries(ST_CAMS)) for (const [sfx, o] of [['', {}], ['_night', { out: 'night' }]]) anglesStreet['street_' + k + sfx] = stA(o, c);
 for (const k of ['w', 'b']) anglesStreet['street_' + k + '_walk'] = stA({ walk: true }, ST_CAMS[k]);   // b12: the white WALK figure lit (cars get RED); default = the orange hand (cars GREEN)
 Object.assign(angles, anglesStreet);
+
+// ================= BACKYARD (builder 12, 2026-11-26; BUILD ORDER 5, 18 titles: nail, dog lick, slug, bee in the throat, hornet, fire ants, black widow, hogweed, lawn chair balloons ...) =================
+// The street's RIG-SCALE trick: everything is built in REAL metres and wrapped in a group scaled BY_S = 0.5, so the big-head rig (standing ~0.95 m, seated hip
+// ~0.27 m) reads as an adult. A US suburban backyard: the back of a cornflower house (back door + step, windows, porch light), a terracotta PATIO with a round table
+// in a red-white GINGHAM cloth to the ground (layer 'patio': a seated person behind it = legs hidden), teal chairs, a pitcher of lemonade, string lights on posts,
+// a black GRIDDLE CART with burgers + hot dogs (layer 'grill': the cook stands behind it, waist-up), a mowed striped lawn, a raised GARDEN BED (tomatoes in cages,
+// sunflowers, marigolds, layer 'bed': stand behind it), a big tree with a tire swing, a red shed, a doghouse, a hose reel, a stained privacy fence, the neighbors
+// trees + roofs beyond. Variants: '' = sunny afternoon, '_dusk' = violet-orange evening (string lights + windows + porch light glow).
+// Named points / cameras are in FINAL metres (= real x 0.5).
+const BY_S = 0.5;
+const lawnTex = (K, a, b) => K.canvasTex(256, 256, (g, w, h) => { for (let i = 0; i < 8; i++) { g.fillStyle = i % 2 ? a : b; g.fillRect(i * w / 8, 0, w / 8, h); } const r = rng(12);
+  for (let i = 0; i < 1800; i++) { g.fillStyle = `rgba(${r() < 0.5 ? '0,40,0' : '220,255,180'},${0.08 * r()})`; g.fillRect(r() * w, r() * h, 1 + r() * 2, 3 + r() * 5); } }, [12, 12]);
+const boardTex = (K, base, rep) => K.canvasTex(256, 256, (g, w, h) => { g.fillStyle = base; g.fillRect(0, 0, w, h); const r = rng(14);
+  for (let i = 0; i < 16; i++) { g.fillStyle = `rgba(${r() < 0.5 ? '40,20,0' : '255,230,200'},${0.06 + 0.06 * r()})`; g.fillRect(i * w / 16, 0, w / 16, h); g.fillStyle = 'rgba(40,20,10,0.35)'; g.fillRect(i * w / 16, 0, 2, h); } }, rep);
+const sidingTex = (K, base, rep) => K.canvasTex(256, 256, (g, w, h) => { g.fillStyle = base; g.fillRect(0, 0, w, h); for (let i = 0; i < 12; i++) { g.fillStyle = 'rgba(20,30,80,0.22)'; g.fillRect(0, i * h / 12, w, 3); g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(0, i * h / 12 + 3, w, 3); } }, rep);
+const ginghamTex = (K, c) => K.canvasTex(128, 128, (g, w, h) => { g.fillStyle = '#FFFFFF'; g.fillRect(0, 0, w, h); g.fillStyle = c + '99'; for (let i = 0; i < 8; i += 2) { g.fillRect(i * 16, 0, 16, h); g.fillRect(0, i * 16, w, 16); } }, [4, 2]);
+function backyard(K, o = {}) { const { THREE, box, cyl, mat } = K, dk = o.out === 'dusk', B = [], P = [], GR = [], BED = [], r = rng(77);
+  const wood = mat('#B0703E', { map: boardTex(K, '#B0703E', [6, 1]) }), white = mat('#F6F2EA'), steel = mat('#1C1E26', { roughness: 0.4, metalness: 0.3 });
+  { const f = K.ground(160, 160, '#ffffff'); f.material = mat('#ffffff', { map: lawnTex(K, dk ? '#2E7A3A' : '#47A844', dk ? '#3A8A44' : '#5CBF56') }); B.push(f); }
+  // the HOUSE back wall (z 6, facing -z): cornflower clapboard, white trim, 2 windows, the back door + step + porch light, a dark shingle roof edge
+  const sid = mat('#6A9AE0', { map: sidingTex(K, '#6A9AE0', [8, 2]) });
+  B.push(box(22, 3.3, 0.3, sid, 0, 1.65, 6.15), box(22, 0.25, 0.4, white, 0, 3.3, 6.0), box(22.6, 0.22, 2.0, mat('#3A3550'), 0, 3.55, 5.6).rotateX(0.32), box(22, 0.35, 0.32, mat('#E8E4DC'), 0, 0.17, 5.98));
+  for (const x of [-5.2, 5.4]) { B.push(box(1.5, 1.2, 0.06, dk ? emis(K, '#FFC870', 1.5) : mat('#BFE4F8', { roughness: 0.2 }), x, 1.65, 5.99), box(1.66, 0.1, 0.12, white, x, 2.3, 5.97), box(1.7, 0.1, 0.2, white, x, 1.0, 5.95), box(0.08, 1.2, 0.1, white, x, 1.65, 5.97));
+    for (const s of [-1, 1]) B.push(box(0.4, 1.3, 0.05, mat('#2A3A6A'), x + s * 1.0, 1.65, 5.97)); }   // shutters
+  B.push(box(1.0, 2.15, 0.08, mat('#C8382E'), 1.0, 1.1, 5.97), box(0.55, 0.7, 0.04, dk ? emis(K, '#FFD890', 1.0) : mat('#BFE4F8'), 1.0, 1.55, 5.92), box(1.2, 0.1, 0.12, white, 1.0, 2.2, 5.95), cyl(0.04, 0.04, 0.06, mat('#E8C040'), 1.38, 1.05, 5.9).rotateX(Math.PI / 2));
+  B.push(box(1.6, 0.2, 0.8, mat('#D8D2C8'), 1.0, 0.1, 5.6), box(0.16, 0.24, 0.14, dk ? emis(K, '#FFE2A0', 2.4) : mat('#F4E6B8'), 1.75, 2.0, 5.92));   // step, porch light
+  { const hr = cyl(0.28, 0.28, 0.16, mat('#2A9A5A'), 6.6, 0.5, 5.85, 18); hr.rotation.x = Math.PI / 2; B.push(hr, box(0.6, 0.1, 0.3, mat('#2A9A5A'), 6.6, 0.05, 5.85)); }   // hose reel
+  // the PATIO (pavers) + the round TABLE in a gingham cloth to the ground (layer patio) + teal chairs + lemonade
+  { const t = K.plane(9.5, 5, mat('#ffffff', { map: tileTex(K, '#C87850', '#8A4A2E', 8, [5, 3]) }), -2.25, 0.012, 3.5); t.rotation.x = -Math.PI / 2; B.push(t); }
+  const TX = -3.0, TZ = 2.6, gm = mat('#ffffff', { map: ginghamTex(K, '#D8302A') });
+  P.push(cyl(0.62, 0.62, 0.04, gm, TX, 0.75, TZ, 40), cyl(0.63, 0.66, 0.62, gm, TX, 0.43, TZ, 40));   // top + hanging cloth (to 0.12 m)
+  P.push(cyl(0.1, 0.08, 0.26, mat('#F2D040', { roughness: 0.2 }), TX + 0.15, 0.9, TZ + 0.1, 18), cyl(0.05, 0.045, 0.12, mat('#F8E890'), TX - 0.2, 0.83, TZ + 0.2, 12), cyl(0.05, 0.045, 0.12, mat('#F8E890'), TX + 0.35, 0.83, TZ - 0.15, 12));
+  const chairM = mat('#14A0A0');
+  const chair = (x, z, ry) => { const g = new THREE.Group(); g.add(box(0.48, 0.06, 0.46, chairM, 0, 0.45, 0), box(0.48, 0.5, 0.05, chairM, 0, 0.75, -0.22)); for (const sx of [-0.2, 0.2]) for (const sz of [-0.2, 0.2]) g.add(cyl(0.02, 0.02, 0.45, chairM, sx, 0.22, sz, 8)); g.position.set(x, 0, z); g.rotation.y = ry; return g; };
+  B.push(chair(TX, TZ - 0.78, 0), chair(TX - 0.8, TZ + 0.1, Math.PI / 2), chair(TX + 0.8, TZ + 0.1, -Math.PI / 2));   // the yard-side chair (a seat for the person facing the house)
+  // STRING LIGHTS on 4 posts round the patio
+  const posts = [[-6.6, 1.2], [1.2, 1.2], [-6.6, 5.6], [1.2, 5.6]]; for (const [x, z] of posts) B.push(cyl(0.06, 0.07, 2.6, mat('#5A3A22'), x, 1.3, z, 8));
+  const bulbM = (i) => emis(K, ['#FFD27A', '#FFB060', '#FFE9A8'][i % 3], dk ? 3.0 : 0.6);
+  for (const [[x0, z0], [x1, z1]] of [[posts[0], posts[1]], [posts[0], posts[3]], [posts[2], posts[1]]]) for (let i = 0; i <= 14; i++) { const u = i / 14; B.push(K.sphere(0.05, bulbM(i), x0 + (x1 - x0) * u, 2.55 - 0.45 * 4 * u * (1 - u), z0 + (z1 - z0) * u)); }
+  // the GRIDDLE CART (layer grill): black steel body to the ground, red side shelves, a flat-top with burgers + hot dogs, knobs facing the cook (+z), a propane tank
+  const GX = 3.4, GZ = 3.4;
+  GR.push(box(1.05, 0.78, 0.58, steel, GX, 0.47, GZ), box(1.1, 0.05, 0.62, mat('#2A2C34'), GX, 0.89, GZ), box(1.0, 0.03, 0.52, mat('#3A3C44', { metalness: 0.5, roughness: 0.3 }), GX, 0.925, GZ));
+  GR.push(box(1.1, 0.14, 0.04, steel, GX, 0.99, GZ - 0.3));   // the low back splash (camera side)
+  for (const s of [-1, 1]) GR.push(box(0.4, 0.04, 0.5, mat('#D8302A'), GX + s * 0.75, 0.88, GZ));
+  for (let i = 0; i < 4; i++) GR.push(cyl(0.025, 0.025, 0.04, mat('#E0E0E0'), GX - 0.36 + i * 0.24, 0.8, GZ + 0.3, 10).rotateX(Math.PI / 2));
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) GR.push(cyl(0.06, 0.06, 0.05, mat('#111111'), GX + sx * 0.45, 0.06, GZ + sz * 0.22, 12).rotateZ(Math.PI / 2));
+  for (let i = 0; i < 5; i++) GR.push(cyl(0.075, 0.075, 0.035, mat('#5A2E1A'), GX - 0.38 + (i % 3) * 0.2, 0.955, GZ - 0.12 + Math.floor(i / 3) * 0.2, 16));
+  for (let i = 0; i < 3; i++) { const d = cyl(0.025, 0.025, 0.2, mat('#C8442A'), GX + 0.28, 0.96, GZ - 0.15 + i * 0.1, 10); d.rotation.z = Math.PI / 2; GR.push(d); }
+  GR.push(cyl(0.15, 0.15, 0.45, mat('#F4F4F4'), GX - 0.75, 0.25, GZ, 16));
+  // the RAISED GARDEN BED (layer bed): a wood box 2.6 x 1.1, 0.5 tall; tomatoes in wire cages, sunflowers at the ends, marigolds along the front
+  const BX = 3.0, BZ = -4.2;
+  BED.push(box(2.6, 0.5, 0.08, wood, BX, 0.25, BZ + 0.55), box(2.6, 0.5, 0.08, wood, BX, 0.25, BZ - 0.55), box(0.08, 0.5, 1.1, wood, BX - 1.3, 0.25, BZ), box(0.08, 0.5, 1.1, wood, BX + 1.3, 0.25, BZ), box(2.5, 0.04, 1.0, mat('#5A3A24'), BX, 0.46, BZ));
+  for (let i = 0; i < 4; i++) { const x = BX - 0.9 + i * 0.6; BED.push(cyl(0.2, 0.16, 0.7, mat('#B8B8C0', { wireframe: true }), x, 0.82, BZ - 0.1, 8), blob(K, 0.24, 0.32, 0.22, ['#2F9A3E', '#3FB24A'][i % 2], x, 0.85, BZ - 0.1));
+    for (let k = 0; k < 3; k++) BED.push(K.sphere(0.05, mat('#E8302A'), x + (r() - 0.5) * 0.3, 0.72 + r() * 0.3, BZ + 0.08 + r() * 0.05)); }
+  for (const x of [BX - 1.15, BX + 1.15]) { BED.push(cyl(0.025, 0.03, 1.6, mat('#3A8A3A'), x, 1.25, BZ - 0.3, 8)); const fl = cyl(0.16, 0.16, 0.05, mat('#F2C230'), x, 2.05, BZ - 0.27, 16); fl.rotation.x = Math.PI / 2 - 0.3; BED.push(fl, K.sphere(0.08, mat('#5A3A1A'), x, 2.05, BZ - 0.22), blob(K, 0.14, 0.06, 0.1, '#3FB24A', x + 0.1, 1.4, BZ - 0.3)); }
+  for (let i = 0; i < 9; i++) BED.push(K.sphere(0.07, mat(['#FF8A1A', '#F2C230', '#FF5A2A'][i % 3]), BX - 1.1 + i * 0.27, 0.56, BZ + 0.38));
+  // the TREE + tire swing (left back), the red SHED (right back corner), a DOGHOUSE (left fence), the privacy FENCE + the neighbors trees + roofs
+  B.push(cyl(0.28, 0.4, 3.6, mat('#6A4428'), -4.6, 1.8, -8), blob(K, 2.4, 1.8, 2.4, '#2F9A3E', -4.6, 4.4, -8), blob(K, 1.7, 1.4, 1.7, '#4FC25A', -3.4, 5.0, -7.4), blob(K, 1.6, 1.3, 1.6, '#248A48', -5.8, 4.9, -8.6));
+  { const br = carBar(K, [-4.6, 3.6, -8], [-2.6, 3.9, -7.6], 0.16, mat('#6A4428')); B.push(br); for (const dz of [-0.12, 0.12]) B.push(cyl(0.012, 0.012, 2.6, mat('#D8C8A0'), -2.9, 2.5, -7.66 + dz, 6)); const tire = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.11, 10, 24), mat('#1C1C22')); tire.position.set(-2.9, 1.0, -7.66); tire.rotation.y = Math.PI / 2; B.push(tire); }
+  { const SX = 6.0, SZ = -11.5, sh = mat('#C8382E'); B.push(box(3.2, 2.2, 3.0, sh, SX, 1.1, SZ)); const rf = K.cone(2.5, 1.2, mat('#3A3550'), SX, 2.8, SZ, 4); rf.rotation.y = Math.PI / 4; rf.scale.set(1, 1, 0.95); B.push(rf);
+    B.push(box(1.6, 1.8, 0.06, mat('#B02A22'), SX, 0.95, SZ + 1.52), box(0.08, 1.8, 0.08, white, SX, 0.95, SZ + 1.55), box(1.7, 0.08, 0.08, white, SX, 1.88, SZ + 1.55), carBar(K, [SX - 0.8, 0.1, SZ + 1.56], [SX + 0.8, 1.8, SZ + 1.56], 0.07, white), carBar(K, [SX + 0.8, 0.1, SZ + 1.56], [SX - 0.8, 1.8, SZ + 1.56], 0.07, white)); }
+  { const DX = -7.6, DZ = -3.2; B.push(box(0.9, 0.7, 1.1, mat('#F2C230'), DX, 0.35, DZ)); const rf = K.cone(0.85, 0.5, mat('#C8382E'), DX, 0.95, DZ, 4); rf.rotation.y = Math.PI / 4; rf.scale.set(0.85, 1, 1.05); B.push(rf, box(0.05, 0.5, 0.4, mat('#1C1C22'), DX + 0.46, 0.3, DZ), K.sphere(0.12, mat('#D8302A'), DX + 0.8, 0.04, DZ + 0.5)); }   // + a red dog bowl
+  const fence = mat('#A8683C', { map: boardTex(K, '#A8683C', [20, 1]) });
+  B.push(box(18.4, 1.8, 0.08, fence, 0, 0.9, -14), box(0.08, 1.8, 20, fence, -9.2, 0.9, -4), box(0.08, 1.8, 20, fence, 9.2, 0.9, -4));
+  for (let x = -9; x <= 9; x += 2.4) B.push(box(0.12, 1.9, 0.12, mat('#7A4A28'), x, 0.95, -13.95));
+  for (let i = 0; i < 9; i++) { const x = -14 + i * 3.6 + r() * 1.5, z = -17 - r() * 3, s = 1 + r() * 0.8; B.push(cyl(0.15 * s, 0.2 * s, 2.5 * s, mat('#6A4428'), x, 1.25 * s, z), blob(K, 1.6 * s, 1.4 * s, 1.6 * s, ['#2F9A3E', '#3FB24A', '#248A48'][i % 3], x, 3.2 * s, z)); }
+  for (const [x, c] of [[-8, '#F07A5A'], [4, '#F2E6CC'], [14, '#B48AE8']]) { B.push(box(7, 3.6, 5, mat(c), x, 1.8, -24)); const rf = K.cone(5.2, 2, mat('#2A3A6A'), x, 4.6, -24, 4); rf.rotation.y = Math.PI / 4; rf.scale.set(1, 1, 0.75); B.push(rf); }
+  const L = o.layers || [], W = (arr, layer) => { const g = new THREE.Group(); arr.forEach((m) => g.add(m)); if (layer && L.includes(layer)) g.userData.layer = layer; return g; };
+  const G = new THREE.Group(); G.add(W(B), W(P, 'patio'), W(GR, 'grill'), W(BED, 'bed')); G.scale.setScalar(BY_S); return G; }
+const byStage = (o) => o.out === 'dusk'
+  ? { mood: 'night', fov: 40, fog: [14, 60], fogColor: '#4a2e6a', sky: ['#1e1a5a', '#6a3a8a', '#ff9a5a'], ambient: 1.3, ambientSky: '#b8a0ff', keyColor: '#ffb070', keyIntensity: 1.0, keyPos: [-6, 4, -8], shadowSize: 4, bloom: 0.4, bloomThreshold: 0.82, dof: 0.008, sat: 1.32, con: 1.08, shadowTint: '#2a1e6a', highTint: '#ffb070' }
+  : { mood: 'golden', fov: 40, fog: [16, 70], fogColor: '#a8d0f0', sky: ['#2f6fe0', '#6fb0f0', '#ffe8c0'], ambient: 1.0, ambientSky: '#dfeaff', keyColor: '#fff0c8', keyIntensity: 1.35, keyPos: [-4, 7, 3], shadowSize: 4, bloom: 0.2, bloomThreshold: 0.92, dof: 0.008, sat: 1.4, con: 1.06, shadowTint: '#2a3a7a', highTint: '#ffd8a8' };
+// points (FINAL metres): standing = xFeet (ground) + xHead (about where the head lands; standOn lands the feet); seated = xHip (by: 'hip') + xHead
+const BY_PTS = { tblHip: [-1.5, 0.275, 0.92], tblHead: [-1.5, 0.71, 0.92], tableTop: [-1.5, 0.385, 1.3], pitcher: [-1.43, 0.45, 1.35], cookFeet: [1.7, 0.006, 2.0], cookHead: [1.7, 0.89, 2.0], griddle: [1.7, 0.47, 1.7],
+  bedFeet: [1.5, 0.006, -2.55], bedHead: [1.5, 0.89, -2.55], bedTop: [1.5, 0.25, -2.1], tomato: [1.2, 0.4, -2.05], lawnFeet: [-0.2, 0.006, -1.6], lawnHead: [-0.2, 0.89, -1.6], swingFeet: [-1.1, 0.006, -3.3], swingHead: [-1.1, 0.89, -3.3],
+  tire: [-1.45, 0.5, -3.83], doghouse: [-3.8, 0.2, -1.6], shed: [3.0, 0.6, -5.0], door: [0.5, 0.55, 2.98], window: [2.7, 0.82, 2.99], floor: [-0.2, 0, -1.6] };
+const BY_CAMS = {
+  w: { pos: [-0.3, 0.95, 2.75], look: [0.4, 0.3, -2.4], fov: 58, layers: ['patio', 'grill', 'bed'], notes: 'WIDE from the back door down the yard: the gingham table (left, a seated person at tblHip), the griddle (right), the lawn, the garden bed, the tree + tire swing, the shed, the fence (people at lawnFeet / swingFeet with feet in view: an establishing beat <= 1.5 s)' },
+  a: { pos: [-1.45, 0.62, 2.35], look: [-1.5, 0.52, 0.6], fov: 46, layers: ['patio'], notes: 'PATIO TABLE: seated at the gingham table facing the house (tblHip; the cloth hides the legs), lemonade in front, the lawn + tree + shed + fence behind' },
+  b: { pos: [1.55, 0.6, 0.55], look: [1.7, 0.66, 2.2], fov: 44, layers: ['grill'], notes: 'GRIDDLE: the cook behind the flat-top (cookFeet; the cart hides the legs), burgers + hot dogs in front, the house: back door, window, porch light, string lights behind' },
+  c: { pos: [1.35, 0.62, -0.45], look: [1.5, 0.6, -2.6], fov: 44, layers: ['bed'], notes: 'GARDEN: standing behind the raised bed (bedFeet; tomatoes in cages, marigolds, sunflowers hide the legs), the lawn, the shed + fence + neighbors behind' },
+};
+const byA = (o, c) => (K) => ({ stage: byStage(o), layers: c.layers, add: [backyard(K, { ...o, layers: c.layers })], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: o.out === 'dusk' ? 1.35 : 0.92, points: BY_PTS, quads: {}, notes: `backyard ${o.out || 'day'}: ${c.notes}` });
+export const anglesBackyard = {};
+for (const [k, c] of Object.entries(BY_CAMS)) for (const [sfx, o] of [['', {}], ['_dusk', { out: 'dusk' }]]) anglesBackyard['yard_' + k + sfx] = byA(o, c);
+Object.assign(angles, anglesBackyard);

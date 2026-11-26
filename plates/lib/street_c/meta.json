@@ -60,6 +60,36 @@
    1278.8,
    0.9133
   ],
+  "hoodFeet": [
+   4985.1,
+   2287.5,
+   0.9038
+  ],
+  "hoodHead": [
+   5044.1,
+   1045.1,
+   0.9024
+  ],
+  "strollFeet": [
+   266.1,
+   2203.4,
+   0.9123
+  ],
+  "strollHead": [
+   259.1,
+   1070.7,
+   0.9112
+  ],
+  "xwStartFeet": [
+   -2526.5,
+   7952.4,
+   0.3829
+  ],
+  "xwStartHead": [
+   -2854.4,
+   -134.1,
+   0.3222
+  ],
   "xwFeet": [
    -1253.4,
    5426.4,
@@ -86,9 +116,9 @@
    0.8886
   ],
   "pedSig": [
-   1817.6,
-   186.9,
-   0.9015
+   1813.3,
+   572,
+   0.9019
   ],
   "button": [
    1637.3,
@@ -135,12 +165,18 @@
   "walkHead": 1397.5,
   "farFeet": 1339.3,
   "farHead": 1367.2,
+  "hoodFeet": 1502.9,
+  "hoodHead": 1546,
+  "strollFeet": 1368.3,
+  "strollHead": 1404,
+  "xwStartFeet": 9897.6,
+  "xwStartHead": 12081.6,
   "xwFeet": 6029,
   "xwHead": 6638.4,
   "carRoof": 2400.6,
   "carHood": 2364.6,
   "carDoor": 1755.1,
-  "pedSig": 1574.5,
+  "pedSig": 1560.9,
   "button": 1528.1,
   "hydrant": 1478,
   "mailbox": 1088,
@@ -150,5 +186,5 @@
   "floor": 1368.9
  },
  "quads": {},
- "notes": "street day: SIDEWALK PROFILE from across the lane: a person walking / standing on the sidewalk (walkFeet), the fence + mailboxes + trees + houses behind; a walk crosses screen left-right along z"
+ "notes": "street day: SIDEWALK PROFILE from across the lane: a person standing on the sidewalk (walkFeet; frame waist-up), the fence + mailboxes + trees + houses behind; a WALK crosses screen left-right along +z (strollFeet, a wide <= 1.5 s: the plate holds ~0.8 m of walk)"
 }
