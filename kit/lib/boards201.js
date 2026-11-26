@@ -122,7 +122,7 @@ export function microBoard(g, u, o = {}) { const PA = o.poisonAt ?? 1.3, PO = o.
 export function trialBoard(g, u, o = {}) { const pop = ss(u / 0.3), CX = 540;
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#3A1466'], [1, '#14082A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 820, 1000, 'rgba(140,90,255,0.5)', 0.8);
   for (let i = 0; i < 14; i++) { const q = fr(u * 0.15 + rnd(i)); g.fillStyle = `rgba(255,220,120,${0.5 * sin(q * PI)})`; g.beginPath(); g.arc(80 + rnd(i + 9) * 920, 1900 - q * 1900, 4 + 4 * rnd(i + 2), 0, 7); g.fill(); }
-  const sc = lerp(0.9, 1, pop), pw = 780, ph = 1560; g.save(); g.translate(CX, 930); g.scale(sc, sc); g.rotate(-0.03 + 0.01 * sin(u * 2)); g.globalAlpha = pop;
+  const sc = lerp(0.78, 0.86, pop), pw = 780, ph = 1560; g.save(); g.translate(CX, 1130); g.scale(sc, sc); g.rotate(-0.03 + 0.01 * sin(u * 2)); g.globalAlpha = pop;
   g.fillStyle = INK; g.beginPath(); g.roundRect(-pw / 2 - 24, -ph / 2 - 24, pw + 48, ph + 48, 80); g.fill(); g.fillStyle = '#0E0A1E'; g.beginPath(); g.roundRect(-pw / 2, -ph / 2, pw, ph, 60); g.fill();
   g.fillStyle = INK; g.beginPath(); g.roundRect(-90, -ph / 2 + 18, 180, 40, 20); g.fill();
   // the poster: the fuzzy leftovers

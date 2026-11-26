@@ -9,6 +9,7 @@ const ANG = ['kitchen2_b', 'bed_door', 'kitchen2_d', 'kitchen2_e', 'kitchen2_i',
 const X = await S0('s201-old-pasta', ANG);
 const { sin, cos, max, min, PI, abs, floor, hypot } = Math;
 const WHO = 'pastaKid', SEATY = 1.15;
+const shiftP = (p, dx, dy) => { p.x += dx; p.y += dy; p.hx += dx; p.hy += dy; p.chest = [p.chest[0] + dx, p.chest[1] + dy]; p.belly = [p.belly[0] + dx, p.belly[1] + dy]; return p; };
 export default function spec() {
   const { w, L0, L1 } = X, END = X.dur;
   // word times: letter estimates, except the in-line pauses measured on _take.wav (silencedetect): see the shot list
@@ -34,7 +35,7 @@ export default function spec() {
   const Dd = 'kitchen2_d', bD = X.proj(Dd, [-1.42, 0.95, -2.2]), sD = bD[2] / 1000, mwD = pt(Dd, 'mw');
   X.whip(tK, { zoom: 0.16 });
   const dayOf = (t) => 1 + min(4, floor(cl((t - tK - 0.15) / 1.3) * 5));
-  X.shot(Dd, tK, tNot, { label: '5 it sat out (5 days on the counter)', so: { lapse: tK }, cam: X.KC(tK, [[tK, bD[0], bD[1] - 120, 2.0], [tK + 0.5, (bD[0] + mwD[0]) / 2 + 60, bD[1] - 300, 1.12], [tNot, (bD[0] + mwD[0]) / 2 + 60, bD[1] - 320, 1.18]]),
+  X.shot(Dd, tK, tNot, { label: '5 it sat out (5 days on the counter)', so: { lapse: tK }, cam: X.KC(tK, [[tK, bD[0], bD[1] - 120, 2.0], [tK + 0.5, bD[0] - 260, bD[1] - 300, 1.12], [tNot, bD[0] - 240, bD[1] - 320, 1.18]]),
     fore: [layer(Dd, 'island'), bowlFore(bD, sD * 0.62, (t) => ({ fuzz: cl((t - tK) / 1.4), tag: `DAY ${dayOf(t)}` })), flyFore(bD, sD)] });
   X.key(tK + 0.5, tNot, 'bowl', () => [bD[0] - 110 * sD, bD[1] - 60 * sD, bD[0] + 110 * sD, bD[1] + 80 * sD]);
   X.over.push((g, t) => { if (t < tK + 0.1 || t >= tNot) return; const u = (t - tK - 0.1) / 1.3, ph2 = (u * 5) % 1, night = cl(u) < 1 ? 0.5 - 0.5 * cos(ph2 * 2 * PI) : 0; g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgba(70,90,200,${0.45 * night})`; g.fillRect(0, 0, 1080, 1920); g.restore(); });
@@ -45,9 +46,9 @@ export default function spec() {
     fore: [layer(E, 'mid'), layer(E, 'island'), (g, tl, v, t) => B1.fridgeXray(g, FR, ss((t - tNot - 0.12) / 0.45), t, { empty: true })] });
   X.key(tNot, tL3, 'fridge', () => FR);
   // ---------- 7. he figured the microwave would fix it: behind the island, a proud nod, the microwave glowing behind him ----------
-  const I = 'kitchen2_i', IN = 'kitchen2_i_night', pi = X.place(I, 'islandHead', WHO, 'proudNod', {}, 0.25, 1), zI = X.headZ(pi, 400), clipI = pt(I, 'islandBack')[1] - 4, mwI = pt(I, 'mw');
+  const I = 'kitchen2_i', IN = 'kitchen2_i_night', pi = X.place(I, [-1.5, 1.45, -1.62], WHO, 'proudNod', {}, 0.25, 1), zI = X.headZ(pi, 400), clipI = pt(I, 'islandBack')[1] - 4, mwI = pt(I, 'mw');
   X.whip(tL3, { dx: -150 });
-  X.shot(I, tL3, tMw, { label: '7 he trusts the microwave', so: { mw: 1 }, cam: X.KC(tL3, [[tL3, (pi.hx + mwI[0]) / 2 + 40, pi.hy + 1.5 * pi.r, zI * 0.98], [tMw - 0.3, (pi.hx + mwI[0]) / 2 + 20, pi.hy + 1.6 * pi.r, zI * 1.04], [tMw, mwI[0], mwI[1], 2.1]]),
+  X.shot(I, tL3, tMw, { label: '7 he trusts the microwave', so: { mw: 1 }, cam: X.KC(tL3, [[tL3, pi.hx - 0.7 * pi.r, pi.hy + 1.5 * pi.r, zI * 0.96], [tMw - 0.3, pi.hx - 0.9 * pi.r, pi.hy + 1.6 * pi.r, zI * 1.02], [tMw, mwI[0] + 40, mwI[1], 2.1]]),
     people: [X.who('me', pi, [[tL3 - 0.1, 'proudNod', { at: 0.2 }]], { clipBelow: clipI })], fore: [layer(I, 'island')] });
   // ---------- 8-9. [board] INSIDE the microwave: the germs shrivel + pop... but the poison they made stays (push into the bowl) ----------
   X.whip(tMw, { zoom: 0.16 });
@@ -59,19 +60,21 @@ export default function spec() {
     people: [X.who('me', kw, [[tAnd4 - 0.3, 'eat', { prop: 'forkPasta', bites: 1 }]], { clipBelow: X.proj(Wk, [0, 0.78, -1.03])[1] })], fore: [layer(Wk, 'mid'), layer(Wk, 'island'), bowlFore(bW, sW * 0.62, () => ({ steam: 1, poison: 1, fuzz: 0.3 }))] });
   // ---------- 11. he goes out to play sports: the soccer field at dusk, the kick ----------
   const Fd = 'field_a', pf = X.place(Fd, 'fieldHead', WHO, 'kick', {}, 0.25, 1), zF = X.headZ(pf, 340), K0 = tL5 - 0.3, KT = 0.72 + 0.43 * 0.45;
-  const foot = X.jointAt(pf, 'kick', KT, {}, 'AF'), ballAt = (t) => { const u = t - (K0 + KT); if (u < 0) return [foot[0] + 0.25 * pf.r, foot[1] - 0.15 * pf.r, 0.32 * pf.r, 0]; const k = 1 - Math.exp(-u * 2.2); return [foot[0] + 0.25 * pf.r + 900 * k, foot[1] - 0.15 * pf.r - 620 * k - 200 * sin(min(1, u) * PI), 0.32 * pf.r * (1 - 0.7 * k), u * 14]; };
+  { const a = X.jointAt(pf, 'kick', 0, {}, 'AB'), fl = pt(Fd, 'fieldFeet'); shiftP(pf, 0, fl[1] - a[1] - 0.12 * pf.r); }
+  const hipF = X.jointAt(pf, 'kick', KT, {}, 'H');
+  const foot = X.jointAt(pf, 'kick', KT, {}, 'AF'), ballAt = (t) => { const u = t - (K0 + KT); if (u < 0) return [foot[0] + 0.3 * pf.r, foot[1] - 0.2 * pf.r, 0.42 * pf.r, 0]; const k = 1 - Math.exp(-u * 2.2); return [foot[0] + 0.3 * pf.r + 900 * k, foot[1] - 0.2 * pf.r - 620 * k - 200 * sin(min(1, u) * PI), 0.42 * pf.r * (1 - 0.7 * k), u * 14]; };
   X.whip(tL5, { dx: 150 });
-  X.shot(Fd, tL5, tAnd5, { label: '11 he plays soccer', cam: X.KC(tL5, [[tL5, pf.hx + 0.6 * pf.r, pf.hy + 3.2 * pf.r, zF * 0.92], [tAnd5, pf.hx + 1.0 * pf.r, pf.hy + 3.0 * pf.r, zF * 0.98]]),
+  X.shot(Fd, tL5, tAnd5, { label: '11 he plays soccer', cam: X.KC(tL5, [[tL5, hipF[0] + 0.3 * pf.r, pf.hy + 2.9 * pf.r, zF * 0.9], [tAnd5, hipF[0] + 0.6 * pf.r, pf.hy + 2.8 * pf.r, zF * 0.96]]),
     people: [X.who('me', pf, [[K0, 'kick', {}]])], fore: [(g, tl, v, t) => { const [x, y, r, rot] = ballAt(t); if (t < K0 + KT) contact(g, x, y + r * 0.9, r * 1.1, r * 0.3, 0.6); B1.soccerBall(g, x, y, r, rot); }] });
   // ---------- 12-13. home 30 minutes later, sick: the dark kitchen, behind the island, clutching his belly; the microwave clock jumps +30; push to his sick face ----------
-  const pn = X.place(IN, 'islandHead', WHO, 'bellyClutch', { at: 0.1, rock: 1 }, 0.25, 1), zN = X.headZ(pn, 400), mwN = pt(IN, 'mw'), mcN = pt(IN, 'mwClock');
+  const pn = X.place(IN, [-1.5, 1.45, -1.62], WHO, 'bellyClutch', { at: 0.1, rock: 1 }, 0.25, 1), zN = X.headZ(pn, 400), mwN = pt(IN, 'mw'), mcN = pt(IN, 'mwClock');
   X.whip(tAnd5, { dx: -150 });
-  X.shot(IN, tAnd5, tL6, { label: '12 home 30 min later, 13 sick', so: { clockJump: tAnd5 + 0.45, sick: tSick }, cam: X.KC(tAnd5, [[tAnd5, (pn.hx + mwN[0]) / 2 + 60, pn.hy + 1.5 * pn.r, zN * 1.0], [tSick, (pn.hx + mwN[0]) / 2 + 60, pn.hy + 1.45 * pn.r, zN * 1.04], [tSick + 0.7, pn.hx - 0.3 * pn.r, pn.hy + 0.7 * pn.r, zN * 1.42], [tL6, pn.hx - 0.3 * pn.r, pn.hy + 0.6 * pn.r, zN * 1.48]]),
+  X.shot(IN, tAnd5, tL6, { label: '12 home 30 min later, 13 sick', so: { clockJump: tAnd5 + 0.45, sick: tSick }, cam: X.KC(tAnd5, [[tAnd5, pn.hx - 0.8 * pn.r, pn.hy + 1.5 * pn.r, zN * 0.96], [tSick, pn.hx - 0.75 * pn.r, pn.hy + 1.45 * pn.r, zN * 1.0], [tSick + 0.7, pn.hx - 0.1 * pn.r, pn.hy + 0.9 * pn.r, zN * 1.35], [tL6, pn.hx - 0.1 * pn.r, pn.hy + 0.85 * pn.r, zN * 1.4]]),
     people: [X.who('me', pn, [[tAnd5 - 0.4, 'bellyClutch', { at: 0.1, rock: 1 }]], { clipBelow: pt(IN, 'islandBack')[1] - 4 })], fore: [layer(IN, 'island'), (g, tl, v, t) => { if (t < tSick + 0.2) return; for (let i = 0; i < 2; i++) { const q = ((t - tSick) * 0.9 + i * 0.5) % 1, x = pn.hx + (i ? -1.15 : 1.1) * pn.r, y = pn.hy - 0.5 * pn.r + q * 0.9 * pn.r; g.fillStyle = `rgba(160,225,255,${0.95 * (1 - q)})`; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 22); g.quadraticCurveTo(x + 13, y, x, y + 11); g.quadraticCurveTo(x - 13, y, x, y - 22); g.fill(); g.stroke(); } }] });
   // ---------- 14-15. his head pounds (both hands at the temples, red throb rings), then he throws up over the bucket for hours (the wall clock spins) ----------
   const A = 'bed_teen_a_dark', seat = X.proj(A, [-0.3, 0.54, -1.08]), SBo = { seated: 1, gagAt: tAnd6 - tL6 + 0.4 }, pa = X.place(A, seat, WHO, 'sickBed', SBo, 0.25, 1, { by: 'hip' }), zA = X.headZ(pa, 400), chA = pt(A, 'chestTop'), ckA = X.proj(A, [-0.55, 2.2, -2.18]);
   X.whip(tL6, { dx: 150 });
-  X.shot(A, tL6, tL7, { label: '14 his head pounds, 15 throws up for hours', so: { spin: tAnd6 + 0.2 }, cam: X.KC(tL6, [[tL6, pa.hx + 30, pa.hy + 1.3 * pa.r, zA * 1.0], [tAnd6, pa.hx + 20, pa.hy + 1.4 * pa.r, zA * 1.05], [tAnd6 + 0.6, (pa.hx + chA[0]) / 2 + 30, (ckA[1] + chA[1]) / 2 + 20, 0.86], [tL7, (pa.hx + chA[0]) / 2 + 30, (ckA[1] + chA[1]) / 2 + 10, 0.89]]),
+  X.shot(A, tL6, tL7, { label: '14 his head pounds, 15 throws up for hours', so: { spin: tAnd6 + 0.2 }, cam: X.KC(tL6, [[tL6, pa.hx + 30, pa.hy + 1.3 * pa.r, zA * 1.0], [tAnd6, pa.hx + 20, pa.hy + 1.4 * pa.r, zA * 1.05], [tAnd6 + 0.6, (pa.hx + ckA[0]) / 2 + 60, pa.hy + 60, 0.8], [tL7, (pa.hx + ckA[0]) / 2 + 60, pa.hy + 50, 0.83]]),
     people: [X.who('me', pa, [[tL6 - 0.2, 'sickBed', { ...SBo, gagAt: SBo.gagAt + 0.2 }]], { clipBelow: chA[1] })], fore: [layer(A, 'mid'), (g, tl, v, t) => { B1.bucket(g, chA[0] + 0.6 * pa.r, chA[1] + 6, pa.r / 150 * 1.6); if (t < tAnd6 + 0.2) B1.throbRings(g, pa.hx, pa.hy, pa.r, t); }] });
   // ---------- 16-18. after midnight he falls asleep (the phone 12:41), but the poison is still attacking his liver: the X-ray wipe over him in bed, push to the liver ----------
   const BD = 'bed_teen_b_dark', BL = 'bed_teen_b', pl = X.place(BD, 'lieHead', WHO, 'sleepHead', {}, 0.25, 1), zL = X.headZ(pl, 400), chL = pt(BD, 'lieChest'), phL = X.proj(BD, [-1.0, 0.7, -1.02]), sPL = phL[2] * 0.15 / 250;
@@ -115,7 +118,7 @@ export default function spec() {
   regPlate(D, (g, tl, v, so, t) => { const q = X.proj(D, [0.55, 1.6, -2.2]); glow(g, q[0], q[1], 700, 'rgba(255,226,160,0.5)', 0.55); });
   regPlate(EN, (g, tl, v, so, t) => { const q = X.proj(EN, [1.0, 1.0, -1.9]); glow(g, q[0], q[1], 500, 'rgba(150,220,255,0.35)', 0.4 + 0.05 * sin(t * 2)); });
   // ---------- captions + sound ----------
-  X.caps({ em: ['five-day-old', 'never', "here's", 'kitchen', 'fridge', 'microwave', 'germs', 'poison', 'destroy', 'sports', 'thirty', 'sick', 'pounds', 'hours', 'midnight', 'liver', 'morning', 'parents', 'two', 'free'], yAt: (t) => (t >= tWhy + 0.1 && t < tK ? 340 : 1400) });
+  X.caps({ em: ['five-day-old', 'never', "here's", 'kitchen', 'fridge', 'microwave', 'germs', 'poison', 'destroy', 'sports', 'thirty', 'sick', 'pounds', 'hours', 'midnight', 'liver', 'morning', 'parents', 'two', 'free'], yAt: (t) => ((t >= tWhy + 0.1 && t < tK) || t >= tNot9 ? 300 : 1400) });
   X.sf(0.05, 'chew', -16); X.sf(0.9, 'chew', -18); X.sf(tBed - 0.1, 'whoosh', -12); X.sf(tBed + 0.1, 'alarm', -20); X.sf(tWhy, 'rewind', -14); X.sf(tK - 0.1, 'whoosh', -11); X.sf(tK + 0.3, 'tick', -18); X.sf(tK + 0.9, 'tick', -18);
   X.sf(tNot - 0.1, 'whoosh', -12); X.sf(tNot + 0.15, 'scan', -18); X.sf(tL3 - 0.1, 'whoosh', -12); X.sf(tL3 + 0.4, 'beep', -20); X.sf(tMw - 0.1, 'whoosh', -10); X.sf(tMw + 0.2, 'sizzle', -18); X.sf(tMw + 1.1, 'pop', -16); X.sf(tMw + 1.4, 'pop', -18);
   X.sf(tL4 + 0.5, 'lowhit', -16); X.sf(tAnd4, 'whoosh', -12); X.sf(tAnd4 + 0.5, 'chew', -18); X.sf(tL5 - 0.1, 'whoosh', -12); X.sf(tL5 - 0.3 + 0.915, 'thump', -10); X.sf(tAnd5 - 0.1, 'whoosh', -12); X.sf(tAnd5 + 0.45, 'beep', -20);
