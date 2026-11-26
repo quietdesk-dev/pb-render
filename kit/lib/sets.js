@@ -361,7 +361,7 @@ Object.assign(angles, anglesKitchen);
 // surgeons are 2D (the spec): surgL on the far/left side, surgR on the right side; the lights hang over the table.
 function orRoom(K, o = {}) {
   const { THREE, box, cyl, mat, ground } = K, B = [], M = [], D = [];   // B = back plate, M = the table + patient (mid / drape layer), D = the drape screen + tube (POV front)
-  const wall = o.wall || '#17695F', drape = o.drape || '#2F7FD8', chrome = mat('#D8E0E6', { metalness: 0.65, roughness: 0.3 });
+  const wall = o.wall || '#1F8A7C', drape = o.drape || '#2F7FD8', chrome = mat('#D8E0E6', { metalness: 0.65, roughness: 0.3 });
   { const f = ground(10, 10, '#ffffff'); f.material = mat('#ffffff', { map: tileTex(K, '#3A1E4A', '#5A2E6A', 8, [8, 8]) }); B.push(f); }
   const wallM = mat('#ffffff', { map: tileTex(K, wall, shadeC(wall, 0.22), 10, [6, 3]) });
   B.push(box(10, 3.0, 0.15, wallM, 0, 1.5, -3.3), box(0.15, 3.0, 10, wallM, -2.6, 1.5, 0), box(0.15, 3.0, 10, wallM, 2.6, 1.5, 0), box(10, 0.12, 10, mat('#CFE4E0'), 0, 3.0, 0), box(10, 0.3, 0.05, mat(shadeC(wall, -0.35)), 0, 0.15, -3.22));
@@ -401,7 +401,7 @@ function orRoom(K, o = {}) {
     light(K, 'point', '#FF9A5A', 1.4, [1.6, 2.4, 0.8], { dist: 6 }), light(K, 'point', '#4A9AFF', 1.2, [-1.8, 2.0, -2.4], { dist: 5 }), light(K, 'point', '#FFE8C0', 1.0, [0, 1.6, -0.2], { dist: 2.5 })];
   return { B: [...B, ...Ls], M, D };
 }
-const OR_STAGE = { mood: 'interiorCool', fov: 50, fog: [5, 14], fogColor: '#0c2a40', ambient: 0.75, ambientSky: '#ffd8c0', keyColor: '#fff2d8', keyIntensity: 1.0, keyPos: [0.5, 4.5, -1.0], shadowSize: 5, bloom: 0.5, bloomThreshold: 0.86, dof: 0.01, sat: 1.3, con: 1.08, shadowTint: '#0a3a4a', highTint: '#fff0c8' };
+const OR_STAGE = { mood: 'interiorCool', fov: 50, fog: [5, 14], fogColor: '#0c2a40', ambient: 1.2, ambientSky: '#ffd8c0', keyColor: '#fff2d8', keyIntensity: 1.0, keyPos: [0.5, 4.5, -1.0], shadowSize: 5, bloom: 0.5, bloomThreshold: 0.86, dof: 0.01, sat: 1.3, con: 1.08, shadowTint: '#0a3a4a', highTint: '#fff0c8' };
 // points: patientHead (the 2D head on the pillow), mouth (the tube end), chest / belly (under the sheet), screenTop (the drape screen),
 // surgLHead/Feet (far side), surgRHead/Feet (right side), anesHead (the anesthesiologist behind the machine), bellows, lamp1/lamp2 (the light faces), scalpel, tray, clock
 const OR_PTS = { patientHead: [0, 1.07, -0.43], mouth: [-0.02, 1.1, -0.5], chest: [0, 1.12, -0.95], belly: [0, 1.12, -1.35], screenTop: [0, 1.28, -0.82],
@@ -411,12 +411,12 @@ const OR_Q = { monitor: [[-0.86, 1.56, -0.04], [-0.86, 1.56, -0.46], [-0.86, 1.2
 const OR_CAMS = {
   p: { pos: [0, 1.17, -0.36], look: [0, 1.78, -1.8], fov: 70, layers: ['drape'], notes: 'PATIENT POV (you on the table): looking up along your draped body: the drape screen + tube at the bottom (layer drape), the masked surgeons (surgL/surgR) leaning in, the lights above' },
   q: { pos: [0.05, 1.15, -0.34], look: [0.3, 1.95, -1.6], fov: 66, layers: ['drape'], notes: 'PATIENT POV tilted up-right: the right surgeon (surgR) + both lights blazing, the ceiling' },
-  s: { pos: [1.5, 1.42, 0.25], look: [-0.15, 1.1, -0.75], fov: 52, layers: ['mid'], notes: 'SIDE medium: the patient head on the pillow (left), the sheet + drape screen, the far surgeon (surgL) behind the table (mid), the machine + monitor behind the head' },
+  s: { pos: [1.87, 1.49, 0.47], look: [-0.15, 1.1, -0.75], fov: 52, layers: ['mid'], notes: 'SIDE medium: the patient head on the pillow (left), the sheet + drape screen, the far surgeon (surgL) behind the table (mid), the machine + monitor behind the head' },
   m: { pos: [0.6, 1.55, 1.1], look: [-0.42, 1.15, -0.35], fov: 50, layers: ['mid'], notes: 'HEAD END from the head-right corner: the anesthesia machine, the bellows, the monitor (quad monitor), the tube into the mouth, the patient head' },
   w: { pos: [2.4, 2.3, 2.3], look: [-0.3, 1.0, -1.4], fov: 60, layers: ['mid'], notes: 'WIDE establishing from the head-right corner: the whole table, both lights, the machine, the back wall (cabinets, x-ray viewer, door, clock)' },
 };
 const orA = (o, c) => (K) => { const R = orRoom(K, o), pov = c.layers[0] === 'drape'; return { stage: OR_STAGE, layers: c.layers, add: pov ? [...R.B, grp(K.THREE, 'drape', R.M, R.D)] : [...R.B, ...R.D, grp(K.THREE, 'mid', R.M)],
-  cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: pov ? 1.4 : hypot3(c.pos, c.look) * 0.9, exposure: o.expo ?? 0.85, points: OR_PTS, quads: OR_Q, notes: `operating room: ${c.notes}` }; };
+  cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: pov ? 1.4 : hypot3(c.pos, c.look) * 0.9, exposure: o.expo ?? 1.0, points: OR_PTS, quads: OR_Q, notes: `operating room: ${c.notes}` }; };
 export const anglesOR = {};
 for (const [k, c] of Object.entries(OR_CAMS)) anglesOR['or_' + k] = orA({}, c);
 Object.assign(angles, anglesOR);
