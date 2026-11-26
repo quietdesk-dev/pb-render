@@ -58,7 +58,7 @@ A.bellyClutch = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.2, k 
   reach(P, 'F', [S[0] + lerp(28, 22, kk), lerp(S[1] + 62, by, kk)], 1.1); reach(P, 'B', [S[0] + lerp(24, 14, kk), lerp(S[1] + 60, by + 6, kk)], 1.1); P.hF = P.hB = 'palm';
   P.ex = k > 0.3 ? 'pain' : o.ex || 'worried'; P.mouth = 0.3 * kk * (0.7 + 0.3 * sin(t * 7)); return P; };
 A.rubEye = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.15, k0 = clamp(p2p(t, at, 0.3, 0.12, 0.12), -0.3, 1.15) * (o.until != null ? 1 - ss((t - o.until) / 0.35) : 1), k2 = o.at2 != null ? clamp(p2p(t, o.at2, 0.3, 0.12, 0.12), 0, 1.15) : 0, k = max(k0, k2), kk = clamp(k, 0, 1), side = o.side || 'F';   // until: the hand comes down; at2: rubs again
-  P.head += 0.08 * kk; const H = headOf(P), c = kk * (t > at + 0.3 ? 1 : 0), E2 = [H[0] + 12 + 2.5 * cos(t * 14) * c, H[1] - 4 + 2.5 * sin(t * 14) * c], S = shoulderOf(P);
+  P.head += 0.08 * kk; const H = headOf(P), c = kk * (t > at + 0.3 ? 1 : 0), E2 = [H[0] + 17 + 1.8 * cos(t * 9) * c, H[1] - 4 + 1.8 * sin(t * 9) * c], S = shoulderOf(P);
   reach(P, side, [lerp(S[0] + 26, E2[0], kk), lerp(S[1] + 62, E2[1], kk)], 1.6); P['h' + side] = 'fist'; restArm(P, side === 'F' ? 'B' : 'F', t, 1);
   P.ex = kk > 0.4 ? 'pain' : exAt(o.exAt, t, o.ex || 'worried'); P.mouth = 0.15 * kk; return P; };
 A.sneeze = (t, o = {}) => { if (o.held) return A.pinch(t, { ...o, joltAt: o.at ?? 0.6, ahAt: o.ahAt ?? null });
