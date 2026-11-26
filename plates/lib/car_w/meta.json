@@ -288,5 +288,5 @@
    ]
   ]
  },
- "notes": "car road: WIDE front through the windshield: both front seats (dHip + pHip), the dash + wheel (layer dash), the back seat + rear window, the road behind; heads ~230 px (a <1.5 s establishing beat), frame the heads at y ~1040 (cy = p.hy - 80 / z)"
+ "notes": "car road: WIDE front through the windshield: both front seats (dHip + pHip), the dash + wheel (layer dash), the back seat + rear window, the road behind; heads ~230 px (a <1.5 s establishing beat), frame the heads at y ~1010 (cy = p.hy - 50 / z)"
 }
