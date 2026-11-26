@@ -554,7 +554,7 @@ function car(K, o = {}) { const { THREE, box, cyl, mat } = K, C = { ...CARC, ...
   for (const x of [-0.62, -0.12, 0.12, 0.62]) DASH.push(box(0.12, 0.05, 0.02, blk, x, 0.66, -0.415));
   DASH.push(box(0.36, 0.14, 0.01, mat(shadeC(C.dash, 0.12)), 0.34, 0.52, -0.415), box(0.06, 0.012, 0.012, chrome, 0.34, 0.565, -0.41));
   DASH.push(box(0.2, 0.13, 0.012, emis(K, nt ? '#1A6AA8' : '#2A4A8A', nt ? 1.6 : 0.8), 0, 0.62, -0.412));
-  DASH.push(box(0.34, 0.15, 0.012, mat('#141826'), -0.34, 0.6, -0.413)); for (const x of [-0.42, -0.26]) DASH.push(cyl(0.055, 0.055, 0.008, emis(K, nt ? '#1FA8C8' : '#E2603C', nt ? 1.0 : 0.35), x, 0.6, -0.407, 28).rotateX(Math.PI / 2), cyl(0.045, 0.045, 0.01, mat('#0E1220'), x, 0.6, -0.403, 28).rotateX(Math.PI / 2));   // dark dials + a ring (white discs read as eyes)
+  DASH.push(box(0.34, 0.15, 0.012, mat('#141826'), -0.34, 0.6, -0.413)); DASH.push(box(0.26, 0.06, 0.008, emis(K, nt ? '#1A5A8A' : '#2A3A6A', nt ? 0.9 : 0.4), -0.34, 0.6, -0.406));   // ONE wide digital display (a pair of round dials inside the wheel read as two EYES): the spec writes the mph on quad gauges
   DASH.push(carBar(K, [-0.8, 0.735, -0.92], [0.8, 0.735, -0.92], 0.06, paint), carBar(K, [-0.8, 1.27, -0.36], [0.8, 1.27, -0.36], 0.08, paint));
   for (const sx of [-1, 1]) DASH.push(carBar(K, [sx * 0.78, 0.75, -0.92], [sx * 0.75, 1.27, -0.36], 0.07, paint), box(0.14, 0.1, 0.06, paint, sx * 0.9, 0.9, -0.78), box(0.11, 0.07, 0.01, mat('#BFD8F0'), sx * 0.9, 0.9, -0.745));
   // the hood + fenders + the nose (front views), headlights
