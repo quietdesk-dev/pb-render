@@ -27,6 +27,8 @@ A.lakeShock = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 1.5, S = 
   const k = clamp(p2p(t, at, 0.3, 0.1, 0.15), -0.4, 1.2), kk = clamp(k, 0, 1), sh = kk * (1 - 0.4 * clamp((t - at - 1.0) / 0.6));
   P.lean -= 0.1 * kk; P.head -= 0.08 * kk; P.rx += 0.6 * sh * sin(t * 2 * PI * 6); P.head += 0.012 * sh * sin(t * 2 * PI * 5);
   reach(P, 'F', [S[0] + lerp(40, 4, kk), S[1] + lerp(-20, 36, kk)], 1.6); reach(P, 'B', [S[0] + lerp(36, 14, kk), S[1] + lerp(-18, 30, kk)], 1.6); P.hF = P.hB = 'palm';
+  { const t0 = at - 0.1, r = 1.5, k1 = 0.5 + 0.5 * sin(t0 * r * 2 * PI), k2 = 0.5 + 0.5 * sin((t0 * r + 0.5) * 2 * PI), A0 = { F: [lerp(0.7, 2.2, k1), lerp(1.1, 2.5, k1), 0], B: [lerp(0.6, 2.0, k2), lerp(1.0, 2.3, k2), 0] }, kb = ss((t - t0) / 0.3);
+    for (const sd of ['F', 'B']) P['a' + sd] = P['a' + sd].map((v, i) => lerp(A0[sd][i], v, kb)); }   // blend from the last splash pose (no snap)
   P.ex = kk > 0.25 ? 'scared' : 'grin'; P.mouth = kk > 0.25 ? 0.14 + 0.08 * abs(sin(t * 2 * PI * 4)) : 0; P.lookCam = 0.8; return P; };
 A.rimLeap = (t, o = {}) => { const at = o.at ?? 0.6, P = A.seated(min(t, at), { furn: false }), S = shoulderOf(P);
   if (t < at - 0.08) { restArm(P, 'F', t); restArm(P, 'B', t, 1); P.ex = 'happy'; P.mouth = 0; P.lookCam = 0.7; P.head = 0.03 * sin(t * 1.4); return P; }
