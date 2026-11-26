@@ -24,7 +24,7 @@ export default function spec() {
   const sW = X.place('kitchen_w', [0, SEATY, -1.18], WHO, 'choke', { seated: 1 }, 0.25, 1), tbW = X.proj('kitchen_w', [0, 0.78, -1.03])[1];
   const sWN = X.place('kitchen_w_night', [0, SEATY, -1.18], WHO, 'choke', { seated: 1 }, 0.25, 1);
   const mF = railMan('kitchen_f', 'chairSlam', {}), mG = railMan('kitchen_g', 'chairSlam', {}), mGN = railMan('kitchen_g_night', 'chairSlam', {});
-  const zF = X.headZ(mF, 380), zG = X.headZ(mG, 380), cbF = pt('kitchen_f', 'chairPanelBot')[1], cbG = pt('kitchen_g', 'chairPanelBot')[1];
+  const zF = X.headZ(mF, 330), zG = X.headZ(mG, 330), cbF = pt('kitchen_f', 'chairPanelBot')[1], cbG = pt('kitchen_g', 'chairPanelBot')[1];
   const plateFore = (ang) => (g) => { const [x, y, pp] = X.proj(ang, [0, 0.79, -0.84]), s = pp / 1000; contact(g, x, y + 8 * s, 150 * s, 30 * s, 0.4); g.fillStyle = '#F7F4EC'; g.beginPath(); g.ellipse(x, y, 150 * s, 52 * s, 0, 0, 7); g.fill(); g.lineWidth = 5 * s; g.strokeStyle = '#120e18'; g.stroke();
     g.fillStyle = '#E6E0D2'; g.beginPath(); g.ellipse(x, y, 110 * s, 36 * s, 0, 0, 7); g.fill(); B2.steak(g, x - 20 * s, y - 10 * s, 0.9 * s, 0.1, { squash: 0.55 }); g.strokeStyle = '#C9CED6'; g.lineWidth = 8 * s; g.beginPath(); g.moveTo(x + 120 * s, y - 20 * s); g.lineTo(x + 190 * s, y + 10 * s); g.stroke(); };
   const seatedWho = (p, t0, o, clip) => X.who('me', p, [[t0, 'choke', { seated: 1, ...o }]], { clipBelow: clip });
@@ -78,28 +78,28 @@ export default function spec() {
     const r = g.createRadialGradient(540, 820, lerp(900, 360, v), 540, 820, lerp(1400, 900, v)); r.addColorStop(0, 'rgba(0,0,10,0)'); r.addColorStop(1, `rgba(0,0,10,${0.85 * v})`); g.fillStyle = r; g.fillRect(0, 0, 1080, 1920); });
   // 13. SLAM (hard cut on the punch, back to the warm light): he throws his stomach onto the chair back
   const S13 = tSlam - 0.5, SL13 = [tSlams - S13 + 0.05, tBack - S13 + 0.05], O13 = { slams: SL13 };
-  X.shot('kitchen_f', tSlam, tOnto, { label: '13 he slams his stomach', cam: X.KC(tSlam, [[tSlam, mF.belly[0] + 0.6 * mF.r, mF.belly[1] - 0.3 * mF.r, zF * 0.9], [tOnto, mF.belly[0] + 0.5 * mF.r, mF.belly[1] - 0.4 * mF.r, zF * 0.98]]),
+  X.shot('kitchen_f', tSlam, tOnto, { label: '13 he slams his stomach', cam: X.KC(tSlam, [[tSlam, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.3 * mF.r, zF * 0.9], [tOnto, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.4 * mF.r, zF * 0.98]]),
     people: [X.who('me', mF, [[S13, 'chairSlam', O13]], { clipBelow: cbF })], fore: [chairFore('kitchen_f')] });
   // 14. [cutaway] the body X-ray over the same framing: the push squeezes the lungs, an air blast shoves the steak up
   const JF = (t, n) => X.jointAt(mF, 'chairSlam', t - S13, O13, n);
-  X.shot('kitchen_f', tOnto, tOnce, { label: `14 [cutaway] how the chair helps`, cam: X.KC(tOnto, [[tOnto, mF.belly[0] + 0.5 * mF.r, mF.belly[1] - 0.4 * mF.r, zF * 0.98], [tOnce, mF.belly[0] + 0.6 * mF.r, mF.belly[1] - 0.7 * mF.r, zF * 1.15]]),
+  X.shot('kitchen_f', tOnto, tOnce, { label: `14 [cutaway] how the chair helps`, cam: X.KC(tOnto, [[tOnto, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.4 * mF.r, zF * 0.98], [tOnce, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.7 * mF.r, zF * 1.15]]),
     people: [X.who('me', mF, [[S13, 'chairSlam', O13]], { clipBelow: cbF })], fore: [chairFore('kitchen_f'), (g, tl, v, t) => { const d = slamD(SL13, t - S13); B2.xraySlam(g, mF, (n) => JF(t, n), ss((t - tOnto) / 0.3), { d, steakUp: 0.5 * d }); }] });
   // 15. Once. Nothing. (the other angle)
   const S15 = tOnce - 0.5, O15 = { slams: [0.55] };
   X.whip(tOnce, { dx: 130 });
-  X.shot('kitchen_g', tOnce, tTwice, { label: '15 once: nothing', cam: X.KC(tOnce, [[tOnce, mG.belly[0] + 0.5 * mG.r, mG.belly[1] - 0.4 * mG.r, zG * 0.92], [tTwice, mG.belly[0] + 0.5 * mG.r, mG.belly[1] - 0.5 * mG.r, zG * 1.0]]),
+  X.shot('kitchen_g', tOnce, tTwice, { label: '15 once: nothing', cam: X.KC(tOnce, [[tOnce, mG.belly[0] + 1.25 * mG.r, mG.belly[1] - 0.4 * mG.r, zG * 0.92], [tTwice, mG.belly[0] + 1.25 * mG.r, mG.belly[1] - 0.5 * mG.r, zG * 1.0]]),
     people: [X.who('me', mG, [[S15, 'chairSlam', O15]], { clipBelow: cbG })], fore: [chairFore('kitchen_g')] });
   // 16. Twice. Nothing. (closer, kitchen_f)
   const S16 = tTwice - 0.5, O16 = { slams: [0.55] };
   X.whip(tTwice, { dx: -130 });
-  X.shot('kitchen_f', tTwice, tThird, { label: '16 twice: nothing', cam: X.KC(tTwice, [[tTwice, mF.belly[0] + 0.5 * mF.r, mF.belly[1] - 0.6 * mF.r, zF * 1.15], [tThird, mF.belly[0] + 0.5 * mF.r, mF.belly[1] - 0.7 * mF.r, zF * 1.22]]),
+  X.shot('kitchen_f', tTwice, tThird, { label: '16 twice: nothing', cam: X.KC(tTwice, [[tTwice, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.6 * mF.r, zF * 1.15], [tThird, mF.belly[0] + 1.25 * mF.r, mF.belly[1] - 0.7 * mF.r, zF * 1.22]]),
     people: [X.who('me', mF, [[S16, 'chairSlam', O16]], { clipBelow: cbF })], fore: [chairFore('kitchen_f')] });
   // 17. the third slam: the steak SHOOTS out of his mouth, the camera follows it
   const S17 = tThird - 0.4, O17 = { slams: [tThirdW - S17] }, tOut = tThirdW + 0.12;
   const mouth = (t) => { const H = X.jointAt(mG, 'chairSlam', t - S17, O17, 'Hd'); return [H[0] + 0.85 * mG.r, H[1] + 0.3 * mG.r]; };
   const m0 = mouth(tOut), fl = (t) => { const u = max(0, t - tOut); return [m0[0] + 2200 * u, m0[1] - 900 * u + 1400 * u * u]; };
   X.whip(tThird, { dx: 130 });
-  X.shot('kitchen_g', tThird, tAcross, { label: '17 the third slam: the steak flies out', cam: X.KC(tThird, [[tThird, mG.belly[0] + 0.5 * mG.r, mG.belly[1] - 0.5 * mG.r, zG * 1.0], [tOut, mG.belly[0] + 0.6 * mG.r, mG.belly[1] - 0.6 * mG.r, zG * 1.08], [tAcross, fl(tAcross)[0], fl(tAcross)[1] + 200, zG * 0.95]]),
+  X.shot('kitchen_g', tThird, tAcross, { label: '17 the third slam: the steak flies out', cam: X.KC(tThird, [[tThird, mG.belly[0] + 1.25 * mG.r, mG.belly[1] - 0.5 * mG.r, zG * 1.0], [tOut, mG.belly[0] + 1.25 * mG.r, mG.belly[1] - 0.6 * mG.r, zG * 1.08], [tAcross, fl(tAcross)[0], fl(tAcross)[1] + 200, zG * 0.95]]),
     people: [X.who('me', mG, [[S17, 'chairSlam', O17]], { clipBelow: cbG })], fore: [chairFore('kitchen_g'), (g, tl, v, t) => { if (t < tOut) return; const p = fl(t), u = t - tOut; for (let i = 1; i < 5; i++) { const q = fl(t - i * 0.035); g.fillStyle = `rgba(255,255,255,${0.45 - i * 0.09})`; g.beginPath(); g.arc(q[0], q[1], 0.4 * mG.r - i * 6, 0, 7); g.fill(); } B2.steak(g, p[0], p[1], 0.0042 * mG.r * 1.3, u * 14);
       if (u < 0.25) glow(g, m0[0], m0[1], 1.5 * mG.r, 'rgba(255,240,170,0.9)', 1 - u / 0.25); }] });
   X.key(tOut, tAcross, 'steak', (t) => { const p = fl(t), s = 0.0042 * mG.r * 1.3 * 66; return [p[0] - s, p[1] - s, p[0] + s, p[1] + s]; });
