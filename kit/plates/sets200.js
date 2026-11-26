@@ -143,4 +143,22 @@ const doorA = (K) => { const { box, mat } = K, W = world(K, { sky: 'night', fire
   W.B.push(...W.mid); W.mid.length = 0; W.mid.push(...D);
   return A(K, W, { ...stage({ night: 1 }), fog: [7, 50] }, { pos: [0.06, 1.52, DZ + 3.0], look: [0, 1.36, DZ - 2.0], fov: 46 },
     { focus: 3.3, exposure: 1.05, points: { head: [0, 1.55, DZ - 0.35], chest: [0, 1.25, DZ - 0.35], doorTop: [0, 1.13, DZ], porchLamp: [0.78, 1.93, DZ - 0.15], tub: [TUB.x, 1.4, TUB.z], sky: [-2.5, 6, -30] }, notes: 'from inside: the Dutch door (bottom half closed) frames her on the porch at night' }); };
-export const angles = { lake200_a: lakeA, yard200_a: yardA, yard200_s: yardS, yard200_b: yardB, yard200_c: yardC, door200_a: doorA };
+// ===== v2 (2026-11-26, creator: "zoomed in too much, you can't see anything"): WIDE + MEDIUM-WIDE cameras of the same world =====
+const woodpile = (K) => { const { box, mat } = K, pile = []; for (let row = 0; row < 6; row++) for (let i = 0; i < 4; i++) { const l = sh(K.cyl(0.062, 0.062, 0.42, mat('#ffffff', { map: woodTex(K, (i + row) % 2 ? '#7A5236' : '#8A6040') }), -1.25 + i * 0.13 + (row % 2) * 0.06, 0.066 + row * 0.122, -0.95)); l.rotation.x = Math.PI / 2; pile.push(l); }
+  pile.push(sh(box(0.04, 0.8, 0.04, mat('#5A4030'), -1.36, 0.4, -0.95)), sh(box(0.04, 0.8, 0.04, mat('#5A4030'), -0.77, 0.4, -0.95))); return pile; };
+// 7. WIDE lake at sunset: her waist-deep (small-medium), the dock, the far shore, string lights over the top (establishing, frame 0)
+const LW_CAM = { pos: [1.3, 1.35, -2.3], look: [0.45, 0.62, -7.6], fov: 50 };
+const lakeW = (K) => { const W = world(K, {}); return A(K, W, { ...stage(), fog: [16, 90] }, LW_CAM, { focus: 5.0, points: { head: [LAKE[0], 0.58, LAKE[1]], water: [LAKE[0], 0, LAKE[1]] }, notes: 'WIDE: the lake at sunset, her waist-deep (clip at water), dock left' }); };
+// 8. WIDE yard at dusk: YOU beside the tub (woodpile = mid hides his legs), the hose over the rim, the fire pit open toward the camera, the lake + sunset behind
+const YW_CAM = { pos: [0.85, 2.05, 3.7], look: [-0.3, 0.85, -1.6], fov: 50 };
+const yardW = (K) => { const ff = faceOf(YW_CAM.pos), W = world(K, { fire: 'under', hose: 1, fireFace: ff, fireLight: 1.2 }); W.mid.push(...woodpile(K));
+  return A(K, W, stage(), YW_CAM, { focus: 5.3, points: { you: [-1.05, 1.64, -1.25], hose: HOSE, rimC: [TUB.x, RIM, TUB.z], water: [TUB.x, TUB.water, TUB.z], fire: [TUB.x + Math.sin(ff) * 0.86, 0.14, TUB.z + Math.cos(ff) * 0.86], baseC: [TUB.x, TUB.base, TUB.z] }, notes: 'WIDE yard: YOU (legs behind the woodpile), the whole tub, hose, fire pit toward the camera' }); };
+// 9. WIDE x-ray yard (evening): the tub WITH the side stove box, YOU beside it (woodpile), the whole tub + stove + chimney in frame (the spec draws the x-ray)
+const YX_CAM = { pos: [1.05, 2.0, 3.4], look: [0.2, 0.9, -1.55], fov: 50 };
+const yardX = (K) => { const W = world(K, { fire: 'box', water: 1 }); W.mid.push(...woodpile(K));
+  return A(K, W, stage(), YX_CAM, { focus: 5.0, points: { you: [-1.05, 1.64, -1.25], rimC: [TUB.x, RIM, TUB.z], water: [TUB.x, TUB.water, TUB.z], baseC: [TUB.x, TUB.base, TUB.z], stove: [TUB.x + TUB.r + 0.42, TUB.base + 0.34, TUB.z + 0.34] }, notes: 'WIDE x-ray yard: tub + side stove box + chimney, YOU beside (legs behind the woodpile)' }); };
+// 10. MEDIUM-WIDE: her IN the tub (front staves = mid), most of the tub + the stove box on the right in frame (x-ray shots: hot at one end, the jets)
+const YM_CAM = { pos: [0.75, 2.1, 1.75], look: [0.25, 0.95, -1.65], fov: 50 };
+const yardM = (K) => { const fa = faceOf(YM_CAM.pos), W = world(K, { fire: 'box', split: 1, water: 1, face: fa }), hx = TUB.x - Math.sin(fa) * 0.3, hz = TUB.z - Math.cos(fa) * 0.3;
+  return A(K, W, stage(), YM_CAM, { focus: 3.4, points: { head: [hx, TUB.water + 0.3, hz], water: [hx, TUB.water, hz], back: [hx - Math.sin(fa) * 0.18, TUB.water - 0.1, hz - Math.cos(fa) * 0.18], rimC: [TUB.x, RIM, TUB.z], baseC: [TUB.x, TUB.base, TUB.z], stove: [TUB.x + TUB.r + 0.42, TUB.base + 0.34, TUB.z + 0.34] }, notes: 'MEDIUM-WIDE: her in the tub (clip at water), stove box right' }); };
+export const angles = { lake200_a: lakeA, yard200_a: yardA, yard200_s: yardS, yard200_b: yardB, yard200_c: yardC, door200_a: doorA, lake200_w: lakeW, yard200_w: yardW, yard200_x: yardX, yard200_m: yardM };
