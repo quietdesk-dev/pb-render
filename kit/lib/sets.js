@@ -680,7 +680,7 @@ function clinic(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, C = o.a
     for (let i = 0; i < 4; i++) { const t = new THREE.Mesh(new THREE.TorusGeometry(0.035, 0.007, 6, 18), blk); t.position.set(bx + 0.06, by - 0.26 - i * 0.045, bz + 0.05); B.push(t); } }
   const heart = K.canvasTex(256, 340, (g, w, h) => { g.fillStyle = '#16205A'; g.fillRect(0, 0, w, h); g.strokeStyle = '#F2E6CC'; g.lineWidth = 7; for (let i = 0; i < 6; i++) { const y = 80 + i * 34; g.beginPath(); g.ellipse(w / 2, y, 84 - i * 4, 22, 0, Math.PI * 0.08, Math.PI * 0.92); g.stroke(); }
     g.fillStyle = '#F2E6CC'; g.fillRect(w / 2 - 5, 60, 10, 210); g.fillStyle = '#E8303A'; g.beginPath(); g.moveTo(w / 2 + 6, 205); g.bezierCurveTo(w / 2 - 70, 160, w / 2 - 40, 100, w / 2 - 4, 125); g.bezierCurveTo(w / 2 + 20, 95, w / 2 + 70, 130, w / 2 + 6, 205); g.fill(); g.fillStyle = '#F2C230'; g.fillRect(20, h - 34, w - 40, 14); });
-  B.push(K.plane(0.5, 0.66, mat('#ffffff', { map: heart }), -0.55, 1.72, -2.59), box(0.55, 0.71, 0.02, mat('#F2C230'), -0.55, 1.72, -2.6));
+  B.push(K.plane(0.5, 0.66, mat('#ffffff', { map: heart }), -0.55, 1.72, -2.582), box(0.55, 0.71, 0.02, mat('#F2C230'), -0.55, 1.72, -2.6));
   // the wall DIAGNOSTIC set: a grey panel, two scope handles on hooks (otoscope + ophthalmoscope heads), coiled cords
   { const dx = 0.05, dy = 1.42, dz = -2.59; B.push(box(0.34, 0.2, 0.05, mat('#D0D4DC'), dx, dy, dz));
     for (const s of [-1, 1]) { B.push(cyl(0.022, 0.022, 0.16, blk, dx + s * 0.08, dy - 0.02, dz + 0.06, 10), (s < 0 ? K.cone(0.022, 0.06, mat('#2A2E3A'), dx + s * 0.08, dy + 0.1, dz + 0.06, 10) : K.sphere(0.03, mat('#2A2E3A'), dx + s * 0.08, dy + 0.09, dz + 0.06)));
