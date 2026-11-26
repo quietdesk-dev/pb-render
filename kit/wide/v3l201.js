@@ -60,13 +60,13 @@ export default function spec() {
   X.shot(Wk, tAnd4, tL5, { label: '10 heat cannot destroy it: he eats it', cam: X.KC(tAnd4, [[tAnd4, bW[0], bW[1] - 60, 2.2], [tAnd4 + 0.5, (kw.hx + bW[0]) / 2, (kw.hy + bW[1]) / 2, 1.5], [tL5, (kw.hx + bW[0]) / 2, (kw.hy + bW[1]) / 2 - 10, zW]]),
     people: [X.who('me', kw, [[tAnd4 - 0.3, 'eat', { prop: 'forkPasta', bites: 1 }]], { clipBelow: X.proj(Wk, [0, 0.78, -1.03])[1] })], fore: [layer(Wk, 'mid'), layer(Wk, 'island'), bowlFore(bW, sW * 0.62, () => ({ steam: 1, poison: 1, fuzz: 0.3 }))] });
   // ---------- 11. he goes out to play sports: the soccer field at dusk, the kick ----------
-  const Fd = 'field_a', pf = X.place(Fd, 'fieldHead', WHO, 'kick', {}, 0.25, 1), zF = X.headZ(pf, 340), K0 = tL5 - 0.3, KT = 0.72 + 0.43 * 0.45;
-  { const a = X.jointAt(pf, 'kick', 0, {}, 'AB'), fl = pt(Fd, 'fieldFeet'); shiftP(pf, 0, fl[1] - a[1] - 0.12 * pf.r); }
-  const hipF = X.jointAt(pf, 'kick', KT, {}, 'H');
-  const foot = X.jointAt(pf, 'kick', KT, {}, 'AF'), ballAt = (t) => { const u = t - (K0 + KT); if (u < 0) return [foot[0] + 0.3 * pf.r, foot[1] - 0.2 * pf.r, 0.42 * pf.r, 0]; const k = 1 - Math.exp(-u * 2.2); return [foot[0] + 0.3 * pf.r + 900 * k, foot[1] - 0.2 * pf.r - 620 * k - 200 * sin(min(1, u) * PI), 0.42 * pf.r * (1 - 0.7 * k), u * 14]; };
+  const Fd = 'field_a', pf = X.place(Fd, 'fieldHead', WHO, 'cheer', {}, 0.25, 1), zF = X.headZ(pf, 330), K0 = tL5 - 0.15;
+  { const a = X.jointAt(pf, 'cheer', 0, {}, 'AB'), fl = pt(Fd, 'fieldFeet'); shiftP(pf, 0, fl[1] - a[1] - 0.12 * pf.r); }
+  // the shot already went in: the ball flies from his feet into the far goal (he just scored), he cheers (a stationary act: the kick's step + swing left the plate)
+  const gl = X.proj(Fd, [-0.5, 1.0, -14.0]), b0 = [pf.hx + 1.2 * pf.r, pf.hy + 3.3 * pf.r], ballAt = (t) => { const u = cl((t - tL5 + 0.25) / 0.75), k = ss(u); return [lerp(b0[0], gl[0], k), lerp(b0[1], gl[1], k) - 260 * sin(PI * u), lerp(0.42 * pf.r, 0.06 * pf.r, k), u * 9]; };
   X.whip(tL5, { dx: 150 });
-  X.shot(Fd, tL5, tAnd5, { label: '11 he plays soccer', cam: X.KC(tL5, [[tL5, X.jointAt(pf, 'kick', tL5 - K0, {}, 'H')[0] + 60 * pf.sc, pf.hy + 2.8 * pf.r, zF * 0.78], [K0 + KT, X.jointAt(pf, 'kick', KT, {}, 'H')[0] + 60 * pf.sc + 0.4 * pf.r, pf.hy + 2.75 * pf.r, zF * 0.8], [tAnd5, X.jointAt(pf, 'kick', tAnd5 - K0, {}, 'H')[0] + 60 * pf.sc + 0.3 * pf.r, pf.hy + 2.7 * pf.r, zF * 0.84]]),
-    people: [X.who('me', pf, [[K0, 'kick', {}]])], fore: [(g, tl, v, t) => { const [x, y, r, rot] = ballAt(t); if (t < K0 + KT) contact(g, x, y + r * 0.9, r * 1.1, r * 0.3, 0.6); B1.soccerBall(g, x, y, r, rot); }] });
+  X.shot(Fd, tL5, tAnd5, { label: '11 he plays soccer (scores)', cam: X.KC(tL5, [[tL5, pf.hx + 0.6 * pf.r, pf.hy + 2.6 * pf.r, zF * 0.86], [tAnd5, pf.hx + 0.5 * pf.r, pf.hy + 2.4 * pf.r, zF * 0.94]]),
+    people: [X.who('me', pf, [[K0, 'cheer', {}]])], fore: [(g, tl, v, t) => { const [x, y, r, rot] = ballAt(t); B1.soccerBall(g, x, y, r, rot); if (t > tL5 + 0.5 && t < tL5 + 0.8) glow(g, gl[0], gl[1], 140, 'rgba(255,255,255,0.9)', 1 - (t - tL5 - 0.5) / 0.3); }] });
   // ---------- 12-13. home 30 minutes later, sick: the dark kitchen, behind the island, clutching his belly; the microwave clock jumps +30; push to his sick face ----------
   const pn = X.place(IN, [-1.5, 1.45, -1.62], WHO, 'bellyClutch', { at: 0.1, rock: 1 }, 0.25, 1), zN = X.headZ(pn, 400), mwN = pt(IN, 'mw'), mcN = pt(IN, 'mwClock');
   X.whip(tAnd5, { dx: -150 });
@@ -116,7 +116,7 @@ export default function spec() {
   X.caps({ em: ['five-day-old', 'never', "here's", 'kitchen', 'fridge', 'microwave', 'germs', 'poison', 'destroy', 'sports', 'thirty', 'sick', 'pounds', 'hours', 'midnight', 'liver', 'morning', 'parents', 'two', 'free'], yAt: (t) => (t >= tNot9 ? 300 : 1400) });
   X.sf(0.05, 'chew', -16); X.sf(0.9, 'chew', -18); X.sf(tBed - 0.1, 'whoosh', -12); X.sf(tBed + 0.1, 'alarm', -20); X.sf(tWhy, 'rewind', -14); X.sf(tK - 0.1, 'whoosh', -11); X.sf(tK + 0.3, 'tick', -18); X.sf(tK + 0.9, 'tick', -18);
   X.sf(tNot - 0.1, 'whoosh', -12); X.sf(tNot + 0.15, 'scan', -18); X.sf(tL3 - 0.1, 'whoosh', -12); X.sf(tL3 + 0.4, 'beep', -20); X.sf(tMw - 0.1, 'whoosh', -10); X.sf(tMw + 0.2, 'sizzle', -18); X.sf(tMw + 1.1, 'pop', -16); X.sf(tMw + 1.4, 'pop', -18);
-  X.sf(tL4 + 0.5, 'lowhit', -16); X.sf(tAnd4, 'whoosh', -12); X.sf(tAnd4 + 0.5, 'chew', -18); X.sf(tL5 - 0.1, 'whoosh', -12); X.sf(tL5 - 0.3 + 0.915, 'thump', -10); X.sf(tAnd5 - 0.1, 'whoosh', -12); X.sf(tAnd5 + 0.45, 'beep', -20);
+  X.sf(tL4 + 0.5, 'lowhit', -16); X.sf(tAnd4, 'whoosh', -12); X.sf(tAnd4 + 0.5, 'chew', -18); X.sf(tL5 - 0.1, 'whoosh', -12); X.sf(tL5 - 0.2, 'thump', -10); X.sf(tL5 + 0.55, 'pop', -14); X.sf(tAnd5 - 0.1, 'whoosh', -12); X.sf(tAnd5 + 0.45, 'beep', -20);
   X.sf(tSick + 0.2, 'heartbeat', -16); X.sf(tL6 - 0.1, 'whoosh', -12); X.sf(tL6 + 0.2, 'heartbeat', -12); X.sf(tL6 + 0.6, 'heartbeat', -12); X.sf(tAnd6 + 0.2, 'tick', -16); X.sf(tL7 - 0.1, 'whoosh', -12); X.sf(tBut7, 'scan', -16); X.sf(tLiver, 'lowhit', -16);
   X.sf(tL8, 'alarm', -18); X.sf(tHis8 - 0.1, 'whoosh', -12); X.sf(tL9 - 0.1, 'whoosh', -12); X.sf(tL9 + 0.2, 'tick', -18); X.sf(tOut9, 'scan', -18); X.sf(tNot9, 'lowhit', -8); X.sf(tNot9 + 1.0, 'pop', -14);
   return X.done({ music: { t0: 0, t1: tNot9, gainRel: -18 }, beds: [[0, tL5, 'room']] });
