@@ -21,8 +21,8 @@ const base = (t, clip = 'idle') => { const p = sampleClip(clip, t) || { rx: 0, r
 const restArm = (P, side, t, k = 0) => { P['a' + side] = [0.06 + 0.04 * sin(t * 1.3 + k), 0.32 + 0.05 * sin(t * 1.3 + k + 0.5), 0.1]; };
 A.lakeShock = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 1.5, S = shoulderOf(P);
   if (t < at - 0.1) {   // splashing: each hand scoops up from the water in turn (the water line clips the low part = the hand goes in)
-    const r = 1.9, k1 = 0.5 + 0.5 * sin(t * r * 2 * PI), k2 = 0.5 + 0.5 * sin((t * r + 0.5) * 2 * PI);
-    reach(P, 'F', [S[0] + lerp(30, 44, k1), S[1] + lerp(78, -34, k1)], 1.3); reach(P, 'B', [S[0] + lerp(24, 38, k2), S[1] + lerp(76, -30, k2)], 1.3); P.hF = P.hB = 'spread';
+    const r = 1.5, k1 = 0.5 + 0.5 * sin(t * r * 2 * PI), k2 = 0.5 + 0.5 * sin((t * r + 0.5) * 2 * PI);   // angles, not IK: no elbow flips
+    P.aF = [lerp(0.7, 2.2, k1), lerp(1.1, 2.5, k1), 0]; P.aB = [lerp(0.6, 2.0, k2), lerp(1.0, 2.3, k2), 0]; P.hF = P.hB = 'spread';
     P.ex = 'grin'; P.mouth = 0; P.head = -0.08 + 0.05 * sin(t * r * 2 * PI); P.lean = 0.03; P.lookCam = 0.6; return P; }
   const k = clamp(p2p(t, at, 0.3, 0.1, 0.15), -0.4, 1.2), kk = clamp(k, 0, 1), sh = kk * (1 - 0.4 * clamp((t - at - 1.0) / 0.6));
   P.lean -= 0.1 * kk; P.head -= 0.08 * kk; P.rx += 0.6 * sh * sin(t * 2 * PI * 6); P.head += 0.012 * sh * sin(t * 2 * PI * 5);
@@ -33,8 +33,8 @@ A.rimLeap = (t, o = {}) => { const at = o.at ?? 0.6, P = A.seated(min(t, at), { 
   const u = t - at, k = ss(u / 0.42), jolt = clamp(u / 0.06);
   delete P.seat; P.ry -= 230 * k + 14 * jolt; P.rx += 150 * k; P.lean = -0.25 * jolt + 0.35 * k; P.rot = 0.5 * k;
   P.lF = [lerp(P.lF[0], 0.6, jolt), lerp(P.lF[1], -0.2, jolt), 0]; P.lB = [lerp(P.lB[0], -0.3, jolt), lerp(P.lB[1], -0.6, jolt), 0];
-  const w = 6 * sin(u * 40), r0 = { F: [...P.aF], B: [...P.aB] }; reach(P, 'F', [S[0] + 30 + w, S[1] - 70], 1.2); reach(P, 'B', [S[0] + 8 - w, S[1] - 64], 1.2); P.hF = P.hB = 'spread';
-  const ka = ss((u + 0.08) / 0.3); for (const sd of ['F', 'B']) P['a' + sd] = P['a' + sd].map((v, i) => lerp(r0[sd][i], v, ka));   // the arms swing up over 0.3 s (no snap)
+  const ka = ss((u + 0.08) / 0.3), w = 0.12 * sin(u * 14) * ka, r0 = { F: [...P.aF], B: [...P.aB] }, up = { F: [2.7 + w, 2.95 + w, 0], B: [2.45 - w, 2.7 - w, 0] };   // arms fly up over 0.3 s (angles, no IK snap)
+  for (const sd of ['F', 'B']) P['a' + sd] = r0[sd].map((v, i) => lerp(v, up[sd][i], ka)); P.hF = P.hB = 'spread';
   P.ex = 'shocked'; P.mouth = 0.85; P.mouthO = true; P.lookCam = 0.9; return P; };
 A.tubMeh = (t, o = {}) => { const P = base(t, 'idle'), S = shoulderOf(P), hard = o.hardAt ?? 1.0, k = clamp(p2p(t, hard, 0.3, 0.12, 0.1), -0.3, 1.2);
   reach(P, 'F', [S[0] + 24, S[1] + 40], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 44], 1.0);

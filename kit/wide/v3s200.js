@@ -72,10 +72,11 @@ export default function spec() {
   // ===== C. line 3b: the rim close-up (steam drifting): she sits on the back rim, feet in the water, smiling -> "sit": the rim sizzles, she YELPS and leaps
   //          up and out (steam burst, a shake); the empty rim steams; push INTO the tub (portal) -> the cross-section =====
   const YS = 'yard200_s', gs = X.place(YS, 'seat', 'gf200', 'rimLeap', { at: 9 }, 0.25, 1, { by: 'hip' }), zS = X.headZ(gs, 400), FA = Math.atan2(0.75 - TUB.x, 0.25 - TUB.z), knee = X.proj(YS, [TUB.x - sin(FA) * (TUB.r - 0.16), TUB.water, TUB.z - cos(FA) * (TUB.r - 0.16)]), rimS = ring(YS, TUB.r - 0.03, TUB.rim), wS = ring(YS, TUB.r * 0.965, TUB.water), eW = ellOf(wS);
-  const SEAT = pt(YS, 'seat'); (globalThis.SEATS = globalThis.SEATS || []).push([SEAT[0] - 260, SEAT[0] + 260, SEAT[1]]);   // the tub rim is her seat (SIT check)
+  const SEAT = pt(YS, 'seat');
   const portalAt = [eW.cx, eW.cy + 40], tP0 = tSo4 - 0.25, tP1 = tSo4 + 0.25;
   const camC = X.KC(tSteam, [[tSteam, gs.hx + 40, gs.hy + 1.5 * gs.r, zS * 0.98], [tLeap - 0.05, gs.hx + 30, gs.hy + 1.5 * gs.r, zS * 1.05], [tLeap + 0.5, gs.hx + 60, gs.hy + 1.9 * gs.r, zS * 0.98], [tP0, portalAt[0], portalAt[1] - 120, zS * 1.0], [tP1, portalAt[0], portalAt[1], zS * 1.6]]);
-  regPlate(YS, (g, tl, v, so, t) => { g.save(); poly(g, wS); g.clip(); G.boil(g, eW.cx, eW.cy, eW.rx, eW.ry, t, 0.8); g.restore(); G.steam(g, eW.cx, eW.cy, eW.rx * 1.6, t, 0.8, { n: 14, rise: 800, r: 60, life: 1.5, alpha: 0.8 }); });
+  regPlate(YS, (g, tl, v, so, t) => { (globalThis.SEATS = globalThis.SEATS || []).push([SEAT[0] - 260, SEAT[0] + 260, SEAT[1]]);   // the tub rim is her seat (the SIT check resets SEATS every frame)
+    g.save(); poly(g, wS); g.clip(); G.boil(g, eW.cx, eW.cy, eW.rx, eW.ry, t, 0.8); g.restore(); G.steam(g, eW.cx, eW.cy, eW.rx * 1.6, t, 0.8, { n: 14, rise: 800, r: 60, life: 1.5, alpha: 0.8 }); });
   const rimFx = (g, tl, v, t) => { const u = t - tLeap; if (u > -0.35 && u < 0.2) { const k = cl((u + 0.35) / 0.3); G.glow(g, pt(YS, 'seat')[0], pt(YS, 'seat')[1], 260, 'rgba(255,80,40,0.7)', k); G.steam(g, pt(YS, 'seat')[0], pt(YS, 'seat')[1], 260, t * 2, k, { n: 8, rise: 260, r: 34, life: 0.5 }); }
     G.steamBurst(g, pt(YS, 'seat')[0], pt(YS, 'seat')[1] - 40, u, 1.4); };
   X.shot(YS, tSteam, tP1, { label: 'C the hot rim: she sits, yelps, leaps', cam: camC, people: [X.who('gf', gs, [[tSteam - 0.6, 'rimLeap', { at: tLeap - tSteam + 0.6 }]], { clipBelow: knee[1] })], fore: [layer(YS, 'mid', { after: rimFx })] });
