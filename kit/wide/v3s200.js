@@ -34,7 +34,7 @@ export default function spec() {
   // ===== A. FRAME 0 -> line 1: the freezing lake. ONE continuous creep on her: splashing, grinning (water flying) -> "freezing": frost races
   //          out across the water from her, she recoils + hugs herself, teeth chattering, a frost edge on the frame. Out: a whip pan to the shore =====
   const LK = 'lake200_a', gl = X.place(LK, 'head', 'gf200', 'lakeShock', {}, 0.25, 1), wy = gl.hy + 2.75 * gl.r, zL = X.headZ(gl, 400);
-  const camA = X.KC(0, [[0, gl.hx + 20, gl.hy + 0.45 * gl.r, zL * 0.98], [tFreeze - 0.05, gl.hx + 10, gl.hy + 0.7 * gl.r, zL * 1.1], [tFreeze + 0.3, gl.hx + 6, gl.hy + 0.65 * gl.r, zL * 1.04], [L0(2), gl.hx, gl.hy + 0.75 * gl.r, zL * 1.12]]);
+  const camA = X.KC(0, [[0, gl.hx + 0.9 * gl.r, gl.hy + 0.45 * gl.r, zL * 0.98], [tFreeze - 0.05, gl.hx + 0.8 * gl.r, gl.hy + 0.7 * gl.r, zL * 1.1], [tFreeze + 0.3, gl.hx + 0.5 * gl.r, gl.hy + 0.65 * gl.r, zL * 1.04], [L0(2), gl.hx + 0.4 * gl.r, gl.hy + 0.75 * gl.r, zL * 1.12]]);
   const lakeFx = (g, tl, v, t) => { const k0 = 1 - ss((t - tFreeze + 0.1) / 0.25), kF = cl((t - tFreeze) / 0.7), r = gl.r;
     G.ripples(g, gl.hx, wy + 6, r * 2.6, r * 0.55, t, 1, kF > 0.3 ? '235,248,255' : '255,255,255');
     G.frost(g, gl.hx, wy + 0.4 * r, r * 5.5, r * 1.2, kF, t, wy - 4);

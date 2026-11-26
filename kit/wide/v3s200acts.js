@@ -22,12 +22,12 @@ const restArm = (P, side, t, k = 0) => { P['a' + side] = [0.06 + 0.04 * sin(t * 
 A.lakeShock = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 1.5, S = shoulderOf(P);
   if (t < at - 0.1) {   // splashing: each hand scoops up from the water in turn (the water line clips the low part = the hand goes in)
     const r = 1.5, k1 = 0.5 + 0.5 * sin(t * r * 2 * PI), k2 = 0.5 + 0.5 * sin((t * r + 0.5) * 2 * PI);   // angles, not IK: no elbow flips
-    P.aF = [lerp(0.7, 2.2, k1), lerp(1.1, 2.5, k1), 0]; P.aB = [lerp(0.6, 2.0, k2), lerp(1.0, 2.3, k2), 0]; P.hF = P.hB = 'spread';
+    P.aF = [lerp(0.35, 1.25, k1), lerp(0.9, 2.3, k1), 0]; P.aB = [lerp(0.3, 1.15, k2), lerp(0.85, 2.2, k2), 0]; P.hF = P.hB = 'spread';
     P.ex = 'grin'; P.mouth = 0; P.head = -0.08 + 0.05 * sin(t * r * 2 * PI); P.lean = 0.03; P.lookCam = 0.6; return P; }
   const k = clamp(p2p(t, at, 0.3, 0.1, 0.15), -0.4, 1.2), kk = clamp(k, 0, 1), sh = kk * (1 - 0.4 * clamp((t - at - 1.0) / 0.6));
   P.lean -= 0.1 * kk; P.head -= 0.08 * kk; P.rx += 0.6 * sh * sin(t * 2 * PI * 6); P.head += 0.012 * sh * sin(t * 2 * PI * 5);
   reach(P, 'F', [S[0] + lerp(40, 4, kk), S[1] + lerp(-20, 36, kk)], 1.6); reach(P, 'B', [S[0] + lerp(36, 14, kk), S[1] + lerp(-18, 30, kk)], 1.6); P.hF = P.hB = 'palm';
-  { const t0 = at - 0.1, r = 1.5, k1 = 0.5 + 0.5 * sin(t0 * r * 2 * PI), k2 = 0.5 + 0.5 * sin((t0 * r + 0.5) * 2 * PI), A0 = { F: [lerp(0.7, 2.2, k1), lerp(1.1, 2.5, k1), 0], B: [lerp(0.6, 2.0, k2), lerp(1.0, 2.3, k2), 0] }, kb = ss((t - t0) / 0.3);
+  { const t0 = at - 0.1, r = 1.5, k1 = 0.5 + 0.5 * sin(t0 * r * 2 * PI), k2 = 0.5 + 0.5 * sin((t0 * r + 0.5) * 2 * PI), A0 = { F: [lerp(0.35, 1.25, k1), lerp(0.9, 2.3, k1), 0], B: [lerp(0.3, 1.15, k2), lerp(0.85, 2.2, k2), 0] }, kb = ss((t - t0) / 0.3);
     for (const sd of ['F', 'B']) P['a' + sd] = P['a' + sd].map((v, i) => lerp(A0[sd][i], v, kb)); }   // blend from the last splash pose (no snap)
   P.ex = kk > 0.25 ? 'scared' : 'grin'; P.mouth = kk > 0.25 ? 0.14 + 0.08 * abs(sin(t * 2 * PI * 4)) : 0; P.lookCam = 0.8; return P; };
 A.rimLeap = (t, o = {}) => { const at = o.at ?? 0.6, P = A.seated(min(t, at), { furn: false }), S = shoulderOf(P);
@@ -43,11 +43,11 @@ A.tubMeh = (t, o = {}) => { const P = base(t, 'idle'), S = shoulderOf(P), hard =
   P.head = -0.03 + 0.04 * sin(t * 1.7) + 0.12 * clamp(k, 0, 1) * (1 - clamp((t - hard - 0.35) / 0.3)); P.lean = 0.02;
   P.ex = t < hard - 0.1 ? 'flat' : 'determined'; P.mouth = t < hard + 0.4 ? 0.12 + 0.18 * max(0, sin(t * 2 * PI * 3.1)) : 0; P.lookCam = 0.9; return P; };
 A.tubBliss = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.4, k = ss((t - at) / 0.6), sigh = clamp((t - at - 0.15) / 0.2) * (1 - clamp((t - at - 0.7) / 0.3));
-  restArm(P, 'F', t); restArm(P, 'B', t, 1); P.lean = -0.1 * k; P.head = -0.12 * k + 0.02 * sin(t * 0.9);
-  P.ex = k > 0.3 ? 'happy' : 'curious'; P.mouth = 0.22 * sigh; P.lookUp = 0.35 * k; P.lookCam = 0.4 * (1 - k); return P; };
+  restArm(P, 'F', t); restArm(P, 'B', t, 1); P.lean = -0.05 * k; P.head = -0.02 * k + 0.015 * sin(t * 0.9);
+  P.ex = k > 0.3 ? 'happy' : 'curious'; P.mouth = 0 * sigh; P.lookCam = 1; return P; };
 A.doorHi = (t, o = {}) => { const P = base(t, 'idle'), S = shoulderOf(P), wv = sin(t * 2 * PI * 1.6);
   restArm(P, 'F', t); reach(P, 'B', [S[0] + 30 + 6 * wv, S[1] - 30], 1.4); P.hB = 'wave';
-  P.ex = 'grin'; P.mouth = 0.25; P.head = 0.04 * sin(t * 2.2); P.lookCam = 1; return P; };
+  P.ex = 'happy'; P.mouth = 0; P.head = 0.04 * sin(t * 2.2); P.lookCam = 1; return P; };
 A.proudNod = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 0.3, k = clamp(p2p(t, at, 0.28, 0.1, 0.1), -0.3, 1.2), nod = clamp(k, 0, 1) * (1 - clamp((t - at - 0.3) / 0.25));
   restArm(P, 'F', t); restArm(P, 'B', t, 1); P.head = 0.16 * nod - 0.03; P.lean = -0.05 * clamp(k, 0, 1);
   P.ex = o.ex || 'proud'; P.mouth = o.talk ? 0.15 : 0; P.lookCam = 1; return P; };
