@@ -13,16 +13,16 @@ export default function spec() {
   const tNow = w(1, 'Now'), tHole = w(1, 'hole'), tHurt = w(3, 'hurt'), tRed = w(4, 'red'), tWater = w(4, 'watering'), tLight = w(4, 'light'), tDrops = L0(5);
   const tGerm = L0(6), tWipe = w(7, 'wipes'), tPop = w(7, 'pop'), tThru = L0(8), tSurg = L0(9), tRisk = L0(10), tThis = w(10, 'This') - 0.04;
   // ===== A. FRAME 0: asleep in the tent, the lenses still in (a blue glint on each eye); a creep in; "a hole in his eye": push INTO his eye =====
-  const tb = 'camp_b', me = X.place(tb, 'lieHead', 'hunter', 'bedHead', {}, 0.24, -1), zA = X.headZ(me, 440), eyeA = [me.hx - 0.3 * me.r, me.hy - 0.12 * me.r];
+  const tb = 'camp_b', me = X.place(tb, 'lieHead', 'hunter', 'bedHead', {}, 0.3, -1), zA = X.headZ(me, 440), eyeA = [me.hx - 0.3 * me.r, me.hy - 0.12 * me.r];
   X.shot(tb, 0, tNow + 0.35, { label: 'A asleep in the tent with the lenses in, push into his eye', cam: X.KC(0, [[0, me.hx + 0.4 * me.r, me.hy + 0.6 * me.r, zA * 0.95], [tNow - 0.3, me.hx + 0.1 * me.r, me.hy + 0.2 * me.r, zA * 1.08], [tNow + 0.35, eyeA[0], eyeA[1], zA * 2.8]]),
-    people: [X.who('me', me, [[-1, 'bedHead', { ex: 'tired', lookAt: [[0, 0]] }]], { clipBelow: me.hy + me.r * 0.95 })],
+    people: [X.who('me', me, [[-1, 'bedHead', { exAt: [[0, 'tired'], [tNow - 0.7 + 1, 'scared']], lookAt: [[0, 0], [tNow - 0.7 + 1, 1]], startle: tNow - 0.6 + 1, shake: [[0, 99, 0.25]], shakeEx: 'tired' }]], { clipBelow: me.hy + me.r * 0.95 })],
     fore: [(g, tl, v, t) => { for (const sd of [-1, 1]) { const x = me.hx + sd * 0.32 * me.r - 0.05 * me.r, y = me.hy - 0.1 * me.r, a = 0.6 + 0.4 * sin(t * 4 + sd); g.strokeStyle = `rgba(120,220,255,${a})`; g.lineWidth = 6; g.beginPath(); g.arc(x, y, 0.2 * me.r, 0, 7); g.stroke(); glow(g, x - 0.06 * me.r, y - 0.08 * me.r, 0.18 * me.r, 'rgba(200,240,255,0.9)', a); } }, (g, tl, v, t) => { g.save(); g.beginPath(); g.rect(-1e5, me.hy + 0.75 * me.r, 2e5, 1e5); g.clip(); layer(tb, 'blanket')(g, tl, v, t); g.restore(); }] });   // the bag only below his chin (the full layer hid his face)
   X.portal({ t0: tNow - 0.05, t1: tNow + 0.35, at: (t) => X.scr(t, eyeA), fn: (t) => X.pic(B.eyeBoard, t - (tNow - 0.05), { mode: 'hole', popAt: tHole - (tNow - 0.05) }) });
   X.board(B.eyeBoard, tNow + 0.35, L0(2), { tl0: tNow - 0.05, o: { mode: 'hole', popAt: tHole - (tNow - 0.05) }, label: 'B the hole in his eye', bg: '#1E0E18' });
   // ===== C. lines 2-5: the hunting camp in daylight, ONE long people shot that keeps changing: two days pass (the light cycles day -> night -> day),
   //       day three he rubs his eye; it turns red + waters (tears drip), the sun flares and he flinches, eye drops bounce off; push into the eye =====
   const cp = 'camp_a_day', seat = X.proj(cp, [0.05, 0.42, -1.3]), hu = X.place(cp, seat, 'hunter', 'rubEye', {}, 0.25, 1, { by: 'hip' }), zC = X.headZ(hu, 400);
-  const R0 = L0(2) - 0.4, RUB = { at: tHurt - R0 - 0.2, until: tRed - R0 - 0.1, exAt: [[0, 'happy'], [tHurt - R0 - 0.4, 'worried']] };
+  const R0 = L0(2) - 0.4, RUB = { at: tHurt - R0 - 0.4, until: tRed - R0 - 0.1, look: 1, exAt: [[0, 'happy'], [tHurt - R0 - 0.4, 'worried']] };
   const eyeOf = (t) => { const H = X.jointAt(hu, 'rubEye', t - R0, RUB, 'Hd'); return [H[0] + 0.32 * hu.r, H[1] - 0.12 * hu.r]; };
   const night = (t) => (t < L0(2) || t > L0(3) ? 0 : 0.5 - 0.5 * cos(2 * PI * (t - L0(2)) / (L0(3) - L0(2))));
   const camC = X.KC(L0(2), [[L0(2), hu.hx + 60, hu.hy + 2.6 * hu.r, zC * 0.8], [L0(3) - 0.3, hu.hx + 40, hu.hy + 2.2 * hu.r, zC * 0.86], [tHurt, hu.hx + 20, hu.hy + 1.4 * hu.r, zC * 1.0], [tWater, hu.hx + 10, hu.hy + 0.9 * hu.r, zC * 1.2],
@@ -63,7 +63,11 @@ export default function spec() {
   // ===== I. THE TWIST: music stops + a low hit + a push-in: asleep on a cloud, his dream on a giant screen snaps razor sharp, HD =====
   X.board(B.dreamBoard, tThis, END, { o: { shirt: SHIRT }, label: 'I twist: dreams in HD', diagram: false, cam: X.KC(tThis, [[tThis, 540, 980, 1.0], [END, 540, 900, 1.08]], false) });
   // ---------- living details ----------
-  regPlate(cp, (g, tl, v, so, t) => { const k = so.night ? so.night(t) : 0; if (k > 0) { g.save(); g.globalAlpha = k; g.drawImage(PL['camp_a'].img.back, 0, 0, PW, PH); g.restore(); } contact(g, hu.belly[0], hu.belly[1] + 0.8 * hu.r, 2 * hu.r, 0.4 * hu.r, 0.4); });
+  regPlate(cp, (g, tl, v, so, t) => { const k = so.night ? so.night(t) : 0; if (k > 0) { g.save(); g.globalAlpha = k; g.drawImage(PL['camp_a'].img.back, 0, 0, PW, PH); g.restore(); }
+    { const u = (t - L0(2)) / (L0(3) - L0(2)), sx = 200 + 1300 * ((u * 2) % 1), sy = 500 - 380 * Math.sin(PI * ((u * 2) % 1)); if (t < L0(3) && k < 0.6) { glow(g, sx, sy, 380, 'rgba(255,240,180,0.9)', 1 - k); g.fillStyle = `rgba(255,248,210,${1 - k})`; g.beginPath(); g.arc(sx, sy, 70, 0, 7); g.fill(); } }   // the sun races across the sky: two days pass
+    for (let i = 0; i < 4; i++) { const x = ((t * 140 + i * 420) % 2000) - 200, y = 250 + i * 70; g.fillStyle = `rgba(255,255,255,${0.7 * (1 - k)})`; g.beginPath(); g.ellipse(x, y, 160, 40, 0, 0, 7); g.ellipse(x + 70, y - 25, 90, 40, 0, 0, 7); g.fill(); }   // clouds racing (time-lapse)
+    { const dx = ((t - L0(2)) * 220) % 2200 - 300, dy = 1500; g.fillStyle = '#6A4A2E'; g.beginPath(); g.ellipse(dx, dy, 70, 34, 0, 0, 7); g.fill(); g.fillRect(dx - 50, dy, 10, 60 + 6 * sin(t * 12)); g.fillRect(dx + 40, dy, 10, 60 - 6 * sin(t * 12)); g.beginPath(); g.ellipse(dx + 70, dy - 30, 24, 20, 0, 0, 7); g.fill(); }   // a deer trots by far off (he's hunting)
+    contact(g, hu.belly[0], hu.belly[1] + 0.8 * hu.r, 2 * hu.r, 0.4 * hu.r, 0.4); });
   regPlate(cn, (g, tl, v, so, t) => { const f = pt(cn, 'fire'); glow(g, f[0], f[1] - 80, 520, 'rgba(255,150,60,0.6)', 0.6 + 0.15 * sin(t * 9) + 0.1 * sin(t * 23)); });
   regPlate(tb, (g, tl, v, so, t) => { const l = pt(tb, 'lantern'); glow(g, l[0], l[1], 420, 'rgba(255,200,120,0.6)', 0.7 + 0.08 * sin(t * 7)); for (let i = 0; i < 3; i++) { const ph = (t * 0.5 + i / 3) % 1; g.fillStyle = `rgba(255,255,255,${1 - ph})`; g.font = `900 ${40 + 40 * ph}px "Arial Black", Arial`; g.fillText('z', me.hx + 1.2 * me.r + 60 * ph, me.hy - 1.5 * me.r - 160 * ph); } });
   regPlate(er, (g, tl, v, so, t) => { onQuad(g, quad(er, 'monitor'), (q) => B.monitorScreenD(q, t, { f: 1.4 })); contact(g, doc.hx, pt9.hy + 2.6 * pt9.r, 3 * doc.r, 0.5 * doc.r, 0.3); });
