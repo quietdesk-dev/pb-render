@@ -778,7 +778,7 @@ const ST_PTS = { carFeet: [1.15, 0.06, -2.8], carHead: [1.15, 0.74, -2.8], curbF
   pedSig: [1.15, 1.45, -4.24], button: [1.15, 0.58, -4.35], hydrant: [1.2, 0.3, -6.8], mailbox: [1.97, 0.54, -0.2], sign: [1.2, 1.0, -8], crosswalk: [-0.9, 0.006, -5.25], road: [-0.9, 0, -3], floor: [1.35, 0.06, -3] };
 const ST_CAMS = {
   w: { pos: [1.5, 0.9, 2.6], look: [0.7, 0.5, -5.0], fov: 56, notes: 'WIDE on the sidewalk down the block: the cobalt car parked at the curb, the crosswalk + the corner signal ahead, the fence, houses, trees (stand people at carFeet / curbFeet: heads small, a short establishing beat)' },
-  a: { pos: [-0.75, 0.72, -2.95], look: [1.2, 0.48, -2.55], fov: 42, notes: 'BY THE CAR: from the road, abeam: a person standing on the sidewalk (carFeet, feet visible) just ahead of the parked cobalt car (its nose, headlight, hood at his right), the picket fence + hedges + a house behind' },
+  a: { pos: [-0.75, 0.72, -2.95], look: [1.2, 0.5, -2.78], fov: 42, notes: 'BY THE CAR: from the road, abeam: a person standing on the sidewalk (carFeet, feet visible) just ahead of the parked cobalt car (its nose, headlight, hood at his right), the picket fence + hedges + a house behind' },
   b: { pos: [-0.5, 0.62, -2.2], look: [1.15, 0.72, -4.3], fov: 46, notes: 'CROSSWALK curb: a person waiting at the curb (curbFeet, feet visible) beside the signal pole + the pedestrian signal (orange hand / WALK), the zebra stripes in front' },
   c: { pos: [-0.9, 0.7, -4.9], look: [1.4, 0.62, -4.9], fov: 50, notes: 'SIDEWALK PROFILE from across the lane: a person walking / standing on the sidewalk (walkFeet), the fence + mailboxes + trees + houses behind; a walk crosses screen left-right along z' },
 };
