@@ -130,6 +130,9 @@ export function carDriver(X, ang, who, f, o = {}) { const p = X.place(ang, 'dHip
 export function carRider(X, ang, who, f, act = 'calmWatch', o = {}, hip = 'pHip') { const oo = { seated: 1, ...o }; return { p: X.place(ang, hip, who, act, oo, 0.25, f, { by: 'hip' }), act, o: oo }; }
 export const carBelt = (X, ang, q, t0, top, low, w = 0.16) => (g, tl, v, t) => { const { p, act, o } = q, S = X.jointAt(p, act, t - t0, o, 'S'), H = X.jointAt(p, act, t - t0, o, 'H'), r = p.r, B = pt(ang, low);
   let A = pt(ang, top); const side = Math.sign(A[0] - S[0]) || 1, sh = [S[0] + side * 0.55 * r, S[1] - 0.05 * r], hip = [H[0] - side * 0.5 * r, H[1] - 0.1 * r];
-  if (!carProf(ang)) A = [sh[0] + side * 0.35 * r, sh[1] - 0.55 * r];   // front views: the strap disappears behind the shoulder (the pillar is behind him)
+  if (!carProf(ang)) A = sh;   // front views: the strap starts AT the shoulder (it goes back over it to the pillar behind him; a stub above it read as a pole)
   g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; for (const [col, lw] of [['#120e18', w * r * 1.35], ['#3A3F52', w * r]]) { g.strokeStyle = col; g.lineWidth = lw; g.beginPath(); g.moveTo(...A); g.lineTo(...sh); g.lineTo(...hip); g.lineTo(...B); g.stroke(); }
   g.strokeStyle = 'rgba(255,255,255,0.25)'; g.lineWidth = w * r * 0.25; g.beginPath(); g.moveTo(...sh); g.lineTo(...hip); g.stroke(); g.restore(); };
+// carSeat(X, q): the engine's SIT check wants a seat under a seated hip: the cushion IS in the plate (dHip / pHip), so register it per frame:
+//   const seats = [carSeat(X, q1), carSeat(X, q2)]; regPlate(ang, () => seats.forEach((f) => f()));   (q = carDriver / carRider result)
+export const carSeat = (X, q) => { const H = X.jointAt(q.p, q.act, 0, q.o, 'H'); return () => { if (globalThis.SEATS) globalThis.SEATS.push([H[0] - 0.8 * q.p.r, H[0] + 0.8 * q.p.r, H[1]]); }; };
