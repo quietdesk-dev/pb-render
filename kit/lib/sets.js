@@ -569,15 +569,15 @@ function car(K, o = {}) { const { THREE, box, cyl, mat } = K, C = { ...CARC, ...
   // FRONT-VIEW detail (builder 10, o.front: car_d / car_p / car_w only, so the s / ps / v plates stay as accepted): the close front cameras see only the dash TOP pad
   // (the vents + gauges face the driver), so the band gets: a two-tone pad (navy + a plum-red leather top with cream stitching), a glowing ambient strip on the cabin
   // edge (the dashboard light; cyan, brighter at night), round speaker grilles, a phone on a mount right of the wheel (yellow case, its back to us),
-  // the sun visors (driver's down) under the roof edge and a round tag hanging from the mirror (the wide)
-  if (o.front) { const pad = mat('#6A2440'), stitch = mat('#F2E6CC'), grille = mat('#151826');
-    DASH.push(box(1.5, 0.012, 0.36, pad, 0, 0.786, -0.62), box(1.48, 0.004, 0.006, stitch, 0, 0.7935, -0.46), box(1.48, 0.004, 0.006, stitch, 0, 0.7935, -0.79));
+  // the sun visors (up) under the roof edge and a round tag hanging from the mirror (the wide)
+  if (o.front) { const pad = mat('#4A1630'), stitch = mat('#C89A88'), grille = mat('#151826');
+    DASH.push(box(1.5, 0.012, 0.36, pad, 0, 0.786, -0.62), box(1.48, 0.004, 0.006, stitch, 0, 0.7935, -0.46));
     DASH.push(box(1.46, 0.01, 0.014, emis(K, '#3AE0E8', nt ? 2.6 : 1.3), 0, 0.787, -0.428));
     for (const sx of [-1, 1]) { const s = cyl(0.06, 0.06, 0.006, grille, sx * 0.56, 0.794, -0.5, 24); DASH.push(s); for (let i = -2; i <= 2; i++) DASH.push(box(0.1 - Math.abs(i) * 0.016, 0.002, 0.006, mat('#2E3450'), sx * 0.56, 0.798, -0.5 + i * 0.02)); }
     { const g = new THREE.Group(); g.position.set(-0.17, 0.79, -0.47); g.add(cyl(0.022, 0.026, 0.012, blk, 0, 0.006, 0, 16), cyl(0.008, 0.008, 0.05, blk, 0, 0.035, 0, 8), box(0.05, 0.03, 0.02, blk, 0, 0.06, 0.0));
-      const ph = new THREE.Group(); ph.position.set(0, 0.125, 0.005); ph.rotation.x = -0.12; ph.add(box(0.078, 0.15, 0.012, mat('#F2C230'), 0, 0, 0), box(0.026, 0.03, 0.004, mat('#1C1E28'), 0.018, 0.05, -0.008), K.sphere(0.006, mat('#3A4270'), 0.012, 0.055, -0.011), box(0.07, 0.008, 0.016, blk, 0, -0.07, 0.0));
+      const ph = new THREE.Group(); ph.position.set(0, 0.11, 0.005); ph.rotation.x = -0.12; ph.add(box(0.062, 0.115, 0.01, mat('#F2C230'), 0, 0, 0), box(0.022, 0.026, 0.004, mat('#1C1E28'), 0.014, 0.038, -0.007), K.sphere(0.005, mat('#3A4270'), 0.009, 0.042, -0.01), box(0.056, 0.007, 0.014, blk, 0, -0.054, 0.0));
       g.add(ph); DASH.push(g); }
-    { const vD = box(0.36, 0.13, 0.022, mat(C.liner), -0.36, 1.185, -0.33); vD.rotation.x = 0.25; DASH.push(vD, box(0.12, 0.05, 0.004, mat('#E8F0FF'), -0.42, 1.17, -0.345), box(0.36, 0.022, 0.13, mat(C.liner), 0.36, 1.24, -0.28)); }
+    for (const sx of [-1, 1]) DASH.push(box(0.36, 0.022, 0.13, mat(C.liner), sx * 0.36, 1.24, -0.28));   // both visors UP (a lowered visor sat just over the driver's head: a jolt would push the face under a fore layer)
     DASH.push(cyl(0.002, 0.002, 0.09, mat('#F2E6CC'), 0, 1.08, -0.37, 6), cyl(0.035, 0.035, 0.006, mat('#E2603C'), 0, 1.02, -0.37, 20).rotateX(Math.PI / 2)); }
   const Ls = nt ? [light(K, 'dir', '#8A9AFF', 0.8, [4, 6, 6], { at: [0, 0.5, 0] }), light(K, 'point', '#5AC8FF', 0.7, [-0.2, 0.75, -0.3], { dist: 1.4 }), light(K, 'point', '#FFB070', 0.9, [0.5, 1.6, -0.2], { dist: 2.6 }), light(K, 'point', '#C88AFF', 0.5, [0, 1.15, 0.7], { dist: 2.2 })]
     : [light(K, 'dir', '#FFE2B0', 2.4, [-4, 6, -8], { at: [0, 0.5, 0], shadow: true }), light(K, 'dir', '#A8C8FF', 0.8, [4, 5, 6], { at: [0, 0.5, 0] }), light(K, 'point', '#FFE8C8', 0.55, [0, 1.15, 0.15], { dist: 2.4 }), light(K, 'point', '#FFD8B0', 0.35, [0, 1.0, -0.7], { dist: 1.8 })];

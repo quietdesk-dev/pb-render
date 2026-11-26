@@ -90,7 +90,7 @@ export async function S0(stub, angles) {
     g.clip('evenodd'); g.translate(540, 960); g.scale(c.z, c.z); g.translate(-c.x, -c.y); for (const f of fns) f(g, null, null, t); g.restore(); } };
   X.done = (o = {}) => { const post = (g, t, log) => { drawPortals(g, t, log); logKeys(t, log); if (TOPS.length) drawTops(g, t); for (const f of X.over) f(g, t, log); if (CB) CB(g, max(t, 0.2), log); };
     return { dur: X.dur, scenes: X.S, lines: [], fx, post, sound: { duration: X.dur, sfx: X.sfx, music: o.music || { t0: 0, t1: X.dur, gainRel: -18 }, beds: o.beds || [], masks: maskList() },
-      exempt: X.S.filter((s) => s.set === 'board').flatMap((s) => s.beats.map((b) => b.n)) }; };
+      exempt: X.S.filter((s) => s.set === 'board' || s.so.pov).flatMap((s) => s.beats.map((b) => b.n)) }; };   // so.pov (builder 10): a POV shot with drawn hands (carPovHands) holds > 3 s without a rig person (EMPTY FRAME / SUBJECT SIZE off for it)
   return X;
 }
 
@@ -136,3 +136,23 @@ export const carBelt = (X, ang, q, t0, top, low, w = 0.16) => (g, tl, v, t) => {
 // carSeat(X, q): the engine's SIT check wants a seat under a seated hip: the cushion IS in the plate (dHip / pHip), so register it per frame:
 //   const seats = [carSeat(X, q1), carSeat(X, q2)]; regPlate(ang, () => seats.forEach((f) => f()));   (q = carDriver / carRider result)
 export const carSeat = (X, q) => { const H = X.jointAt(q.p, q.act, 0, q.o, 'H'); return () => { if (globalThis.SEATS) globalThis.SEATS.push([H[0] - 0.8 * q.p.r, H[0] + 0.8 * q.p.r, H[1]]); }; };
+// carPovHands(ang, o) (builder 10): the driver's OWN hands on the wheel in the POV plates car_v* (no rig person there): two hoodie sleeves from the frame bottom
+// to fists on the rim at 11 + 1 o'clock (on an ellipse fitted through the plate points wheelTop + gripL + gripR). A FORE fn: put it AFTER layer(ang, 'dash').
+// Mark the shot so: {pov: true} (X.done exempts it from EMPTY FRAME, so it can hold > 3 s). o: t0 (abs time the shot starts), sleeve (colour, YOU teal), skin (fist),
+// shake (0-1 tremble), grip [[tAbs, 0-1]] (white-knuckle squeeze), jolt [tAbs] (a hard-brake lurch: hands shove forward + up), slide (rad along the rim, both hands, e.g. a swerve)
+export const carPovHands = (ang, o = {}) => (g, tl, v, t) => { const T = t - (o.t0 || 0), top = pt(ang, 'wheelTop'), gl = pt(ang, 'gripL'), gr = pt(ang, 'gripR');
+  const Rx = Math.abs(gr[0] - gl[0]) / 2 / Math.cos(PI / 6), Ry = 2 * (gl[1] - top[1]), cx = top[0], cy = top[1] + Ry, s = o.size || Rx * 0.5;
+  const sh = (o.shake || 0) * s * 0.035, jl = (o.jolt || []).reduce((a, q) => { const u = t - q; return a + (u > 0 && u < 0.6 ? Math.sin(u / 0.6 * PI) * (1 - u / 0.6) : 0); }, 0);
+  const sq = (o.grip || []).reduce((a, [q, k]) => (t >= q ? k : a), 0), sl = typeof o.slide === 'function' ? o.slide(t) : (o.slide || 0);
+  for (const side of [-1, 1]) { const A = PI / 2 - side * (0.62 + 0.08 * Math.sin(T * 0.9)) + sl, P = [cx + Rx * Math.cos(A) + sh * Math.sin(T * 37 + side), cy - Ry * Math.sin(A) + sh * Math.cos(T * 41) - jl * s * 0.5];
+    const E = [P[0] + side * s * 1.45, P[1] + s * 2.6], wv = s * 0.78;   // the sleeve comes up from below the frame, outside the fist
+    g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+    const dx = P[0] - E[0], dy = P[1] - E[1], L = Math.hypot(dx, dy), nx = -dy / L, ny = dx / L, W = [P[0] - dx / L * s * 0.42, P[1] - dy / L * s * 0.42];
+    g.fillStyle = o.sleeve || '#17B3A6'; g.strokeStyle = '#0d0b12'; g.lineWidth = s * 0.07; g.beginPath(); g.moveTo(E[0] + nx * wv * 0.62, E[1] + ny * wv * 0.62); g.lineTo(W[0] + nx * wv * 0.45, W[1] + ny * wv * 0.45);
+    g.lineTo(W[0] - nx * wv * 0.45, W[1] - ny * wv * 0.45); g.lineTo(E[0] - nx * wv * 0.62, E[1] - ny * wv * 0.62); g.closePath(); g.fill(); g.stroke();
+    g.fillStyle = 'rgba(255,255,255,0.18)'; g.beginPath(); g.ellipse(W[0], W[1], wv * 0.47, wv * 0.16, Math.atan2(ny, nx), 0, 2 * PI); g.fill();   // the cuff
+    const fw = s * (0.62 + 0.04 * sq), fh = s * 0.5; let ta = Math.atan2(-Ry * Math.cos(A), -Rx * Math.sin(A)); if (ta > PI / 2) ta -= PI; if (ta < -PI / 2) ta += PI; g.translate(P[0], P[1]); g.rotate(ta);   // along the rim
+    g.fillStyle = o.skin || '#16141c'; g.strokeStyle = sq > 0.5 ? '#ffffff' : '#3a3550'; g.lineWidth = s * 0.05; g.beginPath(); g.roundRect(-fw / 2, -fh / 2, fw, fh, fh * 0.45); g.fill(); g.stroke();
+    g.strokeStyle = `rgba(255,255,255,${0.35 + 0.5 * sq})`; g.lineWidth = s * 0.035; for (let i = 1; i < 4; i++) { const x = -fw / 2 + i * fw / 4; g.beginPath(); g.moveTo(x, -fh * 0.42); g.lineTo(x, -fh * 0.08); g.stroke(); }   // finger gaps (whiter when squeezing)
+    g.fillStyle = o.skin || '#16141c'; g.beginPath(); g.ellipse(-side * fw * 0.36, fh * 0.12, fw * 0.2, fh * 0.34, -side * 0.5, 0, 2 * PI); g.fill(); g.stroke();   // the thumb wrapped on the inner side
+    g.restore(); } };
