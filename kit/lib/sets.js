@@ -627,71 +627,103 @@ export const anglesCar = {};
 for (const [k, c] of Object.entries(CAR_CAMS)) for (const [sfx, o] of [['', {}], ['_night', { out: 'night' }], ['_lot', { out: 'lot' }]]) anglesCar['car_' + k + sfx] = carA(o, c);
 Object.assign(angles, anglesCar);
 
-// ================= DOCTOR'S OFFICE / CLINIC (builder 10, 2026-11-26; BUILD ORDER 3, 18 titles) =================
-// A US exam room, saturated GOLD structure: cobalt-violet walls + a navy wainscot vs a CORAL vinyl exam table (complementary), a teal speckled floor, a plum desk front,
-// teal-green sink cabinets; accents: the white eye chart, a heart-in-ribs poster, a red BP cuff, yellow glove boxes, a glowing X-ray lightbox.
-// STAGING (the standing/seated-legs rule by construction): a tall DESK runs across the room between the lens and BOTH people (layer 'desk', top 1.0):
-// the patient sits on the exam table behind its LEFT half (patHip, X.place by hip), the doctor sits on a stool behind its RIGHT half (docHip) or stands at the
-// X-ray lightbox (standHead / standFeet: the rig's feet sit under the desk line). RIG SCALE furniture (rig seated hip->head 0.43 m): the table top 0.68.
-// Variants: '' = cobalt, '_b' = green + plum (o.alt). Quads: xray (the lightbox film), screen (the desk monitor).
-const CLC = { wall: '#3F55C4', wain: '#24307E', floor: '#2E8A86', table: '#F0603E', base: '#F2E6CC', desk: '#5A2A6A', cab: '#14806A', trim: '#F2E6CC' };
-const CLB = { wall: '#1F8A6A', wain: '#105040', floor: '#3A3A8A', table: '#B03A8A', base: '#F2E6CC', desk: '#2A4AA0', cab: '#C8502E', trim: '#F4EAD8' };
-function clinic(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, C = o.alt ? CLB : CLC, B = [], D = [];
+// ================= DOCTOR'S OFFICE / CLINIC v2 (builder 11, 2026-11-26; BUILD ORDER 3, 18 titles; v1 = the tall-desk version, plates in _lib\old\clinic-v1) =================
+// A US exam room, saturated: cobalt-violet walls + a navy wainscot vs a CORAL vinyl EXAM TABLE (the hero: padded top, a raised head wedge + pillow, a pale-blue paper
+// strip off a roll at the head end, coral drawers with chrome pulls, a pull-out STEP at the foot end), a teal speckled floor, teal-green sink cabinets.
+// Dressing: eye chart, a wall BP CUFF unit (round gauge + cuff basket + coiled hose), a heart-in-ribs poster, a wall diagnostic set (two scopes on hooks),
+// glove boxes, sanitizer, a DIM X-ray lightbox with a chest film (ribs + spine on a dark ground), clock, sink + paper towels + a red sharps box, a waste bin,
+// a side chair, a window with blinds. STAGING (v1's lesson: no desk between the lens and the people; seated legs READ, stills clin0 11-26):
+// the patient SITS at the FOOT END of the table (patHip, by hip, f 1 = facing the doctor), knees over the end, feet over the step; the doctor SITS on a rolling
+// stool (docHip, by hip, f -1), feet on its chrome foot ring. Lying: lieHead on the wedge pillow (angle d, layer 'sheet' = the gown drape; use clipBelow).
+// RIG SCALE (seated hip->head 0.43 m): pad top 0.68, stool seat 0.56, step top 0.36. Variants: '' = cobalt, '_b' = green + plum (o.alt). Quad: xray.
+const CLC = { wall: '#3F55C4', wain: '#24307E', floor: '#2E8A86', table: '#F0603E', base: '#F2E6CC', cab: '#14806A', trim: '#F2E6CC', drape: '#F2B83A' };
+const CLB = { wall: '#1F8A6A', wain: '#105040', floor: '#3A3A8A', table: '#B03A8A', base: '#F2E6CC', cab: '#C8502E', trim: '#F4EAD8', drape: '#5FC0F0' };
+function clinic(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, C = o.alt ? CLB : CLC, B = [], S = [];
   const chrome = mat('#E0E6EC', { metalness: 0.7, roughness: 0.25 }), blk = mat('#1C1E28'), trimM = mat(C.trim), wallM = mat('#ffffff', { map: noiseTex(K, C.wall, 0.05, [3, 2], 12) });
+  const rot = (m, ax, a) => { m.rotation[ax] = a; return m; };
   { const f = ground(7, 7, '#ffffff'); f.material = mat('#ffffff', { map: noiseTex(K, C.floor, 0.1, [6, 6], 14) }); f.position.z = -0.5; B.push(f); }
   B.push(box(7, 2.8, 0.15, wallM, 0, 1.4, -2.68), box(0.15, 2.8, 7, wallM, -2.45, 1.4, -0.5), box(0.15, 2.8, 7, wallM, 2.45, 1.4, -0.5), box(7, 0.12, 7, mat('#EDE6F4'), 0, 2.8, -0.5), box(7, 2.8, 0.15, wallM, 0, 1.4, 1.9));
   B.push(box(7, 0.95, 0.02, mat(C.wain), 0, 0.475, -2.6), box(7, 0.05, 0.05, trimM, 0, 0.97, -2.6), box(0.02, 0.95, 7, mat(C.wain), -2.37, 0.475, -0.5), box(0.05, 0.05, 7, trimM, -2.37, 0.97, -0.5),
     box(0.02, 0.95, 7, mat(C.wain), 2.37, 0.475, -0.5), box(0.05, 0.05, 7, trimM, 2.37, 0.97, -0.5), box(7, 0.95, 0.02, mat(C.wain), 0, 0.475, 1.82), box(7, 0.05, 0.05, trimM, 0, 0.97, 1.82));
-  for (const x of [-1, 1]) B.push(box(1.0, 0.03, 0.6, emis(K, '#FFF6E0', 1.4), x, 2.73, -1.0));   // ceiling light panels
-  // the EXAM TABLE (back-left): a cream base with coral drawers + chrome pulls, the coral vinyl pad (top 0.68), a raised head wedge at the left, the white paper + the roll, a step
-  B.push(box(1.2, 0.56, 0.52, mat(C.base), -0.75, 0.28, -1.65), box(1.4, 0.08, 0.6, mat(C.table), -0.75, 0.64, -1.65));
-  for (const x of [-1.05, -0.45]) B.push(box(0.5, 0.2, 0.01, mat(C.table), x, 0.4, -1.385), box(0.12, 0.02, 0.02, chrome, x, 0.44, -1.37));
-  { const wd = box(0.4, 0.08, 0.6, mat(C.table), -1.3, 0.76, -1.65); wd.rotation.z = -0.5; B.push(wd); }
-  B.push(box(1.1, 0.004, 0.5, mat('#FAFAF4'), -0.65, 0.683, -1.65), cyl(0.06, 0.06, 0.52, mat('#FAFAF4'), -1.52, 0.7, -1.65, 16).rotateX(Math.PI / 2), box(0.5, 0.12, 0.3, mat(C.base), -0.75, 0.06, -1.2));
-  // BACK WALL: the eye chart (left), the heart poster over the table, the BP cuff + otoscope wall unit, glove boxes, the X-ray LIGHTBOX (right), a clock, the sink counter + cabinets (right)
+  for (const x of [-1, 1]) B.push(box(1.0, 0.03, 0.6, emis(K, '#FFF6E0', 0.9), x, 2.73, -1.0));   // ceiling light panels (dimmer than v1: no bloom in the wide)
+  // ---- the EXAM TABLE (x -1.0 .. -0.15, z -1.78 .. -1.22): base, drawers, pad, wedge + pillow, paper + roll, step ----
+  const tz = -1.5, padM = mat(C.table, { roughness: 0.55 }), padD = mat(shadeC(C.table, -0.25));
+  B.push(box(0.8, 0.5, 0.5, mat(C.base), -0.6, 0.29, tz), box(0.82, 0.04, 0.52, mat('#3A3A4A'), -0.6, 0.02, tz));
+  for (const [x, y, w, h] of [[-0.82, 0.42, 0.32, 0.14], [-0.4, 0.42, 0.32, 0.14], [-0.6, 0.19, 0.74, 0.2]]) B.push(box(w, h, 0.012, padM, x, y, tz + 0.252), box(Math.min(0.14, w * 0.4), 0.022, 0.025, chrome, x, y + h * 0.1, tz + 0.262));
+  B.push(box(0.86, 0.09, 0.57, padM, -0.575, 0.635, tz), box(0.87, 0.02, 0.58, padD, -0.575, 0.6, tz));
+  for (const zz of [tz - 0.2, tz + 0.2]) B.push(box(0.84, 0.006, 0.006, mat(shadeC(C.table, 0.35)), -0.575, 0.67, zz));   // pad stitching
+  B.push(rot(box(0.36, 0.1, 0.57, padM, -0.84, 0.735, tz), 'z', -0.45));   // the raised head wedge (left end up)
+  const paper = K.canvasTex(256, 128, (g, w, h) => { g.fillStyle = '#D9E3EE'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(90,110,140,0.35)'; g.lineWidth = 2; const r = rng(7);
+    for (let i = 0; i < 14; i++) { const x = r() * w; g.beginPath(); g.moveTo(x, 0); g.lineTo(x + (r() - 0.5) * 30, h); g.stroke(); } g.fillStyle = 'rgba(90,110,140,0.5)'; g.fillRect(0, 0, w, 5); g.fillRect(0, h - 5, w, 5); });
+  const paperM = mat('#ffffff', { map: paper, roughness: 1 });
+  B.push(box(0.64, 0.005, 0.42, paperM, -0.47, 0.683, tz), rot(box(0.37, 0.005, 0.42, paperM, -0.845, 0.79, tz), 'z', -0.45), box(0.005, 0.09, 0.42, paperM, -0.146, 0.64, tz));
+  B.push(rot(cyl(0.055, 0.055, 0.46, mat('#E4ECF4'), -1.06, 0.86, tz, 20), 'x', Math.PI / 2), rot(cyl(0.022, 0.022, 0.47, mat('#6A7890'), -1.06, 0.86, tz, 12), 'x', Math.PI / 2));
+  for (const zz of [tz - 0.25, tz + 0.25]) B.push(box(0.03, 0.14, 0.02, chrome, -1.06, 0.8, zz));   // roll brackets
+  B.push(blob(K, 0.15, 0.05, 0.2, '#F4F7FB', -0.88, 0.84, tz));   // pillow on the wedge
+  B.push(box(0.2, 0.32, 0.44, mat(C.base), -0.04, 0.16, tz), box(0.22, 0.03, 0.46, blk, -0.04, 0.335, tz), box(0.22, 0.02, 0.02, chrome, -0.04, 0.33, tz + 0.235));   // the pull-out STEP (top 0.36)
+  // ---- the doctor's rolling STOOL (seat top 0.56, a chrome foot ring at 0.3, five casters) at x 0.28 z -1.33 ----
+  { const sx = 0.28, sz = -1.33; B.push(cyl(0.17, 0.16, 0.06, mat('#20232E', { roughness: 0.5 }), sx, 0.53, sz, 24), cyl(0.025, 0.025, 0.45, chrome, sx, 0.28, sz, 10));
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.012, 8, 28), chrome); ring.position.set(sx, 0.3, sz); ring.rotation.x = Math.PI / 2; B.push(ring);
+    for (let i = 0; i < 5; i++) { const a = i * 2 * Math.PI / 5, lg = box(0.24, 0.025, 0.04, blk, sx + Math.cos(a) * 0.12, 0.06, sz + Math.sin(a) * 0.12); lg.rotation.y = -a; B.push(lg, K.sphere(0.03, blk, sx + Math.cos(a) * 0.23, 0.03, sz + Math.sin(a) * 0.23)); } }
+  // ---- a side chair (left, under the eye chart) ----
+  { const cx = -1.75, cz = -1.75, sm = mat(o.alt ? '#2A4AA0' : '#E8A23A'); B.push(box(0.42, 0.06, 0.4, sm, cx, 0.45, cz), box(0.42, 0.36, 0.05, sm, cx, 0.7, cz - 0.19)); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) B.push(cyl(0.015, 0.015, 0.44, chrome, cx + a * 0.18, 0.22, cz + b * 0.17, 8)); }
+  // ---- BACK WALL dressing ----
   const chart = K.canvasTex(256, 400, (g, w, h) => { g.fillStyle = '#FBFBF6'; g.fillRect(0, 0, w, h); g.fillStyle = '#111'; g.textAlign = 'center'; let y = 20;
     for (const [t, px] of [['E', 110], ['F P', 64], ['T O Z', 46], ['L P E D', 34], ['P E C F D', 26], ['E D F C Z P', 20]]) { g.font = '900 ' + px + 'px Arial'; g.fillText(t, w / 2, y + px); y += px + 18; } g.fillStyle = '#D8302A'; g.fillRect(20, h - 40, w - 40, 6); });
-  B.push(K.plane(0.5, 0.8, mat('#ffffff', { map: chart }), -1.75, 1.6, -2.59));
+  B.push(K.plane(0.46, 0.72, mat('#ffffff', { map: chart }), -1.6, 1.5, -2.59), box(0.5, 0.76, 0.015, mat('#1C1E28'), -1.6, 1.5, -2.6));
+  // the wall BP CUFF unit: a white back plate, a round gauge (white face, ticks, red needle, chrome rim), a basket with the navy cuff, a coiled black hose
+  const gauge = K.canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(128, 128, 124, 0, 7); g.fill(); g.strokeStyle = '#111'; g.lineWidth = 6;
+    for (let i = 0; i <= 30; i++) { const a = Math.PI * 0.75 + i * Math.PI * 1.5 / 30, r0 = i % 5 ? 98 : 84; g.beginPath(); g.moveTo(128 + Math.cos(a) * r0, 128 + Math.sin(a) * r0); g.lineTo(128 + Math.cos(a) * 114, 128 + Math.sin(a) * 114); g.stroke(); }
+    g.strokeStyle = '#D8302A'; g.lineWidth = 9; g.beginPath(); g.moveTo(128, 128); g.lineTo(128 + Math.cos(-0.6) * 92, 128 + Math.sin(-0.6) * 92); g.stroke(); g.fillStyle = '#111'; g.beginPath(); g.arc(128, 128, 14, 0, 7); g.fill(); });
+  { const bx = -1.08, by = 1.4, bz = -2.59; B.push(box(0.24, 0.42, 0.03, mat('#EEF0F4'), bx, by, bz), rot(cyl(0.1, 0.1, 0.03, chrome, bx, by + 0.08, bz + 0.03, 32), 'x', Math.PI / 2), K.plane(0.17, 0.17, mat('#ffffff', { map: gauge }), bx, by + 0.08, bz + 0.047),
+      box(0.22, 0.1, 0.09, mat('#C8CCD4'), bx, by - 0.12, bz + 0.05), box(0.18, 0.09, 0.07, mat('#1E2E6A'), bx, by - 0.08, bz + 0.05), box(0.16, 0.02, 0.07, mat('#E8C030'), bx, by - 0.04, bz + 0.05));
+    for (let i = 0; i < 4; i++) { const t = new THREE.Mesh(new THREE.TorusGeometry(0.035, 0.007, 6, 18), blk); t.position.set(bx + 0.06, by - 0.26 - i * 0.045, bz + 0.05); B.push(t); } }
   const heart = K.canvasTex(256, 340, (g, w, h) => { g.fillStyle = '#16205A'; g.fillRect(0, 0, w, h); g.strokeStyle = '#F2E6CC'; g.lineWidth = 7; for (let i = 0; i < 6; i++) { const y = 80 + i * 34; g.beginPath(); g.ellipse(w / 2, y, 84 - i * 4, 22, 0, Math.PI * 0.08, Math.PI * 0.92); g.stroke(); }
     g.fillStyle = '#F2E6CC'; g.fillRect(w / 2 - 5, 60, 10, 210); g.fillStyle = '#E8303A'; g.beginPath(); g.moveTo(w / 2 + 6, 205); g.bezierCurveTo(w / 2 - 70, 160, w / 2 - 40, 100, w / 2 - 4, 125); g.bezierCurveTo(w / 2 + 20, 95, w / 2 + 70, 130, w / 2 + 6, 205); g.fill(); g.fillStyle = '#F2C230'; g.fillRect(20, h - 34, w - 40, 14); });
-  B.push(K.plane(0.55, 0.73, mat('#ffffff', { map: heart }), -0.7, 1.72, -2.59), box(0.6, 0.78, 0.02, mat('#F2C230'), -0.7, 1.72, -2.6));
-  B.push(box(0.22, 0.3, 0.1, mat('#E8ECF2'), 0.05, 1.45, -2.56), box(0.1, 0.13, 0.05, mat('#D8302A'), 0.0, 1.38, -2.5), cyl(0.012, 0.012, 0.3, blk, 0.1, 1.2, -2.52, 8));
-  for (const [x, c] of [[0.45, '#F2C230'], [0.65, '#2AA8E0'], [0.85, '#F2C230']]) B.push(box(0.18, 0.1, 0.1, mat(c), x, 1.5, -2.56));
-  B.push(box(0.86, 0.66, 0.06, mat('#E8ECF2'), 1.3, 1.65, -2.58), box(0.76, 0.56, 0.02, emis(K, '#BFE4FF', 1.1), 1.3, 1.65, -2.545));
-  B.push(...wallClock(K, -0.05, 2.18, -2.59, 0.15));
-  B.push(box(1.6, 0.9, 0.6, mat(C.cab), 1.6, 0.45, -2.3), box(1.66, 0.05, 0.64, mat('#E8E4DA'), 1.6, 0.92, -2.3), box(0.4, 0.04, 0.3, chrome, 1.9, 0.93, -2.3), cyl(0.015, 0.015, 0.25, chrome, 1.9, 1.06, -2.5, 8));
-  for (const x of [1.2, 1.6, 2.0]) B.push(box(0.02, 0.6, 0.01, mat(shadeC(C.cab, -0.2)), x - 0.2, 0.45, -1.995), box(0.08, 0.02, 0.02, chrome, x - 0.12, 0.7, -1.99));
-  B.push(box(1.6, 0.5, 0.36, mat(C.cab), 1.6, 2.35, -2.42), box(0.3, 0.36, 0.2, mat('#D8302A'), 2.25, 1.16, -2.4));
-  // RIGHT WALL: a window with blinds (a day sky). FRONT WALL (behind the lens in a, b, c; seen in no angle yet): the door + diplomas
+  B.push(K.plane(0.5, 0.66, mat('#ffffff', { map: heart }), -0.55, 1.72, -2.59), box(0.55, 0.71, 0.02, mat('#F2C230'), -0.55, 1.72, -2.6));
+  // the wall DIAGNOSTIC set: a grey panel, two scope handles on hooks (otoscope + ophthalmoscope heads), coiled cords
+  { const dx = 0.05, dy = 1.42, dz = -2.59; B.push(box(0.34, 0.2, 0.05, mat('#D0D4DC'), dx, dy, dz));
+    for (const s of [-1, 1]) { B.push(cyl(0.022, 0.022, 0.16, blk, dx + s * 0.08, dy - 0.02, dz + 0.06, 10), (s < 0 ? K.cone(0.022, 0.06, mat('#2A2E3A'), dx + s * 0.08, dy + 0.1, dz + 0.06, 10) : K.sphere(0.03, mat('#2A2E3A'), dx + s * 0.08, dy + 0.09, dz + 0.06)));
+      for (let i = 0; i < 3; i++) { const t = new THREE.Mesh(new THREE.TorusGeometry(0.03, 0.006, 6, 16), blk); t.position.set(dx + s * 0.08, dy - 0.15 - i * 0.04, dz + 0.04); B.push(t); } } }
+  B.push(box(0.5, 0.03, 0.12, chrome, 0.62, 1.42, -2.55)); for (const [x, c] of [[0.46, '#F2C230'], [0.62, '#2AA8E0'], [0.78, '#F2C230']]) B.push(box(0.15, 0.1, 0.1, mat(c), x, 1.49, -2.55));   // glove boxes on a rack
+  B.push(box(0.1, 0.16, 0.08, mat('#F4F6FA'), 0.62, 1.2, -2.56), box(0.06, 0.06, 0.01, mat('#3AA0E0'), 0.62, 1.22, -2.515));   // sanitizer
+  // the X-RAY LIGHTBOX (dim: a dark film, pale ribs + spine; emissive 0.5, no bloom): quad xray
+  const film = K.canvasTex(256, 200, (g, w, h) => { g.fillStyle = '#0E141C'; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(120,150,180,0.35)'; g.beginPath(); g.ellipse(w * 0.33, h * 0.55, 52, 70, 0, 0, 7); g.ellipse(w * 0.67, h * 0.55, 52, 70, 0, 0, 7); g.fill();
+    g.strokeStyle = '#C8D6E2'; g.lineWidth = 6; for (let i = 0; i < 6; i++) { const y = 46 + i * 22; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(w / 2 + s * 8, y); g.quadraticCurveTo(w / 2 + s * 86, y - 8, w / 2 + s * 90, y + 26); g.stroke(); } }
+    g.fillStyle = '#DCE6EE'; for (let i = 0; i < 8; i++) g.fillRect(w / 2 - 7, 30 + i * 19, 14, 15); g.strokeStyle = '#C8D6E2'; g.lineWidth = 7; g.beginPath(); g.moveTo(w * 0.22, 30); g.quadraticCurveTo(w / 2, 18, w * 0.78, 30); g.stroke(); });
+  B.push(box(0.8, 0.62, 0.06, mat('#E8ECF2'), 1.25, 1.62, -2.58), K.plane(0.7, 0.52, mat('#ffffff', { map: film, emissive: new THREE.Color('#ffffff'), emissiveMap: film, emissiveIntensity: 0.5 }), 1.25, 1.62, -2.545));
+  B.push(...wallClock(K, -0.25, 2.2, -2.59, 0.14));
+  // SINK counter + cabinets (right), paper towels, soap, a red sharps box, upper cabinets, a waste bin
+  B.push(box(1.4, 0.9, 0.6, mat(C.cab), 1.65, 0.45, -2.3), box(1.46, 0.05, 0.64, mat('#E8E4DA'), 1.65, 0.92, -2.3), box(0.4, 0.04, 0.3, chrome, 1.95, 0.93, -2.3), cyl(0.015, 0.015, 0.25, chrome, 1.95, 1.06, -2.5, 8));
+  for (const x of [1.3, 1.7, 2.1]) B.push(box(0.02, 0.6, 0.01, mat(shadeC(C.cab, -0.2)), x - 0.2, 0.45, -1.995), box(0.08, 0.02, 0.02, chrome, x - 0.12, 0.7, -1.99));
+  B.push(box(1.4, 0.5, 0.36, mat(C.cab), 1.65, 2.35, -2.42), box(0.16, 0.22, 0.12, mat('#D8302A'), 2.2, 1.06, -2.4), box(0.08, 0.04, 0.1, mat('#F2C230'), 2.2, 1.18, -2.4));
+  B.push(box(0.26, 0.3, 0.12, mat('#F4F6FA'), 2.25, 1.45, -2.55), box(0.18, 0.02, 0.02, mat('#C8CCD4'), 2.25, 1.29, -2.5), cyl(0.03, 0.035, 0.16, mat('#F2E6CC'), 1.5, 1.03, -2.42, 12));
+  B.push(cyl(0.13, 0.12, 0.38, mat('#D8302A'), 0.85, 0.19, -2.35, 20), cyl(0.135, 0.135, 0.03, mat('#B8202A'), 0.85, 0.395, -2.35, 20));
+  // RIGHT WALL: a window with blinds (a day sky). FRONT WALL: the door + diplomas
   { const t = skyline(K, { sun: true, top: '#4a90e8', mid: '#9cd0f5', low: '#f0e8d0' }), win = K.plane(1.2, 1.0, mat('#ffffff', { map: t }), 2.37, 1.6, -0.6); win.rotation.y = -Math.PI / 2; B.push(win, box(0.05, 1.1, 1.3, trimM, 2.4, 1.6, -0.6));
     for (let i = 0; i < 9; i++) B.push(box(0.02, 0.025, 1.2, mat('#F4F0E4'), 2.35, 1.17 + i * 0.1, -0.6)); }
   for (const [x, y] of [[-1.2, 1.7], [-0.6, 1.75]]) B.push(box(0.4, 0.3, 0.03, mat('#C89A5A'), x, y, 1.82), box(0.34, 0.24, 0.01, mat('#FBF6E8'), x, y, 1.805), K.sphere(0.03, mat('#D8302A'), x + 0.1, y - 0.06, 1.8));
   B.push(box(0.9, 2.05, 0.05, mat('#C8844A'), 0.9, 1.03, 1.82), K.sphere(0.03, chrome, 0.55, 1.0, 1.79));
-  // the DESK (layer 'desk'): a long tall desk across the room (x -1.3..1.3, top 1.0), wood top, plum front with a cream band; on it: a monitor (facing the lens,
-  // right), a keyboard, a clipboard, a jar of tongue depressors, a stethoscope coil, a tissue box, a pen cup. The doctor's stool behind the right half (back plate).
-  D.push(box(2.6, 0.05, 0.55, mat('#ffffff', { map: woodTex(K, '#C88A50', [3, 1]) }), 0, 0.985, -0.7), box(2.6, 0.95, 0.04, mat(C.desk), 0, 0.48, -0.44), box(2.6, 0.05, 0.045, trimM, 0, 0.8, -0.435));
-  for (const x of [-1.28, 1.28]) D.push(box(0.04, 0.96, 0.55, mat(C.desk), x, 0.48, -0.7));
-  D.push(box(0.46, 0.3, 0.03, blk, 1.0, 1.27, -0.82), box(0.42, 0.26, 0.005, emis(K, '#2A7AC8', 0.9), 1.0, 1.27, -0.803), box(0.05, 0.12, 0.05, blk, 1.0, 1.07, -0.84), box(0.2, 0.01, 0.12, blk, 1.0, 1.015, -0.84));
-  D.push(box(0.4, 0.015, 0.13, mat('#2A2E3A'), 0.6, 1.016, -0.62), box(0.22, 0.012, 0.3, mat('#C89A5A'), 0.1, 1.015, -0.66), box(0.2, 0.004, 0.26, mat('#FBFBF6'), 0.1, 1.023, -0.66), box(0.08, 0.025, 0.04, chrome, 0.1, 1.03, -0.8));
-  D.push(cyl(0.06, 0.06, 0.2, mat('#CFE8F8', { transparent: true, opacity: 0.6 }), -0.25, 1.1, -0.72, 16)); for (let i = 0; i < 6; i++) D.push(box(0.018, 0.17, 0.004, mat('#E8C890'), -0.28 + i * 0.012, 1.17, -0.72 + (i % 2) * 0.02));
-  { const st = new THREE.Mesh(new THREE.TorusGeometry(0.07, 0.009, 8, 24), mat('#1C1E28')); st.position.set(-0.6, 1.02, -0.68); st.rotation.x = Math.PI / 2; D.push(st); }
-  D.push(box(0.22, 0.1, 0.12, mat('#F4A6B8'), -1.0, 1.06, -0.75), cyl(0.04, 0.04, 0.1, mat('#2AA8A0'), 0.35, 1.06, -0.82, 12));
-  B.push(cyl(0.2, 0.2, 0.06, mat('#1C1E28'), 0.55, 0.72, -1.15, 20), cyl(0.03, 0.03, 0.6, chrome, 0.55, 0.4, -1.15, 8), box(0.5, 0.04, 0.04, blk, 0.55, 0.06, -1.15));
-  const Ls = [light(K, 'point', '#FFF0D8', 4.5, [-0.6, 2.5, -0.4], { dist: 8 }), light(K, 'spot', '#FFE2C0', 4.0, [-0.2, 2.6, 0.8], { at: [-0.2, 1.0, -1.4], angle: 0.9, pen: 0.7, dist: 7, shadow: true }), light(K, 'point', '#BFE4FF', 1.4, [1.3, 1.65, -2.2], { dist: 2.5 }), light(K, 'dir', '#C8D8FF', 0.9, [3, 4, 2], { at: [0, 1, -1] })];
-  return { B: [...B, ...Ls], D }; }
-const clStage = (o) => ({ mood: 'interiorWarm', fov: 46, fog: [7, 18], fogColor: o.alt ? '#1a4a3a' : '#2a2a6a', ambient: 1.5, ambientSky: '#f0e8ff', keyColor: '#fff0d8', keyIntensity: 1.6, keyPos: [1.2, 4.2, 2.5], shadowSize: 5, bloom: 0.4, bloomThreshold: 0.85, dof: 0.01, sat: 1.25, con: 1.06, shadowTint: '#2a2a7a', highTint: '#ffe0b8' });
-const CL_PTS = { patHip: [-0.6, 0.72, -1.6], patHead: [-0.6, 1.15, -1.62], patChest: [-0.6, 0.97, -1.61], docHip: [0.55, 0.8, -1.15], docHead: [0.55, 1.23, -1.17], docChest: [0.55, 1.05, -1.16],
-  standHead: [0.85, 1.45, -1.55], standFeet: [0.85, 0.77, -1.55], xray: [1.3, 1.65, -2.54], chart: [-1.75, 1.6, -2.58], poster: [-0.7, 1.72, -2.58], cuff: [0.0, 1.38, -2.48], clock: [-0.05, 2.18, -2.56], clockR: [0.1, 2.18, -2.56],
-  deskTop: [0, 1.01, -0.5], clip: [0.1, 1.03, -0.66], jar: [-0.25, 1.2, -0.72], screen: [1.0, 1.27, -0.8], sink: [1.9, 0.95, -2.3], door: [0.9, 1.0, 1.8], window: [2.36, 1.6, -0.6], tableTop: [-0.75, 0.69, -1.65], floor: [0, 0, -0.2] };
-const CL_Q = { xray: [[0.92, 1.93, -2.54], [1.68, 1.93, -2.54], [1.68, 1.37, -2.54], [0.92, 1.37, -2.54]], screen: [[0.79, 1.4, -0.8], [1.21, 1.4, -0.8], [1.21, 1.14, -0.8], [0.79, 1.14, -0.8]] };
-// cameras placed so the desk edge lands ~0.3 m under each head at that person's depth: the legs are hidden AND the desk band stays ~16-23% with the head at the frame middle
+  // the gown DRAPE over a lying patient (layer 'sheet', angle d only): from the chest (x -0.72) to the foot end, a body bump, a folded hem at the chest
+  const dr = mat('#ffffff', { map: noiseTex(K, C.drape, 0.06, [2, 2], 5) });
+  S.push(box(0.6, 0.05, 0.58, dr, -0.44, 0.71, tz), blob(K, 0.3, 0.08, 0.24, C.drape, -0.42, 0.74, tz), blob(K, 0.07, 0.06, 0.27, shadeC(C.drape, 0.35), -0.72, 0.76, tz), box(0.6, 0.12, 0.01, dr, -0.44, 0.66, tz + 0.29));
+  const Ls = [light(K, 'point', '#FFF0D8', 4.0, [-0.5, 2.5, -0.6], { dist: 8 }), light(K, 'spot', '#FFE2C0', 3.0, [-0.2, 2.6, 0.9], { at: [-0.3, 0.9, -1.5], angle: 0.9, pen: 0.7, dist: 7, shadow: true }), light(K, 'point', '#BFE4FF', 0.4, [1.25, 1.62, -2.2], { dist: 2 }), light(K, 'dir', '#C8D8FF', 0.9, [3, 4, 2], { at: [0, 1, -1] })];
+  return { B: [...B, ...Ls], S }; }
+const clStage = (o) => ({ mood: 'interiorWarm', fov: 46, fog: [7, 18], fogColor: o.alt ? '#1a4a3a' : '#2a2a6a', ambient: 1.5, ambientSky: '#f0e8ff', keyColor: '#fff0d8', keyIntensity: 1.6, keyPos: [1.2, 4.2, 2.5], shadowSize: 5, bloom: 0.3, bloomThreshold: 0.9, dof: 0.01, sat: 1.25, con: 1.06, shadowTint: '#2a2a7a', highTint: '#ffe0b8' });
+const CL_PTS = { patHip: [-0.3, 0.72, -1.5], patHead: [-0.3, 1.15, -1.52], patChest: [-0.3, 0.97, -1.51], docHip: [0.28, 0.6, -1.33], docHead: [0.28, 1.03, -1.35], docChest: [0.28, 0.85, -1.34],
+  lieHead: [-0.86, 0.93, -1.5], lieChest: [-0.62, 0.8, -1.5], drapeTop: [-0.72, 0.8, -1.5], tableTop: [-0.5, 0.69, -1.5], tableEnd: [-0.15, 0.68, -1.5], step: [-0.04, 0.36, -1.5], roll: [-1.06, 0.86, -1.5], wedge: [-0.84, 0.8, -1.5],
+  xray: [1.25, 1.62, -2.54], chart: [-1.6, 1.5, -2.58], poster: [-0.55, 1.72, -2.58], cuff: [-1.08, 1.48, -2.55], diag: [0.05, 1.42, -2.55], gloves: [0.62, 1.49, -2.5], clock: [-0.25, 2.2, -2.56], clockR: [-0.11, 2.2, -2.56],
+  sink: [1.95, 0.95, -2.3], window: [2.36, 1.6, -0.6], chairSeat: [-1.75, 0.48, -1.75], door: [0.9, 1.0, 1.8], floor: [0, 0, -1.0] };
+const CL_Q = { xray: [[0.9, 1.88, -2.54], [1.6, 1.88, -2.54], [1.6, 1.36, -2.54], [0.9, 1.36, -2.54]] };
+// cameras projected in node first (scratchpad b11/cp.mjs): head px at the planned zoom, the table's wedge / roll / step / pad + the wall dressing inside each frame
 const CL_CAMS = {
-  w: { pos: [1.1, 1.3, 1.7], look: [-0.2, 1.0, -1.4], fov: 56, notes: 'WIDE from the front-right: the desk across the front (layer desk), the patient on the coral exam table behind its left half, the doctor on a stool behind its right half, the eye chart + heart poster + X-ray lightbox + sink on the back wall' },
-  a: { pos: [-0.6, 1.15, 0.5], look: [-0.6, 1.05, -1.6], fov: 40, notes: 'PATIENT medium: sitting on the exam table (patHip) behind the desk edge (layer desk), the heart poster + eye chart + the BP cuff behind' },
-  b: { pos: [0.55, 1.18, 0.82], look: [0.6, 1.1, -1.2], fov: 40, notes: 'DOCTOR medium: on the stool behind the desk (docHip, layer desk), the monitor (quad screen) at his left, the X-ray lightbox + sink cabinets behind' },
-  c: { pos: [0.6, 0.98, 0.45], look: [1.0, 1.4, -2.5], fov: 44, notes: 'X-RAY medium, LOW angle: the doctor STANDING at the lightbox (standHead, legs under the desk line), the film = quad xray (draw the scan there, or push into it), the sink cabinets' },
+  w: { pos: [-2.0, 1.35, -0.25], look: [-0.25, 0.92, -1.6], fov: 62, notes: 'WIDE from the front-left corner down the room: the whole exam table (roll, wedge, pad, step) with the patient at its foot end, the doctor on his stool, the X-ray lightbox, the sink, the window; heads ~200-235 px at z ~0.78 (frame the roll..doctor span)' },
+  a: { pos: [0.9, 1.15, 0.9], look: [-0.5, 0.95, -1.6], fov: 46, notes: 'PATIENT medium: sitting at the foot end of the exam table (patHip, f 1), the wedge + pillow + paper behind him, knees over the end, feet over the step; the eye chart, BP cuff + heart poster behind' },
+  b: { pos: [-0.9, 1.1, 0.9], look: [0.5, 1.0, -1.6], fov: 46, notes: 'DOCTOR medium: on the rolling stool (docHip, f -1), the dim X-ray lightbox + glove boxes + the sink counter behind him (stethoscope = 2D, short.js clinicScope)' },
+  c: { pos: [-0.1, 1.2, 1.2], look: [0.0, 1.0, -1.5], fov: 46, notes: 'TWO-SHOT medium-wide (the consult): the patient on the table end (left) + the doctor on the stool (right), the diagnostic set + glove boxes between them' },
+  d: { pos: [0.9, 1.5, 0.6], look: [-0.65, 0.85, -1.55], fov: 44, lie: 1, notes: 'LYING on the exam table: the head on the wedge pillow (lieHead, sleepHead/bedHead + clipBelow), the gown drape over the body (layer sheet), the paper roll + eye chart behind' },
 };
-const clA = (o, c) => (K) => { const R = clinic(K, o); return { stage: clStage(o), layers: ['desk'], add: [...R.B, grp(K.THREE, 'desk', R.D)], cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.8, exposure: 0.92, points: CL_PTS, quads: CL_Q, notes: `clinic ${o.alt ? 'green' : 'cobalt'}: ${c.notes}` }; };
+const clA = (o, c) => (K) => { const R = clinic(K, o); return { stage: clStage(o), layers: c.lie ? ['sheet'] : [], add: c.lie ? [...R.B, grp(K.THREE, 'sheet', R.S)] : R.B, cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.8, exposure: 0.92, points: CL_PTS, quads: CL_Q, notes: `clinic ${o.alt ? 'green' : 'cobalt'}: ${c.notes}` }; };
 export const anglesClinic = {};
 for (const [k, c] of Object.entries(CL_CAMS)) for (const [sfx, o] of [['', {}], ['_b', { alt: 1 }]]) anglesClinic['clinic_' + k + sfx] = clA(o, c);
 Object.assign(angles, anglesClinic);
