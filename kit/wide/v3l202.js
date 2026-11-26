@@ -59,10 +59,15 @@ export default function spec() {
     people: [X.who('me', sB, [[PH0, 'choke', PHO]], { clipBelow: tbB })], fore: [layer('kitchen_b', 'mid'), plateFore('kitchen_b'), phoneFore] });
   // 8. [cutaway] frame in frame: the call screen (the operator talks, his mic is flat)
   X.portal({ t0: tBut3 - 0.2, t1: tBut3 + 0.1, at: (t) => X.scr(t, phoneAt(t)), fn: (t) => X.pic(B2.phoneBoard, t - tBut3) });
-  X.board(B2.phoneBoard, tBut3 + 0.1, tAmb, { tl0: tBut3, label: '8 board: the call: he cannot speak', bg: '#B8641E', push: 1.06 });
+  X.board(B2.phoneBoard, tBut3 + 0.1, L1(3), { tl0: tBut3, label: '8 board: the call: he cannot speak', bg: '#B8641E', push: 1.06 });
   // 9. the race: the ambulance leaves the station, 6 MIN
-  X.whip(tAmb, { dx: 150 });
-  X.board(B2.raceBoard, tAmb, tBrain, { label: '9 the ambulance: six minutes', bg: '#2A1E4E', cam: X.KC(tAmb, [[tAmb, 540, 860, 1.0], [tBrain, 560, 820, 1.1]], false) });
+  // 8b. back at the table, wider: the phone hand drops, he waits for help (people between the two boards)
+  const tAbout = w(4, 'about'), T8 = L1(3) - 0.3;
+  X.whip(L1(3), { dx: -140 });
+  X.shot('kitchen_b', L1(3), tAbout, { label: '8b he waits for the ambulance', cam: X.KC(L1(3), [[L1(3), sB.hx + 30, sB.hy + 2.2 * sB.r, zB * 0.8], [tAbout, sB.hx + 20, sB.hy + 2.0 * sB.r, zB * 0.86]]),
+    people: [X.who('me', sB, [[T8, 'fadeOut', { seated: 1, at: 0.1 }]], { clipBelow: tbB })], fore: [layer('kitchen_b', 'mid'), plateFore('kitchen_b')] });
+  X.whip(tAbout, { dx: 150 });
+  X.board(B2.raceBoard, tAbout, tBrain, { tl0: tAbout - 0.6, label: '9 the ambulance: six minutes', bg: '#2A1E4E', cam: X.KC(tAbout, [[tAbout, 540, 860, 1.0], [tBrain, 560, 820, 1.1]], false) });
   // 10. brain damage in four: he staggers up behind the key chair, the two timers race (HUD)
   X.whip(tBrain, { dx: -150 });
   const T10 = tBrain - 0.6, O10 = { at: 0.2, cough: [1.3] }, t10m = (tBrain + tBlue) / 2;
@@ -72,7 +77,7 @@ export default function spec() {
   // 11-12. his face turns blue (the cold night light), he starts to pass out (push to his face, the vignette closes)
   X.whip(tBlue, { zoom: 0.12 });
   const F11 = tBlue - 0.4;
-  X.shot('kitchen_g_night', tBlue, tSlam, { label: '11 face turns blue, 12 passes out', so: { blue: tBlue }, cam: X.KC(tBlue, [[tBlue, mGN.hx + 0.3 * mGN.r, mGN.hy + 1.5 * mGN.r, zG * 1.05], [tPass - 0.1, mGN.hx + 0.2 * mGN.r, mGN.hy + 1.3 * mGN.r, zG * 1.15], [tPass + 0.5, mGN.hx + 0.1 * mGN.r, mGN.hy + 0.5 * mGN.r, zG * 1.6], [tSlam, mGN.hx, mGN.hy + 0.4 * mGN.r, zG * 1.7]]),
+  X.shot('kitchen_g_night', tBlue, tSlam, { label: '11 face turns blue, 12 passes out', so: { blue: tBlue }, cam: X.KC(tBlue, [[tBlue, mGN.hx + 0.3 * mGN.r, mGN.hy + 1.5 * mGN.r, zG * 1.05], [tPass - 0.1, mGN.hx + 0.2 * mGN.r, mGN.hy + 1.3 * mGN.r, zG * 1.15], [tPass + 0.5, mGN.hx + 0.1 * mGN.r, mGN.hy + 0.9 * mGN.r, zG * 1.3], [tSlam, mGN.hx, mGN.hy + 0.9 * mGN.r, zG * 1.36]]),
     people: [X.who('me', mGN, [[F11, 'fadeOut', { at: tPass - F11 }]], { clipBelow: pt('kitchen_g_night', 'chairPanelBot')[1] })], fore: [chairFore('kitchen_g_night')] });
   X.over.push((g, t) => { if (t < tBlue || t >= tSlam) return; const k = ss((t - tBlue) / 0.5), v = ss((t - tPass) / (tSlam - tPass)); g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgba(110,150,255,${0.45 * k})`; g.fillRect(0, 0, 1080, 1920); g.restore();
     const r = g.createRadialGradient(540, 820, lerp(900, 360, v), 540, 820, lerp(1400, 900, v)); r.addColorStop(0, 'rgba(0,0,10,0)'); r.addColorStop(1, `rgba(0,0,10,${0.85 * v})`); g.fillStyle = r; g.fillRect(0, 0, 1080, 1920); });
@@ -117,10 +122,14 @@ export default function spec() {
   // 20. THE TWIST: a pelican gulps a whole steak (music stops + low hit + push)
   X.board(B2.pelicanBoard, tThis, END, { label: '20 twist: chewed like a pelican', diagram: false, cam: X.KC(tThis, [[tThis, 540, 1000, 1.0], [END, 520, 880, 1.12]], false) });
   // ---------- living details ----------
-  regPlate('kitchen_b', (g, tl, v, so, t) => { const l = X.proj('kitchen_b', [0.2, 2.1, -0.6]); glow(g, l[0], l[1], 380, 'rgba(255,220,150,0.6)', 0.55 + 0.05 * sin(t * 3)); });
-  regPlate('kitchen_w_night', (g, tl, v, so, t) => { if (so.red != null) { const k = ss((t - so.red) / 0.25); g.save(); g.globalAlpha = 0.25 * k * (0.6 + 0.4 * sin(t * 9)); g.fillStyle = '#FF2A2A'; g.fillRect(0, 0, PW, PH); g.restore(); } });
+  // SIT: his chair seat is hidden BEHIND the table (boss ruling 11-26: big-head rig, legs + seat framed behind furniture); mark the seat at his hip for the engine's SIT check
+  const seatMark = (p) => { const H = X.jointAt(p, 'choke', 0, { seated: 1 }, 'H'); return () => { if (globalThis.SEATS) globalThis.SEATS.push([H[0] - 0.8 * p.r, H[0] + 0.8 * p.r, H[1]]); }; };
+  const smB = seatMark(sB), smW = seatMark(sW), smWN = seatMark(sWN);
+  regPlate('kitchen_w', () => smW());
+  regPlate('kitchen_b', (g, tl, v, so, t) => { smB(); const l = X.proj('kitchen_b', [0.2, 2.1, -0.6]); glow(g, l[0], l[1], 380, 'rgba(255,220,150,0.6)', 0.55 + 0.05 * sin(t * 3)); });
+  regPlate('kitchen_w_night', (g, tl, v, so, t) => { smWN(); if (so.red != null) { const k = ss((t - so.red) / 0.25); g.save(); g.globalAlpha = 0.25 * k * (0.6 + 0.4 * sin(t * 9)); g.fillStyle = '#FF2A2A'; g.fillRect(0, 0, PW, PH); g.restore(); } });
   regPlate('kitchen_e', (g, tl, v, so, t) => { const c = ck, r = 0.19 * ck[2]; clockFace(g, c, r); const u = so.spin != null ? max(0, t - so.spin) : 0; clockHands(g, c, r, 19 * 60 + 12 - 600 * u * u); });
-  for (const a of ['kitchen_w', 'kitchen_f', 'kitchen_g', 'kitchen_g_night']) regPlate(a);
+  for (const a of ['kitchen_f', 'kitchen_g', 'kitchen_g_night']) regPlate(a);
   regPlate('kitchen_d', (g, tl, v, so, t) => { const m = pt('kitchen_d', 'mwClock'); glow(g, m[0], m[1], 60, 'rgba(80,255,140,0.8)', 0.7); });
   // ---------- captions + sound ----------
   X.caps({ em: ['steak', 'alone', 'died', 'cough', 'air', 'nine', 'word', 'six', 'four', 'blue', 'out', 'slams', 'chair', 'once', 'twice', 'third', 'flies', 'six', 'pelican'], yAt: () => 1400 });

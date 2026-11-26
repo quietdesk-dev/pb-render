@@ -123,7 +123,7 @@ A.choke = (t, o = {}) => { const P = baseS(t, o), at = o.at ?? 0, k = clamp(p2p(
   for (const c of o.cough || []) { const d = t - c; if (d > 0 && d < 0.42) sp = max(sp, sin(d / 0.42 * PI)); }
   P.lean += 0.08 * kk + 0.14 * sp; P.head += 0.08 * kk + 0.16 * sp + 0.035 * sin(t * 9) * kk; const N = neckOf(P), S = shoulderOf(P), Hd = headOf(P);
   reach(P, 'F', [lerp(S[0] + 26, N[0] + 12, kk), lerp(S[1] + 62, N[1] + 4, kk)], 1.1);
-  if (o.phone) { reach(P, 'B', [Hd[0] - 4, Hd[1] + 12], 1.1); } else reach(P, 'B', [lerp(S[0] + 20, N[0] + 2, kk), lerp(S[1] + 60, N[1] + 12, kk)], 1.1);
+  if (o.phone) { reach(P, 'B', [Hd[0] - 4, Hd[1] + 12], 1.1); } else reach(P, 'B', [lerp(S[0] + 20, N[0] + 16, kk), lerp(S[1] + 60, N[1] + 24, kk)], 1.1);
   P.hF = P.hB = 'palm'; P.ex = o.ex || (kk > 0.3 ? 'scared' : 'worried'); P.mouth = 0.4 + 0.35 * sp + 0.08 * sin(t * 5); P.mouthO = 1; return P; };
 A.fadeOut = (t, o = {}) => { const P = A.choke(t, { ...o, at: -1 }), k = ss((t - (o.at ?? 0)) / 1.2); P.ex = k > 0.4 ? 'tired' : 'scared'; P.head += 0.18 * k * (0.6 + 0.4 * sin(t * 2.2)); P.lean += 0.06 * k;
   if (!o.seated) P.rx += 5 * k * sin(t * 2.6); const S = shoulderOf(P); reach(P, 'B', [S[0] + 14, S[1] + 70 + 10 * k], 1.1); P.mouth = 0.3; return P; };
