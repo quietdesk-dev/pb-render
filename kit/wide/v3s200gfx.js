@@ -143,7 +143,7 @@ export function thermalBoard(g, u, o = {}) { const sweep = cl(u / 0.5), sx = ler
   // HUD: corner brackets, REC dot, the colour scale bar (no numbers), a scan crosshair
   g.strokeStyle = '#FFFFFF'; g.lineWidth = 6; for (const [x, y, sxx, syy] of [[70, 160, 1, 1], [1010, 160, -1, 1], [70, 1760, 1, -1], [1010, 1760, -1, -1]]) { g.beginPath(); g.moveTo(x, y + syy * 80); g.lineTo(x, y); g.lineTo(x + sxx * 80, y); g.stroke(); }
   if (floor(u * 2.5) % 2 === 0) { g.fillStyle = '#FF2A2A'; g.beginPath(); g.arc(118, 210, 16, 0, 7); g.fill(); }
-  for (let i = 0; i < 60; i++) { g.fillStyle = TH(1 - i / 60); g.fillRect(990, 420 + i * 12, 34, 12.5); } g.strokeStyle = '#FFFFFF'; g.lineWidth = 3; g.strokeRect(990, 420, 34, 720);
+  for (let i = 0; i < 60; i++) { g.fillStyle = TH(1 - i / 60); g.fillRect(70, 1500 - i * 0, 0, 0); g.fillRect(140 + i * 13.3, 1600, 13.8, 30); } g.strokeStyle = '#FFFFFF'; g.lineWidth = 3; g.strokeRect(140, 1600, 800, 30);
   const chx = lerp(Rx - 60, L + 80, ss((u - 0.4) / 0.9)), chy = wl + 120; g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 4; g.beginPath(); g.arc(chx, chy, 46, 0, 7); g.moveTo(chx - 80, chy); g.lineTo(chx - 52, chy); g.moveTo(chx + 52, chy); g.lineTo(chx + 80, chy); g.moveTo(chx, chy - 80); g.lineTo(chx, chy - 52); g.moveTo(chx, chy + 52); g.lineTo(chx, chy + 80); g.stroke();
   g.restore();
   if (sweep < 1) { g.save(); g.fillStyle = 'rgba(255,255,255,0.85)'; g.fillRect(sx - 4, 0, 8, 1920); glow(g, sx, 960, 260, 'rgba(255,120,200,0.6)'); g.restore(); } }

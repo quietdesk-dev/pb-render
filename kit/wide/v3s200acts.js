@@ -23,7 +23,7 @@ A.lakeShock = (t, o = {}) => { const P = base(t, 'idle'), at = o.at ?? 1.5, S = 
   if (t < at - 0.1) {   // splashing: each hand scoops up from the water in turn (the water line clips the low part = the hand goes in)
     const r = 1.9, k1 = 0.5 + 0.5 * sin(t * r * 2 * PI), k2 = 0.5 + 0.5 * sin((t * r + 0.5) * 2 * PI);
     reach(P, 'F', [S[0] + lerp(30, 44, k1), S[1] + lerp(78, -34, k1)], 1.3); reach(P, 'B', [S[0] + lerp(24, 38, k2), S[1] + lerp(76, -30, k2)], 1.3); P.hF = P.hB = 'spread';
-    P.ex = 'grin'; P.mouth = 0.45 + 0.2 * k1; P.head = -0.08 + 0.05 * sin(t * r * 2 * PI); P.lean = 0.03; P.lookCam = 0.6; return P; }
+    P.ex = 'grin'; P.mouth = 0; P.head = -0.08 + 0.05 * sin(t * r * 2 * PI); P.lean = 0.03; P.lookCam = 0.6; return P; }
   const k = clamp(p2p(t, at, 0.3, 0.1, 0.15), -0.4, 1.2), kk = clamp(k, 0, 1), sh = kk * (1 - 0.4 * clamp((t - at - 1.0) / 0.6));
   P.lean -= 0.1 * kk; P.head -= 0.08 * kk; P.rx += 1.6 * sh * sin(t * 2 * PI * 11); P.head += 0.025 * sh * sin(t * 2 * PI * 9);
   reach(P, 'F', [S[0] + lerp(40, 4, kk), S[1] + lerp(-20, 36, kk)], 1.6); reach(P, 'B', [S[0] + lerp(36, 14, kk), S[1] + lerp(-18, 30, kk)], 1.6); P.hF = P.hB = 'palm';

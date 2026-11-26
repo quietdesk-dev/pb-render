@@ -33,12 +33,12 @@ export default function spec() {
   const tNow9 = L0(9), tEvery = w(9, 'every');
   // ===== A. FRAME 0 -> line 1: the freezing lake. ONE continuous creep on her: splashing, grinning (water flying) -> "freezing": frost races
   //          out across the water from her, she recoils + hugs herself, teeth chattering, a frost edge on the frame. Out: a whip pan to the shore =====
-  const LK = 'lake200_a', gl = X.place(LK, 'head', 'gf200', 'lakeShock', {}, 0.25, 1), wy = pt(LK, 'water')[1], zL = X.headZ(gl, 400);
-  const camA = X.KC(0, [[0, gl.hx + 20, gl.hy + 2.0 * gl.r, zL * 0.98], [tFreeze - 0.05, gl.hx + 10, gl.hy + 2.1 * gl.r, zL * 1.1], [tFreeze + 0.3, gl.hx + 6, gl.hy + 2.0 * gl.r, zL * 1.04], [L0(2), gl.hx, gl.hy + 2.0 * gl.r, zL * 1.12]]);
+  const LK = 'lake200_a', gl = X.place(LK, 'head', 'gf200', 'lakeShock', {}, 0.25, 1), wy = gl.hy + 2.75 * gl.r, zL = X.headZ(gl, 400);
+  const camA = X.KC(0, [[0, gl.hx + 20, gl.hy + 0.9 * gl.r, zL * 0.98], [tFreeze - 0.05, gl.hx + 10, gl.hy + 1.0 * gl.r, zL * 1.1], [tFreeze + 0.3, gl.hx + 6, gl.hy + 0.9 * gl.r, zL * 1.04], [L0(2), gl.hx, gl.hy + 1.0 * gl.r, zL * 1.12]]);
   const lakeFx = (g, tl, v, t) => { const k0 = 1 - ss((t - tFreeze + 0.1) / 0.25), kF = cl((t - tFreeze) / 0.7), r = gl.r;
     G.ripples(g, gl.hx, wy + 6, r * 2.6, r * 0.55, t, 1, kF > 0.3 ? '235,248,255' : '255,255,255');
-    G.frost(g, gl.hx, wy + 30, r * 9, r * 2.2, kF, t, wy - 4);
-    if (k0 > 0) { G.splash(g, gl.hx - 1.6 * r, wy - 10, t, k0, { per: 0.53, sp: 15 * r, r: 0.28 * r }); G.splash(g, gl.hx + 2.0 * r, wy - 10, t + 0.26, k0, { per: 0.53, sp: 15 * r, r: 0.28 * r }); }
+    G.frost(g, gl.hx, wy + 0.4 * r, r * 5.5, r * 1.2, kF, t, wy - 4);
+    if (k0 > 0) { G.splash(g, gl.hx - 1.6 * r, wy - 10, t, k0, { per: 0.53, sp: 9 * r, r: 0.1 * r }); G.splash(g, gl.hx + 2.0 * r, wy - 10, t + 0.26, k0, { per: 0.53, sp: 9 * r, r: 0.1 * r }); }
     if (t > tFreeze + 0.15) for (let i = 0; i < 3; i++) { const ph = ((t - tFreeze) * 1.3 + i / 3) % 1, mx = gl.hx + 0.85 * r + ph * r * 1.4, my = gl.hy + 0.35 * r - ph * r * 0.9; g.fillStyle = `rgba(255,255,255,${(0.7 * sin(PI * ph)).toFixed(3)})`; g.beginPath(); g.arc(mx, my, r * (0.12 + 0.25 * ph), 0, 7); g.fill(); } };   // breath puffs
   X.shot(LK, 0, L0(2), { label: 'A the freezing lake: splash -> frost, she recoils', cam: camA, people: [X.who('gf', gl, [[-0.6, 'lakeShock', { at: tFreeze + 0.6 }]], { clipBelow: wy })], fore: [lakeFx] });
   regPlate(LK, (g, tl, v, so, t) => { const sx = gl.hx + 220; for (let i = 0; i < 14; i++) { const y = wy - 380 + i * 32, wd = 30 + 150 * (1 - i / 14) * (0.6 + 0.4 * sin(t * 2 + i)); g.fillStyle = `rgba(255,220,170,${(0.35 + 0.25 * sin(t * 3 + i * 1.7)).toFixed(3)})`; g.fillRect(sx - wd / 2 + 20 * sin(t + i), y, wd, 6); } });   // sunset glitter on the water
@@ -46,9 +46,9 @@ export default function spec() {
   // ===== B. line 2-3a in the yard (one plate, the camera follows the action): YOU beside the tub; the hose FILLS it (water rises); tilt down: the fire
   //          bursts on "fire"; "Clever." back up to YOU: a proud nod; "But it gets so hot": the water boils, steam pours up -> a steam wipe =====
   const YA = 'yard200_a', you = X.place(YA, 'you', 'you05', 'calmWatch', { ex: 'proud' }, 0.27, 1), zY = X.headZ(you, 410), FIRE = pt(YA, 'fire'), HOSE = pt(YA, 'hose');
-  const rimA = ring(YA, TUB.r - 0.05, TUB.rim), eRim = ellOf(rimA), tW = (t) => lerp(0.42, TUB.water, ss((t - tFill + 0.1) / (tTub + 0.35 - tFill)));
+  const rimA = ring(YA, TUB.r - 0.05, TUB.rim), eRim = ellOf(rimA), tW = (t) => lerp(0.82, TUB.water, ss((t - tFill + 0.1) / (tTub + 0.35 - tFill)));
   const tSteam = tBut3 + 0.95;
-  const camB = X.KC(L0(2), [[L0(2), you.hx + 250, you.hy + 1.4 * you.r, zY], [tFill - 0.05, you.hx + 330, you.hy + 1.6 * you.r, zY * 1.02], [tFill + 0.45, 1050, eRim.cy + 120, 1.04], [tLight, 1030, eRim.cy + 200, 1.06],
+  const camB = X.KC(L0(2), [[L0(2), you.hx + 250, you.hy + 1.4 * you.r, zY], [tFill - 0.05, you.hx + 330, you.hy + 1.6 * you.r, zY * 1.02], [tFill + 0.45, 1050, eRim.cy - 40, 1.06], [tLight, 1040, eRim.cy + 20, 1.08],
     [tFire, FIRE[0] + 40, FIRE[1] - 620, 1.08], [tClever - 0.15, FIRE[0] + 40, FIRE[1] - 660, 1.08], [tClever + 0.25, you.hx + 260, you.hy + 1.4 * you.r, zY * 1.05], [tBut3, you.hx + 280, you.hy + 1.4 * you.r, zY * 1.07],
     [tBut3 + 0.5, 1050, eRim.cy + 60, 1.08], [tSteam, 1050, eRim.cy - 40, 1.16]]);
   const yardFx = (g, tl, v, t) => { const kf = t < tFire ? 0 : min(1.15, 1.15 * ss((t - tFire) / 0.3)) - 0.15 * ss((t - tFire - 0.3) / 0.3);
@@ -59,9 +59,10 @@ export default function spec() {
     const gr = g.createLinearGradient(0, e.cy - e.ry, 0, e.cy + e.ry); gr.addColorStop(0, '#5FC8D8'); gr.addColorStop(1, '#2F98B0'); g.fillStyle = gr; poly(g, wp); g.fill(); g.lineWidth = 6; g.strokeStyle = 'rgba(18,14,24,0.6)'; g.stroke();
     const hk = t > tFill - 0.25 && t < tTub + 0.45 ? 1 : 0, hit = [HOSE[0] + 30, e.cy - 0.2 * e.ry];
     if (hk) G.ripples(g, hit[0], hit[1], 120, 30, t * 2, 1);
-    const bk = ss((t - tBut3 - 0.1) / 0.5), vx = min(e.cx, 1240); G.boil(g, vx, e.cy, e.rx * 0.9, e.ry * 0.85, t, bk); g.restore();
+    const bk = ss((t - tBut3 - 0.1) / 0.5), vx = min(e.cx, 1240); G.boil(g, vx, e.cy, e.rx * 0.9, e.ry * 0.85, t, bk);
     if (hk) { g.save(); g.lineCap = 'round'; const x0 = HOSE[0] + 10, y0 = HOSE[1] + 10, x1 = hit[0], y1 = hit[1]; for (const [c, wd] of [['#120e18', 30], ['#9FE6F2', 20], ['rgba(255,255,255,0.8)', 6]]) { g.strokeStyle = c; g.lineWidth = wd; g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo(x0 + 40, y0 + 10, x1, y1); g.stroke(); }
       for (let i = 0; i < 6; i++) { const ph = (t * 3 + i / 6) % 1; g.fillStyle = `rgba(220,250,255,${(1 - ph).toFixed(3)})`; g.beginPath(); g.arc(x1 + (i - 2.5) * 22 * ph, y1 - 70 * sin(PI * ph), 7, 0, 7); g.fill(); } g.restore(); }
+    g.restore();
     if (t > tBut3) G.steam(g, min(e.cx, 1240), e.cy, e.rx * 1.2, t, ss((t - tBut3) / 0.5), { n: 16, rise: 900, r: 70, life: 1.3 }); });
   X.shot(YA, L0(2), tSteam, { label: 'B the yard: fill, fire, Clever, boiling', cam: camB, people: [X.who('you', you, [[2.0, 'calmWatch', { ex: 'proud' }], [tClever - 0.2, 'proudNod', { at: 0.45 }]], {})],
     fore: [layer(YA, 'mid', { after: yardFx })] });
@@ -70,7 +71,7 @@ export default function spec() {
   X.over.push((g, t) => { const u = (t - (tSteam - 0.3)) / 0.55; if (u <= 0 || u >= 1) return; const k = sin(PI * u); g.save(); for (let i = 0; i < 18; i++) { const x = (i * 131) % 1180 - 50, y = 2100 - 2200 * k + ((i * 97) % 500), r = 260 + (i % 4) * 60; g.fillStyle = `rgba(250,252,255,${(0.92 * k).toFixed(3)})`; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } g.restore(); });
   // ===== C. line 3b: the rim close-up (steam drifting): she sits on the back rim, feet in the water, smiling -> "sit": the rim sizzles, she YELPS and leaps
   //          up and out (steam burst, a shake); the empty rim steams; push INTO the tub (portal) -> the cross-section =====
-  const YS = 'yard200_s', gs = X.place(YS, 'seat', 'gf200', 'rimLeap', { at: 9 }, 0.25, 1, { by: 'hip' }), zS = X.headZ(gs, 400), knee = pt(YS, 'knee'), rimS = ring(YS, TUB.r - 0.03, TUB.rim), wS = ring(YS, TUB.r * 0.965, TUB.water), eW = ellOf(wS);
+  const YS = 'yard200_s', gs = X.place(YS, 'seat', 'gf200', 'rimLeap', { at: 9 }, 0.25, 1, { by: 'hip' }), zS = X.headZ(gs, 400), FA = Math.atan2(0.75 - TUB.x, 0.25 - TUB.z), knee = X.proj(YS, [TUB.x - sin(FA) * (TUB.r - 0.16), TUB.water, TUB.z - cos(FA) * (TUB.r - 0.16)]), rimS = ring(YS, TUB.r - 0.03, TUB.rim), wS = ring(YS, TUB.r * 0.965, TUB.water), eW = ellOf(wS);
   const portalAt = [eW.cx, eW.cy + 40], tP0 = tSo4 - 0.25, tP1 = tSo4 + 0.25;
   const camC = X.KC(tSteam, [[tSteam, gs.hx + 40, gs.hy + 1.5 * gs.r, zS * 0.98], [tLeap - 0.05, gs.hx + 30, gs.hy + 1.5 * gs.r, zS * 1.05], [tLeap + 0.5, gs.hx + 60, gs.hy + 1.9 * gs.r, zS * 0.98], [tP0, portalAt[0], portalAt[1] - 120, zS * 1.0], [tP1, portalAt[0], portalAt[1], zS * 1.6]]);
   regPlate(YS, (g, tl, v, so, t) => { g.save(); poly(g, wS); g.clip(); G.boil(g, eW.cx, eW.cy, eW.rx, eW.ry, t, 0.8); g.restore(); G.steam(g, eW.cx, eW.cy, eW.rx * 1.6, t, 0.8, { n: 14, rise: 800, r: 60, life: 1.5, alpha: 0.8 }); });
@@ -87,12 +88,12 @@ export default function spec() {
   X.board(G.thermalBoard, tExc, tSo6, { o: THO, label: 'E thermal: hot at one end only', bg: '#05030C', push: 1.04, drift: 10 });
   // ===== F. line 6a: engineering paper: the PUMP draws on, pipes loop through the box, the water mixes warm; a whip-zoom INTO the pump ->
   //          G. a MATCH CUT pump-to-pump: the real pump at night; pull back to YOU behind it, yawning; the moon arcs over (all night) -> dawn -> "Genius." =====
-  const YC = 'yard200_c', PC = pt(YC, 'pump'), PB = G.PUMP_BOARD_C, zMc = 2.8, tMc = tAll - 0.05;
-  const camF = X.KC(tSo6, [[tSo6, 540, 960, 1.0], [tMc - 0.45, 540, 990, 1.06], [tMc, PB[0] - (PC[0] - 540) / zMc, PB[1] - (min(max(PC[1], 960), 1920) - PC[1]) / zMc, zMc]], false);
+  const YC = 'yard200_c', PC = pt(YC, 'pump'), PB = G.PUMP_BOARD_C, zMc = 2.8, tMc = tAll - 0.05, cy0 = min(max(PC[1] - 320, 960), 1920), PSY = PC[1] - cy0 + 960;   // the pump sits at screen y PSY (YOU's head stays in frame)
+  const camF = X.KC(tSo6, [[tSo6, 540, 960, 1.0], [tMc - 0.45, 540, 990, 1.06], [tMc, PB[0] - (PC[0] - 540) / zMc, PB[1] - (PSY - 960) / zMc, zMc]], false);
   X.whip(tSo6, { zoom: 0.16 });
   X.board(G.pumpBoard, tSo6, tMc, { o: { pumpAt: tPump - tSo6 - 0.25, flowAt: tKeep - tSo6 }, label: 'F pump paper: the loop, the water mixes', bg: '#F4EBD6', cam: camF });
   const yc = X.place(YC, 'you', 'you05', 'yawnShort', {}, 0.27, 1), zC = X.headZ(yc, 400), FAN = pt(YC, 'fan'), tDawn = tGen - 0.35;
-  const camG = X.KC(tMc, [[tMc, 540, min(max(PC[1], 960), 1920), 1.0], [tMc + 0.55, (PC[0] + yc.hx) / 2 + 60, yc.hy + 2.4 * yc.r, zC * 0.92], [tGen, yc.hx + 120, yc.hy + 1.6 * yc.r, zC * 1.0], [tBut7, yc.hx + 110, yc.hy + 1.5 * yc.r, zC * 1.08]]);
+  const camG = X.KC(tMc, [[tMc, 540, cy0, 1.0], [tMc + 0.55, (PC[0] + yc.hx) / 2 + 60, yc.hy + 2.4 * yc.r, zC * 0.92], [tGen, yc.hx + 120, yc.hy + 1.6 * yc.r, zC * 1.0], [tBut7, yc.hx + 110, yc.hy + 1.5 * yc.r, zC * 1.08]]);
   const skyFx = (g, tl, v, so, t) => { const u = cl((t - tMc) / (tDawn - tMc)), ax = lerp(120, 1500, u), ay = 820 - 520 * sin(PI * u), dawn = ss((t - tDawn) / 0.5);
     g.save(); for (let i = 0; i < 70; i++) { const a = i * 2.4 + u * 1.2, rr = 300 + (i * 37) % 900, sx = 810 + cos(a) * rr, sy = 1500 + sin(a) * rr * 0.9; if (sy > 930) continue; g.fillStyle = `rgba(255,255,240,${((0.4 + 0.6 * ((i * 0.37) % 1)) * (1 - dawn)).toFixed(3)})`; g.fillRect(sx, sy, 3, 3); } g.restore();
     if (dawn < 1) { g.save(); g.globalAlpha = 1 - dawn; G.moon(g, ax, ay, 46, 0); g.restore(); }
@@ -112,6 +113,7 @@ export default function spec() {
     for (let i = 0; i < 9; i++) { const a = i / 9 * 2 * PI + t * 6, rr = gb.r * (0.5 + 0.25 * sin(t * 13 + i)); g.beginPath(); g.ellipse(bx + cos(a) * rr * 0.9, by + sin(a) * rr * 0.22, gb.r * 0.32, gb.r * 0.12, 0, 0, 7); g.fill(); } g.restore();
     G.splash(g, bx, by - 6, t, k * 0.8, { per: 0.36, sp: 8 * gb.r, r: 0.13 * gb.r }); G.bubbles(g, bx + 0.3 * gb.r, by + 6, gb.r * 1.2, gb.r * 0.5, t, k, { n: 14, r: 0.14 * gb.r, speed: 2.4 });
     G.steam(g, gb.hx, wB - 10, gb.r * 5, t, 0.5 * k, { n: 6, rise: 500, r: 46, life: 2.2, alpha: 0.6 }); };
+  regPlate(YB, (g, tl, v, so, t) => { G.steam(g, gb.hx + 3.5 * gb.r, wB - 20, gb.r * 6, t, 0.35, { n: 6, rise: 600, r: 50, life: 2.6, alpha: 0.5 }); });   // morning mist off the warm water
   X.shot(YB, tBut7, tQ1, { label: 'H her in the tub: unimpressed, harder', cam: camH, people: [X.who('gf', gb, [[tBut7 - 0.5, 'tubMeh', { hardAt: tHarder - tBut7 + 0.5 }]], { clipBelow: wB })], fore: [layer(YB, 'mid', { after: tubFx(false) })] });
   X.whip(tBut7, { dx: -150 });
   // ===== I. line 8a: push INTO the tub wall behind her -> the X-RAY: a blower pushes air through a pipe to tiny nozzles; bubble streams burst out =====
