@@ -1,30 +1,37 @@
-// kit/wide/v3lclin.js (builder 10, 2026-11-26): the CLINIC set acceptance stills test (a person in EVERY angle) before any clinic Short.
-// The patient (YOU) sits on the exam table behind the desk (patHip, by hip), the doctor sits on the stool behind the desk (docHip) or stands at the X-ray lightbox (standHead).
-// The stub only lends a timeline (no captions drawn).
-import { S0, layer, regPlate } from '../lib/short.js';
-const ANG = ['clinic_w', 'clinic_a', 'clinic_b', 'clinic_c', 'clinic_w_b', 'clinic_a_b', 'clinic_b_b', 'clinic_c_b'];
+// kit/wide/v3lclin.js (builder 10 + 11, 2026-11-26): the CLINIC v2 set acceptance stills test (a person in EVERY angle) before any clinic Short.
+// The patient (YOU) sits at the FOOT END of the exam table (patHip, by hip, f 1), the doctor sits on the rolling stool (docHip, by hip, f -1) with a 2D stethoscope
+// (clinicScope), angle d = lying on the table (lieHead, sleepHead/bedHead + clipBelow at the drape hem, the drape = layer 'sheet'). v1 (tall desk) kept in v3lclin.js.v1.
+// The stub only lends a timeline (no captions drawn). Framing per kind: see row() (the SHORT-TEMPLATE clinic row repeats it).
+import { S0, layer, regPlate, pt, clinicScope, clinicSeat } from '../lib/short.js';
+const PALS = [''], ANG = PALS.flatMap((s) => ['w', 'a', 'b', 'c', 'd'].map((k) => 'clinic_' + k + s));
 const X = await S0('s202-choking-alone', ANG);
 const SEATS_BY = {};
-// one seated / standing person: [id, who, kind, act, f, extra]; kind 'pat' | 'doc' (seated by hip) | 'stand' (by head)
+// one seated person: [id, who, kind, act, f, extra]; kind 'pat' | 'doc' (seated by hip)
 function person(ang, ts, [id, who, kind, act, f, extra = {}]) {
-  const o = kind === 'stand' ? { ...extra } : { seated: 1, ...extra }, p = kind === 'stand' ? X.place(ang, 'standHead', who, act, o, 0.25, f) : X.place(ang, kind === 'pat' ? 'patHip' : 'docHip', who, act, o, 0.25, f, { by: 'hip' });
-  if (kind !== 'stand') { const H = X.jointAt(p, act, 0, o, 'H'); (SEATS_BY[ang] = SEATS_BY[ang] || []).push(() => { if (globalThis.SEATS) globalThis.SEATS.push([H[0] - 0.8 * p.r, H[0] + 0.8 * p.r, H[1]]); }); }
-  return { p, who: X.who(id, p, [[ts, act, o]]) }; }
-function row(ang, t0, t1, people, wide = false, noDesk = false) { const ts = t0 - 0.5, Q = people.map((q) => person(ang, ts, q)), p = Q[0].p;
-  const z = X.headZ(p, wide ? 230 : 400), cx = wide ? Q.reduce((a, q) => a + q.p.hx, 0) / Q.length : p.hx, cy = wide ? Q.reduce((a, q) => a + q.p.hy, 0) / Q.length + 40 / z : p.hy + (/clinic_c/.test(ang) ? 0.35 : 0.1) * p.r;
-  X.shot(ang, t0, t1, { label: `T ${ang}`, cam: X.KC(t0, [[t0, cx, cy, z], [t1, cx, cy - 0.08 * p.r, z * 1.04]]), people: Q.map((q) => q.who), fore: noDesk ? [] : [layer(ang, 'desk')] }); }
+  const o = { seated: 1, ...extra }, p = X.place(ang, kind === 'pat' ? 'patHip' : 'docHip', who, act, o, 0.25, f, { by: 'hip' }), q = { p, act, o };
+  (SEATS_BY[ang] = SEATS_BY[ang] || []).push(clinicSeat(X, q));
+  return { p, q, kind, ts, who: X.who(id, p, [[ts, act, o]]) }; }
+function row(ang, t0, t1, people, kind) { const ts = t0 - 0.5, Q = people.map((q) => person(ang, ts, q)), p = Q[0].p, mx = Q.reduce((a, q) => a + q.p.hx, 0) / Q.length, my = Q.reduce((a, q) => a + q.p.hy, 0) / Q.length;
+  let z, cx, cy;
+  if (kind === 'wide') { const d = Q.find((q) => q.kind === 'doc').p, x0 = pt(ang, 'roll')[0] - 40, x1 = d.hx + 1.3 * d.r; z = 1040 / (x1 - x0); cx = (x0 + x1) / 2; cy = my + 140 / z; }
+  else if (kind === 'two') { z = X.headZ(p, 270); cx = mx; cy = my + 1.0 * p.r; }
+  else if (kind === 'doc') { z = X.headZ(p, 330); cx = p.hx + 0.5 * p.r; cy = p.hy + 1.6 * p.r; }
+  else { z = X.headZ(p, 320); cx = p.hx - 0.6 * p.r; cy = p.hy + 2.0 * p.r; }
+  const fore = Q.filter((q) => q.kind === 'doc').map((q) => clinicScope(X, q.q, q.ts));
+  X.shot(ang, t0, t1, { label: `T ${ang}`, cam: X.KC(t0, [[t0, cx, cy, z], [t1, cx, cy - 0.08 * p.r, z * 1.04]]), people: Q.map((q) => q.who), fore }); }
+function lying(ang, t0, t1, act = 'sleepHead', o = {}) { const p = X.place(ang, 'lieHead', 'you', act, o, 0.25, 1), z = X.headZ(p, 340), hem = pt(ang, 'drapeTop')[1];
+  X.shot(ang, t0, t1, { label: `T ${ang}`, cam: X.KC(t0, [[t0, p.hx + 0.9 * p.r, p.hy + 0.6 * p.r, z], [t1, p.hx + 0.9 * p.r, p.hy + 0.5 * p.r, z * 1.04]]), people: [X.who('me', p, [[t0 - 0.5, act, o]], { clipBelow: hem })], fore: [layer(ang, 'sheet')] }); }
 export default function spec() {
-  const both = [['me', 'you', 'pat', 'calmWatch', 1], ['doc', 'doctorL', 'doc', 'calmWatch', -1]];
-  row('clinic_w', 0, 2.2, both, true, true);
-  row('clinic_a', 2.2, 4.4, [['me', 'you', 'pat', 'calmWatch', 1]], false, true);
-  row('clinic_a', 4.4, 6.6, [['me', 'you', 'pat', 'bellyClutch', 1, { ex: 'pain' }]], false, true);
-  row('clinic_b', 6.6, 8.8, [['doc', 'doctorL', 'doc', 'calmWatch', -1]]);
-  row('clinic_c', 8.8, 11, [['doc', 'doctorL', 'stand', 'calmWatch', -1]]);
-  row('clinic_w_b', 11, 13.2, both, true);
-  row('clinic_a_b', 13.2, 15.4, [['me', 'you', 'pat', 'calmWatch', 1, { ex: 'worried' }]]);
-  row('clinic_b_b', 15.4, 17.6, [['doc', 'doctorL', 'doc', 'calmWatch', -1]]);
-  row('clinic_c_b', 17.6, 19.8, [['doc', 'doctorL', 'stand', 'calmWatch', -1]]);
-  row('clinic_a', 19.8, X.dur, [['me', 'you', 'pat', 'calmWatch', -1, { ex: 'shocked' }]]);
+  const PAT = ['me', 'you', 'pat', 'calmWatch', 1], DOC = ['doc', 'doctorL', 'doc', 'calmWatch', -1];
+  let t = 0; const D = 2.2;
+  for (const s of PALS) {
+    row('clinic_w' + s, t, t += D, [PAT, DOC], 'wide');
+    row('clinic_a' + s, t, t += D, [s ? ['me', 'you', 'pat', 'calmWatch', 1, { ex: 'worried' }] : PAT], 'pat');
+    if (!s) row('clinic_a', t, t += D, [['me', 'you', 'pat', 'bellyClutch', 1, { ex: 'pain' }]], 'pat');
+    row('clinic_b' + s, t, t += D, [DOC], 'doc');
+    row('clinic_c' + s, t, t += D, [PAT, DOC], 'two');
+    lying('clinic_d' + s, t, t += D, s ? 'bedHead' : 'sleepHead', s ? {} : { at: 0.3 });
+  }
   for (const a of ANG) regPlate(a, () => (SEATS_BY[a] || []).forEach((f) => f()));
   return X.done({});
 }

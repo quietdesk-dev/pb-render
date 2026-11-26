@@ -156,3 +156,20 @@ export const carPovHands = (ang, o = {}) => (g, tl, v, t) => { const T = t - (o.
     g.strokeStyle = `rgba(255,255,255,${0.35 + 0.5 * sq})`; g.lineWidth = s * 0.035; for (let i = 1; i < 4; i++) { const x = -fw / 2 + i * fw / 4; g.beginPath(); g.moveTo(x, -fh * 0.42); g.lineTo(x, -fh * 0.08); g.stroke(); }   // finger gaps (whiter when squeezing)
     g.fillStyle = o.skin || '#16141c'; g.beginPath(); g.ellipse(-side * fw * 0.36, fh * 0.12, fw * 0.2, fh * 0.34, -side * 0.5, 0, 2 * PI); g.fill(); g.stroke();   // the thumb wrapped on the inner side
     g.restore(); } };
+
+// ---------- CLINIC helpers (builder 11, 2026-11-26; the clinic_* sets in sets.js) ----------
+// clinicScope(X, q, t0, o): a STETHOSCOPE around a placed person's neck, drawn in 2D (the 3D coil read as a black blob at phone size): two bright tubes hang from
+//   the shoulders down the chest, the silver chestpiece on one end, the chrome ear tubes + black tips on the other. q = {p, act, o} (act started at t0).
+//   Put it in `fore` (it never touches the face: clipped out of the head circle, so FACE-HIDDEN stays clean). o.col = tube colour (default a vivid blue).
+export const clinicScope = (X, q, t0 = 0, so = {}) => (g, tl, v, t) => { const { p, act, o } = q, T = t - t0, S = X.jointAt(p, act, T, o, 'S'), H = X.jointAt(p, act, T, o, 'H'), D = X.jointAt(p, act, T, o, 'Hd'), r = p.r;
+  const ax = [S[0] - H[0], S[1] - H[1]], L = Math.hypot(...ax) || 1, u = [ax[0] / L, ax[1] / L], n = [-u[1], u[0]], at = (a, b) => [S[0] + n[0] * a * r - u[0] * b * r + (so.dx || 0) * r * p.f, S[1] + n[1] * a * r - u[1] * b * r];
+  const A0 = at(-0.34, -0.02), A1 = at(-0.3, 0.38), A2 = at(-0.18, 0.72), B0 = at(0.34, -0.02), B1 = at(0.32, 0.3), B2 = at(0.24, 0.5), col = so.col || '#2563E0', w = 0.075 * r;
+  g.save(); g.beginPath(); g.rect(-1e4, -1e4, 2e4, 2e4); g.arc(D[0], D[1], r * 1.02, 0, 7, true); g.clip('evenodd'); g.lineCap = 'round'; g.lineJoin = 'round';
+  for (const [c, lw] of [[INK, w * 1.7], [col, w]]) { g.strokeStyle = c; g.lineWidth = lw; g.beginPath(); g.moveTo(...A0); g.quadraticCurveTo(...A1, ...A2); g.moveTo(...B0); g.quadraticCurveTo(...B1, ...B2); g.stroke(); }
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = w * 0.3; g.beginPath(); g.moveTo(...A0); g.quadraticCurveTo(...A1, ...A2); g.stroke();
+  for (const s of [-1, 1]) { const E = [B2[0] + s * 0.09 * r, B2[1] + 0.2 * r]; g.strokeStyle = INK; g.lineWidth = w * 0.9; g.beginPath(); g.moveTo(...B2); g.lineTo(...E); g.stroke(); g.strokeStyle = '#D8DEE6'; g.lineWidth = w * 0.45; g.beginPath(); g.moveTo(...B2); g.lineTo(...E); g.stroke();
+    g.fillStyle = INK; g.beginPath(); g.arc(E[0], E[1], 0.05 * r, 0, 7); g.fill(); }
+  g.fillStyle = INK; g.beginPath(); g.arc(A2[0], A2[1] + 0.06 * r, 0.16 * r, 0, 7); g.fill(); g.fillStyle = '#C8D2DC'; g.beginPath(); g.arc(A2[0], A2[1] + 0.06 * r, 0.125 * r, 0, 7); g.fill();
+  g.fillStyle = '#F4F8FC'; g.beginPath(); g.arc(A2[0] - 0.03 * r, A2[1] + 0.03 * r, 0.06 * r, 0, 7); g.fill(); g.restore(); };
+// clinicSeat(X, q): the engine SIT check wants a seat under a seated hip (the exam table pad / the stool are in the plate): regPlate(ang, () => seats.forEach((f) => f()))
+export const clinicSeat = (X, q) => carSeat(X, q);
