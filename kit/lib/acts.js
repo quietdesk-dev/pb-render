@@ -141,3 +141,33 @@ CAST.chokeGuy = { ...CAST.you, top: '#F2C230', kind: 'hoodie', pants: '#2F3A5A',
 CAST.surgeonA = { top: '#2F9AC0', kind: 'coat', inner: '#2F9AC0', pants: '#2A86A8', shoe: '#E8EEF2', sole: '#B8C4CE', s: 1 };     // s203 surgeons: cerulean gowns (cap + mask drawn by the spec, kit/lib/short.js scrubs())
 CAST.surgeonB = { top: '#3FB89A', kind: 'coat', inner: '#3FB89A', pants: '#2F9A80', shoe: '#E8EEF2', sole: '#B8C4CE', s: 0.97 };
 CAST.patientG = { ...CAST.you, top: '#9AD0F0', kind: 'shirt', pants: '#9AD0F0', s: 1 };                    // s203 you on the table (a pale hospital gown)
+
+// ---------- builder 8 (2026-11-26): s201 old pasta ----------
+//   headPound {at, seated, ex}   both hands fly to the temples, the head throbs (small pulses), pain (a headache)
+//   sleepHead {at}               a head on the pillow whose eyes close at `at` (ex 'asleep' in people.js), then slow breathing (use with clipBelow like bedHead)
+//   proudNod  {at}               behind a counter: a confident nod, one hand up in a small thumbs-up beside the chest ("the microwave will fix it")
+A.headPound = (t, o = {}) => { const P = baseS(t, o), at = o.at ?? 0, k = clamp(p2p(t, at, 0.22, 0.08, 0.1), -0.3, 1.15), kk = clamp(k, 0, 1), th = max(0, sin((t - at) * 2 * PI * 1.6)) ** 3 * kk;
+  P.head += 0.06 * kk + 0.05 * th; P.lean += 0.05 * kk; const Hd = headOf(P), S = shoulderOf(P);
+  reach(P, 'F', [lerp(S[0] + 26, Hd[0] + 22, kk), lerp(S[1] + 60, Hd[1] + 4, kk)], 1.1); reach(P, 'B', [lerp(S[0] + 18, Hd[0] - 16, kk), lerp(S[1] + 62, Hd[1] + 2, kk)], 1.1);
+  P.hF = P.hB = 'palm'; P.ex = o.ex || (kk > 0.3 ? 'pain' : 'worried'); P.mouth = 0.15 + 0.15 * th; return P; };
+A.sleepHead = (t, o = {}) => { const P = A.bedHead(t, { ex: 'tired', lookAt: [[0, 0]] }), at = o.at ?? 0.4; P.ex = t >= at ? 'asleep' : 'tired'; P.head = 0.03 * sin(t * 1.2); P.mouth = 0; return P; };
+A.proudNod = (t, o = {}) => { const P = base(t), at = o.at ?? 0.2, k = clamp(p2p(t, at, 0.25, 0.1, 0.12), -0.3, 1.15), kk = clamp(k, 0, 1), nod = sin(clamp((t - at - 0.3) / 0.5) * PI) * kk;
+  P.head += 0.12 * nod; const S = shoulderOf(P); reach(P, 'F', [lerp(S[0] + 24, S[0] + 30, kk), lerp(S[1] + 64, S[1] + 6, kk)], 1.1); P.hF = kk > 0.5 ? 'fist' : 'open';
+  P.ex = kk > 0.3 ? 'proud' : 'calm'; P.mouth = 0.1; return P; };
+CAST.pastaKid = { ...CAST.you, top: '#D6336C', kind: 'hoodie', pants: '#2F3A5A', s: 1 };                      // s201 hero (raspberry hoodie: pops on emerald + mustard)
+CAST.momP = { ...CAST.maya, top: '#F28CA8', kind: 'sweater', pants: '#5A4A7A', hair: 'wavy', hairCol: '#2A1A14', s: 0.96 };     // s201 parents (calm, worried)
+CAST.dadP = { ...CAST.you, top: '#3A6AC8', kind: 'shirt', pants: '#3A3F4A', shoe: '#5A3A22', sole: '#3A2A1E', s: 1.02, tash: 1 };
+// a fork with a twirl of old pasta (s201 eat {prop: 'forkPasta'})
+addProp('forkPasta', 7, 'w', { rot: -PI / 2, use: [6.5, 0], band: 2, draw(g) { g.lineCap = 'round'; g.strokeStyle = '#120e18'; g.lineWidth = 1.6; g.beginPath(); g.moveTo(-9, 0); g.lineTo(4, 0); g.stroke(); g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.9; g.stroke();
+  for (const d of [-0.9, 0, 0.9]) { g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.4; g.beginPath(); g.moveTo(4, d * 0.6); g.lineTo(7.4, d); g.stroke(); }
+  g.fillStyle = '#C9873A'; g.beginPath(); g.ellipse(6.6, 0, 2.4, 2.0, 0, 0, 7); g.fill(); g.lineWidth = 0.4; g.strokeStyle = '#120e18'; g.stroke(); g.strokeStyle = '#E8B860'; g.lineWidth = 0.35; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(6.6, 0, 0.6 + i * 0.55, 0.4 + i, 4 + i); g.stroke(); }
+  g.fillStyle = '#C8402A'; g.beginPath(); g.arc(6.0, -0.8, 0.8, 0, 7); g.fill(); g.fillStyle = 'rgba(150,190,130,0.9)'; g.beginPath(); g.arc(7.4, 0.9, 0.55, 0, 7); g.arc(5.6, 1.2, 0.4, 0, 7); g.fill(); } });
+LIB.push('headPound', 'sleepHead', 'proudNod');
+//   sickBed   {gagAt, seated}       the headache then the throwing up, as ONE act (no arm-angle blend): both hands at the temples (headPound), then at gagAt the
+//                                   hands move by IK to the bucket rim in front, the body lurches forward over it in heaves (cheeks puff; no vomit drawn)
+A.sickBed = (t, o = {}) => { const P = baseS(t, o), ga = o.gagAt ?? 0.9, k0 = clamp(p2p(t, 0, 0.22, 0.08, 0.1), -0.3, 1.15), kp = clamp(k0, 0, 1), kg = ss((t - ga + 0.2) / 0.4),
+    th = max(0, sin(t * 2 * PI * 1.6)) ** 3 * kp * (1 - kg), heave = kg * max(0, sin((t - ga) * 2 * PI * 1.3)) ** 3;
+  P.lean += 0.05 * kp * (1 - kg) + 0.22 * kg + 0.12 * heave; P.head += 0.06 * kp + 0.05 * th + 0.14 * kg + 0.1 * heave; const Hd = headOf(P), S = shoulderOf(P);
+  const tF = [lerp(lerp(S[0] + 26, Hd[0] + 22, kp), S[0] + 46, kg), lerp(lerp(S[1] + 60, Hd[1] + 4, kp), S[1] + 74, kg)], tB = [lerp(lerp(S[0] + 18, Hd[0] - 16, kp), S[0] + 30, kg), lerp(lerp(S[1] + 62, Hd[1] + 2, kp), S[1] + 78, kg)];
+  reach(P, 'F', tF, 1.1); reach(P, 'B', tB, 1.1); P.hF = P.hB = 'palm'; P.ex = 'pain'; P.puff = heave > 0.2 ? 1 : 0; P.mouth = kg > 0.5 ? 0 : 0.15 + 0.15 * th; return P; };
+LIB.push('sickBed');

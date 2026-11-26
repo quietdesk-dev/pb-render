@@ -1,0 +1,58 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.55,
+   0.75,
+   1.5
+  ],
+  "look": [
+   -0.15,
+   0.7,
+   -1.4
+  ],
+  "fov": 50
+ },
+ "focus": 2.2,
+ "points": {
+  "fieldFeet": [
+   750.7,
+   2449.5,
+   0.9088
+  ],
+  "fieldHead": [
+   750.3,
+   1274.3,
+   0.9082
+  ],
+  "ball": [
+   1241.7,
+   2352.4,
+   0.9028
+  ],
+  "goal": [
+   1280.4,
+   1299,
+   0.9876
+  ],
+  "bag": [
+   2448.9,
+   2074.4,
+   0.9299
+  ]
+ },
+ "ppm": {
+  "fieldFeet": 1417.7,
+  "fieldHead": 1436,
+  "ball": 1511,
+  "goal": 198.7,
+  "bag": 1091.5
+ },
+ "quads": {},
+ "notes": "soccer field at dusk: he stands on the grass (fieldFeet), the goal + floodlights + bleachers behind"
+}
