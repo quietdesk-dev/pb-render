@@ -1,6 +1,6 @@
 """kit/lib/finalcheck.py (Shorts library, 2026-11-25): every final check on a rendered Short, one command, one report.
   python -X utf8 kit/lib/finalcheck.py <final.mp4> <silent.frames.json> <sound.json> <out dir>
-Runs: subject_motion (default --short AND --short-v2 with the caption masks from sound.json + the render's shots), FRAME 0 (inside subject_motion),
+Runs: framing_check (tools/framing_check.py on the render's frames.json), picture_pace, color_check (tools/color_check.py, the gold-standard saturation), subject_motion (default --short AND --short-v2 with the caption masks from sound.json + the render's shots), FRAME 0 (inside subject_motion),
 ffmpeg freezedetect (0.4 s) + blackdetect, loudness (ebur128: integrated LUFS + true peak), ffprobe, a 1 fps sheet and a 10 fps sheet of 0-3 s.
 Writes <out dir>/finalcheck.txt and the two sheets (LOOK at them). Light: no browser, ~1-2 min on the laptop."""
 import json
@@ -23,6 +23,8 @@ sm = str(STUDIO / 'tools' / 'subject_motion.py')
 run([sys.executable, '-X', 'utf8', sm, str(mp4), '--short'], 'subject_motion (default)')
 run([sys.executable, '-X', 'utf8', sm, str(mp4), '--short-v2', '--masks', str(mj), '--shots', str(frames)], 'subject_motion --short-v2')
 run([sys.executable, '-X', 'utf8', str(STUDIO / 'tools' / 'picture_pace.py'), str(mp4), '--quiet'], 'picture_pace (creator rule: a new picture every 1.5-2.5 s)')
+run([sys.executable, '-X', 'utf8', str(STUDIO / 'tools' / 'framing_check.py'), str(frames)], 'framing_check (creator 11-26: medium shots, no long close-ups, no cut subject, boards inside the story)')
+run([sys.executable, '-X', 'utf8', str(STUDIO / 'tools' / 'color_check.py'), str(mp4), '--quiet'], 'color_check (creator 11-26: gold-standard saturation, kit/lib/GOLD-STANDARD.md)')
 fz = run(['ffmpeg', '-v', 'info', '-i', str(mp4), '-vf', 'freezedetect=n=-60dB:d=0.4,blackdetect=d=0.1:pix_th=0.05', '-an', '-f', 'null', '-'], 'freeze + black (raw)')
 nf, nb = fz.count('freeze_start'), fz.count('black_start')
 rep.append(f'FREEZE (>= 0.4 s): {nf} hit(s) | BLACK: {nb} hit(s) -> {"PASS" if nf == 0 and nb == 0 else "CHECK"}\n')
@@ -40,5 +42,5 @@ run([sys.executable, '-X', 'utf8', sheet, str(mp4), str(out / 'first3s_10fps.jpg
 txt = '\n'.join(rep)
 (out / 'finalcheck.txt').write_text(txt, encoding='utf-8')
 for line in txt.splitlines():
-    if any(k in line for k in ('PASS', 'FAIL', 'LOUDNESS', 'FREEZE', 'FRAME', 'PICTURE PACE', 'active', 'Active', 'longest', 'Longest', 'events', 'codec', 'SHEET')):
+    if any(k in line for k in ('PASS', 'FAIL', 'COLOR CHECK', 'LOUDNESS', 'FREEZE', 'FRAME', 'PICTURE PACE', 'FRAMING', 'active', 'Active', 'longest', 'Longest', 'events', 'codec', 'SHEET')):
         print(line)
