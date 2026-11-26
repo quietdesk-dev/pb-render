@@ -46,7 +46,7 @@ export function splash(g, x, y, t, k = 1, o = {}) { if (k <= 0) return; const pe
 export function ripples(g, cx, cy, rx, ry, t, k = 1, col = '255,255,255') { if (k <= 0) return; for (let i = 0; i < 3; i++) { const u = (t * 0.7 + i / 3) % 1; g.lineWidth = 4 * (1 - u) + 1; g.strokeStyle = `rgba(${col},${(0.8 * k * (1 - u)).toFixed(3)})`; g.beginPath(); g.ellipse(cx, cy, rx * (0.55 + 0.9 * u), ry * (0.55 + 0.9 * u), 0, 0, 7); g.stroke(); } }
 // frost spreading on the water: ice plates + crystal lines from (cx, cy), radius grows with k; clip to y >= yTop
 export function frost(g, cx, cy, rx, ry, k, t, yTop = -1e9) { if (k <= 0) return; g.save(); g.beginPath(); g.rect(0, yTop, 4000, 6000); g.clip(); const r = R(19), kr = ss(k);
-  g.fillStyle = `rgba(225,245,255,${(0.55 * kr).toFixed(3)})`; g.beginPath(); g.ellipse(cx, cy, rx * kr, ry * kr, 0, 0, 7); g.fill();
+  g.fillStyle = `rgba(225,245,255,${(0.38 * kr).toFixed(3)})`; g.beginPath(); g.ellipse(cx, cy, rx * kr, ry * kr, 0, 0, 7); g.fill();
   g.strokeStyle = `rgba(255,255,255,${(0.95 * kr).toFixed(3)})`; g.lineCap = 'round';
   for (let i = 0; i < 26; i++) { const a = r() * 2 * PI, L = (0.35 + 0.65 * r()) * kr, x1 = cx + cos(a) * rx * L, y1 = cy + sin(a) * ry * L; g.lineWidth = 3 + 3 * r(); g.beginPath(); g.moveTo(cx + cos(a) * rx * 0.12 * kr, cy + sin(a) * ry * 0.12 * kr); g.lineTo(x1, y1); g.stroke();
     for (const s of [-1, 1]) { const b = a + s * 0.6, l2 = rx * 0.12 * L; g.lineWidth = 2; g.beginPath(); g.moveTo(lerp(cx, x1, 0.6), lerp(cy, y1, 0.6)); g.lineTo(lerp(cx, x1, 0.6) + cos(b) * l2, lerp(cy, y1, 0.6) + sin(b) * l2 * (ry / rx)); g.stroke(); } }

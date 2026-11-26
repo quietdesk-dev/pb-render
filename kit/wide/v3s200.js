@@ -34,7 +34,7 @@ export default function spec() {
   // ===== A. FRAME 0 -> line 1: the freezing lake. ONE continuous creep on her: splashing, grinning (water flying) -> "freezing": frost races
   //          out across the water from her, she recoils + hugs herself, teeth chattering, a frost edge on the frame. Out: a whip pan to the shore =====
   const LK = 'lake200_a', gl = X.place(LK, 'head', 'gf200', 'lakeShock', {}, 0.25, 1), wy = gl.hy + 2.75 * gl.r, zL = X.headZ(gl, 400);
-  const camA = X.KC(0, [[0, gl.hx + 20, gl.hy + 0.9 * gl.r, zL * 0.98], [tFreeze - 0.05, gl.hx + 10, gl.hy + 1.0 * gl.r, zL * 1.1], [tFreeze + 0.3, gl.hx + 6, gl.hy + 0.9 * gl.r, zL * 1.04], [L0(2), gl.hx, gl.hy + 1.0 * gl.r, zL * 1.12]]);
+  const camA = X.KC(0, [[0, gl.hx + 20, gl.hy + 0.45 * gl.r, zL * 0.98], [tFreeze - 0.05, gl.hx + 10, gl.hy + 0.7 * gl.r, zL * 1.1], [tFreeze + 0.3, gl.hx + 6, gl.hy + 0.65 * gl.r, zL * 1.04], [L0(2), gl.hx, gl.hy + 0.75 * gl.r, zL * 1.12]]);
   const lakeFx = (g, tl, v, t) => { const k0 = 1 - ss((t - tFreeze + 0.1) / 0.25), kF = cl((t - tFreeze) / 0.7), r = gl.r;
     G.ripples(g, gl.hx, wy + 6, r * 2.6, r * 0.55, t, 1, kF > 0.3 ? '235,248,255' : '255,255,255');
     G.frost(g, gl.hx, wy + 0.4 * r, r * 5.5, r * 1.2, kF, t, wy - 4);
@@ -72,6 +72,7 @@ export default function spec() {
   // ===== C. line 3b: the rim close-up (steam drifting): she sits on the back rim, feet in the water, smiling -> "sit": the rim sizzles, she YELPS and leaps
   //          up and out (steam burst, a shake); the empty rim steams; push INTO the tub (portal) -> the cross-section =====
   const YS = 'yard200_s', gs = X.place(YS, 'seat', 'gf200', 'rimLeap', { at: 9 }, 0.25, 1, { by: 'hip' }), zS = X.headZ(gs, 400), FA = Math.atan2(0.75 - TUB.x, 0.25 - TUB.z), knee = X.proj(YS, [TUB.x - sin(FA) * (TUB.r - 0.16), TUB.water, TUB.z - cos(FA) * (TUB.r - 0.16)]), rimS = ring(YS, TUB.r - 0.03, TUB.rim), wS = ring(YS, TUB.r * 0.965, TUB.water), eW = ellOf(wS);
+  const SEAT = pt(YS, 'seat'); (globalThis.SEATS = globalThis.SEATS || []).push([SEAT[0] - 260, SEAT[0] + 260, SEAT[1]]);   // the tub rim is her seat (SIT check)
   const portalAt = [eW.cx, eW.cy + 40], tP0 = tSo4 - 0.25, tP1 = tSo4 + 0.25;
   const camC = X.KC(tSteam, [[tSteam, gs.hx + 40, gs.hy + 1.5 * gs.r, zS * 0.98], [tLeap - 0.05, gs.hx + 30, gs.hy + 1.5 * gs.r, zS * 1.05], [tLeap + 0.5, gs.hx + 60, gs.hy + 1.9 * gs.r, zS * 0.98], [tP0, portalAt[0], portalAt[1] - 120, zS * 1.0], [tP1, portalAt[0], portalAt[1], zS * 1.6]]);
   regPlate(YS, (g, tl, v, so, t) => { g.save(); poly(g, wS); g.clip(); G.boil(g, eW.cx, eW.cy, eW.rx, eW.ry, t, 0.8); g.restore(); G.steam(g, eW.cx, eW.cy, eW.rx * 1.6, t, 0.8, { n: 14, rise: 800, r: 60, life: 1.5, alpha: 0.8 }); });
@@ -102,7 +103,7 @@ export default function spec() {
   const pumpFx = (g, tl, v, t) => { const sp = t * 26, r = 0.135 * 1570; g.save(); g.translate(FAN[0], FAN[1]); g.scale(0.32, 1); g.rotate(sp); g.strokeStyle = 'rgba(18,14,24,0.85)'; g.lineWidth = 10; for (let i = 0; i < 3; i++) { g.rotate(2 * PI / 3); g.beginPath(); g.moveTo(0, 0); g.quadraticCurveTo(r * 0.5, -r * 0.2, r * 0.85, r * 0.2); g.stroke(); } g.restore();
     g.strokeStyle = 'rgba(255,255,255,0.75)'; g.lineWidth = 6; g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const j = 8 * sin(t * 40 + i); g.beginPath(); g.moveTo(PC[0] - 140 + i * 90 + j, PC[1] - 190); g.lineTo(PC[0] - 150 + i * 90 + j, PC[1] - 240); g.stroke(); }
     const dawn = ss((t - tDawn) / 0.5); if (dawn > 0) G.glow(g, yc.hx + 80, yc.hy - 2.2 * yc.r, 260, 'rgba(255,240,170,0.9)', dawn * (t > tGen + 0.1 ? 1 : 0)); };   // a 'genius' gleam over his head
-  X.shot(YC, tMc, tBut7, { label: 'G the pump at night: yawning, moon, dawn, Genius', cam: camG, people: [X.who('you', yc, [[tMc - 0.4, 'yawnShort', { at: 0.75, hold: 0.55 }], [tGen - 0.25, 'proudNod', { at: 0.4 }]], {})], fore: [layer(YC, 'mid', { after: pumpFx })] });
+  X.shot(YC, tMc, tBut7, { label: 'G the pump at night: yawning, moon, dawn, Genius', cam: camG, people: [X.who('you', yc, [[tMc - 0.4, 'yawnShort', { at: 0.45, hold: 0.35 }], [tGen - 0.05, 'proudNod', { at: 0.22 }]], {})], fore: [layer(YC, 'mid', { after: pumpFx })] });
   // ===== H. line 7b: whip pan to her IN the tub at dawn: arms crossed, unimpressed, talking ("harder": a firm nod); a weak little trickle of bubbles =====
   const YB = 'yard200_b', gb = X.place(YB, 'head', 'gf200', 'tubMeh', {}, 0.25, 1), wB = pt(YB, 'water')[1], zB = X.headZ(gb, 400), backPt = [gb.hx - 1.25 * gb.r, wB + 8];
   const tQ0 = tSo8 - 0.12, tQ1 = tSo8 + 0.35, tR1 = tAnd8 + 0.42;
