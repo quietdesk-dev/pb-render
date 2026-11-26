@@ -1,0 +1,65 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid"
+ ],
+ "cam": {
+  "pos": [
+   0.85,
+   2.05,
+   3.7
+  ],
+  "look": [
+   -0.3,
+   0.85,
+   -1.6
+  ],
+  "fov": 50
+ },
+ "focus": 5.3,
+ "points": {
+  "you": [
+   331.1,
+   1005.8,
+   0.962
+  ],
+  "hose": [
+   665,
+   1294.5,
+   0.9626
+  ],
+  "rimC": [
+   977.5,
+   1224.8,
+   0.9634
+  ],
+  "water": [
+   976.1,
+   1337.1,
+   0.9637
+  ],
+  "fire": [
+   968.2,
+   2013.3,
+   0.9588
+  ],
+  "baseC": [
+   971.3,
+   1743.1,
+   0.9648
+  ]
+ },
+ "ppm": {
+  "you": 623.4,
+  "hose": 600.1,
+  "rimC": 590,
+  "water": 580.4,
+  "fire": 629.7,
+  "baseC": 546.7
+ },
+ "quads": {},
+ "notes": "WIDE yard: YOU (legs behind the woodpile), the whole tub, hose, fire pit toward the camera"
+}

@@ -150,15 +150,15 @@ const woodpile = (K) => { const { box, mat } = K, pile = []; for (let row = 0; r
 const LW_CAM = { pos: [1.3, 1.35, -2.3], look: [0.45, 0.62, -7.6], fov: 50 };
 const lakeW = (K) => { const W = world(K, {}); return A(K, W, { ...stage(), fog: [16, 90] }, LW_CAM, { focus: 5.0, points: { head: [LAKE[0], 0.58, LAKE[1]], water: [LAKE[0], 0, LAKE[1]] }, notes: 'WIDE: the lake at sunset, her waist-deep (clip at water), dock left' }); };
 // 8. WIDE yard at dusk: YOU beside the tub (woodpile = mid hides his legs), the hose over the rim, the fire pit open toward the camera, the lake + sunset behind
-const YW_CAM = { pos: [0.85, 2.05, 3.7], look: [-0.3, 0.85, -1.6], fov: 50 };
+const YW_CAM = { pos: [1.4, 2.4, 4.6], look: [-0.25, 0.85, -1.6], fov: 50 };
 const yardW = (K) => { const ff = faceOf(YW_CAM.pos), W = world(K, { fire: 'under', hose: 1, fireFace: ff, fireLight: 1.2 }); W.mid.push(...woodpile(K));
-  return A(K, W, stage(), YW_CAM, { focus: 5.3, points: { you: [-1.05, 1.64, -1.25], hose: HOSE, rimC: [TUB.x, RIM, TUB.z], water: [TUB.x, TUB.water, TUB.z], fire: [TUB.x + Math.sin(ff) * 0.86, 0.14, TUB.z + Math.cos(ff) * 0.86], baseC: [TUB.x, TUB.base, TUB.z] }, notes: 'WIDE yard: YOU (legs behind the woodpile), the whole tub, hose, fire pit toward the camera' }); };
+  return A(K, W, stage(), YW_CAM, { focus: 6.6, points: { you: [-1.05, 1.64, -1.25], hose: HOSE, rimC: [TUB.x, RIM, TUB.z], water: [TUB.x, TUB.water, TUB.z], fire: [TUB.x + Math.sin(ff) * 0.86, 0.14, TUB.z + Math.cos(ff) * 0.86], baseC: [TUB.x, TUB.base, TUB.z] }, notes: 'WIDE yard: YOU (legs behind the woodpile), the whole tub, hose, fire pit toward the camera' }); };
 // 9. WIDE x-ray yard (evening): the tub WITH the side stove box, YOU beside it (woodpile), the whole tub + stove + chimney in frame (the spec draws the x-ray)
-const YX_CAM = { pos: [1.05, 2.0, 3.4], look: [0.2, 0.9, -1.55], fov: 50 };
+const YX_CAM = { pos: [1.6, 2.4, 4.4], look: [0.25, 0.85, -1.55], fov: 50 };
 const yardX = (K) => { const W = world(K, { fire: 'box', water: 1 }); W.mid.push(...woodpile(K));
-  return A(K, W, stage(), YX_CAM, { focus: 5.0, points: { you: [-1.05, 1.64, -1.25], rimC: [TUB.x, RIM, TUB.z], water: [TUB.x, TUB.water, TUB.z], baseC: [TUB.x, TUB.base, TUB.z], stove: [TUB.x + TUB.r + 0.42, TUB.base + 0.34, TUB.z + 0.34] }, notes: 'WIDE x-ray yard: tub + side stove box + chimney, YOU beside (legs behind the woodpile)' }); };
+  return A(K, W, stage(), YX_CAM, { focus: 6.3, points: { you: [-1.05, 1.64, -1.25], rimC: [TUB.x, RIM, TUB.z], water: [TUB.x, TUB.water, TUB.z], baseC: [TUB.x, TUB.base, TUB.z], stove: [TUB.x + TUB.r + 0.42, TUB.base + 0.34, TUB.z + 0.34] }, notes: 'WIDE x-ray yard: tub + side stove box + chimney, YOU beside (legs behind the woodpile)' }); };
 // 10. MEDIUM-WIDE: her IN the tub (front staves = mid), most of the tub + the stove box on the right in frame (x-ray shots: hot at one end, the jets)
-const YM_CAM = { pos: [0.75, 2.1, 1.75], look: [0.25, 0.95, -1.65], fov: 50 };
+const YM_CAM = { pos: [1.0, 1.95, 3.2], look: [0.3, 0.95, -1.7], fov: 50 };
 const yardM = (K) => { const fa = faceOf(YM_CAM.pos), W = world(K, { fire: 'box', split: 1, water: 1, face: fa }), hx = TUB.x - Math.sin(fa) * 0.3, hz = TUB.z - Math.cos(fa) * 0.3;
-  return A(K, W, stage(), YM_CAM, { focus: 3.4, points: { head: [hx, TUB.water + 0.3, hz], water: [hx, TUB.water, hz], back: [hx - Math.sin(fa) * 0.18, TUB.water - 0.1, hz - Math.cos(fa) * 0.18], rimC: [TUB.x, RIM, TUB.z], baseC: [TUB.x, TUB.base, TUB.z], stove: [TUB.x + TUB.r + 0.42, TUB.base + 0.34, TUB.z + 0.34] }, notes: 'MEDIUM-WIDE: her in the tub (clip at water), stove box right' }); };
+  return A(K, W, stage(), YM_CAM, { focus: 5.0, points: { head: [hx, TUB.water + 0.3, hz], water: [hx, TUB.water, hz], back: [hx - Math.sin(fa) * 0.18, TUB.water - 0.1, hz - Math.cos(fa) * 0.18], rimC: [TUB.x, RIM, TUB.z], baseC: [TUB.x, TUB.base, TUB.z], stove: [TUB.x + TUB.r + 0.42, TUB.base + 0.34, TUB.z + 0.34] }, notes: 'MEDIUM-WIDE: her in the tub (clip at water), stove box right' }); };
 export const angles = { lake200_a: lakeA, yard200_a: yardA, yard200_s: yardS, yard200_b: yardB, yard200_c: yardC, door200_a: doorA, lake200_w: lakeW, yard200_w: yardW, yard200_x: yardX, yard200_m: yardM };

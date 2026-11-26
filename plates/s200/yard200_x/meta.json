@@ -1,0 +1,59 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "mid"
+ ],
+ "cam": {
+  "pos": [
+   1.05,
+   2,
+   3.4
+  ],
+  "look": [
+   0.2,
+   0.9,
+   -1.55
+  ],
+  "fov": 50
+ },
+ "focus": 5,
+ "points": {
+  "you": [
+   1.8,
+   995.9,
+   0.9596
+  ],
+  "rimC": [
+   696.8,
+   1224.2,
+   0.9615
+  ],
+  "water": [
+   697.8,
+   1342.2,
+   0.9619
+  ],
+  "baseC": [
+   701.1,
+   1768,
+   0.963
+  ],
+  "stove": [
+   1418.5,
+   1668.3,
+   0.9583
+  ]
+ },
+ "ppm": {
+  "you": 664.9,
+  "rimC": 620.7,
+  "water": 610.3,
+  "baseC": 573.6,
+  "stove": 654.5
+ },
+ "quads": {},
+ "notes": "WIDE x-ray yard: tub + side stove box + chimney, YOU beside (legs behind the woodpile)"
+}
