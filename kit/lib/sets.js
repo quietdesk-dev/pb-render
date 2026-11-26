@@ -900,8 +900,8 @@ function bathroom(K, o = {}) { const { THREE, box, cyl, mat } = K, nt = o.out ==
   const tileM = (rep) => mat('#ffffff', { map: tileTex(K, C.tile, C.tileLine, 8, rep) }), stallM = (rep) => mat('#ffffff', { map: tileTex(K, C.stall, C.stallLine, 12, rep) }), trim = (w, d, x, y, z) => box(w, 0.05, d, white, x, y, z);
   { const f = K.ground(14, 14, '#ffffff'); f.material = mat('#ffffff', { map: checkTex(K, C.floorA, C.floorB, 8, [5, 5]) }); B.push(f); }
   // WALLS (3.6 m, no front wall): back z -2.2, right x 1.75, left x -1.75 (not built for the mirror POV)
-  B.push(box(3.8, 3.6, 0.15, wallM, 0, 1.8, -2.28), box(0.15, 3.6, 4.2, wallM, 1.83, 1.8, -0.1));
-  if (!o.noLeft) B.push(box(0.15, 3.6, 4.2, wallM, -1.83, 1.8, -0.1));
+  B.push(box(3.8, 5.0, 0.15, wallM, 0, 2.5, -2.28), box(0.15, 5.0, 4.2, wallM, 1.83, 2.5, -0.1));   // b13: 5 m (the wide saw over 3.6 m walls)
+  if (!o.noLeft) B.push(box(0.15, 5.0, 4.2, wallM, -1.83, 2.5, -0.1));
   B.push(box(2.2, 1.9, 0.02, tileM([1.8, 1.6]), -0.65, 0.95, -2.2), trim(2.2, 0.06, -0.65, 1.92, -2.19));   // tub tiles (back)
   B.push(box(1.3, 2.3, 0.02, stallM([1.1, 2]), 1.1, 1.15, -2.2), box(0.02, 2.3, 1.05, stallM([0.9, 2]), 1.74, 1.15, -1.675));   // stall mosaic
   B.push(box(0.02, 1.1, 2.75, tileM([2.3, 0.9]), 1.74, 0.55, 0.225), trim(0.06, 2.75, 1.73, 1.12, 0.225));   // right wainscot
@@ -911,7 +911,7 @@ function bathroom(K, o = {}) { const { THREE, box, cyl, mat } = K, nt = o.out ==
     if (nt) B.push(K.sphere(0.06, emis(K, '#FFF3C8', 1.6), wx + 0.25, 2.06, -2.13));
     B.push(cyl(0.07, 0.05, 0.12, mat('#C8642E'), wx + 0.35, 1.64, -2.1, 12), blob(K, 0.12, 0.1, 0.09, '#2FA048', wx + 0.35, 1.76, -2.1)); }
   // the TUB (x -1.75..-0.05, z -2.2..-1.45, rim 0.56): back + ends + water + foam behind the bather = back plate; apron + front rim + front water/foam = layer 'tub'
-  { const tx = -0.9, foam = (x, y, z, s, arr) => arr.push(blob(K, 0.13 * s, 0.07 * s, 0.1 * s, '#F1F0FF', x, y, z)), water = mat('#6CC8EC', { roughness: 0.15 });
+  { const tx = -0.9, foam = (x, y, z, s, arr) => arr.push(blob(K, 0.13 * s, 0.07 * s, 0.1 * s, '#DCD6FF', x, y, z)), water = mat('#6CC8EC', { roughness: 0.15 });
     B.push(box(1.72, 0.08, 0.12, white, tx, 0.53, -2.14), box(0.12, 0.08, 0.75, white, -1.69, 0.53, -1.825), box(0.12, 0.08, 0.75, white, -0.11, 0.53, -1.825), box(1.5, 0.42, 0.02, white, tx, 0.3, -2.08), box(1.5, 0.02, 0.55, white, tx, 0.1, -1.825));
     B.push(box(1.5, 0.01, 0.2, water, tx, 0.45, -1.98)); for (let i = 0; i < 9; i++) foam(-1.55 + i * 0.17, 0.48, -2.02 + (i % 2) * 0.04, 1 + (i % 3) * 0.2, B);
     TUB.push(box(1.72, 0.5, 0.06, tileM([1.4, 0.4]), tx, 0.25, -1.47), box(1.72, 0.08, 0.12, white, tx, 0.53, -1.5), box(1.5, 0.01, 0.34, water, tx, 0.45, -1.72));
@@ -926,7 +926,7 @@ function bathroom(K, o = {}) { const { THREE, box, cyl, mat } = K, nt = o.out ==
     sh.rotation.x = 0.5; B.push(sh, box(0.012, 0.012, 0.01, mat('#4A5060'), 1.1, 2.19, -1.9));
     B.push(rot(cyl(0.05, 0.05, 0.03, chrome, 1.1, 1.15, -2.18, 16), 'x', Math.PI / 2), box(0.12, 0.025, 0.04, chrome, 1.1, 1.15, -2.15), box(0.36, 0.3, 0.02, mat('#12306A'), 1.48, 1.32, -2.19));
     B.push(cyl(0.035, 0.035, 0.15, mat('#F2C230'), 1.4, 1.25, -2.17, 10), cyl(0.03, 0.03, 0.12, mat('#FF5A7A'), 1.52, 1.24, -2.17, 10));
-    const fr = mat('#ffffff', { map: frostTex(K, '#5FB4DC'), roughness: 0.3 });   // b13: a deeper aqua, no glow (v1 read as a white sheet)
+    const fr = mat('#ffffff', { map: frostTex(K, '#48A2DA'), roughness: 0.3 });   // b13: a deeper aqua, no glow (v1 read as a white sheet)
     GL.push(box(1.3, 1.42, 0.02, fr, 1.1, 0.79, -1.15), box(0.02, 1.42, 1.05, fr, 0.45, 0.79, -1.675));
     for (const [w, d, x, y, z] of [[1.32, 0.04, 1.1, 1.5, -1.15], [0.04, 1.07, 0.45, 1.5, -1.675], [1.32, 0.04, 1.1, 2.3, -1.15], [0.04, 1.07, 0.45, 2.3, -1.675], [1.32, 0.04, 1.1, 0.1, -1.15]]) GL.push(box(w, 0.035, d, chrome, x, y, z));
     for (const [x, z] of [[0.45, -1.15], [1.75, -1.15], [0.45, -2.2]]) GL.push(box(0.04, 2.3, 0.04, chrome, x, 1.15, z));
@@ -1000,7 +1000,7 @@ function livingRoom(K, o = {}) { const { THREE, box, cyl, mat } = K, ev = !o.out
   const trimM = mat(C.trim), wallM = mat('#ffffff', { map: noiseTex(K, C.wall, 0.04, [3, 2], 15) }), woodM = mat('#ffffff', { map: woodTex(K, C.wood, [1, 1]) }), brass = mat('#D8A838', { metalness: 0.55, roughness: 0.35 });
   { const f = K.ground(16, 16, '#ffffff'); f.material = mat('#ffffff', { map: woodTex(K, C.floor, [6, 12]) }); B.push(f); }
   // WALLS: back z -2.6, left x -2.6, right x 2.6 (3.6 m tall), white baseboards + a picture rail
-  B.push(box(5.6, 3.6, 0.15, wallM, 0, 1.8, -2.68), box(0.15, 3.6, 5.0, wallM, -2.68, 1.8, -0.2), box(0.15, 3.6, 5.0, wallM, 2.68, 1.8, -0.2));
+  B.push(box(5.6, 5.0, 0.15, wallM, 0, 2.5, -2.68), box(0.15, 5.0, 5.0, wallM, -2.68, 2.5, -0.2), box(0.15, 5.0, 5.0, wallM, 2.68, 2.5, -0.2));   // 5 m: no sky over the walls in a wide
   B.push(box(5.4, 0.14, 0.03, trimM, 0, 0.07, -2.59), box(0.03, 0.14, 5.0, trimM, -2.59, 0.07, -0.2), box(0.03, 0.14, 5.0, trimM, 2.59, 0.07, -0.2), box(5.4, 0.05, 0.03, trimM, 0, 2.5, -2.59), box(0.03, 0.05, 5.0, trimM, -2.59, 2.5, -0.2), box(0.03, 0.05, 5.0, trimM, 2.59, 2.5, -0.2));
   // the RUG under the couch + coffee table
   B.push(box(3.0, 0.012, 2.2, mat('#ffffff', { map: rugTex(K, C.rug, C.rug2) }), 0, 0.006, -0.9));
