@@ -16,5 +16,6 @@ export default function spec() {
     row('street_b' + s, t, t += D, [['me', 'you', 'curb', 'calmWatch', 1]]);
     row('street_c' + s, t, t += D, [['me', 'you', 'walk', 'calmWatch', 1]]);
   }
+  for (const a of ANG) regPlate(a);   // REQUIRED: registers WSETS[angle] (film.js bounds) even with no seats
   return X.done({});
 }
