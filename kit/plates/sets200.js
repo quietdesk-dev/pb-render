@@ -100,7 +100,7 @@ function world(K, o = {}) {
   if (o.hose) B.push(...hose(K));
   const Ls = night ? [light(K, 'dir', '#7A90FF', 1.1, [-4, 7, -9], { at: [0, 0, -1.5], shadow: true }), light(K, 'point', '#FF9A40', 3.0, [TUB.x + 1.25, 0.8, TUB.z + 0.5], { dist: 5 })]
     : [light(K, 'dir', '#FFB878', 2.3, [-5, 4.5, -10], { at: [0, 0, -1.5], shadow: true }), light(K, 'dir', '#8AA0E8', 0.7, [4, 6, 6], { at: [0, 0, -1.5] }),
-       light(K, 'point', '#FF9A40', 2.4, o.fire === 'box' ? [TUB.x + 1.25, 0.7, TUB.z + 0.5] : [TUB.x + Math.sin(o.fireFace ?? 0) * 1.0, 0.3, TUB.z + Math.cos(o.fireFace ?? 0) * 1.0], { dist: 4 })];
+       light(K, 'point', '#FF9A40', o.fireLight ?? 2.4, o.fire === 'box' ? [TUB.x + 1.25, 0.7, TUB.z + 0.5] : [TUB.x + Math.sin(o.fireFace ?? 0) * 1.0, 0.3, TUB.z + Math.cos(o.fireFace ?? 0) * 1.0], { dist: 4 })];
   return { B: [...B, ...Ls], mid };
 }
 const stage = (o = {}) => o.night ? { mood: 'night', fov: 46, fog: [9, 60], fogColor: '#141a36', sky: ['#05081c', '#141c44', '#2e2a5e'], ambient: 0.95, ambientSky: '#7a8ad8', keyColor: '#8aa0ff', keyIntensity: 0.6, keyPos: [-4, 7, -9], shadowSize: 6, bloom: 0.8, bloomThreshold: 0.72, dof: 0.012, sat: 1.25, con: 1.08, shadowTint: '#1a2a6a', highTint: '#ffb070' }
@@ -112,7 +112,7 @@ const lakeA = (K) => { const W = world(K, {}); return A(K, W, { ...stage(), fog:
   { focus: 2.4, points: { head: [LAKE[0], 0.58, LAKE[1]], water: [LAKE[0], 0, LAKE[1]], waterL: [LAKE[0] - 1.1, 0, LAKE[1] + 0.5], waterR: [LAKE[0] + 1.1, 0, LAKE[1] + 0.5], waterNear: [LAKE[0], 0, LAKE[1] + 1.3] }, notes: 'her waist-deep in the lake at dusk (clip at water)' }); };
 // 2. YOU beside the tub's left side (a woodpile = mid hides his legs), the hose over the rim, the fire pit opening toward the camera-left
 const YA_CAM = { pos: [-0.3, 1.75, 1.0], look: [-0.7, 0.95, -1.4], fov: 50 }, YA_FIRE = -0.5;
-const yardA = (K) => { const W = world(K, { fire: 'under', hose: 1, fireFace: YA_FIRE }); const { box, mat } = K, pile = [];
+const yardA = (K) => { const W = world(K, { fire: 'under', hose: 1, fireFace: YA_FIRE, fireLight: 0.25 }); const { box, mat } = K, pile = [];
   for (let row = 0; row < 6; row++) for (let i = 0; i < 4; i++) { const l = sh(K.cyl(0.062, 0.062, 0.42, mat('#ffffff', { map: woodTex(K, (i + row) % 2 ? '#7A5236' : '#8A6040') }), -1.25 + i * 0.13 + (row % 2) * 0.06, 0.066 + row * 0.122, -0.95)); l.rotation.x = Math.PI / 2; pile.push(l); }
   pile.push(sh(box(0.04, 0.8, 0.04, mat('#5A4030'), -1.36, 0.4, -0.95)), sh(box(0.04, 0.8, 0.04, mat('#5A4030'), -0.77, 0.4, -0.95)));
   W.mid.push(...pile);
@@ -128,8 +128,8 @@ const yardB = (K) => { const fa = faceOf(YB_CAM.pos), W = world(K, { fire: 'box'
 // 5. night: YOU behind the pump crate (mid hides his legs), the pipes to the tub, the moon (2D)
 const YC_CAM = { pos: [PUMP[0] + 0.55, 1.55, PUMP[2] + 1.95], look: [PUMP[0] + 0.15, 1.25, PUMP[2] - 1.0], fov: 50 };
 const yardC = (K) => { const W = world(K, { sky: 'night', fire: 'box', pump: 1, split: 1, water: 1, face: faceOf(YC_CAM.pos) });
-  W.mid.push(sh(K.cyl(0.06, 0.07, 0.16, K.mat('#2B2F38'), PUMP[0] - 0.26, 0.96, PUMP[2] + 0.12, 12)), K.sphere(0.055, emis(K, '#FFD28A', 3.0), PUMP[0] - 0.26, 1.07, PUMP[2] + 0.12)); W.B.push(light(K, 'point', '#FFC070', 2.6, [PUMP[0] - 0.2, 1.25, PUMP[2] + 0.35], { dist: 4, shadow: true }), light(K, 'dir', '#9AB0FF', 0.9, [2, 6, 6], { at: [PUMP[0], 0.5, PUMP[2]] }));
-  return A(K, W, { ...stage({ night: 1 }), ambient: 1.35 }, YC_CAM, { focus: 2.3, exposure: 1.3, points: { you: [PUMP[0] - 0.05, 1.62, PUMP[2] - 0.55], pump: PUMP, fan: [PUMP[0] + 0.14, PUMP[1], PUMP[2]], pipeIn: [TUB.x - TUB.r + 0.02, 0.55, TUB.z + 0.2] }, notes: 'night: YOU behind the pump crate, pipes to the tub' }); };
+  W.mid.push(sh(K.cyl(0.06, 0.07, 0.16, K.mat('#2B2F38'), PUMP[0] - 0.26, 0.96, PUMP[2] + 0.12, 12)), K.sphere(0.055, emis(K, '#FFD28A', 1.6), PUMP[0] - 0.26, 1.07, PUMP[2] + 0.12)); W.B.push(light(K, 'point', '#FFC070', 1.1, [PUMP[0] - 0.3, 1.6, PUMP[2] - 0.1], { dist: 3.5, shadow: true }), light(K, 'dir', '#9AB0FF', 0.6, [2, 6, 6], { at: [PUMP[0], 0.5, PUMP[2]] }));
+  return A(K, W, { ...stage({ night: 1 }), ambient: 1.15 }, YC_CAM, { focus: 2.3, exposure: 1.15, points: { you: [PUMP[0] - 0.05, 1.62, PUMP[2] - 0.55], pump: PUMP, fan: [PUMP[0] + 0.14, PUMP[1], PUMP[2]], pipeIn: [TUB.x - TUB.r + 0.02, 0.55, TUB.z + 0.2] }, notes: 'night: YOU behind the pump crate, pipes to the tub' }); };
 // 6. inside the house: the Dutch back door (bottom half closed = mid, hides her legs; top half open) frames her on the porch; night yard behind
 const DZ = 3.6;
 const doorA = (K) => { const { box, mat } = K, W = world(K, { sky: 'night', fire: 'box', split: 1, water: 1, face: faceOf([0, 1.5, DZ]) }), D = [], wallIn = mat('#ffffff', { map: noiseTex(K, '#6A5A6A', 0.05, [2, 2]) }), trim = mat('#E8E0D0'), leaf = mat('#ffffff', { map: woodTex(K, '#9A5A3A', [1, 2]) });
