@@ -104,7 +104,7 @@ export function raceBoard(g, u, o = {}) { const k = 0.08 + 0.17 * ss(u / 2.0);
 
 // ---------------- HUD race timers over the set (screen space) ----------------
 export function timers(g, u, o = {}) { const k = ss(u / 0.35), burn = ss((u - (o.burnAt ?? 1.0)) / 0.4);
-  for (const [i, lab, sec0, col] of [[0, 'AMBULANCE', 360, '#4AA8FF'], [1, 'BRAIN', 240, '#FF4A4A']]) { const x = 290 + i * 500, y = 330, r = 150 * k; if (r < 2) continue; const sec = max(0, sec0 - floor(u * 6)), mm = floor(sec / 60), s = sec % 60;
+  for (const [i, lab, sec0, col] of [[0, 'AMBULANCE', 360, '#4AA8FF'], [1, 'BRAIN', 240, '#FF4A4A']]) { const x = 175 + i * 730, y = 360, r = 140 * k; if (r < 30) continue; const sec = max(0, sec0 - floor(u * 6)), mm = floor(sec / 60), s = sec % 60;
     g.save(); g.translate(x, y); if (i && burn > 0) { g.rotate(0.05 * sin(u * 40) * burn); glow(g, 0, 0, 280, 'rgba(255,60,40,0.9)', burn * (0.6 + 0.4 * sin(u * 12))); }
     g.fillStyle = 'rgba(10,12,24,0.88)'; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill(); g.lineWidth = 14; g.strokeStyle = col; g.stroke(); g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 10; g.beginPath(); g.arc(0, 0, r - 22, -PI / 2, -PI / 2 + 2 * PI * (sec / 360)); g.stroke();
     g.fillStyle = '#FFF'; g.textAlign = 'center'; g.font = `900 ${0.5 * r}px "Arial Black", Arial`; g.fillText(`${mm}:${String(s).padStart(2, '0')}`, 0, 0.18 * r); g.font = `800 ${0.2 * r}px Arial`; g.fillStyle = col; g.fillText(lab, 0, -0.42 * r); g.restore(); } }

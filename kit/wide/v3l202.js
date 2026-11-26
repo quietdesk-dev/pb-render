@@ -97,12 +97,12 @@ export default function spec() {
   // 17. the third slam: the steak SHOOTS out of his mouth, the camera follows it
   const S17 = tThird - 0.4, O17 = { slams: [tThirdW - S17] }, tOut = tThirdW + 0.12;
   const mouth = (t) => { const H = X.jointAt(mG, 'chairSlam', t - S17, O17, 'Hd'); return [H[0] + 0.85 * mG.r, H[1] + 0.3 * mG.r]; };
-  const m0 = mouth(tOut), fl = (t) => { const u = max(0, t - tOut); return [m0[0] + 2200 * u, m0[1] - 900 * u + 1400 * u * u]; };
+  const m0 = mouth(tOut), fl = (t) => { const u = max(0, t - tOut); return [m0[0] + 1300 * u, m0[1] - 700 * u + 900 * u * u]; };
   X.whip(tThird, { dx: 130 });
   X.shot('kitchen_g', tThird, tAcross, { label: '17 the third slam: the steak flies out', cam: X.KC(tThird, [[tThird, mG.belly[0] + 2.3 * mG.r, mG.belly[1] - 1.1 * mG.r, zG * 1.0], [tOut, mG.belly[0] + 2.3 * mG.r, mG.belly[1] - 1.2 * mG.r, zG * 1.08], [tAcross, fl(tAcross)[0], fl(tAcross)[1] + 200, zG * 0.95]]),
     people: [X.who('me', mG, [[S17, 'chairSlam', O17]], { clipBelow: cbG })], fore: [chairFore('kitchen_g'), (g, tl, v, t) => { if (t < tOut) return; const p = fl(t), u = t - tOut; for (let i = 1; i < 5; i++) { const q = fl(t - i * 0.035); g.fillStyle = `rgba(255,255,255,${0.45 - i * 0.09})`; g.beginPath(); g.arc(q[0], q[1], 0.4 * mG.r - i * 6, 0, 7); g.fill(); } B2.steak(g, p[0], p[1], 0.0042 * mG.r * 1.3, u * 14);
       if (u < 0.25) glow(g, m0[0], m0[1], 1.5 * mG.r, 'rgba(255,240,170,0.9)', 1 - u / 0.25); }] });
-  X.key(tOut, tAcross, 'steak', (t) => { const p = fl(t), s = 0.0042 * mG.r * 1.3 * 66; return [p[0] - s, p[1] - s, p[0] + s, p[1] + s]; });
+  X.key(tOut, tOut + 0.3, 'steak', (t) => { const p = fl(t), s = 0.0042 * mG.r * 1.3 * 66; return [p[0] - s, p[1] - s, p[0] + s, p[1] + s]; });
   // 18. across the room: the steak whips in and SPLATS on the backsplash by the microwave (no person)
   const sp = X.proj('kitchen_d', [-1.35, 1.24, -2.58]), tHit = tAcross + 0.4;
   X.whip(tAcross, { dx: 160 });
