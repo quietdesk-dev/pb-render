@@ -13,7 +13,7 @@ const shiftP = (p, dx, dy) => { p.x += dx; p.y += dy; p.hx += dx; p.hy += dy; p.
 export default function spec() {
   const { w, L0, L1 } = X, END = X.dur;
   // word times: letter estimates, except the in-line pauses measured on _take.wav (silencedetect): see the shot list
-  const tPush1 = 1.40, tBed = 2.0, tWoke = 3.39, tWhy = 3.74, tK = L0(2), tNot = 6.30, tL3 = L0(3), tMw = 9.40, tL4 = L0(4), tAnd4 = 12.96, tL5 = L0(5), tAnd5 = 16.12, tSick = 17.05;
+  const tPush1 = 1.40, tBed = 2.0, tWoke = 3.39, tWhy = 3.74, tK = L0(2), tNot = 6.30, tL3 = 7.64, tMw = 9.40, tL4 = L0(4), tAnd4 = 12.96, tL5 = L0(5), tAnd5 = 16.12, tSick = 17.05;
   const tL6 = L0(6), tAnd6 = w(6, 'and'), tL7 = L0(7), tBut7 = 22.81, tLiver = w(7, 'attacking') + 0.15, tL8 = L0(8), tHis8 = 26.22, tL9 = L0(9), tOut9 = w(9, 'out'), tNot9 = 30.17;
   const shotF = (ang, extra = []) => [layer(ang, 'mid'), ...extra];
   // ---------- 1-2. frame 0: him at the table, a forkful of the five-day-old pasta going in; push to his happy chewing face ----------
@@ -25,12 +25,14 @@ export default function spec() {
   X.shot(B, 0, tBed, { label: '1 he eats the five-day-old pasta', cam: X.KC(0, [[0, kb.hx + 30, cy1(zB * 0.95), zB * 0.95], [tPush1, kb.hx + 20, cy1(zB * 1.02), zB * 1.02], [tBed, kb.hx, kb.hy + 0.35 * kb.r, zB * 1.5]]),
     people: [X.who('me', kb, [[-0.55, 'eat', { prop: 'forkPasta', bites: 2, gap: 0.9 }]], { clipBelow: tbB })], fore: [layer(B, 'mid'), layer(B, 'island'), bowlFore(bowlB, sB * 0.62, () => ({ fuzz: 0.55, steam: 0.7, tag: '5 DAYS OLD' })), flyFore(bowlB, sB)] });
   X.key(0, tPush1, 'bowl', () => [bowlB[0] - 110 * sB, bowlB[1] - 60 * sB, bowlB[0] + 110 * sB, bowlB[1] + 80 * sB]);
-  // ---------- 3-4. never woke up: the morning bed (bed_door, no parents), the phone alarm buzzing on the duvet; push into the phone, it REWINDS ----------
-  const D = 'bed_door', ph = X.proj(D, [-0.95, 0.72, -1.25]), sP = ph[2] * 0.16 / 250;
+  // ---------- 3-4. never woke up: morning, his head asleep on the pillow (bed_teen_b), the phone alarm buzzing; Here's why: push + the room drains + a REWIND HUD ----------
+  const BL = 'bed_teen_b', pm = X.place(BL, 'lieHead', WHO, 'sleepHead', {}, 0.25, 1), zL = X.headZ(pm, 400), phM = X.proj(BL, [-1.0, 0.7, -1.02]), sPL = phM[2] * 0.15 / 250;
   X.whip(tBed, { zoom: 0.14 });
   const phoneFore = (P, s, mode) => (g, tl, v, t) => B1.phoneProp(g, P[0], P[1], s, t, { mode: mode(t), rot: -0.2 });
-  X.shot(D, tBed, tK, { label: '3 never woke up (the alarm), 4 here is why (rewind)', so: { sun: 1 }, cam: X.KC(tBed, [[tBed, ph[0] + 120, ph[1] - 640, 1.0], [tWoke, ph[0] + 80, ph[1] - 560, 1.05], [tWhy + 0.2, ph[0], ph[1] - 60, 2.6], [tK, ph[0], ph[1], 4.6]]),
-    fore: [layer(D, 'foot'), phoneFore(ph, sP, (t) => (t < tWhy ? 'alarm' : 'rewind'))] });
+  X.shot(BL, tBed, tK, { label: '3 never woke up (the alarm), 4 here is why (rewind)', so: { sun: 1 }, cam: X.KC(tBed, [[tBed, (pm.hx + phM[0]) / 2 + 40, pm.hy + 0.9 * pm.r, zL * 0.95], [tWoke, (pm.hx + phM[0]) / 2 + 30, pm.hy + 0.85 * pm.r, zL * 1.0], [tWhy + 0.4, (pm.hx + phM[0]) / 2 + 20, pm.hy + 0.7 * pm.r, zL * 1.18], [tK, (pm.hx + phM[0]) / 2 + 20, pm.hy + 0.65 * pm.r, zL * 1.24]]),
+    people: [{ ...X.who('me', pm, [[tBed - 3, 'sleepHead', { at: 0 }]], { clipBelow: pm.hy + pm.r * 0.95 }), front: true }], fore: [layer(BL, 'blanket'), phoneFore(phM, sPL, (t) => (t < tWhy ? 'alarm' : 'rewind'))] });
+  X.over.push((g, t) => { if (t < tWhy - 0.1 || t >= tK) return; const k = ss((t - tWhy + 0.1) / 0.3); g.save(); g.globalCompositeOperation = 'saturation'; g.fillStyle = `rgba(128,128,128,${0.6 * k})`; g.fillRect(0, 0, 1080, 1920); g.restore();
+    g.save(); g.globalAlpha = k; g.translate(540, 360); const sc = 1 + 0.06 * Math.sin(t * 9); g.scale(sc, sc); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 10; for (const dx of [-70, 70]) { g.beginPath(); g.moveTo(dx + 80, -90); g.lineTo(dx - 70, 0); g.lineTo(dx + 80, 90); g.closePath(); g.fill(); g.stroke(); } g.restore(); });
   // ---------- 5. it sat out in the kitchen: the bowl on the counter by the microwave, a time-lapse (light cycles), DAY 1 -> 5, the fuzz grows ----------
   const Dd = 'kitchen2_d', bD = X.proj(Dd, [-1.42, 0.95, -2.2]), sD = bD[2] / 1000, mwD = pt(Dd, 'mw');
   X.whip(tK, { zoom: 0.16 });
@@ -44,7 +46,6 @@ export default function spec() {
   X.whip(tNot, { dx: 150 });
   X.shot(E, tNot, tL3, { label: `6 [cutaway ${tNot.toFixed(2)}-${tL3.toFixed(2)}] not in the fridge`, cam: X.KC(tNot, [[tNot, (FR[0] + FR[2]) / 2 - 60, (FR[1] + FR[3]) / 2 - 40, 1.02], [tL3, (FR[0] + FR[2]) / 2 - 40, (FR[1] + FR[3]) / 2 - 60, 1.1]]),
     fore: [layer(E, 'mid'), layer(E, 'island'), (g, tl, v, t) => B1.fridgeXray(g, FR, ss((t - tNot - 0.12) / 0.45), t, { empty: true })] });
-  X.key(tNot, tL3, 'fridge', () => FR);
   // ---------- 7. he figured the microwave would fix it: behind the island, a proud nod, the microwave glowing behind him ----------
   const I = 'kitchen2_i', IN = 'kitchen2_i_night', pi = X.place(I, [-1.5, 1.45, -1.62], WHO, 'proudNod', {}, 0.25, 1), zI = X.headZ(pi, 400), clipI = pt(I, 'islandBack')[1] - 4, mwI = pt(I, 'mw');
   X.whip(tL3, { dx: -150 });
@@ -72,34 +73,28 @@ export default function spec() {
   X.shot(IN, tAnd5, tL6, { label: '12 home 30 min later, 13 sick', so: { clockJump: tAnd5 + 0.45, sick: tSick }, cam: X.KC(tAnd5, [[tAnd5, pn.hx - 0.8 * pn.r, pn.hy + 1.5 * pn.r, zN * 0.96], [tSick, pn.hx - 0.75 * pn.r, pn.hy + 1.45 * pn.r, zN * 1.0], [tSick + 0.7, pn.hx - 0.1 * pn.r, pn.hy + 0.9 * pn.r, zN * 1.35], [tL6, pn.hx - 0.1 * pn.r, pn.hy + 0.85 * pn.r, zN * 1.4]]),
     people: [X.who('me', pn, [[tAnd5 - 0.4, 'bellyClutch', { at: 0.1, rock: 1 }]], { clipBelow: pt(IN, 'islandBack')[1] - 4 })], fore: [layer(IN, 'island'), (g, tl, v, t) => { if (t < tSick + 0.2) return; for (let i = 0; i < 2; i++) { const q = ((t - tSick) * 0.9 + i * 0.5) % 1, x = pn.hx + (i ? -1.15 : 1.1) * pn.r, y = pn.hy - 0.5 * pn.r + q * 0.9 * pn.r; g.fillStyle = `rgba(160,225,255,${0.95 * (1 - q)})`; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 22); g.quadraticCurveTo(x + 13, y, x, y + 11); g.quadraticCurveTo(x - 13, y, x, y - 22); g.fill(); g.stroke(); } }] });
   // ---------- 14-15. his head pounds (both hands at the temples, red throb rings), then he throws up over the bucket for hours (the wall clock spins) ----------
-  const A = 'bed_teen_a_dark', seat = X.proj(A, [-0.3, 0.54, -1.08]), SBo = { seated: 1, gagAt: tAnd6 - tL6 + 0.4 }, pa = X.place(A, seat, WHO, 'sickBed', SBo, 0.25, 1, { by: 'hip' }), zA = X.headZ(pa, 400), chA = pt(A, 'chestTop'), ckA = X.proj(A, [-0.98, 1.86, -2.18]);
+  const A = 'bed_teen_a_dark', seat = X.proj(A, [-0.3, 0.54, -1.08]), SBo = { seated: 1, gagAt: tAnd6 - tL6 + 0.4 }, pa = X.place(A, seat, WHO, 'sickBed', SBo, 0.25, 1, { by: 'hip' }), zA = X.headZ(pa, 400), chA = pt(A, 'chestTop'), ckA = X.proj(A, [-0.3, 1.95, -2.18]);
   X.whip(tL6, { dx: 150 });
-  X.shot(A, tL6, tL7, { label: '14 his head pounds, 15 throws up for hours', so: { spin: tAnd6 + 0.2 }, cam: X.KC(tL6, [[tL6, pa.hx + 30, pa.hy + 0.9 * pa.r, zA * 1.0], [tAnd6, pa.hx + 20, pa.hy + 0.95 * pa.r, zA * 1.05], [tAnd6 + 0.6, (pa.hx + ckA[0]) / 2 + 40, (pa.hy + ckA[1]) / 2 + 1.6 * pa.r, zA * 0.82], [tL7, (pa.hx + ckA[0]) / 2 + 40, (pa.hy + ckA[1]) / 2 + 1.55 * pa.r, zA * 0.86]]),
+  X.shot(A, tL6, tL7, { label: '14 his head pounds, 15 throws up for hours', so: { spin: tAnd6 + 0.2 }, cam: X.KC(tL6, [[tL6, pa.hx + 30, pa.hy + 0.9 * pa.r, zA * 1.0], [tAnd6, pa.hx + 20, pa.hy + 0.95 * pa.r, zA * 1.05], [tAnd6 + 0.6, pa.hx + 20, (pa.hy + ckA[1]) / 2 + 1.4 * pa.r, zA * 0.84], [tL7, pa.hx + 20, (pa.hy + ckA[1]) / 2 + 1.35 * pa.r, zA * 0.88]]),
     people: [X.who('me', pa, [[tL6 - 0.2, 'sickBed', { ...SBo, gagAt: SBo.gagAt + 0.2 }]], { clipBelow: chA[1] })], fore: [layer(A, 'mid'), (g, tl, v, t) => { glow(g, chA[0] + 0.5 * pa.r, chA[1] + 1.4 * pa.r, 4 * pa.r, 'rgba(255,170,100,0.55)', 0.6); B1.bucket(g, chA[0] + 0.6 * pa.r, chA[1] + 6, pa.r / 150 * 1.6); if (t < tAnd6 + 0.2) B1.throbRings(g, pa.hx, pa.hy, pa.r, t); }] });
   // ---------- 16-18. after midnight he falls asleep (the phone 12:41), but the poison is still attacking his liver: the X-ray wipe over him in bed, push to the liver ----------
-  const BD = 'bed_teen_b_dark', BL = 'bed_teen_b', pl = X.place(BD, 'lieHead', WHO, 'sleepHead', {}, 0.25, 1), zL = X.headZ(pl, 400), chL = pt(BD, 'lieChest'), phL = X.proj(BD, [-1.0, 0.7, -1.02]), sPL = phL[2] * 0.15 / 250;
+  const BD = 'bed_teen_b_dark', pl = X.place(BD, 'lieHead', WHO, 'sleepHead', {}, 0.25, 1), chL = pt(BD, 'lieChest'), phL = X.proj(BD, [-1.0, 0.7, -1.02]);
   const Hl = [pl.hx, pl.hy], axis = Math.atan2(chL[1] - pl.hy, chL[0] - pl.hx), liver = [pl.hx + cos(axis) * 3.6 * pl.r + sin(axis) * 0.2 * pl.r, pl.hy + sin(axis) * 3.6 * pl.r - cos(axis) * 0.2 * pl.r];
   X.whip(tL7, { dx: 150 });
-  X.shot(BD, tL7, tL8, { label: `16 asleep, 17-18 [cutaway ${tBut7.toFixed(2)}-${tL8.toFixed(2)}] the poison at his liver`, cam: X.KC(tL7, [[tL7, pl.hx + 1.4 * pl.r, pl.hy + 0.8 * pl.r, zL * 1.0], [tBut7, pl.hx + 1.6 * pl.r, pl.hy + 0.9 * pl.r, zL * 1.05], [tBut7 + 0.5, (pl.hx + liver[0]) / 2, (pl.hy + liver[1]) / 2 + 40, zL * 0.92], [tLiver, liver[0], liver[1], 1.9], [tL8, liver[0] + 10, liver[1] + 10, 2.05]]),
+  X.shot(BD, tL7, tL8, { label: `16 asleep, 17-18 [cutaway ${tBut7.toFixed(2)}-${tL8.toFixed(2)}] the poison at his liver`, cam: X.KC(tL7, [[tL7, pl.hx + 1.0 * pl.r, pl.hy + 0.8 * pl.r, zL * 1.0], [tBut7, pl.hx + 1.1 * pl.r, pl.hy + 0.9 * pl.r, zL * 1.02], [tLiver - 0.35, (pl.hx + liver[0]) / 2 + 0.3 * pl.r, (pl.hy + liver[1]) / 2 + 40, zL * 0.86], [tLiver, liver[0], liver[1], 1.9], [tL8, liver[0] + 10, liver[1] + 10, 2.05]]),
     people: [{ ...X.who('me', pl, [[tL7 - 0.5, 'sleepHead', { at: w(7, 'asleep') - tL7 + 0.6 }]], { clipBelow: pl.hy + pl.r * 0.95 }), front: true }],
     fore: [layer(BD, 'blanket'), phoneFore(phL, sPL, () => 'night'), (g, tl, v, t) => B1.liverXray(g, Hl, chL, pl.r, ss((t - tBut7) / 0.5), t, { flow: ss((t - tBut7 - 0.3) / 0.4), hurt: ss((t - tLiver) / 0.8) })] });
-  // ---------- 19. the next morning (HARD cut, sunlight): asleep, the phone alarm buzzing beside him ----------
-  const pm = X.place(BL, 'lieHead', WHO, 'sleepHead', {}, 0.25, 1), phM = X.proj(BL, [-1.0, 0.7, -1.02]);
-  X.shot(BL, tL8, tHis8, { label: '19 the next morning (hard cut)', so: { sun: 1 }, cam: X.KC(tL8, [[tL8, pm.hx + 1.2 * pm.r, pm.hy + 0.9 * pm.r, zL * 0.95], [tHis8, pm.hx + 1.1 * pm.r, pm.hy + 0.85 * pm.r, zL * 1.0]]),
-    people: [{ ...X.who('me', pm, [[tL8 - 3, 'sleepHead', { at: 0 }]], { clipBelow: pm.hy + pm.r * 0.95 }), front: true }], fore: [layer(BL, 'blanket'), phoneFore(phM, sPL, () => 'alarm')] });
-  // ---------- 20. his parents can't wake him up: mom + dad at the door behind the footboard, worried; mom calls him (sound arcs) ----------
-  const mom = X.place(D, 'momHead', 'momP', 'calmWatch', {}, 0.25, 1), dad = X.place(D, 'dadHead', 'dadP', 'calmWatch', {}, 0.25, -1), zD = X.headZ(mom, 320), ftD = pt(D, 'footTop')[1];
+  // ---------- 19-20. the next morning (HARD cut to sunlight): his bed from behind the headboard, the parents at the door; push to their worried faces, mom calls ----------
+  const D = 'bed_door', mom = X.place(D, 'momHead', 'momP', 'calmWatch', {}, 0.25, 1), dad = X.place(D, 'dadHead', 'dadP', 'calmWatch', {}, 0.25, -1), zD = X.headZ(mom, 320), ftD = pt(D, 'footTop')[1], cxD = (mom.hx + dad.hx) / 2;
   const calls = (p) => (g, tl, v, t) => { const r = p.r, x = p.hx + p.f * 0.95 * r, y = p.hy + 0.25 * r; g.save(); g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const u = (t * 1.5 + i / 3) % 1; g.strokeStyle = `rgba(255,236,150,${0.9 * (1 - u)})`; g.lineWidth = 9; g.beginPath(); g.arc(x, y, (0.25 + 0.75 * u) * r, p.f > 0 ? -0.7 : PI - 0.7, p.f > 0 ? 0.7 : PI + 0.7); g.stroke(); } g.restore(); };
-  X.whip(tHis8, { dx: -150 });
-  X.shot(D, tHis8, tL9, { label: '20 his parents cannot wake him', so: { sun: 1 }, cam: X.KC(tHis8, [[tHis8, (mom.hx + dad.hx) / 2, (mom.hy + dad.hy) / 2 + 1.2 * mom.r, zD * 0.97], [tL9, (mom.hx + dad.hx) / 2, (mom.hy + dad.hy) / 2 + 1.15 * mom.r, zD * 1.04]]),
-    people: [X.who('mom', mom, [[tHis8 - 2, 'calmWatch', { talk: 1, ex: 'worried', ph: 0.2 }]], { clipBelow: ftD }), X.who('dad', dad, [[tHis8 - 2, 'calmWatch', { ex: 'scared', ph: 0.7 }]], { clipBelow: ftD })], fore: [layer(D, 'foot'), calls(mom)] });
+  X.shot(D, tL8, tL9, { label: '19 the next morning (hard cut), 20 his parents cannot wake him', so: { sun: 1 }, cam: X.KC(tL8, [[tL8, cxD - 60, ftD + 120, 1.0], [tHis8 - 0.15, cxD - 50, ftD + 60, 1.08], [tHis8 + 0.35, cxD, (mom.hy + dad.hy) / 2 + 1.2 * mom.r, zD * 0.97], [tL9, cxD, (mom.hy + dad.hy) / 2 + 1.15 * mom.r, zD * 1.04]]),
+    people: [X.who('mom', mom, [[tL8 - 2, 'calmWatch', { talk: 1, ex: 'worried', ph: 0.2 }]], { clipBelow: ftD }), X.who('dad', dad, [[tL8 - 2, 'calmWatch', { ex: 'scared', ph: 0.7 }]], { clipBelow: ftD })], fore: [layer(D, 'foot'), (g, tl, v, t) => { if (t >= tHis8) calls(mom)(g, tl, v, t); }] });
   // ---------- 21-22. leftovers get two hours: the bowl by the fridge, a 2 HOURS ring sweeps; then out of the fridge... into it: the X-ray shelf fills ----------
   const EN = 'kitchen2_e_night', fA2 = X.proj(EN, [0.62, 1.8, -1.91]), fB2 = X.proj(EN, [1.38, 0.12, -1.91]), FR2 = [fA2[0], fA2[1], fB2[0], fB2[1]], bE = X.proj(EN, [0.25, 0.95, -2.12]), sE = bE[2] / 1000;
   X.whip(tL9, { dx: 150 });
   X.shot(EN, tL9, tNot9, { label: `21 two hours, 22 [cutaway ${tOut9.toFixed(2)}-${tNot9.toFixed(2)}] into the fridge`, cam: X.KC(tL9, [[tL9, bE[0] + 120, bE[1] - 200, 1.25], [tOut9, bE[0] + 160, bE[1] - 230, 1.32], [tOut9 + 0.4, (FR2[0] + FR2[2]) / 2 - 40, (FR2[1] + FR2[3]) / 2 - 80, 1.08], [tNot9, (FR2[0] + FR2[2]) / 2 - 30, (FR2[1] + FR2[3]) / 2 - 90, 1.14]]),
     fore: [layer(EN, 'mid'), layer(EN, 'island'), (g, tl, v, t) => { if (t < tOut9 + 0.25) { B1.pastaBowl(g, bE[0], bE[1], sE * 0.62, t, { steam: 0.4 }); B1.timerRing(g, bE[0], bE[1] + 10 * sE, 190 * sE, ss((t - tL9 - 0.1) / 1.0), '2 HOURS', t); }
       B1.fridgeXray(g, FR2, ss((t - tOut9) / 0.35), t, { empty: true, fill: ss((t - tOut9 - 0.25) / 0.5) }); }] });
-  X.key(tOut9 + 0.4, tNot9, 'fridge', () => FR2);
   // ---------- 23. THE TWIST: not a five-day free trial (music stops + low hit + push) ----------
   X.board(B1.trialBoard, tNot9, END, { label: '23 twist: not a free trial', diagram: false, cam: X.KC(tNot9, [[tNot9, 540, 900, 1.0], [END, 560, 860, 1.12]], false) });
   // ---------- plates: the live details ----------
@@ -118,7 +113,7 @@ export default function spec() {
   regPlate(D, (g, tl, v, so, t) => { const q = X.proj(D, [0.55, 1.6, -2.2]); glow(g, q[0], q[1], 700, 'rgba(255,226,160,0.5)', 0.55); });
   regPlate(EN, (g, tl, v, so, t) => { const q = X.proj(EN, [1.0, 1.0, -1.9]); glow(g, q[0], q[1], 500, 'rgba(150,220,255,0.35)', 0.4 + 0.05 * sin(t * 2)); });
   // ---------- captions + sound ----------
-  X.caps({ em: ['five-day-old', 'never', "here's", 'kitchen', 'fridge', 'microwave', 'germs', 'poison', 'destroy', 'sports', 'thirty', 'sick', 'pounds', 'hours', 'midnight', 'liver', 'morning', 'parents', 'two', 'free'], yAt: (t) => ((t >= tWhy + 0.1 && t < tK) || t >= tNot9 ? 300 : 1400) });
+  X.caps({ em: ['five-day-old', 'never', "here's", 'kitchen', 'fridge', 'microwave', 'germs', 'poison', 'destroy', 'sports', 'thirty', 'sick', 'pounds', 'hours', 'midnight', 'liver', 'morning', 'parents', 'two', 'free'], yAt: (t) => (t >= tNot9 ? 300 : 1400) });
   X.sf(0.05, 'chew', -16); X.sf(0.9, 'chew', -18); X.sf(tBed - 0.1, 'whoosh', -12); X.sf(tBed + 0.1, 'alarm', -20); X.sf(tWhy, 'rewind', -14); X.sf(tK - 0.1, 'whoosh', -11); X.sf(tK + 0.3, 'tick', -18); X.sf(tK + 0.9, 'tick', -18);
   X.sf(tNot - 0.1, 'whoosh', -12); X.sf(tNot + 0.15, 'scan', -18); X.sf(tL3 - 0.1, 'whoosh', -12); X.sf(tL3 + 0.4, 'beep', -20); X.sf(tMw - 0.1, 'whoosh', -10); X.sf(tMw + 0.2, 'sizzle', -18); X.sf(tMw + 1.1, 'pop', -16); X.sf(tMw + 1.4, 'pop', -18);
   X.sf(tL4 + 0.5, 'lowhit', -16); X.sf(tAnd4, 'whoosh', -12); X.sf(tAnd4 + 0.5, 'chew', -18); X.sf(tL5 - 0.1, 'whoosh', -12); X.sf(tL5 - 0.3 + 0.915, 'thump', -10); X.sf(tAnd5 - 0.1, 'whoosh', -12); X.sf(tAnd5 + 0.45, 'beep', -20);

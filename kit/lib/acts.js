@@ -158,7 +158,7 @@ CAST.pastaKid = { ...CAST.you, top: '#D6336C', kind: 'hoodie', pants: '#2F3A5A',
 CAST.momP = { ...CAST.maya, top: '#F28CA8', kind: 'sweater', pants: '#5A4A7A', hair: 'wavy', hairCol: '#2A1A14', s: 0.96 };     // s201 parents (calm, worried)
 CAST.dadP = { ...CAST.you, top: '#3A6AC8', kind: 'shirt', pants: '#3A3F4A', shoe: '#5A3A22', sole: '#3A2A1E', s: 1.02, tash: 1 };
 // a fork with a twirl of old pasta (s201 eat {prop: 'forkPasta'})
-addProp('forkPasta', 7, 'w', { rot: -PI / 2, use: [6.5, 0], band: 2, draw(g) { g.lineCap = 'round'; g.strokeStyle = '#120e18'; g.lineWidth = 1.6; g.beginPath(); g.moveTo(-9, 0); g.lineTo(4, 0); g.stroke(); g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.9; g.stroke();
+addProp('forkPasta', 7, 'w', { rot: -2.3, use: [5, 0], band: 2, draw(g) { g.lineCap = 'round'; g.strokeStyle = '#120e18'; g.lineWidth = 1.6; g.beginPath(); g.moveTo(-9, 0); g.lineTo(4, 0); g.stroke(); g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.9; g.stroke();
   for (const d of [-0.9, 0, 0.9]) { g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.4; g.beginPath(); g.moveTo(4, d * 0.6); g.lineTo(7.4, d); g.stroke(); }
   g.fillStyle = '#C9873A'; g.beginPath(); g.ellipse(6.6, 0, 2.4, 2.0, 0, 0, 7); g.fill(); g.lineWidth = 0.4; g.strokeStyle = '#120e18'; g.stroke(); g.strokeStyle = '#E8B860'; g.lineWidth = 0.35; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(6.6, 0, 0.6 + i * 0.55, 0.4 + i, 4 + i); g.stroke(); }
   g.fillStyle = '#C8402A'; g.beginPath(); g.arc(6.0, -0.8, 0.8, 0, 7); g.fill(); g.fillStyle = 'rgba(150,190,130,0.9)'; g.beginPath(); g.arc(7.4, 0.9, 0.55, 0, 7); g.arc(5.6, 1.2, 0.4, 0, 7); g.fill(); } });
