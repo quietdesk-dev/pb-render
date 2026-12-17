@@ -39,8 +39,11 @@ export function halligan(g, H, a, L) { g.save(); g.translate(H[0], H[1]); g.rota
   g.fillStyle = INK; g.beginPath(); g.moveTo(L * 0.95, -L * 0.13); g.lineTo(L * 1.12, -L * 0.02); g.lineTo(L * 0.95, L * 0.1); g.fill(); g.fillStyle = '#E8302A'; rr(g, -L * 0.25, -L * 0.05, L * 0.3, L * 0.1, L * 0.03); g.fill(); g.restore(); }
 export function iceBag(g, x, y, s, rot = 0) { g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.fillStyle = INK; rr(g, -78, -52, 156, 104, 30); g.fill(); g.fillStyle = '#7FD0FF'; rr(g, -70, -44, 140, 88, 24); g.fill();
   g.fillStyle = 'rgba(255,255,255,0.75)'; for (let i = 0; i < 6; i++) { rr(g, -50 + (i % 3) * 36, -26 + Math.floor(i / 3) * 30, 26, 22, 5); g.fill(); } g.fillStyle = '#2A6AD8'; g.fillRect(-70, -8, 140, 10); g.restore(); }
-export function glove(g, x, y, s, rot = 0) { g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s); g.fillStyle = INK; rr(g, -40, -420, 80, 420, 30); g.fill(); g.fillStyle = '#5FB8A8'; rr(g, -32, -420, 64, 300, 24); g.fill();
-  g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 62, 54, 0, 0, 7); g.fill(); g.fillStyle = '#8AB8F0'; g.beginPath(); g.ellipse(0, 0, 54, 46, 0, 0, 7); g.fill(); g.fillStyle = '#B8D6FF'; g.beginPath(); g.ellipse(-14, -14, 20, 14, 0, 0, 7); g.fill(); g.restore(); }
+export function glove(g, x, y, s, rot = 0) { g.save(); g.translate(x, y); g.rotate(rot); g.scale(s, s);
+  g.fillStyle = INK; g.beginPath(); g.moveTo(-58, -330); g.lineTo(58, -330); g.lineTo(48, -70); g.lineTo(-48, -70); g.closePath(); g.fill(); g.fillStyle = '#5FB8A8'; g.beginPath(); g.moveTo(-50, -330); g.lineTo(50, -330); g.lineTo(41, -78); g.lineTo(-41, -78); g.closePath(); g.fill();
+  g.fillStyle = INK; rr(g, -56, -90, 112, 96, 36); g.fill(); for (let i = 0; i < 4; i++) { rr(g, -54 + i * 28, -10, 26, 64, 12); g.fill(); } g.fillStyle = '#8AB8F0'; rr(g, -48, -84, 96, 84, 30); g.fill();
+  for (let i = 0; i < 4; i++) { rr(g, -50 + i * 28, -6, 20, 56, 9); g.fill(); } g.fillStyle = INK; g.beginPath(); g.ellipse(62, -40, 22, 40, -0.5, 0, 7); g.fill(); g.fillStyle = '#8AB8F0'; g.beginPath(); g.ellipse(62, -40, 15, 33, -0.5, 0, 7); g.fill();
+  g.fillStyle = '#B8D6FF'; g.beginPath(); g.ellipse(-20, -60, 16, 10, 0, 0, 7); g.fill(); g.restore(); }
 // the EXTRA CRISPY bucket (fried chicken poking out, steam)
 export function bucket(g, x, y, s, u) { g.save(); g.translate(x, y); g.scale(s, s);
   for (let i = 0; i < 4; i++) { const bx = -75 + i * 50, by = -180 - 18 * (i % 2); g.fillStyle = INK; g.beginPath(); g.ellipse(bx, by, 48, 40, 0.3 * (i - 1.5), 0, 7); g.fill(); g.fillStyle = '#C8782A'; g.beginPath(); g.ellipse(bx, by, 42, 34, 0.3 * (i - 1.5), 0, 7); g.fill();
@@ -111,8 +114,13 @@ export function thermalBoard(g, u, o = {}) { const v = lerp(98.6, 104, ss((u - 0
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A0E5A'], [1, '#120630']]); g.fillRect(0, 0, 1080, 1920);
   // the seat + the wheel (cool blues) and him slumped (hot: white core, yellow, red edges)
   g.fillStyle = '#3A2AA0'; rr(g, 160, 520, 620, 1100, 120); g.fill(); g.strokeStyle = '#4A6AE0'; g.lineWidth = 40; g.beginPath(); g.ellipse(760, 1180, 230, 90, -0.2, 0, 7); g.stroke();
-  const body = (s, col) => { g.fillStyle = col; g.beginPath(); g.ellipse(430, 700, 160 * s, 175 * s, 0.3, 0, 7); g.fill(); g.beginPath(); g.ellipse(470, 1120, 230 * s, 330 * s, 0.12, 0, 7); g.fill(); g.beginPath(); g.ellipse(640, 1180, 210 * s, 60 * s, 0.3, 0, 7); g.fill(); };
-  const pulse = 1 + 0.02 * sin(u * 8); body(1.08 * pulse, '#E8202A'); body(0.92 * pulse, '#FF7A1A'); body(0.7 * pulse, '#FFD23A'); body(0.42 * pulse, '#FFFBE0');
+  // his silhouette: the head tipped onto the shoulder, wide shoulders, the arm hanging to the wheel, the lap (one path, drawn hot-to-core in shrinking copies)
+  const sil = (g2) => { g2.beginPath(); g2.ellipse(420, 600, 120, 140, 0.35, 0, 7); g2.moveTo(250, 840); g2.quadraticCurveTo(450, 740, 660, 820); g2.quadraticCurveTo(720, 900, 700, 1000); g2.lineTo(820, 1150); g2.quadraticCurveTo(840, 1215, 770, 1230); g2.lineTo(640, 1080);
+    g2.lineTo(640, 1380); g2.quadraticCurveTo(820, 1400, 860, 1500); g2.lineTo(860, 1590); g2.lineTo(230, 1590); g2.lineTo(240, 1380); g2.quadraticCurveTo(200, 1100, 250, 840); g2.closePath(); };
+  const body = (s, col) => { g.save(); g.translate(470, 1060); g.scale(s, s); g.translate(-470, -1060); g.fillStyle = col; sil(g); g.fill(); g.restore(); };
+  const pulse = 1 + 0.015 * sin(u * 8); body(1.06 * pulse, '#E8202A'); body(0.94 * pulse, '#FF7A1A'); body(0.78 * pulse, '#FFD23A'); body(0.55 * pulse, '#FFFBE0');
+  g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 8; for (const [x, y, dx, dy] of [[70, 300, 1, 1], [1010, 300, -1, 1], [70, 1540, 1, -1], [1010, 1540, -1, -1]]) { g.beginPath(); g.moveTo(x, y + dy * 90); g.lineTo(x, y); g.lineTo(x + dx * 90, y); g.stroke(); }
+  if (fr(u * 1.5) < 0.6) { g.fillStyle = '#FF3A3A'; g.beginPath(); g.arc(860, 120, 18, 0, 7); g.fill(); T(g, 'REC', 900, 122, 34, '#FFFFFF', { align: 'left' }); }
   g.strokeStyle = 'rgba(255,255,255,0.25)'; g.lineWidth = 2; for (let y = 0; y < 1920; y += 8) { g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }
   // the scale bar + body gauge
   g.fillStyle = lin(g, 0, 300, 0, 1500, [[0, '#FFFBE0'], [0.3, '#FFD23A'], [0.6, '#E8202A'], [1, '#3A2AA0']]); rr(g, 960, 300, 50, 1200, 20); g.fill();

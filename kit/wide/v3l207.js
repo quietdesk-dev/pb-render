@@ -12,7 +12,7 @@ const { sin, cos, max, min, PI, atan2, hypot } = Math;
 // the cast: the night-shift worker in a hi-vis jacket (lime pops on the tomato seats), flushed later, "extra crispy" at the end; the dog walker; the firefighter
 CAST.hero207 = { ...REAL_CAST.guyD, glasses: undefined, kind: 'jacket', top: '#C8F02A', inner: '#2A3A8A', pants: '#2A3A6A' };
 CAST.hot207 = { ...CAST.hero207, skin: '#F2A088' };
-CAST.crisp207 = { ...CAST.hero207, skin: '#B8642E' };
+CAST.crisp207 = { ...CAST.hero207, skin: '#A84E22' };
 CAST.mom207 = { ...REAL_CAST.girlA };
 CAST.fire207 = { ...REAL_CAST.guyE, kind: 'jacket', top: '#D8A02A', inner: '#2A2A30', pants: '#C8922A' };
 const exAt = (list, t, def) => { let e = def; for (const [t0, x] of list || []) if (t >= t0) e = x; return e; };
@@ -20,8 +20,9 @@ const exAt = (list, t, def) => { let e = def; for (const [t0, x] of list || []) 
 ACTIONS.slump207 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), d = (o.drop ?? 0.2) * ss((t - (o.dropAt ?? -9)) / 0.6); P.head += d; P.lean += 0.04 * d / 0.2; P.ex = exAt(o.exAt, t, o.ex || 'asleep'); P.mouth = o.mouth ?? 0.12; return P; };
 // the firefighter: both fists raise the bar overhead, then swing it down at o.at (the glass)
 ACTIONS.smash207 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'determined' }), at = o.at ?? 0.8, S = shoulderOf(P), up = ss((t - at + 0.6) / 0.35), dn = ss((t - at + 0.1) / 0.1);
-  const rest = [S[0] + 24, S[1] + 52], hi = [S[0] + 8, S[1] - 54], lo = [S[0] + 46, S[1] + 40], h = [lerp(lerp(rest[0], hi[0], up), lo[0], dn), lerp(lerp(rest[1], hi[1], up), lo[1], dn)];
-  reach(P, 'F', h, 1.0); reach(P, 'B', [h[0] - 6, h[1] + 12], 1.0); P.hF = P.hB = 'fist'; P.lean += 0.1 * dn - 0.04 * up * (1 - dn); P.ex = 'determined'; return P; };
+  // the fists swing on an arc AROUND the shoulder (arm kept long: no elbow flip): down-forward 65 deg -> forward-up -20 deg -> down onto the glass 45 deg
+  const a = (lerp(lerp(65, -20, up), 45, dn)) * PI / 180, R = 56; reach(P, 'F', [S[0] + R * cos(a), S[1] + R * sin(a)], 1.0); reach(P, 'B', [S[0] + (R - 8) * cos(a + 0.12), S[1] + (R - 8) * sin(a + 0.12)], 1.0);
+  P.hF = P.hB = 'fist'; P.lean += 0.08 * dn; P.ex = 'determined'; return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SEATS = {};
   const rider = (ang, who, f, o) => { const q = carRider(X, ang, who, f, 'slump207', o, 'dHip'); (SEATS[ang] = SEATS[ang] || []).push(carSeat(X, q)); return q; };
@@ -36,31 +37,29 @@ export default function spec() {
   const D = 'car_d_lot', d1 = rider(D, 'hot207', -1, { ex: 'asleep', drop: 0.16, dropAt: -9 }), pD = d1.p, zD = X.headZ(pD, 420);
   X.shot(D, 0, tSun, { label: '1 baked by the sun (asleep in the car)', so: { sun: 1 }, cam: X.KC(0, [[0, pD.hx, pD.hy + 0.25 * pD.r, zD * 0.97], [tSun, pD.hx, pD.hy + 0.15 * pD.r, zD * 1.05]]),
     people: [who('me', d1, -2)], fore: [layer(D, 'dash'), (g, tl, v, t) => { B7.haze(g, pD.hx, pD.hy + 6 * pD.r, 9 * pD.r, 3 * pD.r, t, 1); sweatDrops(g, pD.hx, pD.hy, pD.rh, t, 3); B7.flush(g, pD.hx, pD.hy, pD.rh, 0.5); }] });
-  // ---------- V2 [board] in his car: the sedan in the sunny lot, an egg frying on the hood ----------
-  X.whip(tSun, { zoom: 0.16 });
-  X.board(B7.eggBoard, tSun, tHere, { label: '2 board: the car bakes (egg on the hood)', bg: '#FF9A3A', cam: X.KC(tSun, [[tSun, 540, 960, 1.0], [tHere, 560, 980, 1.08]], false) });
+  // ---------- V2 in his car: pull back to the wide through the windshield, the sun on the glass, heat haze rolling off the hood ----------
+  const WW = 'car_w_lot', w2 = rider(WW, 'hot207', -1, { ex: 'asleep', drop: 0.18 }), p2 = w2.p, z2 = X.headZ(p2, 250);
+  X.whip(tSun, { zoom: -0.14 });
+  X.shot(WW, tSun, tHere, { label: '2 in his car (the wide, heat haze)', so: { sun: 1 }, cam: X.KC(tSun, [[tSun, 810, p2.hy - 50 / z2, z2 * 1.03], [tHere, 810, p2.hy - 60 / z2, z2 * 0.98]]), people: [who('me', w2, -2)],
+    fore: [layer(WW, 'dash'), (g, tl, v, t) => { B7.haze(g, 810, p2.hy + 4.5 * p2.r, 18 * p2.r, 4 * p2.r, t * 1.3, 1); B7.flush(g, p2.hx, p2.hy, p2.rh, 0.5); }] });
   // ---------- V3 here's what happened, after a night shift: waist-up on the sidewalk, hi-vis jacket, a huge yawn ----------
-  const SC = 'street_c', p3 = standOn(X, SC, 'walk', 'hero207', 'yawn', { at: tAfter - tHere }, -1), z3 = X.headZ(p3, 450);
+  const SC = 'street_c', p3 = standOn(X, SC, 'walk', 'hero207', 'yawn', { at: tAfter - tHere }, -1), z3 = X.headZ(p3, 470);
   X.whip(tHere, { dx: 150 });
-  X.shot(SC, tHere, tHe, { label: '3 after a night shift (a huge yawn)', cam: X.KC(tHere, [[tHere, p3.hx + 0.2 * p3.r, p3.hy, z3 * 0.98], [tHe, p3.hx + 0.1 * p3.r, p3.hy - 0.1 * p3.r, z3 * 1.06]]),
+  X.shot(SC, tHere, tHe, { label: '3 after a night shift (a huge yawn)', cam: X.KC(tHere, [[tHere, p3.hx + 0.2 * p3.r, p3.hy - 100 / z3, z3 * 0.98], [tHe, p3.hx + 0.1 * p3.r, p3.hy - 110 / z3, z3 * 1.05]]),
     people: [X.who('me', p3, [[tHere, 'yawn', { at: tAfter - tHere }]])] });
-  // ---------- V4 he naps in a parking lot: the wide through the windshield, his head drops, eyes close ----------
-  const WW = 'car_w_lot', o4 = { exAt: [[0, 'tired'], [tNaps - tHe + 0.25, 'asleep']], dropAt: tNaps - tHe, drop: 0.18 }, w4 = rider(WW, 'hero207', -1, o4), p4 = w4.p, z4 = X.headZ(p4, 240);
+  // ---------- V4 he naps in a parking lot, windows up: the profile, he leans back, his head drops; the side glass rises behind him ----------
+  const SS = 'car_s_lot', o4 = { exAt: [[0, 'tired'], [tNaps - tHe + 0.3, 'asleep']], dropAt: tNaps - tHe, drop: 0.18 }, s4 = rider(SS, 'hero207', 1, o4), p5 = s4.p, z5 = X.headZ(p5, 400);
   X.whip(tHe, { dx: -150 });
-  X.shot(WW, tHe, tWin, { label: '4 he naps in the parking lot (wide)', so: { sun: 1 }, cam: X.KC(tHe, [[tHe, 810, p4.hy - 50 / z4, z4], [tWin, 810, p4.hy - 60 / z4, z4 * 1.04]]), people: [who('me', w4, tHe)], fore: [layer(WW, 'dash')] });
-  // ---------- V5 windows up: the profile, the side glass rises behind him ----------
-  const SS = 'car_s_lot', s5 = rider(SS, 'hero207', 1, { ex: 'asleep', drop: 0.18 }), p5 = s5.p, z5 = X.headZ(p5, 400);
-  X.whip(tWin, { dx: 150 });
-  X.shot(SS, tWin, tL3, { label: '5 windows up (the glass rises)', so: { glass: [tWin + 0.05, 0.7] }, cam: X.KC(tWin, [[tWin, p5.hx + 0.9 * p5.r, p5.hy + 1.5 * p5.r, z5 * 0.98], [tL3, p5.hx + 0.9 * p5.r, p5.hy + 1.45 * p5.r, z5 * 1.04]]),
-    people: [who('me', s5, tWin - 2)], fore: [layer(SS, 'console')] });
+  X.shot(SS, tHe, tL3, { label: '4 he naps in the lot, windows up (the glass rises)', so: { glass: [tWin + 0.05, 0.7] }, cam: X.KC(tHe, [[tHe, p5.hx + 0.9 * p5.r, p5.hy + 1.5 * p5.r, z5 * 0.98], [tL3, p5.hx + 0.9 * p5.r, p5.hy + 1.45 * p5.r, z5 * 1.06]]),
+    people: [who('me', s4, tHe)], fore: [layer(SS, 'console')] });
   // ---------- V6 [board] ninety-five outside: the bank sign over the lot ----------
   X.whip(tL3, { zoom: 0.16 });
   X.board(B7.signBoard, tL3, tTen, { label: '6 board: 95 F outside (bank sign)', bg: '#2E8AF0', o: { flipAt: tNine - tL3 - 0.1 }, cam: X.KC(tL3, [[tL3, 540, 960, 1.0], [tTen, 540, 920, 1.08]], false) });
   // ---------- V7 ten minutes later, over a hundred inside: asleep, then the push onto the dash thermometer 95 -> 114 ----------
-  const d7 = rider(D, 'hot207', -1, { ex: 'asleep', drop: 0.2 }), p7 = d7.p, th7 = [p7.hx - 2.7 * p7.r, pt(D, 'dashTopD')[1] - 1.05 * p7.r], s7 = p7.r / 210;
+  const d7 = rider(D, 'hot207', -1, { ex: 'asleep', drop: 0.2 }), p7 = d7.p, th7 = [p7.hx + 2.5 * p7.r, pt(D, 'dashTopD')[1] - 1.05 * p7.r], s7 = p7.r / 180, z7 = X.headZ(p7, 380);
   const v7 = (t) => lerp(95, 114, ss((t - tIts3) / (tHund3 + 0.35 - tIts3)));
   X.whip(tTen, { dx: -150 });
-  X.shot(D, tTen, tL4, { label: '7 ten minutes later: 114 inside (dash thermometer)', so: { sun: 1 }, cam: X.KC(tTen, [[tTen, p7.hx - 0.6 * p7.r, p7.hy + 0.4 * p7.r, zD * 0.98], [tIts3 - 0.05, p7.hx - 0.7 * p7.r, p7.hy + 0.5 * p7.r, zD * 1.02], [tIts3 + 0.4, (p7.hx + th7[0]) / 2, (p7.hy + th7[1]) / 2 + 0.2 * p7.r, zD * 1.32], [tL4, (p7.hx + th7[0]) / 2, (p7.hy + th7[1]) / 2 + 0.2 * p7.r, zD * 1.38]]),
+  X.shot(D, tTen, tL4, { label: '7 ten minutes later: 114 inside (dash thermometer)', so: { sun: 1 }, cam: X.KC(tTen, [[tTen, p7.hx + 0.9 * p7.r, p7.hy + 0.6 * p7.r, z7 * 0.98], [tIts3 - 0.05, p7.hx + 0.9 * p7.r, p7.hy + 0.6 * p7.r, z7 * 1.02], [tIts3 + 0.4, p7.hx + 1.3 * p7.r, p7.hy + 0.9 * p7.r, z7 * 1.22], [tL4, p7.hx + 1.3 * p7.r, p7.hy + 0.9 * p7.r, z7 * 1.26]]),
     people: [who('me', d7, tTen - 3)], fore: [layer(D, 'dash'), (g, tl, v, t) => { B7.dashThermo(g, th7[0], th7[1], s7, v7(t), t); sweatDrops(g, p7.hx, p7.hy, p7.rh, t, 4); B7.flush(g, p7.hx, p7.hy, p7.rh, 0.6); }] });
   X.key(tTen, tL4, 'thermometer', () => [th7[0] - 160 * s7, th7[1] - 100 * s7, th7[0] + 160 * s7, th7[1] + 100 * s7]);
   // ---------- V8 an hour later: the sedan at the curb from behind, a time-lapse sun arc, heat haze off the roof (insert, no person) ----------
@@ -110,29 +109,29 @@ export default function spec() {
       layer(SA, 'car'), (g, tl, v, t) => B7.shards(g, hit[0] + 1.6 * p16.r, hit[1] + 0.6 * p16.r, ss((t - tSmash) / 0.7), p16.r / 90)] });
   // ---------- V17 the ER packs him in ice: gloved hands drop ice packs on him ----------
   const ER = 'er_alt_a', pE = X.place(ER, [0, 0.93, -2.27], 'hot207', 'sleepHead', { at: 0 }, 0.25, 1), zE = X.headZ(pE, 400), hd0 = pt(ER, 'head'), off = [pE.hx - hd0[0], pE.hy - hd0[1]];
-  const packs = [[tPacks, -1.2, 1.1, -0.3], [tPacks + 0.18, -3.0, 2.0, 0.2], [tPacks + 0.36, -4.6, 2.6, -0.1], [tPacks - 0.5, 1.6, 0.9, 0.3]].map(([t0, dx, dy, rot]) => [t0, pE.hx + dx * pE.r, pE.hy + dy * pE.r, rot]);
+  const packs = [[tPacks, -1.0, 1.2, -0.3], [tPacks + 0.18, -2.0, 1.8, 0.2], [tPacks + 0.36, -2.9, 2.3, -0.1], [tPacks - 0.5, 1.3, 1.0, 0.3]].map(([t0, dx, dy, rot]) => [t0, pE.hx + dx * pE.r, pE.hy + dy * pE.r, rot]);
   X.whip(tAnd8, { dx: 150 });
-  X.shot(ER, tAnd8, tL9, { label: '17 the ER packs him in ice', cam: X.KC(tAnd8, [[tAnd8, pE.hx - 1.4 * pE.r, pE.hy + 1.4 * pE.r, zE * 0.82], [tL9, pE.hx - 1.5 * pE.r, pE.hy + 1.45 * pE.r, zE * 0.88]]),
+  X.shot(ER, tAnd8, tL9, { label: '17 the ER packs him in ice', cam: X.KC(tAnd8, [[tAnd8, pE.hx - 0.9 * pE.r, pE.hy + 1.4 * pE.r, zE * 0.84], [tL9, pE.hx - 1.0 * pE.r, pE.hy + 1.45 * pE.r, zE * 0.9]]),
     people: [{ ...X.who('me', pE, [[tAnd8 - 2, 'sleepHead', { at: 0 }]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }], fore: [layer(ER, 'blanket'), layer(ER, 'rails'), (g, tl, v, t) => {
       const s = pE.r / 120; for (const [t0, x, y, rot] of packs) { const k = ss((t - t0 + 0.3) / 0.3), back = ss((t - t0 - 0.05) / 0.3); if (k <= 0) continue; const yy = lerp(y - 9 * pE.r, y, k); B7.iceBag(g, x, yy, s, rot); if (back < 1) B7.glove(g, x + 0.15 * pE.r, lerp(yy, y - 9 * pE.r, back) - 0.5 * pE.r, s, 0.1); } B7.flush(g, pE.hx, pE.hy, pE.rh, 0.6 * (1 - ss((t - tPacks) / 1.5))); }] });
-  X.key(tAnd8, tL9, 'ice', () => [pE.hx - 5.6 * pE.r, pE.hy, pE.hx + 2.2 * pE.r, pE.hy + 3.4 * pE.r]);
+  X.key(tAnd8, tL9, 'ice', () => [pE.hx - 3.6 * pE.r, pE.hy + 0.5 * pE.r, pE.hx + 1.9 * pE.r, pE.hy + 2.9 * pE.r]);
   // ---------- V18 [board] his car turned into an oven ----------
   X.whip(tL9, { zoom: 0.18 });
   X.board(B7.ovenBoard, tL9, tThis, { label: '18 board: his car turned into an oven', bg: '#F2C230', o: { dingAt: tOven + 0.15 - tL9 }, cam: X.KC(tL9, [[tL9, 540, 960, 1.0], [tThis, 540, 980, 1.08]], false) });
   // ---------- V19 THE TWIST (hard cut, music stops, low hit): he came out extra crispy, behind the kitchen island with the bucket ----------
-  const I = 'kitchen2_i', pi = X.place(I, [-1.5, 1.45, -1.62], 'crisp207', 'proudNod', { at: 0.35 }, 0.25, 1), zI = X.headZ(pi, 420), clipI = pt(I, 'islandBack')[1] - 4, bk = [pi.hx - 2.3 * pi.r, clipI + 0.2 * pi.r];
+  const I = 'kitchen2_i', pi = X.place(I, [-1.5, 1.45, -1.62], 'crisp207', 'proudNod', { at: 0.35 }, 0.25, 1), zI = X.headZ(pi, 420), clipI = pt(I, 'islandBack')[1] - 4, bk = [pi.hx - 1.75 * pi.r, clipI + 0.25 * pi.r], sB = pi.r / 120;
   X.shot(I, tThis, END, { label: '19 twist: he came out extra crispy', cam: X.KC(tThis, [[tThis, pi.hx - 0.8 * pi.r, pi.hy + 1.6 * pi.r, zI * 0.96], [END, pi.hx - 0.8 * pi.r, pi.hy + 1.5 * pi.r, zI * 1.06]]),
-    people: [X.who('me', pi, [[tThis, 'proudNod', { at: 0.35 }]], { clipBelow: clipI })], fore: [layer(I, 'island'), (g, tl, v, t) => { B7.bucket(g, bk[0], bk[1], pi.r / 95, t); for (let i = 0; i < 2; i++) steamPuff(g, pi.hx + (i - 0.5) * 1.4 * pi.r, pi.hy - 1.1 * pi.r, 0.5 * pi.r, t + i * 0.6, 0.7); }] });
-  X.key(tThis, END, 'bucket', () => [bk[0] - 150 * pi.r / 95, bk[1] - 230 * pi.r / 95, bk[0] + 150 * pi.r / 95, bk[1] + 150 * pi.r / 95]);
+    people: [X.who('me', pi, [[tThis, 'proudNod', { at: 0.35 }]], { clipBelow: clipI })], fore: [layer(I, 'island'), (g, tl, v, t) => { B7.bucket(g, bk[0], bk[1], sB, t); for (let i = 0; i < 2; i++) steamPuff(g, pi.hx + (i - 0.5) * 1.4 * pi.r, pi.hy - 1.1 * pi.r, 0.5 * pi.r, t + i * 0.6, 0.7); }] });
+  X.key(tThis, END, 'bucket', () => [bk[0] - 150 * sB, bk[1] - 230 * sB, bk[0] + 150 * sB, bk[1] + 150 * sB]);
   // ---------- plates: the sun through the car glass, the rising side glass, the time-lapse sun arc; seats ----------
   const carLive = (ang) => (g, tl, v, so, t) => { (SEATS[ang] || []).forEach((f) => f()); if (so.sun) { const ws = quad(ang, 'windshield'); B7.sunGlare(g, ang === 'car_w_lot' ? 1250 : 1380, max(260, min(ws[0][1], ws[1][1]) + 120), 90, t, 0.9); } };
   regPlate(D, carLive(D)); regPlate(WW, carLive(WW));
   regPlate(SS, (g, tl, v, so, t) => { (SEATS[SS] || []).forEach((f) => f()); const gl = so.glass || [-9, 0.1]; B7.glassRise(g, quad(SS, 'windowD'), ss((t - gl[0]) / gl[1])); glow(g, 1300, 900, 500, 'rgba(255,240,190,0.8)', 0.35); });
-  regPlate(SW, (g, tl, v, so, t) => { const a = so.sunArc ? ss((t - so.sunArc[0]) / (so.sunArc[1] - so.sunArc[0])) : 0.5; B7.sunGlare(g, lerp(250, 1350, a), 520 - 260 * sin(a * PI), 80, t, 0.95); });
+  regPlate(SW, (g, tl, v, so, t) => { const a = so.sunArc ? ss((t - so.sunArc[0]) / (so.sunArc[1] - so.sunArc[0])) : 0.5; B7.sunGlare(g, lerp(250, 1250, a), 720 - 200 * sin(a * PI), 80, t, 0.95); });
   regPlate(SC); regPlate(SA); regPlate(ER, (g, tl, v, so, t) => { const l = X.proj(ER, [0.4, 1.9, -2.6]); glow(g, l[0], l[1], 600, 'rgba(255,226,170,0.45)', 0.5); }); regPlate(I);
   // ---------- captions + sound ----------
   X.caps({ em: ['baked', 'sun', "here's", 'night', 'naps', 'windows', 'outside', 'hundred', 'hour', 'thirty', 'soaked', 'wake', 'four', 'heatstroke', 'dog', 'spots', 'calls', 'smash', 'ice', 'oven', 'extra', 'crispy'],
-    yAt: (t) => (t >= tSun && t < tHere ? 900 : t >= tCalls && t < tL8 ? 300 : t >= tL9 && t < tThis ? 1720 : 1400) });
+    yAt: (t) => (t >= tCalls && t < tL8 ? 300 : t >= tL9 && t < tThis ? 1720 : t >= tThis ? 300 : 1400) });
   X.sf(0.05, 'sizzle', -18); X.sf(tSun - 0.1, 'whoosh', -12); X.sf(tSun + 0.15, 'sizzle', -10); X.sf(tHere - 0.1, 'whoosh', -10); X.sf(tHe - 0.1, 'whoosh', -12); X.sf(tWin - 0.1, 'whoosh', -12); X.sf(tWin + 0.1, 'tick', -16);
   X.sf(tL3 - 0.1, 'whoosh', -11); X.sf(tNine - 0.1, 'pop', -14); X.sf(tTen - 0.1, 'whoosh', -12); X.sf(tIts3 + 0.2, 'beep', -18); X.sf(tL4 - 0.1, 'whoosh', -12); X.sf(tL4 + 0.1, 'rewind', -16); X.sf(tIts4 - 0.1, 'whoosh', -10); X.sf(tThirty, 'sizzle', -12);
   X.sf(tL5 - 0.1, 'whoosh', -12); X.sf(tL5 + 0.3, 'heartbeat', -14); X.sf(tL6 - 0.1, 'whoosh', -10); X.sf(tL6 + 0.3, 'scan', -16); X.sf(tThats - 0.1, 'whoosh', -12); X.sf(tThats + 0.2, 'alarm', -18);
