@@ -28,8 +28,8 @@ export default function spec() {
   const tL6 = w(6, 'His') - 0.05, tBursts = w(6, 'bursts'), tLeaks = w(6, 'leaks'), tInto6 = w(6, 'into') - 0.04, tL7 = w(7, 'By') - 0.04, tL8 = L0(8), tDoc = w(8, 'doctors') - 0.04, tSurg = w(8, 'surgery') - 0.04;
   const tL9 = w(9, 'bladder') - 0.14, tTwo = w(9, 'two'), tGag = w(9, 'This') - 0.05;
   // ---------- V1 frame 0: him in the bathroom line at the back door (BATHROOM sign), red cup, squirming, sweating (yard_b_dusk) ----------
-  const YB = 'yard_b_dusk', hdY = 0.89, qPos = [[0.7, 2.62, 'q1'], [0.97, 2.42, 'q2'], [1.24, 2.2, 'q3']], doorP = pt(YB, 'door');
-  const pH = X.place(YB, [1.52, hdY, 1.97], 'pee', 'wait206', {}, 0.25, 1), zH = X.headZ(pH, 420);
+  const YB = 'yard_b_dusk', hdY = 0.89, qPos = [[0.72, 2.42, 'q2'], [1.0, 2.2, 'q3']], doorP = pt(YB, 'door');
+  const pH = X.place(YB, [1.3, hdY, 1.95], 'pee', 'wait206', {}, 0.25, 1), zH = X.headZ(pH, 420);
   const Q = qPos.map(([x, z, who], i) => ({ who, p: X.place(YB, [x, hdY, z], who, 'wait206', { ex: i === 1 ? 'tired' : 'pain' }, 0.25, 1) }));
   const lineFolk = (t0) => [...Q.map((q, i) => ({ ...X.who('q' + i, q.p, [[t0 - 1 - i * 0.3, 'wait206', { ex: i === 1 ? 'tired' : 'pain' }]]), yaw: 0.5 })), X.who('me', pH, [[t0 - 1, 'wait206', {}]])];
   const cyIn = (cy, z) => min(cy, 2880 - 960 / z - 220);   // keep the view inside the plate bottom (KC does not clamp y here: black bar in st3/st4)
