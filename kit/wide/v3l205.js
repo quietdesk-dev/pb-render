@@ -102,17 +102,17 @@ export default function spec() {
   const BD = 'bed_door', p13 = X.place(BD, 'dadHead', 'neckGuy', 'yell205', {}, 0.25, -1), z13 = X.headZ(p13, 400), ft = pt(BD, 'footTop')[1];
   X.whip(tYell, { dx: 150 });
   X.shot(BD, tYell, tBut6, { label: '13 he yells for help (the door, scrambled bubble)', cam: X.KC(tYell, [[tYell, p13.hx - 0.8 * p13.r, p13.hy + 1.6 * p13.r, z13 * 0.9], [tBut6, p13.hx - 0.9 * p13.r, p13.hy + 1.4 * p13.r, z13 * 1.0]]),
-    people: [{ ...X.who('me', p13, [[tYell - 1, 'yell205', {}]], { clipBelow: ft }), yaw: 0.1 }], fore: [layer(BD, 'foot'), (g, tl, v, t) => B5.bubble(g, p13.hx - 2.1 * p13.r, p13.hy - 2.2 * p13.r, p13.r / 120, (t - tYell - 0.15) / 0.3, t, p13.hx - 0.9 * p13.r, p13.hy + 0.2 * p13.r)] });
+    people: [{ ...X.who('me', p13, [[tYell - 1, 'yell205', {}]], { clipBelow: ft }), yaw: 0.1 }], fore: [layer(BD, 'foot'), (g, tl, v, t) => B5.bubble(g, p13.hx - 1.5 * p13.r, p13.hy - 2.3 * p13.r, p13.r / 130, (t - tYell - 0.15) / 0.3, t, p13.hx - 0.9 * p13.r, p13.hy + 0.2 * p13.r)] });
   // ---------- V14 but his words come out slurred: the roommate wakes in bed, confused; the scrambled bubble floats in over him (bed_teen_b) ----------
   const BT = 'bed_teen_b', p14 = X.place(BT, 'lieHead', 'roomie', 'bedHead', { exAt: [[0, 'asleep'], [0.55, 'shocked']] }, 0.25, 1), z14 = X.headZ(p14, 400);
   X.whip(tBut6, { dx: -150 });
   X.shot(BT, tBut6, tER, { label: '14 his words come out slurred (roommate wakes)', cam: X.KC(tBut6, [[tBut6, p14.hx + 1.4 * p14.r, p14.hy - 0.6 * p14.r, z14 * 0.86], [tER, p14.hx + 1.3 * p14.r, p14.hy - 0.5 * p14.r, z14 * 0.96]]),
-    people: [{ ...X.who('r', p14, [[tBut6 - 0.3, 'bedHead', { exAt: [[0, 'asleep'], [0.55, 'shocked']] }]], { clipBelow: p14.hy + p14.r * 0.95 }), front: true }], fore: [layer(BT, 'blanket'), (g, tl, v, t) => { const k = ss((t - tBut6) / 0.6); B5.bubble(g, p14.hx + lerp(4.6, 2.3, k) * p14.r, p14.hy - 2.4 * p14.r, p14.r / 120, (t - tBut6) / 0.3, t, p14.hx + 7 * p14.r, p14.hy - 1.0 * p14.r, 'HEBB... FFR HEBLP!!'); }] });
+    people: [{ ...X.who('r', p14, [[tBut6 - 0.3, 'bedHead', { exAt: [[0, 'asleep'], [0.55, 'shocked']] }]], { clipBelow: p14.hy + p14.r * 0.95 }), front: true }], fore: [layer(BT, 'blanket'), (g, tl, v, t) => { const k = ss((t - tBut6) / 0.6); B5.bubble(g, p14.hx + lerp(4.2, 1.9, k) * p14.r, p14.hy - 2.4 * p14.r, p14.r / 120, (t - tBut6) / 0.3, t, p14.hx + 7 * p14.r, p14.hy - 1.0 * p14.r, 'HEBB... FFR HEBLP!!'); }] });
   // ---------- V15 in the ER: the doctor behind his bed, the monitor racing (er_alt_b) ----------
   const EB = 'er_alt_b', pB = X.place(EB, [0, 0.93, -2.27], 'neckGuy', 'bedHead', { exAt: [[0, 'pain']] }, 0.25, 1), pD = X.place(EB, 'doc', 'erDoc', 'calmWatch', { ex: 'worried' }, 0.25, 1), zB = 900 / (abs(pB.hx - pD.hx) + 4 * pB.r), monB = pt(EB, 'monitor');
   X.whip(tER, { dx: 150 });
-  const zD = X.headZ(pD, 340);
-  X.shot(EB, tER, tScan, { label: '15 in the ER (doctor, monitor)', cam: X.KC(tER, [[tER, pD.hx + 1.1 * pD.r, pD.hy + 1.7 * pD.r, zD * 0.92], [tScan, pD.hx + 1.0 * pD.r, pD.hy + 1.5 * pD.r, zD * 1.04]]),
+  const zD = X.headZ(pD, 420);
+  X.shot(EB, tER, tScan, { label: '15 in the ER (doctor, monitor)', cam: X.KC(tER, [[tER, pD.hx + 1.1 * pD.r, pD.hy + (960 - 800) / zD, zD * 0.94], [tScan, pD.hx + 1.0 * pD.r, pD.hy + (960 - 820) / zD, zD * 1.04]]),
     people: [{ ...X.who('d', pD, [[tER - 1, 'calmWatch', { ex: 'worried' }]]), yaw: 0.6 }, { ...X.who('me', pB, [[tER - 1, 'bedHead', { exAt: [[0, 'pain']] }]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }], fore: [layer(EB, 'mid')] });
   // ---------- V16 [board] the scan finds the clot ----------
   X.whip(tScan, { zoom: 0.16 });
@@ -122,9 +122,9 @@ export default function spec() {
   X.shot(EA, tStroke, tStiff, { label: "17 he's having a stroke (his face)", cam: X.KC(tStroke, [[tStroke, pE.hx - 0.3 * pE.r, pE.hy + 0.8 * pE.r, zE * 1.02], [tStiff, pE.hx - 0.3 * pE.r, pE.hy + 0.75 * pE.r, zE * 1.12]]),
     people: [erWho(tStroke - 1, 'pain')], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V18 his neck was a little stiff: in his kitchen behind the island, rolling a stiff neck, a big pickle jar on the island (kitchen2_i) ----------
-  const KI = 'kitchen2_i', p18 = X.place(KI, 'islandHead', 'neckGuy', 'neckGrab', {}, 0.25, 1), z18 = X.headZ(p18, 420), iTop = pt(KI, 'islandTop')[1];
+  const KI = 'kitchen2_i', p18 = X.place(KI, 'islandHead', 'neckGuy', 'neckGrab', {}, 0.25, 1), z18 = X.headZ(p18, 360), iTop = pt(KI, 'islandTop')[1];
   X.whip(tStiff, { dx: -150 });
-  X.shot(KI, tStiff, tJar, { label: '18 his neck was a little stiff (kitchen, the jar)', cam: X.KC(tStiff, [[tStiff, p18.hx + 0.6 * p18.r, p18.hy + (960 - 860) / z18, z18 * 0.94], [tJar, p18.hx + 0.65 * p18.r, p18.hy + (960 - 880) / z18, z18 * 1.04]]),
+  X.shot(KI, tStiff, tJar, { label: '18 his neck was a little stiff (kitchen, the jar)', cam: X.KC(tStiff, [[tStiff, p18.hx + 0.6 * p18.r, p18.hy + (960 - 740) / z18, z18 * 0.97], [tJar, p18.hx + 0.65 * p18.r, p18.hy + (960 - 760) / z18, z18 * 1.04]]),
     people: [{ ...X.who('me', p18, [[tStiff - 0.6, 'neckGrab', {}]], { clipBelow: iTop }), yaw: 0.3 }], fore: [layer(KI, 'island'), (g, tl, v, t) => B5.jarProp(g, p18.hx + 1.9 * p18.r, iTop + 6, p18.r / 70, t)] });
   X.key(tStiff, tJar, 'jar', () => [p18.hx + 0.9 * p18.r, iTop - 3.4 * p18.r, p18.hx + 2.9 * p18.r, iTop + 0.3 * p18.r]);
   // ---------- V19 THE GAG (hard cut, music stops, low hit): he twisted it like a stuck pickle jar ----------
