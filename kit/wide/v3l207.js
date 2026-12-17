@@ -30,7 +30,7 @@ export default function spec() {
   const standAt = (ang, F, wh, act, o, f) => { const p = X.place(ang, [F[0], F[1] + 0.83, F[2]], wh, act, o, 0.25, f), ay = /^(walk|run)$/.test(act) ? p.y + 0.02 * p.r : X.jointAt(p, act, 0, o, 'AB')[1], dy = X.proj(ang, F)[1] - ay - 0.12 * p.r;
     p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };
   // word times (cloud take, exact)
-  const tSun = w(1, 'sun'), tHere = w(1, "Here's"), tAfter = w(2, 'After'), tHe = w(2, 'he'), tNaps = w(2, 'naps'), tWin = w(2, 'windows'), tL3 = L0(3), tNine = w(3, 'ninetyfive'), tTen = w(3, 'Ten'), tIts3 = w(3, "it's"), tHund3 = w(3, 'hundred');
+  const tSun = w(1, 'sun'), tHere = w(1, "Here's"), tAfter = w(2, 'After'), tHe = w(2, 'he'), tNaps = w(2, 'naps'), tWin = w(2, 'windows'), tL3 = L0(3), tNine = w(3, 'ninetyfive'), tTen = w(3, 'Ten'), tIts3 = w(3, "it's", 1), tHund3 = w(3, 'hundred');
   const tL4 = L0(4), tIts4 = w(4, "it's"), tThirty = w(4, 'thirty'), tL5 = L0(5), tWake = w(5, 'wake'), tL6 = L0(6), tThats = w(6, "That's"), tL7 = L0(7), tSpot0 = 20.5, tSpots = w(7, 'spots'), tCalls = w(7, 'calls'), tNum = w(7, 'nineoneone');
   const tL8 = L0(8), tSmash = w(8, 'smash'), tAnd8 = w(8, 'and'), tPacks = w(8, 'packs'), tL9 = L0(9), tOven = w(9, 'oven'), tThis = w(9, 'This'), tCrispy = w(9, 'crispy');
   // ---------- V1 frame 0: asleep at the wheel, the sun blasting in, heat waves off the dash, sweat (car_d_lot) ----------
