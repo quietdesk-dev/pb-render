@@ -33,7 +33,7 @@ export default function spec() {
   const C = 'sauna_c', c1 = seated(C, 'heroHip', 'hotGuy', 'calmWatch', { ex: 'pain' }), pC = c1.p, zC = X.headZ(pC, 420), rkC = pt(C, 'rocks');
   X.whip(tSauna, { dx: 150 });
   const blast = (t0, P, s) => (g, tl, v, t) => { const k = ss((t - t0) / 0.5); if (k <= 0) return; for (let i = 0; i < 3; i++) B4.steamPuff(g, lerp(P[0], s.hx + 1.8 * s.r, k * (0.35 + 0.15 * i)), lerp(P[1], s.hy + 3.9 * s.r, k * (0.35 + 0.15 * i)), (0.8 + 0.8 * k) * s.r, t + i * 0.4, 0.7 * k); glow(g, P[0], P[1], 4 * s.r, 'rgba(255,120,40,0.8)', 0.6 * k); };
-  X.shot(C, tSauna, tHere, { label: '2 almost got burned (steam blast)', cam: X.KC(tSauna, [[tSauna, pC.hx + 0.4 * pC.r, pC.hy + 1.6 * pC.r, zC * 0.9], [tBurn, pC.hx + 0.3 * pC.r, pC.hy + 1.3 * pC.r, zC * 0.96], [tBurn + 0.35, pC.hx + 0.1 * pC.r, pC.hy + 0.9 * pC.r, zC * 1.14], [tHere, pC.hx, pC.hy + 0.85 * pC.r, zC * 1.18]]),
+  X.shot(C, tSauna, tHere, { label: '2 almost got burned (steam blast)', so: { tmr: 373 }, cam: X.KC(tSauna, [[tSauna, pC.hx + 0.4 * pC.r, pC.hy + 1.6 * pC.r, zC * 0.9], [tBurn, pC.hx + 0.3 * pC.r, pC.hy + 1.3 * pC.r, zC * 0.96], [tBurn + 0.35, pC.hx + 0.1 * pC.r, pC.hy + 0.9 * pC.r, zC * 1.14], [tHere, pC.hx, pC.hy + 0.85 * pC.r, zC * 1.18]]),
     people: [who('me', c1, tSauna)], fore: [blast(tSauna + 0.3, rkC, pC), (g, tl, v, t) => B4.sweatDrops(g, pC.hx, pC.hy, pC.rh, t, 4)] });
   // ---------- V3 here's what happened, he enters a contest: at the sign-up counter (seen from behind it), the LAST MAN SITTING WINS poster behind ----------
   const SA = 'spa_a', pS = X.place(SA, 'custHead', 'coolGuy', 'proudNod', { at: w(2, 'contest') - tHere }, 0.25, 1), zS = X.headZ(pS, 420), clipS = pt(SA, 'counterFront')[1] - 4, clip = pt(SA, 'clip');
@@ -41,10 +41,10 @@ export default function spec() {
   X.shot(SA, tHere, tLast, { label: '3 he enters the contest (sign-up)', cam: X.KC(tHere, [[tHere, pS.hx + 0.4 * pS.r, pS.hy + 1.9 * pS.r, zS * 0.9], [tHere + 1.25, pS.hx + 0.3 * pS.r, pS.hy + 1.8 * pS.r, zS * 0.93], [tHere + 1.6, pS.hx + 0.1 * pS.r, pS.hy + 1.2 * pS.r, zS * 1.1], [tLast, pS.hx, pS.hy + 1.15 * pS.r, zS * 1.13]]),
     people: [{ ...X.who('me', pS, [[tHere, 'proudNod', { at: w(2, 'contest') - tHere }]], { clipBelow: clipS }), yaw: 0 }], fore: [layer(SA, 'counter'), (g, tl, v, t) => clipboard(g, clip, pS.r, t, ss((t - tHere - 0.3) / 1.2))] });
   // ---------- V4 last man sitting wins: the wide, three men on the top bench, the timer at 0:00 ----------
-  const W = 'sauna_w', wH = seated(W, 'heroHip', 'coolGuy', 'calmWatch', { ex: 'determined' }), wL = seated(W, 'lHip', 'rivalL', 'calmWatch', { ex: 'determined', ph: 0.4 }), wR = seated(W, 'rHip', 'rivalR', 'calmWatch', { ex: 'proud', ph: 0.8 }, -1), pW = wH.p, zW = X.headZ(pW, 235), cxW = (wL.p.hx + wR.p.hx) / 2;
+  const W = 'sauna_w', wH = seated(W, 'heroHip', 'coolGuy', 'calmWatch', { ex: 'determined' }), wL = seated(W, 'lHip', 'rivalL', 'calmWatch', { ex: 'determined', ph: 0.4 }), wR = seated(W, 'rHip', 'rivalR', 'calmWatch', { ex: 'proud', ph: 0.8 }, -1), pW = wH.p, zW = X.headZ(pW, 250), cxW = (pW.hx + wR.p.hx) / 2;
   X.whip(tLast, { dx: -150 });
   X.shot(W, tLast, tL3, { label: '4 last man sitting wins (the line-up)', so: { tmr: 0 }, cam: X.KC(tLast, [[tLast, cxW, pW.hy + 2.4 * pW.r, zW * 0.97], [tL3, cxW, pW.hy + 2.3 * pW.r, zW * 1.03]]),
-    people: [who('me', wH, tLast - 2, {}, 0), who('l', wL, tLast - 2), who('r', wR, tLast - 2)] });
+    people: [who('me', wH, tLast - 2, {}, 0), who('r', wR, tLast - 2)] });
   // ---------- V5 230 degrees: the judge behind the counter, the big dial by the sauna door swings to 230; every thirty seconds: his stopwatch ----------
   const SB = 'spa_b', jo = { at: tEvery - tL3 - 0.1 }, pJ = X.place(SB, 'judgeHead', 'judge', 'proudNod', jo, 0.25, -1), zJ = X.headZ(pJ, 400), clipJ = pt(SB, 'counterBack')[1] - 4, th2 = pt(SB, 'thermo2'), r2 = R_(SB, 'thermo2', 'thermo2R');
   const watchAt = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'CF');
@@ -62,7 +62,7 @@ export default function spec() {
   // ---------- V7 a hundred degrees hotter: the steam rolls over all three (from the stove side again, pulled wider) ----------
   const c7 = seated(C, 'heroHip', 'hotGuy', 'calmWatch', { ex: 'pain' }), c7L = seated(C, 'lHip', 'rivalL', 'calmWatch', { ex: 'pain', ph: 0.5 }, -1), p7 = c7.p;
   X.whip(tL4, { dx: 150 });
-  X.shot(C, tL4, tThan, { label: '7 a hundred degrees hotter (steam over them)', cam: X.KC(tL4, [[tL4, p7.hx - 0.6 * p7.r, p7.hy + 1.5 * p7.r, zC * 0.82], [tThan, p7.hx - 0.7 * p7.r, p7.hy + 1.4 * p7.r, zC * 0.88]]),
+  X.shot(C, tL4, tThan, { label: '7 a hundred degrees hotter (steam over him)', so: { tmr: 45 }, cam: X.KC(tL4, [[tL4, p7.hx - 0.6 * p7.r, p7.hy + 1.5 * p7.r, zC * 0.82], [tThan, p7.hx - 0.7 * p7.r, p7.hy + 1.4 * p7.r, zC * 0.88]]),
     people: [who('me', c7, tL4 - 1)], fore: [blast(tL4 - 0.6, rkC, p7), (g, tl, v, t) => B4.sweatDrops(g, p7.hx, p7.hy, p7.rh, t, 4)] });
   // ---------- V8 [board] than the hottest day on Earth: Death Valley, 134 F, then the mercury shoots to the sauna's 230 F ----------
   X.whip(tThan, { zoom: 0.16 });
