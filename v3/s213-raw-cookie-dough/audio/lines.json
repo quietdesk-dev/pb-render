@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s213_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a raw cookie and ended up in the hospital. Here's what happened.",
+  "file": "audio/s213_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s213_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Baking with his little sister, he eats half the dough.",
+  "file": "audio/s213_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s213_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everyone fears the raw eggs. But the germs are in the flour.",
+  "file": "audio/s213_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s213_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Three days later, in class, his stomach cramps hard.",
+  "file": "audio/s213_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s213_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, he's stuck in the bathroom for hours.",
+  "file": "audio/s213_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s213_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, he's barely peeing.",
+  "file": "audio/s213_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s213_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, a germ poison is wrecking his kidneys.",
+  "file": "audio/s213_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s213_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's hooked up to a machine that cleans his blood.",
+  "file": "audio/s213_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s213_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His sister baked the rest, and ate them next to his hospital bed.",
+  "file": "audio/s213_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

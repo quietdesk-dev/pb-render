@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s205_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy cracked his neck and ended up in the hospital. Here's why.",
+  "file": "audio/s205_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s205_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In traffic, he twists his stiff neck hard until it pops.",
+  "file": "audio/s205_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s205_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The twist tears a tiny artery to his brain, and a clot starts to grow.",
+  "file": "audio/s205_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s205_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten minutes later at home, his left side goes numb.",
+  "file": "audio/s205_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s205_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tries to stand, but falls sideways into the wall.",
+  "file": "audio/s205_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s205_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells for help, but his words come out slurred.",
+  "file": "audio/s205_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s205_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, the scan finds the clot. He's having a stroke.",
+  "file": "audio/s205_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s205_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His neck was a little stiff. He twisted it like a stuck pickle jar.",
+  "file": "audio/s205_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

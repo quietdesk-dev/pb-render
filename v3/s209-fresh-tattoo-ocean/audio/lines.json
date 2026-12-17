@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s209_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got a tattoo, and it almost killed him. Here's why.",
+  "file": "audio/s209_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s209_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The artist says: stay out of the water for two weeks.",
+  "file": "audio/s209_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s209_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Five days later, he runs straight into the warm ocean.",
+  "file": "audio/s209_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s209_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs in the salt water slip into the fresh tattoo.",
+  "file": "audio/s209_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s209_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, his whole leg swells up, red and hot.",
+  "file": "audio/s209_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s209_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, dark blisters creep up his leg, and he's shaking with fever.",
+  "file": "audio/s209_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s209_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, doctors find it: flesh-eating germs.",
+  "file": "audio/s209_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s209_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They rush him into surgery to cut out the dying skin.",
+  "file": "audio/s209_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s209_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His new tattoo said, \"No regrets.\"",
+  "file": "audio/s209_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

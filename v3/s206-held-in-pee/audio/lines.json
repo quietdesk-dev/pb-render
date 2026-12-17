@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s206_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy held in his pee so long, he almost died. Here's what happened.",
+  "file": "audio/s206_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s206_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a party, the bathroom line is huge, and he keeps drinking.",
+  "file": "audio/s206_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s206_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His bladder stretches like a water balloon, but the drinks numb the feeling.",
+  "file": "audio/s206_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s206_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At two a.m., he passes out on the couch.",
+  "file": "audio/s206_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s206_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he rolls off, belly-first onto the coffee table.",
+  "file": "audio/s206_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s206_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His bladder bursts, and pee leaks into his belly.",
+  "file": "audio/s206_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s206_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By morning, he's burning up with fever.",
+  "file": "audio/s206_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s206_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, doctors rush him into surgery.",
+  "file": "audio/s206_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s206_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A bladder holds about two cups. This guy turned his into a water tower.",
+  "file": "audio/s206_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

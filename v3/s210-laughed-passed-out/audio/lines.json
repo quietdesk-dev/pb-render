@@ -1,0 +1,112 @@
+[
+ {
+  "id": "s210_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy laughed so hard, he passed out. Here's what happened.",
+  "file": "audio/s210_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a diner, his buddy snorts soda out his nose.",
+  "file": "audio/s210_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He loses it and can't breathe.",
+  "file": "audio/s210_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every laugh squeezes his chest, so less blood reaches his heart.",
+  "file": "audio/s210_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten seconds in, his face goes white.",
+  "file": "audio/s210_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His eyes roll back, and he falls face-first into his pancakes.",
+  "file": "audio/s210_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friends think he's joking and laugh even harder.",
+  "file": "audio/s210_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hits his head on the floor, and an ambulance rushes him to the ER.",
+  "file": "audio/s210_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says: avoid anything too funny.",
+  "file": "audio/s210_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s210_010",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So now he only listens to his dad's jokes.",
+  "file": "audio/s210_010_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
