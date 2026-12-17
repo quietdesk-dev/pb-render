@@ -23,6 +23,7 @@ jobs:
       STUBS: ${{ inputs.stubs }}
       MODE: ${{ inputs.mode }}
       SECTIONS: ${{ inputs.sections }}
+      WORDS: ${{ inputs.words }}
       ONNX_SHA: 7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5
       VOICES_SHA: bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d
     steps:
@@ -81,7 +82,7 @@ jobs:
             case "$s" in *[!A-Za-z0-9._-]*|"") echo "::error::bad stub name $s"; fail=1; continue;; esac
             [ -f "v3/$s/audio/lines.json" ] || { echo "::error::missing v3/$s/audio/lines.json"; fail=1; continue; }
             mkdir -p "out/$s/audio"; cp "v3/$s/audio/lines.json" "out/$s/audio/"
-            M=~/kokoro-dur; [ "${{ inputs.words }}" = off ] && M=~/kokoro
+            M=~/kokoro-dur; [ "$WORDS" = off ] && M=~/kokoro
             python -X utf8 -I voice/kv3cloud.py "$M" "out/$s" "$MODE" "$SECTIONS" 2>&1 | tee "out/$s/voice.log"
             rc=${PIPESTATUS[0]}
             [ "$rc" = 0 ] || { echo "::error::$s failed ($rc)"; fail=1; }
