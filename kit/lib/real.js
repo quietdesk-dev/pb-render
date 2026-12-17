@@ -64,8 +64,6 @@ function hairBack(g, C) { const hc = shade(C.hairCol, -0.12), st = C.hair;
   if (st === 'bob') fillP(g, [[-30, -14], [-32, 14, -26, 23], [26, 23], [32, 14, 30, -14]], hc);
   if (st === 'ponytail') { fillP(g, [[-26, -14], [-35, -4, -33, 14], [-31, 26, -26, 30], [-28, 12, -24, -6]], hc); }
   if (st === 'afro') { g.beginPath(); g.ellipse(0, -8, 33, 27, 0, 0, 2 * PI); g.fillStyle = hc; g.fill(); }
-  if (st === 'bun') { circ(g, 0, -27, 8.5, C.hairCol); g.beginPath(); g.arc(0, -27, 5.5, PI * 1.1, PI * 1.8); g.lineWidth = 1; g.strokeStyle = shade(C.hairCol, 0.2); g.stroke(); }
-  if (st === 'puffs') { circ(g, -17, -22, 7.5, C.hairCol); circ(g, 17, -22, 7.5, C.hairCol); }
 }
 function hairFront(g, C, c) { const hc = C.hairCol, st = C.hair, hi = shade(hc, 0.22), arc = (y0 = -29) => line(g, [[-14, y0 + 1], [c * 0.3, y0 - 2], [14, y0 + 1]], hi, 1.2);
   if (st === 'bald') { for (const sx of [-1, 1]) fillP(g, [[sx * 27.5, 8], [sx * 29, -6, sx * 25, -12], [sx * 23, -8], [sx * 25, 0, sx * 24, 8]], hc); return; }
@@ -74,7 +72,10 @@ function hairFront(g, C, c) { const hc = C.hairCol, st = C.hair, hi = shade(hc, 
   if (st === 'afro') { fillP(g, CAPF(c, -18), hc); for (let i = 0; i < 9; i++) { const a = PI * (1.06 + i * 0.11); circ(g, cos(a) * 27, sin(a) * 23 - 8, 6, hc); } return; }
   if (st === 'long' || st === 'bob') { const lo = st === 'long' ? 30 : 20; fillP(g, [[-29, lo], [-33, -30, 0, -34], [33, -30, 29, lo], [25, lo], [23, -4, 14 + c * 0.4, -18], [3 + c, -21], [1 + c, -15, -18 + c * 0.3, -17], [-23, -6, -25, lo]], hc);
     line(g, [[-24, -4], [-25, 22]], hi, 0.9); line(g, [[24, -4], [25, 22]], hi, 0.9); arc(-30); return; }
-  if (st === 'ponytail' || st === 'bun' || st === 'puffs') { fillP(g, CAPF(c, -20), hc); line(g, [[-18, -27], [c * 0.3, -32], [18, -27]], hi, 1); if (st === 'ponytail') circ(g, -27, -10, 2.6, C.tie || '#E8503A'); return; }
+  if (st === 'ponytail' || st === 'bun' || st === 'puffs') { fillP(g, CAPF(c, -20), hc); line(g, [[-18, -27], [c * 0.3, -32], [18, -27]], hi, 1); if (st === 'ponytail') circ(g, -27, -10, 2.6, C.tie || '#E8503A');
+    if (st === 'bun') { circ(g, -6, -29, 7.5, hc); g.beginPath(); g.arc(-6, -29, 4.8, PI * 1.1, PI * 1.8); g.lineWidth = 1; g.strokeStyle = hi; g.stroke(); }
+    if (st === 'puffs') for (const sx of [-1, 1]) circ(g, sx * 18, -24, 7.5, hc);
+    return; }
   fillP(g, CAPF(c, -17), hc);   // short / quiff / curly
   if (st === 'quiff') g.beginPath(), g.ellipse(c * 0.5 + 3, -31, 15, 5.5, -0.12, 0, 2 * PI), g.fillStyle = hc, g.fill();
   if (st === 'curly') for (let i = 0; i < 9; i++) { const a = PI * (1.06 + i * 0.11); circ(g, cos(a) * 27, sin(a) * 26 - 6, 4.5, hc); }
@@ -102,7 +103,7 @@ export function drawReal(g, J, P, C, t, a) {
   // shoulders (trapezius in the top colour) + a SHORT, THICK neck
   const ux = sin(P.lean), uy = -cos(P.lean), Sx = J.S[0], Sy = J.S[1], nk = [lerp(Sx, Hd[0], 0.7), lerp(Sy, Hd[1], 0.7)];
   line(g, [J.S, nk], shade(sk, -0.12), 17 * nw); line(g, [[lerp(Sx, nk[0], 0.5), lerp(Sy, nk[1], 0.5)], nk], shade(sk, -0.24), 12 * nw);
-  ell(g, Sx - ux * 1, Sy - uy * 1, 15 * (C.wide || 1), 5.5, P.lean, shade(C.top, -0.06));
+  ell(g, Sx + ux * 1.5, Sy + uy * 1.5, 12 * (C.wide || 1), 3.6, P.lean, C.top);   // shoulders a touch wider, blended into the top
   g.save(); g.translate(Hd[0] - ux * 2.5, Hd[1] - uy * 2.5); if (P.lookBack) { const c = cos(PI * P.lookBack); g.scale(abs(c) < 0.06 ? 0.06 * (c < 0 ? -1 : 1) : c, 1); } g.rotate(ha); g.scale(hk, hk);
   if (yaw < 0) g.scale(-1, 1); const y = abs(yaw), c = 11 * y, s = 0.35 * c;   // c: the face centre line moves toward the side he turns to
   hairBack(g, C);
