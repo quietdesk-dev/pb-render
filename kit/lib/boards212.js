@@ -134,7 +134,7 @@ export function chestBoard(g, u, o = {}) { const drop = ss((u - 0.05) / 0.35), p
     g.fillStyle = '#7A2A6A'; g.beginPath(); g.moveTo(CX + sd * 420, 0); g.bezierCurveTo(CX + sd * 470, 300, CX + sd * 470, 500, CX + sd * 500, 700); g.lineTo(CX + sd * 520, 700); g.bezierCurveTo(CX + sd * 500, 400, CX + sd * 480, 200, CX + sd * 440, 0); g.closePath(); g.fill(); }
   grain(g, u); vig(g, 0.45, 420, 1150); }
 
-export function echoBoard(g, u, o = {}) { const b = ss((u - (o.at ?? 0.35)) / 0.8), beat = max(0, sin(u * 2 * PI * 1.5)), CX = 540;
+export function echoBoard(g, u, o = {}) { const b = ss((u - (o.at ?? 0.35)) / 0.6), beat = max(0, sin(u * 2 * PI * 1.5)), CX = 540;
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#7AF0D8'], [0.6, '#3FC8C0'], [1, '#1E9AA8']]); g.fillRect(0, 0, 1080, 1920);
   g.fillStyle = 'rgba(255,255,255,0.25)'; for (let i = 0; i < 6; i++) g.fillRect(0, 1500 + i * 70, 1080, 6); glow(g, 860, 200, 500, 'rgba(255,255,230,0.8)', 0.5);
   // the cart + stand
@@ -153,5 +153,7 @@ export function echoBoard(g, u, o = {}) { const b = ss((u - (o.at ?? 0.35)) / 0.
   // ECG strip at the bottom of the screen + a pulsing heart label
   g.strokeStyle = '#5AFF9A'; g.lineWidth = 7; g.beginPath(); for (let i = 0; i <= 80; i++) { const x = 120 + i * 10.6, ph = fr(i / 80 * 2.5 - u * 1.2), y = 1285 - (ph > 0.45 && ph < 0.5 ? 90 : ph > 0.5 && ph < 0.55 ? -40 : 0); g.lineTo(x, y); } g.stroke();
   T(g, 'ECHO', 220, 430, 40, '#7AE8FF'); g.restore();
+  // a HEART tag pointing at the chamber (the words say: part of her heart)
+  { const ax = F.cx + 0.3 * 860 * 0.9 + 40, ay = F.bot - 300; g.save(); g.globalAlpha = ss(u / 0.25); g.strokeStyle = '#FFFFFF'; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(ax + 60, ay - 120); g.lineTo(ax - 40, ay - 10); g.stroke(); g.beginPath(); g.moveTo(ax - 40, ay - 10); g.lineTo(ax - 10, ay - 60); g.moveTo(ax - 40, ay - 10); g.lineTo(ax + 18, ay - 22); g.stroke(); T(g, 'HEART', ax + 110, ay - 160, 64, '#FFFFFF', { stroke: 14 }); g.restore(); }
   g.fillStyle = 'rgba(255,255,255,0.12)'; g.beginPath(); g.moveTo(110, 380); g.lineTo(520, 380); g.lineTo(110, 900); g.closePath(); g.fill();
   grain(g, u); vig(g, 0.25); }

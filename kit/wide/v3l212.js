@@ -65,11 +65,11 @@ export default function spec() {
     people: [{ ...X.who('me', p6, [[tHer - 0.1, 'fan212', F6]], { clipBelow: tbY }), front: true }], fore: [layer(Y, 'patio'), (g, tl, v, t) => { const h = h6(t); B.steam(g, h[0], h[1], p6.r, t); }] });
   X.tops(tHer, tL4, [(g, a, b, t) => { const h = h6(t); B.tears(g, h[0], h[1], p6.rh, t, ss((t - tHer) / 0.3), p6.f); }]);
   // ---------- V7 L4-pressure: the yard WIDE (<= 1.5 s): minutes later, the guests chat by the garden, she presses a hand to her chest; push into her chest ----------
-  const W = 'yard_w_dusk', C7 = { at: 0.35 }, p7 = standOn(X, W, 'lawn', 'brideCoat', 'clutch', C7, 1), g1 = X.place(W, 'bedHead', 'guest1', 'calmWatch', { ph: 0.3, talk: 1 }, 0.25, -1), bh = pt(W, 'bedHead');
-  const ch7 = X.jointAt(p7, 'clutch', 0.8, C7, 'S'), clipW = pt(W, 'bedTop')[1], [cxW, cyW, zW] = fit([[p7.hx, p7.hy - 1.3 * p7.r], [p7.hx, pt(W, 'lawnFeet')[1]], [g1.hx + 1.4 * g1.r, g1.hy]], 1.2 * p7.r, 1.6 * p7.r, 2.0);
+  const W = 'yard_w_dusk', C7 = { at: 0.35 }, p7 = standOn(X, W, 'lawn', 'brideCoat', 'clutch', C7, 1);
+  const ch7 = X.jointAt(p7, 'clutch', 0.8, C7, 'S'), clipW = pt(W, 'bedTop')[1], zW = 1.25, cxW = p7.hx + 1.2 * p7.r, cyW = (p7.hy + pt(W, 'lawnFeet')[1]) / 2 - 0.3 * p7.r;
   X.whip(tL4, { dx: 150 });
   X.shot(W, tL4, tPres, { label: '8 minutes later: a hand to her chest (yard wide)', cam: X.KC(tL4, [[tL4, cxW, cyW, zW], [tPres - 0.4, cxW - 10, cyW - 10, zW * 1.03], [tPres, ch7[0], ch7[1] + p7.r, zW * 1.5]]),
-    people: [X.who('me', p7, [[tL4 - 0.1, 'clutch', C7]]), X.who('g1', g1, [[tL4 - 2, 'calmWatch', { ph: 0.3, talk: 1 }]], { clipBelow: clipW })], fore: [layer(W, 'bed')] });
+    people: [X.who('me', p7, [[tL4 - 0.1, 'clutch', C7]])], fore: [layer(W, 'bed')] });
   X.portal({ t0: tPres - 0.35, t1: tPres, open: true, at: (t) => X.scr(t, [ch7[0], ch7[1] + 0.8 * p7.r]), fn: (t) => X.pic(B.chestBoard, t - tPres) });
   // ---------- V8 [board] the heavy pressure crushes down on her chest (the weight on the heart) ----------
   X.board(B.chestBoard, tPres, tHours, { label: '9 board: a heavy pressure crushes her chest', bg: '#5A1A3A', o: {}, cam: X.KC(tPres, [[tPres, 540, 960, 1.0], [tCrush + 0.4, 540, 1000, 1.06], [tHours, 540, 1020, 1.1]], false) });
@@ -78,7 +78,7 @@ export default function spec() {
   const ck9 = [p9.hx + 2.5 * p9.r, p9.hy - 1.9 * p9.r, 0], rk9 = 0.55 * p9.r, vz9 = X.proj(KB, [0.42, 0.8, -0.92]), pl9 = X.proj(KB, [-0.3, 0.8, -0.88]);
   X.portal({ t0: tHours, t1: tHours + 0.35, open: false, at: (t) => X.scr(t, [ch9[0], ch9[1] + 0.8 * p9.r]), fn: (t) => X.pic(B.chestBoard, t - tPres) });
   X.shot(KB, tHours, tShe, { label: '10 hours later, it still will not let up (reception table)', so: { spin: tHours + 0.3 }, cam: X.KC(tHours, [[tHours, ch9[0], ch9[1] + p9.r, z9 * 1.4], [tHours + 0.45, p9.hx + 0.4 * p9.r, p9.hy + 1.3 * p9.r, z9 * 0.98], [tShe, p9.hx + 0.4 * p9.r, p9.hy + 1.25 * p9.r, z9 * 1.03]]),
-    people: [X.who('me', p9, [[tHours - 0.6, 'clutch', C9]], { clipBelow: tb9 })], fore: [layer(KB, 'mid'), layer(KB, 'island'), (g, tl, v, t) => { B.vase(g, vz9[0], vz9[1], vz9[2] * 0.0011, t); B.sushiPlate(g, pl9[0], pl9[1], pl9[2] * 0.0009); }] });
+    people: [X.who('me', p9, [[tHours - 0.6, 'clutch', C9]], { clipBelow: tb9 })], fore: [layer(KB, 'island'), (g, tl, v, t) => { B.vase(g, vz9[0], vz9[1], vz9[2] * 0.0011, t); B.sushiPlate(g, pl9[0], pl9[1], pl9[2] * 0.0009); }] });
   // ---------- V10 She-A: the car at night, passenger profile, hand-held pain, the streetlights sweep ----------
   const C = 'car_ps_night', qC = carRider(X, C, 'brideCoat', -1, 'calmWatch', { ex: 'pain' }), pC = qC.p, zC = X.headZ(pC, 400), seatsC = [carSeat(X, qC)];
   X.whip(tShe, { dx: 150 });
@@ -90,9 +90,9 @@ export default function spec() {
   X.whip(tA, { zoom: 0.16 });
   X.shot(EA, tA, tHeart, { label: '12 a scan (ER, probe on her chest)', cam: X.KC(tA, [[tA, cxA, cyA, zA * 0.98], [tHeart - 0.35, cxA, cyA, zA * 1.04], [tHeart, mA[0], mA[1], zA * 1.8]]),
     people: [{ ...X.who('me', pA, [[tA - 1, 'bedHead', { exAt: [[0, 'worried']] }]], { clipBelow: pA.hy + pA.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails'), (g, tl, v, t) => B.probe(g, prA[0], prA[1], pA.r / 110, t)] });
-  X.portal({ t0: tHeart - 0.35, t1: tHeart, open: true, at: (t) => X.scr(t, mA), fn: (t) => X.pic(B.echoBoard, t - tHeart, { at: tPuff - tHeart }) });
+  X.portal({ t0: tHeart - 0.35, t1: tHeart, open: true, at: (t) => X.scr(t, mA), fn: (t) => X.pic(B.echoBoard, t - tHeart, { at: tPuff - tHeart - 0.25 }) });
   // ---------- V12 [board] the echo: part of her heart puffs out like a balloon ----------
-  X.board(B.echoBoard, tHeart, tDoc, { label: '13 board: the scan, the heart balloons', bg: '#3FC8C0', o: { at: tPuff - tHeart }, cam: X.KC(tHeart, [[tHeart, 540, 900, 1.0], [tDoc, 540, 980, 1.1]], false) });
+  X.board(B.echoBoard, tHeart, tDoc, { label: '13 board: the scan, the heart balloons', bg: '#3FC8C0', o: { at: tPuff - tHeart - 0.25 }, cam: X.KC(tHeart, [[tHeart, 540, 900, 1.0], [tDoc, 540, 980, 1.1]], false) });
   // ---------- V13 Doctors-Her: the clinic, the doctor on his stool, the lightbox film lights up: broken heart syndrome ----------
   const CB = 'clinic_b_b', DO = { seated: 1, dangle: 1, talk: 1, ex: 'determined' }, pD = X.place(CB, 'docHip', 'docA', 'calmWatch', DO, 0.25, -1, { by: 'hip' }), qD = { p: pD, act: 'calmWatch', o: DO }, QX = quad(CB, 'xray'), mX = qc(QX);
   const zD = min(X.headZ(pD, 380), 620 / (pD.hy - min(...QX.map((q) => q[1])) + 0.4 * pD.r)), cxD = (pD.hx + mX[0]) / 2, cyD = pD.hy - 90 / zD, seatsD = [clinicSeat(X, qD)];
@@ -106,12 +106,12 @@ export default function spec() {
   X.shot(CA, tHer9, tOh, { label: '15 her heart healed in a month', so: { cal: tMonth - 0.1 }, cam: X.KC(tHer9, [[tHer9, pP.hx - 0.7 * pP.r, pP.hy + 1.9 * pP.r, zP * 0.98], [tOh, pP.hx - 0.75 * pP.r, pP.hy + 1.85 * pP.r, zP * 1.05]]),
     people: [X.who('me', pP, [[tHer9 - 1, 'calmWatch', PO]])], fore: [] });
   // ---------- V15 THE TWIST (hard cut, music stops, low hit): she was the bride: white top + veil, the groom, the green spoon, a camera flash + the photo frame ----------
-  const YC = 'yard_c_dusk', HB = { prop: 'spoonWasabi' }, tomY = pt(YC, 'tomato')[1], pB = lower(YC, 'bedHead', 'brideW', 'brideHold212', HB, 1, (p) => tomY - 3.3 * p.r), clipC = tomY + 0.2 * pB.r;
-  const pG = X.place(YC, [pB.hx + 2.3 * pB.r, pB.hy - 0.2 * pB.r, ppm(YC, 'bedHead')], 'groom', 'calmWatch', { ex: 'happy' }, 0.25, -1), zB = min(X.headZ(pB, 330), 1080 / (pG.hx - pB.hx + 4.4 * pB.r)), cxB = (pB.hx + pG.hx) / 2, cyB = (pB.hy + pG.hy) / 2 + 1.5 * pB.r, hB = headAt(pB, 'brideHold212', tOh - 1, HB);
+  const YC = 'yard_c_dusk', HB = { prop: 'spoonWasabi' }, tomY = pt(YC, 'tomato')[1], pB = lower(YC, 'bedHead', 'brideW', 'brideHold212', HB, -1, (p) => tomY - 3.3 * p.r), clipC = tomY + 0.2 * pB.r;
+  const pG = X.place(YC, [pB.hx - 2.3 * pB.r, pB.hy - 0.2 * pB.r, ppm(YC, 'bedHead')], 'groom', 'calmWatch', { ex: 'happy' }, 0.25, 1), zB = min(X.headZ(pB, 340), 1080 / (pB.hx - pG.hx + 4.2 * pB.r)), cxB = (pB.hx + pG.hx) / 2, cyB = (pB.hy + pG.hy) / 2 + 1.5 * pB.r, hB = headAt(pB, 'brideHold212', tOh - 1, HB);
   X.shot(YC, tOh, END, { label: '16 twist: she was the bride', cam: X.KC(tOh, [[tOh, cxB, cyB, zB * 1.0], [END, cxB, cyB - 15, zB * 1.06]]),
     people: [{ ...X.who('bride', pB, [[tOh - 1, 'brideHold212', HB]], { clipBelow: clipC }), front: true }, X.who('groom', pG, [[tOh - 1, 'calmWatch', { ex: 'happy' }]], { clipBelow: clipC })], fore: [layer(YC, 'bed')] });
   X.tops(tOh, END, [(g, a, b, t) => { const h = hB(t); B.tears(g, h[0], h[1], pB.rh, t, 0.9, pB.f); }]);
-  X.over.push((g, t) => { if (t < tOh) return; const u = t - tOh; if (u < 0.35) { g.save(); g.fillStyle = `rgba(255,255,255,${0.75 * (1 - u / 0.35)})`; g.fillRect(0, 0, 1080, 1920); g.restore(); }
+  X.over.push((g, t) => { if (t < tOh) return; const u = t - tOh; if (u < 0.22) { g.save(); g.fillStyle = `rgba(255,255,255,${0.7 * (1 - u / 0.22)})`; g.fillRect(0, 0, 1080, 1920); g.restore(); }
     const k = ss((u - 0.08) / 0.3); if (k <= 0) return; g.save(); g.globalAlpha = k; const bw = 44; g.lineWidth = bw; g.strokeStyle = '#D8A830'; g.strokeRect(bw / 2, bw / 2, 1080 - bw, 1920 - bw); g.lineWidth = 8; g.strokeStyle = '#FFE48A'; g.strokeRect(bw + 4, bw + 4, 1080 - 2 * bw - 8, 1920 - 2 * bw - 8);
     g.strokeStyle = '#8A6A1A'; g.lineWidth = 6; g.strokeRect(3, 3, 1074, 1914); g.restore(); });
   // ---------- plates: live details ----------
@@ -125,8 +125,8 @@ export default function spec() {
   regPlate(EA, (g, tl, v, so, t) => { onQuad(g, QA, (q) => B.miniEcho(q, t)); glow(g, mA[0], mA[1], 240, 'rgba(255,170,90,0.5)', 0.5); contact(g, pA.hx + 10, pA.hy + 0.8 * pA.r, 1.6 * pA.r, 0.5 * pA.r, 0.6); });
   regPlate(CB, (g, tl, v, so, t) => { seatsD.forEach((f) => f()); const k = so.film != null ? ss((t - so.film) / 0.4) : 0; onQuad(g, QX, (q) => B.filmHeart(q, t, k)); if (k > 0) glow(g, mX[0], mX[1], 420, 'rgba(220,240,255,0.8)', 0.5 * k); });
   regPlate(CA, (g, tl, v, so, t) => { seatsP.forEach((f) => f()); const k = so.cal != null ? ss((t - so.cal) / 0.35) : 0; B.calendar(g, cal[0], cal[1], pP.r / 120, 'JUNE', 'JULY', k, t); });
-  regPlate(YC, (g, tl, v, so, t) => { if (t < tOh) return; B.veil(g, pB.hx, pB.hy, pB.rh, t); B.banner(g, [pB.hx - 1.5 * pB.r, pB.hy - 2.6 * pB.r], [pG.hx + 1.4 * pB.r, pG.hy - 2.6 * pB.r], pB.r / 120, t);
-    for (let i = 0; i < 7; i++) { const q = [pB.hx - 3 * pB.r + i * 1.6 * pB.r, pB.hy - 3.6 * pB.r]; glow(g, q[0], q[1], 0.8 * pB.r, 'rgba(255,220,140,0.9)', 0.6 + 0.15 * sin(t * 3 + i)); } });
+  regPlate(YC, (g, tl, v, so, t) => { if (t < tOh) return; B.veil(g, pB.hx, pB.hy, pB.rh, t); B.banner(g, [pG.hx - 1.3 * pB.r, pG.hy - 2.5 * pB.r], [pB.hx + 1.3 * pB.r, pB.hy - 2.5 * pB.r], pB.r / 85, t);
+    for (let i = 0; i < 7; i++) { const q = [pG.hx - 1.5 * pB.r + i * 1.0 * pB.r, pB.hy - 3.6 * pB.r]; glow(g, q[0], q[1], 0.8 * pB.r, 'rgba(255,220,140,0.9)', 0.6 + 0.15 * sin(t * 3 + i)); } });
   // ---------- captions + sound ----------
   X.caps({ em: ['wasabi', 'broke', 'heart', "here's", 'wedding', 'spoonful', 'avocado', "it's", 'fire', 'crying', 'minutes', 'pressure', 'chest', 'hours', 'sneaks', 'scan', 'balloon', 'broken', 'syndrome', 'healed', 'month', 'bride'], yAt: (t) => 1400 });
   X.sf(0.02, 'chew', -16); X.sf(0.4, 'chew', -18); X.sf(0.9, 'chew', -20); X.sf(tAnd - 0.1, 'whoosh', -12); X.sf(tBroke + 0.05, 'crack', -12); X.sf(tAnd + 0.15, 'beep', -20); X.sf(tHere, 'rewind', -14);
