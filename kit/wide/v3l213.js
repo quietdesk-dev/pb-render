@@ -51,7 +51,7 @@ export default function spec() {
     fore: [layer(B, 'mid'), (g, tl, v, t) => B3.doughBowl(g, bowlB[0], bowlB[1], sBo, t, { level: 1 - 0.5 * ss((t - tHe - 0.2) / 1.0) })] });
   X.key(tHe, tEv, 'bowl', () => [bowlB[0] - 180 * sBo, bowlB[1] - 50 * sBo, bowlB[0] + 180 * sBo, bowlB[1] + 150 * sBo]);
   // ---------- 5. "Everyone fears the raw eggs.": the counter insert: the cracked shells by the bowl, a red warning; on "But" the warning is crossed out, the flour bag glows ----------
-  const Dd = 'kitchen_d', eggD = [640, 1770], bowlD = [1000, 1720], bagD = [1330, 1800];
+  const Dd = 'kitchen_d', eggD = [720, 1770], bowlD = [1000, 1720], bagD = [1330, 1800];
   X.whip(tEv, { dx: 150 });
   X.shot(Dd, tEv, tBut, { label: '5 everyone fears the raw eggs (insert)', so: { pov: true }, cam: X.KC(tEv, [[tEv, 980, eggD[1] - 600 / 1.04, 1.04], [tBut - 0.35, 960, eggD[1] - 600 / 1.1, 1.1], [tBut, bagD[0] - 60, bagD[1] - 220, 1.5]]),
     fore: [(g, tl, v, t) => { B3.doughBowl(g, bowlD[0], bowlD[1], 1.15, t, { level: 0.5, spoon: 1 }); B3.eggShells(g, eggD[0], eggD[1], 1.25, t, { warn: ss((t - tEv - 0.2) / 0.3), cross: ss((t - tBut + 0.45) / 0.25) });
@@ -68,9 +68,9 @@ export default function spec() {
   // ---------- 8. "his stomach cramps hard.": class_b (the window wall), he doubles over the desk, sweat; the classmate at the next desk turns ----------
   const CB = 'class_b', CBO = { seated: 1, at: 0.15, rock: 1 }, MO = { seated: 1, ex: 'shocked' }, pc = X.place(CB, [pt(CB, 'head')[0], 2240 - 0.4 * ppm(CB, 'head'), ppm(CB, 'head')], WHO, 'bellyClutch', CBO, 0.25, 1);
   const mc = X.place(CB, [pt(CB, 'headL')[0], 1760 - 0.4 * ppm(CB, 'headL'), ppm(CB, 'headL')], MATE, 'calmWatch', MO, 0.25, 1), clipC = 2250;
-  const x8a = mc.hx - mc.r - 50, x8b = pc.hx + 1.9 * pc.r, cx8 = (x8a + x8b) / 2, z8 = min(1080 / (x8b - x8a), X.headZ(pc, 400));
+  const x8a = mc.hx - mc.r - 50, x8b = pc.hx + 2.2 * pc.r, cx8 = (x8a + x8b) / 2, z8 = min(1080 / (x8b - x8a), X.headZ(pc, 400));
   X.whip(tHis4, { dx: -150 });
-  X.shot(CB, tHis4, tThat, { label: '8 his stomach cramps hard', cam: X.KC(tHis4, [[tHis4, cx8, pc.hy + 140 / z8, z8], [tThat, cx8 + 0.3 * pc.r, pc.hy + 140 / (z8 * 1.08), z8 * 1.08]]),
+  X.shot(CB, tHis4, tThat, { label: '8 his stomach cramps hard', cam: X.KC(tHis4, [[tHis4, cx8, pc.hy + 140 / z8, z8], [tThat, cx8, pc.hy + 140 / (z8 * 1.07), z8 * 1.07]]),
     people: [X.who('me', pc, [[tHis4 - 0.1, 'bellyClutch', CBO]], { clipBelow: clipC }), { ...X.who('mate', mc, [[tHis4 - 1, 'calmWatch', { ...MO, ph: 0.5 }]], { clipBelow: 1780 }), yaw: 0.8 }],
     fore: [layer(CB, 'mid'), (g, tl, v, t) => { if (t > tCr) B3.sweat(g, pc.hx, pc.hy, pc.r, t); }] });
   // ---------- 9. "That night, he's stuck in the bathroom for hours.": on the closed toilet lid, clutching his belly, the wall clock spins hours; push (2 framings) ----------
@@ -107,7 +107,7 @@ export default function spec() {
   X.whip(tThat8, { dx: 150 });
   X.shot(E3, tThat8, tHis9, { label: '14 that cleans his blood (machine insert)', so: { pov: true }, cam: X.KC(tThat8, [[tThat8, mC[0] - 20, mC[1] - 480 * sMC, 1.75], [tHis9, mC[0] - 10, mC[1] - 470 * sMC, 1.9]]),
     fore: [layer(E3, 'blanket'), layer(E3, 'rails'), (g, tl, v, t) => B3.dialysis(g, mC[0], mC[1], sMC, t, armC, { flow: 1 })] });
-  X.key(tThat8, tHis9, 'machine', () => [mC[0] - 150 * sMC, mC[1] - 620 * sMC, mC[0] + 150 * sMC, mC[1]]);
+  X.key(tThat8, tHis9, 'pump', () => [mC[0] - 90 * sMC, mC[1] - 400 * sMC, mC[0] + 120 * sMC, mC[1] - 180 * sMC]);
   // ---------- 15. "His sister baked the rest,": the kitchen at night, she stands behind the table with a tray of golden cookies, holds one up, proud ----------
   const BN = 'kitchen_b_night', ps = X.place(BN, [0.05, 1.08, -1.25], SIS, 'holdShow', { prop: 'cookieG', at: 0.1 }, KIDM, 1), z15 = X.headZ(ps, 380), trN = X.proj(BN, [0.05, 0.8, -0.9]), sTN = 0.8;
   X.whip(tHis9, { dx: -150 });
@@ -133,14 +133,14 @@ export default function spec() {
   regPlate(BN, (g, tl, v, so, t) => glow(g, ps.hx, ps.hy - 2 * ps.r, 5 * ps.r, 'rgba(255,210,140,0.55)', 0.55));
   regPlate(Bb, monLine(monB, 1.0)); regPlate(Wk); regPlate(Dd, (g, tl, v, so, t) => { const m = pt(Dd, 'mwClock'); glow(g, m[0], m[1], 60, 'rgba(80,255,140,0.8)', 0.7); });
   const sCA = clinicSeat(X, { p: pa, act: 'calmWatch', o: CAO }), sCB = clinicSeat(X, { p: pc, act: 'bellyClutch', o: CBO }), sMC2 = clinicSeat(X, { p: mc, act: 'calmWatch', o: MO });
-  regPlate(CA, (g, tl, v, so, t) => { sCA(); g.save(); g.fillStyle = '#005227'; g.fillRect(560, 680, 640, 500); g.fillStyle = 'rgba(240,250,240,0.92)'; g.font = '900 90px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('QUIZ FRIDAY', 880, 950); g.font = '900 84px Arial'; g.fillText('y = 2x + 3', 880, 1100); g.restore(); });
+  regPlate(CA, (g, tl, v, so, t) => { sCA(); g.save(); g.fillStyle = '#005227'; g.fillRect(560, 680, 640, 500); g.fillStyle = 'rgba(240,250,240,0.92)'; g.font = '900 90px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('QUIZ FRIDAY', 880, 1000); g.font = '900 84px Arial'; g.fillText('y = 2x + 3', 880, 1130); g.restore(); });
   regPlate(CB, () => { sCB(); sMC2(); });
   const s9 = clinicSeat(X, { p: pt9, act: 'bellyClutch', o: BO }), sA = clinicSeat(X, { p: pbd, act: 'bellyClutch', o: AO });
   regPlate(BA, (g, tl, v, so, t) => { s9(); clockFace(g, ck9, 0.16 * ck9[2]); const u = so.spin != null ? max(0, t - so.spin) : 0; clockHands(g, ck9, 0.16 * ck9[2], 22 * 60 + 150 * u); if (u > 0) glow(g, ck9[0], ck9[1], 0.3 * ck9[2], 'rgba(255,230,150,0.8)', 0.5); });
   regPlate(A, (g, tl, v, so, t) => { sA(); B3.calendarWall(g, calA[0], calA[1], calA[2] / 1000 * 0.95, t, cl((t - tA6 - 0.15) / 1.3)); const l = pt(A, 'lamp'); glow(g, l[0], l[1], 280, 'rgba(255,190,110,0.5)', 0.5); });
   regPlate(EA, monLine(monE, 1.4)); regPlate(E2); regPlate(E3);
   // ---------- captions + sound ----------
-  X.caps({ em: ['raw', 'cookie', 'hospital', "here's", 'sister', 'half', 'eggs', 'germs', 'flour', 'three', 'cramps', 'night', 'hours', 'week', 'barely', 'poison', 'kidneys', 'machine', 'blood', 'baked', 'ate', 'bed'], yAt: (t) => (t >= tAnd9 ? 300 : 1400) });
+  X.caps({ em: ['raw', 'cookie', 'hospital', "here's", 'sister', 'half', 'eggs', 'germs', 'flour', 'three', 'cramps', 'night', 'hours', 'week', 'barely', 'poison', 'kidneys', 'machine', 'blood', 'baked', 'ate', 'bed'], yAt: (t) => (t >= tAnd9 ? 300 : t < tBut ? 560 : 1400) });   // kitchen + ER-1 + insert rows: faces / the bowl sit in the low band
   X.sf(0.3, 'chew', -16); X.sf(1.1, 'chew', -18); X.sf(tAnd - 0.1, 'whoosh', -12); X.sf(tAnd + 0.15, 'beep', -20); X.sf(tAnd + 0.95, 'beep', -20); X.sf(tWhy, 'rewind', -14);
   X.sf(tBak - 0.1, 'whoosh', -12); X.sf(tBak + 0.4, 'pop', -18); X.sf(tBak + 0.8, 'pop', -18); X.sf(tBak + 1.1, 'pop', -18); X.sf(tHe - 0.1, 'whoosh', -12); X.sf(tHe + 0.6, 'chew', -16); X.sf(tHe + 1.15, 'chew', -16);
   X.sf(tEv - 0.1, 'whoosh', -12); X.sf(tEv + 0.25, 'beep', -16); X.sf(tBut - 0.4, 'scan', -16); X.sf(tBut - 0.1, 'whoosh', -10); X.sf(tBut + 0.6, 'pop', -18);
