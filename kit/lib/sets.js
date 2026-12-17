@@ -1064,3 +1064,44 @@ const lvA = (o, c) => (K) => ({ stage: lvStage(o), layers: c.layers, add: living
 export const anglesLiving = {};
 for (const [k, c] of Object.entries(LV_CAMS)) for (const [sfx, o] of [['', {}], ['_day', { out: 'day' }], ['_party', { out: 'party' }]]) anglesLiving['living_' + k + sfx] = lvA(o, c);
 Object.assign(angles, anglesLiving);
+
+// ================= CLASSROOM (B3b 12-17, s213): a US classroom at diner/rig scale (head 1.32 m seated, desk top 0.79 m = layer mid) =================
+// the student sits behind his desk FACING the lens, the green chalkboard + clock behind him (reads "class" at a glance), windows on the left wall, a bulletin
+// board + cubbies + pennants on the right wall, 2 classmates' desks at +-0.95 m (spec places calm classmates at headL / headR). a = front medium, b = 3/4 from the right.
+function classroom(K, o = {}) {
+  const { THREE, box, cyl, mat, ground } = K, B = [];
+  { const f = ground(10, 10, '#ffffff'); f.material = mat('#ffffff', { map: checkTex(K, '#E8D9B8', '#C9B48E', 8, [8, 8]) }); B.push(f); }
+  const wallM = mat('#ffffff', { map: noiseTex(K, o.wall || '#F2B33D', 0.05, [3, 2], 7) }), lowM = mat('#ffffff', { map: noiseTex(K, o.low || '#2E9C9A', 0.05, [3, 1], 8) });
+  B.push(box(10, 3.2, 0.15, wallM, 0, 1.6, -3.2), box(0.15, 3.2, 10, wallM, -3.0, 1.6, 0), box(0.15, 3.2, 10, wallM, 3.0, 1.6, 0), box(10, 0.12, 10, mat('#EDE6D6'), 0, 3.2, 0));
+  B.push(box(10, 0.95, 0.05, lowM, 0, 0.47, -3.12), box(0.05, 0.95, 10, lowM, -2.92, 0.47, 0), box(0.05, 0.95, 10, lowM, 2.92, 0.47, 0));
+  // the CHALKBOARD (wood frame + tray), chalk doodles drawn on its texture (no readable words)
+  const cb = K.canvasTex(1024, 400, (g, w, h) => { g.fillStyle = '#1F5A3E'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(245,245,230,0.85)'; g.lineWidth = 6; g.lineCap = 'round';
+    g.beginPath(); g.arc(200, 190, 80, 0, 6.28); g.moveTo(120, 190); g.lineTo(280, 190); g.stroke(); g.font = '900 70px Arial'; g.fillStyle = 'rgba(245,245,230,0.85)'; g.fillText('2 + 3 = 5', 380, 150); g.fillText('A B C', 420, 280);
+    g.beginPath(); for (let i = 0; i < 6; i++) g.lineTo(780 + i * 35, 300 - (i % 2) * 120); g.stroke(); g.fillStyle = 'rgba(255,255,255,0.05)'; for (let i = 0; i < 40; i++) g.fillRect(Math.random() * w, Math.random() * h, 60, 8); });
+  B.push(K.plane(2.8, 1.1, new THREE.MeshBasicMaterial({ map: cb }), 0, 1.75, -3.1), box(2.95, 0.08, 0.06, mat('#9A6A42'), 0, 2.33, -3.09), box(2.95, 0.08, 0.06, mat('#9A6A42'), 0, 1.17, -3.09), box(2.95, 0.04, 0.14, mat('#9A6A42'), 0, 1.15, -3.04));
+  for (const x of [-1.44, 1.44]) B.push(box(0.08, 1.24, 0.06, mat('#9A6A42'), x, 1.75, -3.09));
+  B.push(...wallClock(K, 1.9, 2.55, -3.1, 0.2));
+  // alphabet strip over the board (colored cards, no letters)
+  for (let i = 0; i < 12; i++) B.push(box(0.3, 0.22, 0.02, mat(['#E84A5F', '#4A90E2', '#7ED321', '#F5A623', '#9B59B6', '#1ABC9C'][i % 6]), -1.9 + i * 0.35, 2.75, -3.1));
+  // left wall: 2 big windows (day sky) ; right wall: bulletin board + pennants + cubbies
+  for (const z of [-2.2, -0.6]) { const W = backWindow(K, 0, 1.75, 0, 1.2, 1.1, { day: 1, frame: '#F7F2E6' }); const gW = grp(THREE, null, W); gW.rotation.y = Math.PI / 2; gW.position.set(-2.9, 0, z); B.push(gW); }
+  B.push(box(0.04, 1.0, 1.6, mat('#C88A4A'), 2.9, 1.7, -1.6)); for (let i = 0; i < 6; i++) B.push(box(0.02, 0.28, 0.22, mat(['#FFFFFF', '#FFE08A', '#A8E6FF', '#FFB3C8', '#C8F7A8', '#FFFFFF'][i]), 2.87, 1.85 - (i % 2) * 0.35, -2.15 + floorDiv(i) * 0.5));
+  for (let i = 0; i < 5; i++) B.push(box(0.02, 0.3, 0.3, mat(['#E84A5F', '#4A90E2', '#F5A623', '#7ED321', '#9B59B6'][i]), 2.88, 2.45, -2.6 + i * 0.4).rotateX(0.785));
+  B.push(box(0.4, 0.9, 1.8, mat('#E8E2D0'), 2.75, 0.45, 0.4)); for (let i = 0; i < 6; i++) B.push(box(0.02, 0.32, 0.5, mat(['#4A90E2', '#E84A5F', '#7ED321'][i % 3]), 2.54, 0.25 + Math.floor(i / 3) * 0.42, -0.1 + (i % 3) * 0.55));
+  // the teacher's desk (back right) with apple + books ; a globe
+  B.push(box(1.2, 0.75, 0.6, mat('#8A5A3A'), 1.9, 0.38, -2.5), K.sphere(0.07, mat('#D8203A'), 1.6, 0.82, -2.4), box(0.3, 0.08, 0.22, mat('#4A90E2'), 2.1, 0.79, -2.45), box(0.28, 0.06, 0.2, mat('#F5A623'), 2.1, 0.86, -2.45));
+  B.push(cyl(0.02, 0.05, 0.25, mat('#5A4A3A'), -1.9, 0.9, -2.6), K.sphere(0.17, mat('#3A8AD8'), -1.9, 1.15, -2.6), box(0.8, 0.75, 0.5, mat('#8A5A3A'), -1.9, 0.38, -2.6));
+  // the chairs behind the 3 seats (blue plastic backs)
+  for (const x of [-(o.seat ?? 0.95), 0, o.seat ?? 0.95]) { const z = x ? -1.45 : -1.25; B.push(box(0.42, 0.04, 0.4, mat('#2F6FD0'), x, 0.42, z), box(0.42, 0.36, 0.04, mat('#2F6FD0'), x, 0.68, z - 0.22)); for (const dx of [-0.18, 0.18]) B.push(cyl(0.015, 0.015, 0.42, mat('#C9CED6', { metalness: 0.5 }), x + dx, 0.21, z)); }
+  // MID: the 3 desks (his in front of him, the classmates' at +-0.95, a bit further back), notebook + pencil on his
+  const T = []; for (const x of [-(o.seat ?? 0.95), 0, o.seat ?? 0.95]) { const z = x ? -0.82 : -0.55; T.push(box(0.9, 0.05, 0.6, mat('#E6C48E'), x, 0.77, z), box(0.86, 0.5, 0.03, mat('#7A8A9A', { metalness: 0.3 }), x, 0.5, z + 0.28)); }
+  T.push(box(0.34, 0.012, 0.25, mat('#FFFFFF'), 0.05, 0.8, -0.5), box(0.33, 0.004, 0.24, mat('#7FB8F0'), 0.05, 0.807, -0.5), cyl(0.008, 0.008, 0.18, mat('#F5C518'), 0.28, 0.805, -0.45).rotateZ(1.57));
+  const Ls = [light(K, 'point', '#FFF2D8', 5, [0, 2.7, -0.6], { dist: 8 }), light(K, 'spot', '#FFE8C0', 6, [0.4, 2.5, 0.2], { at: [0, 0.9, -0.8], angle: 0.8, pen: 0.6, dist: 6, shadow: true }), light(K, 'point', '#BFE4FF', 2.4, [-2.4, 1.9, -1.4], { dist: 5 })];
+  return { B: [...B, ...Ls], T };
+}
+function floorDiv(i) { return Math.floor(i / 2); }
+const CLASS_STAGE = { mood: 'interiorWarm', fov: 46, fog: [7, 18], fogColor: '#8a7a5a', ambient: 2.0, ambientSky: '#fff4e0', keyColor: '#fff0d8', keyIntensity: 2.2, keyPos: [1.6, 4.2, 3], shadowSize: 5, bloom: 0.5, bloomThreshold: 0.8, dof: 0.01, sat: 1.25, con: 1.05, shadowTint: '#6a4a5a', highTint: '#fff0d0' };
+const CLASS_PTS = { head: [0, 1.32, -0.98], chest: [0, 1.04, -0.98], belly: [0, 0.86, -0.98], hip: [0, 0.5, -1.0], headL: [-0.95, 1.3, -1.2], headR: [0.95, 1.3, -1.2], deskTop: [0, 0.8, -0.55], notebook: [0.05, 0.81, -0.5], board: [0, 1.75, -3.1], clock: [1.9, 2.55, -3.08], clockR: [2.09, 2.55, -3.08], window: [-2.9, 1.75, -1.4] };
+const classA = (o = {}) => (K) => { const R = classroom(K, o); return { stage: CLASS_STAGE, layers: ['mid'], add: [...R.B, grp(K.THREE, 'mid', R.T)], cam: { pos: [0.05, 1.42, 1.45], look: [0, 1.2, -1.2], fov: 50 }, focus: 2.45, exposure: 1.0, points: CLASS_PTS, quads: {}, notes: 'classroom a: front medium, the chalkboard + clock behind him, classmates at headL/headR' }; };
+const classB = (o = {}) => (K) => { const R = classroom(K, o); return { stage: CLASS_STAGE, layers: ['mid'], add: [...R.B, grp(K.THREE, 'mid', R.T)], cam: { pos: [1.25, 1.38, 0.7], look: [-0.35, 1.16, -1.15], fov: 46 }, focus: 2.15, exposure: 1.0, points: CLASS_PTS, quads: {}, notes: 'classroom b: 3/4 from the right, the window wall + chalkboard behind' }; };
+Object.assign(angles, { class_a: classA(), class_b: classB() });
