@@ -66,11 +66,10 @@ export default function spec() {
   X.tops(tHer, tL4, [(g, a, b, t) => { const h = h6(t); B.tears(g, h[0], h[1], p6.rh, t, ss((t - tHer) / 0.3), p6.f); }]);
   // ---------- V7 L4-pressure: the yard WIDE (<= 1.5 s): minutes later, the guests chat by the garden, she presses a hand to her chest; push into her chest ----------
   const W = 'yard_w_dusk', C7 = { at: 0.35 }, p7 = standOn(X, W, 'lawn', 'brideCoat', 'clutch', C7, 1), g1 = X.place(W, 'bedHead', 'guest1', 'calmWatch', { ph: 0.3, talk: 1 }, 0.25, -1), bh = pt(W, 'bedHead');
-  const g2 = X.place(W, [bh[0] + 2.6 * g1.r, bh[1] + 0.1 * g1.r, ppm(W, 'bedHead')], 'guest2', 'calmWatch', { ph: 0.8 }, 0.25, -1);
-  const ch7 = X.jointAt(p7, 'clutch', 0.8, C7, 'S'), clipW = pt(W, 'bedTop')[1], [cxW, cyW, zW] = fit([[p7.hx, p7.hy - 1.3 * p7.r], [p7.hx, pt(W, 'lawnFeet')[1]], [g2.hx + 1.5 * g2.r, g2.hy]], 1.2 * p7.r, 1.6 * p7.r, 2.0);
+  const ch7 = X.jointAt(p7, 'clutch', 0.8, C7, 'S'), clipW = pt(W, 'bedTop')[1], [cxW, cyW, zW] = fit([[p7.hx, p7.hy - 1.3 * p7.r], [p7.hx, pt(W, 'lawnFeet')[1]], [g1.hx + 1.4 * g1.r, g1.hy]], 1.2 * p7.r, 1.6 * p7.r, 2.0);
   X.whip(tL4, { dx: 150 });
   X.shot(W, tL4, tPres, { label: '8 minutes later: a hand to her chest (yard wide)', cam: X.KC(tL4, [[tL4, cxW, cyW, zW], [tPres - 0.4, cxW - 10, cyW - 10, zW * 1.03], [tPres, ch7[0], ch7[1] + p7.r, zW * 1.5]]),
-    people: [X.who('me', p7, [[tL4 - 0.1, 'clutch', C7]]), X.who('g1', g1, [[tL4 - 2, 'calmWatch', { ph: 0.3, talk: 1 }]], { clipBelow: clipW }), X.who('g2', g2, [[tL4 - 2, 'calmWatch', { ph: 0.8 }]], { clipBelow: clipW })], fore: [layer(W, 'bed')] });
+    people: [X.who('me', p7, [[tL4 - 0.1, 'clutch', C7]]), X.who('g1', g1, [[tL4 - 2, 'calmWatch', { ph: 0.3, talk: 1 }]], { clipBelow: clipW })], fore: [layer(W, 'bed')] });
   X.portal({ t0: tPres - 0.35, t1: tPres, open: true, at: (t) => X.scr(t, [ch7[0], ch7[1] + 0.8 * p7.r]), fn: (t) => X.pic(B.chestBoard, t - tPres) });
   // ---------- V8 [board] the heavy pressure crushes down on her chest (the weight on the heart) ----------
   X.board(B.chestBoard, tPres, tHours, { label: '9 board: a heavy pressure crushes her chest', bg: '#5A1A3A', o: {}, cam: X.KC(tPres, [[tPres, 540, 960, 1.0], [tCrush + 0.4, 540, 1000, 1.06], [tHours, 540, 1020, 1.1]], false) });
@@ -126,7 +125,7 @@ export default function spec() {
   regPlate(EA, (g, tl, v, so, t) => { onQuad(g, QA, (q) => B.miniEcho(q, t)); glow(g, mA[0], mA[1], 240, 'rgba(255,170,90,0.5)', 0.5); contact(g, pA.hx + 10, pA.hy + 0.8 * pA.r, 1.6 * pA.r, 0.5 * pA.r, 0.6); });
   regPlate(CB, (g, tl, v, so, t) => { seatsD.forEach((f) => f()); const k = so.film != null ? ss((t - so.film) / 0.4) : 0; onQuad(g, QX, (q) => B.filmHeart(q, t, k)); if (k > 0) glow(g, mX[0], mX[1], 420, 'rgba(220,240,255,0.8)', 0.5 * k); });
   regPlate(CA, (g, tl, v, so, t) => { seatsP.forEach((f) => f()); const k = so.cal != null ? ss((t - so.cal) / 0.35) : 0; B.calendar(g, cal[0], cal[1], pP.r / 120, 'JUNE', 'JULY', k, t); });
-  regPlate(YC, (g, tl, v, so, t) => { if (t < tOh) return; B.veil(g, pB.hx, pB.hy, pB.rh, t); B.banner(g, [pB.hx - 2.0 * pB.r, pB.hy - 2.6 * pB.r], [pG.hx + 2.0 * pB.r, pG.hy - 2.6 * pB.r], pB.r / 120, t);
+  regPlate(YC, (g, tl, v, so, t) => { if (t < tOh) return; B.veil(g, pB.hx, pB.hy, pB.rh, t); B.banner(g, [pB.hx - 1.5 * pB.r, pB.hy - 2.6 * pB.r], [pG.hx + 1.4 * pB.r, pG.hy - 2.6 * pB.r], pB.r / 120, t);
     for (let i = 0; i < 7; i++) { const q = [pB.hx - 3 * pB.r + i * 1.6 * pB.r, pB.hy - 3.6 * pB.r]; glow(g, q[0], q[1], 0.8 * pB.r, 'rgba(255,220,140,0.9)', 0.6 + 0.15 * sin(t * 3 + i)); } });
   // ---------- captions + sound ----------
   X.caps({ em: ['wasabi', 'broke', 'heart', "here's", 'wedding', 'spoonful', 'avocado', "it's", 'fire', 'crying', 'minutes', 'pressure', 'chest', 'hours', 'sneaks', 'scan', 'balloon', 'broken', 'syndrome', 'healed', 'month', 'bride'], yAt: (t) => 1400 });
