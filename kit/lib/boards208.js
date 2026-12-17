@@ -89,8 +89,7 @@ export function pillowBoard(g, u, o = {}) { const smoke = o.mode === 'smoke', he
   const PX = 560, PY = CY + 120; g.fillStyle = rad(g, PX, PY, 20, 420, [[0, `rgba(255,90,30,${0.85 * heat})`], [0.5, `rgba(255,160,60,${0.45 * heat})`], [1, 'rgba(255,160,60,0)']]); g.fillRect(x0, y0, PW, PH);
   g.restore();
   // his curly hair resting on top of the pillow (he sleeps on through all of it)
-  g.fillStyle = o.hair || '#1A1418'; for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(380 + i * 48, y0 - 10 + 18 * sin(i * 1.7), 60, 0, 7); g.fill(); }
-  g.fillStyle = o.skin || '#8A5A3C'; g.beginPath(); g.ellipse(560, y0 - 110, 230, 120, 0, PI * 0.05, PI * 0.95, true); g.fill();
+  g.fillStyle = o.hair || '#1A1418'; for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(360 + i * 52, y0 + 6 + 14 * sin(i * 1.7), 46, 0, 7); g.fill(); }
   // the phone in the fill, face down (the back shows), lying flat
   phone208(g, PX, PY, 1.5, u, { mode: 'back', rot: PI / 2, swell: smoke ? 0.8 : 0.2 * heat });
   glow(g, PX, PY, 360, 'rgba(255,110,40,0.95)', 0.25 + 0.6 * heat);
