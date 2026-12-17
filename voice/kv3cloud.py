@@ -235,12 +235,17 @@ if k.dur_out:
                 v = np.nonzero(loud[f0:f1])[0]
                 if f1 - f0 > 10 and len(v):
                     w[2] = max(w[1] + 0.05, min(w[2], (f0 + v[-1] + 1) / 100 + 0.03))
+        def quietest(a, b):   # (s212 "up. She": a gap-midpoint cut sat in the early "Sh" at -14 dB; the quietest frame was -46 dB)
+            f0, f1 = int(a * 100), int(np.ceil(b * 100))
+            if f1 <= f0 + 1:
+                return round((a + b) / 2, 3)
+            return (f0 + int(np.argmin(rms[f0:f1])) + 0.5) / 100
         for n, lid in enumerate(ids_sorted):
             w = words_by_id[lid]
             prev = words_by_id[ids_sorted[n - 1]][-1][2] if n else None
             nxt = words_by_id[ids_sorted[n + 1]][0][1] if n + 1 < len(ids_sorted) else None
-            s = max((prev + w[0][1]) / 2 if prev is not None else 0.0, w[0][1] - 0.08)
-            e = min((w[-1][2] + nxt) / 2 if nxt is not None else dur, w[-1][2] + 0.12)
+            s = quietest(prev, w[0][1]) if prev is not None else max(0.0, w[0][1] - 0.08)   # line cuts at the quietest 10 ms
+            e = quietest(w[-1][2], nxt) if nxt is not None else min(dur, w[-1][2] + 0.12)     # between the two lines' words
             tl[lid]["start"], tl[lid]["end"] = round(s, 3), round(e, 3)
             sf.write(AUD / f"{lid}_N.wav", take[int(round(s * SR)):int(round(e * SR))], SR)   # plain slice, like kv3
     for lid, w in words_by_id.items():
