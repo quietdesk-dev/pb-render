@@ -3,13 +3,15 @@
 // -> the germs came from the field in the flour (board) -> class, 3 days on -> cramps -> the bathroom all night (clock spins) -> a week on, the calendar, worried -> the ER
 // -> the poison at his kidneys (board) -> the blood-cleaning machine -> she bakes the rest -> TWIST: she eats them at his bedside. Places: kitchen, er2, class (NEW), bath, bedroom, er_adult + 2 boards.
 // Seated-at-a-desk/table people are the standing rig placed by the head + clipBelow + the mid layer (like s201's table); bath + bed edge are real seated acts with seat marks.
-import { S0, ss, cl, lerp, glow, contact, pt, ppm, layer, regPlate, clockFace, clockHands, INK, clinicSeat } from '../lib/short.js';
+import { S0, ss, cl, lerp, glow, contact, pt, ppm, layer, regPlate, clockFace, clockHands, INK, clinicSeat, CAST } from '../lib/short.js';
 import '../lib/real.js';
 import * as B3 from '../lib/boards213.js';
 const ANG = ['kitchen_b', 'er2_b', 'kitchen_w', 'kitchen_d', 'class_a', 'class_b', 'bath_s_night', 'bed_teen_a', 'er_adult_a', 'er2_a', 'er2_c', 'kitchen_b_night'];
 const X = await S0('s213-raw-cookie-dough', ANG);
 const { sin, cos, max, min, PI } = Math;
-const WHO = 'guyA', SIS = 'kidB', MATE = 'girlC', DOC = 'docA', SKIN = '#5E3B27', KIDM = 0.2;
+CAST.sisR = { ...CAST.kidB, top: '#FF4F9A', pants: '#2F4C82' };   // his little sister: pink tee (kidB is yellow like him)
+CAST.mateR = { ...CAST.girlC, top: '#3FA8E8' };
+const WHO = 'guyA', SIS = 'sisR', MATE = 'mateR', SKIN = '#5E3B27', KIDM = 0.2;
 export default function spec() {
   const { w, L0 } = X, END = X.dur;
   // ---- cuts on words (timeline.json words) ----
@@ -18,10 +20,10 @@ export default function spec() {
   const tIn = w(7, 'in') - 0.03, tA7 = w(7, 'a'), tWr = w(7, 'wrecking'), tL8 = L0(8), tMach = w(8, 'machine'), tThat8 = w(8, 'that') - 0.03, tHis9 = w(9, 'his') - 0.03, tAnd9 = w(9, 'and') - 0.03;
   const kidPt = (ang, key, dx, dy) => { const [x, y] = pt(ang, key), m = ppm(ang, key); return [x + dx * m, y + dy * m, m]; };   // [px, py, ppm] near a plate point
   // ---------- 1. frame 0: at the kitchen table, a HUGE spoonful of raw dough going in straight from the bowl, his little sister watching ----------
-  const B = 'kitchen_b', kb = X.place(B, 'seatHead', WHO, 'eat', { prop: 'spoonDough', bites: 2, gap: 0.8 }, 0.25, 1), clipB = 1800;
-  const sb = X.place(B, kidPt(B, 'seatHead', -0.55, 0.15), SIS, 'calmWatch', { ex: 'curious' }, KIDM, 1), bowlB = [kb.hx + 0.35 * kb.r, 1700], sBo = 0.95;
+  const B = 'kitchen_b', HEADK = [0, 1.15, -1.18], SISK = [-0.42, 1.0, -1.18], kb = X.place(B, HEADK, WHO, 'eat', { prop: 'spoonDough', bites: 2, gap: 0.8 }, 0.25, 1), clipB = X.proj(B, [0, 0.78, -1.03])[1];   // s201 table rule: head 0.37 m over the table
+  const sb = X.place(B, SISK, SIS, 'calmWatch', { ex: 'curious' }, KIDM, 1), bowlB = [kb.hx + 0.35 * kb.r, clipB + 15], sBo = 0.9, cx1 = (sb.hx - sb.r - 50 + kb.hx + kb.r + 80) / 2;
   const cy1 = (z) => bowlB[1] - 690 / z;   // the bowl stays below the caption band
-  X.shot(B, 0, tAnd, { label: '1 he eats raw cookie dough', cam: X.KC(0, [[0, 600, cy1(1.0), 1.0], [tAnd, 640, cy1(1.06), 1.06]]),
+  X.shot(B, 0, tAnd, { label: '1 he eats raw cookie dough', cam: X.KC(0, [[0, cx1, cy1(1.12), 1.12], [tAnd, cx1 + 20, cy1(1.19), 1.19]]),
     people: [X.who('me', kb, [[-0.55, 'eat', { prop: 'spoonDough', bites: 2, gap: 0.8 }]], { clipBelow: clipB }), { ...X.who('sis', sb, [[-1, 'calmWatch', { ex: 'curious', ph: 0.3 }]], { clipBelow: clipB }), yaw: 0.6 }],
     fore: [layer(B, 'mid'), (g, tl, v, t) => B3.doughBowl(g, bowlB[0], bowlB[1], sBo, t, { level: 1 })] });
   X.key(0, tAnd, 'bowl', () => [bowlB[0] - 180 * sBo, bowlB[1] - 50 * sBo, bowlB[0] + 180 * sBo, bowlB[1] + 150 * sBo]);
@@ -34,15 +36,15 @@ export default function spec() {
   X.over.push((g, t) => { if (t < tWhy - 0.1 || t >= tBak) return; const k = ss((t - tWhy + 0.1) / 0.3); g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgba(150,110,255,${0.4 * k})`; g.fillRect(0, 0, 1080, 1920); g.restore();
     g.save(); g.globalAlpha = k; g.translate(540, 360); const sc = 1 + 0.06 * sin(t * 9); g.scale(sc, sc); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 10; for (const dx of [-70, 70]) { g.beginPath(); g.moveTo(dx + 80, -90); g.lineTo(dx - 70, 0); g.lineTo(dx + 80, 90); g.closePath(); g.fill(); g.stroke(); } g.restore(); });
   // ---------- 3. "Baking with his little sister,": kitchen_w, both at the table, she rolls dough balls onto the tray (they pop on), he grins ----------
-  const Wk = 'kitchen_w', kw = X.place(Wk, 'seatHead', WHO, 'calmWatch', { ex: 'grin' }, 0.25, 1), sw = X.place(Wk, kidPt(Wk, 'seatHead', -0.55, 0.15), SIS, 'calmWatch', { ex: 'happy' }, KIDM, 1), clipW = 1650;
-  const trW = [(kw.hx + sw.hx) / 2, 1600], sTr = 0.47, z3 = X.headZ(kw, 290), cy3 = (z) => trW[1] - 690 / z;
+  const Wk = 'kitchen_w', kw = X.place(Wk, HEADK, WHO, 'calmWatch', { ex: 'grin' }, 0.25, 1), sw = X.place(Wk, SISK, SIS, 'calmWatch', { ex: 'happy' }, KIDM, 1), clipW = X.proj(Wk, [0, 0.78, -1.03])[1];
+  const trW = X.proj(Wk, [-0.2, 0.8, -0.92]), sTr = 0.45, z3 = X.headZ(kw, 290), cy3 = (z) => trW[1] - 690 / z;
   X.whip(tBak, { dx: -150 });
   X.shot(Wk, tBak, tHe, { label: '3 baking with his little sister', cam: X.KC(tBak, [[tBak, trW[0] + 10, cy3(z3), z3], [tHe, trW[0] + 20, cy3(z3 * 1.07), z3 * 1.07]]),
     people: [{ ...X.who('me', kw, [[tBak - 1, 'calmWatch', { ex: 'grin', ph: 0.1 }]], { clipBelow: clipW }), yaw: -0.5 }, { ...X.who('sis', sw, [[tBak - 1, 'calmWatch', { ex: 'happy', ph: 0.6 }]], { clipBelow: clipW }), yaw: 0.6 }],
-    fore: [layer(Wk, 'mid'), (g, tl, v, t) => { B3.cookieTray(g, trW[0], trW[1], sTr, t, { n: 2 + cl((t - tBak) / 1.2) * 4 }); B3.doughBowl(g, kw.hx + 0.9 * kw.r, trW[1] + 10, 0.45, t, { level: 0.95, spoon: 1 }); }] });
+    fore: [layer(Wk, 'mid'), (g, tl, v, t) => { B3.cookieTray(g, trW[0], trW[1], sTr, t, { n: 2 + cl((t - tBak) / 1.2) * 4 }); const bw = X.proj(Wk, [0.25, 0.8, -0.92]); B3.doughBowl(g, bw[0], bw[1], 0.42, t, { level: 0.95, spoon: 1 }); }] });
   X.key(tBak, tHe, 'tray', () => [trW[0] - 260 * sTr, trW[1] - 80 * sTr, trW[0] + 260 * sTr, trW[1] + 80 * sTr]);
   // ---------- 4. "he eats half the dough.": back to the table front, closer: spoonful after spoonful, the bowl drains to half ----------
-  const kb4 = X.place(B, 'seatHead', WHO, 'eat', { prop: 'spoonDough', bites: 2, gap: 0.55 }, 0.25, 1), z4 = X.headZ(kb4, 400), cy4 = (z) => bowlB[1] - 690 / z;
+  const kb4 = X.place(B, HEADK, WHO, 'eat', { prop: 'spoonDough', bites: 2, gap: 0.55 }, 0.25, 1), z4 = X.headZ(kb4, 400), cy4 = (z) => bowlB[1] - 690 / z;
   X.whip(tHe, { zoom: 0.12 });
   X.shot(B, tHe, tEv, { label: '4 he eats half the dough', cam: X.KC(tHe, [[tHe, kb4.hx + 0.25 * kb4.r, cy4(z4), z4], [tEv, kb4.hx + 0.2 * kb4.r, cy4(z4 * 1.08), z4 * 1.08]]),
     people: [X.who('me', kb4, [[tHe - 0.5, 'eat', { prop: 'spoonDough', bites: 2, gap: 0.55 }]], { clipBelow: clipB })],
@@ -51,7 +53,7 @@ export default function spec() {
   // ---------- 5. "Everyone fears the raw eggs.": the counter insert: the cracked shells by the bowl, a red warning; on "But" the warning is crossed out, the flour bag glows ----------
   const Dd = 'kitchen_d', eggD = [640, 1770], bowlD = [1000, 1720], bagD = [1330, 1800];
   X.whip(tEv, { dx: 150 });
-  X.shot(Dd, tEv, tBut, { label: '5 everyone fears the raw eggs (insert)', so: { pov: true }, cam: X.KC(tEv, [[tEv, 960, 1480, 1.02], [tBut - 0.35, 920, 1500, 1.1], [tBut, bagD[0] - 60, bagD[1] - 220, 1.5]]),
+  X.shot(Dd, tEv, tBut, { label: '5 everyone fears the raw eggs (insert)', so: { pov: true }, cam: X.KC(tEv, [[tEv, 980, eggD[1] - 600 / 1.04, 1.04], [tBut - 0.35, 960, eggD[1] - 600 / 1.1, 1.1], [tBut, bagD[0] - 60, bagD[1] - 220, 1.5]]),
     fore: [(g, tl, v, t) => { B3.doughBowl(g, bowlD[0], bowlD[1], 1.15, t, { level: 0.5, spoon: 1 }); B3.eggShells(g, eggD[0], eggD[1], 1.25, t, { warn: ss((t - tEv - 0.2) / 0.3), cross: ss((t - tBut + 0.45) / 0.25) });
       B3.flourBag(g, bagD[0], bagD[1], 1.3, t, { glow: ss((t - tBut + 0.4) / 0.3) }); }] });
   X.key(tEv, tBut, 'eggs', () => [eggD[0] - 130, eggD[1] - 90, eggD[0] + 130, eggD[1] + 70]);
@@ -59,26 +61,27 @@ export default function spec() {
   X.portal({ t0: tBut - 0.3, t1: tBut, at: (t) => X.scr(t, [bagD[0], bagD[1] - 200]), fn: (t) => X.pic(B3.farmBoard, t - (tBut - 0.3)) });
   X.board(B3.farmBoard, tBut, tThree, { tl0: tBut - 0.3, label: '6 board: the germs come from the field, in the flour', bg: '#4A2A8A', cam: X.KC(tBut, [[tBut, 540, 960, 1.0], [tThree, 540, 1020, 1.09]], false) });
   // ---------- 7. "Three days later, in class,": class_a, at his desk, the chalkboard + clock behind ----------
-  const CA = 'class_a', pa = X.place(CA, 'head', WHO, 'calmWatch', { ex: 'calm' }, 0.25, 1), zA = X.headZ(pa, 380), clipA = pt(CA, 'deskTop')[1] + 30;
+  const CA = 'class_a', CAO = { seated: 1, ex: 'calm' }, pa = X.place(CA, [pt(CA, 'head')[0], pt(CA, 'deskTop')[1] - 0.4 * ppm(CA, 'head'), ppm(CA, 'head')], WHO, 'calmWatch', CAO, 0.25, 1), zA = X.headZ(pa, 380), clipA = pt(CA, 'deskTop')[1] + 30;   // seated rig, head 0.4 m over the desk
   X.whip(tThree, { dx: 150 });
   X.shot(CA, tThree, tHis4, { label: '7 three days later, in class', cam: X.KC(tThree, [[tThree, pa.hx + 0.3 * pa.r, pa.hy + 140 / zA, zA], [tHis4, pa.hx + 0.25 * pa.r, pa.hy + 140 / (zA * 1.08), zA * 1.08]]),
-    people: [X.who('me', pa, [[tThree - 1, 'calmWatch', { ex: 'calm', ph: 0.2 }]], { clipBelow: clipA })], fore: [layer(CA, 'mid')] });
+    people: [X.who('me', pa, [[tThree - 1, 'calmWatch', { ...CAO, ph: 0.2 }]], { clipBelow: clipA })], fore: [layer(CA, 'mid')] });
   // ---------- 8. "his stomach cramps hard.": class_b (the window wall), he doubles over the desk, sweat; the classmate at the next desk turns ----------
-  const CB = 'class_b', pc = X.place(CB, 'head', WHO, 'bellyClutch', { at: 0.15, rock: 1 }, 0.25, 1), mc = X.place(CB, 'headL', MATE, 'calmWatch', { ex: 'shocked' }, 0.25, 1), clipC = pt(CB, 'deskTop')[1] + 30;
-  const cx8 = (mc.hx - mc.r - 40 + pc.hx + pc.r + 40) / 2, z8 = min(1080 / (pc.hx + pc.r + 40 - (mc.hx - mc.r - 40)), X.headZ(pc, 400));
+  const CB = 'class_b', CBO = { seated: 1, at: 0.15, rock: 1 }, MO = { seated: 1, ex: 'shocked' }, pc = X.place(CB, [pt(CB, 'head')[0], 2240 - 0.4 * ppm(CB, 'head'), ppm(CB, 'head')], WHO, 'bellyClutch', CBO, 0.25, 1);
+  const mc = X.place(CB, [pt(CB, 'headL')[0], 1760 - 0.4 * ppm(CB, 'headL'), ppm(CB, 'headL')], MATE, 'calmWatch', MO, 0.25, 1), clipC = 2250;
+  const x8a = mc.hx - mc.r - 50, x8b = pc.hx + 1.9 * pc.r, cx8 = (x8a + x8b) / 2, z8 = min(1080 / (x8b - x8a), X.headZ(pc, 400));
   X.whip(tHis4, { dx: -150 });
   X.shot(CB, tHis4, tThat, { label: '8 his stomach cramps hard', cam: X.KC(tHis4, [[tHis4, cx8, pc.hy + 140 / z8, z8], [tThat, cx8 + 0.3 * pc.r, pc.hy + 140 / (z8 * 1.08), z8 * 1.08]]),
-    people: [X.who('me', pc, [[tHis4 - 0.1, 'bellyClutch', { at: 0.15, rock: 1 }]], { clipBelow: clipC }), { ...X.who('mate', mc, [[tHis4 - 1, 'calmWatch', { ex: 'shocked', ph: 0.5 }]], { clipBelow: 1760 }), yaw: 0.8 }],
+    people: [X.who('me', pc, [[tHis4 - 0.1, 'bellyClutch', CBO]], { clipBelow: clipC }), { ...X.who('mate', mc, [[tHis4 - 1, 'calmWatch', { ...MO, ph: 0.5 }]], { clipBelow: 1780 }), yaw: 0.8 }],
     fore: [layer(CB, 'mid'), (g, tl, v, t) => { if (t > tCr) B3.sweat(g, pc.hx, pc.hy, pc.r, t); }] });
   // ---------- 9. "That night, he's stuck in the bathroom for hours.": on the closed toilet lid, clutching his belly, the wall clock spins hours; push (2 framings) ----------
   const BA = 'bath_s_night', BO = { seated: 1, at: 0.2, rock: 1 }, pt9 = X.place(BA, 'loHip', WHO, 'bellyClutch', BO, 0.25, -1, { by: 'hip' }), z9 = X.headZ(pt9, 330), ck9 = [pt9.hx - 2.3 * pt9.r, pt9.hy - 1.6 * pt9.r, 900];
   X.whip(tThat, { dx: 150 });
   X.shot(BA, tThat, tA6, { label: '9 stuck in the bathroom for hours (the clock spins)', so: { spin: tHrs - 0.6 }, cam: X.KC(tThat, [[tThat, pt9.hx - 0.8 * pt9.r, pt9.hy + (960 - 780) / z9, z9], [tThat + 1.3, pt9.hx - 0.9 * pt9.r, pt9.hy + (960 - 800) / (z9 * 1.12), z9 * 1.12],
-      [tA6, (pt9.hx + ck9[0]) / 2, (pt9.hy + ck9[1]) / 2 + 0.6 * pt9.r, z9 * 1.3]]),
+      [tA6, pt9.hx - 1.3 * pt9.r, pt9.hy + (960 - 820) / (z9 * 1.26), z9 * 1.26]]),
     people: [X.who('me', pt9, [[tThat - 0.3, 'bellyClutch', BO]])], fore: [(g, tl, v, t) => { if (t > tThat + 0.4) B3.sweat(g, pt9.hx, pt9.hy, pt9.r, t); }] });
   // ---------- 10. "A week later, he's barely peeing.": bed_teen_a, on the bed edge, worried, a hand at his side; the wall calendar crosses off a week ----------
   const A = 'bed_teen_a', seat = X.proj(A, [-0.3, 0.54, -1.08]), AO = { seated: 1, at: 0.25, rock: 0.25 }, pbd = X.place(A, seat, WHO, 'bellyClutch', AO, 0.25, 1, { by: 'hip' }), zBd = X.headZ(pbd, 400), chA = pt(A, 'chestTop');
-  const calA = X.proj(A, [0.32, 1.5, -2.18]);
+  const calA = X.proj(A, [0.12, 1.3, -2.18]);
   X.whip(tA6, { dx: -150 });
   X.shot(A, tA6, tIn, { label: '10 a week later, barely peeing', cam: X.KC(tA6, [[tA6, (pbd.hx + calA[0]) / 2, pbd.hy + 0.9 * pbd.r, zBd * 0.95], [tIn, (pbd.hx + calA[0]) / 2 - 0.2 * pbd.r, pbd.hy + 0.85 * pbd.r, zBd * 1.03]]),
     people: [X.who('me', pbd, [[tA6 - 0.2, 'bellyClutch', AO]], { clipBelow: chA[1] })], fore: [layer(A, 'mid')] });
@@ -93,22 +96,20 @@ export default function spec() {
   X.portal({ t0: tA7 - 0.3, t1: tA7, at: (t) => X.scr(t, bellyE), fn: (t) => X.pic(B3.kidneyBoard, t - (tA7 - 0.3), kO) });
   X.board(B3.kidneyBoard, tA7, tL8, { tl0: tA7 - 0.3, label: '12 board: the poison wrecks his kidneys', bg: '#1A1446', o: kO, cam: X.KC(tA7, [[tA7, 540, 980, 1.0], [tL8, 540, 1000, 1.1]], false) });
   // ---------- 13. "He's hooked up to a machine": er2_a, in bed, red tubes from his arm into the machine beside the bed ----------
-  const E2 = 'er2_a', pm = X.place(E2, 'head', WHO, 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), z13 = X.headZ(pm, 360), mA = [pm.hx + 3.2 * pm.r, pm.hy + 0.2 * pm.r], sMA = 1.55, armA = [pm.hx + 1.3 * pm.r, pm.hy + 1.5 * pm.r];
+  const E2 = 'er2_a', pm = X.place(E2, 'head', WHO, 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), z13 = X.headZ(pm, 360), mA = [pm.hx + 2.9 * pm.r, pm.hy + 0.2 * pm.r], sMA = 1.35, armA = [pm.hx + 1.3 * pm.r, pm.hy + 1.5 * pm.r];
   X.whip(tL8, { zoom: -0.12 });
-  X.shot(E2, tL8, tThat8, { label: '13 hooked up to a machine', cam: X.KC(tL8, [[tL8, (pm.hx - pm.r + mA[0] + 160 * sMA) / 2, pm.hy - 0.5 * pm.r, z13], [tThat8, (pm.hx - pm.r + mA[0] + 160 * sMA) / 2 + 10, pm.hy - 0.55 * pm.r, z13 * 1.07]]),
+  X.shot(E2, tL8, tThat8, { label: '13 hooked up to a machine', cam: X.KC(tL8, [[tL8, (pm.hx - 1.25 * pm.r + mA[0] + 180 * sMA) / 2, pm.hy - 0.5 * pm.r, min(z13, 1080 / (mA[0] + 180 * sMA - pm.hx + 1.25 * pm.r))], [tThat8, (pm.hx - 1.25 * pm.r + mA[0] + 180 * sMA) / 2, pm.hy - 0.55 * pm.r, min(z13, 1080 / (mA[0] + 180 * sMA - pm.hx + 1.25 * pm.r)) * 1.05]]),
     people: [{ ...X.who('me', pm, [[tL8 - 2, 'bedHead', { exAt: [[0, 'tired']] }]], { clipBelow: pm.hy + pm.r * 0.95 }), front: true }],
     fore: [layer(E2, 'blanket'), layer(E2, 'rails'), (g, tl, v, t) => { B3.dialysis(g, mA[0], mA[1], sMA, t, armA, { flow: ss((t - tMach + 0.3) / 0.4) }); tape(g, armA, pm.r); }] });
   X.key(tL8, tThat8, 'machine', () => [mA[0] - 150 * sMA, mA[1] - 620 * sMA, mA[0] + 150 * sMA, mA[1]]);
-  // ---------- 14. "that cleans his blood.": er2_c, the machine close: the pump turns, the blood loops through the filter; his face in the frame ----------
-  const E3 = 'er2_c', pq = X.place(E3, 'head', WHO, 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), mC = [pq.hx + 2.7 * pq.r, pq.hy + 2.6 * pq.r], sMC = 1.5, armC = [pq.hx + 1.2 * pq.r, pq.hy + 1.4 * pq.r];
-  const z14 = min(1.05, X.headZ(pq, 440)), cx14 = pq.hx - pq.r - 30 + 540 / z14;
+  // ---------- 14. "that cleans his blood.": er2_c INSERT (pov, no face): the machine close: the pump turns, the blood loops through the filter, the tubes run off to his arm ----------
+  const E3 = 'er2_c', mC = [1300, 2250], sMC = 1.3, armC = [700, 1900];
   X.whip(tThat8, { dx: 150 });
-  X.shot(E3, tThat8, tHis9, { label: '14 that cleans his blood', cam: X.KC(tThat8, [[tThat8, cx14, mC[1] - 380 * sMC, z14], [tHis9, cx14 + 10, mC[1] - 390 * sMC, z14 * 1.03]]),
-    people: [{ ...X.who('me', pq, [[tThat8 - 2, 'bedHead', { exAt: [[0, 'tired']] }]], { clipBelow: pq.hy + pq.r * 0.95 }), front: true }],
-    fore: [layer(E3, 'blanket'), layer(E3, 'rails'), (g, tl, v, t) => { B3.dialysis(g, mC[0], mC[1], sMC, t, armC, { flow: 1 }); tape(g, armC, pq.r); }] });
+  X.shot(E3, tThat8, tHis9, { label: '14 that cleans his blood (machine insert)', so: { pov: true }, cam: X.KC(tThat8, [[tThat8, mC[0] - 20, mC[1] - 480 * sMC, 1.75], [tHis9, mC[0] - 10, mC[1] - 470 * sMC, 1.9]]),
+    fore: [layer(E3, 'blanket'), layer(E3, 'rails'), (g, tl, v, t) => B3.dialysis(g, mC[0], mC[1], sMC, t, armC, { flow: 1 })] });
   X.key(tThat8, tHis9, 'machine', () => [mC[0] - 150 * sMC, mC[1] - 620 * sMC, mC[0] + 150 * sMC, mC[1]]);
   // ---------- 15. "His sister baked the rest,": the kitchen at night, she stands behind the table with a tray of golden cookies, holds one up, proud ----------
-  const BN = 'kitchen_b_night', ps = X.place(BN, kidPt(BN, 'seatHead', 0, 0.12), SIS, 'holdShow', { prop: 'cookieG', at: 0.1 }, KIDM, 1), z15 = X.headZ(ps, 380), trN = [ps.hx + 0.1 * ps.r, 1730], sTN = 0.8;
+  const BN = 'kitchen_b_night', ps = X.place(BN, [0.05, 1.08, -1.25], SIS, 'holdShow', { prop: 'cookieG', at: 0.1 }, KIDM, 1), z15 = X.headZ(ps, 380), trN = X.proj(BN, [0.05, 0.8, -0.9]), sTN = 0.8;
   X.whip(tHis9, { dx: -150 });
   X.shot(BN, tHis9, tAnd9, { label: '15 his sister baked the rest', cam: X.KC(tHis9, [[tHis9, ps.hx, trN[1] - 600 / z15, z15], [tAnd9, ps.hx + 10, trN[1] - 600 / (z15 * 1.07), z15 * 1.07]]),
     people: [X.who('sis', ps, [[tHis9 - 0.2, 'holdShow', { prop: 'cookieG', at: 0.1 }]], { clipBelow: clipB })],
@@ -131,8 +132,9 @@ export default function spec() {
   regPlate(B, (g, tl, v, so, t) => { const l = pt(B, 'window'); glow(g, l[0], l[1] + 200, 420, 'rgba(255,220,150,0.5)', 0.5 + 0.05 * sin(t * 3)); });
   regPlate(BN, (g, tl, v, so, t) => glow(g, ps.hx, ps.hy - 2 * ps.r, 5 * ps.r, 'rgba(255,210,140,0.55)', 0.55));
   regPlate(Bb, monLine(monB, 1.0)); regPlate(Wk); regPlate(Dd, (g, tl, v, so, t) => { const m = pt(Dd, 'mwClock'); glow(g, m[0], m[1], 60, 'rgba(80,255,140,0.8)', 0.7); });
-  regPlate(CA, (g, tl, v, so, t) => { g.save(); g.fillStyle = '#005227'; g.fillRect(560, 680, 640, 470); g.fillStyle = 'rgba(240,250,240,0.92)'; g.font = '900 96px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('QUIZ FRIDAY', 880, 800); g.font = '900 88px Arial'; g.fillText('y = 2x + 3', 880, 1010); g.restore(); });
-  regPlate(CB);
+  const sCA = clinicSeat(X, { p: pa, act: 'calmWatch', o: CAO }), sCB = clinicSeat(X, { p: pc, act: 'bellyClutch', o: CBO }), sMC2 = clinicSeat(X, { p: mc, act: 'calmWatch', o: MO });
+  regPlate(CA, (g, tl, v, so, t) => { sCA(); g.save(); g.fillStyle = '#005227'; g.fillRect(560, 680, 640, 500); g.fillStyle = 'rgba(240,250,240,0.92)'; g.font = '900 90px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('QUIZ FRIDAY', 880, 950); g.font = '900 84px Arial'; g.fillText('y = 2x + 3', 880, 1100); g.restore(); });
+  regPlate(CB, () => { sCB(); sMC2(); });
   const s9 = clinicSeat(X, { p: pt9, act: 'bellyClutch', o: BO }), sA = clinicSeat(X, { p: pbd, act: 'bellyClutch', o: AO });
   regPlate(BA, (g, tl, v, so, t) => { s9(); clockFace(g, ck9, 0.16 * ck9[2]); const u = so.spin != null ? max(0, t - so.spin) : 0; clockHands(g, ck9, 0.16 * ck9[2], 22 * 60 + 150 * u); if (u > 0) glow(g, ck9[0], ck9[1], 0.3 * ck9[2], 'rgba(255,230,150,0.8)', 0.5); });
   regPlate(A, (g, tl, v, so, t) => { sA(); B3.calendarWall(g, calA[0], calA[1], calA[2] / 1000 * 0.95, t, cl((t - tA6 - 0.15) / 1.3)); const l = pt(A, 'lamp'); glow(g, l[0], l[1], 280, 'rgba(255,190,110,0.5)', 0.5); });
