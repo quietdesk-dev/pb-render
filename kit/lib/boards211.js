@@ -129,5 +129,5 @@ export function gameScreen(g, x0, y0, w, h, u, o = {}) { const die = o.dieAt ?? 
   g.save(); g.translate(kx, ky); if (hit) g.rotate(k * 2.4); g.fillStyle = hit && u - die < 0.15 ? '#FFFFFF' : '#C8CED8'; g.fillRect(-10, -34, 20, 24); g.fillRect(-8, -48, 16, 14); g.fillStyle = '#E8503A'; g.fillRect(-10, -12, 20, 12); g.fillStyle = '#2A2E3A'; g.fillRect(-4, -44, 10, 4); g.restore();
   if (hit && u - die < 0.25) { g.fillStyle = '#FFE14A'; for (let i = 0; i < 6; i++) { const a = i * 1.05; g.fillRect(kx + cos(a) * 24 * (1 + 3 * (u - die)) - 3, ky - 30 + sin(a) * 24 - 3, 6, 6); } }
   g.restore();
-  if (go > 0) { g.save(); g.fillStyle = `rgba(20,4,10,${0.55 * go})`; g.fillRect(x0, y0, w, h); const sh = 4 * sin(u * 40) * (1 - go); g.font = `900 ${0.17 * w}px Arial Black`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  if (go > 0) { g.save(); g.fillStyle = `rgba(20,4,10,${0.55 * go})`; g.fillRect(x0, y0, w, h); const sh = 4 * sin(u * 40) * (1 - go); g.font = `900 ${0.115 * w}px Arial Black`; g.textAlign = 'center'; g.textBaseline = 'middle';
     g.lineWidth = 0.025 * w; g.strokeStyle = INK; g.strokeText('GAME OVER', x0 + w / 2 + sh, y0 + h / 2); g.fillStyle = '#FF3A3A'; g.fillText('GAME OVER', x0 + w / 2 + sh, y0 + h / 2); g.restore(); glow(g, x0 + w / 2, y0 + h / 2, 0.6 * w, 'rgba(255,60,60,0.9)', 0.4 * go); } }

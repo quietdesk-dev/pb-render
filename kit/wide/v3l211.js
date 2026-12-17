@@ -12,7 +12,7 @@ import { throbRings } from '../lib/boards201.js';
 const { sin, cos, max, min, PI, abs, floor } = Math;
 CAST.gamer211 = { ...CAST.guyE, beard: null, kind: 'hoodie', top: B.HOOD211, pants: B.JEANS211 };
 const WHO = 'gamer211', SKIN = CAST.guyE.skin || B.SKIN211;
-const ANG = ['bed_teen_a', 'er2_c', 'bed_teen_s', 'street_b', 'field_a', 'er2_b', 'er2_a', 'living_a', 'living_v', 'living_b'];
+const ANG = ['bed_teen_a', 'er2_c', 'bed_teen_s', 'street_b', 'field_a', 'er2_w', 'er2_a', 'living_a', 'living_v', 'living_b'];
 const X = await S0('s211-gaming-blood-clot', ANG);
 // ---------- props + acts (spec-local) ----------
 const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
@@ -21,28 +21,31 @@ addProp('pad211', 6, 'w', { rot: 0, use: [0, 0], band: 3, draw(g) { rr(g, -6, -2
   dot(g, 3.4, -0.6, 0.7, '#E8473B'); dot(g, 2.2, 0.4, 0.7, '#3AD86A'); dot(g, -3.2, -0.4, 0.9, '#5A5E68'); g.fillStyle = 'rgba(120,190,255,0.9)'; g.fillRect(-1.2, -1.9, 2.4, 0.8); } });
 addProp('ball211', 8.6, 'd', { rot: 0, use: [0, 0], band: 0, draw(g) { dot(g, 0, 0, 6, '#FFFFFF'); g.lineWidth = 0.7; g.strokeStyle = INK; g.stroke(); g.fillStyle = INK; g.beginPath(); for (let i = 0; i < 5; i++) { const a = -PI / 2 + i * 2 * PI / 5; g.lineTo(cos(a) * 2.2, sin(a) * 2.2); } g.fill();
   for (let i = 0; i < 5; i++) { const a = -PI / 2 + i * 2 * PI / 5; dot(g, cos(a) * 4.8, sin(a) * 4.8, 1.1, INK); } } });
-addProp('syringe211', 6, 'w', { rot: 0, use: [0, 0], band: 2, draw(g) { g.fillStyle = 'rgba(230,245,255,0.95)'; g.strokeStyle = INK; g.lineWidth = 0.5; rr(g, -4, -1.2, 7, 2.4, 0.6); g.fill(); g.stroke(); g.fillStyle = '#5AC8FF'; g.fillRect(-1, -0.9, 3.8, 1.8);
+addProp('syringe211', 6, 'w', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) { g.fillStyle = 'rgba(230,245,255,0.95)'; g.strokeStyle = INK; g.lineWidth = 0.5; rr(g, -4, -1.2, 7, 2.4, 0.6); g.fill(); g.stroke(); g.fillStyle = '#5AC8FF'; g.fillRect(-1, -0.9, 3.8, 1.8);
   g.fillStyle = '#D8DDE6'; g.fillRect(-6, -0.4, 2, 0.8); g.fillRect(-6.4, -1.4, 0.6, 2.8); g.strokeStyle = '#8A92A0'; g.beginPath(); g.moveTo(3, 0); g.lineTo(6, 0); g.stroke(); } });
+const dangle = (P, t, o) => { if (!o.dangle) return; const sw = (o.squirm ? 0.08 * sin(t * 9) : 0.03 * sin(t * 1.6)); P.lF = [1.42, 0.16 + sw, 0]; P.lB = [1.3, 0.04 - sw, 0]; };
 const exAt = (L, t, d) => { let e = d; if (L) for (const [a, x] of L) if (t >= a) e = x; return e; };
 // gaming on a seat: both hands on the controller, thumbs mashing (o.mash), o.squirm = the bouncing hold-it wiggle
-ACTIONS.game211 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), m = o.mash ?? 1, sq = o.squirm ? 1 : 0; P.lean += 0.07 + 0.05 * sq * sin(t * 9); if (sq) P.ry -= 2.5 * abs(sin(t * 9));
+ACTIONS.game211 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), m = o.mash ?? 1, sq = o.squirm ? 1 : 0; dangle(P, t, o); P.lean += 0.07 + 0.05 * sq * sin(t * 9); if (sq) P.ry -= 2.5 * abs(sin(t * 9));
   const S = shoulderOf(P), j = sin(t * 13) * 1.2 * m; holdAt(P, 'F', 'pad211', [S[0] + 30, S[1] + 52 + j], 0); reach(P, 'B', [S[0] + 26, S[1] + 54 + j], 0.3); P.grips.push({ side: 'F', name: 'pad211' });
   P.ex = exAt(o.exAt, t, o.ex || 'determined'); P.mouth = o.mouth ?? 0.1; P.head = 0.04 + 0.02 * sin(t * 2.1); return P; };
 // Monday morning: he bends to his sore calf, one hand on it, wincing
-ACTIONS.wince211 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), k = ss((t - (o.at ?? 0.1)) / 0.45); P.lean += 0.22 * k; P.head = 0.28 * k; const J = joints(P), S = shoulderOf(P);
+ACTIONS.wince211 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), k = ss((t - (o.at ?? 0.1)) / 0.45); dangle(P, t, o); P.lean += 0.22 * k; P.head = 0.28 * k; const J = joints(P), S = shoulderOf(P);
   const C = [lerp(J.KF[0], J.AF[0], 0.38), lerp(J.KF[1], J.AF[1], 0.38)], R0 = [S[0] + 24, S[1] + 40]; reach(P, 'F', [lerp(R0[0], C[0], k), lerp(R0[1], C[1], k)], lerp(0.4, 0.1, k)); P.aB = [0.12, 0.4, 0];
   P.ex = k > 0.3 ? 'pain' : 'tired'; P.mouth = 0.25 * k; return P; };
 // walking to practice anyway: the ball under his arm, a limp bob, a wince then a determined set
-ACTIONS.limp211 = (t, o = {}) => { const P = ACTIONS.hold(t, { prop: 'ball211' }); P.ex = t < (o.set ?? 0.9) ? 'pain' : 'determined'; P.ry += 3 * max(0, sin(t * 6)); P.lean += 0.03 * sin(t * 3); return P; };
+ACTIONS.limp211 = (t, o = {}) => { const P = ACTIONS.hold(t, { prop: 'ball211' }); P.ex = t < (o.set ?? 0.9) ? 'pain' : 'determined'; P.ry -= 3 * max(0, sin(t * 6)); P.lean += 0.03 * sin(t * 3); return P; };
 // the sprint stops dead: hands to the chest, gasping
 ACTIONS.gasp211 = (t, o = {}) => { const P = ACTIONS.clutch(t, { at: o.at ?? 0.05 }); P.ex = 'scared'; P.mouth = 0.55 + 0.2 * sin(t * 9); P.lean += 0.08; return P; };
+// the sprint on the field, in place (the camera holds; speed lines sell the speed)
+ACTIONS.sprint211 = (t, o = {}) => { const P = ACTIONS.run(t, o); P.dx = 0; P.rx = 0; P.ex = 'determined'; return P; };
 // jumping jacks behind the couch, the controller still in his hand
 ACTIONS.jacks211 = (t, o = {}) => { const P = ACTIONS.cheer(0, {}), per = o.per || 0.42, k = 0.5 - 0.5 * cos(2 * PI * max(0, t) / per); P.ry = -97 - 10 * k; P.head = -0.05; P.lean = 0; P.ex = 'determined'; P.mouth = 0.3 + 0.25 * k;
-  const S = shoulderOf(P), th = lerp(0.35, 2.85, k), R = 60; holdAt(P, 'F', 'pad211', [S[0] + sin(th) * R, S[1] + cos(th) * R], th - PI / 2); reach(P, 'B', [S[0] + sin(th + 0.2) * R - 8, S[1] + cos(th + 0.2) * R], th);
+  const S = shoulderOf(P), th = lerp(0.35, 2.85, k), R = 60; holdAt(P, 'F', 'pad211', [S[0] + sin(th) * R, S[1] + cos(th) * R], th - 0.1); reach(P, 'B', [S[0] + sin(th + 0.2) * R - 8, S[1] + cos(th + 0.2) * R], th);
   P.grips.push({ side: 'F', name: 'pad211' }); P.hB = 'open'; P.lookCam = 0.6; return P; };
 // the gag: he flexes, fit and sweaty, controller in his fist
 ACTIONS.flex211 = (t, o = {}) => { const P = ACTIONS.cheer(0, {}), k = ss((t - 0.1) / 0.35), pump = 0.5 + 0.5 * sin(t * 7); P.ex = 'grin'; P.mouth = 0.6; P.head = -0.08; P.lookCam = 1; const S = shoulderOf(P);
-  holdAt(P, 'F', 'pad211', [S[0] + lerp(24, 30, k), S[1] + lerp(40, -34 - 4 * pump * k, k)], lerp(0, -1.2, k)); reach(P, 'B', [S[0] + lerp(20, 16, k), S[1] + lerp(42, -36 - 4 * pump * k, k)], lerp(0.3, PI, k));
+  holdAt(P, 'F', 'pad211', [S[0] + lerp(24, 40, k), S[1] + lerp(40, -20 - 4 * pump * k, k)], lerp(0.4, 2.5, k)); reach(P, 'B', [S[0] + lerp(20, 16, k), S[1] + lerp(42, -36 - 4 * pump * k, k)], lerp(0.3, PI, k));
   P.hB = 'fist'; P.grips.push({ side: 'F', name: 'pad211' }); return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur;
@@ -67,19 +70,19 @@ export default function spec() {
   X.whip(tL2, { dx: -150 });
   X.board(B.launchBoard, tL2, tAnd2, { label: '3 board: a new game comes out', bg: '#3A1466', diagram: false, cam: X.KC(tL2, [[tL2, 540, 960, 1.0], [tAnd2, 540, 940, 1.08]], false) });
   // ---------- 4. all weekend: the whole room, him on the bed edge (legs in view), the window cycles day/night ----------
-  const BS = 'bed_teen_s', ps = X.place(BS, 'seat', WHO, 'game211', G, 0.25, 1, { by: 'hip' }), zS = X.headZ(ps, 280), smS = seatMark(ps, 'game211', G);
-  const KF = X.jointAt(ps, 'game211', 0, G, 'KF'), AF = X.jointAt(ps, 'game211', 0, G, 'AF'), calf = [lerp(KF[0], AF[0], 0.42), lerp(KF[1], AF[1], 0.42)];
+  const GD = { ...G, dangle: 1 }, BS = 'bed_teen_s', ps = X.place(BS, 'seat', WHO, 'game211', GD, 0.25, 1, { by: 'hip' }), zS = X.headZ(ps, 280), smS = seatMark(ps, 'game211', GD);
+  const KF = X.jointAt(ps, 'game211', 0, GD, 'KF'), AF = X.jointAt(ps, 'game211', 0, GD, 'AF'), calf = [lerp(KF[0], AF[0], 0.42), lerp(KF[1], AF[1], 0.42)];
   X.whip(tAnd2, { zoom: -0.14 });
   X.shot(BS, tAnd2, tL3, { label: '4 he plays all weekend', so: { lapse: tAnd2 }, cam: X.KC(tAnd2, [[tAnd2, ps.hx + 0.3 * ps.r, ps.hy + 3.2 * ps.r, zS * 0.97], [tL3, ps.hx + 0.3 * ps.r, ps.hy + 3.1 * ps.r, zS * 1.04]]),
-    people: [X.who('me', ps, [[tAnd2 - 1, 'game211', G]])], fore: [tvGlow(ps)] });
-  X.key(tAnd2, tL3, 'pad', padKey(ps, 'game211', G, tAnd2 - 1));
+    people: [X.who('me', ps, [[tAnd2 - 1, 'game211', GD]])], fore: [tvGlow(ps)] });
+  X.key(tAnd2, tL3, 'pad', padKey(ps, 'game211', GD, tAnd2 - 1));
   // ---------- 5. fourteen hours straight: him + the wall clock spinning, 14 HOURS ----------
-  const ck = pt(BA, 'clock'), z5 = min(X.headZ(p1, 330), 1850 / (p1.hy - ck[1] + 4.2 * p1.r)), cy5 = (ck[1] - 140 + p1.hy + 2.6 * p1.r) / 2;
+  const ck = X.proj(BA, [-0.58, 1.72, -2.18]), ckR = 0.14 * ck[2], z5 = z1 * 0.74, cx5 = (p1.hx + ck[0]) / 2 + 0.6 * p1.r, cy5 = (p1.hy + ck[1]) / 2 + 0.6 * p1.r;
   X.whip(tL3, { dx: 150 });
-  X.shot(BA, tL3, tHe3, { label: '5 fourteen hours straight', so: { night: 1, spin: tL3, badge: t14 }, cam: X.KC(tL3, [[tL3, (p1.hx + ck[0]) / 2 + 0.3 * p1.r, cy5, z5 * 0.97], [tHe3, (p1.hx + ck[0]) / 2 + 0.3 * p1.r, cy5 + 10, z5 * 1.04]]),
+  X.shot(BA, tL3, tHe3, { label: '5 fourteen hours straight', so: { night: 1, spin: tL3, badge: t14 }, cam: X.KC(tL3, [[tL3, cx5, cy5, z5 * 0.97], [tHe3, cx5, cy5 - 10, z5 * 1.04]]),
     people: [X.who('me', p1, [[tL3 - 2, 'game211', { ex: 'tired', mash: 0.6 }]], { clipBelow: chA[1] })], fore: [layer(BA, 'mid'), tvGlow(p1)] });
   // ---------- 6. he doesn't even get up to pee: closer, the squirm, push toward the calf -> the portal ----------
-  const GS = { ex: 'pain', squirm: 1, mash: 0.8 }, zS6 = X.headZ(ps, 340);
+  const GS = { ex: 'pain', squirm: 1, mash: 0.8, dangle: 1 }, zS6 = X.headZ(ps, 340);
   X.whip(tHe3, { dx: -150 });
   X.shot(BS, tHe3, tL4, { label: '6 he does not get up to pee', so: { night: 1 }, cam: X.KC(tHe3, [[tHe3, ps.hx + 0.2 * ps.r, ps.hy + 2.3 * ps.r, zS6 * 0.97], [tL4 - 0.4, ps.hx + 0.2 * ps.r, ps.hy + 2.5 * ps.r, zS6 * 1.03], [tL4, calf[0], calf[1] - 0.5 * ps.r, zS6 * 1.5]]),
     people: [X.who('me', ps, [[tHe3 - 1, 'game211', GS]])], fore: [tvGlow(ps)] });
@@ -89,7 +92,7 @@ export default function spec() {
   X.board(B.legBoard, tL4, tSlow, { label: '7 board: deep in his leg, the blood', bg: '#26306E', o: LO, cam: X.KC(tL4, [[tL4, 540, 960, 1.0], [tSlow, 520, 980, 1.08]], false) });
   X.board(B.legBoard, tSlow, tL5, { tl0: tL4, label: '8 board: it slows, a clot forms', bg: '#26306E', o: LO, cam: X.KC(tSlow, [[tSlow, 520, 980, 1.08], [tSlow + 0.6, 460, 1000, 1.45], [tL5, 455, 1000, 1.5]], false) });
   // ---------- 9. Monday morning: the sun, he bends to his swollen calf (throb rings); push to the calf ----------
-  const WO = { at: 0.15 }, zS9 = X.headZ(ps, 390), calfNow = (t) => { const K = X.jointAt(ps, 'wince211', t - tL5, WO, 'KF'), A = X.jointAt(ps, 'wince211', t - tL5, WO, 'AF'); return [lerp(K[0], A[0], 0.42), lerp(K[1], A[1], 0.42)]; };
+  const WO = { at: 0.15, dangle: 1 }, zS9 = X.headZ(ps, 390), calfNow = (t) => { const K = X.jointAt(ps, 'wince211', t - tL5, WO, 'KF'), A = X.jointAt(ps, 'wince211', t - tL5, WO, 'AF'); return [lerp(K[0], A[0], 0.42), lerp(K[1], A[1], 0.42)]; };
   X.whip(tL5, { zoom: -0.14 });
   X.shot(BS, tL5, tBut, { label: '9 Monday, his calf is swollen and sore', so: { sun: 1, monday: 1 }, cam: X.KC(tL5, [[tL5, ps.hx + 0.3 * ps.r, ps.hy + 3.2 * ps.r, zS * 0.98], [tCalf, ps.hx + 0.3 * ps.r, ps.hy + 3.2 * ps.r, zS * 1.03], [tCalf + 0.5, (ps.hx + calf[0]) / 2, (ps.hy + calf[1]) / 2 + 0.6 * ps.r, zS9], [tBut, (ps.hx + calf[0]) / 2, (ps.hy + calf[1]) / 2 + 0.6 * ps.r, zS9 * 1.04]]),
     people: [X.who('me', ps, [[tL5, 'wince211', WO]])], fore: [(g, tl, v, t) => { const c = calfNow(t), k = ss((t - tL5 - 0.2) / 0.4); glow(g, c[0], c[1], 1.3 * ps.r, 'rgba(255,60,60,0.9)', 0.55 * k * (0.8 + 0.2 * sin(t * 8))); if (k > 0.5) throbRings(g, c[0], c[1], 0.55 * ps.r, t); }] });
@@ -100,10 +103,11 @@ export default function spec() {
   X.shot(SB, tBut, tL6, { label: '10 he goes to soccer practice anyway', cam: X.KC(tBut, [[tBut, pb.hx + 0.4 * pb.r, pb.hy + 1.6 * pb.r, zB * 0.97], [tL6, pb.hx + 0.35 * pb.r, pb.hy + 1.55 * pb.r, zB * 1.04]]),
     people: [X.who('me', pb, [[tBut - 0.1, 'limp211', { set: 0.9 }]])] });
   // ---------- 11. one sprint (short wide, feet ok < 1.5 s), then he stops dead: hands to the chest, gasping ----------
-  const Fd = 'field_a', pr = standOn(X, Fd, 'field', WHO, 'run', {}, 1), zR = X.headZ(pr, 230), runDx = ACTIONS.run(tStop - tL6, {}).dx * pr.sc * pr.f;
+  const Fd = 'field_a', pr = standOn(X, Fd, 'field', WHO, 'sprint211', {}, 1), zR = X.headZ(pr, 240);
   X.whip(tL6, { dx: 150 });
-  X.shot(Fd, tL6, tStop, { label: '11a one sprint', cam: X.KC(tL6, [[tL6, pr.hx + 0.25 * runDx, pr.hy + 3.2 * pr.r, zR], [tStop, pr.hx + 0.75 * runDx, pr.hy + 3.2 * pr.r, zR * 1.04]]), people: [X.who('me', pr, [[tL6, 'run', {}]])] });
-  const pg = standOn(X, Fd, 'field', WHO, 'gasp211', {}, 1); pg.x += runDx; pg.hx += runDx; pg.chest = [pg.chest[0] + runDx, pg.chest[1]]; pg.belly = [pg.belly[0] + runDx, pg.belly[1]];
+  X.shot(Fd, tL6, tStop, { label: '11a one sprint', cam: X.KC(tL6, [[tL6, pr.hx + 0.6 * pr.r, pr.hy + 3.3 * pr.r, zR], [tStop, pr.hx + 0.5 * pr.r, pr.hy + 3.3 * pr.r, zR * 1.04]]), people: [X.who('me', pr, [[tL6, 'sprint211', {}]])],
+    fore: [(g, tl, v, t) => { g.save(); g.lineCap = 'round'; for (let i = 0; i < 7; i++) { const q = ((t - tL6) * 3.2 + i / 7) % 1, y = pr.hy + (0.2 + 0.75 * i) * pr.r, x = pr.hx - (1.6 + 4 * q) * pr.r; g.strokeStyle = `rgba(255,255,255,${0.8 * (1 - q)})`; g.lineWidth = 9; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 2.2 * pr.r, y); g.stroke(); } g.restore(); }] });
+  const pg = standOn(X, Fd, 'field', WHO, 'gasp211', {}, 1);
   const zG = X.headZ(pg, 400);
   X.shot(Fd, tStop, tL7, { label: '11b he cannot breathe', cam: X.KC(tStop, [[tStop, pg.hx + 0.3 * pg.r, pg.hy + 1.6 * pg.r, zG * 0.95], [tL7, pg.hx + 0.2 * pg.r, pg.hy + 1.4 * pg.r, zG * 1.06]]),
     people: [X.who('me', pg, [[tStop, 'gasp211', {}]])], fore: [(g, tl, v, t) => { for (let i = 0; i < 2; i++) { const q = ((t - tStop) * 1.1 + i * 0.5) % 1, x = pg.hx + (i ? -1.1 : 1.05) * pg.r, y = pg.hy - 0.5 * pg.r + q * 0.9 * pg.r; g.fillStyle = `rgba(160,225,255,${0.95 * (1 - q)})`; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 22); g.quadraticCurveTo(x + 13, y, x, y + 11); g.quadraticCurveTo(x - 13, y, x, y - 22); g.fill(); g.stroke(); } }] });
@@ -114,9 +118,9 @@ export default function spec() {
   X.board(B.chestBoard, tL7, tAnd7, { label: '12 board: the clot breaks loose', bg: '#4A2A9A', o: CO, cam: X.KC(tL7, [[tL7, 540, 960, 1.0], [tAnd7, 540, 940, 1.06]], false) });
   X.board(B.chestBoard, tAnd7, tL8, { tl0: tL7, label: '13 board: stuck in his lung', bg: '#4A2A9A', o: CO, cam: X.KC(tAnd7, [[tAnd7, 540, 940, 1.06], [tAnd7 + 0.55, 470, 760, 1.6], [tL8, 465, 755, 1.68]], false) });
   // ---------- 14. in the ER: the doctor shows the syringe at the IV, the drip glows blue ----------
-  const EB = 'er2_b', pb2 = X.place(EB, 'head', WHO, 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), doc = X.place(EB, 'doc', 'docA', 'holdShow', { prop: 'syringe211', at: 0.2 }, 0.25, 1), zB2 = X.headZ(pb2, 330);
+  const EB = 'er2_w', pb2 = X.place(EB, 'head', WHO, 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), doc = X.place(EB, 'doc', 'docA', 'holdShow', { prop: 'syringe211', at: 0.2 }, 0.25, 1), zB2 = min(X.headZ(pb2, 330), 0.92 * 1080 / (abs(pb2.hx - doc.hx) + 3.4 * pb2.r)), cyB2 = (pb2.hy + doc.hy) / 2 + 0.9 * pb2.r;
   X.whip(tL8, { dx: -150 });
-  X.shot(EB, tL8, tDrug, { label: '14 in the ER, doctors give him a drug', so: { drip: tL8 + 0.6 }, cam: X.KC(tL8, [[tL8, (pb2.hx + doc.hx) / 2 + 0.3 * pb2.r, pb2.hy + 0.1 * pb2.r, zB2 * 0.97], [tDrug, (pb2.hx + doc.hx) / 2 + 0.35 * pb2.r, pb2.hy + 0.1 * pb2.r, zB2 * 1.05]]),
+  X.shot(EB, tL8, tDrug, { label: '14 in the ER, doctors give him a drug', so: { drip: tL8 + 0.6 }, cam: X.KC(tL8, [[tL8, (pb2.hx + doc.hx) / 2, cyB2, zB2 * 0.97], [tDrug, (pb2.hx + doc.hx) / 2, cyB2 - 10, zB2 * 1.04]]),
     people: [X.who('doc', doc, [[tL8 - 0.1, 'holdShow', { prop: 'syringe211', at: 0.2 }]], { clipBelow: pt(EB, 'blanket')[1] }), { ...X.who('me', pb2, [[tL8 - 1, 'bedHead', { exAt: [[0, 'tired']] }]], { clipBelow: pb2.hy + pb2.r * 0.95 }), front: true }], fore: [layer(EB, 'mid')] });
   // ---------- 15. [board] the drug breaks up the clot ----------
   X.whip(tDrug, { zoom: 0.16 });
@@ -124,7 +128,7 @@ export default function spec() {
   // ---------- 16. he made it: sitting up in the bed, a grin, the sun ----------
   const EA = 'er2_a', pa = X.place(EA, 'head', WHO, 'bedHead', { exAt: [[0, 'grin']] }, 0.25, 1), zA = X.headZ(pa, 380);
   X.whip(tL9, { zoom: -0.14 });
-  X.shot(EA, tL9, tNow, { label: '16 he made it', cam: X.KC(tL9, [[tL9, pa.hx + 0.6 * pa.r, pa.hy + 0.8 * pa.r, zA * 0.92], [tNow, pa.hx + 0.5 * pa.r, pa.hy + 0.7 * pa.r, zA * 1.0]]),
+  X.shot(EA, tL9, tNow, { label: '16 he made it', cam: X.KC(tL9, [[tL9, pa.hx + 0.5 * pa.r, pa.hy + 0.4 * pa.r, zA * 0.94], [tNow, pa.hx + 0.45 * pa.r, pa.hy + 0.35 * pa.r, zA * 1.02]]),
     people: [{ ...X.who('me', pa, [[tL9 - 2, 'bedHead', { exAt: [[0, 'grin']] }]], { clipBelow: pa.hy + pa.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- 17. now: home on the couch, gaming again ----------
   const LA = 'living_a', pl = X.place(LA, 'couchHip', WHO, 'game211', G, 0.25, 1, { by: 'hip' }), zL = X.headZ(pl, 380), smL = seatMark(pl, 'game211', G);
@@ -140,7 +144,7 @@ export default function spec() {
   const LB = 'living_b', pj = standOn(X, LB, 'behind', WHO, 'jacks211', {}, 1), zJ = X.headZ(pj, 340);
   X.whip(tDoes, { dx: 150 });
   X.shot(LB, tDoes, tL10, { label: '19 he does ten jumping jacks', cam: X.KC(tDoes, [[tDoes, pj.hx + 0.3 * pj.r, pj.hy + 1.5 * pj.r, zJ * 0.97], [tL10, pj.hx + 0.3 * pj.r, pj.hy + 1.45 * pj.r, zJ * 1.04]]),
-    people: [X.who('me', pj, [[tDoes, 'jacks211', {}]])], fore: [layer(LB, 'couch'), (g, tl, v, t) => { const n = min(10, 7 + floor((t - tDoes) / 0.42)), k = ((t - tDoes) / 0.42) % 1, s = 1 + 0.25 * max(0, 1 - k * 4), x = pj.hx + 2.4 * pj.r, y = pj.hy - 1.4 * pj.r;
+    people: [X.who('me', pj, [[tDoes, 'jacks211', {}]], { clipBelow: X.jointAt(pj, 'jacks211', 0, {}, 'H')[1] + 0.3 * pj.r })], fore: [layer(LB, 'couch'), (g, tl, v, t) => { const n = min(10, 7 + floor((t - tDoes) / 0.42)), k = ((t - tDoes) / 0.42) % 1, s = 1 + 0.25 * max(0, 1 - k * 4), x = pj.hx + 2.4 * pj.r, y = pj.hy - 1.4 * pj.r;
       g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = '#F2B233'; g.strokeStyle = INK; g.lineWidth = 8; g.beginPath(); g.arc(0, 0, 0.62 * pj.r, 0, 7); g.fill(); g.stroke(); g.fillStyle = INK; g.font = `900 ${0.62 * pj.r}px Arial Black`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(n), 0, 4); g.restore(); }] });
   X.key(tDoes, tL10, 'pad', padKey(pj, 'jacks211', {}, tDoes));
   // ---------- 20. THE GAG: he's never been in better shape: the field under the lights, a flex, controller in his fist (HARD cut + lowhit) ----------
@@ -152,14 +156,14 @@ export default function spec() {
   // ---------- plates: the live details ----------
   const tint = (g, c) => { g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = c; g.fillRect(-2000, -2000, 6000, 6000); g.restore(); };
   regPlate(BA, (g, tl, v, so, t) => { sm1(); if (so.night) { tint(g, 'rgba(110,120,230,0.32)'); const l = pt(BA, 'lamp'); glow(g, l[0], l[1], 300, 'rgba(255,190,110,0.6)', 0.6); }
-    clockFace(g, ck, 70); const u = so.spin != null ? max(0, t - so.spin) : 0; clockHands(g, ck, 70, 22 * 60 + 420 * u);
-    if (so.badge != null && t >= so.badge) { const k = ss((t - so.badge) / 0.25), s = 0.6 + 0.4 * k; g.save(); g.translate(ck[0] + 190, ck[1] + 20); g.scale(s, s); g.fillStyle = '#E8503A'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.roundRect(-150, -48, 300, 96, 40); g.fill(); g.stroke();
+    if (so.spin != null) { clockFace(g, ck, ckR); const u = max(0, t - so.spin); clockHands(g, ck, ckR, 22 * 60 + 420 * u); glow(g, ck[0], ck[1], 2.2 * ckR, 'rgba(255,230,150,0.8)', 0.4); }
+    if (so.badge != null && t >= so.badge) { const k = ss((t - so.badge) / 0.25), s = 0.6 + 0.4 * k; g.save(); g.translate(ck[0], ck[1] - 2.1 * ckR); g.scale(s * ckR / 90, s * ckR / 90); g.fillStyle = '#E8503A'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.roundRect(-150, -48, 300, 96, 40); g.fill(); g.stroke();
       g.fillStyle = '#FFFFFF'; g.font = '900 54px Arial Black'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('14 HOURS', 0, 3); g.restore(); } });
   regPlate(BS, (g, tl, v, so, t) => { smS(); const wn = pt(BS, 'window');
     if (so.lapse != null) { const u = (t - so.lapse) / 1.3, night = 0.5 - 0.5 * cos(cl(u) * 4 * PI); tint(g, `rgba(80,90,210,${0.42 * night})`); glow(g, wn[0] - 60, wn[1], 260, 'rgba(255,240,200,0.8)', 0.5 * (1 - night)); }
     if (so.night) tint(g, 'rgba(110,120,230,0.32)');
     if (so.sun) { glow(g, wn[0] - 80, wn[1], 520, 'rgba(255,226,150,0.85)', 0.6); }
-    if (so.monday) { g.save(); g.translate(wn[0] - 330, wn[1] - 250); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.roundRect(-120, -70, 240, 140, 18); g.fill(); g.stroke(); g.fillStyle = '#E8503A'; g.fillRect(-116, -66, 232, 44);
+    if (so.monday) { g.save(); g.translate(ps.hx + 2.6 * ps.r, ps.hy - 1.3 * ps.r); g.scale(ps.r / 80, ps.r / 80); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.roundRect(-120, -70, 240, 140, 18); g.fill(); g.stroke(); g.fillStyle = '#E8503A'; g.fillRect(-116, -66, 232, 44);
       g.fillStyle = INK; g.font = '900 64px Arial Black'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('MON', 0, 30); g.restore(); } });
   regPlate(EC, (g, tl, v, so, t) => { const s = 1.6; g.save(); g.strokeStyle = '#4AFF8A'; g.lineWidth = 7; g.beginPath(); for (let i = 0; i <= 40; i++) { const x = mon[0] - 110 * s + i * 5.5 * s, ph2 = (i / 40 * 3 - t * 3.5) % 1, y = mon[1] + (Math.abs(((ph2 + 1) % 1) - 0.5) < 0.05 ? -50 * s : 0); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); g.restore();
     glow(g, mon[0], mon[1], 260, 'rgba(80,255,140,0.8)', 0.6); if ((t * 3.5) % 1 < 0.3) glow(g, mon[0] + 120, mon[1] - 90, 120, 'rgba(255,60,60,0.95)', 0.9); });
