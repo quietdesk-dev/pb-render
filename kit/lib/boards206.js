@@ -69,9 +69,9 @@ export function clockBoard(g, u) { const k = ss(u / 1.0);
   for (let i = 0; i < 12; i++) { const a = i / 12 * PI * 2; g.fillStyle = INK; g.save(); g.translate(cx + sin(a) * R * 0.86, cy - cos(a) * R * 0.86); g.rotate(a); g.fillRect(-7, -22, 14, 44); g.restore(); }
   const mins = lerp(-30, 120, k) + (k > 0.99 ? 0 : 0), hA = (mins / 60) / 12 * PI * 2, mA = (mins / 60) * PI * 2, hand = (a, L, w, c) => { g.save(); g.translate(cx, cy); g.rotate(a); g.fillStyle = c; g.beginPath(); g.roundRect(-w / 2, -L, w, L + 30, w / 2); g.fill(); g.restore(); };
   hand(hA, R * 0.5, 30, INK); hand(mA, R * 0.78, 18, INK); g.fillStyle = '#E8302A'; g.beginPath(); g.arc(cx, cy, 22, 0, 7); g.fill();
-  T(g, '2:00 AM', cx, cy + R + 120, 120, '#FFE24A', { stroke: 20 });
+  T(g, '2:00 AM', 540, 330, 130, '#FFE24A', { stroke: 22 });
   // the sagging balloon drifting down at the right
-  const by = lerp(1040, 1380, ss(u / 1.5)), bx = 900 + 20 * sin(u * 1.5); g.strokeStyle = '#F4F0FF'; g.lineWidth = 4; g.beginPath(); g.moveTo(bx, by + 120); g.quadraticCurveTo(bx + 30, by + 260, bx - 10, by + 420); g.stroke();
+  const by = lerp(1180, 1460, ss(u / 1.5)), bx = 880 + 20 * sin(u * 1.5); g.strokeStyle = '#F4F0FF'; g.lineWidth = 4; g.beginPath(); g.moveTo(bx, by + 120); g.quadraticCurveTo(bx + 30, by + 260, bx - 10, by + 420); g.stroke();
   g.fillStyle = INK; g.beginPath(); g.ellipse(bx, by, 98, 122, 0.2, 0, 7); g.fill(); g.fillStyle = rad(g, bx - 30, by - 40, 10, 130, [[0, '#7AE0FF'], [1, '#1A8AC8']]); g.beginPath(); g.ellipse(bx, by, 88, 112 - 10 * ss(u / 1.5), 0.2, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,0.6)'; g.beginPath(); g.ellipse(bx - 34, by - 44, 16, 30, 0.4, 0, 7); g.fill();
   grain(g, u); vig(g, 0.4); }
 
@@ -110,7 +110,7 @@ export function redCup(g, x, y, s, rot = 0) { g.save(); g.translate(x, y); g.sca
 // an oral thermometer from the mouth with the mercury climbing (k 0-1) + a little readout
 export function thermo(g, x, y, s, k, u) { g.save(); g.translate(x, y); g.scale(s, s); g.rotate(-0.35); g.fillStyle = INK; g.beginPath(); g.roundRect(-6, -14, 190, 28, 14); g.fill(); g.fillStyle = '#F4F8FF'; g.beginPath(); g.roundRect(-2, -10, 182, 20, 10); g.fill();
   g.fillStyle = '#E8302A'; g.fillRect(4, -4, 20 + 150 * k, 8); g.beginPath(); g.arc(4, 0, 9, 0, 7); g.fill(); g.restore();
-  g.save(); g.translate(x + 150 * s, y - 140 * s); g.scale(s, s); g.fillStyle = INK; g.beginPath(); g.roundRect(-110, -50, 220, 100, 22); g.fill(); g.fillStyle = k > 0.6 ? '#E8302A' : '#F28A2A'; g.beginPath(); g.roundRect(-100, -40, 200, 80, 16); g.fill(); T(g, `${(98.6 + 5.4 * k).toFixed(1)}°F`, 0, 2, 50, '#FFFFFF'); g.restore(); }
+  g.save(); g.translate(x + 20 * s, y - 190 * s); g.scale(s, s); g.fillStyle = INK; g.beginPath(); g.roundRect(-110, -50, 220, 100, 22); g.fill(); g.fillStyle = k > 0.6 ? '#E8302A' : '#F28A2A'; g.beginPath(); g.roundRect(-100, -40, 200, 80, 16); g.fill(); T(g, `${(98.6 + 5.4 * k).toFixed(1)}°F`, 0, 2, 50, '#FFFFFF'); g.restore(); }
 // a glass 2-cup measuring jug (water), s = px per unit (~ 120 x 150 units)
 export function jug(g, x, y, s, u) { g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = INK; g.beginPath(); g.roundRect(-64, -84, 128, 168, 14); g.fill(); g.beginPath(); g.roundRect(54, -58, 46, 92, 22); g.fill();
   g.fillStyle = 'rgba(220,240,255,0.96)'; g.beginPath(); g.roundRect(-58, -78, 116, 156, 10); g.fill(); g.fillStyle = '#5AB8F0'; const lv = -38 + 3 * sin(u * 4); g.beginPath(); g.moveTo(-58, lv); for (let i = -58; i <= 58; i += 8) g.lineTo(i, lv + 3 * sin(i / 9 + u * 6)); g.lineTo(58, 72); g.quadraticCurveTo(58, 78, 50, 78); g.lineTo(-50, 78); g.quadraticCurveTo(-58, 78, -58, 72); g.closePath(); g.fill();
