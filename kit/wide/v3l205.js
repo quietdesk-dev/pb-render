@@ -16,9 +16,9 @@ const seg = (t, a, b) => ss((t - a) / (b - a)), bump = (t, a, b) => max(0, sin(c
 // crack205 (seated): both hands on his head (front hand on the jaw, back hand behind the skull); at o.at one hard wrench: the head snaps sideways
 // (lookCam 1 -> 0 turns the near-front face to his yaw side), a jolt, then pain. o.roll = a slow stiff roll before the wrench.
 ACTIONS.crack205 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), at = o.at ?? 1, w = seg(t, at - 0.1, at + 0.06), back = seg(t, at + 0.6, at + 1.2), roll = o.roll ? 0.1 * sin(t * 4.2) * (1 - seg(t, at - 0.35, at - 0.1)) : 0;
-  P.head += roll + 0.26 * w * (1 - 0.5 * back) + 0.05 * sin(t * 50) * bump(t, at, at + 0.25); P.lean -= 0.05 * w;
+  const pre = seg(t, at - 1.4, at - 0.1) * (1 - w); P.head += roll + 0.26 * w * (1 - 0.5 * back) + 0.05 * sin(t * 50) * bump(t, at, at + 0.25) + (0.14 * pre + 0.035 * sin(t * 31) * pre) * (o.roll ? 0 : 1); P.lean -= 0.05 * w - (o.roll ? 0 : 0.07 * sin(t * 5.5) * pre);
   const Hd = headOf(P); reach(P, 'F', [Hd[0] + 22, Hd[1] + 26], 2.0); reach(P, 'B', [Hd[0] - 24, Hd[1] - 4], 2.4); P.hF = 'palm'; P.hB = 'palm';
-  P.lookCam = 1 - w * (1 - 0.4 * back); P.ex = t < at ? (o.ex0 || 'determined') : t < at + 0.7 ? 'pain' : (o.ex1 || 'shocked'); P.mouth = t > at && t < at + 0.45 ? 0.5 : 0; return P; };
+  P.lookCam = (1 - (o.roll ? 0 : 0.35) * pre) * (1 - w * (1 - 0.4 * back)); P.ex = t < at ? (o.ex0 || 'determined') : t < at + 0.7 ? 'pain' : (o.ex1 || 'shocked'); P.mouth = t > at && t < at + 0.45 ? 0.5 : 0; return P; };
 // numb205 (seated): the front hand rubs the far (left) upper arm, the arm hangs, the head droops a little
 ACTIONS.numb205 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P); reach(P, 'F', [S[0] + 2 + 6 * sin(t * 9), S[1] + 40 + 4 * sin(t * 9)], 1.3); P.hF = 'palm';
   P.head = 0.1 + 0.03 * sin(t * 2); P.ex = o.ex || 'worried'; return P; };
