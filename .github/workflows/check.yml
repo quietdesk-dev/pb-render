@@ -82,10 +82,21 @@ jobs:
           python -X utf8 tools/allframes.py "$MP4" $CK/allframes | tee -a $CK/allframes.txt || true
           cp "$D/silent.checks.txt" $CK/engine-checks.txt 2>/dev/null || echo "ENGINE CHECKS: FAIL (no silent.checks.txt)" | tee -a $CK/summary.txt
           grep -E "FAIL" $CK/engine-checks.txt | grep -v "^DIAGRAMS.*PASS" | tee -a $CK/summary.txt || echo "ENGINE CHECKS: no FAIL" | tee -a $CK/summary.txt
-          if grep -v "^PICTURE PACE" $CK/summary.txt | grep -qE "^(SUBJECT MOTION|FRAME 0|LOUDNESS|FREEZE|VIEW PACE|FACE INTRUDE|FRAMING|COLOR).*FAIL|^FAIL|^[A-Z].*: FAIL"; then
-            echo "VERDICT: NOT SHIPPABLE (a gate FAILed; FACE INTRUDE on the real look goes to the boss)" | tee -a $CK/summary.txt
+          # a checker that did not run (crash = no line) or a number that did not parse = FAIL (rulebook 9.3)
+          for G in "SUBJECT MOTION:" "SUBJECT MOTION v2" "FRAME 0:" "LOUDNESS:" "FREEZE" "FRAMING:" "COLOR CHECK:"; do grep -q "^$G" $CK/summary.txt || echo "${G%:}: FAIL (the checker did not run: see finalcheck.txt)" | tee -a $CK/summary.txt; done
+          grep -q "^LOUDNESS: could not parse" $CK/summary.txt && echo "LOUDNESS: FAIL (not parsed)" | tee -a $CK/summary.txt
+          grep -q "^FREEZE.*CHECK" $CK/summary.txt && echo "FREEZE: CHECK (a freeze/black hit: look at it on the allframes sheets; ship.sh does not block it)" | tee -a $CK/summary.txt
+          BAD='^(SUBJECT MOTION|FRAME 0|LOUDNESS|FREEZE|VIEW PACE|FACE INTRUDE|FRAMING|COLOR).*FAIL|^FAIL|^[A-Z].*: FAIL'
+          if grep -v "^PICTURE PACE" $CK/summary.txt | grep -qE "$BAD"; then
+            echo "VERDICT: NOT SHIPPABLE (a gate FAILed)" | tee -a $CK/summary.txt
           else
             echo "VERDICT: SHIPPABLE" | tee -a $CK/summary.txt
+          fi
+          # FACE INTRUDE is blind on the real-people look (rulebook 8): its FAIL goes to the boss and never counts toward a drop
+          if grep -v "^PICTURE PACE" $CK/summary.txt | grep -v "^FACE INTRUDE" | grep -v "^VERDICT" | grep -qE "$BAD"; then
+            echo "VERDICT without FACE INTRUDE: NOT SHIPPABLE" | tee -a $CK/summary.txt
+          else
+            echo "VERDICT without FACE INTRUDE: SHIPPABLE" | tee -a $CK/summary.txt
           fi
           { echo '### Gates'; echo '```'; cat $CK/summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Phone copy
