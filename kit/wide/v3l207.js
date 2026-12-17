@@ -56,10 +56,10 @@ export default function spec() {
   X.whip(tL3, { zoom: 0.16 });
   X.board(B7.signBoard, tL3, tTen, { label: '6 board: 95 F outside (bank sign)', bg: '#2E8AF0', o: { flipAt: tNine - tL3 - 0.1 }, cam: X.KC(tL3, [[tL3, 540, 960, 1.0], [tTen, 540, 920, 1.08]], false) });
   // ---------- V7 ten minutes later, over a hundred inside: asleep, then the push onto the dash thermometer 95 -> 114 ----------
-  const d7 = rider(D, 'hot207', -1, { ex: 'asleep', drop: 0.2 }), p7 = d7.p, th7 = [p7.hx + 2.5 * p7.r, pt(D, 'dashTopD')[1] - 1.05 * p7.r], s7 = p7.r / 180, z7 = X.headZ(p7, 380);
+  const d7 = rider(D, 'hot207', -1, { ex: 'asleep', drop: 0.2 }), p7 = d7.p, th7 = [p7.hx + 2.0 * p7.r, p7.hy + 0.8 * p7.r], s7 = p7.r / 200, z7 = X.headZ(p7, 400);
   const v7 = (t) => lerp(95, 114, ss((t - tIts3) / (tHund3 + 0.35 - tIts3)));
   X.whip(tTen, { dx: -150 });
-  X.shot(D, tTen, tL4, { label: '7 ten minutes later: 114 inside (dash thermometer)', so: { sun: 1 }, cam: X.KC(tTen, [[tTen, p7.hx + 0.9 * p7.r, p7.hy + 0.6 * p7.r, z7 * 0.98], [tIts3 - 0.05, p7.hx + 0.9 * p7.r, p7.hy + 0.6 * p7.r, z7 * 1.02], [tIts3 + 0.4, p7.hx + 1.3 * p7.r, p7.hy + 0.9 * p7.r, z7 * 1.22], [tL4, p7.hx + 1.3 * p7.r, p7.hy + 0.9 * p7.r, z7 * 1.26]]),
+  X.shot(D, tTen, tL4, { label: '7 ten minutes later: 114 inside (dash thermometer)', so: { sun: 1 }, cam: X.KC(tTen, [[tTen, p7.hx + 0.3 * p7.r, p7.hy + 0.5 * p7.r, z7 * 0.98], [tIts3 - 0.05, p7.hx + 0.3 * p7.r, p7.hy + 0.5 * p7.r, z7 * 1.01], [tIts3 + 0.4, p7.hx + 0.8 * p7.r, p7.hy + 0.6 * p7.r, z7 * 1.15], [tL4, p7.hx + 0.8 * p7.r, p7.hy + 0.6 * p7.r, z7 * 1.18]]),
     people: [who('me', d7, tTen - 3)], fore: [layer(D, 'dash'), (g, tl, v, t) => { B7.dashThermo(g, th7[0], th7[1], s7, v7(t), t); sweatDrops(g, p7.hx, p7.hy, p7.rh, t, 4); B7.flush(g, p7.hx, p7.hy, p7.rh, 0.6); }] });
   X.key(tTen, tL4, 'thermometer', () => [th7[0] - 160 * s7, th7[1] - 100 * s7, th7[0] + 160 * s7, th7[1] + 100 * s7]);
   // ---------- V8 an hour later: the sedan at the curb from behind, a time-lapse sun arc, heat haze off the roof (insert, no person) ----------
@@ -106,7 +106,7 @@ export default function spec() {
   X.whip(tL8, { dx: -150 });
   X.shot(SA, tL8, tAnd8, { label: '16 firefighters smash the glass', cam: X.KC(tL8, [[tL8, p16.hx + 0.5 * p16.r, p16.hy + (960 - 760) / z16, z16 * 0.96], [tSmash, p16.hx + 0.6 * p16.r, p16.hy + (960 - 780) / z16, z16 * 1.0], [tAnd8, p16.hx + 0.7 * p16.r, p16.hy + (960 - 800) / z16, z16 * 1.04]]),
     people: [X.who('fire', p16, [[tL8, 'smash207', fo]])], fore: [(g, tl, v, t) => { const H = hand16(t), S = sh16(t); B7.halligan(g, H, atan2(H[1] - S[1], H[0] - S[0]), 2.6 * p16.r); const hd = head16(t); B7.helmet(g, hd[0], hd[1], p16.rh, 1); },
-      layer(SA, 'car'), (g, tl, v, t) => B7.shards(g, hit[0] + 1.6 * p16.r, hit[1] + 0.6 * p16.r, ss((t - tSmash) / 0.7), p16.r / 90)] });
+      layer(SA, 'car'), (g, tl, v, t) => B7.shards(g, hit[0] + 2.2 * p16.r, hit[1] + 1.5 * p16.r, ss((t - tSmash) / 0.7), p16.r / 90)] });
   // ---------- V17 the ER packs him in ice: gloved hands drop ice packs on him ----------
   const ER = 'er_alt_a', pE = X.place(ER, [0, 0.93, -2.27], 'hot207', 'sleepHead', { at: 0 }, 0.25, 1), zE = X.headZ(pE, 400), hd0 = pt(ER, 'head'), off = [pE.hx - hd0[0], pE.hy - hd0[1]];
   const packs = [[tPacks, -1.0, 1.2, -0.3], [tPacks + 0.18, -2.0, 1.8, 0.2], [tPacks + 0.36, -2.9, 2.3, -0.1], [tPacks - 0.5, 1.3, 1.0, 0.3]].map(([t0, dx, dy, rot]) => [t0, pE.hx + dx * pE.r, pE.hy + dy * pE.r, rot]);
