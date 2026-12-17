@@ -28,8 +28,8 @@ export default function spec() {
   const tL6 = w(6, 'His') - 0.05, tBursts = w(6, 'bursts'), tLeaks = w(6, 'leaks'), tInto6 = w(6, 'into') - 0.04, tL7 = w(7, 'By') - 0.04, tL8 = L0(8), tDoc = w(8, 'doctors') - 0.04, tSurg = w(8, 'surgery') - 0.04;
   const tL9 = w(9, 'bladder') - 0.14, tTwo = w(9, 'two'), tGag = w(9, 'This') - 0.05;
   // ---------- V1 frame 0: him in the bathroom line at the back door (BATHROOM sign), red cup, squirming, sweating (yard_b_dusk) ----------
-  const YB = 'yard_b_dusk', hdY = 0.89, qPos = [[0.45, 2.62, 'q1'], [0.72, 2.42, 'q2'], [1.0, 2.2, 'q3']], doorP = pt(YB, 'door');
-  const pH = X.place(YB, [1.3, hdY, 1.95], 'pee', 'wait206', {}, 0.25, 1), zH = X.headZ(pH, 420);
+  const YB = 'yard_b_dusk', hdY = 0.89, qPos = [[0.7, 2.62, 'q1'], [0.97, 2.42, 'q2'], [1.24, 2.2, 'q3']], doorP = pt(YB, 'door');
+  const pH = X.place(YB, [1.52, hdY, 1.97], 'pee', 'wait206', {}, 0.25, 1), zH = X.headZ(pH, 420);
   const Q = qPos.map(([x, z, who], i) => ({ who, p: X.place(YB, [x, hdY, z], who, 'wait206', { ex: i === 1 ? 'tired' : 'pain' }, 0.25, 1) }));
   const lineFolk = (t0) => [...Q.map((q, i) => ({ ...X.who('q' + i, q.p, [[t0 - 1 - i * 0.3, 'wait206', { ex: i === 1 ? 'tired' : 'pain' }]]), yaw: 0.5 })), X.who('me', pH, [[t0 - 1, 'wait206', {}]])];
   const cyIn = (cy, z) => min(cy, 2880 - 960 / z - 220);   // keep the view inside the plate bottom (KC does not clamp y here: black bar in st3/st4)
@@ -52,7 +52,7 @@ export default function spec() {
   // ---------- V4 the bathroom line is huge: the whole line to the door, push to him at the back ----------
   X.whip(tParty, { dx: 150 });
   const cxL = (pH.hx + doorP[0]) / 2, zL = max(0.8, 1080 / (abs(doorP[0] - pH.hx) + 4.0 * pH.r));
-  X.shot(YB, tParty, tAnd2, { label: '4 the bathroom line is huge', cam: X.KC(tParty, [[tParty, cxL, cyIn(pH.hy + 1.2 * pH.r, zL), zL], [tParty + 0.9, pH.hx + 1.8 * pH.r, cyIn(pH.hy + 1.2 * pH.r, zL * 1.06), zL * 1.06], [tAnd2, pH.hx + 0.9 * pH.r, cyIn(pH.hy + 0.95 * pH.r, zH * 1.06), zH * 1.06]]),
+  X.shot(YB, tParty, tAnd2, { label: '4 the bathroom line is huge', cam: X.KC(tParty, [[tParty, cx1, pH.hy + 1.0 * pH.r, z1 * 0.97], [tParty + 1.0, cx1 - 0.3 * pH.r, pH.hy + 1.0 * pH.r, z1 * 1.02], [tAnd2, pH.hx + 1.0 * pH.r, pH.hy + 1.0 * pH.r, zH]]),
     people: lineFolk(tParty), fore: [sign, cupAt(pH, 'wait206', {}, tParty - 1)] });
   // ---------- V5 and he keeps drinking: behind the kitchen island at night, he chugs another cup ----------
   const KI = 'kitchen2_i_night', DR = { prop: 'cup' }, clipK = pt(KI, 'islandBack')[1] - 4, pK0 = X.place(KI, 'islandHead', 'pee', 'drink', DR, 0.25, 1), pK = X.place(KI, [pK0.hx, clipK - 3.1 * pK0.r, ppm(KI, 'islandHead')], 'pee', 'drink', DR, 0.25, 1), zK = X.headZ(pK, 420), bowlK = pt(KI, 'bowlI');
@@ -84,7 +84,7 @@ export default function spec() {
   // ---------- V11 onto the coffee table: the slam (hard cut + shake), chips fly ----------
   const SL = { at: 0.12 }, a11 = seated(LA, 'couchHip', 'pee', 'slam206', SL), p11 = a11.p, z11 = X.headZ(p11, 300);
   X.shake(tOnto + 0.12, 26, 0.45);
-  X.shot(LA, tOnto, tL6, { label: '11 belly-first onto the coffee table', cam: X.KC(tOnto, [[tOnto, p11.hx + 1.6 * p11.r, p11.hy + 2.2 * p11.r, z11 * 0.98], [tL6, p11.hx + 1.8 * p11.r, p11.hy + 2.4 * p11.r, z11 * 1.04]]),
+  X.shot(LA, tOnto, tL6, { label: '11 belly-first onto the coffee table', cam: X.KC(tOnto, [[tOnto, p11.hx + 2.1 * p11.r, p11.hy + 2.2 * p11.r, z11 * 0.98], [tL6, p11.hx + 2.3 * p11.r, p11.hy + 2.4 * p11.r, z11 * 1.04]]),
     people: [X.who('me', p11, [[tOnto, 'slam206', a11.o]])], fore: [layer(LA, 'table'), mess(LA, [p11.hx + 1.0 * p11.r, tbA[1]], sA, (t) => cl((t - tOnto - 0.12) / 0.9))] });
   // ---------- V12 [board] his bladder bursts, and pee leaks ----------
   X.whip(tL6, { zoom: 0.18 });
@@ -92,7 +92,7 @@ export default function spec() {
   // ---------- V13 into his belly: he is slumped on the table, in pain ----------
   const S13 = { seated: 1, at: -1, ex: 'pain' };
   X.whip(tInto6, { dx: -150 });
-  X.shot(LA, tInto6, tL7, { label: '13 into his belly (slumped on the table, pain)', cam: X.KC(tInto6, [[tInto6, p11.hx + 2.0 * p11.r, p11.hy + 2.5 * p11.r, z11 * 1.1], [tL7, p11.hx + 2.0 * p11.r, p11.hy + 2.5 * p11.r, z11 * 1.16]]),
+  X.shot(LA, tInto6, tL7, { label: '13 into his belly (slumped on the table, pain)', cam: X.KC(tInto6, [[tInto6, p11.hx + 2.6 * p11.r, p11.hy + 2.5 * p11.r, z11 * 1.1], [tL7, p11.hx + 2.6 * p11.r, p11.hy + 2.5 * p11.r, z11 * 1.16]]),
     people: [X.who('me', p11, [[tInto6, 'slam206', S13]])], fore: [layer(LA, 'table'), mess(LA, [p11.hx + 1.0 * p11.r, tbA[1]], sA, () => 1), (g, tl, v, t) => B6.sweatDrops(g, p11.hx, p11.hy + 52 * p11.r / 31 * 0, p11.rh, t, 2)] });
   // ---------- V14 by morning: in bed, flushed, sweating, the thermometer climbing ----------
   const BL = 'bed_teen_b', pB = X.place(BL, 'lieHead', 'peeHot', 'sleepHead', { at: 99 }, 0.25, 1), zB = X.headZ(pB, 420);
