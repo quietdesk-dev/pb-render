@@ -1,0 +1,107 @@
+name: check
+# The ship.sh gates IN THE CLOUD (B1, 2026-12-17; the PC has no free RAM): on the mp4 of a finished render.yml run:
+#   finalcheck (subject_motion x2 + FRAME 0, picture_pace, framing_check, color_check, freeze/black, loudness, ffprobe, 1 fps + 10 fps sheets)
+#   + view_pace + face_intrude + allframes (every frame, 30 per sheet) + the engine's silent.checks.txt FAIL lines
+#   + a phone copy (crf 25, 1080x1920, must be < 30 MB).
+# Run: bash kit/lib/gh_run.sh check.yml <download dir> -f render_run=<render run id> -f id=s204 -f out_name="<Exact Title>" [-f spec=v3l204]
+# Artifact check-<id>-<run id>: summary.txt (the gate lines + VERDICT), finalcheck.txt, view_pace.*, face_intrude.* (+ crops), allframes/,
+#   final_1fps.jpg, first3s_10fps.jpg, engine-checks.txt, phone/<title>.mp4. The job is RED when a gate FAILs (the artifact is still uploaded).
+# The gate tools live in tools/ (copies of "The Trial studio/tools/*.py"): re-copy them after any local edit.
+on:
+  workflow_dispatch:
+    inputs:
+      render_run: { description: "run id of a finished render.yml run (its artifact must still exist)", required: true }
+      id: { description: "short id, e.g. s204", required: true }
+      out_name: { description: "the mp4 name in the render artifact, without .mp4 (= the title)", required: true }
+      spec: { description: "spec in kit/wide without .js, for face_intrude's allow list (blank = v3l<id number>)", required: false, default: "" }
+      phone: { description: "1 = make the phone copy", required: false, default: "1" }
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      RUN: ${{ inputs.render_run }}
+      ID: ${{ inputs.id }}
+      TITLE: ${{ inputs.out_name }}
+      SPEC: ${{ inputs.spec }}
+      PHONE: ${{ inputs.phone }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            kit/lib
+            kit/wide
+            tools
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Cache ffmpeg
+        id: ffcache
+        uses: actions/cache@v4
+        with:
+          path: ~/ffmpeg
+          key: ffmpeg-btbn-n9.0-linux64-gpl-v1
+      - name: Get ffmpeg (BtbN static build)
+        if: steps.ffcache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/ffmpeg
+          curl -sSL -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-linux64-gpl-9.1.tar.xz
+          tar -xJf /tmp/ff.tar.xz -C ~/ffmpeg --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+          rm /tmp/ff.tar.xz
+      - name: Tools
+        run: |
+          set -euo pipefail
+          echo "$HOME/ffmpeg" >> "$GITHUB_PATH"
+          pip install -q numpy==2.5.4 opencv-python-headless pillow
+          sudo apt-get install -y -qq fonts-dejavu-core > /dev/null 2>&1 || true
+          ls /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+          # finalcheck.py finds the tools at <repo>/../tools (= "The Trial studio/tools" on the laptop)
+          mkdir -p ../tools && cp tools/*.py ../tools/
+      - name: Get the render
+        run: |
+          set -euo pipefail
+          case "$TITLE" in */*|*\\*) echo "::error::out_name may not contain slashes"; exit 1;; esac
+          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -D in
+          D=$(ls -d in/render-* | head -1)
+          [ -s "$D/$TITLE.mp4" ] || { echo "::error::no '$TITLE.mp4' in $D"; ls -la "$D"; exit 1; }
+          echo "D=$D" >> "$GITHUB_ENV"
+      - name: Gates
+        run: |
+          set -uo pipefail
+          CK=out; mkdir -p $CK
+          MP4="$D/$TITLE.mp4"; FJ="$D/silent.frames.json"
+          python -X utf8 kit/lib/finalcheck.py "$MP4" "$FJ" "$D/sound.json" $CK | grep -E "MOTION|FRAME 0|FREEZE|LOUD|PICTURE PACE|FRAMING|COLOR" | sort -u | tee $CK/summary.txt
+          S=${SPEC:-v3l${ID#s}}; SPECARG=(); [ -f "kit/wide/$S.js" ] && SPECARG=(--spec "kit/wide/$S.js")
+          python -X utf8 tools/view_pace.py "$MP4" --shots "$FJ" --json $CK/view_pace.json > $CK/view_pace.txt 2>&1 || true
+          python -X utf8 tools/face_intrude.py "$MP4" --shots "$FJ" "${SPECARG[@]}" --json $CK/face_intrude.json --crops $CK > $CK/face_intrude.txt 2> $CK/face_intrude.err || true
+          for C in "VIEW PACE:view_pace" "FACE INTRUDE:face_intrude"; do grep -hE "^${C%%:*}:" "$CK/${C##*:}.txt" | tee -a $CK/summary.txt || echo "${C%%:*}: FAIL (the checker did not run: see ${C##*:}.txt)" | tee -a $CK/summary.txt; done
+          python -X utf8 tools/allframes.py "$MP4" $CK/allframes | tee -a $CK/allframes.txt || true
+          cp "$D/silent.checks.txt" $CK/engine-checks.txt 2>/dev/null || echo "ENGINE CHECKS: FAIL (no silent.checks.txt)" | tee -a $CK/summary.txt
+          grep -E "FAIL" $CK/engine-checks.txt | grep -v "^DIAGRAMS.*PASS" | tee -a $CK/summary.txt || echo "ENGINE CHECKS: no FAIL" | tee -a $CK/summary.txt
+          if grep -v "^PICTURE PACE" $CK/summary.txt | grep -qE "^(SUBJECT MOTION|FRAME 0|LOUDNESS|FREEZE|VIEW PACE|FACE INTRUDE|FRAMING|COLOR).*FAIL|^FAIL|^[A-Z].*: FAIL"; then
+            echo "VERDICT: NOT SHIPPABLE (a gate FAILed; FACE INTRUDE on the real look goes to the boss)" | tee -a $CK/summary.txt
+          else
+            echo "VERDICT: SHIPPABLE" | tee -a $CK/summary.txt
+          fi
+          { echo '### Gates'; echo '```'; cat $CK/summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Phone copy
+        if: inputs.phone == '1'
+        run: |
+          set -euo pipefail
+          mkdir -p out/phone
+          ffmpeg -v error -y -i "$D/$TITLE.mp4" -c:v libx264 -preset slow -crf 25 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "out/phone/$TITLE.mp4"
+          B=$(stat -c %s "out/phone/$TITLE.mp4"); echo "PHONE: $((B / 1048576)) MB ($B bytes) -> $([ $B -lt 31457280 ] && echo PASS || echo FAIL)" | tee -a out/summary.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: check-${{ inputs.id }}-${{ github.run_id }}
+          path: out/
+          retention-days: 3
+      - name: Verdict
+        run: |
+          grep -q "^VERDICT: SHIPPABLE" out/summary.txt || { echo "::error::a gate FAILed: see summary.txt"; exit 2; }
+          ! grep -q "^PHONE: .*FAIL" out/summary.txt || { echo "::error::phone copy over 30 MB"; exit 2; }
