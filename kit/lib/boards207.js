@@ -97,8 +97,8 @@ export function eggBoard(g, u, o = {}) { sky(g, '#FF9A3A', '#FFE6A0'); sunGlare(
   g.fillStyle = INK; g.beginPath(); g.arc(ex - 6, ey - 8, 30, 0, 7); g.fill(); g.fillStyle = '#FFB81E'; g.beginPath(); g.arc(ex - 6, ey - 8, 24, 0, 7); g.fill(); g.fillStyle = '#FFF0A0'; g.beginPath(); g.arc(ex - 14, ey - 16, 8, 0, 7); g.fill();
   for (let i = 0; i < 6; i++) { const q = fr(u * 2 + i / 6); g.fillStyle = `rgba(255,255,255,${0.8 * (1 - q)})`; g.beginPath(); g.arc(ex - 60 + rnd(i) * 120, ey - 20 - q * 70, 6 + 6 * q, 0, 7); g.fill(); }
   vig(g, 0.35); grain(g, u); }
-export function signBoard(g, u, o = {}) { sky(g, '#2E8AF0', '#AEE0FF'); sunGlare(g, 220, 300, 110, u); grocery(g, 1240); lot(g, 1240, u); sedan(g, 600, 1720, 0.9, u, { hot: 0.6 });
-  const flip = ss((u - (o.flipAt ?? 0.5)) / 0.25), cx = 560, cy = 560; g.fillStyle = INK; g.fillRect(cx - 26, cy + 180, 52, 700); g.fillStyle = '#6A6E80'; g.fillRect(cx - 16, cy + 180, 32, 700);
+export function signBoard(g, u, o = {}) { const flip = ss((u - (o.flipAt ?? 0.5)) / 0.25), cx = 560, cy = 560; sky(g, '#2E8AF0', '#AEE0FF'); sunGlare(g, 220, 300, 110, u);
+  g.fillStyle = INK; g.fillRect(cx - 26, cy + 180, 52, 700); g.fillStyle = '#6A6E80'; g.fillRect(cx - 16, cy + 180, 32, 700); grocery(g, 1240); lot(g, 1240, u); sedan(g, 600, 1720, 0.9, u, { hot: 0.6 });
   g.fillStyle = INK; rr(g, cx - 380, cy - 220, 760, 420, 30); g.fill(); g.fillStyle = '#1E3ED8'; rr(g, cx - 366, cy - 206, 732, 392, 24); g.fill(); T(g, 'FIRST BANK', cx, cy - 150, 52, '#FFFFFF');
   g.fillStyle = '#120808'; rr(g, cx - 320, cy - 100, 640, 250, 16); g.fill(); g.save(); g.beginPath(); g.rect(cx - 320, cy - 100, 640, 250); g.clip();
   T(g, '12:04 PM', cx, cy + 25 - 250 * flip, 112, '#FFB020'); T(g, '95°F', cx, cy + 25 + 250 * (1 - flip), 150, '#FF4A2A'); g.restore(); if (flip > 0.5) glow(g, cx, cy + 25, 380, 'rgba(255,90,40,0.6)', 0.35);
@@ -156,5 +156,5 @@ export function ovenBoard(g, u, o = {}) { const ding = u - (o.dingAt ?? 99);
   g.strokeStyle = 'rgba(80,40,20,0.7)'; g.lineWidth = 8; for (let x = 200; x < 900; x += 60) { g.beginPath(); g.moveTo(x, 1300); g.lineTo(x, 1320); g.stroke(); } g.fillStyle = 'rgba(80,40,20,0.7)'; g.fillRect(170, 1305, 740, 8);
   sedan(g, 540, 1300, 0.85, u, { hot: 1 }); g.fillStyle = 'rgba(255,255,255,0.22)'; g.beginPath(); g.moveTo(220, 620); g.lineTo(380, 620); g.lineTo(220, 1100); g.lineTo(160, 1100); g.fill(); g.restore();
   g.fillStyle = INK; rr(g, 260, 1580, 560, 70, 35); g.fill(); g.fillStyle = '#C8CCD8'; rr(g, 270, 1590, 540, 50, 25); g.fill();
-  if (ding > 0 && ding < 0.8) { const b = ss(ding / 0.15); g.save(); g.translate(880, 200); g.rotate(0.15); g.scale(b, b); g.fillStyle = INK; rr(g, -170, -70, 340, 140, 30); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, -158, -58, 316, 116, 24); g.fill(); T(g, 'DING!', 0, 4, 76, '#E8302A'); g.restore(); }
+  if (ding > 0 && ding < 0.8) { const b = ss(ding / 0.15); g.save(); g.translate(760, 190); g.rotate(0.12); g.scale(b, b); g.fillStyle = INK; rr(g, -170, -70, 340, 140, 30); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, -158, -58, 316, 116, 24); g.fill(); T(g, 'DING!', 0, 4, 76, '#E8302A'); g.restore(); }
   vig(g, 0.3); grain(g, u); }
