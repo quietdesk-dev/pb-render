@@ -80,7 +80,7 @@ export function clotBoard(g, u, o = {}) { const k = ss(u / 1.3), X0 = 170, X1 = 
   // blood cells: stream up; the ones near the clot slow down and pile up
   const gap = X1 - 40 - R * 0.95; for (let i = 0; i < 34; i++) { const lane = rnd(i + 1), x0 = lerp(X0 + 60, X1 - 60, lane), stuck = x0 > gap - 30, q = fr(rnd(i) + u * (stuck ? 0.08 : 0.42)), y = 1980 - q * 2100;
     const x = stuck && abs(y - ty) < R ? min(x0, gap - 20 + 20 * rnd(i)) : x0, s = 1 + 0.15 * sin(u * 4 + i); g.save(); g.translate(x, y); g.rotate(i); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 44 * s, 28 * s, 0, 0, 7); g.fill(); g.fillStyle = '#E8303A'; g.beginPath(); g.ellipse(0, 0, 38 * s, 22 * s, 0, 0, 7); g.fill(); g.fillStyle = '#A8121E'; g.beginPath(); g.ellipse(0, 0, 16 * s, 8 * s, 0, 0, 7); g.fill(); g.restore(); }
-  const lk = ss((u - 0.35) / 0.3); if (lk > 0) { g.globalAlpha = lk; T(g, 'CLOT', 520, ty + 380, 110, '#FFE24A', { stroke: 20 }); arrow(g, 560, ty + 300, X1 - R * 0.6, ty + 60, '#FFE24A', 14); g.globalAlpha = 1; }
+  const lk = ss((u - 0.35) / 0.3); if (lk > 0) { g.globalAlpha = lk; T(g, 'CLOT', 470, ty - 420, 120, '#FFE24A', { stroke: 20 }); arrow(g, 560, ty - 340, X1 - R * 0.6, ty - 60, '#FFE24A', 14); g.globalAlpha = 1; }
   grain(g, u); vig(g, 0.35); }
 export function numbBoard(g, u, o = {}) { const k = ss((u - 0.15) / 1.0), drop = ss((u - (o.dropAt ?? 0.6)) / 0.45);
   // the coral couch cushion (tufted, stitched, lit from the lamp at the top right)
@@ -88,7 +88,7 @@ export function numbBoard(g, u, o = {}) { const k = ss((u - 0.15) / 1.0), drop =
   glow(g, 900, 200, 700, 'rgba(255,230,180,0.6)', 0.5);
   // the arm from the yellow sleeve (top left) down to the hand (low right); the skin drains toward grey-blue from the shoulder down (k)
   const sk = (q) => { const d = cl(k * 1.6 - q * 0.6); return `rgb(${Math.round(lerp(185, 150, d))},${Math.round(lerp(124, 150, d))},${Math.round(lerp(85, 178, d))})`; };
-  g.save(); g.translate(560, 1000); g.rotate(0.62); g.fillStyle = INK; g.beginPath(); g.roundRect(-760, -170, 1180, 340, 170); g.fill(); g.fillStyle = lin(g, -760, 0, 420, 0, [[0, sk(0)], [0.5, sk(0.5)], [1, sk(1)]]); g.beginPath(); g.roundRect(-748, -158, 1156, 316, 158); g.fill();
+  g.save(); g.translate(420, 960); g.rotate(0.62); g.fillStyle = INK; g.beginPath(); g.roundRect(-760, -170, 1180, 340, 170); g.fill(); g.fillStyle = lin(g, -760, 0, 420, 0, [[0, sk(0)], [0.5, sk(0.5)], [1, sk(1)]]); g.beginPath(); g.roundRect(-748, -158, 1156, 316, 158); g.fill();
   g.fillStyle = 'rgba(255,255,255,0.16)'; g.beginPath(); g.roundRect(-700, -140, 1060, 70, 35); g.fill();
   g.fillStyle = INK; g.beginPath(); g.ellipse(470, 0, 180, 200, 0, 0, 7); g.fill(); g.fillStyle = sk(1); g.beginPath(); g.ellipse(470, 0, 166, 186, 0, 0, 7); g.fill();
   // fingers: they start curled around the keys, then go slack (open)
@@ -139,7 +139,7 @@ export function jarBoard(g, u, o = {}) { const pop = o.popAt ?? 1.5, tw = u < po
   // two big hands (his skin) gripping the lid from both sides, wrenching
   for (const d of [-1, 1]) { g.save(); g.translate(540 + d * 400 + shake, 590 + d * 30 * tw); g.rotate(d * (0.3 + 0.2 * tw)); g.fillStyle = INK; g.beginPath(); g.roundRect(-110, -95, 220, 190, 70); g.fill(); g.fillStyle = HERO.skin; g.beginPath(); g.roundRect(-98, -83, 196, 166, 60); g.fill();
     for (let i = 0; i < 4; i++) { g.strokeStyle = HERO.dk; g.lineWidth = 7; g.beginPath(); g.moveTo(-d * 80, -55 + i * 36); g.lineTo(-d * 20, -55 + i * 36); g.stroke(); } g.fillStyle = '#F2C230'; g.fillRect(d > 0 ? 80 : -170, -90, 90, 180); g.strokeStyle = INK; g.lineWidth = 8; g.strokeRect(d > 0 ? 80 : -170, -90, 90, 180); g.restore(); }
-  const pk = u - pop; if (pk > 0) { crackBurst(g, 540, 380, 260, cl(pk / 0.5)); for (const d of [-1, 1]) { g.strokeStyle = '#FFFFFF'; g.lineWidth = 12; g.lineCap = 'round'; g.globalAlpha = cl(1 - pk / 0.6); g.beginPath(); g.arc(540, 380, 330, d > 0 ? -0.6 : PI - 0.2, d > 0 ? 0.2 : PI + 0.6); g.stroke(); g.globalAlpha = 1; } }
+  const pk = u - pop; if (pk > 0) { crackBurst(g, 170, 620, 150, cl(pk / 0.5)); crackBurst(g, 910, 620, 150, cl(pk / 0.5), 0.4); for (const d of [-1, 1]) { g.strokeStyle = '#FFFFFF'; g.lineWidth = 12; g.lineCap = 'round'; g.globalAlpha = cl(1 - pk / 0.6); g.beginPath(); g.arc(540, 380, 330, d > 0 ? -0.6 : PI - 0.2, d > 0 ? 0.2 : PI + 0.6); g.stroke(); g.globalAlpha = 1; } }
   grain(g, u); vig(g, 0.25); }
 // a pickle jar prop on a counter (plate px, s = px per unit): glass, brine, pickles, a gold lid
 export function jarProp(g, x, y, s, u) { g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = 'rgba(0,0,0,0.3)'; g.beginPath(); g.ellipse(0, 4, 74, 14, 0, 0, 7); g.fill(); g.fillStyle = INK; g.beginPath(); g.roundRect(-70, -190, 140, 194, 24); g.fill();
