@@ -1,0 +1,632 @@
+{
+ "s210_001": {
+  "start": 0.0,
+  "end": 3.305,
+  "onsets": [],
+  "text": "This guy laughed so hard, he passed out. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "laughed",
+    0.526,
+    0.776
+   ],
+   [
+    "so",
+    0.851,
+    1.026
+   ],
+   [
+    "hard,",
+    1.076,
+    1.376
+   ],
+   [
+    "he",
+    1.426,
+    1.501
+   ],
+   [
+    "passed",
+    1.551,
+    1.876
+   ],
+   [
+    "out.",
+    1.926,
+    2.11
+   ],
+   [
+    "Here's",
+    2.376,
+    2.601
+   ],
+   [
+    "what",
+    2.651,
+    2.751
+   ],
+   [
+    "happened.",
+    2.801,
+    3.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_002": {
+  "start": 3.305,
+  "end": 6.585,
+  "onsets": [],
+  "text": "At a diner, his buddy snorts soda out his nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    3.626,
+    3.676
+   ],
+   [
+    "a",
+    3.676,
+    3.851
+   ],
+   [
+    "diner,",
+    3.851,
+    4.226
+   ],
+   [
+    "his",
+    4.301,
+    4.426
+   ],
+   [
+    "buddy",
+    4.476,
+    4.751
+   ],
+   [
+    "snorts",
+    4.851,
+    5.201
+   ],
+   [
+    "soda",
+    5.276,
+    5.576
+   ],
+   [
+    "out",
+    5.626,
+    5.751
+   ],
+   [
+    "his",
+    5.776,
+    5.901
+   ],
+   [
+    "nose.",
+    5.951,
+    6.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_003": {
+  "start": 6.585,
+  "end": 8.455,
+  "onsets": [],
+  "text": "He loses it and can't breathe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.651,
+    6.726
+   ],
+   [
+    "loses",
+    6.776,
+    7.126
+   ],
+   [
+    "it",
+    7.176,
+    7.251
+   ],
+   [
+    "and",
+    7.276,
+    7.351
+   ],
+   [
+    "can't",
+    7.401,
+    7.676
+   ],
+   [
+    "breathe.",
+    7.751,
+    8.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_004": {
+  "start": 8.455,
+  "end": 11.655,
+  "onsets": [],
+  "text": "Every laugh squeezes his chest, so less blood reaches his heart.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    8.501,
+    8.751
+   ],
+   [
+    "laugh",
+    8.801,
+    9.076
+   ],
+   [
+    "squeezes",
+    9.126,
+    9.501
+   ],
+   [
+    "his",
+    9.526,
+    9.65
+   ],
+   [
+    "chest,",
+    9.726,
+    10.076
+   ],
+   [
+    "so",
+    10.151,
+    10.251
+   ],
+   [
+    "less",
+    10.301,
+    10.501
+   ],
+   [
+    "blood",
+    10.576,
+    10.826
+   ],
+   [
+    "reaches",
+    10.876,
+    11.201
+   ],
+   [
+    "his",
+    11.226,
+    11.351
+   ],
+   [
+    "heart.",
+    11.401,
+    11.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_005": {
+  "start": 11.655,
+  "end": 14.455,
+  "onsets": [],
+  "text": "Ten seconds in, his face goes white.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Ten",
+    12.076,
+    12.276
+   ],
+   [
+    "seconds",
+    12.351,
+    12.676
+   ],
+   [
+    "in,",
+    12.726,
+    12.876
+   ],
+   [
+    "his",
+    12.926,
+    13.051
+   ],
+   [
+    "face",
+    13.101,
+    13.326
+   ],
+   [
+    "goes",
+    13.376,
+    13.601
+   ],
+   [
+    "white.",
+    13.676,
+    13.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_006": {
+  "start": 14.455,
+  "end": 18.175,
+  "onsets": [],
+  "text": "His eyes roll back, and he falls face-first into his pancakes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.732,
+    14.857
+   ],
+   [
+    "eyes",
+    14.932,
+    15.257
+   ],
+   [
+    "roll",
+    15.307,
+    15.532
+   ],
+   [
+    "back,",
+    15.582,
+    15.832
+   ],
+   [
+    "and",
+    15.882,
+    15.957
+   ],
+   [
+    "he",
+    15.982,
+    16.057
+   ],
+   [
+    "falls",
+    16.132,
+    16.407
+   ],
+   [
+    "face-first",
+    16.482,
+    17.032
+   ],
+   [
+    "into",
+    17.057,
+    17.232
+   ],
+   [
+    "his",
+    17.257,
+    17.36
+   ],
+   [
+    "pancakes.",
+    17.432,
+    18.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_007": {
+  "start": 18.175,
+  "end": 21.105,
+  "onsets": [],
+  "text": "His friends think he's joking and laugh even harder.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.482,
+    18.607
+   ],
+   [
+    "friends",
+    18.657,
+    18.957
+   ],
+   [
+    "think",
+    19.007,
+    19.157
+   ],
+   [
+    "he's",
+    19.182,
+    19.332
+   ],
+   [
+    "joking",
+    19.407,
+    19.857
+   ],
+   [
+    "and",
+    19.907,
+    19.982
+   ],
+   [
+    "laugh",
+    20.032,
+    20.332
+   ],
+   [
+    "even",
+    20.382,
+    20.657
+   ],
+   [
+    "harder.",
+    20.707,
+    21.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_008": {
+  "start": 21.105,
+  "end": 25.195,
+  "onsets": [],
+  "text": "He hits his head on the floor, and an ambulance rushes him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    21.432,
+    21.507
+   ],
+   [
+    "hits",
+    21.557,
+    21.732
+   ],
+   [
+    "his",
+    21.757,
+    21.882
+   ],
+   [
+    "head",
+    21.932,
+    22.082
+   ],
+   [
+    "on",
+    22.132,
+    22.232
+   ],
+   [
+    "the",
+    22.232,
+    22.282
+   ],
+   [
+    "floor,",
+    22.357,
+    22.707
+   ],
+   [
+    "and",
+    22.757,
+    22.832
+   ],
+   [
+    "an",
+    22.882,
+    22.932
+   ],
+   [
+    "ambulance",
+    23.007,
+    23.507
+   ],
+   [
+    "rushes",
+    23.582,
+    23.907
+   ],
+   [
+    "him",
+    23.932,
+    24.082
+   ],
+   [
+    "to",
+    24.132,
+    24.607
+   ],
+   [
+    "the",
+    24.607,
+    24.607
+   ],
+   [
+    "ER.",
+    24.607,
+    24.857
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_009": {
+  "start": 25.195,
+  "end": 27.805,
+  "onsets": [],
+  "text": "The doctor says: avoid anything too funny.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.332,
+    25.382
+   ],
+   [
+    "doctor",
+    25.432,
+    25.782
+   ],
+   [
+    "says:",
+    25.857,
+    26.17
+   ],
+   [
+    "avoid",
+    26.507,
+    26.857
+   ],
+   [
+    "anything",
+    26.907,
+    27.232
+   ],
+   [
+    "too",
+    27.282,
+    27.407
+   ],
+   [
+    "funny.",
+    27.482,
+    27.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s210_010": {
+  "start": 27.805,
+  "end": 30.7,
+  "onsets": [],
+  "text": "So now he only listens to his dad's jokes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    28.132,
+    28.232
+   ],
+   [
+    "now",
+    28.282,
+    28.532
+   ],
+   [
+    "he",
+    28.582,
+    28.657
+   ],
+   [
+    "only",
+    28.707,
+    28.932
+   ],
+   [
+    "listens",
+    28.982,
+    29.35
+   ],
+   [
+    "to",
+    29.407,
+    29.457
+   ],
+   [
+    "his",
+    29.482,
+    29.607
+   ],
+   [
+    "dad's",
+    29.682,
+    30.02
+   ],
+   [
+    "jokes.",
+    30.082,
+    30.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
