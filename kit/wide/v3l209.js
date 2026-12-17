@@ -31,7 +31,7 @@ ACTIONS.warn209 = (t, o = {}) => { const P = ACTIONS.wag(t, o); P.ex = 'determin
 // the run in place (the person object slides by xAt; the legs cycle)
 ACTIONS.sprint209 = (t, o) => { const P = ACTIONS.run(t, o || {}); P.dx = 0; P.rx = 0; P.ex = 'happy'; P.mouth = 0.45; return P; };
 // swimming: chest-deep, leaning into a crawl, the arms windmill over the water
-ACTIONS.swim209 = (t, o = {}) => { const P = ACTIONS.stand(t); P.lean = 0.38; P.head = -0.3; const ph = t * 2 * PI * 1.1 + 2.2; P.aF = [ph, ph + 0.35, 0]; P.aB = [ph + PI, ph + PI + 0.35, 0]; P.hF = P.hB = 'open';
+ACTIONS.swim209 = (t, o = {}) => { const P = ACTIONS.stand(t); P.lean = 0.38; P.head = -0.3; const ph = t * 2 * PI * 1.4, sF = sin(ph), sB = sin(ph + PI); P.aF = [1.2 + 0.62 * sF, 1.45 + 0.75 * sF, 0]; P.aB = [1.2 + 0.62 * sB, 1.45 + 0.75 * sB, 0]; P.hF = P.hB = 'open';
   P.ex = 'happy'; P.mouth = 0.4; return P; };
 // night on the bed edge: bends to the swollen calf, a hand on it, wincing
 ACTIONS.grab209 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), k = ss((t - (o.at ?? 0.1)) / 0.45); dangle(P, t); P.lean += 0.24 * k; P.head = 0.3 * k; const J = joints(P), S = shoulderOf(P);
