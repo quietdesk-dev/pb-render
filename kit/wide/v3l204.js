@@ -43,15 +43,15 @@ export default function spec() {
   // ---------- V4 last man sitting wins: the wide, three men on the top bench, the timer at 0:00 ----------
   const W = 'sauna_w', wH = seated(W, 'heroHip', 'coolGuy', 'calmWatch', { ex: 'determined' }), wL = seated(W, 'lHip', 'rivalL', 'calmWatch', { ex: 'determined', ph: 0.4 }), wR = seated(W, 'rHip', 'rivalR', 'calmWatch', { ex: 'proud', ph: 0.8 }, -1), pW = wH.p, zW = X.headZ(pW, 250), cxW = (pW.hx + wR.p.hx) / 2;
   X.whip(tLast, { dx: -150 });
-  X.shot(W, tLast, tL3, { label: '4 last man sitting wins (the line-up)', so: { tmr: 0 }, cam: X.KC(tLast, [[tLast, cxW, pW.hy + 2.4 * pW.r, zW * 0.97], [tL3, cxW, pW.hy + 2.3 * pW.r, zW * 1.03]]),
+  X.shot(W, tLast, tL3, { label: '4 last man sitting wins (the line-up)', so: { tmr: 0, run: tLast + 0.3 }, fore: [(g, tl, v, t) => { for (let i = 0; i < 3; i++) B4.steamPuff(g, pW.hx + (i - 1) * 3.2 * pW.r, pW.hy + 4.2 * pW.r, 1.1 * pW.r, t + i * 0.6, 0.7); }], cam: X.KC(tLast, [[tLast, cxW, pW.hy + 2.4 * pW.r, zW * 0.97], [tL3, cxW, pW.hy + 2.3 * pW.r, zW * 1.03]]),
     people: [who('me', wH, tLast - 2, {}, 0), who('r', wR, tLast - 2)] });
   // ---------- V5 230 degrees: the judge behind the counter, the big dial by the sauna door swings to 230; every thirty seconds: his stopwatch ----------
-  const SB = 'spa_b', jo = { at: tEvery - tL3 - 0.1 }, pJ = X.place(SB, 'judgeHead', 'judge', 'proudNod', jo, 0.25, -1), zJ = X.headZ(pJ, 400), clipJ = pt(SB, 'counterBack')[1] - 4, th2 = pt(SB, 'thermo2'), r2 = R_(SB, 'thermo2', 'thermo2R');
+  const SB = 'spa_b', jo = { at: 0.35 }, pJ = X.place(SB, 'judgeHead', 'judge', 'proudNod', jo, 0.25, -1), zJ = X.headZ(pJ, 400), clipJ = pt(SB, 'counterBack')[1] - 4, th2 = pt(SB, 'thermo2'), r2 = R_(SB, 'thermo2', 'thermo2R');
   const watchAt = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'CF');
   const wJ = watchAt(pJ, 'proudNod', jo, tL3), midX = (pJ.hx + th2[0]) / 2;
   X.whip(tL3, { dx: 150 });
   X.shot(SB, tL3, tSome, { label: '5 230 degrees (the dial), every thirty seconds (the stopwatch)', so: { dial: [tL3 + 0.2, F230] }, cam: X.KC(tL3, [[tL3, midX, (pJ.hy + th2[1]) / 2 + 1.4 * pJ.r, zJ * 0.86], [tEvery - 0.1, midX + 0.1 * pJ.r, (pJ.hy + th2[1]) / 2 + 1.3 * pJ.r, zJ * 0.9], [tEvery + 0.3, pJ.hx - 0.3 * pJ.r, pJ.hy + 1.3 * pJ.r, zJ * 1.1], [tSome, pJ.hx - 0.3 * pJ.r, pJ.hy + 1.25 * pJ.r, zJ * 1.14]]),
-    people: [{ ...X.who('j', pJ, [[tL3, 'proudNod', jo]], { clipBelow: clipJ }), yaw: 0 }], fore: [layer(SB, 'counter'), (g, tl, v, t) => { if (t > tEvery - 0.2) { const h = wJ(t); B4.stopwatch(g, h[0], h[1] - 0.5 * pJ.r, pJ.r * 0.55 / 112, 28 + min(2, (t - tEvery) * 2), t); } }] });
+    people: [{ ...X.who('j', pJ, [[tL3, 'proudNod', jo]], { clipBelow: clipJ }), yaw: 0 }], fore: [layer(SB, 'counter'), (g, tl, v, t) => { if (t > tL3 + 0.45) { const h = wJ(t); B4.stopwatch(g, h[0], h[1] - 0.5 * pJ.r, pJ.r * 0.55 / 112, t < tEvery ? min(29.5, max(0, t - tL3 - 0.45) * 12) : 30 + (t - tEvery), t); } }, (g, tl, v, t) => { for (let i = 0; i < 2; i++) B4.steamPuff(g, pt(SB, 'doorWin')[0], pt(SB, 'doorWin')[1] - 80, 150, t + i * 0.7, 0.7); }] });
   X.key(tEvery, tSome, 'stopwatch', (t) => { const h = wJ(t), s = pJ.r * 0.55; return [h[0] - s, h[1] - 0.5 * pJ.r - s * 1.4, h[0] + s, h[1] - 0.5 * pJ.r + s]; });
   // ---------- V6 someone throws water on the rocks: the stove insert, a ladle tips, the steam explodes ----------
   const SS = 'sauna_s', rk = pt(SS, 'rocks'), sR = 160;
@@ -91,7 +91,7 @@ export default function spec() {
   X.whip(tL7, { zoom: 0.18 });
   X.board(B4.dizzyBoard, tL7, tL8, { label: '13 board: his head spins (his view)', bg: '#C8602A', cam: X.KC(tL7, [[tL7, 540, 960, 1.0], [tL8, 540, 960, 1.1]], false) });
   // ---------- V14 his buddy drags him out: on the bench by the open door, steam pouring out, the buddy holding him up ----------
-  const h14 = seated(SC2, 'benchHip', 'hotGuy', 'fadeOut', { at: 0 }), b14 = seated(SC2, 'bench2Hip', 'buddy', 'calmWatch', { ex: 'scared' }, -1), p14 = h14.p, z14 = X.headZ(p14, 380);
+  const h14 = seated(SC2, 'benchHip', 'hotGuy', 'calmWatch', { ex: 'dizzy' }), b14 = seated(SC2, 'bench2Hip', 'buddy', 'calmWatch', { ex: 'scared' }, -1), p14 = h14.p, z14 = X.headZ(p14, 380);
   X.whip(tL8, { dx: 150 });
   X.shot(SC2, tL8, tRight, { label: '14 his buddy drags him out (the open door, steam)', cam: X.KC(tL8, [[tL8, (p14.hx + b14.p.hx) / 2, p14.hy + 1.5 * p14.r, z14 * 0.9], [tRight, (p14.hx + b14.p.hx) / 2 - 0.2 * p14.r, p14.hy + 1.4 * p14.r, z14 * 0.98]]),
     people: [who('me', h14, tL8 - 0.6), who('b', b14, tL8 - 1)], fore: [doorSteam((t) => 1 - 0.3 * ss((t - tL8) / 1.5))] });
@@ -107,11 +107,11 @@ export default function spec() {
   X.board(B4.prizeBoard, tFirst, END, { label: '17 twist: first prize = a year of free saunas', diagram: false, cam: X.KC(tFirst, [[tFirst, 540, 960, 1.0], [END, 540, 920, 1.1]], false) });
   // ---------- plate details: dial needles, the contest timer, glows; seats ----------
   const thA = (ang) => [pt(ang, 'thermo'), R_(ang, 'thermo', 'thermoR')], tmA = (ang) => [pt(ang, 'timer'), R_(ang, 'timer', 'timerR')];
-  const saunaLive = (ang) => (g, tl, v, so, t) => { (SE[ang] || []).forEach((f) => f()); const [c, r] = thA(ang); dial(g, c, r, F230 + 0.01 * sin(t * 7)); const [m, rr] = tmA(ang), secs = (so.tmr ?? 0) + (t - (so.t0 ?? 0)) * 0;
+  const saunaLive = (ang) => (g, tl, v, so, t) => { (SE[ang] || []).forEach((f) => f()); const [c, r] = thA(ang); dial(g, c, r, F230 + 0.01 * sin(t * 7)); const [m, rr] = tmA(ang), secs = (so.tmr ?? 0) + (so.run != null ? max(0, t - so.run) : 0);
     g.save(); g.fillStyle = '#FF3A2A'; g.font = `900 ${rr * 0.75}px "Arial Black", Arial`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(`${Math.floor(secs / 60)}:${String(Math.floor(secs % 60)).padStart(2, '0')}`, m[0], m[1] + 2); g.restore(); glow(g, m[0], m[1], rr * 1.6, 'rgba(255,60,40,0.7)', 0.5);
     const l = pt(ang, 'lamp'); glow(g, l[0], l[1], 260, 'rgba(255,210,140,0.7)', 0.5); };
   for (const a of ['sauna_a', 'sauna_c', 'sauna_w', 'sauna_s']) regPlate(a, saunaLive(a));
-  regPlate(SB, (g, tl, v, so, t) => { const d = so.dial || [0, F230]; dial(g, th2, r2, lerp(0.15, d[1], ss((t - d[0]) / 0.8))); const dw = pt(SB, 'doorWin'); glow(g, dw[0], dw[1], 300, 'rgba(255,170,90,0.6)', 0.5 + 0.05 * sin(t * 3)); });
+  regPlate(SB, (g, tl, v, so, t) => { const d = so.dial || [0, F230]; dial(g, th2, r2, lerp(0.15, d[1], ss((t - d[0]) / 1.3)) + 0.01 * sin(t * 9)); const dw = pt(SB, 'doorWin'); glow(g, dw[0], dw[1], 300, 'rgba(255,170,90,0.6)', 0.5 + 0.05 * sin(t * 3)); });
   regPlate(SA); regPlate(SC2, (g, tl, v, so, t) => { (SE[SC2] || []).forEach((f) => f()); glow(g, door[0], door[1], 340, 'rgba(255,170,90,0.6)', 0.55); });
   regPlate(ER, (g, tl, v, so, t) => { const l = X.proj(ER, [0.4, 1.9, -2.6]); glow(g, l[0], l[1], 600, 'rgba(255,226,170,0.45)', 0.5); });
   // ---------- captions + sound ----------
