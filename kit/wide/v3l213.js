@@ -98,7 +98,7 @@ export default function spec() {
   // ---------- 12. [board] "a germ poison is wrecking his kidneys.": push into his side (portal) -> his lower back drawn open: spine, ribs, two kidneys, purple poison streams in ----------
   const kO = { hitAt: tWr - (tA7 - 0.3) - 0.1, skin: SKIN, shirt: '#F2B233' };
   X.portal({ t0: tA7 - 0.3, t1: tA7, at: (t) => X.scr(t, bellyE), fn: (t) => X.pic(B3.kidneyBoard, t - (tA7 - 0.3), kO) });
-  X.board(B3.kidneyBoard, tA7, tL8, { tl0: tA7 - 0.3, label: '12 board: the poison wrecks his kidneys', bg: '#1A1446', o: kO, cam: X.KC(tA7, [[tA7, 540, 980, 1.0], [tL8, 540, 1000, 1.1]], false) });
+  X.board(B3.kidneyBoard, tA7, tL8, { tl0: tA7 - 0.3, label: '12 board: the poison wrecks his kidneys', bg: '#1A1446', o: kO, cam: X.KC(tA7, [[tA7, 540, 960, 0.96], [tL8, 540, 985, 1.04]], false) });
   // ---------- 13. "He's hooked up to a machine": er2_a, in bed, red tubes from his arm into the machine beside the bed ----------
   const E2 = 'er2_a', pm = X.place(E2, 'head', WHO, 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), z13 = X.headZ(pm, 360), mA = [pm.hx + 2.9 * pm.r, pm.hy + 0.2 * pm.r], sMA = 1.35, armA = [pm.hx + 1.3 * pm.r, pm.hy + 1.5 * pm.r];
   X.whip(tL8, { zoom: -0.12 });
