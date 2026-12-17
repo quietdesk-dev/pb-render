@@ -56,7 +56,7 @@ jobs:
         run: |
           set -euo pipefail
           echo "$HOME/ffmpeg" >> "$GITHUB_PATH"
-          pip install -q numpy==2.5.4 opencv-python-headless pillow
+          pip install -q numpy==2.5.4 opencv-python-headless pillow scipy
           sudo apt-get install -y -qq fonts-dejavu-core > /dev/null 2>&1 || true
           ls /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
           # finalcheck.py finds the tools at <repo>/../tools (= "The Trial studio/tools" on the laptop)
