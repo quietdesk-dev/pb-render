@@ -1,0 +1,83 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "surf"
+ ],
+ "cam": {
+  "pos": [
+   0.25,
+   0.72,
+   -5.4
+  ],
+  "look": [
+   0,
+   0.55,
+   0
+  ],
+  "fov": 46
+ },
+ "focus": 2.2,
+ "points": {
+  "sandFeet": [
+   801.8,
+   1760.2,
+   0.9655
+  ],
+  "sandHead": [
+   801.7,
+   1267.8,
+   0.9653
+  ],
+  "runFeet": [
+   799.2,
+   1752.8,
+   0.9661
+  ],
+  "runHead": [
+   799.2,
+   1268.9,
+   0.9659
+  ],
+  "shore": [
+   901.5,
+   2046,
+   0.9421
+  ],
+  "seaFeet": [
+   1033.7,
+   3057.6,
+   0.9113
+  ],
+  "seaHead": [
+   1036.4,
+   1807.7,
+   0.9102
+  ],
+  "stand": [
+   -463.3,
+   1025.7,
+   0.9551
+  ],
+  "floor": [
+   810,
+   1783.7,
+   0.9635
+  ]
+ },
+ "ppm": {
+  "sandFeet": 593.8,
+  "sandHead": 599.2,
+  "runFeet": 583.5,
+  "runHead": 588.8,
+  "shore": 992.4,
+  "seaFeet": 1509.5,
+  "seaHead": 1545.5,
+  "stand": 776.9,
+  "floor": 626.6
+ },
+ "quads": {},
+ "notes": "beach c: from the water looking back at the beach (sand, stand, umbrellas, palms); seaFeet (y -0.42) = chest deep behind the surf layer (the water surface)"
+}

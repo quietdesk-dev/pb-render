@@ -1,0 +1,64 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0,
+   0.8,
+   2.9
+  ],
+  "look": [
+   0,
+   0.62,
+   -1.2
+  ],
+  "fov": 46
+ },
+ "focus": 3.2,
+ "points": {
+  "pushHead": [
+   182.8,
+   1259.7,
+   0.9388
+  ],
+  "pushFeet": [
+   189.8,
+   2118.8,
+   0.9394
+  ],
+  "gurney": [
+   549.9,
+   1624.3,
+   0.9391
+  ],
+  "doors": [
+   1471.7,
+   1398.7,
+   0.9516
+  ],
+  "sign": [
+   1480.9,
+   703.5,
+   0.951
+  ],
+  "floor": [
+   810,
+   2118.8,
+   0.9394
+  ]
+ },
+ "ppm": {
+  "pushHead": 1061,
+  "pushFeet": 1037.5,
+  "gurney": 1051,
+  "doors": 835.7,
+  "sign": 855.1,
+  "floor": 1037.5
+ },
+ "quads": {},
+ "notes": "hospital corridor side view: the gurney rush left -> right to the SURGERY doors (gurney + people drawn by the spec)"
+}

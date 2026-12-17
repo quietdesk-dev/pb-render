@@ -1,0 +1,82 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.35,
+   0.72,
+   2.3
+  ],
+  "look": [
+   0.05,
+   0.62,
+   -3
+  ],
+  "fov": 46
+ },
+ "focus": 2,
+ "points": {
+  "sandFeet": [
+   414.9,
+   2579.7,
+   0.9018
+  ],
+  "sandHead": [
+   411.8,
+   1190.8,
+   0.9011
+  ],
+  "runFeet": [
+   384.5,
+   2641.9,
+   0.8968
+  ],
+  "runHead": [
+   381,
+   1181.1,
+   0.8959
+  ],
+  "shore": [
+   726.5,
+   1940.9,
+   0.9542
+  ],
+  "seaFeet": [
+   786.3,
+   2075.4,
+   0.9642
+  ],
+  "seaHead": [
+   786.2,
+   1566.8,
+   0.9641
+  ],
+  "stand": [
+   2477.2,
+   939.8,
+   0.9361
+  ],
+  "floor": [
+   490.4,
+   2424.9,
+   0.9145
+  ]
+ },
+ "ppm": {
+  "sandFeet": 1676,
+  "sandHead": 1702.3,
+  "runFeet": 1762.9,
+  "runHead": 1792,
+  "shore": 785.4,
+  "seaFeet": 613.1,
+  "seaHead": 616.6,
+  "stand": 1100.2,
+  "floor": 1460
+ },
+ "quads": {},
+ "notes": "beach w: wide from up the sand toward the sea; stand at sandFeet (feet in view: <= 1.5 s), the lifeguard stand right, an umbrella left"
+}

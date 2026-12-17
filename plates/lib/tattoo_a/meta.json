@@ -1,0 +1,95 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "tray"
+ ],
+ "cam": {
+  "pos": [
+   0,
+   1,
+   1.9
+  ],
+  "look": [
+   0,
+   0.78,
+   -1.4
+  ],
+  "fov": 46
+ },
+ "focus": 3.3,
+ "points": {
+  "chairHip": [
+   511.7,
+   1502.8,
+   0.9418
+  ],
+  "chairHead": [
+   510.9,
+   1074,
+   0.9416
+  ],
+  "stoolHip": [
+   1200.3,
+   1800.6,
+   0.9365
+  ],
+  "stoolHead": [
+   1201.4,
+   1333.7,
+   0.9363
+  ],
+  "counterHead": [
+   -1897.2,
+   1454.1,
+   0.9173
+  ],
+  "counterFeet": [
+   -1836.5,
+   2595.3,
+   0.9191
+  ],
+  "poster": [
+   2149.1,
+   792.1,
+   0.9553
+  ],
+  "neon": [
+   1545.8,
+   166,
+   0.9547
+  ],
+  "tray": [
+   1588.8,
+   1717.4,
+   0.9263
+  ],
+  "lamp": [
+   1268.9,
+   656,
+   0.9428
+  ],
+  "floor": [
+   810,
+   2289.9,
+   0.9371
+  ]
+ },
+ "ppm": {
+  "chairHip": 1010.6,
+  "chairHead": 1021.8,
+  "stoolHip": 1097.4,
+  "stoolHead": 1110.7,
+  "counterHead": 1448.5,
+  "counterFeet": 1383.5,
+  "poster": 785.3,
+  "neon": 804.5,
+  "tray": 1278.2,
+  "lamp": 1008.6,
+  "floor": 1076.1
+ },
+ "quads": {},
+ "notes": "tattoo parlor a: the client on the chair (chairHip, f 1), the artist on the low stool (stoolHip, f -1) inking the calf; flash wall + TATTOO neon + AFTERCARE poster behind; tray = layer"
+}

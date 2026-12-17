@@ -1,0 +1,597 @@
+{
+ "s209_001": {
+  "start": 0.0,
+  "end": 3.605,
+  "onsets": [],
+  "text": "This guy got a tattoo, and it almost killed him. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "got",
+    0.526,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.726
+   ],
+   [
+    "tattoo,",
+    0.776,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "it",
+    1.426,
+    1.501
+   ],
+   [
+    "almost",
+    1.551,
+    1.88
+   ],
+   [
+    "killed",
+    1.976,
+    2.226
+   ],
+   [
+    "him.",
+    2.251,
+    2.42
+   ],
+   [
+    "Here's",
+    2.826,
+    3.076
+   ],
+   [
+    "why.",
+    3.151,
+    3.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s209_002": {
+  "start": 3.605,
+  "end": 6.525,
+  "onsets": [],
+  "text": "The artist says: stay out of the water for two weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    3.801,
+    3.851
+   ],
+   [
+    "artist",
+    3.951,
+    4.276
+   ],
+   [
+    "says:",
+    4.326,
+    4.62
+   ],
+   [
+    "stay",
+    4.826,
+    5.051
+   ],
+   [
+    "out",
+    5.126,
+    5.201
+   ],
+   [
+    "of",
+    5.251,
+    5.276
+   ],
+   [
+    "the",
+    5.301,
+    5.351
+   ],
+   [
+    "water",
+    5.401,
+    5.676
+   ],
+   [
+    "for",
+    5.726,
+    5.826
+   ],
+   [
+    "two",
+    5.901,
+    6.076
+   ],
+   [
+    "weeks.",
+    6.126,
+    6.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s209_003": {
+  "start": 6.525,
+  "end": 9.755,
+  "onsets": [],
+  "text": "Five days later, he runs straight into the warm ocean.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Five",
+    6.901,
+    7.151
+   ],
+   [
+    "days",
+    7.201,
+    7.426
+   ],
+   [
+    "later,",
+    7.476,
+    7.751
+   ],
+   [
+    "he",
+    7.826,
+    7.926
+   ],
+   [
+    "runs",
+    7.976,
+    8.251
+   ],
+   [
+    "straight",
+    8.326,
+    8.651
+   ],
+   [
+    "into",
+    8.676,
+    8.826
+   ],
+   [
+    "the",
+    8.876,
+    8.951
+   ],
+   [
+    "warm",
+    9.026,
+    9.276
+   ],
+   [
+    "ocean.",
+    9.326,
+    9.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s209_004": {
+  "start": 9.755,
+  "end": 13.365,
+  "onsets": [],
+  "text": "Germs in the salt water slip into the fresh tattoo.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    10.176,
+    10.626
+   ],
+   [
+    "in",
+    10.651,
+    10.751
+   ],
+   [
+    "the",
+    10.751,
+    10.826
+   ],
+   [
+    "salt",
+    10.901,
+    11.176
+   ],
+   [
+    "water",
+    11.226,
+    11.501
+   ],
+   [
+    "slip",
+    11.601,
+    11.851
+   ],
+   [
+    "into",
+    11.876,
+    12.026
+   ],
+   [
+    "the",
+    12.051,
+    12.101
+   ],
+   [
+    "fresh",
+    12.176,
+    12.4
+   ],
+   [
+    "tattoo.",
+    12.451,
+    12.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s209_005": {
+  "start": 13.365,
+  "end": 16.485,
+  "onsets": [],
+  "text": "That night, his whole leg swells up, red and hot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    13.626,
+    13.776
+   ],
+   [
+    "night,",
+    13.826,
+    14.026
+   ],
+   [
+    "his",
+    14.076,
+    14.201
+   ],
+   [
+    "whole",
+    14.251,
+    14.501
+   ],
+   [
+    "leg",
+    14.551,
+    14.776
+   ],
+   [
+    "swells",
+    14.851,
+    15.201
+   ],
+   [
+    "up,",
+    15.251,
+    15.451
+   ],
+   [
+    "red",
+    15.576,
+    15.851
+   ],
+   [
+    "and",
+    15.901,
+    15.976
+   ],
+   [
+    "hot.",
+    16.051,
+    16.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s209_006": {
+  "start": 16.485,
+  "end": 20.985,
+  "onsets": [],
+  "text": "The next morning, dark blisters creep up his leg, and he's shaking with fever.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.876,
+    16.926
+   ],
+   [
+    "next",
+    16.976,
+    17.226
+   ],
+   [
+    "morning,",
+    17.276,
+    17.626
+   ],
+   [
+    "dark",
+    17.701,
+    17.96
+   ],
+   [
+    "blisters",
+    18.026,
+    18.45
+   ],
+   [
+    "creep",
+    18.501,
+    18.726
+   ],
+   [
+    "up",
+    18.751,
+    18.851
+   ],
+   [
+    "his",
+    18.876,
+    19.001
+   ],
+   [
+    "leg,",
+    19.051,
+    19.301
+   ],
+   [
+    "and",
+    19.351,
+    19.426
+   ],
+   [
+    "he's",
+    19.451,
+    19.601
+   ],
+   [
+    "shaking",
+    19.701,
+    20.051
+   ],
+   [
+    "with",
+    20.076,
+    20.201
+   ],
+   [
+    "fever.",
+    20.276,
+    20.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s209_007": {
+  "start": 20.985,
+  "end": 24.195,
+  "onsets": [],
+  "text": "In the ER, doctors find it: flesh-eating germs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    21.051,
+    21.151
+   ],
+   [
+    "the",
+    21.151,
+    21.201
+   ],
+   [
+    "ER,",
+    21.526,
+    21.751
+   ],
+   [
+    "doctors",
+    21.876,
+    22.276
+   ],
+   [
+    "find",
+    22.326,
+    22.626
+   ],
+   [
+    "it:",
+    22.676,
+    22.776
+   ],
+   [
+    "flesh-eating",
+    22.876,
+    23.401
+   ],
+   [
+    "germs.",
+    23.451,
+    23.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s209_008": {
+  "start": 24.195,
+  "end": 26.855,
+  "onsets": [],
+  "text": "They rush him into surgery to cut out the dying skin.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    24.226,
+    24.326
+   ],
+   [
+    "rush",
+    24.376,
+    24.551
+   ],
+   [
+    "him",
+    24.576,
+    24.676
+   ],
+   [
+    "into",
+    24.701,
+    24.876
+   ],
+   [
+    "surgery",
+    24.951,
+    25.376
+   ],
+   [
+    "to",
+    25.426,
+    25.501
+   ],
+   [
+    "cut",
+    25.551,
+    25.701
+   ],
+   [
+    "out",
+    25.726,
+    25.901
+   ],
+   [
+    "the",
+    25.926,
+    25.976
+   ],
+   [
+    "dying",
+    26.026,
+    26.376
+   ],
+   [
+    "skin.",
+    26.451,
+    26.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s209_009": {
+  "start": 26.855,
+  "end": 29.34,
+  "onsets": [],
+  "text": "His new tattoo said, \"No regrets.\"",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    27.176,
+    27.326
+   ],
+   [
+    "new",
+    27.376,
+    27.501
+   ],
+   [
+    "tattoo",
+    27.551,
+    27.951
+   ],
+   [
+    "said,",
+    28.026,
+    28.301
+   ],
+   [
+    "\"No",
+    28.451,
+    28.626
+   ],
+   [
+    "regrets.\"",
+    28.676,
+    29.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

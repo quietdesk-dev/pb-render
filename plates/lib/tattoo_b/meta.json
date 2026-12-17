@@ -1,0 +1,95 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "counter"
+ ],
+ "cam": {
+  "pos": [
+   0.3,
+   0.95,
+   -0.3
+  ],
+  "look": [
+   -2.3,
+   0.74,
+   -0.55
+  ],
+  "fov": 46
+ },
+ "focus": 2.2,
+ "points": {
+  "chairHip": [
+   6101,
+   2287.6,
+   0.726
+  ],
+  "chairHead": [
+   6445.3,
+   238.8,
+   0.7132
+  ],
+  "stoolHip": [
+   47435.6,
+   26588.7,
+   -2.049
+  ],
+  "stoolHead": [
+   95404.9,
+   7346.2,
+   -5.0526
+  ],
+  "counterHead": [
+   789.6,
+   1350.3,
+   0.9108
+  ],
+  "counterFeet": [
+   790.2,
+   2574.3,
+   0.9133
+  ],
+  "poster": [
+   -5626.8,
+   2776.1,
+   1.158
+  ],
+  "neon": [
+   -13849.3,
+   9997.2,
+   1.3711
+  ],
+  "tray": [
+   -6268.6,
+   -3721.4,
+   1.8214
+  ],
+  "lamp": [
+   -48013.4,
+   23996.8,
+   3.1647
+  ],
+  "floor": [
+   7209.9,
+   8201.2,
+   0.5652
+  ]
+ },
+ "ppm": {
+  "chairHip": 5148,
+  "chairHead": 5689.9,
+  "stoolHip": 273628.6,
+  "stoolHead": 172419.2,
+  "counterHead": 1575.2,
+  "counterFeet": 1483.8,
+  "poster": 2456.5,
+  "neon": 4744.9,
+  "tray": 11850.8,
+  "lamp": 24438.9,
+  "floor": 7603.4
+ },
+ "quads": {},
+ "notes": "tattoo parlor b: the artist standing behind the front counter (counterHead; counter = layer, waist-up), ink shelves + mirror + heart neon behind"
+}
