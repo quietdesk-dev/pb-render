@@ -1,20 +1,21 @@
 // kit/wide/v3l207.js (s207 "What If You Napped in a Hot Car", B9 night build 2026-12-17). Shot list: Videos\Powerbound\shorts-v3\READY-1217\s207-SHOTLIST.md.
-// Real-people look (real.js). Library sets only: car_*_lot (the car, <= 35 %), street_c / street_w / street_a, er_alt_a, kitchen2_i + boards207.
+// Real-people look (real.js). Library sets only: car_*_lot (the car, <= 35 %), street_c / street_w / street_a, er_alt_a + boards207.
 // 19 views. Every cut hangs on a word time from the cloud take (timeline.json, exact words). Numbers on screen only from facts.md (95, 114, 138, 104).
 import { S0, ss, cl, lerp, glow, pt, quad, layer, regPlate, carRider, carSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf } from './people.js';
 import * as B7 from '../lib/boards207.js';
 import { sweatDrops, steamPuff } from '../lib/boards204.js';
-const ANG = ['car_d_lot', 'car_w_lot', 'car_s_lot', 'street_c', 'street_w', 'street_a', 'er_alt_a', 'kitchen2_i'];
+const ANG = ['car_d_lot', 'car_w_lot', 'car_s_lot', 'street_c', 'street_w', 'street_a', 'er_alt_a'];
 const X = await S0('s207-baked-in-car', ANG);
 const { sin, cos, max, min, PI, atan2, hypot } = Math;
 // the cast: the night-shift worker in a hi-vis jacket (lime pops on the tomato seats), flushed later, "extra crispy" at the end; the dog walker; the firefighter
 CAST.hero207 = { ...REAL_CAST.guyD, glasses: undefined, kind: 'jacket', top: '#C8F02A', inner: '#2A3A8A', pants: '#2A3A6A' };
 CAST.hot207 = { ...CAST.hero207, skin: '#F2A088' };
-CAST.crisp207 = { ...CAST.hero207, skin: '#A84E22' };
 CAST.mom207 = { ...REAL_CAST.girlA };
 CAST.fire207 = { ...REAL_CAST.guyE, kind: 'jacket', top: '#D8A02A', inner: '#2A2A30', pants: '#C8922A' };
+// twist: dazed, swaying on his feet by the car (same skin; the burn is a red flush + smoke drawn on top)
+ACTIONS.daze207 = (t, o = {}) => { const P = ACTIONS.stand(t, o); P.lean = (P.lean || 0) + 0.07 * sin(t * 3.4); P.head = (P.head || 0) + 0.08 * sin(t * 2.6 + 1); P.ex = 'dizzy'; P.mouth = 0.35; return P; };
 const exAt = (list, t, def) => { let e = def; for (const [t0, x] of list || []) if (t >= t0) e = x; return e; };
 // asleep in the seat: calmWatch seated + the head drops forward from o.dropAt (one act per shot)
 ACTIONS.slump207 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), d = (o.drop ?? 0.2) * ss((t - (o.dropAt ?? -9)) / 0.6); P.head += d; P.lean += 0.04 * d / 0.2; P.ex = exAt(o.exAt, t, o.ex || 'asleep'); P.mouth = o.mouth ?? 0.12; return P; };
@@ -118,17 +119,18 @@ export default function spec() {
   // ---------- V18 [board] his car turned into an oven ----------
   X.whip(tL9, { zoom: 0.18 });
   X.board(B7.ovenBoard, tL9, tThis, { label: '18 board: his car turned into an oven', bg: '#F2C230', o: { dingAt: tOven + 0.15 - tL9 }, cam: X.KC(tL9, [[tL9, 540, 960, 1.0], [tThis, 540, 980, 1.08]], false) });
-  // ---------- V19 THE TWIST (hard cut, music stops, low hit): he came out extra crispy, behind the kitchen island with the bucket ----------
-  const I = 'kitchen2_i', pi = X.place(I, [-1.5, 1.45, -1.62], 'crisp207', 'proudNod', { at: 0.35 }, 0.25, 1), zI = X.headZ(pi, 420), clipI = pt(I, 'islandBack')[1] - 4, bk = [pi.hx - 1.75 * pi.r, clipI + 0.25 * pi.r], sB = pi.r / 120;
-  X.shot(I, tThis, END, { label: '19 twist: he came out extra crispy', cam: X.KC(tThis, [[tThis, pi.hx - 0.8 * pi.r, pi.hy + 1.6 * pi.r, zI * 0.96], [END, pi.hx - 0.8 * pi.r, pi.hy + 1.5 * pi.r, zI * 1.06]]),
-    people: [X.who('me', pi, [[tThis, 'proudNod', { at: 0.35 }]], { clipBelow: clipI })], fore: [layer(I, 'island'), (g, tl, v, t) => { B7.bucket(g, bk[0], bk[1], sB, t); for (let i = 0; i < 2; i++) steamPuff(g, pi.hx + (i - 0.5) * 1.4 * pi.r, pi.hy - 1.1 * pi.r, 0.5 * pi.r, t + i * 0.6, 0.7); }] });
-  X.key(tThis, END, 'bucket', () => [bk[0] - 150 * sB, bk[1] - 230 * sB, bk[0] + 150 * sB, bk[1] + 150 * sB]);
+  // ---------- V19 THE TWIST (hard cut, music stops, low hit): he came out extra crispy = on his feet by the car, dazed, red sunburn flush, smoke curling off his head, DING! over him. Same skin tone (never change skin for a gag). ----------
+  const dz = { at: 0 }, pz = standOn(X, SA, 'hood', 'hot207', 'daze207', dz, 1), zZ = X.headZ(pz, 460), headZ = (t) => X.jointAt(pz, 'daze207', t - tThis, dz, 'Hd'), dg = [pz.hx + 2.0 * pz.r, pz.hy - 1.3 * pz.r], sD = pz.r / 170;
+  X.shot(SA, tThis, END, { label: '19 twist: he came out extra crispy (dazed by his car, flush + smoke, DING!)', cam: X.KC(tThis, [[tThis, pz.hx + 0.7 * pz.r, pz.hy + (960 - 760) / zZ, zZ * 0.95], [END, pz.hx + 0.7 * pz.r, pz.hy + (960 - 780) / zZ, zZ * 1.05]]),
+    people: [X.who('me', pz, [[tThis, 'daze207', dz]])], fore: [layer(SA, 'car'), (g, tl, v, t) => { const H = headZ(t); B7.flush(g, H[0], H[1], pz.rh, 0.9 + 0.1 * sin(t * 6)); sweatDrops(g, H[0], H[1], pz.rh, t, 4, 1);
+      for (let i = 0; i < 3; i++) steamPuff(g, H[0] + (i - 1) * 0.7 * pz.r, H[1] - 1.3 * pz.r, 0.45 * pz.r, t + i * 0.5, 0.75); B7.dingTag(g, dg[0], dg[1], sD, t - tThis - 0.1); }] });
+  X.key(tThis, END, 'ding', () => [dg[0] - 175 * sD, dg[1] - 75 * sD, dg[0] + 175 * sD, dg[1] + 75 * sD]);
   // ---------- plates: the sun through the car glass, the rising side glass, the time-lapse sun arc; seats ----------
   const carLive = (ang) => (g, tl, v, so, t) => { (SEATS[ang] || []).forEach((f) => f()); if (so.sun) { const ws = quad(ang, 'windshield'); B7.sunGlare(g, ang === 'car_w_lot' ? 1250 : 1380, max(260, min(ws[0][1], ws[1][1]) + 120), 90, t, 0.9); } };
   regPlate(D, carLive(D)); regPlate(WW, carLive(WW));
   regPlate(SS, (g, tl, v, so, t) => { (SEATS[SS] || []).forEach((f) => f()); const gl = so.glass || [-9, 0.1]; B7.glassRise(g, quad(SS, 'windowD'), ss((t - gl[0]) / gl[1])); glow(g, 1300, 900, 500, 'rgba(255,240,190,0.8)', 0.35); });
   regPlate(SW, (g, tl, v, so, t) => { const a = so.sunArc ? ss((t - so.sunArc[0]) / (so.sunArc[1] - so.sunArc[0])) : 0.5; B7.sunGlare(g, lerp(250, 1250, a), 720 - 200 * sin(a * PI), 80, t, 0.95); });
-  regPlate(SC); regPlate(SA); regPlate(ER, (g, tl, v, so, t) => { const l = X.proj(ER, [0.4, 1.9, -2.6]); glow(g, l[0], l[1], 600, 'rgba(255,226,170,0.45)', 0.5); }); regPlate(I);
+  regPlate(SC); regPlate(SA); regPlate(ER, (g, tl, v, so, t) => { const l = X.proj(ER, [0.4, 1.9, -2.6]); glow(g, l[0], l[1], 600, 'rgba(255,226,170,0.45)', 0.5); }); 
   // ---------- captions + sound ----------
   X.caps({ em: ['baked', 'sun', "here's", 'night', 'naps', 'windows', 'outside', 'hundred', 'hour', 'thirty', 'soaked', 'wake', 'four', 'heatstroke', 'dog', 'spots', 'calls', 'smash', 'ice', 'oven', 'extra', 'crispy'],
     yAt: (t) => (t >= tCalls && t < tL8 ? 300 : t >= tL9 && t < tThis ? 1720 : t >= tThis ? 300 : 1400) });
@@ -137,6 +139,6 @@ export default function spec() {
   X.sf(tL5 - 0.1, 'whoosh', -12); X.sf(tL5 + 0.3, 'heartbeat', -14); X.sf(tL6 - 0.1, 'whoosh', -10); X.sf(tL6 + 0.3, 'scan', -16); X.sf(tThats - 0.1, 'whoosh', -12); X.sf(tThats + 0.2, 'alarm', -18);
   X.sf(tL7 - 0.1, 'whoosh', -12); X.sf(tSpot0 - 0.1, 'whoosh', -12); X.sf(tSpots + 0.1, 'pop', -16); X.sf(tCalls - 0.1, 'whoosh', -11); X.sf(tNum, 'beep', -18); X.sf(tNum + 0.2, 'beep', -18); X.sf(tNum + 0.38, 'beep', -18);
   X.sf(tL8 - 0.1, 'whoosh', -12); X.sf(tSmash, 'thump', -8); X.sf(tSmash + 0.03, 'crush', -10); X.sf(tAnd8 - 0.1, 'whoosh', -12); X.sf(tPacks - 0.5, 'thump', -18); X.sf(tPacks, 'thump', -16); X.sf(tPacks + 0.18, 'thump', -16); X.sf(tPacks + 0.36, 'thump', -16);
-  X.sf(tL9 - 0.1, 'whoosh', -10); X.sf(tOven + 0.15, 'ding', -10); X.sf(tThis, 'lowhit', -8); X.sf(tThis + 0.3, 'sizzle', -14); X.sf(tCrispy, 'pop', -14);
+  X.sf(tL9 - 0.1, 'whoosh', -10); X.sf(tOven + 0.15, 'ding', -10); X.sf(tThis, 'lowhit', -8); X.sf(tThis + 0.1, 'ding', -10); X.sf(tThis + 0.3, 'sizzle', -14); X.sf(tCrispy, 'pop', -14);
   return X.done({ music: { t0: 0, t1: tThis, gainRel: -18 }, beds: [[0, tHere, 'room']] });
 }

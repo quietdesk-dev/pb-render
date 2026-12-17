@@ -44,16 +44,7 @@ export function glove(g, x, y, s, rot = 0) { g.save(); g.translate(x, y); g.rota
   g.fillStyle = INK; rr(g, -56, -90, 112, 96, 36); g.fill(); for (let i = 0; i < 4; i++) { rr(g, -54 + i * 28, -10, 26, 64, 12); g.fill(); } g.fillStyle = '#8AB8F0'; rr(g, -48, -84, 96, 84, 30); g.fill();
   for (let i = 0; i < 4; i++) { rr(g, -50 + i * 28, -6, 20, 56, 9); g.fill(); } g.fillStyle = INK; g.beginPath(); g.ellipse(62, -40, 22, 40, -0.5, 0, 7); g.fill(); g.fillStyle = '#8AB8F0'; g.beginPath(); g.ellipse(62, -40, 15, 33, -0.5, 0, 7); g.fill();
   g.fillStyle = '#B8D6FF'; g.beginPath(); g.ellipse(-20, -60, 16, 10, 0, 0, 7); g.fill(); g.restore(); }
-// the EXTRA CRISPY bucket (fried chicken poking out, steam)
-export function bucket(g, x, y, s, u) { g.save(); g.translate(x, y); g.scale(s, s);
-  for (let i = 0; i < 4; i++) { const bx = -75 + i * 50, by = -180 - 18 * (i % 2); g.fillStyle = INK; g.beginPath(); g.ellipse(bx, by, 48, 40, 0.3 * (i - 1.5), 0, 7); g.fill(); g.fillStyle = '#C8782A'; g.beginPath(); g.ellipse(bx, by, 42, 34, 0.3 * (i - 1.5), 0, 7); g.fill();
-    g.fillStyle = '#E8A040'; for (let k = 0; k < 5; k++) { g.beginPath(); g.arc(bx - 20 + 10 * k, by - 10 + 8 * sin(k * 2 + i), 7, 0, 7); g.fill(); } }
-  g.fillStyle = INK; g.beginPath(); g.moveTo(-150, -170); g.lineTo(150, -170); g.lineTo(115, 150); g.lineTo(-115, 150); g.closePath(); g.fill();
-  g.save(); g.beginPath(); g.moveTo(-140, -160); g.lineTo(140, -160); g.lineTo(107, 140); g.lineTo(-107, 140); g.closePath(); g.clip(); g.fillStyle = '#FFFFFF'; g.fillRect(-160, -170, 320, 330);
-  for (let i = -4; i <= 4; i += 2) { g.fillStyle = '#E8302A'; g.fillRect(i * 32 - 16, -170, 32, 330); } g.fillStyle = '#FFFFFF'; rr(g, -120, -70, 240, 130, 18); g.fill(); g.restore();
-  T(g, 'EXTRA', 0, -32, 46, '#E8302A'); T(g, 'CRISPY', 0, 28, 46, '#E8302A'); g.restore();
-  for (let i = 0; i < 3; i++) { const q = fr(u * 0.8 + i / 3); g.fillStyle = `rgba(255,250,240,${0.45 * sin(q * PI)})`; g.beginPath(); g.arc(x + (i - 1) * 50 * s + 20 * sin(u * 3 + i) * s, y - (230 + 160 * q) * s, (30 + 30 * q) * s, 0, 7); g.fill(); } }
-// a small 2D dog walking (x, y = paws on the ground), f facing, s scale (1 = ~150 px long)
+// the (fried chicken poking out, steam)
 export function dog207(g, x, y, s, u, f = 1, bark = 0) { g.save(); g.translate(x, y); g.scale(s * f, s); const st = sin(u * 12);
   g.strokeStyle = INK; g.lineCap = 'round'; for (const [lx, ph] of [[-45, 0], [-30, PI], [35, PI], [50, 0]]) { g.lineWidth = 16; g.beginPath(); g.moveTo(lx, -40); g.lineTo(lx + 10 * sin(u * 12 + ph), -2); g.stroke(); g.strokeStyle = '#C8823A'; g.lineWidth = 9; g.stroke(); g.strokeStyle = INK; }
   g.fillStyle = INK; g.beginPath(); g.ellipse(0, -55, 74, 34, 0, 0, 7); g.fill(); g.fillStyle = '#D8923E'; g.beginPath(); g.ellipse(0, -55, 67, 27, 0, 0, 7); g.fill(); g.fillStyle = '#F2D2A0'; g.beginPath(); g.ellipse(10, -42, 40, 12, 0, 0, 7); g.fill();
@@ -144,6 +135,8 @@ export function phoneBoard(g, u, o = {}) { const taps = o.tapAt || [0.2, 0.45, 0
   g.fillStyle = INK; g.beginPath(); g.ellipse(call > 0 ? 160 : tx + 30, call > 0 ? 300 : ty + 60 - 10 * pr, 58, 90, -0.5, 0, 7); g.fill(); g.fillStyle = o.skin || '#8D5A3B'; g.beginPath(); g.ellipse(call > 0 ? 160 : tx + 30, call > 0 ? 300 : ty + 60 - 10 * pr, 50, 82, -0.5, 0, 7); g.fill();
   for (let i = 0; i < 3; i++) { g.fillStyle = INK; rr(g, -290, -120 + i * 140, 90, 100, 40); g.fill(); g.fillStyle = o.skin || '#8D5A3B'; rr(g, -284, -114 + i * 140, 78, 88, 36); g.fill(); } g.restore();
   vig(g, 0.35); grain(g, u); }
+// dingTag: the white oven-timer 'DING!' tag, pops in over k = seconds since it appeared (also used over the hero in the twist)
+export function dingTag(g, x, y, s, k, rot = 0.1) { if (k <= 0) return; const b = ss(k / 0.15) * (1 + 0.06 * sin(k * 14) * Math.exp(-k * 3)); g.save(); g.translate(x, y); g.rotate(rot); g.scale(s * b, s * b); g.fillStyle = INK; rr(g, -170, -70, 340, 140, 30); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, -158, -58, 316, 116, 24); g.fill(); T(g, 'DING!', 0, 4, 76, '#E8302A'); g.restore(); }
 export function ovenBoard(g, u, o = {}) { const ding = u - (o.dingAt ?? 99);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#F2C230'], [1, '#E8902A']]); g.fillRect(0, 0, 1080, 1920); g.fillStyle = '#2E7FD8'; for (let x = 0; x < 1080; x += 120) for (let y = 0; y < 300; y += 120) { rr(g, x + 6, y + 6, 108, 108, 10); g.fill(); }
   // the oven: steel body, the control panel, the big glowing window
@@ -156,5 +149,5 @@ export function ovenBoard(g, u, o = {}) { const ding = u - (o.dingAt ?? 99);
   g.strokeStyle = 'rgba(80,40,20,0.7)'; g.lineWidth = 8; for (let x = 200; x < 900; x += 60) { g.beginPath(); g.moveTo(x, 1300); g.lineTo(x, 1320); g.stroke(); } g.fillStyle = 'rgba(80,40,20,0.7)'; g.fillRect(170, 1305, 740, 8);
   sedan(g, 540, 1300, 0.85, u, { hot: 1 }); g.fillStyle = 'rgba(255,255,255,0.22)'; g.beginPath(); g.moveTo(220, 620); g.lineTo(380, 620); g.lineTo(220, 1100); g.lineTo(160, 1100); g.fill(); g.restore();
   g.fillStyle = INK; rr(g, 260, 1580, 560, 70, 35); g.fill(); g.fillStyle = '#C8CCD8'; rr(g, 270, 1590, 540, 50, 25); g.fill();
-  if (ding > 0 && ding < 0.8) { const b = ss(ding / 0.15); g.save(); g.translate(760, 190); g.rotate(0.12); g.scale(b, b); g.fillStyle = INK; rr(g, -170, -70, 340, 140, 30); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, -158, -58, 316, 116, 24); g.fill(); T(g, 'DING!', 0, 4, 76, '#E8302A'); g.restore(); }
+  if (ding > 0 && ding < 0.8) dingTag(g, 700, 300, 1, ding);
   vig(g, 0.3); grain(g, u); }
