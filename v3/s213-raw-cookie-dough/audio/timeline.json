@@ -1,0 +1,607 @@
+{
+ "s213_001": {
+  "start": 0.0,
+  "end": 4.165,
+  "onsets": [],
+  "text": "This guy ate a raw cookie and ended up in the hospital. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ate",
+    0.576,
+    0.776
+   ],
+   [
+    "a",
+    0.776,
+    0.926
+   ],
+   [
+    "raw",
+    0.926,
+    1.13
+   ],
+   [
+    "cookie",
+    1.226,
+    1.576
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "ended",
+    1.751,
+    2.001
+   ],
+   [
+    "up",
+    2.076,
+    2.151
+   ],
+   [
+    "in",
+    2.176,
+    2.251
+   ],
+   [
+    "the",
+    2.251,
+    2.301
+   ],
+   [
+    "hospital.",
+    2.351,
+    2.86
+   ],
+   [
+    "Here's",
+    3.176,
+    3.401
+   ],
+   [
+    "what",
+    3.451,
+    3.576
+   ],
+   [
+    "happened.",
+    3.626,
+    4.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s213_002": {
+  "start": 4.165,
+  "end": 7.245,
+  "onsets": [],
+  "text": "Baking with his little sister, he eats half the dough.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Baking",
+    4.526,
+    4.926
+   ],
+   [
+    "with",
+    4.951,
+    5.051
+   ],
+   [
+    "his",
+    5.076,
+    5.201
+   ],
+   [
+    "little",
+    5.251,
+    5.426
+   ],
+   [
+    "sister,",
+    5.501,
+    5.851
+   ],
+   [
+    "he",
+    5.926,
+    6.026
+   ],
+   [
+    "eats",
+    6.076,
+    6.276
+   ],
+   [
+    "half",
+    6.326,
+    6.52
+   ],
+   [
+    "the",
+    6.576,
+    6.626
+   ],
+   [
+    "dough.",
+    6.676,
+    6.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s213_003": {
+  "start": 7.245,
+  "end": 10.965,
+  "onsets": [],
+  "text": "Everyone fears the raw eggs. But the germs are in the flour.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everyone",
+    7.301,
+    7.751
+   ],
+   [
+    "fears",
+    7.851,
+    8.176
+   ],
+   [
+    "the",
+    8.226,
+    8.301
+   ],
+   [
+    "raw",
+    8.351,
+    8.576
+   ],
+   [
+    "eggs.",
+    8.651,
+    9.04
+   ],
+   [
+    "But",
+    9.276,
+    9.376
+   ],
+   [
+    "the",
+    9.401,
+    9.451
+   ],
+   [
+    "germs",
+    9.526,
+    9.976
+   ],
+   [
+    "are",
+    10.026,
+    10.101
+   ],
+   [
+    "in",
+    10.126,
+    10.226
+   ],
+   [
+    "the",
+    10.226,
+    10.276
+   ],
+   [
+    "flour.",
+    10.351,
+    10.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s213_004": {
+  "start": 10.965,
+  "end": 14.285,
+  "onsets": [],
+  "text": "Three days later, in class, his stomach cramps hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Three",
+    11.151,
+    11.326
+   ],
+   [
+    "days",
+    11.376,
+    11.626
+   ],
+   [
+    "later,",
+    11.676,
+    11.951
+   ],
+   [
+    "in",
+    12.001,
+    12.101
+   ],
+   [
+    "class,",
+    12.151,
+    12.501
+   ],
+   [
+    "his",
+    12.551,
+    12.651
+   ],
+   [
+    "stomach",
+    12.726,
+    13.051
+   ],
+   [
+    "cramps",
+    13.101,
+    13.426
+   ],
+   [
+    "hard.",
+    13.476,
+    13.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s213_005": {
+  "start": 14.285,
+  "end": 16.955,
+  "onsets": [],
+  "text": "That night, he's stuck in the bathroom for hours.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    14.565,
+    14.715
+   ],
+   [
+    "night,",
+    14.765,
+    14.965
+   ],
+   [
+    "he's",
+    15.015,
+    15.14
+   ],
+   [
+    "stuck",
+    15.19,
+    15.415
+   ],
+   [
+    "in",
+    15.44,
+    15.54
+   ],
+   [
+    "the",
+    15.54,
+    15.59
+   ],
+   [
+    "bathroom",
+    15.64,
+    16.115
+   ],
+   [
+    "for",
+    16.165,
+    16.29
+   ],
+   [
+    "hours.",
+    16.365,
+    16.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s213_006": {
+  "start": 16.955,
+  "end": 19.265,
+  "onsets": [],
+  "text": "A week later, he's barely peeing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    17.215,
+    17.265
+   ],
+   [
+    "week",
+    17.315,
+    17.515
+   ],
+   [
+    "later,",
+    17.565,
+    17.865
+   ],
+   [
+    "he's",
+    17.94,
+    18.09
+   ],
+   [
+    "barely",
+    18.165,
+    18.465
+   ],
+   [
+    "peeing.",
+    18.54,
+    18.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s213_007": {
+  "start": 19.265,
+  "end": 22.725,
+  "onsets": [],
+  "text": "In the ER, a germ poison is wrecking his kidneys.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    19.34,
+    19.44
+   ],
+   [
+    "the",
+    19.44,
+    19.49
+   ],
+   [
+    "ER,",
+    19.865,
+    20.115
+   ],
+   [
+    "a",
+    20.28,
+    20.44
+   ],
+   [
+    "germ",
+    20.44,
+    20.715
+   ],
+   [
+    "poison",
+    20.79,
+    21.24
+   ],
+   [
+    "is",
+    21.29,
+    21.39
+   ],
+   [
+    "wrecking",
+    21.465,
+    21.74
+   ],
+   [
+    "his",
+    21.765,
+    21.89
+   ],
+   [
+    "kidneys.",
+    21.94,
+    22.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s213_008": {
+  "start": 22.725,
+  "end": 25.035,
+  "onsets": [],
+  "text": "He's hooked up to a machine that cleans his blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    22.79,
+    22.915
+   ],
+   [
+    "hooked",
+    22.965,
+    23.14
+   ],
+   [
+    "up",
+    23.165,
+    23.315
+   ],
+   [
+    "to",
+    23.365,
+    23.44
+   ],
+   [
+    "a",
+    23.465,
+    23.49
+   ],
+   [
+    "machine",
+    23.515,
+    23.94
+   ],
+   [
+    "that",
+    23.99,
+    24.09
+   ],
+   [
+    "cleans",
+    24.165,
+    24.465
+   ],
+   [
+    "his",
+    24.49,
+    24.615
+   ],
+   [
+    "blood.",
+    24.69,
+    25.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s213_009": {
+  "start": 25.035,
+  "end": 28.64,
+  "onsets": [],
+  "text": "His sister baked the rest, and ate them next to his hospital bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    25.415,
+    25.515
+   ],
+   [
+    "sister",
+    25.59,
+    25.89
+   ],
+   [
+    "baked",
+    25.94,
+    26.165
+   ],
+   [
+    "the",
+    26.19,
+    26.24
+   ],
+   [
+    "rest,",
+    26.29,
+    26.615
+   ],
+   [
+    "and",
+    26.665,
+    26.765
+   ],
+   [
+    "ate",
+    26.84,
+    26.99
+   ],
+   [
+    "them",
+    27.09,
+    27.24
+   ],
+   [
+    "next",
+    27.29,
+    27.515
+   ],
+   [
+    "to",
+    27.54,
+    27.59
+   ],
+   [
+    "his",
+    27.615,
+    27.715
+   ],
+   [
+    "hospital",
+    27.765,
+    28.19
+   ],
+   [
+    "bed.",
+    28.24,
+    28.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
