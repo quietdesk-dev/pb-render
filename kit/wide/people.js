@@ -42,6 +42,8 @@ export const CAST = {
   host: { top: '#D8262E', kind: 'blazer', inner: '#1E1E22', pants: '#24262E', shoe: '#F4F4F4', sole: '#C3C9D0', s: 1 },
   shaw: { top: '#2F5A3E', kind: 'coat', inner: '#8D939B', pants: '#30343C', shoe: '#2A2A2E', sole: '#4A4A50', hair: 'bob', hairCol: '#2B1D16', s: 0.97 },
 };
+// LOOK (A2, 12-16): opt-in hooks for the 'real cartoon' people (kit/lib/real.js sets them; a cast entry with look: 'real' uses them). Unset = the old look.
+export const LOOK = { head: null, torso: null };
 // ---------- real people: a short 'person' spec -> a cast entry = a flat cartoon caricature in our style (drawn by code; no photos, no logos) ----------
 // person({ skin, hair: 'crop'|'swept', hairCol, beard: 'full'|'stubble'|'tash'|null, beardCol, ht (height in inches; 69 = 5 ft 9 in), build: 'slim'|'wide',
 //          top: 'jersey' (or any CAST kind), col, stripes: [c1, c2], sleeve, trim, num, numCol, shorts, socks, shoe, sole, headband })
@@ -459,7 +461,7 @@ export function drawPerson(g, a, t, opt = {}) {
   // order: far arm, far leg, torso, near leg, head, near arm (+ held props wrapped by the hands)
   arm('B', true); leg('B', true); drawTorso(g, J, P, C); leg('F', false);
   if (P.mid) P.mid(g);
-  (C.real ? drawFace : drawHead)(g, J, P, C, t, a);
+  (C.look === 'real' && LOOK.head ? LOOK.head : C.real ? drawFace : drawHead)(g, J, P, C, t, a);
   arm('F', false);
   for (const fn of P.front) fn(g);
   g.restore();
@@ -470,7 +472,7 @@ function drawHand(g, J, P, sd, t, dark, C = {}) {
   const hv = V(h), pv = [hv[1], -hv[0]];   // hand axis + the palm normal (toward the thumb side in side view)
   const at = (u, v) => [Cc[0] + hv[0] * u + pv[0] * v, Cc[1] + hv[1] * u + pv[1] * v];
   g.save(); g.lineJoin = 'round';
-  const HK = 1.25; g.translate(Cc[0], Cc[1]); g.scale(HK, HK); g.translate(-Cc[0], -Cc[1]);   // gloves 1.25x (read at phone size); the prop keeps its own size
+  const HK = C.handK || 1.25; g.translate(Cc[0], Cc[1]); g.scale(HK, HK); g.translate(-Cc[0], -Cc[1]);   // gloves 1.25x (read at phone size); the prop keeps its own size
   const edge = () => { g.lineWidth = 0.9; g.strokeStyle = C.skin ? shade(C.skin, -0.32) : RIM; g.stroke(); };
   if (hold) {   // the wrap: palm behind the prop, prop, fingers + thumb in front
     const H = HELD[hold.name], sm = H.small; if (sm) { ell(g, ...at(-2.6, -1.2), 3.4, 3.0, (PI / 2 - h), glove); edge(); } else { ell(g, ...at(-1.5, -1.5), 5.2, 4.4, (PI / 2 - h), glove); edge(); }   // a real-size apple / can / phone: a smaller palm so the prop shows
@@ -508,6 +510,7 @@ function drawTorso(g, J, P, C) {
   if (C.panel) { g.fillStyle = C.panel; g.fillRect(-bx - 4, -70, 9, 80); g.fillRect(fx - 3, -66, 8, 76); }
   if (C.bib) { rr(g, -3, -58, 15, 13, 1.5); g.fillStyle = '#FAFAF6'; g.fill(); g.lineWidth = 0.6; g.strokeStyle = '#9AA0A8'; g.stroke(); g.save(); g.font = `900 ${C.bib.length > 3 ? 4.6 : 5.6}px "Arial Black", Arial`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#16161A'; g.fillText(C.bib, 4.5, -51.2); g.restore(); circ(g, -1.5, -56, 0.7, '#C9CED6'); circ(g, 10.5, -56, 0.7, '#C9CED6'); }
   if (k === 'coat') { poly(g, [[3, -74], [fx + 4, -70], [fx + 4, -40], [6, -48]], C.inner); g.fillStyle = shade(C.top, -0.08); g.fillRect(-30, -2, 60, 10); line(g, [[fx - 2, -40], [fx, 6]], shade(C.top, -0.3), 1.2); }
+  if (C.look === 'real' && LOOK.torso) LOOK.torso(g, C, P, bx, fx);
   g.restore(); g.lineWidth = 0.8; g.strokeStyle = 'rgba(0,0,0,0.12)'; g.stroke(T); g.restore();
 }
 function drawHead(g, J, P, C, t, a) {
@@ -571,3 +574,4 @@ function drawFace(g, J, P, C, t, a) {
 }
 function blob2(g, P, col) { g.beginPath(); const n = P.length; for (let i = 0; i < n; i++) { const p = P[i], q = P[(i + 1) % n], m = [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; if (i === 0) g.moveTo(m[0], m[1]); else g.quadraticCurveTo(p[0], p[1], m[0], m[1]); } const p = P[0], q = P[1]; g.quadraticCurveTo(p[0], p[1], (p[0] + q[0]) / 2, (p[1] + q[1]) / 2); g.fillStyle = col; g.fill(); }
 function blinkAt(t, seed) { const per = 3.5, u = t + seed * 0.77, k = Math.floor(u / per), j = (Math.sin(k * 12.9898 + seed * 78.233) * 43758.5453) % 1, ph = u - k * per - (abs(j) * 1.5 - 0.75) - 1.0; return ph >= 0 && ph < 0.12 ? abs(ph - 0.06) / 0.06 : 1; }   // motion study R1: a blink every ~2-5 s (seeded jitter per person)
+export { EX, blinkAt, blob2 };   // for kit/lib/real.js
