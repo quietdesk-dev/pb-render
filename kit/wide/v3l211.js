@@ -77,7 +77,7 @@ export default function spec() {
     people: [X.who('me', ps, [[tAnd2 - 1, 'game211', GD]])], fore: [tvGlow(ps)] });
   X.key(tAnd2, tL3, 'pad', padKey(ps, 'game211', GD, tAnd2 - 1));
   // ---------- 5. fourteen hours straight: him + the wall clock spinning, 14 HOURS ----------
-  const ck = X.proj(BA, [-0.58, 1.72, -2.18]), ckR = 0.14 * ck[2], z5 = z1 * 0.74, cx5 = (p1.hx + ck[0]) / 2 + 0.6 * p1.r, cy5 = (p1.hy + ck[1]) / 2 + 0.6 * p1.r;
+  const ck = X.proj(BA, [-0.58, 1.72, -2.18]), ckR = 0.14 * ck[2], z5 = z1 * 0.74, cx5 = (p1.hx + ck[0]) / 2 + 0.6 * p1.r, cy5 = (p1.hy + ck[1]) / 2 + 1.5 * p1.r;
   X.whip(tL3, { dx: 150 });
   X.shot(BA, tL3, tHe3, { label: '5 fourteen hours straight', so: { night: 1, spin: tL3, badge: t14 }, cam: X.KC(tL3, [[tL3, cx5, cy5, z5 * 0.97], [tHe3, cx5, cy5 - 10, z5 * 1.04]]),
     people: [X.who('me', p1, [[tL3 - 2, 'game211', { ex: 'tired', mash: 0.6 }]], { clipBelow: chA[1] })], fore: [layer(BA, 'mid'), tvGlow(p1)] });
@@ -89,8 +89,8 @@ export default function spec() {
   X.portal({ t0: tL4 - 0.3, t1: tL4, at: (t) => X.scr(t, calf), fn: (t) => X.pic(B.legBoard, t - tL4, { skin: SKIN }) });
   // ---------- 7-8. [board, 2 beats] deep in his leg: the blood slows, then the clot ----------
   const LO = { skin: SKIN, clotAt: tSlow - tL4 + 0.35 };
-  X.board(B.legBoard, tL4, tSlow, { label: '7 board: deep in his leg, the blood', bg: '#26306E', o: LO, cam: X.KC(tL4, [[tL4, 540, 960, 1.0], [tSlow, 520, 980, 1.08]], false) });
-  X.board(B.legBoard, tSlow, tL5, { tl0: tL4, label: '8 board: it slows, a clot forms', bg: '#26306E', o: LO, cam: X.KC(tSlow, [[tSlow, 520, 980, 1.08], [tSlow + 0.6, 460, 1000, 1.45], [tL5, 455, 1000, 1.5]], false) });
+  X.board(B.legBoard, tL4, tSlow, { label: '7-8 board: in his leg, the blood clots', bg: '#26306E', o: LO, cam: X.KC(tL4, [[tL4, 540, 960, 1.0], [tSlow, 520, 980, 1.08]], false) });
+  X.board(B.legBoard, tSlow, tL5, { tl0: tL4, label: '7-8 board: in his leg, the blood clots', bg: '#26306E', o: LO, cam: X.KC(tSlow, [[tSlow, 520, 980, 1.08], [tSlow + 0.6, 460, 1000, 1.45], [tL5, 455, 1000, 1.5]], false) });
   // ---------- 9. Monday morning: the sun, he bends to his swollen calf (throb rings); push to the calf ----------
   const WO = { at: 0.15, dangle: 1 }, zS9 = X.headZ(ps, 390), calfNow = (t) => { const K = X.jointAt(ps, 'wince211', t - tL5, WO, 'KF'), A = X.jointAt(ps, 'wince211', t - tL5, WO, 'AF'); return [lerp(K[0], A[0], 0.42), lerp(K[1], A[1], 0.42)]; };
   X.whip(tL5, { zoom: -0.14 });
@@ -115,10 +115,10 @@ export default function spec() {
   // ---------- 12-13. [board, 2 beats] the clot breaks loose, rides up, jams in his lung (portal from his chest) ----------
   const CO = { skin: SKIN, jamAt: tStuck - tL7 };
   X.portal({ t0: tL7 - 0.3, t1: tL7, at: (t) => X.scr(t, pg.chest), fn: (t) => X.pic(B.chestBoard, t - tL7, CO) });
-  X.board(B.chestBoard, tL7, tAnd7, { label: '12 board: the clot breaks loose', bg: '#4A2A9A', o: CO, cam: X.KC(tL7, [[tL7, 540, 960, 1.0], [tAnd7, 540, 940, 1.06]], false) });
-  X.board(B.chestBoard, tAnd7, tL8, { tl0: tL7, label: '13 board: stuck in his lung', bg: '#4A2A9A', o: CO, cam: X.KC(tAnd7, [[tAnd7, 540, 940, 1.06], [tAnd7 + 0.55, 470, 760, 1.6], [tL8, 465, 755, 1.68]], false) });
+  X.board(B.chestBoard, tL7, tAnd7, { label: '12-13 board: the clot rides to his lung', bg: '#4A2A9A', o: CO, cam: X.KC(tL7, [[tL7, 540, 960, 1.0], [tAnd7, 540, 940, 1.06]], false) });
+  X.board(B.chestBoard, tAnd7, tL8, { tl0: tL7, label: '12-13 board: the clot rides to his lung', bg: '#4A2A9A', o: CO, cam: X.KC(tAnd7, [[tAnd7, 540, 940, 1.06], [tAnd7 + 0.55, 470, 760, 1.6], [tL8, 465, 755, 1.68]], false) });
   // ---------- 14. in the ER: the doctor shows the syringe at the IV, the drip glows blue ----------
-  const EB = 'er2_w', pb2 = X.place(EB, 'head', WHO, 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), doc = X.place(EB, 'doc', 'docA', 'holdShow', { prop: 'syringe211', at: 0.2 }, 0.25, 1), zB2 = min(X.headZ(pb2, 330), 0.92 * 1080 / (abs(pb2.hx - doc.hx) + 3.4 * pb2.r)), cyB2 = (pb2.hy + doc.hy) / 2 + 0.9 * pb2.r;
+  const EB = 'er2_w', pb2 = X.place(EB, 'head', WHO, 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), doc = X.place(EB, 'doc', 'docA', 'holdShow', { prop: 'syringe211', at: 0.2 }, 0.25, 1), zB2 = min(X.headZ(pb2, 330), 1.0 * 1080 / (abs(pb2.hx - doc.hx) + 3.2 * pb2.r)), cyB2 = (pb2.hy + doc.hy) / 2 + 0.9 * pb2.r;
   X.whip(tL8, { dx: -150 });
   X.shot(EB, tL8, tDrug, { label: '14 in the ER, doctors give him a drug', so: { drip: tL8 + 0.6 }, cam: X.KC(tL8, [[tL8, (pb2.hx + doc.hx) / 2, cyB2, zB2 * 0.97], [tDrug, (pb2.hx + doc.hx) / 2, cyB2 - 10, zB2 * 1.04]]),
     people: [X.who('doc', doc, [[tL8 - 0.1, 'holdShow', { prop: 'syringe211', at: 0.2 }]], { clipBelow: pt(EB, 'blanket')[1] }), { ...X.who('me', pb2, [[tL8 - 1, 'bedHead', { exAt: [[0, 'tired']] }]], { clipBelow: pb2.hy + pb2.r * 0.95 }), front: true }], fore: [layer(EB, 'mid')] });
@@ -163,7 +163,7 @@ export default function spec() {
     if (so.lapse != null) { const u = (t - so.lapse) / 1.3, night = 0.5 - 0.5 * cos(cl(u) * 4 * PI); tint(g, `rgba(80,90,210,${0.42 * night})`); glow(g, wn[0] - 60, wn[1], 260, 'rgba(255,240,200,0.8)', 0.5 * (1 - night)); }
     if (so.night) tint(g, 'rgba(110,120,230,0.32)');
     if (so.sun) { glow(g, wn[0] - 80, wn[1], 520, 'rgba(255,226,150,0.85)', 0.6); }
-    if (so.monday) { g.save(); g.translate(ps.hx + 2.6 * ps.r, ps.hy - 1.3 * ps.r); g.scale(ps.r / 80, ps.r / 80); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.roundRect(-120, -70, 240, 140, 18); g.fill(); g.stroke(); g.fillStyle = '#E8503A'; g.fillRect(-116, -66, 232, 44);
+    if (so.monday) { g.save(); g.translate(ps.hx - 2.3 * ps.r, ps.hy - 1.7 * ps.r); g.scale(ps.r / 80, ps.r / 80); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.roundRect(-120, -70, 240, 140, 18); g.fill(); g.stroke(); g.fillStyle = '#E8503A'; g.fillRect(-116, -66, 232, 44);
       g.fillStyle = INK; g.font = '900 64px Arial Black'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('MON', 0, 30); g.restore(); } });
   regPlate(EC, (g, tl, v, so, t) => { const s = 1.6; g.save(); g.strokeStyle = '#4AFF8A'; g.lineWidth = 7; g.beginPath(); for (let i = 0; i <= 40; i++) { const x = mon[0] - 110 * s + i * 5.5 * s, ph2 = (i / 40 * 3 - t * 3.5) % 1, y = mon[1] + (Math.abs(((ph2 + 1) % 1) - 0.5) < 0.05 ? -50 * s : 0); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); g.restore();
     glow(g, mon[0], mon[1], 260, 'rgba(80,255,140,0.8)', 0.6); if ((t * 3.5) % 1 < 0.3) glow(g, mon[0] + 120, mon[1] - 90, 120, 'rgba(255,60,60,0.95)', 0.9); });
