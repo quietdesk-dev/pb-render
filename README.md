@@ -90,3 +90,6 @@
 - **Backstop:** if a dispatched run is blocked, queued for a long time or fails on billing/quota, render that Short locally the same way.
 - Plates are still rendered locally (`kit/plates/plates.mjs`, the heaviest local step). Only the film render and the mix moved to the cloud.
 - Never add a payment method or raise a budget to get more minutes. Without a payment method, GitHub simply blocks runs once the free amount is used up: it never charges.
+
+## Voice (A3, 2026-12-16)
+`voice.yml` = the locked Kokoro Shorts voice (kv3.py unchanged) + exact word times. How to use: `shorts2d\CLOUD-VOICE.md` in OneDrive.
