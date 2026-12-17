@@ -1133,7 +1133,7 @@ function tattooShop(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B =
   const after = K.canvasTex(300, 420, (g, w, h) => { g.fillStyle = '#FFF4D6'; g.fillRect(0, 0, w, h); g.fillStyle = '#C42A44'; g.fillRect(0, 0, w, 70); g.fillStyle = '#FFF4D6'; g.textAlign = 'center'; g.font = '900 40px Arial'; g.fillText('AFTERCARE', w / 2, 50);
     g.strokeStyle = '#1E7AD8'; g.lineWidth = 12; g.beginPath(); for (let x = 50; x <= 250; x += 4) g.lineTo(x, 175 + 18 * Math.sin(x / 18)); g.stroke(); g.strokeStyle = '#E8303A'; g.lineWidth = 14; g.beginPath(); g.arc(150, 175, 80, 0, 7); g.moveTo(93, 118); g.lineTo(207, 232); g.stroke();
     g.fillStyle = '#1A1A22'; g.font = '900 44px Arial'; g.fillText('NO SWIMMING', w / 2, 320); g.fillStyle = '#C42A44'; g.font = '900 52px Arial'; g.fillText('2 WEEKS', w / 2, 385); });
-  B.push(K.plane(0.42, 0.59, mat('#ffffff', { map: after }), 1.75, 1.55, -2.585), box(0.46, 0.63, 0.02, mat('#F2C230'), 1.75, 1.55, -2.6));
+  B.push(K.plane(0.42, 0.59, mat('#ffffff', { map: after }), 0.62, 1.55, -2.585), box(0.46, 0.63, 0.02, mat('#F2C230'), 0.62, 1.55, -2.6));
   // the TATTOO CHAIR (black leather, chrome column): seat x -0.62..-0.06, backrest at the left, an armrest
   const lea = mat('#1E1C26', { roughness: 0.45 }), chrome = mat('#E0E6EC', { metalness: 0.7, roughness: 0.25 }), tz = -1.5;
   B.push(box(0.56, 0.1, 0.5, lea, -0.34, 0.62, tz), cyl(0.05, 0.05, 0.5, chrome, -0.34, 0.31, tz, 12), cyl(0.28, 0.3, 0.05, chrome, -0.34, 0.03, tz, 24));
@@ -1141,7 +1141,6 @@ function tattooShop(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B =
   for (const zz of [tz - 0.18, tz + 0.18]) B.push(box(0.54, 0.006, 0.006, mat('#5A5868'), -0.34, 0.675, zz));
   // the artist's low STOOL (seat top 0.42) + the gooseneck LAMP
   B.push(cyl(0.16, 0.15, 0.06, lea, 0.36, 0.39, -1.2, 24), cyl(0.025, 0.025, 0.36, chrome, 0.36, 0.18, -1.2, 10), cyl(0.2, 0.2, 0.03, chrome, 0.36, 0.02, -1.2, 20));
-  B.push(cyl(0.02, 0.02, 1.5, chrome, 0.95, 0.75, -1.9, 8), cyl(0.012, 0.012, 0.6, chrome, 0.75, 1.5, -1.75, 8).rotateZ(1.0), K.cone(0.1, 0.12, mat('#E8303A'), 0.5, 1.62, -1.65, 16).rotateZ(2.4), K.sphere(0.05, emis(K, '#FFF4D8', 2.2), 0.47, 1.57, -1.62));
   // the TRAY cart (layer tray): a steel tray + 5 ink cups + a spray bottle + paper towels on a chrome pole, front-right of the stool
   TR.push(box(0.42, 0.03, 0.3, chrome, 0.62, 0.56, -0.78), cyl(0.02, 0.02, 0.55, chrome, 0.62, 0.28, -0.78, 8), box(0.3, 0.02, 0.3, chrome, 0.62, 0.03, -0.78));
   ['#E8303A', '#1A1A22', '#2A8AE0', '#2AA84A', '#F2B233'].forEach((c, i) => TR.push(cyl(0.022, 0.018, 0.03, mat(c), 0.48 + i * 0.07, 0.59, -0.72, 12)));
@@ -1158,7 +1157,7 @@ function tattooShop(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B =
   return { B: [...B, ...Ls], TR, CT }; }
 const TAT_STAGE = { mood: 'interiorWarm', fov: 46, fog: [7, 18], fogColor: '#3a2a4a', ambient: 2.3, ambientSky: '#ffe8f0', keyColor: '#ffe8d0', keyIntensity: 2.0, keyPos: [1.6, 4.2, 3], shadowSize: 5, bloom: 0.5, bloomThreshold: 0.8, dof: 0.01, sat: 1.28, con: 1.06, shadowTint: '#3a1a5a', highTint: '#ffd8c8' };
 const TAT_PTS = { chairHip: [-0.3, 0.71, -1.5], chairHead: [-0.3, 1.14, -1.52], stoolHip: [0.36, 0.46, -1.2], stoolHead: [0.36, 0.89, -1.22], counterHead: [-1.92, 0.83, -0.5], counterFeet: [-1.92, 0, -0.5],
-  poster: [1.75, 1.55, -2.58], neon: [0.95, 2.35, -2.58], tray: [0.62, 0.6, -0.78], lamp: [0.47, 1.57, -1.62], floor: [0, 0, -1.2] };
+  poster: [0.62, 1.55, -2.58], neon: [0.95, 2.35, -2.58], tray: [0.62, 0.6, -0.78], floor: [0, 0, -1.2] };
 angles.tattoo_a = (K) => { const R = tattooShop(K); return { stage: TAT_STAGE, layers: ['tray'], add: [...R.B, ...R.CT, grp(K.THREE, 'tray', R.TR)], cam: { pos: [0.0, 1.0, 1.9], look: [0.0, 0.78, -1.4], fov: 46 }, focus: 3.3, exposure: 1.12, points: TAT_PTS, quads: {}, notes: 'tattoo parlor a: the client on the chair (chairHip, f 1), the artist on the low stool (stoolHip, f -1) inking the calf; flash wall + TATTOO neon + AFTERCARE poster behind; tray = layer' }; };
 angles.tattoo_b = (K) => { const R = tattooShop(K); return { stage: TAT_STAGE, layers: ['counter'], add: [...R.B, ...R.TR, grp(K.THREE, 'counter', R.CT)], cam: { pos: [0.3, 0.95, -0.3], look: [-2.3, 0.74, -0.55], fov: 46 }, focus: 2.2, exposure: 1.12, points: TAT_PTS, quads: {}, notes: 'tattoo parlor b: the artist standing behind the front counter (counterHead; counter = layer, waist-up), ink shelves + mirror + heart neon behind' }; };
 
