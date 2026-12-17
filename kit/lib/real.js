@@ -1,6 +1,7 @@
 // kit/lib/real.js (A2, 2026-12-16): the "REAL CARTOON" people look, OPT-IN. Flat 2D, our own design (never a copy of anyone's characters):
 // real skin tones, hair styles, brows, a nose, ears, eyes with iris + pupil + lids, a mouth that talks and acts, clothes with simple shade + highlight.
-// Same rig, same joints, same acts, same head circle (r 31 u) for every check and framing formula: the head is drawn at C.hk (0.86) inside it
+// Same rig, same joints, same acts, same head circle (r 31 u) for every check and framing formula: the head (hair included) is drawn at C.hk (0.86) inside it.
+// A2b: near-FRONT faces by default; turn with a.yaw / a.yawAt(t) on the person spec (1 = 3/4 toward his facing side, -1 = toward his back; f mirrors it)
 // and the bodies are wider (C.wide), so the proportions read more real without moving any gate.
 // USE (a spec):  import { realizeAll } from '../lib/real.js';
 //   - pick a real cast name as `who`: youR guyA guyB guyC guyD guyE girlA girlB girlC girlD girlE kidA kidB oldA oldB docA docB nurseA (list: REAL_CAST)
@@ -52,98 +53,94 @@ export function realizeAll() {
       hk: b.hk, handK: b.handK, wide: (C.wide || 1) * b.wide, lash: fem ? 1 : 0, blush: fem || kid ? 1 : 0, age: C.stoop ? 1 : 0 }); }
 }
 
-// ---------- the head (drawn in the rig's head frame: origin = head centre, +x = the way he faces, y down; then scaled by C.hk) ----------
-const SKULL = (g) => { g.beginPath(); g.moveTo(-18, 18); g.quadraticCurveTo(-29, 4, -27, -10); g.quadraticCurveTo(-23, -28, -2, -30); g.quadraticCurveTo(19, -29, 25, -13); g.quadraticCurveTo(27, -5, 26, 1);
-  g.lineTo(26, 6); g.quadraticCurveTo(26, 12, 25, 15); g.quadraticCurveTo(24, 24, 15, 27); g.quadraticCurveTo(5, 29, -3, 23); g.quadraticCurveTo(-10, 19, -18, 18); g.closePath(); };
-const path = (g, pts) => { g.beginPath(); g.moveTo(...pts[0]); for (let i = 1; i < pts.length; i++) { const q = pts[i]; if (q.length === 4) g.quadraticCurveTo(q[0], q[1], q[2], q[3]); else g.lineTo(q[0], q[1]); } g.closePath(); };
-const fillP = (g, pts, col, a = 1) => { path(g, pts); g.save(); g.globalAlpha *= a; g.fillStyle = col; g.fill(); g.restore(); };
-// hair, BACK layer (behind the skull): long / bob / ponytail / bun / afro / puffs
-const BACK = {
-  long: [[-6, -30], [-34, -20, -31, 10], [-30, 34, -18, 44], [-2, 42], [-9, 24, -7, 8]],
-  bob: [[-8, -30], [-34, -18, -31, 8], [-30, 22, -21, 27], [-6, 26], [-8, 14, -7, 4]],
-  ponytail: [[-22, -16], [-38, -8, -36, 12], [-34, 28, -27, 36], [-25, 18, -20, -2]],
-  afro: [[-30, 14], [-40, -8, -28, -28], [-12, -42, 10, -38], [30, -32, 30, -14], [12, -6, -6, 2]],
-};
-// hair, FRONT layer (over the skull top): the cap + hairline
-const CAP = [[-25, 14], [-31, -10, -17, -27], [-1, -36, 16, -30], [26, -25, 26, -13], [19, -17, 12, -15], [4, -13, 1, -8], [0, 4], [-4, 6], [-14, 14, -18, 17]];
-const CAPF = [[-25, 10], [-31, -12, -17, -27], [-1, -36, 17, -29], [27, -22, 25, -9], [17, -18, 8, -14], [2, -10, -1, 0], [-2, 10, -6, 20], [-16, 16, -25, 10]];   // women: a side-swept fringe, covers the ear
-const TOP = [[-18, -22], [-2, -36, 16, -30], [26, -25, 26, -13], [18, -18, 10, -17], [-4, -21, -18, -18]];
-function hairBack(g, C) { const hc = C.hairCol, st = C.hair;
-  if (BACK[st]) fillP(g, BACK[st], shade(hc, -0.12));
-  if (st === 'long') for (const k of [0, 1, 2]) line(g, [[-26 + k * 5, -8], [-27 + k * 6, 18], [-20 + k * 6, 38]], shade(hc, 0.14), 0.9);
-  if (st === 'bun') { circ(g, -15, -30, 9.5, hc); g.beginPath(); g.arc(-15, -30, 6, PI * 1.1, PI * 1.8); g.lineWidth = 1; g.strokeStyle = shade(hc, 0.2); g.stroke(); }
-  if (st === 'puffs') { circ(g, -20, -27, 9, hc); circ(g, 6, -36, 8.5, hc); }
+// ---------- the head (A2b): a near-FRONT face by default, turned by yaw (0 = front, 1 = 3/4 toward where he faces, < 0 = toward his back);
+// drawn in the rig's head frame (origin = head centre, +x = his facing side, y down), scaled by C.hk. Everything (hair included) stays inside
+// r 36 design units = r 31 rig units at hk 0.86: the engine's head checks (circle r 31) still hold. Yaw source: a.yawAt(t) | a.yaw | C.yaw | 0.15.
+const fillP = (g, pts, col, a = 1) => { g.beginPath(); g.moveTo(...pts[0]); for (let i = 1; i < pts.length; i++) { const q = pts[i]; if (q.length === 4) g.quadraticCurveTo(q[0], q[1], q[2], q[3]); else g.lineTo(q[0], q[1]); } g.closePath(); g.save(); g.globalAlpha *= a; g.fillStyle = col; g.fill(); g.restore(); };
+const SKULL = (g, s) => { g.beginPath(); g.moveTo(0, -31); g.quadraticCurveTo(27, -30, 27, -6); g.quadraticCurveTo(27, 10, 20 + s, 20); g.quadraticCurveTo(12 + s, 28, s, 28.5); g.quadraticCurveTo(-12 + s, 28, -20 + s, 20); g.quadraticCurveTo(-27, 10, -27, -6); g.quadraticCurveTo(-27, -30, 0, -31); g.closePath(); };
+const CAPF = (c, hl = -17) => [[-28, 2], [-30, -30, 0, -34], [30, -30, 28, 2], [26, 2], [25, hl + 4, 18 + c * 0.3, hl], [c, hl - 3, -18 + c * 0.3, hl], [-25, hl + 4, -26, 2]];
+function hairBack(g, C) { const hc = shade(C.hairCol, -0.12), st = C.hair;
+  if (st === 'long') fillP(g, [[-30, -14], [-33, 20, -27, 34], [27, 34], [33, 20, 30, -14]], hc);
+  if (st === 'bob') fillP(g, [[-30, -14], [-32, 14, -26, 23], [26, 23], [32, 14, 30, -14]], hc);
+  if (st === 'ponytail') { fillP(g, [[-26, -14], [-35, -4, -33, 14], [-31, 26, -26, 30], [-28, 12, -24, -6]], hc); }
+  if (st === 'afro') { g.beginPath(); g.ellipse(0, -8, 33, 27, 0, 0, 2 * PI); g.fillStyle = hc; g.fill(); }
+  if (st === 'bun') { circ(g, 0, -27, 8.5, C.hairCol); g.beginPath(); g.arc(0, -27, 5.5, PI * 1.1, PI * 1.8); g.lineWidth = 1; g.strokeStyle = shade(C.hairCol, 0.2); g.stroke(); }
+  if (st === 'puffs') { circ(g, -17, -22, 7.5, C.hairCol); circ(g, 17, -22, 7.5, C.hairCol); }
 }
-function hairFront(g, C) { const hc = C.hairCol, st = C.hair, hi = shade(hc, 0.22);
-  if (st === 'bald') { fillP(g, [[-26, 10], [-29, -6, -23, -15], [-19, -12], [-23, -1, -17, 9], [-10, 12]], hc); return; }
-  if (st === 'buzz') { fillP(g, CAP, hc, 0.55); fillP(g, TOP, hc, 0.5); return; }
-  if (st === 'fade') { fillP(g, CAP, hc, 0.45); fillP(g, TOP, hc); line(g, [[-8, -29], [8, -32], [20, -27]], hi, 1); return; }
-  if (st === 'afro') { fillP(g, CAP, hc); for (let i = 0; i < 9; i++) { const a = PI * (1.02 + i * 0.12); circ(g, cos(a) * 31 - 1, sin(a) * 28 - 8, 6.5, hc); } return; }
-  if (st === 'long' || st === 'bob') { fillP(g, CAPF, hc); line(g, [[-14, -26], [2, -33], [18, -27]], hi, 1.1); line(g, [[20, -20], [10, -16], [2, -6]], hi, 0.8); return; }
-  if (st === 'ponytail' || st === 'bun' || st === 'puffs') { fillP(g, [[-25, 12], [-31, -10, -17, -27], [-1, -35, 17, -29], [26, -23, 25, -13], [17, -17, 10, -16], [3, -15, 0, -6], [-1, 6], [-6, 9], [-14, 14, -18, 16]], hc);
-    line(g, [[-14, -26], [2, -32], [18, -27]], hi, 1); if (st === 'ponytail') { circ(g, -25, -14, 2.6, C.tie || '#E8503A'); } return; }
-  fillP(g, CAP, hc);   // short / quiff / curly
-  if (st === 'quiff') fillP(g, [[6, -31], [16, -41, 27, -33], [30, -22, 26, -13], [20, -20, 6, -31]], hc);
-  if (st === 'curly') for (let i = 0; i < 8; i++) { const a = PI * (1.05 + i * 0.125); circ(g, cos(a) * 28 + 1, sin(a) * 26 - 6, 4.8, hc); }
-  line(g, [[-12, -28], [4, -33], [18, -28]], hi, 1.1);
+function hairFront(g, C, c) { const hc = C.hairCol, st = C.hair, hi = shade(hc, 0.22), arc = (y0 = -29) => line(g, [[-14, y0 + 1], [c * 0.3, y0 - 2], [14, y0 + 1]], hi, 1.2);
+  if (st === 'bald') { for (const sx of [-1, 1]) fillP(g, [[sx * 27.5, 8], [sx * 29, -6, sx * 25, -12], [sx * 23, -8], [sx * 25, 0, sx * 24, 8]], hc); return; }
+  if (st === 'buzz') { fillP(g, CAPF(c, -19), hc, 0.6); return; }
+  if (st === 'fade') { fillP(g, CAPF(c, -18), hc, 0.42); fillP(g, [[-20, -20], [-18, -34, 0, -34], [18, -34, 20, -20], [c, -24, -20, -20]], hc); arc(-31); return; }
+  if (st === 'afro') { fillP(g, CAPF(c, -18), hc); for (let i = 0; i < 9; i++) { const a = PI * (1.06 + i * 0.11); circ(g, cos(a) * 27, sin(a) * 23 - 8, 6, hc); } return; }
+  if (st === 'long' || st === 'bob') { const lo = st === 'long' ? 30 : 20; fillP(g, [[-29, lo], [-33, -30, 0, -34], [33, -30, 29, lo], [25, lo], [23, -4, 14 + c * 0.4, -18], [3 + c, -21], [1 + c, -15, -18 + c * 0.3, -17], [-23, -6, -25, lo]], hc);
+    line(g, [[-24, -4], [-25, 22]], hi, 0.9); line(g, [[24, -4], [25, 22]], hi, 0.9); arc(-30); return; }
+  if (st === 'ponytail' || st === 'bun' || st === 'puffs') { fillP(g, CAPF(c, -20), hc); line(g, [[-18, -27], [c * 0.3, -32], [18, -27]], hi, 1); if (st === 'ponytail') circ(g, -27, -10, 2.6, C.tie || '#E8503A'); return; }
+  fillP(g, CAPF(c, -17), hc);   // short / quiff / curly
+  if (st === 'quiff') g.beginPath(), g.ellipse(c * 0.5 + 3, -31, 15, 5.5, -0.12, 0, 2 * PI), g.fillStyle = hc, g.fill();
+  if (st === 'curly') for (let i = 0; i < 9; i++) { const a = PI * (1.06 + i * 0.11); circ(g, cos(a) * 27, sin(a) * 26 - 6, 4.5, hc); }
+  arc();
 }
-function hat(g, C) { if (C.hat == null) return; const h = C.hat; fillP(g, [[-26, -6], [-27, -32, 0, -35], [24, -34, 27, -13], [0, -11]], h); fillP(g, [[18, -15], [34, -19, 41, -12], [30, -9, 18, -11]], shade(h, -0.2)); circ(g, -1, -34, 2, shade(h, -0.25)); }
-
-// an eye: openness op (0 shut .. 1 open .. 1.35 wide), iris offset (ix, iy), squint from below
-function eye(g, x, y, C, op, ix, iy, sq, small, P) {
-  const rx = 4.5, ry0 = 3.7 * max(1, op), lid = clamp(1 - op), sk = C.skin, lc = '#2A1A14';
-  if (op < 0.14) { g.beginPath(); g.moveTo(x - rx, y); g.quadraticCurveTo(x, y + 2.2, x + rx, y); g.lineWidth = 1.3; g.strokeStyle = lc; g.lineCap = 'round'; g.stroke(); return [rx, 0.8, 0]; }
-  g.save(); ell(g, x, y, rx, ry0, 0, '#FBFAF6'); g.clip();
-  const ir = small ? 2.2 : 2.8; circ(g, x + ix, y + iy, ir, C.eye || EYEC.brown); circ(g, x + ix, y + iy, ir * 0.48, '#120C0A'); circ(g, x + ix + 0.9, y + iy - 1, 0.75, '#FFFFFF');
-  if (lid > 0.02) { g.fillStyle = shade(sk, -0.04); g.fillRect(x - rx - 1, y - ry0 - 1, 2 * rx + 2, 2 * ry0 * lid + 1); }
-  if (sq > 0.02) { g.fillStyle = sk; g.beginPath(); g.ellipse(x, y + ry0 + 1.5 - 2 * ry0 * sq * 0.5, rx + 1, ry0 * 0.8, 0, PI, 2 * PI); g.fill(); }
+function hat(g, C, c) { if (C.hat == null) return; const h = C.hat; fillP(g, [[-28, -10], [-28, -36, 0, -35], [28, -36, 28, -10]], h); fillP(g, [[-20 + c, -12], [c, -17, 20 + c, -12], [24 + c, -8], [c, -11, -24 + c, -8]], shade(h, -0.2)); }
+// an eye: openness op (0 shut .. 1 open .. 1.35 wide); BIG (rx 6.2) so it reads at phone size
+function eye(g, x, y, C, op, ix, iy, sq, small) {
+  const rx = 6.2, ry0 = 5.3 * max(1, min(op, 1.3)), lid = clamp(1 - op), sk = C.skin, lc = '#24160F';
+  if (op < 0.14) { g.beginPath(); g.moveTo(x - rx, y); g.quadraticCurveTo(x, y + 2.8, x + rx, y); g.lineWidth = 1.7; g.strokeStyle = lc; g.lineCap = 'round'; g.stroke(); return [rx, 0.8, 0]; }
+  g.save(); ell(g, x, y, rx, ry0, 0, '#FFFFFF'); g.clip();
+  const ir = small ? 2.9 : 3.9; circ(g, x + ix, y + iy, ir, C.eye || EYEC.brown); circ(g, x + ix, y + iy, ir * 0.5, '#0E0908'); circ(g, x + ix + 1.2, y + iy - 1.3, 1.1, '#FFFFFF');
+  if (lid > 0.02) { g.fillStyle = shade(sk, -0.05); g.fillRect(x - rx - 1, y - ry0 - 1, 2 * rx + 2, 2 * ry0 * lid + 1); }
+  if (sq > 0.02) { g.fillStyle = sk; g.beginPath(); g.ellipse(x, y + ry0 + 2 - 2 * ry0 * sq * 0.5, rx + 1, ry0 * 0.8, 0, PI, 2 * PI); g.fill(); }
   g.restore();
-  const ly = y - ry0 + 2 * ry0 * lid; g.beginPath(); g.moveTo(x - rx - 0.3, lid > 0.02 ? ly : y); if (lid > 0.02) g.lineTo(x + rx + 0.3, ly); else g.ellipse(x, y, rx, ry0, 0, PI, 2 * PI);
-  g.lineWidth = C.lash ? 1.6 : 1.1; g.strokeStyle = lc; g.lineCap = 'round'; g.stroke();
-  if (C.lash) line(g, [[x + rx - 0.2, lid > 0.02 ? ly : y - 0.6], [x + rx + 1.6, (lid > 0.02 ? ly : y - 0.6) - 1.4]], lc, 1.1);
+  const ly = y - ry0 + 2 * ry0 * lid; g.beginPath(); if (lid > 0.02) { g.moveTo(x - rx - 0.3, ly); g.lineTo(x + rx + 0.3, ly); } else g.ellipse(x, y, rx, ry0, 0, PI, 2 * PI);
+  g.lineWidth = C.lash ? 2.1 : 1.5; g.strokeStyle = lc; g.lineCap = 'round'; g.stroke();
+  ell(g, x, y, rx, ry0); g.lineWidth = 0.6; g.strokeStyle = 'rgba(40,20,10,0.35)'; g.stroke();
+  if (C.lash) for (const sx of [-1, 1]) line(g, [[x + sx * (rx - 0.2), lid > 0.02 ? ly : y - 0.8], [x + sx * (rx + 1.8), (lid > 0.02 ? ly : y - 0.8) - 1.6]], lc, 1.2);
   return [rx, ry0, ir];
 }
 export function drawReal(g, J, P, C, t, a) {
-  const Hd = J.Hd, ha = P.lean + P.head, sk = C.skin, dk = shade(sk, -0.3), ex = EX[P.ex] || EX.neutral, hk = C.hk || 0.86;
-  // neck (skin, a little shaded under the jaw)
-  const nk = [lerp(J.S[0], Hd[0], 0.78), lerp(J.S[1], Hd[1], 0.78)]; line(g, [J.S, nk], shade(sk, -0.12), 12.5 * (C.neckW || 1)); line(g, [[lerp(J.S[0], nk[0], 0.55), lerp(J.S[1], nk[1], 0.55)], nk], shade(sk, -0.22), 9 * (C.neckW || 1));
-  g.save(); g.translate(Hd[0], Hd[1]); if (P.lookBack) { const c = cos(PI * P.lookBack); g.scale(abs(c) < 0.06 ? 0.06 * (c < 0 ? -1 : 1) : c, 1); } g.rotate(ha); g.scale(hk, hk);
+  const Hd = J.Hd, ha = P.lean + P.head, sk = C.skin, dk = shade(sk, -0.3), ex = EX[P.ex] || EX.neutral, hk = C.hk || 0.86, nw = C.neckW || 1;
+  let yaw = typeof a.yawAt === 'function' ? a.yawAt(t) : a.yaw ?? C.yaw ?? 0.15; yaw *= 1 - 0.8 * (P.lookCam || 0); yaw = clamp(yaw, -1, 1);
+  // shoulders (trapezius in the top colour) + a SHORT, THICK neck
+  const ux = sin(P.lean), uy = -cos(P.lean), Sx = J.S[0], Sy = J.S[1], nk = [lerp(Sx, Hd[0], 0.7), lerp(Sy, Hd[1], 0.7)];
+  line(g, [J.S, nk], shade(sk, -0.12), 17 * nw); line(g, [[lerp(Sx, nk[0], 0.5), lerp(Sy, nk[1], 0.5)], nk], shade(sk, -0.24), 12 * nw);
+  ell(g, Sx - ux * 1, Sy - uy * 1, 15 * (C.wide || 1), 5.5, P.lean, shade(C.top, -0.06));
+  g.save(); g.translate(Hd[0] - ux * 2.5, Hd[1] - uy * 2.5); if (P.lookBack) { const c = cos(PI * P.lookBack); g.scale(abs(c) < 0.06 ? 0.06 * (c < 0 ? -1 : 1) : c, 1); } g.rotate(ha); g.scale(hk, hk);
+  if (yaw < 0) g.scale(-1, 1); const y = abs(yaw), c = 11 * y, s = 0.35 * c;   // c: the face centre line moves toward the side he turns to
   hairBack(g, C);
-  // skull + face, a soft shade on the back half, the nose, the ear
-  SKULL(g); g.fillStyle = sk; g.fill(); g.lineWidth = 1.1; g.strokeStyle = dk; g.stroke();
-  g.save(); SKULL(g); g.clip(); ell(g, -20, 4, 16, 30, 0, 'rgba(60,20,10,0.10)'); ell(g, 8, 30, 20, 6, 0, 'rgba(60,20,10,0.10)');
-  if (C.blush) ell(g, 13, 8, 4.4, 2.6, 0, 'rgba(232,104,96,0.22)');
-  if (C.freckles) for (const [x, y] of [[10, 5], [13, 6.5], [16, 5], [19, 6.4], [12, 8.2], [17, 8]]) circ(g, x, y, 0.55, shade(sk, -0.3));
-  if (C.beard === 'stubble' || C.beard === 'full') { g.save(); g.globalAlpha = C.beard === 'stubble' ? 0.3 : 1; poly(g, [[-5, 8], [-1, 22], [9, 30], [18, 29], [26, 21], [27, 14], [22, 12.5], [17, 13.5], [12, 12.5], [6, 10]], C.beardCol); g.restore(); }
-  if (P.puff) ell(g, 19, 12, 8, 6.5, -0.2, shade(sk, 0.04));
-  g.restore();
-  if (P.puff) { g.beginPath(); g.ellipse(19, 12, 8, 6.5, -0.2, -0.9, 1.3); g.lineWidth = 0.9; g.strokeStyle = dk; g.stroke(); }
-  path(g, [[25.5, -2], [29, 4, 31.5, 8.5], [31, 11.5, 27.5, 11], [26, 10.6, 25.5, 10]]); g.fillStyle = sk; g.fill(); g.beginPath(); g.moveTo(31.5, 8.5); g.quadraticCurveTo(31, 11.5, 27.5, 11); g.lineWidth = 1; g.strokeStyle = dk; g.stroke();
-  g.beginPath(); g.arc(27.6, 9.2, 1.3, 0.2, 2.6); g.lineWidth = 0.8; g.stroke();
+  // ears (behind the skull edge; the far one hides as he turns), skull, soft shade on the turned-away side
+  const ear = (x) => { ell(g, x, 3, 4.2, 6.8, 0, sk); g.lineWidth = 1; g.strokeStyle = dk; g.stroke(); };
   const longH = C.hair === 'long' || C.hair === 'bob';
-  hairFront(g, C);
-  if (!longH) { ell(g, -7, 3, 4.8, 7, 0, sk); g.lineWidth = 1; g.strokeStyle = dk; g.stroke(); g.beginPath(); g.arc(-7, 3, 3, -1.3, 1.4); g.lineWidth = 0.9; g.strokeStyle = shade(sk, -0.25); g.stroke(); }   // the ear sits on the side hair
-  if (C.age) { for (const y of [-17, -14]) line(g, [[9, y], [16, y - 0.8], [22, y]], shade(sk, -0.22), 0.7); line(g, [[23, 12], [21.5, 17]], shade(sk, -0.22), 0.8); }
-  // eyes (the SAME size, both: the EYES check reads P._eyes), brows that act
+  if (!longH) { ear(-26.5 + 8 * y); if (y < 0.6) ear(26.5); }
+  SKULL(g, s); g.fillStyle = sk; g.fill(); g.lineWidth = 1.1; g.strokeStyle = dk; g.stroke();
+  g.save(); SKULL(g, s); g.clip(); ell(g, -24 - 4 * y, 4, 9 + 8 * y, 30, 0, 'rgba(60,20,10,0.10)'); ell(g, s, 31, 20, 6, 0, 'rgba(60,20,10,0.10)');
+  if (C.blush) for (const sx of [-1, 1]) ell(g, c + sx * (14 - (sx > 0 ? 3 * y : 0)), 9.5, 4.4, 2.6, 0, 'rgba(232,104,96,0.22)');
+  if (C.freckles) for (const [x, yy] of [[-3, 6], [-6, 7.5], [3, 6], [6, 7.5], [-9, 6], [9, 6]]) circ(g, c + x, yy, 0.6, shade(sk, -0.3));
+  if (C.beard === 'stubble' || C.beard === 'full') { g.save(); g.globalAlpha = C.beard === 'stubble' ? 0.3 : 1; poly(g, [[-26, 2], [-21, 20], [-10 + s, 28], [s, 29.5], [10 + s, 28], [21 + s, 20], [26, 2], [22, 4], [17 + c, 13.5], [c, 12.5], [-17 + c, 13.5], [-22, 4]], C.beardCol); g.restore(); }
+  if (P.puff) for (const sx of [-1, 1]) ell(g, c + sx * 15, 12, 7, 6, 0, shade(sk, 0.05));
+  g.restore();
+  // nose (centred on the face line; a little side shape when turned)
+  g.beginPath(); g.moveTo(c + 1.5 * y, -1); g.quadraticCurveTo(c + 3.5 + 3 * y, 6, c + 3 + 4 * y, 10); g.quadraticCurveTo(c, 12.3, c - 3 + 1.5 * y, 10.4); g.lineWidth = 1.2; g.strokeStyle = shade(sk, -0.28); g.lineCap = 'round'; g.stroke();
+  ell(g, c + 0.5 + y, 9.6, 3.6, 1.6, 0, 'rgba(60,20,10,0.08)');
+  hairFront(g, C, c);
+  if (C.age) { for (const yy of [-21, -18]) line(g, [[c - 8, yy], [c, yy - 0.8], [c + 8, yy]], shade(sk, -0.22), 0.7); for (const sx of [-1, 1]) line(g, [[c + sx * 8, 12], [c + sx * 9.5, 17]], shade(sk, -0.22), 0.8); }
+  // eyes: BIG, the SAME size (the EYES check), brows that read at phone size
   const bl = blinkAt(t, a.seed || 1), op = ex[0] * bl, wide = P.ex === 'shocked' || P.ex === 'scared', sq = P.ex === 'pain' ? 0.5 : ex[2] > 0.6 ? 0.28 : 0;
-  const ix = 1.2 - 1.9 * (P.lookCam || 0), iy = (P.head > 0.3 ? 1 : 0) - 1.6 * (P.lookUp || 0);
-  P._eyes = []; for (const x of [8, 19.5]) P._eyes.push(eye(g, x, -2, C, P.ex === 'pain' ? min(op, 0.35) : op, ix, iy, sq, wide, P));
-  const bA = ex[1], bY = -2 - 3.7 * max(1, op) - 3.4 - 3 * (ex[0] - 1) - 3 * (P.browUp || 0);
-  [8, 19.5].forEach((x, i) => { const sg = i ? -1 : 1, p0 = [x - 4.4, bY + bA * 3.2 * sg], p1 = [x + 4.4, bY - bA * 3.2 * sg], m = [x, min(p0[1], p1[1]) - 1.1];
-    g.beginPath(); g.moveTo(...p0); g.quadraticCurveTo(m[0], m[1], p1[0], p1[1]); g.lineWidth = C.lash ? 1.6 : 2.3; g.strokeStyle = C.brow || C.hairCol; g.lineCap = 'round'; g.stroke(); });
-  if (C.glasses) { g.lineWidth = 1.1; g.strokeStyle = C.glasses; for (const x of [8, 19.5]) { g.beginPath(); g.ellipse(x, -1.6, 5.8, 4.9, 0, 0, 2 * PI); g.stroke(); } line(g, [[13.8, -2.4], [13.7, -2.4]], C.glasses, 1.1); line(g, [[2.2, -2.2], [-4, -1]], C.glasses, 1.1); }
-  // mouth: closed (a lip line that smiles / frowns), talking (open, teeth + tongue), an O, chewing
-  const mo = P.mouth || 0, sm2 = ex[2], cw = P.chew || 0, jw = cw * (0.5 + 0.5 * sin((P.chewT ?? t) * 2 * PI * 2.4)), lip = shade(sk, -0.42), mx = 17.5, my = 17.5 + 1.6 * jw;
-  if (C.beard === 'tash' || C.beard === 'goatee') ell(g, 19, 13.6, 5.6, 1.9, -0.05, C.beardCol);
-  if (C.beard === 'goatee') { g.save(); g.globalAlpha = 0.85; poly(g, [[15, 21.5], [22, 21.5], [20.5, 26.5], [18.5, 27.5], [16.5, 26.5]], C.beardCol); g.restore(); }
-  if (mo > 0.12) { const w = P.mouthO ? 2.8 : 4.4 + 1.6 * max(0, sm2), h = 1.3 + 5 * mo; g.save(); ell(g, mx, my + h * 0.3, w, h, 0, '#4A1418'); g.clip();
-    g.fillStyle = '#FAF7F0'; g.fillRect(mx - w, my + h * 0.3 - h, 2 * w, min(1.8, h * 0.6)); ell(g, mx + 0.5, my + h * 1.2, w * 0.75, h * 0.55, 0, '#D9606A'); g.restore();
-    ell(g, mx, my + h * 0.3, w, h, 0); g.lineWidth = 0.9; g.strokeStyle = shade(sk, -0.35); g.stroke(); }
-  else { g.beginPath(); g.moveTo(mx - 4.6, my - sm2 * 0.6); g.quadraticCurveTo(mx, my + sm2 * 3 - 1.2 * jw, mx + 4.4, my - sm2 * 1.7); g.lineWidth = 1.6; g.strokeStyle = lip; g.lineCap = 'round'; g.stroke();
-    if (sm2 > -0.3) line(g, [[mx - 1.6, my + 2.4], [mx + 1.8, my + 2.4]], shade(sk, -0.16), 1.1); }
-  if (sm2 > 0.6 && mo <= 0.12) { g.beginPath(); g.arc(mx + 5.6, my - 3, 2.4, 0.4, 1.7); g.lineWidth = 0.7; g.strokeStyle = shade(sk, -0.25); g.stroke(); }
-  if (cw > 0.05) { g.beginPath(); g.arc(23, 12 + jw, 3.6 + 1.4 * jw, -0.4, 1.2); g.lineWidth = 1; g.strokeStyle = dk; g.stroke(); }
-  hat(g, C);
+  const ix = 0.6 + 1.6 * y - 1.4 * (P.lookCam || 0) + (yaw < 0 ? 0 : 0), iy = (P.head > 0.3 ? 1.2 : 0) - 1.9 * (P.lookUp || 0), EXs = [c - 10.5 * (1 - 0.1 * y), c + 10.5 * (1 - 0.25 * y)], ey = -1.5;
+  P._eyes = []; for (const x of EXs) P._eyes.push(eye(g, x, ey, C, P.ex === 'pain' ? min(op, 0.35) : op, ix, iy, sq, wide));
+  const bA = ex[1], bY = ey - 5.3 * max(1, min(op, 1.3)) - 3.6 - 3.4 * (ex[0] - 1) - 3 * (P.browUp || 0);
+  EXs.forEach((x, i) => { const sg = i ? -1 : 1, p0 = [x - 6, bY + bA * 3.6 * sg], p1 = [x + 6, bY - bA * 3.6 * sg], m = [x, min(p0[1], p1[1]) - 1.5];
+    g.beginPath(); g.moveTo(...p0); g.quadraticCurveTo(m[0], m[1], p1[0], p1[1]); g.lineWidth = C.lash ? 2.4 : 3.3; g.strokeStyle = C.brow || C.hairCol; g.lineCap = 'round'; g.stroke(); });
+  if (C.glasses) { g.lineWidth = 1.3; g.strokeStyle = C.glasses; for (const x of EXs) { g.beginPath(); g.ellipse(x, ey + 0.3, 7.8, 6.8, 0, 0, 2 * PI); g.stroke(); } line(g, [[EXs[0] + 7.8, ey - 0.5], [EXs[1] - 7.8, ey - 0.5]], C.glasses, 1.3); line(g, [[EXs[0] - 7.8, ey - 0.5], [-26 + 8 * y, 0]], C.glasses, 1.3); }
+  // mouth: closed (smile / frown), open (teeth + tongue), O, chew
+  const mo = P.mouth || 0, sm2 = ex[2], cw = P.chew || 0, jw = cw * (0.5 + 0.5 * sin((P.chewT ?? t) * 2 * PI * 2.4)), lip = shade(sk, -0.42), mx = c * 0.9, my = 18 + 1.6 * jw;
+  if (C.beard === 'tash' || C.beard === 'goatee') ell(g, mx, 14, 7, 2.1, 0, C.beardCol);
+  if (C.beard === 'goatee') { g.save(); g.globalAlpha = 0.85; poly(g, [[mx - 4, 22], [mx + 4, 22], [mx + 2.5, 27.5], [mx, 28.5], [mx - 2.5, 27.5]], C.beardCol); g.restore(); }
+  if (mo > 0.12) { const w = P.mouthO ? 3.4 : 5.4 + 2 * max(0, sm2), h = 1.5 + 5.5 * mo; g.save(); ell(g, mx, my + h * 0.3, w, h, 0, '#4A1418'); g.clip();
+    g.fillStyle = '#FAF7F0'; g.fillRect(mx - w, my + h * 0.3 - h, 2 * w, min(2.2, h * 0.6)); ell(g, mx, my + h * 1.2, w * 0.75, h * 0.55, 0, '#D9606A'); g.restore();
+    ell(g, mx, my + h * 0.3, w, h, 0); g.lineWidth = 1; g.strokeStyle = shade(sk, -0.35); g.stroke(); }
+  else { g.beginPath(); g.moveTo(mx - 5.8, my - sm2 * 0.8); g.quadraticCurveTo(mx, my + sm2 * 3.4 - 1.2 * jw, mx + 5.8, my - sm2 * 0.8); g.lineWidth = 1.8; g.strokeStyle = lip; g.lineCap = 'round'; g.stroke();
+    if (sm2 > -0.3) line(g, [[mx - 2, my + 2.8], [mx + 2, my + 2.8]], shade(sk, -0.16), 1.2); }
+  if (cw > 0.05) for (const sx of [-1, 1]) { g.beginPath(); g.arc(mx + sx * 9, 13 + jw, 3 + 1.2 * jw, sx > 0 ? -0.4 : PI - 1.2, sx > 0 ? 1.2 : PI + 0.4); g.lineWidth = 1; g.strokeStyle = dk; g.stroke(); }
+  hat(g, C, c);
   g.restore();
 }
 

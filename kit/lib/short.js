@@ -36,7 +36,8 @@ export async function S0(stub, angles) {
     if (typeof key === 'string') { [hx, hy] = pt(ang, key); pp = ppm(ang, key); } else if (key.length === 3 && key[2] > 50) [hx, hy, pp] = key; else [hx, hy, pp] = X.proj(ang, key);
     const cs = (CAST[who] || CAST.you).s || 1, s = headM * pp / (62 * 2.4 * cs), sc = s * cs * 2.4, J = joints(ACTIONS[act0](o0._t0 || 0, o0)), anchor = opt.by === 'hip' ? J.H : J.Hd;
     const x = hx - anchor[0] * sc * f, y = hy - anchor[1] * sc, Hx = x + J.Hd[0] * sc * f, Hy = y + J.Hd[1] * sc, cx = x + lerp(J.S[0], J.H[0], 0.3) * sc * f, cy = y + lerp(J.S[1], J.H[1], 0.3) * sc;
-    return { x, y, s, f, sc, r: 31 * sc, hx: Hx, hy: Hy, chest: [cx, cy], belly: [x + J.H[0] * sc * f, y + lerp(J.S[1], J.H[1], 0.78) * sc], who }; };
+    const hk = (CAST[who] || {}).look === 'real' ? (CAST[who].hk || 0.86) : 1;   // A2 real look: rh = the DRAWN head radius (draw caps / masks / tears with rh, not r)
+    return { x, y, s, f, sc, r: 31 * sc, rh: 31 * sc * hk, hk, hx: Hx, hy: Hy, chest: [cx, cy], belly: [x + J.H[0] * sc * f, y + lerp(J.S[1], J.H[1], 0.78) * sc], who }; };
   // a world joint of a placed person at time t (for props drawn by the spec: a scope tube from his hands, a pile at his mouth)
   X.jointAt = (p, act, t, o = {}, name = 'CF') => { const J = joints(ACTIONS[act](t, o)); return [p.x + J[name][0] * p.sc * p.f, p.y + J[name][1] * p.sc]; };
   // ---------- cameras ----------
@@ -113,7 +114,7 @@ export function erLook(g, p, t, o = {}) { const ix = p.hx + (o.ivSide ?? 1) * 1.
   for (let i = 0; i < 7; i++) { const ph = (t * 0.04 + i * 0.143) % 1, x = p.hx - 500 + 900 * ((i * 0.41) % 1) + 30 * sin(t * 0.5 + i), y = p.hy - 900 * ph; g.fillStyle = `rgba(200,225,255,${0.45 * sin(ph * PI)})`; g.beginPath(); g.arc(x, y, 3 + (i % 3), 0, 7); g.fill(); } }
 // a surgical cap + mask over a placed person's head (s203 surgeons): the black head + eyes stay visible; follows the act's head (position, tilt, facing)
 export function scrubs(g, p, act, o, t0, t, cap = '#5FC8E0', mask = '#CFEFF8') { const P = ACTIONS[act](t - t0, o), J = joints(P), sc = p.sc, f = p.f, R = 31;
-  g.save(); g.translate(p.x + J.Hd[0] * sc * f, p.y + J.Hd[1] * sc); g.scale(f * sc, sc); g.rotate(P.lean + P.head);
+  g.save(); g.translate(p.x + J.Hd[0] * sc * f, p.y + J.Hd[1] * sc); g.scale(f * sc, sc); g.rotate(P.lean + P.head); if (p.hk && p.hk !== 1) g.scale(p.hk, p.hk);   // A2: a real-look head is drawn at hk
   g.fillStyle = cap; g.beginPath(); g.ellipse(-2, -17, R * 1.1, R * 0.72, 0, Math.PI * 1.0, Math.PI * 2.0); g.closePath(); g.fill(); g.lineWidth = 2.2; g.strokeStyle = INK; g.stroke();
   g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 1.6; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(-2, -17, R * (0.45 + i * 0.22), Math.PI * 1.15, Math.PI * 1.85); g.stroke(); }
   g.save(); g.beginPath(); g.arc(0, 0, R * 1.01, 0, 7); g.clip(); g.fillStyle = mask; g.beginPath(); g.roundRect(-3, 7, R * 1.25, 26, 6); g.fill(); g.strokeStyle = 'rgba(70,120,140,0.7)'; g.lineWidth = 1.3; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(1, 12 + i * 6); g.lineTo(R, 12 + i * 6); g.stroke(); } g.restore();

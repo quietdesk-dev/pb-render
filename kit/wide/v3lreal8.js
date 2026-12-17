@@ -8,8 +8,8 @@ const ANG = ['kitchen2_b', 'kitchen2_i', 'car_w', 'car_d', 'car_p', 'clinic_a', 
 const X = await S0('s202-choking-alone', ANG);
 const SEATS_BY = {}, seat = (ang, f) => (SEATS_BY[ang] = SEATS_BY[ang] || []).push(f);
 // kitchen2_b: seated behind the table (layer mid), placed by the head (s201)
-function kitB(t0, t1, who, act, o) { const B = 'kitchen2_b', p = X.place(B, [0, 1.15, -1.18], who, act, o, 0.25, 1), z = X.headZ(p, 400);
-  X.shot(B, t0, t1, { label: `R ${B} ${who}`, cam: X.KC(t0, [[t0, p.hx + 30, p.hy + 1.2 * p.r, z * 0.96], [t1, p.hx + 20, p.hy + 1.1 * p.r, z * 1.02]]), people: [X.who('me', p, [[t0 - 0.5, act, o]])], fore: [layer(B, 'mid')] }); }
+function kitB(t0, t1, who, act, o, yaw) { const B = 'kitchen2_b', p = X.place(B, [0, 1.15, -1.18], who, act, o, 0.25, 1), z = X.headZ(p, 400);
+  X.shot(B, t0, t1, { label: `R ${B} ${who}`, cam: X.KC(t0, [[t0, p.hx + 30, p.hy + 1.2 * p.r, z * 0.96], [t1, p.hx + 20, p.hy + 1.1 * p.r, z * 1.02]]), people: [{ ...X.who('me', p, [[t0 - 0.5, act, o]]), ...(yaw != null ? { yaw } : {}) }], fore: [layer(B, 'mid')] }); }
 // kitchen2_i: standing BEHIND the island (layer island), clipped at its back edge (s201)
 function kitI(t0, t1, who, act, o) { const I = 'kitchen2_i', p = X.place(I, [-1.5, 1.45, -1.62], who, act, o, 0.25, 1), z = X.headZ(p, 400), clip = pt(I, 'islandBack')[1] - 4;
   X.shot(I, t0, t1, { label: `R ${I} ${who}`, cam: X.KC(t0, [[t0, p.hx - 0.7 * p.r, p.hy + 1.5 * p.r, z * 0.96], [t1, p.hx - 0.8 * p.r, p.hy + 1.55 * p.r, z * 1.02]]), people: [X.who('me', p, [[t0 - 0.5, act, o]], { clipBelow: clip })], fore: [layer(I, 'island')] }); }
@@ -43,6 +43,11 @@ const ROWS = [
   (a, b) => lying(a, b, 'guyD', 'sleepHead', { at: 0.3 }),
   (a, b) => kitB(a, b, 'kidB', 'calmWatch', { ex: 'grin' }),
   (a, b) => car('car_d', a, b, [['me', 'youR', 'drive', 1, { ex: 'angry' }]]),
+  // A2b face-direction stills (rows 17-20): front, 3/4 right (toward his facing side), 3/4 left (toward his back), shocked front
+  (a, b) => kitB(a, b, 'youR', 'calmWatch', {}, 0),
+  (a, b) => kitB(a, b, 'girlB', 'calmWatch', { ex: 'happy' }, 0.9),
+  (a, b) => kitB(a, b, 'guyA', 'calmWatch', { ex: 'curious' }, -0.9),
+  (a, b) => kitB(a, b, 'guyB', 'shocked', {}, 0),
 ];
 export default function spec() {
   let t = 0; ROWS.forEach((f, i) => { if (ONLY && !ONLY.includes(i + 1)) return; f(t, t + D); t += D; });
