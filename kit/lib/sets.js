@@ -1192,8 +1192,8 @@ function beach(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [], 
   const crestM = mat('#14A8C0', { roughness: 0.4 }), SA = [];
   for (let i = 0; i < 7; i++) { const z = -2.35 - i * 0.55; SA.push(box(0.5, 0.36, 0.52, crestM, 0.62, 0.0, z), box(0.52, 0.05, 0.54, foam, 0.62, 0.18 + 0.02 * Math.sin(i), z)); }
   const SC = [];
-  { const s = ground(30, 9, '#ffffff'); s.material = mat('#ffffff', { map: K.canvasTex(256, 128, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#12B4C0'); gr.addColorStop(1, '#0C6EC8'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
-      g.strokeStyle = 'rgba(255,255,255,0.55)'; g.lineWidth = 3; const q = rng(47); for (let i = 0; i < 40; i++) { const x = q() * w, y = q() * h; g.beginPath(); g.ellipse(x, y, 14 + q() * 20, 3, 0, 0, 7); g.stroke(); } }, [3, 1]) }); s.scale.z = 2.2 / 9; s.position.set(0, 0.02, -4.35); SC.push(s); }
+  { const s = ground(30, 2.2, '#ffffff'); s.material = mat('#ffffff', { map: K.canvasTex(256, 128, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#12B4C0'); gr.addColorStop(1, '#0C6EC8'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+      g.strokeStyle = 'rgba(255,255,255,0.55)'; g.lineWidth = 3; const q = rng(47); for (let i = 0; i < 40; i++) { const x = q() * w, y = q() * h; g.beginPath(); g.ellipse(x, y, 14 + q() * 20, 3, 0, 0, 7); g.stroke(); } }, [3, 1]) }); s.position.set(0, 0.02, -4.35); SC.push(s); }
   SC.push(box(3.2, 0.12, 0.12, foam, 0, 0.05, -4.3), box(3.0, 0.09, 0.26, crestM, 0, 0.04, -4.22));
   const Ls = [light(K, 'dir', '#FFF0D0', 2.6, [6, 9, 4], { at: [0, 0.4, -1], shadow: true }), light(K, 'dir', '#9AD8FF', 1.0, [-5, 5, -8], { at: [0, 0.4, -1] })];
   return { B: [...B, ...Ls], SA, SC }; }
