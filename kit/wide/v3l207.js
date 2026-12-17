@@ -87,7 +87,7 @@ export default function spec() {
     people: [who('me', s12, tThats - 2)], fore: [layer(SS, 'console'), (g, tl, v, t) => { B7.flush(g, p12.hx, p12.hy, p12.rh, 1); sweatDrops(g, p12.hx, p12.hy, p12.rh, t, 4); glow(g, p12.hx, p12.hy, 7 * p12.r, 'rgba(255,40,30,0.8)', 0.25 + 0.2 * sin(t * 10)); }] });
   // ---------- V13 a woman walking her dog: the sidewalk stroll (wide <= 1.2 s) ----------
   const STROLL = [1.35, 0.06, -5.35], p13 = standAt(SC, STROLL, 'mom207', 'walk', {}, 1), z13 = X.headZ(p13, 250), e13 = X.jointAt(p13, 'walk', tSpot0 - tL7, {}, 'Hd')[0], cx13 = (p13.hx + e13) / 2 + 1.2 * p13.r;
-  const dogAt = (t) => { const A = X.jointAt(p13, 'walk', t - tL7, {}, 'AB'); return [A[0] + 2.6 * p13.r, p13.y + 0.02 * p13.r]; };
+  const dogAt = (t) => { const A = X.jointAt(p13, 'walk', t - tL7, {}, 'Hd'); return [A[0] + 2.4 * p13.r, p13.y + 0.02 * p13.r]; };   // the dog leads her (pinned to her head x, not a swinging ankle)
   X.whip(tL7, { dx: -150 });
   X.shot(SC, tL7, tSpot0, { label: '13 a woman walking her dog', cam: X.KC(tL7, [[tL7, cx13 - 25, p13.hy + (960 - 760) / z13, z13], [tSpot0, cx13 + 25, p13.hy + (960 - 760) / z13, z13]]),
     people: [X.who('mom', p13, [[tL7, 'walk', {}]])], fore: [(g, tl, v, t) => { const d = dogAt(t); B7.dog207(g, d[0], d[1], 2.2 * p13.r / 100, t, 1); }] });
@@ -102,11 +102,11 @@ export default function spec() {
   X.board(B7.phoneBoard, tCalls, tL8, { label: '15 board: she calls 911', bg: '#2A5AE8', o: { tapAt: [tNum - tCalls, tNum - tCalls + 0.2, tNum - tCalls + 0.38], callAt: tNum - tCalls + 0.6, skin: '#8D5A3B' }, cam: X.KC(tCalls, [[tCalls, 540, 960, 1.0], [tL8, 540, 940, 1.06]], false) });
   // ---------- V16 firefighters smash the glass: behind the hood, the bar comes down, the glass bursts ----------
   const fo = { at: tSmash - tL8 }, p16 = standOn(X, SA, 'hood', 'fire207', 'smash207', fo, 1), z16 = X.headZ(p16, 420);
-  const hand16 = (t) => X.jointAt(p16, 'smash207', t - tL8, fo, 'CF'), sh16 = (t) => X.jointAt(p16, 'smash207', t - tL8, fo, 'S'), head16 = (t) => X.jointAt(p16, 'smash207', t - tL8, fo, 'Hd'), hit = hand16(tSmash + 0.05);
+  const hand16 = (t) => X.jointAt(p16, 'smash207', t - tL8, fo, 'CF'), sh16 = (t) => X.jointAt(p16, 'smash207', t - tL8, fo, 'S'), head16 = (t) => X.jointAt(p16, 'smash207', t - tL8, fo, 'Hd'), hit = (() => { const H = hand16(tSmash + 0.05), S = sh16(tSmash + 0.05), a = atan2(H[1] - S[1], H[0] - S[0]); return [H[0] + 2.4 * p16.r * cos(a), H[1] + 2.4 * p16.r * sin(a)]; })();   // the bar tip on the glass
   X.whip(tL8, { dx: -150 });
   X.shot(SA, tL8, tAnd8, { label: '16 firefighters smash the glass', cam: X.KC(tL8, [[tL8, p16.hx + 0.5 * p16.r, p16.hy + (960 - 760) / z16, z16 * 0.96], [tSmash, p16.hx + 0.6 * p16.r, p16.hy + (960 - 780) / z16, z16 * 1.0], [tAnd8, p16.hx + 0.7 * p16.r, p16.hy + (960 - 800) / z16, z16 * 1.04]]),
     people: [X.who('fire', p16, [[tL8, 'smash207', fo]])], fore: [(g, tl, v, t) => { const H = hand16(t), S = sh16(t); B7.halligan(g, H, atan2(H[1] - S[1], H[0] - S[0]), 2.6 * p16.r); const hd = head16(t); B7.helmet(g, hd[0], hd[1], p16.rh, 1); },
-      layer(SA, 'car'), (g, tl, v, t) => B7.shards(g, hit[0] + 2.2 * p16.r, hit[1] + 1.5 * p16.r, ss((t - tSmash) / 0.7), p16.r / 90)] });
+      layer(SA, 'car'), (g, tl, v, t) => B7.shards(g, hit[0], hit[1], ss((t - tSmash) / 0.8), p16.r / 70)] });
   // ---------- V17 the ER packs him in ice: gloved hands drop ice packs on him ----------
   const ER = 'er_alt_a', pE = X.place(ER, [0, 0.93, -2.27], 'hot207', 'sleepHead', { at: 0 }, 0.25, 1), zE = X.headZ(pE, 400), hd0 = pt(ER, 'head'), off = [pE.hx - hd0[0], pE.hy - hd0[1]];
   const packs = [[tPacks, -1.0, 1.2, -0.3], [tPacks + 0.18, -2.0, 1.8, 0.2], [tPacks + 0.36, -2.9, 2.3, -0.1], [tPacks - 0.5, 1.3, 1.0, 0.3]].map(([t0, dx, dy, rot]) => [t0, pE.hx + dx * pE.r, pE.hy + dy * pE.r, rot]);
