@@ -27,6 +27,7 @@ const dangle = (P, t, o) => { if (!o.dangle) return; const sw = (o.squirm ? 0.08
 const exAt = (L, t, d) => { let e = d; if (L) for (const [a, x] of L) if (t >= a) e = x; return e; };
 // gaming on a seat: both hands on the controller, thumbs mashing (o.mash), o.squirm = the bouncing hold-it wiggle
 ACTIONS.game211 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), m = o.mash ?? 1, sq = o.squirm ? 1 : 0; dangle(P, t, o); P.lean += 0.07 + 0.05 * sq * sin(t * 9); if (sq) P.ry -= 2.5 * abs(sin(t * 9));
+  if (o.jerk) { const jk = 0.13 * sin(t * 4.6) + 0.05 * sin(t * 10.7); P.lean += jk; P.head -= 0.5 * jk; P.ry -= 3 * abs(sin(t * 4.6)); }
   const S = shoulderOf(P), j = sin(t * 13) * 1.2 * m; holdAt(P, 'F', 'pad211', [S[0] + 30, S[1] + 52 + j], 0); reach(P, 'B', [S[0] + 26, S[1] + 54 + j], 0.3); P.grips.push({ side: 'F', name: 'pad211' });
   P.ex = exAt(o.exAt, t, o.ex || 'determined'); P.mouth = o.mouth ?? 0.1; P.head = 0.04 + 0.02 * sin(t * 2.1); return P; };
 // Monday morning: he bends to his sore calf, one hand on it, wincing
@@ -51,16 +52,16 @@ export default function spec() {
   const { w, L0 } = X, END = X.dur;
   // ---- cuts on words ----
   const tAlm = w(1, 'almost') - 0.04, tWhy = w(1, "here's"), tL2 = L0(2), tAnd2 = w(2, 'and') - 0.03, tL3 = L0(3), t14 = w(3, 'fourteen'), tHe3 = w(3, 'he') - 0.03, tL4 = L0(4), tSlow = w(4, 'slows') - 0.03;
-  const tL5 = L0(5), tCalf = w(5, 'calf') - 0.07, tBut = w(5, 'but') - 0.02, tL6 = L0(6), tStop = w(6, 'and') - 0.05, tL7 = L0(7), tAnd7 = w(7, 'and') - 0.02, tStuck = w(7, 'stuck'), tL8 = L0(8), tDrug = w(8, 'drug') - 0.03;
+  const tL5 = L0(5), tCalf = w(5, 'calf') - 0.07, tBut = w(5, 'but') - 0.2, tL6 = L0(6), tStop = w(6, 'and') - 0.05, tL7 = L0(7), tAnd7 = w(7, 'and') - 0.02, tStuck = w(7, 'stuck'), tL8 = L0(8), tDrug = w(8, 'drug') - 0.03;
   const tL9 = L0(9), tNow = w(9, 'now') - 0.03, tDies = w(9, 'dies') - 0.03, tDoes = w(9, 'does') - 0.15, tL10 = L0(10);
   const G = { ex: 'determined' }, seatMark = (p, act, o) => { const H = X.jointAt(p, act, 0, o, 'H'); return () => { if (globalThis.SEATS) globalThis.SEATS.push([H[0] - 0.8 * p.r, H[0] + 0.8 * p.r, H[1]]); }; };
   const tvGlow = (p) => (g, tl, v, t) => { const fl = 0.75 + 0.25 * sin(t * 17) * sin(t * 5.3); glow(g, p.hx + 0.2 * p.r, p.hy + 0.6 * p.r, 3.0 * p.r, 'rgba(120,190,255,0.9)', 0.3 * fl); };
   const padKey = (p, act, o, t0) => (t) => { const c = X.jointAt(p, act, (t ?? t0 + 0.5) - t0, o, 'CF'); return [c[0] - 0.7 * p.r, c[1] - 0.5 * p.r, c[0] + 0.7 * p.r, c[1] + 0.5 * p.r]; };
   // ---------- 1. frame 0: gaming hard on the bed edge at night, the TV light on his face (bed_teen_a, mid layer hides the legs) ----------
-  const BA = 'bed_teen_a', p1 = X.place(BA, X.proj(BA, [-0.3, 0.54, -1.08]), WHO, 'game211', G, 0.25, 1, { by: 'hip' }), z1 = X.headZ(p1, 400), chA = pt(BA, 'chestTop'), sm1 = seatMark(p1, 'game211', G);
-  X.shot(BA, 0, tAlm, { label: '1 he games so long', so: { night: 1 }, cam: X.KC(0, [[0, p1.hx + 0.25 * p1.r, p1.hy + 1.05 * p1.r, z1 * 0.96], [tAlm, p1.hx + 0.2 * p1.r, p1.hy + 0.95 * p1.r, z1 * 1.05]]),
-    people: [X.who('me', p1, [[-1, 'game211', { ...G, ex: 'shocked', mouth: 0.3 }]], { clipBelow: chA[1] })], fore: [layer(BA, 'mid'), tvGlow(p1)] });
-  X.key(0, tAlm, 'pad', padKey(p1, 'game211', G, -1));
+  const G1 = { ex: 'shocked', mouth: 0.3, jerk: 1, exAt: [[1.7, 'determined'], [2.5, 'shocked']] }, BA = 'bed_teen_a', p1 = X.place(BA, X.proj(BA, [-0.3, 0.54, -1.08]), WHO, 'game211', G, 0.25, 1, { by: 'hip' }), z1 = X.headZ(p1, 400), chA = pt(BA, 'chestTop'), sm1 = seatMark(p1, 'game211', G);
+  X.shot(BA, 0, tAlm, { label: '1 he games so long', so: { tv: 1 }, cam: X.KC(0, [[0, p1.hx + 0.25 * p1.r, p1.hy + 1.05 * p1.r, z1 * 0.96], [tAlm, p1.hx + 0.2 * p1.r, p1.hy + 0.95 * p1.r, z1 * 1.05]]),
+    people: [X.who('me', p1, [[-1, 'game211', G1]], { clipBelow: chA[1] })], fore: [layer(BA, 'mid'), tvGlow(p1)] });
+  X.key(0, tAlm, 'pad', padKey(p1, 'game211', G1, -1));
   // ---------- 2. "he almost died. Here's why.": the ER, pale, the monitor racing; push ----------
   const EC = 'er2_c', pe = X.place(EC, 'head', WHO, 'bedHead', { exAt: [[0, 'scared']] }, 0.25, 1), zE = X.headZ(pe, 380), mon = pt(EC, 'monitor');
   X.whip(tAlm, { zoom: 0.14 });
@@ -77,7 +78,7 @@ export default function spec() {
     people: [X.who('me', ps, [[tAnd2 - 1, 'game211', GD]])], fore: [tvGlow(ps)] });
   X.key(tAnd2, tL3, 'pad', padKey(ps, 'game211', GD, tAnd2 - 1));
   // ---------- 5. fourteen hours straight: him + the wall clock spinning, 14 HOURS ----------
-  const ck = X.proj(BA, [-0.58, 1.72, -2.18]), ckR = 0.14 * ck[2], z5 = z1 * 0.74, cx5 = (p1.hx + ck[0]) / 2 + 0.6 * p1.r, cy5 = (p1.hy + ck[1]) / 2 + 1.5 * p1.r;
+  const ck = [p1.hx - 2.3 * p1.r, p1.hy - 1.9 * p1.r], ckR = 0.85 * p1.r, z5 = z1 * 0.86, cx5 = p1.hx - 0.5 * p1.r, cy5 = p1.hy + 0.75 * p1.r;
   X.whip(tL3, { dx: 150 });
   X.shot(BA, tL3, tHe3, { label: '5 fourteen hours straight', so: { night: 1, spin: tL3, badge: t14 }, cam: X.KC(tL3, [[tL3, cx5, cy5, z5 * 0.97], [tHe3, cx5, cy5 - 10, z5 * 1.04]]),
     people: [X.who('me', p1, [[tL3 - 2, 'game211', { ex: 'tired', mash: 0.6 }]], { clipBelow: chA[1] })], fore: [layer(BA, 'mid'), tvGlow(p1)] });
@@ -151,7 +152,7 @@ export default function spec() {
   const pf = standOn(X, Fd, 'field', WHO, 'flex211', {}, 1), zF = X.headZ(pf, 380);
   X.shot(Fd, tL10, END, { label: '20 twist: never been in better shape', so: { lights: 1 }, cam: X.KC(tL10, [[tL10, pf.hx + 0.2 * pf.r, pf.hy + 1.5 * pf.r, zF * 0.92], [END, pf.hx + 0.2 * pf.r, pf.hy + 1.35 * pf.r, zF * 1.08]]),
     people: [X.who('me', pf, [[tL10, 'flex211', {}]])], fore: [(g, tl, v, t) => { const u = t - tL10; for (let i = 0; i < 4; i++) { const q = (u * 1.3 + i / 4) % 1, x = pf.hx + (i % 2 ? -1.15 : 1.15) * pf.r, y = pf.hy - 0.6 * pf.r + q * 1.2 * pf.r; g.fillStyle = `rgba(160,225,255,${0.9 * (1 - q)})`; g.beginPath(); g.arc(x, y, 9, 0, 7); g.fill(); }
-      const sp = 0.5 + 0.5 * sin(u * 9); if (u > 0.4) { const c = X.jointAt(pf, 'flex211', u, {}, 'EB'); glow(g, c[0], c[1] - 0.3 * pf.r, 0.6 * pf.r, 'rgba(255,255,220,0.95)', 0.7 * sp); } }] });
+      const sp = 0.5 + 0.5 * sin(u * 9); if (u > 0.4) for (const [dx, dy] of [[-2.2, 1.6], [2.6, 0.9]]) { const x = pf.hx + dx * pf.r, y = pf.hy + dy * pf.r, R = (0.25 + 0.15 * sp) * pf.r; g.save(); g.fillStyle = '#FFF6C8'; g.strokeStyle = INK; g.lineWidth = 4; g.beginPath(); for (let k = 0; k < 8; k++) { const a = k * PI / 4, rr2 = k % 2 ? R * 0.35 : R; g.lineTo(x + cos(a) * rr2, y + sin(a) * rr2); } g.closePath(); g.fill(); g.stroke(); g.restore(); } }] });
   X.key(tL10 + 0.3, END, 'pad', padKey(pf, 'flex211', {}, tL10));
   // ---------- plates: the live details ----------
   const tint = (g, c) => { g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = c; g.fillRect(-2000, -2000, 6000, 6000); g.restore(); };
@@ -163,7 +164,7 @@ export default function spec() {
     if (so.lapse != null) { const u = (t - so.lapse) / 1.3, night = 0.5 - 0.5 * cos(cl(u) * 4 * PI); tint(g, `rgba(80,90,210,${0.42 * night})`); glow(g, wn[0] - 60, wn[1], 260, 'rgba(255,240,200,0.8)', 0.5 * (1 - night)); }
     if (so.night) tint(g, 'rgba(110,120,230,0.32)');
     if (so.sun) { glow(g, wn[0] - 80, wn[1], 520, 'rgba(255,226,150,0.85)', 0.6); }
-    if (so.monday) { g.save(); g.translate(ps.hx - 2.3 * ps.r, ps.hy - 1.7 * ps.r); g.scale(ps.r / 80, ps.r / 80); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.roundRect(-120, -70, 240, 140, 18); g.fill(); g.stroke(); g.fillStyle = '#E8503A'; g.fillRect(-116, -66, 232, 44);
+    if (so.monday && t < tCalf + 0.35) { g.save(); g.globalAlpha = 1 - ss((t - tCalf) / 0.3); g.translate(ps.hx - 2.3 * ps.r, ps.hy - 1.7 * ps.r); g.scale(ps.r / 80, ps.r / 80); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.roundRect(-120, -70, 240, 140, 18); g.fill(); g.stroke(); g.fillStyle = '#E8503A'; g.fillRect(-116, -66, 232, 44);
       g.fillStyle = INK; g.font = '900 64px Arial Black'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('MON', 0, 30); g.restore(); } });
   regPlate(EC, (g, tl, v, so, t) => { const s = 1.6; g.save(); g.strokeStyle = '#4AFF8A'; g.lineWidth = 7; g.beginPath(); for (let i = 0; i <= 40; i++) { const x = mon[0] - 110 * s + i * 5.5 * s, ph2 = (i / 40 * 3 - t * 3.5) % 1, y = mon[1] + (Math.abs(((ph2 + 1) % 1) - 0.5) < 0.05 ? -50 * s : 0); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); g.restore();
     glow(g, mon[0], mon[1], 260, 'rgba(80,255,140,0.8)', 0.6); if ((t * 3.5) % 1 < 0.3) glow(g, mon[0] + 120, mon[1] - 90, 120, 'rgba(255,60,60,0.95)', 0.9); });
