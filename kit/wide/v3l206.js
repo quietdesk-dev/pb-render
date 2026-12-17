@@ -35,7 +35,7 @@ export default function spec() {
   const cyIn = (cy, z) => min(cy, 2880 - 960 / z - 220);   // keep the view inside the plate bottom (KC does not clamp y here: black bar in st3/st4)
   const q1p = Q[0].p, cx1 = (pH.hx - 1.1 * pH.r + q1p.hx + 1.1 * q1p.r) / 2, z1 = min(zH * 1.04, 1080 / (q1p.hx + 1.3 * q1p.r - pH.hx + 1.4 * pH.r));
   const cupAt = (p, act, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B6.redCup(g, h[0], h[1] - 0.25 * p.r, p.r / 95, 0.05 * sin(t * 3)); };
-  const sign = (g, tl, v, t) => B6.bathSign(g, doorP[0], doorP[1] - 260, 1.1, t);
+  const sign = (g, tl, v, t) => B6.bathSign(g, doorP[0] + 60, doorP[1] - 600, 1.0, t);
   X.shot(YB, 0, tAlmost, { label: '1 he is in the bathroom line, holding it', cam: X.KC(0, [[0, cx1, pH.hy + 1.0 * pH.r, z1], [tAlmost, cx1 - 0.2 * pH.r, pH.hy + 0.95 * pH.r, z1 * 1.06]]),
     people: lineFolk(0), fore: [sign, cupAt(pH, 'wait206', {}, -1), (g, tl, v, t) => B6.sweatDrops(g, pH.hx, pH.hy, pH.rh, t, 3)] });
   // ---------- V2 almost died: flash-forward to the ER bed, the monitor alarm flashing ----------
@@ -52,7 +52,7 @@ export default function spec() {
   // ---------- V4 the bathroom line is huge: the whole line to the door, push to him at the back ----------
   X.whip(tParty, { dx: 150 });
   const cxL = (pH.hx + doorP[0]) / 2, zL = max(0.8, 1080 / (abs(doorP[0] - pH.hx) + 4.0 * pH.r));
-  X.shot(YB, tParty, tAnd2, { label: '4 the bathroom line is huge', cam: X.KC(tParty, [[tParty, cx1, pH.hy + 1.0 * pH.r, z1 * 0.97], [tParty + 1.0, cx1 - 0.3 * pH.r, pH.hy + 1.0 * pH.r, z1 * 1.02], [tAnd2, pH.hx + 1.0 * pH.r, pH.hy + 1.0 * pH.r, zH]]),
+  X.shot(YB, tParty, tAnd2, { label: '4 the bathroom line is huge', cam: X.KC(tParty, [[tParty, cx1, pH.hy + 1.0 * pH.r, z1 * 0.97], [tParty + 1.0, cx1 - 0.3 * pH.r, pH.hy + 1.0 * pH.r, z1 * 1.02], [tAnd2, pH.hx + 1.7 * pH.r, pH.hy + 1.0 * pH.r, zH * 0.9]]),
     people: lineFolk(tParty), fore: [sign, cupAt(pH, 'wait206', {}, tParty - 1)] });
   // ---------- V5 and he keeps drinking: behind the kitchen island at night, he chugs another cup ----------
   const KI = 'kitchen2_i_night', DR = { prop: 'cup' }, clipK = pt(KI, 'islandBack')[1] - 4, pK0 = X.place(KI, 'islandHead', 'pee', 'drink', DR, 0.25, 1), pK = X.place(KI, [pK0.hx, clipK - 3.1 * pK0.r, ppm(KI, 'islandHead')], 'pee', 'drink', DR, 0.25, 1), zK = X.headZ(pK, 420), bowlK = pt(KI, 'bowlI');
