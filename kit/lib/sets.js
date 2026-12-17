@@ -1105,3 +1105,118 @@ const CLASS_PTS = { head: [0, 1.32, -0.98], chest: [0, 1.04, -0.98], belly: [0, 
 const classA = (o = {}) => (K) => { const R = classroom(K, o); return { stage: CLASS_STAGE, layers: ['mid'], add: [...R.B, grp(K.THREE, 'mid', R.T)], cam: { pos: [0.05, 1.42, 1.45], look: [0, 1.2, -1.2], fov: 50 }, focus: 2.45, exposure: 1.0, points: CLASS_PTS, quads: {}, notes: 'classroom a: front medium, the chalkboard + clock behind him, classmates at headL/headR' }; };
 const classB = (o = {}) => (K) => { const R = classroom(K, o); return { stage: CLASS_STAGE, layers: ['mid'], add: [...R.B, grp(K.THREE, 'mid', R.T)], cam: { pos: [1.25, 1.38, 0.7], look: [-0.35, 1.16, -1.15], fov: 46 }, focus: 2.15, exposure: 1.0, points: CLASS_PTS, quads: {}, notes: 'classroom b: 3/4 from the right, the window wall + chalkboard behind' }; };
 Object.assign(angles, { class_a: classA(), class_b: classB() });
+
+// ================= s209 (B10 12-17): TATTOO PARLOR (tattoo_a/b), BEACH (beach_w/a/c), HOSPITAL CORRIDOR side view (hosp_h) =================
+// TATTOO PARLOR at clinic/rig scale (seated hip->head 0.43 m): crimson/cream checker floor, deep-teal walls, a back wall of framed FLASH ART + a pink TATTOO neon + an
+// AFTERCARE poster (NO SWIMMING 2 WEEKS); a black leather tattoo CHAIR (seat top 0.67, the client sits by hip at chairHip facing right, shins dangle off the front edge),
+// the artist's LOW stool (stoolHip, facing left, his hand reaches the client's calf), a steel TRAY cart with ink cups (layer 'tray' in a), a mustard front COUNTER along
+// the left wall (layer 'counter' in b: the artist stands behind it at counterHead, waist-up by construction), ink-bottle shelves + a mirror + a heart neon behind it.
+function tattooShop(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [], TR = [], CT = [];
+  { const f = ground(8, 8, '#ffffff'); f.material = mat('#ffffff', { map: checkTex(K, '#C42A44', '#F4E6C8', 8, [6, 6]) }); f.position.z = -0.5; B.push(f); }
+  const wallM = mat('#ffffff', { map: noiseTex(K, '#127A76', 0.05, [3, 2], 31) }), lowM = mat('#ffffff', { map: noiseTex(K, '#3A1A4A', 0.05, [3, 1], 32) });
+  B.push(box(8, 2.8, 0.15, wallM, 0, 1.4, -2.68), box(0.15, 2.8, 8, wallM, -2.35, 1.4, -0.5), box(0.15, 2.8, 8, wallM, 2.35, 1.4, -0.5), box(8, 0.12, 8, mat('#2A2234'), 0, 2.8, -0.5));
+  B.push(box(8, 0.8, 0.03, lowM, 0, 0.4, -2.6), box(0.03, 0.8, 8, lowM, -2.32, 0.4, -0.5), box(0.03, 0.8, 8, lowM, 2.32, 0.4, -0.5), box(8, 0.05, 0.05, mat('#F2C230'), 0, 0.82, -2.59), box(0.05, 0.05, 8, mat('#F2C230'), -2.31, 0.82, -0.5));
+  // FLASH ART: 10 framed sheets (heart + banner, anchor, rose, star, swallow, lightning, cherry, sun, moon, diamond), no readable words
+  const flash = (k) => K.canvasTex(160, 200, (g, w, h) => { g.fillStyle = '#F6EBD2'; g.fillRect(0, 0, w, h); g.lineWidth = 6; g.strokeStyle = '#1A1A1A'; const c = ['#E8303A', '#2A8AE0', '#2AA84A', '#F2B233', '#9A3AC8'][k % 5];
+    g.fillStyle = c; g.beginPath();
+    if (k === 0 || k === 5) { g.moveTo(80, 160); g.bezierCurveTo(10, 110, 30, 40, 80, 75); g.bezierCurveTo(130, 40, 150, 110, 80, 160); }
+    else if (k === 1 || k === 6) { g.arc(80, 60, 18, 0, 7); g.moveTo(80, 78); g.lineTo(80, 160); g.moveTo(40, 130); g.quadraticCurveTo(80, 185, 120, 130); g.moveTo(55, 95); g.lineTo(105, 95); }
+    else if (k === 2 || k === 7) { for (let i = 0; i < 6; i++) { const a = i * 1.05; g.moveTo(80, 95); g.arc(80 + 26 * Math.cos(a), 95 + 26 * Math.sin(a), 24, 0, 7); } }
+    else if (k === 3 || k === 8) { for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5 - Math.PI / 2, r = i % 2 ? 26 : 62; g.lineTo(80 + r * Math.cos(a), 100 + r * Math.sin(a)); } }
+    else { g.moveTo(20, 90); g.quadraticCurveTo(80, 40, 140, 70); g.quadraticCurveTo(100, 100, 140, 140); g.quadraticCurveTo(70, 110, 20, 90); }
+    g.closePath(); g.fill(); g.stroke(); if (k === 0 || k === 5) { g.fillStyle = '#F6EBD2'; g.fillRect(25, 100, 110, 22); g.strokeRect(25, 100, 110, 22); } g.strokeStyle = '#C8B48A'; g.lineWidth = 3; g.strokeRect(6, 6, w - 12, h - 12); });
+  for (let i = 0; i < 10; i++) { const x = -1.9 + (i % 5) * 0.42, y = 1.95 - Math.floor(i / 5) * 0.52; B.push(box(0.36, 0.45, 0.02, mat('#1A1A22'), x, y, -2.6), K.plane(0.32, 0.4, mat('#ffffff', { map: flash(i) }), x, y, -2.585)); }
+  // the TATTOO neon (pink, emissive) + a lightning bolt neon
+  B.push(K.plane(1.1, 0.3, new THREE.MeshBasicMaterial({ map: signTex(K, 'TATTOO', '#2A0A2A', '#FF5FC8', 512, 140, 96) }), 0.95, 2.35, -2.59), box(1.16, 0.36, 0.02, mat('#101018'), 0.95, 2.35, -2.6));
+  B.push(light(K, 'point', '#FF4FB8', 2.2, [0.95, 2.2, -2.2], { dist: 3.2 }));
+  // the AFTERCARE poster (the rule, readable in a push): a crossed-out wave + NO SWIMMING + 2 WEEKS
+  const after = K.canvasTex(300, 420, (g, w, h) => { g.fillStyle = '#FFF4D6'; g.fillRect(0, 0, w, h); g.fillStyle = '#C42A44'; g.fillRect(0, 0, w, 70); g.fillStyle = '#FFF4D6'; g.textAlign = 'center'; g.font = '900 40px Arial'; g.fillText('AFTERCARE', w / 2, 50);
+    g.strokeStyle = '#1E7AD8'; g.lineWidth = 12; g.beginPath(); for (let x = 50; x <= 250; x += 4) g.lineTo(x, 175 + 18 * Math.sin(x / 18)); g.stroke(); g.strokeStyle = '#E8303A'; g.lineWidth = 14; g.beginPath(); g.arc(150, 175, 80, 0, 7); g.moveTo(93, 118); g.lineTo(207, 232); g.stroke();
+    g.fillStyle = '#1A1A22'; g.font = '900 44px Arial'; g.fillText('NO SWIMMING', w / 2, 320); g.fillStyle = '#C42A44'; g.font = '900 52px Arial'; g.fillText('2 WEEKS', w / 2, 385); });
+  B.push(K.plane(0.42, 0.59, mat('#ffffff', { map: after }), 1.75, 1.55, -2.585), box(0.46, 0.63, 0.02, mat('#F2C230'), 1.75, 1.55, -2.6));
+  // the TATTOO CHAIR (black leather, chrome column): seat x -0.62..-0.06, backrest at the left, an armrest
+  const lea = mat('#1E1C26', { roughness: 0.45 }), chrome = mat('#E0E6EC', { metalness: 0.7, roughness: 0.25 }), tz = -1.5;
+  B.push(box(0.56, 0.1, 0.5, lea, -0.34, 0.62, tz), cyl(0.05, 0.05, 0.5, chrome, -0.34, 0.31, tz, 12), cyl(0.28, 0.3, 0.05, chrome, -0.34, 0.03, tz, 24));
+  { const bk = box(0.1, 0.62, 0.5, lea, -0.66, 0.95, tz); bk.rotation.z = -0.22; B.push(bk, box(0.4, 0.05, 0.1, lea, -0.36, 0.83, tz - 0.3), cyl(0.02, 0.02, 0.15, chrome, -0.36, 0.73, tz - 0.3, 8)); }
+  for (const zz of [tz - 0.18, tz + 0.18]) B.push(box(0.54, 0.006, 0.006, mat('#5A5868'), -0.34, 0.675, zz));
+  // the artist's low STOOL (seat top 0.42) + the gooseneck LAMP
+  B.push(cyl(0.16, 0.15, 0.06, lea, 0.36, 0.39, -1.2, 24), cyl(0.025, 0.025, 0.36, chrome, 0.36, 0.18, -1.2, 10), cyl(0.2, 0.2, 0.03, chrome, 0.36, 0.02, -1.2, 20));
+  B.push(cyl(0.02, 0.02, 1.5, chrome, 0.95, 0.75, -1.9, 8), cyl(0.012, 0.012, 0.6, chrome, 0.75, 1.5, -1.75, 8).rotateZ(1.0), K.cone(0.1, 0.12, mat('#E8303A'), 0.5, 1.62, -1.65, 16).rotateZ(2.4), K.sphere(0.05, emis(K, '#FFF4D8', 2.2), 0.47, 1.57, -1.62));
+  // the TRAY cart (layer tray): a steel tray + 5 ink cups + a spray bottle + paper towels on a chrome pole, front-right of the stool
+  TR.push(box(0.42, 0.03, 0.3, chrome, 0.62, 0.56, -0.78), cyl(0.02, 0.02, 0.55, chrome, 0.62, 0.28, -0.78, 8), box(0.3, 0.02, 0.3, chrome, 0.62, 0.03, -0.78));
+  ['#E8303A', '#1A1A22', '#2A8AE0', '#2AA84A', '#F2B233'].forEach((c, i) => TR.push(cyl(0.022, 0.018, 0.03, mat(c), 0.48 + i * 0.07, 0.59, -0.72, 12)));
+  TR.push(cyl(0.03, 0.03, 0.13, mat('#7FD8F0'), 0.74, 0.64, -0.86, 12), cyl(0.045, 0.045, 0.1, mat('#F4F4F0'), 0.52, 0.63, -0.88, 16));
+  // the front COUNTER (layer counter) along the left wall: mustard panels + black top, a flash binder, a plant; the artist stands behind it (x -1.9)
+  CT.push(box(0.4, 0.5, 1.5, mat('#F2B233'), -1.45, 0.25, -0.5), box(0.46, 0.05, 1.56, mat('#1A1A22'), -1.45, 0.52, -0.5), box(0.02, 0.36, 1.3, mat('#C42A44'), -1.24, 0.27, -0.5));
+  CT.push(box(0.22, 0.03, 0.3, mat('#2A2A6A'), -1.4, 0.56, -0.2), cyl(0.06, 0.05, 0.1, mat('#C8602E'), -1.45, 0.6, -1.05, 12), K.sphere(0.09, mat('#2AA84A'), -1.45, 0.72, -1.05));
+  // the left wall behind the counter: ink-bottle shelves, a round mirror, a red heart neon
+  for (let s = 0; s < 3; s++) { B.push(box(0.12, 0.02, 1.2, mat('#7A4A2A'), -2.24, 1.0 + s * 0.3, -0.75)); for (let i = 0; i < 9; i++) B.push(cyl(0.025, 0.025, 0.09, mat(['#E8303A', '#1A1A22', '#2A8AE0', '#2AA84A', '#F2B233', '#9A3AC8', '#FF7A3A', '#F4F4F0', '#1AB8B0'][(i + s * 2) % 9]), -2.22, 1.06 + s * 0.3, -1.25 + i * 0.12, 10)); }
+  { const m = cyl(0.3, 0.3, 0.02, mat('#CFE4F0', { metalness: 0.6, roughness: 0.15 }), -2.27, 1.55, 0.25, 32); m.rotation.z = Math.PI / 2; const fr = cyl(0.33, 0.33, 0.015, mat('#F2C230'), -2.28, 1.55, 0.25, 32); fr.rotation.z = Math.PI / 2; B.push(fr, m); }
+  { const hs = K.canvasTex(200, 200, (g, w, h) => { g.fillStyle = '#2A0A1A'; g.fillRect(0, 0, w, h); g.strokeStyle = '#FF3A5A'; g.lineWidth = 14; g.shadowColor = '#FF3A5A'; g.shadowBlur = 20; g.beginPath(); g.moveTo(100, 170); g.bezierCurveTo(10, 110, 40, 30, 100, 70); g.bezierCurveTo(160, 30, 190, 110, 100, 170); g.stroke(); });
+    const hp = K.plane(0.42, 0.42, new THREE.MeshBasicMaterial({ map: hs }), -2.26, 2.0, -0.75); hp.rotation.y = Math.PI / 2; B.push(hp, light(K, 'point', '#FF3A5A', 1.6, [-1.9, 2.0, -0.75], { dist: 2.5 })); }
+  const Ls = [light(K, 'point', '#FFE8C8', 4, [0, 2.5, -0.4], { dist: 7 }), light(K, 'spot', '#FFF0D8', 5, [0.4, 2.4, 0.6], { at: [-0.2, 0.7, -1.4], angle: 0.8, pen: 0.6, dist: 6, shadow: true }), light(K, 'point', '#7FE8FF', 1.4, [1.8, 1.6, 0.5], { dist: 5 })];
+  return { B: [...B, ...Ls], TR, CT }; }
+const TAT_STAGE = { mood: 'interiorWarm', fov: 46, fog: [7, 18], fogColor: '#3a2a4a', ambient: 1.8, ambientSky: '#ffe8f0', keyColor: '#ffe8d0', keyIntensity: 2.0, keyPos: [1.6, 4.2, 3], shadowSize: 5, bloom: 0.5, bloomThreshold: 0.8, dof: 0.01, sat: 1.28, con: 1.06, shadowTint: '#3a1a5a', highTint: '#ffd8c8' };
+const TAT_PTS = { chairHip: [-0.3, 0.71, -1.5], chairHead: [-0.3, 1.14, -1.52], stoolHip: [0.36, 0.46, -1.2], stoolHead: [0.36, 0.89, -1.22], counterHead: [-1.92, 0.83, -0.5], counterFeet: [-1.92, 0, -0.5],
+  poster: [1.75, 1.55, -2.58], neon: [0.95, 2.35, -2.58], tray: [0.62, 0.6, -0.78], lamp: [0.47, 1.57, -1.62], floor: [0, 0, -1.2] };
+angles.tattoo_a = (K) => { const R = tattooShop(K); return { stage: TAT_STAGE, layers: ['tray'], add: [...R.B, ...R.CT, grp(K.THREE, 'tray', R.TR)], cam: { pos: [0.12, 0.98, 1.05], look: [0.0, 0.8, -1.5], fov: 46 }, focus: 2.6, exposure: 1.0, points: TAT_PTS, quads: {}, notes: 'tattoo parlor a: the client on the chair (chairHip, f 1), the artist on the low stool (stoolHip, f -1) inking the calf; flash wall + TATTOO neon + AFTERCARE poster behind; tray = layer' }; };
+angles.tattoo_b = (K) => { const R = tattooShop(K); return { stage: TAT_STAGE, layers: ['counter'], add: [...R.B, ...R.TR, grp(K.THREE, 'counter', R.CT)], cam: { pos: [-0.2, 0.92, -0.35], look: [-2.3, 0.74, -0.55], fov: 46 }, focus: 1.9, exposure: 1.0, points: TAT_PTS, quads: {}, notes: 'tattoo parlor b: the artist standing behind the front counter (counterHead; counter = layer, waist-up), ink shelves + mirror + heart neon behind' }; };
+
+// BEACH (sunny noon), rig scale (standing head 0.83 m like field_a; umbrellas / stand / towels at 0.5 of real size): gold sand (+z), a turquoise-to-cobalt sea (-z) with the
+// shoreline at z -2.0 + foam lines, a red-white LIFEGUARD STAND, striped umbrellas, towels, a cooler, a beach ball, palms. The water surface is y 0.02:
+// in beach_c (from the water, looking back at the beach) the sea plane is layer 'surf' (stand him with feet at seaFeet, y -0.42 = chest deep); in beach_a
+// (side view along the run) a band of wave crests between the lens and the run line is layer 'surf' (his legs vanish into the surf past the shoreline).
+function beach(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [], S = [];
+  { const f = ground(80, 50, '#ffffff'); f.material = mat('#ffffff', { map: K.canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#F2C66E'; g.fillRect(0, 0, w, h); const r = rng(41); for (let i = 0; i < 1400; i++) { g.fillStyle = r() > 0.5 ? 'rgba(190,130,60,0.35)' : 'rgba(255,240,200,0.5)'; g.fillRect(r() * w, r() * h, 2, 2); } }, [16, 10]) }); f.position.z = 23; B.push(f); }
+  { const f = ground(80, 50, '#ffffff'); f.material = mat('#ffffff', { map: K.canvasTex(64, 256, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#0E4FC0'); gr.addColorStop(0.75, '#1B8FD8'); gr.addColorStop(1, '#2ED0C8'); g.fillStyle = gr; g.fillRect(0, 0, w, h); }, [1, 1]) });
+    f.position.set(0, -0.01, -27); B.push(f); }
+  // wet sand strip + foam lines at the shore (z -2.0) and two farther
+  B.push(box(80, 0.004, 0.5, mat('#C89A50'), 0, 0.003, -1.8));
+  const foam = mat('#FFFFFF', { roughness: 0.9 }), r = rng(43);
+  for (const [z, w] of [[-2.05, 0.09], [-3.1, 0.06], [-4.6, 0.05]]) for (let i = 0; i < 26; i++) { const x = -13 + i + r() * 0.4; B.push(box(0.8 + r() * 0.5, 0.02, w, foam, x, 0.025, z + 0.08 * Math.sin(i * 1.7))); }
+  // the sun + a few clouds
+  B.push(K.sphere(3, emis(K, '#FFF6C8', 2.4), 18, 22, -70)); for (const [x, y, z, s] of [[-14, 10, -50, 3], [-6, 12, -55, 2.4], [10, 9, -48, 2.8]]) { B.push(blob(K, 2.2 * s, 0.7 * s, 1 * s, '#FFFFFF', x, y, z), blob(K, 1.3 * s, 0.8 * s, 1 * s, '#FFFFFF', x + 1.5 * s, y + 0.4 * s, z)); }
+  // the LIFEGUARD STAND (red legs, white hut, red roof, a flag) right of center, on the sand
+  { const x = 1.7, z = -0.9, red = mat('#E8303A'), wh = mat('#F6F4EE'); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) B.push(box(0.05, 0.9, 0.05, red, x + a * 0.25, 0.45, z + b * 0.2));
+    B.push(box(0.6, 0.04, 0.5, wh, x, 0.9, z), box(0.6, 0.4, 0.04, wh, x, 1.12, z - 0.23), box(0.04, 0.4, 0.5, wh, x - 0.3, 1.12, z), box(0.04, 0.4, 0.5, wh, x + 0.3, 1.12, z), box(0.7, 0.05, 0.6, red, x, 1.35, z), box(0.6, 0.12, 0.02, red, x, 1.0, z + 0.25));
+    for (let i = 0; i < 5; i++) B.push(box(0.4, 0.025, 0.08, wh, x, 0.15 + i * 0.17, z + 0.35 + i * 0.0)); B.push(cyl(0.01, 0.01, 0.5, wh, x + 0.3, 1.6, z, 6), box(0.22, 0.12, 0.01, mat('#F2C230'), x + 0.42, 1.78, z)); }
+  // striped UMBRELLAS + towels + a cooler + a beach ball
+  const stripe = (a, b) => mat('#ffffff', { map: K.canvasTex(256, 32, (g, w, h) => { for (let i = 0; i < 8; i++) { g.fillStyle = i % 2 ? a : b; g.fillRect(i * w / 8, 0, w / 8, h); } }, [1, 1]) });
+  for (const [x, z, a, b] of [[-1.3, -0.6, '#E8303A', '#FFFFFF'], [0.9, 1.6, '#F2B233', '#2A8AE0'], [-2.8, 1.2, '#2AA84A', '#FFFFFF']]) { B.push(cyl(0.015, 0.015, 1.1, mat('#F4F4F0'), x, 0.55, z, 8), K.cone(0.55, 0.22, stripe(a, b), x, 1.16, z, 16)); }
+  B.push(box(0.35, 0.008, 0.7, mat('#FF5FA8'), -1.05, 0.006, -0.2), box(0.35, 0.008, 0.7, mat('#1AB8B0'), -0.6, 0.006, 1.4), box(0.3, 0.2, 0.2, mat('#2A6AE0'), -1.55, 0.1, -0.15), box(0.31, 0.03, 0.21, mat('#FFFFFF'), -1.55, 0.21, -0.15));
+  { const ball = K.sphere(0.1, mat('#ffffff', { map: K.canvasTex(128, 64, (g, w, h) => { ['#E8303A', '#FFFFFF', '#2A8AE0', '#F2C230', '#FFFFFF', '#2AA84A'].forEach((c, i) => { g.fillStyle = c; g.fillRect(i * w / 6, 0, w / 6, h); }); }) }), 0.55, 0.1, -1.2); B.push(ball); }
+  // PALMS (far back on the land, for the view from the water) + a dune line
+  for (const [x, z, s] of [[-3.2, 5.5, 1], [2.6, 6.5, 1.2], [5.5, 5.2, 0.9], [-6, 6.8, 1.1]]) { const tr = cyl(0.06 * s, 0.1 * s, 2.6 * s, mat('#9A6A3A'), x, 1.3 * s, z, 8); tr.rotation.z = 0.12; B.push(tr);
+    for (let i = 0; i < 7; i++) { const a = i * 0.9, lf = box(1.0 * s, 0.03, 0.22 * s, mat(['#1E8A3A', '#2AA84A'][i % 2]), x + 0.15 * s + Math.cos(a) * 0.45 * s, 2.55 * s - 0.15 * Math.abs(Math.sin(a)), z + Math.sin(a) * 0.45 * s); lf.rotation.y = -a; lf.rotation.z = -0.35; B.push(lf); } }
+  for (let i = 0; i < 12; i++) B.push(blob(K, 2.4, 0.5, 1.2, '#E8B45E', -14 + i * 2.6, 0.1, 8.5 + (i % 3) * 0.6));
+  // layer 'surf' pieces: (a) wave crests near the lens for beach_a, (c) the water surface for beach_c (a turquoise sheet + foam rings)
+  const crestM = mat('#2EC8D0', { roughness: 0.4 }), SA = [];
+  for (let i = 0; i < 7; i++) { const z = -2.35 - i * 0.55; SA.push(box(0.5, 0.36, 0.52, crestM, 0.62, 0.0, z), box(0.52, 0.05, 0.54, foam, 0.62, 0.18 + 0.02 * Math.sin(i), z)); }
+  const SC = [];
+  { const s = ground(30, 9, '#ffffff'); s.material = mat('#ffffff', { map: K.canvasTex(256, 128, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#2ED6CC'); gr.addColorStop(1, '#1A9AD8'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+      g.strokeStyle = 'rgba(255,255,255,0.55)'; g.lineWidth = 3; const q = rng(47); for (let i = 0; i < 40; i++) { const x = q() * w, y = q() * h; g.beginPath(); g.ellipse(x, y, 14 + q() * 20, 3, 0, 0, 7); g.stroke(); } }, [3, 1]) }); s.position.set(0, 0.02, -6.5); SC.push(s); }
+  SC.push(box(3.2, 0.16, 0.14, foam, 0, 0.06, -4.0), box(3.0, 0.12, 0.3, crestM, 0, 0.05, -3.92));
+  const Ls = [light(K, 'dir', '#FFF0D0', 2.6, [6, 9, 4], { at: [0, 0.4, -1], shadow: true }), light(K, 'dir', '#9AD8FF', 1.0, [-5, 5, -8], { at: [0, 0.4, -1] })];
+  return { B: [...B, ...Ls], SA, SC }; }
+const BEACH_STAGE = { mood: 'golden', fov: 46, fog: [25, 110], fogColor: '#8AD0F0', sky: ['#1048C0', '#3A9AF0', '#BFEFFF'], ambient: 1.5, ambientSky: '#d8f0ff', keyColor: '#fff0d0', keyIntensity: 2.2, keyPos: [6, 9, 4], shadowSize: 6, bloom: 0.45, bloomThreshold: 0.85, dof: 0.01, sat: 1.3, con: 1.06, shadowTint: '#2a5aa0', highTint: '#fff0c8' };
+const BEACH_PTS = { sandFeet: [0, 0, 0.3], sandHead: [0, 0.83, 0.3], runFeet: [0, 0, 0.4], runHead: [0, 0.83, 0.4], shore: [0, 0, -2.0], seaFeet: [0, -0.42, -3.2], seaHead: [0, 0.41, -3.2], stand: [1.7, 1.12, -0.9], floor: [0, 0, 0] };
+angles.beach_w = (K) => { const R = beach(K); return { stage: BEACH_STAGE, add: [...R.B], cam: { pos: [0.35, 0.72, 2.3], look: [0.05, 0.62, -3.0], fov: 46 }, focus: 2.0, exposure: 0.95, points: BEACH_PTS, quads: {}, notes: 'beach w: wide from up the sand toward the sea; stand at sandFeet (feet in view: <= 1.5 s), the lifeguard stand right, an umbrella left' }; };
+angles.beach_a = (K) => { const R = beach(K); return { stage: BEACH_STAGE, layers: ['surf'], add: [...R.B, grp(K.THREE, 'surf', R.SA)], cam: { pos: [3.4, 0.62, -1.6], look: [0, 0.5, -1.6], fov: 46 }, focus: 3.4, exposure: 0.95, points: BEACH_PTS, quads: {}, notes: 'beach a: side view along the run (sand left, sea right); runFeet start, run f 1 (= toward the sea); surf = wave crests past the shoreline hide the legs' }; };
+angles.beach_c = (K) => { const R = beach(K); return { stage: BEACH_STAGE, layers: ['surf'], add: [...R.B, grp(K.THREE, 'surf', R.SC)], cam: { pos: [0.25, 0.72, -5.4], look: [0, 0.55, 0], fov: 46 }, focus: 2.2, exposure: 0.95, points: BEACH_PTS, quads: {}, notes: 'beach c: from the water looking back at the beach (sand, stand, umbrellas, palms); seaFeet (y -0.42) = chest deep behind the surf layer (the water surface)' }; };
+
+// HOSPITAL CORRIDOR, side view (the gurney rush): a long wall (teal over navy, a handrail, two plum doors, room numbers), the SURGERY double doors at the right
+// (round windows, a red SURGERY sign + a red light), ceiling light panels, a glossy blue floor. The camera looks at the wall: a rush runs left -> right (f 1).
+function hospHall(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [];
+  { const f = ground(14, 6, '#ffffff'); f.material = mat('#ffffff', { map: noiseTex(K, '#3A62D0', 0.06, [8, 3], 51), roughness: 0.3 }); B.push(f); }
+  B.push(box(14, 2.6, 0.12, mat('#ffffff', { map: noiseTex(K, '#22A89A', 0.04, [4, 1], 52) }), 0, 1.3, -1.3), box(14, 0.7, 0.02, mat('#1E2E7A'), 0, 0.35, -1.23), box(14, 0.05, 0.06, mat('#F2E6CC'), 0, 0.72, -1.21), box(14, 0.12, 6, mat('#E6ECF4'), 0, 2.6, 1));
+  B.push(box(14, 0.04, 0.05, mat('#F2B233'), 0, 0.62, -1.17)); for (let i = 0; i < 14; i++) B.push(box(0.03, 0.06, 0.05, mat('#C8A030'), -6.5 + i, 0.6, -1.2));
+  for (const x of [-1.6, 0.1]) { B.push(box(0.55, 1.15, 0.04, mat('#7A3A8A'), x, 0.58, -1.22), box(0.6, 1.2, 0.03, mat('#F2E6CC'), x, 0.6, -1.235), box(0.05, 0.05, 0.04, mat('#E0E6EC', { metalness: 0.7 }), x + 0.2, 0.58, -1.19), box(0.18, 0.12, 0.01, mat('#F6F4EE'), x - 0.05, 0.95, -1.195)); }
+  { const x = 1.45; for (const s of [-1, 1]) { B.push(box(0.36, 1.3, 0.05, mat('#D8E0EA'), x + s * 0.19, 0.65, -1.2)); const w = cyl(0.08, 0.08, 0.02, mat('#9AD8FF', { roughness: 0.1 }), x + s * 0.19, 0.95, -1.17, 20); w.rotation.x = Math.PI / 2; B.push(w); }
+    B.push(box(0.8, 1.38, 0.02, mat('#3A3A4A'), x, 0.67, -1.235), K.plane(0.62, 0.17, new THREE.MeshBasicMaterial({ map: signTex(K, 'SURGERY', '#C81E2E', '#FFFFFF', 512, 140, 92) }), x, 1.5, -1.18), K.sphere(0.05, emis(K, '#FF3030', 2.4), x + 0.42, 1.5, -1.18), light(K, 'point', '#FF4040', 1.2, [x, 1.5, -0.9], { dist: 1.8 })); }
+  for (let i = 0; i < 7; i++) B.push(box(0.5, 0.02, 0.3, emis(K, '#FFF8E8', 1.6), -3 + i * 1.0, 2.58, -0.4));
+  B.push(box(0.24, 0.5, 0.2, mat('#F2C230'), -2.6, 0.25, -1.1), cyl(0.12, 0.12, 0.35, mat('#E8303A'), -0.75, 0.18, -1.12, 12), box(0.6, 0.4, 0.02, mat('#ffffff', { map: posterTex(K, '#1E7AD8', (g, w, h) => { g.fillStyle = '#FFFFFF'; g.fillRect(w / 2 - 12, 30, 24, 90); g.fillRect(w / 2 - 45, 63, 90, 24); }) }), -0.75, 1.5, -1.23));
+  const Ls = [light(K, 'point', '#FFF4E0', 4, [0, 2.3, 0.4], { dist: 7 }), light(K, 'spot', '#FFF0D8', 4, [0, 2.4, 1.5], { at: [0, 0.6, -1.2], angle: 0.9, pen: 0.6, dist: 6, shadow: true })];
+  return { B: [...B, ...Ls] }; }
+const HOSP_STAGE = { mood: 'interiorCool', fov: 46, fog: [6, 16], fogColor: '#2a5a7a', ambient: 1.7, ambientSky: '#e8f4ff', keyColor: '#fff4e0', keyIntensity: 1.6, keyPos: [1, 4, 3], shadowSize: 5, bloom: 0.45, bloomThreshold: 0.85, dof: 0.01, sat: 1.25, con: 1.06, shadowTint: '#1a3a7a', highTint: '#fff0d8' };
+const HOSP_PTS = { pushHead: [-0.6, 0.83, -0.35], pushFeet: [-0.6, 0, -0.35], gurney: [-0.25, 0.48, -0.35], doors: [1.45, 0.67, -1.2], sign: [1.45, 1.5, -1.18], floor: [0, 0, -0.35] };
+angles.hosp_h = (K) => { const R = hospHall(K); return { stage: HOSP_STAGE, add: [...R.B], cam: { pos: [0.1, 0.78, 2.6], look: [0.1, 0.62, -1.2], fov: 46 }, focus: 2.95, exposure: 0.95, points: HOSP_PTS, quads: {}, notes: 'hospital corridor side view: the gurney rush left -> right to the SURGERY doors (gurney + people drawn by the spec)' }; };
