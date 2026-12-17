@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s194_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This boy swallowed forty pieces of gum. Now there's a giant ball in his stomach.",
+  "file": "audio/s194_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s194_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His stomach can't break gum down. So the pieces just glued together.",
+  "file": "audio/s194_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s194_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his belly hurt so bad, he was rushed to the ER.",
+  "file": "audio/s194_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s194_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A scan showed the gum ball filled a quarter of his stomach.",
+  "file": "audio/s194_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s194_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And it was stuck. Nothing could get past it.",
+  "file": "audio/s194_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s194_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Doctors slid a camera tube down his throat.",
+  "file": "audio/s194_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s194_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They pulled the gum out through his mouth.",
+  "file": "audio/s194_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s194_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One swallowed piece is no big deal. This kid was building a snowman in there.",
+  "file": "audio/s194_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

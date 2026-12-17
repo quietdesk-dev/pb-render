@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s201_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This college kid ate five-day-old pasta and never woke up. Here's why.",
+  "file": "audio/s201_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s201_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It sat out in the kitchen the whole time, not in the fridge.",
+  "file": "audio/s201_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s201_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He figured the microwave would kill any germs.",
+  "file": "audio/s201_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s201_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But the germs had already made a poison, and heat can't destroy it.",
+  "file": "audio/s201_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s201_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes out to play sports, and comes home thirty minutes later, sick.",
+  "file": "audio/s201_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s201_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His head pounds, and he throws up for hours.",
+  "file": "audio/s201_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s201_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After midnight he falls asleep, but the poison is still attacking his liver.",
+  "file": "audio/s201_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s201_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, his parents can't wake him up.",
+  "file": "audio/s201_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s201_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Leftovers get two hours out of the fridge. Not a five-day free trial.",
+  "file": "audio/s201_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
