@@ -140,7 +140,18 @@ def weights(ws):              # = v3lib.js tl() / v3words.py
     return [max(2, len(re.sub(r"[^A-Za-z0-9]", "", w))) + 1.2 for w in ws]
 
 
-def map_words(tokens, call, pos):
+def token_phonemes(tokens, lines_text):
+    """each token's phonemes IN CONTEXT: the line phonemized whole, split at spaces, when that gives one phoneme word per token
+    ("a" is "ɐ" in a sentence but "ˈeɪ" alone); else that line's tokens phonemized one by one."""
+    out = []
+    for text in lines_text:
+        ws = text.split(); ctx = tok.phonemize(text).split()
+        out += ctx if len(ctx) == len(ws) else ["".join(tok.phonemize(w).split()) for w in ws]
+    assert len(out) == len(tokens)
+    return out
+
+
+def map_words(tokens, call, pos, lines_text):
     """text tokens -> [w, t0, t1] from the phoneme timings: each token is phonemized alone, its phonemes are matched character by
     character to the take's phoneme string (difflib, in order), and the token spans its matched phonemes' times (punctuation left out,
     because its "duration" is the pause). espeak merging or splitting words in context ("five-day-old", "ER") still maps.
@@ -150,8 +161,8 @@ def map_words(tokens, call, pos):
     if len(ts) != len(B) or "".join(t.phoneme for t in ts) != B:
         raise RuntimeError(f"timings ({len(ts)}) do not line up with the phonemes ({len(B)})")
     A, own = "", []
-    for i, w in enumerate(tokens):
-        p = "".join(tok.phonemize(w).split()); A += p; own += [i] * len(p)
+    for i, p in enumerate(token_phonemes(tokens, lines_text)):
+        A += p; own += [i] * len(p)
     hit = [[] for _ in tokens]
     for a, b, n in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
         for x in range(n):
@@ -171,12 +182,22 @@ def map_words(tokens, call, pos):
         while j < len(tokens) and span[j] is None:
             j += 1
         t1 = span[j][0] if j < len(tokens) else ts[-1].end + pos
-        grp = tokens[i:j]; wt = weights(grp); tot = sum(wt); c = prev; t1 = max(t1, prev)
+        grp = tokens[i:j]; wt = weights(grp); tot = sum(wt); t1 = max(t1, prev)
+        a0, b0, est = prev, t1, 0.05 * tot          # ~0.05 s per letter weight at 3.2 words/s
+        if b0 - a0 > 1.5 * est:                      # a long gap holds a pause too: the words sit after it when the word before
+            if i and re.search(r"[,.;:?!]$", tokens[i - 1]):   # ends a sentence/clause, else right after that word
+                a0 = b0 - est
+            else:
+                b0 = a0 + est
+        c = a0
         for w, x in zip(grp, wt):
-            d = (t1 - prev) * x / tot; out.append([w, c, c + d]); c += d
+            d = (b0 - a0) * x / tot; out.append([w, c, c + d]); c += d
         prev = t1; i = j
     missing = [tokens[i] for i in range(len(tokens)) if span[i] is None]
-    return out, share, missing
+    run = longest = 0
+    for x in span:
+        run = run + 1 if x is None else 0; longest = max(longest, run)
+    return out, share, missing, longest
 
 
 # --- words per line from the section takes (kv3 lays sections out at pos += len/SR + GAP)
@@ -191,12 +212,12 @@ if k.dur_out:
         call["used"] = True
         print(f"section {sec}: {len(call['ph'])} phonemes in {len(call['batches'])} batch(es) {call['batches']}, {call['n'] / SR:.2f} s")
         toks = [w for m in L for w in m["text"].split()]
-        ws, share, missing = map_words(toks, call, pos)
-        exact = share >= 0.85 and not missing
+        ws, share, missing, longest = map_words(toks, call, pos, [m["text"] for m in L])
+        exact = share >= 0.85 and longest <= 1   # a lone unmatched word sits in the gap between two timed words
         exact_all &= exact
         print(f"section {sec}: {share:.0%} of the words' phonemes matched in the take; no match: {missing or 'none'}")
         if not exact:
-            problems.append(f"section {sec}: only {share:.0%} phonemes matched, unmatched words {missing} (their times are spread)")
+            problems.append(f"section {sec}: only {share:.0%} phonemes matched / {longest} unmatched words in a row {missing} (spread by letters)")
         i = 0
         for m in L:
             n = len(m["text"].split()); words_by_id[m["id"]] = ws[i:i + n]; i += n
