@@ -102,7 +102,7 @@ export default function spec() {
   X.whip(tChat, { dx: 150 });
   X.board(B.chat210, tChat, tD13, { label: "12 board: the friends think he's joking (group chat)", bg: '#14161E', cam: X.KC(tChat, [[tChat, 540, 960, 1.0], [tD13, 540, 1000, 1.06]], false) });
   // ---------- 13. "even harder.": the friends double over laughing, he slides off the stool below the table ----------
-  const SL = { ...PO, slide: PO.at + (tD13 - 0.15 - tFall) };
+  const SL = { ...PO, slide: PO.at + (tD13 - 0.6 - tFall) };
   X.whip(tD13, { dx: -150 });
   X.shot(DN, tD13, tFloor, { label: '13 they laugh even harder, he slides off', cam: X.KC(tD13, [[tD13, 815, 1480, 0.86], [tFloor, 815, 1490, 0.89]]),
     people: [...friends(tD13, { pound: 1, fwd: 0.7 }), X.who('hero', hP, [[tFall - 0.3, 'plant210', SL]], { ...cut, z: 3 })], fore: [layer(DN, 'mid'), stack(true)] });
