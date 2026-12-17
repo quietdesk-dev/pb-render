@@ -1,0 +1,112 @@
+[
+ {
+  "id": "s211_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy played video games so long, he almost died. Here's why.",
+  "file": "audio/s211_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A new game comes out, and he plays it all weekend.",
+  "file": "audio/s211_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Fourteen hours straight. He doesn't even get up to pee.",
+  "file": "audio/s211_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Deep in his leg, his blood slows down and forms a clot.",
+  "file": "audio/s211_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Monday, his calf is swollen and sore, but he goes to soccer practice anyway.",
+  "file": "audio/s211_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One sprint, and he can't breathe.",
+  "file": "audio/s211_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The clot broke loose and got stuck in his lung.",
+  "file": "audio/s211_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, doctors give him a drug that breaks up the clot.",
+  "file": "audio/s211_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He made it. Now, every time he dies in the game, he does ten jumping jacks.",
+  "file": "audio/s211_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s211_010",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's never been in better shape.",
+  "file": "audio/s211_010_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
