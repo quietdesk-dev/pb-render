@@ -124,10 +124,15 @@ export function farmBoard(g, u, o = {}) { const drop = ss((u - 0.15) / 0.7), pou
 // ---------- the kidney board: his lower back, drawn open like a textbook illustration ----------
 export function kidneyBoard(g, u, o = {}) { const hit = o.hitAt ?? 0.6, flow = ss((u - 0.1) / 0.5), hurt = ss((u - hit) / 1.0), CX = 540, CY = 980, skin = o.skin || '#8A5A3A', shirt = o.shirt || '#F2B233';
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#1A1446'], [1, '#2E0E3A']]); g.fillRect(0, 0, 1080, 1920); glow(g, CX, CY, 900, 'rgba(255,120,160,0.35)', 0.8);
-  // the torso from behind (skin), the shirt pulled up at the top, the body opened in a soft oval (muscle-red rim)
-  g.fillStyle = skin; g.beginPath(); g.moveTo(170, 300); g.quadraticCurveTo(540, 240, 910, 300); g.quadraticCurveTo(980, 900, 900, 1700); g.lineTo(180, 1700); g.quadraticCurveTo(100, 900, 170, 300); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = lin(g, 170, 0, 910, 0, [[0, 'rgba(0,0,0,0.25)'], [0.4, 'rgba(255,255,255,0.08)'], [1, 'rgba(0,0,0,0.3)']]); g.fill();
-  g.fillStyle = shirt; g.beginPath(); g.moveTo(150, 180); g.lineTo(930, 180); g.lineTo(925, 400); g.quadraticCurveTo(540, 460, 155, 400); g.closePath(); g.fill(); g.stroke(); g.fillStyle = 'rgba(0,0,0,0.15)'; g.fillRect(150, 360, 780, 30);
+  // his back from behind: the back of his head (curly hair), the neck, the tee pulled up to the shoulder blades, the arms at his sides, the lower back opened in a soft oval
+  g.fillStyle = skin; g.beginPath(); g.moveTo(130, 520); g.quadraticCurveTo(540, 440, 950, 520); g.quadraticCurveTo(1000, 1100, 930, 1900); g.lineTo(150, 1900); g.quadraticCurveTo(80, 1100, 130, 520); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = lin(g, 130, 0, 950, 0, [[0, 'rgba(0,0,0,0.28)'], [0.45, 'rgba(255,255,255,0.08)'], [1, 'rgba(0,0,0,0.3)']]); g.fill();
+  for (const sd of [-1, 1]) { g.fillStyle = shade(skin, -0.12); g.beginPath(); g.ellipse(540 + sd * 470, 1150, 80, 560, sd * 0.05, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); }
+  g.fillStyle = skin; g.fillRect(470, 180, 140, 170); g.strokeRect(470, 180, 140, 170);
+  g.fillStyle = shirt; g.beginPath(); g.moveTo(60, 420); g.quadraticCurveTo(540, 260, 1020, 420); g.lineTo(1000, 640); g.quadraticCurveTo(540, 700, 80, 640); g.closePath(); g.fill(); g.lineWidth = 9; g.stroke(); g.fillStyle = 'rgba(0,0,0,0.15)'; g.fillRect(80, 600, 920, 34);
+  g.fillStyle = shade(skin, -0.1); g.beginPath(); g.arc(540, 150, 165, 0, 7); g.fill(); g.lineWidth = 9; g.stroke();
+  g.fillStyle = '#1A1210'; for (let i = 0; i < 26; i++) { const a = PI * 1.05 + (i / 25) * PI * 0.9 + (i % 2) * 0.03, rr = 150 + (i % 3) * 12; g.beginPath(); g.arc(540 + cos(a) * rr * 0.9, 150 + sin(a) * rr * 0.75 + 40, 44, 0, 7); g.fill(); } g.beginPath(); g.ellipse(540, 120, 160, 110, 0, 0, 7); g.fill();
+  g.save(); g.translate(540, 1190); g.scale(0.9, 0.9); g.translate(-540, -980);
   g.save(); g.beginPath(); g.ellipse(CX, CY + 40, 330, 520, 0, 0, 7); g.fillStyle = '#7A1A2A'; g.fill(); g.lineWidth = 26; g.strokeStyle = '#C8404A'; g.stroke(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); g.clip();
   g.fillStyle = rad(g, CX, CY, 40, 560, [[0, '#B83A4A'], [1, '#4A0E1E']]); g.fillRect(0, 0, 1080, 1920);
   // the lower ribs
@@ -139,14 +144,14 @@ export function kidneyBoard(g, u, o = {}) { const hit = o.hitAt ?? 0.6, flow = s
   g.strokeStyle = INK; g.lineWidth = 34; g.beginPath(); g.moveTo(vx, 380); g.lineTo(vx, 1560); g.stroke(); g.strokeStyle = '#E8384A'; g.lineWidth = 24; g.stroke();
   for (const [kx, ky] of kid) { g.strokeStyle = INK; g.lineWidth = 22; g.beginPath(); g.moveTo(vx, ky - 10); g.quadraticCurveTo((vx + kx) / 2, ky - 60, kx + (kx < CX ? 70 : -70), ky - 10); g.stroke(); g.strokeStyle = '#E8384A'; g.lineWidth = 14; g.stroke(); }
   // the kidneys: beans, dark red-brown; hurt = darker, swollen, cracks, a red pulse
-  for (const [kx, ky, rot] of kid) { const sw = 1 + 0.08 * hurt + 0.03 * hurt * sin(u * 10), dk = hurt; g.save(); g.translate(kx, ky); g.rotate(rot); g.scale(sw * (kx < CX ? 1 : -1), sw);
+  for (const [kx, ky, rot] of kid) { const sw = 1 + 0.1 * hurt + 0.07 * (0.3 + hurt) * sin(u * 9), dk = hurt; g.save(); g.translate(kx, ky); g.rotate(rot); g.scale(sw * (kx < CX ? 1 : -1), sw);
     g.fillStyle = `rgb(${lerp(196, 92, dk) | 0},${lerp(74, 34, dk) | 0},${lerp(70, 70, dk) | 0})`; g.beginPath(); g.moveTo(0, -165); g.bezierCurveTo(130, -170, 140, 170, 0, 165); g.bezierCurveTo(-60, 160, -70, 60, -30, 30); g.bezierCurveTo(-55, 0, -55, -10, -30, -30); g.bezierCurveTo(-70, -60, -60, -160, 0, -165); g.closePath(); g.fill(); g.lineWidth = 9; g.strokeStyle = INK; g.stroke();
     g.fillStyle = 'rgba(255,220,200,0.35)'; g.beginPath(); g.ellipse(40, -70, 26, 60, 0.2, 0, 7); g.fill();
     if (hurt > 0.3) { g.strokeStyle = `rgba(255,220,140,${hurt})`; g.lineWidth = 5; g.beginPath(); g.moveTo(60, -80); g.lineTo(30, -30); g.lineTo(55, 10); g.lineTo(20, 70); g.moveTo(80, 40); g.lineTo(50, 90); g.stroke(); }
     g.restore(); glow(g, kx, ky, 260, hurt > 0.2 ? 'rgba(255,40,40,0.9)' : 'rgba(255,150,120,0.5)', 0.25 + 0.45 * hurt * (0.5 + 0.5 * sin(u * 8))); }
   // the poison: purple dots ride down the big vessel and into both kidneys, then cling
-  for (let i = 0; i < 26; i++) { const side = i % 2, [kx, ky] = kid[side], q = fr(u * 0.7 + i / 26), a = ss(q / 0.55), b = ss((q - 0.55) / 0.45), x = q < 0.55 ? vx + (rnd(i) - 0.5) * 10 : lerp(vx, kx + (rnd(i + 4) - 0.5) * 120, b), y = q < 0.55 ? lerp(380, ky - 10, a) : lerp(ky - 10, ky + (rnd(i + 8) - 0.5) * 220, b);
-    g.globalAlpha = flow * (q < 0.08 ? q / 0.08 : 1); glow(g, x, y, 34, 'rgba(176,77,255,0.9)', 0.6); g.fillStyle = POISON; g.beginPath(); g.arc(x, y, 15, 0, 7); g.fill(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke(); g.fillStyle = POISON_HI; g.beginPath(); g.arc(x - 4, y - 4, 5, 0, 7); g.fill(); }
-  g.globalAlpha = 1; g.restore();
+  for (let i = 0; i < 40; i++) { const side = i % 2, [kx, ky] = kid[side], q = fr(u * 0.8 + i / 40), a = ss(q / 0.55), b = ss((q - 0.55) / 0.45), x = q < 0.55 ? vx + (rnd(i) - 0.5) * 10 : lerp(vx, kx + (rnd(i + 4) - 0.5) * 120, b), y = q < 0.55 ? lerp(380, ky - 10, a) : lerp(ky - 10, ky + (rnd(i + 8) - 0.5) * 220, b);
+    g.globalAlpha = flow * (q < 0.08 ? q / 0.08 : 1); glow(g, x, y, 44, 'rgba(176,77,255,0.9)', 0.6); g.fillStyle = POISON; g.beginPath(); g.arc(x, y, 21, 0, 7); g.fill(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke(); g.fillStyle = POISON_HI; g.beginPath(); g.arc(x - 4, y - 4, 5, 0, 7); g.fill(); }
+  g.globalAlpha = 1; g.restore(); g.restore();
   if (hurt > 0.1) { g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = `rgba(160,20,40,${0.18 * hurt * (0.5 + 0.5 * sin(u * 8))})`; g.fillRect(0, 0, 1080, 1920); g.restore(); }
   vig(g, 0.5, 520, 1250, 540, 980); grain(g, u); }
