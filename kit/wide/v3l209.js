@@ -24,7 +24,7 @@ ACTIONS.client209 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }
   if (o.thumb != null) { const k = ss((t - o.thumb) / 0.3), S = shoulderOf(P), nod = sin(cl((t - o.thumb - 0.3) / 0.5) * PI) * k; reach(P, 'F', [S[0] + lerp(24, 30, k), S[1] + lerp(52, 6, k)], 1.1); P.hF = k > 0.5 ? 'fist' : 'open'; P.head += 0.12 * nod; }
   return P; };
 // the artist on the low stool: bent over the calf, the front hand at o.tgt (rig units) with a small working motion, the back hand steadies the leg
-ACTIONS.ink209 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }); P.lean += 0.32; P.head = 0.32; const T = o.tgt || [40, -20], w = 2.5 * sin(t * 7);
+ACTIONS.ink209 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }); P.lean += 0.18; P.head = 0.1; const T = o.tgt || [40, -20], w = 2.5 * sin(t * 7);
   reach(P, 'F', [T[0] - 6, T[1] - 4 + w], 0.9); reach(P, 'B', [T[0] - 2, T[1] + 18], 1.2); P.ex = 'focus'; P.mouth = 0.05; return P; };
 // the artist behind the counter: the warning finger wags (on "says") then two fingers up (on "two")
 ACTIONS.warn209 = (t, o = {}) => { const P = ACTIONS.wag(t, o); P.ex = 'determined'; P.mouth = 0.18 + 0.14 * abs(sin(t * 9)); return P; };
@@ -80,10 +80,10 @@ export default function spec() {
     people: [{ ...X.who('me', pH, [[tStay - 0.05, 'client209', HO4]]) }], fore: [wrapFx(tStay - 0.05), layer(TA, 'tray')] });
   X.key(tTwo + 0.2, tL3, 'poster', () => [poster[0] - 140, poster[1] - 200, poster[0] + 140, poster[1] + 200]);
   // =============== 5. "Five days later,": the beach wide, barefoot, the tattoo bare ===============
-  const BW = 'beach_w', pB = standOn(X, BW, 'sand', WB, 'calmWatch', { ex: 'happy' }, 1), zB = X.headZ(pB, 230);
+  const BW = 'beach_w', pB = standOn(X, BW, 'sand', WB, 'calmWatch', { ex: 'happy' }, 1), zB = X.headZ(pB, 270);
   const legFx = (p, act, o, t0, fx) => (g, tl, v, t) => { const [K, A] = KA(p, act, o, t0, t); B9.calfFx209(g, K, A, legW(p), t, typeof fx === 'function' ? fx(t) : fx); };
   X.whip(tL3, { zoom: -0.12 });
-  X.shot(BW, tL3, tRun, { label: '5 five days later, the beach', cam: X.KC(tL3, [[tL3, pB.hx + 0.3 * pB.r, pB.hy + 3.4 * pB.r, zB], [tRun, pB.hx + 0.2 * pB.r, pB.hy + 3.3 * pB.r, zB * 1.06]]),
+  X.shot(BW, tL3, tRun, { label: '5 five days later, the beach', cam: X.KC(tL3, [[tL3, pB.hx + 0.3 * pB.r, pB.hy + 2.5 * pB.r, zB], [tRun, pB.hx + 0.2 * pB.r, pB.hy + 2.4 * pB.r, zB * 1.06]]),
     people: [{ ...X.who('me', pB, [[tL3 - 1, 'calmWatch', { ex: 'happy' }]]) }], fore: [legFx(pB, 'calmWatch', { ex: 'happy' }, tL3 - 1, { tat: 1 })] });
   // =============== 6. "he runs straight into": side view, he RUNS across the sand into the surf ===============
   const BA = 'beach_a', pR = X.place(BA, [0, 0.83, -1.15], WB, 'sprint209', {}, 0.25, 1), zR = X.headZ(pR, 260), x0R = pR.x, xR1 = X.proj(BA, [0, 0, -2.55])[0], xR0 = X.proj(BA, [0, 0, -1.15])[0];
@@ -95,7 +95,7 @@ export default function spec() {
     fore: [layer(BA, 'surf'), (g, tl, v, t) => { const ax = pR.x + dxR(t); if (ax > shoreX) B9.splash209(g, ax + 0.4 * pR.r, pR.y - 0.2 * pR.r, pR.r / 90, ((t - tRun) * 3.2) % 1); }] });
   X.key(tRun, tSea, 'runner', (t) => { const d = dxR(t ?? tRun); return [pR.hx + d - 1.2 * pR.r, pR.hy - 1.2 * pR.r, pR.hx + d + 1.2 * pR.r, pR.hy + 7 * pR.r]; });
   // =============== 7. "the warm ocean. Germs in the salt water": from the water, the splash-in, he SWIMS; germ specks glow around him ===============
-  const BC = 'beach_c', pS = X.place(BC, [0, 0.22, -3.2], WB, 'swim209', {}, 0.25, 1), zS = X.headZ(pS, 400), surfY = X.proj(BC, [0, 0.02, -3.2])[1];
+  const BC = 'beach_c', pS = X.place(BC, [0, 0.3, -3.2], WB, 'swim209', {}, 0.25, 1), zS = X.headZ(pS, 400), surfY = X.proj(BC, [0, 0.02, -3.2])[1];
   X.whip(tSea, { zoom: 0.14 });
   X.shot(BC, tSea, tSk, { label: '7 he swims, germs in the salt water', cam: X.KC(tSea, [[tSea, pS.hx + 0.3 * pS.r, pS.hy + 1.6 * pS.r, zS], [tSk, pS.hx + 0.3 * pS.r, pS.hy + 1.7 * pS.r, zS * 1.08]]),
     people: [{ ...X.who('me', pS, [[tSea, 'swim209', {}]], { clipBelow: surfY + 0.1 * pS.r }) }],
@@ -131,8 +131,8 @@ export default function spec() {
   X.shake(tShake, 6, 0.5);
   // =============== 14. "In the ER, doctors find it:": two doctors over him; on "find" both go shocked ===============
   const EB = 'er_alt_b', pE = X.place(EB, [0, 0.93, -2.27], WHO, 'bedHead', { exAt: [[0, 'pain']] }, 0.25, 1);
-  const d1 = X.place(EB, 'doc', 'docA', 'calmWatch', { ex: 'worried' }, 0.25, -1), d2 = X.place(EB, [-1.05, 1.56, -1.25], 'docB', 'calmWatch', { ex: 'worried', ph: 0.4 }, 0.25, -1);
-  const xsE = [pE.hx, d1.hx, d2.hx], ysE = [pE.hy, d1.hy, d2.hy], zE = min(X.headZ(d1, 320), 900 / (max(...xsE) - min(...xsE) + 2.6 * d1.r)), cxE = (max(...xsE) + min(...xsE)) / 2, cyE = (max(...ysE) + min(...ysE)) / 2 + 1.2 * d1.r;
+  const d1 = X.place(EB, 'doc', 'docA', 'calmWatch', { ex: 'worried' }, 0.25, -1), d2 = X.place(EB, [d1.hx + 2.4 * d1.r, d1.hy + 0.25 * d1.r, X.proj(EB, [-0.78, 1.62, -1.72])[2]], 'docB', 'calmWatch', { ex: 'worried', ph: 0.4 }, 0.25, -1);
+  const xsE = [pE.hx, d1.hx, d2.hx], topE = min(d1.hy, d2.hy) - 1.6 * d1.r, botE = pE.hy + 1.4 * pE.r, zE = max(0.74, min(X.headZ(d1, 330), 980 / (max(...xsE) - min(...xsE) + 2.4 * d1.r), 1300 / (botE - topE))), cxE = (max(...xsE) + min(...xsE)) / 2, cyE = (topE + botE) / 2 + 120 / zE;
   X.whip(tL7, { dx: -150 });
   X.shot(EB, tL7, tFl, { label: '14 in the ER, doctors find it', cam: X.KC(tL7, [[tL7, cxE, cyE, zE * 0.95], [tFl, cxE + 0.2 * d1.r, cyE, zE * 1.02]]),
     people: [{ ...X.who('me', pE, [[tL7 - 2, 'bedHead', { exAt: [[0, 'pain']] }]], { clipBelow: pE.hy + pE.r * 0.95 }) },
@@ -146,11 +146,11 @@ export default function spec() {
   const pL = X.place(HH, [gHead[0], gHead[1], X.proj(HH, [0, 0.55, -0.35])[2]], WHO, 'lieAwake', { ex: 'scared', up: 0.4 }, 0.25, 1);
   const vU = 4.2 * pU.r, gX = (t) => vU * (t - tL8), doors = pt(HH, 'doors');
   X.whip(tL8, { dx: 150 });
-  X.shot(HH, tL8, tTo, { label: '16 they rush him into surgery', so: { doorsAt: tTo - 0.25 }, cam: X.KC(tL8, [[tL8, pU.hx + 2.6 * pU.r, pU.hy + 1.8 * pU.r, X.headZ(pU, 300)], [tTo, pU.hx + 2.6 * pU.r + gX(tTo) * 0.8, pU.hy + 1.8 * pU.r, X.headZ(pU, 310)]]),
+  X.shot(HH, tL8, tTo, { label: '16 they rush him into surgery', so: { doorsAt: tTo - 0.25 }, cam: X.KC(tL8, [[tL8, pU.hx + 3.2 * pU.r, pU.hy + 2.2 * pU.r, X.headZ(pU, 220)], [tTo, pU.hx + 3.2 * pU.r + gX(tTo), pU.hy + 2.2 * pU.r, X.headZ(pU, 226)]]),
     people: [{ ...X.who('nurse', pU, [[tL8, 'push209', {}]]), xAt: (t) => pU.x + gX(t) }, { ...X.who('me', pL, [[tL8 - 1, 'lieAwake', { ex: 'scared', up: 0.4 }]], { clipBelow: mTop }), xAt: (t) => pL.x + gX(t) }],
-    fore: [(g, tl, v, t) => { B9.gurney209(g, gHead[0] - 0.9 * pU.r + gX(t), mTop, 9 * pU.r, pU.r / 31, t); g.save(); g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 6; g.lineCap = 'round';
+    fore: [(g, tl, v, t) => { B9.gurney209(g, gHead[0] - 0.9 * pU.r + gX(t), mTop, 7 * pU.r, pU.r / 31, t); g.save(); g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 6; g.lineCap = 'round';
       for (let i = 0; i < 5; i++) { const y = mTop - 2.5 * pU.r + i * 1.1 * pU.r, x = pU.hx - 1.5 * pU.r + gX(t) - ((t * 9 + i * 0.37) % 1) * 2 * pU.r; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 1.4 * pU.r, y); g.stroke(); } g.restore(); }] });
-  X.key(tL8, tTo, 'gurney', (t) => { const d = gX(t ?? tL8); return [pU.hx - pU.r + d, pU.hy - 1.2 * pU.r, gHead[0] + 8 * pU.r + d, mTop + 3 * pU.r]; });
+  X.key(tL8, tTo, 'gurney', (t) => { const d = gX(t ?? tL8); return [gHead[0] - pU.r + d, mTop - 2 * pU.r, gHead[0] + 6 * pU.r + d, mTop + 2.5 * pU.r]; });
   // =============== 17. [board] the cut: the scalpel traces round the dying patch, it lifts away ===============
   X.whip(tTo, { zoom: 0.18 });
   X.board(B9.surg209, tTo, tL9, { label: '17 board: cut out the dying skin', bg: '#0E5A5A', cam: X.KC(tTo, [[tTo, 540, 980, 1.0], [tL9, 540, 1000, 1.07]], false) });
@@ -163,7 +163,7 @@ export default function spec() {
   X.board(B9.gag209, tGag, END, { label: '19 twist: the tattoo said NO REGRETS', bg: '#2A6AB8', cam: X.KC(tGag, [[tGag, 540, 1000, 1.0], [END, 540, 1000, 1.05]], false) });
   // ---------- plates: the live details + the SIT checks ----------
   const sH = clinicSeat(X, qH), sA = clinicSeat(X, qA), sN = clinicSeat(X, qN), sF = clinicSeat(X, qF);
-  regPlate(TA, (g, tl, v, so, t) => { sH(); sA(); const n = pt(TA, 'neon'); glow(g, n[0], n[1], 360, 'rgba(255,80,190,0.9)', 0.45 + 0.1 * sin(t * 13)); });
+  regPlate(TA, (g, tl, v, so, t) => { sH(); sA(); const n = pt(TA, 'neon'); glow(g, n[0], n[1], 220, 'rgba(255,80,190,0.9)', 0.22 + 0.06 * sin(t * 13)); });
   regPlate(TB, (g, tl, v, so, t) => { contact(g, pW.hx, pW.hy + 7.5 * pW.r, 1.6 * pW.r, 0.4 * pW.r, 0.5); });
   regPlate(E, (g, tl, v, so, t) => { const s = 1.6; g.save(); g.strokeStyle = '#4AFF8A'; g.lineWidth = 7; g.beginPath(); for (let i = 0; i <= 40; i++) { const x = mon[0] - 110 * s + i * 5.5 * s, ph2 = (i / 40 * 3 - t * 3.5) % 1, y = mon[1] + (abs(((ph2 + 1) % 1) - 0.5) < 0.05 ? -50 * s : 0); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); g.restore();
     glow(g, mon[0], mon[1], 260, 'rgba(80,255,140,0.8)', 0.6); if ((t * 3.5) % 1 < 0.3) glow(g, mon[0] + 120, mon[1] - 90, 120, 'rgba(255,60,60,0.95)', 0.9); });
