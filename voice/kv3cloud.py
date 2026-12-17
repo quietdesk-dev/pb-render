@@ -10,7 +10,7 @@ plus exact word times from Kokoro's own phoneme durations of the SAME take (no s
 - sections: default "1-N" = ONE whole-script take (the locked recipe).
 Voice: am_michael 0.6 + am_puck 0.4, speed 1.15 (kv3's blend), sentence_pause 0.22, clause_pause 0.08 (kv3's call).
 """
-import json, os, re, runpy, sys, time, pathlib
+import difflib, json, os, re, runpy, sys, time, pathlib
 import numpy as np, soundfile as sf
 import kokoro_onnx
 from kokoro_onnx import Kokoro
@@ -140,52 +140,43 @@ def weights(ws):              # = v3lib.js tl() / v3words.py
     return [max(2, len(re.sub(r"[^A-Za-z0-9]", "", w))) + 1.2 for w in ws]
 
 
-def phoneme_words(call):
-    """[(t0, t1)] per space-separated word of the phoneme string, from the per-phoneme timings (punctuation durations dropped)."""
-    pw = call["ph"].split(" ")
+def map_words(tokens, call, pos):
+    """text tokens -> [w, t0, t1] from the phoneme timings: each token is phonemized alone, its phonemes are matched character by
+    character to the take's phoneme string (difflib, in order), and the token spans its matched phonemes' times (punctuation left out,
+    because its "duration" is the pause). espeak merging or splitting words in context ("five-day-old", "ER") still maps.
+    A token with no matched phoneme gets the gap between its neighbours, split by the tl() letter weights."""
+    B = "".join(call["ph"].split(" "))
     ts = [t for t in call["timings"] if t.phoneme != " "]
-    chars = "".join(pw)
-    if len(ts) != len(chars) or "".join(t.phoneme for t in ts) != chars:
-        raise RuntimeError(f"timings ({len(ts)}) do not line up with the phonemes ({len(chars)})")
-    out, i = [], 0
-    for w in pw:
-        seg = ts[i:i + len(w)]; i += len(w)
-        core = [t for t in seg if t.phoneme not in PUNCT] or seg
-        out.append((core[0].start, core[-1].end, w))
-    return out
-
-
-def map_words(tokens, pws):
-    """text tokens -> [w, t0, t1]. Exact when each token's own phoneme-word count adds up to the take's; else by phoneme letters.
-    Tokens that share one phoneme word (or get none) split its time by the tl() letter weights."""
-    cnt = [len(tok.phonemize(w).split()) for w in tokens]
-    exact = sum(cnt) == len(pws)
-    if exact:
-        b = list(np.cumsum(cnt))
-    else:
-        ln = [max(1, len("".join(tok.phonemize(w).split()))) for w in tokens]
-        F = np.cumsum(ln) / sum(ln)
-        G = np.cumsum([len(p[2]) for p in pws]) / sum(len(p[2]) for p in pws)
-        b, last = [], 0
-        for f in F[:-1]:
-            j = int(np.argmin(np.abs(G - f))) + 1
-            j = max(last, j); b.append(j); last = j
-        b.append(len(pws))
-    b = [0] + [int(x) for x in b]
-    out, i = [], 0
-    while i < len(tokens):                      # group tokens until the group owns >= 1 phoneme word
+    if len(ts) != len(B) or "".join(t.phoneme for t in ts) != B:
+        raise RuntimeError(f"timings ({len(ts)}) do not line up with the phonemes ({len(B)})")
+    A, own = "", []
+    for i, w in enumerate(tokens):
+        p = "".join(tok.phonemize(w).split()); A += p; own += [i] * len(p)
+    hit = [[] for _ in tokens]
+    for a, b, n in difflib.SequenceMatcher(None, A, B, autojunk=False).get_matching_blocks():
+        for x in range(n):
+            if B[b + x] not in PUNCT:
+                hit[own[a + x]].append(b + x)
+    nA = sum(1 for c in A if c not in PUNCT)
+    share = sum(len(h) for h in hit) / max(1, nA)
+    span = [(ts[min(h)].start + pos, ts[max(h)].end + pos) if h else None for h in hit]
+    out, prev = [], (ts[0].start + pos)
+    i = 0
+    while i < len(tokens):
+        if span[i] is not None:
+            t0 = max(span[i][0], prev); t1 = max(span[i][1], t0)
+            out.append([tokens[i], t0, t1]); prev = t1; i += 1
+            continue
         j = i
-        while b[j + 1] == b[i] and j + 1 < len(tokens):
+        while j < len(tokens) and span[j] is None:
             j += 1
-        s, e = b[i], b[j + 1]
-        if s == e:                               # trailing tokens with nothing left: share the last phoneme word
-            s = max(0, e - 1)
-        t0, t1 = pws[s][0], pws[e - 1][1]
-        grp = tokens[i:j + 1]; wt = weights(grp); tot = sum(wt); c = t0
+        t1 = span[j][0] if j < len(tokens) else ts[-1].end + pos
+        grp = tokens[i:j]; wt = weights(grp); tot = sum(wt); c = prev; t1 = max(t1, prev)
         for w, x in zip(grp, wt):
-            d = (t1 - t0) * x / tot; out.append([w, c, c + d]); c += d
-        i = j + 1
-    return out, exact
+            d = (t1 - prev) * x / tot; out.append([w, c, c + d]); c += d
+        prev = t1; i = j
+    missing = [tokens[i] for i in range(len(tokens)) if span[i] is None]
+    return out, share, missing
 
 
 # --- words per line from the section takes (kv3 lays sections out at pos += len/SR + GAP)
@@ -199,12 +190,13 @@ if k.dur_out:
         call = next(c for c in CALLS if c["text"] == text and not c.get("used"))
         call["used"] = True
         print(f"section {sec}: {len(call['ph'])} phonemes in {len(call['batches'])} batch(es) {call['batches']}, {call['n'] / SR:.2f} s")
-        pws = [(t0 + pos, t1 + pos, w) for t0, t1, w in phoneme_words(call)]
         toks = [w for m in L for w in m["text"].split()]
-        ws, exact = map_words(toks, pws)
+        ws, share, missing = map_words(toks, call, pos)
+        exact = share >= 0.85 and not missing
         exact_all &= exact
+        print(f"section {sec}: {share:.0%} of the words' phonemes matched in the take; no match: {missing or 'none'}")
         if not exact:
-            problems.append(f"section {sec}: phoneme words ({len(pws)}) != text words' own count -> letter-mapped")
+            problems.append(f"section {sec}: only {share:.0%} phonemes matched, unmatched words {missing} (their times are spread)")
         i = 0
         for m in L:
             n = len(m["text"].split()); words_by_id[m["id"]] = ws[i:i + n]; i += n
@@ -224,7 +216,7 @@ if k.dur_out:
     for lid, w in words_by_id.items():
         v = tl[lid]; s, e = v["start"], v["end"]
         v["words"] = [[x, round(min(max(t0, s), e), 3), round(min(max(t1, s), e), 3)] for x, t0, t1 in w]
-        v["words_src"] = f"kv3cloud.py: Kokoro phoneme durations of the take ({'exact' if exact_all else 'letter-mapped'}) 2026-12-16"
+        v["words_src"] = f"kv3cloud.py: Kokoro phoneme durations of the take ({'exact' if exact_all else 'partly spread'}) 2026-12-16"
     json.dump(tl, open(tlp, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 else:
     problems.append("model has no duration output: words from v3words.py (pauses + letters), NOT exact")
