@@ -32,8 +32,8 @@ A.roll210 = (t, o = {}) => { const P = A.stand(t), k = ss((t - (o.at ?? 0.3)) / 
   P.ex = 'neutral'; P.lookUp = 3.6 * k; P.lookCam = 1; P.mouth = 0.22 + 0.2 * k; reach(P, 'F', [S[0] + 10, S[1] + 72], 0.2); reach(P, 'B', [S[0] + 4, S[1] + 70], 0.2); return P; };
 // face-first: limp from o.roll, drops at o.at (sinks + pitches forward), lies face-down; o.slide = slides off the stool, down below the table
 A.plant210 = (t, o = {}) => { const P = A.stand(t), k = ss((t - o.at) / 0.32), bo = bump(t, o.at + 0.3, o.at + 0.5), sl = o.slide != null ? ss((t - o.slide) / 0.6) : 0, S = shoulderOf(P);
-  P.lean += lerp(-0.1, 0.3, k) - 0.05 * bo - 0.9 * sl; P.head += lerp(-0.2, 0.7, k) - 0.9 * sl; P.ry += 85 * k - 10 * bo + 60 * sl; legTo(P, 'F', [24, -2]); legTo(P, 'B', [14, -2]); P.ex = 'asleep'; P.mouth = 0.15; P.lookUp = 0;
-  P.aF = [0.35 + 0.5 * sl, 0.55, 0]; P.aB = [0.25 + 0.5 * sl, 0.5, 0]; return P; };
+  P.lean += lerp(-0.1, 0.3, k) - 0.05 * bo - 0.9 * sl; P.head += lerp(-0.2, 0.7, k) - 0.9 * sl; P.ry += 85 * k - 10 * bo + 60 * sl; legTo(P, 'F', [72, -2]); legTo(P, 'B', [62, -2]); P.ex = 'asleep'; P.mouth = 0.15; P.lookUp = 0;
+  P.aF = [0.35 + 0.5 * sl, 0.65 + 0.5 * sl, 0]; P.aB = [0.25 + 0.5 * sl, 0.55 + 0.5 * sl, 0]; return P; };
 // the buddy: sips through the straw, then the snort at o.at (the head jerks back, the cheeks puff)
 A.snort210 = (t, o = {}) => { const at = o.at ?? 1, P = A.roar210(t, { fwd: 0.15, ph: 4, mouth: t < at ? 0.1 : 0.5 }); if (t < at) { P.puff = 1; P.ex = 'happy'; } if (t > at) { const j = bump(t, at, at + 0.28); P.head -= 0.28 * j; P.lean += 0.12 * ss((t - at - 0.15) / 0.3); P.ex = 'pain'; P.puff = t - at < 0.3 ? 1 : 0; } return P; };
 export default function spec() {
@@ -102,7 +102,7 @@ export default function spec() {
   X.whip(tChat, { dx: 150 });
   X.board(B.chat210, tChat, tD13, { label: "12 board: the friends think he's joking (group chat)", bg: '#14161E', cam: X.KC(tChat, [[tChat, 540, 960, 1.0], [tD13, 540, 1000, 1.06]], false) });
   // ---------- 13. "even harder.": the friends double over laughing, he slides off the stool below the table ----------
-  const SL = { ...PO, slide: PO.at + (tD13 + 0.35 - tFall) };
+  const SL = { ...PO, slide: PO.at + (tD13 - 0.15 - tFall) };
   X.whip(tD13, { dx: -150 });
   X.shot(DN, tD13, tFloor, { label: '13 they laugh even harder, he slides off', cam: X.KC(tD13, [[tD13, 815, 1480, 0.86], [tFloor, 815, 1490, 0.89]]),
     people: [...friends(tD13, { pound: 1, fwd: 0.7 }), X.who('hero', hP, [[tFall - 0.3, 'plant210', SL]], { ...cut, z: 3 })], fore: [layer(DN, 'mid'), stack(true)] });
