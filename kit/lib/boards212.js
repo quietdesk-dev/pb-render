@@ -122,11 +122,13 @@ export function chestBoard(g, u, o = {}) { const drop = ss((u - 0.05) / 0.35), p
   // pain rings around the heart while it is crushed
   if (press > 0.05) { g.save(); for (let i = 0; i < 3; i++) { const q = fr(u * 1.4 + i / 3); g.strokeStyle = `rgba(255,220,90,${0.8 * (1 - q) * press})`; g.lineWidth = 14; g.beginPath(); g.ellipse(CX, HY + 60, 260 + 260 * q, 200 + 200 * q, 0, 0, 7); g.stroke(); } g.restore(); }
   // the iron weight drops onto the heart, then keeps pressing down
-  const wy = lerp(-420, HY - 420, drop) + 70 * press; g.save(); g.translate(CX + sh, wy); g.fillStyle = 'rgba(0,0,0,0.35)'; g.beginPath(); g.ellipse(0, 330, 300, 40, 0, 0, 7); g.fill();
-  g.fillStyle = '#2A2A34'; g.beginPath(); g.arc(0, -40, 90, PI, 0); g.lineTo(60, -40); g.arc(0, -40, 60, 0, PI, true); g.closePath(); g.fill(); ink(g, 6);
-  g.fillStyle = lin(g, -300, 0, 300, 0, [[0, '#3A3A48'], [0.45, '#6A6A80'], [1, '#26262E']]); g.beginPath(); g.moveTo(-210, -40); g.lineTo(210, -40); g.lineTo(290, 300); g.lineTo(-290, 300); g.closePath(); g.fill(); ink(g, 10);
-  g.fillStyle = 'rgba(255,255,255,0.22)'; g.beginPath(); g.moveTo(-190, -26); g.lineTo(-120, -26); g.lineTo(-170, 280); g.lineTo(-250, 280); g.closePath(); g.fill(); g.restore();
-  if (u < 0.45) { g.save(); g.globalAlpha = 0.6 * (1 - drop * 0.6); g.strokeStyle = '#FFFFFF'; g.lineWidth = 8; for (const dx of [-200, 0, 200]) { g.beginPath(); g.moveTo(CX + dx, wy - 200); g.lineTo(CX + dx, wy - 420); g.stroke(); } g.restore(); }
+  // the iron weight (a big kettlebell) drops onto the heart, then keeps pressing down
+  const wy = lerp(-520, HY - 380, drop) + 70 * press; g.save(); g.translate(CX + sh, wy); g.fillStyle = 'rgba(0,0,0,0.35)'; g.beginPath(); g.ellipse(0, 250, 280, 40, 0, 0, 7); g.fill();
+  g.beginPath(); g.arc(0, -150, 120, PI * 1.05, PI * 1.95); g.lineWidth = 80; g.strokeStyle = INK; g.stroke(); g.lineWidth = 60; g.strokeStyle = '#3A3A46'; g.stroke();
+  for (const sd of [-1, 1]) { g.fillStyle = '#2A2A34'; g.fillRect(sd * 120 - 32, -160, 64, 90); }
+  g.fillStyle = rad(g, -80, -20, 20, 300, [[0, '#8A8AA0'], [0.45, '#4A4A5A'], [1, '#1E1E26']]); g.beginPath(); g.arc(0, 40, 250, 0, 7); g.fill(); ink(g, 12);
+  g.fillStyle = 'rgba(255,255,255,0.28)'; g.beginPath(); g.ellipse(-110, -70, 70, 40, -0.6, 0, 7); g.fill(); g.fillStyle = '#1A1A22'; g.beginPath(); g.ellipse(0, 270, 170, 26, 0, 0, 7); g.fill(); g.restore();
+  if (u < 0.45) { g.save(); g.globalAlpha = 0.6 * (1 - drop * 0.6); g.strokeStyle = '#FFFFFF'; g.lineWidth = 8; for (const dx of [-200, 0, 200]) { g.beginPath(); g.moveTo(CX + dx, wy - 320); g.lineTo(CX + dx, wy - 540); g.stroke(); } g.restore(); }
   // her coral jacket lapels framing the cutaway (no white anywhere)
   for (const sd of [-1, 1]) { g.fillStyle = lin(g, CX + sd * 540, 0, CX + sd * 380, 0, [[0, '#C8402A'], [1, '#F0603A']]); g.beginPath(); g.moveTo(CX + sd * 560, 0); g.lineTo(CX + sd * 420, 0); g.bezierCurveTo(CX + sd * 520, 600, CX + sd * 440, 1300, CX + sd * 470, 1920); g.lineTo(CX + sd * 560, 1920); g.closePath(); g.fill(); ink(g, 10);
     g.fillStyle = '#7A2A6A'; g.beginPath(); g.moveTo(CX + sd * 420, 0); g.bezierCurveTo(CX + sd * 470, 300, CX + sd * 470, 500, CX + sd * 500, 700); g.lineTo(CX + sd * 520, 700); g.bezierCurveTo(CX + sd * 500, 400, CX + sd * 480, 200, CX + sd * 440, 0); g.closePath(); g.fill(); }

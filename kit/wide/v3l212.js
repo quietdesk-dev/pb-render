@@ -15,9 +15,9 @@ CAST.brideW = { ...CAST.brideCoat, kind: 'tee', top: '#FBFBFF', pants: '#FBFBFF'
 CAST.groom = { ...REAL_CAST.guyB, kind: 'blazer', top: '#23284A', inner: '#F4F2EC', pants: '#23284A' };
 CAST.guest1 = { ...REAL_CAST.girlC }; CAST.guest2 = { ...REAL_CAST.guyC };
 // ---------- the big green spoonful (real size, like forkPasta) ----------
-addProp('spoonWasabi', 8, 'w', { rot: -2.3, use: [6, 0], band: 2, draw(g, o = {}) { g.lineCap = 'round'; g.strokeStyle = '#120e18'; g.lineWidth = 1.7; g.beginPath(); g.moveTo(-9, 0); g.lineTo(3.6, 0); g.stroke(); g.strokeStyle = '#D8DEE6'; g.lineWidth = 1.0; g.stroke();
+addProp('spoonWasabi', 11, 'w', { rot: -2.3, use: [6, 0], band: 2, draw(g, o = {}) { g.lineCap = 'round'; g.strokeStyle = '#120e18'; g.lineWidth = 1.7; g.beginPath(); g.moveTo(-9, 0); g.lineTo(3.6, 0); g.stroke(); g.strokeStyle = '#D8DEE6'; g.lineWidth = 1.0; g.stroke();
   g.fillStyle = '#D8DEE6'; g.beginPath(); g.ellipse(6.2, 0, 2.9, 2.0, 0, 0, 7); g.fill(); g.lineWidth = 0.4; g.strokeStyle = '#120e18'; g.stroke();
-  const k = o.bite ? 0.5 : 1; g.fillStyle = '#7CC63A'; g.beginPath(); g.ellipse(6.4, -1.0 * k, 2.6, 1.9 * k, 0, 0, 7); g.fill(); g.lineWidth = 0.35; g.stroke(); g.fillStyle = '#B8EE6A'; g.beginPath(); g.ellipse(5.9, -1.6 * k, 0.9, 0.5 * k, -0.3, 0, 7); g.fill(); } });
+  const k = o.bite ? 0.55 : 1; g.fillStyle = '#7CC63A'; g.beginPath(); g.ellipse(6.4, -1.3 * k, 3.0, 2.4 * k, 0, 0, 7); g.fill(); g.lineWidth = 0.35; g.stroke(); g.fillStyle = '#B8EE6A'; g.beginPath(); g.ellipse(5.8, -2.2 * k, 1.0, 0.6 * k, -0.3, 0, 7); g.fill(); } });
 // ---------- one-act moves (no arm-angle blends) ----------
 ACTIONS.shock212 = (t, o = {}) => { const P = ACTIONS.shocked(t, o), hop = max(0, sin(cl(t / 0.35) * PI)); P.ry += 10 * hop; return P; };   // eyes snap wide, no hop (she is seated)
 ACTIONS.fan212 = (t, o = {}) => { const P = ACTIONS.wave(t, o); P.ex = 'pain'; P.mouth = 0.65 + 0.1 * sin(t * 9); return P; };                // fans her burning mouth
@@ -26,6 +26,7 @@ export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const fit = (pts, padX, padY, zMax) => { const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]), x0 = min(...xs), x1 = max(...xs), y0 = min(...ys), y1 = max(...ys), z = min(zMax, 1080 / (x1 - x0 + 2 * padX), 1920 / (y1 - y0 + 2 * padY)); return [(x0 + x1) / 2, (y0 + y1) / 2, z]; };
   const qc = (Q) => [(Q[0][0] + Q[2][0]) / 2, (Q[0][1] + Q[2][1]) / 2];
+  const lower = (ang, key, who, act, o, f, hyT) => { const p0 = X.place(ang, key, who, act, o, 0.25, f); return X.place(ang, [p0.hx, hyT(p0), ppm(ang, key)], who, act, o, 0.25, f); };
   const headAt = (p, act, t0, o) => (t) => X.jointAt(p, act, t - t0, o, 'Hd');
   // word times (cloud take, exact)
   const tAnd = w(1, 'and'), tBroke = w(1, 'broke'), tHere = w(1, "here's"), tL2 = L0(2), tScoop = w(2, 'scoops'), tOf = w(2, 'of'), tIts = w(3, "it's"), tHer = w(3, 'her'), tL4 = L0(4), tPres = w(4, 'pressure'), tCrush = w(4, 'crushes');
@@ -35,7 +36,7 @@ export default function spec() {
   X.shot(Y, 0, tAnd, { label: '1 she eats a big green spoonful', cam: X.KC(0, [[0, p1.hx + 0.2 * p1.r, p1.hy + 80 / z1, z1 * 0.97], [tAnd, p1.hx + 0.1 * p1.r, p1.hy + 70 / z1, z1 * 1.04]]),
     people: [X.who('me', p1, [[-0.55, 'eat', E1]], { clipBelow: tbY })], fore: [layer(Y, 'patio')] });
   // ---------- V2 and-L2: the ER: her head on the pillow, the monitor heart CRACKS on "broke"; Here's why: the purple rewind ----------
-  const EC = 'er2_c', pE = X.place(EC, 'head', 'brideCoat', 'sleepHead', { at: 0.3 }, 0.25, 1), QE = quad(EC, 'monitor'), mE = qc(QE), [cxE, cyE, zE] = fit([[pE.hx, pE.hy + pE.r], [pE.hx, pE.hy - pE.r], mE], 2.0 * pE.r, 2.2 * pE.r, X.headZ(pE, 380));
+  const EC = 'er2_c', pE = X.place(EC, 'head', 'brideCoat', 'sleepHead', { at: 0.3 }, 0.25, 1), QE = quad(EC, 'monitor'), mE = qc(QE), zE = min(X.headZ(pE, 380), 740 / (pE.hy - mE[1] + 0.6 * pE.r)), cxE = (pE.hx + mE[0]) / 2, cyE = pE.hy + 70 / zE;
   X.whip(tAnd, { zoom: 0.16 });
   X.shot(EC, tAnd, tL2, { label: '2 it broke her heart (ER), 3 here is why (rewind)', cam: X.KC(tAnd, [[tAnd, cxE, cyE, zE * 0.98], [tHere, cxE, cyE - 10, zE * 1.02], [tL2, cxE, cyE - 20, zE * 1.1]]),
     people: [{ ...X.who('me', pE, [[tAnd - 1, 'sleepHead', { at: 0.3 }]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }], fore: [layer(EC, 'blanket'), layer(EC, 'rails')] });
@@ -43,7 +44,7 @@ export default function spec() {
   X.over.push((g, t) => { if (t < tHere - 0.1 || t >= tL2) return; const k = ss((t - tHere + 0.1) / 0.3); g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgba(150,110,255,${0.4 * k})`; g.fillRect(0, 0, 1080, 1920); g.restore();
     g.save(); g.globalAlpha = k; g.translate(540, 330); const sc = 1 + 0.06 * sin(t * 9); g.scale(sc, sc); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 10; for (const dx of [-70, 70]) { g.beginPath(); g.moveTo(dx + 80, -90); g.lineTo(dx - 70, 0); g.lineTo(dx + 80, 90); g.closePath(); g.fill(); g.stroke(); } g.restore(); });
   // ---------- V3 L2-of: the reception buffet: behind the island she scoops + shows a heaping spoon; the green bowl, sushi, flowers ----------
-  const I = 'kitchen2_i', HS = { at: tScoop - tL2 + 0.25, prop: 'spoonWasabi' }, pI = X.place(I, 'islandHead', 'brideCoat', 'holdShow', HS, 0.25, 1), bowl = pt(I, 'bowlI'), sB = 2.6 * pI.r / 224, clipI = pt(I, 'islandBack')[1] - 4;
+  const I = 'kitchen2_i', HS = { at: tScoop - tL2 + 0.25, prop: 'spoonWasabi' }, clipI = pt(I, 'islandBack')[1] - 4, pI = lower(I, 'islandHead', 'brideCoat', 'holdShow', HS, 1, (p) => clipI - 3.1 * p.r), bowl = pt(I, 'bowlI'), sB = 2.6 * pI.r / 224;
   const bowlTop = [bowl[0], bowl[1] - 50 * sB], [cxI, cyI, zI] = fit([[pI.hx, pI.hy - 1.2 * pI.r], [bowl[0], bowl[1] + 60 * sB]], 3.2 * pI.r, 1.4 * pI.r, X.headZ(pI, 400));
   X.whip(tL2, { dx: -150 });
   X.shot(I, tL2, tOf, { label: '4 at a wedding she scoops a big spoonful', cam: X.KC(tL2, [[tL2, cxI, cyI, zI * 0.97], [tOf - 0.45, cxI, cyI + 10, zI * 1.02], [tOf, bowlTop[0], bowlTop[1], zI * 1.9]]),
@@ -86,7 +87,7 @@ export default function spec() {
     people: [X.who('me', pC, [[tShe - 1, qC.act, qC.o]])], fore: [layer(C, 'console')] });
   // ---------- V11 A-heart: the ER (day), a probe on her chest, the monitor shows the scan; push into the monitor ----------
   const EA = 'er2_a', pA = X.place(EA, 'head', 'brideCoat', 'bedHead', { exAt: [[0, 'worried']] }, 0.25, 1), QA = quad(EA, 'monitor'), mA = qc(QA), chA = pt(EA, 'chest'), prA = [(pA.hx + chA[0]) / 2, (pA.hy + chA[1]) / 2 + 0.6 * pA.r];
-  const [cxA, cyA, zA] = fit([[pA.hx + pA.r, pA.hy], mA, prA], 1.6 * pA.r, 1.8 * pA.r, X.headZ(pA, 380));
+  const zA = min(X.headZ(pA, 380), 740 / (pA.hy - mA[1] + 0.6 * pA.r)), cxA = (pA.hx + mA[0]) / 2, cyA = pA.hy + 60 / zA;
   X.whip(tA, { zoom: 0.16 });
   X.shot(EA, tA, tHeart, { label: '12 a scan (ER, probe on her chest)', cam: X.KC(tA, [[tA, cxA, cyA, zA * 0.98], [tHeart - 0.35, cxA, cyA, zA * 1.04], [tHeart, mA[0], mA[1], zA * 1.8]]),
     people: [{ ...X.who('me', pA, [[tA - 1, 'bedHead', { exAt: [[0, 'worried']] }]], { clipBelow: pA.hy + pA.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails'), (g, tl, v, t) => B.probe(g, prA[0], prA[1], pA.r / 110, t)] });
@@ -95,7 +96,7 @@ export default function spec() {
   X.board(B.echoBoard, tHeart, tDoc, { label: '13 board: the scan, the heart balloons', bg: '#3FC8C0', o: { at: tPuff - tHeart }, cam: X.KC(tHeart, [[tHeart, 540, 900, 1.0], [tDoc, 540, 980, 1.1]], false) });
   // ---------- V13 Doctors-Her: the clinic, the doctor on his stool, the lightbox film lights up: broken heart syndrome ----------
   const CB = 'clinic_b_b', DO = { seated: 1, dangle: 1, talk: 1, ex: 'determined' }, pD = X.place(CB, 'docHip', 'docA', 'calmWatch', DO, 0.25, -1, { by: 'hip' }), qD = { p: pD, act: 'calmWatch', o: DO }, QX = quad(CB, 'xray'), mX = qc(QX);
-  const [cxD, cyD, zD] = fit([[pD.hx, pD.hy + 2.2 * pD.r], ...QX], 1.3 * pD.r, 1.0 * pD.r, X.headZ(pD, 360)), seatsD = [clinicSeat(X, qD)];
+  const zD = min(X.headZ(pD, 380), 620 / (pD.hy - min(...QX.map((q) => q[1])) + 0.4 * pD.r)), cxD = (pD.hx + mX[0]) / 2, cyD = pD.hy - 90 / zD, seatsD = [clinicSeat(X, qD)];
   X.whip(tDoc, { dx: -150 });
   X.shot(CB, tDoc, tHer9, { label: '14 doctors call it broken heart syndrome', so: { film: tDoc + 0.15 }, cam: X.KC(tDoc, [[tDoc, cxD, cyD, zD * 0.97], [tBroken, cxD, cyD - 10, zD * 1.0], [tHer9, (cxD + mX[0]) / 2, (cyD + mX[1]) / 2, zD * 1.1]]),
     people: [X.who('doc', pD, [[tDoc - 1, 'calmWatch', DO]])], fore: [] });
@@ -106,8 +107,8 @@ export default function spec() {
   X.shot(CA, tHer9, tOh, { label: '15 her heart healed in a month', so: { cal: tMonth - 0.1 }, cam: X.KC(tHer9, [[tHer9, pP.hx - 0.7 * pP.r, pP.hy + 1.9 * pP.r, zP * 0.98], [tOh, pP.hx - 0.75 * pP.r, pP.hy + 1.85 * pP.r, zP * 1.05]]),
     people: [X.who('me', pP, [[tHer9 - 1, 'calmWatch', PO]])], fore: [] });
   // ---------- V15 THE TWIST (hard cut, music stops, low hit): she was the bride: white top + veil, the groom, the green spoon, a camera flash + the photo frame ----------
-  const YC = 'yard_c_dusk', HB = { prop: 'spoonWasabi' }, pB = X.place(YC, 'bedHead', 'brideW', 'brideHold212', HB, 0.25, 1), bhC = pt(YC, 'bedHead'), clipC = pt(YC, 'bedTop')[1];
-  const pG = X.place(YC, [bhC[0] + 2.7 * pB.r, bhC[1] - 0.25 * pB.r, ppm(YC, 'bedHead')], 'groom', 'calmWatch', { ex: 'happy' }, 0.25, -1), zB = X.headZ(pB, 320), cxB = (pB.hx + pG.hx) / 2, cyB = (pB.hy + pG.hy) / 2 + 1.5 * pB.r, hB = headAt(pB, 'brideHold212', tOh - 1, HB);
+  const YC = 'yard_c_dusk', HB = { prop: 'spoonWasabi' }, tomY = pt(YC, 'tomato')[1], pB = lower(YC, 'bedHead', 'brideW', 'brideHold212', HB, 1, (p) => tomY - 3.3 * p.r), clipC = tomY + 0.2 * pB.r;
+  const pG = X.place(YC, [pB.hx + 2.3 * pB.r, pB.hy - 0.2 * pB.r, ppm(YC, 'bedHead')], 'groom', 'calmWatch', { ex: 'happy' }, 0.25, -1), zB = min(X.headZ(pB, 330), 1080 / (pG.hx - pB.hx + 4.4 * pB.r)), cxB = (pB.hx + pG.hx) / 2, cyB = (pB.hy + pG.hy) / 2 + 1.5 * pB.r, hB = headAt(pB, 'brideHold212', tOh - 1, HB);
   X.shot(YC, tOh, END, { label: '16 twist: she was the bride', cam: X.KC(tOh, [[tOh, cxB, cyB, zB * 1.0], [END, cxB, cyB - 15, zB * 1.06]]),
     people: [{ ...X.who('bride', pB, [[tOh - 1, 'brideHold212', HB]], { clipBelow: clipC }), front: true }, X.who('groom', pG, [[tOh - 1, 'calmWatch', { ex: 'happy' }]], { clipBelow: clipC })], fore: [layer(YC, 'bed')] });
   X.tops(tOh, END, [(g, a, b, t) => { const h = hB(t); B.tears(g, h[0], h[1], pB.rh, t, 0.9, pB.f); }]);
@@ -125,7 +126,7 @@ export default function spec() {
   regPlate(EA, (g, tl, v, so, t) => { onQuad(g, QA, (q) => B.miniEcho(q, t)); glow(g, mA[0], mA[1], 240, 'rgba(255,170,90,0.5)', 0.5); contact(g, pA.hx + 10, pA.hy + 0.8 * pA.r, 1.6 * pA.r, 0.5 * pA.r, 0.6); });
   regPlate(CB, (g, tl, v, so, t) => { seatsD.forEach((f) => f()); const k = so.film != null ? ss((t - so.film) / 0.4) : 0; onQuad(g, QX, (q) => B.filmHeart(q, t, k)); if (k > 0) glow(g, mX[0], mX[1], 420, 'rgba(220,240,255,0.8)', 0.5 * k); });
   regPlate(CA, (g, tl, v, so, t) => { seatsP.forEach((f) => f()); const k = so.cal != null ? ss((t - so.cal) / 0.35) : 0; B.calendar(g, cal[0], cal[1], pP.r / 120, 'JUNE', 'JULY', k, t); });
-  regPlate(YC, (g, tl, v, so, t) => { if (t < tOh) return; B.veil(g, pB.hx, pB.hy, pB.rh, t); B.banner(g, [pB.hx - 3.2 * pB.r, pB.hy - 3.0 * pB.r], [pG.hx + 3.2 * pB.r, pG.hy - 3.0 * pB.r], pB.r / 90, t);
+  regPlate(YC, (g, tl, v, so, t) => { if (t < tOh) return; B.veil(g, pB.hx, pB.hy, pB.rh, t); B.banner(g, [pB.hx - 2.0 * pB.r, pB.hy - 2.6 * pB.r], [pG.hx + 2.0 * pB.r, pG.hy - 2.6 * pB.r], pB.r / 120, t);
     for (let i = 0; i < 7; i++) { const q = [pB.hx - 3 * pB.r + i * 1.6 * pB.r, pB.hy - 3.6 * pB.r]; glow(g, q[0], q[1], 0.8 * pB.r, 'rgba(255,220,140,0.9)', 0.6 + 0.15 * sin(t * 3 + i)); } });
   // ---------- captions + sound ----------
   X.caps({ em: ['wasabi', 'broke', 'heart', "here's", 'wedding', 'spoonful', 'avocado', "it's", 'fire', 'crying', 'minutes', 'pressure', 'chest', 'hours', 'sneaks', 'scan', 'balloon', 'broken', 'syndrome', 'healed', 'month', 'bride'], yAt: (t) => 1400 });
