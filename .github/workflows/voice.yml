@@ -10,6 +10,7 @@ on:
       mode: { description: "auto (recipe: batch 300 when <= 510 phonemes) | plain | b300", required: false, default: auto }
       sections: { description: "kv3 sections (blank = one whole-script take)", required: false, default: "" }
       tag: { description: "artifact tag", required: false, default: v }
+      probe: { description: "dev only: 1 = list the model graph instead of voicing", required: false, default: "" }
 permissions:
   contents: read
   actions: read
@@ -56,7 +57,14 @@ jobs:
           set -euo pipefail
           pip install -q kokoro-onnx==0.6.1 onnxruntime==1.32.0 numpy==2.5.5 soundfile==0.14.0 phonemizer==3.6.0 espeakng-loader==0.2.4
           pip list 2>/dev/null | grep -iE "kokoro|onnxruntime|numpy|soundfile|phonemizer|espeak"
+      - name: Probe graph (dev)
+        if: inputs.probe != ''
+        run: |
+          set -euo pipefail
+          mkdir -p out; pip install -q onnx
+          python -X utf8 -I voice/probe_graph.py ~/kokoro/kokoro-v1.0.onnx | tee out/probe.txt | head -150
       - name: Voice
+        if: inputs.probe == ''
         run: |
           set -uo pipefail
           mkdir -p out; fail=0
