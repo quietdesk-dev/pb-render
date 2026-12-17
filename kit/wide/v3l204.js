@@ -43,7 +43,7 @@ export default function spec() {
   // ---------- V4 last man sitting wins: the wide, three men on the top bench, the timer at 0:00 ----------
   const W = 'sauna_w', wH = seated(W, 'heroHip', 'coolGuy', 'calmWatch', { ex: 'determined' }), wL = seated(W, 'lHip', 'rivalL', 'calmWatch', { ex: 'determined', ph: 0.4 }), wR = seated(W, 'rHip', 'rivalR', 'calmWatch', { ex: 'proud', ph: 0.8 }, -1), pW = wH.p, zW = X.headZ(pW, 250), cxW = (pW.hx + wR.p.hx) / 2;
   X.whip(tLast, { dx: -150 });
-  X.shot(W, tLast, tL3, { label: '4 last man sitting wins (the line-up)', so: { tmr: 0, run: tLast + 0.3 }, fore: [(g, tl, v, t) => { for (let i = 0; i < 3; i++) B4.steamPuff(g, pW.hx + (i - 1) * 3.2 * pW.r, pW.hy + 4.2 * pW.r, 1.1 * pW.r, t + i * 0.6, 0.7); }], cam: X.KC(tLast, [[tLast, cxW, pW.hy + 2.4 * pW.r, zW * 0.97], [tL3, cxW, pW.hy + 2.3 * pW.r, zW * 1.03]]),
+  X.shot(W, tLast, tL3, { label: '4 last man sitting wins (the line-up)', so: { tmr: 0, run: tLast + 0.3 }, fore: [(g, tl, v, t) => { for (let i = 0; i < 3; i++) B4.steamPuff(g, pW.hx + (i - 1) * 3.6 * pW.r, pW.hy + 6.0 * pW.r, 1.0 * pW.r, t + i * 0.6, 0.45); }], cam: X.KC(tLast, [[tLast, cxW, pW.hy + 2.4 * pW.r, zW * 0.97], [tL3, cxW, pW.hy + 2.3 * pW.r, zW * 1.03]]),
     people: [who('me', wH, tLast - 2, {}, 0), who('r', wR, tLast - 2)] });
   // ---------- V5 230 degrees: the judge behind the counter, the big dial by the sauna door swings to 230; every thirty seconds: his stopwatch ----------
   const SB = 'spa_b', jo = { at: 0.35 }, pJ = X.place(SB, 'judgeHead', 'judge', 'proudNod', jo, 0.25, -1), zJ = X.headZ(pJ, 400), clipJ = pt(SB, 'counterBack')[1] - 4, th2 = pt(SB, 'thermo2'), r2 = R_(SB, 'thermo2', 'thermo2R');
