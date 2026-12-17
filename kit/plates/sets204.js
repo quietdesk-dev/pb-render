@@ -46,7 +46,7 @@ function sauna(K, o = {}) { const { THREE, box, cyl, mat } = K, C = SAC, B = [];
   // the stove (front right): a black box, a steel cage of rocks on top glowing orange between them, a wooden guard rail
   { const blk = mat('#24202A', { roughness: 0.6, metalness: 0.3 }), x = 1.35, z = -0.9; B.push(box(0.66, 0.78, 0.6, blk, x, 0.39, z), box(0.5, 0.18, 0.04, emis(K, '#FF6A1A', 2.2), x, 0.3, z + 0.31));
     for (const [dx, dz] of [[-0.33, -0.3], [0.33, -0.3], [-0.33, 0.3], [0.33, 0.3]]) B.push(box(0.03, 0.34, 0.03, mat('#9AA0AA', { metalness: 0.6 }), x + dx, 0.95, z + dz));
-    const r = rng(7); for (let i = 0; i < 30; i++) { const hot = i % 5 === 0; B.push(K.sphere(0.07 + 0.04 * r(), hot ? emis(K, '#FF5A1A', 1.8) : mat(['#6A6670', '#7C7880', '#5A5660'][i % 3]), x + (r() - 0.5) * 0.56, 0.84 + r() * 0.2, z + (r() - 0.5) * 0.5)); }
+    const r = rng(7); for (let i = 0; i < 30; i++) { const hot = i % 5 === 0; B.push(K.sphere(0.07 + 0.04 * r(), hot ? emis(K, '#FF5A1A', 1.8) : mat(['#4A4652', '#5A5662', '#3E3A46'][i % 3], { roughness: 0.9 }), x + (r() - 0.5) * 0.56, 0.84 + r() * 0.2, z + (r() - 0.5) * 0.5)); }
     for (const dz of [-0.45, 0.45]) B.push(box(0.9, 0.06, 0.06, benchM, x, 0.85, z + dz)); for (const dx of [-0.42, 0.42]) for (const dz of [-0.45, 0.45]) B.push(box(0.06, 0.88, 0.06, benchM, x + dx, 0.44, z + dz)); }
   // wooden bucket + ladle on the lower bench
   { const x = 0.82, z = -1.66, y = 0.5; B.push(cyl(0.17, 0.14, 0.3, mat(C.bucket), x, y + 0.15, z, 20), cyl(0.15, 0.15, 0.02, mat('#7FD0F0', { roughness: 0.2 }), x, y + 0.27, z, 20));
@@ -59,7 +59,7 @@ function sauna(K, o = {}) { const { THREE, box, cyl, mat } = K, C = SAC, B = [];
   B.push(box(0.04, 2.0, 0.84, mat('#B8582A'), -1.99, 1.0, -0.7), box(0.03, 0.7, 0.36, emis(K, '#7ACFF0', 0.9), -1.965, 1.45, -0.7), box(0.06, 0.06, 0.2, mat('#2A2A30', { metalness: 0.6 }), -1.95, 1.0, -0.4));
   B.push(K.sphere(0.12, emis(K, '#FFD08A', 2.6), 1.86, 1.85, -2.45), box(0.34, 0.2, 0.2, mat('#8A3A14'), 1.86, 1.98, -2.45));
   const G = new THREE.Group(); B.forEach((m) => G.add(m)); G.scale.setScalar(S);
-  const Ls = [light(K, 'point', '#FFC890', 1.6, [0, 1.15, 0.2], { dist: 5 }), light(K, 'point', '#FF8A3A', 1.4, [0.7, 0.55, -0.45], { dist: 2.4 }), light(K, 'point', '#FFE0B0', 0.9, [0.9, 0.95, -1.2], { dist: 2.0 }),
+  const Ls = [light(K, 'point', '#FFC890', 1.6, [0, 1.15, 0.2], { dist: 5 }), light(K, 'point', '#FF8A3A', 0.9, [0.55, 0.32, -0.2], { dist: 1.6 }), light(K, 'point', '#FFE0B0', 0.9, [0.9, 0.95, -1.2], { dist: 2.0 }),
     light(K, 'spot', '#FFE6C8', 1.5, [0.2, 1.4, 1.8], { at: [0, 0.6, -1.0], angle: 0.8, pen: 0.7, dist: 6, shadow: true }), light(K, 'dir', '#C8D8FF', 0.35, [-1, 3, 2], { at: [0, 0.4, -0.6] })];
   return [G, ...Ls]; }
 const saStage = () => ({ mood: 'interiorWarm', fov: 40, fog: [8, 20], fogColor: '#6a2a1a', ambient: 1.05, ambientSky: '#ffd8b8', keyColor: '#ffd8a8', keyIntensity: 1.3, keyPos: [1.2, 4.0, 3.0], shadowSize: 4, bloom: 0.35, bloomThreshold: 0.86, dof: 0.008, sat: 1.3, con: 1.06, shadowTint: '#5a1a3a', highTint: '#ffe0b8' });
@@ -86,10 +86,10 @@ function spa(K, o = {}) { const { THREE, box, cyl, mat } = K, C = SPC, B = [], C
   B.push(box(0.92, 2.06, 0.08, mat('#B8582A'), -0.7, 1.03, -3.12), box(0.56, 1.3, 0.04, emis(K, '#FFB070', 1.1, { transparent: true, opacity: 0.92 }), -0.7, 1.25, -3.07), box(0.06, 0.3, 0.06, mat('#D8DCE4', { metalness: 0.7 }), -0.36, 1.0, -3.04));
   B.push(K.plane(2.4, 0.56, mat('#ffffff', { map: signTex(K, ['SAUNA CONTEST'], '#E0302A', '#FFD23A', 1024, 240, 128, '#FFD23A') }), -0.7, 2.38, -3.12));
   B.push(cyl(0.36, 0.36, 0.06, mat('#2A2026'), -2.2, 1.62, -3.12, 40).rotateX(Math.PI / 2), K.plane(0.64, 0.64, mat('#ffffff', { map: dialTex(K), transparent: true }), -2.2, 1.62, -3.08));
-  B.push(cyl(0.16, 0.12, 0.4, mat('#E8503A'), 1.0, 0.2, -2.95, 16), K.sphere(0.36, mat('#2E9A4A'), 1.0, 0.7, -2.95), K.sphere(0.26, mat('#3AB85A'), 0.85, 0.95, -2.9));
+  B.push(cyl(0.16, 0.12, 0.4, mat('#E8503A'), 2.05, 0.2, -2.95, 16), K.sphere(0.36, mat('#2E9A4A'), 2.05, 0.7, -2.95), K.sphere(0.26, mat('#3AB85A'), 1.9, 0.95, -2.9));
   // the bench by the door (right of it): seat 0.46, cedar
-  B.push(box(1.5, 0.08, 0.44, mat('#ffffff', { map: plankTex(K, C.bench, '#7A3210', 5, [2, 1], false) }), 1.0 - 0.05, 0.46, -2.85), box(0.08, 0.42, 0.36, mat('#7A3210'), 0.32, 0.21, -2.85), box(0.08, 0.42, 0.36, mat('#7A3210'), 1.58, 0.21, -2.85));
-  B.push(box(0.4, 0.06, 0.3, mat('#16B0A8'), 1.45, 0.53, -2.85));   // a folded towel on the bench end
+  B.push(box(1.5, 0.08, 0.44, mat('#ffffff', { map: plankTex(K, C.bench, '#7A3210', 5, [2, 1], false) }), 0.58, 0.46, -2.85), box(0.08, 0.42, 0.36, mat('#7A3210'), -0.08, 0.21, -2.85), box(0.08, 0.42, 0.36, mat('#7A3210'), 1.24, 0.21, -2.85));
+  B.push(box(0.4, 0.06, 0.3, mat('#16B0A8'), 1.12, 0.53, -2.85));   // a folded towel on the bench end
   // side walls: tile to 1.3 m + coral paint above
   for (const x of [-3.5, 3.5]) B.push(box(0.1, 1.3, 7.0, tileM([4, 1]), x, 0.65, 0), box(0.1, 1.3, 7.0, paintM, x, 1.95, 0));
   // front wall (z +3.2): lockers, a water cooler, a LAST MAN SITTING WINS poster, towel hooks
@@ -109,11 +109,11 @@ function spa(K, o = {}) { const { THREE, box, cyl, mat } = K, C = SPC, B = [], C
 const spStage = () => ({ mood: 'interiorWarm', fov: 40, fog: [8, 20], fogColor: '#1e4a6a', ambient: 1.1, ambientSky: '#e8e0ff', keyColor: '#fff0d8', keyIntensity: 1.3, keyPos: [1.2, 4.0, 3.0], shadowSize: 4, bloom: 0.3, bloomThreshold: 0.88, dof: 0.008, sat: 1.3, con: 1.06, shadowTint: '#2a2a7a', highTint: '#ffe0b8' });
 // points (FINAL metres): 'cust' = the customer side of the counter (the hero signing, seen from behind the counter: spa_a), 'judge' = behind it (spa_b), the bench by the door (spa_c)
 const SP_PTS = { custHead: [-0.75, 0.83, -0.12], custFeet: [-0.75, 0, -0.12], judgeHead: [-0.75, 0.83, -0.86], judgeFeet: [-0.75, 0, -0.86], counterTop: [-0.75, 0.585, -0.5], counterBack: [-0.75, 0.585, -0.66], counterFront: [-0.75, 0.585, -0.34],
-  clip: [-0.62, 0.59, -0.48], bell: [-0.425, 0.6, -0.5], benchHip: [0.42, 0.255, -1.43], benchHead: [0.42, 0.69, -1.43], bench2Hip: [0.7, 0.255, -1.43], bench2Head: [0.7, 0.69, -1.43],
+  clip: [-0.62, 0.59, -0.48], bell: [-0.425, 0.6, -0.5], benchHip: [0.1, 0.255, -1.43], benchHead: [0.1, 0.69, -1.43], bench2Hip: [0.38, 0.255, -1.43], bench2Head: [0.38, 0.69, -1.43],
   door: [-0.35, 0.62, -1.53], doorWin: [-0.35, 0.625, -1.535], banner: [-0.35, 1.19, -1.56], thermo2: [-1.1, 0.81, -1.54], thermo2R: [-0.94, 0.81, -1.54], lockers: [-0.5, 0.5, 1.47], poster: [0.8, 0.775, 1.57], floor: [0, 0, 0] };
 const SP_CAMS = {
   a: { pos: [-0.72, 0.86, -1.42], look: [-0.76, 0.76, 0.6], fov: 54, layers: ['counter'], notes: 'COUNTER from behind it: the hero standing on the customer side (custHead) WAIST-UP behind the counter (layer counter), the lockers + the LAST MAN SITTING WINS poster + the cooler behind him' },
   b: { pos: [-0.62, 0.86, 1.25], look: [-0.74, 0.76, -1.5], fov: 44, layers: ['counter'], notes: 'JUDGE behind the counter (judgeHead), WAIST-UP (layer counter), the cedar sauna front behind him: the glowing glass door + SAUNA CONTEST banner (right), the big thermometer dial (left)' },
-  c: { pos: [0.4, 0.62, 0.62], look: [0.38, 0.5, -1.45], fov: 44, layers: [], notes: 'BENCH by the sauna door: seated on the bench (benchHip / bench2Hip, legs in view), the glass door at the left edge (steam drawn by the spec), the cedar wall + plant behind' },
+  c: { pos: [0.1, 0.62, 0.62], look: [0.06, 0.5, -1.45], fov: 44, layers: [], notes: 'BENCH by the sauna door: seated on the bench (benchHip / bench2Hip, legs in view), the glass door at the left edge (steam drawn by the spec), the cedar wall + plant behind' },
 };
 for (const [k, c] of Object.entries(SP_CAMS)) angles['spa_' + k] = (K) => ({ stage: spStage(), layers: c.layers, add: spa(K, { layers: c.layers }), cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: hypot3(c.pos, c.look) * 0.9, exposure: 0.85, points: SP_PTS, quads: {}, notes: 'spa lobby: ' + c.notes });

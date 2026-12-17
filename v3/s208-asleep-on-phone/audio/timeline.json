@@ -1,0 +1,612 @@
+{
+ "s208_001": {
+  "start": 0.0,
+  "end": 3.705,
+  "onsets": [],
+  "text": "This guy fell asleep on his phone and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "fell",
+    0.551,
+    0.726
+   ],
+   [
+    "asleep",
+    0.776,
+    1.101
+   ],
+   [
+    "on",
+    1.126,
+    1.201
+   ],
+   [
+    "his",
+    1.226,
+    1.351
+   ],
+   [
+    "phone",
+    1.426,
+    1.751
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "almost",
+    1.876,
+    2.18
+   ],
+   [
+    "died.",
+    2.251,
+    2.63
+   ],
+   [
+    "Here's",
+    2.801,
+    3.026
+   ],
+   [
+    "why.",
+    3.101,
+    3.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s208_002": {
+  "start": 3.705,
+  "end": 7.265,
+  "onsets": [],
+  "text": "At one a.m., he passes out scrolling, phone charging.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    3.776,
+    3.876
+   ],
+   [
+    "one",
+    3.926,
+    4.101
+   ],
+   [
+    "a.m.,",
+    4.151,
+    4.8
+   ],
+   [
+    "he",
+    4.976,
+    5.051
+   ],
+   [
+    "passes",
+    5.101,
+    5.426
+   ],
+   [
+    "out",
+    5.451,
+    5.651
+   ],
+   [
+    "scrolling,",
+    5.726,
+    6.226
+   ],
+   [
+    "phone",
+    6.326,
+    6.601
+   ],
+   [
+    "charging.",
+    6.651,
+    7.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s208_003": {
+  "start": 7.265,
+  "end": 10.625,
+  "onsets": [],
+  "text": "The phone slides under his pillow, where the heat can't escape.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.626,
+    7.701
+   ],
+   [
+    "phone",
+    7.776,
+    8.051
+   ],
+   [
+    "slides",
+    8.126,
+    8.551
+   ],
+   [
+    "under",
+    8.576,
+    8.701
+   ],
+   [
+    "his",
+    8.726,
+    8.83
+   ],
+   [
+    "pillow,",
+    8.901,
+    9.201
+   ],
+   [
+    "where",
+    9.251,
+    9.351
+   ],
+   [
+    "the",
+    9.376,
+    9.426
+   ],
+   [
+    "heat",
+    9.476,
+    9.64
+   ],
+   [
+    "can't",
+    9.751,
+    9.951
+   ],
+   [
+    "escape.",
+    9.976,
+    10.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s208_004": {
+  "start": 10.625,
+  "end": 13.335,
+  "onsets": [],
+  "text": "By three a.m., the battery starts to swell.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    10.651,
+    10.801
+   ],
+   [
+    "three",
+    10.876,
+    11.101
+   ],
+   [
+    "a.m.,",
+    11.151,
+    11.81
+   ],
+   [
+    "the",
+    11.951,
+    12.001
+   ],
+   [
+    "battery",
+    12.051,
+    12.426
+   ],
+   [
+    "starts",
+    12.476,
+    12.801
+   ],
+   [
+    "to",
+    12.851,
+    12.926
+   ],
+   [
+    "swell.",
+    13.001,
+    13.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s208_005": {
+  "start": 13.335,
+  "end": 16.095,
+  "onsets": [],
+  "text": "Then it starts to smoke, right under his pillow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    13.651,
+    13.776
+   ],
+   [
+    "it",
+    13.801,
+    13.851
+   ],
+   [
+    "starts",
+    13.901,
+    14.22
+   ],
+   [
+    "to",
+    14.276,
+    14.351
+   ],
+   [
+    "smoke,",
+    14.426,
+    14.801
+   ],
+   [
+    "right",
+    14.876,
+    15.051
+   ],
+   [
+    "under",
+    15.076,
+    15.226
+   ],
+   [
+    "his",
+    15.251,
+    15.36
+   ],
+   [
+    "pillow.",
+    15.426,
+    15.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s208_006": {
+  "start": 16.095,
+  "end": 19.065,
+  "onsets": [],
+  "text": "Black smoke fills the room, and he doesn't wake up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Black",
+    16.357,
+    16.607
+   ],
+   [
+    "smoke",
+    16.682,
+    17.032
+   ],
+   [
+    "fills",
+    17.107,
+    17.382
+   ],
+   [
+    "the",
+    17.432,
+    17.507
+   ],
+   [
+    "room,",
+    17.582,
+    17.882
+   ],
+   [
+    "and",
+    17.932,
+    18.007
+   ],
+   [
+    "he",
+    18.032,
+    18.107
+   ],
+   [
+    "doesn't",
+    18.157,
+    18.407
+   ],
+   [
+    "wake",
+    18.457,
+    18.707
+   ],
+   [
+    "up.",
+    18.757,
+    18.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s208_007": {
+  "start": 19.065,
+  "end": 22.655,
+  "onsets": [],
+  "text": "The smoke alarm goes off, and his roommate kicks the door open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.357,
+    19.432
+   ],
+   [
+    "smoke",
+    19.507,
+    19.807
+   ],
+   [
+    "alarm",
+    19.857,
+    20.257
+   ],
+   [
+    "goes",
+    20.307,
+    20.557
+   ],
+   [
+    "off,",
+    20.607,
+    20.857
+   ],
+   [
+    "and",
+    20.907,
+    20.982
+   ],
+   [
+    "his",
+    21.007,
+    21.132
+   ],
+   [
+    "roommate",
+    21.207,
+    21.5
+   ],
+   [
+    "kicks",
+    21.607,
+    21.832
+   ],
+   [
+    "the",
+    21.882,
+    21.932
+   ],
+   [
+    "door",
+    21.982,
+    22.207
+   ],
+   [
+    "open.",
+    22.257,
+    22.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s208_008": {
+  "start": 22.655,
+  "end": 26.035,
+  "onsets": [],
+  "text": "They crawl out coughing, and an ambulance takes him away.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    23.007,
+    23.107
+   ],
+   [
+    "crawl",
+    23.157,
+    23.382
+   ],
+   [
+    "out",
+    23.407,
+    23.57
+   ],
+   [
+    "coughing,",
+    23.682,
+    24.132
+   ],
+   [
+    "and",
+    24.182,
+    24.257
+   ],
+   [
+    "an",
+    24.282,
+    24.357
+   ],
+   [
+    "ambulance",
+    24.432,
+    24.93
+   ],
+   [
+    "takes",
+    24.982,
+    25.182
+   ],
+   [
+    "him",
+    25.207,
+    25.307
+   ],
+   [
+    "away.",
+    25.357,
+    25.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s208_009": {
+  "start": 26.035,
+  "end": 29.59,
+  "onsets": [],
+  "text": "First thing he did when he woke up in the hospital? Checked his phone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "First",
+    26.207,
+    26.432
+   ],
+   [
+    "thing",
+    26.482,
+    26.632
+   ],
+   [
+    "he",
+    26.657,
+    26.757
+   ],
+   [
+    "did",
+    26.832,
+    27.057
+   ],
+   [
+    "when",
+    27.107,
+    27.182
+   ],
+   [
+    "he",
+    27.207,
+    27.282
+   ],
+   [
+    "woke",
+    27.332,
+    27.532
+   ],
+   [
+    "up",
+    27.607,
+    27.682
+   ],
+   [
+    "in",
+    27.707,
+    27.782
+   ],
+   [
+    "the",
+    27.782,
+    27.832
+   ],
+   [
+    "hospital?",
+    27.882,
+    28.41
+   ],
+   [
+    "Checked",
+    28.682,
+    28.932
+   ],
+   [
+    "his",
+    28.957,
+    29.082
+   ],
+   [
+    "phone.",
+    29.132,
+    29.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
