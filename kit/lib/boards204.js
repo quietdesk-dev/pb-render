@@ -65,7 +65,7 @@ export function dizzyBoard(g, u, o = {}) { const k = ss(u / 1.2), tilt = 0.25 * 
   const v = g.createRadialGradient(540, 960, lerp(900, 380, k), 540, 960, 1150); v.addColorStop(0, 'rgba(60,10,20,0)'); v.addColorStop(1, `rgba(60,10,20,${0.72 * k})`); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
   g.save(); g.globalAlpha = 0.5 * k; g.strokeStyle = '#FFFFFF'; g.lineWidth = 10; g.lineCap = 'round'; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(540, 960, 150 + i * 90, u * 4 + i, u * 4 + i + 1.6); g.stroke(); } g.restore(); grain(g, u); }
 
-export function skinBoard(g, u, o = {}) { const cool = ss((u - (o.coolAt ?? 1.1)) / 0.4), heat = ss(u / 0.9) * (1 - 0.55 * cool), blis = ss((u - 0.3) / 0.8) * (1 - 0.7 * cool);
+export function skinBoard(g, u, o = {}) { const cool = ss((u - (o.coolAt ?? 1.1)) / 0.4), heat = ss(u / 0.9) * (1 - 0.55 * cool), blis = o.blis === false ? 0 : ss((u - 0.3) / 0.8) * (1 - 0.7 * cool);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#E8873A'], [1, '#A84A1C']]); g.fillRect(0, 0, 1080, 1920);
   for (let i = 0; i < 12; i++) { g.fillStyle = 'rgba(110,40,12,0.4)'; g.fillRect(i * 100, 0, 6, 1920); }
   // the forearm (from a tee sleeve, lower left, to the hand, upper right), skin red with heat

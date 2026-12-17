@@ -1,0 +1,155 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "counter"
+ ],
+ "cam": {
+  "pos": [
+   -0.72,
+   0.86,
+   -1.42
+  ],
+  "look": [
+   -0.76,
+   0.76,
+   0.6
+  ],
+  "fov": 54
+ },
+ "focus": 1.820582324422601,
+ "points": {
+  "custHead": [
+   819.3,
+   1365.4,
+   0.8466
+  ],
+  "custFeet": [
+   819,
+   3114.4,
+   0.8513
+  ],
+  "judgeHead": [
+   905.2,
+   1451.4,
+   0.644
+  ],
+  "judgeFeet": [
+   898.7,
+   5340.3,
+   0.6683
+  ],
+  "counterTop": [
+   845.7,
+   2134.2,
+   0.786
+  ],
+  "counterBack": [
+   864.6,
+   2306.6,
+   0.7417
+  ],
+  "counterFront": [
+   832.3,
+   2012.3,
+   0.8173
+  ],
+  "clip": [
+   457.2,
+   2104.3,
+   0.7898
+  ],
+  "bell": [
+   -146.1,
+   2094.9,
+   0.7843
+  ],
+  "benchHip": [
+   1230039.1,
+   -652094,
+   77.3504
+  ],
+  "benchHead": [
+   134312.3,
+   -18639.9,
+   9.2925
+  ],
+  "bench2Hip": [
+   492649.2,
+   -208578,
+   25.5249
+  ],
+  "bench2Head": [
+   136065.8,
+   -14917.7,
+   7.7446
+  ],
+  "door": [
+   10680.5,
+   -5149.4,
+   2.9002
+  ],
+  "doorWin": [
+   10210,
+   -4715.7,
+   2.8101
+  ],
+  "banner": [
+   7159.1,
+   7013.7,
+   2.2244
+  ],
+  "thermo2": [
+   -9026.2,
+   12.1,
+   2.8215
+  ],
+  "thermo2R": [
+   -4750.2,
+   48.2,
+   2.7705
+  ],
+  "lockers": [
+   539.8,
+   1651.5,
+   0.9314
+  ],
+  "poster": [
+   -697.6,
+   1381.4,
+   0.9328
+  ],
+  "floor": [
+   -651.6,
+   2982.7,
+   0.8621
+  ]
+ },
+ "ppm": {
+  "custHead": 2259.7,
+  "custFeet": 2120.9,
+  "judgeHead": 5513.7,
+  "judgeFeet": 4756.7,
+  "counterTop": 3156.2,
+  "counterBack": 3841.3,
+  "counterFront": 2678.7,
+  "clip": 3097.9,
+  "bell": 3184.8,
+  "benchHip": 1348395.7,
+  "benchHead": 103633.2,
+  "bench2Hip": 480424.2,
+  "bench2Head": 96197.5,
+  "door": 20590.8,
+  "doorWin": 19762.1,
+  "banner": 12056.6,
+  "thermo2": 18419.7,
+  "thermo2R": 17880.4,
+  "lockers": 986.8,
+  "poster": 971.2,
+  "floor": 1966.9
+ },
+ "quads": {},
+ "notes": "spa lobby: COUNTER from behind it: the hero standing on the customer side (custHead) WAIST-UP behind the counter (layer counter), the lockers + the LAST MAN SITTING WINS poster + the cooler behind him"
+}

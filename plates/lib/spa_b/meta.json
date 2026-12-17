@@ -1,0 +1,155 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "counter"
+ ],
+ "cam": {
+  "pos": [
+   -0.62,
+   0.86,
+   1.25
+  ],
+  "look": [
+   -0.74,
+   0.76,
+   -1.5
+  ],
+  "fov": 44
+ },
+ "focus": 2.4789895118777734,
+ "points": {
+  "custHead": [
+   628.1,
+   1388.4,
+   0.8549
+  ],
+  "custFeet": [
+   632,
+   3494.1,
+   0.858
+  ],
+  "judgeHead": [
+   746.1,
+   1361.1,
+   0.9057
+  ],
+  "judgeFeet": [
+   747,
+   2741.4,
+   0.9071
+  ],
+  "counterTop": [
+   701.7,
+   1866.9,
+   0.8869
+  ],
+  "counterBack": [
+   723.6,
+   1820.7,
+   0.8964
+  ],
+  "counterFront": [
+   675.4,
+   1922.3,
+   0.8756
+  ],
+  "clip": [
+   964.7,
+   1864.9,
+   0.8852
+  ],
+  "bell": [
+   1362.7,
+   1841,
+   0.886
+  ],
+  "benchHip": [
+   2363.2,
+   2124,
+   0.925
+  ],
+  "benchHead": [
+   2372.5,
+   1540.5,
+   0.9245
+  ],
+  "bench2Hip": [
+   2748,
+   2127.8,
+   0.9246
+  ],
+  "bench2Head": [
+   2759.7,
+   1541.5,
+   0.9242
+  ],
+  "door": [
+   1312.6,
+   1619.3,
+   0.9282
+  ],
+  "doorWin": [
+   1312,
+   1612.3,
+   0.9284
+  ],
+  "banner": [
+   1312.6,
+   887.4,
+   0.9285
+  ],
+  "thermo2": [
+   355.7,
+   1374,
+   0.9292
+  ],
+  "thermo2R": [
+   558,
+   1374.2,
+   0.929
+  ],
+  "lockers": [
+   -1046,
+   -4751.4,
+   1.9449
+  ],
+  "poster": [
+   -12425.6,
+   509.1,
+   1.5292
+  ],
+  "floor": [
+   2728.1,
+   3759.9,
+   0.8406
+  ]
+ },
+ "ppm": {
+  "custHead": 2663,
+  "custFeet": 2548.5,
+  "judgeHead": 1716.2,
+  "judgeFeet": 1667.8,
+  "counterTop": 2054,
+  "counterBack": 1881,
+  "counterFront": 2262.1,
+  "clip": 2085.2,
+  "bell": 2072.2,
+  "benchHip": 1352.2,
+  "benchHead": 1368.6,
+  "bench2Hip": 1358.6,
+  "bench2Head": 1375.1,
+  "door": 1299.4,
+  "doorWin": 1297.2,
+  "banner": 1304.6,
+  "thermo2": 1285.8,
+  "thermo2R": 1289.1,
+  "lockers": 15264.1,
+  "poster": 8750.1,
+  "floor": 2860.6
+ },
+ "quads": {},
+ "notes": "spa lobby: JUDGE behind the counter (judgeHead), WAIST-UP (layer counter), the cedar sauna front behind him: the glowing glass door + SAUNA CONTEST banner (right), the big thermometer dial (left)"
+}

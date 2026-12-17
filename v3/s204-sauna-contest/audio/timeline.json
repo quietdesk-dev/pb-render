@@ -1,0 +1,602 @@
+{
+ "s204_001": {
+  "start": 0.0,
+  "end": 3.875,
+  "onsets": [],
+  "text": "This guy sat in a sauna and almost got burned. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "sat",
+    0.576,
+    0.776
+   ],
+   [
+    "in",
+    0.801,
+    0.851
+   ],
+   [
+    "a",
+    0.876,
+    0.926
+   ],
+   [
+    "sauna",
+    1.026,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "almost",
+    1.551,
+    1.9
+   ],
+   [
+    "got",
+    1.951,
+    2.151
+   ],
+   [
+    "burned.",
+    2.201,
+    2.63
+   ],
+   [
+    "Here's",
+    2.976,
+    3.201
+   ],
+   [
+    "what",
+    3.251,
+    3.376
+   ],
+   [
+    "happened.",
+    3.426,
+    3.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s204_002": {
+  "start": 3.875,
+  "end": 6.925,
+  "onsets": [],
+  "text": "He enters a contest: last man sitting wins.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.226,
+    4.301
+   ],
+   [
+    "enters",
+    4.326,
+    4.551
+   ],
+   [
+    "a",
+    4.576,
+    4.601
+   ],
+   [
+    "contest:",
+    4.651,
+    5.29
+   ],
+   [
+    "last",
+    5.576,
+    5.876
+   ],
+   [
+    "man",
+    5.926,
+    6.201
+   ],
+   [
+    "sitting",
+    6.276,
+    6.501
+   ],
+   [
+    "wins.",
+    6.551,
+    6.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s204_003": {
+  "start": 6.925,
+  "end": 12.175,
+  "onsets": [],
+  "text": "It's two hundred thirty degrees, and every thirty seconds, someone throws water on the rocks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    7.326,
+    7.47
+   ],
+   [
+    "two",
+    7.551,
+    7.651
+   ],
+   [
+    "hundred",
+    7.676,
+    7.92
+   ],
+   [
+    "thirty",
+    8.001,
+    8.226
+   ],
+   [
+    "degrees,",
+    8.276,
+    8.751
+   ],
+   [
+    "and",
+    8.801,
+    8.876
+   ],
+   [
+    "every",
+    8.901,
+    9.126
+   ],
+   [
+    "thirty",
+    9.201,
+    9.451
+   ],
+   [
+    "seconds,",
+    9.526,
+    9.876
+   ],
+   [
+    "someone",
+    9.951,
+    10.251
+   ],
+   [
+    "throws",
+    10.326,
+    10.651
+   ],
+   [
+    "water",
+    10.726,
+    11.001
+   ],
+   [
+    "on",
+    11.101,
+    11.201
+   ],
+   [
+    "the",
+    11.201,
+    11.276
+   ],
+   [
+    "rocks.",
+    11.326,
+    11.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s204_004": {
+  "start": 12.175,
+  "end": 15.685,
+  "onsets": [],
+  "text": "That's almost a hundred degrees hotter than the hottest day on Earth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That's",
+    12.201,
+    12.401
+   ],
+   [
+    "almost",
+    12.451,
+    12.801
+   ],
+   [
+    "a",
+    12.826,
+    12.851
+   ],
+   [
+    "hundred",
+    12.901,
+    13.176
+   ],
+   [
+    "degrees",
+    13.226,
+    13.601
+   ],
+   [
+    "hotter",
+    13.651,
+    13.976
+   ],
+   [
+    "than",
+    14.026,
+    14.101
+   ],
+   [
+    "the",
+    14.126,
+    14.176
+   ],
+   [
+    "hottest",
+    14.226,
+    14.58
+   ],
+   [
+    "day",
+    14.651,
+    14.826
+   ],
+   [
+    "on",
+    14.851,
+    14.976
+   ],
+   [
+    "Earth.",
+    15.026,
+    15.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s204_005": {
+  "start": 15.685,
+  "end": 18.255,
+  "onsets": [],
+  "text": "Minute three. His skin turns bright red.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Minute",
+    15.976,
+    16.201
+   ],
+   [
+    "three.",
+    16.276,
+    16.576
+   ],
+   [
+    "His",
+    16.651,
+    16.751
+   ],
+   [
+    "skin",
+    16.826,
+    17.176
+   ],
+   [
+    "turns",
+    17.251,
+    17.576
+   ],
+   [
+    "bright",
+    17.626,
+    17.901
+   ],
+   [
+    "red.",
+    17.951,
+    18.251
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s204_006": {
+  "start": 18.255,
+  "end": 21.225,
+  "onsets": [],
+  "text": "Minute six. The guy next to him tips over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Minute",
+    18.351,
+    18.576
+   ],
+   [
+    "six.",
+    18.651,
+    19.03
+   ],
+   [
+    "The",
+    19.451,
+    19.501
+   ],
+   [
+    "guy",
+    19.551,
+    19.826
+   ],
+   [
+    "next",
+    19.876,
+    20.101
+   ],
+   [
+    "to",
+    20.126,
+    20.176
+   ],
+   [
+    "him",
+    20.226,
+    20.401
+   ],
+   [
+    "tips",
+    20.451,
+    20.676
+   ],
+   [
+    "over.",
+    20.726,
+    21.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s204_007": {
+  "start": 21.225,
+  "end": 22.775,
+  "onsets": [],
+  "text": "His own head starts spinning.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    21.301,
+    21.426
+   ],
+   [
+    "own",
+    21.476,
+    21.676
+   ],
+   [
+    "head",
+    21.726,
+    21.926
+   ],
+   [
+    "starts",
+    21.976,
+    22.276
+   ],
+   [
+    "spinning.",
+    22.326,
+    22.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s204_008": {
+  "start": 22.775,
+  "end": 26.325,
+  "onsets": [],
+  "text": "His buddy drags him out, right before his skin starts to blister.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    23.126,
+    23.251
+   ],
+   [
+    "buddy",
+    23.326,
+    23.576
+   ],
+   [
+    "drags",
+    23.626,
+    23.951
+   ],
+   [
+    "him",
+    23.976,
+    24.076
+   ],
+   [
+    "out,",
+    24.126,
+    24.326
+   ],
+   [
+    "right",
+    24.401,
+    24.55
+   ],
+   [
+    "before",
+    24.601,
+    24.851
+   ],
+   [
+    "his",
+    24.876,
+    24.976
+   ],
+   [
+    "skin",
+    25.051,
+    25.376
+   ],
+   [
+    "starts",
+    25.426,
+    25.74
+   ],
+   [
+    "to",
+    25.801,
+    25.851
+   ],
+   [
+    "blister.",
+    25.901,
+    26.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s204_009": {
+  "start": 26.325,
+  "end": 30.13,
+  "onsets": [],
+  "text": "He came in second. First prize was a year of free saunas.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    26.626,
+    26.701
+   ],
+   [
+    "came",
+    26.751,
+    26.951
+   ],
+   [
+    "in",
+    27.001,
+    27.101
+   ],
+   [
+    "second.",
+    27.176,
+    27.51
+   ],
+   [
+    "First",
+    27.901,
+    28.13
+   ],
+   [
+    "prize",
+    28.201,
+    28.551
+   ],
+   [
+    "was",
+    28.601,
+    28.726
+   ],
+   [
+    "a",
+    28.726,
+    28.851
+   ],
+   [
+    "year",
+    28.851,
+    29.076
+   ],
+   [
+    "of",
+    29.101,
+    29.151
+   ],
+   [
+    "free",
+    29.226,
+    29.426
+   ],
+   [
+    "saunas.",
+    29.501,
+    30.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

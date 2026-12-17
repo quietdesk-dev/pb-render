@@ -1,0 +1,154 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.1,
+   0.62,
+   0.62
+  ],
+  "look": [
+   0.06,
+   0.5,
+   -1.45
+  ],
+  "fov": 44
+ },
+ "focus": 1.8664750199239204,
+ "points": {
+  "custHead": [
+   -3198.8,
+   224.2,
+   0.7311
+  ],
+  "custFeet": [
+   -2955.4,
+   4032.1,
+   0.7475
+  ],
+  "judgeHead": [
+   -1165.7,
+   727.4,
+   0.8654
+  ],
+  "judgeFeet": [
+   -1103.7,
+   2680.6,
+   0.8696
+  ],
+  "counterTop": [
+   -1787.7,
+   1343.4,
+   0.8244
+  ],
+  "counterBack": [
+   -1459.1,
+   1329.8,
+   0.8461
+  ],
+  "counterFront": [
+   -2223.7,
+   1361.4,
+   0.7956
+  ],
+  "clip": [
+   -1426,
+   1329.6,
+   0.8208
+  ],
+  "bell": [
+   -778.5,
+   1296.7,
+   0.8232
+  ],
+  "benchHip": [
+   878.3,
+   1863.8,
+   0.9036
+  ],
+  "benchHead": [
+   879.1,
+   1111,
+   0.9024
+  ],
+  "bench2Hip": [
+   1362.4,
+   1865.4,
+   0.9034
+  ],
+  "bench2Head": [
+   1369.2,
+   1110.7,
+   0.9022
+  ],
+  "door": [
+   134.5,
+   1233.4,
+   0.9076
+  ],
+  "doorWin": [
+   136.1,
+   1225.2,
+   0.9078
+  ],
+  "banner": [
+   134.5,
+   287.7,
+   0.9074
+  ],
+  "thermo2": [
+   -1093.7,
+   920.6,
+   0.9081
+  ],
+  "thermo2R": [
+   -833,
+   920.1,
+   0.908
+  ],
+  "lockers": [
+   3456.8,
+   717.2,
+   1.2414
+  ],
+  "poster": [
+   -1692.3,
+   1803.5,
+   1.2065
+  ],
+  "floor": [
+   332.3,
+   4604.3,
+   0.6958
+  ]
+ },
+ "ppm": {
+  "custHead": 5307.9,
+  "custFeet": 4658.9,
+  "judgeHead": 2529.7,
+  "judgeFeet": 2370.2,
+  "counterTop": 3307.4,
+  "counterBack": 2880.8,
+  "counterFront": 3882.4,
+  "clip": 3378.6,
+  "bell": 3330.1,
+  "benchHip": 1758.6,
+  "benchHead": 1802.7,
+  "bench2Hip": 1763.3,
+  "bench2Head": 1807.8,
+  "door": 1702.7,
+  "doorWin": 1699.2,
+  "banner": 1731.4,
+  "thermo2": 1701.2,
+  "thermo2R": 1703.4,
+  "lockers": 4058.8,
+  "poster": 3441.8,
+  "floor": 5636.7
+ },
+ "quads": {},
+ "notes": "spa lobby: BENCH by the sauna door: seated on the bench (benchHip / bench2Hip, legs in view), the glass door at the left edge (steam drawn by the spec), the cedar wall + plant behind"
+}
