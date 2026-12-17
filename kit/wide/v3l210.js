@@ -105,7 +105,8 @@ export default function spec() {
   const SL = { ...PO, slide: PO.at + (tD13 - 0.6 - tFall) };
   X.whip(tD13, { dx: -150 });
   X.shot(DN, tD13, tFloor, { label: '13 they laugh even harder, he slides off', cam: X.KC(tD13, [[tD13, 815, 1480, 0.86], [tFloor, 815, 1490, 0.89]]),
-    people: [...friends(tD13, { pound: 1, fwd: 0.7 }), X.who('hero', hP, [[tFall - 0.3, 'plant210', SL]], { ...cut, z: 3 })], fore: [layer(DN, 'mid'), stack(true)] });
+    people: [...friends(tD13, { pound: 1, fwd: 0.7 }), { ...X.who('hero', hP, [[tFall - 0.3, 'plant210', SL]], { ...cut, z: 3 }), front: true }], fore: [layer(DN, 'mid')] });
+  X.tops(tD13, tFloor, [(g, a, b, t) => stack(true)(g, null, null, t)]);
   // ---------- 14. [board, a diner insert] "He hits his head on the floor,": BONK on the checker floor ----------
   X.whip(tFloor, { dy: 160 });
   X.board(B.floor210, tFloor, tAmb, { label: '14 board (diner floor insert): he hits his head on the floor', bg: '#1E1E26', cam: X.KC(tFloor, [[tFloor, 540, 960, 1.0], [tAmb, 540, 1000, 1.05]], false) });
@@ -126,8 +127,10 @@ export default function spec() {
   const LV = 'living_a', SO = { seated: 1 }, ph = X.place(LV, 'couchHip', 'guyC', 'blank', SO, 0.25, 1, { by: 'hip' }), pdad = X.place(LV, 'couchHip2', 'dad210', 'joke210', { ...SO, at: 9 }, 0.25, -1, { by: 'hip' });
   const JO = { ...SO, at: tJoke - (tGag - 0.2) }, zL = min(X.headZ(ph, 330), 1080 / (abs(pdad.hx - ph.hx) + 3.2 * ph.r)), cxL = (ph.hx + pdad.hx) / 2, cyL = (ph.hy + pdad.hy) / 2 + 1.0 * ph.r;
   const seats = [clinicSeat(X, { p: ph, act: 'blank', o: SO }), clinicSeat(X, { p: pdad, act: 'joke210', o: JO })];
-  X.shot(LV, tGag, END, { label: "17 twist: only his dad's jokes now", cam: X.KC(tGag, [[tGag, cxL, cyL, zL], [tJoke + 0.3, cxL, cyL, zL * 1.04], [tJoke + 0.7, ph.hx + 0.6 * ph.r, ph.hy + 0.9 * ph.r, X.headZ(ph, 430)], [END, ph.hx + 0.6 * ph.r, ph.hy + 0.85 * ph.r, X.headZ(ph, 445)]]),
-    people: [X.who('dad', pdad, [[tGag - 0.2, 'joke210', JO]]), X.who('me', ph, [[tGag - 1, 'blank', SO]])], fore: [layer(LV, 'table')] });
+  const tIn = tJoke + 0.5, livP = () => [X.who('dad', pdad, [[tGag - 0.2, 'joke210', JO]]), X.who('me', ph, [[tGag - 1, 'blank', SO]])];
+  X.shot(LV, tGag, tIn, { label: "17 twist: only his dad's jokes now (couch two-shot)", cam: X.KC(tGag, [[tGag, cxL, cyL, zL], [tIn, cxL, cyL, zL * 1.06]]), people: livP(), fore: [layer(LV, 'table')] });
+  // 17b cut-in: his stone face while dad cracks himself up
+  X.shot(LV, tIn, END, { label: "17b cut-in: he listens stone-faced to dad's joke", cam: X.KC(tIn, [[tIn, ph.hx + 0.6 * ph.r, ph.hy + 0.9 * ph.r, X.headZ(ph, 425)], [END, ph.hx + 0.6 * ph.r, ph.hy + 0.85 * ph.r, X.headZ(ph, 450)]]), people: livP(), fore: [layer(LV, 'table')] });
   // ---------- plates: live details ----------
   regPlate(DN, (g, tl, v, so, t) => { const bn = pt(DN, 'banner'); g.save(); g.fillStyle = '#1E2450'; g.beginPath(); g.roundRect(bn[0] - 520, bn[1] - 110, 1040, 220, 30); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
     glow(g, bn[0], bn[1], 520, 'rgba(255,170,60,0.9)', 0.55); g.font = '900 150px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#FFE9B0'; g.fillText('PANCAKES', bn[0], bn[1] + 6); g.restore(); });
@@ -141,7 +144,7 @@ export default function spec() {
   X.over.push((g) => { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.filter = 'saturate(1.2)'; g.drawImage(g.canvas, 0, 0); g.restore(); });
   // ---------- captions + sound ----------
   X.caps({ em: ['laughed', 'passed', "here's", 'diner', 'snorts', 'nose', 'loses', "can't", 'squeezes', 'heart', 'ten', 'white', 'roll', 'face-first', 'pancakes', 'joking', 'harder', 'floor', 'ambulance', 'doctor', 'funny', "dad's"],
-    yAt: (t) => (t >= tFall && t < tChat ? 1640 : 1400) });
+    yAt: (t) => (t >= tFall && t < tChat ? 1640 : t >= tD13 && t < tFloor ? 1100 : 1400) });
   X.sf(0.02, 'laugh', -10); X.sf(0.35, 'thump', -14); X.sf(0.77, 'thump', -14); X.sf(tER - 0.1, 'whoosh', -12); X.sf(tER + 0.1, 'beep', -20); X.sf(tER + 0.6, 'beep', -20); X.sf(tWhy, 'rewind', -14);
   X.sf(tCar - 0.1, 'whoosh', -12); X.sf(tCar + 0.15, 'ding', -18); X.sf(tSip - 0.1, 'whoosh', -12); X.sf(tSip + 0.05, 'slurp', -14); X.sf(tSn, 'sneeze', -10); X.sf(tB0 - 0.3, 'whoosh', -12); X.sf(tB0 + 0.6, 'sizzle', -12);
   X.sf(tD6 - 0.1, 'whoosh', -12); X.sf(tD6 + 0.05, 'laugh', -12); X.sf(tD6 + 0.35, 'thump', -10); X.sf(tD6 + 0.73, 'thump', -10); X.sf(tChok + 0.1, 'strain', -16); X.sf(tB1 - 0.3, 'whoosh', -12); X.sf(tB1 + 0.3, 'heartbeat', -12);
