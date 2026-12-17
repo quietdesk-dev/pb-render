@@ -24,7 +24,7 @@ export default function spec() {
   const F230 = 0.89;   // 230 F on the dial (60-250 F range)
   // word times (cloud take, exact)
   const tSauna = w(1, 'and') - 0.12, tBurn = w(1, 'burned'), tHere = w(1, "Here's"), tLast = w(2, 'last'), tL3 = w(3, "It's"), tEvery = w(3, 'every'), tSome = w(3, 'someone'), tWater = w(3, 'water');
-  const tL4 = L0(4), tThan = w(4, 'hotter') + 0.0, tMin3 = w(5, 'Minute'), tSkin5 = w(5, 'skin'), tL6 = L0(6), tThe6 = w(6, 'The'), tTips = w(6, 'tips'), tL7 = L0(7), tL8 = L0(8), tRight = w(8, 'right'), tBlis = w(8, 'blister'), tL9 = L0(9), tFirst = w(9, 'First');
+  const tL4 = L0(4), tThan = w(4, 'hotter') + 0.0, tMin3 = w(5, 'Minute'), tSkin5 = w(5, 'skin'), tL6 = L0(6), tThe6 = w(6, 'The'), tTips = w(6, 'tips'), tL7 = L0(7), tL8 = L0(8), tRight = w(8, 'right'), tBlis = w(8, 'blister'), tL9 = L0(9), tFree = w(9, 'free') - 0.05, tFirst = w(9, 'First');
   // ---------- V1 0-1.5 frame 0: him on the top bench, flushed, sweating, steam rolling (sauna_a) ----------
   const A = 'sauna_a', a1 = seated(A, 'heroHip', 'hotGuy', 'calmWatch', { ex: 'pain' }), aL = seated(A, 'lHip', 'rivalL', 'calmWatch', { ex: 'tired', ph: 0.3 }), aR = seated(A, 'rHip', 'rivalR', 'calmWatch', { ex: 'tired', ph: 0.7 }, -1), pA = a1.p, zA = X.headZ(pA, 420);
   X.shot(A, 0, tSauna, { label: '1 he sits in the sauna', so: { tmr: 372 }, cam: X.KC(0, [[0, pA.hx, pA.hy + 1.25 * pA.r, zA * 0.96], [tSauna, pA.hx, pA.hy + 1.1 * pA.r, zA * 1.04]]),
@@ -50,9 +50,14 @@ export default function spec() {
   const watchAt = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'CF');
   const wJ = watchAt(pJ, 'proudNod', jo, tL3), midX = (pJ.hx + th2[0]) / 2;
   X.whip(tL3, { dx: 150 });
-  X.shot(SB, tL3, tSome, { label: '5 230 degrees (the dial), every thirty seconds (the stopwatch)', so: { dial: [tL3 + 0.2, F230] }, cam: X.KC(tL3, [[tL3, midX, (pJ.hy + th2[1]) / 2 + 1.4 * pJ.r, zJ * 0.86], [tEvery - 0.1, midX + 0.1 * pJ.r, (pJ.hy + th2[1]) / 2 + 1.3 * pJ.r, zJ * 0.9], [tEvery + 0.3, pJ.hx - 0.3 * pJ.r, pJ.hy + 1.3 * pJ.r, zJ * 1.1], [tSome, pJ.hx - 0.3 * pJ.r, pJ.hy + 1.25 * pJ.r, zJ * 1.14]]),
+  X.shot(SB, tL3, tEvery, { label: '5 230 degrees (the dial, the judge times it)', so: { dial: [tL3 + 0.2, F230] }, cam: X.KC(tL3, [[tL3, midX, (pJ.hy + th2[1]) / 2 + 1.4 * pJ.r, zJ * 0.86], [tL3 + 1.0, midX + 0.1 * pJ.r, (pJ.hy + th2[1]) / 2 + 1.3 * pJ.r, zJ * 0.9], [tL3 + 1.3, pJ.hx - 0.3 * pJ.r, pJ.hy + 1.3 * pJ.r, zJ * 1.1], [tEvery, pJ.hx - 0.3 * pJ.r, pJ.hy + 1.25 * pJ.r, zJ * 1.14]]),
     people: [{ ...X.who('j', pJ, [[tL3, 'proudNod', jo]], { clipBelow: clipJ }), yaw: 0 }], fore: [layer(SB, 'counter'), (g, tl, v, t) => { if (t > tL3 + 0.45) { const h = wJ(t); B4.stopwatch(g, h[0], h[1] - 0.5 * pJ.r, pJ.r * 0.55 / 112, t < tEvery ? min(29.5, max(0, t - tL3 - 0.45) * 12) : 30 + (t - tEvery), t); } }, (g, tl, v, t) => { for (let i = 0; i < 2; i++) B4.steamPuff(g, pt(SB, 'doorWin')[0], pt(SB, 'doorWin')[1] - 80, 150, t + i * 0.7, 0.7); }] });
-  X.key(tEvery, tSome, 'stopwatch', (t) => { const h = wJ(t), s = pJ.r * 0.55; return [h[0] - s, h[1] - 0.5 * pJ.r - s * 1.4, h[0] + s, h[1] - 0.5 * pJ.r + s]; });
+  // ---------- V5b every thirty seconds: outside on the bench, the buddy's stopwatch hits 0:30 (beep), steam puffs from the door ----------
+  const b5 = seated('spa_c', 'bench2Hip', 'buddy', 'calmWatch', { ex: 'worried' }, -1), p5 = b5.p, z5 = X.headZ(p5, 400), door5 = pt('spa_c', 'doorWin'), w5 = (t) => X.jointAt(p5, 'calmWatch', t - tEvery + 2, b5.o, 'CF');
+  X.whip(tEvery, { dx: -150 });
+  X.shot('spa_c', tEvery, tSome, { label: '5b every thirty seconds (the buddy, stopwatch 0:30)', cam: X.KC(tEvery, [[tEvery, p5.hx - 0.6 * p5.r, p5.hy + 1.5 * p5.r, z5 * 0.98], [tSome, p5.hx - 0.6 * p5.r, p5.hy + 1.45 * p5.r, z5 * 1.06]]),
+    people: [who('b', b5, tEvery - 2)], fore: [(g, tl, v, t) => { for (let i = 0; i < 3; i++) B4.steamPuff(g, door5[0] - 40 + i * 30, door5[1] + 160 - i * 150, 190, t + i * 0.5, 0.4 + 0.4 * ss((t - tEvery - 0.3) / 0.5)); }, (g, tl, v, t) => { const h = w5(t); B4.stopwatch(g, h[0], h[1] - 0.6 * p5.r, p5.r * 0.6 / 112, min(30, 28.6 + (t - tEvery) * 4), t); }] });
+  X.key(tEvery, tSome, 'stopwatch', (t) => { const h = w5(t), s = p5.r * 0.6; return [h[0] - s, h[1] - 0.6 * p5.r - s * 1.4, h[0] + s, h[1] - 0.6 * p5.r + s]; });
   // ---------- V6 someone throws water on the rocks: the stove insert, a ladle tips, the steam explodes ----------
   const SS = 'sauna_s', rk = pt(SS, 'rocks'), sR = 160;
   X.whip(tSome, { zoom: 0.16 });
@@ -104,7 +109,11 @@ export default function spec() {
   X.shot(ER, tL9, tFirst, { label: '16 he came in second (ER, the 2ND ribbon)', cam: X.KC(tL9, [[tL9, pE.hx - 0.7 * pE.r, pE.hy + 1.2 * pE.r, zE * 0.92], [tFirst, pE.hx - 0.8 * pE.r, pE.hy + 1.25 * pE.r, zE * 0.98]]),
     people: [{ ...X.who('me', pE, [[tL9 - 2, 'sleepHead', { at: 99 }]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }], fore: [layer(ER, 'blanket'), layer(ER, 'rails'), (g, tl, v, t) => B4.ribbon2(g, rib[0], rib[1], pE.r / 80, t)] });
   // ---------- V17 THE TWIST (hard cut, music stops, low hit): first prize was a year of free saunas ----------
-  X.board(B4.prizeBoard, tFirst, END, { label: '17 twist: first prize = a year of free saunas', diagram: false, cam: X.KC(tFirst, [[tFirst, 540, 960, 1.0], [END, 540, 920, 1.1]], false) });
+  X.board(B4.prizeBoard, tFirst, tFree, { label: '17 twist: first prize = a year of free saunas', diagram: false, cam: X.KC(tFirst, [[tFirst, 540, 960, 1.0], [tFree, 540, 930, 1.08]], false) });
+  // ---------- V18 the gag lands: back in the ER bed, he hears "free saunas", eyes wide, a bead of sweat ----------
+  X.whip(tFree, { dx: 150 });
+  X.shot(ER, tFree, END, { label: '18 free saunas (his face in the ER bed)', cam: X.KC(tFree, [[tFree, pE.hx, pE.hy + 0.9 * pE.r, zE * 1.05], [END, pE.hx, pE.hy + 0.85 * pE.r, zE * 1.16]]),
+    people: [{ ...X.who('me', pE, [[tFree - 2, 'calmWatch', { ex: 'shocked' }]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }], fore: [layer(ER, 'blanket'), layer(ER, 'rails'), (g, tl, v, t) => B4.sweatDrops(g, pE.hx, pE.hy, pE.r, t, 3, ss((t - tFree) / 0.4))] });
   // ---------- plate details: dial needles, the contest timer, glows; seats ----------
   const thA = (ang) => [pt(ang, 'thermo'), R_(ang, 'thermo', 'thermoR')], tmA = (ang) => [pt(ang, 'timer'), R_(ang, 'timer', 'timerR')];
   const saunaLive = (ang) => (g, tl, v, so, t) => { (SE[ang] || []).forEach((f) => f()); const [c, r] = thA(ang); dial(g, c, r, F230 + 0.01 * sin(t * 7)); const [m, rr] = tmA(ang), secs = (so.tmr ?? 0) + (so.run != null ? max(0, t - so.run) : 0);
