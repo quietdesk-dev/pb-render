@@ -15,7 +15,7 @@ CAST.surg = { ...REAL_CAST.docA, kind: 'scrubs', top: '#4A8AD8', pants: '#3A6AB8
 // acts: the pee-line squirm (cup in hand), the roll off the couch, the slam onto the table, the doctor rushing in
 ACTIONS.wait206 = (t, o = {}) => { const P = o.cup ? ACTIONS.hold(t, { prop: 'cup' }) : ACTIONS.calmWatch(t, {}); P.ry -= 3 * abs(sin(t * 6.5)); P.rx += 1.2 * sin(t * 6.5); P.lean += 0.04 * sin(t * 3.2); P.ex = o.ex || 'pain'; return P; };
 ACTIONS.roll206 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.6); P.lean += 1.2 * k; P.rx += 14 * k; P.head += 0.3 * k; P.ex = k > 0.25 ? 'shocked' : 'tired'; P.mouth = 0.6 * k; return P; };
-ACTIONS.slam206 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.22); P.lean += 1.25 * k; P.rx += 14 * k; P.head += 0.32 * k; P.ex = k > 0.5 ? 'pain' : 'tired'; P.mouth = 0.5 * k; return P; };
+ACTIONS.slam206 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.22); P.lean += 0.88 * k; P.rx += 10 * k; P.head += 0.4 * k; P.ex = k > 0.5 ? 'pain' : 'tired'; P.mouth = 0.5 * k; return P; };
 ACTIONS.thud206 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { exAt: [[0, o.ex || 'shocked'], [0.35, 'pain']] }), k = ss((t - (o.at ?? 0)) / 0.16); P.ry -= 30 * (1 - k); P.head += 0.35; return P; };
 ACTIONS.rush206 = (t, o = {}) => { const T0 = o.arrive ?? 0.35; if (t < T0) { const P = ACTIONS.run(t, {}); P.dx = (t - T0) * 200; P.ex = 'scared'; return P; } const P = ACTIONS.point(t - T0, {}); P.ex = 'scared'; P.mouth = 0.5; return P; };
 export default function spec() {
@@ -28,14 +28,15 @@ export default function spec() {
   const tL6 = w(6, 'His') - 0.05, tBursts = w(6, 'bursts'), tLeaks = w(6, 'leaks'), tInto6 = w(6, 'into') - 0.04, tL7 = w(7, 'By') - 0.04, tL8 = L0(8), tDoc = w(8, 'doctors') - 0.04, tSurg = w(8, 'surgery') - 0.04;
   const tL9 = w(9, 'bladder') - 0.14, tTwo = w(9, 'two'), tGag = w(9, 'This') - 0.05;
   // ---------- V1 frame 0: him in the bathroom line at the back door (BATHROOM sign), red cup, squirming, sweating (yard_b_dusk) ----------
-  const YB = 'yard_b_dusk', hdY = 0.89, qPos = [[0.5, 2.75, 'q1'], [0.68, 2.45, 'q2'], [0.86, 2.15, 'q3']], doorP = pt(YB, 'door');
-  const pH = X.place(YB, [1.05, hdY, 1.85], 'pee', 'wait206', {}, 0.25, 1), zH = X.headZ(pH, 420);
+  const YB = 'yard_b_dusk', hdY = 0.89, qPos = [[0.45, 2.62, 'q1'], [0.72, 2.42, 'q2'], [1.0, 2.2, 'q3']], doorP = pt(YB, 'door');
+  const pH = X.place(YB, [1.3, hdY, 1.95], 'pee', 'wait206', {}, 0.25, 1), zH = X.headZ(pH, 420);
   const Q = qPos.map(([x, z, who], i) => ({ who, p: X.place(YB, [x, hdY, z], who, 'wait206', { ex: i === 1 ? 'tired' : 'pain' }, 0.25, 1) }));
   const lineFolk = (t0) => [...Q.map((q, i) => ({ ...X.who('q' + i, q.p, [[t0 - 1 - i * 0.3, 'wait206', { ex: i === 1 ? 'tired' : 'pain' }]]), yaw: 0.5 })), X.who('me', pH, [[t0 - 1, 'wait206', {}]])];
   const cyIn = (cy, z) => min(cy, 2880 - 960 / z - 220);   // keep the view inside the plate bottom (KC does not clamp y here: black bar in st3/st4)
+  const q1p = Q[0].p, cx1 = (pH.hx - 1.1 * pH.r + q1p.hx + 1.1 * q1p.r) / 2, z1 = min(zH * 1.04, 1080 / (q1p.hx + 1.3 * q1p.r - pH.hx + 1.4 * pH.r));
   const cupAt = (p, act, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B6.redCup(g, h[0], h[1] - 0.25 * p.r, p.r / 95, 0.05 * sin(t * 3)); };
   const sign = (g, tl, v, t) => B6.bathSign(g, doorP[0], doorP[1] - 260, 1.1, t);
-  X.shot(YB, 0, tAlmost, { label: '1 he is in the bathroom line, holding it', cam: X.KC(0, [[0, pH.hx + 0.9 * pH.r, pH.hy + 0.95 * pH.r, zH * 1.06], [tAlmost, pH.hx + 0.9 * pH.r, pH.hy + 0.9 * pH.r, zH * 1.12]]),
+  X.shot(YB, 0, tAlmost, { label: '1 he is in the bathroom line, holding it', cam: X.KC(0, [[0, cx1, pH.hy + 1.0 * pH.r, z1], [tAlmost, cx1 - 0.2 * pH.r, pH.hy + 0.95 * pH.r, z1 * 1.06]]),
     people: lineFolk(0), fore: [sign, cupAt(pH, 'wait206', {}, -1), (g, tl, v, t) => B6.sweatDrops(g, pH.hx, pH.hy, pH.rh, t, 3)] });
   // ---------- V2 almost died: flash-forward to the ER bed, the monitor alarm flashing ----------
   const EA = 'er_alt_a', pE = X.place(EA, [0, 0.93, -2.27], 'peeHot', 'sleepHead', { at: 99 }, 0.25, 1), zE = X.headZ(pE, 400), monA = pt(EA, 'monitor');
