@@ -1,0 +1,577 @@
+{
+ "s212_001": {
+  "start": 0.0,
+  "end": 3.365,
+  "onsets": [],
+  "text": "This girl ate wasabi, and it broke her heart. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "ate",
+    0.551,
+    0.751
+   ],
+   [
+    "wasabi,",
+    0.801,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "it",
+    1.526,
+    1.576
+   ],
+   [
+    "broke",
+    1.626,
+    1.826
+   ],
+   [
+    "her",
+    1.851,
+    1.926
+   ],
+   [
+    "heart.",
+    1.976,
+    2.21
+   ],
+   [
+    "Here's",
+    2.576,
+    2.826
+   ],
+   [
+    "why.",
+    2.901,
+    3.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s212_002": {
+  "start": 3.365,
+  "end": 7.115,
+  "onsets": [],
+  "text": "At a wedding, she scoops a big spoonful of what she thinks is avocado.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    3.676,
+    3.726
+   ],
+   [
+    "a",
+    3.726,
+    3.901
+   ],
+   [
+    "wedding,",
+    3.901,
+    4.226
+   ],
+   [
+    "she",
+    4.301,
+    4.376
+   ],
+   [
+    "scoops",
+    4.426,
+    4.701
+   ],
+   [
+    "a",
+    4.701,
+    4.826
+   ],
+   [
+    "big",
+    4.826,
+    5.001
+   ],
+   [
+    "spoonful",
+    5.076,
+    5.526
+   ],
+   [
+    "of",
+    5.551,
+    5.601
+   ],
+   [
+    "what",
+    5.651,
+    5.776
+   ],
+   [
+    "she",
+    5.826,
+    5.901
+   ],
+   [
+    "thinks",
+    5.976,
+    6.251
+   ],
+   [
+    "is",
+    6.301,
+    6.401
+   ],
+   [
+    "avocado.",
+    6.451,
+    7.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s212_003": {
+  "start": 7.115,
+  "end": 10.665,
+  "onsets": [],
+  "text": "It's wasabi. Her mouth is on fire, and she's crying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    7.401,
+    7.501
+   ],
+   [
+    "wasabi.",
+    7.551,
+    8.16
+   ],
+   [
+    "Her",
+    8.451,
+    8.551
+   ],
+   [
+    "mouth",
+    8.626,
+    8.926
+   ],
+   [
+    "is",
+    8.976,
+    9.051
+   ],
+   [
+    "on",
+    9.101,
+    9.251
+   ],
+   [
+    "fire,",
+    9.351,
+    9.701
+   ],
+   [
+    "and",
+    9.751,
+    9.826
+   ],
+   [
+    "she's",
+    9.876,
+    10.026
+   ],
+   [
+    "crying.",
+    10.101,
+    10.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s212_004": {
+  "start": 10.665,
+  "end": 14.235,
+  "onsets": [],
+  "text": "Minutes later, a heavy pressure crushes down on her chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Minutes",
+    11.051,
+    11.326
+   ],
+   [
+    "later,",
+    11.376,
+    11.701
+   ],
+   [
+    "a",
+    11.776,
+    11.826
+   ],
+   [
+    "heavy",
+    11.876,
+    12.101
+   ],
+   [
+    "pressure",
+    12.151,
+    12.476
+   ],
+   [
+    "crushes",
+    12.551,
+    12.876
+   ],
+   [
+    "down",
+    12.926,
+    13.151
+   ],
+   [
+    "on",
+    13.176,
+    13.251
+   ],
+   [
+    "her",
+    13.276,
+    13.351
+   ],
+   [
+    "chest.",
+    13.401,
+    13.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s212_005": {
+  "start": 14.235,
+  "end": 16.255,
+  "onsets": [],
+  "text": "Hours later, it still won't let up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hours",
+    14.547,
+    14.872
+   ],
+   [
+    "later,",
+    14.922,
+    15.147
+   ],
+   [
+    "it",
+    15.197,
+    15.272
+   ],
+   [
+    "still",
+    15.322,
+    15.547
+   ],
+   [
+    "won't",
+    15.597,
+    15.797
+   ],
+   [
+    "let",
+    15.847,
+    15.972
+   ],
+   [
+    "up.",
+    16.022,
+    16.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s212_006": {
+  "start": 16.255,
+  "end": 18.055,
+  "onsets": [],
+  "text": "She sneaks off to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    16.422,
+    16.497
+   ],
+   [
+    "sneaks",
+    16.572,
+    16.897
+   ],
+   [
+    "off",
+    16.947,
+    17.122
+   ],
+   [
+    "to",
+    17.172,
+    17.222
+   ],
+   [
+    "the",
+    17.247,
+    17.347
+   ],
+   [
+    "ER.",
+    17.422,
+    17.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s212_007": {
+  "start": 18.055,
+  "end": 21.405,
+  "onsets": [],
+  "text": "A scan shows part of her heart puffed out like a balloon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    18.372,
+    18.422
+   ],
+   [
+    "scan",
+    18.497,
+    18.847
+   ],
+   [
+    "shows",
+    18.922,
+    19.13
+   ],
+   [
+    "part",
+    19.197,
+    19.397
+   ],
+   [
+    "of",
+    19.422,
+    19.472
+   ],
+   [
+    "her",
+    19.497,
+    19.572
+   ],
+   [
+    "heart",
+    19.622,
+    19.82
+   ],
+   [
+    "puffed",
+    19.922,
+    20.147
+   ],
+   [
+    "out",
+    20.197,
+    20.372
+   ],
+   [
+    "like",
+    20.397,
+    20.522
+   ],
+   [
+    "a",
+    20.547,
+    20.572
+   ],
+   [
+    "balloon.",
+    20.622,
+    21.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s212_008": {
+  "start": 21.405,
+  "end": 23.655,
+  "onsets": [],
+  "text": "Doctors call it broken heart syndrome.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Doctors",
+    21.472,
+    21.92
+   ],
+   [
+    "call",
+    21.972,
+    22.172
+   ],
+   [
+    "it",
+    22.197,
+    22.247
+   ],
+   [
+    "broken",
+    22.297,
+    22.647
+   ],
+   [
+    "heart",
+    22.697,
+    22.947
+   ],
+   [
+    "syndrome.",
+    23.022,
+    23.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s212_009": {
+  "start": 23.655,
+  "end": 26.8,
+  "onsets": [],
+  "text": "Her heart healed in a month. Oh, and she was the bride.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    23.722,
+    23.797
+   ],
+   [
+    "heart",
+    23.847,
+    24.097
+   ],
+   [
+    "healed",
+    24.172,
+    24.522
+   ],
+   [
+    "in",
+    24.547,
+    24.597
+   ],
+   [
+    "a",
+    24.597,
+    24.722
+   ],
+   [
+    "month.",
+    24.722,
+    24.99
+   ],
+   [
+    "Oh,",
+    25.397,
+    25.672
+   ],
+   [
+    "and",
+    25.772,
+    25.847
+   ],
+   [
+    "she",
+    25.897,
+    25.972
+   ],
+   [
+    "was",
+    26.022,
+    26.147
+   ],
+   [
+    "the",
+    26.147,
+    26.197
+   ],
+   [
+    "bride.",
+    26.247,
+    26.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
