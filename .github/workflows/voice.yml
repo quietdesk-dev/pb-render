@@ -10,6 +10,7 @@ on:
       mode: { description: "auto (recipe: batch 300 when <= 510 phonemes) | plain | b300", required: false, default: auto }
       sections: { description: "kv3 sections (blank = one whole-script take)", required: false, default: "" }
       tag: { description: "artifact tag", required: false, default: v }
+      words: { description: "exact (model copy with the duration output) | off (the official file as is; words by v3words.py)", required: false, default: exact }
       probe: { description: "dev only: 1 = list the model graph instead of voicing", required: false, default: "" }
 permissions:
   contents: read
@@ -57,6 +58,14 @@ jobs:
           set -euo pipefail
           pip install -q kokoro-onnx==0.6.1 onnxruntime==1.32.0 numpy==2.5.5 soundfile==0.14.0 phonemizer==3.6.0 espeakng-loader==0.2.4
           pip list 2>/dev/null | grep -iE "kokoro|onnxruntime|numpy|soundfile|phonemizer|espeak"
+      - name: Model copy with the duration output (add_dur.py; nothing else changes)
+        if: inputs.words != 'off'
+        run: |
+          set -euo pipefail
+          pip install -q onnx
+          mkdir -p ~/kokoro-dur
+          python -X utf8 -I voice/add_dur.py ~/kokoro/kokoro-v1.0.onnx ~/kokoro-dur/kokoro-v1.0.onnx
+          ln -sf ~/kokoro/voices-v1.0.bin ~/kokoro-dur/voices-v1.0.bin
       - name: Probe graph (dev)
         if: inputs.probe != ''
         run: |
@@ -72,7 +81,8 @@ jobs:
             case "$s" in *[!A-Za-z0-9._-]*|"") echo "::error::bad stub name $s"; fail=1; continue;; esac
             [ -f "v3/$s/audio/lines.json" ] || { echo "::error::missing v3/$s/audio/lines.json"; fail=1; continue; }
             mkdir -p "out/$s/audio"; cp "v3/$s/audio/lines.json" "out/$s/audio/"
-            python -X utf8 -I voice/kv3cloud.py ~/kokoro "out/$s" "$MODE" "$SECTIONS" 2>&1 | tee "out/$s/voice.log"
+            M=~/kokoro-dur; [ "${{ inputs.words }}" = off ] && M=~/kokoro
+            python -X utf8 -I voice/kv3cloud.py "$M" "out/$s" "$MODE" "$SECTIONS" 2>&1 | tee "out/$s/voice.log"
             rc=${PIPESTATUS[0]}
             [ "$rc" = 0 ] || { echo "::error::$s failed ($rc)"; fail=1; }
             { echo "### $s"; echo '```'; tail -1 "out/$s/voice.log"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

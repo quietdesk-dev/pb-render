@@ -58,6 +58,71 @@ def create(self, text, voice, speed=1.0, lang="en-us", is_phonemes=False, trim=T
 
 Kokoro._prepare, Kokoro.create = _prepare, create
 
+# --- exact word times: the models dir may hold add_dur.py's copy (an extra "duration" output, no other change). kokoro-onnx then
+# would switch to its timed path (pauses topped up after every mark = a DIFFERENT take), so it is kept on the no-timings path
+# (has_timings False, exactly kv3's audio) and the durations are read beside it, batch by batch, like kokoro-onnx 0.6.1 _create_batch.
+from kokoro_onnx.sliding import token_edges, timings as mk_timings
+from kokoro_onnx.trim import trim as trim_audio
+_setup = Kokoro._setup
+
+
+def setup(self, session, *a, **k):
+    _setup(self, session, *a, **k)
+    self.dur_out = "duration" in {o.name for o in session.get_outputs()}
+    self.has_timings = False
+    self._dur, self._bat = None, []
+    if self.dur_out:
+        run = session.run
+
+        def run_dur(names, inputs, *x):
+            out = run(names, inputs, *x)
+            self._dur = np.asarray(out[1]).ravel().astype(np.int64)
+            return out
+        session.run = run_dur
+
+
+def create_batch(self, phonemes, voice, speed, trim, pause=0.0):
+    """= kokoro-onnx 0.6.1 Kokoro._create_batch line for line (same audio); the edges come from the extra output and are kept aside."""
+    tokens = self.tokenizer.tokenize(phonemes)
+    if not tokens:
+        raise ValueError(f"No phonemes of {phonemes!r} are in the model vocabulary")
+    self._dur = None
+    audio, _ = self._infer(tokens, self._style_for(voice, len(tokens)), speed)
+    edges = None
+    if self.dur_out:
+        if self._dur is None or len(self._dur) != len(tokens) + 2:
+            raise RuntimeError(f"duration output: {None if self._dur is None else len(self._dur)} values for {len(tokens)} tokens")
+        edges = token_edges(self._dur, len(audio))[1:]
+    if trim:
+        trimmed, (head, _) = trim_audio(audio)
+        audio = trimmed
+        if edges is not None:
+            edges = np.clip(edges - head, 0, len(audio))
+        if pause:
+            audio = np.concatenate([audio, np.zeros(int(pause * SR), dtype=audio.dtype)])
+    self._bat.append((phonemes, edges, len(audio)))
+    return audio, None
+
+
+Kokoro._setup, Kokoro._create_batch = setup, create_batch
+_ct = Kokoro.create_timed
+
+
+def create_timed(self, text, *a, **k):   # kokoro-onnx's own create_timed (no timings -> no pause top-up = kv3's take), then the
+    self._bat = []                        # timings joined like its _create_batches does: phonemes paired with edges + offset
+    audio, sr, _ = _ct(self, text, *a, **k)
+    spoken, offset = [], 0
+    for ph, edges, n in self._bat:
+        if edges is not None:
+            spoken += mk_timings(self.tokenizer.known(ph), edges + offset, sr)
+        offset += n
+    if offset != len(audio):
+        raise RuntimeError(f"batches add up to {offset} samples, the take has {len(audio)}")
+    return audio, sr, spoken
+
+
+Kokoro.create_timed = create_timed
+
 old_argv, old_cwd = sys.argv, os.getcwd()
 sys.argv = ["kv3.py", str(STUB), VOICE, SPEED, SECS]
 os.chdir(MODELS)
@@ -65,7 +130,7 @@ runpy.run_path(str(HERE / "kv3.py"), run_name="__main__")
 os.chdir(old_cwd); sys.argv = old_argv
 
 k = CALLS[0]["k"]
-print(f"model outputs {[o.name for o in k.sess.get_outputs()]} | has_timings {k.has_timings}")
+print(f"model outputs {[o.name for o in k.sess.get_outputs()]} | duration output {k.dur_out}")
 tlp = AUD / "timeline.json"
 tl = json.load(open(tlp, encoding="utf-8"))
 json.dump(tl, open(AUD / "timeline.kv3-estimate.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
@@ -126,7 +191,7 @@ def map_words(tokens, pws):
 # --- words per line from the section takes (kv3 lays sections out at pos += len/SR + GAP)
 ids_sorted = [m["id"] for m in LINES]
 words_by_id, exact_all, pos = {}, True, 0.0
-if k.has_timings:
+if k.dur_out:
     for sec in SECS.split(","):
         a_, b_ = (int(x) for x in sec.split("-")) if "-" in sec else (int(sec), int(sec))
         L = LINES[a_ - 1:b_]
@@ -184,8 +249,8 @@ last = max(v["end"] for v in tl.values())
 take_s = sf.info(str(AUD / "_take.wav")).duration if (AUD / "_take.wav").exists() else last
 nw = len(full.split()); wps = nw / take_s
 info = {"stub": STUB.name, "mode": MODE, "phonemes": NPH, "batches": [c["batches"] for c in CALLS if c.get("used")],
-        "take_s": round(take_s, 3), "words": nw, "words_per_s": round(wps, 2), "has_timings": k.has_timings,
-        "words_exact": bool(k.has_timings and exact_all), "max_line_start_shift_vs_kv3_s": round(shift, 3), "problems": problems}
+        "take_s": round(take_s, 3), "words": nw, "words_per_s": round(wps, 2), "duration_output": k.dur_out,
+        "words_exact": bool(k.dur_out and exact_all), "max_line_start_shift_vs_kv3_s": round(shift, 3), "problems": problems}
 if not 2.8 <= wps <= 3.8:
     problems.append(f"{wps:.2f} words/s is outside 2.8-3.8 (the rushed one-batch take was 4.1)")
 json.dump(info, open(AUD / "voice-info.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
