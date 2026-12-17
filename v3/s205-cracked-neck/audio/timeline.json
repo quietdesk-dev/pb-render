@@ -1,0 +1,597 @@
+{
+ "s205_001": {
+  "start": 0.0,
+  "end": 3.575,
+  "onsets": [],
+  "text": "This guy cracked his neck and ended up in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "cracked",
+    0.576,
+    0.851
+   ],
+   [
+    "his",
+    0.876,
+    1.001
+   ],
+   [
+    "neck",
+    1.076,
+    1.326
+   ],
+   [
+    "and",
+    1.351,
+    1.426
+   ],
+   [
+    "ended",
+    1.476,
+    1.726
+   ],
+   [
+    "up",
+    1.801,
+    1.876
+   ],
+   [
+    "in",
+    1.901,
+    1.976
+   ],
+   [
+    "the",
+    1.976,
+    2.026
+   ],
+   [
+    "hospital.",
+    2.076,
+    2.58
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s205_002": {
+  "start": 3.575,
+  "end": 6.985,
+  "onsets": [],
+  "text": "In traffic, he twists his stiff neck hard until it pops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    3.901,
+    3.976
+   ],
+   [
+    "traffic,",
+    4.026,
+    4.526
+   ],
+   [
+    "he",
+    4.601,
+    4.676
+   ],
+   [
+    "twists",
+    4.751,
+    5.076
+   ],
+   [
+    "his",
+    5.101,
+    5.201
+   ],
+   [
+    "stiff",
+    5.251,
+    5.476
+   ],
+   [
+    "neck",
+    5.526,
+    5.701
+   ],
+   [
+    "hard",
+    5.776,
+    6.051
+   ],
+   [
+    "until",
+    6.076,
+    6.326
+   ],
+   [
+    "it",
+    6.351,
+    6.401
+   ],
+   [
+    "pops.",
+    6.451,
+    6.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s205_003": {
+  "start": 6.985,
+  "end": 11.665,
+  "onsets": [],
+  "text": "The twist tears a tiny artery to his brain, and a clot starts to grow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.351,
+    7.401
+   ],
+   [
+    "twist",
+    7.451,
+    7.71
+   ],
+   [
+    "tears",
+    7.826,
+    8.151
+   ],
+   [
+    "a",
+    8.201,
+    8.251
+   ],
+   [
+    "tiny",
+    8.326,
+    8.726
+   ],
+   [
+    "artery",
+    8.801,
+    9.151
+   ],
+   [
+    "to",
+    9.201,
+    9.276
+   ],
+   [
+    "his",
+    9.301,
+    9.426
+   ],
+   [
+    "brain,",
+    9.501,
+    9.876
+   ],
+   [
+    "and",
+    9.926,
+    10.001
+   ],
+   [
+    "a",
+    10.026,
+    10.051
+   ],
+   [
+    "clot",
+    10.126,
+    10.426
+   ],
+   [
+    "starts",
+    10.476,
+    10.77
+   ],
+   [
+    "to",
+    10.826,
+    10.901
+   ],
+   [
+    "grow.",
+    10.951,
+    11.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s205_004": {
+  "start": 11.665,
+  "end": 14.755,
+  "onsets": [],
+  "text": "Ten minutes later at home, his left side goes numb.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Ten",
+    11.726,
+    11.901
+   ],
+   [
+    "minutes",
+    11.926,
+    12.201
+   ],
+   [
+    "later",
+    12.251,
+    12.476
+   ],
+   [
+    "at",
+    12.501,
+    12.551
+   ],
+   [
+    "home,",
+    12.601,
+    12.926
+   ],
+   [
+    "his",
+    13.001,
+    13.126
+   ],
+   [
+    "left",
+    13.176,
+    13.401
+   ],
+   [
+    "side",
+    13.476,
+    13.801
+   ],
+   [
+    "goes",
+    13.851,
+    14.051
+   ],
+   [
+    "numb.",
+    14.101,
+    14.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s205_005": {
+  "start": 14.755,
+  "end": 18.105,
+  "onsets": [],
+  "text": "He tries to stand, but falls sideways into the wall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.055,
+    15.13
+   ],
+   [
+    "tries",
+    15.18,
+    15.455
+   ],
+   [
+    "to",
+    15.505,
+    15.555
+   ],
+   [
+    "stand,",
+    15.605,
+    15.955
+   ],
+   [
+    "but",
+    16.005,
+    16.105
+   ],
+   [
+    "falls",
+    16.18,
+    16.505
+   ],
+   [
+    "sideways",
+    16.605,
+    17.13
+   ],
+   [
+    "into",
+    17.155,
+    17.305
+   ],
+   [
+    "the",
+    17.355,
+    17.43
+   ],
+   [
+    "wall.",
+    17.505,
+    17.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s205_006": {
+  "start": 18.105,
+  "end": 20.855,
+  "onsets": [],
+  "text": "He yells for help, but his words come out slurred.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    18.18,
+    18.255
+   ],
+   [
+    "yells",
+    18.33,
+    18.655
+   ],
+   [
+    "for",
+    18.705,
+    18.805
+   ],
+   [
+    "help,",
+    18.855,
+    19.06
+   ],
+   [
+    "but",
+    19.155,
+    19.255
+   ],
+   [
+    "his",
+    19.28,
+    19.405
+   ],
+   [
+    "words",
+    19.48,
+    19.78
+   ],
+   [
+    "come",
+    19.83,
+    20.005
+   ],
+   [
+    "out",
+    20.03,
+    20.23
+   ],
+   [
+    "slurred.",
+    20.305,
+    20.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s205_007": {
+  "start": 20.855,
+  "end": 24.705,
+  "onsets": [],
+  "text": "In the ER, the scan finds the clot. He's having a stroke.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    21.205,
+    21.305
+   ],
+   [
+    "the",
+    21.305,
+    21.355
+   ],
+   [
+    "ER,",
+    21.705,
+    21.955
+   ],
+   [
+    "the",
+    22.08,
+    22.13
+   ],
+   [
+    "scan",
+    22.205,
+    22.555
+   ],
+   [
+    "finds",
+    22.63,
+    22.905
+   ],
+   [
+    "the",
+    22.93,
+    22.98
+   ],
+   [
+    "clot.",
+    23.03,
+    23.31
+   ],
+   [
+    "He's",
+    23.63,
+    23.755
+   ],
+   [
+    "having",
+    23.805,
+    24.055
+   ],
+   [
+    "a",
+    24.055,
+    24.18
+   ],
+   [
+    "stroke.",
+    24.18,
+    24.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s205_008": {
+  "start": 24.705,
+  "end": 28.56,
+  "onsets": [],
+  "text": "His neck was a little stiff. He twisted it like a stuck pickle jar.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    24.955,
+    25.105
+   ],
+   [
+    "neck",
+    25.18,
+    25.38
+   ],
+   [
+    "was",
+    25.43,
+    25.555
+   ],
+   [
+    "a",
+    25.555,
+    25.655
+   ],
+   [
+    "little",
+    25.655,
+    25.855
+   ],
+   [
+    "stiff.",
+    25.93,
+    26.28
+   ],
+   [
+    "He",
+    26.555,
+    26.63
+   ],
+   [
+    "twisted",
+    26.68,
+    27.03
+   ],
+   [
+    "it",
+    27.08,
+    27.18
+   ],
+   [
+    "like",
+    27.23,
+    27.355
+   ],
+   [
+    "a",
+    27.355,
+    27.48
+   ],
+   [
+    "stuck",
+    27.48,
+    27.64
+   ],
+   [
+    "pickle",
+    27.755,
+    28.005
+   ],
+   [
+    "jar.",
+    28.055,
+    28.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
