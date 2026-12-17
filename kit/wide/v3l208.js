@@ -20,13 +20,15 @@ export default function spec() {
   const sPh = 1.5 * pm.r / 236, phX = pm.hx + 0.75 * pm.r, phY = pm.hy + 0.82 * pm.r;
   const sleeper = (t0, ex) => ({ ...X.who('me', pm, [[t0 - 3, 'sleepHead', { at: 0, ...(ex || {}) }]], { clipBelow: clipL }), front: true });
   const underCheek = (scr) => (g, tl, v, t) => { B8.cable208(g, phX + 0.2 * pm.r, phY + 0.1 * pm.r, phX + 5 * pm.r, phY + 1.2 * pm.r, sPh * 2, 40); B8.phone208(g, phX, phY, sPh, t, { rot: 1.35, flat: 0.55, screen: scr(t) }); };
+  // frame 0 moves: the phone under his cheek keeps buzzing (notifications), light rings pulse out from it
+  const buzzRings = (g, tl, v, t) => { g.save(); g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const q = (t * 1.6 + i / 3) % 1; g.strokeStyle = `rgba(150,200,255,${0.85 * (1 - q)})`; g.lineWidth = 0.12 * pm.r; g.beginPath(); g.arc(phX, phY, (0.5 + 2.2 * q) * pm.r, -1.2, 1.4); g.stroke(); } g.restore(); glow(g, phX, phY, 2.6 * pm.r, 'rgba(140,170,255,0.8)', 0.45 + 0.35 * sin(t * 18)); };
   X.shot(BL, 0, tA, { label: '1 asleep on his phone', cam: X.KC(0, [[0, pm.hx + 0.7 * pm.r, pm.hy + 0.75 * pm.r, zL * 0.97], [tA, pm.hx + 0.6 * pm.r, pm.hy + 0.7 * pm.r, zL * 1.06]]),
-    people: [sleeper(0)], fore: [layer(BL, 'blanket'), underCheek(() => 1)] });
+    people: [sleeper(0)], fore: [layer(BL, 'blanket'), buzzRings, underCheek((t) => 0.75 + 0.25 * sin(t * 18))] });
   X.key(0, tA, 'phone', () => [phX - 1.1 * pm.r, phY - 0.6 * pm.r, phX + 1.1 * pm.r, phY + 0.6 * pm.r]);
   // ---------- 2. "and almost died. Here's why.": the ER at night, him pale in the bed, the monitor racing; push in ----------
   const E = 'er2_a_night', pe = X.place(E, 'head', WHO, 'bedHead', { exAt: [[0, 'asleep']] }, 0.25, 1), zE = X.headZ(pe, 380), mon = pt(E, 'monitor');
   X.whip(tA, { zoom: 0.14 });
-  X.shot(E, tA, tL2, { label: '2 almost died (ER), here is why', so: { race: 1 }, cam: X.KC(tA, [[tA, pe.hx - 1.2 * pe.r, pe.hy - 0.4 * pe.r, X.headZ(pe, 330)], [tWhy - 0.2, pe.hx - 1.0 * pe.r, pe.hy - 0.3 * pe.r, X.headZ(pe, 350)], [tL2, pe.hx - 0.3 * pe.r, pe.hy, X.headZ(pe, 450)]]),
+  X.shot(E, tA, tL2, { label: '2 almost died (ER), here is why', so: { race: 1 }, cam: X.KC(tA, [[tA, pe.hx - 1.0 * pe.r, pe.hy - 0.1 * pe.r, X.headZ(pe, 360)], [tWhy - 0.2, pe.hx - 1.0 * pe.r, pe.hy - 0.3 * pe.r, X.headZ(pe, 350)], [tL2, pe.hx - 0.3 * pe.r, pe.hy, X.headZ(pe, 450)]]),
     people: [{ ...X.who('me', pe, [[tA - 2, 'bedHead', { exAt: [[0, 'asleep']] }]], { clipBelow: pe.hy + pe.r * 0.95 }), front: true }], fore: [layer(E, 'blanket'), layer(E, 'rails')] });
   // ---------- 3. [board] 1 a.m.: the phone over his face, the feed slows, the thumb slips, the phone tips ----------
   X.whip(tL2, { dx: -150 });
@@ -68,20 +70,19 @@ export default function spec() {
     people: [sleeper(tAnd6)], fore: [layer(BL, 'blanket'), smokeAt(() => 1, 9)] });
   // ---------- 12. the smoke alarm goes off: the roommate's room, red strobe, he jolts up (HARD cut) ----------
   const A = 'bed_adult_a_dark', seatA = X.proj(A, [-0.3, 0.54, -1.08]), RO = { seated: 1, ex: 'shocked' }, pr = X.place(A, seatA, MATE, 'recoil', { ...RO, at: 0.15 }, 0.25, 1, { by: 'hip' }), zA = X.headZ(pr, 400), chA = pt(A, 'chestTop'), alA = [pr.hx + 1.3 * pr.r, pr.hy - 3.2 * pr.r, 1000 * pr.r / 260];
-  X.shot(A, tAl, tKick, { label: '12 the smoke alarm, the roommate jolts', so: { strobe: tAl }, cam: X.KC(tAl, [[tAl, pr.hx + 0.1 * pr.r, pr.hy - 0.6 * pr.r, zA * 0.86], [tKick, pr.hx + 0.1 * pr.r, pr.hy - 0.5 * pr.r, zA * 0.92]]),
+  X.shot(A, tAl, tKick, { label: '12 the smoke alarm, the roommate jolts', so: { strobe: tAl }, cam: X.KC(tAl, [[tAl, pr.hx + 0.2 * pr.r, pr.hy - 0.2 * pr.r, X.headZ(pr, 380)], [tKick, pr.hx + 0.2 * pr.r, pr.hy - 0.1 * pr.r, X.headZ(pr, 410)]]),
     people: [X.who('mate', pr, [[tAl - 0.15, 'recoil', { ...RO, at: 0.15 }]], { clipBelow: chA[1] })], fore: [layer(A, 'mid')] });
   X.key(tAl, tKick, 'alarm', () => [alA[0] - 110 * alA[2] / 1000, alA[1] - 40 * alA[2] / 1000, alA[0] + 110 * alA[2] / 1000, alA[1] + 40 * alA[2] / 1000]);
-  X.shake(tAl + 0.05, 10);
   // ---------- 13. the roommate kicks the door open: the door bursts, light floods in through the smoke ----------
   const rm = X.place(D, 'dadHead', MATE, 'calmWatch', { ex: 'scared' }, 0.25, -1), zD = X.headZ(rm, 320), bang = tKicks + 0.1;
   X.whip(tKick, { dx: 150 });
-  X.shot(D, tKick, tL8, { label: '13 the roommate kicks the door open', so: { dim: tBlack - 2, burst: bang }, cam: X.KC(tKick, [[tKick, rm.hx - 0.4 * rm.r, rm.hy + 180 / X.headZ(rm, 400), X.headZ(rm, 400)], [bang, rm.hx - 0.4 * rm.r, rm.hy + 180 / X.headZ(rm, 410), X.headZ(rm, 410)], [tL8, rm.hx - 0.2 * rm.r, rm.hy + 170 / X.headZ(rm, 440), X.headZ(rm, 440)]]),
+  X.shot(D, tKick, tL8, { label: '13 the roommate kicks the door open', so: { dim: tBlack - 2, burst: bang }, cam: X.KC(tKick, [[tKick, rm.hx - 0.4 * rm.r, rm.hy - 120 / X.headZ(rm, 440), X.headZ(rm, 440)], [bang, rm.hx - 0.4 * rm.r, rm.hy - 120 / X.headZ(rm, 450), X.headZ(rm, 450)], [tL8, rm.hx - 0.2 * rm.r, rm.hy - 110 / X.headZ(rm, 465), X.headZ(rm, 465)]]),
     people: [{ ...X.who('mate', rm, [[tKick - 1, 'calmWatch', { ex: 'scared', ph: 0.3 }]], { clipBelow: ftD }), front: true }], fore: [layer(D, 'foot'), roomSmoke(tKick - 2)] });
   X.shake(bang, 14);
   // ---------- 14. outside, coughing on the sidewalk, smoke out of the house ----------
   const ph = standOn(X, H, 'walk', WHO, 'gag', { at: 0.15 }, 1), zH = X.headZ(ph, 420);
   X.whip(tL8, { dx: -150 });
-  X.shot(H, tL8, tAmb, { label: '14 they crawl out coughing', so: { winGlow: 1, houseSmoke: 1 }, cam: X.KC(tL8, [[tL8, ph.hx + 0.1 * ph.r, ph.hy + 0.3 * ph.r, X.headZ(ph, 440)], [tAmb, ph.hx, ph.hy + 0.25 * ph.r, X.headZ(ph, 465)]]),
+  X.shot(H, tL8, tAmb, { label: '14 they crawl out coughing', so: { winGlow: 1, houseSmoke: 1 }, cam: X.KC(tL8, [[tL8, ph.hx + 0.1 * ph.r, ph.hy - 120 / X.headZ(ph, 440), X.headZ(ph, 440)], [tAmb, ph.hx, ph.hy - 110 / X.headZ(ph, 465), X.headZ(ph, 465)]]),
     people: [X.who('me', ph, [[tL8 - 0.3, 'gag', { at: 0.45 }]])], fore: [(g, tl, v, t) => { const q = (t * 1.7) % 1; g.fillStyle = `rgba(150,140,170,${0.7 * (1 - q)})`; g.beginPath(); g.arc(ph.hx + ph.f * (0.9 + 0.8 * q) * ph.r, ph.hy + 0.3 * ph.r - 0.4 * q * ph.r, (0.18 + 0.3 * q) * ph.r, 0, 7); g.fill(); }] });
   // ---------- 15. the ambulance races down the street, lights flashing ----------
   const Wn = 'street_w_night', amb = (t) => { const k = ss((t - tAmb) / (tL9 - tAmb)); return [lerp(930, 470, k), lerp(1395, 1530, k), lerp(0.18, 0.62, k)]; };
@@ -114,6 +115,8 @@ export default function spec() {
   const seatMark = (p, act, o) => { const Hh = X.jointAt(p, act, 0, o, 'H'); return () => { if (globalThis.SEATS) globalThis.SEATS.push([Hh[0] - 0.8 * p.r, Hh[0] + 0.8 * p.r, Hh[1]]); }; }, smA = seatMark(pr, 'recoil', { ...RO, at: 0.15 });
   regPlate(A, (g, tl, v, so, t) => { smA(); const l = pt(A, 'lamp'); glow(g, l[0], l[1], 280, 'rgba(255,190,110,0.6)', 0.6); if (so.strobe != null) B8.alarm208(g, alA[0], alA[1], alA[2] / 1000, t, true); if (so.strobe != null && (t - so.strobe) % 0.66 < 0.33) { g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = 'rgba(160,20,20,0.35)'; g.fillRect(-2000, -2000, 6000, 6000); g.restore(); } });
   regPlate(Wn); regPlate(C, (g, tl, v, so, t) => glow(g, pc.hx - 3 * pc.r, pc.hy - 4 * pc.r, 8 * pc.r, 'rgba(255,236,190,0.5)', 0.5)); regPlate(Bb);
+  // the colour grade (color_check render 1: S 0.45, colourfulness 64 < 65): the s203 saturate(1.2) over the film picture, before the captions (logged in the build log)
+  X.over.push((g) => { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.filter = 'saturate(1.2)'; g.drawImage(g.canvas, 0, 0); g.restore(); });
   // ---------- captions + sound ----------
   X.caps({ em: ['asleep', 'died', "here's", 'one', 'charging', 'pillow', 'heat', 'three', 'swell', 'smoke', 'black', "doesn't", 'alarm', 'kicks', 'coughing', 'ambulance', 'hospital', 'checked'], yAt: () => 1400 });
   X.sf(0.05, 'beep', -24); X.sf(tA - 0.1, 'whoosh', -12); X.sf(tA + 0.1, 'heartbeat', -14); X.sf(tA + 0.5, 'beep', -18); X.sf(tWhy, 'rewind', -14); X.sf(tL2 - 0.1, 'whoosh', -12);
