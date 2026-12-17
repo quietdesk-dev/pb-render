@@ -17,7 +17,7 @@ const baseP = (t, o) => (o && o.seated ? A.seated(t, { furn: false }) : A.stand(
 // roar: a big laugh. fwd 0 = head thrown back, 1 = doubled over; pound = table pounds per second (fist); ph = phase
 A.roar210 = (t, o = {}) => { const P = baseP(t, o), sh = sin(t * 15 + (o.ph || 0)), k = ss(t / 0.25), fw = o.fwd ?? 0;
   P.lean += lerp(-0.12, 0.42, fw) * k + 0.04 * sh; P.head += lerp(-0.34, 0.1, fw) * k + 0.05 * sh; P.ex = o.ex || 'grin'; P.mouth = (o.mouth ?? 0.7) + 0.25 * abs(sh);
-  const S = shoulderOf(P), pd = o.pound ? max(0, sin(t * 2 * PI * o.pound + (o.ph || 0))) : 0; reach(P, 'F', [S[0] + 42, S[1] + 60 + 34 * pd], 0.5); P.hF = 'fist'; reach(P, 'B', [S[0] + 20, S[1] + 46], 0.6); return P; };
+  const S = shoulderOf(P), pd = o.pound ? max(0, sin(t * 2 * PI * o.pound + (o.ph || 0))) : 0; reach(P, 'F', [S[0] + 42, S[1] + 60 + 34 * pd], 0.5); P.hF = 'fist'; P.aB = [0.3 + 0.04 * sh, 1.15, 0]; return P; };
 // a dad's joke: talks (mouth) then cracks himself up at o.at
 A.joke210 = (t, o = {}) => { if (t >= (o.at ?? 1)) return A.roar210(t - o.at, { ...o, fwd: 0.5, pound: 2, ph: 1 }); const P = baseP(t, o), S = shoulderOf(P); P.mouth = 0.25 + 0.25 * abs(sin(t * 11)); P.ex = 'sly'; P.head = 0.05 * sin(t * 3);
   reach(P, 'F', [S[0] + 40 + 8 * sin(t * 4), S[1] + 30], 1.2); P.hF = 'open'; return P; };
@@ -32,10 +32,10 @@ A.roll210 = (t, o = {}) => { const P = A.stand(t), k = ss((t - (o.at ?? 0.3)) / 
   P.ex = 'neutral'; P.lookUp = 3.6 * k; P.lookCam = 1; P.mouth = 0.22 + 0.2 * k; reach(P, 'F', [S[0] + 10, S[1] + 72], 0.2); reach(P, 'B', [S[0] + 4, S[1] + 70], 0.2); return P; };
 // face-first: limp from o.roll, drops at o.at (sinks + pitches forward), lies face-down; o.slide = slides off the stool, down below the table
 A.plant210 = (t, o = {}) => { const P = A.stand(t), k = ss((t - o.at) / 0.32), bo = bump(t, o.at + 0.3, o.at + 0.5), sl = o.slide != null ? ss((t - o.slide) / 0.6) : 0, S = shoulderOf(P);
-  P.lean += lerp(-0.1, 0.3, k) - 0.05 * bo; P.head += lerp(-0.2, 0.7, k); P.ry += 115 * k - 10 * bo + 70 * sl; legTo(P, 'F', [16, -2]); legTo(P, 'B', [-12, -2]); P.ex = 'asleep'; P.mouth = 0.15; P.lookUp = 0;
-  reach(P, 'F', [S[0] + 30, S[1] + 70], 0.2); reach(P, 'B', [S[0] + 20, S[1] + 74], 0.2); return P; };
+  P.lean += lerp(-0.1, 0.3, k) - 0.05 * bo - 0.9 * sl; P.head += lerp(-0.2, 0.7, k) - 0.9 * sl; P.ry += 85 * k - 10 * bo + 60 * sl; legTo(P, 'F', [24, -2]); legTo(P, 'B', [14, -2]); P.ex = 'asleep'; P.mouth = 0.15; P.lookUp = 0;
+  P.aF = [0.35 + 0.5 * sl, 0.55, 0]; P.aB = [0.25 + 0.5 * sl, 0.5, 0]; return P; };
 // the buddy: sips through the straw, then the snort at o.at (the head jerks back, the cheeks puff)
-A.snort210 = (t, o = {}) => { const at = o.at ?? 1, P = A.drink(min(t, at), { prop: 'cup' }); if (t > at) { const j = bump(t, at, at + 0.28); P.head -= 0.28 * j; P.lean += 0.12 * ss((t - at - 0.15) / 0.3); P.ex = 'pain'; P.puff = t - at < 0.3 ? 1 : 0; } return P; };
+A.snort210 = (t, o = {}) => { const at = o.at ?? 1, P = A.roar210(t, { fwd: 0.15, ph: 4, mouth: t < at ? 0.1 : 0.5 }); if (t < at) { P.puff = 1; P.ex = 'happy'; } if (t > at) { const j = bump(t, at, at + 0.28); P.head -= 0.28 * j; P.lean += 0.12 * ss((t - at - 0.15) / 0.3); P.ex = 'pain'; P.puff = t - at < 0.3 ? 1 : 0; } return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur;
   // ---------- cuts on words ----------
@@ -62,11 +62,11 @@ export default function spec() {
   X.shot(CV, tCar, tSip, { label: '3 at a diner (car POV)', so: { pov: true, diner: tCar }, cam: X.KC(tCar, [[tCar, 810, 1560, 0.74], [tSip, 810, 1500, 0.84]]), fore: [layer(CV, 'dash'), carPovHands(CV, { t0: tCar })] });
   X.key(tCar, tSip, 'diner', () => [340, 380, 1280, 1170]);
   // ---------- 4. "his buddy snorts": the buddy sips through the straw, the snort jerk, soda at the nose; push into his nose ----------
-  const SN = { at: tSn - (tSip - 0.75) }, nose = (t) => { const H = X.jointAt(bud, 'snort210', t - (tSip - 0.75), SN, 'Hd'); return [H[0] + bud.f * 0.28 * bud.r, H[1] + 0.17 * bud.r]; };
+  const SN = { at: tSn - (tSip - 0.75) }, nose = (t) => { const H = X.jointAt(bud, 'snort210', t - (tSip - 0.75), SN, 'Hd'); return [H[0], H[1] + 0.2 * bud.r]; };
   X.whip(tSip, { dx: -150 });
   X.shot(DN, tSip, tB0, { label: '4 his buddy snorts (diner)', cam: X.KC(tSip, [[tSip, 1300, bud.hy + 0.7 * bud.r, 1.62], [tSn + 0.05, 1300, bud.hy + 0.6 * bud.r, 1.66], [tB0, nose(tB0)[0], nose(tB0)[1], 1.95]]),
-    people: [{ ...X.who('bud', bud, [[tSip - 0.75, 'snort210', SN]], { ...cut, z: 3 }), yaw: 0.9 }],
-    fore: [layer(DN, 'mid'), (g, tl, v, t) => { if (t > tSn) { const n = nose(t); B.spray210(g, n[0], n[1], 1.7 * bud.r, t, ss((t - tSn) / 0.12)); } }] });
+    people: [X.who('bud', bud, [[tSip - 0.75, 'snort210', SN]], { ...cut, z: 3 })],
+    fore: [layer(DN, 'mid'), (g, tl, v, t) => { if (t > tSn) { const n = nose(t); B.spray210(g, n[0], n[1], 1.2 * bud.r, t, ss((t - tSn) / 0.12)); } }] });
   // ---------- 5. [board] "soda out his nose": inside his head, the soda flips up the back of the throat and out of the nostrils ----------
   X.portal({ t0: tB0 - 0.3, t1: tB0, at: (t) => X.scr(t, nose(t)), fn: (t) => X.pic(B.sinusBoard, t - (tB0 - 0.3), { skin: '#8D5A3B' }) });
   X.board(B.sinusBoard, tB0, tD6, { tl0: tB0 - 0.3, label: '5 board: soda out his nose', bg: '#123A4A', o: { skin: '#8D5A3B' }, cam: X.KC(tB0, [[tB0, 540, 960, 1.0], [tD6, 520, 940, 1.08]], false) });
@@ -96,7 +96,7 @@ export default function spec() {
   const stack = (front) => (g, tl, v, t) => { const sq = ss((t - tLand + 0.05) / 0.12), sp = t > tLand - 0.05 ? cl((t - tLand + 0.05) / 0.7) : 0; if (front) B.pancakes210(g, stX, tbl - 6, sS, t, sq, sp); else B.pancakes210(g, stX, tbl - 6, sS, t, 0, 0); };
   X.shot(DN, tFall, tChat, { label: '11 falls face-first into his pancakes (diner)', cam: X.KC(tFall, [[tFall, 1010, 1640, 1.02], [tLand, 1010, 1640, 1.05], [tChat, 1015, 1665, 1.12]]),
     people: [...buddyOnly(tFall, { fwd: 0.5 }), { ...X.who('hero', hP, [[tFall - 0.3, 'plant210', PO]], { ...cut, z: 3 }), front: true }], fore: [layer(DN, 'mid')] });
-  X.tops(tFall, tChat, [(g, a, b, t) => stack(true)(g, null, null, t)]); X.tops(tD13, tFloor, [(g, a, b, t) => stack(true)(g, null, null, t)]);
+  X.tops(tFall, tChat, [(g, a, b, t) => stack(true)(g, null, null, t)]);
   X.shake(tLand, 16); X.key(tFall, tChat, 'pancakes', () => [stX - 230 * sS / 2.1, tbl - 330, stX + 230 * sS / 2.1, tbl + 20]);
   // ---------- 12. [board] "His friends think he's joking and laugh": the group chat ----------
   X.whip(tChat, { dx: 150 });
@@ -105,7 +105,7 @@ export default function spec() {
   const SL = { ...PO, slide: PO.at + (tD13 + 0.35 - tFall) };
   X.whip(tD13, { dx: -150 });
   X.shot(DN, tD13, tFloor, { label: '13 they laugh even harder, he slides off', cam: X.KC(tD13, [[tD13, 815, 1480, 0.86], [tFloor, 815, 1490, 0.89]]),
-    people: [...friends(tD13, { pound: 1, fwd: 0.7 }), { ...X.who('hero', hP, [[tFall - 0.3, 'plant210', SL]], { ...cut, z: 3 }), front: true }], fore: [layer(DN, 'mid')] });
+    people: [...friends(tD13, { pound: 1, fwd: 0.7 }), X.who('hero', hP, [[tFall - 0.3, 'plant210', SL]], { ...cut, z: 3 })], fore: [layer(DN, 'mid'), stack(true)] });
   // ---------- 14. [board, a diner insert] "He hits his head on the floor,": BONK on the checker floor ----------
   X.whip(tFloor, { dy: 160 });
   X.board(B.floor210, tFloor, tAmb, { label: '14 board (diner floor insert): he hits his head on the floor', bg: '#1E1E26', cam: X.KC(tFloor, [[tFloor, 540, 960, 1.0], [tAmb, 540, 1000, 1.05]], false) });

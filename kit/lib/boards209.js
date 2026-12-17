@@ -138,13 +138,13 @@ export function surg209(g, u, o = {}) { const trace = ss((u - 0.05) / 0.85), lif
   vig(g, 0.45); grain(g, u); }
 export function gag209(g, u, o = {}) { const un = ss(u / 0.25);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#5FC8E0'], [1, '#2A6AB8']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 900, 800, 'rgba(255,250,220,0.9)', 0.5);
-  const x0 = 300, y0 = 120, x1 = 780, y1 = 1800, w = 300, { a } = bigCalf(g, x0, y0, x1, y1, w);
+  const x0 = 470, y0 = 60, x1 = 610, y1 = 1880, w = 330, { a } = bigCalf(g, x0, y0, x1, y1, w);
   // a stitched gauze patch on the upper calf (where the dead skin was cut out)
-  const P = onCalf(x0, y0, a, 560); g.save(); g.translate(P[0], P[1]); g.rotate(a - PI / 2); g.fillStyle = '#FAF8F2'; g.strokeStyle = INK; g.lineWidth = 7; rr(g, -210, -150, 420, 300, 40); g.fill(); g.stroke();
+  const P = onCalf(x0, y0, a, 360); g.save(); g.translate(P[0], P[1]); g.rotate(a - PI / 2); g.fillStyle = '#FAF8F2'; g.strokeStyle = INK; g.lineWidth = 7; rr(g, -210, -150, 420, 300, 40); g.fill(); g.stroke();
   g.strokeStyle = 'rgba(160,150,140,0.5)'; g.lineWidth = 3; for (let i = -3; i <= 3; i++) { g.beginPath(); g.moveTo(-200, i * 40); g.lineTo(200, i * 40); g.stroke(); g.beginPath(); g.moveTo(i * 55, -140); g.lineTo(i * 55, 140); g.stroke(); }
   g.fillStyle = '#E8B0A0'; g.globalAlpha = 0.5; g.beginPath(); g.ellipse(0, 0, 120, 80, 0, 0, 7); g.fill(); g.globalAlpha = 1; g.strokeStyle = '#3A3A5A'; g.lineWidth = 6; for (let i = -2; i <= 2; i++) { g.beginPath(); g.moveTo(i * 40, -30); g.lineTo(i * 40 + 12, 30); g.stroke(); } g.restore();
   // the scroll tattoo reading NO REGRETS, big + straight for reading
-  const T = onCalf(x0, y0, a, 1180); g.save(); g.translate(T[0], T[1]); g.rotate(a - PI / 2); tat209(g, 0, 0, 1.55, { text: 1 }); g.restore();
+  const T = onCalf(x0, y0, a, 880); g.save(); g.translate(T[0], T[1]); g.rotate(-0.06); tat209(g, 0, 0, 2.05, { text: 1 }); g.restore();
   // the last turn of the bandage sliding off the bottom
-  if (un < 1) { g.save(); g.globalAlpha = 1 - un; g.fillStyle = '#FAF8F2'; g.strokeStyle = INK; g.lineWidth = 6; g.translate(T[0], T[1] + 400 * un); g.rotate(a - PI / 2); rr(g, -330, -150, 660, 300, 30); g.fill(); g.stroke(); g.restore(); }
+  if (un < 1) { g.save(); g.globalAlpha = 1 - un; g.fillStyle = '#FAF8F2'; g.strokeStyle = INK; g.lineWidth = 6; g.translate(T[0], T[1] + 500 * un); g.rotate(-0.06); rr(g, -400, -190, 800, 380, 30); g.fill(); g.stroke(); g.restore(); }
   vig(g, 0.4); grain(g, u); }

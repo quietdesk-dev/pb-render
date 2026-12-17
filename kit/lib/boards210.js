@@ -53,8 +53,8 @@ export function bandage210(g, p, tilt = 0) { const r = p.rh; g.save(); g.transla
   g.beginPath(); g.moveTo(-0.97 * r, -0.36 * r); g.quadraticCurveTo(0, -0.56 * r, 0.97 * r, -0.36 * r); g.lineTo(0.98 * r, -0.16 * r); g.quadraticCurveTo(0, -0.34 * r, -0.98 * r, -0.16 * r); g.closePath(); g.fill(); g.stroke();
   g.fillStyle = '#E9A0A0'; g.beginPath(); g.ellipse(0.3 * r, -0.33 * r, 0.1 * r, 0.06 * r, 0, 0, 7); g.fill(); g.restore(); }
 // a soda spray from a nose point (x, y) toward the viewer + down, s = size, k = 0..1 strength
-export function spray210(g, x, y, s, u, k) { if (k <= 0) return; g.save(); for (let i = 0; i < 26; i++) { const q = fr(u * 1.8 + rnd(i)), a = PI * (0.15 + 0.7 * rnd(i + 3)), r = s * (0.2 + 2.2 * q);
-    g.globalAlpha = k * (1 - q); g.fillStyle = i % 4 ? '#B8742E' : '#F6E3B8'; g.beginPath(); g.arc(x + cos(a) * r * 0.9 * (rnd(i + 7) - 0.5) * 2, y + sin(a) * r * 0.5 + q * q * s * 1.2, s * (0.1 + 0.08 * rnd(i)) * (1 + q), 0, 7); g.fill(); }
+export function spray210(g, x, y, s, u, k) { if (k <= 0) return; g.save(); for (let i = 0; i < 44; i++) { const q = fr(u * 1.8 + rnd(i)), a = PI * (0.15 + 0.7 * rnd(i + 3)), r = s * (0.2 + 2.2 * q);
+    g.globalAlpha = k * (1 - q); g.fillStyle = i % 4 ? '#B8742E' : '#F6E3B8'; g.beginPath(); g.arc(x + r * 0.9 * (rnd(i + 7) - 0.5) * 2, y + 0.15 * s + sin(a) * r * 0.6 + q * q * s * 1.4, s * (0.04 + 0.04 * rnd(i)) * (1 + q), 0, 7); g.fill(); }
   g.restore(); }
 // ---------------- 1. sinusBoard: the buddy's head in profile, the soda goes up the nose ----------------
 const SIN_PATH = [[430, 1012], [520, 1016], [588, 1000], [606, 944], [584, 892], [500, 882], [420, 900], [352, 918]];
