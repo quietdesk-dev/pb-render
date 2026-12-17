@@ -1,0 +1,612 @@
+{
+ "s207_001": {
+  "start": 0.0,
+  "end": 3.435,
+  "onsets": [],
+  "text": "This guy got baked by the sun in his car. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "got",
+    0.576,
+    0.776
+   ],
+   [
+    "baked",
+    0.826,
+    1.076
+   ],
+   [
+    "by",
+    1.126,
+    1.251
+   ],
+   [
+    "the",
+    1.276,
+    1.351
+   ],
+   [
+    "sun",
+    1.426,
+    1.626
+   ],
+   [
+    "in",
+    1.651,
+    1.701
+   ],
+   [
+    "his",
+    1.726,
+    1.85
+   ],
+   [
+    "car.",
+    1.901,
+    2.26
+   ],
+   [
+    "Here's",
+    2.476,
+    2.701
+   ],
+   [
+    "what",
+    2.751,
+    2.851
+   ],
+   [
+    "happened.",
+    2.901,
+    3.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s207_002": {
+  "start": 3.435,
+  "end": 7.135,
+  "onsets": [],
+  "text": "After a night shift, he naps in a parking lot, windows up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    3.801,
+    4.026
+   ],
+   [
+    "a",
+    4.051,
+    4.076
+   ],
+   [
+    "night",
+    4.126,
+    4.351
+   ],
+   [
+    "shift,",
+    4.451,
+    4.726
+   ],
+   [
+    "he",
+    4.801,
+    4.901
+   ],
+   [
+    "naps",
+    4.976,
+    5.251
+   ],
+   [
+    "in",
+    5.276,
+    5.326
+   ],
+   [
+    "a",
+    5.351,
+    5.376
+   ],
+   [
+    "parking",
+    5.426,
+    5.776
+   ],
+   [
+    "lot,",
+    5.826,
+    6.076
+   ],
+   [
+    "windows",
+    6.151,
+    6.576
+   ],
+   [
+    "up.",
+    6.626,
+    6.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s207_003": {
+  "start": 7.135,
+  "end": 11.665,
+  "onsets": [],
+  "text": "It's ninety-five degrees outside. Ten minutes later, it's over a hundred inside.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    7.201,
+    7.351
+   ],
+   [
+    "ninety-five",
+    7.426,
+    8.001
+   ],
+   [
+    "degrees",
+    8.051,
+    8.401
+   ],
+   [
+    "outside.",
+    8.476,
+    9.03
+   ],
+   [
+    "Ten",
+    9.376,
+    9.551
+   ],
+   [
+    "minutes",
+    9.576,
+    9.851
+   ],
+   [
+    "later,",
+    9.901,
+    10.201
+   ],
+   [
+    "it's",
+    10.276,
+    10.401
+   ],
+   [
+    "over",
+    10.426,
+    10.626
+   ],
+   [
+    "a",
+    10.676,
+    10.701
+   ],
+   [
+    "hundred",
+    10.751,
+    11.076
+   ],
+   [
+    "inside.",
+    11.126,
+    11.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s207_004": {
+  "start": 11.665,
+  "end": 14.495,
+  "onsets": [],
+  "text": "An hour later, it's over a hundred and thirty.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    11.976,
+    12.026
+   ],
+   [
+    "hour",
+    12.076,
+    12.326
+   ],
+   [
+    "later,",
+    12.376,
+    12.651
+   ],
+   [
+    "it's",
+    12.726,
+    12.851
+   ],
+   [
+    "over",
+    12.876,
+    13.076
+   ],
+   [
+    "a",
+    13.126,
+    13.151
+   ],
+   [
+    "hundred",
+    13.201,
+    13.551
+   ],
+   [
+    "and",
+    13.576,
+    13.651
+   ],
+   [
+    "thirty.",
+    13.726,
+    14.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s207_005": {
+  "start": 14.495,
+  "end": 16.275,
+  "onsets": [],
+  "text": "He's soaked and can't wake up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    14.753,
+    14.878
+   ],
+   [
+    "soaked",
+    14.953,
+    15.228
+   ],
+   [
+    "and",
+    15.253,
+    15.328
+   ],
+   [
+    "can't",
+    15.378,
+    15.603
+   ],
+   [
+    "wake",
+    15.653,
+    15.828
+   ],
+   [
+    "up.",
+    15.878,
+    16.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s207_006": {
+  "start": 16.275,
+  "end": 19.305,
+  "onsets": [],
+  "text": "His body hits a hundred and four degrees. That's heatstroke.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.353,
+    16.478
+   ],
+   [
+    "body",
+    16.528,
+    16.828
+   ],
+   [
+    "hits",
+    16.878,
+    17.053
+   ],
+   [
+    "a",
+    17.078,
+    17.103
+   ],
+   [
+    "hundred",
+    17.153,
+    17.478
+   ],
+   [
+    "and",
+    17.503,
+    17.578
+   ],
+   [
+    "four",
+    17.653,
+    17.803
+   ],
+   [
+    "degrees.",
+    17.853,
+    18.353
+   ],
+   [
+    "That's",
+    18.428,
+    18.653
+   ],
+   [
+    "heatstroke.",
+    18.703,
+    19.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s207_007": {
+  "start": 19.305,
+  "end": 22.835,
+  "onsets": [],
+  "text": "A woman walking her dog spots him and calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    19.628,
+    19.678
+   ],
+   [
+    "woman",
+    19.728,
+    19.978
+   ],
+   [
+    "walking",
+    20.028,
+    20.303
+   ],
+   [
+    "her",
+    20.328,
+    20.428
+   ],
+   [
+    "dog",
+    20.478,
+    20.803
+   ],
+   [
+    "spots",
+    20.853,
+    21.228
+   ],
+   [
+    "him",
+    21.253,
+    21.378
+   ],
+   [
+    "and",
+    21.403,
+    21.478
+   ],
+   [
+    "calls",
+    21.528,
+    21.803
+   ],
+   [
+    "nine-one-one.",
+    21.878,
+    22.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s207_008": {
+  "start": 22.835,
+  "end": 26.465,
+  "onsets": [],
+  "text": "Firefighters smash the glass, and the ER packs him in ice.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Firefighters",
+    22.978,
+    23.653
+   ],
+   [
+    "smash",
+    23.728,
+    24.078
+   ],
+   [
+    "the",
+    24.128,
+    24.178
+   ],
+   [
+    "glass,",
+    24.228,
+    24.578
+   ],
+   [
+    "and",
+    24.628,
+    24.703
+   ],
+   [
+    "the",
+    24.728,
+    24.803
+   ],
+   [
+    "ER",
+    24.878,
+    25.35
+   ],
+   [
+    "packs",
+    25.428,
+    25.678
+   ],
+   [
+    "him",
+    25.703,
+    25.803
+   ],
+   [
+    "in",
+    25.828,
+    25.903
+   ],
+   [
+    "ice.",
+    25.978,
+    26.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s207_009": {
+  "start": 26.465,
+  "end": 30.2,
+  "onsets": [],
+  "text": "His car turned into an oven. This guy came out extra crispy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    26.728,
+    26.85
+   ],
+   [
+    "car",
+    26.903,
+    27.17
+   ],
+   [
+    "turned",
+    27.253,
+    27.528
+   ],
+   [
+    "into",
+    27.553,
+    27.753
+   ],
+   [
+    "an",
+    27.778,
+    27.853
+   ],
+   [
+    "oven.",
+    27.928,
+    28.23
+   ],
+   [
+    "This",
+    28.503,
+    28.653
+   ],
+   [
+    "guy",
+    28.703,
+    28.953
+   ],
+   [
+    "came",
+    29.003,
+    29.153
+   ],
+   [
+    "out",
+    29.178,
+    29.303
+   ],
+   [
+    "extra",
+    29.353,
+    29.65
+   ],
+   [
+    "crispy.",
+    29.703,
+    30.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
