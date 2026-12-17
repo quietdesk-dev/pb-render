@@ -226,6 +226,15 @@ if k.dur_out:
     if one_take:   # re-anchor the line windows on the real word times (kv3's are letter/duration estimates), re-slice the line files
         take, _ = sf.read(AUD / "_take.wav", dtype="float32")
         dur = len(take) / SR
+        FR = SR // 100   # Kokoro gives a sentence's last phoneme the pause after it too ("ER." 0.9 s): end each word at its last
+        rms = np.sqrt((take[: len(take) // FR * FR].reshape(-1, FR) ** 2).mean(1))   # voiced 10 ms frame (-30 dB under the take's
+        loud = rms > np.percentile(rms, 95) * 0.03                                     # loud level) + 30 ms; the audio is only read
+        for ws_ in words_by_id.values():
+            for w in ws_:
+                f0, f1 = int(w[1] * 100), int(w[2] * 100)
+                v = np.nonzero(loud[f0:f1])[0]
+                if f1 - f0 > 10 and len(v):
+                    w[2] = max(w[1] + 0.05, min(w[2], (f0 + v[-1] + 1) / 100 + 0.03))
         for n, lid in enumerate(ids_sorted):
             w = words_by_id[lid]
             prev = words_by_id[ids_sorted[n - 1]][-1][2] if n else None
