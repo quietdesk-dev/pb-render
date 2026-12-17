@@ -1,5 +1,5 @@
 // kit/wide/v3lib.js: shorts v3 (2026-11-24): build a 9:16 Short on the film engine (film.mjs --portrait --v3 --ep p05) without a shot list.
-// tl(folder) loads v3/<folder>/audio/timeline.json -> lines {t0, t1, text, words [[w, t0, t1]]} (words spread by letters inside the line: no ASR on this PC).
+// tl(folder) loads v3/<folder>/audio/timeline.json -> lines {t0, t1, text, words [[w, t0, t1]]} (words from v.words when v3words.py wrote them = pauses measured in _take.wav; else spread by letters inside the line: no ASR on this PC).
 // SC(set, t0, t1, fn) = a scene in ABSOLUTE times: fn returns { people, beats: [[t0, t1, cam, label]], items, fore, so, trans }.
 // P(id, who, x, acts [[tAbs, act, o]], o) = a person (o.xAt(tAbs) walks them; o.f facing). Times stay absolute in specs; converted to scene time here.
 // caps(lines, o) = the burned-in captions overlay (2-3 words per page, white + black stroke, one emphasis color) + the FACE-check boxes.
@@ -9,7 +9,10 @@ export { CAM, FLOOR, IN };
 export async function tl(folder) { const j = await (await fetch(`${globalThis.V3_BASE || ""}/v3/${folder}/audio/timeline.json?v=${Date.now()}`)).json();
   const lines = Object.entries(j).sort((a, b) => a[1].start - b[1].start).map(([id, v]) => { const ws = v.text.split(/\s+/).filter(Boolean), t0 = v.start + 0.04, t1 = v.end - 0.08;
     const wt = ws.map((w) => Math.max(2, w.replace(/[^A-Za-z0-9]/g, '').length) + 1.2), tot = wt.reduce((a, b) => a + b, 0); let c = t0;
-    const words = ws.map((w, i) => { const d = (t1 - t0) * wt[i] / tot, r = [w, c, c + d]; c += d; return r; });
+    let words = ws.map((w, i) => { const d = (t1 - t0) * wt[i] / tot, r = [w, c, c + d]; c += d; return r; });
+    // 2026-11-26 (rules builder B): shorts2d\v3words.py writes v.words = [[w, t0, t1]] with the pauses inside the line measured from _take.wav
+    // (commas no longer pull the next words early). Used only when its tokens are exactly this text's tokens; else (text edited, re-voiced) the letter spread above.
+    if (Array.isArray(v.words) && v.words.length === ws.length && v.words.every((q, i) => q[0] === ws[i] && q[1] >= v.start - 0.05 && q[2] <= v.end + 0.05 && q[1] <= q[2])) words = v.words.map((q) => [q[0], +q[1], +q[2]]);
     return { id, t0: v.start, t1: v.end, text: v.text, words }; });
   return { lines, dur: +(lines.at(-1).t1 + 0.35).toFixed(2) }; }
 // the time of a word in line n (1-based); k = which occurrence
