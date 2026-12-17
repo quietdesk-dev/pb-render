@@ -12,9 +12,9 @@ const WHO = 'guyA', MATE = 'guyB', SKIN = '#5E3B27';
 export default function spec() {
   const { w, L0 } = X, END = X.dur;
   // ---- cuts on words ----
-  const tA = w(1, 'and') - 0.02, tWhy = w(1, "here's"), tL2 = L0(2), tOut = w(2, 'out'), tPh = min(tL2 + 2.49, w(2, 'phone') - 0.1), tSl = w(3, 'slides'), tPil = w(3, 'where') - 0.3;
+  const tA = w(1, 'and') - 0.02, tWhy = w(1, "here's"), tL2 = L0(2), tOut = w(2, 'out'), tPh = min(tL2 + 2.49, w(2, 'phone') - 0.1), tSl = w(3, 'slides'), tPil = tPh + 2.48;   // view_pace r2: the bed_teen_b view @6.2 held one framing 2.1 s -> keep the whole view <= 2.5 s
   const tL4 = L0(4), tBat = w(4, 'the') - 0.02, tSm = w(5, 'starts') - 0.02, tRight = w(5, 'right') - 0.02, tBlack = w(6, 'black') - 0.06, tAnd6 = w(6, 'and') - 0.03;
-  const tAl = w(7, 'the') - 0.06, tKick = w(7, 'and') - 0.03, tKicks = w(7, 'kicks'), tL8 = L0(8), tAmb = w(8, 'and') - 0.03, tL9 = L0(9), tWoke = w(9, 'woke'), tHosp = w(9, 'hospital'), tGag = w(9, 'checked') - 0.06;
+  const tAl = w(7, 'the') - 0.06, tKick = w(7, 'and') - 0.03, tKicks = w(7, 'kicks'), tL8 = L0(8), tAmb = w(8, 'and') - 0.03, tL9 = L0(9), tWoke = w(9, 'woke'), tHosp = w(9, 'hospital'), tGag = tL9 + 2.48;   // view_pace r2: er2_c 2.6 s -> <= 2.5 s (the gag lands 0.16 s before 'Checked')
   // ---------- 1. frame 0: asleep, face on the pillow, the phone glowing under his cheek, the cable (bed_teen_b, the lamp on) ----------
   const BL = 'bed_teen_b', pm = X.place(BL, 'lieHead', WHO, 'sleepHead', {}, 0.25, 1), zL = X.headZ(pm, 420), clipL = pm.hy + pm.r * 0.95;
   const sPh = 1.5 * pm.r / 236, phX = pm.hx + 0.75 * pm.r, phY = pm.hy + 0.82 * pm.r;
