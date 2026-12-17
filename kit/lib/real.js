@@ -135,7 +135,7 @@ export function drawReal(g, J, P, C, t, a) {
   // mouth: closed (a lip line that smiles / frowns), talking (open, teeth + tongue), an O, chewing
   const mo = P.mouth || 0, sm2 = ex[2], cw = P.chew || 0, jw = cw * (0.5 + 0.5 * sin((P.chewT ?? t) * 2 * PI * 2.4)), lip = shade(sk, -0.42), mx = 17.5, my = 17.5 + 1.6 * jw;
   if (C.beard === 'tash' || C.beard === 'goatee') ell(g, 19, 13.6, 5.6, 1.9, -0.05, C.beardCol);
-  if (C.beard === 'goatee') ell(g, 18.5, 23.5, 3.4, 2.8, 0, C.beardCol);
+  if (C.beard === 'goatee') { g.save(); g.globalAlpha = 0.85; poly(g, [[15, 21.5], [22, 21.5], [20.5, 26.5], [18.5, 27.5], [16.5, 26.5]], C.beardCol); g.restore(); }
   if (mo > 0.12) { const w = P.mouthO ? 2.8 : 4.4 + 1.6 * max(0, sm2), h = 1.3 + 5 * mo; g.save(); ell(g, mx, my + h * 0.3, w, h, 0, '#4A1418'); g.clip();
     g.fillStyle = '#FAF7F0'; g.fillRect(mx - w, my + h * 0.3 - h, 2 * w, min(1.8, h * 0.6)); ell(g, mx + 0.5, my + h * 1.2, w * 0.75, h * 0.55, 0, '#D9606A'); g.restore();
     ell(g, mx, my + h * 0.3, w, h, 0); g.lineWidth = 0.9; g.strokeStyle = shade(sk, -0.35); g.stroke(); }
