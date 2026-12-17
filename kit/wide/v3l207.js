@@ -34,9 +34,9 @@ export default function spec() {
   const tL4 = L0(4), tIts4 = w(4, "it's"), tThirty = w(4, 'thirty'), tL5 = L0(5), tWake = w(5, 'wake'), tL6 = L0(6), tThats = w(6, "That's"), tL7 = L0(7), tSpot0 = 20.5, tSpots = w(7, 'spots'), tCalls = w(7, 'calls'), tNum = w(7, 'nineoneone');
   const tL8 = L0(8), tSmash = w(8, 'smash'), tAnd8 = w(8, 'and'), tPacks = w(8, 'packs'), tL9 = L0(9), tOven = w(9, 'oven'), tThis = w(9, 'This'), tCrispy = w(9, 'crispy');
   // ---------- V1 frame 0: asleep at the wheel, the sun blasting in, heat waves off the dash, sweat (car_d_lot) ----------
-  const D = 'car_d_lot', d1 = rider(D, 'hot207', -1, { ex: 'asleep', drop: 0.16, dropAt: -9 }), pD = d1.p, zD = X.headZ(pD, 420);
-  X.shot(D, 0, tSun, { label: '1 baked by the sun (asleep in the car)', so: { sun: 1 }, cam: X.KC(0, [[0, pD.hx, pD.hy + 0.25 * pD.r, zD * 0.97], [tSun, pD.hx, pD.hy + 0.15 * pD.r, zD * 1.05]]),
-    people: [who('me', d1, -2)], fore: [layer(D, 'dash'), (g, tl, v, t) => { B7.haze(g, pD.hx, pD.hy + 6 * pD.r, 9 * pD.r, 3 * pD.r, t, 1); sweatDrops(g, pD.hx, pD.hy, pD.rh, t, 3); B7.flush(g, pD.hx, pD.hy, pD.rh, 0.5); }] });
+  const D = 'car_d_lot', d1 = rider(D, 'hot207', -1, { ex: 'asleep', drop: 0.16, dropAt: -9, doze: 1 }), pD = d1.p, zD = X.headZ(pD, 420);
+  X.shot(D, 0, tSun, { label: '1 baked by the sun (asleep in the car)', so: { sun: 1 }, cam: X.KC(0, [[0, pD.hx, pD.hy + 0.3 * pD.r, zD * 0.93], [tSun, pD.hx, pD.hy + 0.15 * pD.r, zD * 1.08]]),
+    people: [who('me', d1, -2)], fore: [layer(D, 'dash'), (g, tl, v, t) => { B7.haze(g, pD.hx, pD.hy + 5 * pD.r, 9 * pD.r, 4 * pD.r, t * 1.6, 1); B7.haze(g, pD.hx - 3 * pD.r, pD.hy + 4 * pD.r, 4 * pD.r, 3 * pD.r, t * 1.3 + 0.4, 1); sweatDrops(g, pD.hx, pD.hy, pD.rh, t * 1.8, 5); B7.flush(g, pD.hx, pD.hy, pD.rh, 0.5); }] });
   // ---------- V2 in his car: pull back to the wide through the windshield, the sun on the glass, heat haze rolling off the hood ----------
   const WW = 'car_w_lot', w2 = rider(WW, 'hot207', -1, { ex: 'asleep', drop: 0.18 }), p2 = w2.p, z2 = X.headZ(p2, 250);
   X.whip(tSun, { zoom: -0.14 });
