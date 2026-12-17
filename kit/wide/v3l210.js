@@ -125,12 +125,12 @@ export default function spec() {
   X.tops(tDoc, tGag, [(g) => B.bandage210(g, pp)]);
   // ---------- 17. THE GAG "So now he only listens to his dad's jokes.": the couch, dad cracks himself up, he sits stone-faced, safe (HARD cut + lowhit) ----------
   const LV = 'living_a', SO = { seated: 1 }, ph = X.place(LV, 'couchHip', 'guyC', 'blank', SO, 0.25, 1, { by: 'hip' }), pdad = X.place(LV, 'couchHip2', 'dad210', 'joke210', { ...SO, at: 9 }, 0.25, -1, { by: 'hip' });
-  const JO = { ...SO, at: tJoke - (tGag - 0.2) }, zL = min(X.headZ(ph, 330), 1080 / (abs(pdad.hx - ph.hx) + 3.2 * ph.r)), cxL = (ph.hx + pdad.hx) / 2, cyL = (ph.hy + pdad.hy) / 2 + 1.0 * ph.r;
+  const JO = { ...SO, at: tJoke - (tGag - 0.2) }, zL = min(X.headZ(ph, 300), 1080 / (abs(pdad.hx - ph.hx) + 4.2 * ph.r)), cxL = (ph.hx + pdad.hx) / 2, cyL = (ph.hy + pdad.hy) / 2 + 1.0 * ph.r;
   const seats = [clinicSeat(X, { p: ph, act: 'blank', o: SO }), clinicSeat(X, { p: pdad, act: 'joke210', o: JO })];
-  const tIn = tJoke + 0.5, livP = () => [X.who('dad', pdad, [[tGag - 0.2, 'joke210', JO]]), X.who('me', ph, [[tGag - 1, 'blank', SO]])];
+  const zIn = min(X.headZ(ph, 430), 1080 / (abs(pdad.hx - ph.hx) + 2.7 * ph.r)), tIn = tJoke + 0.5, livP = () => [X.who('dad', pdad, [[tGag - 0.2, 'joke210', JO]]), X.who('me', ph, [[tGag - 1, 'blank', SO]])];
   X.shot(LV, tGag, tIn, { label: "17 twist: only his dad's jokes now (couch two-shot)", cam: X.KC(tGag, [[tGag, cxL, cyL, zL], [tIn, cxL, cyL, zL * 1.06]]), people: livP(), fore: [layer(LV, 'table')] });
   // 17b cut-in: his stone face while dad cracks himself up
-  X.shot(LV, tIn, END, { label: "17b cut-in: he listens stone-faced to dad's joke", cam: X.KC(tIn, [[tIn, ph.hx + 0.6 * ph.r, ph.hy + 0.9 * ph.r, X.headZ(ph, 425)], [END, ph.hx + 0.6 * ph.r, ph.hy + 0.85 * ph.r, X.headZ(ph, 450)]]), people: livP(), fore: [layer(LV, 'table')] });
+  X.shot(LV, tIn, END, { label: "17b cut-in: he listens stone-faced, both on the couch", cam: X.KC(tIn, [[tIn, cxL, cyL - 0.15 * ph.r, zIn], [END, cxL, cyL - 0.2 * ph.r, zIn * 1.04]]), people: livP(), fore: [layer(LV, 'table')] });
   // ---------- plates: live details ----------
   regPlate(DN, (g, tl, v, so, t) => { const bn = pt(DN, 'banner'); g.save(); g.fillStyle = '#1E2450'; g.beginPath(); g.roundRect(bn[0] - 520, bn[1] - 110, 1040, 220, 30); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
     glow(g, bn[0], bn[1], 520, 'rgba(255,170,60,0.9)', 0.55); g.font = '900 150px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#FFE9B0'; g.fillText('PANCAKES', bn[0], bn[1] + 6); g.restore(); });
