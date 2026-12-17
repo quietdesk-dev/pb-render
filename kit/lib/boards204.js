@@ -12,7 +12,7 @@ const T = (g, s, x, y, px, col = '#FFFFFF', o = {}) => { g.save(); g.font = `900
 
 // ---------- props ----------
 export function steamPuff(g, x, y, r, u, a = 1) { g.save(); for (let i = 0; i < 7; i++) { const q = fr(u * 0.7 + rnd(i)), rr = r * (0.45 + 0.7 * q) * (0.8 + 0.4 * rnd(i + 3)), xx = x + (rnd(i + 7) - 0.5) * r * 1.6 + sin(u * 2 + i) * r * 0.15, yy = y - q * r * 1.8;
-  g.fillStyle = `rgba(255,248,240,${0.42 * a * sin(q * PI)})`; g.beginPath(); g.arc(xx, yy, rr, 0, 7); g.fill(); } g.restore(); }
+  g.fillStyle = `rgba(255,248,240,${0.3 * a * sin(q * PI)})`; g.beginPath(); g.arc(xx, yy, rr, 0, 7); g.fill(); } g.restore(); }
 export function ladlePour(g, x, y, s, k, u) { g.save(); g.translate(x, y); g.scale(s, s); g.rotate(-0.5 + 0.9 * k); g.lineCap = 'round';
   g.strokeStyle = INK; g.lineWidth = 26; g.beginPath(); g.moveTo(0, 0); g.lineTo(330, -260); g.stroke(); g.strokeStyle = '#C8642C'; g.lineWidth = 16; g.stroke();
   g.fillStyle = INK; g.beginPath(); g.ellipse(-18, 10, 62, 44, 0.3, 0, 7); g.fill(); g.fillStyle = '#D89A3A'; g.beginPath(); g.ellipse(-18, 10, 52, 35, 0.3, 0, 7); g.fill();
@@ -61,8 +61,8 @@ export function dizzyBoard(g, u, o = {}) { const k = ss(u / 1.2), tilt = 0.25 * 
     g2.fillStyle = '#16B0A8'; g2.fillRect(-400, 1060, 380, 60); g2.fillStyle = '#E8407A'; g2.fillRect(1180, 1060, 380, 60); g2.restore(); };
   g.fillStyle = '#C8602A'; g.fillRect(0, 0, 1080, 1920);
   for (const [dx, a] of [[0, 1], [70 * k, 0.4 * k], [-60 * k, 0.3 * k]]) { g.save(); g.translate(540, 960); g.rotate(tilt + dx / 900); g.scale(1 + 0.06 * k * sin(u * 3), 1 + 0.06 * k * sin(u * 3)); g.translate(-540 + dx * sin(u * 4), -960); room(g, a); g.restore(); }
-  for (let i = 0; i < 5; i++) steamPuff(g, 100 + i * 220, 1500 + 60 * sin(i), 160, u + i * 0.3, 0.9);
-  const v = g.createRadialGradient(540, 960, lerp(900, 380, k), 540, 960, 1150); v.addColorStop(0, 'rgba(60,10,20,0)'); v.addColorStop(1, `rgba(60,10,20,${0.72 * k})`); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
+  for (let i = 0; i < 3; i++) steamPuff(g, 200 + i * 340, 1600 + 60 * sin(i), 140, u + i * 0.3, 0.6);
+  const v = g.createRadialGradient(540, 960, lerp(900, 380, k), 540, 960, 1150); v.addColorStop(0, 'rgba(60,10,20,0)'); v.addColorStop(1, `rgba(90,10,30,${0.5 * k})`); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
   g.save(); g.globalAlpha = 0.5 * k; g.strokeStyle = '#FFFFFF'; g.lineWidth = 10; g.lineCap = 'round'; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(540, 960, 150 + i * 90, u * 4 + i, u * 4 + i + 1.6); g.stroke(); } g.restore(); grain(g, u); }
 
 export function skinBoard(g, u, o = {}) { const cool = ss((u - (o.coolAt ?? 1.1)) / 0.4), heat = ss(u / 0.9) * (1 - 0.55 * cool), blis = o.blis === false ? 0 : ss((u - 0.3) / 0.8) * (1 - 0.7 * cool);
@@ -70,8 +70,10 @@ export function skinBoard(g, u, o = {}) { const cool = ss((u - (o.coolAt ?? 1.1)
   for (let i = 0; i < 12; i++) { g.fillStyle = 'rgba(110,40,12,0.4)'; g.fillRect(i * 100, 0, 6, 1920); }
   // the forearm (from a tee sleeve, lower left, to the hand, upper right), skin red with heat
   const sk = `rgb(${Math.round(lerp(222, 238, heat))},${Math.round(lerp(160, 92, heat))},${Math.round(lerp(120, 80, heat))})`; g.save(); g.translate(540, 1000); g.rotate(-0.55);
-  g.fillStyle = INK; g.beginPath(); g.roundRect(-760, -200, 1460, 400, 200); g.fill(); g.fillStyle = sk; g.beginPath(); g.roundRect(-750, -188, 1436, 376, 188); g.fill();
-  g.fillStyle = 'rgba(255,255,255,0.18)'; g.beginPath(); g.roundRect(-700, -170, 1300, 90, 45); g.fill(); g.fillStyle = 'rgba(150,30,20,0.25)'; g.beginPath(); g.roundRect(-700, 80, 1300, 90, 45); g.fill();
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-760, -200, 1200, 400, 200); g.fill(); g.fillStyle = sk; g.beginPath(); g.roundRect(-750, -188, 1176, 376, 188); g.fill();
+  g.fillStyle = INK; g.beginPath(); g.ellipse(470, 0, 190, 215, 0, 0, 7); g.fill(); g.fillStyle = sk; g.beginPath(); g.ellipse(470, 0, 176, 200, 0, 0, 7); g.fill(); g.strokeStyle = 'rgba(120,40,30,0.55)'; g.lineWidth = 8; for (const y of [-100, -35, 30, 95]) { g.beginPath(); g.moveTo(560, y); g.lineTo(640, y); g.stroke(); }
+  g.fillStyle = sk; g.beginPath(); g.ellipse(430, -205, 70, 120, -0.5, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = 'rgba(255,255,255,0.18)'; g.beginPath(); g.roundRect(-700, -170, 1050, 90, 45); g.fill(); g.fillStyle = 'rgba(150,30,20,0.25)'; g.beginPath(); g.roundRect(-700, 80, 1050, 90, 45); g.fill();
   g.fillStyle = '#F2B233'; g.beginPath(); g.roundRect(-820, -240, 330, 480, 40); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
   for (let i = 0; i < 18; i++) { const x = -420 + rnd(i) * 1000, y = -140 + rnd(i + 5) * 280; g.fillStyle = 'rgba(120,40,20,0.35)'; g.beginPath(); g.arc(x, y, 4, 0, 7); g.fill(); }
   // the blister forming (a glossy dome) at the hottest spot
