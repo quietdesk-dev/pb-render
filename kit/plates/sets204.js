@@ -70,6 +70,7 @@ const SA_PTS = { heroHip: [0, 0.505, -1.1], heroHead: [0, 0.94, -1.1], lHip: [-0
 const SA_CAMS = {
   a: { pos: [0.05, 0.88, 1.05], look: [0.0, 0.84, -1.1], fov: 40, notes: 'HERO MEDIUM front: the top bench, the backrest slats + cedar wall behind, the thermometer dial (left) + the red timer (right) high over the heads; neighbours at lHip / rHip half in frame' },
   w: { pos: [-0.62, 1.0, 1.35], look: [0.12, 0.55, -0.95], fov: 52, notes: 'WIDE from the front left (high): both benches, 3-4 men, the rock stove at the right, the bucket on the step, the dial + timer, the door edge at the left; an establishing / group beat <= 1.5-2 s' },
+  c: { pos: [0.78, 0.78, 0.3], look: [-0.08, 0.86, -1.1], fov: 46, notes: 'HERO from the STOVE side: him on the top bench at 3/4, the rock cage in the lower-right foreground (steam rolls from it over him), the left wall + the door with its blue window behind' },
   s: { pos: [0.12, 0.62, 0.28], look: [0.66, 0.42, -0.5], fov: 40, notes: 'STOVE INSERT: the rock cage + the glowing stove mouth, the bucket + ladle on the step, the right wall + the corner lamp behind (no person needed: a ladle of water + steam drawn by the spec)' },
 };
 export const angles = {};
