@@ -27,13 +27,13 @@ function torso210(g, x, y, k, col, kind) { g.save(); g.translate(x, y); g.scale(
 const shadeH = (c, k) => mixHex(c, k < 0 ? '#000000' : '#ffffff', abs(k));
 // ---------------- props ----------------
 // a chrome diner front + a neon DINER sign (car_v_lot plate px: covers the grocery store, x 100-1520, roof y ~640); on = the neon flick-on (0..1)
-export function diner210(g, u, on = 1) { const X0 = 90, X1 = 1530, Y0 = 640, Y1 = 1170;
+export function diner210(g, u, on = 1) { const X0 = 90, X1 = 1530, Y0 = 760, Y1 = 1200;
   g.save(); g.fillStyle = lin(g, 0, Y0, 0, Y1, [[0, '#E8EEF6'], [0.18, '#9AA6B8'], [0.22, '#D23A3A'], [0.34, '#B82A30'], [0.36, '#E8EEF6'], [1, '#B8C2D2']]); rr(g, X0, Y0, X1 - X0, Y1 - Y0, 60); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
   for (let i = 0; i < 6; i++) { const x = X0 + 70 + i * 230; if (i === 3) { g.fillStyle = '#7A2A30'; rr(g, x + 20, Y0 + 250, 150, Y1 - Y0 - 250, 14); g.fill(); g.stroke(); continue; }
     g.fillStyle = lin(g, 0, Y0 + 240, 0, Y0 + 420, [[0, '#FFE6A0'], [1, '#F2A850']]); rr(g, x, Y0 + 240, 190, 180, 18); g.fill(); g.lineWidth = 8; g.stroke(); glow(g, x + 95, Y0 + 330, 160, 'rgba(255,210,120,0.7)', 0.5); }
   g.fillStyle = 'rgba(255,255,255,0.55)'; g.fillRect(X0 + 30, Y0 + 30, X1 - X0 - 60, 16); g.fillRect(X0 + 30, Y0 + 205, X1 - X0 - 60, 10);
   // the roof sign: a navy board + neon letters
-  const sx = 810, sy = 520, fl = on * (u > 0.15 || fr(u * 9) < 0.5 ? 1 : 0.35); g.fillStyle = '#1E2450'; rr(g, sx - 470, sy - 130, 940, 230, 40); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+  const sx = 810, sy = 640, fl = on * (u > 0.15 || fr(u * 9) < 0.5 ? 1 : 0.35); g.fillStyle = '#1E2450'; rr(g, sx - 470, sy - 130, 940, 230, 40); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
   g.lineWidth = 14; g.strokeStyle = '#2A2E3A'; g.beginPath(); g.moveTo(sx - 300, sy + 100); g.lineTo(sx - 300, Y0); g.moveTo(sx + 300, sy + 100); g.lineTo(sx + 300, Y0); g.stroke();
   glow(g, sx, sy - 10, 620, 'rgba(255,80,170,0.95)', 0.75 * fl); g.font = '900 190px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineWidth = 16; g.strokeStyle = `rgba(255,90,180,${0.9 * fl})`; g.strokeText('DINER', sx, sy - 10);
   g.fillStyle = fl > 0.5 ? '#FFE3F4' : '#8A5A7A'; g.fillText('DINER', sx, sy - 10); g.restore(); }
@@ -50,8 +50,8 @@ export function pancakes210(g, x, y, s, u, sq = 0, sp = 0) { g.save(); g.transla
   g.restore(); }
 // a white head bandage around the forehead of a placed real-look person (p = X.place result; hx/hy/rh)
 export function bandage210(g, p, tilt = 0) { const r = p.rh; g.save(); g.translate(p.hx, p.hy); g.rotate(tilt); g.fillStyle = '#F6F4EE'; g.strokeStyle = '#B9B4AA'; g.lineWidth = 0.05 * r;
-  g.beginPath(); g.ellipse(0, -0.42 * r, 0.98 * r, 0.3 * r, 0, PI * 1.02, PI * 1.98); g.lineTo(0.96 * r, -0.2 * r); g.ellipse(0, -0.2 * r, 0.96 * r, 0.28 * r, 0, 0, PI); g.closePath(); g.fill(); g.stroke();
-  g.fillStyle = '#E9A0A0'; g.beginPath(); g.ellipse(0.3 * r, -0.32 * r, 0.12 * r, 0.07 * r, 0, 0, 7); g.fill(); g.restore(); }
+  g.beginPath(); g.moveTo(-0.97 * r, -0.36 * r); g.quadraticCurveTo(0, -0.56 * r, 0.97 * r, -0.36 * r); g.lineTo(0.98 * r, -0.16 * r); g.quadraticCurveTo(0, -0.34 * r, -0.98 * r, -0.16 * r); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#E9A0A0'; g.beginPath(); g.ellipse(0.3 * r, -0.33 * r, 0.1 * r, 0.06 * r, 0, 0, 7); g.fill(); g.restore(); }
 // a soda spray from a nose point (x, y) toward the viewer + down, s = size, k = 0..1 strength
 export function spray210(g, x, y, s, u, k) { if (k <= 0) return; g.save(); for (let i = 0; i < 26; i++) { const q = fr(u * 1.8 + rnd(i)), a = PI * (0.15 + 0.7 * rnd(i + 3)), r = s * (0.2 + 2.2 * q);
     g.globalAlpha = k * (1 - q); g.fillStyle = i % 4 ? '#B8742E' : '#F6E3B8'; g.beginPath(); g.arc(x + cos(a) * r * 0.9 * (rnd(i + 7) - 0.5) * 2, y + sin(a) * r * 0.5 + q * q * s * 1.2, s * (0.1 + 0.08 * rnd(i)) * (1 + q), 0, 7); g.fill(); }
@@ -123,7 +123,6 @@ export function faceDrain(g, u, o = {}) { const C0 = CAST[o.who || 'guyC'], drai
   torso210(g, 540, 1020 + shake, k, C0.top || '#2E9E6A', 'polo');
   head210(g, 540 + shake, 1000, k, C, { ex: drain > 0.6 ? 'tired' : 'pain', mouth: lerp(0.75 + 0.2 * abs(sin(u * 14)), 0.45, drain), head: 0.02 * sin(u * 3) }, u);
   // the flush leaves: red fades down the neck and out at the collar
-  if (drain > 0 && drain < 1) { g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = lin(g, 0, 1000 + 900 * drain - 500, 0, 1000 + 900 * drain, [[0, 'rgba(255,255,255,0)'], [1, 'rgba(220,60,50,0.55)']]); g.fillRect(260, 1150, 560, 520); g.restore(); }
   // the stopwatch: the hand sweeps onto 10 (the script's "ten seconds")
   const SX = 850, SY = 330, R = 150, sec = lerp(8.6, 10, tick) + max(0, u - 0.25) * 0.6; g.save(); g.translate(SX, SY); g.rotate(0.12 * sin(u * 2));
   g.fillStyle = '#C9D2DE'; rr(g, -26, -R - 60, 52, 40, 10); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
@@ -149,13 +148,13 @@ export function chat210(g, u, o = {}) { const vid = ss(u / 0.3), b1 = ss((u - 1.
   AV.forEach(([s, t], i) => { const x = 200 + i * 70; g.fillStyle = t; g.beginPath(); g.arc(x, 160, 52, 0, 7); g.fill(); g.fillStyle = s; g.beginPath(); g.arc(x, 148, 30, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = '#1C1F2A'; g.beginPath(); g.arc(x, 160, 52, 0, 7); g.stroke(); });
   g.fillStyle = '#FFFFFF'; g.font = '800 54px Arial'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText('the crew', 420, 140); g.fillStyle = '#7FE08A'; g.font = '600 36px Arial'; g.fillText('3 online', 420, 196);
   // the video bubble: him face-down in the pancakes, a play button
-  if (vid > 0) { g.save(); g.translate(90, 330 + 60 * (1 - vid)); g.globalAlpha = vid; g.fillStyle = '#2E3244'; rr(g, 0, 0, 680, 820, 50); g.fill(); g.save(); rr(g, 20, 20, 640, 700, 36); g.clip();
+  if (vid > 0) { g.save(); g.translate(90, 300 + 60 * (1 - vid)); g.scale(0.82, 0.82); g.globalAlpha = vid; g.fillStyle = '#2E3244'; rr(g, 0, 0, 680, 820, 50); g.fill(); g.save(); rr(g, 20, 20, 640, 700, 36); g.clip();
     g.fillStyle = lin(g, 0, 20, 0, 720, [[0, '#E83A3A'], [0.55, '#B82A30'], [0.56, '#F7F5EE'], [1, '#E8E0D0']]); g.fillRect(20, 20, 640, 700); for (let i = 0; i < 8; i++) for (let j = 0; j < 3; j++) if ((i + j) % 2) { g.fillStyle = '#E04848'; g.fillRect(20 + i * 80, 560 + j * 60, 80, 60); }
     pancakes210(g, 340, 560, 1.5, u, 0.8, 0); head210(g, 330, 420, 5.2, CAST.guyC, { ex: 'asleep', rot: 1.35, yaw: 0.9 }, u); pancakes210(g, 340, 560, 1.5, u, 0.8, 0.15);
     g.restore(); g.fillStyle = 'rgba(0,0,0,0.45)'; g.beginPath(); g.arc(340, 370, 90, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(310, 320); g.lineTo(310, 420); g.lineTo(395, 370); g.closePath(); g.fill();
     g.font = '700 40px Arial'; g.fillText('0:14', 40, 770); g.restore(); }
-  bubble(g, 90, 1200, 640, 140, false, b1, "he's joking", '#3A3F55'); if (b1 > 0.5) laughFace(g, 800, 1270, 70 * b1, u, 1);
-  bubble(g, 340, 1390, 650, 140, true, b2, 'LMAOOOO', '#2F7FD8'); if (b2 > 0.5) laughFace(g, 250, 1460, 70 * b2, u, 2);
+  bubble(g, 90, 1000, 640, 140, false, b1, "he's joking", '#3A3F55'); if (b1 > 0.5) laughFace(g, 800, 1070, 70 * b1, u, 1);
+  bubble(g, 340, 1180, 650, 140, true, b2, 'LMAOOOO', '#2F7FD8'); if (b2 > 0.5) laughFace(g, 250, 1250, 70 * b2, u, 2);
   if (burst > 0) for (let i = 0; i < 9; i++) { const q = ss((u - 2.2 - i * 0.04) / 0.3), x = 150 + 800 * rnd(i + 11), y = 1700 - 900 * rnd(i + 2) * q; if (q > 0) laughFace(g, x, y, 60 + 30 * rnd(i), u, i); }
   // the typing field
   g.fillStyle = '#1C1F2A'; rr(g, 70, 1740, 940, 110, 55); g.fill(); g.fillStyle = '#6A6E80'; g.font = '600 42px Arial'; g.fillText('Message', 120, 1796);
