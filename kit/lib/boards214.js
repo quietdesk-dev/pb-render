@@ -177,13 +177,15 @@ export function kernelBoard(g, u, o = {}) { const sk = o.skin || SKIN214, fl = 0
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#3A2A8A'], [1, '#B8284A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 300, 900, `rgba(170,210,255,${0.75 * fl})`, 0.8);
   // the big bucket blurred behind (lower right)
   g.save(); g.globalAlpha = 0.85; g.filter = 'blur(6px)'; bucket(g, 840, 1500, 3.2, u); g.restore();
-  // his hand: fingers pinching ONE kernel
-  g.save(); g.translate(CX, CY); g.rotate(-0.25 + 0.05 * sin(u * 2));
-  g.fillStyle = INK; g.beginPath(); g.roundRect(-120, 120, 240, 900, 110); g.fill(); g.fillStyle = sk; g.beginPath(); g.roundRect(-106, 134, 212, 880, 100); g.fill();   // the hand + wrist
-  g.fillStyle = '#F2C230'; g.fillRect(-140, 760, 280, 300); g.fillStyle = INK; g.fillRect(-140, 750, 280, 14);   // his mustard tee sleeve
-  for (const [x, y, rot, L] of [[-60, 120, -0.25, 190], [55, 130, 0.35, 170]]) { g.save(); g.translate(x, y); g.rotate(rot); g.fillStyle = INK; g.beginPath(); g.roundRect(-40, -L, 80, L + 20, 40); g.fill(); g.fillStyle = sk; g.beginPath(); g.roundRect(-30, -L + 10, 60, L, 30); g.fill();
-    g.fillStyle = 'rgba(255,230,220,0.7)'; g.beginPath(); g.roundRect(-18, -L + 18, 36, 34, 12); g.fill(); g.restore(); }
-  kernel(g, 0, -30, 70, 0.3 + 0.2 * sin(u * 1.7)); glow(g, 0, -30, 160, 'rgba(255,250,220,0.7)', 0.5 * fl);
+  // his hand from below: the wrist + sleeve, a fist with curled fingers, the thumb + index pinching ONE kernel at the top
+  g.save(); g.translate(CX, CY); g.rotate(-0.12 + 0.04 * sin(u * 2));
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-150, 280, 300, 900, 120); g.fill(); g.fillStyle = sk; g.beginPath(); g.roundRect(-136, 294, 272, 880, 110); g.fill();   // the wrist
+  g.fillStyle = INK; g.fillRect(-190, 760, 380, 400); g.fillStyle = '#F2C230'; g.fillRect(-176, 774, 352, 400); g.fillStyle = 'rgba(0,0,0,0.15)'; g.fillRect(60, 774, 116, 400);   // his mustard tee sleeve
+  g.fillStyle = INK; g.beginPath(); g.ellipse(0, 230, 200, 190, 0, 0, 7); g.fill(); g.fillStyle = sk; g.beginPath(); g.ellipse(0, 230, 186, 176, 0, 0, 7); g.fill();   // the fist
+  for (let i = 0; i < 3; i++) { const x = -110 + i * 80; g.fillStyle = INK; g.beginPath(); g.ellipse(x + 40, 110, 50, 62, 0, 0, 7); g.fill(); g.fillStyle = shade(sk, 0.06); g.beginPath(); g.ellipse(x + 40, 112, 40, 52, 0, 0, 7); g.fill(); }   // curled knuckles
+  for (const [x0, y0, x1, y1] of [[90, 120, 40, 10], [-120, 170, -38, 22]]) { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 96; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.strokeStyle = sk; g.lineWidth = 74; g.stroke(); }   // the index + the thumb
+  g.fillStyle = 'rgba(255,235,225,0.75)'; for (const [x, y] of [[36, 6], [-34, 18]]) { g.beginPath(); g.ellipse(x, y, 20, 14, 0, 0, 7); g.fill(); }   // the nails
+  kernel(g, 0, -60, 64, 0.3 + 0.2 * sin(u * 1.7)); glow(g, 0, -60, 160, 'rgba(255,250,220,0.7)', 0.5 * fl);
   g.restore(); grain(g, u); vig(g, 0.35); }
 
 // the THEATER set, painted over a plate under the people (so.under): seats in rows behind him, the screen glow on everything
