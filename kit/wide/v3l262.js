@@ -20,8 +20,8 @@ const mouthR = (P, yaw) => { const H = headOf(P), a = P.lean + P.head, mx = 0.86
 const wav = (t) => 0.5 + 0.5 * sin(2 * PI * t / 0.9);   // the pain comes in waves (0.9 s)
 // push262 {g0, g1, a0, a1}: seated at the table, the front palm slides the glass (rig target g0 -> g1) away; "nah" (the head shake is the yaw)
 ACTIONS.push262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - o.a0) / (o.a1 - o.a0));
-  reach(P, 'F', [lerp(o.g0[0], o.g1[0], k), lerp(o.g0[1], o.g1[1], k)], 0.15); P.hF = 'palm'; const nb = ss((t - 0.6) / 0.25); reach(P, 'B', [S[0] + lerp(24, 22, nb) + 3 * sin(t * 10) * nb, S[1] + lerp(52, 14, nb)], lerp(0.3, -1.4, nb)); P.hB = nb > 0.5 ? 'spread' : 'palm';
-  P.head += 0.06 + 0.04 * sin(t * 3); P.lean += 0.05 + 0.05 * k + 0.02 * sin(t * 2.3); P.ex = 'flat'; P.mouth = 0.08; return P; };
+  const nb = ss((t - o.a1 - 0.05) / 0.25); reach(P, 'F', [lerp(lerp(o.g0[0], o.g1[0], k), S[0] + 36 + 3 * sin(t * 10), nb), lerp(lerp(o.g0[1], o.g1[1], k), S[1] + 14, nb)], lerp(0.15, -1.3, nb)); P.hF = nb > 0.5 ? 'spread' : 'palm'; reach(P, 'B', [S[0] + 24, S[1] + 52], 0.3); P.hB = 'palm';
+  P.head += 0.06 + 0.04 * sin(t * 3); P.lean += 0.05 + 0.05 * k + 0.02 * sin(t * 2.3); P.ex = 'angry'; P.mouth = 0.06; return P; };
 // clutch262 {seated, bed, dangle}: both hands at his side (the kidney side), rocking in waves of pain
 ACTIONS.clutch262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated ?? 1, dangle: o.dangle }), S = shoulderOf(P), q = wav(t);
   P.lean += 0.08 + 0.07 * q; P.head += 0.1 + 0.08 * q + 0.03 * sin(t * 9);
@@ -47,7 +47,7 @@ ACTIONS.wait262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, d
 // stretch262: on the bed edge, a big morning stretch (arms up and out, away from the face), a yawn; he feels nothing yet
 ACTIONS.stretch262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - 0.1) / 0.45) * (1 - ss((t - 1.35) / 0.35));
   P.head += -0.12 * k + 0.04 * sin(t * 2.4); P.lean += -0.06 * k + 0.02 * sin(t * 1.8);
-  reach(P, 'F', [lerp(S[0] + 28, S[0] + 46, k), lerp(S[1] + 54, S[1] - 34, k)], lerp(0.3, -1.0, k)); P.hF = 'open'; reach(P, 'B', [lerp(S[0] + 22, S[0] - 16, k), lerp(S[1] + 56, S[1] - 18, k)], lerp(0.3, -2.0, k)); P.hB = 'open';
+  reach(P, 'F', [lerp(S[0] + 28, S[0] + 46, k), lerp(S[1] + 54, S[1] - 34, k)], lerp(0.3, -1.0, k)); P.hF = 'open'; reach(P, 'B', [S[0] + 18 - 6 * k, S[1] + 56], 0.4); P.hB = 'palm';
   P.ex = k > 0.4 ? 'tired' : 'calm'; P.mouth = 0.1 + 0.45 * k; P.mouthO = k > 0.4 ? 1 : 0; return P; };
 // stab262 {at, yaw}: at his desk writing; at `at` a jolt: both hands to his side, he hunches (moderate lean: the head stays on the collar)
 ACTIONS.stab262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.at ?? 0.6)) / 0.18), q = wav(t);
@@ -87,7 +87,7 @@ export default function spec() {
   // ---------- V1 FRAME 0 (kitchen_b table): he slides a full glass of water away, "nah" (head shake) ----------
   const KB = 'kitchen_b', T1 = -0.5, yT = pt(KB, 'plate')[1] + 8, p1a = X.place(KB, 'seatHip', 'hero', 'calmWatch', { seated: 1 }, 0.25, 1, { by: 'hip' }), sG = 1.15 * p1a.r / 175;
   const gx0 = p1a.hx + 0.85 * p1a.r, gx1 = p1a.hx + 1.45 * p1a.r, hy1 = yT - 0.5 * 175 * sG, hOff = 0.33 * p1a.r;
-  const o1 = { g0: toRig(p1a, [gx0 - hOff, hy1]), g1: toRig(p1a, [gx1 - hOff, hy1]), a0: 0.3, a1: 1.2 }, q1 = seated(KB, 'seatHip', 'hero', 'push262', o1), p1 = q1.p, z1 = X.headZ(p1, 420);
+  const o1 = { g0: toRig(p1a, [gx0 - hOff, hy1]), g1: toRig(p1a, [gx1 - hOff, hy1]), a0: 0.25, a1: 0.95 }, q1 = seated(KB, 'seatHip', 'hero', 'push262', o1), p1 = q1.p, z1 = X.headZ(p1, 450);
   const gX = (t) => lerp(gx0, gx1, ss((t - T1 - o1.a0) / (o1.a1 - o1.a0)));
   X.shot(KB, 0, c1, { label: '1 he slides the water away (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.55 * p1.r, p1.hy + 0.85 * p1.r, z1 * 0.97], [c1, p1.hx + 0.6 * p1.r, p1.hy + 0.8 * p1.r, z1 * 1.06]]),
     people: [{ ...X.who('me', p1, [[T1, 'push262', o1]]), yawAt: (tl) => 0.4 + 0.5 * sin(tl * 11) * ss((tl - 0.25) / 0.2) }], fore: [layer(KB, 'mid'), (g, tl, v, t) => B.waterGlass(g, gX(t), yT, sG, t)] });
@@ -148,7 +148,7 @@ export default function spec() {
     people: [X.who('mom', pD, [[c11 - 1, qD.act, qD.o]])], fore: [layer(CD, 'dash')] });
   X.shake(c11 + 0.3, 10, 0.5);
   // ---------- V13 "A scan shows" (er2_w): the doctor alone holds up the scan film ----------
-  const oD = { hy: 26, talk: 1 }, pDc = X.place(EW, 'nurse', 'doc', 'hold262', oD, 0.25, -1), zDc = X.headZ(pDc, 430), hD = jW(pDc, 'hold262', oD, c12), sF = 1.0 * pDc.r / 230;
+  const oD = { hy: 12, talk: 1 }, pDc = X.place(EW, 'nurse', 'doc', 'hold262', oD, 0.25, -1), zDc = X.headZ(pDc, 430), hD = jW(pDc, 'hold262', oD, c12), sF = 1.0 * pDc.r / 230;
   X.whip(c12, { dx: 150 });
   X.shot(EW, c12, c13, { label: '13 a scan shows (doctor, film)', cam: X.KC(c12, [[c12, pDc.hx - 0.9 * pDc.r, pDc.hy + 0.7 * pDc.r, zDc * 0.97], [c13, pDc.hx - 0.9 * pDc.r, pDc.hy + 0.65 * pDc.r, zDc * 1.03]]),
     people: [X.who('doc', pDc, [[c12, 'hold262', oD]], { clipBelow: pDc.hy + 3.45 * pDc.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => { const h = hD(t); B.scanFilm(g, h[0] - 0.05 * pDc.r, h[1] + 0.12 * pDc.r + 230 * sF, sF, 0.1, t); }] });
