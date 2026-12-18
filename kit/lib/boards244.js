@@ -36,20 +36,25 @@ export function coffeeDraw(g) {   // the dad's white coffee mug (top at y -5), a
 // ---------------- plate-px FX ----------------
 // the eruption: a cocoa-brown column + white foam bursting UP out of the mug top (x, y), s = px per prop unit-ish (use the head radius / 6), u = s since the burst
 // (u < 0: nothing yet), o.h = how high the column reaches (px, default 9 r), o.lean = the column's tilt (rad), o.k = strength 0..1
-export function geyser(g, x, y, s, u, o = {}) { if (u < 0) return; const k = (o.k ?? 1) * ss(u / 0.18), H = (o.h ?? 42 * s) * k * (1 + 0.05 * sin(u * 31)), w = 1.4 * s, ln = o.lean || 0;
-  g.save(); g.translate(x, y); g.rotate(ln);
-  // the column: a wobbling tapered spout that flares at the top
-  const side = (sg) => { const P = []; for (let i = 0; i <= 14; i++) { const q = i / 14, yy = -H * q, ww = w * (1 + 2.6 * q * q) + 0.8 * s * sin(q * 9 + u * 24 + sg); P.push([sg * ww, yy]); } return P; };
-  const L = side(-1), R = side(1).reverse();
-  for (const [c, sc] of [[INK, 1.2], [COCOA, 1], [COCOA_L, 0.5]]) { g.fillStyle = c; g.beginPath(); [...L, ...R].forEach(([px, py], i) => (i ? g.lineTo(px * sc, py) : g.moveTo(px * sc, py))); g.closePath(); g.fill(); }
-  // the foam crown at the top + foam chunks along the column
-  for (let i = 0; i < 9; i++) { const a = -PI / 2 + (i - 4) * 0.36, r = (2.2 + 1.4 * rnd(i)) * s * k; g.fillStyle = i % 3 ? FOAM : '#FFFFFF'; g.beginPath(); g.arc(cos(a) * w * 3.2, -H + sin(a) * w * 1.2, r, 0, 7); g.fill(); }
-  for (let i = 0; i < 6; i++) { const q = 0.25 + 0.12 * i, ph = fr(u * 2.2 + rnd(i + 4)); g.fillStyle = 'rgba(255,240,220,0.85)'; g.beginPath(); g.arc((rnd(i) - 0.5) * w * 1.2, -H * q * (0.9 + 0.2 * ph), (0.6 + 0.6 * rnd(i + 2)) * s, 0, 7); g.fill(); }
-  // droplets flying out (arcs), falling back down
-  for (let i = 0; i < 26; i++) { const ph = fr(u * 1.4 + rnd(i)), vx = (rnd(i + 7) - 0.5) * 50 * s, vy = -(22 + 24 * rnd(i + 3)) * s, t = ph * 1.1, px = vx * t, py = -H * 0.7 * rnd(i + 11) + vy * t + 60 * s * t * t;
-    g.fillStyle = i % 4 ? COCOA_L : '#FFFFFF'; g.globalAlpha = k * (1 - ph * 0.6); g.beginPath(); g.ellipse(px, py, (0.7 + 0.6 * rnd(i + 5)) * s, (1.0 + 0.8 * rnd(i + 5)) * s, 0, 0, 7); g.fill(); }
+export function geyser(g, x, y, s, u, o = {}) { if (u < 0) return; const k = (o.k ?? 1) * ss(u / 0.16), H = (o.h ?? 42 * s) * k, ln = o.lean || 0;
+  g.save(); g.translate(x, y); g.rotate(ln); g.lineCap = 'round'; g.lineJoin = 'round';
+  // five jets out of the rim: the middle one straight up and tall, the side ones arcing out and falling (a fountain of hot cocoa-water)
+  const jets = [[-0.62, 0.42], [-0.3, 0.7], [0, 1], [0.3, 0.68], [0.6, 0.4]];
+  jets.forEach(([a, L], j) => { const wob = 0.06 * sin(u * 17 + j * 2), A = a + wob, len = H * L * (1 + 0.06 * sin(u * 23 + j)), P = [];
+    for (let i = 0; i <= 16; i++) { const q = i / 16, px = sin(A) * len * q * 1.25 + (j - 2) * 0.6 * s, py = -cos(A) * len * q + abs(sin(A)) * len * 0.9 * q * q; P.push([px, py]); }
+    for (const [c, wk] of [[INK, 1.0], [COCOA_L, 0.72], ['#E8B07A', 0.3]]) { for (let i = 1; i < P.length; i++) { const q = i / 16, wd = (1.9 - 1.3 * q) * s * (j === 2 ? 1.25 : 0.9) * wk + (c === INK ? 0.5 * s : 0); g.strokeStyle = c; g.lineWidth = max(0.5, wd); g.beginPath(); g.moveTo(P[i - 1][0], P[i - 1][1]); g.lineTo(P[i][0], P[i][1]); g.stroke(); } }
+    const tip = P[P.length - 1]; g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(tip[0], tip[1], 0.9 * s * k, 0, 7); g.fill(); });
+  // the splash crown on the rim
+  for (let i = 0; i < 7; i++) { const a = -PI / 2 + (i - 3) * 0.42, r = (1.2 + 0.6 * rnd(i)) * s * k; g.fillStyle = i % 2 ? FOAM : '#FFFFFF'; g.beginPath(); g.arc(cos(a) * 2.6 * s, -0.6 * s + sin(a) * 1.4 * s, r, 0, 7); g.fill(); }
+  // droplets flying out and falling back (white highlights + cocoa)
+  for (let i = 0; i < 30; i++) { const ph = fr(u * 1.3 + rnd(i)), vx = (rnd(i + 7) - 0.5) * 46 * s, vy = -(20 + 22 * rnd(i + 3)) * s, t = ph * 1.1, px = vx * t, py = vy * t + 55 * s * t * t;
+    g.fillStyle = i % 3 ? COCOA_L : '#FFFFFF'; g.globalAlpha = k * (1 - ph * 0.7); g.beginPath(); g.ellipse(px, py, (0.55 + 0.5 * rnd(i + 5)) * s, (0.8 + 0.6 * rnd(i + 5)) * s, 0, 0, 7); g.fill(); }
   g.globalAlpha = 1; g.restore();
-  steamPuffs(g, x, y - H * 0.3, s * 0.8, u, 0.6 * k); }
+  steamPuffs(g, x, y - H * 0.25, s * 0.8, u, 0.55 * k); }
+// a chrome bathroom faucet standing on the counter at (x + 0.9 L, yBase), its spout mouth at (x, y)
+export function faucet(g, x, y, yBase, L) { g.save(); g.lineCap = 'round'; const bx = x + 0.9 * L;
+  for (const [w, c] of [[0.42 * L, INK], [0.28 * L, '#C8D0DA'], [0.1 * L, '#FFFFFF']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(bx, yBase); g.lineTo(bx, y - 0.45 * L); g.quadraticCurveTo(bx, y - 0.9 * L, x + 0.3 * L, y - 0.75 * L); g.lineTo(x, y - 0.1 * L); g.stroke(); }
+  g.fillStyle = INK; g.fillRect(bx - 0.45 * L, yBase - 0.12 * L, 0.9 * L, 0.2 * L); g.fillStyle = '#C8D0DA'; g.fillRect(bx - 0.4 * L, yBase - 0.09 * L, 0.8 * L, 0.12 * L); g.restore(); }
 export function steamPuffs(g, x, y, s, u, a = 1) { g.save(); for (let i = 0; i < 7; i++) { const ph = fr(u * 0.55 + i / 7), r = (6 + 10 * ph) * s; g.globalAlpha = a * 0.45 * sin(ph * PI);
     g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(x + (rnd(i) - 0.5) * 30 * s + 8 * s * sin(u * 2 + i), y - ph * 50 * s, r, 0, 7); g.fill(); } g.restore(); }
 // a red flush on the hand (same skin under it: a translucent red glow + a few heat lines), k 0..1
