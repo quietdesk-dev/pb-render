@@ -25,9 +25,9 @@ export function controller(g, x, y, s, rot = 0, t = 0) { g.save(); g.translate(x
   [['#FF5A5A', 52, -12], ['#5AD8FF', 62, -2], ['#7CE05A', 42, -2], ['#FFE14A', 52, 8]].forEach(([c, a, b], i) => { g.fillStyle = c; g.beginPath(); g.arc(a, b, 5 + (sin(t * 14 + i) > 0.7 ? 1.5 : 0), 0, 7); g.fill(); });
   g.restore(); }
 // a gaming headset on a drawn head: H = the head centre, rh = the drawn head radius, f = facing (+1 right), mute = 0..1 (a red muted-mic badge)
-export function headset(g, H, rh, f = 1, t = 0, mute = 0) { const [x, y] = H; g.save(); g.lineCap = 'round';
-  g.strokeStyle = INK; g.lineWidth = 0.22 * rh; g.beginPath(); g.arc(x, y + 0.02 * rh, 1.04 * rh, PI * 1.05, PI * 1.95); g.stroke();
-  g.strokeStyle = '#2A2C3A'; g.lineWidth = 0.14 * rh; g.stroke(); g.strokeStyle = '#3AE0F0'; g.lineWidth = 0.04 * rh; g.beginPath(); g.arc(x, y + 0.02 * rh, 1.04 * rh, PI * 1.25, PI * 1.75); g.stroke();
+export function headset(g, H, rh, f = 1, t = 0, mute = 0) { const x = H[0], y = H[1] + 0.09 * rh; g.save(); g.lineCap = 'round';
+  g.strokeStyle = INK; g.lineWidth = 0.22 * rh; g.beginPath(); g.arc(x, y + 0.02 * rh, 1.1 * rh, PI * 1.05, PI * 1.95); g.stroke();
+  g.strokeStyle = '#2A2C3A'; g.lineWidth = 0.14 * rh; g.stroke(); g.strokeStyle = '#3AE0F0'; g.lineWidth = 0.04 * rh; g.beginPath(); g.arc(x, y + 0.02 * rh, 1.1 * rh, PI * 1.25, PI * 1.75); g.stroke();
   for (const sd of [-1, 1]) { const cx = x + sd * 0.98 * rh, cy = y + 0.12 * rh; g.fillStyle = '#23252F'; g.strokeStyle = INK; g.lineWidth = 0.05 * rh; rr(g, cx - 0.17 * rh, cy - 0.3 * rh, 0.34 * rh, 0.6 * rh, 0.14 * rh); g.fill(); g.stroke();
     g.fillStyle = '#3AE0F0'; rr(g, cx - 0.07 * rh + sd * 0.07 * rh, cy - 0.16 * rh, 0.06 * rh, 0.32 * rh, 0.03 * rh); g.fill(); }
   // the mic boom: from the front cup down + forward to just beside the mouth corner
@@ -59,9 +59,9 @@ export function squeak(g, M, s, t, k = 1, f = 1) { if (k <= 0) return; const [x,
 export function bubble(g, x, y, w, h, txt, tx, ty, k = 1, o = {}) { if (k <= 0) return; const sc = 0.6 + 0.4 * ss(k / 0.6); g.save(); g.translate(x, y); g.scale(sc, sc); g.translate(-x, -y); g.globalAlpha = cl(k * 2);
   g.fillStyle = o.fill || '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = o.lw || 8; const bx = x - w / 2, by = y - h / 2;
   g.beginPath(); g.roundRect(bx, by, w, h, h * 0.42); g.fill(); g.stroke();
-  const ax = cl((tx - bx) / w, 0.25, 0.75) * w + bx, ay = ty > y ? by + h : by; g.beginPath(); g.moveTo(ax - 0.07 * w, ay); g.lineTo(tx, ty); g.lineTo(ax + 0.07 * w, ay); g.fill(); g.stroke();
+  const ax = max(0.25, min(0.75, (tx - bx) / w)) * w + bx, ay = ty > y ? by + h : by; g.beginPath(); g.moveTo(ax - 0.07 * w, ay); g.lineTo(tx, ty); g.lineTo(ax + 0.07 * w, ay); g.fill(); g.stroke();
   g.fillStyle = o.fill || '#FFFFFF'; g.fillRect(ax - 0.065 * w, ay - (ty > y ? 9 : -1), 0.13 * w, 9);
-  g.fillStyle = o.ink || INK; fitText(g, txt, x, y, w - 0.18 * w, h - 0.34 * h); g.restore(); }
+  g.fillStyle = o.ink || INK; const L = [].concat(txt), lh = (h - 0.3 * h) / L.length; L.forEach((s0, i) => fitText(g, s0, x, y - (h - 0.3 * h) / 2 + lh * (i + 0.5), w - 0.16 * w, 0.92 * lh)); g.restore(); }
 // a yellow notepad held up: centre (x, y), width s, marker text (lines fitted)
 export function notepad(g, x, y, s, lines, rot = 0) { g.save(); g.translate(x, y); g.rotate(rot); const w = s, h = 0.78 * s;
   g.fillStyle = 'rgba(0,0,0,0.25)'; rr(g, -w / 2 + 8, -h / 2 + 10, w, h, 10); g.fill();
@@ -140,37 +140,45 @@ function bigMouth(g, s, u) { g.save(); g.translate(540, 980); g.scale(s, s); con
   g.fillStyle = FLESH; g.beginPath(); g.ellipse(0, 210 * op, 230, 90, 0, PI, 2 * PI); g.fill(); g.stroke();   // the tongue
   g.fillStyle = '#12040C'; g.beginPath(); g.ellipse(0, 30, 70, 90, 0, 0, 7); g.fill();   // the throat hole
   g.restore(); }
-// the vocal cords from above: a = how open (0..1), bleed = 0..1 (the burst spot spreads on the right cord), ves = the vessel pulse
-function cords(g, a, ves, bleed, u) { const CX = 540, CY = 1000;
-  g.fillStyle = rad(g, 0, 0, 0, 1100, [[0, '#7A1838'], [0.35, '#D8607A'], [0.7, '#F2A0B0'], [1, '#FFC8D2']], CX, CY - 60); g.fillRect(0, 0, 1080, 1920);
-  for (let i = 0; i < 6; i++) { g.strokeStyle = `rgba(150,40,70,${0.25 + 0.05 * i})`; g.lineWidth = 18 - 2 * i; g.beginPath(); g.ellipse(CX, CY - 40, 820 - 120 * i, 980 - 140 * i, 0, 0, 7); g.stroke(); }   // the throat rings
-  glow(g, CX, 260, 600, 'rgba(255,240,230,1)', 0.35);   // light from the mouth above
-  g.fillStyle = '#E27A90'; g.strokeStyle = INK; g.lineWidth = 8; g.beginPath(); g.ellipse(CX, CY, 330, 470, 0, 0, 7); g.fill(); g.stroke();   // the voice box ring
-  const op = 8 + 150 * max(0, a), top = CY - 380, bot = CY + 360;
-  g.fillStyle = '#120410'; g.beginPath(); g.moveTo(CX, top); g.lineTo(CX + op, bot); g.lineTo(CX - op, bot); g.closePath(); g.fill();   // the airway gap
-  for (const sd of [-1, 1]) { const tipX = CX + sd * op;
-    g.fillStyle = lin(g, CX + sd * 200, 0, CX, 0, [[0, '#E8C8D4'], [1, CORD]]); g.strokeStyle = INK; g.lineWidth = 7;
-    g.beginPath(); g.moveTo(CX + sd * 4, top + 10); g.quadraticCurveTo(CX + sd * 230, CY, CX + sd * 190, bot + 20); g.lineTo(tipX + sd * 2, bot); g.lineTo(CX + sd * 6, top + 20); g.closePath(); g.fill(); g.stroke();
-    g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 6; g.beginPath(); g.moveTo(CX + sd * 30, top + 80); g.lineTo(CX + sd * (op * 0.7 + 30), bot - 80); g.stroke(); }
-  // the tiny vessel on the right cord
-  const vx = CX + 120, vy = CY + 40; g.strokeStyle = BLOOD; g.lineWidth = 7 + 4 * ves; g.lineCap = 'round'; g.beginPath(); g.moveTo(vx - 10, vy - 170); g.bezierCurveTo(vx + 30, vy - 90, vx - 20, vy - 20, vx + 15, vy + 60); g.bezierCurveTo(vx + 40, vy + 120, vx + 10, vy + 170, vx + 30, vy + 220); g.stroke();
-  if (ves > 0.05) { g.fillStyle = BLOOD; g.beginPath(); g.arc(vx + 2, vy + 10, 10 + 14 * ves, 0, 7); g.fill(); }
-  if (bleed > 0) { g.save(); g.globalAlpha = 0.92; g.fillStyle = rad(g, 0, 0, 0, 1, [[0, '#7A0018'], [0.6, BLOOD], [1, 'rgba(200,16,46,0)']], 0, 0); g.translate(vx + 5, vy + 10); g.scale(70 + 120 * bleed, 120 + 230 * bleed); g.beginPath(); g.arc(0, 0, 1, 0, 7); g.fill(); g.restore(); }
-  return [vx + 2, vy + 10]; }
+// a FRONT cutaway of his neck (jaw, neck, a window into the throat): the two vocal cords = two pale flaps across the airway like doors, the windpipe rings below.
+// a = how open (0 shut, 1 wide), ves = the vessel pulse on the right cord, bleed = 0..1 (a red bleed spreads over that cord); returns the vessel point
+const WX0 = 300, WX1 = 780, WY0 = 470, WY1 = 1460, CY = 900;
+function cords(g, a, ves, bleed, u) {
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#3A1A7A'], [1, '#1A0E46']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 900, 760, 'rgba(255,170,150,1)', 0.3);
+  g.fillStyle = SKIN258; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(150, 1920); g.lineTo(180, 560); g.quadraticCurveTo(540, 140, 900, 560); g.lineTo(930, 1920); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = shade(SKIN258, -0.15); g.beginPath(); g.moveTo(180, 560); g.quadraticCurveTo(540, 280, 900, 560); g.quadraticCurveTo(540, 420, 180, 560); g.fill();   // the jaw shadow
+  g.fillStyle = '#2FB8E8'; g.beginPath(); g.moveTo(0, 1920); g.lineTo(0, 1700); g.quadraticCurveTo(300, 1600, 540, 1640); g.quadraticCurveTo(780, 1600, 1080, 1700); g.lineTo(1080, 1920); g.closePath(); g.fill(); g.stroke();   // his tee collar
+  g.save(); rr(g, WX0, WY0, WX1 - WX0, WY1 - WY0, 70); g.clip();
+  g.fillStyle = lin(g, 0, WY0, 0, CY, [[0, '#F6B0BE'], [1, '#D8607A']]); g.fillRect(WX0, WY0, WX1 - WX0, CY - WY0 + 40);
+  g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(430, 600, 60, 120, -0.3, 0, 7); g.fill();   // wet shine
+  g.fillStyle = DEEP; g.fillRect(WX0, CY, WX1 - WX0, WY1 - CY);
+  g.fillStyle = lin(g, 380, 0, 700, 0, [[0, '#8ACCE8'], [0.5, '#D8F2FF'], [1, '#8ACCE8']]); g.fillRect(380, CY + 40, 320, WY1 - CY); g.strokeStyle = INK; g.lineWidth = 6; g.strokeRect(380, CY + 40, 320, WY1 - CY);
+  for (let i = 0; i < 6; i++) { g.strokeStyle = 'rgba(60,110,160,0.8)'; g.lineWidth = 12; g.beginPath(); g.moveTo(384, CY + 120 + i * 90); g.quadraticCurveTo(540, CY + 150 + i * 90, 696, CY + 120 + i * 90); g.stroke(); }
+  const gap = 6 + 230 * max(0, a);
+  for (const sd of [-1, 1]) { const wall = sd < 0 ? WX0 : WX1, tip = 540 + sd * gap / 2;
+    g.fillStyle = lin(g, 0, CY - 50, 0, CY + 50, [[0, '#FFFFFF'], [1, '#E2C8D2']]); g.strokeStyle = INK; g.lineWidth = 7;
+    g.beginPath(); g.moveTo(wall, CY - 54); g.lineTo(tip, CY - 10); g.quadraticCurveTo(tip + sd * 12, CY, tip, CY + 10); g.lineTo(wall, CY + 54); g.closePath(); g.fill(); g.stroke(); }
+  const vx = WX1 - 0.42 * (WX1 - 540 - gap / 2) - 30, vy = CY;   // the tiny vessel along the right cord
+  g.strokeStyle = BLOOD; g.lineWidth = 6 + 4 * ves; g.lineCap = 'round'; g.beginPath(); g.moveTo(WX1 - 10, CY - 30); g.bezierCurveTo(vx + 60, CY - 10, vx + 20, CY + 14, vx - 30, CY - 4); g.stroke();
+  if (ves > 0.05) { g.fillStyle = BLOOD; g.beginPath(); g.arc(vx, vy, 6 + 10 * ves, 0, 7); g.fill(); }
+  if (bleed > 0) { g.save(); g.globalAlpha = 0.95; g.translate(vx, vy); g.scale(30 + 110 * bleed, 18 + 34 * bleed); g.fillStyle = rad(g, 0, 0, 0, 1, [[0, '#7A0018'], [0.6, BLOOD], [1, 'rgba(200,16,46,0)']]); g.beginPath(); g.arc(0, 0, 1, 0, 7); g.fill(); g.restore(); }
+  g.restore();
+  g.strokeStyle = INK; g.lineWidth = 12; rr(g, WX0, WY0, WX1 - WX0, WY1 - WY0, 70); g.stroke();
+  return [vx, vy]; }
 export function throatBoard(g, u, o = {}) { const mode = o.mode || 'yell';
   if (mode === 'yell') { const k = ss((u - 0.15) / 0.55);
     // 1) a push into his screaming mouth, 2) down onto the cords slapping together, the vessel swells
     if (k < 1) { bigMouth(g, 1 + 5 * k * k, u); }
     if (k > 0.55) { g.save(); g.globalAlpha = ss((k - 0.55) / 0.45); const s = 0.8 + 0.2 * ss((u - 0.4) / 1.6); g.translate(540, 1000); g.scale(s, s); g.translate(-540, -1000);
       const slap = abs(sin(u * 26)); cords(g, 0.15 + 0.85 * slap, 0.3 + 0.7 * ss((u - (o.vesAt ?? 1.5)) / 0.5) * (0.7 + 0.3 * sin(u * 20)), 0, u);
-      for (let i = 0; i < 3; i++) { const q = fr(u * 2.6 + i / 3), R = 120 + 520 * q; g.strokeStyle = `rgba(255,225,74,${0.8 * (1 - q)})`; g.lineWidth = 14; g.beginPath(); g.ellipse(540, 1000, R, R * 1.3, 0, 0, 7); g.stroke(); }
+      for (let i = 0; i < 3; i++) { const q = fr(u * 2.6 + i / 3), R = 60 + 360 * q; g.strokeStyle = `rgba(255,225,74,${0.85 * (1 - q)})`; g.lineWidth = 12; g.beginPath(); g.arc(540, 900, R, -PI * 0.92, -PI * 0.08); g.stroke(); }
       g.restore();
-      tag(g, 'VOCAL CORDS', 90, 300, 460, 120, 430, 900, ss((u - 0.75) / 0.25));
-      tag(g, 'TINY BLOOD VESSEL', 520, 1500, 500, 120, 680, 1100, ss((u - (o.vesAt ?? 1.5)) / 0.25), '#FF8A9A'); } }
+      tag(g, 'VOCAL CORDS', 60, 200, 520, 130, 400, 880, ss((u - 0.75) / 0.25));
+      tag(g, 'BLOOD VESSEL', 480, 1560, 560, 130, 690, 900, ss((u - (o.vesAt ?? 1.5)) / 0.25), '#FF8A9A'); } }
   else { const at = o.at ?? 0.1, b = ss((u - at) / 0.35), hit = u > at ? exp(-(u - at) * 6) : 0, s = 1.12 + 0.05 * ss(u / 1.0);
     g.save(); g.translate(540 + 18 * hit * sin(u * 70), 1000); g.scale(s, s); g.translate(-540, -1000);
     const V = cords(g, 0.12 + 0.1 * abs(sin(u * 20)) * (1 - b), u < at ? 0.9 + 0.1 * sin(u * 30) : 0, b, u);
-    if (u > at) { glow(g, V[0], V[1], 380, 'rgba(255,255,230,1)', 0.9 * hit); for (let i = 0; i < 10; i++) { const a = i / 10 * 2 * PI + 0.3, d = 40 + 260 * ss((u - at) / 0.4); g.fillStyle = BLOOD; g.beginPath(); g.arc(V[0] + cos(a) * d, V[1] + sin(a) * d * 1.2, 9 * (1 - 0.6 * ss((u - at) / 0.5)), 0, 7); g.fill(); } }
+    if (u > at) { glow(g, V[0], V[1], 300, 'rgba(255,255,230,1)', 0.9 * hit); for (let i = 0; i < 10; i++) { const a = i / 10 * 2 * PI + 0.3, d = 40 + 260 * ss((u - at) / 0.4); g.fillStyle = BLOOD; g.beginPath(); g.arc(V[0] + cos(a) * d * 0.5, V[1] + sin(a) * d * 0.25, 9 * (1 - 0.6 * ss((u - at) / 0.5)), 0, 7); g.fill(); } }
     g.restore(); }
   vig(g, 0.4, 520, 1250); grain(g, u); }
 
@@ -231,11 +239,14 @@ export function winBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [[0
   for (let i = 0; i < 40; i++) { const x = (rnd(i) * 1080 + 60 * sin(u * 2 + i)) % 1080, y = (rnd(i + 50) * 1920 + u * (380 + 200 * rnd(i + 9))) % 1920; g.save(); g.translate(x, y); g.rotate(u * 6 + i); g.fillStyle = ['#FFE14A', '#FF5A8A', '#5AF0A0', '#FFFFFF'][i % 4]; g.fillRect(-10, -5, 20, 10); g.restore(); }
   vig(g, 0.3, 560, 1300); grain(g, u); }
 
-// the scope image on a screen rect (x0, y0, w, h in plate px): the cords from above, a red bleed on one (bleed 0..1)
-export function scopeScreen(g, x0, y0, w, h, t, bleed = 1) { g.save(); g.beginPath(); g.rect(x0, y0, w, h); g.clip(); g.fillStyle = '#0A0A14'; g.fillRect(x0, y0, w, h);
-  const R = 0.46 * min(w, h * 1.1), cx = x0 + w / 2, cy = y0 + h / 2; g.save(); g.beginPath(); g.ellipse(cx, cy, R * 1.05, R * 0.95, 0, 0, 7); g.clip();
-  const s = 2 * R / 1080 * 1.25; g.translate(cx, cy); g.scale(s, s); g.translate(-540, -1000); cords(g, 0.2 + 0.05 * sin(t * 3), 0, bleed, t); g.restore();
-  g.strokeStyle = '#3AE0F0'; g.lineWidth = max(2, 0.012 * w); g.beginPath(); g.ellipse(cx, cy, R * 1.05, R * 0.95, 0, 0, 7); g.stroke();
-  if (bleed > 0.3) { g.strokeStyle = `rgba(255,225,74,${0.6 + 0.4 * sin(t * 10)})`; g.lineWidth = max(3, 0.018 * w); g.beginPath(); g.arc(cx + 0.24 * R, cy + 0.02 * R, 0.3 * R * (1 + 0.08 * sin(t * 10)), 0, 7); g.stroke(); }
-  g.fillStyle = '#E8243A'; g.beginPath(); g.arc(x0 + 0.08 * w, y0 + 0.09 * h, 0.025 * w, 0, 7); g.fill();
+// the scope image on the clinic screen quad Q (4 plate-px corners): dark screen, a round camera view: the cords as two flaps, a red bleed on one (bleed 0..1)
+export function scopeScreen(g, Q, t, bleed = 1) { g.save(); g.beginPath(); Q.forEach((q, i) => i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1])); g.closePath(); g.clip(); g.fillStyle = '#0A0A14'; g.fillRect(-9999, -9999, 30000, 30000);
+  const xs = Q.map((q) => q[0]), ys = Q.map((q) => q[1]), cx = (min(...xs) + max(...xs)) / 2, cy = (min(...ys) + max(...ys)) / 2, R = 0.4 * min(max(...xs) - min(...xs), max(...ys) - min(...ys)), a = 0.25 + 0.05 * sin(t * 3);
+  g.save(); g.beginPath(); g.arc(cx, cy, R, 0, 7); g.clip(); g.fillStyle = rad(g, cx, cy, 0, 1.1 * R, [[0, '#F2A0B0'], [1, '#B8486A']]); g.fillRect(cx - R, cy - R, 2 * R, 2 * R);
+  g.fillStyle = '#2A0818'; g.fillRect(cx - R, cy, 2 * R, R);
+  for (const sd of [-1, 1]) { const tip = cx + sd * a * 0.4 * R; g.fillStyle = '#FBF3F6'; g.strokeStyle = INK; g.lineWidth = max(2, 0.02 * R); g.beginPath(); g.moveTo(cx + sd * R, cy - 0.16 * R); g.lineTo(tip, cy - 0.03 * R); g.lineTo(tip, cy + 0.03 * R); g.lineTo(cx + sd * R, cy + 0.16 * R); g.closePath(); g.fill(); g.stroke(); }
+  if (bleed > 0) { g.save(); g.globalAlpha = 0.95; g.translate(cx + 0.55 * R, cy); g.scale((0.1 + 0.3 * bleed) * R, (0.06 + 0.1 * bleed) * R); g.fillStyle = rad(g, 0, 0, 0, 1, [[0, '#7A0018'], [0.6, BLOOD], [1, 'rgba(200,16,46,0)']]); g.beginPath(); g.arc(0, 0, 1, 0, 7); g.fill(); g.restore(); }
+  g.restore(); g.strokeStyle = '#3AE0F0'; g.lineWidth = max(3, 0.03 * R); g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke();
+  if (bleed > 0.3) { g.strokeStyle = `rgba(255,225,74,${0.6 + 0.4 * sin(t * 10)})`; g.lineWidth = max(4, 0.04 * R); g.beginPath(); g.arc(cx + 0.55 * R, cy, 0.32 * R * (1 + 0.08 * sin(t * 10)), 0, 7); g.stroke(); }
+  g.fillStyle = '#E8243A'; g.beginPath(); g.arc(min(...xs) + 0.08 * (max(...xs) - min(...xs)), min(...ys) + 0.14 * (max(...ys) - min(...ys)), 0.05 * R, 0, 7); g.fill();
   g.restore(); }

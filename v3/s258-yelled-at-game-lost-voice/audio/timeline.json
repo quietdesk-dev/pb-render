@@ -1,0 +1,652 @@
+{
+ "s258_001": {
+  "start": 0.0,
+  "end": 3.315,
+  "onsets": [],
+  "text": "This guy yelled at his game and lost his voice. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "yelled",
+    0.526,
+    0.751
+   ],
+   [
+    "at",
+    0.776,
+    0.826
+   ],
+   [
+    "his",
+    0.851,
+    0.976
+   ],
+   [
+    "game",
+    1.026,
+    1.301
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "lost",
+    1.451,
+    1.676
+   ],
+   [
+    "his",
+    1.701,
+    1.826
+   ],
+   [
+    "voice.",
+    1.876,
+    2.26
+   ],
+   [
+    "Here's",
+    2.551,
+    2.801
+   ],
+   [
+    "why.",
+    2.876,
+    3.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s258_002": {
+  "start": 3.315,
+  "end": 6.645,
+  "onsets": [],
+  "text": "Late at night, his team is losing, and he screams into his headset.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Late",
+    3.626,
+    3.826
+   ],
+   [
+    "at",
+    3.851,
+    3.926
+   ],
+   [
+    "night,",
+    3.976,
+    4.201
+   ],
+   [
+    "his",
+    4.251,
+    4.376
+   ],
+   [
+    "team",
+    4.451,
+    4.676
+   ],
+   [
+    "is",
+    4.701,
+    4.801
+   ],
+   [
+    "losing,",
+    4.876,
+    5.226
+   ],
+   [
+    "and",
+    5.276,
+    5.351
+   ],
+   [
+    "he",
+    5.376,
+    5.451
+   ],
+   [
+    "screams",
+    5.526,
+    5.901
+   ],
+   [
+    "into",
+    5.926,
+    6.076
+   ],
+   [
+    "his",
+    6.101,
+    6.201
+   ],
+   [
+    "headset.",
+    6.251,
+    6.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s258_003": {
+  "start": 6.645,
+  "end": 9.365,
+  "onsets": [],
+  "text": "Suddenly, his voice cracks and goes rough.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Suddenly,",
+    7.051,
+    7.476
+   ],
+   [
+    "his",
+    7.551,
+    7.676
+   ],
+   [
+    "voice",
+    7.726,
+    7.976
+   ],
+   [
+    "cracks",
+    8.051,
+    8.451
+   ],
+   [
+    "and",
+    8.501,
+    8.576
+   ],
+   [
+    "goes",
+    8.626,
+    8.876
+   ],
+   [
+    "rough.",
+    8.951,
+    9.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s258_004": {
+  "start": 9.365,
+  "end": 13.755,
+  "onsets": [],
+  "text": "Inside his throat, a tiny blood vessel on his vocal cords bursts.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    9.701,
+    10.076
+   ],
+   [
+    "his",
+    10.101,
+    10.226
+   ],
+   [
+    "throat,",
+    10.301,
+    10.61
+   ],
+   [
+    "a",
+    10.701,
+    10.751
+   ],
+   [
+    "tiny",
+    10.826,
+    11.176
+   ],
+   [
+    "blood",
+    11.251,
+    11.476
+   ],
+   [
+    "vessel",
+    11.526,
+    11.826
+   ],
+   [
+    "on",
+    11.851,
+    11.926
+   ],
+   [
+    "his",
+    11.951,
+    12.076
+   ],
+   [
+    "vocal",
+    12.126,
+    12.43
+   ],
+   [
+    "cords",
+    12.501,
+    12.876
+   ],
+   [
+    "bursts.",
+    12.951,
+    13.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s258_005": {
+  "start": 13.755,
+  "end": 16.605,
+  "onsets": [],
+  "text": "He keeps yelling anyway, until only a squeak comes out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.826,
+    13.901
+   ],
+   [
+    "keeps",
+    13.951,
+    14.201
+   ],
+   [
+    "yelling",
+    14.251,
+    14.551
+   ],
+   [
+    "anyway,",
+    14.601,
+    15.026
+   ],
+   [
+    "until",
+    15.076,
+    15.3
+   ],
+   [
+    "only",
+    15.351,
+    15.626
+   ],
+   [
+    "a",
+    15.651,
+    15.676
+   ],
+   [
+    "squeak",
+    15.726,
+    16.026
+   ],
+   [
+    "comes",
+    16.076,
+    16.301
+   ],
+   [
+    "out.",
+    16.351,
+    16.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s258_006": {
+  "start": 16.605,
+  "end": 20.325,
+  "onsets": [],
+  "text": "In the morning, his mom asks him something, and nothing comes out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    16.872,
+    16.972
+   ],
+   [
+    "the",
+    16.972,
+    17.022
+   ],
+   [
+    "morning,",
+    17.072,
+    17.447
+   ],
+   [
+    "his",
+    17.522,
+    17.647
+   ],
+   [
+    "mom",
+    17.722,
+    18.047
+   ],
+   [
+    "asks",
+    18.122,
+    18.347
+   ],
+   [
+    "him",
+    18.372,
+    18.497
+   ],
+   [
+    "something,",
+    18.547,
+    18.922
+   ],
+   [
+    "and",
+    18.972,
+    19.047
+   ],
+   [
+    "nothing",
+    19.097,
+    19.422
+   ],
+   [
+    "comes",
+    19.472,
+    19.747
+   ],
+   [
+    "out.",
+    19.797,
+    19.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s258_007": {
+  "start": 20.325,
+  "end": 24.015,
+  "onsets": [],
+  "text": "The doctor slides a tiny camera into his throat and sees the bleed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.497,
+    20.547
+   ],
+   [
+    "doctor",
+    20.597,
+    20.897
+   ],
+   [
+    "slides",
+    20.972,
+    21.347
+   ],
+   [
+    "a",
+    21.372,
+    21.422
+   ],
+   [
+    "tiny",
+    21.497,
+    21.822
+   ],
+   [
+    "camera",
+    21.897,
+    22.247
+   ],
+   [
+    "into",
+    22.272,
+    22.447
+   ],
+   [
+    "his",
+    22.472,
+    22.597
+   ],
+   [
+    "throat",
+    22.672,
+    23.022
+   ],
+   [
+    "and",
+    23.072,
+    23.147
+   ],
+   [
+    "sees",
+    23.247,
+    23.497
+   ],
+   [
+    "the",
+    23.547,
+    23.597
+   ],
+   [
+    "bleed.",
+    23.647,
+    24.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s258_008": {
+  "start": 24.015,
+  "end": 27.265,
+  "onsets": [],
+  "text": "He's not allowed to talk, or even whisper, for days.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    24.397,
+    24.522
+   ],
+   [
+    "not",
+    24.572,
+    24.722
+   ],
+   [
+    "allowed",
+    24.772,
+    25.047
+   ],
+   [
+    "to",
+    25.072,
+    25.147
+   ],
+   [
+    "talk,",
+    25.222,
+    25.597
+   ],
+   [
+    "or",
+    25.672,
+    25.822
+   ],
+   [
+    "even",
+    25.872,
+    26.147
+   ],
+   [
+    "whisper,",
+    26.197,
+    26.522
+   ],
+   [
+    "for",
+    26.597,
+    26.697
+   ],
+   [
+    "days.",
+    26.747,
+    27.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s258_009": {
+  "start": 27.265,
+  "end": 31.03,
+  "onsets": [],
+  "text": "His team wins the next match, and they say it's because he can't talk.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    27.572,
+    27.72
+   ],
+   [
+    "team",
+    27.797,
+    28.097
+   ],
+   [
+    "wins",
+    28.147,
+    28.397
+   ],
+   [
+    "the",
+    28.422,
+    28.472
+   ],
+   [
+    "next",
+    28.522,
+    28.772
+   ],
+   [
+    "match,",
+    28.822,
+    29.097
+   ],
+   [
+    "and",
+    29.147,
+    29.222
+   ],
+   [
+    "they",
+    29.247,
+    29.372
+   ],
+   [
+    "say",
+    29.447,
+    29.647
+   ],
+   [
+    "it's",
+    29.697,
+    29.83
+   ],
+   [
+    "because",
+    29.897,
+    30.122
+   ],
+   [
+    "he",
+    30.147,
+    30.222
+   ],
+   [
+    "can't",
+    30.272,
+    30.48
+   ],
+   [
+    "talk.",
+    30.572,
+    30.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
