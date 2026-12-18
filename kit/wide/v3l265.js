@@ -204,9 +204,9 @@ export default function spec() {
   const pH = X.place(CB, dk, 'hero', 'shy265', oH, 0.25, -1), clipH = pt(CB, 'deskTop')[1] + 30; sit(CB, { p: pH, act: 'shy265', o: oH });
   const pC = X.place(CB, [dk[0] - 2.1 * pH.r, dk[1], dk[2]], 'mate', 'cheer265', oC, 0.25, 1); sit(CB, { p: pC, act: 'cheer265', o: oC });
   const pC2 = X.place(CB, [dk[0] + 2.4 * pH.r, dk[1], dk[2]], 'mate2', 'cheer265', oC2, 0.25, -1); sit(CB, { p: pC2, act: 'cheer265', o: oC2 });
-  const L16 = min(pC.hx, pC2.hx) - 1.95 * pH.r, R16 = max(pC.hx, pC2.hx) + 1.95 * pH.r, z16 = min(X.headZ(pH, 400), 1000 / (R16 - L16)), cx16 = (L16 + R16) / 2, cy16 = pH.hy + 0.7 * pH.r;
+  const L16 = min(pC.hx, pC2.hx) - 1.95 * pH.r, R16 = max(pC.hx, pC2.hx) + 1.95 * pH.r, z16 = min(X.headZ(pH, 400), 1000 / (R16 - L16)), cx16 = (L16 + R16) / 2, zA16 = max(z16 * 0.98, 1080 / 1620 + 0.002), zB16 = max(z16 * 1.03, zA16 * 1.03), cy16 = min(pH.hy + 0.7 * pH.r, 2880 - 960 / zA16 - 4);   // run 3 showed a black band: the row is plate-wide, so the zoom sits at the plate floor; keep the frame bottom inside the 2880 px plate
   X.whip(c15, { dx: 150 });
-  X.shot(CB, c15, END, { label: '16 gag: everyone yells Ahoy, Captain! (two classmates, flag up)', cam: X.KC(c15, [[c15, cx16, cy16, z16 * 0.98], [END, cx16, cy16 - 6, z16 * 1.03]]),
+  X.shot(CB, c15, END, { label: '16 gag: everyone yells Ahoy, Captain! (two classmates, flag up)', cam: X.KC(c15, [[c15, cx16, cy16, zA16], [END, cx16, cy16 - 6, zB16]]),
     people: [{ ...X.who('mate', pC, [[c15, 'cheer265', oC]], { clipBelow: clipH }), yaw: 0.5 }, { ...X.who('mate2', pC2, [[c15, 'cheer265', oC2]], { clipBelow: clipH }), yaw: 0.5 }, { ...X.who('me', pH, [[c15, 'shy265', oH]], { clipBelow: clipH }), yaw: 0.2 }],
     fore: [layer(CB, 'mid'), (g, tl, v, t) => { const h = X.jointAt(pC, 'cheer265', t - c15, oC, 'CF'); if (h[1] < clipH - 0.4 * pC.r) { B.skullFlag(g, h[0], h[1] + 0.1 * pC.r, 0.9 * pC.r / 100, t); fist(g, h[0], h[1], pC.r, CAST.mate.skin); }   // the flag comes up from under the desk with her hand
       const h2 = X.jointAt(pC2, 'cheer265', t - c15, oC2, 'CF'); if (h2[1] < clipH - 0.4 * pC2.r) fist(g, h2[0], h2[1], pC2.r, CAST.mate2.skin); }] });
