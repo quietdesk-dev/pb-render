@@ -63,27 +63,27 @@ export function winterBoard(g, u, o = {}) { const push = 1 + 0.06 * ss(u / 2.2),
   g.save(); g.translate(540, 960); g.scale(push, push); g.translate(-540, -960);
   g.fillStyle = '#E9D2B0'; g.fillRect(-100, -100, 1300, 2200);   // the warm wall
   // outside through the window: a winter street, snow roofs, falling snow
-  const W0 = [120, 260, 960, 1180]; g.save(); rr(g, W0[0], W0[1], W0[2] - W0[0], W0[3] - W0[1], 20); g.clip();
+  const W0 = [120, 160, 960, 960]; g.save(); rr(g, W0[0], W0[1], W0[2] - W0[0], W0[3] - W0[1], 20); g.clip();
   g.fillStyle = lin(g, 0, W0[1], 0, W0[3], [[0, '#8EC5F2'], [1, '#DCEEFF']]); g.fillRect(W0[0], W0[1], 840, 920);
-  for (let i = 0; i < 4; i++) { const x = 140 + i * 230, h = 260 + 60 * rnd(i); g.fillStyle = ['#D85A4A', '#4A7FD8', '#F2B233', '#5AB87A'][i]; g.fillRect(x, 1180 - h, 180, h); g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(x - 20, 1180 - h); g.lineTo(x + 90, 1180 - h - 110); g.lineTo(x + 200, 1180 - h); g.closePath(); g.fill();
-    g.fillStyle = '#FFE58A'; g.fillRect(x + 60, 1180 - h + 60, 50, 50); }
-  g.fillStyle = '#FFFFFF'; g.fillRect(W0[0], 1100, 840, 100);
+  for (let i = 0; i < 4; i++) { const x = 140 + i * 230, h = 260 + 60 * rnd(i); g.fillStyle = ['#D85A4A', '#4A7FD8', '#F2B233', '#5AB87A'][i]; g.fillRect(x, 960 - h, 180, h); g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(x - 20, 960 - h); g.lineTo(x + 90, 960 - h - 110); g.lineTo(x + 200, 960 - h); g.closePath(); g.fill();
+    g.fillStyle = '#FFE58A'; g.fillRect(x + 60, 960 - h + 60, 50, 50); }
+  g.fillStyle = '#FFFFFF'; g.fillRect(W0[0], 880, 840, 100);
   for (let i = 0; i < 70; i++) { const x = W0[0] + fr(rnd(i) + u * 0.04 * (1 + rnd(i + 7))) * 840 + 20 * sin(u * 2 + i), y = W0[1] + fr(rnd(i + 50) + u * 0.22 * (0.6 + rnd(i + 3))) * 920, r = 4 + 7 * rnd(i + 11); g.fillStyle = 'rgba(255,255,255,0.95)'; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
   // frost creeping in from the corners
   for (const [cx, cy] of [[W0[0], W0[1]], [W0[2], W0[1]], [W0[0], W0[3]], [W0[2], W0[3]]]) { g.fillStyle = rad(g, cx, cy, 0, 260, [[0, 'rgba(255,255,255,0.85)'], [1, 'rgba(255,255,255,0)']]); g.fillRect(cx - 300, cy - 300, 600, 600); }
   g.restore();
   g.lineWidth = 26; g.strokeStyle = '#FFFFFF'; rr(g, W0[0], W0[1], W0[2] - W0[0], W0[3] - W0[1], 20); g.stroke(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
-  g.lineWidth = 18; g.strokeStyle = '#FFFFFF'; g.beginPath(); g.moveTo(540, W0[1]); g.lineTo(540, W0[3]); g.moveTo(W0[0], 720); g.lineTo(W0[2], 720); g.stroke();
-  g.fillStyle = '#B07A4A'; g.fillRect(60, 1190, 960, 70); g.strokeStyle = INK; g.lineWidth = 6; g.strokeRect(60, 1190, 960, 70);   // the sill
+  g.lineWidth = 18; g.strokeStyle = '#FFFFFF'; g.beginPath(); g.moveTo(540, W0[1]); g.lineTo(540, W0[3]); g.moveTo(W0[0], 560); g.lineTo(W0[2], 560); g.stroke();
+  g.fillStyle = '#B07A4A'; g.fillRect(60, 970, 960, 70); g.strokeStyle = INK; g.lineWidth = 6; g.strokeRect(60, 970, 960, 70);   // the sill
   // the humidity dial on the sill: the needle sinks from comfy (green) into DRY (red)
-  const DX = 540, DY = 1560, R = 270; g.fillStyle = '#2A2E44'; rr(g, DX - R - 40, DY - R - 40, 2 * R + 80, 2 * R + 140, 50); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
+  const DX = 540, DY = 1300, R = 230; g.fillStyle = '#2A2E44'; rr(g, DX - R - 40, DY - R - 40, 2 * R + 80, 2 * R + 140, 50); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#F8F6EE'; g.beginPath(); g.arc(DX, DY, R, 0, 7); g.fill(); g.stroke();
   const arc = (a0, a1, col) => { g.strokeStyle = col; g.lineWidth = 46; g.beginPath(); g.arc(DX, DY, R - 50, a0, a1); g.stroke(); };
   arc(PI * 0.8, PI * 1.25, '#E8323C'); arc(PI * 1.25, PI * 1.75, '#5AC85A'); arc(PI * 1.75, PI * 2.2, '#3F8FE0');
-  g.fillStyle = '#E8323C'; fitText(g, 'DRY', DX - 150, DY + 40, 170, 80); g.fillStyle = '#2F7FD8'; fitText(g, 'WET', DX + 150, DY + 40, 170, 80);
+  g.fillStyle = '#E8323C'; fitText(g, 'DRY', DX - 110, DY + 75, 150, 80); g.fillStyle = '#2F7FD8'; fitText(g, 'WET', DX + 110, DY + 75, 150, 80);
   const na = lerp(PI * 1.5, PI * 0.95, dry) + 0.04 * sin(u * 9) * dry; g.strokeStyle = INK; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.moveTo(DX, DY); g.lineTo(DX + cos(na) * (R - 40), DY + sin(na) * (R - 40)); g.stroke();
   g.fillStyle = INK; g.beginPath(); g.arc(DX, DY, 26, 0, 7); g.fill();
-  if (dry > 0.6) glow(g, DX - 150, DY - 120, 220, 'rgba(255,60,60,0.8)', 0.35 * (dry - 0.6) / 0.4 * (0.7 + 0.3 * sin(u * 10)));
+  if (dry > 0.6) glow(g, DX - 130, DY - 100, 200, 'rgba(255,60,60,0.8)', 0.35 * (dry - 0.6) / 0.4 * (0.7 + 0.3 * sin(u * 10)));
   g.restore(); vig(g, 0.35, 520, 1250); grain(g, u); }
 
 // the nose cutaway (shared by 'scrape' and 'seal'): a big side-view nose (facing right), the front inside opened up with a web of tiny vessels

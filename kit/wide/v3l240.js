@@ -10,7 +10,7 @@ const ANG = ['class_a', 'clinic_a', 'living_orb', 'kitchen2_i', 'class_b', 'bath
 const X = await S0('s240-picked-nose-bleeding', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.guyB, kind: 'tee', top: '#3FB86A', pants: '#2A2E5A' };
-CAST.mom = { ...REAL_CAST.girlD };
+CAST.mom = { ...REAL_CAST.girlA };   // black hair, darker skin: clearly not the hero's face
 CAST.nurse = { ...REAL_CAST.nurseA };
 CAST.doc = { ...REAL_CAST.docA };
 // ---- acts (hands from the shoulder; the near hand travels on an arc in front of the chest, never over the eyes) ----
@@ -18,8 +18,8 @@ CAST.doc = { ...REAL_CAST.docA };
 //   pick = the index finger points up at the nostril (small wiggle), pinch = a fist at the nose tip (the tissue is drawn by the spec), catch = palm under the nose
 ACTIONS.nose240 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), m = o.m || 'pick';
   P.head += (o.down || 0) + 0.025 * sin(t * 2.3); const S = shoulderOf(P), Hd = headOf(P), up = o.at == null ? 1 : ss((t - o.at) / 0.35), arc = sin(PI * up), R = [S[0] + 24, S[1] + 62];
-  const T = m === 'pick' ? [Hd[0] + 21 + 1.4 * sin(t * 13), Hd[1] + 21 + 1.6 * sin(t * 17)] : m === 'pinch' ? [Hd[0] + 20, Hd[1] + 17 + 0.8 * sin(t * 4)] : m === 'catch' ? [Hd[0] + 22, Hd[1] + 31] : R;
-  const ang = m === 'pick' ? PI / 2 + 0.45 : m === 'pinch' ? 1.6 : m === 'catch' ? 0.7 : 1.1;
+  const T = m === 'pick' ? [Hd[0] + 13 + 1.0 * sin(t * 13), Hd[1] + 18 + 1.2 * sin(t * 17)] : m === 'pinch' ? [Hd[0] + 15, Hd[1] + 15 + 0.8 * sin(t * 4)] : m === 'catch' ? [Hd[0] + 16, Hd[1] + 27] : R;
+  const ang = m === 'pick' ? PI / 2 + 0.2 : m === 'pinch' ? 1.6 : m === 'catch' ? 0.7 : 1.1;
   reach(P, 'F', [lerp(R[0], T[0], up) + 22 * arc, lerp(R[1], T[1], up)], lerp(1.1, ang, up)); P.hF = up > 0.5 ? (m === 'pick' ? 'point' : m === 'pinch' ? 'fist' : m === 'catch' ? 'palm' : 'open') : 'open';
   reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2); P.ex = t > (o.shockAt ?? 99) ? 'shocked' : o.ex || (m === 'pick' ? 'focus' : 'worried'); P.mouth = t > (o.shockAt ?? 99) ? 0.45 : 0.06; return P; };
 // desk240 {at}: at the desk he bows his head over his worksheet, both hands flat on the desk; at `at` the eyes go wide
@@ -57,12 +57,12 @@ export default function spec() {
   const CA = 'class_a', o1 = { m: 'pick', seated: 1 }, T1 = -0.6, p1 = X.place(CA, desk(CA), 'hero', 'nose240', o1, 0.25, 1), z1 = X.headZ(p1, 400), clipA = pt(CA, 'deskTop')[1] + 30; sit(CA, { p: p1, act: 'nose240', o: o1 });
   X.shot(CA, 0, c1, { label: '1 he picks his nose in class (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.3 * p1.r, p1.hy + 130 / z1, z1 * 0.96], [c1, p1.hx + 0.3 * p1.r, p1.hy + 130 / (z1 * 1.06), z1 * 1.06]]),
     people: [{ ...X.who('me', p1, [[T1, 'nose240', o1]], { clipBelow: clipA }), yaw: YW }], fore: [layer(CA, 'mid')] });
-  X.tops(0, c1, [dripAt(p1, 'nose240', o1, T1, YW, (t) => ss((t - 0.75) / 0.6))]);
+  X.tops(0, c1, [dripAt(p1, 'nose240', o1, T1, YW, (t) => 0.3 + 0.7 * ss((t - 0.5) / 0.8))]);
   // ---------- V2 "wouldn't stop bleeding" flash-forward: the nurse's office exam table (clinic_a), a red tissue at his nose, red tissues piled beside him ----------
   const KA = 'clinic_a', o2 = { m: 'pinch', dangle: 1, ex: 'worried' }, q2 = seated(KA, 'patHip', 'hero', 'nose240', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 340), tbl = pt(KA, 'tableTop');
   X.whip(c1, { dx: 150 });
   X.shot(KA, c1, c2, { label: "2 it wouldn't stop bleeding (flash-forward)", cam: X.KC(c1, [[c1, p2.hx - 0.4 * p2.r, p2.hy + 1.9 * p2.r, z2 * 0.97], [c2, p2.hx - 0.4 * p2.r, p2.hy + 1.85 * p2.r, z2 * 1.05]]),
-    people: [{ ...X.who('me', p2, [[c1 - 1, 'nose240', o2]]), yaw: YW }], fore: [(g) => { for (let i = 0; i < 4; i++) B.redTissue(g, p2.hx - (1.3 + 0.55 * i) * p2.r, tbl[1] - 0.15 * p2.r - 0.12 * p2.r * (i % 2), p2.r / 50, 0.8, i); }] });
+    people: [{ ...X.who('me', p2, [[c1 - 1, 'nose240', o2]]), yaw: YW }], fore: [(g) => { for (let i = 0; i < 4; i++) B.redTissue(g, p2.hx - (1.3 + 0.55 * i) * p2.r, tbl[1] - 0.15 * p2.r - 0.12 * p2.r * (i % 2), p2.r / 55, 0.45, i); }] });
   X.tops(c1, c2, [tissueAt(p2, 'nose240', o2, c1 - 1, YW, (t) => 0.5 + 0.5 * ss((t - c1) / 1.2))]);
   // ---------- V3 [board] "It's winter, the air is dry": the frosty window + the humidity dial sinks into DRY (after 3.0 s) ----------
   X.whip(c2, { zoom: 0.16 });
@@ -88,13 +88,12 @@ export default function spec() {
     people: [{ ...X.who('me', p7, [[c6, 'nose240', o7]], { clipBelow: 2240 + 30 }), yaw: YW }], fore: [layer(CB, 'mid')] });
   X.tops(c6, c7, [dripAt(p7, 'nose240', o7, c6, YW, (t) => ss((t - w(4, 'blood')) / 0.5))]);
   // ---------- V8 "dripping onto his paper.": class_a, bowed over his worksheet; red drops fall and land on it ----------
-  const o8 = { at: w(4, 'onto') - c7 }, p8 = X.place(CA, desk(CA), 'hero', 'desk240', o8, 0.25, 1), z8 = X.headZ(p8, 360); sit(CA, { p: p8, act: 'desk240', o: o8 });
-  const WX = p8.hx + 0.35 * p8.r, WY = clipA + 0.7 * p8.r, WW = 2.6 * p8.r, N8 = NOSE(p8, 'desk240', o8, c7, YW), DT = [w(4, 'dripping') + 0.1, w(4, 'onto') + 0.05, w(4, 'his') + 0.1, w(4, 'paper') + 0.1, w(4, 'paper') + 0.45];
+  const p8 = X.place(CA, desk(CA), 'hero', 'desk240', {}, 0.25, 1), WX = p8.hx + 0.35 * p8.r, WY = clipA + 0.7 * p8.r, WW = 2.6 * p8.r, z8 = 1080 / (1.35 * WW), cy8 = WY - 0.75 * WW, top8 = cy8 - 960 / z8;
+  const DT = [w(4, 'dripping') + 0.05, w(4, 'onto') - 0.05, w(4, 'his') + 0.05, w(4, 'paper') + 0.05, w(4, 'paper') + 0.4, w(4, 'paper') + 0.75], DX = [0.18, 0.26, 0.1, 0.3, 0.05, 0.22];
   X.whip(c7, { dx: 150 });
-  X.shot(CA, c7, c8, { label: '8 drops land on his worksheet', cam: X.KC(c7, [[c7, p8.hx + 0.3 * p8.r, (p8.hy + WY) / 2 + 0.2 * p8.r, z8 * 0.97], [c8, p8.hx + 0.3 * p8.r, (p8.hy + WY) / 2 + 0.25 * p8.r, z8 * 1.05]]),
-    people: [{ ...X.who('me', p8, [[c7, 'desk240', o8]], { clipBelow: clipA }), yaw: YW }], fore: [layer(CA, 'mid'), (g, tl, v, t) => { B.worksheet(g, WX, WY, WW, DT.filter((d) => t > d + 0.3).length + ss((t - 0.0) / 0.1) * 0, t);
-      const N = N8(t); for (const d of DT) B.fallDrop(g, N[0], N[1] + 0.1 * p8.r, WY - 0.2 * WW * 0.36, p8.r / 40, (t - d) / 0.3); }] });
-  X.tops(c7, c8, [dripAt(p8, 'desk240', o8, c7, YW, () => 0.6)]);
+  X.shot(CA, c7, c8, { label: '8 insert: drops land on his math worksheet', so: { pov: true }, cam: X.KC(c7, [[c7, WX, cy8, z8 * 0.97], [c8, WX, cy8 + 0.05 * WW, z8 * 1.06]]),
+    fore: [layer(CA, 'mid'), (g, tl, v, t) => { B.worksheet(g, WX, WY, WW, DT.filter((d) => t > d + 0.3).length, t);
+      DT.forEach((d, i) => B.fallDrop(g, WX + DX[i] * WW, top8 - 20, WY - (0.55 - 0.03 * i) * 0.36 * WW, WW / 120, (t - d) / 0.3)); }] });
   X.key(c7, c8, 'paper', () => [WX - WW / 2, WY - 0.36 * WW, WX + WW / 2, WY]);
   // ---------- V9 "He pinches his nose, but the blood": the bathroom mirror, he pinches with a tissue (it reddens) ----------
   const BM = 'bath_m', o9 = { m: 'pinch', at: w(5, 'pinches') - c8 - 0.25 }, p9 = standOn(X, BM, 'mir', 'hero', 'nose240', o9, 1), z9 = X.headZ(p9, 430);
@@ -122,12 +121,12 @@ export default function spec() {
   X.tops(c11, c12, [tissueAt(pC, 'nose240', o12, c11 - 1, YW, () => 1), dripAt(pC, 'nose240', o12, c11 - 1, YW, (t) => 0.4 + 0.6 * ss((t - c11 - 0.2) / 0.6))]);
   // ---------- V13 "the ER, a doctor": er2_w, he sits propped up in the bed, the doctor stands straight beside him and points a penlight ----------
   const propped = (ang, who, act, o, f = 1, dy = 1.05) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
-  const EW = 'er2_w', oW = { ex: 'worried' }, pW0 = X.place(EW, 'head', 'hero', 'bedUp240', oW, 0.25, 1), pE = propped(EW, 'hero', 'bedUp240', oW), pD = X.place(EW, [pW0.hx - 2.7 * pW0.r, pW0.hy - 2.6 * pW0.r, ppm(EW, 'head') * 0.95], 'doc', 'point', {}, 0.25, 1);
+  const EW = 'er2_w', oW = { ex: 'worried' }, pW0 = X.place(EW, 'head', 'hero', 'bedUp240', oW, 0.25, 1), pE = propped(EW, 'hero', 'bedUp240', oW), pD = X.place(EW, [pW0.hx - 2.7 * pW0.r, pW0.hy - 2.6 * pW0.r, ppm(EW, 'head') * 0.95], 'doc', 'calmWatch', { ex: 'focus' }, 0.25, 1);
   sit(EW, { p: pE, act: 'bedUp240', o: oW });
   const zE = min(X.headZ(pE, 330), 1080 / (abs(pE.hx - pD.hx) + 3.4 * pE.r)), cxE = (pE.hx + pD.hx) / 2, cyE = (pE.hy + pD.hy) / 2 + 1.3 * pE.r, clipEm = pt(EW, 'bedEdge')[1];
   X.whip(c12, { dx: 150 });
   X.shot(EW, c12, c13, { label: '13 the ER: a doctor checks his nose', cam: X.KC(c12, [[c12, cxE, cyE, zE * 0.95], [c13, cxE, cyE - 0.1 * pE.r, zE * 1.04]]),
-    people: [X.who('doc', pD, [[c12 - 0.3, 'point', {}]], { clipBelow: clipEm }), { ...X.who('me', pE, [[c12 - 1, 'bedUp240', oW]], { clipBelow: pE.hy + 3.3 * pE.r }), front: true, yaw: YW }], fore: [layer(EW, 'mid')] });
+    people: [X.who('doc', pD, [[c12 - 0.3, 'calmWatch', { ex: 'focus' }]], { clipBelow: clipEm }), { ...X.who('me', pE, [[c12 - 1, 'bedUp240', oW]], { clipBelow: pE.hy + 3.3 * pE.r }), front: true, yaw: YW }], fore: [layer(EW, 'mid')] });
   // ---------- V14 [board] "finds the broken vessel and seals it with a": the cautery stick touches the torn vessel, a tiny spark, it seals ----------
   X.whip(c13, { zoom: 0.16 });
   X.board(B.noseBoard, c13, c14, { label: '14 board: a tiny burn seals the vessel', bg: '#F7A7B0', o: { mode: 'seal', touchAt: w(7, 'seals') - c13 }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 940, 1.07]], false) });
@@ -146,12 +145,12 @@ export default function spec() {
   X.whip(c16, { dx: -150 });
   X.shot(CP, c16, tGag, { label: '17 gauze stuffed up his nose (car profile)', cam: X.KC(c16, [[c16, p17.hx + 0.9 * p17.r * p17.f, p17.hy + 1.4 * p17.r, z17 * 0.97], [tGag, p17.hx + 0.85 * p17.r * p17.f, p17.hy + 1.35 * p17.r, z17 * 1.06]]),
     people: [{ ...X.who('me', p17, [[c16 - 1, 'nose240', q17.o]]), yaw: YW }], fore: [layer(CP, 'console')] });
-  X.tops(c16, tGag, [(g, tl, v, t) => { const N = NOSE(p17, 'nose240', q17.o, c16 - 1, YW)(t); B.gauzePlug(g, N[0], N[1], p17.f, p17.r / 26); }]);
+  X.tops(c16, tGag, [(g, tl, v, t) => { const N = NOSE(p17, 'nose240', q17.o, c16 - 1, YW)(t); B.gauzePlug(g, N[0], N[1], p17.f, p17.r / 85); }]);
   // ---------- V18 THE GAG (hard cut, music stops): picture day: the mottled blue backdrop, the stool, the PICTURE DAY banner; a forced grin + the gauze; FLASH ----------
   const oG = { flashAt: tPic - tGag + 0.1 }, qG = seated(KA, 'patHip', 'hero', 'grin240', oG, 1), pG = qG.p, zG = X.headZ(pG, 360), hipG = X.jointAt(pG, 'grin240', 0, oG, 'H')[1];
   X.shot(KA, tGag, END, { label: '18 gag: school picture day with gauze', so: { picday: 1 }, cam: X.KC(tGag, [[tGag, pG.hx, pG.hy + 1.6 * pG.r, zG * 0.95], [END, pG.hx, pG.hy + 1.5 * pG.r, zG * 1.03]]),
     people: [{ ...X.who('me', pG, [[tGag, 'grin240', oG]]), yaw: 0.35 }], fore: [(g, tl, v, t) => B.flash(g, pG.hx - 3 * pG.r, pG.hy - 1.5 * pG.r, 6 * pG.r, t > tPic + 0.1 ? 1 - ss((t - tPic - 0.1) / 0.45) : 0)] });
-  X.tops(tGag, END, [(g, tl, v, t) => { const N = NOSE(pG, 'grin240', oG, tGag, 0.35)(t); B.gauzePlug(g, N[0], N[1], pG.f, pG.r / 26); }]);
+  X.tops(tGag, END, [(g, tl, v, t) => { const N = NOSE(pG, 'grin240', oG, tGag, 0.35)(t); B.gauzePlug(g, N[0], N[1], pG.f, pG.r / 85); }]);
   // ---------- plates: seats, the clinic clock, the picture-day set ----------
   regPlate(KA, (g, tl, v, so, t) => { (SE[KA] || []).forEach((f) => f()); if (so.picday) B.picDay(g, pG.hx, pG.hy, pG.r, hipG, t); });
   regPlate(KW, (g, tl, v, so, t) => { (SE[KW] || []).forEach((f) => f()); if (so.clk) clockHands(g, CKW, RcW, 10 * 60 + 30 * ss((t - so.clk[0]) / (so.clk[1] - so.clk[0]))); });
