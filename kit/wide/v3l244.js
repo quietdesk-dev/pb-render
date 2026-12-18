@@ -14,7 +14,7 @@ const ANG = ['bed_teen_a', 'bed_door', 'kitchen_a', 'kitchen_d', 'kitchen_e', 'l
 const X = await S0('s244-microwaved-water', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.guyC, beard: null, kind: 'tee', top: '#F2852A', pants: '#2A2E5A' };   // never change skin for a gag (burn = red flush + steam)
-CAST.dad = { ...REAL_CAST.guyD, skin: SKIN.s4, hairCol: HAIRC.black, brow: HAIRC.black, beardCol: HAIRC.black, top: '#3A6AC8' };   // same skin + hair as the hero
+CAST.dad = { ...REAL_CAST.guyD, skin: SKIN.s4, hairCol: HAIRC.black, brow: HAIRC.black, beardCol: HAIRC.black, top: '#3A6AC8', hair: REAL_CAST.guyC.hair, pants: '#2E3A5C', shoe: '#2A2A30' };   // same skin + hair as the hero
 CAST.plumb = { ...REAL_CAST.guyB, kind: 'polo', top: '#2A52C4', pants: '#2A2E3A' };
 addProp('mug244', 7.5, 'h', { rot: 0, use: [0, 0], band: 3, draw: B.mugDraw });
 addProp('tin244', 8.5, 'h', { rot: 0, use: [0, 0], band: 3, draw: B.tinDraw });
