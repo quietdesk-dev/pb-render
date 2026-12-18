@@ -20,7 +20,7 @@ const mouthR = (P, yaw) => { const H = headOf(P), a = P.lean + P.head, mx = 0.86
 const wav = (t) => 0.5 + 0.5 * sin(2 * PI * t / 0.9);   // the pain comes in waves (0.9 s)
 // push262 {g0, g1, a0, a1}: seated at the table, the front palm slides the glass (rig target g0 -> g1) away; "nah" (the head shake is the yaw)
 ACTIONS.push262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - o.a0) / (o.a1 - o.a0));
-  reach(P, 'F', [lerp(o.g0[0], o.g1[0], k), lerp(o.g0[1], o.g1[1], k)], 0.15); P.hF = 'palm'; reach(P, 'B', [S[0] + 24, S[1] + 52], 0.3); P.hB = 'palm';
+  reach(P, 'F', [lerp(o.g0[0], o.g1[0], k), lerp(o.g0[1], o.g1[1], k)], 0.15); P.hF = 'palm'; const nb = ss((t - 0.6) / 0.25); reach(P, 'B', [S[0] + lerp(24, 22, nb) + 3 * sin(t * 10) * nb, S[1] + lerp(52, 14, nb)], lerp(0.3, -1.4, nb)); P.hB = nb > 0.5 ? 'spread' : 'palm';
   P.head += 0.06 + 0.04 * sin(t * 3); P.lean += 0.05 + 0.05 * k + 0.02 * sin(t * 2.3); P.ex = 'flat'; P.mouth = 0.08; return P; };
 // clutch262 {seated, bed, dangle}: both hands at his side (the kidney side), rocking in waves of pain
 ACTIONS.clutch262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated ?? 1, dangle: o.dangle }), S = shoulderOf(P), q = wav(t);
@@ -47,7 +47,7 @@ ACTIONS.wait262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, d
 // stretch262: on the bed edge, a big morning stretch (arms up and out, away from the face), a yawn; he feels nothing yet
 ACTIONS.stretch262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - 0.1) / 0.45) * (1 - ss((t - 1.35) / 0.35));
   P.head += -0.12 * k + 0.04 * sin(t * 2.4); P.lean += -0.06 * k + 0.02 * sin(t * 1.8);
-  reach(P, 'F', [lerp(S[0] + 28, S[0] + 46, k), lerp(S[1] + 54, S[1] - 34, k)], lerp(0.3, -1.0, k)); P.hF = 'open'; reach(P, 'B', [lerp(S[0] + 22, S[0] - 30, k), lerp(S[1] + 56, S[1] - 30, k)], lerp(0.3, -2.0, k)); P.hB = 'open';
+  reach(P, 'F', [lerp(S[0] + 28, S[0] + 46, k), lerp(S[1] + 54, S[1] - 34, k)], lerp(0.3, -1.0, k)); P.hF = 'open'; reach(P, 'B', [lerp(S[0] + 22, S[0] - 16, k), lerp(S[1] + 56, S[1] - 18, k)], lerp(0.3, -2.0, k)); P.hB = 'open';
   P.ex = k > 0.4 ? 'tired' : 'calm'; P.mouth = 0.1 + 0.45 * k; P.mouthO = k > 0.4 ? 1 : 0; return P; };
 // stab262 {at, yaw}: at his desk writing; at `at` a jolt: both hands to his side, he hunches (moderate lean: the head stays on the collar)
 ACTIONS.stab262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.at ?? 0.6)) / 0.18), q = wav(t);
@@ -64,7 +64,7 @@ ACTIONS.cup262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = should
 // slurp262 {up, yaw}: at his desk, leaning to the straw (hands flat by the jug), then at `up` the front hand shoots up high and waves
 ACTIONS.slurp262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.up ?? 1)) / 0.2);
   P.head += lerp(0.2, -0.05, k) + 0.04 * sin(t * 10); P.lean += lerp(0.14, 0.02, k) + 0.02 * sin(t * 3); P._m = mouthR(P, o.yaw ?? 0.4);
-  reach(P, 'F', [lerp(S[0] + 34, S[0] + 12 + 4 * sin(t * 12), k), lerp(S[1] + 52, S[1] - 58, k)], lerp(0.2, -1.6, k)); P.hF = k > 0.5 ? 'open' : 'palm';
+  reach(P, 'F', [lerp(S[0] + 34, S[0] + 30 + 4 * sin(t * 12), k), lerp(S[1] + 52, S[1] - 52, k)], lerp(0.2, -1.4, k)); P.hF = k > 0.5 ? 'open' : 'palm';
   reach(P, 'B', [S[0] + 28, S[1] + 54], 0.3); P.hB = 'palm'; P.ex = k > 0.4 ? 'scared' : 'happy'; P.mouth = k > 0.4 ? 0.2 : 0.06; return P; };
 // teach262: the teacher, standing, back fist on her hip, front fist holds the pass up and taps it; a flat squint (she doesn't buy it)
 ACTIONS.teach262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), tp = max(0, sin(t * 7));
@@ -85,11 +85,11 @@ export default function spec() {
   const c7 = w(4, 'inside') - 0.05, c8 = w(4, 'pee') - 0.05, c9 = w(5, 'in') - 0.05, c10 = w(6, 'the') - 0.05, c11 = w(6, 'the', 1) - 0.05, c12 = w(7, 'a') - 0.05, c13 = w(7, 'the') - 0.05;
   const c14 = w(8, 'with') - 0.05, c15 = w(8, 'he') - 0.05, tGag = w(9, 'now') - 0.05, c17 = w(9, 'thinks') - 0.05;
   // ---------- V1 FRAME 0 (kitchen_b table): he slides a full glass of water away, "nah" (head shake) ----------
-  const KB = 'kitchen_b', T1 = -0.5, yT = pt(KB, 'plate')[1] + 8, p1a = X.place(KB, 'seatHip', 'hero', 'calmWatch', { seated: 1 }, 0.25, 1, { by: 'hip' }), sG = 0.85 * p1a.r / 175;
-  const gx0 = p1a.hx + 0.95 * p1a.r, gx1 = p1a.hx + 1.55 * p1a.r, hy1 = yT - 0.45 * 175 * sG, hOff = 0.28 * p1a.r;
+  const KB = 'kitchen_b', T1 = -0.5, yT = pt(KB, 'plate')[1] + 8, p1a = X.place(KB, 'seatHip', 'hero', 'calmWatch', { seated: 1 }, 0.25, 1, { by: 'hip' }), sG = 1.15 * p1a.r / 175;
+  const gx0 = p1a.hx + 0.85 * p1a.r, gx1 = p1a.hx + 1.45 * p1a.r, hy1 = yT - 0.5 * 175 * sG, hOff = 0.33 * p1a.r;
   const o1 = { g0: toRig(p1a, [gx0 - hOff, hy1]), g1: toRig(p1a, [gx1 - hOff, hy1]), a0: 0.3, a1: 1.2 }, q1 = seated(KB, 'seatHip', 'hero', 'push262', o1), p1 = q1.p, z1 = X.headZ(p1, 420);
   const gX = (t) => lerp(gx0, gx1, ss((t - T1 - o1.a0) / (o1.a1 - o1.a0)));
-  X.shot(KB, 0, c1, { label: '1 he slides the water away (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.5 * p1.r, p1.hy + 1.25 * p1.r, z1 * 0.97], [c1, p1.hx + 0.55 * p1.r, p1.hy + 1.2 * p1.r, z1 * 1.05]]),
+  X.shot(KB, 0, c1, { label: '1 he slides the water away (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.55 * p1.r, p1.hy + 0.85 * p1.r, z1 * 0.97], [c1, p1.hx + 0.6 * p1.r, p1.hy + 0.8 * p1.r, z1 * 1.06]]),
     people: [{ ...X.who('me', p1, [[T1, 'push262', o1]]), yawAt: (tl) => 0.4 + 0.5 * sin(tl * 11) * ss((tl - 0.25) / 0.2) }], fore: [layer(KB, 'mid'), (g, tl, v, t) => B.waterGlass(g, gX(t), yT, sG, t)] });
   X.key(0, c1, 'glass', (t) => [gX(t) - 45 * sG, yT - 175 * sG, gX(t) + 45 * sG, yT]);
   // ---------- V2 "ended up in the ER." (er2_a): propped up in the ER bed, both hands at his side, waves of pain ----------
@@ -111,9 +111,9 @@ export default function spec() {
       (g, tl, v, t) => { const P = ACTIONS.chug262(t - c3, o4), C = X.jointAt(p4, 'chug262', t - c3, o4, 'CF'), M = [p4.x + P._m[0] * p4.sc * p4.f, p4.y + P._m[1] * p4.sc]; B.sodaCan(g, C[0], C[1] - 0.05 * p4.r, sC, atan2(M[1] - C[1], M[0] - C[0]) + PI / 2); }] });
   keyAt(c3, c4, 'can', p4, 'chug262', o4, c3, 'CF', 0.3 * p4.r, 0.3 * p4.r);
   // ---------- V5 "and sweats through soccer practice." (field_a, waist-up): hands on hips, panting, sweat flying ----------
-  const FD = 'field_a', o5 = {}, p5 = standOn(X, FD, 'field', 'hero', 'pant262', o5, 1), z5 = X.headZ(p5, 430);
+  const FD = 'field_a', o5 = {}, p5 = standOn(X, FD, 'field', 'hero', 'pant262', o5, 1), z5 = X.headZ(p5, 470);
   X.whip(c4, { dx: -150 });
-  X.shot(FD, c4, c5, { label: '5 he sweats through soccer practice', cam: X.KC(c4, [[c4, p5.hx + 0.2 * p5.r, p5.hy + (960 - 820) / z5, z5 * 0.97], [c5, p5.hx + 0.2 * p5.r, p5.hy + (960 - 820) / z5, z5 * 1.05]]),
+  X.shot(FD, c4, c5, { label: '5 he sweats through soccer practice', cam: X.KC(c4, [[c4, p5.hx + 0.2 * p5.r, p5.hy - (1020 - 960) / z5, z5 * 0.97], [c5, p5.hx + 0.2 * p5.r, p5.hy - (1020 - 960) / z5, z5 * 1.05]]),
     people: [{ ...X.who('me', p5, [[c4, 'pant262', o5]]), yaw: 0.3 }], fore: [(g, tl, v, t) => { const h = X.jointAt(p5, 'pant262', t - c4, o5, 'Hd'); B.sweat(g, h[0], h[1], p5.rh || p5.r, t, 1); }] });
   // ---------- V6 "He hardly ever pees," (bath_s): on the closed lid, bored, waiting ----------
   const BS = 'bath_s', o6 = { dangle: 1, swing: 0 }, q6 = seated(BS, 'loHip', 'hero', 'wait262', o6, -1), p6 = q6.p, z6 = X.headZ(p6, 400);
@@ -148,11 +148,11 @@ export default function spec() {
     people: [X.who('mom', pD, [[c11 - 1, qD.act, qD.o]])], fore: [layer(CD, 'dash')] });
   X.shake(c11 + 0.3, 10, 0.5);
   // ---------- V13 "A scan shows" (er2_w): the doctor alone holds up the scan film ----------
-  const oD = { hy: 2, talk: 1 }, pDc = X.place(EW, 'nurse', 'doc', 'hold262', oD, 0.25, -1), zDc = X.headZ(pDc, 430), hD = jW(pDc, 'hold262', oD, c12), sF = 1.0 * pDc.r / 230;
+  const oD = { hy: 26, talk: 1 }, pDc = X.place(EW, 'nurse', 'doc', 'hold262', oD, 0.25, -1), zDc = X.headZ(pDc, 430), hD = jW(pDc, 'hold262', oD, c12), sF = 1.0 * pDc.r / 230;
   X.whip(c12, { dx: 150 });
   X.shot(EW, c12, c13, { label: '13 a scan shows (doctor, film)', cam: X.KC(c12, [[c12, pDc.hx - 0.9 * pDc.r, pDc.hy + 0.7 * pDc.r, zDc * 0.97], [c13, pDc.hx - 0.9 * pDc.r, pDc.hy + 0.65 * pDc.r, zDc * 1.03]]),
-    people: [X.who('doc', pDc, [[c12, 'hold262', oD]], { clipBelow: pDc.hy + 3.45 * pDc.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => { const h = hD(t); B.scanFilm(g, h[0] - 0.05 * pDc.r, h[1] + 0.12 * pDc.r, sF, 0.1, t); }] });
-  keyAt(c12, c13, 'film', pDc, 'hold262', oD, c12, 'CF', 0.5 * pDc.r, 0.5 * pDc.r, -0.4 * pDc.r);
+    people: [X.who('doc', pDc, [[c12, 'hold262', oD]], { clipBelow: pDc.hy + 3.45 * pDc.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => { const h = hD(t); B.scanFilm(g, h[0] - 0.05 * pDc.r, h[1] + 0.12 * pDc.r + 230 * sF, sF, 0.1, t); }] });
+  keyAt(c12, c13, 'film', pDc, 'hold262', oD, c12, 'CF', 0.5 * pDc.r, 0.5 * pDc.r, 0.5 * pDc.r);
   // ---------- V14 [board] "the stone stuck in the tube to his bladder." (the scan screen: the stone slides down and sticks on 'stuck') ----------
   X.whip(c13, { zoom: 0.16 });
   X.board(B.scanBoard262, c13, c14, { label: '14 board: the stone stuck in the tube', bg: '#1C2A4A', o: { stuckAt: w(7, 'stuck') - c13 + 0.1 }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 990, 1.06]], false) });
@@ -161,7 +161,7 @@ export default function spec() {
   X.whip(c14, { dx: -150 });
   X.shot(E15, c14, c15, { label: '15 fluids and medicine (IV)', cam: X.KC(c14, [[c14, p15.hx + 0.5 * p15.r, p15.hy + 0.5 * p15.r, z15 * 0.97], [c15, p15.hx + 0.5 * p15.r, p15.hy + 0.45 * p15.r, z15 * 1.04]]),
     people: [{ ...X.who('me', p15, [[c14 - 1, 'rest262', o15]], { clipBelow: p15.hy + 0.95 * p15.r }), front: true }], fore: [layer(E15, 'blanket'), layer(E15, 'rails')],
-    so: { under: (g, tl, v, t) => B.ivBag(g, IV[0], IV[1] + 30, 1.25 * p15.r / 180, t) } });
+    so: { under: (g, tl, v, t) => { const bx = p15.hx + 1.55 * p15.r, by = p15.hy - 1.9 * p15.r; g.save(); g.strokeStyle = '#9AA4B4'; g.lineWidth = 0.07 * p15.r; g.beginPath(); g.moveTo(bx + 0.5 * p15.r, by - 1.5 * p15.r); g.lineTo(bx + 0.5 * p15.r, by + 4 * p15.r); g.moveTo(bx + 0.5 * p15.r, by - 0.1 * p15.r); g.lineTo(bx, by - 0.1 * p15.r); g.stroke(); g.restore(); B.ivBag(g, bx, by, 1.15 * p15.r / 180, t); } } });
   // ---------- V16 "he finally pees it out." (bath_m mirror): he holds up a little cup with the tiny stone, a big relieved grin ----------
   const BM = 'bath_m', o16 = { at: w(8, 'out') - c15 - 0.35 }, p16 = standOn(X, BM, 'mir', 'hero', 'cup262', o16, 1), z16 = X.headZ(p16, 420), hC = jW(p16, 'cup262', o16, c15), sU = 0.55 * p16.r / 110;
   X.whip(c15, { dx: 150 });
@@ -178,10 +178,10 @@ export default function spec() {
   X.key(tGag, c17, 'jug', () => [jx - 95 * sJ, jy - 385 * sJ, jx + 155 * sJ, jy]);
   // ---------- V18 "thinks he's faking all the bathroom trips." (class_a): the teacher alone, a flat squint, the BATHROOM pass; the trip tally on the chalkboard behind her ----------
   const CA = 'class_a', oT = {}, pT = X.place(CA, 'head', 'teach', 'teach262', oT, 0.25, -1), zT = X.headZ(pT, 420), hT = jW(pT, 'teach262', oT, c17), BD = pt(CA, 'board');
-  const pass = (g, tl, v, t) => { const h = hT(t), r = pT.r; g.save(); g.translate(h[0] - 0.05 * r, h[1]); g.rotate(-0.25); g.fillStyle = '#C98A4E'; g.strokeStyle = INK; g.lineWidth = max(3, 0.04 * r); g.beginPath(); g.roundRect(-0.16 * r, -0.95 * r, 0.32 * r, 0.75 * r, 0.06 * r); g.fill(); g.stroke();
+  const pass = (g, tl, v, t) => { const h = hT(t), r = pT.r; g.save(); g.translate(h[0] - 0.05 * r, h[1]); g.rotate(-0.25); g.scale(1.3, 1.3); g.fillStyle = '#C98A4E'; g.strokeStyle = INK; g.lineWidth = max(3, 0.04 * r); g.beginPath(); g.roundRect(-0.16 * r, -0.95 * r, 0.32 * r, 0.75 * r, 0.06 * r); g.fill(); g.stroke();
     g.fillStyle = '#A86A34'; g.fillRect(-0.06 * r, -0.25 * r, 0.12 * r, 0.3 * r); g.save(); g.translate(0, -0.58 * r); g.rotate(-PI / 2); fitText(g, 'BATHROOM', 0, 0, 0.64 * r, 0.22 * r, { col: '#FFFFFF' }); g.restore(); g.restore(); };
   X.whip(c17, { dx: -150 });
-  X.shot(CA, c17, END, { label: '18 gag: the teacher thinks he is faking (tally)', so: { under: (g) => B.tallySign(g, pT.hx - 1.6 * pT.r, BD[1] + 40, 1.6 * pT.r, 1.2 * pT.r, 17) },
+  X.shot(CA, c17, END, { label: '18 gag: the teacher thinks he is faking (tally)', so: { under: (g) => B.tallySign(g, pT.hx - 0.3 * pT.r, pT.hy - 1.15 * pT.r - 0.7 * pT.r, 2.9 * pT.r, 1.4 * pT.r, 17) },
     cam: X.KC(c17, [[c17, pT.hx - 0.7 * pT.r, pT.hy + 0.75 * pT.r, zT * 0.97], [END, pT.hx - 0.7 * pT.r, pT.hy + 0.7 * pT.r, zT * 1.04]]),
     people: [{ ...X.who('teach', pT, [[c17, 'teach262', oT]], { clipBelow: pt(CA, 'deskTop')[1] + 30 }), yaw: 0.5 }], fore: [layer(CA, 'mid'), pass] });
   keyAt(c17, END, 'pass', pT, 'teach262', oT, c17, 'CF', 0.25 * pT.r, 0.5 * pT.r, -0.55 * pT.r);
