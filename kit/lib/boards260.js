@@ -85,9 +85,12 @@ function germ(g, x, y, r, t, col = '#7ED83A', k = 1) {   // a cartoon germ: a ro
   g.fillStyle = rad(g, -r * 0.3, -r * 0.3, r * 0.1, r * 1.2, [[0, shade(col, 0.4)], [1, col]]); g.fill(); g.strokeStyle = INK; g.lineWidth = r * 0.12; g.stroke();
   for (const ex of [-0.32, 0.32]) { ell(g, ex * r, -0.15 * r, 0.24 * r, 0.3 * r, 0, '#FFFFFF'); ell(g, ex * r + 0.06 * r, -0.1 * r, 0.11 * r, 0.14 * r, 0, INK); }
   g.strokeStyle = INK; g.lineWidth = r * 0.09; g.beginPath(); g.arc(0, 0.25 * r, 0.25 * r, 0.2, PI - 0.2); g.stroke(); g.restore(); }
-function glove(g, x, y, a, s, col = '#7A6AE8') {   // a gloved fingertip pad (thumb + index pinch shape)
-  g.save(); g.translate(x, y); g.rotate(a); g.scale(s, s); g.fillStyle = lin(g, -60, 0, 60, 0, [[0, shade(col, -0.2)], [1, shade(col, 0.15)]]); g.strokeStyle = INK; g.lineWidth = 7;
-  rr(g, -60, -40, 340, 120, 60); g.fill(); g.stroke(); rr(g, -50, 70, 300, 110, 55); g.fill(); g.stroke(); g.fillStyle = 'rgba(255,255,255,0.3)'; rr(g, -20, -20, 200, 24, 12); g.fill(); g.restore(); }
+function finger(g, x, y, a, wd, col, nail) {   // a long finger whose TIP is at (x, y), running back off-frame along angle a (attached to a hand outside the frame)
+  g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = lin(g, 0, -wd / 2, 0, wd / 2, [[0, shade(col, 0.12)], [1, shade(col, -0.2)]]); g.strokeStyle = INK; g.lineWidth = 7;
+  g.beginPath(); g.moveTo(1600, -wd / 2); g.lineTo(wd / 2, -wd / 2); g.arc(wd / 2, 0, wd / 2, -PI / 2, PI / 2, true); g.lineTo(1600, wd / 2); g.fill(); g.stroke();
+  g.strokeStyle = shade(col, -0.3); g.lineWidth = 4; for (const k of [1.9, 2.15]) { g.beginPath(); g.moveTo(k * wd, -wd * 0.4); g.quadraticCurveTo(k * wd + 14, 0, k * wd, wd * 0.4); g.stroke(); }
+  if (nail) { ell(g, wd * 0.42, -wd * 0.18, wd * 0.3, wd * 0.22, 0, '#F8D4CC'); g.strokeStyle = INK; g.lineWidth = 4; g.stroke(); } else { g.fillStyle = 'rgba(255,255,255,0.3)'; rr(g, wd * 0.3, -wd * 0.32, wd * 1.6, wd * 0.16, wd * 0.08); g.fill(); }
+  g.restore(); }
 
 // ---------- the board ----------
 export function thumbBoard(g, u, o = {}) { const mode = o.mode || 'rip', sk = o.skin || '#F2C9A8', A = o.at ?? 0.4, push = 1 + 0.07 * ss(u / 2.0);
@@ -103,9 +106,7 @@ export function thumbBoard(g, u, o = {}) { const mode = o.mode || 'rip', sk = o.
   if (mode === 'rip') {   // the hangnail: a sliver peeling up from the side fold; the other hand's fingertips pinch it and pull it away (it stays in the pinch)
     const pull = rip, tx = SIDE[0] + 30 + 220 * pull, ty = SIDE[1] - 90 - 200 * pull;
     g.fillStyle = shade(sk, 0.05); g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(SIDE[0] - 8, SIDE[1] + 70 - 60 * pull); g.quadraticCurveTo(SIDE[0] + 40, SIDE[1] - 40, tx, ty); g.lineTo(tx + 14, ty + 10); g.quadraticCurveTo(SIDE[0] + 52, SIDE[1] - 10, SIDE[0] + 10, SIDE[1] + 80 - 60 * pull); g.closePath(); g.fill(); g.stroke();
-    const fx = tx + 40, fy = ty - 30; g.save(); g.translate(fx, fy); g.rotate(-0.6);   // the other hand: thumb + index tips pinching
-    g.fillStyle = shade(sk, -0.04); g.strokeStyle = INK; g.lineWidth = 7; rr(g, -30, -95, 260, 90, 45); g.fill(); g.stroke(); rr(g, -30, 5, 240, 88, 44); g.fill(); g.stroke();
-    ell(g, -2, -50, 22, 30, 0, '#F8D0CC'); g.stroke(); ell(g, -2, 50, 22, 30, 0, '#F8D0CC'); g.stroke(); g.restore();
+    finger(g, tx + 12, ty - 52, -0.55, 104, shade(sk, -0.03), true); finger(g, tx + 14, ty + 50, -0.2, 112, shade(sk, -0.06), true);   // the other hand: index + thumb tips pinch the strip (from off-frame)
     if (u > A && u < A + 0.35) { g.save(); g.globalAlpha = 1 - (u - A) / 0.35; g.strokeStyle = '#FFFFFF'; g.lineWidth = 8; for (let i = 0; i < 5; i++) { const a = -1.2 + i * 0.4; g.beginPath(); g.moveTo(SIDE[0] + 60 + cos(a) * 60, SIDE[1] - 60 + sin(a) * 60); g.lineTo(SIDE[0] + 60 + cos(a) * 120, SIDE[1] - 60 + sin(a) * 120); g.stroke(); } g.restore(); }
   }
   if (mode === 'germs') {   // germs from the spit slide down the thumb and crawl into the cut (they shrink into it on arrival)
@@ -122,14 +123,14 @@ export function thumbBoard(g, u, o = {}) { const mode = o.mode || 'rip', sk = o.
   }
   if (mode === 'drain') {   // gloved fingers hold the thumb; the needle + numb ring; then gauze presses flat; then a bandage
     const nA = o.numbAt ?? 0.3, dA = o.drainAt ?? 1, nIn = ss((u - nA + 0.25) / 0.25) * (1 - ss((u - nA - 0.35) / 0.25)), numb = ss((u - nA) / 0.3), gz = ss((u - dA + 0.15) / 0.3), band = ss((u - dA - 0.6) / 0.4);
-    glove(g, -260, -120, 0.1, 0.9);
+    finger(g, -150, -80, PI + 0.5, 120, '#7A6AE8', false);
     if (nIn > 0.01) { g.save(); g.translate(SIDE[0] + 60 + 220 * (1 - nIn), SIDE[1] + 230); g.rotate(-0.9); g.fillStyle = '#F4FAFF'; g.strokeStyle = INK; g.lineWidth = 6; rr(g, 40, -26, 300, 52, 10); g.fill(); g.stroke(); g.fillStyle = '#8AD8FF'; g.fillRect(60, -18, 180, 36);
       g.strokeStyle = '#B8C0C8'; g.lineWidth = 6; g.beginPath(); g.moveTo(40, 0); g.lineTo(-40, 0); g.stroke(); g.fillStyle = '#F2C230'; g.fillRect(330, -34, 28, 68); g.restore(); }
     if (numb > 0 && u < dA) for (let i = 0; i < 2; i++) { const ph = (u * 1.2 + i * 0.5) % 1; g.save(); g.globalAlpha = 0.85 * (1 - ph) * numb; g.strokeStyle = '#7FD8FF'; g.lineWidth = 12; g.beginPath(); g.arc(SIDE[0] + 18, SIDE[1] + 10, 90 + 150 * ph, 0, 7); g.stroke(); g.restore(); }
     if (gz > 0.01) { const gx = SIDE[0] + 160 - 130 * gz, gy = SIDE[1] + 10; g.save(); g.translate(gx, gy); g.rotate(0.15); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 6; rr(g, -40, -120, 200, 240, 20); g.fill(); g.stroke();
       g.strokeStyle = '#DDE4EC'; g.lineWidth = 3; for (let i = 1; i < 6; i++) { g.beginPath(); g.moveTo(-40 + i * 33, -120); g.lineTo(-40 + i * 33, 120); g.stroke(); g.beginPath(); g.moveTo(-40, -120 + i * 40); g.lineTo(160, -120 + i * 40); g.stroke(); }
       g.fillStyle = `rgba(250,230,150,${0.5 * ss((u - dA) / 0.4)})`; g.beginPath(); g.ellipse(0, 0, 30, 46, 0, 0, 7); g.fill(); g.restore();
-      glove(g, gx + 120, gy - 40, -0.4, 0.7); }
+      finger(g, gx + 150, gy - 10, -0.25, 110, '#7A6AE8', false); }
     if (band > 0.01) { g.save(); g.globalAlpha = band; g.fillStyle = '#F4D2A8'; g.strokeStyle = INK; g.lineWidth = 7; rr(g, -250, -240, 500, 150, 30); g.fill(); g.stroke(); g.fillStyle = '#FFF4E4'; rr(g, -90, -230, 180, 130, 18); g.fill();
       g.fillStyle = 'rgba(150,100,60,0.35)'; for (let i = 0; i < 18; i++) { g.beginPath(); g.arc(-230 + 26 * i, -210 + 90 * (i % 2), 4, 0, 7); g.fill(); } g.restore(); }
   }
@@ -158,7 +159,7 @@ export function soreThumb(g, x, y, r, t, k = 1) { if (k <= 0) return; g.save(); 
   for (let i = 0; i < 2; i++) { const ph = (t * 1.5 + i * 0.5) % 1; g.globalAlpha = cl(k) * 0.9 * (1 - ph); g.strokeStyle = '#FFE14A'; g.lineWidth = max(3, 0.05 * r); g.beginPath(); g.arc(x, y, (0.3 + 0.35 * ph) * r, -2.4, -0.7); g.stroke(); g.beginPath(); g.arc(x, y, (0.3 + 0.35 * ph) * r, 0.7, 2.4); g.stroke(); }
   g.restore(); }
 // sparkles on freshly polished nails at a live hand point
-export function sparkleNails(g, x, y, r, t) { for (let i = 0; i < 4; i++) { const ph = (t * 1.7 + i * 0.27) % 1, a = -2.2 + i * 0.8, d = 0.3 * r + 0.08 * r * i, s = 0.12 * r * sin(PI * ph);
+export function sparkleNails(g, x, y, r, t) { for (let i = 0; i < 4; i++) { const ph = (t * 1.7 + i * 0.27) % 1, a = -2.6 + i * 0.9, d = 0.22 * r + 0.06 * r * i, s = 0.26 * r * (0.35 + 0.65 * sin(PI * ph));
   g.save(); g.translate(x + cos(a) * d, y + sin(a) * d); g.rotate(ph * 1.5); g.fillStyle = '#FFFFFF'; g.strokeStyle = 'rgba(255,200,230,0.9)'; g.lineWidth = 2;
   g.beginPath(); for (let j = 0; j < 8; j++) { const b = j * PI / 4, q = j % 2 ? s * 0.25 : s; g.lineTo(cos(b) * q, sin(b) * q); } g.closePath(); g.fill(); g.stroke(); g.restore(); } }
 // a tiny polish brush held in a hand at (x, y), pointing at angle a, length ~0.55 r
@@ -177,3 +178,8 @@ export function testSheet(g, x, y, wd, rot = -0.08) { g.save(); g.translate(x, y
   g.fillStyle = '#FBFBF4'; g.strokeStyle = INK; g.lineWidth = max(2, wd * 0.012); rr(g, -wd / 2, -h / 2, wd, h, 6); g.fill(); g.stroke();
   g.strokeStyle = '#9EC0E8'; g.lineWidth = max(1.5, wd * 0.008); for (let i = 1; i < 9; i++) { g.beginPath(); g.moveTo(-wd * 0.42, -h / 2 + i * h / 9.5); g.lineTo(wd * 0.42, -h / 2 + i * h / 9.5); g.stroke(); }
   g.fillStyle = '#2A3A8A'; g.fillRect(-wd * 0.42, -h * 0.46, wd * 0.3, h * 0.05); g.restore(); }
+// two fingertips with their nails AT his teeth (drawn over the face at the live fist, pointing at the mouth point m): reads as nail-biting
+export function biteTips(g, c, m, r) { const a = Math.atan2(m[1] - c[1], m[0] - c[0]), d = Math.hypot(m[0] - c[0], m[1] - c[1]), L = min(d, 0.12 * r);
+  g.save(); g.translate(c[0], c[1]); g.rotate(a); for (const [dy, k] of [[-0.035 * r, 1], [0.035 * r, 0.92]]) { const x = L * k, w = 0.06 * r;
+    g.fillStyle = '#F2C9A8'; g.strokeStyle = '#7A4A3A'; g.lineWidth = max(1.5, 0.008 * r); g.beginPath(); g.ellipse(x - 0.02 * r, dy, 0.07 * r, w * 0.55, 0, 0, 7); g.fill(); g.stroke();
+    g.fillStyle = '#FFF2EE'; g.beginPath(); g.ellipse(x + 0.015 * r, dy - 0.006 * r, 0.026 * r, w * 0.32, 0, 0, 7); g.fill(); g.stroke(); } g.restore(); }

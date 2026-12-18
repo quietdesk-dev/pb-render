@@ -22,10 +22,10 @@ const tag = (g, txt, x, y, w, h, col, k = 1) => { if (k <= 0) return; const s = 
 // ---------- a cartoon germ: (x,y) centre, s = radius px; a bumpy olive blob, two cross eyes, wiggles ----------
 export function germ(g, x, y, s, t, ph = 0, col = '#8DBA3A') { g.save(); g.translate(x, y); g.rotate(0.25 * sin(t * 5 + ph));
   const n = 9; g.beginPath(); for (let i = 0; i <= n * 2; i++) { const a = i / (n * 2) * 2 * PI, r = s * (i % 2 ? 0.86 : 1.08 + 0.05 * sin(t * 9 + i + ph)); i ? g.lineTo(cos(a) * r, sin(a) * r) : g.moveTo(r, 0); }
-  g.closePath(); g.fillStyle = rad(g, -0.3 * s, -0.35 * s, 0.1 * s, 1.1 * s, [[0, shade(col, 0.35)], [0.6, col], [1, shade(col, -0.35)]]); g.fill(); g.lineWidth = max(1.5, 0.11 * s); g.strokeStyle = INK; g.stroke();
+  g.closePath(); g.fillStyle = rad(g, -0.3 * s, -0.35 * s, 0.1 * s, 1.1 * s, [[0, shade(col, 0.35)], [0.6, col], [1, shade(col, -0.35)]]); g.fill(); g.lineWidth = s < 6 ? 0.1 * s : max(1.5, 0.11 * s); g.strokeStyle = INK; g.stroke();
   g.fillStyle = shade(col, -0.3); for (const [a, b, r] of [[0.35, 0.4, 0.14], [-0.45, 0.35, 0.1], [0.1, -0.5, 0.09]]) { g.beginPath(); g.arc(a * s, b * s, r * s, 0, 7); g.fill(); }
   for (const d of [-1, 1]) { g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(d * 0.3 * s, -0.12 * s, 0.22 * s, 0.26 * s, 0, 0, 7); g.fill(); g.fillStyle = INK; g.beginPath(); g.arc(d * 0.27 * s, -0.08 * s, 0.11 * s, 0, 7); g.fill();
-    g.lineWidth = max(1.2, 0.08 * s); g.beginPath(); g.moveTo(d * 0.52 * s, -0.42 * s); g.lineTo(d * 0.1 * s, -0.3 * s); g.stroke(); }
+    g.lineWidth = s < 6 ? 0.07 * s : max(1.2, 0.08 * s); g.beginPath(); g.moveTo(d * 0.52 * s, -0.42 * s); g.lineTo(d * 0.1 * s, -0.3 * s); g.stroke(); }
   g.beginPath(); g.arc(0, 0.32 * s, 0.2 * s, 0.15 * PI, 0.85 * PI); g.stroke(); g.restore(); }
 
 // ---------- 1. the lettuce field beside the canal ----------
@@ -172,7 +172,7 @@ export function forkSaladDraw(g) { g.lineCap = 'round'; g.strokeStyle = INK; g.l
   for (const d of [-0.9, 0, 0.9]) { g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.4; g.beginPath(); g.moveTo(4, d * 0.6); g.lineTo(7.4, d); g.stroke(); }
   g.fillStyle = '#6CCB4A'; g.beginPath(); g.ellipse(6.6, -0.4, 3.2, 2.0, -0.4, 0, 7); g.fill(); g.lineWidth = 0.35; g.strokeStyle = '#1E5A1A'; g.stroke();
   g.fillStyle = '#A8E86A'; g.beginPath(); g.ellipse(7.2, 0.9, 2.2, 1.4, 0.5, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#D8302A'; g.beginPath(); g.arc(5.6, 1.1, 0.8, 0, 7); g.fill();
-  if (G.germs) for (const [a, b, ph] of [[6.0, -2.2, 0], [8.8, -0.2, 1], [7.0, 2.4, 2]]) germ(g, a, b, 1.25, G.t, ph); }
+  if (G.germs) for (const [a, b, ph] of [[6.2, -2.6, 0], [8.6, 1.4, 1]]) germ(g, a, b, 1.3, G.t, ph); }
 export function baconDraw(g) { g.save(); g.scale(1.25, 1.25);
   g.fillStyle = '#E0A050'; g.beginPath(); g.ellipse(0, -3.6, 7, 3.6, 0, PI, 0); g.fill(); g.lineWidth = 0.35; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#F2C040'; g.fillRect(-7.2, -3.6, 14.4, 1.2);

@@ -26,15 +26,15 @@ const yawOf = (o, t) => max(-1, min(1, o.yawAt ? o.yawAt(t) : o.yaw ?? 0.15));
 // bite260 {seated, dangle, yaw|yawAt, back: 'phone'|'desk'|'lap', hard}: biting his thumbnail: the fist's top at his lower lip, thumb up; the nibble is in the head + jaw
 ACTIONS.bite260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), n = sin(t * (o.hard ? 21 : 16)), n2 = sin(t * 7.3);
   P.head += 0.1 + 0.022 * n + 0.02 * n2; P.lean += 0.04 + 0.01 * n2;
-  const M = mouthR(P, yawOf(o, t)), S = shoulderOf(P); reach(P, 'F', [M[0] + 2.5, M[1] + 6.5], -PI / 2 - 0.55); P.hF = 'fist';
+  const M = mouthR(P, yawOf(o, t)), S = shoulderOf(P); reach(P, 'F', [M[0] + 5, M[1] + 4], PI - 0.35); P.hF = 'fist'; P._m = M;
   if (o.back === 'desk') { reach(P, 'B', [S[0] + 30, S[1] + 54], 0.3); P.hB = 'palm'; } else if (o.back === 'phone') { reach(P, 'B', [S[0] + 32, S[1] + 44], 0.5); P.hB = 'fist'; } else { reach(P, 'B', [S[0] + 26, S[1] + 60], 0.6); P.hB = 'open'; }
-  P.ex = o.ex || 'worried'; P.mouth = 0.17 + 0.07 * max(0, n); P.mouthO = 0; return P; };
+  P.ex = o.ex || 'scared'; P.mouth = 0.2 + 0.07 * max(0, n); P.mouthO = 0; return P; };
 // flinch260 {at}: the hand jerks away from his mouth at `at`, shakes, then he stares at the thumb (pain)
-ACTIONS.flinch260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), k = ss((t - (o.at ?? 0.1)) / 0.15), sh = k * (1 - ss((t - 0.9) / 0.4)) * sin(t * 34);
+ACTIONS.flinch260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), k = ss((t - (o.at ?? 0.1)) / 0.15) * (1 - ss((t - (o.rebite ?? 99)) / 0.3)), sh = k * (1 - ss((t - 0.9) / 0.4)) * sin(t * 34);
   P.head += lerp(0.1, 0.2, k) - 0.08 * k * (1 - ss((t - 0.4) / 0.3)); P.lean += 0.03;
-  const M = mouthR(P, o.yaw ?? 0.4), S = shoulderOf(P), A = [M[0] + 2.5, M[1] + 6.5], Bp = [S[0] + 34, S[1] + 22 + 3 * sh];
-  reach(P, 'F', [lerp(A[0], Bp[0], k) + 2 * sh, lerp(A[1], Bp[1], k)], lerp(-PI / 2 - 0.55, -1.25, k)); P.hF = 'fist'; reach(P, 'B', [S[0] + 30, S[1] + 54], 0.3); P.hB = 'palm';
-  P.ex = k > 0.3 ? 'pain' : 'worried'; P.mouth = k > 0.3 ? 0.35 : 0.17; P.mouthO = k > 0.3 ? 1 : 0; return P; };
+  const M = mouthR(P, o.yaw ?? 0.4), S = shoulderOf(P), A = [M[0] + 5, M[1] + 4], Bp = [S[0] + 34, S[1] + 22 + 3 * sh]; P._m = M;
+  reach(P, 'F', [lerp(A[0], Bp[0], k) + 2 * sh, lerp(A[1], Bp[1], k)], lerp(PI - 0.35, -1.25, k)); P.hF = 'fist'; reach(P, 'B', [S[0] + 30, S[1] + 54], 0.3); P.hB = 'palm';
+  P._m = k < 0.15 ? M : null; P.ex = k > 0.3 ? 'pain' : 'scared'; P.mouth = k > 0.3 ? 0.35 : 0.2; P.mouthO = k > 0.3 ? 1 : 0; return P; };
 // look260 {seated, up, ex}: he holds his sore thumb up in front of his chest (fist, thumb up) and stares at it; a small throb tremor
 ACTIONS.look260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), k = o.up ?? 1, tr = sin(t * 9) * 1.2, S = shoulderOf(P);
   P.head += 0.16 + 0.03 * sin(t * 2.1); P.lean += 0.03;
@@ -51,14 +51,14 @@ ACTIONS.hand260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 })
 // mom260 {tgt}: seated, her front hand at his nails (tgt, rig units) with a tiny back-and-forth brush stroke; focused
 ACTIONS.mom260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), st = sin(t * 6);
   P.head += 0.16; P.lean += 0.1; reach(P, 'F', [o.tgt[0] + 2 * st, o.tgt[1] - 4 + 1.5 * st], 0.5); P.hF = 'fist'; reach(P, 'B', [S[0] + 30, S[1] + 56], 0.3); P.hB = 'palm';
-  P.ex = 'calm'; P.mouth = 0.04; return P; };
+  P.ex = 'happy'; P.mouth = 0.04; return P; };
 // show260: standing, he holds up his freshly polished hand (spread, back of the hand out) at shoulder height, an embarrassed grin
 ACTIONS.show260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.3);
-  P.head += 0.04 * sin(t * 3); reach(P, 'F', [S[0] + 34, S[1] + lerp(40, 4, k)], -1.4); P.hF = 'spread'; reach(P, 'B', [S[0] + 24, S[1] + 62], 0.4); P.hB = 'open';
+  P.head += 0.04 * sin(t * 3); reach(P, 'F', [S[0] + 36, S[1] + lerp(40, -12, k)], -1.45); P.hF = 'spread'; reach(P, 'B', [S[0] + 24, S[1] + 62], 0.4); P.hB = 'open';
   P.ex = 'grin'; P.mouth = 0.2; return P; };
 // point260 {tgt, talk, laugh}: a teammate points at the target (rig units) with an arm from the shoulder, laughing / asking
 ACTIONS.point260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), d = [o.tgt[0] - S[0], o.tgt[1] - S[1]], L = hypot(d[0], d[1]) || 1, k = ss((t - (o.at ?? 0.15)) / 0.3), lf = 0.5 + 0.5 * sin(t * 13 + (o.ph || 0));
-  const Ld = min(L - 6, 44); reach(P, 'F', [S[0] + lerp(26, d[0] / L * Ld, k), S[1] + lerp(58, d[1] / L * Ld, k)], lerp(0.6, atan2(d[1], d[0]), k)); P.hF = k > 0.5 ? 'point' : 'open';
+  const Ld = 50; reach(P, 'F', [S[0] + lerp(26, d[0] / L * Ld, k), S[1] + lerp(58, d[1] / L * Ld, k)], lerp(0.6, atan2(d[1], d[0]), k)); P.hF = k > 0.5 ? 'point' : 'open';
   reach(P, 'B', [S[0] + 22, S[1] + 60], 0.5); P.hB = 'open'; P.head += 0.05 * sin(t * 3) - (o.laugh ? 0.06 * lf : 0);
   P.ex = 'happy'; P.mouth = o.talk ? 0.25 + 0.3 * max(0, sin(t * 11)) : 0.3 + 0.25 * lf; P.mouthO = 0; return P; };
 export default function spec() {
@@ -72,6 +72,7 @@ export default function spec() {
   const sore = (p, act, o, t0, k = 1) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B.soreThumb(g, h[0], h[1] - 0.08 * p.r, p.r, t, k); };
   const phoneAt = (p, act, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CB'); phone(g, h[0], h[1] + 0.05 * p.r, p.r / 44, -0.15 * p.f, t); };
   const cyIn = (cy, z) => min(cy, 2880 - 960 / z - 12);
+  const tips = (p, act, o, t0, t1, ta = t0) => X.tops(ta, t1, [(g, tl, v, t) => { const P = ACTIONS[act](t - t0, o); if (!P._m) return; const c = X.jointAt(p, act, t - t0, o, 'CF'); B.biteTips(g, c, [p.x + P._m[0] * p.sc * p.f, p.y + P._m[1] * p.sc], p.r); }]);
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'and') - 0.05, c2 = w(1, "Here's") - 0.05, c3 = w(2, 'During') - 0.05, c4 = w(2, 'nails') - 0.05, c5 = w(3, 'Then') - 0.05, c6 = w(3, 'next') - 0.05, c7 = w(4, 'Germs') - 0.05;
   const c8 = w(4, 'get') - 0.05, c9 = w(5, 'By') - 0.05, c10 = w(5, 'thumb') - 0.05, c11 = w(6, 'A') - 0.05, c12 = w(6, 'puffs') - 0.05, c13 = w(7, 'In') - 0.05, c14 = w(7, 'numbs') - 0.05;
@@ -80,6 +81,7 @@ export default function spec() {
   const LA = 'living_a', T1 = -0.4, o1 = { back: 'phone', hard: 1, yaw: 0.6 }, q1 = seated(LA, 'couchHip', 'hero', 'bite260', o1), p1 = q1.p, z1 = X.headZ(p1, 420);
   X.shot(LA, 0, c1, { label: '1 he bites his nails (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.2 * p1.r, p1.hy + 80 / z1, z1 * 0.97], [c1, p1.hx + 0.2 * p1.r, p1.hy + 80 / (z1 * 1.06), z1 * 1.06]]),
     people: [{ ...X.who('me', p1, [[T1, 'bite260', q1.o]]), yaw: 0.6 }], fore: [layer(LA, 'table'), phoneAt(p1, 'bite260', q1.o, T1)] });
+  tips(p1, 'bite260', q1.o, T1, c1, 0);
   // ---------- V2 "and ended up in the ER." (er2_a): propped up in the ER bed, holding up a red throbbing thumb, scared ----------
   const EA = 'er2_a', o2 = { seated: 1, bed: 1, ex: 'scared' }, p2 = propped(EA, 'hero', 'look260', o2, 1, 1.7), z2 = X.headZ(p2, 400); sit(EA, { p: p2, act: 'look260', o: o2 });
   X.whip(c1, { dx: 150 });
@@ -95,24 +97,22 @@ export default function spec() {
   X.whip(c3, { dx: 150 });
   X.shot(CA, c3, c4, { label: '4 during a test he chews his nails', cam: X.KC(c3, [[c3, p4.hx + 0.3 * p4.r, p4.hy + 1.35 * p4.r, z4 * 0.97], [c4, p4.hx + 0.3 * p4.r, p4.hy + 1.3 * p4.r, z4 * 1.05]]),
     people: [{ ...X.who('me', p4, [[c3, 'bite260', o4]], { clipBelow: dA + 30 }), yaw: 0.35 }], fore: [(g) => B.testSheet(g, p4.hx + 1.15 * p4.r, dA + 0.25 * p4.r, 1.5 * p4.r)] });
+  tips(p4, 'bite260', o4, c3, c4);
   // ---------- V5 ORBIT "his nails right down to the skin." (class_orb): he gnaws harder; the camera goes round him ----------
   const CO = 'class_orb', OR = X.orbit(CO, c4, c5, { yaw0: 0.15, u: (x) => 0.9 * ss(x) }), o5 = { seated: 1, back: 'desk', hard: 1, yawAt: OR.yawAt }, p5 = X.place(CO, desk(CO), 'hero', 'bite260', o5, 0.25, 1), z5 = X.headZ(p5, 380); sit(CO, { p: p5, act: 'bite260', o: o5 });
   X.whip(c4, { dx: -150 });
   X.shot(CO, c4, c5, { label: '5 orbit: he chews his nails down to the skin', so: OR.so, cam: X.KC(c4, [[c4, p5.hx, p5.hy + 1.5 * p5.r, z5 * 0.98], [c5, p5.hx, p5.hy + 1.4 * p5.r, z5 * 1.03]]),
     people: [{ ...X.who('me', p5, [[c4, 'bite260', o5]], { clipBelow: 2012 }), yawAt: OR.yawAt }] });
+  tips(p5, 'bite260', o5, c4, c5);
   // ---------- V6 [board] "Then he rips off a strip of skin" (the thumb macro on the test desk: the hangnail tears off on 'rips') ----------
   X.whip(c5, { zoom: 0.16 });
   X.board(B.thumbBoard, c5, c6, { label: '6 board: he rips a strip of skin off by the nail', bg: '#C98A4E', o: { mode: 'rip', skin: SK, at: w(3, 'rips') - c5 }, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 990, 1.06]], false) });
-  // ---------- V7 "next to his thumbnail." (class_b, facing the other way): the hand jerks away from his mouth, shakes, he stares at the thumb ----------
-  const CB = 'class_b', o7 = { at: 0.1, yaw: 0.4 }, p7 = X.place(CB, [pt(CB, 'head')[0], 2240 - 0.4 * ppm(CB, 'head'), ppm(CB, 'head')], 'hero', 'flinch260', o7, 0.25, -1), z7 = X.headZ(p7, 410); sit(CB, { p: p7, act: 'flinch260', o: o7 });
+  // ---------- V7 "next to his thumbnail. Germs from his mouth" (class_b, facing the other way): the hand jerks away, shakes, he stares at it; on 'Germs' straight back to chewing it (push in) ----------
+  const CB = 'class_b', o7 = { at: 0.1, yaw: 0.4, rebite: w(4, 'Germs') - c6 - 0.2 }, p7 = X.place(CB, [pt(CB, 'head')[0], 2240 - 0.4 * ppm(CB, 'head'), ppm(CB, 'head')], 'hero', 'flinch260', o7, 0.25, -1), z7 = X.headZ(p7, 400); sit(CB, { p: p7, act: 'flinch260', o: o7 });
   X.whip(c6, { dx: 150 });
-  X.shot(CB, c6, c7, { label: '7 ow: next to his thumbnail', cam: X.KC(c6, [[c6, p7.hx - 0.2 * p7.r, p7.hy + 1.2 * p7.r, z7 * 0.97], [c7, p7.hx - 0.2 * p7.r, p7.hy + 1.15 * p7.r, z7 * 1.05]]),
+  X.shot(CB, c6, c8, { label: '7 ow: next to his thumbnail, then germs from his mouth (back to chewing)', cam: X.KC(c6, [[c6, p7.hx - 0.2 * p7.r, p7.hy + 1.2 * p7.r, z7 * 0.96], [c7, p7.hx - 0.2 * p7.r, p7.hy + 1.15 * p7.r, z7 * 1.0], [c8, p7.hx - 0.1 * p7.r, p7.hy + 1.05 * p7.r, z7 * 1.16]]),
     people: [{ ...X.who('me', p7, [[c6, 'flinch260', o7]], { clipBelow: 2250 }), yaw: 0.4 }], fore: [sore(p7, 'flinch260', o7, c6, 0.55)] });
-  // ---------- V8 "Germs from his mouth" (class_a, closer): straight back to chewing that thumb ----------
-  const o8 = { seated: 1, back: 'desk', yaw: 0.5 }, p8 = X.place(CA, desk(CA), 'hero', 'bite260', o8, 0.25, 1), z8 = X.headZ(p8, 450);
-  X.whip(c7, { dx: -150 });
-  X.shot(CA, c7, c8, { label: '8 germs from his mouth (back to chewing)', cam: X.KC(c7, [[c7, p8.hx + 0.1 * p8.r, p8.hy + 1.1 * p8.r, z8 * 0.97], [c8, p8.hx + 0.1 * p8.r, p8.hy + 1.05 * p8.r, z8 * 1.05]]),
-    people: [{ ...X.who('me', p8, [[c7, 'bite260', o8]], { clipBelow: dA + 30 }), yaw: 0.5 }] });
+  tips(p7, 'flinch260', o7, c6, c8);
   // ---------- V9 [board] "get into the tiny cut." (germs in the spit crawl into the cut on 'into') ----------
   X.whip(c8, { zoom: 0.16 });
   X.board(B.thumbBoard, c8, c9, { label: '9 board: mouth germs crawl into the cut', bg: '#137A86', o: { mode: 'germs', skin: SK, at: w(4, 'into') - c8 }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 1000, 1.07]], false) });
@@ -159,9 +159,9 @@ export default function spec() {
   const stand = (x, m, who, act, o, f) => { const p = X.place(FD, [x, HZ - 0.078 * m, m], who, act, o, 0.25, f), a = X.jointAt(p, act, 0, o, 'AB'), dy = HZ + 0.75 * m - a[1] - 0.12 * p.r; p.y += dy; p.hy += dy; return p; };
   const oS = {}, pS = standOn(X, FD, 'field', 'heroF', 'show260', oS, 1), hS = X.jointAt(pS, 'show260', 1.0, oS, 'CF'), F0 = pt(FD, 'fieldHead')[0];
   const mk = (x, m, who, f, extra) => { const p0 = X.place(FD, [x, HZ - 0.078 * m, m], who, 'calmWatch', {}, 0.25, f), o = { tgt: toRig(p0, hS), ...extra }, p = stand(x, m, who, 'point260', o, f); o.tgt = toRig(p, hS); return { p, o }; };
-  const T1m = mk(F0 - 300, 1300, 'tm1', 1, { talk: 1, at: 0.25 }), T2m = mk(F0 + 300, 1300, 'tm2', -1, { laugh: 1, at: 0.15, ph: 1 }), T3m = mk(F0 + 530, 1150, 'tm3', -1, { laugh: 1, at: 0.45, ph: 2 });
-  const gL = T1m.p.hx - 1.4 * T1m.p.r, gR = T3m.p.hx + 1.4 * T3m.p.r, gz1 = 1080 / (gR - gL), gz0 = gz1 / 1.14, gcx = (gL + gR) / 2, gcy0 = cyIn(HZ + 0.75 * 1436 + 140 - 960 / gz0, gz0), gcy1 = cyIn(pS.hy + 2.2 * pS.r, gz1);
-  X.shot(FD, tGag, END, { label: '18 gag: his whole team asks where he got his manicure', cam: X.KC(tGag, [[tGag, gcx, gcy0, gz0], [tGag + 1.4, gcx, (gcy0 + gcy1) / 2, (gz0 + gz1) / 2], [END, gcx, gcy1, gz1]]),
+  const T1m = mk(F0 - 330, 1250, 'tm1', 1, { talk: 1, at: 0.25 }), T2m = mk(F0 + 330, 1250, 'tm2', -1, { laugh: 1, at: 0.15, ph: 1 }), T3m = mk(F0 + 600, 1050, 'tm3', -1, { laugh: 1, at: 0.45, ph: 2 });
+  const gL = T1m.p.hx - 1.4 * T1m.p.r, gR = T3m.p.hx + 1.4 * T3m.p.r, gz1 = 1080 / (gR - gL), gz0 = gz1 / 1.13, gcx = (gL + gR) / 2, cxIn = (cx, z) => max(540 / z + 4, min(cx, 1620 - 540 / z - 4)), gcy0 = cyIn(HZ + 0.75 * 1436 + 140 - 960 / gz0, gz0), gcy1 = cyIn(pS.hy + 2.2 * pS.r, gz1);
+  X.shot(FD, tGag, END, { label: '18 gag: his whole team asks where he got his manicure', cam: X.KC(tGag, [[tGag, cxIn(gcx, gz0), gcy0, gz0], [tGag + 1.4, cxIn(gcx, (gz0 + gz1) / 2), (gcy0 + gcy1) / 2, (gz0 + gz1) / 2], [END, cxIn(gcx, gz1), gcy1, gz1]]),
     people: [X.who('tm1', T1m.p, [[tGag, 'point260', T1m.o]]), X.who('tm3', T3m.p, [[tGag, 'point260', T3m.o]]), X.who('tm2', T2m.p, [[tGag, 'point260', T2m.o]]), { ...X.who('me', pS, [[tGag - 1.0, 'show260', oS]]), yaw: 0.2 }],
     fore: [(g, tl, v, t) => { const h = X.jointAt(pS, 'show260', t - tGag + 1.0, oS, 'CF'); B.sparkleNails(g, h[0], h[1], pS.r, t); }] });
   // ---------- plates: seats ----------
