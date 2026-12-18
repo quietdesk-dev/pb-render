@@ -41,21 +41,21 @@ export function farmBoard(g, u) {
   g.fillStyle = lin(g, 0, 740, 0, 1920, [[0, '#8A6A3A'], [1, '#5A3E22']]); g.fillRect(0, 740, 1080, 1180);
   // the rows (perspective to a vanishing point), lettuce heads along them
   const VP = [620, 700]; for (let r = 0; r < 6; r++) { const xb = 300 + r * 190; g.fillStyle = r % 2 ? '#6B4E2A' : '#7A5A32'; g.beginPath(); g.moveTo(VP[0], VP[1]); g.lineTo(xb - 70, 1920); g.lineTo(xb + 70, 1920); g.closePath(); g.fill(); }
-  for (let k = 9; k >= 0; k--) { const d = k / 9, y = lerp(1820, 790, d ** 0.7), sc = lerp(1.45, 0.22, d ** 0.7); for (let r = 0; r < 6; r++) { const xb = 300 + r * 190, x = lerp(xb, VP[0], (y - 1920) / (VP[1] - 1920)); lettuce(g, x, y, sc, u, r * 1.3 + k); } }
-  // the muddy canal (left), flowing ripples, a pump + spray arcs over the field
-  g.fillStyle = '#4A3216'; g.beginPath(); g.moveTo(560, 740); g.lineTo(0, 1180); g.lineTo(0, 1500); g.lineTo(600, 744); g.closePath(); g.fill();
-  g.fillStyle = lin(g, 0, 740, 0, 1450, [[0, '#9A7A3A'], [1, '#6E5226']]); g.beginPath(); g.moveTo(575, 744); g.lineTo(0, 1220); g.lineTo(0, 1450); g.lineTo(590, 746); g.closePath(); g.fill();
-  g.strokeStyle = 'rgba(220,200,140,0.55)'; g.lineWidth = 5; for (let i = 0; i < 9; i++) { const k = fr(i / 9 + u * 0.35), x = lerp(560, 30, k), y = lerp(752, 1320, k), w = lerp(12, 120, k); g.beginPath(); g.moveTo(x - w, y + 10); g.quadraticCurveTo(x, y - 6, x + w, y + 12); g.stroke(); }
-  for (let i = 0; i < 5; i++) { const k = fr(i / 5 + u * 0.35 + 0.1); germ(g, lerp(540, 80, k), lerp(760, 1290, k) - 10, lerp(8, 30, k), u, i, '#7A8A2A'); }
+  for (let k = 9; k >= 0; k--) { const d = k / 9, y = lerp(1820, 790, d ** 0.7), sc = lerp(1.45, 0.22, d ** 0.7); for (let r = 1; r < 6; r++) { const xb = 300 + r * 190, x = lerp(xb, VP[0], (y - 1920) / (VP[1] - 1920)); lettuce(g, x, y, sc, u, r * 1.3 + k); } }
   // pump on the bank + sprinkler pipe
   const P0 = [140, 1250]; g.fillStyle = '#C8402A'; g.beginPath(); g.roundRect(P0[0] - 60, P0[1] - 90, 120, 110, 14); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
   g.strokeStyle = '#9AA4B0'; g.lineWidth = 22; g.beginPath(); g.moveTo(P0[0], P0[1] - 90); g.lineTo(P0[0], P0[1] - 260); g.lineTo(P0[0] + 120, P0[1] - 300); g.stroke(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
   const sp = ss(u / 0.25), N = 7; for (let i = 0; i < N; i++) { const k = fr(i / N + u * 0.8), a = lerp(-0.2, 0.95, (i % 4) / 3), L = 520 + 160 * (i % 3), x = P0[0] + 130 + k * L * cos(a * 0.4), y = P0[1] - 300 - 260 * sin(k * PI) + k * 380 * a;
     g.globalAlpha = sp * (1 - k * 0.3); g.fillStyle = 'rgba(160,130,70,0.85)'; g.beginPath(); g.ellipse(x, y, 16, 11, 0.5, 0, 7); g.fill(); g.globalAlpha = 1; if (i % 2 === 0) germ(g, x, y - 4, 22, u, i * 2, '#8DBA3A'); }
+  // the muddy canal (left), flowing ripples, a pump + spray arcs over the field
+  g.fillStyle = '#4A3216'; g.beginPath(); g.moveTo(560, 740); g.lineTo(0, 1180); g.lineTo(0, 1500); g.lineTo(600, 744); g.closePath(); g.fill();
+  g.fillStyle = lin(g, 0, 740, 0, 1450, [[0, '#9A7A3A'], [1, '#6E5226']]); g.beginPath(); g.moveTo(575, 744); g.lineTo(0, 1220); g.lineTo(0, 1450); g.lineTo(590, 746); g.closePath(); g.fill();
+  g.strokeStyle = 'rgba(220,200,140,0.55)'; g.lineWidth = 5; for (let i = 0; i < 9; i++) { const k = fr(i / 9 + u * 0.35), x = lerp(560, 30, k), y = lerp(752, 1320, k), w = lerp(12, 120, k); g.beginPath(); g.moveTo(x - w, y + 10); g.quadraticCurveTo(x, y - 6, x + w, y + 12); g.stroke(); }
+  for (let i = 0; i < 5; i++) { const k = fr(i / 5 + u * 0.35 + 0.1); germ(g, lerp(540, 80, k), lerp(760, 1290, k) - 10, lerp(8, 30, k), u, i, '#7A8A2A'); }
   // germs landed on the front heads
-  const land = ss((u - 0.6) / 0.5); for (const [x, y, ph] of [[300, 1700, 0], [490, 1560, 1], [680, 1700, 2], [870, 1600, 3], [600, 1400, 4]]) if (land > 0) { g.globalAlpha = land; germ(g, x + 8 * sin(u * 6 + ph), y - 30 * (1 - land), 30, u, ph); g.globalAlpha = 1; }
+  const land = ss((u - 0.6) / 0.5); for (const [x, y, ph] of [[500, 1720, 0], [490, 1560, 1], [680, 1700, 2], [870, 1600, 3], [600, 1400, 4]]) if (land > 0) { g.globalAlpha = land; germ(g, x + 8 * sin(u * 6 + ph), y - 30 * (1 - land), 30, u, ph); g.globalAlpha = 1; }
   tag(g, 'GERMS', 760, 1140, 300, 100, '#B8F05A', ss(u / 0.25));
-  tag(g, 'DIRTY FARM WATER', 330, 990, 520, 100, '#E8C27A', ss((u - 0.75) / 0.3));
+  tag(g, 'CANAL WATER', 300, 1000, 420, 100, '#E8C27A', ss((u - 0.75) / 0.3));
   vig(g, 0.3); grain(g, u); }
 
 // ---------- 2. inside his gut ----------
@@ -111,8 +111,8 @@ export function kidneyBoard(g, u, o = {}) {
   kidney(g, 750 - sh, 1060, 1.25, 1, kc, heal ? 0 : ss((u - 0.8) / 0.3));
   if (heal) for (let i = 0; i < 10; i++) { const k = fr(i / 10 + u * 0.7), a = i * 2.4; g.globalAlpha = (1 - k) * ss((u - 0.6) / 0.3); g.fillStyle = '#FFF6A8'; g.save(); g.translate(540 + cos(a) * (260 + 120 * k), 1060 + sin(a) * (200 + 90 * k)); g.rotate(u * 2 + i); g.beginPath(); for (let j = 0; j < 8; j++) { const r = j % 2 ? 7 : 22; g.lineTo(cos(j * PI / 4) * r, sin(j * PI / 4) * r); } g.closePath(); g.fill(); g.restore(); g.globalAlpha = 1; }
   tag(g, 'HIS KIDNEYS', 540, 300, 480, 110, '#FFFFFF', ss(u / 0.3));
-  if (!heal) tag(g, 'SHUTTING DOWN', 540, 1600, 520, 110, '#FF6A5A', ss((u - 0.6) / 0.3));
-  else tag(g, 'HEALING', 540, 1600, 380, 110, '#6CE08A', ss((u - 0.6) / 0.3));
+  if (!heal) tag(g, 'SHUTTING DOWN', 540, 1300, 520, 110, '#FF6A5A', ss((u - 0.6) / 0.3));
+  else tag(g, 'HEALING', 540, 1300, 380, 110, '#6CE08A', ss((u - 0.6) / 0.3));
   vig(g, 0.35); grain(g, u); }
 
 // ---------- plate-px props ----------
@@ -160,7 +160,9 @@ export function bloodBubble(g, cx, cy, R, t, px, py, a = 1) { if (a <= 0) return
   g.restore(); g.lineWidth = 0.07 * R; g.strokeStyle = INK; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke(); g.lineWidth = 0.035 * R; g.strokeStyle = '#FFFFFF'; g.beginPath(); g.arc(cx, cy, R * 0.97, 0, 7); g.stroke(); g.restore(); }
 // covers the diner2 contest banner with a plain DINER neon
 export function neonCover(g, bn, t) { g.save(); g.fillStyle = '#1E2450'; g.beginPath(); g.roundRect(bn[0] - 520, bn[1] - 110, 1040, 220, 30); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
-  glow(g, bn[0], bn[1], 520, 'rgba(90,230,255,0.9)', 0.5 + 0.05 * sin(t * 9)); fitText(g, 'DINER', bn[0], bn[1] + 6, 900, 170, { col: '#D8FBFF', font: '900 {px}px Arial' }); g.restore(); }
+  glow(g, bn[0], bn[1], 520, 'rgba(90,230,255,0.9)', 0.5 + 0.05 * sin(t * 9)); g.lineCap = 'round'; g.lineWidth = 16;   // no words (a clipped neon word = CLIP FAIL): neon waves + stars
+  for (let i = 0; i < 3; i++) { g.strokeStyle = ['#7FF6FF', '#FF7FD8', '#FFE27F'][i]; g.beginPath(); for (let x = -440; x <= 440; x += 20) { const y = bn[1] - 50 + i * 50 + 14 * sin(x / 60 + t * 3 + i); x === -440 ? g.moveTo(bn[0] + x, y) : g.lineTo(bn[0] + x, y); } g.stroke(); }
+  g.restore(); }
 // sweat drops beside a head (outside the face): (hx,hy) head centre, r = rig head radius px
 export function sweat(g, hx, hy, r, t, side = 1) { for (let i = 0; i < 2; i++) { const k = fr(t * 0.7 + i * 0.5), x = hx + side * (0.95 + 0.12 * i) * r, y = hy - 0.5 * r + k * 0.9 * r; g.globalAlpha = 1 - k * 0.6;
   g.fillStyle = '#A8E4FF'; g.beginPath(); g.moveTo(x, y - 0.16 * r); g.quadraticCurveTo(x + 0.09 * r, y, x, y + 0.07 * r); g.quadraticCurveTo(x - 0.09 * r, y, x, y - 0.16 * r); g.fill(); g.lineWidth = 0.02 * r; g.strokeStyle = INK; g.stroke(); g.globalAlpha = 1; } }
@@ -170,7 +172,7 @@ export function forkSaladDraw(g) { g.lineCap = 'round'; g.strokeStyle = INK; g.l
   for (const d of [-0.9, 0, 0.9]) { g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.4; g.beginPath(); g.moveTo(4, d * 0.6); g.lineTo(7.4, d); g.stroke(); }
   g.fillStyle = '#6CCB4A'; g.beginPath(); g.ellipse(6.6, -0.4, 3.2, 2.0, -0.4, 0, 7); g.fill(); g.lineWidth = 0.35; g.strokeStyle = '#1E5A1A'; g.stroke();
   g.fillStyle = '#A8E86A'; g.beginPath(); g.ellipse(7.2, 0.9, 2.2, 1.4, 0.5, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#D8302A'; g.beginPath(); g.arc(5.6, 1.1, 0.8, 0, 7); g.fill();
-  if (G.germs) for (const [a, b, ph] of [[6.2, -1.8, 0], [8.4, -0.2, 1], [7.0, 2.0, 2], [5.0, -0.6, 3]]) germ(g, a, b, 0.75, G.t, ph); }
+  if (G.germs) for (const [a, b, ph] of [[6.0, -2.2, 0], [8.8, -0.2, 1], [7.0, 2.4, 2]]) germ(g, a, b, 1.25, G.t, ph); }
 export function baconDraw(g) { g.save(); g.scale(1.25, 1.25);
   g.fillStyle = '#E0A050'; g.beginPath(); g.ellipse(0, -3.6, 7, 3.6, 0, PI, 0); g.fill(); g.lineWidth = 0.35; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#F2C040'; g.fillRect(-7.2, -3.6, 14.4, 1.2);
