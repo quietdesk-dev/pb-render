@@ -22,7 +22,7 @@ const gulpK = (t, gs = []) => { let k = 0; for (const g0 of gs) k = max(k, max(0
 // ---------- acts ----------
 // throat256 {up, gulps}: at a desk: the front hand comes up to the front of his throat (neck, below the jaw), the back hand writes on the test; a hard gulp = head dips, wince
 ACTIONS.throat256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.up ?? 0)) / 0.3), gk = gulpK(t, o.gulps), N = neckOf(P);
-  P.head += 0.12 + 0.12 * gk + 0.03 * sin(t * 2); P.lean += 0.05 + 0.03 * gk; reach(P, 'F', [lerp(S[0] + 34, N[0] + 10, k), lerp(S[1] + 54, N[1] + 6, k)], 0.8); P.hF = k > 0.5 ? 'palm' : 'fist';
+  P.head += 0.12 + 0.12 * gk + 0.03 * sin(t * 2); P.lean += 0.05 + 0.03 * gk; const Tn = [lerp(S[0], N[0], 0.45) + 12, lerp(S[1], N[1], 0.45) + 10]; reach(P, 'F', [lerp(S[0] + 34, Tn[0], k), lerp(S[1] + 54, Tn[1], k)], 0.8); P.hF = k > 0.5 ? 'palm' : 'fist';
   reach(P, 'B', [S[0] + 34 + 6 * sin(t * 9) * (1 - gk), S[1] + 54 + 2 * sin(t * 13)], 0.2); P.hB = 'fist';
   P.ex = gk > 0.2 || k > 0.6 ? 'pain' : 'focus'; P.mouth = 0.04 + 0.12 * gk; return P; };
 // er256 {ex, m}: in the ER bed (bed.js body), scared, a small head shake
@@ -40,19 +40,19 @@ ACTIONS.sip256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthO
   reach(P, 'F', T, 0.7); P.hF = 'fist'; lowB(P); P.head += -0.1 * k1 * (1 - k2) + 0.04 * sin(t * 3); P.mouth = k2 > 0.5 ? 0.45 : 0.1; P.ex = k2 > 0.3 ? 'happy' : 'calm'; return P; };
 // mirror256 {at}: at the mirror, curious; on 'at' shocked, the front hand comes up to the swollen side of his neck
 ACTIONS.mirror256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'curious' }), S = shoulderOf(P), N = neckOf(P), k = ss((t - (o.at ?? 0.6)) / 0.3);
-  reach(P, 'F', [lerp(S[0] + 22, N[0] + 14, k), lerp(S[1] + 54, N[1] + 6, k)], 0.6); P.hF = k > 0.5 ? 'palm' : 'open'; lowB(P, 12);
-  P.ex = t > (o.at ?? 0.6) ? 'shocked' : 'curious'; P.mouth = 0.08 + 0.35 * k; P.head += -0.1 * k + 0.05 * sin(t * 4); P.lean += 0.03 * sin(t * 2.5); return P; };
+  reach(P, 'F', [S[0] + 26 + 4 * k, S[1] + 56 - 4 * k], 0.3); P.hF = 'open'; lowB(P, 12);
+  P.ex = t > (o.at ?? 0.6) ? 'shocked' : 'curious'; P.mouth = 0.08 + 0.35 * k; P.head += 0.12 * k + 0.05 * sin(t * 4); P.lean += 0.03 * sin(t * 2.5); return P; };
 // neck256 {}: on the couch, the palm pressed on the swollen side of the neck, worried, the head tilted away from it
 ACTIONS.neck256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), N = neckOf(P), k = ss(t / 0.3);
-  P.head += -0.12 * k + 0.04 * sin(t * 2.6); reach(P, 'F', [lerp(S[0] + 28, N[0] + 14, k), lerp(S[1] + 56, N[1] + 6, k)], 0.6); P.hF = 'palm'; lowB(P, 18);
-  P.ex = 'worried'; P.mouth = 0.1 + 0.04 * sin(t * 5); return P; };
+  P.head += 0.12 * k + 0.04 * sin(t * 2.6); reach(P, 'F', [S[0] + 30, S[1] + 58], 0.3); P.hF = 'palm'; lowB(P, 18); P.ex = t > 0.6 ? 'scared' : 'worried';
+  P.mouth = 0.1 + 0.04 * sin(t * 5); return P; };
 // fever256 {chest}: on the couch, fast shallow breaths (chest + shoulders heave, mouth open); from 'chest' the front palm goes to his chest
 ACTIONS.fever256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), br = sin(t * 10), k = ss((t - (o.chest ?? 1)) / 0.3), C = chestOf(P);
   P.lean += 0.02 * br - 0.03; P.head += 0.04 * br + 0.05 * sin(t * 2); reach(P, 'F', [lerp(S[0] + 30, C[0] + 4, k), lerp(S[1] + 56, C[1] + 2 * br, k)], 0.7); P.hF = 'palm'; lowB(P, 18);
   P.ex = 'pain'; P.mouth = 0.35 + 0.15 * br; P.mouthO = 1; return P; };
 // bedUp256 {ex}: PROPPED UP in the ER bed (boss bed rule: shoulders + both arms above the blanket), the front forearm out on the blanket (the IV arm)
 ACTIONS.bedUp256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), br = sin(t * 2.2);
-  P.lean += -0.06 + 0.02 * br; P.head += 0.05 + 0.03 * sin(t * 1.7); reach(P, 'F', [S[0] + 40, S[1] + 62 + 2 * br], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 66 + 2 * br], 1.0); P.hF = P.hB = 'palm';
+  P.lean += -0.06 + 0.02 * br; P.head += 0.05 + 0.03 * sin(t * 1.7); reach(P, 'F', [S[0] + 38, S[1] + 46 + 2 * br], 1.0); reach(P, 'B', [S[0] + 24, S[1] + 50 + 2 * br], 1.0); P.hF = P.hB = 'palm';
   P.ex = o.ex || 'tired'; P.mouth = 0.05; return P; };
 // ahem256 {ahems}: at the table, hands on the table; a small throat-clear on each time (chest pumps, head dips, mouth closed tight)
 ACTIONS.ahem256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), a = gulpK(t, o.ahems);
@@ -70,7 +70,7 @@ export default function spec() {
   const propped = (ang, who, act, o, f = 1, dy = 1.05) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
   const jW = (p, act, o, t0, n = 'CF') => (t) => X.jointAt(p, act, t - t0, o, n);
   // the swelling on the front side of the neck, just under the jaw (live head joint)
-  const swellAt = (p, act, o, t0, kf) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r; B.swell(g, h[0] + p.f * 0.5 * r, h[1] + 0.98 * r, r, kf(t), SKH, p.f, t); };
+  const swellAt = (p, act, o, t0, kf) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r; B.swell(g, h[0] - p.f * 0.74 * r, h[1] + 0.72 * r, 0.72 * r, kf(t), SKH, -p.f, t); };
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'almost') - 0.05, c2 = w(1, "Here's") - 0.05, c3 = w(2, 'test') - 0.05, c4 = w(3, 'He') - 0.05, c5 = w(3, 'off') + 0.3, c6 = w(4, 'but') - 0.05, c7 = w(4, 'one') - 0.05;
   const c8 = w(5, 'germs') - 0.05, c9 = w(5, 'clot') + 0.25, c10 = w(7, 'In') - 0.05, c11 = w(7, 'scan') - 0.05, c12 = w(8, 'For') - 0.05, c13 = w(8, 'through') - 0.05;
@@ -79,7 +79,6 @@ export default function spec() {
   const CA = 'class_a', T1 = -0.6, o1 = { up: 0, gulps: [0.6 - T1, 1.5 - T1] }, p1 = X.place(CA, desk(CA), 'hero', 'throat256', o1, 0.25, 1), z1 = X.headZ(p1, 420), clipA = pt(CA, 'deskTop')[1] + 30; sit(CA, { p: p1, act: 'throat256', o: o1 });
   X.shot(CA, 0, c1, { label: '1 sore throat at his desk, he swallows hard (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.3 * p1.r, p1.hy + 130 / z1, z1 * 0.96], [c1, p1.hx + 0.3 * p1.r, p1.hy + 130 / (z1 * 1.06), z1 * 1.06]]),
     people: [{ ...X.who('me', p1, [[T1, 'throat256', o1]], { clipBelow: clipA }), yaw: 0.5 }], fore: [layer(CA, 'mid')] });
-  X.tops(0, c1, [(g, tl, v, t) => { const h = X.jointAt(p1, 'throat256', t - T1, o1, 'Hd'), r = p1.rh || p1.r; glow(g, h[0] + 0.2 * r * p1.f, h[1] + 1.05 * r, 0.55 * r, 'rgba(255,40,40,0.9)', 0.35 + 0.15 * sin(t * 8)); }]);
   // ---------- V2 "and almost died." flash-forward (er2_b): the same guy in an ER bed, scared, the monitor alarm ----------
   const E2 = 'er2_b', o2 = { ex: 'scared' }, p2 = X.place(E2, 'head', 'hero', 'er256', o2, 0.25, 1), z2 = X.headZ(p2, 400);
   X.whip(c1, { dx: 150 });
@@ -92,7 +91,7 @@ export default function spec() {
     people: [X.who('nurse', pN, [[c2, 'hold256', oN]], { clipBelow: pN.hy + 3.45 * pN.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => { const h = hN(t); B.ivBag(g, h[0], h[1] + 1.0 * sB, sB, t); }] });
   X.key(c2 + 0.4, c3, 'ivbag', (t) => { const h = hN(t); return [h[0] - 0.36 * sB, h[1], h[0] + 0.36 * sB, h[1] + 1.0 * sB]; });
   // ---------- V4 ORBIT "test, his throat hurts so bad, he can barely swallow." (class_orb, -8 -> 46 deg): the hand comes to his throat on 'hurts', a big painful gulp on 'swallow' ----------
-  const CO = 'class_orb', OR = X.orbit(CO, c3, c4, { yaw0: 0.15 }), o4 = { up: w(2, 'hurts') - c3 - 0.2, gulps: [w(2, 'swallow') - c3] }, p4 = X.place(CO, desk(CO), 'hero', 'throat256', o4, 0.25, 1), z4 = X.headZ(p4, 380); sit(CO, { p: p4, act: 'throat256', o: o4 });
+  const CO = 'class_orb', OR = X.orbit(CO, c3, c4, { yaw0: 0.15, u: (x) => 0.9 * ss(x) }), o4 = { up: w(2, 'hurts') - c3 - 0.2, gulps: [w(2, 'swallow') - c3] }, p4 = X.place(CO, desk(CO), 'hero', 'throat256', o4, 0.25, 1), z4 = X.headZ(p4, 380); sit(CO, { p: p4, act: 'throat256', o: o4 });
   X.whip(c3, { dx: 150 });
   X.shot(CO, c3, c4, { label: '4 orbit: his throat hurts, he can barely swallow (the test)', so: OR.so, cam: X.KC(c3, [[c3, p4.hx, p4.hy + 1.5 * p4.r, z4 * 1.0], [c4, p4.hx, p4.hy + 1.35 * p4.r, z4 * 0.96]]),
     people: [{ ...X.who('me', p4, [[c3, 'throat256', o4]], { clipBelow: pt(CO, 'deskTop')[1] + 30 }), yawAt: OR.yawAt }] });
@@ -142,13 +141,13 @@ export default function spec() {
   X.board(B.lungBoard, c11, c12, { label: '12 board: the scan shows the infection in his lungs', bg: '#070A18', o: { spotsAt: w(7, 'infection') - c11 }, cam: X.KC(c11, [[c11, 540, 900, 1.0], [c12, 540, 900, 1.08]], false) });
   // ---------- V13 "For weeks, he gets antibiotics" (er2_a): propped up, the IV tube runs from the bag to his arm; a wall calendar flips WEEK 1 -> 3 ----------
   const EA = 'er2_a', oA = { ex: 'tired' }, pA = propped(EA, 'hero', 'bedUp256', oA), zA = X.headZ(pA, 400); sit(EA, { p: pA, act: 'bedUp256', o: oA });
-  const IV = pt(EA, 'iv'), hA = jW(pA, 'bedUp256', oA, c12), sI = 1.1 * pA.r, ivTop = [IV[0], IV[1]];
-  const calX = pA.hx - 2.6 * pA.r, calY = pA.hy - 1.4 * pA.r, tW = [w(8, 'weeks'), w(8, 'gets'), w(8, 'antibiotics') + 0.3];
+  const IV = pt(EA, 'iv'), hA = jW(pA, 'bedUp256', oA, c12), sI = 1.1 * pA.r, ivTop = [pA.hx + 1.75 * pA.r, pA.hy - 0.7 * pA.r];
+  const calX = pA.hx - 1.95 * pA.r, calY = pA.hy - 1.2 * pA.r, tW = [w(8, 'weeks'), w(8, 'gets'), w(8, 'antibiotics') + 0.3];
   X.whip(c12, { dx: -150 });
   X.shot(EA, c12, c13, { label: '13 for weeks: antibiotics through the IV (calendar flips)', cam: X.KC(c12, [[c12, pA.hx - 0.3 * pA.r, pA.hy + 1.5 * pA.r, zA * 0.95], [c13, pA.hx - 0.2 * pA.r, pA.hy + 1.45 * pA.r, zA * 1.04]]),
     people: [{ ...X.who('me', pA, [[c12, 'bedUp256', oA]], { clipBelow: pA.hy + 3.3 * pA.r }), yaw: 0.5 }],
     fore: [(g, tl, v, t) => { const n = 1 + tW.filter((d) => t > d + 0.2).length - 1, fl = tW.reduce((a, d) => (t > d - 0.2 && t < d + 0.2 ? (t - d + 0.2) / 0.4 : a), 0); B.calendar(g, calX, calY, 0.9 * pA.r, min(3, max(1, n)), fl); },
-      layer(EA, 'blanket'), layer(EA, 'rails'), (g, tl, v, t) => { B.ivBag(g, ivTop[0], ivTop[1], sI, t); const h = hA(t); B.tube(g, [[ivTop[0], ivTop[1]], [ivTop[0], ivTop[1] + 2.5 * pA.r], [h[0] - 1.5 * pA.r, h[1] - 0.6 * pA.r], [h[0] - 0.25 * pA.r * pA.f, h[1] - 0.1 * pA.r]], pA.r); }] });
+      layer(EA, 'blanket'), layer(EA, 'rails'), (g, tl, v, t) => { g.save(); g.strokeStyle = '#9AA4B4'; g.lineWidth = 0.09 * pA.r; g.beginPath(); g.moveTo(ivTop[0], ivTop[1] - 0.95 * sI); g.lineTo(ivTop[0], ivTop[1] - 4 * pA.r); g.stroke(); g.restore(); B.ivBag(g, ivTop[0], ivTop[1], sI, t); const h = hA(t); B.tube(g, [[ivTop[0], ivTop[1]], [ivTop[0], ivTop[1] + 2.5 * pA.r], [h[0] - 1.5 * pA.r, h[1] - 0.6 * pA.r], [h[0] - 0.25 * pA.r * pA.f, h[1] - 0.1 * pA.r]], pA.r); }] });
   X.key(c12, c13, 'calendar', () => [calX - 0.55 * pA.r, calY - 0.65 * pA.r, calX + 0.55 * pA.r, calY + 0.65 * pA.r]);
   // ---------- V14 [board] "through a tube in his arm.": the IV drips, the tube runs down to his taped forearm ----------
   X.whip(c13, { zoom: 0.16 });
@@ -160,7 +159,7 @@ export default function spec() {
     people: [X.who('me', p15, [[tN, 'ahem256', o15]], { clipBelow: tb15 })], fore: [layer(KB, 'mid')] });
   X.tops(tN, tMom, [(g, tl, v, t) => { const h = X.jointAt(p15, 'ahem256', t - tN, o15, 'Hd'), r = p15.rh || p15.r; B.ahem(g, h[0] + p15.f * 0.95 * r, h[1] + 0.55 * r, 0.6 * r, gulpK(t - tN, o15.ahems)); }]);
   // ---------- V16 THE GAG, HARD CUT (music stops) "his mom grabs the car keys." (kitchen2_i): mom snatches the keys off the island and holds them up, ready ----------
-  const oM = { at: w(9, 'grabs') - tMom }, pM = island('mom', 'momKeys256', oM), zM = X.headZ(pM, 450), hM = jW(pM, 'momKeys256', oM, tMom), sK = 0.75 * pM.r, kx0 = pM.hx + 1.25 * pM.r * pM.f;
+  const oM = { at: w(9, 'grabs') - tMom }, pM = island('mom', 'momKeys256', oM), zM = X.headZ(pM, 400), hM = jW(pM, 'momKeys256', oM, tMom), sK = 0.75 * pM.r, kx0 = pM.hx + 1.25 * pM.r * pM.f;
   X.shot(KI, tMom, END, { label: '16 gag: mom grabs the car keys', cam: X.KC(tMom, [[tMom, pM.hx + 0.2 * pM.r, pM.hy + 1.3 * pM.r, zM * 1.0], [END, pM.hx + 0.2 * pM.r, pM.hy + 1.25 * pM.r, zM * 1.05]]),
     people: [X.who('mom', pM, [[tMom - 0.3, 'momKeys256', oM]], { clipBelow: clipK })],
     fore: [layer(KI, 'island'), (g, tl, v, t) => { const held = t > tMom + oM.at - 0.05, h = hM(t); if (held) B.keys(g, h[0], h[1] + 0.35 * sK, sK, t); else B.keys(g, kx0, yIs - 0.6 * sK, sK, 0); }] });
