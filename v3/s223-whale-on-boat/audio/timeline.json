@@ -1,0 +1,627 @@
+{
+ "s223_001": {
+  "start": 0.0,
+  "end": 4.335,
+  "onsets": [],
+  "text": "This guy went whale watching, and a whale landed on the boat. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.21
+   ],
+   [
+    "guy",
+    0.276,
+    0.551
+   ],
+   [
+    "went",
+    0.601,
+    0.776
+   ],
+   [
+    "whale",
+    0.851,
+    1.126
+   ],
+   [
+    "watching,",
+    1.176,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "a",
+    1.751,
+    1.901
+   ],
+   [
+    "whale",
+    1.901,
+    2.201
+   ],
+   [
+    "landed",
+    2.251,
+    2.601
+   ],
+   [
+    "on",
+    2.651,
+    2.751
+   ],
+   [
+    "the",
+    2.751,
+    2.826
+   ],
+   [
+    "boat.",
+    2.876,
+    3.11
+   ],
+   [
+    "Here's",
+    3.401,
+    3.626
+   ],
+   [
+    "what",
+    3.676,
+    3.776
+   ],
+   [
+    "happened.",
+    3.826,
+    4.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s223_002": {
+  "start": 4.335,
+  "end": 6.795,
+  "onsets": [],
+  "text": "On a small tour boat, he holds up his phone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    4.601,
+    4.701
+   ],
+   [
+    "a",
+    4.726,
+    4.751
+   ],
+   [
+    "small",
+    4.826,
+    5.09
+   ],
+   [
+    "tour",
+    5.176,
+    5.376
+   ],
+   [
+    "boat,",
+    5.426,
+    5.626
+   ],
+   [
+    "he",
+    5.676,
+    5.751
+   ],
+   [
+    "holds",
+    5.801,
+    6.076
+   ],
+   [
+    "up",
+    6.101,
+    6.201
+   ],
+   [
+    "his",
+    6.226,
+    6.351
+   ],
+   [
+    "phone.",
+    6.426,
+    6.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s223_003": {
+  "start": 6.795,
+  "end": 9.155,
+  "onsets": [],
+  "text": "The captain steers closer to a humpback.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.201,
+    7.251
+   ],
+   [
+    "captain",
+    7.301,
+    7.676
+   ],
+   [
+    "steers",
+    7.726,
+    8.026
+   ],
+   [
+    "closer",
+    8.076,
+    8.376
+   ],
+   [
+    "to",
+    8.426,
+    8.526
+   ],
+   [
+    "a",
+    8.576,
+    8.601
+   ],
+   [
+    "humpback.",
+    8.651,
+    9.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s223_004": {
+  "start": 9.155,
+  "end": 12.065,
+  "onsets": [],
+  "text": "Then the whale leaps out of the water, right beside them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    9.551,
+    9.701
+   ],
+   [
+    "the",
+    9.726,
+    9.801
+   ],
+   [
+    "whale",
+    9.876,
+    10.176
+   ],
+   [
+    "leaps",
+    10.226,
+    10.451
+   ],
+   [
+    "out",
+    10.526,
+    10.576
+   ],
+   [
+    "of",
+    10.626,
+    10.651
+   ],
+   [
+    "the",
+    10.676,
+    10.726
+   ],
+   [
+    "water,",
+    10.801,
+    11.151
+   ],
+   [
+    "right",
+    11.251,
+    11.43
+   ],
+   [
+    "beside",
+    11.501,
+    11.851
+   ],
+   [
+    "them.",
+    11.901,
+    12.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s223_005": {
+  "start": 12.065,
+  "end": 15.135,
+  "onsets": [],
+  "text": "It weighs about as much as three school buses.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    12.426,
+    12.501
+   ],
+   [
+    "weighs",
+    12.551,
+    12.801
+   ],
+   [
+    "about",
+    12.851,
+    13.101
+   ],
+   [
+    "as",
+    13.126,
+    13.226
+   ],
+   [
+    "much",
+    13.276,
+    13.476
+   ],
+   [
+    "as",
+    13.526,
+    13.626
+   ],
+   [
+    "three",
+    13.726,
+    13.951
+   ],
+   [
+    "school",
+    14.001,
+    14.276
+   ],
+   [
+    "buses.",
+    14.326,
+    14.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s223_006": {
+  "start": 15.135,
+  "end": 17.405,
+  "onsets": [],
+  "text": "It slams down on the front of the boat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    15.418,
+    15.518
+   ],
+   [
+    "slams",
+    15.593,
+    15.993
+   ],
+   [
+    "down",
+    16.043,
+    16.343
+   ],
+   [
+    "on",
+    16.393,
+    16.493
+   ],
+   [
+    "the",
+    16.493,
+    16.543
+   ],
+   [
+    "front",
+    16.593,
+    16.768
+   ],
+   [
+    "of",
+    16.793,
+    16.868
+   ],
+   [
+    "the",
+    16.868,
+    16.918
+   ],
+   [
+    "boat.",
+    16.968,
+    17.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s223_007": {
+  "start": 17.405,
+  "end": 21.275,
+  "onsets": [],
+  "text": "He's thrown into the ocean, and a giant fin sweeps past him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    17.668,
+    17.818
+   ],
+   [
+    "thrown",
+    17.893,
+    18.243
+   ],
+   [
+    "into",
+    18.268,
+    18.418
+   ],
+   [
+    "the",
+    18.443,
+    18.543
+   ],
+   [
+    "ocean,",
+    18.593,
+    18.943
+   ],
+   [
+    "and",
+    18.993,
+    19.068
+   ],
+   [
+    "a",
+    19.093,
+    19.118
+   ],
+   [
+    "giant",
+    19.168,
+    19.618
+   ],
+   [
+    "fin",
+    19.693,
+    19.968
+   ],
+   [
+    "sweeps",
+    20.043,
+    20.33
+   ],
+   [
+    "past",
+    20.393,
+    20.693
+   ],
+   [
+    "him.",
+    20.718,
+    20.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s223_008": {
+  "start": 21.275,
+  "end": 23.655,
+  "onsets": [],
+  "text": "Another boat pulls him out, phone gone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Another",
+    21.343,
+    21.643
+   ],
+   [
+    "boat",
+    21.693,
+    21.87
+   ],
+   [
+    "pulls",
+    21.968,
+    22.193
+   ],
+   [
+    "him",
+    22.218,
+    22.318
+   ],
+   [
+    "out,",
+    22.368,
+    22.593
+   ],
+   [
+    "phone",
+    22.693,
+    22.968
+   ],
+   [
+    "gone.",
+    23.018,
+    23.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s223_009": {
+  "start": 23.655,
+  "end": 29.0,
+  "onsets": [],
+  "text": "That night, the news shows the other boat's photo: the whale midair, and him flying off the deck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    23.793,
+    23.968
+   ],
+   [
+    "night,",
+    24.018,
+    24.24
+   ],
+   [
+    "the",
+    24.393,
+    24.468
+   ],
+   [
+    "news",
+    24.543,
+    24.843
+   ],
+   [
+    "shows",
+    24.918,
+    25.168
+   ],
+   [
+    "the",
+    25.193,
+    25.268
+   ],
+   [
+    "other",
+    25.318,
+    25.493
+   ],
+   [
+    "boat's",
+    25.543,
+    25.818
+   ],
+   [
+    "photo:",
+    25.868,
+    26.24
+   ],
+   [
+    "the",
+    26.493,
+    26.568
+   ],
+   [
+    "whale",
+    26.643,
+    26.943
+   ],
+   [
+    "midair,",
+    26.993,
+    27.443
+   ],
+   [
+    "and",
+    27.518,
+    27.593
+   ],
+   [
+    "him",
+    27.643,
+    27.818
+   ],
+   [
+    "flying",
+    27.893,
+    28.293
+   ],
+   [
+    "off",
+    28.318,
+    28.46
+   ],
+   [
+    "the",
+    28.518,
+    28.568
+   ],
+   [
+    "deck.",
+    28.618,
+    28.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   2.35,
+   0.02,
+   1.15
+  ],
+  "look": [
+   0.3,
+   -0.05,
+   2.05
+  ],
+  "fov": 46,
+  "focus": 2.2
+ },
+ "focus": 2.3,
+ "points": {
+  "crewFeet": [
+   1081.8,
+   1818.6,
+   0.9083
+  ],
+  "crewHead": [
+   1085.1,
+   511.2,
+   0.9071
+  ],
+  "swimFeet": [
+   688.5,
+   2588,
+   0.9134
+  ],
+  "swimHead": [
+   687.1,
+   1363.8,
+   0.9125
+  ],
+  "swimWater": [
+   687.8,
+   1986.7,
+   0.913
+  ],
+  "plat": [
+   950.7,
+   1810.6,
+   0.9098
+  ],
+  "floor": [
+   1035.2,
+   1929.9,
+   0.9206
+  ]
+ },
+ "ppm": {
+  "crewFeet": 1579.1,
+  "crewHead": 1617.8,
+  "swimFeet": 1478.4,
+  "swimHead": 1512.6,
+  "swimWater": 1495.1,
+  "plat": 1552.9,
+  "floor": 1364
+ },
+ "quads": {},
+ "notes": "rescue boat (orange hull, swim platform at the stern): the crewman on the platform (crewFeet, standOn, f -1 = facing the stern, screen left) hauls the swimmer (swimFeet, clipBelow at swimWater) out of the water"
+}

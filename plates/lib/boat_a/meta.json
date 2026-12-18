@@ -1,0 +1,166 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   2.55,
+   1,
+   -2.8
+  ],
+  "look": [
+   0.55,
+   0.55,
+   -1
+  ],
+  "fov": 46
+ },
+ "focus": 2.2,
+ "points": {
+  "railFeet": [
+   1232.2,
+   2408.4,
+   0.9111
+  ],
+  "railHead": [
+   1259.7,
+   1150.7,
+   0.9053
+  ],
+  "rail2Feet": [
+   400.7,
+   2094.4,
+   0.9293
+  ],
+  "rail2Head": [
+   379.7,
+   1091,
+   0.9257
+  ],
+  "rail3Feet": [
+   1859.7,
+   1829.2,
+   0.9448
+  ],
+  "rail3Head": [
+   1901.3,
+   1041.7,
+   0.9426
+  ],
+  "midFeet": [
+   2459.6,
+   2403.4,
+   0.9114
+  ],
+  "midHead": [
+   2566.7,
+   1149.8,
+   0.9056
+  ],
+  "bulwark": [
+   1073.5,
+   1851.3,
+   0.9023
+  ],
+  "bulwark2": [
+   192,
+   1640.2,
+   0.9234
+  ],
+  "bow": [
+   5068.5,
+   2327.4,
+   0.8795
+  ],
+  "seatHip": [
+   42.5,
+   1495.8,
+   0.9521
+  ],
+  "seatHead": [
+   29.1,
+   1143.2,
+   0.9512
+  ],
+  "hub": [
+   167.9,
+   1310.6,
+   0.9495
+  ],
+  "winS": [
+   -391.7,
+   1158.3,
+   0.9468
+  ],
+  "swimFeet": [
+   46.4,
+   3592.5,
+   0.9163
+  ],
+  "swimHead": [
+   -0.3,
+   2484.5,
+   0.9111
+  ],
+  "swimWater": [
+   21.2,
+   2994.7,
+   0.9135
+  ],
+  "sea": [
+   -2363.2,
+   5809.4,
+   0.7982
+  ],
+  "seaFar": [
+   -6497.6,
+   -358.7,
+   1.0508
+  ],
+  "hullTop": [
+   387.9,
+   1697.1,
+   0.9177
+  ],
+  "stern": [
+   -283.3,
+   1226.9,
+   0.9592
+  ],
+  "floor": [
+   1197.4,
+   1940.2,
+   0.9383
+  ]
+ },
+ "ppm": {
+  "railFeet": 1536.2,
+  "railHead": 1751.7,
+  "rail2Feet": 1222.1,
+  "rail2Head": 1354.5,
+  "rail3Feet": 957.9,
+  "rail3Head": 1037.1,
+  "midFeet": 1536.4,
+  "midHead": 1751.1,
+  "bulwark": 1749.9,
+  "bulwark2": 1361.6,
+  "bow": 2198.4,
+  "seatHip": 840.1,
+  "seatHead": 870.3,
+  "hub": 895.5,
+  "winS": 952.4,
+  "swimFeet": 1353,
+  "swimHead": 1530.4,
+  "swimWater": 1447.2,
+  "sea": 3247.1,
+  "seaFar": 928.7,
+  "hullTop": 1465.5,
+  "stern": 721.9,
+  "floor": 1067.8
+ },
+ "quads": {},
+ "notes": "tour boat a: from OUTSIDE over the water (starboard), at the rail: railFeet (the bulwark hides him below the waist: clipBelow at bulwark), the deck + bench + far port rail + sea behind"
+}

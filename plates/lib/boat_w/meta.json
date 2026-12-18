@@ -1,0 +1,166 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   1.7,
+   2.55,
+   3.4
+  ],
+  "look": [
+   0,
+   0,
+   -1.9
+  ],
+  "fov": 50
+ },
+ "focus": 5,
+ "points": {
+  "railFeet": [
+   1176.9,
+   1560.9,
+   0.9649
+  ],
+  "railHead": [
+   1200.9,
+   1128.7,
+   0.9626
+  ],
+  "rail2Feet": [
+   1056.2,
+   1789.3,
+   0.9597
+  ],
+  "rail2Head": [
+   1074.9,
+   1305.2,
+   0.9566
+  ],
+  "rail3Feet": [
+   318.6,
+   1513.6,
+   0.966
+  ],
+  "rail3Head": [
+   287.6,
+   1092.6,
+   0.9639
+  ],
+  "midFeet": [
+   971.3,
+   1397.4,
+   0.9687
+  ],
+  "midHead": [
+   980.6,
+   1004.4,
+   0.9669
+  ],
+  "bulwark": [
+   1289.9,
+   1361.2,
+   0.9635
+  ],
+  "bulwark2": [
+   1194,
+   1571.3,
+   0.9577
+  ],
+  "bow": [
+   993.2,
+   1085.3,
+   0.9727
+  ],
+  "seatHip": [
+   299.9,
+   2083.9,
+   0.9477
+  ],
+  "seatHead": [
+   274.7,
+   1781.9,
+   0.9451
+  ],
+  "hub": [
+   378.3,
+   1803.4,
+   0.9493
+  ],
+  "winS": [
+   665.9,
+   1873.6,
+   0.9419
+  ],
+  "swimFeet": [
+   1395,
+   2209.1,
+   0.9629
+  ],
+  "swimHead": [
+   1435.5,
+   1795.4,
+   0.9603
+  ],
+  "swimWater": [
+   1416.8,
+   1986.7,
+   0.9615
+  ],
+  "sea": [
+   2195.1,
+   1923.1,
+   0.9628
+  ],
+  "seaFar": [
+   1443.4,
+   696,
+   0.9871
+  ],
+  "hullTop": [
+   1237.7,
+   1504.6,
+   0.9595
+  ],
+  "stern": [
+   -334.6,
+   2439.6,
+   0.931
+  ],
+  "floor": [
+   651.1,
+   1646.3,
+   0.963
+  ]
+ },
+ "ppm": {
+  "railFeet": 528.6,
+  "railHead": 603,
+  "rail2Feet": 592.8,
+  "rail2Head": 690.9,
+  "rail3Feet": 515.3,
+  "rail3Head": 585.4,
+  "midFeet": 479.3,
+  "midHead": 538.8,
+  "bulwark": 569.6,
+  "bulwark2": 646.8,
+  "bow": 435.1,
+  "seatHip": 754.2,
+  "seatHead": 835.9,
+  "hub": 760.7,
+  "winS": 875.4,
+  "swimFeet": 508.1,
+  "swimHead": 584.4,
+  "swimWater": 548.4,
+  "sea": 544.9,
+  "seaFar": 214,
+  "hullTop": 622.8,
+  "stern": 988.1,
+  "floor": 552.6
+ },
+ "quads": {},
+ "notes": "tour boat w: HIGH WIDE from behind the stern (drone): the cabin roof, the front deck, the bow, the sea ahead (heads small: <= 2.5 s, the whale is the subject)"
+}
