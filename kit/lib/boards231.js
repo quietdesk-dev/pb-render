@@ -54,6 +54,8 @@ export function tickBoard(g, u, o = {}) {
   // the leg comes down from the top, the sock, the shoe at the bottom
   g.fillStyle = lin(g, 380, 0, 720, 0, [[0, SKIN_D], [0.45, SKIN_L], [1, SKIN_D]]); rr(g, 380, -40, 330, 900, 120); g.fill();
   g.fillStyle = 'rgba(80,50,30,0.25)'; for (let i = 0; i < 18; i++) { g.fillRect(400 + rnd(i) * 290, 60 + rnd(i + 5) * 700, 3, 14); }
+  g.fillStyle = '#C9A66A'; rr(g, 300, -60, 490, 230, 40); g.fill(); g.fillStyle = '#B08E56'; g.fillRect(300, 140, 490, 30);   // the khaki shorts hem
+  g.fillStyle = SKIN_D; g.beginPath(); g.ellipse(410, 790, 40, 30, 0, 0, 7); g.fill();   // the ankle bone
   g.fillStyle = lin(g, 360, 0, 740, 0, [[0, '#D8DCE2'], [0.5, '#FFFFFF'], [1, '#CDD2D8']]); rr(g, 360, 820, 380, 520, 50); g.fill();
   g.strokeStyle = 'rgba(160,170,180,0.6)'; g.lineWidth = 6; for (let i = 0; i < 5; i++) { g.beginPath(); g.moveTo(370, 850 + i * 22); g.lineTo(730, 850 + i * 22); g.stroke(); }
   g.fillStyle = '#E8503A'; rr(g, 300, 1300, 560, 420, 140); g.fill(); g.fillStyle = '#F4F4EE'; rr(g, 280, 1640, 620, 120, 50); g.fill(); g.fillStyle = '#C23A2A'; rr(g, 420, 1300, 260, 90, 30); g.fill();
@@ -74,8 +76,9 @@ export function hivesBoard(g, u, o = {}) {
   g.fillStyle = lin(g, 0, 780, 0, 1140, [[0, SKIN_L], [0.6, SKIN], [1, SKIN_D]]); rr(g, -80, 790 + tw, 1320, 340, 170); g.fill();
   g.fillStyle = '#2E9E6A'; rr(g, -140, 740 + tw, 320, 440, 60); g.fill(); g.fillStyle = shade('#2E9E6A', -0.25); g.fillRect(150, 740 + tw, 30, 440);
   // welts pop in one after another (raised, pinkish red with a pale middle)
-  for (let i = 0; i < 9; i++) { const a = ss((u - 0.06 - i * 0.09) / 0.18); if (a <= 0) continue; const x = 300 + rnd(i + 3) * 820, y = 860 + rnd(i + 17) * 200 + tw, R = (40 + 40 * rnd(i + 5)) * (0.7 + 0.3 * a) * (1 + 0.04 * sin(u * 6 + i));
-    g.fillStyle = `rgba(226,70,80,${0.75 * a})`; g.beginPath(); g.ellipse(x, y, R * 1.4, R, rnd(i) * 2, 0, 7); g.fill(); g.fillStyle = `rgba(255,190,190,${0.7 * a})`; g.beginPath(); g.ellipse(x, y - 4, R * 0.7, R * 0.45, rnd(i) * 2, 0, 7); g.fill(); }
+  for (let i = 0; i < 14; i++) { const a = ss((u - 0.06 - i * 0.06) / 0.16); if (a <= 0) continue; const x = 300 + rnd(i + 3) * 820, y = 860 + rnd(i + 17) * 200 + tw, R = (40 + 40 * rnd(i + 5)) * (0.7 + 0.3 * a) * (1 + 0.04 * sin(u * 6 + i));
+    g.save(); g.translate(x, y); g.scale(1.4, 1); g.globalAlpha = a; g.fillStyle = rad(g, 0, 0, 0, R, [[0, 'rgba(236,92,96,0.95)'], [0.65, 'rgba(222,80,86,0.75)'], [1, 'rgba(222,80,86,0)']]); g.beginPath(); g.arc(0, 0, R, 0, 7); g.fill();
+    g.fillStyle = 'rgba(255,215,205,0.45)'; g.beginPath(); g.ellipse(-0.2 * R, -0.25 * R, 0.35 * R, 0.18 * R, -0.3, 0, 7); g.fill(); g.restore(); }
   g.restore();
   // itch zig-zags around the arm
   for (let i = 0; i < 6; i++) { const ph = fr(u * 2.2 + i / 6), x = 160 + rnd(i + 30) * 760, y = 520 + rnd(i + 31) * 900, a = sin(ph * PI); if (abs(y - 960) < 230) continue;

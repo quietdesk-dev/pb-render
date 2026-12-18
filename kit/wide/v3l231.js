@@ -44,11 +44,15 @@ ACTIONS.doc231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, da
 ACTIONS.pat231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1 }); P.ex = t > (o.shock ?? 0.8) ? 'shocked' : 'curious'; P.head = 0.1 + 0.06 * sin(t * 2.2); P.mouth = t > (o.shock ?? 0.8) ? 0.35 : 0.1; return P; };
 // the diner: he eyes the burger (scared), his open hand reaches the plate (o.reach) and pushes it away (o.push) along +x
 ACTIONS.push231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k1 = ss((t - (o.reach ?? 0.6)) / 0.35), k2 = ss((t - (o.push ?? 1.2)) / 0.45), T = o.tgt || [S[0] + 40, S[1] + 50];
-  reach(P, 'F', [lerp(S[0] + 24, T[0], k1) + 43 * k2, lerp(S[1] + 56, T[1], k1)], 0.6); P.hF = 'open'; lowB(P);
+  reach(P, 'F', [lerp(S[0] + 24, T[0], k1) + 22 * k2, lerp(S[1] + 56, T[1], k1)], 0.6); P.hF = 'open'; lowB(P);
   P.head = -0.06 * k1 + 0.06 * sin(t * 2.5); P.lean -= 0.03 * k2; P.ex = t < (o.push ?? 1.2) ? 'scared' : 'determined'; P.mouth = 0.1; return P; };
 // the party: she carries the nugget cake in both hands at belly height (the cake top stays under her chin)
 ACTIONS.carry231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 2.5 * sin(t * 4); reach(P, 'F', [S[0] + 30, S[1] + 52 + b], 0.4); reach(P, 'B', [S[0] + 12, S[1] + 54 + b], 0.4);
   P.hF = 'fist'; P.hB = 'fist'; P.head = 0.05 * sin(t * 3); P.lean += 0.03 * sin(t * 4); P.ex = 'happy'; P.mouth = 0.35 + 0.15 * max(0, sin(t * 6)); return P; };
+// a big bite: the fist brings the burger (drawn at CF by the spec) to his mouth on each o.bites time, then he chews (no held prop: no WRIST flip)
+ACTIONS.bite231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), M0 = mouthOf(P), S = shoulderOf(P); let near = 0; for (const b of o.bites || [0.3]) near = max(near, ss((t - b + 0.4) / 0.35) * (1 - ss((t - b - 0.1) / 0.35)));
+  const lift = ss((t + 0.6) / 0.4); reach(P, 'F', [lerp(S[0] + 26, lerp(M0[0] + 20, M0[0] + 12, near), lift), lerp(S[1] + 50, lerp(M0[1] + 16, M0[1] + 9, near), lift)], 0.6); P.hF = 'fist'; lowB(P);
+  P.head += 0.12 * near; P.lean += 0.05 * near + 0.02 * sin(t * 3); P.ex = 'happy'; P.mouth = 0.6 * near; P.chew = 1 - near; P.chewT = t; return P; };
 // on the couch: he laughs at the cake (arms low), his friend grins
 ACTIONS.laugh231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }); P.ex = 'happy'; P.mouth = 0.35 + 0.3 * abs(sin(t * 9)); P.head = -0.06 + 0.08 * sin(t * 9); P.lean += 0.04 * sin(t * 4.5); return P; };
 ACTIONS.grin231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }); P.ex = 'grin'; P.mouth = 0.3; P.head = 0.06 * sin(t * 3.1); P.lean += 0.03 * sin(t * 2.6); return P; };
@@ -62,11 +66,12 @@ export default function spec() {
   const tL4 = w(4, 'That') - 0.05, tWakes = w(4, 'wakes'), tCov = w(4, 'covered') - 0.05, tL5 = w(5, 'His') - 0.05, tLips = w(5, 'lips'), tThroat = w(5, 'throat'), tStarts = w(5, 'starts') - 0.05;
   const tL6 = w(6, 'His') - 0.05, tER = w(6, 'ER') - 0.05, tShot = w(6, 'shot'), tCalms = w(6, 'calms') - 0.05, tL7 = w(7, 'A') - 0.05, tShows = w(7, 'shows'), tMade = w(7, 'made') - 0.05;
   const tL8 = w(8, 'Now') - 0.05, tBurger8 = w(8, 'burger'), tAgain = w(8, 'again'), tL9 = w(9, 'For') - 0.05, tCake = w(9, 'cake') - 0.05;
+  const bK = (p) => 0.95 * p.r / 14.4, handBurger = (p, o, t0) => (g, tl, v, t) => { const c = X.jointAt(p, 'bite231', t - t0, o, 'CF'); g.save(); g.translate(c[0] - 0.12 * p.r * p.f, c[1] - 0.05 * p.r); g.scale(bK(p), bK(p)); B.burgerDraw(g); g.restore(); };
   // ---------- V1 FRAME 0: he bites a big burger at the gingham table (yard_a), the bite lands at frame 0 + 0.25 s ----------
-  const Y = 'yard_a', tbY = pt(Y, 'tableTop')[1], E1 = { prop: 'burger231', bites: 2, gap: 0.6 }, t1 = -0.6, p1 = X.place(Y, 'tblHead', 'h231', 'eat', E1, 0.25, 1), z1 = X.headZ(p1, 420);
+  const Y = 'yard_a', tbY = pt(Y, 'tableTop')[1], E1 = { bites: [0.25, 0.95] }, t1 = 0, p1 = X.place(Y, 'tblHead', 'h231', 'bite231', E1, 0.25, 1), z1 = X.headZ(p1, 420);
   X.shot(Y, 0, tAlm, { label: '1 he bites a big burger', cam: X.KC(0, [[0, p1.hx + 0.3 * p1.r, p1.hy + 80 / z1, z1 * 0.97], [tAlm, p1.hx + 0.3 * p1.r, p1.hy + 70 / z1, z1 * 1.04]]),
-    people: [{ ...X.who('me', p1, [[t1, 'eat', E1]], { clipBelow: tbY }), yaw: 0.9 }], fore: [layer(Y, 'patio')] });
-  X.key(0, tAlm, 'burger', (t) => { const c = X.jointAt(p1, 'eat', t - t1, E1, 'CF'), s = 0.5 * p1.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
+    people: [{ ...X.who('me', p1, [[t1, 'bite231', E1]], { clipBelow: tbY }), yaw: 0.9 }], fore: [layer(Y, 'patio'), handBurger(p1, E1, t1)] });
+  X.key(0, tAlm, 'burger', (t) => { const c = X.jointAt(p1, 'bite231', t - t1, E1, 'CF'), s = 0.5 * p1.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
   // ---------- V2 almost died: flash-forward, gasping in the ER bed, the monitor flashing red (er2_a) ----------
   const EA = 'er2_a', GB = { exAt: [[0, 'scared']] }, pA = X.place(EA, 'head', 'h231', 'gaspBed231', GB, 0.25, 1), zA = X.headZ(pA, 380), mon = pt(EA, 'monitor');
   X.whip(tAlm, { dx: 150 });
@@ -88,11 +93,11 @@ export default function spec() {
   X.shot(YB, tL3, tAnd3, { label: '5 weeks later: he flips burgers', cam: X.KC(tL3, [[tL3, p5.hx - 0.5 * p5.r, p5.hy + (960 - 820) / z5, z5 * 0.97], [tAnd3, p5.hx - 0.5 * p5.r, p5.hy + (960 - 830) / z5, z5 * 1.04]]),
     people: [X.who('me', p5, [[t5, 'flip231', F5]], { clipBelow: gY - 0.8 * p5.r })], fore: [layer(YB, 'grill'), patty] });
   // ---------- V6 and eats two: a bite at the table, the 2nd burger waits on a plate ON the table (yard_a) ----------
-  const E6 = { prop: 'burger231', bites: 1 }, t6 = tEats + 0.15 - 0.85, plK = p1.r / 9, plX = p1.hx + 2.1 * p1.r;
+  const E6 = { bites: [tEats + 0.1 - tAnd3] }, t6 = tAnd3, plK = p1.r / 9, plX = p1.hx + 2.1 * p1.r;
   const tablePlate = (g, tl, v, t) => { g.save(); g.translate(plX, tbY - 3.6 * plK); g.scale(plK, plK); B.plateDraw(g); g.save(); g.translate(0, 0.3); g.scale(0.85, 0.85); B.burgerDraw(g); g.restore(); g.restore(); };
   X.whip(tAnd3, { dx: -150 });
   X.shot(Y, tAnd3, tL4, { label: '6 and eats two (the 2nd one on the plate)', cam: X.KC(tAnd3, [[tAnd3, p1.hx + 0.9 * p1.r, p1.hy + 90 / z1 + 0.6 * p1.r, z1 * 0.9], [tL4, p1.hx + 0.9 * p1.r, p1.hy + 85 / z1 + 0.6 * p1.r, z1 * 0.96]]),
-    people: [{ ...X.who('me', p1, [[t6, 'eat', E6]], { clipBelow: tbY }), yaw: 0.9 }], fore: [layer(Y, 'patio'), tablePlate] });
+    people: [{ ...X.who('me', p1, [[t6, 'bite231', E6]], { clipBelow: tbY }), yaw: 0.9 }], fore: [layer(Y, 'patio'), tablePlate, handBurger(p1, E6, t6)] });
   X.key(tAnd3, tL4, 'plate', () => [plX - 11 * plK, tbY - 7 * plK, plX + 11 * plK, tbY]);
   // ---------- V7 that night he wakes up: the eyes snap open, a red flush at the neck (bed_teen_b_dark; the bed body from bed.js) ----------
   const BD = 'bed_teen_b_dark', W7 = { at: tWakes - (tL4 - 0.3) }, p7 = X.place(BD, 'lieHead', 'h231', 'wake231', W7, 0.25, 1), z7 = X.headZ(p7, 400);
@@ -122,7 +127,7 @@ export default function spec() {
     people: [X.who('bro', pD, [[tL6 - 1, qD.act, qD.o]])], fore: [layer(CN, 'dash'), lamps] });
   X.shake(tL6 + 0.3, 10, 0.5);
   // ---------- V12 the ER: a nurse gives him a shot (er2_w two-shot) ----------
-  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h231', 'gaspBed231', BH, 0.25, 1), nur = X.place(EW, [-0.5, 1.62, -1.72], 'nurseA', 'shot231', {}, 0.25, 1), NS = { tgt: toRig(nur, [pW.hx - 1.0 * pW.r, pW.hy + 1.7 * pW.r]) };
+  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h231', 'gaspBed231', BH, 0.25, 1), nur = X.place(EW, 'nurse', 'nurseA', 'shot231', {}, 0.25, pt(EW, 'nurse')[0] < pW.hx ? 1 : -1), NS = { tgt: toRig(nur, [lerp(nur.hx, pW.hx, 0.55), nur.hy + 1.6 * nur.r]) };
   const zW = min(X.headZ(pW, 320), 1080 / (abs(pW.hx - nur.hx) + 4.2 * pW.r)), cxW = (pW.hx + nur.hx) / 2, cyW = (pW.hy + nur.hy) / 2 + 0.9 * pW.r;
   X.whip(tER, { dx: -150 });
   X.shot(EW, tER, tCalms, { label: '12 the ER: a nurse gives him a shot', cam: X.KC(tER, [[tER, cxW, cyW, zW * 0.97], [tCalms, cxW, cyW - 10, zW * 1.02]]),
@@ -144,8 +149,8 @@ export default function spec() {
   X.board(B.meatBoard, tMade, tL8, { label: '15 board: tick -> no red meat', bg: '#7FD0F0', cam: X.KC(tMade, [[tMade, 540, 960, 1.0], [tL8, 540, 990, 1.06]], false) });
   // ---------- V16 the diner: a burger plate slides in, he eyes it, then pushes it away (diner_a) ----------
   const DN = 'diner_a', tbD = pt(DN, 'tableTop')[1], t16 = tL8 - 0.2, pN = X.place(DN, 'head', 'h231', 'push231', {}, 0.25, 1), kD = pN.r / 9;
-  const slide = (t) => ss((t - tL8) / 0.5), plateX = (t) => pN.hx + pN.f * pN.r * (lerp(4.2, 1.7, slide(t)) + 1.4 * ss((t - (tAgain - 0.25)) / 0.45));
-  const P16 = { reach: tBurger8 - t16, push: tAgain - 0.25 - t16, tgt: toRig(pN, [pN.hx + pN.f * 1.4 * pN.r, tbD - 0.15 * pN.r]) }, zN = X.headZ(pN, 400);
+  const slide = (t) => ss((t - tL8) / 0.5), plateX = (t) => pN.hx + pN.f * pN.r * (lerp(4.2, 1.25, slide(t)) + 0.7 * ss((t - (tAgain - 0.25)) / 0.45));
+  const P16 = { reach: tBurger8 - t16, push: tAgain - 0.25 - t16, tgt: toRig(pN, [pN.hx + pN.f * 1.0 * pN.r, tbD - 0.15 * pN.r]) }, zN = X.headZ(pN, 400);
   const dinerPlate = (g, tl, v, t) => { g.save(); g.translate(plateX(t), tbD - 3.4 * kD); g.scale(kD, kD); B.dinerPlate(g); g.restore(); };
   X.whip(tL8, { dx: 150 });
   X.shot(DN, tL8, tL9, { label: '16 now: he pushes the burger away', cam: X.KC(tL8, [[tL8, pN.hx + 1.0 * pN.r * pN.f, pN.hy + 1.2 * pN.r, zN * 0.92], [tL9, pN.hx + 1.1 * pN.r * pN.f, pN.hy + 1.2 * pN.r, zN * 0.97]]),
