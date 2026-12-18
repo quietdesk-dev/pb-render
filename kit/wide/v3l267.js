@@ -24,7 +24,7 @@ ACTIONS.slam267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = should
   P.head = 0.03 * hit * sin(t * 20) * (1 - back) - 0.04 * hit; P.lean += -0.03 * hit; P.ex = hit > 0.5 ? 'pain' : 'determined'; P.mouth = hit > 0.5 ? 0.6 : 0.1; P.mouthO = hit > 0.5 ? 1 : 0; return P; };
 // point267 {ex, out}: the front forearm up in front of the chest, index finger up (or out toward a doctor with o.out), he looks at it
 ACTIONS.point267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), out = o.out || 0;
-  reach(P, 'F', [S[0] + lerp(22, 46, out), S[1] + lerp(-4, 20, out) + 1.5 * sin(t * 3)], lerp(0.15, 0.3, out)); P.hF = 'point'; lowB(P);
+  reach(P, 'F', [S[0] + lerp(34, 46, out), S[1] + lerp(6, 20, out) + 1.5 * sin(t * 3)], lerp(0.15, 0.3, out)); P.hF = 'point'; lowB(P);
   P.head = 0.1 + 0.03 * sin(t * 2.5); P.ex = o.ex || 'worried'; P.mouth = o.mo ?? 0.15; P.mouthO = o.mo ? 1 : 0; return P; };
 // clerk267: behind the counter, the tub held out in the front fist, wiping... no: the back hand fans low at his side, sweating, cheerful
 ACTIONS.clerk267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.3)) / 0.4);
@@ -64,11 +64,11 @@ export default function spec() {
   const tL4 = w(4, 'At') - 0.05, c8 = w(4, 'and') - 0.05, tPur = w(4, 'purple'), tL5 = w(5, 'Under') - 0.05, tCrack = w(5, 'cracked'), c10 = w(5, 'and') - 0.05, tSplit = w(5, 'split');
   const tL6 = w(6, 'The') - 0.05, tNumb = w(6, 'numbs'), c12 = w(6, 'and') - 0.05, tOff = w(6, 'off'), tL7 = w(7, 'Then') - 0.05, tGag = w(8, 'Now') - 0.05, c15 = w(8, 'fingernail') - 0.05, c16 = w(8, 'right') - 0.05, tNext = w(8, 'next');
   // ---------- V1 FRAME 0 "This guy slammed a car door": in the driver seat his arm is out on the door frame; the door slams on his fingers; pain star, a yell (car_d_lot) ----------
-  const CD = 'car_d_lot', E1 = { at: 0.1, rel: 1.15 }, q1 = sit(CD, carRider(X, CD, 'hero', 1, 'slam267', E1, 'dHip')), p1 = q1.p, z1 = X.headZ(p1, 420);
-  const door = (p, act, o, t0, tAt, tRel) => (g, tl, v, t) => { const u = t - t0, H = J(p, act, o, t0, tAt + 0.01, 'CF'), r = p.r, k = ss((t - tAt + 0.3) / 0.3), back = ss((t - tRel) / 0.2);
+  const CD = 'car_d_lot', E1 = { at: 0.05, rel: 1.15 }, q1 = sit(CD, carRider(X, CD, 'hero', 1, 'slam267', E1, 'dHip')), p1 = q1.p, z1 = X.headZ(p1, 420);
+  const door = (p, act, o, t0, tAt, tRel) => (g, tl, v, t) => { const u = t - t0, H = J(p, act, o, t0, tAt + 0.01, 'CF'), r = p.r, k = ss((t - tAt + 0.2) / 0.2), back = ss((t - tRel) / 0.2);
     const ex = lerp(H[0] + 5 * r, H[0] - 0.12 * r, k) + 1.4 * r * back; B.doorSlab(g, ex, H[1] - 2.6 * r, H[1] + 6 * r, H[1] + 0.35 * r, 1, r);
     const a = ss((t - tAt) / 0.06) * (1 - ss((t - tRel - 0.3) / 0.3)); if (a > 0) B.painStar(g, H[0] - 0.1 * r, H[1] - 0.75 * r, 0.42 * r, a, t); };
-  X.shot(CD, 0, c1, { label: '1 the door slams on his fingers (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.55 * p1.r, p1.hy + 0.9 * p1.r, z1 * 0.97], [c1, p1.hx + 0.55 * p1.r, p1.hy + 0.85 * p1.r, z1 * 1.05]]),
+  X.shot(CD, 0, c1, { label: '1 the door slams on his fingers (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.85 * p1.r, p1.hy + 0.9 * p1.r, z1 * 0.97], [c1, p1.hx + 0.85 * p1.r, p1.hy + 0.85 * p1.r, z1 * 1.05]]),
     people: [X.who('me', p1, [[-0.0001, 'slam267', q1.o]])], fore: [layer(CD, 'dash'), door(p1, 'slam267', q1.o, 0, E1.at, E1.rel)] });
   // ---------- V2 "and lost his fingernail.": at the bathroom mirror, standing, the bandaged finger up, scared (bath_m) ----------
   const BM = 'bath_m', A2 = { ex: 'scared' }, p2 = standOn(X, BM, 'mir', 'hero', 'point267', A2, 1), z2 = X.headZ(p2, 430);
@@ -109,7 +109,7 @@ export default function spec() {
   const nailTip = (p, act, o, t0, col) => (g, tl, v, t) => { const T = tip(p, act, o, t0, t, 0.1); B.fingerTip(g, T[0], T[1], p.r * 1.7, T[2], col(t), SK); };
   X.whip(tL4, { dx: 150 });
   X.shot(KD, tL4, c8, { label: '8 at the ER his fingertip throbs', cam: X.KC(tL4, [[tL4, p8.hx + 0.4 * p8.r, p8.hy + 0.6 * p8.r, z8 * 0.97], [c8, p8.hx + 0.4 * p8.r, p8.hy + 0.55 * p8.r, z8 * 1.05]]),
-    people: [X.who('me', p8, [[tL4, 'point267', A8]])], fore: [nailTip(p8, 'point267', A8, tL4, () => '#E86A8A'), (g, tl, v, t) => { const T = tip(p8, 'point267', A8, tL4, t, 0.25); B.throb(g, T[0], T[1], 0.45 * p8.r, t); }] });
+    people: [X.who('me', p8, [[tL4, 'point267', A8]])], fore: [nailTip(p8, 'point267', A8, tL4, () => '#E86A8A'), (g, tl, v, t) => { const T = tip(p8, 'point267', A8, tL4, t, 0.25); B.throb(g, T[0], T[1], 0.32 * p8.r, t); }] });
   // ---------- V9 "and the nail turns dark purple.": clinic_c two-shot, he sits on the table, his finger out; the doctor stands with a penlight; the nail goes purple ----------
   const CC = 'clinic_c', A9 = { out: 1, ex: 'worried', dangle: 1 }, q9 = seated(CC, 'patHip', 'hero', 'point267', A9, 1), p9 = q9.p;
   const T9 = tip(p9, 'point267', q9.o, c8, c8 + 0.5, 0.1), pD9 = X.place(CC, [p9.hx + 2.6 * p9.r, p9.hy - 0.2 * p9.r, ppm(CC, 'patHead')], 'doc', 'light267', {}, 0.25, -1);
