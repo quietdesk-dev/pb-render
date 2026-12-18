@@ -16,7 +16,7 @@ CAST.doc = { ...REAL_CAST.docA };
 const rest = (P, side, dx = 26) => { const S = shoulderOf(P); reach(P, side, [S[0] + dx, S[1] + 62], 0.2); };
 // slump235: seated, he flops sideways onto the couch arm (o.at), the near arm drapes over the arm-roll and the hand hangs + swings (o.hand = local hang point)
 ACTIONS.slump235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), at = o.at ?? -9, k = ss((t - at) / (o.dur ?? 0.45)), tt = max(0, t - at - (o.dur ?? 0.45));
-  P.lean += lerp(0.1, 0.5, k) + 0.02 * sin(t * 1.7); P.head += lerp(0.05, 0.36, k) + 0.03 * sin(t * 1.7); P.ex = k > 0.55 ? 'asleep' : 'tired'; P.mouth = 0.12 * k;
+  P.lean += lerp(0.05, -0.5, k) + 0.02 * sin(t * 1.7); P.head += lerp(0.05, 0.3, k) + 0.03 * sin(t * 1.7); P.ex = k > 0.55 ? 'asleep' : 'tired'; P.mouth = 0.12 * k;
   const S = shoulderOf(P), R = [S[0] + 26, S[1] + 62], T = o.hand || R, A = (16 * exp(-tt * 1.6) + 4) * k, sw = sin(tt * 5.2);
   reach(P, 'F', [lerp(R[0], T[0], k) + A * sw, lerp(R[1], T[1], k) - 0.25 * A * abs(sw)], lerp(0.3, 0.05, k) + 0.12 * sw * k); rest(P, 'B', 12); return P; };
 // lift235: on the bed edge his good (B) hand grips the dead wrist, lifts it to chest height, lets go at o.drop -> it flops down onto his lap
@@ -40,9 +40,9 @@ ACTIONS.held235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, d
 ACTIONS.tap235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.at ?? 0.15)) / 0.3), tp = k * max(0, sin(t * 11)) * 6, T = o.tgt ? o.tgt(t) : [S[0] + 50, S[1] + 40];
   reach(P, 'F', [lerp(S[0] + 26, T[0], k), lerp(S[1] + 62, T[1], k) - tp], 1.5); rest(P, 'B', 10); P.ex = 'focus'; P.mouth = 0.3 * max(0, sin(t * 10)); return P; };
 // lunch235: at his desk, the dead forearm rests on the desk in a splint (o.hand local), the good hand brings the sandwich to his mouth
-ACTIONS.lunch235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), T = o.hand || [S[0] + 46, S[1] + 64]; reach(P, 'F', T, 1.2);
+ACTIONS.lunch235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), T = o.hand || [S[0] + 46, S[1] + 64]; reach(P, 'B', T, 1.2);
   const H = headOf(P), c = ((t + 0.4) * 0.75) % 1, b = c < 0.35 ? ss(c / 0.35) : c < 0.6 ? 1 : 1 - ss((c - 0.6) / 0.4), C = [lerp(S[0] + 34, H[0] + 42, b), lerp(S[1] + 40, H[1] + 28, b)];
-  holdAt(P, 'B', 'sandwich', C, -0.4); P.grips.push({ side: 'B', name: 'sandwich' }); P.mouth = 0.3 * max(0, sin(t * 12)) * (c > 0.4 && c < 0.7 ? 1 : 0.3); P.ex = 'tired'; P.head += 0.04; return P; };
+  holdAt(P, 'F', 'sandwich', C, -0.4); P.grips.push({ side: 'F', name: 'sandwich' }); P.mouth = 0.3 * max(0, sin(t * 12)) * (c > 0.4 && c < 0.7 ? 1 : 0.3); P.ex = 'tired'; P.head += 0.04; return P; };
 // hi5235: the teammate grins, hand up for a high five
 ACTIONS.hi5235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), up = ss((t - (o.at ?? 0.1)) / 0.3); reach(P, 'F', [lerp(S[0] + 26, S[0] + 30, up), lerp(S[1] + 62, S[1] - 56, up) + 4 * sin(t * 6) * up], lerp(0.2, PI * 0.9, up));
   rest(P, 'B', 8); P.ex = 'grin'; P.mouth = 0.5; P.head -= 0.05; return P; };
@@ -64,7 +64,7 @@ export default function spec() {
   const tSo = w(8, 'so') - 0.05, tLift8 = w(8, 'lift'), tSlap = w(8, 'slap') + 0.05;
   // ---------- V1 FRAME 0: the couch (living_a, lamps lit): he flops onto the couch arm asleep, the near arm over the arm-roll, the hand swinging ----------
   const LA = 'living_a', ROLL_A = [235, 1598];
-  const q1 = seated(LA, [470, pt(LA, 'couchHip')[1], ppm(LA, 'couchHip')], 'hero', 'slump235', { at: -0.05, dur: 0.5 }, -1), p1 = q1.p; q1.o.hand = loc(p1, [ROLL_A[0] - 0.55 * p1.r, ROLL_A[1] + 0.5 * p1.r]);
+  const q1 = seated(LA, [560, pt(LA, 'couchHip')[1], ppm(LA, 'couchHip')], 'hero', 'slump235', { at: -0.3, dur: 0.55 }, 1), p1 = q1.p; q1.o.hand = loc(p1, [ROLL_A[0] - 0.5 * p1.r, ROLL_A[1] + 0.6 * p1.r]);
   const z1 = X.headZ(p1, 360), cx1 = (p1.hx + ROLL_A[0]) / 2 - 0.1 * p1.r;
   X.shot(LA, 0, t2, { label: '1 he flops asleep, his arm over the couch arm', cam: X.KC(0, [[0, cx1, p1.hy + 1.1 * p1.r, z1 * 0.94], [t2, cx1 - 0.15 * p1.r, p1.hy + 1.0 * p1.r, z1 * 1.04]]),
     people: [X.who('me', p1, [[0, 'slump235', q1.o]])], fore: [layer(LA, 'table'), (g, tl, v, t) => B.zzz(g, p1.hx + 0.2 * p1.r, p1.hy - 1.1 * p1.r, p1.r / 90, t)] });
@@ -80,7 +80,7 @@ export default function spec() {
   X.shot(FD, tHere, tHe2, { label: '3 the soccer tournament (he cheers)', cam: X.KC(tHere, [[tHere, pF.hx + 0.4 * pF.r, pF.hy + 2.0 * pF.r, zF * 0.96], [tHe2, pF.hx + 0.3 * pF.r, pF.hy + 1.9 * pF.r, zF * 1.04]]),
     people: [X.who('me', pF, [[tHere + 0.3, 'cheer', {}]])], fore: [(g) => B.ball(g, ballP[0] - 120, ballP[1], pF.r * 0.55)] });
   // ---------- V4 "he falls asleep" (living_w wide, <= 1.5 s): he sinks onto the couch arm, the arm slides over it ----------
-  const LW = 'living_w', ROLL_W = [478, 1404], q4 = seated(LW, 'couchHip', 'hero', 'slump235', { at: 0.15, dur: 0.8 }, -1), p4 = q4.p; q4.o.hand = loc(p4, [ROLL_W[0] - 0.55 * p4.r, ROLL_W[1] + 0.5 * p4.r]);
+  const LW = 'living_w', ROLL_W = [478, 1404], q4 = seated(LW, 'couchHip', 'hero', 'slump235', { at: 0.15, dur: 0.8 }, 1), p4 = q4.p; q4.o.hand = loc(p4, [ROLL_W[0] - 0.5 * p4.r, ROLL_W[1] + 0.6 * p4.r]);
   const z4 = X.headZ(p4, 230);
   X.whip(tHe2, { dx: 150 });
   X.shot(LW, tHe2, tArm2, { label: '4 he falls asleep on the couch (wide)', cam: X.KC(tHe2, [[tHe2, p4.hx + 0.8 * p4.r, p4.hy + 1.4 * p4.r, z4 * 0.98], [tArm2, p4.hx + 0.7 * p4.r, p4.hy + 1.4 * p4.r, z4 * 1.03]]),
@@ -88,10 +88,9 @@ export default function spec() {
   // ---------- V5 "his arm over the couch edge. The edge": INSERT on the arm-roll (no head in frame): the forearm over it, the hand hanging ----------
   const o5 = { ...q1.o, at: -9 };
   X.whip(tArm2, { zoom: 0.14 });
-  const z5 = X.headZ(p1, 440), cx5 = (p1.hx + ROLL_A[0]) / 2;
-  X.shot(LA, tArm2, tPress, { label: '5 close: his arm over the couch edge', cam: X.KC(tArm2, [[tArm2, cx5, p1.hy + 1.25 * p1.r, z5 * 0.97], [tPress, cx5 - 0.1 * p1.r, p1.hy + 1.3 * p1.r, z5 * 1.04]]),
-    people: [X.who('me', p1, [[tArm2 - 3, 'slump235', o5]])], fore: [layer(LA, 'table')] });
-  X.key(tArm2, tPress, 'arm', (t) => { const c = X.jointAt(p1, 'slump235', t - tArm2 + 3, o5, 'CF'); return [c[0] - 60, ROLL_A[1] - 40, ROLL_A[0] + 90, c[1] + 60]; });
+  X.shot(LA, tArm2, tPress, { label: '5 insert: his arm over the couch edge (no rig, drawn arm)', cam: X.KC(tArm2, [[tArm2, 230, 1690, 2.15], [tPress, 225, 1700, 2.3]]),
+    fore: [layer(LA, 'table'), (g, tl, v, t) => B.armInsert(g, ROLL_A[0], ROLL_A[1], p1.r, t, CAST.hero.skin || '#F2C6A0', CAST.hero.top)] });
+  X.key(tArm2, tPress, 'arm', () => [ROLL_A[0] - 0.75 * p1.r, ROLL_A[1] - 0.3 * p1.r, ROLL_A[0] + 0.6 * p1.r, ROLL_A[1] + 1.95 * p1.r]);
   // ---------- V6 [board] the edge presses on a nerve all night ----------
   X.whip(tPress, { zoom: 0.16 });
   X.board(B.nerveBoard, tPress, tL4, { label: '6 board: the couch edge squeezes the nerve all night', bg: '#3A2280', cam: X.KC(tPress, [[tPress, 540, 960, 1.0], [tL4, 540, 990, 1.08]], false) });
@@ -122,10 +121,10 @@ export default function spec() {
   const CO = 'class_orb', DESK_EDGE = 2012, desk = [pt(CO, 'head')[0], pt(CO, 'deskTop')[1] - 0.4 * ppm(CO, 'head'), ppm(CO, 'head')];
   const o11 = { seated: 1 }, p11 = X.place(CO, desk, 'hero', 'lunch235', o11, 0.25, 1); o11.hand = loc(p11, [p11.hx + 1.6 * p11.r, DESK_EDGE - 0.12 * p11.r]); (SE[CO] = SE[CO] || []).push(carSeat(X, { p: p11, act: 'lunch235', o: o11 }));
   const OR2 = X.orbit(CO, tL7, tL8, { yaw0: 0, u: (x) => 1 - ss(x) }), z11 = X.headZ(p11, 400);
-  const spl = (p, act, o, t0) => (g, tl, v, t) => B.splint(g, X.jointAt(p, act, t - t0, o, 'EF'), X.jointAt(p, act, t - t0, o, 'WF'), X.jointAt(p, act, t - t0, o, 'CF'), p.r);
+  const spl = (p, act, o, t0, sd = 'F') => (g, tl, v, t) => B.splint(g, X.jointAt(p, act, t - t0, o, 'E' + sd), X.jointAt(p, act, t - t0, o, 'W' + sd), X.jointAt(p, act, t - t0, o, 'C' + sd), p.r);
   X.whip(tL7, { dx: 150 });
   X.shot(CO, tL7, tL8, { label: '11 orbit: six weeks in a splint, eating with the other hand', so: OR2.so, cam: X.KC(tL7, [[tL7, p11.hx + 0.3 * p11.r, p11.hy + 1.5 * p11.r, z11 * 0.97], [tL8, p11.hx + 0.3 * p11.r, p11.hy + 1.6 * p11.r, z11 * 1.02]]),
-    people: [{ ...X.who('me', p11, [[tL7, 'lunch235', o11]], { clipBelow: DESK_EDGE }), yawAt: OR2.yawAt }], fore: [spl(p11, 'lunch235', o11, tL7)] });
+    people: [{ ...X.who('me', p11, [[tL7, 'lunch235', o11]], { clipBelow: DESK_EDGE }), yawAt: OR2.yawAt }], fore: [spl(p11, 'lunch235', o11, tL7, 'B')] });
   // ---------- V12 "His team still wants high fives": the teammate (main subject), grinning, hand up ----------
   const pM = standOn(X, FD, 'field', 'mate', 'hi5235', {}, -1), zM = X.headZ(pM, 360);
   X.whip(tL8, { dx: -150 });
