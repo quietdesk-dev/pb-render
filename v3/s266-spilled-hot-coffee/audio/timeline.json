@@ -1,0 +1,647 @@
+{
+ "s266_001": {
+  "start": 0.0,
+  "end": 3.755,
+  "onsets": [],
+  "text": "This girl spilled her coffee and needed new skin. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "spilled",
+    0.526,
+    0.801
+   ],
+   [
+    "her",
+    0.826,
+    0.901
+   ],
+   [
+    "coffee",
+    0.976,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "needed",
+    1.551,
+    1.801
+   ],
+   [
+    "new",
+    1.851,
+    2.001
+   ],
+   [
+    "skin.",
+    2.076,
+    2.46
+   ],
+   [
+    "Here's",
+    2.826,
+    3.051
+   ],
+   [
+    "what",
+    3.101,
+    3.201
+   ],
+   [
+    "happened.",
+    3.251,
+    3.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s266_002": {
+  "start": 3.755,
+  "end": 7.055,
+  "onsets": [],
+  "text": "On the way to school, she grabs a hot coffee from the diner.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    4.076,
+    4.176
+   ],
+   [
+    "the",
+    4.176,
+    4.226
+   ],
+   [
+    "way",
+    4.276,
+    4.451
+   ],
+   [
+    "to",
+    4.501,
+    4.526
+   ],
+   [
+    "school,",
+    4.651,
+    5.051
+   ],
+   [
+    "she",
+    5.126,
+    5.201
+   ],
+   [
+    "grabs",
+    5.251,
+    5.576
+   ],
+   [
+    "a",
+    5.576,
+    5.676
+   ],
+   [
+    "hot",
+    5.676,
+    5.86
+   ],
+   [
+    "coffee",
+    6.001,
+    6.326
+   ],
+   [
+    "from",
+    6.376,
+    6.526
+   ],
+   [
+    "the",
+    6.526,
+    6.601
+   ],
+   [
+    "diner.",
+    6.651,
+    7.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s266_003": {
+  "start": 7.055,
+  "end": 11.445,
+  "onsets": [],
+  "text": "In the car, her mom hits a bump, and the coffee pours down her arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    7.426,
+    7.526
+   ],
+   [
+    "the",
+    7.526,
+    7.601
+   ],
+   [
+    "car,",
+    7.676,
+    8.026
+   ],
+   [
+    "her",
+    8.101,
+    8.201
+   ],
+   [
+    "mom",
+    8.276,
+    8.601
+   ],
+   [
+    "hits",
+    8.651,
+    8.851
+   ],
+   [
+    "a",
+    8.851,
+    9.001
+   ],
+   [
+    "bump,",
+    9.001,
+    9.301
+   ],
+   [
+    "and",
+    9.351,
+    9.426
+   ],
+   [
+    "the",
+    9.451,
+    9.501
+   ],
+   [
+    "coffee",
+    9.576,
+    9.926
+   ],
+   [
+    "pours",
+    10.001,
+    10.34
+   ],
+   [
+    "down",
+    10.401,
+    10.576
+   ],
+   [
+    "her",
+    10.601,
+    10.676
+   ],
+   [
+    "arm.",
+    10.751,
+    11.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s266_004": {
+  "start": 11.445,
+  "end": 15.005,
+  "onsets": [],
+  "text": "Coffee can be hot enough to burn through every layer of skin in seconds.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Coffee",
+    11.501,
+    11.826
+   ],
+   [
+    "can",
+    11.876,
+    11.951
+   ],
+   [
+    "be",
+    11.976,
+    12.051
+   ],
+   [
+    "hot",
+    12.101,
+    12.251
+   ],
+   [
+    "enough",
+    12.276,
+    12.46
+   ],
+   [
+    "to",
+    12.526,
+    12.601
+   ],
+   [
+    "burn",
+    12.676,
+    12.926
+   ],
+   [
+    "through",
+    12.976,
+    13.151
+   ],
+   [
+    "every",
+    13.226,
+    13.476
+   ],
+   [
+    "layer",
+    13.526,
+    13.801
+   ],
+   [
+    "of",
+    13.826,
+    13.876
+   ],
+   [
+    "skin",
+    13.951,
+    14.276
+   ],
+   [
+    "in",
+    14.326,
+    14.426
+   ],
+   [
+    "seconds.",
+    14.501,
+    14.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s266_005": {
+  "start": 15.005,
+  "end": 18.615,
+  "onsets": [],
+  "text": "Her mom pulls over, and the burn goes numb, which is a bad sign.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.29,
+    15.365
+   ],
+   [
+    "mom",
+    15.415,
+    15.69
+   ],
+   [
+    "pulls",
+    15.74,
+    16.015
+   ],
+   [
+    "over,",
+    16.065,
+    16.315
+   ],
+   [
+    "and",
+    16.365,
+    16.44
+   ],
+   [
+    "the",
+    16.465,
+    16.515
+   ],
+   [
+    "burn",
+    16.565,
+    16.865
+   ],
+   [
+    "goes",
+    16.915,
+    17.14
+   ],
+   [
+    "numb,",
+    17.215,
+    17.465
+   ],
+   [
+    "which",
+    17.515,
+    17.665
+   ],
+   [
+    "is",
+    17.69,
+    17.765
+   ],
+   [
+    "a",
+    17.79,
+    17.84
+   ],
+   [
+    "bad",
+    17.89,
+    18.165
+   ],
+   [
+    "sign.",
+    18.24,
+    18.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s266_006": {
+  "start": 18.615,
+  "end": 21.945,
+  "onsets": [],
+  "text": "At the ER, the burn is too deep to heal on its own.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.015,
+    19.09
+   ],
+   [
+    "the",
+    19.115,
+    19.215
+   ],
+   [
+    "ER,",
+    19.29,
+    19.84
+   ],
+   [
+    "the",
+    19.89,
+    19.94
+   ],
+   [
+    "burn",
+    19.99,
+    20.265
+   ],
+   [
+    "is",
+    20.315,
+    20.415
+   ],
+   [
+    "too",
+    20.49,
+    20.665
+   ],
+   [
+    "deep",
+    20.74,
+    20.94
+   ],
+   [
+    "to",
+    20.99,
+    21.065
+   ],
+   [
+    "heal",
+    21.115,
+    21.34
+   ],
+   [
+    "on",
+    21.365,
+    21.44
+   ],
+   [
+    "its",
+    21.465,
+    21.59
+   ],
+   [
+    "own.",
+    21.64,
+    21.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s266_007": {
+  "start": 21.945,
+  "end": 25.525,
+  "onsets": [],
+  "text": "Surgeons take thin skin from her leg and patch it over the burn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Surgeons",
+    22.365,
+    22.815
+   ],
+   [
+    "take",
+    22.865,
+    23.065
+   ],
+   [
+    "thin",
+    23.14,
+    23.365
+   ],
+   [
+    "skin",
+    23.44,
+    23.715
+   ],
+   [
+    "from",
+    23.765,
+    23.865
+   ],
+   [
+    "her",
+    23.89,
+    23.99
+   ],
+   [
+    "leg",
+    24.04,
+    24.315
+   ],
+   [
+    "and",
+    24.365,
+    24.44
+   ],
+   [
+    "patch",
+    24.49,
+    24.74
+   ],
+   [
+    "it",
+    24.765,
+    24.815
+   ],
+   [
+    "over",
+    24.84,
+    24.965
+   ],
+   [
+    "the",
+    24.99,
+    25.04
+   ],
+   [
+    "burn.",
+    25.09,
+    25.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s266_008": {
+  "start": 25.525,
+  "end": 29.87,
+  "onsets": [],
+  "text": "Now her mom drives so slowly, a guy jogging passes them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.94,
+    26.19
+   ],
+   [
+    "her",
+    26.24,
+    26.34
+   ],
+   [
+    "mom",
+    26.39,
+    26.74
+   ],
+   [
+    "drives",
+    26.79,
+    27.165
+   ],
+   [
+    "so",
+    27.215,
+    27.39
+   ],
+   [
+    "slowly,",
+    27.465,
+    27.97
+   ],
+   [
+    "a",
+    28.215,
+    28.265
+   ],
+   [
+    "guy",
+    28.34,
+    28.615
+   ],
+   [
+    "jogging",
+    28.665,
+    29.115
+   ],
+   [
+    "passes",
+    29.165,
+    29.565
+   ],
+   [
+    "them.",
+    29.615,
+    29.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

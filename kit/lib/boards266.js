@@ -100,3 +100,18 @@ export function graftBoard(g, u) {
   if (lay > 0) for (let i = 0; i < 6; i++) { const a = i / 6 * 2 * PI + u, r = 150 + 60 * lay; g.fillStyle = `rgba(255,255,200,${1 - lay * 0.6})`; g.beginPath(); g.arc(520 + r * cos(a), 780 + 0.6 * r * sin(a), 14, 0, 7); g.fill(); }
   g.save(); g.translate(800, 1160); g.rotate(-0.05); g.fillStyle = '#FFFFFF'; rr(g, -220, -70, 440, 140, 34); g.fill(); g.strokeStyle = INK; g.lineWidth = 8; g.stroke(); fitText(g, 'THIN SKIN', 0, 4, 390, 100, { col: '#1E5A66' }); g.restore();
   vig(g, 0.3); grain(g, u); }
+
+// ---------- W4b 12-18: diner daytime covers (the diner plates bake in a night skyline window + a HOT PEPPER banner) ----------
+// a morning window over the night one: sky, a sun, two rooftops (plate px box x0,y0 -> x1,y1)
+export function dayWindow(g, x0, y0, x1, y1, t) { g.save(); g.fillStyle = lin(g, 0, y0, 0, y1, [[0, '#7FC8FF'], [1, '#D8F0FF']]); g.fillRect(x0, y0, x1 - x0, y1 - y0);
+  glow(g, x0 + 0.7 * (x1 - x0), y0 + 0.25 * (y1 - y0), 0.35 * (x1 - x0), 'rgba(255,240,180,0.95)', 0.8); g.fillStyle = '#FFE680'; g.beginPath(); g.arc(x0 + 0.7 * (x1 - x0), y0 + 0.25 * (y1 - y0), 0.08 * (x1 - x0), 0, 7); g.fill();
+  g.fillStyle = '#E8826A'; g.fillRect(x0, y0 + 0.72 * (y1 - y0), 0.45 * (x1 - x0), 0.28 * (y1 - y0)); g.fillStyle = '#6AB0A0'; g.fillRect(x0 + 0.5 * (x1 - x0), y0 + 0.62 * (y1 - y0), 0.5 * (x1 - x0), 0.38 * (y1 - y0));
+  g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(x0 + 0.08 * (x1 - x0), y0 + 0.08 * (y1 - y0), 0.06 * (x1 - x0), 0.5 * (y1 - y0));
+  g.strokeStyle = '#F4F4F0'; g.lineWidth = 0.04 * (x1 - x0); g.strokeRect(x0, y0, x1 - x0, y1 - y0); g.beginPath(); g.moveTo((x0 + x1) / 2, y0); g.lineTo((x0 + x1) / 2, y1); g.stroke(); g.restore(); }
+// a coffee-shop sign over the HOT PEPPER banner (centre bn, plate px): a steaming mug icon + wavy neon, no words
+export function cafeCover(g, bn, t) { g.save(); g.fillStyle = '#2A1E14'; g.beginPath(); g.roundRect(bn[0] - 520, bn[1] - 110, 1040, 220, 30); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
+  glow(g, bn[0], bn[1], 520, 'rgba(255,190,90,0.9)', 0.45 + 0.05 * sin(t * 7));
+  g.translate(bn[0], bn[1] + 10); g.fillStyle = '#FFF4E0'; g.beginPath(); g.roundRect(-70, -50, 120, 100, 16); g.fill(); g.lineWidth = 14; g.strokeStyle = '#FFF4E0'; g.beginPath(); g.arc(60, 0, 30, -1.3, 1.3); g.stroke();
+  g.fillStyle = COFFEE; g.fillRect(-60, -40, 100, 22); for (let i = 0; i < 3; i++) steam266(g, -40 + i * 30, -70, 40, t * 1.2 + i * 0.3);
+  g.lineCap = 'round'; g.lineWidth = 14; for (const d of [-1, 1]) { g.strokeStyle = d < 0 ? '#FFB347' : '#FF7FA0'; g.beginPath(); for (let x = 140; x <= 440; x += 20) { const y = -20 + 14 * sin(x / 50 + t * 3); x === 140 ? g.moveTo(d * x, y) : g.lineTo(d * x, y); } g.stroke(); }
+  g.restore(); }
