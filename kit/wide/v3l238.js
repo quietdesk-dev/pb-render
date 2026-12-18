@@ -100,8 +100,8 @@ export default function spec() {
     people: [X.who('me', p5, [[c4 - 1, 'jam238', o5]])] });
   X.tops(c4, c5, [buds(p5, HD(p5, 'jam238', o5, c4 - 1), 0.15, 1.6)]);
   // ---------- V6 "can hear every word.": two strangers behind the parked car turn and stare, one covers her ear, notes drift in (street_a) ----------
-  const SA = 'street_a', o6a = { at: 0.15, cover: 1 }, o6b = { at: 0.3 }, pA = standOn(X, SA, 'hood', 'st1', 'stare238', o6a, -1), pB = slide(standOn(X, SA, 'hood', 'st2', 'stare238', o6b, -1), 2.3 * pA.r);
-  const z6 = min(X.headZ(pA, 320), 1080 / (abs(pB.hx - pA.hx) + 6.2 * pA.r)), cx6 = (pA.hx + pB.hx) / 2 + 0.7 * pA.r,   // s2's head leans right (FACE-CUT run 1)
+  const SA = 'street_a', o6a = { at: 0.15, cover: 1 }, o6b = { at: 0.3 }, pA = standOn(X, SA, 'hood', 'st1', 'stare238', o6a, -1), pB = slide(standOn(X, SA, 'hood', 'st2', 'stare238', o6b, -1), -2.3 * pA.r);   // run 3: s2 on the RIGHT touched the edge (the camera is clamped to the plate), so he stands LEFT of her
+  const z6 = min(X.headZ(pA, 320), 1080 / (abs(pB.hx - pA.hx) + 6.2 * pA.r)), cx6 = (pA.hx + pB.hx) / 2,   // s2's head leans right (FACE-CUT run 1)
     cy6 = (pA.hy + pB.hy) / 2 + (960 - 800) / z6;
   X.whip(c5, { dx: -150 });
   X.shot(SA, c5, c6, { label: '6 strangers hear every word (they stare)', cam: X.KC(c5, [[c5, cx6, cy6, z6 * 0.97], [c6, cx6, cy6, z6 * 1.04]]),
