@@ -22,7 +22,7 @@ ACTIONS.swab250 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.se
   reach(P, 'B', [Hd[0] - 30 + 5 * ph - 3 * pk + 0.5 * tw, Hd[1] + 26 + tw], 1.6); P.hB = 'fist';
   reach(P, 'F', [S[0] + 20, S[1] + 60], 0.3); P.hF = 'open'; P.head += 0.05 + 0.02 * sin(t * 2.3) - 0.08 * pk; P.lean += 0.02 * sin(t * 1.7) - 0.05 * pk;
   if (o.wig) { const d = pump250(t); reach(P, 'B', [Hd[0] - 30 + 9 * d + tw, Hd[1] + 26 - 3 * d + tw], 1.6); P.hB = 'fist';   // W2y FRAME 0: he really DIGS: the fist pumps the swab in and out (2.6/s), head tilts into it, body rocks
-    P.head += 0.16 * d + 0.03 * sin(t * 7); P.lean += 0.08 * sin(t * 2 * PI * 1.3) + 0.05 * d; P.mouth = 0.1 + 0.3 * d; P.ex = d > 0.55 ? 'pain' : 'focus'; return P; }
+    P.head += 0.07 * d + 0.03 * sin(t * 7); P.lean += 0.08 * sin(t * 2 * PI * 1.3) + 0.05 * d; P.mouth = 0.1 + 0.3 * d; P.ex = d > 0.55 ? 'pain' : 'focus'; return P; }
   P.ex = pk > 0.3 ? 'shocked' : ph > 0.4 ? 'pain' : (o.ex || 'focus'); P.mouth = pk > 0.3 ? 0.6 : 0.12 + 0.06 * sin(t * 6); return P; };
 // ear250 {seated, ex, shake}: the back hand cupped over his back ear (pain / can't hear), a small head shake; the front hand at his lap
 ACTIONS.ear250 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated ?? 0 }), S = shoulderOf(P), Hd = headOf(P), sh = (o.shake ?? 1) * 0.05 * sin(t * 8);
@@ -60,8 +60,8 @@ export default function spec() {
   // gate 2 stills: p.hx/hy = the drawn head centre. swab250's back hand is drawn at the head's -f side (so that ear = -f); ear250's cupped hand shows at the +f side (that ear = +f)
   const earOf = (p, act, o, t0, sd = 1) => { const h0 = X.jointAt(p, act, 0, o, 'Hd'); return (t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); return [p.hx + (h[0] - h0[0]) + sd * p.f * 0.9 * p.r, p.hy + (h[1] - h0[1]) + 0.12 * p.r]; }; };
   const backHand = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'CB');
-  const swabOn = (p, act, o, t0) => (g, tl, v, t) => { const e = earOf(p, act, o, t0, -1)(t), d = o.wig ? pump250(t - t0) : 0;   // W2y: with wig the swab slides in/out with the fist (9 rig units = 0.29 r)
-    B.swab(g, [e[0] - p.f * (0.45 - 0.29 * d) * p.r, e[1] + (0.12 - 0.1 * d) * p.r], [e[0] + p.f * 0.12 * d * p.r, e[1]], p.r); };
+  const swabOn = (p, act, o, t0) => (g, tl, v, t) => { const e = earOf(p, act, o, t0, -1)(t), d = o.wig ? pump250(t - t0) : 0, h = backHand(p, act, o, t0)(t);   // W2y: the swab runs from his FIST (CB = the drawn fist, checked on the dry 'ar' log) into the ear; it slides in with the pump
+    B.swab(g, h, [e[0] + p.f * 0.08 * d * p.r, e[1]], p.r); };
   const ringOn = (p, act, o, t0, from = -99) => (g, tl, v, t) => { if (t >= from) B.rings(g, earOf(p, act, o, t0)(t), p.r, t, p.f, ss((t - from) / 0.2)); };
   const desk = (ang, key = 'head', y) => { const m = ppm(ang, key); return [pt(ang, key)[0], (y ?? pt(ang, 'deskTop')[1]) - 0.4 * m, m]; };
   const HM = 0.45;   // real-scale standing adults in the kitchen
