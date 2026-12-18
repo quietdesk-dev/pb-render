@@ -15,7 +15,7 @@ CAST.hero = { ...REAL_CAST.guyB, kind: 'tee', top: '#4DB84A', pants: '#2A2E5A' }
 CAST.pal = { ...REAL_CAST.guyE };
 CAST.doc = { ...REAL_CAST.docB };
 addProp('forkSalad261', 7, 'w', { rot: -2.3, use: [5, 0], band: 2, draw: B.forkSaladDraw });
-addProp('bacon261', 6, 'w', { rot: 0, use: [0, 0], band: 3, draw: B.baconDraw });
+addProp('bacon261', 6, 'w', { rot: -PI / 2, use: [-8, 0], band: 3, draw: B.baconDraw });
 // ---- acts ----
 // nope261: behind the table, an open palm pushes the burger away (arm from the shoulder, out to the side), head shakes, a proud grin
 ACTIONS.nope261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.3)) / 0.25);
