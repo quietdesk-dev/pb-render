@@ -28,7 +28,7 @@ export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {}, seats = {};
   const sit = (ang, q) => { (seats[ang] = seats[ang] || []).push(carSeat(X, q)); return q; };
   // ---- word times (the cloud take; every cut sits on or near a word) ----
-  const tCut2 = w(1, 'stuck') - 0.15, t3 = w(2, 'In') - 0.05, t4 = w(2, 'two-hour') - 0.05, t5 = w(3, 'Ten') - 0.08, tJ0 = w(3, 'yawn') + 0.12, tJ1 = w(4, 'and') - 0.05, tLocks = w(4, 'locks');
+  const tCut2 = w(1, 'stuck') - 0.15, t3 = w(2, 'In') - 0.05, t4 = w(2, 'twohour') - 0.05, t5 = w(3, 'Ten') - 0.08, tJ0 = w(3, 'yawn') + 0.12, tJ1 = w(4, 'and') - 0.05, tLocks = w(4, 'locks');
   const tD0 = w(5, 'or') - 0.45, tS0 = w(6, 'The') - 0.15, tC0 = w(7, 'His') - 0.18, tC1 = w(7, 'ER') - 0.1, tK0 = L0(8), tK1 = w(8, 'and') - 0.1, tN0 = w(9, 'Next') - 0.14, tN1 = w(9, 'movie') - 0.1, tCl = w(9, 'clamps') - 0.1, tIn = w(8, 'in');
   // the desk rule (s213): the rig sits with its head 0.4 m over the desk top; the desk (layer mid) hides him below
   const desk = (ang, key = 'head', y) => { const m = ppm(ang, key); return [pt(ang, key)[0], (y ?? pt(ang, 'deskTop')[1]) - 0.4 * m, m]; };
