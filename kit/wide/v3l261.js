@@ -8,7 +8,7 @@ import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, holdAt, headOf, mouthOf } from './people.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards261.js';
-const ANG = ['diner2_a', 'er2_a', 'bath_m', 'bath_s', 'bed_teen_b', 'clinic_c', 'er2_w', 'living_a_day', 'living_w_day'];
+const ANG = ['diner2_a', 'er2_a', 'bath_m', 'bath_s', 'bed_teen_b', 'clinic_c', 'er2_w', 'living_a_day', 'living_b_day'];
 const X = await S0('s261-ate-his-vegetables', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.guyB, kind: 'tee', top: '#4DB84A', pants: '#2A2E5A' };   // never change skin for a gag
@@ -151,14 +151,14 @@ export default function spec() {
   X.shot(DN, c15, c16, { label: '16 his friend, the one who ate the bacon cheeseburger', cam: X.KC(c15, [[c15, pal.hx - 0.4 * pal.r, pal.hy + 1.15 * pal.r, zP * 0.97], [c16, pal.hx - 0.4 * pal.r, pal.hy + 1.1 * pal.r, zP * 1.05]]),
     people: [X.who('pal', pal, [[c15 - 0.6, 'chomp261', PB]], cut)], fore: [layer(DN, 'mid')] });
   X.key(c15, c16, 'burger', (t) => { const c = X.jointAt(pal, 'chomp261', (t ?? c15) - c15 + 0.6, PB, 'CF'), s = 0.45 * pal.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
-  // ---------- V17 THE TWIST, HARD CUT (music stops, low hit) "drops off a get-well salad." (living_b_day): the friend behind the couch holds out a salad with a red bow; he stares ----------
-  const LW = 'living_w_day', mf = standOn(X, LW, 'stand', 'pal', 'present261', {}, 1), q17 = seated(LW, 'couchHip', 'hero', 'stare261', {}, 1), p17 = q17.p;
+  // ---------- V17 THE TWIST, HARD CUT (music stops, low hit) "drops off a get-well salad." (living_b_day): the friend standing at the couch's far end (beside him, not behind his head) holds a salad with a red bow at his chest; he stares ----------
+  const LB = 'living_b_day', mf = X.place(LB, [0.48, 0.83, -1.12], 'pal', 'present261', {}, 0.25, -1), q17 = seated(LB, 'couchHip', 'hero', 'stare261', {}, 1), p17 = q17.p, hipB = X.jointAt(mf, 'present261', 0, {}, 'H')[1] + 0.3 * mf.r;
   const L17 = min(mf.hx - 1.6 * mf.r, p17.hx - 1.6 * p17.r), R17 = max(mf.hx + 1.6 * mf.r, p17.hx + 1.6 * p17.r), z17 = min(X.headZ(mf, 360), 1000 / (R17 - L17)), cx17 = (L17 + R17) / 2, cy17 = (mf.hy + p17.hy) / 2 + 0.9 * mf.r;
   const SK17 = typeof CAST.pal.skin === 'string' ? CAST.pal.skin : '#8D5A3B';
-  const bowl17 = (t) => { const a = X.jointAt(mf, 'present261', t - c16, {}, 'CF'), b = X.jointAt(mf, 'present261', t - c16, {}, 'CB'), s = max(abs(a[0] - b[0]) / 270, 0.95 * mf.r / 300), x = (a[0] + b[0]) / 2, hy = (a[1] + b[1]) / 2;
+  const bowl17 = (t) => { const a = X.jointAt(mf, 'present261', t - c16, {}, 'CF'), b = X.jointAt(mf, 'present261', t - c16, {}, 'CB'), s = max(abs(a[0] - b[0]) / 240, 0.95 * mf.r / 300), x = (a[0] + b[0]) / 2, hy = (a[1] + b[1]) / 2;
     return { a, b, s, x, y: hy + 50 * s, rim: hy - 44 * s }; };
-  X.shot(LW, c16, END, { label: '17 gag: he drops off a get-well salad', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.98], [END, cx17, cy17 - 6, z17 * 1.05]]),
-    people: [X.who('pal', mf, [[c16, 'present261', {}]]), { ...X.who('me', p17, [[c16, 'stare261', q17.o]]), yaw: mf.hx > p17.hx ? 0.7 : -0.7 }], fore: [layer(LW, 'table')] });
+  X.shot(LB, c16, END, { label: '17 gag: he drops off a get-well salad', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.98], [END, cx17, cy17 - 6, z17 * 1.05]]),
+    people: [X.who('pal', mf, [[c16, 'present261', {}]], { clipBelow: hipB }), { ...X.who('me', p17, [[c16, 'stare261', q17.o]]), front: true, yaw: mf.hx > p17.hx ? 0.7 : -0.7 }], fore: [layer(LB, 'couch')] });
   X.key(c16, END, 'bowl', (t) => { const k = bowl17(t ?? c16); return [k.x - 152 * k.s, k.y - 255 * k.s, k.x + 152 * k.s, k.y + 6 * k.s]; });
   X.tops(c16, END, [(g, a, b, t) => { const k = bowl17(t); B.saladBowl(g, k.x, k.y, k.s, t, { bow: 1, plastic: 1 });
     for (const h of [k.a, k.b]) { const r = mf.r; g.save(); g.translate(h[0], k.rim + 0.04 * r); g.fillStyle = SK17; g.lineWidth = 0.035 * r; g.strokeStyle = INK;   // fingers curled over the rim at each hand
