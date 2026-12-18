@@ -76,7 +76,7 @@ export default function spec() {
   const t2 = w(1, 'and') - 0.05, tExp1 = w(1, 'exploded'), tL2 = L0(2), tHe2 = w(2, 'he') - 0.05, tMic = w(2, 'microwaves'), tFor2 = w(2, 'for') - 0.05, tL3 = w(3, 'He') - 0.05;
   const tL4 = w(4, 'In') - 0.05, tThan = w(4, 'than') - 0.05, tBut = w(4, 'but') - 0.05, tL5 = w(5, 'He') - 0.05, tAnd5 = w(5, 'and') - 0.05, tDrops = w(5, 'drops'), tCocoa = w(5, 'cocoa');
   const tL6 = w(6, 'The') - 0.05, tExpl = w(6, 'explodes'), tHand6 = w(6, 'hand'), tAnd6 = w(6, 'and') - 0.05, tL7 = w(7, 'His') - 0.05, tRed = w(7, 'red'), tAnd7 = w(7, 'and') - 0.05, tShoves = w(7, 'shoves');
-  const tL8 = w(8, 'In') - 0.05, tSees = w(8, 'sees') - 0.05, tGag = w(8, 'and') - 0.05;
+  const tL8 = w(8, 'In') - 0.05, tSees = w(8, 'sees') - 0.05, tSpot = w(8, 'brown') - 0.05, tGag = w(8, 'and') - 0.05;
   // ---------- V1 FRAME 0: on his bed edge at midnight, the mug in his hands ERUPTS (bed_teen_a, the night painted in the window) ----------
   const BA = 'bed_teen_a', O1 = { at: -0.25 }, p1 = X.place(BA, 'head', 'hero', 'erupt244', O1, 0.25, 1), z1 = X.headZ(p1, 430); sitAt(BA, p1, 'erupt244', O1);
   X.shot(BA, 0, t2, { label: '1 the mug of water explodes in his hands', cam: X.KC(0, [[0, p1.hx + 0.5 * p1.r, p1.hy + 0.9 * p1.r, z1 * 0.96], [t2, p1.hx + 0.5 * p1.r, p1.hy + 0.7 * p1.r, z1 * 1.03]]),
@@ -148,10 +148,10 @@ export default function spec() {
   // ---------- V16 'In the morning, his dad': at the bedroom door with his coffee, he stops and looks up (bed_door, morning) ----------
   const p16 = X.place(BD, 'dadHead', 'dad', 'dad244', { up: tSees - 0.25 - (tL8 - 0.2) }, 0.25, -1), z16 = X.headZ(p16, 400), O16 = { up: tSees - 0.25 - (tL8 - 0.2) };
   X.whip(tL8, { dx: 150 });
-  X.shot(BD, tL8, tSees, { label: '16 morning: dad at the door with his coffee, looks up', cam: camOn(p16, tL8, tSees, z16, 0.2, 1.1), people: [X.who('dad', p16, [[tL8 - 0.2, 'dad244', O16]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [layer(BD, 'foot'), heldOn(p16, 'dad244', O16, tL8 - 0.2, B.coffeeDraw, 0.75)] });
+  X.shot(BD, tL8, tSpot, { label: '16 morning: dad at the door with his coffee, looks up', cam: camOn(p16, tL8, tSpot, z16, 0.2, 1.1), people: [X.who('dad', p16, [[tL8 - 0.2, 'dad244', O16]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [layer(BD, 'foot'), heldOn(p16, 'dad244', O16, tL8 - 0.2, B.coffeeDraw, 0.75)] });
   // ---------- V17 [board] 'sees a brown spot on the ceiling': the dried brown spot, morning sun, a drip falls ----------
-  X.whip(tSees, { dy: -160 });
-  X.board(B.ceilingBoard, tSees, tGag, { label: '17 board: the brown spot on the ceiling', bg: '#F2D8B0', o: { dry: 1 }, cam: X.KC(tSees, [[tSees, 540, 960, 1.0], [tGag, 540, 940, 1.08]], false) });
+  X.whip(tSpot, { dy: -160 });
+  X.board(B.ceilingBoard, tSpot, tGag, { label: '17 board: the brown spot on the ceiling', bg: '#F2D8B0', o: { dry: 1 }, cam: X.KC(tSees, [[tSpot, 540, 960, 1.0], [tGag, 540, 940, 1.08]], false) });
   // ---------- V18 THE GAG (hard cut, music stops): 'and calls a plumber' - the plumber at the door with his toolbox, knocking (yard_b) ----------
   const YB = 'yard_b', pZ = X.place(YB, [0.74, 0.9, 2.6], 'plumb', 'knock244', {}, 0.25, 1), zZ = X.headZ(pZ, 420), doorP = pt(YB, 'door');
   X.shot(YB, tGag, END, { label: '18 gag: the plumber arrives with his toolbox', cam: X.KC(tGag, [[tGag, pZ.hx + 0.9 * pZ.r, pZ.hy + 1.9 * pZ.r, zZ * 0.95], [END, pZ.hx + 0.9 * pZ.r, pZ.hy + 1.9 * pZ.r, zZ * 1.02]]),
@@ -181,6 +181,6 @@ export default function spec() {
   X.sf(tMic + 0.1, 'beep', -16); X.sf(tFor2 + 0.2, 'rattle', -18); X.sf(tL4 - 0.1, 'whoosh', -12); X.sf(tThan + 0.05, 'ding', -10);
   X.sf(tAnd5 - 0.1, 'whoosh', -12); X.sf(tCocoa + 0.35, 'pop', -12); X.sf(tExpl - 0.05, 'pop', -8); X.sf(tExpl + 0.1, 'lowhit', -12);
   X.sf(tAnd6 + 0.2, 'squish', -9); X.sf(tRed - 0.1, 'sizzle', -14); X.sf(tShoves + 0.05, 'sizzle', -16);
-  X.sf(tSees + 0.1, 'whoosh', -13); X.sf(tGag, 'lowhit', -8); for (let i = 0; i < 3; i++) X.sf(tGag + 0.25 + i * 0.38, 'thump', -13);
+  X.sf(tSpot + 0.1, 'whoosh', -13); X.sf(tGag, 'lowhit', -8); for (let i = 0; i < 3; i++) X.sf(tGag + 0.25 + i * 0.38, 'thump', -13);
   return X.done({ music: { t0: 0, t1: tGag }, beds: [[0, tL2, 'room']] });
 }
