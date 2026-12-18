@@ -165,7 +165,7 @@ export default function spec() {
   const EB = 'er2_b', RU = { arrive: 0.3 }, pDc = X.place(EB, [-0.42, 1.62, -1.86], 'surg', 'rush246', RU, 0.25, 1), o15 = { ex: 'pain' }, pP = propped(EB, 'hero', 'bedUp246', o15, -1); seat(EB, { p: pP, act: 'bedUp246', o: o15 });
   const zDc = min(X.headZ(pP, 360), 1080 / (abs(pP.hx - pDc.hx) + 3.4 * pP.r)), cxB = (pP.hx + pDc.hx) / 2, cyB = (pP.hy + pDc.hy) / 2 + 0.9 * pP.r, clipMid = pt(EB, 'blanket')[1];
   X.whip(c14, { dx: 150 });
-  X.shot(EB, c14, c15, { label: '15 in the ER, the surgeon rushes in', so: { alarm: 1 }, cam: X.KC(c14, [[c14, cxB - 0.8 * pP.r, cyB, zDc * 0.93], [c15, cxB - 0.7 * pP.r, cyB, zDc * 1.0]]),
+  X.shot(EB, c14, c15, { label: '15 in the ER, the surgeon rushes in', so: { alarm: 1 }, cam: X.KC(c14, [[c14, cxB + 0.2 * pP.r, cyB, zDc * 0.85], [c15, cxB + 0.3 * pP.r, cyB, zDc * 0.9]]),   // full 1: FACE-CUT on his head at the right edge
     people: [X.who('doc', pDc, [[c14, 'rush246', RU]], { clipBelow: clipMid }), X.who('me', pP, [[c14 - 1, 'bedUp246', o15]], { clipBelow: pP.hy + 3.3 * pP.r })], fore: [layer(EB, 'mid')] });
   // ---------- V16 [board] "stop the bleeding just in time.": a gloved hand stitches the tear, the red fades ----------
   X.whip(c15, { zoom: 0.16 });
