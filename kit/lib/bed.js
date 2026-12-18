@@ -6,8 +6,8 @@
 //   (lieHead on bed_*, head on er_* / er2_*; the tent, clinic exam table and OR are left alone).
 // It draws: a soft dent shadow on the pillow under the head, the neck, the shoulders + top of the shirt (CAST top colour, hood for hoodies),
 // the sheet fold across the chest, the body bump under the blanket (torso -> hips -> legs -> two feet, SHADING ONLY so it takes the plate's own
-// blanket colour) along the bed axis (plate points lieHead -> lieChest / head -> chest), and both arms from the shoulders resting ON the blanket,
-// hands flat at the sides (plain mittens). The head (front pass) lands on top, on its neck. Neck + shoulders + arms follow the head; the fold and
+// blanket colour) along the bed axis (plate points lieHead -> lieChest / head -> chest), and both arms from the shoulders lying ON the blanket
+// (forearms folded over the belly, small plain hands). The head (front pass) lands on top, on its neck. Neck + shoulders + arms follow the head; the fold and
 // the bump stay on the bed. Breathing: P.breath (0..1, a spec can freeze it) or a slow sine.
 // BED.on = false turns it off for every spec (kill switch); a spec can opt out per person with `noBed: true` on the person spec.
 import { PL } from '../wide/v3cplates.js';
@@ -21,6 +21,7 @@ const LONG = new Set(['hoodie', 'sweater', 'jacket', 'coat', 'shirt']);
 const nz = (v) => { const l = hypot(v[0], v[1]) || 1; return [v[0] / l, v[1] / l]; };
 const add = (p, v, k = 1) => [p[0] + v[0] * k, p[1] + v[1] * k];
 const perp = (a) => [a[1], -a[0]];   // a = down (0,1) -> n = right (1,0)
+const lerp2 = (p, q, k) => [p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k];
 const rot = (v, ang) => [v[0] * cos(ang) - v[1] * sin(ang), v[0] * sin(ang) + v[1] * cos(ang)];
 // limit an axis to +-lim rad from straight down
 const clampDown = (a, lim) => { const ang = atan2(a[0], a[1]); const c = max(-lim, min(lim, ang)); return [sin(c), cos(c)]; };
@@ -53,7 +54,7 @@ function bedBody(a, C, H0, d2, kpm) {
   // the blanket part (fixed on the bed, from the rest head H0)
   const N0 = add(H0.h, dn, 1.0 * r), Sc0 = add(N0, a1, 0.2 * r), F0 = add(Sc0, a1, 1.0 * r);
   const T1 = add(F0, a2, 1.3 * r), Hp = add(T1, a2, 1.2 * r), Kn = add(Hp, d2, Lleg * 0.5), Ft = add(Hp, d2, Lleg);
-  const spine = [[F0, 1.55], [T1, 1.5], [Hp, 1.32], [Kn, 0.98], [Ft, 0.86]];
+  const spine = [[F0, 1.32], [T1, 1.34], [Hp, 1.22], [Kn, 0.9], [Ft, 0.78]];
   const edges = (rise) => { const L = [], R = [];
     spine.forEach(([p, w], i) => { const q0 = spine[max(0, i - 1)][0], q1 = spine[min(spine.length - 1, i + 1)][0], n = perp(nz([q1[0] - q0[0], q1[1] - q0[1]])), ww = (w + (i < 3 ? 0.05 * rise : 0)) * r; L.push(add(p, n, -ww)); R.push(add(p, n, ww)); });
     return [L, R]; };
@@ -76,32 +77,35 @@ function bedBody(a, C, H0, d2, kpm) {
     { const n0 = add(H.h, dn, 0.45 * r), n9 = add(N, a1, 0.15 * r); g.strokeStyle = INK; g.lineWidth = 0.62 * r + 2 * lw; g.beginPath(); g.moveTo(...n0); g.lineTo(...n9); g.stroke(); g.strokeStyle = shade(sk, -0.12); g.lineWidth = 0.62 * r; g.stroke();
       g.strokeStyle = shade(sk, -0.24); g.lineWidth = 0.3 * r; g.beginPath(); g.moveTo(...add(n0, dn, 0.25 * r)); g.lineTo(...n9); g.stroke(); }
     // 3 shoulders + the top of the shirt (down to just under the fold)
-    { const L = add(Sc, n1, -1.3 * r), R = add(Sc, n1, 1.3 * r), PL1 = add(N, n1, -0.36 * r), PR1 = add(N, n1, 0.36 * r), cl = add(add(Sc, n1, -1.08 * r), a1, -0.32 * r), cr = add(add(Sc, n1, 1.08 * r), a1, -0.32 * r);
+    { const L = add(Sc, n1, -1.22 * r), R = add(Sc, n1, 1.22 * r), PL1 = add(N, n1, -0.36 * r), PR1 = add(N, n1, 0.36 * r), cl = add(add(Sc, n1, -1.08 * r), a1, -0.32 * r), cr = add(add(Sc, n1, 1.08 * r), a1, -0.32 * r);
       const Lb = add(L, a1, 1.3 * r), Rb = add(R, a1, 1.3 * r);
       g.beginPath(); g.moveTo(...PL1); g.quadraticCurveTo(...cl, ...L); g.lineTo(...Lb); g.lineTo(...Rb); g.lineTo(...R); g.quadraticCurveTo(...cr, ...PR1); g.closePath();
       g.fillStyle = top; g.fill(); g.strokeStyle = INK; g.lineWidth = lw; g.stroke();
       const G = g.createLinearGradient(...L, ...R); G.addColorStop(0, 'rgba(20,10,30,0.22)'); G.addColorStop(0.4, 'rgba(20,10,30,0)'); G.addColorStop(0.75, 'rgba(255,255,255,0)'); G.addColorStop(1, 'rgba(255,255,255,0.14)'); g.fillStyle = G; g.fill();
       const dip = add(N, a1, 0.3 * r); g.beginPath(); g.moveTo(...PL1); g.quadraticCurveTo(dip[0], dip[1] + 0.1 * r, ...PR1); g.strokeStyle = shade(top, -0.32); g.lineWidth = 0.08 * r; g.stroke(); }
-    // 4 the body bump under the blanket (shading only: the plate's blanket colour shows through)
-    { const [L, R] = edges(br); path(g, L, R); g.save(); g.clip();
-      g.fillStyle = band(g, add(F0, a2, 1.2 * r), n2, 0, 1.6 * r); g.fillRect(F0[0] - 20 * r, F0[1] - 20 * r, 40 * r, 40 * r);
-      g.restore(); path(g, L, R); g.strokeStyle = 'rgba(18,12,30,0.55)'; g.lineWidth = lw; g.stroke();
-      for (const sd of [-1, 1]) { const f = add(add(Ft, nd, sd * 0.42 * r), d2, 0.35 * r); g.beginPath(); g.ellipse(f[0], f[1], 0.5 * r, 0.42 * r, atan2(d2[1], d2[0]), 0, 2 * PI); g.fillStyle = 'rgba(255,255,255,0.16)'; g.fill(); g.strokeStyle = 'rgba(18,12,30,0.45)'; g.lineWidth = lw; g.stroke(); } }
+    // 4 the body bump under the blanket (shading only: the plate's blanket colour shows through): a soft dark rim inside the edge, a lit ridge, an outline
+    { const [L, R] = edges(br); g.save(); path(g, L, R); g.clip();
+      g.fillStyle = 'rgba(30,20,60,0.10)'; g.fillRect(F0[0] - 30 * r, F0[1] - 30 * r, 60 * r, 60 * r);
+      path(g, L, R); g.strokeStyle = 'rgba(30,20,60,0.34)'; g.lineWidth = 0.7 * r; g.stroke();
+      g.beginPath(); g.moveTo(...spine[0][0]); for (let i = 1; i < spine.length; i++) g.lineTo(...spine[i][0]); g.strokeStyle = 'rgba(255,255,255,0.30)'; g.lineWidth = 1.0 * r; g.stroke(); g.lineWidth = 0.45 * r; g.strokeStyle = 'rgba(255,255,255,0.22)'; g.stroke();
+      g.restore(); path(g, L, R); g.strokeStyle = 'rgba(18,12,30,0.62)'; g.lineWidth = lw * 1.2; g.stroke();
+      for (const sd of [-1, 1]) { const f = add(add(Ft, nd, sd * 0.4 * r), d2, 0.3 * r); g.beginPath(); g.ellipse(f[0], f[1], 0.46 * r, 0.4 * r, atan2(d2[1], d2[0]), 0, 2 * PI); g.fillStyle = 'rgba(30,20,60,0.12)'; g.fill(); g.strokeStyle = 'rgba(18,12,30,0.55)'; g.lineWidth = lw; g.stroke(); } }
     // 5 the sheet fold across the chest (a pale band with a soft wave)
-    { const F = add(F0, lift), A = add(F, n1, -1.8 * r), B = add(F, n1, 1.8 * r), th = 0.42 * r, up = add([0, 0], a1, -0.12 * r), dw = add([0, 0], a1, th - 0.12 * r);
-      g.beginPath(); g.moveTo(...add(A, up)); for (let i = 1; i <= 6; i++) { const u = i / 6, p = add(add(A, n1, 3.6 * r * u), up), q = add(add(A, n1, 3.6 * r * (u - 1 / 12)), up); g.quadraticCurveTo(q[0] - a1[0] * 0.07 * r, q[1] - a1[1] * 0.07 * r, p[0], p[1]); }
+    { const F = add(F0, lift), A = add(F, n1, -1.6 * r), B = add(F, n1, 1.6 * r), th = 0.42 * r, up = add([0, 0], a1, -0.12 * r), dw = add([0, 0], a1, th - 0.12 * r);
+      g.beginPath(); g.moveTo(...add(A, up)); for (let i = 1; i <= 6; i++) { const u = i / 6, p = add(add(A, n1, 3.2 * r * u), up), q = add(add(A, n1, 3.2 * r * (u - 1 / 12)), up); g.quadraticCurveTo(q[0] - a1[0] * 0.07 * r, q[1] - a1[1] * 0.07 * r, p[0], p[1]); }
       g.quadraticCurveTo(...add(add(B, n1, 0.18 * r), a1, 0.1 * r), ...add(B, dw)); g.lineTo(...add(A, dw)); g.quadraticCurveTo(...add(add(A, n1, -0.18 * r), a1, 0.1 * r), ...add(A, up)); g.closePath();
       g.fillStyle = '#EEF0F6'; g.fill(); g.strokeStyle = INK; g.lineWidth = lw; g.stroke();
       g.strokeStyle = 'rgba(70,80,120,0.28)'; g.lineWidth = 0.06 * r; g.beginPath(); g.moveTo(...add(add(A, n1, 0.3 * r), a1, 0.1 * r)); g.lineTo(...add(add(B, n1, -0.3 * r), a1, 0.1 * r)); g.stroke(); }
-    // 6 both arms from the shoulders, resting ON the blanket, hands flat at the sides
-    { const arms = [-1, 1].map((sd) => { const S = add(add(Sc, n1, sd * 1.0 * r), a1, 0.15 * r), E = add(add(add(Sc0, n1, sd * 1.5 * r), a2, 1.55 * r), lift), W = add(add(E, a2, 1.15 * r), n2, -sd * 0.12 * r), Hn = add(add(W, a2, 0.3 * r), lift, 0.5); return { sd, S, E, W, Hn }; });
-      for (const q of arms) { g.strokeStyle = INK; g.lineWidth = 0.62 * r + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.lineTo(...q.W); g.stroke(); }
-      for (const q of arms) { const mid = [(q.S[0] + q.E[0]) / 2, (q.S[1] + q.E[1]) / 2];
-        g.lineWidth = 0.62 * r; if (long) { g.strokeStyle = top; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.lineTo(...q.W); g.stroke(); }
-        else { g.strokeStyle = sk; g.beginPath(); g.moveTo(...mid); g.lineTo(...q.E); g.lineTo(...q.W); g.stroke(); g.strokeStyle = top; g.lineWidth = 0.7 * r; g.beginPath(); g.moveTo(...q.S); g.lineTo(...mid); g.stroke(); }
-        g.strokeStyle = 'rgba(20,10,30,0.18)'; g.lineWidth = 0.18 * r; g.beginPath(); g.moveTo(...add(q.S, n1, q.sd * 0.2 * r)); g.lineTo(...add(q.E, n2, q.sd * 0.2 * r)); g.lineTo(...add(q.W, n2, q.sd * 0.2 * r)); g.stroke(); }
-      for (const q of arms) { if (long) { const c = q.W; g.fillStyle = shade(top, -0.18); g.beginPath(); g.ellipse(c[0], c[1], 0.36 * r, 0.2 * r, atan2(a2[1], a2[0]) + PI / 2, 0, 2 * PI); g.fill(); }
-        const ang = atan2(q.Hn[1] - q.W[1], q.Hn[0] - q.W[0]); g.fillStyle = sk; g.strokeStyle = shade(sk, -0.42); g.lineWidth = lw; g.beginPath(); g.ellipse(q.Hn[0], q.Hn[1], 0.36 * r, 0.27 * r, ang, 0, 2 * PI); g.fill(); g.stroke(); } }
+    // 6 both arms from the shoulders, lying ON the blanket: the upper arm along the side, the forearm folded in over the belly, small flat hands
+    { const arms = [-1, 1].map((sd) => { const S = add(add(Sc, n1, sd * 1.0 * r), a1, 0.18 * r), E = add(add(add(Sc0, n1, sd * 1.12 * r), a2, 1.5 * r), lift), W = add(add(add(E, a2, 0.42 * r), n2, -sd * 0.72 * r), lift, 0.6), u = nz([W[0] - E[0], W[1] - E[1]]), Hn = add(W, u, 0.2 * r); return { sd, S, E, W, Hn, u }; });
+      const UA = 0.44 * r, FA = 0.4 * r;
+      for (const q of arms) { g.strokeStyle = INK; g.lineWidth = UA + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.stroke(); g.lineWidth = FA + 2 * lw; g.beginPath(); g.moveTo(...q.E); g.lineTo(...q.W); g.stroke(); }
+      for (const q of arms) { const sl = [lerp2(q.S, q.E, 0.5)];
+        g.strokeStyle = long ? top : sk; g.lineWidth = UA; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.stroke(); g.lineWidth = FA; g.beginPath(); g.moveTo(...q.E); g.lineTo(...q.W); g.stroke();
+        if (!long) { g.strokeStyle = INK; g.lineWidth = 0.52 * r + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...sl[0]); g.stroke(); g.strokeStyle = top; g.lineWidth = 0.52 * r; g.stroke(); }
+        g.strokeStyle = 'rgba(20,10,30,0.16)'; g.lineWidth = 0.12 * r; g.beginPath(); g.moveTo(...add(q.S, n1, q.sd * 0.13 * r)); g.lineTo(...add(q.E, n2, q.sd * 0.13 * r)); g.stroke();
+        if (long) { const c = q.W; g.fillStyle = shade(top, -0.18); g.beginPath(); g.ellipse(c[0], c[1], 0.23 * r, 0.13 * r, atan2(q.u[1], q.u[0]) + PI / 2, 0, 2 * PI); g.fill(); } }
+      for (const q of arms) { const ang = atan2(q.u[1], q.u[0]); g.fillStyle = sk; g.strokeStyle = shade(sk, -0.42); g.lineWidth = lw; g.beginPath(); g.ellipse(q.Hn[0], q.Hn[1], 0.25 * r, 0.2 * r, ang, 0, 2 * PI); g.fill(); g.stroke(); } }
     g.restore();
   };
 }
