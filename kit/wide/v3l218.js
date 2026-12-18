@@ -39,11 +39,13 @@ export default function spec() {
   X.shot(CA, 0, tTwo, { label: '1 he has not pooped (squirming at his desk)', cam: X.KC(0, [[0, pa.hx + 0.3 * pa.r, pa.hy + 140 / zA, zA * 0.97], [tTwo, pa.hx + 0.25 * pa.r, pa.hy + 140 / (zA * 1.06), zA * 1.06]]),
     people: [X.who('me', pa, [[-0.5, 'bellyClutch', CAO]], { clipBelow: clipA })], fore: [layer(CA, 'mid'), (g, tl, v, t) => sweatDrops(g, pa.hx, pa.hy, pa.rh, t, 3)] });
   // ---------- V2 two months: flash-forward, in bed with a huge swollen belly under the blanket (bed_teen_b) ----------
-  const BL = 'bed_teen_b', pB = X.place(BL, 'head', 'hero', 'swell218', {}, 0.25, 1), zB = X.headZ(pB, 400);   // W1f: standing behind the toy chest, the belly swelling huge (the lying head failed OPENING: too small)
+  const BL = 'bed_teen_b', pB = X.place(BL, 'lieHead', 'hero', 'sleepHead', { at: 99 }, 0.25, 1), zB = X.headZ(pB, 400), dome = [pB.hx + 3.3 * pB.r, pB.hy + 1.2 * pB.r];
   X.whip(tTwo, { dx: 150 });
-  X.shot(BL, tTwo, tL2, { label: '2 two months: his belly swells huge (in his bedroom)', cam: X.KC(tTwo, [[tTwo, pB.hx + 0.2 * pB.r, pB.hy + 1.5 * pB.r, zB * 0.95], [tL2, pB.hx + 0.2 * pB.r, pB.hy + 1.45 * pB.r, zB * 1.03]]),
-    people: [X.who('me', pB, [[tTwo - 0.4, 'swell218', {}]], { clipBelow: pt(BL, 'chestTop')[1] })], fore: [(g, tl, v, t) => { belly(pB, (0.9 + 0.55 * ss((t - tTwo) / 0.5)) * pB.r)(g); sweatDrops(g, pB.hx, pB.hy, pB.rh, t, 3); }] });
-  X.key(tTwo + 0.6, tL2, 'belly', () => [pB.belly[0] - 1.2 * pB.r, pB.belly[1] - 1.7 * pB.r, pB.belly[0] + 1.9 * pB.r, pB.belly[1] + 1.3 * pB.r]);
+  X.shot(BL, tTwo, tL2, { label: '2 two months: the huge swollen belly under the blanket', cam: X.KC(tTwo, [[tTwo, pB.hx + 2.2 * pB.r, pB.hy + 0.6 * pB.r, zB * 0.72], [tL2, pB.hx + 2.2 * pB.r, pB.hy + 0.5 * pB.r, zB * 0.75]]),
+    people: [{ ...X.who('me', pB, [[tTwo - 2, 'sleepHead', { at: 99 }]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }], fore: [layer(BL, 'blanket'), (g, tl, v, t) => { const k = ss((t - tTwo) / 0.5), R = (1.0 + 0.6 * k) * pB.r;
+      g.fillStyle = INK; g.beginPath(); g.ellipse(dome[0], dome[1] - 0.2 * R, R * 1.25 + 6, R + 6, 0, PI, 0); g.fill(); g.fillStyle = '#5A7AE0'; g.beginPath(); g.ellipse(dome[0], dome[1] - 0.2 * R, R * 1.25, R, 0, PI, 0); g.fill(); g.fillStyle = 'rgba(255,255,255,0.25)'; g.beginPath(); g.ellipse(dome[0] - 0.4 * R, dome[1] - 0.8 * R, 0.4 * R, 0.18 * R, -0.3, 0, 7); g.fill();
+      sweatDrops(g, pB.hx, pB.hy, pB.rh, t, 3); }] });
+  X.key(tTwo + 0.6, tL2, 'belly', () => [dome[0] - 2.3 * pB.r, dome[1] - 2.2 * pB.r, dome[0] + 2.3 * pB.r, dome[1]]);
   // ---------- V3 [board] the school bathroom is so gross: the stall door swings open, stink clouds, flies ----------
   X.whip(tL2, { zoom: 0.16 });
   X.board(B.stallBoard, tL2, tHe2, { label: '3 board: the gross school bathroom stall', bg: '#5A786A', cam: X.KC(tL2, [[tL2, 540, 960, 1.0], [tHe2, 540, 940, 1.07]], false) });
