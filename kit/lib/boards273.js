@@ -82,7 +82,7 @@ export function stepBoard(g, u, o = {}) { const nk = ss((u - 0.35) / 1.1), land 
   g.fillStyle = `rgba(255,220,130,${0.2 * pl})`; ell(g, 470, 1360, 420, 60); g.fill();   // the porch light on the step
   const k = cl(u / land), bnc = u > land ? 18 * Math.exp(-(u - land) * 9) * abs(sin((u - land) * 22)) : 0;
   const y1 = lerp(-260, 1340, k * k) - bnc, y2 = lerp(-420, 1346, k * k) - 0.7 * bnc;
-  if (dot < 99 && u > dot) { const q = cl((u - dot) / 0.55), dx = lerp(150, 330, ss(q)), dy = 1330 - 6 * sin(q * 30); if (q < 1) { g.fillStyle = INK; ell(g, dx, dy - 8, 11, 8); g.fill(); g.strokeStyle = INK; g.lineWidth = 2.5; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(dx - 9 + 6 * i, dy - 6); g.lineTo(dx - 14 + 9 * i, dy + 2 * sin(u * 40 + i)); g.stroke(); } } }
+  if (dot < 99 && u > dot) { const q = cl((u - dot) / 0.55), dx = lerp(130, 256, ss(q)), dy = (q < 0.6 ? 1330 : lerp(1330, 1216, (q - 0.6) / 0.4)) - 6 * abs(sin(q * 30)); if (q < 1) { g.fillStyle = INK; ell(g, dx, dy - 8, 11, 8); g.fill(); g.strokeStyle = INK; g.lineWidth = 2.5; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(dx - 9 + 6 * i, dy - 6); g.lineTo(dx - 14 + 9 * i, dy + 2 * sin(u * 40 + i)); g.stroke(); } } }
   sneaker(g, 360, y1, 1.0, k < 1 ? -0.5 * (1 - k) : 0, mix(RED, '#7A1424', 0.6 * nk));
   sneaker(g, 690, y2, 1.0, k < 1 ? 0.4 * (1 - k) : 0.05, mix(RED, '#7A1424', 0.6 * nk), { flip: 1 });
   g.fillStyle = `rgba(10,14,50,${0.22 * nk})`; g.fillRect(0, 0, 1080, 1920); vig(g, 0.35, 520, 1300); grain(g, u); }
@@ -97,8 +97,7 @@ export function pinchBoard(g, u, o = {}) { const pi = o.pinch ?? 0.1, pk = u >= 
   const lift = pk ? (q < 0.12 ? ss(q / 0.12) : 1 - ss((q - 0.25) / 0.5)) : 0.35 * max(0, sin(u * 5)), jit = hit > 0.2 ? 14 * sin(q * 90) : 0;
   const fx = 420 + 30 * sin(u * 1.5) + jit, fy = 1500 - 220 * lift;
   g.fillStyle = 'rgba(0,0,0,0.22)'; ell(g, fx + 30, 1515, 300 - 80 * lift, 34); g.fill();
-  g.save(); g.translate(fx, fy); g.fillStyle = INK; g.fillRect(-170, -1500, 220, 1330); g.fillStyle = '#2A3E7A'; g.fillRect(-160, -1500, 200, 1316); g.fillStyle = 'rgba(255,255,255,0.08)'; g.fillRect(-160, -1500, 50, 1316);   // the jeans leg
-  g.fillStyle = '#F4F4F4'; g.fillRect(-150, -200, 180, 60); g.restore();
+  g.save(); g.translate(fx, fy); g.fillStyle = INK; g.fillRect(-250, -1500, 220, 1290); g.fillStyle = '#2A3E7A'; g.fillRect(-240, -1500, 200, 1276); g.fillStyle = 'rgba(255,255,255,0.08)'; g.fillRect(-240, -1500, 50, 1276); g.restore();   // the jeans leg
   sneaker(g, fx, fy, 1.75, -0.12 * lift, RED);
   if (hit > 0) { const cx = fx + 230, cy = fy - 120, s = 0.7 + 0.3 * hit; g.save(); g.globalAlpha = hit; g.fillStyle = INK; star(g, cx, cy, 250 * s, 9, 0.45); g.fill(); g.fillStyle = '#FFE14A'; star(g, cx, cy, 220 * s, 9, 0.45); g.fill(); g.fillStyle = '#FF3A2A'; star(g, cx, cy, 120 * s, 9, 0.45); g.fill(); g.restore(); }
   vig(g, 0.3, 520, 1300); grain(g, u); }
@@ -131,7 +130,7 @@ export function widowBoard(g, u, o = {}) { const gl = ss((u - (o.glint ?? 0.25))
   const S = 3.0, x0 = 560, y0 = 1470; g.save(); g.translate(x0, y0); g.scale(S, S);
   sneaker(g, 0, 0, 1, 0, RED, { cut: 1 }); g.restore();
   g.save(); g.beginPath(); g.rect(x0 - 150 * S, y0 - 140 * S, 310 * S, 140 * S); g.clip(); g.fillStyle = rad(g, x0 + 90 * S, y0 - 50 * S, 0, 200, [[0, 'rgba(160,170,255,0.35)'], [1, 'rgba(160,170,255,0)']]); g.fillRect(x0 - 150 * S, y0 - 140 * S, 310 * S, 140 * S); g.restore();
-  const bx = x0 + 60 * S + 8 * sin(u * 1.3), by = y0 - 34 * S; widow(g, bx, by, 1.25 + 0.02 * sin(u * 2), u, { dir: -1, glint: gl });
+  const bx = x0 + 40 * S + 8 * sin(u * 1.3), by = y0 - 34 * S; g.save(); g.beginPath(); g.moveTo(x0 - 132 * S, y0 - 16 * S); g.lineTo(x0 - 134 * S, y0 - 106 * S); g.lineTo(x0 - 62 * S, y0 - 98 * S); g.quadraticCurveTo(x0 + 10 * S, y0 - 90 * S, x0 + 54 * S, y0 - 62 * S); g.quadraticCurveTo(x0 + 124 * S, y0 - 50 * S, x0 + 140 * S, y0 - 16 * S); g.closePath(); g.clip(); widow(g, bx, by, 1.0 + 0.02 * sin(u * 2), u, { dir: -1, glint: gl }); g.restore();
   g.fillStyle = 'rgba(120,140,255,0.12)'; g.fillRect(0, 0, 1080, 1920); vig(g, 0.45, 480, 1250); grain(g, u); }
 
 export function tenantBoard(g, u, o = {}) { const bp = o.bump ?? 0.8, tu = o.turn ?? bp + 0.3, wig = u > bp ? Math.exp(-(u - bp) * 4) * sin((u - bp) * 30) : 0;
@@ -140,9 +139,9 @@ export function tenantBoard(g, u, o = {}) { const bp = o.bump ?? 0.8, tu = o.tur
   glow(g, 160, 320, 300, 'rgba(200,220,255,1)', 0.35); g.fillStyle = INK; rr(g, 40, 160, 260, 340, 10); g.fill(); g.fillStyle = '#9AB8FF'; rr(g, 56, 176, 228, 308, 6); g.fill(); g.fillStyle = '#FFF4D0'; ell(g, 200, 260, 38, 38); g.fill(); g.fillStyle = INK; g.fillRect(166, 176, 10, 308); g.fillRect(56, 326, 228, 10);   // window + moon
   g.fillStyle = '#5A3A2A'; g.fillRect(0, 1240, 1080, 680); g.fillStyle = 'rgba(0,0,0,0.15)'; for (let i = 0; i < 10; i++) g.fillRect(0, 1260 + i * 70, 1080, 6);   // floor boards
   g.fillStyle = INK; rr(g, -40, 1080, 900, 190, 20); g.fill(); g.fillStyle = '#F4F0FF'; rr(g, -30, 1090, 880, 170, 16); g.fill();   // the mattress edge
-  g.fillStyle = INK; rr(g, 840, 900, 60, 460, 14); g.fill(); g.fillStyle = '#8A5A3A'; rr(g, 850, 910, 40, 440, 10); g.fill();   // the bed's foot post
+  g.fillStyle = INK; rr(g, 1000, 900, 60, 460, 14); g.fill(); g.fillStyle = '#8A5A3A'; rr(g, 1010, 910, 40, 440, 10); g.fill();   // the bed's foot post
   // his feet in the red sneakers, toes up, poking out of the blanket (the wiggle on the bump)
-  const s1 = 1.35; [[560, 0], [690, 0.15]].forEach(([fx, ph], i) => { g.save(); g.translate(fx, 1090); g.rotate(-1.5 + 0.06 * sin(u * 2 + ph) + 0.12 * wig * (i ? -1 : 1)); sneaker(g, -10, 0, s1, 0, RED, { flip: 1 }); g.restore(); });
+  const s1 = 1.35; [[560, 0], [690, 0.15]].forEach(([fx, ph], i) => { g.save(); g.translate(fx, 874 + 16 * i); g.rotate(-PI / 2 + 0.06 * sin(u * 2 + ph) + 0.12 * wig * (i ? -1 : 1)); sneaker(g, 0, 0, s1, 0, RED); g.restore(); });
   g.fillStyle = INK; g.beginPath(); g.moveTo(-40, 1100); g.bezierCurveTo(150, 820, 380, 820, 500, 980); g.quadraticCurveTo(520, 1040, 520, 1100); g.closePath(); g.fill();
   g.fillStyle = '#5A3AC8'; g.beginPath(); g.moveTo(-40, 1092); g.bezierCurveTo(150, 834, 370, 834, 490, 986); g.quadraticCurveTo(506, 1040, 506, 1092); g.closePath(); g.fill();
   g.fillStyle = 'rgba(255,255,255,0.1)'; g.beginPath(); g.moveTo(40, 1000); g.bezierCurveTo(160, 880, 320, 880, 420, 940); g.lineTo(400, 960); g.bezierCurveTo(300, 910, 170, 910, 60, 1020); g.fill();   // the blanket over his legs

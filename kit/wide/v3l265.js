@@ -208,8 +208,8 @@ export default function spec() {
   X.whip(c15, { dx: 150 });
   X.shot(CB, c15, END, { label: '16 gag: everyone yells Ahoy, Captain! (two classmates, flag up)', cam: X.KC(c15, [[c15, cx16, cy16, z16 * 0.98], [END, cx16, cy16 - 6, z16 * 1.03]]),
     people: [{ ...X.who('mate', pC, [[c15, 'cheer265', oC]], { clipBelow: clipH }), yaw: 0.5 }, { ...X.who('mate2', pC2, [[c15, 'cheer265', oC2]], { clipBelow: clipH }), yaw: 0.5 }, { ...X.who('me', pH, [[c15, 'shy265', oH]], { clipBelow: clipH }), yaw: 0.2 }],
-    fore: [layer(CB, 'mid'), (g, tl, v, t) => { const h = X.jointAt(pC, 'cheer265', t - c15, oC, 'CF'); B.skullFlag(g, h[0], h[1] + 0.1 * pC.r, 0.9 * pC.r / 100, t); fist(g, h[0], h[1], pC.r, CAST.mate.skin);
-      const h2 = X.jointAt(pC2, 'cheer265', t - c15, oC2, 'CF'); fist(g, h2[0], h2[1], pC2.r, CAST.mate2.skin); }] });
+    fore: [layer(CB, 'mid'), (g, tl, v, t) => { const h = X.jointAt(pC, 'cheer265', t - c15, oC, 'CF'); if (h[1] < clipH - 0.4 * pC.r) { B.skullFlag(g, h[0], h[1] + 0.1 * pC.r, 0.9 * pC.r / 100, t); fist(g, h[0], h[1], pC.r, CAST.mate.skin); }   // the flag comes up from under the desk with her hand
+      const h2 = X.jointAt(pC2, 'cheer265', t - c15, oC2, 'CF'); if (h2[1] < clipH - 0.4 * pC2.r) fist(g, h2[0], h2[1], pC2.r, CAST.mate2.skin); }] });
   X.tops(c15, END, [blush(pH, 'shy265', oH, c15, 0.2)]);
   keyAt(c15 + 0.35, END, 'flag', pC, 'cheer265', oC, c15, 'CF', 0.8 * pC.r, 1.1 * pC.r, -1.1 * pC.r);
   // ---------- plates: seats ----------
