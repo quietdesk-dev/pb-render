@@ -200,10 +200,11 @@ export default function spec() {
   // ---------- V16 THE PUNCHLINE "everyone yells, 'Ahoy, Captain!'" (class_b): his classmate shoots a paper skull flag up, yelling; he just walked in, sheepish grin + blush ----------
   // 3rd run (boss 12-18): tighter on him, two classmates at his sides (same row, same scale) jump their fists up yelling; the left one waves the skull flag
   const CB = 'class_b', oC = { at: w(9, 'yells') - c15 - 0.1 }, oC2 = { at: w(9, 'yells') - c15 + 0.05 };
-  const oH = { seated: 1 }, pH = X.place(CB, desk(CB), 'hero', 'shy265', oH, 0.25, -1), clipH = pt(CB, 'deskTop')[1] + 30; sit(CB, { p: pH, act: 'shy265', o: oH });
-  const dk = desk(CB), pC = X.place(CB, [dk[0] - 2.05 * pH.r, dk[1], dk[2]], 'mate', 'cheer265', oC, 0.25, 1); sit(CB, { p: pC, act: 'cheer265', o: oC });
-  const pC2 = X.place(CB, [dk[0] + 2.05 * pH.r, dk[1], dk[2]], 'mate2', 'cheer265', oC2, 0.25, -1); sit(CB, { p: pC2, act: 'cheer265', o: oC2 });
-  const L16 = pC.hx - 1.45 * pH.r, R16 = pC2.hx + 1.45 * pH.r, z16 = min(X.headZ(pH, 400), 1000 / (R16 - L16)), cx16 = (L16 + R16) / 2, cy16 = pH.hy + 0.7 * pH.r;
+  const dk0 = desk(CB), oH = { seated: 1 }, r0 = X.place(CB, dk0, 'hero', 'shy265', oH, 0.25, -1).r, off = min(0, 1610 - (dk0[0] + 4.25 * r0)), dk = [dk0[0] + off, dk0[1], dk0[2]];   // class_b plate is 1620 px wide: slide the row left so the camera never clamps
+  const pH = X.place(CB, dk, 'hero', 'shy265', oH, 0.25, -1), clipH = pt(CB, 'deskTop')[1] + 30; sit(CB, { p: pH, act: 'shy265', o: oH });
+  const pC = X.place(CB, [dk[0] - 2.4 * pH.r, dk[1], dk[2]], 'mate', 'cheer265', oC, 0.25, 1); sit(CB, { p: pC, act: 'cheer265', o: oC });
+  const pC2 = X.place(CB, [dk[0] + 2.4 * pH.r, dk[1], dk[2]], 'mate2', 'cheer265', oC2, 0.25, -1); sit(CB, { p: pC2, act: 'cheer265', o: oC2 });
+  const L16 = min(pC.hx, pC2.hx) - 1.75 * pH.r, R16 = max(pC.hx, pC2.hx) + 1.75 * pH.r, z16 = min(X.headZ(pH, 400), 1000 / (R16 - L16)), cx16 = (L16 + R16) / 2, cy16 = pH.hy + 0.7 * pH.r;
   X.whip(c15, { dx: 150 });
   X.shot(CB, c15, END, { label: '16 gag: everyone yells Ahoy, Captain! (two classmates, flag up)', cam: X.KC(c15, [[c15, cx16, cy16, z16 * 0.98], [END, cx16, cy16 - 6, z16 * 1.03]]),
     people: [{ ...X.who('mate', pC, [[c15, 'cheer265', oC]], { clipBelow: clipH }), yaw: 0.5 }, { ...X.who('mate2', pC2, [[c15, 'cheer265', oC2]], { clipBelow: clipH }), yaw: 0.5 }, { ...X.who('me', pH, [[c15, 'shy265', oH]], { clipBelow: clipH }), yaw: 0.2 }],
