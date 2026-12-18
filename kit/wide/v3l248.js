@@ -14,27 +14,27 @@ CAST.mom = { ...REAL_CAST.girlE, kind: 'sweater', top: '#9A4AC8', pants: '#2A2E3
 CAST.dad = { ...REAL_CAST.guyD, skin: SKIN.s6, hairCol: HAIRC.black, beardCol: HAIRC.black, brow: HAIRC.black, kind: 'shirt', top: '#2E9E6A', pants: '#3D4250' };
 // ---- acts ----
 // lie248 {tilt, shut, ex}: lying in bed on his side (the head tipped into the pillow), eyes on the phone; shut = the pillow-side eye squashed shut
-ACTIONS.lie248 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: o.ex || 'calm', lookAt: [[0, 0]] }); P.ex = o.ex || 'calm'; P.head = (o.tilt ?? 0.25) + 0.03 * sin(t * 1.3); P.mouth = 0.05;
+ACTIONS.lie248 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: o.ex || 'calm', lookAt: [[0, 0]] }); P.ex = o.ex || 'calm'; P.head = (o.tilt ?? 0.25) + 0.1 * sin(t * 3.6) + 0.04 * sin(t * 7.1); P.mouth = 0.08 + 0.14 * max(0, sin(t * 5));
   if (o.shut) { P.shutEye = 0; P.noBead = 1; } return P; };
 // grope248: standing in the dark, both arms out low in front (from the shoulders, under the face), feeling the air, scared
 ACTIONS.grope248 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P);
   reach(P, 'F', [S[0] + 52 + 6 * sin(t * 3), S[1] + 34 + 4 * sin(t * 2.2)], 1.2); reach(P, 'B', [S[0] + 40 + 5 * sin(t * 3 + 1.4), S[1] + 38], 1.2); P.hF = P.hB = 'open';
-  P.ex = 'scared'; P.mouth = 0.35; P.head = 0.08 * sin(t * 2.4); P.lean += 0.06 + 0.04 * sin(t * 1.8); return P; };
+  P.ex = 'scared'; P.mouth = 0.35 + 0.1 * sin(t * 6); P.head = 0.13 * sin(t * 3); P.lean += 0.06 + 0.08 * sin(t * 2.2); return P; };
 // sit248 {ex, happyAt}: sitting on a bed edge, hands on the knees, blinking hard, looking left-right
 ACTIONS.sit248 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), b = ((t * 1.25 + 0.3) % 1) < 0.13;
   reach(P, 'F', [S[0] + 30, S[1] + 66], 0.3); reach(P, 'B', [S[0] + 20, S[1] + 68], 0.3);
-  P.ex = b ? 'asleep' : o.happyAt != null && t > o.happyAt ? 'happy' : (o.ex || 'scared'); P.head = 0.1 * sin(t * 2.6); P.lean += 0.04 + 0.03 * sin(t * 1.7); P.mouth = 0.2; return P; };
+  P.ex = b ? 'asleep' : o.happyAt != null && t > o.happyAt ? 'happy' : (o.ex || 'scared'); P.head = 0.16 * sin(t * 2.8); P.lean += 0.04 + 0.06 * sin(t * 2); P.mouth = 0.2 + 0.1 * sin(t * 5); return P; };
 // run248: a panicked run (the rig run cycle, slower)
 ACTIONS.run248 = (t, o = {}) => { const P = ACTIONS.run(t, { rate: o.rate ?? 0.6, ex: 'scared' }); P.mouth = 0.4; return P; };
 // bump248 {at}: stumbling forward (arms out low) ... at 'at' his head + front shoulder thump into the door edge, he bounces back, pain
 ACTIONS.bump248 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), at = o.at ?? 0.9, k = ss((t - at) / 0.14), d = t > at ? Math.exp(-(t - at) * 5) : 0;
   P.lean += 0.16 * ss(t / at) * (1 - k) + (0.02 - 0.06 * d * cos((t - at) * 18)) * k; P.head += (t < at ? 0.05 : 0.14 * d);
   reach(P, 'F', [S[0] + 50, S[1] + 34], 1.2); reach(P, 'B', [S[0] + 36, S[1] + 40], 1.2); P.hF = P.hB = 'open';
-  P.ex = t < at ? 'scared' : 'pain'; P.mouth = t < at ? 0.3 : 0.55; return P; };
+  if (t > at + 0.5) { P.lean += 0.05 * sin((t - at) * 3.2); P.head += 0.1 * sin((t - at) * 3.8); } P.ex = t < at ? 'scared' : 'pain'; P.mouth = t < at ? 0.3 : 0.55; return P; };
 // par248 {ex, ph}: a parent sitting on the bed edge, staring at him
 ACTIONS.par248 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P);
   reach(P, 'F', [S[0] + 30, S[1] + 66], 0.3); reach(P, 'B', [S[0] + 20, S[1] + 68], 0.3);
-  P.ex = o.ex || 'worried'; P.head = 0.05 * sin(t * 1.9 + (o.ph || 0)); P.lean += 0.05 + 0.03 * sin(t * 1.4 + (o.ph || 0)); P.mouth = o.mouth ?? 0.15; return P; };
+  P.ex = o.ex || 'worried'; P.head = 0.11 * sin(t * 2.6 + (o.ph || 0)); P.lean += 0.05 + 0.06 * sin(t * 2 + (o.ph || 0)); P.mouth = (o.mouth ?? 0.15) + 0.1 * max(0, sin(t * 4 + (o.ph || 0))); return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -55,7 +55,7 @@ export default function spec() {
   const LB = 'living_b', o2 = {}, p2 = standOn(X, LB, 'behind', 'hero', 'grope248', o2, -1), z2 = X.headZ(p2, 420), tB = w(1, 'blind') - 0.05;
   X.whip(c1, { dx: 150 });
   X.shot(LB, c1, c2, { label: '2 his eye went blind (arms out in the dark, half the view black)', cam: X.KC(c1, [[c1, p2.hx - 0.7 * p2.r, p2.hy + 0.9 * p2.r, z2 * 0.97], [c2, p2.hx - 0.7 * p2.r, p2.hy + 0.9 * p2.r, z2 * 1.04]]),
-    people: [X.who('me', p2, [[c1, 'grope248', o2]])], fore: [layer(LB, 'couch'), (g, tl, v, t) => { B.dim(g, 0.28); B.blind(g, p2.hx - 1.45 * p2.r, 0.95 * ss((t - tB) / 0.3), 0.8 * p2.r); }] });
+    people: [X.who('me', p2, [[c1, 'grope248', o2]])], fore: [layer(LB, 'couch'), (g, tl, v, t) => { B.blind(g, p2.hx - 1.45 * p2.r, 0.95 * ss((t - tB) / 0.3), 0.8 * p2.r); }] });
   // ---------- V3 "At two in the morning, he's lying" (kitchen_d_night): the microwave clock flips 1:59 -> 2:00 in the dark house ----------
   const KD = 'kitchen_d_night', mc = pt(KD, 'mwClock'), mw = 0.1 * ppm(KD, 'mwClock');
   X.whip(c2, { dx: -150 });
@@ -80,7 +80,7 @@ export default function spec() {
   const LW = 'living_w', o8 = { rate: 0.35 }, p8 = standOn(X, LW, 'floor', 'hero', 'run248', o8, 1), z8 = X.headZ(p8, 220);
   X.whip(c7, { dx: 150 });
   X.shot(LW, c7, c8, { label: '8 he panics and runs', cam: X.KC(c7, [[c7, p8.hx + 1.6 * p8.r, p8.hy + 2.7 * p8.r, z8], [c8, p8.hx + 2.4 * p8.r, p8.hy + 2.7 * p8.r, z8 * 1.03]]),
-    people: [X.who('me', p8, [[c7, 'run248', o8]])], fore: [(g) => B.dim(g, 0.22)] });
+    people: [X.who('me', p8, [[c7, 'run248', o8]])], fore: [] });
   // ---------- V9 "to his parents' room, bumping into the door." (bed_adult_a_dark): he stumbles in, his head + shoulder thump the door edge ----------
   const BAD = 'bed_adult_a_dark', o9 = { at: w(5, 'bumping') - c8 + 0.05 }, f9 = -1, p9 = standAt(BAD, [-0.05, -0.9], 'hero', 'bump248', o9, f9), z9 = X.headZ(p9, 430);
   const hHit = X.jointAt(p9, 'bump248', o9.at + 0.02, o9, 'Hd'), dEdge = hHit[0] + f9 * 0.72 * p9.r, cx9 = p9.hx + f9 * 0.3 * p9.r;

@@ -29,8 +29,8 @@ export function phoneDraw(g, cx, cy, h, rot, on = 1, scroll = 0, back = 0) {
 
 // ---------- the phone held up on his chest in bed (the bed.js hands are under it) + a thumb that scrolls ----------
 export function bedPhone(g, hx, hy, r, t, on = 1) {
-  const x = hx + 0.34 * r, y = hy + 1.98 * r, h = 1.0 * r, k = (t * 1.6) % 1, th = k < 0.6 ? ss(k / 0.6) : 1 - ss((k - 0.6) / 0.4);
-  phoneDraw(g, x, y, h, -0.28, on, t * 1.6 + 2 * ss(k / 0.6));
+  const x = hx + 0.34 * r, y = hy + 1.98 * r + 0.08 * r * sin(t * 3.6), h = 1.0 * r, k = (t * 1.6) % 1, th = k < 0.6 ? ss(k / 0.6) : 1 - ss((k - 0.6) / 0.4);
+  phoneDraw(g, x, y, h, -0.28 + 0.08 * sin(t * 2.9), on, t * 3 + 2 * ss(k / 0.6));
   // the thumb (from the near hand below): a skin oval over the lower screen, sliding up as it scrolls
   g.save(); g.translate(x + 0.05 * r, y + 0.42 * r - 0.22 * r * th); g.rotate(-0.5); g.fillStyle = SKIN; g.strokeStyle = shade(SKIN, -0.42); g.lineWidth = 0.035 * r;
   g.beginPath(); g.ellipse(0, 0, 0.1 * r, 0.2 * r, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = shade(SKIN, 0.25); g.beginPath(); g.ellipse(0, -0.11 * r, 0.06 * r, 0.06 * r, 0, 0, 7); g.fill(); g.restore();
@@ -40,7 +40,7 @@ export function bedPhone(g, hx, hy, r, t, on = 1) {
 // (x0, y0) = where it is held, (x1, y1) = the nightstand top, s = px per phone height
 export function handPhone(g, u, o) {
   const { x0, y0, x1, y1, s, downAt } = o, d = ss((u - downAt) / 0.5), away = ss((u - downAt - 0.6) / 0.5), flip = cl((u - downAt - 0.15) / 0.3);
-  const x = lerp(x0, x1, d), y = lerp(y0, y1, d) - 0.25 * s * sin(d * PI), rot = lerp(-0.2, 1.45, d), on = 1 - ss(flip / 0.6);
+  const x = lerp(x0, x1, d) + 0.08 * s * sin(u * 4.4) * (1 - d), y = lerp(y0, y1, d) - 0.25 * s * sin(d * PI) + 0.1 * s * sin(u * 5.2) * (1 - d), rot = lerp(-0.2 + 0.1 * sin(u * 3.7), 1.45, d), on = 1 - ss(flip / 0.6);
   // the glow on the wood once it is down (fades out)
   if (d > 0.9) glow(g, x1, y1 + 0.1 * s, 0.7 * s, 'rgba(150,200,255,1)', 0.25 * (1 - ss((u - downAt - 0.5) / 0.5)));
   g.save(); g.translate(x, y); g.scale(1, 1 - 0.45 * d); g.translate(-x, -y);
@@ -58,7 +58,7 @@ export function handPhone(g, u, o) {
 // ---------- the microwave clock: 1:59 -> 2:00 at u = flipAt, the colon blinks (plate px, w = display width) ----------
 export function mwClock(g, x, y, w, u, flipAt) {
   const h = 0.42 * w; g.save(); g.fillStyle = '#0C1A14'; g.strokeStyle = INK; g.lineWidth = 0.03 * w; g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, 0.08 * w); g.fill(); g.stroke();
-  glow(g, x, y, 0.75 * w, 'rgba(80,255,150,1)', 0.35);
+  glow(g, x, y, 0.75 * w, 'rgba(80,255,150,1)', 0.35); glow(g, x, y + 0.6 * w, 2.4 * w, 'rgba(80,255,150,1)', 0.22 + 0.16 * sin(u * 9));
   const txt = u < flipAt ? (sin(u * PI * 2) > -0.2 ? '1:59' : '1 59') : (sin((u - flipAt) * PI * 2) > -0.2 ? '2:00' : '2 00');
   fitText(g, txt, x, y + 0.02 * h, w * 0.86, h * 0.8, { col: '#7DFFB0', font: '700 {px}px "Courier New", monospace' }); g.restore();
 }
@@ -128,10 +128,10 @@ export function pillowBoard(g, u, o = {}) {
 // ---------- pupilBoard: the phone is off; two eyes in the dark. SCREEN EYE: tiny pupil, its view = black. PILLOW EYE: wide pupil, its view = the room ----------
 export function pupilBoard(g, u) {
   const off = ss(u / 0.35), grow = ss((u - 0.8) / 2.5) * 0.12;
-  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A2470'], [1, '#141038']]); g.fillRect(0, 0, 1080, 1920);
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#4A40B0'], [1, '#2A2278']]); g.fillRect(0, 0, 1080, 1920);
   glow(g, 540, 300, 520, 'rgba(150,200,255,1)', 0.5 * (1 - off));   // the screen light going out
   const cols = [[300, 'SCREEN EYE', 0.1 + grow, 0], [780, 'PILLOW EYE', 0.86, 1]];
-  for (const [x, lab, p, sees] of cols) {
+  for (const [x0, lab, p, sees] of cols) { const x = x0 + 16 * sin(u * 2.3 + x0), bob = 22 * sin(u * 2.7 + x0 * 0.01); g.save(); g.translate(0, bob);
     g.fillStyle = SKIN; g.beginPath(); g.ellipse(x, 640, 230, 170, 0, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 8; g.stroke();
     eye(g, x, 640, 170, 1, p, 0);
     // the label tag
@@ -144,7 +144,7 @@ export function pupilBoard(g, u) {
       g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(x - 220, 1040, 440, 440); }
     else { g.fillStyle = '#020104'; g.fillRect(x - 220, 1040, 440, 440); g.fillStyle = `rgba(150,110,220,${0.35 * (1 - ss((u - 0.5) / 1.8))})`; g.beginPath(); g.roundRect(x - 50, 1170, 100, 180, 14); g.fill(); }   // a fading after-image of the phone
     g.restore(); g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.arc(x, 1260, 215, 0, 7); g.stroke();
-    g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 8; g.setLineDash([18, 16]); g.beginPath(); g.moveTo(x, 820); g.lineTo(x, 1035); g.stroke(); g.setLineDash([]);
+    g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 8; g.setLineDash([18, 16]); g.lineDashOffset = -u * 60; g.beginPath(); g.moveTo(x, 820); g.lineTo(x, 1035); g.stroke(); g.setLineDash([]); g.restore();
   }
   vig(g, 0.45, 520, 1300, 540, 900); grain(g, u);
 }
@@ -152,9 +152,9 @@ export function pupilBoard(g, u) {
 // ---------- searchBoard: the next night, the phone in his hand in the dark; 2:00 AM; he types the question ----------
 export function searchBoard(g, u, o = {}) {
   const q = 'why did one eye go blind', n = Math.floor(cl((u - 0.25) / 1.3) * q.length), res = ss((u - 1.65) / 0.3);
-  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#1A1650'], [1, '#0C0A2A']]); g.fillRect(0, 0, 1080, 1920);
-  glow(g, 540, 900, 700, 'rgba(150,200,255,1)', 0.35);
-  const PX = 540, PY = 930 + 8 * sin(u * 1.3), W = 640, H = 1260;
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#3A2E9A'], [1, '#1E1860']]); g.fillRect(0, 0, 1080, 1920);
+  glow(g, 540, 900, 700, 'rgba(150,200,255,1)', 0.45);
+  const PX = 540 + 22 * sin(u * 1.9), PY = 930 + 26 * sin(u * 2.6), W = 640, H = 1260; g.save(); g.translate(540, 930); g.rotate(0.035 * sin(u * 1.6)); g.translate(-540, -930);
   // the hand under the phone (from the bottom edge), then the phone body
   g.fillStyle = SKIN; g.strokeStyle = INK; g.lineWidth = 8; g.beginPath(); g.moveTo(PX - 240, 1960); g.lineTo(PX - 260, PY + 380); g.quadraticCurveTo(PX - 300, PY + 250, PX - 330, PY + 160); g.lineTo(PX + 330, PY + 160); g.lineTo(PX + 300, PY + 420); g.lineTo(PX + 220, 1960); g.closePath(); g.fill(); g.stroke();
   g.fillStyle = INK; g.beginPath(); g.roundRect(PX - W / 2 - 18, PY - H / 2 - 18, W + 36, H + 36, 70); g.fill();
@@ -170,6 +170,6 @@ export function searchBoard(g, u, o = {}) {
     g.fillStyle = ['#E6ECFA', '#EEE6FA', '#E6F6EE', '#FAF0E2'][i]; g.beginPath(); g.roundRect(PX - W / 2 + 40, PY - H / 2 + 330 + i * 200, W - 80, 170, 30); g.fill();
     g.fillStyle = '#3A3A6A'; g.fillRect(PX - W / 2 + 80, PY - H / 2 + 370 + i * 200, (W - 200) * (0.75 + 0.2 * rnd(i)), 26); g.fillStyle = '#9A9AB8'; g.fillRect(PX - W / 2 + 80, PY - H / 2 + 420 + i * 200, (W - 200) * 0.6, 18); g.restore(); }
   // the thumb on the keyboard area, tapping
-  const tap = abs(sin(u * 14)) * (u < 1.6 ? 1 : 0); g.fillStyle = SKIN; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.ellipse(PX + 140, PY + 470 - 14 * tap, 70, 110, -0.5, 0, 7); g.fill(); g.stroke();
+  const tap = abs(sin(u * 14)) * (u < 1.6 ? 1 : 0); g.fillStyle = SKIN; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.ellipse(PX + 140 + 60 * sin(u * 9) * (u < 1.6 ? 1 : 0), PY + 470 - 24 * tap, 70, 110, -0.5, 0, 7); g.fill(); g.stroke(); g.restore();
   vig(g, 0.5, 520, 1300, 540, 900); grain(g, u);
 }

@@ -1,0 +1,647 @@
+{
+ "s249_001": {
+  "start": 0.0,
+  "end": 3.525,
+  "onsets": [],
+  "text": "This guy did so many push-ups, he almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "did",
+    0.526,
+    0.676
+   ],
+   [
+    "so",
+    0.726,
+    0.826
+   ],
+   [
+    "many",
+    0.851,
+    1.026
+   ],
+   [
+    "push-ups,",
+    1.101,
+    1.576
+   ],
+   [
+    "he",
+    1.626,
+    1.701
+   ],
+   [
+    "almost",
+    1.751,
+    2.1
+   ],
+   [
+    "died.",
+    2.176,
+    2.55
+   ],
+   [
+    "Here's",
+    2.851,
+    3.076
+   ],
+   [
+    "why.",
+    3.151,
+    3.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s249_002": {
+  "start": 3.525,
+  "end": 6.475,
+  "onsets": [],
+  "text": "He's never worked out, but he wants big arms by summer.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.851,
+    3.976
+   ],
+   [
+    "never",
+    4.026,
+    4.251
+   ],
+   [
+    "worked",
+    4.301,
+    4.526
+   ],
+   [
+    "out,",
+    4.551,
+    4.75
+   ],
+   [
+    "but",
+    4.801,
+    4.901
+   ],
+   [
+    "he",
+    4.926,
+    5.001
+   ],
+   [
+    "wants",
+    5.051,
+    5.26
+   ],
+   [
+    "big",
+    5.326,
+    5.501
+   ],
+   [
+    "arms",
+    5.551,
+    5.87
+   ],
+   [
+    "by",
+    5.926,
+    6.076
+   ],
+   [
+    "summer.",
+    6.151,
+    6.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s249_003": {
+  "start": 6.475,
+  "end": 10.835,
+  "onsets": [],
+  "text": "In his bedroom, he does push-ups until his face hits the floor, again and again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    6.826,
+    6.876
+   ],
+   [
+    "his",
+    6.901,
+    7.026
+   ],
+   [
+    "bedroom,",
+    7.076,
+    7.451
+   ],
+   [
+    "he",
+    7.526,
+    7.601
+   ],
+   [
+    "does",
+    7.651,
+    7.81
+   ],
+   [
+    "push-ups",
+    7.901,
+    8.326
+   ],
+   [
+    "until",
+    8.351,
+    8.526
+   ],
+   [
+    "his",
+    8.551,
+    8.676
+   ],
+   [
+    "face",
+    8.726,
+    8.951
+   ],
+   [
+    "hits",
+    9.001,
+    9.226
+   ],
+   [
+    "the",
+    9.276,
+    9.326
+   ],
+   [
+    "floor,",
+    9.401,
+    9.801
+   ],
+   [
+    "again",
+    9.876,
+    10.251
+   ],
+   [
+    "and",
+    10.301,
+    10.376
+   ],
+   [
+    "again.",
+    10.401,
+    10.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s249_004": {
+  "start": 10.835,
+  "end": 14.905,
+  "onsets": [],
+  "text": "The next day, his arms and chest swell up hard and tight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.326,
+    11.376
+   ],
+   [
+    "next",
+    11.426,
+    11.66
+   ],
+   [
+    "day,",
+    11.726,
+    11.951
+   ],
+   [
+    "his",
+    12.001,
+    12.126
+   ],
+   [
+    "arms",
+    12.201,
+    12.551
+   ],
+   [
+    "and",
+    12.576,
+    12.651
+   ],
+   [
+    "chest",
+    12.701,
+    13.026
+   ],
+   [
+    "swell",
+    13.101,
+    13.351
+   ],
+   [
+    "up",
+    13.376,
+    13.526
+   ],
+   [
+    "hard",
+    13.601,
+    13.926
+   ],
+   [
+    "and",
+    13.976,
+    14.051
+   ],
+   [
+    "tight.",
+    14.126,
+    14.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s249_005": {
+  "start": 14.905,
+  "end": 18.315,
+  "onsets": [],
+  "text": "Inside, his muscles are breaking apart and leaking into his blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside,",
+    15.187,
+    15.687
+   ],
+   [
+    "his",
+    15.737,
+    15.862
+   ],
+   [
+    "muscles",
+    15.912,
+    16.212
+   ],
+   [
+    "are",
+    16.237,
+    16.312
+   ],
+   [
+    "breaking",
+    16.362,
+    16.662
+   ],
+   [
+    "apart",
+    16.712,
+    17.137
+   ],
+   [
+    "and",
+    17.187,
+    17.262
+   ],
+   [
+    "leaking",
+    17.312,
+    17.587
+   ],
+   [
+    "into",
+    17.612,
+    17.762
+   ],
+   [
+    "his",
+    17.787,
+    17.912
+   ],
+   [
+    "blood.",
+    17.987,
+    18.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s249_006": {
+  "start": 18.315,
+  "end": 21.545,
+  "onsets": [],
+  "text": "When he pees, it comes out dark brown, like cola.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    18.687,
+    18.787
+   ],
+   [
+    "he",
+    18.812,
+    18.887
+   ],
+   [
+    "pees,",
+    18.962,
+    19.312
+   ],
+   [
+    "it",
+    19.387,
+    19.437
+   ],
+   [
+    "comes",
+    19.487,
+    19.712
+   ],
+   [
+    "out",
+    19.737,
+    19.937
+   ],
+   [
+    "dark",
+    19.987,
+    20.262
+   ],
+   [
+    "brown,",
+    20.337,
+    20.762
+   ],
+   [
+    "like",
+    20.812,
+    20.94
+   ],
+   [
+    "cola.",
+    21.062,
+    21.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s249_007": {
+  "start": 21.545,
+  "end": 24.245,
+  "onsets": [],
+  "text": "The muscle junk starts clogging his kidneys.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.887,
+    21.937
+   ],
+   [
+    "muscle",
+    21.987,
+    22.262
+   ],
+   [
+    "junk",
+    22.337,
+    22.637
+   ],
+   [
+    "starts",
+    22.687,
+    22.962
+   ],
+   [
+    "clogging",
+    23.012,
+    23.387
+   ],
+   [
+    "his",
+    23.412,
+    23.53
+   ],
+   [
+    "kidneys.",
+    23.587,
+    24.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s249_008": {
+  "start": 24.245,
+  "end": 27.245,
+  "onsets": [],
+  "text": "In the hospital, he gets fluids for days to flush it out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    24.462,
+    24.562
+   ],
+   [
+    "the",
+    24.562,
+    24.612
+   ],
+   [
+    "hospital,",
+    24.662,
+    25.162
+   ],
+   [
+    "he",
+    25.212,
+    25.287
+   ],
+   [
+    "gets",
+    25.337,
+    25.562
+   ],
+   [
+    "fluids",
+    25.637,
+    25.987
+   ],
+   [
+    "for",
+    26.037,
+    26.137
+   ],
+   [
+    "days",
+    26.187,
+    26.53
+   ],
+   [
+    "to",
+    26.587,
+    26.612
+   ],
+   [
+    "flush",
+    26.712,
+    26.937
+   ],
+   [
+    "it",
+    26.962,
+    26.987
+   ],
+   [
+    "out.",
+    27.062,
+    27.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s249_009": {
+  "start": 27.245,
+  "end": 31.537,
+  "onsets": [],
+  "text": "From his bed, he posts a selfie. Everyone thinks his arms got huge.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "From",
+    27.662,
+    27.762
+   ],
+   [
+    "his",
+    27.787,
+    27.912
+   ],
+   [
+    "bed,",
+    27.987,
+    28.237
+   ],
+   [
+    "he",
+    28.287,
+    28.362
+   ],
+   [
+    "posts",
+    28.412,
+    28.737
+   ],
+   [
+    "a",
+    28.762,
+    28.812
+   ],
+   [
+    "selfie.",
+    28.887,
+    29.3
+   ],
+   [
+    "Everyone",
+    29.612,
+    29.987
+   ],
+   [
+    "thinks",
+    30.037,
+    30.212
+   ],
+   [
+    "his",
+    30.237,
+    30.362
+   ],
+   [
+    "arms",
+    30.412,
+    30.737
+   ],
+   [
+    "got",
+    30.787,
+    30.937
+   ],
+   [
+    "huge.",
+    30.987,
+    31.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
