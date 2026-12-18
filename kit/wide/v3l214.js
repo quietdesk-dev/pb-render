@@ -19,20 +19,20 @@ CAST.surgB = { ...REAL_CAST.guyE, kind: 'scrubs', top: '#3AB89A', pants: '#2A8A7
 addProp('popcorn', 1.0, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { for (const [a, b, c] of [[-1.3, -0.6, 1.8], [1.2, -0.9, 1.7], [0, 1, 1.9], [-0.3, -1.5, 1.4]]) { g.beginPath(); g.arc(a, b, c, 0, 7); g.fillStyle = '#FFF6DC'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#120e18'; g.stroke(); } } });
 addProp('nail214', 3.0, 'w', { rot: -PI / 2, use: [6, 0], band: 2, draw(g) { g.lineCap = 'round'; g.strokeStyle = '#120e18'; g.lineWidth = 1.3; g.beginPath(); g.moveTo(-6, 0); g.lineTo(6.5, 0); g.stroke(); g.strokeStyle = '#C8D0DA'; g.lineWidth = 0.7; g.stroke(); g.fillStyle = '#120e18'; g.fillRect(-7, -1.4, 1.4, 2.8); } });
 // acts: snacking from a bowl / bucket held in the back hand (o.per = one kernel per cycle; o.slow = the theater: eat one, then lift the next to look at it)
-ACTIONS.snack214 = (t, o = {}) => { const P = ACTIONS.chewing(t, { seated: o.seated, ex: o.ex || 'happy' }), S = shoulderOf(P), M0 = mouthOf(P), rest = [S[0] + 30, S[1] + 52];
+ACTIONS.snack214 = (t, o = {}) => { const P = ACTIONS.chewing(t, { seated: o.seated, ex: o.ex || 'happy' }), S = shoulderOf(P), M0 = mouthOf(P), rest = [S[0] + 22, S[1] + 42];
   let near = 0, look = 0;
   if (o.slow) { const e = o.eatAt ?? 0.3; near = ss((t - e + 0.3) / 0.3) * (1 - ss((t - e - 0.25) / 0.3)); look = ss((t - e - 0.75) / 0.35); }
   else { const per = o.per || 0.9, u = fr(t / per); near = 0.5 - 0.5 * cos(2 * PI * min(1, u / 0.95)); }
   const open = max(0, sin(PI * cl((near - 0.75) / 0.25))); P.mouth = max(P.mouth || 0, 0.5 * open); P.chew = 1 - open; P.chewT = t;
-  const L = [S[0] + 50, S[1] - 6 + 2 * sin(t * 2)], M = [lerp(lerp(rest[0], M0[0] + 2, near), L[0], look), lerp(lerp(rest[1], M0[1], near), L[1], look)];
-  useAt(P, 'F', 'popcorn', M, lerp(lerp(-1.2, -0.1, near), -1.0, look), near > 0.97); if (look > 0.5) P.ex = 'curious';
+  const L = [S[0] + 40, S[1] - 2 + 2 * sin(t * 2)], M = [lerp(lerp(rest[0], M0[0] + 2, near), L[0], look), lerp(lerp(rest[1], M0[1], near), L[1], look)];
+  useAt(P, 'F', 'popcorn', M, lerp(lerp(-1.2, -0.1, near), -0.6, look), near > 0.97); if (look > 0.5) P.ex = 'curious';
   if (o.wince && t > o.wince) { P.ex = 'pain'; P.head += 0.06 * sin(t * 7); }
-  reach(P, 'B', [S[0] + 24, S[1] + 56], 0); return P; };
+  reach(P, 'B', [S[0] + 20, S[1] + 46], 0); return P; };
 const fr = (x) => ((x % 1) + 1) % 1;
 // digging at a back tooth with a nail at the mirror
-ACTIONS.dig214 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'pain' }), at = o.at ?? 0.15, k = ss((t - at) / 0.3), M0 = mouthOf(P), S = shoulderOf(P), rest = [S[0] + 26, S[1] + 60];
+ACTIONS.dig214 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'pain' }), at = o.at ?? 0.15, k = ss((t - at) / 0.3), M0 = mouthOf(P), S = shoulderOf(P), rest = [S[0] + 20, S[1] + 42];
   const M = [lerp(rest[0], M0[0] + 6 + 3 * sin(t * 28) * k, k), lerp(rest[1], M0[1] + 3, k)]; const c = o.cut != null ? ss((t - o.cut) / 0.15) : 0; if (c > 0) { M[0] += 14 * c; M[1] += 16 * c; P.head -= 0.14 * c; P.lean -= 0.06 * c; }
-  useAt(P, 'F', 'nail214', M, lerp(-1.2, -0.25, k) - 0.5 * c, k > 0.97 && c < 0.5); P.mouth = 0.45 * k + 0.2 * c; P.head += 0.04 * k;
+  useAt(P, 'F', 'nail214', M, lerp(-1.2, -0.25, k), k > 0.97 && c < 0.5); P.mouth = 0.45 * k + 0.2 * c; P.head += 0.04 * k;
   return P; };
 // the doctor listens: the chestpiece (front hand) on the patient's chest (o.tgt = rig-local point); eyes go wide at o.wowAt
 ACTIONS.scope214 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, ex: 'curious' }), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), tg = o.tgt || [S[0] + 60, S[1] + 20];
@@ -95,16 +95,16 @@ export default function spec() {
     people: [{ ...X.who('me', pB, [[tWeeks - 1, 'lieAwake', LW]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }],
     fore: [layer(BB, 'blanket'), (g, tl, v, t) => { glow(g, pB.hx, pB.hy, 2.2 * pB.r, 'rgba(255,120,80,0.5)', 0.3 + 0.08 * sin(t * 4)); sweatDrops(g, pB.hx, pB.hy, pB.rh, t, 5); }] });
   // ---------- V11 every night: soaked, gulping water at the fridge, the wall clock spins through the nights at 3 (kitchen_e_night) ----------
-  const KE = 'kitchen_e_night', DR = { prop: 'cup', up: 0.15, down: 9 }, pK = X.place(KE, 'fridgeHead', 'pop', 'chug', DR, 0.25, 1), ckK = X.proj(KE, [1.0, 2.28, -2.6]);
+  const KE = 'kitchen_e_night', DR = { prop: 'cup', at: 0.05 }, pK = X.place(KE, 'fridgeHead', 'pop', 'holdShow', DR, 0.25, 1), ckK = X.proj(KE, [1.0, 2.28, -2.6]);
   const zK = min(X.headZ(pK, 340), 1080 / (abs(ckK[0] - pK.hx) + 3.4 * pK.r)), cxK = (pK.hx + ckK[0]) / 2, cyK = max(ckK[1] + 0.9 * pK.r, pK.hy + 0.6 * pK.r);
   X.whip(tEvery, { dx: -150 });
   X.shot(KE, tEvery, tThe6, { label: '11 every night (3 a.m., gulping water, the clock spins)', so: { spin: tEvery }, cam: X.KC(tEvery, [[tEvery, cxK, cyK, zK * 0.97], [tThe6, cxK, cyK, zK * 1.04]]),
-    people: [X.who('me', pK, [[tEvery - 0.1, 'chug', DR]], { clipBelow: pK.hy + 3.6 * pK.r })], fore: [layer(KE, 'mid'), (g, tl, v, t) => sweatDrops(g, pK.hx, pK.hy, pK.rh, t, 4)] });
+    people: [X.who('me', pK, [[tEvery - 0.3, 'holdShow', DR]], { clipBelow: pK.hy + 3.6 * pK.r })], fore: [layer(KE, 'mid'), (g, tl, v, t) => { sweatDrops(g, pK.hx, pK.hy, pK.rh, t, 5); glow(g, pK.hx, pK.hy, 2.0 * pK.r, 'rgba(255,120,80,0.5)', 0.25); }] });
   // ---------- V11 [board] the germs reach his heart ----------
   X.whip(tThe6, { zoom: 0.16 });
-  X.board(BX.heartBoard, tThe6, tStart, { label: '12 board: his heart 1 (the germs reach it)', bg: '#FF8A6A', o: { reachAt: tReach - tThe6 } });
+  X.board(BX.heartBoard, tThe6, tStart, { label: '12 board: his heart 1', bg: '#FF8A6A', o: { reachAt: tReach - tThe6 } });
   // ---------- V12 [board] and grow on the valves ----------
-  X.board(BX.valveBoard, tStart, tHis7, { label: '13 board: his heart 2 (germs grow on the valves)', bg: '#B8304A', o: { growAt: tGrow - tStart - 0.15 } });
+  X.board(BX.valveBoard, tStart, tHis7, { label: '12 board: his heart 2', bg: '#B8304A', o: { growAt: tGrow - tStart - 0.15 } });
   // ---------- V13 the doctor listens to his chest (clinic_c two-shot): the chestpiece on his chest ----------
   const CC = 'clinic_b', qD = seated(CC, 'docHip', 'doc', 'scope214', { at: 0.3 }, -1, 1), pD = qD.p, zC = X.headZ(pD, 400);
   const chestW = (q) => { const S = X.jointAt(q.p, q.act, 0, q.o, 'S'); return [S[0] + 0.35 * q.p.r * q.p.f, S[1] + 0.75 * q.p.r]; };
@@ -122,7 +122,7 @@ export default function spec() {
   const piece = (g, tl, v, t) => { const r = pA.r, H = [cA[0] + 0.05 * r * sin(t * 3), cA[1]], E = [H[0] + 6 * r, H[1] - 2 * r];
     g.save(); g.lineCap = 'round'; for (const [c, lw] of [[INK, 0.14 * r], ['#2563E0', 0.08 * r]]) { g.strokeStyle = c; g.lineWidth = lw; g.beginPath(); g.moveTo(...H); g.quadraticCurveTo(H[0] + 2 * r, H[1] + 1.2 * r, ...E); g.stroke(); }
     g.fillStyle = INK; g.beginPath(); g.arc(H[0], H[1], 0.24 * r, 0, 7); g.fill(); g.fillStyle = '#C8D2DC'; g.beginPath(); g.arc(H[0], H[1], 0.18 * r, 0, 7); g.fill();
-    for (let i = 0; i < 3; i++) { const u = fr(t * 1.4 + i / 3), R = (0.4 + 1.3 * u) * r; g.strokeStyle = `rgba(255,250,200,${0.9 * (1 - u)})`; g.lineWidth = 0.1 * r; g.beginPath(); for (let q = -1.2; q <= 1.2; q += 0.1) { const rr = R * (1 + 0.1 * sin(q * 9 + t * 14)); g.lineTo(H[0] - cos(q) * rr, H[1] + sin(q) * rr); } g.stroke(); } g.restore(); };
+    for (let i = 0; i < 3; i++) { const u = fr(t * 1.4 + i / 3), R = (0.4 + 1.3 * u) * r; g.lineWidth = 0.1 * r; g.beginPath(); for (let q = -1.2; q <= 1.2; q += 0.1) { const rr = R * (1 + 0.1 * sin(q * 9 + t * 14)); g.lineTo(H[0] - cos(q) * rr, H[1] + sin(q) * rr); } g.strokeStyle = `rgba(18,14,24,${0.8 * (1 - u)})`; g.lineWidth = 0.2 * r; g.stroke(); g.strokeStyle = `rgba(90,230,255,${(1 - u)})`; g.lineWidth = 0.1 * r; g.stroke(); } g.restore(); };
   X.whip(tWhoosh, { dx: -150 });
   X.shot(CA, tWhoosh, tSurg, { label: '15 a strange whooshing sound in his chest (the waves)', cam: X.KC(tWhoosh, [[tWhoosh, pA.hx + 0.2 * pA.r, pA.hy + 1.5 * pA.r, zA * 0.96], [tSurg, pA.hx + 0.1 * pA.r, pA.hy + 1.4 * pA.r, zA * 1.05]]),
     people: [X.who('me', pA, [[tWhoosh - 0.5, 'scared214', qA.o]])], fore: [piece] });
@@ -136,14 +136,14 @@ export default function spec() {
     fore: [layer(OS, 'mid'), glint(sL, 'docScope', { at: 0.3 }, tSurg - 0.3)] });
   X.tops(tSurg, tAnd8, [docTop(sL, 'docScope', { at: 0.3 }, tSurg - 0.3, '#5FC8E0')]);
   // ---------- V16 and work on his heart: POV from the table up at the two masked surgeons, the lights (or_p) ----------
-  const ckP = X.proj('or_p', [-0.1, 2.35, -3.18]), tag7 = (g, tl, v, t) => { const k = ss((t - tSeven - 0.3) / 0.25); if (k <= 0) return; const r = 0.19 * ckP[2], x = ckP[0] + 0.6 * r, y = ckP[1] - 2.0 * r; g.save(); g.globalAlpha = k; g.translate(x, y); g.scale(0.8 + 0.2 * k, 0.8 + 0.2 * k);
+  const ckP = X.proj('or_p', [-0.1, 2.35, -3.18]), tag7 = (g, tl, v, t) => { const k = ss((t - tSeven - 0.3) / 0.25); if (k <= 0) return; const r = 0.19 * ckP[2], x = 820, y = 620; g.save(); g.globalAlpha = k; g.translate(x, y); g.scale(0.8 + 0.2 * k, 0.8 + 0.2 * k);
     g.fillStyle = INK; g.beginPath(); g.roundRect(-1.9 * r, -0.55 * r, 3.8 * r, 1.1 * r, 0.2 * r); g.fill(); g.fillStyle = '#FFE14A'; g.beginPath(); g.roundRect(-1.8 * r, -0.45 * r, 3.6 * r, 0.9 * r, 0.16 * r); g.fill(); fitText(g, '7 HOURS', 0, 0.02 * r, 3.3 * r, 0.7 * r, { col: '#120e18' }); g.restore(); };
   const OP = 'or_p', pL = X.place(OP, [-0.15, 1.6, -1.35], SA, 'docScope', { at: 0.1 }, 0.25, 1), pR = X.place(OP, [0.19, 1.62, -1.5], SB, 'calmWatch', { ex: 'curious' }, 0.25, -1), clipP = X.proj(OP, [0, 1.22, -0.86])[1];
   X.whip(tAnd8, { dx: -150 });
   X.shot(OP, tAnd8, tA9, { label: '17 they work on his heart for seven hours (POV up, the clock spins)', so: { spin: tSeven }, cam: X.KC(tAnd8, [[tAnd8, 820, 1440, 0.8], [tA9, 820, 1420, 0.9]]),
     people: [{ ...X.who('sL', pL, [[tAnd8 - 0.2, 'docScope', { at: 0.1 }]], { clipBelow: clipP }), front: true }, { ...X.who('sR', pR, [[tAnd8 - 1, 'calmWatch', { ex: 'curious' }]], { clipBelow: clipP }), front: true }],
     fore: [layer(OP, 'drape'), glint(pL, 'docScope', { at: 0.1 }, tAnd8 - 0.2), tag7] });
-  X.key(tSeven + 0.3, tA9, 'tag7', () => { const r = 0.19 * ckP[2], x = ckP[0] + 0.6 * r, y = ckP[1] - 2.0 * r; return [x - 1.9 * r, y - 0.55 * r, x + 1.9 * r, y + 0.55 * r]; });
+  X.key(tSeven + 0.3, tA9, 'tag7', () => { const r = 0.19 * ckP[2], x = 820, y = 620; return [x - 1.9 * r, y - 0.55 * r, x + 1.9 * r, y + 0.55 * r]; });
   X.tops(tAnd8, tA9, [docTop(pL, 'docScope', { at: 0.1 }, tAnd8 - 0.2, '#5FC8E0'), docTop(pR, 'calmWatch', { ex: 'curious' }, tAnd8 - 1, '#7FE0B8')]);
   // ---------- V18 [board] a month later at the movies: the lobby, a LARGE bucket ----------
   X.whip(tA9, { dx: 150 });
