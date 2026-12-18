@@ -1,0 +1,587 @@
+{
+ "s270_001": {
+  "start": 0.0,
+  "end": 3.945,
+  "onsets": [],
+  "text": "This guy punched a table so hard, he broke his hand. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "punched",
+    0.551,
+    0.801
+   ],
+   [
+    "a",
+    0.826,
+    0.851
+   ],
+   [
+    "table",
+    0.901,
+    1.251
+   ],
+   [
+    "so",
+    1.326,
+    1.526
+   ],
+   [
+    "hard,",
+    1.576,
+    1.901
+   ],
+   [
+    "he",
+    1.951,
+    2.026
+   ],
+   [
+    "broke",
+    2.076,
+    2.301
+   ],
+   [
+    "his",
+    2.326,
+    2.451
+   ],
+   [
+    "hand.",
+    2.501,
+    2.85
+   ],
+   [
+    "Here's",
+    3.126,
+    3.376
+   ],
+   [
+    "why.",
+    3.451,
+    3.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s270_002": {
+  "start": 3.945,
+  "end": 7.595,
+  "onsets": [],
+  "text": "At the kitchen table, he checks his grade online and sees a big F.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.201,
+    4.276
+   ],
+   [
+    "the",
+    4.301,
+    4.351
+   ],
+   [
+    "kitchen",
+    4.401,
+    4.701
+   ],
+   [
+    "table,",
+    4.751,
+    5.076
+   ],
+   [
+    "he",
+    5.126,
+    5.201
+   ],
+   [
+    "checks",
+    5.251,
+    5.501
+   ],
+   [
+    "his",
+    5.526,
+    5.651
+   ],
+   [
+    "grade",
+    5.701,
+    5.976
+   ],
+   [
+    "online",
+    6.026,
+    6.501
+   ],
+   [
+    "and",
+    6.551,
+    6.626
+   ],
+   [
+    "sees",
+    6.701,
+    6.926
+   ],
+   [
+    "a",
+    6.951,
+    6.976
+   ],
+   [
+    "big",
+    7.026,
+    7.201
+   ],
+   [
+    "F.",
+    7.251,
+    7.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s270_003": {
+  "start": 7.595,
+  "end": 12.075,
+  "onsets": [],
+  "text": "His fist slams down, and the bone behind his pinky knuckle cracks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.951,
+    8.101
+   ],
+   [
+    "fist",
+    8.176,
+    8.401
+   ],
+   [
+    "slams",
+    8.476,
+    8.901
+   ],
+   [
+    "down,",
+    8.951,
+    9.326
+   ],
+   [
+    "and",
+    9.376,
+    9.451
+   ],
+   [
+    "the",
+    9.476,
+    9.526
+   ],
+   [
+    "bone",
+    9.576,
+    9.926
+   ],
+   [
+    "behind",
+    9.976,
+    10.326
+   ],
+   [
+    "his",
+    10.351,
+    10.47
+   ],
+   [
+    "pinky",
+    10.551,
+    10.876
+   ],
+   [
+    "knuckle",
+    10.926,
+    11.19
+   ],
+   [
+    "cracks.",
+    11.276,
+    11.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s270_004": {
+  "start": 12.075,
+  "end": 15.585,
+  "onsets": [],
+  "text": "By dinner, his hand is swollen, and that knuckle looks sunk in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    12.101,
+    12.251
+   ],
+   [
+    "dinner,",
+    12.301,
+    12.601
+   ],
+   [
+    "his",
+    12.676,
+    12.801
+   ],
+   [
+    "hand",
+    12.851,
+    13.101
+   ],
+   [
+    "is",
+    13.126,
+    13.176
+   ],
+   [
+    "swollen,",
+    13.251,
+    13.726
+   ],
+   [
+    "and",
+    13.776,
+    13.851
+   ],
+   [
+    "that",
+    13.876,
+    14.026
+   ],
+   [
+    "knuckle",
+    14.101,
+    14.376
+   ],
+   [
+    "looks",
+    14.426,
+    14.626
+   ],
+   [
+    "sunk",
+    14.701,
+    14.976
+   ],
+   [
+    "in.",
+    15.026,
+    15.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s270_005": {
+  "start": 15.585,
+  "end": 17.865,
+  "onsets": [],
+  "text": "His mom drives him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    15.866,
+    16.016
+   ],
+   [
+    "mom",
+    16.091,
+    16.441
+   ],
+   [
+    "drives",
+    16.491,
+    16.866
+   ],
+   [
+    "him",
+    16.891,
+    17.041
+   ],
+   [
+    "to",
+    17.091,
+    17.141
+   ],
+   [
+    "the",
+    17.166,
+    17.266
+   ],
+   [
+    "ER.",
+    17.341,
+    17.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s270_006": {
+  "start": 17.865,
+  "end": 20.815,
+  "onsets": [],
+  "text": "An X-ray shows the bone is broken and bent.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    18.141,
+    18.241
+   ],
+   [
+    "X-ray",
+    18.316,
+    18.816
+   ],
+   [
+    "shows",
+    18.891,
+    19.141
+   ],
+   [
+    "the",
+    19.191,
+    19.241
+   ],
+   [
+    "bone",
+    19.316,
+    19.641
+   ],
+   [
+    "is",
+    19.666,
+    19.766
+   ],
+   [
+    "broken",
+    19.841,
+    20.266
+   ],
+   [
+    "and",
+    20.316,
+    20.391
+   ],
+   [
+    "bent.",
+    20.466,
+    20.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s270_007": {
+  "start": 20.815,
+  "end": 23.975,
+  "onsets": [],
+  "text": "Surgeons put in metal pins to hold it straight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Surgeons",
+    21.241,
+    21.68
+   ],
+   [
+    "put",
+    21.741,
+    21.841
+   ],
+   [
+    "in",
+    21.891,
+    21.991
+   ],
+   [
+    "metal",
+    22.041,
+    22.31
+   ],
+   [
+    "pins",
+    22.391,
+    22.71
+   ],
+   [
+    "to",
+    22.766,
+    22.841
+   ],
+   [
+    "hold",
+    22.891,
+    23.116
+   ],
+   [
+    "it",
+    23.141,
+    23.241
+   ],
+   [
+    "straight.",
+    23.316,
+    23.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s270_008": {
+  "start": 23.975,
+  "end": 28.91,
+  "onsets": [],
+  "text": "Back at school, his teacher says sorry. She typed his grade in wrong. He got a B.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    24.016,
+    24.216
+   ],
+   [
+    "at",
+    24.241,
+    24.291
+   ],
+   [
+    "school,",
+    24.341,
+    24.691
+   ],
+   [
+    "his",
+    24.741,
+    24.86
+   ],
+   [
+    "teacher",
+    24.916,
+    25.241
+   ],
+   [
+    "says",
+    25.316,
+    25.491
+   ],
+   [
+    "sorry.",
+    25.566,
+    25.94
+   ],
+   [
+    "She",
+    26.291,
+    26.366
+   ],
+   [
+    "typed",
+    26.416,
+    26.691
+   ],
+   [
+    "his",
+    26.716,
+    26.841
+   ],
+   [
+    "grade",
+    26.916,
+    27.216
+   ],
+   [
+    "in",
+    27.266,
+    27.366
+   ],
+   [
+    "wrong.",
+    27.416,
+    27.79
+   ],
+   [
+    "He",
+    28.091,
+    28.166
+   ],
+   [
+    "got",
+    28.216,
+    28.366
+   ],
+   [
+    "a",
+    28.391,
+    28.416
+   ],
+   [
+    "B.",
+    28.491,
+    28.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
