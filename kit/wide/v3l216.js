@@ -25,7 +25,7 @@ ACTIONS.jaw216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), at = o.at ?
 // W1g: bored in class, nodding off (the head sinks, then jerks back up), the torso slumps with it
 ACTIONS.bored216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), c = ((t + 0.3) * 1.25) % 1, nod = c < 0.72 ? ss(c / 0.72) : 1 - ss((c - 0.72) / 0.28); P.head += 0.32 * nod; P.lean += 0.08 * nod; P.ex = 'tired'; P.mouth = 0; return P; };
 // W1g: the next day, sitting up, rubbing his sore jaw (the hand stays on the jaw, below the eyes)
-ACTIONS.rub216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o); P.head += 0.08 * sin(t * 3.2); const S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), T = [S[0] + 14 + 8 * sin(t * 8), S[1] - 16 + 6 * cos(t * 8)];
+ACTIONS.rub216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o); P.head += 0.08 * sin(t * 3.2); const S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), T = [S[0] + 28 + 6 * sin(t * 8), S[1] - 12 + 5 * cos(t * 8)];   // the clamp's mouth point (S+[30,-18]) moved down onto the jaw: no ELBOW fold
   reach(P, 'F', [lerp(S[0] + 26, T[0], k), lerp(S[1] + 62, T[1], k)], 1.5); P.hF = 'palm'; P.ex = 'worried'; P.mouth = 0; return P; };
 // the ending: the next day, a hand clamps over his mouth, eyes wide (the hand sits on the mouth, below the eyes)
 ACTIONS.clamp216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), k = ss((t - (o.at ?? 0.05)) / 0.18); P.lean += 0.05 * k * sin(t * 15); const S = shoulderOf(P);   // W1g: he shakes (mm-mm) behind his hand P.mouth = 0.95 * (1 - k); P.ex = 'shocked'; P.head += 0.05 * k;
