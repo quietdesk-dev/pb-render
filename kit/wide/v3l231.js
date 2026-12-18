@@ -46,6 +46,9 @@ ACTIONS.pat231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, da
 ACTIONS.push231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k1 = ss((t - (o.reach ?? 0.6)) / 0.35), k2 = ss((t - (o.push ?? 1.2)) / 0.45), T = o.tgt || [S[0] + 40, S[1] + 50];
   reach(P, 'F', [lerp(S[0] + 24, T[0], k1) + 22 * k2, lerp(S[1] + 56, T[1], k1)], 0.6); P.hF = 'open'; lowB(P);
   P.head = -0.06 * k1 + 0.06 * sin(t * 2.5); P.lean -= 0.03 * k2; P.ex = t < (o.push ?? 1.2) ? 'scared' : 'determined'; P.mouth = 0.1; return P; };
+// the diner: he stares at the burger, scared; on o.at both palms come up at chest height (no thanks) and the head shakes
+ACTIONS.no231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.8)) / 0.35); reach(P, 'F', [lerp(S[0] + 24, S[0] + 36, k), lerp(S[1] + 56, S[1] + 24, k)], 0.5); reach(P, 'B', [lerp(S[0] + 14, S[0] + 24, k), lerp(S[1] + 56, S[1] + 26, k)], 0.5);
+  P.hF = k > 0.5 ? 'open' : 'fist'; P.hB = P.hF; P.head = 0.05 + 0.1 * k * sin(t * 10); P.lean -= 0.04 * k; P.ex = 'scared'; P.mouth = 0.15; return P; };
 // the party: she carries the nugget cake in both hands at belly height (the cake top stays under her chin)
 ACTIONS.carry231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 2.5 * sin(t * 4); reach(P, 'F', [S[0] + 30, S[1] + 52 + b], 0.4); reach(P, 'B', [S[0] + 12, S[1] + 54 + b], 0.4);
   P.hF = 'fist'; P.hB = 'fist'; P.head = 0.05 * sin(t * 3); P.lean += 0.03 * sin(t * 4); P.ex = 'happy'; P.mouth = 0.35 + 0.15 * max(0, sin(t * 6)); return P; };
@@ -148,13 +151,12 @@ export default function spec() {
   X.whip(tMade, { zoom: 0.16 });
   X.board(B.meatBoard, tMade, tL8, { label: '15 board: tick -> no red meat', bg: '#7FD0F0', cam: X.KC(tMade, [[tMade, 540, 960, 1.0], [tL8, 540, 990, 1.06]], false) });
   // ---------- V16 the diner: a burger plate slides in, he eyes it, then pushes it away (diner_a) ----------
-  const DN = 'diner_a', tbD = pt(DN, 'tableTop')[1], t16 = tL8 - 0.2, pN = X.place(DN, 'head', 'h231', 'push231', {}, 0.25, 1), kD = pN.r / 9;
-  const P16 = { reach: tBurger8 - t16, push: tAgain - 0.25 - t16 }, zN = X.headZ(pN, 400), hT = X.jointAt(pN, 'push231', P16.reach + 0.5, P16, 'CF'), kP = (t) => ss((t - (tAgain - 0.25)) / 0.45);
-  const slide = (t) => ss((t - tL8) / 0.5), plY = hT[1] + 0.1 * pN.r, plateX = (t) => hT[0] + pN.f * (0.55 * pN.r + lerp(3.0 * pN.r, 0, slide(t)) + 22 * pN.sc * kP(t));
+  const DN = 'diner_a', tbD = pt(DN, 'tableTop')[1], t16 = tL8 - 0.2, pN = X.place(DN, 'head', 'h231', 'no231', {}, 0.25, 1), kD = pN.r / 9;
+  const P16 = { at: tBurger8 - t16 }, zN = X.headZ(pN, 400), slide = (t) => ss((t - tL8) / 0.5), plY = tbD, plateX = (t) => pN.hx + pN.f * pN.r * lerp(4.2, 1.25, slide(t));
   const dinerPlate = (g, tl, v, t) => { g.save(); g.translate(plateX(t), plY - 3.4 * kD); g.scale(kD, kD); B.dinerPlate(g); g.restore(); };
   X.whip(tL8, { dx: 150 });
-  X.shot(DN, tL8, tL9, { label: '16 now: he pushes the burger away', cam: X.KC(tL8, [[tL8, pN.hx + 1.0 * pN.r * pN.f, pN.hy + 1.2 * pN.r, zN * 0.92], [tL9, pN.hx + 1.1 * pN.r * pN.f, pN.hy + 1.2 * pN.r, zN * 0.97]]),
-    people: [X.who('me', pN, [[t16, 'push231', P16]], { clipBelow: tbD })], fore: [layer(DN, 'mid'), dinerPlate] });
+  X.shot(DN, tL8, tL9, { label: '16 now: a burger slides in, he says no (palms out)', cam: X.KC(tL8, [[tL8, pN.hx + 1.0 * pN.r * pN.f, pN.hy + 1.2 * pN.r, zN * 0.92], [tL9, pN.hx + 1.1 * pN.r * pN.f, pN.hy + 1.2 * pN.r, zN * 0.97]]),
+    people: [X.who('me', pN, [[t16, 'no231', P16]], { clipBelow: tbD })], fore: [layer(DN, 'mid'), dinerPlate] });
   X.key(tL8 + 0.5, tL9, 'plate', (t) => [plateX(t) - 11 * kD, plY - 6 * kD, plateX(t) + 11 * kD, plY]);
   // ---------- V17 for his birthday, a friend carries in the cake (living_b_party, behind the couch) ----------
   const LB = 'living_b_party', t17 = tL9 - 0.3, fr17 = standOn(X, LB, 'behind', 'girlE', 'carry231', {}, 1), z17 = X.headZ(fr17, 380), hip17 = X.jointAt(fr17, 'carry231', 0, {}, 'H')[1] + 0.3 * fr17.r;
