@@ -43,7 +43,7 @@ export default function spec() {
   const J = (p, act, o, t0, name) => (t) => X.jointAt(p, act, t - t0, o, name);
   const loc = (p, q) => [(q[0] - p.x) / (p.sc * p.f), (q[1] - p.y) / p.sc];
   // ---- word times (cloud take, exact) ----
-  const tStop = w(1, 'stopped') - 0.05, tL2 = w(2, 'In') - 0.05 - 0.01, tWith = w(2, 'head') + 0.05, tSnor = w(3, 'snoring') - 0.05, tL4 = w(4, 'His') - 0.08;
+  const tStop = w(1, 'stopped') - 0.05, tL2 = w(2, 'In') - 0.05 - 0.01, tWith = w(2, 'over') + 0.1, tSnor = w(3, 'snoring') - 0.05, tL4 = w(4, 'His') - 0.08;
   const tAir = w(4, 'air') + 0.22, tGasp = w(5, 'gasps'), tChoke = w(5, 'chokes'), tAnd5 = w(5, 'and') - 0.05, tL6 = w(6, 'It') - 0.05 - 0.21, tAnd6 = w(6, 'and') - 0.05;
   const tL7 = w(7, 'In') - 0.05 - 0.14, tFalls = w(7, 'falls'), tL8 = w(8, 'A') - 0.05 - 0.37, tBre8 = w(8, 'breathing') - 0.05, tL9 = w(9, 'Now') - 0.05 - 0.38, tSo = w(9, 'so') - 0.1;
   const tCheck = w(9, 'checking') - 0.05, tBre9 = w(9, 'breathing');
@@ -63,7 +63,7 @@ export default function spec() {
   const pillowTop = (p, act, o, t0) => (g, n1, n2, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh; g.save(); g.translate(h[0] - 0.05 * r, h[1] - 0.88 * r); g.rotate(-0.1);
     g.beginPath(); g.moveTo(-1.75 * r, 0.55 * r); g.quadraticCurveTo(-1.9 * r, -0.55 * r, -0.9 * r, -0.62 * r); g.quadraticCurveTo(0, -0.75 * r, 0.9 * r, -0.62 * r); g.quadraticCurveTo(1.9 * r, -0.55 * r, 1.75 * r, 0.55 * r); g.quadraticCurveTo(1.2 * r, 0.12 * r, 0, 0.36 * r); g.quadraticCurveTo(-1.2 * r, 0.12 * r, -1.75 * r, 0.55 * r); g.closePath(); g.fillStyle = '#F4F0FF'; g.fill(); g.lineWidth = 0.09 * r; g.strokeStyle = INK; g.stroke(); g.fillStyle = 'rgba(150,140,230,0.35)'; g.fillRect(-1.1 * r, -0.2 * r, 2.2 * r, 0.14 * r); g.restore(); };
   X.whip(tL2, { dx: 150 });
-  X.shot(BD, tL2, tWith, { label: '3 the roommate, a pillow clamped on his head', cam: X.KC(tL2, [[tL2, p3.hx + 0.5 * p3.r, p3.hy + 0.6 * p3.r, z3 * 0.95], [tL2 + 1.25, p3.hx + 0.5 * p3.r, p3.hy + 0.6 * p3.r, z3 * 0.98], [tL2 + 1.5, p3.hx + 0.3 * p3.r, p3.hy + 0.45 * p3.r, z3 * 1.15], [tWith, p3.hx + 0.3 * p3.r, p3.hy + 0.42 * p3.r, z3 * 1.18]]),
+  X.shot(BD, tL2, tWith, { label: '3 the roommate, a pillow clamped on his head', cam: X.KC(tL2, [[tL2, p3.hx + 0.5 * p3.r, p3.hy + 0.6 * p3.r, z3 * 0.95], [tL2 + 1.1, p3.hx + 0.5 * p3.r, p3.hy + 0.6 * p3.r, z3 * 0.98], [tL2 + 1.35, p3.hx + 0.3 * p3.r, p3.hy + 0.45 * p3.r, z3 * 1.15], [tWith, p3.hx + 0.3 * p3.r, p3.hy + 0.42 * p3.r, z3 * 1.18]]),
     people: [{ ...X.who('rm', p3, [[tL2 - 0.5, 'cover236', {}]], { clipBelow: p3.hy + p3.r * 0.95 }), front: true }],
     fore: [layer(BD, 'blanket'), (g, tl, v, t) => { glow(g, p3.hx + 2 * p3.r, p3.hy - p3.r, 3 * p3.r, 'rgba(255,190,120,0.55)', 0.4); B.waves(g, p3.hx + 3.2 * p3.r, p3.hy - 0.6 * p3.r, PI + 0.2, 0.9, t, p3.rh / 90); }] });
   X.tops(tL2, tWith, [pillowTop(p3, 'cover236', {}, tL2 - 0.5)]);
