@@ -39,9 +39,13 @@ ACTIONS.couch261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
 ACTIONS.chomp261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), gp = o.gap ?? 1.0, ph = (((t - (o.at ?? 0.3)) % gp) + gp) % gp / gp, near = ss(1 - abs(ph - 0.35) / 0.3), M0 = mouthOf(P), S = shoulderOf(P);
   P.head = 0.06 + 0.12 * near; P.lean += 0.04 * near; holdAt(P, 'F', 'bacon261', [lerp(M0[0] + 22, M0[0] + 13, near), lerp(M0[1] + 12, M0[1] + 4, near)], 0); P.grips.push({ side: 'F', name: 'bacon261' });
   reach(P, 'B', [S[0] + 14, S[1] + 60], 0.2); P.mouth = 0.7 * ss((near - 0.4) / 0.4) * (ph < 0.35 ? 1 : 0); P.chew = ph > 0.4 ? 1 : 0; P.chewT = t; P.ex = 'happy'; return P; };
+// cramp261: seated on the toilet lid, both hands pressed on the belly, hunched forward in pain, rocking
+ACTIONS.cramp261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss(t / 0.3), rk = sin(t * 2 * PI * 0.9);
+  P.lean += (0.16 + 0.05 * rk) * k; P.head += (0.12 + 0.04 * rk) * k; reach(P, 'F', [S[0] + 24, S[1] + 48], 0.5); reach(P, 'B', [S[0] + 16, S[1] + 52], 0.5); P.hF = P.hB = 'palm';
+  P.ex = 'pain'; P.mouth = 0.25 + 0.1 * max(0, rk); return P; };
 // present261: the friend behind the couch holds the salad bowl out in front with both hands, beaming, a small bounce
 ACTIONS.present261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 3 * sin(t * 6) * (1 - ss((t - 0.8) / 0.4));
-  reach(P, 'F', [S[0] + 44, S[1] - 6 + b], 0.6); reach(P, 'B', [S[0] + 36, S[1] - 2 + b], 0.6); P.hF = P.hB = 'grip'; P.ex = 'happy'; P.mouth = 0.3; P.lean += 0.05; return P; };
+  reach(P, 'F', [S[0] + 36, S[1] - 6 + b], 0.6); reach(P, 'B', [S[0] + 28, S[1] - 2 + b], 0.6); P.hF = P.hB = 'grip'; P.ex = 'happy'; P.mouth = 0.3; P.lean += 0.05; return P; };
 // stare261: on the couch, a dead stare at the salad, a slow blink + a twitch
 ACTIONS.stare261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 56], 0.3); reach(P, 'B', [S[0] + 16, S[1] + 60], 0.3);
   P.head = 0.02 * sin(t * 13) * ss((t - 0.9) / 0.1); P.ex = t > 0.35 ? 'shocked' : 'neutral'; P.mouth = t > 0.35 ? 0.12 : 0.05; return P; };
@@ -94,10 +98,10 @@ export default function spec() {
   X.shot(BM, c6, c7, { label: '7 days later cramps double him over (sink)', cam: X.KC(c6, [[c6, p7.hx - 0.2 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97], [c7, p7.hx - 0.1 * p7.r, p7.hy + 1.55 * p7.r, z7 * 1.04]]),
     people: [X.who('me', p7, [[c6, 'bellyClutch', O7]])], fore: [layer(BM, 'vanity')] });
   // ---------- V8 "and he can't leave the bathroom." (bath_s): hunched on the closed toilet lid, clutching his belly, rocking ----------
-  const BS = 'bath_s', O8 = { at: 0.15, rock: 1 }, q8 = seated(BS, 'loHip', 'hero', 'bellyClutch', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 340);
+  const BS = 'bath_s', O8 = {}, q8 = seated(BS, 'loHip', 'hero', 'cramp261', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 340);
   X.whip(c7, { dx: 150 });
   X.shot(BS, c7, c8, { label: "8 he can't leave the bathroom (toilet lid)", cam: X.KC(c7, [[c7, p8.hx - 0.4 * p8.r, p8.hy + 2.0 * p8.r, z8 * 0.97], [c8, p8.hx - 0.4 * p8.r, p8.hy + 1.95 * p8.r, z8 * 1.04]]),
-    people: [X.who('me', p8, [[c7, 'bellyClutch', q8.o]])] });
+    people: [X.who('me', p8, [[c7 - 0.2, 'cramp261', q8.o]])] });
   // ---------- V9 [board] "Inside his gut, the germs make a poison that" ----------
   X.whip(c8, { zoom: 0.16 });
   X.board(B.gutBoard, c8, c9, { label: '9 board: the germs make a poison that leaks into the blood', bg: '#A83A52', cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 1040, 1.08]], false) });
