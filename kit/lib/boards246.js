@@ -119,8 +119,8 @@ export function shakeDraw(g) {   // a pink milkshake in a clear cup: whipped cre
   g.fillStyle = '#E0202E'; g.beginPath(); g.arc(-0.6, -7.6, 1.1, 0, 7); g.fill(); g.lineWidth = 0.3; g.strokeStyle = INK; g.stroke(); }
 // Zzz letters rising beside a sleeper's head (plate px; s = scale)
 export function zzz(g, x, y, s, u) { for (let i = 0; i < 3; i++) { const ph = fr(u * 0.6 + i / 3), a = ss(ph / 0.2) * (1 - ss((ph - 0.7) / 0.3)); if (a <= 0) continue;
-    g.save(); g.globalAlpha = a; g.translate(x + 40 * s * ph + 18 * s * sin(u * 2 + i), y - 120 * s * ph); g.font = `900 ${(34 + 18 * i) * s}px sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.lineWidth = 8 * s; g.strokeStyle = INK; g.strokeText('Z', 0, 0); g.fillStyle = '#FFFFFF'; g.fillText('Z', 0, 0); g.restore(); } }
+    g.save(); g.globalAlpha = a; g.translate(x + 40 * s * ph + 18 * s * sin(u * 2 + i), y - 120 * s * ph); const h = (34 + 18 * i) * s;
+    g.fillStyle = INK; g.beginPath(); g.roundRect(-0.55 * h, -0.55 * h, 1.1 * h, 1.1 * h, 0.3 * h); g.fill(); fitText(g, 'Z', 0, 0, 0.8 * h, 0.8 * h, { col: '#FFFFFF' }); g.restore(); } }
 // a red swelling at his left side (plate px), grows with k, throbs
 export function swellGlow(g, x, y, r, u, k = 1) { const th = 0.5 + 0.5 * sin(u * 8); glow(g, x, y, r * (1.2 + 0.8 * k + 0.2 * th), 'rgba(255,30,50,0.95)', (0.3 + 0.35 * k) * (0.8 + 0.2 * th));
   g.strokeStyle = `rgba(255,255,255,${0.5 * k})`; g.lineWidth = 4; for (let i = 0; i < 3; i++) { const a = -0.6 + i * 0.6; g.beginPath(); g.arc(x, y, r * (1.0 + 0.5 * k) + 6 * th, a - 0.2, a + 0.2); g.stroke(); } }

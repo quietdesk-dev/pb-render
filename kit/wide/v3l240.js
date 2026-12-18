@@ -76,13 +76,13 @@ export default function spec() {
   X.whip(c4, { zoom: 0.16 });
   X.board(B.noseBoard, c4, c5, { label: '5 board: the nail scrapes the tiny vessels', bg: '#F7A7B0', o: { mode: 'scrape', tearAt: w(3, 'vessels') - c4 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 990, 1.07]], false) });
   // ---------- V6 "front of his nose.": the kitchen island in the morning, he touches under his nose; a drip runs ----------
-  const KI = 'kitchen2_i', o6 = { m: 'catch', at: 0.15 }, p6 = X.place(KI, [-1.5, 1.45, -1.62], 'hero', 'nose240', o6, 0.25, 1), z6 = X.headZ(p6, 400), clipI = pt(KI, 'islandBack')[1] - 4;
+  const KI = 'kitchen2_i', o6 = { m: 'pinch', at: 0.15 }, p6 = X.place(KI, [-1.5, 1.45, -1.62], 'hero', 'nose240', o6, 0.25, 1), z6 = X.headZ(p6, 400), clipI = pt(KI, 'islandBack')[1] - 4;
   X.whip(c5, { dx: 150 });
   X.shot(KI, c5, c6, { label: '6 a drip from the front of his nose (kitchen)', cam: X.KC(c5, [[c5, p6.hx - 0.6 * p6.r, p6.hy + 1.5 * p6.r, z6 * 0.97], [c6, p6.hx - 0.6 * p6.r, p6.hy + 1.45 * p6.r, z6 * 1.05]]),
     people: [{ ...X.who('me', p6, [[c5, 'nose240', o6]], { clipBelow: clipI }), yaw: YW }], fore: [layer(KI, 'island')] });
   X.tops(c5, c6, [dripAt(p6, 'nose240', o6, c5, YW, (t) => ss((t - c5 - 0.1) / 0.7))]);
   // ---------- V7 "In math class, blood starts": class_b (3/4 right) at his desk, the hand comes up under his nose, a drip ----------
-  const CB = 'class_b', o7 = { m: 'catch', at: w(4, 'blood') - c6 - 0.3, seated: 1, shockAt: w(4, 'blood') - c6 }, p7 = X.place(CB, desk(CB, 'head', 2240), 'hero', 'nose240', o7, 0.25, 1), z7 = X.headZ(p7, 370); sit(CB, { p: p7, act: 'nose240', o: o7 });
+  const CB = 'class_b', o7 = { m: 'pinch', at: w(4, 'blood') - c6 - 0.3, seated: 1, shockAt: w(4, 'blood') - c6 }, p7 = X.place(CB, desk(CB, 'head', 2240), 'hero', 'nose240', o7, 0.25, 1), z7 = X.headZ(p7, 370); sit(CB, { p: p7, act: 'nose240', o: o7 });
   X.whip(c6, { dx: -150 });
   X.shot(CB, c6, c7, { label: '7 in math class, blood starts', cam: X.KC(c6, [[c6, p7.hx + 0.2 * p7.r, p7.hy + 140 / z7, z7 * 0.97], [c7, p7.hx + 0.2 * p7.r, p7.hy + 140 / (z7 * 1.05), z7 * 1.05]]),
     people: [{ ...X.who('me', p7, [[c6, 'nose240', o7]], { clipBelow: 2240 + 30 }), yaw: YW }], fore: [layer(CB, 'mid')] });
