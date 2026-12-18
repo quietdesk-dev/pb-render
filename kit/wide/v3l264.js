@@ -57,7 +57,7 @@ ACTIONS.sip264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthO
   P.head = 0.06 * near; P.ex = near > 0.6 ? 'worried' : 'neutral'; P.mouth = 0.25 * near; return P; };
 // raise264 {at}: behind the island, about to tell a joke (grin, mouth open); at o.at the hand shoots straight UP like in class (open palm), eager bounce
 ACTIONS.raise264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.5)) / 0.18), b = 3 * sin(t * 8) * k;
-  reach(P, 'B', [lerp(S[0] + 16, S[0] + 30, k), lerp(S[1] + 56, S[1] - 84 + b, k)], lerp(0.2, PI - 0.15, k)); P.hB = 'open'; reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
+  reach(P, 'B', [lerp(S[0] + 16, S[0] + 24, k), lerp(S[1] + 56, S[1] - 60 + b, k)], lerp(0.2, PI - 0.15, k), false); P.hB = 'open'; reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
   P.head = -0.03 + 0.02 * sin(t * 4); P.ex = 'happy'; P.mouth = k > 0.5 ? 0.15 : 0.3 + 0.2 * abs(sin(t * 9)); return P; };
 // stare264: a flat stare toward the dad, a slow blink, the spoon down
 ACTIONS.stare264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 52], 0.3); lowB(P);
@@ -175,7 +175,7 @@ export default function spec() {
   X.shot(KI, tGag, c17, { label: '17 gag: now his dad raises his hand like in class', cam: X.KC(tGag, [[tGag, dK.hx + 0.35 * dK.r, dK.hy + 0.5 * dK.r, zK * 0.97], [c17, dK.hx + 0.35 * dK.r, dK.hy + 0.45 * dK.r, zK * 1.04]]),
     people: [X.who('dad', dK, [[tGag, 'raise264', RA]], { clipBelow: clipK })], fore: [layer(KI, 'island')] });
   // ---------- V18 "before telling a joke at dinner." (kitchen2_i two-shot, the hero bigger): the dad waits, hand up; the hero stares flat, soup in front ----------
-  const hK = X.place(KI, [dK.hx - 2.7 * dK.r, clipK - 3.15 * dK.r, ppK], 'hero', 'stare264', {}, 0.265, 1), RA2 = { at: -1 };
+  const hK = X.place(KI, [dK.hx - 3.3 * dK.r, clipK - 3.15 * dK.r, ppK], 'hero', 'stare264', {}, 0.265, 1), RA2 = { at: -1 };
   const L18 = hK.hx - 1.6 * hK.r, R18 = dK.hx + 1.6 * dK.r, z18 = min(X.headZ(hK, 360), 1000 / (R18 - L18)), cx18 = (L18 + R18) / 2, cy18 = (hK.hy + dK.hy) / 2 + 0.55 * hK.r;
   X.whip(c17, { dx: -120 });
   X.shot(KI, c17, END, { label: '18 gag: before telling a joke at dinner (two-shot)', cam: X.KC(c17, [[c17, cx18, cy18, z18 * 0.98], [END, cx18, cy18 - 6, z18 * 1.04]]),
