@@ -62,8 +62,8 @@ export default function spec() {
   const KB = 'kitchen_b', tbK = pt(KB, 'table')[1], p0 = X.place(KB, 'seatHip', 'hero', 'calmWatch', { seated: 1 }, 0.25, 1, { by: 'hip' }), O1 = { at: tPun, ty: rigY(p0, tbK - 0.3 * p0.r) };
   const q1 = seated(KB, 'seatHip', 'hero', 'slam270', O1, 1), p1 = q1.p, z1 = X.headZ(p1, 420), H1 = X.jointAt(p1, 'slam270', tPun + 0.02, q1.o, 'CF'), jmp = (t, at) => max(0, sin(cl((t - at) / 0.32) * PI));
   X.shot(KB, 0, c1, { label: '1 he punches the kitchen table (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.7 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97], [c1, p1.hx + 0.7 * p1.r, p1.hy + 1.4 * p1.r, z1 * 1.06]]),
-    people: [{ ...X.who('me', p1, [[0, 'slam270', q1.o]]), yaw: 0.3 }], fore: [layer(KB, 'mid'), (g, tl, v, t) => { B.plateSet(g, H1[0] + 1.3 * p1.r, tbK - 0.05 * p1.r, p1.r / 190, jmp(t, tPun)); B.laptopBack(g, p1.hx - 1.5 * p1.r, tbK - 0.05 * p1.r, 1.2 * p1.r, t, 0.15 * p1.r * jmp(t, tPun)); }] });
-  X.tops(0, c1, [(g, a, b, t) => { const k = ss((t - tPun) / 0.06) * (1 - ss((t - tPun - 0.3) / 0.3)); if (k > 0) glow(g, H1[0], H1[1], 1.1 * p1.r, 'rgba(255,230,120,0.95)', 0.7 * k); }]);
+    people: [{ ...X.who('me', p1, [[0, 'slam270', q1.o]]), yaw: 0.3 }], fore: [layer(KB, 'mid'), (g, tl, v, t) => { B.plateSet(g, H1[0] + 0.8 * p1.r, tbK - 0.05 * p1.r, p1.r / 190, jmp(t, tPun)); B.laptopBack(g, p1.hx - 1.0 * p1.r, tbK - 0.05 * p1.r, 1.2 * p1.r, t, 0.15 * p1.r * jmp(t, tPun)); }] });
+  X.tops(0, c1, [(g, a, b, t) => { const E = X.jointAt(p1, 'slam270', t, q1.o, 'EF'), H = X.jointAt(p1, 'slam270', t, q1.o, 'CF'); forearm(g, E, H, p1.r, HE.skin); fist(g, H[0], H[1], p1.r * 1.25, HE.skin); }, (g, a, b, t) => { const k = ss((t - tPun) / 0.06) * (1 - ss((t - tPun - 0.3) / 0.3)); if (k > 0) glow(g, H1[0], H1[1], 1.1 * p1.r, 'rgba(255,230,120,0.95)', 0.7 * k); }]);
   X.shake(tPun + 0.02, 20, 0.3);
   // ---------- V2 "he broke his hand. Here's why." (clinic_c flash-forward): standing, the lime splint held up, sorry face ----------
   const CC = 'clinic_c', p2 = X.place(CC, [900, 1330, ppm(CC, 'docHead')], 'hero', 'castUp270', {}, 0.25, 1), z2 = X.headZ(p2, 420);
@@ -76,7 +76,7 @@ export default function spec() {
   const q3 = seated(KW, 'seatHip', 'hero', 'type270', O3, 1), p3 = q3.p, z3 = X.headZ(p3, 340);
   X.whip(c2, { dx: -150 });
   X.shot(KW, c2, c3, { label: '3 at the kitchen table he checks his grade (laptop)', cam: X.KC(c2, [[c2, p3.hx + 0.2 * p3.r, p3.hy + 1.6 * p3.r, z3 * 0.97], [c3, p3.hx + 0.2 * p3.r, p3.hy + 1.5 * p3.r, z3 * 1.06]]),
-    people: [{ ...X.who('me', p3, [[c2, 'type270', q3.o]]), yaw: 0.2 }], fore: [layer(KW, 'mid'), (g, tl, v, t) => B.laptopBack(g, p3.hx + 0.35 * p3.r, tbW - 0.1 * p3.r, 1.3 * p3.r, t)] });
+    people: [{ ...X.who('me', p3, [[c2, 'type270', q3.o]]), yaw: 0.2 }], fore: [layer(KW, 'mid'), (g, tl, v, t) => B.laptopBack(g, p3.hx + 0.35 * p3.r, tbW - 0.1 * p3.r, 1.6 * p3.r, t)] });
   X.key(c2, c3, 'laptop', () => [p3.hx - 0.4 * p3.r, tbW - 1.05 * p3.r, p3.hx + 1.1 * p3.r, tbW]);
   // ---------- V4 [board] "and sees a big F." (the laptop screen: the page loads, a red F stamps in on 'F') ----------
   X.whip(c3, { zoom: 0.16 });
@@ -85,7 +85,7 @@ export default function spec() {
   const zI = z1 * 1.9, F5 = [H1[0], tbK - 0.3 * p1.r], E5 = [F5[0] - 1.0 * p1.r, F5[1] - 3.4 * p1.r], fistAt = (t) => { const k = ss((t - tSlam + 0.16) / 0.16), up = [F5[0] - 0.3 * p1.r, F5[1] - 1.7 * p1.r]; return [lerp(up[0], F5[0], k), lerp(up[1], F5[1], k)]; };
   X.whip(c4, { dx: 150 });
   X.shot(KB, c4, c5, { label: '5 his fist slams down (table insert)', cam: X.KC(c4, [[c4, F5[0] + 0.4 * p1.r, F5[1] - 0.6 * p1.r, zI * 0.96], [c5, F5[0] + 0.4 * p1.r, F5[1] - 0.5 * p1.r, zI * 1.04]]), people: [],
-    fore: [layer(KB, 'mid'), (g, tl, v, t) => { const j = jmp(t, tSlam); B.plateSet(g, F5[0] + 1.3 * p1.r, tbK - 0.05 * p1.r, p1.r / 190, j); const H = fistAt(t); forearm(g, E5, H, p1.r * 1.6, HE.skin); fist(g, H[0], H[1], p1.r * 1.6, HE.skin);
+    fore: [layer(KB, 'mid'), (g, tl, v, t) => { const j = jmp(t, tSlam); B.plateSet(g, F5[0] + 1.3 * p1.r, tbK - 0.05 * p1.r, p1.r / 190, j); const H = fistAt(t); forearm(g, E5, H, p1.r * 1.25, HE.skin); fist(g, H[0], H[1], p1.r * 1.8, HE.skin);
       const k = ss((t - tSlam) / 0.05) * (1 - ss((t - tSlam - 0.3) / 0.3)); if (k > 0) glow(g, F5[0], F5[1], 1.0 * p1.r, 'rgba(255,230,120,0.95)', 0.7 * k); }] });
   X.key(c4, c5, 'fist', (t) => { const H = fistAt(t ?? c4), s = 0.4 * p1.r; return [H[0] - s, H[1] - s, H[0] + s, H[1] + s]; });
   X.shake(tSlam + 0.01, 22, 0.35);
@@ -139,11 +139,11 @@ export default function spec() {
   // ---------- V16 "He got a B." (class_orb, a slow turn round him at his desk): he holds up the paper, a big red B; the splint on the desk; his jaw drops ----------
   const CO = 'class_orb', desk = (ang) => { const m = ppm(ang, 'head'); return [pt(ang, 'head')[0], pt(ang, 'deskTop')[1] - 0.4 * m, m]; };
   const OR16 = X.orbit(CO, c15, END, { yaw0: 0.15, u: (x) => 0.35 + 0.3 * ss(x) }), o16 = { seated: 1, at: tB - c15 - 0.1 }, p16 = X.place(CO, desk(CO), 'hero', 'gotB270', o16, 0.25, 1), z16 = X.headZ(p16, 430); sit(CO, { p: p16, act: 'gotB270', o: o16 });
-  const pap = (t) => { const h = X.jointAt(p16, 'gotB270', t - c15, o16, 'CB'), r = p16.r; return [h[0] + 0.25 * r, h[1] - 0.62 * r]; };
+  const pap = (t) => { const h = X.jointAt(p16, 'gotB270', t - c15, o16, 'CB'), r = p16.r; return [h[0] + 0.42 * r, h[1] - 0.6 * r, h]; };
   X.whip(c15, { dx: 150 });
   X.shot(CO, c15, END, { label: '16 he got a B (the paper, the splint)', so: OR16.so, cam: X.KC(c15, [[c15, p16.hx + 0.5 * p16.r, p16.hy + 1.0 * p16.r, z16 * 0.98], [END, p16.hx + 0.5 * p16.r, p16.hy + 0.95 * p16.r, z16 * 1.04]]),
     people: [{ ...X.who('me', p16, [[c15, 'gotB270', o16]], { clipBelow: 2012 }), yawAt: OR16.yawAt }] });
-  X.tops(c15, END, [castOn(p16, 'gotB270', o16, c15), (g, a, b, t) => { const P = pap(t); B.gradePaper(g, P[0], P[1], 1.15 * p16.r, 0.06 * sin(t * 3), t, ss((t - tB + 0.05) / 0.3)); }]);
+  X.tops(c15, END, [castOn(p16, 'gotB270', o16, c15), (g, a, b, t) => { const P = pap(t); B.gradePaper(g, P[0], P[1], 1.15 * p16.r, 0.06 * sin(t * 3), t, ss((t - tB + 0.05) / 0.3)); fist(g, P[2][0], P[2][1], p16.r * 1.2, HE.skin); }]);
   X.key(c15, END, 'paper', (t) => { const P = pap(t ?? c15), r = p16.r; return [P[0] - 0.6 * r, P[1] - 0.75 * r, P[0] + 0.6 * r, P[1] + 0.75 * r]; });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));

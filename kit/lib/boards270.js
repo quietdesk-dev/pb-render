@@ -96,10 +96,11 @@ export function knuckBoard(g, u, o = {}) {
   const skin = o.skin || '#8A5A3A', sk = ss((u - (o.sink ?? 0.35)) / 0.5), tr = 4 * sin(u * 21), push = 1 + 0.06 * ss(u / 1.4);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#6A3AC8'], [1, '#3A2A8A']]); g.fillRect(0, 0, 1080, 1920); ell(g, 540, 1180, 520, 330, 0.08, '#F2C230', 10); glow(g, 540, 1150, 700, 'rgba(255,220,140,0.6)', 0.35);
   g.save(); g.translate(540 + tr, 960); g.scale(push, push); g.translate(-540, -960);
-  rr(g, 300, 1060, 480, 420, 120, skin, 12); g.fillStyle = skin; g.beginPath(); g.moveTo(250, 1000); g.lineTo(830, 1000); g.lineTo(820, 1200); g.lineTo(260, 1200); g.closePath(); g.fill();
-  const KX = [320, 450, 580, 720]; for (let i = 0; i < 4; i++) { const pk = i === 3, dy = pk ? 70 * sk : 0, rx = pk ? lerp(72, 60, sk) : 72; ell(g, KX[i], 860 + dy + 20, rx, 64 - (pk ? 24 * sk : 0), 0, skin, 10); }
-  g.fillStyle = skin; g.fillRect(250, 900, 580, 150); g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.moveTo(250, 900); g.lineTo(250, 1200); g.moveTo(830, 900); g.lineTo(830, 1200); g.stroke();
-  for (let i = 0; i < 4; i++) { const pk = i === 3; g.lineWidth = 6; g.strokeStyle = 'rgba(18,14,24,0.5)'; g.beginPath(); g.arc(KX[i], 905 + (pk ? 70 * sk : 0), 46, PI * 1.15, PI * 1.85); g.stroke(); }
+  rr(g, 360, 1040, 380, 900, 60, skin, 12);   // the wrist, off the bottom
+  const KX = [330, 460, 590, 720]; rr(g, 250, 760, 590, 300, 90, skin, 12);
+  for (let i = 0; i < 4; i++) { const pk = i === 3, dy = pk ? 60 * sk : 0; g.save(); if (pk) { g.translate(KX[i], 1000); g.rotate(0.12 * sk); g.translate(-KX[i], -1000); } rr(g, KX[i] - 64, 880 + dy, 128, 170 - 0.4 * dy, 48, skin, 10); g.restore(); }
+  rr(g, 280, 1010, 420, 110, 55, skin, 10); g.strokeStyle = 'rgba(18,14,24,0.5)'; g.lineWidth = 6; g.beginPath(); g.moveTo(600, 1040); g.lineTo(660, 1060); g.stroke();   // the thumb across the front
+  for (let i = 0; i < 4; i++) { const pk = i === 3, dy = pk ? 75 * sk : 0, rx = pk ? lerp(64, 56, sk) : 64, ry = pk ? lerp(44, 24, sk) : 44; ell(g, KX[i], 840 + dy, rx, ry, 0, skin, 10); g.save(); g.globalAlpha = 0.35 * (pk ? 1 - sk : 1); ell(g, KX[i] - 12, 828 + dy, 26, 12, -0.2, '#FFFFFF'); g.restore(); }
   g.save(); g.globalAlpha = 0.45 * ss(u / 0.4); ell(g, 700, 960, 190, 150, 0, '#FF4A3A'); g.restore();
   if (sk > 0) { g.save(); g.globalAlpha = sk; g.setLineDash([18, 16]); g.strokeStyle = '#FFFFFF'; g.lineWidth = 9; g.beginPath(); g.arc(720, 880, 72, PI * 1.05, PI * 1.95); g.stroke(); g.setLineDash([]); g.restore();
     g.save(); g.globalAlpha = sk; ln(g, [900, 640], [770, 820], 14, '#FFFFFF'); g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(760, 835); g.lineTo(800, 775); g.lineTo(820, 820); g.closePath(); g.fill(); g.restore(); }
