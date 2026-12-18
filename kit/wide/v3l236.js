@@ -166,7 +166,8 @@ export default function spec() {
   regPlate(CO, (g, tl, v, so, t) => { (SE[CO] || []).forEach((f) => f()); if (t >= tL7 && t < tL8) paper(g, t); });
   for (const a of [BT, BD, KE]) regPlate(a);
   // ---------- captions + sound ----------
-  X.caps({ em: ['snored', 'stopped', 'breathing.', 'roommate', 'pillow', 'stops.', 'throat', 'closes,', 'air', 'gasps,', 'chokes,', 'night,', 'never', 'remembers.', 'class', 'asleep', 'test.', 'hundreds', 'mask,', 'quiet', 'checking'], yAt: (t) => (t >= tCut1 - 0.01 && t < tL2 ? 330 : t >= tL8 - 0.05 && t < tBre8 + 0.05 ? 1720 : 1400)   // W2n (boss c): over the roommate (V2) the caption sits ABOVE his head });
+  // W2n (boss c): over the roommate (V2) the caption sits ABOVE his head (y 330)
+  X.caps({ em: ['snored', 'stopped', 'breathing.', 'roommate', 'pillow', 'stops.', 'throat', 'closes,', 'air', 'gasps,', 'chokes,', 'night,', 'never', 'remembers.', 'class', 'asleep', 'test.', 'hundreds', 'mask,', 'quiet', 'checking'], yAt: (t) => (t >= tCut1 - 0.01 && t < tL2 ? 330 : t >= tL8 - 0.05 && t < tBre8 + 0.05 ? 1720 : 1400) });
   X.sf(0.08, 'rattle', -16); X.sf(0.98, 'rattle', -16);   // W2j: no whoosh at the V1->V2 cut (it sits just before "Here's")
   X.sf(tWith + 0.2, 'rattle', -18); X.sf(tL4 - 0.1, 'whoosh', -12); X.sf(tGasp, 'gulp', -10); X.sf(tChoke, 'thump', -16); X.sf(tAnd5 + 0.3, 'rattle', -16);
   for (let i = 0; i < 3; i++) X.sf(tL6 + 0.1 + i * 0.35, 'tick', -16);
