@@ -1,0 +1,592 @@
+{
+ "s245_001": {
+  "start": 0.0,
+  "end": 3.805,
+  "onsets": [],
+  "text": "This guy swallowed a pill dry and burned his throat. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "swallowed",
+    0.576,
+    0.976
+   ],
+   [
+    "a",
+    1.001,
+    1.026
+   ],
+   [
+    "pill",
+    1.101,
+    1.326
+   ],
+   [
+    "dry",
+    1.376,
+    1.726
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "burned",
+    1.926,
+    2.151
+   ],
+   [
+    "his",
+    2.176,
+    2.301
+   ],
+   [
+    "throat.",
+    2.376,
+    2.64
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s245_002": {
+  "start": 3.805,
+  "end": 7.775,
+  "onsets": [],
+  "text": "Right before bed, he swallows his acne pill dry and lies down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Right",
+    4.101,
+    4.276
+   ],
+   [
+    "before",
+    4.301,
+    4.551
+   ],
+   [
+    "bed,",
+    4.601,
+    4.851
+   ],
+   [
+    "he",
+    4.926,
+    5.026
+   ],
+   [
+    "swallows",
+    5.101,
+    5.576
+   ],
+   [
+    "his",
+    5.601,
+    5.726
+   ],
+   [
+    "acne",
+    5.826,
+    6.126
+   ],
+   [
+    "pill",
+    6.201,
+    6.426
+   ],
+   [
+    "dry",
+    6.476,
+    6.826
+   ],
+   [
+    "and",
+    6.876,
+    6.951
+   ],
+   [
+    "lies",
+    7.001,
+    7.34
+   ],
+   [
+    "down.",
+    7.401,
+    7.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s245_003": {
+  "start": 7.775,
+  "end": 10.755,
+  "onsets": [],
+  "text": "The pill gets stuck halfway down his food pipe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    8.151,
+    8.201
+   ],
+   [
+    "pill",
+    8.251,
+    8.476
+   ],
+   [
+    "gets",
+    8.526,
+    8.701
+   ],
+   [
+    "stuck",
+    8.751,
+    8.976
+   ],
+   [
+    "halfway",
+    9.051,
+    9.476
+   ],
+   [
+    "down",
+    9.526,
+    9.676
+   ],
+   [
+    "his",
+    9.701,
+    9.826
+   ],
+   [
+    "food",
+    9.876,
+    10.07
+   ],
+   [
+    "pipe.",
+    10.151,
+    10.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s245_004": {
+  "start": 10.755,
+  "end": 14.135,
+  "onsets": [],
+  "text": "All night, it melts there and burns a sore into the wall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    10.826,
+    11.026
+   ],
+   [
+    "night,",
+    11.076,
+    11.31
+   ],
+   [
+    "it",
+    11.401,
+    11.501
+   ],
+   [
+    "melts",
+    11.576,
+    11.851
+   ],
+   [
+    "there",
+    11.901,
+    12.076
+   ],
+   [
+    "and",
+    12.126,
+    12.201
+   ],
+   [
+    "burns",
+    12.276,
+    12.576
+   ],
+   [
+    "a",
+    12.601,
+    12.651
+   ],
+   [
+    "sore",
+    12.751,
+    13.026
+   ],
+   [
+    "into",
+    13.051,
+    13.201
+   ],
+   [
+    "the",
+    13.251,
+    13.326
+   ],
+   [
+    "wall.",
+    13.401,
+    13.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s245_005": {
+  "start": 14.135,
+  "end": 17.635,
+  "onsets": [],
+  "text": "In the morning, every swallow feels like broken glass.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    14.398,
+    14.498
+   ],
+   [
+    "the",
+    14.498,
+    14.548
+   ],
+   [
+    "morning,",
+    14.598,
+    15.01
+   ],
+   [
+    "every",
+    15.123,
+    15.373
+   ],
+   [
+    "swallow",
+    15.448,
+    15.898
+   ],
+   [
+    "feels",
+    15.973,
+    16.323
+   ],
+   [
+    "like",
+    16.373,
+    16.56
+   ],
+   [
+    "broken",
+    16.648,
+    17.048
+   ],
+   [
+    "glass.",
+    17.098,
+    17.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s245_006": {
+  "start": 17.635,
+  "end": 20.805,
+  "onsets": [],
+  "text": "At breakfast, he can't get down a single bite of cereal.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    17.923,
+    17.998
+   ],
+   [
+    "breakfast,",
+    18.048,
+    18.52
+   ],
+   [
+    "he",
+    18.698,
+    18.773
+   ],
+   [
+    "can't",
+    18.823,
+    18.998
+   ],
+   [
+    "get",
+    19.048,
+    19.15
+   ],
+   [
+    "down",
+    19.223,
+    19.423
+   ],
+   [
+    "a",
+    19.473,
+    19.523
+   ],
+   [
+    "single",
+    19.623,
+    19.948
+   ],
+   [
+    "bite",
+    19.998,
+    20.148
+   ],
+   [
+    "of",
+    20.173,
+    20.248
+   ],
+   [
+    "cereal.",
+    20.323,
+    20.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s245_007": {
+  "start": 20.805,
+  "end": 24.365,
+  "onsets": [],
+  "text": "A doctor's camera finds a raw sore right where the pill sat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.198,
+    21.248
+   ],
+   [
+    "doctor's",
+    21.298,
+    21.748
+   ],
+   [
+    "camera",
+    21.823,
+    22.148
+   ],
+   [
+    "finds",
+    22.198,
+    22.448
+   ],
+   [
+    "a",
+    22.473,
+    22.523
+   ],
+   [
+    "raw",
+    22.598,
+    22.823
+   ],
+   [
+    "sore",
+    22.923,
+    23.198
+   ],
+   [
+    "right",
+    23.273,
+    23.523
+   ],
+   [
+    "where",
+    23.573,
+    23.723
+   ],
+   [
+    "the",
+    23.748,
+    23.798
+   ],
+   [
+    "pill",
+    23.848,
+    24.048
+   ],
+   [
+    "sat.",
+    24.123,
+    24.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s245_008": {
+  "start": 24.365,
+  "end": 29.47,
+  "onsets": [],
+  "text": "Now his mom watches him take every pill with a full glass of water, like he's five.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    24.898,
+    25.148
+   ],
+   [
+    "his",
+    25.198,
+    25.323
+   ],
+   [
+    "mom",
+    25.398,
+    25.673
+   ],
+   [
+    "watches",
+    25.723,
+    26.048
+   ],
+   [
+    "him",
+    26.073,
+    26.223
+   ],
+   [
+    "take",
+    26.273,
+    26.47
+   ],
+   [
+    "every",
+    26.548,
+    26.798
+   ],
+   [
+    "pill",
+    26.873,
+    27.148
+   ],
+   [
+    "with",
+    27.198,
+    27.298
+   ],
+   [
+    "a",
+    27.323,
+    27.373
+   ],
+   [
+    "full",
+    27.448,
+    27.623
+   ],
+   [
+    "glass",
+    27.673,
+    27.973
+   ],
+   [
+    "of",
+    27.998,
+    28.073
+   ],
+   [
+    "water,",
+    28.123,
+    28.473
+   ],
+   [
+    "like",
+    28.573,
+    28.748
+   ],
+   [
+    "he's",
+    28.773,
+    28.923
+   ],
+   [
+    "five.",
+    28.998,
+    29.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
