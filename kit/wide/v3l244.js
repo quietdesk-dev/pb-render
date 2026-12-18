@@ -9,6 +9,7 @@ import { REAL_CAST, SKIN, HAIRC } from '../lib/real.js';
 import { reach, shoulderOf, holdAt } from './people.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards244.js';
+const frc = (x) => x - Math.floor(x);
 const ANG = ['bed_teen_a', 'bed_door', 'kitchen_a', 'kitchen_d', 'kitchen_e', 'living_a', 'living_w', 'bath_m', 'yard_b'];
 const X = await S0('s244-microwaved-water', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
@@ -36,7 +37,7 @@ ACTIONS.tin244 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = should
 // scroll244 {seated}: on the couch, the phone at chest height, thumb tapping, head bowed (the microwave forgotten); o.look = he looks up (the DING), curious
 ACTIONS.scroll244 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), tap = max(0, sin(t * 2 * PI * 3));
   holdAt(P, 'F', 'phone', [S[0] + 30, S[1] + 38 + 3 * sin(t * 1.7)], 0.75); reach(P, 'B', [S[0] + 26 - 7 * tap, S[1] + 34 + 3 * tap], PI / 2); P.hB = 'point'; P.glow = 1;
-  const k = o.look != null ? ss((t - o.look) / 0.2) : 0; P.head = lerp(0.3 + 0.07 * sin(t * 3.1), -0.04, k); P.ex = k > 0.5 ? 'curious' : (fr(t * 0.6) < 0.35 ? 'happy' : 'focus'); P.mouth = (k > 0.5 ? 0.3 : 0.05 + 0.3 * max(0, sin(t * 5)) * (fr(t * 0.6) < 0.35 ? 1 : 0)); return P; };
+  const k = o.look != null ? ss((t - o.look) / 0.2) : 0; P.head = lerp(0.3 + 0.07 * sin(t * 3.1), -0.04, k); P.ex = k > 0.5 ? 'curious' : (frc(t * 0.6) < 0.35 ? 'happy' : 'focus'); P.mouth = (k > 0.5 ? 0.3 : 0.05 + 0.3 * max(0, sin(t * 5)) * (frc(t * 0.6) < 0.35 ? 1 : 0)); return P; };
 // grab244: facing the open microwave (f -1), the front hand reaches in and comes back with the mug (the back hand at his side), pleased
 ACTIONS.grab244 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), r = ss(t / 0.3), b = ss((t - 0.4) / 0.35);
   if (t < 0.4) { reach(P, 'F', [S[0] + lerp(24, 54, r), S[1] + lerp(56, 30, r)], lerp(0.3, 1.2, r)); P.hF = 'open'; }
