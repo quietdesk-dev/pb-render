@@ -14,11 +14,15 @@
 //   push into the body (portal) | match cut head-to-head (X.matchZ) | clock spin + match cut | whip-zoom into an object | frame in frame | pull-back reveal
 //   | the twist (music stops at t, X.sf(t,'lowhit'), a push-in). See kit/lib/SHORT-TEMPLATE.md.
 import { tl, wAt, P, SC, caps } from '../wide/v3lib.js';
-import { PL, loadPlates, regPlate, layer, pt, ppm, quad, contact, glow, onQuad, clockHands, PW, PH } from '../wide/v3cplates.js';
+import { PL, loadPlates, regPlate, layer as layer0, pt, ppm, quad, contact, glow, onQuad, clockHands, PW, PH } from '../wide/v3cplates.js';
 import { ACTIONS, joints, CAST } from '../wide/people.js';
 import { driveGrips } from './acts.js';
+import { bedInject, BED } from './bed.js';   // W2n 12-18: the in-bed body (shoulders, arms on the blanket, body bump) added by X.shot
+// layer(name, L, o): the plate layer as a fore item, tagged with its layer name (bed.js inserts the bed body right after 'blanket' / 'mid')
+const layer = (name, L, o) => Object.assign(layer0(name, L, o), { _layer: L });
 const { sin, cos, max, min, PI, abs, exp, hypot, tan, floor } = Math;
 export const cl = (x) => max(0, min(1, x)), ss = (x) => { const u = cl(x); return u * u * u * (u * (u * 6 - 15) + 10); }, lerp = (a, b, k) => a + (b - a) * k;
+export { BED };
 export { P, SC, PL, layer, pt, ppm, quad, contact, glow, onQuad, clockHands, regPlate, ACTIONS, joints, CAST, PW, PH };
 export const INK = '#120e18';
 
@@ -64,7 +68,7 @@ export async function S0(stub, angles) {
                        // head width on screen = 2 r z
   X.matchZ = (pA, zA, pB) => pA.r * zA / pB.r;                      // a match cut: the same head size after the cut
   // ---------- scenes ----------
-  X.shot = (ang, t0, t1, o) => { X.S.push(SC(ang, t0, t1, () => ({ people: o.people || [], so: { part: o.label, ...(o.so || {}) }, fore: o.fore || [], beats: [[t0, t1, o.cam, o.label || ang]] }))); };
+  X.shot = (ang, t0, t1, o) => { X.S.push(bedInject(SC(ang, t0, t1, () => ({ people: o.people || [], so: { part: o.label, ...(o.so || {}) }, fore: o.fore || [], beats: [[t0, t1, o.cam, o.label || ang]] })))); };
   X.board = (fn, t0, t1, o = {}) => { const tl0 = o.tl0 ?? t0, cam = o.cam || X.KC(t0, [[t0, 540, 960, 1], [t1, 540, 960 + (o.drift ?? 30), o.push ?? 1.06]], false);
     X.S.push(SC('board', t0, t1, () => ({ so: { bg: o.bg || '#000', diagram: o.diagram !== false, part: o.label, draw: (g, tl2) => fn(g, tl2 + (t0 - tl0), o.o || {}) }, beats: [[t0, t1, cam, o.label || fn.name]] }))); };
   // a person spec for X.shot (wraps v3lib P): p = X.place(...), acts [[tAbs, act, o]], extra = {clipBelow, air, z, ...}

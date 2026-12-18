@@ -1,0 +1,107 @@
+// kit/lib/bed.js (W2n 12-18, boss ruling "bed shots"): the IN-BED BODY for real-look people lying in a bed plate.
+// Before: a bed shot = the act bedHead (+ lieAwake / sleepHead / any act built on it) with clipBelow at the chin -> only a head on a white pillow
+// (a floating head on a phone, s225 s236 s241 s243). Now, by construction, with NO spec edit: X.shot (short.js) calls bedInject(scene), which adds
+// one fore item right after the plate's blanket / mid layer (before rails, glows, fades) for every person who is
+//   front: true + clipBelow within 1.6 r under the head + a bedHead pose (P.seatless) + the real look + the head on the plate's lie point
+//   (lieHead on bed_*, head on er_* / er2_*; the tent, clinic exam table and OR are left alone).
+// It draws: a soft dent shadow on the pillow under the head, the neck, the shoulders + top of the shirt (CAST top colour, hood for hoodies),
+// the sheet fold across the chest, the body bump under the blanket (torso -> hips -> legs -> two feet, SHADING ONLY so it takes the plate's own
+// blanket colour) along the bed axis (plate points lieHead -> lieChest / head -> chest), and both arms from the shoulders resting ON the blanket,
+// hands flat at the sides (plain mittens). The head (front pass) lands on top, on its neck. Neck + shoulders + arms follow the head; the fold and
+// the bump stay on the bed. Breathing: P.breath (0..1, a spec can freeze it) or a slow sine.
+// BED.on = false turns it off for every spec (kill switch); a spec can opt out per person with `noBed: true` on the person spec.
+import { PL } from '../wide/v3cplates.js';
+import { CAST, poseAt, joints, SC as PSC } from '../wide/people.js';
+import { shade } from '../engine.js';
+const { sin, cos, PI, hypot, atan2, max, min } = Math;
+export const BED = { on: false };
+const INK = '#120e18';
+const LIE = (ang) => (/^bed_/.test(ang) ? [['lieHead', 'lieChest']] : /^er2?_/.test(ang) ? [['head', 'chest']] : []);
+const LONG = new Set(['hoodie', 'sweater', 'jacket', 'coat', 'shirt']);
+const nz = (v) => { const l = hypot(v[0], v[1]) || 1; return [v[0] / l, v[1] / l]; };
+const add = (p, v, k = 1) => [p[0] + v[0] * k, p[1] + v[1] * k];
+const perp = (a) => [a[1], -a[0]];   // a = down (0,1) -> n = right (1,0)
+const rot = (v, ang) => [v[0] * cos(ang) - v[1] * sin(ang), v[0] * sin(ang) + v[1] * cos(ang)];
+// limit an axis to +-lim rad from straight down
+const clampDown = (a, lim) => { const ang = atan2(a[0], a[1]); const c = max(-lim, min(lim, ang)); return [sin(c), cos(c)]; };
+
+// the person's head (world px) + rig radius at scene time tl
+const headAt = (a, tl) => { const P = poseAt(a, tl), J = joints(P), s = PSC(a); return { P, h: [P.x + J.Hd[0] * s * P.f, a.y + J.Hd[1] * s], r: 31 * s }; };
+
+export function bedInject(sc) {
+  if (!BED.on || !sc || !PL[sc.set]) return sc;
+  const pairs = LIE(sc.set), pts = PL[sc.set].meta.points || {};
+  for (const a of sc.people || []) {
+    if (!a.front || a.clipBelow == null || a.noBed || a.extra) continue;
+    const C = CAST[a.who] || {}; if (C.look !== 'real') continue;
+    let t0 = 0; if (a.from != null) t0 = a.from;
+    let H; try { H = headAt(a, t0); } catch (e) { continue; }
+    if (!H.P.seatless || a.clipBelow - H.h[1] > 1.6 * H.r) continue;
+    const pr = pairs.find(([h, c]) => pts[h] && pts[c] && hypot(pts[h][0] - H.h[0], pts[h][1] - H.h[1]) < 1.5 * H.r); if (!pr) continue;
+    const hp = pts[pr[0]], cp = pts[pr[1]], d2 = nz([cp[0] - hp[0], cp[1] - hp[1]]), k = hypot(cp[0] - hp[0], cp[1] - hp[1]) / 0.37;   // px per metre along the bed axis (head -> chest ~ 0.37 m)
+    const item = bedBody(a, C, H, d2, k);
+    let at = -1; (sc.fore || []).forEach((f, i) => { if (f && (f._layer === 'blanket' || f._layer === 'mid' || f._layer === 'sheet')) at = i; });
+    sc.fore = [...(sc.fore || [])]; sc.fore.splice(at + 1, 0, item);
+  }
+  return sc;
+}
+
+function bedBody(a, C, H0, d2, kpm) {
+  const r = H0.r, dn = [0, 1], a1 = nz(add(dn, d2, 0.5)), a2 = clampDown(nz(add(dn, d2)), 0.9), n1 = perp(a1), n2 = perp(a2), nd = perp(d2);
+  const Lleg = max(3 * r, min(14 * r, kpm * 1.0));
+  const sk = C.skin || '#D9A178', top = C.top || '#5E6A8A', long = LONG.has(C.kind), lw = 0.042 * r;
+  // the blanket part (fixed on the bed, from the rest head H0)
+  const N0 = add(H0.h, dn, 1.0 * r), Sc0 = add(N0, a1, 0.2 * r), F0 = add(Sc0, a1, 1.0 * r);
+  const T1 = add(F0, a2, 1.3 * r), Hp = add(T1, a2, 1.2 * r), Kn = add(Hp, d2, Lleg * 0.5), Ft = add(Hp, d2, Lleg);
+  const spine = [[F0, 1.55], [T1, 1.5], [Hp, 1.32], [Kn, 0.98], [Ft, 0.86]];
+  const edges = (rise) => { const L = [], R = [];
+    spine.forEach(([p, w], i) => { const q0 = spine[max(0, i - 1)][0], q1 = spine[min(spine.length - 1, i + 1)][0], n = perp(nz([q1[0] - q0[0], q1[1] - q0[1]])), ww = (w + (i < 3 ? 0.05 * rise : 0)) * r; L.push(add(p, n, -ww)); R.push(add(p, n, ww)); });
+    return [L, R]; };
+  const path = (g, L, R) => { g.beginPath(); g.moveTo(...L[0]); for (let i = 1; i < L.length; i++) { const m = [(L[i - 1][0] + L[i][0]) / 2, (L[i - 1][1] + L[i][1]) / 2]; g.quadraticCurveTo(L[i - 1][0], L[i - 1][1], m[0], m[1]); } g.lineTo(...L.at(-1));
+    const e = add(Ft, d2, 0.7 * r); g.quadraticCurveTo(e[0] - nd[0] * 0.2 * r, e[1] - nd[1] * 0.2 * r, R.at(-1)[0], R.at(-1)[1]);
+    for (let i = R.length - 2; i >= 0; i--) { const m = [(R[i + 1][0] + R[i][0]) / 2, (R[i + 1][1] + R[i][1]) / 2]; g.quadraticCurveTo(R[i + 1][0], R[i + 1][1], m[0], m[1]); } g.lineTo(...R[0]); g.closePath(); };
+  const band = (g, c, n, w0, w1) => { const G = g.createLinearGradient(c[0] - n[0] * w1, c[1] - n[1] * w1, c[0] + n[0] * w1, c[1] + n[1] * w1);
+    G.addColorStop(0, 'rgba(28,18,56,0.30)'); G.addColorStop(0.22, 'rgba(28,18,56,0.06)'); G.addColorStop(0.42, 'rgba(255,255,255,0.20)'); G.addColorStop(0.58, 'rgba(255,255,255,0.04)'); G.addColorStop(0.85, 'rgba(28,18,56,0.10)'); G.addColorStop(1, 'rgba(28,18,56,0.30)'); return G; };
+  return (g, tl, view, t) => {
+    if (a.from != null && tl < a.from) return; if (a.until != null && tl > a.until) return;
+    let H; try { H = headAt(a, tl); } catch (e) { return; }
+    const P = H.P, br = P.breath != null ? P.breath : 0.5 + 0.5 * sin(tl * 2 * PI / 3.4), lift = [0, -0.05 * r * br];
+    const N = add(H.h, dn, 1.0 * r), Sc = add(N, a1, 0.2 * r);
+    g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
+    // 1 the pillow dent: a soft shadow under + behind the head
+    { const G = g.createRadialGradient(H.h[0] + 0.1 * r, H.h[1] + 0.35 * r, 0.2 * r, H.h[0] + 0.1 * r, H.h[1] + 0.35 * r, 1.5 * r); G.addColorStop(0, 'rgba(40,28,70,0.34)'); G.addColorStop(1, 'rgba(40,28,70,0)');
+      g.fillStyle = G; g.beginPath(); g.ellipse(H.h[0] + 0.1 * r, H.h[1] + 0.35 * r, 1.5 * r, 1.0 * r, 0, 0, 2 * PI); g.fill(); }
+    // 2 the hood roll (hoodies) behind the neck, then the neck
+    if (C.kind === 'hoodie') { g.fillStyle = shade(top, -0.14); g.strokeStyle = INK; g.lineWidth = lw; g.beginPath(); g.ellipse(...add(N, a1, -0.08 * r), 0.95 * r, 0.42 * r, atan2(n1[1], n1[0]), 0, 2 * PI); g.fill(); g.stroke(); }
+    { const n0 = add(H.h, dn, 0.45 * r), n9 = add(N, a1, 0.15 * r); g.strokeStyle = INK; g.lineWidth = 0.62 * r + 2 * lw; g.beginPath(); g.moveTo(...n0); g.lineTo(...n9); g.stroke(); g.strokeStyle = shade(sk, -0.12); g.lineWidth = 0.62 * r; g.stroke();
+      g.strokeStyle = shade(sk, -0.24); g.lineWidth = 0.3 * r; g.beginPath(); g.moveTo(...add(n0, dn, 0.25 * r)); g.lineTo(...n9); g.stroke(); }
+    // 3 shoulders + the top of the shirt (down to just under the fold)
+    { const L = add(Sc, n1, -1.3 * r), R = add(Sc, n1, 1.3 * r), PL1 = add(N, n1, -0.36 * r), PR1 = add(N, n1, 0.36 * r), cl = add(add(Sc, n1, -1.08 * r), a1, -0.32 * r), cr = add(add(Sc, n1, 1.08 * r), a1, -0.32 * r);
+      const Lb = add(L, a1, 1.3 * r), Rb = add(R, a1, 1.3 * r);
+      g.beginPath(); g.moveTo(...PL1); g.quadraticCurveTo(...cl, ...L); g.lineTo(...Lb); g.lineTo(...Rb); g.lineTo(...R); g.quadraticCurveTo(...cr, ...PR1); g.closePath();
+      g.fillStyle = top; g.fill(); g.strokeStyle = INK; g.lineWidth = lw; g.stroke();
+      const G = g.createLinearGradient(...L, ...R); G.addColorStop(0, 'rgba(20,10,30,0.22)'); G.addColorStop(0.4, 'rgba(20,10,30,0)'); G.addColorStop(0.75, 'rgba(255,255,255,0)'); G.addColorStop(1, 'rgba(255,255,255,0.14)'); g.fillStyle = G; g.fill();
+      const dip = add(N, a1, 0.3 * r); g.beginPath(); g.moveTo(...PL1); g.quadraticCurveTo(dip[0], dip[1] + 0.1 * r, ...PR1); g.strokeStyle = shade(top, -0.32); g.lineWidth = 0.08 * r; g.stroke(); }
+    // 4 the body bump under the blanket (shading only: the plate's blanket colour shows through)
+    { const [L, R] = edges(br); path(g, L, R); g.save(); g.clip();
+      g.fillStyle = band(g, add(F0, a2, 1.2 * r), n2, 0, 1.6 * r); g.fillRect(F0[0] - 20 * r, F0[1] - 20 * r, 40 * r, 40 * r);
+      g.restore(); path(g, L, R); g.strokeStyle = 'rgba(18,12,30,0.55)'; g.lineWidth = lw; g.stroke();
+      for (const sd of [-1, 1]) { const f = add(add(Ft, nd, sd * 0.42 * r), d2, 0.35 * r); g.beginPath(); g.ellipse(f[0], f[1], 0.5 * r, 0.42 * r, atan2(d2[1], d2[0]), 0, 2 * PI); g.fillStyle = 'rgba(255,255,255,0.16)'; g.fill(); g.strokeStyle = 'rgba(18,12,30,0.45)'; g.lineWidth = lw; g.stroke(); } }
+    // 5 the sheet fold across the chest (a pale band with a soft wave)
+    { const F = add(F0, lift), A = add(F, n1, -1.8 * r), B = add(F, n1, 1.8 * r), th = 0.42 * r, up = add([0, 0], a1, -0.12 * r), dw = add([0, 0], a1, th - 0.12 * r);
+      g.beginPath(); g.moveTo(...add(A, up)); for (let i = 1; i <= 6; i++) { const u = i / 6, p = add(add(A, n1, 3.6 * r * u), up), q = add(add(A, n1, 3.6 * r * (u - 1 / 12)), up); g.quadraticCurveTo(q[0] - a1[0] * 0.07 * r, q[1] - a1[1] * 0.07 * r, p[0], p[1]); }
+      g.quadraticCurveTo(...add(add(B, n1, 0.18 * r), a1, 0.1 * r), ...add(B, dw)); g.lineTo(...add(A, dw)); g.quadraticCurveTo(...add(add(A, n1, -0.18 * r), a1, 0.1 * r), ...add(A, up)); g.closePath();
+      g.fillStyle = '#EEF0F6'; g.fill(); g.strokeStyle = INK; g.lineWidth = lw; g.stroke();
+      g.strokeStyle = 'rgba(70,80,120,0.28)'; g.lineWidth = 0.06 * r; g.beginPath(); g.moveTo(...add(add(A, n1, 0.3 * r), a1, 0.1 * r)); g.lineTo(...add(add(B, n1, -0.3 * r), a1, 0.1 * r)); g.stroke(); }
+    // 6 both arms from the shoulders, resting ON the blanket, hands flat at the sides
+    { const arms = [-1, 1].map((sd) => { const S = add(add(Sc, n1, sd * 1.0 * r), a1, 0.15 * r), E = add(add(add(Sc0, n1, sd * 1.5 * r), a2, 1.55 * r), lift), W = add(add(E, a2, 1.15 * r), n2, -sd * 0.12 * r), Hn = add(add(W, a2, 0.3 * r), lift, 0.5); return { sd, S, E, W, Hn }; });
+      for (const q of arms) { g.strokeStyle = INK; g.lineWidth = 0.62 * r + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.lineTo(...q.W); g.stroke(); }
+      for (const q of arms) { const mid = [(q.S[0] + q.E[0]) / 2, (q.S[1] + q.E[1]) / 2];
+        g.lineWidth = 0.62 * r; if (long) { g.strokeStyle = top; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.lineTo(...q.W); g.stroke(); }
+        else { g.strokeStyle = sk; g.beginPath(); g.moveTo(...mid); g.lineTo(...q.E); g.lineTo(...q.W); g.stroke(); g.strokeStyle = top; g.lineWidth = 0.7 * r; g.beginPath(); g.moveTo(...q.S); g.lineTo(...mid); g.stroke(); }
+        g.strokeStyle = 'rgba(20,10,30,0.18)'; g.lineWidth = 0.18 * r; g.beginPath(); g.moveTo(...add(q.S, n1, q.sd * 0.2 * r)); g.lineTo(...add(q.E, n2, q.sd * 0.2 * r)); g.lineTo(...add(q.W, n2, q.sd * 0.2 * r)); g.stroke(); }
+      for (const q of arms) { if (long) { const c = q.W; g.fillStyle = shade(top, -0.18); g.beginPath(); g.ellipse(c[0], c[1], 0.36 * r, 0.2 * r, atan2(a2[1], a2[0]) + PI / 2, 0, 2 * PI); g.fill(); }
+        const ang = atan2(q.Hn[1] - q.W[1], q.Hn[0] - q.W[0]); g.fillStyle = sk; g.strokeStyle = shade(sk, -0.42); g.lineWidth = lw; g.beginPath(); g.ellipse(q.Hn[0], q.Hn[1], 0.36 * r, 0.27 * r, ang, 0, 2 * PI); g.fill(); g.stroke(); } }
+    g.restore();
+  };
+}
