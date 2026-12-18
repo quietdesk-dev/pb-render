@@ -75,10 +75,11 @@ export function stingBoard(g, u, o = {}) {
   g.save(); g.beginPath(); g.ellipse(520, 1060, 330, 430, 0, 0, 7); g.clip();
   g.fillStyle = rad(g, 520, 1000, 40, 520, [[0, '#FF9AA8'], [1, '#B23A52']]); g.fillRect(150, 600, 760, 900);
   g.fillStyle = '#E0607A'; g.beginPath(); g.moveTo(820, 900); g.quadraticCurveTo(600, 820, 420, 980); g.quadraticCurveTo(560, 1010, 820, 1000); g.fill();   // tongue
-  const wall = 1 + 0.35 * sw; g.fillStyle = shade('#C83A50', -0.1 * sw); g.beginPath(); g.ellipse(330, 1000, 70 * wall, 150 * wall, 0, 0, 7); g.fill();   // back wall
+  const wall = 1 + 0.35 * sw + 0.08 * sin(u * 11); g.fillStyle = shade('#C83A50', -0.1 * sw); g.beginPath(); g.ellipse(330, 1000, 70 * wall, 150 * wall, 0, 0, 7); g.fill();   // back wall
   g.fillStyle = '#5A1020'; rr(g, 380 + 30 * sw, 1050, 140 - 60 * sw, 520, 60 - 25 * sw); g.fill();   // the airway down (narrowing)
   g.fillStyle = `rgba(255,40,40,${0.55 * sw})`; g.beginPath(); g.ellipse(360, 1020, 120 * wall, 200 * wall, 0, 0, 7); g.fill();
-  wasp(g, 420 - 10 * ks, 960 + 6 * sin(u * 8), 2.2, u, { ang: PI + 0.25, still: ks > 0.5 });
+  wasp(g, 420 - 10 * ks + 14 * sin(u * 13), 960 + 16 * sin(u * 8), 2.2, u, { ang: PI + 0.25 + 0.25 * sin(u * 10) });
+  for (let i = 0; i < 3; i++) { const ph = (u * 1.4 + i / 3) % 1; g.strokeStyle = `rgba(255,90,90,${0.8 * (1 - ph)})`; g.lineWidth = 12; g.beginPath(); g.arc(360, 1000, 60 + 260 * ph, 0, 7); g.stroke(); }
   if (ks > 0) { glow(g, 360, 990, 260 * ks, 'rgba(255,240,120,0.95)', (1 - ss((u - st - 0.3) / 0.4)) * 0.9); g.strokeStyle = '#FFE24A'; g.lineWidth = 10;
     for (let i = 0; i < 8; i++) { const a = i * PI / 4, r0 = 70, r1 = 70 + 110 * ks * (1 - ss((u - st - 0.35) / 0.4)); g.beginPath(); g.moveTo(360 + r0 * cos(a), 990 + r0 * sin(a)); g.lineTo(360 + r1 * cos(a), 990 + r1 * sin(a)); g.stroke(); } }
   g.restore(); g.strokeStyle = '#FFFFFF'; g.lineWidth = 10; g.beginPath(); g.ellipse(520, 1060, 330, 430, 0, 0, 7); g.stroke();
@@ -114,6 +115,7 @@ export function burgerBoard(g, u, o = {}) {
   g.save(); g.translate(0, 20); g.scale(28, 28); burgerDraw(g); g.restore();
   g.restore();
   const a = ss(u / 0.7), wx = lerp(980, 560, a) + 25 * sin(u * 8) * (1 - a), wy = lerp(380, 930, a) + 30 * sin(u * 11) * (1 - a);
-  wasp(g, wx, wy, 3.2, u, { ang: lerp(0.9, 0.1, a), still: a > 0.98 });
+  const cr = a > 0.98 ? (u - 0.7) : 0; wasp(g, wx + 60 * sin(cr * 2.2), wy - 10 * sin(cr * 4.4), 3.2, u, { ang: lerp(0.9, 0.1, a) + 0.4 * sin(cr * 2.2) });
+  for (let i = 0; i < 4; i++) { const ph = (u * 0.9 + i / 4) % 1; g.strokeStyle = `rgba(255,255,255,${0.6 * sin(ph * PI)})`; g.lineWidth = 10; g.beginPath(); g.moveTo(480 + i * 40, 1000 - 400 * ph); g.quadraticCurveTo(520 + i * 40 + 40 * sin(u * 3 + i), 960 - 400 * ph, 480 + i * 40, 920 - 400 * ph); g.stroke(); }
   if (a > 0.98) glow(g, wx, wy + 30, 160, 'rgba(255,230,120,0.7)', 0.4 * (1 - ss((u - 0.75) / 0.4)));
   vig(g, 0.35); grain(g, u); }

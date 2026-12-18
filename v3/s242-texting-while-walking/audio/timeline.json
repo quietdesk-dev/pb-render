@@ -1,0 +1,602 @@
+{
+ "s242_001": {
+  "start": 0.0,
+  "end": 3.855,
+  "onsets": [],
+  "text": "This guy texted while walking and almost died. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "texted",
+    0.551,
+    0.951
+   ],
+   [
+    "while",
+    1.001,
+    1.151
+   ],
+   [
+    "walking",
+    1.226,
+    1.651
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "almost",
+    1.801,
+    2.11
+   ],
+   [
+    "died.",
+    2.176,
+    2.55
+   ],
+   [
+    "Here's",
+    2.926,
+    3.151
+   ],
+   [
+    "what",
+    3.201,
+    3.301
+   ],
+   [
+    "happened.",
+    3.351,
+    3.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s242_002": {
+  "start": 3.855,
+  "end": 7.215,
+  "onsets": [],
+  "text": "He's walking to meet his friends, eyes glued to his phone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.101,
+    4.226
+   ],
+   [
+    "walking",
+    4.276,
+    4.551
+   ],
+   [
+    "to",
+    4.601,
+    4.651
+   ],
+   [
+    "meet",
+    4.701,
+    4.851
+   ],
+   [
+    "his",
+    4.876,
+    5.001
+   ],
+   [
+    "friends,",
+    5.076,
+    5.501
+   ],
+   [
+    "eyes",
+    5.626,
+    5.951
+   ],
+   [
+    "glued",
+    6.026,
+    6.276
+   ],
+   [
+    "to",
+    6.326,
+    6.401
+   ],
+   [
+    "his",
+    6.426,
+    6.551
+   ],
+   [
+    "phone.",
+    6.626,
+    6.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s242_003": {
+  "start": 7.215,
+  "end": 9.295,
+  "onsets": [],
+  "text": "He steps off the curb without looking up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.276,
+    7.351
+   ],
+   [
+    "steps",
+    7.401,
+    7.651
+   ],
+   [
+    "off",
+    7.701,
+    7.876
+   ],
+   [
+    "the",
+    7.901,
+    7.951
+   ],
+   [
+    "curb",
+    8.026,
+    8.326
+   ],
+   [
+    "without",
+    8.351,
+    8.626
+   ],
+   [
+    "looking",
+    8.676,
+    8.926
+   ],
+   [
+    "up.",
+    8.976,
+    9.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s242_004": {
+  "start": 9.295,
+  "end": 12.315,
+  "onsets": [],
+  "text": "The crossing light is red, and a car is coming fast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.551,
+    9.601
+   ],
+   [
+    "crossing",
+    9.651,
+    10.051
+   ],
+   [
+    "light",
+    10.101,
+    10.326
+   ],
+   [
+    "is",
+    10.376,
+    10.476
+   ],
+   [
+    "red,",
+    10.551,
+    10.851
+   ],
+   [
+    "and",
+    10.901,
+    10.976
+   ],
+   [
+    "a",
+    11.001,
+    11.026
+   ],
+   [
+    "car",
+    11.101,
+    11.426
+   ],
+   [
+    "is",
+    11.451,
+    11.551
+   ],
+   [
+    "coming",
+    11.601,
+    11.851
+   ],
+   [
+    "fast.",
+    11.926,
+    12.315
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s242_005": {
+  "start": 12.315,
+  "end": 15.285,
+  "onsets": [],
+  "text": "The driver slams the brakes, but it's too late.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.651,
+    12.701
+   ],
+   [
+    "driver",
+    12.751,
+    13.076
+   ],
+   [
+    "slams",
+    13.151,
+    13.551
+   ],
+   [
+    "the",
+    13.576,
+    13.626
+   ],
+   [
+    "brakes,",
+    13.676,
+    14.001
+   ],
+   [
+    "but",
+    14.051,
+    14.151
+   ],
+   [
+    "it's",
+    14.176,
+    14.3
+   ],
+   [
+    "too",
+    14.376,
+    14.551
+   ],
+   [
+    "late.",
+    14.601,
+    14.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s242_006": {
+  "start": 15.285,
+  "end": 17.675,
+  "onsets": [],
+  "text": "The car hits him, and he flies onto the hood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.546,
+    15.621
+   ],
+   [
+    "car",
+    15.671,
+    15.946
+   ],
+   [
+    "hits",
+    15.996,
+    16.196
+   ],
+   [
+    "him,",
+    16.221,
+    16.371
+   ],
+   [
+    "and",
+    16.421,
+    16.496
+   ],
+   [
+    "he",
+    16.521,
+    16.596
+   ],
+   [
+    "flies",
+    16.671,
+    17.046
+   ],
+   [
+    "onto",
+    17.071,
+    17.271
+   ],
+   [
+    "the",
+    17.296,
+    17.346
+   ],
+   [
+    "hood.",
+    17.396,
+    17.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s242_007": {
+  "start": 17.675,
+  "end": 20.925,
+  "onsets": [],
+  "text": "He rolls onto the road, and everything goes black.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    17.996,
+    18.071
+   ],
+   [
+    "rolls",
+    18.146,
+    18.471
+   ],
+   [
+    "onto",
+    18.521,
+    18.721
+   ],
+   [
+    "the",
+    18.746,
+    18.821
+   ],
+   [
+    "road,",
+    18.896,
+    19.221
+   ],
+   [
+    "and",
+    19.271,
+    19.346
+   ],
+   [
+    "everything",
+    19.396,
+    19.846
+   ],
+   [
+    "goes",
+    19.896,
+    20.121
+   ],
+   [
+    "black.",
+    20.196,
+    20.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s242_008": {
+  "start": 20.925,
+  "end": 24.555,
+  "onsets": [],
+  "text": "In the ER, doctors find a broken leg and a bad concussion.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    20.996,
+    21.096
+   ],
+   [
+    "the",
+    21.096,
+    21.146
+   ],
+   [
+    "ER,",
+    21.521,
+    21.771
+   ],
+   [
+    "doctors",
+    21.896,
+    22.371
+   ],
+   [
+    "find",
+    22.421,
+    22.621
+   ],
+   [
+    "a",
+    22.621,
+    22.746
+   ],
+   [
+    "broken",
+    22.746,
+    23.146
+   ],
+   [
+    "leg",
+    23.196,
+    23.471
+   ],
+   [
+    "and",
+    23.521,
+    23.596
+   ],
+   [
+    "a",
+    23.596,
+    23.696
+   ],
+   [
+    "bad",
+    23.696,
+    23.971
+   ],
+   [
+    "concussion.",
+    24.021,
+    24.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s242_009": {
+  "start": 24.555,
+  "end": 28.62,
+  "onsets": [],
+  "text": "From his hospital bed, he finally hits send: running a little late.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "From",
+    24.971,
+    25.071
+   ],
+   [
+    "his",
+    25.096,
+    25.221
+   ],
+   [
+    "hospital",
+    25.271,
+    25.796
+   ],
+   [
+    "bed,",
+    25.846,
+    26.096
+   ],
+   [
+    "he",
+    26.171,
+    26.246
+   ],
+   [
+    "finally",
+    26.321,
+    26.721
+   ],
+   [
+    "hits",
+    26.771,
+    26.971
+   ],
+   [
+    "send:",
+    27.046,
+    27.35
+   ],
+   [
+    "running",
+    27.671,
+    27.996
+   ],
+   [
+    "a",
+    28.046,
+    28.071
+   ],
+   [
+    "little",
+    28.096,
+    28.296
+   ],
+   [
+    "late.",
+    28.346,
+    28.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
