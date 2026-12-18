@@ -57,7 +57,7 @@ ACTIONS.sip264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthO
   P.head = 0.06 * near; P.ex = near > 0.6 ? 'worried' : 'neutral'; P.mouth = 0.25 * near; return P; };
 // raise264 {at}: behind the island, about to tell a joke (grin, mouth open); at o.at the hand shoots straight UP like in class (open palm), eager bounce
 ACTIONS.raise264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.5)) / 0.18), b = 3 * sin(t * 8) * k;
-  reach(P, 'F', [lerp(S[0] + 30, S[0] + 46, k), lerp(S[1] + 50, S[1] - 84 + b, k)], 0.2); P.hF = 'open'; lowB(P);
+  reach(P, 'F', [lerp(S[0] + 30, S[0] - 26, k), lerp(S[1] + 50, S[1] - 86 + b, k)], 0.2); P.hF = 'open'; lowB(P);
   P.head = -0.03 + 0.02 * sin(t * 4); P.ex = 'happy'; P.mouth = k > 0.5 ? 0.15 : 0.3 + 0.2 * abs(sin(t * 9)); return P; };
 // stare264: a flat stare toward the dad, a slow blink, the spoon down
 ACTIONS.stare264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 52], 0.3); lowB(P);
@@ -78,8 +78,8 @@ export default function spec() {
   const sB = hero.r / 110, sandAt = (p, act, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B.burger(g, h[0] + 4 * sB, h[1] - 0.12 * p.r, sB * 1.1, -0.15); };
   const platter = (g) => B.burger(g, pl[0] + 0.9 * hero.r, pl[1] - 4, sB * 1.0, 0);
   // ---------- V1 FRAME 0 "This guy bit his tongue so hard," : laughing hard at the booth; on 'bit' the chomp: head snaps, eyes squeeze, hand to the jaw ----------
-  const L1 = { chomp: 0.14 }, star1 = (g, tl, v, t) => { const a = ss((t - 0.14) / 0.1) * (1 - ss((t - c1 + 0.3) / 0.3)); if (a > 0) B.painStar(g, hero.hx + 1.35 * hero.r, hero.hy + 0.3 * hero.r, 0.34 * hero.r, a, t); };
-  X.tops(0, c1, [(g, a, b, t) => { const k = ss((t - 0.14) / 0.08); if (k <= 0) return; const H = X.jointAt(hero, 'laugh264', t, L1, 'Hd'), r = hero.rh;
+  const L1 = { chomp: 0.08 }, star1 = (g, tl, v, t) => { const a = ss((t - 0.08) / 0.1) * (1 - ss((t - c1 + 0.3) / 0.3)); if (a > 0) B.painStar(g, hero.hx + 1.35 * hero.r, hero.hy + 0.3 * hero.r, 0.34 * hero.r, a, t); };
+  X.tops(0, c1, [(g, a, b, t) => { const k = ss((t - 0.08) / 0.08); if (k <= 0) return; const H = X.jointAt(hero, 'laugh264', t, L1, 'Hd'), r = hero.rh;
     g.fillStyle = '#F06A80'; g.beginPath(); g.ellipse(H[0] + 0.08 * r, H[1] + 0.6 * r, 0.14 * r * k, 0.07 * r, 0, 0, 7); g.fill(); g.lineWidth = 0.025 * r; g.strokeStyle = INK; g.stroke(); }]);
   X.shot(DN, 0, c1, { label: '1 he bites his tongue mid-laugh (frame 0)', cam: X.KC(0, [[0, hero.hx - 0.15 * hero.r, hero.hy + 1.1 * hero.r, zH * 0.97], [c1, hero.hx - 0.15 * hero.r, hero.hy + 1.05 * hero.r, zH * 1.06]]),
     people: [X.who('me', hero, [[0, 'laugh264', L1]], cut)], fore: [layer(DN, 'mid'), platter, star1] });
@@ -137,7 +137,7 @@ export default function spec() {
     people: [X.who('me', p11, [[c10 - 0.5, 'napkin264', q11.o]])], fore: [layer(CP, 'dash')] });
   X.tops(c10, c11, [nap(p11, 'napkin264', q11.o, c10 - 0.5, (t) => 0.15 + 0.3 * ss((t - tHolds) / 1.0))]);
   // ---------- V12 "but it keeps bleeding." (car_ps profile): he lowers the napkin, the red spot spreads, he stares at it ----------
-  const CS = 'car_ps', N12 = { look: 0.15, lk: [24, 22] }, q12 = sit(CS, carRider(X, CS, 'hero', -1, 'napkin264', N12)), p12 = q12.p, z12 = X.headZ(p12, 400);
+  const CS = 'car_ps', N12 = { look: 0.15, lk: [30, -2] }, q12 = sit(CS, carRider(X, CS, 'hero', -1, 'napkin264', N12)), p12 = q12.p, z12 = X.headZ(p12, 400);
   X.whip(c11, { dx: 150 });
   X.shot(CS, c11, c12, { label: '12 but it keeps bleeding (profile)', cam: X.KC(c11, [[c11, p12.hx - 0.9 * p12.r, p12.hy + 1.5 * p12.r, z12 * 0.97], [c12, p12.hx - 0.9 * p12.r, p12.hy + 1.45 * p12.r, z12 * 1.05]]),
     people: [X.who('me', p12, [[c11, 'napkin264', q12.o]])], fore: [layer(CS, 'console')] });
