@@ -61,7 +61,7 @@ export default function spec() {
   const keyAt = (t0, t1, name, p, act, o, T0, hw, hh) => X.key(t0, t1, name, (t) => { const c = J(p, act, o, T0, t ?? t0, 'CF'); return [c[0] - hw, c[1] - hh, c[0] + hw, c[1] + hh]; });
   // ---- word times (cloud take 50382885633, exact) ----
   const c1 = w(1, 'and') - 0.05, tH = w(1, "Here's") - 0.05, c3 = w(2, 'he') - 0.05, c4 = w(2, 'with') - 0.05, tL3 = w(3, 'He') - 0.05, tSlams = w(3, 'slams'), c6 = w(3, 'with') - 0.05;
-  const tL4 = w(4, 'At') - 0.05, c8 = w(4, 'and') - 0.05, tPur = w(4, 'purple.'), tL5 = w(5, 'Under') - 0.05, tCrack = w(5, 'cracked,'), c10 = w(5, 'and') - 0.05, tSplit = w(5, 'split');
+  const tL4 = w(4, 'At') - 0.05, c8 = w(4, 'and') - 0.05, tPur = w(4, 'purple'), tL5 = w(5, 'Under') - 0.05, tCrack = w(5, 'cracked'), c10 = w(5, 'and') - 0.05, tSplit = w(5, 'split');
   const tL6 = w(6, 'The') - 0.05, tNumb = w(6, 'numbs'), c12 = w(6, 'and') - 0.05, tOff = w(6, 'off'), tL7 = w(7, 'Then') - 0.05, tGag = w(8, 'Now') - 0.05, c15 = w(8, 'fingernail') - 0.05, c16 = w(8, 'right') - 0.05, tNext = w(8, 'next');
   // ---------- V1 FRAME 0 "This guy slammed a car door": in the driver seat his arm is out on the door frame; the door slams on his fingers; pain star, a yell (car_d_lot) ----------
   const CD = 'car_d_lot', E1 = { at: 0.22, rel: 1.15 }, q1 = sit(CD, carRider(X, CD, 'hero', 1, 'slam267', E1, 'dHip')), p1 = q1.p, z1 = X.headZ(p1, 420);
