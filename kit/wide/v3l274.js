@@ -77,7 +77,7 @@ export default function spec() {
     fore: [(g, tl, v, t) => B.spray(g, sh1[0], sh1[1] + 20, p1.hy - 0.95 * p1.r, 2.4 * p1.r, t, 0.55), layer(BH, 'glass'), (g, tl, v, t) => { steamy(g, p1.hx - 2.2 * p1.r, p1.hy + 2.0 * p1.r, 1.7 * p1.r, t, 1); steamy(g, p1.hx + 2.2 * p1.r, p1.hy + 2.0 * p1.r, 1.7 * p1.r, t + 3, 1); B.steamWall(g, p1.hx - 3 * p1.r, p1.hx + 3 * p1.r, p1.hy + 1.2 * p1.r, 2.2 * p1.r, t, 0.9); }] });
   X.tops(0, c1, [(g, a, b, t) => { const h = X.jointAt(p1, 'shower274', t + 0.3, {}, 'Hd'); B.redFlush(g, h[0], h[1], p1.rh, 0.8); sweatDrops(g, h[0], h[1], p1.rh, t, 2, 0.8); }]);
   // ---------- V2 "passed out. Here's what happened." (living_w, flash-forward): flat on the rug in front of the couch, out cold ----------
-  const LW = 'living_w', hp = X.proj(LW, [-0.2, 0, -0.2]), scL = 0.25 * hp[2] / 62, HIP = [hp[0], hp[1] - 12 * scL, hp[2]];
+  const LW = 'living_w', hp = X.proj(LW, [-0.2, 0, -0.2]), scL = 0.25 * hp[2] / 62, HIP = [hp[0], hp[1] - 12 * scL * 1.03, hp[2] * 1.03];
   const p2 = X.place(LW, HIP, 'hero', 'out274', {}, 0.25, 1, { by: 'hip' }), z2 = X.headZ(p2, 300), H2 = X.jointAt(p2, 'out274', 1, {}, 'Hd'), K2 = X.jointAt(p2, 'out274', 1, {}, 'KF');
   X.whip(c1, { dx: 150 });
   X.shot(LW, c1, c2, { label: '2 passed out on the living room rug (flash-forward)', cam: X.KC(c1, [[c1, (H2[0] + K2[0]) / 2, (H2[1] + K2[1]) / 2 + 0.3 * p2.r, z2 * 0.98], [c2, (H2[0] + K2[0]) / 2, (H2[1] + K2[1]) / 2 + 0.3 * p2.r, z2 * 1.05]]),
@@ -129,7 +129,7 @@ export default function spec() {
   // ---------- V12 "and props his legs up on the couch." (living_w two-shot): mom on one knee lifts his feet onto the couch seat; he blinks awake ----------
   const sp = X.proj(LW, [0.02, 0.25, -0.46]), O12a = { at: tProps - c11 + 0.05, wake: tCouch - c11 }, p12 = X.place(LW, HIP, 'hero', 'legsUp274', O12a, 0.25, 1, { by: 'hip' });
   const O12 = { ...O12a, f1: rig(p12, [sp[0], sp[1] - 4 * scL]) }, A0 = X.jointAt(p12, 'legsUp274', 0, O12, 'AF'), A1 = X.jointAt(p12, 'legsUp274', 3, O12, 'AF');
-  const mf = X.proj(LW, [0.3, 0, -0.42]), scM = 0.25 * mf[2] / 62, MH = [mf[0], mf[1] - 56 * scM, mf[2]], pM = X.place(LW, MH, 'mom', 'kneel274', { at: O12.at }, 0.25, -1, { by: 'hip' });
+  const mf = X.proj(LW, [0.3, 0, -0.42]), scM = 0.25 * mf[2] / 62, MH = [mf[0], mf[1] - 56 * scM * 0.97, mf[2] * 0.97], pM = X.place(LW, MH, 'mom', 'kneel274', { at: O12.at }, 0.25, -1, { by: 'hip' });
   const OM = { at: O12.at, a0: rig(pM, A0), a1: rig(pM, A1) };
   const H12 = X.jointAt(p12, 'legsUp274', 0, O12, 'Hd'), x0 = H12[0] - 1.6 * p12.r, x1 = max(pM.hx + 1.8 * pM.r, mf[0] + 62 * scM), z12 = min(X.headZ(p12, 300), 1040 / (x1 - x0)), cy12 = (min(pM.hy, H12[1]) - 1.2 * pM.r + mf[1] + 0.2 * pM.r) / 2;
   X.whip(c11, { dx: -150 });
