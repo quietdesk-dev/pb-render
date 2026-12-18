@@ -1,0 +1,627 @@
+{
+ "s222_001": {
+  "start": 0.0,
+  "end": 3.815,
+  "onsets": [],
+  "text": "This girl put in eye drops, and her eye glued shut. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.47
+   ],
+   [
+    "put",
+    0.526,
+    0.626
+   ],
+   [
+    "in",
+    0.651,
+    0.726
+   ],
+   [
+    "eye",
+    0.801,
+    1.001
+   ],
+   [
+    "drops,",
+    1.051,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "her",
+    1.551,
+    1.67
+   ],
+   [
+    "eye",
+    1.751,
+    1.976
+   ],
+   [
+    "glued",
+    2.026,
+    2.301
+   ],
+   [
+    "shut.",
+    2.401,
+    2.58
+   ],
+   [
+    "Here's",
+    2.851,
+    3.101
+   ],
+   [
+    "what",
+    3.151,
+    3.251
+   ],
+   [
+    "happened.",
+    3.301,
+    3.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s222_002": {
+  "start": 3.815,
+  "end": 6.525,
+  "onsets": [],
+  "text": "In the dark, she reaches for her eye drops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    4.101,
+    4.201
+   ],
+   [
+    "the",
+    4.201,
+    4.251
+   ],
+   [
+    "dark,",
+    4.301,
+    4.576
+   ],
+   [
+    "she",
+    4.651,
+    4.726
+   ],
+   [
+    "reaches",
+    4.776,
+    5.126
+   ],
+   [
+    "for",
+    5.176,
+    5.276
+   ],
+   [
+    "her",
+    5.301,
+    5.376
+   ],
+   [
+    "eye",
+    5.501,
+    5.701
+   ],
+   [
+    "drops.",
+    5.751,
+    6.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s222_003": {
+  "start": 6.525,
+  "end": 9.915,
+  "onsets": [],
+  "text": "But she grabs her nail glue, a tiny bottle the same shape.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    6.551,
+    6.651
+   ],
+   [
+    "she",
+    6.701,
+    6.776
+   ],
+   [
+    "grabs",
+    6.826,
+    7.176
+   ],
+   [
+    "her",
+    7.201,
+    7.301
+   ],
+   [
+    "nail",
+    7.376,
+    7.626
+   ],
+   [
+    "glue,",
+    7.701,
+    8.076
+   ],
+   [
+    "a",
+    8.176,
+    8.226
+   ],
+   [
+    "tiny",
+    8.301,
+    8.626
+   ],
+   [
+    "bottle",
+    8.676,
+    9.051
+   ],
+   [
+    "the",
+    9.101,
+    9.176
+   ],
+   [
+    "same",
+    9.251,
+    9.501
+   ],
+   [
+    "shape.",
+    9.601,
+    9.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s222_004": {
+  "start": 9.915,
+  "end": 13.105,
+  "onsets": [],
+  "text": "One drop goes in, and her eyelids stick together.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    10.326,
+    10.501
+   ],
+   [
+    "drop",
+    10.551,
+    10.84
+   ],
+   [
+    "goes",
+    10.901,
+    11.151
+   ],
+   [
+    "in,",
+    11.201,
+    11.426
+   ],
+   [
+    "and",
+    11.476,
+    11.551
+   ],
+   [
+    "her",
+    11.576,
+    11.69
+   ],
+   [
+    "eyelids",
+    11.776,
+    12.176
+   ],
+   [
+    "stick",
+    12.226,
+    12.451
+   ],
+   [
+    "together.",
+    12.501,
+    12.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s222_005": {
+  "start": 13.105,
+  "end": 15.285,
+  "onsets": [],
+  "text": "Her mom rushes her to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    13.176,
+    13.276
+   ],
+   [
+    "mom",
+    13.351,
+    13.701
+   ],
+   [
+    "rushes",
+    13.776,
+    14.076
+   ],
+   [
+    "her",
+    14.101,
+    14.176
+   ],
+   [
+    "to",
+    14.226,
+    14.276
+   ],
+   [
+    "the",
+    14.301,
+    14.401
+   ],
+   [
+    "ER.",
+    14.476,
+    14.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s222_006": {
+  "start": 15.285,
+  "end": 18.765,
+  "onsets": [],
+  "text": "The doctor covers her eye in oily cream to soften the glue.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.567,
+    15.617
+   ],
+   [
+    "doctor",
+    15.667,
+    15.99
+   ],
+   [
+    "covers",
+    16.042,
+    16.292
+   ],
+   [
+    "her",
+    16.317,
+    16.442
+   ],
+   [
+    "eye",
+    16.517,
+    16.767
+   ],
+   [
+    "in",
+    16.817,
+    16.917
+   ],
+   [
+    "oily",
+    16.992,
+    17.29
+   ],
+   [
+    "cream",
+    17.367,
+    17.692
+   ],
+   [
+    "to",
+    17.742,
+    17.817
+   ],
+   [
+    "soften",
+    17.892,
+    18.242
+   ],
+   [
+    "the",
+    18.267,
+    18.317
+   ],
+   [
+    "glue.",
+    18.367,
+    18.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s222_007": {
+  "start": 18.765,
+  "end": 21.625,
+  "onsets": [],
+  "text": "For two days, she has one eye shut, like a pirate.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    19.067,
+    19.167
+   ],
+   [
+    "two",
+    19.242,
+    19.417
+   ],
+   [
+    "days,",
+    19.467,
+    19.817
+   ],
+   [
+    "she",
+    19.892,
+    19.967
+   ],
+   [
+    "has",
+    19.992,
+    20.142
+   ],
+   [
+    "one",
+    20.217,
+    20.392
+   ],
+   [
+    "eye",
+    20.442,
+    20.642
+   ],
+   [
+    "shut,",
+    20.742,
+    20.942
+   ],
+   [
+    "like",
+    20.992,
+    21.117
+   ],
+   [
+    "a",
+    21.142,
+    21.167
+   ],
+   [
+    "pirate.",
+    21.242,
+    21.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s222_008": {
+  "start": 21.625,
+  "end": 24.545,
+  "onsets": [],
+  "text": "Then the glue lets go, and her eye is fine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    22.092,
+    22.217
+   ],
+   [
+    "the",
+    22.242,
+    22.292
+   ],
+   [
+    "glue",
+    22.342,
+    22.542
+   ],
+   [
+    "lets",
+    22.592,
+    22.817
+   ],
+   [
+    "go,",
+    22.892,
+    23.242
+   ],
+   [
+    "and",
+    23.317,
+    23.392
+   ],
+   [
+    "her",
+    23.417,
+    23.542
+   ],
+   [
+    "eye",
+    23.617,
+    23.817
+   ],
+   [
+    "is",
+    23.867,
+    23.967
+   ],
+   [
+    "fine.",
+    24.042,
+    24.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s222_009": {
+  "start": 24.545,
+  "end": 28.44,
+  "onsets": [],
+  "text": "Back home, she glues on a fake nail, and it pops off before lunch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    24.842,
+    25.067
+   ],
+   [
+    "home,",
+    25.117,
+    25.492
+   ],
+   [
+    "she",
+    25.592,
+    25.667
+   ],
+   [
+    "glues",
+    25.717,
+    25.967
+   ],
+   [
+    "on",
+    25.992,
+    26.067
+   ],
+   [
+    "a",
+    26.092,
+    26.142
+   ],
+   [
+    "fake",
+    26.217,
+    26.442
+   ],
+   [
+    "nail,",
+    26.492,
+    26.792
+   ],
+   [
+    "and",
+    26.842,
+    26.917
+   ],
+   [
+    "it",
+    26.942,
+    26.992
+   ],
+   [
+    "pops",
+    27.042,
+    27.342
+   ],
+   [
+    "off",
+    27.392,
+    27.54
+   ],
+   [
+    "before",
+    27.617,
+    27.892
+   ],
+   [
+    "lunch.",
+    27.942,
+    28.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
