@@ -16,11 +16,13 @@ const bump = (t, a, d) => max(0, sin(cl((t - a) / d) * PI));
 // pill245 {at, seated, dangle}: the front hand (a pill in it) rises to his mouth, tosses it in at `at` (the head tips back), then a hard dry gulp, worried
 ACTIONS.pill245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), at = o.at ?? 0.5, rs = o.rise ?? 0.5, up = ss((t - at + rs) / (rs - 0.1)) * (1 - ss((t - at - 0.2) / 0.35)), arc = sin(PI * up);
   const S = shoulderOf(P), Hd = headOf(P), back = bump(t, at - 0.05, 0.45), gulp = bump(t, at + 0.45, 0.4); P.head += -0.2 * back + 0.12 * gulp; P.lean += -0.03 * back + 0.04 * gulp;
-  const R = [S[0] + 24, S[1] + 62]; reach(P, 'F', [lerp(R[0], Hd[0] + 15, up) + 22 * arc, lerp(R[1], Hd[1] + 16, up)], lerp(1.1, 1.6, up)); P.hF = up > 0.5 ? 'fist' : 'open';
+  const hop = o.hop ? (1 - ss((t - at + rs + 0.1) / 0.15)) * abs(sin(t * 14)) : 0;   // frame 0 (run 2): the pill hops in his palm, he eyes it, then the fast toss
+  P.head += 0.07 * hop - 0.05 * (o.hop ? 1 - up : 0); P.lean += 0.04 * hop;
+  const R = [S[0] + 24, S[1] + 62 - 16 * hop]; reach(P, 'F', [lerp(R[0], Hd[0] + 15, up) + 22 * arc, lerp(R[1], Hd[1] + 16, up)], lerp(1.1, 1.6, up)); P.hF = up > 0.5 ? 'fist' : 'open';
   reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2); P.mouth = up > 0.6 && t < at + 0.1 ? 0.55 : 0.05; P.ex = t > at + 0.4 ? 'worried' : 'calm'; return P; };
 // throat245 {at, ex, gulpAt}: the front hand goes to the front of his throat (the sipHurt target: an open elbow), a wince + a small tremble; a painful gulp at gulpAt
 ACTIONS.throat245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), S = shoulderOf(P), Hd = headOf(P), k = o.at == null ? 1 : ss((t - o.at) / 0.3), g = o.gulpAt == null ? 0 : bump(t, o.gulpAt, 0.45);
-  reach(P, 'F', [lerp(S[0] + 16, Hd[0] + 22 + 3 * (o.seated ? 0 : 1), k), lerp(S[1] + 60, Hd[1] + 40 + 3 * (o.seated ? 0 : 1), k) + 1.5 * sin(t * 23) * k], 1.1);   // the neckGrab target (v3acts.js) P.hF = 'palm'; reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2);
+  reach(P, 'F', [lerp(S[0] + 16, Hd[0] + 22 + 3 * (o.seated ? 0 : 1), k), lerp(S[1] + 60, Hd[1] + 40 + 3 * (o.seated ? 0 : 1), k) + 1.5 * sin(t * 23) * k], 1.1); P.hF = 'palm'; reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2);   // the neckGrab target (v3acts.js)
   P.head += 0.08 * k + 0.12 * g + 0.02 * sin(t * 19) * k; P.lean += 0.04 * k; P.ex = k > 0.4 ? (o.ex || 'pain') : 'tired'; P.mouth = 0.15 + 0.3 * g; return P; };
 // bottle245 {shakeAt}: at the mirror he holds the pill bottle at his chest and shakes one pill out (the bottle is drawn by the spec at the hand)
 ACTIONS.bottle245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated }), S = shoulderOf(P), sh = bump(t, o.shakeAt ?? 0.5, 0.7);
@@ -56,7 +58,7 @@ export default function spec() {
   const c8 = w(5, 'In') - 0.05, c9 = w(5, 'like') - 0.05, c10 = w(6, 'At') - 0.05, c11 = w(6, 'bite') - 0.05, c12 = w(7, 'A') - 0.05, c13 = w(7, 'finds') - 0.05, c14 = w(7, 'the') - 0.05;
   const tGag = w(8, 'Now') - 0.05, c16 = w(8, 'take') - 0.05, c17 = w(8, 'like') - 0.05;
   // ---------- V1 FRAME 0: on the bed edge (bed_teen_s, lamp lit) the hand is already rising with the pill; he tosses it in, gulps it dry ----------
-  const BS = 'bed_teen_s', T1 = -0.9, o1 = { at: w(1, 'pill') + 0.25 - T1, rise: 1.95, seated: 1 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'pill245', o1, 0.25, 1, { by: 'hip' }), act: 'pill245', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 390);
+  const BS = 'bed_teen_s', T1 = -0.9, o1 = { at: w(1, 'pill') + 0.25 - T1, rise: 0.6, hop: 1, seated: 1 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'pill245', o1, 0.25, 1, { by: 'hip' }), act: 'pill245', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 390);
   X.shot(BS, 0, c1, { label: '1 he swallows a pill dry (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.9 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.96], [c1, p1.hx + 0.9 * p1.r, p1.hy + 1.45 * p1.r, z1 * 1.05]]),
     people: [{ ...X.who('me', p1, [[T1, 'pill245', o1]]), yaw: 0.6 }], fore: [pillAt(p1, 'pill245', o1, T1)] });
   // ---------- V2 "burned his throat" flash-forward: the exam table (clinic_a), the hand at his throat, a red glow under it ----------
