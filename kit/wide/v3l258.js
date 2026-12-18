@@ -105,7 +105,7 @@ export default function spec() {
   X.tops(c6, c7, [hsT(p7, 'game258', q7.o, c6)]);
   // ---------- V8 [board] "bursts." the vessel bursts, the bleed spreads over the cord ----------
   X.whip(c7, { zoom: 0.16 });
-  X.board(B.throatBoard, c7, c8, { label: '8 board: the vessel bursts (bleed on the cord)', bg: '#7A1838', o: { mode: 'burst', at: w(4, 'bursts') - c7 + 0.05, skin: SKH }, cam: X.KC(c7, [[c7, 560, 1140, 1.3], [c8, 570, 1130, 1.38]], false) });
+  X.board(B.throatBoard, c7, c8, { label: '8 board: the vessel bursts (bleed on the cord)', bg: '#7A1838', o: { mode: 'burst', at: w(4, 'bursts') - c7 + 0.05, skin: SKH }, cam: X.KC(c7, [[c7, 560, 1080, 1.3], [c8, 570, 1070, 1.38]], false) });
   // ---------- V9 "yelling anyway, until only a squeak comes out." (bed_teen_s_dark): on his bed at night, still yelling into the headset; then only a tiny squeak ----------
   const BD = 'bed_teen_s_dark', tSq = w(5, 'squeak'), o9 = { seated: 1, scr: [[-1, w(5, 'until') - c8 + 0.2]], grab: tSq - c8 - 0.1, gex: 'shocked', gm: 0.3 };
   const q9 = sit(BD, { p: X.place(BD, 'seat', 'hero', 'game258', o9, 0.25, 1, { by: 'hip' }), act: 'game258', o: o9 }), p9 = q9.p, z9 = X.headZ(p9, 400), m9 = mouthW(p9, 'game258', o9, c8);

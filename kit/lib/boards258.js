@@ -60,7 +60,8 @@ export function bubble(g, x, y, w, h, txt, tx, ty, k = 1, o = {}) { if (k <= 0) 
   g.beginPath(); g.roundRect(bx, by, w, h, h * 0.42); g.fill(); g.stroke();
   const ax = max(0.25, min(0.75, (tx - bx) / w)) * w + bx, ay = ty > y ? by + h : by; g.beginPath(); g.moveTo(ax - 0.07 * w, ay); g.lineTo(tx, ty); g.lineTo(ax + 0.07 * w, ay); g.fill(); g.stroke();
   g.fillStyle = o.fill || '#FFFFFF'; g.fillRect(ax - 0.065 * w, ay - (ty > y ? 9 : -1), 0.13 * w, 9);
-  g.fillStyle = o.ink || INK; const L = [].concat(txt), lh = (h - 0.3 * h) / L.length; L.forEach((s0, i) => fitText(g, s0, x, y - (h - 0.3 * h) / 2 + lh * (i + 0.5), w - 0.16 * w, 0.92 * lh, { col: o.ink || INK })); g.restore(); }
+  const L = [].concat(txt), lh = (h - 0.3 * h) / L.length, aw = w - 0.16 * w; g.font = '900 100px "Arial Black", Arial'; const P = min(...L.map((s0) => { const m = g.measureText(s0); return 100 * 0.9 * aw / max(1, m.actualBoundingBoxLeft + m.actualBoundingBoxRight); }), 0.8 * 0.92 * lh);
+  L.forEach((s0, i) => fitText(g, s0, x, y - (h - 0.3 * h) / 2 + lh * (i + 0.5), aw, 0.92 * lh, { col: o.ink || INK, px: P })); g.restore(); }
 // a yellow notepad held up: centre (x, y), width s, marker text (lines fitted)
 export function notepad(g, x, y, s, lines, rot = 0) { g.save(); g.translate(x, y); g.rotate(rot); const w = s, h = 0.78 * s;
   g.fillStyle = 'rgba(0,0,0,0.25)'; rr(g, -w / 2 + 8, -h / 2 + 10, w, h, 10); g.fill();
@@ -124,19 +125,18 @@ export function tvBoard(g, u, o = {}) { const skin = o.skin || SKIN258, push = 1
   g.fillStyle = 'rgba(255,255,255,0.08)'; g.beginPath(); g.moveTo(TX, TY); g.lineTo(TX + 300, TY); g.lineTo(TX, TY + 260); g.fill();
   g.restore();
   g.restore();
-  hands(g, 540, 1660, 330, u, skin);
   vig(g, 0.45, 480, 1250); grain(g, u); }
 
 // ---------- boards: inside his throat (a FRONT view: his lower face + neck, a window cut into the neck shows the voice box) ----------
-const WX0 = 370, WX1 = 710, WY0 = 830, WY1 = 1560, CY = 1120;
+const WX0 = 375, WX1 = 705, WY0 = 800, WY1 = 1400, CY = 1060;
 // the scene: o.mouth (0..1 open), o.a (cord gap 0..1), o.ves (vessel pulse), o.bleed (0..1), o.tube (0..1 the scope slides in), o.mic (the headset boom)
 function neckScene(g, u, o = {}) { const mo = o.mouth ?? 0.6, skin = o.skin || SKIN258;
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#3A1A7A'], [1, '#1A0E46']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 1000, 820, 'rgba(255,170,150,1)', 0.28);
   // shoulders + the cyan tee
-  g.fillStyle = '#2FB8E8'; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(-20, 1940); g.lineTo(-20, 1720); g.quadraticCurveTo(200, 1600, 400, 1590); g.lineTo(680, 1590); g.quadraticCurveTo(880, 1600, 1100, 1720); g.lineTo(1100, 1940); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#2FB8E8'; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(-20, 1940); g.lineTo(-20, 1580); g.quadraticCurveTo(200, 1460, 400, 1450); g.lineTo(680, 1450); g.quadraticCurveTo(880, 1460, 1100, 1580); g.lineTo(1100, 1940); g.closePath(); g.fill(); g.stroke();
   // the neck
-  g.fillStyle = skin; g.beginPath(); g.moveTo(330, 1640); g.lineTo(345, 560); g.lineTo(735, 560); g.lineTo(750, 1640); g.quadraticCurveTo(540, 1700, 330, 1640); g.closePath(); g.fill(); g.stroke();
-  g.fillStyle = shade(skin, -0.14); g.beginPath(); g.moveTo(345, 600); g.quadraticCurveTo(540, 760, 735, 600); g.lineTo(735, 560); g.lineTo(345, 560); g.closePath(); g.fill();   // the shadow under the jaw
+  g.fillStyle = skin; g.beginPath(); g.moveTo(300, 1500); g.lineTo(318, 560); g.lineTo(762, 560); g.lineTo(780, 1500); g.quadraticCurveTo(540, 1560, 300, 1500); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = shade(skin, -0.14); g.beginPath(); g.moveTo(318, 600); g.quadraticCurveTo(540, 760, 762, 600); g.lineTo(762, 560); g.lineTo(318, 560); g.closePath(); g.fill();   // the shadow under the jaw
   // the lower face: jaw + chin, nose, the mouth
   g.fillStyle = skin; g.beginPath(); g.moveTo(40, -40); g.lineTo(60, 260); g.quadraticCurveTo(120, 560, 400, 650); g.quadraticCurveTo(540, 690, 680, 650); g.quadraticCurveTo(960, 560, 1020, 260); g.lineTo(1040, -40); g.closePath(); g.fill(); g.stroke();
   g.fillStyle = 'rgba(232,120,110,0.25)'; g.beginPath(); g.ellipse(210, 250, 120, 80, 0, 0, 7); g.ellipse(870, 250, 120, 80, 0, 0, 7); g.fill();   // cheeks
@@ -150,7 +150,7 @@ function neckScene(g, u, o = {}) { const mo = o.mouth ?? 0.6, skin = o.skin || S
   // the window into his throat: the airway (pink), the two cords across it like doors, the windpipe + rings below
   g.save(); rr(g, WX0, WY0, WX1 - WX0, WY1 - WY0, 60); g.clip();
   g.fillStyle = lin(g, 0, WY0, 0, CY, [[0, '#F6B0BE'], [1, '#D8607A']]); g.fillRect(WX0, WY0, WX1 - WX0, CY - WY0 + 40);
-  g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(450, 930, 34, 70, -0.3, 0, 7); g.fill();
+  g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(450, 880, 34, 60, -0.3, 0, 7); g.fill();
   g.fillStyle = DEEP; g.fillRect(WX0, CY, WX1 - WX0, WY1 - CY);
   g.fillStyle = lin(g, 430, 0, 650, 0, [[0, '#8ACCE8'], [0.5, '#D8F2FF'], [1, '#8ACCE8']]); g.fillRect(430, CY + 30, 220, WY1 - CY); g.strokeStyle = INK; g.lineWidth = 6; g.strokeRect(430, CY + 30, 220, WY1 - CY);
   for (let i = 0; i < 5; i++) { g.strokeStyle = 'rgba(60,110,160,0.8)'; g.lineWidth = 10; g.beginPath(); g.moveTo(434, CY + 100 + i * 80); g.quadraticCurveTo(540, CY + 125 + i * 80, 646, CY + 100 + i * 80); g.stroke(); }
@@ -172,8 +172,8 @@ export function throatBoard(g, u, o = {}) { const mode = o.mode || 'yell';
     const V = neckScene(g, u, { mouth: 0.85 + 0.1 * sin(u * 25), a: 0.1 + 0.9 * slap, ves: 0.25 + 0.75 * ves, mic: 1, skin: o.skin });
     for (let i = 0; i < 3; i++) { const q = fr(u * 2.4 + i / 3), R = 230 + 420 * q; g.strokeStyle = `rgba(255,225,74,${0.9 * (1 - q)})`; g.lineWidth = 16; g.beginPath(); g.arc(540, 360, R, -PI * 0.88, -PI * 0.12); g.stroke(); }   // the scream out of his mouth
     for (let i = 0; i < 2; i++) { const q = fr(u * 3 + i / 2); g.strokeStyle = `rgba(255,225,74,${0.8 * (1 - q)})`; g.lineWidth = 8; g.beginPath(); g.moveTo(540, CY - 30 - 260 * q); g.lineTo(540, CY - 90 - 260 * q); g.stroke(); }   // the buzz going up the throat
-    tag(g, 'VOCAL CORDS', 30, 1230, 330, 120, WX0 + 30, CY, ss((u - 0.35) / 0.25), '#FFE14A');
-    tag(g, 'BLOOD VESSEL', 700, 1240, 360, 120, V[0], V[1] + 6, ss((u - (o.vesAt ?? 1.5)) / 0.25), '#FF8A9A'); }
+    tag(g, 'VOCAL CORDS', 20, 1170, 400, 140, WX0 + 30, CY, ss((u - 0.35) / 0.25), '#FFE14A');
+    tag(g, 'BLOOD VESSEL', 660, 1170, 400, 140, V[0], V[1] + 6, ss((u - (o.vesAt ?? 1.5)) / 0.25), '#FF8A9A'); }
   else { const at = o.at ?? 0.1, b = ss((u - at) / 0.35), hit = u > at ? exp(-(u - at) * 6) : 0;
     g.save(); g.translate(18 * hit * sin(u * 70), 0); const V = neckScene(g, u, { mouth: 0.7, a: 0.12 + 0.1 * abs(sin(u * 20)) * (1 - b), ves: u < at ? 0.9 + 0.1 * sin(u * 30) : 0, bleed: b, mic: 1, skin: o.skin });
     if (u > at) { g.save(); rr(g, WX0, WY0, WX1 - WX0, WY1 - WY0, 60); g.clip(); glow(g, V[0], V[1], 200, 'rgba(255,255,230,1)', 0.9 * hit);
@@ -191,7 +191,7 @@ export function scopeBoard(g, u, o = {}) { const sl = ss((u - 0.25) / 1.3);
   g.fillStyle = '#5AB8F0'; g.strokeStyle = INK; g.lineWidth = 8; for (let i = 0; i < 4; i++) { g.beginPath(); g.ellipse(HX - 50 + i * 38, HY - 6, 22, 30, 0.15, 0, 7); g.fill(); g.stroke(); }   // the gloved fingers over the handle
   g.beginPath(); g.moveTo(HX - 70, HY + 50); g.quadraticCurveTo(HX + 20, HY + 120, HX + 110, HY + 60); g.lineTo(1120, HY + 20); g.lineTo(1120, HY - 120); g.lineTo(HX + 90, HY - 30); g.closePath(); g.fill(); g.stroke();   // the glove + wrist
   g.fillStyle = '#F4F4F4'; g.beginPath(); g.moveTo(1010, HY - 150); g.lineTo(1120, HY - 170); g.lineTo(1120, HY + 60); g.lineTo(1020, HY + 40); g.closePath(); g.fill(); g.stroke();   // the white coat sleeve
-  tag(g, 'TINY CAMERA', 30, 1230, 340, 120, 540, lerp(WY0 - 20, CY - 30, sl) + 10, ss((u - 0.8) / 0.25), '#FFE14A');
+  tag(g, 'TINY CAMERA', 20, 1170, 400, 140, 540, lerp(WY0 - 20, CY - 30, sl) + 10, ss((u - 0.8) / 0.25), '#FFE14A');
   vig(g, 0.35, 520, 1250); grain(g, u); }
 
 // ---------- board: VICTORY ----------
