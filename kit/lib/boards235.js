@@ -107,11 +107,11 @@ export function ball(g, x, y, r) {   // a soccer ball resting at (x, y = the gro
 }
 // the V5 insert (no person rig): his arm over the couch arm-roll, drawn in plate px. (x, y) = the roll top, r = his head radius, skin/top colours, the hand sways
 export function armInsert(g, x, y, r, t, skin, top) {
-  const s = r / 183, sw = 0.06 * sin(t * 1.7), A = [x + 330 * s, y - 360 * s], E = [x + 10 * s, y - 34 * s], W = [x - 92 * s, y + 150 * s], ha = 0.25 + sw, C = [W[0] + sin(ha) * 95 * s, W[1] + cos(ha) * 95 * s];
+  const s = r / 183, sw = 0.06 * sin(t * 1.7), A = [x + 330 * s, y - 360 * s], E = [x + 10 * s, y - 34 * s], W = [x - 110 * s, y + 175 * s], ha = 0.25 + sw, C = [W[0] + sin(ha) * 105 * s, W[1] + cos(ha) * 105 * s];
   const limb = (P, Q, w, col) => { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = w + 12 * s; g.beginPath(); g.moveTo(P[0], P[1]); g.lineTo(Q[0], Q[1]); g.stroke(); g.strokeStyle = col; g.lineWidth = w; g.stroke(); };
-  limb(E, W, 58 * s, skin); limb(A, E, 74 * s, skin);
-  limb(A, [lerp(A[0], E[0], 0.55), lerp(A[1], E[1], 0.55)], 92 * s, top);   // the jersey sleeve
-  g.save(); g.translate(C[0], C[1]); g.rotate(-ha); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 40 * s, 62 * s, 0, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(0, 0, 33 * s, 55 * s, 0, 0, 7); g.fill();
+  limb(E, W, 96 * s, skin); limb(A, E, 112 * s, skin);
+  limb(A, [lerp(A[0], E[0], 0.55), lerp(A[1], E[1], 0.55)], 138 * s, top);   // the jersey sleeve
+  g.save(); g.translate(C[0], C[1]); g.rotate(-ha); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 54 * s, 80 * s, 0, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(0, 0, 47 * s, 73 * s, 0, 0, 7); g.fill();
   g.strokeStyle = 'rgba(0,0,0,0.35)'; g.lineWidth = 3 * s; for (const d of [-12, 0, 12]) { g.beginPath(); g.moveTo(d * s, 20 * s); g.lineTo(d * s, 52 * s); g.stroke(); } g.restore();
-  limb(W, [lerp(W[0], C[0], 0.25), lerp(W[1], C[1], 0.25)], 52 * s, skin);
+  limb(W, [lerp(W[0], C[0], 0.25), lerp(W[1], C[1], 0.25)], 84 * s, skin);
 }
