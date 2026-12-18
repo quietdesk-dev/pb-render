@@ -57,8 +57,8 @@ export function fork(g, hx, hy, tx, ty, W = 16, hot = 0) {
 }
 // ---------- smoke curls rising from (x, y), s = scale ----------
 export function smoke(g, x, y, s, u, a = 1) {
-  for (let i = 0; i < 5; i++) { const k = fr(u * 0.6 + i / 5), yy = y - k * 320 * s, xx = x + 40 * s * sin(u * 2 + i * 1.7 + k * 4);
-    g.fillStyle = `rgba(90,90,100,${a * 0.55 * (1 - k)})`; g.beginPath(); g.arc(xx, yy, (26 + 60 * k) * s, 0, 7); g.fill(); }
+  for (let i = 0; i < 5; i++) { const k = fr(u * 0.6 + i / 5), yy = y - k * 260 * s, xx = x + 170 * s * k + 30 * s * sin(u * 2 + i * 1.7 + k * 4);
+    g.fillStyle = `rgba(120,120,130,${a * 0.32 * (1 - k)})`; g.beginPath(); g.arc(xx, yy, (20 + 40 * k) * s, 0, 7); g.fill(); }
 }
 // ---------- sparks: a burst of blue-white zigzags around (x, y) ----------
 export function sparks(g, x, y, s, u, a = 1) {

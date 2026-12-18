@@ -17,11 +17,11 @@ CAST.doc = { ...REAL_CAST.docA };
 // ---- acts (standing behind the island; hands come from the shoulder; nothing above the shoulder line near the face) ----
 // jab247: the front hand jabs the fork down into the slot (a fast up-down), the back hand rests on the island edge
 ACTIONS.jab247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), j = 0.5 + 0.5 * sin(t * 13);
-  reach(P, 'F', [S[0] + 46, S[1] - 2 + 12 * j], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 56], 0.5); P.hF = 'fist';
+  reach(P, 'F', [S[0] + 46, S[1] - 16 + 12 * j], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 56], 0.5); P.hF = 'fist';
   P.head += 0.07 + 0.02 * j; P.lean += 0.05; P.ex = o.ex || 'determined'; P.mouth = 0.1 + 0.1 * j; return P; };
 // jam247 {stuckAt}: the front hand shoves the bagel down (two shoves) ... it won't go: a look of surprise
 ACTIONS.jam247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), at = o.stuckAt ?? 1.5, sh = t < at ? max(0, sin(t * 7)) : 0.2;
-  reach(P, 'F', [S[0] + 44, S[1] + 6 + 14 * sh], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 56], 0.5); P.hF = 'palm';
+  reach(P, 'F', [S[0] + 44, S[1] - 10 + 14 * sh], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 56], 0.5); P.hF = 'palm';
   P.head += 0.06; P.lean += 0.04 + 0.03 * sh; P.ex = t < at ? 'determined' : 'curious'; P.mouth = t < at ? 0.1 : 0.3; return P; };
 // fork247 {grabAt}: the front hand comes up from the island with the fork, he looks at it, set on it
 ACTIONS.fork247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.grabAt ?? 0.3)) / 0.35);
@@ -29,11 +29,11 @@ ACTIONS.fork247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
   P.head += 0.04 + 0.04 * k; P.ex = k > 0.5 ? 'determined' : 'focus'; P.mouth = 0.1; return P; };
 // zap247: locked rigid, the front hand stuck on the fork, the whole body buzzing
 ACTIONS.zap247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), bz = sin(t * 47), bz2 = sin(t * 39);
-  reach(P, 'F', [S[0] + 46 + 2 * bz, S[1] + 2 + 2 * bz2], 1.1); reach(P, 'B', [S[0] + 26 + 3 * bz2, S[1] + 40], 1.1); P.hF = 'fist'; P.hB = 'open';
+  reach(P, 'F', [S[0] + 46 + 2 * bz, S[1] - 14 + 2 * bz2], 1.1); reach(P, 'B', [S[0] + 26 + 3 * bz2, S[1] + 40], 1.1); P.hF = 'fist'; P.hB = 'open';
   P.lean += 0.03 * bz; P.head += 0.03 * bz2; P.ex = 'shocked'; P.mouth = 0.7; return P; };
 // jolt247 {at}: the shock throws him back: arms fly out to the sides (from the shoulders), then he sags, a hand to his chest
 ACTIONS.jolt247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), at = o.at ?? 0.5, j = max(0, sin(cl((t - at) / 0.45) * PI)), sg = ss((t - at - 0.5) / 0.4);
-  reach(P, 'F', [S[0] + lerp(46, 60, j) - 20 * sg, S[1] + lerp(4, 18, j) + 36 * sg], 1.1); reach(P, 'B', [S[0] + 10 + 22 * j, S[1] + 40 - 8 * j], 1.0); P.hF = sg > 0.5 ? 'palm' : 'open'; P.hB = 'open';
+  reach(P, 'F', [S[0] + lerp(46, 60, j) - 20 * sg, S[1] + lerp(-12, 10, j) + 40 * sg], 1.1); reach(P, 'B', [S[0] + 10 + 22 * j, S[1] + 40 - 8 * j], 1.0); P.hF = sg > 0.5 ? 'palm' : 'open'; P.hB = 'open';
   P.lean += -0.1 * j + 0.08 * sg + 0.03 * sin(t * 30) * (1 - sg); P.head += -0.06 * j + 0.08 * sg; P.ex = sg > 0.5 ? 'pain' : 'shocked'; P.mouth = 0.6 - 0.3 * sg; return P; };
 // bedUp247 (= bedUp239): PROPPED UP in the hospital bed, shoulders + both arms above the blanket, the hands rest on his chest/belly
 ACTIONS.bedUp247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), br = sin(t * 2.2);
@@ -58,12 +58,12 @@ export default function spec() {
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'almost') - 0.05, c2 = w(1, "Here's") - 0.05, c3 = w(2, 'he') - 0.05, c4 = w(2, 'gets') - 0.05, c5 = w(3, 'but') - 0.05, c6 = w(4, 'He') - 0.05, c7 = w(4, 'and') - 0.05;
   const c8 = w(4, 'wire') + 0.35, c9 = w(5, 'and') - 0.05, c10 = w(6, 'The') - 0.05, c11 = w(6, 'and') - 0.05, c12 = w(7, 'In') - 0.05, c13 = w(7, 'heartbeat') - 0.05;
-  const tGag = w(8, 'Back') - 0.05, c15 = w(8, 'unplugs') - 0.05, c16 = w(8, 'flips') - 0.05;
+  const tGag = w(8, 'Back') - 0.05, c15 = w(8, 'unplugs') - 0.05, c16 = w(8, 'it') - 0.05;   // the flip starts on the cut (0.2 s after 'flips'): V17 stays <= 2.5 s
   // ---- the island set-up: he stands behind it (clipped at its back edge), the toaster sits ON the island top in front of him ----
   const KI = 'kitchen2_i', clipK = pt(KI, 'islandBack')[1] - 4, yIs = lerp(pt(KI, 'islandBack')[1], pt(KI, 'islandTop')[1], 0.45);
   const island = (act, o) => { const q0 = X.place(KI, 'islandHead', 'hero', act, o, 0.25, 1); return X.place(KI, [q0.hx, clipK - 3.1 * q0.r, ppm(KI, 'islandHead')], 'hero', act, o, 0.25, 1); };
   // the toaster under the front hand (fixed per shot: x from the hand at tx), the fork from the live hand into the slot
-  const toastAt = (p, act, o, t0, tx) => { const h = X.jointAt(p, act, tx, o, 'CF'); return { x: h[0] - 0.25 * p.r * p.f, y: yIs, W: 2.3 * p.r }; };
+  const toastAt = (p, act, o, t0, tx) => { const h = X.jointAt(p, act, tx, o, 'CF'); return { x: h[0] - 0.15 * p.r * p.f, y: yIs, W: 2.0 * p.r }; };
   const forkIn = (p, act, o, t0, T, from = -1, to = 99, hot = 0) => (g, tl, v, t) => { if (t < t0 + from || t > t0 + to) return; const h = X.jointAt(p, act, t - t0, o, 'CF'), H = T.W * 0.62;
     B.fork(g, h[0], h[1], T.x, T.y - H + 0.25 * H, 0.16 * p.r, hot); };
   // ---------- V1 FRAME 0: behind the island, he jabs a fork into the smoking toaster (bright kitchen, already moving) ----------
@@ -99,7 +99,7 @@ export default function spec() {
   X.whip(c5, { dx: -150 });
   X.shot(KI, c5, c6, { label: '6 he grabs a metal fork', cam: X.KC(c5, [[c5, p6.hx + 0.5 * p6.r, p6.hy + 1.3 * p6.r, z6 * 0.97], [c6, p6.hx + 0.5 * p6.r, p6.hy + 1.25 * p6.r, z6 * 1.05]]),
     people: [X.who('me', p6, [[c5, 'fork247', o6]], { clipBelow: clipK })], fore: [layer(KI, 'island'),
-      (g, tl, v, t) => { B.toaster(g, T6.x + 0.6 * p6.r, T6.y, T6.W, { bagel: 0.55, glow: 0.6 }); B.smoke(g, T6.x + 0.6 * p6.r, T6.y - T6.W * 0.62, p6.r / 110, t, 0.6);
+      (g, tl, v, t) => { B.toaster(g, T6.x + 1.5 * p6.r, T6.y, T6.W, { bagel: 0.55, glow: 0.6 }); B.smoke(g, T6.x + 1.5 * p6.r, T6.y - T6.W * 0.62, p6.r / 110, t, 0.6);
         const h = X.jointAt(p6, 'fork247', t - c5, o6, 'CF'); B.fork(g, h[0], h[1] + 0.2 * p6.r, h[0] - 0.15 * p6.r, h[1] - 1.5 * p6.r, 0.16 * p6.r); }] });
   X.key(c5, c6, 'fork', (t) => { const h = X.jointAt(p6, 'fork247', t - c5, o6, 'CF'); return [h[0] - 0.4 * p6.r, h[1] - 1.6 * p6.r, h[0] + 0.4 * p6.r, h[1] + 0.4 * p6.r]; });
   // ---------- V7 "He digs into the slot,": the counter close (kitchen2_d): his hand + the fork dig into the toaster slot (insert) ----------
@@ -161,13 +161,13 @@ export default function spec() {
   X.whip(c15, { zoom: 0.16 });
   X.board(B.unplugBoard, c15, c16, { label: '16 board: dad unplugs it', bg: '#6C8FD8', o: { skin: CAST.dad.skin, sleeve: '#C0392B', pullAt: 0.12 }, cam: X.KC(c15, [[c15, 540, 960, 1.0], [c16, 540, 940, 1.06]], false) });
   // ---------- V17 "flips it over, and the bagel falls right out.": dad at the patio table lifts the toaster, turns it over; the bagel drops onto the table ----------
-  const YA = 'yard_a_dusk', oF = { liftAt: 0.05, flipAt: w(8, 'flips') - c16, dropAt: w(8, 'falls') - c16 }, qF = seated(YA, 'tblHip', 'dad', 'flip247', oF, 1), pF = qF.p, zF = X.headZ(pF, 380), yTab = pt(YA, 'tableTop')[1];
+  const YA = 'yard_a_dusk', oF = { liftAt: -0.3, flipAt: 0.02, dropAt: w(8, 'falls') - c16 }, qF = seated(YA, 'tblHip', 'dad', 'flip247', oF, 1), pF = qF.p, zF = X.headZ(pF, 380), yTab = pt(YA, 'tableTop')[1];
   const tPos = (t) => { const a = X.jointAt(pF, 'flip247', t - c16, oF, 'CF'), b = X.jointAt(pF, 'flip247', t - c16, oF, 'CB'); return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
   X.whip(c16, { dx: 150 });
   X.shot(YA, c16, END, { label: '17 dad flips it over, the bagel falls right out', cam: X.KC(c16, [[c16, pF.hx + 0.8 * pF.r, pF.hy + 2.0 * pF.r, zF * 0.92], [END, pF.hx + 0.9 * pF.r, pF.hy + 2.2 * pF.r, zF * 1.12]]),
     people: [X.who('dad', pF, [[c16, 'flip247', oF]])], fore: [layer(YA, 'patio'), (g, tl, v, t) => { const u = t - c16, W = 2.2 * pF.r, H = W * 0.62, P = tPos(t), fl = ss((u - oF.flipAt) / 0.35);
       B.toaster(g, P[0], P[1] + H * 0.35 + H / 2 * 0, W, { bagel: fl > 0.5 ? null : 0.55, flip: fl });
-      const d = u - oF.dropAt; if (d > 0) { const y0 = P[1] + H * 0.85, yE = yTab - 0.25 * W, y = min(yE, y0 + 2600 * d * d), land = y >= yE; B.bagel(g, P[0] + 0.1 * W, y, 0.75 * W, land ? 0 : d * 4); } }] });
+      const d = u - oF.dropAt; if (d > 0) { const y0 = P[1] + H * 0.85, yE = yTab + 0.55 * W, y = min(yE, y0 + 2600 * d * d), land = y >= yE, xb = P[0] + W * 0.9 * ss(d / 0.35); B.bagel(g, xb, y, 0.6 * W, land ? 0 : d * 5); } }] });
   X.key(c16, END, 'toaster', (t) => { const P = tPos(t), W = 2.2 * pF.r; return [P[0] - W / 2, P[1] - 0.4 * W, P[0] + W / 2, P[1] + 0.6 * W]; });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
