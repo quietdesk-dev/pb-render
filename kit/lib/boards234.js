@@ -132,11 +132,11 @@ export function tvOffBoard(g, u, o = {}) { const sq = ss(u / 0.32), sh = ss((u -
   g.fillStyle = 'rgba(255,255,255,0.08)'; g.beginPath(); g.moveTo(X0 + 40, Y0 + 20); g.lineTo(X0 + 340, Y0 + 20); g.lineTo(X0 + 140, Y0 + H - 20); g.lineTo(X0 + 20, Y0 + H - 20); g.closePath(); g.fill();
   g.fillStyle = fade > 0.5 ? '#3A3A40' : '#E8473B'; g.beginPath(); g.arc(X0 + W - 30, Y0 + H + 14, 9, 0, 7); g.fill();
   // his vision closing in from the edges (dark violet, never black over the whole frame)
-  const vr = lerp(1500, 820, ss(u / 1.4)); const gr = g.createRadialGradient(540, 860, vr * 0.45, 540, 860, vr); gr.addColorStop(0, 'rgba(20,10,40,0)'); gr.addColorStop(1, 'rgba(20,10,40,0.85)'); g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+  const vr = lerp(1500, 820, ss(u / 1.4)); const gr = g.createRadialGradient(540, 860, vr * 0.45, 540, 860, vr); gr.addColorStop(0, 'rgba(20,10,40,0)'); gr.addColorStop(1, 'rgba(40,20,80,0.6)'); g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
   grain(g, u); }
 
 // ---------- 4. his legs fold (low on the kitchen floor) ----------
-export function legsBoard(g, u, o = {}) { const C = HERO(), kn = ss((u - (o.foldAt ?? 0.3)) / 0.5), drop = 520 * ss((u - (o.foldAt ?? 0.3) - 0.1) / 0.6), wob = (1 - kn) * 10 * sin(u * 14);
+export function legsBoard(g, u, o = {}) { const C = HERO(), kn = ss((u - (o.foldAt ?? 0.3)) / 0.35), drop = 520 * ss((u - (o.foldAt ?? 0.3) - 0.1) / 0.6), wob = (1 - kn) * 10 * sin(u * 14);
   g.fillStyle = lin(g, 0, 0, 0, 900, [[0, '#F2A62A'], [1, '#E8902A']]); g.fillRect(0, 0, 1080, 1920);
   g.fillStyle = '#1E9A8A'; g.fillRect(0, 520, 1080, 360); g.fillStyle = shade('#1E9A8A', -0.2); for (let i = 0; i < 4; i++) g.fillRect(40 + i * 270, 560, 230, 280); g.fillStyle = '#F2C14A'; for (let i = 0; i < 4; i++) g.fillRect(140 + i * 270, 690, 40, 12);
   for (let j = 0; j < 12; j++) for (let i = -10; i < 10; i++) { const y0 = 880 + 1040 * (j / 12) ** 1.5, y1 = 880 + 1040 * ((j + 1) / 12) ** 1.5, s0 = 0.4 + 1.7 * (j / 12) ** 1.5, s1 = 0.4 + 1.7 * ((j + 1) / 12) ** 1.5;
