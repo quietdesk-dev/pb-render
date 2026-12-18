@@ -7,7 +7,7 @@ import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf } from './people.js';
 import { fitText } from '../lib/short.js';
 import * as B from '../lib/boards262.js';
-const ANG = ['kitchen_b', 'er2_a', 'er2_w', 'living_a_day', 'field_a', 'bath_s', 'bed_teen_a', 'class_orb', 'car_p', 'car_d', 'er2_c', 'bath_m', 'class_b', 'class_a'];
+const ANG = ['kitchen2_i', 'er2_a', 'er2_w', 'living_a_day', 'field_a', 'bath_s', 'bed_teen_a', 'class_orb', 'car_p', 'car_d', 'er2_c', 'bath_m', 'class_b', 'class_a'];
 const X = await S0('s262-skipped-water-er', ANG);
 const { sin, cos, max, min, PI, abs, atan2, hypot } = Math;
 CAST.hero = { ...REAL_CAST.guyE, beard: null, kind: 'tee', top: '#2F6FE8', pants: '#2A2E5A' };   // never change skin for a gag (red glow only)
@@ -19,7 +19,7 @@ CAST.teach = { ...REAL_CAST.girlD, kind: 'sweater', top: '#3EA86A', pants: '#344
 const mouthR = (P, yaw) => { const H = headOf(P), a = P.lean + P.head, mx = 0.86 * 0.9 * 11 * yaw, my = 0.86 * 18 + 2.5; return [H[0] + cos(a) * mx - sin(a) * my, H[1] + sin(a) * mx + cos(a) * my]; };
 const wav = (t) => 0.5 + 0.5 * sin(2 * PI * t / 0.9);   // the pain comes in waves (0.9 s)
 // push262 {g0, g1, a0, a1}: seated at the table, the front palm slides the glass (rig target g0 -> g1) away; "nah" (the head shake is the yaw)
-ACTIONS.push262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - o.a0) / (o.a1 - o.a0));
+ACTIONS.push262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o.stand ? {} : { seated: 1 }), S = shoulderOf(P), k = ss((t - o.a0) / (o.a1 - o.a0));
   const nb = ss((t - o.a1 - 0.05) / 0.25); reach(P, 'F', [lerp(lerp(o.g0[0], o.g1[0], k), S[0] + 36 + 3 * sin(t * 10), nb), lerp(lerp(o.g0[1], o.g1[1], k), S[1] + 14, nb)], lerp(0.15, -1.3, nb)); P.hF = nb > 0.5 ? 'spread' : 'palm'; reach(P, 'B', [S[0] + 24, S[1] + 52], 0.3); P.hB = 'palm';
   P.head += 0.06 + 0.04 * sin(t * 3); P.lean += 0.05 + 0.05 * k + 0.02 * sin(t * 2.3); P.ex = 'angry'; P.mouth = 0.06; return P; };
 // clutch262 {seated, bed, dangle}: both hands at his side (the kidney side), rocking in waves of pain
@@ -84,13 +84,15 @@ export default function spec() {
   const c1 = w(1, 'ended') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'he') - 0.05, c4 = w(2, 'and') - 0.05, c5 = w(3, 'hardly') - 0.05, c6 = w(3, 'and') - 0.05;
   const c7 = w(4, 'inside') - 0.05, c8 = w(4, 'pee') - 0.05, c9 = w(5, 'in') - 0.05, c10 = w(6, 'the') - 0.05, c11 = w(6, 'the', 1) - 0.05, c12 = w(7, 'a') - 0.05, c13 = w(7, 'the') - 0.05;
   const c14 = w(8, 'with') - 0.05, c15 = w(8, 'he') - 0.05, tGag = w(9, 'now') - 0.05, c17 = w(9, 'thinks') - 0.05;
-  // ---------- V1 FRAME 0 (kitchen_b table): he slides a full glass of water away, "nah" (head shake) ----------
-  const KB = 'kitchen_b', T1 = -0.5, yT = pt(KB, 'plate')[1] + 8, p1a = X.place(KB, 'seatHip', 'hero', 'calmWatch', { seated: 1 }, 0.25, 1, { by: 'hip' }), sG = 1.15 * p1a.r / 175;
-  const gx0 = p1a.hx + 0.85 * p1a.r, gx1 = p1a.hx + 1.45 * p1a.r, hy1 = yT - 0.5 * 175 * sG, hOff = 0.33 * p1a.r;
-  const o1 = { g0: toRig(p1a, [gx0 - hOff, hy1]), g1: toRig(p1a, [gx1 - hOff, hy1]), a0: 0.25, a1: 0.95 }, q1 = seated(KB, 'seatHip', 'hero', 'push262', o1), p1 = q1.p, z1 = X.headZ(p1, 450);
+  // ---------- V1 FRAME 0 (kitchen2_i, standing behind the island): he slides a full glass of water away, palm out "nah", head shake ----------
+  const KI = 'kitchen2_i', T1 = -0.5, clipK = pt(KI, 'islandBack')[1] - 4, yT = lerp(pt(KI, 'islandBack')[1], pt(KI, 'islandTop')[1], 0.45), F1 = -1;
+  const isl = (act, o) => { const q0 = X.place(KI, 'islandHead', 'hero', act, o, 0.25, F1); return X.place(KI, [q0.hx, clipK - 3.1 * q0.r, ppm(KI, 'islandHead')], 'hero', act, o, 0.25, F1); };
+  const p1a = isl('calmWatch', {}), sG = 1.1 * p1a.r / 175;
+  const gx0 = p1a.hx - 0.8 * p1a.r, gx1 = p1a.hx - 1.45 * p1a.r, hy1 = yT - 0.5 * 175 * sG, hOff = -0.33 * p1a.r;
+  const o1 = { stand: 1, g0: toRig(p1a, [gx0 - hOff, hy1]), g1: toRig(p1a, [gx1 - hOff, hy1]), a0: 0.25, a1: 0.95 }, p1 = isl('push262', o1), z1 = X.headZ(p1, 440);
   const gX = (t) => lerp(gx0, gx1, ss((t - T1 - o1.a0) / (o1.a1 - o1.a0)));
-  X.shot(KB, 0, c1, { label: '1 he slides the water away (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.55 * p1.r, p1.hy + 0.85 * p1.r, z1 * 0.97], [c1, p1.hx + 0.6 * p1.r, p1.hy + 0.8 * p1.r, z1 * 1.06]]),
-    people: [{ ...X.who('me', p1, [[T1, 'push262', o1]]), yawAt: (tl) => 0.4 + 0.5 * sin(tl * 11) * ss((tl - 0.25) / 0.2) }], fore: [layer(KB, 'mid'), (g, tl, v, t) => B.waterGlass(g, gX(t), yT, sG, t)] });
+  X.shot(KI, 0, c1, { label: '1 he slides the water away (frame 0)', cam: X.KC(0, [[0, p1.hx - 0.5 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97], [c1, p1.hx - 0.55 * p1.r, p1.hy + 1.45 * p1.r, z1 * 1.06]]),
+    people: [{ ...X.who('me', p1, [[T1, 'push262', o1]], { clipBelow: clipK }), yawAt: (tl) => 0.4 + 0.5 * sin(tl * 11) * ss((tl - 0.25) / 0.2) }], fore: [layer(KI, 'island'), (g, tl, v, t) => B.waterGlass(g, gX(t), yT, sG, t)] });
   X.key(0, c1, 'glass', (t) => [gX(t) - 45 * sG, yT - 175 * sG, gX(t) + 45 * sG, yT]);
   // ---------- V2 "ended up in the ER." (er2_a): propped up in the ER bed, both hands at his side, waves of pain ----------
   const EA = 'er2_a', o2 = { seated: 1, bed: 1 }, p2 = propped(EA, 'hero', 'clutch262', o2, 1, 1.7), z2 = X.headZ(p2, 400); sit(EA, { p: p2, act: 'clutch262', o: o2 });
