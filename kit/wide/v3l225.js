@@ -89,7 +89,7 @@ export default function spec() {
   const YB = 'yard_b', gY = pt(YB, 'griddle')[1], p4 = standOn(X, YB, 'cook', 'h225', 'grab225', { tgt: [0, 0] }, -1), z4 = X.headZ(p4, 420), grd = pt(YB, 'griddle'), G4 = { tgt: toRig(p4, [grd[0], grd[1] - 0.1 * p4.r]), pick: tGrabs + 0.2 - (tAnd2 - 0.1) };
   X.whip(tAnd2, { dx: 150 });
   X.shot(YB, tAnd2, tL3, { label: '4 he grabs a burger off the griddle', cam: X.KC(tAnd2, [[tAnd2, p4.hx - 0.5 * p4.r, p4.hy + (960 - 820) / z4, z4 * 0.97], [tL3, p4.hx - 0.5 * p4.r, p4.hy + (960 - 830) / z4, z4 * 1.04]]),
-    people: [X.who('me', p4, [[tAnd2 - 0.1, 'grab225', G4]], { clipBelow: gY - 0.15 * p4.r })], fore: [layer(YB, 'grill')] });
+    people: [X.who('me', p4, [[tAnd2 - 0.1, 'grab225', G4]], { clipBelow: gY - 0.8 * p4.r })], fore: [layer(YB, 'grill')] });
   // ---------- V5 [board] the sugar smell: the wasp flies to the can ----------
   X.whip(tL3, { zoom: 0.16 });
   X.board(B.canBoard, tL3, tAnd3, { label: '5 board: the wasp smells the sugar', bg: '#46A8F8', cam: X.KC(tL3, [[tL3, 540, 960, 1.0], [tAnd3, 540, 990, 1.05]], false) });
