@@ -10,16 +10,16 @@ const ANG = ['class_a', 'clinic_a', 'living_orb', 'kitchen2_i', 'class_b', 'bath
 const X = await S0('s240-picked-nose-bleeding', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.guyB, kind: 'tee', top: '#3FB86A', pants: '#2A2E5A' };
-CAST.mom = { ...REAL_CAST.girlA };   // black hair, darker skin: clearly not the hero's face
+CAST.mom = { ...REAL_CAST.girlD, skin: REAL_CAST.guyB.skin, top: '#8A4FC8' };   // 12-18 family ruling: his skin + blonde hair (a bun, a purple jacket: clearly her, not him)
 CAST.nurse = { ...REAL_CAST.nurseA };
 CAST.doc = { ...REAL_CAST.docA };
 // ---- acts (hands from the shoulder; the near hand travels on an arc in front of the chest, never over the eyes) ----
 // nose240 {m: 'pick'|'pinch'|'catch'|'rest', at, seated, dangle, down, ex, shockAt}: the front hand rises from the side to just under the nose:
 //   pick = the index finger points up at the nostril (small wiggle), pinch = a fist at the nose tip (the tissue is drawn by the spec), catch = palm under the nose
 ACTIONS.nose240 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), m = o.m || 'pick';
-  P.head += (o.down || 0) + 0.025 * sin(t * 2.3); const S = shoulderOf(P), Hd = headOf(P), up = o.at == null ? 1 : ss((t - o.at) / 0.35), arc = sin(PI * up), R = [S[0] + 24, S[1] + 62];
-  const T = m === 'pick' ? [Hd[0] + 13 + 1.0 * sin(t * 13), Hd[1] + 18 + 1.2 * sin(t * 17)] : m === 'pinch' ? [Hd[0] + 15, Hd[1] + 15 + 0.8 * sin(t * 4)] : m === 'catch' ? [Hd[0] + 25, Hd[1] + 31] : R;
-  const ang = m === 'pick' ? PI / 2 + 0.2 : m === 'pinch' ? 1.6 : m === 'catch' ? 1.3 : 1.1;
+  P.head += (o.down || 0) + 0.025 * sin(t * 2.3) + (m === 'pick' ? 0.02 * sin(t * 11) : 0); const S = shoulderOf(P), Hd = headOf(P), up = (o.at == null ? 1 : ss((t - o.at) / 0.35)) * (1 - ss((t - (o.until ?? 99)) / 0.35)), arc = sin(PI * up), R = [S[0] + 24, S[1] + 62];
+  const T = m === 'pick' ? [Hd[0] + 15, Hd[1] + 15] : m === 'pinch' ? [Hd[0] + 15, Hd[1] + 15 + 0.8 * sin(t * 4)] : m === 'catch' ? [Hd[0] + 25, Hd[1] + 31] : R;
+  const ang = m === 'pick' ? 1.6 : m === 'pinch' ? 1.6 : m === 'catch' ? 1.3 : 1.1;
   reach(P, 'F', [lerp(R[0], T[0], up) + 22 * arc, lerp(R[1], T[1], up)], lerp(1.1, ang, up)); P.hF = up > 0.5 ? (m === 'pick' ? 'point' : m === 'pinch' ? 'fist' : m === 'catch' ? 'palm' : 'open') : 'open';
   reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2); P.ex = t > (o.shockAt ?? 99) ? 'shocked' : o.ex || (m === 'pick' ? 'focus' : 'worried'); P.mouth = t > (o.shockAt ?? 99) ? 0.45 : 0.06; return P; };
 // desk240 {at}: at the desk he bows his head over his worksheet, both hands flat on the desk; at `at` the eyes go wide
@@ -47,7 +47,7 @@ export default function spec() {
   const NOSE = (p, act, o, t0, yaw) => (t) => { const tl = t - t0, P = ACTIONS[act](tl, o), H = X.jointAt(p, act, tl, o, 'Hd'), ha = P.lean + P.head, y = abs(yaw), sg = yaw < 0 ? -1 : 1, hk = (CAST[p.who] || {}).hk || 0.86;
     const lx = sg * (11 * y + 1 + y) * hk, ly = 10.5 * hk; return [H[0] + p.f * p.sc * (lx * cos(ha) - ly * sin(ha)), H[1] + p.sc * (lx * sin(ha) + ly * cos(ha))]; };
   const dripAt = (p, act, o, t0, yaw, k) => (g, tl, v, t) => { const N = NOSE(p, act, o, t0, yaw)(t); B.drip(g, N[0], N[1], 0.55 * p.r, p.r / 60, k(t)); };
-  const tissueAt = (p, act, o, t0, yaw, k) => (g, tl, v, t) => { const N = NOSE(p, act, o, t0, yaw)(t); B.redTissue(g, N[0] + p.f * 0.12 * p.r, N[1] + 0.12 * p.r, p.r / 48, k(t), 0.3 * p.f); };
+  const tissueAt = (p, act, o, t0, yaw, k) => (g, tl, v, t) => { const N = NOSE(p, act, o, t0, yaw)(t); B.redTissue(g, N[0] + p.f * 0.12 * p.r, N[1] + 0.12 * p.r, p.r / 48, 0.6 * k(t), 0.3 * p.f); };
   const YW = 0.9;   // the 3/4 face for every nose beat (the nose on the face edge, the hand under it)
   // ---- word times (exact cloud words) ----
   const c1 = w(1, "wouldn't") - 0.05, c2 = w(1, 'why') - 0.05, c3 = w(2, 'dry') - 0.05, c4 = w(3, 'scrapes') - 0.05, c5 = w(3, 'front') - 0.05, c6 = w(4, 'In') - 0.05, c7 = w(4, 'dripping') - 0.05;
@@ -113,7 +113,7 @@ export default function spec() {
   X.tops(c10, c11, [tissueAt(pW, 'nose240', o11, c10 - 1, YW, () => 1)]);
   // ---------- V12 "later, it's still pouring.": the two-shot (clinic_c), the nurse holds out a fresh tissue, his is soaked ----------
   const KC2 = 'clinic_c', o12 = { m: 'pinch', dangle: 1, ex: 'scared' }, q12 = seated(KC2, 'patHip', 'hero', 'nose240', o12, 1), q12n = seated(KC2, 'docHip', 'nurse', 'offer240', { dangle: 1 }, -1), pC = q12.p, pCn = q12n.p;
-  const zC = X.headZ(pC, 290), cxC = (pC.hx - pC.r + pCn.hx + pCn.r) / 2, cyC = (pC.hy + pCn.hy) / 2 + 1.0 * pC.r;
+  const zC = min(X.headZ(pC, 290), 1000 / (abs(pCn.hx - pC.hx) + 4.2 * pC.r)), cxC = (pC.hx + pCn.hx) / 2, cyC = (pC.hy + pCn.hy) / 2 + 1.0 * pC.r;
   X.whip(c11, { dx: -150 });
   X.shot(KC2, c11, c12, { label: "12 it's still pouring (the nurse, a fresh tissue)", cam: X.KC(c11, [[c11, cxC, cyC, zC * 0.97], [c12, cxC, cyC, zC * 1.04]]),
     people: [{ ...X.who('me', pC, [[c11 - 1, 'nose240', o12]]), yaw: YW }, X.who('nurse', pCn, [[c11 - 0.2, 'offer240', q12n.o]])],
@@ -141,16 +141,16 @@ export default function spec() {
   X.shot(CD, c15, c16, { label: '16 mom drives him home', cam: X.KC(c15, [[c15, p16.hx, p16.hy + 0.15 * p16.r, z16 * 0.96], [c16, p16.hx, p16.hy + 0.1 * p16.r, z16 * 1.04]]),
     people: [{ ...X.who('mom', p16, [[c15 - 1, q16.act, q16.o]]), yawAt: (tl) => lerp(0.15, 0.85, ss((tl - 0.3) / 0.3)) }], fore: [layer(CD, 'dash')] });
   // ---------- V17 "gauze stuffed up his nose.": his profile in the passenger seat (car_ps), the gauze plug sticking out ----------
-  const CP = 'car_ps', o17 = { m: 'rest', ex: 'tired' }, q17 = sit(CP, carRider(X, CP, 'hero', -1, 'nose240', o17)), p17 = q17.p, z17 = X.headZ(p17, 420);
+  const CP = 'car_ps', o17 = { m: 'pinch', at: 1.5, until: 2.3, ex: 'tired' }, q17 = sit(CP, carRider(X, CP, 'hero', -1, 'nose240', o17)), p17 = q17.p, z17 = X.headZ(p17, 420);
   X.whip(c16, { dx: -150 });
   X.shot(CP, c16, tGag, { label: '17 gauze stuffed up his nose (car profile)', cam: X.KC(c16, [[c16, p17.hx + 0.9 * p17.r * p17.f, p17.hy + 1.4 * p17.r, z17 * 0.97], [tGag, p17.hx + 0.85 * p17.r * p17.f, p17.hy + 1.35 * p17.r, z17 * 1.06]]),
     people: [{ ...X.who('me', p17, [[c16 - 1, 'nose240', q17.o]]), yaw: YW }], fore: [layer(CP, 'console')] });
-  X.tops(c16, tGag, [(g, tl, v, t) => { const N = NOSE(p17, 'nose240', q17.o, c16 - 1, YW)(t); B.gauzePlug(g, N[0], N[1], p17.f, p17.r / 50); }]);
+  X.tops(c16, tGag, [(g, tl, v, t) => { const N = NOSE(p17, 'nose240', q17.o, c16 - 1, YW)(t); B.gauzePlug(g, N[0], N[1], p17.f, p17.r / 32); }]);
   // ---------- V18 THE GAG (hard cut, music stops): picture day: the mottled blue backdrop, the stool, the PICTURE DAY banner; a forced grin + the gauze; FLASH ----------
   const oG = { flashAt: tPic - tGag + 0.1 }, qG = seated(KA, 'patHip', 'hero', 'grin240', oG, 1), pG = qG.p, zG = X.headZ(pG, 360), hipG = X.jointAt(pG, 'grin240', 0, oG, 'H')[1];
   X.shot(KA, tGag, END, { label: '18 gag: school picture day with gauze', so: { picday: 1 }, cam: X.KC(tGag, [[tGag, pG.hx, pG.hy + 1.6 * pG.r, zG * 0.95], [END, pG.hx, pG.hy + 1.5 * pG.r, zG * 1.03]]),
     people: [{ ...X.who('me', pG, [[tGag, 'grin240', oG]]), yaw: 0.35 }], fore: [(g, tl, v, t) => B.flash(g, pG.hx - 3 * pG.r, pG.hy - 1.5 * pG.r, 6 * pG.r, t > tPic + 0.1 ? 1 - ss((t - tPic - 0.1) / 0.45) : 0)] });
-  X.tops(tGag, END, [(g, tl, v, t) => { const N = NOSE(pG, 'grin240', oG, tGag, 0.35)(t); B.gauzePlug(g, N[0], N[1], pG.f, pG.r / 55); }]);
+  X.tops(tGag, END, [(g, tl, v, t) => { const N = NOSE(pG, 'grin240', oG, tGag, 0.35)(t); B.gauzePlug(g, N[0], N[1], pG.f, pG.r / 36); }]);
   // ---------- plates: seats, the clinic clock, the picture-day set ----------
   regPlate(KA, (g, tl, v, so, t) => { (SE[KA] || []).forEach((f) => f()); if (so.picday) B.picDay(g, pG.hx, pG.hy, pG.r, hipG, t); });
   regPlate(KW, (g, tl, v, so, t) => { (SE[KW] || []).forEach((f) => f()); if (so.clk) clockHands(g, CKW, RcW, 10 * 60 + 30 * ss((t - so.clk[0]) / (so.clk[1] - so.clk[0]))); });
