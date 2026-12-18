@@ -99,7 +99,7 @@ export default function spec() {
   // ---------- V3 "why. At soccer practice," (field_a at dusk): he bounces on his toes, ready ----------
   const FD = 'field_a', o3 = {}, p3 = standOn(X, FD, 'field', 'hero', 'ready252', o3, 1), z3 = X.headZ(p3, 400);
   X.whip(c2, { dx: -150 });
-  X.shot(FD, c2, c3, { label: '3 soccer practice (he bounces, ready)', cam: X.KC(c2, [[c2, p3.hx + 0.5 * p3.r, p3.hy + 1.6 * p3.r, z3 * 0.97], [c3, p3.hx + 0.4 * p3.r, p3.hy + 1.5 * p3.r, z3 * 1.04]]),
+  X.shot(FD, c2, c3, { label: '3 soccer practice (he bounces, ready)', cam: X.KC(c2, [[c2, p3.hx + 0.5 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.97], [c3, p3.hx + 0.4 * p3.r, p3.hy + 1.25 * p3.r, z3 * 1.04]]),
     people: [X.who('me', p3, [[c2, 'ready252', o3]])] });
   // ---------- V4 "a ball" (field_a insert, nobody): the ball rockets off the far grass straight at us ----------
   const gl = pt(FD, 'goal'), bx0 = gl[0] - 40, by0 = gl[1] + 420;
@@ -178,7 +178,7 @@ export default function spec() {
     people: [{ ...X.who('me', p16, [[c15, 'sniff252', q16.o]]), yaw: 0.5 }] });
   X.tops(c15, tGag, [puffAt(p16, 'sniff252', q16.o, c15, 0.5, () => 1, () => false)]);
   // ---------- V17 THE GAG, HARD CUT (music stops) "So he sniffs through every class, and nobody sits near him." (class_orb, 46 deg): empty desks all around ----------
-  const CO = 'class_orb', OR2 = X.orbit(CO, tGag, END, { yaw0: 0, u: (x) => 0.85 - 0.85 * ss(x) }), sn = [w(8, 'sniffs') - tGag - 0.05, w(8, 'class') - tGag + 0.1, w(8, 'near') - tGag];
+  const CO = 'class_orb', OR2 = X.orbit(CO, tGag, END, { yaw0: 0, u: (x) => 0.92 - 0.92 * ss(x) })   // full 1: 46 deg read < 45 after the settle -> 50 deg, sn = [w(8, 'sniffs') - tGag - 0.05, w(8, 'class') - tGag + 0.1, w(8, 'near') - tGag];
   const o17 = { sniffs: sn, desk: 1, ex: 'tired' }, p17 = X.place(CO, desk(CO), 'hero', 'sniff252', o17, 0.25, 1), z17 = X.headZ(p17, 360); sit(CO, { p: p17, act: 'sniff252', o: o17 });
   X.shot(CO, tGag, END, { label: '17 gag: he sniffs through class, nobody sits near him (orbit)', so: OR2.so, cam: X.KC(tGag, [[tGag, p17.hx, p17.hy + 1.5 * p17.r, z17 * 0.98], [END, p17.hx, p17.hy + 1.6 * p17.r, z17 * 1.02]]),
     people: [{ ...X.who('me', p17, [[tGag, 'sniff252', o17]], { clipBelow: 2012 }), yawAt: OR2.yawAt }] });

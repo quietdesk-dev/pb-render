@@ -6,6 +6,7 @@
 //   gutBoard   the gut wall cut-away: the earbud lies on the pink wall, its shell cracks, the little battery glows red, sizzle wisps, a dark burn spot grows
 // Plate-px FX: bud (a white earbud at an ear point), notes (rising music notes), beeps (pulsing rings from a point, e.g. his belly), spark (a ding sparkle)
 import { INK, cl, ss, lerp, fr } from './boards.js';
+import { fitText } from './short.js';   // W3a 12-18: labels on the phone board
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 
 // ---------- plate FX ----------
@@ -57,3 +58,34 @@ export function gutBoard(g, u, o = {}) { bg(g, '#F59AA6', '#A8344A'); const C = 
   g.save(); g.lineCap = 'round'; for (let i = 0; i < 5; i++) { const ph = fr(u * 1.4 + i / 5), x = B[0] - 80 + i * 40 + 20 * sin(u * 4 + i), y = B[1] - 70 - ph * 420; g.globalAlpha = hot * (1 - ph) * 0.8; g.strokeStyle = '#F4F0F0'; g.lineWidth = 16;
     g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 30 * sin(u * 6 + i), y - 60, x, y - 120); g.stroke(); } g.restore(); }
 const lerpC = (k) => { const a = [176, 184, 196], b = [255, 64, 32], c = a.map((v, i) => Math.round(lerp(v, b[i], cl(k)))); return `rgb(${c[0]},${c[1]},${c[2]})`; };
+
+// ---------- W3a 12-18: props + the phone board ----------
+const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
+// a phone (screen to us) centred at (x, y), height H, its screen lit with the bud app (k = 0..1 the play ring)
+export function phone(g, x, y, H, u, k = 0) { const W = 0.5 * H; g.save(); g.translate(x, y); g.fillStyle = INK; rr(g, -W / 2 - 4, -H / 2 - 4, W + 8, H + 8, 0.12 * W); g.fill();
+  g.fillStyle = '#7FE3FF'; rr(g, -W / 2 + 0.07 * W, -H / 2 + 0.06 * H, 0.86 * W, 0.88 * H, 0.08 * W); g.fill();
+  g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(0, -0.05 * H, 0.14 * W, 0.12 * W, 0, 0, 7); g.fill(); g.restore(); if (k > 0) beeps(g, [x, y - 0.05 * H], 0.35 * H, u, k); }
+// an X-ray film held up (top-left corner at hand h), w wide: ribs + a white earbud blob in the belly
+export function film(g, h, w, u) { const H = 1.25 * w; g.save(); g.translate(h[0] - 0.15 * w, h[1] - 0.9 * H); g.rotate(-0.06 + 0.02 * sin(u * 2)); g.fillStyle = INK; rr(g, -6, -6, w + 12, H + 12, 10); g.fill();
+  g.fillStyle = '#123056'; rr(g, 0, 0, w, H, 6); g.fill(); g.strokeStyle = 'rgba(220,235,255,0.8)'; g.lineWidth = 0.035 * w; g.lineCap = 'round'; g.beginPath(); g.moveTo(w / 2, 0.08 * H); g.lineTo(w / 2, 0.95 * H); g.stroke();
+  for (let i = 0; i < 5; i++) { g.beginPath(); g.ellipse(w / 2, 0.18 * H + i * 0.11 * H, 0.32 * w, 0.07 * H, 0, PI * 0.1, PI * 0.9); g.stroke(); }
+  g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(0.6 * w, 0.78 * H, 0.08 * w, 0.065 * w, 0, 0, 7); g.fill(); g.restore(); }
+// a little white medicine cup at the hand h, size s (px tall)
+export function medCup(g, h, s) { g.save(); g.translate(h[0], h[1] - 0.35 * s); g.fillStyle = INK; g.beginPath(); g.moveTo(-0.45 * s - 5, -0.5 * s - 5); g.lineTo(0.45 * s + 5, -0.5 * s - 5); g.lineTo(0.33 * s + 4, 0.5 * s + 4); g.lineTo(-0.33 * s - 4, 0.5 * s + 4); g.closePath(); g.fill();
+  g.fillStyle = '#F4F7FF'; g.beginPath(); g.moveTo(-0.45 * s, -0.5 * s); g.lineTo(0.45 * s, -0.5 * s); g.lineTo(0.33 * s, 0.5 * s); g.lineTo(-0.33 * s, 0.5 * s); g.closePath(); g.fill();
+  g.fillStyle = '#FF8A3D'; g.fillRect(-0.38 * s, -0.25 * s, 0.76 * s, 0.25 * s); g.restore(); }
+// belly rumble: wavy lines around C, size r, k = strength
+export function rumble(g, C, r, u, k = 1) { if (k <= 0) return; g.save(); g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const R = (0.7 + 0.25 * i) * r, a0 = -0.5 + 0.2 * sin(u * 9 + i);
+  g.globalAlpha = k * (0.9 - 0.2 * i); for (const [c, lw] of [[INK, 0.13 * r], ['#FFE14A', 0.07 * r]]) { g.strokeStyle = c; g.lineWidth = lw; for (const s of [-1, 1]) { g.beginPath(); for (let j = 0; j <= 8; j++) { const a = a0 + j * 0.12, rr2 = R + 0.06 * r * sin(j * 2.6 + u * 20); const x = C[0] + s * rr2 * cos(a), y = C[1] + rr2 * sin(a); j ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); } } } g.restore(); }
+// the PHONE BOARD: a big phone on the couch cushions, the bud app; on o.tapAt the PLAY SOUND button is pressed (a thumb press ring), the bud icon rings
+export function phoneBoard(g, u, o = {}) { bg(g, '#FF9F6A', '#B8366A'); const tap = o.tapAt ?? 0.6, k = ss((u - tap) / 0.15), cx = 540, cy = 980;
+  g.save(); g.fillStyle = '#E2577A'; for (let i = 0; i < 3; i++) { rr(g, -60 + i * 400, 1500 + 20 * sin(i * 2 + u), 420, 520, 80); g.fill(); } g.restore();   // couch cushions
+  g.save(); g.translate(cx, cy); g.rotate(-0.05 + 0.015 * sin(u * 2.4)); g.scale(1 + 0.02 * u, 1 + 0.02 * u);
+  g.fillStyle = 'rgba(0,0,0,0.25)'; rr(g, -300, -560, 620, 1150, 70); g.fill(); g.fillStyle = INK; rr(g, -320, -600, 640, 1180, 70); g.fill(); g.fillStyle = '#1B2333'; rr(g, -296, -576, 592, 1132, 52); g.fill();
+  g.fillStyle = '#F4F7FF'; rr(g, -270, -540, 540, 1060, 34); g.fill();
+  fitText(g, 'FIND MY BUDS', 0, -440, 440, 80, { col: '#1B2333' });
+  g.save(); g.translate(-90, -170); bud(g, [0, 0], 260, 1); g.restore(); g.save(); g.translate(110, -170); g.globalAlpha = 0.35; bud(g, [0, 0], 260, -1); g.restore();
+  fitText(g, 'LEFT BUD MISSING', 0, 40, 440, 64, { col: '#E8364A' });
+  const press = k * (1 - ss((u - tap - 0.25) / 0.2)); g.fillStyle = INK; rr(g, -220, 200, 440, 150, 75); g.fill(); g.fillStyle = k > 0 ? '#2FBF71' : '#3C8CE0'; rr(g, -210 + 8 * press, 210 + 8 * press, 420 - 16 * press, 130 - 16 * press, 65); g.fill();
+  fitText(g, 'PLAY SOUND', 0, 275, 340, 70, { col: '#FFFFFF' });
+  g.restore(); if (k > 0) beeps(g, [cx - 90, cy - 170], 420, u - tap, k); }
