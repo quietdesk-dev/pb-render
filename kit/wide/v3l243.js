@@ -7,7 +7,7 @@ import { REAL_CAST, SKIN, HAIRC } from '../lib/real.js';
 import { reach, shoulderOf, headOf, holdAt } from './people.js';
 import { addProp } from '../lib/acts.js';
 import * as BX from '../lib/boards243.js';
-const ANG = ['bath_m', 'er2_a', 'living_orb', 'yard_a', 'yard_b', 'bed_teen_a', 'bed_teen_a_dark', 'bed_teen_b_dark', 'bed_teen_s_dark', 'er2_b', 'bath_m_night'];
+const ANG = ['bath_m', 'er2_a', 'living_orb', 'yard_a', 'yard_b', 'bed_teen_a', 'bed_teen_a_dark', 'bath_m_night', 'living_b', 'er2_b'];
 const X = await S0('s243-stopped-brushing-teeth', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.guyC, kind: 'tee', top: '#F25C54', pants: '#2A3E6A' };   // never change skin for a gag
@@ -40,6 +40,9 @@ ACTIONS.gaspBed243 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: 'scared
 // V14: sitting up on the bed edge, gasping, the front hand at his throat, the back hand on his knee
 ACTIONS.sitGasp243 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'scared', seated: 1 }), Hd = headOf(P), S = shoulderOf(P), br = abs(sin(t * 6));
   P.lean += 0.12 + 0.04 * br; reach(P, 'F', [Hd[0] + 0.55 * R, Hd[1] + 1.55 * R], 0); P.hF = 'palm'; reach(P, 'B', [S[0] + 30, S[1] + 62], 0.3); P.hB = 'open'; P.ex = 'scared'; P.mouth = 0.5 + 0.3 * br; return P; };
+// V13/V14: standing, gasping, the front hand on the side of his neck (the neck243 target: a natural elbow), leaning
+ACTIONS.standGasp243 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'scared' }), Hd = headOf(P), S = shoulderOf(P), br = abs(sin(t * 6));
+  P.lean += (o.lean ?? 0.08) + 0.03 * br; reach(P, 'F', [Hd[0] + 0.85 * R, Hd[1] + 1.45 * R + 2 * br], 0); P.hF = 'palm'; reach(P, 'B', [S[0] + 14, S[1] + 56], 0.2); P.ex = 'scared'; P.mouth = 0.55 + 0.3 * br; return P; };
 // V18: the little brother scrubs (the brush is drawn by the spec at his front hand, the head of it at his mouth corner)
 ACTIONS.scrub243 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'determined' }), Hd = headOf(P), S = shoulderOf(P), sc = sin(t * 19);
   reach(P, 'F', [Hd[0] + 1.25 * R + 5 * sc, Hd[1] + 0.95 * R + 1.5 * sc], 0); P.hF = 'grip'; reach(P, 'B', [S[0] + 12, S[1] + 54], 0.2); P.ex = 'determined'; P.mouth = 0.3; P.head += 0.02 * sc; return P; };
@@ -48,8 +51,8 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1, hm = 0.25) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, hm, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const J = (p, act, o, t0, name) => (t) => X.jointAt(p, act, t - t0, o, name);
   const brushAt = (g, x, y, a, s, foam = 0) => { g.save(); g.translate(x, y); g.rotate(a); g.scale(s, s); BX.brushDraw(g); g.restore(); };
-  const throb = (p, act, o, t0, side = 1, k0 = 0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r, pu = 0.5 + 0.5 * sin(t * 12), x = h[0] + side * p.f * 0.62 * r, y = h[1] + 0.6 * r;
-    glow(g, x, y, (0.55 + 0.15 * pu) * r, 'rgba(255,40,40,0.9)', 0.45); for (let i = 0; i < 2; i++) { const rr = r * (0.3 + ((t * 1.6 + i * 0.5) % 1) * 0.7); g.strokeStyle = `rgba(255,60,60,${0.8 * (1 - (rr / r - 0.3) / 0.7)})`; g.lineWidth = 0.07 * r; g.beginPath(); g.arc(x, y, rr, 0, 7); g.stroke(); } };
+  const throb = (p, act, o, t0, side = 1, k0 = 0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r, pu = 0.5 + 0.5 * sin(t * 12), x = h[0] + side * p.f * 0.72 * r, y = h[1] + 0.78 * r;
+    glow(g, x, y, (0.4 + 0.1 * pu) * r, 'rgba(255,40,40,0.9)', 0.45); for (let i = 0; i < 2; i++) { const rr = r * (0.18 + ((t * 1.6 + i * 0.5) % 1) * 0.3); g.strokeStyle = `rgba(255,60,60,${0.8 * (1 - (rr / r - 0.18) / 0.3)})`; g.lineWidth = 0.07 * r; g.beginPath(); g.arc(x, y, rr, 0, 7); g.stroke(); } };
   const puff = (p, act, o, t0, tA) => (g, tl, v, t) => { const k = ss((t - tA) / 0.5); if (k <= 0) return; const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r, sk = CAST.hero.skin, x = h[0] + p.f * 0.62 * r, y = h[1] + 0.48 * r;
     g.save(); const gr = g.createRadialGradient(x - 0.1 * r * p.f, y - 0.1 * r, 0.05 * r, x, y, 0.5 * r * k); gr.addColorStop(0, sk); gr.addColorStop(0.75, sk); gr.addColorStop(1, 'rgba(0,0,0,0)');
     g.fillStyle = gr; g.beginPath(); g.ellipse(x, y, 0.46 * r * k, 0.4 * r * k, 0, 0, 7); g.fill(); g.strokeStyle = 'rgba(40,20,10,0.55)'; g.lineWidth = 0.04 * r; g.beginPath(); g.ellipse(x + 0.06 * r * p.f, y + 0.04 * r, 0.44 * r * k, 0.38 * r * k, 0, -0.2 * PI, 0.75 * PI); g.stroke();
@@ -113,33 +116,32 @@ export default function spec() {
   const O10 = { at: tSwells - tAnd5 + 0.15 }, p10 = standOn(X, BM, 'mir', 'hero', 'mirror243', O10, 1), z10 = X.headZ(p10, 440);
   X.whip(tAnd5, { dx: 150 });
   X.shot(BM, tAnd5, tL6, { label: '10 his jaw swells up (mirror)', cam: X.KC(tAnd5, [[tAnd5, p10.hx + 0.2 * p10.r, p10.hy + 100 / z10, z10 * 0.97], [tSwells + 0.3, p10.hx + 0.3 * p10.r, p10.hy + 90 / z10, z10 * 1.05], [tL6, p10.hx + 0.3 * p10.r, p10.hy + 90 / z10, z10 * 1.07]]),
-    people: [{ ...X.who('me', p10, [[tAnd5, 'mirror243', O10]]), front: true }], fore: [layer(BM, 'vanity')] });
+    people: [X.who('me', p10, [[tAnd5, 'mirror243', O10]])], fore: [layer(BM, 'vanity')] });
   X.tops(tAnd5, tL6, [puff(p10, 'mirror243', O10, tAnd5, tSwells - 0.05)]);
   // ---------- V11 [board] the infection spreads under his tongue and down his neck ----------
   X.whip(tL6, { zoom: 0.16 });
-  X.board(BX.neckBoard, tL6, tDown6 + 0.4, { label: '11 board: the swelling spreads under the tongue + down the neck', bg: '#F2A62A', o: { mode: 'spread' }, cam: X.KC(tL6, [[tL6, 540, 960, 1.0], [tDown6 + 0.4, 540, 1060, 1.08]], false) });
+  X.board(BX.neckBoard, tL6, tDown6, { label: '11 board: the swelling spreads under the tongue + down the neck', bg: '#F2A62A', o: { mode: 'spread' }, cam: X.KC(tL6, [[tL6, 540, 960, 1.0], [tDown6, 540, 1060, 1.08]], false) });
   // ---------- V12 down into his neck: night, a hand on his swollen neck (bed_teen_a_dark) ----------
   const BAD = 'bed_teen_a_dark', q12 = seated(BAD, X.proj(BAD, [-0.3, 0.54, -1.08]), 'hero', 'neck243', {}), p12 = q12.p, z12 = X.headZ(p12, 400);
-  X.whip(tDown6 + 0.4, { dx: -150 });
-  X.shot(BAD, tDown6 + 0.4, tL7, { label: '12 down into his neck (night, hand on his neck)', cam: X.KC(tDown6 + 0.4, [[tDown6 + 0.4, p12.hx, p12.hy + 1.4 * p12.r, z12 * 0.97], [tL7, p12.hx, p12.hy + 1.35 * p12.r, z12 * 1.04]]),
+  X.whip(tDown6, { dx: -150 });
+  X.shot(BAD, tDown6, tL7, { label: '12 down into his neck (night, hand on his neck)', cam: X.KC(tDown6, [[tDown6, p12.hx, p12.hy + 1.4 * p12.r, z12 * 0.97], [tL7, p12.hx, p12.hy + 1.35 * p12.r, z12 * 1.04]]),
     people: [X.who('me', p12, [[tDown6 - 0.5, 'neck243', q12.o]])], fore: [layer(BAD, 'mid'), neckGlow(p12, 'neck243', q12.o, tDown6 - 0.5)] });
-  // ---------- V13 his tongue gets pushed up: lying in bed, mouth wide, heaving (bed_teen_b_dark) ----------
-  const BB = 'bed_teen_b_dark', p13 = X.place(BB, 'lieHead', 'hero', 'gaspBed243', {}, 0.25, 1), z13 = X.headZ(p13, 420);
+  // ---------- V13 his tongue gets pushed up: at the mirror at night, mouth wide, the jaw still swollen (bath_m_night) ----------
+  const BN = 'bath_m_night', G13 = { lean: 0.04 }, p13 = standOn(X, BN, 'mir', 'hero', 'standGasp243', G13, 1), z13 = X.headZ(p13, 440);
   X.whip(tL7, { dx: 150 });
-  X.shot(BB, tL7, tAnd7, { label: '13 his tongue gets pushed up (in bed, gasping)', cam: X.KC(tL7, [[tL7, p13.hx + 1.0 * p13.r, p13.hy + 0.8 * p13.r, z13 * 0.94], [tAnd7, p13.hx + 1.0 * p13.r, p13.hy + 0.75 * p13.r, z13 * 1.03]]),
-    people: [X.who('me', p13, [[tL7 - 1, 'gaspBed243', {}]], { clipBelow: p13.hy + p13.r * 0.95 })], fore: [layer(BB, 'blanket')] });
-  // ---------- V14 he can barely breathe: he sits up on the bed edge, hand at his throat (bed_teen_s_dark) ----------
-  const BS = 'bed_teen_s_dark', q14 = seated(BS, 'seat', 'hero', 'sitGasp243', {}), p14 = q14.p, z14 = X.headZ(p14, 360);
+  X.shot(BN, tL7, tAnd7, { label: '13 his tongue gets pushed up (mirror at night, mouth wide)', cam: X.KC(tL7, [[tL7, p13.hx + 0.2 * p13.r, p13.hy + 100 / z13, z13 * 0.97], [tAnd7, p13.hx + 0.2 * p13.r, p13.hy + 95 / z13, z13 * 1.05]]),
+    people: [X.who('me', p13, [[tL7 - 0.6, 'standGasp243', G13]])], fore: [layer(BN, 'vanity'), neckGlow(p13, 'standGasp243', G13, tL7 - 0.6)] });
+  X.tops(tL7, tAnd7, [puff(p13, 'standGasp243', G13, tL7 - 0.6, tL7 - 2)]);
+  // ---------- V14 he can barely breathe: stumbling behind the couch, hand at his neck (living_b) ----------
+  const LB = 'living_b', G14 = { lean: 0.14 }, p14 = standOn(X, LB, 'behind', 'hero', 'standGasp243', G14, 1), z14 = X.headZ(p14, 400), hip14 = X.jointAt(p14, 'standGasp243', 0, G14, 'H')[1] + 0.3 * p14.r;
   X.whip(tAnd7, { dx: -150 });
-  X.shot(BS, tAnd7, tL8, { label: '14 he can barely breathe (sits up, hand at his throat)', cam: X.KC(tAnd7, [[tAnd7, p14.hx + 0.6 * p14.r, p14.hy + 1.5 * p14.r, z14 * 0.96], [tL8, p14.hx + 0.6 * p14.r, p14.hy + 1.45 * p14.r, z14 * 1.04]]),
-    people: [X.who('me', p14, [[tAnd7 - 0.4, 'sitGasp243', q14.o]])], fore: [neckGlow(p14, 'sitGasp243', q14.o, tAnd7 - 0.4)] });
+  X.shot(LB, tAnd7, tL8, { label: '14 he can barely breathe (behind the couch, hand at his neck)', cam: X.KC(tAnd7, [[tAnd7, p14.hx + 0.3 * p14.r, p14.hy + 1.3 * p14.r, z14 * 0.96], [tL8, p14.hx + 0.3 * p14.r, p14.hy + 1.25 * p14.r, z14 * 1.04]]),
+    people: [X.who('me', p14, [[tAnd7 - 0.4, 'standGasp243', G14]], { clipBelow: hip14 })], fore: [layer(LB, 'couch'), neckGlow(p14, 'standGasp243', G14, tAnd7 - 0.4)] });
   // ---------- V15 in the ER, doctors: the doctor at his bed with the chart, mask on (er2_b) ----------
-  const EB = 'er2_b', pB = X.place(EB, 'head', 'hero', 'sleepHead', { at: 99 }, 0.25, 1), pD = X.place(EB, 'doc', 'doc243', 'docBoard', { at: 0.3 }, 0.25, 1);
-  const x0B = pD.hx - 1.6 * pD.r, x1B = pB.hx + 1.6 * pB.r, zB = min(X.headZ(pB, 360), 1040 / (x1B - x0B));
+  const EB = 'er2_b', pD = X.place(EB, 'doc', 'doc243', 'docBoard', { at: 0.3 }, 0.25, 1), zD = X.headZ(pD, 400);
   X.whip(tL8, { dx: 150 });
-  X.shot(EB, tL8, tKeep, { label: '15 in the ER, the doctor at his bed', so: { calm: 1 }, cam: X.KC(tL8, [[tL8, (x0B + x1B) / 2, (pB.hy + pD.hy) / 2 + 1.1 * pD.r, zB * 0.97], [tKeep, (x0B + x1B) / 2, (pB.hy + pD.hy) / 2 + 1.05 * pD.r, zB * 1.03]]),
-    people: [X.who('doc', pD, [[tL8 - 0.3, 'docBoard', { at: 0.3 }]]), { ...X.who('me', pB, [[tL8 - 2, 'sleepHead', { at: 99 }]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }], fore: [layer(EB, 'mid')] });
-  X.tops(tL8, tKeep, [maskOn(pB, 'sleepHead', { at: 99 }, tL8 - 2)]);
+  X.shot(EB, tL8, tKeep, { label: '15 in the ER, the doctor checks his chart', so: { calm: 1 }, cam: X.KC(tL8, [[tL8, pD.hx + 0.4 * pD.r, pD.hy + 1.4 * pD.r, zD * 0.97], [tKeep, pD.hx + 0.4 * pD.r, pD.hy + 1.35 * pD.r, zD * 1.04]]),
+    people: [X.who('doc', pD, [[tL8 - 0.3, 'docBoard', { at: 0.3 }]])], fore: [layer(EB, 'mid')] });
   // ---------- V16 keep his airway open: the mask, the monitor steady (er2_a) ----------
   X.whip(tKeep, { dx: -150 });
   X.shot(EA, tKeep, tDrain, { label: '16 they keep his airway open (mask, monitor steady)', so: { calm: 1 }, cam: X.KC(tKeep, [[tKeep, pE.hx - 0.7 * pE.r, pE.hy + 0.9 * pE.r, zE * 1.0], [tDrain, pE.hx - 0.6 * pE.r, pE.hy + 0.85 * pE.r, zE * 1.06]]),
@@ -149,12 +151,12 @@ export default function spec() {
   X.whip(tDrain, { zoom: 0.16 });
   X.board(BX.neckBoard, tDrain, tGag, { label: '17 board: the tube drains the swelling', bg: '#4AA8F0', o: { mode: 'drain' }, cam: X.KC(tDrain, [[tDrain, 540, 1000, 1.0], [tGag, 540, 1060, 1.06]], false) });
   // ---------- V18 THE GAG (hard cut, music stops): that night his little brother scrubs his teeth, foam everywhere (bath_m_night) ----------
-  const BN = 'bath_m_night', pK = X.place(BN, 'mirHead', 'bro243', 'scrub243', {}, 0.25, 1), zK = X.headZ(pK, 400), sK = (pK.rh || pK.r) / 9;
+  const pK = standOn(X, BN, 'mir', 'bro243', 'scrub243', {}, 1), zK = X.headZ(pK, 400), sK = (pK.rh || pK.r) / 9;
   const brushK = (g, tl, v, t) => { const c = X.jointAt(pK, 'scrub243', t - tGag, {}, 'CF'), h = X.jointAt(pK, 'scrub243', t - tGag, {}, 'Hd'), r = pK.rh || pK.r;
     brushAt(g, c[0], c[1], pK.f > 0 ? PI + 0.08 : 0.08, sK);
     for (let i = 0; i < 9; i++) { const a = i * 0.9 + t * 3, rr = (0.07 + 0.05 * ((i * 7) % 3)) * r; g.fillStyle = i % 3 ? '#FFFFFF' : '#DDF4FF'; g.beginPath(); g.arc(h[0] + pK.f * 0.15 * r + 0.32 * r * cos(a), h[1] + 0.62 * r + 0.12 * r * sin(a * 1.3), rr, 0, 7); g.fill(); } };
-  X.shot(BN, tGag, tFor9, { label: '18 gag: that night his little brother scrubs his teeth', cam: X.KC(tGag, [[tGag, pK.hx + 0.4 * pK.r, pK.hy + 100 / zK, zK * 0.97], [tFor9, pK.hx + 0.4 * pK.r, pK.hy + 95 / zK, zK * 1.05]]),
-    people: [{ ...X.who('kid', pK, [[tGag, 'scrub243', {}]]), front: true }], fore: [layer(BN, 'vanity')] });
+  X.shot(BN, tGag, tFor9, { label: '18 gag: that night his little brother scrubs his teeth', cam: X.KC(tGag, [[tGag, pK.hx + 0.4 * pK.r, pK.hy + 0.9 * pK.r, zK * 0.97], [tFor9, pK.hx + 0.4 * pK.r, pK.hy + 0.85 * pK.r, zK * 1.05]]),
+    people: [X.who('kid', pK, [[tGag, 'scrub243', {}]])], fore: [layer(BN, 'vanity')] });
   X.tops(tGag, tFor9, [brushK]);
   X.key(tGag, tFor9, 'brush', (t) => { const c = X.jointAt(pK, 'scrub243', t - tGag, {}, 'CF'); return [c[0] - 8 * sK, c[1] - 2 * sK, c[0] + 8 * sK, c[1] + 2 * sK]; });
   // ---------- V19 [board] for ten minutes: the stopwatch hits 10:00, the foam piles up ----------
@@ -163,7 +165,7 @@ export default function spec() {
   regPlate(EA, (g, tl, v, so, t) => { const M = pt(EA, 'monitor'); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); else glow(g, M[0], M[1], 300, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
   regPlate(EB, (g, tl, v, so, t) => { const M = pt(EB, 'monitor'); glow(g, M[0], M[1], 280, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
   for (const a of [LO, YA, BA, BAD, BS]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  for (const a of [BM, YB, BB, BN]) regPlate(a);
+  for (const a of [BM, YB, BN, LB]) regPlate(a);
   // ---------- captions + sound ----------
   X.caps({ em: ['brushing', 'died.', 'summer,', 'lazy', 'cavity', 'root', 'throbs,', 'other', 'infected,', 'swells', 'tongue', 'neck.', 'breathe.', 'er,', 'airway', 'drain', 'little', 'brother', 'ten', 'minutes'], yAt: () => 1400 });
   X.sf(relT - 0.05, 'thump', -16); X.sf(tAlmost - 0.1, 'whoosh', -12); X.sf(tAlmost + 0.1, 'heartbeat', -12);
