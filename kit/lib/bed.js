@@ -46,11 +46,11 @@ export function bedInject(sc) {
 }
 
 function bedBody(a, C, H0, d2, kpm) {
-  const r = H0.r, dn = [0, 1], a1 = nz(add(d2, dn, 0.5)), a2 = d2, n1 = perp(a1), n2 = perp(a2), nd = perp(d2);   // the body lies ALONG the bed axis; the shoulders turn half-way to the upright head
+  const r = H0.r, dn = [0, 1], a1 = nz(add(dn, d2, 0.25)), a2 = d2, n1 = perp(a1), n2 = perp(a2), nd = perp(d2);   // the chest + arms sit upright under the upright head (a1 ~ down); the bump under the blanket lies ALONG the bed axis (a2 = d2)
   const m = max(3.5 * r, min(10 * r, kpm));   // px per metre along the bed (foreshortened)
   const sk = C.skin || '#D9A178', top = C.top || '#5E6A8A', long = LONG.has(C.kind), lw = 0.042 * r;
   // the blanket part (fixed on the bed, from the rest head H0)
-  const N0 = add(H0.h, dn, 0.95 * r), Sc0 = add(N0, a1, 0.25 * r), F0 = add(Sc0, a1, 0.95 * r);
+  const N0 = add(H0.h, dn, 0.95 * r), Sc0 = add(N0, a1, 0.25 * r), F0 = add(Sc0, a1, 0.85 * r);
   const T1 = add(F0, a2, max(1.1 * r, 0.2 * m)), Hp = add(T1, a2, max(1.0 * r, 0.22 * m)), Kn = add(Hp, a2, 0.45 * m), Ft = add(Hp, a2, 0.9 * m);
   const spine = [[F0, 1.32], [T1, 1.34], [Hp, 1.22], [Kn, 0.9], [Ft, 0.78]];
   const edges = (rise) => { const L = [], R = [];
@@ -84,9 +84,9 @@ function bedBody(a, C, H0, d2, kpm) {
     // 4 the body bump under the blanket (shading only: the plate's blanket colour shows through): a soft dark rim inside the edge, a lit ridge, an outline
     { const [L, R] = edges(br); g.save(); path(g, L, R); g.clip();
       g.fillStyle = 'rgba(30,20,60,0.10)'; g.fillRect(F0[0] - 30 * r, F0[1] - 30 * r, 60 * r, 60 * r);
-      path(g, L, R); g.strokeStyle = 'rgba(30,20,60,0.34)'; g.lineWidth = 0.7 * r; g.stroke();
+      path(g, L, R); g.strokeStyle = 'rgba(30,20,60,0.42)'; g.lineWidth = 0.8 * r; g.stroke();
       g.beginPath(); g.moveTo(...spine[0][0]); for (let i = 1; i < spine.length; i++) g.lineTo(...spine[i][0]); g.strokeStyle = 'rgba(255,255,255,0.30)'; g.lineWidth = 1.0 * r; g.stroke(); g.lineWidth = 0.45 * r; g.strokeStyle = 'rgba(255,255,255,0.22)'; g.stroke();
-      g.restore(); path(g, L, R); g.strokeStyle = 'rgba(18,12,30,0.62)'; g.lineWidth = lw * 1.2; g.stroke();
+      g.restore(); path(g, L, R); g.strokeStyle = 'rgba(18,12,30,0.7)'; g.lineWidth = lw * 1.5; g.stroke();
       for (const sd of [-1, 1]) { const f = add(add(Ft, nd, sd * 0.4 * r), d2, 0.3 * r); g.beginPath(); g.ellipse(f[0], f[1], 0.46 * r, 0.4 * r, atan2(d2[1], d2[0]), 0, 2 * PI); g.fillStyle = 'rgba(30,20,60,0.12)'; g.fill(); g.strokeStyle = 'rgba(18,12,30,0.55)'; g.lineWidth = lw; g.stroke(); } }
     // 5 the sheet fold across the chest (a pale band with a soft wave)
     { const F = add(F0, lift), A = add(F, n1, -1.6 * r), B = add(F, n1, 1.6 * r), th = 0.42 * r, up = add([0, 0], a1, -0.12 * r), dw = add([0, 0], a1, th - 0.12 * r);
@@ -95,19 +95,19 @@ function bedBody(a, C, H0, d2, kpm) {
       g.fillStyle = '#EEF0F6'; g.fill(); g.strokeStyle = INK; g.lineWidth = lw; g.stroke();
       g.strokeStyle = 'rgba(70,80,120,0.28)'; g.lineWidth = 0.06 * r; g.beginPath(); g.moveTo(...add(add(A, n1, 0.3 * r), a1, 0.1 * r)); g.lineTo(...add(add(B, n1, -0.3 * r), a1, 0.1 * r)); g.stroke(); }
     // 6 both arms from the shoulders, lying ON the blanket: the upper arm along the side, the forearm folded in over the belly, small flat hands
-    { const arms = [-1, 1].map((sd) => { const S = add(add(Sc, n1, sd * 1.0 * r), a1, 0.18 * r), E = add(add(add(Sc0, n1, sd * 1.12 * r), a2, 1.5 * r), lift), W = add(add(add(E, a2, 0.42 * r), n2, -sd * 0.72 * r), lift, 0.6), u = nz([W[0] - E[0], W[1] - E[1]]), Hn = add(W, u, 0.2 * r); return { sd, S, E, W, Hn, u }; });
+    { const arms = [-1, 1].map((sd) => { const S = add(add(Sc, n1, sd * 1.0 * r), a1, 0.15 * r), E = add(add(add(Sc0, n1, sd * 1.2 * r), a1, 1.05 * r), lift), W = add(add(add(E, a1, 0.3 * r), n1, -sd * 0.78 * r), lift, 0.6), u = nz([W[0] - E[0], W[1] - E[1]]); return { sd, S, E, W, u }; });   // upper arm down the side, forearm across the blanket toward the middle
       const UA = 0.4 * r, FA = 0.36 * r;
       for (const q of arms) { g.strokeStyle = INK; g.lineWidth = UA + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.stroke(); g.lineWidth = FA + 2 * lw; g.beginPath(); g.moveTo(...q.E); g.lineTo(...q.W); g.stroke(); }
       for (const q of arms) { const sl = [lerp2(q.S, q.E, 0.5)];
         g.strokeStyle = long ? top : sk; g.lineWidth = UA; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.stroke(); g.lineWidth = FA; g.beginPath(); g.moveTo(...q.E); g.lineTo(...q.W); g.stroke();
         if (!long) { g.strokeStyle = INK; g.lineWidth = 0.52 * r + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...sl[0]); g.stroke(); g.strokeStyle = top; g.lineWidth = 0.52 * r; g.stroke(); }
-        g.strokeStyle = 'rgba(20,10,30,0.16)'; g.lineWidth = 0.12 * r; g.beginPath(); g.moveTo(...add(q.S, n1, q.sd * 0.13 * r)); g.lineTo(...add(q.E, n2, q.sd * 0.13 * r)); g.stroke();
+        g.strokeStyle = 'rgba(20,10,30,0.16)'; g.lineWidth = 0.12 * r; g.beginPath(); g.moveTo(...add(q.S, n1, q.sd * 0.13 * r)); g.lineTo(...add(q.E, n1, q.sd * 0.13 * r)); g.stroke();
         if (long) { const c = q.W; g.fillStyle = shade(top, -0.18); g.beginPath(); g.ellipse(c[0], c[1], 0.23 * r, 0.13 * r, atan2(q.u[1], q.u[0]) + PI / 2, 0, 2 * PI); g.fill(); } }
       // a flat hand, palm down: wider than the wrist, three finger gaps at the tip, the thumb toward the head
-      for (const q of arms) { g.save(); g.translate(...q.W); g.rotate(atan2(q.u[1], q.u[0])); const th = (a2[0] * q.u[1] - a2[1] * q.u[0]) >= 0 ? 1 : -1;   // the thumb points up the body (toward the head)
+      for (const q of arms) { g.save(); g.translate(...q.W); g.rotate(atan2(q.u[1], q.u[0])); const th = (a1[0] * q.u[1] - a1[1] * q.u[0]) >= 0 ? 1 : -1;   // the thumb points up the body (toward the head)
         g.fillStyle = sk; g.strokeStyle = shade(sk, -0.42); g.lineWidth = lw;
         g.beginPath(); g.ellipse(0.1 * r, th * 0.2 * r, 0.13 * r, 0.075 * r, th * 0.5, 0, 2 * PI); g.fill(); g.stroke();
-        g.beginPath(); g.roundRect(-0.04 * r, -0.23 * r, 0.44 * r, 0.46 * r, 0.16 * r); g.fill(); g.stroke();
+        g.beginPath(); g.roundRect(-0.04 * r, -0.2 * r, 0.44 * r, 0.4 * r, 0.17 * r); g.fill(); g.stroke();
         g.strokeStyle = shade(sk, -0.3); g.lineWidth = 0.025 * r; for (const y of [-0.08, 0.04]) { g.beginPath(); g.moveTo(0.26 * r, y * r + 0.02 * r); g.lineTo(0.39 * r, y * r + 0.02 * r); g.stroke(); }
         g.restore(); } }
     g.restore();
