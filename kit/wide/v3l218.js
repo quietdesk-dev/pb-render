@@ -30,7 +30,7 @@ export default function spec() {
     g.fillStyle = 'rgba(0,0,0,0.15)'; g.beginPath(); g.ellipse(x + 0.25 * R, y + 0.2 * R, R * 0.75, R * 0.7, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,0.3)'; g.beginPath(); g.ellipse(x - 0.4 * R, y - 0.45 * R, R * 0.35, R * 0.2, -0.5, 0, 7); g.fill(); };
   // ---- word times (cloud take, exact) ----
   const tTwo = w(1, 'two') - 0.05, tHere = w(1, "Here's") - 0.05, tL2 = w(2, 'The') - 0.05, tHe2 = w(2, 'he') - 0.05, tL3 = w(3, 'At') - 0.05, tSo3 = w(3, 'so') - 0.05;
-  const tL4 = w(4, 'Week') - 0.05, tAnd4 = w(4, 'and') - 0.05, tGoes = w(4, 'goes'), tL5 = w(5, 'By') - 0.05, tIt5 = w(5, 'it') - 0.05, tL6 = w(6, 'At') - 0.05, tCol = w(6, 'collapses.'), tThe6 = w(6, 'The') - 0.05, tShows = w(6, 'shows') - 0.05;
+  const tL4 = w(4, 'Week') - 0.05, tAnd4 = w(4, 'and') - 0.05, tGoes = w(4, 'goes'), tL5 = w(5, 'By') - 0.05, tIt5 = w(5, 'it') - 0.05, tL6 = w(6, 'At') - 0.05, tCol = w(6, 'collapses'), tThe6 = w(6, 'The') - 0.05, tShows = w(6, 'shows') - 0.05;
   const tL7 = w(7, 'Surgeons') - 0.05, tOf7 = w(7, 'of') - 0.05, tEleven = w(7, 'eleven'), tL8 = w(8, 'When') - 0.05, tMom = w(8, 'mom') - 0.25, tGag = w(8, 'and') - 0.05, tSends = w(8, 'sends');
   // ---------- V1 frame 0: in class, he squirms at his desk, holding it (class_a) ----------
   const CA = 'class_a', CAO = { seated: 1, at: 0.05, rock: 1 }, pa = X.place(CA, [pt(CA, 'head')[0], pt(CA, 'deskTop')[1] - 0.4 * ppm(CA, 'head'), ppm(CA, 'head')], 'hero', 'bellyClutch', CAO, 0.25, 1), zA = X.headZ(pa, 400), clipA = pt(CA, 'deskTop')[1] + 30;
@@ -65,7 +65,7 @@ export default function spec() {
   X.shot(LA, tSo3, tL4, { label: '6 so he holds it again (on the couch)', cam: X.KC(tSo3, [[tSo3, pL.hx + 0.3 * pL.r, pL.hy + 1.4 * pL.r, zL * 0.97], [tL4, pL.hx + 0.3 * pL.r, pL.hy + 1.35 * pL.r, zL * 1.05]]),
     people: [X.who('me', pL, [[tSo3 - 0.4, 'hold218', qL.o]])], fore: [layer(LA, 'table')] });
   // ---------- V7 [board] week by week, his gut stretches (the long balloon, WEEK 1-4) ----------
-  const wk = [w(4, 'Week') - tL4, w(4, 'week,') - tL4, w(4, 'gut') - tL4, w(4, 'stretches,') - tL4 + 0.2];
+  const wk = [w(4, 'Week') - tL4, w(4, 'week') - tL4, w(4, 'gut') - tL4, w(4, 'stretches') - tL4 + 0.2];
   X.whip(tL4, { zoom: 0.16 });
   X.board(B.gutBoard, tL4, tAnd4, { label: '7 board: week by week the gut stretches', bg: '#C8604A', o: { weekAt: wk }, cam: X.KC(tL4, [[tL4, 540, 960, 1.0], [tAnd4, 540, 990, 1.07]], false) });
   // ---------- V8 and the urge goes away: on the bed edge gaming, the red URGE bubble over his head fades out (bed_teen_a) ----------
