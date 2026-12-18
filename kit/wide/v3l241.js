@@ -5,7 +5,7 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, standOn, 
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf } from './people.js';
 import * as BX from '../lib/boards241.js';
-const ANG = ['kitchen_a', 'er2_a', 'kitchen_e', 'kitchen_w', 'living_orb', 'bath_m', 'bath_s', 'bath_w', 'or_s'];
+const ANG = ['kitchen_a', 'er2_a', 'kitchen_b', 'kitchen_w', 'living_orb', 'bath_m', 'bath_s', 'bath_w', 'or_s'];
 const X = await S0('s241-bumped-head-felt-fine', ANG);
 const { sin, cos, max, min, PI, abs, exp } = Math;
 CAST.hero = { ...REAL_CAST.guyB, kind: 'tee', top: '#F07A2A', pants: '#2A2E5A' };
@@ -16,12 +16,12 @@ const R = 31;   // rig head radius (rig units)
 // the bonk: o.dips = [[tLocal, dip in head radii (down)], ...] eased; o.hit = the slam (head snaps, pain); o.rub = the back hand to the top-back of his head; o.grin = happy
 const dipAt = (D, t) => { if (!D || !D.length) return 0; if (t <= D[0][0]) return D[0][1]; for (let i = 1; i < D.length; i++) if (t <= D[i][0]) { const [a, va] = D[i - 1], [b, vb] = D[i]; return lerp(va, vb, ss((t - a) / max(1e-3, b - a))); } return D[D.length - 1][1]; };
 ACTIONS.bonk241 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'calm' }), hit = o.hit ?? 99, kn = t > hit ? exp(-(t - hit) * 3.2) : 0;
-  const b = cl(dipAt(o.dips, t) / 1.6); P.lean += 0.8 * b; P.head += 0.35 * b;   // bent over the counter -> straightens up (feet stay on the floor)
-  if (t > hit) { P.head += 0.3 * kn; P.ry += 8 * kn; P.ex = 'pain'; P.mouth = 0.5 * kn; }
+  const b = cl(dipAt(o.dips, t) / 1.6); P.lean += 0.6 * b; P.head += 0.3 * b;   // bent over the counter -> straightens up (feet stay on the floor)
+  if (t > hit) { P.head += 0.3 * kn; P.ex = 'pain'; P.mouth = 0.5 * kn; }
   if (t > (o.rub ?? 99)) { const k = ss((t - o.rub) / 0.3), Hd = headOf(P), S = shoulderOf(P); reach(P, 'B', [lerp(S[0] - 10, Hd[0] - 0.9 * R, k), lerp(S[1] + 55, Hd[1] - 0.75 * R + 3 * sin(t * 14), k)], 0); P.hB = 'palm'; }
   if (t > (o.grin ?? 99)) { P.ex = 'happy'; P.mouth = 0.3; }
   return P; };
-ACTIONS.laugh241 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'happy' }), Hd = headOf(P), S = shoulderOf(P); P.head += 0.06 * sin(t * 9); P.mouth = 0.3 + 0.25 * abs(sin(t * 12));
+ACTIONS.laugh241 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'happy', seated: o.seated }), Hd = headOf(P), S = shoulderOf(P); P.head += 0.06 * sin(t * 9); P.mouth = 0.3 + 0.25 * abs(sin(t * 12));
   reach(P, 'F', [S[0] + 44 + 14 * sin(t * 8), S[1] + 6], 0); P.hF = 'open'; reach(P, 'B', [Hd[0] - 0.95 * R, Hd[1] - 0.6 * R + 3 * sin(t * 12)], 0); P.hB = 'palm';
   if (t > (o.fadeAt ?? 99)) { P.ex = 'calm'; P.mouth = 0.15; } return P; };
 ACTIONS.game241 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, ex: 'happy' }), S = shoulderOf(P); P.lean += 0.08; P.head += 0.03 * sin(t * 5);
@@ -49,7 +49,7 @@ export default function spec() {
   const DQ = [[HX, 1.62, ZW], [HX, 2.22, ZW], [FX, 2.22, FZ], [FX, 1.62, FZ]].map((q) => X.proj(KA, q).slice(0, 2));
   const OQ = [[-1.75, 1.6, -2.25], [-1.75, 2.24, -2.25], [HX, 2.24, -2.25], [HX, 1.6, -2.25]].map((q) => X.proj(KA, q).slice(0, 2));
   const door = (g, tl, v, t) => { BX.cabOpening(g, OQ); BX.cabDoor(g, DQ, '#1E7F86', t || 0); };
-  const pA = X.place(KA, [-1.47, 1.5, -1.8], 'hero', 'calmWatch', {}, 0.25, 1), zA = X.headZ(pA, 450), clipA = pA.hy + 3.5 * pA.r;
+  const pA = X.place(KA, [-1.47, 1.5, -1.8], 'hero', 'calmWatch', {}, 0.25, -1), zA = X.headZ(pA, 450), clipA = pA.hy + 3.5 * pA.r;
   const starsF = (p, act, o, t0, hit) => (g, tl, v, t) => { const k = t > hit ? (1 - ss((t - hit - 1.0) / 0.6)) * ss((t - hit) / 0.12) : 0; const H = X.jointAt(p, act, t - t0, o, 'Hd'); BX.headStars(g, H[0], H[1], p.rh, t, k); };
   // ---------- V1 frame 0: rising from the base cabinet straight into the open door; BONK on 'bumped', stars, he rubs his head and grins (kitchen_a) ----------
   const O1 = { dips: [[0, 1.5], [0.72, 0]], hit: tBump + 0.3, rub: tBump + 0.55, grin: tFine + 0.3 - 0 };
@@ -75,10 +75,10 @@ export default function spec() {
   X.whip(tHead2, { zoom: 0.18 });
   X.board(BX.starsBoard, tHead2, tThen3, { label: '5 board: he sees stars (POV)', bg: '#F4C060', diagram: false, cam: X.KC(tHead2, [[tHead2, 540, 960, 1.0], [tThen3, 540, 940, 1.08]], false) });
   // ---------- V6 then laughs it off: at the fridge, laughing, waving it off, rubbing his head; push in on 'Under his skull' (kitchen_e) ----------
-  const KE = 'kitchen_e', pK = X.place(KE, 'fridgeHead', 'hero', 'calmWatch', {}, 0.25, -1), zK = X.headZ(pK, 470), LO6 = { fadeAt: tUnder - tThen3 + 0.1 };
+  const KE = 'kitchen_b', qK = seated(KE, 'seatHip', 'hero', 'laugh241', { fadeAt: tUnder - tThen3 + 0.4 }, 1), pK = qK.p, zK = X.headZ(pK, 420), LO6 = qK.o;
   X.whip(tThen3, { dx: 150 });
-  X.shot(KE, tThen3, tSkull, { label: '6 he laughs it off (fridge)', cam: X.KC(tThen3, [[tThen3, pK.hx + 0.3 * pK.r, pK.hy - 0.55 * pK.r, zK * 0.98], [tUnder, pK.hx + 0.3 * pK.r, pK.hy - 0.6 * pK.r, zK * 1.0], [tSkull, pK.hx, pK.hy - 0.2 * pK.r, zK * 1.22]]),
-    people: [X.who('me', pK, [[tThen3 - 0.3, 'laugh241', LO6]], { clipBelow: pK.hy + 3.6 * pK.r })], fore: [layer(KE, 'mid')] });
+  X.shot(KE, tThen3, tSkull, { label: '6 he laughs it off (at the table)', cam: X.KC(tThen3, [[tThen3, pK.hx + 0.2 * pK.r, pK.hy + 1.3 * pK.r, zK * 0.96], [tUnder, pK.hx + 0.2 * pK.r, pK.hy + 1.25 * pK.r, zK * 1.0], [tSkull, pK.hx, pK.hy + 0.4 * pK.r, zK * 1.25]]),
+    people: [X.who('me', pK, [[tThen3 - 0.3, 'laugh241', LO6]])], fore: [layer(KE, 'mid')] });
   // ---------- V7 [board] under his skull: the artery tears, blood pools ----------
   X.whip(tSkull, { zoom: 0.18 });
   X.board(BX.skullBoard, tSkull, tFor, { label: '7 board: the artery tears, blood pools', bg: '#2A1E5A', o: { tearAt: tTears - tSkull }, cam: X.KC(tSkull, [[tSkull, 540, 960, 1.0], [tFor, 560, 980, 1.06]], false) });
@@ -132,8 +132,8 @@ export default function spec() {
   X.tops(tJust, tGag, [(g, tl, v, t) => { const H = HD(pE, 'bedHead', BH, tJust)(t); BX.bandage(g, H[0], H[1], pE.rh); }]);
   // ---------- V17 THE GAG (hard cut, music stops, low hit): pool noodles taped on every cabinet; bandaged, he points at them, proud (kitchen_e) ----------
   // (kitchen_w wide: every cabinet padded; he sits at the table, bandaged, and points at them, proud; the table hides his legs)
-  const KW = 'kitchen_w', qG = seated(KW, 'seatHip', 'hero', 'proud241', {}, -1), pG = qG.p, cwD = X.proj(KW, [FX, 1.62, FZ]), zG = min(1.25, 1080 / (abs(cwD[0] - pG.hx) + 4.5 * pG.r)), cxG = (cwD[0] + pG.hx) / 2;
-  X.shot(KW, tGag, tPool, { label: '17 gag: a pool noodle on every cabinet (wide)', so: { noodles: 1 }, cam: X.KC(tGag, [[tGag, cxG, pG.hy + 0.2 * pG.r, zG * 0.95], [tPool, cxG, pG.hy + 0.1 * pG.r, zG * 1.04]]),
+  const KW = 'kitchen_w', qG = seated(KW, 'seatHip', 'hero', 'proud241', {}, -1), pG = qG.p, cwD = X.proj(KW, [FX, 1.62, FZ]), zG = X.headZ(pG, 230), cxG = pG.hx - 0.42 * 1080 / zG + 1.6 * pG.r;
+  X.shot(KW, tGag, tPool, { label: '17 gag: a pool noodle on every cabinet (wide)', so: { noodles: 1 }, cam: X.KC(tGag, [[tGag, cxG, pG.hy - 1.0 * pG.r, zG * 0.95], [tPool, cxG + 0.3 * pG.r, pG.hy - 1.1 * pG.r, zG * 1.03]]),
     people: [{ ...X.who('me', pG, [[tGag - 0.3, 'proud241', qG.o]]), front: true }], fore: [layer(KW, 'mid')] });
   X.tops(tGag, tPool, [(g, tl, v, t) => { const H = HD(pG, 'proud241', qG.o, tGag - 0.3)(t); BX.bandage(g, H[0], H[1], pG.rh, -0.95); }]);
   // ---------- V18 a pool noodle taped on it: the same door corner, now padded; the tape slaps on on 'taped' (kitchen_a insert, nobody) ----------
@@ -151,9 +151,8 @@ export default function spec() {
     return segs.map(([a, b], i) => [X.proj(ang, a), X.proj(ang, b), NC[i % NC.length]]); };
   const NW = noodleSet(KW), DW2 = [[HX, 1.6, ZW], [HX, 2.24, ZW], [FX, 2.24, FZ], [FX, 1.6, FZ]].map((q) => X.proj(KW, q).slice(0, 2)), OW = [[-1.75, 1.6, -2.25], [-1.75, 2.24, -2.25], [HX, 2.24, -2.25], [HX, 1.6, -2.25]].map((q) => X.proj(KW, q).slice(0, 2)), NWd = [X.proj(KW, [FX, 1.62, FZ]), X.proj(KW, [FX, 2.22, FZ]), X.proj(KW, [HX, 1.62, ZW])];
   regPlate(KW, (g, tl, v, so, t) => { (SE[KW] || []).forEach((f) => f()); if (so.noodles) { for (const [a, b, c] of NW) BX.noodle(g, a, b, 0.06 * (a[2] + b[2]) / 2, c, t); BX.cabOpening(g, OW); BX.cabDoor(g, DW2, '#1E7F86', t); BX.noodle(g, NWd[0], NWd[1], 0.07 * NWd[0][2], '#FF5FA8', t); BX.noodle(g, NWd[2], NWd[0], 0.07 * NWd[0][2], '#7CE05A', t); } });
-  regPlate(KE);
   regPlate(EA, (g, tl, v, so, t) => { const M = pt(EA, 'monitor'); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); else glow(g, M[0], M[1], 300, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
-  for (const a of [KA, LO, BM, BS, BW, OS]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
+  for (const a of [KA, KE, LO, BM, BS, BW, OS]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; music bed automatic, stops at the gag) ----------
   X.caps({ em: ['head', 'fine', 'died', 'cabinet', 'slams', 'stars', 'laughs', 'artery', 'blood', 'two', 'games', 'pounds', 'awake', 'sister', 'pupil', 'nine-one-one', 'surgeons', 'brain', 'time', 'pool', 'noodle'], yAt: (t) => ((t < tAlmost) || (t >= tStands && t < tHead2) || (t >= tThen3 && t < tSkull) ? 330 : 1400) });
   X.sf(tBump, 'thump', -6); X.sf(tBump + 0.1, 'ding', -16); X.sf(tAlmost - 0.1, 'whoosh', -11); X.sf(tAlmost + 0.05, 'beep', -12); X.sf(tAlmost + 0.4, 'beep', -12);
