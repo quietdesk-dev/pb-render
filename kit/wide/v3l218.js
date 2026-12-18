@@ -19,10 +19,11 @@ const hands2 = (P, F, Bk) => { reach(P, 'F', F, 0); reach(P, 'B', Bk, 0); return
 const bellyHands = (P) => { const S = shoulderOf(P), l = P.lean, Bq = [P.rx + 0.4 * (S[0] - P.rx) + 16 * cos(l), P.ry + 0.4 * (S[1] - P.ry) + 16 * sin(l)]; reach(P, 'F', Bq, 0); reach(P, 'B', [Bq[0] - 6, Bq[1] + 6], 0); return P; };
 // W2b: a sustained squirm (rotation about the hip, so a seated hip stays on its seat): the whole upper body + head rock, every second of the shot
 const squirm = (P, t, a = 1, f = 8) => { const q = sin(t * f); P.lean += 0.08 * a * q; P.head += -0.06 * a * q + 0.05 * a * sin(t * f * 0.5 + 1); return P; };
+ACTIONS.groan218 = (t, o = {}) => { const P = ACTIONS.sleepHead(t, o); P.head += 0.13 * sin(t * 6.5); P.ex = 'pain'; P.mouth = 0.3 + 0.25 * sin(t * 6.5 + 1); return P; };   // W2b: in bed he groans, the head rolls (V2 was still)
 ACTIONS.squirm218 = (t, o = {}) => squirm(ACTIONS.bellyClutch(t, o), t, 1, 8.5);
 ACTIONS.hold218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); hands2(P, [S[0] + 18, S[1] + 34], [S[0] + 12, S[1] + 40]); P.ex = 'determined'; P.mouth = 0.1 + 0.1 * sin(t * 8); return squirm(P, t, 1, 8); };
 ACTIONS.gasp218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), h = sin(t * 7.5); hands2(P, [S[0] + 16, S[1] + 26], [S[0] + 8, S[1] + 30]); P.lean += -0.06 + 0.07 * h; P.head += -0.12 * h; P.ex = 'pain'; P.mouth = 0.55 + 0.35 * h; return P; };   // W2b: can't breathe: big chest heaves, gasping, hands on his chest
-ACTIONS.lift218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss((t - (o.at ?? 0.3)) / 0.45), wob = 3 * sin(t * 13) * k; hands2(P, [S[0] + 34, S[1] + lerp(78, 40, k) + wob], [S[0] + 22, S[1] + lerp(80, 42, k) + wob]); P.lean += -0.1 * k + 0.04 * sin(t * 9) * k; P.head += 0.05 * sin(t * 9) * k; P.ex = 'determined'; P.mouth = 0.35 * k; return P; };   // W2b: the surgeon heaves the heavy bucket up on 'pull'
+ACTIONS.lift218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss((t - (o.at ?? 0.3)) / 0.45), wob = 3 * sin(t * 13) * k; hands2(P, [S[0] + 34, S[1] + lerp(66, 12, k) + wob], [S[0] + 22, S[1] + lerp(68, 14, k) + wob]); P.lean += -0.1 * k + 0.04 * sin(t * 9) * k; P.head += 0.05 * sin(t * 9) * k; P.ex = 'determined'; P.mouth = 0.35 * k; return P; };   // W2b: the surgeon heaves the heavy bucket up on 'pull'
 ACTIONS.game218 = (t, o = {}) => { const P = ACTIONS.hold(t, { prop: 'controller' }); P.ex = 'happy'; P.mouth = 0.2 + 0.2 * sin(t * 6); P.head = 0.04 * sin(t * 2); return squirm(P, t, 0.8, 5.5); };   // W2b: leans into the game
 ACTIONS.swell218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); hands2(P, [S[0] + 40, S[1] + 52], [S[0] - 4, S[1] + 56]); P.ex = 'pain'; P.mouth = 0.35 + 0.15 * sin(t * 6); P.lean -= 0.12; return squirm(P, t, 0.6, 7); };
 ACTIONS.slam218 = (t, o = {}) => { const k = ss((t - (o.at ?? 0)) / 0.3), P = ACTIONS.chairSlam(t, { slams: [] }); P.lean -= 0.85 * (1 - k); P.head += -0.1 * (1 - k) + 0.3 * k + 0.03 * sin(t * 7) * (1 - k); P.ex = k > 0.4 ? 'tired' : 'pain'; P.mouth = 0.3 + 0.3 * k; return P; };   // W1f: holding on to the chair back, then he folds over it (passes out)
@@ -36,7 +37,7 @@ export default function spec() {
     g.fillStyle = 'rgba(0,0,0,0.15)'; g.beginPath(); g.ellipse(x + 0.25 * R, y + 0.2 * R, R * 0.75, R * 0.7, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,0.3)'; g.beginPath(); g.ellipse(x - 0.4 * R, y - 0.45 * R, R * 0.35, R * 0.2, -0.5, 0, 7); g.fill(); };
   // ---- word times (cloud take, exact) ----
   const tTwo = w(1, 'two') - 0.05, tHere = w(1, "Here's") - 0.05, tL2 = w(2, 'The') - 0.05, tHe2 = w(2, 'he') - 0.05, tL3 = w(3, 'At') - 0.05, tSo3 = w(3, 'so') - 0.05;
-  const tL4 = w(4, 'Week') - 0.05, tAnd4 = w(4, 'and') - 0.05, tGoes = w(4, 'goes'), tL5 = w(5, 'By') - 0.05, tIt5 = w(5, 'it') - 0.05, tL6 = w(6, 'At') - 0.05, tCol = w(6, 'collapses'), tThe6 = w(6, 'The') - 0.05, tShows = w(6, 'shows') - 0.05;
+  const tL4 = w(4, 'Week') - 0.05, tAnd4 = w(4, 'and') - 0.05, tGoes = w(4, 'goes'), tL5 = w(5, 'By') - 0.05, tIt5 = w(5, 'it') - 0.05, tL6 = w(6, 'At') - 0.05, tCol = w(6, 'collapses'), tThe6 = w(6, 'The') - 0.05, tShows = w(6, 'his') - 0.05;
   const tL7 = w(7, 'Surgeons') - 0.05, tOf7 = w(7, 'of') - 0.05, tEleven = w(7, 'eleven'), tPull = w(7, 'pull'), tHeavy = w(7, 'heavier') - 0.05, tL8 = w(8, 'When') - 0.05, tMom = w(8, 'mom') - 0.25, tGag = w(8, 'and') - 0.05, tSends = w(8, 'sends');
   // ---------- V1 frame 0: in class, he squirms at his desk, holding it (class_a) ----------
   const CA = 'class_a', CAO = { seated: 1, at: 0.05, rock: 1 }, pa = X.place(CA, [pt(CA, 'head')[0], pt(CA, 'deskTop')[1] - 0.4 * ppm(CA, 'head'), ppm(CA, 'head')], 'hero', 'squirm218', CAO, 0.25, 1), zA = X.headZ(pa, 400), clipA = pt(CA, 'deskTop')[1] + 30;
@@ -47,7 +48,7 @@ export default function spec() {
   const BL = 'bed_teen_b', pB = X.place(BL, 'lieHead', 'hero', 'sleepHead', { at: 99 }, 0.25, 1), zB = X.headZ(pB, 400), dome = [pB.hx + 3.3 * pB.r, pB.hy + 1.2 * pB.r];
   X.whip(tTwo, { dx: 150 });
   X.shot(BL, tTwo, tL2, { label: '2 two months: the huge swollen belly under the blanket', cam: X.KC(tTwo, [[tTwo, pB.hx + 2.2 * pB.r, pB.hy + 0.6 * pB.r, zB * 0.72], [tL2, pB.hx + 2.2 * pB.r, pB.hy + 0.5 * pB.r, zB * 0.75]]),
-    people: [{ ...X.who('me', pB, [[tTwo - 2, 'sleepHead', { at: 99 }]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }], fore: [layer(BL, 'blanket'), (g, tl, v, t) => { const k = ss((t - tTwo) / 0.5), R = (1.0 + 0.6 * k) * pB.r * (1 + 0.1 * k * sin(t * 7));   // W2b: the dome heaves
+    people: [{ ...X.who('me', pB, [[tTwo - 2, 'groan218', { at: 99 }]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }], fore: [layer(BL, 'blanket'), (g, tl, v, t) => { const k = ss((t - tTwo) / 0.5), R = (1.0 + 0.6 * k) * pB.r * (1 + 0.14 * k * sin(t * 8));   // W2b: the dome heaves
       g.fillStyle = INK; g.beginPath(); g.ellipse(dome[0], dome[1] - 0.2 * R, R * 1.25 + 6, R + 6, 0, PI, 0); g.fill(); g.fillStyle = '#5A7AE0'; g.beginPath(); g.ellipse(dome[0], dome[1] - 0.2 * R, R * 1.25, R, 0, PI, 0); g.fill(); g.fillStyle = 'rgba(255,255,255,0.25)'; g.beginPath(); g.ellipse(dome[0] - 0.4 * R, dome[1] - 0.8 * R, 0.4 * R, 0.18 * R, -0.3, 0, 7); g.fill();
       sweatDrops(g, pB.hx, pB.hy, pB.rh, t, 3); }] });
   X.key(tTwo + 0.6, tL2, 'belly', () => [dome[0] - 2.3 * pB.r, dome[1] - 2.2 * pB.r, dome[0] + 2.3 * pB.r, dome[1]]);
@@ -110,10 +111,10 @@ export default function spec() {
   X.whip(tShows, { zoom: 0.16 });
   X.board(B.xrayBoard, tShows, tL7, { label: '13 board: the X-ray, the gut packed solid', bg: '#1450B0', cam: X.KC(tShows, [[tShows, 540, 960, 1.0], [tL7, 540, 1060, 1.1]], false) });
   // ---------- V14 surgeons pull out eleven pounds of poop: a masked surgeon heaves up a big LIDDED bucket on 'pull', '11 LB' pops on 'eleven' (er2_b) [W2b: was the hall_b doors] ----------
-  const EB = 'er2_b', LO = { at: tPull - tL7 }, pU = X.place(EB, 'doc', 'surg', 'lift218', LO, 0.25, 1), zU = X.headZ(pU, 360), bW = 2.3 * pU.r;
+  const EB = 'er2_b', LO = { at: tPull - tL7 }, pU = X.place(EB, 'doc', 'surg', 'lift218', LO, 0.25, 1), zU = X.headZ(pU, 400), bW = 2.3 * pU.r;
   const bAt = (t) => { const a = X.jointAt(pU, 'lift218', t - tL7, LO, 'CF'), b = X.jointAt(pU, 'lift218', t - tL7, LO, 'CB'); return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
   X.whip(tL7, { dx: 150 });
-  X.shot(EB, tL7, tHeavy, { label: '14 surgeons pull out eleven pounds (the lidded bucket, 11 LB)', cam: X.KC(tL7, [[tL7, pU.hx + 0.9 * pU.r, pU.hy + 2.2 * pU.r, zU * 0.9], [tHeavy, pU.hx + 0.9 * pU.r, pU.hy + 2.1 * pU.r, zU * 0.97]]),
+  X.shot(EB, tL7, tHeavy, { label: '14 surgeons pull out eleven pounds (the lidded bucket, 11 LB)', cam: X.KC(tL7, [[tL7, pU.hx + 0.9 * pU.r, pU.hy + 520 / zU, zU * 0.97], [tHeavy, pU.hx + 0.9 * pU.r, pU.hy + 500 / (zU * 1.05), zU * 1.05]]),
     people: [X.who('surg', pU, [[tL7, 'lift218', LO]])], fore: [layer(EB, 'mid'), (g, tl, v, t) => { const [bx, by] = bAt(t); B.bucket(g, bx, by, bW, cl((t - tEleven) / 0.3)); }] });
   X.tops(tL7, tHeavy, [(g, tl, v, t) => scrubs(g, pU, 'lift218', LO, tL7, t, '#5FC8E0', '#CFEFF8')]);
   X.key(tL7, tHeavy, 'bucket', (t) => { const [bx, by] = bAt(t ?? tL7); return [bx - 0.62 * bW, by - 0.15 * bW, bx + 0.62 * bW, by + 1.3 * bW]; });
