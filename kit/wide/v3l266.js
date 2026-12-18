@@ -85,7 +85,7 @@ export default function spec() {
   X.tops(0, t2, [spillFx(p1, 'spill266', q1.o, T1, E1.tip + 0.1, rot1)]);
   keyAt(0, t2, 'cup', p1, 'spill266', q1.o, T1, 'CF', 0.35 * p1.r, 0.45 * p1.r);
   // ---------- V2 needed new skin: STANDING in the clinic, a white patch on her forearm, she stares at it, scared (clinic_d, waist-up) ----------
-  const CD = 'clinic_d', A2 = { at: 0.1 }, p2 = X.place(CD, [640, 1060, 0.9], 'hero', 'armUp266', A2, 0.25, 1), z2 = X.headZ(p2, 430);
+  const CD = 'clinic_d', A2 = { at: 0.1 }, p2 = X.place(CD, [640, 1060, ppm(CD, 'patHead')], 'hero', 'armUp266', A2, 0.25, 1), z2 = X.headZ(p2, 430);
   X.whip(t2, { dx: 150 });
   X.shot(CD, t2, tH, { label: '2 needed new skin (standing, the patch)', cam: X.KC(t2, [[t2, p2.hx + 0.4 * p2.r, p2.hy + 0.4 * p2.r, z2 * 0.97], [tH, p2.hx + 0.4 * p2.r, p2.hy + 0.35 * p2.r, z2 * 1.04]]),
     people: [X.who('me', p2, [[t2, 'armUp266', A2]])] });
@@ -174,7 +174,7 @@ export default function spec() {
     people: [X.who('mom', pD, [[tGag - 1, 'tense266', qD17.o]])], fore: [layer(CDd, 'dash')] });
   // ---------- V18 a guy jogging passes them: she slumps in the rider profile, a jogger runs past her window, ahead of the car (car_ps) ----------
   const q18 = sit(CQ, carRider(X, CQ, 'hero', -1, 'slump266', {})), p18 = q18.p, z18 = X.headZ(p18, 360), sill = 1285;
-  const pJ = X.place(CQ, [880, 960, 0.55], 'jog', 'run', { rate: 1 }, 0.25, -1), spJ = abs((ACTIONS.run(1, { rate: 1 }).dx || 1) * pJ.sc), rJ = 170 / max(0.5, END - tJog) / spJ;
+  const pJ = X.place(CQ, [880, 960, 900], 'jog', 'run', { rate: 1 }, 0.25, -1), spJ = abs((ACTIONS.run(1, { rate: 1 }).dx || 1) * pJ.sc), rJ = 170 / max(0.5, END - tJog) / spJ;
   X.shot(CQ, tJog, END, { label: '18 gag: a guy jogging passes them', cam: X.KC(tJog, [[tJog, p18.hx + 0.9 * p18.r * p18.f, p18.hy + 0.9 * p18.r, z18], [END, p18.hx + 0.9 * p18.r * p18.f, p18.hy + 0.9 * p18.r, z18 * 1.03]]),
     people: [X.who('jog', pJ, [[tJog, 'run', { rate: rJ }]], { clipBelow: sill }), X.who('me', p18, [[tJog, 'slump266', q18.o]])], fore: [layer(CQ, 'console')] });
   X.tops(tJog, END, [patch(p18, 'slump266', q18.o, tJog)]);
