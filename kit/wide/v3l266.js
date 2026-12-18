@@ -99,12 +99,13 @@ export default function spec() {
     people: [{ ...X.who('me', p3, [[T3, 'walk266', W3]]), yaw: 0.4 }] });
   // ---------- V4 she grabs a hot coffee from the diner: standing behind the table, the cup comes up on 'grabs' (diner2_a, day covers) ----------
   const DN = 'diner2_a', tbD = pt(DN, 'tableTop')[1], hD = pt(DN, 'head'), lift = 0.8 * (pt(DN, 'chest')[1] - hD[1]);
-  const p4 = X.place(DN, [hD[0] - 40, hD[1] - lift, ppm(DN, 'head')], 'hero', 'grab266', {}, 0.25, 1), z4 = min(X.headZ(p4, 420), 1920 * 0.6 / (tbD - p4.hy + 0.2 * p4.r)), sc4 = cK(p4), cy4 = p4.hy - 1.3 * p4.r + 0.5 * 1920 / z4;
+  const p4 = X.place(DN, [hD[0] - 40, hD[1] - lift, ppm(DN, 'head')], 'hero', 'grab266', {}, 0.25, 1), z4 = X.headZ(p4, 420), sc4 = cK(p4), cy4 = p4.hy + 1.4 * p4.r;
   const G4 = { at: w(2, 'grabs') - t4 - 0.05, blow: w(2, 'coffee') - t4 - 0.1 };
+  const yC4 = J(p4, 'grab266', { at: 99 }, 0, 0, 'CF')[1] + 6 * sc4, counter4 = (g) => B.counter266(g, p4.hx - 1400, p4.hx + 1400, yC4, 900);   // the pickup counter: the cup rests ON it until 'grabs'
   const steam4 = (g, tl, v, t) => { const c = J(p4, 'grab266', G4, t4, t, 'CF'), a = 1 - ss((t - t4 - G4.at) / 0.3); if (a > 0.02) B.steam266(g, c[0] + 0.1 * p4.r, c[1] - 9 * sc4, 0.3 * p4.r, t, a); };
   X.whip(t4, { dx: -150 });
   X.shot(DN, t4, tL3, { label: '4 she grabs a hot coffee (diner)', cam: X.KC(t4, [[t4, p4.hx + 0.2 * p4.r, cy4, z4 * 0.97], [tL3, p4.hx + 0.2 * p4.r, cy4 - 0.05 * p4.r, z4 * 1.02]]),
-    people: [X.who('me', p4, [[t4, 'grab266', G4]], { clipBelow: tbD - 2 })], fore: [layer(DN, 'mid'), cupAt(p4, 'grab266', G4, t4), steam4] });
+    people: [X.who('me', p4, [[t4, 'grab266', G4]], { clipBelow: yC4 - 2 })], fore: [counter4, cupAt(p4, 'grab266', G4, t4), steam4] });
   keyAt(t4, tL3, 'cup', p4, 'grab266', G4, t4, 'CF', 0.35 * p4.r, 0.45 * p4.r);
   // ---------- V5 in the car, her mom: the wide through the windshield, mom drives, she rides holding the cup (car_w <= 1.5 s, framed on her) ----------
   const CW = 'car_w', qD5 = sit(CW, carDriver(X, CW, 'mom', -1, { steer: 0.15 })), qR5 = sit(CW, carRider(X, CW, 'hero', -1, 'hold266', {})), pR5 = qR5.p, z5 = X.headZ(pR5, 240);
