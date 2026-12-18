@@ -60,7 +60,7 @@ export default function spec() {
   const toeD = (p, act, o, t0) => (t) => { const A = X.jointAt(p, act, t - t0, o, 'AF'); return [A[0] + 0.42 * p.r * p.f, A[1] + 0.12 * p.r]; };
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'and') - 0.05, c2 = w(2, 'He') - 0.05, c3 = w(2, 'rounding') - 0.05, c4 = w(3, 'Then') - 0.05, c5 = w(4, 'The') - 0.05, c6 = w(4, 'of') - 0.05, c7 = w(4, 'skin') + 0.36;
-  const c8 = w(5, 'and') - 0.1, c9 = w(6, 'A') - 0.05, c10 = w(6, 'swollen') - 0.05, c11 = w(7, 'He') - 0.05, c12 = w(7, 'every') - 0.05, c13 = w(8, 'The') - 0.05, c14 = w(8, 'cuts') - 0.05;
+  const c8 = w(5, 'and') - 0.18, c9 = w(6, 'A') - 0.05, c10 = w(6, 'swollen') - 0.05, c11 = w(7, 'He') - 0.05, c12 = w(7, 'every') - 0.05, c13 = w(8, 'The') - 0.05, c14 = w(8, 'cuts') - 0.05;
   const c15 = w(9, 'Now') - 0.4, tGag = w(9, 'toes') - 0.05;
   // ---------- V1 FRAME 0 (bath_s): on the closed toilet lid, foot up on his knee, he clips the big toenail; snips on 'cut' + 'short', a wince on 'short' ----------
   const BS = 'bath_s', o1 = { snaps: [0.1, w(1, 'cut'), w(1, 'short')], winceAt: w(1, 'short') + 0.05 }, q1 = seated(BS, 'loHip', 'hero', 'clip268', o1, -1), p1 = q1.p, z1 = X.headZ(p1, 380), T1 = toe4(p1, 'clip268', o1, 0), hF1 = jW(p1, 'clip268', o1, 0);
@@ -146,14 +146,14 @@ export default function spec() {
     people: [{ ...X.who('me', p16, [[c15, 'scared268', q16.o]], { clipBelow: p16.hy + 3.2 * p16.r }), yawAt: OR.yawAt }],
     fore: [(g, tl, v, t) => { const h = X.jointAt(p16, 'scared268', t - c15, q16.o, 'CF'); B.clipper(g, h[0] + 0.05 * p16.r, h[1] - 0.05 * p16.r, p16.r / 560, -0.3 + 0.08 * sin(t * 37), 0.2); }] });
   // ---------- V17 THE GAG, HARD CUT (music stops) "his toes poke through all his socks." (living_v_day POV): his feet up on the coffee table, both big toes out of the socks, wiggling; soccer on the TV ----------
-  const LV = 'living_v_day', TT = pt(LV, 'tableTop'), TQ = quad(LV, 'tv'), S17 = 300, tPoke = w(9, 'poke'), tAll = w(9, 'all');
-  X.shot(LV, tGag, END, { label: '17 gag: his toes poke through all his socks', so: { tv: 1 }, cam: X.KC(tGag, [[tGag, 790, 1800, 1.1], [tAll, 790, 1810, 1.16], [END, 790, 1815, 1.2]]),
+  const LV = 'living_v_day', TT = pt(LV, 'tableTop'), TQ = quad(LV, 'tv'), S17 = 340, tPoke = w(9, 'poke'), tAll = w(9, 'all');
+  X.shot(LV, tGag, END, { label: '17 gag: his toes poke through all his socks', so: { tv: 1 }, cam: X.KC(tGag, [[tGag, 790, 2060, 1.2], [tAll, 790, 2075, 1.25], [END, 790, 2080, 1.28]]),
     fore: [(g, tl, v, t) => { B.povFeet(g, TT[0] - 40, TT[1] + 60, S17, t, ss((t - tPoke) / 0.2) * 0.8 + 0.2); }] });
   X.key(tGag, END, 'feet', () => [TT[0] - 40 - 1.0 * S17, TT[1] - 0.9 * S17, TT[0] - 40 + 1.0 * S17, TT[1] + 0.3 * S17]);
   // ---------- plates: seats + the TV ----------
   for (const a of ANG) regPlate(a, a === LV ? (g, tl, v, so, t) => { if (so.tv) B.tvSoccer(g, TQ, t); } : () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
-  X.caps({ em: ['toenails', 'short', 'surgery', "here's", 'clips', 'corners', 'tight', 'cleats', 'push', 'skin', 'inside', 'digs', 'germs', 'week', 'swollen', 'throbbing', 'limps', 'stab', 'doctor', 'numbs', 'cuts', 'nail', 'scared', 'toes', 'socks'], yAt: (t) => (t >= w(9, 'and') ? 1060 : 1480) });
+  X.caps({ em: ['toenails', 'short', 'surgery', "here's", 'clips', 'corners', 'tight', 'cleats', 'push', 'skin', 'inside', 'digs', 'germs', 'week', 'swollen', 'throbbing', 'limps', 'stab', 'doctor', 'numbs', 'cuts', 'nail', 'scared', 'toes', 'socks'], yAt: (t) => (t >= w(9, 'and') ? 520 : 1480) });
   X.sf(w(1, 'cut'), 'pop', -16); X.sf(c1 - 0.1, 'whoosh', -12); X.sf(w(2, 'clips'), 'pop', -16); X.sf(w(2, 'short'), 'pop', -16); X.sf(tPush, 'squish', -14); X.sf(c7 - 0.1, 'whoosh', -11);
   X.sf(w(6, 'throbbing'), 'thump', -14); X.sf(w(7, 'step'), 'thump', -12); X.sf(w(7, 'stab'), 'thump', -12); X.sf(c14 - 0.1, 'whoosh', -11); X.sf(tGag, 'lowhit', -10);
   return X.done({ music: { t0: 0, t1: tGag }, beds: [[0, c1, 'room']] });
