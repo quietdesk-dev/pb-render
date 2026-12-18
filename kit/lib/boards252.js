@@ -30,15 +30,15 @@ export function crackle(g, x, y, s, t, k) { if (k <= 0) return; g.save(); g.glob
     g.beginPath(); g.arc(x + cos(a) * d, y + sin(a) * d, s * 0.12 * (0.5 + ph), 0, 7); g.stroke(); }
   g.restore(); }
 // the swollen lid, drawn in HEAD UNITS (inside a FACE transform: the eye at (ex, ey), rx ~6.2): k 0-1; open = the eye is still open (only the upper lid droops)
-export function eyePuff(g, ex, ey, k, sk, open) { if (k <= 0) return; const lid = shade(sk, -0.05), crease = shade(sk, -0.4);
+export function eyePuff(g, ex, ey, k, sk, open, dir = 1) { if (k <= 0) return; const lid = shade(sk, -0.05), crease = shade(sk, -0.4);
   if (open) { const cy = ey - 5.6 + 3.2 * k, ry = 2.6 + 3.2 * k, rx = 7.2 + 2 * k;
     g.fillStyle = lid; g.beginPath(); g.ellipse(ex, cy, rx, ry, 0, 0, 7); g.fill(); g.fillStyle = `rgba(178,92,132,${0.1 + 0.16 * k})`; g.fill();
     g.strokeStyle = crease; g.lineWidth = 0.9; g.beginPath(); g.ellipse(ex, cy, rx * 0.92, ry, 0, 0.15 * PI, 0.85 * PI); g.stroke(); return; }
   const rx = 7.4 + 3.4 * k, ry = 5.2 + 4.2 * k, cy = ey + 0.4 - 0.5 * k;
-  g.fillStyle = lid; g.beginPath(); g.ellipse(ex + 2.5, ey + 7, 8.5 + 1.5 * k, 3.6 + 2.6 * k, 0, 0, 7); g.fill();   // the cheek swells too (lower lobe, toward the nose: the touch lands on it)
+  g.fillStyle = lid; g.beginPath(); g.ellipse(ex + 2.5 * dir, ey + 7, 8.5 + 1.5 * k, 3.6 + 2.6 * k, 0, 0, 7); g.fill();   // the cheek swells too (lower lobe, toward the nose: the touch lands on it)
   g.beginPath(); g.ellipse(ex, cy, rx, ry, 0, 0, 7); g.fill();
   g.fillStyle = `rgba(178,92,132,${0.14 + 0.16 * k})`; g.beginPath(); g.ellipse(ex, cy + 0.5, rx * 0.96, ry * 0.94, 0, 0, 7); g.fill();   // a light swelling tint (same skin under it)
-  g.fillStyle = `rgba(255,255,255,${0.2 + 0.12 * k})`; g.beginPath(); g.ellipse(ex - 2.2 * k - 1, cy - ry * 0.45, 2.6 + 1.4 * k, 1.3 + 0.6 * k, -0.3, 0, 7); g.fill();   // shine on the tight skin
+  g.fillStyle = `rgba(255,255,255,${0.2 + 0.12 * k})`; g.beginPath(); g.ellipse(ex - (2.2 * k + 1) * dir, cy - ry * 0.45, 2.6 + 1.4 * k, 1.3 + 0.6 * k, -0.3, 0, 7); g.fill();   // shine on the tight skin
   g.strokeStyle = crease; g.lineWidth = 1.1; g.lineCap = 'round'; g.beginPath(); g.moveTo(ex - rx * 0.62, cy + ry * 0.32); g.quadraticCurveTo(ex, cy + ry * 0.48, ex + rx * 0.62, cy + ry * 0.3); g.stroke(); }   // the lid slit
 // a small bruise under the eye (head units)
 export function bruise(g, ex, ey, k) { if (k <= 0) return; g.fillStyle = `rgba(112,64,140,${0.32 * k})`; g.beginPath(); g.ellipse(ex, ey + 6.4, 6.6, 2.6, 0, 0, 7); g.fill();
