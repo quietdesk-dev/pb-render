@@ -199,7 +199,7 @@ export default function spec() {
   X.whip(c13, { dx: 150 });
   X.shot(EB, c13, tGag, { label: '15 surgeons that same night (caps, masks, hands up)', cam: X.KC(c13, [[c13, cx15, cy15, z15 * 0.97], [tGag, cx15, cy15 - 6, z15 * 1.04]]),
     people: [{ ...X.who('surgA', s1, [[c13, 'surg263', oS1]], { clipBelow: s1.hy + 3.45 * s1.r }), yaw: 0.5 }, { ...X.who('surgB', s2, [[c13, 'surg263', oS2]], { clipBelow: s2.hy + 3.45 * s2.r }), yaw: 0.5 }], fore: [layer(EB, 'mid')] });
-  X.tops(c13, tGag, [FACE(s1, 'surg263', oS1, c13, 0.5, (g, c) => B.capMask(g, c, '#3FA7A0', '#BFE6F2')), FACE(s2, 'surg263', oS2, c13, 0.5, (g, c) => B.capMask(g, c, '#5A8AE0', '#BFE6F2'))]);
+  X.tops(c13, tGag, [(g, tl, v, t) => B.capMaskPx(g, X.jointAt(s1, 'surg263', t - c13, oS1, 'Hd'), s1.rh || s1.r, s1.f, '#3FA7A0', '#BFE6F2'), (g, tl, v, t) => B.capMaskPx(g, X.jointAt(s2, 'surg263', t - c13, oS2, 'Hd'), s2.rh || s2.r, s2.f, '#5A8AE0', '#BFE6F2')]);
   // ---------- V16 THE GAG, HARD CUT (music stops) "Back home, his little sister" (living_a_day couch two-shot): a bandage on his forehead, his sister stares at it ----------
   const LA = 'living_a_day', oH = {}, qH = seated(LA, 'couchHip', 'hero', 'home263', oH, 1), pH = qH.p, fS = pt(LA, 'couchHip2')[0] > pH.hx ? -1 : 1;
   const seatedK = (ang, key, who, act, o, f) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.2, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };

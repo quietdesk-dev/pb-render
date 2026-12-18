@@ -142,3 +142,10 @@ export function capMask(g, c, cap, mask) { g.save(); g.fillStyle = cap; g.stroke
   g.fillStyle = mask; g.beginPath(); g.roundRect(c - 15, 4, 29, 20, 6); g.fill(); g.stroke();
   g.strokeStyle = 'rgba(60,110,140,0.6)'; g.lineWidth = 0.8; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(c - 13, 9 + i * 5); g.lineTo(c + 12, 9 + i * 5); g.stroke(); }
   g.strokeStyle = '#E8EEF2'; g.lineWidth = 1.4; g.beginPath(); g.moveTo(c - 15, 8); g.lineTo(-24, 2); g.moveTo(c - 15, 20); g.lineTo(-24, 14); g.stroke(); g.restore(); }
+// the cap + mask in plate px: H = the head centre (jointAt 'Hd'), rh = the drawn head radius, f = facing (1 right, -1 left)
+export function capMaskPx(g, H, rh, f, cap, mask) { const [x, y] = H; g.save(); g.lineWidth = max(2, 0.035 * rh); g.strokeStyle = INK;
+  g.fillStyle = cap; g.beginPath(); g.ellipse(x - f * 0.05 * rh, y - 0.42 * rh, 0.98 * rh, 0.6 * rh, 0, PI, 2 * PI); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = 'rgba(0,0,0,0.14)'; g.fillRect(x - f * 0.05 * rh - 0.98 * rh, y - 0.48 * rh, 1.96 * rh, 0.06 * rh);
+  g.fillStyle = mask; g.beginPath(); g.roundRect(x + f * 0.22 * rh - 0.42 * rh, y + 0.22 * rh, 0.84 * rh, 0.52 * rh, 0.14 * rh); g.fill(); g.stroke();
+  g.strokeStyle = 'rgba(60,110,140,0.6)'; g.lineWidth = max(1.5, 0.02 * rh); for (let i = 0; i < 3; i++) { const yy = y + (0.34 + 0.12 * i) * rh; g.beginPath(); g.moveTo(x + f * 0.22 * rh - 0.36 * rh, yy); g.lineTo(x + f * 0.22 * rh + 0.36 * rh, yy); g.stroke(); }
+  g.restore(); }
