@@ -152,16 +152,18 @@ export default function spec() {
   // ---------- V16 'His mom calls him for dinner,' in the kitchen, waving + calling up the stairs (kitchen_e) ----------
   const KE = 'kitchen_e', p16 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'call250', {}, HM, 1), z16 = X.headZ(p16, 380);
   X.whip(tL9, { dx: -150 });
-  X.shot(KE, tL9, tGag, { label: '16 mom calls him for dinner', cam: X.KC(tL9, [[tL9, min(945, p16.hx), min(2880 - 960 / 0.78 - 4, p16.hy + 0.6 * p16.r), 0.78], [tGag, min(945, p16.hx), min(2880 - 960 / 0.78 - 4, p16.hy + 0.6 * p16.r), 0.82]]),   // W3b: z >= 0.78 + the bottom kept inside the plate (the old cam showed a black band under the floor) people: [X.who('mom', p16, [[tL9 - 0.3, 'call250', {}]])],
+  X.shot(KE, tL9, tGag, { label: '16 mom calls him for dinner', cam: X.KC(tL9, [[tL9, min(945, p16.hx), min(2880 - 960 / 0.78 - 4, p16.hy + 0.6 * p16.r), 0.78], [tGag, min(945, p16.hx), min(2880 - 960 / 0.78 - 4, p16.hy + 0.6 * p16.r), 0.82]]), people: [X.who('mom', p16, [[tL9 - 0.3, 'call250', {}]])],
     fore: [(g, tl, v, t) => B.shout(g, p16.hx - 1.5 * p16.r, p16.hy - 1.3 * p16.r, 2.0 * p16.r, 0.85 * p16.r, 'DINNER!', [p16.hx - 0.5 * p16.r, p16.hy - 0.2 * p16.r], ss((t - tCalls + 0.1) / 0.2), t, 0)] });
   // ---------- V17 THE GAG (hard cut, music stops): 'and for once, he really doesn't hear her.' mom shouts at his door, he scrolls on his bed, calm (bed_door) ----------
   const OG = { seated: 1 }, pG = X.place(BD, 'head', 'hero', 'scroll250', OG, 0.25, 1); seat(BD, { p: pG, act: 'scroll250', o: OG });
   // W3b: the mom is now REAL size (HM, the same as the kitchen) and STANDS in the doorway: placed by the head, then shifted so her back ankle (+ sole) lands on the hall floor (y 0.02)
   const MD = [2.38, 1.49, -1.12], pM = X.place(BD, MD, 'mom', 'hips250', {}, HM, -1), aM = X.jointAt(pM, 'hips250', 0, {}, 'AB'), dyM = X.proj(BD, [MD[0], 0.02, MD[2]])[1] - aM[1] - 0.12 * pM.r;
+  // W3b gate 1: the duvet (in the back plate) hides the doorway floor, so clipBelow 2036 cuts her shins at the duvet's top edge (plate y at her x): she stands BEHIND the bed.
+  // W3b: the kitchen cam (V16) keeps z >= 0.78 and its bottom inside the plate (the old cam showed a black band under the floor).
   pM.y += dyM; pM.hy += dyM; pM.chest = [pM.chest[0], pM.chest[1] + dyM]; pM.belly = [pM.belly[0], pM.belly[1] + dyM];
   const zG = min(X.headZ(pG, 330), 1000 / (abs(pM.hx - pG.hx) + 3.2 * pG.r)), cxG = (pG.hx + pM.hx) / 2, cyG = (pG.hy + pM.hy) / 2 + 0.9 * pG.r;
   X.shot(BD, tGag, END, { label: '17 gag: mom yells at his door, he does not hear a thing', cam: X.KC(tGag, [[tGag, cxG, cyG, zG * 0.98], [END, cxG, cyG, zG * 1.03]]),
-    people: [X.who('mom', pM, [[tGag - 0.3, 'hips250', {}]], { clipBelow: 2036 }),   // W3b gate 1: the duvet (in the back plate) hides the doorway floor, so her shins/feet are clipped at the duvet's top edge (plate y ~2036 at her x): she stands BEHIND the bed X.who('me', pG, [[tGag - 0.5, 'scroll250', OG]])],
+    people: [X.who('mom', pM, [[tGag - 0.3, 'hips250', {}]], { clipBelow: 2036 }), X.who('me', pG, [[tGag - 0.5, 'scroll250', OG]])],
     fore: [(g, tl, v, t) => { const k = ss((t - tGag - 0.15) / 0.2); B.shout(g, pM.hx + 0.4 * pG.r, pM.hy - 1.0 * pG.r, 2.4 * pG.r, 1.0 * pG.r, 'DINNER!!', [pM.hx + 0.1 * pG.r, pM.hy - 0.1 * pG.r], k, t, 0.6);
       B.bubbles(g, pG.hx - 0.9 * pG.r, pG.hy - 0.6 * pG.r, 0.6 * pG.r, t, 6, 0.8 * k); }] });
   X.key(tGag, END, 'phone', (t) => { const h = X.jointAt(pG, 'scroll250', t - tGag + 0.5, OG, 'CF'), s = 0.45 * pG.r; return [h[0] - s, h[1] - s, h[0] + s, h[1] + s]; });
