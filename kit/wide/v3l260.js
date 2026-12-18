@@ -138,7 +138,7 @@ export default function spec() {
   const oD = {}, pD = X.place(EW, 'nurse', 'doc', 'hold260', oD, 0.25, -1), zD = X.headZ(pD, 430), hD = jW(pD, 'hold260', oD, c13);
   X.whip(c13, { dx: -150 });
   X.shot(EW, c13, c14, { label: '14 in the ER the doctor (syringe)', cam: X.KC(c13, [[c13, pD.hx - 0.8 * pD.r, pD.hy + 0.7 * pD.r, zD * 0.96], [c14, pD.hx - 0.8 * pD.r, pD.hy + 0.65 * pD.r, zD * 1.03]]),
-    people: [X.who('doc', pD, [[c13, 'hold260', oD]], { clipBelow: pD.hy + 3.45 * pD.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => { const h = hD(t); B.syringe(g, h[0], h[1] - 0.05 * pD.r, pD.r, -1.25); }] });
+    people: [X.who('doc', pD, [[c13, 'hold260', oD]], { clipBelow: pD.hy + 3.45 * pD.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => { const h = hD(t); B.syringe(g, h[0] - 0.1 * pD.r, h[1] + 0.05 * pD.r, pD.r, -0.75); }] });
   // ---------- V15 [board] "numbs his thumb and drains it." (gloved fingers: numb ring on 'numbs', gauze on 'drains', a bandage) ----------
   X.whip(c14, { zoom: 0.16 });
   X.board(B.thumbBoard, c14, c15, { label: '15 board: numbed + drained, gauze, bandage', bg: '#2A5AB8', o: { mode: 'drain', skin: SK, numbAt: w(7, 'numbs') - c14, drainAt: w(7, 'drains') - c14 }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 1000, 1.06]], false) });

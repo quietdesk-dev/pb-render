@@ -167,9 +167,9 @@ export function brush(g, x, y, r, a) { g.save(); g.translate(x, y); g.rotate(a);
   g.fillStyle = '#1E1E28'; g.strokeStyle = INK; g.lineWidth = max(2, w * 0.3); rr(g, -0.1 * L, -w, 0.75 * L, 2 * w, w); g.fill(); g.stroke();
   g.fillStyle = '#F4D2DA'; g.beginPath(); g.moveTo(0.65 * L, -w * 0.8); g.lineTo(L, 0); g.lineTo(0.65 * L, w * 0.8); g.closePath(); g.fill(); g.stroke(); g.restore(); }
 // a small numbing syringe held up in a hand at (x, y) (needle up), size from r
-export function syringe(g, x, y, r, a = -1.2) { g.save(); g.translate(x, y); g.rotate(a); const L = 0.9 * r, w = 0.11 * r;
+export function syringe(g, x, y, r, a = -1.2) { g.save(); g.translate(x, y); g.rotate(a); const L = 1.3 * r, w = 0.065 * r;
   g.fillStyle = '#F4FAFF'; g.strokeStyle = INK; g.lineWidth = max(2, w * 0.25); rr(g, -0.2 * L, -w, 0.75 * L, 2 * w, w * 0.4); g.fill(); g.stroke(); g.fillStyle = '#8AD8FF'; g.fillRect(0, -w * 0.6, 0.4 * L, w * 1.2);
-  g.fillStyle = '#F2C230'; g.fillRect(-0.32 * L, -w * 1.3, 0.12 * L, w * 2.6); g.strokeStyle = '#9AA4B0'; g.lineWidth = max(2, w * 0.3); g.beginPath(); g.moveTo(0.55 * L, 0); g.lineTo(0.95 * L, 0); g.stroke(); g.restore(); }
+  g.fillStyle = '#F2C230'; g.fillRect(-0.32 * L, -w * 1.3, 0.12 * L, w * 2.6); g.strokeStyle = '#9AA4B0'; g.lineWidth = max(3, w * 0.35); g.beginPath(); g.moveTo(0.55 * L, 0); g.lineTo(1.05 * L, 0); g.stroke(); g.restore(); }
 // a folded gauze pad held in a hand at (x, y)
 export function gauzePad(g, x, y, r) { g.save(); g.translate(x, y); g.rotate(-0.2); const s = 0.3 * r; g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = max(2, 0.03 * r); rr(g, -s, -1.6 * s, 2 * s, 1.6 * s, 0.2 * s); g.fill(); g.stroke();
   g.strokeStyle = '#D4DCE6'; g.lineWidth = max(1, 0.015 * r); for (let i = 1; i < 4; i++) { g.beginPath(); g.moveTo(-s + i * 0.5 * s, -1.6 * s); g.lineTo(-s + i * 0.5 * s, 0); g.stroke(); } g.restore(); }
