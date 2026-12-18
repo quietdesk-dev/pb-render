@@ -45,7 +45,7 @@ export function bowlBoard(g, u, o = {}) { const B = o.biteAt ?? 0.55, rise = ss(
   g.restore();
   // the porcelain rim (a white ring at the frame edge)
   g.fillStyle = '#F4F4F8'; g.beginPath(); g.rect(0, 0, 1080, 1920); g.ellipse(540, 1000, 520, 860, 0, 0, 7, true); g.fill('evenodd'); g.strokeStyle = INK; g.lineWidth = 14; g.beginPath(); g.ellipse(540, 1000, 520, 860, 0, 0, 7); g.stroke();
-  if (snap > 0) { const k = 1 - ss((u - B) / 0.35); g.fillStyle = `rgba(255,255,255,${0.85 * k})`; g.fillRect(0, 0, 1080, 1920);
+  if (snap > 0) { const k = 1 - ss((u - B) / 0.35); g.fillStyle = `rgba(255,255,255,${0.4 * k})`; g.fillRect(0, 0, 1080, 1920);
     g.save(); g.translate(540, 420); g.rotate(-0.08); g.scale(0.8 + 0.3 * snap, 0.8 + 0.3 * snap); g.fillStyle = INK; g.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * 2 * PI, r = i % 2 ? 190 : 300; g.lineTo(cos(a) * r, sin(a) * r * 0.62); } g.closePath(); g.fill();
       g.fillStyle = '#FFE14A'; g.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * 2 * PI, r = i % 2 ? 165 : 270; g.lineTo(cos(a) * r, sin(a) * r * 0.58); } g.closePath(); g.fill(); fitText(g, 'CHOMP!', 0, 0, 330, 120, { col: '#E8302A' }); g.restore(); }
   grain(g, u); vig(g, 0.3); }

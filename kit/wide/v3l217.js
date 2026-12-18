@@ -15,6 +15,8 @@ CAST.cop = { ...REAL_CAST.guyA, kind: 'shirt', top: '#1E2A5A', pants: '#1E2A5A' 
 CAST.doc = { ...REAL_CAST.docA }; CAST.nurse = { ...REAL_CAST.nurseA };
 // acts
 ACTIONS.sleepy217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle, ex: o.ex || 'tired' }); P.head += 0.1 * max(0, sin(t * 2.4)) - 0.03; P.lean += 0.03 * sin(t * 1.2); return P; };
+ACTIONS.startle217 = (t, o = {}) => { const P = ACTIONS.sleepy217(t, { seated: 1 }), at = o.at ?? 99; if (t < at) return P; const k = ss((t - at) / 0.12), S = shoulderOf(P), j = 3 * sin(t * 40) * (1 - ss((t - at - 0.3) / 0.4));
+  P.ex = 'shocked'; P.mouth = 0.6 * k; P.head = lerp(P.head, -0.12, k); P.lean -= 0.1 * k; reach(P, 'F', [S[0] + lerp(22, 20, k), S[1] + lerp(44, -20, k) + j], 0); reach(P, 'B', [S[0] + lerp(16, 10, k), S[1] + lerp(44, -16, k) - j], 0); P.hF = 'open'; P.hB = 'open'; return P; };
 ACTIONS.pull217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'curious' }), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.4), tug = 5 * max(0, sin(t * 7)) * k;
   reach(P, 'F', [S[0] + lerp(24, 32, k), S[1] + lerp(36, 4, k) - tug], 0); reach(P, 'B', [S[0] + lerp(18, 22, k), S[1] + lerp(40, 22, k) - tug], 0); P.hF = 'grip'; P.hB = 'grip'; P.lean -= 0.05 * k; return P; };
 ACTIONS.pet217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'happy' }), S = shoulderOf(P); reach(P, 'F', [S[0] + 14 + 4 * sin(t * 3), S[1] + 32], 0); reach(P, 'B', [S[0] + 6, S[1] + 36], 0); P.hF = 'grip'; return P; };
@@ -32,12 +34,13 @@ export default function spec() {
   // ---- the toilet, seat up (bath_s / bath_w), drawn on the plate under the people ----
   const BS = 'bath_s', BW = 'bath_w', BM = 'bath_m', lidS = pt(BS, 'lid'), lidW = pt(BW, 'lid');
   const q1 = seated(BS, 'loHip', 'me', 'sleepy217', {}, -1), p1 = q1.p, z1 = X.headZ(p1, 400), r1 = p1.r, sc8 = [lidS[0] + 0.1 * r1, lidS[1]];
-  // ---------- V1 frame 0: on the toilet half asleep, nodding (bath_s) ----------
-  X.shot(BS, 0, tGot, { label: '1 he sits on the toilet, half asleep', cam: X.KC(0, [[0, p1.hx - 0.2 * r1, p1.hy + 1.6 * r1, z1 * 0.97], [tGot, p1.hx - 0.2 * r1, p1.hy + 1.5 * r1, z1 * 1.05]]),
-    people: [X.who('me', p1, [[-1, 'sleepy217', q1.o]])] });
-  // ---------- V2 [board] got bitten: the python bursts out of the bowl, CHOMP ----------
-  X.whip(tGot, { zoom: 0.16 });
-  X.board(BX.bowlBoard, tGot, tHere, { label: '2 board: the bowl 1', bg: '#1A5AA8', o: { biteAt: tBitten - tGot } });
+  // ---------- V1 frame 0: on the toilet half asleep, nodding; on 'bitten' he jolts, eyes huge, CHOMP (bath_s) ----------
+  const ST = { at: tBitten - 0.05 }, chomp = (g, tl, v, t) => { const k = ss((t - tBitten + 0.05) / 0.1), e = 1 - ss((t - tBitten - 0.5) / 0.3); if (k <= 0 || e <= 0) return; const x = sc8[0] + 0.9 * r1, y = sc8[1] - 1.2 * r1, s = r1 / 110;
+    g.save(); g.globalAlpha = e; g.translate(x, y); g.rotate(-0.12); g.scale(s * (0.7 + 0.35 * k), s * (0.7 + 0.35 * k)); g.fillStyle = INK; g.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * 2 * PI, r = i % 2 ? 120 : 190; g.lineTo(cos(a) * r, sin(a) * r * 0.62); } g.closePath(); g.fill();
+    g.fillStyle = '#FFE14A'; g.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * 2 * PI, r = i % 2 ? 104 : 170; g.lineTo(cos(a) * r, sin(a) * r * 0.58); } g.closePath(); g.fill(); fitText(g, 'CHOMP!', 0, 0, 210, 76, { col: '#E8302A' }); g.restore(); };
+  X.shot(BS, 0, tHere, { label: '1 he sits on the toilet, half asleep (CHOMP)', cam: X.KC(0, [[0, p1.hx - 0.2 * r1, p1.hy + 1.6 * r1, z1 * 0.97], [tBitten, p1.hx - 0.2 * r1, p1.hy + 1.5 * r1, z1 * 1.04], [tHere, p1.hx - 0.1 * r1, p1.hy + 1.4 * r1, z1 * 1.1]]),
+    people: [X.who('me', p1, [[-1, 'startle217', ST]])], fore: [chomp] });
+  X.shake(tBitten, 10, 0.35);
   // ---------- V3 here's what happened: flash-forward, he winces on the exam table (clinic_a) ----------
   const CA = 'clinic_a', q3 = seated(CA, 'patHip', 'me', 'wince217', { at: 0.2 }, 1, 1), p3 = q3.p, z3 = X.headZ(p3, 400);
   X.whip(tHere, { dx: 150 });
@@ -59,7 +62,7 @@ export default function spec() {
     people: [X.who('me', p5, [[tHe2 - 1, 'sleepy217', q5.o]])] });
   // ---------- V6 [board] and feels a sharp bite ----------
   X.whip(tAnd2, { zoom: 0.16 });
-  X.board(BX.bowlBoard, tAnd2, tHe3, { label: '2 board: the bowl 2', bg: '#1A5AA8', o: { biteAt: tBite - tAnd2 } });
+  X.board(BX.bowlBoard, tAnd2, tHe3, { label: '6 board: the bowl', bg: '#1A5AA8', o: { biteAt: tBite - tAnd2 } });
   // ---------- V7 he jumps up: backed against the sink, terrified (bath_m) ----------
   const pM = standOn(X, BM, 'mir', 'me', 'recoil', {}, 1), zM = X.headZ(pM, 400);
   X.whip(tHe3, { dx: -150 });
@@ -117,7 +120,7 @@ export default function spec() {
   X.shot(CC, tSo, tThen, { label: '15 at the hospital they clean his bite', cam: X.KC(tSo, [[tSo, cxC, cyC, zCC * 0.96], [tThen, cxC, cyC - 0.1 * pP.r, zCC * 1.04]]),
     people: [X.who('me', pP, [[tSo - 0.5, 'wince217', qP.o]]), X.who('nurse', pNu, [[tSo - 0.3, 'reachTo217', qN.o]])], fore: [swab] });
   // ---------- V16 then he finds out: the neighbor proud with the python, him shocked (living_w_day) ----------
-  const LWD = 'living_w_day', pH = standOn(X, LWD, 'stand', 'me', 'recoil', {}, -1), pN2 = standOn(X, LWD, 'behind', 'nb', 'pet217', {}, 1), zW = min(X.headZ(pH, 300), 1080 / (abs(pH.hx - pN2.hx) + 3.6 * pH.r));
+  const LWD = 'living_w_day', pH = standOn(X, LWD, 'stand', 'me', 'recoil', {}, -1), pN2 = standOn(X, LWD, 'behind', 'nb', 'pet217', {}, 1), zW = min(X.headZ(pH, 340), 1080 / (abs(pH.hx - pN2.hx) + 2.8 * pH.r));
   X.whip(tThen, { dx: 150 });
   X.shot(LWD, tThen, tHas, { label: '16 he finds out (the neighbor, proud)', cam: X.KC(tThen, [[tThen, (pH.hx + pN2.hx) / 2, (pH.hy + pN2.hy) / 2 + 1.6 * pH.r, zW * 0.97], [tHas, (pH.hx + pN2.hx) / 2, (pH.hy + pN2.hy) / 2 + 1.5 * pH.r, zW * 1.04]]),
     people: [X.who('nb', pN2, [[tThen - 0.5, 'pet217', {}]]), X.who('me', pH, [[tThen + 0.3, 'recoil', {}]])], fore: [drape(pN2, tThen - 0.5)] });
@@ -134,15 +137,15 @@ export default function spec() {
   X.shot(BS, tFlash, tEvery, { label: '19 the beam into the bowl (insert)', cam: X.KC(tFlash, [[tFlash, sc8[0], sc8[1] - 0.6 * r1, z8 * 0.98], [tEvery, sc8[0], sc8[1] - 0.6 * r1, z8 * 1.05]]),
     fore: [(g, tl, v, t) => { BX.flashlight(g, sc8[0] + 2.0 * r1, sc8[1] - 1.6 * r1, r1 / 90, 2.45, true, t); glow(g, sc8[0], sc8[1], 1.0 * r1, 'rgba(255,250,200,0.9)', 0.6); }] });
   // ---------- V20 THE GAG: even on airplanes ----------
-  X.board(BX.planeBoard, tEvery, END, { label: 'gag: even on airplanes', diagram: false, bg: '#DCE4EE', o: { skin: BX.SKIN217 }, cam: X.KC(tEvery, [[tEvery, 540, 1000, 1.0], [END, 540, 960, 1.08]], false) });
+  X.board(BX.planeBoard, tEvery, END, { label: 'gag: even on airplanes', diagram: false, bg: '#DCE4EE', o: { skin: CAST.me.skin }, cam: X.KC(tEvery, [[tEvery, 540, 1000, 1.0], [END, 540, 960, 1.08]], false) });
   // ---------- plates ----------
-  regPlate(BS, (g) => { (SE[BS] || []).forEach((f) => f()); BX.toiletOpen(g, sc8, 2.0 * r1, 0.5 * r1); });
-  regPlate(BW, (g) => { (SE[BW] || []).forEach((f) => f()); BX.toiletOpen(g, [lidW[0], lidW[1]], 1.5 * p5.r, 0.38 * p5.r); });
+  regPlate(BS, (g, tl, v, so, t) => { (SE[BS] || []).forEach((f) => f()); if (t > tAnd3 - 0.1) BX.toiletOpen(g, sc8, 2.0 * r1, 0.5 * r1); });
+  regPlate(BW, (g, tl, v, so, t) => { (SE[BW] || []).forEach((f) => f()); if (t > tNow - 0.1) BX.toiletOpen(g, [lidW[0], lidW[1]], 1.5 * p5.r, 0.38 * p5.r); });
   for (const a of [CA, CB, CC]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   for (const a of [BB, BM, SA, LB, LWD]) regPlate(a);
   // ---------- captions + sound ----------
   X.caps({ em: ['toilet', 'bitten', 'six', 'asleep', 'bite', 'jumps', 'python', 'bowl', 'police', 'expert', 'neighbor', 'pipes', 'venom', 'hospital', 'ten', 'snakes', 'flashlight', 'airplanes'], yAt: () => 1400 });
-  X.sf(0.1, 'room', -20); X.sf(tGot - 0.1, 'whoosh', -11); X.sf(tBitten + 0.02, 'lowhit', -8);
+  X.sf(tBitten - 0.03, 'lowhit', -8); X.sf(tBitten + 0.05, 'pop', -12);
   X.sf(tSix, 'beep', -13); X.sf(tSix + 0.3, 'beep', -13); X.sf(tBite + 0.02, 'lowhit', -8); X.sf(tHe3, 'thump', -10); X.sf(tAnd3 + 0.3, 'strain', -16);
   X.sf(tThe4 - 0.1, 'whoosh', -11); X.sf(tThe4 + 0.1, 'beep', -16); X.sf(tDrags, 'strain', -14); X.sf(tAnd5 - 0.1, 'whoosh', -12); X.sf(tSo + 0.2, 'ding', -16);
   X.sf(tHas, 'pop', -14); X.sf(tNow - 0.1, 'whoosh', -11); X.sf(tFlash + 0.1, 'tick', -14); X.sf(tEvery, 'lowhit', -9);
