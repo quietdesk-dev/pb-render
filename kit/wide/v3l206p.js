@@ -86,7 +86,7 @@ export default function spec() {
   const LW = 'living_w', SL = { at: 0.12 }, a11 = seated(LA, 'couchHip', 'pee', 'slam206', SL), p11 = a11.p, z11 = X.headZ(p11, 300), sA2 = p11.r / 110;
   const a11w = seated(LW, 'couchHip2', 'pee', 'slam206', SL), p11w = a11w.p, z11w = X.headZ(p11w, 250), tbW = pt(LW, 'tableTop');
   X.shake(tOnto + 0.12, 26, 0.45);
-  X.shot(LW, tRolls, tL6, { label: '11 he rolls off, belly-first onto the coffee table (the high wide)', cam: X.KC(tRolls, [[tRolls, p11w.hx + 1.2 * p11w.r, p11w.hy + 2.4 * p11w.r, z11w * 0.98], [tL6, p11w.hx + 1.3 * p11w.r, p11w.hy + 2.6 * p11w.r, z11w * 1.05]]),
+  X.shot(LW, tRolls, tL6, { label: '11 he rolls off, belly-first onto the coffee table (the high wide)', cam: X.KC(tRolls, [[tRolls, p11w.hx + 1.2 * p11w.r, p11w.hy + 2.4 * p11w.r, z11w * 0.98], [tOnto + 0.1, p11w.hx + 1.25 * p11w.r, p11w.hy + 2.5 * p11w.r, z11w * 1.0], [tOnto + 0.45, p11w.hx + 1.5 * p11w.r, p11w.hy + 2.7 * p11w.r, z11w * 1.32], [tL6, p11w.hx + 1.55 * p11w.r, p11w.hy + 2.75 * p11w.r, z11w * 1.38]]),
     people: [X.who('me', p11w, [[tRolls, 'slam206', { ...a11w.o, at: tOnto - tRolls - 0.1 }]])], fore: [layer(LW, 'table'), mess(LW, [p11w.hx + 1.0 * p11w.r, tbW[1]], p11w.r / 110, (t) => cl((t - tOnto - 0.12) / 0.9))] });
   // ---------- V12 [board] his bladder bursts, and pee leaks ----------
   X.whip(tL6, { zoom: 0.18 });
@@ -125,7 +125,7 @@ export default function spec() {
     fore: [layer(EB, 'mid'), (g, tl, v, t) => { const h = hD(t); B6.jug(g, h[0], h[1] - 0.15 * pD2.r, pD2.r * 0.75 / 80, t); }] });
   X.key(tL9, tGag, 'jug', (t) => { const h = hD(t), s = pD2.r * 0.75; return [h[0] - s, h[1] - 0.55 * pD2.r - s * 1.1, h[0] + s * 1.2, h[1] - 0.55 * pD2.r + s * 1.1]; });
   // ---------- V19 THE GAG (hard cut, music stops, low hit): he tried to turn his bladder into a swimming pool (U1: everyone knows a pool) ----------
-  X.board(B6.poolBoard, tGag, END, { label: '19 gag: he tried to turn his into a swimming pool', diagram: false, cam: X.KC(tGag, [[tGag, 540, 1000, 1.0], [END, 540, 900, 1.1]], false) });
+  X.board(B6.poolBoard, tGag, END, { label: '19 gag: he tried to turn his into a swimming pool', diagram: false, cam: X.KC(tGag, [[tGag, 540, 1000, 1.0], [tGag + 1.3, 540, 980, 1.05], [tGag + 1.8, 540, 1080, 1.4], [END, 540, 1070, 1.48]], false) });
   // ---------- plate details ----------
   const alarm = (ang, M) => (g, tl, v, so, t) => { (SE[ang] || []).forEach((f) => f()); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); };
   regPlate(EA, alarm(EA, monA)); regPlate(EB, alarm(EB, pt(EB, 'monitor')));
