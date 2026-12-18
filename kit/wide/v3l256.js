@@ -21,9 +21,10 @@ const chestOf = (P) => { const S = shoulderOf(P), M = mouthOf(P); return [M[0] -
 const gulpK = (t, gs = []) => { let k = 0; for (const g0 of gs) k = max(k, max(0, sin(PI * cl((t - g0 + 0.1) / 0.6)))); return k; };
 // ---------- acts ----------
 // throat256 {up, gulps}: at a desk: the front hand comes up to the front of his throat (neck, below the jaw), the back hand writes on the test; a hard gulp = head dips, wince
-ACTIONS.throat256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.up ?? 0)) / 0.3), gk = gulpK(t, o.gulps), N = neckOf(P);
-  P.head += 0.12 + 0.12 * gk + 0.03 * sin(t * 2); P.lean += 0.05 + 0.03 * gk; const Tn = [lerp(S[0], N[0], 0.45) + 12, lerp(S[1], N[1], 0.45) + 10]; reach(P, 'F', [lerp(S[0] + 34, Tn[0], k), lerp(S[1] + 54, Tn[1], k)], 0.8); P.hF = k > 0.5 ? 'palm' : 'fist';
-  reach(P, 'B', [S[0] + 34 + 6 * sin(t * 9) * (1 - gk), S[1] + 54 + 2 * sin(t * 13)], 0.2); P.hB = 'fist';
+ACTIONS.throat256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.up ?? 0)) / 0.3), gk = gulpK(t, o.gulps);
+  P.head += 0.1 + 0.12 * gk + 0.03 * sin(t * 2); P.lean += 0.05 + 0.03 * gk; const N = neckOf(P);
+  reach(P, 'B', [lerp(S[0] + 20, N[0] + 16, k), lerp(S[1] + 60, N[1] + 24, k)], 1.1); P.hB = 'palm';   // acts.js choke's lower-hand neck target (the back hand: no fold across the body)
+  reach(P, 'F', [S[0] + 40 + 6 * sin(t * 9) * (1 - gk), S[1] + 54 + 2 * sin(t * 13)], 0.2); P.hF = 'fist';   // the front hand keeps writing
   P.ex = gk > 0.2 || k > 0.6 ? 'pain' : 'focus'; P.mouth = 0.04 + 0.12 * gk; return P; };
 // er256 {ex, m}: in the ER bed (bed.js body), scared, a small head shake
 ACTIONS.er256 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { exAt: [[0, o.ex || 'scared']] }); P.mouth = (o.m ?? 0.3) + 0.12 * sin(t * 7); P.head += 0.08 * sin(t * 4.2); P.lean += 0.03 * sin(t * 4.2 + 1); return P; };
@@ -70,7 +71,7 @@ export default function spec() {
   const propped = (ang, who, act, o, f = 1, dy = 1.05) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
   const jW = (p, act, o, t0, n = 'CF') => (t) => X.jointAt(p, act, t - t0, o, n);
   // the swelling on the front side of the neck, just under the jaw (live head joint)
-  const swellAt = (p, act, o, t0, kf) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r; B.swell(g, h[0] - p.f * 0.74 * r, h[1] + 0.72 * r, 0.72 * r, kf(t), SKH, -p.f, t); };
+  const swellAt = (p, act, o, t0, kf) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r; B.swell(g, h[0] - p.f * 0.5 * r, h[1] + 0.92 * r, 0.72 * r, kf(t), SKH, -p.f, t); };
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'almost') - 0.05, c2 = w(1, "Here's") - 0.05, c3 = w(2, 'test') - 0.05, c4 = w(3, 'He') - 0.05, c5 = w(3, 'off') + 0.3, c6 = w(4, 'but') - 0.05, c7 = w(4, 'one') - 0.05;
   const c8 = w(5, 'germs') - 0.05, c9 = w(5, 'clot') + 0.25, c10 = w(7, 'In') - 0.05, c11 = w(7, 'scan') - 0.05, c12 = w(8, 'For') - 0.05, c13 = w(8, 'through') - 0.05;
