@@ -1,0 +1,617 @@
+{
+ "s241_001": {
+  "start": 0.0,
+  "end": 3.645,
+  "onsets": [],
+  "text": "This guy bumped his head, felt fine, and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.451
+   ],
+   [
+    "bumped",
+    0.501,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.876
+   ],
+   [
+    "head,",
+    0.926,
+    1.151
+   ],
+   [
+    "felt",
+    1.226,
+    1.451
+   ],
+   [
+    "fine,",
+    1.526,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "almost",
+    2.026,
+    2.35
+   ],
+   [
+    "died.",
+    2.426,
+    2.8
+   ],
+   [
+    "Here's",
+    3.001,
+    3.226
+   ],
+   [
+    "why.",
+    3.301,
+    3.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s241_002": {
+  "start": 3.645,
+  "end": 7.085,
+  "onsets": [],
+  "text": "He stands up into an open cabinet door and slams his head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.001,
+    4.076
+   ],
+   [
+    "stands",
+    4.126,
+    4.426
+   ],
+   [
+    "up",
+    4.451,
+    4.576
+   ],
+   [
+    "into",
+    4.601,
+    4.801
+   ],
+   [
+    "an",
+    4.826,
+    4.901
+   ],
+   [
+    "open",
+    4.976,
+    5.301
+   ],
+   [
+    "cabinet",
+    5.351,
+    5.751
+   ],
+   [
+    "door",
+    5.801,
+    6.051
+   ],
+   [
+    "and",
+    6.101,
+    6.176
+   ],
+   [
+    "slams",
+    6.251,
+    6.601
+   ],
+   [
+    "his",
+    6.626,
+    6.751
+   ],
+   [
+    "head.",
+    6.801,
+    7.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s241_003": {
+  "start": 7.085,
+  "end": 9.255,
+  "onsets": [],
+  "text": "He sees stars, then laughs it off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.426,
+    7.501
+   ],
+   [
+    "sees",
+    7.551,
+    7.751
+   ],
+   [
+    "stars,",
+    7.801,
+    8.251
+   ],
+   [
+    "then",
+    8.301,
+    8.426
+   ],
+   [
+    "laughs",
+    8.476,
+    8.726
+   ],
+   [
+    "it",
+    8.751,
+    8.801
+   ],
+   [
+    "off.",
+    8.851,
+    9.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s241_004": {
+  "start": 9.255,
+  "end": 12.525,
+  "onsets": [],
+  "text": "Under his skull, an artery tears, and blood starts pooling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Under",
+    9.501,
+    9.726
+   ],
+   [
+    "his",
+    9.751,
+    9.851
+   ],
+   [
+    "skull,",
+    9.926,
+    10.326
+   ],
+   [
+    "an",
+    10.376,
+    10.426
+   ],
+   [
+    "artery",
+    10.501,
+    10.826
+   ],
+   [
+    "tears,",
+    10.901,
+    11.251
+   ],
+   [
+    "and",
+    11.301,
+    11.376
+   ],
+   [
+    "blood",
+    11.451,
+    11.676
+   ],
+   [
+    "starts",
+    11.726,
+    12.03
+   ],
+   [
+    "pooling.",
+    12.101,
+    12.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s241_005": {
+  "start": 12.525,
+  "end": 15.815,
+  "onsets": [],
+  "text": "For two hours, he feels fine and plays video games.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    12.876,
+    12.976
+   ],
+   [
+    "two",
+    13.051,
+    13.201
+   ],
+   [
+    "hours,",
+    13.251,
+    13.576
+   ],
+   [
+    "he",
+    13.626,
+    13.701
+   ],
+   [
+    "feels",
+    13.751,
+    13.976
+   ],
+   [
+    "fine",
+    14.051,
+    14.351
+   ],
+   [
+    "and",
+    14.376,
+    14.451
+   ],
+   [
+    "plays",
+    14.501,
+    14.751
+   ],
+   [
+    "video",
+    14.801,
+    15.076
+   ],
+   [
+    "games.",
+    15.126,
+    15.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s241_006": {
+  "start": 15.815,
+  "end": 18.995,
+  "onsets": [],
+  "text": "Then his head pounds, he throws up, and he can't stay awake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    16.079,
+    16.179
+   ],
+   [
+    "his",
+    16.204,
+    16.329
+   ],
+   [
+    "head",
+    16.379,
+    16.55
+   ],
+   [
+    "pounds,",
+    16.629,
+    17.079
+   ],
+   [
+    "he",
+    17.129,
+    17.204
+   ],
+   [
+    "throws",
+    17.279,
+    17.579
+   ],
+   [
+    "up,",
+    17.629,
+    17.804
+   ],
+   [
+    "and",
+    17.854,
+    17.929
+   ],
+   [
+    "he",
+    17.954,
+    18.029
+   ],
+   [
+    "can't",
+    18.079,
+    18.304
+   ],
+   [
+    "stay",
+    18.354,
+    18.579
+   ],
+   [
+    "awake.",
+    18.629,
+    18.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s241_007": {
+  "start": 18.995,
+  "end": 22.645,
+  "onsets": [],
+  "text": "His sister sees one pupil is bigger and calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    19.404,
+    19.504
+   ],
+   [
+    "sister",
+    19.554,
+    19.829
+   ],
+   [
+    "sees",
+    19.904,
+    20.129
+   ],
+   [
+    "one",
+    20.204,
+    20.379
+   ],
+   [
+    "pupil",
+    20.454,
+    20.804
+   ],
+   [
+    "is",
+    20.854,
+    20.954
+   ],
+   [
+    "bigger",
+    21.029,
+    21.329
+   ],
+   [
+    "and",
+    21.379,
+    21.454
+   ],
+   [
+    "calls",
+    21.504,
+    21.829
+   ],
+   [
+    "nine-one-one.",
+    21.904,
+    22.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s241_008": {
+  "start": 22.645,
+  "end": 25.905,
+  "onsets": [],
+  "text": "Surgeons drain the blood off his brain just in time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Surgeons",
+    23.129,
+    23.604
+   ],
+   [
+    "drain",
+    23.679,
+    23.929
+   ],
+   [
+    "the",
+    23.954,
+    24.004
+   ],
+   [
+    "blood",
+    24.054,
+    24.254
+   ],
+   [
+    "off",
+    24.304,
+    24.454
+   ],
+   [
+    "his",
+    24.479,
+    24.604
+   ],
+   [
+    "brain",
+    24.679,
+    25.054
+   ],
+   [
+    "just",
+    25.104,
+    25.329
+   ],
+   [
+    "in",
+    25.354,
+    25.454
+   ],
+   [
+    "time.",
+    25.504,
+    25.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s241_009": {
+  "start": 25.905,
+  "end": 29.873,
+  "onsets": [],
+  "text": "Now every cabinet in the house has a pool noodle taped on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.279,
+    26.51
+   ],
+   [
+    "every",
+    26.604,
+    26.85
+   ],
+   [
+    "cabinet",
+    26.929,
+    27.304
+   ],
+   [
+    "in",
+    27.354,
+    27.454
+   ],
+   [
+    "the",
+    27.454,
+    27.504
+   ],
+   [
+    "house",
+    27.554,
+    27.854
+   ],
+   [
+    "has",
+    27.904,
+    28.029
+   ],
+   [
+    "a",
+    28.029,
+    28.204
+   ],
+   [
+    "pool",
+    28.204,
+    28.479
+   ],
+   [
+    "noodle",
+    28.529,
+    28.81
+   ],
+   [
+    "taped",
+    28.879,
+    29.154
+   ],
+   [
+    "on",
+    29.179,
+    29.329
+   ],
+   [
+    "it.",
+    29.379,
+    29.873
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
