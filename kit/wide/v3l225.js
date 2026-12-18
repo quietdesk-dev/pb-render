@@ -21,13 +21,13 @@ addProp('syr225', 6, 'w', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) { g.fill
 // ---------- acts ----------
 const toRig = (p, s) => [(s[0] - p.x) / (p.sc * p.f), (s[1] - p.y) / p.sc];
 // sets the can down on the table: the can travels from his chest to the table top and his hand stays on it (o.tgt = rig grip point, o.at = start)
-ACTIONS.set225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.55), C0 = [S[0] + 30, S[1] + 40];
+ACTIONS.set225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.55), C0 = [S[0] + 30, S[1] + 12];
   reach(P, 'F', [lerp(C0[0], o.tgt[0], k), lerp(C0[1], o.tgt[1], k)], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 14, S[1] + 56], 0.2);
   P.lean += 0.06 * k; P.head += 0.05 * k; P.ex = 'happy'; P.mouth = 0.15; return P; };
 // grabs a burger off the griddle: the open hand reaches down to it (o.tgt), at o.pick the burger is in his hand and comes up to the chest
 ACTIONS.grab225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), pk = o.pick ?? 0.4; P.ex = 'grin'; P.mouth = 0.3;
-  if (t < pk) { const k = ss(t / pk); reach(P, 'F', [lerp(S[0] + 30, o.tgt[0], k), lerp(S[1] + 50, o.tgt[1], k)], 0.9); P.hF = 'open'; P.lean += 0.12 * k; }
-  else { const k = ss((t - pk) / 0.4); holdAt(P, 'F', 'burger225', [lerp(o.tgt[0], S[0] + 34, k), lerp(o.tgt[1], S[1] + 34, k)], 0); P.grips.push({ side: 'F', name: 'burger225' }); P.lean += 0.12 * (1 - k); }
+  if (t < pk) { const k = ss(t / pk); reach(P, 'F', [lerp(S[0] + 30, o.tgt[0], k), lerp(S[1] + 50, o.tgt[1], k)], 0.9); P.hF = 'open'; }
+  else { const k = ss((t - pk) / 0.4); holdAt(P, 'F', 'burger225', [lerp(o.tgt[0], S[0] + 34, k), lerp(o.tgt[1], S[1] + 34, k)], 0); P.grips.push({ side: 'F', name: 'burger225' }); }
   reach(P, 'B', [S[0] + 12, S[1] + 56], 0.2); return P; };
 // the big gulp, eyes shut (not looking)
 const sipA = (t, o) => { const P = ACTIONS.calmWatch(t, {}), lift = ss((t - (o.up ?? -1)) / 0.35), tp = lift * ((o.tip ?? 0.3) + 0.08 * sin(t * 5)); P.head -= 0.12 * tp;
@@ -89,7 +89,7 @@ export default function spec() {
   const YB = 'yard_b', gY = pt(YB, 'griddle')[1], p4 = standOn(X, YB, 'cook', 'h225', 'grab225', { tgt: [0, 0] }, -1), z4 = X.headZ(p4, 420), grd = pt(YB, 'griddle'), G4 = { tgt: toRig(p4, [grd[0], grd[1] - 0.1 * p4.r]), pick: tGrabs + 0.2 - (tAnd2 - 0.1) };
   X.whip(tAnd2, { dx: 150 });
   X.shot(YB, tAnd2, tL3, { label: '4 he grabs a burger off the griddle', cam: X.KC(tAnd2, [[tAnd2, p4.hx - 0.5 * p4.r, p4.hy + (960 - 820) / z4, z4 * 0.97], [tL3, p4.hx - 0.5 * p4.r, p4.hy + (960 - 830) / z4, z4 * 1.04]]),
-    people: [X.who('me', p4, [[tAnd2 - 0.1, 'grab225', G4]], { clipBelow: min(gY, X.jointAt(p4, 'grab225', 0.1, G4, 'H')[1] + 0.25 * p4.r) })], fore: [layer(YB, 'grill')] });
+    people: [X.who('me', p4, [[tAnd2 - 0.1, 'grab225', G4]], { clipBelow: gY - 0.15 * p4.r })], fore: [layer(YB, 'grill')] });
   // ---------- V5 [board] the sugar smell: the wasp flies to the can ----------
   X.whip(tL3, { zoom: 0.16 });
   X.board(B.canBoard, tL3, tAnd3, { label: '5 board: the wasp smells the sugar', bg: '#46A8F8', cam: X.KC(tL3, [[tL3, 540, 960, 1.0], [tAnd3, 540, 990, 1.05]], false) });
@@ -138,7 +138,7 @@ export default function spec() {
   X.shot(CP, tER, tL8, { label: '13 to the ER (riding, choking)', cam: X.KC(tER, [[tER, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.5 * pP.r, zP * 0.98], [tL8, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.45 * pP.r, zP * 1.04]]),
     people: [X.who('me', pP, [[tER - 1, qP.act, qP.o]])], fore: [layer(CP, 'console'), neckGlow(pP, 'choke', qP.o, tER - 1, () => 0.65)] });
   // ---------- V14 a nurse gives him a shot (er2_w, the nurse at the bed with the syringe) ----------
-  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'bedHead', BH, 0.25, 1), NS = { prop: 'syr225', at: 0.2 }, nur = X.place(EW, 'doc', 'nurseA', 'holdShow', NS, 0.25, 1);
+  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'bedHead', BH, 0.25, 1), NS = { prop: 'syr225', at: 0.2 }, nur = X.place(EW, [-0.52, 1.62, -2.02], 'nurseA', 'holdShow', NS, 0.25, 1);
   const zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - nur.hx) + 3.2 * pW.r)), cxW = (pW.hx + nur.hx) / 2, cyW = (pW.hy + nur.hy) / 2 + 0.9 * pW.r;
   X.whip(tL8, { dx: 150 });
   X.shot(EW, tL8, tAnd8, { label: '14 a nurse gives him a shot', cam: X.KC(tL8, [[tL8, cxW, cyW, zW * 0.97], [tAnd8, cxW, cyW - 10, zW * 1.04]]),
