@@ -106,7 +106,7 @@ export function meatBoard(g, u, o = {}) {
   glow(g, 260, 240, 460, 'rgba(255,250,220,0.95)', 0.6);
   g.fillStyle = lin(g, 0, 1100, 0, 1920, [[0, '#E8C080'], [1, '#B8864A']]); g.fillRect(0, 1060, 1080, 860); g.fillStyle = 'rgba(255,255,255,0.25)'; g.fillRect(0, 1060, 1080, 18);
   // the cutting board with a steak + a burger
-  const s = 1 + 0.03 * u; g.save(); g.translate(600, 1380); g.scale(s, s);
+  const s = 1 + 0.03 * u; g.save(); g.translate(600, 1120); g.scale(s, s);
   g.fillStyle = '#9A6438'; rr(g, -380, -150, 760, 330, 50); g.fill(); g.fillStyle = '#B87A48'; rr(g, -370, -160, 740, 300, 46); g.fill(); g.fillStyle = 'rgba(90,50,20,0.3)'; for (let i = 0; i < 6; i++) g.fillRect(-340, -120 + i * 44, 680, 4);
   g.fillStyle = '#B8343A'; g.beginPath(); g.ellipse(-150, -20, 190, 110, -0.15, 0, 7); g.fill(); g.fillStyle = '#F4E0D0'; g.beginPath(); g.ellipse(-210, -40, 60, 26, -0.4, 0, 7); g.fill();
   g.strokeStyle = '#6A1A1E'; g.lineWidth = 10; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-290 + i * 70, -90); g.lineTo(-230 + i * 70, 50); g.stroke(); }
@@ -114,8 +114,8 @@ export function meatBoard(g, u, o = {}) {
   g.restore();
   // the tick at the top left, a dotted path from it down to the meat
   const tk = ss(u / 0.5); tick(g, 210, 420, 2.4, u, { ang: 0.6 });
-  g.strokeStyle = '#E8302A'; g.lineWidth = 16; g.setLineDash([26, 26]); g.lineDashOffset = -u * 120; g.beginPath(); const N = 40; for (let i = 0; i <= N * tk; i++) { const q = i / N; g.lineTo(lerp(300, 560, q) + 160 * sin(q * PI), lerp(500, 1150, q)); } g.stroke(); g.setLineDash([]);
+  g.strokeStyle = '#E8302A'; g.lineWidth = 16; g.setLineDash([26, 26]); g.lineDashOffset = -u * 120; g.beginPath(); const N = 40; for (let i = 0; i <= N * tk; i++) { const q = i / N; g.lineTo(lerp(300, 560, q) + 160 * sin(q * PI), lerp(500, 900, q)); } g.stroke(); g.setLineDash([]);
   // the NO stamp slams on (scale in + a shake)
-  const a = ss((u - 0.6) / 0.25); if (a > 0) { const sc = lerp(1.6, 1, a), sh = (1 - ss((u - 0.85) / 0.3)) * 10 * sin(u * 60); g.save(); g.translate(600 + sh, 1360); g.scale(sc, sc); g.globalAlpha = a;
+  const a = ss((u - 0.6) / 0.25); if (a > 0) { const sc = lerp(1.6, 1, a), sh = (1 - ss((u - 0.85) / 0.3)) * 10 * sin(u * 60); g.save(); g.translate(600 + sh, 1100); g.scale(sc, sc); g.globalAlpha = a;
     g.strokeStyle = '#E8202A'; g.lineWidth = 60; g.beginPath(); g.arc(0, 0, 400, 0, 7); g.stroke(); g.beginPath(); g.moveTo(-283, -283); g.lineTo(283, 283); g.stroke(); g.restore(); }
   vig(g, 0.25); grain(g, u); }
