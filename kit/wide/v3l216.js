@@ -11,7 +11,7 @@ const { sin, cos, max, min, PI, abs } = Math;
 CAST.stu = { ...REAL_CAST.guyB, kind: 'tee', top: '#E8503A', pants: '#2F4C82' };   // him: blonde, red tee (the same skin in every view)
 CAST.mom = { ...REAL_CAST.girlD }; CAST.doc = { ...REAL_CAST.docB }; CAST.m1 = { ...REAL_CAST.girlC }; CAST.m2 = { ...REAL_CAST.guyE };
 // ---- acts. jaw216: a stretch + yawn (arms up and out from the shoulders), then at lockAt the mouth FREEZES open; {wave} flails his hands, {unlockAt} = the doctor pushes it back in ----
-ACTIONS.jaw216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), at = o.at ?? -9, lk = o.lockAt ?? 99, k = ss((t - at) / 0.5), lm = ss((t - lk) / 0.12), up = k * (1 - lm) * (o.noStretch ? 0 : 1);
+ACTIONS.jaw216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), at = o.at ?? -9, lk = o.lockAt ?? 99, k = ss((t - at) / 0.5), lm = ss((t - lk) / 0.12), up = k * (1 - ss((t - lk) / 0.6)) * (o.noStretch ? 0 : 1);
   const unl = o.unlockAt != null ? ss((t - o.unlockAt) / 0.15) : 0; P.head -= 0.28 * k * (1 - 0.5 * lm) * (1 - unl); P.lean -= 0.05 * k * (1 - unl); P.mouth = 0.95 * k; if (o.unlockAt != null && t >= o.unlockAt) P.mouth = 0.95 * (1 - ss((t - o.unlockAt) / 0.15));
   P.ex = o.unlockAt != null && t >= o.unlockAt ? 'tired' : (lm > 0.4 || (k > 0.5 && o.shock) ? (o.ex || 'shocked') : 'tired');
   const wv = o.wave && lm > 0.5 ? 1 : 0, ph = t * 9;
@@ -34,7 +34,7 @@ export default function spec() {
   // the desk rule (s213): the rig sits with its head 0.4 m over the desk top; the desk (layer mid) hides him below
   const desk = (ang, key = 'head', y) => { const m = ppm(ang, key); return [pt(ang, key)[0], (y ?? pt(ang, 'deskTop')[1]) - 0.4 * m, m]; };
   // ---------- V1 frame 0: class_a, mid-yawn at his desk, arms stretched up; on "stuck" the mouth FREEZES and the eyes go wide ----------
-  const CA = 'class_a', CAO = { seated: 1, at: -0.4, lockAt: 1.95 }, pa = sitQ(CA, X.place(CA, desk(CA), 'stu', 'jaw216', CAO, 0.25, 1), 'jaw216', CAO), zA = X.headZ(pa, 380), clipA = pt(CA, 'deskTop')[1] + 30;
+  const CA = 'class_a', CAO = { seated: 1, at: -0.12, lockAt: 1.95 }, pa = sitQ(CA, X.place(CA, desk(CA), 'stu', 'jaw216', CAO, 0.25, 1), 'jaw216', CAO), zA = X.headZ(pa, 380), clipA = pt(CA, 'deskTop')[1] + 30;
   X.shot(CA, 0, tCut2, { label: '1 he yawns at his desk, the jaw freezes', cam: X.KC(0, [[0, pa.hx + 0.3 * pa.r, pa.hy + 140 / zA, zA * 0.97], [tCut2, pa.hx + 0.25 * pa.r, pa.hy + 140 / (zA * 1.05), zA * 1.05]]),
     people: [X.who('me', pa, [[0, 'jaw216', CAO]], { clipBelow: clipA })], fore: [layer(CA, 'mid')] });
   // ---------- V2 "stuck. Here's what happened.": flash-forward, the ER exam table (clinic_a): him sitting there, mouth locked open, a nurse's tape on the arm ----------
