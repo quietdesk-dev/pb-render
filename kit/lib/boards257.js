@@ -153,4 +153,4 @@ export function summerBoard(g, u, o = {}) {
   // a thermometer at the left, rising
   const tk = ss(u / 0.9); g.save(); g.fillStyle = INK; g.beginPath(); g.roundRect(150, 420, 120, 640, 60); g.fill(); g.beginPath(); g.arc(210, 1080, 95, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(166, 436, 88, 620, 44); g.fill();
   g.fillStyle = '#E8282E'; g.beginPath(); g.arc(210, 1080, 80, 0, 7); g.fill(); const top = lerp(980, 500, tk); g.beginPath(); g.roundRect(184, top, 52, 1080 - top, 26); g.fill(); g.restore();
-  label(g, 'NEXT SUMMER', 540, 1420, 760, ss(u / 0.2)); }
+  label(g, 'NEXT SUMMER', 600, 1060, 700, ss(u / 0.2)); }

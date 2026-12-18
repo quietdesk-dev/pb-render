@@ -41,7 +41,7 @@ ACTIONS.sit254 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, da
 ACTIONS.point254 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss(t / 0.35); reach(P, 'F', [lerp(S[0] + 30, S[0] + 62, k), lerp(S[1] + 50, S[1] - 18, k)], 1.0); P.hF = 'open';
   reach(P, 'B', [S[0] + 26, S[1] + 62], 0.3); P.ex = 'focus'; P.head = -0.1 + 0.04 * sin(t * 2); P.mouth = 0.1 + 0.15 * max(0, sin(t * 7)); return P; };
 // limp254: walking with a limp (a dip + a wince every other step)
-ACTIONS.limp254 = (t, o = {}) => { const P = ACTIONS.walk(t, { rate: 0.75, ex: 'pain' }); P.head = -0.1 + 0.08 * max(0, sin(t * 4.6)); P.lean += 0.06 * max(0, sin(t * 4.6)); P.ex = 'pain'; P.mouth = 0.2; return P; };
+ACTIONS.limp254 = (t, o = {}) => { const P = ACTIONS.walk(t, { rate: 0.75, ex: 'pain' }); P.dx *= 0.3; P.head = -0.1 + 0.08 * max(0, sin(t * 4.6)); P.lean += 0.06 * max(0, sin(t * 4.6)); P.ex = 'pain'; P.mouth = 0.2; return P; };
 // tape254: mom on the couch, the front hand presses a glow stick down at the table edge (taps on 'at'), the back hand holds the tape roll
 ACTIONS.tape254 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), d = 6 * max(0, sin(t * 9)); reach(P, 'F', [S[0] + 56, S[1] + 40 + d], 1.0); P.hF = 'fist';
   reach(P, 'B', [S[0] + 34, S[1] + 52], 1.0); P.hB = 'fist'; P.lean += 0.12; P.lookUp = -0.4; P.ex = 'happy'; P.mouth = 0.15; return P; };
@@ -146,30 +146,30 @@ export default function spec() {
   // ---------- V17 "he limps for weeks." (street_c): limping along the sidewalk, waist-up tracking ----------
   const SC = 'street_c', p17 = standOn(X, SC, 'walk', 'hero', 'limp254', {}, -1), z17 = X.headZ(p17, 420), hx17 = (tt) => p17.hx + ACTIONS.limp254(tt - c16, {}).dx * p17.sc * p17.f, tm17 = (c16 + tGag) / 2;
   X.whip(c16, { dx: 150 });
-  X.shot(SC, c16, tGag, { label: '17 he limps for weeks', cam: X.KC(c16, [[c16, hx17(c16), p17.hy + (960 - 800) / z17, z17], [tm17, hx17(tm17), p17.hy + (960 - 800) / z17, z17 * 1.015], [tGag, hx17(tGag), p17.hy + (960 - 800) / z17, z17 * 1.03]]),
+  X.shot(SC, c16, tGag, { label: '17 he limps for weeks', cam: X.KC(c16, [[c16, p17.hx - 0.1 * p17.r, p17.hy + (960 - 800) / z17, z17], [tGag, p17.hx - 0.7 * p17.r, p17.hy + (960 - 800) / z17, z17 * 1.03]]),
     people: [X.who('me', p17, [[c16, 'limp254', {}]])] });
   // ---------- V18 THE GAG, HARD CUT (music stops) "Now his mom tapes glow sticks to" (living_a): mom on the couch tapes glow sticks to the coffee table ----------
   const LA = 'living_a', o18 = {}, q18 = seated(LA, 'couchHip2', 'mom', 'tape254', o18, -1), p18 = q18.p, z18 = X.headZ(p18, 420), h18 = jW(p18, 'tape254', o18, tGag), hB18 = jW(p18, 'tape254', o18, tGag, 'CB');
   const ST18 = [[-0.3, 0.13, -0.05], [0.0, 0.13, -0.05], [0.3, 0.13, -0.05]].map((q) => X.proj(LA, q)), pop18 = [w(8, 'tapes'), w(8, 'glow'), w(8, 'sticks')];
   X.shot(LA, tGag, c18, { label: '18 gag: mom tapes glow sticks to the coffee table', cam: X.KC(tGag, [[tGag, p18.hx + 0.2 * p18.r, p18.hy + 1.6 * p18.r, z18 * 0.97], [c18, p18.hx + 0.2 * p18.r, p18.hy + 1.55 * p18.r, z18 * 1.04]]),
     people: [X.who('mom', p18, [[tGag, 'tape254', o18]])], fore: [layer(LA, 'table'), (g, tl, v, t) => { const r = p18.r;
-      ST18.forEach((P, i) => B.glowStick(g, P[0], P[1], 0.9 * r, B.NEON[i], t, ss((t - pop18[i]) / 0.15)));
+      ST18.forEach((P, i) => B.glowStick(g, P[0], P[1], 1.25 * r, B.NEON[i], t, ss((t - pop18[i]) / 0.15)));
       const h = h18(t); B.glowStick(g, h[0], h[1] - 0.3 * r, 0.9 * r, B.NEON[3], t, 1, 0.5); const hb = hB18(t); g.fillStyle = INK; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.32 * r, 0, 7); g.fill(); g.fillStyle = '#F6F4EE'; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.26 * r, 0, 7); g.fill(); g.fillStyle = '#C9C3B4'; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.11 * r, 0, 7); g.fill(); }] });
   // ---------- V19 "every table and chair leg," (living_c): in the armchair, sticks pop onto its legs + the side table ----------
   const LC = 'living_c', o19 = {}, q19 = seated(LC, 'armHip', 'hero', 'grin254', o19, -1), p19 = q19.p, z19 = X.headZ(p19, 300);
   const ST19 = [[300, 1860], [440, 2150], [1270, 2150], [450, 2330]], pop19 = [w(8, 'table'), w(8, 'and'), w(8, 'chair'), w(8, 'leg')];
   X.whip(c18, { dx: 150 });
   X.shot(LC, c18, c19, { label: '19 glow sticks on every chair leg', cam: X.KC(c18, [[c18, p19.hx + 0.3 * p19.r, p19.hy + 3.4 * p19.r, z19 * 0.97], [c19, p19.hx + 0.3 * p19.r, p19.hy + 3.4 * p19.r, z19 * 1.04]]),
-    people: [X.who('me', p19, [[c18, 'grin254', o19]])], fore: [layer(LC, 'arm'), (g, tl, v, t) => ST19.forEach((P, i) => B.glowStick(g, P[0], P[1], 120, B.NEON[(i + 2) % 6], t, ss((t - pop19[i]) / 0.15)))] });
+    people: [X.who('me', p19, [[c18, 'grin254', o19]])], fore: [layer(LC, 'arm'), (g, tl, v, t) => ST19.forEach((P, i) => B.glowStick(g, P[0], P[1], 160, B.NEON[(i + 2) % 6], t, ss((t - pop19[i]) / 0.15)))] });
   // ---------- V20 "and at night the house looks like a dance party." (kitchen_w_night): every leg glows, party lights sweep, he and mom dance behind the table ----------
-  const KW = 'kitchen_w_night', pH = X.place(KW, X.proj(KW, [-0.05, 1.39, -1.35]), 'hero', 'dance254', {}, 0.42, 1), pM = X.place(KW, X.proj(KW, [0.42, 1.33, -1.35]), 'mom', 'dance254', { ph: 1.5 }, 0.42, -1);
+  const KW = 'kitchen_w_night', pH = X.place(KW, X.proj(KW, [-0.2, 1.39, -1.35]), 'hero', 'dance254', {}, 0.42, -1), pM = X.place(KW, X.proj(KW, [0.5, 1.33, -1.35]), 'mom', 'dance254', { ph: 1.5 }, 0.42, 1);
   const legs20 = [[200, 1990], [406, 2010], [560, 2030], [1244, 2160], [1296, 2110], [1544, 2150], [290, 1910], [480, 1920], [710, 1870], [1050, 1850]];   // plate px, just above each table / chair foot
   const cb20 = X.proj(KW, [0.2, 0.78, -0.95])[1], cx20 = (pH.hx + pM.hx) / 2, z20 = min(X.headZ(pH, 320), 1000 / (abs(pM.hx - pH.hx) + 3.2 * pH.r));
   X.whip(c19, { dx: -150 });
   X.shot(KW, c19, END, { label: '20 at night the house looks like a dance party', cam: X.KC(c19, [[c19, cx20, pH.hy + (960 - 520) / z20, z20 * 0.97], [END, cx20, pH.hy + (960 - 520) / z20, z20 * 1.05]]),
     people: [X.who('me', pH, [[c19, 'dance254', {}]], { clipBelow: cb20 }), X.who('mom', pM, [[c19, 'dance254', { ph: 1.5 }]], { clipBelow: cb20 })],
     so: { party: 1 }, fore: [(g, tl, v, t) => { g.save(); g.beginPath(); g.rect(-5000, -5000, 12000, 12000); for (const q of [pH, pM]) g.rect(q.hx - 1.6 * q.r, q.hy - 1.4 * q.r, 3.2 * q.r, cb20 - q.hy + 1.4 * q.r); g.clip('evenodd'); layer(KW, 'mid')(g, tl, v, t); g.restore();
-      legs20.forEach((P, i) => B.glowStick(g, P[0], P[1], 80, B.NEON[i % 6], t, 1)); }] });
+      legs20.forEach((P, i) => B.glowStick(g, P[0], P[1], 105, B.NEON[i % 6], t, 1)); }] });
   // ---------- plates: the toe film on the lightbox + seats ----------
   for (const a of ANG) regPlate(a, a === CB ? (g, tl, v, so, t) => { (SE[a] || []).forEach((f) => f()); if (so.film) B.xfilm(g, XQ, t, ss((t - w(6, 'crack')) / 0.2)); }
     : a === KW ? (g, tl, v, so, t) => { if (!so.party) return; B.partyLights(g, cx20 - 560 / z20, pH.hy - 900 / z20, 1120 / z20, 1900 / z20, t, 1); } : () => (SE[a] || []).forEach((f) => f()));
