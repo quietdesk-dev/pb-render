@@ -23,7 +23,7 @@ const gulpK = (t, gs = []) => { let k = 0; for (const g0 of gs) k = max(k, max(0
 // throat256 {up, gulps}: at a desk: the front hand comes up to the front of his throat (neck, below the jaw), the back hand writes on the test; a hard gulp = head dips, wince
 ACTIONS.throat256 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.up ?? 0)) / 0.3), gk = gulpK(t, o.gulps);
   P.head += 0.1 + 0.12 * gk + 0.03 * sin(t * 2); P.lean += 0.05 + 0.03 * gk; const N = neckOf(P);
-  reach(P, 'F', [lerp(S[0] + 30, N[0] + 22, k), lerp(S[1] + 56, N[1] + 2, k)], 1.1); P.hF = 'palm';   // the front palm on the front side of the neck, held out from the shoulder (no fold)
+  reach(P, 'F', [lerp(S[0] + 30, N[0] + 20, k), lerp(S[1] + 56, N[1] + 13, k)], 1.1); P.hF = 'palm';   // the front palm on the front side of the neck, held out from the shoulder (no fold)
   reach(P, 'B', [S[0] + 34 + 6 * sin(t * 9) * (1 - gk), S[1] + 54 + 2 * sin(t * 13)], 0.2); P.hB = 'fist';   // the back hand keeps writing
   P.ex = gk > 0.2 || k > 0.6 ? 'pain' : 'focus'; P.mouth = 0.04 + 0.12 * gk; return P; };
 // er256 {ex, m}: in the ER bed (bed.js body), scared, a small head shake
