@@ -61,7 +61,7 @@ export function pipeBoard(g, u, o = {}) { const push = 1 + 0.08 * ss(u / 1.0);
   drop(g, dx, dy, 34, sin(u * 18));
   g.restore();
   tag(g, 'WINDPIPE', 720, 1180, 320, 110, 660, 1290, ss((u - 0.12) / 0.2));
-  tag(g, 'FOOD PIPE', 110, 1080, 320, 110, 480, 1280, ss((u - 0.12) / 0.2), '#FFFFFF');
+  tag(g, 'FOOD PIPE', 110, 1080, 320, 110, 480, 1280, ss((u - 0.12) / 0.2), '#F2708A');
   g.restore(); vig(g, 0.35, 520, 1250); grain(g, u); }
 
 // ---------- boards 2-4: a front cutaway of his neck, the vocal cords = two flaps across the airway ----------

@@ -113,9 +113,9 @@ export default function spec() {
   X.whip(c9, { zoom: 0.16 });
   X.board(B.cordsBoard, c9, c10, { label: '10 board: each breath in squeaks through the slit', bg: '#2A1A6A', o: { mode: 'squeak', breaths: [w(5, 'breath') - c9 - 0.05, w(5, 'squeak') - c9 - 0.1] }, cam: X.KC(c9, [[c9, 540, 980, 1.04], [c10, 540, 940, 1.1]], false) });
   // ---------- V11 "and his dad runs in." (kitchen_e two-shot): dad runs in from the right and grabs his shoulder ----------
-  const o11h = { heaves: [0.2, 0.9], coughs: [] }, p11 = X.place(KE, SPE, 'hero', 'choke259', o11h, KH, -1), SPD = [1.0, 1.49, -1.35];
+  const o11h = { heaves: [0.2, 0.9], coughs: [] }, p11 = X.place(KE, SPE, 'hero', 'choke259', o11h, KH, -1), SPD = [0.8, 1.49, -1.5];
   const pd0 = X.place(KE, SPD, 'dad', 'calmWatch', {}, KH, -1), shH = X.jointAt(p11, 'choke259', 0.5, o11h, 'S'), o11d = { tgt: toRig(pd0, [shH[0] + 0.35 * p11.r, shH[1] + 0.35 * p11.r]) };
-  const pd = X.place(KE, SPD, 'dad', 'dad259', o11d, KH, -1), x11a = p11.hx - 1.7 * p11.r, x11b = pd.hx + 1.5 * pd.r, z11 = min(1080 / (x11b - x11a), X.headZ(p11, 400)), cx11 = (x11a + x11b) / 2, cy11 = cyIn((p11.hy + pd.hy) / 2 + 1.3 * p11.r, z11 * 1.04);
+  const pd = X.place(KE, SPD, 'dad', 'dad259', o11d, KH, -1), x11a = p11.hx - 1.7 * p11.r, x11b = pd.hx + 1.5 * pd.r, z11 = max(200 / p11.r, min(1080 / (x11b - x11a), X.headZ(p11, 400))), cx11 = (x11a + x11b) / 2, cy11 = cyIn((p11.hy + pd.hy) / 2 + 1.3 * p11.r, z11 * 0.98);
   X.whip(c10, { dx: 150 });
   X.shot(KE, c10, c11, { label: '11 his dad runs in', cam: X.KC(c10, [[c10, cx11, cy11, z11 * 0.98], [c11, cx11, cy11, z11 * 1.04]]),
     people: [X.who('dad', pd, [[c10, 'dad259', o11d]]), X.who('me', p11, [[c10, 'choke259', o11h]])] });
@@ -123,9 +123,9 @@ export default function spec() {
   X.whip(c11, { zoom: 0.16 });
   X.board(B.cordsBoard, c11, c12, { label: '12 board: after a few seconds the cords let go', bg: '#2A1A6A', o: { mode: 'open', openAt: w(6, 'let') - c11 }, cam: X.KC(c11, [[c11, 540, 960, 1.0], [c12, 540, 1000, 1.08]], false) });
   // ---------- V13 "and he gulps in air." (kitchen_a two-shot): he straightens up with a huge breath; dad behind him, a hand on his back ----------
-  const o13 = { at: 0.25 }, p13 = X.place(KA, SPA, 'hero', 'gasp', o13, KH, -1), SPD2 = [-0.78, 1.49, -1.75];
-  const pd2a = X.place(KA, SPD2, 'dad', 'calmWatch', {}, KH, -1), bk = X.jointAt(p13, 'gasp', 0.8, o13, 'S'), o13d = { tgt: toRig(pd2a, [bk[0] + 0.45 * p13.r, bk[1] + 0.7 * p13.r]) };
-  const pd2 = X.place(KA, SPD2, 'dad', 'pat259', o13d, KH, -1), x13a = p13.hx - 1.7 * p13.r, x13b = pd2.hx + 1.5 * pd2.r, z13 = min(1080 / (x13b - x13a), X.headZ(p13, 400)), cx13 = (x13a + x13b) / 2, cy13 = cyIn((p13.hy + pd2.hy) / 2 + 1.3 * p13.r, z13 * 1.04);
+  const o13 = { at: 0.25 }, SPA2 = [-1.45, 1.49, -1.95], p13 = X.place(KA, SPA2, 'hero', 'gasp', o13, KH, 1), SPD2 = [-1.95, 1.49, -1.8];
+  const pd2a = X.place(KA, SPD2, 'dad', 'calmWatch', {}, KH, 1), bk = X.jointAt(p13, 'gasp', 0.8, o13, 'S'), o13d = { tgt: toRig(pd2a, [bk[0] - 0.45 * p13.r, bk[1] + 0.7 * p13.r]) };
+  const pd2 = X.place(KA, SPD2, 'dad', 'pat259', o13d, KH, 1), x13a = pd2.hx - 1.5 * pd2.r, x13b = p13.hx + 1.7 * p13.r, z13 = max(200 / p13.r, min(1080 / (x13b - x13a), X.headZ(p13, 400))), cx13 = (x13a + x13b) / 2, cy13 = cyIn((p13.hy + pd2.hy) / 2 + 1.3 * p13.r, z13 * 0.97);
   X.whip(c12, { dx: -150 });
   X.shot(KA, c12, c13, { label: '13 he gulps in air (relief, dad behind him)', cam: X.KC(c12, [[c12, cx13, cy13, z13 * 0.97], [c13, cx13, cy13 - 0.05 * p13.r, z13 * 1.04]]),
     people: [X.who('dad', pd2, [[c12, 'pat259', o13d]]), X.who('me', p13, [[c12, 'gasp', o13]])], fore: [layer(KA, 'mid')] });
