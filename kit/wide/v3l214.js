@@ -19,21 +19,22 @@ CAST.surgB = { ...REAL_CAST.guyE, kind: 'scrubs', top: '#3AB89A', pants: '#2A8A7
 addProp('popcorn', 1.0, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { for (const [a, b, c] of [[-1.3, -0.6, 1.8], [1.2, -0.9, 1.7], [0, 1, 1.9], [-0.3, -1.5, 1.4]]) { g.beginPath(); g.arc(a, b, c, 0, 7); g.fillStyle = '#FFF6DC'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#120e18'; g.stroke(); } } });
 addProp('nail214', 3.0, 'w', { rot: -PI / 2, use: [6, 0], band: 2, draw(g) { g.lineCap = 'round'; g.strokeStyle = '#120e18'; g.lineWidth = 1.3; g.beginPath(); g.moveTo(-6, 0); g.lineTo(6.5, 0); g.stroke(); g.strokeStyle = '#C8D0DA'; g.lineWidth = 0.7; g.stroke(); g.fillStyle = '#120e18'; g.fillRect(-7, -1.4, 1.4, 2.8); } });
 // acts: snacking from a bowl / bucket held in the back hand (o.per = one kernel per cycle; o.slow = the theater: eat one, then lift the next to look at it)
-ACTIONS.snack214 = (t, o = {}) => { const P = ACTIONS.chewing(t, { seated: o.seated, ex: o.ex || 'happy' }), S = shoulderOf(P), M0 = mouthOf(P), rest = [S[0] + 22, S[1] + 42];
+ACTIONS.snack214 = (t, o = {}) => { const P = ACTIONS.chewing(t, { seated: o.seated, ex: o.ex || 'happy' }), S = shoulderOf(P), M0 = mouthOf(P), rest = [S[0] + 26, S[1] + 46];
   let near = 0, look = 0;
   if (o.slow) { const e = o.eatAt ?? 0.3; near = ss((t - e + 0.3) / 0.3) * (1 - ss((t - e - 0.25) / 0.3)); look = ss((t - e - 0.75) / 0.35); }
   else { const per = o.per || 0.9, u = fr(t / per); near = 0.5 - 0.5 * cos(2 * PI * min(1, u / 0.95)); }
   const open = max(0, sin(PI * cl((near - 0.75) / 0.25))); P.mouth = max(P.mouth || 0, 0.5 * open); P.chew = 1 - open; P.chewT = t;
-  const L = [S[0] + 40, S[1] - 2 + 2 * sin(t * 2)], M = [lerp(lerp(rest[0], M0[0] + 2, near), L[0], look), lerp(lerp(rest[1], M0[1], near), L[1], look)];
+  const L = [S[0] + 40, S[1] - 2 + 2 * sin(t * 2)], M = [lerp(lerp(rest[0], M0[0] + 7, near), L[0], look), lerp(lerp(rest[1], M0[1] + 3, near), L[1], look)];
   useAt(P, 'F', 'popcorn', M, lerp(lerp(-1.2, -0.1, near), -0.6, look), near > 0.97); if (look > 0.5) P.ex = 'curious';
   if (o.wince && t > o.wince) { P.ex = 'pain'; P.head += 0.06 * sin(t * 7); }
   reach(P, 'B', [S[0] + 20, S[1] + 46], 0); return P; };
 const fr = (x) => ((x % 1) + 1) % 1;
 // digging at a back tooth with a nail at the mirror
 ACTIONS.dig214 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'pain' }), at = o.at ?? 0.15, k = ss((t - at) / 0.3), M0 = mouthOf(P), S = shoulderOf(P), rest = [S[0] + 20, S[1] + 42];
-  const M = [lerp(rest[0], M0[0] + 6 + 3 * sin(t * 28) * k, k), lerp(rest[1], M0[1] + 3, k)]; const c = o.cut != null ? ss((t - o.cut) / 0.15) : 0; if (c > 0) { M[0] += 14 * c; M[1] += 16 * c; P.head -= 0.14 * c; P.lean -= 0.06 * c; }
-  useAt(P, 'F', 'nail214', M, lerp(-1.2, -0.25, k), k > 0.97 && c < 0.5); P.mouth = 0.45 * k + 0.2 * c; P.head += 0.04 * k;
-  return P; };
+  const M = [lerp(rest[0], M0[0] + DIGX + 2 * sin(t * 28) * k, k), lerp(rest[1], M0[1] + DIGY, k)];
+  const c = o.cut != null ? ss((t - o.cut) / 0.15) : 0; if (c > 0) { M[0] += 10 * c; M[1] += 14 * c; P.head -= 0.14 * c; P.lean -= 0.06 * c; }
+  reach(P, 'F', M, 0); P.hF = 'grip'; P.mouth = 0.45 * k + 0.2 * c; P.head += 0.04 * k; return P; };
+const DIGX = 9, DIGY = 8;
 // the doctor listens: the chestpiece (front hand) on the patient's chest (o.tgt = rig-local point); eyes go wide at o.wowAt
 ACTIONS.scope214 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, ex: 'curious' }), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), tg = o.tgt || [S[0] + 60, S[1] + 20];
   reach(P, 'F', [lerp(S[0] + 26, tg[0], k), lerp(S[1] + 50, tg[1], k)], 0); if (t > (o.wowAt ?? 99)) { P.ex = 'shocked'; P.head -= 0.05; } return P; };
@@ -70,12 +71,14 @@ export default function spec() {
   X.board(BX.mouthBoard, tShell, tFor, { label: '5 board: the shell wedges in his back teeth', bg: '#B97C55', o: { mode: 'stuck', stuckAt: w(2, 'stuck') - tShell }, cam: X.KC(tShell, [[tShell, 540, 960, 1.0], [tFor, 600, 980, 1.1]], false) });
   // ---------- V6 for three days he digs at it with a nail: at the mirror (mirror POV), the DAY note flips 1-2-3 ----------
   const BM = 'bath_m', DG = { at: tDigs - tFor }, pM = standOn(X, BM, 'mir', 'pop', 'dig214', DG, 1), zM = X.headZ(pM, 430);
+  const nailF = (p, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, 'dig214', t - t0, o, 'CF'), d = X.jointAt(p, 'dig214', t - t0, o, 'Hd'), m = [d[0] + 0.12 * p.r * p.f, d[1] + 0.5 * p.r], a = Math.atan2(m[1] - h[1], m[0] - h[0]), s = 0.6 * p.r / 200;
+    BX.nailProp(g, h[0] + cos(a) * 60 * s, h[1] + sin(a) * 60 * s, s, a); };
   const dayNote = (g, tl, v, t) => { const n = t < tThree ? 1 : t < tDays + 0.15 ? 2 : 3, x = pM.hx + 2.1 * pM.r, y = pM.hy - 0.5 * pM.r, s = pM.r / 60, fl = ss((t - (n === 2 ? tThree : tDays + 0.15)) / 0.12);
     g.save(); g.translate(x, y); g.rotate(0.08 - 0.04 * (1 - fl)); g.fillStyle = 'rgba(0,0,0,0.25)'; g.fillRect(-54 * s, -44 * s, 116 * s, 100 * s); g.fillStyle = '#FFE14A'; g.fillRect(-58 * s, -50 * s, 116 * s, 100 * s); g.strokeStyle = INK; g.lineWidth = 3 * s; g.strokeRect(-58 * s, -50 * s, 116 * s, 100 * s);
     fitText(g, 'DAY ' + n, 0, 2 * s, 104 * s, 70 * s, { col: '#120e18' }); g.restore(); };
   X.whip(tFor, { dx: 150 });
   X.shot(BM, tFor, tIt, { label: '6 three days of digging with a nail (mirror)', cam: X.KC(tFor, [[tFor, pM.hx + 0.6 * pM.r, pM.hy + 0.9 * pM.r, zM * 0.95], [tDigs, pM.hx + 0.5 * pM.r, pM.hy + 0.8 * pM.r, zM * 1.0], [tIt, pM.hx + 0.3 * pM.r, pM.hy + 0.6 * pM.r, zM * 1.1]]),
-    people: [X.who('me', pM, [[tFor, 'dig214', DG]], { clipBelow: pt(BM, 'counter')[1] + 40 })], fore: [layer(BM, 'vanity'), dayNote] });
+    people: [X.who('me', pM, [[tFor, 'dig214', DG]], { clipBelow: pt(BM, 'counter')[1] + 40 })], fore: [layer(BM, 'vanity'), nailF(pM, DG, tFor), dayNote] });
   X.key(tFor, tIt, 'dayNote', (t) => { const x = pM.hx + 2.1 * pM.r, y = pM.hy - 0.5 * pM.r, s = pM.r / 60; return [x - 60 * s, y - 52 * s, x + 60 * s, y + 52 * s]; });
   // ---------- V7 [board] the nail digs at the shell, then slips ----------
   X.whip(tIt, { zoom: 0.16 });
@@ -84,7 +87,7 @@ export default function spec() {
   const BW = 'bath_w', CU = { at: -1, cut: tCuts - tHe4 + 0.02 }, pW = standOn(X, BW, 'mir', 'pop', 'dig214', CU, -1), zW = X.headZ(pW, 340);
   X.whip(tHe4, { dx: -150 });
   X.shot(BW, tHe4, tGerms, { label: '8 he cuts his gum (flinch)', cam: X.KC(tHe4, [[tHe4, pW.hx - 0.2 * pW.r, pW.hy + 1.6 * pW.r, zW * 0.97], [tGerms, pW.hx - 0.2 * pW.r, pW.hy + 1.5 * pW.r, zW * 1.04]]),
-    people: [X.who('me', pW, [[tHe4, 'dig214', CU]])], fore: [(g, tl, v, t) => { const k = ss((t - tCuts) / 0.1) * (1 - ss((t - tCuts - 0.5) / 0.4)); if (k > 0) { const m = X.jointAt(pW, 'dig214', t - tHe4, CU, 'Hd'); glow(g, m[0] - 0.55 * pW.r, m[1] + 0.55 * pW.r, 0.7 * pW.r, 'rgba(255,40,40,0.95)', 0.8 * k); } }] });
+    people: [X.who('me', pW, [[tHe4, 'dig214', CU]])], fore: [nailF(pW, CU, tHe4), (g, tl, v, t) => { const k = ss((t - tCuts) / 0.1) * (1 - ss((t - tCuts - 0.5) / 0.4)); if (k > 0) { const m = X.jointAt(pW, 'dig214', t - tHe4, CU, 'Hd'); glow(g, m[0] - 0.55 * pW.r, m[1] + 0.55 * pW.r, 0.7 * pW.r, 'rgba(255,40,40,0.95)', 0.8 * k); } }] });
   // ---------- V9 [board] germs slip from the cut into his blood ----------
   X.whip(tGerms, { zoom: 0.16 });
   X.board(BX.bloodBoard, tGerms, tWeeks, { label: '9 board: germs slip into his blood', bg: '#E07888', o: { slipAt: tSlip - tGerms - 0.1 } });
