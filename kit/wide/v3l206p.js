@@ -125,7 +125,9 @@ export default function spec() {
     fore: [layer(EB, 'mid'), (g, tl, v, t) => { const h = hD(t); B6.jug(g, h[0], h[1] - 0.15 * pD2.r, pD2.r * 0.75 / 80, t); }] });
   X.key(tL9, tGag, 'jug', (t) => { const h = hD(t), s = pD2.r * 0.75; return [h[0] - s, h[1] - 0.55 * pD2.r - s * 1.1, h[0] + s * 1.2, h[1] - 0.55 * pD2.r + s * 1.1]; });
   // ---------- V19 THE GAG (hard cut, music stops, low hit): he tried to turn his bladder into a swimming pool (U1: everyone knows a pool) ----------
-  X.board(B6.poolBoard, tGag, END, { label: '19 gag: he tried to turn his into a swimming pool', diagram: false, cam: X.KC(tGag, [[tGag, 540, 1000, 1.0], [tGag + 1.3, 540, 980, 1.05], [tGag + 1.8, 540, 1160, 1.4], [END, 540, 1160, 1.46]], false) });
+  const tPool = w(9, 'turn') - 0.05;   // U1: the gag runs 2.7 s (longer line): a punch-in on him at 'turn' splits it into two board beats (max 2.5 s each)
+  X.board(B6.poolBoard, tGag, tPool, { label: '19 gag: he tried to turn his into a swimming pool', diagram: false, cam: X.KC(tGag, [[tGag, 540, 1000, 1.0], [tPool, 540, 980, 1.05]], false) });
+  X.board(B6.poolBoard, tPool, END, { tl0: tGag, label: '19 gag: he tried to turn his into a swimming pool 2', diagram: false, cam: X.KC(tPool, [[tPool, 540, 1150, 1.38], [END, 540, 1160, 1.46]], false) });
   // ---------- plate details ----------
   const alarm = (ang, M) => (g, tl, v, so, t) => { (SE[ang] || []).forEach((f) => f()); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); };
   regPlate(EA, alarm(EA, monA)); regPlate(EB, alarm(EB, pt(EB, 'monitor')));
