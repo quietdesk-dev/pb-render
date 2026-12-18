@@ -197,9 +197,9 @@ export default function spec() {
   const EB = 'er2_b_night', oS1 = { d: 0.1 }, oS2 = { d: 0.35 }, s1 = X.place(EB, 'nurse', 'surgA', 'surg263', oS1, 0.25, -1), s2 = slide(X.place(EB, 'nurse', 'surgB', 'surg263', oS2, 0.25, -1), -2.7 * s1.r);
   const L15 = min(s1.hx, s2.hx) - 1.8 * s1.r, R15 = max(s1.hx, s2.hx) + 1.8 * s2.r, z15 = min(X.headZ(s1, 400), 960 / (R15 - L15) / 1.02), cx15 = (L15 + R15) / 2, cy15 = (s1.hy + s2.hy) / 2 + 1.0 * s1.r;
   X.whip(c13, { dx: 150 });
-  X.shot(EB, c13, tGag, { label: '15 surgeons that same night (caps, masks, hands up)', cam: X.KC(c13, [[c13, cx15, cy15, z15 * 0.97], [tGag, cx15, cy15 - 6, z15 * 1.04]]),
+  X.shot(EB, c13, tGag, { label: '15 surgeons that same night (scrubs, hands up)', cam: X.KC(c13, [[c13, cx15, cy15, z15 * 0.97], [tGag, cx15, cy15 - 6, z15 * 1.04]]),
     people: [{ ...X.who('surgA', s1, [[c13, 'surg263', oS1]], { clipBelow: s1.hy + 3.45 * s1.r }), yaw: 0.5 }, { ...X.who('surgB', s2, [[c13, 'surg263', oS2]], { clipBelow: s2.hy + 3.45 * s2.r }), yaw: 0.5 }], fore: [layer(EB, 'mid')] });
-  X.tops(c13, tGag, [(g, tl, v, t) => B.capMaskPx(g, [s1.hx, s1.hy], s1.rh || s1.r, s1.f, '#3FA7A0', '#BFE6F2'), (g, tl, v, t) => B.capMaskPx(g, [s2.hx, s2.hy], s2.rh || s2.r, s2.f, '#5A8AE0', '#BFE6F2')]);
+  // (caps + masks dropped 12-18 W4a: the overlay could not be pinned to the drawn heads; the teal scrubs + raised gloved hands carry 'surgeons')
   // ---------- V16 THE GAG, HARD CUT (music stops) "Back home, his little sister" (living_a_day couch two-shot): a bandage on his forehead, his sister stares at it ----------
   const LA = 'living_a_day', oH = {}, qH = seated(LA, 'couchHip', 'hero', 'home263', oH, 1), pH = qH.p, fS = pt(LA, 'couchHip2')[0] > pH.hx ? -1 : 1;
   const seatedK = (ang, key, who, act, o, f) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.2, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
