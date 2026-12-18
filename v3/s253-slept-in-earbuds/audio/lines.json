@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s253_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy fell asleep in his earbuds and swallowed one. Here's what happened.",
+  "file": "audio/s253_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s253_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He dozes off with music playing, earbuds still in.",
+  "file": "audio/s253_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s253_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, one of them is gone.",
+  "file": "audio/s253_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s253_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he makes it beep with his phone, and the beeping comes from his stomach.",
+  "file": "audio/s253_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s253_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, an X-ray shows it sitting inside him.",
+  "file": "audio/s253_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s253_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "If the battery inside gets out, it could burn a hole in his gut.",
+  "file": "audio/s253_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s253_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Doctors give him medicine to make him poop, and the next day, out it comes.",
+  "file": "audio/s253_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s253_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He cleans it, and it still works. His little brother borrows it that night.",
+  "file": "audio/s253_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

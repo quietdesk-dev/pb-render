@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s249_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy did so many push-ups, he almost died. Here's why.",
+  "file": "audio/s249_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s249_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's never worked out, but he wants big arms by summer.",
+  "file": "audio/s249_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s249_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In his bedroom, he does push-ups until his face hits the floor, again and again.",
+  "file": "audio/s249_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s249_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, his arms and chest swell up hard and tight.",
+  "file": "audio/s249_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s249_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside, his muscles are breaking apart and leaking into his blood.",
+  "file": "audio/s249_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s249_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he pees, it comes out dark brown, like cola.",
+  "file": "audio/s249_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s249_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The muscle junk starts clogging his kidneys.",
+  "file": "audio/s249_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s249_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the hospital, he gets fluids for days to flush it out.",
+  "file": "audio/s249_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s249_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "From his bed, he posts a selfie. Everyone thinks his arms got huge.",
+  "file": "audio/s249_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

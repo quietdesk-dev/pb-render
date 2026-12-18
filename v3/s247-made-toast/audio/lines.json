@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s247_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy made toast and almost died. Here's what happened.",
+  "file": "audio/s247_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s247_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Late for school, he jams a bagel in the toaster, and it gets stuck.",
+  "file": "audio/s247_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s247_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The toaster's still plugged in, but he grabs a metal fork.",
+  "file": "audio/s247_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s247_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He digs into the slot, and the fork touches the glowing wire.",
+  "file": "audio/s247_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s247_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Electricity shoots up the fork and through his chest.",
+  "file": "audio/s247_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s247_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The shock jolts his whole body, and his heart beats all wrong.",
+  "file": "audio/s247_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s247_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, doctors watch his heartbeat on a monitor.",
+  "file": "audio/s247_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s247_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back home, his dad unplugs the toaster, flips it over, and the bagel falls right out.",
+  "file": "audio/s247_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

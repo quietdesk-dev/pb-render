@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s248_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy scrolled in bed, and one eye went blind. Here's why.",
+  "file": "audio/s248_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s248_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At two in the morning, he's lying on his side, scrolling in the dark.",
+  "file": "audio/s248_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s248_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One eye is in the pillow. The other is on the bright screen.",
+  "file": "audio/s248_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s248_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he finally puts the phone down, one eye sees nothing.",
+  "file": "audio/s248_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s248_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He panics and runs to his parents' room, bumping into the door.",
+  "file": "audio/s248_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s248_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That eye got so used to the bright screen, it can't see in the dark.",
+  "file": "audio/s248_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s248_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Minutes later, his sight slowly comes back.",
+  "file": "audio/s248_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s248_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next night, he looks up what happened. In bed. With one eye.",
+  "file": "audio/s248_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

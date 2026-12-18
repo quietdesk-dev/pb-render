@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s244_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy microwaved water, and it exploded on him. Here's what happened.",
+  "file": "audio/s244_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s244_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, he microwaves a mug of water for hot chocolate.",
+  "file": "audio/s244_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s244_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He leaves it in way too long.",
+  "file": "audio/s244_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s244_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the clean, smooth mug, the water gets hotter than boiling, but it looks totally calm.",
+  "file": "audio/s244_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s244_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs the mug and drops in a spoonful of cocoa.",
+  "file": "audio/s244_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s244_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The water explodes out, all over his hand and up to the ceiling.",
+  "file": "audio/s244_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s244_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His hand turns bright red, and he shoves it under the cold faucet.",
+  "file": "audio/s244_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s244_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, his dad sees a brown spot on the ceiling and calls a plumber.",
+  "file": "audio/s244_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

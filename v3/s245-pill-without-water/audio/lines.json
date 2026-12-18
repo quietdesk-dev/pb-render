@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s245_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy swallowed a pill dry and burned his throat. Here's why.",
+  "file": "audio/s245_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s245_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Right before bed, he swallows his acne pill dry and lies down.",
+  "file": "audio/s245_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s245_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The pill gets stuck halfway down his food pipe.",
+  "file": "audio/s245_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s245_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night, it melts there and burns a sore into the wall.",
+  "file": "audio/s245_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s245_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, every swallow feels like broken glass.",
+  "file": "audio/s245_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s245_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At breakfast, he can't get down a single bite of cereal.",
+  "file": "audio/s245_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s245_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A doctor's camera finds a raw sore right where the pill sat.",
+  "file": "audio/s245_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s245_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his mom watches him take every pill with a full glass of water, like he's five.",
+  "file": "audio/s245_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

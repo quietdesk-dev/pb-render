@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s246_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy shared a drink and almost died. Here's why.",
+  "file": "audio/s246_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s246_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a party, he takes a big sip from his friend's cup.",
+  "file": "audio/s246_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s246_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend has mono and doesn't even know it.",
+  "file": "audio/s246_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s246_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A month later, he's so tired, he sleeps through every class.",
+  "file": "audio/s246_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s246_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside his belly, the virus makes his spleen swell up big.",
+  "file": "audio/s246_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s246_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his little brother body-slams him on the couch.",
+  "file": "audio/s246_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s246_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His swollen spleen tears, and he starts bleeding inside.",
+  "file": "audio/s246_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s246_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, surgeons stop the bleeding just in time.",
+  "file": "audio/s246_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s246_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His little brother brings him a milkshake to say sorry, and asks for a sip.",
+  "file": "audio/s246_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

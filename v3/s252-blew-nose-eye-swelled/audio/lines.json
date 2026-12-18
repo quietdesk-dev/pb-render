@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s252_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy blew his nose so hard, his eye swelled shut. Here's why.",
+  "file": "audio/s252_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s252_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At soccer practice, a ball smacks him in the eye.",
+  "file": "audio/s252_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s252_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It looks like a bruise, but a thin bone behind it cracks.",
+  "file": "audio/s252_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s252_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, he gets a cold and blows his nose hard.",
+  "file": "audio/s252_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s252_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Air shoots through the crack, into the space around his eye.",
+  "file": "audio/s252_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s252_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In seconds, his eyelid puffs up and swells shut.",
+  "file": "audio/s252_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s252_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he touches it, it crackles, like bubble wrap.",
+  "file": "audio/s252_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s252_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor bans nose blowing for weeks. So he sniffs through every class, and nobody sits near him.",
+  "file": "audio/s252_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
