@@ -1,0 +1,622 @@
+{
+ "s272_001": {
+  "start": 0.0,
+  "end": 3.565,
+  "onsets": [],
+  "text": "This guy tipped his chair back and hurt his brain. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "tipped",
+    0.551,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.876
+   ],
+   [
+    "chair",
+    0.926,
+    1.151
+   ],
+   [
+    "back",
+    1.201,
+    1.451
+   ],
+   [
+    "and",
+    1.476,
+    1.551
+   ],
+   [
+    "hurt",
+    1.601,
+    1.801
+   ],
+   [
+    "his",
+    1.826,
+    1.951
+   ],
+   [
+    "brain.",
+    2.001,
+    2.4
+   ],
+   [
+    "Here's",
+    2.626,
+    2.851
+   ],
+   [
+    "what",
+    2.901,
+    3.001
+   ],
+   [
+    "happened.",
+    3.051,
+    3.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s272_002": {
+  "start": 3.565,
+  "end": 6.405,
+  "onsets": [],
+  "text": "In class, he leans back on two chair legs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    3.851,
+    3.926
+   ],
+   [
+    "class,",
+    3.976,
+    4.326
+   ],
+   [
+    "he",
+    4.376,
+    4.451
+   ],
+   [
+    "leans",
+    4.501,
+    4.751
+   ],
+   [
+    "back",
+    4.801,
+    5.026
+   ],
+   [
+    "on",
+    5.051,
+    5.201
+   ],
+   [
+    "two",
+    5.276,
+    5.451
+   ],
+   [
+    "chair",
+    5.501,
+    5.726
+   ],
+   [
+    "legs.",
+    5.776,
+    6.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s272_003": {
+  "start": 6.405,
+  "end": 9.935,
+  "onsets": [],
+  "text": "His head smacks the floor, and his brain bounces inside his skull.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    6.476,
+    6.576
+   ],
+   [
+    "head",
+    6.626,
+    6.801
+   ],
+   [
+    "smacks",
+    6.901,
+    7.251
+   ],
+   [
+    "the",
+    7.301,
+    7.351
+   ],
+   [
+    "floor,",
+    7.426,
+    7.776
+   ],
+   [
+    "and",
+    7.826,
+    7.901
+   ],
+   [
+    "his",
+    7.926,
+    8.051
+   ],
+   [
+    "brain",
+    8.126,
+    8.426
+   ],
+   [
+    "bounces",
+    8.476,
+    8.951
+   ],
+   [
+    "inside",
+    9.001,
+    9.376
+   ],
+   [
+    "his",
+    9.401,
+    9.476
+   ],
+   [
+    "skull.",
+    9.551,
+    9.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s272_004": {
+  "start": 9.935,
+  "end": 14.085,
+  "onsets": [],
+  "text": "Walking home, he asks his friend the same question over and over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Walking",
+    10.351,
+    10.676
+   ],
+   [
+    "home,",
+    10.726,
+    11.076
+   ],
+   [
+    "he",
+    11.151,
+    11.251
+   ],
+   [
+    "asks",
+    11.326,
+    11.576
+   ],
+   [
+    "his",
+    11.601,
+    11.726
+   ],
+   [
+    "friend",
+    11.776,
+    12.001
+   ],
+   [
+    "the",
+    12.026,
+    12.076
+   ],
+   [
+    "same",
+    12.151,
+    12.401
+   ],
+   [
+    "question",
+    12.451,
+    12.876
+   ],
+   [
+    "over",
+    12.926,
+    13.176
+   ],
+   [
+    "and",
+    13.226,
+    13.301
+   ],
+   [
+    "over.",
+    13.326,
+    13.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s272_005": {
+  "start": 14.085,
+  "end": 17.945,
+  "onsets": [],
+  "text": "He can't remember falling at all, so his mom takes him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.369,
+    14.444
+   ],
+   [
+    "can't",
+    14.494,
+    14.719
+   ],
+   [
+    "remember",
+    14.769,
+    15.069
+   ],
+   [
+    "falling",
+    15.169,
+    15.519
+   ],
+   [
+    "at",
+    15.569,
+    15.619
+   ],
+   [
+    "all,",
+    15.669,
+    15.919
+   ],
+   [
+    "so",
+    15.994,
+    16.094
+   ],
+   [
+    "his",
+    16.119,
+    16.244
+   ],
+   [
+    "mom",
+    16.319,
+    16.644
+   ],
+   [
+    "takes",
+    16.694,
+    16.944
+   ],
+   [
+    "him",
+    16.969,
+    17.094
+   ],
+   [
+    "to",
+    17.144,
+    17.194
+   ],
+   [
+    "the",
+    17.219,
+    17.319
+   ],
+   [
+    "ER.",
+    17.394,
+    17.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s272_006": {
+  "start": 17.945,
+  "end": 21.865,
+  "onsets": [],
+  "text": "Doctors check his eyes and his memory. It's a concussion.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Doctors",
+    18.394,
+    18.869
+   ],
+   [
+    "check",
+    18.944,
+    19.144
+   ],
+   [
+    "his",
+    19.169,
+    19.294
+   ],
+   [
+    "eyes",
+    19.369,
+    19.744
+   ],
+   [
+    "and",
+    19.794,
+    19.869
+   ],
+   [
+    "his",
+    19.894,
+    20.019
+   ],
+   [
+    "memory.",
+    20.069,
+    20.45
+   ],
+   [
+    "It's",
+    20.744,
+    20.869
+   ],
+   [
+    "a",
+    20.894,
+    20.919
+   ],
+   [
+    "concussion.",
+    20.969,
+    21.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s272_007": {
+  "start": 21.865,
+  "end": 24.345,
+  "onsets": [],
+  "text": "For a couple of days, he has to stay home and rest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    21.969,
+    22.044
+   ],
+   [
+    "a",
+    22.044,
+    22.119
+   ],
+   [
+    "couple",
+    22.119,
+    22.344
+   ],
+   [
+    "of",
+    22.369,
+    22.419
+   ],
+   [
+    "days,",
+    22.469,
+    22.819
+   ],
+   [
+    "he",
+    22.869,
+    22.944
+   ],
+   [
+    "has",
+    22.969,
+    23.094
+   ],
+   [
+    "to",
+    23.144,
+    23.169
+   ],
+   [
+    "stay",
+    23.244,
+    23.469
+   ],
+   [
+    "home",
+    23.544,
+    23.819
+   ],
+   [
+    "and",
+    23.844,
+    23.919
+   ],
+   [
+    "rest.",
+    23.969,
+    24.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s272_008": {
+  "start": 24.345,
+  "end": 28.86,
+  "onsets": [],
+  "text": "He still can't remember the fall, so his friends tell him he got knocked out by a bear.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.719,
+    24.794
+   ],
+   [
+    "still",
+    24.844,
+    25.06
+   ],
+   [
+    "can't",
+    25.144,
+    25.369
+   ],
+   [
+    "remember",
+    25.419,
+    25.744
+   ],
+   [
+    "the",
+    25.769,
+    25.819
+   ],
+   [
+    "fall,",
+    25.894,
+    26.219
+   ],
+   [
+    "so",
+    26.294,
+    26.394
+   ],
+   [
+    "his",
+    26.419,
+    26.544
+   ],
+   [
+    "friends",
+    26.619,
+    26.93
+   ],
+   [
+    "tell",
+    26.994,
+    27.169
+   ],
+   [
+    "him",
+    27.194,
+    27.294
+   ],
+   [
+    "he",
+    27.319,
+    27.394
+   ],
+   [
+    "got",
+    27.444,
+    27.644
+   ],
+   [
+    "knocked",
+    27.694,
+    27.969
+   ],
+   [
+    "out",
+    27.994,
+    28.144
+   ],
+   [
+    "by",
+    28.194,
+    28.319
+   ],
+   [
+    "a",
+    28.344,
+    28.394
+   ],
+   [
+    "bear.",
+    28.444,
+    28.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
