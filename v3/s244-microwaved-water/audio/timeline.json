@@ -1,0 +1,607 @@
+{
+ "s244_001": {
+  "start": 0.0,
+  "end": 3.985,
+  "onsets": [],
+  "text": "This guy microwaved water, and it exploded. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.301,
+    0.576
+   ],
+   [
+    "microwaved",
+    0.626,
+    1.351
+   ],
+   [
+    "water,",
+    1.401,
+    1.701
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "it",
+    1.901,
+    2.001
+   ],
+   [
+    "exploded.",
+    2.051,
+    2.63
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "what",
+    3.301,
+    3.426
+   ],
+   [
+    "happened.",
+    3.476,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s244_002": {
+  "start": 3.985,
+  "end": 7.435,
+  "onsets": [],
+  "text": "At midnight, he microwaves a mug of water for hot chocolate.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.326,
+    4.426
+   ],
+   [
+    "midnight,",
+    4.476,
+    4.901
+   ],
+   [
+    "he",
+    4.976,
+    5.076
+   ],
+   [
+    "microwaves",
+    5.126,
+    5.751
+   ],
+   [
+    "a",
+    5.776,
+    5.826
+   ],
+   [
+    "mug",
+    5.901,
+    6.051
+   ],
+   [
+    "of",
+    6.076,
+    6.151
+   ],
+   [
+    "water",
+    6.226,
+    6.501
+   ],
+   [
+    "for",
+    6.551,
+    6.651
+   ],
+   [
+    "hot",
+    6.701,
+    6.951
+   ],
+   [
+    "chocolate.",
+    7.001,
+    7.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s244_003": {
+  "start": 7.435,
+  "end": 9.485,
+  "onsets": [],
+  "text": "He leaves it in way too long.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.826,
+    7.901
+   ],
+   [
+    "leaves",
+    7.951,
+    8.201
+   ],
+   [
+    "it",
+    8.251,
+    8.301
+   ],
+   [
+    "in",
+    8.351,
+    8.451
+   ],
+   [
+    "way",
+    8.501,
+    8.676
+   ],
+   [
+    "too",
+    8.751,
+    8.901
+   ],
+   [
+    "long.",
+    8.951,
+    9.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s244_004": {
+  "start": 9.485,
+  "end": 14.665,
+  "onsets": [],
+  "text": "In the clean, smooth mug, the water gets hotter than boiling, but it looks totally calm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    9.701,
+    9.801
+   ],
+   [
+    "the",
+    9.801,
+    9.851
+   ],
+   [
+    "clean,",
+    9.926,
+    10.326
+   ],
+   [
+    "smooth",
+    10.426,
+    10.776
+   ],
+   [
+    "mug,",
+    10.826,
+    11.101
+   ],
+   [
+    "the",
+    11.176,
+    11.251
+   ],
+   [
+    "water",
+    11.301,
+    11.526
+   ],
+   [
+    "gets",
+    11.576,
+    11.801
+   ],
+   [
+    "hotter",
+    11.851,
+    12.151
+   ],
+   [
+    "than",
+    12.201,
+    12.326
+   ],
+   [
+    "boiling,",
+    12.401,
+    12.826
+   ],
+   [
+    "but",
+    12.876,
+    12.976
+   ],
+   [
+    "it",
+    13.001,
+    13.051
+   ],
+   [
+    "looks",
+    13.101,
+    13.301
+   ],
+   [
+    "totally",
+    13.376,
+    13.77
+   ],
+   [
+    "calm.",
+    13.851,
+    14.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s244_005": {
+  "start": 14.665,
+  "end": 17.715,
+  "onsets": [],
+  "text": "He grabs the mug and drops in a spoonful of cocoa.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.949,
+    15.024
+   ],
+   [
+    "grabs",
+    15.074,
+    15.424
+   ],
+   [
+    "the",
+    15.474,
+    15.549
+   ],
+   [
+    "mug",
+    15.599,
+    15.874
+   ],
+   [
+    "and",
+    15.924,
+    15.999
+   ],
+   [
+    "drops",
+    16.074,
+    16.449
+   ],
+   [
+    "in",
+    16.474,
+    16.524
+   ],
+   [
+    "a",
+    16.549,
+    16.574
+   ],
+   [
+    "spoonful",
+    16.649,
+    17.074
+   ],
+   [
+    "of",
+    17.099,
+    17.174
+   ],
+   [
+    "cocoa.",
+    17.224,
+    17.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s244_006": {
+  "start": 17.715,
+  "end": 21.545,
+  "onsets": [],
+  "text": "The water explodes out, all over his hand and up to the ceiling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.124,
+    18.199
+   ],
+   [
+    "water",
+    18.274,
+    18.574
+   ],
+   [
+    "explodes",
+    18.624,
+    19.099
+   ],
+   [
+    "out,",
+    19.149,
+    19.36
+   ],
+   [
+    "all",
+    19.574,
+    19.749
+   ],
+   [
+    "over",
+    19.774,
+    19.949
+   ],
+   [
+    "his",
+    19.974,
+    20.099
+   ],
+   [
+    "hand",
+    20.149,
+    20.499
+   ],
+   [
+    "and",
+    20.549,
+    20.624
+   ],
+   [
+    "up",
+    20.674,
+    20.824
+   ],
+   [
+    "to",
+    20.874,
+    20.924
+   ],
+   [
+    "the",
+    20.949,
+    21.024
+   ],
+   [
+    "ceiling.",
+    21.099,
+    21.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s244_007": {
+  "start": 21.545,
+  "end": 25.355,
+  "onsets": [],
+  "text": "His hand turns bright red, and he shoves it under the cold faucet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    21.949,
+    22.074
+   ],
+   [
+    "hand",
+    22.124,
+    22.349
+   ],
+   [
+    "turns",
+    22.424,
+    22.749
+   ],
+   [
+    "bright",
+    22.824,
+    23.099
+   ],
+   [
+    "red,",
+    23.149,
+    23.449
+   ],
+   [
+    "and",
+    23.499,
+    23.574
+   ],
+   [
+    "he",
+    23.599,
+    23.674
+   ],
+   [
+    "shoves",
+    23.774,
+    23.999
+   ],
+   [
+    "it",
+    24.049,
+    24.099
+   ],
+   [
+    "under",
+    24.124,
+    24.274
+   ],
+   [
+    "the",
+    24.299,
+    24.374
+   ],
+   [
+    "cold",
+    24.449,
+    24.774
+   ],
+   [
+    "faucet.",
+    24.849,
+    25.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s244_008": {
+  "start": 25.355,
+  "end": 29.65,
+  "onsets": [],
+  "text": "In the morning, his dad sees a brown spot on the ceiling and calls a plumber.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    25.699,
+    25.799
+   ],
+   [
+    "the",
+    25.799,
+    25.849
+   ],
+   [
+    "morning,",
+    25.899,
+    26.299
+   ],
+   [
+    "his",
+    26.374,
+    26.499
+   ],
+   [
+    "dad",
+    26.574,
+    26.874
+   ],
+   [
+    "sees",
+    26.924,
+    27.099
+   ],
+   [
+    "a",
+    27.099,
+    27.274
+   ],
+   [
+    "brown",
+    27.274,
+    27.624
+   ],
+   [
+    "spot",
+    27.699,
+    28.024
+   ],
+   [
+    "on",
+    28.074,
+    28.174
+   ],
+   [
+    "the",
+    28.174,
+    28.249
+   ],
+   [
+    "ceiling",
+    28.324,
+    28.699
+   ],
+   [
+    "and",
+    28.749,
+    28.824
+   ],
+   [
+    "calls",
+    28.874,
+    29.124
+   ],
+   [
+    "a",
+    29.124,
+    29.249
+   ],
+   [
+    "plumber.",
+    29.249,
+    29.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
