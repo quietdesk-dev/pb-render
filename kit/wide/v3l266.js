@@ -5,7 +5,7 @@
 // Burns stay cartoon: a red flush on the SAME skin + steam, then a white patch. Props never float: every prop is in a hand or on a surface.
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carDriver, carRider, carSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
-import { reach, shoulderOf, joints } from './people.js';
+import { reach, shoulderOf, mouthOf } from './people.js';
 import * as B from '../lib/boards266.js';
 const ANG = ['car_p', 'clinic_d', 'street_c', 'diner2_a', 'car_w', 'car_s', 'car_ps', 'diner_b', 'street_w', 'street_b', 'clinic_w', 'clinic_b', 'clinic_a', 'car_d'];
 const X = await S0('s266-spilled-hot-coffee', ANG);
@@ -32,11 +32,12 @@ ACTIONS.walk266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), W = ACTIO
   P.head = 0.03 * sin(t * 6); P.ex = 'happy'; P.mouth = 0.25; return P; };
 // grab266 {at, rest}: standing behind the diner table, her hand on the cup (on the table) lifts it to her chest on o.at; a happy smile
 ACTIONS.grab266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.2)) / 0.35);
-  reach(P, 'F', [S[0] + lerp(16, 30, k), S[1] + lerp(56, 30, k)], lerp(0.2, 0.6, k)); P.hF = 'fist'; lowB(P);
-  P.head = 0.06 * (1 - k) + 0.03 * sin(t * 3); P.ex = 'happy'; P.mouth = 0.3; return P; };
+  const M0 = mouthOf(P), b = max(0, sin(PI * cl((t - (o.blow ?? 1)) / 0.9))), T0 = [S[0] + lerp(16, 30, k), S[1] + lerp(56, 30, k)];
+  reach(P, 'F', [lerp(T0[0], M0[0] + 10, b), lerp(T0[1], M0[1] + 20, b)], lerp(0.2, 0.6, k)); P.hF = 'fist'; lowB(P);
+  P.head = 0.06 * (1 - k) + 0.05 * sin(t * 4) + 0.06 * b; P.lean += 0.03 * sin(t * 4); P.mouthO = b > 0.3 ? 1 : 0; P.ex = 'happy'; P.mouth = 0.3; return P; };
 // hold266: seated, the cup held at her chest, chatting happily
-ACTIONS.hold266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 38], 0.6); P.hF = 'fist'; lowB(P);
-  P.head = 0.04 * sin(t * 2.5); P.ex = 'happy'; P.mouth = 0.2 + 0.15 * max(0, sin(t * 7)); return P; };
+ACTIONS.hold266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 38 + 4 * sin(t * 5)], 0.6); P.hF = 'fist'; lowB(P);
+  P.head = 0.08 * sin(t * 5); P.lean += 0.04 * sin(t * 5 + 1); P.ex = 'happy'; P.mouth = 0.2 + 0.15 * max(0, sin(t * 7)); return P; };
 // pour266: the server holds the pot at chest height and tips it (the spec draws the pot + the stream into the cup on the table)
 ACTIONS.pour266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 36, S[1] + 46], 0.4); P.hF = 'fist'; lowB(P);
   P.head = 0.16 + 0.02 * sin(t * 3); P.lean += 0.06; P.ex = 'focus'; P.mouth = 0; return P; };
@@ -44,7 +45,7 @@ ACTIONS.pour266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
 ACTIONS.door266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.4); reach(P, 'F', [S[0] + lerp(24, 44, k), S[1] + lerp(50, 40, k)], 0.3); P.hF = 'open'; lowB(P);
   P.lean += 0.08 * k; P.head = 0.05 + 0.03 * sin(t * 5); P.ex = 'worried'; P.mouth = 0.35; P.mouthO = 1; return P; };
 // docNo266: the seated doctor shakes her head, an open palm at chest height wags side to side
-ACTIONS.docNo266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), wag = sin(max(0, t - 0.3) * 2 * PI * 1.6); reach(P, 'F', [S[0] + 32 + 4 * wag, S[1] + 34], 0.1 * wag); P.hF = 'open'; lowB(P);
+ACTIONS.docNo266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), wag = sin(max(0, t - 0.3) * 2 * PI * 1.6); reach(P, 'F', [S[0] + 22 + 5 * wag, S[1] + 46], 0.3 + 0.15 * wag); P.hF = 'open'; lowB(P);
   P.head = 0.06 + 0.06 * wag; P.ex = 'sad'; P.mouth = 0.15; return P; };
 // slump266: seated, slumped low, the head tipped back, the patched forearm on her lap, bored
 ACTIONS.slump266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 28, S[1] + 18], 0.1); P.hF = 'open'; lowB(P);
@@ -99,7 +100,7 @@ export default function spec() {
   // ---------- V4 she grabs a hot coffee from the diner: standing behind the table, the cup comes up on 'grabs' (diner2_a, day covers) ----------
   const DN = 'diner2_a', tbD = pt(DN, 'tableTop')[1], hD = pt(DN, 'head'), lift = 0.8 * (pt(DN, 'chest')[1] - hD[1]);
   const p4 = X.place(DN, [hD[0] - 40, hD[1] - lift, ppm(DN, 'head')], 'hero', 'grab266', {}, 0.25, 1), z4 = min(X.headZ(p4, 420), 1920 * 0.6 / (tbD - p4.hy + 0.2 * p4.r)), sc4 = cK(p4), cy4 = p4.hy - 1.3 * p4.r + 0.5 * 1920 / z4;
-  const G4 = { at: w(2, 'grabs') - t4 - 0.05 };
+  const G4 = { at: w(2, 'grabs') - t4 - 0.05, blow: w(2, 'coffee') - t4 - 0.1 };
   const steam4 = (g, tl, v, t) => { const c = J(p4, 'grab266', G4, t4, t, 'CF'), a = 1 - ss((t - t4 - G4.at) / 0.3); if (a > 0.02) B.steam266(g, c[0] + 0.1 * p4.r, c[1] - 9 * sc4, 0.3 * p4.r, t, a); };
   X.whip(t4, { dx: -150 });
   X.shot(DN, t4, tL3, { label: '4 she grabs a hot coffee (diner)', cam: X.KC(t4, [[t4, p4.hx + 0.2 * p4.r, cy4, z4 * 0.97], [tL3, p4.hx + 0.2 * p4.r, cy4 - 0.05 * p4.r, z4 * 1.02]]),
