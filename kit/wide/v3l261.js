@@ -94,7 +94,7 @@ export default function spec() {
   X.shot(BM, c6, c7, { label: '7 days later cramps double him over (sink)', cam: X.KC(c6, [[c6, p7.hx - 0.2 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97], [c7, p7.hx - 0.1 * p7.r, p7.hy + 1.55 * p7.r, z7 * 1.04]]),
     people: [X.who('me', p7, [[c6, 'bellyClutch', O7]])], fore: [layer(BM, 'vanity')] });
   // ---------- V8 "and he can't leave the bathroom." (bath_s): hunched on the closed toilet lid, clutching his belly, rocking ----------
-  const BS = 'bath_s', O8 = { at: -1, rock: 1 }, q8 = seated(BS, 'loHip', 'hero', 'bellyClutch', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 340);
+  const BS = 'bath_s', O8 = { at: 0.15, rock: 1 }, q8 = seated(BS, 'loHip', 'hero', 'bellyClutch', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 340);
   X.whip(c7, { dx: 150 });
   X.shot(BS, c7, c8, { label: "8 he can't leave the bathroom (toilet lid)", cam: X.KC(c7, [[c7, p8.hx - 0.4 * p8.r, p8.hy + 2.0 * p8.r, z8 * 0.97], [c8, p8.hx - 0.4 * p8.r, p8.hy + 1.95 * p8.r, z8 * 1.04]]),
     people: [X.who('me', p8, [[c7, 'bellyClutch', q8.o]])] });
@@ -148,7 +148,7 @@ export default function spec() {
   X.whip(c16, { dx: -150 });
   X.shot(LB, c16, END, { label: '17 gag: he drops off a get-well salad', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.98], [END, cx17, cy17 - 6, z17 * 1.05]]),
     people: [X.who('pal', mf, [[c16, 'present261', {}]], { clipBelow: hipB }), { ...X.who('me', p17, [[c16, 'stare261', q17.o]]), front: true, yaw: mf.hx > p17.hx ? 0.7 : -0.7 }], fore: [layer(LB, 'couch')] });
-  X.tops(c16, END, [(g, a, b, t) => { const h = hands(t); B.saladBowl(g, h[0], h[1] + 0.2 * mf.r, mf.r / 230, t, { bow: 1, plastic: 1 }); }]);
+  X.tops(c16, END, [(g, a, b, t) => { const h = hands(t); B.saladBowl(g, h[0], h[1] + 0.02 * mf.r, mf.r / 190, t, { bow: 1, plastic: 1 }); }]);
   // ---------- plates: the diner neon over the contest banner + the germ clock for the fork; seats ----------
   regPlate(DN, (g, tl, v, so, t) => { B.G.t = t; B.G.germs = t > c4 - 0.1 && t < c5 + 0.1 ? 1 : 0; B.neonCover(g, pt(DN, 'banner'), t); (SE[DN] || []).forEach((f) => f()); });
   for (const a of ANG) if (a !== DN) regPlate(a, () => (SE[a] || []).forEach((f) => f()));

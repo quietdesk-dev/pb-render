@@ -43,15 +43,15 @@ export function farmBoard(g, u) {
   const VP = [620, 700]; for (let r = 0; r < 6; r++) { const xb = 300 + r * 190; g.fillStyle = r % 2 ? '#6B4E2A' : '#7A5A32'; g.beginPath(); g.moveTo(VP[0], VP[1]); g.lineTo(xb - 70, 1920); g.lineTo(xb + 70, 1920); g.closePath(); g.fill(); }
   for (let k = 9; k >= 0; k--) { const d = k / 9, y = lerp(1820, 790, d ** 0.7), sc = lerp(1.45, 0.22, d ** 0.7); for (let r = 1; r < 6; r++) { const xb = 300 + r * 190, x = lerp(xb, VP[0], (y - 1920) / (VP[1] - 1920)); lettuce(g, x, y, sc, u, r * 1.3 + k); } }
   // pump on the bank + sprinkler pipe
-  const P0 = [140, 1250]; g.fillStyle = '#C8402A'; g.beginPath(); g.roundRect(P0[0] - 60, P0[1] - 90, 120, 110, 14); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
+  const P0 = [120, 1690]; g.fillStyle = '#C8402A'; g.beginPath(); g.roundRect(P0[0] - 60, P0[1] - 90, 120, 110, 14); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
   g.strokeStyle = '#9AA4B0'; g.lineWidth = 22; g.beginPath(); g.moveTo(P0[0], P0[1] - 90); g.lineTo(P0[0], P0[1] - 260); g.lineTo(P0[0] + 120, P0[1] - 300); g.stroke(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
   const sp = ss(u / 0.25), N = 7; for (let i = 0; i < N; i++) { const k = fr(i / N + u * 0.8), a = lerp(-0.2, 0.95, (i % 4) / 3), L = 520 + 160 * (i % 3), x = P0[0] + 130 + k * L * cos(a * 0.4), y = P0[1] - 300 - 260 * sin(k * PI) + k * 380 * a;
     g.globalAlpha = sp * (1 - k * 0.3); g.fillStyle = 'rgba(160,130,70,0.85)'; g.beginPath(); g.ellipse(x, y, 16, 11, 0.5, 0, 7); g.fill(); g.globalAlpha = 1; if (i % 2 === 0) germ(g, x, y - 4, 22, u, i * 2, '#8DBA3A'); }
   // the muddy canal (left), flowing ripples, a pump + spray arcs over the field
-  g.fillStyle = '#4A3216'; g.beginPath(); g.moveTo(560, 740); g.lineTo(0, 1180); g.lineTo(0, 1500); g.lineTo(600, 744); g.closePath(); g.fill();
-  g.fillStyle = lin(g, 0, 740, 0, 1450, [[0, '#9A7A3A'], [1, '#6E5226']]); g.beginPath(); g.moveTo(575, 744); g.lineTo(0, 1220); g.lineTo(0, 1450); g.lineTo(590, 746); g.closePath(); g.fill();
-  g.strokeStyle = 'rgba(220,200,140,0.55)'; g.lineWidth = 5; for (let i = 0; i < 9; i++) { const k = fr(i / 9 + u * 0.35), x = lerp(560, 30, k), y = lerp(752, 1320, k), w = lerp(12, 120, k); g.beginPath(); g.moveTo(x - w, y + 10); g.quadraticCurveTo(x, y - 6, x + w, y + 12); g.stroke(); }
-  for (let i = 0; i < 5; i++) { const k = fr(i / 5 + u * 0.35 + 0.1); germ(g, lerp(540, 80, k), lerp(760, 1290, k) - 10, lerp(8, 30, k), u, i, '#7A8A2A'); }
+  g.fillStyle = '#3A2810'; g.beginPath(); g.moveTo(550, 740); g.lineTo(0, 1120); g.lineTo(0, 1600); g.lineTo(620, 744); g.closePath(); g.fill();
+  g.fillStyle = lin(g, 0, 740, 0, 1560, [[0, '#9AA86A'], [0.5, '#7A8A46'], [1, '#56602E']]); g.beginPath(); g.moveTo(565, 744); g.lineTo(0, 1150); g.lineTo(0, 1560); g.lineTo(605, 746); g.closePath(); g.fill();
+  g.strokeStyle = 'rgba(220,200,140,0.55)'; g.lineWidth = 5; for (let i = 0; i < 9; i++) { const k = fr(i / 9 + u * 0.35), x = lerp(575, 40, k), y = lerp(752, 1380, k), w = lerp(12, 130, k); g.beginPath(); g.moveTo(x - w, y + 10); g.quadraticCurveTo(x, y - 6, x + w, y + 12); g.stroke(); }
+  for (let i = 0; i < 5; i++) { const k = fr(i / 5 + u * 0.35 + 0.1); germ(g, lerp(560, 90, k), lerp(760, 1360, k) - 10, lerp(8, 34, k), u, i, '#8DBA3A'); }
   // germs landed on the front heads
   const land = ss((u - 0.6) / 0.5); for (const [x, y, ph] of [[500, 1720, 0], [490, 1560, 1], [680, 1700, 2], [870, 1600, 3], [600, 1400, 4]]) if (land > 0) { g.globalAlpha = land; germ(g, x + 8 * sin(u * 6 + ph), y - 30 * (1 - land), 30, u, ph); g.globalAlpha = 1; }
   tag(g, 'GERMS', 760, 1140, 300, 100, '#B8F05A', ss(u / 0.25));
