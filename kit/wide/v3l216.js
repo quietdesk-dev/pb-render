@@ -54,7 +54,7 @@ export default function spec() {
   X.whip(tJ0, { zoom: 0.16 });
   X.board(BX.jawBoard, tJ0, tJ1, { label: '6 board: the jaw bone slides out of the joint and jams', bg: '#BFD8F0', cam: X.KC(tJ0, [[tJ0, 540, 960, 1.0], [tJ1, 540, 1000, 1.08]], false) });
   // ---------- V7 "locks wide open. He can't close his mouth or talk": class_b (3/4), mouth frozen, he waves his hands, tries to talk ----------
-  const CB = 'class_b', CBO = { seated: 1, at: -9, lockAt: -9, wave: 1 }, pb = sitQ(CB, X.place(CB, desk(CB, 'head', 2240), 'stu', 'jaw216', CBO, 0.25, 1), 'jaw216', CBO), zB = X.headZ(pb, 400);
+  const CB = 'class_b', CBO = { seated: 1, at: -9, lockAt: -9, wave: 1 }, pb = sitQ(CB, X.place(CB, desk(CB, 'head', 2240), 'stu', 'jaw216', CBO, 0.25, 1), 'jaw216', CBO), zB = X.headZ(pb, 360);
   X.whip(tJ1, { dx: 150 });
   X.shot(CB, tJ1, tD0, { label: '7 mouth frozen open, hands waving, he cannot talk', cam: X.KC(tJ1, [[tJ1, pb.hx + 0.3 * pb.r, pb.hy + 140 / zB, zB * 0.97], [tD0, pb.hx + 0.25 * pb.r, pb.hy + 140 / (zB * 1.05), zB * 1.05]]),
     people: [X.who('me', pb, [[tJ1 - 0.5, 'jaw216', CBO]], { clipBelow: 2250 })], fore: [layer(CB, 'mid')] });
