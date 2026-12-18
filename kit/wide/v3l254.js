@@ -100,11 +100,11 @@ export default function spec() {
   // ---------- V7 "chair leg." (kitchen_f_night): folded over the chair back, a silent scream ----------
   const KF = 'kitchen_f_night', R7 = chairRail(), [rx7, ry7] = pt(KF, 'chairBack'), pp7 = X.proj(KF, [-1.32, 0.95, -0.5])[2], p7 = X.place(KF, [rx7, ry7, pp7], 'hero', 'pain254', {}, 0.25, 1);
   { const dx = rx7 - (p7.x + R7[0] * p7.sc * p7.f), dy = ry7 - (p7.y + R7[1] * p7.sc); p7.x += dx; p7.y += dy; p7.hx += dx; p7.hy += dy; p7.belly = [p7.belly[0] + dx, p7.belly[1] + dy]; }
-  const z7 = X.headZ(p7, 330), cb7 = pt(KF, 'chairPanelBot')[1];
+  const z7 = X.headZ(p7, 300), cb7 = pt(KF, 'chairPanelBot')[1];
   const chairFore = (ang) => (g, tl, v, t) => { const a = pt(ang, 'chairRailA'), b = pt(ang, 'chairRailB'), k = (b[1] - a[1]) / (b[0] - a[0]), y = (x) => a[1] + k * (x - a[0]) - 6;
     g.save(); g.beginPath(); g.moveTo(-1e4, y(-1e4)); g.lineTo(1e4, y(1e4)); g.lineTo(1e4, 1e5); g.lineTo(-1e4, 1e5); g.closePath(); g.clip(); layer(ang, 'chair')(g, tl, v, t); g.restore(); };
   X.whip(c6, { dx: 150 });
-  X.shot(KF, c6, c7, { label: '7 doubled over the chair in pain', cam: X.KC(c6, [[c6, p7.belly[0] + 2.3 * p7.r, p7.belly[1] - 0.9 * p7.r, z7 * 0.9], [c7, p7.belly[0] + 2.3 * p7.r, p7.belly[1] - 1.0 * p7.r, z7 * 0.97]]),
+  X.shot(KF, c6, c7, { label: '7 doubled over the chair in pain', cam: X.KC(c6, [[c6, (p7.belly[0] + p7.hx) / 2, (p7.belly[1] + p7.hy) / 2 + 0.6 * p7.r, z7 * 0.97], [c7, (p7.belly[0] + p7.hx) / 2, (p7.belly[1] + p7.hy) / 2 + 0.5 * p7.r, z7 * 1.04]]),
     people: [X.who('me', p7, [[c6, 'pain254', {}]], { clipBelow: cb7 })], fore: [chairFore(KF)] });
   // ---------- V8 [board] "Inside his foot, the tiny" ----------
   X.whip(c7, { zoom: 0.16 });
