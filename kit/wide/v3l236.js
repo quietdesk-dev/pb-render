@@ -53,9 +53,11 @@ export default function spec() {
   const snoreFx = (p, act, o, t0, kf) => (g, tl, v, t) => { const m = mouth(p, act, o, t0)(t); B.waves(g, m[0] + 0.3 * p.rh, m[1] - 0.2 * p.rh, -0.75, kf(t), t, p.rh / 90); };
   X.shot(BT, 0, tStop, { label: '1 he snores like a jet engine', cam: X.KC(0, [[0, p1.hx + 0.7 * p1.r, p1.hy + 0.7 * p1.r, z1 * 0.96], [tStop, p1.hx + 0.7 * p1.r, p1.hy + 0.65 * p1.r, z1 * 1.04]]),
     people: [{ ...X.who('me', p1, [[-0.3, 'snore236', S1]], { clipBelow: p1.hy + p1.r * 0.95 }), front: true }], fore: [layer(BT, 'blanket'), snoreFx(p1, 'snore236', S1, -0.3, () => 1)] });
-  // ---------- V2 [board] the sleep app: the snore bars, then FLAT + NOT BREATHING ----------
-  X.whip(tStop, { zoom: 0.16 });
-  X.board(B.phoneBoard, tStop, tL2, { label: '2 board: the sleep app goes flat, NOT BREATHING', bg: '#3C2490', o: { stopAt: 0.3 }, cam: X.KC(tStop, [[tStop, 540, 980, 1.0], [tL2, 540, 1040, 1.08]], false) });
+  // ---------- V2 he stopped breathing: the snoring cuts out, the roommate jerks up on his bed, wide-eyed (bed_adult_a; a person, never a board, in the first 3 s: OPENING) ----------
+  const BA = 'bed_adult_a', seatA = X.proj(BA, [-0.3, 0.54, -1.08]), O2 = { mode: 'listen', at: 0.12 }, q2 = seated(BA, seatA, 'rm236', 'room236', O2, -1), p2 = q2.p, z2 = X.headZ(p2, 450);
+  X.whip(tStop, { dx: -150 });
+  X.shot(BA, tStop, tL2, { label: '2 the snoring cuts out: the roommate jerks up, wide-eyed', cam: X.KC(tStop, [[tStop, p2.hx, p2.hy + 0.8 * p2.r, z2 * 0.97], [tL2, p2.hx, p2.hy + 0.75 * p2.r, z2 * 1.05]]),
+    people: [X.who('rm', p2, [[tStop, 'room236', O2]], { clipBelow: p2.hy + 3.6 * p2.r })], fore: [layer(BA, 'mid')] });
   // ---------- V3 the roommate lies with a pillow clamped on his head (bed_teen_b_dark) ----------
   const BD = 'bed_teen_b_dark', p3 = X.place(BD, 'lieHead', 'rm236', 'cover236', {}, 0.25, 1), z3 = X.headZ(p3, 400);
   const pillowTop = (p, act, o, t0) => (g, n1, n2, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh; g.save(); g.translate(h[0] - 0.05 * r, h[1] - 0.88 * r); g.rotate(-0.1);
@@ -69,7 +71,7 @@ export default function spec() {
   X.whip(tWith, { zoom: 0.16 });
   X.board(B.dormBoard, tWith, tSnor, { label: '4 board: the dorm at night, one window rattling', bg: '#4A3AB8', cam: X.KC(tWith, [[tWith, 540, 900, 1.0], [tSnor, 540, 860, 1.08]], false) });
   // ---------- V5 the snoring stops: the roommate sits up, listening (bed_adult_a, the other bed) ----------
-  const BA = 'bed_adult_a', seatA = X.proj(BA, [-0.3, 0.54, -1.08]), O5 = { mode: 'listen', at: w(3, 'stops') - tSnor + 0.05 }, q5 = seated(BA, seatA, 'rm236', 'room236', O5, -1), p5 = q5.p, z5 = X.headZ(p5, 420);
+  const O5 = { mode: 'listen', at: w(3, 'stops') - tSnor + 0.05 }, q5 = seated(BA, seatA, 'rm236', 'room236', O5, -1), p5 = q5.p, z5 = X.headZ(p5, 420);
   const clk = pt(BA, 'clock'), lamp = (p) => (g, tl, v, t) => glow(g, p.hx - 2.5 * p.r, p.hy - 0.5 * p.r, 4 * p.r, 'rgba(255,190,110,0.6)', 0.45);
   X.whip(tSnor, { dx: -150 });
   X.shot(BA, tSnor, tL4, { label: '5 silence: the roommate sits up, listening', cam: X.KC(tSnor, [[tSnor, p5.hx, p5.hy + 0.95 * p5.r, z5 * 0.97], [tL4, p5.hx, p5.hy + 0.9 * p5.r, z5 * 1.04]]),
@@ -158,7 +160,7 @@ export default function spec() {
   for (const a of [BT, BD, KE]) regPlate(a);
   // ---------- captions + sound ----------
   X.caps({ em: ['snored', 'stopped', 'breathing.', 'roommate', 'pillow', 'stops.', 'throat', 'closes,', 'air', 'gasps,', 'chokes,', 'night,', 'never', 'remembers.', 'class', 'asleep', 'test.', 'hundreds', 'mask,', 'quiet', 'checking'], yAt: () => 1400 });
-  X.sf(0.08, 'rattle', -16); X.sf(0.98, 'rattle', -16); X.sf(tStop - 0.1, 'whoosh', -12); X.sf(tStop + 0.4, 'beep', -16);
+  X.sf(0.08, 'rattle', -16); X.sf(0.98, 'rattle', -16); X.sf(tStop - 0.1, 'whoosh', -12);
   X.sf(tWith + 0.2, 'rattle', -18); X.sf(tL4 - 0.1, 'whoosh', -12); X.sf(tGasp, 'gulp', -10); X.sf(tChoke, 'thump', -16); X.sf(tAnd5 + 0.3, 'rattle', -16);
   for (let i = 0; i < 3; i++) X.sf(tL6 + 0.1 + i * 0.35, 'tick', -16);
   X.sf(tL7 - 0.1, 'whoosh', -12); X.sf(tFalls + 0.45, 'thump', -14); X.sf(tL8 + 0.3, 'beep', -16); X.sf(tBre8 + 0.2, 'scan', -16); X.sf(tBre9, 'ding', -14);
