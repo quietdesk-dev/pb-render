@@ -38,11 +38,11 @@ ACTIONS.chug262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 })
   reach(P, 'B', [S[0] + 24, S[1] + 56], 0.3); P.hB = 'palm'; P.ex = k > 0.5 ? 'happy' : 'calm'; P.mouth = 0.05; return P; };
 // pant262: standing on the field, hands on his hips, the chest heaving, mouth open panting
 ACTIONS.pant262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = sin(t * 9);
-  P.lean += 0.1 + 0.05 * b; P.head += 0.05 - 0.06 * b; reach(P, 'F', [S[0] + 8, S[1] + 50 + 2 * b], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] - 2, S[1] + 52 + 2 * b], 0.9); P.hB = 'fist';
+  P.lean += 0.1 + 0.05 * b; P.head += 0.05 - 0.06 * b; reach(P, 'F', [S[0] + 16 + 2 * b, S[1] + 60], 0.5); P.hF = 'open'; reach(P, 'B', [S[0] + 8 + 2 * b, S[1] + 62], 0.6); P.hB = 'open';
   P.ex = 'tired'; P.mouth = 0.35 + 0.15 * b; P.mouthO = 1; return P; };
 // wait262: on the closed lid (bath_s), hands on his knees, bored, fingers tapping, looks down then up
 ACTIONS.wait262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0 }), S = shoulderOf(P);
-  P.lean += 0.32 + 0.04 * sin(t * 2.2); P.head += 0.12 + 0.08 * sin(t * 2.8);
+  P.lean += 0.2 + 0.04 * sin(t * 2.2); P.head += 0.02 + 0.08 * sin(t * 2.8);
   reach(P, 'F', [S[0] + 30, S[1] + 52 + 2 * sin(t * 12)], 0.2); P.hF = 'palm'; reach(P, 'B', [S[0] + 24, S[1] + 56], 0.2); P.hB = 'palm'; P.ex = 'flat'; P.mouth = 0.06; return P; };
 // stretch262: on the bed edge, a big morning stretch (arms up and out, away from the face), a yawn; he feels nothing yet
 ACTIONS.stretch262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - 0.1) / 0.45) * (1 - ss((t - 1.35) / 0.35));
@@ -59,7 +59,7 @@ ACTIONS.stab262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 })
 ACTIONS.rest262 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { exAt: [[0, 'tired']] }); P.ex = t > 0.6 ? 'calm' : 'tired'; P.mouth = 0.1 + 0.08 * sin(t * 3); P.head += 0.08 * sin(t * 2.6); P.lean += 0.02 * sin(t * 2); return P; };
 // cup262 {at}: at the mirror, the front fist brings up the little cup at `at` (from behind the vanity), a big relieved grin + bob
 ACTIONS.cup262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.5)) / 0.3);
-  P.head += 0.05 * sin(t * 4) - 0.06 * k; P.lean += 0.03 * sin(t * 3); reach(P, 'F', [S[0] + 36 + 2 * sin(t * 5), S[1] + lerp(66, 12, k) + 3 * sin(t * 6)], lerp(0.4, -1.3, k)); P.hF = 'fist';
+  P.head += 0.05 * sin(t * 4) - 0.06 * k; P.lean += 0.03 * sin(t * 3); reach(P, 'F', [S[0] + 38 + 2 * sin(t * 5), S[1] + lerp(66, 2, k) + 3 * sin(t * 6)], lerp(0.4, -1.3, k)); P.hF = 'fist';
   reach(P, 'B', [S[0] + 22, S[1] + 62], 0.4); P.hB = 'open'; P.ex = k > 0.3 ? 'grin' : 'tired'; P.mouth = k > 0.3 ? 0.35 : 0.1; return P; };
 // slurp262 {up, yaw}: at his desk, leaning to the straw (hands flat by the jug), then at `up` the front hand shoots up high and waves
 ACTIONS.slurp262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.up ?? 1)) / 0.2);
@@ -83,7 +83,7 @@ export default function spec() {
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'ended') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'he') - 0.05, c4 = w(2, 'and') - 0.05, c5 = w(3, 'hardly') - 0.05, c6 = w(3, 'and') - 0.05;
   const c7 = w(4, 'inside') - 0.05, c8 = w(4, 'pee') - 0.05, c9 = w(5, 'in') - 0.05, c10 = w(6, 'the') - 0.05, c11 = w(6, 'the', 1) - 0.05, c12 = w(7, 'a') - 0.05, c13 = w(7, 'the') - 0.05;
-  const c14 = w(8, 'with') - 0.05, c15 = w(8, 'he') - 0.05, tGag = w(9, 'now') - 0.05, c17 = w(9, 'thinks') - 0.05;
+  const c14 = w(8, 'with') - 0.05, c15 = w(8, 'he') - 0.05, tGag = w(9, 'now') - 0.05, c17 = w(9, "he's") - 0.05;
   // ---------- V1 FRAME 0 (kitchen2_i, standing behind the island): he slides a full glass of water away, palm out "nah", head shake ----------
   const KI = 'kitchen2_i', T1 = -0.5, clipK = pt(KI, 'islandBack')[1] - 4, yT = lerp(pt(KI, 'islandBack')[1], pt(KI, 'islandTop')[1], 0.45), F1 = -1;
   const isl = (act, o) => { const q0 = X.place(KI, 'islandHead', 'hero', act, o, 0.25, F1); return X.place(KI, [q0.hx, clipK - 3.1 * q0.r, ppm(KI, 'islandHead')], 'hero', act, o, 0.25, F1); };
@@ -116,7 +116,7 @@ export default function spec() {
   const FD = 'field_a', o5 = {}, p5 = standOn(X, FD, 'field', 'hero', 'pant262', o5, 1), z5 = X.headZ(p5, 470);
   X.whip(c4, { dx: -150 });
   X.shot(FD, c4, c5, { label: '5 he sweats through soccer practice', cam: X.KC(c4, [[c4, p5.hx + 0.2 * p5.r, p5.hy - (1020 - 960) / z5, z5 * 0.97], [c5, p5.hx + 0.2 * p5.r, p5.hy - (1020 - 960) / z5, z5 * 1.05]]),
-    people: [{ ...X.who('me', p5, [[c4, 'pant262', o5]]), yaw: 0.3 }], fore: [(g, tl, v, t) => { const h = X.jointAt(p5, 'pant262', t - c4, o5, 'Hd'); B.sweat(g, h[0], h[1], p5.rh || p5.r, t, 1); }] });
+    people: [{ ...X.who('me', p5, [[c4, 'pant262', o5]]), yaw: 0.3 }], fore: [(g, tl, v, t) => { const h = X.jointAt(p5, 'pant262', t - c4, o5, 'Hd'); B.sweat(g, h[0], h[1], 1.5 * (p5.rh || p5.r), t, 1); }] });
   // ---------- V6 "He hardly ever pees," (bath_s): on the closed lid, bored, waiting ----------
   const BS = 'bath_s', o6 = { dangle: 1, swing: 0 }, q6 = seated(BS, 'loHip', 'hero', 'wait262', o6, -1), p6 = q6.p, z6 = X.headZ(p6, 400);
   X.whip(c5, { dx: 150 });
@@ -135,9 +135,9 @@ export default function spec() {
   X.whip(c8, { zoom: 0.16 });
   X.board(B.kidneyBoard, c8, c9, { label: '9 board: crystals clump into a stone', bg: '#7A1A3A', o: { clumpAt: w(4, 'clumps') - c8, stoneAt: w(4, 'stone') - c8 }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 980, 1.05]], false) });
   // ---------- V10 ORBIT "In class, a stabbing pain hits his back and side." (class_orb): writing, then on 'stabbing' he clutches his side; the camera goes round him ----------
-  const CO = 'class_orb', OR = X.orbit(CO, c9, c10, { yaw0: 0.15, u: (x) => 0.9 * ss(x) }), o10 = { seated: 1, at: w(5, 'stabbing') - c9 }, p10 = X.place(CO, desk(CO), 'hero', 'stab262', o10, 0.25, 1), z10 = X.headZ(p10, 380); sit(CO, { p: p10, act: 'stab262', o: o10 });
+  const CO = 'class_orb', OR = X.orbit(CO, c9, c10, { yaw0: 0.15, u: (x) => 0.9 * ss(x) }), o10 = { seated: 1, at: w(5, 'stabbing') - c9 }, p10 = X.place(CO, desk(CO), 'hero', 'stab262', o10, 0.25, 1), z10 = X.headZ(p10, 450); sit(CO, { p: p10, act: 'stab262', o: o10 });
   X.whip(c9, { dx: 150 });
-  X.shot(CO, c9, c10, { label: '10 orbit: a stabbing pain in class', so: OR.so, cam: X.KC(c9, [[c9, p10.hx, p10.hy + 1.5 * p10.r, z10 * 0.98], [c10, p10.hx, p10.hy + 1.4 * p10.r, z10 * 1.03]]),
+  X.shot(CO, c9, c10, { label: '10 orbit: a stabbing pain in class', so: OR.so, cam: X.KC(c9, [[c9, p10.hx, p10.hy + 1.05 * p10.r, z10 * 0.98], [c10, p10.hx, p10.hy + 1.0 * p10.r, z10 * 1.03]]),
     people: [{ ...X.who('me', p10, [[c9, 'stab262', o10]], { clipBelow: 2012 }), yawAt: OR.yawAt }], fore: [pain(p10, 'stab262', o10, c9, 'CF', (t) => ss((t - c9 - o10.at) / 0.15))] });
   // ---------- V11 "The pain comes in waves" (car_p): curled in the passenger seat, pain pulses ----------
   const CP = 'car_p', o11 = { seated: 1 }, q11 = sit(CP, carRider(X, CP, 'hero', -1, 'clutch262', o11)), p11 = q11.p, z11 = X.headZ(p11, 420);
@@ -165,9 +165,9 @@ export default function spec() {
     people: [{ ...X.who('me', p15, [[c14 - 1, 'rest262', o15]], { clipBelow: p15.hy + 0.95 * p15.r }), front: true }], fore: [layer(E15, 'blanket'), layer(E15, 'rails')],
     so: { under: (g, tl, v, t) => { const bx = p15.hx + 1.55 * p15.r, by = p15.hy - 1.9 * p15.r; g.save(); g.strokeStyle = '#9AA4B4'; g.lineWidth = 0.07 * p15.r; g.beginPath(); g.moveTo(bx + 0.5 * p15.r, by - 1.5 * p15.r); g.lineTo(bx + 0.5 * p15.r, by + 4 * p15.r); g.moveTo(bx + 0.5 * p15.r, by - 0.1 * p15.r); g.lineTo(bx, by - 0.1 * p15.r); g.stroke(); g.restore(); B.ivBag(g, bx, by, 1.15 * p15.r / 180, t); } } });
   // ---------- V16 "he finally pees it out." (bath_m mirror): he holds up a little cup with the tiny stone, a big relieved grin ----------
-  const BM = 'bath_m', o16 = { at: w(8, 'out') - c15 - 0.35 }, p16 = standOn(X, BM, 'mir', 'hero', 'cup262', o16, 1), z16 = X.headZ(p16, 420), hC = jW(p16, 'cup262', o16, c15), sU = 0.55 * p16.r / 110;
+  const BM = 'bath_m', o16 = { at: w(8, 'out') - c15 - 0.35 }, p16 = standOn(X, BM, 'mir', 'hero', 'cup262', o16, 1), z16 = X.headZ(p16, 420), hC = jW(p16, 'cup262', o16, c15), sU = 0.85 * p16.r / 110;
   X.whip(c15, { dx: 150 });
-  X.shot(BM, c15, tGag, { label: '16 he finally pees it out (the stone in a cup)', cam: X.KC(c15, [[c15, p16.hx + 0.2 * p16.r, p16.hy + 1.45 * p16.r, z16 * 0.97], [tGag, p16.hx + 0.2 * p16.r, p16.hy + 1.4 * p16.r, z16 * 1.05]]),
+  X.shot(BM, c15, tGag, { label: '16 he finally pees it out (the stone in a cup)', cam: X.KC(c15, [[c15, p16.hx + 0.3 * p16.r, p16.hy + 0.75 * p16.r, z16 * 0.97], [tGag, p16.hx + 0.3 * p16.r, p16.hy + 0.7 * p16.r, z16 * 1.05]]),
     people: [{ ...X.who('me', p16, [[c15, 'cup262', o16]]), yaw: 0.3 }], fore: [(g, tl, v, t) => { const h = hC(t); B.stoneCup(g, h[0], h[1] - 0.05 * p16.r, sU, t); }, layer(BM, 'vanity')] });
   keyAt(c15 + o16.at + 0.35, tGag, 'cup', p16, 'cup262', o16, c15, 'CF', 0.3 * p16.r, 0.35 * p16.r);
   // ---------- V17 THE GAG, HARD CUT (music stops) "Now he drinks so much water, his teacher" (class_b): a giant jug on his desk, a straw to his lips, then his hand shoots up ----------

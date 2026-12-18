@@ -21,7 +21,7 @@ function tiles(g, base) {   // a bathroom wall: tiles, a cobalt band, warm light
 
 export function chartBoard(g, u, o = {}) { const at = o.at ?? 0.9, k = ss((u - 0.15) / max(0.3, at - 0.15)), push = 1 + 0.06 * ss(u / 2);
   tiles(g, '#2EC4B6');
-  g.save(); g.translate(540, 900); g.scale(push, push); g.rotate(-0.03 + 0.01 * sin(u * 2));
+  g.save(); g.translate(540, 800); g.scale(push, push); g.rotate(-0.03 + 0.01 * sin(u * 2));
   g.fillStyle = 'rgba(0,0,0,0.25)'; rr(g, -330, -640, 690, 1300, 30); g.fill();                       // shadow
   g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 8; rr(g, -350, -660, 700, 1300, 30); g.fill(); g.stroke();
   for (const [tx, ty] of [[-300, -660], [300, -660]]) { g.save(); g.translate(tx, ty); g.rotate(tx < 0 ? -0.5 : 0.5); g.fillStyle = 'rgba(255,240,170,0.85)'; g.fillRect(-60, -20, 120, 40); g.restore(); }   // tape
@@ -52,17 +52,17 @@ export function kidneyBoard(g, u, o = {}) { const cA = o.clumpAt ?? 0.4, sA = o.
   for (let i = 0; i < 22; i++) { const a = rnd(i) * 7, d = 150 + 190 * rnd(i + 3), x0 = C[0] + d * cos(a) + 30 * sin(u * 2 + i), y0 = C[1] + 1.4 * d * sin(a) + 30 * cos(u * 1.7 + i), k = kc * (0.7 + 0.3 * rnd(i + 1)), x = lerp(x0, C[0] + 40 * cos(a), k), y = lerp(y0, C[1] + 40 * sin(a), k);
     if (ks > 0.9) continue; const s = 18 + 16 * rnd(i + 4); g.save(); g.translate(x, y); g.rotate(u * 2 * (rnd(i) - 0.5) + i); g.fillStyle = i % 3 ? '#FFF6D0' : '#F2E6A8'; g.strokeStyle = INK; g.lineWidth = 4;
     g.beginPath(); g.moveTo(0, -s); g.lineTo(s * 0.8, 0); g.lineTo(0, s); g.lineTo(-s * 0.8, 0); g.closePath(); g.fill(); g.stroke(); g.restore(); glow(g, x, y, 26, 'rgba(255,255,220,1)', 0.25 * (0.5 + 0.5 * sin(u * 8 + i))); }
-  if (ks > 0) { const R = 70 * ks; g.save(); g.translate(C[0], C[1] + 4 * sin(u * 6)); g.rotate(0.3); g.fillStyle = '#E8D6A0'; g.strokeStyle = INK; g.lineWidth = 8; g.beginPath();
+  if (ks > 0) { const R = 105 * ks; g.save(); g.translate(C[0], C[1] + 4 * sin(u * 6)); g.rotate(0.3); g.fillStyle = '#E8D6A0'; g.strokeStyle = INK; g.lineWidth = 8; g.beginPath();
     for (let i = 0; i < 14; i++) { const a = i / 14 * PI * 2, rr2 = R * (i % 2 ? 0.72 : 1.08) * (0.9 + 0.2 * rnd(i)); g.lineTo(rr2 * cos(a), rr2 * sin(a)); } g.closePath(); g.fill(); g.stroke();
     g.fillStyle = 'rgba(255,255,255,0.55)'; ell(g, -R * 0.3, -R * 0.35, R * 0.25, R * 0.14, -0.5, null); g.fill(); g.restore(); glow(g, C[0], C[1], 160, 'rgba(255,240,170,1)', 0.5 * ks * (0.6 + 0.4 * sin(u * 10))); }
   g.restore();
-  fitText(g, 'KIDNEY', 540, 170, 560, 120, { col: '#FFFFFF', stroke: [INK, 14] }); }
+  fitText(g, 'KIDNEY', 540, 290, 560, 120, { col: '#FFFFFF', stroke: [INK, 14] }); }
 
 // the ER scan screen: a CT look; the stone slides down the tube and sticks
 export function scanBoard262(g, u, o = {}) { const at = o.stuckAt ?? 0.5, k = ss(u / max(0.3, at)), push = 1 + 0.06 * ss(u / 2);
   g.fillStyle = '#1C2A4A'; g.fillRect(0, 0, 1080, 1920); g.fillStyle = '#0E1426'; rr(g, 60, 150, 960, 1620, 50); g.fill(); g.strokeStyle = '#5A6A8E'; g.lineWidth = 16; g.stroke();
   g.save(); rr(g, 90, 180, 900, 1560, 36); g.clip(); g.fillStyle = rad(g, 540, 960, 60, 1000, [[0, '#33456E'], [1, '#05080F']]); g.fillRect(0, 0, 1080, 1920);
-  g.translate(540, 960); g.scale(push, push); g.translate(-540, -960);
+  g.translate(540, 960); g.scale(push, push); g.translate(-540, -1160);
   g.strokeStyle = 'rgba(200,220,255,0.18)'; g.lineWidth = 26; for (let i = 0; i < 5; i++) { g.beginPath(); g.ellipse(540, 600 + i * 120, 420, 60, 0, PI * 1.05, PI * 1.95); g.stroke(); }   // ribs
   g.fillStyle = 'rgba(220,230,255,0.25)'; for (let i = 0; i < 9; i++) { rr(g, 840, 380 + i * 130, 70, 100, 16); g.fill(); }   // spine
   g.fillStyle = 'rgba(225,235,255,0.75)'; g.beginPath(); g.ellipse(420, 640, 150, 230, 0.15, 0, 7); g.fill();                 // kidney
@@ -75,8 +75,8 @@ export function scanBoard262(g, u, o = {}) { const at = o.stuckAt ?? 0.5, k = ss
   for (let y = 0; y < 1920; y += 8) { g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(0, y, 1080, 3); }
   const sl = ((u * 0.9) % 1) * 1920; g.fillStyle = 'rgba(120,200,255,0.18)'; g.fillRect(0, sl - 30, 1080, 60);
   g.restore();
-  fitText(g, 'KIDNEY', 300, 330, 300, 80, { col: '#9FD0FF' }); fitText(g, 'BLADDER', 790, 1440, 300, 80, { col: '#9FD0FF' });
-  if (u > at) fitText(g, 'STONE', 790, 1000, 300, 90, { col: '#FF6A6A' });
+  fitText(g, 'KIDNEY', 300, 260, 300, 80, { col: '#9FD0FF' }); fitText(g, 'BLADDER', 790, 1240, 300, 80, { col: '#9FD0FF' });
+  if (u > at) fitText(g, 'STONE', 790, 800, 300, 90, { col: '#FF6A6A' });
   g.fillStyle = '#3CF08A'; g.beginPath(); g.arc(150, 1700, 14 + 4 * sin(u * 6), 0, 7); g.fill(); }
 
 // ---------- props (plate px) ----------
