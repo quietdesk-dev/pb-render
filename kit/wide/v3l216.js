@@ -25,11 +25,11 @@ ACTIONS.jaw216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), at = o.at ?
 // W1g: bored in class, nodding off (the head sinks, then jerks back up), the torso slumps with it
 ACTIONS.bored216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), c = ((t + 0.3) * 1.25) % 1, nod = c < 0.72 ? ss(c / 0.72) : 1 - ss((c - 0.72) / 0.28); P.head += 0.32 * nod; P.lean += 0.08 * nod; P.ex = 'tired'; P.mouth = 0; return P; };
 // W1g: the next day, sitting up, rubbing his sore jaw (the hand stays on the jaw, below the eyes)
-ACTIONS.rub216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o); P.head += 0.08 * sin(t * 3.2); const S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), T = [S[0] + 28 + 6 * sin(t * 8), S[1] - 12 + 5 * cos(t * 8)];   // the clamp's mouth point (S+[30,-18]) moved down onto the jaw: no ELBOW fold
+ACTIONS.rub216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o); P.head += 0.08 * sin(t * 3.2); const S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), T = [S[0] - 4 + 6 * sin(t * 8), S[1] - 30 + 5 * cos(t * 8)];   // on his jaw in the 34-deg view (render 1 had the hand beside his shoulder)
   reach(P, 'F', [lerp(S[0] + 26, T[0], k), lerp(S[1] + 62, T[1], k)], 1.5); P.hF = 'palm'; P.ex = 'worried'; P.mouth = 0; return P; };
 // the ending: the next day, a hand clamps over his mouth, eyes wide (the hand sits on the mouth, below the eyes)
 ACTIONS.clamp216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), k = ss((t - (o.at ?? 0.05)) / 0.18); P.lean += 0.05 * k * sin(t * 15); const S = shoulderOf(P);   // W1g: he shakes (mm-mm) behind his hand P.mouth = 0.95 * (1 - k); P.ex = 'shocked'; P.head += 0.05 * k;
-  const M = [S[0] + 30, S[1] - 18]; reach(P, 'F', [lerp(S[0] + 26, M[0], k), lerp(S[1] + 62, M[1], k)], 1.5); P.hF = 'palm'; return P; };
+  const M = [S[0] + (o.mx ?? 30), S[1] - 18];   // W1g: o.mx = the mouth x from the shoulder (front view class_a: -38; the old +30 put the hand beside his head) reach(P, 'F', [lerp(S[0] + 26, M[0], k), lerp(S[1] + 62, M[1], k)], 1.5); P.hF = 'palm'; return P; };
 // the doctor: both hands to his jaw (target = local px, set from the placement), then away
 ACTIONS.push216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ...o, ex: 'focus' }), S = shoulderOf(P), tg = o.target || [S[0] + 60, S[1] + 30], k = ss((t - (o.at ?? 0.2)) / 0.4) * (1 - ss((t - (o.out ?? 99)) / 0.3)); P.head += 0.06 * k;
   reach(P, 'F', [lerp(S[0] + 26, tg[0], k), lerp(S[1] + 62, tg[1], k)], 0); return P; };
@@ -129,7 +129,7 @@ export default function spec() {
   X.whip(tN1, { zoom: 0.16 });
   X.board(BX.tvBoard, tN1, tCl, { label: '15 board: the 3 hour movie', bg: '#2A1E5A', o: { t: '3:00:00', big: 1, heads: 'pop' }, cam: X.KC(tN1, [[tN1, 540, 1000, 1.0], [tCl, 540, 960, 1.07]], false) });
   // ---------- V16 "He clamps his mouth shut": class_a front (another family than class_orb; ~35 deg from the 36-deg view, a board between), his hand slaps over his mouth, eyes wide, mm-mm (the callback) ----------
-  const EO = { seated: 1, at: 0.05 }, pe = sitQ(CA, X.place(CA, desk(CA), 'stu', 'clamp216', EO, 0.25, 1), 'clamp216', EO), ze = X.headZ(pe, 340);
+  const EO = { seated: 1, at: 0.05, mx: -38 }, pe = sitQ(CA, X.place(CA, desk(CA), 'stu', 'clamp216', EO, 0.25, 1), 'clamp216', EO), ze = X.headZ(pe, 340);
   X.whip(tCl, { dx: -150 });
   X.shot(CA, tCl, END, { label: '16 he clamps his mouth shut (callback)', cam: X.KC(tCl, [[tCl, pe.hx + 0.3 * pe.r, pe.hy + 140 / ze, ze * 0.98], [END, pe.hx + 0.25 * pe.r, pe.hy + 140 / (ze * 1.05), ze * 1.05]]),
     people: [X.who('me', pe, [[tCl, 'clamp216', EO]], { clipBelow: clipA })], fore: [layer(CA, 'mid')] });

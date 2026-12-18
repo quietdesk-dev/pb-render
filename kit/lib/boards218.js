@@ -53,7 +53,7 @@ export function lungsBoard(g, u, o = {}) { const k = ss(u / 1.4), br = 0.5 + 0.5
   for (let i = 0; i < 3; i++) { const q = fr(u * 0.9 + i / 3), s = lerp(40, 14, k); g.globalAlpha = 1 - q; g.strokeStyle = '#FFFFFF'; g.lineWidth = 6; g.beginPath(); g.arc(540 + 30 * sin(i * 2), 230 - q * 180, s, 0, 7); g.stroke(); g.globalAlpha = 1; }
   grain(g, u); vig(g, 0.3); }
 
-export function xrayBoard(g, u, o = {}) { const scan = fr(u * 0.7);
+export function xrayBoard(g, u, o = {}) { const scan = fr(u * 1.15);   // W2b: faster, wider scan band + pulsing clumps (the board must move every 0.1 s)
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A8AE8'], [1, '#1450B0']]); g.fillRect(0, 0, 1080, 1920); g.fillStyle = INK; g.beginPath(); g.roundRect(90, 220, 900, 1480, 30); g.fill();
   g.fillStyle = lin(g, 0, 240, 0, 1680, [[0, '#3A78D8'], [1, '#1C3C9A']]); g.beginPath(); g.roundRect(110, 240, 860, 1440, 20); g.fill(); glow(g, 540, 900, 700, 'rgba(180,220,255,0.6)', 0.35);
   g.strokeStyle = 'rgba(235,245,255,0.85)'; g.lineWidth = 24; g.lineCap = 'round'; for (let i = 0; i < 6; i++) { const y = 340 + i * 85; for (const d of [-1, 1]) { g.beginPath(); g.moveTo(540 + d * 30, y); g.quadraticCurveTo(540 + d * 330, y - 30, 540 + d * 340, y + 120); g.stroke(); } }
@@ -61,8 +61,8 @@ export function xrayBoard(g, u, o = {}) { const scan = fr(u * 0.7);
   g.beginPath(); g.ellipse(360, 1520, 170, 110, -0.3, 0, 7); g.ellipse(720, 1520, 170, 110, 0.3, 0, 7); g.fill();
   const C = [[300, 1450], [300, 1000], [300, 900], [540, 860], [780, 900], [780, 1000], [780, 1450]]; g.strokeStyle = 'rgba(255,255,255,0.75)'; g.lineWidth = 230; g.lineJoin = 'round'; g.beginPath(); g.moveTo(C[0][0], C[0][1]); for (const p of C) g.lineTo(p[0], p[1]); g.stroke();
   g.strokeStyle = '#3A4A72'; g.lineWidth = 200; g.stroke();
-  for (let i = 0; i < 26; i++) { const k = i / 25, seg = min(5, Math.floor(k * 6)), a = C[seg], b = C[seg + 1], q = k * 6 - seg, x = lerp(a[0], b[0], q) + 50 * (rnd(i) - 0.5), y = lerp(a[1], b[1], q) + 50 * (rnd(i + 9) - 0.5); g.fillStyle = `rgba(${200 + 30 * rnd(i + 2)},${205 + 30 * rnd(i + 2)},${215 + 30 * rnd(i + 2)},0.9)`; g.beginPath(); g.ellipse(x, y, 70 + 20 * rnd(i + 3), 55 + 15 * rnd(i + 5), rnd(i) * 3, 0, 7); g.fill(); }
-  const sy = 240 + scan * 1440; g.fillStyle = 'rgba(120,255,200,0.25)'; g.fillRect(110, sy - 30, 860, 60); g.fillStyle = 'rgba(160,255,220,0.9)'; g.fillRect(110, sy - 3, 860, 6);
+  for (let i = 0; i < 26; i++) { const k = i / 25, seg = min(5, Math.floor(k * 6)), a = C[seg], b = C[seg + 1], q = k * 6 - seg, x = lerp(a[0], b[0], q) + 50 * (rnd(i) - 0.5), y = lerp(a[1], b[1], q) + 50 * (rnd(i + 9) - 0.5); g.fillStyle = `rgba(${200 + 30 * rnd(i + 2)},${205 + 30 * rnd(i + 2)},${215 + 30 * rnd(i + 2)},0.9)`; const pz = 1 + 0.12 * sin(u * 9 + i * 1.7); g.beginPath(); g.ellipse(x, y, (70 + 20 * rnd(i + 3)) * pz, (55 + 15 * rnd(i + 5)) * pz, rnd(i) * 3 + 0.2 * sin(u * 5 + i), 0, 7); g.fill(); }
+  const sy = 240 + scan * 1440; g.save(); g.beginPath(); g.roundRect(110, 240, 860, 1440, 20); g.clip(); g.fillStyle = 'rgba(120,255,200,0.42)'; g.fillRect(110, sy - 110, 860, 220); g.restore(); g.fillStyle = 'rgba(160,255,220,0.9)'; g.fillRect(110, sy - 3, 860, 6);
   const k = cl((u - 0.5) / 0.3); if (k > 0) { g.save(); g.globalAlpha = k; g.strokeStyle = '#FF3A3A'; g.lineWidth = 14; g.setLineDash([30, 18]); g.beginPath(); g.ellipse(540, 1100, 380, 400, 0, 0, 7); g.stroke(); g.restore(); }
   grain(g, u); vig(g, 0.25); }
 
@@ -70,7 +70,7 @@ function baby(g, x, y, s, u) { g.save(); g.translate(x, y); g.scale(s, s); g.fil
   g.fillStyle = INK; g.beginPath(); g.arc(-60, -10, 62, 0, 7); g.fill(); g.fillStyle = '#EDBA94'; g.beginPath(); g.arc(-60, -10, 54, 0, 7); g.fill();
   g.strokeStyle = INK; g.lineWidth = 6; for (const d of [-1, 1]) { g.beginPath(); g.arc(-60 + d * 20, -12, 9, 0.2 * PI, 0.8 * PI); g.stroke(); } g.beginPath(); g.arc(-60, 10, 10 + 2 * sin(u * 4), 0, PI); g.stroke();
   g.fillStyle = 'rgba(240,110,110,0.45)'; g.beginPath(); g.arc(-92, 6, 12, 0, 7); g.arc(-28, 6, 12, 0, 7); g.fill(); g.restore(); }
-export function balanceBoard(g, u, o = {}) { const tip = ss((u - (o.tipAt ?? 0.4)) / 0.6) * 0.32 + 0.03 * sin(u * 3) * cl(u - 1);
+export function balanceBoard(g, u, o = {}) { const ta = o.tipAt ?? 0.4, tip = ss((u - ta) / 0.45) * 0.32 + 0.09 * sin((u - ta - 0.45) * 11) * Math.exp(-1.6 * max(0, u - ta - 0.45)) * cl((u - ta - 0.45) * 8) + 0.025 * sin(u * 6);   // W2b: it slams down + bounces
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#7AD0F0'], [1, '#3A8AD0']]); g.fillRect(0, 0, 1080, 1920);
   g.fillStyle = 'rgba(255,255,255,0.12)'; for (let i = 0; i < 8; i++) { g.beginPath(); g.arc(rnd(i) * 1080, rnd(i + 3) * 1920, 90 + 60 * rnd(i + 5), 0, 7); g.fill(); }
   const cx = 540, cy = 820, L = 380; g.fillStyle = INK; g.beginPath(); g.moveTo(cx - 150, 1560); g.lineTo(cx + 150, 1560); g.lineTo(cx + 40, cy); g.lineTo(cx - 40, cy); g.closePath(); g.fill(); g.fillStyle = '#F2C230'; g.beginPath(); g.moveTo(cx - 132, 1548); g.lineTo(cx + 132, 1548); g.lineTo(cx + 28, cy + 10); g.lineTo(cx - 28, cy + 10); g.closePath(); g.fill();
@@ -97,3 +97,12 @@ export function chatBoard(g, u, o = {}) { const gA = o.gAt ?? 0.8, m = cl(u / 0.
     g.fillStyle = INK; g.beginPath(); g.roundRect(-110, -20, 210, 190, 40); g.fill(); g.beginPath(); g.roundRect(-40, -190, 90, 210, 40); g.fill(); g.fillStyle = '#F2C230'; g.beginPath(); g.roundRect(-100, -10, 190, 170, 34); g.fill(); g.beginPath(); g.roundRect(-30, -180, 70, 200, 32); g.fill();
     g.strokeStyle = '#C89A20'; g.lineWidth = 8; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(-60, 40 + i * 40); g.lineTo(60, 40 + i * 40); g.stroke(); } g.restore(); }
   g.restore(); grain(g, u); vig(g, 0.2); }
+
+// W2b: the lidded bucket a surgeon carries (x, y = the handle grip; w = body width). Brown body, dark lid, a handle; never shows what is inside.
+export function bucket(g, x, y, w, lbl = 0) { const h = 0.95 * w, top = y + 0.32 * w;
+  g.strokeStyle = INK; g.lineWidth = 0.09 * w; g.lineCap = 'round'; g.beginPath(); g.moveTo(x - 0.5 * w, top + 0.04 * w); g.quadraticCurveTo(x, y - 0.12 * w, x + 0.5 * w, top + 0.04 * w); g.stroke(); g.strokeStyle = '#9AA4B0'; g.lineWidth = 0.045 * w; g.stroke();
+  g.fillStyle = INK; g.beginPath(); g.moveTo(x - 0.55 * w, top); g.lineTo(x + 0.55 * w, top); g.lineTo(x + 0.45 * w, top + h); g.lineTo(x - 0.45 * w, top + h); g.closePath(); g.fill();
+  g.fillStyle = '#8A6A4A'; g.beginPath(); g.moveTo(x - 0.5 * w, top + 0.04 * w); g.lineTo(x + 0.5 * w, top + 0.04 * w); g.lineTo(x + 0.41 * w, top + h - 0.05 * w); g.lineTo(x - 0.41 * w, top + h - 0.05 * w); g.closePath(); g.fill();
+  g.fillStyle = 'rgba(255,255,255,0.18)'; g.fillRect(x - 0.36 * w, top + 0.1 * w, 0.1 * w, h - 0.25 * w);
+  g.fillStyle = INK; g.beginPath(); g.roundRect(x - 0.6 * w, top - 0.1 * w, 1.2 * w, 0.2 * w, 0.06 * w); g.fill(); g.fillStyle = '#5A4A3A'; g.beginPath(); g.roundRect(x - 0.56 * w, top - 0.07 * w, 1.12 * w, 0.14 * w, 0.05 * w); g.fill();
+  if (lbl > 0) tag(g, '11 LB', x, top + 0.52 * h, 0.8 * w, 0.36 * w, '#FFE14A', INK, lbl); }

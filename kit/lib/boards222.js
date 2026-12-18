@@ -194,7 +194,7 @@ export function nailGagBoard(g, u, o = {}) { const PA = o.popAt ?? 0.3, pop = cl
   const sh = on ? 6 * sin(u * 60) * (1 - pop) : 0;
   handUp(g, 790 + sh, 1180, 0.95, on ? 1 : 0, u);
   if (on) { // the nail flies off up-left, spinning, with motion lines + a ping star
-    const sx = 790 - 36 * 0.95, sy = 1180 - 250 * 0.95, nx = sx + lerp(0, -(sx + 160), pop), ny = sy + lerp(0, -(sy - 260), pop) - 260 * sin(PI * pop), sp = u * 18;   // flies off the frame, top left
+    const nx = 790 - 36 * 0.95 + lerp(0, -330, pop), ny = 1180 - 250 * 0.95 - 520 * sin(PI * 0.5 * pop) + 160 * pop * pop, sp = u * 18;
     g.save(); g.translate(nx, ny); g.rotate(sp); g.fillStyle = INK; g.beginPath(); g.roundRect(-24, -30, 48, 60, 20); g.fill(); g.fillStyle = '#FF3E8A'; g.beginPath(); g.roundRect(-18, -24, 36, 48, 15); g.fill(); g.restore();
     for (let i = 1; i < 4; i++) L(g, [[nx + 30 * i + 20, ny + 40 * i], [nx + 30 * i + 60, ny + 40 * i + 50]], 'rgba(255,255,255,0.85)', 8);
     const st = 1 - cl((u - PA) / 0.4); if (st > 0) { g.save(); g.translate(790 - 34, 1180 - 280); g.scale(st, st); g.fillStyle = '#FFF07A'; g.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * 2 * PI, rr = i % 2 ? 40 : 110; g.lineTo(cos(a) * rr, sin(a) * rr); } g.fill(); g.restore(); } }
