@@ -133,7 +133,7 @@ export default function spec() {
   const p17 = X.place(KB, 'seatHip', 'hero', 'gulp245', {}, 0.25, 1, { by: 'hip' }), z17 = X.headZ(p17, 400);
   X.whip(c16, { dx: 150 });
   X.shot(KB, c16, c17, { label: '17 every pill with a full glass of water', cam: X.KC(c16, [[c16, p17.hx + 0.4 * p17.r, p17.hy + 1.5 * p17.r, z17 * 0.97], [c17, p17.hx + 0.4 * p17.r, p17.hy + 1.45 * p17.r, z17 * 1.05]]),
-    people: [{ ...X.who('me', p17, [[c16 - 0.1, 'gulp245', {}]]), yaw: 0.4 }], fore: [layer(KB, 'mid')] });
+    people: [{ ...X.who('me', p17, [[c16 - 0.1, 'gulp245', {}]], { clipBelow: PB[1] + 8 }), yaw: 0.4 }], fore: [layer(KB, 'mid')] });   // the standing drink act: clipped at the table top (no legs under it)
   // ---------- V18 "like he's five.": the fridge (kitchen2_e): a kid's PILL CHART, a gold star sticker slaps on today's box (another place view: no cut back to mom) ----------
   const KE = 'kitchen2_e', FR = pt(KE, 'fridge'), zE = 1.45, starAt = w(8, 'five') - 0.1;
   X.whip(c17, { dx: -150 });
