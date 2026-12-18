@@ -99,12 +99,12 @@ export default function spec() {
   X.key(tSlam - 0.1, c6, 'foot', (t) => { const x = footX(t ?? c6); return [x - 0.75 * FL, LG[1] - 0.6 * FL, x + 0.4 * FL, LG[1] + 0.02 * FL]; });
   // ---------- V7 "chair leg." (kitchen_f_night): folded over the chair back, a silent scream ----------
   const KF = 'kitchen_f_night', R7 = chairRail(), [rx7, ry7] = pt(KF, 'chairBack'), pp7 = X.proj(KF, [-1.32, 0.95, -0.5])[2], p7 = X.place(KF, [rx7, ry7, pp7], 'hero', 'pain254', {}, 0.25, 1);
-  { const dx = rx7 - (p7.x + R7[0] * p7.sc * p7.f), dy = ry7 - (p7.y + R7[1] * p7.sc); p7.x += dx; p7.y += dy; p7.hx += dx; p7.hy += dy; }
-  const z7 = X.headZ(p7, 280), cb7 = pt(KF, 'chairPanelBot')[1];
+  { const dx = rx7 - (p7.x + R7[0] * p7.sc * p7.f), dy = ry7 - (p7.y + R7[1] * p7.sc); p7.x += dx; p7.y += dy; p7.hx += dx; p7.hy += dy; p7.belly = [p7.belly[0] + dx, p7.belly[1] + dy]; }
+  const z7 = X.headZ(p7, 330), cb7 = pt(KF, 'chairPanelBot')[1];
   const chairFore = (ang) => (g, tl, v, t) => { const a = pt(ang, 'chairRailA'), b = pt(ang, 'chairRailB'), k = (b[1] - a[1]) / (b[0] - a[0]), y = (x) => a[1] + k * (x - a[0]) - 6;
     g.save(); g.beginPath(); g.moveTo(-1e4, y(-1e4)); g.lineTo(1e4, y(1e4)); g.lineTo(1e4, 1e5); g.lineTo(-1e4, 1e5); g.closePath(); g.clip(); layer(ang, 'chair')(g, tl, v, t); g.restore(); };
   X.whip(c6, { dx: 150 });
-  X.shot(KF, c6, c7, { label: '7 doubled over the chair in pain', cam: X.KC(c6, [[c6, p7.hx - 0.5 * p7.r, p7.hy + 0.7 * p7.r, z7 * 0.97], [c7, p7.hx - 0.5 * p7.r, p7.hy + 0.65 * p7.r, z7 * 1.05]]),
+  X.shot(KF, c6, c7, { label: '7 doubled over the chair in pain', cam: X.KC(c6, [[c6, p7.belly[0] + 2.3 * p7.r, p7.belly[1] - 0.9 * p7.r, z7 * 0.9], [c7, p7.belly[0] + 2.3 * p7.r, p7.belly[1] - 1.0 * p7.r, z7 * 0.97]]),
     people: [X.who('me', p7, [[c6, 'pain254', {}]], { clipBelow: cb7 })], fore: [chairFore(KF)] });
   // ---------- V8 [board] "Inside his foot, the tiny" ----------
   X.whip(c7, { zoom: 0.16 });
@@ -158,19 +158,19 @@ export default function spec() {
       ST18.forEach((P, i) => B.glowStick(g, P[0], P[1], 0.9 * r, B.NEON[i], t, ss((t - pop18[i]) / 0.15)));
       const h = h18(t); B.glowStick(g, h[0], h[1] - 0.3 * r, 0.9 * r, B.NEON[3], t, 1, 0.5); const hb = hB18(t); g.fillStyle = INK; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.32 * r, 0, 7); g.fill(); g.fillStyle = '#F6F4EE'; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.26 * r, 0, 7); g.fill(); g.fillStyle = '#C9C3B4'; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.11 * r, 0, 7); g.fill(); }] });
   // ---------- V19 "every table and chair leg," (living_c): in the armchair, sticks pop onto its legs + the side table ----------
-  const LC = 'living_c', o19 = {}, q19 = seated(LC, 'armHip', 'hero', 'grin254', o19, -1), p19 = q19.p, z19 = X.headZ(p19, 330);
+  const LC = 'living_c', o19 = {}, q19 = seated(LC, 'armHip', 'hero', 'grin254', o19, -1), p19 = q19.p, z19 = X.headZ(p19, 300);
   const ST19 = [[300, 1860], [440, 2150], [1270, 2150], [450, 2330]], pop19 = [w(8, 'table'), w(8, 'and'), w(8, 'chair'), w(8, 'leg')];
   X.whip(c18, { dx: 150 });
-  X.shot(LC, c18, c19, { label: '19 glow sticks on every chair leg', cam: X.KC(c18, [[c18, p19.hx + 0.3 * p19.r, p19.hy + 2.6 * p19.r, z19 * 0.97], [c19, p19.hx + 0.3 * p19.r, p19.hy + 2.6 * p19.r, z19 * 1.04]]),
+  X.shot(LC, c18, c19, { label: '19 glow sticks on every chair leg', cam: X.KC(c18, [[c18, p19.hx + 0.3 * p19.r, p19.hy + 3.4 * p19.r, z19 * 0.97], [c19, p19.hx + 0.3 * p19.r, p19.hy + 3.4 * p19.r, z19 * 1.04]]),
     people: [X.who('me', p19, [[c18, 'grin254', o19]])], fore: [layer(LC, 'arm'), (g, tl, v, t) => ST19.forEach((P, i) => B.glowStick(g, P[0], P[1], 120, B.NEON[(i + 2) % 6], t, ss((t - pop19[i]) / 0.15)))] });
   // ---------- V20 "and at night the house looks like a dance party." (kitchen_w_night): every leg glows, party lights sweep, he and mom dance behind the table ----------
-  const KW = 'kitchen_w_night', pH = X.place(KW, X.proj(KW, [-0.05, 1.6, -1.3]), 'hero', 'dance254', {}, 0.25, 1), pM = X.place(KW, X.proj(KW, [0.38, 1.56, -1.3]), 'mom', 'dance254', { ph: 1.5 }, 0.25, -1);
+  const KW = 'kitchen_w_night', pH = X.place(KW, X.proj(KW, [-0.05, 1.39, -1.35]), 'hero', 'dance254', {}, 0.42, 1), pM = X.place(KW, X.proj(KW, [0.42, 1.33, -1.35]), 'mom', 'dance254', { ph: 1.5 }, 0.42, -1);
   const legs20 = [[200, 1990], [406, 2010], [560, 2030], [1244, 2160], [1296, 2110], [1544, 2150], [290, 1910], [480, 1920], [710, 1870], [1050, 1850]];   // plate px, just above each table / chair foot
   const cb20 = X.proj(KW, [0.2, 0.78, -0.95])[1], cx20 = (pH.hx + pM.hx) / 2, z20 = min(X.headZ(pH, 320), 1000 / (abs(pM.hx - pH.hx) + 3.2 * pH.r));
   X.whip(c19, { dx: -150 });
   X.shot(KW, c19, END, { label: '20 at night the house looks like a dance party', cam: X.KC(c19, [[c19, cx20, pH.hy + (960 - 520) / z20, z20 * 0.97], [END, cx20, pH.hy + (960 - 520) / z20, z20 * 1.05]]),
     people: [X.who('me', pH, [[c19, 'dance254', {}]], { clipBelow: cb20 }), X.who('mom', pM, [[c19, 'dance254', { ph: 1.5 }]], { clipBelow: cb20 })],
-    so: { party: 1 }, fore: [(g, tl, v, t) => { g.save(); g.beginPath(); g.rect(-5000, -5000, 12000, 12000); for (const q of [pH, pM]) g.rect(q.hx - 1.4 * q.r, q.hy - 1.4 * q.r, 2.8 * q.r, 2.6 * q.r); g.clip('evenodd'); layer(KW, 'mid')(g, tl, v, t); g.restore();
+    so: { party: 1 }, fore: [(g, tl, v, t) => { g.save(); g.beginPath(); g.rect(-5000, -5000, 12000, 12000); for (const q of [pH, pM]) g.rect(q.hx - 1.6 * q.r, q.hy - 1.4 * q.r, 3.2 * q.r, cb20 - q.hy + 1.4 * q.r); g.clip('evenodd'); layer(KW, 'mid')(g, tl, v, t); g.restore();
       legs20.forEach((P, i) => B.glowStick(g, P[0], P[1], 80, B.NEON[i % 6], t, 1)); }] });
   // ---------- plates: the toe film on the lightbox + seats ----------
   for (const a of ANG) regPlate(a, a === CB ? (g, tl, v, so, t) => { (SE[a] || []).forEach((f) => f()); if (so.film) B.xfilm(g, XQ, t, ss((t - w(6, 'crack')) / 0.2)); }
