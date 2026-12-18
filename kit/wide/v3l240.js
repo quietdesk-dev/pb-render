@@ -18,8 +18,8 @@ CAST.doc = { ...REAL_CAST.docA };
 //   pick = the index finger points up at the nostril (small wiggle), pinch = a fist at the nose tip (the tissue is drawn by the spec), catch = palm under the nose
 ACTIONS.nose240 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), m = o.m || 'pick';
   P.head += (o.down || 0) + 0.025 * sin(t * 2.3); const S = shoulderOf(P), Hd = headOf(P), up = o.at == null ? 1 : ss((t - o.at) / 0.35), arc = sin(PI * up), R = [S[0] + 24, S[1] + 62];
-  const T = m === 'pick' ? [Hd[0] + 13 + 1.0 * sin(t * 13), Hd[1] + 18 + 1.2 * sin(t * 17)] : m === 'pinch' ? [Hd[0] + 15, Hd[1] + 15 + 0.8 * sin(t * 4)] : m === 'catch' ? [Hd[0] + 16, Hd[1] + 27] : R;
-  const ang = m === 'pick' ? PI / 2 + 0.2 : m === 'pinch' ? 1.6 : m === 'catch' ? 0.7 : 1.1;
+  const T = m === 'pick' ? [Hd[0] + 13 + 1.0 * sin(t * 13), Hd[1] + 18 + 1.2 * sin(t * 17)] : m === 'pinch' ? [Hd[0] + 15, Hd[1] + 15 + 0.8 * sin(t * 4)] : m === 'catch' ? [Hd[0] + 25, Hd[1] + 31] : R;
+  const ang = m === 'pick' ? PI / 2 + 0.2 : m === 'pinch' ? 1.6 : m === 'catch' ? 1.3 : 1.1;
   reach(P, 'F', [lerp(R[0], T[0], up) + 22 * arc, lerp(R[1], T[1], up)], lerp(1.1, ang, up)); P.hF = up > 0.5 ? (m === 'pick' ? 'point' : m === 'pinch' ? 'fist' : m === 'catch' ? 'palm' : 'open') : 'open';
   reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2); P.ex = t > (o.shockAt ?? 99) ? 'shocked' : o.ex || (m === 'pick' ? 'focus' : 'worried'); P.mouth = t > (o.shockAt ?? 99) ? 0.45 : 0.06; return P; };
 // desk240 {at}: at the desk he bows his head over his worksheet, both hands flat on the desk; at `at` the eyes go wide
@@ -88,7 +88,7 @@ export default function spec() {
     people: [{ ...X.who('me', p7, [[c6, 'nose240', o7]], { clipBelow: 2240 + 30 }), yaw: YW }], fore: [layer(CB, 'mid')] });
   X.tops(c6, c7, [dripAt(p7, 'nose240', o7, c6, YW, (t) => ss((t - w(4, 'blood')) / 0.5))]);
   // ---------- V8 "dripping onto his paper.": class_a, bowed over his worksheet; red drops fall and land on it ----------
-  const p8 = X.place(CA, desk(CA), 'hero', 'desk240', {}, 0.25, 1), WX = p8.hx + 0.35 * p8.r, WY = clipA + 0.7 * p8.r, WW = 2.6 * p8.r, z8 = 1080 / (1.35 * WW), cy8 = WY - 0.75 * WW, top8 = cy8 - 960 / z8;
+  const p8 = X.place(CA, desk(CA), 'hero', 'desk240', {}, 0.25, 1), WX = p8.hx + 0.35 * p8.r, WY = clipA + 0.7 * p8.r, WW = 2.6 * p8.r, z8 = 1080 / (1.35 * WW), cy8 = WY - 0.55 * WW, top8 = cy8 - 960 / z8;
   const DT = [w(4, 'dripping') + 0.05, w(4, 'onto') - 0.05, w(4, 'his') + 0.05, w(4, 'paper') + 0.05, w(4, 'paper') + 0.4, w(4, 'paper') + 0.75], DX = [0.18, 0.26, 0.1, 0.3, 0.05, 0.22];
   X.whip(c7, { dx: 150 });
   X.shot(CA, c7, c8, { label: '8 insert: drops land on his math worksheet', so: { pov: true }, cam: X.KC(c7, [[c7, WX, cy8, z8 * 0.97], [c8, WX, cy8 + 0.05 * WW, z8 * 1.06]]),
@@ -145,18 +145,18 @@ export default function spec() {
   X.whip(c16, { dx: -150 });
   X.shot(CP, c16, tGag, { label: '17 gauze stuffed up his nose (car profile)', cam: X.KC(c16, [[c16, p17.hx + 0.9 * p17.r * p17.f, p17.hy + 1.4 * p17.r, z17 * 0.97], [tGag, p17.hx + 0.85 * p17.r * p17.f, p17.hy + 1.35 * p17.r, z17 * 1.06]]),
     people: [{ ...X.who('me', p17, [[c16 - 1, 'nose240', q17.o]]), yaw: YW }], fore: [layer(CP, 'console')] });
-  X.tops(c16, tGag, [(g, tl, v, t) => { const N = NOSE(p17, 'nose240', q17.o, c16 - 1, YW)(t); B.gauzePlug(g, N[0], N[1], p17.f, p17.r / 85); }]);
+  X.tops(c16, tGag, [(g, tl, v, t) => { const N = NOSE(p17, 'nose240', q17.o, c16 - 1, YW)(t); B.gauzePlug(g, N[0], N[1], p17.f, p17.r / 50); }]);
   // ---------- V18 THE GAG (hard cut, music stops): picture day: the mottled blue backdrop, the stool, the PICTURE DAY banner; a forced grin + the gauze; FLASH ----------
   const oG = { flashAt: tPic - tGag + 0.1 }, qG = seated(KA, 'patHip', 'hero', 'grin240', oG, 1), pG = qG.p, zG = X.headZ(pG, 360), hipG = X.jointAt(pG, 'grin240', 0, oG, 'H')[1];
   X.shot(KA, tGag, END, { label: '18 gag: school picture day with gauze', so: { picday: 1 }, cam: X.KC(tGag, [[tGag, pG.hx, pG.hy + 1.6 * pG.r, zG * 0.95], [END, pG.hx, pG.hy + 1.5 * pG.r, zG * 1.03]]),
     people: [{ ...X.who('me', pG, [[tGag, 'grin240', oG]]), yaw: 0.35 }], fore: [(g, tl, v, t) => B.flash(g, pG.hx - 3 * pG.r, pG.hy - 1.5 * pG.r, 6 * pG.r, t > tPic + 0.1 ? 1 - ss((t - tPic - 0.1) / 0.45) : 0)] });
-  X.tops(tGag, END, [(g, tl, v, t) => { const N = NOSE(pG, 'grin240', oG, tGag, 0.35)(t); B.gauzePlug(g, N[0], N[1], pG.f, pG.r / 85); }]);
+  X.tops(tGag, END, [(g, tl, v, t) => { const N = NOSE(pG, 'grin240', oG, tGag, 0.35)(t); B.gauzePlug(g, N[0], N[1], pG.f, pG.r / 55); }]);
   // ---------- plates: seats, the clinic clock, the picture-day set ----------
   regPlate(KA, (g, tl, v, so, t) => { (SE[KA] || []).forEach((f) => f()); if (so.picday) B.picDay(g, pG.hx, pG.hy, pG.r, hipG, t); });
   regPlate(KW, (g, tl, v, so, t) => { (SE[KW] || []).forEach((f) => f()); if (so.clk) clockHands(g, CKW, RcW, 10 * 60 + 30 * ss((t - so.clk[0]) / (so.clk[1] - so.clk[0]))); });
   for (const a of ANG) if (a !== KA && a !== KW) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
-  const lowCap = (t) => (t >= c2 && t < c3) || (t >= c4 && t < c5) || (t >= c9 && t < c10) || (t >= c13 && t < c14);
+  const lowCap = (t) => (t >= c7 && t < c8) || (t >= c2 && t < c3) || (t >= c4 && t < c5) || (t >= c9 && t < c10) || (t >= c13 && t < c14);
   X.caps({ em: ['picked', 'nose', 'bleeding', 'winter', 'dry', 'picking', 'nail', 'vessels', 'math', 'blood', 'paper', 'pinches', 'tissue', 'thirty', 'pouring', 'ER', 'burn', 'gauze', 'picture'], yAt: (t) => (lowCap(t) ? 1700 : 1400) });
   X.sf(c1 - 0.1, 'whoosh', -11); X.sf(c3 - 0.1, 'whoosh', -12); X.sf(w(3, 'vessels') + 0.05, 'crack', -16);
   X.sf(c7 + 0.45, 'tick', -16); X.sf(c7 + 0.75, 'tick', -16); X.sf(c9 - 0.1, 'whoosh', -12);

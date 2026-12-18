@@ -80,7 +80,7 @@ export function winterBoard(g, u, o = {}) { const push = 1 + 0.06 * ss(u / 2.2),
   g.fillStyle = '#F8F6EE'; g.beginPath(); g.arc(DX, DY, R, 0, 7); g.fill(); g.stroke();
   const arc = (a0, a1, col) => { g.strokeStyle = col; g.lineWidth = 46; g.beginPath(); g.arc(DX, DY, R - 50, a0, a1); g.stroke(); };
   arc(PI * 0.8, PI * 1.25, '#E8323C'); arc(PI * 1.25, PI * 1.75, '#5AC85A'); arc(PI * 1.75, PI * 2.2, '#3F8FE0');
-  g.fillStyle = '#E8323C'; fitText(g, 'DRY', DX - 110, DY + 75, 150, 80); g.fillStyle = '#2F7FD8'; fitText(g, 'WET', DX + 110, DY + 75, 150, 80);
+  g.fillStyle = '#E8323C'; fitText(g, 'DRY', DX - 105, DY + 120, 160, 90); g.fillStyle = '#2F7FD8'; fitText(g, 'WET', DX + 105, DY + 120, 160, 90);
   const na = lerp(PI * 1.5, PI * 0.95, dry) + 0.04 * sin(u * 9) * dry; g.strokeStyle = INK; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.moveTo(DX, DY); g.lineTo(DX + cos(na) * (R - 40), DY + sin(na) * (R - 40)); g.stroke();
   g.fillStyle = INK; g.beginPath(); g.arc(DX, DY, 26, 0, 7); g.fill();
   if (dry > 0.6) glow(g, DX - 130, DY - 100, 200, 'rgba(255,60,60,0.8)', 0.35 * (dry - 0.6) / 0.4 * (0.7 + 0.3 * sin(u * 10)));
