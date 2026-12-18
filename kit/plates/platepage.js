@@ -46,6 +46,17 @@ try {
       const ppm = {}; for (const [k, p] of Object.entries(A.points || {})) { const a = project(p), b = project([p[0], p[1] + 1, p[2]]); ppm[k] = +Math.hypot(a[0] - b[0], a[1] - b[1]).toFixed(1); }
       return { layers, meta: { w: FW, h: FH, px: PX, layers: ["back", ...ORD], cam: A.cam, focus: A.focus || null, points: pts, ppm, quads, notes: A.notes || '' } };
     };
+    // U1 12-17 ORBIT: the same scene from N cameras on an arc around a vertical axis through def.pivot (the whole camera rig rotates rigidly, so any point
+    // on that axis, e.g. the subject's head + feet, projects to the SAME plate pixel in every frame). One scene build, beauty pass only (no cut-out layers).
+    window.renderOrbit = async (def) => { setGhost(new Set()); const P0 = [...A.cam.pos], L0 = [...A.cam.look], pv = def.pivot, frames = [], fpts = [], t0 = performance.now();
+      const rot = (p, a) => { const dx = p[0] - pv[0], dz = p[2] - pv[2]; return [pv[0] + dx * Math.cos(a) + dz * Math.sin(a), p[1], pv[2] - dx * Math.sin(a) + dz * Math.cos(a)]; };
+      for (let k = 0; k < def.n; k++) { const a = (def.deg[0] + (def.deg[1] - def.deg[0]) * k / (def.n - 1)) * Math.PI / 180;
+        cam.position.set(...rot(P0, a)); cam.lookAt(...rot(L0, a)); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
+        OL.prepass(); st.composer.render(); frames.push(cv.toDataURL('image/jpeg', def.q || 0.9));
+        const pts = {}; for (const [kk, p] of Object.entries({ ...(A.points || {}), orbHead: pv, orbFeet: [pv[0], 0, pv[2]], ...(def.points || {}) })) pts[kk] = project(p); fpts.push(pts); }
+      cam.position.set(...P0); cam.lookAt(...L0); cam.updateMatrixWorld();
+      const pts = fpts[0], ppm = {}; for (const [k, p] of Object.entries({ ...(A.points || {}), orbHead: pv, orbFeet: [pv[0], 0, pv[2]], ...(def.points || {}) })) { const a = project(p), b = project([p[0], p[1] + 1, p[2]]); ppm[k] = +Math.hypot(a[0] - b[0], a[1] - b[1]).toFixed(1); }
+      return { frames, meta: { w: FW, h: FH, px: PX, ext: 'jpg', layers: ['back'], cam: A.cam, focus: A.focus || null, points: pts, ppm, quads: {}, orbit: { pivot: pv, deg: def.deg, n: def.n, sec: +((performance.now() - t0) / 1000).toFixed(1), drift: fpts.map((q) => [q.orbHead[0], q.orbHead[1]]) }, notes: 'ORBIT of ' + q.get('angle') + ' (U1): ' + (def.notes || '') } }; };
   }
   window.READY = true;
 } catch (e) { window.BOOT_ERROR = String(e && e.stack || e); }

@@ -17,12 +17,19 @@ try {
   const mod = await import('/kit/wide/' + q.get('spec') + '.js?v=' + Date.now());
   const sp = mod.default(); window.SOUND = sp.sound || null; window.EXEMPT = sp.exempt || null; const film = makeFilm(sp);
   const c = document.getElementById('c'), g = c.getContext('2d');
+  // U1 12-17 CLIP CHECK: every text drawn on the frame logs its screen box (log.tx = [x0, y0, x1, y1, text, alpha, box?]); a fitText() box (short.js) rides along
+  let TXL = null; for (const fn of ['fillText', 'strokeText']) { const o = g[fn].bind(g); g[fn] = function (txt, x, y, mw) { if (TXL && this.globalAlpha > 0.35) { try { const m = this.measureText(String(txt)), k = mw && m.width > mw ? mw / m.width : 1, T = this.getTransform();
+      const L = x - m.actualBoundingBoxLeft * k, R = x + m.actualBoundingBoxRight * k, U = y - m.actualBoundingBoxAscent, D = y + m.actualBoundingBoxDescent, P = [[L, U], [R, U], [R, D], [L, D]].map(([a, b]) => [T.a * a + T.c * b + T.e, T.b * a + T.d * b + T.f]);
+      const e = [Math.round(Math.min(...P.map((q) => q[0]))), Math.round(Math.min(...P.map((q) => q[1]))), Math.round(Math.max(...P.map((q) => q[0]))), Math.round(Math.max(...P.map((q) => q[1]))), String(txt).slice(0, 16), +this.globalAlpha.toFixed(2)];
+      if (globalThis.__TXBOX) { e.push(globalThis.__TXBOX); globalThis.__TXBOX = null; }
+      if (!TXL.some((q) => q[4] === e[4] && Math.abs(q[0] - e[0]) < 6 && Math.abs(q[1] - e[1]) < 6)) TXL.push(e); } catch (er) { /* never break a render for a log */ } }
+    return mw == null ? o(txt, x, y) : o(txt, x, y, mw); }; }
   await document.fonts.load('900 30px "Arial Black", Arial');
   window.FPS = +(q.get('fps') || 30); window.TOTAL_FRAMES = Math.round(film.dur * window.FPS); window.DUR = film.dur; window.BEATS = film.beats;
   window.SCENES = film.scenes.map((s) => ({ set: s.set, t0: s.t0, t1: s.t1, trans: s.trans || 'cut', n0: s.n0, n1: s.n1 }));
   const BUF = new OffscreenCanvas(W, H), bg = BUF.getContext('2d');
   window.renderAt = (t) => { g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none';
-    const log = { fails: [], acts: [], heads: [], gb: [], gx: [], hud: [], bodies: [], tf: [], lo: [], fh: [], cab: [], tagb: [], sit: [] };
+    const log = { fails: [], acts: [], heads: [], gb: [], gx: [], hud: [], bodies: [], tf: [], lo: [], fh: [], cab: [], tagb: [], sit: [] }; TXL = log.tx = [];
     const fx = (sp.fx && sp.fx(t)) || {}, roll = fx.roll || 0, sh = fx.shake || [0, 0];
     if (roll || sh[0] || sh[1]) { const k = 1 + Math.abs(Math.sin(roll)) * 1.8; g.translate(W / 2 + sh[0], H / 2 + sh[1]); g.rotate(roll); g.scale(k, k); g.translate(-W / 2, -H / 2); }
     film.frame(g, t, log); g.setTransform(1, 0, 0, 1, 0, 0);
@@ -30,7 +37,7 @@ try {
       bg.setTransform(1, 0, 0, 1, 0, 0); bg.globalAlpha = 1; bg.clearRect(0, 0, W, H); bg.drawImage(c, 0, 0);
       for (let i = 1; i <= sm.n; i++) { const k = i / sm.n; g.save(); g.globalAlpha = 0.42 * (1 - k * 0.7); if (sm.zoom) { const z = 1 + sm.zoom * k; g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); } g.drawImage(BUF, -(sm.dx || 0) * k, -(sm.dy || 0) * k); g.restore(); } }
     if (sp.post) sp.post(g, t, log);
-    return log; };
+    TXL = null; return log; };
   window.renderFrame = (i) => window.renderAt(i / window.FPS);
   window.READY = true;
 } catch (e) { window.BOOT_ERROR = String(e && e.stack || e); }

@@ -47,7 +47,21 @@ export async function S0(stub, angles) {
     const f = plate ? (tA) => clampC(f0(tA)) : f0; CAMS.push({ t0, f }); return (tl2) => f(t0 + tl2); };
   X.camNow = (t) => { let c = CAMS[0]; for (const q of CAMS) if (t >= q.t0 && (c.t0 > t || q.t0 >= c.t0)) c = q; return c.f(t); };   // the latest camera that has started (order-free)
   X.scr = (t, p) => { const c = X.camNow(t); return [(p[0] - c.x) * c.z + 540, (p[1] - c.y) * c.z + 960, c.z]; };
-  X.headZ = (p, px = 380) => px / (2 * p.r);                       // head width on screen = 2 r z
+  X.headZ = (p, px = 380) => px / (2 * p.r);
+  // ---------- U1 12-17: the 3D ray through the view's centre (same-view check) + ORBIT shots (a plate sequence that travels around the subject) ----------
+  const ORB = [];
+  X.rayOf = (ang, x, y, deg = 0) => { const m = PL[ang] && PL[ang].meta; if (!m || !m.cam) return null; const c = m.cam, o = m.orbit, rot = (p) => { if (!o || !deg) return p; const a = deg * PI / 180, dx = p[0] - o.pivot[0], dz = p[2] - o.pivot[2]; return [o.pivot[0] + dx * cos(a) + dz * sin(a), p[1], o.pivot[2] - dx * sin(a) + dz * cos(a)]; };
+    const P0 = rot(c.pos), L = rot(c.look), nz = (v) => { const l = hypot(...v); return v.map((q) => q / l); }, cr = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+    const f = nz([L[0] - P0[0], L[1] - P0[1], L[2] - P0[2]]), r = nz(cr(f, [0, 1, 0])), u = cr(r, f), th = tan((c.fov || 40) * PI / 360), sx = (x / PW * 2 - 1) * th * (PW / PH), sy = (1 - y / PH * 2) * th;
+    const d = nz([f[0] + r[0] * sx + u[0] * sy, f[1] + r[1] * sx + u[1] * sy, f[2] + r[2] * sx + u[2] * sy]); return [...d.map((q) => +q.toFixed(4)), ...P0.map((q) => +q.toFixed(3))]; };
+  // X.orbit(ang, t0, t1, o): an orbit plate (kit/lib/orbits.json, rendered by plates.yml -f orbits=<name>) travels from deg0 to deg1 over the shot (o.u = (u) => eased 0-1).
+  //   Returns { so, yawAt }: put `so` in the X.shot options and `yawAt` on the person standing / sitting ON the pivot (X.place(ang, 'orbHead' | 'orbFeet' ...)):
+  //   the pivot projects to the same plate pixel in every frame, so that person tracks the floor spot exactly; his face turns with the camera (yaw).
+  X.orbit = (ang, t0, t1, o = {}) => { const ease = o.u || ss, uf = (tl) => ease(cl(tl / (t1 - t0))), m = PL[ang].meta.orbit; ORB.push({ ang, t0, t1, uf, m });
+    const degAt = (tl) => lerp(m.deg[0], m.deg[1], uf(tl)), f = o.f ?? 1, y0 = o.yaw0 ?? 0.15, k = o.yawK ?? 0.9;
+    return { so: { orb: uf }, degAt, yawAt: (tl) => cl((y0 - f * k * degAt(tl) / 45 + 1) / 2) * 2 - 1 }; };
+  const orbDeg = (ang, t) => { for (const q of ORB) if (q.ang === ang && t >= q.t0 && t < q.t1) return lerp(q.m.deg[0], q.m.deg[1], q.uf(t - q.t0)); return 0; };
+                       // head width on screen = 2 r z
   X.matchZ = (pA, zA, pB) => pA.r * zA / pB.r;                      // a match cut: the same head size after the cut
   // ---------- scenes ----------
   X.shot = (ang, t0, t1, o) => { X.S.push(SC(ang, t0, t1, () => ({ people: o.people || [], so: { part: o.label, ...(o.so || {}) }, fore: o.fore || [], beats: [[t0, t1, o.cam, o.label || ang]] }))); };
@@ -89,11 +103,38 @@ export async function S0(stub, angles) {
   const drawTops = (g, t) => { for (const [t0, t1, fns] of TOPS) { if (t < t0 || t >= t1) continue; const c = X.camNow(t); g.save(); g.beginPath(); g.rect(0, 0, 1080, 1920);
     for (const q of X.portals) if (t >= q.t0 && t < q.t1) { const u = (t - q.t0) / (q.t1 - q.t0), k = q.open !== false ? ss(u) : 1 - ss(u), [x, y] = q.at(t), r = 30 + 2300 * k * k + 20; g.moveTo(x + r, y); g.arc(x, y, r, 0, 2 * PI, true); }
     g.clip('evenodd'); g.translate(540, 960); g.scale(c.z, c.z); g.translate(-c.x, -c.y); for (const f of fns) f(g, null, null, t); g.restore(); } };
-  X.done = (o = {}) => { const post = (g, t, log) => { drawPortals(g, t, log); logKeys(t, log); if (TOPS.length) drawTops(g, t); for (const f of X.over) f(g, t, log); if (CB) CB(g, max(t, 0.2), log); };
-    return { dur: X.dur, scenes: X.S, lines: [], fx, post, sound: { duration: X.dur, sfx: X.sfx, music: o.music || { t0: 0, t1: X.dur, gainRel: -18 }, beds: o.beds || [], masks: maskList() },
+  X.done = (o = {}) => { const post = (g, t, log) => { if (log && log.cam && log.scene && log.scene !== 'board') log.cv = X.rayOf(log.scene, log.cam[0], log.cam[1], orbDeg(log.scene, t)); drawPortals(g, t, log); logKeys(t, log); if (TOPS.length) drawTops(g, t); for (const f of X.over) f(g, t, log); if (CB) CB(g, max(t, 0.2), log); };
+    const SND = govern(X, o), mus = { t0: 0, t1: X.dur, ...(o.music || {}) }; if (mus.v !== 1) Object.assign(mus, { v: 2, gainRel: o.music && o.music.gainRel2 != null ? o.music.gainRel2 : -24, seed: [...T.folder || stub].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) });
+    return { dur: X.dur, scenes: X.S, lines: [], fx, post, sound: { duration: X.dur, sfx: SND.keep, dropped: SND.drop, gov: SND.info, music: mus, beds: o.beds || [], masks: maskList() },
       exempt: X.S.filter((s) => s.set === 'board' || s.so.pov).flatMap((s) => s.beats.map((b) => b.n)) }; };   // so.pov (builder 10): a POV shot with drawn hands (carPovHands) holds > 3 s without a rig person (EMPTY FRAME / SUBJECT SIZE off for it)
   return X;
 }
+
+// ---------- U1 12-17 SOUND RULES (creator 12-17), applied to every spec in X.done (no spec has to remember them):
+//   whooshes: at most 1 per 3 transitions (floor, min 1), only on the biggest moves (place change + whip-zoom > whip > cut), >= 1.5 s apart;
+//   nothing in the "Here's why / Here's what happened" window (its first word - 0.25 s .. + 1.3 s); never stacked: an SFX within 0.12 s of a louder one is dropped.
+//   o.keepSfx = [indexes] forces one through (logged). The result + every drop is written to sound.json (tools/sound_lint.py gates it).
+export function govern(X, o = {}) { const T = X.T, sc = X.S.map((q) => q).sort((a, b) => a.t0 - b.t0), cuts = sc.slice(1).map((q, i) => ({ t: q.t0, place: (sc[i].set.replace(/_[a-z]+$/, '') !== q.set.replace(/_[a-z]+$/, '')) || q.set === 'board' || sc[i].set === 'board' }));
+  const here = []; for (const L of T.lines) for (const w of L.words || []) if (/^here'?s$/i.test(String(w[0]).replace(/[^a-z']/gi, ''))) here.push(w[1]);
+  const drop = [], keep = [], force = new Set(o.keepSfx || []), wz = (t) => X.whips.find((q) => abs(q.t - t) < 0.2);
+  const ev = X.sfx.map((e, i) => ({ ...e, i }));
+  for (const e of ev) if (!force.has(e.i) && here.some((h) => e.t >= h - 0.25 && e.t <= h + 1.3)) { drop.push({ ...e, why: 'heres-window' }); e.gone = 1; }
+  const wh = ev.filter((e) => !e.gone && e.name === 'whoosh'), budget = max(1, floor(cuts.length / 3));
+  const score = (e) => { const c = cuts.find((q) => abs(q.t - e.t) < 0.25), w = wz(e.t); return (c ? 2 : 0) + (c && c.place ? 2 : 0) + (w && w.zoom ? 2 : w ? 1 : 0) + e.gain / 100; };
+  const kept = []; for (const e of [...wh].sort((a, b) => score(b) - score(a))) { if (force.has(e.i) || (kept.length < budget && kept.every((k) => abs(k.t - e.t) >= 1.5))) kept.push(e); else { drop.push({ ...e, why: 'whoosh-budget' }); e.gone = 1; } }
+  const live = ev.filter((e) => !e.gone).sort((a, b) => b.gain - a.gain);
+  for (const e of live) { if (force.has(e.i)) { keep.push(e); continue; } if (keep.some((k) => abs(k.t - e.t) < 0.12)) drop.push({ ...e, why: 'stacked' }); else keep.push(e); }
+  keep.sort((a, b) => a.t - b.t);
+  return { keep: keep.map(({ t, name, gain }) => ({ t, name, gain })), drop: drop.map(({ t, name, gain, why }) => ({ t, name, gain, why })), info: { transitions: cuts.length, whooshBudget: budget, whooshes: keep.filter((e) => e.name === 'whoosh').length, heres: here } }; }
+// fitText(g, txt, x, y, w, h, o): text that FITS its container by construction (a sign, a timer, a badge, a board label): the font shrinks until the text
+//   is inside the w x h box centred on x, y (current transform); the box is logged with the text so tools/clip_check.py can prove it. o.font (default
+//   '900 {px}px "Arial Black", Arial'), o.px (start size, default h * 0.8), o.col, o.stroke [col, width], o.align ('center'|'left'), o.base ('middle').
+export function fitText(g, txt, x, y, w, h, o = {}) { const s = String(txt), font = (px) => (o.font || '900 {px}px "Arial Black", Arial').replace('{px}', px.toFixed(1)); let px = o.px || h * 0.8;
+  g.save(); g.textAlign = o.align || 'center'; g.textBaseline = o.base || 'middle'; for (let i = 0; i < 30; i++) { g.font = font(px); const m = g.measureText(s), tw = m.actualBoundingBoxLeft + m.actualBoundingBoxRight, th = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent; if (tw <= w * 0.92 && th <= h * 0.92) break; px *= 0.93; }
+  const T = g.getTransform(), x0 = (o.align || 'center') === 'left' ? x : x - w / 2, P = [[x0, y - h / 2], [x0 + w, y - h / 2], [x0 + w, y + h / 2], [x0, y + h / 2]].map(([a, b]) => [T.a * a + T.c * b + T.e, T.b * a + T.d * b + T.f]);
+  const box = [min(...P.map((q) => q[0])), min(...P.map((q) => q[1])), max(...P.map((q) => q[0])), max(...P.map((q) => q[1]))].map(Math.round);
+  if (o.stroke) { g.lineJoin = 'round'; g.lineWidth = o.stroke[1]; g.strokeStyle = o.stroke[0]; globalThis.__TXBOX = box; g.strokeText(s, x, y); }
+  g.fillStyle = o.col || '#FFFFFF'; globalThis.__TXBOX = box; g.fillText(s, x, y); globalThis.__TXBOX = null; g.restore(); return px; }
 
 // ---------- set-dressing helpers (2D, drawn in plate world px) ----------
 export function clockFace(g, c, r) { contact(g, c[0] + r * 0.12, c[1] + r * 0.16, r * 1.25, r * 1.25, 0.5); g.save(); g.fillStyle = '#22262E'; g.beginPath(); g.arc(c[0], c[1], r * 1.1, 0, 7); g.fill(); const fg2 = g.createRadialGradient(c[0] - r * 0.3, c[1] - r * 0.35, r * 0.1, c[0], c[1], r * 1.05); fg2.addColorStop(0, '#FFFFFF'); fg2.addColorStop(1, '#D6D2C6'); g.fillStyle = fg2;

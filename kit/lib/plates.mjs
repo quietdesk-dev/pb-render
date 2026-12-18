@@ -27,6 +27,15 @@ try {
     const be = await pg.evaluate('window.BOOT_ERROR'); if (be) throw new Error(be); list = await pg.evaluate('window.ANGLES'); await pg.close(); }
   if (args.list) { console.log('ANGLES ' + list.join(',')); }
   else {
+    if (args.orbits) {   // U1 12-17: orbit plate sequences from kit/lib/orbits.json (name -> { base, pivot, deg, n, px, q, points, notes })
+      const ORBS = JSON.parse(fs.readFileSync(path.join(LIB, 'orbits.json'), 'utf8'));
+      for (const name of String(args.orbits).split(',')) { const def = ORBS[name]; if (!def) throw new Error('no orbit ' + name); const t1 = Date.now(), pg = await browser.newPage({ viewport: { width: 400, height: 400 } }); pg.on('pageerror', (e) => console.log('[pageerror]', e.message));
+        await pg.goto(`http://localhost:${PORT}/plates/plates.html?sets=${SETS}&angle=${def.base}&px=${def.px || PX}`); await pg.waitForFunction('window.READY || window.BOOT_ERROR', null, { timeout: 300000 }); const be = await pg.evaluate('window.BOOT_ERROR'); if (be) throw new Error(be);
+        const r = await pg.evaluate((d) => window.renderOrbit(d), def); const dir = path.join(OUT, name); fs.mkdirSync(dir, { recursive: true });
+        r.frames.forEach((v, i) => fs.writeFileSync(path.join(dir, `o${String(i).padStart(2, '0')}.jpg`), Buffer.from(v.split(',')[1], 'base64'))); fs.copyFileSync(path.join(dir, 'o00.jpg'), path.join(dir, 'back.jpg'));
+        fs.writeFileSync(path.join(dir, 'meta.json'), JSON.stringify(r.meta, null, 1)); console.log(`ORBIT ${name}: ${r.frames.length} frames in ${((Date.now() - t1) / 1000).toFixed(1)} s (in-page ${r.meta.orbit.sec} s) -> ${dir}`); await pg.close(); }
+      console.log(`DONE orbits in ${((Date.now() - T0) / 1000).toFixed(0)} s`);
+    } else {
     const only = args.only ? String(args.only).split(',') : list;
     for (const ang of only) {
       if (!list.includes(ang)) throw new Error('no angle ' + ang + ' (have ' + list.join(', ') + ')');
@@ -41,6 +50,7 @@ try {
       await pg.close();
     }
     console.log(`DONE ${only.length} plate(s) in ${((Date.now() - T0) / 1000).toFixed(0)} s`);
+    }
   }
 } catch (e) { console.log('PLATES FAILED', e.message); process.exitCode = 1; }
 finally { await browser.close(); server.close(); }

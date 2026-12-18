@@ -10,7 +10,9 @@ export const PL = {}, PW = 1620, PH = 2880;
 const img = (src) => new Promise((res, rej) => { const im = new Image(); im.onload = () => im.decode().then(() => res(im), () => res(im)); im.onerror = () => rej(new Error('missing plate ' + src)); im.src = src; });
 export async function loadPlates(names) {
   for (const n of names) { const meta = await (await fetch(`/platesout/${n}/meta.json?v=${Date.now()}`)).json(), I = {};
-    for (const L of meta.layers || ['back']) I[L] = await img(`/platesout/${n}/${L}.png`); PL[n] = { meta, img: I }; }
+    for (const L of meta.layers || ['back']) I[L] = await img(`/platesout/${n}/${L}.${meta.ext || 'png'}`);
+    if (meta.orbit) I.orbit = await Promise.all([...Array(meta.orbit.n).keys()].map((i) => img(`/platesout/${n}/o${String(i).padStart(2, '0')}.jpg`)));   // U1 12-17 orbit frames
+    PL[n] = { meta, img: I }; }
 }
 export const pt = (n, k) => { const p = PL[n].meta.points[k]; if (!p) throw new Error(`no point ${k} in ${n}`); return [p[0], p[1]]; };
 export const ppm = (n, k) => PL[n].meta.ppm[k];
@@ -22,7 +24,8 @@ const GL = {}; const glowSprite = (col) => GL[col] || (GL[col] = (() => { const 
 export function glow(g, x, y, r, col, a = 1) { g.save(); g.globalAlpha *= a; g.globalCompositeOperation = 'lighter'; g.drawImage(glowSprite(col), x - r, y - r, r * 2, r * 2); g.restore(); }
 export function regPlate(name, live) {
   WSETS[name] = { floor: 2600, bounds: [0, PW, PH, 0], anchors: { mid: [PW / 2, PH / 2, 200] },
-    draw: (g, tl, view, so, t) => { g.drawImage(PL[name].img.back, 0, 0, PW, PH); if (so.under) so.under(g, tl, view, t); if (live) live(g, tl, view, so, t); } };
+    draw: (g, tl, view, so, t) => { const I = PL[name].img; if (I.orbit && so.orb) { const n = I.orbit.length, f = Math.max(0, Math.min(1, so.orb(tl))) * (n - 1), i = Math.min(n - 2, Math.floor(f)), k = f - i;   // U1 orbit: crossfade the 2 nearest frames
+        g.drawImage(I.orbit[i], 0, 0, PW, PH); if (k > 0.002) { g.save(); g.globalAlpha = k; g.drawImage(I.orbit[i + 1], 0, 0, PW, PH); g.restore(); } } else g.drawImage(I.back, 0, 0, PW, PH); if (so.under) so.under(g, tl, view, t); if (live) live(g, tl, view, so, t); } };
 }
 // the parallax transform: a layer at depth d sees the camera at c0 + (c - c0) d and zoom z0 (z / z0)^d (d = 1: exactly the people's camera)
 export const C0 = { x: PW / 2, y: PH / 2, z: 1080 / PW };

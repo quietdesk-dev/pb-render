@@ -6,7 +6,7 @@
 // Checks per frame (log): hand + eyes (checkPose), SCALE (real size), MIDAIR (feet off the floor outside a jump), FACE (a graphic over a
 // face; the runner fails it at more than 0.5 s), plus the frame-0 check. Mouths flap on the words of the person's own lines (spec.lines).
 import { clamp, lerp, E } from '../engine.js';
-import { drawPerson, poseAt, joints, checkPose, SC, PX, U_IN, SCALE, CAST, W2 } from './people.js';
+import { drawPerson, poseAt, joints, checkPose, SC, PX, U_IN, SCALE, CAST, W2, armS } from './people.js';
 import { scaleVerdict } from '../sizes.js';
 import { WSETS, FLOOR, IN as IN0 } from './wsets.js';
 import { KEYS } from './p11sets.js';
@@ -134,6 +134,10 @@ export function makeFilm(spec) {
         const seated = Math.abs(hy - a.y) < 12 * IN0 || (globalThis.SEATS || []).some(([x0, x1, y]) => hx > x0 - 30 && hx < x1 + 30 && Math.abs(y - hy) < 16 * IN0); if (!seated) { P.back.push((g) => W2.chair(g, 4)); P.chair = 1; } }
       // a.clipBelow (world y): nothing drawn below it (the legs of someone sitting in a car stay inside the body)
       if (a.clipBelow != null) { g.save(); g.beginPath(); g.rect(-1e6, -1e6, 2e6, 1e6 + a.clipBelow); g.clip(); drawPerson(g, a, tl, { P }); g.restore(); } else drawPerson(g, a, tl, { P });
+      // U1 12-17 FACE ZONE (geometry, any look): each drawn person's head (drawn radius) + both arms as screen polylines, in draw order -> tools/face_intrude.py
+      if (log && !a.extra && !half) { const s1 = SC(a), C1 = CAST[a.who] || {}, hk = C1.look === 'real' ? (C1.hk || 0.86) : 1, X1 = (q) => Math.round((P.x + q[0] * s1 * P.f - cam.x) * cam.z + W / 2), Y1 = (q) => Math.round((a.y + q[1] * s1 - cam.y) * cam.z + H / 2), seq = (log.fz = log.fz || []).length;
+        log.fz.push([a.id || a.who, seq, X1(J.Hd), Y1(J.Hd), Math.round(31 * s1 * cam.z * hk), a.front ? 1 : 0]);
+        for (const sd of ['B', 'F']) { const pts = [armS(J, P, C1, sd), J['E' + sd], J['W' + sd], J['C' + sd]]; (log.ar = log.ar || []).push([a.id || a.who, seq, sd, ...pts.flatMap((q) => [X1(q), Y1(q)]), +(5.3 * (C1.wide || 1) * s1 * cam.z).toFixed(1), +(6.5 * (C1.handK || 1.25) * s1 * cam.z).toFixed(1), P.hold && P.hold[sd] ? 1 : 0]); } }
       if (a.marks) for (const [m0, m1, kind] of a.marks) if (tl >= m0 && tl <= m1) drawMark(g, kind, tl - m0, m1 - tl, P, J, SC(a), a.y);
       { const s1 = SC(a); HD.push({ id: a.id || a.who, x: (P.x + J.Hd[0] * s1 * P.f - cam.x) * cam.z + W / 2 + half, y: (a.y + J.Hd[1] * s1 - cam.y) * cam.z + H / 2, r: 31 * s1 * cam.z }); }
       if (a.tag) { const q = typeof a.tag === 'function' ? a.tag(tl, t) : a.tag; if (q) { const [txt, col, to] = Array.isArray(q) ? q : [q, '#FFFFFF'], sc = SC(a), hx = P.x + J.Hd[0] * sc * P.f, hy = a.y + J.Hd[1] * sc - 58 * sc, px = Math.max(18, 30 * sc);   // p06: the number that floats over each head (it belongs to the head: it moves with it)
@@ -240,7 +244,7 @@ export function makeFilm(spec) {
     if (pv && trIn === 'blink' && tIn < BI) { g.fillStyle = `rgba(255,255,255,${Math.pow(1 - tIn / BI, 1.6).toFixed(3)})`; g.fillRect(0, 0, W, H); log.zt = 1; }
     if (pv && trIn === 'zt' && tIn < ZI) log.zt = 1;
     if (spec.overlay) spec.overlay(g, t, log, { sc, cam: camAt(sc, t) });
-    const b = sc.beats.find((q) => t >= q.t0 && t < q.t1) || sc.beats[sc.beats.length - 1]; log.beat = b.label || ''; log.scene = sc.set; log.shot = b.n;
+    const b = sc.beats.find((q) => t >= q.t0 && t < q.t1) || sc.beats[sc.beats.length - 1]; log.beat = b.label || ''; log.scene = sc.set; log.shot = b.n; { const c = camAt(sc, t); log.cam = [Math.round(c.x), Math.round(c.y), +c.z.toFixed(3)]; }   // U1 12-17: the view's 2D camera (same-view check)
     // DIAGRAM SHARE (creator 2026-11-18): a full-screen animated diagram scene says so with so.diagram (film.mjs: 15-20% target, FAIL < 10%)
     log.dg = sc.so && sc.so.diagram ? 1 : 0;
   }

@@ -12,6 +12,10 @@ on:
         description: "set file: lib = kit/lib/sets.js"
         required: false
         default: lib
+      orbits:
+        description: "U1: comma list of orbit names from kit/lib/orbits.json (renders those instead of angles)"
+        required: false
+        default: ""
       tag:
         description: "artifact tag"
         required: false
@@ -52,6 +56,7 @@ jobs:
           T0=$(date +%s)
           ARGS=(--sets "${{ inputs.sets }}" --px 1 --out out/plates)
           [ -n "${{ inputs.only }}" ] && ARGS+=(--only "${{ inputs.only }}")
+          [ -n "${{ inputs.orbits }}" ] && ARGS+=(--orbits "${{ inputs.orbits }}")
           node kit/lib/plates.mjs "${ARGS[@]}" 2>&1 | tee out.log
           echo "PLATES_SECONDS=$(( $(date +%s) - T0 ))" | tee -a out.log
           grep -q "^DONE" out.log || { echo "::error::plates failed"; exit 1; }

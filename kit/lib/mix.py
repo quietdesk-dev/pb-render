@@ -216,6 +216,42 @@ def music_bed(dur, t1):
     return out
 
 
+def music_bed2(dur, t1, seed=7):
+    """U1 12-17 (creator: 'a small background music' under the voice): a SOFT code-made bed, different per Short (the seed = the stub picks the key, tempo,
+    chord loop and arp pattern): a warm low-passed pad + a soft plucked arp + a gentle low pulse on beats 1 and 3. No clock ticks, no hats. Own work (numpy)."""
+    r = np.random.default_rng(seed); n = int(SR * dur); t = np.arange(n) / SR; out = np.zeros(n)
+    key = 2 ** (int(r.integers(-4, 4)) / 12); bpm = float(r.choice([84, 90, 96, 100, 104])); beat = 60 / bpm; bar = 4 * beat
+    loops = [[0, 8, 3, 10], [0, 5, 8, 7], [0, 10, 8, 7], [0, 3, 8, 10], [0, 8, 5, 7]]; prog = loops[int(r.integers(0, len(loops)))]
+    base = 220.0 * key; minor = [0, 3, 7]; major = [0, 4, 7]
+    chord = lambda k: [base * 2 ** ((prog[k % 4] + iv) / 12) for iv in (minor if prog[k % 4] in (0, 5) else major)]
+    bi = (t // bar).astype(int)
+    for v in range(3):
+        f = np.array([chord(k)[v] for k in range(4)])[bi % 4]; ph = 2 * np.pi * np.cumsum(f) / SR
+        out += (0.16 - 0.03 * v) * (np.sin(ph) + 0.2 * np.sin(2 * ph))
+    out = lp(lp(out, 60), 40) * (0.85 + 0.15 * np.sin(2 * np.pi * t / bar))
+    pat = r.permutation([0, 1, 2, 1, 2, 0, 2, 1])
+    for k in range(int(dur / (beat / 2))):
+        tk = k * beat / 2; s0 = int(SR * tk); m = int(SR * 0.35); tt = np.arange(m) / SR; f = chord(int(tk // bar))[pat[k % 8]] * 2
+        out[s0:s0 + m] += (0.07 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 9))[: max(0, n - s0)]
+    for k in range(int(dur / (2 * beat))):
+        s0 = int(SR * k * 2 * beat); m = int(SR * 0.25); tt = np.arange(m) / SR
+        out[s0:s0 + m] += (0.22 * np.sin(2 * np.pi * (55 * key) * tt * (1 + 0.6 * np.exp(-tt * 30))) * np.exp(-tt * 14))[: max(0, n - s0)]
+    out *= np.minimum(1, t / 0.6)
+    stop = int(SR * t1); fade = int(SR * 0.03)
+    out[stop:] = 0; out[max(0, stop - fade):stop] *= np.linspace(1, 0, min(fade, stop))
+    return out
+
+
+def duck(voice, mb, depth_db=-6.0):
+    """the bed dips under the voice (never the voice under the bed): a 20 ms attack / 300 ms release follower on the voice level."""
+    w = int(SR * 0.02); e = np.sqrt(np.convolve(voice ** 2, np.ones(w) / w, mode="same")); sp = voice[np.abs(voice) > 0.02]
+    ref = float(np.sqrt(np.mean(sp ** 2))) if len(sp) else 0.1; a = np.minimum(1.0, e / (0.5 * ref))
+    rel = np.exp(-1 / (SR * 0.3)); out = np.empty_like(a); y = 0.0
+    for i in range(0, len(a), 240):   # a 5 ms step follower (fast enough, cheap)
+        x = float(a[i:i + 240].max()); y = x if x > y else y * rel ** 240 + x * (1 - rel ** 240); out[i:i + 240] = y
+    return mb * 10 ** (depth_db * out / 20)
+
+
 def db(x):
     return 10 ** (x / 20)
 
@@ -249,10 +285,13 @@ def main():
         s = int(SR * t0); fx[s:s + len(x)] += x[: max(0, N - s)]
     mu = plan.get("music")
     if mu:   # the code-made bed: its RMS sits gainRel dB under the voice's speech RMS, from t0 to t1 (stops at the twist)
-        mb = music_bed(dur + 0.2, mu["t1"]); mb = mb[:N] if len(mb) >= N else np.pad(mb, (0, N - len(mb)))
+        mb = music_bed2(dur + 0.2, mu["t1"], int(mu.get("seed", 7))) if mu.get("v") == 2 else music_bed(dur + 0.2, mu["t1"]); mb = mb[:N] if len(mb) >= N else np.pad(mb, (0, N - len(mb)))
         sp = voice[np.abs(voice) > 0.02]; vr = float(np.sqrt(np.mean(sp ** 2))) if len(sp) else 0.1
         live = mb[int(SR * mu.get("t0", 0)):int(SR * mu["t1"])]; mr = float(np.sqrt(np.mean(live ** 2))) + 1e-9
         mb *= vr / mr * db(mu.get("gainRel", -6))
+        if mu.get("v") == 2:
+            mb = duck(voice, mb)
+            print(f"MUSIC v2 bed seed {mu.get('seed')}: ducked -6 dB under the voice; bed RMS {20 * np.log10(np.sqrt(np.mean(mb[int(SR * mu.get('t0', 0)):int(SR * mu['t1'])] ** 2)) + 1e-9) - 20 * np.log10(vr):.1f} dB vs the speech RMS")
         print(f"MUSIC code-made bed: {mu.get('gainRel', -6)} dB under the voice RMS, stops at {mu['t1']:.2f} s")
         fx = fx + mb
     mix = voice + fx

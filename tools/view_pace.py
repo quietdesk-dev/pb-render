@@ -216,11 +216,19 @@ def main():
             else:
                 cur['fr'].append(t)
         V.append(cur)
-    fails, warns = [], []
+    # U1 12-17: a move that turns >= 45 deg is a new view (~); consecutive views of one place + one subject < 45 deg apart = SAME VIEW FAIL (same_view.py)
+    import same_view as SV
+    sp = SV.splits(j, V)
+    if sp:
+        V = [w for n, v in enumerate(V) for w in ([{**v, 't1': sp[n], 'fr': [f for f in v['fr'] if f < sp[n]] or [v['t0']]}, {**v, 't0': sp[n], 'fr': [sp[n]], 'set': v['set'] + '~'}] if n in sp else [v])]
+    svf, svn = SV.check(j, V)
+    fails, warns = list(svf), []
+    if not any(f.get('cv') for f in j.get('frames') or []):
+        warns.append('SAME VIEW not judged (no cam log: pre-U1 render)')
     rows = []
     for n, v in enumerate(V):
         d = v['t1'] - v['t0']
-        fam = family(v['set'].rstrip('*').split('+')[0])
+        fam = family(v['set'].rstrip('*~').split('+')[0])
         st = v['fr']
         fl = [b - a for a, b in zip(st, st[1:] + [v['t1']])]
         note = ''
@@ -248,7 +256,7 @@ def main():
         rows.append((n + 1, v['t0'], v['t1'], d, v['set'], fam, fl, note or 'ok', v['label']))
     # place runs (boards break a run)
     runs = []
-    base = lambda v: family(v['set'].rstrip('*').split('+')[0])
+    base = lambda v: family(v['set'].rstrip('*~').split('+')[0])
     for v in V:
         f = base(v)
         if runs and runs[-1][0] == f and f != 'board':

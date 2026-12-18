@@ -443,6 +443,10 @@ export function checkPose(a, t, P, J) {
 
 // ---------- drawing ----------
 const EX = { neutral: [1, 0, 0], calm: [0.9, 0, 0.3], happy: [0.85, 0.1, 0.8], grin: [0.95, 0.25, 1], shocked: [1.3, 0.45, -0.2], determined: [0.82, -0.3, 0.1], focus: [0.75, -0.1, 0], pain: [0.35, 0.35, -0.6], dizzy: [0.7, 0.1, -0.2], proud: [0.85, 0.05, 0.6], scared: [1.25, 0.4, -0.6], angry: [0.78, -0.55, -0.55], sad: [0.72, 0.25, -0.55], flat: [0.55, 0, -0.1], tired: [0.5, 0.15, -0.3], curious: [1.08, 0.3, 0.15], worried: [1.05, 0.38, -0.35], sly: [0.62, -0.25, 0.55], asleep: [0.04, 0, 0.1] };   // asleep (s201, builder 8): eyes shut
+// U1 12-17 (creator: arms come from the shoulder at the SIDE of the body): the real look draws each upper arm from the torso's side edge
+// (near arm = front edge, far arm = back edge), not from the one centre shoulder joint. Draw-only: the IK, elbows, hands, grips and targets are unchanged.
+export function armS(J, P, C, sd) { if (C.look !== 'real') return J.S; const wd = C.wide || 1, sl = C.slim || 1, x = sd === 'F' ? 11 * wd * sl - 1 : -12 * wd * sl + 2, y = -63, c = cos(P.lean), s = sin(P.lean);
+  return [J.H[0] + x * c - y * s, J.H[1] + x * s + y * c]; }
 export function drawPerson(g, a, t, opt = {}) {
   setPropScale(a);
   const P = opt.P || poseAt(a, t), J = joints(P), C = CAST[a.who] || CAST.you, s = SC(a), f = P.f;
@@ -454,7 +458,7 @@ export function drawPerson(g, a, t, opt = {}) {
   const leg = (sd, dark) => { const col = dark ? shade(C.pants, -0.18) : C.pants, H = J.H, K1 = J['K' + sd], A1 = J['A' + sd]; if (C.shorts) { const sk = dark ? shade(C.skin, -0.15) : C.skin, mid = H.map((v, i) => lerp(v, K1[i], 0.62)), so = K1.map((v, i) => lerp(v, A1[i], 0.4)); line(g, [mid, K1, A1], sk, 10.5 * sl); if (C.socks) line(g, [so, A1], dark ? shade(C.socks, -0.15) : C.socks, 11.5 * sl); line(g, [H, mid], col, 15 * wd * sl); } else line(g, [H, K1, A1], col, 12.5 * wd * sl); if (C.boots) line(g, [K1.map((v, i) => lerp(v, A1[i], 0.55)), A1], dark ? shade(C.shoe, -0.2) : C.shoe, 12);
     const toe = P['l' + sd][2] || 0, sa = clamp(-toe * 0.9, -0.7, 0.9); g.save(); g.translate(A1[0], A1[1]); g.rotate(sa); const sc = dark ? shade(C.shoe, -0.15) : C.shoe; rr(g, -8, -6, 25, 9.5, 4.7); g.fillStyle = sc; g.fill(); rr(g, -8, 1.5, 25, 3, 1.5); g.fillStyle = C.sole; g.fill(); g.restore(); };
   const sleeveCol = (dark) => { const c = C.sleeve || C.top; return dark ? shade(c, -0.2) : c; };
-  const arm = (sd, dark) => { const S = J.S, E1 = J['E' + sd], Wr = J['W' + sd], col = sleeveCol(dark);
+  const arm = (sd, dark) => { const S = armS(J, P, C, sd), E1 = J['E' + sd], Wr = J['W' + sd], col = sleeveCol(dark);
     if (C.sleeveShort) { line(g, [S, E1.map((v, i) => lerp(S[i], v, 0.55))], col, 11); line(g, [E1.map((v, i) => lerp(S[i], v, 0.5)), E1, Wr], C.skin ? shade(C.skin, dark ? -0.15 : 0) : dark ? '#141414' : '#1E1E1E', C.skin ? 8.5 : 7.5); if (C.real) line(g, [E1.map((v, i) => lerp(S[i], v, 0.5)), E1.map((v, i) => lerp(S[i], v, 0.58))], C.trim, 11.6, 'butt'); }
     else { line(g, [S, E1, Wr], col, 10.5 * wd); const d = [Wr[0] - E1[0], Wr[1] - E1[1]], n = hypot(d[0], d[1]) || 1; line(g, [[Wr[0] - d[0] / n * 3.5, Wr[1] - d[1] / n * 3.5], [Wr[0] - d[0] / n * 1, Wr[1] - d[1] / n * 1]], shade(col, -0.22), 10.5 * wd, 'butt'); }
     drawHand(g, J, P, sd, t, dark, C); };

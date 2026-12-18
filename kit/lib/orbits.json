@@ -1,0 +1,34 @@
+{
+ "living_orb": {
+  "base": "living_a",
+  "pivot": [
+   0.25,
+   0.655,
+   -0.7
+  ],
+  "deg": [
+   -30,
+   26
+  ],
+  "n": 15,
+  "px": 1,
+  "q": 0.9,
+  "notes": "the couch medium (living_a) travelling 56 deg around a person seated at couchHead2 (put him on orbHead, seated, clipBelow at the seat); the side walls end at z 1.15 / x +-1.34, so wider arcs hide him behind a wall; no fore layers in orbit frames"
+ },
+ "living_orbw": {
+  "base": "living_w",
+  "pivot": [
+   0.25,
+   0.655,
+   -0.7
+  ],
+  "deg": [
+   0,
+   -55
+  ],
+  "n": 15,
+  "px": 1,
+  "q": 0.9,
+  "notes": "the high wide (living_w) swinging 55 deg left around the same couch seat (drone feel): from the armchair side to the floor-lamp / window side"
+ }
+}
