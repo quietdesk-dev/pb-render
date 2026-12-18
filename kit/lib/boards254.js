@@ -19,7 +19,8 @@ export function sideFoot(g, x, y, L, s = 1, red = 0, shin = 1.6) { g.save(); g.t
   const body = () => { g.beginPath(); g.moveTo(-0.72 * L, -0.05 * L); g.bezierCurveTo(-0.8 * L, -0.3 * L, -0.66 * L, -0.46 * L, -0.5 * L, -0.46 * L); g.bezierCurveTo(-0.3 * L, -0.42 * L, -0.05 * L, -0.26 * L, 0.18 * L, -0.17 * L);
     g.bezierCurveTo(0.3 * L, -0.15 * L, 0.36 * L, -0.08 * L, 0.36 * L, -0.02 * L); g.lineTo(0.3 * L, 0); g.lineTo(-0.6 * L, 0); g.closePath(); };
   g.fillStyle = INK; leg(); g.fill(); g.lineWidth = 0.06 * L; g.strokeStyle = INK; g.stroke(); g.fillStyle = SK; leg(); g.fill();
-  g.fillStyle = '#5A3A8A'; g.beginPath(); g.moveTo(-0.66 * L - 0.25 * L, -shin * L); g.lineTo(-0.1 * L - 0.25 * L, -shin * L); g.lineTo(-0.16 * L - 0.25 * L, -(shin - 0.35) * L); g.lineTo(-0.62 * L - 0.25 * L, -(shin - 0.35) * L); g.closePath(); g.fill();   // pajama cuff
+  { const e = (x0, y0, x1, y1, y) => x0 + (x1 - x0) * (y - y0) / (y1 - y0), yb = -0.95 * L, yt = -shin * L, aL = [-0.62 * L, -0.42 * L, -0.91 * L, yt], aR = [-0.2 * L, -0.38 * L, -0.35 * L, yt];
+    g.fillStyle = '#5A3A8A'; g.beginPath(); g.moveTo(e(...aL, yb) - 0.04 * L, yb); g.lineTo(e(...aR, yb) + 0.04 * L, yb); g.lineTo(aR[2] + 0.04 * L, yt); g.lineTo(aL[2] - 0.04 * L, yt); g.closePath(); g.fill(); g.lineWidth = 0.06 * L; g.strokeStyle = INK; g.stroke(); }   // pajama leg
   g.lineWidth = 0.06 * L; g.stroke(); g.fillStyle = INK; body(); g.lineWidth = 0.07 * L; g.stroke(); g.fillStyle = SK; body(); g.fill();
   g.fillStyle = SKL; g.beginPath(); g.ellipse(-0.25 * L, -0.27 * L, 0.22 * L, 0.06 * L, 0.35, 0, 7); g.fill();   // top light
   g.fillStyle = SKD; g.beginPath(); g.ellipse(-0.6 * L, -0.12 * L, 0.08 * L, 0.06 * L, 0, 0, 7); g.fill();   // ankle bone

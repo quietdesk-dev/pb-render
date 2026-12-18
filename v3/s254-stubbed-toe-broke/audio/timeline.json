@@ -1,0 +1,667 @@
+{
+ "s254_001": {
+  "start": 0.0,
+  "end": 3.505,
+  "onsets": [],
+  "text": "This guy stubbed his toe so hard, it broke. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "stubbed",
+    0.526,
+    0.776
+   ],
+   [
+    "his",
+    0.801,
+    0.92
+   ],
+   [
+    "toe",
+    0.976,
+    1.226
+   ],
+   [
+    "so",
+    1.301,
+    1.476
+   ],
+   [
+    "hard,",
+    1.526,
+    1.851
+   ],
+   [
+    "it",
+    1.901,
+    1.951
+   ],
+   [
+    "broke.",
+    2.001,
+    2.29
+   ],
+   [
+    "Here's",
+    2.576,
+    2.801
+   ],
+   [
+    "what",
+    2.851,
+    2.951
+   ],
+   [
+    "happened.",
+    3.001,
+    3.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s254_002": {
+  "start": 3.505,
+  "end": 6.205,
+  "onsets": [],
+  "text": "Late at night, he sneaks out of bed for a snack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Late",
+    3.851,
+    4.051
+   ],
+   [
+    "at",
+    4.101,
+    4.176
+   ],
+   [
+    "night,",
+    4.226,
+    4.426
+   ],
+   [
+    "he",
+    4.476,
+    4.576
+   ],
+   [
+    "sneaks",
+    4.651,
+    4.951
+   ],
+   [
+    "out",
+    5.001,
+    5.051
+   ],
+   [
+    "of",
+    5.101,
+    5.151
+   ],
+   [
+    "bed",
+    5.201,
+    5.401
+   ],
+   [
+    "for",
+    5.451,
+    5.601
+   ],
+   [
+    "a",
+    5.601,
+    5.726
+   ],
+   [
+    "snack.",
+    5.726,
+    6.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s254_003": {
+  "start": 6.205,
+  "end": 10.725,
+  "onsets": [],
+  "text": "In the dark kitchen, his little toe slams full speed into a chair leg.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    6.501,
+    6.601
+   ],
+   [
+    "the",
+    6.601,
+    6.651
+   ],
+   [
+    "dark",
+    6.701,
+    6.9
+   ],
+   [
+    "kitchen,",
+    7.026,
+    7.351
+   ],
+   [
+    "his",
+    7.401,
+    7.526
+   ],
+   [
+    "little",
+    7.576,
+    7.77
+   ],
+   [
+    "toe",
+    7.851,
+    8.151
+   ],
+   [
+    "slams",
+    8.251,
+    8.676
+   ],
+   [
+    "full",
+    8.751,
+    8.926
+   ],
+   [
+    "speed",
+    9.001,
+    9.351
+   ],
+   [
+    "into",
+    9.376,
+    9.576
+   ],
+   [
+    "a",
+    9.576,
+    9.751
+   ],
+   [
+    "chair",
+    9.751,
+    10.001
+   ],
+   [
+    "leg.",
+    10.051,
+    10.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s254_004": {
+  "start": 10.725,
+  "end": 14.435,
+  "onsets": [],
+  "text": "Inside his foot, the tiny bone at the end of that toe cracks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    10.801,
+    11.201
+   ],
+   [
+    "his",
+    11.226,
+    11.351
+   ],
+   [
+    "foot,",
+    11.426,
+    11.63
+   ],
+   [
+    "the",
+    11.751,
+    11.801
+   ],
+   [
+    "tiny",
+    11.876,
+    12.201
+   ],
+   [
+    "bone",
+    12.276,
+    12.626
+   ],
+   [
+    "at",
+    12.651,
+    12.701
+   ],
+   [
+    "the",
+    12.726,
+    12.801
+   ],
+   [
+    "end",
+    12.851,
+    12.976
+   ],
+   [
+    "of",
+    13.001,
+    13.051
+   ],
+   [
+    "that",
+    13.101,
+    13.22
+   ],
+   [
+    "toe",
+    13.301,
+    13.55
+   ],
+   [
+    "cracks.",
+    13.626,
+    14.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s254_005": {
+  "start": 14.435,
+  "end": 17.945,
+  "onsets": [],
+  "text": "By morning, his toe is so swollen, his sock won't go on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    14.668,
+    14.818
+   ],
+   [
+    "morning,",
+    14.868,
+    15.143
+   ],
+   [
+    "his",
+    15.193,
+    15.318
+   ],
+   [
+    "toe",
+    15.393,
+    15.643
+   ],
+   [
+    "is",
+    15.693,
+    15.768
+   ],
+   [
+    "so",
+    15.843,
+    16.018
+   ],
+   [
+    "swollen,",
+    16.118,
+    16.593
+   ],
+   [
+    "his",
+    16.668,
+    16.768
+   ],
+   [
+    "sock",
+    16.843,
+    17.118
+   ],
+   [
+    "won't",
+    17.168,
+    17.343
+   ],
+   [
+    "go",
+    17.393,
+    17.568
+   ],
+   [
+    "on.",
+    17.618,
+    17.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s254_006": {
+  "start": 17.945,
+  "end": 20.325,
+  "onsets": [],
+  "text": "At the clinic, an X-ray shows the crack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.268,
+    18.343
+   ],
+   [
+    "the",
+    18.368,
+    18.418
+   ],
+   [
+    "clinic,",
+    18.468,
+    18.818
+   ],
+   [
+    "an",
+    18.893,
+    18.968
+   ],
+   [
+    "X-ray",
+    19.043,
+    19.518
+   ],
+   [
+    "shows",
+    19.593,
+    19.843
+   ],
+   [
+    "the",
+    19.868,
+    19.918
+   ],
+   [
+    "crack.",
+    19.968,
+    20.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s254_007": {
+  "start": 20.325,
+  "end": 24.655,
+  "onsets": [],
+  "text": "The doctor tapes the broken toe to the one next to it, and he limps for weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.718,
+    20.768
+   ],
+   [
+    "doctor",
+    20.818,
+    21.118
+   ],
+   [
+    "tapes",
+    21.168,
+    21.443
+   ],
+   [
+    "the",
+    21.493,
+    21.543
+   ],
+   [
+    "broken",
+    21.593,
+    21.943
+   ],
+   [
+    "toe",
+    22.018,
+    22.268
+   ],
+   [
+    "to",
+    22.318,
+    22.368
+   ],
+   [
+    "the",
+    22.393,
+    22.443
+   ],
+   [
+    "one",
+    22.493,
+    22.668
+   ],
+   [
+    "next",
+    22.718,
+    22.943
+   ],
+   [
+    "to",
+    22.968,
+    23.068
+   ],
+   [
+    "it,",
+    23.118,
+    23.218
+   ],
+   [
+    "and",
+    23.268,
+    23.343
+   ],
+   [
+    "he",
+    23.368,
+    23.443
+   ],
+   [
+    "limps",
+    23.493,
+    23.718
+   ],
+   [
+    "for",
+    23.768,
+    23.893
+   ],
+   [
+    "weeks.",
+    23.968,
+    24.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s254_008": {
+  "start": 24.655,
+  "end": 30.49,
+  "onsets": [],
+  "text": "Now his mom tapes glow sticks to every table and chair leg, and at night the house looks like a dance party.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    24.843,
+    25.118
+   ],
+   [
+    "his",
+    25.168,
+    25.293
+   ],
+   [
+    "mom",
+    25.368,
+    25.643
+   ],
+   [
+    "tapes",
+    25.693,
+    25.943
+   ],
+   [
+    "glow",
+    25.993,
+    26.218
+   ],
+   [
+    "sticks",
+    26.293,
+    26.56
+   ],
+   [
+    "to",
+    26.618,
+    26.693
+   ],
+   [
+    "every",
+    26.743,
+    26.993
+   ],
+   [
+    "table",
+    27.068,
+    27.418
+   ],
+   [
+    "and",
+    27.443,
+    27.518
+   ],
+   [
+    "chair",
+    27.568,
+    27.793
+   ],
+   [
+    "leg,",
+    27.843,
+    28.05
+   ],
+   [
+    "and",
+    28.318,
+    28.393
+   ],
+   [
+    "at",
+    28.418,
+    28.468
+   ],
+   [
+    "night",
+    28.518,
+    28.71
+   ],
+   [
+    "the",
+    28.793,
+    28.843
+   ],
+   [
+    "house",
+    28.893,
+    29.143
+   ],
+   [
+    "looks",
+    29.193,
+    29.418
+   ],
+   [
+    "like",
+    29.443,
+    29.568
+   ],
+   [
+    "a",
+    29.593,
+    29.618
+   ],
+   [
+    "dance",
+    29.668,
+    29.93
+   ],
+   [
+    "party.",
+    29.993,
+    30.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
