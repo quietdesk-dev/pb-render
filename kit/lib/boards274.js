@@ -21,9 +21,9 @@ export function thermostat(g, x, y, s, k = 0, t = 0) {
   if (hot > 0) { glow(g, 0, 0, 1.4 * s, 'rgba(255,90,40,0.9)', 0.55 * hot * (0.85 + 0.15 * sin(t * 12))); }
   rr(g, -s / 2 + 0.03 * s, -h / 2 + 0.05 * s, s, h, 0.14 * s, 'rgba(0,0,0,0.25)');
   rr(g, -s / 2, -h / 2, s, h, 0.14 * s, lin(g, 0, -h / 2, 0, h / 2, [[0, '#FBF6EA'], [1, '#E2D8C2']]), 0.035 * s);
-  const sc = [0, -0.2 * h], sw = 0.72 * s, sh = 0.3 * s, col = k > 0.5 ? '#E8302A' : '#2F7FE8';
+  const sc = [0, -0.2 * h], sw = 0.72 * s, sh = 0.3 * s, st = k > 0.75 ? 2 : k > 0.25 ? 1 : 0, col = ['#2F7FE8', '#F29A2A', '#E8302A'][st];
   rr(g, sc[0] - sw / 2, sc[1] - sh / 2, sw, sh, 0.05 * s, '#1A2630', 0.02 * s); g.save(); g.globalAlpha = 0.25; rr(g, sc[0] - sw / 2, sc[1] - sh / 2, sw, sh, 0.05 * s, col); g.restore();
-  fitText(g, k > 0.5 ? 'MAX' : 'LOW', sc[0], sc[1], 0.66 * s, 0.26 * s, { col: k > 0.5 ? '#FF6A4A' : '#7FC4FF' });
+  fitText(g, ['LOW', 'WARM', 'MAX'][st], sc[0], sc[1], 0.66 * s, 0.26 * s, { col: ['#7FC4FF', '#FFC060', '#FF6A4A'][st] });
   const dc = [0, 0.27 * h], R = 0.3 * s; g.lineWidth = 0.07 * s; g.lineCap = 'round';
   g.strokeStyle = '#4A9AF0'; g.beginPath(); g.arc(dc[0], dc[1], R * 1.18, PI * 0.8, PI * 1.5); g.stroke(); g.strokeStyle = '#F2503A'; g.beginPath(); g.arc(dc[0], dc[1], R * 1.18, PI * 1.5, PI * 2.2); g.stroke();
   ell(g, dc[0], dc[1], R, R, 0, rad(g, dc[0] - 0.3 * R, dc[1] - 0.3 * R, 0, R, [[0, '#FFFFFF'], [1, '#B9BEC8']]), 0.03 * s);
@@ -33,7 +33,7 @@ export function thermostat(g, x, y, s, k = 0, t = 0) {
 }
 // billPaper(g, x, y, w, ang, t, k): the clinic bill held up by its top corners at (x, y) = the top middle; w px wide, a long receipt (k 0-1 = how far it has unrolled)
 export function billPaper(g, x, y, w, ang = 0, t = 0, k = 1) {
-  const h = lerp(0.6, 1.9, cl(k)) * w; g.save(); g.translate(x, y); g.rotate(ang + 0.02 * sin(t * 3));
+  const h = lerp(0.6, 1.3, cl(k)) * w; g.save(); g.translate(x, y); g.rotate(ang + 0.02 * sin(t * 3));
   g.beginPath(); g.moveTo(-w / 2, 0); g.lineTo(w / 2, 0); g.lineTo(w / 2, h); for (let i = 0; i <= 8; i++) g.lineTo(w / 2 - (i * w) / 8, h + (i % 2 ? -0.04 * w : 0)); g.closePath();
   g.fillStyle = '#FFFEF6'; g.fill(); g.lineWidth = 0.025 * w; g.strokeStyle = INK; g.stroke();
   rr(g, -0.42 * w, 0.06 * w, 0.84 * w, 0.2 * w, 0.03 * w, '#2E9E8A'); fitText(g, 'CLINIC', 0, 0.16 * w, 0.76 * w, 0.17 * w, { col: '#FFFFFF' });
@@ -70,17 +70,17 @@ export function knobBoard(g, u, o = {}) {
   // snowflake (cold, left) + flame (hot, right) on the plate
   { const sx = C[0] - 0.62 * R, sy = C[1] + 0.12 * R; g.strokeStyle = '#2F7FE8'; g.lineWidth = 9; for (let i = 0; i < 3; i++) { const a = i * PI / 3; ln(g, [sx - 36 * cos(a), sy - 36 * sin(a)], [sx + 36 * cos(a), sy + 36 * sin(a)], 9, '#2F7FE8'); } }
   { const fx = C[0] + 0.62 * R, fy = C[1] + 0.14 * R; g.beginPath(); g.moveTo(fx, fy - 50); g.quadraticCurveTo(fx + 40, fy - 5, fx + 24, fy + 30); g.quadraticCurveTo(fx, fy + 44, fx - 24, fy + 30); g.quadraticCurveTo(fx - 40, fy - 5, fx, fy - 50); g.fillStyle = '#F2502A'; g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); }
+  // steam bursts once it is hot (behind the lever + his hand)
+  const st = ss((u - at - 0.25) / 0.6); if (st > 0) for (let i = 0; i < 9; i++) { const ph = fr(u * 0.45 + rnd(i + 11)); puff(g, 100 + rnd(i) * 880, 1500 - ph * 1500, 70 + 120 * ph, st * 0.5 * sin(ph * PI)); }
   // the lever: from the hub, pointing up-left (cold) -> right (hot, all the way)
   const a = lerp(-PI * 0.78, -PI * 0.04, k) + jig, L = 1.05 * R, tip = [C[0] + L * cos(a), C[1] + L * sin(a)];
   ln(g, C, tip, 70, INK); ln(g, C, tip, 56, '#DDE2EA'); ln(g, [C[0] + 0.3 * L * cos(a), C[1] + 0.3 * L * sin(a) - 12], [C[0] + 0.85 * L * cos(a), C[1] + 0.85 * L * sin(a) - 12], 12, 'rgba(255,255,255,0.8)');
   ell(g, C[0], C[1], 78, 78, 0, rad(g, C[0] - 20, C[1] - 20, 0, 80, [[0, '#FFFFFF'], [1, '#9AA2B0']]), 8);
   // his forearm comes up from the bottom-left edge, the hand wraps the lever tip (gripped: fingers over the bar)
   const E = [lerp(-60, 60, k), 2000], W = [tip[0] - 60 * cos(a) - 10, tip[1] - 60 * sin(a) + 30];
-  ln(g, E, W, 170, INK); ln(g, E, W, 150, skin); g.save(); g.globalAlpha = 0.18; ln(g, [E[0] + 30, E[1]], [W[0] + 18, W[1] + 10], 40, '#FFFFFF'); g.restore();
+  { const n = [-(W[1] - E[1]), W[0] - E[0]], l = Math.hypot(n[0], n[1]), nx = n[0] / l, ny = n[1] / l, a0 = 78, a1 = 52; g.beginPath(); g.moveTo(E[0] + nx * a0, E[1] + ny * a0); g.lineTo(W[0] + nx * a1, W[1] + ny * a1); g.lineTo(W[0] - nx * a1, W[1] - ny * a1); g.lineTo(E[0] - nx * a0, E[1] - ny * a0); g.closePath(); g.fillStyle = skin; g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); g.save(); g.globalAlpha = 0.16; ln(g, [E[0] + nx * 40, E[1] + ny * 40], [W[0] + nx * 26, W[1] + ny * 26], 26, '#FFFFFF'); g.restore(); }
   g.save(); g.translate(tip[0] - 20 * cos(a), tip[1] - 20 * sin(a)); g.rotate(a + PI / 2);
   rr(g, -86, -70, 172, 150, 60, skin, 10); for (let i = 0; i < 4; i++) { rr(g, -82 + i * 42, -98, 40, 62, 18, skin, 8); } rr(g, 70, -30, 44, 90, 20, skin, 8); g.restore();
-  // steam bursts once it is hot
-  const st = ss((u - at - 0.25) / 0.6); if (st > 0) for (let i = 0; i < 9; i++) { const ph = fr(u * 0.45 + rnd(i + 11)); puff(g, 100 + rnd(i) * 880, 1500 - ph * 1500, 70 + 120 * ph, st * 0.55 * sin(ph * PI)); }
   g.restore(); grain(g, u); vig(g, 0.3);
 }
 

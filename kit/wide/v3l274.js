@@ -10,12 +10,12 @@ import * as B from '../lib/boards274.js';
 import { steamy } from '../lib/boards250.js';
 import { sweatDrops } from '../lib/boards204.js';
 import { fist } from '../lib/boards264.js';
-const ANG = ['bath_h', 'living_w', 'bed_door', 'bed_teen_a', 'bath_s', 'living_b', 'clinic_c', 'clinic_b', 'kitchen2_b'];
+const ANG = ['bath_h', 'living_w', 'bed_door', 'bed_teen_a', 'bath_s', 'living_b', 'clinic_w', 'clinic_b', 'kitchen2_b'];
 const X = await S0('s274-hot-shower-passed-out', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = REAL_CAST.guyC;
 CAST.hero = { ...HE, beard: undefined, kind: 'tee', top: '#7BC043', pants: '#2F3A5A' };   // never change skin for a gag (pale / flush = a tint)
-CAST.mom = { ...REAL_CAST.girlC, skin: HE.skin, hairCol: HE.hairCol, hair: 'bun', glasses: '#5A3A2A', blush: 0, kind: 'sweater', top: '#E8508A', pants: '#3A3F5A', s: 1.02 };
+CAST.mom = { ...REAL_CAST.girlC, skin: HE.skin, hairCol: HE.hairCol, hair: 'bun', glasses: '#5A3A2A', blush: 0, kind: 'sweater', top: '#E8508A', pants: '#3A3F5A', s: 0.97 };
 CAST.dad = { ...REAL_CAST.guyD, skin: HE.skin, hair: 'short', hairCol: HE.hairCol, brow: undefined, beard: 'tash', glasses: '#2A2A30', age: 1, kind: 'sweater', top: '#A0522D', pants: '#3D4250', s: 1.05 };
 CAST.doc = { ...REAL_CAST.docB };
 const lowB = (P, dx = 14) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + dx, S[1] + 56], 0.2); };
@@ -85,7 +85,7 @@ export default function spec() {
   // ---------- V3 "His dad keeps the heat so low," (bed_door): dad at the door turns the hall thermostat down to LOW, smug ----------
   const BD = 'bed_door', TH = [1360, 1120], THs = 100, dialAt = [TH[0], TH[1] + 0.27 * 1.25 * THs], pD0 = X.place(BD, [1150, 984, ppm(BD, 'dadHead')], 'dad', 'calmWatch', {}, 0.25, 1);
   const O3 = { tgt: rig(pD0, dialAt), ex: 'happy' }, p3 = X.place(BD, [1150, 984, ppm(BD, 'dadHead')], 'dad', 'dial274', O3, 0.25, 1), z3 = X.headZ(p3, 400), ftD = pt(BD, 'footTop')[1];
-  const kLow = (t) => 0.6 * (1 - ss((t - tLow + 0.3) / 0.5)), cx3 = (p3.hx + TH[0]) / 2;
+  const kLow = (t) => 0.5 * (1 - ss((t - tLow + 0.3) / 0.5)), cx3 = (p3.hx + TH[0]) / 2;
   X.whip(c2, { dx: -150 });
   X.shot(BD, c2, c3, { label: '3 his dad turns the heat down to LOW', so: { under: (g, tl, v, t) => B.thermostat(g, TH[0], TH[1], THs, kLow(t), t) },
     cam: X.KC(c2, [[c2, cx3, p3.hy + 1.0 * p3.r, z3 * 0.97], [c3, cx3, p3.hy + 0.95 * p3.r, z3 * 1.04]]), people: [{ ...X.who('dad', p3, [[c2, 'dial274', O3]], { clipBelow: ftD + 2 }), yaw: 0.4 }], fore: [layer(BD, 'foot')] });
@@ -100,10 +100,10 @@ export default function spec() {
   X.whip(c4, { zoom: 0.16 });
   X.board(B.knobBoard, c4, c5, { label: '5 board: he cranks the shower all the way hot', bg: '#1E4FC0', diagram: false, o: { crank: tCrank - c4 + 0.05, skin: HE.skin }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 930, 1.06]], false) });
   // ---------- V6 "and stays in forever." (bath_s, the stall side): head tipped back in the hot water, eyes shut, steam rolling over the glass ----------
-  const BS = 'bath_s', p6 = standOn(X, BS, 'sh', 'hero', 'bliss274', {}, 1), z6 = X.headZ(p6, 380), gT = pt(BS, 'glassTop')[1], sh6 = pt(BS, 'showerhead');
+  const BS = 'bath_s', p6 = standOn(X, BS, 'sh', 'hero', 'bliss274', {}, 1), z6 = X.headZ(p6, 380), gT = pt(BS, 'glassTop')[1], sh6 = pt(BS, 'showerhead'), d6 = 0.12 * p6.r; p6.y += d6; p6.hy += d6;
   X.whip(c5, { dx: -150 });
   X.shot(BS, c5, c6, { label: '6 he stays in forever (steam over the stall)', cam: camOn(p6, c5, c6, z6, 0.3, 1.0), people: [X.who('me', p6, [[c5 - 0.3, 'bliss274', {}]], { clipBelow: gT + 4 })],
-    fore: [(g, tl, v, t) => { B.spray(g, sh6[0], sh6[1] + 20, p6.hy - 0.95 * p6.r, 2.2 * p6.r, t, 0.5); B.steamWall(g, p6.hx - 2.6 * p6.r, p6.hx + 2.6 * p6.r, gT + 0.4 * p6.r, 3.0 * p6.r, t, 1); }] });
+    fore: [(g, tl, v, t) => { B.spray(g, sh6[0], sh6[1] + 20, p6.hy - 0.95 * p6.r, 2.2 * p6.r, t, 0.5); B.steamWall(g, p6.hx - 3.2 * p6.r, p6.hx - 1.3 * p6.r, gT + 0.4 * p6.r, 3.0 * p6.r, t, 1); B.steamWall(g, p6.hx + 1.3 * p6.r, p6.hx + 3.2 * p6.r, gT + 0.4 * p6.r, 3.0 * p6.r, t + 2, 1); steamy(g, p6.hx, p6.hy - 1.6 * p6.r, 1.4 * p6.r, t, 0.7); }] });
   X.tops(c5, c6, [(g, a, b, t) => { const h = X.jointAt(p6, 'bliss274', t - c5 + 0.3, {}, 'Hd'); B.redFlush(g, h[0], h[1], p6.rh, 1); }]);
   // ---------- V7 [board] "The heat opens up his blood vessels," (his skin cut-away: the little vessels swell wide, blood rushes in) ----------
   X.whip(c6, { zoom: 0.16 });
@@ -129,17 +129,17 @@ export default function spec() {
   // ---------- V12 "and props his legs up on the couch." (living_w two-shot): mom on one knee lifts his feet onto the couch seat; he blinks awake ----------
   const sp = X.proj(LW, [0.02, 0.25, -0.46]), O12a = { at: tProps - c11 + 0.05, wake: tCouch - c11 }, p12 = X.place(LW, HIP, 'hero', 'legsUp274', O12a, 0.25, 1, { by: 'hip' });
   const O12 = { ...O12a, f1: rig(p12, [sp[0], sp[1] - 4 * scL]) }, A0 = X.jointAt(p12, 'legsUp274', 0, O12, 'AF'), A1 = X.jointAt(p12, 'legsUp274', 3, O12, 'AF');
-  const mf = X.proj(LW, [0.24, 0, -0.24]), scM = 0.25 * mf[2] / 62, MH = [mf[0], mf[1] - 56 * scM, mf[2]], pM = X.place(LW, MH, 'mom', 'kneel274', { at: O12.at }, 0.25, -1, { by: 'hip' });
+  const mf = X.proj(LW, [0.42, 0, -0.36]), scM = 0.25 * mf[2] / 62, MH = [mf[0], mf[1] - 56 * scM, mf[2]], pM = X.place(LW, MH, 'mom', 'kneel274', { at: O12.at }, 0.25, -1, { by: 'hip' });
   const OM = { at: O12.at, a0: rig(pM, A0), a1: rig(pM, A1) };
   const H12 = X.jointAt(p12, 'legsUp274', 0, O12, 'Hd'), x0 = H12[0] - 1.6 * p12.r, x1 = max(pM.hx + 1.8 * pM.r, mf[0] + 62 * scM), z12 = min(X.headZ(p12, 300), 1040 / (x1 - x0)), cy12 = (min(pM.hy, H12[1]) - 1.2 * pM.r + mf[1] + 0.2 * pM.r) / 2;
   X.whip(c11, { dx: -150 });
   X.shot(LW, c11, c12, { label: '12 mom props his legs up on the couch, he blinks awake', cam: X.KC(c11, [[c11, (x0 + x1) / 2, cy12, z12 * 0.98], [c12, (x0 + x1) / 2, cy12 - 6, z12 * 1.03]]),
-    people: [X.who('me', p12, [[c11, 'legsUp274', O12]]), { ...X.who('mom', pM, [[c11, 'kneel274', OM]]), yaw: 0.5 }] });
+    people: [{ ...X.who('mom', pM, [[c11, 'kneel274', OM]]), yaw: 0.5 }, X.who('me', p12, [[c11, 'legsUp274', O12]])] });
   // ---------- V13 "At the clinic, the doctor" (clinic_c two-shot): he sits on the exam table, sheepish; the doctor on her stool explains ----------
-  const CC = 'clinic_c', q13p = seated(CC, 'patHip', 'hero', 'pat274', { dangle: 1 }, 1), q13d = seated(CC, 'docHip', 'doc', 'doc274', { dangle: 1 }, -1), pa = q13p.p, pd = q13d.p;
-  const L13 = min(pa.hx, pd.hx) - 1.7 * pa.r, R13 = max(pa.hx, pd.hx) + 1.8 * pd.r, z13 = min(X.headZ(pa, 300), 960 / (R13 - L13) / 1.02), cx13 = (L13 + R13) / 2, cy13 = (pa.hy + pd.hy) / 2 + 1.0 * pa.r;
+  const CC = 'clinic_w', q13p = seated(CC, 'patHip', 'hero', 'pat274', { dangle: 1 }, 1), q13d = seated(CC, 'docHip', 'doc', 'doc274', { dangle: 1 }, -1), pa = q13p.p, pd = q13d.p;
+  const z13 = X.headZ(pa, 260), cx13 = (pa.hx - pa.r + pd.hx + pd.r) / 2, cy13 = (pa.hy + pd.hy) / 2 + 1.2 * pa.r;
   X.whip(c12, { dx: 150 });
-  X.shot(CC, c12, c13, { label: '13 at the clinic: on the exam table, the doctor', cam: X.KC(c12, [[c12, cx13, cy13, z13 * 0.97], [c13, cx13, cy13 - 8, z13 * 1.03]]),
+  X.shot(CC, c12, c13, { label: '13 at the clinic (wide): on the exam table, the doctor', cam: X.KC(c12, [[c12, cx13, cy13, z13 * 0.98], [c13, cx13, cy13 - 10, z13 * 1.03]]),
     people: [X.who('doc', pd, [[c12, 'doc274', q13d.o]]), { ...X.who('me', pa, [[c12, 'pat274', q13p.o]]), yaw: 0.5 }] });
   // ---------- V14 "says the hot water made him faint." (clinic_b, the doctor medium on her stool): explaining, palm out ----------
   const KB = 'clinic_b', q14 = seated(KB, 'docHip', 'doc', 'doc274', { dangle: 1 }, -1), p14 = q14.p, z14 = X.headZ(p14, 420);
@@ -151,7 +151,7 @@ export default function spec() {
   X.shot(K2B, tGag, c15, { label: '15 gag: dad sees the clinic bill (jaw drops)', cam: X.KC(tGag, [[tGag, p15.hx + 0.4 * p15.r, p15.hy + 1.3 * p15.r, z15 * 0.98], [c15, p15.hx + 0.4 * p15.r, p15.hy + 1.25 * p15.r, z15 * 1.06]]),
     people: [{ ...X.who('dad', p15, [[tGag, 'bill274', q15.o]]), yaw: 0.35 }], fore: [layer(K2B, 'mid')] });
   X.tops(tGag, c15, [(g, a, b, t) => { const [F, Bk] = billAt(t), wd = 1.35 * abs(F[0] - Bk[0]) + 0.5 * p15.r; B.billPaper(g, (F[0] + Bk[0]) / 2, min(F[1], Bk[1]) - 0.05 * p15.r, wd, 0, t, ss((t - tGag) / 0.6)); fist(g, F[0], F[1], p15.r * 1.1, HE.skin); fist(g, Bk[0], Bk[1], p15.r * 1.1, HE.skin); }]);
-  X.key(tGag, c15, 'bill', (t) => { const [F, Bk] = billAt(t ?? tGag), wd = 1.35 * abs(F[0] - Bk[0]) + 0.5 * p15.r, cx = (F[0] + Bk[0]) / 2, y0 = min(F[1], Bk[1]); return [cx - wd / 2, y0, cx + wd / 2, y0 + 1.2 * wd]; });
+  X.key(tGag, c15, 'bill', (t) => { const [F, Bk] = billAt(t ?? tGag), wd = 1.35 * abs(F[0] - Bk[0]) + 0.5 * p15.r, cx = (F[0] + Bk[0]) / 2, y0 = min(F[1], Bk[1]); return [cx - wd / 2, y0, cx + wd / 2, y0 + 1.32 * wd]; });
   // ---------- V16 "and turns the heat all the way up." (bed_door, the same thermostat): dad cranks it from LOW all the way to MAX, the bill crumpled in his other hand ----------
   const O16 = { tgt: rig(pD0, dialAt), ex: 'determined', crank: 1, bill: 1, mouth: 0.3 }, p16 = X.place(BD, [1150, 984, ppm(BD, 'dadHead')], 'dad', 'dial274', O16, 0.25, 1), z16 = X.headZ(p16, 420);
   const kUp = (t) => ss((t - tTurns + 0.1) / 0.7), cx16 = (p16.hx + TH[0]) / 2;
