@@ -1,0 +1,622 @@
+{
+ "s268_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This guy cut his toenails short and needed surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.54
+   ],
+   [
+    "cut",
+    0.601,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.87
+   ],
+   [
+    "toenails",
+    0.926,
+    1.401
+   ],
+   [
+    "short",
+    1.501,
+    1.826
+   ],
+   [
+    "and",
+    1.876,
+    1.951
+   ],
+   [
+    "needed",
+    2.001,
+    2.276
+   ],
+   [
+    "surgery.",
+    2.351,
+    2.87
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s268_002": {
+  "start": 3.725,
+  "end": 6.935,
+  "onsets": [],
+  "text": "He clips them super short, rounding off the corners.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.076,
+    4.151
+   ],
+   [
+    "clips",
+    4.201,
+    4.451
+   ],
+   [
+    "them",
+    4.476,
+    4.601
+   ],
+   [
+    "super",
+    4.676,
+    4.926
+   ],
+   [
+    "short,",
+    5.026,
+    5.351
+   ],
+   [
+    "rounding",
+    5.426,
+    5.751
+   ],
+   [
+    "off",
+    5.801,
+    5.951
+   ],
+   [
+    "the",
+    5.976,
+    6.026
+   ],
+   [
+    "corners.",
+    6.076,
+    6.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s268_003": {
+  "start": 6.935,
+  "end": 9.135,
+  "onsets": [],
+  "text": "Then he squeezes into tight soccer cleats.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    6.976,
+    7.076
+   ],
+   [
+    "he",
+    7.101,
+    7.176
+   ],
+   [
+    "squeezes",
+    7.226,
+    7.676
+   ],
+   [
+    "into",
+    7.701,
+    7.876
+   ],
+   [
+    "tight",
+    7.951,
+    8.201
+   ],
+   [
+    "soccer",
+    8.276,
+    8.62
+   ],
+   [
+    "cleats.",
+    8.676,
+    9.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s268_004": {
+  "start": 9.135,
+  "end": 11.855,
+  "onsets": [],
+  "text": "The cleats push the corner of his nail into the skin.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.451,
+    9.501
+   ],
+   [
+    "cleats",
+    9.551,
+    9.83
+   ],
+   [
+    "push",
+    9.901,
+    10.076
+   ],
+   [
+    "the",
+    10.126,
+    10.176
+   ],
+   [
+    "corner",
+    10.226,
+    10.551
+   ],
+   [
+    "of",
+    10.576,
+    10.626
+   ],
+   [
+    "his",
+    10.651,
+    10.776
+   ],
+   [
+    "nail",
+    10.826,
+    11.101
+   ],
+   [
+    "into",
+    11.126,
+    11.276
+   ],
+   [
+    "the",
+    11.301,
+    11.351
+   ],
+   [
+    "skin.",
+    11.426,
+    11.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s268_005": {
+  "start": 11.855,
+  "end": 15.605,
+  "onsets": [],
+  "text": "Inside his toe, the nail digs in deeper, and germs get in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    12.226,
+    12.601
+   ],
+   [
+    "his",
+    12.626,
+    12.75
+   ],
+   [
+    "toe,",
+    12.826,
+    13.126
+   ],
+   [
+    "the",
+    13.176,
+    13.226
+   ],
+   [
+    "nail",
+    13.276,
+    13.526
+   ],
+   [
+    "digs",
+    13.601,
+    13.801
+   ],
+   [
+    "in",
+    13.851,
+    13.951
+   ],
+   [
+    "deeper,",
+    14.001,
+    14.326
+   ],
+   [
+    "and",
+    14.401,
+    14.476
+   ],
+   [
+    "germs",
+    14.526,
+    14.851
+   ],
+   [
+    "get",
+    14.901,
+    15.026
+   ],
+   [
+    "in.",
+    15.051,
+    15.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s268_006": {
+  "start": 15.605,
+  "end": 18.515,
+  "onsets": [],
+  "text": "A week later, his toe is swollen and throbbing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    15.891,
+    15.941
+   ],
+   [
+    "week",
+    15.991,
+    16.191
+   ],
+   [
+    "later,",
+    16.241,
+    16.541
+   ],
+   [
+    "his",
+    16.616,
+    16.74
+   ],
+   [
+    "toe",
+    16.816,
+    17.116
+   ],
+   [
+    "is",
+    17.166,
+    17.241
+   ],
+   [
+    "swollen",
+    17.341,
+    17.841
+   ],
+   [
+    "and",
+    17.891,
+    17.966
+   ],
+   [
+    "throbbing.",
+    18.041,
+    18.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s268_007": {
+  "start": 18.515,
+  "end": 21.825,
+  "onsets": [],
+  "text": "He limps into class, and every step feels like a stab.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    18.841,
+    18.941
+   ],
+   [
+    "limps",
+    18.991,
+    19.191
+   ],
+   [
+    "into",
+    19.216,
+    19.38
+   ],
+   [
+    "class,",
+    19.441,
+    19.816
+   ],
+   [
+    "and",
+    19.891,
+    19.966
+   ],
+   [
+    "every",
+    20.016,
+    20.266
+   ],
+   [
+    "step",
+    20.341,
+    20.616
+   ],
+   [
+    "feels",
+    20.691,
+    20.966
+   ],
+   [
+    "like",
+    21.016,
+    21.166
+   ],
+   [
+    "a",
+    21.191,
+    21.216
+   ],
+   [
+    "stab.",
+    21.291,
+    21.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s268_008": {
+  "start": 21.825,
+  "end": 25.025,
+  "onsets": [],
+  "text": "The doctor numbs his toe and cuts away the side of the nail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.141,
+    22.191
+   ],
+   [
+    "doctor",
+    22.241,
+    22.541
+   ],
+   [
+    "numbs",
+    22.591,
+    22.791
+   ],
+   [
+    "his",
+    22.816,
+    22.94
+   ],
+   [
+    "toe",
+    23.016,
+    23.341
+   ],
+   [
+    "and",
+    23.391,
+    23.466
+   ],
+   [
+    "cuts",
+    23.541,
+    23.766
+   ],
+   [
+    "away",
+    23.816,
+    24.041
+   ],
+   [
+    "the",
+    24.091,
+    24.166
+   ],
+   [
+    "side",
+    24.241,
+    24.466
+   ],
+   [
+    "of",
+    24.491,
+    24.566
+   ],
+   [
+    "the",
+    24.566,
+    24.616
+   ],
+   [
+    "nail.",
+    24.666,
+    25.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s268_009": {
+  "start": 25.025,
+  "end": 29.15,
+  "onsets": [],
+  "text": "Now he's scared to cut them, and his toes poke through all his socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.441,
+    25.666
+   ],
+   [
+    "he's",
+    25.716,
+    25.816
+   ],
+   [
+    "scared",
+    25.866,
+    26.141
+   ],
+   [
+    "to",
+    26.191,
+    26.266
+   ],
+   [
+    "cut",
+    26.316,
+    26.46
+   ],
+   [
+    "them,",
+    26.566,
+    26.766
+   ],
+   [
+    "and",
+    26.841,
+    26.916
+   ],
+   [
+    "his",
+    26.941,
+    27.06
+   ],
+   [
+    "toes",
+    27.141,
+    27.5
+   ],
+   [
+    "poke",
+    27.566,
+    27.791
+   ],
+   [
+    "through",
+    27.841,
+    28.09
+   ],
+   [
+    "all",
+    28.166,
+    28.366
+   ],
+   [
+    "his",
+    28.391,
+    28.491
+   ],
+   [
+    "socks.",
+    28.566,
+    29.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
