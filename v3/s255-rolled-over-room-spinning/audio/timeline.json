@@ -1,0 +1,637 @@
+{
+ "s255_001": {
+  "start": 0.0,
+  "end": 3.615,
+  "onsets": [],
+  "text": "This guy rolled over, and the room started spinning. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.551
+   ],
+   [
+    "rolled",
+    0.601,
+    0.876
+   ],
+   [
+    "over,",
+    0.926,
+    1.226
+   ],
+   [
+    "and",
+    1.276,
+    1.351
+   ],
+   [
+    "the",
+    1.376,
+    1.426
+   ],
+   [
+    "room",
+    1.476,
+    1.701
+   ],
+   [
+    "started",
+    1.751,
+    2.101
+   ],
+   [
+    "spinning.",
+    2.151,
+    2.56
+   ],
+   [
+    "Here's",
+    2.851,
+    3.101
+   ],
+   [
+    "why.",
+    3.176,
+    3.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s255_002": {
+  "start": 3.615,
+  "end": 6.295,
+  "onsets": [],
+  "text": "One morning, he rolls over to grab his phone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    3.976,
+    4.151
+   ],
+   [
+    "morning,",
+    4.201,
+    4.476
+   ],
+   [
+    "he",
+    4.551,
+    4.651
+   ],
+   [
+    "rolls",
+    4.701,
+    5.001
+   ],
+   [
+    "over",
+    5.051,
+    5.3
+   ],
+   [
+    "to",
+    5.351,
+    5.426
+   ],
+   [
+    "grab",
+    5.476,
+    5.726
+   ],
+   [
+    "his",
+    5.751,
+    5.876
+   ],
+   [
+    "phone.",
+    5.951,
+    6.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s255_003": {
+  "start": 6.295,
+  "end": 9.615,
+  "onsets": [],
+  "text": "The ceiling whips around so fast, he grabs the mattress.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    6.626,
+    6.701
+   ],
+   [
+    "ceiling",
+    6.776,
+    7.126
+   ],
+   [
+    "whips",
+    7.176,
+    7.401
+   ],
+   [
+    "around",
+    7.451,
+    7.676
+   ],
+   [
+    "so",
+    7.751,
+    7.926
+   ],
+   [
+    "fast,",
+    8.001,
+    8.376
+   ],
+   [
+    "he",
+    8.426,
+    8.501
+   ],
+   [
+    "grabs",
+    8.551,
+    8.926
+   ],
+   [
+    "the",
+    8.976,
+    9.026
+   ],
+   [
+    "mattress.",
+    9.076,
+    9.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s255_004": {
+  "start": 9.615,
+  "end": 12.525,
+  "onsets": [],
+  "text": "He stumbles to the bathroom, grabbing the walls.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.976,
+    10.051
+   ],
+   [
+    "stumbles",
+    10.101,
+    10.526
+   ],
+   [
+    "to",
+    10.576,
+    10.626
+   ],
+   [
+    "the",
+    10.651,
+    10.701
+   ],
+   [
+    "bathroom,",
+    10.751,
+    11.251
+   ],
+   [
+    "grabbing",
+    11.326,
+    11.676
+   ],
+   [
+    "the",
+    11.701,
+    11.751
+   ],
+   [
+    "walls.",
+    11.801,
+    12.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s255_005": {
+  "start": 12.525,
+  "end": 16.205,
+  "onsets": [],
+  "text": "At breakfast, when he looks down at his cereal, the room spins again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    12.601,
+    12.676
+   ],
+   [
+    "breakfast,",
+    12.726,
+    13.176
+   ],
+   [
+    "when",
+    13.226,
+    13.326
+   ],
+   [
+    "he",
+    13.351,
+    13.426
+   ],
+   [
+    "looks",
+    13.476,
+    13.67
+   ],
+   [
+    "down",
+    13.726,
+    13.951
+   ],
+   [
+    "at",
+    13.976,
+    14.026
+   ],
+   [
+    "his",
+    14.051,
+    14.151
+   ],
+   [
+    "cereal,",
+    14.226,
+    14.676
+   ],
+   [
+    "the",
+    14.726,
+    14.801
+   ],
+   [
+    "room",
+    14.851,
+    15.051
+   ],
+   [
+    "spins",
+    15.126,
+    15.476
+   ],
+   [
+    "again.",
+    15.526,
+    15.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s255_006": {
+  "start": 16.205,
+  "end": 20.615,
+  "onsets": [],
+  "text": "Inside his ear, tiny crystals broke loose and rolled into the wrong tube.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    16.488,
+    16.888
+   ],
+   [
+    "his",
+    16.913,
+    17.038
+   ],
+   [
+    "ear,",
+    17.113,
+    17.438
+   ],
+   [
+    "tiny",
+    17.538,
+    17.863
+   ],
+   [
+    "crystals",
+    17.938,
+    18.363
+   ],
+   [
+    "broke",
+    18.413,
+    18.688
+   ],
+   [
+    "loose",
+    18.763,
+    19.038
+   ],
+   [
+    "and",
+    19.088,
+    19.163
+   ],
+   [
+    "rolled",
+    19.238,
+    19.588
+   ],
+   [
+    "into",
+    19.613,
+    19.763
+   ],
+   [
+    "the",
+    19.788,
+    19.863
+   ],
+   [
+    "wrong",
+    19.913,
+    20.188
+   ],
+   [
+    "tube.",
+    20.263,
+    20.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s255_007": {
+  "start": 20.615,
+  "end": 23.915,
+  "onsets": [],
+  "text": "The doctor lays him back and turns his head side to side.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.013,
+    21.063
+   ],
+   [
+    "doctor",
+    21.113,
+    21.463
+   ],
+   [
+    "lays",
+    21.513,
+    21.713
+   ],
+   [
+    "him",
+    21.738,
+    21.863
+   ],
+   [
+    "back",
+    21.913,
+    22.188
+   ],
+   [
+    "and",
+    22.213,
+    22.288
+   ],
+   [
+    "turns",
+    22.338,
+    22.613
+   ],
+   [
+    "his",
+    22.638,
+    22.738
+   ],
+   [
+    "head",
+    22.788,
+    22.963
+   ],
+   [
+    "side",
+    23.038,
+    23.288
+   ],
+   [
+    "to",
+    23.338,
+    23.413
+   ],
+   [
+    "side.",
+    23.488,
+    23.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s255_008": {
+  "start": 23.915,
+  "end": 27.475,
+  "onsets": [],
+  "text": "The crystals roll back into place, and the spinning stops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.263,
+    24.313
+   ],
+   [
+    "crystals",
+    24.363,
+    24.788
+   ],
+   [
+    "roll",
+    24.863,
+    25.088
+   ],
+   [
+    "back",
+    25.138,
+    25.338
+   ],
+   [
+    "into",
+    25.363,
+    25.538
+   ],
+   [
+    "place,",
+    25.613,
+    25.963
+   ],
+   [
+    "and",
+    26.038,
+    26.113
+   ],
+   [
+    "the",
+    26.138,
+    26.188
+   ],
+   [
+    "spinning",
+    26.238,
+    26.588
+   ],
+   [
+    "stops.",
+    26.663,
+    27.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s255_009": {
+  "start": 27.475,
+  "end": 31.42,
+  "onsets": [],
+  "text": "Now he gets out of bed so slowly, his grandpa beats him to breakfast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    27.638,
+    27.863
+   ],
+   [
+    "he",
+    27.913,
+    27.988
+   ],
+   [
+    "gets",
+    28.038,
+    28.238
+   ],
+   [
+    "out",
+    28.313,
+    28.388
+   ],
+   [
+    "of",
+    28.438,
+    28.488
+   ],
+   [
+    "bed",
+    28.538,
+    28.738
+   ],
+   [
+    "so",
+    28.788,
+    28.938
+   ],
+   [
+    "slowly,",
+    29.013,
+    29.513
+   ],
+   [
+    "his",
+    29.588,
+    29.713
+   ],
+   [
+    "grandpa",
+    29.763,
+    30.238
+   ],
+   [
+    "beats",
+    30.288,
+    30.513
+   ],
+   [
+    "him",
+    30.538,
+    30.663
+   ],
+   [
+    "to",
+    30.713,
+    30.738
+   ],
+   [
+    "breakfast.",
+    30.813,
+    31.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
