@@ -109,7 +109,7 @@ export function scaleBoard(g, u, o = {}) { const bA = o.busAt ?? 0.6, drop = [0,
   tag(270, 1560, 'WHALE', ss(u / 0.3)); tag(810, 1560, '3 SCHOOL BUSES', ss((u - bA) / 0.3));
   grain(g, u); vig(g, 0.2); }
 // underwater: bright turquoise, light shafts, the hull above, HIM tumbling (the real rig, actor a), the giant white flipper sweeps past (sweepAt)
-export function underBoard(g, u, o = {}) { const sw = o.sweepAt ?? 1.0, k = ss((u - sw + 0.4) / 1.6);
+export function underBoard(g, u, o = {}) { const sw = o.sweepAt ?? 1.0, k = ss((u - sw + 0.6) / 1.4);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#5AE8F0'], [0.5, '#16B0D8'], [1, '#0A70C0']]); g.fillRect(0, 0, 1080, 1920);
   for (let i = 0; i < 6; i++) { g.save(); g.globalAlpha = 0.16; g.fillStyle = '#FFFFFF'; g.beginPath(); const x = 80 + i * 190 + 30 * sin(u + i); g.moveTo(x, 0); g.lineTo(x + 90, 0); g.lineTo(x + 260, 1920); g.lineTo(x + 120, 1920); g.fill(); g.restore(); }
   g.fillStyle = 'rgba(255,255,255,0.55)'; g.beginPath(); for (let x = -20; x < 1120; x += 30) g.lineTo(x, 120 + 10 * sin(x * 0.02 + u * 2)); g.lineTo(1100, 0); g.lineTo(-20, 0); g.fill();

@@ -42,13 +42,30 @@ export function tvRoomBoard(g, u, o = {}) { const k = ss(u / 0.4); room(g, u);
     ell(g, x, hy + 130 * s, 120 * s, 70 * s, c === HAIR ? '#E8503A' : '#4A90E2', 6); head(g, x, hy, hr, c === HAIR ? SK : '#C8946A', c, { ex: up ? 'wide' : 'sleepy', mouth: up ? 0.5 : 0 }); }
   if (o.next) { const pk = ss(u / 0.35); g.save(); g.translate(540, 130); g.scale(0.8 + 0.2 * pk, 0.8 + 0.2 * pk); g.globalAlpha = pk; rr(g, -250, -62, 500, 124, 40, INK); rr(g, -240, -52, 480, 104, 32, '#FFE14A'); fitText(g, 'NEXT DAY', 0, 0, 420, 76, { col: '#120e18' }); g.restore(); }
   grain(g, u); vig(g, 0.25); }
+// W1g 12-18: tvBoard {t, big, on, heads}: on = the teacher's arm + remote clicks the TV ON (black -> a white line -> the picture); heads = the class from
+//   behind in the front row: 'nod' (slumped, nodding off) | 'pop' (they jolt upright at the 3 HOURS stamp and shake their heads). Both keep the board ALIVE (subject motion).
+function backHeads(g, u, mode) { const pop = mode === 'pop' ? ss((u - 0.28) / 0.18) : 0;
+  for (const [i, x, c, top] of [[0, 210, '#2A1E14', '#4A90E2'], [1, 540, HAIR, '#E8503A'], [2, 870, '#6A4327', '#7ED321']]) {
+    const nod = mode === 'nod' ? 34 * (0.5 + 0.5 * sin(u * 4.2 + i * 1.9)) + 10 * sin(u * 9 + i) : 0, sh = pop * 16 * sin(u * 21 + i * 1.3), y = 1720 + nod + 70 * (1 - pop) * (mode === 'pop' ? 1 : 0), r = 128;
+    ell(g, x + sh * 0.4, 1930, r * 1.75, r * 0.95, INK); ell(g, x + sh * 0.4, 1930, r * 1.66, r * 0.86, top);   // shoulders (tee)
+    ell(g, x + sh, y, r * 1.02, r * 1.1, INK); ell(g, x + sh, y, r * 0.94, r * 1.02, c);   // the back of the head (hair)
+    for (const d of [-1, 1]) ell(g, x + sh + d * r * 0.95, y + r * 0.12, r * 0.14, r * 0.22, i === 1 ? SK : '#C8946A', 5); } }
 export function tvBoard(g, u, o = {}) { const k = ss(u / 0.3); g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A1E5A'], [1, '#5A3A9A']]); g.fillRect(0, 0, 1080, 1920);
   g.fillStyle = 'rgba(255,255,255,0.06)'; for (let i = 0; i < 6; i++) g.fillRect(0, 150 + i * 280, 1080, 90);
-  rr(g, 70, 420, 940, 760, 40, '#16161E', 12); rr(g, 100, 450, 880, 700, 22, '#0A0A12'); tvScreen(g, 110, 460, 860, 680, u, null);
-  const sh = 0.5 + 0.5 * (o.big ? sin(u * 10) : 0);
-  const bw = 520, bh = 150; rr(g, 540 - bw / 2 + 60, 1000 - 4, bw, bh, 18, 'rgba(10,10,20,0.9)', 6); fitText(g, o.t || '2:00:00', 540 + 60, 1000 + bh / 2 - 4, bw * 0.84, bh * 0.66, { col: o.big ? '#FF5A4A' : '#FFFFFF' });
+  rr(g, 70, 420, 940, 760, 40, '#16161E', 12); rr(g, 100, 450, 880, 700, 22, '#0A0A12');
+  const onAt = 0.42, pw = o.on ? ss((u - onAt) / 0.22) : 1;   // the power-on: the screen is black, a white line opens into the picture
+  if (pw >= 1) tvScreen(g, 110, 460, 860, 680, u, null);
+  else { g.fillStyle = '#05050A'; g.fillRect(110, 460, 860, 680); if (u > onAt) { g.save(); g.beginPath(); g.rect(110, 800 - 340 * pw, 860, 680 * pw + 6); g.clip(); tvScreen(g, 110, 460, 860, 680, u, null); g.restore(); g.fillStyle = 'rgba(255,255,255,0.9)'; g.fillRect(110, 797 - 340 * pw, 860, 6); } }
+  if (pw > 0.6) { const bw = 520, bh = 150; rr(g, 540 - bw / 2 + 60, 1000 - 4, bw, bh, 18, 'rgba(10,10,20,0.9)', 6); fitText(g, o.t || '2:00:00', 540 + 60, 1000 + bh / 2 - 4, bw * 0.84, bh * 0.66, { col: o.big ? '#FF5A4A' : '#FFFFFF' }); }
   rr(g, 120, 1260, 840, 40, 20, '#3A3A4A', 5); rr(g, 120, 1260, 840 * (o.big ? 0.02 : 0.04), 40, 20, '#FF5A4A');
   g.fillStyle = '#4A4A5A'; g.fillRect(450, 1190, 180, 40); rr(g, 330, 1210, 420, 30, 10, '#4A4A5A', 5);
+  if (o.heads) backHeads(g, u, o.heads);
+  if (o.on) {   // the teacher's arm (green cardigan sleeve + hand) slides in from the right, the remote clicks at onAt (red LED), then the arm leaves
+    const a = ss(u / 0.32) * (1 - ss((u - 1.15) / 0.35)), hx = lerp(1240, 760, a), hy = lerp(1500, 1360, a), click = u > onAt - 0.06 && u < onAt + 0.1;
+    g.strokeStyle = INK; g.lineCap = 'round'; g.lineWidth = 104; g.beginPath(); g.moveTo(hx + 420, hy + 150); g.lineTo(hx + 60, hy + 18); g.stroke(); g.strokeStyle = '#3E9A62'; g.lineWidth = 86; g.stroke();
+    rr(g, hx - 120, hy - 30, 150, 58, 14, '#222230', 6); ell(g, hx - 100, hy - 2, 12, 12, click ? '#FF3030' : '#6A2020');
+    ell(g, hx + 10, hy + 8, 58, 50, INK); ell(g, hx + 10, hy + 8, 50, 42, '#E7B896');
+    if (click) { g.strokeStyle = '#FFE14A'; g.lineWidth = 8; for (let i = 0; i < 3; i++) { const a2 = -2.4 + i * 0.4; g.beginPath(); g.moveTo(hx - 140 + cos(a2) * 30, hy + sin(a2) * 30); g.lineTo(hx - 140 + cos(a2) * 70, hy + sin(a2) * 70); g.stroke(); } } }
   if (o.big) { const s = 0.6 + 0.4 * ss(u / 0.25); g.save(); g.translate(540, 1620); g.rotate(-0.07); g.scale(s, s); rr(g, -330, -100, 660, 200, 24, INK); rr(g, -318, -88, 636, 176, 18, '#FF5A4A'); fitText(g, '3 HOURS', 0, 0, 560, 130, { col: '#FFFFFF' }); g.restore(); }
   grain(g, u); vig(g, 0.28); }
 export function jawBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#E8F4FF'], [1, '#BFD8F0']]); g.fillRect(0, 0, 1080, 1920);
@@ -64,7 +81,7 @@ export function jawBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [[0
   const hjx = cx - 95, hjy = cy - 55, socketX = hjx;   // the joint (condyle socket)
   ell(g, socketX, hjy - 10, 54, 36, '#D8CFBC', 6); g.fillStyle = '#B8AE98'; g.beginPath(); g.arc(socketX + 40, hjy - 6, 30, PI, 0); g.fill(); g.stroke();   // the socket + its bump
   // the jaw (mandible): hinged at the joint; swings open by up to 0.62 rad, then the hinge slides forward past the bump and jams
-  g.save(); g.translate(hjx + 120 * slide, hjy + 20 * slide); g.rotate(0.62 * open + 0.1 * slide);
+  g.save(); g.translate(hjx + 120 * slide, hjy + 20 * slide); g.rotate(0.62 * open + 0.1 * slide - 0.09 * stuck * Math.abs(sin((u - 1.0) * 7)));   // W1g: after it jams, it tries to close and bounces back
   g.fillStyle = '#F4EEDC'; g.strokeStyle = INK; g.lineWidth = 8; g.beginPath(); g.moveTo(-14, -26); g.quadraticCurveTo(-30, 70, 10, 160); g.quadraticCurveTo(160, 220, 320, 120); g.lineTo(330, 70); g.lineTo(60, 70); g.quadraticCurveTo(40, 0, 36, -40); g.closePath(); g.fill(); g.stroke();
   ell(g, 6, -34, 34, 24, '#F4EEDC', 7); for (let i = 0; i < 6; i++) rr(g, 120 + i * 32, 36, 24, 34, 6, '#FFFFFF', 4); g.restore();
   // the stuck flash: a red glow at the joint + CLICK marks + an arrow label
@@ -85,8 +102,8 @@ export function droolBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [
 
 export function crowdBoard(g, u, o = {}) {   // the whole class turns around: three rows of students flip from the back of the head to a staring face, one after another
   room(g, u); const SKINS = ['#EDBA94', '#C8946A', '#8A5A3A', '#F2C9A8', '#A8704A'], HAIRS = ['#2A1E14', '#6A4327', '#D9B25A', '#1A1A20', '#A8502A'];
-  const rows = [[1090, 62, 5, 0.0], [1350, 84, 4, 0.18], [1660, 108, 3, 0.36]]; let n = 0;
-  for (const [y, r, c, d0] of rows) { for (let i = 0; i < c; i++) { n++; const x = 1080 / c * (i + 0.5) + (rnd(n) - 0.5) * 20, k = ss((u - (0.12 + d0 + 0.22 * rnd(n + 9))) / 0.28), sx = Math.abs(cos(k * PI)), hop = Math.max(0, sin(k * PI)) * 14;
+  const rows = [[1090, 62, 5, 0.0], [1350, 84, 4, 0.6], [1660, 108, 3, 1.2]]; let n = 0;
+  for (const [y, r, c, d0] of rows) { for (let i = 0; i < c; i++) { n++; const x = 1080 / c * (i + 0.5) + (rnd(n) - 0.5) * 20, k = ss((u - (0.12 + d0 + 0.5 * rnd(n + 9))) / 0.3), sx = Math.abs(cos(k * PI)), hop = Math.max(0, sin(k * PI)) * 14;
       rr(g, x - r * 1.5, y + r * 1.15, r * 3, r * 0.5, 10, '#E6C48E', 5);
       g.save(); g.translate(x, y - hop); g.scale(max(0.05, sx), 1); g.translate(-x, -y);
       if (k < 0.5) { ell(g, x, y, r * 1.02, r * 1.08, INK); ell(g, x, y, r * 0.94, r, HAIRS[n % 5]); ell(g, x, y + r * 1.4, r * 1.2, r * 0.6, ['#4A90E2', '#7ED321', '#F5A623', '#9B59B6', '#E84A5F'][n % 5], 5); }
