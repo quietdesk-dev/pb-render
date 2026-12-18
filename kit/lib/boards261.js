@@ -132,10 +132,12 @@ export function saladBowl(g, x, y, s, t, o = {}) { g.save(); g.translate(x, y); 
     g.beginPath(); g.arc(0, 6, 16, 0, 7); g.fill(); g.stroke(); g.restore(); }
   g.restore(); }
 // the blood-cleaning machine: (x,y) = the floor point under its centre, s = scale (1 = 360 px tall); o.to = plate point the tubes run to; dark blood out, clean blood back
-export function machine(g, x, y, s, t, o = {}) { const W = 200 * s, H = 360 * s, X0 = x - W / 2, Y0 = y - H;
-  if (o.to) { for (const [d, c] of [[-1, '#7A1020'], [1, '#E8303A']]) { const a = [X0 + (d < 0 ? 0.3 : 0.7) * W, Y0 + 0.62 * H], b = [o.to[0] + d * 10 * s, o.to[1]];
+export function machine(g, x, y, s, t, o = {}) { const W = 200 * s, H = 360 * s, X0 = x - W / 2, Y0 = y - H;   // o.part 'body' | 'tubes' (body before the bed layer, tubes after it)
+  if (o.to && o.part !== 'body') { for (const [d, c] of [[-1, '#7A1020'], [1, '#E8303A']]) { const a = [X0 + (d < 0 ? 0.3 : 0.7) * W, Y0 + 0.62 * H], b = [o.to[0] + d * 10 * s, o.to[1]];
       g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 13 * s; g.beginPath(); g.moveTo(a[0], a[1]); g.bezierCurveTo(a[0], a[1] + 120 * s, b[0], b[1] + 140 * s, b[0], b[1]); g.stroke(); g.strokeStyle = c; g.lineWidth = 8 * s; g.stroke();
-      g.fillStyle = 'rgba(255,220,220,0.9)'; for (let i = 0; i < 4; i++) { const k = fr(i / 4 + t * 0.8 * d), q = (1 - k) ** 3, p = 3 * k * (1 - k) ** 2, r_ = 3 * k * k * (1 - k), w_ = k ** 3; g.beginPath(); g.arc(a[0] * q + a[0] * p + b[0] * r_ + b[0] * w_, a[1] * q + (a[1] + 120 * s) * p + (b[1] + 140 * s) * r_ + b[1] * w_, 3 * s, 0, 7); g.fill(); } } }
+      g.fillStyle = 'rgba(255,220,220,0.9)'; for (let i = 0; i < 4; i++) { const k = fr(i / 4 + t * 0.8 * d), q = (1 - k) ** 3, p = 3 * k * (1 - k) ** 2, r_ = 3 * k * k * (1 - k), w_ = k ** 3; g.beginPath(); g.arc(a[0] * q + a[0] * p + b[0] * r_ + b[0] * w_, a[1] * q + (a[1] + 120 * s) * p + (b[1] + 140 * s) * r_ + b[1] * w_, 3 * s, 0, 7); g.fill(); }
+      g.fillStyle = '#F4F1EA'; g.beginPath(); g.roundRect(b[0] - 9 * s, b[1] - 6 * s, 18 * s, 12 * s, 3 * s); g.fill(); g.lineWidth = 2 * s; g.strokeStyle = INK; g.stroke(); } }
+  if (o.part === 'tubes') return;
   g.fillStyle = '#2A2E3A'; for (const d of [0.18, 0.82]) { g.beginPath(); g.arc(X0 + d * W, y - 8 * s, 12 * s, 0, 7); g.fill(); }
   g.fillStyle = lin(g, X0, 0, X0 + W, 0, [[0, '#F4F6FA'], [0.7, '#D8DEE8'], [1, '#AEB8C8']]); g.beginPath(); g.roundRect(X0, Y0, W, H - 16 * s, 18 * s); g.fill(); g.lineWidth = 5 * s; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#16303A'; g.beginPath(); g.roundRect(X0 + 0.12 * W, Y0 + 0.07 * H, 0.76 * W, 0.24 * H, 8 * s); g.fill(); g.strokeStyle = '#4AFF8A'; g.lineWidth = 3 * s; g.beginPath();

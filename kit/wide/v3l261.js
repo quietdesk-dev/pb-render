@@ -44,6 +44,11 @@ ACTIONS.cramp261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, 
   P.lean += (0.38 + 0.05 * rk) * k; P.head = 0.04 * rk * k;   // this seat's base pose leans back ~0.4: +0.38 = hunched over (lean first, then the hands)
   const Hp = [P.rx, P.ry]; reach(P, 'F', [Hp[0] + 16, Hp[1] - 24], 0.5, false); reach(P, 'B', [Hp[0] + 8, Hp[1] - 20], 0.5, false); P.hF = P.hB = 'palm';
   P.ex = 'pain'; P.mouth = 0.25 + 0.1 * max(0, rk); return P; };
+// dbl261 {at}: standing at the sink, at 'double' he folds forward (lean first), both palms pressed on the belly (hip-relative targets), pain
+ACTIONS.dbl261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), k = ss((t - (o.at ?? 0.3)) / 0.3), rk = sin(t * 2 * PI * 0.8);
+  P.lean += (0.34 + 0.04 * rk) * k; P.head += 0.1 * k; const Hp = [P.rx, P.ry];
+  reach(P, 'F', [Hp[0] + lerp(8, 18, k), Hp[1] - lerp(30, 26, k)], 0.6, false); reach(P, 'B', [Hp[0] + lerp(2, 10, k), Hp[1] - lerp(28, 22, k)], 0.6, false); P.hF = P.hB = k > 0.3 ? 'palm' : 'open';
+  P.ex = k > 0.3 ? 'pain' : 'worried'; P.mouth = 0.15 + 0.25 * k; return P; };
 // present261: the friend behind the couch holds the salad bowl out in front with both hands, beaming, a small bounce
 ACTIONS.present261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 3 * sin(t * 6) * (1 - ss((t - 0.8) / 0.4));
   reach(P, 'F', [S[0] + 36, S[1] - 6 + b], 0.6); reach(P, 'B', [S[0] + 28, S[1] - 2 + b], 0.6); P.hF = P.hB = 'grip'; P.ex = 'happy'; P.mouth = 0.3; P.lean += 0.05; return P; };
@@ -94,10 +99,10 @@ export default function spec() {
   X.whip(c5, { zoom: 0.16 });
   X.board(B.farmBoard, c5, c6, { label: '6 board: germs from dirty farm water', bg: '#6EC6FF', cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 1000, 1.07]], false) });
   // ---------- V7 "Days later, cramps double him over," (bath_m, the mirror): he doubles over at the sink, both hands on his belly ----------
-  const BM = 'bath_m', O7 = { at: tDbl - c6 }, p7 = standOn(X, BM, 'mir', 'hero', 'bellyClutch', O7, 1), z7 = X.headZ(p7, 420);
+  const BM = 'bath_m', O7 = { at: tDbl - c6 }, p7 = standOn(X, BM, 'mir', 'hero', 'dbl261', O7, 1), z7 = X.headZ(p7, 420);
   X.whip(c6, { dx: -150 });
   X.shot(BM, c6, c7, { label: '7 days later cramps double him over (sink)', cam: X.KC(c6, [[c6, p7.hx - 0.2 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97], [c7, p7.hx - 0.1 * p7.r, p7.hy + 1.55 * p7.r, z7 * 1.04]]),
-    people: [X.who('me', p7, [[c6, 'bellyClutch', O7]])], fore: [layer(BM, 'vanity')] });
+    people: [X.who('me', p7, [[c6, 'dbl261', O7]])], fore: [layer(BM, 'vanity')] });
   // ---------- V8 "and he can't leave the bathroom." (bath_s): hunched on the closed toilet lid, clutching his belly, rocking ----------
   const BS = 'bath_s', O8 = { dangle: 1 }, q8 = seated(BS, 'loHip', 'hero', 'cramp261', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 340);
   X.whip(c7, { dx: 150 });
@@ -126,19 +131,19 @@ export default function spec() {
   X.tops(c11, c12, [(g, a, b, t) => { const h = cupF(t); B.cupDraw(g, h[0], h[1] - 0.25 * pd.r, 0.55 * pd.r / 40); }]);
   // ---------- V13 "In the hospital, a machine cleans his blood" (er2_w): in bed, the blood machine beside him (tubes to his arm), the nurse checks it ----------
   const EW = 'er2_w', RE = { ex: 'tired', amp: 0.04, mouth: 0.1 }, pW = X.place(EW, 'head', 'hero', 'sick261', RE, 0.25, 1), nurP = pt(EW, 'nurse');
-  const sd = nurP[0] < pW.hx ? 1 : -1, chest = pt(EW, 'chest'), mX = pW.hx + sd * 2.4 * pW.r, mY = pW.hy + 3.2 * pW.r, mS = 4.2 * pW.r / 360;
+  const sd = nurP[0] < pW.hx ? 1 : -1, chest = pt(EW, 'chest'), mX = pW.hx + sd * 2.4 * pW.r, mY = pW.hy + 1.9 * pW.r, mS = 4.2 * pW.r / 360, tubeTo = [pW.hx - 0.3 * sd * pW.r, pW.hy + 2.9 * pW.r];
   const xa = min(pW.hx - 1.8 * pW.r, mX - 100 * mS - 0.4 * pW.r), xb = max(pW.hx + 1.8 * pW.r, mX + 100 * mS + 0.4 * pW.r), zW = min(X.headZ(pW, 330), 1000 / (xb - xa)), cxW = (xa + xb) / 2, cyW = pW.hy + 1.2 * pW.r;
   X.whip(c12, { dx: 150 });
   X.shot(EW, c12, c13, { label: '13 the hospital: a machine cleans his blood', cam: X.KC(c12, [[c12, cxW, cyW, zW * 0.97], [c13, cxW, cyW - 8, zW * 1.04]]),
     people: [lieMe(pW, c12 - 1, 'sick261', RE)],
-    fore: [layer(EW, 'mid'), (g, tl, v, t) => B.machine(g, mX, mY, mS, t, { to: [lerp(pW.hx, chest[0], 0.6) + sd * 0.6 * pW.r, lerp(pW.hy, chest[1], 0.6) + 0.9 * pW.r] })] });
-  X.key(c12, c13, 'machine', () => [mX - 100 * mS, mY - 360 * mS, mX + 100 * mS, mY]);
+    fore: [(g, tl, v, t) => B.machine(g, mX, mY, mS, t, { part: 'body' }), layer(EW, 'mid'), (g, tl, v, t) => B.machine(g, mX, mY, mS, t, { part: 'tubes', to: tubeTo })] });
   // ---------- V14 [board] "while his kidneys heal." ----------
   X.whip(c13, { zoom: 0.16 });
   X.board(B.kidneyBoard, c13, tGag, { label: '14 board: his kidneys heal', bg: '#2C2A6A', o: { mode: 'heal' }, cam: X.KC(c13, [[c13, 540, 1000, 1.04], [tGag, 540, 980, 1.1]], false) });
-  // ---------- V15 THE GAG starts, HARD CUT (music stops) "Back home," (living_a_day): on the couch, tired; the doorbell, he looks up ----------
+  // ---------- V15 "Back home," (living_a_day): on the couch, tired; the doorbell, he looks up ----------
   const LA = 'living_a_day', q15 = seated(LA, 'couchHip', 'hero', 'couch261', { at: 0.45 }, 1), p15 = q15.p, z15 = X.headZ(p15, 420);
-  X.shot(LA, tGag, c15, { label: '15 gag: back home on the couch', cam: X.KC(tGag, [[tGag, p15.hx + 0.3 * p15.r, p15.hy + 1.35 * p15.r, z15 * 0.98], [c15, p15.hx + 0.3 * p15.r, p15.hy + 1.3 * p15.r, z15 * 1.04]]),
+  X.whip(tGag, { dx: -150 });
+  X.shot(LA, tGag, c15, { label: '15 back home on the couch', cam: X.KC(tGag, [[tGag, p15.hx + 0.3 * p15.r, p15.hy + 1.35 * p15.r, z15 * 0.98], [c15, p15.hx + 0.3 * p15.r, p15.hy + 1.3 * p15.r, z15 * 1.04]]),
     people: [X.who('me', p15, [[tGag, 'couch261', q15.o]])], fore: [layer(LA, 'table')] });
   // ---------- V16 "his friend, the one who ate the bacon cheeseburger," (diner, his friend medium): chomping the bacon cheeseburger ----------
   const zP = X.headZ(pal, 420), PB = { gap: 1.05 };
@@ -146,11 +151,10 @@ export default function spec() {
   X.shot(DN, c15, c16, { label: '16 his friend, the one who ate the bacon cheeseburger', cam: X.KC(c15, [[c15, pal.hx - 0.4 * pal.r, pal.hy + 1.15 * pal.r, zP * 0.97], [c16, pal.hx - 0.4 * pal.r, pal.hy + 1.1 * pal.r, zP * 1.05]]),
     people: [X.who('pal', pal, [[c15 - 0.6, 'chomp261', PB]], cut)], fore: [layer(DN, 'mid')] });
   X.key(c15, c16, 'burger', (t) => { const c = X.jointAt(pal, 'chomp261', (t ?? c15) - c15 + 0.6, PB, 'CF'), s = 0.45 * pal.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
-  // ---------- V17 "drops off a get-well salad." (living_b_day): the friend behind the couch holds out a salad with a red bow; he stares ----------
+  // ---------- V17 THE TWIST, HARD CUT (music stops, low hit) "drops off a get-well salad." (living_b_day): the friend behind the couch holds out a salad with a red bow; he stares ----------
   const LB = 'living_b_day', mf = standOn(X, LB, 'behind', 'pal', 'present261', {}, -1), q17 = seated(LB, 'couchHip', 'hero', 'stare261', {}, 1), p17 = q17.p, hipB = X.jointAt(mf, 'present261', 0, {}, 'H')[1] + 0.3 * mf.r;
   const L17 = min(mf.hx, p17.hx) - 1.8 * mf.r, R17 = max(mf.hx, p17.hx) + 1.8 * mf.r, z17 = min(X.headZ(mf, 360), 1000 / (R17 - L17)), cx17 = (L17 + R17) / 2, cy17 = (mf.hy + p17.hy) / 2 + 0.9 * mf.r;
   const hands = (t) => { const a = X.jointAt(mf, 'present261', t - c16, {}, 'CF'), b = X.jointAt(mf, 'present261', t - c16, {}, 'CB'); return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
-  X.whip(c16, { dx: -150 });
   X.shot(LB, c16, END, { label: '17 gag: he drops off a get-well salad', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.98], [END, cx17, cy17 - 6, z17 * 1.05]]),
     people: [X.who('pal', mf, [[c16, 'present261', {}]], { clipBelow: hipB }), { ...X.who('me', p17, [[c16, 'stare261', q17.o]]), front: true, yaw: mf.hx > p17.hx ? 0.7 : -0.7 }], fore: [layer(LB, 'couch')] });
   X.tops(c16, END, [(g, a, b, t) => { const h = hands(t); B.saladBowl(g, h[0], h[1] + 0.02 * mf.r, mf.r / 190, t, { bow: 1, plastic: 1 }); }]);
@@ -160,6 +164,6 @@ export default function spec() {
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
   X.caps({ em: ['vegetables', 'died', 'diner', 'burger', 'salad', 'healthy', 'lettuce', 'germs', 'dirty', 'cramps', 'bathroom', 'gut', 'poison', 'blood', 'kidneys', 'pees', 'hospital', 'machine', 'heal', 'home', 'friend', 'cheeseburger', 'get-well'], yAt: () => 1480 });
   X.sf(c1 - 0.1, 'whoosh', -12); X.sf(c1 + 0.15, 'beep', -18); X.sf(c1 + 0.6, 'beep', -18); X.sf(c3 + 0.5, 'thump', -14); X.sf(c5 - 0.1, 'whoosh', -11); X.sf(c8 - 0.1, 'whoosh', -11);
-  X.sf(c12 + 0.2, 'beep', -20); X.sf(c13 - 0.1, 'whoosh', -12); X.sf(tGag, 'lowhit', -9); X.sf(tGag + 0.35, 'ding', -14);
-  return X.done({ music: { t0: 0, t1: tGag }, beds: [[0, c1, 'room'], [c1, c2, 'ward'], [c12, c13, 'ward']] });
+  X.sf(c12 + 0.2, 'beep', -20); X.sf(c13 - 0.1, 'whoosh', -12); X.sf(tGag + 0.35, 'ding', -14); X.sf(c16, 'lowhit', -9);
+  return X.done({ music: { t0: 0, t1: c16 }, beds: [[0, c1, 'room'], [c1, c2, 'ward'], [c12, c13, 'ward']] });
 }
