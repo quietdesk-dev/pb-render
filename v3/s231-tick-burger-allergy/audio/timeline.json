@@ -1,0 +1,617 @@
+{
+ "s231_001": {
+  "start": 0.0,
+  "end": 3.155,
+  "onsets": [],
+  "text": "This guy ate a burger and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.526,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.751
+   ],
+   [
+    "burger",
+    0.826,
+    1.176
+   ],
+   [
+    "and",
+    1.226,
+    1.301
+   ],
+   [
+    "almost",
+    1.351,
+    1.71
+   ],
+   [
+    "died.",
+    1.776,
+    2.15
+   ],
+   [
+    "Here's",
+    2.351,
+    2.601
+   ],
+   [
+    "why.",
+    2.676,
+    3.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s231_002": {
+  "start": 3.155,
+  "end": 5.595,
+  "onsets": [],
+  "text": "On a hike, a tiny tick bites his ankle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    3.426,
+    3.526
+   ],
+   [
+    "a",
+    3.576,
+    3.626
+   ],
+   [
+    "hike,",
+    3.701,
+    3.951
+   ],
+   [
+    "a",
+    4.026,
+    4.076
+   ],
+   [
+    "tiny",
+    4.151,
+    4.52
+   ],
+   [
+    "tick",
+    4.601,
+    4.74
+   ],
+   [
+    "bites",
+    4.851,
+    5.101
+   ],
+   [
+    "his",
+    5.126,
+    5.226
+   ],
+   [
+    "ankle.",
+    5.276,
+    5.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s231_003": {
+  "start": 5.595,
+  "end": 8.765,
+  "onsets": [],
+  "text": "A few weeks later, he grills burgers and eats two.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    5.951,
+    5.976
+   ],
+   [
+    "few",
+    6.026,
+    6.176
+   ],
+   [
+    "weeks",
+    6.226,
+    6.451
+   ],
+   [
+    "later,",
+    6.501,
+    6.751
+   ],
+   [
+    "he",
+    6.801,
+    6.876
+   ],
+   [
+    "grills",
+    6.926,
+    7.251
+   ],
+   [
+    "burgers",
+    7.326,
+    7.726
+   ],
+   [
+    "and",
+    7.776,
+    7.851
+   ],
+   [
+    "eats",
+    7.901,
+    8.126
+   ],
+   [
+    "two.",
+    8.201,
+    8.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s231_004": {
+  "start": 8.765,
+  "end": 11.235,
+  "onsets": [],
+  "text": "That night, he wakes up covered in itchy hives.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    8.801,
+    8.951
+   ],
+   [
+    "night,",
+    9.001,
+    9.201
+   ],
+   [
+    "he",
+    9.251,
+    9.326
+   ],
+   [
+    "wakes",
+    9.376,
+    9.576
+   ],
+   [
+    "up",
+    9.601,
+    9.74
+   ],
+   [
+    "covered",
+    9.801,
+    10.076
+   ],
+   [
+    "in",
+    10.101,
+    10.176
+   ],
+   [
+    "itchy",
+    10.226,
+    10.476
+   ],
+   [
+    "hives.",
+    10.526,
+    10.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s231_005": {
+  "start": 11.235,
+  "end": 14.155,
+  "onsets": [],
+  "text": "His lips swell, and his throat starts to get tight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    11.301,
+    11.451
+   ],
+   [
+    "lips",
+    11.501,
+    11.701
+   ],
+   [
+    "swell,",
+    11.776,
+    12.101
+   ],
+   [
+    "and",
+    12.151,
+    12.226
+   ],
+   [
+    "his",
+    12.251,
+    12.376
+   ],
+   [
+    "throat",
+    12.451,
+    12.726
+   ],
+   [
+    "starts",
+    12.776,
+    13.051
+   ],
+   [
+    "to",
+    13.101,
+    13.151
+   ],
+   [
+    "get",
+    13.201,
+    13.29
+   ],
+   [
+    "tight.",
+    13.376,
+    13.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s231_006": {
+  "start": 14.155,
+  "end": 17.705,
+  "onsets": [],
+  "text": "His brother rushes him to the ER, where a shot calms it down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.437,
+    14.562
+   ],
+   [
+    "brother",
+    14.612,
+    14.837
+   ],
+   [
+    "rushes",
+    14.912,
+    15.212
+   ],
+   [
+    "him",
+    15.237,
+    15.387
+   ],
+   [
+    "to",
+    15.437,
+    15.487
+   ],
+   [
+    "the",
+    15.512,
+    15.612
+   ],
+   [
+    "ER,",
+    15.687,
+    16.187
+   ],
+   [
+    "where",
+    16.237,
+    16.362
+   ],
+   [
+    "a",
+    16.412,
+    16.462
+   ],
+   [
+    "shot",
+    16.562,
+    16.77
+   ],
+   [
+    "calms",
+    16.912,
+    17.212
+   ],
+   [
+    "it",
+    17.237,
+    17.312
+   ],
+   [
+    "down.",
+    17.362,
+    17.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s231_007": {
+  "start": 17.705,
+  "end": 21.315,
+  "onsets": [],
+  "text": "A blood test shows the tick made him allergic to red meat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    18.137,
+    18.187
+   ],
+   [
+    "blood",
+    18.262,
+    18.51
+   ],
+   [
+    "test",
+    18.587,
+    18.912
+   ],
+   [
+    "shows",
+    18.987,
+    19.237
+   ],
+   [
+    "the",
+    19.287,
+    19.362
+   ],
+   [
+    "tick",
+    19.437,
+    19.687
+   ],
+   [
+    "made",
+    19.737,
+    19.912
+   ],
+   [
+    "him",
+    19.937,
+    20.062
+   ],
+   [
+    "allergic",
+    20.112,
+    20.637
+   ],
+   [
+    "to",
+    20.687,
+    20.762
+   ],
+   [
+    "red",
+    20.812,
+    20.987
+   ],
+   [
+    "meat.",
+    21.037,
+    21.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s231_008": {
+  "start": 21.315,
+  "end": 23.875,
+  "onsets": [],
+  "text": "Now one bite of a burger could do it again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    21.737,
+    21.912
+   ],
+   [
+    "one",
+    21.987,
+    22.162
+   ],
+   [
+    "bite",
+    22.212,
+    22.412
+   ],
+   [
+    "of",
+    22.462,
+    22.512
+   ],
+   [
+    "a",
+    22.512,
+    22.637
+   ],
+   [
+    "burger",
+    22.637,
+    22.937
+   ],
+   [
+    "could",
+    22.987,
+    23.087
+   ],
+   [
+    "do",
+    23.137,
+    23.262
+   ],
+   [
+    "it",
+    23.312,
+    23.362
+   ],
+   [
+    "again.",
+    23.462,
+    23.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s231_009": {
+  "start": 23.875,
+  "end": 27.53,
+  "onsets": [],
+  "text": "For his birthday, his friends bring him a cake made of chicken nuggets.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    24.137,
+    24.237
+   ],
+   [
+    "his",
+    24.262,
+    24.387
+   ],
+   [
+    "birthday,",
+    24.437,
+    24.912
+   ],
+   [
+    "his",
+    24.962,
+    25.087
+   ],
+   [
+    "friends",
+    25.162,
+    25.43
+   ],
+   [
+    "bring",
+    25.487,
+    25.612
+   ],
+   [
+    "him",
+    25.637,
+    25.737
+   ],
+   [
+    "a",
+    25.762,
+    25.812
+   ],
+   [
+    "cake",
+    25.887,
+    26.162
+   ],
+   [
+    "made",
+    26.212,
+    26.412
+   ],
+   [
+    "of",
+    26.437,
+    26.512
+   ],
+   [
+    "chicken",
+    26.587,
+    26.912
+   ],
+   [
+    "nuggets.",
+    26.962,
+    27.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
