@@ -77,7 +77,7 @@ export default function spec() {
   const c14 = w(8, 'His') - 0.05, c15 = w(8, 'him') - 0.05, c16 = w(8, 'then') - 0.05, c17 = w(8, 'surgery') - 0.05, tGag = w(9, 'When') - 0.05, c19 = w(9, 'asks') - 0.05;
   // ---------- V1 FRAME 0: on the couch (living_a_day), gaming, controller in one hand, the other pressing his belly, sweating ----------
   const LD = 'living_a_day', o1 = { bellyAt: -1 }, q1 = seated(LD, 'couchHip', 'hero', 'game239', o1), p1 = q1.p, z1 = X.headZ(p1, 420);
-  X.shot(LD, 0, c1, { label: '1 gaming, a hand on his aching belly', cam: X.KC(0, [[0, p1.hx + 0.2 * p1.r, p1.hy + (960 - 880) / z1, z1 * 0.97], [c1, p1.hx + 0.2 * p1.r, p1.hy + (960 - 880) / (z1 * 1.05), z1 * 1.05]]),
+  X.shot(LD, 0, c1, { label: '1 gaming, a hand on his aching belly', cam: X.KC(0, [[0, p1.hx + 0.2 * p1.r, p1.hy + 330 / z1, z1 * 0.97], [c1, p1.hx + 0.2 * p1.r, p1.hy + 330 / (z1 * 1.05), z1 * 1.05]]),
     people: [X.who('me', p1, [[-1, 'game239', o1]])], fore: [ache(p1, 'game239', o1, -1), sweatAt(p1, 'game239', o1, -1)] });
   // ---------- V2 "almost died." flash-forward: propped up in the ER bed, eyes shut, the monitor alarm (er2_a) ----------
   const EA = 'er2_a', o2 = { ex: 'asleep', shake: 1 }, p2 = propped(EA, 'hero', 'bedUp239', o2), z2 = X.headZ(p2, 380);
@@ -101,7 +101,7 @@ export default function spec() {
   // ---------- V6 "and keeps playing.": the couch in the evening (living_a), back at the game, the hand on his belly ----------
   const LA = 'living_a', o6 = { bellyAt: -1, ex: 'focus' }, q6 = seated(LA, 'couchHip', 'hero', 'game239', o6), p6 = q6.p, z6 = X.headZ(p6, 400);
   X.whip(c5, { dx: -150 });
-  X.shot(LA, c5, c6, { label: '6 and keeps playing (evening)', cam: X.KC(c5, [[c5, p6.hx - 0.3 * p6.r, p6.hy + (960 - 880) / z6, z6 * 0.97], [c6, p6.hx - 0.3 * p6.r, p6.hy + (960 - 880) / (z6 * 1.05), z6 * 1.05]]),
+  X.shot(LA, c5, c6, { label: '6 and keeps playing (evening)', cam: X.KC(c5, [[c5, p6.hx - 0.3 * p6.r, p6.hy + 330 / z6, z6 * 0.97], [c6, p6.hx - 0.3 * p6.r, p6.hy + 330 / (z6 * 1.05), z6 * 1.05]]),
     people: [X.who('me', p6, [[c5 - 1, 'game239', o6]])], fore: [ache(p6, 'game239', o6, c5 - 1, 'CB', 0.7)] });
   // ---------- V7 "By night, the pain": the bedroom wall clock (bed_teen_a_dark insert), the hands spin to 11 PM ----------
   const BD = 'bed_teen_a_dark', CK = pt(BD, 'clock'), Rc = 0.16 * ppm(BD, 'clock'), zC = 1.7, cyC = max(CK[1] + 160, 960 / zC + 8);
