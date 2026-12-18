@@ -102,7 +102,7 @@ export function droolBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [
 
 export function crowdBoard(g, u, o = {}) {   // the whole class turns around: three rows of students flip from the back of the head to a staring face, one after another
   room(g, u); const SKINS = ['#EDBA94', '#C8946A', '#8A5A3A', '#F2C9A8', '#A8704A'], HAIRS = ['#2A1E14', '#6A4327', '#D9B25A', '#1A1A20', '#A8502A'];
-  const rows = [[1090, 62, 5, 0.0], [1350, 84, 4, 0.6], [1660, 108, 3, 1.2]]; let n = 0;
+  const rows = [[1090, 62, 5, 0.0], [1350, 84, 4, 0.7], [1660, 108, 3, 1.4]]; let n = 0;
   for (const [y, r, c, d0] of rows) { for (let i = 0; i < c; i++) { n++; const x = 1080 / c * (i + 0.5) + (rnd(n) - 0.5) * 20, k = ss((u - (0.12 + d0 + 0.5 * rnd(n + 9))) / 0.3), sx = Math.abs(cos(k * PI)), hop = Math.max(0, sin(k * PI)) * 14;
       rr(g, x - r * 1.5, y + r * 1.15, r * 3, r * 0.5, 10, '#E6C48E', 5);
       g.save(); g.translate(x, y - hop); g.scale(max(0.05, sx), 1); g.translate(-x, -y);
