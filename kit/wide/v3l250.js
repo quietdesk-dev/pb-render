@@ -61,7 +61,8 @@ export default function spec() {
   const earOf = (p, act, o, t0, sd = 1) => { const h0 = X.jointAt(p, act, 0, o, 'Hd'); return (t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); return [p.hx + (h[0] - h0[0]) + sd * p.f * 0.9 * p.r, p.hy + (h[1] - h0[1]) + 0.12 * p.r]; }; };
   const backHand = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'CB');
   const swabOn = (p, act, o, t0) => (g, tl, v, t) => { const e = earOf(p, act, o, t0, -1)(t), d = o.wig ? pump250(t - t0) : 0, h = backHand(p, act, o, t0)(t);   // W2y: the swab runs from his FIST (CB = the drawn fist, checked on the dry 'ar' log) into the ear; it slides in with the pump
-    B.swab(g, h, [e[0] + p.f * 0.08 * d * p.r, e[1]], p.r); };
+    const E = [e[0] + p.f * (0.03 + 0.08 * d) * p.r, e[1] - 0.3 * p.r], L = Math.hypot(E[0] - h[0], E[1] - h[1]) || 1, k = 0.55 - 0.16;   // tip at the drawn ear (gate stills); only ~0.16 r of stick shows past the fist (a short swab, not a chopstick)
+    B.swab(g, [h[0] + (E[0] - h[0]) / L * k * p.r, h[1] + (E[1] - h[1]) / L * k * p.r], E, p.r); };
   const ringOn = (p, act, o, t0, from = -99) => (g, tl, v, t) => { if (t >= from) B.rings(g, earOf(p, act, o, t0)(t), p.r, t, p.f, ss((t - from) / 0.2)); };
   const desk = (ang, key = 'head', y) => { const m = ppm(ang, key); return [pt(ang, key)[0], (y ?? pt(ang, 'deskTop')[1]) - 0.4 * m, m]; };
   const HM = 0.45;   // real-scale standing adults in the kitchen
