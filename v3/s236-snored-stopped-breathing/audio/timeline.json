@@ -1,0 +1,627 @@
+{
+ "s236_001": {
+  "start": 0.0,
+  "end": 3.535,
+  "onsets": [],
+  "text": "This guy snored so loud, he stopped breathing. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "snored",
+    0.576,
+    0.951
+   ],
+   [
+    "so",
+    1.001,
+    1.176
+   ],
+   [
+    "loud,",
+    1.226,
+    1.576
+   ],
+   [
+    "he",
+    1.626,
+    1.701
+   ],
+   [
+    "stopped",
+    1.751,
+    1.95
+   ],
+   [
+    "breathing.",
+    2.076,
+    2.47
+   ],
+   [
+    "Here's",
+    2.751,
+    3.001
+   ],
+   [
+    "why.",
+    3.076,
+    3.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s236_002": {
+  "start": 3.535,
+  "end": 6.595,
+  "onsets": [],
+  "text": "In his dorm, his roommate sleeps with a pillow over his head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    3.751,
+    3.801
+   ],
+   [
+    "his",
+    3.826,
+    3.951
+   ],
+   [
+    "dorm,",
+    4.026,
+    4.301
+   ],
+   [
+    "his",
+    4.351,
+    4.476
+   ],
+   [
+    "roommate",
+    4.551,
+    4.901
+   ],
+   [
+    "sleeps",
+    4.976,
+    5.301
+   ],
+   [
+    "with",
+    5.326,
+    5.426
+   ],
+   [
+    "a",
+    5.451,
+    5.476
+   ],
+   [
+    "pillow",
+    5.551,
+    5.901
+   ],
+   [
+    "over",
+    5.926,
+    6.101
+   ],
+   [
+    "his",
+    6.126,
+    6.251
+   ],
+   [
+    "head.",
+    6.301,
+    6.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s236_003": {
+  "start": 6.595,
+  "end": 9.105,
+  "onsets": [],
+  "text": "One night, the snoring just stops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    6.976,
+    7.151
+   ],
+   [
+    "night,",
+    7.201,
+    7.4
+   ],
+   [
+    "the",
+    7.476,
+    7.551
+   ],
+   [
+    "snoring",
+    7.626,
+    8.101
+   ],
+   [
+    "just",
+    8.151,
+    8.326
+   ],
+   [
+    "stops.",
+    8.376,
+    8.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s236_004": {
+  "start": 9.105,
+  "end": 12.085,
+  "onsets": [],
+  "text": "His throat goes loose and closes, and no air gets in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    9.176,
+    9.301
+   ],
+   [
+    "throat",
+    9.376,
+    9.651
+   ],
+   [
+    "goes",
+    9.701,
+    9.926
+   ],
+   [
+    "loose",
+    10.001,
+    10.251
+   ],
+   [
+    "and",
+    10.301,
+    10.376
+   ],
+   [
+    "closes,",
+    10.426,
+    10.901
+   ],
+   [
+    "and",
+    10.951,
+    11.026
+   ],
+   [
+    "no",
+    11.076,
+    11.251
+   ],
+   [
+    "air",
+    11.326,
+    11.501
+   ],
+   [
+    "gets",
+    11.551,
+    11.776
+   ],
+   [
+    "in.",
+    11.826,
+    12.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s236_005": {
+  "start": 12.085,
+  "end": 15.285,
+  "onsets": [],
+  "text": "Then he gasps, chokes, and starts snoring again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    12.426,
+    12.526
+   ],
+   [
+    "he",
+    12.551,
+    12.651
+   ],
+   [
+    "gasps,",
+    12.726,
+    13.22
+   ],
+   [
+    "chokes,",
+    13.301,
+    13.676
+   ],
+   [
+    "and",
+    13.726,
+    13.801
+   ],
+   [
+    "starts",
+    13.851,
+    14.151
+   ],
+   [
+    "snoring",
+    14.226,
+    14.601
+   ],
+   [
+    "again.",
+    14.651,
+    14.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s236_006": {
+  "start": 15.285,
+  "end": 17.925,
+  "onsets": [],
+  "text": "It happens all night, and he never remembers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    15.546,
+    15.621
+   ],
+   [
+    "happens",
+    15.671,
+    16.021
+   ],
+   [
+    "all",
+    16.071,
+    16.271
+   ],
+   [
+    "night,",
+    16.321,
+    16.546
+   ],
+   [
+    "and",
+    16.596,
+    16.671
+   ],
+   [
+    "he",
+    16.696,
+    16.771
+   ],
+   [
+    "never",
+    16.821,
+    17.046
+   ],
+   [
+    "remembers.",
+    17.096,
+    17.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s236_007": {
+  "start": 17.925,
+  "end": 21.245,
+  "onsets": [],
+  "text": "In class the next day, he falls asleep in the middle of a test.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    18.121,
+    18.196
+   ],
+   [
+    "class",
+    18.246,
+    18.546
+   ],
+   [
+    "the",
+    18.596,
+    18.646
+   ],
+   [
+    "next",
+    18.696,
+    18.92
+   ],
+   [
+    "day,",
+    18.996,
+    19.221
+   ],
+   [
+    "he",
+    19.296,
+    19.371
+   ],
+   [
+    "falls",
+    19.446,
+    19.671
+   ],
+   [
+    "asleep",
+    19.721,
+    20.171
+   ],
+   [
+    "in",
+    20.221,
+    20.321
+   ],
+   [
+    "the",
+    20.321,
+    20.371
+   ],
+   [
+    "middle",
+    20.421,
+    20.646
+   ],
+   [
+    "of",
+    20.696,
+    20.746
+   ],
+   [
+    "a",
+    20.746,
+    20.871
+   ],
+   [
+    "test.",
+    20.871,
+    21.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s236_008": {
+  "start": 21.245,
+  "end": 24.965,
+  "onsets": [],
+  "text": "A sleep test shows he stopped breathing hundreds of times in one night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.671,
+    21.721
+   ],
+   [
+    "sleep",
+    21.796,
+    22.071
+   ],
+   [
+    "test",
+    22.121,
+    22.396
+   ],
+   [
+    "shows",
+    22.446,
+    22.646
+   ],
+   [
+    "he",
+    22.671,
+    22.746
+   ],
+   [
+    "stopped",
+    22.796,
+    23.096
+   ],
+   [
+    "breathing",
+    23.146,
+    23.471
+   ],
+   [
+    "hundreds",
+    23.521,
+    23.896
+   ],
+   [
+    "of",
+    23.921,
+    23.971
+   ],
+   [
+    "times",
+    24.021,
+    24.396
+   ],
+   [
+    "in",
+    24.421,
+    24.471
+   ],
+   [
+    "one",
+    24.521,
+    24.696
+   ],
+   [
+    "night.",
+    24.746,
+    24.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s236_009": {
+  "start": 24.965,
+  "end": 29.87,
+  "onsets": [],
+  "text": "Now he sleeps in an air mask, so quiet his roommate keeps checking if he's breathing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.396,
+    25.621
+   ],
+   [
+    "he",
+    25.671,
+    25.746
+   ],
+   [
+    "sleeps",
+    25.821,
+    26.146
+   ],
+   [
+    "in",
+    26.196,
+    26.246
+   ],
+   [
+    "an",
+    26.271,
+    26.346
+   ],
+   [
+    "air",
+    26.421,
+    26.571
+   ],
+   [
+    "mask,",
+    26.621,
+    27.02
+   ],
+   [
+    "so",
+    27.221,
+    27.346
+   ],
+   [
+    "quiet",
+    27.421,
+    27.746
+   ],
+   [
+    "his",
+    27.771,
+    27.896
+   ],
+   [
+    "roommate",
+    27.971,
+    28.27
+   ],
+   [
+    "keeps",
+    28.371,
+    28.596
+   ],
+   [
+    "checking",
+    28.671,
+    29.021
+   ],
+   [
+    "if",
+    29.071,
+    29.146
+   ],
+   [
+    "he's",
+    29.171,
+    29.321
+   ],
+   [
+    "breathing.",
+    29.371,
+    29.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
