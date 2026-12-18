@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s257_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy scratched a bug bite and couldn't walk. Here's why.",
+  "file": "audio/s257_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s257_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Out in the backyard, a mosquito bites him on the ankle.",
+  "file": "audio/s257_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s257_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night in bed, he scratches it until it bleeds.",
+  "file": "audio/s257_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s257_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs from under his fingernails slip into the tiny cut.",
+  "file": "audio/s257_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s257_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By morning, his lower leg is swollen up and hot to the touch.",
+  "file": "audio/s257_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s257_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tries to walk to the kitchen, and the pain drops him to the floor.",
+  "file": "audio/s257_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s257_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, he gets antibiotics through a needle in his arm.",
+  "file": "audio/s257_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s257_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next summer, he sits in the backyard in a winter coat, sweating, while his friends eat burgers.",
+  "file": "audio/s257_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

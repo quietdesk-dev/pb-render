@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s254_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stubbed his toe so hard, it broke. Here's what happened.",
+  "file": "audio/s254_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s254_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Late at night, he walks into the dark kitchen for a snack.",
+  "file": "audio/s254_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s254_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His little toe slams full speed into a chair leg.",
+  "file": "audio/s254_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s254_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside his foot, the tiny bone at the end of that toe cracks.",
+  "file": "audio/s254_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s254_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By morning, his toe is so swollen, his sock won't go on.",
+  "file": "audio/s254_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s254_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the clinic, an X-ray shows the crack.",
+  "file": "audio/s254_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s254_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor tapes the broken toe to the one next to it, and he limps for weeks.",
+  "file": "audio/s254_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s254_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his mom has glow sticks taped to every chair leg, and the kitchen at night looks like a dance party.",
+  "file": "audio/s254_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

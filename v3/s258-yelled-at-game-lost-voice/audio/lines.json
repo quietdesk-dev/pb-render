@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s258_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy yelled at his game and lost his voice. Here's why.",
+  "file": "audio/s258_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s258_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Late at night, his team is losing, and he screams into his headset.",
+  "file": "audio/s258_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s258_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Suddenly, his voice cracks and goes rough.",
+  "file": "audio/s258_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s258_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside his throat, a tiny blood vessel on his vocal cords bursts.",
+  "file": "audio/s258_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s258_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He keeps yelling anyway, until only a squeak comes out.",
+  "file": "audio/s258_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s258_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, his mom asks him something, and nothing comes out.",
+  "file": "audio/s258_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s258_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor slides a tiny camera into his throat and sees the bleed.",
+  "file": "audio/s258_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s258_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's not allowed to talk, or even whisper, for days.",
+  "file": "audio/s258_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s258_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His team wins the next match, and they say it's because he can't talk.",
+  "file": "audio/s258_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

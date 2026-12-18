@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s260_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy bit his nails and ended up in the ER. Here's why.",
+  "file": "audio/s260_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s260_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "During a test, he chews his nails right down to the skin.",
+  "file": "audio/s260_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s260_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he rips off a strip of skin next to his thumbnail.",
+  "file": "audio/s260_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s260_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs from his mouth get into the tiny cut.",
+  "file": "audio/s260_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s260_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the next day, the side of his thumb is swollen and throbbing.",
+  "file": "audio/s260_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s260_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A painful bump full of pus puffs up next to the nail.",
+  "file": "audio/s260_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s260_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, the doctor numbs his thumb and drains it.",
+  "file": "audio/s260_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s260_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his mom paints his nails with bitter polish, and his whole soccer team asks where he got his manicure.",
+  "file": "audio/s260_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s261_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate his vegetables and almost died. Here's why.",
+  "file": "audio/s261_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s261_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a diner, he skips the burger and orders a salad to be healthy.",
+  "file": "audio/s261_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s261_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But the lettuce carries germs from dirty farm water.",
+  "file": "audio/s261_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s261_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Days later, cramps double him over, and he can't leave the bathroom.",
+  "file": "audio/s261_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s261_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside his gut, the germs make a poison that leaks into his blood.",
+  "file": "audio/s261_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s261_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The poison wrecks his kidneys, and he barely pees at all.",
+  "file": "audio/s261_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s261_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the hospital, a machine cleans his blood while his kidneys heal.",
+  "file": "audio/s261_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s261_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back home, his friend, the one who ate the bacon cheeseburger, drops off a get-well salad.",
+  "file": "audio/s261_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
