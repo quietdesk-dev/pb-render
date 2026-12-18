@@ -1,0 +1,657 @@
+{
+ "s275_001": {
+  "start": 0.0,
+  "end": 3.935,
+  "onsets": [],
+  "text": "This guy carried every bag at once and needed surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "carried",
+    0.576,
+    0.851
+   ],
+   [
+    "every",
+    0.901,
+    1.151
+   ],
+   [
+    "bag",
+    1.201,
+    1.426
+   ],
+   [
+    "at",
+    1.501,
+    1.576
+   ],
+   [
+    "once",
+    1.576,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "needed",
+    2.026,
+    2.301
+   ],
+   [
+    "surgery.",
+    2.376,
+    2.88
+   ],
+   [
+    "Here's",
+    3.151,
+    3.401
+   ],
+   [
+    "why.",
+    3.476,
+    3.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s275_002": {
+  "start": 3.935,
+  "end": 7.615,
+  "onsets": [],
+  "text": "After a big shopping trip, the car is packed with groceries.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    4.301,
+    4.526
+   ],
+   [
+    "a",
+    4.551,
+    4.601
+   ],
+   [
+    "big",
+    4.676,
+    4.851
+   ],
+   [
+    "shopping",
+    4.926,
+    5.326
+   ],
+   [
+    "trip,",
+    5.376,
+    5.54
+   ],
+   [
+    "the",
+    5.626,
+    5.676
+   ],
+   [
+    "car",
+    5.751,
+    6.026
+   ],
+   [
+    "is",
+    6.051,
+    6.151
+   ],
+   [
+    "packed",
+    6.226,
+    6.501
+   ],
+   [
+    "with",
+    6.526,
+    6.65
+   ],
+   [
+    "groceries.",
+    6.701,
+    7.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s275_003": {
+  "start": 7.615,
+  "end": 10.805,
+  "onsets": [],
+  "text": "He won't make two trips, so he hooks every bag on his arms.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.676,
+    7.751
+   ],
+   [
+    "won't",
+    7.801,
+    7.976
+   ],
+   [
+    "make",
+    8.001,
+    8.13
+   ],
+   [
+    "two",
+    8.251,
+    8.426
+   ],
+   [
+    "trips,",
+    8.501,
+    8.826
+   ],
+   [
+    "so",
+    8.901,
+    9.001
+   ],
+   [
+    "he",
+    9.026,
+    9.101
+   ],
+   [
+    "hooks",
+    9.151,
+    9.376
+   ],
+   [
+    "every",
+    9.426,
+    9.676
+   ],
+   [
+    "bag",
+    9.726,
+    9.976
+   ],
+   [
+    "on",
+    10.001,
+    10.076
+   ],
+   [
+    "his",
+    10.101,
+    10.226
+   ],
+   [
+    "arms.",
+    10.276,
+    10.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s275_004": {
+  "start": 10.805,
+  "end": 14.605,
+  "onsets": [],
+  "text": "At the back door, the case of water slips, and he jerks his arm up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    11.151,
+    11.226
+   ],
+   [
+    "the",
+    11.251,
+    11.301
+   ],
+   [
+    "back",
+    11.351,
+    11.52
+   ],
+   [
+    "door,",
+    11.626,
+    11.876
+   ],
+   [
+    "the",
+    11.926,
+    11.976
+   ],
+   [
+    "case",
+    12.026,
+    12.251
+   ],
+   [
+    "of",
+    12.276,
+    12.351
+   ],
+   [
+    "water",
+    12.401,
+    12.651
+   ],
+   [
+    "slips,",
+    12.726,
+    13.051
+   ],
+   [
+    "and",
+    13.101,
+    13.176
+   ],
+   [
+    "he",
+    13.201,
+    13.276
+   ],
+   [
+    "jerks",
+    13.326,
+    13.601
+   ],
+   [
+    "his",
+    13.626,
+    13.726
+   ],
+   [
+    "arm",
+    13.776,
+    14.001
+   ],
+   [
+    "up.",
+    14.026,
+    14.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s275_005": {
+  "start": 14.605,
+  "end": 17.455,
+  "onsets": [],
+  "text": "Something in his elbow snaps like a rubber band.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Something",
+    14.931,
+    15.281
+   ],
+   [
+    "in",
+    15.331,
+    15.381
+   ],
+   [
+    "his",
+    15.406,
+    15.531
+   ],
+   [
+    "elbow",
+    15.581,
+    15.956
+   ],
+   [
+    "snaps",
+    16.056,
+    16.456
+   ],
+   [
+    "like",
+    16.506,
+    16.656
+   ],
+   [
+    "a",
+    16.681,
+    16.731
+   ],
+   [
+    "rubber",
+    16.806,
+    17.056
+   ],
+   [
+    "band.",
+    17.106,
+    17.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s275_006": {
+  "start": 17.455,
+  "end": 20.265,
+  "onsets": [],
+  "text": "His bicep rolls up into a lump near his shoulder.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.806,
+    17.931
+   ],
+   [
+    "bicep",
+    17.981,
+    18.381
+   ],
+   [
+    "rolls",
+    18.431,
+    18.706
+   ],
+   [
+    "up",
+    18.731,
+    18.856
+   ],
+   [
+    "into",
+    18.881,
+    19.081
+   ],
+   [
+    "a",
+    19.131,
+    19.181
+   ],
+   [
+    "lump",
+    19.256,
+    19.481
+   ],
+   [
+    "near",
+    19.531,
+    19.681
+   ],
+   [
+    "his",
+    19.706,
+    19.806
+   ],
+   [
+    "shoulder.",
+    19.881,
+    20.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s275_007": {
+  "start": 20.265,
+  "end": 23.445,
+  "onsets": [],
+  "text": "The doctor says the tendon tore right off the bone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.631,
+    20.681
+   ],
+   [
+    "doctor",
+    20.731,
+    21.156
+   ],
+   [
+    "says",
+    21.231,
+    21.456
+   ],
+   [
+    "the",
+    21.506,
+    21.556
+   ],
+   [
+    "tendon",
+    21.606,
+    21.956
+   ],
+   [
+    "tore",
+    22.031,
+    22.331
+   ],
+   [
+    "right",
+    22.406,
+    22.581
+   ],
+   [
+    "off",
+    22.631,
+    22.806
+   ],
+   [
+    "the",
+    22.856,
+    22.906
+   ],
+   [
+    "bone.",
+    22.956,
+    23.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s275_008": {
+  "start": 23.445,
+  "end": 26.535,
+  "onsets": [],
+  "text": "A few days later, a surgeon sews it back on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    23.806,
+    23.856
+   ],
+   [
+    "few",
+    23.906,
+    24.056
+   ],
+   [
+    "days",
+    24.081,
+    24.306
+   ],
+   [
+    "later,",
+    24.356,
+    24.656
+   ],
+   [
+    "a",
+    24.756,
+    24.806
+   ],
+   [
+    "surgeon",
+    24.881,
+    25.281
+   ],
+   [
+    "sews",
+    25.356,
+    25.581
+   ],
+   [
+    "it",
+    25.606,
+    25.656
+   ],
+   [
+    "back",
+    25.706,
+    25.931
+   ],
+   [
+    "on.",
+    25.981,
+    26.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s275_009": {
+  "start": 26.535,
+  "end": 30.51,
+  "onsets": [],
+  "text": "Back home in a sling, his mom shows him the eggs. Not one cracked.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    26.581,
+    26.806
+   ],
+   [
+    "home",
+    26.856,
+    27.156
+   ],
+   [
+    "in",
+    27.181,
+    27.231
+   ],
+   [
+    "a",
+    27.256,
+    27.306
+   ],
+   [
+    "sling,",
+    27.406,
+    27.756
+   ],
+   [
+    "his",
+    27.831,
+    27.956
+   ],
+   [
+    "mom",
+    28.031,
+    28.356
+   ],
+   [
+    "shows",
+    28.431,
+    28.631
+   ],
+   [
+    "him",
+    28.656,
+    28.756
+   ],
+   [
+    "the",
+    28.781,
+    28.881
+   ],
+   [
+    "eggs.",
+    28.956,
+    29.29
+   ],
+   [
+    "Not",
+    29.531,
+    29.706
+   ],
+   [
+    "one",
+    29.756,
+    29.931
+   ],
+   [
+    "cracked.",
+    30.006,
+    30.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
