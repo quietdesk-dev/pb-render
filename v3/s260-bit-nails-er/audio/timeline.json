@@ -1,0 +1,632 @@
+{
+ "s260_001": {
+  "start": 0.0,
+  "end": 3.955,
+  "onsets": [],
+  "text": "This guy bit his nails and ended up in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.551
+   ],
+   [
+    "bit",
+    0.626,
+    0.751
+   ],
+   [
+    "his",
+    0.776,
+    0.901
+   ],
+   [
+    "nails",
+    0.976,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "ended",
+    1.576,
+    1.826
+   ],
+   [
+    "up",
+    1.901,
+    2.001
+   ],
+   [
+    "in",
+    2.026,
+    2.126
+   ],
+   [
+    "the",
+    2.126,
+    2.176
+   ],
+   [
+    "ER.",
+    2.526,
+    2.776
+   ],
+   [
+    "Here's",
+    3.151,
+    3.401
+   ],
+   [
+    "why.",
+    3.476,
+    3.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s260_002": {
+  "start": 3.955,
+  "end": 7.255,
+  "onsets": [],
+  "text": "During a test, he chews his nails right down to the skin.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "During",
+    4.251,
+    4.476
+   ],
+   [
+    "a",
+    4.501,
+    4.551
+   ],
+   [
+    "test,",
+    4.626,
+    4.951
+   ],
+   [
+    "he",
+    5.001,
+    5.076
+   ],
+   [
+    "chews",
+    5.126,
+    5.376
+   ],
+   [
+    "his",
+    5.401,
+    5.526
+   ],
+   [
+    "nails",
+    5.601,
+    6.001
+   ],
+   [
+    "right",
+    6.076,
+    6.301
+   ],
+   [
+    "down",
+    6.351,
+    6.601
+   ],
+   [
+    "to",
+    6.651,
+    6.701
+   ],
+   [
+    "the",
+    6.726,
+    6.776
+   ],
+   [
+    "skin.",
+    6.851,
+    7.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s260_003": {
+  "start": 7.255,
+  "end": 10.085,
+  "onsets": [],
+  "text": "Then he rips off a strip of skin next to his thumbnail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.626,
+    7.726
+   ],
+   [
+    "he",
+    7.751,
+    7.826
+   ],
+   [
+    "rips",
+    7.876,
+    8.051
+   ],
+   [
+    "off",
+    8.101,
+    8.251
+   ],
+   [
+    "a",
+    8.276,
+    8.301
+   ],
+   [
+    "strip",
+    8.351,
+    8.576
+   ],
+   [
+    "of",
+    8.601,
+    8.676
+   ],
+   [
+    "skin",
+    8.751,
+    9.076
+   ],
+   [
+    "next",
+    9.126,
+    9.351
+   ],
+   [
+    "to",
+    9.376,
+    9.426
+   ],
+   [
+    "his",
+    9.451,
+    9.576
+   ],
+   [
+    "thumbnail.",
+    9.626,
+    10.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s260_004": {
+  "start": 10.085,
+  "end": 13.125,
+  "onsets": [],
+  "text": "Germs from his mouth get into the tiny cut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    10.476,
+    10.876
+   ],
+   [
+    "from",
+    10.926,
+    11.026
+   ],
+   [
+    "his",
+    11.051,
+    11.176
+   ],
+   [
+    "mouth",
+    11.251,
+    11.57
+   ],
+   [
+    "get",
+    11.626,
+    11.726
+   ],
+   [
+    "into",
+    11.751,
+    11.901
+   ],
+   [
+    "the",
+    11.926,
+    11.976
+   ],
+   [
+    "tiny",
+    12.026,
+    12.35
+   ],
+   [
+    "cut.",
+    12.426,
+    12.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s260_005": {
+  "start": 13.125,
+  "end": 16.485,
+  "onsets": [],
+  "text": "By the next day, the side of his thumb is swollen and throbbing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    13.388,
+    13.488
+   ],
+   [
+    "the",
+    13.513,
+    13.563
+   ],
+   [
+    "next",
+    13.613,
+    13.83
+   ],
+   [
+    "day,",
+    13.888,
+    14.088
+   ],
+   [
+    "the",
+    14.138,
+    14.213
+   ],
+   [
+    "side",
+    14.288,
+    14.513
+   ],
+   [
+    "of",
+    14.538,
+    14.588
+   ],
+   [
+    "his",
+    14.613,
+    14.763
+   ],
+   [
+    "thumb",
+    14.838,
+    15.088
+   ],
+   [
+    "is",
+    15.138,
+    15.213
+   ],
+   [
+    "swollen",
+    15.313,
+    15.813
+   ],
+   [
+    "and",
+    15.863,
+    15.938
+   ],
+   [
+    "throbbing.",
+    16.013,
+    16.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s260_006": {
+  "start": 16.485,
+  "end": 19.875,
+  "onsets": [],
+  "text": "A painful bump full of pus puffs up next to the nail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    16.913,
+    16.963
+   ],
+   [
+    "painful",
+    17.038,
+    17.463
+   ],
+   [
+    "bump",
+    17.538,
+    17.788
+   ],
+   [
+    "full",
+    17.863,
+    18.038
+   ],
+   [
+    "of",
+    18.063,
+    18.138
+   ],
+   [
+    "pus",
+    18.213,
+    18.48
+   ],
+   [
+    "puffs",
+    18.563,
+    18.813
+   ],
+   [
+    "up",
+    18.838,
+    18.988
+   ],
+   [
+    "next",
+    19.038,
+    19.263
+   ],
+   [
+    "to",
+    19.288,
+    19.338
+   ],
+   [
+    "the",
+    19.363,
+    19.413
+   ],
+   [
+    "nail.",
+    19.463,
+    19.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s260_007": {
+  "start": 19.875,
+  "end": 23.375,
+  "onsets": [],
+  "text": "In the ER, the doctor numbs his thumb and drains it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    20.213,
+    20.313
+   ],
+   [
+    "the",
+    20.313,
+    20.363
+   ],
+   [
+    "ER,",
+    20.688,
+    20.938
+   ],
+   [
+    "the",
+    21.113,
+    21.163
+   ],
+   [
+    "doctor",
+    21.213,
+    21.538
+   ],
+   [
+    "numbs",
+    21.588,
+    21.788
+   ],
+   [
+    "his",
+    21.813,
+    21.963
+   ],
+   [
+    "thumb",
+    22.038,
+    22.288
+   ],
+   [
+    "and",
+    22.338,
+    22.413
+   ],
+   [
+    "drains",
+    22.463,
+    22.888
+   ],
+   [
+    "it.",
+    22.938,
+    22.988
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s260_008": {
+  "start": 23.375,
+  "end": 29.29,
+  "onsets": [],
+  "text": "Now his mom paints his nails with bitter polish, and his whole soccer team asks where he got his manicure.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    23.538,
+    23.788
+   ],
+   [
+    "his",
+    23.838,
+    23.963
+   ],
+   [
+    "mom",
+    24.038,
+    24.363
+   ],
+   [
+    "paints",
+    24.413,
+    24.638
+   ],
+   [
+    "his",
+    24.663,
+    24.788
+   ],
+   [
+    "nails",
+    24.838,
+    25.238
+   ],
+   [
+    "with",
+    25.288,
+    25.413
+   ],
+   [
+    "bitter",
+    25.488,
+    25.688
+   ],
+   [
+    "polish,",
+    25.763,
+    26.2
+   ],
+   [
+    "and",
+    26.388,
+    26.463
+   ],
+   [
+    "his",
+    26.488,
+    26.588
+   ],
+   [
+    "whole",
+    26.663,
+    26.913
+   ],
+   [
+    "soccer",
+    26.988,
+    27.338
+   ],
+   [
+    "team",
+    27.388,
+    27.638
+   ],
+   [
+    "asks",
+    27.713,
+    28.038
+   ],
+   [
+    "where",
+    28.063,
+    28.163
+   ],
+   [
+    "he",
+    28.188,
+    28.263
+   ],
+   [
+    "got",
+    28.313,
+    28.463
+   ],
+   [
+    "his",
+    28.488,
+    28.613
+   ],
+   [
+    "manicure.",
+    28.663,
+    29.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
