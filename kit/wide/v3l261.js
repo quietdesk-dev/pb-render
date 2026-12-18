@@ -41,7 +41,7 @@ ACTIONS.chomp261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), gp = o.g
   reach(P, 'B', [S[0] + 14, S[1] + 60], 0.2); P.mouth = 0.7 * ss((near - 0.4) / 0.4) * (ph < 0.35 ? 1 : 0); P.chew = ph > 0.4 ? 1 : 0; P.chewT = t; P.ex = 'happy'; return P; };
 // cramp261: seated on the toilet lid, both hands pressed on the belly, hunched forward in pain, rocking
 ACTIONS.cramp261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0 }), k = ss(t / 0.3), rk = sin(t * 2 * PI * 0.9);
-  P.lean -= (0.3 + 0.05 * rk) * k; P.head += (0.12 + 0.04 * rk) * k; const S = shoulderOf(P);   // lean first, then the hands (a soft reach to pre-lean targets pulls him back upright)
+  P.lean += (0.5 + 0.05 * rk) * k; P.head += (0.18 + 0.04 * rk) * k; const S = shoulderOf(P);   // lean first, then the hands (a soft reach to pre-lean targets pulls him back upright)
   reach(P, 'F', [S[0] + 22, S[1] + 50], 0.5, false); reach(P, 'B', [S[0] + 14, S[1] + 54], 0.5, false); P.hF = P.hB = 'palm';
   P.ex = 'pain'; P.mouth = 0.25 + 0.1 * max(0, rk); return P; };
 // present261: the friend behind the couch holds the salad bowl out in front with both hands, beaming, a small bounce
