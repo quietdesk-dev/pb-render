@@ -19,7 +19,7 @@ CAST.doc = { ...REAL_CAST.docA };
 // ---- helpers (rig units) ----
 const lowB = (P, dx = 14) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + dx, S[1] + 56], 0.2); };
 // tilt the whole seated body + a drawn school chair about the chair's back-leg foot by th (rad, < 0 = back)
-const tilt = (P, th) => { const pv = [-15, 0], dx = P.rx - pv[0], dy = P.ry - pv[1]; P.rx = pv[0] + dx * cos(th) - dy * sin(th); P.ry = pv[1] + dx * sin(th) + dy * cos(th); P.lean += th;
+const tilt = (P, th) => { const pv = [-15, 0]; P.lean += th;   // the hip stays on its seat (SEAT check); only the torso + the drawn chair tip
   P.back.push((g) => { g.save(); g.translate(pv[0], pv[1]); g.rotate(th); g.translate(-pv[0], -pv[1]); B.chair272(g, SEAT_U + 2); g.restore(); }); };
 // tip272 {slip, ty}: seated, rocked back on two chair legs, a grin, the front hand on the desk edge; at o.slip the chair goes: arms flail forward, shocked
 ACTIONS.tip272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), sl = o.slip ?? 9, k = ss((t - sl) / 0.3), w = sin(t * 5);
