@@ -8,6 +8,7 @@ import { REAL_CAST, SKIN, HAIRC } from '../lib/real.js';
 import { reach, shoulderOf, headOf, holdAt } from './people.js';
 import * as B from '../lib/boards250.js';
 const frc = (x) => x - Math.floor(x);
+const pump250 = (u) => 0.5 - 0.5 * Math.cos(2 * Math.PI * 2.6 * u);   // W2y: the frame-0 dig cycle (0 = out, 1 = pushed in)
 const ANG = ['bath_m', 'bath_h', 'bath_s', 'bed_teen_a', 'bed_door', 'class_a', 'class_b', 'clinic_c', 'kitchen_e'];
 const X = await S0('s250-cleaned-ears-too-deep', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
@@ -20,6 +21,8 @@ CAST.doc = { ...REAL_CAST.docA };
 ACTIONS.swab250 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated ?? 0 }), S = shoulderOf(P), Hd = headOf(P), tw = 1.6 * sin(t * 2 * PI * 3.2), ph = o.pushAt != null ? ss((t - o.pushAt) / 0.25) : 0, pk = o.popAt != null ? ss((t - o.popAt) / 0.1) : 0;
   reach(P, 'B', [Hd[0] - 30 + 5 * ph - 3 * pk + 0.5 * tw, Hd[1] + 26 + tw], 1.6); P.hB = 'fist';
   reach(P, 'F', [S[0] + 20, S[1] + 60], 0.3); P.hF = 'open'; P.head += 0.05 + 0.02 * sin(t * 2.3) - 0.08 * pk; P.lean += 0.02 * sin(t * 1.7) - 0.05 * pk;
+  if (o.wig) { const d = pump250(t); reach(P, 'B', [Hd[0] - 30 + 9 * d + tw, Hd[1] + 26 - 3 * d + tw], 1.6); P.hB = 'fist';   // W2y FRAME 0: he really DIGS: the fist pumps the swab in and out (2.6/s), head tilts into it, body rocks
+    P.head += 0.16 * d + 0.03 * sin(t * 7); P.lean += 0.08 * sin(t * 2 * PI * 1.3) + 0.05 * d; P.mouth = 0.1 + 0.3 * d; P.ex = d > 0.55 ? 'pain' : 'focus'; return P; }
   P.ex = pk > 0.3 ? 'shocked' : ph > 0.4 ? 'pain' : (o.ex || 'focus'); P.mouth = pk > 0.3 ? 0.6 : 0.12 + 0.06 * sin(t * 6); return P; };
 // ear250 {seated, ex, shake}: the back hand cupped over his back ear (pain / can't hear), a small head shake; the front hand at his lap
 ACTIONS.ear250 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated ?? 0 }), S = shoulderOf(P), Hd = headOf(P), sh = (o.shake ?? 1) * 0.05 * sin(t * 8);
@@ -57,7 +60,8 @@ export default function spec() {
   // gate 2 stills: p.hx/hy = the drawn head centre. swab250's back hand is drawn at the head's -f side (so that ear = -f); ear250's cupped hand shows at the +f side (that ear = +f)
   const earOf = (p, act, o, t0, sd = 1) => { const h0 = X.jointAt(p, act, 0, o, 'Hd'); return (t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); return [p.hx + (h[0] - h0[0]) + sd * p.f * 0.9 * p.r, p.hy + (h[1] - h0[1]) + 0.12 * p.r]; }; };
   const backHand = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'CB');
-  const swabOn = (p, act, o, t0) => (g, tl, v, t) => { const e = earOf(p, act, o, t0, -1)(t); B.swab(g, [e[0] - p.f * 0.45 * p.r, e[1] + 0.12 * p.r], e, p.r); };
+  const swabOn = (p, act, o, t0) => (g, tl, v, t) => { const e = earOf(p, act, o, t0, -1)(t), d = o.wig ? pump250(t - t0) : 0;   // W2y: with wig the swab slides in/out with the fist (9 rig units = 0.29 r)
+    B.swab(g, [e[0] - p.f * (0.45 - 0.29 * d) * p.r, e[1] + (0.12 - 0.1 * d) * p.r], [e[0] + p.f * 0.12 * d * p.r, e[1]], p.r); };
   const ringOn = (p, act, o, t0, from = -99) => (g, tl, v, t) => { if (t >= from) B.rings(g, earOf(p, act, o, t0)(t), p.r, t, p.f, ss((t - from) / 0.2)); };
   const desk = (ang, key = 'head', y) => { const m = ppm(ang, key); return [pt(ang, key)[0], (y ?? pt(ang, 'deskTop')[1]) - 0.4 * m, m]; };
   const HM = 0.45;   // real-scale standing adults in the kitchen
@@ -66,7 +70,7 @@ export default function spec() {
   const tEar = w(4, 'eardrum') - 0.05, tL5 = w(5, 'One') - 0.05, tPush = w(5, 'pushes'), tA5 = w(5, 'a') - 0.05, tPop = w(5, 'pop'), tL6 = w(6, 'Pain') - 0.05, tAnd6 = w(6, 'and') - 0.05, tRing = w(6, 'ringing');
   const tL7 = w(7, 'The') - 0.05, tSees = w(7, 'sees') - 0.05, tTiny = w(7, 'tiny'), tL8 = w(8, 'For') - 0.05, tSounds = w(8, 'sounds') - 0.05, tL9 = w(9, 'His') - 0.05, tCalls = w(9, 'calls'), tGag = w(9, 'and') - 0.05;
   // ---------- V1 FRAME 0: at the bathroom mirror, he twists a cotton swab deep in his ear (bath_m, bright) ----------
-  const BM = 'bath_m', O1 = {}, p1 = standOn(X, BM, 'mir', 'hero', 'swab250', O1, 1), z1 = X.headZ(p1, 430);
+  const BM = 'bath_m', O1 = { wig: 1 }, p1 = standOn(X, BM, 'mir', 'hero', 'swab250', O1, 1), z1 = X.headZ(p1, 430);
   X.shot(BM, 0, t2, { label: '1 he digs a cotton swab deep in his ear', cam: camOn(p1, 0, t2, z1, -0.3, 1.5, 0.96, 1.04), people: [X.who('me', p1, [[-0.2, 'swab250', O1]])], fore: [swabOn(p1, 'swab250', O1, -0.2), layer(BM, 'vanity')] });
   X.key(0, t2, 'swab', (t) => { const h = backHand(p1, 'swab250', O1, -0.2)(t), s = 0.7 * p1.r; return [h[0] - s, h[1] - s, h[0] + s, h[1] + s]; });
   // ---------- V2 'he couldn't hear. Here's why.' class_b: the classmate talks, he cups his ear, lost (a new place, a new side) ----------
