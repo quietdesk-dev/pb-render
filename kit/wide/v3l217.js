@@ -15,8 +15,10 @@ CAST.cop = { ...REAL_CAST.guyA, kind: 'shirt', top: '#1E2A5A', pants: '#1E2A5A' 
 CAST.doc = { ...REAL_CAST.docA }; CAST.nurse = { ...REAL_CAST.nurseA };
 // acts
 ACTIONS.sleepy217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle, ex: o.ex || 'tired' }); P.head += 0.1 * max(0, sin(t * 2.4)) - 0.03; P.lean += 0.03 * sin(t * 1.2); return P; };
-ACTIONS.startle217 = (t, o = {}) => { const P = ACTIONS.sleepy217(t, { seated: 1 }), at = o.at ?? 99; if (t < at) return P; const k = ss((t - at) / 0.12), S = shoulderOf(P), j = 3 * sin(t * 40) * (1 - ss((t - at - 0.3) / 0.4));
-  P.ex = 'shocked'; P.mouth = 0.6 * k; P.head = lerp(P.head, -0.12, k); P.lean -= 0.1 * k; reach(P, 'F', [S[0] + lerp(22, 20, k), S[1] + lerp(44, -20, k) + j], 0); reach(P, 'B', [S[0] + lerp(16, 10, k), S[1] + lerp(44, -16, k) - j], 0); P.hF = 'open'; P.hB = 'open'; return P; };
+ACTIONS.startle217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, ex: 'tired' }), at = o.at ?? 99, S = shoulderOf(P), k = ss((t - at) / 0.3), j = 2 * sin(t * 40) * k * (1 - ss((t - at - 0.4) / 0.4));
+  P.head += lerp(0.22 * max(0, sin(t * 3.4)) - 0.05, -0.1, k); P.lean += lerp(0.04 * sin(t * 1.7), -0.08, k);
+  reach(P, 'F', [S[0] + lerp(24, 26, k), S[1] + lerp(30 + 5 * sin(t * 9), 8, k) + j], 0); reach(P, 'B', [S[0] + lerp(14, 18, k), S[1] + lerp(42, 14, k) - j], 0);
+  P.hF = 'grip'; P.hB = k > 0.5 ? 'open' : P.hB; if (k > 0.2) { P.ex = 'shocked'; P.mouth = 0.6 * k; } return P; };
 ACTIONS.aim217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'curious' }), S = shoulderOf(P), k = ss((t - (o.at ?? 0.2)) / 0.35); reach(P, 'F', [S[0] + lerp(16, 32, k), S[1] + lerp(44, 26, k) + 2 * sin(t * 5)], 0); P.hF = 'grip'; P.lean += 0.06 * k; P.head += 0.08 * k; return P; };
 ACTIONS.pull217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'curious' }), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.4), tug = 5 * max(0, sin(t * 7)) * k;
   reach(P, 'F', [S[0] + lerp(24, 32, k), S[1] + lerp(36, 4, k) - tug], 0); reach(P, 'B', [S[0] + lerp(18, 22, k), S[1] + lerp(40, 22, k) - tug], 0); P.hF = 'grip'; P.hB = 'grip'; P.lean -= 0.05 * k; return P; };
@@ -36,11 +38,13 @@ export default function spec() {
   const BS = 'bath_s', BW = 'bath_w', BM = 'bath_m', lidS = pt(BS, 'lid'), lidW = pt(BW, 'lid');
   const q1 = seated(BS, 'loHip', 'me', 'sleepy217', {}, -1), p1 = q1.p, z1 = X.headZ(p1, 400), r1 = p1.r, sc8 = [lidS[0] + 0.1 * r1, lidS[1]];
   // ---------- V1 frame 0: on the toilet half asleep, nodding; on 'bitten' he jolts, eyes huge, CHOMP (bath_s) ----------
-  const ST = { at: tBitten - 0.05 }, chomp = (g, tl, v, t) => { const k = ss((t - tBitten + 0.05) / 0.1), e = 1 - ss((t - tBitten - 0.5) / 0.3); if (k <= 0 || e <= 0) return; const x = sc8[0] + 0.9 * r1, y = sc8[1] - 1.2 * r1, s = r1 / 110;
+  const ST = { at: tBitten - 0.05 + 1 }, chomp = (g, tl, v, t) => { const k = ss((t - tBitten + 0.05) / 0.1), e = 1 - ss((t - tBitten - 0.5) / 0.3); if (k <= 0 || e <= 0) return; const x = sc8[0] + 0.9 * r1, y = sc8[1] - 1.2 * r1, s = r1 / 110;
     g.save(); g.globalAlpha = e; g.translate(x, y); g.rotate(-0.12); g.scale(s * (0.7 + 0.35 * k), s * (0.7 + 0.35 * k)); g.fillStyle = INK; g.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * 2 * PI, r = i % 2 ? 120 : 190; g.lineTo(cos(a) * r, sin(a) * r * 0.62); } g.closePath(); g.fill();
     g.fillStyle = '#FFE14A'; g.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * 2 * PI, r = i % 2 ? 104 : 170; g.lineTo(cos(a) * r, sin(a) * r * 0.58); } g.closePath(); g.fill(); fitText(g, 'CHOMP!', 0, 0, 210, 76, { col: '#E8302A' }); g.restore(); };
+  const phone = (g, tl, v, t) => { const h = X.jointAt(p1, 'startle217', t + 1, ST, 'CF'), s = r1 / 90; g.save(); g.translate(h[0] + 4 * s * p1.f, h[1] - 18 * s); g.rotate(-0.2 * p1.f); g.fillStyle = INK; g.beginPath(); g.roundRect(-16 * s, -30 * s, 32 * s, 60 * s, 6 * s); g.fill();
+    g.fillStyle = '#6AC8FF'; g.fillRect(-12 * s, -25 * s, 24 * s, 48 * s); g.fillStyle = 'rgba(255,255,255,0.7)'; for (let i = 0; i < 4; i++) g.fillRect(-9 * s, (-22 + ((i * 12 + t * 40) % 44)) * s, 18 * s, 5 * s); g.restore(); };
   X.shot(BS, 0, tHere, { label: '1 he sits on the toilet, half asleep (CHOMP)', cam: X.KC(0, [[0, p1.hx - 0.2 * r1, p1.hy + 1.6 * r1, z1 * 0.97], [tBitten, p1.hx - 0.2 * r1, p1.hy + 1.5 * r1, z1 * 1.04], [tHere, p1.hx - 0.1 * r1, p1.hy + 1.4 * r1, z1 * 1.1]]),
-    people: [X.who('me', p1, [[-1, 'startle217', ST]])], fore: [chomp] });
+    people: [X.who('me', p1, [[-1, 'startle217', ST]])], fore: [phone, chomp] });
   X.shake(tBitten, 10, 0.35);
   // ---------- V3 here's what happened: flash-forward, he winces on the exam table (clinic_a) ----------
   const CA = 'clinic_a', q3 = seated(CA, 'patHip', 'me', 'wince217', { at: 0.2 }, 1, 1), p3 = q3.p, z3 = X.headZ(p3, 400);
