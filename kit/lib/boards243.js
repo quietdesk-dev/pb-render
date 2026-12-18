@@ -37,7 +37,7 @@ export function brushBoard(g, u, o = {}) {
   fitText(g, pages[k], cx - 5, cy - 130, 360, 90, { col: '#FFFFFF', stroke: [INK, 10] });
   g.fillStyle = '#C8D2E0'; for (let r = 0; r < 4; r++) for (let c = 0; c < 6; c++) { rr(g, cx - 185 + c * 60, cy - 40 + r * 70, 46, 52, 8); g.fill(); }
   g.strokeStyle = '#E8473B'; g.lineWidth = 9; g.lineCap = 'round'; const xs = min(24, floor(((u % 0.5) / 0.5) * 24)); for (let i = 0; i < xs; i++) { const r = floor(i / 6), c = i % 6, x = cx - 162 + c * 60, y = cy - 14 + r * 70; g.beginPath(); g.moveTo(x - 14, y - 14); g.lineTo(x + 14, y + 14); g.moveTo(x + 14, y - 14); g.lineTo(x - 14, y + 14); g.stroke(); }
-  if (flip > 0 && flip < 1) { g.save(); g.translate(cx - 5, cy - 70); g.scale(1, 1 - flip); g.fillStyle = '#FFFFFF'; rr(g, -210, 0, 420, 350, 18); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); g.restore(); }
+  const fl = ss((u % 0.5) / 0.4); if (k > 0 && fl < 1 && u < 1.4) { g.save(); g.translate(cx - 5 + 700 * fl, cy - 100 - 520 * fl + 300 * fl * fl); g.rotate(1.6 * fl); g.fillStyle = '#FFFFFF'; rr(g, -215, -90, 420, 470, 22); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#F2B233'; rr(g, -215, -90, 420, 120, 22); g.fill(); g.stroke(); fitText(g, pages[k - 1], -5, -30, 360, 90, { col: '#FFFFFF', stroke: [INK, 10] }); g.restore(); }
   for (const d of [-1, 1]) { g.fillStyle = '#5A5A66'; g.beginPath(); g.arc(cx - 5 + d * 120, cy - 195, 14, 0, 7); g.fill(); }
   // the counter + the cup with the dry brush
   g.fillStyle = lin(g, 0, 1380, 0, 1920, [[0, '#7A3A8A'], [0.12, '#5A2A6A'], [1, '#3A1A48']]); g.fillRect(0, 1380, 1080, 540); g.fillStyle = '#9A5AAA'; g.fillRect(0, 1380, 1080, 26);
@@ -50,7 +50,7 @@ export function brushBoard(g, u, o = {}) {
   for (const a of anc) { g.beginPath(); g.moveTo(hx, hy); g.lineTo(lerp(hx, a[0], web), lerp(hy, a[1], web)); g.stroke(); }
   for (let r = 1; r <= 4; r++) { const f = r / 4.5 * web; g.beginPath(); anc.forEach((a, i) => { const x = lerp(hx, a[0], f), y = lerp(hy, a[1], f); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.stroke(); }
   // the spider lets itself down on a thread
-  const sy = lerp(Y0 - 640, Y0 - 420, ss((u - 0.6) / 0.8)) + 8 * sin(u * 5), sx = X0 + 200; g.strokeStyle = 'rgba(255,255,255,0.8)'; g.lineWidth = 2; g.beginPath(); g.moveTo(sx, 0); g.lineTo(sx, sy); g.stroke();
+  const sy = lerp(Y0 - 900, Y0 - 420, ss((u - 0.2) / 0.9)) + 14 * sin(u * 6), sx = X0 + 200; g.strokeStyle = 'rgba(255,255,255,0.8)'; g.lineWidth = 2; g.beginPath(); g.moveTo(sx, 0); g.lineTo(sx, sy); g.stroke();
   g.fillStyle = INK; g.beginPath(); g.arc(sx, sy + 18, 20, 0, 7); g.fill(); g.lineWidth = 4; g.strokeStyle = INK; for (const d of [-1, 1]) for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(sx, sy + 18); g.quadraticCurveTo(sx + d * 30, sy + 4 + i * 9, sx + d * 40, sy + 18 + i * 10); g.stroke(); }
   g.fillStyle = '#FFFFFF'; for (const d of [-1, 1]) { g.beginPath(); g.arc(sx + d * 7, sy + 12, 5, 0, 7); g.fill(); }
   // dust motes in the sun
