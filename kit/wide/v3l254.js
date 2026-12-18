@@ -159,7 +159,7 @@ export default function spec() {
       const h = h18(t); B.glowStick(g, h[0], h[1] - 0.3 * r, 0.9 * r, B.NEON[3], t, 1, 0.5); const hb = hB18(t); g.fillStyle = INK; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.32 * r, 0, 7); g.fill(); g.fillStyle = '#F6F4EE'; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.26 * r, 0, 7); g.fill(); g.fillStyle = '#C9C3B4'; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.11 * r, 0, 7); g.fill(); }] });
   // ---------- V19 "every table and chair leg," (living_c): in the armchair, sticks pop onto its legs + the side table ----------
   const LC = 'living_c', o19 = {}, q19 = seated(LC, 'armHip', 'hero', 'grin254', o19, -1), p19 = q19.p, z19 = X.headZ(p19, 330);
-  const ST19 = [[200, 1240], [293, 1433], [847, 1433], [300, 1553]]   // world px (plate px x 2/3), pop19 = [w(8, 'table'), w(8, 'and'), w(8, 'chair'), w(8, 'leg')];
+  const ST19 = [[200, 1240], [293, 1433], [847, 1433], [300, 1553]], pop19 = [w(8, 'table'), w(8, 'and'), w(8, 'chair'), w(8, 'leg')];
   X.whip(c18, { dx: 150 });
   X.shot(LC, c18, c19, { label: '19 glow sticks on every chair leg', cam: X.KC(c18, [[c18, p19.hx + 0.3 * p19.r, p19.hy + 2.6 * p19.r, z19 * 0.97], [c19, p19.hx + 0.3 * p19.r, p19.hy + 2.6 * p19.r, z19 * 1.04]]),
     people: [X.who('me', p19, [[c18, 'grin254', o19]])], fore: [layer(LC, 'arm'), (g, tl, v, t) => ST19.forEach((P, i) => B.glowStick(g, P[0], P[1], 80, B.NEON[(i + 2) % 6], t, ss((t - pop19[i]) / 0.15)))] });
