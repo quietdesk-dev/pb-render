@@ -1,0 +1,612 @@
+{
+ "s218_001": {
+  "start": 0.0,
+  "end": 2.665,
+  "onsets": [],
+  "text": "This guy didn't poop for two months. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "didn't",
+    0.526,
+    0.701
+   ],
+   [
+    "poop",
+    0.751,
+    0.951
+   ],
+   [
+    "for",
+    1.001,
+    1.101
+   ],
+   [
+    "two",
+    1.176,
+    1.351
+   ],
+   [
+    "months.",
+    1.401,
+    1.77
+   ],
+   [
+    "Here's",
+    1.851,
+    2.051
+   ],
+   [
+    "what",
+    2.101,
+    2.226
+   ],
+   [
+    "happened.",
+    2.276,
+    2.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s218_002": {
+  "start": 2.665,
+  "end": 5.725,
+  "onsets": [],
+  "text": "The school bathroom is so gross, he holds it all day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    3.001,
+    3.051
+   ],
+   [
+    "school",
+    3.101,
+    3.351
+   ],
+   [
+    "bathroom",
+    3.401,
+    3.851
+   ],
+   [
+    "is",
+    3.876,
+    3.926
+   ],
+   [
+    "so",
+    4.001,
+    4.176
+   ],
+   [
+    "gross,",
+    4.251,
+    4.576
+   ],
+   [
+    "he",
+    4.626,
+    4.701
+   ],
+   [
+    "holds",
+    4.751,
+    5.051
+   ],
+   [
+    "it",
+    5.076,
+    5.126
+   ],
+   [
+    "all",
+    5.176,
+    5.376
+   ],
+   [
+    "day.",
+    5.426,
+    5.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s218_003": {
+  "start": 5.725,
+  "end": 8.375,
+  "onsets": [],
+  "text": "At home it hurts too much, so he holds it again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    6.051,
+    6.126
+   ],
+   [
+    "home",
+    6.176,
+    6.451
+   ],
+   [
+    "it",
+    6.476,
+    6.526
+   ],
+   [
+    "hurts",
+    6.576,
+    6.85
+   ],
+   [
+    "too",
+    6.926,
+    7.101
+   ],
+   [
+    "much,",
+    7.151,
+    7.376
+   ],
+   [
+    "so",
+    7.426,
+    7.526
+   ],
+   [
+    "he",
+    7.551,
+    7.626
+   ],
+   [
+    "holds",
+    7.676,
+    7.951
+   ],
+   [
+    "it",
+    7.976,
+    8.026
+   ],
+   [
+    "again.",
+    8.051,
+    8.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s218_004": {
+  "start": 8.375,
+  "end": 12.065,
+  "onsets": [],
+  "text": "Week by week, his gut stretches, and the urge goes away.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Week",
+    8.826,
+    9.01
+   ],
+   [
+    "by",
+    9.076,
+    9.276
+   ],
+   [
+    "week,",
+    9.351,
+    9.551
+   ],
+   [
+    "his",
+    9.601,
+    9.726
+   ],
+   [
+    "gut",
+    9.801,
+    9.976
+   ],
+   [
+    "stretches,",
+    10.026,
+    10.501
+   ],
+   [
+    "and",
+    10.551,
+    10.626
+   ],
+   [
+    "the",
+    10.651,
+    10.726
+   ],
+   [
+    "urge",
+    10.801,
+    11.1
+   ],
+   [
+    "goes",
+    11.151,
+    11.376
+   ],
+   [
+    "away.",
+    11.426,
+    11.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s218_005": {
+  "start": 12.065,
+  "end": 15.605,
+  "onsets": [],
+  "text": "By week six, his belly is so swollen, it squeezes his lungs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    12.176,
+    12.326
+   ],
+   [
+    "week",
+    12.376,
+    12.576
+   ],
+   [
+    "six,",
+    12.651,
+    12.876
+   ],
+   [
+    "his",
+    12.926,
+    13.051
+   ],
+   [
+    "belly",
+    13.126,
+    13.401
+   ],
+   [
+    "is",
+    13.451,
+    13.526
+   ],
+   [
+    "so",
+    13.601,
+    13.776
+   ],
+   [
+    "swollen,",
+    13.876,
+    14.351
+   ],
+   [
+    "it",
+    14.426,
+    14.501
+   ],
+   [
+    "squeezes",
+    14.551,
+    14.926
+   ],
+   [
+    "his",
+    14.951,
+    15.076
+   ],
+   [
+    "lungs.",
+    15.126,
+    15.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s218_006": {
+  "start": 15.605,
+  "end": 20.395,
+  "onsets": [],
+  "text": "At week eight, he collapses. The ER X-ray shows his gut packed solid.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    15.891,
+    15.966
+   ],
+   [
+    "week",
+    16.016,
+    16.191
+   ],
+   [
+    "eight,",
+    16.241,
+    16.416
+   ],
+   [
+    "he",
+    16.466,
+    16.541
+   ],
+   [
+    "collapses.",
+    16.591,
+    17.26
+   ],
+   [
+    "The",
+    17.616,
+    17.716
+   ],
+   [
+    "ER",
+    17.791,
+    18.16
+   ],
+   [
+    "X-ray",
+    18.241,
+    18.716
+   ],
+   [
+    "shows",
+    18.791,
+    18.991
+   ],
+   [
+    "his",
+    19.016,
+    19.141
+   ],
+   [
+    "gut",
+    19.216,
+    19.33
+   ],
+   [
+    "packed",
+    19.466,
+    19.741
+   ],
+   [
+    "solid.",
+    19.816,
+    20.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s218_007": {
+  "start": 20.395,
+  "end": 24.405,
+  "onsets": [],
+  "text": "Surgeons pull out eleven pounds of poop, heavier than a newborn baby.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Surgeons",
+    20.691,
+    21.13
+   ],
+   [
+    "pull",
+    21.191,
+    21.366
+   ],
+   [
+    "out",
+    21.391,
+    21.541
+   ],
+   [
+    "eleven",
+    21.591,
+    21.966
+   ],
+   [
+    "pounds",
+    22.016,
+    22.341
+   ],
+   [
+    "of",
+    22.366,
+    22.441
+   ],
+   [
+    "poop,",
+    22.516,
+    22.81
+   ],
+   [
+    "heavier",
+    22.966,
+    23.291
+   ],
+   [
+    "than",
+    23.341,
+    23.466
+   ],
+   [
+    "a",
+    23.466,
+    23.591
+   ],
+   [
+    "newborn",
+    23.591,
+    23.991
+   ],
+   [
+    "baby.",
+    24.041,
+    24.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s218_008": {
+  "start": 24.405,
+  "end": 29.81,
+  "onsets": [],
+  "text": "When he finally goes on his own, his mom tells the family chat, and Grandma sends a thumbs-up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    24.816,
+    24.916
+   ],
+   [
+    "he",
+    24.941,
+    25.016
+   ],
+   [
+    "finally",
+    25.091,
+    25.516
+   ],
+   [
+    "goes",
+    25.566,
+    25.791
+   ],
+   [
+    "on",
+    25.816,
+    25.916
+   ],
+   [
+    "his",
+    25.941,
+    26.066
+   ],
+   [
+    "own,",
+    26.116,
+    26.391
+   ],
+   [
+    "his",
+    26.441,
+    26.566
+   ],
+   [
+    "mom",
+    26.641,
+    26.991
+   ],
+   [
+    "tells",
+    27.041,
+    27.291
+   ],
+   [
+    "the",
+    27.316,
+    27.366
+   ],
+   [
+    "family",
+    27.416,
+    27.791
+   ],
+   [
+    "chat,",
+    27.866,
+    28.17
+   ],
+   [
+    "and",
+    28.291,
+    28.366
+   ],
+   [
+    "Grandma",
+    28.416,
+    28.916
+   ],
+   [
+    "sends",
+    28.966,
+    29.191
+   ],
+   [
+    "a",
+    29.216,
+    29.266
+   ],
+   [
+    "thumbs-up.",
+    29.341,
+    29.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
