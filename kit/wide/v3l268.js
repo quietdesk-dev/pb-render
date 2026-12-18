@@ -145,15 +145,15 @@ export default function spec() {
   X.shot(LO, c15, tGag, { label: '16 orbit: scared to cut them (clipper at arm\'s length)', so: OR.so, cam: X.KC(c15, [[c15, p16.hx + 0.3 * p16.r, p16.hy + 1.4 * p16.r, z16 * 0.96], [tGag, p16.hx + 0.4 * p16.r, p16.hy + 1.5 * p16.r, z16 * 1.02]]),
     people: [{ ...X.who('me', p16, [[c15, 'scared268', q16.o]], { clipBelow: p16.hy + 3.2 * p16.r }), yawAt: OR.yawAt }],
     fore: [(g, tl, v, t) => { const h = X.jointAt(p16, 'scared268', t - c15, q16.o, 'CF'); B.clipper(g, h[0] + 0.05 * p16.r, h[1] - 0.05 * p16.r, p16.r / 560, -0.3 + 0.08 * sin(t * 37), 0.2); }] });
-  // ---------- V17 THE GAG, HARD CUT (music stops) "his toes poke through all his socks." (living_v_day POV): his feet up on the coffee table, both big toes out of the socks, wiggling; a pile of holey socks; soccer on the TV ----------
+  // ---------- V17 THE GAG, HARD CUT (music stops) "his toes poke through all his socks." (living_v_day POV): his feet up on the coffee table, both big toes out of the socks, wiggling; soccer on the TV ----------
   const LV = 'living_v_day', TT = pt(LV, 'tableTop'), TQ = quad(LV, 'tv'), S17 = 300, tPoke = w(9, 'poke'), tAll = w(9, 'all');
-  X.shot(LV, tGag, END, { label: '17 gag: his toes poke through all his socks', so: { tv: 1 }, cam: X.KC(tGag, [[tGag, 790, TT[1] - 230, 1.18], [tAll, 790, TT[1] - 210, 1.24], [END, 790, TT[1] - 200, 1.3]]),
-    fore: [(g, tl, v, t) => { B.sockPile(g, TT[0] + 250, TT[1] - 30, 230, t); B.povFeet(g, TT[0] - 40, TT[1] + 60, S17, t, ss((t - tPoke) / 0.2) * 0.8 + 0.2); }] });
+  X.shot(LV, tGag, END, { label: '17 gag: his toes poke through all his socks', so: { tv: 1 }, cam: X.KC(tGag, [[tGag, 790, 1800, 1.1], [tAll, 790, 1810, 1.16], [END, 790, 1815, 1.2]]),
+    fore: [(g, tl, v, t) => { B.povFeet(g, TT[0] - 40, TT[1] + 60, S17, t, ss((t - tPoke) / 0.2) * 0.8 + 0.2); }] });
   X.key(tGag, END, 'feet', () => [TT[0] - 40 - 1.0 * S17, TT[1] - 0.9 * S17, TT[0] - 40 + 1.0 * S17, TT[1] + 0.3 * S17]);
   // ---------- plates: seats + the TV ----------
   for (const a of ANG) regPlate(a, a === LV ? (g, tl, v, so, t) => { if (so.tv) B.tvSoccer(g, TQ, t); } : () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
-  X.caps({ em: ['toenails', 'short', 'surgery', "here's", 'clips', 'corners', 'tight', 'cleats', 'push', 'skin', 'inside', 'digs', 'germs', 'week', 'swollen', 'throbbing', 'limps', 'stab', 'doctor', 'numbs', 'cuts', 'nail', 'scared', 'toes', 'socks'], yAt: (t) => (t >= w(9, 'and') ? 330 : 1480) });
+  X.caps({ em: ['toenails', 'short', 'surgery', "here's", 'clips', 'corners', 'tight', 'cleats', 'push', 'skin', 'inside', 'digs', 'germs', 'week', 'swollen', 'throbbing', 'limps', 'stab', 'doctor', 'numbs', 'cuts', 'nail', 'scared', 'toes', 'socks'], yAt: (t) => (t >= w(9, 'and') ? 1060 : 1480) });
   X.sf(w(1, 'cut'), 'pop', -16); X.sf(c1 - 0.1, 'whoosh', -12); X.sf(w(2, 'clips'), 'pop', -16); X.sf(w(2, 'short'), 'pop', -16); X.sf(tPush, 'squish', -14); X.sf(c7 - 0.1, 'whoosh', -11);
   X.sf(w(6, 'throbbing'), 'thump', -14); X.sf(w(7, 'step'), 'thump', -12); X.sf(w(7, 'stab'), 'thump', -12); X.sf(c14 - 0.1, 'whoosh', -11); X.sf(tGag, 'lowhit', -10);
   return X.done({ music: { t0: 0, t1: tGag }, beds: [[0, c1, 'room']] });
