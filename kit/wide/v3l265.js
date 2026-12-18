@@ -32,7 +32,7 @@ ACTIONS.slurp265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.s
 // gums265: on the exam table, mouth open wide (he shows his gums), the front fist holds a tissue at his chest, a wince
 ACTIONS.gums265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0.02 }), S = shoulderOf(P);
   P.head += -0.08 + 0.05 * sin(t * 3); P.lean += 0.02 * sin(t * 2.2); reach(P, 'F', [S[0] + 34, S[1] + 30 + 3 * sin(t * 4)], 0.1); P.hF = 'fist';
-  reach(P, 'B', [S[0] + 24, S[1] + 58], 0.3); P.hB = 'palm'; P.ex = 'pain'; P.mouth = 0.55 + 0.08 * sin(t * 5); P.mouthO = 1; return P; };
+  reach(P, 'B', [S[0] + 24, S[1] + 58], 0.3); P.hB = 'palm'; P.ex = 'scared'; P.mouth = 0.8 + 0.08 * sin(t * 5); P.mouthO = 1; return P; };
 // offer265 (mom): on the couch, the front fist holds an apple out toward him, a little shake
 ACTIONS.offer265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - 0.1) / 0.35);
   P.head += 0.04 * sin(t * 2.5); P.lean += 0.06 * k; reach(P, 'F', [S[0] + lerp(26, 46, k) + 3 * sin(t * 9) * k, S[1] + lerp(56, 26, k)], lerp(0.3, -0.6, k)); P.hF = 'fist';
