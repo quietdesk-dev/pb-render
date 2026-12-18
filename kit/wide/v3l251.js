@@ -15,14 +15,14 @@ CAST.f251 = { ...REAL_CAST.guyB };                                              
 // ---------- acts (seated or standing via o: calmWatch(t, o) keeps o.seated) ----------
 const lowB = (P, dx = 14) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + dx, S[1] + 56], 0.2); };
 const chestOf = (P) => { const S = shoulderOf(P), M = mouthOf(P); return [M[0] - 6, S[1] + 32]; };   // gate 1: the headOf-based x put the seated palm off the body
-const neckOf = (P) => { const M = mouthOf(P); return [M[0] - 4, M[1] + 14]; };
+const neckOf = (P) => { const S = shoulderOf(P), H = headOf(P); return [lerp(S[0], H[0], 0.55) + 8, lerp(S[1], H[1], 0.55) + 4]; };   // = acts.js choke's neck (proven seated in car_ps, s225)
 // a big bite: the fist brings the burger (drawn at CF by the spec) to his mouth on each o.bites time, then he chews (no held prop: no WRIST flip)
 ACTIONS.bite251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthOf(P), S = shoulderOf(P); let near = 0; for (const b of o.bites || [0.3]) near = max(near, ss((t - b + 0.35) / 0.3) * (1 - ss((t - b - 0.08) / 0.3)));
   reach(P, 'F', [lerp(S[0] + 30, M0[0] + 12, near), lerp(S[1] + 30, M0[1] + 9, near)], 0.6); P.hF = 'fist'; lowB(P);
   P.head += 0.12 * near + 0.03 * sin(t * 5); P.lean += 0.05 * near + 0.02 * sin(t * 3); P.ex = o.ex || 'happy'; P.mouth = 0.6 * near; P.chew = 1 - near; P.chewT = t; return P; };
 // frozen mid-chew: on o.at the palm goes flat on the middle of his chest, the eyes bulge, a small jolt
 ACTIONS.chest251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), C = chestOf(P), at = o.at ?? 0.2, k = ss((t - at) / 0.25);
-  reach(P, 'B', [lerp(S[0] + 14, S[0] + 32, k), lerp(S[1] + 56, S[1] + 22, k)], 1.0); P.hB = 'palm'; reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);   // gate 2: the centre-chest target folded the arm across the body (hand hidden): the FAR hand to the upper chest (sipHurt's neck-grab arm, visible in 3/4)
+  const N = neckOf(P); reach(P, 'B', [lerp(S[0] + 14, N[0] + 16, k), lerp(S[1] + 56, N[1] + 24, k)], 1.1); P.hB = 'palm'; reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);   // gate 2: the centre-chest target folded the arm across the body (hand hidden): the far hand to the base of the throat / top of the chest = choke's lower-hand target (proven seated in car_ps)
   P.head += 0.08 * k * sin(t * 7) + (o.wince ? 0.08 * k : 0); P.lean -= 0.03 * k; P.ex = k > 0.5 ? (o.wince ? 'pain' : 'shocked') : 'happy'; P.mouth = k > 0.5 ? 0.2 : 0; P.chew = k < 0.5 ? 1 : 0; P.chewT = t; return P; };
 // a hard gulp at practice: the head dips, the eyes squeeze, the neck bulge is drawn by the spec
 ACTIONS.gulp251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), at = o.at ?? 0.3, k = max(0, sin(PI * cl((t - at) / 0.6))); lowB(P); const S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
