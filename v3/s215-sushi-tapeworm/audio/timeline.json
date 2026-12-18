@@ -1,0 +1,632 @@
+{
+ "s215_001": {
+  "start": 0.0,
+  "end": 4.065,
+  "onsets": [],
+  "text": "This guy ate sushi and pulled a worm out of his body. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.551
+   ],
+   [
+    "ate",
+    0.601,
+    0.801
+   ],
+   [
+    "sushi",
+    0.876,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "pulled",
+    1.451,
+    1.676
+   ],
+   [
+    "a",
+    1.676,
+    1.801
+   ],
+   [
+    "worm",
+    1.801,
+    2.001
+   ],
+   [
+    "out",
+    2.051,
+    2.101
+   ],
+   [
+    "of",
+    2.151,
+    2.176
+   ],
+   [
+    "his",
+    2.201,
+    2.326
+   ],
+   [
+    "body.",
+    2.376,
+    2.74
+   ],
+   [
+    "Here's",
+    3.101,
+    3.326
+   ],
+   [
+    "what",
+    3.376,
+    3.501
+   ],
+   [
+    "happened.",
+    3.551,
+    3.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s215_002": {
+  "start": 4.065,
+  "end": 8.645,
+  "onsets": [],
+  "text": "He catches a wild salmon and makes raw sushi without freezing it first.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.326,
+    4.401
+   ],
+   [
+    "catches",
+    4.451,
+    4.801
+   ],
+   [
+    "a",
+    4.851,
+    4.901
+   ],
+   [
+    "wild",
+    4.976,
+    5.376
+   ],
+   [
+    "salmon",
+    5.451,
+    5.801
+   ],
+   [
+    "and",
+    5.851,
+    5.926
+   ],
+   [
+    "makes",
+    5.951,
+    6.176
+   ],
+   [
+    "raw",
+    6.251,
+    6.451
+   ],
+   [
+    "sushi",
+    6.551,
+    6.901
+   ],
+   [
+    "without",
+    6.951,
+    7.251
+   ],
+   [
+    "freezing",
+    7.326,
+    7.676
+   ],
+   [
+    "it",
+    7.726,
+    7.826
+   ],
+   [
+    "first.",
+    7.901,
+    8.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s215_003": {
+  "start": 8.645,
+  "end": 12.645,
+  "onsets": [],
+  "text": "Tiny worms hiding in the meat survive, and one starts growing in his gut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Tiny",
+    8.701,
+    9.076
+   ],
+   [
+    "worms",
+    9.151,
+    9.501
+   ],
+   [
+    "hiding",
+    9.576,
+    9.951
+   ],
+   [
+    "in",
+    9.976,
+    10.076
+   ],
+   [
+    "the",
+    10.076,
+    10.126
+   ],
+   [
+    "meat",
+    10.176,
+    10.401
+   ],
+   [
+    "survive,",
+    10.451,
+    10.951
+   ],
+   [
+    "and",
+    11.026,
+    11.101
+   ],
+   [
+    "one",
+    11.151,
+    11.351
+   ],
+   [
+    "starts",
+    11.401,
+    11.71
+   ],
+   [
+    "growing",
+    11.801,
+    12.126
+   ],
+   [
+    "in",
+    12.176,
+    12.226
+   ],
+   [
+    "his",
+    12.251,
+    12.376
+   ],
+   [
+    "gut.",
+    12.451,
+    12.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s215_004": {
+  "start": 12.645,
+  "end": 15.835,
+  "onsets": [],
+  "text": "Months later, his stomach won't stop cramping.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Months",
+    13.151,
+    13.426
+   ],
+   [
+    "later,",
+    13.476,
+    13.801
+   ],
+   [
+    "his",
+    13.876,
+    13.976
+   ],
+   [
+    "stomach",
+    14.051,
+    14.401
+   ],
+   [
+    "won't",
+    14.451,
+    14.676
+   ],
+   [
+    "stop",
+    14.726,
+    14.97
+   ],
+   [
+    "cramping.",
+    15.026,
+    15.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s215_005": {
+  "start": 15.835,
+  "end": 18.655,
+  "onsets": [],
+  "text": "Then, in the bathroom, something is hanging out of him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then,",
+    16.126,
+    16.326
+   ],
+   [
+    "in",
+    16.376,
+    16.476
+   ],
+   [
+    "the",
+    16.476,
+    16.526
+   ],
+   [
+    "bathroom,",
+    16.576,
+    17.076
+   ],
+   [
+    "something",
+    17.151,
+    17.476
+   ],
+   [
+    "is",
+    17.526,
+    17.626
+   ],
+   [
+    "hanging",
+    17.676,
+    17.951
+   ],
+   [
+    "out",
+    18.051,
+    18.101
+   ],
+   [
+    "of",
+    18.201,
+    18.226
+   ],
+   [
+    "him.",
+    18.251,
+    18.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s215_006": {
+  "start": 18.655,
+  "end": 20.175,
+  "onsets": [],
+  "text": "He pulls, and it keeps coming.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    18.726,
+    18.801
+   ],
+   [
+    "pulls,",
+    18.876,
+    19.251
+   ],
+   [
+    "and",
+    19.301,
+    19.376
+   ],
+   [
+    "it",
+    19.401,
+    19.451
+   ],
+   [
+    "keeps",
+    19.501,
+    19.776
+   ],
+   [
+    "coming.",
+    19.826,
+    20.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s215_007": {
+  "start": 20.175,
+  "end": 23.645,
+  "onsets": [],
+  "text": "It's a tapeworm, five feet long, as long as his bathtub.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    20.476,
+    20.576
+   ],
+   [
+    "a",
+    20.601,
+    20.626
+   ],
+   [
+    "tapeworm,",
+    20.701,
+    21.251
+   ],
+   [
+    "five",
+    21.351,
+    21.676
+   ],
+   [
+    "feet",
+    21.751,
+    21.951
+   ],
+   [
+    "long,",
+    22.001,
+    22.301
+   ],
+   [
+    "as",
+    22.376,
+    22.476
+   ],
+   [
+    "long",
+    22.526,
+    22.701
+   ],
+   [
+    "as",
+    22.726,
+    22.801
+   ],
+   [
+    "his",
+    22.826,
+    22.951
+   ],
+   [
+    "bathtub.",
+    23.001,
+    23.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s215_008": {
+  "start": 23.645,
+  "end": 26.735,
+  "onsets": [],
+  "text": "At the ER, a single pill kills what's left.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    24.001,
+    24.076
+   ],
+   [
+    "the",
+    24.101,
+    24.201
+   ],
+   [
+    "ER,",
+    24.276,
+    24.801
+   ],
+   [
+    "a",
+    24.876,
+    24.926
+   ],
+   [
+    "single",
+    25.001,
+    25.29
+   ],
+   [
+    "pill",
+    25.376,
+    25.64
+   ],
+   [
+    "kills",
+    25.726,
+    26.026
+   ],
+   [
+    "what's",
+    26.076,
+    26.276
+   ],
+   [
+    "left.",
+    26.326,
+    26.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s215_009": {
+  "start": 26.735,
+  "end": 31.06,
+  "onsets": [],
+  "text": "Friends ask about the biggest thing he caught that summer. It wasn't the salmon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Friends",
+    27.126,
+    27.476
+   ],
+   [
+    "ask",
+    27.551,
+    27.776
+   ],
+   [
+    "about",
+    27.801,
+    27.99
+   ],
+   [
+    "the",
+    28.026,
+    28.101
+   ],
+   [
+    "biggest",
+    28.176,
+    28.476
+   ],
+   [
+    "thing",
+    28.526,
+    28.676
+   ],
+   [
+    "he",
+    28.701,
+    28.776
+   ],
+   [
+    "caught",
+    28.826,
+    29.02
+   ],
+   [
+    "that",
+    29.101,
+    29.276
+   ],
+   [
+    "summer.",
+    29.351,
+    29.66
+   ],
+   [
+    "It",
+    29.951,
+    30.026
+   ],
+   [
+    "wasn't",
+    30.076,
+    30.35
+   ],
+   [
+    "the",
+    30.401,
+    30.476
+   ],
+   [
+    "salmon.",
+    30.551,
+    30.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
