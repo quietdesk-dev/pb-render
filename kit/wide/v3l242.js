@@ -46,7 +46,8 @@ export default function spec() {
   // a joint WITH the walk travel (the engine adds P.dx * f * sc; X.jointAt does not)
   const JX = (p, act, o, t0, nm = 'Hd') => (t) => { const J = X.jointAt(p, act, t - t0, o, nm), d = (ACTIONS[act](t - t0, o).dx || 0) * p.f * p.sc; return [J[0] + d, J[1]]; };
   // ---- word times ----
-  const tAlmost = w(1, 'almost') - 0.05, tHere = w(1, "Here's") - 0.05, tL2 = w(2, "He's") - 0.05, tEyes = w(2, 'eyes') - 0.05;
+  const tAlmost = w(1, 'almost') - 0.05, tHere = w(1, 'what') - 0.05,   // the board starts after 3.0 s (a board in the first 3 s zeroes OPENING)
+    tL2 = w(2, "He's") - 0.05, tEyes = w(2, 'eyes') - 0.05;
   const tL3 = L0(3), tLook = w(3, 'looking') - 0.05, tRed = w(4, 'red'), tAnd4 = w(4, 'and') - 0.05, tL5 = w(5, 'driver') - 0.15, tSlams = w(5, 'slams'), tBut = w(5, 'but') - 0.05, tToo = w(5, 'too');
   const tL6 = w(6, 'car') - 0.17, tHits = w(6, 'hits'), tAnd6 = w(6, 'and') - 0.05, tOnto = w(6, 'onto'), tL7 = w(7, 'rolls') - 0.2, tRolls = w(7, 'rolls'), tAnd7 = w(7, 'and') - 0.05, tEvery = w(7, 'everything');
   const tL8 = w(8, 'In') - 0.05, tBroken = w(8, 'broken') - 0.05, tConc = w(8, 'concussion'), tL9 = w(9, 'From') - 0.05, tHits9 = w(9, 'hits') - 0.05, tSend = w(9, 'send'), tGag = w(9, 'running') - 0.05;
