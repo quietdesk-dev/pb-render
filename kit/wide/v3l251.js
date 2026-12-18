@@ -22,7 +22,7 @@ ACTIONS.bite251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouth
   P.head += 0.12 * near + 0.03 * sin(t * 5); P.lean += 0.05 * near + 0.02 * sin(t * 3); P.ex = o.ex || 'happy'; P.mouth = 0.6 * near; P.chew = 1 - near; P.chewT = t; return P; };
 // frozen mid-chew: on o.at the palm goes flat on the middle of his chest, the eyes bulge, a small jolt
 ACTIONS.chest251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), C = chestOf(P), at = o.at ?? 0.2, k = ss((t - at) / 0.25);
-  reach(P, 'F', [lerp(S[0] + 28, S[0] + 24, k), lerp(S[1] + 58, S[1] + 42, k)], 1.1); P.hF = 'palm'; lowB(P);   // gate 2: the centre-chest target folded the arm across the body (hand hidden): palm on the chest front like bellyClutch's targets (S + [22..28, ..]), elbow down
+  reach(P, 'B', [lerp(S[0] + 14, S[0] + 32, k), lerp(S[1] + 56, S[1] + 22, k)], 1.0); P.hB = 'palm'; reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);   // gate 2: the centre-chest target folded the arm across the body (hand hidden): the FAR hand to the upper chest (sipHurt's neck-grab arm, visible in 3/4)
   P.head += 0.08 * k * sin(t * 7) + (o.wince ? 0.08 * k : 0); P.lean -= 0.03 * k; P.ex = k > 0.5 ? (o.wince ? 'pain' : 'shocked') : 'happy'; P.mouth = k > 0.5 ? 0.2 : 0; P.chew = k < 0.5 ? 1 : 0; P.chewT = t; return P; };
 // a hard gulp at practice: the head dips, the eyes squeeze, the neck bulge is drawn by the spec
 ACTIONS.gulp251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), at = o.at ?? 0.3, k = max(0, sin(PI * cl((t - at) / 0.6))); lowB(P); const S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
@@ -58,7 +58,7 @@ export default function spec() {
   // a drawn prop at a live joint (CF = the front fist): fn(g) in prop units, s = units -> px
   const atJ = (p, act, o, t0, J, s, fn, dx = 0, dy = 0) => (g, tl, v, t) => { const c = X.jointAt(p, act, t - t0, o, J); g.save(); g.translate(c[0] + dx * p.r * p.f, c[1] + dy * p.r); g.scale(s * p.f, s); fn(g, t); g.restore(); };
   const keyAt = (t0, t1, name, p, act, o, T0, J, hw, hh, dy = 0) => X.key(t0, t1, name, (t) => { const c = X.jointAt(p, act, t - T0, o, J); return [c[0] - hw, c[1] + dy - hh, c[0] + hw, c[1] + dy + hh]; });
-  const chestGlow = (p, act, o, t0, ton) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); glow(g, h[0], h[1] + 0.1 * p.r, 0.55 * p.r, 'rgba(255,40,40,0.9)', 0.35 * ss((t - ton) / 0.3) * (0.7 + 0.3 * sin(t * 9))); };
+  const chestGlow = (p, act, o, t0, ton) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CB'); glow(g, h[0], h[1] + 0.1 * p.r, 0.55 * p.r, 'rgba(255,40,40,0.9)', 0.35 * ss((t - ton) / 0.3) * (0.7 + 0.3 * sin(t * 9))); };
   const bK = (p) => 0.95 * p.r / 14.4, cK = (p) => 0.065 * p.r;
   const burgerAt = (p, act, o, t0, left) => atJ(p, act, o, t0, 'CF', bK(p), (g, t) => B.burger251(g, left(t)), 0.1, -0.05);
   const cupAt = (p, act, o, t0) => atJ(p, act, o, t0, 'CF', cK(p), (g) => B.paperCup(g), 0, -0.2);
