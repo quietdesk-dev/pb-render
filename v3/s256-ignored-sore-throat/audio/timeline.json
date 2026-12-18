@@ -1,0 +1,667 @@
+{
+ "s256_001": {
+  "start": 0.0,
+  "end": 3.905,
+  "onsets": [],
+  "text": "This guy ignored a sore throat and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "ignored",
+    0.551,
+    0.926
+   ],
+   [
+    "a",
+    0.951,
+    1.001
+   ],
+   [
+    "sore",
+    1.076,
+    1.351
+   ],
+   [
+    "throat",
+    1.426,
+    1.726
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "almost",
+    1.901,
+    2.23
+   ],
+   [
+    "died.",
+    2.301,
+    2.68
+   ],
+   [
+    "Here's",
+    2.976,
+    3.226
+   ],
+   [
+    "why.",
+    3.301,
+    3.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s256_002": {
+  "start": 3.905,
+  "end": 7.585,
+  "onsets": [],
+  "text": "During a test, his throat hurts so bad, he can barely swallow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "During",
+    4.076,
+    4.301
+   ],
+   [
+    "a",
+    4.326,
+    4.376
+   ],
+   [
+    "test,",
+    4.451,
+    4.751
+   ],
+   [
+    "his",
+    4.801,
+    4.926
+   ],
+   [
+    "throat",
+    5.001,
+    5.276
+   ],
+   [
+    "hurts",
+    5.326,
+    5.576
+   ],
+   [
+    "so",
+    5.626,
+    5.776
+   ],
+   [
+    "bad,",
+    5.826,
+    6.151
+   ],
+   [
+    "he",
+    6.226,
+    6.301
+   ],
+   [
+    "can",
+    6.351,
+    6.476
+   ],
+   [
+    "barely",
+    6.526,
+    6.826
+   ],
+   [
+    "swallow.",
+    6.901,
+    7.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s256_003": {
+  "start": 7.585,
+  "end": 9.885,
+  "onsets": [],
+  "text": "He figures it's just a cold and sleeps it off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.651,
+    7.726
+   ],
+   [
+    "figures",
+    7.776,
+    8.076
+   ],
+   [
+    "it's",
+    8.101,
+    8.176
+   ],
+   [
+    "just",
+    8.201,
+    8.376
+   ],
+   [
+    "a",
+    8.401,
+    8.451
+   ],
+   [
+    "cold",
+    8.526,
+    8.926
+   ],
+   [
+    "and",
+    8.951,
+    9.026
+   ],
+   [
+    "sleeps",
+    9.101,
+    9.401
+   ],
+   [
+    "it",
+    9.426,
+    9.476
+   ],
+   [
+    "off.",
+    9.526,
+    9.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s256_004": {
+  "start": 9.885,
+  "end": 14.365,
+  "onsets": [],
+  "text": "Days later, his throat feels better, but his neck swells up on one side.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Days",
+    10.251,
+    10.501
+   ],
+   [
+    "later,",
+    10.551,
+    10.876
+   ],
+   [
+    "his",
+    10.926,
+    11.051
+   ],
+   [
+    "throat",
+    11.126,
+    11.401
+   ],
+   [
+    "feels",
+    11.451,
+    11.701
+   ],
+   [
+    "better,",
+    11.751,
+    12.001
+   ],
+   [
+    "but",
+    12.051,
+    12.151
+   ],
+   [
+    "his",
+    12.176,
+    12.301
+   ],
+   [
+    "neck",
+    12.376,
+    12.551
+   ],
+   [
+    "swells",
+    12.626,
+    12.976
+   ],
+   [
+    "up",
+    13.001,
+    13.126
+   ],
+   [
+    "on",
+    13.151,
+    13.301
+   ],
+   [
+    "one",
+    13.351,
+    13.526
+   ],
+   [
+    "side.",
+    13.601,
+    13.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s256_005": {
+  "start": 14.365,
+  "end": 18.015,
+  "onsets": [],
+  "text": "Inside his neck, the germs spread into a big vein and make a clot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    14.654,
+    15.029
+   ],
+   [
+    "his",
+    15.054,
+    15.179
+   ],
+   [
+    "neck,",
+    15.229,
+    15.39
+   ],
+   [
+    "the",
+    15.504,
+    15.554
+   ],
+   [
+    "germs",
+    15.629,
+    16.029
+   ],
+   [
+    "spread",
+    16.079,
+    16.354
+   ],
+   [
+    "into",
+    16.379,
+    16.579
+   ],
+   [
+    "a",
+    16.629,
+    16.679
+   ],
+   [
+    "big",
+    16.754,
+    16.929
+   ],
+   [
+    "vein",
+    17.004,
+    17.329
+   ],
+   [
+    "and",
+    17.354,
+    17.429
+   ],
+   [
+    "make",
+    17.454,
+    17.604
+   ],
+   [
+    "a",
+    17.629,
+    17.654
+   ],
+   [
+    "clot.",
+    17.704,
+    17.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s256_006": {
+  "start": 18.015,
+  "end": 20.915,
+  "onsets": [],
+  "text": "Then a fever hits, and he can't catch his breath.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    18.479,
+    18.579
+   ],
+   [
+    "a",
+    18.604,
+    18.654
+   ],
+   [
+    "fever",
+    18.729,
+    19.029
+   ],
+   [
+    "hits,",
+    19.079,
+    19.329
+   ],
+   [
+    "and",
+    19.379,
+    19.454
+   ],
+   [
+    "he",
+    19.479,
+    19.554
+   ],
+   [
+    "can't",
+    19.604,
+    19.81
+   ],
+   [
+    "catch",
+    19.904,
+    20.154
+   ],
+   [
+    "his",
+    20.179,
+    20.3
+   ],
+   [
+    "breath.",
+    20.354,
+    20.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s256_007": {
+  "start": 20.915,
+  "end": 24.515,
+  "onsets": [],
+  "text": "In the ER, a scan shows the infection in his lungs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    21.154,
+    21.254
+   ],
+   [
+    "the",
+    21.254,
+    21.304
+   ],
+   [
+    "ER,",
+    21.629,
+    21.879
+   ],
+   [
+    "a",
+    22.019,
+    22.179
+   ],
+   [
+    "scan",
+    22.179,
+    22.554
+   ],
+   [
+    "shows",
+    22.629,
+    22.85
+   ],
+   [
+    "the",
+    22.879,
+    22.929
+   ],
+   [
+    "infection",
+    23.029,
+    23.529
+   ],
+   [
+    "in",
+    23.554,
+    23.604
+   ],
+   [
+    "his",
+    23.629,
+    23.754
+   ],
+   [
+    "lungs.",
+    23.829,
+    24.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s256_008": {
+  "start": 24.515,
+  "end": 27.695,
+  "onsets": [],
+  "text": "For weeks, he gets antibiotics through a tube in his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    24.604,
+    24.729
+   ],
+   [
+    "weeks,",
+    24.804,
+    25.19
+   ],
+   [
+    "he",
+    25.329,
+    25.404
+   ],
+   [
+    "gets",
+    25.454,
+    25.679
+   ],
+   [
+    "antibiotics",
+    25.729,
+    26.529
+   ],
+   [
+    "through",
+    26.579,
+    26.729
+   ],
+   [
+    "a",
+    26.754,
+    26.804
+   ],
+   [
+    "tube",
+    26.879,
+    27.129
+   ],
+   [
+    "in",
+    27.154,
+    27.204
+   ],
+   [
+    "his",
+    27.229,
+    27.354
+   ],
+   [
+    "arm.",
+    27.404,
+    27.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s256_009": {
+  "start": 27.695,
+  "end": 31.41,
+  "onsets": [],
+  "text": "Now if he even clears his throat, his mom grabs the car keys.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    28.079,
+    28.229
+   ],
+   [
+    "if",
+    28.254,
+    28.304
+   ],
+   [
+    "he",
+    28.329,
+    28.404
+   ],
+   [
+    "even",
+    28.429,
+    28.629
+   ],
+   [
+    "clears",
+    28.704,
+    28.979
+   ],
+   [
+    "his",
+    29.004,
+    29.129
+   ],
+   [
+    "throat,",
+    29.204,
+    29.454
+   ],
+   [
+    "his",
+    29.504,
+    29.629
+   ],
+   [
+    "mom",
+    29.704,
+    30.029
+   ],
+   [
+    "grabs",
+    30.079,
+    30.429
+   ],
+   [
+    "the",
+    30.454,
+    30.504
+   ],
+   [
+    "car",
+    30.554,
+    30.81
+   ],
+   [
+    "keys.",
+    30.879,
+    31.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
