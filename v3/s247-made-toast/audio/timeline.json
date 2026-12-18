@@ -1,0 +1,592 @@
+{
+ "s247_001": {
+  "start": 0.0,
+  "end": 3.415,
+  "onsets": [],
+  "text": "This guy made toast and almost died. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.21
+   ],
+   [
+    "guy",
+    0.276,
+    0.551
+   ],
+   [
+    "made",
+    0.601,
+    0.81
+   ],
+   [
+    "toast",
+    0.901,
+    1.276
+   ],
+   [
+    "and",
+    1.301,
+    1.376
+   ],
+   [
+    "almost",
+    1.426,
+    1.76
+   ],
+   [
+    "died.",
+    1.851,
+    2.23
+   ],
+   [
+    "Here's",
+    2.476,
+    2.701
+   ],
+   [
+    "what",
+    2.751,
+    2.851
+   ],
+   [
+    "happened.",
+    2.901,
+    3.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s247_002": {
+  "start": 3.415,
+  "end": 7.125,
+  "onsets": [],
+  "text": "Late for school, he jams a bagel in the toaster, and it gets stuck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Late",
+    3.776,
+    3.976
+   ],
+   [
+    "for",
+    4.026,
+    4.126
+   ],
+   [
+    "school,",
+    4.176,
+    4.526
+   ],
+   [
+    "he",
+    4.601,
+    4.676
+   ],
+   [
+    "jams",
+    4.751,
+    5.101
+   ],
+   [
+    "a",
+    5.101,
+    5.251
+   ],
+   [
+    "bagel",
+    5.251,
+    5.576
+   ],
+   [
+    "in",
+    5.601,
+    5.701
+   ],
+   [
+    "the",
+    5.701,
+    5.751
+   ],
+   [
+    "toaster,",
+    5.801,
+    6.251
+   ],
+   [
+    "and",
+    6.326,
+    6.401
+   ],
+   [
+    "it",
+    6.426,
+    6.476
+   ],
+   [
+    "gets",
+    6.526,
+    6.726
+   ],
+   [
+    "stuck.",
+    6.801,
+    7.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s247_003": {
+  "start": 7.125,
+  "end": 10.505,
+  "onsets": [],
+  "text": "The toaster's still plugged in, but he grabs a metal fork.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.526,
+    7.576
+   ],
+   [
+    "toaster's",
+    7.626,
+    8.076
+   ],
+   [
+    "still",
+    8.126,
+    8.35
+   ],
+   [
+    "plugged",
+    8.426,
+    8.676
+   ],
+   [
+    "in,",
+    8.726,
+    8.926
+   ],
+   [
+    "but",
+    8.976,
+    9.076
+   ],
+   [
+    "he",
+    9.101,
+    9.176
+   ],
+   [
+    "grabs",
+    9.251,
+    9.651
+   ],
+   [
+    "a",
+    9.701,
+    9.751
+   ],
+   [
+    "metal",
+    9.826,
+    10.076
+   ],
+   [
+    "fork.",
+    10.151,
+    10.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s247_004": {
+  "start": 10.505,
+  "end": 14.175,
+  "onsets": [],
+  "text": "He digs into the slot, and the fork touches the glowing wire.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.851,
+    10.926
+   ],
+   [
+    "digs",
+    11.001,
+    11.276
+   ],
+   [
+    "into",
+    11.301,
+    11.451
+   ],
+   [
+    "the",
+    11.476,
+    11.526
+   ],
+   [
+    "slot,",
+    11.601,
+    11.951
+   ],
+   [
+    "and",
+    12.001,
+    12.076
+   ],
+   [
+    "the",
+    12.101,
+    12.151
+   ],
+   [
+    "fork",
+    12.226,
+    12.45
+   ],
+   [
+    "touches",
+    12.576,
+    12.926
+   ],
+   [
+    "the",
+    12.976,
+    13.026
+   ],
+   [
+    "glowing",
+    13.076,
+    13.426
+   ],
+   [
+    "wire.",
+    13.476,
+    13.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s247_005": {
+  "start": 14.175,
+  "end": 16.975,
+  "onsets": [],
+  "text": "Electricity shoots up the fork and through his chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Electricity",
+    14.462,
+    15.012
+   ],
+   [
+    "shoots",
+    15.112,
+    15.362
+   ],
+   [
+    "up",
+    15.387,
+    15.487
+   ],
+   [
+    "the",
+    15.512,
+    15.562
+   ],
+   [
+    "fork",
+    15.637,
+    15.962
+   ],
+   [
+    "and",
+    16.012,
+    16.087
+   ],
+   [
+    "through",
+    16.162,
+    16.337
+   ],
+   [
+    "his",
+    16.362,
+    16.487
+   ],
+   [
+    "chest.",
+    16.537,
+    16.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s247_006": {
+  "start": 16.975,
+  "end": 20.565,
+  "onsets": [],
+  "text": "The shock jolts his whole body, and his heart beats all wrong.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.362,
+    17.437
+   ],
+   [
+    "shock",
+    17.512,
+    17.787
+   ],
+   [
+    "jolts",
+    17.862,
+    18.187
+   ],
+   [
+    "his",
+    18.212,
+    18.312
+   ],
+   [
+    "whole",
+    18.362,
+    18.562
+   ],
+   [
+    "body,",
+    18.612,
+    18.962
+   ],
+   [
+    "and",
+    19.012,
+    19.087
+   ],
+   [
+    "his",
+    19.112,
+    19.237
+   ],
+   [
+    "heart",
+    19.287,
+    19.537
+   ],
+   [
+    "beats",
+    19.612,
+    19.887
+   ],
+   [
+    "all",
+    19.937,
+    20.137
+   ],
+   [
+    "wrong.",
+    20.187,
+    20.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s247_007": {
+  "start": 20.565,
+  "end": 23.895,
+  "onsets": [],
+  "text": "In the ER, doctors watch his heartbeat on a monitor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    20.937,
+    21.037
+   ],
+   [
+    "the",
+    21.037,
+    21.087
+   ],
+   [
+    "ER,",
+    21.437,
+    21.687
+   ],
+   [
+    "doctors",
+    21.812,
+    22.187
+   ],
+   [
+    "watch",
+    22.237,
+    22.487
+   ],
+   [
+    "his",
+    22.512,
+    22.637
+   ],
+   [
+    "heartbeat",
+    22.687,
+    23.112
+   ],
+   [
+    "on",
+    23.187,
+    23.237
+   ],
+   [
+    "a",
+    23.237,
+    23.337
+   ],
+   [
+    "monitor.",
+    23.337,
+    23.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s247_008": {
+  "start": 23.895,
+  "end": 29.04,
+  "onsets": [],
+  "text": "Back home, his dad unplugs the toaster, flips it over, and the bagel falls right out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    24.262,
+    24.487
+   ],
+   [
+    "home,",
+    24.537,
+    24.912
+   ],
+   [
+    "his",
+    25.012,
+    25.137
+   ],
+   [
+    "dad",
+    25.212,
+    25.512
+   ],
+   [
+    "unplugs",
+    25.587,
+    26.037
+   ],
+   [
+    "the",
+    26.062,
+    26.112
+   ],
+   [
+    "toaster,",
+    26.162,
+    26.68
+   ],
+   [
+    "flips",
+    26.812,
+    27.037
+   ],
+   [
+    "it",
+    27.062,
+    27.112
+   ],
+   [
+    "over,",
+    27.162,
+    27.462
+   ],
+   [
+    "and",
+    27.537,
+    27.612
+   ],
+   [
+    "the",
+    27.637,
+    27.687
+   ],
+   [
+    "bagel",
+    27.737,
+    28.062
+   ],
+   [
+    "falls",
+    28.137,
+    28.437
+   ],
+   [
+    "right",
+    28.487,
+    28.687
+   ],
+   [
+    "out.",
+    28.737,
+    28.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
