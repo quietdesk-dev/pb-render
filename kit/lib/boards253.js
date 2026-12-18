@@ -66,7 +66,7 @@ export function phone(g, x, y, H, u, k = 0) { const W = 0.5 * H; g.save(); g.tra
   g.fillStyle = '#7FE3FF'; rr(g, -W / 2 + 0.07 * W, -H / 2 + 0.06 * H, 0.86 * W, 0.88 * H, 0.08 * W); g.fill();
   g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(0, -0.05 * H, 0.14 * W, 0.12 * W, 0, 0, 7); g.fill(); g.restore(); if (k > 0) beeps(g, [x, y - 0.05 * H], 0.35 * H, u, k); }
 // an X-ray film held up (top-left corner at hand h), w wide: ribs + a white earbud blob in the belly
-export function film(g, h, w, u) { const H = 1.25 * w; g.save(); g.translate(h[0] - 0.15 * w, h[1] - 0.9 * H); g.rotate(-0.06 + 0.02 * sin(u * 2)); g.fillStyle = INK; rr(g, -6, -6, w + 12, H + 12, 10); g.fill();
+export function film(g, h, w, u, side = 1) { const H = 1.25 * w; g.save(); g.translate(side > 0 ? h[0] - 0.15 * w : h[0] - 0.85 * w, h[1] - 0.75 * H); g.rotate(-0.06 + 0.02 * sin(u * 2)); g.fillStyle = INK; rr(g, -6, -6, w + 12, H + 12, 10); g.fill();
   g.fillStyle = '#123056'; rr(g, 0, 0, w, H, 6); g.fill(); g.strokeStyle = 'rgba(220,235,255,0.8)'; g.lineWidth = 0.035 * w; g.lineCap = 'round'; g.beginPath(); g.moveTo(w / 2, 0.08 * H); g.lineTo(w / 2, 0.95 * H); g.stroke();
   for (let i = 0; i < 5; i++) { g.beginPath(); g.ellipse(w / 2, 0.18 * H + i * 0.11 * H, 0.32 * w, 0.07 * H, 0, PI * 0.1, PI * 0.9); g.stroke(); }
   g.fillStyle = '#FFFFFF'; g.beginPath(); g.ellipse(0.6 * w, 0.78 * H, 0.08 * w, 0.065 * w, 0, 0, 7); g.fill(); g.restore(); }
@@ -89,3 +89,21 @@ export function phoneBoard(g, u, o = {}) { bg(g, '#FF9F6A', '#B8366A'); const ta
   const press = k * (1 - ss((u - tap - 0.25) / 0.2)); g.fillStyle = INK; rr(g, -220, 200, 440, 150, 75); g.fill(); g.fillStyle = k > 0 ? '#2FBF71' : '#3C8CE0'; rr(g, -210 + 8 * press, 210 + 8 * press, 420 - 16 * press, 130 - 16 * press, 65); g.fill();
   fitText(g, 'PLAY SOUND', 0, 275, 340, 70, { col: '#FFFFFF' });
   g.restore(); if (k > 0) beeps(g, [cx - 90, cy - 170], 420, u - tap, k); }
+// W3a 12-18: earSide = the SIDE OF HIS HEAD on the pillow at night (curly hair, cheek, a real ear shape), the bud seated in the ear, notes popping (the old earBoard read as a brown egg)
+export function earSide(g, u, o = {}) { const G = g.createLinearGradient(0, 0, 0, 1920); G.addColorStop(0, '#1E2A6E'); G.addColorStop(1, '#0E1440'); g.fillStyle = G; g.fillRect(0, 0, 1080, 1920);
+  const sk = '#5E3B27', skL = '#7A4E35', skD = '#3E2518', z = 1 + 0.04 * ss(u / 1.5), br = 6 * sin(u * 2.2);
+  g.save(); g.fillStyle = '#E8EEFF'; g.beginPath(); g.ellipse(540, 1700 + br, 900, 420, -0.08, 0, 7); g.fill(); g.fillStyle = '#C9D4F4'; g.beginPath(); g.ellipse(540, 1760 + br, 860, 300, -0.08, 0, 7); g.fill(); g.restore();   // pillow
+  g.save(); g.translate(540, 960 + br); g.scale(z, z); g.translate(-540, -960);
+  g.fillStyle = INK; g.beginPath(); g.ellipse(560, 900, 650, 700, 0.15, 0, 7); g.fill(); g.fillStyle = sk; g.beginPath(); g.ellipse(560, 900, 630, 680, 0.15, 0, 7); g.fill();   // the side of the head
+  g.fillStyle = skL; g.beginPath(); g.ellipse(900, 1060, 220, 300, 0.2, 0, 7); g.fill();   // the cheek light
+  g.fillStyle = '#1A1412'; g.beginPath(); g.moveTo(-60, 1100); g.lineTo(-60, 200); g.lineTo(1140, 120); g.lineTo(1140, 420);   // curly hair over the top + back
+  for (let i = 0; i <= 14; i++) { const x = 1140 - i * 86, y = 430 + 40 * sin(i * 1.3) + (i > 8 ? (i - 8) * 70 : 0); g.quadraticCurveTo(x + 43, y + 70, x - 43, y); } g.lineTo(-60, 1100); g.closePath(); g.fill();
+  g.fillStyle = '#2E2420'; for (let i = 0; i < 26; i++) { const x = 40 + (i * 157) % 1060, y = 220 + ((i * 97) % 6) * 60; g.beginPath(); g.arc(x, y, 26, 0, 7); g.fill(); }
+  // the ear (the face is to the right): outer rim, the inner fold, the bowl, the lobe
+  const E = [470, 1000]; g.save(); g.translate(E[0], E[1]); g.rotate(0.12);
+  g.fillStyle = INK; g.beginPath(); g.moveTo(40, -250); g.bezierCurveTo(-200, -270, -230, 60, -110, 170); g.bezierCurveTo(-60, 230, -20, 300, 40, 290); g.bezierCurveTo(110, 280, 110, 200, 80, 140); g.bezierCurveTo(140, 60, 180, -210, 40, -250); g.closePath(); g.fill();
+  g.fillStyle = skL; g.beginPath(); g.moveTo(40, -232); g.bezierCurveTo(-180, -250, -208, 60, -96, 160); g.bezierCurveTo(-48, 214, -16, 278, 40, 272); g.bezierCurveTo(92, 262, 92, 196, 64, 140); g.bezierCurveTo(122, 60, 160, -196, 40, -232); g.closePath(); g.fill();
+  g.strokeStyle = skD; g.lineWidth = 26; g.lineCap = 'round'; g.beginPath(); g.moveTo(60, -170); g.bezierCurveTo(-120, -190, -150, 40, -70, 120); g.stroke();   // the inner fold
+  g.fillStyle = skD; g.beginPath(); g.ellipse(10, 20, 80, 100, 0.2, 0, 7); g.fill(); g.restore();   // the bowl
+  const wob = 0.05 * sin(u * 9); g.save(); g.translate(E[0] + 12, E[1] + 26); g.rotate(wob); bud(g, [0, 0], 300, 1); g.restore();
+  g.restore(); notes(g, 640, 760, 260, u, 5, 1); }

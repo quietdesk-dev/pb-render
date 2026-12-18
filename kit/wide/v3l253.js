@@ -30,7 +30,7 @@ ACTIONS.couch253 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
   P.ex = lk > 0.5 ? 'shocked' : 'focus'; P.lookUp = -0.7 * lk; P.head = 0.05 * sin(t * 3) + 0.12 * lk; P.lean += 0.08 * lk + 0.03 * sin(t * 2); P.mouth = 0.08 + 0.45 * lk; return P; };
 // doc253 {up}: standing straight, the front hand holds something up at shoulder height (the film / the cup), the back hand at the waist
 ACTIONS.doc253 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.35), y = o.up ? -18 : 22;
-  reach(P, 'F', [S[0] + 40, lerp(S[1] + 50, S[1] + y, k) + 2 * sin(t * 2.4)], 1.2); P.hF = 'fist'; reach(P, 'B', [S[0] + 16, S[1] + 54], 0.2);
+  reach(P, 'F', [S[0] + (o.up ? 50 : 40), lerp(S[1] + 50, S[1] + y, k) + 2 * sin(t * 2.4)], 1.2); P.hF = 'fist'; reach(P, 'B', [S[0] + 16, S[1] + 54], 0.2);
   P.ex = o.ex || 'focus'; P.head = -0.06 + 0.05 * sin(t * 1.8); P.mouth = 0.1 + 0.15 * max(0, sin(t * 6)); return P; };
 // relief253 {at}: on the closed toilet lid, a big relieved fist pump at 'at'
 ACTIONS.relief253 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), at = o.at ?? 0.7, k = ss((t - at) / 0.25);
@@ -70,8 +70,8 @@ export default function spec() {
   const EW = 'er2_w', oD = { up: 1 }, pD = X.place(EW, 'nurse', 'doc', 'doc253', oD, 0.25, -1), zW = X.headZ(pD, 440), hD = jW(pD, 'doc253', oD, c2);
   X.whip(c2, { dx: -150 });
   X.shot(EW, c2, c3, { label: "3 here's what happened (the doctor holds up an X-ray)", cam: X.KC(c2, [[c2, pD.hx - 0.9 * pD.r, pD.hy + 0.6 * pD.r, zW * 0.97], [c3, pD.hx - 0.9 * pD.r, pD.hy + 0.55 * pD.r, zW * 1.03]]),
-    people: [X.who('doc', pD, [[c2, 'doc253', oD]], { clipBelow: pD.hy + 3.45 * pD.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => B.film(g, hD(t), 1.6 * pD.r, t)] });
-  X.key(c2 + 0.4, c3, 'film', (t) => { const h = hD(t), wd = 1.6 * pD.r; return [h[0] - 0.15 * wd, h[1] - 1.15 * wd, h[0] + 0.85 * wd, h[1] + 0.1 * wd]; });
+    people: [X.who('doc', pD, [[c2, 'doc253', oD]], { clipBelow: pD.hy + 3.45 * pD.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => B.film(g, hD(t), 1.5 * pD.r, t, -1)] });
+  X.key(c2 + 0.4, c3, 'film', (t) => { const h = hD(t), wd = 1.5 * pD.r; return [h[0] - 0.9 * wd, h[1] - 1.0 * wd, h[0] + 0.15 * wd, h[1] + 0.3 * wd]; });
   // ---------- V4 "He dozes off with music playing," (bed_teen_b_dark, the night before): eyes droop shut, the phone glowing on the nightstand side, notes ----------
   const o4 = { at: w(2, 'off') - c3 }, p4 = X.place('bed_teen_b_dark', 'lieHead', 'hero', 'doze253', o4, 0.25, 1), z4 = X.headZ(p4, 380);
   X.whip(c3, { dx: 150 });
@@ -81,7 +81,7 @@ export default function spec() {
   X.key(c3, c4, 'phone', () => { const r = p4.r; return [p4.hx + 2.35 * r, p4.hy + 1.1 * r, p4.hx + 2.85 * r, p4.hy + 2.1 * r]; });
   // ---------- V5 [board] "earbuds still in.": the ear close-up on the pillow, the bud in, notes popping ----------
   X.whip(c4, { zoom: 0.16 });
-  X.board(B.earBoard, c4, c5, { label: '5 board: the bud stays in all night', bg: '#3C6FB8', cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 990, 1.08]], false) });
+  X.board(B.earSide, c4, c5, { label: '5 board: the bud stays in all night', bg: '#1E2A6E', cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 990, 1.08]], false) });
   // ---------- V6 "In the morning, one of them is gone." (bed_teen_a, morning): on the bed edge he pats his front ear: empty; the other bud still in ----------
   const BT = 'bed_teen_a', o6 = { at: w(3, 'gone') - c5 }, q6 = seated(BT, X.proj(BT, [-0.3, 0.54, -1.08]), 'hero', 'touch253', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 420);
   X.whip(c5, { dx: -150 });
@@ -99,7 +99,7 @@ export default function spec() {
   X.shot(LO, c7, c8, { label: '8 orbit: the beeping comes from his stomach', so: OR.so, cam: X.KC(c7, [[c7, p8.hx + 0.3 * p8.r, p8.hy + 1.7 * p8.r, z8 * 0.96], [c8, p8.hx + 0.4 * p8.r, p8.hy + 1.8 * p8.r, z8 * 1.02]]),
     people: [{ ...X.who('me', p8, [[c7, 'couch253', o8]], { clipBelow: p8.hy + 3.2 * p8.r }), yawAt: OR.yawAt }],
     fore: [(g, tl, v, t) => { const h = h8(t), r = p8.r, Hp = X.jointAt(p8, 'couch253', t - c7, o8, 'H'), S = X.jointAt(p8, 'couch253', t - c7, o8, 'S'), bel = [lerp(Hp[0], S[0], 0.35), lerp(Hp[1], S[1], 0.35)];
-      B.phone(g, h[0], h[1] - 0.35 * r, 0.85 * r, t, 0); B.beeps(g, bel, 1.1 * r, t, ss((t - c7 - tBeep) / 0.15)); }] });
+      B.phone(g, h[0], h[1] - 0.35 * r, 0.85 * r, t, 0); B.beeps(g, bel, 0.8 * r, t, ss((t - c7 - tBeep) / 0.15)); }] });
   X.key(c7, c8, 'phone', (t) => { const h = h8(t), r = p8.r; return [h[0] - 0.25 * r, h[1] - 0.8 * r, h[0] + 0.25 * r, h[1] + 0.1 * r]; });
   // ---------- V9 "In the ER," (er2_a): propped in the ER bed, scared ----------
   const E9 = 'er2_a', o9 = { ex: 'scared', m: 0.25 }, p9 = X.place(E9, 'head', 'hero', 'er253', o9, 0.25, 1), z9 = X.headZ(p9, 380);
@@ -124,7 +124,7 @@ export default function spec() {
     people: [X.who('doc', pC, [[c12, 'doc253', oC]], { clipBelow: pC.hy + 3.45 * pC.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => B.medCup(g, hC(t), 0.6 * pC.r)] });
   X.key(c12 + 0.4, c13, 'cup', (t) => { const h = hC(t), s = 0.6 * pC.r; return [h[0] - 0.5 * s, h[1] - 0.9 * s, h[0] + 0.5 * s, h[1] + 0.2 * s]; });
   // ---------- V14 "to make him poop," (er2_c): in bed, his belly rumbles, eyes wide ----------
-  const E14 = 'er2_c', o14 = { ex: 'shocked', m: 0.4 }, p14 = X.place(E14, 'head', 'hero', 'er253', o14, 0.25, 1), z14 = X.headZ(p14, 380), bel14 = pt(E14, 'belly');
+  const E14 = 'er2_c', o14 = { ex: 'shocked', m: 0.4 }, p14 = X.place(E14, 'head', 'hero', 'er253', o14, 0.25, 1), z14 = X.headZ(p14, 380), bel14 = [p14.hx + 0.3 * p14.r, p14.hy + 2.5 * p14.r];
   X.whip(c13, { dx: 150 });
   X.shot(E14, c13, c14, { label: '14 to make him poop (the belly rumbles)', cam: X.KC(c13, [[c13, p14.hx + 0.6 * p14.r, p14.hy + 0.6 * p14.r, z14 * 0.97], [c14, p14.hx + 0.6 * p14.r, p14.hy + 0.55 * p14.r, z14 * 1.04]]),
     people: [{ ...X.who('me', p14, [[c13 - 1, 'er253', o14]], { clipBelow: p14.hy + 0.95 * p14.r }), front: true }], fore: [layer(E14, 'blanket'), layer(E14, 'rails'), (g, tl, v, t) => B.rumble(g, bel14, 0.9 * p14.r, t, ss((t - c13 - 0.15) / 0.2))] });
