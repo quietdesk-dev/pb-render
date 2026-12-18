@@ -94,8 +94,11 @@ export function chatBoard(g, u, o = {}) { const gA = o.gAt ?? 0.8, m = cl(u / 0.
   if (m > 0) { g.save(); g.globalAlpha = m; g.translate(0, 30 * (1 - m)); av(-260, -420, '#5E3B27', '#1A1412'); g.fillStyle = INK; g.beginPath(); g.roundRect(-190, -500, 480, 170, 34); g.fill(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(-182, -492, 464, 154, 28); g.fill(); fitText(g, 'HE FINALLY WENT!!', 50, -415, 420, 90, { col: INK }); g.restore(); }
   if (k > 0) { g.save(); g.translate(0, 40 * (1 - ss(k))); av(-260, -60, '#D9A178', '#A9A49D', true); const s = 0.6 + 0.4 * ss(k) + 0.06 * sin(u * 8) * cl(u - gA - 0.3); g.translate(60, 80); g.scale(s, s);
     g.fillStyle = INK; g.beginPath(); g.roundRect(-220, -250, 440, 470, 60); g.fill(); g.fillStyle = '#5AB0FF'; g.beginPath(); g.roundRect(-210, -240, 420, 450, 52); g.fill();
-    g.fillStyle = INK; g.beginPath(); g.roundRect(-110, -20, 210, 190, 40); g.fill(); g.beginPath(); g.roundRect(-40, -190, 90, 210, 40); g.fill(); g.fillStyle = '#F2C230'; g.beginPath(); g.roundRect(-100, -10, 190, 170, 34); g.fill(); g.beginPath(); g.roundRect(-30, -180, 70, 200, 32); g.fill();
-    g.strokeStyle = '#C89A20'; g.lineWidth = 8; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(-60, 40 + i * 40); g.lineTo(60, 40 + i * 40); g.stroke(); } g.restore(); }
+    // W2b: a classic sideways thumbs-up (the old centred single digit read as a rude finger): cuff on the left, the fist, four curled fingers stacked on the right, the thumb up from the top-LEFT
+    const rr = (x, y, w2, h2, r2, c) => { g.fillStyle = INK; g.beginPath(); g.roundRect(x - 9, y - 9, w2 + 18, h2 + 18, r2 + 9); g.fill(); g.fillStyle = c; g.beginPath(); g.roundRect(x, y, w2, h2, r2); g.fill(); };
+    rr(-175, -5, 55, 175, 14, '#3A6AC8'); rr(-120, -25, 140, 195, 30, '#F2C230');
+    g.save(); g.translate(-75, -20); g.rotate(-0.12); rr(-38, -165, 76, 190, 36, '#F2C230'); g.restore();
+    for (let i = 0; i < 4; i++) rr(-5, -22 + i * 47, 115, 44, 22, '#F7CE45'); g.fillStyle = '#F2C230'; g.fillRect(-112, -12, 60, 40); g.restore(); }
   g.restore(); grain(g, u); vig(g, 0.2); }
 
 // W2b: the lidded bucket a surgeon carries (x, y = the handle grip; w = body width). Brown body, dark lid, a handle; never shows what is inside.
