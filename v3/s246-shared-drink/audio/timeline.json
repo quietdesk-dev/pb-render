@@ -1,0 +1,617 @@
+{
+ "s246_001": {
+  "start": 0.0,
+  "end": 3.205,
+  "onsets": [],
+  "text": "This guy shared a drink and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "shared",
+    0.576,
+    0.776
+   ],
+   [
+    "a",
+    0.801,
+    0.826
+   ],
+   [
+    "drink",
+    0.901,
+    1.176
+   ],
+   [
+    "and",
+    1.226,
+    1.301
+   ],
+   [
+    "almost",
+    1.351,
+    1.7
+   ],
+   [
+    "died.",
+    1.776,
+    2.15
+   ],
+   [
+    "Here's",
+    2.426,
+    2.676
+   ],
+   [
+    "why.",
+    2.751,
+    3.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s246_002": {
+  "start": 3.205,
+  "end": 6.155,
+  "onsets": [],
+  "text": "At a party, he takes a big sip from his friend's cup.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    3.501,
+    3.551
+   ],
+   [
+    "a",
+    3.551,
+    3.701
+   ],
+   [
+    "party,",
+    3.701,
+    4.051
+   ],
+   [
+    "he",
+    4.101,
+    4.176
+   ],
+   [
+    "takes",
+    4.226,
+    4.426
+   ],
+   [
+    "a",
+    4.426,
+    4.526
+   ],
+   [
+    "big",
+    4.526,
+    4.701
+   ],
+   [
+    "sip",
+    4.776,
+    4.976
+   ],
+   [
+    "from",
+    5.026,
+    5.126
+   ],
+   [
+    "his",
+    5.151,
+    5.276
+   ],
+   [
+    "friend's",
+    5.326,
+    5.601
+   ],
+   [
+    "cup.",
+    5.676,
+    5.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s246_003": {
+  "start": 6.155,
+  "end": 8.245,
+  "onsets": [],
+  "text": "His friend has mono and doesn't even know it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    6.226,
+    6.351
+   ],
+   [
+    "friend",
+    6.401,
+    6.626
+   ],
+   [
+    "has",
+    6.651,
+    6.776
+   ],
+   [
+    "mono",
+    6.851,
+    7.276
+   ],
+   [
+    "and",
+    7.326,
+    7.401
+   ],
+   [
+    "doesn't",
+    7.426,
+    7.651
+   ],
+   [
+    "even",
+    7.676,
+    7.901
+   ],
+   [
+    "know",
+    7.951,
+    8.126
+   ],
+   [
+    "it.",
+    8.176,
+    8.226
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s246_004": {
+  "start": 8.245,
+  "end": 11.905,
+  "onsets": [],
+  "text": "A month later, he's so tired, he sleeps through every class.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    8.626,
+    8.676
+   ],
+   [
+    "month",
+    8.726,
+    8.926
+   ],
+   [
+    "later,",
+    8.976,
+    9.276
+   ],
+   [
+    "he's",
+    9.351,
+    9.451
+   ],
+   [
+    "so",
+    9.501,
+    9.67
+   ],
+   [
+    "tired,",
+    9.751,
+    10.24
+   ],
+   [
+    "he",
+    10.326,
+    10.401
+   ],
+   [
+    "sleeps",
+    10.476,
+    10.801
+   ],
+   [
+    "through",
+    10.851,
+    11.001
+   ],
+   [
+    "every",
+    11.051,
+    11.301
+   ],
+   [
+    "class.",
+    11.351,
+    11.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s246_005": {
+  "start": 11.905,
+  "end": 15.715,
+  "onsets": [],
+  "text": "Inside his belly, the virus makes his spleen swell up big.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    12.226,
+    12.601
+   ],
+   [
+    "his",
+    12.626,
+    12.751
+   ],
+   [
+    "belly,",
+    12.826,
+    13.126
+   ],
+   [
+    "the",
+    13.176,
+    13.226
+   ],
+   [
+    "virus",
+    13.276,
+    13.676
+   ],
+   [
+    "makes",
+    13.726,
+    13.926
+   ],
+   [
+    "his",
+    13.951,
+    14.051
+   ],
+   [
+    "spleen",
+    14.126,
+    14.501
+   ],
+   [
+    "swell",
+    14.576,
+    14.801
+   ],
+   [
+    "up",
+    14.826,
+    14.9
+   ],
+   [
+    "big.",
+    15.026,
+    15.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s246_006": {
+  "start": 15.715,
+  "end": 18.425,
+  "onsets": [],
+  "text": "Then his little brother body-slams him on the couch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    15.973,
+    16.098
+   ],
+   [
+    "his",
+    16.123,
+    16.248
+   ],
+   [
+    "little",
+    16.298,
+    16.473
+   ],
+   [
+    "brother",
+    16.523,
+    16.773
+   ],
+   [
+    "body-slams",
+    16.823,
+    17.523
+   ],
+   [
+    "him",
+    17.548,
+    17.698
+   ],
+   [
+    "on",
+    17.748,
+    17.848
+   ],
+   [
+    "the",
+    17.848,
+    17.898
+   ],
+   [
+    "couch.",
+    17.973,
+    18.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s246_007": {
+  "start": 18.425,
+  "end": 22.025,
+  "onsets": [],
+  "text": "His swollen spleen tears, and he starts bleeding inside.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.773,
+    18.873
+   ],
+   [
+    "swollen",
+    18.948,
+    19.423
+   ],
+   [
+    "spleen",
+    19.498,
+    19.873
+   ],
+   [
+    "tears,",
+    19.948,
+    20.348
+   ],
+   [
+    "and",
+    20.398,
+    20.473
+   ],
+   [
+    "he",
+    20.498,
+    20.573
+   ],
+   [
+    "starts",
+    20.623,
+    20.948
+   ],
+   [
+    "bleeding",
+    21.023,
+    21.348
+   ],
+   [
+    "inside.",
+    21.398,
+    21.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s246_008": {
+  "start": 22.025,
+  "end": 25.435,
+  "onsets": [],
+  "text": "In the ER, surgeons stop the bleeding just in time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    22.373,
+    22.473
+   ],
+   [
+    "the",
+    22.473,
+    22.523
+   ],
+   [
+    "ER,",
+    22.873,
+    23.123
+   ],
+   [
+    "surgeons",
+    23.423,
+    23.848
+   ],
+   [
+    "stop",
+    23.898,
+    24.173
+   ],
+   [
+    "the",
+    24.198,
+    24.248
+   ],
+   [
+    "bleeding",
+    24.298,
+    24.623
+   ],
+   [
+    "just",
+    24.673,
+    24.873
+   ],
+   [
+    "in",
+    24.898,
+    24.998
+   ],
+   [
+    "time.",
+    25.048,
+    25.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s246_009": {
+  "start": 25.435,
+  "end": 29.57,
+  "onsets": [],
+  "text": "His little brother brings him a milkshake to say sorry, and asks for a sip.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    25.848,
+    25.998
+   ],
+   [
+    "little",
+    26.048,
+    26.198
+   ],
+   [
+    "brother",
+    26.248,
+    26.473
+   ],
+   [
+    "brings",
+    26.523,
+    26.748
+   ],
+   [
+    "him",
+    26.773,
+    26.873
+   ],
+   [
+    "a",
+    26.873,
+    27.023
+   ],
+   [
+    "milkshake",
+    27.023,
+    27.44
+   ],
+   [
+    "to",
+    27.548,
+    27.573
+   ],
+   [
+    "say",
+    27.673,
+    27.873
+   ],
+   [
+    "sorry,",
+    27.948,
+    28.348
+   ],
+   [
+    "and",
+    28.423,
+    28.523
+   ],
+   [
+    "asks",
+    28.598,
+    28.923
+   ],
+   [
+    "for",
+    28.973,
+    29.048
+   ],
+   [
+    "a",
+    29.048,
+    29.198
+   ],
+   [
+    "sip.",
+    29.198,
+    29.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
