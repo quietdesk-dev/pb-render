@@ -29,7 +29,8 @@ ACTIONS.rub216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o); P.head += 0
   reach(P, 'F', [lerp(S[0] + 26, T[0], k), lerp(S[1] + 62, T[1], k)], 1.5); P.hF = 'palm'; P.ex = 'worried'; P.mouth = 0; return P; };
 // the ending: the next day, a hand clamps over his mouth, eyes wide (the hand sits on the mouth, below the eyes)
 ACTIONS.clamp216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), k = ss((t - (o.at ?? 0.05)) / 0.18); P.lean += 0.05 * k * sin(t * 15); const S = shoulderOf(P);   // W1g: he shakes (mm-mm) behind his hand P.mouth = 0.95 * (1 - k); P.ex = 'shocked'; P.head += 0.05 * k;
-  const M = [S[0] + (o.mx ?? 30), S[1] - 18];   // W1g: o.mx = the mouth x from the shoulder (front view class_a: -38; the old +30 put the hand beside his head) reach(P, 'F', [lerp(S[0] + 26, M[0], k), lerp(S[1] + 62, M[1], k)], 1.5); P.hF = 'palm'; return P; };
+  // W1g: o.mx = the mouth x from the shoulder (front view class_a: -38; the old +30 put the hand beside his head)
+  const M = [S[0] + (o.mx ?? 30), S[1] - 18]; reach(P, 'F', [lerp(S[0] + 26, M[0], k), lerp(S[1] + 62, M[1], k)], 1.5); P.hF = 'palm'; return P; };
 // the doctor: both hands to his jaw (target = local px, set from the placement), then away
 ACTIONS.push216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ...o, ex: 'focus' }), S = shoulderOf(P), tg = o.target || [S[0] + 60, S[1] + 30], k = ss((t - (o.at ?? 0.2)) / 0.4) * (1 - ss((t - (o.out ?? 99)) / 0.3)); P.head += 0.06 * k;
   reach(P, 'F', [lerp(S[0] + 26, tg[0], k), lerp(S[1] + 62, tg[1], k)], 0); return P; };
