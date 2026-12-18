@@ -81,14 +81,14 @@ export function cupTag(g, txt, x, y, w, h, px, py, k = 1) { if (k <= 0) return; 
   fitText(g, txt, 0, 2, w - 20, h - 14, { col: INK, font: '900 {px}px Impact, "Arial Black", sans-serif' }); g.restore(); }
 // ---------- the pirate ship scene (1080 x 745 units), used full size by tabletBoard and tiny on the tablet ----------
 function shipScene(g, u, mini) { g.fillStyle = lin(g, 0, 0, 0, 745, [[0, '#FF9A4A'], [0.6, '#FFD27A'], [1, '#FFE6A6']]); g.fillRect(0, 0, 1080, 745); E(g, 820, 250, 90, 90, '#FFF4C0');
-  const bob = 14 * sin(u * 2.4), tilt = 0.05 * sin(u * 2.4 + 0.6);
+  const bob = 30 * sin(u * 3.4), tilt = 0.09 * sin(u * 3.4 + 0.6); g.save(); g.translate(mini ? 0 : -120 + 160 * u, 0);
   g.save(); g.translate(520, 500 + bob); g.rotate(tilt);
   g.fillStyle = INK; g.beginPath(); g.moveTo(-330, -40); g.lineTo(330, -60); g.lineTo(250, 90); g.lineTo(-250, 90); g.closePath(); g.fill(); g.fillStyle = '#7A4A26'; g.beginPath(); g.moveTo(-318, -32); g.lineTo(318, -52); g.lineTo(244, 82); g.lineTo(-244, 82); g.closePath(); g.fill();
   g.fillStyle = '#5A341A'; for (let i = 0; i < 3; i++) g.fillRect(-280 + i * 0, -10 + i * 28, 560, 6); g.fillStyle = '#F2C230'; for (let i = -2; i <= 2; i++) { g.beginPath(); g.arc(i * 100, 10, 12, 0, 7); g.fill(); }
   for (const [mx, h] of [[-120, 400], [120, 340]]) { g.fillStyle = INK; g.fillRect(mx - 10, -40 - h, 20, h); g.fillStyle = '#F4ECD8'; g.beginPath(); g.moveTo(mx + 10, -30 - h + 40); g.quadraticCurveTo(mx + 150, -h * 0.55, mx + 10, -60); g.closePath(); g.fill(); g.strokeStyle = INK; g.lineWidth = 5; g.stroke(); }
   g.save(); g.translate(-110, -440); g.rotate(0.05 * sin(u * 6)); g.fillStyle = '#1C1C22'; g.fillRect(0, 0, 130, 86); const cx = 62, cy = 34; E(g, cx, cy, 20, 18, '#F4F0E6'); E(g, cx - 7, cy - 2, 5, 6, '#1C1C22'); E(g, cx + 7, cy - 2, 5, 6, '#1C1C22');
   g.strokeStyle = '#F4F0E6'; g.lineWidth = 6; g.beginPath(); g.moveTo(cx - 28, cy + 18); g.lineTo(cx + 28, cy + 36); g.moveTo(cx - 28, cy + 36); g.lineTo(cx + 28, cy + 18); g.stroke(); g.restore();
-  g.restore();
+  g.restore(); g.restore();
   g.fillStyle = lin(g, 0, 560, 0, 745, [[0, '#2A8AE0'], [1, '#0E4AA8']]); g.beginPath(); g.moveTo(0, 745); for (let x = 0; x <= 1080; x += 30) g.lineTo(x, 575 + 14 * sin(x * 0.02 + u * 3)); g.lineTo(1080, 745); g.closePath(); g.fill();
   g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 6; for (let i = 0; i < 3; i++) { g.beginPath(); for (let x = 0; x <= 1080; x += 30) g.lineTo(x, 615 + i * 42 + 8 * sin(x * 0.03 + u * 4 + i)); g.stroke(); } }
 
@@ -117,7 +117,7 @@ export function towerBoard(g, u, o = {}) { const pops = o.pops || [0.1, 0.5, 0.9
   grain(g, u); vig(g, 0.2); }
 
 // ---------- dotsBoard: red dots pop around each hair on his shin (his own skin) ----------
-export function dotsBoard(g, u, o = {}) { const sk = o.skin || '#B07A52', t0 = o.t0 ?? 0.15, drift = 30 * u;
+export function dotsBoard(g, u, o = {}) { const sk = o.skin || '#B07A52', t0 = o.t0 ?? 0.15, drift = 90 * u;
   g.fillStyle = lin(g, 0, 0, 1080, 1920, [[0, shade(sk, 0.08)], [1, shade(sk, -0.12)]]); g.fillRect(0, 0, 1080, 1920);
   g.save(); g.translate(0, -drift);
   // skin texture: soft pores
@@ -129,7 +129,7 @@ export function dotsBoard(g, u, o = {}) { const sk = o.skin || '#B07A52', t0 = o
     E(g, x, y, 7, 7, shade(sk, -0.45)); g.strokeStyle = '#2A1A14'; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 40 * cos(a) + 10 * sin(u * 2 + q * 5), y + 60 * sin(a) - 20, x + 90 * cos(a), y - 70 + 80 * sin(a)); g.stroke(); });
   g.restore();
   // the magnifier ring (moves slowly), darker outside it
-  const mx = 540 + 60 * sin(u * 1.3), my = 900 + 40 * cos(u * 1.1), mr = 470;
+  const mx = 540 + 150 * sin(u * 2.2), my = 880 + 110 * cos(u * 1.9), mr = 450;
   g.save(); g.beginPath(); g.rect(0, 0, 1080, 1920); g.arc(mx, my, mr, 0, 7, true); g.fillStyle = 'rgba(20,10,30,0.42)'; g.fill('evenodd'); g.restore();
   g.strokeStyle = INK; g.lineWidth = 40; g.beginPath(); g.arc(mx, my, mr + 18, 0, 7); g.stroke(); g.strokeStyle = '#3A3A44'; g.lineWidth = 28; g.stroke();
   g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 10; g.beginPath(); g.arc(mx, my, mr - 30, 3.6, 4.4); g.stroke();
@@ -159,7 +159,7 @@ export function glueBoard(g, u, o = {}) { const snap = o.snap ?? 1.2, k = ss((u 
 
 // ---------- tabletBoard: the old pirate disease ----------
 export function tabletBoard(g, u, o = {}) { g.fillStyle = '#1A2238'; g.fillRect(0, 0, 1080, 1920); glow(g, 540, 900, 760, 'rgba(120,170,255,1)', 0.25);
-  const s = 1 + 0.03 * u; g.save(); g.translate(540, 960); g.scale(s, s); g.translate(-540, -960);
+  const s = 1 + 0.08 * u; g.save(); g.translate(540, 960); g.scale(s, s); g.translate(-540, -960);
   g.fillStyle = INK; rr(g, 40, 380, 1000, 1160, 70); g.fill(); g.fillStyle = '#30343F'; rr(g, 56, 396, 968, 1128, 58); g.fill();
   g.save(); rr(g, 90, 430, 900, 1060, 22); g.clip(); g.translate(90, 600); g.scale(900 / 1080, 900 / 1080); shipScene(g, u, 0); g.restore();
   g.fillStyle = '#1C1C22'; rr(g, 90, 430, 900, 170, 22); g.fill(); fitText(g, 'SCURVY', 540, 515, 760, 130, { col: '#FFD23A', font: '900 {px}px Impact, "Arial Black", sans-serif' });

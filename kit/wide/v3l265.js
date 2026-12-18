@@ -43,11 +43,11 @@ ACTIONS.pant265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
   P.ex = 'tired'; P.mouth = 0.35 + 0.15 * b; P.mouthO = 1; return P; };
 // look265: seated (car), the front forearm comes up in front of his chest, he looks down at the bruises on it, worried
 ACTIONS.look265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - 0.05) / 0.35);
-  P.head += 0.14 * k + 0.03 * sin(t * 3); P.lean += 0.04 * k; reach(P, 'F', [S[0] + lerp(26, 38, k), S[1] + lerp(58, 10, k) + 2 * sin(t * 4)], lerp(0.3, -0.2, k)); P.hF = 'open';
+  P.head += 0.14 * k + 0.03 * sin(t * 3); P.lean += 0.04 * k; reach(P, 'F', [S[0] + lerp(26, 38, k) + 4 * sin(t * 4) * k, S[1] + lerp(58, 10, k) + 5 * sin(t * 5)], lerp(0.3, -0.2, k) + 0.4 * sin(t * 4) * k); P.lean += 0.04 * sin(t * 3); P.hF = 'open';
   reach(P, 'B', [S[0] + 22, S[1] + 60], 0.3); P.hB = 'palm'; P.ex = 'worried'; P.mouth = 0.12; return P; };
 // shin265: on the bed edge in gym shorts, hands on his knees, he leans a little and stares down at his shins
 ACTIONS.shin265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P);
-  P.head += 0.2 + 0.04 * sin(t * 3); P.lean += 0.12 + 0.02 * sin(t * 2); reach(P, 'F', [S[0] + 40, S[1] + 56], 0.3); P.hF = 'palm'; reach(P, 'B', [S[0] + 32, S[1] + 58], 0.3); P.hB = 'palm';
+  P.head += 0.2 + 0.08 * sin(t * 5); P.lean += 0.12 + 0.04 * sin(t * 3); reach(P, 'F', [S[0] + 40 + 6 * sin(t * 9), S[1] + 60 + 8 * sin(t * 9)], 0.3); P.hF = 'palm'; reach(P, 'B', [S[0] + 32, S[1] + 58], 0.3); P.hB = 'palm';
   P.ex = 'worried'; P.mouth = 0.2; P.mouthO = 1; return P; };
 // brush265 {at}: at the mirror, the front fist scrubs the brush at his mouth corner; at `at` the hand comes down to his chest and he stares at the pink brush
 ACTIONS.brush265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), Hd = headOf(P), S = shoulderOf(P), sc = sin(t * 19), k = ss((t - (o.at ?? 99)) / 0.25), R = 31;
@@ -60,15 +60,15 @@ ACTIONS.label265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
   reach(P, 'B', [S[0] + 22, S[1] + 58], 0.3); P.hB = 'palm'; P.ex = 'curious'; P.mouth = 0.08; return P; };
 // gape265: on the exam table, mouth wide open, shocked (hands on his knees)
 ACTIONS.gape265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0.02 }), S = shoulderOf(P);
-  P.head += -0.04 + 0.04 * sin(t * 4); reach(P, 'F', [S[0] + 30, S[1] + 58], 0.3); P.hF = 'palm'; reach(P, 'B', [S[0] + 22, S[1] + 60], 0.3); P.hB = 'palm';
+  P.head += -0.04 + 0.1 * sin(t * 7); P.lean += 0.05 * sin(t * 3.5); reach(P, 'F', [S[0] + 30 + 6 * sin(t * 5), S[1] + 58], 0.3); P.hF = 'palm'; reach(P, 'B', [S[0] + 22, S[1] + 60], 0.3); P.hB = 'palm';
   P.ex = 'shocked'; P.mouth = 0.45; P.mouthO = 1; return P; };
 // tab265 (doctor): seated on the stool, the front fist holds the tablet up at chest height toward the patient; talking
 ACTIONS.tab265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1 }), S = shoulderOf(P), k = ss((t - 0.05) / 0.3);
-  P.head += 0.05 * sin(t * 2.4); reach(P, 'F', [S[0] + lerp(30, 40, k), S[1] + lerp(56, 30, k) + 2 * sin(t * 3)], lerp(0.3, -0.4, k)); P.hF = 'fist';
+  P.head += 0.08 * sin(t * 3.4); P.lean += 0.04 * sin(t * 2.6); reach(P, 'F', [S[0] + lerp(30, 40, k) + 5 * sin(t * 4.5), S[1] + lerp(56, 30, k) + 5 * sin(t * 3)], lerp(0.3, -0.4, k)); P.hF = 'fist';
   reach(P, 'B', [S[0] + 22, S[1] + 58], 0.3); P.hB = 'palm'; P.ex = 'calm'; P.mouth = 0.12 + 0.2 * max(0, sin(t * 11)); return P; };
 // eat265 {bites}: standing in the garden, the front fist brings an orange slice to his mouth corner on each bite, a big grin between
 ACTIONS.eat265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), bt = pulse(t, o.bites, 0.55), y = o.yaw ?? 0.6;
-  P.head += 0.03 * sin(t * 3) - 0.04 * bt; P.lean += 0.02 * sin(t * 2); const M = mouthR(P, y); P._m = M;
+  P.head += 0.07 * sin(t * 4.2) - 0.06 * bt; P.lean += 0.05 * sin(t * 3.1); const M = mouthR(P, y); P._m = M;
   reach(P, 'F', [lerp(S[0] + 36, M[0] + 12, bt), lerp(S[1] + 24, M[1] + 8, bt)], lerp(-0.4, -1.0, bt)); P.hF = 'fist'; reach(P, 'B', [S[0] + 14, S[1] + 60], 0.3); P.hB = 'open';
   P.ex = bt > 0.3 ? 'happy' : 'grin'; P.mouth = bt > 0.3 ? 0.25 : 0.3; return P; };
 // walk265: walking to school, the front fist holds his backpack strap at the chest, the back arm swings; a grin
@@ -81,7 +81,7 @@ ACTIONS.cheer265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
   reach(P, 'B', [S[0] + 26, S[1] + 52], 0.3); P.hB = 'palm'; P.ex = k > 0.3 ? 'happy' : 'calm'; P.mouth = k > 0.3 ? 0.8 + 0.1 * sin(t * 12) : 0.1; P.mouthO = 1; return P; };
 // shy265: standing in class (just walked in), the front fist on his backpack strap, a sheepish grin, the back hand gives a small wave
 ACTIONS.shy265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated }), S = shoulderOf(P), k = ss((t - 0.4) / 0.3);
-  P.head += 0.05 + 0.04 * sin(t * 2.6); P.lean += 0.02 * sin(t * 2); reach(P, 'F', [S[0] + 14, S[1] + 22], 0.6); P.hF = 'fist';
+  P.head += 0.05 + 0.08 * sin(t * 4.5); P.lean += 0.05 * sin(t * 3); reach(P, 'F', [S[0] + 14, S[1] + 22], 0.6); P.hF = 'fist';
   reach(P, 'B', [S[0] + lerp(10, 22, k) + 6 * sin(t * 9) * k, S[1] + lerp(60, 4, k)], lerp(0.3, -1.4, k)); P.hB = 'open'; P.ex = 'grin'; P.mouth = 0.22; return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
@@ -102,7 +102,7 @@ export default function spec() {
   const FACE = (p, act, o, t0, yawF, fn) => (g, tl, v, t) => { const u = t - t0, P = ACTIONS[act](u, o), H = X.jointAt(p, act, u, o, 'Hd'), yw = yawOf(yawF, u, P), hk = (CAST[p.who] || {}).hk || 0.86;
     g.save(); g.translate(H[0], H[1]); g.scale(p.f * p.sc, p.sc); g.translate(-2.5 * sin(P.lean), 2.5 * cos(P.lean)); g.rotate(P.lean + P.head); g.scale(hk, hk); if (yw < 0) g.scale(-1, 1);
     fn(g, 10.5 * abs(yw), t, P); g.restore(); };
-  const gums = (p, act, o, t0, yaw, col = '#B8182E') => FACE(p, act, o, t0, yaw, (g, x, t, P) => { if ((P.mouth || 0) < 0.3) return; g.fillStyle = col; g.beginPath(); g.ellipse(0.94 * x, 16.9, 3.6, 0.95, 0, 0, 7); g.fill();
+  const gums = (p, act, o, t0, yaw, col = '#B8182E') => FACE(p, act, o, t0, yaw, (g, x, t, P) => { if ((P.mouth || 0) < 0.3) return; g.fillStyle = col; g.beginPath(); g.ellipse(0.94 * x, 17.3, 4.6, 1.3, 0, 0, 7); g.fill();
     g.fillStyle = 'rgba(200,20,40,0.85)'; g.beginPath(); g.ellipse(0.94 * x + 2.4, 21.3, 0.7, 1.1, 0, 0, 7); g.fill(); });
   const blush = (p, act, o, t0, yaw) => FACE(p, act, o, t0, yaw, (g, x) => { g.fillStyle = 'rgba(235,70,80,0.35)'; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(x + s * 9, 7, 4.2, 2.4, 0, 0, 7); g.fill(); } });
   const foam = (p, act, o, t0, yaw, k) => FACE(p, act, o, t0, yaw, (g, x, t) => { const a = typeof k === 'function' ? k(t) : k; if (a <= 0) return; for (const [dx, dy, r] of [[-5.5, 17, 1.8], [5.2, 17.4, 1.5], [-3, 19.5, 1.2], [6.5, 19, 1.1]]) { g.fillStyle = `rgba(255,150,175,${0.9 * a})`; g.beginPath(); g.arc(0.94 * x + dx, dy, r, 0, 7); g.fill(); } });
@@ -161,7 +161,7 @@ export default function spec() {
   const brush9 = (g, tl, v, t) => { const c = X.jointAt(p9, 'brush265', t - c8, o9, 'CF'), k = ss((t - c8 - o9.at) / 0.25); g.save(); g.translate(c[0], c[1]); g.rotate(lerp(p9.f > 0 ? PI + 0.08 : 0.08, p9.f > 0 ? PI + 1.2 : -1.2, k)); g.scale(sK, sK); brushDraw(g);
     if (k > 0) { g.fillStyle = `rgba(240,90,130,${0.85 * k})`; for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(3.6 + i * 0.55, -1.0, 0.5, 0, 7); g.fill(); } } g.restore(); fist(g, c[0], c[1], p9.r * 0.9, SKH); };
   X.whip(c8, { dx: -150 });
-  X.shot(BM, c8, c9, { label: '9 he brushes, his gums bleed (pink foam)', cam: X.KC(c8, [[c8, p9.hx + 0.2 * p9.r, p9.hy + (960 - 860) / z9, z9 * 0.94], [c9, p9.hx + 0.2 * p9.r, p9.hy + (960 - 860) / (z9 * 1.1), z9 * 1.1]]),
+  X.shot(BM, c8, c9, { label: '9 he brushes, his gums bleed (pink foam)', cam: X.KC(c8, [[c8, p9.hx + 0.2 * p9.r, p9.hy + (960 - 860) / z9, z9 * 0.93], [c8 + 1.1, p9.hx + 0.2 * p9.r, p9.hy + (960 - 860) / z9, z9 * 0.96], [c8 + 1.45, p9.hx + 0.2 * p9.r, p9.hy + (960 - 860) / (z9 * 1.12), z9 * 1.12], [c9, p9.hx + 0.2 * p9.r, p9.hy + (960 - 860) / (z9 * 1.14), z9 * 1.14]]),
     people: [{ ...X.who('me', p9, [[c8, 'brush265', o9]]), yaw: Y9 }], fore: [brush9, layer(BM, 'vanity')] });
   X.tops(c8, c9, [foam(p9, 'brush265', o9, c8, Y9, (t) => ss((t - c8 - o9.at) / 0.25))]);
   keyAt(c8, c9, 'brush', p9, 'brush265', o9, c8, 'CF', 0.5 * p9.r, 0.3 * p9.r);
@@ -186,9 +186,9 @@ export default function spec() {
   X.whip(c12, { zoom: 0.16 });
   X.board(B.tabletBoard, c12, c13, { label: '13 board: the old pirate disease (tablet)', bg: '#1A2238', cam: X.KC(c12, [[c12, 540, 960, 1.0], [c13, 540, 980, 1.05]], false) });
   // ---------- V14 "Vitamin C fixes him in a couple of weeks." (yard_c, behind the garden bed): he bites orange slices, a big grin ----------
-  const YC = 'yard_c', o14 = { bites: [w(8, 'vitamin') - c13 + 0.1, w(8, 'fixes') - c13, w(8, 'couple') - c13], yaw: 0.6 }, p14 = standOn(X, YC, 'bed', 'hero', 'eat265', o14, 1), z14 = X.headZ(p14, 420);
+  const YC = 'yard_c', o14 = { bites: [0.15, w(8, 'fixes') - c13 - 0.1, w(8, 'in') - c13, w(8, 'couple') - c13 + 0.1, w(8, 'weeks') - c13 + 0.05], yaw: 0.6 }, p14 = standOn(X, YC, 'bed', 'hero', 'eat265', o14, 1), z14 = X.headZ(p14, 420);
   X.whip(c13, { dx: 150 });
-  X.shot(YC, c13, tGag, { label: '14 vitamin C fixes him (orange slices, garden)', cam: X.KC(c13, [[c13, p14.hx + 0.4 * p14.r, p14.hy + (960 - 860) / z14, z14 * 0.95], [tGag, p14.hx + 0.4 * p14.r, p14.hy + (960 - 870) / (z14 * 1.08), z14 * 1.08]]),
+  X.shot(YC, c13, tGag, { label: '14 vitamin C fixes him (orange slices, garden)', cam: X.KC(c13, [[c13, p14.hx + 0.4 * p14.r, p14.hy + (960 - 860) / z14, z14 * 0.92], [c13 + 1.2, p14.hx + 0.3 * p14.r, p14.hy + (960 - 860) / z14, z14 * 0.95], [c13 + 1.55, p14.hx + 0.2 * p14.r, p14.hy + (960 - 870) / (z14 * 1.13), z14 * 1.13], [tGag, p14.hx + 0.2 * p14.r, p14.hy + (960 - 870) / (z14 * 1.15), z14 * 1.15]]),
     people: [{ ...X.who('me', p14, [[c13, 'eat265', o14]]), yaw: 0.6 }], fore: [(g, tl, v, t) => { const h = X.jointAt(p14, 'eat265', t - c13, o14, 'CF'); B.orangeSlice(g, h[0] + p14.f * 0.12 * p14.r, h[1] - 0.12 * p14.r, 0.42 * p14.r / 44, p14.f * -0.5); fist(g, h[0], h[1], p14.r, SKH); }, layer(YC, 'bed')] });
   keyAt(c13, tGag, 'orange', p14, 'eat265', o14, c13, 'CF', 0.4 * p14.r, 0.35 * p14.r, -0.12 * p14.r);
   // ---------- V15 HARD CUT (music stops) "Now when he walks into class," (street_c, tracked walk, waist-up): healthy, backpack strap, a grin ----------
