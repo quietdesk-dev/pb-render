@@ -79,6 +79,13 @@ export function scarf(g, N, r, f = 1, t = 0) { g.save(); g.translate(N[0], N[1])
   g.rotate(-0.12 * f + 0.04 * sin(t * 2)); g.fillStyle = INK; g.beginPath(); g.roundRect(0.08 * r * f - 0.2 * r, 0.1 * r, 0.4 * r, 0.95 * r, 0.1 * r); g.fill(); g.fillStyle = '#E8473B'; g.beginPath(); g.roundRect(0.08 * r * f - 0.17 * r, 0.13 * r, 0.34 * r, 0.89 * r, 0.08 * r); g.fill();
   g.fillStyle = '#FFFFFF'; for (let i = 0; i < 3; i++) g.fillRect(0.08 * r * f - 0.17 * r, 0.3 * r + i * 0.26 * r, 0.34 * r, 0.08 * r); g.restore(); }
 
+// a hand's fingertips (board px, local coords: fingers point down +y, the middle tip at y ~ 100): n fingers side by side, nails with white tips, knuckle creases
+export function fingers(g, sk, n = 3, sp = 175, wd = 170) { const mid = (n - 1) / 2, order = [...Array(n).keys()].sort((a, b) => abs(b - mid) - abs(a - mid));
+  for (const i of order) { const dx = (i - mid) * sp, dy = -60 * abs(i - mid); g.save(); g.translate(dx, dy);
+    g.fillStyle = INK; g.beginPath(); g.roundRect(-wd / 2 - 10, -1000, wd + 20, 1110, wd / 2 + 10); g.fill(); const FG = g.createLinearGradient(-wd / 2, 0, wd / 2, 0); FG.addColorStop(0, shadeC(sk, 0.12)); FG.addColorStop(1, shadeC(sk, -0.18)); g.fillStyle = FG; g.beginPath(); g.roundRect(-wd / 2, -990, wd, 1090, wd / 2); g.fill();
+    g.strokeStyle = shadeC(sk, -0.35); g.lineWidth = 7; g.lineCap = 'round'; for (const ky of [-330, -360, -640]) { g.beginPath(); g.moveTo(-0.3 * wd, ky); g.quadraticCurveTo(0, ky + 16, 0.3 * wd, ky); g.stroke(); }
+    g.fillStyle = INK; g.beginPath(); g.roundRect(-0.36 * wd, -120, 0.72 * wd, 220, [16, 16, 0.36 * wd, 0.36 * wd]); g.fill(); g.fillStyle = '#F2C9BC'; g.beginPath(); g.roundRect(-0.31 * wd, -112, 0.62 * wd, 200, [12, 12, 0.3 * wd, 0.3 * wd]); g.fill();
+    g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(-0.31 * wd, 52, 0.62 * wd, 36, [4, 4, 0.3 * wd, 0.3 * wd]); g.fill(); g.fillStyle = 'rgba(255,255,255,0.5)'; g.beginPath(); g.ellipse(-0.1 * wd, -40, 0.08 * wd, 0.3 * wd, 0, 0, 7); g.fill(); g.restore(); } }
 // ---------------- boards ----------------
 export function biteBoard(g, u, o = {}) { const sk = o.skin || '#7A4A2E', ba = o.biteAt ?? 0.65, la = ba - 0.25;
   vbg(g, '#5A3AA8', '#F28A5A', '#2E7A3A'); glow(g, 820, 520, 420, 'rgba(255,200,120,0.9)', 0.5);   // dusk sky + the low sun glow
@@ -114,30 +121,28 @@ export function germBoard(g, u, o = {}) { const sk = o.skin || '#7A4A2E', da = o
   glow(g, 545, 1245, 260, 'rgba(255,40,60,0.9)', 0.15 + 0.35 * kc + 0.1 * kc * sin(u * 9));
   // the fingertip comes down from the top right and scrapes back and forth over the bite until da, then lifts away
   const lift = ss((u - da) / 0.45), sc = sin(u * 13) * (1 - lift), fx = 640 + 120 * sc + 260 * lift, fy = 1060 - 26 * abs(sc) - 520 * lift;
-  g.save(); g.translate(fx, fy); g.rotate(-0.55);
-  g.fillStyle = INK; g.beginPath(); g.roundRect(-150, -900, 300, 1000, 150); g.fill(); const FG = g.createLinearGradient(-140, 0, 140, 0); FG.addColorStop(0, shadeC(sk, 0.12)); FG.addColorStop(1, shadeC(sk, -0.18)); g.fillStyle = FG; g.beginPath(); g.roundRect(-140, -890, 280, 980, 140); g.fill();
-  g.fillStyle = INK; g.beginPath(); g.roundRect(-112, -170, 224, 270, [30, 30, 110, 110]); g.fill(); g.fillStyle = '#F6D9CF'; g.beginPath(); g.roundRect(-102, -160, 204, 250, [26, 26, 100, 100]); g.fill();   // the nail
-  g.fillStyle = 'rgba(255,255,255,0.55)'; g.beginPath(); g.ellipse(-40, -60, 26, 70, 0, 0, 7); g.fill(); g.fillStyle = '#6A5A3A'; g.beginPath(); g.roundRect(-100, 66, 200, 26, 12); g.fill();   // dirt under the tip
+  g.save(); g.translate(fx, fy); g.rotate(-0.55); fingers(g, sk, 3, 175, 170); g.fillStyle = '#6A5A3A'; g.beginPath(); g.roundRect(-55, 82, 110, 18, 9); g.fill();
   g.restore();
   // the germs: ride under the nail tip, then on da drop and slide into the cut and wiggle there
   for (let i = 0; i < 6; i++) { const tip = [fx + 90 * cos(-0.55) * 0 + (i - 2.5) * 34 + 60, fy + 70 + 12 * sin(i * 2)], q = ss((u - da - 0.05 * i) / 0.5);
     const tgt = [lerp(360, 740, i / 5), lerp(1295, 1195, i / 5) + 6 * sin(u * 8 + i)], x = lerp(tip[0], tgt[0], q), y = lerp(tip[1], tgt[1], q);
     if (u < da || q > 0) germ(g, x, y, 34 - 2 * (i % 3) - 8 * q, u, i); }
-  label(g, 'GERMS', 300, 560, 300, ss((u - (o.germAt ?? 0.5)) / 0.25) * (1 - ss((u - da) / 0.3))); }
+  label(g, 'GERMS', 860, 900, 300, ss((u - (o.germAt ?? 0.5)) / 0.25) * (1 - ss((u - da) / 0.3))); }
 
 export function hotBoard(g, u, o = {}) { const sk = o.skin || '#7A4A2E', ta = o.touchAt ?? 0.4;
   vbg(g, '#8FD6F0', '#F4E9DC', '#3A6EA8');   // morning bathroom light: aqua tiles fading to the navy floor
   g.save(); g.strokeStyle = 'rgba(255,255,255,0.5)'; g.lineWidth = 6; for (let i = 0; i < 9; i++) { g.beginPath(); g.moveTo(i * 140, 0); g.lineTo(i * 140, 900); g.stroke(); g.beginPath(); g.moveTo(0, i * 110); g.lineTo(1080, i * 110); g.stroke(); } g.restore();
   // the puffy shin across the board (knee at the left, ankle at the right), same skin + red flush
-  shin(g, [-60, 1250], [1180, 1110], 560, 1, sk, u, 0, '#2A2E5A');
-  glow(g, 560, 1180, 430, 'rgba(255,60,40,0.9)', 0.3 + 0.08 * sin(u * 6));
+  shin(g, [-60, 1250], [930, 1140], 520, 0.75, sk, u, 0, '#2A2E5A');
+  g.save(); g.translate(930, 1140); g.rotate(-0.11); g.fillStyle = INK; g.beginPath(); g.roundRect(-10, -190, 150, 380, 30); g.fill(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(0, -180, 130, 360, 24); g.fill(); g.fillStyle = '#E8473B'; g.fillRect(40, -180, 22, 360);
+  g.fillStyle = INK; g.beginPath(); g.roundRect(110, -220, 300, 470, 90); g.fill(); g.fillStyle = '#3F8FE0'; g.beginPath(); g.roundRect(120, -210, 280, 450, 80); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(360, -210, 40, 450); g.restore();
+  glow(g, 480, 1190, 380, 'rgba(255,60,40,0.9)', 0.2 + 0.06 * sin(u * 6));
   g.save(); g.strokeStyle = 'rgba(255,80,40,0.85)'; g.lineWidth = 16; g.lineCap = 'round'; for (let i = 0; i < 4; i++) { const q = fr(u * 1.2 + i / 4), x0 = 320 + i * 150; g.globalAlpha = sin(q * PI); g.beginPath(); for (let j = 0; j <= 12; j++) g.lineTo(x0 + 22 * sin(j * 1.1 + u * 9), 960 - q * 360 - j * 22); g.stroke(); } g.restore();
   // the fingertip: down from the top, touches at ta, jerks back up ~0.3 s later with motion lines
   const dn = ss(u / max(0.05, ta)), back = ss((u - ta - 0.22) / 0.18), fy = lerp(-200, 900, dn) - 700 * back, fx = 600 + 40 * back;
-  g.save(); g.translate(fx, fy); g.rotate(0.12); g.fillStyle = INK; g.beginPath(); g.roundRect(-110, -1000, 220, 1080, 110); g.fill(); g.fillStyle = shadeC(sk, 0.02); g.beginPath(); g.roundRect(-100, -990, 200, 1060, 100); g.fill();
-  g.fillStyle = '#F6D9CF'; g.beginPath(); g.roundRect(-70, -20, 140, 70, [10, 10, 60, 60]); g.fill(); g.restore();
+  g.save(); g.translate(fx, fy - 100); g.rotate(0.12); fingers(g, sk, 2, 150, 150); g.restore();
   if (back > 0 && back < 1) { g.save(); g.globalAlpha = 1 - back; g.strokeStyle = INK; g.lineWidth = 12; g.lineCap = 'round'; for (const dx of [-180, 0, 180]) { g.beginPath(); g.moveTo(fx + dx, fy + 280); g.lineTo(fx + dx * 1.2, fy + 420); g.stroke(); } g.restore(); }
-  if (u > ta) { const k = 1 - ss((u - ta - 0.3) / 0.4); glow(g, 600, 1040, 200, 'rgba(255,255,255,0.95)', 0.5 * k); } }
+  if (u > ta) { const k = 1 - ss((u - ta - 0.3) / 0.4); glow(g, 600, 1000, 200, 'rgba(255,255,255,0.95)', 0.5 * k); } }
 
 export function summerBoard(g, u, o = {}) {
   vbg(g, '#1E7FE0', '#6FC6F5', '#FFE08A');

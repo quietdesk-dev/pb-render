@@ -23,8 +23,8 @@ const neckOf = (P) => { const S = shoulderOf(P), H = headOf(P); return [lerp(S[0
 // ---------- acts ----------
 // scratch257 {sp, ex}: on the bed edge, the front foot pulled up onto the mattress, leaning in, both hands digging at the ankle, fast
 ACTIONS.scratch257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }); legTo(P, 'F', [P.rx + 36, P.ry + 2]); const sp = o.sp ?? 15, s = sin(t * sp), s2 = sin(t * sp + 1.7);
-  P.lean += 0.2 + 0.02 * sin(t * 3); P.head += 0.16 + 0.03 * s + 0.04 * sin(t * 2.3); const J0 = joints(P), A = [lerp(J0.KF[0], J0.AF[0], 0.7), lerp(J0.KF[1], J0.AF[1], 0.7)];
-  reach(P, 'F', [A[0] - 2 + 3 * s, A[1] - 3 + 6 * s], 0.6); P.hF = 'open'; reach(P, 'B', [A[0] + 4 - 3 * s2, A[1] + 1 + 5 * s2], 0.6); P.hB = 'open';
+  P.lean += 0.2 + 0.05 * s + 0.03 * sin(t * 3); P.head += 0.16 + 0.06 * s + 0.1 * sin(t * 6.5); P.rx += 2 * s; const J0 = joints(P), A = [lerp(J0.KF[0], J0.AF[0], 0.7), lerp(J0.KF[1], J0.AF[1], 0.7)];
+  reach(P, 'F', [A[0] - 2 + 4 * s, A[1] - 3 + 8 * s], 0.6); P.hF = 'open'; reach(P, 'B', [A[0] + 4 - 4 * s2, A[1] + 1 + 7 * s2], 0.6); P.hB = 'open';
   P.ex = o.ex || 'focus'; P.mouth = 0.06 + 0.05 * max(0, s); return P; };
 // swat257 {at}: seated at the table at dusk, looking around; on 'at' the front hand swats up and out at the mosquito
 ACTIONS.swat257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = max(0, sin(PI * cl((t - (o.at ?? 0.5)) / 0.35)));
@@ -44,7 +44,7 @@ ACTIONS.leg257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 });
   reach(P, 'F', [K[0] + 6, K[1] - 22 - 5 * sin(t * 5)], 0.4); P.hF = 'open'; lowB(P, 22);
   P.ex = t > at ? 'scared' : 'worried'; P.mouth = 0.08 + 0.3 * k; return P; };
 // limp257 {tgt}: hobbling in, wincing, the front hand reaching for the chair back (o.tgt = rig coords)
-ACTIONS.limp257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), hb = max(0, sin(t * 6)); P.lean += 0.14 + 0.06 * hb; P.rx += 3 * sin(t * 6); P.head += 0.12 + 0.06 * hb;
+ACTIONS.limp257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), hb = max(0, sin(t * 6)); P.lean += 0.14 + 0.1 * hb; P.rx += 14 * t + 4 * sin(t * 6); P.ry += 5 * hb; P.head += 0.12 + 0.08 * hb;
   reach(P, 'F', o.tgt || [S[0] + 44, S[1] + 34], 0.6); P.hF = 'open'; reach(P, 'B', [S[0] + 14, S[1] + 54], 0.2); P.ex = 'pain'; P.mouth = 0.3 + 0.15 * hb; return P; };
 // fall257 {at}: standing, wobbling in pain; at 'at' the leg gives (people.js fall), eyes squeezed once down
 ACTIONS.fall257 = (t, o = {}) => { const at = o.at ?? 0; if (t < at) { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), sw = sin(t * 4); P.lean += 0.12 * sw; P.head += 0.14; P.rx += 3 * sw;
@@ -55,12 +55,12 @@ ACTIONS.bedUp257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
   P.lean += -0.06 + 0.03 * br; P.head += 0.06 + 0.1 * sin(t * 1.7); reach(P, 'F', [S[0] + 36, S[1] + 40 + 2 * br], 1.0); reach(P, 'B', [S[0] + 24, S[1] + 44 + 2 * br], 1.0); P.hF = P.hB = 'palm';
   P.ex = o.ex || 'tired'; P.mouth = 0.05; return P; };
 // hot257 {}: sitting in the winter jacket in the sun: fanning his face from below with the front hand (at shoulder height, forward), mouth open, panting
-ACTIONS.hot257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), f = sin(t * 12);
-  reach(P, 'F', [S[0] + 40 + 4 * f, S[1] + 8 + 8 * f], 0.8); P.hF = 'open'; reach(P, 'B', [S[0] + 30, S[1] + 50], 0.2);
+ACTIONS.hot257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), f = sin(t * 12) * (o.noFan ? 0 : 1);
+  reach(P, 'F', o.noFan ? [S[0] + 30, S[1] + 50] : [S[0] + 40 + 4 * f, S[1] + 8 + 8 * f], 0.8); P.hF = 'open'; reach(P, 'B', [S[0] + 30, S[1] + 50], 0.2);
   P.head += 0.06 * sin(t * 2.5) - 0.04; P.lean += 0.03 * sin(t * 2); P.ex = 'tired'; P.mouth = 0.35 + 0.1 * sin(t * 6); P.mouthO = 1; return P; };
 // eat257 {bite}: a friend at the table, a burger in the front fist; on each bite time it comes up to the mouth, chewing after
 ACTIONS.eat257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), M = mouthOf(P); let k = 0; for (const b of o.bites || []) k = max(k, max(0, sin(PI * cl((t - b + 0.3) / 0.75))));
-  const lap = [S[0] + 36, S[1] + 44], atM = [M[0] + 16, M[1] + 2]; reach(P, 'F', [lerp(lap[0], atM[0], k), lerp(lap[1], atM[1], k)], 0.7); P.hF = 'fist'; lowB(P, 26);
+  const Hd = headOf(P), lap = [S[0] + 36, S[1] + 44], atM = [Hd[0] + 15, Hd[1] + 21]; reach(P, 'F', [lerp(lap[0], atM[0], k), lerp(lap[1], atM[1], k)], 0.7); P.hF = 'fist'; lowB(P, 26);
   P.head += 0.05 * sin(t * 2.4) - 0.06 * k; P.ex = 'happy'; P.mouth = k > 0.6 ? 0.45 : 0.12 + 0.12 * max(0, sin(t * 9)); return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
@@ -78,8 +78,8 @@ export default function spec() {
     B.shin(g, P0, P1, 0.85 * r, 0, SKH, t, 0, CAST.hero.pants); const Q = [lerp(P0[0], P1[0], 0.62), lerp(P0[1], P1[1], 0.62)]; B.bump(g, Q[0], Q[1], 0.2 * r, 1, SKH, t, scr(t), bl(t)); };
   const biteKey = (p, act, o, t0) => (t) => { const K = X.jointAt(p, act, t - t0, o, 'KF'), A = X.jointAt(p, act, t - t0, o, 'AF'), r = p.rh || p.r; return [min(K[0], A[0]) - 0.3 * r, min(K[1], A[1]), max(K[0], A[0]) + 0.3 * r, max(K[1], A[1])]; };
   // ---------- V1 FRAME 0 (bed_teen_s, lamp-lit): on the bed edge, knee up, both hands digging at the red bite on his ankle ----------
-  const BS = 'bed_teen_s', T1 = -0.4, o1 = { sp: 16 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'scratch257', { seated: 1, ...o1 }, 0.25, 1, { by: 'hip' }), act: 'scratch257', o: { seated: 1, ...o1 } }), p1 = q1.p, z1 = X.headZ(p1, 330);
-  X.shot(BS, 0, c1, { label: '1 he scratches a bug bite on his ankle (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.7 * p1.r, p1.hy + 400 / z1, z1 * 0.97], [c1, p1.hx + 0.75 * p1.r, p1.hy + 400 / (z1 * 1.05), z1 * 1.05]]),
+  const BS = 'bed_teen_s', T1 = -0.4, o1 = { sp: 16 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'scratch257', { seated: 1, ...o1 }, 0.25, 1, { by: 'hip' }), act: 'scratch257', o: { seated: 1, ...o1 } }), p1 = q1.p, z1 = X.headZ(p1, 380);
+  X.shot(BS, 0, c1, { label: '1 he scratches a bug bite on his ankle (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.7 * p1.r, p1.hy + 430 / z1, z1 * 0.95], [c1, p1.hx + 0.8 * p1.r, p1.hy + 430 / (z1 * 1.07), z1 * 1.07]]),
     people: [X.who('me', p1, [[T1, 'scratch257', q1.o]])] });
   X.tops(0, c1, [biteAt(p1, 'scratch257', q1.o, T1, () => 0.8, () => 0)]);
   X.key(0, c1, 'bite', biteKey(p1, 'scratch257', q1.o, T1));
@@ -143,7 +143,7 @@ export default function spec() {
     return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, z: min(X.headZ(p, 310), 1040 / (x1 - x0)) }; }, m12 = lie(p12, 'fall257', FA, 3);
   X.shake(tFl + 0.04, 24, 0.4);
   X.whip(c11, { dx: -150 });
-  X.shot(KW, c11, c12, { label: '12 the pain drops him to the floor', cam: X.KC(c11, [[c11, (p12.chest[0] + m12.cx) / 2, p12.chest[1] + 0.6 * p12.r, z12 * 0.95], [tFl, m12.cx, (p12.chest[1] + m12.cy) / 2, m12.z * 0.98], [c12, m12.cx, m12.cy, m12.z * 1.04]]),
+  X.shot(KW, c11, c12, { label: '12 the pain drops him to the floor', cam: X.KC(c11, [[c11, (p12.chest[0] + m12.cx) / 2, p12.chest[1] + 0.6 * p12.r, z12 * 0.95], [tFl, m12.cx, (p12.chest[1] + m12.cy) / 2, m12.z * 0.92], [c12, m12.cx, m12.cy, m12.z * 0.94]]),
     people: [X.who('me', p12, [[c11, 'fall257', FA]])] });
   // ---------- V13 "In the ER," (er2_w): the doctor, reading the chart, nods (another subject between the kitchen and the IV bed) ----------
   const oD13 = { up: 9 }, hD13 = jW(pD, 'doc257', oD13, c12);
@@ -176,10 +176,10 @@ export default function spec() {
   const hip = pt(YA, 'tblHip'), m = ppm(YA, 'tblHip'), r0 = p16.r;
   const oF1 = { bites: [w(8, 'eat') + 0.1 - c16] }, oF2 = { bites: [w(8, 'burgers') + 0.15 - c16] };
   const qF1 = seated(YA, [hip[0] - 2.55 * r0, hip[1] + 0.25 * r0, m * 1.08], 'fr1', 'eat257', oF1, 1), pF1 = qF1.p;
-  const qH = seated(YA, 'tblHip', 'heroW', 'hot257', {}, -1), pH = qH.p;
+  const qH = seated(YA, 'tblHip', 'heroW', 'hot257', { noFan: 1 }, -1), pH = qH.p;
   const qF2 = seated(YA, [hip[0] + 2.35 * r0, hip[1] - 0.2 * r0, m * 0.92], 'fr2', 'eat257', oF2, -1), pF2 = qF2.p;
   const z17 = X.headZ(pH, 270), cx17 = (pF1.hx + pF2.hx) / 2, cy17 = pH.hy + 1.15 * pH.r;
-  const bur = (p, o, kb) => (g, tl, v, t) => { const h = X.jointAt(p, 'eat257', t - c16, o, 'CF'), s = 0.95 * p.r; B.burger(g, h[0] + 0.1 * s * p.f, h[1] - 0.15 * s, s, kb(t)); };
+  const bur = (p, o, kb) => (g, tl, v, t) => { const h = X.jointAt(p, 'eat257', t - c16, o, 'CF'), s = 0.95 * p.r; g.save(); g.translate(h[0] + 0.1 * s * p.f, h[1] - 0.15 * s); g.scale(p.f < 0 ? -1 : 1, 1); B.burger(g, 0, 0, s, kb(t)); g.restore(); };
   X.whip(c16, { dx: 150 });
   X.shot(YA, c16, END, { label: '17 sweating while his friends eat burgers (two-shot)', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.99], [END, cx17, cy17 - 10, z17 * 1.03]]),
     people: [X.who('f1', pF1, [[c16, 'eat257', qF1.o]]), X.who('me', pH, [[c16, 'hot257', qH.o]]), X.who('f2', pF2, [[c16, 'eat257', qF2.o]])],
