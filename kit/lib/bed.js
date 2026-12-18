@@ -22,9 +22,6 @@ const nz = (v) => { const l = hypot(v[0], v[1]) || 1; return [v[0] / l, v[1] / l
 const add = (p, v, k = 1) => [p[0] + v[0] * k, p[1] + v[1] * k];
 const perp = (a) => [a[1], -a[0]];   // a = down (0,1) -> n = right (1,0)
 const lerp2 = (p, q, k) => [p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k];
-const rot = (v, ang) => [v[0] * cos(ang) - v[1] * sin(ang), v[0] * sin(ang) + v[1] * cos(ang)];
-// limit an axis to +-lim rad from straight down
-const clampDown = (a, lim) => { const ang = atan2(a[0], a[1]); const c = max(-lim, min(lim, ang)); return [sin(c), cos(c)]; };
 
 // the person's head (world px) + rig radius at scene time tl
 const headAt = (a, tl) => { const P = poseAt(a, tl), J = joints(P), s = PSC(a); return { P, h: [P.x + J.Hd[0] * s * P.f, a.y + J.Hd[1] * s], r: 31 * s }; };
@@ -40,6 +37,7 @@ export function bedInject(sc) {
     if (!H.P.seatless || a.clipBelow - H.h[1] > 1.6 * H.r) continue;
     const pr = pairs.find(([h, c]) => pts[h] && pts[c] && hypot(pts[h][0] - H.h[0], pts[h][1] - H.h[1]) < 1.5 * H.r); if (!pr) continue;
     const hp = pts[pr[0]], cp = pts[pr[1]], d2 = nz([cp[0] - hp[0], cp[1] - hp[1]]), k = hypot(cp[0] - hp[0], cp[1] - hp[1]) / 0.37;   // px per metre along the bed axis (head -> chest ~ 0.37 m)
+    if (d2[1] < -0.35) continue;   // the body would run UP behind the head (a camera at the head end): leave the shot as it was
     const item = bedBody(a, C, H, d2, k);
     let at = -1; (sc.fore || []).forEach((f, i) => { if (f && (f._layer === 'blanket' || f._layer === 'mid' || f._layer === 'sheet')) at = i; });
     sc.fore = [...(sc.fore || [])]; sc.fore.splice(at + 1, 0, item);
@@ -48,12 +46,12 @@ export function bedInject(sc) {
 }
 
 function bedBody(a, C, H0, d2, kpm) {
-  const r = H0.r, dn = [0, 1], a1 = nz(add(dn, d2, 0.5)), a2 = clampDown(nz(add(dn, d2)), 0.9), n1 = perp(a1), n2 = perp(a2), nd = perp(d2);
-  const Lleg = max(3 * r, min(14 * r, kpm * 1.0));
+  const r = H0.r, dn = [0, 1], a1 = nz(add(d2, dn, 0.5)), a2 = d2, n1 = perp(a1), n2 = perp(a2), nd = perp(d2);   // the body lies ALONG the bed axis; the shoulders turn half-way to the upright head
+  const m = max(3.5 * r, min(10 * r, kpm));   // px per metre along the bed (foreshortened)
   const sk = C.skin || '#D9A178', top = C.top || '#5E6A8A', long = LONG.has(C.kind), lw = 0.042 * r;
   // the blanket part (fixed on the bed, from the rest head H0)
-  const N0 = add(H0.h, dn, 1.0 * r), Sc0 = add(N0, a1, 0.2 * r), F0 = add(Sc0, a1, 1.0 * r);
-  const T1 = add(F0, a2, 1.3 * r), Hp = add(T1, a2, 1.2 * r), Kn = add(Hp, d2, Lleg * 0.5), Ft = add(Hp, d2, Lleg);
+  const N0 = add(H0.h, dn, 0.95 * r), Sc0 = add(N0, a1, 0.25 * r), F0 = add(Sc0, a1, 0.95 * r);
+  const T1 = add(F0, a2, max(1.1 * r, 0.2 * m)), Hp = add(T1, a2, max(1.0 * r, 0.22 * m)), Kn = add(Hp, a2, 0.45 * m), Ft = add(Hp, a2, 0.9 * m);
   const spine = [[F0, 1.32], [T1, 1.34], [Hp, 1.22], [Kn, 0.9], [Ft, 0.78]];
   const edges = (rise) => { const L = [], R = [];
     spine.forEach(([p, w], i) => { const q0 = spine[max(0, i - 1)][0], q1 = spine[min(spine.length - 1, i + 1)][0], n = perp(nz([q1[0] - q0[0], q1[1] - q0[1]])), ww = (w + (i < 3 ? 0.05 * rise : 0)) * r; L.push(add(p, n, -ww)); R.push(add(p, n, ww)); });
@@ -67,7 +65,7 @@ function bedBody(a, C, H0, d2, kpm) {
     if (a.from != null && tl < a.from) return; if (a.until != null && tl > a.until) return;
     let H; try { H = headAt(a, tl); } catch (e) { return; }
     const P = H.P, br = P.breath != null ? P.breath : 0.5 + 0.5 * sin(tl * 2 * PI / 3.4), lift = [0, -0.05 * r * br];
-    const N = add(H.h, dn, 1.0 * r), Sc = add(N, a1, 0.2 * r);
+    const N = add(H.h, dn, 0.95 * r), Sc = add(N, a1, 0.25 * r);
     g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
     // 1 the pillow dent: a soft shadow under + behind the head
     { const G = g.createRadialGradient(H.h[0] + 0.1 * r, H.h[1] + 0.35 * r, 0.2 * r, H.h[0] + 0.1 * r, H.h[1] + 0.35 * r, 1.5 * r); G.addColorStop(0, 'rgba(40,28,70,0.34)'); G.addColorStop(1, 'rgba(40,28,70,0)');
@@ -98,14 +96,20 @@ function bedBody(a, C, H0, d2, kpm) {
       g.strokeStyle = 'rgba(70,80,120,0.28)'; g.lineWidth = 0.06 * r; g.beginPath(); g.moveTo(...add(add(A, n1, 0.3 * r), a1, 0.1 * r)); g.lineTo(...add(add(B, n1, -0.3 * r), a1, 0.1 * r)); g.stroke(); }
     // 6 both arms from the shoulders, lying ON the blanket: the upper arm along the side, the forearm folded in over the belly, small flat hands
     { const arms = [-1, 1].map((sd) => { const S = add(add(Sc, n1, sd * 1.0 * r), a1, 0.18 * r), E = add(add(add(Sc0, n1, sd * 1.12 * r), a2, 1.5 * r), lift), W = add(add(add(E, a2, 0.42 * r), n2, -sd * 0.72 * r), lift, 0.6), u = nz([W[0] - E[0], W[1] - E[1]]), Hn = add(W, u, 0.2 * r); return { sd, S, E, W, Hn, u }; });
-      const UA = 0.44 * r, FA = 0.4 * r;
+      const UA = 0.4 * r, FA = 0.36 * r;
       for (const q of arms) { g.strokeStyle = INK; g.lineWidth = UA + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.stroke(); g.lineWidth = FA + 2 * lw; g.beginPath(); g.moveTo(...q.E); g.lineTo(...q.W); g.stroke(); }
       for (const q of arms) { const sl = [lerp2(q.S, q.E, 0.5)];
         g.strokeStyle = long ? top : sk; g.lineWidth = UA; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.stroke(); g.lineWidth = FA; g.beginPath(); g.moveTo(...q.E); g.lineTo(...q.W); g.stroke();
         if (!long) { g.strokeStyle = INK; g.lineWidth = 0.52 * r + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...sl[0]); g.stroke(); g.strokeStyle = top; g.lineWidth = 0.52 * r; g.stroke(); }
         g.strokeStyle = 'rgba(20,10,30,0.16)'; g.lineWidth = 0.12 * r; g.beginPath(); g.moveTo(...add(q.S, n1, q.sd * 0.13 * r)); g.lineTo(...add(q.E, n2, q.sd * 0.13 * r)); g.stroke();
         if (long) { const c = q.W; g.fillStyle = shade(top, -0.18); g.beginPath(); g.ellipse(c[0], c[1], 0.23 * r, 0.13 * r, atan2(q.u[1], q.u[0]) + PI / 2, 0, 2 * PI); g.fill(); } }
-      for (const q of arms) { const ang = atan2(q.u[1], q.u[0]); g.fillStyle = sk; g.strokeStyle = shade(sk, -0.42); g.lineWidth = lw; g.beginPath(); g.ellipse(q.Hn[0], q.Hn[1], 0.25 * r, 0.2 * r, ang, 0, 2 * PI); g.fill(); g.stroke(); } }
+      // a flat hand, palm down: wider than the wrist, three finger gaps at the tip, the thumb toward the head
+      for (const q of arms) { g.save(); g.translate(...q.W); g.rotate(atan2(q.u[1], q.u[0])); const th = (a2[0] * q.u[1] - a2[1] * q.u[0]) >= 0 ? 1 : -1;   // the thumb points up the body (toward the head)
+        g.fillStyle = sk; g.strokeStyle = shade(sk, -0.42); g.lineWidth = lw;
+        g.beginPath(); g.ellipse(0.1 * r, th * 0.2 * r, 0.13 * r, 0.075 * r, th * 0.5, 0, 2 * PI); g.fill(); g.stroke();
+        g.beginPath(); g.roundRect(-0.04 * r, -0.23 * r, 0.44 * r, 0.46 * r, 0.16 * r); g.fill(); g.stroke();
+        g.strokeStyle = shade(sk, -0.3); g.lineWidth = 0.025 * r; for (const y of [-0.08, 0.04]) { g.beginPath(); g.moveTo(0.26 * r, y * r + 0.02 * r); g.lineTo(0.39 * r, y * r + 0.02 * r); g.stroke(); }
+        g.restore(); } }
     g.restore();
   };
 }
