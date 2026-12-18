@@ -54,7 +54,7 @@ ACTIONS.count272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
 ACTIONS.blank272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), ty = o.ty ?? S[1] + 60;
   reach(P, 'F', [S[0] + 40, ty - 4], 1.3); P.hF = 'palm'; reach(P, 'B', [S[0] + 30, ty - 4], 1.3); P.hB = 'palm'; P.head = 0.04 + 0.12 * sin(t * 4); P.ex = 'worried'; P.mouth = 0.05; return P; };
 // pack272: riding, the back hand holds the ice pack on the back of his head, the front hand low, tired
-ACTIONS.pack272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 50], 0.4); P.hF = 'grip'; reach(P, 'B', [S[0] + 22, S[1] + 54], 0.4); P.hB = 'open';
+ACTIONS.pack272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 50], 0.4); P.hF = 'open'; reach(P, 'B', [S[0] + 22, S[1] + 54], 0.4); P.hB = 'open';
   P.head = 0.06 + 0.04 * sin(t * 2); P.ex = 'tired'; P.mouth = 0.08; return P; };
 // light272: the doctor, standing straight: the front hand holds the penlight out at eye height, the back hand low; focus
 ACTIONS.light272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 52, S[1] - 4 + 2 * sin(t * 3)], -0.1); P.hF = 'grip'; lowB(P); P.head = 0.02; P.ex = 'focus'; P.mouth = 0.05; return P; };
@@ -106,7 +106,7 @@ export default function spec() {
   // ---------- V4 "In class, he leans back on two chair legs." (class_b wider, profile): he rocks on two legs, cocky ----------
   const o4 = {}, p4 = X.place(CB, H1, 'hero', 'rock272', o4, 0.25, 1), z4 = X.headZ(p4, 300), tTwo = w(2, 'two') - 0.05; sit(CB, { p: p4, act: 'rock272', o: o4 });
   X.whip(c3, { dx: 150 });
-  X.shot(CB, c3, c4, { label: '4 in class he leans back on two chair legs (wider, rocking)', cam: X.KC(c3, [[c3, p4.hx - 0.5 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97], [tTwo, p4.hx - 0.5 * p4.r, p4.hy + 1.9 * p4.r, z4 * 1.0], [c4, p4.hx - 0.6 * p4.r, p4.hy + 1.6 * p4.r, z4 * 1.22]]),
+  X.shot(CB, c3, c4, { label: '4 in class he leans back on two chair legs (wider, rocking)', cam: X.KC(c3, [[c3, p4.hx - 0.5 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97], [c3 + 0.75, p4.hx - 0.5 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.99], [c3 + 0.97, p4.hx - 0.55 * p4.r, p4.hy + 1.75 * p4.r, z4 * 1.14], [tTwo, p4.hx - 0.55 * p4.r, p4.hy + 1.75 * p4.r, z4 * 1.15], [tTwo + 0.22, p4.hx - 0.6 * p4.r, p4.hy + 1.6 * p4.r, z4 * 1.31], [c4, p4.hx - 0.6 * p4.r, p4.hy + 1.6 * p4.r, z4 * 1.33]]),
     people: [{ ...X.who('me', p4, [[c3, 'rock272', o4]]), yaw: 0.8 }], fore: [layer(CB, 'mid')] });
   // ---------- V5 [board] "His head smacks the floor," (floor level: the chair goes over, the back of his head bonks the tiles on 'smacks') ----------
   X.whip(c4, { zoom: 0.16 });
@@ -149,9 +149,9 @@ export default function spec() {
   // ---------- V12 "to the ER." (car_p, passenger): the ice pack on the back of his head, tired ----------
   const CP = 'car_p', q12 = sit(CP, carRider(X, CP, 'hero', -1, 'pack272', {})), p12 = q12.p, z12 = X.headZ(p12, 420);
   X.whip(c11, { dx: -150 });
-  X.shot(CP, c11, c12, { label: '12 to the ER (dazed, the ice pack in his lap)', cam: X.KC(c11, [[c11, p12.hx, p12.hy + 0.45 * p12.r, z12 * 0.97], [c12, p12.hx, p12.hy + 0.4 * p12.r, z12 * 1.05]]),
+  X.shot(CP, c11, c12, { label: '12 to the ER (dazed)', cam: X.KC(c11, [[c11, p12.hx, p12.hy + 0.45 * p12.r, z12 * 0.97], [c12, p12.hx, p12.hy + 0.4 * p12.r, z12 * 1.05]]),
     people: [X.who('me', p12, [[c11 - 0.5, 'pack272', q12.o]])], fore: [layer(CP, 'dash')] });
-  X.tops(c11, c12, [packOn(p12, 'pack272', q12.o, c11 - 0.5, 'CF')]);
+  // V12: no ice pack drawn (in his lap it read as floating below the dash); he rides dazed, hands low.
   // ---------- V13 "Doctors check his" (clinic_b, the doctor standing straight): the penlight out at eye height, the beam ----------
   const CBb = 'clinic_b', pDc = X.place(CBb, [900, 1330, ppm(CBb, 'docHead')], 'doc', 'light272', {}, 0.25, -1), zDc = X.headZ(pDc, 420);
   X.whip(c12, { dx: 150 });

@@ -67,7 +67,7 @@ export default function spec() {
   const jW = (p, act, o, t0, n = 'CF') => (t) => X.jointAt(p, act, t - t0, o, n);
   const scr = (p, Q) => [p.x + Q[0] * p.sc * p.f, p.y + Q[1] * p.sc];
   // the DRAWN arm (K1): shoulder + elbow of side sd, screen px
-  const arm = (p, who, act, o, T, sd = 'F') => { const P = ACTIONS[act](T, o), J = joints(P), C = CAST[who]; return { S: scr(p, armS(J, P, C, sd)), E: scr(p, armE(J, P, C, sd)), W: scr(p, J['W' + sd]), H: scr(p, J['C' + sd]), N: scr(p, [lerp(J.S[0], J.Hd[0], 0.32), lerp(J.S[1], J.Hd[1], 0.32)]) }; };
+  const arm = (p, who, act, o, T, sd = 'F') => { const P = ACTIONS[act](T, o), J = joints(P), C = CAST[who]; return { S: scr(p, armS(J, P, C, sd)), E: scr(p, armE(J, P, C, sd)), W: scr(p, J['W' + sd]), H: scr(p, J['C' + sd]), N: scr(p, [J.S[0] - 3, J.S[1] - 2]) }; };
   // bags hanging off a forearm (elbow -> hand): hooks at fractions fs, the last one gripped in the fist
   const bagsOn = (A, r, fs, cols, t, s = 1.9, off = 0) => fs.forEach((f, i) => { const x = lerp(A.E[0], A.H[0], f), y = lerp(A.E[1], A.H[1], f) + 0.06 * r; B.groceryBag(g_, x, y, s * r / 100, cols[i % cols.length], (i + off) % 4, 0.07 * sin(t * 5 + i * 1.7)); });
   let g_ = null;
@@ -136,7 +136,7 @@ export default function spec() {
   X.whip(c9, { dx: 150 });
   X.shot(LB, c9, c10, { label: '10 his bicep rolls up into a lump (living room)', cam: X.KC(c9, [[c9, p10.hx + 0.3 * p10.r, p10.hy + 110 / z10, z10 * 0.97], [c10, p10.hx + 0.3 * p10.r, p10.hy + 100 / z10, z10 * 1.05]]),
     people: [{ ...X.who('me', p10, [[c9, 'stare275', o10]]), yaw: 0.45 }], fore: [layer(LB, 'couch')] });
-  X.tops(c9, c10, [(g, a, b, t) => { const A = arm(p10, 'hero', 'stare275', o10, t - c9, 'F'), k = ss((t - c9 - o10.at) / 0.35); B.lump(g, lerp(A.S[0], A.E[0], 0.42) + 0.12 * p10.r, lerp(A.S[1], A.E[1], 0.42), p10.r, k * (1 + 0.06 * sin(t * 14)), SK); }]);
+  X.tops(c9, c10, [(g, a, b, t) => { const A = arm(p10, 'hero', 'stare275', o10, t - c9, 'F'), k = ss((t - c9 - o10.at) / 0.35); B.lump(g, lerp(A.S[0], A.E[0], 0.38) + 0.1 * p10.r, lerp(A.S[1], A.E[1], 0.38), 1.3 * p10.r, k * (1 + 0.06 * sin(t * 14)), SK); }]);
   // ---------- V11 [board] "lump near his shoulder." (close on his upper arm: the bicep balls up near the shoulder) ----------
   X.whip(c10, { zoom: 0.16 });
   X.board(B.lumpBoard, c10, c11, { label: '11 board: the lump near his shoulder', bg: '#7A4AC8', diagram: false, o: { skin: SK, sleeve: TOP, at: 0.05 }, cam: X.KC(c10, [[c10, 540, 960, 1.0], [c11, 540, 930, 1.06]], false) });
@@ -170,8 +170,8 @@ export default function spec() {
   // ---------- V17 THE GAG, HARD CUT (music stops) "shows him the eggs. Not one cracked." (kitchen2_i two-shot): mom holds up the OPEN carton, beaming; he stares in his sling ----------
   const KI = 'kitchen2_i', clipK = pt(KI, 'islandBack')[1] - 4, ppK = ppm(KI, 'islandHead'), hK0 = X.place(KI, 'islandHead', 'hero', 'dead275', {}, 0.25, -1);
   const o17 = { at: tNot - tGag }, hK = X.place(KI, [hK0.hx, clipK - 3.1 * hK0.r, ppK], 'hero', 'dead275', o17, 0.25, -1);
-  const m0 = X.place(KI, 'islandHead', 'mom', 'show275', {}, 0.25, 1), mm = X.place(KI, [hK.hx - 2.8 * hK.r, clipK - 3.0 * m0.r, ppK], 'mom', 'show275', {}, 0.25, 1);
-  const L17 = mm.hx - 1.8 * mm.r, R17 = hK.hx + 2.0 * hK.r, z17 = min(X.headZ(hK, 420), 1000 / (R17 - L17)), cx17 = (L17 + R17) / 2, cy17 = (hK.hy + mm.hy) / 2 + 0.8 * hK.r;
+  const m0 = X.place(KI, 'islandHead', 'mom', 'show275', {}, 0.25, 1), mm = X.place(KI, [hK.hx - 2.5 * hK.r, clipK - 3.0 * m0.r, ppK], 'mom', 'show275', {}, 0.25, 1);
+  const L17 = mm.hx - 1.35 * mm.r, R17 = hK.hx + 1.55 * hK.r, z17 = min(X.headZ(hK, 420), 1000 / (R17 - L17)), cx17 = (L17 + R17) / 2, cy17 = (hK.hy + mm.hy) / 2 + 0.8 * hK.r;
   const cart = (t) => { const a = X.jointAt(mm, 'show275', t - tGag, {}, 'CF'), b = X.jointAt(mm, 'show275', t - tGag, {}, 'CB'); return [(a[0] + b[0]) / 2, max(a[1], b[1]) + 0.1 * mm.r, a, b]; };
   X.shot(KI, tGag, END, { label: '17 gag: mom shows him the eggs, not one cracked', cam: X.KC(tGag, [[tGag, cx17, cy17, z17 * 0.98], [END, cx17, cy17 - 6, z17 * 1.04]]),
     people: [{ ...X.who('mom', mm, [[tGag, 'show275', {}]], { clipBelow: clipK }), yaw: 0.8 }, { ...X.who('me', hK, [[tGag, 'dead275', o17]], { clipBelow: clipK }), yaw: 0.45 }],

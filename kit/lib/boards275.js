@@ -55,7 +55,7 @@ export function eggCarton(g, x, y, w, open = 0, shine = 0, t = 0) { const s = w 
 export function sling(g, N, E, H, r, col = '#2F6FD8') { const dx = H[0] - E[0], dy = H[1] - E[1], d = hypot(dx, dy) || 1, ux = dx / d, uy = dy / d, nx = -uy, ny = ux, wv = 0.3 * r;
   const A = [E[0] - 0.15 * ux * r, E[1] - 0.15 * uy * r], Bp = [H[0] + 0.05 * ux * r, H[1] + 0.05 * uy * r], dn = ny > 0 ? 1 : -1;   // the pouch hangs on the lower side
   g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
-  const strap = (P0) => { g.strokeStyle = INK; g.lineWidth = 0.2 * r; g.beginPath(); g.moveTo(P0[0], P0[1]); g.lineTo(N[0], N[1]); g.stroke(); g.strokeStyle = shade(col, -0.15); g.lineWidth = 0.13 * r; g.stroke(); };
+  const strap = (P0) => { g.strokeStyle = INK; g.lineWidth = 0.16 * r; g.beginPath(); g.moveTo(P0[0], P0[1]); g.lineTo(N[0], N[1]); g.stroke(); g.strokeStyle = shade(col, -0.15); g.lineWidth = 0.1 * r; g.stroke(); };
   strap(Bp); strap(A);
   g.fillStyle = col; g.strokeStyle = INK; g.lineWidth = 0.05 * r; g.beginPath(); g.moveTo(A[0] - nx * dn * wv * 0.5, A[1] - ny * dn * wv * 0.5); g.lineTo(Bp[0] - nx * dn * wv * 0.5, Bp[1] - ny * dn * wv * 0.5);
   g.quadraticCurveTo(Bp[0] + nx * dn * wv * 1.6, Bp[1] + ny * dn * wv * 1.6, (A[0] + Bp[0]) / 2 + nx * dn * wv * 1.5, (A[1] + Bp[1]) / 2 + ny * dn * wv * 1.5); g.quadraticCurveTo(A[0] + nx * dn * wv * 1.4, A[1] + ny * dn * wv * 1.4, A[0] - nx * dn * wv * 0.5, A[1] - ny * dn * wv * 0.5); g.closePath(); g.fill(); g.stroke();
