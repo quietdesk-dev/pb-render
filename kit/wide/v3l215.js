@@ -49,11 +49,11 @@ export default function spec() {
     people: [X.who('me', pM, [[tPulled, 'shock215', {}]])], fore: [dangle, layer(BM, 'vanity'), (g, tl, v, t) => sweatDrops(g, pM.hx, pM.hy, pM.rh, t, 3)] });
   // ---------- V3 here's what happened: he reels in a fish at the shore (beach_w, waist-up) ----------
   const BW = 'beach_w', pB = standOn(X, BW, 'sand', 'hero', 'reel215', {}, 1), zB = X.headZ(pB, 440), hB = hand(pB, 'reel215', {}, tHere, 'CB'), sea = pt(BW, 'seaHead');
-  const rod = (g, tl, v, t) => { const h = hB(t), bend = 60 + 40 * sin(t * 5), tip = [h[0] + 3.4 * pB.r, h[1] - 3.6 * pB.r]; B.rodLine(g, h, tip, [tip[0] + 1.2 * pB.r, tip[1] + 7 * pB.r], bend * 0.6, t); };
+  const rod = (g, tl, v, t) => { const h = hB(t), bend = 60 + 40 * sin(t * 5), tip = [h[0] + 1.6 * pB.r, h[1] - 4.0 * pB.r]; B.rodLine(g, h, tip, [tip[0] + 0.6 * pB.r, tip[1] + 7 * pB.r], bend * 0.4, t); };
   X.whip(tHere, { dx: -150 });
-  X.shot(BW, tHere, tWild, { label: '3 he reels in a fish at the shore', cam: X.KC(tHere, [[tHere, pB.hx + 1.1 * pB.r, pB.hy + (960 - 960) / zB, zB * 0.97], [tWild, pB.hx + 1.2 * pB.r, pB.hy + (960 - 960) / zB, zB * 1.03]]),
+  X.shot(BW, tHere, tWild, { label: '3 he reels in a fish at the shore', cam: X.KC(tHere, [[tHere, pB.hx + 0.9 * pB.r, pB.hy + 0.2 * pB.r, zB * 0.97], [tWild, pB.hx + 1.0 * pB.r, pB.hy + 0.2 * pB.r, zB * 1.03]]),
     people: [X.who('me', pB, [[tHere - 1, 'reel215', {}]])], fore: [rod] });
-  X.key(tHere, tWild, 'rod', (t) => { const h = hB(t); return [h[0] - 20, h[1] - 3.8 * pB.r, h[0] + 3.6 * pB.r, h[1] + 20]; });
+  X.key(tHere, tWild, 'rod', (t) => { const h = hB(t); return [h[0] - 20, h[1] - 4.1 * pB.r, h[0] + 1.8 * pB.r, h[1] + 20]; });
   // ---------- V4 a wild salmon: it leaps out of the surf on his line (beach_c, insert) ----------
   const BC = 'beach_c', sH = pt(BC, 'seaHead'), sS = ppm(BC, 'seaHead') / 1300;
   const fish = (t) => { const k = cl((t - tSalmon + 0.35) / 0.9); return [sH[0] + lerp(-120, 160, k) * sS * 1.2, sH[1] - 520 * sS * sin(PI * cl(k * 0.9 + 0.05)), lerp(-0.6, 0.5, k), k]; };
@@ -94,7 +94,7 @@ export default function spec() {
   const LO = 'living_orb', OR = X.orbit(LO, tHis4, tThen, { yaw0: 0.15 }), CR = { at: 0.15, rock: 1 }, qO = seated(LO, 'couchHip2', 'hero', 'bellyClutch', CR), pO = qO.p, zO = X.headZ(pO, 400);
   X.whip(tHis4, { dx: -150 });
   X.shot(LO, tHis4, tThen, { label: '10 orbit: cramping on the couch (the camera travels around him)', so: OR.so, cam: X.KC(tHis4, [[tHis4, pO.hx + 0.3 * pO.r, pO.hy + 1.6 * pO.r, zO * 0.96], [tThen, pO.hx + 0.4 * pO.r, pO.hy + 1.75 * pO.r, zO * 1.02]]),
-    people: [{ ...X.who('me', pO, [[tHis4, 'bellyClutch', qO.o]], { clipBelow: pO.hy + 3.2 * pO.r }), yawAt: OR.yawAt }], fore: [(g, tl, v, t) => sweatDrops(g, pO.hx, pO.hy, pO.rh, t, 2)] });
+    people: [{ ...X.who('me', pO, [[tHis4, 'bellyClutch', qO.o]], { clipBelow: pO.hy + 3.2 * pO.r }), yawAt: OR.yawAt }], fore: [(g, tl, v, t) => { glow(g, pO.belly[0], pO.belly[1], 1.3 * pO.r, 'rgba(255,60,50,0.85)', 0.35 + 0.3 * abs(sin(t * 5))); sweatDrops(g, pO.hx, pO.hy, pO.rh, t, 3); }] });
   // ---------- V12 then, in the bathroom: the wide (night), he sits doubled over on the closed lid ----------
   const BO = { seated: 1, at: 0.1, rock: 1 }, BWN = 'bath_w_night', qw = seated(BWN, 'loHip', 'hero', 'bellyClutch', BO, -1), pw = qw.p, zW = max(0.8, X.headZ(pw, 230));
   X.whip(tThen, { dx: 150 });
@@ -128,7 +128,7 @@ export default function spec() {
   const zE = min(X.headZ(pE, 360), 1080 / (abs(pE.hx - pD.hx) + 3.4 * pE.r)), cxE = (pE.hx + pD.hx) / 2, cyE = (pE.hy + pD.hy) / 2 + 0.9 * pE.r, hD = hand(pD, 'holdShow', HS, tAt8), clipE = pt(EW, 'blanket')[1];
   X.whip(tAt8, { dx: 150 });
   X.shot(EW, tAt8, tKills, { label: '17 at the ER, the nurse hands him a single pill', cam: X.KC(tAt8, [[tAt8, cxE, cyE, zE * 0.98], [tKills, cxE, cyE - 0.2 * pE.r, zE * 1.05]]),
-    people: [X.who('nurse', pD, [[tAt8 - 0.2, 'holdShow', HS]], { clipBelow: clipE }), { ...X.who('me', pE, [[tAt8 - 1, 'bedHead', { exAt: [[0, 'tired']] }]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }],
+    people: [X.who('nurse', pD, [[tAt8 - 0.2, 'holdShow', HS]], { clipBelow: min(clipE, pD.hy + 3.4 * pD.r) }), { ...X.who('me', pE, [[tAt8 - 1, 'bedHead', { exAt: [[0, 'tired']] }]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }],
     fore: [layer(EW, 'mid'), (g, tl, v, t) => { const h = hD(t), k = cl((t - tPill + 0.3) / 0.3); if (k > 0) { glow(g, h[0], h[1] - 0.6 * pD.r, 0.6 * pD.r, 'rgba(255,255,220,0.9)', 0.5 * k); g.save(); g.translate(h[0], h[1] - 0.55 * pD.r); g.scale(pD.r / 80, pD.r / 80); g.fillStyle = INK; g.beginPath(); g.roundRect(-20, -11, 40, 22, 11); g.fill(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(-16, -7, 32, 14, 7); g.fill(); g.restore(); } }] });
   // ---------- V18 [board] kills what's left: the pill drops into the gut, the worm goes limp and fades ----------
   X.whip(tKills, { zoom: 0.16 });
