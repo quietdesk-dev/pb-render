@@ -69,7 +69,7 @@ export function cerealSet(g, x, y, s, tip, t) {
   rr(g, 18 * s, -10 * s, 104 * s, 14 * s, 4 * s, '#1E5FB0', 3 * s); g.restore();
   // cereal pours out of the open top (now pointing right) and scatters across the counter
   const top = [pv[0] + 230 * s * sin(a) - 70 * s * (1 - cos(a)), pv[1] - 230 * s * cos(a) - 70 * s * sin(a) * 0];
-  for (let i = 0; i < 28; i++) { const k = cl((tip - 0.45) * 2.2 - rnd(i) * 0.5); if (k <= 0) continue; const ex = top[0] + (40 + 360 * rnd(i + 5)) * s * k, ey = y - (6 + 14 * rnd(i + 9)) * s, py = lerp(top[1] + 20 * s, ey, k) - 90 * s * sin(k * PI) * (1 - k);
+  for (let i = 0; i < 28; i++) { const k = cl((tip - 0.45) * 2.2 - rnd(i) * 0.5); if (k <= 0) continue; const ex = top[0] + (20 + 190 * rnd(i + 5)) * s * k, ey = y - (6 + 14 * rnd(i + 9)) * s, py = lerp(top[1] + 20 * s, ey, k) - 90 * s * sin(k * PI) * (1 - k);
     ell(g, ex, py, 10 * s, 7 * s, rnd(i) * 3, ['#F2B233', '#E8853A', '#F6D25A'][i % 3], 2.2 * s); }
 }
 // the homework page held up (x,y = centre, w px wide): giant wobbly kid letters, a crooked smiley, crayon scribbles

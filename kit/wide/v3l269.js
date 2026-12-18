@@ -7,6 +7,7 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carRider,
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf } from './people.js';
 import * as B from '../lib/boards269.js';
+import { forearm, fist } from '../lib/boards264.js';
 const ANG = ['bed_teen_s', 'bed_teen_a', 'clinic_c', 'clinic_a', 'kitchen2_i', 'car_p', 'class_orb', 'class_a', 'kitchen_b'];
 const X = await S0('s269-tripped-charger-cord', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
@@ -67,13 +68,12 @@ export default function spec() {
   const c7 = w(4, 'He') - 0.05, tLand = w(4, 'lands'), c8 = w(4, 'and') - 0.05, tCrack = w(4, 'cracks'), c9 = w(5, 'At') - 0.05, tSwol = w(5, 'swollen'), c10 = w(5, 'he') - 0.05, tPour = w(5, 'pour');
   const c11 = w(6, 'In') - 0.05, c12 = w(6, 'frozen') - 0.05, c13 = w(7, 'An') - 0.05, tCr7 = w(7, 'crack'), c14 = w(7, 'and') - 0.05, c15 = L0(8), tGag = w(8, 'teacher') - 0.25, c17 = w(8, 'little') - 0.23;
   // ---------- V1 FRAME 0 "This guy tripped on his charger" (bed_teen_s, on the rug): the back foot hooked in the cord, pitching forward, the phone yanked off the bed; palms + knees hit the floor ----------
-  const BS = 'bed_teen_s', TR1 = { land: 0.75 }, T1 = -0.36, F1 = [560, 2330, ppm(BS, 'feet')], p1 = onFloor(BS, F1, 'hero', 'trip269', TR1, 1, 1.0), z1 = X.headZ(p1, 330);
-  const phS = [p1.hx + 2.7 * p1.r, p1.hy + 1.6 * p1.r], phE = [p1.hx + 3.3 * p1.r, F1[1] - 0.25 * p1.r], wallL = [F1[0] - 900, F1[1] - 60];
-  const cord1 = (tt) => { const A = X.jointAt(p1, 'trip269', tt, TR1, 'AB'), k = cl((tt - 0.1) / 0.6), ph = [lerp(phS[0], phE[0], k), phS[1] - 1.1 * p1.r * sin(k * PI) + lerp(0, phE[1] - phS[1], k * k)]; return { A, ph, k }; };
-  X.shot(BS, 0, c1, { label: '1 he trips on the charger cord (frame 0)', so: { under: (g, tl, v, t) => { const { A, ph } = cord1(t - T1); B.cord(g, [[A[0], A[1] - 6], [lerp(A[0], ph[0], 0.5), min(A[1], ph[1]) - 30], [ph[0], ph[1] + 30]], 0.07 * p1.r); B.phone(g, ph[0], ph[1], p1.r / 120, -0.4 - 4 * cord1(t - T1).k, 1, t); } },
-    cam: X.KC(0, [[0, p1.hx + 0.6 * p1.r, p1.hy + 2.6 * p1.r, z1 * 0.97], [0.55, p1.hx + 1.6 * p1.r, p1.hy + 3.4 * p1.r, z1 * 1.0], [c1, p1.hx + 2.4 * p1.r, p1.hy + 3.0 * p1.r, z1 * 1.3]]),
+  const BS = 'bed_teen_s', TR1 = { land: 0.8 }, T1 = -0.5, F1 = [560, 2330, ppm(BS, 'feet')], p1 = onFloor(BS, F1, 'hero', 'trip269', TR1, 1, 1.0), z1 = X.headZ(p1, 330);
+  const phS = [p1.hx + 2.6 * p1.r, F1[1] - 1.5 * p1.r], phE = [p1.hx + 3.3 * p1.r, F1[1] - 0.25 * p1.r], wallL = [F1[0] - 900, F1[1] - 60];
+  const cord1 = (tt) => { const A = X.jointAt(p1, 'trip269', tt, TR1, 'AB'), k = cl((tt - 0.1) / 0.6), ph = [lerp(phS[0], phE[0], k), phS[1] - 0.8 * p1.r * sin(k * PI) + lerp(0, phE[1] - phS[1], k * k)]; return { A, ph, k }; };
+  X.shot(BS, 0, c1, { label: '1 he trips on the charger cord (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.6 * p1.r, p1.hy + 2.6 * p1.r, z1 * 0.97], [0.55, p1.hx + 1.6 * p1.r, p1.hy + 3.4 * p1.r, z1 * 1.0], [c1, p1.hx + 2.4 * p1.r, p1.hy + 3.0 * p1.r, z1 * 1.3]]),
     people: [{ ...X.who('me', p1, [[T1, 'trip269', TR1]]), yaw: 0.55 }] });
-  X.tops(0, c1, [(g, a, b, t) => { const { A, ph, k } = cord1(t - T1); B.cord(g, [wallL, [lerp(wallL[0], A[0], 0.6), F1[1] - 10], [A[0] - 10, A[1] + 4], [A[0] + 4, A[1] - 8]], 0.07 * p1.r); }]);
+  X.tops(0, c1, [(g, a, b, t) => { const { A, ph, k } = cord1(t - T1); B.cord(g, [wallL, [lerp(wallL[0], A[0], 0.6), F1[1] - 10], [A[0] - 10, A[1] + 4], [A[0] + 4, A[1] - 8], [lerp(A[0], ph[0], 0.5), max(A[1], ph[1]) + 0.1 * p1.r], [ph[0] - 0.2 * p1.r, ph[1] + 0.25 * p1.r]], 0.07 * p1.r); B.phone(g, ph[0], ph[1], p1.r / 120, -0.4 - 4 * k, 1, t); }]);
   X.key(0, c1, 'phone', (t) => { const { ph } = cord1((t ?? 0) - T1), s = 0.6 * p1.r; return [ph[0] - s, ph[1] - s, ph[0] + s, ph[1] + s]; });
   X.shake(TR1.land + T1 + 0.02, 18, 0.3);
   // ---------- V2 "and broke his wrist. Here's why." (clinic_c flash-forward): standing, he holds up his arm in a lime cast, sorry face ----------
@@ -123,18 +123,18 @@ export default function spec() {
     people: [{ ...X.who('me', p10, [[c9, 'swell269', o10]], { clipBelow: clipK }), yaw: 0.45 }], fore: [layer(KI, 'island')] });
   X.tops(c9, c10, [(g, a, b, t) => { const W = X.jointAt(p10, 'swell269', t - c9, o10, 'WF'); B.puff(g, W[0], W[1], 0.3 * p10.r, 0.35 + 0.65 * ss((t - tSwol) / 0.5), t); }]);
   // ---------- V11 "he can't pour his cereal." (kitchen2_i insert on the island, nobody): the cereal box tips over on 'pour', cereal everywhere ----------
-  const bw = pt(KI, 'bowlI'), sC = 0.2 * ppm(KI, 'bowlI') / 168, cx11 = bw[0] + 250 * sC, cy11 = bw[1] - 110 * sC, z11 = 1080 / (820 * sC);
+  const bw0 = pt(KI, 'bowlI'), sC = 0.13 * ppm(KI, 'bowlI') / 168, bw = [bw0[0] - 380, bw0[1]], cx11 = bw[0] + 230 * sC, cy11 = bw[1] - 110 * sC, z11 = 1080 / (780 * sC);
   X.whip(c10, { zoom: 0.14 });
   X.shot(KI, c10, c11, { label: '11 he cannot pour his cereal (insert)', cam: X.KC(c10, [[c10, cx11, cy11, z11 * 0.97], [c11, cx11, cy11 - 10, z11 * 1.05]]), people: [],
     fore: [(g, tl, v, t) => B.cerealSet(g, bw[0], bw[1] + 4, sC, cl((t - tPour + 0.15) / 0.6), t)] });
-  X.key(c10, c11, 'cereal', () => [bw[0] - 100 * sC, bw[1] - 240 * sC, bw[0] + 500 * sC, bw[1] + 10 * sC]);
+  X.key(c10, c11, 'cereal', () => [bw[0] - 100 * sC, bw[1] - 240 * sC, bw[0] + 520 * sC, bw[1] + 10 * sC]);
   // ---------- V12 "In the car, he holds a bag of" (car_p, passenger): the back hand presses the frozen peas on his front wrist, a wince ----------
   const CP = 'car_p', q12 = sit(CP, carRider(X, CP, 'hero', -1, 'peas269', {})), p12 = q12.p, z12 = X.headZ(p12, 420);
   X.whip(c11, { dx: -150 });
   X.shot(CP, c11, c12, { label: '12 in the car he holds the peas on it', cam: X.KC(c11, [[c11, p12.hx, p12.hy + 0.45 * p12.r, z12 * 0.97], [c12, p12.hx, p12.hy + 0.4 * p12.r, z12 * 1.05]]),
     people: [X.who('me', p12, [[c11 - 0.5, 'peas269', q12.o]])], fore: [layer(CP, 'dash')] });
-  X.tops(c11, c12, [(g, a, b, t) => { const tt = t - c11 + 0.5, W = X.jointAt(p12, 'peas269', tt, q12.o, 'WF'), Cb = X.jointAt(p12, 'peas269', tt, q12.o, 'CB'); B.puff(g, W[0], W[1], 0.28 * p12.r, 0.6, t);
-    B.peasBag(g, (W[0] + Cb[0]) / 2, (W[1] + Cb[1]) / 2 + 0.05 * p12.r, p12.r / 150, 0.15, t); B.coldPuffs(g, (W[0] + Cb[0]) / 2, (W[1] + Cb[1]) / 2 - 0.3 * p12.r, p12.r / 120, t); }]);
+  X.tops(c11, c12, [(g, a, b, t) => { const tt = t - c11 + 0.5, W = X.jointAt(p12, 'peas269', tt, q12.o, 'WF'), Cb = X.jointAt(p12, 'peas269', tt, q12.o, 'CB'); const Ef = X.jointAt(p12, 'peas269', tt, q12.o, 'EF'), Cf = X.jointAt(p12, 'peas269', tt, q12.o, 'CF'), r = p12.r; forearm(g, Ef, Cf, r, HB.skin); fist(g, Cf[0], Cf[1], r, HB.skin); B.puff(g, W[0], W[1], 0.28 * r, 0.6, t);
+    B.peasBag(g, W[0], W[1] - 0.05 * r, r / 160, 0.15, t); fist(g, Cb[0], Cb[1] - 0.1 * r, r, HB.skin); B.coldPuffs(g, W[0], W[1] - 0.35 * r, r / 120, t); }]);
   // ---------- V13 [board] "frozen peas on it." (close: the bag lands on the red wrist, frost) ----------
   X.whip(c12, { zoom: 0.16 });
   X.board(B.peasBoard, c12, c13, { label: '13 board: frozen peas on his wrist', bg: '#E8553A', diagram: false, o: { skin: HB.skin, land: 0.12 }, cam: X.KC(c12, [[c12, 540, 960, 1.0], [c13, 540, 930, 1.06]], false) });
