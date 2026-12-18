@@ -17,9 +17,10 @@ CAST.doc226 = { ...REAL_CAST.docA };
 addProp('nut226', 0.8, 'w', { rot: 0, use: [0, 0], band: 1, draw: B.nutDraw });
 addProp('bag226', 6, 'h', { rot: -PI / 2, use: [0, 0], band: 3, draw: B.bagDraw });
 addProp('box226', 8, 'h', { rot: -PI / 2, use: [0, 0], band: 3, draw(g) { g.fillStyle = '#2F7FD8'; g.beginPath(); g.roundRect(-3, -5, 6, 10, 0.6); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(-2.2, -3.6, 4.4, 6); g.fillStyle = '#E8473B'; g.fillRect(-2.2, 1.2, 4.4, 1.1); g.fillStyle = '#F2C230'; g.fillRect(-3, -5, 6, 1.2); } });
-addProp('snack226', 7, 'h', { rot: -PI / 2, use: [0, 0], band: 3, draw: B.snackBagDraw });
+addProp('snack226', 10, 'h', { rot: -PI / 2, use: [0, 0], band: 3, draw: B.snackBagDraw });
 addProp('pretzel226', 2.2, 'w', { rot: 0, use: [0, 0], band: 1, draw: B.pretzelDraw });
 // ---------- acts ----------
+const restArmB = (P, t) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + 10, S[1] + 58 + 2 * sin(t * 1.4)], 0.2); };
 const toRig = (p, s) => [(s[0] - p.x) / (p.sc * p.f), (s[1] - p.y) / p.sc];
 const lowArms = (P, t, k = 0) => { const S = shoulderOf(P); reach(P, 'F', [S[0] + 10 + 2 * sin(t * 1.7 + k), S[1] + 60], 0.2); reach(P, 'B', [S[0] + 6, S[1] + 62 + 2 * sin(t * 1.5 + k)], 0.2); };
 // the peck: both stand close, arms low at the sides, eyes shut on the kiss; a slow sway (no lean). o.k0 = when the faces meet (default: already), o.ph = sway phase
@@ -31,16 +32,16 @@ ACTIONS.puff226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), k = ss(t 
 // can't breathe: hands at the throat, the chest heaves (a choke without a lean)
 ACTIONS.gasp226 = (t, o = {}) => { const P = ACTIONS.choke(t, o); P.dx = 1.2 * sin(t * 3.3); P.head = 0.08 * sin(t * 4.1); P.mouth = 0.35 + 0.25 * abs(sin(t * 6)); P.ex = 'scared'; return P; };
 // reads the label: the box at the chest in both hands, it turns, the head tips down to read
-ACTIONS.read226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), tw = ss((t - (o.turn ?? 0.5)) / 0.5), C = [S[0] + 30 + 4 * sin(t * 2), S[1] + 40];
+ACTIONS.read226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), tw = ss((t - (o.turn ?? 0.5)) / 0.5), C = [S[0] + 28 + 4 * sin(t * 2), S[1] + 20];
   holdAt(P, 'F', 'box226', C, lerp(-0.4, 0.25, tw)); P.grips.push({ side: 'F', name: 'box226' }); reach(P, 'B', [C[0] - 8, C[1] + 6], 0.4);
   P.head = 0.22 + 0.05 * sin(t * 2.3); P.ex = 'focus'; P.mouth = 0.05; P.dx = 0.8 * sin(t * 1.9); return P; };
 // snacks on peanuts (seated): the bag in the back hand, the front hand goes bag -> mouth with a peanut, a 1 s cycle
 ACTIONS.snack226 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), c = fr((t - (o.at ?? 0)) / 1.0), lift = ss(c / 0.3) * (1 - ss((c - 0.65) / 0.3)), near = ss((c - 0.2) / 0.15) * (1 - ss((c - 0.5) / 0.15));
   P.head = 0.05 * sin(t * 2.3) + 0.2 * near; P.lean += 0.05 * near;
   const S = shoulderOf(P), M0 = mouthOf(P), bag = [S[0] + 18, S[1] + 52], rest = [S[0] + 24, S[1] + 40], ready = [M0[0] + 19, M0[1] + 8];
-  holdAt(P, 'B', 'bag226', bag, 0); P.grips.push({ side: 'B', name: 'bag226' });
+  restArmB(P, t);
   const tgt = [lerp(ready[0], M0[0] + 1, near), lerp(ready[1], M0[1], near)], M = [lerp(rest[0], tgt[0], lift), lerp(rest[1], tgt[1], lift)];
-  useAt(P, 'F', 'nut226', M, -0.05 * lift, near > 0.97, null, 2.62);
+  reach(P, 'F', [M[0] + 2, M[1] + 6], lerp(0.4, -1.1, lift)); P.hF = 'fist';   // the peanut is in the fist (reach auto-fixes the wrist)
   P.mouth = near > 0.5 ? 0.35 : 0.08 + 0.12 * max(0, sin(t * 12)); P.ex = 'happy'; return P; };
 // calls 911: the phone at his ear (outer ring of the head only), the mouth talks fast
 ACTIONS.call226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'scared' }), Hd = headOf(P), k = ss(t / 0.3); reach(P, 'F', [lerp(Hd[0] + 20, Hd[0] + 1.05 * R, k), lerp(Hd[1] + 70, Hd[1] + 0.25 * R, k)], 0); P.hF = 'grip';
@@ -49,10 +50,10 @@ ACTIONS.call226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'scared'
 ACTIONS.pat226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1 }); let e = 'tired'; for (const [a, x] of o.exAt || []) if (t >= a) e = x; P.ex = e; P.head = 0.08 * sin(t * 2.2); P.mouth = 0.12 + 0.12 * max(0, sin(t * 2.2)); return P; };
 ACTIONS.doc226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1 }); P.ex = 'focus'; P.head = 0.1 * sin(t * 1.8) + 0.05; P.mouth = 0.05; return P; };
 // the second date: holds her own snack bag (back hand), the front hand offers a pretzel at o.at to the rig point o.M, lets go at o.take
-ACTIONS.bagSit226 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), b = 3 * sin(t * 2.2); holdAt(P, 'B', 'snack226', [S[0] + 30, S[1] + 52 + b], 0); P.grips.push({ side: 'B', name: 'snack226' });
-  reach(P, 'F', [S[0] + 36, S[1] + 40 + b], 0.4); P.ex = 'happy'; P.mouth = 0.22; P.head = 0.07 * sin(t * 3.1); P.dx = 0.8 * sin(t * 2.2); return P; };
+ACTIONS.bagSit226 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), b = 3 * sin(t * 2.2); holdAt(P, 'F', 'snack226', [S[0] + 34, S[1] + 34 + b], 0); P.grips.push({ side: 'F', name: 'snack226' });
+  restArmB(P, t); P.ex = 'happy'; P.mouth = 0.22; P.head = 0.07 * sin(t * 3.1); P.dx = 0.8 * sin(t * 2.2); return P; };
 ACTIONS.give226 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), C0 = [S[0] + 32, S[1] + 46], k = ss((t - o.at) / 0.4);
-  holdAt(P, 'B', 'snack226', [S[0] + 26, S[1] + 56], 0); P.grips.push({ side: 'B', name: 'snack226' });
+  restArmB(P, t);
   if (t < o.take) { holdAt(P, 'F', 'pretzel226', [lerp(C0[0], o.M[0], k), lerp(C0[1], o.M[1], k)], 0); P.grips.push({ side: 'F', name: 'pretzel226' }); }
   else { const r = ss((t - o.take) / 0.35); reach(P, 'F', [lerp(o.M[0], S[0] + 30, r), lerp(o.M[1], S[1] + 52, r)], 0.5); P.hF = 'open'; }
   P.ex = 'happy'; P.mouth = 0.25; P.head = 0.05 * sin(t * 2.6); return P; };
@@ -73,14 +74,14 @@ export default function spec() {
   // ---------- the porch (yard_b_dusk): two spots by the back door under the porch light; a white porch railing hides the griddle ----------
   const YB = 'yard_b_dusk', ck = pt(YB, 'cookHead'), pp = ppm(YB, 'cookHead'), r0 = X.place(YB, 'cookHead', 'd226', 'calmWatch').r;
   const spotG = [ck[0] - 0.78 * r0, ck[1] + 0.3 * r0, pp], spotD = [ck[0] + 0.82 * r0, ck[1] - 0.02 * r0, pp];
-  const railY = ck[1] + 2.7 * r0, rail = (g) => { const H = 0.34 * r0; g.fillStyle = '#F4EFE6'; for (let x = -40; x < 1680; x += 0.62 * r0) { g.fillRect(x, railY, 0.2 * r0, 2900 - railY); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(x + 0.14 * r0, railY, 0.06 * r0, 2900 - railY); g.fillStyle = '#F4EFE6'; }
-    g.fillStyle = '#F7F2EA'; g.fillRect(-40, railY + 0.7 * r0, 1700, 2900); g.fillStyle = '#E2D6C4'; for (let x = 20; x < 1680; x += 1.6 * r0) { g.fillRect(x, railY + 1.0 * r0, 1.3 * r0, 0.08 * r0); g.fillRect(x, railY + 1.0 * r0, 0.08 * r0, 1.6 * r0); } g.fillStyle = '#FFFFFF'; g.fillRect(-40, railY - H, 1700, H); g.fillRect(-40, railY + 0.6 * r0, 1700, 0.18 * r0); g.fillStyle = 'rgba(80,60,120,0.25)'; g.fillRect(-40, railY - 0.25 * H, 1700, 0.25 * H); g.fillStyle = '#E8DCC8'; g.fillRect(-40, railY + 2.2 * r0, 1700, 0.3 * r0);
+  const railY = ck[1] + 2.9 * r0, rail = (g) => { const H = 0.34 * r0; g.fillStyle = '#F4EFE6'; for (let x = -40; x < 1680; x += 0.62 * r0) { g.fillRect(x, railY, 0.2 * r0, 2900 - railY); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(x + 0.14 * r0, railY, 0.06 * r0, 2900 - railY); g.fillStyle = '#F4EFE6'; }
+    g.fillStyle = '#2FA89A'; g.fillRect(-40, railY + 0.7 * r0, 1700, 2900); g.fillStyle = '#F4EFE6'; for (let x = 20; x < 1680; x += 1.6 * r0) { g.fillRect(x, railY + 1.0 * r0, 1.3 * r0, 0.08 * r0); g.fillRect(x, railY + 1.0 * r0, 0.08 * r0, 1.6 * r0); } g.fillStyle = '#FFFFFF'; g.fillRect(-40, railY - H, 1700, H); g.fillRect(-40, railY + 0.6 * r0, 1700, 0.18 * r0); g.fillStyle = 'rgba(80,60,120,0.25)'; g.fillRect(-40, railY - 0.25 * H, 1700, 0.25 * H); g.fillStyle = '#E8DCC8'; g.fillRect(-40, railY + 2.2 * r0, 1700, 0.3 * r0);
     g.fillStyle = '#C8543A'; g.beginPath(); g.moveTo(1180, railY - H); g.lineTo(1420, railY - H); g.lineTo(1390, railY - H - 0.9 * r0); g.lineTo(1210, railY - H - 0.9 * r0); g.fill();   // a flower pot on the rail
     g.fillStyle = '#3FA34A'; for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(1230 + i * 40, railY - H - 1.05 * r0 - 18 * (i % 2), 0.32 * r0, 0, 7); g.fill(); } g.fillStyle = '#F27AA8'; for (let i = 0; i < 4; i++) { g.beginPath(); g.arc(1245 + i * 45, railY - H - 1.3 * r0, 0.12 * r0, 0, 7); g.fill(); } };
   const hearts = (cx, cy, rr, t0) => (g, tl, v, t) => { for (let i = 0; i < 3; i++) { const u = fr((t - t0) * 0.7 + i / 3), x = cx + 0.5 * rr * sin(u * 6 + i * 2), y = cy - 1.4 * rr * u - 0.3 * rr, s = 0.22 * rr * (0.6 + 0.6 * sin(u * PI));
     g.save(); g.globalAlpha = sin(u * PI); g.fillStyle = '#FF4A7A'; g.translate(x, y); g.beginPath(); g.moveTo(0, 0.35 * s); g.bezierCurveTo(-1.1 * s, -0.4 * s, -0.4 * s, -1.0 * s, 0, -0.45 * s); g.bezierCurveTo(0.4 * s, -1.0 * s, 1.1 * s, -0.4 * s, 0, 0.35 * s); g.fill(); g.restore(); } };
   const porch = (t0, t1, label, k0, zPx, offx, push) => { const KG = { k0: k0 == null ? null : k0 - t0 + 0.3, ph: 0, tilt: 0.1 }, KD = { k0: KG.k0, ph: 1.3, step: 2, tilt: 0.06 };
-    const pG = X.place(YB, spotG, 'g226', 'kiss226', KG, 0.25, 1), pD = X.place(YB, spotD, 'd226', 'kiss226', KD, 0.25, -1), z = X.headZ(pG, zPx), cx = (pG.hx + pD.hx) / 2 + offx, cy = (pG.hy + pD.hy) / 2 + 0.9 * pG.r;
+    const pG = X.place(YB, spotG, 'g226', 'kiss226', KG, 0.25, 1), pD = X.place(YB, spotD, 'd226', 'kiss226', KD, 0.25, -1), z = X.headZ(pG, zPx), cx = (pG.hx + pD.hx) / 2 + offx, cy = (pG.hy + pD.hy) / 2 + 0.5 * pG.r;
     X.shot(YB, t0, t1, { label, cam: X.KC(t0, [[t0, cx, cy, z * 0.97], [t1, cx + push * 20, cy - 10, z * (0.97 + 0.08 * abs(push))]]),
       people: [{ ...X.who('date', pD, [[t0 - 0.3, 'kiss226', KD]]), yaw: 0.75 }, { ...X.who('me', pG, [[t0 - 0.3, 'kiss226', KG]]), yaw: 1 }], fore: [rail, hearts((pG.hx + pD.hx) / 2, (pG.hy + pD.hy) / 2 - pG.r, pG.r, k0 == null ? t0 - 0.5 : k0)] }); };
   // ---------- V1 FRAME 0: the goodnight peck under the porch light (already kissing, hearts rising) ----------
@@ -91,9 +92,9 @@ export default function spec() {
   X.shot(YC, tAnd1, tL2, { label: '2 almost died: she grabs her throat', cam: X.KC(tAnd1, [[tAnd1, p2.hx + 0.3 * p2.r, p2.hy + (960 - 860) / z2, z2 * 0.96], [tL2, p2.hx + 0.3 * p2.r, p2.hy + (960 - 870) / z2, z2 * 1.06]]),
     people: [{ ...X.who('me', p2, [[tAnd1 - 0.2, 'gasp226', G2]]), yaw: 0.3 }], fore: [layer(YC, 'bed'), neckGlow(p2, 'gasp226', G2, tAnd1 - 0.2, () => 0.55)] });
   // ---------- V3 she's allergic to peanuts: behind the kitchen island she turns a snack box over, reading (kitchen2_i) ----------
-  const KI = 'kitchen2_i', RD = { turn: 0.5 }, p3 = X.place(KI, 'islandHead', 'g226', 'read226', RD, 0.25, 1), z3 = X.headZ(p3, 420);
+  const KI = 'kitchen2_i', RD = { turn: 0.5 }, p3 = X.place(KI, 'islandHead', 'g226', 'read226', RD, 0.25, 1), z3 = X.headZ(p3, 440);
   X.whip(tL2, { dx: -150 });
-  X.shot(KI, tL2, tChecks, { label: '3 allergic: she reads a snack box', cam: X.KC(tL2, [[tL2, p3.hx, p3.hy + 1.3 * p3.r, z3 * 0.97], [tChecks, p3.hx, p3.hy + 1.35 * p3.r, z3 * 1.05]]),
+  X.shot(KI, tL2, tChecks, { label: '3 allergic: she reads a snack box', cam: X.KC(tL2, [[tL2, p3.hx + 0.3 * p3.r, p3.hy + 1.0 * p3.r, z3 * 0.97], [tChecks, p3.hx + 0.3 * p3.r, p3.hy + 0.95 * p3.r, z3 * 1.05]]),
     people: [X.who('me', p3, [[tL2 - 0.1, 'read226', RD]])], fore: [layer(KI, 'island')] });
   X.key(tL2, tChecks, 'box', (t) => { const c = X.jointAt(p3, 'read226', t - (tL2 - 0.1), RD, 'CF'), s = 0.7 * p3.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
   // ---------- V4 [board] she checks every label ----------
@@ -105,11 +106,12 @@ export default function spec() {
   X.shot(CV, tL3, tSn, { label: '5 at the movies: the drive-in screen', so: { pov: true }, cam: X.KC(tL3, [[tL3, 810, 1500, 0.76], [tSn, 810, 1440, 0.82]]), fore: [scr, layer(CV, 'dash')] });
   // ---------- V6 her date snacks on peanuts in the dark (car_p_night, the screen light flickers on him) ----------
   const CP = 'car_p_night', SN = { at: 0.3 }, q6 = carRider(X, CP, 'd226', 1, 'snack226', SN), p6 = q6.p, z6 = X.headZ(p6, 400), seats6 = [carSeat(X, q6)];
+  const dTop = pt(CP, 'dashTopP')[1], bagX = p6.hx + 1.25 * p6.r, bK = 1.5 * p6.r / 9, dashBag = (g) => { g.save(); g.translate(bagX, dTop - 4.6 * bK); g.scale(bK, bK); B.bagDraw(g); g.restore(); };
   const flick = (g, tl, v, t) => glow(g, p6.hx, p6.hy, 3.2 * p6.r, ['rgba(255,120,170,0.9)', 'rgba(120,180,255,0.9)', 'rgba(255,210,120,0.9)'][Math.floor(t * 3) % 3], 0.06 + 0.02 * sin(t * 11));
   X.whip(tSn, { dx: -150 });
   X.shot(CP, tSn, tL4, { label: '6 he snacks on peanuts in the dark', cam: X.KC(tSn, [[tSn, p6.hx, p6.hy + 0.25 * p6.r, z6 * 0.97], [tL4, p6.hx, p6.hy + 0.2 * p6.r, z6 * 1.05]]),
-    people: [X.who('date', p6, [[tSn - 0.3, 'snack226', SN]])], fore: [layer(CP, 'dash'), flick] });
-  X.key(tSn, tL4, 'bag', (t) => { const c = X.jointAt(p6, 'snack226', t - (tSn - 0.3), SN, 'CB'), s = 0.55 * p6.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
+    people: [X.who('date', p6, [[tSn - 0.3, 'snack226', SN]])], fore: [layer(CP, 'dash'), flick, dashBag] });
+  X.key(tSn, tL4, 'bag', () => [bagX - 0.6 * p6.r, dTop - 1.5 * p6.r, bagX + 0.6 * p6.r, dTop]);
   // ---------- V7 an hour later, he kisses her goodnight (the porch again, wider, the kiss on 'kisses') ----------
   X.whip(tL4, { dx: 150 });
   porch(tL4, tL5, '7 an hour later: the goodnight peck', tKiss, 370, -0.3 * r0, -1);
@@ -160,16 +162,17 @@ export default function spec() {
   X.whip(tL9, { dx: 150 });
   X.shot(CA, tL9, tGag, { label: '16 second date: her own snack bag', cam: X.KC(tL9, [[tL9, p16.hx + 0.5 * p16.r, p16.hy + 1.3 * p16.r, z16 * 0.97], [tGag, p16.hx + 0.5 * p16.r, p16.hy + 1.35 * p16.r, z16 * 1.04]]),
     people: [{ ...X.who('me', p16, [[tL9 - 0.5, 'bagSit226', {}]], { clipBelow: p16.hy + 3.4 * p16.r }), yaw: 0.5 }], fore: [layer(CA, 'mid')] });
-  X.key(tL9, tGag, 'bag', (t) => { const c = X.jointAt(p16, 'bagSit226', t - (tL9 - 0.5), {}, 'CB'), s = 0.6 * p16.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
+  X.key(tL9, tGag, 'bag', (t) => { const c = X.jointAt(p16, 'bagSit226', t - (tL9 - 0.5), {}, 'CF'), s = 0.6 * p16.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
   // ---------- V17 THE GAG (hard cut, music stops): she brings the snacks herself, hands him one; he takes it and looks down at it (camp_c_day) ----------
   const CC = 'camp_c_day', qH = seated(CC, X.proj(CC, [-0.22, 0.42, -1.3]), 'g226', 'give226', { at: 0, take: 0, M: [0, 0] }, 1), qB = seated(CC, X.proj(CC, [0.32, 0.42, -1.3]), 'd226', 'take226', { take: 0, M: [0, 0] }, -1);
   const pH = qH.p, pB = qB.p, Ms = [(pH.hx + pB.hx) / 2, (pH.hy + pB.hy) / 2 + 2.0 * pH.r], t17 = tGag - 0.3;
   const GV = { at: tBrings - t17 - 0.1, take: tSnk + 0.15 - t17, M: toRig(pH, Ms) }, TK = { take: tSnk + 0.15 - t17, M: toRig(pB, Ms) };
   const zG = min(X.headZ(pH, 360), 1080 / (abs(pB.hx - pH.hx) + 3.6 * pH.r)), cxG = (pH.hx + pB.hx) / 2, cyG = (pH.hy + pB.hy) / 2 + 1.3 * pH.r;
   const prK = 2.2 * U_IN * pH.sc / 4.2, hisPretzel = (g, tl, v, t) => { if (t < t17 + TK.take) return; const c = X.jointAt(pB, 'take226', t - t17, TK, 'CF'); g.save(); g.translate(c[0], c[1] - 0.05 * pH.r); g.scale(prK, prK); B.pretzelDraw(g); g.restore(); };
+  const logBag = X.proj(CC, [-0.52, 0.42, -1.3]), lbK = 2.1 * pH.r / 9.2, ownBag = (g) => { g.save(); g.translate(logBag[0], logBag[1] - 4.6 * lbK); g.scale(lbK, lbK); B.snackBagDraw(g); g.restore(); };
   X.shot(CC, tGag, END, { label: '17 gag: she brings her own snacks, hands him one', cam: X.KC(tGag, [[tGag, cxG, cyG, zG * 0.98], [END, cxG, cyG, zG * 1.05]]),
-    people: [X.who('me', pH, [[t17, 'give226', GV]], { clipBelow: pH.hy + 3.4 * pH.r }), X.who('date', pB, [[t17, 'take226', TK]], { clipBelow: pB.hy + 3.4 * pB.r })], fore: [hisPretzel] });
-  X.key(tGag, END, 'bag', (t) => { const c = X.jointAt(pH, 'give226', t - t17, GV, 'CB'), s = 0.6 * pH.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
+    people: [X.who('me', pH, [[t17, 'give226', GV]], { clipBelow: pH.hy + 3.4 * pH.r }), X.who('date', pB, [[t17, 'take226', TK]], { clipBelow: pB.hy + 3.4 * pB.r })], fore: [ownBag, hisPretzel] });
+  X.key(tGag, END, 'bag', () => [logBag[0] - 0.8 * pH.r, logBag[1] - 2.2 * pH.r, logBag[0] + 0.8 * pH.r, logBag[1]]);
   // ---------- plates: living details + seats ----------
   regPlate(YB, (g, tl, v, so, t) => glow(g, 1005, 470, 260, 'rgba(255,230,160,0.9)', 0.35 + 0.08 * sin(t * 3)));   // the porch light
   regPlate(CP, (g, tl, v, so, t) => { seats6.forEach((f) => f()); glow(g, p6.hx, p6.hy - 1.5 * p6.r, 5 * p6.r, ['rgba(255,120,170,0.9)', 'rgba(120,180,255,0.9)', 'rgba(255,210,120,0.9)'][Math.floor(t * 3) % 3], 0.45 + 0.1 * sin(t * 11)); });
