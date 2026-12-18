@@ -1,13 +1,13 @@
 // kit/wide/v3l236.js (W2e 12-18): s236 "What If You Snored Really Loud". From kit/lib/spec-skeleton.js (U1). Shot list: Videos\Powerbound\shorts-v3\READY-1218\s236-SHOTLIST.md.
 // Real look: hero guyA (curly, coral tee), roommate guyB (blonde, teal tee). No dorm plate (boss): his bed = bed_teen_b (lamp lit), the roommate's bed = bed_teen_b_dark
-// (lying) + bed_adult_a_dark (sitting on the edge). Others: kitchen_e (morning), class_orb (orbit), er2_a_night (sleep lab). Boards: kit/lib/boards236.js.
+// (lying) + bed_adult_a (sitting on the edge). Others: kitchen_e (morning), class_orb (orbit), er2_a_night (sleep lab). Boards: kit/lib/boards236.js.
 // Same-view plan: consecutive bedroom views always switch the main subject (hero <-> roommate) or go through a board. Dark plates only <= 2.2 s, next to bright views.
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carSeat, quad, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, holdAt } from './people.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards236.js';
-const ANG = ['bed_teen_b', 'bed_teen_b_dark', 'bed_adult_a_dark', 'kitchen_e', 'class_orb', 'er2_a_night'];
+const ANG = ['bed_teen_b', 'bed_teen_b_dark', 'bed_adult_a', 'kitchen_e', 'class_orb', 'er2_a_night'];
 const X = await S0('s236-snored-stopped-breathing', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.s236 = { ...REAL_CAST.guyA, kind: 'tee', top: '#FF7A4A', pants: '#2F4C82' };   // never change skin for a gag
@@ -68,8 +68,8 @@ export default function spec() {
   // ---------- V4 [board] the dorm at night, one window rattling ----------
   X.whip(tWith, { zoom: 0.16 });
   X.board(B.dormBoard, tWith, tSnor, { label: '4 board: the dorm at night, one window rattling', bg: '#4A3AB8', cam: X.KC(tWith, [[tWith, 540, 900, 1.0], [tSnor, 540, 860, 1.08]], false) });
-  // ---------- V5 the snoring stops: the roommate sits up, listening (bed_adult_a_dark, the other bed) ----------
-  const BA = 'bed_adult_a_dark', seatA = X.proj(BA, [-0.3, 0.54, -1.08]), O5 = { mode: 'listen', at: w(3, 'stops') - tSnor + 0.05 }, q5 = seated(BA, seatA, 'rm236', 'room236', O5, -1), p5 = q5.p, z5 = X.headZ(p5, 420);
+  // ---------- V5 the snoring stops: the roommate sits up, listening (bed_adult_a, the other bed) ----------
+  const BA = 'bed_adult_a', seatA = X.proj(BA, [-0.3, 0.54, -1.08]), O5 = { mode: 'listen', at: w(3, 'stops') - tSnor + 0.05 }, q5 = seated(BA, seatA, 'rm236', 'room236', O5, -1), p5 = q5.p, z5 = X.headZ(p5, 420);
   const clk = pt(BA, 'clock'), lamp = (p) => (g, tl, v, t) => glow(g, p.hx - 2.5 * p.r, p.hy - 0.5 * p.r, 4 * p.r, 'rgba(255,190,110,0.6)', 0.45);
   X.whip(tSnor, { dx: -150 });
   X.shot(BA, tSnor, tL4, { label: '5 silence: the roommate sits up, listening', cam: X.KC(tSnor, [[tSnor, p5.hx, p5.hy + 0.95 * p5.r, z5 * 0.97], [tL4, p5.hx, p5.hy + 0.9 * p5.r, z5 * 1.04]]),
@@ -83,7 +83,7 @@ export default function spec() {
   X.shake(tGasp, 14, 0.3);
   X.shot(BT, tAir, tAnd5, { label: '7 no air: still, straining, then he gasps and chokes', cam: X.KC(tAir, [[tAir, p7.hx + 0.4 * p7.r, p7.hy + 0.5 * p7.r, z7 * 0.97], [tGasp, p7.hx + 0.4 * p7.r, p7.hy + 0.5 * p7.r, z7 * 1.03], [tAnd5, p7.hx + 0.4 * p7.r, p7.hy + 0.5 * p7.r, z7 * 1.0]]),
     people: [{ ...X.who('me', p7, [[tAir, 'snore236', S7]], { clipBelow: p7.hy + p7.r * 0.95 }), front: true }], fore: [layer(BT, 'blanket')] });
-  // ---------- V8 and the snoring starts again: the roommate slumps, groaning (bed_adult_a_dark) ----------
+  // ---------- V8 and the snoring starts again: the roommate slumps, groaning (bed_adult_a) ----------
   const O8 = { mode: 'groan', at: 0.15 }, q8 = seated(BA, seatA, 'rm236', 'room236', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 400);
   X.whip(tAnd5, { dx: -150 });
   X.shot(BA, tAnd5, tL6, { label: '8 the snoring is back: the roommate slumps, groaning', cam: X.KC(tAnd5, [[tAnd5, p8.hx + 0.4 * p8.r, p8.hy + 1.0 * p8.r, z8 * 0.98], [tL6, p8.hx + 0.4 * p8.r, p8.hy + 0.95 * p8.r, z8 * 1.05]]),
@@ -113,7 +113,7 @@ export default function spec() {
     [[-0.45, -0.6], [0.1, -0.85], [0.6, -0.55]].forEach(([dx, dy], i) => { const a = [h[0] + dx * r, h[1] + dy * r]; g.strokeStyle = cols[i]; g.beginPath(); g.moveTo(a[0], a[1]); g.bezierCurveTo(a[0] - 0.6 * r, a[1] - 1.4 * r, mx0 + mw * 0.7, my0 + mh + 2.5 * r, mx0 + mw * (0.3 + 0.2 * i), my0 + mh); g.stroke();
       g.fillStyle = '#F4F4F8'; g.beginPath(); g.arc(a[0], a[1], 0.12 * r, 0, 7); g.fill(); g.lineWidth = 0.04 * r; g.strokeStyle = INK; g.stroke(); g.lineWidth = 0.07 * r; }); g.restore(); };
   X.whip(tL8, { dx: 150 });
-  const lx0 = mx0 - 40, lx1 = p12.hx + 1.6 * p12.r, ly0 = my0 - 40, ly1 = p12.hy + 1.2 * p12.r, z12b = min(z12, 1000 / (lx1 - lx0), 1500 / (ly1 - ly0)), cx12 = (lx0 + lx1) / 2, cy12 = (ly0 + ly1) / 2;
+  const lx0 = mx0 - 10, lx1 = p12.hx + 1.15 * p12.r, ly0 = my0 - 10, ly1 = p12.hy + 1.2 * p12.r, z12b = min(z12, 1000 / (lx1 - lx0), 1500 / (ly1 - ly0)), cx12 = (lx0 + lx1) / 2, cy12 = (ly0 + ly1) / 2;
   X.shot(EN, tL8, tBre8, { label: '12 the sleep lab: wires on his head, red marks on the screen', so: { lab: tL8 }, cam: X.KC(tL8, [[tL8, cx12, cy12, z12b * 0.98], [tBre8, cx12, cy12, z12b * 1.03]]),
     people: [{ ...X.who('me', p12, [[tL8 - 2, 'sleepHead', { at: 99 }]], { clipBelow: p12.hy + p12.r * 0.95 }), front: true }], fore: [layer(EN, 'blanket'), layer(EN, 'rails')] });
   X.tops(tL8, tBre8, [wires]);
@@ -132,7 +132,7 @@ export default function spec() {
   X.shot(BT, tL9, tSo, { label: '14 now he sleeps in an air mask, calm', cam: X.KC(tL9, [[tL9, p14.hx + 1.0 * p14.r, p14.hy + 0.8 * p14.r, z14 * 0.9], [tSo, p14.hx + 1.0 * p14.r, p14.hy + 0.75 * p14.r, z14 * 0.99]]),
     people: [{ ...X.who('me', p14, [[tL9, 'snore236', S14]], { clipBelow: p14.hy + p14.r * 0.95 }), front: true }], fore: [layer(BT, 'blanket')] });
   X.tops(tL9, tSo, [maskOn(p14, 'snore236', S14, tL9)]);
-  // ---------- V15 so quiet his roommate keeps... : wide awake on his bed edge, phone light on (bed_adult_a_dark) ----------
+  // ---------- V15 so quiet his roommate keeps... : wide awake on his bed edge, phone light on (bed_adult_a) ----------
   const O15 = { mode: 'phone' }, q15 = seated(BA, seatA, 'rm236', 'room236', O15, -1), p15 = q15.p, z15 = X.headZ(p15, 420);
   const beam = (g, tl, v, t) => { const c = X.jointAt(p15, 'room236', t - tSo, O15, 'CF'); glow(g, c[0] - 0.5 * p15.r, c[1] - 0.3 * p15.r, 0.7 * p15.r, 'rgba(255,255,230,0.9)', 0.35); g.save(); g.globalAlpha = 0.28; g.fillStyle = '#FFF8D8'; g.beginPath(); g.moveTo(c[0] - 0.5 * p15.r, c[1] - 0.3 * p15.r); g.lineTo(c[0] - 6 * p15.r, c[1] - 2.2 * p15.r); g.lineTo(c[0] - 6 * p15.r, c[1] + 1.6 * p15.r); g.closePath(); g.fill(); g.restore(); };
   X.whip(tSo, { dx: 150 });
@@ -150,7 +150,9 @@ export default function spec() {
   regPlate(EN, (g, tl, v, so, t) => { const u = so.lab != null ? t - so.lab : 0; g.save(); g.beginPath(); g.rect(mx0, my0, mw, mh); g.clip(); g.fillStyle = '#081A2A'; g.fillRect(mx0, my0, mw, mh);
     g.lineWidth = mh * 0.03; g.strokeStyle = '#7CFFA0'; g.beginPath(); for (let i = 0; i <= 40; i++) { const x = mx0 + mw * i / 40, y = my0 + mh * (0.5 + 0.22 * sin(i * 0.9 + u * 6)); if (i === 0) g.moveTo(x, y); else g.lineTo(x, y); } g.stroke();
     const n = Math.floor(2 + u * 5); g.fillStyle = '#FF3A4A'; for (let i = 0; i < n; i++) g.fillRect(mx0 + mw * ((i * 0.137) % 1), my0 + mh * 0.12, mw * 0.03, mh * 0.76); g.restore(); glow(g, mx0 + mw / 2, my0 + mh / 2, mw, 'rgba(120,255,170,0.5)', 0.3); });
-  regPlate(BA, (g, tl, v, so, t) => { (SE[BA] || []).forEach((f) => f()); const r = 0.42 * (pt(BA, 'clockR')[0] - clk[0]); g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = r * 0.12;   // the wall clock at 3:00
+  regPlate(BA, (g, tl, v, so, t) => { (SE[BA] || []).forEach((f) => f());   // night in the window (the lit plate shows a day sky): navy, a moon, city lights
+    g.save(); g.beginPath(); g.rect(1118, 506, 504, 776); g.clip(); g.fillStyle = '#16205A'; g.fillRect(1118, 506, 504, 776); g.fillStyle = '#FFF4C8'; g.beginPath(); g.arc(1300, 640, 46, 0, 7); g.fill(); glow(g, 1300, 640, 160, 'rgba(255,245,200,0.6)', 0.4);
+    for (let i = 0; i < 60; i++) { g.fillStyle = i % 3 ? '#FFD86A' : '#8AE0FF'; g.fillRect(1130 + (i * 97) % 480, 900 + (i * 61) % 360, 10, 14); } g.restore(); const r = 0.42 * (pt(BA, 'clockR')[0] - clk[0]); g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = r * 0.12;   // the wall clock at 3:00
     g.beginPath(); g.moveTo(clk[0], clk[1]); g.lineTo(clk[0] + 0.5 * r, clk[1]); g.moveTo(clk[0], clk[1]); g.lineTo(clk[0] + 0.03 * r * sin(t), clk[1] - 0.75 * r); g.stroke(); g.restore(); });
   regPlate(CO, (g, tl, v, so, t) => { (SE[CO] || []).forEach((f) => f()); if (t >= tL7 && t < tL8) paper(g, t); });
   for (const a of [BT, BD, KE]) regPlate(a);

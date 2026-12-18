@@ -74,9 +74,9 @@ export function throatBoard(g, u, o = {}) { const C = HERO(), sk = C.skin || '#6
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#F2708A'], [1, '#B8407A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 1100, 700, 'rgba(255,230,210,0.55)', 0.45);
   // the small scene at the top: his head on the pillow, the blanket over him
   g.save(); g.translate(0, 140); g.fillStyle = '#F4F0FF'; rr(g, 60, 330, 420, 150, 70); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = sk; g.beginPath(); g.ellipse(260, 300, 150, 120, 0, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = C.hairCol || '#15100C'; g.beginPath(); g.ellipse(150, 330, 70, 55, 0, 0, 7); g.fill(); g.fillStyle = sk; g.beginPath(); g.ellipse(260, 300, 150, 120, 0, 0, 7); g.fill(); g.stroke();
   g.beginPath(); g.moveTo(250, 185); g.quadraticCurveTo(275, 120, 300, 180); g.fill(); g.stroke();   // the nose, pointing up
-  g.fillStyle = sk; g.fillRect(360, 270, 220, 110); g.fillStyle = C.hairCol || '#15100C'; g.beginPath(); g.ellipse(160, 330, 105, 80, 0, 0, 7); g.fill();
+  g.fillStyle = sk; g.fillRect(360, 270, 220, 110);
   g.lineWidth = 6; g.strokeStyle = INK; g.beginPath(); g.arc(215, 235, 18, 0.2, PI - 0.2); g.stroke();   // the shut eye
   g.fillStyle = '#6A7AE0'; rr(g, 480, 250, 620, 240, 40); g.fill(); g.stroke(); g.fillStyle = '#8A9AF0'; g.fillRect(480, 250, 620, 30);
   g.restore();
