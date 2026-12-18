@@ -55,7 +55,7 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const J = (p, act, o, t0, name) => (t) => X.jointAt(p, act, t - t0, o, name);
   // fists gripping a held toaster (drawn over its front so the grip reads; the rig hands sit behind it)
-  const fists = (g, H, r, skin) => { for (const h of H) { g.fillStyle = INK; g.beginPath(); g.ellipse(h[0], h[1], 0.36 * r, 0.3 * r, 0, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(h[0], h[1], 0.3 * r, 0.24 * r, 0, 0, 7); g.fill(); } };
+  const fists = (g, H, r, skin) => { for (const h of H) { g.fillStyle = INK; g.beginPath(); g.ellipse(h[0], h[1], 0.27 * r, 0.23 * r, 0, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(h[0], h[1], 0.22 * r, 0.18 * r, 0, 0, 7); g.fill(); } };
   const propped = (ang, who, act, o, f = 1, dy = 2.8) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'almost') - 0.05, c2 = w(2, 'Late') - 0.05, c3 = w(2, 'he') - 0.05, c4 = w(2, 'gets') - 0.05, c5 = w(3, 'but') - 0.05, c6 = w(4, 'He') - 0.05, c7 = w(4, 'and') - 0.05;
@@ -97,11 +97,11 @@ export default function spec() {
   X.whip(c4, { zoom: 0.16 });
   X.board(B.stuckBoard, c4, c5, { label: '5 board: stuck + still plugged in', bg: '#16765A', o: { panAt: w(3, 'toaster\'s') - c4 - 0.1 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 980, 1.06]], false) });
   // ---------- V6 "but he grabs a metal fork.": the fork comes up off the island, he looks at it ----------
-  const o6 = { grabAt: w(3, 'grabs') - c5 - 0.05 }, p6 = island('fork247', o6), z6 = X.headZ(p6, 440), T6 = toastAt(p6, 'jab247', {}, 0, 0.5);
+  const o6 = { grabAt: w(3, 'grabs') - c5 - 0.05 }, p6 = island('fork247', o6), z6 = X.headZ(p6, 380), T6 = toastAt(p6, 'jab247', {}, 0, 0.5);
   X.whip(c5, { dx: -150 });
   X.shot(KI, c5, c6, { label: '6 he grabs a metal fork', cam: X.KC(c5, [[c5, p6.hx + 1.0 * p6.r, p6.hy + 1.3 * p6.r, z6 * 0.97], [c6, p6.hx + 1.0 * p6.r, p6.hy + 1.25 * p6.r, z6 * 1.05]]),
     people: [X.who('me', p6, [[c5, 'fork247', o6]], { clipBelow: clipK })], fore: [layer(KI, 'island'),
-      (g, tl, v, t) => { B.toaster(g, T6.x + 1.1 * p6.r, T6.y, T6.W, { bagel: 0.55, glow: 0.6 }); B.smoke(g, T6.x + 1.1 * p6.r, T6.y - T6.W * 0.62, p6.r / 110, t, 0.6);
+      (g, tl, v, t) => { B.toaster(g, T6.x + 0.9 * p6.r, T6.y, T6.W, { bagel: 0.55, glow: 0.6 }); B.smoke(g, T6.x + 0.9 * p6.r, T6.y - T6.W * 0.62, p6.r / 110, t, 0.6);
         const h = X.jointAt(p6, 'fork247', t - c5, o6, 'CF'); B.fork(g, h[0], h[1] + 0.2 * p6.r, h[0] - 0.15 * p6.r, h[1] - 1.5 * p6.r, 0.16 * p6.r); }] });
   X.key(c5, c6, 'fork', (t) => { const h = X.jointAt(p6, 'fork247', t - c5, o6, 'CF'); return [h[0] - 0.4 * p6.r, h[1] - 1.6 * p6.r, h[0] + 0.4 * p6.r, h[1] + 0.4 * p6.r]; });
   // ---------- V7 "He digs into the slot,": the counter close (kitchen2_d): his hand + the fork dig into the toaster slot (insert) ----------
@@ -157,7 +157,7 @@ export default function spec() {
   const YW = 'yard_w_dusk', o15 = { ex: 'curious' }, p15 = standOn(X, YW, 'lawn', 'dad', 'carry247', o15, 1), z15 = max(0.7, X.headZ(p15, 200));
   X.shot(YW, tGag, c15, { label: '15 back home: dad carries the toaster out (yard)', cam: X.KC(tGag, [[tGag, p15.hx, p15.hy + 2.6 * p15.r, z15 * 0.97], [c15, p15.hx, p15.hy + 2.6 * p15.r, z15 * 1.03]]),
     people: [X.who('dad', p15, [[tGag, 'carry247', o15]])], fore: [(g, tl, v, t) => { const a = X.jointAt(p15, 'carry247', t - tGag, o15, 'CF'), b = X.jointAt(p15, 'carry247', t - tGag, o15, 'CB'), W = 2.2 * p15.r;
-      B.toaster(g, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 0.35 * W, W, { bagel: 0.55 }); fists(g, [a, b], p15.r, CAST.dad.skin); }] });
+      B.toaster(g, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 0.35 * W, W, { bagel: 0.55 }); }] });
   X.key(tGag, c15, 'toaster', (t) => { const a = X.jointAt(p15, 'carry247', t - tGag, o15, 'CF'), b = X.jointAt(p15, 'carry247', t - tGag, o15, 'CB'), W = 2.2 * p15.r, x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2 + 0.35 * W; return [x - W / 2, y - W * 0.62, x + W / 2, y]; });
   // ---------- V16 [board] "unplugs the toaster,": dad's hand pulls the plug out of the patio outlet ----------
   X.whip(c15, { zoom: 0.16 });
