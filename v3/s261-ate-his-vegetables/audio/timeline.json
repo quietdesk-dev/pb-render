@@ -1,0 +1,607 @@
+{
+ "s261_001": {
+  "start": 0.0,
+  "end": 3.755,
+  "onsets": [],
+  "text": "This guy ate his vegetables and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.551,
+    0.726
+   ],
+   [
+    "his",
+    0.776,
+    0.901
+   ],
+   [
+    "vegetables",
+    0.976,
+    1.601
+   ],
+   [
+    "and",
+    1.651,
+    1.726
+   ],
+   [
+    "almost",
+    1.776,
+    2.13
+   ],
+   [
+    "died.",
+    2.226,
+    2.6
+   ],
+   [
+    "Here's",
+    2.951,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s261_002": {
+  "start": 3.755,
+  "end": 7.265,
+  "onsets": [],
+  "text": "At a diner, he skips the burger and orders a salad to be healthy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.051,
+    4.101
+   ],
+   [
+    "a",
+    4.101,
+    4.251
+   ],
+   [
+    "diner,",
+    4.251,
+    4.651
+   ],
+   [
+    "he",
+    4.726,
+    4.801
+   ],
+   [
+    "skips",
+    4.876,
+    5.151
+   ],
+   [
+    "the",
+    5.201,
+    5.251
+   ],
+   [
+    "burger",
+    5.301,
+    5.651
+   ],
+   [
+    "and",
+    5.701,
+    5.776
+   ],
+   [
+    "orders",
+    5.826,
+    6.076
+   ],
+   [
+    "a",
+    6.076,
+    6.276
+   ],
+   [
+    "salad",
+    6.276,
+    6.601
+   ],
+   [
+    "to",
+    6.651,
+    6.676
+   ],
+   [
+    "be",
+    6.726,
+    6.826
+   ],
+   [
+    "healthy.",
+    6.876,
+    7.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s261_003": {
+  "start": 7.265,
+  "end": 10.755,
+  "onsets": [],
+  "text": "But the lettuce carries germs from dirty farm water.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    7.676,
+    7.776
+   ],
+   [
+    "the",
+    7.801,
+    7.851
+   ],
+   [
+    "lettuce",
+    7.901,
+    8.176
+   ],
+   [
+    "carries",
+    8.226,
+    8.576
+   ],
+   [
+    "germs",
+    8.651,
+    9.101
+   ],
+   [
+    "from",
+    9.151,
+    9.301
+   ],
+   [
+    "dirty",
+    9.376,
+    9.626
+   ],
+   [
+    "farm",
+    9.701,
+    10.026
+   ],
+   [
+    "water.",
+    10.076,
+    10.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s261_004": {
+  "start": 10.755,
+  "end": 14.455,
+  "onsets": [],
+  "text": "Days later, cramps double him over, and he can't leave the bathroom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Days",
+    10.801,
+    11.051
+   ],
+   [
+    "later,",
+    11.101,
+    11.45
+   ],
+   [
+    "cramps",
+    11.551,
+    11.89
+   ],
+   [
+    "double",
+    11.951,
+    12.176
+   ],
+   [
+    "him",
+    12.201,
+    12.301
+   ],
+   [
+    "over,",
+    12.326,
+    12.601
+   ],
+   [
+    "and",
+    12.651,
+    12.726
+   ],
+   [
+    "he",
+    12.751,
+    12.826
+   ],
+   [
+    "can't",
+    12.876,
+    13.126
+   ],
+   [
+    "leave",
+    13.176,
+    13.376
+   ],
+   [
+    "the",
+    13.401,
+    13.451
+   ],
+   [
+    "bathroom.",
+    13.501,
+    13.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s261_005": {
+  "start": 14.455,
+  "end": 18.155,
+  "onsets": [],
+  "text": "Inside his gut, the germs make a poison that leaks into his blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    14.739,
+    15.089
+   ],
+   [
+    "his",
+    15.114,
+    15.239
+   ],
+   [
+    "gut,",
+    15.314,
+    15.5
+   ],
+   [
+    "the",
+    15.614,
+    15.664
+   ],
+   [
+    "germs",
+    15.714,
+    16.114
+   ],
+   [
+    "make",
+    16.164,
+    16.314
+   ],
+   [
+    "a",
+    16.339,
+    16.364
+   ],
+   [
+    "poison",
+    16.439,
+    16.889
+   ],
+   [
+    "that",
+    16.939,
+    17.089
+   ],
+   [
+    "leaks",
+    17.139,
+    17.389
+   ],
+   [
+    "into",
+    17.414,
+    17.564
+   ],
+   [
+    "his",
+    17.589,
+    17.714
+   ],
+   [
+    "blood.",
+    17.789,
+    18.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s261_006": {
+  "start": 18.155,
+  "end": 21.295,
+  "onsets": [],
+  "text": "The poison wrecks his kidneys, and he barely pees at all.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.564,
+    18.614
+   ],
+   [
+    "poison",
+    18.689,
+    19.139
+   ],
+   [
+    "wrecks",
+    19.189,
+    19.389
+   ],
+   [
+    "his",
+    19.414,
+    19.53
+   ],
+   [
+    "kidneys,",
+    19.589,
+    20.014
+   ],
+   [
+    "and",
+    20.064,
+    20.139
+   ],
+   [
+    "he",
+    20.164,
+    20.239
+   ],
+   [
+    "barely",
+    20.289,
+    20.589
+   ],
+   [
+    "pees",
+    20.664,
+    20.889
+   ],
+   [
+    "at",
+    20.939,
+    20.989
+   ],
+   [
+    "all.",
+    21.039,
+    21.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s261_007": {
+  "start": 21.295,
+  "end": 25.175,
+  "onsets": [],
+  "text": "In the hospital, a machine cleans his blood while his kidneys heal.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    21.689,
+    21.789
+   ],
+   [
+    "the",
+    21.789,
+    21.839
+   ],
+   [
+    "hospital,",
+    21.889,
+    22.43
+   ],
+   [
+    "a",
+    22.464,
+    22.639
+   ],
+   [
+    "machine",
+    22.639,
+    23.064
+   ],
+   [
+    "cleans",
+    23.139,
+    23.439
+   ],
+   [
+    "his",
+    23.464,
+    23.589
+   ],
+   [
+    "blood",
+    23.664,
+    23.939
+   ],
+   [
+    "while",
+    23.964,
+    24.089
+   ],
+   [
+    "his",
+    24.114,
+    24.23
+   ],
+   [
+    "kidneys",
+    24.289,
+    24.689
+   ],
+   [
+    "heal.",
+    24.739,
+    25.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s261_008": {
+  "start": 25.175,
+  "end": 30.343,
+  "onsets": [],
+  "text": "Back home, his friend, the one who ate the bacon cheeseburger, drops off a get-well salad.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    25.589,
+    25.814
+   ],
+   [
+    "home,",
+    25.864,
+    26.26
+   ],
+   [
+    "his",
+    26.389,
+    26.514
+   ],
+   [
+    "friend,",
+    26.589,
+    26.914
+   ],
+   [
+    "the",
+    26.964,
+    27.014
+   ],
+   [
+    "one",
+    27.064,
+    27.189
+   ],
+   [
+    "who",
+    27.214,
+    27.339
+   ],
+   [
+    "ate",
+    27.389,
+    27.53
+   ],
+   [
+    "the",
+    27.614,
+    27.664
+   ],
+   [
+    "bacon",
+    27.714,
+    28.039
+   ],
+   [
+    "cheeseburger,",
+    28.089,
+    28.739
+   ],
+   [
+    "drops",
+    28.839,
+    29.164
+   ],
+   [
+    "off",
+    29.214,
+    29.364
+   ],
+   [
+    "a",
+    29.389,
+    29.414
+   ],
+   [
+    "get-well",
+    29.464,
+    29.839
+   ],
+   [
+    "salad.",
+    29.914,
+    30.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
