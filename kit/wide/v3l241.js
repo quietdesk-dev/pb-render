@@ -53,7 +53,7 @@ export default function spec() {
   const starsF = (p, act, o, t0, hit) => (g, tl, v, t) => { const k = t > hit ? (1 - ss((t - hit - 1.0) / 0.6)) * ss((t - hit) / 0.12) : 0; const H = X.jointAt(p, act, t - t0, o, 'Hd'); BX.headStars(g, H[0], H[1], p.rh, t, k); };
   // ---------- V1 frame 0: rising from the base cabinet straight into the open door; BONK on 'bumped', stars, he rubs his head and grins (kitchen_a) ----------
   const O1 = { dips: [[0, 1.5], [0.72, 0]], hit: tBump + 0.3, rub: tBump + 0.55, grin: tFine + 0.3 - 0 };
-  const T1 = -0.3; O1.hit = tBump - T1; O1.rub = tBump - T1 + 0.5; O1.grin = tFine - T1 + 0.15; O1.dips = [[0, 1.6], [tBump - T1, 0]];
+  const T1 = -0.25; O1.hit = tBump - T1; O1.rub = tBump - T1 + 0.5; O1.grin = tFine - T1 + 0.15; O1.dips = [[0, 1.0], [tBump - T1, 0]];
   X.shot(KA, 0, tAlmost, { label: '1 he stands up into the open cabinet door (bonk), rubs his head, grins', cam: X.KC(0, [[0, pA.hx + 0.2 * pA.r, pA.hy - 150 / zA, zA * 0.97], [tAlmost, pA.hx + 0.2 * pA.r, pA.hy - 160 / zA, zA * 1.06]]),
     people: [X.who('me', pA, [[T1, 'bonk241', O1]], { clipBelow: clipA })], fore: [door, starsF(pA, 'bonk241', O1, T1, tBump)] });
   // ---------- V2 almost died: flash-forward to the ER bed, the monitor alarm flashing (er2_a) ----------
@@ -77,7 +77,7 @@ export default function spec() {
   // ---------- V6 then laughs it off: at the fridge, laughing, waving it off, rubbing his head; push in on 'Under his skull' (kitchen_e) ----------
   const KE = 'kitchen_b', qK = seated(KE, 'seatHip', 'hero', 'laugh241', { fadeAt: tUnder - tThen3 + 0.4 }, 1), pK = qK.p, zK = X.headZ(pK, 420), LO6 = qK.o;
   X.whip(tThen3, { dx: 150 });
-  X.shot(KE, tThen3, tSkull, { label: '6 he laughs it off (at the table)', cam: X.KC(tThen3, [[tThen3, pK.hx + 0.2 * pK.r, pK.hy + 1.3 * pK.r, zK * 0.96], [tUnder, pK.hx + 0.2 * pK.r, pK.hy + 1.25 * pK.r, zK * 1.0], [tSkull, pK.hx, pK.hy + 0.4 * pK.r, zK * 1.25]]),
+  X.shot(KE, tThen3, tSkull, { label: '6 he laughs it off (at the table)', cam: X.KC(tThen3, [[tThen3, pK.hx + 0.2 * pK.r, pK.hy + 0.7 * pK.r, zK * 0.96], [tUnder, pK.hx + 0.2 * pK.r, pK.hy + 0.65 * pK.r, zK * 1.0], [tSkull, pK.hx, pK.hy + 0.4 * pK.r, zK * 1.25]]),
     people: [X.who('me', pK, [[tThen3 - 0.3, 'laugh241', LO6]])], fore: [layer(KE, 'mid')] });
   // ---------- V7 [board] under his skull: the artery tears, blood pools ----------
   X.whip(tSkull, { zoom: 0.18 });
@@ -134,7 +134,7 @@ export default function spec() {
   // (kitchen_w wide: every cabinet padded; he sits at the table, bandaged, and points at them, proud; the table hides his legs)
   const KW = 'kitchen_w', qG = seated(KW, 'seatHip', 'hero', 'proud241', {}, -1), pG = qG.p, cwD = X.proj(KW, [FX, 1.62, FZ]), zG = X.headZ(pG, 230), cxG = pG.hx - 0.42 * 1080 / zG + 1.6 * pG.r;
   X.shot(KW, tGag, tPool, { label: '17 gag: a pool noodle on every cabinet (wide)', so: { noodles: 1 }, cam: X.KC(tGag, [[tGag, cxG, pG.hy - 1.0 * pG.r, zG * 0.95], [tPool, cxG + 0.3 * pG.r, pG.hy - 1.1 * pG.r, zG * 1.03]]),
-    people: [{ ...X.who('me', pG, [[tGag - 0.3, 'proud241', qG.o]]), front: true }], fore: [layer(KW, 'mid')] });
+    people: [{ ...X.who('me', pG, [[tGag - 0.3, 'proud241', qG.o]], { clipBelow: pt(KW, 'table')[1] - 6 }), front: true }], fore: [layer(KW, 'mid')] });
   X.tops(tGag, tPool, [(g, tl, v, t) => { const H = HD(pG, 'proud241', qG.o, tGag - 0.3)(t); BX.bandage(g, H[0], H[1], pG.rh, -0.95); }]);
   // ---------- V18 a pool noodle taped on it: the same door corner, now padded; the tape slaps on on 'taped' (kitchen_a insert, nobody) ----------
   const NQ = [X.proj(KA, [FX, 1.62, FZ]), X.proj(KA, [FX, 2.22, FZ]), X.proj(KA, [HX, 1.62, ZW]), X.proj(KA, [FX + 0.02, 1.62, FZ])];
