@@ -62,7 +62,7 @@ export function labelBoard(g, u, o = {}) {
     g.fillStyle = SKIN_L; g.beginPath(); g.ellipse(hx, hy + 60, 52, 96, s * 0.2, 0, 7); g.fill(); g.strokeStyle = SKIN_D; g.lineWidth = 5; g.stroke();
     for (let f = 0; f < 3; f++) { g.fillStyle = SKIN_L; g.beginPath(); g.ellipse(hx - s * 34, hy + 10 + f * 42, 30, 16, 0, 0, 7); g.fill(); g.stroke(); } }
   // the magnifier slides over the label
-  const mx = lerp(260, 560, ss((u - 0.3) / 0.6)) + 30 * sin(u * 3), my = lerp(820, 1250, ss((u - 0.3) / 0.6));
+  const mx = lerp(300, 600, ss((u - 0.2) / 0.7)) + 30 * sin(u * 3), my = lerp(760, 940, ss((u - 0.2) / 0.7));
   g.strokeStyle = '#3A2A1E'; g.lineWidth = 34; g.lineCap = 'round'; g.beginPath(); g.moveTo(mx + 120, my + 120); g.lineTo(mx + 260, my + 260); g.stroke();
   g.fillStyle = 'rgba(200,235,255,0.28)'; g.beginPath(); g.arc(mx, my, 150, 0, 7); g.fill(); g.strokeStyle = '#D8D2C2'; g.lineWidth = 20; g.stroke();
   g.fillStyle = 'rgba(255,255,255,0.55)'; g.beginPath(); g.ellipse(mx - 60, my - 60, 40, 18, -0.7, 0, 7); g.fill();
@@ -114,13 +114,16 @@ export function penBoard(g, u, o = {}) {
   const at = o.at ?? 0.2, push = ss((u - at + 0.15) / 0.15), click = cl((u - at) / 0.5), hold = u > at;
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#4AC0F0'], [1, '#2A6AD8']]); g.fillRect(0, 0, 1080, 1920);
   g.fillStyle = 'rgba(255,255,255,0.15)'; for (let i = 0; i < 5; i++) { rr(g, -100 + i * 260, 160, 160, 1600, 80); g.fill(); }   // the porch posts, soft
-  // her thigh (jeans) across the frame, seen from the side, the knee to the right
-  const shake = hold ? 4 * sin(u * 40) * (1 - click) : 0;
-  g.fillStyle = '#5A4A7A'; g.beginPath(); g.moveTo(-40, 1100); g.quadraticCurveTo(540, 1020 + shake, 1120, 1080); g.lineTo(1120, 1700); g.quadraticCurveTo(540, 1760, -40, 1680); g.closePath(); g.fill();
-  g.strokeStyle = '#3E3258'; g.lineWidth = 8; g.beginPath(); g.moveTo(-40, 1390); g.quadraticCurveTo(540, 1360, 1120, 1390); g.stroke();
-  g.fillStyle = 'rgba(255,255,255,0.12)'; g.beginPath(); g.ellipse(560, 1150, 420, 40, 0, 0, 7); g.fill();
+  // her leg, seated on the porch step, seen from the side: the thigh from the left edge (hip) to the knee, the shin down to a white sneaker
+  const shake = hold ? 4 * sin(u * 40) * (1 - click) : 0, J = '#5A4A7A', JD = '#463862';
+  g.fillStyle = '#E8DCC8'; g.fillRect(0, 1500, 1080, 420); g.fillStyle = '#CFC0A8'; g.fillRect(0, 1500, 1080, 26);   // the step
+  g.fillStyle = J; g.beginPath(); g.moveTo(-40, 1000 + shake); g.lineTo(760, 990 + shake); g.quadraticCurveTo(900, 1000, 900, 1120); g.lineTo(880, 1640); g.lineTo(700, 1640); g.lineTo(690, 1230); g.lineTo(-40, 1250); g.closePath(); g.fill();
+  g.fillStyle = JD; g.beginPath(); g.ellipse(820, 1090, 95, 110, 0, 0, 7); g.fill(); g.fillStyle = J; g.beginPath(); g.ellipse(810, 1090, 85, 100, 0, 0, 7); g.fill();   // the knee
+  g.strokeStyle = JD; g.lineWidth = 8; g.beginPath(); g.moveTo(-40, 1125); g.lineTo(700, 1115); g.stroke(); g.beginPath(); g.moveTo(790, 1250); g.lineTo(790, 1630); g.stroke();
+  g.fillStyle = '#FFFFFF'; rr(g, 660, 1600, 330, 110, 50); g.fill(); g.fillStyle = '#E8473B'; g.fillRect(670, 1680, 310, 24); g.fillStyle = '#D8D8E0'; g.fillRect(690, 1615, 120, 18);   // the sneaker
+  g.fillStyle = 'rgba(255,255,255,0.14)'; g.beginPath(); g.ellipse(380, 1030, 360, 28, 0, 0, 7); g.fill();
   // the auto-injector in her fist, coming down onto the outer thigh
-  const px = 540, py = lerp(560, 960, push) + shake;
+  const px = 420, py = lerp(580, 1000, push) + shake;
   g.save(); g.translate(px, py); g.fillStyle = '#F2A23A'; rr(g, -48, -420, 96, 380, 30); g.fill(); g.fillStyle = '#2F7FD8'; rr(g, -48, -470, 96, 70, 24); g.fill();
   g.fillStyle = '#FFFFFF'; rr(g, -30, -330, 60, 180, 14); g.fill(); g.fillStyle = hold ? '#E8473B' : '#9AA0AA'; rr(g, -20, -240, 40, 60 + 40 * click, 10); g.fill();
   g.fillStyle = '#E86A2A'; rr(g, -40, -50, 80, 60, 14); g.fill();
@@ -129,6 +132,6 @@ export function penBoard(g, u, o = {}) {
   g.fillStyle = SKIN; rr(g, -92, -600, 184, 230, 70); g.fill(); g.strokeStyle = SKIN_D; g.lineWidth = 6; g.stroke();
   for (let f = 0; f < 4; f++) { g.fillStyle = SKIN_L; rr(g, 40, -590 + f * 52, 74, 50, 24); g.fill(); g.stroke(); }
   g.restore();
-  if (hold) for (let i = 0; i < 3; i++) { const r = 60 + 380 * fr(click + i / 3); g.strokeStyle = `rgba(255,255,255,${0.8 * (1 - fr(click + i / 3))})`; g.lineWidth = 14; g.beginPath(); g.ellipse(px, 1000, r, 0.35 * r, 0, 0, 7); g.stroke(); }
+  if (hold) for (let i = 0; i < 3; i++) { const r = 60 + 380 * fr(click + i / 3); g.strokeStyle = `rgba(255,255,255,${0.8 * (1 - fr(click + i / 3))})`; g.lineWidth = 14; g.beginPath(); g.ellipse(px, 1010, r, 0.35 * r, 0, 0, 7); g.stroke(); }
   if (hold) { const a = ss((u - at) / 0.2); g.globalAlpha = a; g.fillStyle = '#FFFFFF'; rr(g, 250, 1790 - 40, 580, 110, 55); g.fill(); g.fillStyle = '#E8473B'; fitText(g, 'CLICK', 540, 1795, 420, 80, { col: '#E8473B' }); g.globalAlpha = 1; }
   vig(g, 0.3); grain(g, u); }
