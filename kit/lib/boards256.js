@@ -48,15 +48,15 @@ export function lungBoard(g, u, o = {}) { const sa = o.spotsAt ?? 1.5; bg(g, '#2
   g.save(); g.beginPath(); g.roundRect(110, 270, 860, 1200, 14); g.clip(); g.fillStyle = '#0B1630'; g.fillRect(110, 270, 860, 1200);
   const line = (w, c, a) => { g.strokeStyle = c; g.lineWidth = w; g.globalAlpha = a; }; g.lineCap = 'round';
   // both lungs (soft grey shapes), the spine + ribs, the heart shadow
-  for (const s of [-1, 1]) { g.globalAlpha = 0.55; g.fillStyle = '#5E7398'; g.beginPath(); g.moveTo(540 + s * 50, 420); g.bezierCurveTo(540 + s * 330, 400, 540 + s * 380, 900, 540 + s * 330, 1300); g.bezierCurveTo(540 + s * 220, 1340, 540 + s * 90, 1300, 540 + s * 60, 1200); g.closePath(); g.fill(); }
+  const brz = 1 + 0.04 * sin(u * 5); g.translate(540, 860); g.scale(brz, brz); g.translate(-540, -860); for (const s of [-1, 1]) { g.globalAlpha = 0.55; g.fillStyle = '#5E7398'; g.beginPath(); g.moveTo(540 + s * 50, 420); g.bezierCurveTo(540 + s * 330, 400, 540 + s * 380, 900, 540 + s * 330, 1300); g.bezierCurveTo(540 + s * 220, 1340, 540 + s * 90, 1300, 540 + s * 60, 1200); g.closePath(); g.fill(); }
   g.globalAlpha = 0.5; g.fillStyle = '#C9D6EE'; g.beginPath(); g.ellipse(590, 1080, 120, 150, -0.3, 0, 7); g.fill();
   line(34, '#DCEBFF', 0.8); g.beginPath(); g.moveTo(540, 300); g.lineTo(540, 1460); g.stroke();
   for (let i = 0; i < 8; i++) { const y = 440 + i * 112, wd = 260 + 22 * min(i, 4); line(18, '#DCEBFF', 0.7); g.beginPath(); g.ellipse(540, y, wd, 100, 0, PI * 0.1, PI * 0.9); g.stroke(); }
   // the spots: white cloudy patches bloom in both lungs on spotsAt
   const ks = ss((u - sa) / 0.5); if (ks > 0) { const SP = [[-200, 620, 70], [-250, 900, 90], [-170, 1150, 60], [210, 700, 80], [240, 980, 70], [180, 1180, 60]];
-    SP.forEach(([dx, y, r], i) => { const k = ss((u - sa - 0.08 * i) / 0.4); g.globalAlpha = 0.85 * k; const G = g.createRadialGradient(540 + dx, y, 4, 540 + dx, y, r * (0.6 + 0.5 * k)); G.addColorStop(0, 'rgba(255,255,255,1)'); G.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = G; g.beginPath(); g.arc(540 + dx, y, r * (0.6 + 0.5 * k), 0, 7); g.fill(); }); }
+    SP.forEach(([dx, y, r], i) => { const k = ss((u - sa - 0.08 * i) / 0.4) * (0.85 + 0.15 * sin(u * 7 + i)); g.globalAlpha = 0.85 * k; const G = g.createRadialGradient(540 + dx, y, 4, 540 + dx, y, r * (0.6 + 0.5 * k)); G.addColorStop(0, 'rgba(255,255,255,1)'); G.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = G; g.beginPath(); g.arc(540 + dx, y, r * (0.6 + 0.5 * k), 0, 7); g.fill(); }); }
   // the scan bar
-  const Y = lerp(280, 1460, ss(cl(u / 1.4))); g.globalAlpha = 0.9; g.fillStyle = '#7FE3FF'; g.fillRect(110, Y - 6, 860, 12); g.globalAlpha = 0.22; g.fillRect(110, Y - 46, 860, 40); g.restore();
+  const Y = lerp(280, 1460, fr(u / 1.2)); g.globalAlpha = 0.9; g.fillStyle = '#7FE3FF'; g.fillRect(110, Y - 6, 860, 12); g.globalAlpha = 0.22; g.fillRect(110, Y - 46, 860, 40); g.restore();
   // red rings on both lungs after the spots
   const kr = ss((u - sa - 0.4) / 0.25); if (kr > 0) for (const s of [-1, 1]) { g.save(); g.globalAlpha = kr; g.strokeStyle = INK; g.lineWidth = 22; const R = 190 + 10 * sin(u * 10 + s); g.beginPath(); g.ellipse(540 + s * 215, 900, R * 0.8, R * 1.35, 0, 0, 7); g.stroke(); g.strokeStyle = '#FF3B3B'; g.lineWidth = 13; g.stroke(); g.restore(); }
   // the desk edge + a mouse, the room's blue glow
