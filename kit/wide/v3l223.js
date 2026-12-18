@@ -59,10 +59,10 @@ export default function spec() {
   X.key(0, tLand, 'fluke', () => [flk[0] - 145 * flkS, flk[1] - 60 * flkS, flk[0] + 145 * flkS, flk[1] + 100 * flkS]);
   // ---------- V2 and a whale landed on the boat (boat_a, outside the starboard rail): the whale comes down on the deck behind him, he recoils ----------
   const BA = 'boat_a', clipA = pt(BA, 'bulwark')[1] - 4, p2 = standOn(X, BA, 'rail', 'hero', 'awe223', { at: 0.25, phone: 1 }, -1), z2 = X.headZ(p2, 330);
-  const c2 = camIn(BA, p2.hx - 1.1 * p2.r, p2.hy + 1.6 * p2.r, z2), dk2 = scr(c2, 220, 820), L2 = 1000 / c2[2], land = (t) => ss((t - tLand - 0.05) / 0.75);
+  const c2 = camIn(BA, p2.hx - 0.6 * p2.r, p2.hy + 1.6 * p2.r, z2), dk2 = scr(c2, 220, 820), L2 = 1000 / c2[2], land = (t) => ss((t - tLand - 0.05) / 0.75);
   X.whip(tLand, { dx: 150 });
   X.shake(tLand + 0.8, 20, 0.45);
-  X.shot(BA, tLand, tHere, { label: '2 a whale lands on the boat (behind him)', cam: KCin(BA, tLand, [[tLand, c2[0], c2[1], c2[2] * 0.98], [tHere, c2[0], c2[1], c2[2] * 1.03]]),
+  X.shot(BA, tLand, tHere, { label: '2 a whale lands on the boat (behind him)', cam: KCin(BA, tLand, [[tLand, c2[0], c2[1], c2[2] * 0.98], [tHere, c2[0], c2[1], c2[2] * 1.0]]),
     people: [{ ...X.who('me', p2, [[tLand, 'awe223', { at: 0.25, phone: 1 }]], { clipBelow: clipA }), yaw: 0.6 }],
     fore: [(g, tl, v, t) => { const k = land(t); B.humpback(g, lerp(dk2[0] + 0.25 * L2, dk2[0], k), lerp(dk2[1] - 0.9 * L2, dk2[1], k), L2, lerp(2.3, 1.98, k), { u: t, wet: 1, pec: 0.1 }); B.splash(g, dk2[0] - 0.1 * L2, dk2[1] + 0.35 * L2, 1.2 / c2[2], (t - tLand - 0.75) / 0.9); }] });
   // ---------- V3 Here's what happened. On a small tour boat (sea_w, the drone wide): the little boat on the open ocean, a spout far off ----------
@@ -93,10 +93,10 @@ export default function spec() {
   X.shot(SW, tThen, tRight, { label: '6 the whale leaps out of the water', cam: KCin(SW, tThen, [[tThen, c6[0], c6[1], c6[2]], [tRight, c6[0], c6[1] - 20, c6[2] * 1.04]]),
     fore: [(g, tl, v, t) => { const k = leap(t); if (k > 0) B.humpback(g, sea6[0], lerp(sea6[1] + 0.3 * WL, sea6[1] - 0.4 * WL, k), WL, -PI / 2 + 0.3, { u: t, wet: 1, pec: 0.5 * sin(t * 3) }); B.splash(g, sea6[0], sea6[1], bLen / 300, (t - tLeaps) / 1.0); }] });
   // ---------- V7 right beside them (boat_a): the whale rises right beside the rail (foreground left), he leans back in shock ----------
-  const p7 = standOn(X, BA, 'rail', 'hero', 'awe223', { at: 0.1, phone: 1 }, -1), z7 = X.headZ(p7, 360), c7 = camIn(BA, p7.hx - 0.9 * p7.r, p7.hy + 1.5 * p7.r, z7), wh7 = scr(c7, 200, 760), L7 = 1700 / c7[2];
+  const p7 = standOn(X, BA, 'rail', 'hero', 'awe223', { at: 0.1, phone: 1 }, -1), z7 = X.headZ(p7, 360), c7 = camIn(BA, p7.hx - 0.5 * p7.r, p7.hy + 1.5 * p7.r, z7), wh7 = scr(c7, 200, 760), L7 = 1700 / c7[2];
   X.whip(tRight, { dx: 150 });
   X.shake(tRight + 0.1, 10, 0.3);
-  X.shot(BA, tRight, tAs, { label: '7 right beside them: the whale rises at the rail', cam: KCin(BA, tRight, [[tRight, c7[0], c7[1], c7[2] * 0.97], [tAs, c7[0], c7[1], c7[2] * 1.03]]),
+  X.shot(BA, tRight, tAs, { label: '7 right beside them: the whale rises at the rail', cam: KCin(BA, tRight, [[tRight, c7[0], c7[1], c7[2] * 0.97], [tAs, c7[0], c7[1], c7[2] * 1.0]]),
     people: [{ ...X.who('me', p7, [[tRight, 'awe223', { at: 0.1, phone: 1 }]], { clipBelow: clipA }), yaw: 0.6 }],
     fore: [(g, tl, v, t) => { const u = t - tRight; B.humpback(g, wh7[0], wh7[1] + lerp(0.25, 0, ss(u / 0.9)) * L7, L7, PI / 2 + 0.1, { u: t, wet: 1, pec: 0.1, flip: 1 }); }] });
   // ---------- V8 [board] it weighs about as much as three school buses (the pier scale) ----------
