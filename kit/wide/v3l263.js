@@ -74,8 +74,8 @@ ACTIONS.hold263 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
 ACTIONS.scared263 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { exAt: [[0, 'pain']] }); P.ex = (t % 0.9) < 0.5 ? 'pain' : 'tired'; P.mouth = 0.2 + 0.1 * sin(t * 9); P.head += 0.12 * sin(t * 3.1); P.lean += 0.04 * sin(t * 2); return P; };
 // surg263: a surgeon, standing, both gloved hands up at chest height in front (scrubbed in), a nod
 ACTIONS.surg263 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.d || 0)) / 0.35);
-  P.head += 0.05 * sin(t * 2.4 + (o.d || 0) * 5) + 0.05; P.lean += 0.02 * sin(t * 1.9);
-  reach(P, 'F', [S[0] + 30, S[1] + lerp(58, 14, k)], lerp(0.3, -1.2, k)); P.hF = 'open'; reach(P, 'B', [S[0] + 18, S[1] + lerp(60, 18, k)], lerp(0.3, -1.2, k)); P.hB = 'open';
+  
+  reach(P, 'F', [S[0] + 30 + 3 * sin(t * 5), S[1] + lerp(58, 14, k) + 3 * sin(t * 4)], lerp(0.3, -1.2, k)); P.hF = 'open'; reach(P, 'B', [S[0] + 18 - 3 * sin(t * 5), S[1] + lerp(60, 18, k) + 3 * sin(t * 4.5)], lerp(0.3, -1.2, k)); P.hB = 'open';
   P.ex = 'determined'; P.mouth = 0.05; return P; };
 // home263: on the couch, a bandage on his forehead, hands on his lap, a sheepish look at his sister
 ACTIONS.home263 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P);
@@ -199,7 +199,7 @@ export default function spec() {
   X.whip(c13, { dx: 150 });
   X.shot(EB, c13, tGag, { label: '15 surgeons that same night (caps, masks, hands up)', cam: X.KC(c13, [[c13, cx15, cy15, z15 * 0.97], [tGag, cx15, cy15 - 6, z15 * 1.04]]),
     people: [{ ...X.who('surgA', s1, [[c13, 'surg263', oS1]], { clipBelow: s1.hy + 3.45 * s1.r }), yaw: 0.5 }, { ...X.who('surgB', s2, [[c13, 'surg263', oS2]], { clipBelow: s2.hy + 3.45 * s2.r }), yaw: 0.5 }], fore: [layer(EB, 'mid')] });
-  X.tops(c13, tGag, [(g, tl, v, t) => B.capMaskPx(g, X.jointAt(s1, 'surg263', t - c13, oS1, 'Hd'), s1.rh || s1.r, s1.f, '#3FA7A0', '#BFE6F2'), (g, tl, v, t) => B.capMaskPx(g, X.jointAt(s2, 'surg263', t - c13, oS2, 'Hd'), s2.rh || s2.r, s2.f, '#5A8AE0', '#BFE6F2')]);
+  X.tops(c13, tGag, [(g, tl, v, t) => B.capMaskPx(g, [s1.hx, s1.hy], s1.rh || s1.r, s1.f, '#3FA7A0', '#BFE6F2'), (g, tl, v, t) => B.capMaskPx(g, [s2.hx, s2.hy], s2.rh || s2.r, s2.f, '#5A8AE0', '#BFE6F2')]);
   // ---------- V16 THE GAG, HARD CUT (music stops) "Back home, his little sister" (living_a_day couch two-shot): a bandage on his forehead, his sister stares at it ----------
   const LA = 'living_a_day', oH = {}, qH = seated(LA, 'couchHip', 'hero', 'home263', oH, 1), pH = qH.p, fS = pt(LA, 'couchHip2')[0] > pH.hx ? -1 : 1;
   const seatedK = (ang, key, who, act, o, f) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.2, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
