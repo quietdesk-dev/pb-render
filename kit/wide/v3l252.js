@@ -47,7 +47,7 @@ ACTIONS.sick252 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: 'tired', l
 // touch252 {at, tx, ty}: seated, the front index finger rises on 'touches' to the cheek just under the puff, then flinches
 ACTIONS.touch252 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), at = o.at ?? 0.3, up = ss((t - at) / 0.3), fl = t > at + 0.35 ? 0.5 + 0.5 * sin((t - at) * 14) : 0;
   P.head += 0.08 * sin(t * 3) - 0.04 * up; P.lean += 0.05 + 0.04 * sin(t * 2.3);
-  const S = shoulderOf(P), Hd = headOf(P), R = [S[0] + 26, S[1] + 62], T = [Hd[0] + (o.tx ?? 12), Hd[1] + (o.ty ?? 16) + 1.5 * fl];
+  const S = shoulderOf(P), Hd = headOf(P), R = [S[0] + 26, S[1] + 62], T = [Hd[0] + (o.tx ?? -7), Hd[1] + (o.ty ?? 8) + 1.2 * fl];
   reach(P, 'F', [lerp(R[0], T[0], up) + 14 * sin(PI * up), lerp(R[1], T[1], up)], lerp(1.1, 1.6, up)); P.hF = up > 0.5 ? 'point' : 'open';
   reach(P, 'B', [S[0] + 20, S[1] + 64], 0.3); P.ex = t > at + 0.3 ? 'scared' : 'worried'; P.mouth = t > at + 0.3 ? 0.4 : 0.1; P.shutEye = 0; P.noBead = 1; return P; };
 // ban252: the doctor on her stool wags an index finger out in front of her shoulder ("no"); her other hand holds the tissue box low at her side, pulling it back
@@ -158,8 +158,8 @@ export default function spec() {
   X.whip(c12, { dx: -150 });
   X.shot(BA, c12, c13, { label: '13 he touches it: it crackles', cam: X.KC(c12, [[c12, p13.hx + 0.3 * p13.r, p13.hy + 0.85 * p13.r, z13 * 0.97], [c13, p13.hx + 0.3 * p13.r, p13.hy + 0.8 * p13.r, z13 * 1.05]]),
     people: [{ ...X.who('me', p13, [[c12, 'touch252', q13.o]], { clipBelow: p13.hy + 3.6 * p13.r }), yaw: YW }], fore: [layer(BA, 'mid')] });
-  const CK = FPT(p13, 'touch252', q13.o, c12, YW, 7, 11);
-  X.tops(c12, c13, [puffAt(p13, 'touch252', q13.o, c12, YW, () => 1, () => false), (g, tl, v, t) => { const C = CK(t); B.crackle(g, C[0], C[1], 0.75 * p13.r, t, ss((t - w(7, 'crackles') + 0.05) / 0.15)); }]);
+  const CK = FPT(p13, 'touch252', q13.o, c12, YW, -13, 3);
+  X.tops(c12, c13, [puffAt(p13, 'touch252', q13.o, c12, YW, () => 1, () => false), (g, tl, v, t) => { const C = CK(t); B.crackle(g, C[0], C[1], 0.5 * p13.r, t, ss((t - w(7, 'crackles') + 0.05) / 0.15)); }]);
   // ---------- V14 [board] "like bubble wrap." ----------
   X.whip(c13, { zoom: 0.16 });
   const pops = [0.1, 0.38, 0.66, 0.94];

@@ -1,0 +1,567 @@
+{
+ "s238_001": {
+  "start": 0.0,
+  "end": 4.005,
+  "onsets": [],
+  "text": "This guy blasted music, and the ringing never stopped. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.226
+   ],
+   [
+    "guy",
+    0.301,
+    0.576
+   ],
+   [
+    "blasted",
+    0.651,
+    1.076
+   ],
+   [
+    "music,",
+    1.126,
+    1.501
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "the",
+    1.651,
+    1.701
+   ],
+   [
+    "ringing",
+    1.751,
+    2.051
+   ],
+   [
+    "never",
+    2.101,
+    2.326
+   ],
+   [
+    "stopped.",
+    2.401,
+    2.87
+   ],
+   [
+    "Here's",
+    3.226,
+    3.476
+   ],
+   [
+    "why.",
+    3.551,
+    3.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s238_002": {
+  "start": 4.005,
+  "end": 7.495,
+  "onsets": [],
+  "text": "On the walk to school, he turns his earbuds all the way up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    4.301,
+    4.401
+   ],
+   [
+    "the",
+    4.401,
+    4.451
+   ],
+   [
+    "walk",
+    4.501,
+    4.701
+   ],
+   [
+    "to",
+    4.751,
+    4.776
+   ],
+   [
+    "school,",
+    4.901,
+    5.301
+   ],
+   [
+    "he",
+    5.376,
+    5.451
+   ],
+   [
+    "turns",
+    5.501,
+    5.776
+   ],
+   [
+    "his",
+    5.801,
+    5.926
+   ],
+   [
+    "earbuds",
+    5.976,
+    6.376
+   ],
+   [
+    "all",
+    6.451,
+    6.651
+   ],
+   [
+    "the",
+    6.676,
+    6.726
+   ],
+   [
+    "way",
+    6.776,
+    6.951
+   ],
+   [
+    "up.",
+    7.001,
+    7.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s238_003": {
+  "start": 7.495,
+  "end": 9.675,
+  "onsets": [],
+  "text": "People at the crosswalk can hear every word.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "People",
+    7.551,
+    7.851
+   ],
+   [
+    "at",
+    7.876,
+    7.926
+   ],
+   [
+    "the",
+    7.951,
+    8.001
+   ],
+   [
+    "crosswalk",
+    8.051,
+    8.52
+   ],
+   [
+    "can",
+    8.626,
+    8.701
+   ],
+   [
+    "hear",
+    8.751,
+    8.93
+   ],
+   [
+    "every",
+    9.026,
+    9.276
+   ],
+   [
+    "word.",
+    9.351,
+    9.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s238_004": {
+  "start": 9.675,
+  "end": 12.785,
+  "onsets": [],
+  "text": "He keeps going through his homework, then in bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.026,
+    10.101
+   ],
+   [
+    "keeps",
+    10.151,
+    10.4
+   ],
+   [
+    "going",
+    10.451,
+    10.751
+   ],
+   [
+    "through",
+    10.801,
+    10.976
+   ],
+   [
+    "his",
+    11.001,
+    11.126
+   ],
+   [
+    "homework,",
+    11.176,
+    11.65
+   ],
+   [
+    "then",
+    11.701,
+    11.851
+   ],
+   [
+    "in",
+    11.901,
+    12.001
+   ],
+   [
+    "bed.",
+    12.051,
+    12.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s238_005": {
+  "start": 12.785,
+  "end": 17.365,
+  "onsets": [],
+  "text": "Inside his ear, tiny hairs that catch sound start bending and breaking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    13.075,
+    13.575
+   ],
+   [
+    "his",
+    13.6,
+    13.74
+   ],
+   [
+    "ear,",
+    13.825,
+    14.11
+   ],
+   [
+    "tiny",
+    14.225,
+    14.575
+   ],
+   [
+    "hairs",
+    14.65,
+    14.975
+   ],
+   [
+    "that",
+    15.025,
+    15.12
+   ],
+   [
+    "catch",
+    15.25,
+    15.525
+   ],
+   [
+    "sound",
+    15.6,
+    15.925
+   ],
+   [
+    "start",
+    15.975,
+    16.25
+   ],
+   [
+    "bending",
+    16.325,
+    16.675
+   ],
+   [
+    "and",
+    16.7,
+    16.775
+   ],
+   [
+    "breaking.",
+    16.825,
+    17.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s238_006": {
+  "start": 17.365,
+  "end": 20.925,
+  "onsets": [],
+  "text": "One morning, he wakes up to a high ringing that won't stop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    17.8,
+    17.975
+   ],
+   [
+    "morning,",
+    18.025,
+    18.4
+   ],
+   [
+    "he",
+    18.475,
+    18.55
+   ],
+   [
+    "wakes",
+    18.6,
+    18.8
+   ],
+   [
+    "up",
+    18.825,
+    18.975
+   ],
+   [
+    "to",
+    19.025,
+    19.1
+   ],
+   [
+    "a",
+    19.15,
+    19.2
+   ],
+   [
+    "high",
+    19.275,
+    19.575
+   ],
+   [
+    "ringing",
+    19.65,
+    19.975
+   ],
+   [
+    "that",
+    20.025,
+    20.15
+   ],
+   [
+    "won't",
+    20.2,
+    20.425
+   ],
+   [
+    "stop.",
+    20.5,
+    20.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s238_007": {
+  "start": 20.925,
+  "end": 23.525,
+  "onsets": [],
+  "text": "The doctor says those hairs never grow back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.225,
+    21.275
+   ],
+   [
+    "doctor",
+    21.325,
+    21.65
+   ],
+   [
+    "says",
+    21.725,
+    21.925
+   ],
+   [
+    "those",
+    21.975,
+    22.175
+   ],
+   [
+    "hairs",
+    22.225,
+    22.525
+   ],
+   [
+    "never",
+    22.575,
+    22.8
+   ],
+   [
+    "grow",
+    22.85,
+    23.075
+   ],
+   [
+    "back.",
+    23.125,
+    23.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s238_008": {
+  "start": 23.525,
+  "end": 28.17,
+  "onsets": [],
+  "text": "Now his little brother blasts music next door, and he's the one banging on the wall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    23.875,
+    24.15
+   ],
+   [
+    "his",
+    24.2,
+    24.325
+   ],
+   [
+    "little",
+    24.375,
+    24.525
+   ],
+   [
+    "brother",
+    24.575,
+    24.8
+   ],
+   [
+    "blasts",
+    24.85,
+    25.25
+   ],
+   [
+    "music",
+    25.3,
+    25.65
+   ],
+   [
+    "next",
+    25.7,
+    25.93
+   ],
+   [
+    "door,",
+    26.0,
+    26.3
+   ],
+   [
+    "and",
+    26.375,
+    26.45
+   ],
+   [
+    "he's",
+    26.5,
+    26.675
+   ],
+   [
+    "the",
+    26.725,
+    26.775
+   ],
+   [
+    "one",
+    26.825,
+    27.0
+   ],
+   [
+    "banging",
+    27.075,
+    27.425
+   ],
+   [
+    "on",
+    27.5,
+    27.6
+   ],
+   [
+    "the",
+    27.6,
+    27.675
+   ],
+   [
+    "wall.",
+    27.75,
+    28.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
