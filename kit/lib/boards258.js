@@ -230,3 +230,12 @@ export function winBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [[0
   g.fillStyle = '#2A1A6A'; g.fillRect(0, 1560, 1080, 360);
   for (let i = 0; i < 40; i++) { const x = (rnd(i) * 1080 + 60 * sin(u * 2 + i)) % 1080, y = (rnd(i + 50) * 1920 + u * (380 + 200 * rnd(i + 9))) % 1920; g.save(); g.translate(x, y); g.rotate(u * 6 + i); g.fillStyle = ['#FFE14A', '#FF5A8A', '#5AF0A0', '#FFFFFF'][i % 4]; g.fillRect(-10, -5, 20, 10); g.restore(); }
   vig(g, 0.3, 560, 1300); grain(g, u); }
+
+// the scope image on a screen rect (x0, y0, w, h in plate px): the cords from above, a red bleed on one (bleed 0..1)
+export function scopeScreen(g, x0, y0, w, h, t, bleed = 1) { g.save(); g.beginPath(); g.rect(x0, y0, w, h); g.clip(); g.fillStyle = '#0A0A14'; g.fillRect(x0, y0, w, h);
+  const R = 0.46 * min(w, h * 1.1), cx = x0 + w / 2, cy = y0 + h / 2; g.save(); g.beginPath(); g.ellipse(cx, cy, R * 1.05, R * 0.95, 0, 0, 7); g.clip();
+  const s = 2 * R / 1080 * 1.25; g.translate(cx, cy); g.scale(s, s); g.translate(-540, -1000); cords(g, 0.2 + 0.05 * sin(t * 3), 0, bleed, t); g.restore();
+  g.strokeStyle = '#3AE0F0'; g.lineWidth = max(2, 0.012 * w); g.beginPath(); g.ellipse(cx, cy, R * 1.05, R * 0.95, 0, 0, 7); g.stroke();
+  if (bleed > 0.3) { g.strokeStyle = `rgba(255,225,74,${0.6 + 0.4 * sin(t * 10)})`; g.lineWidth = max(3, 0.018 * w); g.beginPath(); g.arc(cx + 0.24 * R, cy + 0.02 * R, 0.3 * R * (1 + 0.08 * sin(t * 10)), 0, 7); g.stroke(); }
+  g.fillStyle = '#E8243A'; g.beginPath(); g.arc(x0 + 0.08 * w, y0 + 0.09 * h, 0.025 * w, 0, 7); g.fill();
+  g.restore(); }

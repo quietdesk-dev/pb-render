@@ -44,7 +44,7 @@ ACTIONS.leg257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 });
   reach(P, 'F', [K[0] + 6, K[1] - 22 - 5 * sin(t * 5)], 0.4); P.hF = 'open'; lowB(P, 22);
   P.ex = t > at ? 'scared' : 'worried'; P.mouth = 0.08 + 0.3 * k; return P; };
 // limp257 {tgt}: hobbling in, wincing, the front hand reaching for the chair back (o.tgt = rig coords)
-ACTIONS.limp257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), hb = max(0, sin(t * 6)); P.lean += 0.14 + 0.1 * hb; P.rx += 14 * t + 4 * sin(t * 6); P.ry += 5 * hb; P.head += 0.12 + 0.08 * hb;
+ACTIONS.limp257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), hb = max(0, sin(t * 6)); P.lean += 0.14 + 0.1 * hb; P.rx += 14 * t + 4 * sin(t * 6); P.head += 0.12 + 0.08 * hb;
   reach(P, 'F', o.tgt || [S[0] + 44, S[1] + 34], 0.6); P.hF = 'open'; reach(P, 'B', [S[0] + 14, S[1] + 54], 0.2); P.ex = 'pain'; P.mouth = 0.3 + 0.15 * hb; return P; };
 // fall257 {at}: standing, wobbling in pain; at 'at' the leg gives (people.js fall), eyes squeezed once down
 ACTIONS.fall257 = (t, o = {}) => { const at = o.at ?? 0; if (t < at) { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), sw = sin(t * 4); P.lean += 0.12 * sw; P.head += 0.14; P.rx += 3 * sw;
@@ -60,7 +60,7 @@ ACTIONS.hot257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }),
   P.head += 0.06 * sin(t * 2.5) - 0.04; P.lean += 0.03 * sin(t * 2); P.ex = 'tired'; P.mouth = 0.35 + 0.1 * sin(t * 6); P.mouthO = 1; return P; };
 // eat257 {bite}: a friend at the table, a burger in the front fist; on each bite time it comes up to the mouth, chewing after
 ACTIONS.eat257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), M = mouthOf(P); let k = 0; for (const b of o.bites || []) k = max(k, max(0, sin(PI * cl((t - b + 0.3) / 0.75))));
-  const Hd = headOf(P), lap = [S[0] + 36, S[1] + 44], atM = [Hd[0] + 15, Hd[1] + 21]; reach(P, 'F', [lerp(lap[0], atM[0], k), lerp(lap[1], atM[1], k)], 0.7); P.hF = 'fist'; lowB(P, 26);
+  const Hd = headOf(P), lap = [S[0] + 36, S[1] + 44], atM = [Hd[0] + 24, Hd[1] + 28]; reach(P, 'F', [lerp(lap[0], atM[0], k), lerp(lap[1], atM[1], k)], 0.7); P.hF = 'fist'; lowB(P, 26);
   P.head += 0.05 * sin(t * 2.4) - 0.06 * k; P.ex = 'happy'; P.mouth = k > 0.6 ? 0.45 : 0.12 + 0.12 * max(0, sin(t * 9)); return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
@@ -179,13 +179,13 @@ export default function spec() {
   const qH = seated(YA, 'tblHip', 'heroW', 'hot257', { noFan: 1 }, -1), pH = qH.p;
   const qF2 = seated(YA, [hip[0] + 2.35 * r0, hip[1] - 0.2 * r0, m * 0.92], 'fr2', 'eat257', oF2, -1), pF2 = qF2.p;
   const z17 = X.headZ(pH, 270), cx17 = (pF1.hx + pF2.hx) / 2, cy17 = pH.hy + 1.15 * pH.r;
-  const bur = (p, o, kb) => (g, tl, v, t) => { const h = X.jointAt(p, 'eat257', t - c16, o, 'CF'), s = 0.95 * p.r; g.save(); g.translate(h[0] + 0.1 * s * p.f, h[1] - 0.15 * s); g.scale(p.f < 0 ? -1 : 1, 1); B.burger(g, 0, 0, s, kb(t)); g.restore(); };
+  const bur = (p, o, kb) => (g, tl, v, t) => { const h = X.jointAt(p, 'eat257', t - c16, o, 'CF'), s = 1.1 * p.r; g.save(); g.translate(h[0] - 0.25 * s * p.f, h[1] - 0.12 * s); g.scale(p.f < 0 ? 1 : -1, 1); B.burger(g, 0, 0, s, kb(t)); g.restore(); };
   X.whip(c16, { dx: 150 });
   X.shot(YA, c16, END, { label: '17 sweating while his friends eat burgers (two-shot)', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.99], [END, cx17, cy17 - 10, z17 * 1.03]]),
     people: [X.who('f1', pF1, [[c16, 'eat257', qF1.o]]), X.who('me', pH, [[c16, 'hot257', qH.o]]), X.who('f2', pF2, [[c16, 'eat257', qF2.o]])],
     fore: [layer(YA, 'patio'), bur(pF1, qF1.o, (t) => (t > c16 + oF1.bites[0] ? 1 : 0)), bur(pF2, qF2.o, (t) => (t > c16 + oF2.bites[0] ? 1 : 0))] });
   X.tops(c16, END, [winter(pH, 'hot257', qH.o, c16, (t) => 0.6 + 0.4 * ss((t - w(8, 'sweating')) / 0.3))]);
-  X.key(c16, END, 'burger', (t) => { const h = X.jointAt(pF1, 'eat257', t - c16, qF1.o, 'CF'), s = 0.95 * pF1.r; return [h[0] - 0.5 * s, h[1] - 0.6 * s, h[0] + 0.6 * s, h[1] + 0.25 * s]; });
+  X.key(c16, END, 'burger', (t) => { const h = X.jointAt(pF1, 'eat257', t - c16, qF1.o, 'CF'), s = 1.1 * pF1.r, cx = h[0] - 0.25 * s * pF1.f, cy = h[1] - 0.12 * s; return [cx - 0.55 * s, cy - 0.45 * s, cx + 0.55 * s, cy + 0.4 * s]; });
   // ---------- plates: the ER alarm glow + seats ----------
   const alarm = (ang) => (g, tl, v, so, t) => { (SE[ang] || []).forEach((f) => f()); const M = pt(ang, 'monitor'); if (so.alarm && M) glow(g, M[0], M[1], 300, 'rgba(255,40,40,0.9)', 0.3 + 0.3 * (sin(t * 12) > 0 ? 1 : 0)); };
   for (const a of ANG) regPlate(a, /^er2_/.test(a) ? alarm(a) : () => (SE[a] || []).forEach((f) => f()));
