@@ -1,0 +1,622 @@
+{
+ "s253_001": {
+  "start": 0.0,
+  "end": 4.275,
+  "onsets": [],
+  "text": "This guy slept in his earbuds and ended up in the ER. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "slept",
+    0.601,
+    0.876
+   ],
+   [
+    "in",
+    0.901,
+    0.951
+   ],
+   [
+    "his",
+    0.976,
+    1.101
+   ],
+   [
+    "earbuds",
+    1.151,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "ended",
+    1.801,
+    2.051
+   ],
+   [
+    "up",
+    2.126,
+    2.226
+   ],
+   [
+    "in",
+    2.251,
+    2.351
+   ],
+   [
+    "the",
+    2.351,
+    2.401
+   ],
+   [
+    "ER.",
+    2.751,
+    3.001
+   ],
+   [
+    "Here's",
+    3.351,
+    3.576
+   ],
+   [
+    "what",
+    3.626,
+    3.751
+   ],
+   [
+    "happened.",
+    3.801,
+    4.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s253_002": {
+  "start": 4.275,
+  "end": 7.565,
+  "onsets": [],
+  "text": "He dozes off with music playing, earbuds still in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.626,
+    4.701
+   ],
+   [
+    "dozes",
+    4.776,
+    5.176
+   ],
+   [
+    "off",
+    5.226,
+    5.401
+   ],
+   [
+    "with",
+    5.426,
+    5.551
+   ],
+   [
+    "music",
+    5.601,
+    5.87
+   ],
+   [
+    "playing,",
+    5.976,
+    6.351
+   ],
+   [
+    "earbuds",
+    6.451,
+    6.851
+   ],
+   [
+    "still",
+    6.926,
+    7.151
+   ],
+   [
+    "in.",
+    7.201,
+    7.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s253_003": {
+  "start": 7.565,
+  "end": 9.665,
+  "onsets": [],
+  "text": "In the morning, one of them is gone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    7.926,
+    8.026
+   ],
+   [
+    "the",
+    8.026,
+    8.076
+   ],
+   [
+    "morning,",
+    8.126,
+    8.526
+   ],
+   [
+    "one",
+    8.601,
+    8.701
+   ],
+   [
+    "of",
+    8.726,
+    8.776
+   ],
+   [
+    "them",
+    8.801,
+    8.901
+   ],
+   [
+    "is",
+    8.951,
+    9.051
+   ],
+   [
+    "gone.",
+    9.126,
+    9.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s253_004": {
+  "start": 9.665,
+  "end": 13.385,
+  "onsets": [],
+  "text": "So he makes it beep with his phone, and the beeping comes from his stomach.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    9.751,
+    9.851
+   ],
+   [
+    "he",
+    9.876,
+    9.951
+   ],
+   [
+    "makes",
+    10.001,
+    10.201
+   ],
+   [
+    "it",
+    10.251,
+    10.351
+   ],
+   [
+    "beep",
+    10.426,
+    10.651
+   ],
+   [
+    "with",
+    10.676,
+    10.776
+   ],
+   [
+    "his",
+    10.801,
+    10.926
+   ],
+   [
+    "phone,",
+    11.001,
+    11.351
+   ],
+   [
+    "and",
+    11.401,
+    11.476
+   ],
+   [
+    "the",
+    11.501,
+    11.551
+   ],
+   [
+    "beeping",
+    11.626,
+    11.951
+   ],
+   [
+    "comes",
+    12.001,
+    12.226
+   ],
+   [
+    "from",
+    12.276,
+    12.376
+   ],
+   [
+    "his",
+    12.401,
+    12.476
+   ],
+   [
+    "stomach.",
+    12.526,
+    12.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s253_005": {
+  "start": 13.385,
+  "end": 16.685,
+  "onsets": [],
+  "text": "In the ER, an X-ray shows it sitting inside him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    13.672,
+    13.772
+   ],
+   [
+    "the",
+    13.772,
+    13.822
+   ],
+   [
+    "ER,",
+    14.172,
+    14.422
+   ],
+   [
+    "an",
+    14.597,
+    14.647
+   ],
+   [
+    "X-ray",
+    14.722,
+    15.197
+   ],
+   [
+    "shows",
+    15.272,
+    15.547
+   ],
+   [
+    "it",
+    15.597,
+    15.697
+   ],
+   [
+    "sitting",
+    15.772,
+    15.972
+   ],
+   [
+    "inside",
+    16.022,
+    16.472
+   ],
+   [
+    "him.",
+    16.497,
+    16.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s253_006": {
+  "start": 16.685,
+  "end": 20.675,
+  "onsets": [],
+  "text": "If the battery inside gets out, it could burn a hole in his gut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "If",
+    17.047,
+    17.122
+   ],
+   [
+    "the",
+    17.147,
+    17.197
+   ],
+   [
+    "battery",
+    17.247,
+    17.622
+   ],
+   [
+    "inside",
+    17.672,
+    18.147
+   ],
+   [
+    "gets",
+    18.197,
+    18.422
+   ],
+   [
+    "out,",
+    18.472,
+    18.672
+   ],
+   [
+    "it",
+    18.722,
+    18.772
+   ],
+   [
+    "could",
+    18.822,
+    18.947
+   ],
+   [
+    "burn",
+    19.022,
+    19.272
+   ],
+   [
+    "a",
+    19.322,
+    19.372
+   ],
+   [
+    "hole",
+    19.447,
+    19.747
+   ],
+   [
+    "in",
+    19.772,
+    19.822
+   ],
+   [
+    "his",
+    19.847,
+    19.972
+   ],
+   [
+    "gut.",
+    20.047,
+    20.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s253_007": {
+  "start": 20.675,
+  "end": 24.655,
+  "onsets": [],
+  "text": "Doctors give him medicine to make him poop, and the next day, out it comes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Doctors",
+    20.722,
+    21.197
+   ],
+   [
+    "give",
+    21.247,
+    21.397
+   ],
+   [
+    "him",
+    21.422,
+    21.547
+   ],
+   [
+    "medicine",
+    21.597,
+    22.022
+   ],
+   [
+    "to",
+    22.072,
+    22.122
+   ],
+   [
+    "make",
+    22.172,
+    22.322
+   ],
+   [
+    "him",
+    22.347,
+    22.497
+   ],
+   [
+    "poop,",
+    22.572,
+    22.872
+   ],
+   [
+    "and",
+    22.947,
+    23.022
+   ],
+   [
+    "the",
+    23.047,
+    23.097
+   ],
+   [
+    "next",
+    23.147,
+    23.38
+   ],
+   [
+    "day,",
+    23.447,
+    23.672
+   ],
+   [
+    "out",
+    23.722,
+    23.847
+   ],
+   [
+    "it",
+    23.872,
+    23.922
+   ],
+   [
+    "comes.",
+    23.972,
+    24.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s253_008": {
+  "start": 24.655,
+  "end": 28.42,
+  "onsets": [],
+  "text": "He cleans it, and it still works. His little brother borrows it that night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.722,
+    24.797
+   ],
+   [
+    "cleans",
+    24.872,
+    25.247
+   ],
+   [
+    "it,",
+    25.297,
+    25.372
+   ],
+   [
+    "and",
+    25.422,
+    25.497
+   ],
+   [
+    "it",
+    25.522,
+    25.572
+   ],
+   [
+    "still",
+    25.622,
+    25.847
+   ],
+   [
+    "works.",
+    25.922,
+    26.3
+   ],
+   [
+    "His",
+    26.647,
+    26.797
+   ],
+   [
+    "little",
+    26.847,
+    26.997
+   ],
+   [
+    "brother",
+    27.047,
+    27.247
+   ],
+   [
+    "borrows",
+    27.322,
+    27.747
+   ],
+   [
+    "it",
+    27.797,
+    27.872
+   ],
+   [
+    "that",
+    27.922,
+    28.097
+   ],
+   [
+    "night.",
+    28.147,
+    28.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
