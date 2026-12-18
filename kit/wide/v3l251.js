@@ -22,7 +22,7 @@ ACTIONS.bite251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouth
   P.head += 0.12 * near + 0.03 * sin(t * 5); P.lean += 0.05 * near + 0.02 * sin(t * 3); P.ex = o.ex || 'happy'; P.mouth = 0.6 * near; P.chew = 1 - near; P.chewT = t; return P; };
 // frozen mid-chew: on o.at the palm goes flat on the middle of his chest, the eyes bulge, a small jolt
 ACTIONS.chest251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), C = chestOf(P), at = o.at ?? 0.2, k = ss((t - at) / 0.25);
-  reach(P, 'F', [lerp(S[0] + 28, S[0] + 6, k), lerp(S[1] + 54, S[1] + 36, k)], 1.2); P.hF = 'palm'; lowB(P);   // gate 2: the centre-chest target folded the arm across the body (hand hidden): palm on the near side of the chest, elbow down
+  reach(P, 'F', [lerp(S[0] + 28, S[0] + 24, k), lerp(S[1] + 58, S[1] + 42, k)], 1.1); P.hF = 'palm'; lowB(P);   // gate 2: the centre-chest target folded the arm across the body (hand hidden): palm on the chest front like bellyClutch's targets (S + [22..28, ..]), elbow down
   P.head += 0.08 * k * sin(t * 7) + (o.wince ? 0.08 * k : 0); P.lean -= 0.03 * k; P.ex = k > 0.5 ? (o.wince ? 'pain' : 'shocked') : 'happy'; P.mouth = k > 0.5 ? 0.2 : 0; P.chew = k < 0.5 ? 1 : 0; P.chewT = t; return P; };
 // a hard gulp at practice: the head dips, the eyes squeeze, the neck bulge is drawn by the spec
 ACTIONS.gulp251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), at = o.at ?? 0.3, k = max(0, sin(PI * cl((t - at) / 0.6))); lowB(P); const S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
