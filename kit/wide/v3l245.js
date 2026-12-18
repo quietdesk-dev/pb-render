@@ -5,10 +5,10 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carSeat, 
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf, holdAt } from './people.js';
 import * as B from '../lib/boards245.js';
-const ANG = ['bed_teen_s', 'clinic_a', 'bed_teen_a', 'bath_m_night', 'bed_teen_b', 'bed_teen_b_dark', 'bath_m', 'kitchen2_b', 'kitchen2_i', 'clinic_w', 'clinic_b', 'kitchen2_i_night'];
+const ANG = ['bed_teen_s', 'clinic_a', 'bed_teen_a', 'bath_m_night', 'bed_teen_b', 'bed_teen_b_dark', 'bath_m', 'kitchen2_b', 'kitchen2_i', 'clinic_w', 'clinic_b', 'kitchen2_e'];
 const X = await S0('s245-pill-without-water', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
-CAST.hero = { ...REAL_CAST.guyE, beard: null, kind: 'tee', top: '#F2B233', pants: '#2A2E5A' };
+CAST.hero = { ...REAL_CAST.guyE, beard: null, kind: 'tee', top: '#F2B233', pants: '#4A6FD0' };   // lighter jeans: the legs read against the dark bed base
 CAST.mom = { ...REAL_CAST.girlA, skin: REAL_CAST.guyE.skin };   // 12-18 family ruling: his skin, black hair
 CAST.doc = { ...REAL_CAST.docA };
 const bump = (t, a, d) => max(0, sin(cl((t - a) / d) * PI));
@@ -51,9 +51,10 @@ export default function spec() {
   const pillAt = (p, act, o, t0) => (g, tl, v, t) => { if (t - t0 >= o.at - 0.02) return; const h = X.jointAt(p, act, t - t0, o, 'CF'); B.pill(g, h[0] + p.f * 0.1 * p.r, h[1] - 0.15 * p.r, p.r / 60, 0.4); };
   const neckGlow = (p, act, o, t0, k) => (g, tl, v, t) => { const H = X.jointAt(p, act, t - t0, o, 'Hd'); glow(g, H[0] + p.f * 0.25 * p.r, H[1] + 1.25 * p.r, 1.1 * p.r, 'rgba(255,50,60,0.95)', k(t) * (0.55 + 0.15 * sin(t * 9))); };
   // ---- word times (exact cloud words) ----
-  const c1 = w(1, 'burned') - 0.05, c2 = w(1, 'why') - 0.05, c3 = w(2, 'swallows') - 0.05, c4 = w(2, 'and') - 0.05, c5 = w(3, 'gets') - 0.05, c6 = w(4, 'All') - 0.05, c7 = w(4, 'and') - 0.05;
-  const c8 = w(5, 'In') - 0.05, c9 = w(5, 'like') - 0.05, c10 = w(6, 'At') - 0.05, c11 = w(6, 'single') - 0.05, c12 = w(7, 'A') - 0.05, c13 = w(7, 'finds') - 0.05, c14 = w(7, 'the') - 0.05;
-  const tGag = w(8, 'Now') - 0.05, c16 = w(8, 'every') - 0.05, c17 = w(8, 'like') - 0.05;
+  const c1 = w(1, 'burned') - 0.05, c2 = w(1, 'why') - 0.05, c3 = w(2, 'swallows') - 0.05, c4 = w(2, 'lies') - 0.05, c5 = w(3, 'pill'), c6 = w(4, 'All') - 0.1,   // every person shot without a big action stays < 1.5 s (SUBJECT MOTION v2)
+    c7 = w(4, 'and') - 0.05;
+  const c8 = w(5, 'In') - 0.05, c9 = w(5, 'like') - 0.05, c10 = w(6, 'At') - 0.05, c11 = w(6, 'bite') - 0.05, c12 = w(7, 'A') - 0.05, c13 = w(7, 'finds') - 0.05, c14 = w(7, 'the') - 0.05;
+  const tGag = w(8, 'Now') - 0.05, c16 = w(8, 'take') - 0.05, c17 = w(8, 'like') - 0.05;
   // ---------- V1 FRAME 0: on the bed edge (bed_teen_s, lamp lit) the hand is already rising with the pill; he tosses it in, gulps it dry ----------
   const BS = 'bed_teen_s', T1 = -0.9, o1 = { at: w(1, 'pill') + 0.25 - T1, rise: 1.95, seated: 1 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'pill245', o1, 0.25, 1, { by: 'hip' }), act: 'pill245', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 390);
   X.shot(BS, 0, c1, { label: '1 he swallows a pill dry (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.9 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.96], [c1, p1.hx + 0.9 * p1.r, p1.hy + 1.45 * p1.r, z1 * 1.05]]),
@@ -125,18 +126,20 @@ export default function spec() {
   X.shot(K2, c14, tGag, { label: '15 right where the pill sat (the doctor points)', so: { scope: 2 }, cam: X.KC(c14, [[c14, p15.hx + 0.5 * p15.r, p15.hy + 1.6 * p15.r, z15 * 0.97], [tGag, p15.hx + 0.5 * p15.r, p15.hy + 1.55 * p15.r, z15 * 1.04]]),
     people: [X.who('doc', p15, [[c14, 'show245', q15.o]])] });
   // ---------- V16 THE GAG (hard cut, music stops): night, the kitchen island: mom, hands on her hips, watching him ----------
-  const KN = 'kitchen2_i_night', pM = X.place(KN, [-1.5, 1.45, -1.62], 'mom', 'stern245', {}, 0.25, 1), zM = X.headZ(pM, 400), clipN = pt(KN, 'islandBack')[1] - 4;
-  X.shot(KN, tGag, c16, { label: '16 gag: now mom watches (hands on hips)', cam: X.KC(tGag, [[tGag, pM.hx - 0.2 * pM.r, pM.hy + 1.5 * pM.r, zM * 0.96], [c16, pM.hx - 0.2 * pM.r, pM.hy + 1.45 * pM.r, zM * 1.04]]),
+  const KN = 'kitchen2_i', pM = X.place(KN, [-1.5, 1.45, -1.62], 'mom', 'stern245', {}, 0.25, 1), zM = X.headZ(pM, 400), clipN = pt(KN, 'islandBack')[1] - 4;
+  X.shot(KN, tGag, c16, { label: '16 gag: now mom watches (hands on hips, the same day kitchen as his glass)', cam: X.KC(tGag, [[tGag, pM.hx - 0.2 * pM.r, pM.hy + 1.5 * pM.r, zM * 0.96], [c16, pM.hx - 0.2 * pM.r, pM.hy + 1.45 * pM.r, zM * 1.04]]),
     people: [{ ...X.who('mom', pM, [[tGag, 'stern245', {}]], { clipBelow: clipN }), yaw: 0.3 }], fore: [layer(KN, 'island')] });
   // ---------- V17 "every pill with a full glass of water,": the kitchen table, he gulps down a full glass ----------
   const p17 = X.place(KB, 'seatHip', 'hero', 'gulp245', {}, 0.25, 1, { by: 'hip' }), z17 = X.headZ(p17, 400);
   X.whip(c16, { dx: 150 });
   X.shot(KB, c16, c17, { label: '17 every pill with a full glass of water', cam: X.KC(c16, [[c16, p17.hx + 0.4 * p17.r, p17.hy + 1.5 * p17.r, z17 * 0.97], [c17, p17.hx + 0.4 * p17.r, p17.hy + 1.45 * p17.r, z17 * 1.05]]),
     people: [{ ...X.who('me', p17, [[c16 - 0.1, 'gulp245', {}]]), yaw: 0.4 }], fore: [layer(KB, 'mid')] });
-  // ---------- V18 "like he's five.": mom, a proud nod + a small thumbs-up ----------
+  // ---------- V18 "like he's five.": the fridge (kitchen2_e): a kid's PILL CHART, a gold star sticker slaps on today's box (another place view: no cut back to mom) ----------
+  const KE = 'kitchen2_e', FR = pt(KE, 'fridge'), zE = 1.45, starAt = w(8, 'five') - 0.1;
   X.whip(c17, { dx: -150 });
-  X.shot(KN, c17, END, { label: "18 like he's five (mom's proud nod)", cam: X.KC(c17, [[c17, pM.hx - 0.2 * pM.r, pM.hy + 1.5 * pM.r, zM * 1.0], [END, pM.hx - 0.2 * pM.r, pM.hy + 1.45 * pM.r, zM * 1.07]]),
-    people: [{ ...X.who('mom', pM, [[c17, 'proudNod', { at: 0.2 }]], { clipBelow: clipN }), yaw: 0.3 }], fore: [layer(KN, 'island')] });
+  X.shot(KE, c17, END, { label: "18 like he's five: a gold star on his pill chart", so: { pov: true }, cam: X.KC(c17, [[c17, FR[0], FR[1], zE * 0.97], [END, FR[0], FR[1] - 10, zE * 1.06]]),
+    fore: [(g, tl, v, t) => B.chart(g, FR[0], FR[1], 300, t, ss((t - starAt) / 0.18))] });
+  X.key(c17, END, 'chart', () => [FR[0] - 165, FR[1] - 215, FR[0] + 165, FR[1] + 215]);
   // ---------- plates: seats; the scope picture on the lightbox ----------
   const scope = (ang, ring) => (g, tl, v, t) => onQuad(g, quad(ang, 'xray'), (gg) => { gg.scale(1 / 500, 1 / 450); B.scopeImg(gg, 500, 450, t, ring); });
   for (const a of ANG) regPlate(a, (g, tl, v, so, t) => { (SE[a] || []).forEach((f) => f()); if (so.scope) scope(a, so.scope === 2 ? 1 : 0)(g, tl, v, t); });
@@ -146,6 +149,6 @@ export default function spec() {
   X.sf(o1.at + T1 + 0.05, 'pop', -14); X.sf(c1 - 0.1, 'whoosh', -11); X.sf(c1 + 0.25, 'sting', -16); X.sf(c2 + 0.9, 'tick', -16); X.sf(T4 + o4.at + 0.05, 'pop', -14);
   X.sf(c4 + 0.3, 'thump', -16); X.sf(c5 - 0.1, 'whoosh', -12); X.sf(w(3, 'stuck') + 0.1, 'thump', -10); X.sf(c6 + 0.3, 'heartbeat', -14); X.sf(c7 + 0.4, 'zap', -16);
   X.sf(w(5, 'swallow') + 0.05, 'strain', -14); X.sf(c9 - 0.1, 'whoosh', -12); X.sf(c9 + 0.3, 'crack', -12); X.sf(w(6, "can't") + 0.2, 'strain', -16); X.sf(w(7, 'sore') + 0.1, 'ding', -14);
-  X.sf(tGag, 'lowhit', -8); X.sf(c17 + 0.3, 'ding', -14);
+  X.sf(tGag, 'lowhit', -8); X.sf(w(8, 'five') - 0.05, 'pop', -12); X.sf(w(8, 'five') + 0.05, 'ding', -14);
   return X.done({ music: { t0: 0, t1: tGag }, beds: [[0, c1, 'room'], [c12, c14, 'ward']] });
 }

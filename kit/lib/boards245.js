@@ -3,7 +3,7 @@
 //                                              jams halfway; 'melt' = night: the pill fizzes + shrinks, a red sore spreads on the pipe wall, a clock spins the night away
 //   glassBoard {}                              every swallow = broken glass: the throat tube lined with glass shards, a swallow squeezes past, white pain sparks
 //   scopeBoard {circleAt}                      the doctor's camera view down the pipe: pink rings, a raw red sore; a yellow ring draws around it
-//   scopeImg / pill / bottle / bowl            props drawn on plates (plate px)
+//   scopeImg / pill / bottle / bowl / chart    props drawn on plates (plate px)
 import { INK, cl, ss, lerp, fr, rnd, grain, vig, lin, rad, shade } from './boards.js';
 import { glow } from '../wide/v3cplates.js';
 import { fitText } from './short.js';
@@ -102,3 +102,16 @@ export function scopeBoard(g, u, o = {}) { const CA = o.circleAt ?? 0.8, push = 
   g.save(); g.translate(90, 380); scopeImg(g, 900, 1040, u, ss((u - CA) / 0.5)); g.restore();
   g.fillStyle = '#5AF07A'; g.beginPath(); g.arc(980, 420, 14, 0, 7); g.fill();
   g.restore(); vig(g, 0.3, 520, 1250); grain(g, u); }
+// a kid's PILL CHART taped to the fridge, centred (x, y), width W: a grid of days with gold stars; the last box gets its star at k (slap: overshoot)
+export function chart(g, x, y, W, t, k) { const H = W * 1.35; g.save(); g.translate(x, y); g.rotate(-0.03);
+  g.fillStyle = 'rgba(0,0,0,0.18)'; rr(g, -W / 2 + 8, -H / 2 + 10, W, H, 12); g.fill(); g.fillStyle = '#FFFDF2'; rr(g, -W / 2, -H / 2, W, H, 12); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = 'rgba(120,200,255,0.75)'; g.fillRect(-W * 0.12, -H / 2 - 14, W * 0.24, 28);   // tape
+  g.fillStyle = '#E8503A'; fitText(g, 'PILL CHART', 0, -H / 2 + 0.11 * H, W * 0.86, 0.13 * H);
+  const cw = W * 0.26, ch = H * 0.19, x0 = -1.5 * cw, y0 = -H / 2 + 0.22 * H;
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) { const i = r * 3 + c, bx = x0 + c * (cw + W * 0.04) + cw / 2 - W * 0.02, by = y0 + r * (ch + H * 0.03) + ch / 2;
+    g.strokeStyle = '#7A5AC8'; g.lineWidth = 3; rr(g, bx - cw / 2, by - ch / 2, cw, ch, 8); g.stroke();
+    const kk = i < 8 ? 1 : k; if (kk > 0) { const sc = i < 8 ? 1 : 1 + 0.6 * Math.sin(Math.PI * cl(kk)) * (1 - cl(kk - 0.6)); star(g, bx, by, 0.36 * min(cw, ch) * sc, '#FFD23A'); } }
+  if (k > 0) glow(g, x0 + 2 * (cw + W * 0.04) + cw / 2 - W * 0.02, y0 + 2 * (ch + H * 0.03) + ch / 2, W * 0.5, 'rgba(255,230,90,1)', 0.5 * (1 - cl((k - 0.5) * 2)));
+  g.fillStyle = '#2F7FD8'; fitText(g, 'GOOD JOB!', 0, H / 2 - 0.08 * H, W * 0.8, 0.1 * H);
+  g.restore(); }
+function star(g, x, y, r, col) { g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr2 = i % 2 ? r * 0.45 : r; g.lineTo(x + cos(a) * rr2, y + sin(a) * rr2); } g.closePath(); g.fillStyle = col; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(); }
