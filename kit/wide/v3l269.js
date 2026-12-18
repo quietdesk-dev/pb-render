@@ -71,7 +71,7 @@ export default function spec() {
   const BS = 'bed_teen_s', TR1 = { land: 0.8 }, T1 = -0.5, F1 = [560, 2330, ppm(BS, 'feet')], p1 = onFloor(BS, F1, 'hero', 'trip269', TR1, 1, 1.0), z1 = X.headZ(p1, 330);
   const phS = [p1.hx + 2.6 * p1.r, F1[1] - 1.5 * p1.r], phE = [p1.hx + 3.3 * p1.r, F1[1] - 0.25 * p1.r], wallL = [F1[0] - 900, F1[1] - 60];
   const cord1 = (tt) => { const A = X.jointAt(p1, 'trip269', tt, TR1, 'AB'), k = cl((tt - 0.1) / 0.6), ph = [lerp(phS[0], phE[0], k), phS[1] - 0.8 * p1.r * sin(k * PI) + lerp(0, phE[1] - phS[1], k * k)]; return { A, ph, k }; };
-  X.shot(BS, 0, c1, { label: '1 he trips on the charger cord (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.6 * p1.r, p1.hy + 2.6 * p1.r, z1 * 0.97], [0.55, p1.hx + 1.6 * p1.r, p1.hy + 3.4 * p1.r, z1 * 1.0], [c1, p1.hx + 2.4 * p1.r, p1.hy + 3.0 * p1.r, z1 * 1.3]]),
+  X.shot(BS, 0, c1, { label: '1 he trips on the charger cord (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.8 * p1.r, p1.hy + 3.3 * p1.r, z1 * 0.97], [0.55, p1.hx + 1.6 * p1.r, p1.hy + 3.9 * p1.r, z1 * 1.0], [c1, p1.hx + 2.4 * p1.r, p1.hy + 3.5 * p1.r, z1 * 1.25]]),
     people: [{ ...X.who('me', p1, [[T1, 'trip269', TR1]]), yaw: 0.55 }] });
   X.tops(0, c1, [(g, a, b, t) => { const { A, ph, k } = cord1(t - T1); B.cord(g, [wallL, [lerp(wallL[0], A[0], 0.6), F1[1] - 10], [A[0] - 10, A[1] + 4], [A[0] + 4, A[1] - 8], [lerp(A[0], ph[0], 0.5), max(A[1], ph[1]) + 0.1 * p1.r], [ph[0] - 0.2 * p1.r, ph[1] + 0.25 * p1.r]], 0.07 * p1.r); B.phone(g, ph[0], ph[1], p1.r / 120, -0.4 - 4 * k, 1, t); }]);
   X.key(0, c1, 'phone', (t) => { const { ph } = cord1((t ?? 0) - T1), s = 0.6 * p1.r; return [ph[0] - s, ph[1] - s, ph[0] + s, ph[1] + s]; });
