@@ -82,10 +82,10 @@ export default function spec() {
   X.shot(LW, c7, c8, { label: '8 he panics and runs', cam: X.KC(c7, [[c7, p8.hx + 1.6 * p8.r, p8.hy + 2.7 * p8.r, z8], [c8, p8.hx + 2.4 * p8.r, p8.hy + 2.7 * p8.r, z8 * 1.03]]),
     people: [X.who('me', p8, [[c7, 'run248', o8]])], fore: [(g) => B.dim(g, 0.22)] });
   // ---------- V9 "to his parents' room, bumping into the door." (bed_adult_a_dark): he stumbles in, his head + shoulder thump the door edge ----------
-  const BAD = 'bed_adult_a_dark', o9 = { at: w(5, 'bumping') - c8 + 0.05 }, f9 = -1, p9 = standAt(BAD, [-0.05, -0.9], 'hero', 'bump248', o9, f9), z9 = X.headZ(p9, 400);
+  const BAD = 'bed_adult_a_dark', o9 = { at: w(5, 'bumping') - c8 + 0.05 }, f9 = -1, p9 = standAt(BAD, [-0.05, -0.9], 'hero', 'bump248', o9, f9), z9 = X.headZ(p9, 430);
   const hHit = X.jointAt(p9, 'bump248', o9.at + 0.02, o9, 'Hd'), dEdge = hHit[0] + f9 * 0.72 * p9.r, cx9 = p9.hx + f9 * 0.3 * p9.r;
   X.whip(c8, { dx: -150 });
-  X.shot(BAD, c8, c9, { label: "9 to his parents' room, bumping into the door", cam: X.KC(c8, [[c8, cx9, p9.hy + 1.0 * p9.r, z9 * 0.97], [c9, cx9, p9.hy + 1.0 * p9.r, z9 * 1.03]]),
+  X.shot(BAD, c8, c9, { label: "9 to his parents' room, bumping into the door", cam: X.KC(c8, [[c8, cx9, p9.hy + 0.25 * p9.r, z9 * 0.97], [c9, cx9, p9.hy + 0.25 * p9.r, z9 * 1.03]]),
     people: [X.who('me', p9, [[c8, 'bump248', o9]])], fore: [(g, tl, v, t) => B.door(g, dEdge, p9.hy - 7 * p9.r, p9.hy + 9 * p9.r, 2.6 * p9.r, -f9, t - c8, o9.at), layer(BAD, 'mid')] });
   X.shake(c8 + o9.at, 12, 0.28);
   // ---------- V10 [board] "That eye got so used to the bright screen, it can't" ----------

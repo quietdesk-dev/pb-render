@@ -102,7 +102,7 @@ export function pillowBoard(g, u, o = {}) {
   const sc = o.scroll ?? 1.6, fl = 0.85 + 0.15 * sin(u * 9) * sin(u * 3.3);
   g.fillStyle = lin(g, 0, 0, 1080, 1920, [[0, '#120E3A'], [0.6, '#241A5A'], [1, '#0E0A28']]); g.fillRect(0, 0, 1080, 1920);
   // the face, turned on its side (rotated), filling the frame
-  g.save(); g.translate(510, 650); g.rotate(-1.32 + 0.02 * sin(u * 1.2)); const S = 1 + 0.04 * ss(u / 2.5); g.scale(S, S);
+  g.save(); g.translate(560, 820); g.rotate(-0.5 + 0.02 * sin(u * 1.2)); const S = 1 + 0.04 * ss(u / 2.5); g.scale(S, S);
   g.fillStyle = SKIN; g.beginPath(); g.ellipse(0, 120, 620, 760, 0, 0, 7); g.fill();
   g.fillStyle = HAIR; g.beginPath(); g.ellipse(0, -560, 700, 330, 0, 0, 7); g.fill(); for (let i = 0; i < 14; i++) { g.beginPath(); g.arc(-640 + i * 98, -300 + 30 * sin(i * 2.1), 70, 0, 7); g.fill(); }
   g.strokeStyle = HAIR; g.lineWidth = 34; g.lineCap = 'round'; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * 300, -170); g.quadraticCurveTo(sx * 200, -215, sx * 90, -175); g.stroke(); }   // brows
@@ -110,7 +110,7 @@ export function pillowBoard(g, u, o = {}) {
   // the screen eye (lit, wide, tiny pupil) at +x; the pillow eye (shut, squashed) at -x
   eye(g, 210, -40, 130, 1, 0.1, fl);
   g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(-330, -40); g.quadraticCurveTo(-210, 10, -90, -40); g.stroke();   // shut lid
-  for (let i = 0; i < 5; i++) { g.lineWidth = 7; g.beginPath(); g.moveTo(-300 + i * 50, -22 + 6 * abs(i - 2)); g.lineTo(-305 + i * 50, 8 + 6 * abs(i - 2)); g.stroke(); }
+  g.lineWidth = 7; g.strokeStyle = SKD; g.beginPath(); g.moveTo(-320, -85); g.quadraticCurveTo(-210, -120, -100, -85); g.stroke(); g.strokeStyle = INK; for (const k of [-0.6, 0, 0.6]) { g.beginPath(); g.moveTo(-210 + 110 * k, -18 + 14 * abs(k)); g.lineTo(-215 + 130 * k, 4 + 14 * abs(k)); g.stroke(); }   // the lid crease + 3 short lashes
   g.restore();
   // the blue glare from the phone (right) onto the upper face
   g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = rad(g, 1000, 520, 40, 700, [[0, `rgba(120,170,255,${0.55 * fl})`], [1, 'rgba(120,170,255,0)']]); g.fillRect(0, 0, 1080, 1920); g.restore();
