@@ -22,7 +22,7 @@ ACTIONS.bite251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouth
   P.head += 0.12 * near + 0.03 * sin(t * 5); P.lean += 0.05 * near + 0.02 * sin(t * 3); P.ex = o.ex || 'happy'; P.mouth = 0.6 * near; P.chew = 1 - near; P.chewT = t; return P; };
 // frozen mid-chew: on o.at the palm goes flat on the middle of his chest, the eyes bulge, a small jolt
 ACTIONS.chest251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), C = chestOf(P), at = o.at ?? 0.2, k = ss((t - at) / 0.25);
-  reach(P, 'F', [lerp(S[0] + 28, C[0], k), lerp(S[1] + 54, C[1], k)], 0.6); P.hF = 'palm'; lowB(P);
+  reach(P, 'F', [lerp(S[0] + 28, S[0] + 6, k), lerp(S[1] + 54, S[1] + 36, k)], 1.2); P.hF = 'palm'; lowB(P);   // gate 2: the centre-chest target folded the arm across the body (hand hidden): palm on the near side of the chest, elbow down
   P.head += 0.08 * k * sin(t * 7) + (o.wince ? 0.08 * k : 0); P.lean -= 0.03 * k; P.ex = k > 0.5 ? (o.wince ? 'pain' : 'shocked') : 'happy'; P.mouth = k > 0.5 ? 0.2 : 0; P.chew = k < 0.5 ? 1 : 0; P.chewT = t; return P; };
 // a hard gulp at practice: the head dips, the eyes squeeze, the neck bulge is drawn by the spec
 ACTIONS.gulp251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), at = o.at ?? 0.3, k = max(0, sin(PI * cl((t - at) / 0.6))); lowB(P); const S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
@@ -58,6 +58,7 @@ export default function spec() {
   // a drawn prop at a live joint (CF = the front fist): fn(g) in prop units, s = units -> px
   const atJ = (p, act, o, t0, J, s, fn, dx = 0, dy = 0) => (g, tl, v, t) => { const c = X.jointAt(p, act, t - t0, o, J); g.save(); g.translate(c[0] + dx * p.r * p.f, c[1] + dy * p.r); g.scale(s * p.f, s); fn(g, t); g.restore(); };
   const keyAt = (t0, t1, name, p, act, o, T0, J, hw, hh, dy = 0) => X.key(t0, t1, name, (t) => { const c = X.jointAt(p, act, t - T0, o, J); return [c[0] - hw, c[1] + dy - hh, c[0] + hw, c[1] + dy + hh]; });
+  const chestGlow = (p, act, o, t0, ton) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); glow(g, h[0], h[1] + 0.1 * p.r, 0.55 * p.r, 'rgba(255,40,40,0.9)', 0.35 * ss((t - ton) / 0.3) * (0.7 + 0.3 * sin(t * 9))); };
   const bK = (p) => 0.95 * p.r / 14.4, cK = (p) => 0.065 * p.r;
   const burgerAt = (p, act, o, t0, left) => atJ(p, act, o, t0, 'CF', bK(p), (g, t) => B.burger251(g, left(t)), 0.1, -0.05);
   const cupAt = (p, act, o, t0) => atJ(p, act, o, t0, 'CF', cK(p), (g) => B.paperCup(g), 0, -0.2);
@@ -77,6 +78,7 @@ export default function spec() {
   X.whip(t2, { dx: 150 });
   X.shot(CS2, t2, t3, { label: '2 got stuck: hand on the chest', cam: X.KC(t2, [[t2, p2.hx + 0.9 * p2.r * p2.f, p2.hy + 1.4 * p2.r, z2 * 0.97], [t3, p2.hx + 0.85 * p2.r * p2.f, p2.hy + 1.35 * p2.r, z2 * 1.05]]),
     people: [X.who('me', p2, [[t2, 'chest251', q2.o]])], fore: [layer(CS2, 'console')] });
+  X.tops(t2, t3, [chestGlow(p2, 'chest251', q2.o, t2, w(1, 'stuck'))]);
   // ---------- V3 late for practice: behind the kitchen island, ball + bag on top, he bites the burger on 'eats' (kitchen2_i: the ending's room) ----------
   const KI = 'kitchen2_i', clipK = pt(KI, 'islandBack')[1] - 4, yIs = lerp(pt(KI, 'islandBack')[1], pt(KI, 'islandTop')[1], 0.45);
   const island = (who, act, o) => { const q0 = X.place(KI, 'islandHead', who, act, o, 0.25, 1); return X.place(KI, [q0.hx, clipK - 3.1 * q0.r, ppm(KI, 'islandHead')], who, act, o, 0.25, 1); };
@@ -115,6 +117,7 @@ export default function spec() {
   X.whip(t9, { dx: 150 });
   X.shot(FD, t9, tL5, { label: '9 right behind his chest (palm on it)', cam: X.KC(t9, [[t9, p9.hx - 0.3 * p9.r, cy9, z9 * 0.98], [tL5, p9.hx - 0.3 * p9.r, cy9, z9 * 1.04]]),
     people: [X.who('me', p9, [[t9, 'chest251', C9]])] });
+  X.tops(t9, tL5, [chestGlow(p9, 'chest251', C9, t9, t9 + 0.1)]);
   // ---------- V10 he can still breathe (big breaths) but he can't swallow (street_a, behind the friend's car) ----------
   const SA = 'street_a', R10 = { at: tBut - tL5 + 0.1 }, p10 = standOn(X, SA, 'hood', 'h251', 'breathe251', R10, 1), z10 = X.headZ(p10, 440);
   X.whip(tL5, { dx: -150 });
