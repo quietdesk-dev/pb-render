@@ -19,7 +19,7 @@ const bellyHands = (P) => { const S = shoulderOf(P), l = P.lean, Bq = [P.rx + 0.
 ACTIONS.hold218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); hands2(P, [S[0] + 18, S[1] + 34], [S[0] + 12, S[1] + 40]); P.ex = 'determined'; P.mouth = 0; P.ry -= 2 * abs(sin(t * 7)); P.rx += 1.2 * sin(t * 7); return P; };
 ACTIONS.game218 = (t, o = {}) => { const P = ACTIONS.hold(t, { prop: 'controller' }); P.ex = 'happy'; P.mouth = 0.2; P.head = 0.04 * sin(t * 2); return P; };
 ACTIONS.swell218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); hands2(P, [S[0] + 40, S[1] + 52], [S[0] - 4, S[1] + 56]); P.ex = 'pain'; P.mouth = 0.35 + 0.15 * sin(t * 6); P.lean -= 0.12; return P; };
-ACTIONS.slam218 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.25); P.lean += 0.42 * k; P.rx += 6 * k; P.head += 0.42 * k; /* W1f: a slump forward, the head drops (stays above the table) */ P.ex = k > 0.5 ? 'pain' : 'tired'; P.mouth = 0.5 * k; bellyHands(P); if (k > 0) { const S = shoulderOf(P); hands2(P, [S[0] + 30 + 34 * k, S[1] + 60 - 4 * k], [S[0] + 22 + 30 * k, S[1] + 64 - 4 * k]); } return P; };   // W1f: the arms flop forward onto the tabletop
+ACTIONS.slam218 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.25); P.lean += 0.62 * k; P.rx += 8 * k; P.head += 0.42 * k; /* W1f: a slump forward, the head drops (stays above the table) */ P.ex = k > 0.5 ? 'pain' : 'tired'; P.mouth = 0.5 * k; bellyHands(P); if (k > 0) { const S = shoulderOf(P); hands2(P, [S[0] + 30 + 34 * k, S[1] + 60 - 4 * k], [S[0] + 22 + 30 * k, S[1] + 64 - 4 * k]); } return P; };   // W1f: the arms flop forward onto the tabletop
 ACTIONS.yay218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss(t / 0.4), b = 6 * sin(t * 9) * k; hands2(P, [S[0] + 26 + 30 * k, S[1] - 30 * k + 30 * (1 - k) + b], [S[0] - 4 - 40 * k, S[1] - 26 * k + 30 * (1 - k) - b]); P.ex = 'grin'; P.mouth = 0.6; P.head = -0.06 * k; return P; };   // W1f: arms spread wide (V), hands clear of the face
 ACTIONS.text218 = (t, o = {}) => { const P = ACTIONS.phone(t, o); P.ex = 'grin'; P.mouth = 0.3 * max(0, sin(t * 9)); return P; };
 export default function spec() {
@@ -40,8 +40,8 @@ export default function spec() {
   // ---------- V2 two months: flash-forward, in bed with a huge swollen belly under the blanket (bed_teen_b) ----------
   const BL = 'bed_teen_b', pB = X.place(BL, 'lieHead', 'hero', 'sleepHead', { at: 99 }, 0.25, 1), zB = X.headZ(pB, 400), dome = [pB.hx + 3.3 * pB.r, pB.hy + 1.2 * pB.r];
   X.whip(tTwo, { dx: 150 });
-  X.shot(BL, tTwo, tL2, { label: '2 two months: the huge swollen belly under the blanket', cam: X.KC(tTwo, [[tTwo, pB.hx + 2.6 * pB.r, pB.hy + 0.6 * pB.r, zB * 0.8], [tL2, pB.hx + 2.6 * pB.r, pB.hy + 0.5 * pB.r, zB * 0.84]]),
-    people: [{ ...X.who('me', pB, [[tTwo - 2, 'sleepHead', { at: 99 }]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }], fore: [layer(BL, 'blanket'), (g, tl, v, t) => { const k = ss((t - tTwo) / 0.5), R = (1.0 + 0.8 * k) * pB.r;
+  X.shot(BL, tTwo, tL2, { label: '2 two months: the huge swollen belly under the blanket', cam: X.KC(tTwo, [[tTwo, pB.hx + 2.2 * pB.r, pB.hy + 0.6 * pB.r, zB * 0.72], [tL2, pB.hx + 2.2 * pB.r, pB.hy + 0.5 * pB.r, zB * 0.75]]),
+    people: [{ ...X.who('me', pB, [[tTwo - 2, 'sleepHead', { at: 99 }]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }], fore: [layer(BL, 'blanket'), (g, tl, v, t) => { const k = ss((t - tTwo) / 0.5), R = (1.0 + 0.6 * k) * pB.r;
       g.fillStyle = INK; g.beginPath(); g.ellipse(dome[0], dome[1] - 0.2 * R, R * 1.25 + 6, R + 6, 0, PI, 0); g.fill(); g.fillStyle = '#5A7AE0'; g.beginPath(); g.ellipse(dome[0], dome[1] - 0.2 * R, R * 1.25, R, 0, PI, 0); g.fill(); g.fillStyle = 'rgba(255,255,255,0.25)'; g.beginPath(); g.ellipse(dome[0] - 0.4 * R, dome[1] - 0.8 * R, 0.4 * R, 0.18 * R, -0.3, 0, 7); g.fill();
       sweatDrops(g, pB.hx, pB.hy, pB.rh, t, 3); }] });
   X.key(tTwo + 0.6, tL2, 'belly', () => [dome[0] - 2.3 * pB.r, dome[1] - 2.2 * pB.r, dome[0] + 2.3 * pB.r, dome[1]]);
@@ -86,7 +86,7 @@ export default function spec() {
   X.whip(tIt5, { zoom: 0.16 });
   X.board(B.lungsBoard, tIt5, tL6, { label: '10 board: the swollen belly squeezes his lungs', bg: '#1A2A6A', cam: X.KC(tIt5, [[tIt5, 540, 960, 1.0], [tL6, 540, 1000, 1.07]], false) });
   // ---------- V11 at week eight, he collapses: at the kitchen table he slumps onto it (kitchen_b) ----------
-  const KB = 'kitchen_b', qK = seated(KB, 'seatHip', 'hero', 'slam218', { at: tCol - tL6 }), pK = qK.p, zK = X.headZ(pK, 380);
+  const KB = 'kitchen_b', qK = { act: 'slam218', o: { seated: 1, at: tCol - tL6 } }; qK.p = X.place(KB, 'seatHead', 'hero', 'slam218', qK.o, 0.25, 1); (SE[KB] = SE[KB] || []).push(clinicSeat(X, qK)); const pK = qK.p, zK = X.headZ(pK, 380);   // W1f: placed by the head (by the hip sank him behind the table)
   X.whip(tL6, { dx: 150 }); X.shake(tCol + 0.25, 22, 0.4);
   X.shot(KB, tL6, tThe6, { label: '11 week eight: he collapses at the kitchen table', cam: X.KC(tL6, [[tL6, pK.hx + 0.8 * pK.r, pK.hy + 1.5 * pK.r, zK * 0.95], [tCol, pK.hx + 0.9 * pK.r, pK.hy + 1.6 * pK.r, zK * 0.97], [tThe6, pK.hx + 1.1 * pK.r, pK.hy + 1.6 * pK.r, zK * 1.04]]),
     people: [X.who('me', pK, [[tL6, 'slam218', qK.o]])], fore: [layer(KB, 'mid'), (g, tl, v, t) => B.tag(g, 'WEEK 8', pK.hx + 2.2 * pK.r, pK.hy - 2.0 * pK.r, 2.4 * pK.r, 1.0 * pK.r, '#FF8A3A', INK, (t - tL6) / 0.3)] });
