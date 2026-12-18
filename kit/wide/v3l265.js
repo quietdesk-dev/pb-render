@@ -109,7 +109,7 @@ export default function spec() {
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'gums') - 0.05, c2 = w(2, 'for') - 0.05, c3 = w(2, 'every') - 0.05, c4 = w(3, 'at') - 0.05, c5 = w(3, 'bruises') - 0.05, c6 = w(4, 'then') - 0.05;
   const c7 = w(4, 'on') - 0.05, c8 = w(5, 'when') - 0.05, c9 = w(6, 'without') - 0.05, c10 = w(6, 'his') - 0.05, c11 = w(7, 'the') - 0.05, c12 = w(7, 'the', 1) - 0.05;
-  const c13 = w(8, 'vitamin') - 0.05, tGag = w(9, 'now') - 0.05, c15 = w(9, 'everyone') - 0.05;
+  const c13 = w(8, 'c') - 0.05, tGag = w(9, 'now') - 0.05, c15 = w(9, 'everyone') - 0.05;
   // ---------- V1 FRAME 0 "This guy ate only noodles, and his" (kitchen2_i, standing behind the island): slurping a cup of noodles, strands to his mouth ----------
   const KI = 'kitchen2_i', T1 = -0.4, clipK = pt(KI, 'islandBack')[1] - 4, F1 = -1;
   const isl = (act, o) => { const q0 = X.place(KI, 'islandHead', 'hero', act, o, 0.25, F1); return X.place(KI, [q0.hx, clipK - 3.1 * q0.r, ppm(KI, 'islandHead')], 'hero', act, o, 0.25, F1); };
@@ -186,7 +186,7 @@ export default function spec() {
   X.whip(c12, { zoom: 0.16 });
   X.board(B.tabletBoard, c12, c13, { label: '13 board: the old pirate disease (tablet)', bg: '#1A2238', cam: X.KC(c12, [[c12, 540, 960, 1.0], [c13, 540, 980, 1.05]], false) });
   // ---------- V14 "Vitamin C fixes him in a couple of weeks." (yard_c, behind the garden bed): he bites orange slices, a big grin ----------
-  const YC = 'yard_c', o14 = { bites: [0.15, w(8, 'fixes') - c13 - 0.1, w(8, 'in') - c13, w(8, 'couple') - c13 + 0.1, w(8, 'weeks') - c13 + 0.05], yaw: 0.6 }, p14 = standOn(X, YC, 'bed', 'hero', 'eat265', o14, 1), z14 = X.headZ(p14, 420);
+  const YC = 'yard_c', o14 = { bites: [0.1, w(8, 'fixes') - c13 - 0.1, w(8, 'in') - c13, w(8, 'couple') - c13 + 0.1, w(8, 'weeks') - c13 + 0.05], yaw: 0.6 }, p14 = standOn(X, YC, 'bed', 'hero', 'eat265', o14, 1), z14 = X.headZ(p14, 420);
   X.whip(c13, { dx: 150 });
   X.shot(YC, c13, tGag, { label: '14 vitamin C fixes him (orange slices, garden)', cam: X.KC(c13, [[c13, p14.hx + 0.4 * p14.r, p14.hy + (960 - 860) / z14, z14 * 0.92], [c13 + 1.2, p14.hx + 0.3 * p14.r, p14.hy + (960 - 860) / z14, z14 * 0.95], [c13 + 1.55, p14.hx + 0.2 * p14.r, p14.hy + (960 - 870) / (z14 * 1.13), z14 * 1.13], [tGag, p14.hx + 0.2 * p14.r, p14.hy + (960 - 870) / (z14 * 1.15), z14 * 1.15]]),
     people: [{ ...X.who('me', p14, [[c13, 'eat265', o14]]), yaw: 0.6 }], fore: [(g, tl, v, t) => { const h = X.jointAt(p14, 'eat265', t - c13, o14, 'CF'); B.orangeSlice(g, h[0] + p14.f * 0.12 * p14.r, h[1] - 0.12 * p14.r, 0.42 * p14.r / 44, p14.f * -0.5); fist(g, h[0], h[1], p14.r, SKH); }, layer(YC, 'bed')] });
