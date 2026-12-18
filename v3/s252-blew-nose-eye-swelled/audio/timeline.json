@@ -1,0 +1,587 @@
+{
+ "s252_001": {
+  "start": 0.0,
+  "end": 3.685,
+  "onsets": [],
+  "text": "This guy blew his nose, and his eye swelled shut. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "blew",
+    0.551,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.876
+   ],
+   [
+    "nose,",
+    0.926,
+    1.301
+   ],
+   [
+    "and",
+    1.351,
+    1.426
+   ],
+   [
+    "his",
+    1.451,
+    1.576
+   ],
+   [
+    "eye",
+    1.651,
+    1.901
+   ],
+   [
+    "swelled",
+    1.976,
+    2.276
+   ],
+   [
+    "shut.",
+    2.376,
+    2.55
+   ],
+   [
+    "Here's",
+    2.926,
+    3.176
+   ],
+   [
+    "why.",
+    3.251,
+    3.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s252_002": {
+  "start": 3.685,
+  "end": 6.705,
+  "onsets": [],
+  "text": "At soccer practice, a ball smacks him in the eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.051,
+    4.151
+   ],
+   [
+    "soccer",
+    4.226,
+    4.576
+   ],
+   [
+    "practice,",
+    4.626,
+    5.101
+   ],
+   [
+    "a",
+    5.101,
+    5.301
+   ],
+   [
+    "ball",
+    5.301,
+    5.601
+   ],
+   [
+    "smacks",
+    5.701,
+    6.026
+   ],
+   [
+    "him",
+    6.051,
+    6.151
+   ],
+   [
+    "in",
+    6.176,
+    6.251
+   ],
+   [
+    "the",
+    6.251,
+    6.301
+   ],
+   [
+    "eye.",
+    6.401,
+    6.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s252_003": {
+  "start": 6.705,
+  "end": 9.955,
+  "onsets": [],
+  "text": "It looks like a bruise, but a thin bone behind it cracks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.026,
+    7.101
+   ],
+   [
+    "looks",
+    7.151,
+    7.326
+   ],
+   [
+    "like",
+    7.351,
+    7.476
+   ],
+   [
+    "a",
+    7.501,
+    7.551
+   ],
+   [
+    "bruise,",
+    7.626,
+    8.076
+   ],
+   [
+    "but",
+    8.126,
+    8.226
+   ],
+   [
+    "a",
+    8.251,
+    8.301
+   ],
+   [
+    "thin",
+    8.401,
+    8.626
+   ],
+   [
+    "bone",
+    8.701,
+    9.051
+   ],
+   [
+    "behind",
+    9.101,
+    9.401
+   ],
+   [
+    "it",
+    9.426,
+    9.476
+   ],
+   [
+    "cracks.",
+    9.526,
+    9.955
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s252_004": {
+  "start": 9.955,
+  "end": 13.645,
+  "onsets": [],
+  "text": "A week later, he gets a cold and blows his nose hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    10.376,
+    10.426
+   ],
+   [
+    "week",
+    10.476,
+    10.676
+   ],
+   [
+    "later,",
+    10.726,
+    11.026
+   ],
+   [
+    "he",
+    11.076,
+    11.151
+   ],
+   [
+    "gets",
+    11.201,
+    11.401
+   ],
+   [
+    "a",
+    11.426,
+    11.476
+   ],
+   [
+    "cold",
+    11.551,
+    11.926
+   ],
+   [
+    "and",
+    11.951,
+    12.026
+   ],
+   [
+    "blows",
+    12.076,
+    12.351
+   ],
+   [
+    "his",
+    12.376,
+    12.501
+   ],
+   [
+    "nose",
+    12.551,
+    12.826
+   ],
+   [
+    "hard.",
+    12.876,
+    13.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s252_005": {
+  "start": 13.645,
+  "end": 16.525,
+  "onsets": [],
+  "text": "Air shoots through the crack, into the space around his eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Air",
+    13.907,
+    14.057
+   ],
+   [
+    "shoots",
+    14.157,
+    14.432
+   ],
+   [
+    "through",
+    14.482,
+    14.607
+   ],
+   [
+    "the",
+    14.632,
+    14.682
+   ],
+   [
+    "crack,",
+    14.757,
+    15.057
+   ],
+   [
+    "into",
+    15.107,
+    15.257
+   ],
+   [
+    "the",
+    15.282,
+    15.332
+   ],
+   [
+    "space",
+    15.382,
+    15.707
+   ],
+   [
+    "around",
+    15.757,
+    16.032
+   ],
+   [
+    "his",
+    16.057,
+    16.182
+   ],
+   [
+    "eye.",
+    16.232,
+    16.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s252_006": {
+  "start": 16.525,
+  "end": 19.585,
+  "onsets": [],
+  "text": "In seconds, his eyelid puffs up and swells shut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    16.907,
+    17.007
+   ],
+   [
+    "seconds,",
+    17.082,
+    17.482
+   ],
+   [
+    "his",
+    17.532,
+    17.657
+   ],
+   [
+    "eyelid",
+    17.732,
+    18.08
+   ],
+   [
+    "puffs",
+    18.132,
+    18.407
+   ],
+   [
+    "up",
+    18.457,
+    18.632
+   ],
+   [
+    "and",
+    18.657,
+    18.732
+   ],
+   [
+    "swells",
+    18.807,
+    19.207
+   ],
+   [
+    "shut.",
+    19.307,
+    19.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s252_007": {
+  "start": 19.585,
+  "end": 22.425,
+  "onsets": [],
+  "text": "When he touches it, it crackles, like bubble wrap.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    19.957,
+    20.057
+   ],
+   [
+    "he",
+    20.082,
+    20.157
+   ],
+   [
+    "touches",
+    20.207,
+    20.557
+   ],
+   [
+    "it,",
+    20.607,
+    20.682
+   ],
+   [
+    "it",
+    20.757,
+    20.832
+   ],
+   [
+    "crackles,",
+    20.882,
+    21.357
+   ],
+   [
+    "like",
+    21.407,
+    21.582
+   ],
+   [
+    "bubble",
+    21.657,
+    21.932
+   ],
+   [
+    "wrap.",
+    21.982,
+    22.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s252_008": {
+  "start": 22.425,
+  "end": 28.12,
+  "onsets": [],
+  "text": "The doctor bans nose blowing for weeks. So he sniffs through every class, and nobody sits near him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.682,
+    22.732
+   ],
+   [
+    "doctor",
+    22.782,
+    23.082
+   ],
+   [
+    "bans",
+    23.132,
+    23.482
+   ],
+   [
+    "nose",
+    23.557,
+    23.857
+   ],
+   [
+    "blowing",
+    23.907,
+    24.257
+   ],
+   [
+    "for",
+    24.307,
+    24.432
+   ],
+   [
+    "weeks.",
+    24.507,
+    24.87
+   ],
+   [
+    "So",
+    25.157,
+    25.257
+   ],
+   [
+    "he",
+    25.282,
+    25.357
+   ],
+   [
+    "sniffs",
+    25.432,
+    25.732
+   ],
+   [
+    "through",
+    25.782,
+    25.932
+   ],
+   [
+    "every",
+    25.982,
+    26.23
+   ],
+   [
+    "class,",
+    26.307,
+    26.657
+   ],
+   [
+    "and",
+    26.732,
+    26.807
+   ],
+   [
+    "nobody",
+    26.857,
+    27.232
+   ],
+   [
+    "sits",
+    27.307,
+    27.532
+   ],
+   [
+    "near",
+    27.582,
+    27.757
+   ],
+   [
+    "him.",
+    27.807,
+    28.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

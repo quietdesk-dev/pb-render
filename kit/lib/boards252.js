@@ -117,3 +117,19 @@ export function wrapBoard(g, u, o = {}) { const push = 1 + 0.06 * ss(u / 1.3), P
   g.save(); g.translate(fx, fy); g.rotate(0.35); g.fillStyle = '#C98A5E'; g.strokeStyle = INK; g.lineWidth = 8; rr(g, -48, -40, 96, 640, 46); g.fill(); g.stroke();
   g.fillStyle = '#FFE8E0'; rr(g, -32, -30, 64, 80, 30); g.fill(); g.lineWidth = 5; g.stroke(); g.restore();
   g.restore(); g.restore(); vig(g, 0.3, 520, 1200); grain(g, u); }
+// a flying soccer ball (no ground shadow) centred at (x, y), radius r, spin rot, squash sq (< 1 = flattened along x at contact)
+export function flyBall(g, x, y, r, rot = 0, sq = 1) { g.save(); g.translate(x, y); g.scale(sq, 1 / sqrt1(sq)); g.rotate(rot);
+  g.fillStyle = INK; g.beginPath(); g.arc(0, 0, r + max(3, r * 0.06), 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(0, 0, r, 0, 7); g.fill();
+  g.fillStyle = INK; const pent = (px, py, q) => { g.beginPath(); for (let i = 0; i < 5; i++) { const a = i * PI * 2 / 5 - PI / 2; g.lineTo(px + cos(a) * q, py + sin(a) * q); } g.closePath(); g.fill(); };
+  pent(0, 0, r * 0.34); for (let i = 0; i < 5; i++) { const a = i * PI * 2 / 5 - PI / 2; pent(cos(a) * r * 0.82, sin(a) * r * 0.82, r * 0.22); }
+  g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.arc(-r * 0.35, -r * 0.4, r * 0.25, 0, 7); g.fill(); g.restore(); }
+function sqrt1(v) { return Math.sqrt(max(0.3, v)); }
+// speed lines behind a moving object at (x, y), moving along (dx, dy) (unit), length L, size r
+export function speedLines(g, x, y, dx, dy, L, r, k = 1) { if (k <= 0) return; g.save(); g.strokeStyle = `rgba(255,255,255,${0.75 * k})`; g.lineCap = 'round';
+  for (let i = -2; i <= 2; i++) { const ox = -dy * i * r * 0.38, oy = dx * i * r * 0.38, l = L * (1 - 0.18 * abs(i)); g.lineWidth = max(2, r * 0.09); g.beginPath(); g.moveTo(x + ox - dx * r * 1.1, y + oy - dy * r * 1.1); g.lineTo(x + ox - dx * (r * 1.1 + l), y + oy - dy * (r * 1.1 + l)); g.stroke(); }
+  g.restore(); }
+// an impact burst (white + yellow spikes) at (x, y), size s, 0-1 age f
+export function burst(g, x, y, s, f) { if (f < 0 || f > 1) return; g.save(); g.globalAlpha = 1 - f;
+  for (let i = 0; i < 10; i++) { const a = i / 10 * 2 * PI + 0.3, d0 = s * (0.4 + 0.6 * f), d1 = s * (0.9 + 0.9 * f); g.strokeStyle = i % 2 ? '#FFE14A' : '#FFFFFF'; g.lineWidth = max(3, s * 0.08);
+    g.beginPath(); g.moveTo(x + cos(a) * d0, y + sin(a) * d0); g.lineTo(x + cos(a) * d1, y + sin(a) * d1); g.stroke(); }
+  g.restore(); }
