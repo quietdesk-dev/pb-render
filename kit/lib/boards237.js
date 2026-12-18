@@ -57,7 +57,7 @@ export function stabBoard(g, u, o = {}) {
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#0E2A5A'], [1, '#081838']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 1050, 820, 'rgba(60,140,255,0.45)', 0.55);
   for (let i = 0; i < 26; i++) { g.fillStyle = `rgba(160,210,255,${0.15 + 0.2 * rnd(i)})`; g.beginPath(); g.arc(rnd(i + 9) * 1080, fr(rnd(i) - u * 0.04) * 1920, 3 + 4 * rnd(i + 2), 0, 7); g.fill(); }
   const cx = 540, sw = 1 + 0.025 * b, jo = 10 * hit * sin(u * 50);
-  g.save(); g.translate(cx + jo, 0);
+  g.save(); g.translate(cx + jo, 170);
   // the torso (tee), shoulders, the neck + the head (wincing)
   g.save(); g.translate(0, 1150); g.scale(sw, sw); g.translate(0, -1150);
   g.fillStyle = INK; g.beginPath(); g.moveTo(-400, 1900); g.lineTo(-420, 820); g.quadraticCurveTo(-410, 600, -200, 560); g.lineTo(200, 560); g.quadraticCurveTo(410, 600, 420, 820); g.lineTo(400, 1900); g.closePath(); g.fill();
@@ -69,7 +69,9 @@ export function stabBoard(g, u, o = {}) {
   for (const d of [-1, 1]) { g.fillStyle = skin; g.beginPath(); g.ellipse(d * 160, hy + 10, 26, 40, 0, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 6; g.stroke(); }
   const sq = 0.3 + 0.7 * hit; g.strokeStyle = INK; g.lineCap = 'round'; for (const d of [-1, 1]) { g.lineWidth = 12; g.beginPath(); g.moveTo(d * 82, hy - 10); g.lineTo(d * 40, hy - 10 - 14 * sq); g.lineTo(d * 82, hy - 10 + 4 * sq); g.stroke();
     g.lineWidth = 13; g.beginPath(); g.moveTo(d * 100, hy - 66 + 10 * sq); g.lineTo(d * 30, hy - 52 - 12 * sq); g.stroke(); }
-  g.fillStyle = INK; g.beginPath(); g.ellipse(0, hy + 92, 62, 18 + 22 * hit, 0, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(-46, hy + 80, 92, 12 * (0.5 + hit));
+  const mh = 26 + 18 * hit; g.fillStyle = INK; g.beginPath(); g.roundRect(-66, hy + 78, 132, mh, 12); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(-56, hy + 84, 112, mh - 12);
+  g.strokeStyle = INK; g.lineWidth = 4; for (let i = -2; i <= 2; i++) { g.beginPath(); g.moveTo(i * 22, hy + 84); g.lineTo(i * 22, hy + 72 + mh); g.stroke(); } g.beginPath(); g.moveTo(-56, hy + 78 + mh / 2); g.lineTo(56, hy + 78 + mh / 2); g.stroke();
+  g.lineWidth = 9; g.lineCap = 'round'; for (const d of [-1, 1]) { g.beginPath(); g.moveTo(d * 66, hy + 84); g.lineTo(d * 84, hy + 104 + 10 * hit); g.stroke(); }
   // the round cutaway window in his side: the lungs fill, the cracked rib
   const wx = 150, wy = 1120, R = 300; g.save(); g.beginPath(); g.arc(wx, wy, R, 0, 7); g.clip(); g.fillStyle = '#0A1830'; g.fillRect(wx - R, wy - R, 2 * R, 2 * R);
   g.save(); g.globalAlpha = 0.85; lungs(g, wx - 120, wy + 40, 0.78 + 0.2 * b, '#F28AA2'); g.restore();
@@ -135,21 +137,24 @@ export function memeBoard(g, u, o = {}) {
   const skin = o.skin || '#8A5A3C', sh = 6 * sin(u * 60) * (fr(u * 2.2) < 0.25 ? 1 : 0);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#7A3AC8'], [1, '#4A1E8A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 900, 760, 'rgba(255,160,230,0.5)', 0.6);
   for (let i = 0; i < 9; i++) { g.fillStyle = `rgba(255,220,120,${0.25 + 0.2 * rnd(i)})`; g.beginPath(); g.arc(rnd(i + 3) * 1080, rnd(i + 7) * 1920, 30 + 50 * rnd(i), 0, 7); g.fill(); }
-  g.save(); g.translate(540 + sh, 930); g.rotate(-0.05);
+  g.save(); g.translate(540 + sh, 860); g.rotate(-0.04);
   // the phone (whole in frame)
   const W = 640, H = 1260; g.fillStyle = INK; g.beginPath(); g.roundRect(-W / 2 - 16, -H / 2 - 16, W + 32, H + 32, 80); g.fill(); g.fillStyle = '#2A2E3A'; g.beginPath(); g.roundRect(-W / 2 - 6, -H / 2 - 6, W + 12, H + 12, 72); g.fill();
   g.save(); g.beginPath(); g.roundRect(-W / 2 + 14, -H / 2 + 14, W - 28, H - 28, 60); g.clip(); g.fillStyle = '#F2F4FA'; g.fillRect(-W / 2, -H / 2, W, H);
   g.fillStyle = '#3A6AE8'; g.fillRect(-W / 2, -H / 2, W, 170); fitText(g, 'THE BOYS', 0, -H / 2 + 100, 360, 70, { col: '#FFFFFF' });
   // the chat: a new message every 0.3 s pushes the list up
-  const items = ['m0', 'HAHAHA', 'm1', "DON'T LAUGH", 'm2', 'RIB-DICULOUS', 'm0', 'LOL', 'm1', 'HAHAHA'], n = min(items.length, 1 + Math.floor(u / 0.28)), cols = ['#F2703A', '#4AB84A', '#E8C030', '#C84AE8'];
-  let y = H / 2 - 40; const scroll = ss(fr(u / 0.28) / 0.4) * 0;
-  for (let i = n - 1; i >= 0 && y > -H / 2 + 170; i--) { const it = items[i], isM = it[0] === 'm' && it.length === 2, h = isM ? 300 : 110, side = i % 2 ? 1 : -1, pop = i === n - 1 ? ss(fr(u / 0.28) / 0.25 + (u > 0.28 * items.length ? 1 : 0)) : 1;
-    y -= h + 30; const bx = side < 0 ? -W / 2 + 110 : W / 2 - 60 - (isM ? 380 : 360);
-    g.save(); g.translate(bx + 180, y + h / 2); g.scale(pop, pop); g.translate(-(bx + 180), -(y + h / 2));
+  const items = ['m0', 'HAHAHA', 'm1', "DON'T LAUGH", 'm2', 'RIB-DICULOUS', 'm0', 'LOL', 'm1', 'HAHAHA'], n = min(items.length, 2 + Math.floor(u / 0.26)), cols = ['#F2703A', '#4AB84A', '#E8C030', '#C84AE8'];
+  const lim = 1300 - 860, top = -H / 2 + 190, hs = items.map((it) => (it[0] === 'm' && it.length === 2 ? 300 : 110) + 30); let tot = 0; for (let i = 0; i < n; i++) tot += hs[i];
+  const sl = max(0, top + tot - lim), slS = sl > 0 ? sl - (1 - ss(fr(u / 0.26) / 0.3)) * hs[n - 1] * (n < items.length ? 1 : 0) : 0;
+  g.save(); g.beginPath(); g.rect(-W / 2, top - 10, W, lim - top + 10); g.clip(); let y = top - max(0, slS);
+  for (let i = 0; i < n; i++) { const it = items[i], isM = it[0] === 'm' && it.length === 2, h = hs[i] - 30, side = i % 2 ? 1 : -1, pop = i === n - 1 && n < items.length ? ss(fr(u / 0.26) / 0.25) : 1;
+    const bx = side < 0 ? -W / 2 + 110 : W / 2 - 60 - (isM ? 380 : 360);
+    g.save(); g.translate(bx + 180, y + h / 2); g.scale(0.6 + 0.4 * pop, 0.6 + 0.4 * pop); g.translate(-(bx + 180), -(y + h / 2));
     if (side < 0) { g.fillStyle = cols[i % 4]; g.beginPath(); g.arc(-W / 2 + 62, y + h - 34, 34, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 5; g.stroke(); }
     if (isM) meme(g, bx, y, 380, h, +it[1], u); else { g.fillStyle = side < 0 ? '#FFFFFF' : '#3A9AF0'; g.beginPath(); g.roundRect(bx, y, 360, h, 40); g.fill(); g.strokeStyle = INK; g.lineWidth = 5; g.stroke();
       fitText(g, it, bx + 180, y + h / 2 + 3, 310, 70, { col: side < 0 ? '#120e18' : '#FFFFFF' }); }
-    g.restore(); }
+    g.restore(); y += hs[i]; }
+  g.restore();
   g.restore();
   // his hand holds it: the thumb over the left edge, the fingers round the right edge, the palm below
   g.fillStyle = INK; g.beginPath(); g.ellipse(90, H / 2 + 120, 300, 150, -0.15, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(90, H / 2 + 120, 286, 136, -0.15, 0, 7); g.fill();
@@ -157,7 +162,7 @@ export function memeBoard(g, u, o = {}) {
   g.save(); g.translate(-W / 2 + 10, H / 2 - 120); g.rotate(-0.5); g.fillStyle = INK; g.beginPath(); g.roundRect(-50, -170, 108, 230, 54); g.fill(); g.fillStyle = skin; g.beginPath(); g.roundRect(-42, -162, 92, 214, 46); g.fill(); g.restore();
   g.fillStyle = '#2F7FD8'; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(-160, 1000); g.lineTo(-40, H / 2 + 150); g.lineTo(330, H / 2 + 120); g.lineTo(420, 1000); g.closePath(); g.fill(); g.stroke();
   g.restore();
-  buzz(g, 540 + sh, 930, 2.4, u);
+  buzz(g, 540 + sh, 300, 4.4, u);
   grain(g, u); vig(g, 0.25);
 }
 
