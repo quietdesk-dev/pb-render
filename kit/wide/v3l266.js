@@ -11,7 +11,7 @@ const ANG = ['car_p', 'clinic_d', 'street_c', 'diner2_a', 'car_w', 'car_s', 'car
 const X = await S0('s266-spilled-hot-coffee', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.girlC, kind: 'tee', top: '#3FA8E8', pants: '#2F3A5A', s: 0.9 };                                   // never change skin for a gag
-CAST.mom = { ...REAL_CAST.girlA, skin: REAL_CAST.girlC.skin, hairCol: REAL_CAST.girlC.hairCol, hair: 'long', blush: 0, kind: 'sweater', top: '#2E9E8A', pants: '#3A3F5A', s: 1.02 };   // family: same skin + hair colour; adult size
+CAST.mom = { ...REAL_CAST.girlA, skin: REAL_CAST.girlC.skin, hairCol: REAL_CAST.girlC.hairCol, hair: 'bun', glasses: '#5A3A2A', blush: 0, kind: 'sweater', top: '#2E9E8A', pants: '#3A3F5A', s: 1.02 };   // family: same skin + hair colour; adult size
 CAST.doc = { ...REAL_CAST.docB };
 CAST.server = { ...REAL_CAST.guyC, kind: 'polo', top: '#E8503A', pants: '#2A2E3A' };
 CAST.jog = { ...REAL_CAST.guyB, kind: 'tee', top: '#E83A3A', pants: '#2A2E5A' };
@@ -19,12 +19,12 @@ CAST.jog = { ...REAL_CAST.guyB, kind: 'tee', top: '#E83A3A', pants: '#2A2E5A' };
 const lowB = (P, dx = 14) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + dx, S[1] + 56], 0.2); };
 // spill266 {tip, bump}: the cup in the front fist at chest height; on o.bump a jolt, on o.tip she flinches (lean back, gasp) while the cup tips onto her forearm
 ACTIONS.spill266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), tip = ss((t - (o.tip ?? 0.15)) / 0.25), bump = o.bump != null ? max(0, sin(PI * cl((t - o.bump) / 0.35))) : 0;
-  reach(P, 'F', [S[0] + 30, S[1] + 36 - 5 * bump], 0.6); P.hF = 'fist';
+  reach(P, 'F', [S[0] + 30, S[1] + (o.hi ?? 36) - 5 * bump], 0.6); P.hF = 'fist';
   reach(P, 'B', [S[0] + lerp(14, 22, tip), S[1] + lerp(56, 50, tip)], 0.2); P.hB = 'open';
   P.lean -= 0.07 * tip + 0.05 * bump; P.head += -0.05 * tip + 0.03 * sin(t * 10) * tip + 0.06 * bump; P.ex = tip > 0.4 ? 'pain' : (bump > 0.3 ? 'shocked' : (o.ex || 'happy')); P.mouth = tip > 0.4 ? 0.6 : 0.1; P.mouthO = tip > 0.4 ? 1 : 0; return P; };
 // armUp266 {happy, look}: the front forearm raised in front of her chest, she looks down at it (scared / puzzled / relieved), the back hand low
 ACTIONS.armUp266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3);
-  reach(P, 'F', [S[0] + 30, S[1] + lerp(44, 34, k) + 1.5 * sin(t * 3)], 0.15 + 0.15 * sin(t * 2.2) * (o.turn || 0)); P.hF = 'open'; lowB(P);
+  reach(P, 'F', [S[0] + 30, S[1] + lerp(30, 20, k) + 1.5 * sin(t * 3)], 0.15 + 0.15 * sin(t * 2.2) * (o.turn || 0)); P.hF = 'open'; lowB(P);
   P.head += 0.12 + 0.03 * sin(t * 2.5); P.ex = o.ex || (o.happy ? 'happy' : 'worried'); P.mouth = o.happy ? 0.3 : 0.15; P.mouthO = o.happy ? 0 : 1; return P; };
 // walk266: the walk legs (Mixamo) + a relaxed arm swing, cheerful
 ACTIONS.walk266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), W = ACTIONS.walk(t, { rate: o.rate || 0.45 }); P.lF = W.lF; P.lB = W.lB; P.rx = W.rx; P.ry = W.ry; P.dx = W.dx;
@@ -47,7 +47,7 @@ ACTIONS.door266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
 ACTIONS.docNo266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), wag = sin(max(0, t - 0.3) * 2 * PI * 1.6); reach(P, 'F', [S[0] + 32 + 4 * wag, S[1] + 34], 0.1 * wag); P.hF = 'open'; lowB(P);
   P.head = 0.06 + 0.06 * wag; P.ex = 'sad'; P.mouth = 0.15; return P; };
 // slump266: seated, slumped low, the head tipped back, the patched forearm on her lap, bored
-ACTIONS.slump266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 52], 0.1); P.hF = 'open'; lowB(P);
+ACTIONS.slump266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 28, S[1] + 18], 0.1); P.hF = 'open'; lowB(P);
   P.lean -= 0.1; P.head = -0.1 + 0.03 * sin(t * 1.5); P.ex = 'tired'; P.mouth = 0.05; return P; };
 // tense266: mom at the wheel, chin forward, eyes locked on the road
 ACTIONS.tense266 = (t, o = {}) => { const P = ACTIONS.drive(t, o); P.head = 0.14 + 0.01 * sin(t * 20); P.ex = 'focus'; P.mouth = 0; return P; };
@@ -56,6 +56,7 @@ export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
+  const slide = (p, dx) => { p.x += dx; p.hx += dx; return p; };
   const J = (p, act, o, t0, t, nm) => X.jointAt(p, act, t - t0, o, nm);
   const cK = (p) => 0.065 * p.r;
   // the to-go cup in the front fist (centre = the grip), tipped by rot(t)
@@ -79,7 +80,7 @@ export default function spec() {
   const tL4 = w(4, 'Coffee') - 0.05, t9 = w(4, 'through') - 0.05, tL5 = w(5, 'Her') - 0.05, t11 = w(5, 'and') - 0.05, t12 = w(5, 'which') - 0.05;
   const tL6 = w(6, 'At') - 0.05, t14 = w(6, 'burn') - 0.15, tL7 = w(7, 'Surgeons') - 0.05, t16 = w(7, 'and') - 0.05, tGag = w(8, 'Now') - 0.05, tJog = w(8, 'a') - 0.05;
   // ---------- V1 FRAME 0: in the passenger seat the cup tips, hot coffee runs down her forearm, steam, she gasps (car_p) ----------
-  const CP = 'car_p', E1 = { tip: 0.15 }, T1 = -0.1, q1 = sit(CP, carRider(X, CP, 'hero', -1, 'spill266', E1)), p1 = q1.p, z1 = X.headZ(p1, 420), rot1 = (t) => -0.95 * ss((t - T1 - E1.tip) / 0.25);
+  const CP = 'car_p', E1 = { tip: 0.1 }, T1 = -0.3, q1 = sit(CP, carRider(X, CP, 'hero', -1, 'spill266', E1)), p1 = q1.p, z1 = X.headZ(p1, 420), rot1 = (t) => -0.95 * ss((t - T1 - E1.tip) / 0.25);
   X.shot(CP, 0, t2, { label: '1 the cup tips: coffee down her arm (frame 0)', cam: X.KC(0, [[0, p1.hx, p1.hy + 0.6 * p1.r, z1 * 0.97], [t2, p1.hx, p1.hy + 0.55 * p1.r, z1 * 1.05]]),
     people: [X.who('me', p1, [[T1, 'spill266', q1.o]])], fore: [layer(CP, 'dash'), cupAt(p1, 'spill266', q1.o, T1, rot1)] });
   X.tops(0, t2, [spillFx(p1, 'spill266', q1.o, T1, E1.tip + 0.1, rot1)]);
@@ -91,17 +92,17 @@ export default function spec() {
     people: [X.who('me', p2, [[t2, 'armUp266', A2]])] });
   X.tops(t2, tH, [flush(p2, 'armUp266', A2, t2, () => 0.22), patch(p2, 'armUp266', A2, t2)]);
   // ---------- V3 "Here's what happened. On the way to school,": she walks along the sidewalk, tracked (street_c) ----------
-  const SC = 'street_c', slide = (p, dx) => { p.x += dx; p.hx += dx; return p; }, W3 = { rate: 0.45 }, T3 = tH - 0.4, p3 = slide(standOn(X, SC, 'walk', 'hero', 'walk266', W3, -1), 430), z3 = X.headZ(p3, 400);
+  const SC = 'street_c', W3 = { rate: 0.45 }, T3 = tH - 0.4, p3 = slide(standOn(X, SC, 'walk', 'hero', 'walk266', W3, -1), 430), z3 = X.headZ(p3, 400);
   const hx3 = (t) => { const Jh = X.jointAt(p3, 'walk266', t - T3, W3, 'Hd'), d = (ACTIONS.walk266(t - T3, W3).dx || 0) * p3.f * p3.sc; return Jh[0] + d; };
   X.shot(SC, tH, t4, { label: '3 on the way to school (walking, tracked)', cam: X.KC(tH, [[tH, hx3(tH) - 0.5 * p3.r, p3.hy + 1.8 * p3.r, z3 * 0.97], [t4, hx3(t4) - 0.5 * p3.r, p3.hy + 1.7 * p3.r, z3 * 1.04, (u) => u]]),
     people: [{ ...X.who('me', p3, [[T3, 'walk266', W3]]), yaw: 0.4 }] });
   // ---------- V4 she grabs a hot coffee from the diner: standing behind the table, the cup comes up on 'grabs' (diner2_a, day covers) ----------
-  const DN = 'diner2_a', tbD = pt(DN, 'tableTop')[1], hD = pt(DN, 'head'), lift = 1.3 * (pt(DN, 'chest')[1] - hD[1]);
-  const p4 = X.place(DN, [hD[0] - 40, hD[1] - lift, ppm(DN, 'head')], 'hero', 'grab266', {}, 0.25, 1), z4 = X.headZ(p4, 420), sc4 = cK(p4);
+  const DN = 'diner2_a', tbD = pt(DN, 'tableTop')[1], hD = pt(DN, 'head'), lift = 0.8 * (pt(DN, 'chest')[1] - hD[1]);
+  const p4 = X.place(DN, [hD[0] - 40, hD[1] - lift, ppm(DN, 'head')], 'hero', 'grab266', {}, 0.25, 1), z4 = min(X.headZ(p4, 420), 1920 * 0.6 / (tbD - p4.hy + 0.2 * p4.r)), sc4 = cK(p4), cy4 = p4.hy - 1.3 * p4.r + 0.5 * 1920 / z4;
   const G4 = { at: w(2, 'grabs') - t4 - 0.1, rest: (tbD - 20 - 6 * sc4 - p4.y) / p4.sc };
   const steam4 = (g, tl, v, t) => { const c = J(p4, 'grab266', G4, t4, t, 'CF'), a = 1 - ss((t - t4 - G4.at) / 0.3); if (a > 0.02) B.steam266(g, c[0] + 0.1 * p4.r, c[1] - 9 * sc4, 0.3 * p4.r, t, a); };
   X.whip(t4, { dx: -150 });
-  X.shot(DN, t4, tL3, { label: '4 she grabs a hot coffee (diner)', cam: X.KC(t4, [[t4, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.97], [tL3, p4.hx + 0.2 * p4.r, p4.hy + 1.25 * p4.r, z4 * 1.04]]),
+  X.shot(DN, t4, tL3, { label: '4 she grabs a hot coffee (diner)', cam: X.KC(t4, [[t4, p4.hx + 0.2 * p4.r, cy4, z4 * 0.97], [tL3, p4.hx + 0.2 * p4.r, cy4 - 0.05 * p4.r, z4 * 1.02]]),
     people: [X.who('me', p4, [[t4, 'grab266', G4]], { clipBelow: tbD - 2 })], fore: [layer(DN, 'mid'), cupAt(p4, 'grab266', G4, t4), steam4] });
   keyAt(t4, tL3, 'cup', p4, 'grab266', G4, t4, 'CF', 0.35 * p4.r, 0.45 * p4.r);
   // ---------- V5 in the car, her mom: the wide through the windshield, mom drives, she rides holding the cup (car_w <= 1.5 s, framed on her) ----------
@@ -115,7 +116,7 @@ export default function spec() {
     people: [X.who('mom', pD6, [[t6 - 1, qD6.act, qD6.o]])], fore: [layer(CS, 'console')] });
   X.shake(w(3, 'bump'), 14, 0.45);
   // ---------- V7 and the coffee pours down her arm: the rider profile, the cup tips on 'pours' (car_ps) ----------
-  const CQ = 'car_ps', E7 = { bump: 0.0, tip: w(3, 'pours') - t7 - 0.1 }, q7 = sit(CQ, carRider(X, CQ, 'hero', -1, 'spill266', E7)), p7 = q7.p, z7 = X.headZ(p7, 420), rot7 = (t) => -0.95 * ss((t - t7 - E7.tip) / 0.25);
+  const CQ = 'car_ps', E7 = { bump: 0.0, hi: 16, tip: w(3, 'pours') - t7 - 0.1 }, q7 = sit(CQ, carRider(X, CQ, 'hero', -1, 'spill266', E7)), p7 = q7.p, z7 = X.headZ(p7, 420), rot7 = (t) => -0.95 * ss((t - t7 - E7.tip) / 0.25);
   X.whip(t7, { dx: -150 });
   X.shot(CQ, t7, tL4, { label: '7 the coffee pours down her arm (profile)', cam: X.KC(t7, [[t7, p7.hx + 0.8 * p7.r * p7.f, p7.hy + 1.3 * p7.r, z7 * 0.97], [tL4, p7.hx + 0.75 * p7.r * p7.f, p7.hy + 1.25 * p7.r, z7 * 1.05]]),
     people: [X.who('me', p7, [[t7, 'spill266', q7.o]])], fore: [layer(CQ, 'console'), cupAt(p7, 'spill266', q7.o, t7, rot7)] });
@@ -123,20 +124,21 @@ export default function spec() {
   keyAt(t7, tL4, 'cup', p7, 'spill266', q7.o, t7, 'CF', 0.35 * p7.r, 0.45 * p7.r);
   // ---------- V8 coffee can be hot enough: the server pours a steaming stream into a to-go cup on the table (diner_b, another subject) ----------
   const DB = 'diner_b', hB = pt(DB, 'head'), liftB = 1.15 * (pt(DB, 'chest')[1] - hB[1]), p8 = X.place(DB, [hB[0], hB[1] - liftB, ppm(DB, 'head')], 'server', 'pour266', {}, 0.25, 1), z8 = X.headZ(p8, 400), s8 = 0.07 * p8.r;
-  const clipB = pt(DB, 'tableTop')[1] - 200, grip8 = J(p8, 'pour266', {}, tL4, tL4 + 0.5, 'CF'), th8 = 0.5 * p8.f, spout = [grip8[0] + (10 * cos(th8) + 5 * sin(th8)) * s8 * p8.f, grip8[1] + (10 * sin(th8) * p8.f - 5 * cos(th8)) * s8], cup8 = [spout[0], clipB + 40];
+  const grip8 = J(p8, 'pour266', {}, tL4, tL4 + 0.5, 'CF'), th8 = 0.5 * p8.f, spout = [grip8[0] + (10 * cos(th8) + 5 * sin(th8)) * s8 * p8.f, grip8[1] + (10 * sin(th8) * p8.f - 5 * cos(th8)) * s8], clipB = grip8[1] + 1.3 * p8.r, cup8 = [spout[0], clipB];
+  const counter8 = (g) => B.counter266(g, p8.hx - 1400, p8.hx + 1400, clipB, 900);
   const pot8 = (g, tl, v, t) => { const c = J(p8, 'pour266', {}, tL4, t, 'CF'); g.save(); g.translate(c[0], c[1]); g.rotate(th8); g.scale(s8 * p8.f, s8); B.pot266(g); g.restore(); };
   const stream8 = (g, tl, v, t) => { const c = J(p8, 'pour266', {}, tL4, t, 'CF'), sp = [c[0] + spout[0] - grip8[0], c[1] + spout[1] - grip8[1]], top = cup8[1] - 8 * 1.3 * s8;
     g.save(); g.lineCap = 'round'; g.strokeStyle = '#5A2E14'; g.lineWidth = 0.09 * p8.r; g.beginPath(); g.moveTo(...sp); g.quadraticCurveTo(sp[0] + 4, (sp[1] + top) / 2, cup8[0], top); g.stroke(); g.restore();
     g.save(); g.translate(cup8[0], cup8[1] - 6 * 1.3 * s8); g.scale(1.3 * s8, 1.3 * s8); B.toGo(g); g.restore(); B.steam266(g, cup8[0], top - 0.1 * p8.r, 0.3 * p8.r, t); };
   X.whip(tL4, { dx: 150 });
   X.shot(DB, tL4, t9, { label: '8 coffee can be hot enough (the server pours)', cam: X.KC(tL4, [[tL4, p8.hx + 0.4 * p8.r * p8.f, p8.hy + 1.4 * p8.r, z8 * 0.97], [t9, p8.hx + 0.4 * p8.r * p8.f, p8.hy + 1.35 * p8.r, z8 * 1.04]]),
-    people: [X.who('server', p8, [[tL4, 'pour266', {}]], { clipBelow: clipB })], fore: [layer(DB, 'mid'), stream8, pot8] });
+    people: [X.who('server', p8, [[tL4, 'pour266', {}]], { clipBelow: clipB })], fore: [counter8, stream8, pot8] });
   X.key(tL4, t9, 'cup', () => [cup8[0] - 5 * 1.3 * s8, cup8[1] - 14 * 1.3 * s8, cup8[0] + 5 * 1.3 * s8, cup8[1]]);
   // ---------- V9 [board] to burn through every layer of skin in seconds ----------
   X.whip(t9, { zoom: 0.16 });
   X.board(B.heatBoard, t9, tL5, { label: '9 board: the heat sinks through every layer', bg: '#FFB347', cam: X.KC(t9, [[t9, 540, 960, 1.0], [tL5, 540, 980, 1.05]], false) });
   // ---------- V10 her mom pulls over: the car at the curb, mom hurries to the passenger door (street_w wide <= 1.5 s) ----------
-  const SW = 'street_w', p10 = standOn(X, SW, 'car', 'mom', 'door266', {}, -1), z10 = X.headZ(p10, 210);
+  const SW = 'street_w', p10 = slide(standOn(X, SW, 'car', 'mom', 'door266', {}, -1), -230), z10 = X.headZ(p10, 210);
   X.whip(tL5, { dx: -150 });
   X.shot(SW, tL5, t11, { label: '10 her mom pulls over (wide)', cam: X.KC(tL5, [[tL5, p10.hx - 1.2 * p10.r, p10.hy + 2.6 * p10.r, z10 * 0.98], [t11, p10.hx - 1.2 * p10.r, p10.hy + 2.6 * p10.r, z10 * 1.03]]),
     people: [X.who('mom', p10, [[tL5, 'door266', {}]])], fore: [layer(SW, 'car')] });
@@ -174,7 +176,7 @@ export default function spec() {
     people: [X.who('mom', pD, [[tGag - 1, 'tense266', qD17.o]])], fore: [layer(CDd, 'dash')] });
   // ---------- V18 a guy jogging passes them: she slumps in the rider profile, a jogger runs past her window, ahead of the car (car_ps) ----------
   const q18 = sit(CQ, carRider(X, CQ, 'hero', -1, 'slump266', {})), p18 = q18.p, z18 = X.headZ(p18, 360), sill = 1285;
-  const pJ = X.place(CQ, [880, 960, 900], 'jog', 'run', { rate: 1 }, 0.25, -1), spJ = abs((ACTIONS.run(1, { rate: 1 }).dx || 1) * pJ.sc), rJ = 170 / max(0.5, END - tJog) / spJ;
+  const pJ = X.place(CQ, [850, 960, 900], 'jog', 'run', { rate: 1 }, 0.25, -1), spJ = abs((ACTIONS.run(1, { rate: 1 }).dx || 1) * pJ.sc), rJ = 230 / max(0.5, END - tJog) / spJ;
   X.shot(CQ, tJog, END, { label: '18 gag: a guy jogging passes them', cam: X.KC(tJog, [[tJog, p18.hx + 0.9 * p18.r * p18.f, p18.hy + 0.9 * p18.r, z18], [END, p18.hx + 0.9 * p18.r * p18.f, p18.hy + 0.9 * p18.r, z18 * 1.03]]),
     people: [X.who('jog', pJ, [[tJog, 'run', { rate: rJ }]], { clipBelow: sill }), X.who('me', p18, [[tJog, 'slump266', q18.o]])], fore: [layer(CQ, 'console')] });
   X.tops(tJog, END, [patch(p18, 'slump266', q18.o, tJog)]);
