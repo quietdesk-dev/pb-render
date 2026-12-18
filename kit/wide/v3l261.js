@@ -161,8 +161,8 @@ export default function spec() {
     people: [X.who('pal', mf, [[c16, 'present261', {}]], { clipBelow: hipB }), { ...X.who('me', p17, [[c16, 'stare261', q17.o]], { clipBelow: pt(LB, 'tableTop')[1] - 12 }), front: true, yaw: mf.hx > p17.hx ? 0.7 : -0.7 }], fore: [layer(LB, 'couch')] });
   X.key(c16, END, 'bowl', (t) => { const k = bowl17(t ?? c16); return [k.x - 152 * k.s, k.y - 255 * k.s, k.x + 152 * k.s, k.y + 6 * k.s]; });
   X.tops(c16, END, [(g, a, b, t) => { const k = bowl17(t); B.saladBowl(g, k.x, k.y, k.s, t, { bow: 1, plastic: 1 });
-    for (const h of [k.a, k.b]) { const r = mf.r; g.save(); g.translate(h[0] + (h === k.a ? 1 : -1) * Math.sign(k.b[0] - k.a[0]) * 0.06 * r, h[1] - 0.02 * r); g.fillStyle = SK17; g.lineWidth = 0.035 * r; g.strokeStyle = INK;   // fingers curled over the rim at each hand
-      g.beginPath(); g.ellipse(0, 0, 0.13 * r, 0.15 * r, 0, 0, 7); g.fill(); g.stroke(); g.lineWidth = 0.025 * r; for (const d of [-0.06, 0.06]) { g.beginPath(); g.moveTo(d * r, -0.02 * r); g.lineTo(d * r, 0.1 * r); g.stroke(); } g.restore(); } }]);
+    for (const h of [k.a, k.b]) { const r = mf.r; g.save(); g.translate(h[0], h[1]); g.fillStyle = SK17; g.lineWidth = 0.035 * r; g.strokeStyle = INK;   // fingers curled over the rim at each hand
+      g.beginPath(); g.ellipse(0, 0, 0.2 * r, 0.2 * r, 0, 0, 7); g.fill(); g.stroke(); g.lineWidth = 0.025 * r; for (const d of [-0.08, 0, 0.08]) { g.beginPath(); g.moveTo(d * r, -0.04 * r); g.lineTo(d * r, 0.13 * r); g.stroke(); } g.restore(); } }]);
   // ---------- plates: the diner neon over the contest banner + the germ clock for the fork; seats ----------
   regPlate(DN, (g, tl, v, so, t) => { B.G.t = t; B.G.germs = t > c4 - 0.1 && t < c5 + 0.1 ? 1 : 0; B.neonCover(g, pt(DN, 'banner'), t); (SE[DN] || []).forEach((f) => f()); });
   for (const a of ANG) if (a !== DN) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
