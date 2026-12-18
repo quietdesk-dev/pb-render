@@ -71,7 +71,7 @@ export default function spec() {
   const zD = min(X.headZ(pF1, 330), 1080 / (abs(pF2.hx - pF1.hx) + 3.6 * pF1.r)), cxD = (pF1.hx + pF2.hx) / 2, cyD = (pF1.hy + pF2.hy) / 2 + 1.3 * pF1.r;
   const friends = (t0, a1, o1, a2, o2) => [{ ...X.who('f1', pF1, [[t0, a1, o1]], { clipBelow: clipD }), yaw: 0.5 }, { ...X.who('f2', pF2, [[t0, a2, o2]], { clipBelow: clipD }), yaw: 0.5 }];
   X.whip(tL2, { dx: 150 });
-  X.shot(DA, tL2, tEyes, { label: '4 his friends wait at the diner', cam: X.KC(tL2, [[tL2, cxD, 1650, 0.93], [tEyes, cxD, 1640, 0.97]]), people: friends(tL2 - 1, 'phone', {}, 'calmWatch', { ex: 'tired' }), fore: [layer(DA, 'mid')] });
+  X.shot(DA, tL2, tEyes, { label: '4 his friends wait at the diner', cam: X.KC(tL2, [[tL2, cxD + 90, 1650, 0.93], [tEyes, cxD + 90, 1640, 0.96]]), people: friends(tL2 - 1, 'phone', {}, 'calmWatch', { ex: 'tired' }), fore: [layer(DA, 'mid')] });
   // ---------- V5 eyes glued to his phone: closer on him walking, the phone glow on his face (street_c, tracking) ----------
   const T5 = tEyes - 0.2, W5 = { walk: 1, rate: 0.45 }, p5 = slide(standOn(X, SC, 'walk', 'hero', 'text242', W5, -1), 380), z5 = X.headZ(p5, 380), hx5 = (t) => JX(p5, 'text242', W5, T5)(t)[0];
   const phGlow = (p, act, o, t0) => (g, tl, v, t) => { const h = JX(p, act, o, t0, 'CF')(t); glow(g, h[0], h[1] - 0.4 * p.r, 1.4 * p.r, 'rgba(120,220,255,0.8)', 0.4 + 0.1 * sin(t * 5)); };
@@ -141,8 +141,8 @@ export default function spec() {
   X.whip(tHits9, { zoom: 0.16 });
   X.board(BX.chatBoard, tHits9, tGag, { label: '18 board: he hits send', bg: '#3FB8C8', diagram: false, o: { mode: 'send', sendAt: tSend - tHits9 }, cam: X.KC(tHits9, [[tHits9, 540, 960, 1.0], [tGag, 540, 960, 1.05]], false) });
   // ---------- V19 THE GAG (hard cut, music stops, low hit): at the diner the friends' phone pops "running a little late"; they stare at it ----------
-  const HS = { prop: 'phone', at: 0 }, bub = (g, tl, v, t) => { const k = ss((t - tGag - 0.1) / 0.3); BX.msgBubble(g, cxD, 950, 900, 190, 'running a little late', k); };
-  X.shot(DA, tGag, END, { label: '19 gag: the friends get "running a little late"', cam: X.KC(tGag, [[tGag, cxD, 1650, 0.95], [END, cxD, 1640, 0.99]]),
+  const HS = { prop: 'phone', at: 0 }, bub = (g, tl, v, t) => { const k = ss((t - tGag - 0.1) / 0.3); BX.msgBubble(g, cxD + 90, 950, 900, 190, 'running a little late', k); };
+  X.shot(DA, tGag, END, { label: '19 gag: the friends get "running a little late"', cam: X.KC(tGag, [[tGag, cxD + 90, 1650, 0.95], [END, cxD + 90, 1640, 0.98]]),
     people: friends(tGag - 0.4, 'holdShow', HS, 'calmWatch', { ex: 'shocked' }), fore: [layer(DA, 'mid'), bub] });
   // ---------- plates: the ER alarm / calm monitor, the red hand, the speed streaks, the crosswalk ----------
   regPlate(EA, (g, tl, v, so, t) => { const M = pt(EA, 'monitor'); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); else glow(g, M[0], M[1], 300, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
