@@ -81,18 +81,18 @@ export function earBoard(g, u, o = {}) {
   for (let i = 0; i < N; i++) { const home = [POD[0] - 70 + i * 24, POD[1] + 4 - 14 * (i % 2) - 22 * sin((i + 0.5) / N * PI)], lag = i * 0.045;
     const k = cl(travel * (1 + N * 0.045) - lag), p = pathPt(min(0.97, 0.06 + 0.92 * k) - 0.012 * i), shake = (1 - loose) * (back ? 0 : 1) * 4 * sin(u * 40 + i);
     const x = lerp(home[0], p[0], ss(k * 3) * (k > 0 ? 1 : 0)) + shake, y = lerp(home[1], p[1], ss(k * 3) * (k > 0 ? 1 : 0)) - (back ? 0 : 6 * loose * (1 - ss(k * 3)) * abs(sin(u * 12 + i)));
-    crystal(g, x, y, 24 + 6 * (i % 3), u * (1 + i % 3) * (k > 0 && k < 1 ? 3 : 0.3) + i, 0.5 + 0.5 * sin(u * 7 + i * 2)); }
+    crystal(g, x, y, 34 + 8 * (i % 3), u * (1 + i % 3) * (k > 0 && k < 1 ? 3 : 0.3) + i, 0.5 + 0.5 * sin(u * 7 + i * 2)); }
   if (!back && loose > 0.2 && travel < 0.2) for (let i = 0; i < 6; i++) { const an = i / 6 * 2 * PI + u, r = 150 + 60 * fr2(u * 2 + i * 0.3); g.strokeStyle = `rgba(255,255,255,${0.6 * (1 - fr2(u * 2 + i * 0.3))})`; g.lineWidth = 6; g.beginPath(); g.moveTo(POD[0] + cos(an) * r * 0.8, POD[1] + sin(an) * r * 0.5); g.lineTo(POD[0] + cos(an) * r, POD[1] + sin(an) * r * 0.62); g.stroke(); }
   tag(g, 'INSIDE HIS EAR', 540, 300, 560, 110, '#FFFFFF', ss(u / 0.3));
-  if (!back) tag(g, 'WRONG TUBE', 700, 1690, 470, 110, '#FF6A5A', ss((u - rl - 0.6) / 0.3));
+  if (!back) tag(g, 'WRONG TUBE', 700, 1690, 470, 110, '#FF6A5A', ss((u - rl - 0.35) / 0.3));
   else tag(g, 'BACK IN PLACE', 540, 1690, 560, 110, '#6CE08A', ss((u - 1.05) / 0.3));
   vig(g, 0.35); grain(g, u); }
 const fr2 = (x) => ((x % 1) + 1) % 1;
 
 // ---------- plate-px props ----------
-// swirl: 3 dizzy arcs circling OUTSIDE a head (radius 1.45-1.9 r round its centre), a = alpha
+// swirl: 3 dizzy arcs circling ABOVE a head (a flat halo 1.05 r over its centre, lowest point ~0.67 r above it: clear of the eyes), a = alpha
 export function swirl(g, hx, hy, r, t, a = 1) { if (a <= 0) return; g.save(); g.lineCap = 'round'; g.globalAlpha = a;
-  for (let i = 0; i < 3; i++) { const R = (1.45 + 0.2 * i) * r, a0 = t * (5 - i) + i * 2.1; g.strokeStyle = INK; g.lineWidth = 0.16 * r; g.beginPath(); g.ellipse(hx, hy - 0.2 * r, R, R * 0.42, 0, a0, a0 + 1.6); g.stroke();
+  for (let i = 0; i < 3; i++) { const R = (1.05 + 0.16 * i) * r, a0 = t * (5 - i) + i * 2.1; g.strokeStyle = INK; g.lineWidth = 0.16 * r; g.beginPath(); g.ellipse(hx, hy - 1.05 * r, R, R * 0.28, 0, a0, a0 + 1.6); g.stroke();
     g.strokeStyle = ['#FFFFFF', '#FFD24A', '#7FE0FF'][i]; g.lineWidth = 0.09 * r; g.stroke(); }
   g.restore(); }
 // phoneFlat: the phone lying face-up on the nightstand top (x, y = top centre), buzzing (u = s), alarm rings
