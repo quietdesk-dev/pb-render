@@ -155,20 +155,20 @@ export default function spec() {
     g.save(); g.translate(c[0], c[1]); g.rotate(a); g.fillStyle = '#C8CCD8'; g.strokeStyle = INK; g.lineWidth = 0.04 * r; g.beginPath(); g.roundRect(-0.15 * r, -0.06 * r, 0.5 * r, 0.12 * r, 0.05 * r); g.fill(); g.stroke(); g.restore();
     if (on > 0) { g.save(); g.globalAlpha = 0.45 * on; g.fillStyle = 'rgba(255,255,220,1)'; const tip = [c[0] + cos(a) * 0.35 * r, c[1] + sin(a) * 0.35 * r]; g.beginPath(); g.moveTo(tip[0], tip[1]); g.lineTo(E[0] + 0.22 * r * sin(a), E[1] - 0.22 * r * cos(a)); g.lineTo(E[0] - 0.22 * r * sin(a), E[1] + 0.22 * r * cos(a)); g.closePath(); g.fill(); g.restore(); glow(g, E[0], E[1], 0.6 * r, 'rgba(255,255,230,0.95)', 0.5 * on); } };
   const eyeIn = (pp, x, y) => [(x - pp.x) / (pp.sc * pp.f), (y - pp.y) / pp.sc];
-  const p17 = standOn(X, YC, 'bed', 'hero', 'squint221', {}, 1), gap = 3.0 * p17.r, T17 = tL9 - 0.2;
+  const p17 = standOn(X, YC, 'bed', 'hero', 'squint221', {}, 1), gap = 2.3 * (p17.rh || p17.r), T17 = tL9 - 0.2;
   const pM = X.place(YC, [p17.hx + gap, p17.hy + 0.15 * p17.r, ppm(YC, 'bedHead')], 'medic221', 'medic221', {}, 0.25, -1), E17 = [p17.hx + 0.35 * p17.r, p17.hy - 0.05 * p17.r];
   const O17 = { at: tShines - tL9 - 0.2, eye: eyeIn(pM, E17[0], E17[1]) };
-  const zz17 = min(X.headZ(p17, 400), 1080 / (gap + 5.0 * p17.r)), cx17 = p17.hx + gap / 2, cy17 = p17.hy + 0.6 * p17.r;
+  const zz17 = X.headZ(p17, 380), cx17 = p17.hx + gap / 2, cy17 = p17.hy + (960 - 860) / zz17;
   X.whip(tL9, { dx: -150 });
   X.shot(YC, tL9, tGag, { label: '17 a paramedic shines a light in his eyes (two-shot at the stand)', so: { lights: 1 }, cam: X.KC(tL9, [[tL9, cx17, cy17, zz17 * 0.96], [tGag, cx17, cy17, zz17 * 1.03]]),
     people: [X.who('me', p17, [[tL9 - 0.4, 'squint221', {}]]), X.who('medic', pM, [[T17, 'medic221', O17]])], fore: [layer(YC, 'bed'), patch(cx17, p17.r / 31, 8), pen(pM, 'medic221', O17, T17, () => E17)] });
   X.key(tL9, tGag, 'penlight', (t) => { const c = X.jointAt(pM, 'medic221', t - T17, O17, 'CF'), r = pM.rh || pM.r; return [c[0] - 0.4 * r, c[1] - 0.3 * r, c[0] + 0.4 * r, c[1] + 0.3 * r]; });
   // ---------- V18 THE GAG (hard cut, music stops): the reverse side, at the stand's counter piled with pumpkins: ACHOO right in her face (yard_b) ----------
-  const YB = 'yard_b', T18 = tGag - 0.1, O18 = { at: tSnz9 - T18 + 0.12 }, p18 = standOn(X, YB, 'cook', 'hero', 'sneezeStand221', O18, -1), gap18 = 3.0 * p18.r, grd = pt(YB, 'griddle');
+  const YB = 'yard_b', T18 = tGag - 0.1, O18 = { at: tSnz9 - T18 + 0.12 }, p18 = standOn(X, YB, 'cook', 'hero', 'sneezeStand221', O18, -1), gap18 = 2.2 * (p18.rh || p18.r), grd = pt(YB, 'griddle');
   const pM2 = X.place(YB, [p18.hx - gap18, p18.hy + 0.15 * p18.r, ppm(YB, 'cookHead')], 'medic221', 'medic221', {}, 0.25, 1), E18 = [p18.hx - 0.35 * p18.r, p18.hy - 0.05 * p18.r];
   const O18m = { at: -1, eye: eyeIn(pM2, E18[0], E18[1]), hitAt: tSnz9 - T18 + 0.25 };
-  const zz18 = min(X.headZ(p18, 400), 1080 / (gap18 + 5.0 * p18.r)), cx18 = p18.hx - gap18 / 2, cy18 = p18.hy + 1.0 * p18.r;
-  const counter = (g) => { const s = p18.r / 31; for (let i = 0; i < 9; i++) BX.pumpkin(g, cx18 + (i - 4) * 70 * s + 10 * s * (i % 2), grd[1] - 40 * s - 18 * s * (i % 2), (17 + 4 * (i % 3)) * s, i, 0.15 * (i % 3 - 1)); };
+  const zz18 = X.headZ(p18, 380), cx18 = p18.hx - gap18 / 2, cy18 = p18.hy + (960 - 820) / zz18;
+  const counter = (g) => { const s = p18.r / 31; for (let i = 0; i < 4; i++) BX.pumpkin(g, cx18 + (i < 2 ? -1 : 1) * (300 + 60 * (i % 2)) * s, grd[1] - 30 * s - 10 * s * (i % 2), (8 + 2 * (i % 2)) * s, i, 0.15 * (i % 3 - 1)); };
   const drops = (g, tl, v, t) => { const k = ss((t - tSnz9 - 0.3) / 0.2); if (k <= 0) return; const H = X.jointAt(pM2, 'medic221', t - T18, O18m, 'Hd'), r = pM2.rh || pM2.r;
     for (let i = 0; i < 9; i++) { const a = i * 0.8 + 0.3, d = 1.05 * r; g.fillStyle = 'rgba(225,245,255,0.9)'; g.beginPath(); g.arc(H[0] + cos(a) * d * 0.95, H[1] + sin(a) * d * 0.9 + 0.1 * r * k * (i % 3), 0.07 * r * k, 0, 7); g.fill(); } };
   X.shot(YB, tGag, END, { label: '18 gag: he sneezes right in her face (reverse side, at the counter)', cam: X.KC(tGag, [[tGag, cx18, cy18, zz18 * 0.97], [END, cx18, cy18, zz18 * 1.01]]),
