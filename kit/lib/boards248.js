@@ -102,7 +102,7 @@ export function pillowBoard(g, u, o = {}) {
   const sc = o.scroll ?? 1.6, fl = 0.85 + 0.15 * sin(u * 9) * sin(u * 3.3);
   g.fillStyle = lin(g, 0, 0, 1080, 1920, [[0, '#120E3A'], [0.6, '#241A5A'], [1, '#0E0A28']]); g.fillRect(0, 0, 1080, 1920);
   // the face, turned on its side (rotated), filling the frame
-  g.save(); g.translate(470, 880); g.rotate(-1.32 + 0.02 * sin(u * 1.2)); const S = 1 + 0.04 * ss(u / 2.5); g.scale(S, S);
+  g.save(); g.translate(500, 720); g.rotate(-1.32 + 0.02 * sin(u * 1.2)); const S = 1 + 0.04 * ss(u / 2.5); g.scale(S, S);
   g.fillStyle = SKIN; g.beginPath(); g.ellipse(0, 120, 620, 760, 0, 0, 7); g.fill();
   g.fillStyle = HAIR; g.beginPath(); g.ellipse(0, -560, 700, 330, 0, 0, 7); g.fill(); for (let i = 0; i < 14; i++) { g.beginPath(); g.arc(-640 + i * 98, -300 + 30 * sin(i * 2.1), 70, 0, 7); g.fill(); }
   g.strokeStyle = HAIR; g.lineWidth = 34; g.lineCap = 'round'; for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * 300, -170); g.quadraticCurveTo(sx * 200, -215, sx * 90, -175); g.stroke(); }   // brows
@@ -163,7 +163,7 @@ export function searchBoard(g, u, o = {}) {
   // the search bar + the typed text + a caret
   g.fillStyle = '#FFFFFF'; g.strokeStyle = '#7A5AC8'; g.lineWidth = 8; g.beginPath(); g.roundRect(PX - W / 2 + 40, PY - H / 2 + 150, W - 80, 120, 60); g.fill(); g.stroke();
   const tx = q.slice(0, n) + (sin(u * 12) > 0 ? '|' : ' ');
-  fitText(g, tx, PX - W / 2 + 130, PY - H / 2 + 210, W - 180, 70, { col: '#1A1A2A', align: 'left', px: 40, font: '700 {px}px Arial, sans-serif' });
+  fitText(g, tx, PX - W / 2 + 130, PY - H / 2 + 210, W - 180, 80, { col: '#1A1A2A', align: 'left', px: 50, font: '700 {px}px Arial, sans-serif' });
   g.fillStyle = '#7A5AC8'; g.beginPath(); g.arc(PX - W / 2 + 85, PY - H / 2 + 210, 22, 0, 7); g.lineWidth = 9; g.stroke();
   // result cards slide in
   for (let i = 0; i < 4; i++) { const k = ss(res * 1.6 - i * 0.2); if (k <= 0) continue; g.save(); g.globalAlpha = k; g.translate(0, 40 * (1 - k));
