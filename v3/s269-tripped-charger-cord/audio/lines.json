@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s269_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy tripped on his charger and broke his wrist. Here's why.",
+  "file": "audio/s269_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s269_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His phone charges with the cord across the floor.",
+  "file": "audio/s269_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s269_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Late for school, he jumps up, and his foot snags it.",
+  "file": "audio/s269_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s269_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lands on his hand, and a bone in his wrist cracks.",
+  "file": "audio/s269_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s269_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At breakfast, his wrist is so swollen, he can't pour his cereal.",
+  "file": "audio/s269_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s269_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the car, he holds a bag of frozen peas on it.",
+  "file": "audio/s269_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s269_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An X-ray shows the crack, and the doctor puts him in a cast.",
+  "file": "audio/s269_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s269_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He has to write with his other hand, and his teacher thinks his little brother did his homework.",
+  "file": "audio/s269_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

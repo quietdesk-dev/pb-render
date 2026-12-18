@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s270_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy punched a table so hard, he broke his hand. Here's why.",
+  "file": "audio/s270_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s270_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the kitchen table, he checks his grade online and sees a big F.",
+  "file": "audio/s270_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s270_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His fist slams down, and the bone behind his pinky knuckle cracks.",
+  "file": "audio/s270_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s270_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By dinner, his hand is swollen, and that knuckle looks sunk in.",
+  "file": "audio/s270_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s270_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom drives him to the ER.",
+  "file": "audio/s270_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s270_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An X-ray shows the bone is broken and bent.",
+  "file": "audio/s270_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s270_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Surgeons put in metal pins to hold it straight.",
+  "file": "audio/s270_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s270_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back at school, his teacher says sorry. She typed his grade in wrong. He got a B.",
+  "file": "audio/s270_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

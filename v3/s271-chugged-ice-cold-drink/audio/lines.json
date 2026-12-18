@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s271_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy chugged a slushie and thought he was dying. Here's why.",
+  "file": "audio/s271_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s271_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After soccer practice on a hot day, he chugs a giant slushie in seconds.",
+  "file": "audio/s271_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s271_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the ride home, a squeezing pain grabs the middle of his chest.",
+  "file": "audio/s271_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s271_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's sweating, and he's sure it's his heart.",
+  "file": "audio/s271_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s271_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom races him to the ER.",
+  "file": "audio/s271_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s271_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Doctors check his heart, and it's perfect.",
+  "file": "audio/s271_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s271_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ice-cold slush made his food pipe cramp up.",
+  "file": "audio/s271_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s271_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And a cramp like that can feel just like a heart attack.",
+  "file": "audio/s271_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s271_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he microwaves every slushie before he drinks it.",
+  "file": "audio/s271_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

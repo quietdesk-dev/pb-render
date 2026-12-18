@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s267_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy crushed his finger in a car door. Here's what happened.",
+  "file": "audio/s267_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s267_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On a hot day, he runs to the car with a tub of ice cream.",
+  "file": "audio/s267_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s267_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps in and slams the door, with his fingertips still in it.",
+  "file": "audio/s267_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s267_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the parking lot, his fingertip throbs, and the nail turns dark purple.",
+  "file": "audio/s267_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s267_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Under the nail, the bone tip is cracked, and the skin is split open.",
+  "file": "audio/s267_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s267_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the doctor numbs his finger and takes off the whole nail.",
+  "file": "audio/s267_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s267_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she stitches the split skin under it.",
+  "file": "audio/s267_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s267_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he gets home from the ER, his ice cream is soup.",
+  "file": "audio/s267_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

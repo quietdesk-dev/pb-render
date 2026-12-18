@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s266_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl spilled her coffee and needed new skin. Here's what happened.",
+  "file": "audio/s266_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s266_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way to school, she grabs a hot coffee from the diner.",
+  "file": "audio/s266_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s266_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the car, her mom hits a bump, and the coffee pours down her arm.",
+  "file": "audio/s266_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s266_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Coffee can be hot enough to burn through every layer of skin in seconds.",
+  "file": "audio/s266_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s266_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom pulls over, and the burn goes numb, which is a bad sign.",
+  "file": "audio/s266_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s266_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the burn is too deep to heal on its own.",
+  "file": "audio/s266_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s266_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Surgeons take thin skin from her leg and patch it over the burn.",
+  "file": "audio/s266_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s266_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now her mom drives so slowly, a guy jogging passes them.",
+  "file": "audio/s266_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

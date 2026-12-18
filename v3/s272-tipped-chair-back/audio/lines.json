@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s272_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy tipped his chair back and hurt his brain. Here's what happened.",
+  "file": "audio/s272_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s272_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In class, he leans back on two chair legs.",
+  "file": "audio/s272_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s272_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His head smacks the floor, and his brain bounces inside his skull.",
+  "file": "audio/s272_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s272_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Walking home, he asks his friend the same question over and over.",
+  "file": "audio/s272_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s272_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't remember falling at all, so his mom takes him to the ER.",
+  "file": "audio/s272_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s272_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Doctors check his eyes and his memory. It's a concussion.",
+  "file": "audio/s272_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s272_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For days, he has to stay home and rest.",
+  "file": "audio/s272_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s272_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He still can't remember the fall, so his friends tell him he got knocked out by a bear.",
+  "file": "audio/s272_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
