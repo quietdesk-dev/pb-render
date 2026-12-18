@@ -33,7 +33,7 @@ export function nerveBoard(g, u, o = {}) {
   // night living room behind (violet wall, a dim lamp glow), the coral couch arm-roll at the bottom
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#4A2C9A'], [1, '#2A1A6A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 860, 520, 520, 'rgba(255,200,120,0.55)', 0.6);
   // the couch arm-roll (pushes up into the arm)
-  const ry = 1360 - 30 * k; g.fillStyle = INK; g.beginPath(); g.ellipse(540, ry + 260, 330, 300, 0, 0, 7); g.fill(); g.fillStyle = lin(g, 0, ry, 0, ry + 500, [[0, '#FF7A4A'], [1, '#C83A1A']]); g.beginPath(); g.ellipse(540, ry + 260, 316, 286, 0, 0, 7); g.fill();
+  const ry = 1360 - 30 * k - 22 * k * (0.5 + 0.5 * sin(u * 5)); g.fillStyle = INK; g.beginPath(); g.ellipse(540, ry + 260, 330, 300, 0, 0, 7); g.fill(); g.fillStyle = lin(g, 0, ry, 0, ry + 500, [[0, '#FF7A4A'], [1, '#C83A1A']]); g.beginPath(); g.ellipse(540, ry + 260, 316, 286, 0, 0, 7); g.fill();
   g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 10; g.beginPath(); g.ellipse(540, ry + 260, 250, 220, 0, PI * 1.15, PI * 1.6); g.stroke();
   // his upper arm lying across it (sleeve + skin), cut open: the bone + the nerve inside
   const ay = 1010, sag = 60 * k; g.save(); g.beginPath(); g.moveTo(-40, ay - 190); g.quadraticCurveTo(540, ay - 190 + sag, 1120, ay - 150); g.lineTo(1120, ay + 190); g.quadraticCurveTo(540, ay + 230 + sag * 0.3, -40, ay + 190); g.closePath();
@@ -43,7 +43,7 @@ export function nerveBoard(g, u, o = {}) {
   g.fillStyle = INK; g.beginPath(); g.roundRect(20, ay - 120, 1040, 70, 35); g.fill(); g.fillStyle = '#FFF4DC'; g.beginPath(); g.roundRect(28, ay - 112, 1024, 54, 27); g.fill();
   const px = 540, lit = (x) => (x < px - 40 ? 1 : 1 - k), pts = nerve(g, 40, 1040, ay + 40, lit, px, k, u);
   // sparks travel from the shoulder (left) toward the hand (right); after the squeeze they stop at the pinch
-  for (let i = 0; i < 3; i++) { const x = 40 + fr(u * 0.7 + i / 3) * 1000; if (k > 0.4 && x > px - 50) continue; spark(g, x, ay + 40 + 10 * sin(x * 0.012 + 1), 1); }
+  for (let i = 0; i < 5; i++) { const x = 40 + fr(u * 1.1 + i / 5) * 1000; if (k > 0.4 && x > px - 50) continue; spark(g, x, ay + 40 + 10 * sin(x * 0.012 + 1), 1); }
   if (k > 0.3) { g.save(); g.globalAlpha = cl((k - 0.3) / 0.3); glow(g, px, ay + 40, 150, 'rgba(255,60,40,0.9)', 0.7 + 0.2 * sin(u * 9)); g.restore(); }
   g.restore(); g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(-40, ay - 190); g.quadraticCurveTo(540, ay - 190 + sag, 1120, ay - 150); g.moveTo(1120, ay + 190); g.quadraticCurveTo(540, ay + 230 + sag * 0.3, -40, ay + 190); g.stroke();
   // his red jersey sleeve at the shoulder end (left)
@@ -51,14 +51,14 @@ export function nerveBoard(g, u, o = {}) {
   // the NERVE tag (fits its tag) + the night clock spinning (all night) + a moon
   g.save(); g.translate(300, 640); g.rotate(-0.04); g.fillStyle = INK; g.beginPath(); g.roundRect(-170, -62, 340, 124, 26); g.fill(); g.fillStyle = '#FFD23A'; g.beginPath(); g.roundRect(-160, -52, 320, 104, 20); g.fill();
   fitText(g, 'NERVE', 0, 2, 280, 84, { col: '#120e18' }); g.restore(); g.strokeStyle = INK; g.lineWidth = 8; g.beginPath(); g.moveTo(330, 700); g.lineTo(420, ay + 20); g.stroke();
-  const sp = cl((u - 1.0) / 1.4); clock(g, 790, 380, 150, u, sp, 1); g.fillStyle = '#FFF4C0'; g.beginPath(); g.arc(150, 260, 70, 0, 7); g.fill(); g.fillStyle = '#4A2C9A'; g.beginPath(); g.arc(185, 240, 62, 0, 7); g.fill();
+  const sp = cl(u / 2.4); clock(g, 790, 380, 150, u, sp, 1); g.fillStyle = '#FFF4C0'; g.beginPath(); g.arc(150, 260, 70, 0, 7); g.fill(); g.fillStyle = '#4A2C9A'; g.beginPath(); g.arc(185, 240, 62, 0, 7); g.fill();
   grain(g, u); vig(g, 0.3);
 }
 
 export function weeksBoard(g, u, o = {}) {
   // a bright clinic-blue wall, a big tear-off calendar flipping WEEK 1..6, the nerve below lighting back up
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2AA8E0'], [1, '#1A6AB8']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 600, 700, 'rgba(255,255,255,0.45)', 0.6);
-  const flips = 5, T = 1.9, wk = min(6, 1 + floor(cl(u / T) * flips + 0.0001)), fk = fr(cl(u / T) * flips);
+  const flips = 5, T = 2.25, wk = min(6, 1 + floor(cl(u / T) * flips + 0.0001)), fk = fr(cl(u / T) * flips);
   // the calendar
   g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.roundRect(250, 330, 600, 640, 40); g.fill();
   g.fillStyle = INK; g.beginPath(); g.roundRect(230, 300, 620, 660, 40); g.fill(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(244, 314, 592, 632, 30); g.fill();
@@ -107,11 +107,34 @@ export function ball(g, x, y, r) {   // a soccer ball resting at (x, y = the gro
 }
 // the V5 insert (no person rig): his arm over the couch arm-roll, drawn in plate px. (x, y) = the roll top, r = his head radius, skin/top colours, the hand sways
 export function armInsert(g, x, y, r, t, skin, top) {
-  const s = r / 183, sw = 0.06 * sin(t * 1.7), A = [x + 330 * s, y - 360 * s], E = [x + 10 * s, y - 34 * s], W = [x - 110 * s, y + 175 * s], ha = 0.25 + sw, C = [W[0] + sin(ha) * 105 * s, W[1] + cos(ha) * 105 * s];
+  const s = r / 183, sw = 0.24 * sin(t * 2.6), A = [x + 330 * s, y - 360 * s], E = [x + 10 * s, y - 34 * s], W = [x - 110 * s, y + 175 * s], ha = 0.25 + sw, C = [W[0] + sin(ha) * 105 * s, W[1] + cos(ha) * 105 * s];
   const limb = (P, Q, w, col) => { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = w + 12 * s; g.beginPath(); g.moveTo(P[0], P[1]); g.lineTo(Q[0], Q[1]); g.stroke(); g.strokeStyle = col; g.lineWidth = w; g.stroke(); };
   limb(E, W, 96 * s, skin); limb(A, E, 112 * s, skin);
   limb(A, [lerp(A[0], E[0], 0.55), lerp(A[1], E[1], 0.55)], 138 * s, top);   // the jersey sleeve
   g.save(); g.translate(C[0], C[1]); g.rotate(-ha); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 54 * s, 80 * s, 0, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(0, 0, 47 * s, 73 * s, 0, 0, 7); g.fill();
   g.strokeStyle = 'rgba(0,0,0,0.35)'; g.lineWidth = 3 * s; for (const d of [-12, 0, 12]) { g.beginPath(); g.moveTo(d * s, 20 * s); g.lineTo(d * s, 52 * s); g.stroke(); } g.restore();
   limb(W, [lerp(W[0], C[0], 0.25), lerp(W[1], C[1], 0.25)], 84 * s, skin);
+}
+// the punch close-up (board): on the field, a teammate's hand grips his splinted wrist and lifts the floppy hand; his other hand swings down and SLAPS it
+//   o = { lift: s when the lift starts, slap: s of the slap, skin: hero skin, skin2: teammate skin, top: jersey }
+export function slapBoard(g, u, o = {}) {
+  g.fillStyle = lin(g, 0, 0, 0, 900, [[0, '#5A2A9A'], [1, '#F08A4A']]); g.fillRect(0, 0, 1080, 1920);
+  for (let i = 0; i < 6; i++) { g.fillStyle = i % 2 ? '#3AB84A' : '#2EA040'; g.fillRect(0, 820 + i * 190, 1080, 190); }
+  g.strokeStyle = '#FFFFFF'; g.lineWidth = 26; g.beginPath(); g.moveTo(120, 900); g.lineTo(120, 420); g.lineTo(960, 420); g.lineTo(960, 900); g.stroke();
+  glow(g, 900, 300, 300, 'rgba(255,240,200,0.8)', 0.6);
+  const lift = ss((u - (o.lift ?? 0)) / 0.45), sl = o.slap ?? 1, hit = ss((u - sl + 0.22) / 0.22), back = ss((u - sl - 0.12) / 0.35), jolt = u > sl ? 24 * exp(-(u - sl) * 8) : 0;
+  const sk = o.skin || '#F2C6A0', sk2 = o.skin2 || '#7A4A2A', top = o.top || '#E8302A', s = 1.6;
+  const limb = (P, Q, w, col) => { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = w + 14; g.beginPath(); g.moveTo(P[0], P[1]); g.lineTo(Q[0], Q[1]); g.stroke(); g.strokeStyle = col; g.lineWidth = w; g.stroke(); };
+  // his forearm (from the bottom left, the splint on it) and the floppy hand
+  const W = [lerp(380, 470, lift), lerp(1500, 1020, lift) + jolt], E = [W[0] - 260, W[1] + 520], ha = 0.35 + 0.25 * sin(u * 5) * (1 - hit) + 0.4 * (u > sl ? exp(-(u - sl) * 5) : 0);
+  limb([E[0] - 40, E[1] + 120], E, 130, top); limb(E, W, 110, sk); splint(g, E, W, [W[0] + 40, W[1] - 80], 260);
+  g.save(); g.translate(W[0], W[1]); g.rotate(PI - ha); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 95, 66, 100, 0, 0, 7); g.fill(); g.fillStyle = sk; g.beginPath(); g.ellipse(0, 95, 58, 92, 0, 0, 7); g.fill(); g.restore();
+  // the teammate's gripping hand around the wrist (from the right)
+  const G = [W[0] + 20, W[1] + 60]; limb([1200, G[1] + 260], [G[0] + 90, G[1] + 20], 120, top); limb([G[0] + 300, G[1] + 120], [G[0] + 70, G[1] + 20], 100, sk2);
+  g.fillStyle = INK; g.beginPath(); g.ellipse(G[0] + 30, G[1], 92, 66, -0.2, 0, 7); g.fill(); g.fillStyle = sk2; g.beginPath(); g.ellipse(G[0] + 30, G[1], 84, 58, -0.2, 0, 7); g.fill();
+  // the slapping hand swings down from the top right
+  const P0 = [940, 260], P1 = [W[0] + 60, W[1] - 120], k = hit * (1 - 0.5 * back), Hh = [lerp(P0[0], P1[0], k), lerp(P0[1], P1[1], k)];
+  limb([1220, -60], Hh, 100, sk2); g.save(); g.translate(Hh[0], Hh[1]); g.rotate(-0.6 - 0.5 * k); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 72, 104, 0, 0, 7); g.fill(); g.fillStyle = sk2; g.beginPath(); g.ellipse(0, 0, 64, 96, 0, 0, 7); g.fill(); g.restore();
+  if (u > sl - 0.02) { const a = exp(-(u - sl) * 3), R = 190 + 120 * (1 - a); g.save(); g.globalAlpha = a; g.translate(W[0] + 40, W[1] - 140); g.fillStyle = '#FFE14A'; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); for (let i = 0; i < 16; i++) { const r = i % 2 ? R * 0.5 : R, q = i * PI / 8; g.lineTo(cos(q) * r, sin(q) * r); } g.closePath(); g.fill(); g.stroke(); g.restore(); }
+  grain(g, u); vig(g, 0.25);
 }
