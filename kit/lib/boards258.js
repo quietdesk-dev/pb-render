@@ -227,3 +227,11 @@ export function scopeScreen(g, Q, t, bleed = 1) { g.save(); g.beginPath(); Q.for
   if (bleed > 0.3) { g.strokeStyle = `rgba(255,225,74,${0.6 + 0.4 * sin(t * 10)})`; g.lineWidth = max(4, 0.04 * R); g.beginPath(); g.arc(cx + 0.55 * R, cy, 0.32 * R * (1 + 0.08 * sin(t * 10)), 0, 7); g.stroke(); }
   g.fillStyle = '#E8243A'; g.beginPath(); g.arc(min(...xs) + 0.08 * (max(...xs) - min(...xs)), min(...ys) + 0.14 * (max(...ys) - min(...ys)), 0.05 * R, 0, 7); g.fill();
   g.restore(); }
+
+// a morning sky painted into a window pane R = [x0, y0, x1, y1] (plate px): pale blue to warm gold, a low sun, soft clouds, pale rooftops
+export function morningSky(g, R, t = 0) { const [x0, y0, x1, y1] = R, w = x1 - x0, h = y1 - y0; g.save(); g.beginPath(); g.rect(x0, y0, w, h); g.clip();
+  g.fillStyle = lin(g, 0, y0, 0, y1, [[0, '#7FCBFF'], [0.65, '#CDEBFF'], [1, '#FFE2A0']]); g.fillRect(x0, y0, w, h);
+  const sx = x0 + 0.7 * w, sy = y0 + 0.7 * h; glow(g, sx, sy, 0.7 * max(w, h), 'rgba(255,236,160,1)', 0.7); g.fillStyle = '#FFF3C0'; g.beginPath(); g.arc(sx, sy, 0.09 * max(w, h), 0, 7); g.fill();
+  g.fillStyle = 'rgba(255,255,255,0.9)'; for (let i = 0; i < 3; i++) { const cx = x0 + ((0.2 + 0.33 * i + 0.01 * t) % 1) * w, cy = y0 + (0.15 + 0.12 * (i % 2)) * h, c = 0.06 * max(w, h); g.beginPath(); g.ellipse(cx, cy, 2.2 * c, c, 0, 0, 7); g.ellipse(cx + 1.4 * c, cy - 0.5 * c, 1.3 * c, c, 0, 0, 7); g.fill(); }
+  g.fillStyle = '#B9B4E8'; for (let i = 0; i < 6; i++) { const bx = x0 + (i / 6) * w, bh = (0.12 + 0.12 * rnd(i + 2)) * h; g.fillRect(bx + 4, y1 - bh, w / 6 - 8, bh); }
+  g.restore(); }

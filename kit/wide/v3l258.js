@@ -68,7 +68,7 @@ export default function spec() {
   const c7 = w(4, 'bursts') - 0.05, c8 = w(5, 'yelling'), c9 = w(6, 'In') - 0.15, c10 = w(6, 'and') - 0.05, c11 = w(7, 'The') - 0.05, c12 = w(7, 'throat') - 0.05;
   const c13 = w(8, "He's") - 0.05, c14 = w(8, 'or') - 0.05, tGag = w(9, 'His') - 0.05, c16 = w(9, 'and') - 0.05;
   // ---------- V1 FRAME 0 (living_a, evening): on the couch, headset on, controller in both hands, SCREAMING at his game ----------
-  const LA = 'living_a', o1 = { scr: [[-1, 9]] }, q1 = seated(LA, 'couchHip2', 'hero', 'game258', o1), p1 = q1.p, z1 = X.headZ(p1, 400), T1 = -0.5;
+  const LA = 'living_a', o1 = { scr: [[-1, 9]] }, q1 = seated(LA, 'couchHip', 'hero', 'game258', o1), p1 = q1.p, z1 = X.headZ(p1, 400), T1 = -0.5;
   X.shot(LA, 0, c1, { label: '1 he yells at his game (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.3 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97], [c1, p1.hx + 0.3 * p1.r, p1.hy + 1.45 * p1.r, z1 * 1.05]]),
     people: [X.who('me', p1, [[T1, 'game258', q1.o]])], fore: [layer(LA, 'table'), pad(p1, 'game258', q1.o, T1), tvGlow(p1), (g, tl, v, t) => B.shout(g, mouthW(p1, 'game258', q1.o, T1)(t), 1.1 * p1.r, t, 1, p1.f)] });
   X.tops(0, c1, [hsT(p1, 'game258', q1.o, T1)]); X.key(0, c1, 'pad', padKey(p1, 'game258', q1.o, T1));
@@ -77,12 +77,12 @@ export default function spec() {
   X.whip(c1, { dx: 150 });
   X.shot(CA, c1, c2, { label: '2 lost his voice (flash-forward, clinic)', cam: X.KC(c1, [[c1, p2.hx + 0.5 * p2.r, p2.hy + 1.3 * p2.r, z2 * 0.97], [c2, p2.hx + 0.5 * p2.r, p2.hy + 1.25 * p2.r, z2 * 1.04]]),
     people: [X.who('me', p2, [[c1, 'mute258', q2.o]])] });
-  X.tops(c1, c2, [(g, tl, v, t) => { const M = m2(t), r = p2.rh; B.bubble(g, M[0] + 1.9 * r, M[1] - 2.6 * r, 1.9 * r, 1.0 * r, '...', M[0] + 0.5 * r, M[1] - 0.3 * r, ss((t - w(1, 'voice') - 0.1) / 0.3)); }]);
+  X.tops(c1, c2, [(g, tl, v, t) => { const M = m2(t), r = p2.rh; B.bubble(g, M[0] + 2.0 * r, M[1] - 1.6 * r, 1.9 * r, 1.0 * r, '...', M[0] + 0.6 * r, M[1], ss((t - w(1, 'voice') - 0.1) / 0.3)); }]);
   // ---------- V3 [board] "Late at night, his team is losing," the TV (whole), the clock near midnight, LOSING ----------
   X.whip(c2, { zoom: 0.16 });
   X.board(B.tvBoard, c2, c3, { label: '3 board: late at night, his team is losing (the TV)', bg: '#1A1046', diagram: false, o: { skin: SKH }, cam: X.KC(c2, [[c2, 540, 960, 1.0], [c3, 540, 930, 1.06]], false) });
   // ---------- V4 "and he screams into his headset." (living_w, the high side): screaming into the mic ----------
-  const LW = 'living_w', o4 = { scr: [[w(2, 'screams') - c3 - 0.1, 9]] }, q4 = seated(LW, 'couchHip2', 'hero', 'game258', o4), p4 = q4.p, z4 = X.headZ(p4, 320);
+  const LW = 'living_w', o4 = { scr: [[w(2, 'screams') - c3 - 0.1, 9]] }, q4 = seated(LW, 'couchHip', 'hero', 'game258', o4), p4 = q4.p, z4 = X.headZ(p4, 320);
   X.whip(c3, { dx: -150 });
   X.shot(LW, c3, c4, { label: '4 he screams into his headset', cam: X.KC(c3, [[c3, p4.hx + 0.2 * p4.r, p4.hy + 1.6 * p4.r, z4 * 0.97], [c4, p4.hx + 0.2 * p4.r, p4.hy + 1.55 * p4.r, z4 * 1.05]]),
     people: [X.who('me', p4, [[c3, 'game258', q4.o]])], fore: [layer(LW, 'table'), pad(p4, 'game258', q4.o, c3), tvGlow(p4), (g, tl, v, t) => B.shout(g, mouthW(p4, 'game258', q4.o, c3)(t), 1.1 * p4.r, t, ss((t - w(2, 'screams')) / 0.15), p4.f)] });
@@ -96,16 +96,16 @@ export default function spec() {
   X.tops(c4, c5, [hsT(p5, 'game258', q5.o, c4)]); X.key(c4, c5, 'pad', padKey(p5, 'game258', q5.o, c4));
   // ---------- V6 [board] "Inside his throat, a tiny blood vessel" (push into his mouth, down to the cords slapping; the vessel) ----------
   X.whip(c5, { zoom: 0.16 });
-  X.board(B.throatBoard, c5, c6, { label: '6 board: inside his throat, the cords + a tiny blood vessel', bg: '#7A1838', o: { mode: 'yell', vesAt: w(4, 'blood') - c5 }, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 960, 1.05]], false) });
+  X.board(B.throatBoard, c5, c6, { label: '6 board: inside his throat, the cords + a tiny blood vessel', bg: '#7A1838', o: { mode: 'yell', vesAt: w(4, 'blood') - c5, skin: SKH }, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 970, 1.04]], false) });
   // ---------- V7 "on his vocal cords" (living_a, close): still screaming, straining ----------
-  const o7 = { scr: [[-1, 9]] }, q7 = seated(LA, 'couchHip2', 'hero', 'game258', o7), p7 = q7.p, z7 = X.headZ(p7, 460);
+  const o7 = { scr: [[-1, 9]] }, q7 = seated(LA, 'couchHip', 'hero', 'game258', o7), p7 = q7.p, z7 = X.headZ(p7, 460);
   X.whip(c6, { dx: -150 });
   X.shot(LA, c6, c7, { label: '7 he keeps screaming (close)', cam: X.KC(c6, [[c6, p7.hx + 0.3 * p7.r, p7.hy + 1.3 * p7.r, z7 * 0.98], [c7, p7.hx + 0.3 * p7.r, p7.hy + 1.25 * p7.r, z7 * 1.04]]),
     people: [X.who('me', p7, [[c6, 'game258', q7.o]])], fore: [layer(LA, 'table'), pad(p7, 'game258', q7.o, c6), tvGlow(p7), (g, tl, v, t) => B.shout(g, mouthW(p7, 'game258', q7.o, c6)(t), 1.1 * p7.r, t, 1, p7.f)] });
   X.tops(c6, c7, [hsT(p7, 'game258', q7.o, c6)]);
   // ---------- V8 [board] "bursts." the vessel bursts, the bleed spreads over the cord ----------
   X.whip(c7, { zoom: 0.16 });
-  X.board(B.throatBoard, c7, c8, { label: '8 board: the vessel bursts (bleed on the cord)', bg: '#7A1838', o: { mode: 'burst', at: w(4, 'bursts') - c7 + 0.05 }, cam: X.KC(c7, [[c7, 540, 1000, 1.0], [c8, 540, 1000, 1.06]], false) });
+  X.board(B.throatBoard, c7, c8, { label: '8 board: the vessel bursts (bleed on the cord)', bg: '#7A1838', o: { mode: 'burst', at: w(4, 'bursts') - c7 + 0.05, skin: SKH }, cam: X.KC(c7, [[c7, 560, 1140, 1.3], [c8, 570, 1130, 1.38]], false) });
   // ---------- V9 "yelling anyway, until only a squeak comes out." (bed_teen_s_dark): on his bed at night, still yelling into the headset; then only a tiny squeak ----------
   const BD = 'bed_teen_s_dark', tSq = w(5, 'squeak'), o9 = { seated: 1, scr: [[-1, w(5, 'until') - c8 + 0.2]], grab: tSq - c8 - 0.1, gex: 'shocked', gm: 0.3 };
   const q9 = sit(BD, { p: X.place(BD, 'seat', 'hero', 'game258', o9, 0.25, 1, { by: 'hip' }), act: 'game258', o: o9 }), p9 = q9.p, z9 = X.headZ(p9, 400), m9 = mouthW(p9, 'game258', o9, c8);
@@ -119,7 +119,7 @@ export default function spec() {
   const island = (who, act, o) => { const q0 = X.place(KI, 'islandHead', who, act, o, 0.25, 1); return X.place(KI, [q0.hx, clipK - 3.1 * q0.r, ppm(KI, 'islandHead')], who, act, o, 0.25, 1); };
   const o10 = { talk: [w(6, 'asks') - c9, w(6, 'something') + 0.3 - c9] }, pM = island('mom', 'talk258', o10), zM = X.headZ(pM, 400), hM = jW(pM, 'talk258', o10, c9);
   X.whip(c9, { dx: -150 });
-  X.shot(KI, c9, c10, { label: '10 morning: mom asks him something', cam: X.KC(c9, [[c9, pM.hx + 0.3 * pM.r, pM.hy + 1.3 * pM.r, zM * 0.97], [c10, pM.hx + 0.3 * pM.r, pM.hy + 1.25 * pM.r, zM * 1.04]]),
+  X.shot(KI, c9, c10, { label: '10 morning: mom asks him something', so: { morn: 1 }, cam: X.KC(c9, [[c9, pM.hx + 0.3 * pM.r, pM.hy + 1.3 * pM.r, zM * 0.97], [c10, pM.hx + 0.3 * pM.r, pM.hy + 1.25 * pM.r, zM * 1.04]]),
     people: [X.who('mom', pM, [[c9, 'talk258', o10]], { clipBelow: clipK })],
     fore: [layer(KI, 'island'), (g, tl, v, t) => { glow(g, pM.hx + 3 * pM.r, pM.hy - 1.5 * pM.r, 5 * pM.r, 'rgba(255,230,160,1)', 0.25); const h = hM(t), s = 0.5 * pM.r;
       g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 0.08 * s; g.beginPath(); g.roundRect(h[0] - 0.45 * s, h[1] - 0.55 * s, 0.9 * s, 1.0 * s, 0.12 * s); g.fill(); g.stroke(); g.fillStyle = '#E8443A'; g.fillRect(h[0] - 0.45 * s, h[1] - 0.2 * s, 0.9 * s, 0.25 * s);
@@ -129,14 +129,14 @@ export default function spec() {
   const KB = 'kitchen2_b', o11 = { at: w(6, 'nothing') - c10 }, p11 = X.place(KB, [0, 1.15, -1.18], 'hero', 'mute258', o11, 0.25, 1), z11 = X.headZ(p11, 410), tb11 = X.proj(KB, [0, 0.78, -1.03])[1], m11 = mouthW(p11, 'mute258', o11, c10);
   const bowl = X.proj(KB, [0.18, 0.8, -0.95]);
   X.whip(c10, { dx: 150 });
-  X.shot(KB, c10, c11, { label: '11 nothing comes out (kitchen table)', cam: X.KC(c10, [[c10, p11.hx + 0.3 * p11.r, p11.hy + 1.0 * p11.r, z11 * 0.97], [c11, p11.hx + 0.3 * p11.r, p11.hy + 0.95 * p11.r, z11 * 1.04]]),
+  X.shot(KB, c10, c11, { label: '11 nothing comes out (kitchen table)', so: { morn: 1 }, cam: X.KC(c10, [[c10, p11.hx + 0.3 * p11.r, p11.hy + 1.0 * p11.r, z11 * 0.97], [c11, p11.hx + 0.3 * p11.r, p11.hy + 0.95 * p11.r, z11 * 1.04]]),
     people: [X.who('me', p11, [[c10, 'mute258', o11]], { clipBelow: tb11 })], fore: [layer(KB, 'mid'), (g, tl, v, t) => { const s = 0.9 * p11.r, x = bowl[0], y = bowl[1];
       g.fillStyle = '#4AB8E8'; g.strokeStyle = INK; g.lineWidth = 0.06 * s; g.beginPath(); g.moveTo(x - s, y - 0.3 * s); g.quadraticCurveTo(x, y + 0.7 * s, x + s, y - 0.3 * s); g.closePath(); g.fill(); g.stroke();
       g.fillStyle = '#F2C230'; for (let i = 0; i < 7; i++) { g.beginPath(); g.arc(x - 0.7 * s + i * 0.23 * s, y - 0.32 * s - 0.06 * s * (i % 2), 0.11 * s, 0, 7); g.fill(); } }] });
-  X.tops(c10, c11, [(g, tl, v, t) => { const M = m11(t), r = p11.rh; B.bubble(g, M[0] + 1.8 * r, M[1] - 2.5 * r, 1.9 * r, 1.0 * r, '...', M[0] + 0.5 * r, M[1] - 0.3 * r, ss((t - w(6, 'nothing') - 0.1) / 0.3)); }]);
+  X.tops(c10, c11, [(g, tl, v, t) => { const M = m11(t), r = p11.rh; B.bubble(g, M[0] + 1.9 * r, M[1] - 1.6 * r, 1.9 * r, 1.0 * r, '...', M[0] + 0.6 * r, M[1], ss((t - w(6, 'nothing') - 0.1) / 0.3)); }]);
   // ---------- V12 [board] "The doctor slides a tiny camera into his" (profile, the gloved hand, the light travels down inside his neck) ----------
   X.whip(c11, { zoom: 0.16 });
-  X.board(B.scopeBoard, c11, c12, { label: '12 board: the doctor slides a tiny camera into his throat', bg: '#22226A', o: { skin: SKH }, cam: X.KC(c11, [[c11, 540, 960, 1.0], [c12, 560, 990, 1.06]], false) });
+  X.board(B.scopeBoard, c11, c12, { label: '12 board: the doctor slides a tiny camera into his throat', bg: '#22226A', o: { skin: SKH }, cam: X.KC(c11, [[c11, 540, 960, 1.0], [c12, 540, 980, 1.05]], false) });
   // ---------- V13 "throat and sees the bleed." (clinic_b): the doctor points at the screen: the cords, a red bleed on one (ring on 'bleed') ----------
   const CB = 'clinic_b', q13 = seated(CB, 'docHip', 'doc', 'point258', {}, -1), p13 = q13.p, xc = (713 + 1214) / 2, z13 = X.headZ(p13, 330);
   X.whip(c12, { dx: -150 });
@@ -147,7 +147,7 @@ export default function spec() {
   const p14 = island('hero', 'pad258', {}), z14 = X.headZ(p14, 400), hF14 = jW(p14, 'pad258', {}, c13, 'CF'), hB14 = jW(p14, 'pad258', {}, c13, 'CB'), Hd14 = HD(p14, 'pad258', {}, c13), PS = 2.3 * p14.r;
   const padC = (t) => { const a = hF14(t), b = hB14(t), H = Hd14(t), y = max((a[1] + b[1]) / 2 - 0.15 * PS, H[1] + 1.15 * p14.rh + 0.39 * PS); return [(a[0] + b[0]) / 2, y]; };
   X.whip(c13, { dx: 150 });
-  X.shot(KI, c13, c14, { label: "14 he's not allowed to talk (NO TALKING notepad)", cam: X.KC(c13, [[c13, p14.hx + 0.3 * p14.r, p14.hy + 1.5 * p14.r, z14 * 0.97], [c14, p14.hx + 0.3 * p14.r, p14.hy + 1.45 * p14.r, z14 * 1.04]]),
+  X.shot(KI, c13, c14, { label: "14 he's not allowed to talk (NO TALKING notepad)", so: { morn: 1 }, cam: X.KC(c13, [[c13, p14.hx + 0.3 * p14.r, p14.hy + 1.5 * p14.r, z14 * 0.97], [c14, p14.hx + 0.3 * p14.r, p14.hy + 1.45 * p14.r, z14 * 1.04]]),
     people: [X.who('me', p14, [[c13, 'pad258', {}]], { clipBelow: clipK })], fore: [layer(KI, 'island'), (g, tl, v, t) => { const C = padC(t); B.notepad(g, C[0], C[1], PS, ['NO', 'TALKING'], 0.04 * sin(t * 3)); for (const sd of [-1, 1]) { const hx = C[0] + sd * 0.4 * PS, hy = C[1] + 0.33 * PS; g.fillStyle = INK; g.beginPath(); g.arc(hx, hy, 0.3 * p14.r, 0, 7); g.fill(); g.fillStyle = SKH; g.beginPath(); g.arc(hx, hy, 0.24 * p14.r, 0, 7); g.fill(); } }] });
   X.key(c13, c14, 'notepad', (t) => { const C = padC(t ?? c13 + 0.5); return [C[0] - PS / 2, C[1] - 0.39 * PS, C[0] + PS / 2, C[1] + 0.39 * PS]; });
   // ---------- V15 "or even whisper, for days." (class_a): at his desk, a zipper closes his lips on 'whisper'; the day card on the board flips MON -> TUE -> WED ----------
@@ -169,7 +169,10 @@ export default function spec() {
     B.bubble(g, H[0] - 1.9 * r, H[1] - 1.1 * r, 1.4 * r, 0.8 * r, 'GG!', H[0] - 1.0 * r, H[1] - 0.2 * r, ss((t - c16 - 0.05) / 0.2)); }]);
   X.key(c16, END, 'pad', padKey(p17, 'win258', q17.o, c16));
   // ---------- plates: the scope image on the clinic_b lightbox + seats ----------
-  for (const a of ANG) regPlate(a, a === CB ? (g, tl, v, so, t) => { (SE[a] || []).forEach((f) => f()); if (so.scr) B.scopeScreen(g, [[712.9, 634.1], [1214.9, 690.2], [1213.2, 1112], [713.3, 1093.5]], t, ss((t - w(7, 'bleed')) / 0.25)); } : () => (SE[a] || []).forEach((f) => f()));
+  // the kitchen2 windows show a night city in the plates: paint a morning sky into the glass (plate px, measured on the plates) for 'In the morning'
+  const SKY = { kitchen2_i: [[1222, 524, 1620, 1176]], kitchen2_b: [[112, 372, 448, 948], [496, 372, 800, 740], [496, 740, 636, 948]] };
+  const morning = (a) => (g, tl, v, so, t) => { (SE[a] || []).forEach((f) => f()); if (so.morn) for (const R of SKY[a]) B.morningSky(g, R, t); };
+  for (const a of ANG) regPlate(a, SKY[a] ? morning(a) : a === CB ? (g, tl, v, so, t) => { (SE[a] || []).forEach((f) => f()); if (so.scr) B.scopeScreen(g, [[712.9, 634.1], [1214.9, 690.2], [1213.2, 1112], [713.3, 1093.5]], t, ss((t - w(7, 'bleed')) / 0.25)); } : () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
   X.caps({ em: ['yelled', 'game', 'lost', 'voice.', 'night,', 'losing,', 'screams', 'headset.', 'cracks', 'rough.', 'throat,', 'blood', 'vessel', 'vocal', 'cords', 'bursts.', 'yelling', 'squeak', 'morning,', 'mom', 'nothing', 'doctor', 'camera', 'bleed.', 'talk,', 'whisper,', 'days.', 'wins', "can't", 'talk.'], yAt: () => 1480 });
   X.sf(tCr, 'crack', -10); X.sf(w(4, 'bursts') + 0.05, 'pop', -9); X.sf(c5 - 0.1, 'whoosh', -12); X.sf(c11 - 0.1, 'whoosh', -12); X.sf(w(7, 'bleed'), 'ding', -14);
