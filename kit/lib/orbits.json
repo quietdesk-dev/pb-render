@@ -35,5 +35,26 @@
   "px": 1,
   "q": 0.9,
   "notes": "the high wide (living_w) swinging 55 deg left around the same couch seat (drone feel): from the armchair side to the floor-lamp / window side (past -43 deg the left wall edge enters the frame)"
+ },
+ "class_orb": {
+  "base": "class_a",
+  "pivot": [
+   0,
+   1.32,
+   -0.98
+  ],
+  "deg": [
+   -8,
+   46
+  ],
+  "n": 15,
+  "px": 1,
+  "q": 0.9,
+  "notes": "W1c 12-18 (s216): the class_a front medium travelling ~54 deg to the right around the student at his desk (head point); right wall x=3 and cubbies stay outside the frame; the desk may be baked in",
+  "look": [
+   0,
+   1.2,
+   -1.2
+  ]
  }
 }
