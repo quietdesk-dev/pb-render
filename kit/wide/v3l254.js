@@ -6,10 +6,9 @@
 // Place budget (30.5 s): kitchen 32%, clinic 18%, bedroom 13%, living 12%, street 5%, boards 21%. No board in 0-3 s.
 import { S0, ss, cl, lerp, glow, pt, quad, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST, SKIN, HAIRC } from '../lib/real.js';
-import { chairRail } from '../lib/acts.js';
 import { reach, shoulderOf, legTo, LEN } from './people.js';
 import * as B from '../lib/boards254.js';
-const ANG = ['kitchen_c', 'clinic_a', 'bed_teen_b', 'living_b', 'kitchen_a_night', 'kitchen_f_night', 'kitchen_e_night', 'bed_teen_a', 'clinic_w', 'clinic_b', 'clinic_c', 'street_c', 'living_a', 'living_c', 'kitchen_w_night'];
+const ANG = ['kitchen_c', 'clinic_a', 'bed_teen_b', 'living_b', 'kitchen_a_night', 'kitchen_g_night', 'kitchen_e_night', 'bed_teen_a', 'clinic_w', 'clinic_b', 'clinic_c', 'street_c', 'living_a', 'living_c', 'kitchen_w_night'];
 const X = await S0('s254-stubbed-toe-broke', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.guyC, beard: null, kind: 'tee', top: '#9B5DE5', pants: '#5A3A8A', shoe: '#B97C55', sole: '#8A5A3C' };   // barefoot (night, pajama pants)   // never change skin for a gag
@@ -27,6 +26,9 @@ ACTIONS.creep254 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
   P.lean += 0.05 + 0.03 * sw; P.head = 0.05 * sw; P.ex = 'focus'; P.mouth = 0.08; return P; };
 // pain254: folded over the key chair's back rail (chairSlam pose, no slams), eyes shut, mouth wide
 ACTIONS.pain254 = (t, o = {}) => { const P = ACTIONS.chairSlam(t, { slams: [] }); P.ex = 'pain'; P.mouth = 0.75 + 0.1 * sin(t * 11); P.mouthO = 1; P.head += 0.06 * sin(t * 7); return P; };
+// scream254: standing waist-up, fists clenched out at the sides, head thrown back, mouth wide open, trembling
+ACTIONS.scream254 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), tr = 2 * sin(t * 40); reach(P, 'F', [S[0] + 38 + tr, S[1] + 34], 1.0); P.hF = 'fist'; reach(P, 'B', [S[0] - 8 - tr, S[1] + 38], 1.0); P.hB = 'fist';
+  P.head = -0.28 + 0.03 * sin(t * 30); P.lean -= 0.05; P.ex = 'pain'; P.mouth = 0.9; P.mouthO = 1; return P; };
 // awake254: in bed, eyes open, looking at the ceiling, then a sly glance (bed.js pose)
 ACTIONS.awake254 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: 'calm', lookAt: [[0, 0]] }); P.ex = t > 0.4 ? 'happy' : 'calm'; P.head = 0.1 + 0.05 * sin(t * 2.4); P.mouth = 0.05 + 0.1 * ss((t - 0.4) / 0.2); return P; };
 // sneak254: on the bed edge, hunched, glancing left and right with a sly grin, hands on the mattress
@@ -97,15 +99,11 @@ export default function spec() {
     fore: [layer(KC6, 'mid'), layer(KC6, 'chair'), (g, tl, v, t) => { const red = ss(cl((t - tSlam) / 0.5)); B.sideFoot(g, footX(t), LG[1], FL, 1, red, 7); B.impact(g, LG[0] - 0.05 * FL, LG[1] - 0.12 * FL, 0.55 * FL, (t - tSlam) / 0.5, t);
       if (t > tSlam + 0.3) B.throb(g, footX(t) + 0.3 * FL, LG[1] - 0.06 * FL, 0.22 * FL, t, ss((t - tSlam - 0.3) / 0.2)); }] });
   X.key(tSlam - 0.1, c6, 'foot', (t) => { const x = footX(t ?? c6); return [x - 0.75 * FL, LG[1] - 0.6 * FL, x + 0.4 * FL, LG[1] + 0.02 * FL]; });
-  // ---------- V7 "chair leg." (kitchen_f_night): folded over the chair back, a silent scream ----------
-  const KF = 'kitchen_f_night', R7 = chairRail(), [rx7, ry7] = pt(KF, 'chairBack'), pp7 = X.proj(KF, [-1.32, 0.95, -0.5])[2], p7 = X.place(KF, [rx7, ry7, pp7], 'hero', 'pain254', {}, 0.25, 1);
-  { const dx = rx7 - (p7.x + R7[0] * p7.sc * p7.f), dy = ry7 - (p7.y + R7[1] * p7.sc); p7.x += dx; p7.y += dy; p7.hx += dx; p7.hy += dy; p7.belly = [p7.belly[0] + dx, p7.belly[1] + dy]; }
-  const z7 = X.headZ(p7, 300), cb7 = pt(KF, 'chairPanelBot')[1];
-  const chairFore = (ang) => (g, tl, v, t) => { const a = pt(ang, 'chairRailA'), b = pt(ang, 'chairRailB'), k = (b[1] - a[1]) / (b[0] - a[0]), y = (x) => a[1] + k * (x - a[0]) - 6;
-    g.save(); g.beginPath(); g.moveTo(-1e4, y(-1e4)); g.lineTo(1e4, y(1e4)); g.lineTo(1e4, 1e5); g.lineTo(-1e4, 1e5); g.closePath(); g.clip(); layer(ang, 'chair')(g, tl, v, t); g.restore(); };
+  // ---------- V7 "chair leg." (kitchen_g_night): waist-up, a silent scream, fists clenched, head thrown back ----------
+  const KG = 'kitchen_g_night', p7 = X.place(KG, 'chairHead', 'hero', 'scream254', {}, 0.25, 1), z7 = X.headZ(p7, 430);
   X.whip(c6, { dx: 150 });
-  X.shot(KF, c6, c7, { label: '7 doubled over the chair in pain', cam: X.KC(c6, [[c6, (p7.belly[0] + p7.hx) / 2, (p7.belly[1] + p7.hy) / 2 + 0.6 * p7.r, z7 * 0.97], [c7, (p7.belly[0] + p7.hx) / 2, (p7.belly[1] + p7.hy) / 2 + 0.5 * p7.r, z7 * 1.04]]),
-    people: [X.who('me', p7, [[c6, 'pain254', {}]], { clipBelow: cb7 })], fore: [chairFore(KF)] });
+  X.shot(KG, c6, c7, { label: '7 a silent scream in the dark kitchen', cam: X.KC(c6, [[c6, p7.hx + 0.3 * p7.r, p7.hy + 1.3 * p7.r, z7 * 0.97], [c7, p7.hx + 0.3 * p7.r, p7.hy + 1.25 * p7.r, z7 * 1.05]]),
+    people: [X.who('me', p7, [[c6, 'scream254', {}]])] });
   // ---------- V8 [board] "Inside his foot, the tiny" ----------
   X.whip(c7, { zoom: 0.16 });
   X.board(B.footBoard, c7, c8, { label: '8 board: inside his foot (the bones glow)', bg: '#1A0E4A', cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 640, 860, 1.12]], false) });
