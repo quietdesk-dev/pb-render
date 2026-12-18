@@ -41,7 +41,7 @@ ACTIONS.tap235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }),
   reach(P, 'F', [lerp(S[0] + 26, T[0], k), lerp(S[1] + 62, T[1], k) - tp], 1.5); rest(P, 'B', 10); P.ex = 'focus'; P.mouth = 0.3 * max(0, sin(t * 10)); return P; };
 // lunch235: at his desk, the dead forearm rests on the desk in a splint (o.hand local), the good hand brings the sandwich to his mouth
 ACTIONS.lunch235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), T = o.hand || [S[0] + 46, S[1] + 64]; reach(P, 'F', T, 1.2);
-  const H = headOf(P), c = ((t + 0.4) * 0.75) % 1, b = c < 0.35 ? ss(c / 0.35) : c < 0.6 ? 1 : 1 - ss((c - 0.6) / 0.4), C = [lerp(S[0] + 24, H[0] + 28, b), lerp(S[1] + 44, H[1] + 24, b)];
+  const H = headOf(P), c = ((t + 0.4) * 0.75) % 1, b = c < 0.35 ? ss(c / 0.35) : c < 0.6 ? 1 : 1 - ss((c - 0.6) / 0.4), C = [lerp(S[0] + 34, H[0] + 42, b), lerp(S[1] + 40, H[1] + 28, b)];
   holdAt(P, 'B', 'sandwich', C, -0.4); P.grips.push({ side: 'B', name: 'sandwich' }); P.mouth = 0.3 * max(0, sin(t * 12)) * (c > 0.4 && c < 0.7 ? 1 : 0.3); P.ex = 'tired'; P.head += 0.04; return P; };
 // hi5235: the teammate grins, hand up for a high five
 ACTIONS.hi5235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), up = ss((t - (o.at ?? 0.1)) / 0.3); reach(P, 'F', [lerp(S[0] + 26, S[0] + 30, up), lerp(S[1] + 62, S[1] - 56, up) + 4 * sin(t * 6) * up], lerp(0.2, PI * 0.9, up));
@@ -51,7 +51,7 @@ ACTIONS.lifted235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = sho
   reach(P, 'F', [T[0], T[1] + 6 * sl], 0.3 + 0.4 * sl); rest(P, 'B', 10); P.ex = t > (o.grin ?? 99) ? 'grin' : 'worried'; P.mouth = t > (o.grin ?? 99) ? 0.5 : 0.1; return P; };
 // slap235 (teammate): the back hand grips the hero's wrist (o.grip(t) local), the front hand comes down onto his palm at o.slap
 ACTIONS.slap235 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), G = o.grip ? o.grip(t) : [S[0] + 40, S[1] + 40], H = o.palm ? o.palm(t) : [S[0] + 40, S[1] + 20];
-  reach(P, 'B', G, 1.5); const s0 = (o.slap ?? 9) - 0.35, k = ss((t - s0) / 0.3), back = ss((t - (o.slap ?? 9) - 0.15) / 0.3), up = [S[0] + 30, S[1] - 40];
+  reach(P, 'B', G, 1.5); const s0 = (o.slap ?? 9) - 0.35, k = ss((t - s0) / 0.3), back = ss((t - (o.slap ?? 9) - 0.15) / 0.3), up = [S[0] + 50, S[1] - 6];
   reach(P, 'F', [lerp(up[0], H[0], k * (1 - back * 0.6)), lerp(up[1], H[1] - 10, k * (1 - back * 0.6))], 1.8); P.ex = 'grin'; P.mouth = 0.5; return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
@@ -64,7 +64,7 @@ export default function spec() {
   const tSo = w(8, 'so') - 0.05, tLift8 = w(8, 'lift'), tSlap = w(8, 'slap') + 0.05;
   // ---------- V1 FRAME 0: the couch (living_a, lamps lit): he flops onto the couch arm asleep, the near arm over the arm-roll, the hand swinging ----------
   const LA = 'living_a', ROLL_A = [235, 1598];
-  const q1 = seated(LA, 'couchHip', 'hero', 'slump235', { at: -0.05, dur: 0.5 }, -1), p1 = q1.p; q1.o.hand = loc(p1, [ROLL_A[0] - 0.55 * p1.r, ROLL_A[1] + 0.5 * p1.r]);
+  const q1 = seated(LA, [470, pt(LA, 'couchHip')[1], ppm(LA, 'couchHip')], 'hero', 'slump235', { at: -0.05, dur: 0.5 }, -1), p1 = q1.p; q1.o.hand = loc(p1, [ROLL_A[0] - 0.55 * p1.r, ROLL_A[1] + 0.5 * p1.r]);
   const z1 = X.headZ(p1, 360), cx1 = (p1.hx + ROLL_A[0]) / 2 - 0.1 * p1.r;
   X.shot(LA, 0, t2, { label: '1 he flops asleep, his arm over the couch arm', cam: X.KC(0, [[0, cx1, p1.hy + 1.1 * p1.r, z1 * 0.94], [t2, cx1 - 0.15 * p1.r, p1.hy + 1.0 * p1.r, z1 * 1.04]]),
     people: [X.who('me', p1, [[0, 'slump235', q1.o]])], fore: [layer(LA, 'table'), (g, tl, v, t) => B.zzz(g, p1.hx + 0.2 * p1.r, p1.hy - 1.1 * p1.r, p1.r / 90, t)] });
@@ -88,7 +88,8 @@ export default function spec() {
   // ---------- V5 "his arm over the couch edge. The edge": INSERT on the arm-roll (no head in frame): the forearm over it, the hand hanging ----------
   const o5 = { ...q1.o, at: -9 };
   X.whip(tArm2, { zoom: 0.14 });
-  X.shot(LA, tArm2, tPress, { label: '5 insert: his arm over the couch edge', cam: X.KC(tArm2, [[tArm2, 215, 1840, 2.5], [tPress, 215, 1820, 2.62]]),
+  const z5 = X.headZ(p1, 440), cx5 = (p1.hx + ROLL_A[0]) / 2;
+  X.shot(LA, tArm2, tPress, { label: '5 close: his arm over the couch edge', cam: X.KC(tArm2, [[tArm2, cx5, p1.hy + 1.25 * p1.r, z5 * 0.97], [tPress, cx5 - 0.1 * p1.r, p1.hy + 1.3 * p1.r, z5 * 1.04]]),
     people: [X.who('me', p1, [[tArm2 - 3, 'slump235', o5]])], fore: [layer(LA, 'table')] });
   X.key(tArm2, tPress, 'arm', (t) => { const c = X.jointAt(p1, 'slump235', t - tArm2 + 3, o5, 'CF'); return [c[0] - 60, ROLL_A[1] - 40, ROLL_A[0] + 90, c[1] + 60]; });
   // ---------- V6 [board] the edge presses on a nerve all night ----------
