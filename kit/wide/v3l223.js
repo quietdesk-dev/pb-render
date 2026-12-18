@@ -14,8 +14,11 @@ CAST.capt = { ...REAL_CAST.oldA, kind: 'polo', top: '#1E3A8A', pants: '#3A3E4A' 
 CAST.t1 = { ...REAL_CAST.girlB }; CAST.t2 = { ...REAL_CAST.guyB, kind: 'tee', top: '#2AA05A' };
 CAST.crew = { ...REAL_CAST.guyC, kind: 'polo', top: '#F2A21E', pants: '#2A2E3A' };
 // ---- acts (arms from the shoulder at the side; nothing crosses the eyes) ----
+ACTIONS.cheer223 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), b = abs(sin(t * 6.5));
+  P.ry -= 14 * b; P.lean += 0.06 * sin(t * 6.5); reach(P, 'F', [S[0] + 66, S[1] - 6 - 26 * b], PI / 2 + 0.2); reach(P, 'B', [S[0] - 26, S[1] + 40 + 14 * b], -0.3);
+  P.hF = 'point'; P.ex = 'grin'; P.mouth = 0.4 + 0.3 * b; P.head = -0.08 + 0.06 * sin(t * 6.5); return P; };
 ACTIONS.film223 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), up = ss((t - (o.at ?? -1)) / 0.45);
-  holdAt(P, 'F', 'phone', [S[0] + lerp(26, 46, up), S[1] + lerp(40, -36, up) + 2 * sin(t * 3)], lerp(-1.2, 0.1, up)); reach(P, 'B', [S[0] - 8, S[1] + 62], 0.1);
+  holdAt(P, 'F', 'phone', [S[0] + lerp(26, 46, up) + 14 * up * sin(t * 4), S[1] + lerp(40, -36, up) + 8 * sin(t * 5)], lerp(-1.2, 0.1, up)); P.lean += 0.07 * sin(t * 3.2); P.ry -= 6 * abs(sin(t * 4)); reach(P, 'B', [S[0] - 8, S[1] + 62], 0.1);
   P.ex = o.ex || (up > 0.5 ? 'grin' : 'happy'); P.mouth = up > 0.5 ? 0.35 : 0.1; P.head = -0.06; return P; };
 ACTIONS.awe223 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), tr = 2 * sin(t * 23);
   P.lean -= 0.14 * k; P.head = -0.22 * k; if (o.phone) holdAt(P, 'F', 'phone', [S[0] + 34, S[1] + 46 + tr], -0.4); else reach(P, 'F', [S[0] + 36, S[1] + 40 + tr], 0.6);
@@ -51,11 +54,11 @@ export default function spec() {
   const KCin = (ang, t0, keys) => X.KC(t0, keys.map(([t, cx, cy, z]) => [t, ...camIn(ang, cx, cy, z)]));
   const scr = (c, sx, sy) => [c[0] + (sx - 540) / c[2], c[1] + (sy - 960) / c[2]];   // a screen point of a still camera c = [cx, cy, z] -> plate px
   // ---------- V1 FRAME 0 (boat_c, from the bow): he points at a whale's tail rising out at sea (starboard = screen left), grinning ----------
-  const BC = 'boat_c', p1 = standOn(X, BC, 'rail', 'hero', 'point', {}, 1), z1 = X.headZ(p1, 380), clip1 = (p) => p.hy + 3.6 * p.r;
+  const BC = 'boat_c', p1 = standOn(X, BC, 'rail', 'hero', 'cheer223', {}, 1), z1 = X.headZ(p1, 380), clip1 = (p) => p.hy + 3.6 * p.r;
   const c1 = camIn(BC, p1.hx - 1.5 * p1.r, p1.hy + 1.25 * p1.r, z1), flk = scr(c1, 820, 600), flkS = 1.0 / c1[2];
   X.shot(BC, 0, tLand, { label: '1 he goes whale watching (points at a tail at sea)', cam: KCin(BC, 0, [[0, c1[0], c1[1], c1[2] * 0.98], [tLand, c1[0] - 0.1 * p1.r, c1[1], c1[2] * 1.04]]),
-    people: [{ ...X.who('me', p1, [[-2, 'point', {}]], { clipBelow: clip1(p1) }), yaw: 0.5 }],
-    fore: [(g, tl, v, t) => { B.fluke(g, flk[0], flk[1], flkS * 0.55, t, ss((t + 0.6) / 1.2)); B.spout(g, flk[0] - 150 * flkS, flk[1] + 10 * flkS, flkS * 0.45, 0.5 + t * 0.5); }] });
+    people: [{ ...X.who('me', p1, [[0, 'cheer223', {}]], { clipBelow: clip1(p1) }), yaw: 0.5 }],
+    fore: [(g, tl, v, t) => { B.fluke(g, flk[0], flk[1] + 40 * flkS * sin(t * 3), flkS * 0.6, t, ss((t + 0.6) / 1.2)); B.gulls(g, scr(c1, 1250 - 520 * t, 280)[0], scr(c1, 0, 280)[1], 0.9 / c1[2], t, 3); B.spout(g, flk[0] - 150 * flkS, flk[1] + 10 * flkS, flkS * 0.45, 0.5 + t * 0.5); }] });
   X.key(0, tLand, 'fluke', () => [flk[0] - 145 * flkS, flk[1] - 60 * flkS, flk[0] + 145 * flkS, flk[1] + 100 * flkS]);
   // ---------- V2 and a whale landed on the boat (boat_a, outside the starboard rail): the whale comes down on the deck behind him, he recoils ----------
   const BA = 'boat_a', clipA = P3(BA, [0.98, 0.42, -1.25])[1] - 4, p2 = standAt(BA, [0.8, 0.83, -1.25], [0.8, 0, -1.25], 'hero', 'awe223', { at: 0.25, phone: 1 }, -1), z2 = X.headZ(p2, 330);
@@ -70,7 +73,7 @@ export default function spec() {
   const c3 = camIn(SW, bmx, bmy - 0.15 * bLen, 0.7), sp3 = P3(SW, [-4, -0.42, -9]);
   X.whip(tHere, { dx: -150 });
   X.shot(SW, tHere, tHe2, { label: '3 a small tour boat on the open ocean (drone wide)', cam: KCin(SW, tHere, [[tHere, c3[0], c3[1], c3[2] * 1.0], [tHe2, c3[0], c3[1] - 20, c3[2] * 1.05]]),
-    fore: [(g, tl, v, t) => B.spout(g, sp3[0], sp3[1], sp3[2] / 300, 0.3 + (t - tHere) * 0.5)] });
+    fore: [(g, tl, v, t) => { B.spout(g, sp3[0], sp3[1], sp3[2] / 300, 0.3 + (t - tHere) * 0.5); const q = scr(c3, -150 + 480 * (t - tHere), 420); B.gulls(g, q[0], q[1], 1.1 / c3[2], t, 4); }] });
   // ---------- V4 he holds up his phone (boat_c, the bow): the phone goes up on "holds" ----------
   const p4 = standOn(X, BC, 'rail', 'hero', 'film223', { at: tHolds - tHe2 }, -1), z4 = X.headZ(p4, 440), t2c = standOn(X, BC, 'rail2', 't2', 'calmWatch', {}, -1);
   const c4 = camIn(BC, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4);
@@ -78,7 +81,7 @@ export default function spec() {
   X.shot(BC, tHe2, tL3, { label: '4 he holds up his phone', cam: KCin(BC, tHe2, [[tHe2, c4[0], c4[1], c4[2] * 0.97], [tL3, c4[0], c4[1] - 0.05 * p4.r, c4[2] * 1.04]]),
     people: [{ ...X.who('me', p4, [[tHe2, 'film223', { at: tHolds - tHe2 }]], { clipBelow: clip1(p4) }), yaw: 0.6 }] });
   // ---------- V5 the captain steers closer to a humpback (helm_a): he turns the wheel on "steers", a spout + the whale's back in the starboard window ----------
-  const HA = 'helm_a', DR = { steer: [[0, 0], [tSteers - tL3 + 0.9, 0], [tSteers - tL3 + 1.6, 0.9], [9, 0.9]], ex: 'happy' }, qC = seated(HA, 'seatHip', 'capt', 'drive', DR, -1), pC = qC.p, zC = X.headZ(pC, 400);
+  const HA = 'helm_a', DR = { steer: [[0, 0], [1.1, 0], [1.7, -0.6], [2.3, 0.4], [tSteers - tL3 + 1.0, 0.4], [tSteers - tL3 + 1.6, 1.3], [9, 1.3]], ex: 'happy' }, qC = seated(HA, 'seatHip', 'capt', 'drive', DR, -1), pC = qC.p, zC = X.headZ(pC, 400);
   const D0 = ACTIONS.drive(0, DR), hub = [pC.x + (D0.rx + 44) * pC.sc * pC.f, pC.y + (D0.ry - 40) * pC.sc], rimR = 19 * pC.sc;
   const winQ = [[0.65, 0.88, 0.25], [0.65, 0.88, 1.1], [0.65, 0.5, 1.1], [0.65, 0.5, 0.25]].map((v) => P3(HA, v)), farW = P3(HA, [9, -0.42, 2.4]);
   X.whip(tL3, { dx: -150 });
@@ -86,12 +89,12 @@ export default function spec() {
     people: [{ ...X.who('capt', pC, [[tL3 - 1, 'drive', DR]]), yaw: 0.3 }],
     fore: [(g, tl, v, t) => B.wheel223(g, hub[0], hub[1], rimR, steer(DR.steer, t - tL3 + 1) * pC.f)] });
   regPlate(HA, (g, tl, v, so, t) => { (SE[HA] || []).forEach((f) => f()); g.save(); g.beginPath(); winQ.forEach((q, i) => (i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]))); g.closePath(); g.clip();
-    const s = farW[2] / 120, k = ss((t - tL3) / 2.2); B.humpback(g, farW[0] + lerp(0, 120, k), farW[1] + 30 * s, 700 * s, 0.06, { u: t, flip: 1 }); B.spout(g, farW[0] + 300 * s, farW[1] - 10 * s, s * 0.9, 0.5 + 0.4 * fr2(t)); g.restore(); });
+    const s = farW[2] / 120, k = (t - tL3) / 2.3; B.humpback(g, farW[0] + lerp(-150, 260, k), farW[1] + 30 * s - 40 * s * sin(t * 3), 700 * s, 0.06 + 0.08 * sin(t * 3), { u: t, flip: 1 }); B.spout(g, farW[0] + 300 * s, farW[1] - 10 * s, s * 0.9, 0.5 + 0.4 * fr2(t)); g.restore(); });
   // ---------- V6 then the whale leaps out of the water (sea_w, the starboard side): it bursts up beside the boat on "leaps" ----------
   const sea6 = P3(SW, [2.3, -0.42, -1.4]), leap = (t) => ss((t - tLeaps + 0.15) / 0.8), c6 = camIn(SW, (sea6[0] + bmx) / 2, sea6[1] - 0.55 * WL, 1080 / (bLen * 1.9));
   X.whip(tThen, { zoom: 0.16 });
   X.shot(SW, tThen, tRight, { label: '6 the whale leaps out of the water', cam: KCin(SW, tThen, [[tThen, c6[0], c6[1], c6[2]], [tRight, c6[0], c6[1] - 20, c6[2] * 1.04]]),
-    fore: [(g, tl, v, t) => { const k = leap(t); if (k > 0) B.humpback(g, sea6[0], lerp(sea6[1] + 0.3 * WL, sea6[1] - 0.4 * WL, k), WL, -PI / 2 + 0.3, { u: t, wet: 1, pec: 0.5 * sin(t * 3) }); B.splash(g, sea6[0], sea6[1], bLen / 300, (t - tLeaps) / 1.0); }] });
+    fore: [(g, tl, v, t) => { const q = scr(c6, 1150 - 560 * (t - tThen), 380 - 60 * (t - tThen)); B.gulls(g, q[0], q[1], 1.1 / c6[2], t, 3); const k = leap(t); if (k <= 0) { const r = ss((t - tThen) / 0.5); B.humpback(g, sea6[0] - 0.3 * WL + 0.25 * WL * (t - tThen), sea6[1] + lerp(0.2, 0.08, r) * WL, WL * 0.9, 0.02, { u: t }); B.foam(g, sea6[0] - 0.2 * WL + 0.25 * WL * (t - tThen), sea6[1], 0.35 * WL, t, 0.9); } if (k > 0) B.humpback(g, sea6[0], lerp(sea6[1] + 0.3 * WL, sea6[1] - 0.4 * WL, k), WL, -PI / 2 + 0.3, { u: t, wet: 1, pec: 0.5 * sin(t * 3) }); B.splash(g, sea6[0], sea6[1], bLen / 300, (t - tLeaps) / 1.0); }] });
   // ---------- V7 right beside them (boat_a): the whale rises right beside the rail (foreground left), he leans back in shock ----------
   const p7 = standAt(BA, [0.8, 0.83, -1.25], [0.8, 0, -1.25], 'hero', 'awe223', { at: 0.1, phone: 1 }, -1), z7 = X.headZ(p7, 360), c7 = camIn(BA, p7.hx - 0.5 * p7.r, p7.hy + 1.5 * p7.r, z7), wh7 = scr(c7, 200, 760), L7 = 1700 / c7[2];
   X.whip(tRight, { dx: 150 });
@@ -103,11 +106,11 @@ export default function spec() {
   X.whip(tAs, { zoom: 0.16 });
   X.board(B.scaleBoard, tAs, tL6, { label: '8 board: the whale vs three school buses on a scale', bg: '#2A7AF0', o: { busAt: tThree - tAs - 0.1 }, cam: X.KC(tAs, [[tAs, 540, 1000, 1.0], [tL6, 540, 1040, 1.07]], false) });
   // ---------- V9 it slams down on the front of the boat (sea_w, framed on the bow): the whale crashes onto the bow, the boat jolts ----------
-  const slam = (t) => ss((t - tSlams + 0.25) / 0.45), c9 = camIn(SW, bw2[0] - 0.1 * bLen, bw2[1] - 0.35 * bLen, 1080 / (bLen * 1.6));
+  const slam = (t) => ss((t - tSlams + 0.25) / 0.45), c9 = camIn(SW, bw2[0], bw2[1] - 0.3 * bLen, 0.85);
   X.whip(tL6, { dx: -150 });
   X.shake(tSlams + 0.2, 26, 0.5); X.roll(tSlams + 0.2, tHes, 0.05, 0.4);
   X.shot(SW, tL6, tHes, { label: '9 it slams down on the front of the boat', cam: KCin(SW, tL6, [[tL6, c9[0], c9[1], c9[2] * 0.97], [tHes, c9[0], c9[1], c9[2] * 1.03]]),
-    fore: [(g, tl, v, t) => { const k = slam(t); B.humpback(g, lerp(bw2[0] + 0.5 * bLen, bw2[0] + 0.05 * bLen, k), lerp(bw2[1] - 1.0 * bLen, bw2[1] - 0.2 * bLen, k), WL, lerp(-1.2, -0.35, k), { u: t, wet: 1, flip: 1 });
+    fore: [(g, tl, v, t) => { const k = slam(t), sl = ss((t - tSlams - 0.45) / 1.5); B.humpback(g, lerp(bw2[0] + 0.5 * bLen, bw2[0] + 0.0 * bLen, k), lerp(bw2[1] - 1.0 * bLen, bw2[1] - 0.2 * bLen, k) - 0.05 * bLen * abs(sin(t * 5)) * sl, WL * 0.85, lerp(-1.2, -0.35, k) + 0.12 * sin(t * 5) * sl, { u: t, wet: 1, flip: 1, tail: 0.3 * sin(t * 7) }); if (sl > 0) B.foam(g, bw2[0] + 0.2 * bLen, bw2[1] + 0.05 * bLen, 0.5 * bLen, t, 0.8);
       B.splash(g, bw2[0] + 0.3 * bLen, bw2[1] + 0.05 * bLen, bLen / 260, (t - tSlams - 0.2) / 0.9); B.splash(g, bw2[0] - 0.25 * bLen, bw2[1] + 0.1 * bLen, bLen / 320, (t - tSlams - 0.3) / 0.9); }] });
   // ---------- V10 he's thrown into the ocean (sea_c, at the waterline by the hull): he pops up out of a splash, flailing ----------
   const SC = 'sea_c', p10a = X.place(SC, 'swimHead', 'hero', 'swim223', {}, 0.25, 1), p10 = X.place(SC, [p10a.hx, p10a.hy + 70 * p10a.sc, ppm(SC, 'swimHead')], 'hero', 'swim223', {}, 0.25, 1), z10 = X.headZ(p10, 380), wat10 = pt(SC, 'swimWater')[1];

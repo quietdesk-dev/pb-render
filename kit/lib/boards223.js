@@ -90,7 +90,13 @@ function bus(g, x, y, s, ang = 0) { g.save(); g.translate(x, y); g.rotate(ang); 
   g.fillStyle = '#E8302A'; g.beginPath(); g.arc(186, -60, 9, 0, 7); g.fill(); g.fillStyle = INK; for (const xx of [-120, 120]) { g.beginPath(); g.arc(xx, 64, 34, 0, 7); g.fill(); g.fillStyle = '#9AA4B4'; g.beginPath(); g.arc(xx, 64, 14, 0, 7); g.fill(); g.fillStyle = INK; }
   g.restore(); }
 // the scale: a giant seesaw balance on a sunny harbor pier; the whale lies on the left pan; three buses drop onto the right pan (busAt), the beam levels
-export function scaleBoard(g, u, o = {}) { const bA = o.busAt ?? 0.6, drop = [0, 1, 2].map((i) => ss((u - bA - i * 0.16) / 0.3)), lev = ss((u - bA - 0.35) / 0.6), tilt = lerp(0.32, 0, lev) + 0.02 * sin(u * 5) * (1 - lev);
+// gulls: n white gulls flapping as they fly (x = the flock's lead, s = size); big near ones read as life over open water
+export function gulls(g, x, y, s, u, n = 3) { g.save(); g.lineCap = 'round'; g.lineJoin = 'round';
+  for (let i = 0; i < n; i++) { const gx = x + i * 170 * s + 30 * sin(u * 2 + i), gy = y + (i % 2 ? 70 : -40) * s + 18 * sin(u * 3 + i * 2), fl = sin(u * 13 + i * 1.7), w = 95 * s, d = 42 * s * fl;
+    g.strokeStyle = INK; g.lineWidth = 15 * s; g.beginPath(); g.moveTo(gx - w, gy - d); g.quadraticCurveTo(gx - w * 0.45, gy - d * 1.4 - 22 * s, gx, gy); g.quadraticCurveTo(gx + w * 0.45, gy - d * 1.4 - 22 * s, gx + w, gy - d); g.stroke();
+    g.strokeStyle = '#FFFFFF'; g.lineWidth = 9 * s; g.stroke(); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 4 * s; g.beginPath(); g.ellipse(gx, gy + 4 * s, 26 * s, 11 * s, 0, 0, 7); g.fill(); g.stroke(); }
+  g.restore(); }
+export function scaleBoard(g, u, o = {}) { const bA = o.busAt ?? 0.6, drop = [0, 1, 2].map((i) => ss((u - bA - i * 0.38) / 0.3)), lev = ss((u - bA - 0.2) / 1.0), tilt = lerp(0.32, 0, lev) + 0.05 * sin(u * 6) * (1 - lev) + 0.03 * sin(u * 9) * lev;
   sky(g, '#2A7AF0', '#BEE8FF'); glow(g, 860, 260, 360, 'rgba(255,240,180,0.95)', 0.8); g.fillStyle = '#FFF4C0'; g.beginPath(); g.arc(860, 260, 64, 0, 7); g.fill(); cloud(g, 200 + 10 * u, 260, 1.2); cloud(g, 620 - 8 * u, 420, 0.8);
   sea(g, 760, u); g.fillStyle = '#3AA060'; g.beginPath(); g.ellipse(160, 770, 260, 40, 0, PI, 0); g.fill(); g.fillStyle = '#2E8A5A'; g.beginPath(); g.ellipse(900, 772, 200, 30, 0, PI, 0); g.fill();
   // the pier: planks + posts
@@ -102,10 +108,11 @@ export function scaleBoard(g, u, o = {}) { const bA = o.busAt ?? 0.6, drop = [0,
   for (const d of [-1, 1]) { const [ex, ey] = end(d); g.lineWidth = 6; g.strokeStyle = INK; g.beginPath(); g.moveTo(ex, ey); g.lineTo(ex - 170, ey + 170); g.moveTo(ex, ey); g.lineTo(ex + 170, ey + 170); g.stroke();
     g.fillStyle = '#9AA4B4'; rr(g, ex - 210, ey + 160, 420, 34, 14); g.fill(); g.lineWidth = 8; g.stroke(); }
   const [lx, ly] = end(-1), [rx, ry] = end(1);
-  humpback(g, lx + 10, ly + 160 - 0.13 * 640 - 6, 640, 0.0, { u, pec: 0.05, tail: 0.05 });
+  humpback(g, lx + 10, ly + 160 - 0.13 * 640 - 6 - 14 * abs(sin(u * 6)), 640, 0.04 * sin(u * 6), { u, pec: 0.25 * sin(u * 7), tail: 0.3 * sin(u * 8) });
   for (let i = 0; i < 3; i++) { const k = drop[i]; if (k <= 0) continue; bus(g, rx - 15 + (i - 1) * 8, lerp(ry - 900, ry + 100 - i * 92, k), 0.48, (1 - k) * 0.3 * (i % 2 ? 1 : -1)); }
   // labels (fit their tags)
   const tag = (x, y, txt, a) => { g.save(); g.globalAlpha = a; g.translate(x, y); g.fillStyle = INK; rr(g, -190, -46, 380, 92, 22); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, -182, -38, 364, 76, 16); g.fill(); fitText(g, txt, 0, 2, 330, 60, { col: '#120e18' }); g.restore(); };
+  gulls(g, 1180 - 420 * u, 560, 1.1, u, 3);
   tag(270, 1560, 'WHALE', ss(u / 0.3)); tag(810, 1560, '3 SCHOOL BUSES', ss((u - bA) / 0.3));
   grain(g, u); vig(g, 0.2); }
 // underwater: bright turquoise, light shafts, the hull above, HIM tumbling (the real rig, actor a), the giant white flipper sweeps past (sweepAt)
