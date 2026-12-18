@@ -27,7 +27,7 @@ ACTIONS.cover236 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: 'pain', l
 // the roommate sitting on his bed edge. o.mode: listen (pillow in the lap, eyes wide), groan (slumps, groans, hugs the pillow), phone (leans in, phone light on)
 ACTIONS.room236 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), m = o.mode || 'listen';
   if (m === 'phone') { holdAt(P, 'F', 'phone', [S[0] + 40, S[1] + 26 + 2 * sin(t * 2)], 0); P.grips.push({ side: 'F', name: 'phone' }); reach(P, 'B', [S[0] + 22, S[1] + 62], 0.2); P.lean += 0.12 + 0.07 * sin(t * 2.4); P.ex = 'scared'; P.mouth = 0.15 + 0.1 * abs(sin(t * 3)); P.head = 0.05 + 0.08 * sin(t * 1.9); return P; }
-  holdAt(P, 'F', 'pillow236', [S[0] + 34, S[1] + 60], 0); P.grips.push({ side: 'F', name: 'pillow236' }); reach(P, 'B', [S[0] + 26, S[1] + 58], 0.3);
+  holdAt(P, 'F', 'pillow236', [S[0] + 24, S[1] + 60], 0); P.grips.push({ side: 'F', name: 'pillow236' }); reach(P, 'B', [S[0] + 26, S[1] + 58], 0.3);
   if (m === 'listen') { const k = ss((t - (o.at ?? 0.1)) / 0.35); P.ex = k > 0.5 ? 'shocked' : 'tired'; P.head = -0.08 * k + 0.07 * sin(t * 2.2); P.lean += 0.08 * k + 0.04 * sin(t * 1.7); P.mouth = 0.08 + 0.1 * k; return P; }
   const k = ss((t - (o.at ?? 0.1)) / 0.3); P.ex = 'pain'; P.mouth = 0.3 + 0.15 * sin(t * 6) * k; P.head = 0.14 * k + 0.06 * sin(t * 5) * k; P.lean -= 0.04 * k; return P; };
 // breakfast: a mug at his chest, a big clueless smile
@@ -45,19 +45,23 @@ export default function spec() {
   // ---- word times (cloud take, exact) ----
   const tStop = w(1, 'stopped') - 0.05, tL2 = w(2, 'In') - 0.05 - 0.01, tWith = w(2, 'over') + 0.1, tSnor = w(3, 'snoring') - 0.05, tL4 = w(4, 'His') - 0.08;
   const tAir = w(4, 'air') + 0.22, tGasp = w(5, 'gasps'), tChoke = w(5, 'chokes'), tAnd5 = w(5, 'and') - 0.05, tL6 = w(6, 'It') - 0.05 - 0.21, tAnd6 = w(6, 'and') - 0.05;
-  const tL7 = w(7, 'In') - 0.05 - 0.14, tFalls = w(7, 'falls'), tL8 = w(8, 'A') - 0.05 - 0.37, tBre8 = w(8, 'breathing') - 0.05, tL9 = w(9, 'Now') - 0.05 - 0.38, tSo = w(9, 'so') - 0.1;
+  const tL7 = w(7, 'In') - 0.05 - 0.14, tFalls = w(7, 'falls'), tL8 = w(8, 'A') - 0.05 - 0.37, tBre8 = w(8, 'breathing') - 0.05, tL9 = w(9, 'Now') - 0.05, tSo = w(9, 'so') - 0.1;
   const tCheck = w(9, 'checking') - 0.05, tBre9 = w(9, 'breathing');
   // ---------- V1 FRAME 0: he snores like a jet engine (bed_teen_b, lamp lit) ----------
-  const BT = 'bed_teen_b', S1 = {}, p1 = X.place(BT, 'lieHead', 's236', 'snore236', S1, 0.25, 1), z1 = X.headZ(p1, 430);
+  // W2j (boss 12-18): V1 holds on the HERO through 'stopped breathing': on 'stopped' the waves cut out, his mouth shuts, he goes still + strains. No cut at 'stopped' (a hero->hero cut in bed_teen = SAME VIEW); the cut comes after 'breathing.' (V1 2.40 s, under the 2.5 s still-view cap).
+  const tCut1 = 2.40, BT = 'bed_teen_b', S1 = { stopAt: tStop + 0.3 }, p1 = X.place(BT, 'lieHead', 's236', 'snore236', S1, 0.25, 1), z1 = X.headZ(p1, 430);
   const mouth = (p, act, o, t0) => (t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); return [h[0] + 0.15 * p.rh, h[1] + 0.45 * p.rh]; };
-  const snoreFx = (p, act, o, t0, kf) => (g, tl, v, t) => { const m = mouth(p, act, o, t0)(t); B.waves(g, m[0] + 0.3 * p.rh, m[1] - 0.2 * p.rh, -0.75, kf(t), t, p.rh / 90); };
-  X.shot(BT, 0, tStop, { label: '1 he snores like a jet engine', cam: X.KC(0, [[0, p1.hx + 0.7 * p1.r, p1.hy + 0.7 * p1.r, z1 * 0.96], [tStop, p1.hx + 0.7 * p1.r, p1.hy + 0.65 * p1.r, z1 * 1.04]]),
-    people: [{ ...X.who('me', p1, [[-0.3, 'snore236', S1]], { clipBelow: p1.hy + p1.r * 0.95 }), front: true }], fore: [layer(BT, 'blanket'), snoreFx(p1, 'snore236', S1, -0.3, () => 1)] });
-  // ---------- V2 he stopped breathing: the snoring cuts out, the roommate jerks up on his bed, wide-eyed (bed_adult_a; a person, never a board, in the first 3 s: OPENING) ----------
+  const snoreFx = (p, act, o, t0, kf) => (g, tl, v, t) => { const k = kf(t); if (k <= 0.01) return; const m = mouth(p, act, o, t0)(t); B.waves(g, m[0] + 0.3 * p.rh, m[1] - 0.2 * p.rh, -0.75, k, t, p.rh / 90); };
+  X.shot(BT, 0, tCut1, { label: '1 he snores like a jet engine, then stops breathing', cam: X.KC(0, [[0, p1.hx + 0.7 * p1.r, p1.hy + 0.7 * p1.r, z1 * 0.96], [tCut1, p1.hx + 0.7 * p1.r, p1.hy + 0.65 * p1.r, z1 * 1.05]]),
+    people: [{ ...X.who('me', p1, [[-0.3, 'snore236', S1]], { clipBelow: p1.hy + p1.r * 0.95 }), front: true }], fore: [layer(BT, 'blanket'), snoreFx(p1, 'snore236', S1, -0.3, (t) => 1 - ss((t - tStop) / 0.15))] });
+  // ---------- V2 'Here's why': the roommate jerks up on his bed, wide-eyed (bed_adult_a; a person in every frame of the first 3 s: OPENING) ----------
+  // W2j fix (b): the lap pillow sat at the LEFT frame edge: it is held closer (room236) and the camera sits 0.5 r further left in V2 / V5 / V8; it is a key prop (CLIP).
   const BA = 'bed_adult_a', seatA = X.proj(BA, [-0.3, 0.54, -1.08]), O2 = { mode: 'listen', at: 0.12 }, q2 = seated(BA, seatA, 'rm236', 'room236', O2, -1), p2 = q2.p, z2 = X.headZ(p2, 450);
-  X.whip(tStop, { dx: -150 });
-  X.shot(BA, tStop, tL2, { label: '2 the snoring cuts out: the roommate jerks up, wide-eyed', cam: X.KC(tStop, [[tStop, p2.hx, p2.hy + 0.8 * p2.r, z2 * 0.97], [tL2, p2.hx, p2.hy + 0.75 * p2.r, z2 * 1.05]]),
-    people: [X.who('rm', p2, [[tStop, 'room236', O2]], { clipBelow: p2.hy + 3.6 * p2.r })], fore: [layer(BA, 'mid')] });
+  const pilKey = (p, o, t0) => (t) => { const c = X.jointAt(p, 'room236', t - t0, o, 'CF'), s = p.rh; return [c[0] - 1.25 * s, c[1] - 0.6 * s, c[0] + 1.25 * s, c[1] + 0.6 * s]; };
+  X.whip(tCut1, { dx: -150 });
+  X.shot(BA, tCut1, tL2, { label: '2 Here\'s why: the roommate jerks up, wide-eyed', cam: X.KC(tCut1, [[tCut1, p2.hx - 0.5 * p2.r, p2.hy + 0.8 * p2.r, z2 * 0.97], [tL2, p2.hx - 0.5 * p2.r, p2.hy + 0.75 * p2.r, z2 * 1.05]]),
+    people: [X.who('rm', p2, [[tCut1, 'room236', O2]], { clipBelow: p2.hy + 3.6 * p2.r })], fore: [layer(BA, 'mid')] });
+  X.key(tCut1 + 0.2, tL2, 'pillow236', pilKey(p2, O2, tCut1));
   // ---------- V3 the roommate lies with a pillow clamped on his head (bed_teen_b_dark) ----------
   const BD = 'bed_teen_b_dark', p3 = X.place(BD, 'lieHead', 'rm236', 'cover236', {}, 0.25, 1), z3 = X.headZ(p3, 400);
   const pillowTop = (p, act, o, t0) => (g, n1, n2, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh; g.save(); g.translate(h[0] - 0.05 * r, h[1] - 0.88 * r); g.rotate(-0.1);
@@ -74,8 +78,9 @@ export default function spec() {
   const O5 = { mode: 'listen', at: w(3, 'stops') - tSnor + 0.05 }, q5 = seated(BA, seatA, 'rm236', 'room236', O5, -1), p5 = q5.p, z5 = X.headZ(p5, 420);
   const clk = pt(BA, 'clock'), lamp = (p) => (g, tl, v, t) => glow(g, p.hx - 2.5 * p.r, p.hy - 0.5 * p.r, 4 * p.r, 'rgba(255,190,110,0.6)', 0.45);
   X.whip(tSnor, { dx: -150 });
-  X.shot(BA, tSnor, tL4, { label: '5 silence: the roommate sits up, listening', cam: X.KC(tSnor, [[tSnor, p5.hx, p5.hy + 0.95 * p5.r, z5 * 0.97], [tL4, p5.hx, p5.hy + 0.9 * p5.r, z5 * 1.04]]),
+  X.shot(BA, tSnor, tL4, { label: '5 silence: the roommate sits up, listening', cam: X.KC(tSnor, [[tSnor, p5.hx - 0.5 * p5.r, p5.hy + 0.95 * p5.r, z5 * 0.97], [tL4, p5.hx - 0.5 * p5.r, p5.hy + 0.9 * p5.r, z5 * 1.04]]),
     people: [X.who('rm', p5, [[tSnor, 'room236', q5.o]], { clipBelow: p5.hy + 3.6 * p5.r })], fore: [layer(BA, 'mid'), lamp(p5)] });
+  X.key(tSnor + 0.2, tL4, 'pillow236', pilKey(p5, q5.o, tSnor));
   // ---------- V6 [board] his throat goes loose and closes ----------
   X.whip(tL4, { zoom: 0.16 });
   X.board(B.throatBoard, tL4, tAir, { label: '6 board: the throat sags shut, no air', bg: '#E8607A', cam: X.KC(tL4, [[tL4, 540, 960, 1.0], [tAir, 540, 1000, 1.07]], false) });
@@ -88,8 +93,9 @@ export default function spec() {
   // ---------- V8 and the snoring starts again: the roommate slumps, groaning (bed_adult_a) ----------
   const O8 = { mode: 'groan', at: 0.15 }, q8 = seated(BA, seatA, 'rm236', 'room236', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 400);
   X.whip(tAnd5, { dx: -150 });
-  X.shot(BA, tAnd5, tL6, { label: '8 the snoring is back: the roommate slumps, groaning', cam: X.KC(tAnd5, [[tAnd5, p8.hx + 0.4 * p8.r, p8.hy + 1.0 * p8.r, z8 * 0.98], [tL6, p8.hx + 0.4 * p8.r, p8.hy + 0.95 * p8.r, z8 * 1.05]]),
+  X.shot(BA, tAnd5, tL6, { label: '8 the snoring is back: the roommate slumps, groaning', cam: X.KC(tAnd5, [[tAnd5, p8.hx - 0.1 * p8.r, p8.hy + 1.0 * p8.r, z8 * 0.98], [tL6, p8.hx - 0.1 * p8.r, p8.hy + 0.95 * p8.r, z8 * 1.05]]),
     people: [X.who('rm', p8, [[tAnd5, 'room236', q8.o]], { clipBelow: p8.hy + 3.6 * p8.r })], fore: [layer(BA, 'mid'), lamp(p8), (g, tl, v, t) => B.waves(g, p8.hx - 2.6 * p8.r, p8.hy - 0.4 * p8.r, 0.15, ss((t - tAnd5) / 0.3), t, p8.rh / 90)] });
+  X.key(tAnd5 + 0.2, tL6, 'pillow236', pilKey(p8, q8.o, tAnd5));
   // ---------- V9 [board] all night: the clock races, the stop marks pile up ----------
   X.whip(tL6, { zoom: 0.16 });
   X.board(B.clockBoard, tL6, tAnd6, { label: '9 board: all night, the clock races, stop marks pile up', bg: '#4A2AA8', cam: X.KC(tL6, [[tL6, 540, 960, 1.0], [tAnd6, 540, 1020, 1.07]], false) });
@@ -160,7 +166,7 @@ export default function spec() {
   for (const a of [BT, BD, KE]) regPlate(a);
   // ---------- captions + sound ----------
   X.caps({ em: ['snored', 'stopped', 'breathing.', 'roommate', 'pillow', 'stops.', 'throat', 'closes,', 'air', 'gasps,', 'chokes,', 'night,', 'never', 'remembers.', 'class', 'asleep', 'test.', 'hundreds', 'mask,', 'quiet', 'checking'], yAt: (t) => (t >= tL8 - 0.05 && t < tBre8 + 0.05 ? 1720 : 1400) });
-  X.sf(0.08, 'rattle', -16); X.sf(0.98, 'rattle', -16); X.sf(tStop - 0.1, 'whoosh', -12);
+  X.sf(0.08, 'rattle', -16); X.sf(0.98, 'rattle', -16);   // W2j: no whoosh at the V1->V2 cut (it sits just before "Here's")
   X.sf(tWith + 0.2, 'rattle', -18); X.sf(tL4 - 0.1, 'whoosh', -12); X.sf(tGasp, 'gulp', -10); X.sf(tChoke, 'thump', -16); X.sf(tAnd5 + 0.3, 'rattle', -16);
   for (let i = 0; i < 3; i++) X.sf(tL6 + 0.1 + i * 0.35, 'tick', -16);
   X.sf(tL7 - 0.1, 'whoosh', -12); X.sf(tFalls + 0.45, 'thump', -14); X.sf(tL8 + 0.3, 'beep', -16); X.sf(tBre8 + 0.2, 'scan', -16); X.sf(tBre9, 'ding', -14);
