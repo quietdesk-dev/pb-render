@@ -59,7 +59,7 @@ export default function spec() {
   // ---- word times (cloud take, exact) ----
   const tAnd1 = w(1, 'and') - 0.05, tHere = w(1, "Here's") - 0.05, tL2 = w(2, 'At') - 0.05, tSets = w(2, 'sets'), tAnd2 = w(2, 'and') - 0.05, tGrabs = w(2, 'grabs');
   const tL3 = w(3, 'A') - 0.05, tAnd3 = w(3, 'and') - 0.05, tCrawl = w(3, 'crawls'), tL4 = w(4, 'He') - 0.05, tL5 = w(5, 'The') - 0.05, tStings = w(5, 'stings'), tAnd5 = w(5, 'and') - 0.05;
-  const tL6 = w(6, 'Within') - 0.05, tAnd6 = w(6, 'and') - 0.05, tL7 = w(7, 'His') - 0.05, tER = w(7, 'ER.') - 0.05, tL8 = w(8, 'A') - 0.05, tShot = w(8, 'shot,'), tAnd8 = w(8, 'and') - 0.05;
+  const tL6 = w(6, 'Within') - 0.05, tAnd6 = w(6, 'and') - 0.05, tL7 = w(7, 'His') - 0.05, tER = w(7, 'ER') - 0.05, tL8 = w(8, 'A') - 0.05, tShot = w(8, 'shot'), tAnd8 = w(8, 'and') - 0.05;
   const tL9 = w(9, 'Next') - 0.05, tWasp9 = w(9, 'wasp'), tLands = w(9, 'lands') - 0.05, tGag = w(9, 'He') - 0.05, tHands = w(9, 'hands'), tPlate = w(9, 'plate');
   // ---------- V1 FRAME 0: mid-sip at the gingham table, a wasp buzzing around the can (yard_a) ----------
   const Y = 'yard_a', tbY = pt(Y, 'tableTop')[1], p1 = X.place(Y, 'tblHead', 'h225', 'sip225', {}, 0.25, 1), z1 = X.headZ(p1, 420), t1 = -0.9;
