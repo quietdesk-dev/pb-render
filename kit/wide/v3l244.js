@@ -35,8 +35,8 @@ ACTIONS.tin244 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = should
   reach(P, 'F', [S[0] + 40 + sk, S[1] + 24], 0.9); P.hF = 'fist'; reach(P, 'B', [S[0] + 16, S[1] + 58], 0.3); P.lean += 0.03 * sin(t * 3); P.head += 0.03 * sin(t * 4); P.ex = 'grin'; P.mouth = 0.3; return P; };
 // scroll244 {seated}: on the couch, the phone at chest height, thumb tapping, head bowed (the microwave forgotten); o.look = he looks up (the DING), curious
 ACTIONS.scroll244 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), tap = max(0, sin(t * 2 * PI * 3));
-  holdAt(P, 'F', 'phone', [S[0] + 30, S[1] + 40], 0.75); reach(P, 'B', [S[0] + 26 - 2 * tap, S[1] + 36], PI / 2); P.hB = 'point'; P.glow = 1;
-  const k = o.look != null ? ss((t - o.look) / 0.2) : 0; P.head = lerp(0.3 + 0.02 * sin(t * 2), -0.04, k); P.ex = k > 0.5 ? 'curious' : 'focus'; P.mouth = 0.05 + 0.25 * k; return P; };
+  holdAt(P, 'F', 'phone', [S[0] + 30, S[1] + 38 + 3 * sin(t * 1.7)], 0.75); reach(P, 'B', [S[0] + 26 - 7 * tap, S[1] + 34 + 3 * tap], PI / 2); P.hB = 'point'; P.glow = 1;
+  const k = o.look != null ? ss((t - o.look) / 0.2) : 0; P.head = lerp(0.3 + 0.07 * sin(t * 3.1), -0.04, k); P.ex = k > 0.5 ? 'curious' : (fr(t * 0.6) < 0.35 ? 'happy' : 'focus'); P.mouth = (k > 0.5 ? 0.3 : 0.05 + 0.3 * max(0, sin(t * 5)) * (fr(t * 0.6) < 0.35 ? 1 : 0)); return P; };
 // grab244: facing the open microwave (f -1), the front hand reaches in and comes back with the mug (the back hand at his side), pleased
 ACTIONS.grab244 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), r = ss(t / 0.3), b = ss((t - 0.4) / 0.35);
   if (t < 0.4) { reach(P, 'F', [S[0] + lerp(24, 54, r), S[1] + lerp(56, 30, r)], lerp(0.3, 1.2, r)); P.hF = 'open'; }
@@ -145,9 +145,9 @@ export default function spec() {
   X.shot(BM, tAnd7, tL8, { label: '15 his hand under the cold faucet', cam: camOn(p15, tAnd7, tL8, z15, 0.2, 1.6), people: [X.who('me', p15, [[tShoves - 0.25, 'faucet244', F15]])],
     fore: [(g, tl, v, t) => { const h = J(p15, 'faucet244', F15, tShoves - 0.25)(t); B.faucet(g, h[0], h[1] - 1.0 * p15.r, cnt15[1], 0.32 * p15.r); if (t > tShoves) B.stream(g, h[0], h[1] - 0.95 * p15.r, h[1] + 0.1 * p15.r, 0.12 * p15.r, t); B.redHand(g, h[0], h[1], 0.5 * p15.r, 1 - 0.6 * ss((t - tShoves - 0.6) / 1.0), t); }, layer(BM, 'vanity')] });
   // ---------- V16 'In the morning, his dad': at the bedroom door with his coffee, he stops and looks up (bed_door, morning) ----------
-  const p16 = X.place(BD, 'dadHead', 'dad', 'dad244', { up: tSees - 0.25 - (tL8 - 0.2) }, 0.25, -1), z16 = X.headZ(p16, 680), O16 = { up: tSees - 0.25 - (tL8 - 0.2) };
+  const p16 = X.place(BD, 'dadHead', 'dad', 'dad244', { up: tSees - 0.25 - (tL8 - 0.2) }, 0.25, -1), z16 = X.headZ(p16, 400), O16 = { up: tSees - 0.25 - (tL8 - 0.2) };
   X.whip(tL8, { dx: 150 });
-  X.shot(BD, tL8, tSees, { label: '16 morning: dad at the door with his coffee, looks up', cam: camOn(p16, tL8, tSees, z16, 0.15, 0.8), people: [X.who('dad', p16, [[tL8 - 0.2, 'dad244', O16]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [layer(BD, 'foot'), heldOn(p16, 'dad244', O16, tL8 - 0.2, B.coffeeDraw, 0.75)] });
+  X.shot(BD, tL8, tSees, { label: '16 morning: dad at the door with his coffee, looks up', cam: camOn(p16, tL8, tSees, z16, 0.2, 1.1), people: [X.who('dad', p16, [[tL8 - 0.2, 'dad244', O16]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [layer(BD, 'foot'), heldOn(p16, 'dad244', O16, tL8 - 0.2, B.coffeeDraw, 0.75)] });
   // ---------- V17 [board] 'sees a brown spot on the ceiling': the dried brown spot, morning sun, a drip falls ----------
   X.whip(tSees, { dy: -160 });
   X.board(B.ceilingBoard, tSees, tGag, { label: '17 board: the brown spot on the ceiling', bg: '#F2D8B0', o: { dry: 1 }, cam: X.KC(tSees, [[tSees, 540, 960, 1.0], [tGag, 540, 940, 1.08]], false) });
