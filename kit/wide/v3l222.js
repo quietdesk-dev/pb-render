@@ -3,12 +3,12 @@
 // The glued eye = real.js opt-in P.shutEye (one lid line + a clear glue bead; P.cream = the ointment): no redness, no swelling, no gore. Cartoon boards for the eye (kit/lib/boards222.js).
 // Hands never go over her eyes (FACE ZONE): the bottle in frame 0 is held by the FAR arm above her head (drawn behind the head); the doctor holds the tube at chest height.
 // Library sets + the two library orbits (class_orb, living_orb); no new plates.
-import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, carRider, carDriver, carSeat, carBelt, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
+import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, carRider, carDriver, carSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf } from './people.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards222.js';
-const ANG = ['bed_teen_a_dark', 'bath_m_night', 'street_c_night', 'bed_teen_s_dark', 'bed_teen_a', 'car_d_night', 'car_ps_night', 'er2_w', 'class_orb', 'bath_m', 'bed_teen_s', 'living_orb'];
+const ANG = ['bed_teen_a_dark', 'bath_m_night', 'bed_teen_s_dark', 'bed_teen_a', 'car_d_night', 'car_ps_night', 'er2_a', 'class_orb', 'bath_m', 'bed_teen_s', 'living_orb'];
 const X = await S0('s222-glue-eye-drops', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.girlB, kind: 'tee', top: '#FF5FA2', pants: '#3A3F8A' };
@@ -20,8 +20,8 @@ addProp('tube222', 4, 'h', { rot: 0, r: 3, use: [0, 2], band: 4, draw(g) { g.fil
 const EYE = (P, o) => { if (o.se != null && (o.shutAt == null || o._t >= o.shutAt) && (o.openAt == null || o._t < o.openAt)) P.shutEye = o.se; return P; };
 const tt = (fn) => (t, o = {}) => fn(t, { ...o, _t: t });
 // frame 0: head back, eyes up, the FAR (back) hand holds the bottle above her head (the back arm is drawn behind the head)
-ACTIONS.drops222 = tt((t, o) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); P.head -= 0.06; P.lookUp = 1; P.ex = 'focus'; P.mouth = 0.15;
-  const Hd = headOf(P); reach(P, 'B', [Hd[0] - 6, Hd[1] - 46 + 2 * sin(t * 5)], 0); reach(P, 'F', [S[0] + 22, S[1] + 58], 0); return P; });
+ACTIONS.drops222 = tt((t, o) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); P.head -= 0.06; P.lookUp = 1; P.ex = 'calm'; P.mouth = 0.2;
+  const Hd = headOf(P); reach(P, 'B', [Hd[0] - 12, Hd[1] - 40 + 2 * sin(t * 5)], 0); reach(P, 'F', [S[0] + 22, S[1] + 58], 0); return P; });
 // panic: one eye glued shut, hands out in front at chest height, a small shake
 ACTIONS.panic222 = tt((t, o) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.25), w = sin(t * 14);
   P.ex = k > 0.3 ? 'scared' : (o.ex0 || 'calm'); P.mouth = 0.55 * k; P.head += 0.03 * w * k; P.browUp = k;
@@ -57,9 +57,9 @@ export default function spec() {
   const tL8 = w(8, 'then') - 0.05, tLets = w(8, 'lets'), tAnd8 = w(8, 'and') - 0.05, tL9 = w(9, 'back') - 0.05, tGlues = w(9, 'glues'), tGag = w(9, 'and') - 0.05, tPops = w(9, 'pops');
   const seat = (A) => X.proj(A, [-0.3, 0.54, -1.08]);
   const bed = (A, act, o, f = 1) => sit(A, { p: X.place(A, seat(A), 'hero', act, o, 0.25, f, { by: 'hip' }), act, o });
-  const tiny = (p) => 0.42 * p.r / 116;
+  const tiny = (p) => 0.52 * p.r / 116;
   // ---------- V1 frame 0: on the bed edge at night, head back, the bottle above her eye, a drop falling (bed_teen_a_dark) ----------
-  const BA = 'bed_teen_a_dark', O1 = {}, q1 = bed(BA, 'drops222', O1), p1 = q1.p, z1 = X.headZ(p1, 420), chA = pt(BA, 'chestTop'), hB1 = hand(p1, 'drops222', O1, -1, 'CB'), hd1 = hand(p1, 'drops222', O1, -1, 'Hd');
+  const BA = 'bed_teen_a_dark', O1 = { seated: 1 }, q1 = bed(BA, 'drops222', O1), p1 = q1.p, z1 = X.headZ(p1, 420), chA = pt(BA, 'chestTop'), hB1 = hand(p1, 'drops222', O1, -1, 'CB'), hd1 = hand(p1, 'drops222', O1, -1, 'Hd');
   const dropper = (g, tl, v, t) => { const h = hB1(t), s = tiny(p1), H = hd1(t), tip = [h[0], h[1] + 0.32 * p1.r], eye = [H[0] - 0.25 * p1.r, H[1] - 0.05 * p1.r], k = ((t + 0.3) % 0.7) / 0.7;
     B.bottle(g, h[0], h[1] - 0.05 * p1.r, s, '#FF3E8A', 'NAIL GLUE', PI); const y = lerp(tip[1], eye[1] - 0.06 * p1.r, k * k), x = lerp(tip[0], eye[0], k), d = 0.07 * p1.r;
     g.fillStyle = INK; g.beginPath(); g.ellipse(x, y, d * 0.9, d * 1.2, 0, 0, 7); g.fill(); g.fillStyle = '#FFF3C8'; g.beginPath(); g.ellipse(x, y, d * 0.65, d * 0.95, 0, 0, 7); g.fill(); };
@@ -69,24 +69,18 @@ export default function spec() {
   // ---------- V2 and her eye glued shut: at the bathroom mirror (night), one eye shut on 'glued', she panics (bath_m_night, waist-up behind the vanity) ----------
   const BM = 'bath_m_night', O2 = { se: 0, shutAt: tGlued - t2 + 0.05, at: tGlued - t2 + 0.05, ex0: 'worried' }, pM = standOn(X, BM, 'mir', 'hero', 'panic222', O2, 1), zM = X.headZ(pM, 440);
   X.whip(t2, { dx: 150 });
-  X.shot(BM, t2, tHere, { label: '2 her eye glued shut (the mirror, she panics)', cam: X.KC(t2, [[t2, pM.hx + 0.2 * pM.r, pM.hy + (960 - 820) / zM, zM * 0.96], [tHere, pM.hx + 0.2 * pM.r, pM.hy + (960 - 840) / zM, zM * 1.05]]),
+  X.shot(BM, t2, tL2, { label: '2 her eye glued shut (the mirror, she panics); here is what happened', cam: X.KC(t2, [[t2, pM.hx + 0.2 * pM.r, pM.hy + (960 - 760) / zM, zM * 0.88], [tGlued + 0.1, pM.hx + 0.2 * pM.r, pM.hy + (960 - 800) / zM, zM * 0.96], [tL2, pM.hx + 0.1 * pM.r, pM.hy + (960 - 860) / zM, zM * 1.12]]),
     people: [X.who('me', pM, [[t2, 'panic222', O2]])], fore: [layer(BM, 'vanity')] });
-  // ---------- V3 here's what happened: her house at night, her bedroom window goes dark (street_c_night, insert) ----------
-  const SC = 'street_c_night', WIN = [882, 1138, 1173, 1398], wc = [(WIN[0] + WIN[2]) / 2, (WIN[1] + WIN[3]) / 2], tOff = tHere + 0.75;
-  X.whip(tHere, { dx: -150 });
-  X.shot(SC, tHere, tL2, { label: '3 here is what happened: her house at night, the window goes dark', cam: X.KC(tHere, [[tHere, wc[0], wc[1] + 60, 1.12], [tL2, wc[0], wc[1] + 30, 1.24]]),
-    fore: [(g, tl, v, t) => { const k = ss((t - tOff) / 0.12); g.fillStyle = `rgba(16,14,52,${0.88 * k})`; g.fillRect(WIN[0] + 4, WIN[1] + 4, WIN[2] - WIN[0] - 8, WIN[3] - WIN[1] - 8);
-      glow(g, wc[0], wc[1], 340, 'rgba(255,230,150,0.9)', 0.5 * (1 - k)); }] });
-  X.key(tHere, tL2, 'window', () => WIN);
   // ---------- V4 in the dark, she reaches for her eye drops: on the bed edge, sleepy, her arm out to the nightstand (bed_teen_s_dark) ----------
-  const BS = 'bed_teen_s_dark', O4 = { at: tReach - tL2 + 0.5 - 0.1 }, q4 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'reach222', O4, 0.25, 1, { by: 'hip' }), act: 'reach222', o: O4 }), p4 = q4.p, z4 = X.headZ(p4, 360);
+  const BS = 'bed_teen_s_dark', O4 = { seated: 1, at: tReach - tL2 + 0.5 - 0.1 }, q4 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'reach222', O4, 0.25, 1, { by: 'hip' }), act: 'reach222', o: O4 }), p4 = q4.p, z4 = X.headZ(p4, 360);
+  X.whip(tL2, { dx: -150 });
   X.shot(BS, tL2, tBut, { label: '4 in the dark she reaches for her eye drops', so: { night: 1 }, cam: X.KC(tL2, [[tL2, p4.hx + 0.9 * p4.r, p4.hy + 1.6 * p4.r, z4 * 0.97], [tBut, p4.hx + 1.2 * p4.r, p4.hy + 1.6 * p4.r, z4 * 1.04]]),
     people: [X.who('me', p4, [[tL2 - 0.5, 'reach222', O4]])] });
   // ---------- V5 [board] but she grabs her nail glue: the nightstand, two lookalike bottles, her hand takes the NAIL GLUE ----------
   X.whip(tBut, { dx: 150 });
   X.board(B.nightBoard, tBut, tTiny, { label: '5 board: she grabs the nail glue (two lookalike bottles)', bg: '#1E1A5A', diagram: false, o: { grabAt: tGrab - tBut + 0.1 }, cam: X.KC(tBut, [[tBut, 540, 960, 1.0], [tTiny, 560, 1000, 1.07]], false) });
   // ---------- V6 a tiny bottle the same shape: back on the bed edge she squints at the tiny bottle in her hand (bed_teen_a_dark, closer) ----------
-  const O6 = {}, q6 = bed(BA, 'squint222', O6), p6 = q6.p, z6 = X.headZ(p6, 440), hF6 = hand(p6, 'squint222', O6, tTiny - 0.5);
+  const O6 = { seated: 1 }, q6 = bed(BA, 'squint222', O6), p6 = q6.p, z6 = X.headZ(p6, 440), hF6 = hand(p6, 'squint222', O6, tTiny - 0.5);
   const held = (g, tl, v, t) => { const h = hF6(t), s = 0.62 * p6.r / 116; B.bottle(g, h[0] + 0.05 * p6.r, h[1] - 0.55 * p6.r, s, '#FF3E8A', 'NAIL GLUE', -0.1); glow(g, h[0], h[1] - 0.6 * p6.r, 1.0 * p6.r, 'rgba(255,150,200,0.8)', 0.35); };
   X.whip(tTiny, { dx: -150 });
   X.shot(BA, tTiny, tOne, { label: '6 a tiny bottle, the same shape (she squints at it)', so: { night: 1 }, cam: X.KC(tTiny, [[tTiny, p6.hx + 0.4 * p6.r, p6.hy + 0.95 * p6.r, z6 * 0.97], [tOne, p6.hx + 0.4 * p6.r, p6.hy + 0.9 * p6.r, z6 * 1.04]]),
@@ -96,7 +90,7 @@ export default function spec() {
   X.whip(tOne, { zoom: 0.16 });
   X.board(B.eyeBoard222, tOne, tAnd4, { label: '7 board: one drop of glue goes into her eye', bg: '#2A2478', diagram: false, o: { mode: 'drop', landAt: tIn4 - tOne }, cam: X.KC(tOne, [[tOne, 540, 960, 1.0], [tAnd4, 520, 1000, 1.08]], false) });
   // ---------- V8 and her eyelids stick together: the light on, she panics, one eye glued shut (bed_teen_a, lit) ----------
-  const BL = 'bed_teen_a', O8 = { se: 0, at: 0.1 }, q8 = bed(BL, 'panic222', O8), p8 = q8.p, z8 = X.headZ(p8, 440), chL = pt(BL, 'chestTop');
+  const BL = 'bed_teen_a', O8 = { seated: 1, se: 0, at: 0.1 }, q8 = bed(BL, 'panic222', O8), p8 = q8.p, z8 = X.headZ(p8, 440), chL = pt(BL, 'chestTop');
   X.shot(BL, tAnd4, tL5, { label: '8 her eyelids stick together (light on, panic)', cam: X.KC(tAnd4, [[tAnd4, p8.hx + 0.2 * p8.r, p8.hy + 0.9 * p8.r, z8 * 0.98], [tL5, p8.hx + 0.2 * p8.r, p8.hy + 0.85 * p8.r, z8 * 1.06]]),
     people: [X.who('me', p8, [[tAnd4, 'panic222', O8]], { clipBelow: chL[1] })], fore: [layer(BL, 'mid')] });
   // ---------- V9 her mom rushes her: mom at the wheel at night, driving fast (car_d_night) ----------
@@ -108,13 +102,20 @@ export default function spec() {
   const CP = 'car_ps_night', O10 = { se: 1, ex: 'worried' }, qC = sit(CP, carRider(X, CP, 'hero', -1, 'rider222', O10)), pC = qC.p, zC = X.headZ(pC, 420);
   X.whip(tTo5, { dx: 150 });
   X.shot(CP, tTo5, tL6, { label: '10 to the ER (her in the passenger seat, one eye shut)', cam: X.KC(tTo5, [[tTo5, pC.hx - 0.2 * pC.r, pC.hy + 1.0 * pC.r, zC * 0.97], [tL6, pC.hx - 0.2 * pC.r, pC.hy + 0.95 * pC.r, zC * 1.04]]),
-    people: [X.who('me', pC, [[tTo5 - 0.5, qC.act, qC.o]])], fore: [carBelt(X, CP, qC, tTo5 - 0.5, 'beltTopP', 'beltLowP'), layer(CP, 'console')] });
-  // ---------- V11 the doctor covers her eye in oily cream: the doctor holds up the tube, the cream covers the shut eye on 'covers' (er2_w) ----------
-  const EW = 'er2_w', O11 = { se: 0, exAt: [[0, 'worried']], creamAt: tCovers - tL6 + 1 }, pE = X.place(EW, 'head', 'hero', 'bed222', O11, 0.25, 1), HS = { prop: 'tube222', at: 0.15 }, pD = X.place(EW, 'doc', 'doc', 'holdShow', HS, 0.25, 1);
-  const zE = min(X.headZ(pE, 340), 1080 / (abs(pE.hx - pD.hx) + 3.2 * pE.r)), cyE = (pE.hy + pD.hy) / 2 + 0.9 * pE.r, cxE = (pE.hx + pD.hx) / 2;
+    people: [X.who('me', pC, [[tTo5 - 0.5, qC.act, qC.o]])], fore: [layer(CP, 'console')] });
+  // ---------- V11 the doctor covers her eye in oily cream: her on the ER pillow; the doctor's gloved hand brings the tube in from the left (the nozzle stops beside the eye), the cream covers the shut eye on 'covers' (er2_a) ----------
+  const EW = 'er2_a', O11 = { se: 0, exAt: [[0, 'worried']], creamAt: tCovers - tL6 + 1 }, pE = X.place(EW, 'head', 'hero', 'bed222', O11, 0.25, 1), zE = X.headZ(pE, 420);
+  const glove = (g, tl, v, t) => { const k = ss((t - tL6 - 0.1) / 0.45) * (1 - ss((t - tTo6 + 0.35) / 0.3)), r = pE.r, nx = pE.hx - 0.78 * r - (1 - k) * 2.6 * r, ny = pE.hy - 0.02 * r, sq = 0.05 * r * max(0, sin((t - tCovers) * 9)) * (t > tCovers - 0.1 && t < tCovers + 0.6 ? 1 : 0);
+    g.save(); g.translate(nx, ny); g.rotate(-0.08); g.lineCap = 'round';
+    g.fillStyle = INK; g.beginPath(); g.roundRect(-3.2 * r, -0.36 * r, 1.6 * r, 0.72 * r, 0.3 * r); g.fill(); g.fillStyle = '#F4F4F6'; g.beginPath(); g.roundRect(-3.15 * r, -0.3 * r, 1.5 * r, 0.6 * r, 0.26 * r); g.fill();
+    g.fillStyle = INK; g.beginPath(); g.ellipse(-1.35 * r, 0, 0.42 * r + sq, 0.34 * r, 0, 0, 7); g.fill(); g.fillStyle = '#6AB8F0'; g.beginPath(); g.ellipse(-1.35 * r, 0, 0.36 * r + sq, 0.28 * r, 0, 0, 7); g.fill();
+    g.fillStyle = INK; g.beginPath(); g.roundRect(-1.15 * r, -0.16 * r, 0.95 * r, 0.32 * r, 0.08 * r); g.fill(); g.fillStyle = '#F4F6FA'; g.beginPath(); g.roundRect(-1.11 * r, -0.12 * r, 0.87 * r, 0.24 * r, 0.06 * r); g.fill();
+    g.fillStyle = '#2EC8A8'; g.fillRect(-0.85 * r, -0.12 * r, 0.3 * r, 0.24 * r); g.fillStyle = INK; g.beginPath(); g.moveTo(-0.24 * r, -0.1 * r); g.lineTo(0, -0.03 * r); g.lineTo(0, 0.03 * r); g.lineTo(-0.24 * r, 0.1 * r); g.fill();
+    g.restore(); };
   X.whip(tL6, { dx: -150 });
-  X.shot(EW, tL6, tTo6, { label: '11 the doctor covers her eye in oily cream', cam: X.KC(tL6, [[tL6, cxE, cyE, zE * 0.97], [tTo6, cxE + 0.2 * pE.r, cyE - 10, zE * 1.05]]),
-    people: [X.who('doc', pD, [[tL6 - 0.2, 'holdShow', HS]], { clipBelow: pt(EW, 'blanket')[1] }), { ...X.who('me', pE, [[tL6 - 1, 'bed222', O11]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
+  X.shot(EW, tL6, tTo6, { label: '11 the doctor covers her eye in oily cream (gloved hand, the tube)', cam: X.KC(tL6, [[tL6, pE.hx - 0.6 * pE.r, pE.hy + 0.8 * pE.r, zE * 0.97], [tTo6, pE.hx - 0.6 * pE.r, pE.hy + 0.7 * pE.r, zE * 1.05]]),
+    people: [{ ...X.who('me', pE, [[tL6 - 1, 'bed222', O11]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }], fore: [layer(EW, 'blanket'), layer(EW, 'rails'), glove] });
+  X.key(tL6 + 0.6, tTo6 - 0.4, 'tube', () => [pE.hx - 2.0 * pE.r, pE.hy - 0.4 * pE.r, pE.hx - 0.7 * pE.r, pE.hy + 0.4 * pE.r]);
   // ---------- V12 [board] to soften the glue: the cream over the lid, the glue bead melts away ----------
   X.whip(tTo6, { zoom: 0.16 });
   X.board(B.eyeBoard222, tTo6, tL7, { label: '12 board: the cream softens the glue', bg: '#3FB8C8', diagram: false, o: { mode: 'soften', softAt: tSoft - tTo6 }, cam: X.KC(tTo6, [[tTo6, 540, 980, 1.02], [tL7, 540, 1010, 1.09]], false) });
@@ -132,11 +133,10 @@ export default function spec() {
   X.shot(BD, tL8, tAnd8, { label: '15 then the glue lets go (the eye pops open at the mirror)', cam: X.KC(tL8, [[tL8, pB.hx + 0.2 * pB.r, pB.hy + (960 - 820) / zB, zB * 0.98], [tAnd8, pB.hx + 0.2 * pB.r, pB.hy + (960 - 840) / zB, zB * 1.05]]),
     people: [X.who('me', pB, [[tL8, 'open222', O15]])], fore: [layer(BD, 'vanity')] });
   // ---------- V16 and her eye is fine: on her bed in the morning sun, both eyes open, she smiles (bed_teen_s) ----------
-  const BT = 'bed_teen_s', O16 = {}, q16 = sit(BT, { p: X.place(BT, 'seat', 'hero', 'fine222', O16, 0.25, -1, { by: 'hip' }), act: 'fine222', o: O16 }), p16 = q16.p, z16 = X.headZ(p16, 400);
+  const BT = 'bed_teen_s', O16 = { seated: 1 }, q16 = sit(BT, { p: X.place(BT, 'seat', 'hero', 'fine222', O16, 0.25, -1, { by: 'hip' }), act: 'fine222', o: O16 }), p16 = q16.p, z16 = X.headZ(p16, 400);
   X.whip(tAnd8, { dx: 150 });
   X.shot(BT, tAnd8, tL9, { label: '16 and her eye is fine (both eyes open, she smiles)', cam: X.KC(tAnd8, [[tAnd8, p16.hx, p16.hy + 1.4 * p16.r, z16 * 0.97], [tL9, p16.hx, p16.hy + 1.35 * p16.r, z16 * 1.04]]),
-    people: [X.who('me', p16, [[tAnd8 - 0.5, 'fine222', O16]])], fore: [(g, tl, v, t) => { const k = ss((t - tAnd8 - 0.2) / 0.3) * (1 - ss((t - tAnd8 - 1.1) / 0.3)); if (k <= 0) return;
-      const x = p16.hx + 0.25 * p16.r, y = p16.hy - 0.2 * p16.r - 0.9 * p16.r, s = 0.22 * p16.r * k; g.fillStyle = '#FFF07A'; g.beginPath(); for (let i = 0; i < 8; i++) { const a = i / 8 * 2 * PI + t, rr = i % 2 ? s * 0.35 : s; g.lineTo(x + cos(a) * rr, y + sin(a) * rr); } g.fill(); }] });
+    people: [X.who('me', p16, [[tAnd8 - 0.5, 'fine222', O16]])] });
   // ---------- V17 ORBIT back home, she glues on a fake nail: on the couch, the camera travels around her (living_orb) ----------
   const LV = 'living_orb', OR2 = X.orbit(LV, tL9, tGag, { yaw0: 0.15 }), O17 = { seated: 1 }, q17 = sit(LV, { p: X.place(LV, 'couchHip2', 'hero', 'nail222', O17, 0.25, 1, { by: 'hip' }), act: 'nail222', o: O17 }), p17 = q17.p, z17 = X.headZ(p17, 400);
   const hF17 = hand(p17, 'nail222', O17, tL9), hB17 = hand(p17, 'nail222', O17, tL9, 'CB');
