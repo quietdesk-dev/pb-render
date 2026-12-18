@@ -46,7 +46,7 @@ export function mouthBoard(g, u, o = {}) { const sl = o.slam ?? 0.7, k = ss((u -
   for (let i = 0; i < 7; i++) { const x = 90 + i * 150, y = 1405 - 60 * sin(PI * (i + 0.5) / 7); tooth(g, x, y + 40, 120, 150, -1, i < 2 || i > 4); }
   tongue(g, 540, 1080, 820, u, { cut: hit * cl((u - sl) / 0.15) * 0.8, gape: 0, still: hit });
   // the upper gum + teeth come down on the slam (they bite the LEFT side of the tongue)
-  const dy = lerp(-120, 610, k) - (hit ? 30 * exp2(u - sl) : 0); g.save(); g.translate(0, dy);
+  const dy = lerp(-120, 470, k) - (hit ? 30 * exp2(u - sl) : 0); g.save(); g.translate(0, dy);
   g.fillStyle = lin(g, 0, 0, 0, 520, [[0, '#B83A58'], [1, '#E86A84']]); g.beginPath(); g.moveTo(-20, -40); g.lineTo(1100, -40); g.lineTo(1100, 470); g.quadraticCurveTo(540, 600, -20, 470); g.closePath(); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
   for (let i = 0; i < 7; i++) { const x = 90 + i * 150, y = 470 + 60 * sin(PI * (i + 0.5) / 7) - 40; tooth(g, x, y, 120, 160, 1, i < 2 || i > 4); }
   g.restore(); g.restore();
@@ -134,6 +134,11 @@ export function burger(g, x, y, s, a = 0) { g.save(); g.translate(x, y); g.rotat
   g.fillStyle = '#F2C040'; g.fillRect(-56, -4, 112, 8); g.fillStyle = '#5A3220'; g.beginPath(); g.roundRect(-54, 3, 108, 16, 8); g.fill(); g.stroke();
   g.fillStyle = '#D89448'; g.beginPath(); g.roundRect(-52, 19, 104, 16, 8); g.fill(); g.stroke();
   g.fillStyle = '#FFF2C8'; for (let i = 0; i < 5; i++) { g.beginPath(); g.ellipse(-28 + i * 14, -28 + 4 * (i % 2), 4, 2.4, 0, 0, 7); g.fill(); } g.restore(); }
+// a fist gripping a prop (plate px): (x, y) centre, r = rig head radius px, skin colour; knuckle lines
+export function fist(g, x, y, r, skin) { g.save(); g.translate(x, y); g.fillStyle = skin; g.strokeStyle = INK; g.lineWidth = 0.035 * r; g.beginPath(); g.ellipse(0, 0, 0.19 * r, 0.17 * r, 0, 0, 7); g.fill(); g.stroke();
+  g.lineWidth = 0.022 * r; for (const d of [-0.07, 0, 0.07]) { g.beginPath(); g.moveTo(d * r, -0.13 * r); g.lineTo(d * r, -0.02 * r); g.stroke(); } g.restore(); }
+// a forearm (skin) from the elbow E up to the hand H, with an ink outline
+export function forearm(g, E, H, r, skin) { g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.32 * r; g.beginPath(); g.moveTo(E[0], E[1]); g.lineTo(H[0], H[1]); g.stroke(); g.strokeStyle = skin; g.lineWidth = 0.25 * r; g.stroke(); g.restore(); }
 // a cartoon pain star beside a head (outside the face): (x, y), R px, a alpha
 export function painStar(g, x, y, R, a, t) { star(g, x, y, R * (1 + 0.1 * sin(t * 18)), 8, '#FFE14D', a, t * 2); star(g, x, y, R * 0.5, 6, '#FF6A3A', a, -t * 2); }
 // an EMERGENCY sign on the clinic wall: a red box with white letters (fitText inside the box)

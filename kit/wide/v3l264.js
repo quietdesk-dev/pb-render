@@ -23,7 +23,7 @@ ACTIONS.laugh264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), at = o.c
   P.ex = k > 0.5 ? 'pain' : 'happy'; P.mouth = k > 0.5 ? 0.16 : 0.6 + 0.15 * abs(sh); return P; };
 // joke264: the dad tells the joke: talking, an open hand out to the side, grinning, a bob
 ACTIONS.joke264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), w = sin(t * 5);
-  reach(P, 'F', [S[0] + 44 + 8 * w, S[1] + 22 + 10 * sin(t * 3.5)], 0.5); P.hF = 'open'; lowB(P); P.head = 0.05 * sin(t * 4) + (o.laugh ? -0.12 + 0.05 * sin(t * 17) : 0);
+  if (o.laugh) { reach(P, 'F', [S[0] + 22, S[1] + 52 + 3 * sin(t * 17)], 0.4); P.hF = 'palm'; } else { reach(P, 'F', [S[0] + 44 + 8 * w, S[1] + 22 + 10 * sin(t * 3.5)], 0.5); P.hF = 'open'; } lowB(P); P.head = 0.05 * sin(t * 4) + (o.laugh ? -0.12 + 0.05 * sin(t * 17) : 0);
   P.ex = 'happy'; P.mouth = o.laugh ? 0.6 + 0.15 * abs(sin(t * 17)) : 0.2 + 0.3 * abs(sin(t * 9)); return P; };
 // bite264 {bite}: the fist brings the sandwich (drawn at CF by the spec) to his mouth at o.bite, then he chews, grinning
 ACTIONS.bite264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), M0 = mouthOf(P), S = shoulderOf(P), b = o.bite ?? 0.5, near = ss((t - b + 0.4) / 0.3) * (1 - ss((t - b - 0.1) / 0.3));
@@ -32,7 +32,7 @@ ACTIONS.bite264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), M0 = mout
 // blood264: frozen, eyes wide, cheeks full, a palm at his chin
 ACTIONS.blood264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}); jaw(P, ss(t / 0.25)); lowB(P); P.head = 0.04 + 0.02 * sin(t * 13); P.ex = 'shocked'; P.mouth = 0.05; return P; };
 // rush264 {arrive}: runs in (from the door side), stops on the mat, a palm at his chin
-ACTIONS.rush264 = (t, o = {}) => { const T0 = o.arrive ?? 0.5; if (t < T0) { const P = ACTIONS.run(t, {}); P.dx = (t - T0) * 260; P.ex = 'scared'; P.mouth = 0.05; jaw(P, 1); return P; }
+ACTIONS.rush264 = (t, o = {}) => { const T0 = o.arrive ?? 0.5; if (t < T0) { const P = ACTIONS.run(t, {}); P.dx = (t - T0) * 200; P.ex = 'scared'; P.mouth = 0.05; jaw(P, 1); return P; }
   const P = ACTIONS.calmWatch(t - T0, {}); jaw(P, 1); lowB(P); P.ex = 'scared'; P.mouth = 0.05; P.head = 0.05; return P; };
 // mirror264: at the sink facing the mirror (the lens), mouth wide open (tongue out), scared; both hands low on the counter
 ACTIONS.mirror264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 58], 0.3); lowB(P, 10);
@@ -56,12 +56,12 @@ ACTIONS.sip264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthO
   reach(P, 'F', [lerp(S[0] + 34, M0[0] + 14, near), lerp(S[1] + 40, M0[1] + 10, near)], 0.6); P.hF = 'fist'; lowB(P);
   P.head = 0.06 * near; P.ex = near > 0.6 ? 'worried' : 'neutral'; P.mouth = 0.25 * near; return P; };
 // raise264 {at}: behind the island, about to tell a joke (grin, mouth open); at o.at the hand shoots straight UP like in class (open palm), eager bounce
-ACTIONS.raise264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.5)) / 0.18), b = 3 * sin(t * 8) * k;
+ACTIONS.raise264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.5)) / 0.18), b = 6 * sin(t * 8) * k; P.lean += 0.04 * k * sin(t * 4); P.ry -= 4 * k * abs(sin(t * 4));
   reach(P, 'B', [lerp(S[0] + 16, S[0] + 24, k), lerp(S[1] + 56, S[1] - 60 + b, k)], lerp(0.2, PI - 0.15, k), false); P.hB = 'open'; reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
   P.head = -0.03 + 0.02 * sin(t * 4); P.ex = 'happy'; P.mouth = k > 0.5 ? 0.15 : 0.3 + 0.2 * abs(sin(t * 9)); return P; };
 // stare264: a flat stare toward the dad, a slow blink, the spoon down
 ACTIONS.stare264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 52], 0.3); lowB(P);
-  P.head = 0.02 * sin(t * 1.5); P.ex = 'neutral'; P.mouth = 0.02; return P; };
+  const sh = ss((t - 0.5) / 0.2) * (1 - ss((t - 1.5) / 0.25)); P.head = 0.02 * sin(t * 1.5) + 0.09 * sh * sin((t - 0.5) * 9); P.lean += 0.03 * sh * sin((t - 0.5) * 9); P.ex = t > 0.4 ? 'tired' : 'neutral'; P.mouth = 0.02; return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -75,7 +75,7 @@ export default function spec() {
   const DN = 'diner2_a', tb = pt(DN, 'tableTop')[1], cut = { clipBelow: tb - 2 }, pl = pt(DN, 'plate');
   const hero = X.place(DN, 'head', 'hero', 'laugh264', {}, 0.25, 1), zH = X.headZ(hero, 420);
   const dad = X.place(DN, [1250, pt(DN, 'headR')[1], ppm(DN, 'headR')], 'dad', 'joke264', {}, 0.26, -1), zDd = X.headZ(dad, 420);
-  const sB = hero.r / 110, sandAt = (p, act, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B.burger(g, h[0] + 4 * sB, h[1] - 0.12 * p.r, sB * 1.1, -0.15); };
+  const sB = hero.r / 110, sandAt = (p, act, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B.burger(g, h[0], h[1] - 0.2 * p.r, sB * 1.1, -0.15); B.fist(g, h[0], h[1], p.r, REAL_CAST.guyA.skin); };
   const platter = (g) => B.burger(g, pl[0] + 0.9 * hero.r, pl[1] - 4, sB * 1.0, 0);
   // ---------- V1 FRAME 0 "This guy bit his tongue so hard," : laughing hard at the booth; on 'bit' the chomp: head snaps, eyes squeeze, hand to the jaw ----------
   const L1 = { chomp: 0.08 }, star1 = (g, tl, v, t) => { const a = ss((t - 0.08) / 0.1) * (1 - ss((t - c1 + 0.3) / 0.3)); if (a > 0) B.painStar(g, hero.hx + 1.35 * hero.r, hero.hy + 0.3 * hero.r, 0.34 * hero.r, a, t); };
@@ -115,9 +115,9 @@ export default function spec() {
   X.shot(DN, c6, c7, { label: '7 blood fills his mouth', cam: X.KC(c6, [[c6, hero.hx + 0.2 * hero.r, hero.hy + 0.85 * hero.r, z7 * 0.98], [c7, hero.hx + 0.2 * hero.r, hero.hy + 0.8 * hero.r, z7 * 1.05]]),
     people: [X.who('me', hero, [[c6, 'blood264', {}]], cut)], fore: [layer(DN, 'mid')] });
   X.tops(c6, c7, [(g, a, b, t) => { const M = X.jointAt(hero, 'blood264', t - c6, {}, 'Hd'), r = hero.rh, k = ss((t - c6 - 0.2) / 0.5), x = M[0] + 0.28 * r, y = M[1] + 0.62 * r + 0.12 * r * k;
-    if (k > 0) { g.fillStyle = '#C8102E'; g.beginPath(); g.moveTo(x, y - 0.1 * r); g.quadraticCurveTo(x + 0.06 * r, y, x, y + 0.05 * r); g.quadraticCurveTo(x - 0.06 * r, y, x, y - 0.1 * r); g.fill(); } B.sweat(g, M[0], M[1], r, t, -1); }]);
+    if (k > 0) { g.fillStyle = '#C8102E'; g.beginPath(); g.moveTo(x, y - 0.16 * r); g.quadraticCurveTo(x + 0.1 * r, y, x, y + 0.08 * r); g.quadraticCurveTo(x - 0.1 * r, y, x, y - 0.16 * r); g.fill(); } B.sweat(g, M[0], M[1], r, t, -1); }]);
   // ---------- V8 "and he runs to the bathroom" (bath_w wide <= 1.5 s): he runs in from the door side to the mat ----------
-  const BW = 'bath_w', RU = { arrive: 0.55 }, p8 = standOn(X, BW, 'mid', 'hero', 'rush264', RU, -1), z8 = X.headZ(p8, 200);
+  const BW = 'bath_w', RU = { arrive: 0.35 }, p8 = standOn(X, BW, 'mid', 'hero', 'rush264', RU, -1), z8 = X.headZ(p8, 200);
   X.whip(c7, { dx: -150 });
   X.shot(BW, c7, c8, { label: '8 he runs to the bathroom (wide)', cam: X.KC(c7, [[c7, p8.hx + 0.5 * p8.r, p8.hy + 3.2 * p8.r, z8 * 0.98], [c8, p8.hx + 0.2 * p8.r, p8.hy + 3.1 * p8.r, z8 * 1.04]]),
     people: [X.who('me', p8, [[c7, 'rush264', RU]])] });
@@ -131,7 +131,7 @@ export default function spec() {
   X.board(B.cutBoard, c9, c10, { label: '10 board: the cut is deep and gaping', bg: '#1FA8A0', o: { open: tDeep - c9, skin: REAL_CAST.guyA.skin }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 940, 1.06]], false) });
   // ---------- V11 "In the car, he holds a napkin on it," (car_p, passenger medium): the napkin under his chin ----------
   const CP = 'car_p', N11 = { look: 99 }, q11 = sit(CP, carRider(X, CP, 'hero', -1, 'napkin264', N11)), p11 = q11.p, z11 = X.headZ(p11, 420);
-  const nap = (p, act, o, t0, kf) => (g, a, b, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B.napkin(g, h[0], h[1] - 0.1 * p.r, p.r / 110, kf(t), t); };
+  const nap = (p, act, o, t0, kf) => (g, a, b, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B.forearm(g, [h[0] + 0.05 * p.r, h[1] + 1.1 * p.r], h, p.r, REAL_CAST.guyA.skin); B.napkin(g, h[0], h[1] - 0.22 * p.r, p.r / 110, kf(t), t); B.fist(g, h[0], h[1], p.r, REAL_CAST.guyA.skin); };
   X.whip(c10, { dx: -150 });
   X.shot(CP, c10, c11, { label: '11 in the car he holds a napkin on it', cam: X.KC(c10, [[c10, p11.hx, p11.hy + 0.35 * p11.r, z11 * 0.97], [c11, p11.hx, p11.hy + 0.3 * p11.r, z11 * 1.05]]),
     people: [X.who('me', p11, [[c10 - 0.5, 'napkin264', q11.o]])], fore: [layer(CP, 'dash')] });
@@ -158,15 +158,15 @@ export default function spec() {
   X.board(B.stitchBoard, c13, c14, { label: '14 board: he stitches it shut', bg: '#2A3AA8', o: { dur: c14 - c13 - 0.15, skin: REAL_CAST.guyA.skin }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 940, 1.06]], false) });
   // ---------- V15 "For a week, he eats only" (kitchen_b, seated at the table): a careful spoonful of soup, a wince ----------
   const KB = 'kitchen_b', q15 = seated(KB, 'seatHip', 'hero', 'sip264', {}, 1), p15 = q15.p, z15 = X.headZ(p15, 420), sS = p15.r / 190, bowlB = [p15.hx + 1.7 * p15.r, pt(KB, 'plate')[1] + 8];
-  const spoon = (g, a, b, t) => { const h = X.jointAt(p15, 'sip264', t - c14, q15.o, 'CF'), r = p15.r; g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.1 * r; g.beginPath(); g.moveTo(h[0], h[1]); g.lineTo(h[0] + 0.45 * r, h[1] - 0.18 * r); g.stroke();
-    g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.06 * r; g.stroke(); g.fillStyle = '#D8DEE6'; g.beginPath(); g.ellipse(h[0] + 0.52 * r, h[1] - 0.21 * r, 0.12 * r, 0.07 * r, -0.4, 0, 7); g.fill(); g.lineWidth = 0.025 * r; g.strokeStyle = INK; g.stroke(); };
+  const tbK = pt(KB, 'table')[1], spoon = (g, a, b, t) => { const h = X.jointAt(p15, 'sip264', t - c14, q15.o, 'CF'), r = p15.r; g.save(); g.beginPath(); g.rect(-9999, -9999, 29999, tbK + 9999 - 6); g.clip(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.1 * r; g.beginPath(); g.moveTo(h[0], h[1]); g.lineTo(h[0] + 0.45 * r, h[1] - 0.18 * r); g.stroke();
+    g.strokeStyle = '#D8DEE6'; g.lineWidth = 0.06 * r; g.stroke(); g.fillStyle = '#D8DEE6'; g.beginPath(); g.ellipse(h[0] + 0.52 * r, h[1] - 0.21 * r, 0.12 * r, 0.07 * r, -0.4, 0, 7); g.fill(); g.lineWidth = 0.025 * r; g.strokeStyle = INK; g.stroke(); g.restore(); };
   X.whip(c14, { dx: -150 });
   X.shot(KB, c14, c15, { label: '15 for a week he eats only soup', cam: X.KC(c14, [[c14, p15.hx + 0.6 * p15.r, p15.hy + 1.25 * p15.r, z15 * 0.97], [c15, p15.hx + 0.6 * p15.r, p15.hy + 1.2 * p15.r, z15 * 1.04]]),
     people: [X.who('me', p15, [[c14, 'sip264', q15.o]])], fore: [layer(KB, 'mid'), (g, tl, v, t) => B.soupSet(g, bowlB[0], bowlB[1], sS, t, 1)] });
   X.tops(c14, c15, [spoon]);
   // ---------- V16 "soup and ice cream." (kitchen_b insert, nobody): the soup bowl + the ice-cream cup, steam, a push ----------
   X.whip(c15, { zoom: 0.14 });
-  X.shot(KB, c15, tGag, { label: '16 soup and ice cream (insert)', cam: X.KC(c15, [[c15, bowlB[0] + 120 * sS, bowlB[1] - 130 * sS, 1.6], [tGag, bowlB[0] + 120 * sS, bowlB[1] - 130 * sS, 1.78]]), people: [],
+  X.shot(KB, c15, tGag, { label: '16 soup and ice cream (insert)', cam: X.KC(c15, [[c15, bowlB[0] + 125 * sS, bowlB[1] - 140 * sS, 760 / (500 * sS)], [tGag, bowlB[0] + 125 * sS, bowlB[1] - 140 * sS, 840 / (500 * sS)]]), people: [],
     fore: [layer(KB, 'mid'), (g, tl, v, t) => B.soupSet(g, bowlB[0], bowlB[1], sS, t)] });
   X.key(c15, tGag, 'soup', () => [bowlB[0] - 125 * sS, bowlB[1] - 360 * sS, bowlB[0] + 300 * sS, bowlB[1] + 6 * sS]);
   // ---------- V17 THE GAG, HARD CUT (music stops, low hit) "Now his dad has to raise his hand" (kitchen2_i): behind the island, his hand shoots UP like in class ----------
