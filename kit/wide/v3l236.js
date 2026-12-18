@@ -31,8 +31,8 @@ ACTIONS.room236 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 })
   if (m === 'listen') { const k = ss((t - (o.at ?? 0.1)) / 0.35); P.ex = k > 0.5 ? 'shocked' : 'tired'; P.head = -0.08 * k + 0.03 * sin(t * 1.6); P.lean += 0.08 * k; P.mouth = 0.08 + 0.1 * k; return P; }
   const k = ss((t - (o.at ?? 0.1)) / 0.3); P.ex = 'pain'; P.mouth = 0.3 + 0.15 * sin(t * 6) * k; P.head = 0.14 * k + 0.03 * sin(t * 5) * k; P.lean -= 0.04 * k; return P; };
 // breakfast: a mug at his chest, a big clueless smile
-ACTIONS.mug236 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); holdAt(P, 'F', 'cup', [S[0] + 26, S[1] + 44 + 2 * sin(t * 1.8)], 0); P.grips.push({ side: 'F', name: 'cup' });
-  P.ex = 'happy'; P.mouth = 0.3; P.head = 0.04 * sin(t * 2.4); P.lean += 0.03 * sin(t * 1.2); return P; };
+ACTIONS.mug236 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); holdAt(P, 'F', 'cup', [S[0] + 22, S[1] + 34 + 2 * sin(t * 1.8)], 0); P.grips.push({ side: 'F', name: 'cup' });
+  P.ex = 'grin'; P.mouth = 0.45; P.head = 0.04 * sin(t * 2.4); P.lean += 0.03 * sin(t * 1.2); return P; };
 // the test at his desk: writing, dozing nods, then the head drops at o.at
 ACTIONS.test236 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), at = o.at ?? 1.4, k = ss((t - at) / 0.45), wr = 1 - k, T = o.hand || [S[0] + 46, S[1] + 64];
   reach(P, 'B', [T[0] + 3 * sin(t * 14) * wr, T[1] + 2 * sin(t * 9) * wr], 1.2);
@@ -58,8 +58,8 @@ export default function spec() {
   X.board(B.phoneBoard, tStop, tL2, { label: '2 board: the sleep app goes flat, NOT BREATHING', bg: '#3C2490', o: { stopAt: 0.3 }, cam: X.KC(tStop, [[tStop, 540, 980, 1.0], [tL2, 540, 1040, 1.08]], false) });
   // ---------- V3 the roommate lies with a pillow clamped on his head (bed_teen_b_dark) ----------
   const BD = 'bed_teen_b_dark', p3 = X.place(BD, 'lieHead', 'rm236', 'cover236', {}, 0.25, 1), z3 = X.headZ(p3, 400);
-  const pillowTop = (p, act, o, t0) => (g, n1, n2, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh; g.save(); g.translate(h[0] - 0.05 * r, h[1] - 1.0 * r); g.rotate(-0.12);
-    g.beginPath(); g.roundRect(-1.35 * r, -0.42 * r, 2.7 * r, 0.84 * r, 0.4 * r); g.fillStyle = '#F4F0FF'; g.fill(); g.lineWidth = 0.09 * r; g.strokeStyle = INK; g.stroke(); g.fillStyle = 'rgba(150,140,230,0.35)'; g.fillRect(-1.2 * r, 0.05 * r, 2.4 * r, 0.16 * r); g.restore(); };
+  const pillowTop = (p, act, o, t0) => (g, n1, n2, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh; g.save(); g.translate(h[0] - 0.05 * r, h[1] - 0.88 * r); g.rotate(-0.1);
+    g.beginPath(); g.moveTo(-1.75 * r, 0.55 * r); g.quadraticCurveTo(-1.9 * r, -0.55 * r, -0.9 * r, -0.62 * r); g.quadraticCurveTo(0, -0.75 * r, 0.9 * r, -0.62 * r); g.quadraticCurveTo(1.9 * r, -0.55 * r, 1.75 * r, 0.55 * r); g.quadraticCurveTo(1.2 * r, 0.12 * r, 0, 0.36 * r); g.quadraticCurveTo(-1.2 * r, 0.12 * r, -1.75 * r, 0.55 * r); g.closePath(); g.fillStyle = '#F4F0FF'; g.fill(); g.lineWidth = 0.09 * r; g.strokeStyle = INK; g.stroke(); g.fillStyle = 'rgba(150,140,230,0.35)'; g.fillRect(-1.1 * r, -0.2 * r, 2.2 * r, 0.14 * r); g.restore(); };
   X.whip(tL2, { dx: 150 });
   X.shot(BD, tL2, tWith, { label: '3 the roommate, a pillow clamped on his head', cam: X.KC(tL2, [[tL2, p3.hx + 0.5 * p3.r, p3.hy + 0.6 * p3.r, z3 * 0.96], [tWith, p3.hx + 0.5 * p3.r, p3.hy + 0.55 * p3.r, z3 * 1.05]]),
     people: [{ ...X.who('rm', p3, [[tL2 - 0.5, 'cover236', {}]], { clipBelow: p3.hy + p3.r * 0.95 }), front: true }],
@@ -72,7 +72,7 @@ export default function spec() {
   const BA = 'bed_adult_a_dark', seatA = X.proj(BA, [-0.3, 0.54, -1.08]), O5 = { mode: 'listen', at: w(3, 'stops') - tSnor + 0.05 }, q5 = seated(BA, seatA, 'rm236', 'room236', O5, -1), p5 = q5.p, z5 = X.headZ(p5, 420);
   const clk = pt(BA, 'clock'), lamp = (p) => (g, tl, v, t) => glow(g, p.hx - 2.5 * p.r, p.hy - 0.5 * p.r, 4 * p.r, 'rgba(255,190,110,0.6)', 0.45);
   X.whip(tSnor, { dx: -150 });
-  X.shot(BA, tSnor, tL4, { label: '5 silence: the roommate sits up, listening', cam: X.KC(tSnor, [[tSnor, p5.hx, p5.hy + 1.3 * p5.r, z5 * 0.97], [tL4, p5.hx, p5.hy + 1.25 * p5.r, z5 * 1.04]]),
+  X.shot(BA, tSnor, tL4, { label: '5 silence: the roommate sits up, listening', cam: X.KC(tSnor, [[tSnor, p5.hx, p5.hy + 0.95 * p5.r, z5 * 0.97], [tL4, p5.hx, p5.hy + 0.9 * p5.r, z5 * 1.04]]),
     people: [X.who('rm', p5, [[tSnor, 'room236', q5.o]], { clipBelow: p5.hy + 3.6 * p5.r })], fore: [layer(BA, 'mid'), lamp(p5)] });
   // ---------- V6 [board] his throat goes loose and closes ----------
   X.whip(tL4, { zoom: 0.16 });
@@ -86,7 +86,7 @@ export default function spec() {
   // ---------- V8 and the snoring starts again: the roommate slumps, groaning (bed_adult_a_dark) ----------
   const O8 = { mode: 'groan', at: 0.15 }, q8 = seated(BA, seatA, 'rm236', 'room236', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 400);
   X.whip(tAnd5, { dx: -150 });
-  X.shot(BA, tAnd5, tL6, { label: '8 the snoring is back: the roommate slumps, groaning', cam: X.KC(tAnd5, [[tAnd5, p8.hx + 0.4 * p8.r, p8.hy + 1.4 * p8.r, z8 * 0.98], [tL6, p8.hx + 0.4 * p8.r, p8.hy + 1.35 * p8.r, z8 * 1.05]]),
+  X.shot(BA, tAnd5, tL6, { label: '8 the snoring is back: the roommate slumps, groaning', cam: X.KC(tAnd5, [[tAnd5, p8.hx + 0.4 * p8.r, p8.hy + 1.0 * p8.r, z8 * 0.98], [tL6, p8.hx + 0.4 * p8.r, p8.hy + 0.95 * p8.r, z8 * 1.05]]),
     people: [X.who('rm', p8, [[tAnd5, 'room236', q8.o]], { clipBelow: p8.hy + 3.6 * p8.r })], fore: [layer(BA, 'mid'), lamp(p8), (g, tl, v, t) => B.waves(g, p8.hx - 2.6 * p8.r, p8.hy - 0.4 * p8.r, 0.15, ss((t - tAnd5) / 0.3), t, p8.rh / 90)] });
   // ---------- V9 [board] all night: the clock races, the stop marks pile up ----------
   X.whip(tL6, { zoom: 0.16 });
@@ -113,7 +113,8 @@ export default function spec() {
     [[-0.45, -0.6], [0.1, -0.85], [0.6, -0.55]].forEach(([dx, dy], i) => { const a = [h[0] + dx * r, h[1] + dy * r]; g.strokeStyle = cols[i]; g.beginPath(); g.moveTo(a[0], a[1]); g.bezierCurveTo(a[0] - 0.6 * r, a[1] - 1.4 * r, mx0 + mw * 0.7, my0 + mh + 2.5 * r, mx0 + mw * (0.3 + 0.2 * i), my0 + mh); g.stroke();
       g.fillStyle = '#F4F4F8'; g.beginPath(); g.arc(a[0], a[1], 0.12 * r, 0, 7); g.fill(); g.lineWidth = 0.04 * r; g.strokeStyle = INK; g.stroke(); g.lineWidth = 0.07 * r; }); g.restore(); };
   X.whip(tL8, { dx: 150 });
-  X.shot(EN, tL8, tBre8, { label: '12 the sleep lab: wires on his head, red marks on the screen', so: { lab: tL8 }, cam: X.KC(tL8, [[tL8, p12.hx - 0.8 * p12.r, p12.hy + 0.6 * p12.r, z12 * 0.93], [tBre8, p12.hx - 0.8 * p12.r, p12.hy + 0.5 * p12.r, z12 * 1.02]]),
+  const lx0 = mx0 - 40, lx1 = p12.hx + 1.6 * p12.r, ly0 = my0 - 40, ly1 = p12.hy + 1.2 * p12.r, z12b = min(z12, 1000 / (lx1 - lx0), 1500 / (ly1 - ly0)), cx12 = (lx0 + lx1) / 2, cy12 = (ly0 + ly1) / 2;
+  X.shot(EN, tL8, tBre8, { label: '12 the sleep lab: wires on his head, red marks on the screen', so: { lab: tL8 }, cam: X.KC(tL8, [[tL8, cx12, cy12, z12b * 0.98], [tBre8, cx12, cy12, z12b * 1.03]]),
     people: [{ ...X.who('me', p12, [[tL8 - 2, 'sleepHead', { at: 99 }]], { clipBelow: p12.hy + p12.r * 0.95 }), front: true }], fore: [layer(EN, 'blanket'), layer(EN, 'rails')] });
   X.tops(tL8, tBre8, [wires]);
   X.key(tL8, tBre8, 'monitor', () => [mx0, my0, mx0 + mw, my0 + mh]);
@@ -133,9 +134,9 @@ export default function spec() {
   X.tops(tL9, tSo, [maskOn(p14, 'snore236', S14, tL9)]);
   // ---------- V15 so quiet his roommate keeps... : wide awake on his bed edge, phone light on (bed_adult_a_dark) ----------
   const O15 = { mode: 'phone' }, q15 = seated(BA, seatA, 'rm236', 'room236', O15, -1), p15 = q15.p, z15 = X.headZ(p15, 420);
-  const beam = (g, tl, v, t) => { const c = X.jointAt(p15, 'room236', t - tSo, O15, 'CF'); glow(g, c[0], c[1], 1.4 * p15.r, 'rgba(255,255,230,0.95)', 0.7); g.save(); g.globalAlpha = 0.28; g.fillStyle = '#FFF8D8'; g.beginPath(); g.moveTo(c[0], c[1]); g.lineTo(c[0] - 6 * p15.r, c[1] - 2.2 * p15.r); g.lineTo(c[0] - 6 * p15.r, c[1] + 1.6 * p15.r); g.closePath(); g.fill(); g.restore(); };
+  const beam = (g, tl, v, t) => { const c = X.jointAt(p15, 'room236', t - tSo, O15, 'CF'); glow(g, c[0] - 0.5 * p15.r, c[1] - 0.3 * p15.r, 0.7 * p15.r, 'rgba(255,255,230,0.9)', 0.35); g.save(); g.globalAlpha = 0.28; g.fillStyle = '#FFF8D8'; g.beginPath(); g.moveTo(c[0] - 0.5 * p15.r, c[1] - 0.3 * p15.r); g.lineTo(c[0] - 6 * p15.r, c[1] - 2.2 * p15.r); g.lineTo(c[0] - 6 * p15.r, c[1] + 1.6 * p15.r); g.closePath(); g.fill(); g.restore(); };
   X.whip(tSo, { dx: 150 });
-  X.shot(BA, tSo, tCheck, { label: '15 the roommate, wide awake, phone light on', cam: X.KC(tSo, [[tSo, p15.hx - 0.4 * p15.r, p15.hy + 1.3 * p15.r, z15 * 0.97], [tCheck, p15.hx - 0.4 * p15.r, p15.hy + 1.25 * p15.r, z15 * 1.04]]),
+  X.shot(BA, tSo, tCheck, { label: '15 the roommate, wide awake, phone light on', cam: X.KC(tSo, [[tSo, p15.hx - 0.4 * p15.r, p15.hy + 0.95 * p15.r, z15 * 0.97], [tCheck, p15.hx - 0.4 * p15.r, p15.hy + 0.9 * p15.r, z15 * 1.04]]),
     people: [X.who('rm', p15, [[tSo, 'room236', O15]], { clipBelow: p15.hy + 3.6 * p15.r })], fore: [layer(BA, 'mid'), beam] });
   X.key(tSo, tCheck, 'phone', (t) => { const c = X.jointAt(p15, 'room236', t - tSo, O15, 'CF'), s = 0.6 * p15.r; return [c[0] - s, c[1] - 1.2 * s, c[0] + s, c[1] + 0.6 * s]; });
   // ---------- V16 checking if he's breathing: the phone light finds him; the mask fogs, the hose puffs: he IS breathing (bed_teen_b, hard cut) ----------
