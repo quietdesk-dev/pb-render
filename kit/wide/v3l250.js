@@ -156,16 +156,19 @@ export default function spec() {
     fore: [(g, tl, v, t) => B.shout(g, p16.hx - 1.5 * p16.r, p16.hy - 1.3 * p16.r, 2.0 * p16.r, 0.85 * p16.r, 'DINNER!', [p16.hx - 0.5 * p16.r, p16.hy - 0.2 * p16.r], ss((t - tCalls + 0.1) / 0.2), t, 0)] });
   // ---------- V17 THE GAG (hard cut, music stops): 'and for once, he really doesn't hear her.' mom shouts at his door, he scrolls on his bed, calm (bed_door) ----------
   const OG = { seated: 1 }, pG = X.place(BD, 'head', 'hero', 'scroll250', OG, 0.25, 1); seat(BD, { p: pG, act: 'scroll250', o: OG });
-  const pM = X.place(BD, 'momHead', 'mom', 'hips250', {}, 0.25, -1), zG = min(X.headZ(pG, 330), 1000 / (abs(pM.hx - pG.hx) + 3.2 * pG.r)), cxG = (pG.hx + pM.hx) / 2, cyG = (pG.hy + pM.hy) / 2 + 0.9 * pG.r;
+  // W3b: the mom is now REAL size (HM, the same as the kitchen) and STANDS in the doorway: placed by the head, then shifted so her back ankle (+ sole) lands on the hall floor (y 0.02)
+  const MD = [2.38, 1.49, -1.12], pM = X.place(BD, MD, 'mom', 'hips250', {}, HM, -1), aM = X.jointAt(pM, 'hips250', 0, {}, 'AB'), dyM = X.proj(BD, [MD[0], 0.02, MD[2]])[1] - aM[1] - 0.12 * pM.r;
+  pM.y += dyM; pM.hy += dyM; pM.chest = [pM.chest[0], pM.chest[1] + dyM]; pM.belly = [pM.belly[0], pM.belly[1] + dyM];
+  const zG = min(X.headZ(pG, 330), 1000 / (abs(pM.hx - pG.hx) + 3.2 * pG.r)), cxG = (pG.hx + pM.hx) / 2, cyG = (pG.hy + pM.hy) / 2 + 0.9 * pG.r;
   X.shot(BD, tGag, END, { label: '17 gag: mom yells at his door, he does not hear a thing', cam: X.KC(tGag, [[tGag, cxG, cyG, zG * 0.98], [END, cxG, cyG, zG * 1.03]]),
-    people: [X.who('mom', pM, [[tGag - 0.3, 'hips250', {}]], { clipBelow: pt(BD, 'footTop')[1] + 2 }), X.who('me', pG, [[tGag - 0.5, 'scroll250', OG]])],
+    people: [X.who('mom', pM, [[tGag - 0.3, 'hips250', {}]]), X.who('me', pG, [[tGag - 0.5, 'scroll250', OG]])],
     fore: [(g, tl, v, t) => { const k = ss((t - tGag - 0.15) / 0.2); B.shout(g, pM.hx + 0.4 * pG.r, pM.hy - 1.0 * pG.r, 2.4 * pG.r, 1.0 * pG.r, 'DINNER!!', [pM.hx + 0.1 * pG.r, pM.hy - 0.1 * pG.r], k, t, 0.6);
       B.bubbles(g, pG.hx - 0.9 * pG.r, pG.hy - 0.6 * pG.r, 0.6 * pG.r, t, 6, 0.8 * k); }] });
   X.key(tGag, END, 'phone', (t) => { const h = X.jointAt(pG, 'scroll250', t - tGag + 0.5, OG, 'CF'), s = 0.45 * pG.r; return [h[0] - s, h[1] - s, h[0] + s, h[1] + s]; });
   // ---------- plates ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound ----------
-  X.caps({ em: ['cleaned', 'deep,', "couldn't", 'hear.', 'shower,', 'digs', 'cotton', 'swab.', 'wax', 'deeper.', 'packs', 'eardrum.', 'harder', 'pop.', 'Pain', 'muffled', 'ringing.', 'doctor', 'tiny', 'tear', 'weeks,', 'underwater.', 'mom', 'dinner,', 'really', "doesn't", 'hear'], yAt: () => 1400 });
+  X.caps({ em: ['cleaned', 'deep,', "couldn't", 'hear.', 'shower,', 'digs', 'cotton', 'swab.', 'wax', 'deeper.', 'packs', 'eardrum.', 'harder', 'pop.', 'Pain', 'muffled', 'ringing.', 'doctor', 'tiny', 'tear', 'weeks,', 'underwater.', 'mom', 'dinner,', 'really', "doesn't", 'hear'], yAt: (t) => (t >= tGag - 0.05 ? 1700 : 1400) });   // W3b: in the gag the captions sit below the door floor (her feet stay visible)
   X.sf(t2, 'whoosh', -13); X.sf(tDigs, 'squish', -16); X.sf(tWax, 'whoosh', -12); X.sf(w(4, 'packs') + 0.1, 'squish', -12);
   X.sf(tPop, 'pop', -7); X.sf(tPop + 0.05, 'lowhit', -12); X.sf(tRing - 0.2, 'beep', -20); X.sf(tSees, 'whoosh', -13); X.sf(tTiny + 0.3, 'ding', -14);
   X.sf(tGag, 'lowhit', -9);
