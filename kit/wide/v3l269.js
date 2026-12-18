@@ -34,11 +34,11 @@ ACTIONS.jump269 = (t, o = {}) => { const A = ACTIONS.calmWatch(t, { seated: 1 })
   const S = shoulderOf(P); reach(P, 'F', [S[0] + lerp(30, 46, k), S[1] + lerp(52, 10, k)], lerp(0.2, -0.6, k)); P.hF = 'open'; reach(P, 'B', [S[0] + lerp(14, 30, k), S[1] + lerp(56, 34, k)], lerp(0.2, 0.9, k)); P.hB = 'open';
   P.ex = 'shocked'; P.mouth = 0.55; return P; };
 // castUp269: standing, the front forearm (in the cast) held up across his chest, a sorry little shrug
-ACTIONS.castUp269 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = sin(t * 3); reach(P, 'F', [S[0] + 34, S[1] + 6 + 3 * b], -0.5); P.hF = 'fist'; lowB(P);
-  P.head = 0.06 + 0.03 * b; P.ex = 'sad'; P.mouth = 0.05; return P; };
+ACTIONS.castUp269 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = sin(t * 3), k = ss((t - 0.15) / 0.45); reach(P, 'F', [S[0] + lerp(22, 34, k), S[1] + lerp(56, 6, k) + 3 * b], lerp(0.3, -0.5, k)); P.hF = 'fist'; lowB(P);
+  P.head = 0.06 + 0.03 * b + 0.07 * sin(t * 6) * ss((t - 0.8) / 0.3); P.lean += 0.03 * sin(t * 2.5); P.ex = 'sad'; P.mouth = 0.05; return P; };
 // swell269 {at}: standing behind the island, the front hand up at shoulder height (palm toward him), the back hand cups under that wrist; worried stare at it
-ACTIONS.swell269 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.6)) / 0.5); reach(P, 'F', [S[0] + 44, S[1] + 14 + 2 * sin(t * 8)], -0.4); P.hF = 'open';
-  reach(P, 'B', [S[0] + 34, S[1] + 34], 1.2); P.hB = 'palm'; P.head = 0.14 + 0.03 * sin(t * 2); P.ex = k > 0.5 ? 'scared' : 'worried'; P.mouth = 0.05 + 0.3 * k; return P; };
+ACTIONS.swell269 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.6)) / 0.5), up = ss((t - 0.5) / 0.4), tr = 4 * sin(t * 23) * up; reach(P, 'F', [S[0] + lerp(26, 44, up) + tr, S[1] + lerp(58, 14, up) + 2 * sin(t * 8)], lerp(0.3, -0.4, up)); P.hF = 'open';
+  reach(P, 'B', [S[0] + lerp(16, 34, up), S[1] + lerp(56, 34, up)], 1.2); P.hB = 'palm'; P.head = 0.14 + 0.03 * sin(t * 2) + 0.08 * k * sin(t * 7); P.lean += 0.04 * k * sin(t * 3.5); P.ex = k > 0.5 ? 'scared' : 'worried'; P.mouth = 0.05 + 0.3 * k; return P; };
 // peas269: seated in the car, the front arm low on his lap; the back hand presses the peas bag (drawn at CB) on that wrist; a wince
 ACTIONS.peas269 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 36], 1.4); P.hF = 'open';
   reach(P, 'B', [S[0] + 30, S[1] + 28 + 2 * sin(t * 5)], 1.5); P.hB = 'palm'; P.head = 0.1 + 0.03 * sin(t * 4); P.ex = 'pain'; P.mouth = 0.15; return P; };
@@ -68,7 +68,7 @@ export default function spec() {
   const c7 = w(4, 'He') - 0.05, tLand = w(4, 'lands'), c8 = w(4, 'and') - 0.05, tCrack = w(4, 'cracks'), c9 = w(5, 'At') - 0.05, tSwol = w(5, 'swollen'), c10 = w(5, 'he') - 0.05, tPour = w(5, 'pour');
   const c11 = w(6, 'In') - 0.05, c12 = w(6, 'frozen') - 0.05, c13 = w(7, 'An') - 0.05, tCr7 = w(7, 'crack'), c14 = w(7, 'and') - 0.05, c15 = L0(8), tGag = w(8, 'teacher') - 0.25, c17 = w(8, 'little') - 0.23;
   // ---------- V1 FRAME 0 "This guy tripped on his charger" (bed_teen_s, on the rug): the back foot hooked in the cord, pitching forward, the phone yanked off the bed; palms + knees hit the floor ----------
-  const BS = 'bed_teen_s', TR1 = { land: 0.8 }, T1 = -0.5, F1 = [560, 2330, ppm(BS, 'feet')], p1 = onFloor(BS, F1, 'hero', 'trip269', TR1, 1, 1.0), z1 = X.headZ(p1, 330);
+  const BS = 'bed_teen_s', TR1 = { land: 0.8 }, T1 = -0.4, F1 = [560, 2330, ppm(BS, 'feet')], p1 = onFloor(BS, F1, 'hero', 'trip269', TR1, 1, 1.0), z1 = X.headZ(p1, 330);
   const phS = [p1.hx + 2.6 * p1.r, F1[1] - 1.5 * p1.r], phE = [p1.hx + 3.3 * p1.r, F1[1] - 0.25 * p1.r], wallL = [F1[0] - 900, F1[1] - 60];
   const cord1 = (tt) => { const A = X.jointAt(p1, 'trip269', tt, TR1, 'AB'), k = cl((tt - 0.1) / 0.6), ph = [lerp(phS[0], phE[0], k), phS[1] - 0.8 * p1.r * sin(k * PI) + lerp(0, phE[1] - phS[1], k * k)]; return { A, ph, k }; };
   X.shot(BS, 0, c1, { label: '1 he trips on the charger cord (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.8 * p1.r, p1.hy + 3.3 * p1.r, z1 * 0.97], [0.55, p1.hx + 1.6 * p1.r, p1.hy + 3.9 * p1.r, z1 * 1.0], [c1, p1.hx + 2.4 * p1.r, p1.hy + 3.5 * p1.r, z1 * 1.25]]),
@@ -125,9 +125,9 @@ export default function spec() {
   // ---------- V11 "he can't pour his cereal." (kitchen2_i insert on the island, nobody): the cereal box tips over on 'pour', cereal everywhere ----------
   const bw0 = pt(KI, 'bowlI'), sC = 0.13 * ppm(KI, 'bowlI') / 168, bw = [bw0[0] - 380, bw0[1]], cx11 = bw[0] + 230 * sC, cy11 = bw[1] - 110 * sC, z11 = 1080 / (780 * sC);
   X.whip(c10, { zoom: 0.14 });
-  X.shot(KI, c10, c11, { label: '11 he cannot pour his cereal (insert)', cam: X.KC(c10, [[c10, cx11, cy11, z11 * 0.97], [c11, cx11, cy11 - 10, z11 * 1.05]]), people: [],
+  X.shot(KI, c10, c11, { label: '11 he cannot pour his cereal (insert)', cam: X.KC(c10, [[c10, cx11 - 60, cy11, z11 * 0.94], [c11, cx11 + 60, cy11 - 20, z11 * 1.1]]), people: [],
     fore: [(g, tl, v, t) => B.cerealSet(g, bw[0], bw[1] + 4, sC, cl((t - tPour + 0.15) / 0.6), t)] });
-  X.key(c10, c11, 'cereal', () => [bw[0] - 100 * sC, bw[1] - 240 * sC, bw[0] + 520 * sC, bw[1] + 10 * sC]);
+  X.shake(tPour + 0.45, 14, 0.3); X.key(c10, c11, 'cereal', () => [bw[0] - 100 * sC, bw[1] - 240 * sC, bw[0] + 520 * sC, bw[1] + 10 * sC]);
   // ---------- V12 "In the car, he holds a bag of" (car_p, passenger): the back hand presses the frozen peas on his front wrist, a wince ----------
   const CP = 'car_p', q12 = sit(CP, carRider(X, CP, 'hero', -1, 'peas269', {})), p12 = q12.p, z12 = X.headZ(p12, 420);
   X.whip(c11, { dx: -150 });

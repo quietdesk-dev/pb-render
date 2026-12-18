@@ -57,7 +57,7 @@ const floor3 = (i) => Math.floor(i / 3);
 export function coldPuffs(g, x, y, s, t) { g.save(); g.strokeStyle = 'rgba(230,248,255,0.85)'; g.lineWidth = 6 * s; g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const k = fr(t * 0.8 + i / 3), xx = x + (i - 1) * 30 * s, yy = y - 90 * s * k; g.globalAlpha = 0.8 * (1 - k); g.beginPath(); g.moveTo(xx, yy); g.bezierCurveTo(xx + 14 * s, yy - 14 * s, xx - 14 * s, yy - 28 * s, xx, yy - 42 * s); g.stroke(); } g.restore(); }
 // the island cereal set: a bowl at (x,y = bowl rim centre) + a cereal box that tips over at tip (0..1), cereal spraying out across the counter
 export function cerealSet(g, x, y, s, tip, t) {
-  const a = 1.42 * ss(tip), pv = [x + 270 * s, y];
+  const a = 1.42 * ss(tip) - 0.08 * sin(t * 11) * max(0, 1 - abs(tip - 0.85) * 3) * (tip > 0.75 ? 1 : 0), pv = [x + 270 * s, y];
   // the bowl (base on the counter at y), a few flakes in it
   g.fillStyle = INK; g.beginPath(); g.moveTo(x - 92 * s, y - 84 * s); g.quadraticCurveTo(x, y + 30 * s, x + 92 * s, y - 84 * s); g.closePath(); g.fill();
   g.fillStyle = lin(g, 0, y - 84 * s, 0, y, [[0, '#FF6A8A'], [1, '#D23A5A']]); g.beginPath(); g.moveTo(x - 86 * s, y - 80 * s); g.quadraticCurveTo(x, y + 20 * s, x + 86 * s, y - 80 * s); g.closePath(); g.fill();
@@ -70,7 +70,7 @@ export function cerealSet(g, x, y, s, tip, t) {
   // cereal pours out of the open top (now pointing right) and scatters across the counter
   const top = [pv[0] + 230 * s * sin(a) - 70 * s * (1 - cos(a)), pv[1] - 230 * s * cos(a) - 70 * s * sin(a) * 0];
   for (let i = 0; i < 28; i++) { const k = cl((tip - 0.45) * 2.2 - rnd(i) * 0.5); if (k <= 0) continue; const ex = top[0] + (20 + 190 * rnd(i + 5)) * s * k, ey = y - (6 + 14 * rnd(i + 9)) * s, py = lerp(top[1] + 20 * s, ey, k) - 90 * s * sin(k * PI) * (1 - k);
-    ell(g, ex, py, 10 * s, 7 * s, rnd(i) * 3, ['#F2B233', '#E8853A', '#F6D25A'][i % 3], 2.2 * s); }
+    ell(g, ex + (tip >= 1 ? 6 * s * sin(t * 4 + i) : 0), py - (tip >= 1 ? 4 * s * abs(sin(t * 6 + i * 1.3)) : 0), 10 * s, 7 * s, rnd(i) * 3 + t * (tip >= 1 ? 2 : 0), ['#F2B233', '#E8853A', '#F6D25A'][i % 3], 2.2 * s); }
 }
 // the homework page held up (x,y = centre, w px wide): giant wobbly kid letters, a crooked smiley, crayon scribbles
 export function page(g, x, y, w, rot, t) {
