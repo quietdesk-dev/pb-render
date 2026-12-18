@@ -24,7 +24,7 @@ export function sneaker(g, x, y, s, a = 0, col = RED, o = {}) {
   const up = () => { g.beginPath(); g.moveTo(-150, -14); g.lineTo(-152, -112); g.quadraticCurveTo(-146, -136, -116, -132); g.lineTo(-62, -116); g.quadraticCurveTo(10, -108, 58, -78); g.quadraticCurveTo(142, -62, 158, -24); g.lineTo(158, -14); g.closePath(); };
   up(); g.fillStyle = col; g.fill(); g.lineWidth = 9; g.strokeStyle = INK; g.stroke();
   up(); g.fillStyle = lin(g, 0, -130, 0, -14, [[0, 'rgba(255,255,255,0.22)'], [0.5, 'rgba(255,255,255,0)'], [1, 'rgba(0,0,0,0.25)']]); g.fill();
-  if (o.cut) { g.save(); up(); g.clip(); g.fillStyle = lin(g, -150, 0, 160, 0, [[0, '#3A2A34'], [1, '#160E14']]); g.beginPath(); g.moveTo(-132, -16); g.lineTo(-134, -106); g.lineTo(-62, -98); g.quadraticCurveTo(10, -90, 54, -62); g.quadraticCurveTo(124, -50, 140, -16); g.closePath(); g.fill();
+  if (o.cut) { g.save(); up(); g.clip(); g.fillStyle = lin(g, -150, 0, 160, 0, [[0, '#8A7AA8'], [1, '#4A3E66']]); g.beginPath(); g.moveTo(-132, -16); g.lineTo(-134, -106); g.lineTo(-62, -98); g.quadraticCurveTo(10, -90, 54, -62); g.quadraticCurveTo(124, -50, 140, -16); g.closePath(); g.fill();
     g.fillStyle = '#D8C4A6'; rr(g, -140, -34, 286, 20, 8); g.fill(); g.restore(); }
   else { g.fillStyle = '#2A1218'; ell(g, -104, -126, 44, 11, 0.16); g.fill();
     g.strokeStyle = '#FFFFFF'; g.lineWidth = 14; g.beginPath(); g.moveTo(-126, -44); g.quadraticCurveTo(-30, -66, 64, -46); g.stroke();
@@ -130,7 +130,7 @@ export function widowBoard(g, u, o = {}) { const gl = ss((u - (o.glint ?? 0.25))
   const S = 3.0, x0 = 560, y0 = 1470; g.save(); g.translate(x0, y0); g.scale(S, S);
   sneaker(g, 0, 0, 1, 0, RED, { cut: 1 }); g.restore();
   g.save(); g.beginPath(); g.rect(x0 - 150 * S, y0 - 140 * S, 310 * S, 140 * S); g.clip(); g.fillStyle = rad(g, x0 + 90 * S, y0 - 50 * S, 0, 200, [[0, 'rgba(160,170,255,0.35)'], [1, 'rgba(160,170,255,0)']]); g.fillRect(x0 - 150 * S, y0 - 140 * S, 310 * S, 140 * S); g.restore();
-  const bx = x0 + 40 * S + 8 * sin(u * 1.3), by = y0 - 34 * S; g.save(); g.beginPath(); g.moveTo(x0 - 132 * S, y0 - 16 * S); g.lineTo(x0 - 134 * S, y0 - 106 * S); g.lineTo(x0 - 62 * S, y0 - 98 * S); g.quadraticCurveTo(x0 + 10 * S, y0 - 90 * S, x0 + 54 * S, y0 - 62 * S); g.quadraticCurveTo(x0 + 124 * S, y0 - 50 * S, x0 + 140 * S, y0 - 16 * S); g.closePath(); g.clip(); widow(g, bx, by, 1.0 + 0.02 * sin(u * 2), u, { dir: -1, glint: gl }); g.restore();
+  const bx = x0 + 40 * S + 8 * sin(u * 1.3), by = y0 - 34 * S; g.save(); g.beginPath(); g.moveTo(x0 - 132 * S, y0 - 16 * S); g.lineTo(x0 - 134 * S, y0 - 106 * S); g.lineTo(x0 - 62 * S, y0 - 98 * S); g.quadraticCurveTo(x0 + 10 * S, y0 - 90 * S, x0 + 54 * S, y0 - 62 * S); g.quadraticCurveTo(x0 + 124 * S, y0 - 50 * S, x0 + 140 * S, y0 - 16 * S); g.closePath(); g.clip(); widow(g, bx, by, 1.35 + 0.02 * sin(u * 2), u, { dir: -1, glint: gl, eyes: 1 }); g.restore();
   g.fillStyle = 'rgba(120,140,255,0.12)'; g.fillRect(0, 0, 1080, 1920); vig(g, 0.45, 480, 1250); grain(g, u); }
 
 export function tenantBoard(g, u, o = {}) { const bp = o.bump ?? 0.8, tu = o.turn ?? bp + 0.3, wig = u > bp ? Math.exp(-(u - bp) * 4) * sin((u - bp) * 30) : 0;
@@ -146,7 +146,7 @@ export function tenantBoard(g, u, o = {}) { const bp = o.bump ?? 0.8, tu = o.tur
   g.fillStyle = '#5A3AC8'; g.beginPath(); g.moveTo(-40, 1092); g.bezierCurveTo(150, 834, 370, 834, 490, 986); g.quadraticCurveTo(506, 1040, 506, 1092); g.closePath(); g.fill();
   g.fillStyle = 'rgba(255,255,255,0.1)'; g.beginPath(); g.moveTo(40, 1000); g.bezierCurveTo(160, 880, 320, 880, 420, 940); g.lineTo(400, 960); g.bezierCurveTo(300, 910, 170, 910, 60, 1020); g.fill();   // the blanket over his legs
   // the little black widow with her suitcase: walks in along the mattress from the right, bumps the sole at bp, then turns and walks away
-  const xin = lerp(1180, 820, ss(u / bp)), xout = lerp(820, 1240, ss((u - tu) / 1.0)), sx = u < tu ? xin - (u > bp ? 30 * ss((u - bp) / 0.2) : 0) : xout, dir = u < tu ? -1 : 1;
-  widow(g, sx, 1092, 0.62, u, { dir, walk: u < bp || u > tu ? 1 : 0.2, bag: 1, eyes: 1 });
+  const xin = lerp(1180, 860, ss(u / bp)), xout = lerp(860, 1300, ss((u - tu) / 1.0)), sx = u < tu ? xin - (u > bp ? 30 * ss((u - bp) / 0.2) : 0) : xout, dir = u < tu ? -1 : 1;
+  widow(g, sx, 1092, 0.85, u, { dir, walk: u < bp || u > tu ? 1 : 0.2, bag: 1, eyes: 1 });
   if (u > bp && u < tu + 0.4) { const k = ss((u - bp) / 0.15) * (1 - ss((u - tu - 0.2) / 0.2)); g.save(); g.globalAlpha = k; g.strokeStyle = '#FFE14A'; g.lineWidth = 8; for (let i = 0; i < 3; i++) { const a = -2.4 + i * 0.5; g.beginPath(); g.moveTo(780 + 40 * cos(a), 1000 + 40 * sin(a)); g.lineTo(780 + 80 * cos(a), 1000 + 80 * sin(a)); g.stroke(); } g.restore(); }
   vig(g, 0.35, 520, 1300); grain(g, u); }

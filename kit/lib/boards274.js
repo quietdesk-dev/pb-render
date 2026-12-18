@@ -78,7 +78,7 @@ export function knobBoard(g, u, o = {}) {
   ell(g, C[0], C[1], 78, 78, 0, rad(g, C[0] - 20, C[1] - 20, 0, 80, [[0, '#FFFFFF'], [1, '#9AA2B0']]), 8);
   // his forearm comes up from the bottom-left edge, the hand wraps the lever tip (gripped: fingers over the bar)
   const E = [lerp(-60, 60, k), 2000], W = [tip[0] - 60 * cos(a) - 10, tip[1] - 60 * sin(a) + 30];
-  { const n = [-(W[1] - E[1]), W[0] - E[0]], l = Math.hypot(n[0], n[1]), nx = n[0] / l, ny = n[1] / l, a0 = 78, a1 = 52; g.beginPath(); g.moveTo(E[0] + nx * a0, E[1] + ny * a0); g.lineTo(W[0] + nx * a1, W[1] + ny * a1); g.lineTo(W[0] - nx * a1, W[1] - ny * a1); g.lineTo(E[0] - nx * a0, E[1] - ny * a0); g.closePath(); g.fillStyle = skin; g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); g.save(); g.globalAlpha = 0.16; ln(g, [E[0] + nx * 40, E[1] + ny * 40], [W[0] + nx * 26, W[1] + ny * 26], 26, '#FFFFFF'); g.restore(); }
+  { const n = [-(W[1] - E[1]), W[0] - E[0]], l = Math.hypot(n[0], n[1]), nx = n[0] / l, ny = n[1] / l, a0 = 104, a1 = 56; g.beginPath(); g.moveTo(E[0] + nx * a0, E[1] + ny * a0); g.lineTo(W[0] + nx * a1, W[1] + ny * a1); g.lineTo(W[0] - nx * a1, W[1] - ny * a1); g.lineTo(E[0] - nx * a0, E[1] - ny * a0); g.closePath(); g.fillStyle = skin; g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); g.save(); g.globalAlpha = 0.16; ln(g, [E[0] + nx * 40, E[1] + ny * 40], [W[0] + nx * 26, W[1] + ny * 26], 26, '#FFFFFF'); g.restore(); }
   g.save(); g.translate(tip[0] - 20 * cos(a), tip[1] - 20 * sin(a)); g.rotate(a + PI / 2);
   rr(g, -86, -70, 172, 150, 60, skin, 10); for (let i = 0; i < 4; i++) { rr(g, -82 + i * 42, -98, 40, 62, 18, skin, 8); } rr(g, 70, -30, 44, 90, 20, skin, 8); g.restore();
   g.restore(); grain(g, u); vig(g, 0.3);
