@@ -76,7 +76,7 @@ export function pipesBoard(g, u, o = {}) { const k = ss(u / 1.7);
   const head = floor(k * N), tail = max(0, head - 22); if (head > 1) snake(g, pts.slice(tail, head + 1).map(([x, y], i) => [x + 6 * sin(i * 0.9 + u * 6), y]), 44, u);
   grain(g, u); vig(g, 0.25); }
 // the neighbor's wall of tanks: ten more
-export function tanksBoard(g, u, o = {}) { const n = min(10, floor(u / 0.12) + 1);
+export function tanksBoard(g, u, o = {}) { const n = min(10, floor(u / 0.08) + 1);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#4A2A7A'], [1, '#2A1A4A']]); g.fillRect(0, 0, 1080, 1920);
   for (let i = 0; i < 10; i++) { const c = i % 2, r = floor(i / 2), x = 90 + c * 470, y = 200 + r * 300, on = i < n;
     g.fillStyle = INK; g.fillRect(x, y, 430, 260); g.fillStyle = on ? 'rgba(170,240,200,0.9)' : 'rgba(120,150,140,0.5)'; g.fillRect(x + 12, y + 12, 406, 236); if (on) glow(g, x + 215, y + 130, 200, 'rgba(200,255,220,0.8)', 0.4);

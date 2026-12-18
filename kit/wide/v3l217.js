@@ -17,6 +17,7 @@ CAST.doc = { ...REAL_CAST.docA }; CAST.nurse = { ...REAL_CAST.nurseA };
 ACTIONS.sleepy217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle, ex: o.ex || 'tired' }); P.head += 0.1 * max(0, sin(t * 2.4)) - 0.03; P.lean += 0.03 * sin(t * 1.2); return P; };
 ACTIONS.startle217 = (t, o = {}) => { const P = ACTIONS.sleepy217(t, { seated: 1 }), at = o.at ?? 99; if (t < at) return P; const k = ss((t - at) / 0.12), S = shoulderOf(P), j = 3 * sin(t * 40) * (1 - ss((t - at - 0.3) / 0.4));
   P.ex = 'shocked'; P.mouth = 0.6 * k; P.head = lerp(P.head, -0.12, k); P.lean -= 0.1 * k; reach(P, 'F', [S[0] + lerp(22, 20, k), S[1] + lerp(44, -20, k) + j], 0); reach(P, 'B', [S[0] + lerp(16, 10, k), S[1] + lerp(44, -16, k) - j], 0); P.hF = 'open'; P.hB = 'open'; return P; };
+ACTIONS.aim217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'curious' }), S = shoulderOf(P), k = ss((t - (o.at ?? 0.2)) / 0.35); reach(P, 'F', [S[0] + lerp(16, 32, k), S[1] + lerp(44, 26, k) + 2 * sin(t * 5)], 0); P.hF = 'grip'; P.lean += 0.06 * k; P.head += 0.08 * k; return P; };
 ACTIONS.pull217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'curious' }), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.4), tug = 5 * max(0, sin(t * 7)) * k;
   reach(P, 'F', [S[0] + lerp(24, 32, k), S[1] + lerp(36, 4, k) - tug], 0); reach(P, 'B', [S[0] + lerp(18, 22, k), S[1] + lerp(40, 22, k) - tug], 0); P.hF = 'grip'; P.hB = 'grip'; P.lean -= 0.05 * k; return P; };
 ACTIONS.pet217 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'happy' }), S = shoulderOf(P); reach(P, 'F', [S[0] + 14 + 4 * sin(t * 3), S[1] + 32], 0); reach(P, 'B', [S[0] + 6, S[1] + 36], 0); P.hF = 'grip'; return P; };
@@ -128,10 +129,10 @@ export default function spec() {
   X.whip(tHas, { zoom: 0.16 });
   X.board(BX.tanksBoard, tHas, tNow, { label: '17 board: ten more snakes', bg: '#4A2A7A' });
   // ---------- V18 now he checks the bowl with a flashlight (bath_w) ----------
-  const pF = standOn(X, BW, 'mid', 'me', 'point', {}, 1), zF = X.headZ(pF, 320);
+  const pF = standOn(X, BW, 'mid', 'me', 'aim217', {}, 1), zF = X.headZ(pF, 320);
   X.whip(tNow, { dx: -150 });
   X.shot(BW, tNow, tFlash, { label: '18 now he checks the bowl with a flashlight', cam: X.KC(tNow, [[tNow, pF.hx + 1.2 * pF.r, pF.hy + 1.9 * pF.r, zF * 0.96], [tFlash, pF.hx + 1.3 * pF.r, pF.hy + 1.8 * pF.r, zF * 1.04]]),
-    people: [X.who('me', pF, [[tNow - 0.3, 'point', {}]])], fore: [(g, tl, v, t) => { const h = X.jointAt(pF, 'point', t - tNow + 0.3, {}, 'CF'), a = atan2(lidW[1] - h[1], lidW[0] - h[0]); BX.flashlight(g, h[0], h[1], pF.r / 110, a, true, t); }] });
+    people: [X.who('me', pF, [[tNow - 0.3, 'aim217', {}]])], fore: [(g, tl, v, t) => { const h = X.jointAt(pF, 'aim217', t - tNow + 0.3, {}, 'CF'), a = atan2(lidW[1] - h[1], lidW[0] - h[0]); BX.flashlight(g, h[0], h[1], pF.r / 110, a, true, t); }] });
   // ---------- V19 every time: the beam into the empty bowl (bath_s insert) ----------
   X.whip(tFlash, { dx: 150 });
   X.shot(BS, tFlash, tEvery, { label: '19 the beam into the bowl (insert)', cam: X.KC(tFlash, [[tFlash, sc8[0], sc8[1] - 0.6 * r1, z8 * 0.98], [tEvery, sc8[0], sc8[1] - 0.6 * r1, z8 * 1.05]]),
