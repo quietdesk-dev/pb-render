@@ -2,7 +2,7 @@
 // Facts (v3\s259-swallowed-spit-wrong\facts.md, Cleveland Clinic + Mayo 'laryngospasm'): spit going into the airway makes the vocal cords clamp shut;
 // breathing in is hard and makes a high squeak (stridor); after seconds the cords let go on their own. No numbers on screen.
 //   pipeBoard   side cutaway of his head + neck: the FOOD PIPE behind, the WINDPIPE in front; a spit drop slides off the tongue into the windpipe
-//   cordsBoard  looking down his throat (a scope view): the two vocal cords. o.mode 'clamp' (snap shut at o.clampAt, the drop lands on top),
+//   cordsBoard  a front cutaway of his neck: the throat above, the windpipe (rings) below, the two vocal cords = two flaps across it like doors. o.mode 'clamp' (snap shut at o.clampAt, the drop lands on top),
 //               'squeak' (shut, a thin slit; each breath in o.breaths whistles through it: sound rings), 'open' (a seconds ring ticks; at o.openAt they spring open, air rushes in)
 // Props (plate px): phone (a phone playing a video), sweat (drops around a head)
 import { INK, cl, ss, lerp, rnd, grain, vig, lin, rad, shade } from './boards.js';
@@ -61,48 +61,54 @@ export function pipeBoard(g, u, o = {}) { const push = 1 + 0.08 * ss(u / 1.0);
   drop(g, dx, dy, 34, sin(u * 18));
   g.restore();
   tag(g, 'WINDPIPE', 720, 1180, 320, 110, 660, 1290, ss((u - 0.12) / 0.2));
-  tag(g, 'FOOD PIPE', 40, 1100, 330, 110, 470, 1280, ss((u - 0.12) / 0.2), '#FFFFFF');
+  tag(g, 'FOOD PIPE', 110, 1080, 320, 110, 480, 1280, ss((u - 0.12) / 0.2), '#FFFFFF');
   g.restore(); vig(g, 0.35, 520, 1250); grain(g, u); }
 
-// ---------- boards 2-4: looking down his throat at the vocal cords ----------
-// a = how open (0 shut, 1 wide V), tr = tremble
-function cords(g, a, tr, u) { const cx = 540, top = 640, bot = 1240, sp = 30 + 170 * a;
-  // pink throat walls (the scope view)
-  g.fillStyle = rad(g, cx, 930, 40, 520, [[0, '#F29AA8'], [0.6, '#D8607A'], [1, '#5A1830']], cx, 930); g.beginPath(); g.arc(cx, 930, 500, 0, 7); g.fill();
-  // the dark airway between the cords
-  g.fillStyle = '#16060E'; g.beginPath(); g.moveTo(cx, top + 30); g.lineTo(cx + sp, bot); g.quadraticCurveTo(cx, bot + 70, cx - sp, bot); g.closePath(); g.fill();
-  if (a > 0.3) { g.save(); g.globalAlpha = cl((a - 0.3) * 1.5) * 0.6; g.strokeStyle = '#3A1828'; g.lineWidth = 10; for (let i = 1; i < 4; i++) { g.beginPath(); g.ellipse(cx, bot - 40 - i * 110, sp * (0.3 + 0.2 * i) * 0.8, 18, 0, 0, PI); g.stroke(); } g.restore(); }
-  // the two cords (pearly bands), each hinged at the top
-  for (const s of [-1, 1]) { const j = tr * sin(u * 60 + s) * 3, ox = s * (sp + 4) + j;
-    g.fillStyle = lin(g, cx + s * 20, 0, cx + ox + s * 80, 0, [[0, '#FFFFFF'], [1, '#E2C8D2']]); g.strokeStyle = INK; g.lineWidth = 8;
-    g.beginPath(); g.moveTo(cx + s * 4, top); g.lineTo(cx + ox, bot); g.lineTo(cx + ox + s * 90, bot - 10); g.lineTo(cx + s * 70, top + 20); g.closePath(); g.fill(); g.stroke();
-    g.strokeStyle = 'rgba(200,150,170,0.8)'; g.lineWidth = 4; g.beginPath(); g.moveTo(cx + s * 30, top + 80); g.lineTo(cx + ox + s * 45, bot - 40); g.stroke(); }
-  // the bumps at the back (top of the view) + the round opening ring
-  g.fillStyle = '#E8788A'; g.strokeStyle = INK; g.lineWidth = 7; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(cx + s * 110, top - 50, 90, 70, 0, 0, 7); g.fill(); g.stroke(); }
-  g.strokeStyle = INK; g.lineWidth = 18; g.beginPath(); g.arc(cx, 930, 500, 0, 7); g.stroke();
-  g.strokeStyle = '#F6D0B0'; g.lineWidth = 8; g.beginPath(); g.arc(cx, 930, 515, 0, 7); g.stroke(); }
+// ---------- boards 2-4: a front cutaway of his neck, the vocal cords = two flaps across the airway ----------
+// a = how open (0 shut, 1 wide), tr = tremble; returns the gap centre y
+const WX0 = 330, WX1 = 750, WY0 = 430, WY1 = 1380, CY = 860;
+function neck(g, a, tr, u) {
+  g.fillStyle = SKIN; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(190, 1920); g.lineTo(215, 560); g.quadraticCurveTo(540, 170, 865, 560); g.lineTo(890, 1920); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = shade(SKIN, -0.15); g.beginPath(); g.moveTo(215, 560); g.quadraticCurveTo(540, 300, 865, 560); g.quadraticCurveTo(540, 420, 215, 560); g.fill();   // the jaw shadow
+  g.save(); rr(g, WX0, WY0, WX1 - WX0, WY1 - WY0, 60); g.clip();
+  g.fillStyle = lin(g, 0, WY0, 0, CY, [[0, '#F2A0B0'], [1, '#D8607A']]); g.fillRect(WX0, WY0, WX1 - WX0, CY - WY0 + 40);
+  g.fillStyle = DEEP; g.fillRect(WX0, CY, WX1 - WX0, WY1 - CY);
+  // the windpipe below the cords: a pale-blue tube with cartilage rings
+  g.fillStyle = lin(g, 400, 0, 680, 0, [[0, '#8ACCE8'], [0.5, '#D8F2FF'], [1, '#8ACCE8']]); g.fillRect(400, CY + 40, 280, WY1 - CY); g.strokeStyle = INK; g.lineWidth = 6; g.strokeRect(400, CY + 40, 280, WY1 - CY);
+  for (let i = 0; i < 6; i++) { g.strokeStyle = 'rgba(60,110,160,0.8)'; g.lineWidth = 10; g.beginPath(); g.moveTo(404, CY + 110 + i * 85); g.quadraticCurveTo(540, CY + 140 + i * 85, 676, CY + 110 + i * 85); g.stroke(); }
+  // the two cords: pearly flaps from the walls, tips meet in the middle when shut
+  const gap = 6 + 230 * max(0, a), j = tr * 3 * sin(u * 60);
+  for (const sd of [-1, 1]) { const wall = sd < 0 ? WX0 : WX1, tip = 540 + sd * gap / 2 + sd * j;
+    g.fillStyle = lin(g, 0, CY - 40, 0, CY + 40, [[0, '#FFFFFF'], [1, '#E2C8D2']]); g.strokeStyle = INK; g.lineWidth = 7;
+    g.beginPath(); g.moveTo(wall, CY - 46); g.lineTo(tip, CY - 8); g.quadraticCurveTo(tip + sd * 10, CY, tip, CY + 8); g.lineTo(wall, CY + 46); g.closePath(); g.fill(); g.stroke(); }
+  g.restore();
+  g.strokeStyle = INK; g.lineWidth = 12; rr(g, WX0, WY0, WX1 - WX0, WY1 - WY0, 60); g.stroke(); }
 
 export function cordsBoard(g, u, o = {}) { const mode = o.mode || 'clamp', push = 1 + 0.06 * ss(u / 2.2);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A1A6A'], [1, '#140E3A']]); g.fillRect(0, 0, 1080, 1920);
-  glow(g, 540, 930, 700, 'rgba(255,170,150,1)', 0.3);
-  let a = 0, tr = 0, sh = 0, dropY = 470, dropOn = 1;
-  if (mode === 'clamp') { const C = o.clampAt ?? 1.9, k = ss((u - C) / 0.09); a = 1 - k + 0.05 * sin(u * 3) * (1 - k); sh = u > C ? 16 * exp(-(u - C) * 7) * sin((u - C) * 55) : 0; tr = u > C ? 0.5 : 0;
-    dropY = 470 + 90 * ss((u - 0.1) / 0.8) + (u > C ? 60 * ss((u - C - 0.1) / 0.25) : 0); }
-  if (mode === 'squeak') { a = 0.02; tr = 1; dropY = 600; }
-  if (mode === 'open') { const O = o.openAt ?? 1.8, k = ss((u - O) / 0.16); a = 1.08 * k - 0.08 * ss((u - O - 0.16) / 0.3); tr = k < 0.5 ? 1.4 : 0.2; dropOn = 0; }
+  glow(g, 540, 860, 700, 'rgba(255,170,150,1)', 0.3);
+  let a = 0, tr = 0, sh = 0, dropY = 600, dropOn = 1;
+  if (mode === 'clamp') { const C = o.clampAt ?? 1.9, k = ss((u - C) / 0.09); a = (1 - k) * (0.85 + 0.08 * sin(u * 3)); sh = u > C ? 16 * exp(-(u - C) * 7) * sin((u - C) * 55) : 0; tr = u > C ? 0.5 : 0;
+    dropY = 560 + 140 * ss((u - 0.1) / 0.9) + (u > C ? 120 * ss((u - C - 0.05) / 0.3) : 0); }
+  if (mode === 'squeak') { a = 0.0; tr = 1; dropY = 800; }
+  if (mode === 'open') { const O = o.openAt ?? 1.8, k = ss((u - O) / 0.16); a = 1.05 * k - 0.05 * ss((u - O - 0.16) / 0.3); tr = k < 0.5 ? 1.4 : 0.2; dropOn = 0; }
   g.save(); g.translate(540 + sh, 960); g.scale(push, push); g.translate(-540, -960);
-  cords(g, max(0, a), tr, u);
-  if (mode === 'clamp' && u > (o.clampAt ?? 1.9)) glow(g, 540, 950, 320, 'rgba(255,255,230,1)', 0.8 * max(0, 1 - (u - (o.clampAt ?? 1.9)) / 0.35));
-  if (dropOn) drop(g, 540 + 8 * sin(u * 2.4), dropY, 46, 0.6 * sin(u * 9));
+  neck(g, a, tr, u);
+  g.save(); rr(g, WX0, WY0, WX1 - WX0, WY1 - WY0, 60); g.clip();
+  if (mode === 'clamp' && u > (o.clampAt ?? 1.9)) glow(g, 540, CY, 260, 'rgba(255,255,230,1)', 0.8 * max(0, 1 - (u - (o.clampAt ?? 1.9)) / 0.35));
+  if (dropOn) drop(g, 540 + 6 * sin(u * 2.4), min(dropY, CY - 80), 44, 0.6 * sin(u * 9));
   if (mode === 'squeak') { for (const b of o.breaths || [0.2, 0.9]) { const d = u - b; if (d < 0 || d > 0.7) continue; const f = d / 0.7;
-      for (let i = 0; i < 6; i++) { const y = lerp(640, 1240, (f * 1.6 + i / 6) % 1); g.strokeStyle = `rgba(200,240,255,${0.9 * sin(PI * f)})`; g.lineWidth = 6; g.beginPath(); g.moveTo(540, y); g.lineTo(540, y + 60); g.stroke(); }
-      for (let i = 0; i < 3; i++) { const r = 60 + 260 * ((f + i * 0.25) % 1); g.strokeStyle = `rgba(255,230,90,${0.9 * (1 - ((f + i * 0.25) % 1))})`; g.lineWidth = 12; g.beginPath(); g.arc(540, 700, r, -PI * 0.85, -PI * 0.15); g.stroke(); } } }
-  if (mode === 'open') { const O = o.openAt ?? 1.8, n = 12, done = cl(u / O);   // the seconds ring around the scope: ticks light up one by one
-    for (let i = 0; i < n; i++) { const on = i / n < done, ang = -PI / 2 + i / n * 2 * PI; g.strokeStyle = on ? '#FFE14A' : 'rgba(255,255,255,0.25)'; g.lineWidth = 16; g.lineCap = 'round';
-      g.beginPath(); g.moveTo(540 + cos(ang) * 560, 930 + sin(ang) * 560); g.lineTo(540 + cos(ang) * 610, 930 + sin(ang) * 610); g.stroke(); }
-    if (u > O) { const k = ss((u - O) / 0.4); for (let i = 0; i < 12; i++) { const ph = (u * 2.4 + i / 12) % 1, x = 540 + (i % 2 ? 1 : -1) * (20 + (i * 23) % 110) * k, y = lerp(380, 1250, ph);
-      g.strokeStyle = `rgba(150,225,255,${0.95 * k * sin(PI * ph)})`; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y - 90); g.lineTo(x, y); g.stroke(); } } }
+      for (let i = 0; i < 5; i++) { const y = lerp(CY - 220, CY + 420, (f * 1.6 + i / 5) % 1); g.strokeStyle = `rgba(220,245,255,${0.95 * sin(PI * f)})`; g.lineWidth = 5; g.beginPath(); g.moveTo(540, y); g.lineTo(540, y + 50); g.stroke(); } } }
+  if (mode === 'open' && u > (o.openAt ?? 1.8)) { const k = ss((u - (o.openAt ?? 1.8)) / 0.4); for (let i = 0; i < 12; i++) { const ph = (u * 2.4 + i / 12) % 1, x = 540 + (i % 2 ? 1 : -1) * (15 + (i * 23) % 100) * k, y = lerp(WY0 + 20, WY1, ph);
+      g.strokeStyle = `rgba(150,225,255,${0.95 * k * sin(PI * ph)})`; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y - 90); g.lineTo(x, y); g.stroke(); } }
   g.restore();
-  if (mode === 'clamp') tag(g, 'VOCAL CORDS', 330, 220, 420, 116, 440, 820, ss((u - 0.25) / 0.25));
-  if (mode === 'open' && u > (o.openAt ?? 1.8)) tag(g, 'AIR', 420, 230, 240, 110, 540, 900, ss((u - (o.openAt ?? 1.8) - 0.15) / 0.2), '#9AE0FF');
+  if (mode === 'squeak') for (const b of o.breaths || [0.2, 0.9]) { const d = u - b; if (d < 0 || d > 0.7) continue; const f = d / 0.7;   // the squeak: sound rings from the slit, out across the neck
+    for (let i = 0; i < 3; i++) { const q = (f + i * 0.25) % 1, r = 50 + 330 * q; g.strokeStyle = `rgba(255,230,90,${0.95 * (1 - q)})`; g.lineWidth = 12; g.beginPath(); g.arc(540, CY, r, -PI * 0.92, -PI * 0.08); g.stroke(); g.beginPath(); g.arc(540, CY, r, PI * 0.08, PI * 0.92); g.stroke(); } }
+  g.restore();
+  if (mode === 'open') { const O = o.openAt ?? 1.8, done = cl(u / O), cx = 540, cy = 230, R = 105;   // a stopwatch: the hand sweeps, the ticks light up
+    g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.fill(); g.stroke(); rr(g, cx - 22, cy - R - 34, 44, 30, 8); g.fillStyle = '#FFE14A'; g.fill(); g.stroke();
+    for (let i = 0; i < 12; i++) { const ang = -PI / 2 + i / 12 * 2 * PI; g.strokeStyle = i / 12 < done ? '#E8443A' : '#C8C8D8'; g.lineWidth = 9; g.beginPath(); g.moveTo(cx + cos(ang) * (R - 30), cy + sin(ang) * (R - 30)); g.lineTo(cx + cos(ang) * (R - 12), cy + sin(ang) * (R - 12)); g.stroke(); }
+    const ha = -PI / 2 + done * 2 * PI; g.strokeStyle = INK; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + cos(ha) * (R - 22), cy + sin(ha) * (R - 22)); g.stroke(); }
+  if (mode === 'clamp') tag(g, 'VOCAL CORDS', 330, 140, 420, 116, 450, 850, ss((u - 0.25) / 0.25));
+  if (mode === 'open' && u > (o.openAt ?? 1.8)) tag(g, 'AIR', 760, 980, 240, 110, 560, 1080, ss((u - (o.openAt ?? 1.8) - 0.15) / 0.2), '#9AE0FF');
   vig(g, 0.35, 520, 1250); grain(g, u); }
