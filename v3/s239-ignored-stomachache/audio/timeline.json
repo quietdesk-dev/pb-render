@@ -1,0 +1,637 @@
+{
+ "s239_001": {
+  "start": 0.0,
+  "end": 3.615,
+  "onsets": [],
+  "text": "This guy ignored a stomachache and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "ignored",
+    0.551,
+    0.901
+   ],
+   [
+    "a",
+    0.926,
+    0.951
+   ],
+   [
+    "stomachache",
+    1.001,
+    1.551
+   ],
+   [
+    "and",
+    1.601,
+    1.676
+   ],
+   [
+    "almost",
+    1.726,
+    2.06
+   ],
+   [
+    "died.",
+    2.126,
+    2.5
+   ],
+   [
+    "Here's",
+    2.851,
+    3.101
+   ],
+   [
+    "why.",
+    3.176,
+    3.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s239_002": {
+  "start": 3.615,
+  "end": 6.665,
+  "onsets": [],
+  "text": "While gaming, his belly starts to ache near his belly button.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "While",
+    3.876,
+    4.076
+   ],
+   [
+    "gaming,",
+    4.126,
+    4.476
+   ],
+   [
+    "his",
+    4.526,
+    4.651
+   ],
+   [
+    "belly",
+    4.726,
+    4.976
+   ],
+   [
+    "starts",
+    5.026,
+    5.301
+   ],
+   [
+    "to",
+    5.351,
+    5.426
+   ],
+   [
+    "ache",
+    5.476,
+    5.676
+   ],
+   [
+    "near",
+    5.726,
+    5.876
+   ],
+   [
+    "his",
+    5.901,
+    6.026
+   ],
+   [
+    "belly",
+    6.076,
+    6.326
+   ],
+   [
+    "button.",
+    6.376,
+    6.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s239_003": {
+  "start": 6.665,
+  "end": 10.205,
+  "onsets": [],
+  "text": "He figures it's the gas station burrito and keeps playing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.001,
+    7.076
+   ],
+   [
+    "figures",
+    7.126,
+    7.401
+   ],
+   [
+    "it's",
+    7.426,
+    7.551
+   ],
+   [
+    "the",
+    7.601,
+    7.651
+   ],
+   [
+    "gas",
+    7.701,
+    7.926
+   ],
+   [
+    "station",
+    7.976,
+    8.376
+   ],
+   [
+    "burrito",
+    8.426,
+    9.001
+   ],
+   [
+    "and",
+    9.051,
+    9.126
+   ],
+   [
+    "keeps",
+    9.176,
+    9.44
+   ],
+   [
+    "playing.",
+    9.501,
+    9.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s239_004": {
+  "start": 10.205,
+  "end": 12.915,
+  "onsets": [],
+  "text": "By night, the pain moves down to the right side.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    10.351,
+    10.501
+   ],
+   [
+    "night,",
+    10.551,
+    10.75
+   ],
+   [
+    "the",
+    10.926,
+    10.976
+   ],
+   [
+    "pain",
+    11.051,
+    11.401
+   ],
+   [
+    "moves",
+    11.451,
+    11.726
+   ],
+   [
+    "down",
+    11.776,
+    12.001
+   ],
+   [
+    "to",
+    12.051,
+    12.101
+   ],
+   [
+    "the",
+    12.126,
+    12.176
+   ],
+   [
+    "right",
+    12.226,
+    12.451
+   ],
+   [
+    "side.",
+    12.526,
+    12.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s239_005": {
+  "start": 12.915,
+  "end": 16.925,
+  "onsets": [],
+  "text": "Inside, his appendix is swelling up like a balloon about to pop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside,",
+    13.301,
+    13.801
+   ],
+   [
+    "his",
+    13.851,
+    13.951
+   ],
+   [
+    "appendix",
+    14.001,
+    14.501
+   ],
+   [
+    "is",
+    14.551,
+    14.626
+   ],
+   [
+    "swelling",
+    14.701,
+    15.076
+   ],
+   [
+    "up",
+    15.101,
+    15.251
+   ],
+   [
+    "like",
+    15.276,
+    15.401
+   ],
+   [
+    "a",
+    15.426,
+    15.451
+   ],
+   [
+    "balloon",
+    15.501,
+    15.876
+   ],
+   [
+    "about",
+    15.926,
+    16.15
+   ],
+   [
+    "to",
+    16.226,
+    16.301
+   ],
+   [
+    "pop.",
+    16.351,
+    16.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s239_006": {
+  "start": 16.925,
+  "end": 19.755,
+  "onsets": [],
+  "text": "By morning, he has a fever and can't stand up straight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    17.189,
+    17.339
+   ],
+   [
+    "morning,",
+    17.389,
+    17.664
+   ],
+   [
+    "he",
+    17.714,
+    17.789
+   ],
+   [
+    "has",
+    17.814,
+    17.939
+   ],
+   [
+    "a",
+    17.964,
+    18.014
+   ],
+   [
+    "fever",
+    18.114,
+    18.464
+   ],
+   [
+    "and",
+    18.514,
+    18.589
+   ],
+   [
+    "can't",
+    18.639,
+    18.864
+   ],
+   [
+    "stand",
+    18.914,
+    19.189
+   ],
+   [
+    "up",
+    19.214,
+    19.364
+   ],
+   [
+    "straight.",
+    19.439,
+    19.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s239_007": {
+  "start": 19.755,
+  "end": 23.535,
+  "onsets": [],
+  "text": "Then his appendix bursts, and the infection spreads through his belly.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    20.214,
+    20.389
+   ],
+   [
+    "his",
+    20.439,
+    20.539
+   ],
+   [
+    "appendix",
+    20.589,
+    21.064
+   ],
+   [
+    "bursts,",
+    21.139,
+    21.564
+   ],
+   [
+    "and",
+    21.614,
+    21.689
+   ],
+   [
+    "the",
+    21.714,
+    21.789
+   ],
+   [
+    "infection",
+    21.839,
+    22.364
+   ],
+   [
+    "spreads",
+    22.414,
+    22.764
+   ],
+   [
+    "through",
+    22.839,
+    23.014
+   ],
+   [
+    "his",
+    23.039,
+    23.164
+   ],
+   [
+    "belly.",
+    23.214,
+    23.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s239_008": {
+  "start": 23.535,
+  "end": 27.625,
+  "onsets": [],
+  "text": "His mom rushes him to the ER, then straight into surgery.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    23.914,
+    24.064
+   ],
+   [
+    "mom",
+    24.139,
+    24.489
+   ],
+   [
+    "rushes",
+    24.564,
+    24.864
+   ],
+   [
+    "him",
+    24.889,
+    25.039
+   ],
+   [
+    "to",
+    25.089,
+    25.139
+   ],
+   [
+    "the",
+    25.164,
+    25.264
+   ],
+   [
+    "ER,",
+    25.339,
+    25.889
+   ],
+   [
+    "then",
+    25.964,
+    26.114
+   ],
+   [
+    "straight",
+    26.189,
+    26.514
+   ],
+   [
+    "into",
+    26.539,
+    26.714
+   ],
+   [
+    "surgery.",
+    26.789,
+    27.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s239_009": {
+  "start": 27.625,
+  "end": 30.98,
+  "onsets": [],
+  "text": "When he wakes up, the first thing he asks is if his game saved.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    27.789,
+    27.889
+   ],
+   [
+    "he",
+    27.914,
+    27.989
+   ],
+   [
+    "wakes",
+    28.039,
+    28.264
+   ],
+   [
+    "up,",
+    28.314,
+    28.44
+   ],
+   [
+    "the",
+    28.589,
+    28.639
+   ],
+   [
+    "first",
+    28.714,
+    28.93
+   ],
+   [
+    "thing",
+    28.964,
+    29.064
+   ],
+   [
+    "he",
+    29.089,
+    29.189
+   ],
+   [
+    "asks",
+    29.264,
+    29.614
+   ],
+   [
+    "is",
+    29.664,
+    29.764
+   ],
+   [
+    "if",
+    29.814,
+    29.889
+   ],
+   [
+    "his",
+    29.914,
+    30.039
+   ],
+   [
+    "game",
+    30.089,
+    30.364
+   ],
+   [
+    "saved.",
+    30.439,
+    30.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
