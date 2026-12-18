@@ -1,0 +1,617 @@
+{
+ "s269_001": {
+  "start": 0.0,
+  "end": 3.775,
+  "onsets": [],
+  "text": "This guy tripped on his charger and broke his wrist. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "tripped",
+    0.576,
+    0.801
+   ],
+   [
+    "on",
+    0.826,
+    0.901
+   ],
+   [
+    "his",
+    0.926,
+    1.051
+   ],
+   [
+    "charger",
+    1.101,
+    1.576
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "broke",
+    1.751,
+    1.976
+   ],
+   [
+    "his",
+    2.001,
+    2.126
+   ],
+   [
+    "wrist.",
+    2.201,
+    2.55
+   ],
+   [
+    "Here's",
+    2.851,
+    3.101
+   ],
+   [
+    "why.",
+    3.176,
+    3.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s269_002": {
+  "start": 3.775,
+  "end": 6.425,
+  "onsets": [],
+  "text": "His phone charges with the cord across the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    3.851,
+    4.001
+   ],
+   [
+    "phone",
+    4.076,
+    4.401
+   ],
+   [
+    "charges",
+    4.476,
+    5.001
+   ],
+   [
+    "with",
+    5.051,
+    5.176
+   ],
+   [
+    "the",
+    5.176,
+    5.226
+   ],
+   [
+    "cord",
+    5.276,
+    5.576
+   ],
+   [
+    "across",
+    5.601,
+    5.901
+   ],
+   [
+    "the",
+    5.951,
+    6.001
+   ],
+   [
+    "floor.",
+    6.076,
+    6.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s269_003": {
+  "start": 6.425,
+  "end": 9.415,
+  "onsets": [],
+  "text": "Late for school, he jumps up, and his foot snags it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Late",
+    6.876,
+    7.101
+   ],
+   [
+    "for",
+    7.151,
+    7.251
+   ],
+   [
+    "school,",
+    7.301,
+    7.601
+   ],
+   [
+    "he",
+    7.651,
+    7.726
+   ],
+   [
+    "jumps",
+    7.776,
+    8.101
+   ],
+   [
+    "up,",
+    8.151,
+    8.301
+   ],
+   [
+    "and",
+    8.351,
+    8.426
+   ],
+   [
+    "his",
+    8.451,
+    8.576
+   ],
+   [
+    "foot",
+    8.651,
+    8.826
+   ],
+   [
+    "snags",
+    8.901,
+    9.301
+   ],
+   [
+    "it.",
+    9.351,
+    9.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s269_004": {
+  "start": 9.415,
+  "end": 12.855,
+  "onsets": [],
+  "text": "He lands on his hand, and a bone in his wrist cracks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.801,
+    9.876
+   ],
+   [
+    "lands",
+    9.926,
+    10.201
+   ],
+   [
+    "on",
+    10.226,
+    10.301
+   ],
+   [
+    "his",
+    10.326,
+    10.451
+   ],
+   [
+    "hand,",
+    10.501,
+    10.826
+   ],
+   [
+    "and",
+    10.876,
+    10.951
+   ],
+   [
+    "a",
+    10.976,
+    11.026
+   ],
+   [
+    "bone",
+    11.101,
+    11.451
+   ],
+   [
+    "in",
+    11.476,
+    11.526
+   ],
+   [
+    "his",
+    11.551,
+    11.676
+   ],
+   [
+    "wrist",
+    11.726,
+    11.93
+   ],
+   [
+    "cracks.",
+    12.001,
+    12.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s269_005": {
+  "start": 12.855,
+  "end": 16.675,
+  "onsets": [],
+  "text": "At breakfast, his wrist is so swollen, he can't pour his cereal.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    13.139,
+    13.214
+   ],
+   [
+    "breakfast,",
+    13.264,
+    13.714
+   ],
+   [
+    "his",
+    13.764,
+    13.889
+   ],
+   [
+    "wrist",
+    13.939,
+    14.164
+   ],
+   [
+    "is",
+    14.214,
+    14.289
+   ],
+   [
+    "so",
+    14.364,
+    14.539
+   ],
+   [
+    "swollen,",
+    14.639,
+    15.089
+   ],
+   [
+    "he",
+    15.139,
+    15.214
+   ],
+   [
+    "can't",
+    15.264,
+    15.49
+   ],
+   [
+    "pour",
+    15.614,
+    15.889
+   ],
+   [
+    "his",
+    15.939,
+    16.039
+   ],
+   [
+    "cereal.",
+    16.114,
+    16.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s269_006": {
+  "start": 16.675,
+  "end": 19.755,
+  "onsets": [],
+  "text": "In the car, he holds a bag of frozen peas on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    17.014,
+    17.114
+   ],
+   [
+    "the",
+    17.114,
+    17.164
+   ],
+   [
+    "car,",
+    17.239,
+    17.589
+   ],
+   [
+    "he",
+    17.664,
+    17.739
+   ],
+   [
+    "holds",
+    17.789,
+    18.064
+   ],
+   [
+    "a",
+    18.064,
+    18.189
+   ],
+   [
+    "bag",
+    18.189,
+    18.489
+   ],
+   [
+    "of",
+    18.514,
+    18.589
+   ],
+   [
+    "frozen",
+    18.664,
+    19.064
+   ],
+   [
+    "peas",
+    19.114,
+    19.439
+   ],
+   [
+    "on",
+    19.489,
+    19.639
+   ],
+   [
+    "it.",
+    19.689,
+    19.739
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s269_007": {
+  "start": 19.755,
+  "end": 23.215,
+  "onsets": [],
+  "text": "An X-ray shows the crack, and the doctor puts him in a cast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    20.114,
+    20.214
+   ],
+   [
+    "X-ray",
+    20.289,
+    20.764
+   ],
+   [
+    "shows",
+    20.839,
+    21.089
+   ],
+   [
+    "the",
+    21.139,
+    21.189
+   ],
+   [
+    "crack,",
+    21.264,
+    21.614
+   ],
+   [
+    "and",
+    21.664,
+    21.739
+   ],
+   [
+    "the",
+    21.764,
+    21.814
+   ],
+   [
+    "doctor",
+    21.864,
+    22.189
+   ],
+   [
+    "puts",
+    22.239,
+    22.439
+   ],
+   [
+    "him",
+    22.464,
+    22.589
+   ],
+   [
+    "in",
+    22.614,
+    22.664
+   ],
+   [
+    "a",
+    22.689,
+    22.714
+   ],
+   [
+    "cast.",
+    22.789,
+    23.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s269_008": {
+  "start": 23.215,
+  "end": 28.07,
+  "onsets": [],
+  "text": "He has to write with his other hand, and his teacher thinks his little brother did his homework.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.639,
+    23.714
+   ],
+   [
+    "has",
+    23.739,
+    23.88
+   ],
+   [
+    "to",
+    23.939,
+    24.014
+   ],
+   [
+    "write",
+    24.089,
+    24.339
+   ],
+   [
+    "with",
+    24.364,
+    24.439
+   ],
+   [
+    "his",
+    24.464,
+    24.564
+   ],
+   [
+    "other",
+    24.614,
+    24.814
+   ],
+   [
+    "hand,",
+    24.864,
+    25.19
+   ],
+   [
+    "and",
+    25.414,
+    25.489
+   ],
+   [
+    "his",
+    25.514,
+    25.639
+   ],
+   [
+    "teacher",
+    25.714,
+    26.114
+   ],
+   [
+    "thinks",
+    26.189,
+    26.389
+   ],
+   [
+    "his",
+    26.414,
+    26.539
+   ],
+   [
+    "little",
+    26.589,
+    26.764
+   ],
+   [
+    "brother",
+    26.814,
+    27.114
+   ],
+   [
+    "did",
+    27.164,
+    27.264
+   ],
+   [
+    "his",
+    27.289,
+    27.414
+   ],
+   [
+    "homework.",
+    27.464,
+    27.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
