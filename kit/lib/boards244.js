@@ -39,15 +39,15 @@ export function coffeeDraw(g) {   // the dad's white coffee mug (top at y -5), a
 export function geyser(g, x, y, s, u, o = {}) { if (u < 0) return; const k = (o.k ?? 1) * ss(u / 0.16), H = (o.h ?? 42 * s) * k, ln = o.lean || 0;
   g.save(); g.translate(x, y); g.rotate(ln); g.lineCap = 'round'; g.lineJoin = 'round';
   // five jets out of the rim: the middle one straight up and tall, the side ones arcing out and falling (a fountain of hot cocoa-water)
-  const jets = [[-0.62, 0.42], [-0.3, 0.7], [0, 1], [0.3, 0.68], [0.6, 0.4]];
+  const jets = [[0.02, 0.85], [0.1, 1], [0.32, 0.72], [0.55, 0.5], [0.8, 0.34]];   // all lean AWAY from his face (the mug is on his right)
   jets.forEach(([a, L], j) => { const wob = 0.06 * sin(u * 17 + j * 2), A = a + wob, len = H * L * (1 + 0.06 * sin(u * 23 + j)), P = [];
-    for (let i = 0; i <= 16; i++) { const q = i / 16, px = sin(A) * len * q * 1.25 + (j - 2) * 0.6 * s, py = -cos(A) * len * q + abs(sin(A)) * len * 0.9 * q * q; P.push([px, py]); }
-    for (const [c, wk] of [[INK, 1.0], [COCOA_L, 0.72], ['#E8B07A', 0.3]]) { for (let i = 1; i < P.length; i++) { const q = i / 16, wd = (1.9 - 1.3 * q) * s * (j === 2 ? 1.25 : 0.9) * wk + (c === INK ? 0.5 * s : 0); g.strokeStyle = c; g.lineWidth = max(0.5, wd); g.beginPath(); g.moveTo(P[i - 1][0], P[i - 1][1]); g.lineTo(P[i][0], P[i][1]); g.stroke(); } }
-    const tip = P[P.length - 1]; g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(tip[0], tip[1], 0.9 * s * k, 0, 7); g.fill(); });
+    for (let i = 0; i <= 16; i++) { const q = i / 16, px = sin(A) * len * q * 1.25 + (j - 1) * 0.8 * s, py = -cos(A) * len * q + abs(sin(A)) * len * 0.9 * q * q; P.push([px, py]); }
+    for (const [c, wk] of [[INK, 1.0], [COCOA_L, 0.72], ['#E8B07A', 0.3]]) { for (let i = 1; i < P.length; i++) { const q = i / 16, wd = (5.2 - 3.0 * q) * s * (j === 1 ? 1.2 : 0.8) * wk + (c === INK ? 0.7 * s : 0); g.strokeStyle = c; g.lineWidth = max(0.5, wd); g.beginPath(); g.moveTo(P[i - 1][0], P[i - 1][1]); g.lineTo(P[i][0], P[i][1]); g.stroke(); } }
+    const tip = P[P.length - 1]; g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(tip[0], tip[1], 1.6 * s * k, 0, 7); g.fill(); });
   // the splash crown on the rim
   for (let i = 0; i < 7; i++) { const a = -PI / 2 + (i - 3) * 0.42, r = (1.2 + 0.6 * rnd(i)) * s * k; g.fillStyle = i % 2 ? FOAM : '#FFFFFF'; g.beginPath(); g.arc(cos(a) * 2.6 * s, -0.6 * s + sin(a) * 1.4 * s, r, 0, 7); g.fill(); }
   // droplets flying out and falling back (white highlights + cocoa)
-  for (let i = 0; i < 30; i++) { const ph = fr(u * 1.3 + rnd(i)), vx = (rnd(i + 7) - 0.5) * 46 * s, vy = -(20 + 22 * rnd(i + 3)) * s, t = ph * 1.1, px = vx * t, py = vy * t + 55 * s * t * t;
+  for (let i = 0; i < 30; i++) { const ph = fr(u * 1.3 + rnd(i)), vx = (rnd(i + 7) - 0.15) * 46 * s, vy = -(20 + 22 * rnd(i + 3)) * s, t = ph * 1.1, px = vx * t, py = vy * t + 55 * s * t * t;
     g.fillStyle = i % 3 ? COCOA_L : '#FFFFFF'; g.globalAlpha = k * (1 - ph * 0.7); g.beginPath(); g.ellipse(px, py, (0.55 + 0.5 * rnd(i + 5)) * s, (0.8 + 0.6 * rnd(i + 5)) * s, 0, 0, 7); g.fill(); }
   g.globalAlpha = 1; g.restore();
   steamPuffs(g, x, y - H * 0.25, s * 0.8, u, 0.55 * k); }
