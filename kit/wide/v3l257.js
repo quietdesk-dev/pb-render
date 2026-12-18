@@ -23,8 +23,8 @@ const neckOf = (P) => { const S = shoulderOf(P), H = headOf(P); return [lerp(S[0
 // ---------- acts ----------
 // scratch257 {sp, ex}: on the bed edge, the front foot pulled up onto the mattress, leaning in, both hands digging at the ankle, fast
 ACTIONS.scratch257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }); legTo(P, 'F', [P.rx + 36, P.ry + 2]); const sp = o.sp ?? 15, s = sin(t * sp), s2 = sin(t * sp + 1.7);
-  P.lean += 0.2 + 0.02 * sin(t * 3); P.head += 0.16 + 0.03 * s + 0.04 * sin(t * 2.3); const J0 = joints(P), A = [lerp(J0.KF[0], J0.AF[0], 0.92), lerp(J0.KF[1], J0.AF[1], 0.92)];
-  reach(P, 'F', [A[0] - 3 + 6 * s, A[1] - 9], 0.6); P.hF = 'open'; reach(P, 'B', [A[0] + 5 - 5 * s2, A[1] - 5], 0.6); P.hB = 'open';
+  P.lean += 0.2 + 0.02 * sin(t * 3); P.head += 0.16 + 0.03 * s + 0.04 * sin(t * 2.3); const J0 = joints(P), A = [lerp(J0.KF[0], J0.AF[0], 0.7), lerp(J0.KF[1], J0.AF[1], 0.7)];
+  reach(P, 'F', [A[0] - 2 + 3 * s, A[1] - 3 + 6 * s], 0.6); P.hF = 'open'; reach(P, 'B', [A[0] + 4 - 3 * s2, A[1] + 1 + 5 * s2], 0.6); P.hB = 'open';
   P.ex = o.ex || 'focus'; P.mouth = 0.06 + 0.05 * max(0, s); return P; };
 // swat257 {at}: seated at the table at dusk, looking around; on 'at' the front hand swats up and out at the mosquito
 ACTIONS.swat257 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = max(0, sin(PI * cl((t - (o.at ?? 0.5)) / 0.35)));
@@ -74,8 +74,8 @@ export default function spec() {
   const c7 = w(4, 'slip') + 0.25, c8 = w(5, 'By') - 0.05, c9 = w(5, 'hot') - 0.05, c10 = w(6, 'He') - 0.05, c11 = w(6, 'and') - 0.05, c12 = w(7, 'In') - 0.05;
   const c13 = w(7, 'gets') - 0.05, c14 = w(7, 'arm') + 0.3, c15 = w(8, 'he') - 0.05, c16 = w(8, 'sweating') - 0.05;
   // the bite on the live front ankle (plate px), drawn on top; scr = scratch lines, bl = the tiny blood dot
-  const biteAt = (p, act, o, t0, scr, bl) => (g, tl, v, t) => { const K = X.jointAt(p, act, t - t0, o, 'KF'), A = X.jointAt(p, act, t - t0, o, 'AF'), r = p.rh || p.r, P0 = [lerp(K[0], A[0], 0.4), lerp(K[1], A[1], 0.4)], P1 = [lerp(K[0], A[0], 0.8), lerp(K[1], A[1], 0.8)];
-    B.shin(g, P0, P1, 0.85 * r, 0, SKH, t, 0, CAST.hero.pants); const Q = [lerp(P0[0], P1[0], 0.8), lerp(P0[1], P1[1], 0.8)]; B.bump(g, Q[0], Q[1], 0.24 * r, 1, SKH, t, scr(t), bl(t)); };
+  const biteAt = (p, act, o, t0, scr, bl) => (g, tl, v, t) => { const K = X.jointAt(p, act, t - t0, o, 'KF'), A = X.jointAt(p, act, t - t0, o, 'AF'), r = p.rh || p.r, P0 = [lerp(K[0], A[0], 0.8), lerp(K[1], A[1], 0.8)], P1 = [lerp(K[0], A[0], 1.02), lerp(K[1], A[1], 1.02)];
+    B.shin(g, P0, P1, 0.85 * r, 0, SKH, t, 0, CAST.hero.pants); const Q = [lerp(P0[0], P1[0], 0.62), lerp(P0[1], P1[1], 0.62)]; B.bump(g, Q[0], Q[1], 0.2 * r, 1, SKH, t, scr(t), bl(t)); };
   const biteKey = (p, act, o, t0) => (t) => { const K = X.jointAt(p, act, t - t0, o, 'KF'), A = X.jointAt(p, act, t - t0, o, 'AF'), r = p.rh || p.r; return [min(K[0], A[0]) - 0.3 * r, min(K[1], A[1]), max(K[0], A[0]) + 0.3 * r, max(K[1], A[1])]; };
   // ---------- V1 FRAME 0 (bed_teen_s, lamp-lit): on the bed edge, knee up, both hands digging at the red bite on his ankle ----------
   const BS = 'bed_teen_s', T1 = -0.4, o1 = { sp: 16 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'scratch257', { seated: 1, ...o1 }, 0.25, 1, { by: 'hip' }), act: 'scratch257', o: { seated: 1, ...o1 } }), p1 = q1.p, z1 = X.headZ(p1, 330);
@@ -119,7 +119,7 @@ export default function spec() {
   X.whip(c7, { dx: 150 });
   X.shot(BD, c7, c8, { label: '8 the tiny cut glows (still scratching, other side)', so: { night: 1 }, cam: X.KC(c7, [[c7, p8.hx + 0.9 * p8.r, p8.hy + 520 / z8, z8 * 0.97], [c8, p8.hx + 0.9 * p8.r, p8.hy + 520 / (z8 * 1.05), z8 * 1.05]]),
     people: [X.who('me', p8, [[c7 - 1, 'scratch257', q8.o]])] });
-  X.tops(c7, c8, [biteAt(p8, 'scratch257', q8.o, c7 - 1, () => 1, () => 1), (g, tl, v, t) => { const K = X.jointAt(p8, 'scratch257', t - c7 + 1, q8.o, 'KF'), A = X.jointAt(p8, 'scratch257', t - c7 + 1, q8.o, 'AF'); B.glowSpot(g, lerp(K[0], A[0], 0.72), lerp(K[1], A[1], 0.72), 0.9 * p8.r, t, 1); }]);
+  X.tops(c7, c8, [biteAt(p8, 'scratch257', q8.o, c7 - 1, () => 1, () => 1), (g, tl, v, t) => { const K = X.jointAt(p8, 'scratch257', t - c7 + 1, q8.o, 'KF'), A = X.jointAt(p8, 'scratch257', t - c7 + 1, q8.o, 'AF'); B.glowSpot(g, lerp(K[0], A[0], 0.92), lerp(K[1], A[1], 0.92), 0.8 * p8.r, t, 1); }]);
   X.key(c7, c8, 'bite', biteKey(p8, 'scratch257', q8.o, c7 - 1));
   // ---------- V9 "By morning, his lower leg is swollen up and" (bath_s, morning): on the toilet lid, pant leg rolled up, the shin puffs up on 'swollen' ----------
   const BT = 'bath_s', o9 = { at: w(5, 'swollen') - c8 }, q9 = seated(BT, 'loHip', 'hero', 'leg257', o9, -1), p9 = q9.p, z9 = X.headZ(p9, 330), tSw = w(5, 'swollen');
@@ -167,7 +167,7 @@ export default function spec() {
   X.board(B.summerBoard, c14, c15, { label: '15 board: next summer (blazing sun)', bg: '#6FC6F5', diagram: false, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 940, 1.07]], false) });
   // ---------- V16 THE GAG, HARD CUT (music stops) "he sits in the backyard in a winter coat," (yard_a, day): orange puffy jacket, hat, scarf, sweat beading ----------
   const YA = 'yard_a', q16 = seated(YA, 'tblHip', 'heroW', 'hot257', {}), p16 = q16.p, z16 = X.headZ(p16, 390);
-  const winter = (p, act, o, t0, kS) => (g, tl, v, t) => { const P = X.jointAt(p, act, t - t0, o, 'S'), H = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r; B.scarf(g, [lerp(P[0], H[0], 0.16), lerp(P[1], H[1], 0.16)], r, p.f, t);
+  const winter = (p, act, o, t0, kS) => (g, tl, v, t) => { const P = X.jointAt(p, act, t - t0, o, 'S'), H = X.jointAt(p, act, t - t0, o, 'Hd'), r = p.rh || p.r; B.scarf(g, [P[0] - 0.05 * r * p.f, P[1] + 0.12 * r], r, p.f, t);
     sweatDrops(g, H[0], H[1], r, t - t0, 4, kS(t)); glow(g, H[0], H[1] + 0.1 * r, 0.8 * r, 'rgba(255,60,50,0.9)', 0.18 * kS(t)); };
   X.shot(YA, c15, c16, { label: '16 gag: he sits in the backyard in a winter coat', cam: X.KC(c15, [[c15, p16.hx + 0.2 * p16.r, p16.hy + 1.3 * p16.r, z16 * 1.0], [c16, p16.hx + 0.2 * p16.r, p16.hy + 1.25 * p16.r, z16 * 1.05]]),
     people: [X.who('me', p16, [[c15, 'hot257', q16.o]])], fore: [layer(YA, 'patio')] });

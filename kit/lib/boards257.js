@@ -50,7 +50,7 @@ export function shin(g, K, A, r, k, sk, t = 0, hot = 0, pant = '#2A2E5A') { cons
   g.beginPath(); g.moveTo(0, -w0); g.bezierCurveTo(0.35 * L, -w1, 0.7 * L, -w1, L * 1.02, -0.8 * w0); g.lineTo(L * 1.02, 0.8 * w0); g.bezierCurveTo(0.7 * L, w1, 0.35 * L, w1, 0, w0); g.closePath(); g.fill();
   g.globalAlpha = 0.55 * k; g.fillStyle = 'rgba(235,60,70,0.7)'; g.beginPath(); g.ellipse(0.55 * L, 0, 0.36 * L, 0.8 * w1, 0, 0, 7); g.fill(); g.globalAlpha = 1;
   g.fillStyle = 'rgba(255,255,255,0.25)'; g.beginPath(); g.ellipse(0.5 * L, -0.55 * w1, 0.3 * L, 0.12 * w1, 0, 0, 7); g.fill();
-  bump(g, 0.8 * L, -0.1 * w0, 0.28 * r, 1, sk, t, 0.6, 0);
+  if (k > 0) bump(g, 0.8 * L, -0.1 * w0, 0.28 * r, 1, sk, t, 0.6, 0);
   g.fillStyle = INK; g.beginPath(); g.roundRect(-0.12 * L, -w0 - 12, 0.16 * L, 2 * w0 + 24, 8); g.fill(); g.fillStyle = pant; g.beginPath(); g.roundRect(-0.1 * L, -w0 - 8, 0.12 * L, 2 * w0 + 16, 6); g.fill();   // the rolled pant cuff
   g.restore();
   if (hot > 0) { g.save(); g.globalAlpha = hot; g.strokeStyle = 'rgba(255,90,60,0.9)'; g.lineWidth = 0.08 * r; g.lineCap = 'round'; const M = [lerp(K[0], A[0], 0.55), lerp(K[1], A[1], 0.55)];
