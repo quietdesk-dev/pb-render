@@ -35,7 +35,7 @@ export function eyePuff(g, ex, ey, k, sk, open) { if (k <= 0) return; const lid 
     g.fillStyle = lid; g.beginPath(); g.ellipse(ex, cy, rx, ry, 0, 0, 7); g.fill(); g.fillStyle = `rgba(178,92,132,${0.1 + 0.16 * k})`; g.fill();
     g.strokeStyle = crease; g.lineWidth = 0.9; g.beginPath(); g.ellipse(ex, cy, rx * 0.92, ry, 0, 0.15 * PI, 0.85 * PI); g.stroke(); return; }
   const rx = 7.4 + 3.4 * k, ry = 5.2 + 4.2 * k, cy = ey + 0.4 - 0.5 * k;
-  g.fillStyle = lid; g.beginPath(); g.ellipse(ex - 0.6, ey + 6.5, 7 + 1.5 * k, 3.4 + 2.4 * k, 0, 0, 7); g.fill();   // the cheek swells too (lower lobe)
+  g.fillStyle = lid; g.beginPath(); g.ellipse(ex + 2.5, ey + 7, 8.5 + 1.5 * k, 3.6 + 2.6 * k, 0, 0, 7); g.fill();   // the cheek swells too (lower lobe, toward the nose: the touch lands on it)
   g.beginPath(); g.ellipse(ex, cy, rx, ry, 0, 0, 7); g.fill();
   g.fillStyle = `rgba(178,92,132,${0.14 + 0.16 * k})`; g.beginPath(); g.ellipse(ex, cy + 0.5, rx * 0.96, ry * 0.94, 0, 0, 7); g.fill();   // a light swelling tint (same skin under it)
   g.fillStyle = `rgba(255,255,255,${0.2 + 0.12 * k})`; g.beginPath(); g.ellipse(ex - 2.2 * k - 1, cy - ry * 0.45, 2.6 + 1.4 * k, 1.3 + 0.6 * k, -0.3, 0, 7); g.fill();   // shine on the tight skin

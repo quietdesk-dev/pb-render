@@ -18,7 +18,7 @@ const pulse = (t, hs, d = 0.45) => { let k = 0; for (const h of hs || []) if (t 
 const NX = (yw) => (yw < 0 ? -1 : 1) * (11 * abs(yw) + 1 + abs(yw)) * 0.86;   // the nostril x in person units (real.js face line)
 // blow252 {seated, dangle, honks, until, yawF, shut, ex}: the front fist pinches a white tissue under the nose; on each honk the head + shoulders jerk down
 ACTIONS.blow252 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), hk = pulse(t, o.honks), dn = ss((t - (o.until ?? 99)) / 0.35), up = 1 - dn;
-  P.head += 0.05 * sin(t * 3.1) + 0.16 * hk; P.lean += 0.04 * sin(t * 2.6) + 0.07 * hk;
+  P.head += 0.09 * sin(t * 3.1) + 0.16 * hk; P.lean += 0.04 * sin(t * 2.6) + 0.07 * hk;
   const S = shoulderOf(P), Hd = headOf(P), yw = o.yawF ? o.yawF(t) : 0.9, R = [S[0] + 24, S[1] + 62], T = [Hd[0] + NX(yw) + 5, Hd[1] + 15 + 0.8 * sin(t * 4)];
   reach(P, 'F', [lerp(R[0], T[0], up) + 22 * sin(PI * up) * (dn > 0 ? 1 : 0), lerp(R[1], T[1], up)], lerp(1.1, 1.6, up)); P.hF = up > 0.5 ? 'fist' : 'open';
   reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2);
@@ -38,7 +38,7 @@ ACTIONS.hit252 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), at = o.at 
   P.ex = t > at ? 'pain' : 'determined'; P.mouth = t > at ? 0.5 : 0.2; if (t > at) { P.shutEye = 0; P.noBead = 1; } return P; };
 // shrug252 {at}: "just a bruise": palms-up shrug at the waist, a grin
 ACTIONS.shrug252 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), a = o.at ?? 0.25, k = ss((t - a) / 0.3) * (1 - 0.5 * ss((t - a - 0.6) / 0.3));
-  P.head += -0.1 * k + 0.06 * sin(t * 3.2); P.lean += 0.03 * sin(t * 2.6);
+  P.head += -0.1 * k + 0.09 * sin(t * 3.2); P.lean += 0.03 * sin(t * 2.6);
   const S = shoulderOf(P); reach(P, 'F', [S[0] + 30 + 22 * k, S[1] + 60 - 16 * k], 0.4 + 0.9 * k); reach(P, 'B', [S[0] + 22 + 18 * k, S[1] + 62 - 14 * k], 0.4 + 0.9 * k); P.hF = P.hB = k > 0.4 ? 'palm' : 'open';
   P.ex = k > 0.3 ? 'grin' : 'curious'; P.mouth = 0.15 + 0.15 * k; return P; };
 // sick252 {sniffs}: in bed with a cold (bed.js body), the head sways, sniffs jerk it back
@@ -46,19 +46,19 @@ ACTIONS.sick252 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: 'tired', l
   P.ex = sn > 0.3 ? 'pain' : 'tired'; P.head = 0.22 + 0.09 * sin(t * 3.3) - 0.14 * sn; P.mouth = 0.08; return P; };
 // touch252 {at, tx, ty}: seated, the front index finger rises on 'touches' to the cheek just under the puff, then flinches
 ACTIONS.touch252 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), at = o.at ?? 0.3, up = ss((t - at) / 0.3), fl = t > at + 0.35 ? 0.5 + 0.5 * sin((t - at) * 14) : 0;
-  P.head += 0.05 * sin(t * 3) - 0.04 * up; P.lean += 0.05 + 0.04 * sin(t * 2.3);
+  P.head += 0.08 * sin(t * 3) - 0.04 * up; P.lean += 0.05 + 0.04 * sin(t * 2.3);
   const S = shoulderOf(P), Hd = headOf(P), R = [S[0] + 26, S[1] + 62], T = [Hd[0] + (o.tx ?? 12), Hd[1] + (o.ty ?? 16) + 1.5 * fl];
   reach(P, 'F', [lerp(R[0], T[0], up) + 14 * sin(PI * up), lerp(R[1], T[1], up)], lerp(1.1, 1.6, up)); P.hF = up > 0.5 ? 'point' : 'open';
   reach(P, 'B', [S[0] + 20, S[1] + 64], 0.3); P.ex = t > at + 0.3 ? 'scared' : 'worried'; P.mouth = t > at + 0.3 ? 0.4 : 0.1; P.shutEye = 0; P.noBead = 1; return P; };
 // ban252: the doctor on her stool wags an index finger out in front of her shoulder ("no"); her other hand holds the tissue box low at her side, pulling it back
 ACTIONS.ban252 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1 }), up = ss((t - 0.1) / 0.3), wg = sin(t * 13) * up;
-  P.head += 0.05 * sin(t * 3) + 0.05 * wg; P.lean += 0.03 * sin(t * 2.2);
+  P.head += 0.08 * sin(t * 3) + 0.05 * wg; P.lean += 0.03 * sin(t * 2.2);
   const S = shoulderOf(P); reach(P, 'F', [S[0] + 38 + 8 * wg, S[1] - 6 * up + 40 * (1 - up)], lerp(0.8, 1.55, up)); P.hF = up > 0.5 ? 'point' : 'open';
   reach(P, 'B', [S[0] + 6 - 10 * ss((t - 0.4) / 0.4), S[1] + 64], 0.1); P.hB = 'fist';
   P.ex = 'determined'; P.mouth = 0.25 + 0.2 * max(0, sin(t * 8)); return P; };
 // sniff252 {sniffs, desk, dangle, ex}: seated with the swollen eye shut, hands on the lap (or flat on the desk), loud sniffs jerk the head back
 ACTIONS.sniff252 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: o.dangle }), sn = pulse(t, o.sniffs, 0.3);
-  P.head += 0.05 * sin(t * 3.1) - 0.15 * sn + (o.down || 0); P.lean += 0.04 * sin(t * 2.4) - 0.04 * sn + (o.desk ? 0.06 : 0);
+  P.head += 0.09 * sin(t * 3.1) - 0.15 * sn + (o.down || 0); P.lean += 0.04 * sin(t * 2.4) - 0.04 * sn + (o.desk ? 0.06 : 0);
   const S = shoulderOf(P), H = o.desk ? [40, 52] : [30, 64]; reach(P, 'F', [S[0] + H[0], S[1] + H[1] - 4 * sn], 0.3); reach(P, 'B', [S[0] + H[0] - 10, S[1] + H[1] + 2 - 4 * sn], 0.3); P.hF = P.hB = 'palm';
   P.ex = sn > 0.3 ? 'pain' : (o.ex || 'worried'); P.mouth = 0.08; P.shutEye = 0; P.noBead = 1; return P; };
 export default function spec() {
@@ -158,7 +158,7 @@ export default function spec() {
   X.whip(c12, { dx: -150 });
   X.shot(BA, c12, c13, { label: '13 he touches it: it crackles', cam: X.KC(c12, [[c12, p13.hx + 0.3 * p13.r, p13.hy + 0.85 * p13.r, z13 * 0.97], [c13, p13.hx + 0.3 * p13.r, p13.hy + 0.8 * p13.r, z13 * 1.05]]),
     people: [{ ...X.who('me', p13, [[c12, 'touch252', q13.o]], { clipBelow: p13.hy + 3.6 * p13.r }), yaw: YW }], fore: [layer(BA, 'mid')] });
-  const CK = FPT(p13, 'touch252', q13.o, c12, YW, 0, 9.5);
+  const CK = FPT(p13, 'touch252', q13.o, c12, YW, 7, 11);
   X.tops(c12, c13, [puffAt(p13, 'touch252', q13.o, c12, YW, () => 1, () => false), (g, tl, v, t) => { const C = CK(t); B.crackle(g, C[0], C[1], 0.75 * p13.r, t, ss((t - w(7, 'crackles') + 0.05) / 0.15)); }]);
   // ---------- V14 [board] "like bubble wrap." ----------
   X.whip(c13, { zoom: 0.16 });
