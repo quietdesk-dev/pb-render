@@ -100,9 +100,9 @@ export default function spec() {
       if (t > tSlam + 0.3) B.throb(g, footX(t) + 0.3 * FL, LG[1] - 0.06 * FL, 0.22 * FL, t, ss((t - tSlam - 0.3) / 0.2)); }] });
   X.key(tSlam - 0.1, c6, 'foot', (t) => { const x = footX(t ?? c6); return [x - 0.75 * FL, LG[1] - 0.6 * FL, x + 0.4 * FL, LG[1] + 0.02 * FL]; });
   // ---------- V7 "chair leg." (kitchen_b_night): dropped onto a chair at the table, a silent scream, fists clenched, head thrown back ----------
-  const KB = 'kitchen_b_night', q7 = seated(KB, 'seatHip', 'hero', 'scream254', {}, 1), p7 = q7.p, z7 = X.headZ(p7, 420);
+  const KB = 'kitchen_b_night', q7 = seated(KB, 'seatHip', 'hero', 'scream254', {}, 1), p7 = q7.p, z7 = X.headZ(p7, 450);
   X.whip(c6, { dx: 150 });
-  X.shot(KB, c6, c7, { label: '7 a silent scream at the kitchen table', cam: X.KC(c6, [[c6, p7.hx + 0.3 * p7.r, p7.hy + 1.3 * p7.r, z7 * 0.97], [c7, p7.hx + 0.3 * p7.r, p7.hy + 1.25 * p7.r, z7 * 1.05]]),
+  X.shot(KB, c6, c7, { label: '7 a silent scream at the kitchen table', cam: X.KC(c6, [[c6, p7.hx + 0.3 * p7.r, p7.hy + 0.7 * p7.r, z7 * 0.97], [c7, p7.hx + 0.3 * p7.r, p7.hy + 0.65 * p7.r, z7 * 1.05]]),
     people: [X.who('me', p7, [[c6, 'scream254', q7.o]])], fore: [layer(KB, 'mid')] });
   // ---------- V8 [board] "Inside his foot, the tiny" ----------
   X.whip(c7, { zoom: 0.16 });
