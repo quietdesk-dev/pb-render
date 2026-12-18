@@ -1,0 +1,607 @@
+{
+ "s265_001": {
+  "start": 0.0,
+  "end": 3.795,
+  "onsets": [],
+  "text": "This guy ate only noodles, and his gums bled. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.576
+   ],
+   [
+    "ate",
+    0.626,
+    0.81
+   ],
+   [
+    "only",
+    0.876,
+    1.151
+   ],
+   [
+    "noodles,",
+    1.226,
+    1.601
+   ],
+   [
+    "and",
+    1.651,
+    1.726
+   ],
+   [
+    "his",
+    1.751,
+    1.876
+   ],
+   [
+    "gums",
+    1.951,
+    2.276
+   ],
+   [
+    "bled.",
+    2.351,
+    2.69
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s265_002": {
+  "start": 3.795,
+  "end": 8.245,
+  "onsets": [],
+  "text": "For months, he eats instant noodles every meal, and no fruit or veggies.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    4.076,
+    4.201
+   ],
+   [
+    "months,",
+    4.276,
+    4.626
+   ],
+   [
+    "he",
+    4.701,
+    4.801
+   ],
+   [
+    "eats",
+    4.851,
+    5.07
+   ],
+   [
+    "instant",
+    5.151,
+    5.526
+   ],
+   [
+    "noodles",
+    5.576,
+    5.926
+   ],
+   [
+    "every",
+    5.976,
+    6.226
+   ],
+   [
+    "meal,",
+    6.276,
+    6.576
+   ],
+   [
+    "and",
+    6.626,
+    6.701
+   ],
+   [
+    "no",
+    6.751,
+    6.901
+   ],
+   [
+    "fruit",
+    7.001,
+    7.276
+   ],
+   [
+    "or",
+    7.326,
+    7.426
+   ],
+   [
+    "veggies.",
+    7.501,
+    7.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s265_003": {
+  "start": 8.245,
+  "end": 11.005,
+  "onsets": [],
+  "text": "At practice, he's wiped out, and he bruises all over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    8.326,
+    8.401
+   ],
+   [
+    "practice,",
+    8.451,
+    8.901
+   ],
+   [
+    "he's",
+    8.951,
+    9.101
+   ],
+   [
+    "wiped",
+    9.176,
+    9.426
+   ],
+   [
+    "out,",
+    9.476,
+    9.676
+   ],
+   [
+    "and",
+    9.726,
+    9.801
+   ],
+   [
+    "he",
+    9.826,
+    9.901
+   ],
+   [
+    "bruises",
+    9.951,
+    10.326
+   ],
+   [
+    "all",
+    10.376,
+    10.551
+   ],
+   [
+    "over.",
+    10.576,
+    10.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s265_004": {
+  "start": 11.005,
+  "end": 14.725,
+  "onsets": [],
+  "text": "Then tiny red dots show up around the hairs on his legs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    11.376,
+    11.551
+   ],
+   [
+    "tiny",
+    11.626,
+    11.976
+   ],
+   [
+    "red",
+    12.026,
+    12.201
+   ],
+   [
+    "dots",
+    12.251,
+    12.551
+   ],
+   [
+    "show",
+    12.626,
+    12.776
+   ],
+   [
+    "up",
+    12.801,
+    12.926
+   ],
+   [
+    "around",
+    12.951,
+    13.176
+   ],
+   [
+    "the",
+    13.201,
+    13.251
+   ],
+   [
+    "hairs",
+    13.301,
+    13.576
+   ],
+   [
+    "on",
+    13.601,
+    13.701
+   ],
+   [
+    "his",
+    13.726,
+    13.851
+   ],
+   [
+    "legs.",
+    13.901,
+    14.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s265_005": {
+  "start": 14.725,
+  "end": 17.165,
+  "onsets": [],
+  "text": "When he brushes his teeth, his gums bleed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    14.966,
+    15.066
+   ],
+   [
+    "he",
+    15.091,
+    15.166
+   ],
+   [
+    "brushes",
+    15.216,
+    15.566
+   ],
+   [
+    "his",
+    15.591,
+    15.71
+   ],
+   [
+    "teeth,",
+    15.791,
+    16.116
+   ],
+   [
+    "his",
+    16.166,
+    16.291
+   ],
+   [
+    "gums",
+    16.366,
+    16.691
+   ],
+   [
+    "bleed.",
+    16.766,
+    17.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s265_006": {
+  "start": 17.165,
+  "end": 21.485,
+  "onsets": [],
+  "text": "Without vitamin C, the glue holding his blood vessels together breaks down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Without",
+    17.516,
+    17.791
+   ],
+   [
+    "vitamin",
+    17.841,
+    18.341
+   ],
+   [
+    "C,",
+    18.441,
+    18.741
+   ],
+   [
+    "the",
+    18.816,
+    18.866
+   ],
+   [
+    "glue",
+    18.941,
+    19.166
+   ],
+   [
+    "holding",
+    19.216,
+    19.541
+   ],
+   [
+    "his",
+    19.566,
+    19.691
+   ],
+   [
+    "blood",
+    19.766,
+    19.991
+   ],
+   [
+    "vessels",
+    20.041,
+    20.366
+   ],
+   [
+    "together",
+    20.416,
+    20.741
+   ],
+   [
+    "breaks",
+    20.791,
+    21.08
+   ],
+   [
+    "down.",
+    21.141,
+    21.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s265_007": {
+  "start": 21.485,
+  "end": 25.085,
+  "onsets": [],
+  "text": "The doctor says it's scurvy, the old pirate disease.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.866,
+    21.916
+   ],
+   [
+    "doctor",
+    21.966,
+    22.291
+   ],
+   [
+    "says",
+    22.366,
+    22.566
+   ],
+   [
+    "it's",
+    22.616,
+    22.716
+   ],
+   [
+    "scurvy,",
+    22.791,
+    23.266
+   ],
+   [
+    "the",
+    23.341,
+    23.441
+   ],
+   [
+    "old",
+    23.491,
+    23.7
+   ],
+   [
+    "pirate",
+    23.791,
+    24.1
+   ],
+   [
+    "disease.",
+    24.166,
+    24.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s265_008": {
+  "start": 25.085,
+  "end": 27.755,
+  "onsets": [],
+  "text": "Vitamin C fixes him in a couple of weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Vitamin",
+    25.166,
+    25.666
+   ],
+   [
+    "C",
+    25.741,
+    25.941
+   ],
+   [
+    "fixes",
+    26.016,
+    26.341
+   ],
+   [
+    "him",
+    26.366,
+    26.541
+   ],
+   [
+    "in",
+    26.566,
+    26.616
+   ],
+   [
+    "a",
+    26.641,
+    26.666
+   ],
+   [
+    "couple",
+    26.716,
+    26.941
+   ],
+   [
+    "of",
+    26.966,
+    27.041
+   ],
+   [
+    "weeks.",
+    27.116,
+    27.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s265_009": {
+  "start": 27.755,
+  "end": 31.1,
+  "onsets": [],
+  "text": "Now when he walks into class, everyone yells, 'Ahoy, Captain!'",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    27.941,
+    28.166
+   ],
+   [
+    "when",
+    28.216,
+    28.291
+   ],
+   [
+    "he",
+    28.316,
+    28.391
+   ],
+   [
+    "walks",
+    28.441,
+    28.666
+   ],
+   [
+    "into",
+    28.691,
+    28.83
+   ],
+   [
+    "class,",
+    28.891,
+    29.241
+   ],
+   [
+    "everyone",
+    29.316,
+    29.716
+   ],
+   [
+    "yells,",
+    29.766,
+    30.091
+   ],
+   [
+    "'Ahoy,",
+    30.166,
+    30.516
+   ],
+   [
+    "Captain!'",
+    30.591,
+    30.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

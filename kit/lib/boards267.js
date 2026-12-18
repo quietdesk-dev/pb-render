@@ -34,7 +34,7 @@ export function tub(g, t = 0) { g.lineJoin = 'round'; g.fillStyle = '#FFF4EA'; g
   g.fillStyle = 'rgba(200,240,255,0.9)'; for (let i = 0; i < 3; i++) { const q = fr(t * 0.6 + i / 3); g.beginPath(); g.ellipse(-4 + 4 * i, -3 + 8 * q, 0.45, 0.7, 0, 0, 7); g.fill(); } }
 // a small glass jar (10 units tall), kind 'nail' (a purple fingernail) | 'teeth' (baby teeth), a paper label (fitText) on the front
 export function jar(g, kind, lab) { g.lineJoin = 'round'; g.fillStyle = 'rgba(200,235,255,0.55)'; rr(g, -4, -4, 8, 9.5, 1.6); g.fill(); g.lineWidth = 0.4; g.strokeStyle = INK; g.stroke();
-  if (kind === 'teeth') { for (let i = 0; i < 6; i++) { const x = -2.6 + (i % 3) * 2.6, y = 3.2 - Math.floor(i / 3) * 1.6; g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(x - 0.8, y - 0.6); g.quadraticCurveTo(x, y - 1.3, x + 0.8, y - 0.6); g.lineTo(x + 0.6, y + 0.6); g.lineTo(x, y + 0.2); g.lineTo(x - 0.6, y + 0.6); g.closePath(); g.fill(); g.lineWidth = 0.22; g.stroke(); } }
+  if (kind === 'teeth') { for (let i = 0; i < 6; i++) { const x = -2.6 + (i % 3) * 2.6, y = 4.1 - Math.floor(i / 3) * 1.5; g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(x - 0.8, y - 0.6); g.quadraticCurveTo(x, y - 1.3, x + 0.8, y - 0.6); g.lineTo(x + 0.6, y + 0.6); g.lineTo(x, y + 0.2); g.lineTo(x - 0.6, y + 0.6); g.closePath(); g.fill(); g.lineWidth = 0.22; g.stroke(); } }
   else { g.fillStyle = PURPLE; g.beginPath(); g.moveTo(-2, 3.6); g.quadraticCurveTo(0, 1.4, 2, 3.6); g.quadraticCurveTo(0, 2.6, -2, 3.6); g.fill(); g.fillStyle = '#7A4A9A'; g.beginPath(); g.ellipse(0, 2.9, 1.6, 0.55, 0, PI, 0); g.fill(); g.lineWidth = 0.22; g.stroke();
     g.fillStyle = '#FF5A8A'; g.beginPath(); g.arc(-0.5, -4.6, 0.7, 0, 7); g.arc(0.5, -4.6, 0.7, 0, 7); g.fill(); }   // a little pink bow on the lid
   g.fillStyle = 'rgba(255,255,255,0.6)'; g.fillRect(-3.2, -3, 0.8, 6.5);
@@ -81,8 +81,10 @@ export function erSign(g, x, y, s, t) { g.save(); g.translate(x, y); g.scale(s, 
 // a wall shelf (plate px, centre x, top y, width w) on two brackets, with the teeth jar (left) and the nail jar (right, pops in at k); s = jar scale
 export function shelfJars(g, x, y, w, s, k, t) { g.save(); g.fillStyle = '#B8834A'; rr(g, x - w / 2, y, w, 0.06 * w, 0.01 * w); g.fill(); g.lineWidth = 0.008 * w; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#8A5A2A'; for (const d of [-0.32, 0.32]) { g.beginPath(); g.moveTo(x + d * w - 0.02 * w, y + 0.06 * w); g.lineTo(x + d * w + 0.02 * w, y + 0.06 * w); g.lineTo(x + d * w + 0.02 * w, y + 0.2 * w); g.closePath(); g.fill(); g.stroke(); }
-  g.translate(x - 0.2 * w, y - 5.5 * s); g.save(); g.scale(s, s); jar(g, 'teeth', 'BABY TEETH'); g.restore();
-  const dy = -(1 - ss(k)) * 9 * s; g.translate(0.4 * w, dy); g.scale(s, s); jar(g, 'nail', 'NAIL'); g.restore();
+  for (const [dx, kind, lab] of [[-0.2, 'teeth', 'BABY TEETH'], [0.2, 'nail', 'NAIL']]) { const jx = x + dx * w, jy = y - 5.5 * s; g.save(); g.translate(jx, jy); g.scale(s, s); jar(g, kind); g.restore();
+    g.fillStyle = '#FFF8E6'; g.beginPath(); g.roundRect(jx - 3.8 * s, jy - 2.9 * s, 7.6 * s, 3.2 * s, 0.4 * s); g.fill(); g.lineWidth = 0.25 * s; g.strokeStyle = INK; g.stroke();
+    fitText(g, lab, jx, jy - 1.25 * s, 7.0 * s, 2.6 * s, { col: INK, font: '900 {px}px Impact, "Arial Black", sans-serif' }); }
+  g.restore();
   if (k > 0.6) { g.save(); glow(g, x + 0.2 * w, y - 6 * s, 9 * s, 'rgba(255,240,150,0.9)', 0.3 * ss((k - 0.6) / 0.4)); g.restore(); } }
 // the close insert: his forearm comes in from the bottom-left edge and lies on a blue paper tray, index finger out; purple nail; a split opens under its tip at o.split
 export function trayHand(g, cx, cy, S, u, o = {}) { const sk = o.skin || SKIN, sp = ss((u - (o.split ?? 99)) / 0.35); g.save(); g.translate(cx, cy); g.scale(S, S); g.lineJoin = 'round'; g.lineCap = 'round';
