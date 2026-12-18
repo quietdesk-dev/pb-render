@@ -132,8 +132,8 @@ export default function spec() {
   // ---------- V14 "and turns his head side to side." (clinic_c two-shot): the doctor guides him (open hand), his head turns left, right on 'turns' (no contact: the stool is out of arm's reach, gate 3 FLOP) ----------
   const CC = 'clinic_c', P14 = { backAt: -9, back: 0.22, turnAt: tTurns - c13 - 0.05 }, q14p = seated(CC, 'patHip', 'hero', 'pat255', P14, 1), q14d = seated(CC, 'docHip', 'doc', 'doc255', { gest: 1, ex: 'happy' }, -1), pa = q14p.p, pd = q14d.p;
   const sd = pd.hx > pa.hx ? 1 : -1;
-  const z14 = X.headZ(pa, 265), cx14 = (pa.hx - pa.r + pd.hx + 1.6 * pd.r) / 2, cy14 = (pa.hy + pd.hy) / 2 + 1.0 * pa.r;
-  X.shot(CC, c13, c14, { label: '14 the doctor turns his head side to side', cam: X.KC(c13, [[c13, cx14, cy14, z14 * 0.97], [c14, cx14, cy14 - 10, z14 * 1.01]]),
+  const L14 = pa.hx - 1.6 * pa.r, R14 = pd.hx + 1.7 * pd.r, z14 = Math.min(X.headZ(pa, 265), 960 / (R14 - L14) / 1.02), cx14 = (L14 + R14) / 2, cy14 = (pa.hy + pd.hy) / 2 + 1.0 * pa.r;
+  X.shot(CC, c13, c14, { label: '14 the doctor turns his head side to side', cam: X.KC(c13, [[c13, cx14, cy14, z14 * 0.97], [c14, cx14, cy14 - 10, z14 * 1.0]]),
     people: [X.who('doc', pd, [[c13, 'doc255', q14d.o]]), { ...X.who('me', pa, [[c13, 'pat255', q14p.o]]), yawAt: (tl) => (tl > P14.turnAt ? 0.75 * sin((tl - P14.turnAt) * 3.4) : 0.15) }] });
   // ---------- V15 [board] "The crystals roll back into place," ----------
   X.whip(c14, { zoom: 0.16 });
