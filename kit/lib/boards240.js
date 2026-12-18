@@ -23,9 +23,9 @@ export function redTissue(g, x, y, s, k, rot = 0) { g.save(); g.translate(x, y);
   if (k > 0) { g.fillStyle = 'rgba(232,50,60,0.85)'; g.beginPath(); for (let i = 0; i < 8; i++) { const a = i / 8 * PI * 2, r = (6 + 12 * k) * (1 + 0.18 * sin(i * 3.1)); g.lineTo(3 + cos(a) * r, 2 + sin(a) * r * 0.8); } g.closePath(); g.fill(); }
   g.restore(); }
 // a white gauze plug sticking out of a nostril at (x, y) toward side d, scale s
-export function gauzePlug(g, x, y, d, s) { g.save(); g.translate(x, y); g.scale(d * s, s); g.fillStyle = '#FFFFFF'; g.strokeStyle = 'rgba(60,60,90,0.8)'; g.lineWidth = 1.6;
-  rr(g, -3, -2, 13, 9, 4); g.fill(); g.stroke(); g.strokeStyle = 'rgba(150,150,180,0.7)'; g.lineWidth = 1; for (const xx of [1, 5]) { g.beginPath(); g.moveTo(xx, -1); g.lineTo(xx, 6); g.stroke(); }
-  g.fillStyle = 'rgba(232,50,60,0.5)'; g.beginPath(); g.arc(-1, 3, 2.2, 0, 7); g.fill(); g.restore(); }
+export function gauzePlug(g, x, y, d, s) { g.save(); g.translate(x, y); g.scale(d * s, s); g.fillStyle = '#FFFFFF'; g.strokeStyle = 'rgba(120,120,150,0.8)'; g.lineWidth = 1.2;   // run 3: a soft cotton plug + a short tail (no lines: run 2 read as teeth / a snout)
+  g.beginPath(); g.ellipse(2, 0, 5.5, 4, 0.2, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.moveTo(3, 3); g.quadraticCurveTo(6, 8, 4, 12); g.lineTo(1, 11.5); g.quadraticCurveTo(2.5, 7, 0, 3.5); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = 'rgba(232,50,60,0.35)'; g.beginPath(); g.arc(0, 0.5, 1.8, 0, 7); g.fill(); g.restore(); }
 // a math worksheet lying on a desk top: centre x, desk-top y, width W (px); n red drops landed (0..n)
 export function worksheet(g, x, y, W, nDrops, t) { const H = W * 0.36; g.save(); g.translate(x, y);
   g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.moveTo(-W / 2 + 0.08 * W, -H); g.lineTo(W / 2 - 0.02 * W, -H); g.lineTo(W / 2, 0); g.lineTo(-W / 2, 0); g.closePath(); g.fill(); g.stroke();

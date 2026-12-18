@@ -5,7 +5,7 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carSeat, 
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf, holdAt } from './people.js';
 import * as B from '../lib/boards245.js';
-const ANG = ['bed_teen_s', 'clinic_a', 'bath_m_night', 'bed_teen_a', 'bed_teen_b', 'bed_teen_b_dark', 'bath_m', 'kitchen2_b', 'kitchen2_i', 'clinic_w', 'clinic_b', 'kitchen2_i_night'];
+const ANG = ['bed_teen_s', 'clinic_a', 'bed_teen_a', 'bath_m_night', 'bed_teen_b', 'bed_teen_b_dark', 'bath_m', 'kitchen2_b', 'kitchen2_i', 'clinic_w', 'clinic_b', 'kitchen2_i_night'];
 const X = await S0('s245-pill-without-water', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.guyE, beard: null, kind: 'tee', top: '#F2B233', pants: '#2A2E5A' };
@@ -14,16 +14,16 @@ CAST.doc = { ...REAL_CAST.docA };
 const bump = (t, a, d) => max(0, sin(cl((t - a) / d) * PI));
 // ---- acts (hands from the shoulder; a hand at the mouth or throat, never over the eyes) ----
 // pill245 {at, seated, dangle}: the front hand (a pill in it) rises to his mouth, tosses it in at `at` (the head tips back), then a hard dry gulp, worried
-ACTIONS.pill245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), at = o.at ?? 0.5, up = ss((t - at + 0.5) / 0.4) * (1 - ss((t - at - 0.2) / 0.35)), arc = sin(PI * up);
-  const S = shoulderOf(P), back = bump(t, at - 0.05, 0.45), gulp = bump(t, at + 0.45, 0.4); P.head += -0.3 * back + 0.12 * gulp; P.lean += -0.04 * back + 0.04 * gulp;
-  const Hd = headOf(P), R = [S[0] + 24, S[1] + 62]; reach(P, 'F', [lerp(R[0], Hd[0] + 16, up) + 22 * arc, lerp(R[1], Hd[1] + 17, up)], lerp(1.1, 1.6, up)); P.hF = up > 0.5 ? 'fist' : 'open';
+ACTIONS.pill245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), at = o.at ?? 0.5, rs = o.rise ?? 0.5, up = ss((t - at + rs) / (rs - 0.1)) * (1 - ss((t - at - 0.2) / 0.35)), arc = sin(PI * up);
+  const S = shoulderOf(P), Hd = headOf(P), back = bump(t, at - 0.05, 0.45), gulp = bump(t, at + 0.45, 0.4); P.head += -0.2 * back + 0.12 * gulp; P.lean += -0.03 * back + 0.04 * gulp;
+  const R = [S[0] + 24, S[1] + 62]; reach(P, 'F', [lerp(R[0], Hd[0] + 15, up) + 22 * arc, lerp(R[1], Hd[1] + 16, up)], lerp(1.1, 1.6, up)); P.hF = up > 0.5 ? 'fist' : 'open';
   reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2); P.mouth = up > 0.6 && t < at + 0.1 ? 0.55 : 0.05; P.ex = t > at + 0.4 ? 'worried' : 'calm'; return P; };
 // throat245 {at, ex, gulpAt}: the front hand goes to the front of his throat (the sipHurt target: an open elbow), a wince + a small tremble; a painful gulp at gulpAt
-ACTIONS.throat245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), S = shoulderOf(P), k = o.at == null ? 1 : ss((t - o.at) / 0.3), g = o.gulpAt == null ? 0 : bump(t, o.gulpAt, 0.45);
-  reach(P, 'F', [lerp(S[0] + 24, S[0] + 32, k), lerp(S[1] + 62, S[1] + 4, k) + 1.5 * sin(t * 23) * k], 1.0); P.hF = 'palm'; reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2);
+ACTIONS.throat245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), S = shoulderOf(P), Hd = headOf(P), k = o.at == null ? 1 : ss((t - o.at) / 0.3), g = o.gulpAt == null ? 0 : bump(t, o.gulpAt, 0.45);
+  reach(P, 'F', [lerp(S[0] + 16, Hd[0] + 22, k), lerp(S[1] + 60, Hd[1] + 40, k) + 1.5 * sin(t * 23) * k], 1.1);   // the neckGrab target (v3acts.js) P.hF = 'palm'; reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2);
   P.head += 0.08 * k + 0.12 * g + 0.02 * sin(t * 19) * k; P.lean += 0.04 * k; P.ex = k > 0.4 ? (o.ex || 'pain') : 'tired'; P.mouth = 0.15 + 0.3 * g; return P; };
 // bottle245 {shakeAt}: at the mirror he holds the pill bottle at his chest and shakes one pill out (the bottle is drawn by the spec at the hand)
-ACTIONS.bottle245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), sh = bump(t, o.shakeAt ?? 0.5, 0.7);
+ACTIONS.bottle245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated }), S = shoulderOf(P), sh = bump(t, o.shakeAt ?? 0.5, 0.7);
   reach(P, 'F', [S[0] + 36 + 3 * sh * sin(t * 40), S[1] + 32 + 4 * sh * sin(t * 33)], 1.3); P.hF = 'fist'; reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2);
   P.head += 0.18 + 0.03 * sin(t * 2); P.ex = 'tired'; P.mouth = 0.05; return P; };
 // spoon245 {at}: at the table the spoon of cereal comes up ... stops short of his mouth (a wince), and goes back down
@@ -37,6 +37,7 @@ ACTIONS.push245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
 // gulp245: the drink act with the full glass (held like the cup: the same angles)
 ACTIONS.gulp245 = (t, o = {}) => { const P = ACTIONS.drink(t, { prop: 'cup' }); if (P.hold.F) P.hold.F.name = 'glass245'; for (const q of [...P.grips, ...P.targets]) if (q.name === 'cup') q.name = 'glass245'; P.ex = t > 2.0 ? 'tired' : P.ex; return P; };
 // stern245: mom, hands on her hips, watching, a slow small nod
+ACTIONS.worry245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'worried' }); P.head += 0.08 * sin(t * 2.4) + 0.05; P.lean += 0.03 * sin(t * 1.7); P.mouth = 0.15; return P; };
 ACTIONS.stern245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 22, S[1] + 50], 0.9); reach(P, 'B', [S[0] + 14, S[1] + 52], 0.9); P.hF = P.hB = 'fist';
   P.head += 0.06 * sin(t * 3.2); P.ex = 'determined'; P.mouth = 0; return P; };
 // show245 {at}: the doctor on her stool raises a pointing hand at the screen ("right there")
@@ -54,7 +55,7 @@ export default function spec() {
   const c8 = w(5, 'In') - 0.05, c9 = w(5, 'like') - 0.05, c10 = w(6, 'At') - 0.05, c11 = w(6, 'single') - 0.05, c12 = w(7, 'A') - 0.05, c13 = w(7, 'finds') - 0.05, c14 = w(7, 'the') - 0.05;
   const tGag = w(8, 'Now') - 0.05, c16 = w(8, 'every') - 0.05, c17 = w(8, 'like') - 0.05;
   // ---------- V1 FRAME 0: on the bed edge (bed_teen_s, lamp lit) the hand is already rising with the pill; he tosses it in, gulps it dry ----------
-  const BS = 'bed_teen_s', o1 = { at: w(1, 'pill') - 0.05 + 0.3, seated: 1 }, T1 = -0.3, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'pill245', o1, 0.25, 1, { by: 'hip' }), act: 'pill245', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 390);
+  const BS = 'bed_teen_s', T1 = -0.9, o1 = { at: w(1, 'pill') + 0.25 - T1, rise: 1.4, seated: 1 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'pill245', o1, 0.25, 1, { by: 'hip' }), act: 'pill245', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 390);
   X.shot(BS, 0, c1, { label: '1 he swallows a pill dry (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.9 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.96], [c1, p1.hx + 0.9 * p1.r, p1.hy + 1.45 * p1.r, z1 * 1.05]]),
     people: [{ ...X.who('me', p1, [[T1, 'pill245', o1]]), yaw: 0.6 }], fore: [pillAt(p1, 'pill245', o1, T1)] });
   // ---------- V2 "burned his throat" flash-forward: the exam table (clinic_a), the hand at his throat, a red glow under it ----------
@@ -62,17 +63,18 @@ export default function spec() {
   X.whip(c1, { dx: 150 });
   X.shot(KA, c1, c2, { label: '2 burned his throat (flash-forward)', cam: X.KC(c1, [[c1, p2.hx - 0.4 * p2.r, p2.hy + 1.9 * p2.r, z2 * 0.97], [c2, p2.hx - 0.4 * p2.r, p2.hy + 1.85 * p2.r, z2 * 1.05]]),
     people: [{ ...X.who('me', p2, [[c1, 'throat245', o2]]), yaw: 0.4 }], fore: [neckGlow(p2, 'throat245', o2, c1, (t) => ss((t - c1 - 0.2) / 0.4))] });
-  // ---------- V3 "Right before bed, he": the bathroom mirror at night (bath_m_night), he shakes a pill out of the bottle ----------
-  const BN = 'bath_m_night', o3 = { shakeAt: w(2, 'bed') - c2 }, p3 = standOn(X, BN, 'mir', 'hero', 'bottle245', o3, 1), z3 = X.headZ(p3, 430);
+  // ---------- V3 "Right before bed, he": on the bed edge (bed_teen_a, lamp lit) he shakes one pill out of the bottle ----------
+  const BT = 'bed_teen_a', o3 = { shakeAt: w(2, 'bed') - c2, seated: 1 }, q3 = seated(BT, X.proj(BT, [-0.3, 0.54, -1.08]), 'hero', 'bottle245', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 400);
+  const btl = (t) => X.jointAt(p3, 'bottle245', t - c2, o3, 'CF');
   X.whip(c2, { dx: -150 });
-  X.shot(BN, c2, c3, { label: '3 right before bed: the pill bottle', cam: X.KC(c2, [[c2, p3.hx, p3.hy + (960 - 860) / z3, z3 * 0.97], [c3, p3.hx, p3.hy + (960 - 860) / (z3 * 1.05), z3 * 1.05]]),
-    people: [{ ...X.who('me', p3, [[c2, 'bottle245', o3]]), yaw: 0.5 }], fore: [layer(BN, 'vanity'), (g, tl, v, t) => { const h = X.jointAt(p3, 'bottle245', t - c2, o3, 'CF'); B.bottle(g, h[0], h[1] + 0.25 * p3.r, p3.r / 55, 0.1 * sin(t * 30) * bump(t - c2, o3.shakeAt, 0.7)); }] });
-  X.key(c2, c3, 'bottle', (t) => { const h = X.jointAt(p3, 'bottle245', t - c2, o3, 'CF'); return [h[0] - 0.35 * p3.r, h[1] - 0.8 * p3.r, h[0] + 0.35 * p3.r, h[1] + 0.3 * p3.r]; });
-  // ---------- V4 "swallows his acne pill dry": the bed edge (bed_teen_a), no glass on the nightstand; the pill goes in dry, a hard gulp ----------
-  const BT = 'bed_teen_a', T4 = c3 - 0.4, o4 = { at: w(2, 'pill') + 0.05 - T4, seated: 1 }, q4 = seated(BT, X.proj(BT, [-0.3, 0.54, -1.08]), 'hero', 'pill245', o4, 1), p4 = q4.p, z4 = X.headZ(p4, 400);
+  X.shot(BT, c2, c3, { label: '3 right before bed: the pill bottle', cam: X.KC(c2, [[c2, p3.hx + 0.5 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.96], [c3, p3.hx + 0.45 * p3.r, p3.hy + 1.25 * p3.r, z3 * 1.05]]),
+    people: [{ ...X.who('me', p3, [[c2, 'bottle245', o3]]), yaw: 0.5 }], fore: [layer(BT, 'mid'), (g, tl, v, t) => { const h = btl(t); B.bottle(g, h[0], h[1] + 0.25 * p3.r, p3.r / 55, 0.1 * sin(t * 30) * bump(t - c2, o3.shakeAt, 0.7)); }] });
+  X.key(c2, c3, 'bottle', (t) => { const h = btl(t); return [h[0] - 0.35 * p3.r, h[1] - 0.8 * p3.r, h[0] + 0.35 * p3.r, h[1] + 0.3 * p3.r]; });
+  // ---------- V4 "swallows his acne pill dry": at the bathroom sink at night (bath_m_night), water right there, and he swallows it dry ----------
+  const BN = 'bath_m_night', T4 = c3 - 0.4, o4 = { at: w(2, 'pill') + 0.05 - T4 }, p4 = standOn(X, BN, 'mir', 'hero', 'pill245', o4, 1), z4 = X.headZ(p4, 430);
   X.whip(c3, { dx: 150 });
-  X.shot(BT, c3, c4, { label: '4 he swallows his pill dry (no glass)', cam: X.KC(c3, [[c3, p4.hx + 0.5 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.96], [c4, p4.hx + 0.45 * p4.r, p4.hy + 1.25 * p4.r, z4 * 1.05]]),
-    people: [{ ...X.who('me', p4, [[T4, 'pill245', o4]]), yaw: 0.6 }], fore: [layer(BT, 'mid'), pillAt(p4, 'pill245', o4, T4)] });
+  X.shot(BN, c3, c4, { label: '4 he swallows his pill dry (at the sink)', cam: X.KC(c3, [[c3, p4.hx, p4.hy + (960 - 860) / z4, z4 * 0.97], [c4, p4.hx, p4.hy + (960 - 860) / (z4 * 1.05), z4 * 1.05]]),
+    people: [{ ...X.who('me', p4, [[T4, 'pill245', o4]]), yaw: 0.6 }], fore: [layer(BN, 'vanity'), pillAt(p4, 'pill245', o4, T4)] });
   // ---------- V5 "and lies down.": in bed (bed_teen_b, lamp lit), he settles onto the pillow, eyes close ----------
   const BL = 'bed_teen_b', o5 = { ex: 'tired' }, p5 = X.place(BL, 'lieHead', 'hero', 'bedHead', o5, 0.25, 1), z5 = X.headZ(p5, 420);
   X.whip(c4, { dx: -150 });
@@ -103,12 +105,11 @@ export default function spec() {
   X.shot(KB, c10, c11, { label: "11 at breakfast he can't take a bite", cam: X.KC(c10, [[c10, p11.hx + 0.4 * p11.r, p11.hy + 1.5 * p11.r, z11 * 0.97], [c11, p11.hx + 0.4 * p11.r, p11.hy + 1.45 * p11.r, z11 * 1.05]]),
     people: [{ ...X.who('me', p11, [[c10, 'spoon245', o11]]), yaw: 0.5 }], fore: [layer(KB, 'mid'), (g) => B.bowl(g, PB[0], PB[1] + 6, sB * 1.4, 0.9)] });
   X.key(c10, c11, 'bowl', () => [PB[0] - 50 * sB, PB[1] - 40 * sB, PB[0] + 50 * sB, PB[1] + 6]);
-  // ---------- V12 "single bite of cereal.": behind the kitchen island (kitchen2_i), he pushes the full bowl away ----------
-  const KI = 'kitchen2_i', o12 = { at: w(6, 'bite') - c11 }, p12 = X.place(KI, [-1.5, 1.45, -1.62], 'hero', 'push245', o12, 0.25, 1), z12 = X.headZ(p12, 400), clipI = pt(KI, 'islandBack')[1] - 4, IT = pt(KI, 'islandTop')[1];
-  const bowlX = (t) => X.jointAt(p12, 'push245', t - c11, o12, 'CF')[0];
+  // ---------- V12 "single bite of cereal.": mom at the kitchen island watches him, worried (another subject; she arrives by a cut) ----------
+  const KI = 'kitchen2_i', p12 = X.place(KI, [-1.5, 1.45, -1.62], 'mom', 'worry245', {}, 0.25, 1), z12 = X.headZ(p12, 400), clipI = pt(KI, 'islandBack')[1] - 4;
   X.whip(c11, { dx: -150 });
-  X.shot(KI, c11, c12, { label: '12 he pushes the cereal away', cam: X.KC(c11, [[c11, p12.hx - 0.2 * p12.r, p12.hy + 1.5 * p12.r, z12 * 0.97], [c12, p12.hx - 0.1 * p12.r, p12.hy + 1.45 * p12.r, z12 * 1.05]]),
-    people: [{ ...X.who('me', p12, [[c11, 'push245', o12]], { clipBelow: clipI }), yaw: 0.5 }], fore: [layer(KI, 'island'), (g, tl, v, t) => B.bowl(g, max(bowlX(c11 + o12.at - 0.05), bowlX(t)) + 0.3 * p12.r, IT + 4, p12.r / 50, 0.9)] });
+  X.shot(KI, c11, c12, { label: '12 mom watches him, worried', cam: X.KC(c11, [[c11, p12.hx - 0.2 * p12.r, p12.hy + 1.5 * p12.r, z12 * 0.97], [c12, p12.hx - 0.1 * p12.r, p12.hy + 1.45 * p12.r, z12 * 1.05]]),
+    people: [{ ...X.who('mom', p12, [[c11, 'worry245', {}]], { clipBelow: clipI }), yaw: 0.3 }], fore: [layer(KI, 'island')] });
   // ---------- V13 "A doctor's camera": the exam room wide (clinic_w): him on the table, the doctor on her stool, the scope picture on the lightbox ----------
   const KW = 'clinic_w', q13 = seated(KW, 'patHip', 'hero', 'throat245', { dangle: 1 }, 1), q13d = seated(KW, 'docHip', 'doc', 'show245', { dangle: 1, at: 0.3 }, -1);
   const pW = q13.p, pWd = q13d.p, x0 = pt(KW, 'roll')[0] - 40, x1 = pWd.hx + 1.3 * pWd.r, zW = 1040 / (x1 - x0), cyW = (pW.hy + pWd.hy) / 2 + 140 / zW;
