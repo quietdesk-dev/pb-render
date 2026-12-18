@@ -23,12 +23,12 @@ const tilt = (P, th) => { const pv = [-15, 0], dx = P.rx - pv[0], dy = P.ry - pv
   P.back.push((g) => { g.save(); g.translate(pv[0], pv[1]); g.rotate(th); g.translate(-pv[0], -pv[1]); B.chair272(g, SEAT_U + 2); g.restore(); }); };
 // tip272 {slip, ty}: seated, rocked back on two chair legs, a grin, the front hand on the desk edge; at o.slip the chair goes: arms flail forward, shocked
 ACTIONS.tip272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), sl = o.slip ?? 9, k = ss((t - sl) / 0.3), w = sin(t * 5);
-  tilt(P, -0.34 - 0.06 * w * (1 - k) - 0.42 * k); const S = shoulderOf(P), f = sin(t * 17) * k;
+  tilt(P, -0.5 - 0.08 * w * (1 - k) - 0.45 * k); const S = shoulderOf(P), f = sin(t * 17) * k;
   reach(P, 'F', [S[0] + lerp(40, 46, k), S[1] + lerp(14 + 4 * w, -18 + 6 * f, k)], lerp(0.2, -0.6, k)); P.hF = 'open';
   reach(P, 'B', [S[0] + lerp(22, 38, k), S[1] + lerp(24 - 4 * w, -10 - 6 * f, k)], lerp(0.2, -0.5, k)); P.hB = 'open';
   P.head += 0.12 * (1 - k) + 0.22 * k; P.ex = k > 0.3 ? 'shocked' : 'happy'; P.mouth = k > 0.3 ? 0.55 : 0.25; P.mouthO = k > 0.3 ? 1 : 0; return P; };
 // rock272 {ty}: seated at his desk, rocking back on two legs, the front hand on the desk edge, the back hand low on the seat, a cocky grin
-ACTIONS.rock272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), r = 0.5 + 0.5 * sin(t * 4.2); tilt(P, -0.12 - 0.3 * r); const S = shoulderOf(P);
+ACTIONS.rock272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), r = 0.5 + 0.5 * sin(t * 4.2); tilt(P, -0.18 - 0.36 * r); const S = shoulderOf(P);
   reach(P, 'F', [S[0] + 42, S[1] + 30 - 10 * r], 0.3); P.hF = 'open'; reach(P, 'B', [S[0] + 26, S[1] + 40 - 8 * r], 0.3); P.hB = 'open';
   P.head += 0.1 - 0.08 * r; P.ex = 'happy'; P.mouth = 0.25; return P; };
 // ice272: standing (flash-forward), the back hand holds the ice pack on the BACK of his head, dazed sway, the front hand low
@@ -104,7 +104,7 @@ export default function spec() {
   X.shot(CL, c2, c3, { label: "3 here's what happened (the teacher gasps)", cam: X.KC(c2, [[c2, pT.hx - 0.3 * pT.r, pT.hy + 1.1 * pT.r, zT * 0.97], [c3, pT.hx - 0.3 * pT.r, pT.hy + 1.05 * pT.r, zT * 1.04]]),
     people: [{ ...X.who('teach', pT, [[c2, 'gasp272', {}]], { clipBelow: pt(CL, 'deskTop')[1] + 30 }), yaw: 0.4 }], fore: [layer(CL, 'mid')] });
   // ---------- V4 "In class, he leans back on two chair legs." (class_b wider, profile): he rocks on two legs, cocky ----------
-  const o4 = {}, p4 = X.place(CB, H1, 'hero', 'rock272', o4, 0.25, 1), z4 = X.headZ(p4, 300); sit(CB, { p: p4, act: 'rock272', o: o4 });
+  const o4 = {}, p4 = X.place(CB, H1, 'hero', 'rock272', o4, 0.25, 1), z4 = X.headZ(p4, 340); sit(CB, { p: p4, act: 'rock272', o: o4 });
   X.whip(c3, { dx: 150 });
   X.shot(CB, c3, c4, { label: '4 in class he leans back on two chair legs (wider, rocking)', cam: X.KC(c3, [[c3, p4.hx - 0.5 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97], [c4, p4.hx - 0.5 * p4.r, p4.hy + 1.85 * p4.r, z4 * 1.05]]),
     people: [{ ...X.who('me', p4, [[c3, 'rock272', o4]]), yaw: 0.8 }], fore: [layer(CB, 'mid')] });
