@@ -38,8 +38,8 @@ ACTIONS.sneezeStand221 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: '
   P.ex = t < at ? 'pain' : t < at + 0.6 ? 'asleep' : 'shocked'; P.mouth = 0.4 * ah + 0.85 * hit; return P; };
 // the paramedic: the front hand holds the penlight up toward his eyes (o.eye = his eye in her rig coords); o.hitAt = his sneeze hits her: she recoils, eyes shut, hand drops
 ACTIONS.medic221 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'focus' }), S = shoulderOf(P), E = o.eye || [S[0] + 70, S[1] - 40], up = ss((t - (o.at ?? 0.1)) / 0.35), hk = o.hitAt != null ? ss((t - o.hitAt) / 0.15) : 0;
-  const T = [lerp(S[0] + 22, E[0] - 1.25 * R, up * (1 - hk)), lerp(S[1] + 60, E[1] + 0.7 * R, up * (1 - hk))]; reach(P, 'F', T, 0.2); P.hF = 'grip'; reach(P, 'B', [S[0] + 12, S[1] + 58], 0.2);
-  P.lean += -0.12 * hk + 0.02 * sin(t * 2.2); P.head += -0.1 * hk + 0.03 * sin(t * 3); P.ex = hk > 0.3 ? 'asleep' : 'focus'; P.mouth = hk > 0.3 ? 0.35 : 0.05; return P; };
+  const M = [lerp(S[0], E[0], 0.5), lerp(S[1], E[1], 0.5) + 0.2 * R], T = [lerp(S[0] + 22, M[0], up * (1 - hk)), lerp(S[1] + 60, M[1], up * (1 - hk))]; reach(P, 'F', T, 0.2); P.hF = 'grip'; reach(P, 'B', [S[0] + 12, S[1] + 58], 0.2);
+  P.lean += -0.06 * hk + 0.02 * sin(t * 2.2); P.head += -0.08 * hk + 0.03 * sin(t * 3); P.ex = hk > 0.3 ? 'asleep' : 'focus'; P.mouth = hk > 0.3 ? 0.35 : 0.05; return P; };
 // the farmer at her stand: looks up at the glare, then ducks (hands up at her sides, never over the face)
 ACTIONS.farm221 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'curious' }), S = shoulderOf(P), see = ss((t - (o.see ?? 0.4)) / 0.25), dk = ss((t - (o.duck ?? 1.4)) / 0.35);
   reach(P, 'F', [S[0] + lerp(22, 34, see), S[1] + lerp(60, 20, see)], 0.2); reach(P, 'B', [S[0] + lerp(14, 28, see), S[1] + lerp(60, 24, see)], 0.2); P.hF = P.hB = see > 0.5 ? 'open' : 'palm';
@@ -155,19 +155,19 @@ export default function spec() {
     g.save(); g.translate(c[0], c[1]); g.rotate(a); g.fillStyle = '#C8CCD8'; g.strokeStyle = INK; g.lineWidth = 0.04 * r; g.beginPath(); g.roundRect(-0.15 * r, -0.06 * r, 0.5 * r, 0.12 * r, 0.05 * r); g.fill(); g.stroke(); g.restore();
     if (on > 0) { g.save(); g.globalAlpha = 0.45 * on; g.fillStyle = 'rgba(255,255,220,1)'; const tip = [c[0] + cos(a) * 0.35 * r, c[1] + sin(a) * 0.35 * r]; g.beginPath(); g.moveTo(tip[0], tip[1]); g.lineTo(E[0] + 0.22 * r * sin(a), E[1] - 0.22 * r * cos(a)); g.lineTo(E[0] - 0.22 * r * sin(a), E[1] + 0.22 * r * cos(a)); g.closePath(); g.fill(); g.restore(); glow(g, E[0], E[1], 0.6 * r, 'rgba(255,255,230,0.95)', 0.5 * on); } };
   const eyeIn = (pp, x, y) => [(x - pp.x) / (pp.sc * pp.f), (y - pp.y) / pp.sc];
-  const p17 = standOn(X, YC, 'bed', 'hero', 'squint221', {}, 1), gap = 2.3 * (p17.rh || p17.r), T17 = tL9 - 0.2;
+  const p17 = standOn(X, YC, 'bed', 'hero', 'squint221', {}, 1), gap = 2.8 * (p17.rh || p17.r), T17 = tL9 - 0.2;
   const pM = X.place(YC, [p17.hx + gap, p17.hy + 0.15 * p17.r, ppm(YC, 'bedHead')], 'medic221', 'medic221', {}, 0.25, -1), E17 = [p17.hx + 0.35 * p17.r, p17.hy - 0.05 * p17.r];
   const O17 = { at: tShines - tL9 - 0.2, eye: eyeIn(pM, E17[0], E17[1]) };
-  const zz17 = X.headZ(p17, 380), cx17 = p17.hx + gap / 2, cy17 = p17.hy + (960 - 860) / zz17;
+  const zz17 = min(X.headZ(p17, 380), 1080 / (abs(pM.hx - p17.hx) + 4.6 * (p17.rh || p17.r))), cx17 = (p17.hx + pM.hx) / 2, cy17 = p17.hy + (960 - 860) / zz17;
   X.whip(tL9, { dx: -150 });
   X.shot(YC, tL9, tGag, { label: '17 a paramedic shines a light in his eyes (two-shot at the stand)', so: { lights: 1 }, cam: X.KC(tL9, [[tL9, cx17, cy17, zz17 * 0.96], [tGag, cx17, cy17, zz17 * 1.03]]),
     people: [X.who('me', p17, [[tL9 - 0.4, 'squint221', {}]]), X.who('medic', pM, [[T17, 'medic221', O17]])], fore: [layer(YC, 'bed'), patch(cx17, p17.r / 31, 8), pen(pM, 'medic221', O17, T17, () => E17)] });
   X.key(tL9, tGag, 'penlight', (t) => { const c = X.jointAt(pM, 'medic221', t - T17, O17, 'CF'), r = pM.rh || pM.r; return [c[0] - 0.4 * r, c[1] - 0.3 * r, c[0] + 0.4 * r, c[1] + 0.3 * r]; });
   // ---------- V18 THE GAG (hard cut, music stops): the reverse side, at the stand's counter piled with pumpkins: ACHOO right in her face (yard_b) ----------
-  const YB = 'yard_b', T18 = tGag - 0.1, O18 = { at: tSnz9 - T18 + 0.12 }, p18 = standOn(X, YB, 'cook', 'hero', 'sneezeStand221', O18, -1), gap18 = 2.2 * (p18.rh || p18.r), grd = pt(YB, 'griddle');
+  const YB = 'yard_b', T18 = tGag - 0.1, O18 = { at: tSnz9 - T18 + 0.12 }, p18 = standOn(X, YB, 'cook', 'hero', 'sneezeStand221', O18, -1), gap18 = 2.6 * (p18.rh || p18.r), grd = pt(YB, 'griddle');
   const pM2 = X.place(YB, [p18.hx - gap18, p18.hy + 0.15 * p18.r, ppm(YB, 'cookHead')], 'medic221', 'medic221', {}, 0.25, 1), E18 = [p18.hx - 0.35 * p18.r, p18.hy - 0.05 * p18.r];
   const O18m = { at: -1, eye: eyeIn(pM2, E18[0], E18[1]), hitAt: tSnz9 - T18 + 0.25 };
-  const zz18 = X.headZ(p18, 380), cx18 = p18.hx - gap18 / 2, cy18 = p18.hy + (960 - 820) / zz18;
+  const zz18 = min(X.headZ(p18, 380), 1080 / (abs(pM2.hx - p18.hx) + 4.8 * (p18.rh || p18.r))), cx18 = (p18.hx + pM2.hx) / 2, cy18 = p18.hy + (960 - 820) / zz18;
   const counter = (g) => { const s = p18.r / 31; for (let i = 0; i < 4; i++) BX.pumpkin(g, cx18 + (i < 2 ? -1 : 1) * (300 + 60 * (i % 2)) * s, grd[1] - 30 * s - 10 * s * (i % 2), (8 + 2 * (i % 2)) * s, i, 0.15 * (i % 3 - 1)); };
   const drops = (g, tl, v, t) => { const k = ss((t - tSnz9 - 0.3) / 0.2); if (k <= 0) return; const H = X.jointAt(pM2, 'medic221', t - T18, O18m, 'Hd'), r = pM2.rh || pM2.r;
     for (let i = 0; i < 9; i++) { const a = i * 0.8 + 0.3, d = 1.05 * r; g.fillStyle = 'rgba(225,245,255,0.9)'; g.beginPath(); g.arc(H[0] + cos(a) * d * 0.95, H[1] + sin(a) * d * 0.9 + 0.1 * r * k * (i % 3), 0.07 * r * k, 0, 7); g.fill(); } };
