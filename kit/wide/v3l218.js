@@ -4,10 +4,11 @@
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, standOn, fitText, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf } from './people.js';
+import { chairRail } from '../lib/acts.js';
 import * as B from '../lib/boards218.js';
 import { surgeryDoors } from '../lib/boards206.js';
 import { sweatDrops } from '../lib/boards204.js';
-const ANG = ['class_a', 'bed_teen_b', 'class_b', 'bath_s', 'living_a_day', 'bed_teen_a', 'living_b_day', 'kitchen_b', 'er2_a', 'hall_b', 'bath_m'];
+const ANG = ['class_a', 'bed_teen_b', 'class_b', 'bath_s', 'living_a_day', 'bed_teen_a', 'living_b_day', 'kitchen_f', 'er2_a', 'hall_b', 'bath_m'];
 const X = await S0('s218-no-poop-two-months', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const TEE = '#3FA0E0';
@@ -19,7 +20,7 @@ const bellyHands = (P) => { const S = shoulderOf(P), l = P.lean, Bq = [P.rx + 0.
 ACTIONS.hold218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); hands2(P, [S[0] + 18, S[1] + 34], [S[0] + 12, S[1] + 40]); P.ex = 'determined'; P.mouth = 0; P.ry -= 2 * abs(sin(t * 7)); P.rx += 1.2 * sin(t * 7); return P; };
 ACTIONS.game218 = (t, o = {}) => { const P = ACTIONS.hold(t, { prop: 'controller' }); P.ex = 'happy'; P.mouth = 0.2; P.head = 0.04 * sin(t * 2); return P; };
 ACTIONS.swell218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); hands2(P, [S[0] + 40, S[1] + 52], [S[0] - 4, S[1] + 56]); P.ex = 'pain'; P.mouth = 0.35 + 0.15 * sin(t * 6); P.lean -= 0.12; return P; };
-ACTIONS.slam218 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.25); P.lean += 0.62 * k; P.rx += 8 * k; P.head += 0.42 * k; /* W1f: a slump forward, the head drops (stays above the table) */ P.ex = k > 0.5 ? 'pain' : 'tired'; P.mouth = 0.5 * k; bellyHands(P); if (k > 0) { const S = shoulderOf(P); hands2(P, [S[0] + 30 + 34 * k, S[1] + 60 - 4 * k], [S[0] + 22 + 30 * k, S[1] + 64 - 4 * k]); } return P; };   // W1f: the arms flop forward onto the tabletop
+ACTIONS.slam218 = (t, o = {}) => { const k = ss((t - (o.at ?? 0)) / 0.3), P = ACTIONS.chairSlam(t, { slams: [] }); P.lean -= 0.85 * (1 - k); P.head += -0.1 * (1 - k) + 0.3 * k + 0.03 * sin(t * 7) * (1 - k); P.ex = k > 0.4 ? 'tired' : 'pain'; P.mouth = 0.3 + 0.3 * k; return P; };   // W1f: holding on to the chair back, then he folds over it (passes out)
 ACTIONS.yay218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss(t / 0.4), b = 6 * sin(t * 9) * k; hands2(P, [S[0] + 26 + 30 * k, S[1] - 30 * k + 30 * (1 - k) + b], [S[0] - 4 - 40 * k, S[1] - 26 * k + 30 * (1 - k) - b]); P.ex = 'grin'; P.mouth = 0.6; P.head = -0.06 * k; return P; };   // W1f: arms spread wide (V), hands clear of the face
 ACTIONS.text218 = (t, o = {}) => { const P = ACTIONS.phone(t, o); P.ex = 'grin'; P.mouth = 0.3 * max(0, sin(t * 9)); return P; };
 export default function spec() {
@@ -86,10 +87,13 @@ export default function spec() {
   X.whip(tIt5, { zoom: 0.16 });
   X.board(B.lungsBoard, tIt5, tL6, { label: '10 board: the swollen belly squeezes his lungs', bg: '#1A2A6A', cam: X.KC(tIt5, [[tIt5, 540, 960, 1.0], [tL6, 540, 1000, 1.07]], false) });
   // ---------- V11 at week eight, he collapses: at the kitchen table he slumps onto it (kitchen_b) ----------
-  const KB = 'kitchen_b', qK = { act: 'slam218', o: { seated: 1, at: tCol - tL6 } }; qK.p = X.place(KB, 'seatHead', 'hero', 'slam218', qK.o, 0.25, 1); (SE[KB] = SE[KB] || []).push(clinicSeat(X, qK)); const pK = qK.p, zK = X.headZ(pK, 380);   // W1f: placed by the head (by the hip sank him behind the table)
+  const KB = 'kitchen_f', KO = { at: tCol - tL6 }, R0 = chairRail(), [rxK, ryK] = pt(KB, 'chairBack'), pK = X.place(KB, [rxK, ryK, X.proj(KB, [-1.32, 0.95, -0.5])[2]], 'hero', 'slam218', KO, 0.25, 1), zK = X.headZ(pK, 340), cbK = pt(KB, 'chairPanelBot')[1];
+  { const dx = rxK - (pK.x + R0[0] * pK.sc * pK.f), dy = ryK - (pK.y + R0[1] * pK.sc); pK.x += dx; pK.y += dy; pK.hx += dx; pK.hy += dy; pK.chest = [pK.chest[0] + dx, pK.chest[1] + dy]; pK.belly = [pK.belly[0] + dx, pK.belly[1] + dy]; }
+  const chairFore = (g, tl, v, t) => { const a = pt(KB, 'chairRailA'), b2 = pt(KB, 'chairRailB'), kk = (b2[1] - a[1]) / (b2[0] - a[0]), y = (x) => a[1] + kk * (x - a[0]) - 6;
+    g.save(); g.beginPath(); g.moveTo(-1e4, y(-1e4)); g.lineTo(1e4, y(1e4)); g.lineTo(1e4, 1e5); g.lineTo(-1e4, 1e5); g.closePath(); g.clip(); layer(KB, 'chair')(g, tl, v, t); g.restore(); };
   X.whip(tL6, { dx: 150 }); X.shake(tCol + 0.25, 22, 0.4);
-  X.shot(KB, tL6, tThe6, { label: '11 week eight: he collapses at the kitchen table', cam: X.KC(tL6, [[tL6, pK.hx + 0.8 * pK.r, pK.hy + 1.5 * pK.r, zK * 0.95], [tCol, pK.hx + 0.9 * pK.r, pK.hy + 1.6 * pK.r, zK * 0.97], [tThe6, pK.hx + 1.1 * pK.r, pK.hy + 1.6 * pK.r, zK * 1.04]]),
-    people: [X.who('me', pK, [[tL6, 'slam218', qK.o]])], fore: [layer(KB, 'mid'), (g, tl, v, t) => B.tag(g, 'WEEK 8', pK.hx + 2.2 * pK.r, pK.hy - 2.0 * pK.r, 2.4 * pK.r, 1.0 * pK.r, '#FF8A3A', INK, (t - tL6) / 0.3)] });
+  X.shot(KB, tL6, tThe6, { label: '11 week eight: he collapses over the kitchen chair', cam: X.KC(tL6, [[tL6, pK.belly[0] + 1.8 * pK.r, pK.belly[1] - 1.4 * pK.r, zK * 0.9], [tCol, pK.belly[0] + 2.0 * pK.r, pK.belly[1] - 1.2 * pK.r, zK * 0.94], [tThe6, pK.belly[0] + 2.3 * pK.r, pK.belly[1] - 0.9 * pK.r, zK * 0.98]]),
+    people: [X.who('me', pK, [[tL6, 'slam218', KO]], { clipBelow: cbK })], fore: [chairFore, (g, tl, v, t) => B.tag(g, 'WEEK 8', pK.belly[0] + 2.6 * pK.r, pK.belly[1] - 4.2 * pK.r, 2.4 * pK.r, 1.0 * pK.r, '#FF8A3A', INK, (t - tL6) / 0.3)] });
   // ---------- V12 the ER: in the bed, the monitor beeping (er2_a) ----------
   const EA = 'er2_a', pE = X.place(EA, 'head', 'hero', 'sleepHead', { at: 99 }, 0.25, 1), zE = X.headZ(pE, 400);
   X.whip(tThe6, { dx: -150 });

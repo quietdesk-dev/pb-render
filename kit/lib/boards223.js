@@ -98,12 +98,12 @@ export function scaleBoard(g, u, o = {}) { const bA = o.busAt ?? 0.6, drop = [0,
   // the scale: a red A-frame, the beam pivots
   const PX0 = 540, PY0 = 1020; g.lineWidth = 12; g.strokeStyle = INK; g.fillStyle = '#E8302A'; g.beginPath(); g.moveTo(PX0 - 120, 1400); g.lineTo(PX0, PY0); g.lineTo(PX0 + 120, 1400); g.closePath(); g.fill(); g.stroke();
   g.save(); g.translate(PX0, PY0); g.rotate(-tilt); g.fillStyle = '#F2C230'; rr(g, -470, -22, 940, 44, 14); g.fill(); g.stroke(); g.restore();
-  const end = (d) => [PX0 + d * 450 * cos(tilt), PY0 + d * 450 * sin(tilt)];
+  const end = (d) => [PX0 + d * 450 * cos(tilt), PY0 - d * 450 * sin(tilt)];
   for (const d of [-1, 1]) { const [ex, ey] = end(d); g.lineWidth = 6; g.strokeStyle = INK; g.beginPath(); g.moveTo(ex, ey); g.lineTo(ex - 170, ey + 170); g.moveTo(ex, ey); g.lineTo(ex + 170, ey + 170); g.stroke();
     g.fillStyle = '#9AA4B4'; rr(g, ex - 210, ey + 160, 420, 34, 14); g.fill(); g.lineWidth = 8; g.stroke(); }
   const [lx, ly] = end(-1), [rx, ry] = end(1);
-  humpback(g, lx + 10, ly + 70, 520, 0.02, { u, pec: 0.2, tail: 0.05 });
-  for (let i = 0; i < 3; i++) { const k = drop[i]; if (k <= 0) continue; bus(g, rx - 15 + (i - 1) * 8, lerp(ry - 900, ry + 120 - i * 95, k), 0.5, (1 - k) * 0.3 * (i % 2 ? 1 : -1)); }
+  humpback(g, lx + 10, ly + 160 - 0.13 * 640 - 6, 640, 0.0, { u, pec: 0.05, tail: 0.05 });
+  for (let i = 0; i < 3; i++) { const k = drop[i]; if (k <= 0) continue; bus(g, rx - 15 + (i - 1) * 8, lerp(ry - 900, ry + 100 - i * 92, k), 0.48, (1 - k) * 0.3 * (i % 2 ? 1 : -1)); }
   // labels (fit their tags)
   const tag = (x, y, txt, a) => { g.save(); g.globalAlpha = a; g.translate(x, y); g.fillStyle = INK; rr(g, -190, -46, 380, 92, 22); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, -182, -38, 364, 76, 16); g.fill(); fitText(g, txt, 0, 2, 330, 60, { col: '#120e18' }); g.restore(); };
   tag(270, 1560, 'WHALE', ss(u / 0.3)); tag(810, 1560, '3 SCHOOL BUSES', ss((u - bA) / 0.3));
@@ -156,9 +156,9 @@ export function photoBoard(g, u, o = {}) { const k = ss(u / 0.3);
   sea(g, 1150, u * 0.2);
   sideBoat(g, 520, 1240, 900, u);
   splash(g, 900, 1170, 1.6, 0.35);
-  humpback(g, 640, 780, 980, -0.55, { u: 0.3, pec: 0.35, wet: 1 });
+  humpback(g, 690, 640, 900, -0.5, { u: 0.3, pec: 0.35, wet: 1 });
   const a = o.actor; if (a) drawPerson(g, a, o.at ?? 0.4);
-  phone223(g, 230, 560, 70, 1.2, u);
+  phone223(g, 200, 640, 70, 1.2, u);
   g.restore(); g.lineWidth = 6; g.strokeStyle = 'rgba(0,0,0,0.25)'; g.strokeRect(X0, Y0, W, H);
   g.fillStyle = 'rgba(255,255,255,0.12)'; g.beginPath(); g.moveTo(X0, Y0); g.lineTo(X0 + 400, Y0); g.lineTo(X0, Y0 + 700); g.fill();   // a gloss sheen
   grain(g, u); vig(g, 0.15); }
