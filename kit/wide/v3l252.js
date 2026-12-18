@@ -178,7 +178,7 @@ export default function spec() {
     people: [{ ...X.who('me', p16, [[c15, 'sniff252', q16.o]]), yaw: 0.5 }] });
   X.tops(c15, tGag, [puffAt(p16, 'sniff252', q16.o, c15, 0.5, () => 1, () => false)]);
   // ---------- V17 THE GAG, HARD CUT (music stops) "So he sniffs through every class, and nobody sits near him." (class_orb, 46 deg): empty desks all around ----------
-  const CO = 'class_orb', OR2 = X.orbit(CO, tGag, END, { yaw0: 0, u: (x) => 0.92 - 0.92 * ss(x) })   // full 1: 46 deg read < 45 after the settle -> 50 deg, sn = [w(8, 'sniffs') - tGag - 0.05, w(8, 'class') - tGag + 0.1, w(8, 'near') - tGag];
+  const CO = 'class_orb', OR2 = X.orbit(CO, tGag, END, { yaw0: 0, u: (x) => 0.92 - 0.92 * ss(x) }) /* full 1: 46 deg read < 45 after the settle -> 50 deg */, sn = [w(8, 'sniffs') - tGag - 0.05, w(8, 'class') - tGag + 0.1, w(8, 'near') - tGag];
   const o17 = { sniffs: sn, desk: 1, ex: 'tired' }, p17 = X.place(CO, desk(CO), 'hero', 'sniff252', o17, 0.25, 1), z17 = X.headZ(p17, 360); sit(CO, { p: p17, act: 'sniff252', o: o17 });
   X.shot(CO, tGag, END, { label: '17 gag: he sniffs through class, nobody sits near him (orbit)', so: OR2.so, cam: X.KC(tGag, [[tGag, p17.hx, p17.hy + 1.5 * p17.r, z17 * 0.98], [END, p17.hx, p17.hy + 1.6 * p17.r, z17 * 1.02]]),
     people: [{ ...X.who('me', p17, [[tGag, 'sniff252', o17]], { clipBelow: 2012 }), yawAt: OR2.yawAt }] });
