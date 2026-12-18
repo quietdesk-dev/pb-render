@@ -1,0 +1,652 @@
+{
+ "s273_001": {
+  "start": 0.0,
+  "end": 3.775,
+  "onsets": [],
+  "text": "This guy put on his shoes and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.22
+   ],
+   [
+    "guy",
+    0.273,
+    0.498
+   ],
+   [
+    "put",
+    0.548,
+    0.648
+   ],
+   [
+    "on",
+    0.723,
+    0.773
+   ],
+   [
+    "his",
+    0.798,
+    0.923
+   ],
+   [
+    "shoes",
+    1.023,
+    1.373
+   ],
+   [
+    "and",
+    1.423,
+    1.498
+   ],
+   [
+    "landed",
+    1.548,
+    1.948
+   ],
+   [
+    "in",
+    1.998,
+    2.098
+   ],
+   [
+    "the",
+    2.098,
+    2.148
+   ],
+   [
+    "ER.",
+    2.498,
+    2.748
+   ],
+   [
+    "Here's",
+    3.048,
+    3.298
+   ],
+   [
+    "why.",
+    3.373,
+    3.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s273_002": {
+  "start": 3.775,
+  "end": 6.475,
+  "onsets": [],
+  "text": "He left his sneakers out on the back step overnight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.098,
+    4.173
+   ],
+   [
+    "left",
+    4.223,
+    4.423
+   ],
+   [
+    "his",
+    4.448,
+    4.523
+   ],
+   [
+    "sneakers",
+    4.598,
+    4.998
+   ],
+   [
+    "out",
+    5.048,
+    5.223
+   ],
+   [
+    "on",
+    5.273,
+    5.348
+   ],
+   [
+    "the",
+    5.348,
+    5.398
+   ],
+   [
+    "back",
+    5.448,
+    5.673
+   ],
+   [
+    "step",
+    5.723,
+    5.948
+   ],
+   [
+    "overnight.",
+    5.973,
+    6.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s273_003": {
+  "start": 6.475,
+  "end": 9.735,
+  "onsets": [],
+  "text": "Walking to school, he feels a sharp pinch on his toe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Walking",
+    6.898,
+    7.173
+   ],
+   [
+    "to",
+    7.223,
+    7.298
+   ],
+   [
+    "school,",
+    7.373,
+    7.723
+   ],
+   [
+    "he",
+    7.798,
+    7.873
+   ],
+   [
+    "feels",
+    7.923,
+    8.148
+   ],
+   [
+    "a",
+    8.198,
+    8.248
+   ],
+   [
+    "sharp",
+    8.348,
+    8.58
+   ],
+   [
+    "pinch",
+    8.698,
+    8.948
+   ],
+   [
+    "on",
+    8.973,
+    9.048
+   ],
+   [
+    "his",
+    9.073,
+    9.198
+   ],
+   [
+    "toe.",
+    9.273,
+    9.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s273_004": {
+  "start": 9.735,
+  "end": 13.595,
+  "onsets": [],
+  "text": "In class, a cramp starts in his foot and climbs up his leg.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    10.098,
+    10.173
+   ],
+   [
+    "class,",
+    10.223,
+    10.623
+   ],
+   [
+    "a",
+    10.723,
+    10.773
+   ],
+   [
+    "cramp",
+    10.848,
+    11.148
+   ],
+   [
+    "starts",
+    11.198,
+    11.498
+   ],
+   [
+    "in",
+    11.523,
+    11.573
+   ],
+   [
+    "his",
+    11.598,
+    11.723
+   ],
+   [
+    "foot",
+    11.798,
+    12.023
+   ],
+   [
+    "and",
+    12.073,
+    12.148
+   ],
+   [
+    "climbs",
+    12.198,
+    12.523
+   ],
+   [
+    "up",
+    12.548,
+    12.648
+   ],
+   [
+    "his",
+    12.673,
+    12.798
+   ],
+   [
+    "leg.",
+    12.848,
+    13.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s273_005": {
+  "start": 13.595,
+  "end": 17.015,
+  "onsets": [],
+  "text": "His mom picks him up, and his belly is hard as a rock.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    13.903,
+    14.028
+   ],
+   [
+    "mom",
+    14.078,
+    14.378
+   ],
+   [
+    "picks",
+    14.428,
+    14.603
+   ],
+   [
+    "him",
+    14.628,
+    14.728
+   ],
+   [
+    "up,",
+    14.753,
+    14.903
+   ],
+   [
+    "and",
+    14.953,
+    15.028
+   ],
+   [
+    "his",
+    15.053,
+    15.178
+   ],
+   [
+    "belly",
+    15.253,
+    15.528
+   ],
+   [
+    "is",
+    15.578,
+    15.678
+   ],
+   [
+    "hard",
+    15.753,
+    16.078
+   ],
+   [
+    "as",
+    16.128,
+    16.203
+   ],
+   [
+    "a",
+    16.253,
+    16.303
+   ],
+   [
+    "rock.",
+    16.378,
+    16.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s273_006": {
+  "start": 17.015,
+  "end": 20.215,
+  "onsets": [],
+  "text": "In the ER, doctors find a tiny bite on his toe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    17.178,
+    17.278
+   ],
+   [
+    "the",
+    17.278,
+    17.328
+   ],
+   [
+    "ER,",
+    17.678,
+    17.928
+   ],
+   [
+    "doctors",
+    18.053,
+    18.528
+   ],
+   [
+    "find",
+    18.578,
+    18.753
+   ],
+   [
+    "a",
+    18.753,
+    18.878
+   ],
+   [
+    "tiny",
+    18.878,
+    19.253
+   ],
+   [
+    "bite",
+    19.328,
+    19.553
+   ],
+   [
+    "on",
+    19.628,
+    19.678
+   ],
+   [
+    "his",
+    19.703,
+    19.828
+   ],
+   [
+    "toe.",
+    19.903,
+    20.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s273_007": {
+  "start": 20.215,
+  "end": 23.065,
+  "onsets": [],
+  "text": "A black widow had been hiding in his shoe all night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    20.568,
+    20.728
+   ],
+   [
+    "black",
+    20.728,
+    21.003
+   ],
+   [
+    "widow",
+    21.053,
+    21.353
+   ],
+   [
+    "had",
+    21.403,
+    21.503
+   ],
+   [
+    "been",
+    21.503,
+    21.653
+   ],
+   [
+    "hiding",
+    21.728,
+    22.103
+   ],
+   [
+    "in",
+    22.128,
+    22.178
+   ],
+   [
+    "his",
+    22.203,
+    22.328
+   ],
+   [
+    "shoe",
+    22.403,
+    22.603
+   ],
+   [
+    "all",
+    22.653,
+    22.828
+   ],
+   [
+    "night.",
+    22.878,
+    23.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s273_008": {
+  "start": 23.065,
+  "end": 25.585,
+  "onsets": [],
+  "text": "He spends the night getting medicine for the pain.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.428,
+    23.503
+   ],
+   [
+    "spends",
+    23.553,
+    23.803
+   ],
+   [
+    "the",
+    23.828,
+    23.878
+   ],
+   [
+    "night",
+    23.928,
+    24.153
+   ],
+   [
+    "getting",
+    24.203,
+    24.478
+   ],
+   [
+    "medicine",
+    24.528,
+    24.953
+   ],
+   [
+    "for",
+    25.003,
+    25.053
+   ],
+   [
+    "the",
+    25.103,
+    25.153
+   ],
+   [
+    "pain.",
+    25.203,
+    25.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s273_009": {
+  "start": 25.585,
+  "end": 28.98,
+  "onsets": [],
+  "text": "Now he wears his shoes to bed, so nothing can move in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.003,
+    26.253
+   ],
+   [
+    "he",
+    26.303,
+    26.378
+   ],
+   [
+    "wears",
+    26.428,
+    26.653
+   ],
+   [
+    "his",
+    26.678,
+    26.803
+   ],
+   [
+    "shoes",
+    26.878,
+    27.17
+   ],
+   [
+    "to",
+    27.228,
+    27.303
+   ],
+   [
+    "bed,",
+    27.353,
+    27.678
+   ],
+   [
+    "so",
+    27.753,
+    27.878
+   ],
+   [
+    "nothing",
+    27.928,
+    28.253
+   ],
+   [
+    "can",
+    28.303,
+    28.428
+   ],
+   [
+    "move",
+    28.478,
+    28.678
+   ],
+   [
+    "in.",
+    28.703,
+    28.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
