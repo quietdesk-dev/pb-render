@@ -147,7 +147,7 @@ export default function spec() {
   // ---------- V16 'His mom calls him for dinner,' in the kitchen, waving + calling up the stairs (kitchen_e) ----------
   const KE = 'kitchen_e', p16 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'call250', {}, HM, 1), z16 = X.headZ(p16, 380);
   X.whip(tL9, { dx: -150 });
-  X.shot(KE, tL9, tGag, { label: '16 mom calls him for dinner', cam: camOn(p16, tL9, tGag, z16, 0.2, 1.0), people: [X.who('mom', p16, [[tL9 - 0.3, 'call250', {}]])],
+  X.shot(KE, tL9, tGag, { label: '16 mom calls him for dinner', cam: camOn(p16, tL9, tGag, z16, 0.2, -0.1), people: [X.who('mom', p16, [[tL9 - 0.3, 'call250', {}]])],
     fore: [(g, tl, v, t) => B.shout(g, p16.hx - 1.5 * p16.r, p16.hy - 1.3 * p16.r, 2.0 * p16.r, 0.85 * p16.r, 'DINNER!', [p16.hx - 0.5 * p16.r, p16.hy - 0.2 * p16.r], ss((t - tCalls + 0.1) / 0.2), t, 0)] });
   // ---------- V17 THE GAG (hard cut, music stops): 'and for once, he really doesn't hear her.' mom shouts at his door, he scrolls on his bed, calm (bed_door) ----------
   const OG = { seated: 1 }, pG = X.place(BD, 'head', 'hero', 'scroll250', OG, 0.25, 1); seat(BD, { p: pG, act: 'scroll250', o: OG });
