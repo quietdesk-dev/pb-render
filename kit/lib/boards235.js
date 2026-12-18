@@ -126,7 +126,7 @@ export function slapBoard(g, u, o = {}) {
   const limb = (P, Q, w, col) => { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = w + 14; g.beginPath(); g.moveTo(P[0], P[1]); g.lineTo(Q[0], Q[1]); g.stroke(); g.strokeStyle = col; g.lineWidth = w; g.stroke(); };
   const blob = (x, y, rx, ry, a, col) => { g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, rx + 8, ry + 8, 0, 0, 7); g.fill(); g.fillStyle = col; g.beginPath(); g.ellipse(0, 0, rx, ry, 0, 0, 7); g.fill(); g.restore(); };
   // his forearm from the bottom left (splint), lifted by the wrist
-  const W = [lerp(470, 500, lift), lerp(1500, 1060, lift) + jolt], E = [W[0] - 330, W[1] + 760], sway = 0.25 * sin(u * 6) * (1 - hit) + (u > sl ? 0.5 * exp(-(u - sl) * 5) * sin((u - sl) * 20) : 0);
+  const W = [lerp(470, 500, lift), lerp(1250, 820, lift) + jolt], E = [W[0] - 330, W[1] + 760], sway = 0.25 * sin(u * 6) * (1 - hit) + (u > sl ? 0.5 * exp(-(u - sl) * 5) * sin((u - sl) * 20) : 0);
   limb(E, W, 160, sk); splint(g, E, W, [W[0] + 30, W[1] - 60], 330);
   // the floppy hand hangs DOWN from the wrist (palm toward us), fingers drooping
   const Hc = [W[0] + 40 * sin(sway) + 10, W[1] + 120 * cos(sway)]; blob(Hc[0], Hc[1], 78, 120, -sway, sk);
