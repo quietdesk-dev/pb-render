@@ -121,32 +121,40 @@ export function bearBubble(g, cx, cy, R, u, px, py, a = 1, o = {}) {
 }
 
 // ---------------- BOARDS ----------------
-// floor level in the classroom: the chair goes over backward, the back of his head bonks the tiles at o.hit (flash, stars, a dust puff). No blood.
+// floor level in the classroom (side view, big): he goes over backward WITH the chair; on o.hit the back of his head bonks the tiles (squash, flash, stars, dust). No blood.
+// Everything is drawn in the chair's local units (rig-like: floor y 0, the back-leg foot = the pivot), rotated by th about the pivot, scale S.
 export function floorBoard(g, u, o = {}) {
-  const hit = o.hit ?? 0.45, skin = o.skin || '#C68A5A', hair = o.hair || '#2A1A12', top = o.top || '#E8503A', k = ss(u / hit), e = u - hit, bump = e > 0 ? Math.exp(-e * 6) : 0;
-  const sh = e > 0 && e < 0.35 ? 14 * sin(e * 70) * (1 - e / 0.35) : 0; g.save(); g.translate(sh, 0);
-  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#F2B233'], [0.5, '#E89A2A'], [0.51, '#1E9E8A'], [0.66, '#16806E'], [0.67, '#F4E6C8'], [1, '#D8C098']]); g.fillRect(-40, 0, 1160, 1920);
-  g.strokeStyle = 'rgba(90,60,30,0.35)'; g.lineWidth = 4; for (let i = 0; i < 9; i++) { const y = 1290 + i * i * 9 + i * 20; g.beginPath(); g.moveTo(-40, y); g.lineTo(1120, y); g.stroke(); } for (let i = -8; i <= 8; i++) { g.beginPath(); g.moveTo(540 + i * 70, 1290); g.lineTo(540 + i * 300, 1920); g.stroke(); }
-  for (const x of [120, 960]) { g.fillStyle = '#9AA3B5'; rr(g, x - 9, 760, 18, 540, 6); g.fill(); g.fillStyle = '#F4E6A8'; rr(g, x - 130, 730, 260, 46, 12); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); }   // desk legs + tops in the back
-  // the chair: pivot at its back legs on the floor, from tipped (-1.0 rad) to flat on its back (-1.5)
-  const piv = [640, 1560], th = lerp(-0.95, -1.5, k) + (e > 0 ? 0.04 * bump * sin(e * 40) : 0);
-  g.save(); g.translate(piv[0], piv[1]); g.scale(4.2, 4.2); g.rotate(th); g.translate(15, 0); chair272(g, 46); g.restore();
-  // him (along the chair, head toward the left): legs up over the seat, the tee, the back of the head hitting the floor at the left
-  const ang = th + PI / 2, hx = piv[0] + cos(PI + ang) * 420 * (0.7 + 0.3 * k), hy0 = 1490 - 340 * (1 - k), hy = min(hy0, 1500) - 18 * bump;
-  g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; g.strokeStyle = INK; g.lineWidth = 12;
-  const sx = lerp(hx + 260, 600, 0.3), sy = lerp(hy, piv[1] - 120, 0.5);
-  g.strokeStyle = '#2F4C82'; g.lineWidth = 90; g.beginPath(); g.moveTo(sx + 60, sy); g.quadraticCurveTo(piv[0] + 120, piv[1] - 360 * (0.6 + 0.4 * k), piv[0] + 260, piv[1] - 520 + 80 * k); g.stroke();   // legs up over the seat
-  g.strokeStyle = INK; g.lineWidth = 8; g.stroke();
-  g.fillStyle = '#20242E'; g.beginPath(); g.ellipse(piv[0] + 270, piv[1] - 540 + 80 * k, 70, 38, -0.8, 0, 7); g.fill();   // a sneaker
-  g.fillStyle = top; g.beginPath(); g.moveTo(hx + 90, hy - 90); g.lineTo(sx + 90, sy - 95); g.lineTo(sx + 90, sy + 95); g.lineTo(hx + 90, hy + 95); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();   // the tee (his back on the floor)
-  g.fillStyle = skin; g.beginPath(); g.ellipse(hx, hy - 10, 150, 135, 0, 0, 7); g.fill(); g.stroke();   // the back of his head
-  g.fillStyle = hair; g.beginPath(); g.ellipse(hx - 25, hy - 18, 140, 128, 0.2, PI * 0.35, PI * 1.7); g.fill();
-  g.fillStyle = skin; g.beginPath(); g.ellipse(hx + 55, hy - 30, 26, 38, 0.3, 0, 7); g.fill(); g.lineWidth = 7; g.stroke();   // ear
-  g.restore();
-  if (e > -0.02) { const f = bump; glow(g, hx - 60, hy + 130, 520, 'rgba(255,240,150,1)', 0.9 * f); g.strokeStyle = `rgba(255,225,77,${f})`; g.lineWidth = 16; g.lineCap = 'round';
-    for (let i = 0; i < 7; i++) { const a = PI + 0.1 + i * 0.16, r0 = 170 + 30 * (1 - f), r1 = r0 + 140 * f; g.beginPath(); g.moveTo(hx - 40 + r0 * cos(a), hy + 140 + r0 * sin(a) * 0.6); g.lineTo(hx - 40 + r1 * cos(a), hy + 140 + r1 * sin(a) * 0.6); g.stroke(); }
-    for (let i = 0; i < 6; i++) { const q = cl(e / 0.6), x = hx - 80 + (rnd(i) - 0.5) * 420 * (0.4 + q), y = hy + 150 - 60 * q * rnd(i + 9); g.fillStyle = `rgba(240,225,200,${0.7 * (1 - q)})`; g.beginPath(); g.arc(x, y, 30 + 40 * q, 0, 7); g.fill(); } }
-  stars(g, hx, hy - 40, 170, u, ss((u - hit - 0.05) / 0.2));
+  const hit = o.hit ?? 0.45, skin = o.skin || '#F2D2B8', hair = o.hair || '#D8B060', top = o.top || '#E83A6A', k = ss(u / hit), e = u - hit, bump = e > 0 ? Math.exp(-e * 6) : 0;
+  const sh = e > 0 && e < 0.35 ? 16 * sin(e * 70) * (1 - e / 0.35) : 0, FL = 1150, S = 5.4, piv = [880, FL];
+  g.save(); g.translate(sh, 0);
+  g.fillStyle = lin(g, 0, 0, 0, FL, [[0, '#F2B233'], [0.62, '#E89A2A'], [0.63, '#1E9E8A'], [1, '#16806E']]); g.fillRect(-40, 0, 1160, FL);
+  g.fillStyle = lin(g, 0, FL, 0, 1920, [[0, '#F4E6C8'], [1, '#D8C098']]); g.fillRect(-40, FL, 1160, 800);
+  g.strokeStyle = 'rgba(90,60,30,0.35)'; g.lineWidth = 4; for (let i = 1; i < 9; i++) { const y = FL + i * i * 10 + i * 18; g.beginPath(); g.moveTo(-40, y); g.lineTo(1120, y); g.stroke(); } for (let i = -8; i <= 8; i++) { g.beginPath(); g.moveTo(540 + i * 80, FL); g.lineTo(540 + i * 330, 1920); g.stroke(); }
+  g.fillStyle = '#1E5A3A'; rr(g, 120, 160, 840, 360, 18); g.fill(); g.lineWidth = 14; g.strokeStyle = '#7A4A1A'; g.stroke();   // the chalkboard behind
+  for (const x of [60, 1020]) { g.fillStyle = '#9AA3B5'; rr(g, x - 10, 760, 20, FL - 760, 6); g.fill(); g.fillStyle = '#F4E6A8'; rr(g, x - 150, 730, 300, 48, 12); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); }
+  const th = lerp(-0.85, -1.5, k) + (e > 0 ? 0.05 * bump * sin(e * 40) : 0), sq = 1 - 0.14 * bump;
+  g.save(); g.translate(piv[0], piv[1]); g.rotate(th); g.scale(S, S); g.translate(15, 0); g.lineCap = 'round'; g.lineJoin = 'round';
+  chair272(g, 46);
+  // legs: thighs along the seat to the knees at its front edge, shins down, sneakers
+  const hip = [-8, -52], kn = [24, -54], ft = [30, -10];
+  g.strokeStyle = INK; g.lineWidth = 17; g.beginPath(); g.moveTo(...hip); g.lineTo(...kn); g.lineTo(...ft); g.stroke(); g.strokeStyle = '#2F4C82'; g.lineWidth = 13; g.stroke();
+  g.fillStyle = '#20242E'; ell(g, ft[0] + 5, ft[1] + 2, 10, 5.5, 0.1); g.fill();
+  // torso (his tee) up the backrest, the near arm flung up
+  g.fillStyle = top; g.strokeStyle = INK; g.lineWidth = 1.6; rr(g, -18, -104, 26, 58, 9); g.fill(); g.stroke();
+  g.strokeStyle = INK; g.lineWidth = 9.5; g.beginPath(); g.moveTo(0, -96); g.lineTo(18, -118 + 6 * sin(u * 14)); g.lineTo(30, -136 + 8 * sin(u * 14)); g.stroke(); g.strokeStyle = skin; g.lineWidth = 7; g.stroke();
+  g.strokeStyle = top; g.lineWidth = 10; g.beginPath(); g.moveTo(0, -96); g.lineTo(10, -108); g.stroke();
+  // the head beyond the backrest top: skin, hair at the back + top, an ear, eyes squeezed shut, mouth open
+  g.save(); g.translate(-4, -126); g.scale(1, sq); g.fillStyle = skin; g.strokeStyle = INK; g.lineWidth = 1.6; ell(g, 0, 0, 18, 21, 0); g.fill(); g.stroke();
+  g.fillStyle = hair; g.beginPath(); g.ellipse(-3, -4, 18.5, 20, 0, PI * 0.55, PI * 1.75); g.fill(); g.beginPath(); g.ellipse(4, -18, 13, 6, 0.3, 0, 7); g.fill();
+  g.fillStyle = skin; ell(g, -6, 2, 3.5, 5, 0); g.fill(); g.lineWidth = 1; g.stroke();
+  g.strokeStyle = INK; g.lineWidth = 1.6; g.beginPath(); g.moveTo(6, -4); g.lineTo(11, -2); g.lineTo(6, 0); g.stroke(); g.fillStyle = '#8A1A2A'; ell(g, 12, 9, 3.5, 2.6 + 1.5 * k, 0.2); g.fill();
+  g.restore(); g.restore();
+  // the head's contact point on the floor (where it lands)
+  const hc = [piv[0] + S * ((-4 + 15) * cos(-1.5) - (-126) * sin(-1.5)), piv[1] + S * ((-4 + 15) * sin(-1.5) + (-126) * cos(-1.5))];
+  if (e > -0.02) { const f = bump; glow(g, hc[0], FL - 20, 460, 'rgba(255,240,150,1)', 0.9 * f); g.strokeStyle = `rgba(255,225,77,${f})`; g.lineWidth = 16; g.lineCap = 'round';
+    for (let i = 0; i < 7; i++) { const a = PI + 0.15 + i * 0.47, r0 = 160 + 30 * (1 - f), r1 = r0 + 150 * f; g.beginPath(); g.moveTo(hc[0] + r0 * cos(a), FL - 40 + r0 * sin(a) * 0.7); g.lineTo(hc[0] + r1 * cos(a), FL - 40 + r1 * sin(a) * 0.7); g.stroke(); }
+    for (let i = 0; i < 6; i++) { const q = cl(e / 0.6), x = hc[0] + (rnd(i) - 0.5) * 420 * (0.4 + q), y = FL + 10 - 60 * q * rnd(i + 9); g.fillStyle = `rgba(240,225,200,${0.7 * (1 - q)})`; g.beginPath(); g.arc(x, y, 30 + 40 * q, 0, 7); g.fill(); } }
+  stars(g, hc[0], FL - 120, 150, u, ss((u - hit - 0.05) / 0.2));
   g.restore();
 }
 
@@ -174,13 +182,13 @@ export function daysBoard(g, u, o = {}) {
   const T = o.dur || 1.3, ph = (u / T) * 2, day = 0.5 + 0.5 * cos(ph * 2 * PI), page = min(2, Math.floor((u / T) * 2.2));
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A2458'], [1, '#141030']]); g.fillRect(0, 0, 1080, 1920);
   glow(g, 540, 700, 700, day > 0.5 ? 'rgba(255,200,90,1)' : 'rgba(120,150,255,1)', 0.25 + 0.35 * abs(day - 0.5) * 2);
-  g.fillStyle = '#E8E0D0'; rr(g, 150, 330, 780, 760, 20); g.fill(); g.lineWidth = 14; g.strokeStyle = INK; g.stroke();   // the window frame
-  g.fillStyle = lerp(0, 1, day) > 0.5 ? '#FFD86A' : '#3A4A9A'; g.fillRect(180, 360, 720, 700);
-  const cur = (x0, x1, dir) => { g.fillStyle = '#6A2A8A'; g.beginPath(); g.moveTo(x0, 330); for (let y = 330; y <= 1110; y += 60) g.lineTo(x1 + dir * 14 * sin(y / 40 + u * 2), y); g.lineTo(x0, 1110); g.closePath(); g.fill(); g.strokeStyle = '#3A1450'; g.lineWidth = 8; for (let i = 1; i < 5; i++) { const x = lerp(x0, x1, i / 5); g.beginPath(); g.moveTo(x, 340); g.lineTo(x + dir * 10, 1100); g.stroke(); } };
-  cur(120, 545, 1); cur(960, 535, -1); glow(g, 540, 720, 140, day > 0.5 ? 'rgba(255,230,140,1)' : 'rgba(160,190,255,1)', 0.5 + 0.3 * sin(u * 6));   // light through the gap
-  g.fillStyle = '#5A3A2A'; rr(g, 90, 300, 900, 34, 10); g.fill();   // the rod
+  g.fillStyle = '#E8E0D0'; rr(g, 150, 130, 780, 700, 20); g.fill(); g.lineWidth = 14; g.strokeStyle = INK; g.stroke();   // the window frame
+  g.fillStyle = lerp(0, 1, day) > 0.5 ? '#FFD86A' : '#3A4A9A'; g.fillRect(180, 160, 720, 640);
+  const cur = (x0, x1, dir) => { g.fillStyle = '#6A2A8A'; g.beginPath(); g.moveTo(x0, 130); for (let y = 130; y <= 850; y += 60) g.lineTo(x1 + dir * 14 * sin(y / 40 + u * 2), y); g.lineTo(x0, 850); g.closePath(); g.fill(); g.strokeStyle = '#3A1450'; g.lineWidth = 8; for (let i = 1; i < 5; i++) { const x = lerp(x0, x1, i / 5); g.beginPath(); g.moveTo(x, 140); g.lineTo(x + dir * 10, 840); g.stroke(); } };
+  cur(120, 545, 1); cur(960, 535, -1); glow(g, 540, 480, 140, day > 0.5 ? 'rgba(255,230,140,1)' : 'rgba(160,190,255,1)', 0.5 + 0.3 * sin(u * 6));   // light through the gap
+  g.fillStyle = '#5A3A2A'; rr(g, 90, 100, 900, 34, 10); g.fill();   // the rod
   // the wall calendar, flipping
-  g.save(); g.translate(540, 1420); g.fillStyle = '#F4F2EC'; rr(g, -230, -200, 460, 400, 24); g.fill(); g.lineWidth = 12; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#E8283A'; rr(g, -230, -200, 460, 100, 24); g.fill(); g.stroke();
+  g.save(); g.translate(540, 1110); g.fillStyle = '#F4F2EC'; rr(g, -230, -200, 460, 400, 24); g.fill(); g.lineWidth = 12; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#E8283A'; rr(g, -230, -200, 460, 100, 24); g.fill(); g.stroke();
   for (const x of [-120, 120]) { g.fillStyle = '#9AA3B5'; rr(g, x - 12, -232, 24, 64, 10); g.fill(); g.stroke(); }
   fitText(g, String(page + 1), 0, 50, 300, 230, { col: INK }); const fp = ((u / T) * 2.2) % 1;
   if (page < 2 && fp > 0.75) { const q = (fp - 0.75) / 0.25; g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(-230, -100); g.lineTo(230, -100); g.lineTo(230 - 40 * q, 200 - 300 * q); g.lineTo(-230 + 40 * q, 200 - 300 * q); g.closePath(); g.fill(); g.lineWidth = 8; g.stroke(); }

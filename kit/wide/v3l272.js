@@ -12,7 +12,7 @@ const X = await S0('s272-tipped-chair-back', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HB = REAL_CAST.guyB, SK = HB.skin, HC = HB.hairCol, TOP = '#E83A6A';
 CAST.hero = { ...HB, kind: 'tee', top: TOP, pants: '#2F4C82' };   // never change skin for a gag
-CAST.mom = { ...REAL_CAST.girlD, skin: SK, hairCol: HC, hair: 'bun', kind: 'sweater', top: '#2E9E8A', pants: '#3A3F5A', s: 1.03 };   // family: same skin + hair; adult
+CAST.mom = { ...REAL_CAST.girlD, skin: SK, hairCol: HC, hair: 'long', kind: 'sweater', top: '#2E9E8A', pants: '#3A3F5A', s: 1.03 };   // family: same skin + hair; adult
 CAST.pal = { ...REAL_CAST.guyE, beard: undefined, kind: 'tee', top: '#F2B233', pants: '#24262E' };
 CAST.teach = { ...REAL_CAST.girlA, glasses: '#2A2A30', hair: 'bun', blush: 0, kind: 'blazer', top: '#6A3AC8', inner: '#F6E7D8', pants: '#2A2E3A', s: 1.02 };
 CAST.doc = { ...REAL_CAST.docA };
@@ -23,25 +23,25 @@ const tilt = (P, th) => { const pv = [-15, 0], dx = P.rx - pv[0], dy = P.ry - pv
   P.back.push((g) => { g.save(); g.translate(pv[0], pv[1]); g.rotate(th); g.translate(-pv[0], -pv[1]); B.chair272(g, SEAT_U + 2); g.restore(); }); };
 // tip272 {slip, ty}: seated, rocked back on two chair legs, a grin, the front hand on the desk edge; at o.slip the chair goes: arms flail forward, shocked
 ACTIONS.tip272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), sl = o.slip ?? 9, k = ss((t - sl) / 0.3), w = sin(t * 5);
-  tilt(P, -0.2 - 0.05 * w * (1 - k) - 0.5 * k); const S = shoulderOf(P), f = sin(t * 17) * k;
-  reach(P, 'F', [S[0] + lerp(46, 50, k), lerp(o.ty ?? S[1] + 50, S[1] - 6 + 6 * f, k)], lerp(0.8, -0.2, k)); P.hF = k > 0.5 ? 'open' : 'grip';
-  reach(P, 'B', [S[0] + lerp(16, 38, k), S[1] + lerp(56, 10 - 6 * f, k)], 0.3); P.hB = 'open';
-  P.head += 0.06 * (1 - k) + 0.18 * k; P.ex = k > 0.3 ? 'shocked' : 'happy'; P.mouth = k > 0.3 ? 0.55 : 0.2; P.mouthO = k > 0.3 ? 1 : 0; return P; };
+  tilt(P, -0.34 - 0.06 * w * (1 - k) - 0.42 * k); const S = shoulderOf(P), f = sin(t * 17) * k;
+  reach(P, 'F', [S[0] + lerp(40, 46, k), S[1] + lerp(14 + 4 * w, -18 + 6 * f, k)], lerp(0.2, -0.6, k)); P.hF = 'open';
+  reach(P, 'B', [S[0] + lerp(22, 38, k), S[1] + lerp(24 - 4 * w, -10 - 6 * f, k)], lerp(0.2, -0.5, k)); P.hB = 'open';
+  P.head += 0.12 * (1 - k) + 0.22 * k; P.ex = k > 0.3 ? 'shocked' : 'happy'; P.mouth = k > 0.3 ? 0.55 : 0.25; P.mouthO = k > 0.3 ? 1 : 0; return P; };
 // rock272 {ty}: seated at his desk, rocking back on two legs, the front hand on the desk edge, the back hand low on the seat, a cocky grin
-ACTIONS.rock272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), r = 0.5 + 0.5 * sin(t * 4.2); tilt(P, -0.1 - 0.17 * r); const S = shoulderOf(P);
-  reach(P, 'F', [S[0] + 48, o.ty ?? S[1] + 52], 0.8); P.hF = 'grip'; reach(P, 'B', [S[0] + 6, S[1] + 62], 0.2); P.hB = 'open';
-  P.head += 0.08 - 0.06 * r; P.ex = 'happy'; P.mouth = 0.2; return P; };
+ACTIONS.rock272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), r = 0.5 + 0.5 * sin(t * 4.2); tilt(P, -0.12 - 0.3 * r); const S = shoulderOf(P);
+  reach(P, 'F', [S[0] + 42, S[1] + 30 - 10 * r], 0.3); P.hF = 'open'; reach(P, 'B', [S[0] + 26, S[1] + 40 - 8 * r], 0.3); P.hB = 'open';
+  P.head += 0.1 - 0.08 * r; P.ex = 'happy'; P.mouth = 0.25; return P; };
 // ice272: standing (flash-forward), the back hand holds the ice pack on the BACK of his head, dazed sway, the front hand low
 ACTIONS.ice272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), H = headOf(P), b = sin(t * 2.6);
-  P.lean += 0.04 * b; P.head += 0.08 * sin(t * 1.9); reach(P, 'B', [H[0] - 26, H[1] - 4], 1.9); P.hB = 'grip'; reach(P, 'F', [S[0] + 18, S[1] + 60], 0.2); P.hF = 'open';
+  P.lean += 0.04 * b; P.head += 0.08 * sin(t * 1.9); reach(P, 'B', [H[0] - 16, H[1] + 6], 1.9); P.hB = 'grip'; reach(P, 'F', [S[0] + 18, S[1] + 60], 0.2); P.hF = 'open';
   P.ex = 'dizzy'; P.mouth = 0.15; return P; };
 // gasp272: the teacher, standing: both hands come up at shoulder height, palms out, mouth open, looking down at the floor
 ACTIONS.gasp272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - 0.05) / 0.25), b = sin(t * 7);
   reach(P, 'F', [S[0] + lerp(20, 36, k), S[1] + lerp(56, 4, k) + 2 * b], lerp(0.3, -1.2, k)); P.hF = 'open'; reach(P, 'B', [S[0] + lerp(14, 26, k), S[1] + lerp(58, 8, k) + 2 * b], lerp(0.3, -1.2, k)); P.hB = 'open';
   P.lean += 0.05 * k; P.head = 0.16 * k; P.ex = 'shocked'; P.mouth = 0.5 * k; P.mouthO = 1; return P; };
-// dizzy272: standing at his desk after the fall, swaying, both arms out a little to the sides for balance, eyes dizzy
-ACTIONS.dizzy272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = sin(t * 3.1);
-  P.lean += 0.08 * b; P.head = 0.1 * sin(t * 3.1 + 0.8); reach(P, 'F', [S[0] + 40 + 4 * b, S[1] + 40], 0.4); P.hF = 'open'; reach(P, 'B', [S[0] - 4 + 4 * b, S[1] + 44], 0.3); P.hB = 'open';
+// dazed272 {ty}: seated back at his desk after the fall, both palms flat on the desk, swaying, dizzy eyes
+ACTIONS.dazed272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), b = sin(t * 3.1), ty = o.ty ?? S[1] + 56;
+  P.lean += 0.07 * b; P.head = 0.1 * sin(t * 3.1 + 0.8); reach(P, 'F', [S[0] + 40, ty - 4], 1.3); P.hF = 'palm'; reach(P, 'B', [S[0] + 30, ty - 4], 1.3); P.hB = 'palm';
   P.ex = 'dizzy'; P.mouth = 0.2; P.mouthO = 1; return P; };
 // ask272: standing behind the car hood, the front palm up, asking (talking), head tilt
 ACTIONS.ask272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.3);
@@ -54,7 +54,7 @@ ACTIONS.count272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
 ACTIONS.blank272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), ty = o.ty ?? S[1] + 60;
   reach(P, 'F', [S[0] + 40, ty - 4], 1.3); P.hF = 'palm'; reach(P, 'B', [S[0] + 30, ty - 4], 1.3); P.hB = 'palm'; P.head = 0.04 + 0.12 * sin(t * 4); P.ex = 'worried'; P.mouth = 0.05; return P; };
 // pack272: riding, the back hand holds the ice pack on the back of his head, the front hand low, tired
-ACTIONS.pack272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), H = headOf(P); reach(P, 'B', [H[0] - 26, H[1] - 2], 1.9); P.hB = 'grip'; reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
+ACTIONS.pack272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), H = headOf(P); reach(P, 'B', [H[0] - 16, H[1] + 6], 1.9); P.hB = 'grip'; reach(P, 'F', [S[0] + 26, S[1] + 56], 0.2);
   P.head = 0.06 + 0.04 * sin(t * 2); P.ex = 'tired'; P.mouth = 0.08; return P; };
 // light272: the doctor, standing straight: the front hand holds the penlight out at eye height, the back hand low; focus
 ACTIONS.light272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 52, S[1] - 4 + 2 * sin(t * 3)], -0.1); P.hF = 'grip'; lowB(P); P.head = 0.02; P.ex = 'focus'; P.mouth = 0.05; return P; };
@@ -64,7 +64,7 @@ ACTIONS.shrug272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, 
   P.head = 0.1 * sin(t * 2) * (1 - d) + 0.06; P.ex = d > 0.5 ? 'dizzy' : 'worried'; P.mouth = 0.1; return P; };
 // scratch272: seated at the diner table, the back hand scratches the back of his head, puzzled, the front hand flat on the table
 ACTIONS.scratch272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), H = headOf(P), s2 = sin(t * 14);
-  reach(P, 'B', [H[0] - 22 + 3 * s2, H[1] - 10 + 3 * s2], 1.9); P.hB = 'open'; reach(P, 'F', [S[0] + 40, o.ty ?? S[1] + 58], 1.3); P.hF = 'palm';
+  reach(P, 'B', [H[0] - 14 + 3 * s2, H[1] + 2 + 3 * s2], 1.9); P.hB = 'open'; reach(P, 'F', [S[0] + 40, o.ty ?? S[1] + 58], 1.3); P.hF = 'palm';
   P.head = 0.1 + 0.04 * sin(t * 2.4); P.ex = 'worried'; P.mouth = 0.08; return P; };
 // bear272: the friend, seated: both hands up as claws out in FRONT (away from the face), a roar, a lunge
 ACTIONS.bear272 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss(t / 0.25), sw = sin(t * 9);
@@ -86,15 +86,15 @@ export default function spec() {
   const c8 = w(4, 'over') - 0.05, c9 = w(5, 'he') - 0.05, c10 = w(5, 'so') - 0.05, c11 = w(5, 'er') - 0.05, c12 = w(6, 'doctors') - 0.05, c13 = w(6, 'eyes') - 0.05, c14 = w(6, 'memory') - 0.05;
   const c15 = w(7, 'for') - 0.05, c16 = w(7, 'stay') - 0.05, c17 = w(8, 'he') - 0.05, tGag = w(8, 'friends') - 0.05, c19 = w(8, 'knocked') - 0.05;
   // ---------- V1 FRAME 0 "This guy tipped his chair back" (class_b, 3/4): rocked far back on two chair legs, grinning; on 'back' the chair slips, arms flail ----------
-  const CB = 'class_b', m1 = ppm(CB, 'head'), H1 = [pt(CB, 'head')[0], 2240 - 0.4 * m1, m1], p1a = X.place(CB, H1, 'hero', 'calmWatch', { seated: 1 }, 0.25, -1);
-  const o1 = { slip: w(1, 'back') - 0.05, ty: rigY(p1a, 2240 - 0.1 * p1a.r) }, p1 = X.place(CB, H1, 'hero', 'tip272', o1, 0.25, -1), z1 = X.headZ(p1, 400); sit(CB, { p: p1, act: 'tip272', o: o1 });
+  const CB = 'class_b', m1 = ppm(CB, 'head'), H1 = [pt(CB, 'head')[0], 2240 - 0.4 * m1, m1], p1a = X.place(CB, H1, 'hero', 'calmWatch', { seated: 1 }, 0.25, 1);
+  const o1 = { slip: w(1, 'back') - 0.05, ty: rigY(p1a, 2240 - 0.1 * p1a.r) }, p1 = X.place(CB, H1, 'hero', 'tip272', o1, 0.25, 1), z1 = X.headZ(p1, 400); sit(CB, { p: p1, act: 'tip272', o: o1 });
   const h1e = X.jointAt(p1, 'tip272', c1, o1, 'Hd');
-  X.shot(CB, 0, c1, { label: '1 he tipped his chair back (frame 0, it slips)', cam: X.KC(0, [[0, p1.hx + 0.2 * p1.r, p1.hy + 1.2 * p1.r, z1 * 0.97], [o1.slip, p1.hx + 0.3 * p1.r, p1.hy + 1.2 * p1.r, z1 * 1.0], [c1, (p1.hx + h1e[0]) / 2 + 0.3 * p1.r, (p1.hy + h1e[1]) / 2 + 1.2 * p1.r, z1 * 0.98]]),
-    people: [{ ...X.who('me', p1, [[0, 'tip272', o1]]), yaw: 0.45 }], fore: [layer(CB, 'mid')] });
+  X.shot(CB, 0, c1, { label: '1 he tipped his chair back (frame 0, it slips)', cam: X.KC(0, [[0, p1.hx - 0.2 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97], [o1.slip, p1.hx - 0.3 * p1.r, p1.hy + 1.3 * p1.r, z1 * 1.0], [c1, (p1.hx + h1e[0]) / 2 - 0.2 * p1.r, (p1.hy + h1e[1]) / 2 + 1.3 * p1.r, z1 * 0.98]]),
+    people: [{ ...X.who('me', p1, [[0, 'tip272', o1]]), yaw: 0.8 }], fore: [layer(CB, 'mid')] });
   // ---------- V2 "and hurt his brain." (clinic_c flash-forward, standing): the ice pack on the back of his head, dizzy stars ----------
   const CC = 'clinic_c', p2 = X.place(CC, [900, 1330, ppm(CC, 'docHead')], 'hero', 'ice272', {}, 0.25, 1), z2 = X.headZ(p2, 420);
   X.whip(c1, { dx: 150 });
-  X.shot(CC, c1, c2, { label: '2 hurt his brain (flash-forward: ice pack, stars)', cam: X.KC(c1, [[c1, p2.hx + 0.3 * p2.r, p2.hy + 1.4 * p2.r, z2 * 0.97], [c2, p2.hx + 0.3 * p2.r, p2.hy + 1.35 * p2.r, z2 * 1.05]]),
+  X.shot(CC, c1, c2, { label: '2 hurt his brain (flash-forward: ice pack, stars)', cam: X.KC(c1, [[c1, p2.hx + 0.1 * p2.r, p2.hy + 1.0 * p2.r, z2 * 1.08], [c2, p2.hx + 0.1 * p2.r, p2.hy + 0.95 * p2.r, z2 * 1.15]]),
     people: [{ ...X.who('me', p2, [[c1, 'ice272', {}]], { clipBelow: p2.hy + 4.2 * p2.r }), yaw: 0.4 }] });
   X.tops(c1, c2, [packOn(p2, 'ice272', {}, c1), starsOn(p2, 'ice272', {}, c1, (t) => ss((t - w(1, 'brain')) / 0.2))]);
   X.key(c1, c2, 'icepack', (t) => { const h = X.jointAt(p2, 'ice272', (t ?? c1) - c1, {}, 'CB'), s = 0.6 * p2.r; return [h[0] - s, h[1] - s, h[0] + s, h[1] + s]; });
@@ -103,24 +103,21 @@ export default function spec() {
   X.whip(c2, { dx: -150 });
   X.shot(CL, c2, c3, { label: "3 here's what happened (the teacher gasps)", cam: X.KC(c2, [[c2, pT.hx - 0.3 * pT.r, pT.hy + 1.1 * pT.r, zT * 0.97], [c3, pT.hx - 0.3 * pT.r, pT.hy + 1.05 * pT.r, zT * 1.04]]),
     people: [{ ...X.who('teach', pT, [[c2, 'gasp272', {}]], { clipBelow: pt(CL, 'deskTop')[1] + 30 }), yaw: 0.4 }], fore: [layer(CL, 'mid')] });
-  // ---------- V4 "In class, he leans back on two chair legs." (class_b WIDE two-shot): he rocks on two legs, cocky; a classmate glances over ----------
-  CAST.mate = { ...REAL_CAST.girlC, kind: 'hoodie', top: '#2E9E8A', pants: '#2F3A5A' };
-  const o4 = { ty: rigY(p1a, 2240 - 0.1 * p1a.r) }, p4 = X.place(CB, H1, 'hero', 'rock272', o4, 0.25, -1); sit(CB, { p: p4, act: 'rock272', o: o4 });
-  const mL = ppm(CB, 'headL'), pM = X.place(CB, [pt(CB, 'headL')[0], 2240 - 0.4 * mL + (pt(CB, 'headL')[1] - pt(CB, 'head')[1]) * 0, mL], 'mate', 'calmWatch', { seated: 1 }, 0.25, 1); sit(CB, { p: pM, act: 'calmWatch', o: { seated: 1 } });
-  const L4 = pM.hx - 1.6 * pM.r, R4 = p4.hx + 2.4 * p4.r, z4 = min(X.headZ(p4, 320), 1000 / (R4 - L4)), cx4 = (L4 + R4) / 2;
+  // ---------- V4 "In class, he leans back on two chair legs." (class_b wider, profile): he rocks on two legs, cocky ----------
+  const o4 = {}, p4 = X.place(CB, H1, 'hero', 'rock272', o4, 0.25, 1), z4 = X.headZ(p4, 300); sit(CB, { p: p4, act: 'rock272', o: o4 });
   X.whip(c3, { dx: 150 });
-  X.shot(CB, c3, c4, { label: '4 in class he leans back on two chair legs (wide)', cam: X.KC(c3, [[c3, cx4, p4.hy + 1.5 * p4.r, z4 * 0.97], [c4, cx4 + 20, p4.hy + 1.45 * p4.r, z4 * 1.05]]),
-    people: [{ ...X.who('mate', pM, [[c3, 'calmWatch', { seated: 1 }]]), yaw: 0.5 }, { ...X.who('me', p4, [[c3, 'rock272', o4]]), yaw: 0.45 }], fore: [layer(CB, 'mid')] });
+  X.shot(CB, c3, c4, { label: '4 in class he leans back on two chair legs (wider, rocking)', cam: X.KC(c3, [[c3, p4.hx - 0.5 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97], [c4, p4.hx - 0.5 * p4.r, p4.hy + 1.85 * p4.r, z4 * 1.05]]),
+    people: [{ ...X.who('me', p4, [[c3, 'rock272', o4]]), yaw: 0.8 }], fore: [layer(CB, 'mid')] });
   // ---------- V5 [board] "His head smacks the floor," (floor level: the chair goes over, the back of his head bonks the tiles on 'smacks') ----------
   X.whip(c4, { zoom: 0.16 });
   X.board(B.floorBoard, c4, c5, { label: '5 board: his head smacks the floor', bg: '#F2B233', diagram: false, o: { hit: w(3, 'smacks') - c4, skin: SK, hair: HC, top: TOP }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 990, 1.06]], false) });
   // ---------- V6 ORBIT "brain bounces inside his skull." (class_orb): up at his desk, swaying dizzy; the cutaway beside him: the brain slams the back of the skull ----------
-  const CO = 'class_orb', OR = X.orbit(CO, c5, c6, { yaw0: 0.15, u: (x) => 0.9 * ss(x) }), p6 = standOn(X, CO, 'orb', 'hero', 'dizzy272', {}, 1), z6 = X.headZ(p6, 380);
+  const CO = 'class_orb', OR = X.orbit(CO, c5, c6, { yaw0: 0.15, u: (x) => 0.9 * ss(x) }), mO = ppm(CO, 'head'), dk = [pt(CO, 'head')[0], pt(CO, 'deskTop')[1] - 0.4 * mO, mO], p6a = X.place(CO, dk, 'hero', 'calmWatch', { seated: 1 }, 0.25, 1), o6 = { seated: 1, ty: rigY(p6a, pt(CO, 'deskTop')[1] - 0.05 * p6a.r) }, p6 = X.place(CO, dk, 'hero', 'dazed272', o6, 0.25, 1), z6 = X.headZ(p6, 400); sit(CO, { p: p6, act: 'dazed272', o: o6 });
   const bR6 = 0.2 * 1080 / z6, bub6 = [p6.hx + 1.9 * p6.r, p6.hy - 2.0 * p6.r];
   X.whip(c5, { dx: -150 });
-  X.shot(CO, c5, c6, { label: '6 orbit: his brain bounces inside his skull (cutaway)', so: OR.so, cam: X.KC(c5, [[c5, p6.hx + 0.9 * p6.r, p6.hy + 0.4 * p6.r, z6 * 0.97], [c6, p6.hx + 0.9 * p6.r, p6.hy + 0.5 * p6.r, z6 * 1.02]]),
-    people: [{ ...X.who('me', p6, [[c5, 'dizzy272', {}]], { clipBelow: 2012 }), yawAt: OR.yawAt }] });
-  X.tops(c5, c6, [(g, a, b, t) => { const h = X.jointAt(p6, 'dizzy272', t - c5, {}, 'Hd'); B.skullBubble(g, bub6[0], bub6[1], bR6, t - c5, h[0] + 0.7 * p6.r, h[1] - 0.6 * p6.r, w(3, 'bounces') - c5, ss((t - c5) / 0.2), SK, HC); }]);
+  X.shot(CO, c5, c6, { label: '6 orbit: his brain bounces inside his skull (cutaway)', so: OR.so, cam: X.KC(c5, [[c5, p6.hx + 0.9 * p6.r, p6.hy + 0.2 * p6.r, z6 * 0.97], [c6, p6.hx + 0.9 * p6.r, p6.hy + 0.3 * p6.r, z6 * 1.02]]),
+    people: [{ ...X.who('me', p6, [[c5, 'dazed272', o6]], { clipBelow: 2012 }), yawAt: OR.yawAt }] });
+  X.tops(c5, c6, [(g, a, b, t) => { const h = X.jointAt(p6, 'dazed272', t - c5, o6, 'Hd'); B.skullBubble(g, bub6[0], bub6[1], bR6, t - c5, h[0] + 0.7 * p6.r, h[1] - 0.6 * p6.r, w(3, 'bounces') - c5, ss((t - c5) / 0.2), SK, HC); }]);
   X.key(c5, c6, 'skull', () => [bub6[0] - bR6, bub6[1] - bR6, bub6[0] + bR6, bub6[1] + bR6]);
   // ---------- V7 "Walking home," (street_w_walk wide <= 1.5 s): he and his friend walk down the sidewalk, tracked ----------
   const SW = 'street_w_walk', R7 = { rate: 0.55 }, T7 = c6 - 0.3, p7 = standOn(X, SW, 'walk', 'hero', 'walk', R7, -1), q7 = standOn(X, SW, 'far', 'pal', 'walk', { rate: 0.55 }, -1), z7 = X.headZ(p7, 210);
@@ -189,8 +186,8 @@ export default function spec() {
   X.shot(DN, tGag, c19, { label: '19 gag: his friend does the bear (claws, roar)', cam: X.KC(tGag, [[tGag, pF.hx - 0.3 * pF.r, pF.hy + 1.1 * pF.r, zF * 0.98], [c19, pF.hx - 0.3 * pF.r, pF.hy + 1.05 * pF.r, zF * 1.05]]),
     people: [{ ...X.who('pal', pF, [[tGag, 'bear272', {}]]), yaw: 0.5 }], fore: [layer(DN, 'mid')] });
   // ---------- V20 "knocked out by a bear." (diner2_a WIDE two-shot): he believes it, wide-eyed; the thought bubble: a bear swats his chair over ----------
-  const L20 = p18.hx - 1.8 * p18.r, R20 = pF.hx + 1.8 * pF.r, z20 = min(X.headZ(p18, 330), 1000 / (R20 - L20)), cx20 = (L20 + R20) / 2, bR = 0.27 * 1080 / z20, cy20 = p18.hy + 1.4 * p18.r - 0.12 * 1920 / z20;
-  const bub = [cx20 - 0.05 * 1080 / z20, cy20 - 0.27 * 1920 / z20];
+  const L20 = p18.hx - 1.8 * p18.r, R20 = pF.hx + 1.8 * pF.r, z20 = min(X.headZ(p18, 330), 1000 / (R20 - L20)), cx20 = (L20 + R20) / 2, bR = 0.3 * 1080 / z20, cy20 = p18.hy + 1.4 * p18.r - 0.1 * 1920 / z20;
+  const bub = [cx20, cy20 - 0.25 * 1920 / z20];
   X.whip(c19, { dx: 120 });
   X.shot(DN, c19, END, { label: '20 gag: knocked out by a bear (he believes it, the thought bubble)', cam: X.KC(c19, [[c19, cx20, cy20, z20 * 0.98], [END, cx20, cy20 - 6, z20 * 1.04]]),
     people: [{ ...X.who('me', p18, [[c19, 'awe272', {}]]), yaw: 0.45 }, { ...X.who('pal', pF, [[c19 - 0.6, 'bear272', {}]]), yaw: 0.5 }], fore: [layer(DN, 'mid')] });
