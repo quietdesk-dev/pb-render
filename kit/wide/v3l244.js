@@ -145,9 +145,9 @@ export default function spec() {
   X.shot(BM, tAnd7, tL8, { label: '15 his hand under the cold faucet', cam: camOn(p15, tAnd7, tL8, z15, 0.2, 1.6), people: [X.who('me', p15, [[tShoves - 0.25, 'faucet244', F15]])],
     fore: [(g, tl, v, t) => { const h = J(p15, 'faucet244', F15, tShoves - 0.25)(t); B.faucet(g, h[0], h[1] - 1.0 * p15.r, cnt15[1], 0.32 * p15.r); if (t > tShoves) B.stream(g, h[0], h[1] - 0.95 * p15.r, h[1] + 0.1 * p15.r, 0.12 * p15.r, t); B.redHand(g, h[0], h[1], 0.5 * p15.r, 1 - 0.6 * ss((t - tShoves - 0.6) / 1.0), t); }, layer(BM, 'vanity')] });
   // ---------- V16 'In the morning, his dad': at the bedroom door with his coffee, he stops and looks up (bed_door, morning) ----------
-  const p16 = X.place(BD, 'dadHead', 'dad', 'dad244', { up: tSees - 0.25 - (tL8 - 0.2) }, 0.25, -1), z16 = X.headZ(p16, 540), O16 = { up: tSees - 0.25 - (tL8 - 0.2) };
+  const p16 = X.place(BD, 'dadHead', 'dad', 'dad244', { up: tSees - 0.25 - (tL8 - 0.2) }, 0.25, -1), z16 = X.headZ(p16, 680), O16 = { up: tSees - 0.25 - (tL8 - 0.2) };
   X.whip(tL8, { dx: 150 });
-  X.shot(BD, tL8, tSees, { label: '16 morning: dad at the door with his coffee, looks up', cam: camOn(p16, tL8, tSees, z16, 0.2, 0.95), people: [X.who('dad', p16, [[tL8 - 0.2, 'dad244', O16]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [layer(BD, 'foot'), heldOn(p16, 'dad244', O16, tL8 - 0.2, B.coffeeDraw, 0.75)] });
+  X.shot(BD, tL8, tSees, { label: '16 morning: dad at the door with his coffee, looks up', cam: camOn(p16, tL8, tSees, z16, 0.15, 0.8), people: [X.who('dad', p16, [[tL8 - 0.2, 'dad244', O16]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [layer(BD, 'foot'), heldOn(p16, 'dad244', O16, tL8 - 0.2, B.coffeeDraw, 0.75)] });
   // ---------- V17 [board] 'sees a brown spot on the ceiling': the dried brown spot, morning sun, a drip falls ----------
   X.whip(tSees, { dy: -160 });
   X.board(B.ceilingBoard, tSees, tGag, { label: '17 board: the brown spot on the ceiling', bg: '#F2D8B0', o: { dry: 1 }, cam: X.KC(tSees, [[tSees, 540, 960, 1.0], [tGag, 540, 940, 1.08]], false) });
