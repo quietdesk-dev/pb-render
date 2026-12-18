@@ -1,0 +1,622 @@
+{
+ "s250_001": {
+  "start": 0.0,
+  "end": 3.565,
+  "onsets": [],
+  "text": "This guy cleaned his ears so deep, he couldn't hear. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.47
+   ],
+   [
+    "cleaned",
+    0.526,
+    0.751
+   ],
+   [
+    "his",
+    0.776,
+    0.901
+   ],
+   [
+    "ears",
+    0.976,
+    1.251
+   ],
+   [
+    "so",
+    1.326,
+    1.501
+   ],
+   [
+    "deep,",
+    1.576,
+    1.776
+   ],
+   [
+    "he",
+    1.826,
+    1.901
+   ],
+   [
+    "couldn't",
+    1.951,
+    2.126
+   ],
+   [
+    "hear.",
+    2.176,
+    2.43
+   ],
+   [
+    "Here's",
+    2.801,
+    3.051
+   ],
+   [
+    "why.",
+    3.126,
+    3.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s250_002": {
+  "start": 3.565,
+  "end": 7.705,
+  "onsets": [],
+  "text": "Every day after his shower, he digs in his ears with a cotton swab.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    3.876,
+    4.126
+   ],
+   [
+    "day",
+    4.176,
+    4.351
+   ],
+   [
+    "after",
+    4.401,
+    4.626
+   ],
+   [
+    "his",
+    4.651,
+    4.751
+   ],
+   [
+    "shower,",
+    4.826,
+    5.176
+   ],
+   [
+    "he",
+    5.251,
+    5.351
+   ],
+   [
+    "digs",
+    5.426,
+    5.701
+   ],
+   [
+    "in",
+    5.726,
+    5.776
+   ],
+   [
+    "his",
+    5.801,
+    5.926
+   ],
+   [
+    "ears",
+    6.001,
+    6.301
+   ],
+   [
+    "with",
+    6.326,
+    6.426
+   ],
+   [
+    "a",
+    6.451,
+    6.501
+   ],
+   [
+    "cotton",
+    6.576,
+    6.926
+   ],
+   [
+    "swab.",
+    7.001,
+    7.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s250_003": {
+  "start": 7.705,
+  "end": 9.395,
+  "onsets": [],
+  "text": "But he's just pushing the wax deeper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    7.726,
+    7.826
+   ],
+   [
+    "he's",
+    7.851,
+    7.976
+   ],
+   [
+    "just",
+    8.001,
+    8.17
+   ],
+   [
+    "pushing",
+    8.251,
+    8.576
+   ],
+   [
+    "the",
+    8.601,
+    8.651
+   ],
+   [
+    "wax",
+    8.701,
+    8.976
+   ],
+   [
+    "deeper.",
+    9.051,
+    9.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s250_004": {
+  "start": 9.395,
+  "end": 11.575,
+  "onsets": [],
+  "text": "It packs hard against his eardrum.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    9.701,
+    9.776
+   ],
+   [
+    "packs",
+    9.826,
+    10.101
+   ],
+   [
+    "hard",
+    10.176,
+    10.451
+   ],
+   [
+    "against",
+    10.476,
+    10.726
+   ],
+   [
+    "his",
+    10.751,
+    10.876
+   ],
+   [
+    "eardrum.",
+    10.926,
+    11.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s250_005": {
+  "start": 11.575,
+  "end": 14.755,
+  "onsets": [],
+  "text": "One morning, he pushes harder and feels a sharp pop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    11.751,
+    11.926
+   ],
+   [
+    "morning,",
+    11.976,
+    12.251
+   ],
+   [
+    "he",
+    12.301,
+    12.376
+   ],
+   [
+    "pushes",
+    12.426,
+    12.776
+   ],
+   [
+    "harder",
+    12.826,
+    13.151
+   ],
+   [
+    "and",
+    13.201,
+    13.276
+   ],
+   [
+    "feels",
+    13.326,
+    13.551
+   ],
+   [
+    "a",
+    13.576,
+    13.626
+   ],
+   [
+    "sharp",
+    13.701,
+    13.92
+   ],
+   [
+    "pop.",
+    14.051,
+    14.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s250_006": {
+  "start": 14.755,
+  "end": 18.675,
+  "onsets": [],
+  "text": "Pain shoots through his head, and that ear goes muffled and ringing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Pain",
+    15.034,
+    15.334
+   ],
+   [
+    "shoots",
+    15.434,
+    15.709
+   ],
+   [
+    "through",
+    15.759,
+    15.934
+   ],
+   [
+    "his",
+    15.959,
+    16.084
+   ],
+   [
+    "head,",
+    16.134,
+    16.384
+   ],
+   [
+    "and",
+    16.434,
+    16.509
+   ],
+   [
+    "that",
+    16.534,
+    16.64
+   ],
+   [
+    "ear",
+    16.759,
+    17.009
+   ],
+   [
+    "goes",
+    17.059,
+    17.284
+   ],
+   [
+    "muffled",
+    17.384,
+    17.809
+   ],
+   [
+    "and",
+    17.859,
+    17.934
+   ],
+   [
+    "ringing.",
+    18.009,
+    18.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s250_007": {
+  "start": 18.675,
+  "end": 22.075,
+  "onsets": [],
+  "text": "The doctor looks inside and sees a tiny tear in his eardrum.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.809,
+    18.859
+   ],
+   [
+    "doctor",
+    18.909,
+    19.209
+   ],
+   [
+    "looks",
+    19.259,
+    19.484
+   ],
+   [
+    "inside",
+    19.559,
+    20.134
+   ],
+   [
+    "and",
+    20.159,
+    20.234
+   ],
+   [
+    "sees",
+    20.309,
+    20.534
+   ],
+   [
+    "a",
+    20.584,
+    20.634
+   ],
+   [
+    "tiny",
+    20.709,
+    21.09
+   ],
+   [
+    "tear",
+    21.184,
+    21.434
+   ],
+   [
+    "in",
+    21.459,
+    21.509
+   ],
+   [
+    "his",
+    21.534,
+    21.659
+   ],
+   [
+    "eardrum.",
+    21.709,
+    22.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s250_008": {
+  "start": 22.075,
+  "end": 25.835,
+  "onsets": [],
+  "text": "For weeks, everything on that side sounds like he's underwater.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    22.484,
+    22.609
+   ],
+   [
+    "weeks,",
+    22.684,
+    23.05
+   ],
+   [
+    "everything",
+    23.284,
+    23.709
+   ],
+   [
+    "on",
+    23.734,
+    23.834
+   ],
+   [
+    "that",
+    23.884,
+    24.059
+   ],
+   [
+    "side",
+    24.134,
+    24.459
+   ],
+   [
+    "sounds",
+    24.534,
+    24.834
+   ],
+   [
+    "like",
+    24.859,
+    24.984
+   ],
+   [
+    "he's",
+    25.009,
+    25.159
+   ],
+   [
+    "underwater.",
+    25.209,
+    25.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s250_009": {
+  "start": 25.835,
+  "end": 29.5,
+  "onsets": [],
+  "text": "His mom calls him for dinner, and for once, he really doesn't hear her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    26.209,
+    26.359
+   ],
+   [
+    "mom",
+    26.434,
+    26.709
+   ],
+   [
+    "calls",
+    26.759,
+    27.009
+   ],
+   [
+    "him",
+    27.034,
+    27.134
+   ],
+   [
+    "for",
+    27.184,
+    27.284
+   ],
+   [
+    "dinner,",
+    27.334,
+    27.634
+   ],
+   [
+    "and",
+    27.709,
+    27.784
+   ],
+   [
+    "for",
+    27.834,
+    27.934
+   ],
+   [
+    "once,",
+    27.984,
+    28.259
+   ],
+   [
+    "he",
+    28.334,
+    28.409
+   ],
+   [
+    "really",
+    28.459,
+    28.709
+   ],
+   [
+    "doesn't",
+    28.759,
+    28.984
+   ],
+   [
+    "hear",
+    29.034,
+    29.209
+   ],
+   [
+    "her.",
+    29.259,
+    29.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
