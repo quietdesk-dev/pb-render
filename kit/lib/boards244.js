@@ -36,7 +36,7 @@ export function coffeeDraw(g) {   // the dad's white coffee mug (top at y -5), a
 // ---------------- plate-px FX ----------------
 // the eruption: a cocoa-brown column + white foam bursting UP out of the mug top (x, y), s = px per prop unit-ish (use the head radius / 6), u = s since the burst
 // (u < 0: nothing yet), o.h = how high the column reaches (px, default 9 r), o.lean = the column's tilt (rad), o.k = strength 0..1
-export function geyser(g, x, y, s, u, o = {}) { if (u < 0) return; const k = (o.k ?? 1) * ss(u / 0.16), H = (o.h ?? 42 * s) * k, ln = o.lean || 0;
+export function geyser(g, x, y, s, u, o = {}) { if (u < 0) return; const k = (o.k ?? 1) * (0.55 + 0.45 * ss(u / 0.1)), H = (o.h ?? 42 * s) * k, ln = o.lean || 0, burst = 1 - ss(u / 0.28);
   g.save(); g.translate(x, y); g.rotate(ln); g.lineCap = 'round'; g.lineJoin = 'round';
   // five jets out of the rim: the middle one straight up and tall, the side ones arcing out and falling (a fountain of hot cocoa-water)
   const jets = [[0.02, 0.85], [0.1, 1], [0.32, 0.72], [0.55, 0.5], [0.8, 0.34]];   // all lean AWAY from his face (the mug is on his right)
@@ -44,6 +44,8 @@ export function geyser(g, x, y, s, u, o = {}) { if (u < 0) return; const k = (o.
     for (let i = 0; i <= 16; i++) { const q = i / 16, px = sin(A) * len * q * 1.25 + (j - 1) * 0.8 * s, py = -cos(A) * len * q + abs(sin(A)) * len * 0.9 * q * q; P.push([px, py]); }
     for (const [c, wk] of [[INK, 1.0], [COCOA_L, 0.72], ['#E8B07A', 0.3]]) { for (let i = 1; i < P.length; i++) { const q = i / 16, wd = (5.2 - 3.0 * q) * s * (j === 1 ? 1.2 : 0.8) * wk + (c === INK ? 0.7 * s : 0); g.strokeStyle = c; g.lineWidth = max(0.5, wd); g.beginPath(); g.moveTo(P[i - 1][0], P[i - 1][1]); g.lineTo(P[i][0], P[i][1]); g.stroke(); } }
     const tip = P[P.length - 1]; g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(tip[0], tip[1], 1.6 * s * k, 0, 7); g.fill(); });
+  // the first instant: a white foam blast over the rim (so the starting jets never read as fingers)
+  if (burst > 0.01) { g.globalAlpha = burst; for (let i = 0; i < 9; i++) { const a = -PI / 2 + (i - 4) * 0.34, r = (2.6 + 1.6 * rnd(i + 90)) * s * (0.7 + 0.6 * (1 - burst)); g.fillStyle = i % 2 ? FOAM : '#FFFFFF'; g.beginPath(); g.arc(cos(a) * 4.2 * s, -3.2 * s + sin(a) * 3.4 * s, r, 0, 7); g.fill(); } g.globalAlpha = 1; }
   // the splash crown on the rim
   for (let i = 0; i < 7; i++) { const a = -PI / 2 + (i - 3) * 0.42, r = (1.2 + 0.6 * rnd(i)) * s * k; g.fillStyle = i % 2 ? FOAM : '#FFFFFF'; g.beginPath(); g.arc(cos(a) * 2.6 * s, -0.6 * s + sin(a) * 1.4 * s, r, 0, 7); g.fill(); }
   // droplets flying out and falling back (white highlights + cocoa)
@@ -150,7 +152,10 @@ export function ceilingBoard(g, u, o = {}) { const hit = !!o.hit, dry = !!o.dry,
     g.fillStyle = dry ? '#6A3E22' : '#5A2E14'; g.beginPath(); g.ellipse(CX + 10, CY + 10, 120 * S, 100 * S, 0.3, 0, 7); g.fill();
     for (let i = 0; i < 22; i++) { const a = rnd(i + 30) * 2 * PI, d = (300 + 260 * rnd(i + 31)) * S; g.fillStyle = dry ? '#8A5530' : COCOA_L; g.beginPath(); g.arc(CX + cos(a) * d, CY + sin(a) * d * 0.9, (10 + 16 * rnd(i + 32)) * S, 0, 7); g.fill(); }
     for (let i = 0; i < 6; i++) { const x = CX - 160 + i * 64, L = (60 + 80 * rnd(i + 40)) * (dry ? 1 : ss((u - 0.45) / 0.8)); g.strokeStyle = dry ? '#7A4828' : COCOA; g.lineCap = 'round'; g.lineWidth = 20; g.beginPath(); g.moveTo(x, CY + 120); g.lineTo(x, CY + 120 + L); g.stroke(); }
-    if (dry) { const d = fr(u * 0.7), x = CX - 32; g.fillStyle = '#7A4828'; g.globalAlpha = d < 0.6 ? 1 : 0; g.beginPath(); g.arc(x, CY + 230 + d * 900, 16, 0, 7); g.fill(); g.globalAlpha = 1; } }
+    if (dry) { for (let j = 0; j < 4; j++) { const x = CX - 150 + j * 96, d = fr(u * 1.25 + j * 0.27), grow = ss(d / 0.35), fall = cl((d - 0.35) / 0.65), y0 = CY + 170 + 40 * rnd(j + 70);
+        g.fillStyle = '#7A4828'; g.strokeStyle = '#7A4828'; g.lineCap = 'round'; g.lineWidth = 22; g.beginPath(); g.moveTo(x, y0 - 40); g.lineTo(x, y0 + 60 * grow); g.stroke();   // a drip swelling on the spot
+        g.beginPath(); g.ellipse(x, y0 + 60 * grow + 18 * grow, 20 * grow + 6, 26 * grow + 6, 0, 0, 7); g.fill();
+        if (fall > 0) { const yy = y0 + 90 + fall * fall * 1300; g.beginPath(); g.ellipse(x, yy, 18, 28, 0, 0, 7); g.fill(); } } } }
   // the column coming up at the viewer and slamming (hit): a huge brown disc rushing in from the centre + foam ring, then a flash
   if (hit) { const c = ss(u / 0.2) * (1 - ss((u - 0.2) / 0.25)); if (c > 0.01) { g.fillStyle = COCOA_L; g.globalAlpha = c; g.beginPath(); g.arc(CX, CY, 520 * c + 60, 0, 7); g.fill(); g.fillStyle = FOAM; g.beginPath(); g.arc(CX, CY, 300 * c + 30, 0, 7); g.fill(); g.globalAlpha = 1; }
     const fl = max(0, 1 - abs(u - 0.22) / 0.12); if (fl > 0) { g.fillStyle = `rgba(255,255,255,${0.5 * fl})`; g.fillRect(0, 0, 1080, 1920); }

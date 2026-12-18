@@ -145,9 +145,9 @@ export default function spec() {
   X.shot(BM, tAnd7, tL8, { label: '15 his hand under the cold faucet', cam: camOn(p15, tAnd7, tL8, z15, 0.2, 1.6), people: [X.who('me', p15, [[tShoves - 0.25, 'faucet244', F15]])],
     fore: [(g, tl, v, t) => { const h = J(p15, 'faucet244', F15, tShoves - 0.25)(t); B.faucet(g, h[0], h[1] - 1.0 * p15.r, cnt15[1], 0.32 * p15.r); if (t > tShoves) B.stream(g, h[0], h[1] - 0.95 * p15.r, h[1] + 0.1 * p15.r, 0.12 * p15.r, t); B.redHand(g, h[0], h[1], 0.5 * p15.r, 1 - 0.6 * ss((t - tShoves - 0.6) / 1.0), t); }, layer(BM, 'vanity')] });
   // ---------- V16 'In the morning, his dad': at the bedroom door with his coffee, he stops and looks up (bed_door, morning) ----------
-  const p16 = X.place(BD, 'dadHead', 'dad', 'dad244', { up: tSees - 0.25 - (tL8 - 0.2) }, 0.25, -1), z16 = X.headZ(p16, 400), O16 = { up: tSees - 0.25 - (tL8 - 0.2) };
+  const p16 = X.place(BD, 'dadHead', 'dad', 'dad244', { up: tSees - 0.25 - (tL8 - 0.2) }, 0.25, -1), z16 = X.headZ(p16, 540), O16 = { up: tSees - 0.25 - (tL8 - 0.2) };
   X.whip(tL8, { dx: 150 });
-  X.shot(BD, tL8, tSees, { label: '16 morning: dad at the door with his coffee, looks up', cam: camOn(p16, tL8, tSees, z16, 0.2, 1.3), people: [X.who('dad', p16, [[tL8 - 0.2, 'dad244', O16]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [layer(BD, 'foot'), heldOn(p16, 'dad244', O16, tL8 - 0.2, B.coffeeDraw, 0.75)] });
+  X.shot(BD, tL8, tSees, { label: '16 morning: dad at the door with his coffee, looks up', cam: camOn(p16, tL8, tSees, z16, 0.2, 0.95), people: [X.who('dad', p16, [[tL8 - 0.2, 'dad244', O16]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [layer(BD, 'foot'), heldOn(p16, 'dad244', O16, tL8 - 0.2, B.coffeeDraw, 0.75)] });
   // ---------- V17 [board] 'sees a brown spot on the ceiling': the dried brown spot, morning sun, a drip falls ----------
   X.whip(tSees, { dy: -160 });
   X.board(B.ceilingBoard, tSees, tGag, { label: '17 board: the brown spot on the ceiling', bg: '#F2D8B0', o: { dry: 1 }, cam: X.KC(tSees, [[tSees, 540, 960, 1.0], [tGag, 540, 940, 1.08]], false) });
@@ -162,13 +162,13 @@ export default function spec() {
     for (let i = 0; i < 40; i++) { g.fillStyle = i % 3 ? '#FFD86A' : '#8AE0FF'; g.fillRect(x0 + ((i * 97 + seed * 31) % 100) / 100 * (x1 - x0), y0 + (0.55 + ((i * 61) % 45) / 100) * (y1 - y0), 0.02 * (x1 - x0), 0.03 * (y1 - y0)); } g.restore(); };
   const glassD = quadOf(KD, [-1.93, 1.08, -2.15], 0.36, 0.23), glassA = quadOf(KA, [-1.93, 1.08, -2.15], 0.36, 0.23), winA = quadOf(KA, [-0.65, 1.78, -2.59], 0.9, 0.72);
   const clkD = pt(KD, 'mwClock'), clkA = pt(KA, 'mwClock');
-  const inGlass = (g, Q, t, on, u) => { const xs = Q.map((q) => q[0]), ys = Q.map((q) => q[1]), x0 = min(...xs), x1 = max(...xs), y0 = min(...ys), y1 = max(...ys), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  const inGlass = (g, Q, t, on, u, mug = true) => { const xs = Q.map((q) => q[0]), ys = Q.map((q) => q[1]), x0 = min(...xs), x1 = max(...xs), y0 = min(...ys), y1 = max(...ys), cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
     g.save(); g.beginPath(); Q.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath(); g.clip(); g.fillStyle = on ? '#F2A23A' : '#5A3A2A'; g.fillRect(x0, y0, x1 - x0, y1 - y0);
-    const s = (y1 - y0) / 36; g.translate(cx + (on ? 0.18 * (x1 - x0) * sin(u * 1.6) : 0), cy + 0.12 * (y1 - y0)); g.scale(s, s); B.mugDraw(g); g.restore(); if (on) glow(g, cx, cy, 0.9 * (x1 - x0), 'rgba(255,190,90,0.8)', 0.5); };
+    const s = (y1 - y0) / 36; g.translate(cx + (on ? 0.2 * (x1 - x0) * sin(u * 3.4) : 0), cy + 0.12 * (y1 - y0)); g.scale(s * (on ? 0.75 + 0.25 * abs(cos(u * 3.4)) : 1), s); if (mug) B.mugDraw(g); g.restore(); if (on) glow(g, cx, cy, 0.9 * (x1 - x0), 'rgba(255,190,90,0.8)', 0.5); };
   const display = (g, c, txt, h) => { g.save(); g.fillStyle = '#0A1A12'; g.fillRect(c[0] - 1.6 * h, c[1] - 0.6 * h, 3.2 * h, 1.2 * h); g.fillStyle = '#5AFF9A'; fitText(g, txt, c[0], c[1], 3.0 * h, 1.0 * h, { col: '#5AFF9A', font: '700 {px}px "Courier New", monospace' }); g.restore(); glow(g, c[0], c[1], 2.4 * h, 'rgba(90,255,150,0.6)', 0.35); };
   regPlate(KD, (g, tl, v, so, t) => { const on = so.mwOn != null && t >= so.mwOn; inGlass(g, glassD, t, on, t); if (so.done != null) display(g, clkD, fr2(t) ? 'END' : '', 34); else display(g, clkD, on ? '12:00' : '12:00', 34); });
   const fr2 = (t) => ((t * 2) % 1) < 0.7;
-  regPlate(KA, (g, tl, v, so, t) => { nightIn(g, winA, 2); inGlass(g, glassA, t, false, t); display(g, clkA, '12:00', 18); });
+  regPlate(KA, (g, tl, v, so, t) => { nightIn(g, winA, 2); inGlass(g, glassA, t, false, t, t > tBut && t < tL5 + 0.3); display(g, clkA, '12:00', 18); });
   const winB = quadOf(BA, [0.55, 1.6, -2.205], 1.0, 0.9), barB = [X.proj(BA, [0.55, 2.05, -2.19]), X.proj(BA, [0.55, 1.15, -2.19])];   // the bedroom window glass (sets.js bedroom backWindow)
   regPlate(BA, (g, tl, v, so, t) => { (SE[BA] || []).forEach((f) => f()); nightIn(g, winB, 3); g.save(); g.strokeStyle = '#E0D8EE'; g.lineWidth = 0.05 * barB[0][2]; g.beginPath(); g.moveTo(barB[0][0], barB[0][1]); g.lineTo(barB[1][0], barB[1][1]); g.stroke(); g.restore(); });
   for (const a of [LA, LW, BD]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
