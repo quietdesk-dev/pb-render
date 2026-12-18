@@ -162,6 +162,7 @@ export default function spec() {
   // ---------- V16 [board] "unplugs the toaster,": dad's hand pulls the plug out of the patio outlet ----------
   X.whip(c15, { zoom: 0.16 });
   X.board(B.unplugBoard, c15, c16, { label: '16 board: dad unplugs it', bg: '#6C8FD8', o: { skin: CAST.dad.skin, sleeve: '#C0392B', pullAt: 0.12 }, cam: X.KC(c15, [[c15, 540, 960, 1.0], [c16, 540, 940, 1.06]], false) });
+  // run 2: the bagel lands ON the table top (run 1 landed on the cloth drape = floating)
   // ---------- V17 "flips it over, and the bagel falls right out.": dad at the patio table lifts the toaster, turns it over; the bagel drops onto the table ----------
   const YA = 'yard_a_dusk', oF = { liftAt: -0.3, flipAt: 0.02, dropAt: w(8, 'falls') - c16 }, qF = seated(YA, 'tblHip', 'dad', 'flip247', oF, 1), pF = qF.p, zF = X.headZ(pF, 380), yTab = pt(YA, 'tableTop')[1];
   const tPos = (t) => { const a = X.jointAt(pF, 'flip247', t - c16, oF, 'CF'), b = X.jointAt(pF, 'flip247', t - c16, oF, 'CB'); return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
@@ -169,7 +170,7 @@ export default function spec() {
   X.shot(YA, c16, END, { label: '17 dad flips it over, the bagel falls right out', cam: X.KC(c16, [[c16, pF.hx + 0.8 * pF.r, pF.hy + 2.0 * pF.r, zF * 0.92], [END, pF.hx + 0.9 * pF.r, pF.hy + 2.2 * pF.r, zF * 1.12]]),
     people: [X.who('dad', pF, [[c16, 'flip247', oF]])], fore: [layer(YA, 'patio'), (g, tl, v, t) => { const u = t - c16, W = 2.2 * pF.r, H = W * 0.62, P = tPos(t), fl = ss((u - oF.flipAt) / 0.35);
       B.toaster(g, P[0], P[1] + H * 0.35, W, { bagel: fl > 0.5 ? null : 0.55, flip: fl }); fists(g, [X.jointAt(pF, 'flip247', u, oF, 'CF'), X.jointAt(pF, 'flip247', u, oF, 'CB')].map((h, i) => [P[0] + (i ? -0.5 : 0.5) * W * pF.f, h[1] - 0.1 * pF.r]), pF.r, CAST.dad.skin);
-      const d = u - oF.dropAt; if (d > 0) { const y0 = P[1] + H * 0.85, yE = yTab + 0.55 * W, y = min(yE, y0 + 2600 * d * d), land = y >= yE, xb = P[0] + W * 0.45 * ss(d / 0.35); B.bagel(g, xb, y, 0.6 * W, land ? 0 : d * 5); } }] });
+      const d = u - oF.dropAt; if (d > 0) { const y0 = P[1] + H * 0.85, yE = yTab + 0.02 * W, y = min(yE, y0 + 2600 * d * d), land = y >= yE, xb = P[0] + W * 0.45 * ss(d / 0.35); B.bagel(g, xb, y, 0.6 * W, land ? 0 : d * 5); } }] });
   X.key(c16, END, 'toaster', (t) => { const P = tPos(t), W = 2.2 * pF.r; return [P[0] - W / 2, P[1] - 0.4 * W, P[0] + W / 2, P[1] + 0.6 * W]; });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));

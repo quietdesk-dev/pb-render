@@ -135,14 +135,14 @@ export function chestBoard(g, u, o = {}) {
   const SH = [880, 700], EL = [1000, 480], HA = [900, 250];
   g.lineCap = 'round'; for (const [w, c] of [[190, INK], [170, top]]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(SH[0], SH[1]); g.lineTo(EL[0], EL[1]); g.lineTo(HA[0], HA[1] + 60); g.stroke(); }
   g.fillStyle = INK; g.beginPath(); g.ellipse(HA[0], HA[1], 92, 82, 0, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(HA[0], HA[1], 80, 70, 0, 0, 7); g.fill();
-  fork(g, HA[0] - 20, HA[1] + 10, 640, -60, 34, 1);
+  fork(g, HA[0] - 20, HA[1] + 10, 700, 70, 34, 1);
   // the heart (behind the chest, glowing through) on his left = screen right of centre
   const H = [600, 1080], hs = 1 + 0.12 * hb * k;
   glow(g, H[0], H[1], 260 * hs, 'rgba(255,40,60,0.95)', 0.25 + 0.5 * k * hb);
   g.save(); g.translate(H[0], H[1]); g.scale(hs, hs); g.fillStyle = INK; g.beginPath(); g.moveTo(0, 120); g.bezierCurveTo(-200, -10, -120, -170, 0, -70); g.bezierCurveTo(120, -170, 200, -10, 0, 120); g.fill();
   g.fillStyle = '#E8303E'; g.scale(0.88, 0.88); g.beginPath(); g.moveTo(0, 120); g.bezierCurveTo(-200, -10, -120, -170, 0, -70); g.bezierCurveTo(120, -170, 200, -10, 0, 120); g.fill(); g.restore();
   // the current path: fork tines -> hand -> elbow -> shoulder -> across the chest -> heart
-  const P = [[660, -40], [HA[0], HA[1]], [EL[0], EL[1]], [SH[0], SH[1]], [760, 860], [H[0], H[1]]], n = P.length - 1, m = k * n, Q = [];
+  const P = [[720, 90], [HA[0], HA[1]], [EL[0], EL[1]], [SH[0], SH[1]], [760, 860], [H[0], H[1]]], n = P.length - 1, m = k * n, Q = [];
   for (let i = 0; i <= n; i++) { if (i <= m) Q.push(P[i]); else { const j = i - 1, f = m - j; if (f > 0) Q.push([lerp(P[j][0], P[i][0], f), lerp(P[j][1], P[i][1], f)]); break; } }
   if (Q.length > 1) bolt(g, Q, 22, u, 1);
   if (Q.length) { const e = Q[Q.length - 1]; sparks(g, e[0], e[1], 1.1, u, 0.9); }
