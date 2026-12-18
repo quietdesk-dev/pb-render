@@ -118,23 +118,25 @@ export function armInsert(g, x, y, r, t, skin, top) {
 // the punch close-up (board): on the field, a teammate's hand grips his splinted wrist and lifts the floppy hand; his other hand swings down and SLAPS it
 //   o = { lift: s when the lift starts, slap: s of the slap, skin: hero skin, skin2: teammate skin, top: jersey }
 export function slapBoard(g, u, o = {}) {
-  g.fillStyle = lin(g, 0, 0, 0, 900, [[0, '#5A2A9A'], [1, '#F08A4A']]); g.fillRect(0, 0, 1080, 1920);
-  for (let i = 0; i < 6; i++) { g.fillStyle = i % 2 ? '#3AB84A' : '#2EA040'; g.fillRect(0, 820 + i * 190, 1080, 190); }
-  g.strokeStyle = '#FFFFFF'; g.lineWidth = 26; g.beginPath(); g.moveTo(120, 900); g.lineTo(120, 420); g.lineTo(960, 420); g.lineTo(960, 900); g.stroke();
-  glow(g, 900, 300, 300, 'rgba(255,240,200,0.8)', 0.6);
-  const lift = ss((u - (o.lift ?? 0)) / 0.45), sl = o.slap ?? 1, hit = ss((u - sl + 0.22) / 0.22), back = ss((u - sl - 0.12) / 0.35), jolt = u > sl ? 24 * exp(-(u - sl) * 8) : 0;
-  const sk = o.skin || '#F2C6A0', sk2 = o.skin2 || '#7A4A2A', top = o.top || '#E8302A', s = 1.6;
+  g.fillStyle = lin(g, 0, 0, 0, 900, [[0, '#5A2A9A'], [1, '#F08A4A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 860, 260, 320, 'rgba(255,240,200,0.8)', 0.6);
+  for (let i = 0; i < 6; i++) { g.fillStyle = i % 2 ? '#3AB84A' : '#2EA040'; g.fillRect(0, 760 + i * 200, 1080, 200); }
+  g.strokeStyle = '#FFFFFF'; g.lineWidth = 22; g.beginPath(); g.moveTo(90, 820); g.lineTo(90, 380); g.lineTo(990, 380); g.lineTo(990, 820); g.stroke();
+  const lift = ss((u - (o.lift ?? 0)) / 0.45), sl = o.slap ?? 1, hit = ss((u - sl + 0.2) / 0.2), back = ss((u - sl - 0.1) / 0.35), jolt = u > sl ? 30 * exp(-(u - sl) * 8) : 0;
+  const sk = o.skin || '#F2C6A0', sk2 = o.skin2 || '#7A4A2A', top = o.top || '#E8302A';
   const limb = (P, Q, w, col) => { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = w + 14; g.beginPath(); g.moveTo(P[0], P[1]); g.lineTo(Q[0], Q[1]); g.stroke(); g.strokeStyle = col; g.lineWidth = w; g.stroke(); };
-  // his forearm (from the bottom left, the splint on it) and the floppy hand
-  const W = [lerp(380, 470, lift), lerp(1500, 1020, lift) + jolt], E = [W[0] - 260, W[1] + 520], ha = 0.35 + 0.25 * sin(u * 5) * (1 - hit) + 0.4 * (u > sl ? exp(-(u - sl) * 5) : 0);
-  limb([E[0] - 40, E[1] + 120], E, 130, top); limb(E, W, 110, sk); splint(g, E, W, [W[0] + 40, W[1] - 80], 260);
-  g.save(); g.translate(W[0], W[1]); g.rotate(PI - ha); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 95, 66, 100, 0, 0, 7); g.fill(); g.fillStyle = sk; g.beginPath(); g.ellipse(0, 95, 58, 92, 0, 0, 7); g.fill(); g.restore();
-  // the teammate's gripping hand around the wrist (from the right)
-  const G = [W[0] + 20, W[1] + 60]; limb([1200, G[1] + 260], [G[0] + 90, G[1] + 20], 120, top); limb([G[0] + 300, G[1] + 120], [G[0] + 70, G[1] + 20], 100, sk2);
-  g.fillStyle = INK; g.beginPath(); g.ellipse(G[0] + 30, G[1], 92, 66, -0.2, 0, 7); g.fill(); g.fillStyle = sk2; g.beginPath(); g.ellipse(G[0] + 30, G[1], 84, 58, -0.2, 0, 7); g.fill();
-  // the slapping hand swings down from the top right
-  const P0 = [940, 260], P1 = [W[0] + 60, W[1] - 120], k = hit * (1 - 0.5 * back), Hh = [lerp(P0[0], P1[0], k), lerp(P0[1], P1[1], k)];
-  limb([1220, -60], Hh, 100, sk2); g.save(); g.translate(Hh[0], Hh[1]); g.rotate(-0.6 - 0.5 * k); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 72, 104, 0, 0, 7); g.fill(); g.fillStyle = sk2; g.beginPath(); g.ellipse(0, 0, 64, 96, 0, 0, 7); g.fill(); g.restore();
-  if (u > sl - 0.02) { const a = exp(-(u - sl) * 3), R = 190 + 120 * (1 - a); g.save(); g.globalAlpha = a; g.translate(W[0] + 40, W[1] - 140); g.fillStyle = '#FFE14A'; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); for (let i = 0; i < 16; i++) { const r = i % 2 ? R * 0.5 : R, q = i * PI / 8; g.lineTo(cos(q) * r, sin(q) * r); } g.closePath(); g.fill(); g.stroke(); g.restore(); }
+  const blob = (x, y, rx, ry, a, col) => { g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, rx + 8, ry + 8, 0, 0, 7); g.fill(); g.fillStyle = col; g.beginPath(); g.ellipse(0, 0, rx, ry, 0, 0, 7); g.fill(); g.restore(); };
+  // his forearm from the bottom left (splint), lifted by the wrist
+  const W = [lerp(470, 500, lift), lerp(1500, 1060, lift) + jolt], E = [W[0] - 330, W[1] + 760], sway = 0.25 * sin(u * 6) * (1 - hit) + (u > sl ? 0.5 * exp(-(u - sl) * 5) * sin((u - sl) * 20) : 0);
+  limb(E, W, 160, sk); splint(g, E, W, [W[0] + 30, W[1] - 60], 330);
+  // the floppy hand hangs DOWN from the wrist (palm toward us), fingers drooping
+  const Hc = [W[0] + 40 * sin(sway) + 10, W[1] + 120 * cos(sway)]; blob(Hc[0], Hc[1], 78, 120, -sway, sk);
+  g.strokeStyle = 'rgba(0,0,0,0.3)'; g.lineWidth = 6; for (const d of [-30, 0, 30]) { g.beginPath(); g.moveTo(Hc[0] + d, Hc[1] + 40); g.lineTo(Hc[0] + d * 1.1, Hc[1] + 100); g.stroke(); }
+  // the teammate's grip around the wrist (his arm from the right)
+  limb([1180, W[1] + 330], [W[0] + 120, W[1] + 40], 150, sk2); limb([1180, W[1] + 330], [W[0] + 330, W[1] + 140], 170, top);
+  blob(W[0] + 50, W[1] + 10, 100, 78, -0.3, sk2); g.strokeStyle = 'rgba(0,0,0,0.35)'; g.lineWidth = 7; for (const d of [-40, -10, 20]) { g.beginPath(); g.moveTo(W[0] + 20 + d, W[1] - 40); g.lineTo(W[0] + 30 + d, W[1] + 40); g.stroke(); }
+  // the slapping hand swings in from the top right onto his palm
+  const P0 = [900, 330], P1 = [Hc[0] + 110, Hc[1] - 20], k = hit * (1 - 0.6 * back), Sh = [lerp(P0[0], P1[0], k), lerp(P0[1], P1[1], k)];
+  limb([1240, -120], Sh, 150, sk2); limb([1240, -120], [lerp(1240, Sh[0], 0.4), lerp(-120, Sh[1], 0.4)], 170, top); blob(Sh[0], Sh[1], 92, 130, 0.5 - 0.4 * k, sk2);
+  if (u > sl - 0.03) { const a = exp(-(u - sl) * 2.5), R = 170 + 110 * (1 - a); g.save(); g.globalAlpha = a; g.translate(Hc[0] + 60, Hc[1] - 10); g.fillStyle = '#FFE14A'; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); for (let i = 0; i < 16; i++) { const r = i % 2 ? R * 0.55 : R, q = i * PI / 8; g.lineTo(cos(q) * r, sin(q) * r); } g.closePath(); g.globalCompositeOperation = 'destination-over'; g.fill(); g.globalCompositeOperation = 'source-over'; g.stroke(); g.restore(); }
   grain(g, u); vig(g, 0.25);
 }
