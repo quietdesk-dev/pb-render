@@ -7,7 +7,7 @@ import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf } from './people.js';
 import * as B from '../lib/boards247.js';
 import { painGlow } from '../lib/boards239.js';
-const ANG = ['kitchen2_i', 'er2_a', 'bed_teen_a', 'kitchen2_d', 'er2_c', 'er2_b', 'yard_w_dusk', 'yard_a_dusk'];
+const ANG = ['kitchen2_i', 'er2_a', 'bed_teen_a', 'kitchen2_d', 'er2_c', 'er2_w', 'yard_w_dusk', 'yard_a_dusk'];
 const X = await S0('s247-made-toast', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const TOP = '#3A7BD5';
@@ -147,13 +147,13 @@ export default function spec() {
   X.whip(c11, { dx: -150 });
   X.shot(EC, c11, c12, { label: '12 his heart beats all wrong (ER, alarm)', so: { alarm: 1 }, cam: X.KC(c11, [[c11, p12.hx + 0.3 * p12.r, p12.hy + 1.5 * p12.r, z12 * 0.97], [c12, p12.hx + 0.3 * p12.r, p12.hy + 1.45 * p12.r, z12 * 1.04]]),
     people: [{ ...X.who('me', p12, [[c11, 'bed247', o12]], { clipBelow: p12.hy + p12.r * 0.95 }), front: true }], fore: [layer(EC, 'blanket'), layer(EC, 'rails'),
-      (g, tl, v, t) => { const b = max(0, sin(t * 11)) * max(0, sin(t * 4.3 + 1)); painGlow(g, CH[0], CH[1], 0.5 * p12.r, t, 0.7 + 0.6 * b); }] });
+      (g, tl, v, t) => { const b = max(0, sin(t * 11)) * max(0, sin(t * 4.3 + 1)), H = X.jointAt(p12, 'bed247', t - c11, o12, 'Hd'); painGlow(g, H[0], H[1] + 1.75 * p12.r, 0.5 * p12.r, t, 0.7 + 0.6 * b); }] });
   // ---------- V13 "In the ER, doctors watch his": the doctor standing straight at the bedside, eyes on the monitor (er2_w) ----------
-  const EB = 'er2_b', oD = {}, o13 = { ex: 'tired' }, pDc = X.place(EB, [-0.42, 1.62, -1.86], 'doc', 'doc247', oD, 0.25, 1), pW = X.place(EB, 'head', 'hero', 'bed247', o13, 0.25, -1);   // run 3: er2_b, the doctor stands BEHIND the bed (the mid layer hides his legs)
-  const zW = min(X.headZ(pW, 360), 1080 / (abs(pW.hx - pDc.hx) + 3.4 * pW.r)), cxW = (pW.hx + pDc.hx) / 2, cyW = (pW.hy + pDc.hy) / 2 + 0.9 * pW.r, clipMid = pt(EB, 'blanket')[1];
+  // run 3: the doctor ALONE, waist-up (legs out of frame), standing straight at the bedside, eyes up on the monitor (er2_w); the hero is in V12 just before
+  const EW = 'er2_w', oD = {}, pD = X.place(EW, 'nurse', 'doc', 'doc247', oD, 0.25, -1), zW = X.headZ(pD, 470);
   X.whip(c12, { dx: 150 });
-  X.shot(EB, c12, c13, { label: '13 in the ER, the doctor watches', cam: X.KC(c12, [[c12, cxW - 0.6 * pW.r, cyW, zW * 0.94], [c13, cxW - 0.5 * pW.r, cyW, zW * 1.01]]),
-    people: [X.who('doc', pDc, [[c12, 'doc247', oD]], { clipBelow: clipMid }), { ...X.who('me', pW, [[c12 - 1, 'bed247', o13]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EB, 'mid')] });
+  X.shot(EW, c12, c13, { label: '13 in the ER, the doctor watches', cam: X.KC(c12, [[c12, pD.hx - 0.5 * pD.r, pD.hy + 0.45 * pD.r, zW * 0.97], [c13, pD.hx - 0.5 * pD.r, pD.hy + 0.4 * pD.r, zW * 1.03]]),
+    people: [X.who('doc', pD, [[c12, 'doc247', oD]])], fore: [layer(EW, 'mid'), (g, tl, v, t) => glow(g, pD.hx - 2.5 * pD.r, pD.hy - 1.5 * pD.r, 3 * pD.r, 'rgba(90,255,140,0.6)', 0.25 + 0.1 * sin(t * 8))] });
   // ---------- V14 [board] "heartbeat on a monitor.": the monitor close: the wild line settles into a steady beat ----------
   X.whip(c13, { zoom: 0.16 });
   X.board(B.monitorBoard, c13, tGag, { label: '14 board: his heartbeat on the monitor', bg: '#14463C', cam: X.KC(c13, [[c13, 540, 960, 1.0], [tGag, 540, 960, 1.07]], false) });
