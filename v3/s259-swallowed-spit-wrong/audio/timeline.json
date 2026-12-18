@@ -1,0 +1,657 @@
+{
+ "s259_001": {
+  "start": 0.0,
+  "end": 3.605,
+  "onsets": [],
+  "text": "This guy swallowed his spit wrong and couldn't breathe. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "swallowed",
+    0.576,
+    0.976
+   ],
+   [
+    "his",
+    1.001,
+    1.076
+   ],
+   [
+    "spit",
+    1.126,
+    1.351
+   ],
+   [
+    "wrong",
+    1.401,
+    1.701
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "couldn't",
+    1.851,
+    2.051
+   ],
+   [
+    "breathe.",
+    2.101,
+    2.49
+   ],
+   [
+    "Here's",
+    2.801,
+    3.051
+   ],
+   [
+    "why.",
+    3.126,
+    3.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s259_002": {
+  "start": 3.605,
+  "end": 7.415,
+  "onsets": [],
+  "text": "On the couch, he's laughing at a video when his spit goes down the wrong pipe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    3.901,
+    4.001
+   ],
+   [
+    "the",
+    4.001,
+    4.051
+   ],
+   [
+    "couch,",
+    4.126,
+    4.451
+   ],
+   [
+    "he's",
+    4.526,
+    4.676
+   ],
+   [
+    "laughing",
+    4.751,
+    5.126
+   ],
+   [
+    "at",
+    5.176,
+    5.201
+   ],
+   [
+    "a",
+    5.201,
+    5.351
+   ],
+   [
+    "video",
+    5.351,
+    5.701
+   ],
+   [
+    "when",
+    5.726,
+    5.801
+   ],
+   [
+    "his",
+    5.826,
+    5.901
+   ],
+   [
+    "spit",
+    5.976,
+    6.251
+   ],
+   [
+    "goes",
+    6.301,
+    6.526
+   ],
+   [
+    "down",
+    6.576,
+    6.751
+   ],
+   [
+    "the",
+    6.776,
+    6.826
+   ],
+   [
+    "wrong",
+    6.876,
+    7.151
+   ],
+   [
+    "pipe.",
+    7.201,
+    7.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s259_003": {
+  "start": 7.415,
+  "end": 10.605,
+  "onsets": [],
+  "text": "He runs to the kitchen, but he can barely pull in any air.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.826,
+    7.901
+   ],
+   [
+    "runs",
+    7.951,
+    8.276
+   ],
+   [
+    "to",
+    8.326,
+    8.376
+   ],
+   [
+    "the",
+    8.401,
+    8.451
+   ],
+   [
+    "kitchen,",
+    8.501,
+    8.876
+   ],
+   [
+    "but",
+    8.926,
+    9.026
+   ],
+   [
+    "he",
+    9.051,
+    9.126
+   ],
+   [
+    "can",
+    9.176,
+    9.301
+   ],
+   [
+    "barely",
+    9.351,
+    9.651
+   ],
+   [
+    "pull",
+    9.726,
+    9.926
+   ],
+   [
+    "in",
+    9.951,
+    10.001
+   ],
+   [
+    "any",
+    10.026,
+    10.176
+   ],
+   [
+    "air.",
+    10.251,
+    10.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s259_004": {
+  "start": 10.605,
+  "end": 14.985,
+  "onsets": [],
+  "text": "Inside his throat, his vocal cords clamp shut to keep the spit out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    11.051,
+    11.426
+   ],
+   [
+    "his",
+    11.451,
+    11.576
+   ],
+   [
+    "throat,",
+    11.651,
+    12.001
+   ],
+   [
+    "his",
+    12.051,
+    12.176
+   ],
+   [
+    "vocal",
+    12.226,
+    12.55
+   ],
+   [
+    "cords",
+    12.626,
+    13.001
+   ],
+   [
+    "clamp",
+    13.051,
+    13.351
+   ],
+   [
+    "shut",
+    13.451,
+    13.651
+   ],
+   [
+    "to",
+    13.701,
+    13.751
+   ],
+   [
+    "keep",
+    13.801,
+    13.951
+   ],
+   [
+    "the",
+    13.976,
+    14.026
+   ],
+   [
+    "spit",
+    14.076,
+    14.301
+   ],
+   [
+    "out.",
+    14.351,
+    14.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s259_005": {
+  "start": 14.985,
+  "end": 18.275,
+  "onsets": [],
+  "text": "Every breath in makes a high squeak, and his dad runs in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    15.247,
+    15.497
+   ],
+   [
+    "breath",
+    15.572,
+    15.822
+   ],
+   [
+    "in",
+    15.872,
+    15.972
+   ],
+   [
+    "makes",
+    16.022,
+    16.222
+   ],
+   [
+    "a",
+    16.247,
+    16.272
+   ],
+   [
+    "high",
+    16.322,
+    16.547
+   ],
+   [
+    "squeak,",
+    16.622,
+    16.972
+   ],
+   [
+    "and",
+    17.022,
+    17.097
+   ],
+   [
+    "his",
+    17.122,
+    17.247
+   ],
+   [
+    "dad",
+    17.322,
+    17.622
+   ],
+   [
+    "runs",
+    17.672,
+    17.922
+   ],
+   [
+    "in.",
+    17.972,
+    18.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s259_006": {
+  "start": 18.275,
+  "end": 22.155,
+  "onsets": [],
+  "text": "After a few long seconds, the cords let go, and he gulps in air.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    18.672,
+    18.897
+   ],
+   [
+    "a",
+    18.922,
+    18.947
+   ],
+   [
+    "few",
+    18.997,
+    19.147
+   ],
+   [
+    "long",
+    19.197,
+    19.422
+   ],
+   [
+    "seconds,",
+    19.497,
+    19.847
+   ],
+   [
+    "the",
+    19.897,
+    19.947
+   ],
+   [
+    "cords",
+    20.022,
+    20.397
+   ],
+   [
+    "let",
+    20.447,
+    20.622
+   ],
+   [
+    "go,",
+    20.672,
+    20.997
+   ],
+   [
+    "and",
+    21.072,
+    21.147
+   ],
+   [
+    "he",
+    21.172,
+    21.247
+   ],
+   [
+    "gulps",
+    21.297,
+    21.572
+   ],
+   [
+    "in",
+    21.622,
+    21.722
+   ],
+   [
+    "air.",
+    21.797,
+    22.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s259_007": {
+  "start": 22.155,
+  "end": 25.535,
+  "onsets": [],
+  "text": "That night, he lies awake in bed, scared to swallow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    22.522,
+    22.697
+   ],
+   [
+    "night,",
+    22.747,
+    22.95
+   ],
+   [
+    "he",
+    23.122,
+    23.197
+   ],
+   [
+    "lies",
+    23.247,
+    23.497
+   ],
+   [
+    "awake",
+    23.547,
+    23.847
+   ],
+   [
+    "in",
+    23.897,
+    23.997
+   ],
+   [
+    "bed,",
+    24.047,
+    24.36
+   ],
+   [
+    "scared",
+    24.547,
+    24.872
+   ],
+   [
+    "to",
+    24.922,
+    24.997
+   ],
+   [
+    "swallow.",
+    25.072,
+    25.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s259_008": {
+  "start": 25.535,
+  "end": 30.45,
+  "onsets": [],
+  "text": "At school, he laughs while telling his friends the story, and his spit goes the wrong way again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    25.972,
+    26.072
+   ],
+   [
+    "school,",
+    26.147,
+    26.522
+   ],
+   [
+    "he",
+    26.597,
+    26.672
+   ],
+   [
+    "laughs",
+    26.722,
+    27.047
+   ],
+   [
+    "while",
+    27.072,
+    27.197
+   ],
+   [
+    "telling",
+    27.272,
+    27.572
+   ],
+   [
+    "his",
+    27.597,
+    27.722
+   ],
+   [
+    "friends",
+    27.772,
+    28.022
+   ],
+   [
+    "the",
+    28.047,
+    28.097
+   ],
+   [
+    "story,",
+    28.147,
+    28.547
+   ],
+   [
+    "and",
+    28.597,
+    28.672
+   ],
+   [
+    "his",
+    28.697,
+    28.772
+   ],
+   [
+    "spit",
+    28.847,
+    29.07
+   ],
+   [
+    "goes",
+    29.172,
+    29.347
+   ],
+   [
+    "the",
+    29.397,
+    29.472
+   ],
+   [
+    "wrong",
+    29.522,
+    29.797
+   ],
+   [
+    "way",
+    29.847,
+    30.022
+   ],
+   [
+    "again.",
+    30.072,
+    30.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

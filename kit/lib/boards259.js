@@ -60,8 +60,8 @@ export function pipeBoard(g, u, o = {}) { const push = 1 + 0.08 * ss(u / 1.0);
   if (inWP) glow(g, 628, 1160, 230, 'rgba(255,40,40,1)', 0.55 + 0.35 * (sin(u * 26) > 0 ? 1 : 0));
   drop(g, dx, dy, 34, sin(u * 18));
   g.restore();
-  tag(g, 'WINDPIPE', 700, 1470, 330, 110, 640, 1300, ss((u - 0.12) / 0.2));
-  tag(g, 'FOOD PIPE', 60, 1250, 330, 110, 470, 1300, ss((u - 0.12) / 0.2), '#FFFFFF');
+  tag(g, 'WINDPIPE', 720, 1180, 320, 110, 660, 1290, ss((u - 0.12) / 0.2));
+  tag(g, 'FOOD PIPE', 40, 1100, 330, 110, 470, 1280, ss((u - 0.12) / 0.2), '#FFFFFF');
   g.restore(); vig(g, 0.35, 520, 1250); grain(g, u); }
 
 // ---------- boards 2-4: looking down his throat at the vocal cords ----------
@@ -103,6 +103,6 @@ export function cordsBoard(g, u, o = {}) { const mode = o.mode || 'clamp', push 
     if (u > O) { const k = ss((u - O) / 0.4); for (let i = 0; i < 12; i++) { const ph = (u * 2.4 + i / 12) % 1, x = 540 + (i % 2 ? 1 : -1) * (20 + (i * 23) % 110) * k, y = lerp(380, 1250, ph);
       g.strokeStyle = `rgba(150,225,255,${0.95 * k * sin(PI * ph)})`; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y - 90); g.lineTo(x, y); g.stroke(); } } }
   g.restore();
-  if (mode === 'clamp') tag(g, 'VOCAL CORDS', 330, 1540, 420, 116, 470, 1150, ss((u - 0.25) / 0.25));
-  if (mode === 'open' && u > (o.openAt ?? 1.8)) tag(g, 'AIR', 420, 1560, 240, 110, 540, 1180, ss((u - (o.openAt ?? 1.8) - 0.15) / 0.2), '#9AE0FF');
+  if (mode === 'clamp') tag(g, 'VOCAL CORDS', 330, 220, 420, 116, 440, 820, ss((u - 0.25) / 0.25));
+  if (mode === 'open' && u > (o.openAt ?? 1.8)) tag(g, 'AIR', 420, 230, 240, 110, 540, 900, ss((u - (o.openAt ?? 1.8) - 0.15) / 0.2), '#9AE0FF');
   vig(g, 0.35, 520, 1250); grain(g, u); }
