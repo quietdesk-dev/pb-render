@@ -135,7 +135,7 @@ export function paperCup(g) { g.fillStyle = '#F6F4EE'; g.beginPath(); g.moveTo(-
 export function platter251(g, t = 0) { g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.ellipse(0, 0.5, 23, 3, 0, 0, 7); g.fill();
   g.fillStyle = '#F4F1EA'; g.beginPath(); g.ellipse(0, -2, 22, 3.6, 0, 0, 7); g.fill(); g.strokeStyle = '#B8B0A0'; g.lineWidth = 0.5; g.stroke();
   const rows = [[-15, -5, 5, 15], [-10, 0, 10], [-5, 5], [0]]; rows.forEach((r, j) => r.forEach((x) => { g.save(); g.translate(x, -6.5 - 6.5 * j); burgerDraw(g); g.restore(); }));
-  for (let i = 0; i < 3; i++) { const q = fr(t * 0.5 + i / 3); g.strokeStyle = `rgba(255,255,255,${0.45 * sin(q * PI)})`; g.lineWidth = 0.8; g.beginPath(); g.moveTo(-6 + i * 6, -28 - 10 * q); g.quadraticCurveTo(-4 + i * 6, -32 - 10 * q, -6 + i * 6, -36 - 10 * q); g.stroke(); } }
+ }
 // a soccer ball resting at y = r (centre at 0), r = 6
 export function soccerBall(g) { g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(0, 0, 6, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 0.4; g.stroke();
   g.fillStyle = '#1A1A22'; g.beginPath(); for (let a = 0; a < 5; a++) { const th = a / 5 * 2 * PI - PI / 2; g.lineTo(2 * cos(th), 2 * sin(th)); } g.fill();

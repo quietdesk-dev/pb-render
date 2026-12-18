@@ -10,12 +10,12 @@ const ANG = ['car_p', 'car_ps', 'kitchen2_i', 'car_w', 'car_s', 'field_a', 'stre
 const X = await S0('s251-ate-too-fast', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.h251 = { ...REAL_CAST.guyA, kind: 'tee', top: '#2F7FE0', pants: '#24283A' };      // blue soccer jersey; never change skin for a gag
-CAST.m251 = { ...REAL_CAST.girlE, top: '#F2B233' };                                    // mom: female cast, the hero's s6 skin + black hair (family ruling)
+CAST.m251 = { ...REAL_CAST.girlA, skin: REAL_CAST.guyA.skin, top: '#F2B233' };         // mom: female cast (long hair), the hero's s6 skin + black hair (family ruling)
 CAST.f251 = { ...REAL_CAST.guyB };                                                     // the friend (light skin, blond: clearly not the hero)
 // ---------- acts (seated or standing via o: calmWatch(t, o) keeps o.seated) ----------
 const lowB = (P, dx = 14) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + dx, S[1] + 56], 0.2); };
-const chestOf = (P) => { const S = shoulderOf(P), H = headOf(P); return [lerp(S[0], H[0], 0.5) + 8, S[1] + 30]; };
-const neckOf = (P) => { const S = shoulderOf(P), H = headOf(P); return [lerp(S[0], H[0], 0.55) + 8, lerp(S[1], H[1], 0.55) + 4]; };
+const chestOf = (P) => { const S = shoulderOf(P), M = mouthOf(P); return [M[0] - 6, S[1] + 32]; };   // gate 1: the headOf-based x put the seated palm off the body
+const neckOf = (P) => { const M = mouthOf(P); return [M[0] - 4, M[1] + 14]; };
 // a big bite: the fist brings the burger (drawn at CF by the spec) to his mouth on each o.bites time, then he chews (no held prop: no WRIST flip)
 ACTIONS.bite251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthOf(P), S = shoulderOf(P); let near = 0; for (const b of o.bites || [0.3]) near = max(near, ss((t - b + 0.35) / 0.3) * (1 - ss((t - b - 0.08) / 0.3)));
   reach(P, 'F', [lerp(S[0] + 30, M0[0] + 12, near), lerp(S[1] + 30, M0[1] + 9, near)], 0.6); P.hF = 'fist'; lowB(P);
@@ -37,7 +37,7 @@ ACTIONS.sip251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthO
   const T = k2 > 0 ? [lerp(atM[0], atC[0], k2), lerp(atM[1], atC[1], k2)] : [lerp(lap[0], atM[0], k1), lerp(lap[1], atM[1], k1)];
   reach(P, 'F', T, 0.7); P.hF = 'fist'; lowB(P); P.head += 0.14 * up + 0.04 * k1 * (1 - k2); P.lean += 0.06 * up; P.mouth = 0.55 * up; P.mouthO = 1; P.ex = up > 0.2 ? 'pain' : (k2 > 0.5 ? 'worried' : 'calm'); return P; };
 // in the passenger seat: the cup held under his chin, the head hangs, drool drips (drawn by the spec)
-ACTIONS.drool251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthOf(P); reach(P, 'F', [M0[0] + 10, M0[1] + 30], 0.7); P.hF = 'fist'; lowB(P);
+ACTIONS.drool251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthOf(P); reach(P, 'F', [M0[0] + 3, M0[1] + 36], 0.7); P.hF = 'fist'; lowB(P);
   P.head += 0.14 + 0.03 * sin(t * 2.4); P.lean += 0.05 + 0.03 * sin(t * 6); P.mouth = 0.22; P.mouthO = 1; P.ex = 'sad'; return P; };
 // the clinic: the doctor (seated on the stool) feeds the scope with both hands at chest height, small push-pull strokes
 ACTIONS.scopeDoc251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), f = 3 * sin(max(0, t - 0.3) * 2 * PI * 1.1);
@@ -141,8 +141,8 @@ export default function spec() {
   // ---------- V14 while he drools into a cup (car_ps, the rider profile) ----------
   const D14 = {}, q14 = sit(CS2, carRider(X, CS2, 'h251', -1, 'drool251', D14)), p14 = q14.p, z14 = X.headZ(p14, 420);
   const drool = (g, tl, v, t) => { const M = mouthAt(p14, 'drool251', q14.o, t14 - 1, t), C = X.jointAt(p14, 'drool251', t - t14 + 1, q14.o, 'CF'), top = C[1] - 0.85 * p14.r;
-    g.strokeStyle = 'rgba(215,240,255,0.85)'; g.lineWidth = 0.05 * p14.r; g.beginPath(); g.moveTo(M[0], M[1]); g.lineTo(M[0] + 0.02 * p14.r, lerp(M[1], top, 0.6 + 0.2 * sin(t * 3))); g.stroke();
-    const q = ((t - t14) * 1.3) % 1; g.fillStyle = 'rgba(215,240,255,0.95)'; g.beginPath(); g.ellipse(M[0] + 0.02 * p14.r, lerp(M[1] + 0.3 * p14.r, top, q), 0.05 * p14.r, 0.08 * p14.r, 0, 0, 7); g.fill(); };
+    g.strokeStyle = 'rgba(215,240,255,0.85)'; g.lineWidth = 0.05 * p14.r; g.beginPath(); const L = 0.55 + 0.2 * sin(t * 3); g.moveTo(M[0], M[1]); g.lineTo(lerp(M[0], C[0], L), lerp(M[1], top, L)); g.stroke();
+    const q = ((t - t14) * 1.3) % 1; g.fillStyle = 'rgba(215,240,255,0.95)'; g.beginPath(); g.ellipse(lerp(M[0], C[0], 0.3 + 0.7 * q), lerp(M[1] + 0.3 * p14.r, top, q), 0.05 * p14.r, 0.08 * p14.r, 0, 0, 7); g.fill(); };
   X.shot(CS2, t14, tL8, { label: '14 he drools into a cup (riding)', cam: X.KC(t14, [[t14, p14.hx + 0.9 * p14.r * p14.f, p14.hy + 1.3 * p14.r, z14 * 0.98], [tL8, p14.hx + 0.85 * p14.r * p14.f, p14.hy + 1.25 * p14.r, z14 * 1.05]]),
     people: [X.who('me', p14, [[t14 - 1, 'drool251', q14.o]])], fore: [layer(CS2, 'console'), cupAt(p14, 'drool251', q14.o, t14 - 1), drool] });
   keyAt(t14, tL8, 'cup', p14, 'drool251', q14.o, t14 - 1, 'CF', 0.35 * p14.r, 0.4 * p14.r, -0.2 * p14.r);
@@ -164,11 +164,11 @@ export default function spec() {
   X.shot(KB, tL9, tGag, { label: '17 when he gets home (relieved at the table)', cam: X.KC(tL9, [[tL9, p17.hx + 0.2 * p17.r, p17.hy + 1.0 * p17.r, z17 * 0.97], [tGag, p17.hx + 0.2 * p17.r, p17.hy + 0.95 * p17.r, z17 * 1.04]]),
     people: [X.who('me', p17, [[tL9, 'home251', {}]], { clipBelow: tb17 })], fore: [layer(KB, 'mid')] });
   // ---------- V18 THE GAG (hard cut, music stops): mom behind the island, a tall platter of burgers ON the island, ta-da on 'burgers' ----------
-  const M18 = { at: tBurgers - tGag - 0.1 }, pM = island('m251', 'mom251', M18), zM = X.headZ(pM, 400), sP = 3.4 * pM.r / 44, plX = pM.hx + 0.1 * pM.r;
+  const M18 = { at: tBurgers - tGag - 0.1 }, pM = island('m251', 'mom251', M18), zM = X.headZ(pM, 400), sP = 1.6 * pM.r / 34, plX = pM.hx + 0.1 * pM.r;
   const platter = (g, tl, v, t) => { g.save(); g.translate(plX, yIs); g.scale(sP, sP); B.platter251(g, t); g.restore(); };
   X.shot(KI, tGag, END, { label: '18 gag: mom made burgers for dinner', cam: X.KC(tGag, [[tGag, pM.hx, pM.hy + 1.7 * pM.r, zM * 1.0], [END, pM.hx, pM.hy + 1.6 * pM.r, zM * 1.06]]),
     people: [X.who('mom', pM, [[tGag - 0.3, 'mom251', M18]], { clipBelow: clipK })], fore: [layer(KI, 'island'), platter] });
-  X.key(tGag, END, 'platter', () => [plX - 23 * sP, yIs - 34 * sP, plX + 23 * sP, yIs + 1]);
+  X.key(tGag, END, 'platter', () => [plX - 23 * sP, yIs - 33 * sP, plX + 23 * sP, yIs + 1]);
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
