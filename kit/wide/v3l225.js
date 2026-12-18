@@ -46,7 +46,7 @@ ACTIONS.gaspBed225 = (t, o = {}) => { const P = ACTIONS.bedHead(t, o); P.mouth =
 ACTIONS.relief225 = (t, o) => { const P = ACTIONS.bedHead(t, o); P.head += 0.12 * sin(t * 2.3); P.lean += 0.04 * sin(t * 2.3 + 0.8); P.mouth = 0.2 + 0.2 * max(0, sin(t * 2.3)); return P; };
 // the nurse: the syringe comes in toward him and back, she nods
 ACTIONS.shot225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.5) * (0.85 + 0.15 * sin(t * 3)), T = o.tgt || [S[0] + 56, S[1] + 36]; holdAt(P, 'F', 'syr225', [lerp(S[0] + 30, T[0], k), lerp(S[1] + 30, T[1], k)], 0); P.grips.push({ side: 'F', name: 'syr225' });
-  reach(P, 'B', [S[0] + 16, S[1] + 52], 0.2); P.lean += 0.08 * k; P.head += 0.06 * sin(t * 3.4); P.ex = 'determined'; P.mouth = 0.1; return P; };
+  reach(P, 'B', [S[0] + 16, S[1] + 52], 0.2); P.lean += 0.03 * k; P.head += 0.06 * sin(t * 3.4); P.ex = 'determined'; P.mouth = 0.1; return P; };
 // seated on the log holding the paper plate (front hand), the back hand under it
 ACTIONS.plate225 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), b = 3 * sin(t * 2.2); P.lean += 0.05 * sin(t * 2.2); P.head += 0.07 * sin(t * 3.1); holdAt(P, 'F', 'plate225', [S[0] + 36, S[1] + 46 + b], 0); P.grips.push({ side: 'F', name: 'plate225' });
   reach(P, 'B', [S[0] + 26, S[1] + 52 + b], 0.4); P.ex = t > (o.scare ?? 99) ? 'scared' : 'happy'; P.mouth = t > (o.scare ?? 99) ? 0.35 : 0.2; return P; };
@@ -144,7 +144,7 @@ export default function spec() {
   X.shot(CP, tER, tL8, { label: '13 to the ER (riding, choking)', cam: X.KC(tER, [[tER, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.5 * pP.r, zP * 0.98], [tL8, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.45 * pP.r, zP * 1.04]]),
     people: [X.who('me', pP, [[tER - 1, qP.act, qP.o]])], fore: [layer(CP, 'console'), neckGlow(pP, 'choke', qP.o, tER - 1, () => 0.65)] });
   // ---------- V14 a nurse gives him a shot (er2_w, the nurse at the bed with the syringe) ----------
-  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'gaspBed225', BH, 0.25, 1), nur = X.place(EW, [-0.5, 1.62, -1.72], 'nurseA', 'shot225', {}, 0.25, 1), NS = { tgt: toRig(nur, [pW.hx - 0.9 * pW.r, pW.hy + 1.0 * pW.r]) };
+  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'gaspBed225', BH, 0.25, 1), nur = X.place(EW, [-0.5, 1.62, -1.72], 'nurseA', 'shot225', {}, 0.25, 1), NS = { tgt: toRig(nur, [pW.hx - 1.0 * pW.r, pW.hy + 1.7 * pW.r]) };
   const zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - nur.hx) + 3.2 * pW.r)), cxW = (pW.hx + nur.hx) / 2, cyW = (pW.hy + nur.hy) / 2 + 0.9 * pW.r;
   X.whip(tL8, { dx: 150 });
   X.shot(EW, tL8, tAnd8, { label: '14 a nurse gives him a shot', cam: X.KC(tL8, [[tL8, cxW, cyW, zW * 0.97], [tAnd8, cxW, cyW - 10, zW * 1.04]]),
