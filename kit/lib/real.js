@@ -126,8 +126,8 @@ export function drawReal(g, J, P, C, t, a) {
   // eyes: BIG, the SAME size (the EYES check), brows that read at phone size
   const bl = blinkAt(t, a.seed || 1), op = ex[0] * bl, wide = P.ex === 'shocked' || P.ex === 'scared', sq = P.ex === 'pain' ? 0.5 : ex[2] > 0.6 ? 0.28 : 0;
   const ix = 0.6 + 1.6 * y - 1.4 * (P.lookCam || 0) + (yaw < 0 ? 0 : 0), iy = (P.head > 0.3 ? 1.2 : 0) - 1.9 * (P.lookUp || 0), EXs = [c - 10.5 * (1 - 0.1 * y), c + 10.5 * (1 - 0.25 * y)], ey = -1.5;
-  P._eyes = []; for (const x of EXs) P._eyes.push(eye(g, x, ey, C, P.shutEye != null && x === EXs[P.shutEye] ? 0 : P.ex === 'pain' ? min(op, 0.35) : op, ix, iy, sq, wide));
-  if (P.shutEye != null) { const si = P.shutEye, sx = EXs[si]; P._eyes[si] = P._eyes[1 - si];   // W1e s222 opt-in: ONE eye glued shut (the EYES check sees two equal eyes); same skin, no redness
+  P._eyes = []; for (const x of EXs) P._eyes.push(eye(g, x, ey, C, P.shutEye != null && x === EXs[yaw < 0 ? 1 - P.shutEye : P.shutEye] ? 0 : P.ex === 'pain' ? min(op, 0.35) : op, ix, iy, sq, wide));
+  if (P.shutEye != null) { const si = yaw < 0 ? 1 - P.shutEye : P.shutEye, sx = EXs[si]; P._eyes[si] = P._eyes[1 - si];   // W1e s222 opt-in: ONE eye glued shut (the EYES check sees two equal eyes); same skin, no redness
     if (P.cream) { ell(g, sx, ey + 0.5, 9.5 * P.cream, 7.5 * P.cream, 0, 'rgba(255,248,214,0.92)'); ell(g, sx - 2.5, ey - 2, 3.2 * P.cream, 1.6 * P.cream, -0.3, 'rgba(255,255,255,0.95)'); }
     else if (!P.patch) { ell(g, sx, ey + 0.9, 6.8, 1.5, 0, 'rgba(255,255,236,0.75)'); circ(g, sx - 2.6, ey + 0.4, 0.9, '#FFFFFF'); circ(g, sx + 3.4, ey + 1.1, 0.6, '#FFFFFF'); }   // the glue bead along the lid line
     if (P.patch) { line(g, [[sx - 7, ey - 3], [-26 + 8 * y, -13]], '#1A1A1E', 1.6); line(g, [[sx + 7, ey - 4], [27, -16]], '#1A1A1E', 1.6); ell(g, sx, ey + 0.5, 8.6, 7.6, 0, '#1A1A1E'); ell(g, sx - 2.2, ey - 2.2, 2.6, 1.3, -0.4, 'rgba(255,255,255,0.25)'); } }
