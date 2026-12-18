@@ -40,6 +40,9 @@ ACTIONS.bedUp247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
   P.lean += -0.06 + 0.02 * br; P.head += 0.05 + 0.03 * sin(t * 1.7); reach(P, 'F', [S[0] + 28, S[1] + 46 + 2 * br], 1.0); reach(P, 'B', [S[0] + 20, S[1] + 56 + 2 * br], 1.0); P.hF = P.hB = 'palm';
   P.ex = o.ex || 'pain'; P.mouth = o.mouth ?? 0.15;
   if (o.shake) { P.lean += 0.025 * sin(t * 26); P.head += 0.025 * sin(t * 23); } return P; };
+// bed247 {ex, shake}: in the bed (bedHead), so bed.js draws the shoulders, both arms on the blanket and the body under it (run 3: the propped rig floated)
+ACTIONS.bed247 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: o.ex || 'pain', lookAt: [[0, 0]] }); P.ex = o.ex || 'pain'; P.mouth = 0.15 + 0.1 * max(0, sin(t * 3));
+  if (o.shake) { P.head += 0.04 * sin(t * 23); P.lean += 0.02 * sin(t * 26); } return P; };
 // doc247: standing straight at the bedside, hands together at the waist, eyes up at the monitor
 ACTIONS.doc247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P);
   reach(P, 'F', [S[0] + 30, S[1] + 40], 0.6); reach(P, 'B', [S[0] + 22, S[1] + 44], 0.6); P.head += 0.02 * sin(t * 2); P.lookUp = 0.6; P.ex = 'focus'; P.mouth = 0.1; return P; };
@@ -56,7 +59,8 @@ export default function spec() {
   const J = (p, act, o, t0, name) => (t) => X.jointAt(p, act, t - t0, o, name);
   // fists gripping a held toaster (drawn over its front so the grip reads; the rig hands sit behind it)
   const fists = (g, H, r, skin) => { for (const h of H) { g.fillStyle = INK; g.beginPath(); g.ellipse(h[0], h[1], 0.27 * r, 0.23 * r, 0, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(h[0], h[1], 0.22 * r, 0.18 * r, 0, 0, 7); g.fill(); } };
-  const propped = (ang, who, act, o, f = 1, dy = 2.8) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
+  const propped = (ang, who, act, o, f = 1, dy = 2.2) =>   // run-3 fix (not rendered): kidA is smaller than s239's guyE; at 2.8 his torso ended in a stub ABOVE the blanket (floating). Lower him so the hips go under the blanket
+    { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'almost') - 0.05, c2 = w(2, 'Late') - 0.05, c3 = w(2, 'he') - 0.05, c4 = w(2, 'gets') - 0.05, c5 = w(3, 'but') - 0.05, c6 = w(4, 'He') - 0.05, c7 = w(4, 'and') - 0.05;
   const c8 = w(4, 'wire') + 0.35, c9 = w(5, 'and') - 0.05, c10 = w(6, 'The') - 0.05, c11 = w(6, 'and') - 0.05, c12 = w(7, 'In') - 0.05, c13 = w(7, 'heartbeat') - 0.05;
@@ -75,10 +79,10 @@ export default function spec() {
       (g, tl, v, t) => { B.toaster(g, T1.x, T1.y, T1.W, { bagel: 0.55, glow: 1 }); B.smoke(g, T1.x, T1.y - T1.W * 0.62, p1.r / 90, t, 0.9); B.sparks(g, T1.x, T1.y - T1.W * 0.62, p1.r / 160, t, 0.5 + 0.5 * max(0, sin(t * 9))); }] });
   X.key(0, c1, 'toaster', () => [T1.x - T1.W / 2, T1.y - T1.W * 0.62, T1.x + T1.W / 2, T1.y]);
   // ---------- V2 "almost died." flash-forward: propped up in the ER bed, the monitor alarm (er2_a) ----------
-  const EA = 'er2_a', o2 = { ex: 'pain', shake: 1 }, p2 = propped(EA, 'hero', 'bedUp247', o2), z2 = X.headZ(p2, 380);
+  const EA = 'er2_a', o2 = { ex: 'pain', shake: 1 }, p2 = X.place(EA, 'head', 'hero', 'bed247', o2, 0.25, 1), z2 = X.headZ(p2, 380);
   X.whip(c1, { dx: 150 });
   X.shot(EA, c1, c2, { label: '2 almost died. Here\'s what happened (ER flash-forward, alarm)', so: { alarm: 1 }, cam: X.KC(c1, [[c1, p2.hx + 0.3 * p2.r, p2.hy + 1.5 * p2.r, z2 * 0.95], [c2, p2.hx + 0.3 * p2.r, p2.hy + 1.4 * p2.r, z2 * 1.04]]),
-    people: [X.who('me', p2, [[c1 - 1, 'bedUp247', o2]], { clipBelow: p2.hy + 3.7 * p2.r })], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
+    people: [{ ...X.who('me', p2, [[c1 - 1, 'bed247', o2]], { clipBelow: p2.hy + p2.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V3 "Here's what happened. Late for school,": the bedroom wall clock spins to 7:55 (bed_teen_a, morning) ----------
   const BD = 'bed_teen_a', CK = pt(BD, 'clock'), Rc = 0.16 * ppm(BD, 'clock'), zC = 1.7, cyC = max(CK[1] + 160, 960 / zC + 8);
   X.whip(c2, { dx: -150 });
@@ -139,17 +143,17 @@ export default function spec() {
   X.key(c10, c11, 'toaster', () => [T11.x - T11.W / 2, T11.y - T11.W * 0.62, T11.x + T11.W / 2, T11.y]);
   X.shake(w(6, 'jolts'), 14, 0.35);
   // ---------- V12 "and his heart beats all wrong.": the ER bed (er2_c), the monitor alarm, his chest glows red in an uneven beat ----------
-  const EC = 'er2_c', o12 = { ex: 'pain', shake: 1 }, p12 = propped(EC, 'hero', 'bedUp247', o12), z12 = X.headZ(p12, 400);
+  const EC = 'er2_c', o12 = { ex: 'pain', shake: 1 }, p12 = X.place(EC, 'head', 'hero', 'bed247', o12, 0.25, 1), z12 = X.headZ(p12, 400), CH = pt(EC, 'chest');
   X.whip(c11, { dx: -150 });
   X.shot(EC, c11, c12, { label: '12 his heart beats all wrong (ER, alarm)', so: { alarm: 1 }, cam: X.KC(c11, [[c11, p12.hx + 0.3 * p12.r, p12.hy + 1.5 * p12.r, z12 * 0.97], [c12, p12.hx + 0.3 * p12.r, p12.hy + 1.45 * p12.r, z12 * 1.04]]),
-    people: [X.who('me', p12, [[c11, 'bedUp247', o12]], { clipBelow: p12.hy + 3.7 * p12.r })], fore: [layer(EC, 'blanket'), layer(EC, 'rails'),
-      (g, tl, v, t) => { const H = X.jointAt(p12, 'bedUp247', t - c11, o12, 'Hd'), b = max(0, sin(t * 11)) * max(0, sin(t * 4.3 + 1)); painGlow(g, H[0] + 0.35 * p12.r * p12.f, H[1] + 2.3 * p12.r, 0.5 * p12.r, t, 0.4 + 0.9 * b); }] });
+    people: [{ ...X.who('me', p12, [[c11, 'bed247', o12]], { clipBelow: p12.hy + p12.r * 0.95 }), front: true }], fore: [layer(EC, 'blanket'), layer(EC, 'rails'),
+      (g, tl, v, t) => { const b = max(0, sin(t * 11)) * max(0, sin(t * 4.3 + 1)); painGlow(g, CH[0], CH[1], 0.45 * p12.r, t, 0.4 + 0.9 * b); }] });
   // ---------- V13 "In the ER, doctors watch his": the doctor standing straight at the bedside, eyes on the monitor (er2_w) ----------
-  const EW = 'er2_w', oD = {}, pD = X.place(EW, 'nurse', 'doc', 'doc247', oD, 0.25, -1), o13 = { ex: 'tired' }, pW = propped(EW, 'hero', 'bedUp247', o13);
-  const zW = X.headZ(pD, 340), cxW = (pD.hx + pW.hx) / 2 - 0.4 * pW.r, cyW = (pD.hy + pW.hy) / 2 + 0.9 * pW.r;
+  const EW = 'er2_w', oD = {}, pD = X.place(EW, [-0.5, 1.62, -1.72], 'doc', 'doc247', oD, 0.25, 1), o13 = { ex: 'tired' }, pW = X.place(EW, 'head', 'hero', 'bed247', o13, 0.25, 1);   // run 3: the doctor stands BEHIND the bed (s225 nurse spot), the bed hides his legs
+  const zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - pD.hx) + 3.2 * pW.r)), cxW = (pW.hx + pD.hx) / 2, cyW = (pW.hy + pD.hy) / 2 + 0.9 * pW.r;
   X.whip(c12, { dx: 150 });
   X.shot(EW, c12, c13, { label: '13 in the ER, the doctor watches', cam: X.KC(c12, [[c12, cxW, cyW, zW * 0.96], [c13, cxW, cyW, zW * 1.04]]),
-    people: [X.who('me', pW, [[c12, 'bedUp247', o13]], { clipBelow: pW.hy + 3.7 * pW.r }), { ...X.who('doc', pD, [[c12, 'doc247', oD]]), front: true }], fore: [layer(EW, 'mid')] });
+    people: [X.who('doc', pD, [[c12, 'doc247', oD]], { clipBelow: pt(EW, 'blanket')[1] }), { ...X.who('me', pW, [[c12 - 1, 'bed247', o13]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
   // ---------- V14 [board] "heartbeat on a monitor.": the monitor close: the wild line settles into a steady beat ----------
   X.whip(c13, { zoom: 0.16 });
   X.board(B.monitorBoard, c13, tGag, { label: '14 board: his heartbeat on the monitor', bg: '#14463C', cam: X.KC(c13, [[c13, 540, 960, 1.0], [tGag, 540, 960, 1.07]], false) });
