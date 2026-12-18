@@ -63,7 +63,7 @@ export default function spec() {
   X.key(0, tAlmost, 'phone', (t) => { const h = JX(p1, 'text242', W1, T1, 'CF')(t); return [h[0] - 0.5 * p1.r, h[1] - 0.6 * p1.r, h[0] + 0.5 * p1.r, h[1] + 0.4 * p1.r]; });
   // ---------- V2 almost died: flash-forward to the ER bed, head bandage, the monitor alarm (er2_a) ----------
   const propped = (ang, who, act, o, f = 1, dy = 1.05) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
-  const EA = 'er2_a', oE = { ex: 'asleep' }, pE = propped(EA, 'hero', 'bedUp242', oE), zE = X.headZ(pE, 400);
+  const EA = 'er2_a', oE = { ex: 'asleep' }, pE = propped(EA, 'hero', 'bedUp242', oE), zE = X.headZ(pE, 400); seat(EA, { p: pE, act: 'bedUp242', o: oE });   // the bed under his hips (SIT check)
   X.whip(tAlmost, { dx: 150 });
   X.shot(EA, tAlmost, tHere, { label: '2 almost died (ER flash-forward, alarm)', so: { alarm: 1 }, cam: X.KC(tAlmost, [[tAlmost, pE.hx - 0.3 * pE.r, pE.hy + 1.6 * pE.r, zE * 0.93], [tHere, pE.hx - 0.2 * pE.r, pE.hy + 1.5 * pE.r, zE * 1.04]]),
     people: [X.who('me', pE, [[tAlmost - 2, 'bedUp242', oE]], { clipBelow: pE.hy + 3.3 * pE.r })], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
@@ -127,6 +127,7 @@ export default function spec() {
   X.board(BX.blackBoard, tAnd7, tL8, { label: '14 board: everything goes black (POV)', bg: '#2E7BFF', diagram: false, o: { closeAt: tEvery - tAnd7 }, cam: X.KC(tAnd7, [[tAnd7, 540, 960, 1.0], [tL8, 540, 960, 1.06]], false) });
   // ---------- V15 in the ER, doctors find a: the wide, him in the bed, the doctor beside him points at his leg (er2_w) ----------
   const EW = 'er2_w', oW = { ex: 'tired' }, pW0 = X.place(EW, 'head', 'hero', 'bedUp242', oW, 0.25, 1), pW = propped(EW, 'hero', 'bedUp242', oW), pDw = X.place(EW, [pW0.hx - 2.7 * pW0.r, pW0.hy - 2.6 * pW0.r, ppm(EW, 'head') * 0.95], 'doc', 'point', {}, 0.25, 1), zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - pDw.hx) + 3.4 * pW.r));
+  seat(EW, { p: pW, act: 'bedUp242', o: oW });
   const cxW = (pW.hx + pDw.hx) / 2, cyW = (pW.hy + pDw.hy) / 2 + 1.3 * pW.r, clipWm = pt(EW, 'bedEdge')[1];
   X.whip(tL8, { dx: 150 });
   X.shot(EW, tL8, tBroken, { label: '15 in the ER, the doctor checks him', so: { calm: 1 }, cam: X.KC(tL8, [[tL8, cxW, cyW, zW * 0.95], [tBroken, cxW, cyW - 0.1 * pW.r, zW * 1.04]]),
@@ -150,8 +151,8 @@ export default function spec() {
   X.shot(DA, tGag, END, { label: '19 gag: the friends get "running a little late"', cam: X.KC(tGag, [[tGag, cxD + 90, 1650, 0.95], [END, cxD + 90, 1640, 0.98]]),
     people: friends(tGag - 0.4, 'holdShow', HS, 'calmWatch', { ex: 'shocked' }), fore: [layer(DA, 'mid'), bub] });
   // ---------- plates: the ER alarm / calm monitor, the red hand, the speed streaks, the crosswalk ----------
-  regPlate(EA, (g, tl, v, so, t) => { const M = pt(EA, 'monitor'); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); else glow(g, M[0], M[1], 300, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
-  regPlate(EW, (g, tl, v, so, t) => { const M = pt(EW, 'monitor'); glow(g, M[0], M[1], 260, 'rgba(80,255,140,0.8)', 0.3 + 0.1 * sin(t * 3)); });
+  regPlate(EA, (g, tl, v, so, t) => { (SE[EA] || []).forEach((f) => f()); const M = pt(EA, 'monitor'); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); else glow(g, M[0], M[1], 300, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
+  regPlate(EW, (g, tl, v, so, t) => { (SE[EW] || []).forEach((f) => f()); const M = pt(EW, 'monitor'); glow(g, M[0], M[1], 260, 'rgba(80,255,140,0.8)', 0.3 + 0.1 * sin(t * 3)); });
   regPlate(SB, (g, tl, v, so, t) => { if (so.red) BX.redHandGlow(g, sig[0] + 60, sig[1], 240, t); });
   regPlate(CD, (g, tl, v, so, t) => { (SE[CD] || []).forEach((f) => f()); if (so.fast) for (let i = 0; i < 9; i++) { const y = 400 + 140 * i, x = ((t * 2600 + 377 * i) % 2400) - 400; g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 10; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 420, y); g.stroke(); } });
   regPlate(CS, () => (SE[CS] || []).forEach((f) => f()));
