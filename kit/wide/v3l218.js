@@ -111,10 +111,10 @@ export default function spec() {
   X.whip(tShows, { zoom: 0.16 });
   X.board(B.xrayBoard, tShows, tL7, { label: '13 board: the X-ray, the gut packed solid', bg: '#1450B0', cam: X.KC(tShows, [[tShows, 540, 960, 1.0], [tL7, 540, 1060, 1.1]], false) });
   // ---------- V14 surgeons pull out eleven pounds of poop: a masked surgeon heaves up a big LIDDED bucket on 'pull', '11 LB' pops on 'eleven' (er2_b) [W2b: was the hall_b doors] ----------
-  const EB = 'er2_b', LO = { at: tPull - tL7 }, pU = X.place(EB, 'doc', 'surg', 'lift218', LO, 0.25, 1), zU = X.headZ(pU, 470), bW = 2.3 * pU.r;
+  const EB = 'er2_b', LO = { at: tPull - tL7 }, pU = X.place(EB, 'nurse', 'surg', 'lift218', LO, 0.25, -1), zU = X.headZ(pU, 430), bW = 2.3 * pU.r;
   const bAt = (t) => { const a = X.jointAt(pU, 'lift218', t - tL7, LO, 'CF'), b = X.jointAt(pU, 'lift218', t - tL7, LO, 'CB'); return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
   X.whip(tL7, { dx: 150 });
-  X.shot(EB, tL7, tHeavy, { label: '14 surgeons pull out eleven pounds (the lidded bucket, 11 LB)', cam: X.KC(tL7, [[tL7, pU.hx + 0.9 * pU.r, pU.hy + 520 / zU, zU * 0.97], [tHeavy, pU.hx + 0.9 * pU.r, pU.hy + 500 / (zU * 1.05), zU * 1.05]]),
+  X.shot(EB, tL7, tHeavy, { label: '14 surgeons pull out eleven pounds (the lidded bucket, 11 LB)', cam: X.KC(tL7, [[tL7, pU.hx - 0.6 * pU.r, pU.hy + 560 / zU, zU * 0.97], [tHeavy, pU.hx - 0.6 * pU.r, pU.hy + 560 / (zU * 1.04), zU * 1.04]]),
     people: [X.who('surg', pU, [[tL7, 'lift218', LO]])], fore: [layer(EB, 'mid'), (g, tl, v, t) => { const [bx, by] = bAt(t); B.bucket(g, bx, by, bW, cl((t - tEleven) / 0.3)); }] });
   X.tops(tL7, tHeavy, [(g, tl, v, t) => scrubs(g, pU, 'lift218', LO, tL7, t, '#5FC8E0', '#CFEFF8')]);
   X.key(tL7, tHeavy, 'bucket', (t) => { const [bx, by] = bAt(t ?? tL7); return [bx - 0.62 * bW, by - 0.15 * bW, bx + 0.62 * bW, by + 1.3 * bW]; });
