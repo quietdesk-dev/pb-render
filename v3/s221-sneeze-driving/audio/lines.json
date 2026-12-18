@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s221_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sneezed at sixty miles an hour. Here's what happened.",
+  "file": "audio/s221_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s221_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drives out of a dark tunnel, straight into bright sun.",
+  "file": "audio/s221_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s221_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The sudden light tickles his nose, and he sneezes hard.",
+  "file": "audio/s221_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s221_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His eyes slam shut for a second.",
+  "file": "audio/s221_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s221_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At sixty miles an hour, that's almost ninety feet, blind.",
+  "file": "audio/s221_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s221_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The car drifts across the lane and clips a pickup truck.",
+  "file": "audio/s221_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s221_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He spins off the road into a farm stand full of pumpkins.",
+  "file": "audio/s221_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s221_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The airbag hits him, but he climbs out okay.",
+  "file": "audio/s221_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s221_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A paramedic shines a light in his eyes, and he sneezes right in her face.",
+  "file": "audio/s221_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

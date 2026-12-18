@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s217_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat on the toilet and got bitten. Here's what happened.",
+  "file": "audio/s217_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s217_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At six a.m., he sits down half asleep and feels a sharp bite.",
+  "file": "audio/s217_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s217_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps up and sees a five-foot python curled in the bowl.",
+  "file": "audio/s217_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s217_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police show up, and a snake expert drags it out.",
+  "file": "audio/s217_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s217_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the neighbor's pet, and it probably came up through the pipes.",
+  "file": "audio/s217_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s217_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Pythons have no venom, so at the hospital, they just clean his bite.",
+  "file": "audio/s217_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s217_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he finds out the neighbor has ten more snakes.",
+  "file": "audio/s217_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s217_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he checks the bowl with a flashlight every time, even on airplanes.",
+  "file": "audio/s217_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

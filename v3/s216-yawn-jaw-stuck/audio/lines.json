@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s216_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy yawned so wide, his jaw got stuck. Here's what happened.",
+  "file": "audio/s216_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s216_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In class, the teacher puts on a two-hour movie about rocks.",
+  "file": "audio/s216_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s216_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten minutes in, he lets out a giant yawn.",
+  "file": "audio/s216_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s216_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His jaw slides out of its joint and locks wide open.",
+  "file": "audio/s216_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s216_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't close his mouth or talk, and he starts drooling.",
+  "file": "audio/s216_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s216_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole class turns around and stares.",
+  "file": "audio/s216_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s216_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom drives him to the ER, mouth hanging open.",
+  "file": "audio/s216_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s216_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A doctor pushes his jaw back in and says no big yawns for weeks.",
+  "file": "audio/s216_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s216_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day in class, the teacher puts on part two.",
+  "file": "audio/s216_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

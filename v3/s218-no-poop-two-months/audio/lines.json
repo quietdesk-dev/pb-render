@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s218_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy didn't poop for two months. Here's what happened.",
+  "file": "audio/s218_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s218_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The school bathroom is so gross, he holds it all day.",
+  "file": "audio/s218_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s218_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home it hurts too much, so he holds it again.",
+  "file": "audio/s218_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s218_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Week by week, his gut stretches, and the urge goes away.",
+  "file": "audio/s218_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s218_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By week six, his belly is so swollen, it squeezes his lungs.",
+  "file": "audio/s218_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s218_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At week eight, he collapses. The ER X-ray shows his gut packed solid.",
+  "file": "audio/s218_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s218_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Surgeons pull out eleven pounds of poop, heavier than a newborn baby.",
+  "file": "audio/s218_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s218_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he finally goes on his own, his mom tells the family chat, and Grandma sends a thumbs-up.",
+  "file": "audio/s218_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

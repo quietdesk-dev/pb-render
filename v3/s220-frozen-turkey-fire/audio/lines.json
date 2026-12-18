@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s220_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy fried a turkey and set his house on fire. Here's what happened.",
+  "file": "audio/s220_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s220_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Thanksgiving, he heats a big pot of oil next to his garage.",
+  "file": "audio/s220_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s220_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The turkey is still frozen inside, but the guests are almost here.",
+  "file": "audio/s220_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s220_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lowers it in anyway.",
+  "file": "audio/s220_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s220_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ice turns to steam, and the oil foams over the pot.",
+  "file": "audio/s220_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s220_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It hits the flame, and a fireball shoots up.",
+  "file": "audio/s220_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s220_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The flames jump to the garage, then climb the roof.",
+  "file": "audio/s220_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s220_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Fire trucks pull up, and the firefighters put it out.",
+  "file": "audio/s220_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s220_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Dinner is pizza on the front lawn. The turkey's still frozen in the middle.",
+  "file": "audio/s220_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

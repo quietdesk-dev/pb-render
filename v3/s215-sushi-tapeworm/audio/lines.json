@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s215_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate sushi and pulled a worm out of his body. Here's what happened.",
+  "file": "audio/s215_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s215_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He catches a wild salmon and makes raw sushi without freezing it first.",
+  "file": "audio/s215_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s215_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Tiny worms hiding in the meat survive, and one starts growing in his gut.",
+  "file": "audio/s215_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s215_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Months later, his stomach won't stop cramping.",
+  "file": "audio/s215_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s215_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then, in the bathroom, something is hanging out of him.",
+  "file": "audio/s215_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s215_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pulls, and it keeps coming.",
+  "file": "audio/s215_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s215_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a tapeworm, five feet long, as long as his bathtub.",
+  "file": "audio/s215_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s215_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, a single pill kills what's left.",
+  "file": "audio/s215_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s215_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Friends ask about the biggest thing he caught that summer. It wasn't the salmon.",
+  "file": "audio/s215_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

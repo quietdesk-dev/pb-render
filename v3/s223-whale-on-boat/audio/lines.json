@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s223_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went whale watching, and a whale landed on the boat. Here's what happened.",
+  "file": "audio/s223_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s223_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On a small tour boat, he holds up his phone.",
+  "file": "audio/s223_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s223_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The captain steers closer to a humpback.",
+  "file": "audio/s223_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s223_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the whale leaps out of the water, right beside them.",
+  "file": "audio/s223_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s223_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It weighs about as much as three school buses.",
+  "file": "audio/s223_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s223_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It slams down on the front of the boat.",
+  "file": "audio/s223_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s223_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's thrown into the ocean, and a giant fin sweeps past him.",
+  "file": "audio/s223_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s223_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Another boat pulls him out, phone gone.",
+  "file": "audio/s223_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s223_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, the news shows the other boat's photo: the whale midair, and him flying off the deck.",
+  "file": "audio/s223_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
