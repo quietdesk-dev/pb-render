@@ -6,7 +6,7 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, standOn, 
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, legTo, holdAt } from './people.js';
 import * as B from '../lib/boards249.js';
-const ANG = ['bed_teen_s', 'er2_a', 'living_orb', 'bath_m', 'bath_s', 'bed_teen_a', 'bath_w', 'er2_w', 'er2_c', 'class_a'];
+const ANG = ['bed_teen_s', 'er2_a', 'living_orb', 'bath_m', 'bath_s', 'bed_teen_a', 'bath_w', 'er2_b', 'er2_c', 'class_a'];
 const X = await S0('s249-too-many-push-ups', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.h249 = { ...REAL_CAST.guyA, kind: 'sweater', top: '#1FA89A', pants: '#2A2E5A' };   // never change skin for a gag (red flush = a glow, same skin)
@@ -53,7 +53,7 @@ ACTIONS.wow249 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), 
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
-  const body = (p, act, o) => { const a = X.jointAt(p, act, 0, o, 'AB'), h = X.jointAt(p, act, 0, o, 'Hd'), x0 = min(a[0], h[0]) - 1.3 * p.r, x1 = max(a[0], h[0]) + 1.3 * p.r; return { cx: (x0 + x1) / 2, z: 1080 / ((x1 - x0) * 1.06), fy: p.y }; };
+  const body = (p, act, o) => { const a = X.jointAt(p, act, 0, o, 'AB'), h = X.jointAt(p, act, 0, o, 'Hd'), x0 = min(a[0], h[0]) - (p.f < 0 ? 2.4 : 1.3) * p.r, x1 = max(a[0], h[0]) + (p.f > 0 ? 2.4 : 1.3) * p.r; return { cx: (x0 + x1) / 2, z: 1080 / ((x1 - x0) * 1.06), fy: p.y }; };
   const basket = (p) => (g) => { const k = p.sc, bx = p.x - 98 * k * p.f, by = p.y + 2 * k, W = 64 * k, H = 44 * k; g.save(); g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.ellipse(bx, by, 0.6 * W, 0.08 * W, 0, 0, 7); g.fill();
     g.fillStyle = '#F0F0F4'; g.beginPath(); g.ellipse(bx - 0.18 * W, by - H, 0.3 * W, 0.16 * W, 0.2, 0, 7); g.fill(); g.fillStyle = '#F2C230'; g.beginPath(); g.ellipse(bx + 0.15 * W, by - H * 1.02, 0.28 * W, 0.15 * W, -0.3, 0, 7); g.fill();
     g.fillStyle = INK; g.beginPath(); g.roundRect(bx - W / 2 - 3, by - H - 3, W + 6, H + 6, 8 * k); g.fill(); g.fillStyle = '#2F7FE0'; g.beginPath(); g.roundRect(bx - W / 2, by - H, W, H, 7 * k); g.fill();
@@ -93,9 +93,9 @@ export default function spec() {
   X.shot(BM, tL4, tSwell, { label: '6 next day: sore at the mirror', cam: X.KC(tL4, [[tL4, p6.hx, p6.hy + 1.5 * p6.r, z6 * 0.97], [tSwell, p6.hx, p6.hy + 1.45 * p6.r, z6 * 1.05]]),
     people: [X.who('me', p6, [[tL4, 'sore249', S6]])], fore: [layer(BM, 'vanity')] });
   // ---------- V7 swell up hard and tight: SWOLLEN on the toilet lid, the arm can't bend (bath_s, 68 deg from the mirror) ----------
-  const BT = 'bath_s', q7 = seated(BT, 'loHip', 'h249b', 'stiff249', {}, -1), SO = q7.o, p7 = q7.p, z7 = X.headZ(p7, 360);
+  const BT = 'bath_s', q7 = seated(BT, 'loHip', 'h249b', 'stiff249', {}, -1), SO = q7.o, p7 = q7.p, z7 = X.headZ(p7, 400);
   X.whip(tSwell, { dx: 150 });
-  X.shot(BT, tSwell, tL5, { label: '7 swollen arms + chest, the arm will not bend', cam: X.KC(tSwell, [[tSwell, p7.hx - 0.3 * p7.r, p7.hy + 1.9 * p7.r, z7 * 0.96], [tL5, p7.hx - 0.3 * p7.r, p7.hy + 1.8 * p7.r, z7 * 1.04]]),
+  X.shot(BT, tSwell, tL5, { label: '7 swollen arms + chest, the arm will not bend', cam: X.KC(tSwell, [[tSwell, p7.hx - 0.3 * p7.r, p7.hy + 1.4 * p7.r, z7 * 0.96], [tL5, p7.hx - 0.3 * p7.r, p7.hy + 1.35 * p7.r, z7 * 1.04]]),
     people: [X.who('me', p7, [[tSwell, 'stiff249', SO]])], fore: [armGlow(p7, 'stiff249', SO, tSwell, (t) => 0.35 * ss((t - tSwell - 0.2) / 0.5))] });
   // ---------- V8 [board] inside: the fibers snap, brown specks spill ----------
   X.whip(tL5, { zoom: 0.16 });
@@ -124,12 +124,12 @@ export default function spec() {
   X.whip(tJunk, { zoom: 0.16 });
   X.board(B.kidneyBoard, tJunk, tHosp, { label: '12 board: kidney filters clog', bg: '#F2A0B0', cam: X.KC(tJunk, [[tJunk, 540, 960, 1.0], [tHosp, 540, 990, 1.07]], false) });
   // ---------- V13 the hospital: the nurse (standing straight) at the IV bag, he lies in bed (er2_w two-shot) ----------
-  const EW = 'er2_w', RB = { exAt: [[0, 'tired']] }, pW = X.place(EW, 'head', 'h249b', 'rest249', RB, 0.25, 1), iv = pt(EW, 'iv'), nur = X.place(EW, 'doc', 'nurseA', 'iv249', {}, 0.25, 1);
+  const EW = 'er2_b', RB = { exAt: [[0, 'tired']] }, pW = X.place(EW, 'head', 'h249b', 'rest249', RB, 0.25, 1), iv = pt(EW, 'iv'), nur = X.place(EW, 'nurse', 'nurseA', 'iv249', {}, 0.25, -1);
   const NV = {};
-  const zW = min(X.headZ(pW, 300), 1000 / (abs(pW.hx - nur.hx) + 4.4 * pW.r)), cxW13 = (pW.hx + nur.hx) / 2, cyW13 = max(nur.hy, pW.hy) + 1.6 * pW.r - 960 / zW;
+  const zW = min(X.headZ(pW, 330), 1500 / (abs(pW.hy - nur.hy) + 3.6 * pW.r), 1000 / (abs(pW.hx - nur.hx) + 3.2 * pW.r)), cxW13 = (pW.hx + nur.hx) / 2, cyW13 = (pW.hy + nur.hy) / 2 + 0.4 * pW.r;
   X.whip(tHosp, { dx: 150 });
-  X.shot(EW, tHosp, tFor, { label: '13 the ER: the nurse at his IV', cam: X.KC(tHosp, [[tHosp, cxW13, cyW13, zW * 0.97], [tFor, cxW13, cyW13 - 10, zW * 1.03]]),
-    people: [X.who('nurse', nur, [[tHosp, 'iv249', NV]], { clipBelow: pt(EW, 'blanket')[1] }), { ...X.who('me', pW, [[tHosp - 1, 'rest249', RB]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
+  X.shot(EW, tHosp, tFor, { label: '13 the ER: the nurse beside his bed, IV fluids', cam: X.KC(tHosp, [[tHosp, cxW13, cyW13, zW * 0.97], [tFor, cxW13, cyW13 - 10, zW * 1.03]]),
+    people: [X.who('nurse', nur, [[tHosp, 'iv249', NV]]), { ...X.who('me', pW, [[tHosp - 1, 'rest249', RB]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
   // ---------- V14 for days: the IV bag insert, drips falling, the light cycles day / night (er2_a) ----------
   const ivA = pt(EA, 'iv'), kA = ppm(EA, 'iv'), zI = min(2.4, 1080 / (0.55 * kA));
   const drips = (g, tl, v, t) => { const cyc = 0.5 + 0.5 * sin((t - tFor) * 5.5); g.save(); g.globalAlpha = 0.35 * cyc; g.fillStyle = '#101848'; g.fillRect(ivA[0] - kA, ivA[1] - kA, 2 * kA, 2 * kA); g.restore();
