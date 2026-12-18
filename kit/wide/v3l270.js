@@ -53,6 +53,8 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
   const rigY = (p, Y) => (Y - p.y) / p.sc;
+  // armOver: redraw a whole arm (shoulder S -> elbow E -> hand H) on top: skin upper arm with the tee's short sleeve, forearm, fist (a hand on a table top / a held paper stays attached)
+  const armOver = (g, S, E, H, r, fk = 1.25) => { forearm(g, S, E, r, HE.skin); g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.4 * r; const M = [lerp(S[0], E[0], 0.4), lerp(S[1], E[1], 0.4)]; g.beginPath(); g.moveTo(S[0], S[1]); g.lineTo(M[0], M[1]); g.stroke(); g.strokeStyle = CAST.hero.top; g.lineWidth = 0.33 * r; g.stroke(); g.restore(); forearm(g, E, H, r, HE.skin); fist(g, H[0], H[1], r * fk, HE.skin); };
   const castOn = (p, act, o, t0) => (g, a, b, t) => { const E = X.jointAt(p, act, t - t0, o, 'EF'), H = X.jointAt(p, act, t - t0, o, 'CF'); cast(g, E, H, p.r, 1); };
   // ---- word times (exact cloud words) ----
   const tPun = w(1, 'punched') + 0.07, c1 = w(1, 'he') - 0.05, c2 = w(2, 'At') - 0.05, c3 = w(2, 'and') - 0.05, tF = w(2, 'F'), c4 = w(3, 'His') - 0.05, tSlam = w(3, 'slams') + 0.06, c5 = w(3, 'behind') - 0.05, tCrk = w(3, 'cracks');
@@ -63,7 +65,7 @@ export default function spec() {
   const q1 = seated(KB, 'seatHip', 'hero', 'slam270', O1, 1), p1 = q1.p, z1 = X.headZ(p1, 420), H1 = X.jointAt(p1, 'slam270', tPun + 0.02, q1.o, 'CF'), jmp = (t, at) => max(0, sin(cl((t - at) / 0.32) * PI));
   X.shot(KB, 0, c1, { label: '1 he punches the kitchen table (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.7 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97], [c1, p1.hx + 0.7 * p1.r, p1.hy + 1.4 * p1.r, z1 * 1.06]]),
     people: [{ ...X.who('me', p1, [[0, 'slam270', q1.o]]), yaw: 0.3 }], fore: [layer(KB, 'mid'), (g, tl, v, t) => { B.plateSet(g, H1[0] + 0.8 * p1.r, tbK - 0.05 * p1.r, p1.r / 190, jmp(t, tPun)); B.laptopBack(g, p1.hx - 1.0 * p1.r, tbK - 0.05 * p1.r, 1.2 * p1.r, t, 0.15 * p1.r * jmp(t, tPun)); }] });
-  X.tops(0, c1, [(g, a, b, t) => { const E = X.jointAt(p1, 'slam270', t, q1.o, 'EF'), H = X.jointAt(p1, 'slam270', t, q1.o, 'CF'); forearm(g, E, H, p1.r, HE.skin); fist(g, H[0], H[1], p1.r * 1.25, HE.skin); }, (g, a, b, t) => { const k = ss((t - tPun) / 0.06) * (1 - ss((t - tPun - 0.3) / 0.3)); if (k > 0) glow(g, H1[0], H1[1], 1.1 * p1.r, 'rgba(255,230,120,0.95)', 0.7 * k); }]);
+  X.tops(0, c1, [(g, a, b, t) => { const S = X.jointAt(p1, 'slam270', t, q1.o, 'S'), E = X.jointAt(p1, 'slam270', t, q1.o, 'EF'), H = X.jointAt(p1, 'slam270', t, q1.o, 'CF'); armOver(g, S, E, H, p1.r); }, (g, a, b, t) => { const k = ss((t - tPun) / 0.06) * (1 - ss((t - tPun - 0.3) / 0.3)); if (k > 0) glow(g, H1[0], H1[1], 1.1 * p1.r, 'rgba(255,230,120,0.95)', 0.7 * k); }]);
   X.shake(tPun + 0.02, 20, 0.3);
   // ---------- V2 "he broke his hand. Here's why." (clinic_c flash-forward): standing, the lime splint held up, sorry face ----------
   const CC = 'clinic_c', p2 = X.place(CC, [900, 1330, ppm(CC, 'docHead')], 'hero', 'castUp270', {}, 0.25, 1), z2 = X.headZ(p2, 420);
@@ -85,7 +87,7 @@ export default function spec() {
   const zI = z1 * 1.9, F5 = [H1[0], tbK - 0.3 * p1.r], E5 = [F5[0] - 1.0 * p1.r, F5[1] - 3.4 * p1.r], fistAt = (t) => { const k = ss((t - tSlam + 0.16) / 0.16), up = [F5[0] - 0.3 * p1.r, F5[1] - 1.7 * p1.r]; return [lerp(up[0], F5[0], k), lerp(up[1], F5[1], k)]; };
   X.whip(c4, { dx: 150 });
   X.shot(KB, c4, c5, { label: '5 his fist slams down (table insert)', cam: X.KC(c4, [[c4, F5[0] + 0.4 * p1.r, F5[1] - 0.6 * p1.r, zI * 0.96], [c5, F5[0] + 0.4 * p1.r, F5[1] - 0.5 * p1.r, zI * 1.04]]), people: [],
-    fore: [layer(KB, 'mid'), (g, tl, v, t) => { const j = jmp(t, tSlam); B.plateSet(g, F5[0] + 1.3 * p1.r, tbK - 0.05 * p1.r, p1.r / 190, j); const H = fistAt(t); forearm(g, E5, H, p1.r * 1.25, HE.skin); fist(g, H[0], H[1], p1.r * 1.8, HE.skin);
+    fore: [layer(KB, 'mid'), (g, tl, v, t) => { const j = jmp(t, tSlam); B.plateSet(g, F5[0] + 1.3 * p1.r, tbK - 0.05 * p1.r, p1.r / 190, j); const H = fistAt(t); forearm(g, E5, H, p1.r * 0.95, HE.skin); fist(g, H[0], H[1], p1.r * 2.0, HE.skin);
       const k = ss((t - tSlam) / 0.05) * (1 - ss((t - tSlam - 0.3) / 0.3)); if (k > 0) glow(g, F5[0], F5[1], 1.0 * p1.r, 'rgba(255,230,120,0.95)', 0.7 * k); }] });
   X.key(c4, c5, 'fist', (t) => { const H = fistAt(t ?? c4), s = 0.4 * p1.r; return [H[0] - s, H[1] - s, H[0] + s, H[1] + s]; });
   X.shake(tSlam + 0.01, 22, 0.35);
@@ -143,7 +145,7 @@ export default function spec() {
   X.whip(c15, { dx: 150 });
   X.shot(CO, c15, END, { label: '16 he got a B (the paper, the splint)', so: OR16.so, cam: X.KC(c15, [[c15, p16.hx + 0.5 * p16.r, p16.hy + 1.0 * p16.r, z16 * 0.98], [END, p16.hx + 0.5 * p16.r, p16.hy + 0.95 * p16.r, z16 * 1.04]]),
     people: [{ ...X.who('me', p16, [[c15, 'gotB270', o16]], { clipBelow: 2012 }), yawAt: OR16.yawAt }] });
-  X.tops(c15, END, [castOn(p16, 'gotB270', o16, c15), (g, a, b, t) => { const P = pap(t); B.gradePaper(g, P[0], P[1], 1.15 * p16.r, 0.06 * sin(t * 3), t, ss((t - tB + 0.05) / 0.3)); fist(g, P[2][0], P[2][1], p16.r * 1.2, HE.skin); }]);
+  X.tops(c15, END, [castOn(p16, 'gotB270', o16, c15), (g, a, b, t) => { const P = pap(t); const tt = t - c15, S = X.jointAt(p16, 'gotB270', tt, o16, 'S'), E = X.jointAt(p16, 'gotB270', tt, o16, 'EB'); armOver(g, S, E, P[2], p16.r, 1.2); B.gradePaper(g, P[0], P[1], 1.15 * p16.r, 0.06 * sin(t * 3), t, ss((t - tB + 0.05) / 0.3)); fist(g, P[2][0], P[2][1], p16.r * 1.2, HE.skin); }]);
   X.key(c15, END, 'paper', (t) => { const P = pap(t ?? c15), r = p16.r; return [P[0] - 0.6 * r, P[1] - 0.75 * r, P[0] + 0.6 * r, P[1] + 0.75 * r]; });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
