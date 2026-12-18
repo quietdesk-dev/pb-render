@@ -40,8 +40,9 @@ ACTIONS.chomp261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), gp = o.g
   P.head = 0.06 + 0.12 * near; P.lean += 0.04 * near; holdAt(P, 'F', 'bacon261', [lerp(M0[0] + 22, M0[0] + 13, near), lerp(M0[1] + 12, M0[1] + 4, near)], 0); P.grips.push({ side: 'F', name: 'bacon261' });
   reach(P, 'B', [S[0] + 14, S[1] + 60], 0.2); P.mouth = 0.7 * ss((near - 0.4) / 0.4) * (ph < 0.35 ? 1 : 0); P.chew = ph > 0.4 ? 1 : 0; P.chewT = t; P.ex = 'happy'; return P; };
 // cramp261: seated on the toilet lid, both hands pressed on the belly, hunched forward in pain, rocking
-ACTIONS.cramp261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss(t / 0.3), rk = sin(t * 2 * PI * 0.9);
-  P.lean += (0.16 + 0.05 * rk) * k; P.head += (0.12 + 0.04 * rk) * k; reach(P, 'F', [S[0] + 24, S[1] + 48], 0.5); reach(P, 'B', [S[0] + 16, S[1] + 52], 0.5); P.hF = P.hB = 'palm';
+ACTIONS.cramp261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0 }), k = ss(t / 0.3), rk = sin(t * 2 * PI * 0.9);
+  P.lean += (0.16 + 0.05 * rk) * k; P.head += (0.12 + 0.04 * rk) * k; const S = shoulderOf(P);   // lean first, then the hands (a soft reach to pre-lean targets pulls him back upright)
+  reach(P, 'F', [S[0] + 22, S[1] + 50], 0.5, false); reach(P, 'B', [S[0] + 14, S[1] + 54], 0.5, false); P.hF = P.hB = 'palm';
   P.ex = 'pain'; P.mouth = 0.25 + 0.1 * max(0, rk); return P; };
 // present261: the friend behind the couch holds the salad bowl out in front with both hands, beaming, a small bounce
 ACTIONS.present261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 3 * sin(t * 6) * (1 - ss((t - 0.8) / 0.4));
@@ -98,7 +99,7 @@ export default function spec() {
   X.shot(BM, c6, c7, { label: '7 days later cramps double him over (sink)', cam: X.KC(c6, [[c6, p7.hx - 0.2 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97], [c7, p7.hx - 0.1 * p7.r, p7.hy + 1.55 * p7.r, z7 * 1.04]]),
     people: [X.who('me', p7, [[c6, 'bellyClutch', O7]])], fore: [layer(BM, 'vanity')] });
   // ---------- V8 "and he can't leave the bathroom." (bath_s): hunched on the closed toilet lid, clutching his belly, rocking ----------
-  const BS = 'bath_s', O8 = {}, q8 = seated(BS, 'loHip', 'hero', 'cramp261', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 340);
+  const BS = 'bath_s', O8 = { dangle: 1 }, q8 = seated(BS, 'loHip', 'hero', 'cramp261', O8, -1), p8 = q8.p, z8 = X.headZ(p8, 340);
   X.whip(c7, { dx: 150 });
   X.shot(BS, c7, c8, { label: "8 he can't leave the bathroom (toilet lid)", cam: X.KC(c7, [[c7, p8.hx - 0.4 * p8.r, p8.hy + 2.0 * p8.r, z8 * 0.97], [c8, p8.hx - 0.4 * p8.r, p8.hy + 1.95 * p8.r, z8 * 1.04]]),
     people: [X.who('me', p8, [[c7 - 0.2, 'cramp261', q8.o]])] });

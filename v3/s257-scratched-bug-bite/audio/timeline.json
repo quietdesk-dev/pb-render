@@ -1,0 +1,632 @@
+{
+ "s257_001": {
+  "start": 0.0,
+  "end": 4.065,
+  "onsets": [],
+  "text": "This guy scratched a bug bite and ended up in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "scratched",
+    0.576,
+    0.951
+   ],
+   [
+    "a",
+    0.951,
+    1.101
+   ],
+   [
+    "bug",
+    1.101,
+    1.276
+   ],
+   [
+    "bite",
+    1.326,
+    1.576
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "ended",
+    1.751,
+    2.001
+   ],
+   [
+    "up",
+    2.076,
+    2.176
+   ],
+   [
+    "in",
+    2.201,
+    2.301
+   ],
+   [
+    "the",
+    2.301,
+    2.351
+   ],
+   [
+    "ER.",
+    2.701,
+    2.951
+   ],
+   [
+    "Here's",
+    3.276,
+    3.526
+   ],
+   [
+    "why.",
+    3.601,
+    3.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s257_002": {
+  "start": 4.065,
+  "end": 7.465,
+  "onsets": [],
+  "text": "Out in the backyard, a mosquito bites him on the ankle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Out",
+    4.426,
+    4.601
+   ],
+   [
+    "in",
+    4.626,
+    4.726
+   ],
+   [
+    "the",
+    4.726,
+    4.776
+   ],
+   [
+    "backyard,",
+    4.826,
+    5.401
+   ],
+   [
+    "a",
+    5.401,
+    5.551
+   ],
+   [
+    "mosquito",
+    5.551,
+    6.076
+   ],
+   [
+    "bites",
+    6.126,
+    6.376
+   ],
+   [
+    "him",
+    6.401,
+    6.526
+   ],
+   [
+    "on",
+    6.576,
+    6.676
+   ],
+   [
+    "the",
+    6.676,
+    6.726
+   ],
+   [
+    "ankle.",
+    6.826,
+    7.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s257_003": {
+  "start": 7.465,
+  "end": 9.975,
+  "onsets": [],
+  "text": "All night in bed, he scratches it until it bleeds.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    7.526,
+    7.701
+   ],
+   [
+    "night",
+    7.751,
+    7.951
+   ],
+   [
+    "in",
+    7.976,
+    8.076
+   ],
+   [
+    "bed,",
+    8.126,
+    8.401
+   ],
+   [
+    "he",
+    8.476,
+    8.551
+   ],
+   [
+    "scratches",
+    8.601,
+    9.051
+   ],
+   [
+    "it",
+    9.101,
+    9.176
+   ],
+   [
+    "until",
+    9.201,
+    9.401
+   ],
+   [
+    "it",
+    9.426,
+    9.476
+   ],
+   [
+    "bleeds.",
+    9.526,
+    9.975
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s257_004": {
+  "start": 9.975,
+  "end": 13.745,
+  "onsets": [],
+  "text": "Germs from under his fingernails slip into the tiny cut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    10.426,
+    10.876
+   ],
+   [
+    "from",
+    10.926,
+    11.026
+   ],
+   [
+    "under",
+    11.051,
+    11.226
+   ],
+   [
+    "his",
+    11.251,
+    11.376
+   ],
+   [
+    "fingernails",
+    11.426,
+    12.001
+   ],
+   [
+    "slip",
+    12.101,
+    12.351
+   ],
+   [
+    "into",
+    12.376,
+    12.526
+   ],
+   [
+    "the",
+    12.551,
+    12.601
+   ],
+   [
+    "tiny",
+    12.651,
+    12.97
+   ],
+   [
+    "cut.",
+    13.051,
+    13.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s257_005": {
+  "start": 13.745,
+  "end": 17.105,
+  "onsets": [],
+  "text": "By morning, his lower leg is swollen up and hot to the touch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    13.985,
+    14.135
+   ],
+   [
+    "morning,",
+    14.185,
+    14.485
+   ],
+   [
+    "his",
+    14.535,
+    14.66
+   ],
+   [
+    "lower",
+    14.735,
+    14.985
+   ],
+   [
+    "leg",
+    15.035,
+    15.31
+   ],
+   [
+    "is",
+    15.335,
+    15.385
+   ],
+   [
+    "swollen",
+    15.46,
+    15.86
+   ],
+   [
+    "up",
+    15.91,
+    16.06
+   ],
+   [
+    "and",
+    16.085,
+    16.16
+   ],
+   [
+    "hot",
+    16.235,
+    16.485
+   ],
+   [
+    "to",
+    16.535,
+    16.585
+   ],
+   [
+    "the",
+    16.61,
+    16.66
+   ],
+   [
+    "touch.",
+    16.71,
+    17.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s257_006": {
+  "start": 17.105,
+  "end": 20.775,
+  "onsets": [],
+  "text": "He tries to walk to the kitchen, and the pain drops him to the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    17.46,
+    17.535
+   ],
+   [
+    "tries",
+    17.585,
+    17.88
+   ],
+   [
+    "to",
+    17.935,
+    18.01
+   ],
+   [
+    "walk",
+    18.06,
+    18.26
+   ],
+   [
+    "to",
+    18.31,
+    18.36
+   ],
+   [
+    "the",
+    18.385,
+    18.435
+   ],
+   [
+    "kitchen,",
+    18.485,
+    18.91
+   ],
+   [
+    "and",
+    18.985,
+    19.06
+   ],
+   [
+    "the",
+    19.085,
+    19.135
+   ],
+   [
+    "pain",
+    19.21,
+    19.535
+   ],
+   [
+    "drops",
+    19.585,
+    19.885
+   ],
+   [
+    "him",
+    19.91,
+    20.06
+   ],
+   [
+    "to",
+    20.11,
+    20.16
+   ],
+   [
+    "the",
+    20.185,
+    20.235
+   ],
+   [
+    "floor.",
+    20.31,
+    20.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s257_007": {
+  "start": 20.775,
+  "end": 24.575,
+  "onsets": [],
+  "text": "In the ER, he gets antibiotics through a needle in his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    21.185,
+    21.285
+   ],
+   [
+    "the",
+    21.285,
+    21.335
+   ],
+   [
+    "ER,",
+    21.685,
+    21.91
+   ],
+   [
+    "he",
+    22.06,
+    22.135
+   ],
+   [
+    "gets",
+    22.185,
+    22.41
+   ],
+   [
+    "antibiotics",
+    22.46,
+    23.26
+   ],
+   [
+    "through",
+    23.31,
+    23.46
+   ],
+   [
+    "a",
+    23.46,
+    23.635
+   ],
+   [
+    "needle",
+    23.635,
+    23.935
+   ],
+   [
+    "in",
+    23.985,
+    24.035
+   ],
+   [
+    "his",
+    24.06,
+    24.185
+   ],
+   [
+    "arm.",
+    24.26,
+    24.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s257_008": {
+  "start": 24.575,
+  "end": 29.91,
+  "onsets": [],
+  "text": "Next summer, he sits in the backyard in a winter coat, sweating, while his friends eat burgers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Next",
+    25.01,
+    25.235
+   ],
+   [
+    "summer,",
+    25.285,
+    25.56
+   ],
+   [
+    "he",
+    25.635,
+    25.735
+   ],
+   [
+    "sits",
+    25.81,
+    26.01
+   ],
+   [
+    "in",
+    26.035,
+    26.135
+   ],
+   [
+    "the",
+    26.135,
+    26.185
+   ],
+   [
+    "backyard",
+    26.235,
+    26.735
+   ],
+   [
+    "in",
+    26.76,
+    26.81
+   ],
+   [
+    "a",
+    26.81,
+    26.96
+   ],
+   [
+    "winter",
+    26.96,
+    27.22
+   ],
+   [
+    "coat,",
+    27.31,
+    27.54
+   ],
+   [
+    "sweating,",
+    27.81,
+    28.26
+   ],
+   [
+    "while",
+    28.335,
+    28.46
+   ],
+   [
+    "his",
+    28.485,
+    28.61
+   ],
+   [
+    "friends",
+    28.685,
+    29.03
+   ],
+   [
+    "eat",
+    29.085,
+    29.26
+   ],
+   [
+    "burgers.",
+    29.31,
+    29.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
