@@ -1,0 +1,632 @@
+{
+ "s214_001": {
+  "start": 0.0,
+  "end": 3.655,
+  "onsets": [],
+  "text": "This guy ate popcorn and needed heart surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.526
+   ],
+   [
+    "ate",
+    0.576,
+    0.73
+   ],
+   [
+    "popcorn",
+    0.826,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "needed",
+    1.626,
+    1.851
+   ],
+   [
+    "heart",
+    1.901,
+    2.151
+   ],
+   [
+    "surgery.",
+    2.226,
+    2.75
+   ],
+   [
+    "Here's",
+    2.901,
+    3.151
+   ],
+   [
+    "why.",
+    3.226,
+    3.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s214_002": {
+  "start": 3.655,
+  "end": 6.835,
+  "onsets": [],
+  "text": "On movie night, a popcorn shell gets stuck in his teeth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    3.951,
+    4.051
+   ],
+   [
+    "movie",
+    4.101,
+    4.351
+   ],
+   [
+    "night,",
+    4.401,
+    4.601
+   ],
+   [
+    "a",
+    4.676,
+    4.726
+   ],
+   [
+    "popcorn",
+    4.776,
+    5.276
+   ],
+   [
+    "shell",
+    5.351,
+    5.601
+   ],
+   [
+    "gets",
+    5.651,
+    5.851
+   ],
+   [
+    "stuck",
+    5.926,
+    6.151
+   ],
+   [
+    "in",
+    6.176,
+    6.226
+   ],
+   [
+    "his",
+    6.251,
+    6.376
+   ],
+   [
+    "teeth.",
+    6.451,
+    6.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s214_003": {
+  "start": 6.835,
+  "end": 9.215,
+  "onsets": [],
+  "text": "For three days, he digs at it with a nail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    7.126,
+    7.226
+   ],
+   [
+    "three",
+    7.301,
+    7.476
+   ],
+   [
+    "days,",
+    7.526,
+    7.826
+   ],
+   [
+    "he",
+    7.876,
+    7.976
+   ],
+   [
+    "digs",
+    8.051,
+    8.326
+   ],
+   [
+    "at",
+    8.401,
+    8.451
+   ],
+   [
+    "it",
+    8.501,
+    8.576
+   ],
+   [
+    "with",
+    8.601,
+    8.701
+   ],
+   [
+    "a",
+    8.726,
+    8.776
+   ],
+   [
+    "nail.",
+    8.851,
+    9.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s214_004": {
+  "start": 9.215,
+  "end": 12.025,
+  "onsets": [],
+  "text": "He cuts his gum, and germs slip into his blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.576,
+    9.651
+   ],
+   [
+    "cuts",
+    9.701,
+    9.901
+   ],
+   [
+    "his",
+    9.926,
+    10.051
+   ],
+   [
+    "gum,",
+    10.126,
+    10.401
+   ],
+   [
+    "and",
+    10.476,
+    10.551
+   ],
+   [
+    "germs",
+    10.601,
+    11.001
+   ],
+   [
+    "slip",
+    11.076,
+    11.301
+   ],
+   [
+    "into",
+    11.326,
+    11.476
+   ],
+   [
+    "his",
+    11.501,
+    11.626
+   ],
+   [
+    "blood.",
+    11.701,
+    11.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s214_005": {
+  "start": 12.025,
+  "end": 15.455,
+  "onsets": [],
+  "text": "Weeks later, he's sweating through his sheets every night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Weeks",
+    12.426,
+    12.676
+   ],
+   [
+    "later,",
+    12.726,
+    13.001
+   ],
+   [
+    "he's",
+    13.076,
+    13.201
+   ],
+   [
+    "sweating",
+    13.276,
+    13.651
+   ],
+   [
+    "through",
+    13.726,
+    13.901
+   ],
+   [
+    "his",
+    13.926,
+    14.051
+   ],
+   [
+    "sheets",
+    14.126,
+    14.426
+   ],
+   [
+    "every",
+    14.476,
+    14.726
+   ],
+   [
+    "night.",
+    14.776,
+    14.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s214_006": {
+  "start": 15.455,
+  "end": 18.895,
+  "onsets": [],
+  "text": "The germs reach his heart and start growing on the valves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.738,
+    15.788
+   ],
+   [
+    "germs",
+    15.838,
+    16.263
+   ],
+   [
+    "reach",
+    16.338,
+    16.563
+   ],
+   [
+    "his",
+    16.588,
+    16.713
+   ],
+   [
+    "heart",
+    16.763,
+    17.038
+   ],
+   [
+    "and",
+    17.063,
+    17.138
+   ],
+   [
+    "start",
+    17.188,
+    17.463
+   ],
+   [
+    "growing",
+    17.513,
+    17.863
+   ],
+   [
+    "on",
+    17.913,
+    18.013
+   ],
+   [
+    "the",
+    18.013,
+    18.063
+   ],
+   [
+    "valves.",
+    18.113,
+    18.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s214_007": {
+  "start": 18.895,
+  "end": 21.965,
+  "onsets": [],
+  "text": "His doctor hears a strange whooshing sound in his chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.963,
+    19.088
+   ],
+   [
+    "doctor",
+    19.138,
+    19.488
+   ],
+   [
+    "hears",
+    19.538,
+    19.763
+   ],
+   [
+    "a",
+    19.788,
+    19.838
+   ],
+   [
+    "strange",
+    19.913,
+    20.413
+   ],
+   [
+    "whooshing",
+    20.488,
+    20.838
+   ],
+   [
+    "sound",
+    20.913,
+    21.263
+   ],
+   [
+    "in",
+    21.288,
+    21.338
+   ],
+   [
+    "his",
+    21.363,
+    21.48
+   ],
+   [
+    "chest.",
+    21.538,
+    21.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s214_008": {
+  "start": 21.965,
+  "end": 25.915,
+  "onsets": [],
+  "text": "Surgeons open his chest and work on his heart for seven hours.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Surgeons",
+    22.438,
+    22.888
+   ],
+   [
+    "open",
+    22.938,
+    23.188
+   ],
+   [
+    "his",
+    23.213,
+    23.338
+   ],
+   [
+    "chest",
+    23.413,
+    23.788
+   ],
+   [
+    "and",
+    23.838,
+    23.913
+   ],
+   [
+    "work",
+    23.963,
+    24.138
+   ],
+   [
+    "on",
+    24.163,
+    24.263
+   ],
+   [
+    "his",
+    24.288,
+    24.413
+   ],
+   [
+    "heart",
+    24.463,
+    24.713
+   ],
+   [
+    "for",
+    24.763,
+    24.863
+   ],
+   [
+    "seven",
+    24.938,
+    25.238
+   ],
+   [
+    "hours.",
+    25.288,
+    25.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s214_009": {
+  "start": 25.915,
+  "end": 30.49,
+  "onsets": [],
+  "text": "A month later at the movies, he eats a large popcorn one kernel at a time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    26.103,
+    26.263
+   ],
+   [
+    "month",
+    26.263,
+    26.488
+   ],
+   [
+    "later",
+    26.538,
+    26.713
+   ],
+   [
+    "at",
+    26.763,
+    26.813
+   ],
+   [
+    "the",
+    26.838,
+    26.888
+   ],
+   [
+    "movies,",
+    26.938,
+    27.34
+   ],
+   [
+    "he",
+    27.538,
+    27.613
+   ],
+   [
+    "eats",
+    27.663,
+    27.888
+   ],
+   [
+    "a",
+    27.888,
+    28.063
+   ],
+   [
+    "large",
+    28.063,
+    28.47
+   ],
+   [
+    "popcorn",
+    28.563,
+    29.138
+   ],
+   [
+    "one",
+    29.213,
+    29.388
+   ],
+   [
+    "kernel",
+    29.463,
+    29.813
+   ],
+   [
+    "at",
+    29.863,
+    29.888
+   ],
+   [
+    "a",
+    29.888,
+    30.038
+   ],
+   [
+    "time.",
+    30.038,
+    30.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
