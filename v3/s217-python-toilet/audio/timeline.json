@@ -1,0 +1,602 @@
+{
+ "s217_001": {
+  "start": 0.0,
+  "end": 3.235,
+  "onsets": [],
+  "text": "This guy sat on the toilet and got bitten. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "sat",
+    0.576,
+    0.776
+   ],
+   [
+    "on",
+    0.826,
+    0.926
+   ],
+   [
+    "the",
+    0.926,
+    0.976
+   ],
+   [
+    "toilet",
+    1.051,
+    1.426
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "got",
+    1.576,
+    1.776
+   ],
+   [
+    "bitten.",
+    1.826,
+    2.2
+   ],
+   [
+    "Here's",
+    2.301,
+    2.526
+   ],
+   [
+    "what",
+    2.576,
+    2.676
+   ],
+   [
+    "happened.",
+    2.726,
+    3.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s217_002": {
+  "start": 3.235,
+  "end": 7.345,
+  "onsets": [],
+  "text": "At six a.m., he sits down half asleep and feels a sharp bite.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    3.451,
+    3.551
+   ],
+   [
+    "six",
+    3.626,
+    3.851
+   ],
+   [
+    "a.m.,",
+    3.901,
+    4.69
+   ],
+   [
+    "he",
+    4.976,
+    5.051
+   ],
+   [
+    "sits",
+    5.126,
+    5.32
+   ],
+   [
+    "down",
+    5.376,
+    5.576
+   ],
+   [
+    "half",
+    5.626,
+    5.826
+   ],
+   [
+    "asleep",
+    5.851,
+    6.201
+   ],
+   [
+    "and",
+    6.226,
+    6.301
+   ],
+   [
+    "feels",
+    6.351,
+    6.576
+   ],
+   [
+    "a",
+    6.626,
+    6.676
+   ],
+   [
+    "sharp",
+    6.776,
+    7.01
+   ],
+   [
+    "bite.",
+    7.126,
+    7.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s217_003": {
+  "start": 7.345,
+  "end": 10.885,
+  "onsets": [],
+  "text": "He jumps up and sees a five-foot python curled in the bowl.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.776,
+    7.851
+   ],
+   [
+    "jumps",
+    7.901,
+    8.201
+   ],
+   [
+    "up",
+    8.301,
+    8.401
+   ],
+   [
+    "and",
+    8.426,
+    8.501
+   ],
+   [
+    "sees",
+    8.576,
+    8.776
+   ],
+   [
+    "a",
+    8.776,
+    8.976
+   ],
+   [
+    "five-foot",
+    8.976,
+    9.43
+   ],
+   [
+    "python",
+    9.526,
+    9.926
+   ],
+   [
+    "curled",
+    10.001,
+    10.301
+   ],
+   [
+    "in",
+    10.326,
+    10.426
+   ],
+   [
+    "the",
+    10.426,
+    10.476
+   ],
+   [
+    "bowl.",
+    10.526,
+    10.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s217_004": {
+  "start": 10.885,
+  "end": 14.305,
+  "onsets": [],
+  "text": "The police show up, and a snake expert drags it out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.276,
+    11.326
+   ],
+   [
+    "police",
+    11.376,
+    11.726
+   ],
+   [
+    "show",
+    11.801,
+    11.976
+   ],
+   [
+    "up,",
+    12.026,
+    12.176
+   ],
+   [
+    "and",
+    12.226,
+    12.301
+   ],
+   [
+    "a",
+    12.326,
+    12.351
+   ],
+   [
+    "snake",
+    12.426,
+    12.701
+   ],
+   [
+    "expert",
+    12.751,
+    13.201
+   ],
+   [
+    "drags",
+    13.251,
+    13.551
+   ],
+   [
+    "it",
+    13.576,
+    13.626
+   ],
+   [
+    "out.",
+    13.676,
+    13.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s217_005": {
+  "start": 14.305,
+  "end": 17.565,
+  "onsets": [],
+  "text": "It's the neighbor's pet, and it probably came up through the pipes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    14.586,
+    14.736
+   ],
+   [
+    "the",
+    14.761,
+    14.811
+   ],
+   [
+    "neighbor's",
+    14.861,
+    15.23
+   ],
+   [
+    "pet,",
+    15.311,
+    15.55
+   ],
+   [
+    "and",
+    15.636,
+    15.711
+   ],
+   [
+    "it",
+    15.736,
+    15.786
+   ],
+   [
+    "probably",
+    15.836,
+    16.28
+   ],
+   [
+    "came",
+    16.336,
+    16.511
+   ],
+   [
+    "up",
+    16.536,
+    16.686
+   ],
+   [
+    "through",
+    16.736,
+    16.886
+   ],
+   [
+    "the",
+    16.911,
+    16.961
+   ],
+   [
+    "pipes.",
+    17.036,
+    17.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s217_006": {
+  "start": 17.565,
+  "end": 21.255,
+  "onsets": [],
+  "text": "Pythons have no venom, so at the hospital, they just clean his bite.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Pythons",
+    17.911,
+    18.336
+   ],
+   [
+    "have",
+    18.386,
+    18.561
+   ],
+   [
+    "no",
+    18.611,
+    18.786
+   ],
+   [
+    "venom,",
+    18.861,
+    19.211
+   ],
+   [
+    "so",
+    19.286,
+    19.386
+   ],
+   [
+    "at",
+    19.411,
+    19.461
+   ],
+   [
+    "the",
+    19.486,
+    19.536
+   ],
+   [
+    "hospital,",
+    19.611,
+    20.136
+   ],
+   [
+    "they",
+    20.186,
+    20.261
+   ],
+   [
+    "just",
+    20.311,
+    20.51
+   ],
+   [
+    "clean",
+    20.586,
+    20.836
+   ],
+   [
+    "his",
+    20.861,
+    20.986
+   ],
+   [
+    "bite.",
+    21.036,
+    21.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s217_007": {
+  "start": 21.255,
+  "end": 24.175,
+  "onsets": [],
+  "text": "Then he finds out the neighbor has ten more snakes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    21.686,
+    21.786
+   ],
+   [
+    "he",
+    21.811,
+    21.886
+   ],
+   [
+    "finds",
+    21.936,
+    22.186
+   ],
+   [
+    "out",
+    22.211,
+    22.336
+   ],
+   [
+    "the",
+    22.361,
+    22.411
+   ],
+   [
+    "neighbor",
+    22.461,
+    22.761
+   ],
+   [
+    "has",
+    22.811,
+    22.96
+   ],
+   [
+    "ten",
+    23.036,
+    23.236
+   ],
+   [
+    "more",
+    23.286,
+    23.486
+   ],
+   [
+    "snakes.",
+    23.561,
+    24.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s217_008": {
+  "start": 24.175,
+  "end": 28.55,
+  "onsets": [],
+  "text": "Now he checks the bowl with a flashlight every time, even on airplanes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    24.461,
+    24.711
+   ],
+   [
+    "he",
+    24.761,
+    24.836
+   ],
+   [
+    "checks",
+    24.886,
+    25.161
+   ],
+   [
+    "the",
+    25.211,
+    25.261
+   ],
+   [
+    "bowl",
+    25.311,
+    25.611
+   ],
+   [
+    "with",
+    25.636,
+    25.736
+   ],
+   [
+    "a",
+    25.761,
+    25.786
+   ],
+   [
+    "flashlight",
+    25.861,
+    26.42
+   ],
+   [
+    "every",
+    26.486,
+    26.736
+   ],
+   [
+    "time,",
+    26.811,
+    27.2
+   ],
+   [
+    "even",
+    27.311,
+    27.536
+   ],
+   [
+    "on",
+    27.561,
+    27.686
+   ],
+   [
+    "airplanes.",
+    27.736,
+    28.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
