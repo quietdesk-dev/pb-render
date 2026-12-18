@@ -31,7 +31,7 @@ export default function spec() {
   const hand = (p, act, o, t0, j = 'CF') => (t) => X.jointAt(p, act, t - t0, o, j);
   // ---- word times (cloud take, exact) ----
   const tPulled = w(1, 'pulled') - 0.05, tHere = w(1, "Here's") - 0.05, tWild = w(2, 'wild') - 0.05, tSalmon = w(2, 'salmon'), tMakes = w(2, 'makes') - 0.05, tWithout = w(2, 'without') - 0.05, tFreez = w(2, 'freezing');
-  const tL3 = L0(3), tSurv = w(3, 'survive,'), tAnd3 = w(3, 'and') - 0.05, tL4 = L0(4), tHis4 = w(4, 'his') - 0.05, tThen = w(5, 'Then') - 0.05, tSome = w(5, 'something') - 0.05;
+  const tL3 = L0(3), tSurv = w(3, 'survive'), tAnd3 = w(3, 'and') - 0.05, tL4 = L0(4), tHis4 = w(4, 'his') - 0.05, tThen = w(5, 'Then') - 0.05, tSome = w(5, 'something') - 0.05;
   const tHe6 = w(6, 'He') - 0.05, tIts = w(7, "It's") - 0.05, tFive = w(7, 'five'), tAs7 = w(7, 'as') - 0.05, tAt8 = w(8, 'At') - 0.05, tPill = w(8, 'pill'), tKills = w(8, 'kills') - 0.05;
   const tFr = w(9, 'Friends') - 0.05, tBig = w(9, 'biggest') - 0.05, tGag = w(9, 'It') - 0.05;
   // ---------- V1 frame 0: he eats his homemade salmon sushi behind the kitchen island (kitchen2_i) ----------
