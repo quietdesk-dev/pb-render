@@ -47,7 +47,7 @@ export function tvBoard(g, u, o = {}) { const k = ss(u / 0.3); g.fillStyle = lin
   rr(g, 70, 420, 940, 760, 40, '#16161E', 12); rr(g, 100, 450, 880, 700, 22, '#0A0A12'); tvScreen(g, 110, 460, 860, 680, u, null);
   const sh = 0.5 + 0.5 * (o.big ? sin(u * 10) : 0);
   const bw = 520, bh = 150; rr(g, 540 - bw / 2 + 60, 1000 - 4, bw, bh, 18, 'rgba(10,10,20,0.9)', 6); fitText(g, o.t || '2:00:00', 540 + 60, 1000 + bh / 2 - 4, bw * 0.84, bh * 0.66, { col: o.big ? '#FF5A4A' : '#FFFFFF' });
-  rr(g, 120, 1260, 840, 40, 20, '#3A3A4A', 5); rr(g, 120, 1260, 840 * (o.big ? 0.02 : 0.04), 40, 20, '#FF5A4A'); fitText(g, 'ROCKS (PART 1)', 540, 1380, 760, 70, { col: '#E8E8F0' });
+  rr(g, 120, 1260, 840, 40, 20, '#3A3A4A', 5); rr(g, 120, 1260, 840 * (o.big ? 0.02 : 0.04), 40, 20, '#FF5A4A');
   g.fillStyle = '#4A4A5A'; g.fillRect(450, 1190, 180, 40); rr(g, 330, 1210, 420, 30, 10, '#4A4A5A', 5);
   if (o.big) { const s = 0.6 + 0.4 * ss(u / 0.25); g.save(); g.translate(540, 1620); g.rotate(-0.07); g.scale(s, s); rr(g, -330, -100, 660, 200, 24, INK); rr(g, -318, -88, 636, 176, 18, '#FF5A4A'); fitText(g, '3 HOURS', 0, 0, 560, 130, { col: '#FFFFFF' }); g.restore(); }
   grain(g, u); vig(g, 0.28); }
@@ -70,7 +70,7 @@ export function jawBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [[0
   // the stuck flash: a red glow at the joint + CLICK marks + an arrow label
   if (slide > 0.2) { const a = 0.35 + 0.35 * sin(u * 16) * stuck + 0.3 * stuck; const r = 120 + 40 * stuck; const gr = g.createRadialGradient(hjx + 100 * slide, hjy, 10, hjx + 100 * slide, hjy, r); gr.addColorStop(0, `rgba(255,50,40,${a})`); gr.addColorStop(1, 'rgba(255,50,40,0)'); g.fillStyle = gr; g.beginPath(); g.arc(hjx + 100 * slide, hjy, r, 0, 7); g.fill();
     g.strokeStyle = '#E8302A'; g.lineWidth = 10; g.lineCap = 'round'; for (let i = 0; i < 4; i++) { const a2 = -2.6 + i * 0.5; g.beginPath(); g.moveTo(hjx + 100 * slide + cos(a2) * 90, hjy + sin(a2) * 90); g.lineTo(hjx + 100 * slide + cos(a2) * 135, hjy + sin(a2) * 135); g.stroke(); } }
-  const ly = 1390; rr(g, 150, ly, 780, 150, 36, INK); rr(g, 162, ly + 12, 756, 126, 28, stuck > 0.5 ? '#FF5A4A' : '#FFE14A'); fitText(g, stuck > 0.5 ? 'STUCK OPEN' : 'JAW JOINT', 540, ly + 75, 640, 84, { col: stuck > 0.5 ? '#FFFFFF' : '#120e18' });
+  const ly = 1190; rr(g, 150, ly, 780, 150, 36, INK); rr(g, 162, ly + 12, 756, 126, 28, stuck > 0.5 ? '#FF5A4A' : '#FFE14A'); fitText(g, stuck > 0.5 ? 'STUCK OPEN' : 'JAW JOINT', 540, ly + 75, 640, 84, { col: stuck > 0.5 ? '#FFFFFF' : '#120e18' });
   grain(g, u); vig(g, 0.22); }
 export function droolBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#CDE6FA'], [1, '#9CC4E8']]); g.fillRect(0, 0, 1080, 1920);
   // his face, big: wide eyes, the mouth locked wide open (the same hair + skin)
@@ -82,3 +82,14 @@ export function droolBoard(g, u, o = {}) { g.fillStyle = lin(g, 0, 0, 0, 1920, [
   rr(g, 190, nbY, 700, 260, 16, '#FFFFFF', 8); g.strokeStyle = '#7FB8F0'; g.lineWidth = 4; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(215, nbY + 60 + i * 55); g.lineTo(865, nbY + 60 + i * 55); g.stroke(); }
   const pud = ss((u - 0.75) / 0.25); if (pud > 0) ell(g, fx + 20, nbY + 90, 30 + 120 * pud, 12 + 36 * pud, 'rgba(190,225,250,0.95)', 5);
   grain(g, u); vig(g, 0.22); }
+
+export function crowdBoard(g, u, o = {}) {   // the whole class turns around: three rows of students flip from the back of the head to a staring face, one after another
+  room(g, u); const SKINS = ['#EDBA94', '#C8946A', '#8A5A3A', '#F2C9A8', '#A8704A'], HAIRS = ['#2A1E14', '#6A4327', '#D9B25A', '#1A1A20', '#A8502A'];
+  const rows = [[1090, 62, 5, 0.0], [1350, 84, 4, 0.18], [1660, 108, 3, 0.36]]; let n = 0;
+  for (const [y, r, c, d0] of rows) { for (let i = 0; i < c; i++) { n++; const x = 1080 / c * (i + 0.5) + (rnd(n) - 0.5) * 20, k = ss((u - (0.12 + d0 + 0.22 * rnd(n + 9))) / 0.28), sx = Math.abs(cos(k * PI)), hop = Math.max(0, sin(k * PI)) * 14;
+      rr(g, x - r * 1.5, y + r * 1.15, r * 3, r * 0.5, 10, '#E6C48E', 5);
+      g.save(); g.translate(x, y - hop); g.scale(max(0.05, sx), 1); g.translate(-x, -y);
+      if (k < 0.5) { ell(g, x, y, r * 1.02, r * 1.08, INK); ell(g, x, y, r * 0.94, r, HAIRS[n % 5]); ell(g, x, y + r * 1.4, r * 1.2, r * 0.6, ['#4A90E2', '#7ED321', '#F5A623', '#9B59B6', '#E84A5F'][n % 5], 5); }
+      else { ell(g, x, y + r * 1.4, r * 1.2, r * 0.6, ['#4A90E2', '#7ED321', '#F5A623', '#9B59B6', '#E84A5F'][n % 5], 5); head(g, x, y, r, SKINS[(n * 2) % 5], HAIRS[(n * 3) % 5], { ex: 'wide', mouth: 0.3 }); }
+      g.restore(); } }
+  grain(g, u); vig(g, 0.25); }
