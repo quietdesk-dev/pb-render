@@ -29,9 +29,9 @@ function tongue(g, x, y, W, u, o = {}) { const H = W * 0.62, wob = o.still ? 0 :
   g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(W * 0.2, H * 0.12, W * 0.12, H * 0.08, -0.3, 0, 7); g.fill();
   for (let i = 0; i < 18; i++) { g.fillStyle = 'rgba(255,200,210,0.6)'; g.beginPath(); g.arc((rnd(i) - 0.5) * W * 0.8, (rnd(i + 4) * 0.8 - 0.1) * H, 5, 0, 7); g.fill(); }
   const c = cl(o.cut || 0), gp = cl(o.gape || 0);
-  if (c > 0) { const x0 = -W * 0.34, y0 = -H * 0.05, L = H * 0.62 * c, wd = 8 + 26 * gp;   // a slit on the left side; it opens into a lens (cartoon: dark red, pink lips, no gore)
+  if (c > 0) { const x0 = -W * 0.34, y0 = -H * 0.05, L = H * 0.62 * c, wd = 6 + 14 * gp;   // a slit on the left side; it opens into a lens (cartoon: dark red, pink lips, no gore)
     g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo(x0 - wd, y0 + L / 2, x0 + 4, y0 + L); g.quadraticCurveTo(x0 + wd * 0.7, y0 + L / 2, x0, y0); g.closePath();
-    g.fillStyle = '#8A1028'; g.fill(); g.lineWidth = 5; g.strokeStyle = '#5A0818'; g.stroke(); g.strokeStyle = '#FFB8C4'; g.lineWidth = 3; g.stroke();
+    g.fillStyle = '#8A1028'; g.fill(); g.lineWidth = 5; g.strokeStyle = '#5A0818'; g.stroke();
     const st = o.st || 0; for (let i = 0; i < 3; i++) { const k = cl(st - i); if (k <= 0) continue; const yy = y0 + L * (0.22 + 0.28 * i); g.strokeStyle = '#1E5AD8'; g.lineWidth = 7; g.lineCap = 'round';
       g.beginPath(); g.moveTo(x0 - 26, yy - 12); g.lineTo(lerp(x0 - 26, x0 + 26, k), lerp(yy - 12, yy + 12, k)); g.stroke(); if (k > 0.5) { g.beginPath(); g.moveTo(x0 - 26, yy + 12); g.lineTo(x0 - 26 + 52 * ss((k - 0.5) * 2), yy + 12 - 24 * ss((k - 0.5) * 2)); g.stroke(); } } }
   g.restore(); }
@@ -85,9 +85,12 @@ export function stitchBoard(g, u, o = {}) { const st = cl(u / (o.dur ?? 1.1)) * 
   g.fillStyle = '#F4F1EA'; g.beginPath(); g.ellipse(540, 150, 230, 70, 0, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); glow(g, 540, 170, 200, 'rgba(255,255,230,1)', 0.8);
   // a blue paper drape + the tongue on it (close)
   g.fillStyle = '#9FD0F0'; g.beginPath(); g.moveTo(0, 1500); g.quadraticCurveTo(540, 1380, 1080, 1500); g.lineTo(1080, 1920); g.lineTo(0, 1920); g.closePath(); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
-  tongue(g, 560, 880, 760, u, { cut: 1, gape: 1 - cl(st / 3) * 0.85, st, still: 1 });
+  g.fillStyle = o.skin || '#6B4226'; g.beginPath(); g.ellipse(560, 760, 620, 560, 0, 0, 7); g.fill();   // his face + open mouth around the tongue (context)
+  g.fillStyle = '#5A1A24'; g.beginPath(); g.ellipse(560, 760, 430, 300, 0, 0, 7); g.fill(); g.fillStyle = '#FFFFFF'; g.fillRect(300, 480, 520, 70); g.lineWidth = 6; g.strokeStyle = INK; g.strokeRect(300, 480, 520, 70);
+  for (let i = 1; i < 7; i++) { g.beginPath(); g.moveTo(300 + i * 74, 480); g.lineTo(300 + i * 74, 550); g.stroke(); } g.lineWidth = 50; g.strokeStyle = '#8A4A3A'; g.beginPath(); g.ellipse(560, 760, 455, 325, 0, 0, 7); g.stroke();
+  tongue(g, 560, 760, 700, u, { cut: 1, gape: 1 - cl(st / 3) * 0.85, st, still: 1 });
   // the curved needle (silver) + its blue thread, moving from stitch to stitch
-  const i = min(2, Math.floor(st)), f = fr(st), x0 = 560 - 0.34 * 760, yy = 880 - 0.05 * 471 + 471 * 0.62 * (0.22 + 0.28 * i), nx = x0 + 60 + 40 * sin(f * PI), ny = yy - 80 - 60 * sin(f * PI);
+  const i = min(2, Math.floor(st)), f = fr(st), x0 = 560 - 0.34 * 700, yy = 760 - 0.05 * 434 + 434 * 0.62 * (0.22 + 0.28 * i), nx = x0 + 60 + 40 * sin(f * PI), ny = yy - 80 - 60 * sin(f * PI);
   g.strokeStyle = '#1E5AD8'; g.lineWidth = 6; g.beginPath(); g.moveTo(x0, yy); g.quadraticCurveTo(nx - 60, ny + 80, nx, ny); g.stroke();
   g.save(); g.translate(nx, ny); g.rotate(-0.6 + 0.8 * f); g.lineWidth = 12; g.strokeStyle = INK; g.beginPath(); g.arc(0, 0, 70, PI * 0.9, PI * 2.1); g.stroke(); g.lineWidth = 7; g.strokeStyle = '#D8DEE6'; g.stroke(); g.restore();
   // the needle holder (chrome) holding it, from the upper right
@@ -115,11 +118,12 @@ export function napkin(g, x, y, s, k = 0, t = 0) { g.save(); g.translate(x, y); 
   if (k > 0) { g.fillStyle = '#D8203A'; g.beginPath(); g.ellipse(4, 0, 8 + 22 * k, 6 + 16 * k, 0.3, 0, 7); g.fill(); g.fillStyle = 'rgba(216,32,58,0.45)'; g.beginPath(); g.ellipse(4, 0, 12 + 28 * k, 9 + 21 * k, 0.3, 0, 7); g.fill(); }
   g.restore(); }
 // the table: a steaming soup bowl with a spoon + an ice-cream cup (two scoops); (x, y) = the bowl's foot on the table, s = scale (1 = bowl ~220 px wide)
-export function soupSet(g, x, y, s, t) { g.save(); g.translate(x, y); g.scale(s, s);
+export function soupSet(g, x, y, s, t, bowlOnly = 0) { g.save(); g.translate(x, y); g.scale(s, s);
   for (let i = 0; i < 3; i++) { const k = fr(t * 0.6 + i / 3); g.globalAlpha = 0.6 * (1 - k); g.strokeStyle = '#FFFFFF'; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(-40 + i * 40, -90 - 150 * k); g.quadraticCurveTo(-10 + i * 40 + 20 * sin(t * 3 + i), -140 - 150 * k, -40 + i * 40, -190 - 150 * k); g.stroke(); } g.globalAlpha = 1;
   g.fillStyle = '#F25A3A'; g.beginPath(); g.moveTo(-115, -80); g.quadraticCurveTo(-110, 0, -40, 0); g.lineTo(40, 0); g.quadraticCurveTo(110, 0, 115, -80); g.closePath(); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#F2B23A'; g.beginPath(); g.ellipse(0, -80, 115, 24, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#E8902A'; for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(-60 + i * 30, -80 + 6 * sin(i * 2), 7, 0, 7); g.fill(); }
   g.save(); g.translate(60, -96); g.rotate(-0.9); g.fillStyle = '#D8DEE6'; g.beginPath(); g.roundRect(0, -6, 120, 12, 6); g.fill(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke(); g.restore();
+  if (bowlOnly) { g.restore(); return; }
   g.translate(250, 0); g.fillStyle = '#4AB8E8'; g.beginPath(); g.moveTo(-60, -110); g.lineTo(60, -110); g.lineTo(42, 0); g.lineTo(-42, 0); g.closePath(); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#FFF0F4'; g.fillRect(-56, -82, 112, 16); for (const [dx, col] of [[-26, '#FFB8D0'], [26, '#FFF2C8']]) { g.fillStyle = col; g.beginPath(); g.arc(dx, -128, 44, 0, 7); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke(); }
   g.fillStyle = '#FFFFFF'; g.globalAlpha = 0.7; g.beginPath(); g.ellipse(-36, -148, 12, 8, -0.5, 0, 7); g.fill(); g.globalAlpha = 1; g.restore(); }
