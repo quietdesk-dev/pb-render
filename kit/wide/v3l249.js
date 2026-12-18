@@ -53,6 +53,11 @@ ACTIONS.wow249 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), 
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
+  const body = (p, act, o) => { const a = X.jointAt(p, act, 0, o, 'AB'), h = X.jointAt(p, act, 0, o, 'Hd'), x0 = min(a[0], h[0]) - 1.3 * p.r, x1 = max(a[0], h[0]) + 1.3 * p.r; return { cx: (x0 + x1) / 2, z: 1080 / ((x1 - x0) * 1.06), fy: p.y }; };
+  const basket = (p) => (g) => { const k = p.sc, bx = p.x - 98 * k * p.f, by = p.y + 2 * k, W = 64 * k, H = 44 * k; g.save(); g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.ellipse(bx, by, 0.6 * W, 0.08 * W, 0, 0, 7); g.fill();
+    g.fillStyle = '#F0F0F4'; g.beginPath(); g.ellipse(bx - 0.18 * W, by - H, 0.3 * W, 0.16 * W, 0.2, 0, 7); g.fill(); g.fillStyle = '#F2C230'; g.beginPath(); g.ellipse(bx + 0.15 * W, by - H * 1.02, 0.28 * W, 0.15 * W, -0.3, 0, 7); g.fill();
+    g.fillStyle = INK; g.beginPath(); g.roundRect(bx - W / 2 - 3, by - H - 3, W + 6, H + 6, 8 * k); g.fill(); g.fillStyle = '#2F7FE0'; g.beginPath(); g.roundRect(bx - W / 2, by - H, W, H, 7 * k); g.fill();
+    g.fillStyle = '#1E5AB0'; for (let i = 0; i < 5; i++) for (let j = 0; j < 2; j++) { g.beginPath(); g.roundRect(bx - W / 2 + (0.08 + i * 0.18) * W, by - H + (0.25 + j * 0.35) * H, 0.1 * W, 0.2 * H, 2 * k); g.fill(); } g.restore(); };
   const flush = (p, act, o, t0, a) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); glow(g, h[0], h[1], 1.15 * p.r, 'rgba(255,40,40,0.9)', a(t) * (0.8 + 0.2 * sin(t * 9))); };
   const armGlow = (p, act, o, t0, a) => (g, tl, v, t) => { for (const n of ['EF', 'EB']) { const e = X.jointAt(p, act, t - t0, o, n); glow(g, e[0], e[1], 1.0 * p.r, 'rgba(255,60,50,0.9)', a(t) * (0.75 + 0.25 * sin(t * 7))); } };
   // ---- word times (cloud take, exact) ----
@@ -60,9 +65,9 @@ export default function spec() {
   const tL4 = w(4, 'The') - 0.05, tSwell = w(4, 'swell') - 0.05, tL5 = w(5, 'inside') - 0.05, tLeak = w(5, 'leaking') - 0.05, tL6 = w(6, 'When') - 0.05, tPees = w(6, 'pees'), tLike = w(6, 'like') - 0.05;
   const tJunk = w(7, 'junk') - 0.05, tHosp = w(8, 'hospital') - 0.05, tFor = w(8, 'for') - 0.05, tL9 = w(9, 'From') - 0.05, tSelfie = w(9, 'selfie'), tGag = w(9, 'Everyone') - 0.05;
   // ---------- V1 FRAME 0: push-ups on the bedroom rug, fast, red face (bed_teen_s, side view, legs leave by the left edge) ----------
-  const BS = 'bed_teen_s', HIPM = (-FA_[1] + LL * sin(TH1)) * 0.25 / 62, SPOT = [-0.42, HIPM, -0.9], P1 = { per: 0.62 }, p1 = X.place(BS, SPOT, 'h249', 'push249', P1, 0.25, 1, { by: 'hip' }), z1 = X.headZ(p1, 310);
-  X.shot(BS, 0, tAlm, { label: '1 push-ups on the bedroom rug, red face', cam: X.KC(0, [[0, p1.hx - 0.9 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97], [tAlm, p1.hx - 0.8 * p1.r, p1.hy + 1.5 * p1.r, z1 * 1.04]]),
-    people: [{ ...X.who('me', p1, [[0, 'push249', P1]]), yaw: 0.9 }], fore: [flush(p1, 'push249', P1, 0, () => 0.4)] });
+  const BS = 'bed_teen_s', HIPM = (-FA_[1] + LL * sin(TH1)) * 0.25 / 62, SPOT = [-0.36, HIPM, -0.9], P1 = { per: 0.62 }, p1 = X.place(BS, SPOT, 'h249', 'push249', P1, 0.25, 1, { by: 'hip' }), b1 = body(p1, 'push249', P1);
+  X.shot(BS, 0, tAlm, { label: '1 push-ups on the bedroom rug, red face', cam: X.KC(0, [[0, b1.cx, b1.fy - 1.4 * p1.r, b1.z * 0.98], [tAlm, b1.cx + 0.15 * p1.r, b1.fy - 1.4 * p1.r, b1.z * 1.02]]),
+    people: [{ ...X.who('me', p1, [[0, 'push249', P1]]), yaw: 0.9 }], fore: [flush(p1, 'push249', P1, 0, () => 0.4), basket(p1)] });
   // ---------- V2 almost died: flash-forward, gasping in the ER bed, the monitor flashing red (er2_a) ----------
   const EA = 'er2_a', GB = { exAt: [[0, 'scared']] }, pA = X.place(EA, 'head', 'h249', 'gasp249', GB, 0.25, 1), zA = X.headZ(pA, 380), mon = pt(EA, 'monitor');
   X.whip(tAlm, { dx: 150 });
@@ -74,11 +79,10 @@ export default function spec() {
   X.shot(LO, tL2, tIn3, { label: '3 orbit: skinny arm, then a fist pump', so: OR.so, cam: X.KC(tL2, [[tL2, p3.hx + 0.3 * p3.r, p3.hy + 1.6 * p3.r, z3 * 0.96], [tIn3, p3.hx + 0.4 * p3.r, p3.hy + 1.7 * p3.r, z3 * 1.02]]),
     people: [{ ...X.who('me', p3, [[tL2, 'squeeze249', q3.o]], { clipBelow: p3.hy + 3.2 * p3.r }), yawAt: OR.yawAt }] });
   // ---------- V4 bedroom at night: the whole body (wide <= 1.4 s), push in; the arms give out, face on the rug on 'hits', then up again (bed_teen_s_dark) ----------
-  const BD = 'bed_teen_s', t4 = tIn3, P4 = { per: 0.85, flop: tHits - 0.22 - tIn3, up: tHits + 0.45 - tIn3 }, p4 = X.place(BD, SPOT, 'h249', 'push249', P4, 0.25, 1, { by: 'hip' });
-  const ft = X.jointAt(p4, 'push249', 0, P4, 'AB'), hd4 = X.jointAt(p4, 'push249', 0, P4, 'Hd'), zW4 = 1080 / (hd4[0] + 2.0 * p4.r - ft[0] + 1.2 * p4.r), cxW = (ft[0] - 1.2 * p4.r + hd4[0] + 2.0 * p4.r) / 2, z4 = X.headZ(p4, 330);
+  const BD = 'bed_teen_s', t4 = tIn3, P4 = { per: 0.85, flop: tHits - 0.22 - tIn3, up: tHits + 0.45 - tIn3 }, p4 = X.place(BD, [-0.12, HIPM, -0.95], 'h249', 'push249', P4, 0.25, -1, { by: 'hip' }), b4 = body(p4, 'push249', P4);
   X.whip(tIn3, { dx: 150 });
-  X.shot(BD, tIn3, tAgain, { label: '4 bedroom push-ups: wide, then the face hits the rug', cam: X.KC(tIn3, [[tIn3, cxW, p4.hy + 1.5 * p4.r, zW4 * 0.98], [tIn3 + 1.3, cxW + 0.2 * p4.r, p4.hy + 1.5 * p4.r, zW4 * 1.02], [tFace, p4.hx - 1.0 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.98], [tAgain, p4.hx - 1.0 * p4.r, p4.hy + 2.0 * p4.r, z4 * 1.03]]),
-    people: [{ ...X.who('me', p4, [[t4, 'push249', P4]]), yaw: 0.9 }], fore: [flush(p4, 'push249', P4, t4, (t) => 0.3 + 0.3 * ss((t - tFace) / 0.3))] });
+  X.shot(BD, tIn3, tAgain, { label: '4 bedroom push-ups: wide, then the face hits the rug', cam: X.KC(tIn3, [[tIn3, b4.cx, b4.fy - 1.4 * p4.r, b4.z * 0.98], [tAgain, b4.cx - 0.15 * p4.r, b4.fy - 1.3 * p4.r, b4.z * 1.03]]),
+    people: [{ ...X.who('me', p4, [[t4, 'push249', P4]]), yaw: 0.9 }], fore: [flush(p4, 'push249', P4, t4, (t) => 0.3 + 0.3 * ss((t - tFace) / 0.3)), basket(p4)] });
   X.shake(tHits + 0.02, 9, 0.3);
   // ---------- V5 [board] again and again: the tally, the clock whirls night -> dawn ----------
   X.whip(tAgain, { zoom: 0.16 });
@@ -122,7 +126,7 @@ export default function spec() {
   // ---------- V13 the hospital: the nurse (standing straight) at the IV bag, he lies in bed (er2_w two-shot) ----------
   const EW = 'er2_w', RB = { exAt: [[0, 'tired']] }, pW = X.place(EW, 'head', 'h249b', 'rest249', RB, 0.25, 1), iv = pt(EW, 'iv'), nur = X.place(EW, 'doc', 'nurseA', 'iv249', {}, 0.25, 1);
   const NV = {};
-  const zW = min(X.headZ(pW, 300), 1000 / (abs(pW.hx - nur.hx) + 4.4 * pW.r)), cxW13 = (pW.hx + nur.hx) / 2, cyW13 = (pW.hy + nur.hy) / 2 + 0.6 * pW.r;
+  const zW = min(X.headZ(pW, 300), 1000 / (abs(pW.hx - nur.hx) + 4.4 * pW.r)), cxW13 = (pW.hx + nur.hx) / 2, cyW13 = max(nur.hy, pW.hy) + 1.6 * pW.r - 960 / zW;
   X.whip(tHosp, { dx: 150 });
   X.shot(EW, tHosp, tFor, { label: '13 the ER: the nurse at his IV', cam: X.KC(tHosp, [[tHosp, cxW13, cyW13, zW * 0.97], [tFor, cxW13, cyW13 - 10, zW * 1.03]]),
     people: [X.who('nurse', nur, [[tHosp, 'iv249', NV]], { clipBelow: pt(EW, 'blanket')[1] }), { ...X.who('me', pW, [[tHosp - 1, 'rest249', RB]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
@@ -161,8 +165,7 @@ export default function spec() {
   X.key(tGag, END, 'phone', (t) => { const c = phAt(t); return [c[0] - 0.5 * phW, c[1] - 0.95 * phW, c[0] + 0.5 * phW, c[1] + 0.95 * phW]; });
   // ---------- plates: living details + seats ----------
   regPlate(EA, (g, tl, v, so, t) => glow(g, mon[0], mon[1], 240, 'rgba(255,60,60,0.85)', 0.35 + 0.3 * max(0, sin(t * 9))));
-  regPlate(LO, () => (SE[LO] || []).forEach((f) => f()));
-  for (const a of [BS, BM, BT, BA, BW, EW, EC, CA]) regPlate(a);
+  for (const a of [LO, BS, BM, BT, BA, BW, EW, EC, CA]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound ----------
   X.caps({ em: ['push-ups,', 'died.', 'never', 'big', 'arms', 'summer.', 'bedroom,', 'face', 'floor,', 'again.', 'swell', 'hard', 'tight.', 'muscles', 'breaking', 'blood.', 'pees,', 'brown,', 'cola.', 'kidneys.', 'hospital,', 'fluids', 'days', 'selfie.', 'huge.'], yAt: () => 1400 });
   X.sf(tAlm - 0.1, 'whoosh', -12); X.sf(tAlm + 0.2, 'heartbeat', -14); X.sf(tHits, 'stamp', -12); X.sf(tAgain + 0.2, 'tick', -16); X.sf(tL5 - 0.1, 'whoosh', -12);
