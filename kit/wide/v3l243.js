@@ -164,7 +164,7 @@ export default function spec() {
   // ---------- plates: the ER monitor, seats ----------
   regPlate(EA, (g, tl, v, so, t) => { const M = pt(EA, 'monitor'); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); else glow(g, M[0], M[1], 300, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
   regPlate(EB, (g, tl, v, so, t) => { const M = pt(EB, 'monitor'); glow(g, M[0], M[1], 280, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
-  for (const a of [LO, YA, BA, BAD, BS]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
+  for (const a of [LO, YA, BA, BAD]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   for (const a of [BM, YB, BN, LB]) regPlate(a);
   // ---------- captions + sound ----------
   X.caps({ em: ['brushing', 'died.', 'summer,', 'lazy', 'cavity', 'root', 'throbs,', 'other', 'infected,', 'swells', 'tongue', 'neck.', 'breathe.', 'er,', 'airway', 'drain', 'little', 'brother', 'ten', 'minutes'], yAt: () => 1400 });
