@@ -5,8 +5,8 @@
 //   front: true + clipBelow within 1.6 r under the head + a bedHead pose (P.seatless) + the real look + the head on the plate's lie point
 //   (lieHead on bed_*, head on er_* / er2_*; the tent, clinic exam table and OR are left alone).
 // It draws: a soft dent shadow on the pillow under the head, the neck, the shoulders + top of the shirt (CAST top colour, hood for hoodies),
-// the sheet fold across the chest, the body bump under the blanket (torso -> hips -> legs -> two feet, SHADING ONLY so it takes the plate's own
-// blanket colour) along the bed axis (plate points lieHead -> lieChest / head -> chest), and both arms from the shoulders lying ON the blanket
+// the sheet fold across the chest, the body bump under the blanket (torso -> hips -> legs, SHADING ONLY so it takes the plate's own
+// blanket colour, fading out toward the feet) along the bed axis (plate points lieHead -> lieChest / head -> chest), and both arms from the shoulders lying ON the blanket
 // (forearms folded over the belly, small plain hands). The head (front pass) lands on top, on its neck. Neck + shoulders + arms follow the head; the fold and
 // the bump stay on the bed. Breathing: P.breath (0..1, a spec can freeze it) or a slow sine.
 // BED.on = false turns it off for every spec (kill switch); a spec can opt out per person with `noBed: true` on the person spec.
@@ -14,7 +14,7 @@ import { PL } from '../wide/v3cplates.js';
 import { CAST, poseAt, joints, SC as PSC } from '../wide/people.js';
 import { shade } from '../engine.js';
 const { sin, cos, PI, hypot, atan2, max, min } = Math;
-export const BED = { on: false };
+export const BED = { on: true };   // W2n 12-18: ON for every spec (verified on v3l236 + v3l225 stills); false = the old head-only look
 const INK = '#120e18';
 const LIE = (ang) => (/^bed_/.test(ang) ? [['lieHead', 'lieChest']] : /^er2?_/.test(ang) ? [['head', 'chest']] : []);
 const LONG = new Set(['hoodie', 'sweater', 'jacket', 'coat', 'shirt']);
@@ -51,13 +51,13 @@ function bedBody(a, C, H0, d2, kpm) {
   const sk = C.skin || '#D9A178', top = C.top || '#5E6A8A', long = LONG.has(C.kind), lw = 0.042 * r;
   // the blanket part (fixed on the bed, from the rest head H0)
   const N0 = add(H0.h, dn, 0.95 * r), Sc0 = add(N0, a1, 0.25 * r), F0 = add(Sc0, a1, 0.85 * r);
-  const T1 = add(F0, a2, max(1.1 * r, 0.2 * m)), Hp = add(T1, a2, max(1.0 * r, 0.22 * m)), Kn = add(Hp, a2, 0.45 * m), Ft = add(Hp, a2, 0.9 * m);
+  const T1 = add(F0, a2, max(1.1 * r, 0.2 * m)), Hp = add(T1, a2, max(1.0 * r, 0.22 * m)), Kn = add(Hp, a2, 0.38 * m), Ft = add(Hp, a2, 0.75 * m);
   const spine = [[F0, 1.32], [T1, 1.34], [Hp, 1.22], [Kn, 0.9], [Ft, 0.78]];
   const edges = (rise) => { const L = [], R = [];
     spine.forEach(([p, w], i) => { const q0 = spine[max(0, i - 1)][0], q1 = spine[min(spine.length - 1, i + 1)][0], n = perp(nz([q1[0] - q0[0], q1[1] - q0[1]])), ww = (w + (i < 3 ? 0.05 * rise : 0)) * r; L.push(add(p, n, -ww)); R.push(add(p, n, ww)); });
     return [L, R]; };
   const path = (g, L, R) => { g.beginPath(); g.moveTo(...L[0]); for (let i = 1; i < L.length; i++) { const m = [(L[i - 1][0] + L[i][0]) / 2, (L[i - 1][1] + L[i][1]) / 2]; g.quadraticCurveTo(L[i - 1][0], L[i - 1][1], m[0], m[1]); } g.lineTo(...L.at(-1));
-    const e = add(Ft, d2, 0.7 * r); g.quadraticCurveTo(e[0] - nd[0] * 0.2 * r, e[1] - nd[1] * 0.2 * r, R.at(-1)[0], R.at(-1)[1]);
+    const e = add(Ft, d2, 0.5 * r); g.quadraticCurveTo(e[0] - nd[0] * 0.2 * r, e[1] - nd[1] * 0.2 * r, R.at(-1)[0], R.at(-1)[1]);
     for (let i = R.length - 2; i >= 0; i--) { const m = [(R[i + 1][0] + R[i][0]) / 2, (R[i + 1][1] + R[i][1]) / 2]; g.quadraticCurveTo(R[i + 1][0], R[i + 1][1], m[0], m[1]); } g.lineTo(...R[0]); g.closePath(); };
   const band = (g, c, n, w0, w1) => { const G = g.createLinearGradient(c[0] - n[0] * w1, c[1] - n[1] * w1, c[0] + n[0] * w1, c[1] + n[1] * w1);
     G.addColorStop(0, 'rgba(28,18,56,0.30)'); G.addColorStop(0.22, 'rgba(28,18,56,0.06)'); G.addColorStop(0.42, 'rgba(255,255,255,0.20)'); G.addColorStop(0.58, 'rgba(255,255,255,0.04)'); G.addColorStop(0.85, 'rgba(28,18,56,0.10)'); G.addColorStop(1, 'rgba(28,18,56,0.30)'); return G; };
@@ -81,13 +81,13 @@ function bedBody(a, C, H0, d2, kpm) {
       g.fillStyle = top; g.fill(); g.strokeStyle = INK; g.lineWidth = lw; g.stroke();
       const G = g.createLinearGradient(...L, ...R); G.addColorStop(0, 'rgba(20,10,30,0.22)'); G.addColorStop(0.4, 'rgba(20,10,30,0)'); G.addColorStop(0.75, 'rgba(255,255,255,0)'); G.addColorStop(1, 'rgba(255,255,255,0.14)'); g.fillStyle = G; g.fill();
       const dip = add(N, a1, 0.3 * r); g.beginPath(); g.moveTo(...PL1); g.quadraticCurveTo(dip[0], dip[1] + 0.1 * r, ...PR1); g.strokeStyle = shade(top, -0.32); g.lineWidth = 0.08 * r; g.stroke(); }
-    // 4 the body bump under the blanket (shading only: the plate's blanket colour shows through): a soft dark rim inside the edge, a lit ridge, an outline
-    { const [L, R] = edges(br); g.save(); path(g, L, R); g.clip();
-      g.fillStyle = 'rgba(30,20,60,0.10)'; g.fillRect(F0[0] - 30 * r, F0[1] - 30 * r, 60 * r, 60 * r);
-      path(g, L, R); g.strokeStyle = 'rgba(30,20,60,0.42)'; g.lineWidth = 0.8 * r; g.stroke();
-      g.beginPath(); g.moveTo(...spine[0][0]); for (let i = 1; i < spine.length; i++) g.lineTo(...spine[i][0]); g.strokeStyle = 'rgba(255,255,255,0.30)'; g.lineWidth = 1.0 * r; g.stroke(); g.lineWidth = 0.45 * r; g.strokeStyle = 'rgba(255,255,255,0.22)'; g.stroke();
-      g.restore(); path(g, L, R); g.strokeStyle = 'rgba(18,12,30,0.7)'; g.lineWidth = lw * 1.5; g.stroke();
-      for (const sd of [-1, 1]) { const f = add(add(Ft, nd, sd * 0.4 * r), d2, 0.3 * r); g.beginPath(); g.ellipse(f[0], f[1], 0.46 * r, 0.4 * r, atan2(d2[1], d2[0]), 0, 2 * PI); g.fillStyle = 'rgba(30,20,60,0.12)'; g.fill(); g.strokeStyle = 'rgba(18,12,30,0.55)'; g.lineWidth = lw; g.stroke(); } }
+    // 4 the body bump under the blanket (shading only: the plate's blanket colour shows through): a dark rim inside the edge, a lit ridge, an outline,
+    //   all fading out toward the feet (a 2D bump can't know where the 3D mattress ends, so the legs only hint)
+    { const [L, R] = edges(br), fade = (rgb, a0, a1) => { const G = g.createLinearGradient(...F0, ...Ft); G.addColorStop(0, `rgba(${rgb},${a0})`); G.addColorStop(0.4, `rgba(${rgb},${a1})`); G.addColorStop(1, `rgba(${rgb},0)`); return G; };
+      g.save(); path(g, L, R); g.clip();
+      path(g, L, R); g.strokeStyle = fade('30,20,60', 0.36, 0.26); g.lineWidth = 0.75 * r; g.stroke();
+      g.beginPath(); g.moveTo(...spine[0][0]); for (let i = 1; i < spine.length; i++) g.lineTo(...spine[i][0]); g.strokeStyle = fade('255,255,255', 0.34, 0.22); g.lineWidth = 0.95 * r; g.stroke();
+      g.restore(); path(g, L, R); g.strokeStyle = fade('18,12,30', 0.72, 0.5); g.lineWidth = lw * 1.4; g.stroke(); }
     // 5 the sheet fold across the chest (a pale band with a soft wave)
     { const F = add(F0, lift), A = add(F, n1, -1.6 * r), B = add(F, n1, 1.6 * r), th = 0.42 * r, up = add([0, 0], a1, -0.12 * r), dw = add([0, 0], a1, th - 0.12 * r);
       g.beginPath(); g.moveTo(...add(A, up)); for (let i = 1; i <= 6; i++) { const u = i / 6, p = add(add(A, n1, 3.2 * r * u), up), q = add(add(A, n1, 3.2 * r * (u - 1 / 12)), up); g.quadraticCurveTo(q[0] - a1[0] * 0.07 * r, q[1] - a1[1] * 0.07 * r, p[0], p[1]); }

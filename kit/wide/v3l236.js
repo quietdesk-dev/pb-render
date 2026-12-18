@@ -17,6 +17,7 @@ addProp('pillow236', 18, 'w', { rot: 0, use: [0, 0], band: 3, draw: B.pillowDraw
 // lying asleep, head on the pillow. o.snore: big open-mouth snore cycle + a head jolt; o.stopAt: silent + straining; o.gaspAt / o.chokeAt: jerks; o.mask: calm slow breaths
 ACTIONS.snore236 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: 'asleep', lookAt: [[0, 0]] }), per = 0.9, ph = ((t + 0.3) % per) / per, k = max(0, sin(ph * PI));
   P.ex = 'asleep'; P.mouth = 0.25 + 0.6 * k; P.head = 0.09 * k - 0.03;
+  if (o.still && o.stopAt != null) { P.breath = k * (1 - ss((t - o.stopAt) / 0.25)); if (t > o.stopAt) { const u = ss((t - o.stopAt) / 0.2); P.mouth = (0.25 + 0.6 * k) * (1 - u); P.head = (0.09 * k - 0.03) * (1 - u); P.puff = u > 0.5 ? 1 : 0; P.ex = u > 0.5 ? 'pain' : 'asleep'; P.breath = 0; } return P; }   // W2n (boss 12-18 b): on 'stopped' he goes STILL: mouth shut, cheeks puffed (no air), the chest under the blanket stops
   if (o.stopAt != null && t > o.stopAt) { P.mouth = 0.03; P.head = 0.07 * sin(t * 11) * ss((t - o.stopAt) / 0.4); P.mouth = 0.03 + 0.06 * abs(sin(t * 5)); P.ex = 'pain'; }
   if (o.gaspAt != null && t > o.gaspAt) { const g = max(0, sin(cl((t - o.gaspAt) / 0.5) * PI)), c = o.chokeAt != null && t > o.chokeAt ? max(0, sin(cl((t - o.chokeAt) / 0.4) * PI)) : 0;
     P.mouth = 0.85 * max(g, c) + 0.3; P.head = 0.16 * g + 0.1 * c * sin(t * 30); P.ex = 'pain'; if (t > o.gaspAt + 0.5 && c === 0 && o.chokeAt != null && t > o.chokeAt + 0.4) { P.ex = 'asleep'; P.mouth = 0.25 + 0.6 * k; P.head = 0.06 * k; } }
@@ -49,10 +50,10 @@ export default function spec() {
   const tCheck = w(9, 'checking') - 0.05, tBre9 = w(9, 'breathing');
   // ---------- V1 FRAME 0: he snores like a jet engine (bed_teen_b, lamp lit) ----------
   // W2j (boss 12-18): V1 holds on the HERO through 'stopped breathing': on 'stopped' the waves cut out, his mouth shuts, he goes still + strains. No cut at 'stopped' (a hero->hero cut in bed_teen = SAME VIEW); the cut comes after 'breathing.' (V1 2.40 s, under the 2.5 s still-view cap).
-  const tCut1 = 2.40, BT = 'bed_teen_b', S1 = { stopAt: tStop + 0.3 }, p1 = X.place(BT, 'lieHead', 's236', 'snore236', S1, 0.25, 1), z1 = X.headZ(p1, 430);
+  const tCut1 = w(1, 'breathing') + 0.39, BT = 'bed_teen_b', S1 = { stopAt: tStop + 0.3, still: 1 }, p1 = X.place(BT, 'lieHead', 's236', 'snore236', S1, 0.25, 1), z1 = X.headZ(p1, 330);   // W2n: V1 runs to the end of 'breathing.' (2.47 s; the first view stays <= 2.5 s), wide enough to show him in bed (the bed.js body)
   const mouth = (p, act, o, t0) => (t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); return [h[0] + 0.15 * p.rh, h[1] + 0.45 * p.rh]; };
   const snoreFx = (p, act, o, t0, kf) => (g, tl, v, t) => { const k = kf(t); if (k <= 0.01) return; const m = mouth(p, act, o, t0)(t); B.waves(g, m[0] + 0.3 * p.rh, m[1] - 0.2 * p.rh, -0.75, k, t, p.rh / 90); };
-  X.shot(BT, 0, tCut1, { label: '1 he snores like a jet engine, then stops breathing', cam: X.KC(0, [[0, p1.hx + 0.7 * p1.r, p1.hy + 0.7 * p1.r, z1 * 0.96], [tCut1, p1.hx + 0.7 * p1.r, p1.hy + 0.65 * p1.r, z1 * 1.05]]),
+  X.shot(BT, 0, tCut1, { label: '1 he snores like a jet engine, then stops breathing', cam: X.KC(0, [[0, p1.hx + 1.5 * p1.r, p1.hy + 1.25 * p1.r, z1 * 0.97], [tStop + 0.3, p1.hx + 1.25 * p1.r, p1.hy + 1.05 * p1.r, z1 * 1.04], [tCut1, p1.hx + 0.55 * p1.r, p1.hy + 0.6 * p1.r, z1 * 1.3]]),   // W2n: a push in onto his still face on 'stopped breathing'
     people: [{ ...X.who('me', p1, [[-0.3, 'snore236', S1]], { clipBelow: p1.hy + p1.r * 0.95 }), front: true }], fore: [layer(BT, 'blanket'), snoreFx(p1, 'snore236', S1, -0.3, (t) => 1 - ss((t - tStop) / 0.15))] });
   // ---------- V2 'Here's why': the roommate jerks up on his bed, wide-eyed (bed_adult_a; a person in every frame of the first 3 s: OPENING) ----------
   // W2j fix (b): the lap pillow sat at the LEFT frame edge: it is held closer (room236) and the camera sits 0.5 r further left in V2 / V5 / V8; it is a key prop (CLIP).
@@ -165,7 +166,7 @@ export default function spec() {
   regPlate(CO, (g, tl, v, so, t) => { (SE[CO] || []).forEach((f) => f()); if (t >= tL7 && t < tL8) paper(g, t); });
   for (const a of [BT, BD, KE]) regPlate(a);
   // ---------- captions + sound ----------
-  X.caps({ em: ['snored', 'stopped', 'breathing.', 'roommate', 'pillow', 'stops.', 'throat', 'closes,', 'air', 'gasps,', 'chokes,', 'night,', 'never', 'remembers.', 'class', 'asleep', 'test.', 'hundreds', 'mask,', 'quiet', 'checking'], yAt: (t) => (t >= tL8 - 0.05 && t < tBre8 + 0.05 ? 1720 : 1400) });
+  X.caps({ em: ['snored', 'stopped', 'breathing.', 'roommate', 'pillow', 'stops.', 'throat', 'closes,', 'air', 'gasps,', 'chokes,', 'night,', 'never', 'remembers.', 'class', 'asleep', 'test.', 'hundreds', 'mask,', 'quiet', 'checking'], yAt: (t) => (t >= tCut1 - 0.01 && t < tL2 ? 330 : t >= tL8 - 0.05 && t < tBre8 + 0.05 ? 1720 : 1400)   // W2n (boss c): over the roommate (V2) the caption sits ABOVE his head });
   X.sf(0.08, 'rattle', -16); X.sf(0.98, 'rattle', -16);   // W2j: no whoosh at the V1->V2 cut (it sits just before "Here's")
   X.sf(tWith + 0.2, 'rattle', -18); X.sf(tL4 - 0.1, 'whoosh', -12); X.sf(tGasp, 'gulp', -10); X.sf(tChoke, 'thump', -16); X.sf(tAnd5 + 0.3, 'rattle', -16);
   for (let i = 0; i < 3; i++) X.sf(tL6 + 0.1 + i * 0.35, 'tick', -16);
