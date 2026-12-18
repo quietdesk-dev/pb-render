@@ -1,0 +1,602 @@
+{
+ "s235_001": {
+  "start": 0.0,
+  "end": 4.165,
+  "onsets": [],
+  "text": "This guy slept on his arm so long, it stopped working. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "slept",
+    0.601,
+    0.851
+   ],
+   [
+    "on",
+    0.876,
+    0.976
+   ],
+   [
+    "his",
+    1.001,
+    1.126
+   ],
+   [
+    "arm",
+    1.176,
+    1.451
+   ],
+   [
+    "so",
+    1.526,
+    1.726
+   ],
+   [
+    "long,",
+    1.801,
+    2.126
+   ],
+   [
+    "it",
+    2.201,
+    2.276
+   ],
+   [
+    "stopped",
+    2.326,
+    2.626
+   ],
+   [
+    "working.",
+    2.676,
+    3.07
+   ],
+   [
+    "Here's",
+    3.401,
+    3.651
+   ],
+   [
+    "why.",
+    3.726,
+    4.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s235_002": {
+  "start": 4.165,
+  "end": 8.375,
+  "onsets": [],
+  "text": "After a soccer tournament, he falls asleep with his arm over the couch edge.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    4.526,
+    4.751
+   ],
+   [
+    "a",
+    4.776,
+    4.826
+   ],
+   [
+    "soccer",
+    4.901,
+    5.25
+   ],
+   [
+    "tournament,",
+    5.301,
+    5.676
+   ],
+   [
+    "he",
+    5.726,
+    5.801
+   ],
+   [
+    "falls",
+    5.876,
+    6.101
+   ],
+   [
+    "asleep",
+    6.151,
+    6.551
+   ],
+   [
+    "with",
+    6.576,
+    6.676
+   ],
+   [
+    "his",
+    6.701,
+    6.826
+   ],
+   [
+    "arm",
+    6.876,
+    7.151
+   ],
+   [
+    "over",
+    7.176,
+    7.301
+   ],
+   [
+    "the",
+    7.326,
+    7.376
+   ],
+   [
+    "couch",
+    7.426,
+    7.726
+   ],
+   [
+    "edge.",
+    7.776,
+    8.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s235_003": {
+  "start": 8.375,
+  "end": 11.005,
+  "onsets": [],
+  "text": "The edge presses on a nerve in his arm all night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    8.401,
+    8.501
+   ],
+   [
+    "edge",
+    8.576,
+    8.82
+   ],
+   [
+    "presses",
+    8.901,
+    9.276
+   ],
+   [
+    "on",
+    9.326,
+    9.426
+   ],
+   [
+    "a",
+    9.451,
+    9.501
+   ],
+   [
+    "nerve",
+    9.576,
+    9.851
+   ],
+   [
+    "in",
+    9.876,
+    9.926
+   ],
+   [
+    "his",
+    9.951,
+    10.076
+   ],
+   [
+    "arm",
+    10.126,
+    10.401
+   ],
+   [
+    "all",
+    10.451,
+    10.626
+   ],
+   [
+    "night.",
+    10.676,
+    10.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s235_004": {
+  "start": 11.005,
+  "end": 14.535,
+  "onsets": [],
+  "text": "In the morning, his hand just hangs there like a wet sock.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    11.326,
+    11.426
+   ],
+   [
+    "the",
+    11.426,
+    11.476
+   ],
+   [
+    "morning,",
+    11.526,
+    11.926
+   ],
+   [
+    "his",
+    11.976,
+    12.101
+   ],
+   [
+    "hand",
+    12.151,
+    12.376
+   ],
+   [
+    "just",
+    12.401,
+    12.601
+   ],
+   [
+    "hangs",
+    12.676,
+    13.001
+   ],
+   [
+    "there",
+    13.051,
+    13.201
+   ],
+   [
+    "like",
+    13.251,
+    13.376
+   ],
+   [
+    "a",
+    13.376,
+    13.501
+   ],
+   [
+    "wet",
+    13.501,
+    13.676
+   ],
+   [
+    "sock.",
+    13.751,
+    14.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s235_005": {
+  "start": 14.535,
+  "end": 16.785,
+  "onsets": [],
+  "text": "His fingers won't even lift his spoon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.821,
+    14.946
+   ],
+   [
+    "fingers",
+    14.996,
+    15.371
+   ],
+   [
+    "won't",
+    15.421,
+    15.596
+   ],
+   [
+    "even",
+    15.646,
+    15.921
+   ],
+   [
+    "lift",
+    15.971,
+    16.171
+   ],
+   [
+    "his",
+    16.196,
+    16.296
+   ],
+   [
+    "spoon.",
+    16.371,
+    16.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s235_006": {
+  "start": 16.785,
+  "end": 20.405,
+  "onsets": [],
+  "text": "The doctor says the squeezed nerve needs weeks to wake up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.146,
+    17.196
+   ],
+   [
+    "doctor",
+    17.246,
+    17.596
+   ],
+   [
+    "says",
+    17.671,
+    17.896
+   ],
+   [
+    "the",
+    17.946,
+    17.996
+   ],
+   [
+    "squeezed",
+    18.071,
+    18.546
+   ],
+   [
+    "nerve",
+    18.596,
+    18.896
+   ],
+   [
+    "needs",
+    18.946,
+    19.221
+   ],
+   [
+    "weeks",
+    19.296,
+    19.54
+   ],
+   [
+    "to",
+    19.596,
+    19.671
+   ],
+   [
+    "wake",
+    19.721,
+    19.946
+   ],
+   [
+    "up.",
+    19.996,
+    20.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s235_007": {
+  "start": 20.405,
+  "end": 23.525,
+  "onsets": [],
+  "text": "For six weeks, he wears a splint and eats with his other hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    20.596,
+    20.696
+   ],
+   [
+    "six",
+    20.771,
+    20.996
+   ],
+   [
+    "weeks,",
+    21.046,
+    21.321
+   ],
+   [
+    "he",
+    21.371,
+    21.446
+   ],
+   [
+    "wears",
+    21.496,
+    21.696
+   ],
+   [
+    "a",
+    21.721,
+    21.746
+   ],
+   [
+    "splint",
+    21.821,
+    22.171
+   ],
+   [
+    "and",
+    22.221,
+    22.321
+   ],
+   [
+    "eats",
+    22.396,
+    22.64
+   ],
+   [
+    "with",
+    22.671,
+    22.746
+   ],
+   [
+    "his",
+    22.771,
+    22.871
+   ],
+   [
+    "other",
+    22.921,
+    23.121
+   ],
+   [
+    "hand.",
+    23.171,
+    23.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s235_008": {
+  "start": 23.525,
+  "end": 28.08,
+  "onsets": [],
+  "text": "His team still wants high fives, so they lift his hand and slap it themselves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    23.921,
+    24.07
+   ],
+   [
+    "team",
+    24.146,
+    24.446
+   ],
+   [
+    "still",
+    24.496,
+    24.721
+   ],
+   [
+    "wants",
+    24.771,
+    24.971
+   ],
+   [
+    "high",
+    25.021,
+    25.246
+   ],
+   [
+    "fives,",
+    25.321,
+    25.771
+   ],
+   [
+    "so",
+    25.846,
+    25.946
+   ],
+   [
+    "they",
+    25.971,
+    26.071
+   ],
+   [
+    "lift",
+    26.121,
+    26.296
+   ],
+   [
+    "his",
+    26.321,
+    26.446
+   ],
+   [
+    "hand",
+    26.496,
+    26.796
+   ],
+   [
+    "and",
+    26.821,
+    26.896
+   ],
+   [
+    "slap",
+    26.971,
+    27.246
+   ],
+   [
+    "it",
+    27.271,
+    27.321
+   ],
+   [
+    "themselves.",
+    27.371,
+    27.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
