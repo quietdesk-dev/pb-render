@@ -53,6 +53,10 @@ ACTIONS.no231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulde
 // the party: she carries the nugget cake in both hands at belly height (the cake top stays under her chin)
 ACTIONS.carry231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 2.5 * sin(t * 4); holdAt(P, 'F', 'cakeH231', [S[0] + 36, S[1] + 46 + b], 0); P.grips.push({ side: 'F', name: 'cakeH231' });
   reach(P, 'B', [S[0] + 26, S[1] + 52 + b], 0.4); P.head = 0.05 * sin(t * 3); P.lean += 0.03 * sin(t * 4); P.ex = 'happy'; P.mouth = 0.35 + 0.15 * max(0, sin(t * 6)); return P; };
+// a big bite: the fist brings the burger (drawn at CF by the spec) to his mouth on each o.bites time, then he chews (no held prop: no WRIST flip)
+ACTIONS.bite231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), M0 = mouthOf(P), S = shoulderOf(P); let near = 0; for (const b of o.bites || [0.3]) near = max(near, ss((t - b + 0.4) / 0.35) * (1 - ss((t - b - 0.1) / 0.35)));
+  const lift = ss((t + 0.6) / 0.4); reach(P, 'F', [lerp(S[0] + 26, lerp(M0[0] + 20, M0[0] + 12, near), lift), lerp(S[1] + 50, lerp(M0[1] + 16, M0[1] + 9, near), lift)], 0.6); P.hF = 'fist'; lowB(P);
+  P.head += 0.12 * near; P.lean += 0.05 * near + 0.02 * sin(t * 3); P.ex = 'happy'; P.mouth = 0.6 * near; P.chew = 1 - near; P.chewT = t; return P; };
 // on the couch: he laughs at the cake (arms low), his friend grins
 ACTIONS.laugh231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }); P.ex = 'happy'; P.mouth = 0.35 + 0.3 * abs(sin(t * 9)); P.head = -0.06 + 0.08 * sin(t * 9); P.lean += 0.04 * sin(t * 4.5); return P; };
 ACTIONS.grin231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }); P.ex = 'grin'; P.mouth = 0.3; P.head = 0.06 * sin(t * 3.1); P.lean += 0.03 * sin(t * 2.6); return P; };
