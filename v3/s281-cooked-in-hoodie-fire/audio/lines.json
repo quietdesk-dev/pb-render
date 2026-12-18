@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s281_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy cooked in his hoodie and caught fire. Here's what happened.",
+  "file": "audio/s281_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s281_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Late at night, he's gaming in his room, and he's starving.",
+  "file": "audio/s281_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s281_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He makes a grilled cheese, leaning right over the flame.",
+  "file": "audio/s281_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s281_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His baggy sleeve catches, and the flame races up his arm.",
+  "file": "audio/s281_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s281_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He panics and runs, which only feeds the fire more air.",
+  "file": "audio/s281_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s281_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he remembers what they taught him in school: stop, drop and roll.",
+  "file": "audio/s281_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s281_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hits the rug and rolls until the flames are out.",
+  "file": "audio/s281_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s281_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, nurses cool the burns and wrap his arm.",
+  "file": "audio/s281_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s281_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The smoke alarm never beeped. Its battery was in his game controller.",
+  "file": "audio/s281_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

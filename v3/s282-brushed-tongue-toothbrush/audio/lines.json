@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s282_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy brushed his tongue and ended up in the ER. Here's why.",
+  "file": "audio/s282_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s282_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He has a big date tonight, and he's scared his breath smells bad.",
+  "file": "audio/s282_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s282_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he scrubs his tongue hard, pushing the brush way to the back.",
+  "file": "audio/s282_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s282_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gags, and the whole brush slides down his throat into his stomach.",
+  "file": "audio/s282_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s282_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom rushes him to the ER, and he's still holding the toothpaste.",
+  "file": "audio/s282_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s282_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, a scan shows the toothbrush lying in his stomach.",
+  "file": "audio/s282_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s282_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's too long to pass, so doctors pull it out through his mouth.",
+  "file": "audio/s282_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s282_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And the toothbrush he swallowed? It was his little brother's.",
+  "file": "audio/s282_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

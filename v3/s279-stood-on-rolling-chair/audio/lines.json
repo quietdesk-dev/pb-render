@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s279_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stood on a rolling chair and broke his ankle. Here's what happened.",
+  "file": "audio/s279_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s279_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He needs something from the very top cabinet.",
+  "file": "audio/s279_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s279_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Too lazy to get the step stool, he rolls over his desk chair.",
+  "file": "audio/s279_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s279_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He climbs on, and the chair spins right out from under him.",
+  "file": "audio/s279_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s279_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lands on the side of his foot, and his ankle snaps.",
+  "file": "audio/s279_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s279_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the car, his ankle swells up like a balloon.",
+  "file": "audio/s279_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s279_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, an X-ray shows the bone is broken.",
+  "file": "audio/s279_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s279_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For a month, he hops around on crutches.",
+  "file": "audio/s279_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s279_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All he wanted from that cabinet was a bandage for a paper cut.",
+  "file": "audio/s279_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
