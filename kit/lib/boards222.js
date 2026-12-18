@@ -43,24 +43,24 @@ export function nightBoard(g, u, o = {}) { const GA = o.grabAt ?? 0.4, reach = s
   g.fillStyle = INK; g.fillRect(340, 140, 16, 600); g.fillRect(90, 430, 520, 16);
   g.save(); g.globalAlpha = 0.18; g.fillStyle = '#B8C8FF'; g.beginPath(); g.moveTo(110, 720); g.lineTo(590, 720); g.lineTo(1080, 1500); g.lineTo(240, 1500); g.fill(); g.restore();
   // the lamp (off) at the back left
-  g.fillStyle = INK; g.beginPath(); g.moveTo(130, 760); g.lineTo(330, 760); g.lineTo(290, 980); g.lineTo(170, 980); g.fill(); g.fillStyle = '#6A4AB8'; g.beginPath(); g.moveTo(144, 772); g.lineTo(316, 772); g.lineTo(280, 968); g.lineTo(180, 968); g.fill();
-  g.fillStyle = INK; g.fillRect(220, 980, 20, 180); E(g, 230, 1160, 90, 22, INK);
+  g.fillStyle = INK; g.beginPath(); g.moveTo(130, 560); g.lineTo(330, 560); g.lineTo(290, 780); g.lineTo(170, 780); g.fill(); g.fillStyle = '#6A4AB8'; g.beginPath(); g.moveTo(144, 572); g.lineTo(316, 572); g.lineTo(280, 768); g.lineTo(180, 768); g.fill();
+  g.fillStyle = INK; g.fillRect(220, 780, 20, 150); E(g, 230, 930, 90, 22, INK);
   // the nightstand top (walnut) + its front edge
-  g.fillStyle = INK; g.beginPath(); g.moveTo(-20, 1080); g.lineTo(1100, 1080); g.lineTo(1100, 1660); g.lineTo(-20, 1660); g.fill();
-  g.fillStyle = lin(g, 0, 1090, 0, 1560, [[0, '#7A4A2A'], [1, '#A8683A']]); g.fillRect(-20, 1092, 1120, 456);
-  for (let i = 0; i < 7; i++) L(g, [[-20, 1130 + i * 62], [540, 1124 + i * 62 + 8 * sin(i)], [1100, 1134 + i * 62]], 'rgba(60,30,10,0.25)', 3);
+  g.fillStyle = INK; g.beginPath(); g.moveTo(-20, 860); g.lineTo(1100, 860); g.lineTo(1100, 1660); g.lineTo(-20, 1660); g.fill();
+  g.fillStyle = lin(g, 0, 870, 0, 1560, [[0, '#7A4A2A'], [1, '#A8683A']]); g.fillRect(-20, 872, 1120, 676);
+  for (let i = 0; i < 10; i++) L(g, [[-20, 910 + i * 62], [540, 1124 + i * 62 + 8 * sin(i)], [1100, 1134 + i * 62]], 'rgba(60,30,10,0.25)', 3);
   g.fillStyle = '#5A3418'; g.fillRect(-20, 1560, 1120, 120); g.fillStyle = INK; g.fillRect(-20, 1548, 1120, 14); g.fillStyle = '#4A2A14'; g.fillRect(-20, 1680, 1120, 240);
   E(g, 540, 1750, 34, 34, INK); E(g, 540, 1750, 26, 26, '#E8B84A');
   // the phone, face up, glowing (warm light on the bottles)
-  g.save(); g.translate(170, 1330); g.rotate(-0.12); g.fillStyle = INK; g.beginPath(); g.roundRect(-90, -150, 180, 300, 26); g.fill(); g.fillStyle = lin(g, 0, -140, 0, 140, [[0, '#FFB86A'], [1, '#FF6A9A']]); g.beginPath(); g.roundRect(-78, -138, 156, 276, 18); g.fill();
+  g.save(); g.translate(150, 1180); g.rotate(-0.12); g.fillStyle = INK; g.beginPath(); g.roundRect(-90, -150, 180, 300, 26); g.fill(); g.fillStyle = lin(g, 0, -140, 0, 140, [[0, '#FFB86A'], [1, '#FF6A9A']]); g.beginPath(); g.roundRect(-78, -138, 156, 276, 18); g.fill();
   g.fillStyle = 'rgba(255,255,255,0.85)'; g.font = '900 44px Arial Black, Arial'; g.textAlign = 'center'; g.fillText('2:14', 0, -50); g.restore();
-  glow(g, 190, 1250, 420, 'rgba(255,170,110,0.95)', 0.75);
+  glow(g, 170, 1100, 440, 'rgba(255,170,110,0.95)', 0.8);
   // the two bottles, the SAME shape: EYE DROPS (blue cap) left, NAIL GLUE (pink cap) right; the hand grabs the right one and lifts it
-  bottle(g, 470, 1330, 1.25, '#2F8FFF', 'EYE DROPS');
-  const bx = 790, by = 1330 - 200 * lift, rot = 0.25 * lift;
-  bottle(g, bx, by, 1.25, '#FF3E8A', 'NAIL GLUE', rot);
-  const hx = lerp(1240, bx + 70, reach), hy = lerp(1150, by - 10, reach);
-  handR(g, hx, hy, 1.0, ss((u - GA + 0.1) / 0.25));
+  bottle(g, 440, 1010, 1.75, '#2F8FFF', 'EYE DROPS');
+  const bx = 800, by = 1010 - 150 * lift, rot = 0.2 * lift;
+  bottle(g, bx, by, 1.75, '#FF3E8A', 'NAIL GLUE', rot);
+  const hx = lerp(1260, bx + 90, reach), hy = lerp(800, by - 150, reach);
+  handR(g, hx, hy, 0.95, ss((u - GA + 0.1) / 0.25));
   glow(g, bx, by - 60, 260, 'rgba(255,120,180,0.9)', 0.25 * lift);
   grain(g, u); vig(g, 0.3); }
 
@@ -92,24 +92,25 @@ function bigFace(g, u, o) { const cx = 540, cy = 1180, R = 600, sh = o.shut || 0
   L(g, [[cx + 10, cy + 20], [cx + 40, cy + 140, cx + 20, cy + 175], [cx - 20, cy + 188]], shade(HER.skin, -0.3), 10);
   const mo = o.mouth || 0; E(g, cx, cy + 330, 70 + 10 * mo, 20 + 50 * mo, shade(HER.skin, -0.5)); E(g, cx, cy + 330 + 10 * mo, 50 + 8 * mo, 8 + 34 * mo, '#7A2A3A');
 }
+const FT = (g) => { g.translate(540, 1000); g.scale(1.15, 1.15); g.translate(-540, -1120); }, EX = [540 - 210 * 1.15, 1000];   // the glued (screen-left) eye on the board
 export function eyeBoard222(g, u, o = {}) { const mode = o.mode || 'drop';
   if (mode === 'drop') {
     // her dark bedroom behind; the NAIL GLUE bottle tip over her left eye; one drop falls in at landAt; the lids snap shut with a glue shine
     g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A2478'], [1, '#4A2A8A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 900, 200, 420, 'rgba(255,200,140,0.8)', 0.5);
     const LA = o.landAt ?? 0.9, sh = ss((u - LA - 0.05) / 0.12);
-    bigFace(g, u, { shut: sh, glue: ss((u - LA - 0.15) / 0.3), lookUp: 1, mouth: ss((u - LA) / 0.3) * 0.8, worry: ss((u - LA) / 0.3) });
-    const bx = 330, by = 300 + 10 * sin(u * 3);
+    g.save(); FT(g); bigFace(g, u, { shut: sh, glue: ss((u - LA - 0.15) / 0.3), lookUp: 1, mouth: ss((u - LA) / 0.3) * 0.8, worry: ss((u - LA) / 0.3) }); g.restore();
+    const bx = EX[0], by = 250 + 10 * sin(u * 3);
     bottle(g, bx, by, 1.35, '#FF3E8A', 'NAIL GLUE', PI);
-    const fall = cl((u - LA + 0.55) / 0.55), dy = lerp(by + 170, 1100, fall * fall), dr = 26 + 6 * sin(u * 20);
+    const fall = cl((u - LA + 0.55) / 0.55), dy = lerp(by + 170, EX[1] - 30, fall * fall), dr = 26 + 6 * sin(u * 20);
     if (u < LA + 0.05) { g.fillStyle = INK; g.beginPath(); g.moveTo(bx, dy - dr * 2.2); g.quadraticCurveTo(bx + dr * 1.2, dy, bx, dy + dr); g.quadraticCurveTo(bx - dr * 1.2, dy, bx, dy - dr * 2.2); g.fill();
       g.fillStyle = '#FFF3C8'; g.beginPath(); g.moveTo(bx, dy - dr * 1.8); g.quadraticCurveTo(bx + dr * 0.95, dy, bx, dy + dr * 0.8); g.quadraticCurveTo(bx - dr * 0.95, dy, bx, dy - dr * 1.8); g.fill(); E(g, bx - 8, dy - 4, 6, 10, '#FFFFFF'); }
-    if (u > LA) { const k = cl((u - LA) / 0.4); g.strokeStyle = `rgba(255,255,255,${0.9 * (1 - k)})`; g.lineWidth = 8; g.beginPath(); g.ellipse(330, 1120, 120 + 120 * k, 50 + 50 * k, 0, 0, 7); g.stroke(); }
+    if (u > LA) { const k = cl((u - LA) / 0.4); g.strokeStyle = `rgba(255,255,255,${0.9 * (1 - k)})`; g.lineWidth = 8; g.beginPath(); g.ellipse(EX[0], EX[1], 140 + 140 * k, 60 + 60 * k, 0, 0, 7); g.stroke(); }
   } else {
     // the ER: mint wall, the lamp; the shut lid gets a thick shiny cream layer; the glue bead melts and slides off
     g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#5FD8C8'], [1, '#2A9AB8']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 120, 600, 'rgba(255,255,230,0.9)', 0.6);
     const SA = o.softAt ?? 0.5, cream = ss((u + 0.2) / 0.5), soft = ss((u - SA) / 0.7);
-    bigFace(g, u, { shut: 1, glue: 1 - soft, lookUp: 0, mouth: 0.1, worry: 0.4 });
-    const ex = 330, ey = 1120; g.save(); g.globalAlpha = 0.9 * cream; E(g, ex, ey + 10, 190 * cream, 120 * cream, '#FFF6D8'); g.restore();
+    g.save(); FT(g); bigFace(g, u, { shut: 1, glue: 1 - soft, lookUp: 0, mouth: 0.1, worry: 0.4 }); g.restore();
+    const ex = EX[0], ey = EX[1]; g.save(); g.globalAlpha = 0.9 * cream; E(g, ex, ey + 10, 190 * cream, 120 * cream, '#FFF6D8'); g.restore();
     g.save(); g.globalAlpha = cream; E(g, ex - 60, ey - 40, 50, 18, '#FFFFFF', -0.2); E(g, ex + 70, ey + 40, 22, 9, '#FFFFFF'); g.restore();
     for (let i = 0; i < 4; i++) { const k = cl(soft * 1.3 - i * 0.12), x = ex - 90 + i * 60; if (k <= 0) continue; E(g, x, ey + 60 + 160 * k * k, 13, 18, `rgba(255,236,170,${0.9 * (1 - k)})`); }
     for (let i = 0; i < 5; i++) { const a = u * 2 + i * 1.3; E(g, ex + 150 * cos(a), ey - 30 + 90 * sin(a), 7, 7, `rgba(255,255,255,${0.7 * cream})`); }
