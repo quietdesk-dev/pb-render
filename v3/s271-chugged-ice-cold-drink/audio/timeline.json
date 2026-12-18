@@ -1,0 +1,592 @@
+{
+ "s271_001": {
+  "start": 0.0,
+  "end": 3.355,
+  "onsets": [],
+  "text": "This guy chugged a slushie and thought he was dying. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "chugged",
+    0.551,
+    0.801
+   ],
+   [
+    "a",
+    0.826,
+    0.851
+   ],
+   [
+    "slushie",
+    0.926,
+    1.326
+   ],
+   [
+    "and",
+    1.376,
+    1.451
+   ],
+   [
+    "thought",
+    1.501,
+    1.651
+   ],
+   [
+    "he",
+    1.676,
+    1.751
+   ],
+   [
+    "was",
+    1.776,
+    1.901
+   ],
+   [
+    "dying.",
+    1.951,
+    2.38
+   ],
+   [
+    "Here's",
+    2.601,
+    2.851
+   ],
+   [
+    "why.",
+    2.926,
+    3.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s271_002": {
+  "start": 3.355,
+  "end": 7.465,
+  "onsets": [],
+  "text": "After soccer practice on a hot day, he chugs a giant slushie in seconds.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    3.701,
+    3.951
+   ],
+   [
+    "soccer",
+    4.026,
+    4.376
+   ],
+   [
+    "practice",
+    4.426,
+    4.801
+   ],
+   [
+    "on",
+    4.826,
+    4.901
+   ],
+   [
+    "a",
+    4.926,
+    4.951
+   ],
+   [
+    "hot",
+    5.001,
+    5.251
+   ],
+   [
+    "day,",
+    5.301,
+    5.451
+   ],
+   [
+    "he",
+    5.526,
+    5.601
+   ],
+   [
+    "chugs",
+    5.651,
+    5.901
+   ],
+   [
+    "a",
+    5.926,
+    5.951
+   ],
+   [
+    "giant",
+    6.001,
+    6.376
+   ],
+   [
+    "slushie",
+    6.451,
+    6.801
+   ],
+   [
+    "in",
+    6.851,
+    6.951
+   ],
+   [
+    "seconds.",
+    7.026,
+    7.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s271_003": {
+  "start": 7.465,
+  "end": 11.655,
+  "onsets": [],
+  "text": "On the ride home, a squeezing pain grabs the middle of his chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    7.926,
+    8.026
+   ],
+   [
+    "the",
+    8.026,
+    8.101
+   ],
+   [
+    "ride",
+    8.151,
+    8.476
+   ],
+   [
+    "home,",
+    8.526,
+    8.826
+   ],
+   [
+    "a",
+    8.826,
+    9.026
+   ],
+   [
+    "squeezing",
+    9.026,
+    9.501
+   ],
+   [
+    "pain",
+    9.551,
+    9.901
+   ],
+   [
+    "grabs",
+    9.951,
+    10.326
+   ],
+   [
+    "the",
+    10.376,
+    10.426
+   ],
+   [
+    "middle",
+    10.476,
+    10.676
+   ],
+   [
+    "of",
+    10.701,
+    10.751
+   ],
+   [
+    "his",
+    10.776,
+    10.9
+   ],
+   [
+    "chest.",
+    10.976,
+    11.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s271_004": {
+  "start": 11.655,
+  "end": 13.985,
+  "onsets": [],
+  "text": "He's sweating, and he's sure it's his heart.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    11.726,
+    11.826
+   ],
+   [
+    "sweating,",
+    11.901,
+    12.401
+   ],
+   [
+    "and",
+    12.476,
+    12.551
+   ],
+   [
+    "he's",
+    12.576,
+    12.701
+   ],
+   [
+    "sure",
+    12.776,
+    12.926
+   ],
+   [
+    "it's",
+    12.951,
+    13.026
+   ],
+   [
+    "his",
+    13.051,
+    13.176
+   ],
+   [
+    "heart.",
+    13.226,
+    13.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s271_005": {
+  "start": 13.985,
+  "end": 16.355,
+  "onsets": [],
+  "text": "His mom races him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.266,
+    14.416
+   ],
+   [
+    "mom",
+    14.491,
+    14.841
+   ],
+   [
+    "races",
+    14.891,
+    15.241
+   ],
+   [
+    "him",
+    15.266,
+    15.416
+   ],
+   [
+    "to",
+    15.466,
+    15.516
+   ],
+   [
+    "the",
+    15.541,
+    15.641
+   ],
+   [
+    "ER.",
+    15.716,
+    16.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s271_006": {
+  "start": 16.355,
+  "end": 18.765,
+  "onsets": [],
+  "text": "Doctors check his heart, and it's perfect.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Doctors",
+    16.616,
+    17.091
+   ],
+   [
+    "check",
+    17.166,
+    17.366
+   ],
+   [
+    "his",
+    17.391,
+    17.516
+   ],
+   [
+    "heart,",
+    17.566,
+    17.86
+   ],
+   [
+    "and",
+    17.941,
+    18.016
+   ],
+   [
+    "it's",
+    18.041,
+    18.15
+   ],
+   [
+    "perfect.",
+    18.241,
+    18.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s271_007": {
+  "start": 18.765,
+  "end": 21.925,
+  "onsets": [],
+  "text": "The ice-cold slush made his food pipe cramp up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.166,
+    19.266
+   ],
+   [
+    "ice-cold",
+    19.341,
+    19.916
+   ],
+   [
+    "slush",
+    19.991,
+    20.341
+   ],
+   [
+    "made",
+    20.391,
+    20.566
+   ],
+   [
+    "his",
+    20.591,
+    20.741
+   ],
+   [
+    "food",
+    20.816,
+    21.03
+   ],
+   [
+    "pipe",
+    21.091,
+    21.341
+   ],
+   [
+    "cramp",
+    21.391,
+    21.666
+   ],
+   [
+    "up.",
+    21.691,
+    21.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s271_008": {
+  "start": 21.925,
+  "end": 24.675,
+  "onsets": [],
+  "text": "And a cramp like that can feel just like a heart attack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    22.216,
+    22.291
+   ],
+   [
+    "a",
+    22.316,
+    22.341
+   ],
+   [
+    "cramp",
+    22.416,
+    22.691
+   ],
+   [
+    "like",
+    22.716,
+    22.83
+   ],
+   [
+    "that",
+    22.891,
+    23.03
+   ],
+   [
+    "can",
+    23.091,
+    23.216
+   ],
+   [
+    "feel",
+    23.291,
+    23.491
+   ],
+   [
+    "just",
+    23.541,
+    23.791
+   ],
+   [
+    "like",
+    23.816,
+    23.941
+   ],
+   [
+    "a",
+    23.966,
+    23.991
+   ],
+   [
+    "heart",
+    24.041,
+    24.216
+   ],
+   [
+    "attack.",
+    24.266,
+    24.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s271_009": {
+  "start": 24.675,
+  "end": 27.736,
+  "onsets": [],
+  "text": "Now he microwaves every slushie before he drinks it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.041,
+    25.291
+   ],
+   [
+    "he",
+    25.341,
+    25.416
+   ],
+   [
+    "microwaves",
+    25.466,
+    26.091
+   ],
+   [
+    "every",
+    26.141,
+    26.391
+   ],
+   [
+    "slushie",
+    26.466,
+    26.816
+   ],
+   [
+    "before",
+    26.866,
+    27.091
+   ],
+   [
+    "he",
+    27.116,
+    27.191
+   ],
+   [
+    "drinks",
+    27.241,
+    27.516
+   ],
+   [
+    "it.",
+    27.566,
+    27.616
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
