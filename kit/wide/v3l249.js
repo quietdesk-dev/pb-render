@@ -61,7 +61,7 @@ export default function spec() {
   const flush = (p, act, o, t0, a) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); glow(g, h[0], h[1], 1.15 * p.r, 'rgba(255,40,40,0.9)', a(t) * (0.8 + 0.2 * sin(t * 9))); };
   const armGlow = (p, act, o, t0, a) => (g, tl, v, t) => { for (const n of ['EF', 'EB']) { const e = X.jointAt(p, act, t - t0, o, n); glow(g, e[0], e[1], 1.0 * p.r, 'rgba(255,60,50,0.9)', a(t) * (0.75 + 0.25 * sin(t * 7))); } };
   // ---- word times (cloud take, exact) ----
-  const tAlm = w(1, 'almost') - 0.05, tL2 = w(2, "He's") - 0.05, tPump = w(2, 'big'), tIn3 = w(3, 'bedroom') - 0.05, tFace = w(3, 'face'), tHits = w(3, 'hits'), tAgain = w(3, 'again') - 0.05;
+  const tAlm = w(1, 'almost') - 0.05, tL2 = w(2, "He's") - 0.05, tPump = w(2, 'big'), tIn3 = w(3, 'bedroom') - 0.05, tFace = w(3, 'face'), tHits = w(3, 'hits'), tAgain = w(3, 'the') - 0.05;
   const tL4 = w(4, 'The') - 0.05, tSwell = w(4, 'swell') - 0.05, tL5 = w(5, 'inside') - 0.05, tLeak = w(5, 'leaking') - 0.05, tL6 = w(6, 'When') - 0.05, tPees = w(6, 'pees'), tLike = w(6, 'like') - 0.05;
   const tJunk = w(7, 'junk') - 0.05, tHosp = w(8, 'hospital') - 0.05, tFor = w(8, 'for') - 0.05, tL9 = w(9, 'From') - 0.05, tSelfie = w(9, 'selfie'), tGag = w(9, 'Everyone') - 0.05;
   // ---------- V1 FRAME 0: push-ups on the bedroom rug, fast, red face (bed_teen_s, side view, legs leave by the left edge) ----------
@@ -134,13 +134,17 @@ export default function spec() {
     people: [{ ...X.who('me', pW, [[tHosp - 1, 'rest249', RB]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
   X.tops(tHosp, tFor, [tube]);
   // ---------- V14 for days: the IV bag insert, drips falling, the light cycles day / night (er2_a) ----------
-  const ivA = pt(EA, 'iv'), kA = ppm(EA, 'iv'), zI = min(2.4, 1080 / (0.55 * kA));
-  const drips = (g, tl, v, t) => { const cyc = 0.5 + 0.5 * sin((t - tFor) * 5.5); g.save(); g.globalAlpha = 0.35 * cyc; g.fillStyle = '#101848'; g.fillRect(ivA[0] - kA, ivA[1] - kA, 2 * kA, 2 * kA); g.restore();
-    glow(g, ivA[0] - 0.3 * kA, ivA[1] - 0.2 * kA, 0.5 * kA, 'rgba(255,220,140,0.9)', 0.4 * (1 - cyc));
-    for (let i = 0; i < 3; i++) { const q = (t * 1.6 + i / 3) % 1; g.fillStyle = 'rgba(170,220,255,0.95)'; g.beginPath(); g.ellipse(ivA[0], ivA[1] + 0.08 * kA + q * 0.12 * kA, 0.008 * kA, 0.012 * kA, 0, 0, 7); g.fill(); } };
+  const ivA = pt(EA, 'iv'), kA = ppm(EA, 'iv'), zI = min(1.7, 1080 / (0.75 * kA));
+  const drips = (g, tl, v, t) => { const cyc = 0.5 + 0.5 * sin((t - tFor) * 5.5), c = X.camNow(t), hw = 540 / c.z, hh = 960 / c.z, m = kA / 100, lv = 1 - 0.5 * ss((t - tFor) / 1.5), bx = ivA[0], by = ivA[1] - 6 * m;
+    g.save(); g.globalAlpha = 0.4 * cyc; g.fillStyle = '#101848'; g.fillRect(c.x - hw, c.y - hh, 2 * hw, 2 * hh); g.restore(); glow(g, c.x - 0.6 * hw, c.y - 0.6 * hh, 1.2 * hw, 'rgba(255,215,130,0.9)', 0.45 * (1 - cyc));
+    g.save(); g.strokeStyle = '#8A93A6'; g.lineWidth = 1.2 * m; g.beginPath(); g.moveTo(bx, by - 6 * m); g.lineTo(bx, by); g.stroke(); g.fillStyle = INK; g.beginPath(); g.roundRect(bx - 9.6 * m, by - 0.6 * m, 19.2 * m, 27 * m, 3.5 * m); g.fill();
+    g.fillStyle = 'rgba(235,248,255,0.97)'; g.beginPath(); g.roundRect(bx - 9 * m, by, 18 * m, 26 * m, 3 * m); g.fill(); g.fillStyle = 'rgba(140,205,250,0.95)'; g.beginPath(); g.roundRect(bx - 8.2 * m, by + 26 * m - 24 * lv * m, 16.4 * m, 24 * lv * m - 0.8 * m, 2.5 * m); g.fill();
+    g.fillStyle = INK; g.fillRect(bx - 1.6 * m, by + 26 * m, 3.2 * m, 3 * m); g.fillStyle = 'rgba(220,240,255,0.95)'; g.beginPath(); g.roundRect(bx - 2.2 * m, by + 29 * m, 4.4 * m, 9 * m, 1.5 * m); g.fill(); g.strokeStyle = INK; g.lineWidth = 0.5 * m; g.stroke();
+    g.strokeStyle = 'rgba(200,230,255,0.95)'; g.lineWidth = 1 * m; g.beginPath(); g.moveTo(bx, by + 38 * m); g.lineTo(bx + 2 * m, by + 70 * m); g.stroke();
+    for (let i = 0; i < 2; i++) { const q = (t * 1.8 + i / 2) % 1; g.fillStyle = 'rgba(90,170,255,0.95)'; g.beginPath(); g.ellipse(bx, by + 30 * m + q * 6 * m, 0.9 * m, 1.3 * m, 0, 0, 7); g.fill(); } g.restore(); };
   X.whip(tFor, { dx: -150 });
-  X.shot(EA, tFor, tL9, { label: '14 the IV drips for days (day / night)', cam: X.KC(tFor, [[tFor, ivA[0], ivA[1] + 0.05 * kA, zI * 0.95], [tL9, ivA[0], ivA[1] + 0.03 * kA, zI * 1.05]]), fore: [drips] });
-  X.key(tFor, tL9, 'ivbag', () => [ivA[0] - 0.09 * kA, ivA[1] - 0.12 * kA, ivA[0] + 0.09 * kA, ivA[1] + 0.22 * kA]);
+  X.shot(EA, tFor, tL9, { label: '14 the IV drips for days (day / night)', cam: X.KC(tFor, [[tFor, ivA[0], ivA[1] + 0.2 * kA, zI * 0.95], [tL9, ivA[0], ivA[1] + 0.18 * kA, zI * 1.05]]), fore: [drips] });
+  X.key(tFor, tL9, 'ivbag', () => [ivA[0] - 0.1 * kA, ivA[1] - 0.12 * kA, ivA[0] + 0.1 * kA, ivA[1] + 0.34 * kA]);
   // ---------- V15 the selfie: er2_c as the phone's front camera (UI frame), he grins; flash + POSTED on 'selfie' ----------
   const EC = 'er2_c', SB = { exAt: [[0, 'happy'], [0.6, 'grin']], grin: 1 }, pC = X.place(EC, 'head', 'h249b', 'rest249', SB, 0.25, 1), zC = X.headZ(pC, 400);
   const ui = (g, tl, v, t) => { const c = X.camNow(t), hw = 540 / c.z, hh = 960 / c.z, x0 = c.x - hw, y0 = c.y - hh, s = 1 / c.z;
