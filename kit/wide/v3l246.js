@@ -44,11 +44,11 @@ ACTIONS.side246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
   reach(P, 'B', [S[0] + 14, S[1] + 62], 0.2); P.ex = w > 0.6 ? 'pain' : 'worried'; P.mouth = 0.15 + 0.2 * w; return P; };
 // ready246: the kid standing on the armchair seat, knees bouncing, arms out wide, a big grin (about to jump)
 ACTIONS.ready246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = abs(sin(t * 7));
-  P.ry += 6 * b; P.lean += 0.12 + 0.04 * b; P.head -= 0.05; reach(P, 'F', [S[0] + 46, S[1] + 18 - 6 * b], 1.3); reach(P, 'B', [S[0] + 34, S[1] + 22 - 6 * b], 1.3); P.hF = P.hB = 'open';
+  P.lean += 0.12 + 0.06 * b; P.head -= 0.05; reach(P, 'F', [S[0] + 46, S[1] + 18 - 6 * b], 1.3); reach(P, 'B', [S[0] + 34, S[1] + 22 - 6 * b], 1.3); P.hF = P.hB = 'open';
   P.ex = 'grin'; P.mouth = 0.4; return P; };
 // land246: the kid sits where he landed (on the couch, against his side): a squash bounce at t 0, then he laughs, arms out
-ACTIONS.land246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), bo = 14 * Math.exp(-t * 7) * cos(t * 22);
-  P.ry += bo; P.lean += 0.35 + 0.04 * sin(t * 9); P.head += 0.05 * sin(t * 9); reach(P, 'F', [S[0] + 44, S[1] + 26], 1.2); reach(P, 'B', [S[0] + 36, S[1] + 30], 1.2); P.hF = P.hB = 'open';
+ACTIONS.land246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), bo = 0.08 * Math.exp(-t * 7) * cos(t * 22);
+  P.rot = (o.rot ?? 1.15) + bo; P.lean += 0.04 * sin(t * 9); P.head += 0.05 * sin(t * 9); reach(P, 'F', [S[0] + 44, S[1] + 26], 1.2); reach(P, 'B', [S[0] + 36, S[1] + 30], 1.2); P.hF = P.hB = 'open';
   P.ex = 'grin'; P.mouth = 0.5 + 0.2 * sin(t * 12); return P; };
 // slam246 {at}: on the couch; at the hit he jolts (folds, shakes), both hands go to his left side, pain
 ACTIONS.slam246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), at = o.at ?? 0.05, j = max(0, sin(cl((t - at) / 0.3) * PI)), f = ss((t - at) / 0.25), S = shoulderOf(P);
@@ -64,15 +64,15 @@ ACTIONS.bedUp246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
   P.ex = o.ex || 'tired'; P.mouth = o.mouth ?? 0.05; if (o.smile && t > o.smile) { P.ex = 'happy'; P.mouth = 0.2; } if (o.shake) { P.lean += 0.03 * sin(t * 26); P.head += 0.03 * sin(t * 23); } return P; };
 // bedShake246 {wideAt}: propped up, the milkshake held in both hands on his belly; at wideAt his eyes go wide (no!)
 ACTIONS.bedShake246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), br = sin(t * 2.2), k = ss((t - (o.wideAt ?? 99)) / 0.2);
-  P.lean += -0.06 + 0.02 * br - 0.04 * k; P.head += 0.05 - 0.06 * k + 0.02 * sin(t * 1.7); holdAt(P, 'F', 'shake246', [S[0] + 34, S[1] + 48 + 2 * br], 0); P.grips.push({ side: 'F', name: 'shake246' });
+  P.lean += -0.06 + 0.02 * br - 0.04 * k; P.head += 0.05 - 0.06 * k + 0.02 * sin(t * 1.7); holdAt(P, 'F', 'shake246', [S[0] + 32, S[1] + 30 + 2 * br], 0); P.grips.push({ side: 'F', name: 'shake246' });
   reach(P, 'B', [S[0] + 26, S[1] + 60 + 2 * br], 1.0); P.hB = 'palm'; P.ex = k > 0.4 ? 'shocked' : 'happy'; P.mouth = k > 0.4 ? 0.45 : 0.15; return P; };
 // offer246 {at}: the kid at the bedside, the milkshake in his front hand comes forward to the bed, a sheepish grin
 ACTIONS.offer246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.3)) / 0.45);
-  reach(P, 'F', [S[0] + 30 + 20 * k, S[1] + 58 - 4 * k], 1.0); P.hF = 'fist'; reach(P, 'B', [S[0] + 14, S[1] + 62], 0.2);   // the shake is drawn in 2D at this fist (fore)
+  reach(P, 'F', [S[0] + 34 + 16 * k, S[1] + 34 - 4 * k], 1.0); P.hF = 'fist'; reach(P, 'B', [S[0] + 14, S[1] + 62], 0.2);   // the shake is drawn in 2D at this fist (fore)
   P.head += 0.06 * sin(t * 3) + 0.06; P.lean += 0.03 * sin(t * 2.4); P.ex = 'worried'; P.mouth = 0.1; return P; };
 // beg246 {pointAt, talkAt}: the kid, close: sheepish "sorry" ... then he points at the shake (the front arm forward, below the faces) and asks, hopeful
 ACTIONS.beg246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.pointAt ?? 1.0)) / 0.3);
-  reach(P, 'F', [lerp(S[0] + 24, S[0] + 58, k), lerp(S[1] + 62, S[1] + 40, k)], lerp(0.2, 1.4, k)); if (k > 0.5) P.hF = 'point'; reach(P, 'B', [S[0] + 14, S[1] + 62], 0.2);
+  reach(P, 'F', [lerp(S[0] + 24, S[0] + 60, k), lerp(S[1] + 62, S[1] + 26, k)], lerp(0.2, 1.4, k)); if (k > 0.5) P.hF = 'point'; reach(P, 'B', [S[0] + 14, S[1] + 62], 0.2);
   P.head += (k > 0.5 ? -0.04 : 0.1) + 0.04 * sin(t * 3); P.lean += 0.02 * sin(t * 2.6) + 0.04 * k; P.ex = k > 0.5 ? 'happy' : 'worried';
   P.mouth = t > (o.talkAt ?? 99) && t < (o.talkAt ?? 99) + 0.9 ? 0.15 + 0.3 * max(0, sin((t - o.talkAt) * 14)) : 0.15; return P; };
 // rush246 {arrive}: the surgeon hurries in to the bed, then points at the bed (never at a face) (from rush239)
@@ -91,9 +91,9 @@ export default function spec() {
   const c14 = w(8, 'In') - 0.05, c15 = w(8, 'stop') - 0.05, tGag = w(9, 'little') - 0.25, c17 = w(9, 'to') - 0.05;
   // ---------- V1 FRAME 0 (yard_b_dusk, the griddle): mid-gulp from his friend's red cup, the friend grins beside him ----------
   const YB = 'yard_b_dusk', oF1 = {}, pF1 = standOn(X, YB, 'cook', 'fr', 'fr246', oF1, 1), pH1 = X.place(YB, [pF1.hx + 2.3 * pF1.r, pF1.hy + 0.05 * pF1.r, ppm(YB, 'cookHead')], 'hero', 'gulp246', {}, 0.25, -1);
-  const z1 = X.headZ(pH1, 400), cx1 = (pF1.hx + pH1.hx) / 2 + 0.1 * pH1.r, cy1 = (pF1.hy + pH1.hy) / 2 + 1.3 * pH1.r, T1 = -0.9, gY = pt(YB, 'griddle')[1] - 6;
+  const z1 = X.headZ(pH1, 420), cx1 = (pF1.hx + pH1.hx) / 2 + 0.1 * pH1.r, cy1 = (pF1.hy + pH1.hy) / 2 - 90 / z1, T1 = -0.9, gY = pt(YB, 'griddle')[1] - 6;
   X.shot(YB, 0, c1, { label: '1 he gulps his friend\'s cup (the party griddle)', cam: X.KC(0, [[0, cx1, cy1, z1 * 0.97], [c1, cx1, cy1, z1 * 1.04]]),
-    people: [X.who('fr', pF1, [[T1, 'fr246', oF1]], { clipBelow: gY }), X.who('me', pH1, [[T1, 'gulp246', {}]], { clipBelow: gY })], fore: [layer(YB, 'grill')] });
+    people: [X.who('fr', pF1, [[T1, 'fr246', oF1]]), X.who('me', pH1, [[T1, 'gulp246', {}]])], fore: [layer(YB, 'grill')] });
   X.key(0, c1, 'cup', box(pH1, 'gulp246', {}, T1, 'CF', 0.5, 0.6));
   // ---------- V2 "and almost died. Here's why." flash-forward: propped up in the ER bed, eyes shut, the monitor alarm (er2_a) ----------
   const EA = 'er2_a', o2 = { ex: 'asleep', shake: 1 }, p2 = propped(EA, 'hero', 'bedUp246', o2), z2 = X.headZ(p2, 400); seat(EA, { p: p2, act: 'bedUp246', o: o2 });
@@ -112,10 +112,10 @@ export default function spec() {
   X.shot(YC, c3, c4, { label: "4 his friend's cup (the friend: go ahead)", cam: X.KC(c3, [[c3, p4.hx - 0.3 * p4.r, p4.hy + (960 - 860) / z4, z4 * 0.97], [c4, p4.hx - 0.3 * p4.r, p4.hy + (960 - 860) / (z4 * 1.04), z4 * 1.04]]),
     people: [X.who('fr', p4, [[c3, 'fr246', o4]])], fore: [layer(YC, 'bed')] });
   // ---------- V5 "His friend has mono": the friend alone at the griddle (yard_b_dusk, the other way round), coughing, still grinning ----------
-  const o5 = { c: [0.25, 0.75] }, p5 = standOn(X, YB, 'cook', 'fr', 'fr246', o5, 1), z5 = X.headZ(p5, 420);
+  const o5 = { c: [0.25, 0.75] }, p5 = standOn(X, YB, 'cook', 'fr', 'fr246', o5, 1), z5 = X.headZ(p5, 460);
   X.whip(c4, { dx: -150 });
-  X.shot(YB, c4, c5, { label: '5 his friend has mono (coughing, grinning)', cam: X.KC(c4, [[c4, p5.hx + 0.2 * p5.r, p5.hy + (960 - 820) / z5, z5 * 0.97], [c5, p5.hx + 0.2 * p5.r, p5.hy + (960 - 820) / (z5 * 1.04), z5 * 1.04]]),
-    people: [X.who('fr', p5, [[c4, 'fr246', o5]], { clipBelow: gY })], fore: [layer(YB, 'grill')] });
+  X.shot(YB, c4, c5, { label: '5 his friend has mono (coughing, grinning)', cam: X.KC(c4, [[c4, p5.hx + 0.2 * p5.r, p5.hy - 60 / z5, z5 * 0.97], [c5, p5.hx + 0.2 * p5.r, p5.hy - 60 / (z5 * 1.04), z5 * 1.04]]),
+    people: [X.who('fr', p5, [[c4, 'fr246', o5]])], fore: [layer(YB, 'grill')] });
   // ---------- V6 [board] "and doesn't even know it.": the red cup rim, the mono virus specks crawl in ----------
   X.whip(c5, { zoom: 0.16 });
   X.board(B.cupBoard, c5, c6, { label: '6 board: the virus on the cup', bg: '#3A2A8A', cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 990, 1.07]], false) });
@@ -142,10 +142,13 @@ export default function spec() {
   const LB = 'living_b', oK = {}, pK = standOn(X, LB, 'behind', 'kid', 'ready246', oK, -1, 0.22), zK = X.headZ(pK, 360);
   X.whip(c10, { dx: -150 });
   X.shot(LB, c10, c11, { label: '11 then his little brother (behind the couch, about to jump)', cam: X.KC(c10, [[c10, pK.hx - 0.2 * pK.r, pK.hy + 1.6 * pK.r, zK * 0.97], [c11, pK.hx - 0.2 * pK.r, pK.hy + 1.5 * pK.r, zK * 1.04]]),
-    people: [X.who('kid', pK, [[c10, 'ready246', oK]])], fore: [layer(LB, 'couch')] });
+    people: [X.who('kid', pK, [[c10, 'ready246', oK]], { clipBelow: pK.hy + 2.8 * pK.r })], fore: [layer(LB, 'couch')] });
   // ---------- V12 "body-slams him on the couch.": living_a, the kid has just landed against his left side (contact from the first frame): bounce, shake, pain ----------
   const LA = 'living_a', o12 = { at: 0.05 }, q12 = seated(LA, 'couchHip', 'hero', 'slam246', o12), p12 = q12.p, ch = pt(LA, 'couchHip');
-  const oL = { seated: 1 }, p12k = X.place(LA, [ch[0] + 1.35 * p12.r, ch[1], ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' }); seat(LA, { p: p12k, act: 'land246', o: oL }); const z12 = X.headZ(p12, 380), cx12 = (p12.hx + p12k.hx) / 2 + 0.2 * p12.r;
+  const oL = { rot: 1.15 }, kGuess = X.place(LA, [ch[0] + 2.4 * p12.r, ch[1] - 1.0 * p12.r, ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' });
+  const kW = X.jointAt(kGuess, 'land246', 0.5, oL, 'H'), kH = X.jointAt(kGuess, 'land246', 0.5, oL, 'Hd'), ka = oL.rot * kGuess.f, kv = [kH[0] - kW[0], kH[1] - kW[1]], kr = [kv[0] * cos(ka) - kv[1] * sin(ka), kv[0] * sin(ka) + kv[1] * cos(ka)];
+  const kT = [p12.belly[0] + 0.55 * p12.r, p12.belly[1] - 0.1 * p12.r], kHip = [kT[0] - kr[0], kT[1] - kr[1]];
+  const p12k = X.place(LA, [kHip[0], kHip[1], ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' }); const z12 = X.headZ(p12, 380), cx12 = (p12.hx + p12k.hx) / 2 + 0.2 * p12.r;
   X.whip(c11, { dx: 150 });
   X.shot(LA, c11, c12, { label: '12 body-slams him on the couch', cam: X.KC(c11, [[c11, cx12, p12.hy + 1.9 * p12.r, z12 * 0.97], [c12, cx12, p12.hy + 1.85 * p12.r, z12 * 1.04]]),
     people: [X.who('me', p12, [[c11, 'slam246', o12]]), X.who('kid', p12k, [[c11, 'land246', oL]], { z: 99999 })], fore: [layer(LA, 'table')] });
@@ -168,11 +171,11 @@ export default function spec() {
   X.whip(c15, { zoom: 0.16 });
   X.board(B.spleenBoard, c15, tGag, { label: '16 board: surgeons stop the bleeding', bg: '#CC4E70', o: { mode: 'fix' }, cam: X.KC(c15, [[c15, 540, 960, 1.0], [tGag, 540, 990, 1.07]], false) });
   // ---------- V17 THE GAG, HARD CUT (music stops) "His little brother brings him a milkshake": er2_w, the kid at the bedside holds the shake out to him ----------
-  const EW = 'er2_w', o17k = { at: w(9, 'brings') - tGag }, pKw = X.place(EW, 'nurse', 'kid', 'offer246', o17k, 0.22, -1), o17 = { ex: 'tired', smile: w(9, 'milkshake') - tGag }, pW = propped(EW, 'hero', 'bedUp246', o17); seat(EW, { p: pW, act: 'bedUp246', o: o17 });
-  const zW = X.headZ(pKw, 380), cxW = (pKw.hx + pW.hx) / 2 + 0.2 * pKw.r, cyW = (pKw.hy + pW.hy) / 2 + 1.2 * pKw.r, sS = 0.165 * ppm(EW, 'nurse') / 21;
+  const EW = 'er2_w', o17k = { at: w(9, 'brings') - tGag }, pKw = X.place(EW, 'nurse', 'kid', 'offer246', o17k, 0.22, -1), o17 = { ex: 'tired', smile: w(9, 'milkshake') - tGag }, pW = propped(EW, 'hero', 'bedUp246', o17);
+  const zW = X.headZ(pKw, 460), cxW = pKw.hx + 0.6 * pKw.r, cyW = pKw.hy, sS = 0.165 * ppm(EW, 'nurse') / 21;
   const shakeAt = (g, tl, v, t) => { const h = X.jointAt(pKw, 'offer246', t - tGag, o17k, 'CF'); g.save(); g.translate(h[0], h[1] - 1 * sS); g.scale(sS, sS); B.shakeDraw(g); g.restore(); };
   X.shot(EW, tGag, c17, { label: '17 his little brother brings him a milkshake', cam: X.KC(tGag, [[tGag, cxW, cyW, zW * 0.97], [c17, cxW, cyW, zW * 1.04]]),
-    people: [X.who('me', pW, [[tGag - 1, 'bedUp246', o17]], { clipBelow: pW.hy + 3.3 * pW.r }), { ...X.who('kid', pKw, [[tGag, 'offer246', o17k]]), front: true }], fore: [layer(EW, 'mid')] });
+    people: [{ ...X.who('kid', pKw, [[tGag, 'offer246', o17k]], { clipBelow: pKw.hy + 960 / (zW * 0.97) + 30 }), front: true }] });
   X.tops(tGag, c17, [shakeAt]);
   X.key(tGag, c17, 'shake', (t) => { const h = X.jointAt(pKw, 'offer246', t - tGag, o17k, 'CF'); return [h[0] - 5 * sS, h[1] - 14 * sS, h[0] + 5 * sS, h[1] + 8 * sS]; });
   // ---------- V18 "to say sorry, and asks for a sip.": er2_c, he holds the shake (biggest head); the kid beside the bed says sorry, then points at the straw: ONE SIP? ----------
