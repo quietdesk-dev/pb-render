@@ -26,8 +26,8 @@ ACTIONS.sit255 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }),
 ACTIONS.stag255 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), sw = sin(t * 5); P.lean += 0.14 + 0.08 * sw; P.rx += 5 * sw; P.head += 0.12 + 0.06 * sin(t * 6.3);
   reach(P, 'F', [S[0] + 46, S[1] + 26], 0.6); P.hF = 'open'; reach(P, 'B', [S[0] + 14, S[1] + 52], 0.2); P.ex = 'scared'; P.mouth = 0.4; return P; };
 // grip255 {tgtF, tgtB}: both hands on a surface (local rig coords), swaying, scared (sink / table)
-ACTIONS.grip255 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated ?? 0 }), sw = sin(t * 4.4); P.lean += 0.06 + 0.07 * sw; P.head = 0.12 * sin(t * 5.3);
-  reach(P, 'F', o.tgtF, 0.5); reach(P, 'B', o.tgtB, 0.5); P.hF = P.hB = 'grip'; P.ex = 'scared'; P.mouth = 0.38 + 0.1 * sin(t * 6); return P; };
+ACTIONS.grip255 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated ?? 0 }), sw = sin(t * 4.4), S0_ = shoulderOf(P); P.lean += 0.06 + 0.07 * sw; P.head = 0.12 * sin(t * 5.3);
+  reach(P, 'F', o.tgtF || [S0_[0] + 40, S0_[1] + 50], 0.5); reach(P, 'B', o.tgtB || [S0_[0] + 30, S0_[1] + 54], 0.5); P.hF = P.hB = 'grip'; P.ex = 'scared'; P.mouth = 0.38 + 0.1 * sin(t * 6); return P; };
 // look255 {hand, downAt}: at the table, spoon hand at the bowl; on 'down' the head drops to look into the bowl
 ACTIONS.look255 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), k = ss((t - (o.downAt ?? 1)) / 0.3), S = shoulderOf(P);
   reach(P, 'F', o.hand || [S[0] + 40, S[1] + 60], 1.4); reach(P, 'B', [S[0] + 18, S[1] + 64], 0.3); P.head = -0.05 + 0.4 * k + 0.05 * sin(t * 2.5); P.lean += 0.08 * k; P.ex = k > 0.6 ? 'shocked' : 'happy'; P.mouth = k > 0.6 ? 0.4 : 0.1 + 0.15 * max(0, sin(t * 6)); return P; };
