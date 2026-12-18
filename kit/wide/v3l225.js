@@ -138,7 +138,7 @@ export default function spec() {
   X.shot(CP, tER, tL8, { label: '13 to the ER (riding, choking)', cam: X.KC(tER, [[tER, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.5 * pP.r, zP * 0.98], [tL8, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.45 * pP.r, zP * 1.04]]),
     people: [X.who('me', pP, [[tER - 1, qP.act, qP.o]])], fore: [layer(CP, 'console'), neckGlow(pP, 'choke', qP.o, tER - 1, () => 0.65)] });
   // ---------- V14 a nurse gives him a shot (er2_w, the nurse at the bed with the syringe) ----------
-  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'bedHead', BH, 0.25, 1), NS = { prop: 'syr225', at: 0.2 }, nur = X.place(EW, [-0.52, 1.62, -2.02], 'nurseA', 'holdShow', NS, 0.25, 1);
+  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'bedHead', BH, 0.25, 1), NS = { prop: 'syr225', at: 0.2 }, nur = X.place(EW, [-0.5, 1.62, -1.72], 'nurseA', 'holdShow', NS, 0.25, 1);
   const zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - nur.hx) + 3.2 * pW.r)), cxW = (pW.hx + nur.hx) / 2, cyW = (pW.hy + nur.hy) / 2 + 0.9 * pW.r;
   X.whip(tL8, { dx: 150 });
   X.shot(EW, tL8, tAnd8, { label: '14 a nurse gives him a shot', cam: X.KC(tL8, [[tL8, cxW, cyW, zW * 0.97], [tAnd8, cxW, cyW - 10, zW * 1.04]]),
