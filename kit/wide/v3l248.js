@@ -55,7 +55,7 @@ export default function spec() {
   const LB = 'living_b', o2 = {}, p2 = standOn(X, LB, 'behind', 'hero', 'grope248', o2, -1), z2 = X.headZ(p2, 420), tB = w(1, 'blind') - 0.05;
   X.whip(c1, { dx: 150 });
   X.shot(LB, c1, c2, { label: '2 his eye went blind (arms out in the dark, half the view black)', cam: X.KC(c1, [[c1, p2.hx - 0.7 * p2.r, p2.hy + 0.9 * p2.r, z2 * 0.97], [c2, p2.hx - 0.7 * p2.r, p2.hy + 0.9 * p2.r, z2 * 1.04]]),
-    people: [X.who('me', p2, [[c1, 'grope248', o2]])], fore: [layer(LB, 'couch'), (g, tl, v, t) => { B.dim(g, 0.28); B.blind(g, p2.hx - 1.9 * p2.r, 0.95 * ss((t - tB) / 0.3), 0.8 * p2.r); }] });
+    people: [X.who('me', p2, [[c1, 'grope248', o2]])], fore: [layer(LB, 'couch'), (g, tl, v, t) => { B.dim(g, 0.28); B.blind(g, p2.hx - 1.45 * p2.r, 0.95 * ss((t - tB) / 0.3), 0.8 * p2.r); }] });
   // ---------- V3 "At two in the morning, he's lying" (kitchen_d_night): the microwave clock flips 1:59 -> 2:00 in the dark house ----------
   const KD = 'kitchen_d_night', mc = pt(KD, 'mwClock'), mw = 0.1 * ppm(KD, 'mwClock');
   X.whip(c2, { dx: -150 });
@@ -82,7 +82,7 @@ export default function spec() {
   X.shot(LW, c7, c8, { label: '8 he panics and runs', cam: X.KC(c7, [[c7, p8.hx + 1.6 * p8.r, p8.hy + 2.7 * p8.r, z8], [c8, p8.hx + 2.4 * p8.r, p8.hy + 2.7 * p8.r, z8 * 1.03]]),
     people: [X.who('me', p8, [[c7, 'run248', o8]])], fore: [(g) => B.dim(g, 0.22)] });
   // ---------- V9 "to his parents' room, bumping into the door." (bed_adult_a_dark): he stumbles in, his head + shoulder thump the door edge ----------
-  const BAD = 'bed_adult_a_dark', o9 = { at: w(5, 'bumping') - c8 + 0.05 }, f9 = -1, p9 = standAt(BAD, [0.35, -0.95], 'hero', 'bump248', o9, f9), z9 = X.headZ(p9, 400);
+  const BAD = 'bed_adult_a_dark', o9 = { at: w(5, 'bumping') - c8 + 0.05 }, f9 = -1, p9 = standAt(BAD, [-0.05, -0.9], 'hero', 'bump248', o9, f9), z9 = X.headZ(p9, 400);
   const hHit = X.jointAt(p9, 'bump248', o9.at + 0.02, o9, 'Hd'), dEdge = hHit[0] + f9 * 0.72 * p9.r, cx9 = p9.hx + f9 * 0.3 * p9.r;
   X.whip(c8, { dx: -150 });
   X.shot(BAD, c8, c9, { label: "9 to his parents' room, bumping into the door", cam: X.KC(c8, [[c8, cx9, p9.hy + 1.0 * p9.r, z9 * 0.97], [c9, cx9, p9.hy + 1.0 * p9.r, z9 * 1.03]]),
