@@ -55,7 +55,6 @@ export function tickBoard(g, u, o = {}) {
   g.fillStyle = lin(g, 380, 0, 720, 0, [[0, SKIN_D], [0.45, SKIN_L], [1, SKIN_D]]); rr(g, 380, -40, 330, 900, 120); g.fill();
   g.fillStyle = 'rgba(80,50,30,0.25)'; for (let i = 0; i < 18; i++) { g.fillRect(400 + rnd(i) * 290, 60 + rnd(i + 5) * 700, 3, 14); }
   g.fillStyle = '#C9A66A'; rr(g, 300, -60, 490, 230, 40); g.fill(); g.fillStyle = '#B08E56'; g.fillRect(300, 140, 490, 30);   // the khaki shorts hem
-  g.fillStyle = SKIN_D; g.beginPath(); g.ellipse(410, 790, 40, 30, 0, 0, 7); g.fill();   // the ankle bone
   g.fillStyle = lin(g, 360, 0, 740, 0, [[0, '#D8DCE2'], [0.5, '#FFFFFF'], [1, '#CDD2D8']]); rr(g, 360, 820, 380, 520, 50); g.fill();
   g.strokeStyle = 'rgba(160,170,180,0.6)'; g.lineWidth = 6; for (let i = 0; i < 5; i++) { g.beginPath(); g.moveTo(370, 850 + i * 22); g.lineTo(730, 850 + i * 22); g.stroke(); }
   g.fillStyle = '#E8503A'; rr(g, 300, 1300, 560, 420, 140); g.fill(); g.fillStyle = '#F4F4EE'; rr(g, 280, 1640, 620, 120, 50); g.fill(); g.fillStyle = '#C23A2A'; rr(g, 420, 1300, 260, 90, 30); g.fill();

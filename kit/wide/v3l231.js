@@ -149,13 +149,13 @@ export default function spec() {
   X.board(B.meatBoard, tMade, tL8, { label: '15 board: tick -> no red meat', bg: '#7FD0F0', cam: X.KC(tMade, [[tMade, 540, 960, 1.0], [tL8, 540, 990, 1.06]], false) });
   // ---------- V16 the diner: a burger plate slides in, he eyes it, then pushes it away (diner_a) ----------
   const DN = 'diner_a', tbD = pt(DN, 'tableTop')[1], t16 = tL8 - 0.2, pN = X.place(DN, 'head', 'h231', 'push231', {}, 0.25, 1), kD = pN.r / 9;
-  const slide = (t) => ss((t - tL8) / 0.5), plateX = (t) => pN.hx + pN.f * pN.r * (lerp(4.2, 1.25, slide(t)) + 0.7 * ss((t - (tAgain - 0.25)) / 0.45));
-  const P16 = { reach: tBurger8 - t16, push: tAgain - 0.25 - t16, tgt: toRig(pN, [pN.hx + pN.f * 1.0 * pN.r, tbD - 0.15 * pN.r]) }, zN = X.headZ(pN, 400);
-  const dinerPlate = (g, tl, v, t) => { g.save(); g.translate(plateX(t), tbD - 3.4 * kD); g.scale(kD, kD); B.dinerPlate(g); g.restore(); };
+  const P16 = { reach: tBurger8 - t16, push: tAgain - 0.25 - t16 }, zN = X.headZ(pN, 400), hT = X.jointAt(pN, 'push231', P16.reach + 0.5, P16, 'CF'), kP = (t) => ss((t - (tAgain - 0.25)) / 0.45);
+  const slide = (t) => ss((t - tL8) / 0.5), plY = hT[1] + 0.1 * pN.r, plateX = (t) => hT[0] + pN.f * (0.55 * pN.r + lerp(3.0 * pN.r, 0, slide(t)) + 22 * pN.sc * kP(t));
+  const dinerPlate = (g, tl, v, t) => { g.save(); g.translate(plateX(t), plY - 3.4 * kD); g.scale(kD, kD); B.dinerPlate(g); g.restore(); };
   X.whip(tL8, { dx: 150 });
   X.shot(DN, tL8, tL9, { label: '16 now: he pushes the burger away', cam: X.KC(tL8, [[tL8, pN.hx + 1.0 * pN.r * pN.f, pN.hy + 1.2 * pN.r, zN * 0.92], [tL9, pN.hx + 1.1 * pN.r * pN.f, pN.hy + 1.2 * pN.r, zN * 0.97]]),
     people: [X.who('me', pN, [[t16, 'push231', P16]], { clipBelow: tbD })], fore: [layer(DN, 'mid'), dinerPlate] });
-  X.key(tL8 + 0.5, tL9, 'plate', (t) => [plateX(t) - 11 * kD, tbD - 6 * kD, plateX(t) + 11 * kD, tbD]);
+  X.key(tL8 + 0.5, tL9, 'plate', (t) => [plateX(t) - 11 * kD, plY - 6 * kD, plateX(t) + 11 * kD, plY]);
   // ---------- V17 for his birthday, a friend carries in the cake (living_b_party, behind the couch) ----------
   const LB = 'living_b_party', t17 = tL9 - 0.3, fr17 = standOn(X, LB, 'behind', 'girlE', 'carry231', {}, 1), z17 = X.headZ(fr17, 380), hip17 = X.jointAt(fr17, 'carry231', 0, {}, 'H')[1] + 0.3 * fr17.r;
   const cakeIn = (t) => { const a = X.jointAt(fr17, 'carry231', t - t17, {}, 'CF'), b = X.jointAt(fr17, 'carry231', t - t17, {}, 'CB'); return [(a[0] + b[0]) / 2, max(a[1], b[1]) + 0.15 * fr17.r]; }, cs17 = 1.15 * fr17.r / 34;
