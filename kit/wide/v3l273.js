@@ -45,7 +45,7 @@ ACTIONS.cramp273 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
   P.lean += 0.1 * k + 0.02 * sin(t * 2); P.head += 0.05 + 0.1 * k; P.ex = k > 0.4 ? 'pain' : 'calm'; P.mouth = k > 0.4 ? 0.35 + 0.1 * sin(t * 8) : 0.05; P.mouthO = k > 0.4 ? 1 : 0; return P; };
 // belly273 {knocks}: in the passenger seat, both hands pressed on his belly (elbows at the waist), the front fist knocks it on each knock; pain
 ACTIONS.belly273 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), kn = (o.knocks || []).reduce((a, s) => max(a, 1 - min(1, abs(t - s) / 0.1)), 0);
-  reach(P, 'F', [S[0] + 30 + 6 * kn, S[1] + 50 - 3 * kn], 1.3); P.hF = kn > 0.2 ? 'fist' : 'palm'; reach(P, 'B', [S[0] + 22, S[1] + 54], 1.3); P.hB = 'palm';
+  reach(P, 'F', [S[0] + 16 + 5 * kn, S[1] + 46 - 3 * kn], 1.3); P.hF = kn > 0.2 ? 'fist' : 'palm'; reach(P, 'B', [S[0] + 11, S[1] + 50], 1.3); P.hB = 'palm';
   P.head += 0.06 + 0.04 * sin(t * 5); P.lean += 0.05 + 0.03 * sin(t * 3); P.ex = 'pain'; P.mouth = 0.25 + 0.1 * sin(t * 7); P.mouthO = 1; return P; };
 // light273: the doctor, standing straight, the front fist holds a penlight out low (aimed down at his foot), eyes down
 ACTIONS.light273 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.3);
@@ -159,9 +159,9 @@ export default function spec() {
   X.key(c15, tGag, 'iv', () => [HK[0] - 0.45 * pN.r, HK[1], HK[0] + 0.45 * pN.r, HK[1] + 1.25 * pN.r]);
   // ---------- V17 THE GAG, HARD CUT (music stops) "Now he wears his shoes to bed," (bed_teen_b): asleep, smiling; his red sneakers poke up at the foot of the blanket ----------
   const BB = 'bed_teen_b', p17 = X.place(BB, 'lieHead', 'hero', 'sleep273', {}, 0.25, 1), LH = pt(BB, 'lieHead'), LC = pt(BB, 'lieChest'), ax = [LC[0] - LH[0], LC[1] - LH[1]], aL = hypot(ax[0], ax[1]), dv = [ax[0] / aL, ax[1] / aL];
-  const FT = [p17.hx + dv[0] * 5.0 * p17.r, p17.hy + dv[1] * 5.0 * p17.r], aF = atan2(dv[1], dv[0]) - PI / 2, sF = p17.r / 210, nv = [-dv[1], dv[0]];
+  const FT = [p17.hx + dv[0] * 5.0 * p17.r, p17.hy + dv[1] * 5.0 * p17.r], aF = atan2(dv[1], dv[0]) - PI / 2, sF = p17.r / 165, nv = [-dv[1], dv[0]];
   const L17 = min(p17.hx, FT[0]) - 1.5 * p17.r, R17 = max(p17.hx, FT[0]) + 1.6 * p17.r, z17 = min(X.headZ(p17, 360), 1080 / (R17 - L17)), cx17 = (L17 + R17) / 2, cy17 = (p17.hy + FT[1]) / 2 + 0.2 * p17.r;
-  const shoes = (g, tl, v, t) => { [[-0.32, 0], [0.32, 0.6]].forEach(([o, ph]) => { const x = FT[0] + nv[0] * o * p17.r, y = FT[1] + nv[1] * o * p17.r; B.sneaker(g, x, y, sF, aF + 0.05 * sin(t * 1.5 + ph), B.RED); }); };
+  const shoes = (g, tl, v, t) => { [[-0.6, 0], [0.55, 0.6]].forEach(([o, ph]) => { const x = FT[0] + nv[0] * o * p17.r, y = FT[1] + nv[1] * o * p17.r; B.sneaker(g, x, y, sF, aF + 0.05 * sin(t * 1.5 + ph), B.RED); }); };
   X.shot(BB, tGag, c17, { label: '17 gag: now he wears his shoes to bed', cam: X.KC(tGag, [[tGag, cx17, cy17, z17 * 0.98], [c17, cx17, cy17 - 6, z17 * 1.04]]),
     people: [{ ...X.who('me', p17, [[tGag, 'sleep273', {}]], { clipBelow: p17.hy + 0.95 * p17.r }), front: true }], fore: [layer(BB, 'blanket'), shoes] });
   X.key(tGag, c17, 'shoes', () => [FT[0] - 1.2 * p17.r, FT[1] - 1.2 * p17.r, FT[0] + 1.2 * p17.r, FT[1] + 1.2 * p17.r]);

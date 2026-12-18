@@ -34,9 +34,9 @@ export function sneaker(g, x, y, s, a = 0, col = RED, o = {}) {
   g.restore(); }
 // two sneakers hanging by their laces from a fist at F (plate px), r = the head radius; drop = 0..1 falling after the release (they fall down + tumble)
 export function sneakerPair(g, F, r, t, drop = 0, col = RED) { const s = r / 330, fall = drop * drop * 9 * r, sw = 0.12 * sin(t * 4);
-  if (drop <= 0) { g.save(); g.strokeStyle = '#FFFFFF'; g.lineWidth = 0.05 * r; g.lineCap = 'round'; [[-0.42, 1.15], [0.36, 1.05]].forEach(([dx, dy]) => { g.beginPath(); g.moveTo(F[0], F[1]); g.lineTo(F[0] + dx * r + sw * r, F[1] + dy * r); g.stroke(); }); g.restore(); }
-  sneaker(g, F[0] - 0.42 * r + sw * r, F[1] + 1.15 * r + 0.75 * r + fall, s, 1.45 + sw + 2.2 * drop, col);
-  sneaker(g, F[0] + 0.36 * r + sw * r, F[1] + 1.05 * r + 0.7 * r + 1.1 * fall, s, 1.6 - sw - 1.7 * drop, col, { flip: 1 }); }
+  if (drop <= 0) { g.save(); g.strokeStyle = '#FFFFFF'; g.lineWidth = 0.05 * r; g.lineCap = 'round'; [[-0.3, 0.4], [0.26, 0.36]].forEach(([dx, dy]) => { g.beginPath(); g.moveTo(F[0], F[1]); g.lineTo(F[0] + dx * r + sw * r, F[1] + dy * r); g.stroke(); }); g.restore(); }
+  sneaker(g, F[0] - 0.3 * r + sw * r, F[1] + 0.4 * r + 0.5 * r + fall, s, 1.45 + sw + 2.2 * drop, col);
+  sneaker(g, F[0] + 0.26 * r + sw * r, F[1] + 0.36 * r + 0.48 * r + 1.1 * fall, s, 1.6 - sw - 1.7 * drop, col, { flip: 1 }); }
 // the black widow, side view, standing on y; dir 1 = facing right; o.walk 0..1 (leg cycle), o.bag (a tiny suitcase in front), o.eyes (cute white eye dots), o.glint 0..1 (red pulse)
 export function widow(g, x, y, s, u, o = {}) { const d = o.dir || 1, wk = o.walk || 0;
   g.save(); g.translate(x, y); g.scale(s * d, s); g.lineCap = 'round'; g.lineJoin = 'round';
