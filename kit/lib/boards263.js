@@ -56,7 +56,7 @@ export function sinusBoard(g, u, o = {}) { const F = o.fill ?? 0.4, kf = ss((u -
   g.lineWidth = 26; g.strokeStyle = INK; g.beginPath(); g.arc(CX, CY, R, 0, 7); g.stroke(); g.lineWidth = 12; g.strokeStyle = '#FFF4E0'; g.beginPath(); g.arc(CX, CY, R - 18, 0, 7); g.stroke();
   g.restore();
   tag(g, 'BONE', 540, 330, 250, 96, '#FFF4E0', ss((u - 0.2) / 0.3));
-  tag(g, 'PUS', 540, 1500, 250, 110, '#FFE14D', ss((u - F - 0.6) / 0.3));
+  tag(g, 'PUS', 540, 1650, 250, 110, '#FFE14D', ss((u - F - 0.6) / 0.3));
   vig(g, 0.45); grain(g, u); }
 
 // ---------- scanBoard263: a head scan (profile, facing left) on a dark screen ----------
@@ -84,7 +84,7 @@ export function scanBoard263(g, u, o = {}) { const P0 = o.push ?? 1.0, B0 = o.br
   const sl = ((u * 0.8) % 1) * 1920; g.fillStyle = 'rgba(120,200,255,0.16)'; g.fillRect(0, sl - 30, 1080, 60);
   g.restore();
   tag(g, 'BRAIN', 640, 380, 300, 100, '#9FD0FF', ss((u - 0.15) / 0.3));
-  tag(g, 'INFECTION', 380, 1430, 440, 110, '#FFE14D', ss((u - 0.35) / 0.3));
+  tag(g, 'INFECTION', 420, 1650, 440, 110, '#FFE14D', ss((u - 0.35) / 0.3));
   g.fillStyle = '#3CF08A'; g.beginPath(); g.arc(160, 1660, 14 + 4 * sin(u * 6), 0, 7); g.fill(); grain(g, u); }
 
 // ---------- props (plate px) ----------
@@ -129,3 +129,16 @@ export function drawing(g, x, y, s, t, skin, hair) { g.save(); g.translate(x, y)
   st(36, -200, 16 + 2 * sin(t * 6), '#F2C230'); st(170, -190, 12, '#F25AA0'); st(160, -60, 14, '#9A5AD8');
   g.fillStyle = '#F25AA0'; g.beginPath(); g.moveTo(40, -40); g.bezierCurveTo(20, -60, 10, -30, 40, -14); g.bezierCurveTo(70, -30, 60, -60, 40, -40); g.fill();
   g.restore(); }
+// cartoon pain lines around the top of a head (x, y = the head centre, r = the drawn head radius): short red strokes that throb, never on the face
+export function throb(g, x, y, r, t, k = 1) { if (k <= 0) return; const q = 0.5 + 0.5 * sin(t * 14); g.save(); g.globalAlpha = cl(k); g.strokeStyle = '#E8283A'; g.lineCap = 'round'; g.lineWidth = max(3, 0.08 * r);
+  for (const a of [-2.5, -2.0, -1.15, -0.65]) { const r0 = r * (1.15 + 0.04 * q), r1 = r * (1.38 + 0.16 * q); g.beginPath(); g.moveTo(x + cos(a) * r0, y + sin(a) * r0); g.lineTo(x + cos(a) * r1, y + sin(a) * r1); g.stroke(); } g.restore(); }
+// a fist (plate px) drawn on top of a held prop: (x, y) = the hand, r = the person's head radius
+export function fist(g, x, y, r, skin) { g.save(); g.fillStyle = skin; g.strokeStyle = INK; g.lineWidth = max(2, 0.035 * r); g.beginPath(); g.ellipse(x, y, 0.17 * r, 0.14 * r, 0, 0, 7); g.fill(); g.stroke();
+  g.strokeStyle = shade(skin, -0.3); g.lineWidth = max(1.5, 0.02 * r); for (let i = -1; i <= 1; i++) { g.beginPath(); g.moveTo(x + i * 0.06 * r, y - 0.1 * r); g.lineTo(x + i * 0.06 * r, y - 0.02 * r); g.stroke(); } g.restore(); }
+// a surgical cap + mask, drawn in head units inside the real.js head transform (c = the face centre line x)
+export function capMask(g, c, cap, mask) { g.save(); g.fillStyle = cap; g.strokeStyle = INK; g.lineWidth = 1.2;
+  g.beginPath(); g.ellipse(c * 0.3, -19, 31, 19, 0, PI, 2 * PI); g.lineTo(31 + c * 0.3, -15); g.lineTo(-31 + c * 0.3, -15); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(-31 + c * 0.3, -19, 62, 4);
+  g.fillStyle = mask; g.beginPath(); g.roundRect(c - 15, 4, 29, 20, 6); g.fill(); g.stroke();
+  g.strokeStyle = 'rgba(60,110,140,0.6)'; g.lineWidth = 0.8; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(c - 13, 9 + i * 5); g.lineTo(c + 12, 9 + i * 5); g.stroke(); }
+  g.strokeStyle = '#E8EEF2'; g.lineWidth = 1.4; g.beginPath(); g.moveTo(c - 15, 8); g.lineTo(-24, 2); g.moveTo(c - 15, 20); g.lineTo(-24, 14); g.stroke(); g.restore(); }
