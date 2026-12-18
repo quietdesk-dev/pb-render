@@ -8,7 +8,7 @@
 import { INK, cl, ss, lerp, fr, rnd, grain, vig, lin, shade } from './boards.js';
 import { glow } from '../wide/v3cplates.js';
 import { fitText } from './short.js';
-const { sin, cos, max, min, PI, abs, hypot, atan2 } = Math;
+const { sin, cos, max, min, PI, abs, hypot, atan2, exp } = Math;
 
 function clock(g, x, y, R, u, spin, night) {
   g.fillStyle = INK; g.beginPath(); g.arc(x, y, R + 12, 0, 7); g.fill(); g.fillStyle = night ? '#E8ECFF' : '#FFFFFF'; g.beginPath(); g.arc(x, y, R, 0, 7); g.fill();
