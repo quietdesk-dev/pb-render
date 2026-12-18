@@ -5,7 +5,7 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, carDriver, carSeat, c
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf } from './people.js';
 import * as BX from '../lib/boards221.js';
-const ANG = ['car_d', 'street_a', 'street_c', 'car_d_night', 'car_v', 'car_s', 'yard_c', 'street_b'];
+const ANG = ['car_d', 'street_a', 'yard_b', 'car_d_night', 'car_v', 'car_s', 'yard_c', 'street_b'];
 const X = await S0('s221-sneeze-driving', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 CAST.hero = { ...REAL_CAST.guyB };                                                      // red jacket over the cobalt car; never change skin for a gag
@@ -21,6 +21,9 @@ ACTIONS.sneezeDrive221 = (t, o = {}) => { const at = o.at ?? 99, P = ACTIONS.dri
 ACTIONS.blind221 = (t, o = {}) => { const P = ACTIONS.drive(t, o); P.ex = 'asleep'; P.mouth = 0.1 + 0.05 * sin(t * 3); P.head += 0.03 * sin(t * 2.4); return P; };
 // walking to his car, happy, swinging his keys (front hand)
 ACTIONS.walk221 = (t, o = {}) => { const P = ACTIONS.walk(t, { rate: o.rate || 0.6 }); P.ex = 'happy'; P.mouth = 0.2; P.head += 0.04 * sin(t * 6); P.hF = 'grip'; return P; };
+// at the curb, happy, the front hand bounces his car keys at chest height
+ACTIONS.keys221 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'happy' }), S = shoulderOf(P), b = sin(t * 9); reach(P, 'F', [S[0] + 30, S[1] + 46 + 6 * b], 0.2); P.hF = 'grip'; reach(P, 'B', [S[0] + 12, S[1] + 58], 0.2);
+  P.ex = 'happy'; P.mouth = 0.25; P.head += 0.05 * sin(t * 4.5); P.lean += 0.04 * sin(t * 2.6); return P; };
 // dazed behind the hood (flash-forward), hands on the hood; o.relief = he breathes out + smiles at o.relief, dusts his chest with the front hand
 ACTIONS.daze221 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'dizzy' }), S = shoulderOf(P), rl = o.relief != null ? ss((t - o.relief) / 0.4) : 0, du = o.dust != null ? ss((t - o.dust) / 0.3) * (1 - ss((t - o.dust - 0.9) / 0.3)) : 0;
   P.head += 0.06 * sin(t * 2.6) * (1 - 0.6 * rl); P.lean += 0.05 * sin(t * 1.9);
@@ -35,7 +38,7 @@ ACTIONS.sneezeStand221 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: '
   P.ex = t < at ? 'pain' : t < at + 0.6 ? 'asleep' : 'shocked'; P.mouth = 0.4 * ah + 0.85 * hit; return P; };
 // the paramedic: the front hand holds the penlight up toward his eyes (o.eye = his eye in her rig coords); o.hitAt = his sneeze hits her: she recoils, eyes shut, hand drops
 ACTIONS.medic221 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'focus' }), S = shoulderOf(P), E = o.eye || [S[0] + 70, S[1] - 40], up = ss((t - (o.at ?? 0.1)) / 0.35), hk = o.hitAt != null ? ss((t - o.hitAt) / 0.15) : 0;
-  const T = [lerp(S[0] + 22, E[0] - 1.6 * R, up * (1 - hk)), lerp(S[1] + 60, E[1] + 0.25 * R, up * (1 - hk))]; reach(P, 'F', T, 0.2); P.hF = 'grip'; reach(P, 'B', [S[0] + 12, S[1] + 58], 0.2);
+  const T = [lerp(S[0] + 22, E[0] - 1.25 * R, up * (1 - hk)), lerp(S[1] + 60, E[1] + 0.7 * R, up * (1 - hk))]; reach(P, 'F', T, 0.2); P.hF = 'grip'; reach(P, 'B', [S[0] + 12, S[1] + 58], 0.2);
   P.lean += -0.12 * hk + 0.02 * sin(t * 2.2); P.head += -0.1 * hk + 0.03 * sin(t * 3); P.ex = hk > 0.3 ? 'asleep' : 'focus'; P.mouth = hk > 0.3 ? 0.35 : 0.05; return P; };
 // the farmer at her stand: looks up at the glare, then ducks (hands up at her sides, never over the face)
 ACTIONS.farm221 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'curious' }), S = shoulderOf(P), see = ss((t - (o.see ?? 0.4)) / 0.25), dk = ss((t - (o.duck ?? 1.4)) / 0.35);
@@ -64,18 +67,18 @@ export default function spec() {
   // ---------- V2 almost killed himself: flash-forward, dazed behind the smoking hood, pumpkin mess, red-blue lights (street_a) ----------
   const SA = 'street_a', p2 = standOn(X, SA, 'hood', 'hero', 'daze221', {}, -1), z2 = X.headZ(p2, 440), hood = pt(SA, 'carHood');
   const smoke = (x, y, s) => (g, tl, v, t) => { for (let i = 0; i < 6; i++) { const q = ((t * 0.5 + i / 6) % 1); glow(g, x + 60 * sin(i * 2 + t), y - 500 * q * s, (120 + 200 * q) * s, 'rgba(200,200,210,0.9)', 0.35 * (1 - q)); } };
-  const mess = (g, tl, v, t) => { const s = p2.r / 31; for (let i = 0; i < 5; i++) BX.pumpkin(g, hood[0] - 260 * s + i * 130 * s, hood[1] - 10 * s + 8 * (i % 2) * s, (26 + 6 * (i % 3)) * s, i, 0.3 * (i - 2)); };
+  const mess = (g, tl, v, t) => { const s = p2.r / 31; for (let i = 0; i < 3; i++) BX.pumpkin(g, p2.hx + (1.7 + 0.75 * i) * p2.r * (i % 2 ? 1 : -1) * (i ? 1 : -1), hood[1] - 4 * s, (15 + 3 * (i % 2)) * s, i, 0.4 * (i - 1)); };
   X.whip(tAlmost, { dx: 150 });
   X.shot(SA, tAlmost, tHere, { label: '2 almost killed himself (flash-forward: the wreck)', so: { lights: 1 }, cam: X.KC(tAlmost, [[tAlmost, p2.hx, p2.hy + (960 - 800) / z2, z2 * 0.95], [tHere, p2.hx, p2.hy + (960 - 800) / z2, z2 * 1.04]]),
     people: [X.who('me', p2, [[tAlmost - 1, 'daze221', {}]])], fore: [layer(SA, 'car'), mess, smoke(hood[0], hood[1], p2.r / 31)] });
-  // ---------- V3 Here's what happened: earlier, he walks to his car twirling his keys (street_c, tracking) ----------
-  const SC = 'street_c', W3 = { rate: 0.6 }, T3 = tHere - 0.3, p3 = standOn(X, SC, 'walk', 'hero', 'walk221', W3, 1), z3 = X.headZ(p3, 430), hx3 = (t) => JX(p3, 'walk221', W3, T3)(t)[0];
-  const keys = (g, tl, v, t) => { const c = JX(p3, 'walk221', W3, T3, 'CF')(t), r = p3.rh || p3.r, a = sin(t * 9) * 0.6; g.save(); g.translate(c[0], c[1] + 0.1 * r); g.rotate(a); g.strokeStyle = '#D8D8E0'; g.lineWidth = 0.08 * r; g.beginPath(); g.arc(0, 0.25 * r, 0.18 * r, 0, 7); g.stroke();
+  // ---------- V3 Here's what happened: earlier, at the curb by his car, he twirls his keys, happy (street_b) ----------
+  const SB = 'street_b', p3 = standOn(X, SB, 'curb', 'hero', 'keys221', {}, 1), z3 = X.headZ(p3, 440), T3 = tHere - 0.3;
+  const keys = (g, tl, v, t) => { const c = X.jointAt(p3, 'keys221', t - T3, {}, 'CF'), r = p3.rh || p3.r, a = sin(t * 9) * 0.6; g.save(); g.translate(c[0], c[1] + 0.1 * r); g.rotate(a); g.strokeStyle = '#D8D8E0'; g.lineWidth = 0.08 * r; g.beginPath(); g.arc(0, 0.25 * r, 0.18 * r, 0, 7); g.stroke();
     g.fillStyle = '#E8C84A'; g.strokeStyle = INK; g.lineWidth = 0.04 * r; g.beginPath(); g.roundRect(-0.06 * r, 0.4 * r, 0.12 * r, 0.42 * r, 0.04 * r); g.fill(); g.stroke(); g.fillStyle = '#2E5BFF'; g.beginPath(); g.roundRect(0.05 * r, 0.35 * r, 0.22 * r, 0.3 * r, 0.06 * r); g.fill(); g.stroke(); g.restore(); };
   X.whip(tHere, { dx: -150 });
-  X.shot(SC, tHere, tL2, { label: "3 Here's what happened: earlier, walking to his car with his keys", cam: X.KC(tHere, [[tHere, hx3(tHere) + 0.3 * p3.r, p3.hy + 0.1 * p3.r, z3 * 0.96], [tL2, hx3(tL2) + 0.3 * p3.r, p3.hy + 0.1 * p3.r, z3 * 1.02]]),
-    people: [X.who('me', p3, [[T3, 'walk221', W3]])], fore: [keys] });
-  X.key(tHere, tL2, 'keys', (t) => { const c = JX(p3, 'walk221', W3, T3, 'CF')(t), r = p3.rh || p3.r; return [c[0] - 0.3 * r, c[1], c[0] + 0.3 * r, c[1] + 0.9 * r]; });
+  X.shot(SB, tHere, tL2, { label: "3 Here's what happened: earlier, at the curb, twirling his car keys", cam: X.KC(tHere, [[tHere, p3.hx - 0.3 * p3.r, p3.hy + (960 - 1000) / z3, z3 * 0.96], [tL2, p3.hx - 0.3 * p3.r, p3.hy + (960 - 1000) / z3, z3 * 1.03]]),
+    people: [X.who('me', p3, [[T3, 'keys221', {}]])], fore: [keys] });
+  X.key(tHere, tL2, 'keys', (t) => { const c = X.jointAt(p3, 'keys221', t - T3, {}, 'CF'), r = p3.rh || p3.r; return [c[0] - 0.3 * r, c[1], c[0] + 0.3 * r, c[1] + 0.9 * r]; });
   // ---------- V4 the dark tunnel: orange lamps sweep over him, then the white glare builds on 'straight' (car_d_night) ----------
   const CN = 'car_d_night', O4 = { steer: 0.06, ex: 'happy' }, q4 = carDriver(X, CN, 'hero', -1, O4), p4 = q4.p, z4 = X.headZ(p4, 410); seat(CN, q4);
   const tunnel = (g, tl, v, t) => { for (let i = 0; i < 3; i++) { const q = ((t * 1.7 + i / 3) % 1); glow(g, p4.hx + lerp(-500, 500, q) * 0.3, p4.hy - lerp(900, -200, q), 420, 'rgba(255,150,40,0.95)', 0.55 * sin(q * PI)); }
@@ -114,14 +117,14 @@ export default function spec() {
   // ---------- V11 the car drifts across the lane: POV half-lidded, the road slides, the red pickup ahead (car_v) ----------
   X.whip(tL6, { dx: -150 });
   X.shot(CV, tL6, tAnd6, { label: '11 the car drifts across the lane (POV, the pickup ahead)', so: { pov: true, pick: 1, t0: tL6 }, cam: X.KC(tL6, [[tL6, 820, 1480, 0.84], [tAnd6, 700, 1420, 0.98]]),
-    fore: [layer(CV, 'dash'), carPovHands(CV, { t0: tL6, sleeve: CAST.hero.top, skin: CAST.hero.skin, slide: 0.12 }), lids(0.6, 760, 1450, 1120)] });
+    fore: [layer(CV, 'dash'), carPovHands(CV, { t0: tL6, sleeve: CAST.hero.top, skin: CAST.hero.skin, slide: 0.12 })] });
   X.roll(tL6, tAnd6, -0.04);
   // ---------- V12 [board] and clips a pickup truck (HARD cut on the punch) ----------
   X.board(BX.clipBoard, tAnd6, tL7, { label: '12 board: he clips the pickup, starts to spin', bg: '#5DBE4E', diagram: false, o: { hitAt: tClips - tAnd6 + 0.05 }, cam: X.KC(tAnd6, [[tAnd6, 540, 960, 1.0], [tL7, 540, 960, 1.05]], false) });
   X.shake(tClips + 0.05, 26, 0.35);
   // ---------- V13 he spins off the road into a farm stand: the grandma farmer at her pumpkins, the headlights sweep at her, she ducks (yard_c) ----------
   const YC = 'yard_c', O13 = { see: tL7 - (tL7 - 0.6) + 0.35, duck: tStand - (tL7 - 0.6) - 0.1 }, T13 = tL7 - 0.6, p13 = standOn(X, YC, 'bed', 'farm221', 'farm221', O13, -1), z13 = X.headZ(p13, 420), bedT = pt(YC, 'bedTop');
-  const patch = (cx, s, n = 7) => (g) => { for (let i = 0; i < n; i++) BX.pumpkin(g, cx + (i - (n - 1) / 2) * 105 * s + 12 * s * (i % 2), bedT[1] + 30 * s * (i % 2), (34 + 8 * ((i * 5) % 3)) * s, i, 0.15 * (i % 3 - 1)); };
+  const patch = (cx, s, n = 7) => (g) => { for (let i = 0; i < n; i++) BX.pumpkin(g, cx + (i - (n - 1) / 2) * 105 * s + 12 * s * (i % 2), bedT[1] + 16 * s * (i % 2), (19 + 4 * ((i * 5) % 3)) * s, i, 0.15 * (i % 3 - 1)); };
   const sweep = (g, tl, v, t) => { const q = ss((t - tL7) / (tFull - tL7)), x = p13.hx + lerp(-900, 500, q) * (p13.r / 31), a = 0.35 + 0.5 * q; glow(g, x, p13.hy + 1.6 * p13.r, 700, 'rgba(255,250,210,0.95)', a); glow(g, x + 260 * p13.r / 31, p13.hy + 1.6 * p13.r, 600, 'rgba(255,250,210,0.95)', a); };
   X.whip(tL7, { dx: 150 });
   X.shot(YC, tL7, tFull, { label: '13 he spins toward the farm stand: the farmer looks up, ducks', cam: X.KC(tL7, [[tL7, p13.hx, p13.hy + 0.5 * p13.r, z13 * 0.94], [tFull, p13.hx, p13.hy + 0.55 * p13.r, z13 * 1.08]]),
@@ -147,27 +150,29 @@ export default function spec() {
   X.whip(tBut, { dx: 150 });
   X.shot(SA, tBut, tL9, { label: '16 but he climbs out okay (dusts off, relieved)', so: { lights: 0 }, cam: X.KC(tBut, [[tBut, p16.hx, p16.hy + (960 - 800) / z16, z16 * 0.96], [tL9, p16.hx, p16.hy + (960 - 800) / z16, z16 * 1.05]]),
     people: [X.who('me', p16, [[tBut, 'daze221', O16]])], fore: [layer(SA, 'car'), mess, smoke(hood[0], hood[1], 0.6 * p16.r / 31)] });
-  // ---------- V17 a paramedic shines a light in his eyes: two-shot at the curb, penlight beam, red-blue glow (street_b) ----------
-  const SB = 'street_b', p17 = standOn(X, SB, 'curb', 'hero', 'squint221', {}, 1), z17 = X.headZ(p17, 400), gap = 2.7 * p17.r;
-  const pM = X.place(SB, [p17.hx + gap, p17.hy + 0.15 * p17.r, ppm(SB, 'curbHead')], 'medic221', 'medic221', {}, 0.25, -1);
-  const eyeM = [(p17.hx + 0.35 * p17.r - pM.x) / (pM.sc * pM.f), (p17.hy - 0.05 * p17.r - pM.y) / pM.sc], O17 = { at: tShines - tL9 - 0.2, eye: eyeM }, T17 = tL9 - 0.2;
+  // ---------- V17 a paramedic shines a light in his eyes: two-shot at the farm stand (the garden bed hides the legs), penlight beam (yard_c) ----------
   const pen = (pp, act, o, t0, tgt) => (g, tl, v, t) => { const c = X.jointAt(pp, act, t - t0, o, 'CF'), r = pp.rh || pp.r, E = tgt(t), a = Math.atan2(E[1] - c[1], E[0] - c[0]), on = ss((t - t0 - (o.at ?? 0) - 0.3) / 0.15) * (o.hitAt != null ? 1 - ss((t - t0 - o.hitAt) / 0.1) : 1);
     g.save(); g.translate(c[0], c[1]); g.rotate(a); g.fillStyle = '#C8CCD8'; g.strokeStyle = INK; g.lineWidth = 0.04 * r; g.beginPath(); g.roundRect(-0.15 * r, -0.06 * r, 0.5 * r, 0.12 * r, 0.05 * r); g.fill(); g.stroke(); g.restore();
-    if (on > 0) { g.save(); g.globalAlpha = 0.45 * on; g.fillStyle = 'rgba(255,255,220,1)'; const tip = [c[0] + cos(a) * 0.35 * r, c[1] + sin(a) * 0.35 * r]; g.beginPath(); g.moveTo(tip[0], tip[1]); g.lineTo(E[0] + 0.25 * r * sin(a), E[1] - 0.25 * r * cos(a)); g.lineTo(E[0] - 0.25 * r * sin(a), E[1] + 0.25 * r * cos(a)); g.closePath(); g.fill(); g.restore(); glow(g, E[0], E[1], 0.6 * r, 'rgba(255,255,230,0.95)', 0.5 * on); } };
-  const zz17 = min(z17, 1080 / (gap + 4.2 * p17.r)), cx17 = p17.hx + gap / 2, cy17 = p17.hy - (1120 - 960) / zz17;
+    if (on > 0) { g.save(); g.globalAlpha = 0.45 * on; g.fillStyle = 'rgba(255,255,220,1)'; const tip = [c[0] + cos(a) * 0.35 * r, c[1] + sin(a) * 0.35 * r]; g.beginPath(); g.moveTo(tip[0], tip[1]); g.lineTo(E[0] + 0.22 * r * sin(a), E[1] - 0.22 * r * cos(a)); g.lineTo(E[0] - 0.22 * r * sin(a), E[1] + 0.22 * r * cos(a)); g.closePath(); g.fill(); g.restore(); glow(g, E[0], E[1], 0.6 * r, 'rgba(255,255,230,0.95)', 0.5 * on); } };
+  const eyeIn = (pp, x, y) => [(x - pp.x) / (pp.sc * pp.f), (y - pp.y) / pp.sc];
+  const p17 = standOn(X, YC, 'bed', 'hero', 'squint221', {}, 1), gap = 3.0 * p17.r, T17 = tL9 - 0.2;
+  const pM = X.place(YC, [p17.hx + gap, p17.hy + 0.15 * p17.r, ppm(YC, 'bedHead')], 'medic221', 'medic221', {}, 0.25, -1), E17 = [p17.hx + 0.35 * p17.r, p17.hy - 0.05 * p17.r];
+  const O17 = { at: tShines - tL9 - 0.2, eye: eyeIn(pM, E17[0], E17[1]) };
+  const zz17 = min(X.headZ(p17, 400), 1080 / (gap + 5.0 * p17.r)), cx17 = p17.hx + gap / 2, cy17 = p17.hy + 0.6 * p17.r;
   X.whip(tL9, { dx: -150 });
-  X.shot(SB, tL9, tGag, { label: '17 a paramedic shines a light in his eyes (two-shot)', so: { lights: 1 }, cam: X.KC(tL9, [[tL9, cx17, cy17, zz17 * 0.96], [tGag, cx17, cy17, zz17 * 1.04]]),
-    people: [X.who('me', p17, [[tL9 - 0.4, 'squint221', {}]]), X.who('medic', pM, [[T17, 'medic221', O17]])], fore: [pen(pM, 'medic221', O17, T17, (t) => [p17.hx + 0.35 * p17.r, p17.hy - 0.05 * p17.r])] });
+  X.shot(YC, tL9, tGag, { label: '17 a paramedic shines a light in his eyes (two-shot at the stand)', so: { lights: 1 }, cam: X.KC(tL9, [[tL9, cx17, cy17, zz17 * 0.96], [tGag, cx17, cy17, zz17 * 1.03]]),
+    people: [X.who('me', p17, [[tL9 - 0.4, 'squint221', {}]]), X.who('medic', pM, [[T17, 'medic221', O17]])], fore: [layer(YC, 'bed'), patch(cx17, p17.r / 31, 8), pen(pM, 'medic221', O17, T17, () => E17)] });
   X.key(tL9, tGag, 'penlight', (t) => { const c = X.jointAt(pM, 'medic221', t - T17, O17, 'CF'), r = pM.rh || pM.r; return [c[0] - 0.4 * r, c[1] - 0.3 * r, c[0] + 0.4 * r, c[1] + 0.3 * r]; });
-  // ---------- V18 THE GAG (hard cut, music stops): the reverse side, at the pumpkin stand: ACHOO right in her face (yard_c) ----------
-  const T18 = tGag - 0.1, O18 = { at: tSnz9 - T18 + 0.12 }, p18 = standOn(X, YC, 'bed', 'hero', 'sneezeStand221', O18, -1), gap18 = 2.5 * p18.r;
-  const pM2 = X.place(YC, [p18.hx - gap18, p18.hy + 0.15 * p18.r, ppm(YC, 'bedHead')], 'medic221', 'medic221', {}, 0.25, 1);
-  const eyeM2 = [(p18.hx - 0.35 * p18.r - pM2.x) / (pM2.sc * pM2.f), (p18.hy - 0.05 * p18.r - pM2.y) / pM2.sc], O18m = { at: -1, eye: eyeM2, hitAt: tSnz9 - T18 + 0.25 };
-  const zz18 = min(X.headZ(p18, 400), 1080 / (gap18 + 4.2 * p18.r)), cx18 = p18.hx - gap18 / 2, cy18 = p18.hy + 0.6 * p18.r;
+  // ---------- V18 THE GAG (hard cut, music stops): the reverse side, at the stand's counter piled with pumpkins: ACHOO right in her face (yard_b) ----------
+  const YB = 'yard_b', T18 = tGag - 0.1, O18 = { at: tSnz9 - T18 + 0.12 }, p18 = standOn(X, YB, 'cook', 'hero', 'sneezeStand221', O18, -1), gap18 = 3.0 * p18.r, grd = pt(YB, 'griddle');
+  const pM2 = X.place(YB, [p18.hx - gap18, p18.hy + 0.15 * p18.r, ppm(YB, 'cookHead')], 'medic221', 'medic221', {}, 0.25, 1), E18 = [p18.hx - 0.35 * p18.r, p18.hy - 0.05 * p18.r];
+  const O18m = { at: -1, eye: eyeIn(pM2, E18[0], E18[1]), hitAt: tSnz9 - T18 + 0.25 };
+  const zz18 = min(X.headZ(p18, 400), 1080 / (gap18 + 5.0 * p18.r)), cx18 = p18.hx - gap18 / 2, cy18 = p18.hy + 1.0 * p18.r;
+  const counter = (g) => { const s = p18.r / 31; for (let i = 0; i < 9; i++) BX.pumpkin(g, cx18 + (i - 4) * 70 * s + 10 * s * (i % 2), grd[1] - 40 * s - 18 * s * (i % 2), (17 + 4 * (i % 3)) * s, i, 0.15 * (i % 3 - 1)); };
   const drops = (g, tl, v, t) => { const k = ss((t - tSnz9 - 0.3) / 0.2); if (k <= 0) return; const H = X.jointAt(pM2, 'medic221', t - T18, O18m, 'Hd'), r = pM2.rh || pM2.r;
     for (let i = 0; i < 9; i++) { const a = i * 0.8 + 0.3, d = 1.05 * r; g.fillStyle = 'rgba(225,245,255,0.9)'; g.beginPath(); g.arc(H[0] + cos(a) * d * 0.95, H[1] + sin(a) * d * 0.9 + 0.1 * r * k * (i % 3), 0.07 * r * k, 0, 7); g.fill(); } };
-  X.shot(YC, tGag, END, { label: '18 gag: he sneezes right in her face (reverse, at the stand)', cam: X.KC(tGag, [[tGag, cx18, cy18, zz18 * 0.97], [END, cx18, cy18, zz18 * 1.05]]),
-    people: [X.who('me', p18, [[T18, 'sneezeStand221', O18]]), X.who('medic', pM2, [[T18, 'medic221', O18m]])], fore: [layer(YC, 'bed'), patch(cx18, p18.r / 31, 8), pen(pM2, 'medic221', O18m, T18, (t) => [p18.hx - 0.35 * p18.r, p18.hy - 0.05 * p18.r])] });
+  X.shot(YB, tGag, END, { label: '18 gag: he sneezes right in her face (reverse side, at the counter)', cam: X.KC(tGag, [[tGag, cx18, cy18, zz18 * 0.97], [END, cx18, cy18, zz18 * 1.01]]),
+    people: [X.who('me', p18, [[T18, 'sneezeStand221', O18]], { clipBelow: grd[1] }), X.who('medic', pM2, [[T18, 'medic221', O18m]], { clipBelow: grd[1] })], fore: [layer(YB, 'grill'), counter, pen(pM2, 'medic221', O18m, T18, () => E18)] });
   X.tops(tGag, END, [mist(p18, 'sneezeStand221', O18, T18, tSnz9 + 0.12, -1, 3), drops]);
   // ---------- plates ----------
   regPlate(CD, (g, tl, v, so, t) => { (SE[CD] || []).forEach((f) => f()); if (so.fast) for (let i = 0; i < 9; i++) { const y = 400 + 140 * i, x = ((t * 2600 + 377 * i) % 2400) - 400; g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 10; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 420, y); g.stroke(); } });
@@ -176,8 +181,8 @@ export default function spec() {
   regPlate(CV, (g, tl, v, so, t) => { if (so.sun) { const k = ss((t - tStraight) / 0.5); glow(g, 1060, 1050, 1300, 'rgba(255,255,235,1)', 0.95 * k); glow(g, 900, 1150, 260, 'rgba(255,220,150,0.9)', 0.5 * k); glow(g, 640, 1350, 160, 'rgba(160,220,255,0.9)', 0.4 * k); }
     if (so.pick) { const q = ss((t - so.t0) / 1.6); BX.pickupRear(g, lerp(far[0], near[0], 0.35 * q) - lerp(60, 230, q), lerp(far[1], near[1], 0.3 + 0.35 * q), lerp(150, 420, q)); } });
   regPlate(SA, (g, tl, v, so, t) => { if (so.lights) lights(g, t, 1620, 700); });
-  regPlate(SB, (g, tl, v, so, t) => { if (so.lights) lights(g, t, 1620, 900); });
-  for (const a of [SC, YC]) regPlate(a);
+  regPlate(SB); regPlate(YB);
+  regPlate(YC, (g, tl, v, so, t) => { if (so.lights) lights(g, t, 1620, 800); });
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
   const lowCap = (t) => (t >= tL4 && t < tL5) || (t >= tThats && t < tL6);
   X.caps({ em: ['sneezed', 'killed', 'tunnel,', 'sun.', 'tickles', 'sneezes', 'shut', 'sixty', 'ninety', 'blind.', 'drifts', 'pickup', 'spins', 'pumpkins.', 'airbag', 'okay.', 'paramedic', 'light', 'face.'], yAt: (t) => (lowCap(t) ? 1700 : 1400) });

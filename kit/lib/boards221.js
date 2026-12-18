@@ -27,11 +27,11 @@ export function pickupRear(g, x, y, s) { g.save(); g.translate(x, y); g.scale(s 
   for (const k of [-1, 1]) { g.fillStyle = '#FF2A2A'; rr(g, k * 180 - 18, -300, 36, 90, 8); g.fill(); g.stroke(); glow(g, k * 180, -255, 60, 'rgba(255,40,40,0.9)', 0.5); }
   g.fillStyle = '#F4F0D8'; rr(g, -50, -160, 100, 44, 6); g.fill(); g.lineWidth = 4; g.stroke(); g.restore(); }
 // a spray of sneeze mist from (x, y) toward dir (+1 right / -1 left / 0 = toward the camera, sideways), k = 0..1 growth; r = head radius
-export function mistPuff(g, x, y, dir, k, r, seed = 0) { if (k <= 0) return; g.save(); const n = 26;
-  for (let i = 0; i < n; i++) { const a = (rnd(i + seed) - 0.5) * (dir ? 0.9 : 2.6) + (dir ? (dir > 0 ? 0 : PI) : PI / 2), d = r * (0.25 + 2.1 * k * (0.35 + 0.65 * rnd(i * 3 + seed))), s = r * (0.04 + 0.07 * rnd(i * 5 + seed)) * (1 - 0.4 * k);
+export function mistPuff(g, x, y, dir, k, r, seed = 0) { if (k <= 0) return; g.save(); const n = 40;
+  for (let i = 0; i < n; i++) { const a = (rnd(i + seed) - 0.5) * (dir ? 0.9 : 2.6) + (dir ? (dir > 0 ? 0 : PI) : PI / 2), d = r * (0.25 + 2.1 * k * (0.35 + 0.65 * rnd(i * 3 + seed))), s = r * (0.05 + 0.09 * rnd(i * 5 + seed)) * (1 - 0.3 * k);
     const px = x + cos(a) * d * (dir ? 1 : 1.2), py = y + sin(a) * d * (dir ? 0.6 : 0.35) + (dir ? 0 : 0.2 * r * k);
     g.fillStyle = `rgba(235,248,255,${0.85 * (1 - 0.6 * k)})`; g.beginPath(); g.arc(px, py, s, 0, 7); g.fill(); }
-  g.globalAlpha = 0.35 * (1 - k); g.fillStyle = '#F4FBFF'; g.beginPath(); g.ellipse(x + (dir || 0) * 0.7 * r * k, y + (dir ? 0 : 0.25 * r * k), r * (0.3 + 0.8 * k), r * (0.2 + 0.4 * k), 0, 0, 7); g.fill(); g.restore(); }
+  g.globalAlpha = 0.6 * (1 - 0.7 * k); g.fillStyle = '#F4FBFF'; g.beginPath(); g.ellipse(x + (dir || 0) * 0.7 * r * k, y + (dir ? 0 : 0.25 * r * k), r * (0.3 + 0.8 * k), r * (0.2 + 0.4 * k), 0, 0, 7); g.fill(); g.restore(); }
 
 // ---------- boards ----------
 // tickle: his nose (profile, big) in a sunbeam through the windshield; sparkles stream up the nostril, a zap, the nose twitches

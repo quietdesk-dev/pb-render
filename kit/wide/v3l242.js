@@ -31,6 +31,10 @@ ACTIONS.hood242 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'shocked
 ACTIONS.land242 = (t, o = {}) => { const P = ACTIONS.fall(t + 0.35, {}), d = 1 - ss((t + 0.05) / 0.4); P.ry -= 80 * d; P.rx -= 70 * d; P.ex = t < 0.45 ? 'shocked' : 'dizzy'; return P; };
 ACTIONS.road242 = (t, o = {}) => { const P = ACTIONS.fall(t, {}); P.rx += 26 * ss(t / 0.9); return P; };
 // sitting up in the bed, texting with both hands (upper body only; the blanket hides the rest)
+// bedUp242 {ex} (boss 12-18 bed rule, from bedUp239): PROPPED UP in the hospital bed, shoulders + both arms above the blanket, hands resting on his belly
+ACTIONS.bedUp242 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), br = sin(t * 2.2);
+  P.lean += -0.06 + 0.02 * br; P.head += 0.05 + 0.03 * sin(t * 1.7); reach(P, 'F', [S[0] + 26, S[1] + 64 + 2 * br], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 66 + 2 * br], 1.0); P.hF = P.hB = 'palm';
+  P.ex = o.ex || 'tired'; P.mouth = 0.05; return P; };
 ACTIONS.bedText242 = (t, o = {}) => { const P = ACTIONS.phone(t + 3, {}); P.head = 0.3 + 0.03 * sin(t * 2); P.ex = 'tired'; if (t > (o.smileAt ?? 99)) { P.ex = 'happy'; P.mouth = 0.25; } return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
@@ -58,11 +62,12 @@ export default function spec() {
     people: [{ ...X.who('me', p1, [[T1, 'text242', W1]]), yaw: 0.55 }] });
   X.key(0, tAlmost, 'phone', (t) => { const h = JX(p1, 'text242', W1, T1, 'CF')(t); return [h[0] - 0.5 * p1.r, h[1] - 0.6 * p1.r, h[0] + 0.5 * p1.r, h[1] + 0.4 * p1.r]; });
   // ---------- V2 almost died: flash-forward to the ER bed, head bandage, the monitor alarm (er2_a) ----------
-  const EA = 'er2_a', pE = X.place(EA, 'head', 'hero', 'sleepHead', { at: 99 }, 0.25, 1), zE = X.headZ(pE, 400);
+  const propped = (ang, who, act, o, f = 1, dy = 1.05) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
+  const EA = 'er2_a', oE = { ex: 'asleep' }, pE = propped(EA, 'hero', 'bedUp242', oE), zE = X.headZ(pE, 400);
   X.whip(tAlmost, { dx: 150 });
-  X.shot(EA, tAlmost, tHere, { label: '2 almost died (ER flash-forward, alarm)', so: { alarm: 1 }, cam: X.KC(tAlmost, [[tAlmost, pE.hx - 0.5 * pE.r, pE.hy + 1.1 * pE.r, zE * 0.93], [tHere, pE.hx - 0.4 * pE.r, pE.hy + 1.0 * pE.r, zE * 1.06]]),
-    people: [{ ...X.who('me', pE, [[tAlmost - 2, 'sleepHead', { at: 99 }]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
-  X.tops(tAlmost, tHere, [(g, tl, v, t) => { const H = HD(pE, 'sleepHead', { at: 99 }, tAlmost - 2)(t); bandage(g, H[0], H[1], pE.rh); }]);
+  X.shot(EA, tAlmost, tHere, { label: '2 almost died (ER flash-forward, alarm)', so: { alarm: 1 }, cam: X.KC(tAlmost, [[tAlmost, pE.hx - 0.3 * pE.r, pE.hy + 1.6 * pE.r, zE * 0.93], [tHere, pE.hx - 0.2 * pE.r, pE.hy + 1.5 * pE.r, zE * 1.04]]),
+    people: [X.who('me', pE, [[tAlmost - 2, 'bedUp242', oE]], { clipBelow: pE.hy + 3.3 * pE.r })], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
+  X.tops(tAlmost, tHere, [(g, tl, v, t) => { const H = HD(pE, 'bedUp242', oE, tAlmost - 2)(t); bandage(g, H[0], H[1], pE.rh); }]);
   // ---------- V3 [board] here's what happened: his phone, the friends' chat, he types "omw" ----------
   X.whip(tHere, { zoom: 0.16 });
   X.board(BX.chatBoard, tHere, tL2, { label: '3 board: the group chat, he types omw', bg: '#4FB2FF', diagram: false, o: { mode: 'omw' }, cam: X.KC(tHere, [[tHere, 540, 960, 1.0], [tL2, 540, 940, 1.06]], false) });
@@ -121,12 +126,12 @@ export default function spec() {
   X.whip(tAnd7, { zoom: 0.16 });
   X.board(BX.blackBoard, tAnd7, tL8, { label: '14 board: everything goes black (POV)', bg: '#2E7BFF', diagram: false, o: { closeAt: tEvery - tAnd7 }, cam: X.KC(tAnd7, [[tAnd7, 540, 960, 1.0], [tL8, 540, 960, 1.06]], false) });
   // ---------- V15 in the ER, doctors find a: the wide, him in the bed, the doctor beside him points at his leg (er2_w) ----------
-  const EW = 'er2_w', pW = X.place(EW, 'head', 'hero', 'bedHead', { exAt: [[0, 'tired']] }, 0.25, 1), pDw = X.place(EW, [pW.hx - 2.7 * pW.r, pW.hy - 2.6 * pW.r, ppm(EW, 'head') * 0.95], 'doc', 'point', {}, 0.25, 1), zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - pDw.hx) + 3.4 * pW.r));
+  const EW = 'er2_w', oW = { ex: 'tired' }, pW0 = X.place(EW, 'head', 'hero', 'bedUp242', oW, 0.25, 1), pW = propped(EW, 'hero', 'bedUp242', oW), pDw = X.place(EW, [pW0.hx - 2.7 * pW0.r, pW0.hy - 2.6 * pW0.r, ppm(EW, 'head') * 0.95], 'doc', 'point', {}, 0.25, 1), zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - pDw.hx) + 3.4 * pW.r));
   const cxW = (pW.hx + pDw.hx) / 2, cyW = (pW.hy + pDw.hy) / 2 + 1.3 * pW.r, clipWm = pt(EW, 'bedEdge')[1];
   X.whip(tL8, { dx: 150 });
   X.shot(EW, tL8, tBroken, { label: '15 in the ER, the doctor checks him', so: { calm: 1 }, cam: X.KC(tL8, [[tL8, cxW, cyW, zW * 0.95], [tBroken, cxW, cyW - 0.1 * pW.r, zW * 1.04]]),
-    people: [X.who('doc', pDw, [[tL8 - 0.3, 'point', {}]], { clipBelow: clipWm }), { ...X.who('me', pW, [[tL8 - 1, 'bedHead', { exAt: [[0, 'tired']] }]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
-  X.tops(tL8, tBroken, [(g, tl, v, t) => { const H = HD(pW, 'bedHead', { exAt: [[0, 'tired']] }, tL8 - 1)(t); bandage(g, H[0], H[1], pW.rh); }]);
+    people: [X.who('doc', pDw, [[tL8 - 0.3, 'point', {}]], { clipBelow: clipWm }), { ...X.who('me', pW, [[tL8 - 1, 'bedUp242', oW]], { clipBelow: pW.hy + 3.3 * pW.r }), front: true }], fore: [layer(EW, 'mid')] });
+  X.tops(tL8, tBroken, [(g, tl, v, t) => { const H = HD(pW, 'bedUp242', oW, tL8 - 1)(t); bandage(g, H[0], H[1], pW.rh); }]);
   // ---------- V16 [board] a broken leg and a bad concussion: the lightbox, the shin cracks, then the brain bruise pulses ----------
   X.whip(tBroken, { zoom: 0.16 });
   X.board(BX.scanBoard242, tBroken, tL9, { label: '16 board: broken leg + concussion (lightbox)', bg: '#1FA8B8', o: { legAt: w(8, 'leg') - tBroken - 0.1, headAt: tConc - tBroken }, cam: X.KC(tBroken, [[tBroken, 540, 960, 1.0], [tL9, 540, 950, 1.06]], false) });
