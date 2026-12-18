@@ -1,0 +1,622 @@
+{
+ "s240_001": {
+  "start": 0.0,
+  "end": 3.875,
+  "onsets": [],
+  "text": "This guy picked his nose, and it wouldn't stop bleeding. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.47
+   ],
+   [
+    "picked",
+    0.526,
+    0.701
+   ],
+   [
+    "his",
+    0.726,
+    0.851
+   ],
+   [
+    "nose,",
+    0.901,
+    1.301
+   ],
+   [
+    "and",
+    1.351,
+    1.426
+   ],
+   [
+    "it",
+    1.451,
+    1.501
+   ],
+   [
+    "wouldn't",
+    1.551,
+    1.726
+   ],
+   [
+    "stop",
+    1.776,
+    2.0
+   ],
+   [
+    "bleeding.",
+    2.101,
+    2.51
+   ],
+   [
+    "Here's",
+    2.926,
+    3.176
+   ],
+   [
+    "why.",
+    3.251,
+    3.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s240_002": {
+  "start": 3.875,
+  "end": 7.095,
+  "onsets": [],
+  "text": "It's winter, the air is dry, and he keeps picking his nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.926,
+    4.076
+   ],
+   [
+    "winter,",
+    4.151,
+    4.551
+   ],
+   [
+    "the",
+    4.651,
+    4.751
+   ],
+   [
+    "air",
+    4.826,
+    5.026
+   ],
+   [
+    "is",
+    5.076,
+    5.176
+   ],
+   [
+    "dry,",
+    5.251,
+    5.626
+   ],
+   [
+    "and",
+    5.676,
+    5.751
+   ],
+   [
+    "he",
+    5.776,
+    5.851
+   ],
+   [
+    "keeps",
+    5.901,
+    6.16
+   ],
+   [
+    "picking",
+    6.226,
+    6.451
+   ],
+   [
+    "his",
+    6.476,
+    6.601
+   ],
+   [
+    "nose.",
+    6.651,
+    7.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s240_003": {
+  "start": 7.095,
+  "end": 11.545,
+  "onsets": [],
+  "text": "His nail scrapes the tiny blood vessels right inside the front of his nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.526,
+    7.676
+   ],
+   [
+    "nail",
+    7.751,
+    8.051
+   ],
+   [
+    "scrapes",
+    8.126,
+    8.526
+   ],
+   [
+    "the",
+    8.576,
+    8.626
+   ],
+   [
+    "tiny",
+    8.701,
+    9.051
+   ],
+   [
+    "blood",
+    9.101,
+    9.326
+   ],
+   [
+    "vessels",
+    9.376,
+    9.751
+   ],
+   [
+    "right",
+    9.826,
+    10.026
+   ],
+   [
+    "inside",
+    10.076,
+    10.451
+   ],
+   [
+    "the",
+    10.476,
+    10.526
+   ],
+   [
+    "front",
+    10.576,
+    10.751
+   ],
+   [
+    "of",
+    10.776,
+    10.826
+   ],
+   [
+    "his",
+    10.851,
+    10.976
+   ],
+   [
+    "nose.",
+    11.026,
+    11.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s240_004": {
+  "start": 11.545,
+  "end": 14.985,
+  "onsets": [],
+  "text": "In math class, blood starts dripping onto his paper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    11.876,
+    11.951
+   ],
+   [
+    "math",
+    12.001,
+    12.276
+   ],
+   [
+    "class,",
+    12.326,
+    12.676
+   ],
+   [
+    "blood",
+    12.751,
+    12.976
+   ],
+   [
+    "starts",
+    13.026,
+    13.35
+   ],
+   [
+    "dripping",
+    13.426,
+    13.726
+   ],
+   [
+    "onto",
+    13.751,
+    13.951
+   ],
+   [
+    "his",
+    13.976,
+    14.09
+   ],
+   [
+    "paper.",
+    14.151,
+    14.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s240_005": {
+  "start": 14.985,
+  "end": 18.655,
+  "onsets": [],
+  "text": "He pinches his nose, but the blood soaks through tissue after tissue.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.269,
+    15.344
+   ],
+   [
+    "pinches",
+    15.394,
+    15.719
+   ],
+   [
+    "his",
+    15.744,
+    15.869
+   ],
+   [
+    "nose,",
+    15.919,
+    16.294
+   ],
+   [
+    "but",
+    16.344,
+    16.444
+   ],
+   [
+    "the",
+    16.469,
+    16.519
+   ],
+   [
+    "blood",
+    16.594,
+    16.869
+   ],
+   [
+    "soaks",
+    16.944,
+    17.244
+   ],
+   [
+    "through",
+    17.294,
+    17.49
+   ],
+   [
+    "tissue",
+    17.569,
+    17.919
+   ],
+   [
+    "after",
+    17.969,
+    18.219
+   ],
+   [
+    "tissue.",
+    18.269,
+    18.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s240_006": {
+  "start": 18.655,
+  "end": 21.295,
+  "onsets": [],
+  "text": "Thirty minutes later, it's still pouring.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Thirty",
+    19.069,
+    19.294
+   ],
+   [
+    "minutes",
+    19.319,
+    19.594
+   ],
+   [
+    "later,",
+    19.644,
+    19.944
+   ],
+   [
+    "it's",
+    20.019,
+    20.119
+   ],
+   [
+    "still",
+    20.169,
+    20.419
+   ],
+   [
+    "pouring.",
+    20.494,
+    20.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s240_007": {
+  "start": 21.295,
+  "end": 25.885,
+  "onsets": [],
+  "text": "In the ER, a doctor finds the broken vessel and seals it with a tiny burn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    21.369,
+    21.469
+   ],
+   [
+    "the",
+    21.469,
+    21.519
+   ],
+   [
+    "ER,",
+    21.869,
+    22.094
+   ],
+   [
+    "a",
+    22.209,
+    22.369
+   ],
+   [
+    "doctor",
+    22.369,
+    22.744
+   ],
+   [
+    "finds",
+    22.819,
+    23.119
+   ],
+   [
+    "the",
+    23.144,
+    23.194
+   ],
+   [
+    "broken",
+    23.244,
+    23.619
+   ],
+   [
+    "vessel",
+    23.669,
+    24.044
+   ],
+   [
+    "and",
+    24.094,
+    24.169
+   ],
+   [
+    "seals",
+    24.269,
+    24.644
+   ],
+   [
+    "it",
+    24.694,
+    24.769
+   ],
+   [
+    "with",
+    24.794,
+    24.894
+   ],
+   [
+    "a",
+    24.894,
+    25.044
+   ],
+   [
+    "tiny",
+    25.044,
+    25.419
+   ],
+   [
+    "burn.",
+    25.494,
+    25.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s240_008": {
+  "start": 25.885,
+  "end": 28.655,
+  "onsets": [],
+  "text": "He goes home with gauze stuffed up his nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    26.244,
+    26.319
+   ],
+   [
+    "goes",
+    26.344,
+    26.544
+   ],
+   [
+    "home",
+    26.594,
+    26.919
+   ],
+   [
+    "with",
+    26.969,
+    27.094
+   ],
+   [
+    "gauze",
+    27.169,
+    27.494
+   ],
+   [
+    "stuffed",
+    27.544,
+    27.819
+   ],
+   [
+    "up",
+    27.844,
+    27.944
+   ],
+   [
+    "his",
+    27.969,
+    28.094
+   ],
+   [
+    "nose.",
+    28.144,
+    28.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s240_009": {
+  "start": 28.655,
+  "end": 30.71,
+  "onsets": [],
+  "text": "The next day is school picture day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.944,
+    28.994
+   ],
+   [
+    "next",
+    29.044,
+    29.27
+   ],
+   [
+    "day",
+    29.344,
+    29.544
+   ],
+   [
+    "is",
+    29.594,
+    29.669
+   ],
+   [
+    "school",
+    29.719,
+    29.98
+   ],
+   [
+    "picture",
+    30.044,
+    30.344
+   ],
+   [
+    "day.",
+    30.394,
+    30.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
