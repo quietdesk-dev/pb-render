@@ -24,7 +24,7 @@ ACTIONS.slam267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = should
   P.head = 0.03 * hit * sin(t * 20) * (1 - back) - 0.04 * hit; P.lean += -0.03 * hit; P.ex = hit > 0.5 ? 'pain' : 'determined'; P.mouth = hit > 0.5 ? 0.6 : 0.1; P.mouthO = hit > 0.5 ? 1 : 0; return P; };
 // point267 {ex, out}: the front forearm up in front of the chest, index finger up (or out toward a doctor with o.out), he looks at it
 ACTIONS.point267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), out = o.out || 0;
-  reach(P, 'F', [S[0] + lerp(28, 46, out), S[1] + lerp(16, 20, out) + 1.5 * sin(t * 3)], lerp(0.15, 0.3, out)); P.hF = 'point'; lowB(P);
+  reach(P, 'F', [S[0] + lerp(22, 46, out), S[1] + lerp(-4, 20, out) + 1.5 * sin(t * 3)], lerp(0.15, 0.3, out)); P.hF = 'point'; lowB(P);
   P.head = 0.1 + 0.03 * sin(t * 2.5); P.ex = o.ex || 'worried'; P.mouth = o.mo ?? 0.15; P.mouthO = o.mo ? 1 : 0; return P; };
 // clerk267: behind the counter, the tub held out in the front fist, wiping... no: the back hand fans low at his side, sweating, cheerful
 ACTIONS.clerk267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.3)) / 0.4);
@@ -64,8 +64,8 @@ export default function spec() {
   const tL4 = w(4, 'At') - 0.05, c8 = w(4, 'and') - 0.05, tPur = w(4, 'purple'), tL5 = w(5, 'Under') - 0.05, tCrack = w(5, 'cracked'), c10 = w(5, 'and') - 0.05, tSplit = w(5, 'split');
   const tL6 = w(6, 'The') - 0.05, tNumb = w(6, 'numbs'), c12 = w(6, 'and') - 0.05, tOff = w(6, 'off'), tL7 = w(7, 'Then') - 0.05, tGag = w(8, 'Now') - 0.05, c15 = w(8, 'fingernail') - 0.05, c16 = w(8, 'right') - 0.05, tNext = w(8, 'next');
   // ---------- V1 FRAME 0 "This guy slammed a car door": in the driver seat his arm is out on the door frame; the door slams on his fingers; pain star, a yell (car_d_lot) ----------
-  const CD = 'car_d_lot', E1 = { at: 0.22, rel: 1.15 }, q1 = sit(CD, carRider(X, CD, 'hero', 1, 'slam267', E1, 'dHip')), p1 = q1.p, z1 = X.headZ(p1, 420);
-  const door = (p, act, o, t0, tAt, tRel) => (g, tl, v, t) => { const u = t - t0, H = J(p, act, o, t0, tAt + 0.01, 'CF'), r = p.r, k = ss((t - tAt + 0.25) / 0.25), back = ss((t - tRel) / 0.2);
+  const CD = 'car_d_lot', E1 = { at: 0.1, rel: 1.15 }, q1 = sit(CD, carRider(X, CD, 'hero', 1, 'slam267', E1, 'dHip')), p1 = q1.p, z1 = X.headZ(p1, 420);
+  const door = (p, act, o, t0, tAt, tRel) => (g, tl, v, t) => { const u = t - t0, H = J(p, act, o, t0, tAt + 0.01, 'CF'), r = p.r, k = ss((t - tAt + 0.3) / 0.3), back = ss((t - tRel) / 0.2);
     const ex = lerp(H[0] + 5 * r, H[0] - 0.12 * r, k) + 1.4 * r * back; B.doorSlab(g, ex, H[1] - 2.6 * r, H[1] + 6 * r, H[1] + 0.35 * r, 1, r);
     const a = ss((t - tAt) / 0.06) * (1 - ss((t - tRel - 0.3) / 0.3)); if (a > 0) B.painStar(g, H[0] - 0.1 * r, H[1] - 0.75 * r, 0.42 * r, a, t); };
   X.shot(CD, 0, c1, { label: '1 the door slams on his fingers (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.55 * p1.r, p1.hy + 0.9 * p1.r, z1 * 0.97], [c1, p1.hx + 0.55 * p1.r, p1.hy + 0.85 * p1.r, z1 * 1.05]]),
@@ -99,7 +99,7 @@ export default function spec() {
   // ---------- V6 "He jumps in and slams the door,": through the windshield, he drops into the driver seat, the door swings in on 'slams' (car_w_lot) ----------
   const CW = 'car_w_lot', E6 = { at: tSlams - tL3 + 0.05, drop: 1 }, q6 = sit(CW, carRider(X, CW, 'hero', 1, 'slam267', E6, 'dHip')), p6 = q6.p, z6 = X.headZ(p6, 330);
   X.whip(tL3, { dx: -150 });
-  X.shot(CW, tL3, c6, { label: '6 he jumps in and slams the door', cam: X.KC(tL3, [[tL3, p6.hx + 0.6 * p6.r, p6.hy + 1.0 * p6.r, z6 * 0.97], [c6, p6.hx + 0.6 * p6.r, p6.hy + 0.95 * p6.r, z6 * 1.05]]),
+  X.shot(CW, tL3, c6, { label: '6 he jumps in and slams the door', cam: X.KC(tL3, [[tL3, p6.hx + 1.0 * p6.r, p6.hy + 1.0 * p6.r, z6 * 0.97], [c6, p6.hx + 1.0 * p6.r, p6.hy + 0.95 * p6.r, z6 * 1.05]]),
     people: [X.who('me', p6, [[tL3, 'slam267', q6.o]])], fore: [layer(CW, 'dash'), door(p6, 'slam267', q6.o, tL3, tL3 + E6.at, 99)] });
   // ---------- V7 [board] "with his fingertips still in it.": the door edge on his fingertips ----------
   X.whip(c6, { zoom: 0.16 });
@@ -150,7 +150,7 @@ export default function spec() {
   const KI = 'kitchen2_i', clipK = pt(KI, 'islandBack')[1] - 4, ppK = ppm(KI, 'islandHead'), pK0 = X.place(KI, 'islandHead', 'mom', 'mom267', {}, 0.25, 1);
   const pM = X.place(KI, [pK0.hx + 0.9 * pK0.r, clipK - 3.1 * pK0.r, ppK], 'mom', 'mom267', {}, 0.25, -1), zM = X.headZ(pM, 420);
   X.shot(KI, tGag, c15, { label: '15 gag: mom holds up a little jar', cam: X.KC(tGag, [[tGag, pM.hx + 0.3 * pM.r * pM.f, pM.hy + 0.9 * pM.r, zM * 0.97], [c15, pM.hx + 0.3 * pM.r * pM.f, pM.hy + 0.85 * pM.r, zM * 1.04]]),
-    people: [X.who('mom', pM, [[tGag, 'mom267', {}]], { clipBelow: clipK })], fore: [layer(KI, 'island'), propAt(pM, 'mom267', {}, tGag, (g) => B.jar(g, 'nail', 'NAIL'), 0.065, -0.1)] });
+    people: [X.who('mom', pM, [[tGag, 'mom267', {}]], { clipBelow: clipK })], fore: [layer(KI, 'island'), propAt(pM, 'mom267', {}, tGag, (g) => B.jar(g, 'nail'), 0.065, -0.1)] });
   keyAt(tGag, c15, 'jar', pM, 'mom267', {}, tGag, 0.3 * pM.r, 0.45 * pM.r);
   // ---------- V16 "fingernail in a jar,": he sits at the kitchen table, the bandaged finger up, a flat horrified stare (kitchen2_b) ----------
   const K2 = 'kitchen2_b', A16 = { ex: 'shocked', mo: 0.3 }, q16 = seated(K2, 'seatHip', 'hero', 'point267', A16, 1), p16 = q16.p, z16 = X.headZ(p16, 430);
@@ -166,7 +166,7 @@ export default function spec() {
   // ---------- plates: the ice-cream sign + sun window in the diner, the ER sign on the clinic walls; seats ----------
   regPlate(DN, (g, tl, v, so, t) => { B.iceSign(g, pt(DN, 'banner'), t); B.sunWindow(g, 1135, 615, 1620, 1225, t); (SE[DN] || []).forEach((f) => f()); });
   regPlate(CC, (g, tl, v, so, t) => { B.erSign(g, 840, 600, 0.8, t); (SE[CC] || []).forEach((f) => f()); });
-  regPlate(KD, (g, tl, v, so, t) => { B.erSign(g, p8.hx - 1.5 * p8.r, p8.hy - 1.9 * p8.r, p8.r / 230, t); (SE[KD] || []).forEach((f) => f()); });
+  regPlate(KD, (g, tl, v, so, t) => { B.erSign(g, p8.hx + 1.0 * p8.r, p8.hy - 2.2 * p8.r, p8.r / 230, t); (SE[KD] || []).forEach((f) => f()); });
   for (const a of ANG) if (a !== DN && a !== CC && a !== KD) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done: <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
   X.caps({ em: ['slammed', 'fingernail.', 'hot', 'runs', 'tub', 'slams', 'fingertips', 'ER,', 'throbs,', 'purple.', 'bone', 'cracked,', 'split', 'numbs', 'whole', 'stitches', 'mom', 'jar,', 'baby', 'teeth.'], yAt: () => 1480 });
