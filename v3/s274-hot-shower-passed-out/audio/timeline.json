@@ -1,0 +1,632 @@
+{
+ "s274_001": {
+  "start": 0.0,
+  "end": 3.925,
+  "onsets": [],
+  "text": "This guy took a super hot shower and passed out. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.548
+   ],
+   [
+    "took",
+    0.598,
+    0.723
+   ],
+   [
+    "a",
+    0.748,
+    0.798
+   ],
+   [
+    "super",
+    0.873,
+    1.173
+   ],
+   [
+    "hot",
+    1.223,
+    1.473
+   ],
+   [
+    "shower",
+    1.548,
+    1.873
+   ],
+   [
+    "and",
+    1.923,
+    1.998
+   ],
+   [
+    "passed",
+    2.048,
+    2.373
+   ],
+   [
+    "out.",
+    2.423,
+    2.61
+   ],
+   [
+    "Here's",
+    3.023,
+    3.248
+   ],
+   [
+    "what",
+    3.298,
+    3.423
+   ],
+   [
+    "happened.",
+    3.473,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s274_002": {
+  "start": 3.925,
+  "end": 7.245,
+  "onsets": [],
+  "text": "His dad keeps the heat so low, his room is freezing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.248,
+    4.398
+   ],
+   [
+    "dad",
+    4.473,
+    4.77
+   ],
+   [
+    "keeps",
+    4.823,
+    5.048
+   ],
+   [
+    "the",
+    5.098,
+    5.148
+   ],
+   [
+    "heat",
+    5.198,
+    5.423
+   ],
+   [
+    "so",
+    5.498,
+    5.673
+   ],
+   [
+    "low,",
+    5.748,
+    6.098
+   ],
+   [
+    "his",
+    6.173,
+    6.323
+   ],
+   [
+    "room",
+    6.398,
+    6.598
+   ],
+   [
+    "is",
+    6.623,
+    6.723
+   ],
+   [
+    "freezing.",
+    6.798,
+    7.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s274_003": {
+  "start": 7.245,
+  "end": 10.905,
+  "onsets": [],
+  "text": "So he cranks the shower all the way hot and stays in forever.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.648,
+    7.748
+   ],
+   [
+    "he",
+    7.773,
+    7.848
+   ],
+   [
+    "cranks",
+    7.898,
+    8.198
+   ],
+   [
+    "the",
+    8.248,
+    8.323
+   ],
+   [
+    "shower",
+    8.423,
+    8.773
+   ],
+   [
+    "all",
+    8.848,
+    9.048
+   ],
+   [
+    "the",
+    9.073,
+    9.123
+   ],
+   [
+    "way",
+    9.173,
+    9.348
+   ],
+   [
+    "hot",
+    9.423,
+    9.673
+   ],
+   [
+    "and",
+    9.723,
+    9.798
+   ],
+   [
+    "stays",
+    9.848,
+    10.173
+   ],
+   [
+    "in",
+    10.223,
+    10.323
+   ],
+   [
+    "forever.",
+    10.373,
+    10.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s274_004": {
+  "start": 10.905,
+  "end": 14.905,
+  "onsets": [],
+  "text": "The heat opens up his blood vessels, and his blood pressure drops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.198,
+    11.273
+   ],
+   [
+    "heat",
+    11.348,
+    11.57
+   ],
+   [
+    "opens",
+    11.623,
+    11.973
+   ],
+   [
+    "up",
+    11.998,
+    12.123
+   ],
+   [
+    "his",
+    12.148,
+    12.273
+   ],
+   [
+    "blood",
+    12.323,
+    12.548
+   ],
+   [
+    "vessels,",
+    12.598,
+    13.023
+   ],
+   [
+    "and",
+    13.073,
+    13.148
+   ],
+   [
+    "his",
+    13.173,
+    13.298
+   ],
+   [
+    "blood",
+    13.373,
+    13.59
+   ],
+   [
+    "pressure",
+    13.648,
+    13.973
+   ],
+   [
+    "drops.",
+    14.048,
+    14.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s274_005": {
+  "start": 14.905,
+  "end": 18.215,
+  "onsets": [],
+  "text": "He stumbles out to the living room, and everything goes black.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.183,
+    15.258
+   ],
+   [
+    "stumbles",
+    15.308,
+    15.708
+   ],
+   [
+    "out",
+    15.758,
+    15.933
+   ],
+   [
+    "to",
+    15.983,
+    16.033
+   ],
+   [
+    "the",
+    16.083,
+    16.158
+   ],
+   [
+    "living",
+    16.208,
+    16.483
+   ],
+   [
+    "room,",
+    16.533,
+    16.783
+   ],
+   [
+    "and",
+    16.833,
+    16.908
+   ],
+   [
+    "everything",
+    16.983,
+    17.458
+   ],
+   [
+    "goes",
+    17.508,
+    17.733
+   ],
+   [
+    "black.",
+    17.808,
+    18.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s274_006": {
+  "start": 18.215,
+  "end": 22.045,
+  "onsets": [],
+  "text": "His mom finds him on the rug and props his legs up on the couch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.558,
+    18.708
+   ],
+   [
+    "mom",
+    18.783,
+    19.133
+   ],
+   [
+    "finds",
+    19.208,
+    19.458
+   ],
+   [
+    "him",
+    19.483,
+    19.583
+   ],
+   [
+    "on",
+    19.633,
+    19.733
+   ],
+   [
+    "the",
+    19.733,
+    19.808
+   ],
+   [
+    "rug",
+    19.883,
+    20.183
+   ],
+   [
+    "and",
+    20.233,
+    20.308
+   ],
+   [
+    "props",
+    20.358,
+    20.633
+   ],
+   [
+    "his",
+    20.658,
+    20.783
+   ],
+   [
+    "legs",
+    20.858,
+    21.108
+   ],
+   [
+    "up",
+    21.183,
+    21.283
+   ],
+   [
+    "on",
+    21.333,
+    21.433
+   ],
+   [
+    "the",
+    21.433,
+    21.483
+   ],
+   [
+    "couch.",
+    21.533,
+    21.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s274_007": {
+  "start": 22.045,
+  "end": 25.695,
+  "onsets": [],
+  "text": "At the clinic, the doctor says the hot water made him faint.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    22.408,
+    22.483
+   ],
+   [
+    "the",
+    22.508,
+    22.558
+   ],
+   [
+    "clinic,",
+    22.608,
+    22.97
+   ],
+   [
+    "the",
+    23.233,
+    23.283
+   ],
+   [
+    "doctor",
+    23.333,
+    23.708
+   ],
+   [
+    "says",
+    23.783,
+    23.983
+   ],
+   [
+    "the",
+    24.033,
+    24.083
+   ],
+   [
+    "hot",
+    24.158,
+    24.408
+   ],
+   [
+    "water",
+    24.458,
+    24.758
+   ],
+   [
+    "made",
+    24.808,
+    24.983
+   ],
+   [
+    "him",
+    25.008,
+    25.158
+   ],
+   [
+    "faint.",
+    25.258,
+    25.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s274_008": {
+  "start": 25.695,
+  "end": 29.73,
+  "onsets": [],
+  "text": "Then his dad sees the clinic bill and turns the heat all the way up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    26.033,
+    26.208
+   ],
+   [
+    "his",
+    26.258,
+    26.383
+   ],
+   [
+    "dad",
+    26.458,
+    26.758
+   ],
+   [
+    "sees",
+    26.833,
+    27.083
+   ],
+   [
+    "the",
+    27.133,
+    27.183
+   ],
+   [
+    "clinic",
+    27.233,
+    27.46
+   ],
+   [
+    "bill",
+    27.558,
+    27.833
+   ],
+   [
+    "and",
+    27.883,
+    27.958
+   ],
+   [
+    "turns",
+    28.033,
+    28.333
+   ],
+   [
+    "the",
+    28.383,
+    28.433
+   ],
+   [
+    "heat",
+    28.483,
+    28.71
+   ],
+   [
+    "all",
+    28.808,
+    29.033
+   ],
+   [
+    "the",
+    29.083,
+    29.133
+   ],
+   [
+    "way",
+    29.183,
+    29.358
+   ],
+   [
+    "up.",
+    29.408,
+    29.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
