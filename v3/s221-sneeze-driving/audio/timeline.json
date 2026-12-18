@@ -1,0 +1,622 @@
+{
+ "s221_001": {
+  "start": 0.0,
+  "end": 4.055,
+  "onsets": [],
+  "text": "This guy sneezed so hard, he almost killed himself. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "sneezed",
+    0.601,
+    1.001
+   ],
+   [
+    "so",
+    1.051,
+    1.226
+   ],
+   [
+    "hard,",
+    1.276,
+    1.576
+   ],
+   [
+    "he",
+    1.626,
+    1.701
+   ],
+   [
+    "almost",
+    1.726,
+    2.05
+   ],
+   [
+    "killed",
+    2.151,
+    2.401
+   ],
+   [
+    "himself.",
+    2.426,
+    2.9
+   ],
+   [
+    "Here's",
+    3.176,
+    3.401
+   ],
+   [
+    "what",
+    3.451,
+    3.551
+   ],
+   [
+    "happened.",
+    3.601,
+    4.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s221_002": {
+  "start": 4.055,
+  "end": 7.515,
+  "onsets": [],
+  "text": "He drives out of a dark tunnel, straight into bright sun.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.351,
+    4.426
+   ],
+   [
+    "drives",
+    4.476,
+    4.876
+   ],
+   [
+    "out",
+    4.926,
+    4.976
+   ],
+   [
+    "of",
+    5.026,
+    5.051
+   ],
+   [
+    "a",
+    5.051,
+    5.201
+   ],
+   [
+    "dark",
+    5.201,
+    5.43
+   ],
+   [
+    "tunnel,",
+    5.576,
+    5.926
+   ],
+   [
+    "straight",
+    6.051,
+    6.351
+   ],
+   [
+    "into",
+    6.376,
+    6.551
+   ],
+   [
+    "bright",
+    6.601,
+    6.876
+   ],
+   [
+    "sun.",
+    6.951,
+    7.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s221_003": {
+  "start": 7.515,
+  "end": 10.575,
+  "onsets": [],
+  "text": "The sudden light tickles his nose, and he sneezes hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.651,
+    7.726
+   ],
+   [
+    "sudden",
+    7.801,
+    8.051
+   ],
+   [
+    "light",
+    8.101,
+    8.29
+   ],
+   [
+    "tickles",
+    8.376,
+    8.651
+   ],
+   [
+    "his",
+    8.676,
+    8.801
+   ],
+   [
+    "nose,",
+    8.876,
+    9.251
+   ],
+   [
+    "and",
+    9.301,
+    9.376
+   ],
+   [
+    "he",
+    9.401,
+    9.476
+   ],
+   [
+    "sneezes",
+    9.551,
+    9.951
+   ],
+   [
+    "hard.",
+    10.001,
+    10.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s221_004": {
+  "start": 10.575,
+  "end": 12.585,
+  "onsets": [],
+  "text": "His eyes slam shut for a second.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    10.651,
+    10.776
+   ],
+   [
+    "eyes",
+    10.851,
+    11.151
+   ],
+   [
+    "slam",
+    11.226,
+    11.601
+   ],
+   [
+    "shut",
+    11.701,
+    11.901
+   ],
+   [
+    "for",
+    11.951,
+    12.101
+   ],
+   [
+    "a",
+    12.101,
+    12.226
+   ],
+   [
+    "second.",
+    12.226,
+    12.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s221_005": {
+  "start": 12.585,
+  "end": 16.285,
+  "onsets": [],
+  "text": "At sixty miles an hour, that's almost ninety feet, blind.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    12.976,
+    13.076
+   ],
+   [
+    "sixty",
+    13.151,
+    13.451
+   ],
+   [
+    "miles",
+    13.501,
+    13.776
+   ],
+   [
+    "an",
+    13.801,
+    13.851
+   ],
+   [
+    "hour,",
+    13.901,
+    14.176
+   ],
+   [
+    "that's",
+    14.251,
+    14.451
+   ],
+   [
+    "almost",
+    14.476,
+    14.826
+   ],
+   [
+    "ninety",
+    14.901,
+    15.176
+   ],
+   [
+    "feet,",
+    15.251,
+    15.43
+   ],
+   [
+    "blind.",
+    15.551,
+    16.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s221_006": {
+  "start": 16.285,
+  "end": 19.605,
+  "onsets": [],
+  "text": "The car drifts across the lane and clips a pickup truck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.549,
+    16.624
+   ],
+   [
+    "car",
+    16.699,
+    16.999
+   ],
+   [
+    "drifts",
+    17.049,
+    17.299
+   ],
+   [
+    "across",
+    17.324,
+    17.649
+   ],
+   [
+    "the",
+    17.699,
+    17.774
+   ],
+   [
+    "lane",
+    17.824,
+    18.149
+   ],
+   [
+    "and",
+    18.174,
+    18.249
+   ],
+   [
+    "clips",
+    18.299,
+    18.524
+   ],
+   [
+    "a",
+    18.549,
+    18.574
+   ],
+   [
+    "pickup",
+    18.624,
+    18.87
+   ],
+   [
+    "truck.",
+    18.999,
+    19.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s221_007": {
+  "start": 19.605,
+  "end": 22.865,
+  "onsets": [],
+  "text": "He spins off the road into a farm stand full of pumpkins.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.674,
+    19.749
+   ],
+   [
+    "spins",
+    19.799,
+    20.099
+   ],
+   [
+    "off",
+    20.149,
+    20.32
+   ],
+   [
+    "the",
+    20.374,
+    20.449
+   ],
+   [
+    "road",
+    20.499,
+    20.774
+   ],
+   [
+    "into",
+    20.799,
+    20.999
+   ],
+   [
+    "a",
+    21.049,
+    21.099
+   ],
+   [
+    "farm",
+    21.199,
+    21.549
+   ],
+   [
+    "stand",
+    21.599,
+    21.949
+   ],
+   [
+    "full",
+    22.024,
+    22.149
+   ],
+   [
+    "of",
+    22.174,
+    22.249
+   ],
+   [
+    "pumpkins.",
+    22.299,
+    22.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s221_008": {
+  "start": 22.865,
+  "end": 25.785,
+  "onsets": [],
+  "text": "The airbag hits him, but he climbs out okay.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.249,
+    23.349
+   ],
+   [
+    "airbag",
+    23.399,
+    23.799
+   ],
+   [
+    "hits",
+    23.849,
+    24.049
+   ],
+   [
+    "him,",
+    24.074,
+    24.224
+   ],
+   [
+    "but",
+    24.274,
+    24.374
+   ],
+   [
+    "he",
+    24.399,
+    24.474
+   ],
+   [
+    "climbs",
+    24.524,
+    24.849
+   ],
+   [
+    "out",
+    24.899,
+    25.049
+   ],
+   [
+    "okay.",
+    25.099,
+    25.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s221_009": {
+  "start": 25.785,
+  "end": 30.08,
+  "onsets": [],
+  "text": "A paramedic shines a light in his eyes, and he sneezes right in her face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    26.024,
+    26.074
+   ],
+   [
+    "paramedic",
+    26.124,
+    26.649
+   ],
+   [
+    "shines",
+    26.724,
+    27.074
+   ],
+   [
+    "a",
+    27.124,
+    27.174
+   ],
+   [
+    "light",
+    27.249,
+    27.474
+   ],
+   [
+    "in",
+    27.499,
+    27.549
+   ],
+   [
+    "his",
+    27.574,
+    27.699
+   ],
+   [
+    "eyes,",
+    27.774,
+    28.174
+   ],
+   [
+    "and",
+    28.249,
+    28.324
+   ],
+   [
+    "he",
+    28.349,
+    28.424
+   ],
+   [
+    "sneezes",
+    28.524,
+    28.999
+   ],
+   [
+    "right",
+    29.074,
+    29.274
+   ],
+   [
+    "in",
+    29.299,
+    29.349
+   ],
+   [
+    "her",
+    29.374,
+    29.474
+   ],
+   [
+    "face.",
+    29.549,
+    29.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
