@@ -35,11 +35,13 @@ ACTIONS.read226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
   holdAt(P, 'F', 'box226', C, lerp(-0.4, 0.25, tw)); P.grips.push({ side: 'F', name: 'box226' }); reach(P, 'B', [C[0] - 8, C[1] + 6], 0.4);
   P.head = 0.22 + 0.05 * sin(t * 2.3); P.ex = 'focus'; P.mouth = 0.05; P.dx = 0.8 * sin(t * 1.9); return P; };
 // snacks on peanuts (seated): the bag in the back hand, the front hand goes bag -> mouth with a peanut, a 1 s cycle
-ACTIONS.snack226 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), M = mouthOf(P), bag = [S[0] + 24, S[1] + 44];
+ACTIONS.snack226 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), c = fr((t - (o.at ?? 0)) / 1.0), lift = ss(c / 0.3) * (1 - ss((c - 0.65) / 0.3)), near = ss((c - 0.2) / 0.15) * (1 - ss((c - 0.5) / 0.15));
+  P.head = 0.05 * sin(t * 2.3) + 0.2 * near; P.lean += 0.05 * near;
+  const S = shoulderOf(P), M0 = mouthOf(P), bag = [S[0] + 18, S[1] + 52], rest = [S[0] + 24, S[1] + 40], ready = [M0[0] + 19, M0[1] + 8];
   holdAt(P, 'B', 'bag226', bag, 0); P.grips.push({ side: 'B', name: 'bag226' });
-  const c = fr((t - (o.at ?? 0)) / 1.0), up = ss(c / 0.35) * (1 - ss((c - 0.6) / 0.3));
-  useAt(P, 'F', 'nut226', [lerp(bag[0] + 6, M[0] + 4, up), lerp(bag[1] - 10, M[1] + 7, up)], lerp(0.15, 0.7, up), up > 0.97);
-  P.mouth = up > 0.8 ? 0.3 : 0.08 + 0.12 * max(0, sin(t * 12)); P.ex = 'happy'; P.head = 0.05 * sin(t * 2.3) - 0.05 * up; return P; };
+  const tgt = [lerp(ready[0], M0[0] + 1, near), lerp(ready[1], M0[1], near)], M = [lerp(rest[0], tgt[0], lift), lerp(rest[1], tgt[1], lift)];
+  useAt(P, 'F', 'nut226', M, -0.05 * lift, near > 0.97, null, 2.62);
+  P.mouth = near > 0.5 ? 0.35 : 0.08 + 0.12 * max(0, sin(t * 12)); P.ex = 'happy'; return P; };
 // calls 911: the phone at his ear (outer ring of the head only), the mouth talks fast
 ACTIONS.call226 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'scared' }), Hd = headOf(P), k = ss(t / 0.3); reach(P, 'F', [lerp(Hd[0] + 20, Hd[0] + 1.05 * R, k), lerp(Hd[1] + 70, Hd[1] + 0.25 * R, k)], 0); P.hF = 'grip';
   reach(P, 'B', [shoulderOf(P)[0] + 8, shoulderOf(P)[1] + 60], 0.2); P.ex = 'scared'; P.mouth = 0.25 + 0.2 * abs(sin(t * 10)); P.dx = 1.5 * sin(t * 3.7); P.head = 0.05 * sin(t * 2.9); return P; };
