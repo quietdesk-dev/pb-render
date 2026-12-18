@@ -75,19 +75,19 @@ export default function spec() {
   X.whip(tL4, { zoom: 0.16 });
   X.board(B6.clockBoard, tL4, tHe4, { label: '8 board: 2:00 AM', bg: '#2A1E5A', cam: X.KC(tL4, [[tL4, 540, 960, 1.0], [tHe4, 560, 940, 1.08]], false) });
   // ---------- V9+V10 ORBIT (U1): the camera travels 56 deg around him on the couch while he nods off, then he rolls off (living_orb, pivot = couch seat 2) ----------
-  const LA = 'living_a', LO = 'living_orb', OR = X.orbit(LO, tHe4, tOnto, { yaw0: 0.15 }), FO = { at: 0.5 }, RO9 = { at: tRolls - tHe4, seated: 1 };
+  const LA = 'living_a', LO = 'living_orb', OR = X.orbit(LO, tHe4, tRolls, { yaw0: 0.15 }), FO = { at: 0.5 }, RO9 = { at: tRolls - tHe4, seated: 1 };
   ACTIONS.nodRoll206 = (t, o = {}) => (t < (o.at ?? 1) - 0.05 ? bellyHands(ACTIONS.fadeOut(t, { at: 0.5 })) : ACTIONS.roll206(t, { at: o.at }));
   const a9 = seated(LO, 'couchHip2', 'pee', 'nodRoll206', RO9), p9 = a9.p, z9 = X.headZ(p9, 400), tbA = pt(LA, 'tableTop');
   const mess = (ang, P, s, jt) => (g, tl, v, t) => B6.tableMess(g, P[0], P[1], s, t, jt ? jt(t) : 0);
   X.whip(tHe4, { dx: -150 });
-  X.shot(LO, tHe4, tOnto, { label: '9 he passes out on the couch, then rolls off (orbit)', so: OR.so, cam: X.KC(tHe4, [[tHe4, p9.hx + 0.3 * p9.r, p9.hy + 1.6 * p9.r, z9 * 0.96], [tRolls, p9.hx + 0.4 * p9.r, p9.hy + 1.75 * p9.r, z9 * 0.98], [tOnto, p9.hx + 1.7 * p9.r, p9.hy + 2.6 * p9.r, z9 * 0.92]]),
+  X.shot(LO, tHe4, tRolls, { label: '9 he passes out on the couch (orbit: the camera travels around him)', so: OR.so, cam: X.KC(tHe4, [[tHe4, p9.hx + 0.3 * p9.r, p9.hy + 1.6 * p9.r, z9 * 0.96], [tRolls, p9.hx + 0.4 * p9.r, p9.hy + 1.75 * p9.r, z9 * 1.02]]),
     people: [{ ...X.who('me', p9, [[tHe4, 'nodRoll206', a9.o]], { clipBelow: p9.hy + 3.2 * p9.r }), yawAt: OR.yawAt }] });
   // ---------- V11 onto the coffee table: the slam (hard cut + shake), chips fly ----------
   const LW = 'living_w', SL = { at: 0.12 }, a11 = seated(LA, 'couchHip', 'pee', 'slam206', SL), p11 = a11.p, z11 = X.headZ(p11, 300), sA2 = p11.r / 110;
   const a11w = seated(LW, 'couchHip2', 'pee', 'slam206', SL), p11w = a11w.p, z11w = X.headZ(p11w, 250), tbW = pt(LW, 'tableTop');
   X.shake(tOnto + 0.12, 26, 0.45);
-  X.shot(LW, tOnto, tL6, { label: '11 belly-first onto the coffee table (the high wide)', cam: X.KC(tOnto, [[tOnto, p11w.hx + 1.2 * p11w.r, p11w.hy + 2.4 * p11w.r, z11w * 0.98], [tL6, p11w.hx + 1.3 * p11w.r, p11w.hy + 2.6 * p11w.r, z11w * 1.05]]),
-    people: [X.who('me', p11w, [[tOnto, 'slam206', a11w.o]])], fore: [layer(LW, 'table'), mess(LW, [p11w.hx + 1.0 * p11w.r, tbW[1]], p11w.r / 110, (t) => cl((t - tOnto - 0.12) / 0.9))] });
+  X.shot(LW, tRolls, tL6, { label: '11 he rolls off, belly-first onto the coffee table (the high wide)', cam: X.KC(tRolls, [[tRolls, p11w.hx + 1.2 * p11w.r, p11w.hy + 2.4 * p11w.r, z11w * 0.98], [tL6, p11w.hx + 1.3 * p11w.r, p11w.hy + 2.6 * p11w.r, z11w * 1.05]]),
+    people: [X.who('me', p11w, [[tRolls, 'slam206', { ...a11w.o, at: tOnto - tRolls - 0.1 }]])], fore: [layer(LW, 'table'), mess(LW, [p11w.hx + 1.0 * p11w.r, tbW[1]], p11w.r / 110, (t) => cl((t - tOnto - 0.12) / 0.9))] });
   // ---------- V12 [board] his bladder bursts, and pee leaks ----------
   X.whip(tL6, { zoom: 0.18 });
   X.board(B6.balloonBoard, tL6, tInto6, { label: '12 board: the balloon bursts, it leaks', bg: '#F2706A', o: { mode: 'pop', popAt: tBursts + 0.1 - tL6, leakAt: tLeaks - 0.2 - tL6 }, cam: X.KC(tL6, [[tL6, 540, 960, 1.04], [tInto6, 540, 1040, 1.12]], false) });
