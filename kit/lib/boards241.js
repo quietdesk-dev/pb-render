@@ -30,6 +30,13 @@ export function cabDoor(g, Q, col = '#1E7F86', t = 0) { const [a, b, c, d] = Q;
   // the gold knob near the free bottom corner + the sharp corner glint
   const kn = L(L(d, c, 0.22), L(a, b, 0.22), 0.1); g.fillStyle = '#F2C230'; g.beginPath(); g.arc(kn[0], kn[1], 0.035 * hypot(c[0] - b[0], c[1] - b[1]) + 6, 0, 7); g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke();
   glow(g, d[0], d[1], 60, 'rgba(255,255,255,0.9)', 0.35 + 0.2 * sin(t * 6)); g.restore(); }
+// the open cabinet's inside (where the door was): dark navy, a shelf, mugs + plates. Q = 4 projected corners (left-bottom, left-top, right-top, right-bottom)
+export function cabOpening(g, Q) { const [a, b, c, d] = Q, L = (p, q, k) => [lerp(p[0], q[0], k), lerp(p[1], q[1], k)];
+  g.save(); g.beginPath(); g.moveTo(...a); g.lineTo(...b); g.lineTo(...c); g.lineTo(...d); g.closePath(); g.fillStyle = '#16203A'; g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); g.clip();
+  const s1 = L(a, b, 0.5), s2 = L(d, c, 0.5), W = hypot(d[0] - a[0], d[1] - a[1]); g.strokeStyle = '#F4EAD2'; g.lineWidth = 0.06 * W; g.beginPath(); g.moveTo(...s1); g.lineTo(...s2); g.stroke();
+  ['#FF5A5A', '#FFE14A', '#5AD8FF'].forEach((col, i) => { const p = L(s1, s2, 0.2 + 0.3 * i), mw = 0.16 * W; g.fillStyle = INK; g.fillRect(p[0] - mw / 2 - 3, p[1] - 0.95 * mw - 3, mw + 6, 0.95 * mw + 3); g.fillStyle = col; g.fillRect(p[0] - mw / 2, p[1] - 0.95 * mw, mw, 0.95 * mw); });
+  const lo = L(L(a, b, 0.02), L(d, c, 0.02), 0.5); for (let i = 0; i < 4; i++) { g.fillStyle = i % 2 ? '#FFFFFF' : '#E8E4DA'; g.beginPath(); g.ellipse(lo[0], lo[1] - 0.03 * W * i, 0.36 * W, 0.05 * W, 0, 0, 7); g.fill(); g.lineWidth = 2; g.strokeStyle = INK; g.stroke(); }
+  g.restore(); }
 // a pool noodle along a projected segment p -> q (plate px), thickness w px, with 2 tape strips
 export function noodle(g, p, q, w, col, t = 0) { const a = atan2(q[1] - p[1], q[0] - p[0]), L = hypot(q[0] - p[0], q[1] - p[1]);
   g.save(); g.translate(p[0], p[1]); g.rotate(a); g.lineCap = 'round';
@@ -39,7 +46,7 @@ export function noodle(g, p, q, w, col, t = 0) { const a = atan2(q[1] - p[1], q[
   for (const k of [0.22, 0.75]) { g.fillStyle = 'rgba(235,235,225,0.92)'; g.fillRect(k * L - w * 0.22, -w * 0.62, w * 0.44, w * 1.24); g.lineWidth = 2; g.strokeStyle = 'rgba(18,14,24,0.6)'; g.strokeRect(k * L - w * 0.22, -w * 0.62, w * 0.44, w * 1.24); }
   g.restore(); }
 // a white head bandage round the top of a head (hx, hy, rh) - above the brows, never over the eyes
-export function bandage(g, hx, hy, rh) { g.save(); g.translate(hx, hy);
+export function bandage(g, hx, hy, rh, dy = -0.55) { g.save(); g.translate(hx, hy + (dy + 0.55) * rh);
   g.beginPath(); g.ellipse(0, -0.55 * rh, 1.03 * rh, 0.3 * rh, 0, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.ellipse(0, -0.55 * rh, 0.97 * rh, 0.24 * rh, 0, 0, 7); g.fillStyle = '#F7F5EE'; g.fill();
   g.strokeStyle = 'rgba(150,150,160,0.6)'; g.lineWidth = 0.03 * rh; for (const y of [-0.6, -0.5]) { g.beginPath(); g.moveTo(-0.9 * rh, y * rh); g.lineTo(0.9 * rh, y * rh); g.stroke(); }
   g.fillStyle = '#F7F5EE'; g.beginPath(); g.ellipse(0.85 * rh, -0.45 * rh, 0.14 * rh, 0.1 * rh, 0.5, 0, 7); g.fill(); g.restore(); }
