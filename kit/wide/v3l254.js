@@ -157,10 +157,10 @@ export default function spec() {
       const h = h18(t); B.glowStick(g, h[0], h[1] - 0.3 * r, 0.9 * r, B.NEON[3], t, 1, 0.5); const hb = hB18(t); g.fillStyle = INK; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.32 * r, 0, 7); g.fill(); g.fillStyle = '#F6F4EE'; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.26 * r, 0, 7); g.fill(); g.fillStyle = '#C9C3B4'; g.beginPath(); g.arc(hb[0], hb[1] - 0.15 * r, 0.11 * r, 0, 7); g.fill(); }] });
   // ---------- V19 "every table and chair leg," (living_c): in the armchair, sticks pop onto its legs + the side table ----------
   const LC = 'living_c', o19 = {}, q19 = seated(LC, 'armHip', 'hero', 'grin254', o19, -1), p19 = q19.p, z19 = X.headZ(p19, 300);
-  const ST19 = [[300, 1860], [440, 2150], [1270, 2150], [450, 2330]], pop19 = [w(8, 'table'), w(8, 'and'), w(8, 'chair'), w(8, 'leg')];
+  const ST19 = [[300, 1860], [p19.hx - 1.0 * p19.r, p19.hy + 6.3 * p19.r], [p19.hx + 1.2 * p19.r, p19.hy + 6.5 * p19.r], [p19.hx + 3.4 * p19.r, p19.hy + 6.3 * p19.r]], pop19 = [w(8, 'table'), w(8, 'and'), w(8, 'chair'), w(8, 'leg')];
   X.whip(c18, { dx: 150 });
   X.shot(LC, c18, c19, { label: '19 glow sticks on every chair leg', cam: X.KC(c18, [[c18, p19.hx + 0.3 * p19.r, p19.hy + 3.4 * p19.r, z19 * 0.97], [c19, p19.hx + 0.3 * p19.r, p19.hy + 3.4 * p19.r, z19 * 1.04]]),
-    people: [X.who('me', p19, [[c18, 'grin254', o19]])], fore: [layer(LC, 'arm'), (g, tl, v, t) => ST19.forEach((P, i) => B.glowStick(g, P[0], P[1], 160, B.NEON[(i + 2) % 6], t, ss((t - pop19[i]) / 0.15)))] });
+    people: [X.who('me', p19, [[c18, 'grin254', o19]])], fore: [layer(LC, 'arm'), (g, tl, v, t) => ST19.forEach((P, i) => B.glowStick(g, P[0], P[1], i ? 1.6 * p19.r : 160, B.NEON[(i + 2) % 6], t, ss((t - pop19[i]) / 0.15)))] });
   // ---------- V20 "and at night the house looks like a dance party." (kitchen_w_night): every leg glows, party lights sweep, he and mom dance behind the table ----------
   const KW = 'kitchen_w_night', pH = X.place(KW, X.proj(KW, [-0.2, 1.39, -1.35]), 'hero', 'dance254', {}, 0.42, -1), pM = X.place(KW, X.proj(KW, [0.5, 1.33, -1.35]), 'mom', 'dance254', { ph: 1.5 }, 0.42, 1);
   const legs20 = [[200, 1990], [406, 2010], [560, 2030], [1244, 2160], [1296, 2110], [1544, 2150], [290, 1910], [480, 1920], [710, 1870], [1050, 1850]];   // plate px, just above each table / chair foot
