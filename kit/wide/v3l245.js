@@ -20,7 +20,7 @@ ACTIONS.pill245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.se
   reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2); P.mouth = up > 0.6 && t < at + 0.1 ? 0.55 : 0.05; P.ex = t > at + 0.4 ? 'worried' : 'calm'; return P; };
 // throat245 {at, ex, gulpAt}: the front hand goes to the front of his throat (the sipHurt target: an open elbow), a wince + a small tremble; a painful gulp at gulpAt
 ACTIONS.throat245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), S = shoulderOf(P), Hd = headOf(P), k = o.at == null ? 1 : ss((t - o.at) / 0.3), g = o.gulpAt == null ? 0 : bump(t, o.gulpAt, 0.45);
-  reach(P, 'F', [lerp(S[0] + 16, Hd[0] + 22, k), lerp(S[1] + 60, Hd[1] + 40, k) + 1.5 * sin(t * 23) * k], 1.1);   // the neckGrab target (v3acts.js) P.hF = 'palm'; reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2);
+  reach(P, 'F', [lerp(S[0] + 16, Hd[0] + 22 + 3 * (o.seated ? 0 : 1), k), lerp(S[1] + 60, Hd[1] + 40 + 3 * (o.seated ? 0 : 1), k) + 1.5 * sin(t * 23) * k], 1.1);   // the neckGrab target (v3acts.js) P.hF = 'palm'; reach(P, 'B', [S[0] + 18, S[1] + 64], 0.2);
   P.head += 0.08 * k + 0.12 * g + 0.02 * sin(t * 19) * k; P.lean += 0.04 * k; P.ex = k > 0.4 ? (o.ex || 'pain') : 'tired'; P.mouth = 0.15 + 0.3 * g; return P; };
 // bottle245 {shakeAt}: at the mirror he holds the pill bottle at his chest and shakes one pill out (the bottle is drawn by the spec at the hand)
 ACTIONS.bottle245 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated }), S = shoulderOf(P), sh = bump(t, o.shakeAt ?? 0.5, 0.7);
@@ -49,20 +49,20 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
   const pillAt = (p, act, o, t0) => (g, tl, v, t) => { if (t - t0 >= o.at - 0.02) return; const h = X.jointAt(p, act, t - t0, o, 'CF'); B.pill(g, h[0] + p.f * 0.1 * p.r, h[1] - 0.15 * p.r, p.r / 60, 0.4); };
-  const neckGlow = (p, act, o, t0, k) => (g, tl, v, t) => { const H = X.jointAt(p, act, t - t0, o, 'Hd'); glow(g, H[0] + p.f * 0.25 * p.r, H[1] + 1.25 * p.r, 1.1 * p.r, 'rgba(255,50,60,0.9)', k(t) * (0.35 + 0.15 * sin(t * 9))); };
+  const neckGlow = (p, act, o, t0, k) => (g, tl, v, t) => { const H = X.jointAt(p, act, t - t0, o, 'Hd'); glow(g, H[0] + p.f * 0.25 * p.r, H[1] + 1.25 * p.r, 1.1 * p.r, 'rgba(255,50,60,0.95)', k(t) * (0.55 + 0.15 * sin(t * 9))); };
   // ---- word times (exact cloud words) ----
   const c1 = w(1, 'burned') - 0.05, c2 = w(1, 'why') - 0.05, c3 = w(2, 'swallows') - 0.05, c4 = w(2, 'and') - 0.05, c5 = w(3, 'gets') - 0.05, c6 = w(4, 'All') - 0.05, c7 = w(4, 'and') - 0.05;
   const c8 = w(5, 'In') - 0.05, c9 = w(5, 'like') - 0.05, c10 = w(6, 'At') - 0.05, c11 = w(6, 'single') - 0.05, c12 = w(7, 'A') - 0.05, c13 = w(7, 'finds') - 0.05, c14 = w(7, 'the') - 0.05;
   const tGag = w(8, 'Now') - 0.05, c16 = w(8, 'every') - 0.05, c17 = w(8, 'like') - 0.05;
   // ---------- V1 FRAME 0: on the bed edge (bed_teen_s, lamp lit) the hand is already rising with the pill; he tosses it in, gulps it dry ----------
-  const BS = 'bed_teen_s', T1 = -0.9, o1 = { at: w(1, 'pill') + 0.25 - T1, rise: 1.4, seated: 1 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'pill245', o1, 0.25, 1, { by: 'hip' }), act: 'pill245', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 390);
+  const BS = 'bed_teen_s', T1 = -0.9, o1 = { at: w(1, 'pill') + 0.25 - T1, rise: 1.95, seated: 1 }, q1 = sit(BS, { p: X.place(BS, 'seat', 'hero', 'pill245', o1, 0.25, 1, { by: 'hip' }), act: 'pill245', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 390);
   X.shot(BS, 0, c1, { label: '1 he swallows a pill dry (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.9 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.96], [c1, p1.hx + 0.9 * p1.r, p1.hy + 1.45 * p1.r, z1 * 1.05]]),
     people: [{ ...X.who('me', p1, [[T1, 'pill245', o1]]), yaw: 0.6 }], fore: [pillAt(p1, 'pill245', o1, T1)] });
   // ---------- V2 "burned his throat" flash-forward: the exam table (clinic_a), the hand at his throat, a red glow under it ----------
   const KA = 'clinic_a', o2 = { dangle: 1, at: 0.1 }, q2 = seated(KA, 'patHip', 'hero', 'throat245', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 340);
   X.whip(c1, { dx: 150 });
   X.shot(KA, c1, c2, { label: '2 burned his throat (flash-forward)', cam: X.KC(c1, [[c1, p2.hx - 0.4 * p2.r, p2.hy + 1.9 * p2.r, z2 * 0.97], [c2, p2.hx - 0.4 * p2.r, p2.hy + 1.85 * p2.r, z2 * 1.05]]),
-    people: [{ ...X.who('me', p2, [[c1, 'throat245', o2]]), yaw: 0.4 }], fore: [neckGlow(p2, 'throat245', o2, c1, (t) => ss((t - c1 - 0.2) / 0.4))] });
+    people: [{ ...X.who('me', p2, [[c1, 'throat245', q2.o]]), yaw: 0.4 }], fore: [neckGlow(p2, 'throat245', q2.o, c1, (t) => ss((t - c1 - 0.2) / 0.4))] });
   // ---------- V3 "Right before bed, he": on the bed edge (bed_teen_a, lamp lit) he shakes one pill out of the bottle ----------
   const BT = 'bed_teen_a', o3 = { shakeAt: w(2, 'bed') - c2, seated: 1 }, q3 = seated(BT, X.proj(BT, [-0.3, 0.54, -1.08]), 'hero', 'bottle245', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 400);
   const btl = (t) => X.jointAt(p3, 'bottle245', t - c2, o3, 'CF');
