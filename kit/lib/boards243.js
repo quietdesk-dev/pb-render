@@ -42,10 +42,10 @@ export function brushBoard(g, u, o = {}) {
   // the counter + the cup with the dry brush
   g.fillStyle = lin(g, 0, 1380, 0, 1920, [[0, '#7A3A8A'], [0.12, '#5A2A6A'], [1, '#3A1A48']]); g.fillRect(0, 1380, 1080, 540); g.fillStyle = '#9A5AAA'; g.fillRect(0, 1380, 1080, 26);
   const X0 = 640, Y0 = 1390; g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.ellipse(X0, Y0, 150, 26, 0, 0, 7); g.fill();
-  bigBrush(g, X0 - 40, Y0 - 140, -1.25, 46);
+  bigBrush(g, X0 - 10, Y0 - 230, -1.25, 30);
   g.fillStyle = lin(g, X0 - 110, 0, X0 + 110, 0, [[0, '#F2C230'], [0.5, '#FFE27A'], [1, '#D69A1A']]); g.beginPath(); g.moveTo(X0 - 110, Y0 - 300); g.lineTo(X0 + 110, Y0 - 300); g.lineTo(X0 + 90, Y0); g.lineTo(X0 - 90, Y0); g.closePath(); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
   // dust on the bristles + a cobweb spinning out between the brush head and the cup rim
-  const web = ss((u - 0.2) / 1.2), hx = X0 - 40 + cos(-1.25) * 46 * 5.5, hy = Y0 - 140 + sin(-1.25) * 46 * 5.5;
+  const web = ss((u - 0.2) / 1.2), hx = X0 - 10 + cos(-1.25) * 30 * 5.5, hy = Y0 - 230 + sin(-1.25) * 30 * 5.5;
   g.strokeStyle = `rgba(255,255,255,${0.85 * web})`; g.lineWidth = 3; const anc = [[X0 + 110, Y0 - 300], [X0 + 260, Y0 - 520], [X0 + 30, Y0 - 620]];
   for (const a of anc) { g.beginPath(); g.moveTo(hx, hy); g.lineTo(lerp(hx, a[0], web), lerp(hy, a[1], web)); g.stroke(); }
   for (let r = 1; r <= 4; r++) { const f = r / 4.5 * web; g.beginPath(); anc.forEach((a, i) => { const x = lerp(hx, a[0], f), y = lerp(hy, a[1], f); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.stroke(); }
@@ -134,21 +134,21 @@ export function timerBoard(g, u, o = {}) {
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A2A7A'], [0.55, '#3A3AA8'], [0.56, '#7A3A8A'], [1, '#4A1A58']]); g.fillRect(0, 0, 1080, 1920);
   glow(g, 540, 380, 560, 'rgba(255,230,160,0.9)', 0.5); g.fillStyle = '#FFE070'; rr(g, 140, 120, 800, 40, 20); g.fill();   // the light bar
   // the sink + the foam mountain growing
-  g.fillStyle = '#E8ECF4'; g.beginPath(); g.ellipse(540, 1200, 330, 90, 0, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
-  const fm = ss(u / 1.6); for (let i = 0; i < 34; i++) { const a = fr(i * 0.31), b = fr(i * 0.77), x = 540 + (a - 0.5) * 640 * (0.6 + 0.4 * fm), y = 1180 - b * 380 * fm - 20 * sin(u * 3 + i), r = 40 + 50 * fr(i * 1.9);
+  g.fillStyle = '#E8ECF4'; g.beginPath(); g.ellipse(540, 1560, 330, 90, 0, 0, 7); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
+  const fm = ss(u / 1.6); for (let i = 0; i < 34; i++) { const a = fr(i * 0.31), b = fr(i * 0.77), x = 540 + (a - 0.5) * 640 * (0.6 + 0.4 * fm), y = 1540 - b * 260 * fm - 20 * sin(u * 3 + i), r = 40 + 50 * fr(i * 1.9);
     g.fillStyle = i % 3 ? '#FFFFFF' : '#DDF4FF'; g.beginPath(); g.arc(x, y, r * (0.5 + 0.5 * fm), 0, 7); g.fill(); }
   // the counter
-  g.fillStyle = lin(g, 0, 1300, 0, 1920, [[0, '#9A5AAA'], [0.06, '#7A3A8A'], [1, '#3A1A48']]); g.fillRect(0, 1300, 1080, 620);
+  g.fillStyle = lin(g, 0, 1620, 0, 1920, [[0, '#9A5AAA'], [0.06, '#7A3A8A'], [1, '#3A1A48']]); g.fillRect(0, 1620, 1080, 300);
   // the phone on a stand: the stopwatch counts 9:57 -> 10:00, then flashes
   const secs = min(600, 597 + floor(u / 0.3)), hit = secs >= 600, fl = hit ? (sin(u * 18) > 0 ? 1 : 0.6) : 1, txt = `${floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
-  g.save(); g.translate(540, 1500); g.rotate(-0.05 + 0.03 * (hit ? sin(u * 30) : 0));
+  g.save(); g.translate(540, 760); g.rotate(-0.05 + 0.03 * (hit ? sin(u * 30) : 0));
   g.fillStyle = '#2A2A30'; g.beginPath(); g.moveTo(-160, 260); g.lineTo(160, 260); g.lineTo(100, 180); g.lineTo(-100, 180); g.closePath(); g.fill();
   g.fillStyle = '#16161C'; rr(g, -230, -260, 460, 470, 50); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
   g.fillStyle = hit ? `rgba(255,${200 * fl | 0},60,1)` : '#3AD8A8'; rr(g, -200, -230, 400, 410, 34); g.fill();
   fitText(g, txt, 0, -40, 360, 200, { col: '#FFFFFF', stroke: [INK, 14] });
   fitText(g, 'MIN', 0, 110, 200, 70, { col: '#FFFFFF', stroke: [INK, 8] });
   g.restore();
-  if (hit) for (let i = 0; i < 8; i++) { const a = i / 8 * PI * 2 + u; g.strokeStyle = 'rgba(255,240,120,0.9)'; g.lineWidth = 12; g.beginPath(); g.moveTo(540 + 300 * cos(a), 1460 + 300 * sin(a)); g.lineTo(540 + 360 * cos(a), 1460 + 360 * sin(a)); g.stroke(); }
-  bigBrush(g, 820, 1330, -0.2, 30, 1);   // a toothbrush resting on the counter, foamy
+  if (hit) for (let i = 0; i < 8; i++) { const a = i / 8 * PI * 2 + u; g.strokeStyle = 'rgba(255,240,120,0.9)'; g.lineWidth = 12; g.beginPath(); g.moveTo(540 + 300 * cos(a), 720 + 300 * sin(a)); g.lineTo(540 + 360 * cos(a), 720 + 360 * sin(a)); g.stroke(); }
+  bigBrush(g, 800, 1690, -0.2, 30, 1);   // a toothbrush resting on the counter, foamy
   vig(g, 0.3);
 }

@@ -1,0 +1,632 @@
+{
+ "s237_001": {
+  "start": 0.0,
+  "end": 3.415,
+  "onsets": [],
+  "text": "This guy coughed so hard, he broke a rib. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.47
+   ],
+   [
+    "coughed",
+    0.551,
+    0.851
+   ],
+   [
+    "so",
+    0.926,
+    1.101
+   ],
+   [
+    "hard,",
+    1.151,
+    1.451
+   ],
+   [
+    "he",
+    1.501,
+    1.576
+   ],
+   [
+    "broke",
+    1.626,
+    1.801
+   ],
+   [
+    "a",
+    1.826,
+    1.876
+   ],
+   [
+    "rib.",
+    1.951,
+    2.25
+   ],
+   [
+    "Here's",
+    2.476,
+    2.701
+   ],
+   [
+    "what",
+    2.751,
+    2.851
+   ],
+   [
+    "happened.",
+    2.901,
+    3.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s237_002": {
+  "start": 3.415,
+  "end": 6.015,
+  "onsets": [],
+  "text": "He catches a bad cold, and the cough won't quit.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.676,
+    3.751
+   ],
+   [
+    "catches",
+    3.801,
+    4.151
+   ],
+   [
+    "a",
+    4.176,
+    4.201
+   ],
+   [
+    "bad",
+    4.251,
+    4.5
+   ],
+   [
+    "cold,",
+    4.576,
+    4.951
+   ],
+   [
+    "and",
+    5.001,
+    5.076
+   ],
+   [
+    "the",
+    5.101,
+    5.151
+   ],
+   [
+    "cough",
+    5.226,
+    5.5
+   ],
+   [
+    "won't",
+    5.551,
+    5.73
+   ],
+   [
+    "quit.",
+    5.801,
+    5.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s237_003": {
+  "start": 6.015,
+  "end": 10.185,
+  "onsets": [],
+  "text": "Three weeks later, he coughs so hard in class that everyone turns.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Three",
+    6.476,
+    6.651
+   ],
+   [
+    "weeks",
+    6.701,
+    6.951
+   ],
+   [
+    "later,",
+    7.001,
+    7.276
+   ],
+   [
+    "he",
+    7.326,
+    7.401
+   ],
+   [
+    "coughs",
+    7.451,
+    7.701
+   ],
+   [
+    "so",
+    7.776,
+    7.951
+   ],
+   [
+    "hard",
+    8.001,
+    8.276
+   ],
+   [
+    "in",
+    8.301,
+    8.401
+   ],
+   [
+    "class",
+    8.451,
+    8.801
+   ],
+   [
+    "that",
+    8.851,
+    8.926
+   ],
+   [
+    "everyone",
+    8.976,
+    9.351
+   ],
+   [
+    "turns.",
+    9.426,
+    9.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s237_004": {
+  "start": 10.185,
+  "end": 13.385,
+  "onsets": [],
+  "text": "Then one giant cough, and he feels a pop in his side.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    10.301,
+    10.401
+   ],
+   [
+    "one",
+    10.451,
+    10.626
+   ],
+   [
+    "giant",
+    10.676,
+    11.02
+   ],
+   [
+    "cough,",
+    11.101,
+    11.401
+   ],
+   [
+    "and",
+    11.451,
+    11.526
+   ],
+   [
+    "he",
+    11.551,
+    11.626
+   ],
+   [
+    "feels",
+    11.676,
+    11.901
+   ],
+   [
+    "a",
+    11.926,
+    11.951
+   ],
+   [
+    "pop",
+    12.026,
+    12.301
+   ],
+   [
+    "in",
+    12.326,
+    12.376
+   ],
+   [
+    "his",
+    12.401,
+    12.501
+   ],
+   [
+    "side.",
+    12.576,
+    12.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s237_005": {
+  "start": 13.385,
+  "end": 16.385,
+  "onsets": [],
+  "text": "Every breath now feels like a knife in his ribs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    13.647,
+    13.897
+   ],
+   [
+    "breath",
+    13.972,
+    14.222
+   ],
+   [
+    "now",
+    14.272,
+    14.472
+   ],
+   [
+    "feels",
+    14.547,
+    14.797
+   ],
+   [
+    "like",
+    14.822,
+    14.947
+   ],
+   [
+    "a",
+    14.972,
+    15.022
+   ],
+   [
+    "knife",
+    15.097,
+    15.397
+   ],
+   [
+    "in",
+    15.422,
+    15.472
+   ],
+   [
+    "his",
+    15.497,
+    15.622
+   ],
+   [
+    "ribs.",
+    15.697,
+    16.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s237_006": {
+  "start": 16.385,
+  "end": 18.725,
+  "onsets": [],
+  "text": "That night, he can't even roll over in bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    16.422,
+    16.572
+   ],
+   [
+    "night,",
+    16.622,
+    16.847
+   ],
+   [
+    "he",
+    16.897,
+    16.972
+   ],
+   [
+    "can't",
+    17.022,
+    17.222
+   ],
+   [
+    "even",
+    17.247,
+    17.472
+   ],
+   [
+    "roll",
+    17.547,
+    17.797
+   ],
+   [
+    "over",
+    17.822,
+    18.097
+   ],
+   [
+    "in",
+    18.147,
+    18.247
+   ],
+   [
+    "bed.",
+    18.297,
+    18.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s237_007": {
+  "start": 18.725,
+  "end": 22.115,
+  "onsets": [],
+  "text": "At the clinic, the X-ray shows a crack in one of his ribs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.997,
+    19.072
+   ],
+   [
+    "the",
+    19.097,
+    19.147
+   ],
+   [
+    "clinic,",
+    19.197,
+    19.42
+   ],
+   [
+    "the",
+    19.497,
+    19.597
+   ],
+   [
+    "X-ray",
+    19.672,
+    20.147
+   ],
+   [
+    "shows",
+    20.222,
+    20.422
+   ],
+   [
+    "a",
+    20.447,
+    20.497
+   ],
+   [
+    "crack",
+    20.572,
+    20.922
+   ],
+   [
+    "in",
+    20.947,
+    20.997
+   ],
+   [
+    "one",
+    21.047,
+    21.147
+   ],
+   [
+    "of",
+    21.172,
+    21.222
+   ],
+   [
+    "his",
+    21.247,
+    21.372
+   ],
+   [
+    "ribs.",
+    21.447,
+    21.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s237_008": {
+  "start": 22.115,
+  "end": 25.235,
+  "onsets": [],
+  "text": "The doctor tells him to rest, and whatever he does, don't laugh.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.172,
+    22.222
+   ],
+   [
+    "doctor",
+    22.272,
+    22.597
+   ],
+   [
+    "tells",
+    22.647,
+    22.847
+   ],
+   [
+    "him",
+    22.872,
+    22.997
+   ],
+   [
+    "to",
+    23.047,
+    23.122
+   ],
+   [
+    "rest,",
+    23.172,
+    23.522
+   ],
+   [
+    "and",
+    23.572,
+    23.647
+   ],
+   [
+    "whatever",
+    23.697,
+    24.022
+   ],
+   [
+    "he",
+    24.072,
+    24.147
+   ],
+   [
+    "does,",
+    24.197,
+    24.522
+   ],
+   [
+    "don't",
+    24.597,
+    24.747
+   ],
+   [
+    "laugh.",
+    24.797,
+    25.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s237_009": {
+  "start": 25.235,
+  "end": 28.13,
+  "onsets": [],
+  "text": "His friends spend the whole week sending him memes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    25.547,
+    25.697
+   ],
+   [
+    "friends",
+    25.747,
+    26.047
+   ],
+   [
+    "spend",
+    26.097,
+    26.297
+   ],
+   [
+    "the",
+    26.322,
+    26.372
+   ],
+   [
+    "whole",
+    26.422,
+    26.672
+   ],
+   [
+    "week",
+    26.747,
+    26.972
+   ],
+   [
+    "sending",
+    27.047,
+    27.347
+   ],
+   [
+    "him",
+    27.372,
+    27.497
+   ],
+   [
+    "memes.",
+    27.547,
+    28.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
