@@ -7,7 +7,7 @@ import { REAL_CAST, SKIN, HAIRC } from '../lib/real.js';
 import { reach, shoulderOf, headOf, holdAt } from './people.js';
 import * as BX from '../lib/boards238.js';
 import { brushDraw } from '../lib/boards243.js';
-const ANG = ['kitchen_b', 'bath_m_night', 'street_c', 'street_b', 'street_a', 'kitchen_b_night', 'bed_teen_b_dark', 'bath_m', 'bed_teen_b', 'bed_teen_a', 'clinic_c', 'clinic_b', 'bed_kid_s', 'bed_teen_s'];
+const ANG = ['living_a_day', 'bath_m_night', 'street_c', 'street_b', 'street_a', 'kitchen_b_night', 'bed_teen_b_dark', 'bath_m', 'bed_teen_b', 'clinic_c', 'clinic_a', 'bed_kid_s', 'bed_teen_s'];
 const X = await S0('s238-music-too-loud', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const R = 31;
@@ -47,7 +47,7 @@ ACTIONS.talk238 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, d
   P.mouth = 0.35 * max(0, sin(t * 11)); P.ex = o.ex || 'calm'; P.head += 0.04 * sin(t * 5); return P; };
 // listen238: the patient on the exam table in the test headphones, hands on his knees, worried
 ACTIONS.listen238 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0.03 }), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 60], 0.3); reach(P, 'B', [S[0] + 22, S[1] + 62], 0.3);
-  P.head += 0.05 * sin(t * 2.3); P.ex = 'worried'; P.mouth = 0.05; return P; };
+  P.head += 0.05 * sin(t * 2.3); P.ex = 'worried'; for (const [a, e] of o.exAt || []) if (t >= a) P.ex = e; P.mouth = P.ex === 'shocked' ? 0.4 : 0.05; return P; };
 // bang238: the little brother head-bangs on his bed, both fists pump at chest height
 ACTIONS.bang238 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), b = max(0, sin(t * 2 * PI * 2.1)), S = shoulderOf(P);
   P.head += 0.05 + 0.22 * b; P.lean += 0.08 * b; reach(P, 'F', [S[0] + 44, S[1] + 26 - 14 * b], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 34, S[1] + 34 - 10 * b], 0.6); P.hB = 'fist';
@@ -73,9 +73,9 @@ export default function spec() {
   const c7 = w(4, 'then') - 0.05, c8 = w(5, 'Inside') - 0.05, c9 = w(5, 'catch') - 0.05, c10 = w(5, 'bending') - 0.05, c11 = w(6, 'One') - 0.05, c12 = w(6, 'to') - 0.05;
   const c13 = w(7, 'The') - 0.05, c14 = w(7, 'never') - 0.05, tGag = w(8, 'Now') - 0.05, c16 = w(8, 'next') - 0.05, c17 = w(8, 'banging') - 0.05;
   // ---------- V1 FRAME 0: the kitchen table (kitchen_b, lit): earbuds in, phone up, thumb on it, head bobbing hard, notes pour out of his ears ----------
-  const KB = 'kitchen_b', o1 = { seated: 1 }, q1 = seated(KB, 'seatHip', 'hero', 'jam238', o1), p1 = q1.p, z1 = X.headZ(p1, 410), T1 = -1;
-  X.shot(KB, 0, c1, { label: '1 he blasts music in his earbuds (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.4 * p1.r, p1.hy + 1.35 * p1.r, z1 * 0.96], [c1, p1.hx + 0.4 * p1.r, p1.hy + 1.3 * p1.r, z1 * 1.04]]),
-    people: [X.who('me', p1, [[T1, 'jam238', o1]])], fore: [layer(KB, 'mid')] });
+  const LA = 'living_a_day', o1 = { seated: 1 }, q1 = seated(LA, 'couchHip', 'hero', 'jam238', o1), p1 = q1.p, z1 = X.headZ(p1, 420), T1 = -1;
+  X.shot(LA, 0, c1, { label: '1 he blasts music in his earbuds (frame 0, the couch)', cam: X.KC(0, [[0, p1.hx + 0.2 * p1.r, p1.hy + (960 - 880) / z1, z1 * 0.96], [c1, p1.hx + 0.2 * p1.r, p1.hy + (960 - 880) / (z1 * 1.05), z1 * 1.05]]),
+    people: [X.who('me', p1, [[T1, 'jam238', o1]])], fore: [layer(LA, 'table')] });
   X.tops(0, c1, [buds(p1, HD(p1, 'jam238', o1, T1), 0.15, 1.4)]);
   // ---------- V2 "and the ringing never stopped.": at the bathroom mirror at night (bath_m_night), the hand to his ear, wincing, a ringing line above him ----------
   const BN = 'bath_m_night', o2 = { at: 0.15 }, p2 = standOn(X, BN, 'mir', 'hero', 'ears238', o2, 1), z2 = X.headZ(p2, 430);
@@ -109,7 +109,7 @@ export default function spec() {
   const pen7 = (g, tl, v, t) => { const h = X.jointAt(p7, 'write238', t - c6, q7.o, 'CF'); BX.pencil(g, h[0], h[1] + 0.1 * p7.r, p7.r / 30, 0.5 * p7.f); };
   X.whip(c6, { dx: 150 });
   X.shot(KN, c6, c7, { label: '7 homework at night, still blasting', cam: X.KC(c6, [[c6, p7.hx + 0.4 * p7.r, p7.hy + 1.35 * p7.r, z7 * 0.97], [c7, p7.hx + 0.4 * p7.r, p7.hy + 1.3 * p7.r, z7 * 1.04]]),
-    people: [X.who('me', p7, [[c6, 'write238', q7.o]])], fore: [layer(KN, 'mid'), (g, tl, v, t) => BX.paper(g, X.jointAt(p7, 'write238', 0, q7.o, 'CF')[0] - 0.3 * p7.r, pap[1] - 4, p7.r / 40, t, (t - c6) / 1.5), pen7] });
+    people: [X.who('me', p7, [[c6, 'write238', q7.o]], { clipBelow: pt(KN, 'table')[1] + 40 })], fore: [layer(KN, 'mid'), (g, tl, v, t) => BX.paper(g, X.jointAt(p7, 'write238', 0, q7.o, 'CF')[0] - 0.3 * p7.r, pap[1] - 4, p7.r / 40, t, (t - c6) / 1.5), pen7] });
   X.tops(c6, c7, [buds(p7, HD(p7, 'write238', q7.o, c6), 0.15, 1.2)]);
   // ---------- V8 "then in bed.": asleep in bed at night (bed_teen_b_dark), earbuds still in, notes still pulse ----------
   const BD = 'bed_teen_b_dark', o8 = { ex: 'asleep' }, p8 = X.place(BD, 'lieHead', 'hero', 'bedHead', o8, 0.25, 1), z8 = X.headZ(p8, 420);
@@ -137,10 +137,10 @@ export default function spec() {
   X.shot(BB, c11, c12, { label: '12 one morning he wakes up (eyes snap open)', cam: X.KC(c11, [[c11, p12.hx + 0.6 * p12.r, p12.hy + 0.9 * p12.r, z12 * 0.96], [c12, p12.hx + 0.6 * p12.r, p12.hy + 0.8 * p12.r, z12 * 1.05]]),
     people: [{ ...X.who('me', p12, [[c11, 'bedHead', o12]], { clipBelow: p12.hy + p12.r * 0.95 }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- V13 "to a high ringing that won't stop.": on the bed edge (bed_teen_a), the hand to his ear, wincing, the ringing line above ----------
-  const BT = 'bed_teen_a', o13 = { at: 0.1 }, q13 = seated(BT, X.proj(BT, [-0.3, 0.54, -1.08]), 'hero', 'ears238', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 400);
+  const o13 = { at: 0.1 }, p13 = standOn(X, BM, 'mir', 'hero', 'ears238', o13, 1), z13 = X.headZ(p13, 430);
   X.whip(c12, { dx: 150 });
-  X.shot(BT, c12, c13, { label: "13 a high ringing that won't stop", cam: X.KC(c12, [[c12, p13.hx + 0.5 * p13.r, p13.hy + 1.3 * p13.r, z13 * 0.96], [c13, p13.hx + 0.45 * p13.r, p13.hy + 1.25 * p13.r, z13 * 1.05]]),
-    people: [X.who('me', p13, [[c12, 'ears238', q13.o]])], fore: [layer(BT, 'mid'), (g, tl, v, t) => BX.ringLine(g, p13.hx - 3.4 * p13.r, p13.hx + 3.6 * p13.r, p13.hy - 1.75 * p13.r, t, ss((t - w(6, 'ringing')) / 0.25), 0.25 * p13.r)] });
+  X.shot(BM, c12, c13, { label: "13 a high ringing that won't stop (the mirror, morning)", cam: X.KC(c12, [[c12, p13.hx - 0.3 * p13.r, p13.hy + (960 - 880) / z13, z13 * 0.96], [c13, p13.hx - 0.3 * p13.r, p13.hy + (960 - 880) / (z13 * 1.05), z13 * 1.05]]),
+    people: [X.who('me', p13, [[c12, 'ears238', o13]])], fore: [layer(BM, 'vanity'), (g, tl, v, t) => BX.ringLine(g, p13.hx - 3.4 * p13.r, p13.hx + 3.6 * p13.r, p13.hy - 1.75 * p13.r, t, ss((t - w(6, 'ringing')) / 0.25), 0.25 * p13.r)] });
   // ---------- V14 "The doctor says those": the exam room two-shot (clinic_c): him on the table in test headphones, the doctor talks ----------
   const KC_ = 'clinic_c', q14 = seated(KC_, 'patHip', 'hero', 'listen238', { dangle: 1 }, 1), q14d = seated(KC_, 'docHip', 'doc', 'talk238', { dangle: 1 }, -1), pP = q14.p, pD = q14d.p;
   const z14 = X.headZ(pP, 290), cx14 = (pP.hx - pP.r + pD.hx + pD.r) / 2, cy14 = (pP.hy + pD.hy) / 2 + 1.0 * pP.r;
@@ -149,14 +149,15 @@ export default function spec() {
     people: [X.who('me', pP, [[c13, 'listen238', q14.o]]), X.who('doc', pD, [[c13, 'talk238', q14d.o]])] });
   X.tops(c13, c14, [(g, tl, v, t) => { const H = X.jointAt(pP, 'listen238', t - c13, q14.o, 'Hd'); BX.cans(g, H[0], H[1], pP.rh || pP.r, 0); }]);
   // ---------- V15 "hairs never grow back.": the doctor medium (clinic_b) shakes her head, a slow finger wag ----------
-  const K2 = 'clinic_b', o15 = { dangle: 1, wagAt: w(7, 'grow') - c14 - 0.15, ex: 'worried' }, q15 = seated(K2, 'docHip', 'doc', 'talk238', o15, -1), p15 = q15.p, z15 = X.headZ(p15, 340);
+  const KA = 'clinic_a', o15 = { dangle: 1, exAt: [[0, 'worried'], [0.2, 'shocked']] }, q15 = seated(KA, 'patHip', 'hero', 'listen238', o15, 1), p15 = q15.p, z15 = X.headZ(p15, 340);
   X.whip(c14, { dx: 150 });
-  X.shot(K2, c14, tGag, { label: '15 they never grow back (she shakes her head)', cam: X.KC(c14, [[c14, p15.hx + 0.5 * p15.r, p15.hy + 1.6 * p15.r, z15 * 0.97], [tGag, p15.hx + 0.5 * p15.r, p15.hy + 1.55 * p15.r, z15 * 1.05]]),
-    people: [{ ...X.who('doc', p15, [[c14, 'talk238', q15.o]]), yawAt: (tl) => 0.15 + 0.45 * sin(tl * 9) }] });
+  X.shot(KA, c14, tGag, { label: '15 they never grow back (his face drops)', cam: X.KC(c14, [[c14, p15.hx - 0.6 * p15.r, p15.hy + 2.0 * p15.r, z15 * 0.97], [tGag, p15.hx - 0.6 * p15.r, p15.hy + 1.95 * p15.r, z15 * 1.05]]),
+    people: [X.who('me', p15, [[c14, 'listen238', q15.o]])] });
+  X.tops(c14, tGag, [(g, tl, v, t) => { const H = X.jointAt(p15, 'listen238', t - c14, q15.o, 'Hd'); BX.cans(g, H[0], H[1], p15.rh || p15.r, 0); }]);
   // ---------- V16 THE GAG (hard cut, music stops): "Now his little brother blasts music": his room (bed_kid_s), head-banging next to a big speaker ----------
   const KS = 'bed_kid_s', q16 = sit(KS, { p: X.place(KS, 'seat', 'bro', 'bang238', { seated: 1 }, 0.25, 1, { by: 'hip' }), act: 'bang238', o: { seated: 1 } }), p16 = q16.p, z16 = X.headZ(p16, 380), seatY = pt(KS, 'seat')[1];
-  const spk = [p16.hx - 2.6 * p16.r, seatY - 0.2 * p16.r], sS = p16.r / 34;
-  X.shot(KS, tGag, c16, { label: '16 gag: his little brother blasts music (speaker)', cam: X.KC(tGag, [[tGag, p16.hx - 0.8 * p16.r, p16.hy + 1.6 * p16.r, z16 * 0.97], [c16, p16.hx - 0.8 * p16.r, p16.hy + 1.55 * p16.r, z16 * 1.05]]),
+  const spk = [p16.hx - 1.85 * p16.r, seatY - 0.2 * p16.r], sS = p16.r / 42;
+  X.shot(KS, tGag, c16, { label: '16 gag: his little brother blasts music (speaker)', cam: X.KC(tGag, [[tGag, p16.hx - 0.85 * p16.r, p16.hy + 1.6 * p16.r, z16 * 0.97], [c16, p16.hx - 0.85 * p16.r, p16.hy + 1.55 * p16.r, z16 * 1.04]]),
     people: [X.who('kid', p16, [[tGag, 'bang238', q16.o]])], fore: [(g, tl, v, t) => { BX.speaker(g, spk[0], spk[1], sS, t); BX.notes(g, spk[0], spk[1] - 100 * sS, sS * 1.4, t, 5, 1, 0); BX.notes(g, spk[0], spk[1] - 80 * sS, sS * 1.2, t + 0.5, 4, -1, 2); }] });
   X.key(tGag, c16, 'speaker', () => [spk[0] - 40 * sS, spk[1] - 100 * sS, spk[0] + 40 * sS, spk[1] + 8 * sS]);
   // ---------- V17 "next door, and he's the one": his own bed (bed_teen_s), the wall behind him shakes with notes, he glares back at it ----------

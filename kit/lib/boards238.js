@@ -54,14 +54,14 @@ export function ringLine(g, x0, x1, y, t, a = 1, amp = 10) { if (a <= 0) return;
     g.lineWidth = w; g.strokeStyle = c; g.lineCap = 'round'; g.stroke(); }
   g.restore(); }
 
-// a hand (skin) with a sleeve: thumb up, gripping the phone from the bottom right
-function grip(g, x, y, s, sk, top, thumb) { g.save(); g.translate(x, y); g.scale(s, s);
-  g.fillStyle = top; g.beginPath(); g.moveTo(40, 120); g.lineTo(150, 200); g.lineTo(230, 70); g.lineTo(110, 10); g.closePath(); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = sk; g.beginPath(); g.moveTo(-150, -40); g.quadraticCurveTo(-160, 60, -80, 100); g.quadraticCurveTo(20, 150, 110, 80); g.quadraticCurveTo(150, 30, 120, -40); g.quadraticCurveTo(40, -20, -150, -40); g.closePath(); g.fill(); g.stroke();
-  for (let i = 0; i < 3; i++) { g.beginPath(); g.ellipse(-150 + i * 6, -10 + i * 36, 22, 16, 0.2, 0, 7); g.fillStyle = sk; g.fill(); g.stroke(); }
-  g.restore();
-  if (thumb) { g.save(); g.translate(thumb[0], thumb[1]); g.scale(s, s); g.fillStyle = sk; g.beginPath(); g.moveTo(-26, -10); g.quadraticCurveTo(-30, -48, 0, -52); g.quadraticCurveTo(28, -50, 26, -8); g.lineTo(60, 120); g.lineTo(10, 140); g.closePath(); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
-    g.fillStyle = shade(sk, 0.35); g.beginPath(); g.ellipse(0, -30, 13, 15, 0, 0, 7); g.fill(); g.restore(); } }
+// the hand holding the phone from below (screen coords): the palm + sleeve under the phone's bottom edge, three fingertips curled over the right edge,
+// the thumb from the palm up onto the volume knob (tip at T)
+function grip(g, B, Rt, T, sk, top) { const ink = INK;
+  g.fillStyle = top; g.beginPath(); g.moveTo(B[0] - 60, B[1] + 130); g.lineTo(B[0] + 150, B[1] + 130); g.lineTo(B[0] + 330, B[1] + 700); g.lineTo(B[0] - 120, B[1] + 700); g.closePath(); g.fill(); g.lineWidth = 8; g.strokeStyle = ink; g.stroke();
+  g.fillStyle = sk; g.beginPath(); g.moveTo(B[0] - 150, B[1] - 20); g.quadraticCurveTo(B[0] - 170, B[1] + 120, B[0] - 50, B[1] + 150); g.lineTo(B[0] + 160, B[1] + 150); g.quadraticCurveTo(B[0] + 250, B[1] + 90, B[0] + 220, B[1] - 40); g.quadraticCurveTo(B[0] + 40, B[1] + 10, B[0] - 150, B[1] - 20); g.closePath(); g.fill(); g.stroke();
+  for (let i = 0; i < 3; i++) { const y = Rt[1] + i * 84; g.fillStyle = sk; g.beginPath(); g.ellipse(Rt[0] + 6, y, 34, 40, 0, 0, 7); g.fill(); g.lineWidth = 6; g.stroke(); g.fillStyle = shade(sk, 0.3); g.beginPath(); g.ellipse(Rt[0] - 8, y - 8, 12, 14, 0, 0, 7); g.fill(); }
+  const th0 = [B[0] - 110, B[1] + 40]; g.lineCap = 'round'; g.strokeStyle = ink; g.lineWidth = 92; g.beginPath(); g.moveTo(th0[0], th0[1]); g.quadraticCurveTo(T[0] - 120, (th0[1] + T[1]) / 2, T[0], T[1]); g.stroke();
+  g.strokeStyle = sk; g.lineWidth = 78; g.stroke(); g.fillStyle = shade(sk, 0.35); g.beginPath(); g.ellipse(T[0] + 4, T[1] - 6, 18, 22, 0, 0, 7); g.fill(); }
 
 // ---------- phoneBoard: the volume goes all the way up ----------
 export function phoneBoard(g, u, o = {}) { const H = HERO(), k = ss((u - (o.upAt0 ?? 0.3)) / ((o.upAt1 ?? 1.2) - (o.upAt0 ?? 0.3))), v = lerp(0.55, 1, k), mx = v > 0.97 ? 1 : 0, sh = mx * 5 * sin(u * 70);
@@ -91,11 +91,12 @@ export function phoneBoard(g, u, o = {}) { const H = HERO(), k = ss((u - (o.upAt
   g.restore();
   // the hand: fingers wrap the left edge, the thumb rides the knob (its tip on the knob, in board coords)
   const a = -0.08 + 0.02 * sin(u * 2), kxw = 560 + sh + cos(a) * kx - sin(a) * (by + bh / 2), kyw = 960 + 0.6 * sh + sin(a) * kx + cos(a) * (by + bh / 2);
-  grip(g, 330 + sh, 1380, 1.0, H.skin, H.top, [kxw, kyw + 6]);
+  const pB = [560 + sh + 0.08 * 450, 960 + 0.6 * sh + PH0 / 2 - 10], pR = [560 + sh + PW0 / 2 - 4, 960 + 0.6 * sh + 40];
+  grip(g, pB, pR, [kxw + 14, kyw + 34], H.skin, H.top);
   if (v > 0.75) notes(g, 560, 560, 2.2, u, 6, 1, 1);
   if (v > 0.75) notes(g, 520, 600, 2.0, u + 0.4, 5, -1, 3);
   vig(g, 0.35); grain(g, u); }
-const floorN = (x) => Math.floor(x);
+const floorN = (x) => Math.floor(x), PW0 = 470, PH0 = 900;
 
 // ---------- earBoard: inside his ear, the tiny hairs that catch sound ----------
 export function earBoard(g, u, o = {}) { const snap = o.mode === 'snap', sa = o.snapAt ?? 0.6, br = snap ? ss((u - sa) / 0.12) : 0, loud = snap ? 1 : 0.35;
@@ -140,11 +141,16 @@ export function wallBoard(g, u, o = {}) { const H = HERO(), hits = o.hits || [0.
   if (jolt > 0) { for (let i = 0; i < 3; i++) { g.strokeStyle = `rgba(255,255,255,${0.9 * jolt})`; g.lineWidth = 10; g.beginPath(); g.arc(C[0], C[1], 150 + i * 70 + 120 * (1 - jolt), 0, 7); g.stroke(); }
     for (let i = 0; i < 10; i++) { const a = i * 0.63, d = 180 + 220 * (1 - jolt); g.fillStyle = `rgba(240,240,255,${0.8 * jolt})`; g.beginPath(); g.arc(C[0] + cos(a) * d, C[1] + sin(a) * d, 10, 0, 7); g.fill(); } }
   g.fillStyle = 'rgba(20,20,60,0.25)'; g.beginPath(); g.ellipse(C[0] + 20, C[1] + 30, 170 * (0.6 + 0.4 * kN), 130 * (0.6 + 0.4 * kN), 0, 0, 7); g.fill();
-  // the fist + forearm from the lower right: pulled back (smaller, lower) between hits, flat on the wall on a hit
-  const s = lerp(1.25, 1.0, kN), fx = lerp(C[0] + 160, C[0], kN), fy = lerp(C[1] + 320, C[1], kN);
-  g.save(); g.translate(fx, fy); g.scale(s, s);
-  g.fillStyle = H.top; g.beginPath(); g.moveTo(40, 120); g.lineTo(420, 900); g.lineTo(640, 760); g.lineTo(150, 40); g.closePath(); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = H.skin; g.beginPath(); g.moveTo(-130, -110); g.quadraticCurveTo(-170, 40, -90, 120); g.quadraticCurveTo(40, 190, 150, 90); g.quadraticCurveTo(190, -20, 120, -110); g.quadraticCurveTo(0, -160, -130, -110); g.closePath(); g.fill(); g.stroke();
-  g.strokeStyle = shade(H.skin, -0.35); g.lineWidth = 8; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(-120 + i * 12, -60 + i * 52); g.quadraticCurveTo(-60 + i * 10, -40 + i * 52, -10 + i * 6, -70 + i * 52); g.stroke(); }
-  g.fillStyle = shade(H.skin, 0.25); g.beginPath(); g.ellipse(-30, -110, 60, 22, -0.2, 0, 7); g.fill(); g.restore();
+  // the fist + forearm from the lower right: pulled back (bigger, lower right) between hits, the knuckles flat on the wall on a hit
+  const s = lerp(1.3, 1.0, kN), fx = lerp(C[0] + 170, C[0], kN), fy = lerp(C[1] + 330, C[1], kN), sk = H.skin, dk = shade(sk, -0.3);
+  g.save(); g.translate(fx, fy); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = INK; g.lineWidth = 10;
+  g.fillStyle = H.top; g.beginPath(); g.moveTo(10, 120); g.lineTo(330, 900); g.lineTo(620, 780); g.lineTo(200, 40); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = sk; g.beginPath(); g.moveTo(60, 60); g.lineTo(300, 520); g.lineTo(480, 440); g.lineTo(210, -20); g.closePath(); g.fill(); g.stroke();
+  g.beginPath(); g.roundRect(-150, -130, 330, 260, 70); g.fill(); g.stroke();
+  for (let i = 0; i < 4; i++) { g.fillStyle = sk; g.beginPath(); g.ellipse(-110 + i * 76, -118, 44, 34, 0, 0, 7); g.fill(); g.stroke(); g.fillStyle = shade(sk, 0.3); g.beginPath(); g.ellipse(-120 + i * 76, -128, 16, 10, 0, 0, 7); g.fill(); }
+  g.strokeStyle = dk; g.lineWidth = 7; for (let i = 1; i < 4; i++) { g.beginPath(); g.moveTo(-148 + i * 76, -90); g.lineTo(-148 + i * 76, -30); g.stroke(); }
+  g.fillStyle = sk; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.roundRect(-150, -10, 250, 74, 37); g.fill(); g.stroke();
+  g.fillStyle = shade(sk, 0.3); g.beginPath(); g.ellipse(70, 26, 22, 14, 0, 0, 7); g.fill();
+  if (kN > 0.8) { g.fillStyle = 'rgba(255,255,255,0.8)'; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-150 + i * 76, -165); g.lineTo(-130 + i * 76, -200); g.lineTo(-110 + i * 76, -165); g.closePath(); g.fill(); } }
+  g.restore();
   vig(g, 0.3); grain(g, u); }
