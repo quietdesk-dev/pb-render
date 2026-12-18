@@ -63,7 +63,7 @@ export default function spec() {
   const c8 = w(5, 'and') - 0.1, c9 = w(6, 'A') - 0.05, c10 = w(6, 'swollen') - 0.05, c11 = w(7, 'He') - 0.05, c12 = w(7, 'every') - 0.05, c13 = w(8, 'The') - 0.05, c14 = w(8, 'cuts') - 0.05;
   const c15 = w(9, 'Now') - 0.4, tGag = w(9, 'toes') - 0.05;
   // ---------- V1 FRAME 0 (bath_s): on the closed toilet lid, foot up on his knee, he clips the big toenail; snips on 'cut' + 'short', a wince on 'short' ----------
-  const BS = 'bath_s', o1 = { snaps: [0.1, w(1, 'cut'), w(1, 'short')], winceAt: w(1, 'short') + 0.05 }, q1 = seated(BS, 'loHip', 'hero', 'clip268', o1, -1), p1 = q1.p, z1 = X.headZ(p1, 360), T1 = toe4(p1, 'clip268', o1, 0), hF1 = jW(p1, 'clip268', o1, 0);
+  const BS = 'bath_s', o1 = { snaps: [0.1, w(1, 'cut'), w(1, 'short')], winceAt: w(1, 'short') + 0.05 }, q1 = seated(BS, 'loHip', 'hero', 'clip268', o1, -1), p1 = q1.p, z1 = X.headZ(p1, 380), T1 = toe4(p1, 'clip268', o1, 0), hF1 = jW(p1, 'clip268', o1, 0);
   const T10 = T1(0), cx1 = (p1.hx + T10[0]) / 2, cy1 = (p1.hy + T10[1]) / 2 + 0.3 * p1.r;
   const clipAt = (p, act, o, t0, T) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'), P = ACTIONS[act](t - t0, o), tt = T(t), a = atan2(tt[1] - h[1], tt[0] - h[0]);
     B.nailTip(g, tt, p.r, p.f > 0 ? 0 : PI, 0, 0.2); B.clipper(g, h[0], h[1], p.r / 520, a + PI, 0.6 * (1 - (P._sq || 0))); };
@@ -76,9 +76,9 @@ export default function spec() {
   X.shot(CA, c1, c2, { label: '2 needed surgery: the bandaged toe (flash-forward)', cam: X.KC(c1, [[c1, p2.hx + 0.6 * p2.r, p2.hy + 3.2 * p2.r, z2 * 0.96], [c2, p2.hx + 0.6 * p2.r, p2.hy + 3.1 * p2.r, z2 * 1.05]]),
     people: [X.who('me', p2, [[c1, 'sit268', q2.o]])], fore: [(g, tl, v, t) => B.bandage(g, t2(t), 1.15 * p2.r, p2.f > 0 ? 0 : PI)] });
   // ---------- V3 "He clips them super short," (bath_s detail insert): foot + clipper big, snip snip ----------
-  const o3 = { snaps: [w(2, 'clips'), w(2, 'super'), w(2, 'short')], down: 0.6 }, T3 = toe4(p1, 'clip268', o3, c2), T30 = T3(c2 + 0.3), z3 = z1 * 2.0;
+  const o3 = { snaps: [w(2, 'clips'), w(2, 'super'), w(2, 'short')], down: 0.6 }, T3 = toe4(p1, 'clip268', o3, c2), T30 = T3(c2 + 0.3), z3 = X.headZ(p1, 470), cx3 = (p1.hx + T30[0]) / 2, cy3 = (p1.hy + T30[1]) / 2 + 0.2 * p1.r;
   X.whip(c2, { dx: -150 });
-  X.shot(BS, c2, c3, { label: '3 insert: snip, snip, super short', cam: X.KC(c2, [[c2, T30[0] - 0.4 * p1.r * p1.f, T30[1] - 0.3 * p1.r, z3 * 0.97], [c3, T30[0] - 0.4 * p1.r * p1.f, T30[1] - 0.3 * p1.r, z3 * 1.05]]),
+  X.shot(BS, c2, c3, { label: '3 insert: snip, snip, super short', cam: X.KC(c2, [[c2, cx3, cy3, z3 * 0.97], [c3, cx3, cy3, z3 * 1.04]]),
     people: [{ ...X.who('me', p1, [[c2, 'clip268', o3]]), yaw: 0.35 }], fore: [clipAt(p1, 'clip268', o3, c2, T3)] });
   // ---------- V4 [board] "rounding off the corners." (bath tiles: the clipper curves round both corners) ----------
   X.whip(c3, { zoom: 0.16 });
@@ -110,7 +110,7 @@ export default function spec() {
     people: [{ ...X.who('me', p9, [[c8, 'peel268', o9]]), yaw: 0.3 }], fore: [(g, tl, v, t) => { const T = T9(t), h = X.jointAt(p9, 'peel268', t - c8, o9, 'CF');
       B.nailTip(g, T, p9.r, p9.f > 0 ? 0 : PI, 0.6, 0.1); B.sockHalf(g, h, T, p9.r, t); B.germs(g, T[0], T[1] - 0.05 * p9.r, p9.r, t, cl((t - w(5, 'germs') + 0.1) / 0.6)); }] });
   // ---------- V10 "A week later, his toe is" (bed_door, morning, the other side of the room): foot up, he stares at the toe ----------
-  const BD = 'bed_door', o10 = {}, q10 = seated(BD, 'head', 'hero', 'stare268', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 380), T10b = toe4(p10, 'stare268', q10.o, c9), A10 = X.jointAt(p10, 'stare268', 0.3, q10.o, 'AF');
+  const BD = 'bed_door', o10 = {}, q10 = seated(BD, 'head', 'hero', 'stare268', o10, -1), p10 = q10.p, z10 = X.headZ(p10, 380), T10b = toe4(p10, 'stare268', q10.o, c9), A10 = X.jointAt(p10, 'stare268', 0.3, q10.o, 'AF');
   X.whip(c9, { dx: 150 });
   X.shot(BD, c9, c10, { label: '10 a week later (morning): he stares at his toe', cam: X.KC(c9, [[c9, (p10.hx + A10[0]) / 2, (p10.hy + A10[1]) / 2 + 0.3 * p10.r, z10 * 0.97], [c10, (p10.hx + A10[0]) / 2, (p10.hy + A10[1]) / 2 + 0.3 * p10.r, z10 * 1.05]]),
     people: [{ ...X.who('me', p10, [[c9, 'stare268', q10.o]]), yaw: 0.3 }], fore: [(g, tl, v, t) => { const T = T10b(t); B.nailTip(g, T, p10.r, p10.f > 0 ? 0 : PI, 1, 0.1); B.throbRings(g, T[0], T[1], p10.r, t, 1); }] });
@@ -147,13 +147,13 @@ export default function spec() {
     fore: [(g, tl, v, t) => { const h = X.jointAt(p16, 'scared268', t - c15, q16.o, 'CF'); B.clipper(g, h[0] + 0.05 * p16.r, h[1] - 0.05 * p16.r, p16.r / 560, -0.3 + 0.08 * sin(t * 37), 0.2); }] });
   // ---------- V17 THE GAG, HARD CUT (music stops) "his toes poke through all his socks." (living_v_day POV): his feet up on the coffee table, both big toes out of the socks, wiggling; a pile of holey socks; soccer on the TV ----------
   const LV = 'living_v_day', TT = pt(LV, 'tableTop'), TQ = quad(LV, 'tv'), S17 = 300, tPoke = w(9, 'poke'), tAll = w(9, 'all');
-  X.shot(LV, tGag, END, { label: '17 gag: his toes poke through all his socks', so: { tv: 1 }, cam: X.KC(tGag, [[tGag, 810, TT[1] - 520, 1.18], [tAll, 810, TT[1] - 480, 1.24], [END, 810, TT[1] - 470, 1.3]]),
-    fore: [(g, tl, v, t) => { B.sockPile(g, TT[0] + 430, TT[1] - 40, 300, t); B.povFeet(g, TT[0] - 40, TT[1] + 60, S17, t, ss((t - tPoke) / 0.2) * 0.8 + 0.2); }] });
+  X.shot(LV, tGag, END, { label: '17 gag: his toes poke through all his socks', so: { tv: 1 }, cam: X.KC(tGag, [[tGag, 790, TT[1] - 230, 1.18], [tAll, 790, TT[1] - 210, 1.24], [END, 790, TT[1] - 200, 1.3]]),
+    fore: [(g, tl, v, t) => { B.sockPile(g, TT[0] + 250, TT[1] - 30, 230, t); B.povFeet(g, TT[0] - 40, TT[1] + 60, S17, t, ss((t - tPoke) / 0.2) * 0.8 + 0.2); }] });
   X.key(tGag, END, 'feet', () => [TT[0] - 40 - 1.0 * S17, TT[1] - 0.9 * S17, TT[0] - 40 + 1.0 * S17, TT[1] + 0.3 * S17]);
   // ---------- plates: seats + the TV ----------
   for (const a of ANG) regPlate(a, a === LV ? (g, tl, v, so, t) => { if (so.tv) B.tvSoccer(g, TQ, t); } : () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
-  X.caps({ em: ['toenails', 'short', 'surgery', "here's", 'clips', 'corners', 'tight', 'cleats', 'push', 'skin', 'inside', 'digs', 'germs', 'week', 'swollen', 'throbbing', 'limps', 'stab', 'doctor', 'numbs', 'cuts', 'nail', 'scared', 'toes', 'socks'], yAt: () => 1480 });
+  X.caps({ em: ['toenails', 'short', 'surgery', "here's", 'clips', 'corners', 'tight', 'cleats', 'push', 'skin', 'inside', 'digs', 'germs', 'week', 'swollen', 'throbbing', 'limps', 'stab', 'doctor', 'numbs', 'cuts', 'nail', 'scared', 'toes', 'socks'], yAt: (t) => (t >= w(9, 'and') ? 330 : 1480) });
   X.sf(w(1, 'cut'), 'pop', -16); X.sf(c1 - 0.1, 'whoosh', -12); X.sf(w(2, 'clips'), 'pop', -16); X.sf(w(2, 'short'), 'pop', -16); X.sf(tPush, 'squish', -14); X.sf(c7 - 0.1, 'whoosh', -11);
   X.sf(w(6, 'throbbing'), 'thump', -14); X.sf(w(7, 'step'), 'thump', -12); X.sf(w(7, 'stab'), 'thump', -12); X.sf(c14 - 0.1, 'whoosh', -11); X.sf(tGag, 'lowhit', -10);
   return X.done({ music: { t0: 0, t1: tGag }, beds: [[0, c1, 'room']] });

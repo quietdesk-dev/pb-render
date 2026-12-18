@@ -124,7 +124,7 @@ export function sockHalf(g, H, T, r, u) { const dx = T[0] - H[0], dy = T[1] - H[
   g.strokeStyle = '#F4F4F4'; g.lineWidth = 0.24 * r; g.stroke(); g.strokeStyle = '#FFD21E'; g.lineWidth = 0.06 * r; g.beginPath(); g.moveTo(H[0] + 0.05 * r, H[1] + 0.04 * r); g.lineTo(H[0] - 0.05 * r, H[1] - 0.04 * r); g.stroke(); g.restore(); }
 // field insert: a black cleat in profile on the grass, kicking at the ball; squeeze = how hard the toe box presses (red glow inside)
 export function cleatInsert(g, x, y, L, sq, u) { g.save(); g.translate(x, y); g.lineJoin = 'round';
-  g.fillStyle = INK; g.fillRect(-0.95 * L, -1.9 * L, 0.5 * L, 1.55 * L); g.fillStyle = '#F4F4F4'; g.fillRect(-0.9 * L, -1.9 * L, 0.4 * L, 1.0 * L); g.fillStyle = '#FFD21E'; g.fillRect(-0.9 * L, -1.0 * L, 0.4 * L, 0.6 * L);   // sock + yellow sock top
+  g.fillStyle = INK; g.fillRect(-0.95 * L, -9 * L, 0.5 * L, 8.65 * L); g.fillStyle = SK; g.fillRect(-0.9 * L, -9 * L, 0.4 * L, 6.2 * L); g.fillStyle = '#F4F4F4'; g.fillRect(-0.9 * L, -2.8 * L, 0.4 * L, 1.9 * L); g.fillStyle = '#FFD21E'; g.fillRect(-0.9 * L, -1.0 * L, 0.4 * L, 0.6 * L);   // sock + yellow sock top
   const sh = () => { g.beginPath(); g.moveTo(-1.0 * L, -0.5 * L); g.bezierCurveTo(-0.6 * L, -0.62 * L, -0.1 * L, -0.42 * L - 0.04 * L * sq, 0.42 * L - 0.03 * L * sq, -0.24 * L); g.quadraticCurveTo(0.6 * L, -0.12 * L, 0.5 * L, 0); g.lineTo(-1.04 * L, 0); g.closePath(); };
   g.fillStyle = INK; sh(); g.lineWidth = 0.08 * L; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#1E1E26'; sh(); g.fill();
   g.strokeStyle = '#FFD21E'; g.lineWidth = 0.06 * L; g.beginPath(); g.moveTo(-0.8 * L, -0.28 * L); g.quadraticCurveTo(-0.2 * L, -0.4 * L, 0.3 * L, -0.12 * L); g.stroke();
