@@ -51,7 +51,7 @@ ACTIONS.dbl261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), k = ss((t 
   P.ex = k > 0.3 ? 'pain' : 'worried'; P.mouth = 0.15 + 0.25 * k; return P; };
 // present261: the friend standing beside the couch holds the salad bowl at his chest with both hands (hands at the bowl's sides), beaming, a small bounce
 ACTIONS.present261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}); P.lean += 0.02; const S = shoulderOf(P), b = 2 * sin(t * 6) * (1 - ss((t - 0.8) / 0.4));
-  reach(P, 'F', [S[0] + 18, S[1] + 60 + b], 1.3); reach(P, 'B', [S[0] + 10, S[1] + 62 + b], 1.3); P.hF = P.hB = 'grip'; P.ex = 'happy'; P.mouth = 0.3; return P; };
+  reach(P, 'F', [S[0] + 54, S[1] + 40 + b], 0.5); reach(P, 'B', [S[0] + 20, S[1] + 44 + b], 0.3); P.hF = P.hB = 'grip'; P.ex = 'happy'; P.mouth = 0.3; return P; };
 // stare261: on the couch, a dead stare at the salad, a slow blink + a twitch
 ACTIONS.stare261 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 56], 0.3); reach(P, 'B', [S[0] + 16, S[1] + 60], 0.3);
   P.head = 0.02 * sin(t * 13) * ss((t - 0.9) / 0.1); P.ex = t > 0.35 ? 'shocked' : 'neutral'; P.mouth = t > 0.35 ? 0.12 : 0.05; return P; };
@@ -155,14 +155,14 @@ export default function spec() {
   const LB = 'living_b_day', mf = X.place(LB, [0.32, 0.83, -1.12], 'pal', 'present261', {}, 0.25, -1), q17 = seated(LB, 'couchHip', 'hero', 'stare261', {}, 1), p17 = q17.p, hipB = X.jointAt(mf, 'present261', 0, {}, 'H')[1] + 0.3 * mf.r;
   const L17 = min(mf.hx - 1.6 * mf.r, p17.hx - 1.6 * p17.r), R17 = max(mf.hx + 1.6 * mf.r, p17.hx + 1.6 * p17.r), z17 = min(X.headZ(mf, 360), 1000 / (R17 - L17)), cx17 = (L17 + R17) / 2, cy17 = (mf.hy + p17.hy) / 2 + 0.9 * mf.r;
   const SK17 = typeof CAST.pal.skin === 'string' ? CAST.pal.skin : '#8D5A3B';
-  const bowl17 = (t) => { const a = X.jointAt(mf, 'present261', t - c16, {}, 'CF'), b = X.jointAt(mf, 'present261', t - c16, {}, 'CB'), s = max(abs(a[0] - b[0]) / 280, 0.9 * mf.r / 300), x = (a[0] + b[0]) / 2, hy = (a[1] + b[1]) / 2;
-    return { a, b, s, x, y: hy + 80 * s, rim: hy - 16 * s }; };
+  const bowl17 = (t) => { const a = X.jointAt(mf, 'present261', t - c16, {}, 'CF'), b = X.jointAt(mf, 'present261', t - c16, {}, 'CB'), s = max(abs(a[0] - b[0]) / 260, 1.1 * mf.r / 300), x = (a[0] + b[0]) / 2, hy = (a[1] + b[1]) / 2;
+    return { a, b, s, x, y: hy + 30 * s, rim: hy - 66 * s }; };
   X.shot(LB, c16, END, { label: '17 gag: he drops off a get-well salad', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.98], [END, cx17, cy17 - 6, z17 * 1.05]]),
     people: [X.who('pal', mf, [[c16, 'present261', {}]], { clipBelow: hipB }), { ...X.who('me', p17, [[c16, 'stare261', q17.o]], { clipBelow: pt(LB, 'tableTop')[1] - 12 }), front: true, yaw: mf.hx > p17.hx ? 0.7 : -0.7 }], fore: [layer(LB, 'couch')] });
   X.key(c16, END, 'bowl', (t) => { const k = bowl17(t ?? c16); return [k.x - 152 * k.s, k.y - 255 * k.s, k.x + 152 * k.s, k.y + 6 * k.s]; });
   X.tops(c16, END, [(g, a, b, t) => { const k = bowl17(t); B.saladBowl(g, k.x, k.y, k.s, t, { bow: 1, plastic: 1 });
-    for (const h of [k.a, k.b]) { const r = mf.r; g.save(); g.translate(h[0], k.rim + 0.04 * r); g.fillStyle = SK17; g.lineWidth = 0.035 * r; g.strokeStyle = INK;   // fingers curled over the rim at each hand
-      g.beginPath(); g.ellipse(0, 0, 0.17 * r, 0.12 * r, 0, 0, 7); g.fill(); g.stroke(); g.lineWidth = 0.025 * r; for (const d of [-0.06, 0.06]) { g.beginPath(); g.moveTo(d * r, -0.02 * r); g.lineTo(d * r, 0.1 * r); g.stroke(); } g.restore(); } }]);
+    for (const h of [k.a, k.b]) { const r = mf.r; g.save(); g.translate(h[0] + (h === k.a ? 1 : -1) * Math.sign(k.b[0] - k.a[0]) * 0.06 * r, h[1] - 0.02 * r); g.fillStyle = SK17; g.lineWidth = 0.035 * r; g.strokeStyle = INK;   // fingers curled over the rim at each hand
+      g.beginPath(); g.ellipse(0, 0, 0.13 * r, 0.15 * r, 0, 0, 7); g.fill(); g.stroke(); g.lineWidth = 0.025 * r; for (const d of [-0.06, 0.06]) { g.beginPath(); g.moveTo(d * r, -0.02 * r); g.lineTo(d * r, 0.1 * r); g.stroke(); } g.restore(); } }]);
   // ---------- plates: the diner neon over the contest banner + the germ clock for the fork; seats ----------
   regPlate(DN, (g, tl, v, so, t) => { B.G.t = t; B.G.germs = t > c4 - 0.1 && t < c5 + 0.1 ? 1 : 0; B.neonCover(g, pt(DN, 'banner'), t); (SE[DN] || []).forEach((f) => f()); });
   for (const a of ANG) if (a !== DN) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
