@@ -44,7 +44,7 @@ export function chestBoard(g, u, o = {}) {
     else stroke2(g, curve(P0, C, P1, 0, 1), 44, hurt ? lerp(0, 1, bend / 70) > 0.5 ? '#FFD8C8' : '#F6ECD4' : '#F6ECD4');
     if (hurt && u < pa) { const m = qb(P0, C, P1, 0.53); glow(g, m[0], m[1], 140, 'rgba(255,90,60,0.8)', 0.25 + 0.5 * bend / 70); } }
   g.restore();
-  if (u > pa) { const m = [cx + 420, 430 + 3 * 175 + 70]; burst(g, m[0] - 60, m[1] - 250, 150 * (0.7 + 0.3 * pk), fl > 0 ? 1 : 0.85, '#FFE14A');
+  if (u > pa) { const m = [cx + 300, 430 + 3 * 175 + 70]; burst(g, m[0] - 60, m[1] - 250, 150 * (0.7 + 0.3 * pk), fl > 0 ? 1 : 0.85, '#FFE14A');
     g.save(); g.translate(m[0] - 60, m[1] - 250); g.rotate(-0.12); g.scale(0.6 + 0.4 * pk, 0.6 + 0.4 * pk); fitText(g, 'POP', 0, 4, 190, 90, { col: '#120e18' }); g.restore(); }
   // cough shock lines coming down the throat at the top
   if (ck > 0.05) { g.save(); g.globalAlpha = ck; g.strokeStyle = '#FFFFFF'; g.lineWidth = 12; g.lineCap = 'round'; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(cx, 160, 90 + i * 70 + 60 * ck, PI * 0.2, PI * 0.8); g.stroke(); } g.restore(); }
@@ -152,7 +152,7 @@ export function memeBoard(g, u, o = {}) {
     g.restore(); }
   g.restore();
   // his hand holds it: the thumb over the left edge, the fingers round the right edge, the palm below
-  g.fillStyle = INK; g.beginPath(); g.ellipse(70, H / 2 + 40, 300, 170, -0.2, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(70, H / 2 + 40, 286, 156, -0.2, 0, 7); g.fill();
+  g.fillStyle = INK; g.beginPath(); g.ellipse(90, H / 2 + 120, 300, 150, -0.15, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(90, H / 2 + 120, 286, 136, -0.15, 0, 7); g.fill();
   for (let i = 0; i < 3; i++) { const fy = H / 2 - 260 + i * 110; g.fillStyle = INK; g.beginPath(); g.roundRect(W / 2 - 40, fy - 6, 110, 92, 44); g.fill(); g.fillStyle = skin; g.beginPath(); g.roundRect(W / 2 - 32, fy + 2, 94, 76, 38); g.fill(); }
   g.save(); g.translate(-W / 2 + 10, H / 2 - 120); g.rotate(-0.5); g.fillStyle = INK; g.beginPath(); g.roundRect(-50, -170, 108, 230, 54); g.fill(); g.fillStyle = skin; g.beginPath(); g.roundRect(-42, -162, 92, 214, 46); g.fill(); g.restore();
   g.fillStyle = '#2F7FD8'; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(-160, 1000); g.lineTo(-40, H / 2 + 150); g.lineTo(330, H / 2 + 120); g.lineTo(420, 1000); g.closePath(); g.fill(); g.stroke();
@@ -167,9 +167,10 @@ export function tissueBox(g, x, y, s, t) {   // a tissue box resting on a surfac
   g.fillStyle = '#F2C230'; for (let i = 0; i < 3; i++) { g.beginPath(); g.arc(-40 + i * 40, -40, 12, 0, 7); g.fill(); } const w = 6 * sin(t * 3);
   g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(-26, -78); g.quadraticCurveTo(-20 + w, -140, 4 + w, -150); g.quadraticCurveTo(24 + w, -120, 28, -78); g.closePath(); g.fill(); g.stroke(); g.restore();
 }
-export function tissues(g, x, y, s, n = 4) {   // crumpled tissues resting on a surface at (x, y = the surface), spread to the right
-  for (let i = 0; i < n; i++) { const cx = x + i * 70 * s + 20 * s * rnd(i), r = (24 + 10 * rnd(i + 4)) * s; g.fillStyle = INK; g.beginPath(); g.arc(cx, y - r * 0.8, r + 4 * s, 0, 7); g.fill(); g.fillStyle = '#FAFAFF'; g.beginPath(); g.arc(cx, y - r * 0.8, r, 0, 7); g.fill();
-    g.strokeStyle = 'rgba(120,130,160,0.7)'; g.lineWidth = 3 * s; g.beginPath(); g.moveTo(cx - r * 0.5, y - r); g.lineTo(cx + r * 0.1, y - r * 0.6); g.lineTo(cx + r * 0.4, y - r * 1.2); g.stroke(); }
+export function tissues(g, x, y, s, n = 4) {   // crumpled tissues resting on a surface at (x, y = the surface), spread to the right (soft white lumps, no face-like marks)
+  for (let i = 0; i < n; i++) { const cx = x + i * 74 * s + 20 * s * rnd(i), r = (26 + 10 * rnd(i + 4)) * s, L = [[0, 0, 1], [-0.55, 0.15, 0.7], [0.55, 0.2, 0.68], [0.15, -0.45, 0.62]];
+    g.fillStyle = INK; for (const [dx, dy, k] of L) { g.beginPath(); g.arc(cx + dx * r, y - r * 0.85 + dy * r, k * r + 4 * s, 0, 7); g.fill(); }
+    for (const [dx, dy, k] of L) { g.fillStyle = dy < 0 ? '#FFFFFF' : '#EEF0F8'; g.beginPath(); g.arc(cx + dx * r, y - r * 0.85 + dy * r, k * r, 0, 7); g.fill(); } }
 }
 export function buzz(g, x, y, s, t) {   // phone vibration arcs either side of a point
   const a = fr(t * 2.2) < 0.4 ? 1 : 0; if (!a) return; g.save(); g.strokeStyle = '#FFFFFF'; g.lineCap = 'round'; for (const d of [-1, 1]) for (let i = 0; i < 2; i++) { g.lineWidth = 7 * s; g.beginPath(); g.arc(x, y, (60 + i * 26) * s, d < 0 ? PI * 0.85 : -PI * 0.15, d < 0 ? PI * 1.15 : PI * 0.15); g.stroke(); } g.restore();

@@ -18,7 +18,7 @@ const pulse = (t, cs, d = 0.42) => { let k = 0; for (const c of cs) { const q = 
 const ribT = (P) => { const S = shoulderOf(P), l = P.lean; return [P.rx + 0.62 * (S[0] - P.rx) + 15 * cos(l), P.ry + 0.62 * (S[1] - P.ry) + 15 * sin(l)]; };
 // cough237 {c: [spasm times], big, handAt, seated, dangle, ex}: each spasm throws him forward, the head drops, the mouth opens; the near hand on his side
 ACTIONS.cough237 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), k = pulse(t, o.c || []), bg = o.big != null ? pulse(t, [o.big], 0.6) : 0, K = max(k, bg);
-  P.lean += 0.3 * k + 0.45 * bg + 0.03 * sin(t * 5); P.head += 0.22 * K; P.ry += 5 * K; P.rx += 3 * bg * sin(t * 30); P.mouth = 0.2 + 0.75 * K; P.ex = K > 0.2 ? 'pain' : (o.ex || 'tired');
+  P.lean += 0.3 * k + 0.45 * bg + 0.03 * sin(t * 5); P.head += 0.22 * K + 0.05 * bg * sin(t * 30); P.mouth = 0.2 + 0.75 * K; P.ex = K > 0.2 ? 'pain' : (o.ex || 'tired');
   const S = shoulderOf(P), R = ribT(P), h = o.handAt == null ? 1 : ss((t - o.handAt) / 0.3); reach(P, 'F', [lerp(S[0] + 24, R[0], h), lerp(S[1] + 62, R[1], h)], 1.1); P.hF = 'palm';
   reach(P, 'B', [S[0] + 16, S[1] + 64], 0.2); return P; };
 // achoo237 {at}: at the table, ah-ah (head back) then CHOO forward; both hands rest on the table
@@ -27,7 +27,7 @@ ACTIONS.achoo237 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
   const S = shoulderOf(P); reach(P, 'F', [S[0] + 44, S[1] + 52 - 6 * hit], 0.3); reach(P, 'B', [S[0] + 30, S[1] + 56], 0.3); return P; };
 // breath237 {at}: standing, a deep breath in (chest up) ... then the wince: hunch, the hand flies to his side, a tremble
 ACTIONS.breath237 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), at = o.at ?? 0.3, b = ss((t - at) / 0.45) * (1 - ss((t - at - 0.5) / 0.15)), wv = ss((t - at - 0.5) / 0.15), tr = wv * sin(t * 26);
-  P.lean += -0.07 * b + 0.3 * wv + 0.02 * tr; P.head += -0.14 * b + 0.18 * wv; P.ry += -4 * b + 4 * wv; P.mouth = 0.35 * b + 0.3 * wv; P.ex = wv > 0.3 ? 'pain' : b > 0.3 ? 'focus' : 'worried';
+  P.lean += -0.07 * b + 0.3 * wv + 0.02 * tr; P.head += -0.14 * b + 0.18 * wv; P.mouth = 0.35 * b + 0.3 * wv; P.ex = wv > 0.3 ? 'pain' : b > 0.3 ? 'focus' : 'worried';
   const S = shoulderOf(P), R = ribT(P), h = max(wv, 0.25); reach(P, 'F', [lerp(S[0] + 20, R[0], h), lerp(S[1] + 64, R[1], h)], 1.1); P.hF = 'palm'; reach(P, 'B', [S[0] + 14, S[1] + 64], 0.2); return P; };
 // roll237 {at}: lying, he tries to roll over (the head + body turn) ... and freezes in pain (a shake), back down
 ACTIONS.roll237 = (t, o = {}) => { const at = o.at ?? 0.3, P = ACTIONS.bedHead(t, { ex: 'tired', shake: [[at + 0.3, at + 1.5, 1]], shakeEx: 'pain' }), k = ss((t - at) / 0.3) * (1 - 0.6 * ss((t - at - 0.35) / 0.4));
@@ -47,9 +47,9 @@ ACTIONS.stare237 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
   const S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 56], 0.3); reach(P, 'B', [S[0] + 22, S[1] + 58], 0.3); return P; };
 // laugh237 {at}: on the couch, the phone in his near hand at chest height; he cracks up (shoulders shake) ... OW (hunch, wince) ... laughs again
 ACTIONS.laugh237 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), L = ss((t - (o.at ?? 0.25)) / 0.2), ow = fr(t / 0.75) > 0.55 ? 1 : 0;
-  P.ry -= 4 * L * abs(sin(t * 15)); P.lean += 0.05 * L * sin(t * 15) + 0.14 * L * ow; P.head += -0.1 * L * (1 - ow) + 0.12 * ow * L + 0.2 * (1 - L);
+  P.lean += 0.07 * L * sin(t * 15) + 0.14 * L * ow; P.head += -0.1 * L * (1 - ow) + 0.12 * ow * L + 0.2 * (1 - L);
   P.mouth = L * (ow ? 0.35 : 0.75); P.ex = L < 0.5 ? 'focus' : ow ? 'pain' : 'grin';
-  const S = shoulderOf(P); holdAt(P, 'F', 'phone', [S[0] + 34, S[1] + 36], 0.75); P.grips.push({ side: 'F', name: 'phone' }); reach(P, 'B', [S[0] + 20, S[1] + 62], 0.2); return P; };
+  const S = shoulderOf(P); holdAt(P, 'F', 'phone', [S[0] + 36, S[1] + 18], 0.75); P.grips.push({ side: 'F', name: 'phone' }); reach(P, 'B', [S[0] + 20, S[1] + 62], 0.2); return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -92,9 +92,9 @@ export default function spec() {
     people: [X.who('me', p6, [[c5, 'cough237', o6]], { clipBelow: clip6 })], fore: [layer(CA, 'mid'), puffAt(p6, 'cough237', o6, c5, C6)] });
   // ---------- V7 "that everyone turns.": a classmate (girlA, class_b desk headL) jerks back and turns to stare at him (he is off to her right) ----------
   const CB = 'class_b', mL = ppm(CB, 'headL'), dkL = pt(CB, 'headL')[1] + (pt(CB, 'deskTop')[1] - pt(CB, 'head')[1]) * mL / ppm(CB, 'head'), o7 = { at: 0.2 };
-  const p7 = X.place(CB, [pt(CB, 'headL')[0], dkL - 0.4 * mL, mL], 'mate', 'stare237', o7, 0.25, 1), z7 = X.headZ(p7, 400); (SE[CB] = SE[CB] || []).push(carSeat(X, { p: p7, act: 'stare237', o: o7 }));
+  const p7 = X.place(CB, [pt(CB, 'headL')[0], dkL - 0.4 * mL, mL], 'mate', 'stare237', o7, 0.25, 1), z7 = X.headZ(p7, 330); (SE[CB] = SE[CB] || []).push(carSeat(X, { p: p7, act: 'stare237', o: o7 }));
   X.whip(c6, { dx: -150 });
-  X.shot(CB, c6, c7, { label: '7 everyone turns (a classmate stares)', cam: X.KC(c6, [[c6, p7.hx + 0.2 * p7.r, p7.hy + 140 / z7, z7 * 0.97], [c7, p7.hx + 0.25 * p7.r, p7.hy + 140 / (z7 * 1.05), z7 * 1.05]]),
+  X.shot(CB, c6, c7, { label: '7 everyone turns (a classmate stares)', cam: X.KC(c6, [[c6, p7.hx + 1.2 * p7.r, p7.hy + 140 / z7, z7 * 0.97], [c7, p7.hx + 1.25 * p7.r, p7.hy + 140 / (z7 * 1.05), z7 * 1.05]]),
     people: [{ ...X.who('mate', p7, [[c6, 'stare237', o7]], { clipBelow: dkL + 30 * mL / ppm(CB, 'head') }), yawAt: (tl) => lerp(-0.9, 0.9, ss((tl - 0.15) / 0.35)) }], fore: [layer(CB, 'mid')] });
   // ---------- V8 "Then one giant cough,": at the bathroom sink (bath_m), the giant cough throws him forward ----------
   const BM = 'bath_m', o8 = { c: [0.05], big: w(4, 'cough') - c7 - 0.1, handAt: w(4, 'cough') - c7 + 0.15 }, p8 = standOn(X, BM, 'mir', 'hero', 'cough237', o8, 1), z8 = X.headZ(p8, 440);
