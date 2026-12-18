@@ -14,7 +14,7 @@ const R = 31;
 CAST.hero = { ...REAL_CAST.guyA, kind: 'tee', top: '#8A4CF0', pants: '#2A2E5A' };   // never change skin for a gag
 CAST.bro = { ...REAL_CAST.kidA, skin: REAL_CAST.guyA.skin, hair: 'curly', hairCol: REAL_CAST.guyA.hairCol, brow: REAL_CAST.guyA.hairCol, eye: REAL_CAST.guyA.eye, freckles: 0, kind: 'tee', top: '#FFB23A', pants: '#2A3E6A' };   // same skin + hair as the hero
 CAST.doc = { ...REAL_CAST.girlD, kind: 'coat', top: '#F4F4F4', inner: '#2E9E6A', pants: '#30343C', shoe: '#2A2A2E', sole: '#4A4A50' };   // female doctor, clearly not the hero's look
-CAST.st1 = { ...REAL_CAST.girlB }; CAST.st2 = { ...REAL_CAST.guyB };
+CAST.st1 = { ...REAL_CAST.girlB, top: '#2FBF9F' };   // not the hero's violet CAST.st2 = { ...REAL_CAST.guyB };
 // ---- acts (arms from the shoulder; nothing crosses the eyes) ----
 const beat = (t) => max(0, sin(t * 2 * PI * 1.9));
 // jam238 {seated, dangle, walk, rate, low}: phone held at the chest in the front hand, the back thumb on it, the head bobs to the beat, a grin
@@ -100,10 +100,10 @@ export default function spec() {
   X.tops(c4, c5, [buds(p5, HD(p5, 'jam238', o5, c4 - 1), 0.15, 1.6)]);
   // ---------- V6 "can hear every word.": two strangers behind the parked car turn and stare, one covers her ear, notes drift in (street_a) ----------
   const SA = 'street_a', o6a = { at: 0.15, cover: 1 }, o6b = { at: 0.3 }, pA = standOn(X, SA, 'hood', 'st1', 'stare238', o6a, -1), pB = slide(standOn(X, SA, 'hood', 'st2', 'stare238', o6b, -1), 2.3 * pA.r);
-  const z6 = min(X.headZ(pA, 360), 1080 / (abs(pB.hx - pA.hx) + 3.8 * pA.r)), cx6 = (pA.hx + pB.hx) / 2, cy6 = (pA.hy + pB.hy) / 2 + (960 - 800) / z6;
+  const z6 = min(X.headZ(pA, 330), 1080 / (abs(pB.hx - pA.hx) + 5.2 * pA.r)), cx6 = (pA.hx + pB.hx) / 2, cy6 = (pA.hy + pB.hy) / 2 + (960 - 800) / z6;
   X.whip(c5, { dx: -150 });
   X.shot(SA, c5, c6, { label: '6 strangers hear every word (they stare)', cam: X.KC(c5, [[c5, cx6, cy6, z6 * 0.97], [c6, cx6, cy6, z6 * 1.04]]),
-    people: [{ ...X.who('s1', pA, [[c5, 'stare238', o6a]]), yaw: 0.45 }, { ...X.who('s2', pB, [[c5, 'stare238', o6b]]), yaw: 0.45 }], fore: [layer(SA, 'car'), (g, tl, v, t) => BX.notes(g, cx6 - 540 / z6 + 20, pA.hy + 0.8 * pA.r, pA.r / 55, t, 5, 1, 1)] });
+    people: [{ ...X.who('s1', pA, [[c5, 'stare238', o6a]]), yaw: 0.45 }, { ...X.who('s2', pB, [[c5, 'stare238', o6b]]), yaw: 0.45 }], fore: [layer(SA, 'car'), (g, tl, v, t) => BX.notes(g, cx6 - 540 / z6 + 20, pA.hy - 1.5 * pA.r, pA.r / 60, t, 4, 1, 1)] });
   // ---------- V7 "He keeps going through his homework,": the kitchen table at night (kitchen_b_night), writing, earbuds in, bobbing ----------
   const KN = 'kitchen_b_night', q7 = seated(KN, 'seatHip', 'hero', 'write238', {}), p7 = q7.p, z7 = X.headZ(p7, 410), pap = pt(KN, 'plate');
   const pen7 = (g, tl, v, t) => { const h = X.jointAt(p7, 'write238', t - c6, q7.o, 'CF'); BX.pencil(g, h[0], h[1] + 0.1 * p7.r, p7.r / 30, 0.5 * p7.f); };
@@ -158,7 +158,7 @@ export default function spec() {
   const KS = 'bed_kid_s', q16 = sit(KS, { p: X.place(KS, 'seat', 'bro', 'bang238', { seated: 1 }, 0.25, 1, { by: 'hip' }), act: 'bang238', o: { seated: 1 } }), p16 = q16.p, z16 = X.headZ(p16, 380), seatY = pt(KS, 'seat')[1];
   const spk = [p16.hx - 1.85 * p16.r, seatY - 0.2 * p16.r], sS = p16.r / 42;
   X.shot(KS, tGag, c16, { label: '16 gag: his little brother blasts music (speaker)', cam: X.KC(tGag, [[tGag, p16.hx - 0.85 * p16.r, p16.hy + 1.6 * p16.r, z16 * 0.97], [c16, p16.hx - 0.85 * p16.r, p16.hy + 1.55 * p16.r, z16 * 1.04]]),
-    people: [X.who('kid', p16, [[tGag, 'bang238', q16.o]])], fore: [(g, tl, v, t) => { BX.speaker(g, spk[0], spk[1], sS, t); BX.notes(g, spk[0], spk[1] - 100 * sS, sS * 1.4, t, 5, 1, 0); BX.notes(g, spk[0], spk[1] - 80 * sS, sS * 1.2, t + 0.5, 4, -1, 2); }] });
+    people: [X.who('kid', p16, [[tGag, 'bang238', q16.o]])], fore: [(g, tl, v, t) => { BX.speaker(g, spk[0], spk[1], sS, t); BX.notes(g, spk[0] - 20 * sS, spk[1] - 100 * sS, sS * 1.3, t, 5, -1, 0); }] });
   X.key(tGag, c16, 'speaker', () => [spk[0] - 40 * sS, spk[1] - 100 * sS, spk[0] + 40 * sS, spk[1] + 8 * sS]);
   // ---------- V17 "next door, and he's the one": his own bed (bed_teen_s), the wall behind him shakes with notes, he glares back at it ----------
   const TS = 'bed_teen_s', q17 = sit(TS, { p: X.place(TS, 'seat', 'hero', 'glare238', { seated: 1 }, 0.25, 1, { by: 'hip' }), act: 'glare238', o: { seated: 1 } }), p17 = q17.p, z17 = X.headZ(p17, 400);

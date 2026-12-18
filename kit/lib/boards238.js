@@ -137,12 +137,12 @@ export function wallBoard(g, u, o = {}) { const H = HERO(), hits = o.hits || [0.
   notes(g, -10, 1250, 2.4, u, 6, 1, 2); notes(g, -10, 900, 2.0, u + 0.3, 4, 1, 5);
   for (let i = 0; i < 3; i++) { const k = fr(u * 2.1 + i / 3); g.strokeStyle = `rgba(255,255,255,${0.5 * (1 - k)})`; g.lineWidth = 8; g.beginPath(); g.arc(-60, 1100, 120 + 300 * k, -0.9, 0.9); g.stroke(); }
   // the contact point on the wall: rings + dust + a dent shadow on every hit
-  const C = [700, 1080];
+  const C = [620, 1060];
   if (jolt > 0) { for (let i = 0; i < 3; i++) { g.strokeStyle = `rgba(255,255,255,${0.9 * jolt})`; g.lineWidth = 10; g.beginPath(); g.arc(C[0], C[1], 150 + i * 70 + 120 * (1 - jolt), 0, 7); g.stroke(); }
     for (let i = 0; i < 10; i++) { const a = i * 0.63, d = 180 + 220 * (1 - jolt); g.fillStyle = `rgba(240,240,255,${0.8 * jolt})`; g.beginPath(); g.arc(C[0] + cos(a) * d, C[1] + sin(a) * d, 10, 0, 7); g.fill(); } }
   g.fillStyle = 'rgba(20,20,60,0.25)'; g.beginPath(); g.ellipse(C[0] + 20, C[1] + 30, 170 * (0.6 + 0.4 * kN), 130 * (0.6 + 0.4 * kN), 0, 0, 7); g.fill();
   // the fist + forearm from the lower right: pulled back (bigger, lower right) between hits, the knuckles flat on the wall on a hit
-  const s = lerp(1.3, 1.0, kN), fx = lerp(C[0] + 170, C[0], kN), fy = lerp(C[1] + 330, C[1], kN), sk = H.skin, dk = shade(sk, -0.3);
+  const s = lerp(1.12, 1.0, kN), fx = lerp(C[0] + 80, C[0], kN), fy = lerp(C[1] + 170, C[1], kN), sk = H.skin, dk = shade(sk, -0.3);
   g.save(); g.translate(fx, fy); g.scale(s, s); g.lineJoin = 'round'; g.strokeStyle = INK; g.lineWidth = 10;
   g.fillStyle = H.top; g.beginPath(); g.moveTo(10, 120); g.lineTo(330, 900); g.lineTo(620, 780); g.lineTo(200, 40); g.closePath(); g.fill(); g.stroke();
   g.fillStyle = sk; g.beginPath(); g.moveTo(60, 60); g.lineTo(300, 520); g.lineTo(480, 440); g.lineTo(210, -20); g.closePath(); g.fill(); g.stroke();
