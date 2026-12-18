@@ -89,7 +89,7 @@ export default function spec() {
   const CB = 'class_b', m1 = ppm(CB, 'head'), H1 = [pt(CB, 'head')[0], 2240 - 0.4 * m1, m1], p1a = X.place(CB, H1, 'hero', 'calmWatch', { seated: 1 }, 0.25, 1);
   const o1 = { slip: w(1, 'back') - 0.05, ty: rigY(p1a, 2240 - 0.1 * p1a.r) }, p1 = X.place(CB, H1, 'hero', 'tip272', o1, 0.25, 1), z1 = X.headZ(p1, 400); sit(CB, { p: p1, act: 'tip272', o: o1 });
   const h1e = X.jointAt(p1, 'tip272', c1, o1, 'Hd');
-  X.shot(CB, 0, c1, { label: '1 he tipped his chair back (frame 0, it slips)', cam: X.KC(0, [[0, p1.hx - 0.2 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97], [o1.slip, p1.hx - 0.3 * p1.r, p1.hy + 1.3 * p1.r, z1 * 1.0], [c1, (p1.hx + h1e[0]) / 2 - 0.2 * p1.r, (p1.hy + h1e[1]) / 2 + 1.3 * p1.r, z1 * 0.98]]),
+  X.shot(CB, 0, c1, { label: '1 he tipped his chair back (frame 0, it slips)', cam: X.KC(0, [[0, p1.hx - 0.2 * p1.r + 120 / z1, p1.hy + 1.3 * p1.r, z1 * 0.92], [o1.slip, p1.hx - 0.3 * p1.r + 120 / z1, p1.hy + 1.3 * p1.r, z1 * 0.94], [c1, (p1.hx + h1e[0]) / 2 - 0.2 * p1.r + 120 / z1, (p1.hy + h1e[1]) / 2 + 1.3 * p1.r, z1 * 0.92]]),
     people: [{ ...X.who('me', p1, [[0, 'tip272', o1]]), yaw: 0.8 }], fore: [layer(CB, 'mid')] });
   // ---------- V2 "and hurt his brain." (clinic_c flash-forward, standing): the ice pack on the back of his head, dizzy stars ----------
   const CC = 'clinic_c', p2 = X.place(CC, [900, 1330, ppm(CC, 'docHead')], 'hero', 'ice272', {}, 0.25, 1), z2 = X.headZ(p2, 420);
