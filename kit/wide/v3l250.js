@@ -40,9 +40,9 @@ ACTIONS.hips250 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
   reach(P, 'F', [S[0] + 26, S[1] + 64], 0.9); P.hF = 'fist'; reach(P, 'B', [S[0] - 12, S[1] + 64], 0.9); P.hB = 'fist';
   P.lean += 0.05 + 0.04 * pu; P.head -= 0.05; P.ex = 'determined'; P.mouth = 0.6 + 0.25 * pu; P.mouthO = 1; return P; };
 // doc250 {tgt}: the doctor on the stool, the front hand brings the otoscope to the patient's ear (tgt = rig coords), leaning in to peer; the back hand on his knee
-ACTIONS.doc250 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1 }), S = shoulderOf(P), k = ss((t - 0.1) / 0.35);
+ACTIONS.doc250 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1 }), k = ss((t - 0.1) / 0.35); P.lean += 0.08 * k + 0.015 * sin(t * 2); P.head -= 0.06 * k; const S = shoulderOf(P);
   reach(P, 'F', o.tgt ? [lerp(S[0] + 30, o.tgt[0], k), lerp(S[1] + 40, o.tgt[1], k)] : [S[0] + 30, S[1] + 40], 1.0); P.hF = 'fist';
-  reach(P, 'B', [S[0] + 18, S[1] + 62], 0.3); P.lean += 0.08 * k + 0.015 * sin(t * 2); P.head += 0.08 * k; P.ex = 'focus'; P.mouth = 0.1; return P; };
+  reach(P, 'B', [S[0] + 18, S[1] + 62], 0.3); P.ex = 'focus'; P.mouth = 0.1; return P; };
 // mate250: the classmate at her desk, talking to him with a hand gesture (her words come out as bubbles), laughing
 ACTIONS.mate250 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P);
   reach(P, 'F', [S[0] + 38 + 6 * sin(t * 5), S[1] + 34 + 4 * sin(t * 7)], 0.9); P.hF = 'open'; reach(P, 'B', [S[0] + 18, S[1] + 60], 0.3);
@@ -54,10 +54,11 @@ export default function spec() {
   const camOn = (p, t0, t1, z, dx = 0, dy = 1.2, k0 = 0.97, k1 = 1.04) => X.KC(t0, [[t0, p.hx + dx * p.r, p.hy + dy * p.r, z * k0], [t1, p.hx + dx * p.r, p.hy + dy * p.r, z * k1]]);
   // his back ear (plate px): behind + a bit below the head centre (the outer ring), so nothing reaches the eye zone
   // the real look draws the BACK arm mirrored across the head (gate 1 stills): the drawn back hand = CB mirrored about the head joint 'Hd'
-  const earOf = (p, act, o, t0) => { const h0 = X.jointAt(p, act, 0, o, 'Hd'); return (t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); return [p.hx + (h[0] - h0[0]) + p.f * 0.9 * p.r, p.hy + (h[1] - h0[1]) + 0.12 * p.r]; }; };
-  const backHand = (p, act, o, t0) => (t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'), c = X.jointAt(p, act, t - t0, o, 'CB'); return [2 * h[0] - c[0], c[1]]; };
-  const swabOn = (p, act, o, t0) => (g, tl, v, t) => { B.swab(g, backHand(p, act, o, t0)(t), earOf(p, act, o, t0)(t), p.r); };
-  const ringOn = (p, act, o, t0, from = -99) => (g, tl, v, t) => { if (t >= from) B.rings(g, earOf(p, act, o, t0)(t), p.r, t, -p.f, ss((t - from) / 0.2)); };
+  // gate 2 stills: p.hx/hy = the drawn head centre. swab250's back hand is drawn at the head's -f side (so that ear = -f); ear250's cupped hand shows at the +f side (that ear = +f)
+  const earOf = (p, act, o, t0, sd = 1) => { const h0 = X.jointAt(p, act, 0, o, 'Hd'); return (t) => { const h = X.jointAt(p, act, t - t0, o, 'Hd'); return [p.hx + (h[0] - h0[0]) + sd * p.f * 0.9 * p.r, p.hy + (h[1] - h0[1]) + 0.12 * p.r]; }; };
+  const backHand = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'CB');
+  const swabOn = (p, act, o, t0) => (g, tl, v, t) => { B.swab(g, backHand(p, act, o, t0)(t), earOf(p, act, o, t0, -1)(t), p.r); };
+  const ringOn = (p, act, o, t0, from = -99) => (g, tl, v, t) => { if (t >= from) B.rings(g, earOf(p, act, o, t0)(t), p.r, t, p.f, ss((t - from) / 0.2)); };
   const desk = (ang, key = 'head', y) => { const m = ppm(ang, key); return [pt(ang, key)[0], (y ?? pt(ang, 'deskTop')[1]) - 0.4 * m, m]; };
   const HM = 0.45;   // real-scale standing adults in the kitchen
   // ---- word times (exact cloud words) ----
@@ -116,7 +117,7 @@ export default function spec() {
   const KC = 'clinic_c', PO = { seated: 1, dangle: 1, ex: 'worried', shake: 0, down: 1 }, pPat = X.place(KC, 'patHip', 'hero', 'ear250', PO, 0.25, 1, { by: 'hip' });
   const eP = earOf(pPat, 'ear250', PO, tL7 - 0.3)(tL7 + 0.6);
   let pDoc = X.place(KC, 'docHip', 'doc', 'doc250', { seated: 1, dangle: 1 }, 0.25, -1, { by: 'hip' });
-  const DO = { seated: 1, dangle: 1, tgt: [(eP[0] + 0.55 * pPat.r - pDoc.x) / (pDoc.sc * pDoc.f), (eP[1] + 0.15 * pPat.r - pDoc.y) / pDoc.sc] };
+  const DO = { seated: 1, dangle: 1, tgt: [(eP[0] + 0.45 * pPat.r - pDoc.x) / (pDoc.sc * pDoc.f), (eP[1] + 0.25 * pPat.r - pDoc.y) / pDoc.sc] };
   pDoc = X.place(KC, 'docHip', 'doc', 'doc250', DO, 0.25, -1, { by: 'hip' }); seat(KC, { p: pPat, act: 'ear250', o: PO }); seat(KC, { p: pDoc, act: 'doc250', o: DO });
   const zT = min(X.headZ(pPat, 300), 1080 / (abs(pDoc.hx - pPat.hx) + 4.4 * pPat.r)), cxT = (pPat.hx - pPat.r + pDoc.hx + pDoc.r) / 2, cyT = (pPat.hy + pDoc.hy) / 2 + 1.0 * pPat.r;
   const scopeOn = (g, tl, v, t) => { const h = X.jointAt(pDoc, 'doc250', t - tL7 + 0.1, DO, 'CF'), e = earOf(pPat, 'ear250', PO, tL7 - 0.3)(t), r = pPat.r, dx = e[0] - h[0], dy = e[1] - h[1], L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L, tip = [h[0] + ux * min(L, 0.75 * r), h[1] + uy * min(L, 0.75 * r)];
@@ -147,13 +148,13 @@ export default function spec() {
   const KE = 'kitchen_e', p16 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'call250', {}, HM, 1), z16 = X.headZ(p16, 360);
   X.whip(tL9, { dx: -150 });
   X.shot(KE, tL9, tGag, { label: '16 mom calls him for dinner', cam: camOn(p16, tL9, tGag, z16, 0.5, 1.4), people: [X.who('mom', p16, [[tL9 - 0.3, 'call250', {}]])],
-    fore: [(g, tl, v, t) => B.shout(g, p16.hx + 0.6 * p16.r, p16.hy - 2.0 * p16.r, 2.4 * p16.r, 1.0 * p16.r, 'DINNER!', [p16.hx + 0.5 * p16.r, p16.hy - 0.6 * p16.r], ss((t - tCalls + 0.1) / 0.2), t, 0)] });
+    fore: [(g, tl, v, t) => B.shout(g, p16.hx + 1.5 * p16.r, p16.hy - 1.2 * p16.r, 2.0 * p16.r, 0.85 * p16.r, 'DINNER!', [p16.hx + 0.6 * p16.r, p16.hy - 0.2 * p16.r], ss((t - tCalls + 0.1) / 0.2), t, 0)] });
   // ---------- V17 THE GAG (hard cut, music stops): 'and for once, he really doesn't hear her.' mom shouts at his door, he scrolls on his bed, calm (bed_door) ----------
   const OG = { seated: 1 }, pG = X.place(BD, 'head', 'hero', 'scroll250', OG, 0.25, 1); seat(BD, { p: pG, act: 'scroll250', o: OG });
   const pM = X.place(BD, 'momHead', 'mom', 'hips250', {}, 0.25, -1), zG = min(X.headZ(pG, 330), 1000 / (abs(pM.hx - pG.hx) + 3.2 * pG.r)), cxG = (pG.hx + pM.hx) / 2, cyG = (pG.hy + pM.hy) / 2 + 0.9 * pG.r;
   X.shot(BD, tGag, END, { label: '17 gag: mom yells at his door, he does not hear a thing', cam: X.KC(tGag, [[tGag, cxG, cyG, zG * 0.98], [END, cxG, cyG, zG * 1.03]]),
     people: [X.who('mom', pM, [[tGag - 0.3, 'hips250', {}]], { clipBelow: pt(BD, 'footTop')[1] + 2 }), X.who('me', pG, [[tGag - 0.5, 'scroll250', OG]])],
-    fore: [(g, tl, v, t) => { const k = ss((t - tGag - 0.15) / 0.2); B.shout(g, pM.hx + 0.3 * pG.r, pM.hy - 0.9 * pG.r, 2.0 * pG.r, 0.85 * pG.r, 'DINNER!!', [pM.hx + 0.1 * pG.r, pM.hy - 0.1 * pG.r], k, t, 0.6);
+    fore: [(g, tl, v, t) => { const k = ss((t - tGag - 0.15) / 0.2); B.shout(g, pM.hx + 0.4 * pG.r, pM.hy - 1.0 * pG.r, 2.4 * pG.r, 1.0 * pG.r, 'DINNER!!', [pM.hx + 0.1 * pG.r, pM.hy - 0.1 * pG.r], k, t, 0.6);
       B.bubbles(g, pG.hx - 0.9 * pG.r, pG.hy - 0.6 * pG.r, 0.6 * pG.r, t, 6, 0.8 * k); }] });
   X.key(tGag, END, 'phone', (t) => { const h = X.jointAt(pG, 'scroll250', t - tGag + 0.5, OG, 'CF'), s = 0.45 * pG.r; return [h[0] - s, h[1] - s, h[0] + s, h[1] + s]; });
   // ---------- plates ----------
