@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s239_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ignored a stomachache and almost died. Here's why.",
+  "file": "audio/s239_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s239_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "While gaming, his belly starts to ache near his belly button.",
+  "file": "audio/s239_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s239_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He figures it's the gas station burrito and keeps playing.",
+  "file": "audio/s239_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s239_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By night, the pain moves down to the right side.",
+  "file": "audio/s239_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s239_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside, his appendix is swelling up like a balloon about to pop.",
+  "file": "audio/s239_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s239_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By morning, he has a fever and can't stand up straight.",
+  "file": "audio/s239_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s239_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his appendix bursts, and the infection spreads through his belly.",
+  "file": "audio/s239_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s239_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom rushes him to the ER, then straight into surgery.",
+  "file": "audio/s239_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s239_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he wakes up, the first thing he asks is if his game saved.",
+  "file": "audio/s239_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

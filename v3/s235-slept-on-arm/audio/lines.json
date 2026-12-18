@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s235_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slept on his arm so long, it stopped working. Here's why.",
+  "file": "audio/s235_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s235_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After a soccer tournament, he falls asleep with his arm over the couch edge.",
+  "file": "audio/s235_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s235_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The edge presses on a nerve in his arm all night.",
+  "file": "audio/s235_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s235_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, his hand just hangs there like a wet sock.",
+  "file": "audio/s235_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s235_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His fingers won't even lift his spoon.",
+  "file": "audio/s235_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s235_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says the squeezed nerve needs weeks to wake up.",
+  "file": "audio/s235_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s235_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For six weeks, he wears a splint and eats with his other hand.",
+  "file": "audio/s235_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s235_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His team still wants high fives, so they lift his hand and slap it themselves.",
+  "file": "audio/s235_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

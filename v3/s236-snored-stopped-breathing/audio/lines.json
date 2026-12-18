@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s236_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy snored so loud, he stopped breathing. Here's why.",
+  "file": "audio/s236_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s236_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In his dorm, his roommate sleeps with a pillow over his head.",
+  "file": "audio/s236_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s236_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One night, the snoring just stops.",
+  "file": "audio/s236_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s236_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His throat goes loose and closes, and no air gets in.",
+  "file": "audio/s236_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s236_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he gasps, chokes, and starts snoring again.",
+  "file": "audio/s236_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s236_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It happens all night, and he never remembers.",
+  "file": "audio/s236_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s236_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In class the next day, he falls asleep in the middle of a test.",
+  "file": "audio/s236_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s236_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A sleep test shows he stopped breathing hundreds of times in one night.",
+  "file": "audio/s236_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s236_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he sleeps in an air mask, so quiet his roommate keeps checking if he's breathing.",
+  "file": "audio/s236_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

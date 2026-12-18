@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s240_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy picked his nose, and it wouldn't stop bleeding. Here's why.",
+  "file": "audio/s240_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s240_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's winter, the air is dry, and he keeps picking his nose.",
+  "file": "audio/s240_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s240_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His nail scrapes the tiny blood vessels right inside the front of his nose.",
+  "file": "audio/s240_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s240_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In math class, blood starts dripping onto his paper.",
+  "file": "audio/s240_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s240_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pinches his nose, but the blood soaks through tissue after tissue.",
+  "file": "audio/s240_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s240_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Thirty minutes later, it's still pouring.",
+  "file": "audio/s240_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s240_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, a doctor finds the broken vessel and seals it with a tiny burn.",
+  "file": "audio/s240_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s240_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes home with gauze stuffed up his nose.",
+  "file": "audio/s240_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s240_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day is school picture day.",
+  "file": "audio/s240_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

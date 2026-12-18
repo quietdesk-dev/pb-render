@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s238_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy played his music so loud, his ears never stopped ringing. Here's why.",
+  "file": "audio/s238_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s238_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the bus to school, he turns his earbuds all the way up.",
+  "file": "audio/s238_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s238_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "People across the aisle can hear every word.",
+  "file": "audio/s238_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s238_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He keeps going at the gym, then in bed.",
+  "file": "audio/s238_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s238_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside his ear, tiny hairs that catch sound start bending and breaking.",
+  "file": "audio/s238_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s238_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One morning, he wakes up to a high ringing that won't stop.",
+  "file": "audio/s238_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s238_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says those hairs never grow back.",
+  "file": "audio/s238_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s238_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his little brother blasts music next door, and he's the one banging on the wall.",
+  "file": "audio/s238_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

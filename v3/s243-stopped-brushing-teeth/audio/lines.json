@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s243_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stopped brushing his teeth and almost died. Here's why.",
+  "file": "audio/s243_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s243_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All summer, he's too lazy to brush his teeth.",
+  "file": "audio/s243_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s243_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A cavity eats down to the root of a back tooth.",
+  "file": "audio/s243_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s243_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It throbs, but he just chews on the other side.",
+  "file": "audio/s243_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s243_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the root gets infected, and his jaw swells up.",
+  "file": "audio/s243_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s243_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The infection spreads under his tongue and down into his neck.",
+  "file": "audio/s243_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s243_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His tongue gets pushed up, and he can barely breathe.",
+  "file": "audio/s243_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s243_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, doctors keep his airway open and drain the infection.",
+  "file": "audio/s243_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s243_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, his little brother brushes his teeth for ten minutes without being told.",
+  "file": "audio/s243_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
