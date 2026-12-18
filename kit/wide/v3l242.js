@@ -39,8 +39,9 @@ export default function spec() {
   const standAt = (ang, F, who, act, o, f) => { const p = X.place(ang, [F[0], F[1] + 0.83, F[2]], who, act, o, 0.25, f), ay = X.jointAt(p, act, 0, o, 'AB')[1], dy = X.proj(ang, F)[1] - ay - 0.12 * p.r;
     p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };
   // a standing person whose ankle lands on plate pixel (fx, fy), size from pp (plate px per metre)
-  const standPx = (ang, fx, fy, pp, who, act, o, f) => { const p = X.place(ang, [fx, fy - 6 * pp * 0.25, pp], who, act, o, 0.25, f), A = X.jointAt(p, act, 0, o, 'AB'), dx = fx - A[0], dy = fy - A[1] - 0.12 * p.r;
+  const standPx = (ang, fx, fy, pp, who, act, o, f) => { const p = X.place(ang, [fx, fy - 6 * pp * 0.25, pp], who, 'calmWatch', {}, 0.25, f), A = X.jointAt(p, 'calmWatch', 0, {}, 'AB'), dx = fx - A[0], dy = fy - A[1] - 0.12 * p.r;
     p.x += dx; p.hx += dx; p.y += dy; p.hy += dy; p.chest = [p.chest[0] + dx, p.chest[1] + dy]; p.belly = [p.belly[0] + dx, p.belly[1] + dy]; return p; };
+  const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
   const HD = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'Hd');
   // a joint WITH the walk travel (the engine adds P.dx * f * sc; X.jointAt does not)
   const JX = (p, act, o, t0, nm = 'Hd') => (t) => { const J = X.jointAt(p, act, t - t0, o, nm), d = (ACTIONS[act](t - t0, o).dx || 0) * p.f * p.sc; return [J[0] + d, J[1]]; };
@@ -50,9 +51,9 @@ export default function spec() {
   const tL6 = w(6, 'car') - 0.17, tHits = w(6, 'hits'), tAnd6 = w(6, 'and') - 0.05, tOnto = w(6, 'onto'), tL7 = w(7, 'rolls') - 0.2, tRolls = w(7, 'rolls'), tAnd7 = w(7, 'and') - 0.05, tEvery = w(7, 'everything');
   const tL8 = w(8, 'In') - 0.05, tBroken = w(8, 'broken') - 0.05, tConc = w(8, 'concussion'), tL9 = w(9, 'From') - 0.05, tHits9 = w(9, 'hits') - 0.05, tSend = w(9, 'send'), tGag = w(9, 'running') - 0.05;
   // ---------- V1 frame 0: he walks along the sidewalk, head down, thumbs typing (street_c, the camera tracks him) ----------
-  const SC = 'street_c', W1 = { walk: 1, rate: 0.62 }, p1 = standOn(X, SC, 'walk', 'hero', 'text242', W1, 1), z1 = X.headZ(p1, 400), T1 = -0.4;
+  const SC = 'street_c', W1 = { walk: 1, rate: 0.45 }, p1 = slide(standOn(X, SC, 'walk', 'hero', 'text242', W1, -1), 230), z1 = X.headZ(p1, 400), T1 = -0.4;
   const hx1 = (t) => JX(p1, 'text242', W1, T1)(t)[0];
-  X.shot(SC, 0, tAlmost, { label: '1 he walks, texting (frame 0)', cam: X.KC(0, [[0, hx1(0) + 0.5 * p1.r, p1.hy + 1.9 * p1.r, z1 * 0.97], [tAlmost, hx1(tAlmost) + 0.5 * p1.r, p1.hy + 1.8 * p1.r, z1 * 1.04, (u) => u]]),
+  X.shot(SC, 0, tAlmost, { label: '1 he walks, texting (frame 0)', cam: X.KC(0, [[0, hx1(0) - 0.5 * p1.r, p1.hy + 1.9 * p1.r, z1 * 0.97], [tAlmost, hx1(tAlmost) - 0.5 * p1.r, p1.hy + 1.8 * p1.r, z1 * 1.04, (u) => u]]),
     people: [X.who('me', p1, [[T1, 'text242', W1]])] });
   X.key(0, tAlmost, 'phone', (t) => { const h = JX(p1, 'text242', W1, T1, 'CF')(t); return [h[0] - 0.5 * p1.r, h[1] - 0.6 * p1.r, h[0] + 0.5 * p1.r, h[1] + 0.4 * p1.r]; });
   // ---------- V2 almost died: flash-forward to the ER bed, head bandage, the monitor alarm (er2_a) ----------
@@ -71,10 +72,10 @@ export default function spec() {
   X.whip(tL2, { dx: 150 });
   X.shot(DA, tL2, tEyes, { label: '4 his friends wait at the diner', cam: X.KC(tL2, [[tL2, cxD, 1650, 0.93], [tEyes, cxD, 1640, 0.97]]), people: friends(tL2 - 1, 'phone', {}, 'calmWatch', { ex: 'tired' }), fore: [layer(DA, 'mid')] });
   // ---------- V5 eyes glued to his phone: closer on him walking, the phone glow on his face (street_c, tracking) ----------
-  const T5 = tEyes - 1.4, W5 = { walk: 1, rate: 0.55 }, p5 = standOn(X, SC, 'walk', 'hero', 'text242', W5, 1), z5 = X.headZ(p5, 440), hx5 = (t) => JX(p5, 'text242', W5, T5)(t)[0];
+  const T5 = tEyes - 1.4, W5 = { walk: 1, rate: 0.45 }, p5 = slide(standOn(X, SC, 'walk', 'hero', 'text242', W5, -1), 200), z5 = X.headZ(p5, 380), hx5 = (t) => JX(p5, 'text242', W5, T5)(t)[0];
   const phGlow = (p, act, o, t0) => (g, tl, v, t) => { const h = JX(p, act, o, t0, 'CF')(t); glow(g, h[0], h[1] - 0.4 * p.r, 1.4 * p.r, 'rgba(120,220,255,0.8)', 0.4 + 0.1 * sin(t * 5)); };
   X.whip(tEyes, { dx: -150 });
-  X.shot(SC, tEyes, tL3, { label: '5 eyes glued to his phone (tracking)', cam: X.KC(tEyes, [[tEyes, hx5(tEyes) + 0.5 * p5.r, p5.hy + 1.5 * p5.r, z5 * 0.96], [tL3, hx5(tL3) + 0.5 * p5.r, p5.hy + 1.4 * p5.r, z5 * 1.04, (u) => u]]),
+  X.shot(SC, tEyes, tL3, { label: '5 eyes glued to his phone (tracking)', cam: X.KC(tEyes, [[tEyes, hx5(tEyes) - 0.5 * p5.r, p5.hy + 1.5 * p5.r, z5 * 0.96], [tL3, hx5(tL3) - 0.5 * p5.r, p5.hy + 1.4 * p5.r, z5 * 1.04, (u) => u]]),
     people: [X.who('me', p5, [[T5, 'text242', W5]])], fore: [phGlow(p5, 'text242', W5, T5)] });
   // ---------- V6 [board] he steps off the curb: the sneaker steps down onto the crosswalk ----------
   X.whip(tL3, { zoom: 0.16 });
@@ -105,15 +106,16 @@ export default function spec() {
   X.shake(tHits, 30, 0.35);
   // ---------- V12 and he flies onto the hood: he sails in and lands on his back across the hood, dizzy stars (street_a; drawn ON the hood, no car layer) ----------
   const SA = 'street_a', T12 = tOnto - 0.35, p12 = standPx(SA, 1330, 1905, 1150, 'hero', 'land242', {}, 1), hd12 = (t) => X.jointAt(p12, 'land242', t - T12, {}, 'Hd'), af12 = X.jointAt(p12, 'land242', 1.0, {}, 'AF');
-  const z12 = min(1.15, 1080 / (abs(af12[0] - hd12(tL7)[0]) + 4.4 * p12.r)), cx12 = (af12[0] + hd12(tL7)[0]) / 2, cy12 = (af12[1] + hd12(tL7)[1]) / 2 - 0.4 * p12.r;
-  X.shot(SA, tAnd6, tL7, { label: '12 he flies onto the hood', cam: X.KC(tAnd6, [[tAnd6, (hd12(tAnd6)[0] + cx12) / 2, (hd12(tAnd6)[1] + cy12) / 2, z12 * 0.9], [tOnto + 0.2, cx12, cy12, z12 * 1.0], [tL7, cx12, cy12, z12 * 1.04]]),
+  const z12 = min(1.15, 1080 / (abs(af12[0] - hd12(tL7)[0]) + 4.4 * p12.r)), cx12 = (af12[0] + hd12(tL7)[0]) / 2, cy12 = (af12[1] + hd12(tL7)[1]) / 2 + 0.6 * p12.r;
+  X.shot(SA, tAnd6, tL7, { label: '12 he flies onto the hood', so: { under: layer(SA, 'car') }, cam: X.KC(tAnd6, [[tAnd6, (hd12(tAnd6)[0] + cx12) / 2, (hd12(tAnd6)[1] + cy12) / 2, z12 * 0.9], [tOnto + 0.2, cx12, cy12, z12 * 1.0], [tL7, cx12, cy12, z12 * 1.04]]),
     people: [X.who('me', p12, [[T12, 'land242', {}]])], fore: [(g, tl, v, t) => { const H = hd12(t); headStars(g, H[0], H[1], p12.rh, t, ss((t - tOnto - 0.3) / 0.3)); }] });
   X.shake(tOnto + 0.15, 22, 0.35);
-  // ---------- V13 he rolls onto the road: he drops onto the asphalt by the crosswalk and lies dazed (street_b, the road in front) ----------
-  const T13 = tL7 - 0.15, p13 = standAt(SB, [0.6, 0.006, -4.0], 'hero', 'road242', {}, 1), b0 = X.jointAt(p13, 'road242', 1.2, {}, 'Hd'), b1 = X.jointAt(p13, 'road242', 1.2, {}, 'AF'), cx13 = (b0[0] + b1[0]) / 2, z13 = min(1.2, 1080 / (abs(b1[0] - b0[0]) + 4.5 * p13.r));
+  // ---------- V13 he rolls onto the road: the driver's POV through the cracked windshield, he drops onto the crosswalk and lies dazed (car_v) ----------
+  const T13 = tL7 - 0.15, p13 = standPx(CV, 760, 1600, 640, 'hero', 'road242', {}, 1);
+  const cracks = (g, tl, v, t) => { const O = [1060, 1060]; g.save(); g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 5; for (let i = 0; i < 9; i++) { let q = O; g.beginPath(); g.moveTo(...q); for (let k = 1; k < 5; k++) { const a = i * 0.7 + 0.35 * sin(i * 3 + k); q = [q[0] + cos(a) * (60 + 25 * k), q[1] + sin(a) * (60 + 25 * k)]; g.lineTo(...q); } g.stroke(); } g.beginPath(); g.arc(O[0], O[1], 40, 0, 7); g.stroke(); g.restore(); };
   X.whip(tL7, { dx: -150 });
-  X.shot(SB, tL7, tAnd7, { label: '13 he rolls onto the road', cam: X.KC(tL7, [[tL7, cx13, p13.hy + 1.6 * p13.r, z13 * 0.9], [tRolls + 0.4, cx13, (b0[1] + b1[1]) / 2, z13 * 0.98], [tAnd7, cx13, (b0[1] + b1[1]) / 2 - 0.1 * p13.r, z13 * 1.03]]),
-    people: [X.who('me', p13, [[T13, 'road242', {}]])] });
+  X.shot(CV, tL7, tAnd7, { label: '13 he rolls onto the road (driver POV, cracked windshield)', so: { pov: true, xw: 1 }, cam: X.KC(tL7, [[tL7, 790, 1430, 0.92], [tAnd7, 780, 1460, 1.02]]),
+    people: [X.who('me', p13, [[T13, 'road242', {}]])], fore: [cracks, layer(CV, 'dash'), carPovHands(CV, { t0: tL7 - 1, grip: [[0, 1]], shake: 0.2 })] });
   // ---------- V14 [board] and everything goes black: his POV on his back, the sky, the signal, the eyelids close (never full black) ----------
   X.whip(tAnd7, { zoom: 0.16 });
   X.board(BX.blackBoard, tAnd7, tL8, { label: '14 board: everything goes black (POV)', bg: '#2E7BFF', diagram: false, o: { closeAt: tEvery - tAnd7 }, cam: X.KC(tAnd7, [[tAnd7, 540, 960, 1.0], [tL8, 540, 960, 1.06]], false) });
