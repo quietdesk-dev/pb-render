@@ -146,7 +146,7 @@ export default function spec() {
   const KB = 'kitchen2_b', oH = {}, pH = X.place(KB, [-0.17, 1.15, -1.18], 'hero', 'hand260', oH, 0.25, 1), tb = X.proj(KB, [0, 0.78, -1.03])[1];
   const hH = X.jointAt(pH, 'hand260', 0.5, oH, 'CF'), pM0 = X.place(KB, [0.21, 1.15, -1.18], 'mom', 'calmWatch', { seated: 1 }, 0.25, -1), oM = { tgt: toRig(pM0, [hH[0] + 0.05 * pH.r, hH[1] - 0.12 * pH.r]) }, pM = X.place(KB, [0.21, 1.15, -1.18], 'mom', 'mom260', oM, 0.25, -1);
   sit(KB, { p: pH, act: 'hand260', o: oH }); sit(KB, { p: pM, act: 'mom260', o: oM });
-  const xa = pH.hx - 1.35 * pH.r, xb = pM.hx + 1.35 * pM.r, z16 = min(1080 / (xb - xa), X.headZ(pH, 420)), cx16 = (xa + xb) / 2, cy16 = (pH.hy + pM.hy) / 2 + 1.1 * pH.r, bt = X.proj(KB, [0.02, 0.78, -1.12]);
+  const xa = pH.hx - 1.55 * pH.r, xb = pM.hx + 1.55 * pM.r, z16 = min(1080 / (xb - xa), X.headZ(pH, 420)), cx16 = (xa + xb) / 2, cy16 = (pH.hy + pM.hy) / 2 + 1.1 * pH.r, bt = X.proj(KB, [0.02, 0.78, -1.12]);
   X.whip(c15, { dx: 150 });
   X.shot(KB, c15, c16, { label: '16 mom paints his nails', cam: X.KC(c15, [[c15, cx16, cy16, z16 * 0.97], [c16, cx16, cy16, z16 * 1.04]]),
     people: [{ ...X.who('mom', pM, [[c15, 'mom260', oM]], { clipBelow: tb }), yaw: 0.5 }, { ...X.who('me', pH, [[c15, 'hand260', oH]], { clipBelow: tb }), yaw: 0.5 }],
@@ -160,10 +160,16 @@ export default function spec() {
   const oS = {}, pS = standOn(X, FD, 'field', 'heroF', 'show260', oS, 1), hS = X.jointAt(pS, 'show260', 1.0, oS, 'CF'), F0 = pt(FD, 'fieldHead')[0];
   const mk = (x, m, who, f, extra) => { const p0 = X.place(FD, [x, HZ - 0.078 * m, m], who, 'calmWatch', {}, 0.25, f), o = { tgt: toRig(p0, hS), ...extra }, p = stand(x, m, who, 'point260', o, f); o.tgt = toRig(p, hS); return { p, o }; };
   const T1m = mk(F0 - 330, 1250, 'tm1', 1, { talk: 1, at: 0.25 }), T2m = mk(F0 + 360, 1250, 'tm2', -1, { laugh: 1, at: 0.15, ph: 1 }), T3m = mk(F0 + 610, 1000, 'tm3', -1, { laugh: 1, at: 0.45, ph: 2 });
-  const gL = T1m.p.hx - 1.4 * T1m.p.r, gR = T3m.p.hx + 1.4 * T3m.p.r, gz1 = 1080 / (gR - gL), gz0 = gz1 / 1.13, gcx = (gL + gR) / 2, cxIn = (cx, z) => max(540 / z + 4, min(cx, 1620 - 540 / z - 4)), gcy0 = cyIn(HZ + 0.75 * 1436 + 140 - 960 / gz0, gz0), gcy1 = cyIn(pS.hy + 2.2 * pS.r, gz1);
-  X.shot(FD, tGag, END, { label: '18 gag: his whole team asks where he got his manicure', cam: X.KC(tGag, [[tGag, cxIn(gcx, gz0), gcy0, gz0], [tGag + 1.4, cxIn(gcx, (gz0 + gz1) / 2), (gcy0 + gcy1) / 2, (gz0 + gz1) / 2], [END, cxIn(gcx, gz1), gcy1, gz1]]),
+  const gL = T1m.p.hx - 1.6 * T1m.p.r, gR = T3m.p.hx + 1.6 * T3m.p.r, cxIn = (cx, z) => max(540 / z + 4, min(cx, 1620 - 540 / z - 4)), gz = 1080 / (gR - gL), gcx = cxIn((gL + gR) / 2, gz), gcy = cyIn(HZ + 0.75 * 1436 + 150 - 960 / gz, gz), c19 = w(8, 'asks') - 0.05;
+  X.shot(FD, tGag, c19, { label: '18 gag: his whole soccer team (wide, all four)', cam: X.KC(tGag, [[tGag, gcx, gcy, gz * 0.98], [c19, gcx, gcy - 20, gz * 1.03]]),
     people: [X.who('tm1', T1m.p, [[tGag, 'point260', T1m.o]]), X.who('tm3', T3m.p, [[tGag, 'point260', T3m.o]]), X.who('tm2', T2m.p, [[tGag, 'point260', T2m.o]]), { ...X.who('me', pS, [[tGag - 1.0, 'show260', oS]]), yaw: 0.2 }],
     fore: [(g, tl, v, t) => { const h = X.jointAt(pS, 'show260', t - tGag + 1.0, oS, 'CF'); B.sparkleNails(g, h[0], h[1], pS.r, t); }] });
+  // ---------- V19 "asks where he got his manicure." (field_a, a teammate up close = the main subject): he points at the shiny nails and asks; the hero grins, hand up ----------
+  const Q2 = mk(F0 + 390, 1600, 'tm2', -1, { talk: 1, at: 0.05 }), xL = pS.hx - 1.55 * pS.r, xR = Q2.p.hx + 1.55 * Q2.p.r, z19 = 1080 / (xR - xL), cx19 = cxIn((xL + xR) / 2, z19), cy19 = min(2380 - 960 / z19, cyIn(9e9, z19));
+  X.whip(c19, { dx: 150 });
+  X.shot(FD, c19, END, { label: '19 gag: a teammate asks where he got his manicure', cam: X.KC(c19, [[c19, cx19, cy19, z19 * 0.98], [END, cx19, cy19 - 10, z19 * 1.04]]),
+    people: [{ ...X.who('me', pS, [[c19 - 1.0, 'show260', oS]]), yaw: 0.35 }, { ...X.who('tm2', Q2.p, [[c19, 'point260', Q2.o]]), yaw: 0.3 }],
+    fore: [(g, tl, v, t) => { const h = X.jointAt(pS, 'show260', t - c19 + 1.0, oS, 'CF'); B.sparkleNails(g, h[0], h[1], pS.r, t); }] });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
