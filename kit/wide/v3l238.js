@@ -14,7 +14,8 @@ const R = 31;
 CAST.hero = { ...REAL_CAST.guyA, kind: 'tee', top: '#8A4CF0', pants: '#2A2E5A' };   // never change skin for a gag
 CAST.bro = { ...REAL_CAST.kidA, skin: REAL_CAST.guyA.skin, hair: 'curly', hairCol: REAL_CAST.guyA.hairCol, brow: REAL_CAST.guyA.hairCol, eye: REAL_CAST.guyA.eye, freckles: 0, kind: 'tee', top: '#FFB23A', pants: '#2A3E6A' };   // same skin + hair as the hero
 CAST.doc = { ...REAL_CAST.girlD, kind: 'coat', top: '#F4F4F4', inner: '#2E9E6A', pants: '#30343C', shoe: '#2A2A2E', sole: '#4A4A50' };   // female doctor, clearly not the hero's look
-CAST.st1 = { ...REAL_CAST.girlB, top: '#2FBF9F' };   // not the hero's violet CAST.st2 = { ...REAL_CAST.guyB };
+CAST.st1 = { ...REAL_CAST.girlB, top: '#2FBF9F' };   // not the hero's violet
+CAST.st2 = { ...REAL_CAST.guyB };
 // ---- acts (arms from the shoulder; nothing crosses the eyes) ----
 const beat = (t) => max(0, sin(t * 2 * PI * 1.9));
 // jam238 {seated, dangle, walk, rate, low}: phone held at the chest in the front hand, the back thumb on it, the head bobs to the beat, a grin

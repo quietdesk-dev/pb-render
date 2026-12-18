@@ -33,7 +33,7 @@ ACTIONS.doc253 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = should
   reach(P, 'F', [S[0] + (o.up ? 50 : 40), lerp(S[1] + 50, S[1] + y, k) + 2 * sin(t * 2.4)], 1.2); P.hF = 'fist'; reach(P, 'B', [S[0] + 16, S[1] + 54], 0.2);
   P.ex = o.ex || 'focus'; P.head = -0.06 + 0.05 * sin(t * 1.8); P.mouth = 0.1 + 0.15 * max(0, sin(t * 6)); return P; };
 // relief253 {at}: on the closed toilet lid, a big relieved fist pump at 'at'
-ACTIONS.relief253 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), at = o.at ?? 0.7, k = ss((t - at) / 0.25);
+ACTIONS.relief253 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0 }), S = shoulderOf(P), at = o.at ?? 0.7, k = ss((t - at) / 0.25);
   reach(P, 'F', [lerp(S[0] + 26, S[0] + 30, k), lerp(S[1] + 60, S[1] - 26 + 6 * sin(t * 9) * k, k)], 1.0); P.hF = 'fist'; reach(P, 'B', [S[0] + 20, S[1] + 66], 0.3);
   P.ex = k > 0.3 ? 'happy' : 'pain'; P.mouth = k > 0.3 ? 0.5 : 0.2; P.head = 0.1 * sin(t * 3) - 0.1 * k; P.lean += 0.04 * sin(t * 2.4) - 0.05 * k; return P; };
 // clean253 {up}: at the sink, both hands scrub low; from 'up' the front hand brings the bud to the front ear and he bobs, happy
@@ -129,7 +129,7 @@ export default function spec() {
   X.shot(E14, c13, c14, { label: '14 to make him poop (the belly rumbles)', cam: X.KC(c13, [[c13, p14.hx + 0.6 * p14.r, p14.hy + 0.6 * p14.r, z14 * 0.97], [c14, p14.hx + 0.6 * p14.r, p14.hy + 0.55 * p14.r, z14 * 1.04]]),
     people: [{ ...X.who('me', p14, [[c13 - 1, 'er253', o14]], { clipBelow: p14.hy + 0.95 * p14.r }), front: true }], fore: [layer(E14, 'blanket'), layer(E14, 'rails'), (g, tl, v, t) => B.rumble(g, bel14, 0.9 * p14.r, t, ss((t - c13 - 0.15) / 0.2))] });
   // ---------- V15 "and the next day, out it comes." (bath_s): on the closed lid, a relieved fist pump + a ding sparkle ----------
-  const BS = 'bath_s', o15 = { at: w(7, 'out') - c14 }, q15 = seated(BS, 'loHip', 'hero', 'relief253', o15, -1), p15 = q15.p, z15 = X.headZ(p15, 400);
+  const BS = 'bath_s', o15 = { at: w(7, 'out') - c14, dangle: 1, swing: 0 }, q15 = seated(BS, 'loHip', 'hero', 'relief253', o15, -1), p15 = q15.p, z15 = X.headZ(p15, 400);
   X.whip(c14, { dx: -150 });
   X.shot(BS, c14, c15, { label: '15 next day, out it comes (relief on the closed lid)', cam: X.KC(c14, [[c14, p15.hx - 0.3 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.96], [c15, p15.hx - 0.3 * p15.r, p15.hy + 1.35 * p15.r, z15 * 1.04]]),
     people: [X.who('me', p15, [[c14, 'relief253', o15]])], fore: [(g, tl, v, t) => { const h = X.jointAt(p15, 'relief253', t - c14, o15, 'CF'); B.spark(g, h[0] - 0.5 * p15.r, h[1] - 0.6 * p15.r, 0.7 * p15.r, t, ss((t - c14 - o15.at - 0.1) / 0.2)); }] });
