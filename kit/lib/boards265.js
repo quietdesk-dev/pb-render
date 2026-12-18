@@ -75,6 +75,10 @@ export function skullFlag(g, x, y, s, t = 0) { g.save(); g.translate(x, y); g.sc
 export function tablet(g, x, y, s, t = 0) { g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = INK; rr(g, -120, -170, 240, 176, 22); g.fill(); g.fillStyle = '#2A2E3A'; rr(g, -113, -163, 226, 162, 17); g.fill();
   g.save(); rr(g, -103, -153, 206, 142, 8); g.clip(); g.translate(-103, -153); g.scale(206 / 1080, 142 / 745); shipScene(g, t, 1); g.restore(); g.restore(); }
 
+// a pop-up tag above a held cup (centre x, y; w x h px) with a pointer down to (px, py)
+export function cupTag(g, txt, x, y, w, h, px, py, k = 1) { if (k <= 0) return; g.save(); g.globalAlpha = cl(k * 2); g.fillStyle = INK; g.beginPath(); g.moveTo(px - 0.12 * h, y + h / 2); g.lineTo(px, py - 4); g.lineTo(px + 0.12 * h, y + h / 2); g.fill();
+  const s = 0.7 + 0.3 * ss(k); g.translate(x, y); g.scale(s, s); g.fillStyle = INK; rr(g, -w / 2 - 6, -h / 2 - 6, w + 12, h + 12, 16); g.fill(); g.fillStyle = '#FFD23A'; rr(g, -w / 2, -h / 2, w, h, 12); g.fill();
+  fitText(g, txt, 0, 2, w - 20, h - 14, { col: INK, font: '900 {px}px Impact, "Arial Black", sans-serif' }); g.restore(); }
 // ---------- the pirate ship scene (1080 x 745 units), used full size by tabletBoard and tiny on the tablet ----------
 function shipScene(g, u, mini) { g.fillStyle = lin(g, 0, 0, 0, 745, [[0, '#FF9A4A'], [0.6, '#FFD27A'], [1, '#FFE6A6']]); g.fillRect(0, 0, 1080, 745); E(g, 820, 250, 90, 90, '#FFF4C0');
   const bob = 14 * sin(u * 2.4), tilt = 0.05 * sin(u * 2.4 + 0.6);
@@ -120,8 +124,8 @@ export function dotsBoard(g, u, o = {}) { const sk = o.skin || '#B07A52', t0 = o
   let sd = 265; const R = () => rnd(sd++); for (let i = 0; i < 160; i++) { E(g, R() * 1080, R() * 2100, 3 + R() * 4, 2 + R() * 3, shade(sk, -0.06 - 0.06 * R())); }
   // hairs + follicles; the dots pop in one by one
   let s2 = 77; const R2 = () => rnd(s2++), H = []; for (let i = 0; i < 22; i++) H.push([90 + R2() * 900, 150 + R2() * 1800, -0.5 + 0.3 * R2(), R2()]);
-  H.forEach(([x, y, a, q], i) => { const k = ss((u - t0 - 0.09 * i) / 0.18);
-    if (k > 0) { glow(g, x, y, 48, 'rgba(230,30,50,1)', 0.35 * k); E(g, x, y, 22 * k, 22 * k, '#C81E2E'); E(g, x - 6, y - 6, 7 * k, 6 * k, 'rgba(255,140,150,0.8)'); }
+  H.forEach(([x, y, a, q], i) => { const k = ss((u - t0 - 0.045 * i) / 0.15);
+    if (k > 0) { glow(g, x, y, 48, 'rgba(230,30,50,1)', 0.35 * k); E(g, x, y, 30 * k, 30 * k, '#C81E2E'); E(g, x - 6, y - 6, 7 * k, 6 * k, 'rgba(255,140,150,0.8)'); }
     E(g, x, y, 7, 7, shade(sk, -0.45)); g.strokeStyle = '#2A1A14'; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 40 * cos(a) + 10 * sin(u * 2 + q * 5), y + 60 * sin(a) - 20, x + 90 * cos(a), y - 70 + 80 * sin(a)); g.stroke(); });
   g.restore();
   // the magnifier ring (moves slowly), darker outside it

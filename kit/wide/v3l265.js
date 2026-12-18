@@ -43,7 +43,7 @@ ACTIONS.pant265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
   P.ex = 'tired'; P.mouth = 0.35 + 0.15 * b; P.mouthO = 1; return P; };
 // look265: seated (car), the front forearm comes up in front of his chest, he looks down at the bruises on it, worried
 ACTIONS.look265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - 0.05) / 0.35);
-  P.head += 0.14 * k + 0.03 * sin(t * 3); P.lean += 0.04 * k; reach(P, 'F', [S[0] + lerp(26, 40, k), S[1] + lerp(58, 34, k) + 2 * sin(t * 4)], lerp(0.3, 0.05, k)); P.hF = 'open';
+  P.head += 0.14 * k + 0.03 * sin(t * 3); P.lean += 0.04 * k; reach(P, 'F', [S[0] + lerp(26, 38, k), S[1] + lerp(58, 10, k) + 2 * sin(t * 4)], lerp(0.3, -0.2, k)); P.hF = 'open';
   reach(P, 'B', [S[0] + 22, S[1] + 60], 0.3); P.hB = 'palm'; P.ex = 'worried'; P.mouth = 0.12; return P; };
 // shin265: on the bed edge in gym shorts, hands on his knees, he leans a little and stares down at his shins
 ACTIONS.shin265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P);
@@ -78,9 +78,9 @@ ACTIONS.walk265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), W = ACTIO
 // cheer265 (classmate): seated at her desk, the front fist shoots the paper skull flag up high, mouth wide, yelling
 ACTIONS.cheer265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.at ?? 0.1)) / 0.25);
   P.head += -0.06 * k + 0.04 * sin(t * 8) * k; P.lean += -0.04 * k; reach(P, 'F', [S[0] + lerp(30, 26, k) + 4 * sin(t * 10) * k, S[1] + lerp(50, -62, k)], lerp(0.3, -1.5, k)); P.hF = 'fist';
-  reach(P, 'B', [S[0] + 26, S[1] + 52], 0.3); P.hB = 'palm'; P.ex = k > 0.3 ? 'happy' : 'calm'; P.mouth = k > 0.3 ? 0.55 + 0.1 * sin(t * 12) : 0.1; P.mouthO = 1; return P; };
+  reach(P, 'B', [S[0] + 26, S[1] + 52], 0.3); P.hB = 'palm'; P.ex = k > 0.3 ? 'happy' : 'calm'; P.mouth = k > 0.3 ? 0.8 + 0.1 * sin(t * 12) : 0.1; P.mouthO = 1; return P; };
 // shy265: standing in class (just walked in), the front fist on his backpack strap, a sheepish grin, the back hand gives a small wave
-ACTIONS.shy265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - 0.4) / 0.3);
+ACTIONS.shy265 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated }), S = shoulderOf(P), k = ss((t - 0.4) / 0.3);
   P.head += 0.05 + 0.04 * sin(t * 2.6); P.lean += 0.02 * sin(t * 2); reach(P, 'F', [S[0] + 14, S[1] + 22], 0.6); P.hF = 'fist';
   reach(P, 'B', [S[0] + lerp(10, 22, k) + 6 * sin(t * 9) * k, S[1] + lerp(60, 4, k)], lerp(0.3, -1.4, k)); P.hB = 'open'; P.ex = 'grin'; P.mouth = 0.22; return P; };
 export default function spec() {
@@ -94,16 +94,16 @@ export default function spec() {
   const mouthP = (p, act, o, t0, yaw) => (t) => { const P = ACTIONS[act](t - t0, o), M = mouthR(P, yaw); return [p.x + M[0] * p.sc * p.f, p.y + M[1] * p.sc]; };
   const keyAt = (t0, t1, name, p, act, o, T0, J, hw, hh, dy = 0) => X.key(t0, t1, name, (t) => { const c = X.jointAt(p, act, (t ?? t0) - T0, o, J); return [c[0] - hw, c[1] + dy - hh, c[0] + hw, c[1] + dy + hh]; });
   // a noodle cup gripped in the front fist (+ the strands to the mouth when slurp), the fist drawn over it
-  const cupIn = (p, act, o, t0, yaw, opt = {}) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'), s = (opt.k || 0.85) * p.r / 100, base = [h[0], h[1] + 50 * s];
+  const cupIn = (p, act, o, t0, yaw, opt = {}) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'), s = (opt.k || 0.85) * p.r / 100, base = [h[0], h[1] + (opt.label ? 22 : 50) * s];
     if (opt.strands) { const M = mouthP(p, act, o, t0, yaw)(t); B.strands(g, [base[0], base[1] - 100 * s], M, s, t); }
-    B.noodleCup(g, base[0], base[1], s, { full: 1, label: opt.label }); if (!opt.strands && !opt.label) B.steam(g, base[0], base[1] - 105 * s, s, t); fist(g, h[0], h[1], p.r, (CAST[p.who] || CAST.hero).skin); };
+    B.noodleCup(g, base[0], base[1], s, { full: 1, label: opt.label }); if (opt.tag) B.cupTag(g, opt.tag, base[0] + p.f * 0.55 * p.r, base[1] - 100 * s - 0.42 * p.r, 1.7 * p.r, 0.42 * p.r, base[0], base[1] - 100 * s, ss((t - t0 - 0.3) / 0.25)); if (!opt.strands && !opt.label) B.steam(g, base[0], base[1] - 105 * s, s, t); fist(g, h[0], h[1], p.r, (CAST[p.who] || CAST.hero).skin); };
   // the face (the real.js head transform, as v3l263): head units, x = the face centre line
   const yawOf = (yawF, u, P) => max(-1, min(1, (typeof yawF === 'function' ? yawF(u) : yawF) * (1 - 0.8 * (P.lookCam || 0))));
   const FACE = (p, act, o, t0, yawF, fn) => (g, tl, v, t) => { const u = t - t0, P = ACTIONS[act](u, o), H = X.jointAt(p, act, u, o, 'Hd'), yw = yawOf(yawF, u, P), hk = (CAST[p.who] || {}).hk || 0.86;
     g.save(); g.translate(H[0], H[1]); g.scale(p.f * p.sc, p.sc); g.translate(-2.5 * sin(P.lean), 2.5 * cos(P.lean)); g.rotate(P.lean + P.head); g.scale(hk, hk); if (yw < 0) g.scale(-1, 1);
     fn(g, 10.5 * abs(yw), t, P); g.restore(); };
-  const gums = (p, act, o, t0, yaw, col = '#D8203A') => FACE(p, act, o, t0, yaw, (g, x, t, P) => { if ((P.mouth || 0) < 0.3) return; g.fillStyle = col; g.beginPath(); g.ellipse(0.94 * x, 15.6, 5.6, 1.7, 0, 0, 7); g.fill();
-    g.fillStyle = 'rgba(255,120,140,0.9)'; g.beginPath(); g.ellipse(0.94 * x - 1.5, 15.2, 1.6, 0.6, 0, 0, 7); g.fill(); });
+  const gums = (p, act, o, t0, yaw, col = '#B8182E') => FACE(p, act, o, t0, yaw, (g, x, t, P) => { if ((P.mouth || 0) < 0.3) return; g.fillStyle = col; g.beginPath(); g.ellipse(0.94 * x, 16.9, 3.6, 0.95, 0, 0, 7); g.fill();
+    g.fillStyle = 'rgba(200,20,40,0.85)'; g.beginPath(); g.ellipse(0.94 * x + 2.4, 21.3, 0.7, 1.1, 0, 0, 7); g.fill(); });
   const blush = (p, act, o, t0, yaw) => FACE(p, act, o, t0, yaw, (g, x) => { g.fillStyle = 'rgba(235,70,80,0.35)'; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(x + s * 9, 7, 4.2, 2.4, 0, 0, 7); g.fill(); } });
   const foam = (p, act, o, t0, yaw, k) => FACE(p, act, o, t0, yaw, (g, x, t) => { const a = typeof k === 'function' ? k(t) : k; if (a <= 0) return; for (const [dx, dy, r] of [[-5.5, 17, 1.8], [5.2, 17.4, 1.5], [-3, 19.5, 1.2], [6.5, 19, 1.1]]) { g.fillStyle = `rgba(255,150,175,${0.9 * a})`; g.beginPath(); g.arc(0.94 * x + dx, dy, r, 0, 7); g.fill(); } });
   // ---- word times (exact cloud words) ----
@@ -143,9 +143,9 @@ export default function spec() {
   X.shot(FD, c4, c5, { label: '5 at practice he is wiped out', cam: X.KC(c4, [[c4, p5.hx + 0.2 * p5.r, p5.hy - (1020 - 960) / z5, z5 * 0.97], [c5, p5.hx + 0.2 * p5.r, p5.hy - (1020 - 960) / z5, z5 * 1.05]]),
     people: [{ ...X.who('me', p5, [[c4, 'pant265', o5]]), yaw: 0.3 }], fore: [(g, tl, v, t) => { const h = X.jointAt(p5, 'pant265', t - c4, o5, 'Hd'); sweat(g, h[0], h[1], 1.5 * (p5.rh || p5.r), t, 1); }] });
   // ---------- V6 "bruises all over." (car_p, the ride home): his forearm comes up, purple bruises on it, worried ----------
-  const CP = 'car_p', o6 = { seated: 1 }, q6 = sit(CP, carRider(X, CP, 'hero', -1, 'look265', o6)), p6 = q6.p, z6 = X.headZ(p6, 420), T6 = c5 - 0.2;
+  const CP = 'car_p', o6 = { seated: 1 }, q6 = sit(CP, carRider(X, CP, 'hero', -1, 'look265', o6)), p6 = q6.p, z6 = X.headZ(p6, 390), T6 = c5 - 0.2;
   X.whip(c5, { dx: -150 });
-  X.shot(CP, c5, c6, { label: '6 he bruises all over (forearm, car)', cam: X.KC(c5, [[c5, p6.hx, p6.hy + 0.35 * p6.r, z6 * 0.97], [c6, p6.hx, p6.hy + 0.3 * p6.r, z6 * 1.05]]),
+  X.shot(CP, c5, c6, { label: '6 he bruises all over (forearm, car)', cam: X.KC(c5, [[c5, p6.hx + 0.2 * p6.r, p6.hy + 0.75 * p6.r, z6 * 0.97], [c6, p6.hx + 0.2 * p6.r, p6.hy + 0.7 * p6.r, z6 * 1.05]]),
     people: [{ ...X.who('me', p6, [[T6, 'look265', q6.o]]), yaw: 0.3 }], fore: [layer(CP, 'dash'), (g, tl, v, t) => { const h = X.jointAt(p6, 'look265', t - T6, q6.o, 'CF'), e = X.jointAt(p6, 'look265', t - T6, q6.o, 'EF'); B.bruises(g, h, [lerp(h[0], e[0], 0.62), lerp(h[1], e[1], 0.62)], p6.r, ss((t - c5) / 0.3)); }] });
   // ---------- V7 [board] "Then tiny red dots show up around the hairs" (a macro of his shin: red dots pop round each hair) ----------
   X.whip(c6, { zoom: 0.16 });
@@ -169,8 +169,8 @@ export default function spec() {
   const LO = 'living_orb', OR = X.orbit(LO, c9, c10, { yaw0: 0.15 }), q10 = seated(LO, 'couchHip2', 'hero', 'label265', {}), p10 = q10.p, z10 = X.headZ(p10, 400);
   X.whip(c9, { dx: 150 });
   X.shot(LO, c9, c10, { label: '10 orbit: no vitamin C in the cup (VITAMIN C 0%)', so: OR.so, cam: X.KC(c9, [[c9, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97], [c10, p10.hx + 0.4 * p10.r, p10.hy + 1.6 * p10.r, z10 * 1.03]]),
-    people: [{ ...X.who('me', p10, [[c9, 'label265', q10.o]]), yawAt: OR.yawAt }], fore: [cupIn(p10, 'label265', q10.o, c9, 0.5, { label: 'VITAMIN C 0%', k: 1.0 })] });
-  keyAt(c9 + 0.2, c10, 'cup', p10, 'label265', q10.o, c9, 'CF', 0.5 * p10.r, 0.55 * p10.r, 0);
+    people: [{ ...X.who('me', p10, [[c9, 'label265', q10.o]]), yawAt: OR.yawAt }], fore: [cupIn(p10, 'label265', q10.o, c9, 0.5, { label: 'VIT C 0%', k: 1.25, tag: 'VITAMIN C: 0%' })] });
+  keyAt(c9 + 0.2, c10, 'cup', p10, 'label265', q10.o, c9, 'CF', 0.55 * p10.r, 0.65 * p10.r, -0.5 * p10.r);
   // ---------- V11 [board] "his blood vessels together breaks down." (the glue strands between the vessel-wall cells snap on 'breaks', red leaks) ----------
   X.whip(c10, { zoom: 0.16 });
   X.board(B.glueBoard, c10, c11, { label: '11 board: the glue holding his vessels breaks down', bg: '#8A1A3A', o: { snap: w(6, 'breaks') - c10 }, cam: X.KC(c10, [[c10, 540, 960, 1.0], [c11, 540, 990, 1.06]], false) });
@@ -199,7 +199,8 @@ export default function spec() {
   // ---------- V16 THE PUNCHLINE "everyone yells, 'Ahoy, Captain!'" (class_b): his classmate shoots a paper skull flag up, yelling; he just walked in, sheepish grin + blush ----------
   const CB = 'class_b', mL = ppm(CB, 'headL'), dkL = pt(CB, 'headL')[1] + (pt(CB, 'deskTop')[1] - pt(CB, 'head')[1]) * mL / ppm(CB, 'head'), oC = { at: w(9, 'yells') - c15 - 0.1 };
   const pC = X.place(CB, [pt(CB, 'headL')[0], dkL - 0.4 * mL, mL], 'mate', 'cheer265', oC, 0.25, 1); (SE[CB] = SE[CB] || []).push(carSeat(X, { p: pC, act: 'cheer265', o: oC }));
-  const oH = {}, pH = X.place(CB, 'head', 'hero', 'shy265', oH, 0.25, -1), clipH = pt(CB, 'deskTop')[1] + 30, z16 = min(X.headZ(pH, 360), 980 / (abs(pH.hx - pC.hx) + 3.4 * pH.r)), cx16 = (pH.hx + pC.hx) / 2, cy16 = min(pH.hy, pC.hy) + 1.35 * pH.r;
+  const oH = { seated: 1 }, pH = X.place(CB, desk(CB), 'hero', 'shy265', oH, 0.25, -1), clipH = pt(CB, 'deskTop')[1] + 30; sit(CB, { p: pH, act: 'shy265', o: oH });
+  const z16 = min(X.headZ(pH, 400), 980 / (abs(pH.hx - pC.hx) + 3.4 * pH.r)), cx16 = (pH.hx + pC.hx) / 2, cy16 = pH.hy + 140 / z16;
   X.whip(c15, { dx: 150 });
   X.shot(CB, c15, END, { label: '16 gag: everyone yells Ahoy, Captain! (flag up)', cam: X.KC(c15, [[c15, cx16, cy16, z16 * 0.98], [END, cx16, cy16 - 6, z16 * 1.03]]),
     people: [X.who('mate', pC, [[c15, 'cheer265', oC]], { clipBelow: dkL + 30 * mL / ppm(CB, 'head') }), { ...X.who('me', pH, [[c15, 'shy265', oH]], { clipBelow: clipH }), yaw: 0.45 }],
