@@ -1,0 +1,652 @@
+{
+ "s264_001": {
+  "start": 0.0,
+  "end": 3.885,
+  "onsets": [],
+  "text": "This guy bit his tongue so hard, he needed stitches. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.301,
+    0.576
+   ],
+   [
+    "bit",
+    0.626,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.876
+   ],
+   [
+    "tongue",
+    0.951,
+    1.226
+   ],
+   [
+    "so",
+    1.301,
+    1.476
+   ],
+   [
+    "hard,",
+    1.526,
+    1.851
+   ],
+   [
+    "he",
+    1.901,
+    1.976
+   ],
+   [
+    "needed",
+    2.026,
+    2.276
+   ],
+   [
+    "stitches.",
+    2.326,
+    2.8
+   ],
+   [
+    "Here's",
+    3.126,
+    3.376
+   ],
+   [
+    "why.",
+    3.451,
+    3.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s264_002": {
+  "start": 3.885,
+  "end": 7.065,
+  "onsets": [],
+  "text": "At a diner, his dad cracks a joke as he takes a bite.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.201,
+    4.251
+   ],
+   [
+    "a",
+    4.251,
+    4.376
+   ],
+   [
+    "diner,",
+    4.376,
+    4.801
+   ],
+   [
+    "his",
+    4.876,
+    5.001
+   ],
+   [
+    "dad",
+    5.076,
+    5.37
+   ],
+   [
+    "cracks",
+    5.451,
+    5.751
+   ],
+   [
+    "a",
+    5.751,
+    5.901
+   ],
+   [
+    "joke",
+    5.901,
+    6.276
+   ],
+   [
+    "as",
+    6.326,
+    6.401
+   ],
+   [
+    "he",
+    6.426,
+    6.501
+   ],
+   [
+    "takes",
+    6.551,
+    6.751
+   ],
+   [
+    "a",
+    6.751,
+    6.851
+   ],
+   [
+    "bite.",
+    6.851,
+    7.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s264_003": {
+  "start": 7.065,
+  "end": 11.035,
+  "onsets": [],
+  "text": "He bursts out laughing, and his teeth slam down on his tongue.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.501,
+    7.576
+   ],
+   [
+    "bursts",
+    7.626,
+    7.926
+   ],
+   [
+    "out",
+    7.951,
+    8.151
+   ],
+   [
+    "laughing,",
+    8.201,
+    8.626
+   ],
+   [
+    "and",
+    8.676,
+    8.751
+   ],
+   [
+    "his",
+    8.776,
+    8.9
+   ],
+   [
+    "teeth",
+    8.976,
+    9.276
+   ],
+   [
+    "slam",
+    9.351,
+    9.701
+   ],
+   [
+    "down",
+    9.751,
+    10.001
+   ],
+   [
+    "on",
+    10.026,
+    10.101
+   ],
+   [
+    "his",
+    10.126,
+    10.25
+   ],
+   [
+    "tongue.",
+    10.326,
+    10.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s264_004": {
+  "start": 11.035,
+  "end": 14.325,
+  "onsets": [],
+  "text": "Blood fills his mouth, and he runs to the bathroom mirror.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Blood",
+    11.076,
+    11.326
+   ],
+   [
+    "fills",
+    11.401,
+    11.651
+   ],
+   [
+    "his",
+    11.676,
+    11.801
+   ],
+   [
+    "mouth,",
+    11.876,
+    12.201
+   ],
+   [
+    "and",
+    12.251,
+    12.326
+   ],
+   [
+    "he",
+    12.351,
+    12.426
+   ],
+   [
+    "runs",
+    12.501,
+    12.826
+   ],
+   [
+    "to",
+    12.876,
+    12.926
+   ],
+   [
+    "the",
+    12.951,
+    13.001
+   ],
+   [
+    "bathroom",
+    13.051,
+    13.526
+   ],
+   [
+    "mirror.",
+    13.576,
+    13.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s264_005": {
+  "start": 14.325,
+  "end": 16.125,
+  "onsets": [],
+  "text": "The cut is deep and gaping.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    14.582,
+    14.657
+   ],
+   [
+    "cut",
+    14.732,
+    14.957
+   ],
+   [
+    "is",
+    15.007,
+    15.107
+   ],
+   [
+    "deep",
+    15.207,
+    15.457
+   ],
+   [
+    "and",
+    15.507,
+    15.607
+   ],
+   [
+    "gaping.",
+    15.682,
+    16.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s264_006": {
+  "start": 16.125,
+  "end": 19.395,
+  "onsets": [],
+  "text": "In the car, he holds a napkin on it, but it keeps bleeding.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    16.432,
+    16.532
+   ],
+   [
+    "the",
+    16.532,
+    16.582
+   ],
+   [
+    "car,",
+    16.657,
+    16.957
+   ],
+   [
+    "he",
+    17.007,
+    17.082
+   ],
+   [
+    "holds",
+    17.132,
+    17.407
+   ],
+   [
+    "a",
+    17.407,
+    17.507
+   ],
+   [
+    "napkin",
+    17.507,
+    17.932
+   ],
+   [
+    "on",
+    17.982,
+    18.132
+   ],
+   [
+    "it,",
+    18.182,
+    18.257
+   ],
+   [
+    "but",
+    18.307,
+    18.407
+   ],
+   [
+    "it",
+    18.432,
+    18.482
+   ],
+   [
+    "keeps",
+    18.532,
+    18.8
+   ],
+   [
+    "bleeding.",
+    18.882,
+    19.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s264_007": {
+  "start": 19.395,
+  "end": 22.795,
+  "onsets": [],
+  "text": "At the ER, the doctor numbs his tongue and stitches it shut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.757,
+    19.832
+   ],
+   [
+    "the",
+    19.857,
+    19.957
+   ],
+   [
+    "ER,",
+    20.007,
+    20.532
+   ],
+   [
+    "the",
+    20.582,
+    20.632
+   ],
+   [
+    "doctor",
+    20.682,
+    20.982
+   ],
+   [
+    "numbs",
+    21.032,
+    21.232
+   ],
+   [
+    "his",
+    21.257,
+    21.382
+   ],
+   [
+    "tongue",
+    21.457,
+    21.707
+   ],
+   [
+    "and",
+    21.732,
+    21.807
+   ],
+   [
+    "stitches",
+    21.857,
+    22.182
+   ],
+   [
+    "it",
+    22.232,
+    22.332
+   ],
+   [
+    "shut.",
+    22.432,
+    22.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s264_008": {
+  "start": 22.795,
+  "end": 25.745,
+  "onsets": [],
+  "text": "For a week, he eats only soup and ice cream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    23.082,
+    23.232
+   ],
+   [
+    "a",
+    23.232,
+    23.357
+   ],
+   [
+    "week,",
+    23.357,
+    23.6
+   ],
+   [
+    "he",
+    23.807,
+    23.882
+   ],
+   [
+    "eats",
+    23.932,
+    24.157
+   ],
+   [
+    "only",
+    24.207,
+    24.532
+   ],
+   [
+    "soup",
+    24.657,
+    24.932
+   ],
+   [
+    "and",
+    24.982,
+    25.057
+   ],
+   [
+    "ice",
+    25.107,
+    25.33
+   ],
+   [
+    "cream.",
+    25.382,
+    25.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s264_009": {
+  "start": 25.745,
+  "end": 29.66,
+  "onsets": [],
+  "text": "Now his dad has to raise his hand before telling a joke at dinner.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.132,
+    26.382
+   ],
+   [
+    "his",
+    26.432,
+    26.557
+   ],
+   [
+    "dad",
+    26.632,
+    26.907
+   ],
+   [
+    "has",
+    26.932,
+    27.057
+   ],
+   [
+    "to",
+    27.107,
+    27.182
+   ],
+   [
+    "raise",
+    27.232,
+    27.507
+   ],
+   [
+    "his",
+    27.532,
+    27.657
+   ],
+   [
+    "hand",
+    27.707,
+    28.032
+   ],
+   [
+    "before",
+    28.082,
+    28.28
+   ],
+   [
+    "telling",
+    28.332,
+    28.607
+   ],
+   [
+    "a",
+    28.657,
+    28.707
+   ],
+   [
+    "joke",
+    28.782,
+    29.082
+   ],
+   [
+    "at",
+    29.132,
+    29.207
+   ],
+   [
+    "dinner.",
+    29.257,
+    29.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
