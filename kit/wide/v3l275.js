@@ -8,7 +8,7 @@ import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf, joints, armE, armS } from './people.js';
 import * as B from '../lib/boards275.js';
 import { fist } from '../lib/boards264.js';
-const ANG = ['yard_c', 'er2_a', 'car_d', 'car_ps', 'street_a', 'yard_b', 'living_b', 'clinic_c', 'er2_w', 'kitchen2_b', 'kitchen2_i'];
+const ANG = ['yard_c', 'er2_a', 'car_d', 'car_ps', 'street_a', 'yard_b', 'living_b', 'clinic_c', 'er2_w', 'living_a', 'kitchen2_i'];
 const X = await S0('s275-carried-every-bag', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = REAL_CAST.guyB, SK = HE.skin, HC = HE.hairCol, TOP = '#E8503A';
@@ -20,8 +20,8 @@ CAST.surg = { ...REAL_CAST.docB, kind: 'scrubs', top: '#3A7FD8', pants: '#2F68B8
 const lowB = (P, dx = 14) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + dx, S[1] + 56], 0.2); };
 // carry275: standing, both forearms out in front at waist-chest height (bags hang off them), straining, swaying under the weight
 ACTIONS.carry275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = sin(t * 7);
-  reach(P, 'F', [S[0] + 44, S[1] + 40 + 3 * b], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 34, S[1] + 44 + 3 * sin(t * 7 + 1.3)], 0.6); P.hB = 'fist';
-  P.lean += -0.07 + 0.035 * sin(t * 3.3); P.head += 0.05 * sin(t * 4.6) - 0.03; P.ex = o.ex || 'pain'; P.mouth = 0.18 + 0.06 * sin(t * 5); return P; };
+  reach(P, 'F', [S[0] + 46, S[1] + 24 + 3 * b], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 36, S[1] + 28 + 3 * sin(t * 7 + 1.3)], 0.6); P.hB = 'fist';
+  P.lean += -0.07 + 0.035 * sin(t * 3.3); P.head += 0.05 * sin(t * 4.6) - 0.03; P.ex = o.ex || 'worried'; P.mouth = 0.28 + 0.08 * sin(t * 5); P.mouthO = o.ex ? 0 : 1; return P; };
 // bed275: propped up in the ER bed (bed rule: shoulders + both arms above the blanket), the wrapped front forearm out on the blanket; a wince
 ACTIONS.bed275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), br = sin(t * 2.2), w = max(0, sin(t * 2.6));
   P.lean += -0.06 + 0.03 * br; P.head += 0.06 + 0.08 * w; reach(P, 'F', [S[0] + 36, S[1] + 40 + 2 * br], 1.0); reach(P, 'B', [S[0] + 24, S[1] + 44 + 2 * br], 1.0); P.hF = P.hB = 'palm';
@@ -31,11 +31,11 @@ ACTIONS.buried275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 
   reach(P, 'B', [S[0] + 32, S[1] + 40], 0.4); P.hB = 'palm'; P.head += 0.04 * sin(t * 2.4) - 0.04; P.ex = 'worried'; P.mouth = 0.05; return P; };
 // load275 {beats}: standing behind the hood, both forearms out; on each beat a bag lands on an arm and the arms dip with the weight
 ACTIONS.load275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); let d = 0; (o.beats || []).forEach((b) => { d += max(0, sin(cl((t - b) / 0.3) * PI)); });
-  const n = (o.beats || []).filter((b) => t > b).length; reach(P, 'F', [S[0] + 44, S[1] + 38 + 2 * n + 7 * d], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 34, S[1] + 42 + 2 * n + 7 * d], 0.6); P.hB = 'fist';
+  const n = (o.beats || []).filter((b) => t > b).length; reach(P, 'F', [S[0] + 46, S[1] + 22 + 2 * n + 7 * d], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 36, S[1] + 26 + 2 * n + 7 * d], 0.6); P.hB = 'fist';
   P.lean += -0.03 * n / 4 + 0.02 * sin(t * 4); P.head += 0.05 * d - 0.02; P.ex = 'determined'; P.mouth = 0.08 + 0.12 * d; return P; };
 // jerk275 {slip, jerk}: loaded at the door; the case slips (scared), then the front arm JERKS up and out in front (never across the face); pain
 ACTIONS.jerk275 = (t, o = {}) => { const P = ACTIONS.carry275(t, { ex: 'determined' }), S = shoulderOf(P), sl = ss((t - (o.slip ?? 0)) / 0.15), k = ss((t - (o.jerk ?? 0.6)) / 0.12);
-  if (k > 0) { reach(P, 'F', [S[0] + lerp(44, 58, k), S[1] + lerp(40, -22, k)], lerp(0.6, -0.8, k)); P.hF = 'open'; }
+  if (k > 0) { reach(P, 'F', [S[0] + lerp(46, 58, k), S[1] + lerp(24, -22, k)], lerp(0.6, -0.8, k)); P.hF = 'open'; }
   P.lean += 0.05 * sl - 0.08 * k; P.head += -0.06 * k + 0.04 * sin(t * 9) * k; P.ex = k > 0.3 ? 'pain' : sl > 0.3 ? 'scared' : 'determined'; P.mouth = k > 0.3 ? 0.45 : 0.1 + 0.3 * sl; P.mouthO = k > 0.3 ? 1 : 0; return P; };
 // stare275 {at}: standing behind the couch, the front arm hangs, he looks down at his upper arm; at o.at the lump rolls up: shocked
 ACTIONS.stare275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 1)) / 0.3); reach(P, 'F', [S[0] + 20, S[1] + 58], 0.2); P.hF = 'open'; lowB(P, 10);
@@ -51,13 +51,13 @@ ACTIONS.tab275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, da
 ACTIONS.surg275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.35); reach(P, 'F', [S[0] + 34, S[1] + lerp(46, 18, k)], lerp(0.3, -0.6, k)); P.hF = 'fist'; lowB(P);
   P.head += 0.05 * sin(t * 3.5); P.ex = 'determined'; P.mouth = 0.05; return P; };
 // sling275: seated at the table, the front forearm across his belly (in the sling), the back palm on the table; a glum sigh
-ACTIONS.sling275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), b = sin(t * 1.8); reach(P, 'F', [S[0] + 26, S[1] + 46], 0.9); P.hF = 'open';
-  reach(P, 'B', [S[0] + 40, S[1] + 56], 0.3); P.hB = 'palm'; P.lean += 0.03 * b; P.head += 0.1 + 0.04 * b; P.ex = 'sad'; P.mouth = 0.05; return P; };
+ACTIONS.sling275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), b = sin(t * 1.8); reach(P, 'F', [S[0] + 24, S[1] + 32], 0.9); P.hF = 'open';
+  reach(P, 'B', [S[0] + 22, S[1] + 58], 0.3); P.hB = 'palm'; P.lean += 0.03 * b; P.head += 0.1 + 0.04 * b; P.ex = 'sad'; P.mouth = 0.05; return P; };
 // show275 (mom): standing behind the island, both fists hold the open egg carton up at chest height, beaming, a proud little bounce
 ACTIONS.show275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 3 * sin(t * 6), k = ss(t / 0.3); reach(P, 'F', [S[0] + 46, S[1] + lerp(52, 30, k) + b], 0.2); P.hF = 'fist';
-  reach(P, 'B', [S[0] + 40, S[1] + lerp(54, 32, k) + b], 0.2); P.hB = 'fist'; P.head += 0.05 * sin(t * 4); P.ex = 'proud'; P.mouth = 0.15 + 0.25 * max(0, sin(t * 10)); return P; };
+  reach(P, 'B', [S[0] + 40, S[1] + lerp(54, 32, k) + b], 0.2); P.hB = 'fist'; P.head += 0.05 * sin(t * 4); P.ex = 'happy'; P.mouth = 0.15 + 0.25 * max(0, sin(t * 10)); return P; };
 // dead275 {at}: standing in the sling, a flat deadpan stare; at o.at an eye-twitch head shake
-ACTIONS.dead275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 1)) / 0.15); reach(P, 'F', [S[0] + 26, S[1] + 46], 0.9); P.hF = 'open'; lowB(P, 10);
+ACTIONS.dead275 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 1)) / 0.15); reach(P, 'F', [S[0] + 24, S[1] + 32], 0.9); P.hF = 'open'; lowB(P, 10);
   P.head += 0.03 * sin(t * 1.4) + 0.05 * sin(t * 30) * k * (1 - ss((t - (o.at ?? 1) - 0.4) / 0.2)); P.ex = 'flat'; P.mouth = 0.02; return P; };
 export default function spec() {
   const { w } = X, END = X.dur, SE = {};
@@ -80,7 +80,7 @@ export default function spec() {
   // ---------- V1 FRAME 0 "This guy carried every bag at once and" (yard_c garden, standing): bags hang off both forearms, he sways under the weight ----------
   const YC = 'yard_c', o1 = {}, p1 = standOn(X, YC, 'bed', 'hero', 'carry275', o1, 1), z1 = X.headZ(p1, 400), T1 = -0.4;
   X.shot(YC, 0, c1, { label: '1 he carries every bag at once (frame 0)', cam: X.KC(0, [[0, p1.hx + 0.5 * p1.r, p1.hy + 130 / z1, z1 * 0.97], [c1, p1.hx + 0.5 * p1.r, p1.hy + 120 / z1, z1 * 1.05]]),
-    people: [{ ...X.who('me', p1, [[T1, 'carry275', o1]]), yaw: 0.35 }], fore: [bagsBoth(p1, 'hero', 'carry275', o1, T1, 4, 3), layer(YC, 'bed')] });
+    people: [{ ...X.who('me', p1, [[T1, 'carry275', o1]]), yaw: 0.35 }], fore: [layer(YC, 'bed'), bagsBoth(p1, 'hero', 'carry275', o1, T1, 4, 3, 2.1)] });
   // ---------- V2 "needed surgery. Here's why." (er2_a flash-forward): propped up in the ER bed, the elbow wrapped, a wince ----------
   const EA = 'er2_a', o2 = { seated: 1 }, p2 = propped(EA, 'hero', 'bed275', o2, 1, 1.7), z2 = X.headZ(p2, 400); sit(EA, { p: p2, act: 'bed275', o: o2 });
   X.whip(c1, { dx: 150 });
@@ -94,14 +94,14 @@ export default function spec() {
     people: [X.who('mom', pD, [[c2 - 1, qD.act, qD.o]])], fore: [layer(CD, 'dash')] });
   // ---------- V4 "car is packed with groceries." (car_ps): he sits buried under a pile of bags on his lap, the EGG CARTON on top (the setup) ----------
   const CS = 'car_ps', o4 = {}, q4 = sit(CS, carRider(X, CS, 'hero', -1, 'buried275', o4)), p4 = q4.p, z4 = X.headZ(p4, 420), T4 = c3 - 0.5;
-  const pile = (t) => { const Hp = X.jointAt(p4, 'buried275', 0, o4, 'H'), r = p4.r; return [Hp[0] + p4.f * 1.15 * r, Hp[1] - 0.1 * r]; };
+  const pile = (t) => { const Hp = X.jointAt(p4, 'buried275', 0, o4, 'H'), r = p4.r; return [Hp[0] + p4.f * 0.75 * r, Hp[1] + 0.1 * r]; };
   X.whip(c3, { dx: 150 });
   X.shot(CS, c3, c4, { label: '4 the car is packed: buried under bags, eggs on top', cam: X.KC(c3, [[c3, p4.hx + 0.8 * p4.r * p4.f, p4.hy + 1.4 * p4.r, z4 * 0.97], [c4, p4.hx + 0.8 * p4.r * p4.f, p4.hy + 1.35 * p4.r, z4 * 1.05]]),
-    people: [X.who('me', p4, [[T4, 'buried275', o4]])], fore: [(g, tl, v, t) => { const [x, y] = pile(t), r = p4.r, s = 2.0 * r / 100;
-      B.groceryBag(g, x + 0.55 * r * p4.f, y - 2.0 * r, s, B.BAGC[1], 1, 0.02 * sin(t * 3)); B.groceryBag(g, x - 0.35 * r * p4.f, y - 2.15 * r, s, B.BAGC[3], 0, -0.02 * sin(t * 3 + 1)); B.groceryBag(g, x + 0.1 * r * p4.f, y - 1.75 * r, s, B.BAGC[0], 2, 0);
+    people: [X.who('me', p4, [[T4, 'buried275', o4]])], fore: [(g, tl, v, t) => { const [x, y] = pile(t), r = p4.r, s = 2.4 * r / 100;
+      B.groceryBag(g, x + 0.65 * r * p4.f, y - 2.4 * r, s, B.BAGC[1], 1, 0.02 * sin(t * 3)); B.groceryBag(g, x - 0.45 * r * p4.f, y - 2.55 * r, s, B.BAGC[3], 0, -0.02 * sin(t * 3 + 1)); B.groceryBag(g, x + 0.1 * r * p4.f, y - 2.1 * r, s, B.BAGC[0], 2, 0);
       const h1 = X.jointAt(p4, 'buried275', t - T4, o4, 'CF'), h2 = X.jointAt(p4, 'buried275', t - T4, o4, 'CB'); fist(g, h1[0], h1[1], r, SK); fist(g, h2[0], h2[1], r, SK);
-      B.eggCarton(g, x + 0.1 * r * p4.f, y - 1.72 * r + 0.03 * r * sin(t * 6), 1.7 * r, 0, 0, t); }] });
-  X.key(c3, c4, 'eggs', () => { const [x, y] = pile(c3), r = p4.r; return [x + 0.1 * r * p4.f - 0.85 * r, y - 2.3 * r, x + 0.1 * r * p4.f + 0.85 * r, y - 1.7 * r]; });
+      B.eggCarton(g, x + 0.1 * r * p4.f, y - 2.05 * r + 0.03 * r * sin(t * 6), 1.9 * r, 0, 0, t); }] });
+  X.key(c3, c4, 'eggs', () => { const [x, y] = pile(c3), r = p4.r; return [x + 0.1 * r * p4.f - 0.95 * r, y - 2.7 * r, x + 0.1 * r * p4.f + 0.95 * r, y - 2.05 * r]; });
   // ---------- V5 [board] "He won't make two trips, so" (the driveway from above: TRIP 2 stamped out) ----------
   X.whip(c4, { zoom: 0.16 });
   X.board(B.tripsBoard, c4, c5, { label: '5 board: no second trip', bg: '#3FB84A', diagram: false, o: { x: w(3, 'two') - c4 + 0.15 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 930, 1.06]], false) });
@@ -160,12 +160,12 @@ export default function spec() {
   // ---------- V15 [board] "sews it back on." (the cutaway: needle + thread pull the tendon back onto the bone) ----------
   X.whip(c14, { zoom: 0.16 });
   X.board(B.elbowBoard, c14, c15, { label: '15 board: the surgeon sews it back on', bg: '#7A2A8A', o: { mode: 'sew' }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 930, 1.06]], false) });
-  // ---------- V16 "Back home in a sling, his mom" (kitchen2_b, seated at the table): the arm in a blue sling, glum ----------
-  const K2 = 'kitchen2_b', q16 = seated(K2, 'seatHip', 'hero', 'sling275', {}, 1), p16 = q16.p, z16 = X.headZ(p16, 430);
+  // ---------- V16 "Back home in a sling, his mom" (living_a, seated on the couch): the arm in a blue sling, glum ----------
+  const K2 = 'living_a', q16 = seated(K2, 'couchHip', 'hero', 'sling275', {}, 1), p16 = q16.p, z16 = X.headZ(p16, 430);
   const slingOn = (p, act, o, t0) => (g, a, b, t) => { const A = arm(p, 'hero', act, o, t - t0, 'F'); B.sling(g, A.N, A.E, A.W, p.r); };
   X.whip(c15, { dx: -150 });
-  X.shot(K2, c15, tGag, { label: '16 back home in a sling', cam: X.KC(c15, [[c15, p16.hx + 0.3 * p16.r, p16.hy + 1.1 * p16.r, z16 * 0.97], [tGag, p16.hx + 0.3 * p16.r, p16.hy + 1.05 * p16.r, z16 * 1.05]]),
-    people: [X.who('me', p16, [[c15, 'sling275', q16.o]])], fore: [layer(K2, 'mid')] });
+  X.shot(K2, c15, tGag, { label: '16 back home in a sling', cam: X.KC(c15, [[c15, p16.hx + 0.3 * p16.r, p16.hy + 90 / z16, z16 * 0.97], [tGag, p16.hx + 0.3 * p16.r, p16.hy + 80 / z16, z16 * 1.05]]),
+    people: [{ ...X.who('me', p16, [[c15, 'sling275', q16.o]]), yaw: 0.3 }], fore: [layer(K2, 'table')] });
   X.tops(c15, tGag, [slingOn(p16, 'sling275', q16.o, c15)]);
   // ---------- V17 THE GAG, HARD CUT (music stops) "shows him the eggs. Not one cracked." (kitchen2_i two-shot): mom holds up the OPEN carton, beaming; he stares in his sling ----------
   const KI = 'kitchen2_i', clipK = pt(KI, 'islandBack')[1] - 4, ppK = ppm(KI, 'islandHead'), hK0 = X.place(KI, 'islandHead', 'hero', 'dead275', {}, 0.25, -1);
@@ -175,9 +175,9 @@ export default function spec() {
   const cart = (t) => { const a = X.jointAt(mm, 'show275', t - tGag, {}, 'CF'), b = X.jointAt(mm, 'show275', t - tGag, {}, 'CB'); return [(a[0] + b[0]) / 2, max(a[1], b[1]) + 0.1 * mm.r, a, b]; };
   X.shot(KI, tGag, END, { label: '17 gag: mom shows him the eggs, not one cracked', cam: X.KC(tGag, [[tGag, cx17, cy17, z17 * 0.98], [END, cx17, cy17 - 6, z17 * 1.04]]),
     people: [{ ...X.who('mom', mm, [[tGag, 'show275', {}]], { clipBelow: clipK }), yaw: 0.8 }, { ...X.who('me', hK, [[tGag, 'dead275', o17]], { clipBelow: clipK }), yaw: 0.45 }],
-    fore: [layer(KI, 'island'), (g, tl, v, t) => { const [x, y, a, b] = cart(t); B.eggCarton(g, x, y, 2.3 * mm.r, ss((t - tGag) / 0.3), ss((t - tNot + 0.05) / 0.25), t); fist(g, a[0], a[1], mm.r, SK); fist(g, b[0], b[1], mm.r, SK); }] });
+    fore: [layer(KI, 'island'), (g, tl, v, t) => { const [x, y, a, b] = cart(t); B.eggCarton(g, x, y, 2.8 * mm.r, ss((t - tGag) / 0.3), ss((t - tNot + 0.05) / 0.25), t); fist(g, a[0], a[1], mm.r, SK); fist(g, b[0], b[1], mm.r, SK); }] });
   X.tops(tGag, END, [slingOn(hK, 'dead275', o17, tGag)]);
-  X.key(tGag, END, 'eggs', (t) => { const [x, y] = cart(t ?? tGag), W = 2.3 * mm.r; return [x - W / 2, y - 0.6 * W, x + W / 2, y]; });
+  X.key(tGag, END, 'eggs', (t) => { const [x, y] = cart(t ?? tGag), W = 2.8 * mm.r; return [x - W / 2, y - 0.6 * W, x + W / 2, y]; });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done: <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------

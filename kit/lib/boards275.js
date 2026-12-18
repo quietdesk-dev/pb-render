@@ -51,14 +51,15 @@ export function eggCarton(g, x, y, w, open = 0, shine = 0, t = 0) { const s = w 
     if (R > 0.5) { g.fillStyle = '#FFFFFF'; g.beginPath(); g.moveTo(sx, sy - R); g.quadraticCurveTo(sx, sy, sx + R, sy); g.quadraticCurveTo(sx, sy, sx, sy + R); g.quadraticCurveTo(sx, sy, sx - R, sy); g.quadraticCurveTo(sx, sy, sx, sy - R); g.fill(); } }
   g.restore(); }
 
-// ---------- a sling: a cloth triangle from the neck N down round the forearm (elbow E -> hand H), r = head radius px ----------
-export function sling(g, N, E, H, r, col = '#2F6FD8') { const dx = H[0] - E[0], dy = H[1] - E[1], d = hypot(dx, dy) || 1, nx = -dy / d, ny = dx / d, wv = 0.28 * r;
-  const A = [E[0] - 0.12 * dx / d * r, E[1] - 0.12 * dy / d * r], Bp = [H[0] - 0.1 * dx / d * r, H[1] - 0.1 * dy / d * r];
-  g.save(); g.lineJoin = 'round'; g.strokeStyle = INK; g.lineWidth = 0.05 * r;
-  g.fillStyle = shade(col, -0.2); g.beginPath(); g.moveTo(N[0], N[1]); g.lineTo(Bp[0] + nx * wv, Bp[1] + ny * wv); g.lineTo(Bp[0] - nx * wv * 0.2, Bp[1] - ny * wv * 0.2); g.closePath(); g.fill(); g.stroke();   // strap
-  g.fillStyle = col; g.beginPath(); g.moveTo(A[0] - nx * wv, A[1] - ny * wv); g.lineTo(Bp[0] - nx * wv, Bp[1] - ny * wv); g.lineTo(Bp[0] + nx * wv * 1.1, Bp[1] + ny * wv * 1.1); g.lineTo(A[0] + nx * wv * 1.3, A[1] + ny * wv * 1.3); g.closePath(); g.fill(); g.stroke();   // cradle
-  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 0.04 * r; g.beginPath(); g.moveTo(A[0] - nx * wv * 0.5, A[1] - ny * wv * 0.5); g.lineTo(Bp[0] - nx * wv * 0.5, Bp[1] - ny * wv * 0.5); g.stroke();
-  g.fillStyle = shade(col, -0.2); g.strokeStyle = INK; g.lineWidth = 0.05 * r; g.beginPath(); g.moveTo(N[0], N[1]); g.lineTo(A[0] + nx * wv * 1.3, A[1] + ny * wv * 1.3); g.lineTo(A[0] + nx * wv * 0.5, A[1] + ny * wv * 0.5); g.closePath(); g.fill(); g.stroke();
+// ---------- a sling: a cloth pouch round the forearm (elbow E -> wrist H) + a strap from each end up to the neck N (r = head radius px) ----------
+export function sling(g, N, E, H, r, col = '#2F6FD8') { const dx = H[0] - E[0], dy = H[1] - E[1], d = hypot(dx, dy) || 1, ux = dx / d, uy = dy / d, nx = -uy, ny = ux, wv = 0.3 * r;
+  const A = [E[0] - 0.15 * ux * r, E[1] - 0.15 * uy * r], Bp = [H[0] + 0.05 * ux * r, H[1] + 0.05 * uy * r], dn = ny > 0 ? 1 : -1;   // the pouch hangs on the lower side
+  g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
+  const strap = (P0) => { g.strokeStyle = INK; g.lineWidth = 0.2 * r; g.beginPath(); g.moveTo(P0[0], P0[1]); g.lineTo(N[0], N[1]); g.stroke(); g.strokeStyle = shade(col, -0.15); g.lineWidth = 0.13 * r; g.stroke(); };
+  strap(Bp); strap(A);
+  g.fillStyle = col; g.strokeStyle = INK; g.lineWidth = 0.05 * r; g.beginPath(); g.moveTo(A[0] - nx * dn * wv * 0.5, A[1] - ny * dn * wv * 0.5); g.lineTo(Bp[0] - nx * dn * wv * 0.5, Bp[1] - ny * dn * wv * 0.5);
+  g.quadraticCurveTo(Bp[0] + nx * dn * wv * 1.6, Bp[1] + ny * dn * wv * 1.6, (A[0] + Bp[0]) / 2 + nx * dn * wv * 1.5, (A[1] + Bp[1]) / 2 + ny * dn * wv * 1.5); g.quadraticCurveTo(A[0] + nx * dn * wv * 1.4, A[1] + ny * dn * wv * 1.4, A[0] - nx * dn * wv * 0.5, A[1] - ny * dn * wv * 0.5); g.closePath(); g.fill(); g.stroke();
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 0.04 * r; g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(Bp[0], Bp[1]); g.stroke();
   g.restore(); }
 // ---------- an elastic wrap round the elbow (E) along the forearm toward H ----------
 export function wrap(g, E, H, r) { const dx = H[0] - E[0], dy = H[1] - E[1], d = hypot(dx, dy) || 1, a = atan2(dy, dx); g.save(); g.translate(E[0], E[1]); g.rotate(a);
@@ -157,19 +158,25 @@ export function elbowBoard(g, u, o = {}) { const mode = o.mode || 'snap', at = o
     if (sew > 0.95) glow(g, Att[0], Att[1], 220, 'rgba(120,255,160,1)', 0.5); }
   vig(g, 0.4); grain(g, u); }
 
-// lumpBoard {skin, sleeve, at}: close on his upper arm (living-room violet behind): the bicep rolls up into a round lump near the shoulder
+// lumpBoard {skin, sleeve, at}: his side from the shoulder down (coral tee, violet room behind): the upper arm hangs, the elbow bends, the forearm + open hand come forward;
+//   the bicep rolls up into a round lump just under the sleeve (a whole arm with a hand, so it reads as an ARM at phone size)
 export function lumpBoard(g, u, o = {}) { const sk = o.skin || '#F2C6A0', sl = o.sleeve || '#E8503A', k = ss((u - (o.at ?? 0.1)) / 0.4), bob = 1 + 0.06 * sin(u * 14) * k;
   g.fillStyle = rad(g, 700, 700, 100, 1400, [[0, '#9A6AE0'], [1, '#4A2A8A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 860, 360, 360, 'rgba(255,220,150,1)', 0.35);
-  // the arm: from the sleeve at the top-left down to the elbow at the bottom-right
-  const S = [190, 520], E = [820, 1480], a = atan2(E[1] - S[1], E[0] - S[0]), L = hypot(E[0] - S[0], E[1] - S[1]);
-  g.save(); g.translate(S[0], S[1]); g.rotate(a); g.fillStyle = sk; g.strokeStyle = INK; g.lineWidth = 12; rr(g, -40, -170, L + 120, 340, 160); g.fill(); g.stroke();
-  g.fillStyle = 'rgba(0,0,0,0.12)'; rr(g, -40, 70, L + 120, 100, 50); g.fill();
-  // the lump: rises near the shoulder end
-  const LX = 260, R = 150 * k * bob; if (R > 2) { g.fillStyle = 'rgba(0,0,0,0.16)'; g.beginPath(); g.ellipse(LX + 20, -150 + 30, R * 1.2, R * 0.9, 0, 0, 7); g.fill(); g.fillStyle = sk; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.ellipse(LX, -150, R * 1.2, R * 0.95, 0, 0, 7); g.fill(); g.stroke();
-    g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(LX - 0.4 * R, -150 - 0.45 * R, 0.5 * R, 0.25 * R, -0.3, 0, 7); g.fill(); }
-  g.restore();
-  // the tee sleeve over the shoulder
-  g.fillStyle = sl; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.ellipse(150, 420, 300, 250, 0.9, 0, 7); g.fill(); g.stroke(); g.fillStyle = 'rgba(0,0,0,0.15)'; g.beginPath(); g.ellipse(230, 520, 200, 60, 0.9, 0, 7); g.fill();
-  if (k > 0.3) { g.strokeStyle = '#FFFFFF'; g.lineWidth = 10; g.lineCap = 'round'; const c = [S[0] + cos(a) * 260 + 150 * sin(a), S[1] + sin(a) * 260 - 150 * cos(a)];
-    for (let i = 0; i < 3; i++) { const aa = -2.2 + 0.5 * i; g.beginPath(); g.moveTo(c[0] + cos(aa) * 230, c[1] + sin(aa) * 230); g.lineTo(c[0] + cos(aa) * 300, c[1] + sin(aa) * 300); g.stroke(); } }
+  // the tee: his torso at the left
+  g.fillStyle = sl; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(-60, 120); g.quadraticCurveTo(300, 60, 420, 300); g.lineTo(330, 2000); g.lineTo(-60, 2000); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = 'rgba(0,0,0,0.14)'; g.fillRect(-60, 900, 360, 1100);
+  const S = [430, 470], E = [560, 1180], Hn = [930, 1020];
+  const limb = (A, Bq, w) => { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = w + 24; g.beginPath(); g.moveTo(A[0], A[1]); g.lineTo(Bq[0], Bq[1]); g.stroke(); g.strokeStyle = sk; g.lineWidth = w; g.stroke(); };
+  limb(S, E, 230); limb(E, Hn, 190);
+  // the open hand (palm up, four fingers + a thumb)
+  g.save(); g.translate(Hn[0], Hn[1]); g.rotate(-0.4); g.fillStyle = sk; g.strokeStyle = INK; g.lineWidth = 11; g.beginPath(); g.ellipse(40, 0, 110, 90, 0, 0, 7); g.fill(); g.stroke();
+  for (let i = 0; i < 4; i++) { g.save(); g.translate(130, -60 + 40 * i); g.rotate(-0.1 + 0.05 * i); g.beginPath(); g.ellipse(50, 0, 70, 22, 0, 0, 7); g.fill(); g.stroke(); g.restore(); }
+  g.save(); g.translate(40, -90); g.rotate(-1.0); g.beginPath(); g.ellipse(40, 0, 60, 26, 0, 0, 7); g.fill(); g.stroke(); g.restore(); g.restore();
+  // the sleeve over the shoulder
+  g.fillStyle = sl; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(250, 200); g.quadraticCurveTo(540, 220, 600, 560); g.lineTo(300, 640); g.closePath(); g.fill(); g.stroke();
+  // the lump: rises just under the sleeve
+  const L = [520, 720], R = 135 * k * bob; if (R > 2) { g.fillStyle = 'rgba(0,0,0,0.16)'; g.beginPath(); g.ellipse(L[0] + 30, L[1] + 30, R * 1.0, R * 1.15, 0.2, 0, 7); g.fill();
+    g.fillStyle = sk; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.ellipse(L[0] + 40, L[1], R * 0.95, R * 1.1, 0.2, 0, 7); g.fill(); g.stroke();
+    g.fillStyle = 'rgba(255,255,255,0.35)'; g.beginPath(); g.ellipse(L[0] + 40 - 0.35 * R, L[1] - 0.5 * R, 0.4 * R, 0.25 * R, -0.3, 0, 7); g.fill(); }
+  if (k > 0.3) { g.strokeStyle = '#FFFFFF'; g.lineWidth = 12; g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const aa = -0.6 + 0.55 * i; g.beginPath(); g.moveTo(L[0] + 40 + cos(aa) * 200, L[1] + sin(aa) * 200); g.lineTo(L[0] + 40 + cos(aa) * 270, L[1] + sin(aa) * 270); g.stroke(); } }
   vig(g, 0.35); grain(g, u); }
