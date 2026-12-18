@@ -102,7 +102,7 @@ export default function spec() {
   const FACE = (p, act, o, t0, yawF, fn) => (g, tl, v, t) => { const u = t - t0, P = ACTIONS[act](u, o), H = X.jointAt(p, act, u, o, 'Hd'), yw = yawOf(yawF, u, P), hk = (CAST[p.who] || {}).hk || 0.86;
     g.save(); g.translate(H[0], H[1]); g.scale(p.f * p.sc, p.sc); g.translate(-2.5 * sin(P.lean), 2.5 * cos(P.lean)); g.rotate(P.lean + P.head); g.scale(hk, hk); if (yw < 0) g.scale(-1, 1);
     fn(g, 10.5 * abs(yw), t, P); g.restore(); };
-  const gums = (p, act, o, t0, yaw, col = '#B8182E') => FACE(p, act, o, t0, yaw, (g, x, t, P) => { if ((P.mouth || 0) < 0.3) return; g.fillStyle = col; g.beginPath(); g.ellipse(0.94 * x, 17.3, 4.6, 1.3, 0, 0, 7); g.fill();
+  const gums = (p, act, o, t0, yaw, col = '#B8182E') => FACE(p, act, o, t0, yaw, (g, x, t, P) => { if ((P.mouth || 0) < 0.3) return; g.fillStyle = col; g.beginPath(); g.ellipse(0.94 * x, 18.0, 3.2, 1.1, 0, 0, 7); g.fill();
     g.fillStyle = 'rgba(200,20,40,0.85)'; g.beginPath(); g.ellipse(0.94 * x + 2.4, 21.3, 0.7, 1.1, 0, 0, 7); g.fill(); });
   const blush = (p, act, o, t0, yaw) => FACE(p, act, o, t0, yaw, (g, x) => { g.fillStyle = 'rgba(235,70,80,0.35)'; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(x + s * 9, 7, 4.2, 2.4, 0, 0, 7); g.fill(); } });
   const foam = (p, act, o, t0, yaw, k) => FACE(p, act, o, t0, yaw, (g, x, t) => { const a = typeof k === 'function' ? k(t) : k; if (a <= 0) return; for (const [dx, dy, r] of [[-5.5, 17, 1.8], [5.2, 17.4, 1.5], [-3, 19.5, 1.2], [6.5, 19, 1.1]]) { g.fillStyle = `rgba(255,150,175,${0.9 * a})`; g.beginPath(); g.arc(0.94 * x + dx, dy, r, 0, 7); g.fill(); } });
