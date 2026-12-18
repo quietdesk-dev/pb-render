@@ -66,7 +66,7 @@ function cutaway(g, u, crack, air, bulge) {
     if (r > 1) { g.fillStyle = 'rgba(214,240,255,0.85)'; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.strokeStyle = 'rgba(60,130,190,0.9)'; g.lineWidth = 3; g.stroke(); g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(x - r * 0.35, y - r * 0.35, r * 0.25, 0, 7); g.fill(); } }
   // the eyeball (looks around, pushed up a little by the air)
   const ey = 820 - 30 * bulge, ix = 40 * sin(u * 1.4), iy = 16 * sin(u * 1.1 + 1);
-  g.fillStyle = rad(g, 500, ey - 50, 10, 540, ey, 180, [[0, '#FFFFFF'], [1, '#D8DCE8']]); g.beginPath(); g.arc(540, ey, 172, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 8; g.stroke();
+  g.fillStyle = rad(g, 500, ey - 50, 10, 180, [[0, '#FFFFFF'], [1, '#D8DCE8']], 540, ey); g.beginPath(); g.arc(540, ey, 172, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 8; g.stroke();
   g.fillStyle = '#3A8A5A'; g.beginPath(); g.arc(540 + ix, ey + iy, 70, 0, 7); g.fill(); g.fillStyle = '#141018'; g.beginPath(); g.arc(540 + ix, ey + iy, 32, 0, 7); g.fill();
   g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(518 + ix, ey + iy - 22, 13, 0, 7); g.fill();
   // the thin floor bone between the socket and the sinus
