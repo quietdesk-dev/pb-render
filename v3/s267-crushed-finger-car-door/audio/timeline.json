@@ -1,0 +1,632 @@
+{
+ "s267_001": {
+  "start": 0.0,
+  "end": 3.985,
+  "onsets": [],
+  "text": "This guy slammed a car door and lost his fingernail. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "slammed",
+    0.576,
+    0.926
+   ],
+   [
+    "a",
+    0.951,
+    1.001
+   ],
+   [
+    "car",
+    1.076,
+    1.351
+   ],
+   [
+    "door",
+    1.401,
+    1.651
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "lost",
+    1.826,
+    2.051
+   ],
+   [
+    "his",
+    2.076,
+    2.201
+   ],
+   [
+    "fingernail.",
+    2.251,
+    2.76
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "what",
+    3.301,
+    3.426
+   ],
+   [
+    "happened.",
+    3.476,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s267_002": {
+  "start": 3.985,
+  "end": 7.595,
+  "onsets": [],
+  "text": "On a hot day, he runs to the car with a big tub of ice cream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    4.301,
+    4.401
+   ],
+   [
+    "a",
+    4.426,
+    4.451
+   ],
+   [
+    "hot",
+    4.501,
+    4.751
+   ],
+   [
+    "day,",
+    4.801,
+    4.976
+   ],
+   [
+    "he",
+    5.026,
+    5.126
+   ],
+   [
+    "runs",
+    5.201,
+    5.526
+   ],
+   [
+    "to",
+    5.576,
+    5.626
+   ],
+   [
+    "the",
+    5.651,
+    5.726
+   ],
+   [
+    "car",
+    5.801,
+    6.126
+   ],
+   [
+    "with",
+    6.176,
+    6.276
+   ],
+   [
+    "a",
+    6.301,
+    6.351
+   ],
+   [
+    "big",
+    6.426,
+    6.59
+   ],
+   [
+    "tub",
+    6.676,
+    6.851
+   ],
+   [
+    "of",
+    6.876,
+    6.926
+   ],
+   [
+    "ice",
+    6.976,
+    7.2
+   ],
+   [
+    "cream.",
+    7.251,
+    7.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s267_003": {
+  "start": 7.595,
+  "end": 11.065,
+  "onsets": [],
+  "text": "He jumps in and slams the door, with his fingertips still in it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.976,
+    8.051
+   ],
+   [
+    "jumps",
+    8.101,
+    8.426
+   ],
+   [
+    "in",
+    8.501,
+    8.601
+   ],
+   [
+    "and",
+    8.626,
+    8.701
+   ],
+   [
+    "slams",
+    8.776,
+    9.176
+   ],
+   [
+    "the",
+    9.226,
+    9.276
+   ],
+   [
+    "door,",
+    9.326,
+    9.576
+   ],
+   [
+    "with",
+    9.626,
+    9.701
+   ],
+   [
+    "his",
+    9.726,
+    9.851
+   ],
+   [
+    "fingertips",
+    9.901,
+    10.401
+   ],
+   [
+    "still",
+    10.451,
+    10.676
+   ],
+   [
+    "in",
+    10.726,
+    10.801
+   ],
+   [
+    "it.",
+    10.851,
+    10.901
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s267_004": {
+  "start": 11.065,
+  "end": 15.585,
+  "onsets": [],
+  "text": "At the ER, his fingertip throbs, and the nail turns dark purple.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    11.476,
+    11.551
+   ],
+   [
+    "the",
+    11.576,
+    11.676
+   ],
+   [
+    "ER,",
+    11.751,
+    12.276
+   ],
+   [
+    "his",
+    12.326,
+    12.451
+   ],
+   [
+    "fingertip",
+    12.501,
+    12.901
+   ],
+   [
+    "throbs,",
+    12.976,
+    13.426
+   ],
+   [
+    "and",
+    13.476,
+    13.551
+   ],
+   [
+    "the",
+    13.576,
+    13.626
+   ],
+   [
+    "nail",
+    13.676,
+    13.95
+   ],
+   [
+    "turns",
+    14.026,
+    14.401
+   ],
+   [
+    "dark",
+    14.476,
+    14.7
+   ],
+   [
+    "purple.",
+    14.826,
+    15.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s267_005": {
+  "start": 15.585,
+  "end": 19.315,
+  "onsets": [],
+  "text": "Under the nail, the bone tip is cracked, and the skin is split open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Under",
+    15.845,
+    16.045
+   ],
+   [
+    "the",
+    16.095,
+    16.145
+   ],
+   [
+    "nail,",
+    16.195,
+    16.545
+   ],
+   [
+    "the",
+    16.595,
+    16.645
+   ],
+   [
+    "bone",
+    16.695,
+    17.02
+   ],
+   [
+    "tip",
+    17.07,
+    17.22
+   ],
+   [
+    "is",
+    17.245,
+    17.345
+   ],
+   [
+    "cracked,",
+    17.42,
+    17.77
+   ],
+   [
+    "and",
+    17.82,
+    17.895
+   ],
+   [
+    "the",
+    17.92,
+    17.97
+   ],
+   [
+    "skin",
+    18.045,
+    18.37
+   ],
+   [
+    "is",
+    18.42,
+    18.495
+   ],
+   [
+    "split",
+    18.545,
+    18.77
+   ],
+   [
+    "open.",
+    18.82,
+    19.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s267_006": {
+  "start": 19.315,
+  "end": 22.235,
+  "onsets": [],
+  "text": "The doctor numbs his finger and takes off the whole nail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.645,
+    19.695
+   ],
+   [
+    "doctor",
+    19.745,
+    20.07
+   ],
+   [
+    "numbs",
+    20.12,
+    20.32
+   ],
+   [
+    "his",
+    20.345,
+    20.47
+   ],
+   [
+    "finger",
+    20.545,
+    20.845
+   ],
+   [
+    "and",
+    20.895,
+    20.97
+   ],
+   [
+    "takes",
+    21.02,
+    21.22
+   ],
+   [
+    "off",
+    21.27,
+    21.44
+   ],
+   [
+    "the",
+    21.495,
+    21.545
+   ],
+   [
+    "whole",
+    21.595,
+    21.845
+   ],
+   [
+    "nail.",
+    21.895,
+    22.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s267_007": {
+  "start": 22.235,
+  "end": 24.695,
+  "onsets": [],
+  "text": "Then she stitches the split skin under it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    22.62,
+    22.795
+   ],
+   [
+    "she",
+    22.845,
+    22.92
+   ],
+   [
+    "stitches",
+    22.97,
+    23.32
+   ],
+   [
+    "the",
+    23.37,
+    23.42
+   ],
+   [
+    "split",
+    23.47,
+    23.77
+   ],
+   [
+    "skin",
+    23.845,
+    24.145
+   ],
+   [
+    "under",
+    24.195,
+    24.47
+   ],
+   [
+    "it.",
+    24.52,
+    24.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s267_008": {
+  "start": 24.695,
+  "end": 29.21,
+  "onsets": [],
+  "text": "Now his mom keeps the fingernail in a jar, right next to his baby teeth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.02,
+    25.295
+   ],
+   [
+    "his",
+    25.345,
+    25.47
+   ],
+   [
+    "mom",
+    25.545,
+    25.895
+   ],
+   [
+    "keeps",
+    25.945,
+    26.17
+   ],
+   [
+    "the",
+    26.22,
+    26.27
+   ],
+   [
+    "fingernail",
+    26.345,
+    26.87
+   ],
+   [
+    "in",
+    26.92,
+    26.97
+   ],
+   [
+    "a",
+    26.995,
+    27.02
+   ],
+   [
+    "jar,",
+    27.07,
+    27.57
+   ],
+   [
+    "right",
+    27.72,
+    27.895
+   ],
+   [
+    "next",
+    27.92,
+    28.145
+   ],
+   [
+    "to",
+    28.17,
+    28.22
+   ],
+   [
+    "his",
+    28.245,
+    28.37
+   ],
+   [
+    "baby",
+    28.42,
+    28.695
+   ],
+   [
+    "teeth.",
+    28.77,
+    29.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
