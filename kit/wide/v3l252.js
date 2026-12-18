@@ -110,7 +110,7 @@ export default function spec() {
   // ---------- V5 "smacks him in the eye." (field_a, hard cut): the ball hits his eye/cheek, squashes, bounces off down to the grass; the head snaps back ----------
   const tHit = w(2, 'smacks') + 0.05, o5 = { at: tHit - c4 }, p5 = standOn(X, FD, 'field', 'hero', 'hit252', o5, 1), z5 = X.headZ(p5, 420), CP = FPT(p5, 'hit252', o5, c4, 0.15, 2, 4), rB = 0.62 * p5.r, SB = 1;   // eye 1 is on the screen-right at yaw 0.15: the ball comes from the right (where he faces)
   const ballHit = (t) => { const C = CP(tHit); if (t <= tHit) { const kk = cl((t - c4) / (tHit - c4)); return [lerp(C[0] + SB * 900, C[0] + SB * 0.85 * rB, kk), lerp(C[1] - 160, C[1], kk), 1]; }
-    if (t < tHit + 0.07) return [C[0] + SB * 0.7 * rB, C[1], 0.72]; const u = t - tHit - 0.07; return [C[0] + SB * (0.85 * rB + 900 * u), C[1] - 500 * u + 2600 * u * u, 1]; };
+    if (t < tHit + 0.07) return [C[0] + SB * 0.7 * rB, C[1], 0.72]; const u = t - tHit - 0.07; return [C[0] + SB * (0.85 * rB + 2600 * u), C[1] - 700 * u + 6000 * u * u, 1]; };   // run-3 fix: a fast bounce that drops (run 2 hung by his head ~0.4 s)
   X.shot(FD, c4, c5, { label: '5 the ball smacks him in the eye', cam: X.KC(c4, [[c4, p5.hx + 0.6 * p5.r, p5.hy + 1.4 * p5.r, z5 * 0.98], [c5, p5.hx + 0.5 * p5.r, p5.hy + 1.4 * p5.r, z5 * 1.04]]),
     people: [{ ...X.who('me', p5, [[c4, 'hit252', o5]]), yaw: 0.15 }] });
   X.tops(c4, min(c5, tHit + 0.5), [(g, tl, v, t) => { const b = ballHit(t), dx = t < tHit ? -SB : 0.6 * SB, dy = t < tHit ? 0.15 : 0.2; if (t < tHit) B.speedLines(g, b[0], b[1], dx, dy, 2.2 * rB, rB, 1);
@@ -178,9 +178,9 @@ export default function spec() {
     people: [{ ...X.who('me', p16, [[c15, 'sniff252', q16.o]]), yaw: 0.5 }] });
   X.tops(c15, tGag, [puffAt(p16, 'sniff252', q16.o, c15, 0.5, () => 1, () => false)]);
   // ---------- V17 THE GAG, HARD CUT (music stops) "So he sniffs through every class, and nobody sits near him." (class_orb, 46 deg): empty desks all around ----------
-  const CO = 'class_orb', OR2 = X.orbit(CO, tGag, END, { yaw0: 0, u: (x) => 0.92 - 0.92 * ss(x) }) /* full 1: 46 deg read < 45 after the settle -> 50 deg */, sn = [w(8, 'sniffs') - tGag - 0.05, w(8, 'class') - tGag + 0.1, w(8, 'near') - tGag];
+  const CO = 'class_orb', OR2 = X.orbit(CO, tGag, END, { yaw0: 0, u: (x) => 0.92 * ss(x) }) /* run-3 fix: END on the 3/4 side (42 deg) where the empty desks beside him show; full 1: 46 deg read < 45 -> 50 deg */, sn = [w(8, 'sniffs') - tGag - 0.05, w(8, 'class') - tGag + 0.1, w(8, 'near') - tGag];
   const o17 = { sniffs: sn, desk: 1, ex: 'tired' }, p17 = X.place(CO, desk(CO), 'hero', 'sniff252', o17, 0.25, 1), z17 = X.headZ(p17, 360); sit(CO, { p: p17, act: 'sniff252', o: o17 });
-  X.shot(CO, tGag, END, { label: '17 gag: he sniffs through class, nobody sits near him (orbit)', so: OR2.so, cam: X.KC(tGag, [[tGag, p17.hx, p17.hy + 1.5 * p17.r, z17 * 0.98], [END, p17.hx, p17.hy + 1.6 * p17.r, z17 * 1.02]]),
+  X.shot(CO, tGag, END, { label: '17 gag: he sniffs through class, nobody sits near him (orbit)', so: OR2.so, cam: X.KC(tGag, [[tGag, p17.hx, p17.hy + 1.5 * p17.r, z17 * 1.0], [END, p17.hx, p17.hy + 1.3 * p17.r, z17 * 0.84]]),
     people: [{ ...X.who('me', p17, [[tGag, 'sniff252', o17]], { clipBelow: 2012 }), yawAt: OR2.yawAt }] });
   X.tops(tGag, END, [puffAt(p17, 'sniff252', o17, tGag, OR2.yawAt, () => 1, () => false)]);
   // ---------- plates: seats ----------
