@@ -33,12 +33,14 @@ ACTIONS.woozy274 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoul
 // stagger274: walking in unsteady, the front hand out for balance, a sway; at o.buck the knees start to go
 ACTIONS.stagger274 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), sw = sin(t * 4.2), bk = ss((t - (o.buck ?? 9)) / 0.4); P.lean += 0.12 + 0.07 * sw + 0.08 * bk; P.rx += 4 * sw; P.head += 0.12 + 0.06 * sin(t * 3.1);
   reach(P, 'F', [S[0] + 46, S[1] + 22 + 4 * sw], 0.5); P.hF = 'open'; reach(P, 'B', [S[0] + 12, S[1] + 54], 0.2); P.ex = 'dizzy'; P.mouth = 0.4; return P; };
+// armsDown: lying on his back, both arms along his body, the hands by the hip on the rug (never across the face)
+const armsDown = (P) => { reach(P, 'F', [P.rx - 10, -9], 1.6); P.hF = 'open'; reach(P, 'B', [P.rx - 18, -6], 1.6); P.hB = 'open'; };
 // out274: flat on the rug, out cold, knees up (the fall's end pose)
-ACTIONS.out274 = (t, o = {}) => { const P = ACTIONS.fall(3 + 0.4 * max(0, t), {}); legTo(P, 'F', [P.rx + 46, -1]); legTo(P, 'B', [P.rx + 58, -1]); P.head += 0.04 * sin(t * 1.7); P.ex = 'asleep'; P.mouth = 0.15; return P; };
+ACTIONS.out274 = (t, o = {}) => { const P = ACTIONS.fall(3 + 0.4 * max(0, t), {}); armsDown(P); legTo(P, 'F', [P.rx + 46, -1]); legTo(P, 'B', [P.rx + 58, -1]); P.head += 0.04 * sin(t * 1.7); P.ex = 'asleep'; P.mouth = 0.15; return P; };
 // legsUp274 {f0, f1, at, wake}: on the rug; at o.at his feet go from the floor (knees up) up onto the couch seat (f1 = rig target), eyes open at o.wake
 const liftK = (t, at) => ss((t - at) / 0.7);
 ACTIONS.legsUp274 = (t, o = {}) => { const P = ACTIONS.fall(3 + 0.4 * max(0, t), {}), k = liftK(t, o.at ?? 0.2), F0 = [P.rx + 46, -1], F1 = o.f1 || [P.rx + 80, -60];
-  legTo(P, 'F', [lerp(F0[0], F1[0], k), lerp(F0[1], F1[1], k)]); legTo(P, 'B', [lerp(F0[0] + 12, F1[0] + 9, k), lerp(F0[1], F1[1] + 2, k)]);
+  armsDown(P); legTo(P, 'F', [lerp(F0[0], F1[0], k), lerp(F0[1], F1[1], k)]); legTo(P, 'B', [lerp(F0[0] + 12, F1[0] + 9, k), lerp(F0[1], F1[1] + 2, k)]);
   P.ex = t < (o.wake ?? 9) ? 'asleep' : (t < (o.wake ?? 9) + 0.35 ? 'tired' : 'curious'); P.mouth = 0.15; return P; };
 // kneel274 {a0, a1, at}: mom on one knee on the rug, both hands on his ankles (rig targets a0 -> a1 with the same easing as his legs)
 ACTIONS.kneel274 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), k = liftK(t, o.at ?? 0.2), A0 = o.a0 || [40, -30], A1 = o.a1 || [40, -60], A = [lerp(A0[0], A1[0], k), lerp(A0[1], A1[1], k)];
