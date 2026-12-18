@@ -10,7 +10,7 @@ import { reach, shoulderOf, legTo } from './people.js';
 import * as B from '../lib/boards273.js';
 import { penlight } from '../lib/boards272.js';
 import { ivBag } from '../lib/boards262.js';
-const ANG = ['yard_a', 'er2_c', 'yard_c_dusk', 'street_c', 'street_a', 'class_orb', 'car_d', 'car_p', 'er2_w', 'er2_a_night', 'er2_b_night', 'bed_teen_b'];
+const ANG = ['yard_a', 'er2_c', 'yard_c_dusk', 'street_c', 'street_b', 'class_orb', 'car_d', 'living_orb', 'er2_w', 'er2_a_night', 'er2_b_night', 'bed_teen_b'];
 const X = await S0('s273-put-on-shoes-spider', ANG);
 const { sin, cos, max, min, PI, abs, atan2, hypot } = Math;
 const HE = REAL_CAST.guyC;
@@ -102,14 +102,14 @@ export default function spec() {
   X.whip(c4, { dx: 150 });
   X.shot(SC, c4, c5, { label: '5 walking to school', cam: X.KC(c4, [[c4, hx5(c4) - 0.5 * p5.r, p5.hy + 1.8 * p5.r, z5 * 0.97], [c5, hx5(c5) - 0.5 * p5.r, p5.hy + 1.7 * p5.r, z5 * 1.04, (u) => u]]),
     people: [{ ...X.who('me', p5, [[T5, 'walk273', W5]]), yaw: 0.4 }] });
-  // ---------- V6 "he feels a sharp" (street_a, behind the car hood, waist-up): he stops with a jolt, looks down at his foot ----------
-  const SA = 'street_a', o6 = { at: w(3, 'sharp') - c5 }, p6 = standOn(X, SA, 'hood', 'hero', 'flinch273', o6, 1), z6 = X.headZ(p6, 440);
+  // ---------- V6 "he feels a sharp" (street_b, the crosswalk curb, waist-up by crop; 52 deg from street_c): he stops with a jolt, looks down at his foot ----------
+  const SA = 'street_b', o6 = { at: w(3, 'sharp') - c5 }, p6 = standOn(X, SA, 'curb', 'hero', 'flinch273', o6, 1), z6 = X.headZ(p6, 440);
   X.whip(c5, { dx: -150 });
-  X.shot(SA, c5, c6, { label: '6 a sharp... he stops, looks down at his foot', cam: X.KC(c5, [[c5, p6.hx, p6.hy + (960 - 800) / z6, z6 * 0.97], [c6, p6.hx, p6.hy + (960 - 800) / z6, z6 * 1.04]]),
-    people: [{ ...X.who('me', p6, [[c5, 'flinch273', o6]]), yaw: 0.3 }], fore: [layer(SA, 'car')] });
+  X.shot(SA, c5, c6, { label: '6 a sharp... he stops, looks down at his foot', cam: X.KC(c5, [[c5, p6.hx - 0.3 * p6.r, p6.hy + (960 - 1000) / z6, z6 * 0.97], [c6, p6.hx - 0.3 * p6.r, p6.hy + (960 - 1000) / z6, z6 * 1.04]]),
+    people: [{ ...X.who('me', p6, [[c5, 'flinch273', o6]]), yaw: 0.3 }] });
   // ---------- V7 [board] "pinch on his toe." (the red sneaker on the sidewalk: a stab burst at the toe on 'pinch') ----------
   X.whip(c6, { zoom: 0.16 });
-  X.board(B.pinchBoard, c6, c7, { label: '7 board: a sharp pinch on his toe', bg: '#D8D2C6', diagram: false, o: { pinch: w(3, 'pinch') - c6 + 0.02 }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 1000, 1.06]], false) });
+  X.board(B.pinchBoard, c6, c7, { label: '7 board: a sharp pinch on his toe', bg: '#D8D2C6', o: { pinch: w(3, 'pinch') - c6 + 0.02 }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 1000, 1.06]], false) });
   // ---------- V8 ORBIT "In class, a cramp starts in his foot" (class_orb): at his desk, both hands drop to his leg, pain; the camera travels round him ----------
   const CO = 'class_orb', OR = X.orbit(CO, c7, c8, { yaw0: 0.6, yawK: 0.5 }), o8 = { seated: 1, at: w(4, 'cramp') - c7 }, p8 = X.place(CO, desk(CO), 'hero', 'cramp273', o8, 0.25, 1), z8 = X.headZ(p8, 440); sit(CO, { p: p8, act: 'cramp273', o: o8 });
   X.whip(c7, { dx: 150 });
@@ -123,11 +123,11 @@ export default function spec() {
   X.whip(c9, { dx: -150 });
   X.shot(CDd, c9, c10, { label: '10 his mom picks him up (driving)', cam: X.KC(c9, [[c9, pD10.hx, pD10.hy + 0.25 * pD10.r, zD10 * 0.97], [c10, pD10.hx, pD10.hy + 0.2 * pD10.r, zD10 * 1.05]]),
     people: [X.who('mom', pD10, [[c9 - 1, qD.act, qD.o]])], fore: [layer(CDd, 'dash')] });
-  // ---------- V11 "and his belly is hard as a rock." (car_p, passenger): both hands on his belly, the fist knocks it on 'hard' + 'rock' ----------
-  const CP = 'car_p', o11 = { knocks: [w(5, 'hard') - c10, w(5, 'rock') - c10] }, q11 = sit(CP, carRider(X, CP, 'hero', -1, 'belly273', o11)), p11 = q11.p, z11 = X.headZ(p11, 420), h11 = jW(p11, 'belly273', q11.o, c10);
+  // ---------- V11 ORBIT "and his belly is hard as a rock." (living_orb, home on the couch): both hands on his belly, the fist knocks it on 'hard' + 'rock' ----------
+  const LO = 'living_orb', OR11 = X.orbit(LO, c10, c11, { yaw0: 0.15 }), q11 = seated(LO, 'couchHip2', 'hero', 'belly273', { knocks: [w(5, 'hard') - c10, w(5, 'rock') - c10] }), p11 = q11.p, z11 = X.headZ(p11, 400), h11 = jW(p11, 'belly273', q11.o, c10);
   X.whip(c10, { dx: 150 });
-  X.shot(CP, c10, c11, { label: '11 his belly is hard as a rock (he knocks on it)', cam: X.KC(c10, [[c10, p11.hx, p11.hy + 0.45 * p11.r, z11 * 0.97], [c11, p11.hx, p11.hy + 0.4 * p11.r, z11 * 1.05]]),
-    people: [X.who('me', p11, [[c10, 'belly273', q11.o]])], fore: [layer(CP, 'dash')] });
+  X.shot(LO, c10, c11, { label: '11 orbit: home, his belly is hard as a rock (he knocks on it)', so: OR11.so, cam: X.KC(c10, [[c10, p11.hx + 0.4 * p11.r, p11.hy + 1.4 * p11.r, z11 * 0.97], [c11, p11.hx + 0.4 * p11.r, p11.hy + 1.5 * p11.r, z11 * 1.02]]),
+    people: [{ ...X.who('me', p11, [[c10, 'belly273', q11.o]], { clipBelow: p11.hy + 3.2 * p11.r }), yawAt: OR11.yawAt }] });
   X.tops(c10, c11, [(g, tl, v, t) => { const k = q11.o.knocks.reduce((a, s) => max(a, 1 - min(1, abs(t - c10 - s) / 0.12)), 0); if (k > 0) { const h = h11(t); glow(g, h[0] + 0.15 * p11.r * p11.f, h[1], 0.6 * p11.r, 'rgba(255,230,120,1)', 0.7 * k); } }]);
   // ---------- V12 "In the ER, doctors" (er2_w): the doctor, standing straight, shines a penlight down at his foot ----------
   const EW = 'er2_w', oD = {}, pD = X.place(EW, 'nurse', 'doc', 'light273', oD, 0.25, -1), zD = X.headZ(pD, 430), hD = jW(pD, 'light273', oD, c11);
@@ -144,30 +144,30 @@ export default function spec() {
   X.key(c12, c13, 'foot', () => [fx13 - 150 * s13, fy13 + 20 * s13, fx13 + 470 * s13, fy13 + 420 * s13]);
   // ---------- V14 [board] "A black widow had been hiding in his shoe" (inside the sneaker, cut away: the black widow in the toe) ----------
   X.whip(c13, { zoom: 0.16 });
-  X.board(B.widowBoard, c13, c14, { label: '14 board: a black widow hiding in his shoe', bg: '#1A1E5A', diagram: false, o: { glint: w(7, 'widow') - c13 }, cam: X.KC(c13, [[c13, 540, 1000, 1.0], [c14, 560, 1080, 1.1]], false) });
+  X.board(B.widowBoard, c13, c14, { label: '14 board: a black widow hiding in his shoe', bg: '#1A1E5A', o: { glint: w(7, 'widow') - c13 }, cam: X.KC(c13, [[c13, 540, 1000, 1.0], [c14, 560, 1080, 1.1]], false) });
   // ---------- V15 "all night. He spends the night" (er2_a_night): propped up in the ER bed, pain, the city dark outside ----------
   const EA = 'er2_a_night', o15 = { seated: 1, bed: 1 }, p15 = propped(EA, 'hero', 'er273', o15, 1, 1.7), z15 = X.headZ(p15, 430); sit(EA, { p: p15, act: 'er273', o: o15 });
   X.whip(c14, { dx: -150 });
   X.shot(EA, c14, c15, { label: '15 he spends the night in the ER (propped up)', cam: X.KC(c14, [[c14, p15.hx - 0.2 * p15.r, p15.hy + 1.2 * p15.r, z15 * 0.97], [c15, p15.hx - 0.2 * p15.r, p15.hy + 1.15 * p15.r, z15 * 1.05]]),
     people: [{ ...X.who('me', p15, [[c14, 'er273', o15]]), yaw: 0.4 }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V16 "getting medicine for the pain." (er2_b_night): the nurse, standing straight, squeezes the IV bag ----------
-  const EB = 'er2_b_night', pN0 = X.place(EB, 'nurse', 'nurse', 'iv273', {}, 0.25, 1), HK = [pN0.hx + 1.75 * pN0.r * pN0.f, pN0.hy - 0.55 * pN0.r], sB = pN0.r / 150;
-  const oN = { tgt: toRig(pN0, [HK[0] - 0.42 * pN0.r * pN0.f, HK[1] + 0.6 * pN0.r]) }, pN = X.place(EB, 'nurse', 'nurse', 'iv273', oN, 0.25, 1), zN = X.headZ(pN, 420);
+  const EB = 'er2_b_night', pN0 = X.place(EB, 'nurse', 'nurse', 'iv273', {}, 0.25, -1), HK = [pN0.hx + 1.75 * pN0.r * pN0.f, pN0.hy - 0.55 * pN0.r], sB = pN0.r / 150;
+  const oN = { tgt: toRig(pN0, [HK[0] - 0.42 * pN0.r * pN0.f, HK[1] + 0.6 * pN0.r]) }, pN = X.place(EB, 'nurse', 'nurse', 'iv273', oN, 0.25, -1), zN = X.headZ(pN, 420);
   X.whip(c15, { dx: 150 });
   X.shot(EB, c15, tGag, { label: '16 medicine: the nurse squeezes the IV bag', so: { under: (g, tl, v, t) => ivBag(g, HK[0], HK[1], sB, t) }, cam: X.KC(c15, [[c15, (pN.hx + HK[0]) / 2, pN.hy + 0.6 * pN.r, zN * 0.97], [tGag, (pN.hx + HK[0]) / 2, pN.hy + 0.55 * pN.r, zN * 1.04]]),
     people: [{ ...X.who('nurse', pN, [[c15, 'iv273', oN]], { clipBelow: pN.hy + 3.45 * pN.r }), yaw: 0.4 }], fore: [layer(EB, 'mid')] });
   X.key(c15, tGag, 'iv', () => [HK[0] - 0.45 * pN.r, HK[1], HK[0] + 0.45 * pN.r, HK[1] + 1.25 * pN.r]);
   // ---------- V17 THE GAG, HARD CUT (music stops) "Now he wears his shoes to bed," (bed_teen_b): asleep, smiling; his red sneakers poke up at the foot of the blanket ----------
   const BB = 'bed_teen_b', p17 = X.place(BB, 'lieHead', 'hero', 'sleep273', {}, 0.25, 1), LH = pt(BB, 'lieHead'), LC = pt(BB, 'lieChest'), ax = [LC[0] - LH[0], LC[1] - LH[1]], aL = hypot(ax[0], ax[1]), dv = [ax[0] / aL, ax[1] / aL];
-  const FT = [p17.hx + dv[0] * 6.0 * p17.r, p17.hy + dv[1] * 6.0 * p17.r], aF = atan2(dv[1], dv[0]) - PI / 2, sF = p17.r / 210, nv = [-dv[1], dv[0]];
+  const FT = [p17.hx + dv[0] * 5.0 * p17.r, p17.hy + dv[1] * 5.0 * p17.r], aF = atan2(dv[1], dv[0]) - PI / 2, sF = p17.r / 210, nv = [-dv[1], dv[0]];
   const L17 = min(p17.hx, FT[0]) - 1.5 * p17.r, R17 = max(p17.hx, FT[0]) + 1.6 * p17.r, z17 = min(X.headZ(p17, 360), 1080 / (R17 - L17)), cx17 = (L17 + R17) / 2, cy17 = (p17.hy + FT[1]) / 2 + 0.2 * p17.r;
-  const shoes = (g, tl, v, t) => { [[-0.35, 0], [0.4, 0.6]].forEach(([o, ph]) => { const x = FT[0] + nv[0] * o * p17.r, y = FT[1] + nv[1] * o * p17.r; B.sneaker(g, x, y, sF, aF + 0.05 * sin(t * 1.5 + ph), B.RED); }); };
+  const shoes = (g, tl, v, t) => { [[-0.32, 0], [0.32, 0.6]].forEach(([o, ph]) => { const x = FT[0] + nv[0] * o * p17.r, y = FT[1] + nv[1] * o * p17.r; B.sneaker(g, x, y, sF, aF + 0.05 * sin(t * 1.5 + ph), B.RED); }); };
   X.shot(BB, tGag, c17, { label: '17 gag: now he wears his shoes to bed', cam: X.KC(tGag, [[tGag, cx17, cy17, z17 * 0.98], [c17, cx17, cy17 - 6, z17 * 1.04]]),
     people: [{ ...X.who('me', p17, [[tGag, 'sleep273', {}]], { clipBelow: p17.hy + 0.95 * p17.r }), front: true }], fore: [layer(BB, 'blanket'), shoes] });
   X.key(tGag, c17, 'shoes', () => [FT[0] - 1.2 * p17.r, FT[1] - 1.2 * p17.r, FT[0] + 1.2 * p17.r, FT[1] + 1.2 * p17.r]);
   // ---------- V18 [gag board] "so nothing can move in." (the foot of his bed: a little black widow with a suitcase walks up, the shoe wiggles, she walks away) ----------
   X.whip(c17, { dx: 150 });
-  X.board(B.tenantBoard, c17, END, { label: '18 gag board: nothing can move in (the spider with a suitcase walks away)', bg: '#2A3A9A', diagram: false, o: { bump: w(9, 'move') - c17, turn: w(9, 'move') - c17 + 0.3 }, cam: X.KC(c17, [[c17, 600, 1000, 1.05], [END, 620, 1010, 1.12]], false) });
+  X.board(B.tenantBoard, c17, END, { label: '18 gag board: nothing can move in (the spider with a suitcase walks away)', bg: '#2A3A9A', diagram: false, o: { bump: w(9, 'move') - c17, turn: w(9, 'move') - c17 + 0.3 }, cam: X.KC(c17, [[c17, 680, 1020, 1.15], [END, 700, 1030, 1.22]], false) });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
