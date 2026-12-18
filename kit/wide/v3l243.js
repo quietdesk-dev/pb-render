@@ -42,7 +42,7 @@ ACTIONS.sitGasp243 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'scar
   P.lean += 0.12 + 0.04 * br; reach(P, 'F', [Hd[0] + 0.55 * R, Hd[1] + 1.55 * R], 0); P.hF = 'palm'; reach(P, 'B', [S[0] + 30, S[1] + 62], 0.3); P.hB = 'open'; P.ex = 'scared'; P.mouth = 0.5 + 0.3 * br; return P; };
 // V13/V14: standing, gasping, the front hand on the side of his neck (the neck243 target: a natural elbow), leaning
 ACTIONS.standGasp243 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'scared' }), Hd = headOf(P), S = shoulderOf(P), br = abs(sin(t * 6));
-  P.lean += (o.lean ?? 0.08) + 0.03 * br; reach(P, 'F', [Hd[0] + 0.85 * R, Hd[1] + 1.45 * R + 2 * br], 0); P.hF = 'palm'; reach(P, 'B', [S[0] + 14, S[1] + 56], 0.2); P.ex = 'scared'; P.mouth = 0.55 + 0.3 * br; return P; };
+  P.lean += (o.lean ?? 0.08) + 0.03 * br; reach(P, 'F', [Hd[0] + (o.tx ?? 0.85) * R, Hd[1] + 1.45 * R + 2 * br], 0); P.hF = 'palm'; reach(P, 'B', [S[0] + 14, S[1] + 56], 0.2); P.ex = 'scared'; P.mouth = 0.55 + 0.3 * br; return P; };
 // V18: the little brother scrubs (the brush is drawn by the spec at his front hand, the head of it at his mouth corner)
 ACTIONS.scrub243 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { ex: 'determined' }), Hd = headOf(P), S = shoulderOf(P), sc = sin(t * 19);
   reach(P, 'F', [Hd[0] + 1.25 * R + 5 * sc, Hd[1] + 0.95 * R + 1.5 * sc], 0); P.hF = 'grip'; reach(P, 'B', [S[0] + 12, S[1] + 54], 0.2); P.ex = 'determined'; P.mouth = 0.3; P.head += 0.02 * sc; return P; };
@@ -133,7 +133,7 @@ export default function spec() {
     people: [X.who('me', p13, [[tL7 - 0.6, 'standGasp243', G13]])], fore: [layer(BN, 'vanity'), neckGlow(p13, 'standGasp243', G13, tL7 - 0.6)] });
   X.tops(tL7, tAnd7, [puff(p13, 'standGasp243', G13, tL7 - 0.6, tL7 - 2)]);
   // ---------- V14 he can barely breathe: stumbling behind the couch, hand at his neck (living_b) ----------
-  const LB = 'living_b', G14 = { lean: 0.14 }, p14 = standOn(X, LB, 'behind', 'hero', 'standGasp243', G14, 1), z14 = X.headZ(p14, 400), hip14 = X.jointAt(p14, 'standGasp243', 0, G14, 'H')[1] + 0.3 * p14.r;
+  const LB = 'living_b', G14 = { lean: 0.06, tx: 1.05 }, p14 = standOn(X, LB, 'behind', 'hero', 'standGasp243', G14, 1), z14 = X.headZ(p14, 400), hip14 = X.jointAt(p14, 'standGasp243', 0, G14, 'H')[1] + 0.3 * p14.r;
   X.whip(tAnd7, { dx: -150 });
   X.shot(LB, tAnd7, tL8, { label: '14 he can barely breathe (behind the couch, hand at his neck)', cam: X.KC(tAnd7, [[tAnd7, p14.hx + 0.3 * p14.r, p14.hy + 1.3 * p14.r, z14 * 0.96], [tL8, p14.hx + 0.3 * p14.r, p14.hy + 1.25 * p14.r, z14 * 1.04]]),
     people: [X.who('me', p14, [[tAnd7 - 0.4, 'standGasp243', G14]], { clipBelow: hip14 })], fore: [layer(LB, 'couch'), neckGlow(p14, 'standGasp243', G14, tAnd7 - 0.4)] });
