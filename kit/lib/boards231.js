@@ -104,7 +104,7 @@ export function meatBoard(g, u, o = {}) {
   g.fillStyle = lin(g, 0, 0, 0, 1100, [[0, '#7FD0F0'], [1, '#CDEFFF']]); g.fillRect(0, 0, 1080, 1100);
   g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 6; for (let x = 0; x < 1080; x += 135) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 1100); g.stroke(); } for (let y = 0; y < 1100; y += 135) { g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }
   glow(g, 260, 240, 460, 'rgba(255,250,220,0.95)', 0.6);
-  g.fillStyle = lin(g, 0, 1100, 0, 1920, [[0, '#E8C080'], [1, '#B8864A']]); g.fillRect(0, 1060, 1080, 860); g.fillStyle = 'rgba(255,255,255,0.25)'; g.fillRect(0, 1060, 1080, 18);
+  g.fillStyle = lin(g, 0, 880, 0, 1920, [[0, '#E8C080'], [1, '#B8864A']]); g.fillRect(0, 860, 1080, 1060); g.fillStyle = 'rgba(255,255,255,0.25)'; g.fillRect(0, 860, 1080, 18);
   // the cutting board with a steak + a burger
   const s = 1 + 0.03 * u; g.save(); g.translate(600, 1120); g.scale(s, s);
   g.fillStyle = '#9A6438'; rr(g, -380, -150, 760, 330, 50); g.fill(); g.fillStyle = '#B87A48'; rr(g, -370, -160, 740, 300, 46); g.fill(); g.fillStyle = 'rgba(90,50,20,0.3)'; for (let i = 0; i < 6; i++) g.fillRect(-340, -120 + i * 44, 680, 4);
