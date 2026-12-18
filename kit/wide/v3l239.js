@@ -25,8 +25,8 @@ const BEL = (S, k = 0) => [S[0] + 22 - 4 * k, S[1] + 74 + 10 * k];
 // game239 {bellyAt, ex}: seated, the controller in the front hand, thumbs mashing; from bellyAt the back hand presses his belly, a wince pulse
 ACTIONS.game239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), b = o.bellyAt == null ? 0 : ss((t - o.bellyAt) / 0.3), w = b * max(0, sin(t * 5.5));
   P.lean += 0.08 + 0.05 * w + 0.02 * sin(t * 2.3); P.head = 0.04 + 0.06 * w + 0.02 * sin(t * 2.1);
-  holdAt(P, 'F', 'pad239', [S[0] + 32, S[1] + 50 + 1.2 * sin(t * 13)], 0); P.grips.push({ side: 'F', name: 'pad239' });
-  const pad = [S[0] + 26, S[1] + 52 + 1.2 * sin(t * 13)], bel = BEL(S); reach(P, 'B', [lerp(pad[0], bel[0], b), lerp(pad[1], bel[1], b)], lerp(0.3, 1.1, b)); if (b > 0.5) P.hB = 'palm';
+  holdAt(P, 'B', 'pad239', [S[0] + 40, S[1] + 46 + 1.2 * sin(t * 13)], 0); P.grips.push({ side: 'B', name: 'pad239' });
+  const pad = [S[0] + 34, S[1] + 50 + 1.2 * sin(t * 13)], bel = BEL(S); reach(P, 'F', [lerp(pad[0], bel[0] + 4, b), lerp(pad[1], bel[1] - 4, b)], lerp(0.3, 1.1, b)); if (b > 0.5) P.hF = 'palm';
   P.ex = b > 0.3 && w > 0.5 ? 'pain' : o.ex || 'determined'; P.mouth = 0.1 + 0.25 * w; return P; };
 // shrug239 {shrugAt}: standing behind the island, the wrapper in the front hand at chest height; he looks at it ... shrugs (head tilt, palm up)
 ACTIONS.shrug239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.shrugAt ?? 0.9)) / 0.3) * (1 - 0.4 * ss((t - (o.shrugAt ?? 0.9) - 0.7) / 0.3));
@@ -78,7 +78,7 @@ export default function spec() {
   // ---------- V1 FRAME 0: on the couch (living_a_day), gaming, controller in one hand, the other pressing his belly, sweating ----------
   const LD = 'living_a_day', o1 = { bellyAt: -1 }, q1 = seated(LD, 'couchHip', 'hero', 'game239', o1), p1 = q1.p, z1 = X.headZ(p1, 420);
   X.shot(LD, 0, c1, { label: '1 gaming, a hand on his aching belly', cam: X.KC(0, [[0, p1.hx + 0.2 * p1.r, p1.hy + 330 / z1, z1 * 0.97], [c1, p1.hx + 0.2 * p1.r, p1.hy + 330 / (z1 * 1.05), z1 * 1.05]]),
-    people: [X.who('me', p1, [[-1, 'game239', o1]])], fore: [ache(p1, 'game239', o1, -1), sweatAt(p1, 'game239', o1, -1)] });
+    people: [X.who('me', p1, [[-1, 'game239', o1]])], fore: [ache(p1, 'game239', o1, -1, 'CF'), sweatAt(p1, 'game239', o1, -1)] });
   // ---------- V2 "almost died." flash-forward: propped up in the ER bed, eyes shut, the monitor alarm (er2_a) ----------
   const EA = 'er2_a', o2 = { ex: 'asleep', shake: 1 }, p2 = propped(EA, 'hero', 'bedUp239', o2), z2 = X.headZ(p2, 380);
   X.whip(c1, { dx: 150 });
@@ -102,7 +102,7 @@ export default function spec() {
   const LA = 'living_a', o6 = { bellyAt: -1, ex: 'focus' }, q6 = seated(LA, 'couchHip', 'hero', 'game239', o6), p6 = q6.p, z6 = X.headZ(p6, 400);
   X.whip(c5, { dx: -150 });
   X.shot(LA, c5, c6, { label: '6 and keeps playing (evening)', cam: X.KC(c5, [[c5, p6.hx - 0.3 * p6.r, p6.hy + 330 / z6, z6 * 0.97], [c6, p6.hx - 0.3 * p6.r, p6.hy + 330 / (z6 * 1.05), z6 * 1.05]]),
-    people: [X.who('me', p6, [[c5 - 1, 'game239', o6]])], fore: [ache(p6, 'game239', o6, c5 - 1, 'CB', 0.7)] });
+    people: [X.who('me', p6, [[c5 - 1, 'game239', o6]])], fore: [ache(p6, 'game239', o6, c5 - 1, 'CF', 0.7)] });
   // ---------- V7 "By night, the pain": the bedroom wall clock (bed_teen_a_dark insert), the hands spin to 11 PM ----------
   const BD = 'bed_teen_a_dark', CK = pt(BD, 'clock'), Rc = 0.16 * ppm(BD, 'clock'), zC = 1.7, cyC = max(CK[1] + 160, 960 / zC + 8);
   X.whip(c6, { dx: 150 });
