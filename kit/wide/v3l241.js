@@ -5,7 +5,7 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, standOn, 
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf } from './people.js';
 import * as BX from '../lib/boards241.js';
-const ANG = ['kitchen_a', 'er2_a', 'kitchen_b', 'kitchen_w', 'living_orb', 'bath_m', 'bath_s', 'bath_w', 'or_s'];
+const ANG = ['kitchen_a', 'er2_a', 'living_b', 'kitchen_w', 'living_orb', 'bath_m', 'bath_s', 'bath_w', 'or_s'];
 const X = await S0('s241-bumped-head-felt-fine', ANG);
 const { sin, cos, max, min, PI, abs, exp } = Math;
 CAST.hero = { ...REAL_CAST.guyB, kind: 'tee', top: '#F07A2A', pants: '#2A2E5A' };
@@ -41,7 +41,7 @@ export default function spec() {
   const HD = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'Hd');
   // ---- word times ----
   const tBump = w(1, 'bumped'), tFine = w(1, 'felt'), tAlmost = w(1, 'almost') - 0.05, tHere = w(1, "Here's") - 0.05, tStands = w(2, 'stands') - 0.05, tSlams = w(2, 'slams'), tHead2 = w(2, 'head') - 0.05;
-  const tThen3 = w(3, 'then') - 0.05, tUnder = w(4, 'Under') - 0.05, tSkull = w(4, 'skull') - 0.05, tTears = w(4, 'tears'), tFor = w(5, 'For') - 0.12, tPlays = w(5, 'plays') - 0.05;
+  const tThen3 = w(3, 'then') - 0.05, tUnder = w(4, 'Under') - 0.05, tSkull = w(4, 'an') - 0.05, tTears = w(4, 'tears'), tFor = w(5, 'For') - 0.12, tPlays = w(5, 'plays') - 0.05;
   const tThen6 = w(6, 'Then') - 0.05, tThrows = w(6, 'throws'), tAnd6 = w(6, 'and') - 0.05, tCant = w(6, "can't"), tHis7 = w(7, 'His') - 0.05, tOne = w(7, 'one') - 0.05, tBigger = w(7, 'bigger'), tCalls = w(7, 'calls') - 0.05;
   const tSurg = w(8, 'Surgeons') - 0.05, tJust = w(8, 'just') - 0.05, tGag = w(9, 'Now') - 0.05, tPool = w(9, 'pool') - 0.05, tTaped = w(9, 'taped');
   // ---- kitchen_a: the open upper cabinet door (left block, right door, hinge x -1.2, swung 60 deg out) ----
@@ -53,7 +53,7 @@ export default function spec() {
   const starsF = (p, act, o, t0, hit) => (g, tl, v, t) => { const k = t > hit ? (1 - ss((t - hit - 1.0) / 0.6)) * ss((t - hit) / 0.12) : 0; const H = X.jointAt(p, act, t - t0, o, 'Hd'); BX.headStars(g, H[0], H[1], p.rh, t, k); };
   // ---------- V1 frame 0: rising from the base cabinet straight into the open door; BONK on 'bumped', stars, he rubs his head and grins (kitchen_a) ----------
   const O1 = { dips: [[0, 1.5], [0.72, 0]], hit: tBump + 0.3, rub: tBump + 0.55, grin: tFine + 0.3 - 0 };
-  const T1 = -0.25; O1.hit = tBump - T1; O1.rub = tBump - T1 + 0.5; O1.grin = tFine - T1 + 0.15; O1.dips = [[0, 1.0], [tBump - T1, 0]];
+  const T1 = -0.25; O1.hit = tBump - T1; O1.rub = 99;   // (no rub in V1: the B-arm lerp flopped, FLOP aB0) O1.grin = tFine - T1 + 0.15; O1.dips = [[0, 1.0], [tBump - T1, 0]];
   X.shot(KA, 0, tAlmost, { label: '1 he stands up into the open cabinet door (bonk), rubs his head, grins', cam: X.KC(0, [[0, pA.hx + 0.2 * pA.r, pA.hy - 150 / zA, zA * 0.97], [tAlmost, pA.hx + 0.2 * pA.r, pA.hy - 160 / zA, zA * 1.06]]),
     people: [X.who('me', pA, [[T1, 'bonk241', O1]], { clipBelow: clipA })], fore: [door, starsF(pA, 'bonk241', O1, T1, tBump)] });
   // ---------- V2 almost died: flash-forward to the ER bed, the monitor alarm flashing (er2_a) ----------
@@ -69,16 +69,16 @@ export default function spec() {
   const T4 = tStands - 0.2, O4 = { dips: [[0, 2.0], [0.25, 2.0], [0.7, 0.9], [tSlams - T4 - 0.28, 0.9], [tSlams - T4, 0]], hit: tSlams - T4, rub: 99, grin: 99 };
   X.shake(tSlams, 26, 0.4);
   X.whip(tStands, { zoom: 0.16 });
-  X.shot(KA, tStands, tHead2, { label: '4 he stands up into the door and slams his head', cam: X.KC(tStands, [[tStands, pA.hx - 0.1 * pA.r, pA.hy - 120 / zA, zA * 0.92], [tSlams - 0.5, pA.hx - 0.1 * pA.r, pA.hy - 130 / zA, zA * 0.95], [tSlams + 0.05, pA.hx, pA.hy - 170 / zA, zA * 1.1], [tHead2, pA.hx, pA.hy - 175 / zA, zA * 1.13]]),
+  X.shot(KA, tStands, tHead2, { label: '4 he stands up into the door and slams his head', cam: X.KC(tStands, [[tStands, pA.hx - 0.1 * pA.r, pA.hy - 120 / zA, zA * 0.92], [tStands + 1.2, pA.hx - 0.1 * pA.r, pA.hy - 130 / zA, zA * 0.95], [tStands + 1.65, pA.hx, pA.hy - 170 / zA, zA * 1.1], [tHead2, pA.hx, pA.hy - 175 / zA, zA * 1.14]]),
     people: [X.who('me', pA, [[T4, 'bonk241', O4]], { clipBelow: clipA })], fore: [door, starsF(pA, 'bonk241', O4, T4, tSlams)] });
   // ---------- V5 [board] he sees stars (POV) ----------
   X.whip(tHead2, { zoom: 0.18 });
   X.board(BX.starsBoard, tHead2, tThen3, { label: '5 board: he sees stars (POV)', bg: '#F4C060', diagram: false, cam: X.KC(tHead2, [[tHead2, 540, 960, 1.0], [tThen3, 540, 940, 1.08]], false) });
   // ---------- V6 then laughs it off: at the fridge, laughing, waving it off, rubbing his head; push in on 'Under his skull' (kitchen_e) ----------
-  const KE = 'kitchen_b', qK = seated(KE, 'seatHip', 'hero', 'laugh241', { fadeAt: tUnder - tThen3 + 0.4 }, 1), pK = qK.p, zK = X.headZ(pK, 420), LO6 = qK.o;
+  const KE = 'living_b', LO6 = { fadeAt: tUnder - tThen3 + 0.4 }, pK = standOn(X, KE, 'behind', 'hero', 'calmWatch', {}, 1), zK = X.headZ(pK, 420);
   X.whip(tThen3, { dx: 150 });
-  X.shot(KE, tThen3, tSkull, { label: '6 he laughs it off (at the table)', cam: X.KC(tThen3, [[tThen3, pK.hx + 0.2 * pK.r, pK.hy + 0.7 * pK.r, zK * 0.96], [tUnder, pK.hx + 0.2 * pK.r, pK.hy + 0.65 * pK.r, zK * 1.0], [tSkull, pK.hx, pK.hy + 0.4 * pK.r, zK * 1.25]]),
-    people: [X.who('me', pK, [[tThen3 - 0.3, 'laugh241', LO6]])], fore: [layer(KE, 'mid')] });
+  X.shot(KE, tThen3, tSkull, { label: '6 he laughs it off (behind the couch)', cam: X.KC(tThen3, [[tThen3, pK.hx + 0.2 * pK.r, pK.hy + 1.2 * pK.r, zK * 0.96], [tUnder, pK.hx + 0.2 * pK.r, pK.hy + 1.15 * pK.r, zK * 1.0], [tSkull, pK.hx, pK.hy + 0.5 * pK.r, zK * 1.25]]),
+    people: [X.who('me', pK, [[tThen3 - 0.3, 'laugh241', LO6]], { clipBelow: X.jointAt(pK, 'calmWatch', 0, {}, 'H')[1] + 0.3 * pK.r })], fore: [layer(KE, 'couch')] });
   // ---------- V7 [board] under his skull: the artery tears, blood pools ----------
   X.whip(tSkull, { zoom: 0.18 });
   X.board(BX.skullBoard, tSkull, tFor, { label: '7 board: the artery tears, blood pools', bg: '#2A1E5A', o: { tearAt: tTears - tSkull }, cam: X.KC(tSkull, [[tSkull, 540, 960, 1.0], [tFor, 560, 980, 1.06]], false) });
@@ -154,7 +154,7 @@ export default function spec() {
   regPlate(EA, (g, tl, v, so, t) => { const M = pt(EA, 'monitor'); if (so.alarm) glow(g, M[0], M[1], 320, 'rgba(255,40,40,0.9)', 0.35 + 0.35 * (sin(t * 12) > 0 ? 1 : 0)); else glow(g, M[0], M[1], 300, 'rgba(80,255,140,0.8)', 0.35 + 0.1 * sin(t * 3)); });
   for (const a of [KA, KE, LO, BM, BS, BW, OS]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; music bed automatic, stops at the gag) ----------
-  X.caps({ em: ['head', 'fine', 'died', 'cabinet', 'slams', 'stars', 'laughs', 'artery', 'blood', 'two', 'games', 'pounds', 'awake', 'sister', 'pupil', 'nine-one-one', 'surgeons', 'brain', 'time', 'pool', 'noodle'], yAt: (t) => ((t < tAlmost) || (t >= tStands && t < tHead2) || (t >= tThen3 && t < tSkull) ? 330 : 1400) });
+  X.caps({ em: ['head', 'fine', 'died', 'cabinet', 'slams', 'stars', 'laughs', 'artery', 'blood', 'two', 'games', 'pounds', 'awake', 'sister', 'pupil', 'nine-one-one', 'surgeons', 'brain', 'time', 'pool', 'noodle'], yAt: (t) => ((t < tAlmost) || (t >= tStands && t < tHead2) ? 330 : 1400) });
   X.sf(tBump, 'thump', -6); X.sf(tBump + 0.1, 'ding', -16); X.sf(tAlmost - 0.1, 'whoosh', -11); X.sf(tAlmost + 0.05, 'beep', -12); X.sf(tAlmost + 0.4, 'beep', -12);
   X.sf(tSlams, 'thump', -5); X.sf(tSlams + 0.05, 'lowhit', -12); X.sf(tHead2 + 0.2, 'ding', -14);
   X.sf(tThen3 + 0.2, 'cheer', -22); X.sf(tSkull - 0.1, 'whoosh', -11); X.sf(tTears, 'pop', -12); X.sf(tTears + 0.3, 'heartbeat', -14);

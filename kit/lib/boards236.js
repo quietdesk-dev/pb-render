@@ -26,13 +26,13 @@ export function phoneBoard(g, u, o = {}) { const stop = ss((u - (o.stopAt ?? 0.3
   glow(g, 900, 420, 520, 'rgba(255,200,120,0.9)', 0.6); glow(g, 160, 760, 300, 'rgba(255,90,200,0.5)', 0.35);
   // the lamp (back right) + a string of lights on the wall
   g.fillStyle = '#F6C25A'; g.beginPath(); g.moveTo(780, 360); g.lineTo(1020, 360); g.lineTo(1060, 560); g.lineTo(740, 560); g.closePath(); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = '#7A4A2A'; g.fillRect(890, 560, 22, 420); rr(g, 820, 960, 160, 34, 12); g.fill();
+  g.fillStyle = '#7A4A2A'; g.fillRect(890, 560, 22, 180); rr(g, 820, 720, 160, 34, 12); g.fill();
   for (let i = 0; i < 9; i++) { const x = 40 + i * 110, y = 170 + 34 * sin(i * 0.9); g.fillStyle = ['#FF5A8A', '#FFD23A', '#5AE0FF', '#8AFF6A'][i % 4]; g.beginPath(); g.arc(x, y, 13, 0, 7); g.fill(); glow(g, x, y, 50, 'rgba(255,240,200,0.6)', 0.4); }
   // the nightstand top (wood, a lip)
-  g.fillStyle = '#9A5A30'; g.beginPath(); g.moveTo(0, 1060); g.lineTo(1080, 1020); g.lineTo(1080, 1920); g.lineTo(0, 1920); g.closePath(); g.fill();
-  g.fillStyle = 'rgba(255,220,160,0.18)'; for (let i = 0; i < 6; i++) g.fillRect(0, 1120 + i * 120, 1080, 6);
+  g.fillStyle = '#9A5A30'; g.beginPath(); g.moveTo(0, 760); g.lineTo(1080, 720); g.lineTo(1080, 1920); g.lineTo(0, 1920); g.closePath(); g.fill();
+  g.fillStyle = 'rgba(255,220,160,0.18)'; for (let i = 0; i < 9; i++) g.fillRect(0, 820 + i * 120, 1080, 6);
   // the phone, lying on the wood (a shadow under it)
-  g.save(); g.translate(540, 1420); g.rotate(-0.06);
+  g.save(); g.translate(540, 860); g.rotate(-0.06); g.scale(0.8, 0.8);
   g.fillStyle = 'rgba(0,0,0,0.35)'; rr(g, -300, -540, 620, 1110, 70); g.fill();
   g.fillStyle = '#15161C'; rr(g, -310, -560, 620, 1100, 70); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
   g.save(); rr(g, -280, -530, 560, 1040, 50); g.clip(); g.fillStyle = lin(g, 0, -530, 0, 510, [[0, '#18225A'], [1, '#0E1438']]); g.fillRect(-280, -530, 560, 1040);
@@ -69,32 +69,32 @@ export function dormBoard(g, u, o = {}) { const sh = 4 * sin(u * 40);
   g.fillStyle = '#C8B89A'; g.beginPath(); g.moveTo(470, 1520); g.lineTo(610, 1520); g.lineTo(760, 1920); g.lineTo(320, 1920); g.closePath(); g.fill();
   grain(g, u); }
 
-// ---------- 3. the throat cutaway (his head on the pillow, profile, face up) ----------
-export function throatBoard(g, u, o = {}) { const C = HERO(), sk = C.skin || '#8A5A3A', sag = ss((u - 0.35) / 0.9), shut = ss((u - 0.9) / 0.5), air = u * 1.4;
-  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#E8607A'], [1, '#A83A6A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 820, 700, 'rgba(255,220,200,0.6)', 0.45);
-  // pillow + sheet
-  g.fillStyle = '#F4F0FF'; rr(g, -60, 1080, 720, 300, 140); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = '#7A8AE8'; g.fillRect(0, 1250, 1080, 670); g.fillStyle = '#9AA8F4'; g.fillRect(0, 1250, 1080, 40);
-  // the head in profile (nose up), the neck going right under the blanket
-  g.save(); g.translate(360, 930); g.fillStyle = sk; g.beginPath(); g.ellipse(0, 0, 250, 230, 0, 0, 7); g.fill(); g.lineWidth = 9; g.strokeStyle = INK; g.stroke();
-  g.beginPath(); g.moveTo(170, -150); g.quadraticCurveTo(230, -250, 270, -200); g.quadraticCurveTo(250, -150, 230, -130); g.closePath(); g.fill(); g.stroke();   // the nose
-  g.fillRect(150, 40, 520, 230); g.beginPath(); g.moveTo(150, 40); g.lineTo(670, 40); g.stroke(); g.beginPath(); g.moveTo(150, 270); g.lineTo(670, 270); g.stroke();   // the neck
-  g.fillStyle = HERO().hairCol || '#1A1410'; g.beginPath(); g.ellipse(-120, 10, 170, 215, 0.2, 0, 7); g.fill();   // curly hair at the back of the head
-  for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(-200 + 22 * cos(i), -170 + i * 40, 46, 0, 7); g.fill(); }
-  g.lineWidth = 7; g.strokeStyle = INK; g.beginPath(); g.arc(70, -120, 30, 0.2, PI - 0.2); g.stroke();   // the shut eye
-  // the airway (cutaway): a pale tube from the nose/mouth down into the neck; the tongue (pink blob) slides back onto the back wall
-  g.save(); g.beginPath(); g.ellipse(120, 40, 175, 165, 0, 0, 7); g.rect(140, 60, 520, 190); g.clip();
-  g.fillStyle = '#7A1E3A'; g.fillRect(-100, -200, 900, 500); const gap = lerp(90, 6, shut);
-  g.fillStyle = '#FFB8C8'; rr(g, 40, 120 - gap / 2, 640, gap, gap / 2); g.fill();   // the open airway (light), pinching shut
-  g.fillStyle = '#E85A7A'; g.beginPath(); g.ellipse(90 + 70 * sag, 30 + 60 * sag, 120, 80, 0.5 * sag, 0, 7); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();   // the tongue falls back
-  g.fillStyle = '#D84A6A'; g.beginPath(); g.ellipse(200, 210 - 50 * sag, 140, 50, -0.2, 0, 7); g.fill(); g.stroke();   // the soft back wall sags in
+// ---------- 3. the throat: his head on the pillow (profile, face up) + a big magnifier on his throat: the soft walls sag together, the air stops ----------
+export function throatBoard(g, u, o = {}) { const C = HERO(), sk = C.skin || '#6A4028', sag = ss((u - 0.3) / 0.9), shut = ss((u - 0.85) / 0.45), air = u * 1.2;
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#F2708A'], [1, '#B8407A']]); g.fillRect(0, 0, 1080, 1920); glow(g, 540, 1100, 700, 'rgba(255,230,210,0.55)', 0.45);
+  // the small scene at the top: his head on the pillow, the blanket over him
+  g.save(); g.translate(0, 140); g.fillStyle = '#F4F0FF'; rr(g, 60, 330, 420, 150, 70); g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = sk; g.beginPath(); g.ellipse(260, 300, 150, 120, 0, 0, 7); g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(250, 185); g.quadraticCurveTo(275, 120, 300, 180); g.fill(); g.stroke();   // the nose, pointing up
+  g.fillStyle = sk; g.fillRect(360, 270, 220, 110); g.fillStyle = C.hairCol || '#15100C'; g.beginPath(); g.ellipse(160, 330, 105, 80, 0, 0, 7); g.fill();
+  g.lineWidth = 6; g.strokeStyle = INK; g.beginPath(); g.arc(215, 235, 18, 0.2, PI - 0.2); g.stroke();   // the shut eye
+  g.fillStyle = '#6A7AE0'; rr(g, 480, 250, 620, 240, 40); g.fill(); g.stroke(); g.fillStyle = '#8A9AF0'; g.fillRect(480, 250, 620, 30);
   g.restore();
-  // the air: blue puffs flowing in through the nose, stopping at the pinch
-  for (let i = 0; i < 7; i++) { const ph = (air + i / 7) % 1, d = ph * (shut > 0.6 ? 0.45 : 1), x = 250 - 20 + d * 420, y = -200 + d * 330; g.globalAlpha = 0.9 * (1 - ph * 0.5);
-    g.fillStyle = '#BFF4FF'; g.beginPath(); g.arc(x, y, 22, 0, 7); g.fill(); g.globalAlpha = 1; }
-  g.restore();
-  if (shut > 0.5) { const k = ss((u - 1.2) / 0.3); g.save(); g.translate(560, 1060); g.globalAlpha = cl(k); g.lineWidth = 26; g.lineCap = 'round'; g.strokeStyle = '#FF2A3A'; g.beginPath(); g.moveTo(-70, -70); g.lineTo(70, 70); g.moveTo(70, -70); g.lineTo(-70, 70); g.stroke(); g.restore(); }
-  tag(g, shut > 0.5 ? 'NO AIR' : 'THROAT GOES LOOSE', 540, 380, 760, 150, shut > 0.5 ? '#FF3A4A' : '#FFE24A', shut > 0.5 ? '#FFFFFF' : INK, ss(u / 0.25));
+  // the magnifier cone from his throat (430, 470) to the big circle
+  const cx = 540, cy = 1180, R = 400; g.fillStyle = 'rgba(255,255,255,0.22)'; g.beginPath(); g.moveTo(400, 460); g.lineTo(470, 460); g.lineTo(cx + R * 0.9, cy - R * 0.45); g.lineTo(cx - R * 0.9, cy - R * 0.45); g.closePath(); g.fill();
+  g.save(); g.beginPath(); g.arc(cx, cy, R, 0, 7); g.clip(); g.fillStyle = '#8A1E3A'; g.fillRect(cx - R, cy - R, 2 * R, 2 * R);
+  const gap = lerp(170, 0, shut), top = cy - gap / 2 - 40 * sag, bot = cy + gap / 2 + 40 * sag;
+  g.fillStyle = '#FFD0DA'; g.fillRect(cx - R, cy - gap / 2, 2 * R, gap);   // the open airway (light)
+  // the upper wall (soft palate) sags down, the tongue rises: ribbed, glossy
+  const wall = (y0, dir, col) => { g.fillStyle = col; g.beginPath(); g.moveTo(cx - R, y0 - dir * 400); g.lineTo(cx - R, y0 - dir * 30); for (let x = -R; x <= R; x += 20) { const bulge = (1 - (x / R) ** 2) * (dir * (40 + 60 * sag)); g.lineTo(cx + x, y0 + bulge + 6 * sin(x * 0.08 + u * 3)); } g.lineTo(cx + R, y0 - dir * 400); g.closePath(); g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke();
+    g.strokeStyle = 'rgba(120,20,50,0.45)'; g.lineWidth = 6; for (let x = -R + 60; x < R; x += 90) { g.beginPath(); g.moveTo(cx + x, y0 - dir * 300); g.lineTo(cx + x, y0 - dir * 40); g.stroke(); } };
+  wall(top, 1, '#E8607A'); wall(bot, -1, '#D8506E');
+  // the air: pale blue puffs flowing in from the left, piling up at the shut part
+  for (let i = 0; i < 8; i++) { const ph = (air + i / 8) % 1, x = cx - R + 40 + ph * (shut > 0.5 ? R * 0.7 : 2 * R), y = cy + 18 * sin(i * 2.1); g.globalAlpha = shut > 0.5 ? 0.95 : 0.9 * (1 - ph * 0.3);
+    g.fillStyle = '#C8F6FF'; g.beginPath(); g.arc(x, y, 26, 0, 7); g.fill(); g.lineWidth = 4; g.strokeStyle = '#5AB8E0'; g.stroke(); } g.globalAlpha = 1;
+  g.restore(); g.lineWidth = 18; g.strokeStyle = '#FFFFFF'; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke(); g.lineWidth = 8; g.strokeStyle = INK; g.beginPath(); g.arc(cx, cy, R + 12, 0, 7); g.stroke();
+  if (shut > 0.5) { const k = ss((u - 1.25) / 0.3); g.save(); g.translate(cx + 120, cy); g.globalAlpha = cl(k); g.lineWidth = 30; g.lineCap = 'round'; g.strokeStyle = '#FF2A3A'; g.beginPath(); g.moveTo(-80, -80); g.lineTo(80, 80); g.moveTo(80, -80); g.lineTo(-80, 80); g.stroke(); g.restore(); }
+  tag(g, shut > 0.5 ? 'NO AIR' : 'THROAT GOES LOOSE', 540, 230, 800, 150, shut > 0.5 ? '#FF3A4A' : '#FFE24A', shut > 0.5 ? '#FFFFFF' : INK, ss(u / 0.25));
   grain(g, u); }
 
 // ---------- 4. the clock races through the night ----------
@@ -104,13 +104,13 @@ export function clockBoard(g, u, o = {}) { const k = ss(u / 1.2), hr = 1 + 5 * k
   g.fillStyle = lin(g, 0, 140, 0, 520, [[0, dawn > 0.5 ? '#FF9A5A' : '#1A2060'], [1, dawn > 0.5 ? '#FFD89A' : '#3A3A9A']]); g.globalAlpha = 1; g.fillRect(760, 140, 260, 380);
   g.fillStyle = `rgba(255,190,110,${dawn})`; g.fillRect(760, 140, 260, 380); g.lineWidth = 12; g.strokeStyle = '#F4EEE0'; g.strokeRect(760, 140, 260, 380); g.beginPath(); g.moveTo(890, 140); g.lineTo(890, 520); g.stroke();
   // the clock
-  const cx = 470, cy = 720, R = 330; glow(g, cx, cy, 520, 'rgba(255,240,200,0.5)', 0.4);
+  const cx = 470, cy = 760, R = 330; glow(g, cx, cy, 520, 'rgba(255,240,200,0.5)', 0.4);
   g.fillStyle = '#F6F0E2'; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.fill(); g.lineWidth = 26; g.strokeStyle = '#E8473B'; g.stroke();
   for (let i = 0; i < 12; i++) { const a = i / 12 * 2 * PI; g.lineWidth = i % 3 ? 8 : 16; g.strokeStyle = INK; g.beginPath(); g.moveTo(cx + sin(a) * (R - 60), cy - cos(a) * (R - 60)); g.lineTo(cx + sin(a) * (R - 25), cy - cos(a) * (R - 25)); g.stroke(); }
   const ha = hr / 12 * 2 * PI, ma = (hr % 1) * 2 * PI; g.lineCap = 'round'; g.lineWidth = 26; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + sin(ha) * 180, cy - cos(ha) * 180); g.stroke();
   g.lineWidth = 14; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + sin(ma) * 270, cy - cos(ma) * 270); g.stroke(); g.fillStyle = INK; g.beginPath(); g.arc(cx, cy, 26, 0, 7); g.fill();
   // the tally card on the wall: red stop marks piling up
-  g.save(); g.translate(540, 1420); g.rotate(-0.03); g.fillStyle = '#FFF8E8'; rr(g, -440, -260, 880, 520, 26); g.fill(); g.lineWidth = 9; g.strokeStyle = INK; g.stroke();
+  g.save(); g.translate(540, 1700); g.rotate(-0.03); g.scale(0.85, 0.72); g.fillStyle = '#FFF8E8'; rr(g, -440, -260, 880, 520, 26); g.fill(); g.lineWidth = 9; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#E8473B'; g.beginPath(); g.arc(0, -255, 18, 0, 7); g.fill();   // the pin
   fitText(g, 'STOPPED BREATHING', 0, -185, 760, 80, { col: '#C8202A' });
   g.lineCap = 'round'; g.strokeStyle = '#E8202A'; g.lineWidth = 12;
