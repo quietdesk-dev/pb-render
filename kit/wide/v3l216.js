@@ -25,7 +25,7 @@ ACTIONS.jaw216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), at = o.at ?
 // W1g: bored in class, nodding off (the head sinks, then jerks back up), the torso slumps with it
 ACTIONS.bored216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), c = ((t + 0.3) * 1.25) % 1, nod = c < 0.72 ? ss(c / 0.72) : 1 - ss((c - 0.72) / 0.28); P.head += 0.32 * nod; P.lean += 0.08 * nod; P.ex = 'tired'; P.mouth = 0; return P; };
 // W1g: the next day, sitting up, rubbing his sore jaw (the hand stays on the jaw, below the eyes)
-ACTIONS.rub216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o); P.head += 0.08 * sin(t * 3.2); const S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), T = [S[0] + 36 + 12 * sin(t * 8), S[1] - 6 + 8 * cos(t * 8)];
+ACTIONS.rub216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o); P.head += 0.08 * sin(t * 3.2); const S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.3), T = [S[0] + 14 + 8 * sin(t * 8), S[1] - 16 + 6 * cos(t * 8)];
   reach(P, 'F', [lerp(S[0] + 26, T[0], k), lerp(S[1] + 62, T[1], k)], 1.5); P.hF = 'palm'; P.ex = 'worried'; P.mouth = 0; return P; };
 // the ending: the next day, a hand clamps over his mouth, eyes wide (the hand sits on the mouth, below the eyes)
 ACTIONS.clamp216 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), k = ss((t - (o.at ?? 0.05)) / 0.18); P.lean += 0.05 * k * sin(t * 15); const S = shoulderOf(P);   // W1g: he shakes (mm-mm) behind his hand P.mouth = 0.95 * (1 - k); P.ex = 'shocked'; P.head += 0.05 * k;
@@ -39,7 +39,7 @@ export default function spec() {
   const sit = (ang, q) => { (seats[ang] = seats[ang] || []).push(carSeat(X, q)); return q; };
   // ---- word times (the cloud take; every cut sits on or near a word) ----
   const tCut2 = w(1, 'stuck') - 0.15, t3 = w(2, 'In') - 0.05, tP = w(2, 'puts') - 0.05, t5 = w(3, 'Ten') - 0.08, tJ0 = w(3, 'yawn') + 0.12, tJ1 = w(4, 'and') - 0.05, tLocks = w(4, 'locks');
-  const tD0 = w(5, 'or') - 0.45, tDr = w(5, 'starts') - 0.05, tS0 = w(6, 'The') - 0.15, tC0 = w(7, 'His') - 0.18, tC1 = w(7, 'ER') - 0.1, tK0 = L0(8), tK1 = w(8, 'and') - 0.1, tW1 = tK1 + 1.5, tN0 = w(9, 'Next') - 0.3, tN1 = w(9, 'movie') - 0.22, tCl = w(9, 'clamps') - 0.1, tIn = w(8, 'in');
+  const tD0 = w(5, 'or') - 0.45, tDr = w(5, 'starts') - 0.05, tS0 = w(6, 'The') - 0.15, tC0 = w(7, 'His') - 0.18, tC1 = w(7, 'ER') - 0.1, tK0 = L0(8), tK1 = w(8, 'and') - 0.1, tW1 = tK1 + 0.9, tN0 = w(9, 'Next') - 0.3, tN1 = w(9, 'movie') - 0.22, tCl = w(9, 'clamps') - 0.1, tIn = w(8, 'in');
   // the desk rule (s213): the rig sits with its head 0.4 m over the desk top; the desk (layer mid) hides him below
   const desk = (ang, key = 'head', y) => { const m = ppm(ang, key); return [pt(ang, key)[0], (y ?? pt(ang, 'deskTop')[1]) - 0.4 * m, m]; };
   // W1g ORBIT SEAT: class_orb is ONE baked layer (no 'mid' desk to hide him). He now sits at the SAME spot as in class_a (desk(LO) = a point on the
@@ -107,7 +107,7 @@ export default function spec() {
   X.whip(tK0, { dx: 150 });
   X.shot(KC, tK0, tK1, { label: '12 the doctor pushes his jaw back in (click)', cam: X.KC(tK0, [[tK0, cxT, cyT, zT * 0.98], [tK1, cxT, cyT - 0.06 * pPat.r, zT * 1.04]]),
     people: [X.who('me', pPat, [[tK0 - 0.5, 'jaw216', PO]]), X.who('doc', pDoc, [[tK0 - 0.5, 'push216', DO]])] });
-  // ---------- V13 "says no big yawns": clinic_w (a new side, 55 deg from the two-shot): the doctor wags her finger, he nods, mouth shut (a wide, 1.5 s) ----------
+  // ---------- V13 "says no big yawns": clinic_w (a new side, 55 deg from the two-shot): the doctor wags her finger, he nods, mouth shut (a wide, 0.9 s; the nodding medium after it keeps the second alive) ----------
   const KW = 'clinic_w', WP = { seated: 1, dangle: 1, swing: 0.35, at: -9, lockAt: -9, noStretch: 1, unlockAt: -9, nod: 0.28, ex: 'tired' }, WO = { seated: 1, dangle: 1, swing: 0.25, ex: 'calm' };
   const pWp = X.place(KW, 'patHip', 'stu', 'jaw216', WP, 0.25, 1, { by: 'hip' }), pW = X.place(KW, 'docHip', 'doc', 'wag', WO, 0.25, -1, { by: 'hip' });
   (SE[KW] = SE[KW] || []).push(clinicSeat(X, { p: pWp, act: 'jaw216', o: WP }), clinicSeat(X, { p: pW, act: 'wag', o: WO }));
@@ -118,8 +118,8 @@ export default function spec() {
   const NO = { seated: 1, dangle: 1, swing: 0.05, at: -9, lockAt: -9, noStretch: 1, unlockAt: -9, nod: 0.16, ex: 'tired' }, pk2 = X.place(KA, 'patHip', 'stu', 'jaw216', NO, 0.25, 1, { by: 'hip' }); SE[KA].push(clinicSeat(X, { p: pk2, act: 'jaw216', o: NO }));
   X.whip(tW1, { dx: 150 });
   X.shot(KA, tW1, tN0, { label: '13b for weeks: he nods, mouth shut', cam: X.KC(tW1, [[tW1, pk2.hx - 0.6 * pk2.r, pk2.hy + 2.0 * pk2.r, zK], [tN0, pk2.hx - 0.6 * pk2.r, pk2.hy + 1.95 * pk2.r, zK * 1.04]]), people: [X.who('me', pk2, [[tW1 - 0.5, 'jaw216', NO]])] });
-  // ---------- V14 "Next day, the teacher says today's movie": class_orb held at 36 deg (his right side; at 46 the globe sat right behind his head like a helmet), he sits up rubbing his sore jaw; a NEXT DAY tag ----------
-  const OR14 = X.orbit(LO, tN0, tN1, { yaw0: 0, u: () => 0.82 }), RO = { seated: 1, at: 0.0 }, p14 = sitQ(LO, X.place(LO, desk(LO), 'stu', 'rub216', RO, 0.25, 1), 'rub216', RO), z14 = X.headZ(p14, 400);
+  // ---------- V14 "Next day, the teacher says today's movie": class_orb held at 34 deg (exact frame o11) (his right side; at 46 the globe sat right behind his head like a helmet), he sits up rubbing his sore jaw; a NEXT DAY tag ----------
+  const OR14 = X.orbit(LO, tN0, tN1, { yaw0: 0, u: () => 11 / 14 }), RO = { seated: 1, at: 0.0 }, p14 = sitQ(LO, X.place(LO, desk(LO), 'stu', 'rub216', RO, 0.25, 1), 'rub216', RO), z14 = X.headZ(p14, 400);
   X.whip(tN0, { dx: -150 });
   X.shot(LO, tN0, tN1, { label: '14 next day: he rubs his jaw, worried', so: OR14.so, cam: X.KC(tN0, [[tN0, p14.hx, p14.hy + 1.5 * p14.r, z14 * 0.98], [tN1, p14.hx, p14.hy + 1.45 * p14.r, z14 * 1.04]]),
     people: [{ ...X.who('me', p14, [[tN0, 'rub216', RO]], { clipBelow: DESK_EDGE(36) }), yawAt: OR14.yawAt }] });
