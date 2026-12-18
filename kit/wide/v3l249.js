@@ -53,7 +53,7 @@ ACTIONS.wow249 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), 
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
-  const body = (p, act, o) => { const a = X.jointAt(p, act, 0, o, 'AB'), h = X.jointAt(p, act, 0, o, 'Hd'), x0 = min(a[0], h[0]) - (p.f < 0 ? 2.4 : 1.3) * p.r, x1 = max(a[0], h[0]) + (p.f > 0 ? 2.4 : 1.3) * p.r; return { cx: (x0 + x1) / 2, z: 1080 / ((x1 - x0) * 1.06), fy: p.y }; };
+  const body = (p, act, o) => { const a = X.jointAt(p, act, 0, o, 'AB'), h = X.jointAt(p, act, 0, o, 'Hd'), x0 = min(a[0], h[0]) - (p.f < 0 ? 2.4 : 1.15) * p.r, x1 = max(a[0], h[0]) + (p.f > 0 ? 1.6 : 1.15) * p.r; return { cx: (x0 + x1) / 2, z: 1080 / ((x1 - x0) * 1.06), fy: p.y }; };
   const basket = (p) => (g) => { const k = p.sc, bx = p.x - 98 * k * p.f, by = p.y + 2 * k, W = 64 * k, H = 44 * k; g.save(); g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.ellipse(bx, by, 0.6 * W, 0.08 * W, 0, 0, 7); g.fill();
     g.fillStyle = '#F0F0F4'; g.beginPath(); g.ellipse(bx - 0.18 * W, by - H, 0.3 * W, 0.16 * W, 0.2, 0, 7); g.fill(); g.fillStyle = '#F2C230'; g.beginPath(); g.ellipse(bx + 0.15 * W, by - H * 1.02, 0.28 * W, 0.15 * W, -0.3, 0, 7); g.fill();
     g.fillStyle = INK; g.beginPath(); g.roundRect(bx - W / 2 - 3, by - H - 3, W + 6, H + 6, 8 * k); g.fill(); g.fillStyle = '#2F7FE0'; g.beginPath(); g.roundRect(bx - W / 2, by - H, W, H, 7 * k); g.fill();
@@ -124,12 +124,12 @@ export default function spec() {
   X.whip(tJunk, { zoom: 0.16 });
   X.board(B.kidneyBoard, tJunk, tHosp, { label: '12 board: kidney filters clog', bg: '#F2A0B0', cam: X.KC(tJunk, [[tJunk, 540, 960, 1.0], [tHosp, 540, 990, 1.07]], false) });
   // ---------- V13 the hospital: the nurse (standing straight) at the IV bag, he lies in bed (er2_w two-shot) ----------
-  const EW = 'er2_b', RB = { exAt: [[0, 'tired']] }, pW = X.place(EW, 'head', 'h249b', 'rest249', RB, 0.25, 1), iv = pt(EW, 'iv'), nur = X.place(EW, 'nurse', 'nurseA', 'iv249', {}, 0.25, -1);
-  const NV = {};
-  const zW = min(X.headZ(pW, 330), 1500 / (abs(pW.hy - nur.hy) + 3.6 * pW.r), 1000 / (abs(pW.hx - nur.hx) + 3.2 * pW.r)), cxW13 = (pW.hx + nur.hx) / 2, cyW13 = (pW.hy + nur.hy) / 2 + 0.4 * pW.r;
+  const EW = 'er2_b', RB = { exAt: [[0, 'tired']] }, pW = X.place(EW, 'head', 'h249b', 'rest249', RB, 0.25, 1), iv = pt(EW, 'iv'), ivB = pt(EW, 'iv');
+  const zW = min(X.headZ(pW, 380), 1000 / (abs(pW.hx - ivB[0]) + 2.6 * pW.r), 1650 / (abs(pW.hy - ivB[1]) + 3.4 * pW.r)), cxW13 = (pW.hx + ivB[0]) / 2, cyW13 = (pW.hy + ivB[1]) / 2 + 0.5 * pW.r;
+  const bagGlow = (g, tl, v, t) => glow(g, ivB[0], ivB[1] + 0.4 * pW.r, 1.2 * pW.r, 'rgba(160,220,255,0.9)', 0.3 + 0.15 * sin(t * 4));
   X.whip(tHosp, { dx: 150 });
-  X.shot(EW, tHosp, tFor, { label: '13 the ER: the nurse beside his bed, IV fluids', cam: X.KC(tHosp, [[tHosp, cxW13, cyW13, zW * 0.97], [tFor, cxW13, cyW13 - 10, zW * 1.03]]),
-    people: [X.who('nurse', nur, [[tHosp, 'iv249', NV]]), { ...X.who('me', pW, [[tHosp - 1, 'rest249', RB]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
+  X.shot(EW, tHosp, tFor, { label: '13 the ER: in bed, the IV bag of fluids beside him', cam: X.KC(tHosp, [[tHosp, cxW13, cyW13, zW * 0.97], [tFor, cxW13, cyW13 - 10, zW * 1.03]]),
+    people: [{ ...X.who('me', pW, [[tHosp - 1, 'rest249', RB]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid'), bagGlow] });
   // ---------- V14 for days: the IV bag insert, drips falling, the light cycles day / night (er2_a) ----------
   const ivA = pt(EA, 'iv'), kA = ppm(EA, 'iv'), zI = min(2.4, 1080 / (0.55 * kA));
   const drips = (g, tl, v, t) => { const cyc = 0.5 + 0.5 * sin((t - tFor) * 5.5); g.save(); g.globalAlpha = 0.35 * cyc; g.fillStyle = '#101848'; g.fillRect(ivA[0] - kA, ivA[1] - kA, 2 * kA, 2 * kA); g.restore();
