@@ -81,9 +81,10 @@ export function erSign(g, x, y, s, t) { g.save(); g.translate(x, y); g.scale(s, 
 // a wall shelf (plate px, centre x, top y, width w) on two brackets, with the teeth jar (left) and the nail jar (right, pops in at k); s = jar scale
 export function shelfJars(g, x, y, w, s, k, t) { g.save(); g.fillStyle = '#B8834A'; rr(g, x - w / 2, y, w, 0.06 * w, 0.01 * w); g.fill(); g.lineWidth = 0.008 * w; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#8A5A2A'; for (const d of [-0.32, 0.32]) { g.beginPath(); g.moveTo(x + d * w - 0.02 * w, y + 0.06 * w); g.lineTo(x + d * w + 0.02 * w, y + 0.06 * w); g.lineTo(x + d * w + 0.02 * w, y + 0.2 * w); g.closePath(); g.fill(); g.stroke(); }
-  for (const [dx, kind, lab] of [[-0.2, 'teeth', 'BABY TEETH'], [0.2, 'nail', 'NAIL']]) { const jx = x + dx * w, jy = y - 5.5 * s; g.save(); g.translate(jx, jy); g.scale(s, s); jar(g, kind); g.restore();
-    g.fillStyle = '#FFF8E6'; g.beginPath(); g.roundRect(jx - 3.8 * s, jy - 2.9 * s, 7.6 * s, 3.2 * s, 0.4 * s); g.fill(); g.lineWidth = 0.25 * s; g.strokeStyle = INK; g.stroke();
-    fitText(g, lab, jx, jy - 1.25 * s, 7.0 * s, 2.6 * s, { col: INK, font: '900 {px}px Impact, "Arial Black", sans-serif' }); }
+  for (const [dx, kind, lab] of [[-0.2, 'teeth', 'BABY TEETH'], [0.2, 'nail', 'NAIL']]) { const jx = x + dx * w, jy = y - 5.5 * s, rk = dx > 0 ? 0.07 * Math.exp(-t * 0.0) * sin(t * 9) * (0.5 + 0.5 * sin(t * 1.3)) : 0; g.save(); g.translate(jx, y); g.rotate(rk); g.translate(0, jy - y); g.scale(s, s); jar(g, kind); g.restore();
+    if (dx > 0) for (let i = 0; i < 3; i++) star(g, jx + (4.5 - 2 * i) * s, jy - (5 + 2.5 * (i % 2)) * s, (0.9 + 0.5 * sin(t * 7 + i * 2)) * s, 4, '#FFF2A0', 0.9, t * 2 + i);
+    g.save(); g.translate(jx, y); g.rotate(rk); g.translate(-jx, -y); g.fillStyle = '#FFF8E6'; g.beginPath(); g.roundRect(jx - 3.8 * s, jy - 2.9 * s, 7.6 * s, 3.2 * s, 0.4 * s); g.fill(); g.lineWidth = 0.25 * s; g.strokeStyle = INK; g.stroke();
+    fitText(g, lab, jx, jy - 1.25 * s, 7.0 * s, 2.6 * s, { col: INK, font: '900 {px}px Impact, "Arial Black", sans-serif' }); g.restore(); }
   g.restore();
   if (k > 0.6) { g.save(); glow(g, x + 0.2 * w, y - 6 * s, 9 * s, 'rgba(255,240,150,0.9)', 0.3 * ss((k - 0.6) / 0.4)); g.restore(); } }
 // the close insert: his forearm comes in from the bottom-left edge and lies on a blue paper tray, index finger out; purple nail; a split opens under its tip at o.split
@@ -96,7 +97,7 @@ export function trayHand(g, cx, cy, S, u, o = {}) { const sk = o.skin || SKIN, s
   for (let i = 0; i < 3; i++) { g.beginPath(); g.ellipse(-150 + i * 22, 300 + i * 10, 70, 44, 0.2, 0, 7); g.fill(); g.stroke(); }                 // curled fingers
   rr(g, -110, 120, 470, 104, 52); g.fill(); g.stroke();                                                                                  // the index finger, pointing right
   g.strokeStyle = 'rgba(120,70,50,0.35)'; g.lineWidth = 5; for (const x of [70, 200]) { g.beginPath(); g.moveTo(x, 130); g.quadraticCurveTo(x + 8, 172, x, 214); g.stroke(); }
-  glow(g, 300, 172, 150, 'rgba(255,60,50,0.9)', 0.25 + 0.08 * sin(u * 9));
+  glow(g, 300, 172, 150, 'rgba(255,60,50,0.9)', 0.25 + 0.08 * sin(u * 9)); throb(g, 290, 165, 170, u, 0.7);
   g.fillStyle = o.nail || PURPLE; rr(g, 228, 128, 118, 66, 26); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); g.fillStyle = 'rgba(255,255,255,0.3)'; rr(g, 246, 138, 60, 14, 7); g.fill();
   if (sp > 0) { g.fillStyle = '#B0203A'; g.beginPath(); g.moveTo(232, 206); g.quadraticCurveTo(290, 206 + 16 * sp, 352, 204); g.quadraticCurveTo(290, 210 - 4 * sp, 232, 206); g.closePath(); g.fill(); g.lineWidth = 4; g.strokeStyle = '#6A1020'; g.stroke(); }
   g.restore(); }
@@ -133,7 +134,7 @@ export function nailBoard(g, u, o = {}) { const cr = ss((u - (o.crack ?? 1.2)) /
   // the finger (cut plane), from the left edge, tip at x ~ 900
   g.fillStyle = sk; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(-40, 700); g.lineTo(700, 700); g.bezierCurveTo(940, 700, 1000, 900, 980, 1060); g.bezierCurveTo(960, 1260, 820, 1320, 660, 1320); g.lineTo(-40, 1320); g.closePath(); g.fill(); g.stroke();
   g.fillStyle = shade(sk, -0.08); g.beginPath(); g.moveTo(-40, 760); g.lineTo(690, 760); g.bezierCurveTo(880, 760, 930, 920, 915, 1060); g.bezierCurveTo(900, 1210, 800, 1260, 660, 1260); g.lineTo(-40, 1260); g.closePath(); g.fill();   // the cut flesh
-  glow(g, 760, 980, 300, 'rgba(255,50,50,0.9)', 0.25 + 0.2 * pul);
+  glow(g, 760, 980, 300, 'rgba(255,50,50,0.9)', 0.25 + 0.2 * pul); throb(g, 900, 760, 260, u, 0.8);
   // the nail on top (purple: blood under it), the nail bed under it (pink)
   g.fillStyle = BED; g.beginPath(); g.moveTo(360, 690); g.lineTo(820, 690); g.quadraticCurveTo(900, 700, 930, 760); g.lineTo(900, 772); g.quadraticCurveTo(860, 730, 800, 728); g.lineTo(360, 728); g.closePath(); g.fill();
   g.fillStyle = PURPLE; g.beginPath(); g.moveTo(350, 640); g.lineTo(820, 640); g.quadraticCurveTo(930, 650, 960, 740); g.lineTo(915, 752); g.quadraticCurveTo(880, 690, 810, 688); g.lineTo(350, 690); g.closePath(); g.fill(); g.lineWidth = 9; g.stroke();

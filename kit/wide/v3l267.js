@@ -24,8 +24,8 @@ ACTIONS.slam267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = should
   P.head = 0.03 * hit * sin(t * 20) * (1 - back) - 0.04 * hit; P.lean += -0.03 * hit; P.ex = hit > 0.5 ? 'pain' : 'determined'; P.mouth = hit > 0.5 ? 0.6 : 0.1; P.mouthO = hit > 0.5 ? 1 : 0; return P; };
 // point267 {ex, out}: the front forearm up in front of the chest, index finger up (or out toward a doctor with o.out), he looks at it
 ACTIONS.point267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), out = o.out || 0;
-  reach(P, 'F', [S[0] + lerp(34, 46, out), S[1] + lerp(6, 20, out) + 1.5 * sin(t * 3)], lerp(0.15, 0.3, out)); P.hF = 'point'; lowB(P);
-  P.head = 0.1 + 0.03 * sin(t * 2.5); P.ex = o.ex || 'worried'; P.mouth = o.mo ?? 0.15; P.mouthO = o.mo ? 1 : 0; return P; };
+  reach(P, 'F', [S[0] + lerp(34, 46, out), S[1] + lerp(6, 20, out) + 2.5 * sin(t * 3)], lerp(0.15, 0.3, out)); P.hF = 'point'; lowB(P);
+  P.head = 0.1 + 0.05 * sin(t * 2.5); P.lean += 0.03 * sin(t * 1.8); P.ex = o.ex || 'worried'; P.mouth = o.mo ?? 0.15; P.mouthO = o.mo ? 1 : 0; return P; };
 // clerk267: behind the counter, the tub held out in the front fist, wiping... no: the back hand fans low at his side, sweating, cheerful
 ACTIONS.clerk267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.3)) / 0.4);
   reach(P, 'F', [S[0] + lerp(26, 40, k), S[1] + lerp(46, 36, k)], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 18 + 6 * sin(t * 14), S[1] + 50], 0.3); P.hB = 'open';
@@ -36,8 +36,8 @@ ACTIONS.hold267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
 // runTub: the run legs + the front fist holding the tub at the chest (not swinging), the back arm swings
 ACTIONS.runTub = (t, o = {}) => { const P = ACTIONS.run(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 26, S[1] + 34], 0.6); P.hF = 'fist'; P.ex = 'determined'; return P; };
 // light267 {tgt}: the doctor stands, the penlight held out at the target (rig units), leaning in a little, focused
-ACTIONS.light267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), T = o.tgt || [S[0] + 50, S[1] + 20]; reach(P, 'F', [T[0], T[1] + 2 * sin(t * 4)], 0.4); P.hF = 'grip'; lowB(P);
-  P.head = 0.12; P.ex = 'focus'; P.mouth = 0.05; return P; };
+ACTIONS.light267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), T = o.tgt || [S[0] + 50, S[1] + 20]; reach(P, 'F', [T[0] + 3 * sin(t * 3), T[1] + 3 * sin(t * 4)], 0.4); P.hF = 'grip'; lowB(P);
+  P.head = 0.12 + 0.04 * sin(t * 2.2); P.ex = 'focus'; P.mouth = 0.05; return P; };
 // shot267 {tgt, at}: the seated doctor brings the syringe from her chest to the target at o.at
 ACTIONS.shot267 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss((t - (o.at ?? 0.4)) / 0.3), T = o.tgt || [S[0] + 50, S[1] + 20];
   reach(P, 'F', [lerp(S[0] + 28, T[0], k), lerp(S[1] + 34, T[1], k)], 0.4); P.hF = 'grip'; lowB(P); P.head = 0.08; P.ex = 'focus'; P.mouth = 0.05; return P; };
@@ -97,7 +97,7 @@ export default function spec() {
     people: [X.who('me', p5, [[c4, 'hold267', {}]])], fore: [propAt(p5, 'hold267', {}, c4, B.tub, 0.075), layer(SA, 'car')] });
   keyAt(c4, tL3, 'tub', p5, 'hold267', {}, c4, 0.5 * p5.r, 0.55 * p5.r);
   // ---------- V6 "He jumps in and slams the door,": through the windshield, he drops into the driver seat, the door swings in on 'slams' (car_w_lot) ----------
-  const CW = 'car_w_lot', E6 = { at: tSlams - tL3 + 0.05, drop: 1 }, q6 = sit(CW, carRider(X, CW, 'hero', 1, 'slam267', E6, 'dHip')), p6 = q6.p, z6 = X.headZ(p6, 330);
+  const CW = 'car_w_lot', E6 = { at: tSlams - tL3 + 0.05 }, q6 = sit(CW, carRider(X, CW, 'hero', 1, 'slam267', E6, 'dHip')), p6 = q6.p, z6 = X.headZ(p6, 330);
   X.whip(tL3, { dx: -150 });
   X.shot(CW, tL3, c6, { label: '6 he jumps in and slams the door', cam: X.KC(tL3, [[tL3, p6.hx + 1.0 * p6.r, p6.hy + 1.0 * p6.r, z6 * 0.97], [c6, p6.hx + 1.0 * p6.r, p6.hy + 0.95 * p6.r, z6 * 1.05]]),
     people: [X.who('me', p6, [[tL3, 'slam267', q6.o]])], fore: [layer(CW, 'dash'), door(p6, 'slam267', q6.o, tL3, tL3 + E6.at, 99)] });
