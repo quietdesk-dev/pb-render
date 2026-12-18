@@ -33,6 +33,9 @@ export function impact(g, x, y, r, k, u = 0) { if (k <= 0 || k >= 1) return; con
   g.save(); g.translate(x, y); g.rotate(0.3 * k); g.globalAlpha = a; for (const [rr, col] of [[1.12, INK], [1, '#FFE14A'], [0.62, '#FFFFFF']]) { g.fillStyle = col; g.beginPath();
     for (let i = 0; i < 16; i++) { const q = i * PI / 8, l = (i % 2 ? 0.45 : 1) * R * rr; g.lineTo(l * cos(q), l * sin(q)); } g.closePath(); g.fill(); }
   g.strokeStyle = '#FF5A3A'; g.lineWidth = 0.08 * r; g.lineCap = 'round'; for (let i = 0; i < 6; i++) { const q = i * PI / 3 + 0.4; g.beginPath(); g.moveTo(1.25 * R * cos(q), 1.25 * R * sin(q)); g.lineTo(1.7 * R * cos(q), 1.7 * R * sin(q)); g.stroke(); } g.restore(); }
+// a swollen red little toe (plate FX on a held foot)
+export function redToe(g, x, y, r) { g.save(); g.fillStyle = INK; g.beginPath(); g.ellipse(x, y, 1.25 * r, 1.05 * r, 0, 0, 7); g.fill(); g.fillStyle = '#E8463C'; g.beginPath(); g.ellipse(x, y, r, 0.82 * r, 0, 0, 7); g.fill();
+  g.fillStyle = 'rgba(255,255,255,0.6)'; g.beginPath(); g.ellipse(x - 0.35 * r, y - 0.3 * r, 0.3 * r, 0.2 * r, -0.4, 0, 7); g.fill(); g.restore(); }
 // throb rings around a sore spot
 export function throb(g, x, y, r, u, a = 1) { if (a <= 0) return; g.save(); g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const q = i * 2.1 - 0.5 + 0.1 * sin(u * 10), R = r * (1 + 0.15 * sin(u * 12));
   g.globalAlpha = a; g.strokeStyle = INK; g.lineWidth = 0.22 * r; g.beginPath(); g.arc(x, y, R, q - 0.45, q + 0.45); g.stroke(); g.strokeStyle = '#FF4A4A'; g.lineWidth = 0.12 * r; g.stroke(); } g.restore(); }
@@ -97,9 +100,11 @@ export function crackBoard(g, u, o = {}) { const at = o.at ?? 0.1, k = ss((u - a
   // the end bone (a rounded club) + the joint bone behind it, cream with shading
   const bone = (x, y, w, h, a) => { g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, w + 14, h + 14, 0, 0, 7); g.fill();
     g.fillStyle = lin(g, -w, 0, w, 0, [[0, '#FFF6E0'], [0.6, '#F0DDB4'], [1, '#C9AE80']]); g.beginPath(); g.ellipse(0, 0, w, h, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,0.55)'; g.beginPath(); g.ellipse(-0.35 * w, -0.3 * h, 0.25 * w, 0.18 * h, -0.3, 0, 7); g.fill(); g.restore(); };
-  bone(540, 1480, 170, 300, 0.05); bone(560, 880, 230, 330, 0.03);
-  g.fillStyle = 'rgba(255,60,60,' + (0.25 + 0.35 * k * (0.5 + 0.5 * sin(u * 10))) + ')'; g.beginPath(); g.arc(560, 880, 380, 0, 7); g.fill(); bone(560, 880, 230, 330, 0.03);
-  if (k > 0) { const pts = [[300, 860], [400, 820], [460, 900], [560, 840], [640, 930], [730, 860], [820, 900]], n = 1 + (pts.length - 1) * k; g.lineCap = 'round'; g.lineJoin = 'round';
+  g.save(); g.globalAlpha = 0.5; g.fillStyle = INK; g.beginPath(); g.roundRect(170, 380, 760, 1700, 380); g.fill(); g.fillStyle = '#D29A72'; g.beginPath(); g.roundRect(186, 396, 728, 1700, 364); g.fill(); g.restore();   // the toe (see-through skin)
+  g.fillStyle = INK; g.beginPath(); g.ellipse(560, 470, 250, 110, 0, PI, 2 * PI); g.lineTo(810, 520); g.lineTo(310, 520); g.closePath(); g.fill(); g.fillStyle = '#F7D9C8'; g.beginPath(); g.ellipse(560, 480, 230, 92, 0, PI, 2 * PI); g.lineTo(790, 510); g.lineTo(330, 510); g.closePath(); g.fill();   // the nail
+  bone(540, 1480, 150, 300, 0.05); bone(560, 900, 190, 300, 0.03);
+  g.fillStyle = 'rgba(255,60,60,' + (0.25 + 0.35 * k * (0.5 + 0.5 * sin(u * 10))) + ')'; g.beginPath(); g.arc(560, 900, 340, 0, 7); g.fill(); bone(560, 900, 190, 300, 0.03);
+  if (k > 0) { const pts = [[360, 880], [430, 840], [490, 920], [560, 860], [630, 940], [700, 870], [760, 910]], n = 1 + (pts.length - 1) * k; g.lineCap = 'round'; g.lineJoin = 'round';
     for (const [w, c] of [[30, INK], [14, '#7A1A1A']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); for (let i = 0; i < n; i++) { const j = min(i, pts.length - 1); g.lineTo(pts[j][0], pts[j][1]); } g.stroke(); }
     for (let i = 0; i < 6; i++) { const q = cl((u - at) / 0.6), a = -1.2 - 0.5 * i, d = 80 + 380 * q; if (q < 1) { g.globalAlpha = 1 - q; g.fillStyle = '#F0DDB4'; g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.arc(560 + d * cos(a) * (i % 2 ? 1 : -1), 860 + d * sin(a) * 0.6 + 400 * q * q, 16, 0, 7); g.fill(); g.stroke(); g.globalAlpha = 1; } } }
   g.restore(); vig(g, 0.45, 480, 1250); grain(g, u); }
@@ -129,7 +134,9 @@ export function tapeBoard(g, u, o = {}) { const at = o.at ?? 0.4, k = cl((u - at
   const ang = u * 6.0 * (k > 0 && k < 1 ? 1 : 0.2), rx = cx + 150 * cos(ang), ry = cy - 160 + 60 * sin(ang);
   g.strokeStyle = '#FBFAF4'; g.lineWidth = 24; if (k > 0 && k < 1) { g.beginPath(); g.moveTo(cx + 80, cy); g.lineTo(rx, ry); g.stroke(); }
   g.fillStyle = INK; g.beginPath(); g.arc(rx, ry, 64, 0, 7); g.fill(); g.fillStyle = '#FBFAF4'; g.beginPath(); g.arc(rx, ry, 54, 0, 7); g.fill(); g.fillStyle = '#C9C3B4'; g.beginPath(); g.arc(rx, ry, 24, 0, 7); g.fill();
-  const hand = (x, y, a) => { g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = INK; g.beginPath(); g.roundRect(-70, -60, 140, 120, 50); g.fill(); g.beginPath(); g.roundRect(-50, -700, 100, 700, 30); g.fill();
-    g.fillStyle = '#4A9BFF'; g.beginPath(); g.roundRect(-60, -50, 120, 100, 44); g.fill(); g.fillStyle = '#F4F4F4'; g.beginPath(); g.roundRect(-40, -690, 80, 640, 24); g.fill(); g.restore(); };
-  hand(rx + 40, ry - 50, -0.5); hand(N[0] - 120, N[1] - 160, 0.35);
+  // one blue-gloved hand holds the roll (white coat sleeve from the top-right corner, so the arm comes from off-frame)
+  g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 150; g.beginPath(); g.moveTo(1200, -100); g.lineTo(rx + 90, ry - 90); g.stroke(); g.strokeStyle = '#F4F4F4'; g.lineWidth = 128; g.stroke();
+  g.fillStyle = INK; g.beginPath(); g.ellipse(rx + 60, ry - 40, 92, 78, -0.6, 0, 7); g.fill(); g.fillStyle = '#4A9BFF'; g.beginPath(); g.ellipse(rx + 60, ry - 40, 80, 66, -0.6, 0, 7); g.fill();
+  for (let i = 0; i < 3; i++) { const fx = rx - 20 + i * 30, fy = ry + 30 + i * 12; g.strokeStyle = INK; g.lineWidth = 46; g.beginPath(); g.moveTo(rx + 40, ry - 10 + i * 18); g.lineTo(fx, fy); g.stroke(); g.strokeStyle = '#4A9BFF'; g.lineWidth = 34; g.stroke(); }
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 10; g.beginPath(); g.arc(rx + 60, ry - 40, 50, -2.6, -1.6); g.stroke(); g.restore();
   vig(g, 0.35, 520, 1300); grain(g, u); }
