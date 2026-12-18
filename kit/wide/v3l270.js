@@ -55,9 +55,9 @@ export default function spec() {
   const rigY = (p, Y) => (Y - p.y) / p.sc;
   const castOn = (p, act, o, t0) => (g, a, b, t) => { const E = X.jointAt(p, act, t - t0, o, 'EF'), H = X.jointAt(p, act, t - t0, o, 'CF'); cast(g, E, H, p.r, 1); };
   // ---- word times (exact cloud words) ----
-  const tPun = w(1, 'punched') + 0.07, c1 = w(1, 'he') - 0.05, c2 = w(2, 'At') - 0.05, c3 = w(2, 'and') - 0.05, tF = w(2, 'F.'), c4 = w(3, 'His') - 0.05, tSlam = w(3, 'slams') + 0.06, c5 = w(3, 'behind') - 0.05, tCrk = w(3, 'cracks.');
-  const c6 = w(4, 'By') - 0.05, c7 = w(4, 'looks') - 0.05, tSunk = w(4, 'sunk'), c8 = w(5, 'His') - 0.05, c9 = w(5, 'him') - 0.05, c10 = w(6, 'An') - 0.05, c11 = w(6, 'bent.') - 0.05, tPins = w(7, 'pins');
-  const c12 = w(7, 'hold') - 0.05, c13 = w(8, 'Back') - 0.05, tGag = w(8, 'She') - 0.05, c15 = w(8, 'wrong.') - 0.05, tB = w(8, 'B.');
+  const tPun = w(1, 'punched') + 0.07, c1 = w(1, 'he') - 0.05, c2 = w(2, 'At') - 0.05, c3 = w(2, 'and') - 0.05, tF = w(2, 'F'), c4 = w(3, 'His') - 0.05, tSlam = w(3, 'slams') + 0.06, c5 = w(3, 'behind') - 0.05, tCrk = w(3, 'cracks');
+  const c6 = w(4, 'By') - 0.05, c7 = w(4, 'looks') - 0.05, tSunk = w(4, 'sunk'), c8 = w(5, 'His') - 0.05, c9 = w(5, 'him') - 0.05, c10 = w(6, 'An') - 0.05, c11 = w(6, 'bent') - 0.05, tPins = w(7, 'pins');
+  const c12 = w(7, 'hold') - 0.05, c13 = w(8, 'Back') - 0.05, tGag = w(8, 'She') - 0.05, c15 = w(8, 'wrong') - 0.05, tB = w(8, 'B');
   // ---------- V1 FRAME 0 "This guy punched a table so hard," (kitchen_b, seated at the table): the fist comes down on 'punched', the plate + milk jump, he clutches it ----------
   const KB = 'kitchen_b', tbK = pt(KB, 'table')[1], p0 = X.place(KB, 'seatHip', 'hero', 'calmWatch', { seated: 1 }, 0.25, 1, { by: 'hip' }), O1 = { at: tPun, ty: rigY(p0, tbK - 0.3 * p0.r) };
   const q1 = seated(KB, 'seatHip', 'hero', 'slam270', O1, 1), p1 = q1.p, z1 = X.headZ(p1, 420), H1 = X.jointAt(p1, 'slam270', tPun + 0.02, q1.o, 'CF'), jmp = (t, at) => max(0, sin(cl((t - at) / 0.32) * PI));
