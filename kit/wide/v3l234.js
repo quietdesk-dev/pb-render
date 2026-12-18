@@ -4,7 +4,7 @@
 // Same-view plan: kitchen views alternate with boards/porch, kitchen_f -> kitchen_a at different spots (~54 deg); every cut on a word of the cloud take.
 import { S0, ss, cl, lerp, glow, pt, layer, regPlate, clinicSeat, standOn, quad, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
-import { reach, shoulderOf, holdAt, joints } from './people.js';
+import { reach, shoulderOf, holdAt, joints, legTo } from './people.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards234.js';
 import { gameScreen } from '../lib/boards211.js';
@@ -39,7 +39,8 @@ ACTIONS.wall234 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
 // the fall back onto the floor (people.js fall), eyes shut once he is down
 ACTIONS.fall234 = (t, o = {}) => { const at = o.at ?? 0; if (t < at) { const P = ACTIONS.daze234(t + 2, {}); P.ex = 'tired'; return P; } const P = ACTIONS.fall(t - at, {}); P.ex = t - at > 0.5 ? 'asleep' : 'shocked'; P.mouth = 0.3; return P; };
 // out cold on the floor (the fall's end pose); o.wake = eyes open
-ACTIONS.out234 = (t, o = {}) => { const P = ACTIONS.fall(3 + 0.4 * max(0, t), {}); P.ex = t > (o.wake ?? 99) ? (t > o.wake + 0.6 ? 'curious' : 'shocked') : 'asleep'; P.mouth = 0.12; return P; };
+ACTIONS.out234 = (t, o = {}) => { const P = ACTIONS.fall(3 + 0.4 * max(0, t), {}); legTo(P, 'F', [P.rx + 44, -1]); legTo(P, 'B', [P.rx + 58, -1]);   // knees up (a shorter, readable shape)
+  P.ex = t > (o.wake ?? 99) ? (t > o.wake + 0.6 ? 'curious' : 'shocked') : 'asleep'; P.mouth = 0.12; return P; };
 // the pizza guy: the box in his back hand, the front fist knocking
 ACTIONS.knock234 = (t, o = {}) => { const P = ACTIONS.stand(t, {}), S = shoulderOf(P), per = o.per || 0.38, k = max(0, sin((t / per) * 2 * PI));
   holdAt(P, 'B', 'pizza234', [S[0] - 4, S[1] + 46], 0); P.grips.push({ side: 'B', name: 'pizza234' });
