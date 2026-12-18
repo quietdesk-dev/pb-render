@@ -57,7 +57,7 @@ ACTIONS.sip264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), M0 = mouthO
   P.head = 0.06 * near; P.ex = near > 0.6 ? 'worried' : 'neutral'; P.mouth = 0.25 * near; return P; };
 // raise264 {at}: behind the island, about to tell a joke (grin, mouth open); at o.at the hand shoots straight UP like in class (open palm), eager bounce
 ACTIONS.raise264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.5)) / 0.18), b = 3 * sin(t * 8) * k;
-  reach(P, 'F', [lerp(S[0] + 30, S[0] - 26, k), lerp(S[1] + 50, S[1] - 86 + b, k)], 0.2); P.hF = 'open'; lowB(P);
+  reach(P, 'F', [lerp(S[0] + 44, S[0] + 64, k), lerp(S[1] + 44, S[1] - 74 + b, k)], 0.2); P.hF = 'open'; lowB(P);
   P.head = -0.03 + 0.02 * sin(t * 4); P.ex = 'happy'; P.mouth = k > 0.5 ? 0.15 : 0.3 + 0.2 * abs(sin(t * 9)); return P; };
 // stare264: a flat stare toward the dad, a slow blink, the spoon down
 ACTIONS.stare264 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 52], 0.3); lowB(P);
