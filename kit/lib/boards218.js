@@ -1,5 +1,5 @@
 // kit/lib/boards218.js (W1b 12-17): s218 "What If You Didn't Poop for Two Months". Cartoon, never gross: no poop is ever shown (a lidded bucket, grey X-ray clumps).
-//   stallBoard    the school bathroom stall: the door creaks open, green stink clouds + cartoon flies, a broken lock, a puddle (no detail)
+//   stallBoard    the school bathroom stall: the door creaks open, green stink clouds + cartoon flies, a broken lock, plain water in the bowl (W1f: no puddle)
 //   gutBoard      {weekAt: [u...]}  the colon as a long balloon tube that inflates week by week (WEEK 1..4 tag), the URGE light dims and goes out at urgeOff
 //   lungsBoard    a chest cutaway: two lungs squeezed up by a swollen belly balloon, the breath bubbles get small
 //   xrayBoard     an X-ray film on a lightbox: ribs, spine, the colon outline packed with solid grey clumps (scan line sweeps)
@@ -16,11 +16,11 @@ export { tag };
 export function stallBoard(g, u, o = {}) { const open = ss(u / 0.5);
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#8AA89A'], [1, '#5A786A']]); g.fillRect(0, 0, 1080, 1920);
   g.strokeStyle = 'rgba(40,60,50,0.25)'; g.lineWidth = 4; for (let y = 0; y < 1920; y += 80) { g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); } for (let x = 0; x < 1080; x += 80) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 1920); g.stroke(); }
-  g.fillStyle = '#3A5A4A'; g.fillRect(0, 1500, 1080, 420); g.fillStyle = 'rgba(160,190,90,0.55)'; g.beginPath(); g.ellipse(560, 1640, 240, 50, 0, 0, 7); g.fill();
+  g.fillStyle = '#3A5A4A'; g.fillRect(0, 1500, 1080, 420); 
   // the stall: side walls + the toilet (simple white shape, lid up, no detail) + the door swinging open toward us
   g.fillStyle = INK; g.fillRect(150, 300, 780, 1260); g.fillStyle = '#6A8A7A'; g.fillRect(162, 312, 756, 1236);
   g.fillStyle = INK; g.beginPath(); g.roundRect(420, 900, 240, 280, 40); g.fill(); g.fillStyle = '#E8ECE4'; g.beginPath(); g.roundRect(432, 912, 216, 256, 34); g.fill();
-  g.fillStyle = INK; g.beginPath(); g.ellipse(540, 1200, 170, 70, 0, 0, 7); g.fill(); g.fillStyle = '#D8DDD2'; g.beginPath(); g.ellipse(540, 1200, 156, 58, 0, 0, 7); g.fill(); g.fillStyle = '#7A8A5A'; g.beginPath(); g.ellipse(540, 1196, 100, 30, 0, 0, 7); g.fill();
+  g.fillStyle = INK; g.beginPath(); g.ellipse(540, 1200, 170, 70, 0, 0, 7); g.fill(); g.fillStyle = '#D8DDD2'; g.beginPath(); g.ellipse(540, 1200, 156, 58, 0, 0, 7); g.fill(); g.fillStyle = '#9ACDE8'; g.beginPath(); g.ellipse(540, 1196, 100, 30, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,0.6)'; g.beginPath(); g.ellipse(510, 1190, 40, 9, 0, 0, 7); g.fill();
   g.fillStyle = INK; g.fillRect(500, 1250, 80, 300); g.fillStyle = '#D8DDD2'; g.fillRect(510, 1250, 60, 300);
   const dw = 760 * (1 - 0.82 * open); g.fillStyle = INK; g.beginPath(); g.moveTo(160, 300); g.lineTo(160 + dw, 300 - 60 * open); g.lineTo(160 + dw, 1560 + 60 * open); g.lineTo(160, 1560); g.closePath(); g.fill();
   g.fillStyle = shade('#C84A3A', 0.1 * open); g.beginPath(); g.moveTo(172, 312); g.lineTo(150 + dw, 312 - 60 * open); g.lineTo(150 + dw, 1548 + 60 * open); g.lineTo(172, 1548); g.closePath(); g.fill();
