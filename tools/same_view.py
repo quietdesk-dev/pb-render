@@ -107,10 +107,7 @@ def check(j, V):
 
 def engine_views(j):
     V = []
-    for sc in j['scenes']:
-        if V and sc['set'] != 'board' and V[-1]['set'] == sc['set']:
-            V[-1]['t1'] = sc['t1']
-            continue
+    for sc in j['scenes']:            # every engine shot is a view (two X.shot calls on one plate = a cut = two views)
         V.append({'set': sc['set'], 't0': sc['t0'], 't1': sc['t1']})
     return V
 

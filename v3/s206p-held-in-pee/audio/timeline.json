@@ -1,0 +1,622 @@
+{
+ "s206p_001": {
+  "start": 0.0,
+  "end": 4.015,
+  "onsets": [],
+  "text": "This guy held in his pee so long, he almost died. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "held",
+    0.576,
+    0.801
+   ],
+   [
+    "in",
+    0.826,
+    0.876
+   ],
+   [
+    "his",
+    0.901,
+    1.01
+   ],
+   [
+    "pee",
+    1.076,
+    1.276
+   ],
+   [
+    "so",
+    1.351,
+    1.551
+   ],
+   [
+    "long,",
+    1.626,
+    1.901
+   ],
+   [
+    "he",
+    1.951,
+    2.026
+   ],
+   [
+    "almost",
+    2.076,
+    2.38
+   ],
+   [
+    "died.",
+    2.451,
+    2.83
+   ],
+   [
+    "Here's",
+    3.076,
+    3.301
+   ],
+   [
+    "what",
+    3.351,
+    3.451
+   ],
+   [
+    "happened.",
+    3.501,
+    3.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s206p_002": {
+  "start": 4.015,
+  "end": 7.375,
+  "onsets": [],
+  "text": "At a party, the bathroom line is huge, and he keeps drinking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.301,
+    4.351
+   ],
+   [
+    "a",
+    4.351,
+    4.501
+   ],
+   [
+    "party,",
+    4.501,
+    4.876
+   ],
+   [
+    "the",
+    4.926,
+    4.976
+   ],
+   [
+    "bathroom",
+    5.026,
+    5.451
+   ],
+   [
+    "line",
+    5.501,
+    5.726
+   ],
+   [
+    "is",
+    5.751,
+    5.851
+   ],
+   [
+    "huge,",
+    5.926,
+    6.351
+   ],
+   [
+    "and",
+    6.401,
+    6.476
+   ],
+   [
+    "he",
+    6.501,
+    6.576
+   ],
+   [
+    "keeps",
+    6.626,
+    6.9
+   ],
+   [
+    "drinking.",
+    6.951,
+    7.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s206p_003": {
+  "start": 7.375,
+  "end": 11.425,
+  "onsets": [],
+  "text": "His bladder stretches like a water balloon, but the drinks numb the feeling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.751,
+    7.876
+   ],
+   [
+    "bladder",
+    7.951,
+    8.251
+   ],
+   [
+    "stretches",
+    8.301,
+    8.726
+   ],
+   [
+    "like",
+    8.776,
+    8.901
+   ],
+   [
+    "a",
+    8.926,
+    8.976
+   ],
+   [
+    "water",
+    9.051,
+    9.276
+   ],
+   [
+    "balloon,",
+    9.326,
+    9.676
+   ],
+   [
+    "but",
+    9.726,
+    9.826
+   ],
+   [
+    "the",
+    9.851,
+    9.901
+   ],
+   [
+    "drinks",
+    9.976,
+    10.301
+   ],
+   [
+    "numb",
+    10.376,
+    10.551
+   ],
+   [
+    "the",
+    10.576,
+    10.626
+   ],
+   [
+    "feeling.",
+    10.701,
+    11.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s206p_004": {
+  "start": 11.425,
+  "end": 14.605,
+  "onsets": [],
+  "text": "At two a.m., he passes out on the couch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    11.501,
+    11.601
+   ],
+   [
+    "two",
+    11.676,
+    11.876
+   ],
+   [
+    "a.m.,",
+    11.926,
+    12.6
+   ],
+   [
+    "he",
+    12.926,
+    13.001
+   ],
+   [
+    "passes",
+    13.051,
+    13.401
+   ],
+   [
+    "out",
+    13.451,
+    13.601
+   ],
+   [
+    "on",
+    13.651,
+    13.751
+   ],
+   [
+    "the",
+    13.751,
+    13.801
+   ],
+   [
+    "couch.",
+    13.851,
+    14.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s206p_005": {
+  "start": 14.605,
+  "end": 17.665,
+  "onsets": [],
+  "text": "Then he rolls off, belly-first onto the coffee table.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    14.885,
+    14.985
+   ],
+   [
+    "he",
+    15.01,
+    15.085
+   ],
+   [
+    "rolls",
+    15.135,
+    15.46
+   ],
+   [
+    "off,",
+    15.51,
+    15.75
+   ],
+   [
+    "belly-first",
+    15.835,
+    16.385
+   ],
+   [
+    "onto",
+    16.41,
+    16.585
+   ],
+   [
+    "the",
+    16.61,
+    16.66
+   ],
+   [
+    "coffee",
+    16.71,
+    17.03
+   ],
+   [
+    "table.",
+    17.085,
+    17.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s206p_006": {
+  "start": 17.665,
+  "end": 20.515,
+  "onsets": [],
+  "text": "His bladder bursts, and pee leaks into his belly.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.735,
+    17.86
+   ],
+   [
+    "bladder",
+    17.935,
+    18.235
+   ],
+   [
+    "bursts,",
+    18.31,
+    18.735
+   ],
+   [
+    "and",
+    18.81,
+    18.885
+   ],
+   [
+    "pee",
+    18.96,
+    19.21
+   ],
+   [
+    "leaks",
+    19.285,
+    19.51
+   ],
+   [
+    "into",
+    19.535,
+    19.685
+   ],
+   [
+    "his",
+    19.71,
+    19.835
+   ],
+   [
+    "belly.",
+    19.885,
+    20.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s206p_007": {
+  "start": 20.515,
+  "end": 22.525,
+  "onsets": [],
+  "text": "By morning, he's burning up with fever.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    20.56,
+    20.71
+   ],
+   [
+    "morning,",
+    20.76,
+    21.06
+   ],
+   [
+    "he's",
+    21.135,
+    21.285
+   ],
+   [
+    "burning",
+    21.36,
+    21.66
+   ],
+   [
+    "up",
+    21.685,
+    21.835
+   ],
+   [
+    "with",
+    21.86,
+    21.985
+   ],
+   [
+    "fever.",
+    22.06,
+    22.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s206p_008": {
+  "start": 22.525,
+  "end": 25.255,
+  "onsets": [],
+  "text": "In the ER, doctors rush him into surgery.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    22.81,
+    22.91
+   ],
+   [
+    "the",
+    22.91,
+    22.96
+   ],
+   [
+    "ER,",
+    23.285,
+    23.51
+   ],
+   [
+    "doctors",
+    23.635,
+    24.085
+   ],
+   [
+    "rush",
+    24.16,
+    24.335
+   ],
+   [
+    "him",
+    24.36,
+    24.46
+   ],
+   [
+    "into",
+    24.485,
+    24.66
+   ],
+   [
+    "surgery.",
+    24.735,
+    25.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s206p_009": {
+  "start": 25.255,
+  "end": 30.1,
+  "onsets": [],
+  "text": "A bladder holds about two cups. This guy tried to turn his into a swimming pool.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    25.61,
+    25.66
+   ],
+   [
+    "bladder",
+    25.71,
+    26.035
+   ],
+   [
+    "holds",
+    26.085,
+    26.41
+   ],
+   [
+    "about",
+    26.435,
+    26.66
+   ],
+   [
+    "two",
+    26.785,
+    26.95
+   ],
+   [
+    "cups.",
+    27.035,
+    27.42
+   ],
+   [
+    "This",
+    27.76,
+    27.91
+   ],
+   [
+    "guy",
+    27.96,
+    28.185
+   ],
+   [
+    "tried",
+    28.235,
+    28.485
+   ],
+   [
+    "to",
+    28.51,
+    28.56
+   ],
+   [
+    "turn",
+    28.61,
+    28.835
+   ],
+   [
+    "his",
+    28.86,
+    28.96
+   ],
+   [
+    "into",
+    28.985,
+    29.185
+   ],
+   [
+    "a",
+    29.235,
+    29.285
+   ],
+   [
+    "swimming",
+    29.36,
+    29.685
+   ],
+   [
+    "pool.",
+    29.735,
+    29.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
