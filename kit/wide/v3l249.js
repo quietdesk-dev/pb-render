@@ -125,11 +125,14 @@ export default function spec() {
   X.board(B.kidneyBoard, tJunk, tHosp, { label: '12 board: kidney filters clog', bg: '#F2A0B0', cam: X.KC(tJunk, [[tJunk, 540, 960, 1.0], [tHosp, 540, 990, 1.07]], false) });
   // ---------- V13 the hospital: the nurse (standing straight) at the IV bag, he lies in bed (er2_w two-shot) ----------
   const EW = 'er2_b', RB = { exAt: [[0, 'tired']] }, pW = X.place(EW, 'head', 'h249b', 'rest249', RB, 0.25, 1), iv = pt(EW, 'iv'), ivB = pt(EW, 'iv');
-  const zW = min(X.headZ(pW, 380), 1000 / (abs(pW.hx - ivB[0]) + 2.6 * pW.r), 1650 / (abs(pW.hy - ivB[1]) + 3.4 * pW.r)), cxW13 = (pW.hx + ivB[0]) / 2, cyW13 = (pW.hy + ivB[1]) / 2 + 0.5 * pW.r;
-  const bagGlow = (g, tl, v, t) => glow(g, ivB[0], ivB[1] + 0.4 * pW.r, 1.2 * pW.r, 'rgba(160,220,255,0.9)', 0.3 + 0.15 * sin(t * 4));
+  const zW = X.headZ(pW, 380), cxW13 = pW.hx + 0.3 * pW.r, cyW13 = pW.hy + 0.9 * pW.r;
+  const tube = (g, tl, v, t) => { const r = pW.r, e = [pW.hx + 1.0 * r, pW.hy + 2.25 * r]; g.save(); g.lineCap = 'round'; g.strokeStyle = 'rgba(40,60,80,0.8)'; g.lineWidth = 0.16 * r; g.beginPath(); g.moveTo(pW.hx + 4.2 * r, pW.hy - 7 * r); g.bezierCurveTo(pW.hx + 3.4 * r, pW.hy - 1 * r, pW.hx + 2.4 * r, pW.hy + 2.4 * r, e[0], e[1]); g.stroke();
+    g.strokeStyle = 'rgba(200,235,255,0.95)'; g.lineWidth = 0.09 * r; g.stroke(); const q = (t * 0.8) % 1; g.fillStyle = 'rgba(120,200,255,0.95)'; g.beginPath(); g.arc(lerp(pW.hx + 3.6 * r, e[0], q), lerp(pW.hy - 2 * r, e[1], q), 0.07 * r, 0, 7); g.fill();
+    g.fillStyle = '#F4F2EC'; g.strokeStyle = INK; g.lineWidth = 0.04 * r; g.beginPath(); g.roundRect(e[0] - 0.22 * r, e[1] - 0.12 * r, 0.44 * r, 0.24 * r, 0.05 * r); g.fill(); g.stroke(); g.restore(); };
   X.whip(tHosp, { dx: 150 });
   X.shot(EW, tHosp, tFor, { label: '13 the ER: in bed, the IV bag of fluids beside him', cam: X.KC(tHosp, [[tHosp, cxW13, cyW13, zW * 0.97], [tFor, cxW13, cyW13 - 10, zW * 1.03]]),
-    people: [{ ...X.who('me', pW, [[tHosp - 1, 'rest249', RB]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid'), bagGlow] });
+    people: [{ ...X.who('me', pW, [[tHosp - 1, 'rest249', RB]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
+  X.tops(tHosp, tFor, [tube]);
   // ---------- V14 for days: the IV bag insert, drips falling, the light cycles day / night (er2_a) ----------
   const ivA = pt(EA, 'iv'), kA = ppm(EA, 'iv'), zI = min(2.4, 1080 / (0.55 * kA));
   const drips = (g, tl, v, t) => { const cyc = 0.5 + 0.5 * sin((t - tFor) * 5.5); g.save(); g.globalAlpha = 0.35 * cyc; g.fillStyle = '#101848'; g.fillRect(ivA[0] - kA, ivA[1] - kA, 2 * kA, 2 * kA); g.restore();
