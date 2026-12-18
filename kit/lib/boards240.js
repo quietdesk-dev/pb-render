@@ -30,7 +30,7 @@ export function gauzePlug(g, x, y, d, s) { g.save(); g.translate(x, y); g.scale(
 export function worksheet(g, x, y, W, nDrops, t) { const H = W * 0.36; g.save(); g.translate(x, y);
   g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.moveTo(-W / 2 + 0.08 * W, -H); g.lineTo(W / 2 - 0.02 * W, -H); g.lineTo(W / 2, 0); g.lineTo(-W / 2, 0); g.closePath(); g.fill(); g.stroke();
   g.strokeStyle = '#7FA8E8'; g.lineWidth = 2; for (let i = 1; i < 5; i++) { const yy = -H + i * H / 5; g.beginPath(); g.moveTo(-W / 2 + 0.07 * W + 0.02 * W * i / 5, yy); g.lineTo(W / 2 - 0.03 * W, yy); g.stroke(); }
-  g.fillStyle = '#2A3A7A'; const eqs = ['2x + 5 = 17', 'x = 6']; eqs.forEach((e, i) => fitText(g, e, -0.12 * W, -H + (i + 0.9) * H / 5 * 1.6, 0.42 * W, 0.16 * H, { font: '700 {px}px Arial' }));
+  g.fillStyle = '#2A3A7A'; const eqs = ['2x + 5 = 17', 'x = 6']; eqs.forEach((e, i) => fitText(g, e, -0.12 * W, -H + (i + 0.9) * H / 5 * 1.6, 0.42 * W, 0.16 * H, { font: '700 {px}px Arial', col: '#2A3A7A' }));
   const D = [[0.18, -0.55], [0.26, -0.32], [0.1, -0.7], [0.3, -0.62], [0.05, -0.4]];
   for (let i = 0; i < min(nDrops, D.length); i++) { const k = cl(nDrops - i), [dx, dy] = D[i]; g.fillStyle = RED; g.beginPath(); g.ellipse(dx * W, dy * H, (0.018 + 0.012 * k) * W, (0.012 + 0.008 * k) * W, 0.2, 0, 7); g.fill(); }
   g.restore(); }
@@ -80,7 +80,7 @@ export function winterBoard(g, u, o = {}) { const push = 1 + 0.06 * ss(u / 2.2),
   g.fillStyle = '#F8F6EE'; g.beginPath(); g.arc(DX, DY, R, 0, 7); g.fill(); g.stroke();
   const arc = (a0, a1, col) => { g.strokeStyle = col; g.lineWidth = 46; g.beginPath(); g.arc(DX, DY, R - 50, a0, a1); g.stroke(); };
   arc(PI * 0.8, PI * 1.25, '#E8323C'); arc(PI * 1.25, PI * 1.75, '#5AC85A'); arc(PI * 1.75, PI * 2.2, '#3F8FE0');
-  g.fillStyle = '#E8323C'; fitText(g, 'DRY', DX - 105, DY + 120, 160, 90); g.fillStyle = '#2F7FD8'; fitText(g, 'WET', DX + 105, DY + 120, 160, 90);
+  g.fillStyle = '#E8323C'; fitText(g, 'DRY', DX - 105, DY + 120, 160, 90, { col: '#E8323C' }); g.fillStyle = '#2F7FD8'; fitText(g, 'WET', DX + 105, DY + 120, 160, 90, { col: '#2F7FD8' });
   const na = lerp(PI * 1.5, PI * 0.95, dry) + 0.04 * sin(u * 9) * dry; g.strokeStyle = INK; g.lineWidth = 14; g.lineCap = 'round'; g.beginPath(); g.moveTo(DX, DY); g.lineTo(DX + cos(na) * (R - 40), DY + sin(na) * (R - 40)); g.stroke();
   g.fillStyle = INK; g.beginPath(); g.arc(DX, DY, 26, 0, 7); g.fill();
   if (dry > 0.6) glow(g, DX - 130, DY - 100, 200, 'rgba(255,60,60,0.8)', 0.35 * (dry - 0.6) / 0.4 * (0.7 + 0.3 * sin(u * 10)));

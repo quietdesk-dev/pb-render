@@ -71,7 +71,7 @@ export function pipeBoard(g, u, o = {}) { const melt = o.mode === 'melt', SA = o
   if (!melt) { const k = u < SA ? lerp(0.02, KS, ss(u / SA)) : KS, q = P(k), jam = u > SA ? max(0, 1 - (u - SA) / 0.4) : 0;
     pill(g, q[0] + 6 * jam * sin(u * 60), q[1], 5.4, PI / 2 + 0.15);
     if (u > SA) { g.strokeStyle = '#FF3B3B'; g.lineWidth = 12; g.lineCap = 'round'; for (const d of [-1, 1]) { g.beginPath(); g.moveTo(q[0] + d * 120, q[1] - 40); g.lineTo(q[0] + d * 80, q[1]); g.lineTo(q[0] + d * 120, q[1] + 40); g.stroke(); }
-      g.fillStyle = '#FFE14A'; rr(g, 700, q[1] - 70, 300, 120, 30); g.fill(); g.strokeStyle = INK; g.lineWidth = 7; g.stroke(); g.fillStyle = '#C2204A'; fitText(g, 'STUCK', 850, q[1] - 10, 270, 100); }
+      g.fillStyle = '#FFE14A'; rr(g, 700, q[1] - 70, 300, 120, 30); g.fill(); g.strokeStyle = INK; g.lineWidth = 7; g.stroke(); g.fillStyle = '#C2204A'; fitText(g, 'STUCK', 850, q[1] - 10, 270, 100, { col: '#C2204A' }); }
   } else { const q = P(KS), m = ss(u / 1.8), sore = ss((u - 0.3) / 1.4);
     g.fillStyle = `rgba(214,40,60,${0.75 * sore})`; g.beginPath(); g.ellipse(q[0] + 4, q[1], 40 + 30 * sore, 60 + 50 * sore, 0, 0, 7); g.fill(); glow(g, q[0], q[1], 220, 'rgba(255,60,60,0.9)', 0.45 * sore * (0.75 + 0.25 * sin(u * 8)));
     pill(g, q[0], q[1], 5.4 * (1 - 0.45 * m), PI / 2 + 0.15);
@@ -106,12 +106,12 @@ export function scopeBoard(g, u, o = {}) { const CA = o.circleAt ?? 0.8, push = 
 export function chart(g, x, y, W, t, k) { const H = W * 1.35; g.save(); g.translate(x, y); g.rotate(-0.03);
   g.fillStyle = 'rgba(0,0,0,0.18)'; rr(g, -W / 2 + 8, -H / 2 + 10, W, H, 12); g.fill(); g.fillStyle = '#FFFDF2'; rr(g, -W / 2, -H / 2, W, H, 12); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke();
   g.fillStyle = 'rgba(120,200,255,0.75)'; g.fillRect(-W * 0.12, -H / 2 - 14, W * 0.24, 28);   // tape
-  g.fillStyle = '#E8503A'; fitText(g, 'PILL CHART', 0, -H / 2 + 0.11 * H, W * 0.86, 0.13 * H);
+  g.fillStyle = '#E8503A'; fitText(g, 'PILL CHART', 0, -H / 2 + 0.11 * H, W * 0.86, 0.13 * H, { col: '#E8503A' });
   const cw = W * 0.26, ch = H * 0.19, x0 = -1.5 * cw, y0 = -H / 2 + 0.22 * H;
   for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) { const i = r * 3 + c, bx = x0 + c * (cw + W * 0.04) + cw / 2 - W * 0.02, by = y0 + r * (ch + H * 0.03) + ch / 2;
     g.strokeStyle = '#7A5AC8'; g.lineWidth = 3; rr(g, bx - cw / 2, by - ch / 2, cw, ch, 8); g.stroke();
     const kk = i < 8 ? 1 : k; if (kk > 0) { const sc = i < 8 ? 1 : 1 + 0.6 * Math.sin(Math.PI * cl(kk)) * (1 - cl(kk - 0.6)); star(g, bx, by, 0.36 * min(cw, ch) * sc, '#FFD23A'); } }
   if (k > 0) glow(g, x0 + 2 * (cw + W * 0.04) + cw / 2 - W * 0.02, y0 + 2 * (ch + H * 0.03) + ch / 2, W * 0.5, 'rgba(255,230,90,1)', 0.5 * (1 - cl((k - 0.5) * 2)));
-  g.fillStyle = '#2F7FD8'; fitText(g, 'GOOD JOB!', 0, H / 2 - 0.08 * H, W * 0.8, 0.1 * H);
+  g.fillStyle = '#2F7FD8'; fitText(g, 'GOOD JOB!', 0, H / 2 - 0.08 * H, W * 0.8, 0.1 * H, { col: '#2F7FD8' });
   g.restore(); }
 function star(g, x, y, r, col) { g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr2 = i % 2 ? r * 0.45 : r; g.lineTo(x + cos(a) * rr2, y + sin(a) * rr2); } g.closePath(); g.fillStyle = col; g.fill(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke(); }
