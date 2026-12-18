@@ -70,7 +70,7 @@ export default function spec() {
   const mess = (g, tl, v, t) => { const s = p2.r / 31; for (let i = 0; i < 3; i++) BX.pumpkin(g, p2.hx + (1.7 + 0.75 * i) * p2.r * (i % 2 ? 1 : -1) * (i ? 1 : -1), hood[1] - 4 * s, (15 + 3 * (i % 2)) * s, i, 0.4 * (i - 1)); };
   X.whip(tAlmost, { dx: 150 });
   X.shot(SA, tAlmost, tHere, { label: '2 almost killed himself (flash-forward: the wreck)', so: { lights: 1 }, cam: X.KC(tAlmost, [[tAlmost, p2.hx, p2.hy + (960 - 800) / z2, z2 * 0.95], [tHere, p2.hx, p2.hy + (960 - 800) / z2, z2 * 1.04]]),
-    people: [X.who('me', p2, [[tAlmost - 1, 'daze221', {}]])], fore: [layer(SA, 'car'), mess, smoke(hood[0], hood[1], p2.r / 31)] });
+    people: [X.who('me', p2, [[tAlmost - 1, 'daze221', {}]])], fore: [layer(SA, 'car'), mess, smoke(p2.hx + 1.6 * (p2.rh || p2.r), hood[1], p2.r / 31), (g, tl, v, t) => { const on = sin(t * 11) > 0, rh = p2.rh || p2.r; glow(g, p2.hx - 2.2 * rh, p2.hy - 1.2 * rh, 2.2 * rh, on ? 'rgba(255,40,40,0.95)' : 'rgba(40,90,255,0.95)', 0.5); glow(g, p2.hx + 2.2 * rh, p2.hy - 1.2 * rh, 2.2 * rh, on ? 'rgba(40,90,255,0.95)' : 'rgba(255,40,40,0.95)', 0.5); }] });
   // ---------- V3 Here's what happened: earlier, at the curb by his car, he twirls his keys, happy (street_b) ----------
   const SB = 'street_b', p3 = standOn(X, SB, 'curb', 'hero', 'keys221', {}, 1), z3 = X.headZ(p3, 440), T3 = tHere - 0.3;
   const keys = (g, tl, v, t) => { const c = X.jointAt(p3, 'keys221', t - T3, {}, 'CF'), r = p3.rh || p3.r, a = sin(t * 9) * 0.6; g.save(); g.translate(c[0], c[1] + 0.1 * r); g.rotate(a); g.strokeStyle = '#D8D8E0'; g.lineWidth = 0.08 * r; g.beginPath(); g.arc(0, 0.25 * r, 0.18 * r, 0, 7); g.stroke();
@@ -171,7 +171,7 @@ export default function spec() {
   const counter = (g) => { const s = p18.r / 31; for (let i = 0; i < 4; i++) BX.pumpkin(g, cx18 + (i < 2 ? -1 : 1) * (300 + 60 * (i % 2)) * s, grd[1] - 30 * s - 10 * s * (i % 2), (8 + 2 * (i % 2)) * s, i, 0.15 * (i % 3 - 1)); };
   const drops = (g, tl, v, t) => { const k = ss((t - tSnz9 - 0.3) / 0.2); if (k <= 0) return; const H = X.jointAt(pM2, 'medic221', t - T18, O18m, 'Hd'), r = pM2.rh || pM2.r;
     for (let i = 0; i < 9; i++) { const a = i * 0.8 + 0.3, d = 1.05 * r; g.fillStyle = 'rgba(225,245,255,0.9)'; g.beginPath(); g.arc(H[0] + cos(a) * d * 0.95, H[1] + sin(a) * d * 0.9 + 0.1 * r * k * (i % 3), 0.07 * r * k, 0, 7); g.fill(); } };
-  X.shot(YB, tGag, END, { label: '18 gag: he sneezes right in her face (reverse side, at the counter)', cam: X.KC(tGag, [[tGag, cx18, cy18, zz18 * 0.97], [END, cx18, cy18, zz18 * 1.01]]),
+  X.shot(YB, tGag, END, { label: '18 gag: he sneezes right in her face (reverse side, at the counter)', cam: X.KC(tGag, [[tGag, cx18 + 0.3 * (p18.rh || p18.r), cy18, zz18 * 0.97], [END, cx18 + 0.45 * (p18.rh || p18.r), cy18, zz18 * 0.93]]),
     people: [X.who('me', p18, [[T18, 'sneezeStand221', O18]], { clipBelow: grd[1] }), X.who('medic', pM2, [[T18, 'medic221', O18m]], { clipBelow: grd[1] })], fore: [layer(YB, 'grill'), counter, pen(pM2, 'medic221', O18m, T18, () => E18)] });
   X.tops(tGag, END, [mist(p18, 'sneezeStand221', O18, T18, tSnz9 + 0.12, 1, 3), drops]);
   // ---------- plates ----------
