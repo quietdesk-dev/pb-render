@@ -58,7 +58,7 @@ ACTIONS.show260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
   P.ex = 'grin'; P.mouth = 0.2; return P; };
 // point260 {tgt, talk, laugh}: a teammate points at the target (rig units) with an arm from the shoulder, laughing / asking
 ACTIONS.point260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), d = [o.tgt[0] - S[0], o.tgt[1] - S[1]], L = hypot(d[0], d[1]) || 1, k = ss((t - (o.at ?? 0.15)) / 0.3), lf = 0.5 + 0.5 * sin(t * 13 + (o.ph || 0));
-  const Ld = 50; reach(P, 'F', [S[0] + lerp(26, d[0] / L * Ld, k), S[1] + lerp(58, d[1] / L * Ld, k)], lerp(0.6, atan2(d[1], d[0]), k)); P.hF = k > 0.5 ? 'point' : 'open';
+  const Ld = max(30, min(50, L - 12)); reach(P, 'F', [S[0] + lerp(26, d[0] / L * Ld, k), S[1] + lerp(58, d[1] / L * Ld, k)], lerp(0.6, atan2(d[1], d[0]), k)); P.hF = k > 0.5 ? 'point' : 'open';
   reach(P, 'B', [S[0] + 22, S[1] + 60], 0.5); P.hB = 'open'; P.head += 0.05 * sin(t * 3) - (o.laugh ? 0.06 * lf : 0);
   P.ex = 'happy'; P.mouth = o.talk ? 0.25 + 0.3 * max(0, sin(t * 11)) : 0.3 + 0.25 * lf; P.mouthO = 0; return P; };
 export default function spec() {
