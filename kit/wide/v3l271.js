@@ -1,19 +1,19 @@
 // kit/wide/v3l271.js (W4d 12-18): s271 "What If You Chugged an Ice-Cold Drink". From spec-skeleton.js (U1) + the proven patterns of v3l262 (field_a pant, er2_a propped,
-// er2_w staff, car_d mom, kitchen2_i island), v3l251 (car_ps chest target, car_s / car_w), v3l264 (clinic_c standing doctor + ER sign), v3l244 (microwave glass), v3l256 (chestOf).
+// er2_w staff, car_d mom, kitchen2_i island), v3l251 (car_ps chest target, car_s / car_w), v3l225 (er2_w doctor beside the bed), v3l244 (microwave glass), v3l256 (chestOf).
 // Shot list: Videos\Powerbound\shorts-v3\READY-1218\s271-SHOTLIST.md. Real look: hero = guyA face (s6 skin, black curls), red soccer tee; mom = girlA face with the hero's
-// skin + hair (family), an adult blazer; little sister = kidB with the hero's skin + hair; doctor docA (s4, glasses: clearly not the hero). Props sit in a live fist (same t0 as the act).
+// skin + hair (family), an adult blazer; teen sister = girlE (afro) with the hero's skin + hair; doctor docA (s4, glasses: clearly not the hero). Props sit in a live fist (same t0 as the act).
 // Creator 12-18: never the same pose back to back (the pose chain is in the shot list); arms from the shoulder, one hand on the chest (never crossed); punchline shown literally.
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carDriver, carRider, carSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf, mouthOf } from './people.js';
 import * as B from '../lib/boards271.js';
-const ANG = ['field_a', 'er2_a', 'er2_w', 'er2_b', 'car_d', 'car_ps', 'car_p', 'car_s', 'car_w', 'clinic_c', 'clinic_b', 'clinic_a', 'kitchen2_d', 'kitchen2_i'];
+const ANG = ['field_a', 'er2_a', 'er2_w', 'er2_b', 'car_d', 'car_ps', 'car_p', 'car_s', 'car_w', 'clinic_b', 'clinic_a', 'kitchen2_d', 'kitchen2_i'];
 const X = await S0('s271-chugged-ice-cold-drink', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const SK = REAL_CAST.guyA.skin, HC = REAL_CAST.guyA.hairCol, TOP = '#E8283A';
 CAST.hero = { ...REAL_CAST.guyA, kind: 'tee', top: TOP, pants: '#2A2E5A' };   // never change skin for a gag
 CAST.mom = { ...REAL_CAST.girlA, skin: SK, hairCol: HC, kind: 'jacket', top: '#5A3AA8', inner: '#F4F2EC', pants: '#2A2E3A' };
-CAST.sis = { ...REAL_CAST.kidB, skin: SK, hairCol: HC, top: '#2EC4B6' };
+CAST.sis = { ...REAL_CAST.girlE, skin: SK, hairCol: HC, top: '#2EC4B6', pants: '#3A3F58' };
 CAST.doc = { ...REAL_CAST.docA };
 // ---- helpers (rig units) ----
 const lowB = (P, dx = 14) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + dx, S[1] + 56], 0.2); };
@@ -42,11 +42,14 @@ ACTIONS.flinch271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shou
   P.head += 0.07 * k * sin(t * 8) + 0.06 * k; P.lean += 0.05 * k; P.ex = k > 0.5 ? 'pain' : 'calm'; P.mouth = k > 0.5 ? 0.25 : 0.03; P.mouthO = k > 0.5 ? 1 : 0; return P; };
 // sure271 {heart}: riding (front view), sweating: the front hand fans his collar; at o.heart the palm goes flat on the middle of his chest, panic
 ACTIONS.sure271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), N = neckOf(P), C = chestOf(P), k = ss((t - (o.heart ?? 99)) / 0.3), f = sin(t * 16);
-  reach(P, 'F', [lerp(N[0] + 12 + 3 * f, C[0] + 2, k), lerp(N[1] + 26, C[1] + 2 * sin(t * 9), k)], 0.7); P.hF = 'palm'; lowB(P, 16);
+  reach(P, 'F', [lerp(N[0] + 12 + 3 * f, C[0] + 2, k), lerp(N[1] + 26, C[1] - 6 + 2 * sin(t * 9), k)], 0.7); P.hF = 'palm'; lowB(P, 16);
   P.head += 0.03 * sin(t * 7) + 0.04; P.lean += 0.02 * sin(t * 9); P.ex = k > 0.5 ? 'scared' : 'pain'; P.mouth = 0.3 + 0.1 * abs(sin(t * 9)); P.mouthO = 1; return P; };
 // pat271: seated on the exam table, hands low, still, worried breaths (the doctor listens)
 ACTIONS.pat271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0.02 }), S = shoulderOf(P);
   reach(P, 'F', [S[0] + 26, S[1] + 60], 0.3); reach(P, 'B', [S[0] + 18, S[1] + 62], 0.3); P.head = 0.06 + 0.02 * sin(t * 2); P.ex = 'worried'; P.mouth = 0.05; return P; };
+// patBed271: propped up in the ER bed, both hands low on the blanket, still, worried breaths (the doctor listens)
+ACTIONS.patBed271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, bed: 1 }), S = shoulderOf(P); reach(P, 'F', [S[0] + 24, S[1] + 54], 0.3); reach(P, 'B', [S[0] + 18, S[1] + 56], 0.3);
+  P.head = 0.04 + 0.02 * sin(t * 2); P.lean += 0.02 * sin(t * 2.4); P.ex = 'worried'; P.mouth = 0.05; return P; };
 // scope271 {tgt}: the doctor stands straight beside the table; the front hand holds the stethoscope on the patient's chest (o.tgt rig target), small moves
 ACTIONS.scope271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), T = o.tgt || [S[0] + 50, S[1] + 30], d = 3 * sin(t * 3);
   reach(P, 'F', [T[0] + d, T[1]], 0.5); P.hF = 'grip'; lowB(P); P.ex = 'focus'; P.head = 0.08; P.mouth = 0.05; return P; };
@@ -54,9 +57,9 @@ ACTIONS.scope271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
 ACTIONS.point271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0 }), S = shoulderOf(P), k = ss((t - 0.1) / 0.3);
   reach(P, 'B', [lerp(S[0] + 14, S[0] - 46, k), lerp(S[1] + 56, S[1] - 58, k)], 2.4); P.hB = 'point'; reach(P, 'F', [S[0] + 30, S[1] + 60], 0.3); P.hF = 'palm';
   P.head = 0.03 * sin(t * 2.4); P.ex = 'calm'; P.mouth = 0.12 + 0.2 * max(0, sin(t * 11)); return P; };
-// relief271: seated on the exam table, the front palm on his chest; a huge breath out (cheeks puff, shoulders drop), then a sheepish grin
-ACTIONS.relief271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0.02 }), C = chestOf(P), k = ss((t - 0.15) / 0.35), d = ss((t - 0.6) / 0.4);
-  reach(P, 'F', [C[0] + 2, C[1]], 0.7); P.hF = 'palm'; lowB(P, 18); P.lean += -0.04 * k + 0.08 * d; P.head += -0.1 * k * (1 - d) + 0.06 * d + 0.02 * sin(t * 2);
+// relief271: seated on the exam table, both hands down on the table edge; a huge breath out (cheeks puff, shoulders drop), then a sheepish grin
+ACTIONS.relief271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, dangle: 1, swing: 0.02 }), S = shoulderOf(P), k = ss((t - 0.15) / 0.35), d = ss((t - 0.6) / 0.4);
+  reach(P, 'F', [S[0] + 22, S[1] + 62], 0.3); P.hF = 'palm'; lowB(P, 18); P.lean += -0.05 * k + 0.1 * d; P.head += -0.12 * k * (1 - d) + 0.06 * d + 0.02 * sin(t * 2);
   P.ex = d > 0.5 ? 'happy' : 'tired'; P.mouth = d > 0.5 ? 0.2 : 0.3 * k; P.mouthO = d > 0.5 ? 0 : 1; return P; };
 // sip271 {yaw}: behind the island, the fist holds the STEAMING cup at chest height, slurping happily, a little shimmy
 ACTIONS.sip271 = (t, o = {}) => { const P = ACTIONS.slurp271(t, { hx: 38, hy: 44, yaw: o.yaw }); P.head += 0.03 * sin(t * 5) - 0.04; P.lean += 0.03 * sin(t * 5); P.ex = 'happy'; return P; };
@@ -137,16 +140,16 @@ export default function spec() {
   X.shot(CW, c10, c11, { label: '11 him to the ER (wide, both)', cam: X.KC(c10, [[c10, 810, pR.hy - 50 / zR, zR], [c11, 810, pR.hy - 60 / zR, zR * 1.04]]),
     people: [X.who('mom', qW.p, [[c10 - 1, qW.act, qW.o]]), X.who('me', pR, [[c10, 'sure271', o11]])], fore: [layer(CW, 'dash')] });
   X.shake(c10 + 0.2, 8, 0.5);
-  // ---------- V12 "Doctors check his heart," (clinic_c + ER sign): the doctor stands straight beside the table, the stethoscope on his chest ----------
-  const CC = 'clinic_c', q12 = seated(CC, 'patHip', 'hero', 'pat271', {}, 1), p12 = q12.p, S12 = X.jointAt(p12, 'pat271', 0, q12.o, 'S');
-  const pDs = X.place(CC, [p12.hx + 2.5 * p12.r, p12.hy - 0.15 * p12.r, ppm(CC, 'patHead')], 'doc', 'scope271', {}, 0.25, -1), chestP = [S12[0] + 0.45 * p12.r, S12[1] + 0.55 * p12.r], SC = { tgt: toRig(pDs, chestP) };
-  const L12 = p12.hx - 1.7 * p12.r, R12 = pDs.hx + 1.7 * pDs.r, z12 = min(X.headZ(p12, 340), 960 / (R12 - L12)), cx12 = (L12 + R12) / 2, cy12 = (p12.hy + pDs.hy) / 2 + 1.0 * p12.r;
+  // ---------- V12 "Doctors check his heart," (er2_w, the s225 staging): propped up in the bed, the doctor stands straight beside it (behind the bed: no legs), the stethoscope on his chest ----------
+  const o12 = { seated: 1, bed: 1 }, p12 = propped(EW, 'hero', 'patBed271', o12, 1, 1.7); sit(EW, { p: p12, act: 'patBed271', o: o12 });
+  const S12 = X.jointAt(p12, 'patBed271', 0, o12, 'S'), pDs = X.place(EW, [-0.5, 1.62, -1.72], 'doc', 'scope271', {}, 0.25, 1), chestP = [S12[0] + 0.35 * p12.r, S12[1] + 0.6 * p12.r], SC = { tgt: toRig(pDs, chestP) };
+  const z12 = min(X.headZ(p12, 330), 1080 / (abs(p12.hx - pDs.hx) + 3.2 * p12.r)), cx12 = (p12.hx + pDs.hx) / 2, cy12 = (p12.hy + pDs.hy) / 2 + 0.9 * p12.r;
   const scope = (g, tl, v, t) => { const h = X.jointAt(pDs, 'scope271', t - c11, SC, 'CF'), Sd = X.jointAt(pDs, 'scope271', t - c11, SC, 'S'), Hd = X.jointAt(pDs, 'scope271', t - c11, SC, 'Hd'), r = pDs.r, N = [lerp(Sd[0], Hd[0], 0.45), lerp(Sd[1], Hd[1], 0.45)];
     g.save(); g.lineCap = 'round'; for (const [c, lw] of [[INK, 0.1], ['#3A6AD8', 0.06]]) { g.strokeStyle = c; g.lineWidth = lw * r; g.beginPath(); g.moveTo(N[0], N[1]); g.quadraticCurveTo(lerp(N[0], h[0], 0.5), max(N[1], h[1]) + 0.5 * r, h[0], h[1]); g.stroke(); }
-    g.fillStyle = '#C9CED6'; g.strokeStyle = INK; g.lineWidth = 0.03 * r; g.beginPath(); g.arc(h[0] - 0.12 * r, h[1], 0.13 * r, 0, 7); g.fill(); g.stroke(); g.restore(); };
+    g.fillStyle = '#C9CED6'; g.strokeStyle = INK; g.lineWidth = 0.03 * r; g.beginPath(); g.arc(h[0] + 0.1 * r, h[1], 0.13 * r, 0, 7); g.fill(); g.stroke(); g.restore(); };
   X.whip(c11, { dx: -150 });
-  X.shot(CC, c11, c12, { label: '12 doctors check his heart (stethoscope)', cam: X.KC(c11, [[c11, cx12, cy12, z12 * 0.97], [c12, cx12, cy12 - 6, z12 * 1.04]]),
-    people: [X.who('doc', pDs, [[c11, 'scope271', SC]]), { ...X.who('me', p12, [[c11, 'pat271', q12.o]]), yaw: 0.5 }], fore: [scope] });
+  X.shot(EW, c11, c12, { label: '12 doctors check his heart (stethoscope)', cam: X.KC(c11, [[c11, cx12, cy12, z12 * 0.97], [c12, cx12, cy12 - 6, z12 * 1.04]]),
+    people: [X.who('doc', pDs, [[c11 - 0.1, 'scope271', SC]], { clipBelow: pt(EW, 'blanket')[1] }), { ...X.who('me', p12, [[c11, 'patBed271', o12]]), yaw: 0.4 }], fore: [layer(EW, 'mid'), scope] });
   // ---------- V13 "and it's perfect." (er2_b monitor INSERT, nobody): a steady green trace + a big green check ----------
   const EB = 'er2_b', MQ = [[700.2, 1178.4], [1019.1, 1186.5], [1017.1, 1498.5], [701.1, 1464.5]], mC = [860, 1332], z13 = 1.75;
   X.whip(c12, { dx: 150 });
@@ -180,17 +183,16 @@ export default function spec() {
   // ---------- V18 "slushie before he drinks it." (kitchen2_i two-shot): he happily sips a STEAMING slushie; his little sister stares ----------
   const KI = 'kitchen2_i', clipK = pt(KI, 'islandBack')[1] - 4, ppK = ppm(KI, 'islandHead'), hK0 = X.place(KI, 'islandHead', 'hero', 'sip271', {}, 0.25, -1);
   const o18 = { yaw: 0.45 }, hK = X.place(KI, [hK0.hx, clipK - 3.1 * hK0.r, ppK], 'hero', 'sip271', o18, 0.25, -1), sK = 1.9 * hK.r / 300;
-  const sis0 = X.place(KI, 'islandHead', 'sis', 'stare271', {}, 0.25, 1), sis = X.place(KI, [hK.hx - 3.2 * hK.r, clipK - 2.6 * sis0.r, ppK], 'sis', 'stare271', {}, 0.25, 1);
-  const L18 = sis.hx - 1.8 * sis.r, R18 = hK.hx + 2.0 * hK.r, z18 = min(X.headZ(hK, 380), 1000 / (R18 - L18)), cx18 = (L18 + R18) / 2, cy18 = (hK.hy + sis.hy) / 2 + 0.7 * hK.r;
+  const sis0 = X.place(KI, 'islandHead', 'sis', 'stare271', {}, 0.25, 1), sis = X.place(KI, [hK.hx - 2.7 * hK.r, clipK - 3.0 * sis0.r, ppK], 'sis', 'stare271', {}, 0.25, 1);
+  const L18 = sis.hx - 1.8 * sis.r, R18 = hK.hx + 2.0 * hK.r, z18 = min(X.headZ(hK, 420), 1000 / (R18 - L18)), cx18 = (L18 + R18) / 2, cy18 = (hK.hy + sis.hy) / 2 + 0.7 * hK.r;
   X.whip(c17, { dx: -120 });
   X.shot(KI, c17, END, { label: '18 gag: he sips a steaming slushie, his sister stares', cam: X.KC(c17, [[c17, cx18, cy18, z18 * 0.98], [END, cx18, cy18 - 6, z18 * 1.04]]),
-    people: [{ ...X.who('sis', sis, [[c17, 'stare271', {}]], { clipBelow: clipK }), yaw: 0.6 }, { ...X.who('me', hK, [[c17, 'sip271', o18]], { clipBelow: clipK }), yaw: 0.45 }],
+    people: [{ ...X.who('sis', sis, [[c17, 'stare271', {}]], { clipBelow: clipK }), yaw: 0.9 }, { ...X.who('me', hK, [[c17, 'sip271', o18]], { clipBelow: clipK }), yaw: 0.45 }],
     fore: [layer(KI, 'island'), cupIn(hK, 'sip271', o18, c17, sK, () => 0.7, true, true)] });
   cupKey(c17, END, 'cup', hK, 'sip271', o18, c17, sK);
-  // ---------- plates: the ER alarm on er2_a, the EMERGENCY sign in the clinic; seats ----------
+  // ---------- plates: the ER alarm on er2_a, seats ----------
   regPlate(EA, (g, tl, v, so, t) => { (SE[EA] || []).forEach((f) => f()); const M = pt(EA, 'monitor'); if (so.alarm && M) glow(g, M[0], M[1], 300, 'rgba(255,40,40,0.9)', 0.3 + 0.3 * (sin(t * 12) > 0 ? 1 : 0)); });
-  regPlate(CC, (g, tl, v, so, t) => { B.erSign(g, 840, 600, 0.8, t); (SE[CC] || []).forEach((f) => f()); });
-  for (const a of ANG) if (a !== EA && a !== CC) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
+  for (const a of ANG) if (a !== EA) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done: <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
   X.caps({ em: ['chugged', 'slushie', 'dying', 'soccer', 'hot', 'chugs', 'giant', 'seconds', 'squeezing', 'pain', 'chest', 'sweating', 'heart', 'races', 'er', 'perfect', 'icecold', 'food', 'pipe', 'cramp', 'attack', 'microwaves', 'drinks'], yAt: () => 1480 });
   X.sf(c1 - 0.1, 'whoosh', -12); X.sf(w(3, 'squeezing') + 0.08, 'thump', -9); X.sf(c9 - 0.1, 'whoosh', -11); X.sf(w(6, 'perfect'), 'ding', -15); X.sf(w(7, 'cramp'), 'thump', -11);

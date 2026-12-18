@@ -82,9 +82,12 @@ export function chestBoard(g, u, o = {}) {
   g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#1E2A6A'], [1, '#0B1236']]); g.fillRect(0, 0, 1080, 1920);   // the car at night-blue, a seat behind him
   g.fillStyle = '#C8402E'; rr(g, 90, 200, 900, 1700, 120); g.fill(); g.fillStyle = 'rgba(0,0,0,0.25)'; rr(g, 140, 260, 800, 1600, 100); g.fill();
   g.save(); g.translate(540, 1000); g.scale(push, push);
-  g.fillStyle = skin; g.strokeStyle = INK; g.lineWidth = 9; rr(g, -110, -900, 220, 260, 60); g.fill(); g.stroke();   // the neck (cut at the top: no face)
-  g.fillStyle = top; g.beginPath(); g.moveTo(-430, 950); g.lineTo(-440, -420); g.quadraticCurveTo(-420, -650, -150, -690); g.lineTo(150, -690); g.quadraticCurveTo(420, -650, 440, -420); g.lineTo(430, 950); g.closePath(); g.fill(); g.lineWidth = 10; g.stroke();
-  g.fillStyle = skin; g.beginPath(); g.moveTo(-120, -690); g.quadraticCurveTo(0, -560, 120, -690); g.closePath(); g.fill(); g.stroke();   // the collar V
+  g.fillStyle = skin; g.strokeStyle = INK; g.lineWidth = 9; rr(g, -140, -930, 280, 300, 40); g.fill(); g.stroke();   // the neck
+  g.beginPath(); g.ellipse(0, -1010, 250, 170, 0, 0.05 * PI, 0.95 * PI); g.fill(); g.stroke();   // his chin + jaw at the top edge (the face is above the frame)
+  g.fillStyle = shade(skin, -0.25); g.beginPath(); g.ellipse(0, -870, 120, 26, 0, 0, PI); g.fill();   // the chin's shadow on the neck
+  g.fillStyle = top; g.beginPath(); g.moveTo(-620, 950); g.lineTo(-620, -380); g.quadraticCurveTo(-600, -640, -170, -680); g.lineTo(170, -680); g.quadraticCurveTo(600, -640, 620, -380); g.lineTo(620, 950); g.closePath(); g.fill(); g.lineWidth = 10; g.stroke();
+  g.strokeStyle = shade(top, -0.3); g.lineWidth = 8; for (const x of [-430, 430]) { g.beginPath(); g.moveTo(x, -560); g.quadraticCurveTo(x * 1.05, 0, x * 0.98, 950); g.stroke(); }   // the arms' edges
+  g.fillStyle = skin; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.moveTo(-150, -680); g.quadraticCurveTo(0, -520, 150, -680); g.closePath(); g.fill(); g.stroke();   // the collar V
   g.strokeStyle = shade(top, -0.25); g.lineWidth = 8; for (const x of [-250, 250]) { g.beginPath(); g.moveTo(x, -300); g.quadraticCurveTo(x * 0.6, -100, x * 0.3, 80); g.stroke(); }
   // the squeeze: a red band tightening around the MIDDLE of the chest + inward arrows
   const R = lerp(300, 170, k) * (1 - 0.06 * pulse);
