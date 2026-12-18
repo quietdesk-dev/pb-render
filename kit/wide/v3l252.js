@@ -47,7 +47,7 @@ ACTIONS.sick252 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { ex: 'tired', l
 // touch252 {at, tx, ty}: seated, the front index finger rises on 'touches' to the cheek just under the puff, then flinches
 ACTIONS.touch252 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), at = o.at ?? 0.3, up = ss((t - at) / 0.3), fl = t > at + 0.35 ? 0.5 + 0.5 * sin((t - at) * 14) : 0;
   P.head += 0.05 * sin(t * 3) - 0.04 * up; P.lean += 0.05 + 0.04 * sin(t * 2.3);
-  const S = shoulderOf(P), Hd = headOf(P), R = [S[0] + 26, S[1] + 62], T = [Hd[0] + (o.tx ?? 5), Hd[1] + (o.ty ?? 15.5) + 1.5 * fl];
+  const S = shoulderOf(P), Hd = headOf(P), R = [S[0] + 26, S[1] + 62], T = [Hd[0] + (o.tx ?? 12), Hd[1] + (o.ty ?? 16) + 1.5 * fl];
   reach(P, 'F', [lerp(R[0], T[0], up) + 14 * sin(PI * up), lerp(R[1], T[1], up)], lerp(1.1, 1.6, up)); P.hF = up > 0.5 ? 'point' : 'open';
   reach(P, 'B', [S[0] + 20, S[1] + 64], 0.3); P.ex = t > at + 0.3 ? 'scared' : 'worried'; P.mouth = t > at + 0.3 ? 0.4 : 0.1; P.shutEye = 0; P.noBead = 1; return P; };
 // ban252: the doctor on her stool wags an index finger out in front of her shoulder ("no"); her other hand holds the tissue box low at her side, pulling it back
@@ -77,7 +77,7 @@ export default function spec() {
     const a = sg * (eyeX(yw) + dx) * hk, b = (-1.5 + dy) * hk, x0 = -2.5 * sin(P.lean), y0 = 2.5 * cos(P.lean); return [H[0] + p.f * p.sc * (x0 + a * cos(ha) - b * sin(ha)), H[1] + p.sc * (y0 + a * sin(ha) + b * cos(ha))]; };
   const NOSE = (p, act, o, t0, yawF) => (t) => { const u = t - t0, P = ACTIONS[act](u, o), H = X.jointAt(p, act, u, o, 'Hd'), ha = P.lean + P.head, yw = yawOf(yawF, u, P), y = abs(yw), sg = yw < 0 ? -1 : 1, hk = hkOf(p);
     const lx = sg * (11 * y + 1 + y) * hk, ly = 10.5 * hk; return [H[0] + p.f * p.sc * (lx * cos(ha) - ly * sin(ha)), H[1] + p.sc * (lx * sin(ha) + ly * cos(ha))]; };
-  const tissueAt = (p, act, o, t0, yawF, k = () => 1) => (g, tl, v, t) => { if (k(t) <= 0) return; const N = NOSE(p, act, o, t0, yawF)(t); B.tissue(g, N[0] + p.f * 0.12 * p.r, N[1] + 0.12 * p.r, p.r / 44, 0.3 * p.f); };
+  const tissueAt = (p, act, o, t0, yawF, k = () => 1) => (g, tl, v, t) => { if (k(t) <= 0) return; const N = NOSE(p, act, o, t0, yawF)(t); B.tissue(g, N[0] + p.f * 0.12 * p.r, N[1] + 0.12 * p.r, p.r / 52, 0.3 * p.f); };
   const puffAt = (p, act, o, t0, yawF, k, open) => FACE(p, act, o, t0, yawF, (g, ex, ey, t, P) => B.eyePuff(g, ex, ey, k(t), SKH, open(t)));
   const ramp = (a, b, v0 = 0, v1 = 1) => (t) => lerp(v0, v1, ss((t - a) / (b - a)));
   // ---- word times (exact cloud words) ----
@@ -108,12 +108,12 @@ export default function spec() {
     fore: [(g, tl, v, t) => { const b = ballIns(t); B.speedLines(g, b[0], b[1], -0.55, -0.83, 1.6 * b[2], b[2], 1); B.flyBall(g, b[0], b[1], b[2], t * 14); }] });
   X.key(c3, c4, 'ball', () => { const b = ballIns(c3 + 0.3); return [b[0] - b[2], b[1] - b[2], b[0] + b[2], b[1] + b[2]]; });
   // ---------- V5 "smacks him in the eye." (field_a, hard cut): the ball hits his eye/cheek, squashes, bounces off down to the grass; the head snaps back ----------
-  const tHit = w(2, 'smacks') + 0.05, o5 = { at: tHit - c4 }, p5 = standOn(X, FD, 'field', 'hero', 'hit252', o5, 1), z5 = X.headZ(p5, 420), CP = FPT(p5, 'hit252', o5, c4, YW, 3, 5), rB = 0.62 * p5.r;
-  const ballHit = (t) => { const C = CP(tHit); if (t <= tHit) { const k = ss((t - c4) / (tHit - c4) * 0.5 + 0.5) * 2 - 1, kk = cl((t - c4) / (tHit - c4)); return [lerp(C[0] + 900, C[0] + 0.85 * rB, kk), lerp(C[1] - 160, C[1], kk), 1]; }
-    if (t < tHit + 0.07) return [C[0] + 0.7 * rB, C[1], 0.72]; const u = t - tHit - 0.07; return [C[0] + 0.85 * rB + 900 * u, C[1] - 500 * u + 2600 * u * u, 1]; };
+  const tHit = w(2, 'smacks') + 0.05, o5 = { at: tHit - c4 }, p5 = standOn(X, FD, 'field', 'hero', 'hit252', o5, 1), z5 = X.headZ(p5, 420), CP = FPT(p5, 'hit252', o5, c4, 0.15, -2, 4), rB = 0.62 * p5.r, SB = -1;   // eye 0 is on the screen-left at yaw 0.15: the ball comes from the left
+  const ballHit = (t) => { const C = CP(tHit); if (t <= tHit) { const kk = cl((t - c4) / (tHit - c4)); return [lerp(C[0] + SB * 900, C[0] + SB * 0.85 * rB, kk), lerp(C[1] - 160, C[1], kk), 1]; }
+    if (t < tHit + 0.07) return [C[0] + SB * 0.7 * rB, C[1], 0.72]; const u = t - tHit - 0.07; return [C[0] + SB * (0.85 * rB + 900 * u), C[1] - 500 * u + 2600 * u * u, 1]; };
   X.shot(FD, c4, c5, { label: '5 the ball smacks him in the eye', cam: X.KC(c4, [[c4, p5.hx + 0.6 * p5.r, p5.hy + 1.4 * p5.r, z5 * 0.98], [c5, p5.hx + 0.5 * p5.r, p5.hy + 1.4 * p5.r, z5 * 1.04]]),
-    people: [{ ...X.who('me', p5, [[c4, 'hit252', o5]]), yaw: YW }] });
-  X.tops(c4, min(c5, tHit + 0.5), [(g, tl, v, t) => { const b = ballHit(t), dx = t < tHit ? -1 : 0.6, dy = t < tHit ? 0.15 : 0.2; if (t < tHit) B.speedLines(g, b[0], b[1], dx, dy, 2.2 * rB, rB, 1);
+    people: [{ ...X.who('me', p5, [[c4, 'hit252', o5]]), yaw: 0.15 }] });
+  X.tops(c4, min(c5, tHit + 0.5), [(g, tl, v, t) => { const b = ballHit(t), dx = t < tHit ? -SB : 0.6 * SB, dy = t < tHit ? 0.15 : 0.2; if (t < tHit) B.speedLines(g, b[0], b[1], dx, dy, 2.2 * rB, rB, 1);
     B.flyBall(g, b[0], b[1], rB, t * 16, b[2]); const C = CP(tHit); B.burst(g, C[0], C[1], 0.9 * p5.r, (t - tHit) / 0.3); }]);
   X.shake(tHit, 16, 0.3);
   // ---------- V6 "It looks like a bruise," (kitchen_e, the fridge): a small bruise under the eye; he shrugs, grinning ----------
@@ -132,7 +132,7 @@ export default function spec() {
     people: [{ ...X.who('me', p8, [[c7, 'sick252', o8]], { clipBelow: p8.hy + 0.95 * p8.r }), front: true }],
     fore: [layer(BB, 'blanket'), (g) => { B.tissue(g, p8.hx - 1.45 * p8.r, p8.hy + 0.35 * p8.r, p8.r / 40, 0.4); B.tissue(g, p8.hx - 2.1 * p8.r, p8.hy + 0.5 * p8.r, p8.r / 46, -0.7); }] });
   // ---------- V9 ORBIT "and blows his nose hard." (living_orb, 56 deg): he honks into the tissue, the camera travels around him ----------
-  const LO = 'living_orb', OR = X.orbit(LO, c8, c9, { yaw0: 0.15 }), o9 = { honks: [w(4, 'blows') - c8 - 0.05, w(4, 'hard') - c8 - 0.05, w(4, 'hard') - c8 + 0.5], yawF: OR.yawAt, ex: 'focus' };
+  const LO = 'living_orb', OR = X.orbit(LO, c8, c9, { yaw0: 0.6, yawK: 0.5 }), o9 = { honks: [w(4, 'blows') - c8 - 0.05, w(4, 'hard') - c8 - 0.05, w(4, 'hard') - c8 + 0.5], yawF: OR.yawAt, ex: 'focus' };
   const q9 = seated(LO, 'couchHip2', 'hero', 'blow252', o9), p9 = q9.p, z9 = X.headZ(p9, 400);
   X.whip(c8, { dx: 150 });
   X.shot(LO, c8, c9, { label: '9 orbit: he blows his nose hard', so: OR.so, cam: X.KC(c8, [[c8, p9.hx + 0.3 * p9.r, p9.hy + 1.6 * p9.r, z9 * 0.96], [c9, p9.hx + 0.4 * p9.r, p9.hy + 1.7 * p9.r, z9 * 1.02]]),
