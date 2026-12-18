@@ -21,7 +21,7 @@ ACTIONS.jab247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = should
   P.head += 0.07 + 0.02 * j; P.lean += 0.05; P.ex = o.ex || 'determined'; P.mouth = 0.1 + 0.1 * j; return P; };
 // jam247 {stuckAt}: the front hand shoves the bagel down (two shoves) ... it won't go: a look of surprise
 ACTIONS.jam247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), at = o.stuckAt ?? 1.5, sh = t < at ? max(0, sin(t * 7)) : 0.2;
-  reach(P, 'F', [S[0] + 44, S[1] - 10 + 14 * sh], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 56], 0.5); P.hF = 'palm';
+  reach(P, 'F', [S[0] + 44, S[1] - 2 + 10 * sh], 1.0); reach(P, 'B', [S[0] + 18, S[1] + 56], 0.5); P.hF = 'palm';
   P.head += 0.06; P.lean += 0.04 + 0.03 * sh; P.ex = t < at ? 'determined' : 'curious'; P.mouth = t < at ? 0.1 : 0.3; return P; };
 // fork247 {grabAt}: the front hand comes up from the island with the fork, he looks at it, set on it
 ACTIONS.fork247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.grabAt ?? 0.3)) / 0.35);
@@ -42,7 +42,7 @@ ACTIONS.bedUp247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
   if (o.shake) { P.lean += 0.025 * sin(t * 26); P.head += 0.025 * sin(t * 23); } return P; };
 // doc247: standing straight at the bedside, hands together at the waist, eyes up at the monitor
 ACTIONS.doc247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P);
-  reach(P, 'F', [S[0] + 26, S[1] + 60], 0.4); reach(P, 'B', [S[0] + 20, S[1] + 62], 0.4); P.head += 0.02 * sin(t * 2); P.lookUp = 0.6; P.ex = 'focus'; P.mouth = 0.1; return P; };
+  reach(P, 'F', [S[0] + 30, S[1] + 40], 0.6); reach(P, 'B', [S[0] + 22, S[1] + 44], 0.6); P.head += 0.02 * sin(t * 2); P.lookUp = 0.6; P.ex = 'focus'; P.mouth = 0.1; return P; };
 // carry247: standing, the toaster held in both hands at the waist
 ACTIONS.carry247 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = sin(t * 3);
   reach(P, 'F', [S[0] + 40, S[1] + 52 + 2 * b], 1.0); reach(P, 'B', [S[0] + 22, S[1] + 54 + 2 * b], 1.0); P.hF = P.hB = 'fist'; P.ex = o.ex || 'curious'; P.mouth = 0.1; return P; };
@@ -54,9 +54,11 @@ export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const J = (p, act, o, t0, name) => (t) => X.jointAt(p, act, t - t0, o, name);
+  // fists gripping a held toaster (drawn over its front so the grip reads; the rig hands sit behind it)
+  const fists = (g, H, r, skin) => { for (const h of H) { g.fillStyle = INK; g.beginPath(); g.ellipse(h[0], h[1], 0.36 * r, 0.3 * r, 0, 0, 7); g.fill(); g.fillStyle = skin; g.beginPath(); g.ellipse(h[0], h[1], 0.3 * r, 0.24 * r, 0, 0, 7); g.fill(); } };
   const propped = (ang, who, act, o, f = 1, dy = 2.8) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
   // ---- word times (exact cloud words) ----
-  const c1 = w(1, 'almost') - 0.05, c2 = w(1, "Here's") - 0.05, c3 = w(2, 'he') - 0.05, c4 = w(2, 'gets') - 0.05, c5 = w(3, 'but') - 0.05, c6 = w(4, 'He') - 0.05, c7 = w(4, 'and') - 0.05;
+  const c1 = w(1, 'almost') - 0.05, c2 = w(2, 'Late') - 0.05, c3 = w(2, 'he') - 0.05, c4 = w(2, 'gets') - 0.05, c5 = w(3, 'but') - 0.05, c6 = w(4, 'He') - 0.05, c7 = w(4, 'and') - 0.05;
   const c8 = w(4, 'wire') + 0.35, c9 = w(5, 'and') - 0.05, c10 = w(6, 'The') - 0.05, c11 = w(6, 'and') - 0.05, c12 = w(7, 'In') - 0.05, c13 = w(7, 'heartbeat') - 0.05;
   const tGag = w(8, 'Back') - 0.05, c15 = w(8, 'unplugs') - 0.05, c16 = w(8, 'it') - 0.05;   // the flip starts on the cut (0.2 s after 'flips'): V17 stays <= 2.5 s
   // ---- the island set-up: he stands behind it (clipped at its back edge), the toaster sits ON the island top in front of him ----
@@ -75,7 +77,7 @@ export default function spec() {
   // ---------- V2 "almost died." flash-forward: propped up in the ER bed, the monitor alarm (er2_a) ----------
   const EA = 'er2_a', o2 = { ex: 'pain', shake: 1 }, p2 = propped(EA, 'hero', 'bedUp247', o2), z2 = X.headZ(p2, 380);
   X.whip(c1, { dx: 150 });
-  X.shot(EA, c1, c2, { label: '2 almost died (ER flash-forward, alarm)', so: { alarm: 1 }, cam: X.KC(c1, [[c1, p2.hx + 0.3 * p2.r, p2.hy + 1.5 * p2.r, z2 * 0.95], [c2, p2.hx + 0.3 * p2.r, p2.hy + 1.4 * p2.r, z2 * 1.04]]),
+  X.shot(EA, c1, c2, { label: '2 almost died. Here\'s what happened (ER flash-forward, alarm)', so: { alarm: 1 }, cam: X.KC(c1, [[c1, p2.hx + 0.3 * p2.r, p2.hy + 1.5 * p2.r, z2 * 0.95], [c2, p2.hx + 0.3 * p2.r, p2.hy + 1.4 * p2.r, z2 * 1.04]]),
     people: [X.who('me', p2, [[c1 - 1, 'bedUp247', o2]], { clipBelow: p2.hy + 3.7 * p2.r })], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V3 "Here's what happened. Late for school,": the bedroom wall clock spins to 7:55 (bed_teen_a, morning) ----------
   const BD = 'bed_teen_a', CK = pt(BD, 'clock'), Rc = 0.16 * ppm(BD, 'clock'), zC = 1.7, cyC = max(CK[1] + 160, 960 / zC + 8);
@@ -97,9 +99,9 @@ export default function spec() {
   // ---------- V6 "but he grabs a metal fork.": the fork comes up off the island, he looks at it ----------
   const o6 = { grabAt: w(3, 'grabs') - c5 - 0.05 }, p6 = island('fork247', o6), z6 = X.headZ(p6, 440), T6 = toastAt(p6, 'jab247', {}, 0, 0.5);
   X.whip(c5, { dx: -150 });
-  X.shot(KI, c5, c6, { label: '6 he grabs a metal fork', cam: X.KC(c5, [[c5, p6.hx + 0.5 * p6.r, p6.hy + 1.3 * p6.r, z6 * 0.97], [c6, p6.hx + 0.5 * p6.r, p6.hy + 1.25 * p6.r, z6 * 1.05]]),
+  X.shot(KI, c5, c6, { label: '6 he grabs a metal fork', cam: X.KC(c5, [[c5, p6.hx + 1.0 * p6.r, p6.hy + 1.3 * p6.r, z6 * 0.97], [c6, p6.hx + 1.0 * p6.r, p6.hy + 1.25 * p6.r, z6 * 1.05]]),
     people: [X.who('me', p6, [[c5, 'fork247', o6]], { clipBelow: clipK })], fore: [layer(KI, 'island'),
-      (g, tl, v, t) => { B.toaster(g, T6.x + 1.5 * p6.r, T6.y, T6.W, { bagel: 0.55, glow: 0.6 }); B.smoke(g, T6.x + 1.5 * p6.r, T6.y - T6.W * 0.62, p6.r / 110, t, 0.6);
+      (g, tl, v, t) => { B.toaster(g, T6.x + 1.1 * p6.r, T6.y, T6.W, { bagel: 0.55, glow: 0.6 }); B.smoke(g, T6.x + 1.1 * p6.r, T6.y - T6.W * 0.62, p6.r / 110, t, 0.6);
         const h = X.jointAt(p6, 'fork247', t - c5, o6, 'CF'); B.fork(g, h[0], h[1] + 0.2 * p6.r, h[0] - 0.15 * p6.r, h[1] - 1.5 * p6.r, 0.16 * p6.r); }] });
   X.key(c5, c6, 'fork', (t) => { const h = X.jointAt(p6, 'fork247', t - c5, o6, 'CF'); return [h[0] - 0.4 * p6.r, h[1] - 1.6 * p6.r, h[0] + 0.4 * p6.r, h[1] + 0.4 * p6.r]; });
   // ---------- V7 "He digs into the slot,": the counter close (kitchen2_d): his hand + the fork dig into the toaster slot (insert) ----------
@@ -155,7 +157,7 @@ export default function spec() {
   const YW = 'yard_w_dusk', o15 = { ex: 'curious' }, p15 = standOn(X, YW, 'lawn', 'dad', 'carry247', o15, 1), z15 = max(0.7, X.headZ(p15, 200));
   X.shot(YW, tGag, c15, { label: '15 back home: dad carries the toaster out (yard)', cam: X.KC(tGag, [[tGag, p15.hx, p15.hy + 2.6 * p15.r, z15 * 0.97], [c15, p15.hx, p15.hy + 2.6 * p15.r, z15 * 1.03]]),
     people: [X.who('dad', p15, [[tGag, 'carry247', o15]])], fore: [(g, tl, v, t) => { const a = X.jointAt(p15, 'carry247', t - tGag, o15, 'CF'), b = X.jointAt(p15, 'carry247', t - tGag, o15, 'CB'), W = 2.2 * p15.r;
-      B.toaster(g, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 0.35 * W, W, { bagel: 0.55 }); }] });
+      B.toaster(g, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 0.35 * W, W, { bagel: 0.55 }); fists(g, [a, b], p15.r, CAST.dad.skin); }] });
   X.key(tGag, c15, 'toaster', (t) => { const a = X.jointAt(p15, 'carry247', t - tGag, o15, 'CF'), b = X.jointAt(p15, 'carry247', t - tGag, o15, 'CB'), W = 2.2 * p15.r, x = (a[0] + b[0]) / 2, y = (a[1] + b[1]) / 2 + 0.35 * W; return [x - W / 2, y - W * 0.62, x + W / 2, y]; });
   // ---------- V16 [board] "unplugs the toaster,": dad's hand pulls the plug out of the patio outlet ----------
   X.whip(c15, { zoom: 0.16 });
@@ -166,8 +168,8 @@ export default function spec() {
   X.whip(c16, { dx: 150 });
   X.shot(YA, c16, END, { label: '17 dad flips it over, the bagel falls right out', cam: X.KC(c16, [[c16, pF.hx + 0.8 * pF.r, pF.hy + 2.0 * pF.r, zF * 0.92], [END, pF.hx + 0.9 * pF.r, pF.hy + 2.2 * pF.r, zF * 1.12]]),
     people: [X.who('dad', pF, [[c16, 'flip247', oF]])], fore: [layer(YA, 'patio'), (g, tl, v, t) => { const u = t - c16, W = 2.2 * pF.r, H = W * 0.62, P = tPos(t), fl = ss((u - oF.flipAt) / 0.35);
-      B.toaster(g, P[0], P[1] + H * 0.35 + H / 2 * 0, W, { bagel: fl > 0.5 ? null : 0.55, flip: fl });
-      const d = u - oF.dropAt; if (d > 0) { const y0 = P[1] + H * 0.85, yE = yTab + 0.55 * W, y = min(yE, y0 + 2600 * d * d), land = y >= yE, xb = P[0] + W * 0.9 * ss(d / 0.35); B.bagel(g, xb, y, 0.6 * W, land ? 0 : d * 5); } }] });
+      B.toaster(g, P[0], P[1] + H * 0.35, W, { bagel: fl > 0.5 ? null : 0.55, flip: fl }); fists(g, [X.jointAt(pF, 'flip247', u, oF, 'CF'), X.jointAt(pF, 'flip247', u, oF, 'CB')].map((h, i) => [P[0] + (i ? -0.5 : 0.5) * W * pF.f, h[1] - 0.1 * pF.r]), pF.r, CAST.dad.skin);
+      const d = u - oF.dropAt; if (d > 0) { const y0 = P[1] + H * 0.85, yE = yTab + 0.55 * W, y = min(yE, y0 + 2600 * d * d), land = y >= yE, xb = P[0] + W * 0.45 * ss(d / 0.35); B.bagel(g, xb, y, 0.6 * W, land ? 0 : d * 5); } }] });
   X.key(c16, END, 'toaster', (t) => { const P = tPos(t), W = 2.2 * pF.r; return [P[0] - W / 2, P[1] - 0.4 * W, P[0] + W / 2, P[1] + 0.6 * W]; });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
