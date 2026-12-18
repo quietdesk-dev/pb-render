@@ -52,7 +52,7 @@ function bedBody(a, C, H0, d2, kpm) {
   // the blanket part (fixed on the bed, from the rest head H0)
   const N0 = add(H0.h, dn, 0.95 * r), Sc0 = add(N0, a1, 0.25 * r), F0 = add(Sc0, a1, 0.85 * r);
   const T1 = add(F0, a2, max(1.1 * r, 0.2 * m)), Hp = add(T1, a2, max(1.0 * r, 0.22 * m)), Kn = add(Hp, a2, 0.38 * m), Ft = add(Hp, a2, 0.75 * m);
-  const spine = [[F0, 1.32], [T1, 1.34], [Hp, 1.22], [Kn, 0.9], [Ft, 0.78]];
+  const spine = [[F0, 1.32], [T1, 1.34], [Hp, 1.2], [Kn, 0.82], [Ft, 0.66]];
   const edges = (rise) => { const L = [], R = [];
     spine.forEach(([p, w], i) => { const q0 = spine[max(0, i - 1)][0], q1 = spine[min(spine.length - 1, i + 1)][0], n = perp(nz([q1[0] - q0[0], q1[1] - q0[1]])), ww = (w + (i < 3 ? 0.05 * rise : 0)) * r; L.push(add(p, n, -ww)); R.push(add(p, n, ww)); });
     return [L, R]; };
@@ -70,24 +70,24 @@ function bedBody(a, C, H0, d2, kpm) {
     // 1 the pillow dent: a soft shadow under + behind the head
     { const G = g.createRadialGradient(H.h[0] + 0.1 * r, H.h[1] + 0.35 * r, 0.2 * r, H.h[0] + 0.1 * r, H.h[1] + 0.35 * r, 1.5 * r); G.addColorStop(0, 'rgba(40,28,70,0.34)'); G.addColorStop(1, 'rgba(40,28,70,0)');
       g.fillStyle = G; g.beginPath(); g.ellipse(H.h[0] + 0.1 * r, H.h[1] + 0.35 * r, 1.5 * r, 1.0 * r, 0, 0, 2 * PI); g.fill(); }
-    // 2 the hood roll (hoodies) behind the neck, then the neck
+    // 2 the body bump under the blanket (shading only: the plate's blanket colour shows through): a dark rim inside the edge, a lit ridge, an outline,
+    //   all fading out toward the feet (a 2D bump can't know where the 3D mattress ends, so the legs only hint)
+    { const [L, R] = edges(br), fade = (rgb, a0, a1) => { const G = g.createLinearGradient(...F0, ...Ft); G.addColorStop(0, `rgba(${rgb},${a0})`); G.addColorStop(0.3, `rgba(${rgb},${a1})`); G.addColorStop(0.7, `rgba(${rgb},0)`); return G; };
+      g.save(); path(g, L, R); g.clip();
+      path(g, L, R); g.strokeStyle = fade('30,20,60', 0.36, 0.26); g.lineWidth = 0.75 * r; g.stroke();
+      g.beginPath(); g.moveTo(...spine[0][0]); for (let i = 1; i < spine.length; i++) g.lineTo(...spine[i][0]); g.strokeStyle = fade('255,255,255', 0.34, 0.22); g.lineWidth = 0.95 * r; g.stroke();
+      g.restore(); path(g, L, R); g.strokeStyle = fade('18,12,30', 0.72, 0.5); g.lineWidth = lw * 1.4; g.stroke(); }
+    // 3 the hood roll (hoodies) behind the neck, then the neck
     if (C.kind === 'hoodie') { g.fillStyle = shade(top, -0.14); g.strokeStyle = INK; g.lineWidth = lw; g.beginPath(); g.ellipse(...add(N, a1, -0.08 * r), 0.95 * r, 0.42 * r, atan2(n1[1], n1[0]), 0, 2 * PI); g.fill(); g.stroke(); }
     { const n0 = add(H.h, dn, 0.45 * r), n9 = add(N, a1, 0.15 * r); g.strokeStyle = INK; g.lineWidth = 0.62 * r + 2 * lw; g.beginPath(); g.moveTo(...n0); g.lineTo(...n9); g.stroke(); g.strokeStyle = shade(sk, -0.12); g.lineWidth = 0.62 * r; g.stroke();
       g.strokeStyle = shade(sk, -0.24); g.lineWidth = 0.3 * r; g.beginPath(); g.moveTo(...add(n0, dn, 0.25 * r)); g.lineTo(...n9); g.stroke(); }
-    // 3 shoulders + the top of the shirt (down to just under the fold)
+    // 4 shoulders + the top of the shirt (down to just under the fold)
     { const L = add(Sc, n1, -1.22 * r), R = add(Sc, n1, 1.22 * r), PL1 = add(N, n1, -0.36 * r), PR1 = add(N, n1, 0.36 * r), cl = add(add(Sc, n1, -1.08 * r), a1, -0.32 * r), cr = add(add(Sc, n1, 1.08 * r), a1, -0.32 * r);
       const Lb = add(L, a1, 1.3 * r), Rb = add(R, a1, 1.3 * r);
       g.beginPath(); g.moveTo(...PL1); g.quadraticCurveTo(...cl, ...L); g.lineTo(...Lb); g.lineTo(...Rb); g.lineTo(...R); g.quadraticCurveTo(...cr, ...PR1); g.closePath();
       g.fillStyle = top; g.fill(); g.strokeStyle = INK; g.lineWidth = lw; g.stroke();
       const G = g.createLinearGradient(...L, ...R); G.addColorStop(0, 'rgba(20,10,30,0.22)'); G.addColorStop(0.4, 'rgba(20,10,30,0)'); G.addColorStop(0.75, 'rgba(255,255,255,0)'); G.addColorStop(1, 'rgba(255,255,255,0.14)'); g.fillStyle = G; g.fill();
       const dip = add(N, a1, 0.3 * r); g.beginPath(); g.moveTo(...PL1); g.quadraticCurveTo(dip[0], dip[1] + 0.1 * r, ...PR1); g.strokeStyle = shade(top, -0.32); g.lineWidth = 0.08 * r; g.stroke(); }
-    // 4 the body bump under the blanket (shading only: the plate's blanket colour shows through): a dark rim inside the edge, a lit ridge, an outline,
-    //   all fading out toward the feet (a 2D bump can't know where the 3D mattress ends, so the legs only hint)
-    { const [L, R] = edges(br), fade = (rgb, a0, a1) => { const G = g.createLinearGradient(...F0, ...Ft); G.addColorStop(0, `rgba(${rgb},${a0})`); G.addColorStop(0.4, `rgba(${rgb},${a1})`); G.addColorStop(1, `rgba(${rgb},0)`); return G; };
-      g.save(); path(g, L, R); g.clip();
-      path(g, L, R); g.strokeStyle = fade('30,20,60', 0.36, 0.26); g.lineWidth = 0.75 * r; g.stroke();
-      g.beginPath(); g.moveTo(...spine[0][0]); for (let i = 1; i < spine.length; i++) g.lineTo(...spine[i][0]); g.strokeStyle = fade('255,255,255', 0.34, 0.22); g.lineWidth = 0.95 * r; g.stroke();
-      g.restore(); path(g, L, R); g.strokeStyle = fade('18,12,30', 0.72, 0.5); g.lineWidth = lw * 1.4; g.stroke(); }
     // 5 the sheet fold across the chest (a pale band with a soft wave)
     { const F = add(F0, lift), A = add(F, n1, -1.6 * r), B = add(F, n1, 1.6 * r), th = 0.42 * r, up = add([0, 0], a1, -0.12 * r), dw = add([0, 0], a1, th - 0.12 * r);
       g.beginPath(); g.moveTo(...add(A, up)); for (let i = 1; i <= 6; i++) { const u = i / 6, p = add(add(A, n1, 3.2 * r * u), up), q = add(add(A, n1, 3.2 * r * (u - 1 / 12)), up); g.quadraticCurveTo(q[0] - a1[0] * 0.07 * r, q[1] - a1[1] * 0.07 * r, p[0], p[1]); }
