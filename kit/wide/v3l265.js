@@ -20,6 +20,7 @@ CAST.heroS = { ...CAST.hero, shorts: true, pants: '#2A2E5A' };
 CAST.mom = { ...REAL_CAST.girlD, skin: CAST.hero.skin, hairCol: CAST.hero.hairCol, brow: CAST.hero.brow || '#1A1210', glasses: '#5A2A4A', kind: 'sweater', top: '#3FA7A0', pants: '#4A3A6A' };
 CAST.doc = { ...REAL_CAST.docB };
 CAST.mate = { ...REAL_CAST.girlE, kind: 'hoodie', top: '#7A5AC8', pants: '#2A2E3A' };
+CAST.mate2 = { ...REAL_CAST.guyA, kind: 'hoodie', top: '#2FB86A', pants: '#2A2E3A' };
 const SKH = CAST.hero.skin;
 // the DRAWN mouth of a real-look head (as v3l260/262), rig units
 const mouthR = (P, yaw) => { const H = headOf(P), a = P.lean + P.head, mx = 0.86 * 0.9 * 11 * yaw, my = 0.86 * 18 + 2.5; return [H[0] + cos(a) * mx - sin(a) * my, H[1] + sin(a) * mx + cos(a) * my]; };
@@ -197,15 +198,18 @@ export default function spec() {
   X.shot(SC, tGag, c15, { label: '15 now he walks to class (healthy, backpack)', cam: X.KC(tGag, [[tGag, hx15(tGag) - 0.5 * p15.r, p15.hy + 1.3 * p15.r, z15 * 0.97], [c15, hx15(c15) - 0.5 * p15.r, p15.hy + 1.25 * p15.r, z15 * 1.03, (u) => u]]),
     people: [{ ...X.who('me', p15, [[T15, 'walk265', W15]]), yaw: 0.4 }], fore: [strap(p15, 'walk265', W15, T15)] });
   // ---------- V16 THE PUNCHLINE "everyone yells, 'Ahoy, Captain!'" (class_b): his classmate shoots a paper skull flag up, yelling; he just walked in, sheepish grin + blush ----------
-  const CB = 'class_b', mL = ppm(CB, 'headL'), dkL = pt(CB, 'headL')[1] + (pt(CB, 'deskTop')[1] - pt(CB, 'head')[1]) * mL / ppm(CB, 'head'), oC = { at: w(9, 'yells') - c15 - 0.1 };
-  const pC = X.place(CB, [pt(CB, 'headL')[0], dkL - 0.4 * mL, mL], 'mate', 'cheer265', oC, 0.25, 1); (SE[CB] = SE[CB] || []).push(carSeat(X, { p: pC, act: 'cheer265', o: oC }));
+  // 3rd run (boss 12-18): tighter on him, two classmates at his sides (same row, same scale) jump their fists up yelling; the left one waves the skull flag
+  const CB = 'class_b', oC = { at: w(9, 'yells') - c15 - 0.1 }, oC2 = { at: w(9, 'yells') - c15 + 0.05 };
   const oH = { seated: 1 }, pH = X.place(CB, desk(CB), 'hero', 'shy265', oH, 0.25, -1), clipH = pt(CB, 'deskTop')[1] + 30; sit(CB, { p: pH, act: 'shy265', o: oH });
-  const z16 = min(X.headZ(pH, 400), 980 / (abs(pH.hx - pC.hx) + 3.4 * pH.r)), cx16 = (pH.hx + pC.hx) / 2, cy16 = pH.hy + 140 / z16;
+  const dk = desk(CB), pC = X.place(CB, [dk[0] - 2.05 * pH.r, dk[1], dk[2]], 'mate', 'cheer265', oC, 0.25, 1); sit(CB, { p: pC, act: 'cheer265', o: oC });
+  const pC2 = X.place(CB, [dk[0] + 2.05 * pH.r, dk[1], dk[2]], 'mate2', 'cheer265', oC2, 0.25, -1); sit(CB, { p: pC2, act: 'cheer265', o: oC2 });
+  const L16 = pC.hx - 1.45 * pH.r, R16 = pC2.hx + 1.45 * pH.r, z16 = min(X.headZ(pH, 400), 1000 / (R16 - L16)), cx16 = (L16 + R16) / 2, cy16 = pH.hy + 0.7 * pH.r;
   X.whip(c15, { dx: 150 });
-  X.shot(CB, c15, END, { label: '16 gag: everyone yells Ahoy, Captain! (flag up)', cam: X.KC(c15, [[c15, cx16, cy16, z16 * 0.98], [END, cx16, cy16 - 6, z16 * 1.03]]),
-    people: [X.who('mate', pC, [[c15, 'cheer265', oC]], { clipBelow: dkL + 30 * mL / ppm(CB, 'head') }), { ...X.who('me', pH, [[c15, 'shy265', oH]], { clipBelow: clipH }), yaw: 0.45 }],
-    fore: [layer(CB, 'mid'), (g, tl, v, t) => { const h = X.jointAt(pC, 'cheer265', t - c15, oC, 'CF'); B.skullFlag(g, h[0], h[1] + 0.1 * pC.r, 0.9 * pC.r / 100, t); fist(g, h[0], h[1], pC.r, CAST.mate.skin); }] });
-  X.tops(c15, END, [blush(pH, 'shy265', oH, c15, 0.45)]);
+  X.shot(CB, c15, END, { label: '16 gag: everyone yells Ahoy, Captain! (two classmates, flag up)', cam: X.KC(c15, [[c15, cx16, cy16, z16 * 0.98], [END, cx16, cy16 - 6, z16 * 1.03]]),
+    people: [{ ...X.who('mate', pC, [[c15, 'cheer265', oC]], { clipBelow: clipH }), yaw: 0.5 }, { ...X.who('mate2', pC2, [[c15, 'cheer265', oC2]], { clipBelow: clipH }), yaw: 0.5 }, { ...X.who('me', pH, [[c15, 'shy265', oH]], { clipBelow: clipH }), yaw: 0.2 }],
+    fore: [layer(CB, 'mid'), (g, tl, v, t) => { const h = X.jointAt(pC, 'cheer265', t - c15, oC, 'CF'); B.skullFlag(g, h[0], h[1] + 0.1 * pC.r, 0.9 * pC.r / 100, t); fist(g, h[0], h[1], pC.r, CAST.mate.skin);
+      const h2 = X.jointAt(pC2, 'cheer265', t - c15, oC2, 'CF'); fist(g, h2[0], h2[1], pC2.r, CAST.mate2.skin); }] });
+  X.tops(c15, END, [blush(pH, 'shy265', oH, c15, 0.2)]);
   keyAt(c15 + 0.35, END, 'flag', pC, 'cheer265', oC, c15, 'CF', 0.8 * pC.r, 1.1 * pC.r, -1.1 * pC.r);
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
