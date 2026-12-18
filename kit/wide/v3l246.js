@@ -148,7 +148,7 @@ export default function spec() {
   const oL = { rot: 0.95 }, kGuess = X.place(LA, [ch[0] + 2.4 * p12.r, ch[1] - 1.0 * p12.r, ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' });
   const kW = X.jointAt(kGuess, 'land246', 0.5, oL, 'H'), kH = X.jointAt(kGuess, 'land246', 0.5, oL, 'Hd'), ka = oL.rot * kGuess.f, kv = [kH[0] - kW[0], kH[1] - kW[1]], kr = [kv[0] * cos(ka) - kv[1] * sin(ka), kv[0] * sin(ka) + kv[1] * cos(ka)];
   const kT = [p12.hx + 1.25 * p12.r, p12.hy + 1.5 * p12.r], kHip = [kT[0] - kr[0], kT[1] - kr[1]];
-  const p12k = X.place(LA, [kHip[0], kHip[1], ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' }); const z12 = X.headZ(p12, 380), cx12 = p12.hx + 0.9 * p12.r;
+  const p12k = X.place(LA, [kHip[0], kHip[1], ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' }); const uh = X.jointAt(p12k, 'land246', 0.5, oL, 'Hd'), xL = p12.hx - 1.4 * p12.r, xR = max(p12.hx + 2.4 * p12.r, uh[0] + 1.4 * p12k.r), z12 = min(X.headZ(p12, 380), 1000 / (xR - xL)), cx12 = (xL + xR) / 2;   // the engine FACE-CUT reads the kid's UNROTATED head: keep it in frame too
   X.whip(c11, { dx: 150 });
   X.shot(LA, c11, c12, { label: '12 body-slams him on the couch', cam: X.KC(c11, [[c11, cx12, p12.hy + 1.9 * p12.r, z12 * 0.97], [c12, cx12, p12.hy + 1.85 * p12.r, z12 * 1.04]]),
     people: [X.who('me', p12, [[c11, 'slam246', o12]]), X.who('kid', p12k, [[c11, 'land246', oL]], { z: 99999 })], fore: [layer(LA, 'table')] });
