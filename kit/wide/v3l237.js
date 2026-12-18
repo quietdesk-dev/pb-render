@@ -49,7 +49,7 @@ ACTIONS.stare237 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }
 ACTIONS.laugh237 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), L = ss((t - (o.at ?? 0.25)) / 0.2), ow = fr(t / 0.75) > 0.55 ? 1 : 0;
   P.lean += 0.07 * L * sin(t * 15) + 0.14 * L * ow; P.head += -0.1 * L * (1 - ow) + 0.12 * ow * L + 0.2 * (1 - L);
   P.mouth = L * (ow ? 0.35 : 0.75); P.ex = L < 0.5 ? 'focus' : ow ? 'pain' : 'grin';
-  const S = shoulderOf(P); holdAt(P, 'F', 'phone', [S[0] + 36, S[1] + 18], 0.75); P.grips.push({ side: 'F', name: 'phone' }); reach(P, 'B', [S[0] + 20, S[1] + 62], 0.2); return P; };
+  const S = shoulderOf(P); holdAt(P, 'F', 'phone', [S[0] + 38, S[1] + 28], 0.75); P.grips.push({ side: 'F', name: 'phone' }); reach(P, 'B', [S[0] + 20, S[1] + 62], 0.2); return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -59,7 +59,7 @@ export default function spec() {
   const c8 = w(4, 'and') - 0.05, c9 = w(5, 'Every') - 0.05, c10 = w(5, 'like') - 0.05, c11 = w(6, 'That') - 0.05, c12 = w(6, 'roll') - 0.05, c13 = w(7, 'At') - 0.05;
   const c14 = w(7, 'shows') - 0.05, c15 = w(8, 'The') - 0.05, c16 = w(8, 'and') - 0.05, tGag = w(9, 'His') - 0.05, c18 = w(9, 'sending') - 0.05;
   // ---------- V1 FRAME 0: the bedroom (bed_teen_a, morning): on the bed edge he coughs and coughs, doubled over, the near hand on his side ----------
-  const BT = 'bed_teen_a', C1 = [0.0, 0.42, 0.9, 1.35], o1 = { c: C1, seated: 1 }, q1 = seated(BT, X.proj(BT, [-0.3, 0.54, -1.08]), 'hero', 'cough237', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
+  const BT = 'bed_teen_a', C1 = [-0.2, 0.32, 0.82, 1.28], o1 = { c: C1, seated: 1 }, q1 = seated(BT, X.proj(BT, [-0.3, 0.54, -1.08]), 'hero', 'cough237', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
   X.shot(BT, 0, c1, { label: '1 he coughs so hard (bed edge)', cam: X.KC(0, [[0, p1.hx + 0.5 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.96], [c1, p1.hx + 0.45 * p1.r, p1.hy + 1.25 * p1.r, z1 * 1.04]]),
     people: [X.who('me', p1, [[0, 'cough237', o1]])], fore: [layer(BT, 'mid'), puffAt(p1, 'cough237', o1, 0, C1)] });
   // ---------- V2 "broke a rib." flash-forward: lying on the exam table (clinic_d), gasping, holding still in pain ----------
@@ -68,7 +68,7 @@ export default function spec() {
   X.shot(KD, c1, c2, { label: '2 broke a rib (flash-forward: the exam table)', cam: X.KC(c1, [[c1, p2.hx + 0.9 * p2.r, p2.hy + 0.6 * p2.r, z2 * 0.97], [c2, p2.hx + 0.9 * p2.r, p2.hy + 0.55 * p2.r, z2 * 1.04]]),
     people: [{ ...X.who('me', p2, [[c1 - 0.2, 'bedHead', o2]], { clipBelow: pt(KD, 'drapeTop')[1] }), front: true }], fore: [layer(KD, 'sheet'), (g, tl, v, t) => B.sweatDrops(g, p2.hx, p2.hy, p2.rh, t, 2)] });
   // ---------- V3 "Here's what happened." the kitchen table: ah-ah-CHOO, a tissue box on the table (no SFX on Here's) ----------
-  const KB = 'kitchen_b', o3 = { at: 0.65 }, q3 = seated(KB, 'seatHip', 'hero', 'achoo237', o3), p3 = q3.p, z3 = X.headZ(p3, 400), sB = p3.r / 105, box = [p3.hx + 1.55 * p3.r, pt(KB, 'plate')[1] + 8];
+  const KB = 'kitchen_b', o3 = { at: 0.65 }, q3 = seated(KB, 'seatHip', 'hero', 'achoo237', o3), p3 = q3.p, z3 = X.headZ(p3, 400), sB = p3.r / 105, box = [p3.hx + 2.4 * p3.r, pt(KB, 'plate')[1] + 8];
   X.whip(c2, { dx: -150 });
   X.shot(KB, c2, c3, { label: '3 it starts with a cold (a sneeze at breakfast)', cam: X.KC(c2, [[c2, (p3.hx + box[0]) / 2, p3.hy + 1.5 * p3.r, z3 * 0.97], [c3, (p3.hx + box[0]) / 2 + 0.1 * p3.r, p3.hy + 1.45 * p3.r, z3 * 1.04]]),
     people: [X.who('me', p3, [[c2, 'achoo237', o3]])], fore: [layer(KB, 'mid'), (g, tl, v, t) => { B.tissueBox(g, box[0], box[1], sB * 1.2, t); B.tissues(g, box[0] - 2.4 * p3.r, box[1], sB, 2); }] });
@@ -150,13 +150,13 @@ export default function spec() {
   const LA = 'living_a', o19 = { at: 0.15 }, q19 = seated(LA, 'couchHip', 'hero', 'laugh237', o19), p19 = q19.p, z19 = X.headZ(p19, 420);
   X.whip(c18, { dx: 150 });
   X.shot(LA, c18, END, { label: '19 he cracks up ... ow', cam: X.KC(c18, [[c18, p19.hx + 0.2 * p19.r, p19.hy + (960 - 880) / z19, z19 * 0.97], [END, p19.hx + 0.2 * p19.r, p19.hy + (960 - 880) / (z19 * 1.05), z19 * 1.05]]),
-    people: [X.who('me', p19, [[c18, 'laugh237', o19]])], fore: [layer(LA, 'table'), (g, tl, v, t) => { const h = X.jointAt(p19, 'laugh237', t - c18, o19, 'CF'); B.buzz(g, h[0], h[1] - 0.3 * p19.r, p19.r / 70, t); }] });
+    people: [X.who('me', p19, [[c18, 'laugh237', o19]])], fore: [layer(LA, 'table'), (g, tl, v, t) => { const h = X.jointAt(p19, 'laugh237', t - c18, o19, 'CF'); B.buzz(g, h[0] + 0.2 * p19.r, h[1] - 0.2 * p19.r, p19.r / 115, t); }] });
   // ---------- plates: seats ----------
   const FILM = { [KW]: film(KW, 0), [K2]: film(K2, 1) };   // the X-ray film on the lightbox (plate live detail: behind the people)
   for (const a of ANG) regPlate(a, (g, tl, v, so, t) => { (SE[a] || []).forEach((f) => f()); if (FILM[a]) FILM[a](g, tl, v, t); });
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed is automatic) ----------
   X.caps({ em: ['coughed', 'hard', 'rib', "here's", 'cold', 'cough', 'weeks', 'class', 'everyone', 'giant', 'pop', 'breath', 'knife', 'night', 'roll', 'clinic', 'x-ray', 'crack', 'rest', 'laugh', 'friends', 'memes'], yAt: () => 1400 });
-  for (const c of C1) X.sf(c + 0.05, 'thump', -18);
+  for (const c of C1) X.sf(max(0.05, c + 0.05), 'thump', -18);
   X.sf(c1 - 0.1, 'whoosh', -12); X.sf(c1 + 0.3, 'crack', -12); X.sf(c3 + 0.2, 'sneeze', -16); X.sf(c4 - 0.1, 'whoosh', -12); for (const c of C5) X.sf(c4 + c + 0.05, 'thump', -18);
   X.sf(c5 - 0.1, 'whoosh', -12); for (const c of C6) X.sf(c5 + c + 0.05, 'thump', -16); X.sf(c6 + 0.3, 'sting', -18); X.sf(c7 - 0.1, 'whoosh', -12); X.sf(c7 + o8.big + 0.1, 'thump', -10);
   X.sf(c8 - 0.1, 'whoosh', -10); X.sf(w(4, 'pop') + 0.03, 'crack', -6); X.sf(w(4, 'pop') + 0.06, 'lowhit', -12); X.sf(c9 - 0.1, 'whoosh', -12); X.sf(w(5, 'breath') + 0.3, 'strain', -14);

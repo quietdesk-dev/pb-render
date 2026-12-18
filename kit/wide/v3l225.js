@@ -23,7 +23,7 @@ const toRig = (p, s) => [(s[0] - p.x) / (p.sc * p.f), (s[1] - p.y) / p.sc];
 // sets the can down on the table: the can travels from his chest to the table top and his hand stays on it (o.tgt = rig grip point, o.at = start)
 ACTIONS.set225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.55), C0 = [S[0] + 30, S[1] + 12];
   reach(P, 'F', [lerp(C0[0], o.tgt[0], k), lerp(C0[1], o.tgt[1], k)], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 14, S[1] + 56], 0.2);
-  P.lean += 0.06 * k; P.head += 0.05 * k; P.ex = 'happy'; P.mouth = 0.15; return P; };
+  P.lean += 0.06 * k + 0.05 * sin(t * 3.1); P.head += 0.05 * k + 0.07 * sin(t * 2.4); P.ex = 'happy'; P.mouth = 0.15 + 0.1 * max(0, sin(t * 4)); return P; };
 // grabs a burger off the griddle: the open hand reaches down to it (o.tgt), at o.pick the burger is in his hand and comes up to the chest
 ACTIONS.grab225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), pk = o.pick ?? 0.4; P.ex = 'grin'; P.mouth = 0.3;
   if (t < pk) { const k = ss(t / pk); reach(P, 'F', [lerp(S[0] + 30, o.tgt[0], k), lerp(S[1] + 50, o.tgt[1], k)], 0.9); P.hF = 'open'; }
@@ -38,21 +38,27 @@ ACTIONS.gulp225 = (t, o = {}) => sipA(t, { up: 0.15, tip: 0.55, shut: 1 });
 // frame 0: mid-sip, happy
 ACTIONS.sip225 = (t, o = {}) => sipA(t, { up: -1, tip: 0.3 });
 // trying to talk: one hand at the throat, the mouth works, nothing comes out
-ACTIONS.mute225 = (t, o = {}) => { const P = ACTIONS.choke(t, o); P.mouth = 0.15 + 0.45 * max(0, sin(t * 7)); P.ex = 'scared'; return P; };
+ACTIONS.swell225 = (t, o = {}) => { const P = ACTIONS.choke(t, o); P.lean += 0.06 * sin(t * 3.3); P.head += 0.06 * sin(t * 2.7); return P; };
+ACTIONS.mute225 = (t, o = {}) => { const P = ACTIONS.choke(t, o); P.lean += 0.05 * sin(t * 3); P.mouth = 0.15 + 0.45 * max(0, sin(t * 7)); P.ex = 'scared'; return P; };
 // gasping in the ER bed
-ACTIONS.gaspBed225 = (t, o = {}) => { const P = ACTIONS.bedHead(t, o); P.mouth = 0.45 + 0.25 * sin(t * 8); P.mouthO = 1; P.head += 0.05 * sin(t * 4.2); return P; };
+ACTIONS.gaspBed225 = (t, o = {}) => { const P = ACTIONS.bedHead(t, o); P.mouth = 0.45 + 0.25 * sin(t * 8); P.mouthO = 1; P.head += 0.14 * sin(t * 4.2); P.lean += 0.05 * sin(t * 4.2 + 1); return P; };
+// relief in the ER bed: slow deep breaths, the head rolls
+ACTIONS.relief225 = (t, o) => { const P = ACTIONS.bedHead(t, o); P.head += 0.12 * sin(t * 2.3); P.lean += 0.04 * sin(t * 2.3 + 0.8); P.mouth = 0.2 + 0.2 * max(0, sin(t * 2.3)); return P; };
+// the nurse: the syringe comes in toward him and back, she nods
+ACTIONS.shot225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.5) * (0.6 + 0.4 * sin(t * 3)); holdAt(P, 'F', 'syr225', [S[0] + 34 + 22 * k, S[1] + 30 + 6 * k], 0); P.grips.push({ side: 'F', name: 'syr225' });
+  reach(P, 'B', [S[0] + 16, S[1] + 52], 0.2); P.lean += 0.08 * k; P.head += 0.06 * sin(t * 3.4); P.ex = 'determined'; P.mouth = 0.1; return P; };
 // seated on the log holding the paper plate (front hand), the back hand under it
-ACTIONS.plate225 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), b = 1.5 * sin(t * 2.2); holdAt(P, 'F', 'plate225', [S[0] + 36, S[1] + 46 + b], 0); P.grips.push({ side: 'F', name: 'plate225' });
+ACTIONS.plate225 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), b = 3 * sin(t * 2.2); P.lean += 0.05 * sin(t * 2.2); P.head += 0.07 * sin(t * 3.1); holdAt(P, 'F', 'plate225', [S[0] + 36, S[1] + 46 + b], 0); P.grips.push({ side: 'F', name: 'plate225' });
   reach(P, 'B', [S[0] + 26, S[1] + 52 + b], 0.4); P.ex = t > (o.scare ?? 99) ? 'scared' : 'happy'; P.mouth = t > (o.scare ?? 99) ? 0.35 : 0.2; return P; };
 // the gag: he holds the plate out (o.M rig point) on 'hands', lets go at o.take, the hand comes back
 ACTIONS.give225 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), C0 = [S[0] + 36, S[1] + 46], k = ss((t - o.at) / 0.4);
   if (t < o.take) { holdAt(P, 'F', 'plate225', [lerp(C0[0], o.M[0], k), lerp(C0[1], o.M[1], k)], 0); P.grips.push({ side: 'F', name: 'plate225' }); }
   else { const r = ss((t - o.take) / 0.35); reach(P, 'F', [lerp(o.M[0], S[0] + 28, r), lerp(o.M[1], S[1] + 54, r)], 0.5); P.hF = 'open'; }
-  reach(P, 'B', [S[0] + 22, S[1] + 54], 0.3); P.ex = 'flat'; P.mouth = 0.05; P.head -= 0.04; return P; };
+  reach(P, 'B', [S[0] + 22, S[1] + 54], 0.3); P.ex = 'flat'; P.mouth = 0.05; P.head -= 0.04 + 0.05 * sin(t * 2.6); P.lean += 0.04 * sin(t * 2.6 + 1); return P; };
 // the brother: his hand comes up to the plate (o.M) and takes it at o.take, pulls it to his lap and looks down at it
 ACTIONS.take225 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), C1 = [S[0] + 34, S[1] + 30];
   if (t < o.take) { const k = ss((t - (o.take - 0.45)) / 0.45); reach(P, 'F', [lerp(S[0] + 28, o.M[0], k), lerp(S[1] + 54, o.M[1], k)], 0.6); P.hF = 'open'; P.ex = 'curious'; }
-  else { const k = ss((t - o.take) / 0.4); reach(P, 'F', [lerp(o.M[0], C1[0], k), lerp(o.M[1], C1[1], k)], 0.6); P.hF = 'fist'; P.head += 0.16 * k; P.ex = t > o.take + 0.5 ? 'shocked' : 'curious'; }
+  else { const k = ss((t - o.take) / 0.4); reach(P, 'F', [lerp(o.M[0], C1[0], k), lerp(o.M[1], C1[1], k)], 0.6); P.hF = 'fist'; P.head += 0.16 * k + 0.05 * sin(t * 7) * k; P.lean -= 0.04 * k; P.ex = t > o.take + 0.5 ? 'shocked' : 'curious'; }
   reach(P, 'B', [S[0] + 18, S[1] + 56], 0.3); P.mouth = 0.1; return P; };
 
 export default function spec() {
@@ -83,7 +89,7 @@ export default function spec() {
   const heldCan = (g, tl, v, t) => { const c = X.jointAt(p3, 'set225', t - (tL2 - 0.3), S3, 'CF'); canAt(g, c[0], c[1] + 0.2 * cH); };
   X.whip(tL2, { dx: -150 });
   X.shot(Y, tL2, tAnd2, { label: '3 he sets the can down on the table', cam: X.KC(tL2, [[tL2, p3.hx + 0.6 * p3.r, p3.hy + 90 / z3 + 0.8 * p3.r, z3 * 0.94], [tAnd2, p3.hx + 0.6 * p3.r, p3.hy + 85 / z3 + 0.8 * p3.r, z3 * 1.0]]),
-    people: [X.who('me', p3, [[tL2 - 0.3, 'set225', S3]], { clipBelow: tbY })], fore: [layer(Y, 'patio'), heldCan] });
+    people: [{ ...X.who('me', p3, [[tL2 - 0.3, 'set225', S3]], { clipBelow: tbY }), yawAt: (tl) => 0.15 + 0.75 * ss((tl - 1.7) / 0.35) }], fore: [layer(Y, 'patio'), heldCan] });
   X.key(tL2, tAnd2, 'can', (t) => { const c = X.jointAt(p3, 'set225', t - (tL2 - 0.3), S3, 'CF'), s = 0.45 * p3.r; return [c[0] - s, c[1] - s, c[0] + s, c[1] + s]; });
   // ---------- V4 and grabs a burger off the griddle (yard_b) ----------
   const YB = 'yard_b', gY = pt(YB, 'griddle')[1], p4 = standOn(X, YB, 'cook', 'h225', 'grab225', { tgt: [0, 0] }, -1), z4 = X.headZ(p4, 420), grd = pt(YB, 'griddle'), G4 = { tgt: toRig(p4, [grd[0], grd[1] - 0.1 * p4.r]), pick: tGrabs + 0.2 - (tAnd2 - 0.1) };
@@ -112,10 +118,10 @@ export default function spec() {
   X.whip(tL5, { zoom: 0.16 });
   X.board(B.stingBoard, tL5, tAnd5, { label: '8 board: the sting in his throat', bg: '#3A1E6A', o: { stingAt: tStings - tL5 }, cam: X.KC(tL5, [[tL5, 540, 1000, 1.0], [tAnd5, 520, 1020, 1.08]], false) });
   // ---------- V9 and it starts to swell: hands at his throat by the fridge, a red flush at the neck (kitchen_e) ----------
-  const KE = 'kitchen_e', C9 = { at: 0.15 }, p9 = X.place(KE, [0.45, 1.49, -1.55], 'h225', 'choke', C9, 0.3, -1), z9 = X.headZ(p9, 410);
+  const KE = 'kitchen_e', C9 = { at: 0.15 }, p9 = X.place(KE, [0.45, 1.49, -1.55], 'h225', 'swell225', C9, 0.3, -1), z9 = X.headZ(p9, 410);
   X.whip(tAnd5, { dx: -150 });
   X.shot(KE, tAnd5, tL6, { label: '9 it starts to swell (kitchen)', cam: X.KC(tAnd5, [[tAnd5, p9.hx - 0.6 * p9.r, p9.hy + 1.3 * p9.r, z9 * 0.97], [tL6, p9.hx - 0.6 * p9.r, p9.hy + 1.35 * p9.r, z9 * 1.04]]),
-    people: [X.who('me', p9, [[tAnd5, 'choke', C9]], { clipBelow: p9.hy + 4.2 * p9.r })], fore: [neckGlow(p9, 'choke', C9, tAnd5, (t) => 0.3 + 0.5 * ss((t - tAnd5) / 1.2))] });
+    people: [X.who('me', p9, [[tAnd5, 'swell225', C9]], { clipBelow: p9.hy + 4.2 * p9.r })], fore: [neckGlow(p9, 'swell225', C9, tAnd5, (t) => 0.3 + 0.5 * ss((t - tAnd5) / 1.2))] });
   // ---------- V10 within minutes he can barely talk: by the car, the mouth works, nothing comes out (street_a) ----------
   const SA = 'street_a', M10 = { at: 0.1 }, p10 = standOn(X, SA, 'hood', 'h225', 'mute225', M10, 1), z10 = X.headZ(p10, 440);
   const bubble = (g, tl, v, t) => { const k = ss((t - tL6 - 0.5) / 0.25), bx = p10.hx + 2.3 * p10.r, by = p10.hy - 1.7 * p10.r, R = 0.85 * p10.r; if (k <= 0) return; g.save(); g.globalAlpha = k; g.translate(bx, by); g.scale(k, k);
@@ -138,24 +144,24 @@ export default function spec() {
   X.shot(CP, tER, tL8, { label: '13 to the ER (riding, choking)', cam: X.KC(tER, [[tER, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.5 * pP.r, zP * 0.98], [tL8, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.45 * pP.r, zP * 1.04]]),
     people: [X.who('me', pP, [[tER - 1, qP.act, qP.o]])], fore: [layer(CP, 'console'), neckGlow(pP, 'choke', qP.o, tER - 1, () => 0.65)] });
   // ---------- V14 a nurse gives him a shot (er2_w, the nurse at the bed with the syringe) ----------
-  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'bedHead', BH, 0.25, 1), NS = { prop: 'syr225', at: 0.2 }, nur = X.place(EW, [-0.5, 1.62, -1.72], 'nurseA', 'holdShow', NS, 0.25, 1);
+  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'gaspBed225', BH, 0.25, 1), NS = {}, nur = X.place(EW, [-0.5, 1.62, -1.72], 'nurseA', 'shot225', NS, 0.25, 1);
   const zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - nur.hx) + 3.2 * pW.r)), cxW = (pW.hx + nur.hx) / 2, cyW = (pW.hy + nur.hy) / 2 + 0.9 * pW.r;
   X.whip(tL8, { dx: 150 });
   X.shot(EW, tL8, tAnd8, { label: '14 a nurse gives him a shot', cam: X.KC(tL8, [[tL8, cxW, cyW, zW * 0.97], [tAnd8, cxW, cyW - 10, zW * 1.04]]),
-    people: [X.who('nurse', nur, [[tL8 - 0.1, 'holdShow', NS]], { clipBelow: pt(EW, 'blanket')[1] }), { ...X.who('me', pW, [[tL8 - 1, 'bedHead', BH]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
+    people: [X.who('nurse', nur, [[tL8 - 0.1, 'shot225', NS]], { clipBelow: pt(EW, 'blanket')[1] }), { ...X.who('me', pW, [[tL8 - 1, 'gaspBed225', BH]], { clipBelow: pW.hy + pW.r * 0.95 }), front: true }], fore: [layer(EW, 'mid')] });
   // ---------- V15 the swelling slowly goes down: the red at his neck fades, he breathes out (er2_c) ----------
-  const EC = 'er2_c', RB = { exAt: [[0, 'tired'], [0.9, 'calm'], [1.6, 'happy']] }, pC = X.place(EC, 'head', 'h225', 'bedHead', RB, 0.25, 1), zC = X.headZ(pC, 400);
+  const EC = 'er2_c', RB = { exAt: [[0, 'tired'], [0.9, 'calm'], [1.6, 'happy']] }, pC = X.place(EC, 'head', 'h225', 'relief225', RB, 0.25, 1), zC = X.headZ(pC, 400);
   const fade = (g, tl, v, t) => glow(g, pC.hx + 0.2 * pC.r, pC.hy + 1.0 * pC.r, 1.2 * pC.r, 'rgba(255,50,40,0.9)', 0.55 * (1 - ss((t - tAnd8) / 1.6)));
   X.whip(tAnd8, { dx: -150 });
   X.shot(EC, tAnd8, tL9, { label: '15 the swelling goes down', cam: X.KC(tAnd8, [[tAnd8, pC.hx + 0.5 * pC.r, pC.hy + 0.2 * pC.r, zC * 0.97], [tL9, pC.hx + 0.4 * pC.r, pC.hy + 0.15 * pC.r, zC * 1.06]]),
-    people: [{ ...X.who('me', pC, [[tAnd8, 'bedHead', RB]], { clipBelow: pC.hy + pC.r * 0.95 }), front: true }], fore: [layer(EC, 'blanket'), layer(EC, 'rails'), fade] });
+    people: [{ ...X.who('me', pC, [[tAnd8, 'relief225', RB]], { clipBelow: pC.hy + pC.r * 0.95 }), front: true }], fore: [layer(EC, 'blanket'), layer(EC, 'rails'), fade] });
   // ---------- V16 next cookout: on the log with a burger plate, a wasp heads for it (camp_a_day) ----------
   const CA = 'camp_a_day', PL = { scare: tWasp9 + 0.1 - (tL9 - 0.5) }, q16 = seated(CA, X.proj(CA, [0.05, 0.42, -1.3]), 'h225', 'plate225', PL), p16 = q16.p, z16 = X.headZ(p16, 420);
   const waspIn = (g, tl, v, t) => { const c = X.jointAt(p16, 'plate225', t - (tL9 - 0.5), PL, 'CF'), k = ss((t - tWasp9 + 0.3) / (tLands - tWasp9 + 0.3)); if (t < tWasp9 - 0.3) return;
     B.wasp(g, lerp(c[0] + 4 * p16.r, c[0] + 0.6 * p16.r, k) + 0.3 * p16.r * sin(t * 9) * (1 - k), lerp(c[1] - 2.5 * p16.r, c[1] - 0.5 * p16.r, k), 0.5 * p16.r / 60, t, { ang: PI + 0.4 }); };
   X.whip(tL9, { dx: 150 });
   X.shot(CA, tL9, tLands, { label: '16 next cookout, a wasp comes at his plate', cam: X.KC(tL9, [[tL9, p16.hx + 0.6 * p16.r, p16.hy + 1.3 * p16.r, z16 * 0.97], [tLands, p16.hx + 0.6 * p16.r, p16.hy + 1.35 * p16.r, z16 * 1.04]]),
-    people: [X.who('me', p16, [[tL9 - 0.5, 'plate225', PL]], { clipBelow: p16.hy + 3.4 * p16.r })], fore: [layer(CA, 'mid'), waspIn] });
+    people: [{ ...X.who('me', p16, [[tL9 - 0.5, 'plate225', PL]], { clipBelow: p16.hy + 3.4 * p16.r }), yawAt: (tl) => 0.15 + 0.75 * ss((tl - 0.9) / 0.35) }], fore: [layer(CA, 'mid'), waspIn] });
   X.key(tL9, tLands, 'plate', (t) => { const c = X.jointAt(p16, 'plate225', t - (tL9 - 0.5), PL, 'CF'), s = 0.9 * p16.r; return [c[0] - s, c[1] - 0.5 * s, c[0] + s, c[1] + 0.5 * s]; });
   // ---------- V17 [board] it lands on his burger ----------
   X.whip(tLands, { zoom: 0.16 });
