@@ -23,14 +23,14 @@ const toRig = (p, s) => [(s[0] - p.x) / (p.sc * p.f), (s[1] - p.y) / p.sc];
 // sets the can down on the table: the can travels from his chest to the table top and his hand stays on it (o.tgt = rig grip point, o.at = start)
 ACTIONS.set225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.55), C0 = [S[0] + 30, S[1] + 12];
   reach(P, 'F', [lerp(C0[0], o.tgt[0], k), lerp(C0[1], o.tgt[1], k)], 0.6); P.hF = 'fist'; reach(P, 'B', [S[0] + 14, S[1] + 56], 0.2);
-  P.lean += 0.06 * k + 0.05 * sin(t * 3.1); P.head += 0.05 * k + 0.07 * sin(t * 2.4); P.ex = 'happy'; P.mouth = 0.15 + 0.1 * max(0, sin(t * 4)); return P; };
+  P.lean += 0.06 * k + 0.08 * sin(t * 3.1); P.head += 0.05 * k + 0.1 * sin(t * 2.4); P.ex = 'happy'; P.mouth = 0.15 + 0.1 * max(0, sin(t * 4)); return P; };
 // grabs a burger off the griddle: the open hand reaches down to it (o.tgt), at o.pick the burger is in his hand and comes up to the chest
 ACTIONS.grab225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), pk = o.pick ?? 0.4; P.ex = 'grin'; P.mouth = 0.3;
   if (t < pk) { const k = ss(t / pk); reach(P, 'F', [lerp(S[0] + 30, o.tgt[0], k), lerp(S[1] + 50, o.tgt[1], k)], 0.9); P.hF = 'open'; }
   else { const k = ss((t - pk) / 0.4); holdAt(P, 'F', 'burger225', [lerp(o.tgt[0], S[0] + 34, k), lerp(o.tgt[1], S[1] + 34, k)], 0); P.grips.push({ side: 'F', name: 'burger225' }); }
   reach(P, 'B', [S[0] + 12, S[1] + 56], 0.2); return P; };
 // the big gulp, eyes shut (not looking)
-const sipA = (t, o) => { const P = ACTIONS.calmWatch(t, {}), lift = ss((t - (o.up ?? -1)) / 0.35), tp = lift * ((o.tip ?? 0.3) + 0.08 * sin(t * 5)); P.head -= 0.12 * tp;
+const sipA = (t, o) => { const P = ACTIONS.calmWatch(t, {}), lift = ss((t - (o.up ?? -1)) / 0.35), tp = lift * ((o.tip ?? 0.3) + 0.12 * sin(t * 6.5)); P.head -= 0.12 * tp + (o.shut ? 0.08 * sin(t * 6.5) : 0); P.lean += (o.shut ? 0.06 : 0.02) * sin(t * 3.2);
   const S = shoulderOf(P), M0 = mouthOf(P), M = [lerp(S[0] + 30, M0[0] + 2, lift), lerp(S[1] + 52, M0[1] + 6, lift)];
   useAt(P, 'F', 'can225', M, lerp(0.15, 0.8, lift) + 0.5 * tp, lift > 0.97); reach(P, 'B', [S[0] + 14, S[1] + 56], 0.2);
   P.ex = o.shut && lift > 0.7 ? 'asleep' : 'calm'; P.mouth = lift > 0.8 ? 0.3 : 0.1; return P; };
@@ -45,7 +45,7 @@ ACTIONS.gaspBed225 = (t, o = {}) => { const P = ACTIONS.bedHead(t, o); P.mouth =
 // relief in the ER bed: slow deep breaths, the head rolls
 ACTIONS.relief225 = (t, o) => { const P = ACTIONS.bedHead(t, o); P.head += 0.12 * sin(t * 2.3); P.lean += 0.04 * sin(t * 2.3 + 0.8); P.mouth = 0.2 + 0.2 * max(0, sin(t * 2.3)); return P; };
 // the nurse: the syringe comes in toward him and back, she nods
-ACTIONS.shot225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.5) * (0.6 + 0.4 * sin(t * 3)); holdAt(P, 'F', 'syr225', [S[0] + 34 + 22 * k, S[1] + 30 + 6 * k], 0); P.grips.push({ side: 'F', name: 'syr225' });
+ACTIONS.shot225 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.5) * (0.85 + 0.15 * sin(t * 3)), T = o.tgt || [S[0] + 56, S[1] + 36]; holdAt(P, 'F', 'syr225', [lerp(S[0] + 30, T[0], k), lerp(S[1] + 30, T[1], k)], 0); P.grips.push({ side: 'F', name: 'syr225' });
   reach(P, 'B', [S[0] + 16, S[1] + 52], 0.2); P.lean += 0.08 * k; P.head += 0.06 * sin(t * 3.4); P.ex = 'determined'; P.mouth = 0.1; return P; };
 // seated on the log holding the paper plate (front hand), the back hand under it
 ACTIONS.plate225 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }), S = shoulderOf(P), b = 3 * sin(t * 2.2); P.lean += 0.05 * sin(t * 2.2); P.head += 0.07 * sin(t * 3.1); holdAt(P, 'F', 'plate225', [S[0] + 36, S[1] + 46 + b], 0); P.grips.push({ side: 'F', name: 'plate225' });
@@ -83,7 +83,7 @@ export default function spec() {
   X.shot(EA, tAnd1, tL2, { label: '2 almost died: gasping in the ER', cam: X.KC(tAnd1, [[tAnd1, pA.hx + 0.5 * pA.r, pA.hy + 0.2 * pA.r, zA * 0.97], [tL2, pA.hx + 0.45 * pA.r, pA.hy + 0.15 * pA.r, zA * 1.06]]),
     people: [{ ...X.who('me', pA, [[tAnd1 - 1, 'gaspBed225', GB]], { clipBelow: pA.hy + pA.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V3 at a cookout he sets the can down on the table (yard_a), his hand stays on it ----------
-  const cH = 1.2 * 16.4 * p1.sc, cW = cH * 7.2 / 15.4, canBase = [p1.hx + 1.15 * p1.r, tbY - 0.05 * p1.r], p3 = X.place(Y, 'tblHead', 'h225', 'set225', { tgt: [0, 0], at: 0 }, 0.25, 1);
+  const cH = 1.2 * 16.4 * p1.sc, cW = cH * 7.2 / 15.4, canBase = [p1.hx + 0.75 * p1.r, tbY + 0.1 * p1.r], p3 = X.place(Y, 'tblHead', 'h225', 'set225', { tgt: [0, 0], at: 0 }, 0.25, 1);
   const S3 = { tgt: toRig(p3, [canBase[0], canBase[1] - 0.7 * cH]), at: tSets - (tL2 - 0.3) }, z3 = X.headZ(p3, 400);
   const canAt = (g, cx, cyC) => { g.save(); g.translate(cx, cyC); g.scale(cH / 15.4, cH / 15.4); B.canDraw(g); g.restore(); };
   const heldCan = (g, tl, v, t) => { const c = X.jointAt(p3, 'set225', t - (tL2 - 0.3), S3, 'CF'); canAt(g, c[0], c[1] + 0.2 * cH); };
@@ -134,7 +134,7 @@ export default function spec() {
   X.whip(tAnd6, { zoom: 0.16 });
   X.board(B.airwayBoard, tAnd6, tL7, { label: '11 board: the airway narrows', bg: '#7A1A3A', cam: X.KC(tAnd6, [[tAnd6, 540, 960, 1.0], [tL7, 540, 960, 1.07]], false) });
   // ---------- V12 his uncle races him (car_s, the driver in profile, the car shaking) ----------
-  const CS = 'car_s', qU = carDriver(X, CS, 'u225', 1, { steer: 0.25, shake: 1, ex: 'determined' }), pU = qU.p, zU = X.headZ(pU, 400), seatsS = [carSeat(X, qU)];
+  const CS = 'car_s', qU = carDriver(X, CS, 'u225', 1, { steer: 0.6, shake: 1, ex: 'determined' }), pU = qU.p, zU = X.headZ(pU, 400), seatsS = [carSeat(X, qU)];
   X.whip(tL7, { dx: -150 });
   X.shot(CS, tL7, tER, { label: '12 his uncle races him', cam: X.KC(tL7, [[tL7, pU.hx + 0.9 * pU.r * pU.f, pU.hy + 1.5 * pU.r, zU * 0.97], [tER, pU.hx + 0.9 * pU.r * pU.f, pU.hy + 1.45 * pU.r, zU * 1.04]]),
     people: [X.who('unc', pU, [[tL7 - 1, qU.act, qU.o]])], fore: [layer(CS, 'console')] });
@@ -144,7 +144,7 @@ export default function spec() {
   X.shot(CP, tER, tL8, { label: '13 to the ER (riding, choking)', cam: X.KC(tER, [[tER, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.5 * pP.r, zP * 0.98], [tL8, pP.hx + 0.9 * pP.r * pP.f, pP.hy + 1.45 * pP.r, zP * 1.04]]),
     people: [X.who('me', pP, [[tER - 1, qP.act, qP.o]])], fore: [layer(CP, 'console'), neckGlow(pP, 'choke', qP.o, tER - 1, () => 0.65)] });
   // ---------- V14 a nurse gives him a shot (er2_w, the nurse at the bed with the syringe) ----------
-  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'gaspBed225', BH, 0.25, 1), NS = {}, nur = X.place(EW, [-0.5, 1.62, -1.72], 'nurseA', 'shot225', NS, 0.25, 1);
+  const EW = 'er2_w', BH = { exAt: [[0, 'scared']] }, pW = X.place(EW, 'head', 'h225', 'gaspBed225', BH, 0.25, 1), nur = X.place(EW, [-0.5, 1.62, -1.72], 'nurseA', 'shot225', {}, 0.25, 1), NS = { tgt: toRig(nur, [pW.hx - 0.9 * pW.r, pW.hy + 1.0 * pW.r]) };
   const zW = min(X.headZ(pW, 330), 1080 / (abs(pW.hx - nur.hx) + 3.2 * pW.r)), cxW = (pW.hx + nur.hx) / 2, cyW = (pW.hy + nur.hy) / 2 + 0.9 * pW.r;
   X.whip(tL8, { dx: 150 });
   X.shot(EW, tL8, tAnd8, { label: '14 a nurse gives him a shot', cam: X.KC(tL8, [[tL8, cxW, cyW, zW * 0.97], [tAnd8, cxW, cyW - 10, zW * 1.04]]),
@@ -178,7 +178,7 @@ export default function spec() {
   X.key(tGag, END, 'plate', (t) => { const c = t < t18 + TK.take ? X.jointAt(pH, 'give225', t - t18, GV, 'CF') : X.jointAt(pB, 'take225', t - t18, TK, 'CF'), s = 0.9 * pH.r; return [c[0] - s, c[1] - 0.5 * s, c[0] + s, c[1] + 0.5 * s]; });
   // ---------- plates: living details + seats ----------
   regPlate(EA, (g, tl, v, so, t) => glow(g, mon[0], mon[1], 240, 'rgba(255,60,60,0.85)', 0.35 + 0.3 * max(0, sin(t * 9))));
-  regPlate(CS, () => seatsS.forEach((f) => f())); regPlate(CP, () => seatsP.forEach((f) => f()));
+  regPlate(CS, (g, tl, v, so, t) => { seatsS.forEach((f) => f()); for (let i = 0; i < 3; i++) { const u = (t * 1.6 + i / 3) % 1; glow(g, lerp(pU.hx + 6 * pU.r, pU.hx - 6 * pU.r, u), pU.hy - 1.2 * pU.r, 2.2 * pU.r, 'rgba(255,240,200,0.9)', 0.5 * sin(u * PI)); } }); regPlate(CP, () => seatsP.forEach((f) => f()));
   for (const a of [CA, CC]) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   for (const a of [Y, YB, YC, KE, SA, EW, EC]) regPlate(a);
   // ---------- captions + sound ----------
