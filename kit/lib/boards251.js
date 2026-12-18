@@ -69,11 +69,11 @@ export function jamBoard(g, u, o = {}) {
   g.save(); g.beginPath(); g.ellipse(540, 1080, 400, 560, 0, 0, 7); g.clip();
   g.fillStyle = rad(g, 540, 1080, 40, 620, [[0, '#F7B0A8'], [1, '#B8505E']]); g.fillRect(0, 400, 1080, 1400);
   const yC = lerp(820, 1010, ss(u / 0.5)), sh = u > 0.5 ? 6 * sin(u * 40) * (1 - ss((u - 0.5) / 0.6)) : 0;
-  pipe(g, pathY(540, 300, 1700, 28), 116, [yC, 1.1], u);
-  chunk(g, 540 + sh, yC, 88, u, { rot: 0.15 });
+  pipe(g, pathY(540, 300, 1700, 28), 116, [yC, 1.6], u);
+  chunk(g, 540 + sh, yC, 125, u, { rot: 0.15 });   // run 2: bigger than the breastbone so it shows on both sides
   for (let i = 0; i < 5; i++) { const y = 700 + i * 150; for (const d of [-1, 1]) { g.strokeStyle = '#F6EEDC'; g.lineWidth = 46; g.lineCap = 'round'; g.beginPath(); g.moveTo(540 + d * 70, y); g.quadraticCurveTo(540 + d * 300, y + 20, 540 + d * 390, y + 140); g.stroke();
     g.strokeStyle = 'rgba(160,140,110,0.5)'; g.lineWidth = 10; g.beginPath(); g.moveTo(540 + d * 80, y + 14); g.quadraticCurveTo(540 + d * 300, y + 34, 540 + d * 385, y + 150); g.stroke(); } }
-  g.fillStyle = 'rgba(246,238,220,0.88)'; rr(g, 490, 640, 100, 760, 40); g.fill(); g.strokeStyle = 'rgba(150,130,100,0.6)'; g.lineWidth = 6; g.stroke();   // the breastbone, in front of the chunk
+  g.fillStyle = 'rgba(246,238,220,0.45)'; rr(g, 500, 640, 80, 760, 40); g.fill(); g.strokeStyle = 'rgba(150,130,100,0.6)'; g.lineWidth = 6; g.stroke();   // the breastbone, in front of the chunk
   const pk = u > 0.45 ? 0.6 + 0.4 * sin(u * 10) : 0; glow(g, 540, yC, 260, 'rgba(255,30,40,0.95)', 0.6 * pk);
   for (let i = 0; i < 2; i++) { const q = fr(u * 1.4 + i / 2); if (u > 0.45) { g.strokeStyle = `rgba(255,60,60,${0.8 * (1 - q)})`; g.lineWidth = 10; g.beginPath(); g.arc(540, yC, 100 + 220 * q, 0, 7); g.stroke(); } }
   g.restore();
@@ -134,7 +134,7 @@ export function paperCup(g) { g.fillStyle = '#F6F4EE'; g.beginPath(); g.moveTo(-
 // a big oval plate with a tall pyramid of burgers; base (plate bottom) at y = 0, width ~44
 export function platter251(g, t = 0) { g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.ellipse(0, 0.5, 23, 3, 0, 0, 7); g.fill();
   g.fillStyle = '#F4F1EA'; g.beginPath(); g.ellipse(0, -2, 22, 3.6, 0, 0, 7); g.fill(); g.strokeStyle = '#B8B0A0'; g.lineWidth = 0.5; g.stroke();
-  const rows = [[-15, -5, 5, 15], [-10, 0, 10], [-5, 5], [0]]; rows.forEach((r, j) => r.forEach((x) => { g.save(); g.translate(x, -6.5 - 6.5 * j); burgerDraw(g); g.restore(); }));
+  const rows = [[-14, 0, 14], [-7, 7], [0]]; rows.forEach((r, j) => r.forEach((x) => { g.save(); g.translate(x, -6.5 - 7.5 * j); burgerDraw(g); g.restore(); }));   // run 2: 6 big burgers (4 rows read as stripes at phone size)
  }
 // a soccer ball resting at y = r (centre at 0), r = 6
 export function soccerBall(g) { g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(0, 0, 6, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 0.4; g.stroke();

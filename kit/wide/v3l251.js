@@ -49,7 +49,7 @@ ACTIONS.home251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), N = neckOf
 // mom behind the island: on o.at both open hands spread out over the platter (ta-da), a big proud smile
 ACTIONS.mom251 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss((t - (o.at ?? 0.6)) / 0.3);
   reach(P, 'F', [lerp(S[0] + 26, S[0] + 46, k), lerp(S[1] + 56, S[1] + 44, k)], 0.5); reach(P, 'B', [lerp(S[0] + 14, S[0] + 34, k), lerp(S[1] + 56, S[1] + 46, k)], 0.5);
-  P.hF = P.hB = 'open'; P.head = 0.06 * sin(t * 3) - 0.05 * k; P.lean -= 0.02 * k; P.ex = 'happy'; P.mouth = 0.3 + 0.15 * k; return P; };
+  P.hF = P.hB = 'open'; P.head = 0.06 * sin(t * 3) - 0.05 * k; P.lean -= 0.02 * k; P.ex = 'grin'; P.mouth = 0.35 + 0.15 * k; return P; };
 
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
@@ -167,11 +167,11 @@ export default function spec() {
   X.shot(KB, tL9, tGag, { label: '17 when he gets home (relieved at the table)', cam: X.KC(tL9, [[tL9, p17.hx + 0.2 * p17.r, p17.hy + 1.0 * p17.r, z17 * 0.97], [tGag, p17.hx + 0.2 * p17.r, p17.hy + 0.95 * p17.r, z17 * 1.04]]),
     people: [X.who('me', p17, [[tL9, 'home251', {}]], { clipBelow: tb17 })], fore: [layer(KB, 'mid')] });
   // ---------- V18 THE GAG (hard cut, music stops): mom behind the island, a tall platter of burgers ON the island, ta-da on 'burgers' ----------
-  const M18 = { at: tBurgers - tGag - 0.1 }, pM = island('m251', 'mom251', M18), zM = X.headZ(pM, 400), sP = 1.6 * pM.r / 34, plX = pM.hx + 0.1 * pM.r;
+  const M18 = { at: tBurgers - tGag - 0.1 }, pM = island('m251', 'mom251', M18), zM = X.headZ(pM, 470), sP = 2.6 * pM.r / 43, plX = pM.hx + 0.1 * pM.r;
   const platter = (g, tl, v, t) => { g.save(); g.translate(plX, yIs); g.scale(sP, sP); B.platter251(g, t); g.restore(); };
-  X.shot(KI, tGag, END, { label: '18 gag: mom made burgers for dinner', cam: X.KC(tGag, [[tGag, pM.hx, pM.hy + 1.7 * pM.r, zM * 1.0], [END, pM.hx, pM.hy + 1.6 * pM.r, zM * 1.06]]),
+  X.shot(KI, tGag, END, { label: '18 gag: mom made burgers for dinner', cam: X.KC(tGag, [[tGag, pM.hx, pM.hy + 1.5 * pM.r, zM * 1.0], [END, pM.hx, pM.hy + 1.45 * pM.r, zM * 1.05]]),
     people: [X.who('mom', pM, [[tGag - 0.3, 'mom251', M18]], { clipBelow: clipK })], fore: [layer(KI, 'island'), platter] });
-  X.key(tGag, END, 'platter', () => [plX - 23 * sP, yIs - 33 * sP, plX + 23 * sP, yIs + 1]);
+  X.key(tGag, END, 'platter', () => [plX - 22 * sP, yIs - 28 * sP, plX + 22 * sP, yIs + 1]);
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
