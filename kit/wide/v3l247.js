@@ -153,7 +153,7 @@ export default function spec() {
   const EW = 'er2_w', oD = {}, pD = X.place(EW, 'nurse', 'doc', 'doc247', oD, 0.25, -1), zW = X.headZ(pD, 470);
   X.whip(c12, { dx: 150 });
   X.shot(EW, c12, c13, { label: '13 in the ER, the doctor watches', cam: X.KC(c12, [[c12, pD.hx - 0.5 * pD.r, pD.hy + 0.45 * pD.r, zW * 0.97], [c13, pD.hx - 0.5 * pD.r, pD.hy + 0.4 * pD.r, zW * 1.03]]),
-    people: [X.who('doc', pD, [[c12, 'doc247', oD]], { clipBelow: pD.hy + 4.2 * pD.r })]   /* the body ends at the tray-table top: no bent leg in front of it */, fore: [layer(EW, 'mid'), (g, tl, v, t) => glow(g, pD.hx - 2.5 * pD.r, pD.hy - 1.5 * pD.r, 3 * pD.r, 'rgba(90,255,140,0.6)', 0.25 + 0.1 * sin(t * 8))] });
+    people: [X.who('doc', pD, [[c12, 'doc247', oD]], { clipBelow: pD.hy + 3.45 * pD.r })]   /* the body ends at the tray-table top: no bent leg in front of it */, fore: [layer(EW, 'mid'), (g, tl, v, t) => glow(g, pD.hx - 2.5 * pD.r, pD.hy - 1.5 * pD.r, 3 * pD.r, 'rgba(90,255,140,0.6)', 0.25 + 0.1 * sin(t * 8))] });
   // ---------- V14 [board] "heartbeat on a monitor.": the monitor close: the wild line settles into a steady beat ----------
   X.whip(c13, { zoom: 0.16 });
   X.board(B.monitorBoard, c13, tGag, { label: '14 board: his heartbeat on the monitor', bg: '#14463C', cam: X.KC(c13, [[c13, 540, 960, 1.0], [tGag, 540, 960, 1.07]], false) });
