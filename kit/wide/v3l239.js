@@ -21,7 +21,7 @@ addProp('pad239', 6, 'w', { rot: 0, use: [0, 0], band: 3, draw: padDraw });
 addProp('wrap239', 6, 'w', { rot: 0, use: [0, 0], band: 3, draw: B.wrapperDraw });
 addProp('therm239', 6, 'h', { rot: 0, use: [0, 0], band: 3, draw: B.thermDraw });
 // ---- acts (belly = about [S + 22, S + 74] like bellyClutch; nothing goes above the shoulder) ----
-const BEL = (S, k = 0) => [S[0] + 22 - 4 * k, S[1] + 74 + 10 * k];
+const BEL = (S, k = 0) => [S[0] + 26 - 4 * k, S[1] + 54 + 6 * k];   // mid-tee (run 1 had S+74 = the lap: read rude)
 // game239 {bellyAt, ex}: seated, the controller in the front hand, thumbs mashing; from bellyAt the back hand presses his belly, a wince pulse
 ACTIONS.game239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), b = o.bellyAt == null ? 0 : ss((t - o.bellyAt) / 0.3), w = b * max(0, sin(t * 5.5));
   P.lean += 0.08 + 0.05 * w + 0.02 * sin(t * 2.3); P.head = 0.04 + 0.06 * w + 0.02 * sin(t * 2.1);
@@ -35,7 +35,7 @@ ACTIONS.shrug239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
   P.head = 0.1 * (1 - k) - 0.12 * k + 0.02 * sin(t * 3); P.lean += 0.03 * sin(t * 2); P.ex = k > 0.3 ? 'grin' : 'curious'; P.mouth = 0.15 + 0.2 * k; return P; };
 // night239 {slideAt}: on the bed edge, hunched, both hands on his belly; at slideAt the front hand slides down to his lower right side
 ACTIONS.night239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), k = ss((t - (o.slideAt ?? 0.3)) / 0.5), w = max(0, sin(t * 4));
-  P.lean += 0.14 + 0.05 * w; P.head += 0.12 + 0.05 * w; reach(P, 'F', [S[0] + 22 - 2 * k, S[1] + 72 + 14 * k], 1.1); reach(P, 'B', [S[0] + 14, S[1] + 70], 1.1); P.hF = P.hB = 'palm';
+  P.lean += 0.14 + 0.05 * w; P.head += 0.12 + 0.05 * w; reach(P, 'F', [S[0] + 24 - 2 * k, S[1] + 54 + 10 * k], 1.1); reach(P, 'B', [S[0] + 16, S[1] + 54], 1.1); P.hF = P.hB = 'palm';
   P.ex = 'pain'; P.mouth = 0.2 + 0.2 * w; return P; };
 // fever239: standing at the mirror, hunched, the thermometer in the front hand at chest height (he looks at it), the back hand on his belly, a slow sway
 ACTIONS.fever239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), sw = sin(t * 2.6), rd = ss((t - 0.3) / 0.4);
@@ -44,11 +44,11 @@ ACTIONS.fever239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
   P.ex = rd > 0.5 ? 'worried' : 'tired'; P.mouth = 0.25; return P; };
 // bent239 {tries}: standing bent over, both hands on his belly; at each try he pushes up a little ... and folds back (wince)
 ACTIONS.bent239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P); let up = 0; for (const c of o.tries || [0.4]) { const q = t - c; if (q > 0 && q < 0.8) up = max(up, sin(q / 0.8 * PI)); }
-  P.lean += 0.3 - 0.16 * up + 0.02 * sin(t * 5); P.head += 0.16 - 0.12 * up; reach(P, 'F', BEL(S, 0.3), 1.1); reach(P, 'B', [S[0] + 14, S[1] + 74], 1.1); P.hF = P.hB = 'palm';
+  P.lean += 0.2 - 0.12 * up + 0.02 * sin(t * 5); P.head += 0.12 - 0.1 * up; reach(P, 'F', BEL(S, 0.3), 1.1); reach(P, 'B', [S[0] + 16, S[1] + 56], 1.1); P.hF = P.hB = 'palm';
   P.ex = up > 0.6 ? 'pain' : 'tired'; P.mouth = 0.2 + 0.4 * up; return P; };
 // jolt239 {at}: in the armchair, hands on his belly; at 'bursts' a sharp jolt, he folds forward, eyes wide
 ACTIONS.jolt239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), at = o.at ?? 0.9, j = max(0, sin(cl((t - at) / 0.35) * PI)), f = ss((t - at) / 0.3);
-  P.lean += 0.06 + 0.22 * f + 0.1 * j + 0.02 * sin(t * 3); P.head += 0.04 + 0.12 * f - 0.08 * j; reach(P, 'F', BEL(S, f), 1.1); reach(P, 'B', [S[0] + 14, S[1] + 70 + 6 * f], 1.1); P.hF = P.hB = 'palm';
+  P.lean += 0.06 + 0.22 * f + 0.1 * j + 0.02 * sin(t * 3); P.head += 0.04 + 0.12 * f - 0.08 * j; reach(P, 'F', BEL(S, f), 1.1); reach(P, 'B', [S[0] + 16, S[1] + 54 + 4 * f], 1.1); P.hF = P.hB = 'palm';
   P.ex = t < at ? 'worried' : t < at + 0.4 ? 'shocked' : 'pain'; P.mouth = t < at ? 0.1 : 0.6; return P; };
 // bedUp239 {ex, wakeAt, talkAt, talkTo}: PROPPED UP in the hospital bed, shoulders + both arms above the blanket, the hands rest on his belly
 ACTIONS.bedUp239 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), br = sin(t * 2.2);
@@ -132,10 +132,10 @@ export default function spec() {
     people: [X.who('me', p11, [[c10, 'fever239', o11]])], fore: [layer(BM, 'vanity'), sweatAt(p11, 'fever239', o11, c10, 3)] });
   X.key(c10, c11, 'therm', (t) => { const h = X.jointAt(p11, 'fever239', t - c10, o11, 'CF'); return [h[0] - 0.4 * p11.r, h[1] - 0.9 * p11.r, h[0] + 0.4 * p11.r, h[1] + 0.9 * p11.r]; });
   // ---------- V12 "and can't stand up straight.": in the kitchen (kitchen2_e, the clock), bent over, he tries to straighten ... can't ----------
-  const KE = 'kitchen2_e', o12 = { tries: [w(6, 'stand') - c11 - 0.2, w(6, 'straight') - c11 - 0.1] }, p12 = X.place(KE, 'fridgeHead', 'hero', 'bent239', o12, 0.25, -1), z12 = X.headZ(p12, 420);
+  const KE = 'kitchen2_e', o12 = { tries: [w(6, 'stand') - c11 - 0.2, w(6, 'straight') - c11 - 0.1] }, p12a = X.place(KE, 'fridgeHead', 'hero', 'bent239', o12, 0.25, -1), MIDY = 2529, p12 = X.place(KE, [p12a.hx, MIDY - 2.9 * p12a.r, ppm(KE, 'fridgeHead')], 'hero', 'bent239', o12, 0.25, -1), z12 = X.headZ(p12, 420), cy12 = (z) => min(p12.hy + (960 - 900) / z, 2880 - 960 / z);
   X.whip(c11, { dx: 150 });
-  X.shot(KE, c11, c12, { label: "12 he can't stand up straight (kitchen)", cam: X.KC(c11, [[c11, p12.hx + 0.3 * p12.r, p12.hy + (960 - 880) / z12, z12 * 0.97], [c12, p12.hx + 0.3 * p12.r, p12.hy + (960 - 880) / (z12 * 1.05), z12 * 1.05]]),
-    people: [X.who('me', p12, [[c11, 'bent239', o12]], { clipBelow: p12.hy + 4.2 * p12.r })], fore: [ache(p12, 'bent239', o12, c11, 'CF', 0.8)] });
+  X.shot(KE, c11, c12, { label: "12 he can't stand up straight (kitchen)", cam: X.KC(c11, [[c11, p12.hx + 0.3 * p12.r, cy12(z12 * 0.97), z12 * 0.97], [c12, p12.hx + 0.3 * p12.r, cy12(z12 * 1.05), z12 * 1.05]]),
+    people: [X.who('me', p12, [[c11, 'bent239', o12]], { clipBelow: MIDY + 20 })], fore: [layer(KE, 'mid'), ache(p12, 'bent239', o12, c11, 'CF', 0.8)] });
   // ---------- V13 "Then his appendix bursts,": in the armchair (living_c_day), a sharp jolt, he folds over; a red flash at his belly ----------
   const LC = 'living_c_day', o13 = { at: w(7, 'bursts') - c12 }, q13 = seated(LC, 'armHip', 'hero', 'jolt239', o13, -1), p13 = q13.p, z13 = X.headZ(p13, 340);
   X.whip(c12, { dx: -150 });
@@ -176,7 +176,7 @@ export default function spec() {
   const zW = X.headZ(pM, 360), cxW = (pM.hx + pW.hx) / 2 - 0.4 * pW.r, cyW = (pM.hy + pW.hy) / 2 + 0.8 * pW.r, bW = 3.4 * pW.r, bx = pW.hx - 2.2 * pW.r, by = pW.hy - 1.6 * pW.r;
   X.whip(c19, { dx: 150 });
   X.shot(EW, c19, END, { label: '20 he asks if his game saved (mom at the bedside)', cam: X.KC(c19, [[c19, cxW, cyW, zW * 0.97], [END, cxW, cyW, zW * 1.04]]),
-    people: [X.who('me', pW, [[c19, 'bedUp239', o20]], { clipBelow: pW.hy + 3.7 * pW.r }), { ...X.who('mom', pM, [[c19, 'mom239', o20m]], { clipBelow: pM.hy + 4.4 * pM.r }), front: true }], fore: [layer(EW, 'mid'),
+    people: [X.who('me', pW, [[c19, 'bedUp239', o20]], { clipBelow: pW.hy + 3.7 * pW.r }), { ...X.who('mom', pM, [[c19, 'mom239', o20m]]), front: true }], fore: [layer(EW, 'mid'),
       (g, tl, v, t) => B.saveBubble(g, bx, by, bW, ss((t - c19 - 0.1) / 0.25), t)] });
   X.key(c19 + 0.4, END, 'bubble', () => [bx - bW / 2 - 8, by - bW * 0.31 - 8, bx + bW / 2 + 8, by + bW * 0.31 + 78]);
   // ---------- plates: seats ----------
