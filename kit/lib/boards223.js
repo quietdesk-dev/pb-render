@@ -103,12 +103,12 @@ export function scaleBoard(g, u, o = {}) { const bA = o.busAt ?? 0.6, drop = [0,
   g.fillStyle = '#B8834E'; g.fillRect(0, 1380, 1080, 540); g.strokeStyle = 'rgba(80,40,10,0.45)'; g.lineWidth = 4; for (let y = 1400; y < 1920; y += 46) { g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); } g.fillStyle = '#7A4A2A'; g.fillRect(0, 1370, 1080, 22);
   // the scale: a red A-frame, the beam pivots
   const PX0 = 540, PY0 = 1020; g.lineWidth = 12; g.strokeStyle = INK; g.fillStyle = '#E8302A'; g.beginPath(); g.moveTo(PX0 - 120, 1400); g.lineTo(PX0, PY0); g.lineTo(PX0 + 120, 1400); g.closePath(); g.fill(); g.stroke();
-  g.save(); g.translate(PX0, PY0); g.rotate(-tilt); g.fillStyle = '#F2C230'; rr(g, -470, -22, 940, 44, 14); g.fill(); g.stroke(); g.restore();
-  const end = (d) => [PX0 + d * 450 * cos(tilt), PY0 - d * 450 * sin(tilt)];
+  g.save(); g.translate(PX0, PY0); g.rotate(-tilt); g.fillStyle = '#F2C230'; rr(g, -400, -22, 800, 44, 14); g.fill(); g.stroke(); g.restore();
+  const end = (d) => [PX0 + d * 380 * cos(tilt), PY0 - d * 380 * sin(tilt)];
   for (const d of [-1, 1]) { const [ex, ey] = end(d); g.lineWidth = 6; g.strokeStyle = INK; g.beginPath(); g.moveTo(ex, ey); g.lineTo(ex - 170, ey + 170); g.moveTo(ex, ey); g.lineTo(ex + 170, ey + 170); g.stroke();
     g.fillStyle = '#9AA4B4'; rr(g, ex - 210, ey + 160, 420, 34, 14); g.fill(); g.lineWidth = 8; g.stroke(); }
   const [lx, ly] = end(-1), [rx, ry] = end(1);
-  humpback(g, lx + 10, ly + 160 - 0.13 * 640 - 6 - 34 * abs(sin(u * 6)), 640, 0.04 * sin(u * 6), { u, pec: 0.25 * sin(u * 7), tail: 0.3 * sin(u * 8) });
+  humpback(g, lx + 100, ly + 160 - 0.13 * 430 - 6 - 30 * abs(sin(u * 6)), 430, 0.04 * sin(u * 6), { u, pec: 0.25 * sin(u * 7), tail: 0.3 * sin(u * 8) });
   for (let i = 0; i < 3; i++) { const k = drop[i]; if (k <= 0) continue; bus(g, rx - 15 + (i - 1) * 8, lerp(ry - 900, ry + 100 - i * 92, k), 0.48, (1 - k) * 0.3 * (i % 2 ? 1 : -1)); }
   // labels (fit their tags)
   const tag = (x, y, txt, a) => { g.save(); g.globalAlpha = a; g.translate(x, y); g.fillStyle = INK; rr(g, -190, -46, 380, 92, 22); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, -182, -38, 364, 76, 16); g.fill(); fitText(g, txt, 0, 2, 330, 60, { col: '#120e18' }); g.restore(); };
