@@ -143,12 +143,11 @@ export function legsBoard(g, u, o = {}) { const C = HERO(), kn = ss((u - (o.fold
     g.fillStyle = (i + j) % 2 ? '#D8342E' : '#F6EEE2'; g.beginPath(); g.moveTo(540 + i * 120 * s0, y0); g.lineTo(540 + (i + 1) * 120 * s0, y0); g.lineTo(540 + (i + 1) * 120 * s1, y1); g.lineTo(540 + i * 120 * s1, y1); g.closePath(); g.fill(); }
   g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.ellipse(540, 1660, 360, 70, 0, 0, 7); g.fill();
   // the legs from the hips down: knees knock in and bend, the body sinks
-  const pants = C.pants || '#2F4C82', hipY = 260 + drop, footY = 1640;
+  const pants = C.pants || '#2F4C82', hipY = -80 + drop, footY = 1640;
   for (const d of [-1, 1]) { const hx = 540 + d * 120 + wob, kx = 540 + d * lerp(150, 40, kn) + wob * 0.6, ky = lerp((hipY + footY) / 2, footY - 260, kn), fx = 540 + d * lerp(150, 230, kn);
     g.strokeStyle = INK; g.lineWidth = 196; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(hx, hipY); g.lineTo(kx, ky); g.lineTo(fx, footY - 60); g.stroke();
     g.strokeStyle = pants; g.lineWidth = 180; g.stroke(); g.strokeStyle = shade(pants, 0.2); g.lineWidth = 30; g.beginPath(); g.moveTo(hx - d * 40, hipY + 40); g.lineTo(kx - d * 40, ky); g.stroke();
     g.save(); g.translate(fx + d * 20, footY); g.rotate(d * 0.15 * kn); g.fillStyle = '#F4F4EE'; rr(g, -120, -90, 240, 110, 44); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#E8473B'; g.fillRect(-120, -10, 240, 24); g.restore(); }
-  if (hipY < 1000) { g.fillStyle = C.top || '#17C3B2'; rr(g, 280 + wob, hipY - 420, 520, 460, 60); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); }
   for (const d of [-1, 1]) for (let i = 0; i < 3; i++) { const k = fr(u * 3 + i / 3); g.strokeStyle = `rgba(255,255,255,${0.9 * (1 - k) * kn})`; g.lineWidth = 8; g.beginPath(); g.moveTo(540 + d * (330 + 80 * k), 1600 - i * 30); g.lineTo(540 + d * (420 + 80 * k), 1580 - i * 30); g.stroke(); }
   vig(g, 0.3); grain(g, u); }
 

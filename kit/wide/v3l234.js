@@ -23,7 +23,7 @@ const padHands = (P, j = 0) => { const S = shoulderOf(P); holdAt(P, 'F', 'pad234
 // gaming on the couch: thumbs mashing, leaning in
 ACTIONS.game234 = (t, o = {}) => { const P = ACTIONS.seated(t, { furn: false }); P.lean += 0.08 + 0.02 * sin(t * 2.3); padHands(P, sin(t * 13) * 1.2); P.ex = o.ex || 'determined'; P.mouth = 0.1; P.head = 0.04 + 0.02 * sin(t * 2.1); return P; };
 // the spring up off the couch (the sit-to-stand clip, fast); o.fling = the controller leaves his hands (drawn by the spec), arms swing out
-ACTIONS.spring234 = (t, o = {}) => { const k = max(0, t) * (o.sp || 2.4), P = ACTIONS.standUp(k, { furn: false }); P.ex = t > (o.dizzyAt ?? 99) ? 'tired' : 'shocked'; P.mouth = 0.4;
+ACTIONS.spring234 = (t, o = {}) => { const k = max(0, t) * (o.sp || 2.4), P = ACTIONS.standUp(k, { furn: false }); P.dx = 0;   // joints = drawn body (the camera follows Hd) P.ex = t > (o.dizzyAt ?? 99) ? 'tired' : 'shocked'; P.mouth = 0.4;
   const S = shoulderOf(P); if (o.fling != null && t > o.fling) { const a = ss((t - o.fling) / 0.25); reach(P, 'F', [S[0] + 30 + 16 * a, S[1] + 40 - 30 * a], 0.6); reach(P, 'B', [S[0] + 22, S[1] + 44 - 20 * a], 0.4); P.hF = 'open'; P.hB = 'open'; }
   else padHands(P, 0);
   if (t > (o.dizzyAt ?? 99)) { const d = ss((t - o.dizzyAt) / 0.4); P.lean += 0.08 * d * sin(t * 4); P.head += 0.1 * d * sin(t * 3); } return P; };
@@ -59,10 +59,10 @@ export default function spec() {
   X.shot(LA, 0, tPassed, { label: '1 he springs up off the couch', cam: X.KC(0, follow(p1, 'spring234', S1, -0.3, [[0, 0.98], [0.5, 1.0], [tPassed, 1.04]], z1)),
     people: [X.who('me', p1, [[-0.3, 'spring234', S1]])], fore: [layer(LA, 'table')] });
   // ---------- V2 he passed out: flash-forward, flat on the kitchen floor (kitchen_w) ----------
-  const KW = 'kitchen_w', SPOT = [-1.2, 0.087, -1.2], HM = 0.45, pL = X.place(KW, SPOT, 's234', 'out234', {}, HM, 1, { by: 'hip' }), zL = X.headZ(pL, 300), lie = (p, act, o, tt) => { const h = X.jointAt(p, act, tt, o, 'Hd'), a = X.jointAt(p, act, tt, o, 'AF'), L = Math.hypot(h[0] - a[0], h[1] - a[1]) + 2.4 * p.r; return { cx: (h[0] + a[0]) / 2, cy: (h[1] + a[1]) / 2, z: min(X.headZ(p, 320), 1000 / L) }; }, mL = lie(pL, 'out234', {}, 3);
+  const KW = 'kitchen_w', SPOT = [-1.2, 0.087, -1.2], HM = 0.45, pL = X.place(KW, SPOT, 's234', 'out234', {}, HM, 1, { by: 'hip' }), zL = X.headZ(pL, 300), lie = (p, act, o, tt) => { const Q = ['Hd', 'S', 'H', 'KF', 'AF', 'AB', 'CF', 'CB'].map((n) => X.jointAt(p, act, tt, o, n)), h = Q[0], xs = Q.map((q) => q[0]).concat([h[0] - 1.4 * p.r, h[0] + 1.4 * p.r]), ys = Q.map((q) => q[1]).concat([h[1] - 1.4 * p.r, h[1] + 1.4 * p.r]), x0 = min(...xs), x1 = max(...xs), y0 = min(...ys), y1 = max(...ys);
+    return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, z: min(X.headZ(p, 340), 900 / (x1 - x0)) }; }, mL = lie(pL, 'out234', {}, 3);
   X.whip(tPassed, { dx: 150 });
-  X.shot(KW, tPassed, tHere, { label: '2 passed out on the kitchen floor', cam: X.KC(tPassed, [[tPassed, mL.cx, mL.cy, mL.z * 0.97], [tHere, mL.cx, mL.cy, mL.z * 1.04]]),
-    people: [X.who('me', pL, [[tPassed - 3, 'out234', {}]])] });
+  X.board(B.topBoard, tPassed, tHere, { label: '2 board: passed out on the kitchen floor (top-down flash-forward)', bg: '#D8342E', o: { catAt: 99 }, cam: X.KC(tPassed, [[tPassed, 540, 900, 1.06], [tHere, 540, 930, 1.12]], false) });
   // ---------- V3 ORBIT: gaming on the couch (living_orb, ~56 deg around him) ----------
   const LO = 'living_orb', OR = X.orbit(LO, tHere, tFive, { yaw0: 0.15 }), q3 = seated(LO, 'couchHip2', 's234', 'game234'), p3 = q3.p, z3 = X.headZ(p3, 400);
   X.whip(tHere, { dx: -150 });
@@ -103,15 +103,15 @@ export default function spec() {
   X.whip(tTurned, { zoom: 0.16 });
   X.board(B.tvOffBoard, tTurned, tStum, { label: '10 board: the TV switches off', bg: '#4A2AA8', cam: X.KC(tTurned, [[tTurned, 540, 900, 1.0], [tStum, 540, 880, 1.06]], false) });
   // ---------- V11 he stumbles into the kitchen, reaching for the chair (kitchen_f) ----------
-  const KF = 'kitchen_f', cb = pt(KF, 'chairBack'), p11 = X.place(KF, [-1.3, 1.49, -0.8], 's234', 'stagger234', {}, HM, 1), z11 = X.headZ(p11, 380);
+  const KF = 'kitchen_f', cb = pt(KF, 'chairBack'), p11 = X.place(KF, [-1.45, 1.49, -0.7], 's234', 'stagger234', {}, HM, 1), z11 = X.headZ(p11, 380);
   const tgt11 = [(cb[0] - p11.x) / (p11.sc * p11.f), (cb[1] - p11.y) / p11.sc], ST = { tgt: tgt11 };
   X.whip(tStum, { dx: 150 });
-  X.shot(KF, tStum, tGrab, { label: '11 he stumbles into the kitchen', cam: X.KC(tStum, [[tStum, p11.hx + 0.6 * p11.r, p11.hy + 1.6 * p11.r, z11 * 0.95], [tGrab, p11.hx + 0.6 * p11.r, p11.hy + 1.5 * p11.r, z11 * 1.02]]),
+  X.shot(KF, tStum, tGrab, { label: '11 he stumbles into the kitchen', cam: X.KC(tStum, [[tStum, p11.hx - 0.2 * p11.r, p11.hy + 1.6 * p11.r, z11 * 0.95], [tGrab, p11.hx - 0.2 * p11.r, p11.hy + 1.5 * p11.r, z11 * 1.02]]),
     people: [X.who('me', p11, [[tStum - 0.3, 'stagger234', ST]])], fore: [layer(KF, 'chair')] });
   // ---------- V12 grabbing at the wall: his palm slaps the tiles by the counter (kitchen_a) ----------
-  const KA = 'kitchen_a', p12 = X.place(KA, [-1.5, 1.49, -1.25], 's234', 'wall234', {}, 0.3, 1), z12 = X.headZ(p12, 400);
+  const KA = 'kitchen_a', p12 = X.place(KA, [-1.25, 1.49, -1.15], 's234', 'wall234', {}, 0.3, 1), z12 = X.headZ(p12, 400);
   X.whip(tGrab, { dx: -150 });
-  X.shot(KA, tGrab, tThen, { label: '12 his palm slaps the wall', cam: X.KC(tGrab, [[tGrab, p12.hx + 0.7 * p12.r, p12.hy + 1.3 * p12.r, z12 * 0.97], [tThen, p12.hx + 0.7 * p12.r, p12.hy + 1.4 * p12.r, z12 * 1.03]]),
+  X.shot(KA, tGrab, tThen, { label: '12 his palm slaps the wall', cam: X.KC(tGrab, [[tGrab, p12.hx + 1.0 * p12.r, p12.hy + 1.3 * p12.r, z12 * 0.97], [tThen, p12.hx + 1.0 * p12.r, p12.hy + 1.4 * p12.r, z12 * 1.03]]),
     people: [X.who('me', p12, [[tGrab - 0.05, 'wall234', {}]], { clipBelow: p12.hy + 4.2 * p12.r })] });
   // ---------- V13 [board] then his legs fold ----------
   X.whip(tThen, { zoom: 0.16 });
