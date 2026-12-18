@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s227_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy turned his back on the ocean and got swept away. Here's what happened.",
+  "file": "audio/s227_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s227_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the beach, his mom wants a photo by the water.",
+  "file": "audio/s227_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s227_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stands with his back to the waves, smiling.",
+  "file": "audio/s227_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s227_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind him, one wave runs way farther up the sand.",
+  "file": "audio/s227_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s227_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It knocks him off his feet and drags him out.",
+  "file": "audio/s227_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s227_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every time he stands, another wave knocks him down.",
+  "file": "audio/s227_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s227_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A surfer paddles over and pulls him onto her board.",
+  "file": "audio/s227_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s227_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He shivers in the car under every towel they brought.",
+  "file": "audio/s227_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s227_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom still wants the photo. This time, he takes it from the parking lot.",
+  "file": "audio/s227_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

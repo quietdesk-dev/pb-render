@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s224_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy cut an avocado and ended up in surgery. Here's why.",
+  "file": "audio/s224_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s224_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Making guacamole for game night, he holds the avocado in his palm.",
+  "file": "audio/s224_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s224_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stabs the knife into the pit to pop it out.",
+  "file": "audio/s224_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s224_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The knife slips off the pit, straight into his hand.",
+  "file": "audio/s224_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s224_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his finger won't bend. The knife cut the cord that moves it.",
+  "file": "audio/s224_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s224_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His roommate rushes him to the ER, hand wrapped in a towel.",
+  "file": "audio/s224_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s224_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Surgeons sew the cord back, and he wears a splint for six weeks.",
+  "file": "audio/s224_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s224_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next game night, his roommate makes the guacamole. He just holds the chips.",
+  "file": "audio/s224_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

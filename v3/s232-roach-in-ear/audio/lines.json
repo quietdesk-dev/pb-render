@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s232_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy woke up with something moving in his ear. Here's what happened.",
+  "file": "audio/s232_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s232_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In his dorm, he falls asleep next to half a pizza.",
+  "file": "audio/s232_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s232_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At three a.m., a cockroach crawls off the pizza and into his ear.",
+  "file": "audio/s232_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s232_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes to scratching as loud as a leaf blower.",
+  "file": "audio/s232_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s232_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jams a finger in, and it crawls deeper.",
+  "file": "audio/s232_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s232_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His roommate drives him to the ER in his pajamas.",
+  "file": "audio/s232_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s232_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A doctor drips oil in his ear, and the scratching stops.",
+  "file": "audio/s232_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s232_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she pulls out the whole cockroach.",
+  "file": "audio/s232_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s232_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back in the dorm, he stuffs cotton in both ears and sleeps through his alarm.",
+  "file": "audio/s232_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

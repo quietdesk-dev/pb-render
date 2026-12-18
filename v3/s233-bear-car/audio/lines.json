@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s233_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy left food in his car, and a bear broke in. Here's what happened.",
+  "file": "audio/s233_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s233_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Camping, he leaves a bag of beef jerky in his rental car.",
+  "file": "audio/s233_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s233_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, a black bear smells it from the woods.",
+  "file": "audio/s233_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s233_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It smashes the back window and squeezes inside.",
+  "file": "audio/s233_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s233_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The car alarm wakes up the whole campground.",
+  "file": "audio/s233_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s233_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "From his tent, he films the bear ripping the seats apart.",
+  "file": "audio/s233_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s233_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A ranger blasts an air horn, and the bear runs off.",
+  "file": "audio/s233_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s233_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, the jerky's gone, bag and all.",
+  "file": "audio/s233_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s233_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He texts the rental company his video: the bear in the driver's seat.",
+  "file": "audio/s233_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
