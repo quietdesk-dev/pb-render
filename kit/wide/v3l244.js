@@ -84,7 +84,7 @@ export default function spec() {
   // ---------- V2 'and it exploded. Here's what happened.' the side view (bed_door, 90 deg): the column shoots up, a second burst on 'exploded' ----------
   const BD = 'bed_door', O2 = { at: -2 }, p2 = X.place(BD, 'head', 'hero', 'erupt244', O2, 0.25, 1), z2 = X.headZ(p2, 400); sitAt(BD, p2, 'erupt244', O2);
   X.whip(t2, { dx: 150 });
-  X.shot(BD, t2, tL2, { label: '2 it exploded (side view, the hall light)', cam: camOn(p2, t2, tL2, z2, 0.4, 0.4, 0.97, 1.04),
+  X.shot(BD, t2, tL2, { label: '2 it exploded (side view, the hall light)', cam: camOn(p2, t2, tL2, z2, 1.3, 0.6, 0.97, 1.03),
     people: [X.who('me', p2, [[t2 - 2, 'erupt244', O2]])], fore: [heldOn(p2, 'erupt244', O2, t2 - 2, B.mugDraw), geyserOn(p2, 'erupt244', O2, t2 - 2, -0.25, 7)] });
   X.key(t2, tL2, 'mug', keyMug(p2, 'erupt244', O2, t2 - 2));
   // ---------- V3 'At midnight,' the kitchen at night: he yawns at the counter, mug in hand, the microwave clock says 12:00 (kitchen_a) ----------
