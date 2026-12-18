@@ -61,7 +61,8 @@ export default function spec() {
   // ---- word times (exact cloud words) ----
   const t2 = w(1, 'stopped') - 0.05, tHere = w(1, "Here's") - 0.05, tHe2 = w(2, 'he') - 0.05, tArm2 = w(2, 'arm') - 0.05, tPress = w(3, 'presses') - 0.05, tL4 = w(4, 'In') - 0.05;
   const tL5 = w(5, 'His') - 0.05, tLift5 = w(5, 'lift'), tL6 = w(6, 'The') - 0.05, tNerve6 = w(6, 'nerve') - 0.05, tL7 = w(7, 'For') - 0.05, tSplint = w(7, 'splint'), tL8 = w(8, 'His') - 0.05;
-  const tSo = w(8, 'so') - 0.05, tLift8 = w(8, 'lift'), tSlap = w(8, 'slap') + 0.05;
+  const tSo = w(8, 'lift') - 0.05,   // f2 VIEW PACE fix: the field view held 2.6 s; V12 now runs to 'lift', then the close-up board (the two-shot V13a is gone)
+  tSo0 = w(8, 'so') - 0.05, tLift8 = w(8, 'lift'), tSlap = w(8, 'slap') + 0.05;
   // ---------- V1 FRAME 0: the couch (living_a, lamps lit): he flops onto the couch arm asleep, the near arm over the arm-roll, the hand swinging ----------
   const LA = 'living_a', ROLL_A = [235, 1598];
   const q1 = seated(LA, [560, pt(LA, 'couchHip')[1], ppm(LA, 'couchHip')], 'hero', 'slump235', { at: -0.3, dur: 0.55 }, 1), p1 = q1.p; q1.o.hand = loc(p1, [ROLL_A[0] - 0.5 * p1.r, ROLL_A[1] + 0.6 * p1.r]);
@@ -138,9 +139,8 @@ export default function spec() {
   oH.path = (t) => loc(pH, pathW(t));
   const oT = { slap: tSlap - tSo, grip: (t) => { const W = X.jointAt(pH, 'lifted235', t, oH, 'WF'); return loc(pT, [W[0], W[1] + 0.05 * pT.r]); }, palm: (t) => { const C = X.jointAt(pH, 'lifted235', t, oH, 'CF'); return loc(pT, C); } };
   const z13 = min(X.headZ(pH, 330), 1080 / (abs(pT.hx - pH.hx) + 3.2 * pH.r)), cx13 = midX, cy13 = pH.hy + 1.4 * pH.r;
-  const tHand8 = w(8, 'hand') - 0.05;
-  X.shot(FD, tSo, tHand8, { label: '13 punch: they lift his hand', cam: X.KC(tSo, [[tSo, cx13, cy13, z13 * 0.96], [tHand8, cx13, cy13 - 0.2 * pH.r, z13 * 1.16]]),
-    people: [X.who('me', pH, [[tSo, 'lifted235', oH]]), X.who('mate', pT, [[tSo, 'slap235', oT]])], fore: [spl(pH, 'lifted235', oH, tSo)] });
+  const tHand8 = tSo;
+  // (V13a two-shot removed after f2: VIEW PACE)
   X.board(B.slapBoard, tHand8, END, { label: '14 punch close-up: the teammate slaps his floppy hand', diagram: false, o: { lift: -0.2, slap: tSlap - tHand8, skin: CAST.hero.skin, skin2: CAST.mate.skin, top: CAST.hero.top }, cam: X.KC(tHand8, [[tHand8, 540, 960, 1.0], [END, 540, 940, 1.08]], false) });
   // ---------- plates: seats ----------
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
