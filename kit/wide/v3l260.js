@@ -25,9 +25,9 @@ const mouthR = (P, yaw) => { const H = headOf(P), a = P.lean + P.head, mx = 0.86
 const yawOf = (o, t) => max(-1, min(1, o.yawAt ? o.yawAt(t) : o.yaw ?? 0.15));
 // bite260 {seated, dangle, yaw|yawAt, back: 'phone'|'desk'|'lap', hard}: biting his thumbnail: the fist's top at his lower lip, thumb up; the nibble is in the head + jaw
 ACTIONS.bite260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), n = sin(t * (o.hard ? 21 : 16)), n2 = sin(t * 7.3);
-  P.head += 0.34 + 0.18 * max(0, 0.4 - yawOf(o, t)) + 0.02 * n + 0.012 * n2; P.lean += 0.07 + 0.01 * n2;
-  const M = mouthR(P, yawOf(o, t)), S = shoulderOf(P); reach(P, 'F', [M[0] + 6, M[1] + 3], -2.4); P.hF = 'fist'; P._m = M;
-  if (o.back === 'desk') { reach(P, 'B', [S[0] + 30, S[1] + 54], 0.3); P.hB = 'palm'; } else if (o.back === 'phone') { reach(P, 'B', [S[0] + 32, S[1] + 44], 0.5); P.hB = 'fist'; } else { reach(P, 'B', [S[0] + 26, S[1] + 60], 0.6); P.hB = 'open'; }
+  P.head += 0.34 + 0.18 * max(0, 0.4 - yawOf(o, t)) + 0.045 * n + 0.02 * n2; P.lean += 0.07 + 0.025 * sin(t * 4.6);
+  const M = mouthR(P, yawOf(o, t)), S = shoulderOf(P); reach(P, 'F', [M[0] + 6 + 1.1 * sin(t * 23), M[1] + 3 + 1.0 * cos(t * 19)], -2.4 + 0.12 * n); P.hF = 'fist'; P._m = M;
+  if (o.back === 'desk') { reach(P, 'B', [S[0] + 30 + 3 * sin(t * 2.9), S[1] + 54], 0.3); P.hB = 'palm'; } else if (o.back === 'phone') { reach(P, 'B', [S[0] + 32 + 2 * sin(t * 3.1), S[1] + 44 + 3 * sin(t * 4.3)], 0.5 + 0.15 * sin(t * 2.7)); P.hB = 'fist'; } else { reach(P, 'B', [S[0] + 26, S[1] + 60], 0.6); P.hB = 'open'; }
   P.ex = o.ex || 'scared'; P.mouth = 0.2 + 0.07 * max(0, n); P.mouthO = 0; return P; };
 // flinch260 {at}: the hand jerks away from his mouth at `at`, shakes, then he stares at the thumb (pain)
 ACTIONS.flinch260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), k = ss((t - (o.at ?? 0.1)) / 0.15) * (1 - ss((t - (o.rebite ?? 99)) / 0.3)), sh = k * (1 - ss((t - 0.9) / 0.4)) * sin(t * 34);
@@ -36,30 +36,30 @@ ACTIONS.flinch260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 
   reach(P, 'F', [lerp(A[0], Bp[0], k) + 2 * sh, lerp(A[1], Bp[1], k)], lerp(-2.4, -1.25, k)); P.hF = 'fist'; reach(P, 'B', [S[0] + 30, S[1] + 54], 0.3); P.hB = 'palm';
   P._m = k < 0.15 ? M : null; P.ex = k > 0.3 ? 'pain' : 'scared'; P.mouth = k > 0.3 ? 0.35 : 0.2; P.mouthO = k > 0.3 ? 1 : 0; return P; };
 // look260 {seated, up, ex}: he holds his sore thumb up in front of his chest (fist, thumb up) and stares at it; a small throb tremor
-ACTIONS.look260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), k = o.up ?? 1, tr = sin(t * 9) * 1.2, S = shoulderOf(P);
-  P.head += 0.16 + 0.03 * sin(t * 2.1); P.lean += 0.03;
-  reach(P, 'F', [S[0] + 30, S[1] + lerp(52, 12, k) + tr], -1.35); P.hF = 'fist';
-  if (o.bed) { reach(P, 'B', [S[0] + 24, S[1] + 44], 1.0); P.hB = 'palm'; } else { reach(P, 'B', [S[0] + 18, S[1] + 34], 0.9); P.hB = 'palm'; }   // the other hand cups the wrist / rests
-  P.ex = o.ex || 'worried'; P.mouth = o.ex === 'shocked' ? 0.4 : 0.06; P.mouthO = o.ex === 'shocked' ? 1 : 0; return P; };
+ACTIONS.look260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), k = o.up ?? 1, S = shoulderOf(P), ph = (t % 0.62) / 0.62, th = ph < 0.25 ? sin(PI * ph / 0.25) : 0;
+  P.head += 0.16 + 0.07 * sin(t * 2.6) + 0.05 * th; P.lean += 0.03 + 0.03 * sin(t * 1.9);
+  const F = [S[0] + 30 + 3 * sin(t * 2.2), S[1] + lerp(52, 12, k) + 5 * th]; reach(P, 'F', F, -1.35 + 0.35 * sin(t * 2.5)); P.hF = 'fist';
+  if (o.bed) { reach(P, 'B', [S[0] + 24, S[1] + 44 + 3 * sin(t * 3)], 1.0); P.hB = 'palm'; } else { reach(P, 'B', [F[0] - 10 + 3 * sin(t * 5), F[1] + 12 + 2 * sin(t * 5)], -0.9); P.hB = 'open'; }   // the other hand cradles it
+  const wince = th > 0.4; P.ex = o.ex === 'shocked' ? 'shocked' : wince ? 'pain' : (o.ex === 'pain' ? 'scared' : o.ex || 'worried'); P.mouth = o.ex === 'shocked' ? 0.4 + 0.15 * th : 0.12 + 0.2 * th; P.mouthO = o.ex === 'shocked' ? 1 : 0; return P; };
 // hold260 {what}: standing staff, the front hand holds a small thing up at chest height (syringe / gauze), calm
 ACTIONS.hold260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.35);
-  P.head += 0.06 + 0.03 * sin(t * 2); reach(P, 'F', [S[0] + 34, S[1] + lerp(50, 10, k)], -1.3); P.hF = 'fist'; reach(P, 'B', [S[0] + 24, S[1] + 62], 0.4); P.hB = 'open';
+  P.head += 0.06 + 0.07 * sin(t * 2.6); P.lean += 0.03 * sin(t * 1.7); reach(P, 'F', [S[0] + 34 + 3 * sin(t * 3.3), S[1] + lerp(50, 10, k) + 4 * sin(t * 4.1)], -1.3 + 0.2 * sin(t * 3.3)); P.hF = 'fist'; reach(P, 'B', [S[0] + 24, S[1] + 62], 0.4); P.hB = 'open';
   P.ex = o.ex || 'calm'; P.mouth = 0.05; return P; };
 // hand260: seated at the table, his front hand out flat on the table toward mom, fingers spread; a sheepish look
-ACTIONS.hand260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P); P.head += 0.1 + 0.03 * sin(t * 2.4); P.lean += 0.08;
+ACTIONS.hand260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P); P.head += 0.1 + 0.07 * sin(t * 2.4); P.lean += 0.08 + 0.03 * sin(t * 1.6);
   reach(P, 'F', [S[0] + 46, S[1] + 44], 0.15); P.hF = 'spread'; reach(P, 'B', [S[0] + 28, S[1] + 56], 0.3); P.hB = 'palm'; P.ex = 'tired'; P.mouth = 0.04; return P; };
 // mom260 {tgt}: seated, her front hand at his nails (tgt, rig units) with a tiny back-and-forth brush stroke; focused
 ACTIONS.mom260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), S = shoulderOf(P), st = sin(t * 6);
-  P.head += 0.16; P.lean += 0.1; reach(P, 'F', [o.tgt[0] + 2 * st, o.tgt[1] - 4 + 1.5 * st], 0.5); P.hF = 'fist'; reach(P, 'B', [S[0] + 30, S[1] + 56], 0.3); P.hB = 'palm';
+  P.head += 0.16 + 0.05 * sin(t * 2.2); P.lean += 0.1 + 0.02 * st; reach(P, 'F', [o.tgt[0] + 5 * st, o.tgt[1] - 4 + 2.5 * st], 0.5 + 0.2 * st); P.hF = 'fist'; reach(P, 'B', [S[0] + 30, S[1] + 56], 0.3); P.hB = 'palm';
   P.ex = 'happy'; P.mouth = 0.04; return P; };
 // show260: standing, he holds up his freshly polished hand (spread, back of the hand out) at shoulder height, an embarrassed grin
 ACTIONS.show260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.3);
-  P.head += 0.04 * sin(t * 3); reach(P, 'F', [S[0] + 38, S[1] + lerp(44, 14, k)], -1.3); P.hF = 'spread'; reach(P, 'B', [S[0] + 24, S[1] + 62], 0.4); P.hB = 'open';
+  P.head += 0.07 * sin(t * 3); P.lean += 0.03 * sin(t * 2.2); reach(P, 'F', [S[0] + 38 + 3 * sin(t * 4), S[1] + lerp(44, 14, k) + 2 * sin(t * 5)], -1.3 + 0.3 * sin(t * 4)); P.hF = 'spread'; reach(P, 'B', [S[0] + 24, S[1] + 62], 0.4); P.hB = 'open';
   P.ex = 'grin'; P.mouth = 0.2; return P; };
 // point260 {tgt, talk, laugh}: a teammate points at the target (rig units) with an arm from the shoulder, laughing / asking
 ACTIONS.point260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), d = [o.tgt[0] - S[0], o.tgt[1] - S[1]], L = hypot(d[0], d[1]) || 1, k = ss((t - (o.at ?? 0.15)) / 0.3), lf = 0.5 + 0.5 * sin(t * 13 + (o.ph || 0));
-  const Ld = max(30, min(50, L - 12)); reach(P, 'F', [S[0] + lerp(26, d[0] / L * Ld, k), S[1] + lerp(58, d[1] / L * Ld, k)], lerp(0.6, atan2(d[1], d[0]), k)); P.hF = k > 0.5 ? 'point' : 'open';
-  reach(P, 'B', [S[0] + 22, S[1] + 60], 0.5); P.hB = 'open'; P.head += 0.05 * sin(t * 3) - (o.laugh ? 0.06 * lf : 0);
+  const Ld = max(30, min(50, L - 12)); const pm = 3 * k * sin(t * 9 + (o.ph || 0)); reach(P, 'F', [S[0] + lerp(26, d[0] / L * (Ld + pm), k), S[1] + lerp(58, d[1] / L * (Ld + pm), k)], lerp(0.6, atan2(d[1], d[0]), k)); P.hF = k > 0.5 ? 'point' : 'open';
+  reach(P, 'B', [S[0] + 22, S[1] + 60], 0.5); P.hB = 'open'; P.head += 0.07 * sin(t * 3.4) - (o.laugh ? 0.12 * lf : 0); P.lean += o.laugh ? -0.04 * lf : 0.02 * sin(t * 2.5);
   P.ex = 'happy'; P.mouth = o.talk ? 0.25 + 0.3 * max(0, sin(t * 11)) : 0.3 + 0.25 * lf; P.mouthO = 0; return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};

@@ -96,7 +96,7 @@ function finger(g, x, y, a, wd, col, nail) {   // a long finger whose TIP is at 
 export function thumbBoard(g, u, o = {}) { const mode = o.mode || 'rip', sk = o.skin || '#F2C9A8', A = o.at ?? 0.4, push = 1 + 0.07 * ss(u / 2.0);
   ({ rip: deskWorld, germs: microWorld, bump: tileWorld, drain: sheetWorld, polish: tableWorld })[mode](g, u);
   g.save(); g.translate(540, 980); g.scale(push, push); g.translate(-540, -980);
-  const rot = { rip: -0.22, germs: -0.12, bump: -0.18, drain: -0.26, polish: -0.2 }[mode], bob = 6 * sin(u * 2.2);
+  const rot = { rip: -0.22, germs: -0.12, bump: -0.18, drain: -0.26, polish: -0.2 }[mode] + 0.04 * sin(u * 2.6), bob = 16 * sin(u * 3.1);
   g.save(); g.translate(520, 1180 + bob); g.rotate(rot); g.scale(1.05, 1.05);
   if (mode !== 'germs') { g.save(); g.globalAlpha = 0.28; g.fillStyle = '#1A0A0A'; g.beginPath(); g.ellipse(60, 120, 300, 820, 0, 0, 7); g.fill(); g.restore(); }   // a soft shadow under the hand
   fingersBehind(g, sk);
@@ -104,7 +104,7 @@ export function thumbBoard(g, u, o = {}) { const mode = o.mode || 'rip', sk = o.
   const cut = mode === 'rip' ? rip : mode === 'germs' ? 1 : 0;
   drawThumb(g, sk, { short: mode !== 'polish' || true, flush, cut, sheen: mode === 'germs' ? 1 : 0, polish: mode === 'polish', gloss: mode === 'polish' ? ss((u - A) / 0.45) : 0 });
   if (mode === 'rip') {   // the hangnail: a sliver peeling up from the side fold; the other hand's fingertips pinch it and pull it away (it stays in the pinch)
-    const pull = rip, tx = SIDE[0] + 30 + 220 * pull, ty = SIDE[1] - 90 - 200 * pull;
+    const pull = rip + (1 - rip) * 0.1 * (0.5 + 0.5 * sin(u * 16)), tx = SIDE[0] + 30 + 220 * pull, ty = SIDE[1] - 90 - 200 * pull;
     g.fillStyle = shade(sk, 0.05); g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(SIDE[0] - 8, SIDE[1] + 70 - 60 * pull); g.quadraticCurveTo(SIDE[0] + 40, SIDE[1] - 40, tx, ty); g.lineTo(tx + 14, ty + 10); g.quadraticCurveTo(SIDE[0] + 52, SIDE[1] - 10, SIDE[0] + 10, SIDE[1] + 80 - 60 * pull); g.closePath(); g.fill(); g.stroke();
     finger(g, tx + 12, ty - 52, -0.55, 104, sk, true); finger(g, tx + 14, ty + 50, -0.2, 112, sk, true);   // the other hand: index + thumb tips pinch the strip (from off-frame)
     if (u > A && u < A + 0.35) { g.save(); g.globalAlpha = 1 - (u - A) / 0.35; g.strokeStyle = '#FFFFFF'; g.lineWidth = 8; for (let i = 0; i < 5; i++) { const a = -1.2 + i * 0.4; g.beginPath(); g.moveTo(SIDE[0] + 60 + cos(a) * 60, SIDE[1] - 60 + sin(a) * 60); g.lineTo(SIDE[0] + 60 + cos(a) * 120, SIDE[1] - 60 + sin(a) * 120); g.stroke(); } g.restore(); }
@@ -156,7 +156,7 @@ export function bottle(g, x, y, s, t = 0) { g.save(); g.translate(x, y); g.scale
 // a red, puffy, throbbing thumb on a live hand point (x, y), scale from the head radius r
 export function soreThumb(g, x, y, r, t, k = 1) { if (k <= 0) return; g.save(); g.globalAlpha = cl(k);
   g.fillStyle = rad(g, x, y, 1, 0.42 * r, [[0, 'rgba(240,70,70,0.75)'], [1, 'rgba(240,70,70,0)']]); g.beginPath(); g.arc(x, y, 0.42 * r, 0, 7); g.fill();
-  for (let i = 0; i < 2; i++) { const ph = (t * 1.5 + i * 0.5) % 1; g.globalAlpha = cl(k) * 0.9 * (1 - ph); g.strokeStyle = '#FFE14A'; g.lineWidth = max(3, 0.05 * r); g.beginPath(); g.arc(x, y, (0.3 + 0.35 * ph) * r, -2.4, -0.7); g.stroke(); g.beginPath(); g.arc(x, y, (0.3 + 0.35 * ph) * r, 0.7, 2.4); g.stroke(); }
+  for (let i = 0; i < 2; i++) { const ph = (t * 1.5 + i * 0.5) % 1; g.globalAlpha = cl(k) * 0.9 * (1 - ph); g.strokeStyle = '#FFE14A'; g.lineWidth = max(4, 0.08 * r); g.beginPath(); g.arc(x, y, (0.3 + 0.35 * ph) * r, -2.4, -0.7); g.stroke(); g.beginPath(); g.arc(x, y, (0.3 + 0.35 * ph) * r, 0.7, 2.4); g.stroke(); }
   g.restore(); }
 // sparkles on freshly polished nails at a live hand point
 export function sparkleNails(g, x, y, r, t) { for (let i = 0; i < 4; i++) { const ph = (t * 1.7 + i * 0.27) % 1, a = -2.6 + i * 0.9, d = 0.22 * r + 0.06 * r * i, s = 0.26 * r * (0.35 + 0.65 * sin(PI * ph));
