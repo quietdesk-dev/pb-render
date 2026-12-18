@@ -1219,3 +1219,68 @@ function hospHall(K, o = {}) { const { THREE, box, cyl, mat, ground } = K, B = [
 const HOSP_STAGE = { mood: 'interiorCool', fov: 46, fog: [6, 16], fogColor: '#2a5a7a', ambient: 1.7, ambientSky: '#e8f4ff', keyColor: '#fff4e0', keyIntensity: 1.6, keyPos: [1, 4, 3], shadowSize: 5, bloom: 0.45, bloomThreshold: 0.85, dof: 0.01, sat: 1.25, con: 1.06, shadowTint: '#1a3a7a', highTint: '#fff0d8' };
 const HOSP_PTS = { pushHead: [-0.6, 0.83, -0.35], pushFeet: [-0.6, 0, -0.35], gurney: [-0.25, 0.48, -0.35], doors: [0.8, 0.67, -1.2], sign: [0.8, 1.5, -1.18], floor: [0, 0, -0.35] };
 angles.hosp_h = (K) => { const R = hospHall(K); return { stage: HOSP_STAGE, add: [...R.B], cam: { pos: [0.0, 0.8, 2.9], look: [0.0, 0.62, -1.2], fov: 46 }, focus: 3.2, exposure: 0.95, points: HOSP_PTS, quads: {}, notes: 'hospital corridor side view: the gurney rush left -> right to the SURGERY doors (gurney + people drawn by the spec)' }; };
+
+// ================= s223 (W1d 12-18): TOUR BOAT on the open ocean (boat_a/c/w, helm_a, sea_w, sea_c) + a RESCUE boat (rescue_a). RIG SCALE (final metres:
+// a standing person = feet y 0, head 0.83). Deck y 0, sea surface y -0.42. The bow points to -z. Solid white bulwarks to y 0.42 (+ a chrome rail) hide a
+// person at the rail below the waist from outside (spec: clipBelow at the bulwark top). Whales, spouts, splashes and the ship's wheel are 2D (the spec).
+function seaWorld(K) { const { THREE, mat } = K, B = [];
+  { const f = K.ground(400, 400, '#ffffff'); f.material = mat('#ffffff', { map: K.canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#0C86D0'; g.fillRect(0, 0, w, h); const q = rng(61);
+      for (let i = 0; i < 90; i++) { g.strokeStyle = q() > 0.5 ? 'rgba(255,255,255,0.5)' : 'rgba(10,60,140,0.35)'; g.lineWidth = 2; const x = q() * w, y = q() * h; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 8, y - 4, x + 16 + q() * 10, y); g.stroke(); } }, [60, 60]), roughness: 0.35 });
+    f.position.set(0, -0.42, -60); B.push(f); }
+  B.push(K.sphere(3, emis(K, '#FFF6C8', 2.4), 22, 20, -70));
+  for (const [x, y, z, s] of [[-16, 10, -52, 3], [-5, 13, -58, 2.4], [12, 9, -50, 2.8], [30, 11, 10, 3], [-30, 9, 20, 3]]) B.push(blob(K, 2.2 * s, 0.7 * s, 1 * s, '#FFFFFF', x, y, z), blob(K, 1.3 * s, 0.8 * s, 1 * s, '#FFFFFF', x + 1.5 * s, y + 0.4 * s, z));
+  for (const [x, z, s, c] of [[-40, -90, 9, '#2E8A5A'], [-22, -95, 6, '#3AA060'], [35, -100, 11, '#2A7A50'], [60, -60, 7, '#3AA060']]) B.push(blob(K, 2.2 * s, 0.45 * s, 1.0 * s, c, x, -0.4, z));   // far green islands
+  return B; }
+function tourBoat(K, o = {}) { const { THREE, box, cyl, mat } = K, B = [], hullC = o.hull || '#F6F6F0', trimC = o.trim || '#1E3A8A', bootC = o.boot || '#E8302A', deckC = o.deck || '#B8834E';
+  const out = [[1.0, -1.6], [1.0, 2.6], [0.55, 3.4], [0, 3.9], [-0.55, 3.4], [-1.0, 2.6], [-1.0, -1.6]];   // shape (x, -z)
+  const shp = (s) => { const S = new THREE.Shape(); out.forEach(([x, y], i) => (i ? S.lineTo(x * s, y * s + (1 - s) * 1.1) : S.moveTo(x * s, y * s + (1 - s) * 1.1))); S.closePath(); return S; };
+  const hull = new THREE.Mesh(new THREE.ExtrudeGeometry(shp(1), { depth: 0.62, bevelEnabled: false }), mat(hullC, { roughness: 0.5 })); hull.rotation.x = -Math.PI / 2; hull.position.y = -0.62; hull.castShadow = hull.receiveShadow = true; B.push(hull);
+  for (const [y, d, c] of [[-0.36, 0.06, bootC], [-0.12, 0.05, trimC]]) { const st = new THREE.Mesh(new THREE.ExtrudeGeometry(shp(1.004), { depth: d, bevelEnabled: false }), mat(c)); st.rotation.x = -Math.PI / 2; st.position.y = y; B.push(st); }
+  const dk = new THREE.Mesh(new THREE.ShapeGeometry(shp(0.97)), mat('#ffffff', { map: woodTex(K, deckC, [3, 6]) })); dk.rotation.x = -Math.PI / 2; dk.position.y = 0.004; dk.receiveShadow = true; B.push(dk);
+  // bulwarks (solid, to 0.42) + a chrome top rail, along the outline (stern open behind the cabin: a low transom)
+  const wallM = mat(hullC, { roughness: 0.6 }), railM = mat('#DDE4EC', { metalness: 0.6, roughness: 0.3 });
+  const seg = (x0, z0, x1, z1, h) => { const dx = x1 - x0, dz = z1 - z0, L = Math.hypot(dx, dz), a = Math.atan2(-dz, dx), w = box(L + 0.02, h, 0.04, wallM, (x0 + x1) / 2, h / 2, (z0 + z1) / 2); w.rotation.y = a;
+    const r = cyl(0.018, 0.018, L + 0.02, railM, (x0 + x1) / 2, h + 0.03, (z0 + z1) / 2, 8); r.rotation.z = Math.PI / 2; r.rotation.y = a; return [w, r]; };
+  const P = out.map(([x, y]) => [x * 0.98, -y * 0.98]);
+  for (let i = 0; i + 1 < P.length; i++) B.push(...seg(P[i][0], P[i][1], P[i + 1][0], P[i + 1][1], 0.42));
+  B.push(...seg(-0.98, 1.57, 0.98, 1.57, 0.26));
+  for (let i = 0; i < 11; i++) { const z = -2.4 + i * 0.36; for (const s of [-1, 1]) B.push(cyl(0.012, 0.012, 0.1, railM, s * 0.98, 0.42, z, 6)); }
+  // the cabin (wheelhouse): walls with window OPENINGS (the sea shows through), roof, a sign, a mast + flag, life rings
+  const cw = mat(o.cabin || '#F4F2EA'), cx0 = -0.65, cx1 = 0.65, cz0 = 0.1, cz1 = 1.25, H = 1.05, wl = 0.5, wh = 0.88;
+  const wallX = (x, z0, z1, wins) => { const L = z1 - z0; B.push(box(0.04, wl, L, cw, x, wl / 2, (z0 + z1) / 2), box(0.04, H - wh, L, cw, x, (wh + H) / 2, (z0 + z1) / 2)); let z = z0; for (const [a, b] of wins) { B.push(box(0.04, wh - wl, a - z, cw, x, (wl + wh) / 2, (z + a) / 2)); z = b; } B.push(box(0.04, wh - wl, z1 - z, cw, x, (wl + wh) / 2, (z + z1) / 2)); };
+  const wallZ = (z, x0, x1, wins, door) => { const L = x1 - x0; if (!door) B.push(box(L, wl, 0.04, cw, (x0 + x1) / 2, wl / 2, z)); else { B.push(box(door[0] - x0, wl, 0.04, cw, (x0 + door[0]) / 2, wl / 2, z), box(x1 - door[1], wl, 0.04, cw, (door[1] + x1) / 2, wl / 2, z)); }
+    B.push(box(L, H - wh, 0.04, cw, (x0 + x1) / 2, (wh + H) / 2, z)); let x = x0; for (const [a, b] of wins) { B.push(box(a - x, wh - wl, 0.04, cw, (x + a) / 2, (wl + wh) / 2, z)); x = b; } B.push(box(x1 - x, wh - wl, 0.04, cw, (x + x1) / 2, (wl + wh) / 2, z)); };
+  wallX(cx0, cz0, cz1, [[0.25, 1.1]]); wallX(cx1, cz0, cz1, [[0.25, 1.1]]); wallZ(cz0, cx0, cx1, [[-0.55, -0.22], [-0.17, 0.17], [0.22, 0.55]]); wallZ(cz1, cx0, cx1, [[-0.6, -0.3], [0.3, 0.6]], [-0.22, 0.22]);
+  const roofC = o.roof || trimC; B.push(box(1.46, 0.05, 1.36, mat(roofC), 0, H + 0.03, (cz0 + cz1) / 2), box(1.48, 0.06, 0.03, mat(bootC), 0, H + 0.01, cz0 - 0.03));
+  for (const [x0, x1, z] of [[-0.55, -0.22, cz0], [-0.17, 0.17, cz0], [0.22, 0.55, cz0]]) B.push(box(x1 - x0 + 0.03, 0.025, 0.06, mat(trimC), (x0 + x1) / 2, wl, z));
+  if (o.sign) B.push(K.plane(1.0, 0.16, mat('#ffffff', { map: signTex(K, o.sign, trimC, '#FFFFFF', 768, 122, 70) }), 0, H + 0.15, cz0 - 0.01), box(1.04, 0.2, 0.02, mat(trimC), 0, H + 0.15, cz0 + 0.0));
+  B.push(cyl(0.015, 0.015, 0.6, railM, 0.3, H + 0.35, 0.9, 8), box(0.2, 0.12, 0.005, mat('#E8302A'), 0.4, H + 0.58, 0.9));
+  const ring = (x, y, z, ry) => { const m = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.035, 10, 24), mat(o.ringC || '#FF6A1A')); m.position.set(x, y, z); m.rotation.y = ry; m.castShadow = true; B.push(m);
+    for (let i = 0; i < 4; i++) { const b = box(0.03, 0.08, 0.075, mat('#FFFFFF'), x + Math.cos(i * Math.PI / 2) * 0.11 * Math.cos(ry), y + Math.sin(i * Math.PI / 2) * 0.11, z - Math.cos(i * Math.PI / 2) * 0.11 * Math.sin(ry)); b.rotation.y = ry; b.rotation.z = i * Math.PI / 2; B.push(b); } };
+  ring(0.42, 0.27, cz0 - 0.04, 0); ring(-0.42, 0.27, cz0 - 0.04, 0);
+  // inside: the helm console + a screen, the captain's seat (pole + round cushion), a chart on the back wall
+  B.push(box(0.72, 0.42, 0.16, mat('#2A3A6A'), 0.15, 0.21, cz0 + 0.1), box(0.3, 0.14, 0.02, emis(K, '#2AE0E8', 1.0), 0.15, 0.47, cz0 + 0.12));
+  B.push(cyl(0.02, 0.02, 0.22, railM, 0.15, 0.11, 0.62, 8), cyl(0.12, 0.12, 0.04, mat('#E8302A'), 0.15, 0.24, 0.62, 18), box(0.4, 0.3, 0.01, mat('#F2E6C8'), -0.45, 0.7, cz1 - 0.03));
+  // the deck: a centre bench row with blue cushions, a cooler
+  B.push(box(0.32, 0.2, 1.6, mat('#7A4A2A'), 0, 0.1, -1.4), box(0.34, 0.04, 1.62, mat(o.cushion || '#2A8AE0'), 0, 0.22, -1.4), box(0.25, 0.18, 0.18, mat('#F2C230'), -0.6, 0.09, 1.4));
+  if (o.platform) { B.push(box(1.5, 0.04, 0.36, mat('#E8E4DA'), 0, -0.31, 1.8)); for (const x of [0.5, 0.62]) B.push(cyl(0.012, 0.012, 0.5, railM, x, -0.45, 2.0, 6)); }
+  const G = new THREE.Group(); B.forEach((m) => G.add(m)); if (o.at) G.position.set(...o.at); if (o.ry) G.rotation.y = o.ry; return G; }
+const BOAT_STAGE = { ...BEACH_STAGE, fog: [40, 260] };
+const BOAT_PTS = { railFeet: [0.8, 0, -1.6], railHead: [0.8, 0.83, -1.6], rail2Feet: [0.78, 0, -0.75], rail2Head: [0.78, 0.83, -0.75], rail3Feet: [-0.78, 0, -1.3], rail3Head: [-0.78, 0.83, -1.3],
+  midFeet: [0.25, 0, -2.2], midHead: [0.25, 0.83, -2.2], bulwark: [0.98, 0.42, -1.6], bulwark2: [0.98, 0.42, -0.75], bow: [0, 0.3, -3.3], seatHip: [0.15, 0.25, 0.62], seatHead: [0.15, 0.68, 0.62], hub: [0.15, 0.5, 0.36],
+  winS: [0.66, 0.69, 0.68], swimFeet: [1.35, -0.88, -1.0], swimHead: [1.35, -0.05, -1.0], swimWater: [1.35, -0.42, -1.0], sea: [2.6, -0.42, -1.6], seaFar: [0, -0.42, -12], hullTop: [1.0, 0.42, -1.0], stern: [0, 0.5, 1.6], floor: [0, 0, -1] };
+const RESC_PTS = { crewFeet: [0.3, -0.29, 1.78], crewHead: [0.3, 0.54, 1.78], swimFeet: [0.3, -0.9, 2.32], swimHead: [0.3, -0.07, 2.32], swimWater: [0.3, -0.42, 2.32], plat: [0.3, -0.29, 1.95], floor: [0, -0.42, 2] };
+const BOAT_CAMS = {
+  boat_a: { pos: [2.45, 0.78, -0.45], look: [0.55, 0.62, -1.95], fov: 46, focus: 2.4, notes: 'tour boat a: from OUTSIDE over the water (starboard), at the rail: railFeet (the bulwark hides him below the waist: clipBelow at bulwark), the deck + bench + far port rail + sea behind' },
+  boat_c: { pos: [0.05, 0.98, -3.55], look: [0.35, 0.55, -0.9], fov: 46, focus: 2.0, notes: 'tour boat c: from the BOW looking aft: railFeet at the starboard rail (screen left), the cabin + WHALE WATCH sign behind, sea both sides (waist-up by crop)' },
+  boat_w: { pos: [1.7, 2.55, 3.4], look: [0.0, 0.0, -1.9], fov: 50, focus: 5.0, notes: 'tour boat w: HIGH WIDE from behind the stern (drone): the cabin roof, the front deck, the bow, the sea ahead (heads small: <= 2.5 s, the whale is the subject)' },
+  helm_a: { pos: [-0.42, 0.8, 0.24], look: [0.22, 0.6, 0.9], fov: 52, focus: 0.8, notes: 'wheelhouse: the captain on the helm seat (seatHip, by hip, seated), the 2D wheel at hub, the starboard window (winS, screen left) shows the sea' },
+  sea_w: { pos: [7.2, 3.3, -7.0], look: [0.2, -0.2, -1.2], fov: 44, focus: 9.0, notes: 'open ocean WIDE (drone from the starboard bow quarter): the whole boat small on the sea; the whale (2D) at the point sea' },
+  sea_c: { pos: [3.0, -0.18, -0.25], look: [1.0, 0.05, -1.25], fov: 46, focus: 1.9, notes: 'in the water by the starboard hull (low camera): swimFeet (clipBelow at swimWater), the white hull + rail tower behind' } };
+export const anglesBoat = {};
+for (const [k, c] of Object.entries(BOAT_CAMS)) anglesBoat[k] = (K) => ({ stage: BOAT_STAGE, add: [...seaWorld(K), tourBoat(K, { sign: 'WHALE WATCH' }), light(K, 'dir', '#FFF0D0', 2.6, [6, 9, 4], { at: [0, 0.3, -1], shadow: true }), light(K, 'dir', '#9AD8FF', 1.0, [-5, 5, -8], { at: [0, 0.3, -1] }), light(K, 'point', '#FFF4E0', k === 'helm_a' ? 1.6 : 0, [0.1, 0.95, 0.7], { dist: 2 })],
+  cam: { pos: c.pos, look: c.look, fov: c.fov }, focus: c.focus, exposure: 0.8, points: BOAT_PTS, quads: {}, notes: c.notes });
+anglesBoat.rescue_a = (K) => ({ stage: BOAT_STAGE, add: [...seaWorld(K), tourBoat(K, { hull: '#E8562A', trim: '#FFFFFF', boot: '#1E2A5A', roof: '#1E2A5A', cabin: '#F4F2EA', ringC: '#FFFFFF', cushion: '#F2C230', deck: '#C89A5E', platform: 1 }),
+  light(K, 'dir', '#FFF0D0', 2.6, [6, 9, 4], { at: [0, 0.3, 1], shadow: true }), light(K, 'dir', '#9AD8FF', 1.0, [-5, 5, -8], { at: [0, 0.3, 1] })],
+  cam: { pos: [2.55, -0.05, 2.05], look: [0.2, -0.02, 1.95], fov: 46, focus: 2.3 }, focus: 2.3, exposure: 0.8, points: RESC_PTS, quads: {}, notes: 'rescue boat (orange hull, swim platform at the stern): the crewman on the platform (crewFeet, standOn, f -1 = facing the stern, screen left) hauls the swimmer (swimFeet, clipBelow at swimWater) out of the water' });
+Object.assign(angles, anglesBoat);
