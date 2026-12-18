@@ -48,7 +48,7 @@ ACTIONS.friend259 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 
   const S = shoulderOf(P); reach(P, 'F', [S[0] + 40, S[1] + 52], 0.3); reach(P, 'B', [S[0] + 30, S[1] + 54], 0.3); P.hF = P.hB = 'palm'; P.ex = rc > 0.3 ? 'shocked' : 'happy'; P.mouth = rc > 0.3 ? 0.4 : 0.3 + 0.25 * lf; P.mouthO = rc > 0.3 ? 1 : 0; return P; };
 // pat259 {tgt}: dad behind him, his front hand on the hero's back, a small rub; worried
 ACTIONS.pat259 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), k = ss(t / 0.25), rb = sin(t * 7); P.head += 0.05 * sin(t * 3) + 0.06; P.lean += 0.08;
-  const S = shoulderOf(P); reach(P, 'F', [lerp(S[0] + 30, o.tgt[0], k), lerp(S[1] + 60, o.tgt[1], k) + 3 * rb], 0.5); reach(P, 'B', [S[0] + 26, S[1] + 62], 0.4); P.hF = P.hB = 'open'; P.ex = 'worried'; P.mouth = 0.1; return P; };
+  const S = shoulderOf(P); reach(P, 'F', [lerp(S[0] + 30, o.tgt[0], k), lerp(S[1] + 60, o.tgt[1], k) + 3 * rb], 1.1); reach(P, 'B', [S[0] + 26, S[1] + 62], 0.4); P.hF = P.hB = 'open'; P.ex = 'worried'; P.mouth = 0.1; return P; };
 // awake259: on the pillow at night, eyes wide at the ceiling, a careful swallow now and then (bed.js body)
 ACTIONS.awake259 = (t, o = {}) => { const P = ACTIONS.lieAwake(t, { ex: 'scared', up: 0.6 }), gp = pulse(t, o.gulps, 0.5); P.head += 0.08 * gp; return P; };
 export default function spec() {
@@ -122,13 +122,12 @@ export default function spec() {
   // ---------- V12 [board] "After a few long seconds, the cords let go," (the seconds ring ticks; on 'let go' they spring open) ----------
   X.whip(c11, { zoom: 0.16 });
   X.board(B.cordsBoard, c11, c12, { label: '12 board: after a few seconds the cords let go', bg: '#2A1A6A', o: { mode: 'open', openAt: w(6, 'let') - c11 }, cam: X.KC(c11, [[c11, 540, 960, 1.0], [c12, 540, 1000, 1.08]], false) });
-  // ---------- V13 "and he gulps in air." (kitchen_a two-shot): he straightens up with a huge breath; dad behind him, a hand on his back ----------
-  const o13 = { at: 0.25 }, SPA2 = [-1.32, 1.49, -1.95], p13 = X.place(KA, SPA2, 'hero', 'gasp', o13, KH, 1), SPD2 = [-1.75, 1.49, -1.85];
-  const pd2a = X.place(KA, SPD2, 'dad', 'calmWatch', {}, KH, 1), bk = X.jointAt(p13, 'gasp', 0.8, o13, 'S'), o13d = { tgt: toRig(pd2a, [bk[0] - 0.25 * p13.r, bk[1] + 1.1 * p13.r]) };
-  const pd2 = X.place(KA, SPD2, 'dad', 'pat259', o13d, KH, 1), x13a = pd2.hx - 1.25 * pd2.r, x13b = p13.hx + 1.5 * p13.r, z13 = max(200 / p13.r, min(1080 / (x13b - x13a), X.headZ(p13, 400))), cx13 = (x13a + x13b) / 2, cy13 = cyIn((p13.hy + pd2.hy) / 2 + 1.3 * p13.r, z13 * 0.97);
+  // ---------- V13 "and he gulps in air." (kitchen_e two-shot, as V11 after the board): he straightens up with a huge breath; dad's hand stays on his shoulder ----------
+  const o13 = { at: 0.25 }, p13 = X.place(KE, SPE, 'hero', 'gasp', o13, KH, -1), bk = X.jointAt(p13, 'gasp', 0.8, o13, 'S'), o13d = { tgt: toRig(pd0, [bk[0] + 0.35 * p13.r, bk[1] + 0.35 * p13.r]) };
+  const pd2 = X.place(KE, SPD, 'dad', 'pat259', o13d, KH, -1);
   X.whip(c12, { dx: -150 });
-  X.shot(KA, c12, c13, { label: '13 he gulps in air (relief, dad behind him)', cam: X.KC(c12, [[c12, cx13, cy13, z13 * 0.97], [c13, cx13, cy13 - 0.05 * p13.r, z13 * 1.04]]),
-    people: [X.who('dad', pd2, [[c12, 'pat259', o13d]]), X.who('me', p13, [[c12, 'gasp', o13]])], fore: [layer(KA, 'mid')] });
+  X.shot(KE, c12, c13, { label: '13 he gulps in air (relief, dad holds his shoulder)', cam: X.KC(c12, [[c12, cx11 - 0.2 * p13.r, cy11, z11 * 1.0], [c13, cx11 - 0.2 * p13.r, cy11, z11 * 1.05]]),
+    people: [X.who('dad', pd2, [[c12, 'pat259', o13d]]), X.who('me', p13, [[c12, 'gasp', o13]])] });
   // ---------- V14 "That night, he lies awake in bed," (bed_teen_b_dark, bed.js): eyes wide at the ceiling ----------
   const BB = 'bed_teen_b_dark', o14 = { gulps: [1.1] }, p14 = X.place(BB, 'lieHead', 'hero', 'awake259', o14, 0.25, 1), z14 = X.headZ(p14, 400);
   X.whip(c13, { dx: 150 });
