@@ -83,7 +83,7 @@ jobs:
       - name: Cheap gates (stepped dry + sound plan)
         id: cheap
         run: |
-          set -uo pipefail
+          set +e; set -uo pipefail
           F="node kit/wide/filmc.mjs --spec $SPEC --plates $PLATES --portrait 1 --v3 1 --ep p05 --stub $STUB"
           $F --dry out/dry.json --step "$STEP" > out/dry.log 2>&1; cp out/dry.txt out/ 2>/dev/null || true
           grep -qE '^\[pageerror\]|BOOT ERROR' out/dry.log && { echo "::error::page error in the dry"; tail -20 out/dry.log; exit 1; }
@@ -127,7 +127,7 @@ jobs:
       - name: Gates on the render
         if: steps.render.outcome == 'success'
         run: |
-          set -uo pipefail
+          set +e; set -uo pipefail
           CK=out; MP4="out/$TITLE.mp4"; FJ=out/silent.frames.json
           python -X utf8 kit/lib/finalcheck.py "$MP4" "$FJ" out/sound.json out/gates > out/gates/finalcheck.txt 2>&1
           grep -E "MOTION|FRAME 0|FREEZE|LOUD|PICTURE PACE|FRAMING|COLOR" out/gates/finalcheck.txt | sort -u | tee -a out/summary.txt
