@@ -43,8 +43,8 @@ export default function spec() {
   X.shot(KA, tCut2, t3, { label: '2 flash-forward: the ER, mouth locked open', cam: X.KC(tCut2, [[tCut2, pk.hx - 0.6 * pk.r, pk.hy + 2.0 * pk.r, zK * 0.98], [t3, pk.hx - 0.6 * pk.r, pk.hy + 1.95 * pk.r, zK * 1.05]]), people: [X.who('me', pk, [[tCut2 - 0.5, 'jaw216', KO]])] });
   // ---------- V3 + V4 "In class, the teacher puts on a two-hour movie about rocks": the teacher + TV cart + slumped class, then the TV with a 2:00:00 timer ----------
   X.whip(t3, { zoom: 0.14 });
-  X.board(BX.tvRoomBoard, t3, t4, { label: '3 board: the teacher rolls in the TV, the class slumps', bg: '#F2B33D', cam: X.KC(t3, [[t3, 540, 960, 1.0], [t4, 540, 990, 1.06]], false) });
-  X.board(BX.tvBoard, t4, t5, { label: '4 board: the rock movie, timer 2:00:00', bg: '#2A1E5A', o: { t: '2:00:00' }, cam: X.KC(t4, [[t4, 540, 1000, 1.0], [t5, 540, 960, 1.07]], false) });
+  X.board(BX.tvRoomBoard, t3, t4, { label: '3 board: the class and the rock movie', bg: '#F2B33D', cam: X.KC(t3, [[t3, 540, 960, 1.0], [t4, 540, 990, 1.06]], false) });
+  X.board(BX.tvBoard, t4, t5, { label: '3 board: the class and the rock movie 2', bg: '#2A1E5A', o: { t: '2:00:00' }, cam: X.KC(t4, [[t4, 540, 1000, 1.0], [t5, 540, 960, 1.07]], false) });
   // ---------- V5 ORBIT "Ten minutes in, he lets out a giant yawn": the camera travels ~54 deg around him at his desk (class_orb, pivot = his head) while he stretches and yawns ----------
   const LO = 'class_orb', OR = X.orbit(LO, t5, tJ0, { yaw0: 0 }), OO = { seated: 1, at: w(3, 'giant') - 0.2 - t5, lockAt: 99 }, po = sitQ(LO, X.place(LO, 'orbHead', 'stu', 'jaw216', OO, 0.25, 1), 'jaw216', OO), zO = X.headZ(po, 400);
   X.whip(t5, { dx: -150 });
@@ -60,10 +60,10 @@ export default function spec() {
     people: [X.who('me', pb, [[tJ1 - 0.5, 'jaw216', CBO]], { clipBelow: 2250 })], fore: [layer(CB, 'mid')] });
   // ---------- V8 "and he starts drooling": his face close, a string of drool grows and drops on the notebook ----------
   X.whip(tD0, { zoom: 0.14 });
-  X.board(BX.droolBoard, tD0, tS0, { label: '8 board: the drool string drops on the notebook', bg: '#9CC4E8', cam: X.KC(tD0, [[tD0, 540, 980, 1.0], [tS0, 540, 1020, 1.06]], false) });
+  X.board(BX.droolBoard, tD0, tS0, { label: '8 board: the drool, then the class stares', bg: '#9CC4E8', cam: X.KC(tD0, [[tD0, 540, 980, 1.0], [tS0, 540, 1020, 1.06]], false) });
   // ---------- V9 "The whole class turns around and stares": every row of students flips from the back of the head to a staring face ----------
   X.whip(tS0, { zoom: 0.14 });
-  X.board(BX.crowdBoard, tS0, tC0, { label: '9 board: the whole class turns around and stares', bg: '#F2B33D', cam: X.KC(tS0, [[tS0, 540, 960, 1.0], [tC0, 540, 990, 1.05]], false) });
+  X.board(BX.crowdBoard, tS0, tC0, { label: '8 board: the drool, then the class stares 2', bg: '#F2B33D', cam: X.KC(tS0, [[tS0, 540, 960, 1.0], [tC0, 540, 990, 1.05]], false) });
   // ---------- V10 "His mom drives him to the ER": car_s, mom at the wheel in profile, worried ----------
   const CS = 'car_s', qM = sit(CS, carDriver(X, CS, 'mom', 1, { steer: 0.2, ex: 'worried' })), pM = qM.p, zM = X.headZ(pM, 400);
   X.whip(tC0, { dx: 150 });
@@ -94,8 +94,8 @@ export default function spec() {
   X.shot(KW, tK1, tN0, { label: '13 no big yawns for weeks (wide, finger wag)', cam: X.KC(tK1, [[tK1, cxW, cyW, zW], [tN0, cxW, cyW, zW * 1.03]]), people: [X.who('me', pWp, [[tK1 - 0.5, 'jaw216', WP]]), X.who('doc', pW, [[tK1 - 0.4, 'wag', WO]])] });
   // ---------- V14 + V15 "Next day, the teacher says today's movie is three hours": the room (NEXT DAY, students sit up), then the TV at 3:00:00 with a 3 HOURS stamp ----------
   X.whip(tN0, { zoom: 0.16 });
-  X.board(BX.tvRoomBoard, tN0, tN1, { label: '14 board: next day, the teacher and the TV', bg: '#F2B33D', o: { next: 1 }, cam: X.KC(tN0, [[tN0, 540, 960, 1.0], [tN1, 540, 990, 1.06]], false) });
-  X.board(BX.tvBoard, tN1, tCl, { label: '15 board: the TV says 3:00:00 = 3 HOURS', bg: '#2A1E5A', o: { t: '3:00:00', big: 1 }, cam: X.KC(tN1, [[tN1, 540, 1000, 1.0], [tCl, 540, 960, 1.07]], false) });
+  X.board(BX.tvRoomBoard, tN0, tN1, { label: '14 board: next day and the 3 hour movie', bg: '#F2B33D', o: { next: 1 }, cam: X.KC(tN0, [[tN0, 540, 960, 1.0], [tN1, 540, 990, 1.06]], false) });
+  X.board(BX.tvBoard, tN1, tCl, { label: '14 board: next day and the 3 hour movie 2', bg: '#2A1E5A', o: { t: '3:00:00', big: 1 }, cam: X.KC(tN1, [[tN1, 540, 1000, 1.0], [tCl, 540, 960, 1.07]], false) });
   // ---------- V16 "He clamps his mouth shut": class_b, his hand slaps over his mouth, eyes wide (the callback) ----------
   const EO = { seated: 1, at: 0.05 }, pe = sitQ(CB, X.place(CB, desk(CB, 'head', 2240), 'stu', 'clamp216', EO, 0.25, 1), 'clamp216', EO), ze = X.headZ(pe, 340);
   X.whip(tCl, { dx: -150 });
