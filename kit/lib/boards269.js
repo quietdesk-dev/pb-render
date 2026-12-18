@@ -57,18 +57,20 @@ const floor3 = (i) => Math.floor(i / 3);
 export function coldPuffs(g, x, y, s, t) { g.save(); g.strokeStyle = 'rgba(230,248,255,0.85)'; g.lineWidth = 6 * s; g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const k = fr(t * 0.8 + i / 3), xx = x + (i - 1) * 30 * s, yy = y - 90 * s * k; g.globalAlpha = 0.8 * (1 - k); g.beginPath(); g.moveTo(xx, yy); g.bezierCurveTo(xx + 14 * s, yy - 14 * s, xx - 14 * s, yy - 28 * s, xx, yy - 42 * s); g.stroke(); } g.restore(); }
 // the island cereal set: a bowl at (x,y = bowl rim centre) + a cereal box that tips over at tip (0..1), cereal spraying out across the counter
 export function cerealSet(g, x, y, s, tip, t) {
-  // spilled cereal on the counter (grows with tip)
-  for (let i = 0; i < 26; i++) { const k = cl(tip * 1.6 - rnd(i) * 0.6); if (k <= 0) continue; const px = x + (-60 + 300 * rnd(i + 5)) * s * k + 120 * s * (1 - k), py = y + (12 + 26 * rnd(i + 9)) * s - (1 - k) * 160 * s * sin(k * PI);
-    ell(g, px, py, 9 * s, 7 * s, rnd(i) * 3, ['#F2B233', '#E8853A', '#F6D25A'][i % 3], 2.2 * s); }
-  // the bowl
-  g.fillStyle = INK; g.beginPath(); g.moveTo(x - 88 * s, y - 4 * s); g.quadraticCurveTo(x, y + 110 * s, x + 88 * s, y - 4 * s); g.closePath(); g.fill();
-  g.fillStyle = lin(g, 0, y, 0, y + 80 * s, [[0, '#FF6A8A'], [1, '#D23A5A']]); g.beginPath(); g.moveTo(x - 82 * s, y); g.quadraticCurveTo(x, y + 100 * s, x + 82 * s, y); g.closePath(); g.fill();
-  ell(g, x, y, 84 * s, 18 * s, 0, '#FFF6E0', 3 * s); for (let i = 0; i < 7; i++) ell(g, x + (-55 + 18 * i) * s, y - 2 * s, 9 * s, 6 * s, 0, '#F2B233', 2 * s);
-  // the box: pivots on its bottom-right corner, falls toward the bowl (rot 0 -> 1.35)
-  const a = 1.35 * ss(tip), bx = x + 170 * s, by = y + 40 * s; g.save(); g.translate(bx, by); g.rotate(-a); g.translate(-70 * s, -220 * s);
-  rr(g, 0, 0, 140 * s, 220 * s, 8 * s, '#2F7FD8', 4 * s); rr(g, 10 * s, 14 * s, 120 * s, 70 * s, 10 * s, '#F7C626', 3 * s); fitText(g, 'CRUNCH', 70 * s, 50 * s, 104 * s, 44 * s, { col: '#E8302A' });
-  ell(g, 70 * s, 140 * s, 40 * s, 26 * s, 0, '#FFF6E0', 3 * s); for (let i = 0; i < 4; i++) ell(g, (52 + 12 * i) * s, (136 + 4 * (i % 2)) * s, 7 * s, 5 * s, 0, '#F2B233', 1.5 * s);
-  g.restore();
+  const a = 1.42 * ss(tip), pv = [x + 270 * s, y];
+  // the bowl (base on the counter at y), a few flakes in it
+  g.fillStyle = INK; g.beginPath(); g.moveTo(x - 92 * s, y - 84 * s); g.quadraticCurveTo(x, y + 30 * s, x + 92 * s, y - 84 * s); g.closePath(); g.fill();
+  g.fillStyle = lin(g, 0, y - 84 * s, 0, y, [[0, '#FF6A8A'], [1, '#D23A5A']]); g.beginPath(); g.moveTo(x - 86 * s, y - 80 * s); g.quadraticCurveTo(x, y + 20 * s, x + 86 * s, y - 80 * s); g.closePath(); g.fill();
+  ell(g, x, y - 82 * s, 88 * s, 18 * s, 0, '#FFF6E0', 3 * s); for (let i = 0; i < 3; i++) ell(g, x + (-30 + 30 * i) * s, y - 84 * s, 9 * s, 6 * s, 0, '#F2B233', 2 * s);
+  // the box: bottom-right corner on the counter, tips over clockwise onto its side (to the right)
+  g.save(); g.translate(pv[0], pv[1]); g.rotate(a); g.translate(-140 * s, -230 * s);
+  rr(g, 0, 0, 140 * s, 230 * s, 8 * s, '#2F7FD8', 4 * s); rr(g, 10 * s, 14 * s, 120 * s, 70 * s, 10 * s, '#F7C626', 3 * s); fitText(g, 'CRUNCH', 70 * s, 50 * s, 104 * s, 44 * s, { col: '#E8302A' });
+  ell(g, 70 * s, 150 * s, 40 * s, 26 * s, 0, '#FFF6E0', 3 * s); for (let i = 0; i < 4; i++) ell(g, (52 + 12 * i) * s, (146 + 4 * (i % 2)) * s, 7 * s, 5 * s, 0, '#F2B233', 1.5 * s);
+  rr(g, 18 * s, -10 * s, 104 * s, 14 * s, 4 * s, '#1E5FB0', 3 * s); g.restore();
+  // cereal pours out of the open top (now pointing right) and scatters across the counter
+  const top = [pv[0] + 230 * s * sin(a) - 70 * s * (1 - cos(a)), pv[1] - 230 * s * cos(a) - 70 * s * sin(a) * 0];
+  for (let i = 0; i < 28; i++) { const k = cl((tip - 0.45) * 2.2 - rnd(i) * 0.5); if (k <= 0) continue; const ex = top[0] + (40 + 360 * rnd(i + 5)) * s * k, ey = y - (6 + 14 * rnd(i + 9)) * s, py = lerp(top[1] + 20 * s, ey, k) - 90 * s * sin(k * PI) * (1 - k);
+    ell(g, ex, py, 10 * s, 7 * s, rnd(i) * 3, ['#F2B233', '#E8853A', '#F6D25A'][i % 3], 2.2 * s); }
 }
 // the homework page held up (x,y = centre, w px wide): giant wobbly kid letters, a crooked smiley, crayon scribbles
 export function page(g, x, y, w, rot, t) {
@@ -108,7 +110,7 @@ export function lateBoard(g, u, o = {}) {
   const hand = (a, L, w) => { g.save(); g.translate(cx, cy); g.rotate(a); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = w; g.beginPath(); g.moveTo(0, 24); g.lineTo(0, -L); g.stroke(); g.restore(); };
   hand(PI * 2 * (7.95 / 12), 140, 30); hand(PI * 2 * (57 / 60) + u * 0.6, 210, 20); ell(g, cx, cy, 22, 22, 0, INK);
   g.strokeStyle = '#FFFFFF'; g.lineWidth = 12; g.lineCap = 'round'; for (const d of [-1, 1]) for (let i = 0; i < 3; i++) { const a = (d < 0 ? PI : 0) + (i - 1) * 0.45, k = fr(u * 3 + i * 0.3); g.globalAlpha = 1 - k; g.beginPath(); g.moveTo(cx + cos(a) * (R + 70 + 40 * k), cy - 200 + sin(a) * (R + 70 + 40 * k) * 0.6); g.lineTo(cx + cos(a) * (R + 130 + 40 * k), cy - 200 + sin(a) * (R + 130 + 40 * k) * 0.6); g.stroke(); } g.globalAlpha = 1;
-  const k = ss(u / 0.18); g.save(); g.translate(540, 1460); g.rotate(-0.05); g.scale(k, k); rr(g, -260, -90, 520, 180, 34, INK); rr(g, -246, -76, 492, 152, 26, '#FF3A2A'); fitText(g, 'LATE!', 0, 6, 420, 120, { col: '#FFFFFF' }); g.restore();
+  const k = ss(u / 0.18); g.save(); g.translate(540, 1290); g.rotate(-0.05); g.scale(0.85 * k, 0.85 * k); rr(g, -260, -90, 520, 180, 34, INK); rr(g, -246, -76, 492, 152, 26, '#FF3A2A'); fitText(g, 'LATE!', 0, 6, 420, 120, { col: '#FFFFFF' }); g.restore();
   grain(g, u); vig(g, 0.3);
 }
 
@@ -195,9 +197,12 @@ export function castBoard(g, u, o = {}) {
   g.strokeStyle = CAST_DK; g.lineWidth = 9; for (let x = A[0] - 60; x > B[0]; x -= 70) { const y = lerp(A[1], B[1], (A[0] - x) / max(1, A[0] - B[0])); g.beginPath(); g.moveTo(x + 24, y - 104); g.quadraticCurveTo(x - 10, y, x + 24, y + 104); g.stroke(); }
   // the roll + the doctor's gloved hand + sleeve from the top edge; it circles the arm at the wrapping front B
   const a = u * 13, rx = B[0] - 10, ry = B[1] + 150 * sin(a), front = cos(a) > 0;
-  const drawHand = () => { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 120; g.beginPath(); g.moveTo(rx + 340, -80); g.quadraticCurveTo(rx + 260, ry - 400, rx + 70, ry - 90); g.stroke(); g.strokeStyle = '#F4F4F4'; g.lineWidth = 104; g.stroke();
-    g.strokeStyle = INK; g.lineWidth = 92; g.beginPath(); g.moveTo(rx + 90, ry - 120); g.lineTo(rx + 40, ry - 50); g.stroke(); g.strokeStyle = '#6AA8F0'; g.lineWidth = 78; g.stroke();
-    ell(g, rx, ry, 70, 54, 0.3, CAST_COL, 10); ell(g, rx, ry, 24, 18, 0.3, '#FFFFFF', 6); ell(g, rx + 30, ry - 40, 52, 40, 0.5, '#6AA8F0', 9); };
+  const drawHand = () => { const sx0 = rx + 360, sy0 = -120, ex = rx + 80, ey = ry - 110;
+    g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 150; g.beginPath(); g.moveTo(sx0, sy0); g.quadraticCurveTo(rx + 300, ry - 380, ex, ey); g.stroke(); g.strokeStyle = '#F4F4F4'; g.lineWidth = 134; g.stroke();
+    g.strokeStyle = '#D8DCE6'; g.lineWidth = 30; g.beginPath(); g.moveTo(sx0 + 40, sy0); g.quadraticCurveTo(rx + 340, ry - 380, ex + 40, ey - 20); g.stroke();
+    ell(g, ex, ey, 74, 60, 0.6, '#F4F4F4', 10); ell(g, rx + 40, ry - 60, 70, 56, 0.5, '#6AA8F0', 10);
+    ell(g, rx, ry, 72, 56, 0.3, CAST_COL, 10); ell(g, rx, ry, 24, 18, 0.3, '#FFFFFF', 6);
+    for (let i = 0; i < 4; i++) ell(g, rx - 50 + i * 30, ry - 30 + i * 12, 22, 34, 0.4, '#6AA8F0', 8); ell(g, rx + 80, ry - 10, 20, 34, -0.5, '#6AA8F0', 8); };
   if (!front) drawHand(); g.strokeStyle = CAST_COL; g.lineWidth = 46; g.beginPath(); g.moveTo(B[0] + 6, B[1] - 100); g.lineTo(rx, ry); g.stroke(); if (front) drawHand();
   grain(g, u); vig(g, 0.3);
 }
