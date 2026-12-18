@@ -147,7 +147,7 @@ export function nailBoard(g, u, o = {}) { const cr = ss((u - (o.crack ?? 1.2)) /
     star(g, 760, 860, 120 * cr, 7, '#FFE14D', cr * (1 - 0.6 * ss((u - (o.crack ?? 1.2) - 0.4) / 0.4)), u * 3); }
   g.restore();
   // a tag pointer on the bone tip
-  tag(g, 'CRACKED', 540, 1560, 520, 150, '#FF8A5A', cr); g.strokeStyle = INK; g.lineWidth = 12; if (cr > 0.3) { g.beginPath(); g.moveTo(560, 1480); g.lineTo(700, 1130); g.stroke(); }
+  if (cr > 0.3) { g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.moveTo(780, 520); g.lineTo(730, 860); g.stroke(); } tag(g, 'CRACKED', 770, 450, 440, 140, '#FF8A5A', cr); g.strokeStyle = INK; g.lineWidth = 12;
   tag(g, 'NAIL', 300, 470, 260, 110, '#C8A8F0', ss(u / 0.3)); if (u > 0.2) { g.beginPath(); g.moveTo(330, 530); g.lineTo(480, 640); g.stroke(); }
   vig(g, 0.4); grain(g, u); }
 
@@ -168,4 +168,4 @@ export function stitchBoard(g, u, o = {}) { const st = cl(u / (o.dur ?? 1.9)) * 
   g.strokeStyle = '#1E5AD8'; g.lineWidth = 7; g.beginPath(); g.moveTo(470 + 70 * i, 700); g.quadraticCurveTo(nx - 50, ny + 60, nx, ny); g.stroke();
   g.save(); g.translate(nx, ny); g.rotate(-0.6 + 0.8 * f); g.lineWidth = 13; g.strokeStyle = INK; g.beginPath(); g.arc(0, 0, 60, PI * 0.9, PI * 2.1); g.stroke(); g.lineWidth = 7; g.strokeStyle = '#D8DEE6'; g.stroke(); g.restore();
   g.save(); g.translate(nx + 40, ny - 25); g.rotate(-0.7); g.fillStyle = '#C9CED6'; g.strokeStyle = INK; g.lineWidth = 6; rr(g, 0, -14, 520, 28, 12); g.fill(); g.stroke(); g.restore();   // the needle holder (from the upper right edge)
-  tag(g, 'STITCHES', 540, 1560, 480, 140, '#8AD8FF', ss(u / 0.25)); vig(g, 0.4); grain(g, u); }
+  tag(g, 'STITCHES', 540, 1720, 480, 140, '#8AD8FF', ss(u / 0.25)); vig(g, 0.4); grain(g, u); }
