@@ -164,16 +164,16 @@ export default function spec() {
     people: [X.who('me', p17, [[tL9 - 0.4, 'squint221', {}]]), X.who('medic', pM, [[T17, 'medic221', O17]])], fore: [layer(YC, 'bed'), patch(cx17, p17.r / 31, 8), pen(pM, 'medic221', O17, T17, () => E17)] });
   X.key(tL9, tGag, 'penlight', (t) => { const c = X.jointAt(pM, 'medic221', t - T17, O17, 'CF'), r = pM.rh || pM.r; return [c[0] - 0.4 * r, c[1] - 0.3 * r, c[0] + 0.4 * r, c[1] + 0.3 * r]; });
   // ---------- V18 THE GAG (hard cut, music stops): the reverse side, at the stand's counter piled with pumpkins: ACHOO right in her face (yard_b) ----------
-  const YB = 'yard_b', T18 = tGag - 0.1, O18 = { at: tSnz9 - T18 + 0.12 }, p18 = standOn(X, YB, 'cook', 'hero', 'sneezeStand221', O18, -1), gap18 = 2.6 * (p18.rh || p18.r), grd = pt(YB, 'griddle');
-  const pM2 = X.place(YB, [p18.hx - gap18, p18.hy + 0.15 * p18.r, ppm(YB, 'cookHead')], 'medic221', 'medic221', {}, 0.25, 1), E18 = [p18.hx - 0.35 * p18.r, p18.hy - 0.05 * p18.r];
+  const YB = 'yard_b', T18 = tGag - 0.1, O18 = { at: tSnz9 - T18 + 0.12 }, p18 = standOn(X, YB, 'cook', 'hero', 'sneezeStand221', O18, 1), gap18 = 2.4 * (p18.rh || p18.r), grd = pt(YB, 'griddle');
+  const pM2 = X.place(YB, [p18.hx + gap18, p18.hy + 0.15 * p18.r, ppm(YB, 'cookHead')], 'medic221', 'medic221', {}, 0.25, -1), E18 = [p18.hx + 0.35 * p18.r, p18.hy - 0.05 * p18.r];
   const O18m = { at: -1, eye: eyeIn(pM2, E18[0], E18[1]), hitAt: tSnz9 - T18 + 0.25 };
-  const zz18 = min(X.headZ(p18, 380), 1080 / (abs(pM2.hx - p18.hx) + 4.8 * (p18.rh || p18.r))), cx18 = (p18.hx + pM2.hx) / 2, cy18 = p18.hy + (960 - 820) / zz18;
+  const zz18 = X.headZ(p18, 400), cx18 = (p18.hx + pM2.hx) / 2, cy18 = p18.hy + (960 - 820) / zz18;
   const counter = (g) => { const s = p18.r / 31; for (let i = 0; i < 4; i++) BX.pumpkin(g, cx18 + (i < 2 ? -1 : 1) * (300 + 60 * (i % 2)) * s, grd[1] - 30 * s - 10 * s * (i % 2), (8 + 2 * (i % 2)) * s, i, 0.15 * (i % 3 - 1)); };
   const drops = (g, tl, v, t) => { const k = ss((t - tSnz9 - 0.3) / 0.2); if (k <= 0) return; const H = X.jointAt(pM2, 'medic221', t - T18, O18m, 'Hd'), r = pM2.rh || pM2.r;
     for (let i = 0; i < 9; i++) { const a = i * 0.8 + 0.3, d = 1.05 * r; g.fillStyle = 'rgba(225,245,255,0.9)'; g.beginPath(); g.arc(H[0] + cos(a) * d * 0.95, H[1] + sin(a) * d * 0.9 + 0.1 * r * k * (i % 3), 0.07 * r * k, 0, 7); g.fill(); } };
   X.shot(YB, tGag, END, { label: '18 gag: he sneezes right in her face (reverse side, at the counter)', cam: X.KC(tGag, [[tGag, cx18, cy18, zz18 * 0.97], [END, cx18, cy18, zz18 * 1.01]]),
     people: [X.who('me', p18, [[T18, 'sneezeStand221', O18]], { clipBelow: grd[1] }), X.who('medic', pM2, [[T18, 'medic221', O18m]], { clipBelow: grd[1] })], fore: [layer(YB, 'grill'), counter, pen(pM2, 'medic221', O18m, T18, () => E18)] });
-  X.tops(tGag, END, [mist(p18, 'sneezeStand221', O18, T18, tSnz9 + 0.12, -1, 3), drops]);
+  X.tops(tGag, END, [mist(p18, 'sneezeStand221', O18, T18, tSnz9 + 0.12, 1, 3), drops]);
   // ---------- plates ----------
   regPlate(CD, (g, tl, v, so, t) => { (SE[CD] || []).forEach((f) => f()); if (so.fast) for (let i = 0; i < 9; i++) { const y = 400 + 140 * i, x = ((t * 2600 + 377 * i) % 2400) - 400; g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 10; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 420, y); g.stroke(); } });
   regPlate(CN, () => (SE[CN] || []).forEach((f) => f()));
