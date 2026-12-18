@@ -88,6 +88,8 @@ def check(j, V):
     for A, B in zip(V, V[1:]):
         if 'board' in (A['set'], B['set']):
             continue
+        if B['set'].endswith('~'):        # the second half of one continuous move: no cut, nothing to compare
+            continue
         if fam(A['set']) != fam(B['set']):
             continue
         fa, fb = _fr(j, settle_t(A, True)), _fr(j, settle_t(B, False))
