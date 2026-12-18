@@ -106,7 +106,7 @@ export function thumbBoard(g, u, o = {}) { const mode = o.mode || 'rip', sk = o.
   if (mode === 'rip') {   // the hangnail: a sliver peeling up from the side fold; the other hand's fingertips pinch it and pull it away (it stays in the pinch)
     const pull = rip, tx = SIDE[0] + 30 + 220 * pull, ty = SIDE[1] - 90 - 200 * pull;
     g.fillStyle = shade(sk, 0.05); g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(SIDE[0] - 8, SIDE[1] + 70 - 60 * pull); g.quadraticCurveTo(SIDE[0] + 40, SIDE[1] - 40, tx, ty); g.lineTo(tx + 14, ty + 10); g.quadraticCurveTo(SIDE[0] + 52, SIDE[1] - 10, SIDE[0] + 10, SIDE[1] + 80 - 60 * pull); g.closePath(); g.fill(); g.stroke();
-    finger(g, tx + 12, ty - 52, -0.55, 104, shade(sk, -0.03), true); finger(g, tx + 14, ty + 50, -0.2, 112, shade(sk, -0.06), true);   // the other hand: index + thumb tips pinch the strip (from off-frame)
+    finger(g, tx + 12, ty - 52, -0.55, 104, sk, true); finger(g, tx + 14, ty + 50, -0.2, 112, sk, true);   // the other hand: index + thumb tips pinch the strip (from off-frame)
     if (u > A && u < A + 0.35) { g.save(); g.globalAlpha = 1 - (u - A) / 0.35; g.strokeStyle = '#FFFFFF'; g.lineWidth = 8; for (let i = 0; i < 5; i++) { const a = -1.2 + i * 0.4; g.beginPath(); g.moveTo(SIDE[0] + 60 + cos(a) * 60, SIDE[1] - 60 + sin(a) * 60); g.lineTo(SIDE[0] + 60 + cos(a) * 120, SIDE[1] - 60 + sin(a) * 120); g.stroke(); } g.restore(); }
   }
   if (mode === 'germs') {   // germs from the spit slide down the thumb and crawl into the cut (they shrink into it on arrival)

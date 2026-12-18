@@ -25,7 +25,7 @@ const mouthR = (P, yaw) => { const H = headOf(P), a = P.lean + P.head, mx = 0.86
 const yawOf = (o, t) => max(-1, min(1, o.yawAt ? o.yawAt(t) : o.yaw ?? 0.15));
 // bite260 {seated, dangle, yaw|yawAt, back: 'phone'|'desk'|'lap', hard}: biting his thumbnail: the fist's top at his lower lip, thumb up; the nibble is in the head + jaw
 ACTIONS.bite260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: o.seated, dangle: o.dangle }), n = sin(t * (o.hard ? 21 : 16)), n2 = sin(t * 7.3);
-  P.head += 0.34 + 0.02 * n + 0.012 * n2; P.lean += 0.07 + 0.01 * n2;
+  P.head += 0.34 + 0.18 * max(0, 0.4 - yawOf(o, t)) + 0.02 * n + 0.012 * n2; P.lean += 0.07 + 0.01 * n2;
   const M = mouthR(P, yawOf(o, t)), S = shoulderOf(P); reach(P, 'F', [M[0] + 6, M[1] + 3], -2.4); P.hF = 'fist'; P._m = M;
   if (o.back === 'desk') { reach(P, 'B', [S[0] + 30, S[1] + 54], 0.3); P.hB = 'palm'; } else if (o.back === 'phone') { reach(P, 'B', [S[0] + 32, S[1] + 44], 0.5); P.hB = 'fist'; } else { reach(P, 'B', [S[0] + 26, S[1] + 60], 0.6); P.hB = 'open'; }
   P.ex = o.ex || 'scared'; P.mouth = 0.2 + 0.07 * max(0, n); P.mouthO = 0; return P; };
@@ -54,7 +54,7 @@ ACTIONS.mom260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }),
   P.ex = 'happy'; P.mouth = 0.04; return P; };
 // show260: standing, he holds up his freshly polished hand (spread, back of the hand out) at shoulder height, an embarrassed grin
 ACTIONS.show260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss(t / 0.3);
-  P.head += 0.04 * sin(t * 3); reach(P, 'F', [S[0] + 36, S[1] + lerp(40, -12, k)], -1.45); P.hF = 'spread'; reach(P, 'B', [S[0] + 24, S[1] + 62], 0.4); P.hB = 'open';
+  P.head += 0.04 * sin(t * 3); reach(P, 'F', [S[0] + 38, S[1] + lerp(44, 14, k)], -1.3); P.hF = 'spread'; reach(P, 'B', [S[0] + 24, S[1] + 62], 0.4); P.hB = 'open';
   P.ex = 'grin'; P.mouth = 0.2; return P; };
 // point260 {tgt, talk, laugh}: a teammate points at the target (rig units) with an arm from the shoulder, laughing / asking
 ACTIONS.point260 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), d = [o.tgt[0] - S[0], o.tgt[1] - S[1]], L = hypot(d[0], d[1]) || 1, k = ss((t - (o.at ?? 0.15)) / 0.3), lf = 0.5 + 0.5 * sin(t * 13 + (o.ph || 0));
@@ -69,7 +69,7 @@ export default function spec() {
   const propped = (ang, who, act, o, f = 1, dy = 1.05) => { const p0 = X.place(ang, 'head', who, act, o, 0.25, f), hd = pt(ang, 'head'); return X.place(ang, [hd[0] - 0.4 * p0.r * f, hd[1] - dy * p0.r, ppm(ang, 'head')], who, act, o, 0.25, f); };
   const toRig = (p, s) => [(s[0] - p.x) / (p.sc * p.f), (s[1] - p.y) / p.sc];
   const jW = (p, act, o, t0, n = 'CF') => (t) => X.jointAt(p, act, t - t0, o, n);
-  const sore = (p, act, o, t0, k = 1) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B.soreThumb(g, h[0], h[1] - 0.08 * p.r, p.r, t, k); };
+  const sore = (p, act, o, t0, k = 1) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B.soreThumb(g, h[0], h[1] - 0.08 * p.r, p.r, t, typeof k === 'function' ? k(t) : k); };
   const phoneAt = (p, act, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CB'); phone(g, h[0], h[1] + 0.05 * p.r, p.r / 44, -0.15 * p.f, t); };
   const cyIn = (cy, z) => min(cy, 2880 - 960 / z - 12);
   const tips = (p, act, o, t0, t1, ta = t0) => X.tops(ta, t1, [(g, tl, v, t) => { const P = ACTIONS[act](t - t0, o); if (!P._m) return; const c = X.jointAt(p, act, t - t0, o, 'CF'); B.biteTips(g, c, [p.x + P._m[0] * p.sc * p.f, p.y + P._m[1] * p.sc], p.r); }]);
@@ -111,7 +111,7 @@ export default function spec() {
   const CB = 'class_b', o7 = { at: 0.1, yaw: 0.4, rebite: w(4, 'Germs') - c6 - 0.2 }, p7 = X.place(CB, [pt(CB, 'head')[0], 2240 - 0.4 * ppm(CB, 'head'), ppm(CB, 'head')], 'hero', 'flinch260', o7, 0.25, -1), z7 = X.headZ(p7, 400); sit(CB, { p: p7, act: 'flinch260', o: o7 });
   X.whip(c6, { dx: 150 });
   X.shot(CB, c6, c8, { label: '7 ow: next to his thumbnail, then germs from his mouth (back to chewing)', cam: X.KC(c6, [[c6, p7.hx - 0.2 * p7.r, p7.hy + 1.2 * p7.r, z7 * 0.96], [c7, p7.hx - 0.2 * p7.r, p7.hy + 1.15 * p7.r, z7 * 1.0], [c8, p7.hx - 0.1 * p7.r, p7.hy + 1.05 * p7.r, z7 * 1.16]]),
-    people: [{ ...X.who('me', p7, [[c6, 'flinch260', o7]], { clipBelow: 2250 }), yaw: 0.4 }], fore: [sore(p7, 'flinch260', o7, c6, 0.55)] });
+    people: [{ ...X.who('me', p7, [[c6, 'flinch260', o7]], { clipBelow: 2250 }), yaw: 0.4 }], fore: [sore(p7, 'flinch260', o7, c6, (t) => 0.55 * ss((t - c6 - 0.1) / 0.2) * (1 - ss((t - c6 - o7.rebite + 0.15) / 0.2)))] });
   tips(p7, 'flinch260', o7, c6, c8);
   // ---------- V9 [board] "get into the tiny cut." (germs in the spit crawl into the cut on 'into') ----------
   X.whip(c8, { zoom: 0.16 });
@@ -159,7 +159,7 @@ export default function spec() {
   const stand = (x, m, who, act, o, f) => { const p = X.place(FD, [x, HZ - 0.078 * m, m], who, act, o, 0.25, f), a = X.jointAt(p, act, 0, o, 'AB'), dy = HZ + 0.75 * m - a[1] - 0.12 * p.r; p.y += dy; p.hy += dy; return p; };
   const oS = {}, pS = standOn(X, FD, 'field', 'heroF', 'show260', oS, 1), hS = X.jointAt(pS, 'show260', 1.0, oS, 'CF'), F0 = pt(FD, 'fieldHead')[0];
   const mk = (x, m, who, f, extra) => { const p0 = X.place(FD, [x, HZ - 0.078 * m, m], who, 'calmWatch', {}, 0.25, f), o = { tgt: toRig(p0, hS), ...extra }, p = stand(x, m, who, 'point260', o, f); o.tgt = toRig(p, hS); return { p, o }; };
-  const T1m = mk(F0 - 330, 1250, 'tm1', 1, { talk: 1, at: 0.25 }), T2m = mk(F0 + 330, 1250, 'tm2', -1, { laugh: 1, at: 0.15, ph: 1 }), T3m = mk(F0 + 600, 1050, 'tm3', -1, { laugh: 1, at: 0.45, ph: 2 });
+  const T1m = mk(F0 - 330, 1250, 'tm1', 1, { talk: 1, at: 0.25 }), T2m = mk(F0 + 360, 1250, 'tm2', -1, { laugh: 1, at: 0.15, ph: 1 }), T3m = mk(F0 + 610, 1000, 'tm3', -1, { laugh: 1, at: 0.45, ph: 2 });
   const gL = T1m.p.hx - 1.4 * T1m.p.r, gR = T3m.p.hx + 1.4 * T3m.p.r, gz1 = 1080 / (gR - gL), gz0 = gz1 / 1.13, gcx = (gL + gR) / 2, cxIn = (cx, z) => max(540 / z + 4, min(cx, 1620 - 540 / z - 4)), gcy0 = cyIn(HZ + 0.75 * 1436 + 140 - 960 / gz0, gz0), gcy1 = cyIn(pS.hy + 2.2 * pS.r, gz1);
   X.shot(FD, tGag, END, { label: '18 gag: his whole team asks where he got his manicure', cam: X.KC(tGag, [[tGag, cxIn(gcx, gz0), gcy0, gz0], [tGag + 1.4, cxIn(gcx, (gz0 + gz1) / 2), (gcy0 + gcy1) / 2, (gz0 + gz1) / 2], [END, cxIn(gcx, gz1), gcy1, gz1]]),
     people: [X.who('tm1', T1m.p, [[tGag, 'point260', T1m.o]]), X.who('tm3', T3m.p, [[tGag, 'point260', T3m.o]]), X.who('tm2', T2m.p, [[tGag, 'point260', T2m.o]]), { ...X.who('me', pS, [[tGag - 1.0, 'show260', oS]]), yaw: 0.2 }],
