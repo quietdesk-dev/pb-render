@@ -32,8 +32,8 @@ ACTIONS.walk266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), W = ACTIO
   P.head = 0.03 * sin(t * 6); P.ex = 'happy'; P.mouth = 0.25; return P; };
 // grab266 {at, rest}: standing behind the diner table, her hand on the cup (on the table) lifts it to her chest on o.at; a happy smile
 ACTIONS.grab266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.2)) / 0.35);
-  reach(P, 'F', [S[0] + lerp(34, 30, k), lerp(o.rest ?? S[1] + 70, S[1] + 36, k)], 0.6); P.hF = 'fist'; lowB(P);
-  P.head = 0.1 * (1 - k) + 0.03 * sin(t * 3); P.lean += 0.05 * (1 - k); P.ex = 'happy'; P.mouth = 0.3; return P; };
+  reach(P, 'F', [S[0] + lerp(16, 30, k), S[1] + lerp(56, 30, k)], lerp(0.2, 0.6, k)); P.hF = 'fist'; lowB(P);
+  P.head = 0.06 * (1 - k) + 0.03 * sin(t * 3); P.ex = 'happy'; P.mouth = 0.3; return P; };
 // hold266: seated, the cup held at her chest, chatting happily
 ACTIONS.hold266 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); reach(P, 'F', [S[0] + 30, S[1] + 38], 0.6); P.hF = 'fist'; lowB(P);
   P.head = 0.04 * sin(t * 2.5); P.ex = 'happy'; P.mouth = 0.2 + 0.15 * max(0, sin(t * 7)); return P; };
@@ -99,7 +99,7 @@ export default function spec() {
   // ---------- V4 she grabs a hot coffee from the diner: standing behind the table, the cup comes up on 'grabs' (diner2_a, day covers) ----------
   const DN = 'diner2_a', tbD = pt(DN, 'tableTop')[1], hD = pt(DN, 'head'), lift = 0.8 * (pt(DN, 'chest')[1] - hD[1]);
   const p4 = X.place(DN, [hD[0] - 40, hD[1] - lift, ppm(DN, 'head')], 'hero', 'grab266', {}, 0.25, 1), z4 = min(X.headZ(p4, 420), 1920 * 0.6 / (tbD - p4.hy + 0.2 * p4.r)), sc4 = cK(p4), cy4 = p4.hy - 1.3 * p4.r + 0.5 * 1920 / z4;
-  const G4 = { at: w(2, 'grabs') - t4 - 0.1, rest: (tbD - 20 - 6 * sc4 - p4.y) / p4.sc };
+  const G4 = { at: w(2, 'grabs') - t4 - 0.05 };
   const steam4 = (g, tl, v, t) => { const c = J(p4, 'grab266', G4, t4, t, 'CF'), a = 1 - ss((t - t4 - G4.at) / 0.3); if (a > 0.02) B.steam266(g, c[0] + 0.1 * p4.r, c[1] - 9 * sc4, 0.3 * p4.r, t, a); };
   X.whip(t4, { dx: -150 });
   X.shot(DN, t4, tL3, { label: '4 she grabs a hot coffee (diner)', cam: X.KC(t4, [[t4, p4.hx + 0.2 * p4.r, cy4, z4 * 0.97], [tL3, p4.hx + 0.2 * p4.r, cy4 - 0.05 * p4.r, z4 * 1.02]]),
@@ -176,13 +176,13 @@ export default function spec() {
     people: [X.who('mom', pD, [[tGag - 1, 'tense266', qD17.o]])], fore: [layer(CDd, 'dash')] });
   // ---------- V18 a guy jogging passes them: she slumps in the rider profile, a jogger runs past her window, ahead of the car (car_ps) ----------
   const q18 = sit(CQ, carRider(X, CQ, 'hero', -1, 'slump266', {})), p18 = q18.p, z18 = X.headZ(p18, 360), sill = 1285;
-  const pJ = X.place(CQ, [850, 960, 900], 'jog', 'run', { rate: 1 }, 0.25, -1), spJ = abs((ACTIONS.run(1, { rate: 1 }).dx || 1) * pJ.sc), rJ = 230 / max(0.5, END - tJog) / spJ;
+  const pJ = X.place(CQ, [800, 960, 900], 'jog', 'run', { rate: 1 }, 0.25, -1), spJ = abs((ACTIONS.run(1, { rate: 1 }).dx || 1) * pJ.sc), rJ = 230 / max(0.5, END - tJog) / spJ;
   X.shot(CQ, tJog, END, { label: '18 gag: a guy jogging passes them', cam: X.KC(tJog, [[tJog, p18.hx + 0.9 * p18.r * p18.f, p18.hy + 0.9 * p18.r, z18], [END, p18.hx + 0.9 * p18.r * p18.f, p18.hy + 0.9 * p18.r, z18 * 1.03]]),
     people: [X.who('jog', pJ, [[tJog, 'run', { rate: rJ }]], { clipBelow: sill }), X.who('me', p18, [[tJog, 'slump266', q18.o]])], fore: [layer(CQ, 'console')] });
   X.tops(tJog, END, [patch(p18, 'slump266', q18.o, tJog)]);
   // ---------- plates: seats + the diner daytime covers ----------
   regPlate(DN, (g, tl, v, so, t) => { B.cafeCover(g, pt(DN, 'banner'), t); B.dayWindow(g, 1135, 615, 1620, 1225, t); (SE[DN] || []).forEach((f) => f()); });
-  regPlate(DB, (g, tl, v, so, t) => { B.cafeCover(g, pt(DB, 'banner'), t); (SE[DB] || []).forEach((f) => f()); });
+  regPlate(DB, (g, tl, v, so, t) => { B.cafeCover(g, [pt(DB, 'banner')[0], pt(DB, 'banner')[1] + 150], t); (SE[DB] || []).forEach((f) => f()); });
   for (const a of ANG) if (a !== DN && a !== DB) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (X.done keeps <= 1 whoosh per 3 cuts, nothing on "Here's", nothing stacked; the music bed stops at the gag) ----------
   X.caps({ em: ['coffee', 'skin.', 'school,', 'grabs', 'hot', 'mom', 'bump,', 'pours', 'arm.', 'burn', 'layer', 'seconds.', 'pulls', 'numb,', 'bad', 'ER,', 'deep', 'leg', 'patch', 'slowly,', 'jogging', 'passes'], yAt: () => 1480 });
