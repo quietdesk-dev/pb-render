@@ -54,7 +54,7 @@ def main():
         sys.exit(2)
     scenes = D.get('scenes') or []
     beats = {b.get('n'): b for b in D.get('beats') or []}
-    dur = len(F) / fps
+    dur = max(len(F) / fps, (F[-1].get('t', 0) + 1 / fps) if F else 0)   # U1: a stepped dry has fewer frames than the Short (dur was halved)
     cuts_t = []   # in-scene cutaway spans (boards inside a people shot)
     for si, s in enumerate(scenes):
         if s.get('set') == 'board':
