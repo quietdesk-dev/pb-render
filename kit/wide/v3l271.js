@@ -7,13 +7,13 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carDriver
 import { REAL_CAST } from '../lib/real.js';
 import { reach, shoulderOf, headOf, mouthOf } from './people.js';
 import * as B from '../lib/boards271.js';
-const ANG = ['field_a', 'er2_a', 'er2_w', 'er2_b', 'car_d', 'car_ps', 'car_p', 'car_s', 'car_w', 'clinic_b', 'clinic_a', 'kitchen2_d', 'kitchen2_i'];
+const ANG = ['field_a', 'er2_a', 'er2_w', 'er2_b', 'er2_c', 'car_d', 'car_ps', 'car_p', 'car_s', 'car_w', 'clinic_b', 'clinic_a', 'kitchen2_d', 'kitchen2_i'];
 const X = await S0('s271-chugged-ice-cold-drink', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const SK = REAL_CAST.guyA.skin, HC = REAL_CAST.guyA.hairCol, TOP = '#E8283A';
 CAST.hero = { ...REAL_CAST.guyA, kind: 'tee', top: TOP, pants: '#2A2E5A' };   // never change skin for a gag
-CAST.mom = { ...REAL_CAST.girlA, skin: SK, hairCol: HC, kind: 'jacket', top: '#5A3AA8', inner: '#F4F2EC', pants: '#2A2E3A' };
-CAST.sis = { ...REAL_CAST.girlE, skin: SK, hairCol: HC, top: '#2EC4B6', pants: '#3A3F58' };
+CAST.mom = { ...REAL_CAST.girlA, hair: 'bun', skin: SK, hairCol: HC, kind: 'jacket', top: '#5A3AA8', inner: '#F4F2EC', pants: '#2A2E3A' };
+CAST.sis = { ...REAL_CAST.girlE, hair: 'long', skin: SK, hairCol: HC, top: '#2EC4B6', pants: '#3A3F58' };
 CAST.doc = { ...REAL_CAST.docA };
 // ---- helpers (rig units) ----
 const lowB = (P, dx = 14) => { const S = shoulderOf(P); reach(P, 'B', [S[0] + dx, S[1] + 56], 0.2); };
@@ -50,6 +50,8 @@ ACTIONS.pat271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, da
 // patBed271: propped up in the ER bed, both hands low on the blanket, still, worried breaths (the doctor listens)
 ACTIONS.patBed271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1, bed: 1 }), S = shoulderOf(P); reach(P, 'F', [S[0] + 24, S[1] + 54], 0.3); reach(P, 'B', [S[0] + 18, S[1] + 56], 0.3);
   P.head = 0.04 + 0.02 * sin(t * 2); P.lean += 0.02 * sin(t * 2.4); P.ex = 'worried'; P.mouth = 0.05; return P; };
+// lie271: lying in the ER bed (bedHead: bed.js draws the shoulders, arms and body), worried, still, small breaths
+ACTIONS.lie271 = (t, o = {}) => { const P = ACTIONS.bedHead(t, o); P.mouth = 0.08 + 0.06 * sin(t * 3); P.head += 0.05 * sin(t * 2.2); return P; };
 // scope271 {tgt}: the doctor stands straight beside the table; the front hand holds the stethoscope on the patient's chest (o.tgt rig target), small moves
 ACTIONS.scope271 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), T = o.tgt || [S[0] + 50, S[1] + 30], d = 3 * sin(t * 3);
   reach(P, 'F', [T[0] + d, T[1]], 0.5); P.hF = 'grip'; lowB(P); P.ex = 'focus'; P.head = 0.08; P.mouth = 0.05; return P; };
@@ -140,16 +142,16 @@ export default function spec() {
   X.shot(CW, c10, c11, { label: '11 him to the ER (wide, both)', cam: X.KC(c10, [[c10, 810, pR.hy - 50 / zR, zR], [c11, 810, pR.hy - 60 / zR, zR * 1.04]]),
     people: [X.who('mom', qW.p, [[c10 - 1, qW.act, qW.o]]), X.who('me', pR, [[c10, 'sure271', o11]])], fore: [layer(CW, 'dash')] });
   X.shake(c10 + 0.2, 8, 0.5);
-  // ---------- V12 "Doctors check his heart," (er2_w, the s225 staging): propped up in the bed, the doctor stands straight beside it (behind the bed: no legs), the stethoscope on his chest ----------
-  const o12 = { seated: 1, bed: 1 }, p12 = propped(EW, 'hero', 'patBed271', o12, 1, 1.7); sit(EW, { p: p12, act: 'patBed271', o: o12 });
-  const S12 = X.jointAt(p12, 'patBed271', 0, o12, 'S'), pDs = X.place(EW, [-0.5, 1.62, -1.72], 'doc', 'scope271', {}, 0.25, 1), chestP = [S12[0] + 0.35 * p12.r, S12[1] + 0.6 * p12.r], SC = { tgt: toRig(pDs, chestP) };
-  const z12 = min(X.headZ(p12, 330), 1080 / (abs(p12.hx - pDs.hx) + 3.2 * p12.r)), cx12 = (p12.hx + pDs.hx) / 2, cy12 = (p12.hy + pDs.hy) / 2 + 0.9 * p12.r;
-  const scope = (g, tl, v, t) => { const h = X.jointAt(pDs, 'scope271', t - c11, SC, 'CF'), Sd = X.jointAt(pDs, 'scope271', t - c11, SC, 'S'), Hd = X.jointAt(pDs, 'scope271', t - c11, SC, 'Hd'), r = pDs.r, N = [lerp(Sd[0], Hd[0], 0.45), lerp(Sd[1], Hd[1], 0.45)];
-    g.save(); g.lineCap = 'round'; for (const [c, lw] of [[INK, 0.1], ['#3A6AD8', 0.06]]) { g.strokeStyle = c; g.lineWidth = lw * r; g.beginPath(); g.moveTo(N[0], N[1]); g.quadraticCurveTo(lerp(N[0], h[0], 0.5), max(N[1], h[1]) + 0.5 * r, h[0], h[1]); g.stroke(); }
-    g.fillStyle = '#C9CED6'; g.strokeStyle = INK; g.lineWidth = 0.03 * r; g.beginPath(); g.arc(h[0] + 0.1 * r, h[1], 0.13 * r, 0, 7); g.fill(); g.stroke(); g.restore(); };
+  // ---------- V12 "Doctors check his heart," (er2_c, lying in the ER bed: bed.js body, shoulders + arms): heart-monitor wires from his chest, the monitor beeps ----------
+  const E12 = 'er2_c', o12 = { exAt: [[0, 'worried']] }, p12 = X.place(E12, 'head', 'hero', 'lie271', o12, 0.25, 1), z12 = X.headZ(p12, 400), MN = pt(E12, 'monitor');
+  const wires = (g, tl, v, t) => { const S = X.jointAt(p12, 'lie271', t - c11 + 1, o12, 'S'), r = p12.r, cols = ['#E8283A', '#F2C230', '#2FBF5A'];
+    for (let i = 0; i < 3; i++) { const A = [S[0] + (0.25 + 0.3 * i) * r, S[1] + 0.15 * r]; g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.075 * r; g.beginPath(); g.moveTo(A[0], A[1]);
+      g.bezierCurveTo(A[0] + 0.6 * r, A[1] - 1.6 * r, MN[0] - 0.8 * r, MN[1] + 1.2 * r, MN[0] - 0.3 * r + 0.15 * i * r, MN[1] + 0.6 * r); g.stroke(); g.strokeStyle = cols[i]; g.lineWidth = 0.045 * r; g.stroke();
+      g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(A[0], A[1], 0.09 * r, 0, 7); g.fill(); g.lineWidth = 0.02 * r; g.strokeStyle = INK; g.stroke(); g.restore(); }
+    glow(g, MN[0], MN[1], 2.2 * r, 'rgba(60,255,140,1)', 0.25 + 0.25 * (((t * 1.3) % 1) < 0.2 ? 1 : 0)); };
   X.whip(c11, { dx: -150 });
-  X.shot(EW, c11, c12, { label: '12 doctors check his heart (stethoscope)', cam: X.KC(c11, [[c11, cx12, cy12, z12 * 0.97], [c12, cx12, cy12 - 6, z12 * 1.04]]),
-    people: [X.who('doc', pDs, [[c11 - 0.1, 'scope271', SC]], { clipBelow: pt(EW, 'blanket')[1] }), { ...X.who('me', p12, [[c11, 'patBed271', o12]]), yaw: 0.4 }], fore: [layer(EW, 'mid'), scope] });
+  X.shot(E12, c11, c12, { label: '12 doctors check his heart (monitor wires)', cam: X.KC(c11, [[c11, p12.hx + 0.5 * p12.r, p12.hy + 0.5 * p12.r, z12 * 0.97], [c12, p12.hx + 0.5 * p12.r, p12.hy + 0.45 * p12.r, z12 * 1.04]]),
+    people: [{ ...X.who('me', p12, [[c11 - 1, 'lie271', o12]], { clipBelow: p12.hy + 0.95 * p12.r }), front: true }], fore: [layer(E12, 'blanket'), layer(E12, 'rails'), wires] });
   // ---------- V13 "and it's perfect." (er2_b monitor INSERT, nobody): a steady green trace + a big green check ----------
   const EB = 'er2_b', MQ = [[700.2, 1178.4], [1019.1, 1186.5], [1017.1, 1498.5], [701.1, 1464.5]], mC = [860, 1332], z13 = 1.75;
   X.whip(c12, { dx: 150 });
@@ -168,7 +170,7 @@ export default function spec() {
   // ---------- V16 "can feel just like a heart attack." (clinic_a, patient medium): a huge breath out, palm on his chest, a sheepish grin ----------
   const CA = 'clinic_a', q16 = seated(CA, 'patHip', 'hero', 'relief271', { dangle: 1 }, 1), p16 = q16.p, z16 = X.headZ(p16, 380);
   X.whip(c15, { dx: 150 });
-  X.shot(CA, c15, tGag, { label: '16 it can feel just like a heart attack (relief)', cam: X.KC(c15, [[c15, p16.hx - 0.5 * p16.r, p16.hy + 1.7 * p16.r, z16 * 0.97], [tGag, p16.hx - 0.5 * p16.r, p16.hy + 1.65 * p16.r, z16 * 1.05]]),
+  X.shot(CA, c15, tGag, { label: '16 it can feel just like a heart attack (relief)', cam: X.KC(c15, [[c15, p16.hx - 0.1 * p16.r, p16.hy + 1.7 * p16.r, z16 * 0.97], [tGag, p16.hx - 0.1 * p16.r, p16.hy + 1.65 * p16.r, z16 * 1.05]]),
     people: [{ ...X.who('me', p16, [[c15, 'relief271', q16.o]]), yaw: 0.4 }] });
   // ---------- V17 THE GAG, HARD CUT (music stops, low hit) "Now he microwaves every" (kitchen2_d INSERT, nobody): the slushie cup spins in the glowing microwave ----------
   const KD = 'kitchen2_d', quadOf = (ang, c, wd, ht) => [[c[0] - wd / 2, c[1] + ht / 2, c[2]], [c[0] + wd / 2, c[1] + ht / 2, c[2]], [c[0] + wd / 2, c[1] - ht / 2, c[2]], [c[0] - wd / 2, c[1] - ht / 2, c[2]]].map((q) => X.proj(ang, q));
