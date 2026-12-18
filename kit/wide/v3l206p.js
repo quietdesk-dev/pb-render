@@ -4,6 +4,9 @@
 // Boards in kit/lib/boards206.js (balloon fill/pop, 2 a.m. clock, the water-tower gag). Every cut hangs on a word time from the cloud take (timeline.json, exact words).
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
+import { reach, shoulderOf } from './people.js';
+// U1: both hands on the belly (the choke base put the near hand over his eyes once the body tips: FACE ZONE)
+const bellyHands = (P) => { const S = shoulderOf(P), l = P.lean, B = [P.rx + 0.4 * (S[0] - P.rx) + 16 * Math.cos(l), P.ry + 0.4 * (S[1] - P.ry) + 16 * Math.sin(l)]; reach(P, 'F', B, 0); reach(P, 'B', [B[0] - 6, B[1] + 6], 0); return P; };
 import * as B6 from '../lib/boards206p.js';
 const ANG = ['yard_b_dusk', 'er_alt_a', 'living_b_party', 'kitchen2_i_night', 'living_a', 'living_w', 'living_orb', 'bed_teen_b', 'er_alt_b', 'hall_b'];
 const X = await S0('s206p-held-in-pee', ANG);
@@ -15,8 +18,8 @@ CAST.q1 = { ...REAL_CAST.girlB }; CAST.q2 = { ...REAL_CAST.guyE }; CAST.q3 = { .
 CAST.surg = { ...REAL_CAST.docA, kind: 'scrubs', top: '#4A8AD8', pants: '#3A6AB8' };
 // acts: the pee-line squirm (cup in hand), the roll off the couch, the slam onto the table, the doctor rushing in
 ACTIONS.wait206 = (t, o = {}) => { const P = o.cup ? ACTIONS.hold(t, { prop: 'cup' }) : ACTIONS.calmWatch(t, {}); P.ry -= 3 * abs(sin(t * 6.5)); P.rx += 1.2 * sin(t * 6.5); P.lean += 0.04 * sin(t * 3.2); P.ex = o.ex || 'pain'; return P; };
-ACTIONS.roll206 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.6); P.lean += 1.2 * k; P.rx += 14 * k; P.head += 0.3 * k; P.ex = k > 0.25 ? 'shocked' : 'tired'; P.mouth = 0.6 * k; return P; };
-ACTIONS.slam206 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.22); P.lean += 0.88 * k; P.rx += 10 * k; P.head += 0.4 * k; P.ex = k > 0.5 ? 'pain' : 'tired'; P.mouth = 0.5 * k; return P; };
+ACTIONS.roll206 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.6); P.lean += 1.2 * k; P.rx += 14 * k; P.head += 0.3 * k; P.ex = k > 0.25 ? 'shocked' : 'tired'; P.mouth = 0.6 * k; return bellyHands(P); };
+ACTIONS.slam206 = (t, o = {}) => { const P = ACTIONS.fadeOut(t, { ...o, at: -2 }), k = ss((t - (o.at ?? 0)) / 0.22); P.lean += 0.88 * k; P.rx += 10 * k; P.head += 0.4 * k; P.ex = k > 0.5 ? 'pain' : 'tired'; P.mouth = 0.5 * k; return bellyHands(P); };
 ACTIONS.thud206 = (t, o = {}) => { const P = ACTIONS.bedHead(t, { exAt: [[0, o.ex || 'shocked'], [0.35, 'pain']] }), k = ss((t - (o.at ?? 0)) / 0.16); P.ry -= 30 * (1 - k); P.head += 0.35; return P; };
 ACTIONS.rush206 = (t, o = {}) => { const T0 = o.arrive ?? 0.35; if (t < T0) { const P = ACTIONS.run(t, {}); P.dx = (t - T0) * 200; P.ex = 'scared'; return P; } const P = ACTIONS.point(t - T0, {}); P.ex = 'scared'; P.mouth = 0.5; return P; };
 export default function spec() {
@@ -36,7 +39,7 @@ export default function spec() {
   const cyIn = (cy, z) => min(cy, 2880 - 960 / z - 220);   // keep the view inside the plate bottom (KC does not clamp y here: black bar in st3/st4)
   const q1p = Q[0].p, cx1 = (pH.hx - 1.1 * pH.r + q1p.hx + 1.1 * q1p.r) / 2, z1 = min(zH * 1.04, 1080 / (q1p.hx + 1.3 * q1p.r - pH.hx + 1.4 * pH.r));
   const cupAt = (p, act, o, t0) => (g, tl, v, t) => { const h = X.jointAt(p, act, t - t0, o, 'CF'); B6.redCup(g, h[0], h[1] - 0.25 * p.r, p.r / 95, 0.05 * sin(t * 3)); };
-  const sign = (g, tl, v, t) => B6.bathSign(g, doorP[0] + 60, doorP[1] - 600, 1.0, t);
+  const sign = (g, tl, v, t) => B6.bathSign(g, doorP[0] - 70, doorP[1] - 600, 1.0, t);
   X.shot(YB, 0, tAlmost, { label: '1 he is in the bathroom line, holding it', cam: X.KC(0, [[0, cx1, pH.hy + 1.0 * pH.r, z1], [tAlmost, cx1 - 0.2 * pH.r, pH.hy + 0.95 * pH.r, z1 * 1.06]]),
     people: lineFolk(0), fore: [sign, cupAt(pH, 'wait206', {}, -1), (g, tl, v, t) => B6.sweatDrops(g, pH.hx, pH.hy, pH.rh, t, 3)] });
   // ---------- V2 almost died: flash-forward to the ER bed, the monitor alarm flashing ----------
@@ -103,7 +106,7 @@ export default function spec() {
   X.shot(EA, tL8, tDoc, { label: '15 in the ER', so: { alarm: 1 }, cam: X.KC(tL8, [[tL8, pE.hx - 0.6 * pE.r, pE.hy + 1.2 * pE.r, zE * 0.94], [tDoc, pE.hx - 0.6 * pE.r, pE.hy + 1.1 * pE.r, zE * 1.02]]),
     people: [erMe(tL8 - 2)], fore: [layer(EA, 'blanket'), layer(EA, 'rails'), (g, tl, v, t) => B6.sweatDrops(g, pE.hx, pE.hy, pE.rh, t, 3)] });
   // ---------- V16 doctors rush him: the surgeon runs in to the bed (er_alt_b) ----------
-  const DOC3 = [-0.42, 1.62, -1.86], EB = 'er_alt_b', RU = { arrive: 0.5 }, pDc = X.place(EB, DOC3, 'surg', 'rush206', RU, 0.25, 1), pP = X.place(EB, [0, 0.93, -2.27], 'peeHot', 'bedHead', { exAt: [[0, 'pain']] }, 0.25, -1), zDc = min(X.headZ(pP, 360), 1080 / (abs(pP.hx - pDc.hx) + 3.4 * pP.r));
+  const DOC3 = [-0.42, 1.62, -1.86], EB = 'er_alt_b', RU = { arrive: 0.3 }, pDc = X.place(EB, DOC3, 'surg', 'rush206', RU, 0.25, 1), pP = X.place(EB, [0, 0.93, -2.27], 'peeHot', 'bedHead', { exAt: [[0, 'pain']] }, 0.25, -1), zDc = min(X.headZ(pP, 360), 1080 / (abs(pP.hx - pDc.hx) + 3.4 * pP.r));
   const cxB = (pP.hx + pDc.hx) / 2, cyB = (pP.hy + pDc.hy) / 2 + 0.9 * pP.r, clipMid = pt(EB, 'blanket')[1];
   X.whip(tDoc, { dx: 150 });
   X.shot(EB, tDoc, tSurg, { label: '16 doctors rush him (the surgeon runs in)', so: { alarm: 1 }, cam: X.KC(tDoc, [[tDoc, cxB - 0.8 * pP.r, cyB, zDc * 0.93], [tSurg, cxB - 0.7 * pP.r, cyB, zDc * 1.0]]),
