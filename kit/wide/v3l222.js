@@ -1,7 +1,7 @@
 // kit/wide/v3l222.js (W1e 12-17): s222 "What If You Put Glue in Your Eye by Mistake". From spec-skeleton.js (U1) + the v3l206p / v3l215 / v3l216 patterns.
 // Shot list: Videos\Powerbound\shorts-v3\READY-1218\s222-SHOTLIST.md. Real look (girlB: auburn ponytail, fair skin, freckles) in a hot-pink tee; the SAME skin in every view.
 // The glued eye = real.js opt-in P.shutEye (one lid line + a clear glue bead; P.cream = the ointment): no redness, no swelling, no gore. Cartoon boards for the eye (kit/lib/boards222.js).
-// Hands never go over her eyes (FACE ZONE): the bottle in frame 0 is held by the FAR arm above her head (drawn behind the head); the doctor holds the tube at chest height.
+// Hands never go over her eyes (FACE ZONE): in frame 0 the FAR arm (drawn behind the head) holds the bottle above her head, its tip just over her eye; in the ER only a drawn gloved hand brings the tube in beside the eye.
 // Library sets + the two library orbits (class_orb, living_orb); no new plates.
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, carRider, carDriver, carSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
@@ -20,8 +20,9 @@ addProp('tube222', 4, 'h', { rot: 0, r: 3, use: [0, 2], band: 4, draw(g) { g.fil
 const EYE = (P, o) => { if (o.se != null && (o.shutAt == null || o._t >= o.shutAt) && (o.openAt == null || o._t < o.openAt)) P.shutEye = o.se; return P; };
 const tt = (fn) => (t, o = {}) => fn(t, { ...o, _t: t });
 // frame 0: head back, eyes up, the FAR (back) hand holds the bottle above her head (the back arm is drawn behind the head)
-ACTIONS.drops222 = tt((t, o) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); P.head -= 0.06; P.lookUp = 1; P.ex = 'calm'; P.mouth = 0.2;
-  const Hd = headOf(P); reach(P, 'B', [Hd[0] - 12, Hd[1] - 40 + 2 * sin(t * 5)], 0); reach(P, 'F', [S[0] + 22, S[1] + 58], 0); return P; });
+ACTIONS.drops222 = tt((t, o) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); P.head -= 0.22; P.lookUp = 1; P.ex = 'calm'; P.mouth = 0.2;
+  const Hd = headOf(P), ha = P.lean + P.head, lx = (cos(ha) * -8.7 + sin(ha) * 1.5) * 0.86 - 2.5 * sin(P.lean);   // the hand grips the bottle's base, straight above her eye
+  reach(P, 'B', [Hd[0] + lx, Hd[1] - 36 + 1.5 * sin(t * 5)], 0); reach(P, 'F', [S[0] + 22, S[1] + 58], 0); return P; });
 // panic: one eye glued shut, hands out in front at chest height, a small shake
 ACTIONS.panic222 = tt((t, o) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss((t - (o.at ?? 0)) / 0.25), w = sin(t * 14);
   P.ex = k > 0.3 ? 'scared' : (o.ex0 || 'calm'); P.mouth = 0.55 * k; P.head += 0.03 * w * k; P.browUp = k;
@@ -60,12 +61,14 @@ export default function spec() {
   const tiny = (p) => 0.52 * p.r / 116;
   // ---------- V1 frame 0: on the bed edge at night, head back, the bottle above her eye, a drop falling (bed_teen_a_dark) ----------
   const BA = 'bed_teen_a_dark', O1 = { seated: 1 }, q1 = bed(BA, 'drops222', O1), p1 = q1.p, z1 = X.headZ(p1, 420), chA = pt(BA, 'chestTop'), hB1 = hand(p1, 'drops222', O1, -1, 'CB'), hd1 = hand(p1, 'drops222', O1, -1, 'Hd');
-  const dropper = (g, tl, v, t) => { const h = hB1(t), s = tiny(p1), H = hd1(t), tip = [h[0], h[1] + 0.32 * p1.r], eye = [H[0] - 0.25 * p1.r, H[1] - 0.05 * p1.r], k = ((t + 0.3) % 0.7) / 0.7;
-    B.bottle(g, h[0], h[1] - 0.05 * p1.r, s, '#FF3E8A', 'NAIL GLUE', PI); const y = lerp(tip[1], eye[1] - 0.06 * p1.r, k * k), x = lerp(tip[0], eye[0], k), d = 0.07 * p1.r;
+  // her screen-left eye, from the rotated head (real.js: head drawn at Hd - 2.5 u up, rotated by lean + head, scaled hk; the eye at local (-8.7, -1.5))
+  const eye1 = (t) => { const P = ACTIONS.drops222(t + 1, O1), ha = P.lean + P.head, H = hd1(t), hk = 0.86, ex = -8.7, ey = -1.5, lx = (cos(ha) * ex - sin(ha) * ey) * hk - 2.5 * sin(P.lean), ly = (sin(ha) * ex + cos(ha) * ey) * hk + 2.5 * cos(P.lean); return [H[0] + p1.f * p1.sc * lx, H[1] + p1.sc * ly]; };
+  const dropper = (g, tl, v, t) => { const s = tiny(p1), eye = eye1(t), tip = [eye[0], eye[1] - 0.2 * p1.r], k = ((t + 0.3) % 0.6) / 0.6;
+    B.bottle(g, tip[0], tip[1] - 118 * s, s, '#FF3E8A', ' ', PI); const y = lerp(tip[1] + 0.04 * p1.r, eye[1] - 0.05 * p1.r, k * k), x = tip[0], d = 0.085 * p1.r;
     g.fillStyle = INK; g.beginPath(); g.ellipse(x, y, d * 0.9, d * 1.2, 0, 0, 7); g.fill(); g.fillStyle = '#FFF3C8'; g.beginPath(); g.ellipse(x, y, d * 0.65, d * 0.95, 0, 0, 7); g.fill(); };
   X.shot(BA, 0, t2, { label: '1 she puts in eye drops (head back, the bottle over her eye, a drop falls)', so: { night: 1 }, cam: X.KC(0, [[0, p1.hx + 0.1 * p1.r, p1.hy + 0.75 * p1.r, z1 * 0.96], [t2, p1.hx + 0.05 * p1.r, p1.hy + 0.7 * p1.r, z1 * 1.04]]),
     people: [X.who('me', p1, [[-1, 'drops222', O1]], { clipBelow: chA[1] })], fore: [layer(BA, 'mid'), dropper] });
-  X.key(0, t2, 'bottle', (t) => { const h = hB1(t), s = tiny(p1); return [h[0] - 60 * s, h[1] - 0.05 * p1.r - 120 * s, h[0] + 60 * s, h[1] - 0.05 * p1.r + 45 * s]; });
+  X.key(0, t2, 'bottle', (t) => { const s = tiny(p1), e = eye1(t), cy = e[1] - 0.2 * p1.r - 118 * s; return [e[0] - 60 * s, cy - 120 * s, e[0] + 60 * s, cy + 118 * s]; });
   // ---------- V2 and her eye glued shut: at the bathroom mirror (night), one eye shut on 'glued', she panics (bath_m_night, waist-up behind the vanity) ----------
   const BM = 'bath_m_night', O2 = { se: 0, shutAt: tGlued - t2 + 0.05, at: tGlued - t2 + 0.05, ex0: 'worried' }, pM = standOn(X, BM, 'mir', 'hero', 'panic222', O2, 1), zM = X.headZ(pM, 440);
   X.whip(t2, { dx: 150 });
@@ -140,7 +143,7 @@ export default function spec() {
   // ---------- V17 ORBIT back home, she glues on a fake nail: on the couch, the camera travels around her (living_orb) ----------
   const LV = 'living_orb', OR2 = X.orbit(LV, tL9, tGag, { yaw0: 0.15 }), O17 = { seated: 1 }, q17 = sit(LV, { p: X.place(LV, 'couchHip2', 'hero', 'nail222', O17, 0.25, 1, { by: 'hip' }), act: 'nail222', o: O17 }), p17 = q17.p, z17 = X.headZ(p17, 400);
   const hF17 = hand(p17, 'nail222', O17, tL9), hB17 = hand(p17, 'nail222', O17, tL9, 'CB');
-  const nailUp = (g, tl, v, t) => { const a = hF17(t), b = hB17(t), s = 0.11 * p17.r, k = ss((t - tGlues) / 0.3); g.save(); g.translate(lerp(a[0], b[0], 0.5 * k) + 0.05 * p17.r, lerp(a[1], b[1], 0.5 * k) - 0.18 * p17.r);
+  const nailUp = (g, tl, v, t) => { const a = hF17(t), b = hB17(t), s = 0.2 * p17.r, k = ss((t - tGlues) / 0.3); g.save(); g.translate(lerp(a[0], b[0], 0.5 * k) + 0.05 * p17.r, lerp(a[1], b[1], 0.5 * k) - 0.18 * p17.r);
     g.fillStyle = INK; g.beginPath(); g.roundRect(-s * 0.6, -s * 0.8, s * 1.2, s * 1.6, s * 0.5); g.fill(); g.fillStyle = '#FF3E8A'; g.beginPath(); g.roundRect(-s * 0.45, -s * 0.65, s * 0.9, s * 1.3, s * 0.4); g.fill(); g.restore(); };
   X.whip(tL9, { dx: -150 });
   X.shot(LV, tL9, tGag, { label: '17 orbit: back home she glues on a fake nail (couch)', so: OR2.so, cam: X.KC(tL9, [[tL9, p17.hx + 0.3 * p17.r, p17.hy + 1.6 * p17.r, z17 * 0.96], [tGag, p17.hx + 0.4 * p17.r, p17.hy + 1.7 * p17.r, z17 * 1.02]]),

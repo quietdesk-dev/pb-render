@@ -54,8 +54,8 @@ export function lungsBoard(g, u, o = {}) { const k = ss(u / 1.4), br = 0.5 + 0.5
   grain(g, u); vig(g, 0.3); }
 
 export function xrayBoard(g, u, o = {}) { const scan = fr(u * 0.7);
-  g.fillStyle = '#20283A'; g.fillRect(0, 0, 1080, 1920); g.fillStyle = INK; g.beginPath(); g.roundRect(90, 220, 900, 1480, 30); g.fill();
-  g.fillStyle = lin(g, 0, 240, 0, 1680, [[0, '#4A6AA0'], [1, '#2A3A6A']]); g.beginPath(); g.roundRect(110, 240, 860, 1440, 20); g.fill(); glow(g, 540, 900, 700, 'rgba(180,220,255,0.6)', 0.35);
+  g.fillStyle = lin(g, 0, 0, 0, 1920, [[0, '#2A8AE8'], [1, '#1450B0']]); g.fillRect(0, 0, 1080, 1920); g.fillStyle = INK; g.beginPath(); g.roundRect(90, 220, 900, 1480, 30); g.fill();
+  g.fillStyle = lin(g, 0, 240, 0, 1680, [[0, '#3A78D8'], [1, '#1C3C9A']]); g.beginPath(); g.roundRect(110, 240, 860, 1440, 20); g.fill(); glow(g, 540, 900, 700, 'rgba(180,220,255,0.6)', 0.35);
   g.strokeStyle = 'rgba(235,245,255,0.85)'; g.lineWidth = 24; g.lineCap = 'round'; for (let i = 0; i < 6; i++) { const y = 340 + i * 85; for (const d of [-1, 1]) { g.beginPath(); g.moveTo(540 + d * 30, y); g.quadraticCurveTo(540 + d * 330, y - 30, 540 + d * 340, y + 120); g.stroke(); } }
   for (let i = 0; i < 14; i++) { g.fillStyle = 'rgba(235,245,255,0.85)'; g.beginPath(); g.roundRect(515, 320 + i * 92, 50, 70, 12); g.fill(); }
   g.beginPath(); g.ellipse(360, 1520, 170, 110, -0.3, 0, 7); g.ellipse(720, 1520, 170, 110, 0.3, 0, 7); g.fill();

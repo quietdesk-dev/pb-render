@@ -22,7 +22,7 @@ ACTIONS.game218 = (t, o = {}) => { const P = ACTIONS.hold(t, { prop: 'controller
 ACTIONS.swell218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P); hands2(P, [S[0] + 40, S[1] + 52], [S[0] - 4, S[1] + 56]); P.ex = 'pain'; P.mouth = 0.35 + 0.15 * sin(t * 6); P.lean -= 0.12; return P; };
 ACTIONS.slam218 = (t, o = {}) => { const k = ss((t - (o.at ?? 0)) / 0.3), P = ACTIONS.chairSlam(t, { slams: [] }); P.lean -= 0.85 * (1 - k); P.head += -0.1 * (1 - k) + 0.3 * k + 0.03 * sin(t * 7) * (1 - k); P.ex = k > 0.4 ? 'tired' : 'pain'; P.mouth = 0.3 + 0.3 * k; return P; };   // W1f: holding on to the chair back, then he folds over it (passes out)
 ACTIONS.yay218 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, o), S = shoulderOf(P), k = ss(t / 0.4), b = 6 * sin(t * 9) * k; hands2(P, [S[0] + 26 + 30 * k, S[1] - 30 * k + 30 * (1 - k) + b], [S[0] - 4 - 40 * k, S[1] - 26 * k + 30 * (1 - k) - b]); P.ex = 'grin'; P.mouth = 0.6; P.head = -0.06 * k; return P; };   // W1f: arms spread wide (V), hands clear of the face
-ACTIONS.text218 = (t, o = {}) => { const P = ACTIONS.phone(t, o); P.ex = 'grin'; P.mouth = 0.3 * max(0, sin(t * 9)); return P; };
+ACTIONS.text218 = (t, o = {}) => { const P = ACTIONS.phone(t, o); let b = 0; for (const e of [0.75, 1.35, 1.95]) { const u = t - e; if (u > 0) b = max(b, Math.exp(-u * 5) * sin(min(u * 12, PI))); } P.head += 0.14 * b; P.lean += 0.07 * b; P.ry -= 5 * b; P.ex = 'grin'; P.mouth = 0.3 + 0.3 * b; return P; };   // W1f: excited typing bounces (subject events)
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -39,13 +39,11 @@ export default function spec() {
   X.shot(CA, 0, tTwo, { label: '1 he has not pooped (squirming at his desk)', cam: X.KC(0, [[0, pa.hx + 0.3 * pa.r, pa.hy + 140 / zA, zA * 0.97], [tTwo, pa.hx + 0.25 * pa.r, pa.hy + 140 / (zA * 1.06), zA * 1.06]]),
     people: [X.who('me', pa, [[-0.5, 'bellyClutch', CAO]], { clipBelow: clipA })], fore: [layer(CA, 'mid'), (g, tl, v, t) => sweatDrops(g, pa.hx, pa.hy, pa.rh, t, 3)] });
   // ---------- V2 two months: flash-forward, in bed with a huge swollen belly under the blanket (bed_teen_b) ----------
-  const BL = 'bed_teen_b', pB = X.place(BL, 'lieHead', 'hero', 'sleepHead', { at: 99 }, 0.25, 1), zB = X.headZ(pB, 400), dome = [pB.hx + 3.3 * pB.r, pB.hy + 1.2 * pB.r];
+  const BL = 'bed_teen_b', pB = X.place(BL, 'head', 'hero', 'swell218', {}, 0.25, 1), zB = X.headZ(pB, 400);   // W1f: standing behind the toy chest, the belly swelling huge (the lying head failed OPENING: too small)
   X.whip(tTwo, { dx: 150 });
-  X.shot(BL, tTwo, tL2, { label: '2 two months: the huge swollen belly under the blanket', cam: X.KC(tTwo, [[tTwo, pB.hx + 2.2 * pB.r, pB.hy + 0.6 * pB.r, zB * 0.72], [tL2, pB.hx + 2.2 * pB.r, pB.hy + 0.5 * pB.r, zB * 0.75]]),
-    people: [{ ...X.who('me', pB, [[tTwo - 2, 'sleepHead', { at: 99 }]], { clipBelow: pB.hy + pB.r * 0.95 }), front: true }], fore: [layer(BL, 'blanket'), (g, tl, v, t) => { const k = ss((t - tTwo) / 0.5), R = (1.0 + 0.6 * k) * pB.r;
-      g.fillStyle = INK; g.beginPath(); g.ellipse(dome[0], dome[1] - 0.2 * R, R * 1.25 + 6, R + 6, 0, PI, 0); g.fill(); g.fillStyle = '#5A7AE0'; g.beginPath(); g.ellipse(dome[0], dome[1] - 0.2 * R, R * 1.25, R, 0, PI, 0); g.fill(); g.fillStyle = 'rgba(255,255,255,0.25)'; g.beginPath(); g.ellipse(dome[0] - 0.4 * R, dome[1] - 0.8 * R, 0.4 * R, 0.18 * R, -0.3, 0, 7); g.fill();
-      sweatDrops(g, pB.hx, pB.hy, pB.rh, t, 3); }] });
-  X.key(tTwo + 0.6, tL2, 'belly', () => [dome[0] - 2.3 * pB.r, dome[1] - 2.2 * pB.r, dome[0] + 2.3 * pB.r, dome[1]]);
+  X.shot(BL, tTwo, tL2, { label: '2 two months: his belly swells huge (in his bedroom)', cam: X.KC(tTwo, [[tTwo, pB.hx + 0.2 * pB.r, pB.hy + 1.5 * pB.r, zB * 0.95], [tL2, pB.hx + 0.2 * pB.r, pB.hy + 1.45 * pB.r, zB * 1.03]]),
+    people: [X.who('me', pB, [[tTwo - 0.4, 'swell218', {}]], { clipBelow: pt(BL, 'chestTop')[1] })], fore: [(g, tl, v, t) => { belly(pB, (0.9 + 0.55 * ss((t - tTwo) / 0.5)) * pB.r)(g); sweatDrops(g, pB.hx, pB.hy, pB.rh, t, 3); }] });
+  X.key(tTwo + 0.6, tL2, 'belly', () => [pB.belly[0] - 1.2 * pB.r, pB.belly[1] - 1.7 * pB.r, pB.belly[0] + 1.9 * pB.r, pB.belly[1] + 1.3 * pB.r]);
   // ---------- V3 [board] the school bathroom is so gross: the stall door swings open, stink clouds, flies ----------
   X.whip(tL2, { zoom: 0.16 });
   X.board(B.stallBoard, tL2, tHe2, { label: '3 board: the gross school bathroom stall', bg: '#5A786A', cam: X.KC(tL2, [[tL2, 540, 960, 1.0], [tHe2, 540, 940, 1.07]], false) });
@@ -101,7 +99,7 @@ export default function spec() {
     people: [{ ...X.who('me', pE, [[tThe6 - 2, 'sleepHead', { at: 99 }]], { clipBelow: pE.hy + pE.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V13 [board] the X-ray shows his gut packed solid ----------
   X.whip(tShows, { zoom: 0.16 });
-  X.board(B.xrayBoard, tShows, tL7, { label: '13 board: the X-ray, the gut packed solid', bg: '#20283A', cam: X.KC(tShows, [[tShows, 540, 960, 1.0], [tL7, 540, 1060, 1.1]], false) });
+  X.board(B.xrayBoard, tShows, tL7, { label: '13 board: the X-ray, the gut packed solid', bg: '#1450B0', cam: X.KC(tShows, [[tShows, 540, 960, 1.0], [tL7, 540, 1060, 1.1]], false) });
   // ---------- V14 surgeons pull out eleven: the SURGERY doors swing, the red light (hall_b insert) ----------
   const HB = 'hall_b', dB = [810, 1560], dW = 330;
   X.whip(tL7, { zoom: 0.16 });
