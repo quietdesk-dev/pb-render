@@ -48,7 +48,7 @@ ACTIONS.ready246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
   P.ex = 'grin'; P.mouth = 0.4; return P; };
 // land246: the kid sits where he landed (on the couch, against his side): a squash bounce at t 0, then he laughs, arms out
 ACTIONS.land246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), bo = 0.08 * Math.exp(-t * 7) * cos(t * 22);
-  P.rot = (o.rot ?? 1.15) + bo; P.lean += 0.04 * sin(t * 9); P.head += 0.05 * sin(t * 9); reach(P, 'F', [S[0] + 44, S[1] + 26], 1.2); reach(P, 'B', [S[0] + 36, S[1] + 30], 1.2); P.hF = P.hB = 'open';
+  P.rot = (o.rot ?? 0.95) + bo; P.lean += 0.04 * sin(t * 9); P.head += 0.05 * sin(t * 9); reach(P, 'F', [S[0] + 44, S[1] + 26], 1.2); reach(P, 'B', [S[0] + 36, S[1] + 30], 1.2); P.hF = P.hB = 'open';
   P.ex = 'grin'; P.mouth = 0.5 + 0.2 * sin(t * 12); return P; };
 // slam246 {at}: on the couch; at the hit he jolts (folds, shakes), both hands go to his left side, pain
 ACTIONS.slam246 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, { seated: 1 }), at = o.at ?? 0.05, j = max(0, sin(cl((t - at) / 0.3) * PI)), f = ss((t - at) / 0.25), S = shoulderOf(P);
@@ -145,10 +145,10 @@ export default function spec() {
     people: [X.who('kid', pK, [[c10, 'ready246', oK]], { clipBelow: pK.hy + 2.8 * pK.r })], fore: [layer(LB, 'couch')] });
   // ---------- V12 "body-slams him on the couch.": living_a, the kid has just landed against his left side (contact from the first frame): bounce, shake, pain ----------
   const LA = 'living_a', o12 = { at: 0.05 }, q12 = seated(LA, 'couchHip', 'hero', 'slam246', o12), p12 = q12.p, ch = pt(LA, 'couchHip');
-  const oL = { rot: 1.15 }, kGuess = X.place(LA, [ch[0] + 2.4 * p12.r, ch[1] - 1.0 * p12.r, ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' });
+  const oL = { rot: 0.95 }, kGuess = X.place(LA, [ch[0] + 2.4 * p12.r, ch[1] - 1.0 * p12.r, ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' });
   const kW = X.jointAt(kGuess, 'land246', 0.5, oL, 'H'), kH = X.jointAt(kGuess, 'land246', 0.5, oL, 'Hd'), ka = oL.rot * kGuess.f, kv = [kH[0] - kW[0], kH[1] - kW[1]], kr = [kv[0] * cos(ka) - kv[1] * sin(ka), kv[0] * sin(ka) + kv[1] * cos(ka)];
-  const kT = [p12.belly[0] + 2.05 * p12.r, p12.belly[1] - 0.1 * p12.r], kHip = [kT[0] - kr[0], kT[1] - kr[1]];
-  const p12k = X.place(LA, [kHip[0], kHip[1], ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' }); const z12 = X.headZ(p12, 380), cx12 = (p12.hx + p12k.hx) / 2 + 0.2 * p12.r;
+  const kT = [p12.hx + 1.25 * p12.r, p12.hy + 1.5 * p12.r], kHip = [kT[0] - kr[0], kT[1] - kr[1]];
+  const p12k = X.place(LA, [kHip[0], kHip[1], ppm(LA, 'couchHip')], 'kid', 'land246', oL, 0.21, -1, { by: 'hip' }); const z12 = X.headZ(p12, 380), cx12 = p12.hx + 0.9 * p12.r;
   X.whip(c11, { dx: 150 });
   X.shot(LA, c11, c12, { label: '12 body-slams him on the couch', cam: X.KC(c11, [[c11, cx12, p12.hy + 1.9 * p12.r, z12 * 0.97], [c12, cx12, p12.hy + 1.85 * p12.r, z12 * 1.04]]),
     people: [X.who('me', p12, [[c11, 'slam246', o12]]), X.who('kid', p12k, [[c11, 'land246', oL]], { z: 99999 })], fore: [layer(LA, 'table')] });
