@@ -54,7 +54,7 @@ export default function spec() {
   // ---------- V1 frame 0: rising from the base cabinet straight into the open door; BONK on 'bumped', stars, he rubs his head and grins (kitchen_a) ----------
   const O1 = { dips: [[0, 1.5], [0.72, 0]], hit: tBump + 0.3, rub: tBump + 0.55, grin: tFine + 0.3 - 0 };
   const T1 = -0.25; O1.hit = tBump - T1; O1.rub = 99;   // (no rub in V1: the B-arm lerp flopped, FLOP aB0) O1.grin = tFine - T1 + 0.15; O1.dips = [[0, 1.0], [tBump - T1, 0]];
-  X.shot(KA, 0, tAlmost, { label: '1 he stands up into the open cabinet door (bonk), rubs his head, grins', cam: X.KC(0, [[0, pA.hx + 0.2 * pA.r, pA.hy - 150 / zA, zA * 0.97], [tAlmost, pA.hx + 0.2 * pA.r, pA.hy - 160 / zA, zA * 1.06]]),
+  X.shot(KA, 0, tAlmost, { label: '1 he stands up into the open cabinet door (bonk), rubs his head, grins', cam: X.KC(0, [[0, X.jointAt(pA, 'bonk241', -T1, O1, 'Hd')[0] + 0.6 * pA.r, pA.hy - 150 / zA, zA * 0.95], [tBump, pA.hx + 0.2 * pA.r, pA.hy - 155 / zA, zA * 0.99], [tAlmost, pA.hx + 0.2 * pA.r, pA.hy - 160 / zA, zA * 1.06]]),
     people: [X.who('me', pA, [[T1, 'bonk241', O1]], { clipBelow: clipA })], fore: [door, starsF(pA, 'bonk241', O1, T1, tBump)] });
   // ---------- V2 almost died: flash-forward to the ER bed, the monitor alarm flashing (er2_a) ----------
   const EA = 'er2_a', pE = X.place(EA, 'head', 'hero', 'sleepHead', { at: 99 }, 0.25, 1), zE = X.headZ(pE, 400);
@@ -69,7 +69,7 @@ export default function spec() {
   const T4 = tStands - 0.2, O4 = { dips: [[0, 2.0], [0.25, 2.0], [0.7, 0.9], [tSlams - T4 - 0.28, 0.9], [tSlams - T4, 0]], hit: tSlams - T4, rub: 99, grin: 99 };
   X.shake(tSlams, 26, 0.4);
   X.whip(tStands, { zoom: 0.16 });
-  X.shot(KA, tStands, tHead2, { label: '4 he stands up into the door and slams his head', cam: X.KC(tStands, [[tStands, pA.hx - 0.1 * pA.r, pA.hy - 120 / zA, zA * 0.92], [tStands + 1.2, pA.hx - 0.1 * pA.r, pA.hy - 130 / zA, zA * 0.95], [tStands + 1.65, pA.hx, pA.hy - 170 / zA, zA * 1.1], [tHead2, pA.hx, pA.hy - 175 / zA, zA * 1.14]]),
+  X.shot(KA, tStands, tHead2, { label: '4 he stands up into the door and slams his head', cam: X.KC(tStands, [[tStands, X.jointAt(pA, 'bonk241', tStands - T4, O4, 'Hd')[0] + 0.8 * pA.r, pA.hy - 120 / zA, zA * 0.92], [tStands + 1.2, X.jointAt(pA, 'bonk241', tStands + 1.2 - T4, O4, 'Hd')[0] + 0.8 * pA.r, pA.hy - 130 / zA, zA * 0.95], [tStands + 1.65, pA.hx, pA.hy - 170 / zA, zA * 1.1], [tHead2, pA.hx, pA.hy - 175 / zA, zA * 1.14]]),
     people: [X.who('me', pA, [[T4, 'bonk241', O4]], { clipBelow: clipA })], fore: [door, starsF(pA, 'bonk241', O4, T4, tSlams)] });
   // ---------- V5 [board] he sees stars (POV) ----------
   X.whip(tHead2, { zoom: 0.18 });
