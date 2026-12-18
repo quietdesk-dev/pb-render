@@ -43,7 +43,7 @@ export const CAST = {
   shaw: { top: '#2F5A3E', kind: 'coat', inner: '#8D939B', pants: '#30343C', shoe: '#2A2A2E', sole: '#4A4A50', hair: 'bob', hairCol: '#2B1D16', s: 0.97 },
 };
 // LOOK (A2, 12-16): opt-in hooks for the 'real cartoon' people (kit/lib/real.js sets them; a cast entry with look: 'real' uses them). Unset = the old look.
-export const LOOK = { head: null, torso: null };
+export const LOOK = { head: null, torso: null, neck: null };   // K1 12-18: + neck (drawn BEFORE the torso, so the shirt's neckline sits over its base)
 // ---------- real people: a short 'person' spec -> a cast entry = a flat cartoon caricature in our style (drawn by code; no photos, no logos) ----------
 // person({ skin, hair: 'crop'|'swept', hairCol, beard: 'full'|'stubble'|'tash'|null, beardCol, ht (height in inches; 69 = 5 ft 9 in), build: 'slim'|'wide',
 //          top: 'jersey' (or any CAST kind), col, stripes: [c1, c2], sleeve, trim, num, numCol, shorts, socks, shoe, sole, headband })
@@ -447,6 +447,22 @@ const EX = { neutral: [1, 0, 0], calm: [0.9, 0, 0.3], happy: [0.85, 0.1, 0.8], g
 // (near arm = front edge, far arm = back edge), not from the one centre shoulder joint. Draw-only: the IK, elbows, hands, grips and targets are unchanged.
 export function armS(J, P, C, sd) { if (C.look !== 'real') return J.S; const wd = C.wide || 1, sl = C.slim || 1, x = sd === 'F' ? 11 * wd * sl - 1 : -12 * wd * sl + 2, y = -63, c = cos(P.lean), s = sin(P.lean);
   return [J.H[0] + x * c - y * s, J.H[1] + x * s + y * c]; }
+// K1 12-18 (creator: arms bend oddly, hands float): the real look draws the upper arm from the torso's SIDE (armS), so the rig elbow (solved from the
+// centre shoulder J.S) made bones of the wrong length and upper arms that crossed the chest. armE re-solves the DRAWN elbow from armS to the SAME wrist with the
+// true forearm length (the hand, the held prop, GRIP / TARGET / FACE ZONE stay exactly where the pose put them); the elbow hangs down and a little out.
+// Old black-head look: J.E unchanged. ARMFIX.on = false: the old draw.
+export const ARMFIX = { on: true };
+export function armE(J, P, C, sd) { const E0 = J['E' + sd]; if (C.look !== 'real' || !ARMFIX.on) return E0;
+  const S = armS(J, P, C, sd), W = J['W' + sd], a = LEN.ua, b = LEN.fa, d = hypot(W[0] - S[0], W[1] - S[1]) || 1e-3, ux = (W[0] - S[0]) / d, uy = (W[1] - S[1]) / d;
+  const St = [S[0] + ux * d * a / (a + b), S[1] + uy * d * a / (a + b)], kS = sm((d - 0.86 * (a + b)) / (0.13 * (a + b)));   // near / past full reach: ease into a straight arm
+  if (kS >= 1) return St;
+  // the comfortable elbow point Q: a little below the shoulder, slightly out from the body (torso frame: out = +-x, down = +y). The forearm keeps its true
+  // length; the elbow is the point of the forearm circle around the wrist nearest Q, so the UPPER arm can look shorter (it points toward the camera),
+  // as in a front view. Every step is continuous in the wrist (no side flips, no pops).
+  const c = cos(P.lean), s = sin(P.lean), o = sd === 'F' ? 1 : -1, qx = 0.35 * o * c - s, qy = 0.35 * o * s + c, qn = hypot(qx, qy), K = 14, Q = [S[0] + qx / qn * K, S[1] + qy / qn * K];
+  const vx = Q[0] - W[0], vy = Q[1] - W[1], vn = hypot(vx, vy) || 1e-3, fl = b * min(1, vn / 10); let E = [W[0] + vx / vn * fl, W[1] + vy / vn * fl];   // a hand right at Q (by the armpit): the forearm points at the camera (shorter), never a spin
+  const es = hypot(E[0] - S[0], E[1] - S[1]); if (es > a) E = [S[0] + (E[0] - S[0]) * a / es, S[1] + (E[1] - S[1]) * a / es];   // past the upper arm's reach: pull it in along its own line (the forearm then points at / away from the camera)
+  return kS > 0 ? [lerp(E[0], St[0], kS), lerp(E[1], St[1], kS)] : E; }
 export function drawPerson(g, a, t, opt = {}) {
   setPropScale(a);
   const P = opt.P || poseAt(a, t), J = joints(P), C = CAST[a.who] || CAST.you, s = SC(a), f = P.f;
@@ -458,11 +474,12 @@ export function drawPerson(g, a, t, opt = {}) {
   const leg = (sd, dark) => { const col = dark ? shade(C.pants, -0.18) : C.pants, H = J.H, K1 = J['K' + sd], A1 = J['A' + sd]; if (C.shorts) { const sk = dark ? shade(C.skin, -0.15) : C.skin, mid = H.map((v, i) => lerp(v, K1[i], 0.62)), so = K1.map((v, i) => lerp(v, A1[i], 0.4)); line(g, [mid, K1, A1], sk, 10.5 * sl); if (C.socks) line(g, [so, A1], dark ? shade(C.socks, -0.15) : C.socks, 11.5 * sl); line(g, [H, mid], col, 15 * wd * sl); } else line(g, [H, K1, A1], col, 12.5 * wd * sl); if (C.boots) line(g, [K1.map((v, i) => lerp(v, A1[i], 0.55)), A1], dark ? shade(C.shoe, -0.2) : C.shoe, 12);
     const toe = P['l' + sd][2] || 0, sa = clamp(-toe * 0.9, -0.7, 0.9); g.save(); g.translate(A1[0], A1[1]); g.rotate(sa); const sc = dark ? shade(C.shoe, -0.15) : C.shoe; rr(g, -8, -6, 25, 9.5, 4.7); g.fillStyle = sc; g.fill(); rr(g, -8, 1.5, 25, 3, 1.5); g.fillStyle = C.sole; g.fill(); g.restore(); };
   const sleeveCol = (dark) => { const c = C.sleeve || C.top; return dark ? shade(c, -0.2) : c; };
-  const arm = (sd, dark) => { const S = armS(J, P, C, sd), E1 = J['E' + sd], Wr = J['W' + sd], col = sleeveCol(dark);
+  const arm = (sd, dark) => { const S = armS(J, P, C, sd), E1 = armE(J, P, C, sd), Wr = J['W' + sd], col = sleeveCol(dark);
     if (C.sleeveShort) { line(g, [S, E1.map((v, i) => lerp(S[i], v, 0.55))], col, 11); line(g, [E1.map((v, i) => lerp(S[i], v, 0.5)), E1, Wr], C.skin ? shade(C.skin, dark ? -0.15 : 0) : dark ? '#141414' : '#1E1E1E', C.skin ? 8.5 : 7.5); if (C.real) line(g, [E1.map((v, i) => lerp(S[i], v, 0.5)), E1.map((v, i) => lerp(S[i], v, 0.58))], C.trim, 11.6, 'butt'); }
     else { line(g, [S, E1, Wr], col, 10.5 * wd); const d = [Wr[0] - E1[0], Wr[1] - E1[1]], n = hypot(d[0], d[1]) || 1; line(g, [[Wr[0] - d[0] / n * 3.5, Wr[1] - d[1] / n * 3.5], [Wr[0] - d[0] / n * 1, Wr[1] - d[1] / n * 1]], shade(col, -0.22), 10.5 * wd, 'butt'); }
     drawHand(g, J, P, sd, t, dark, C); };
   // order: far arm, far leg, torso, near leg, head, near arm (+ held props wrapped by the hands)
+  if (C.look === 'real' && LOOK.neck) LOOK.neck(g, J, P, C, t, a);   // K1: the neck under everything, the shirt over its base
   arm('B', true); leg('B', true); drawTorso(g, J, P, C); leg('F', false);
   if (P.mid) P.mid(g);
   (C.look === 'real' && LOOK.head ? LOOK.head : C.real ? drawFace : drawHead)(g, J, P, C, t, a);
@@ -496,7 +513,8 @@ function drawTorso(g, J, P, C) {
   const wd = C.wide || 1, sl = C.slim || 1;
   g.save(); g.translate(J.H[0], J.H[1]); g.rotate(P.lean);
   const T = new Path2D(); const bx = 12 * wd * sl, fx = 11 * wd * sl;
-  T.moveTo(-bx, 4); T.quadraticCurveTo(-bx - 2, -40, -bx + 1, -66); T.quadraticCurveTo(-4, -80, 7, -74); T.quadraticCurveTo(fx + 4, -64, fx + 3, -40); T.quadraticCurveTo(fx + 2, -10, fx, 4); T.quadraticCurveTo(0, 8, -bx, 4); T.closePath();
+  T.moveTo(-bx, 4); if (C.look === 'real' && LOOK.neck) { T.quadraticCurveTo(-bx - 2, -40, -bx + 0.5, -62); T.quadraticCurveTo(-bx + 1, -72.5, -9, -73.5); T.lineTo(9, -73.5); T.quadraticCurveTo(fx + 3.5, -72.5, fx + 3.5, -60); T.quadraticCurveTo(fx + 3.6, -48, fx + 3, -40); }   // K1: a real shoulder line (flat top, rounded corners) the neck rises out of
+  else { T.quadraticCurveTo(-bx - 2, -40, -bx + 1, -66); T.quadraticCurveTo(-4, -80, 7, -74); T.quadraticCurveTo(fx + 4, -64, fx + 3, -40); } T.quadraticCurveTo(fx + 2, -10, fx, 4); T.quadraticCurveTo(0, 8, -bx, 4); T.closePath();
   g.fillStyle = C.top; g.fill(T); g.save(); g.clip(T);
   g.fillStyle = shade(C.top, -0.14); g.fillRect(-bx - 4, -90, 7, 100);   // the back in shade
   const k = C.kind;

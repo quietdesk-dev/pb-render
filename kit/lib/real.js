@@ -100,10 +100,8 @@ function eye(g, x, y, C, op, ix, iy, sq, small) {
 export function drawReal(g, J, P, C, t, a) {
   const Hd = J.Hd, ha = P.lean + P.head, sk = C.skin, dk = shade(sk, -0.3), ex = EX[P.ex] || EX.neutral, hk = C.hk || 0.86, nw = C.neckW || 1;
   let yaw = typeof a.yawAt === 'function' ? a.yawAt(t) : a.yaw ?? C.yaw ?? 0.15; yaw *= 1 - 0.8 * (P.lookCam || 0); yaw = clamp(yaw, -1, 1);
-  // shoulders (trapezius in the top colour) + a SHORT, THICK neck
-  const ux = sin(P.lean), uy = -cos(P.lean), Sx = J.S[0], Sy = J.S[1], nk = [lerp(Sx, Hd[0], 0.7), lerp(Sy, Hd[1], 0.7)];
-  line(g, [J.S, nk], shade(sk, -0.12), 17 * nw); line(g, [[lerp(Sx, nk[0], 0.5), lerp(Sy, nk[1], 0.5)], nk], shade(sk, -0.24), 12 * nw);
-  ell(g, Sx + ux * 1.5, Sy + uy * 1.5, 12 * (C.wide || 1), 3.6, P.lean, C.top);   // shoulders a touch wider, blended into the top
+  // K1 12-18: no neck / shoulder disc here any more: drawRealNeck (before the torso) + the neckline in drawRealTorso (creator: the collar ring looked fake)
+  const ux = sin(P.lean), uy = -cos(P.lean);
   g.save(); g.translate(Hd[0] - ux * 2.5, Hd[1] - uy * 2.5); if (P.lookBack) { const c = cos(PI * P.lookBack); g.scale(abs(c) < 0.06 ? 0.06 * (c < 0 ? -1 : 1) : c, 1); } g.rotate(ha); g.scale(hk, hk);
   if (yaw < 0) g.scale(-1, 1); const y = abs(yaw), c = 11 * y, s = 0.35 * c;   // c: the face centre line moves toward the side he turns to
   hairBack(g, C);
@@ -152,14 +150,49 @@ export function drawReal(g, J, P, C, t, a) {
 // ---------- clothes: shade + highlight on every top, + the new kinds (tee jacket polo scrubs); runs inside drawTorso's clip, torso frame (hip = 0, up = -y, front = +x) ----------
 export function drawRealTorso(g, C, P, bx, fx) {
   const k = C.kind, top = C.top, sk = C.skin;
-  if (k === 'tee') { g.fillStyle = shade(top, -0.16); g.fillRect(-30, -1, 60, 6); g.beginPath(); g.ellipse(4, -77, 7, 3.4, 0.1, 0, PI); g.lineWidth = 1.6; g.strokeStyle = shade(top, -0.22); g.stroke(); }
+  if (k === 'tee') { g.fillStyle = shade(top, -0.16); g.fillRect(-30, -1, 60, 6); }
   if (k === 'jacket') { poly(g, [[2, -79], [fx + 5, -74], [fx + 5, 8], [4, 8]], C.inner || '#F4F2EC'); line(g, [[3, -78], [5, 8]], shade(top, -0.3), 1.3); poly(g, [[-2, -80], [8, -74], [3, -64]], shade(top, -0.15)); g.fillStyle = shade(top, -0.2); g.fillRect(-30, -2, 60, 7); rr2(g, -6, -40, 8, 2.4, shade(top, -0.3)); }
-  if (k === 'polo') { poly(g, [[-1, -80], [9, -76], [4, -70]], shade(top, -0.18)); poly(g, [[9, -78], [fx + 3, -73], [10, -70]], shade(top, -0.12)); for (const y of [-70, -64]) circ(g, 7, y, 0.9, '#F4F4EE'); g.fillStyle = shade(top, -0.14); g.fillRect(-30, -1, 60, 6); }
-  if (k === 'scrubs') { poly(g, [[2, -80], [fx + 4, -78], [8, -66]], sk); line(g, [[2, -80], [8, -66], [fx + 4, -78]], shade(top, -0.25), 1.2); rr2(g, 1, -50, 9, 8, shade(top, -0.1)); line(g, [[2, -50], [10, -50]], shade(top, -0.25), 0.9); }
+  if (k === 'polo') { g.fillStyle = shade(top, -0.14); g.fillRect(-30, -1, 60, 6); }
+  if (k === 'scrubs') { rr2(g, 1, -50, 9, 8, shade(top, -0.1)); line(g, [[2, -50], [10, -50]], shade(top, -0.25), 0.9); }
   // light from the front-top: the back edge in shade, the front edge lit, a soft fold under the chest
   const G = g.createLinearGradient(-bx - 4, 0, fx + 5, 0); G.addColorStop(0, 'rgba(20,10,30,0.22)'); G.addColorStop(0.4, 'rgba(20,10,30,0)'); G.addColorStop(0.78, 'rgba(255,255,255,0)'); G.addColorStop(1, 'rgba(255,255,255,0.16)');
   g.fillStyle = G; g.fillRect(-bx - 6, -95, bx + fx + 14, 110); ell(g, 2, -40, 14, 2.2, -0.1, 'rgba(20,10,30,0.08)'); line(g, [[fx + 1, -66], [fx + 1.5, -20]], 'rgba(255,255,255,0.18)', 2.2);
+  neckline(g, C, P);
+}
+// K1 12-18 (creator: the ring around the neck looked fake): a real neck. drawRealNeck runs BEFORE the torso (LOOK.neck): one skin column from inside the
+// shirt up into the head, a soft shadow under the jaw. neckline() runs last inside the torso clip: the skin of the neck continues down into a crew (U) or V
+// neckline cut into the shirt, with the shirt's collar edge on it. No ring, bead or disc anywhere. Width: C.neckW scales it (default 1).
+const neckWidth = (C) => (C.lash ? 16 : 18.5) * ((C.s || 1) < 0.8 ? 0.9 : 1) * (C.neckW || 1);
+const NECK_SK = (C) => shade(C.skin, -0.06);
+export function drawRealNeck(g, J, P, C) {
+  const w = neckWidth(C), sk = C.skin, l = P.lean, dn = [-sin(l), cos(l)], B0 = [J.S[0] + dn[0] * 10, J.S[1] + dn[1] * 10], Hd = J.Hd, ha = l + P.head, hk = C.hk || 0.86;
+  const cd = 2.5 + 25 * hk, chin = [Hd[0] - sin(ha) * cd, Hd[1] + cos(ha) * cd], low = [chin[0] - sin(ha) * 8, chin[1] + cos(ha) * 8];   // the jaw line, then 8 u of shade under it
+  const G = g.createLinearGradient(chin[0], chin[1], low[0], low[1]); G.addColorStop(0, shade(sk, -0.3)); G.addColorStop(0.55, shade(sk, -0.16)); G.addColorStop(1, NECK_SK(C));
+  g.save(); g.lineCap = 'butt'; g.beginPath(); g.moveTo(...B0); g.lineTo(...Hd); g.lineWidth = w; g.strokeStyle = G; g.stroke();
+  // a thin edge line down both sides (the same weight as the face outline), so the neck reads as a shape, not a smear
+  const nx = cos(ha) * w / 2, ny = sin(ha) * w / 2; for (const sx of [-1, 1]) line(g, [[Hd[0] + sx * nx, Hd[1] + sx * ny], [B0[0] + sx * nx, B0[1] + sx * ny]], shade(sk, -0.3), 0.9);
+  g.restore();
+}
+const VNECK = new Set(['scrubs', 'coat', 'blazer', 'jacket']), COLLAR = new Set(['polo', 'shirt']);
+function neckline(g, C, P) {   // torso frame (hip = 0, up = -y); the neck's centre line is x = 0 at the shoulders
+  const k = C.kind, top = C.top, w = neckWidth(C), hw = w / 2, rim = shade(top, -0.3), x0 = -hw - 0.6, x1 = hw + 0.6, yT = -80;
+  const crew = (dip, yS = -73.5) => { g.beginPath(); g.moveTo(x0 - 0.4, yT); g.lineTo(x0, yS); g.quadraticCurveTo(0.5, yS + 2 * dip, x1, yS); g.lineTo(x1 + 0.4, yT); g.closePath(); };
+  const vee = (y) => { g.beginPath(); g.moveTo(x0 - 0.4, yT); g.lineTo(x0, -73.5); g.lineTo(0.5, y); g.lineTo(x1, -73.5); g.lineTo(x1 + 0.4, yT); g.closePath(); };
+  if (VNECK.has(k)) {
+    const vy = k === 'scrubs' ? -60 : -55;
+    if (k !== 'scrubs') { vee(vy); g.fillStyle = C.inner || '#F4F2EC'; g.fill(); crew(3.2); g.fillStyle = NECK_SK(C); g.fill(); g.beginPath(); g.moveTo(x0, -73.5); g.quadraticCurveTo(0.5, -67.1, x1, -73.5); g.lineWidth = 1.2; g.strokeStyle = shade(C.inner || '#F4F2EC', -0.3); g.stroke(); }
+    else { vee(vy); g.fillStyle = NECK_SK(C); g.fill(); }
+    g.beginPath(); g.moveTo(x0 - 1.5, -74); g.lineTo(0.5, vy); g.lineTo(x1 + 1.5, -74); g.lineWidth = k === 'scrubs' ? 1.4 : 1.7; g.strokeStyle = rim; g.lineJoin = 'round'; g.stroke();
+    if (k === 'coat' || k === 'blazer' || k === 'jacket') for (const sx of [-1, 1]) { const xe = sx < 0 ? x0 - 1.5 : x1 + 1.5; poly(g, [[xe, -74], [0.5 + sx * 2.5, vy + 7], [xe + sx * 4.5, -63]], shade(top, -0.07)); line(g, [[xe, -74], [0.5 + sx * 2.5, vy + 7], [xe + sx * 4.5, -63]], rim, 0.9); }
+    return; }
+  const dip = k === 'hoodie' ? 2.6 : 3.4;
+  crew(dip); g.fillStyle = NECK_SK(C); g.fill();
+  const U = (o, col, lw) => { g.beginPath(); g.moveTo(x0 - o, -73.5); g.quadraticCurveTo(0.5, -73.5 + 2 * dip + 2 * o, x1 + o, -73.5); g.lineWidth = lw; g.strokeStyle = col; g.lineCap = 'round'; g.stroke(); };
+  U(1.3, shade(top, k === 'hoodie' ? -0.2 : -0.1), k === 'hoodie' ? 3.4 : 2.4); U(0, rim, 1.3);   // the ribbed collar band + its edge
+  if (k === 'hoodie') for (const x of [-3, 6.5]) { line(g, [[x, -69 + dip * 0.4], [x + 0.4, -56]], '#F2F5F5', 1.3); circ(g, x + 0.4, -55.2, 1.3, '#F2F5F5'); }
+  if (COLLAR.has(k)) { for (const sx of [-1, 1]) { const xe = sx < 0 ? x0 - 1.2 : x1 + 1.2, P3 = [[xe, -74.5], [0.5 + sx * 1.2, -67.5 + dip], [xe + sx * 5.5, -67]]; poly(g, P3, shade(top, -0.05)); line(g, [...P3, P3[0]], rim, 0.9); }
+    if (k === 'polo') for (const y of [-63, -58]) circ(g, 0.8, y, 0.9, '#F4F4EE'); }
 }
 const rr2 = (g, x, y, w, h, col) => { g.beginPath(); g.roundRect(x, y, w, h, 1.2); g.fillStyle = col; g.fill(); };
 
-LOOK.head = drawReal; LOOK.torso = drawRealTorso;
+LOOK.head = drawReal; LOOK.torso = drawRealTorso; LOOK.neck = drawRealNeck;
