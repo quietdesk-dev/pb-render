@@ -51,8 +51,8 @@ ACTIONS.push231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoul
 ACTIONS.no231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), k = ss((t - (o.at ?? 0.8)) / 0.35); reach(P, 'F', [lerp(S[0] + 24, S[0] + 36, k), lerp(S[1] + 56, S[1] + 24, k)], 0.5); reach(P, 'B', [lerp(S[0] + 14, S[0] + 24, k), lerp(S[1] + 56, S[1] + 26, k)], 0.5);
   P.hF = k > 0.5 ? 'open' : 'fist'; P.hB = P.hF; P.head = 0.05 + 0.1 * k * sin(t * 10); P.lean -= 0.04 * k; P.ex = 'scared'; P.mouth = 0.15; return P; };
 // the party: she carries the nugget cake in both hands at belly height (the cake top stays under her chin)
-ACTIONS.carry231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 2.5 * sin(t * 4); holdAt(P, 'F', 'cakeH231', [S[0] + 36, S[1] + 46 + b], 0); P.grips.push({ side: 'F', name: 'cakeH231' });
-  reach(P, 'B', [S[0] + 26, S[1] + 52 + b], 0.4); P.head = 0.05 * sin(t * 3); P.lean += 0.03 * sin(t * 4); P.ex = 'happy'; P.mouth = 0.35 + 0.15 * max(0, sin(t * 6)); return P; };
+ACTIONS.carry231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shoulderOf(P), b = 2.5 * sin(t * 4); reach(P, 'F', [S[0] + 32, S[1] + 52 + b], 0.4); reach(P, 'B', [S[0] + 20, S[1] + 53 + b], 0.4);
+  P.hF = 'fist'; P.hB = 'fist'; P.head = 0.05 * sin(t * 3); P.lean += 0.03 * sin(t * 4); P.ex = 'happy'; P.mouth = 0.35 + 0.15 * max(0, sin(t * 6)); return P; };
 // a big bite: the fist brings the burger (drawn at CF by the spec) to his mouth on each o.bites time, then he chews (no held prop: no WRIST flip)
 ACTIONS.bite231 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), M0 = mouthOf(P), S = shoulderOf(P); let near = 0; for (const b of o.bites || [0.3]) near = max(near, ss((t - b + 0.4) / 0.35) * (1 - ss((t - b - 0.1) / 0.35)));
   const lift = ss((t + 0.6) / 0.4); reach(P, 'F', [lerp(S[0] + 26, lerp(M0[0] + 20, M0[0] + 12, near), lift), lerp(S[1] + 50, lerp(M0[1] + 16, M0[1] + 9, near), lift)], 0.6); P.hF = 'fist'; lowB(P);
@@ -161,12 +161,12 @@ export default function spec() {
   X.key(tL8 + 0.5, tL9, 'plate', (t) => [plateX(t) - 11 * kD, plY - 6 * kD, plateX(t) + 11 * kD, plY]);
   // ---------- V17 for his birthday, a friend carries in the cake (living_b_party, behind the couch) ----------
   const LB = 'living_b_party', t17 = tL9 - 0.3, fr17 = standOn(X, LB, 'behind', 'girlE', 'carry231', {}, 1), z17 = X.headZ(fr17, 380), hip17 = X.jointAt(fr17, 'carry231', 0, {}, 'H')[1] + 0.3 * fr17.r;
-  const cakeIn = (t) => { const a = X.jointAt(fr17, 'carry231', t - t17, {}, 'CF'), b = X.jointAt(fr17, 'carry231', t - t17, {}, 'CB'); return [(a[0] + b[0]) / 2, max(a[1], b[1]) + 0.15 * fr17.r]; }, cs17 = 1.15 * fr17.r / 34;
+  const cakeIn = (t) => { const a = X.jointAt(fr17, 'carry231', t - t17, {}, 'CF'), b = X.jointAt(fr17, 'carry231', t - t17, {}, 'CB'); return [(a[0] + b[0]) / 2, min(a[1], b[1]) - 0.12 * fr17.r]; }, cs17 = 1.35 * fr17.r / 34;
   const heldCake = (g, tl, v, t) => { const c = cakeIn(t); B.cake231(g, c[0], c[1], cs17, t); };
   X.whip(tL9, { dx: -150 });
   X.shot(LB, tL9, tCake, { label: '17 for his birthday: the friend brings the cake', cam: X.KC(tL9, [[tL9, fr17.hx, fr17.hy + 1.3 * fr17.r, z17 * 0.96], [tCake, fr17.hx, fr17.hy + 1.25 * fr17.r, z17 * 1.02]]),
-    people: [X.who('pal', fr17, [[t17, 'carry231', {}]], { clipBelow: hip17 })], fore: [layer(LB, 'couch')] });
-  X.key(tL9, tCake, 'cake', (t) => { const c = X.jointAt(fr17, 'carry231', t - t17, {}, 'CF'), s = 0.9 * fr17.r; return [c[0] - s, c[1] - 1.6 * s, c[0] + s, c[1] + 0.3 * s]; });
+    people: [X.who('pal', fr17, [[t17, 'carry231', {}]], { clipBelow: hip17 })], fore: [layer(LB, 'couch'), heldCake] });
+  X.key(tL9, tCake, 'cake', (t) => { const c = cakeIn(t); return [c[0] - 17 * cs17, c[1] - 32 * cs17, c[0] + 17 * cs17, c[1]]; });
   // ---------- V18 THE GAG (hard cut, music stops): the chicken-nugget cake on the coffee table, he laughs on the couch (living_a_party two-shot) ----------
   const LA = 'living_a_party', tbA = pt(LA, 'tableTop'), qH = seated(LA, 'couchHip', 'h231', 'laugh231', {}, 1), qF = seated(LA, 'couchHip2', 'guyD', 'grin231', {}, -1), pH = qH.p, pF = qF.p;
   const zG = min(X.headZ(pH, 330), 1080 / (abs(pF.hx - pH.hx) + 4.6 * pH.r)), cxG = (pH.hx + pF.hx) / 2, cyG = (pH.hy + pF.hy) / 2 + 1.4 * pH.r, cs18 = 2.2 * pH.r / 34, ckX = (pH.hx + pF.hx) / 2;
