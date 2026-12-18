@@ -70,9 +70,9 @@ export default function spec() {
   const jW = (p, act, o, t0, n = 'CF') => (t) => X.jointAt(p, act, t - t0, o, n);
   const HM = 0.45;
   // ---- word times (exact cloud words) ----
-  const c1 = w(1, 'and') - 0.05, c2 = w(1, "Here's") - 0.05, c3 = w(2, 'Out') - 0.05, c4 = w(2, 'mosquito') - 0.05, c5 = w(3, 'All') - 0.05, c6 = w(3, 'bleeds.') + 0.38;
+  const c1 = w(1, 'and') - 0.05, c2 = w(1, "Here's") - 0.05, c3 = w(2, 'Out') - 0.05, c4 = w(2, 'mosquito') - 0.05, c5 = w(3, 'All') - 0.05, c6 = w(3, 'bleeds') + 0.38;
   const c7 = w(4, 'slip') + 0.25, c8 = w(5, 'By') - 0.05, c9 = w(5, 'hot') - 0.05, c10 = w(6, 'He') - 0.05, c11 = w(6, 'and') - 0.05, c12 = w(7, 'In') - 0.05;
-  const c13 = w(7, 'gets') - 0.05, c14 = w(7, 'arm.') + 0.3, c15 = w(8, 'he') - 0.05, c16 = w(8, 'sweating,') - 0.05;
+  const c13 = w(7, 'gets') - 0.05, c14 = w(7, 'arm') + 0.3, c15 = w(8, 'he') - 0.05, c16 = w(8, 'sweating') - 0.05;
   // the bite on the live front ankle (plate px), drawn on top; scr = scratch lines, bl = the tiny blood dot
   const biteAt = (p, act, o, t0, scr, bl) => (g, tl, v, t) => { const A = X.jointAt(p, act, t - t0, o, 'AF'), r = p.rh || p.r; B.bump(g, A[0] + 0.05 * r * p.f, A[1] - 0.55 * r, 0.32 * r, 1, SKH, t, scr(t), bl(t)); };
   const biteKey = (p, act, o, t0) => (t) => { const A = X.jointAt(p, act, t - t0, o, 'AF'), r = p.rh || p.r; return [A[0] - 0.5 * r, A[1] - 1.0 * r, A[0] + 0.5 * r, A[1] - 0.1 * r]; };
@@ -88,23 +88,23 @@ export default function spec() {
   X.shot(E2, c1, c2, { label: '2 ended up in the ER (flash-forward)', so: { alarm: 1 }, cam: X.KC(c1, [[c1, p2.hx + 0.3 * p2.r, p2.hy + 0.9 * p2.r, z2 * 0.96], [c2, p2.hx + 0.3 * p2.r, p2.hy + 0.85 * p2.r, z2 * 1.05]]),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'er257', o2]], { clipBelow: p2.hy + 0.95 * p2.r }), front: true }], fore: [layer(E2, 'mid')] });
   // ---------- V3 "Here's why." (er2_w): the doctor reads a clipboard and looks up, worried (no SFX on Here's) ----------
-  const EW = 'er2_w', oD = { up: w(1, 'why.') - c2 }, pD = X.place(EW, 'nurse', 'doc', 'doc257', oD, 0.25, -1), zW = X.headZ(pD, 430), hD = jW(pD, 'doc257', oD, c2), sC = 1.15 * pD.r;
+  const EW = 'er2_w', oD = { up: w(1, 'why') - c2 }, pD = X.place(EW, 'nurse', 'doc', 'doc257', oD, 0.25, -1), zW = X.headZ(pD, 430), hD = jW(pD, 'doc257', oD, c2), sC = 1.15 * pD.r;
   X.whip(c2, { dx: -150 });
   X.shot(EW, c2, c3, { label: "3 here's why (the doctor reads the chart, looks up)", cam: X.KC(c2, [[c2, pD.hx - 0.7 * pD.r, pD.hy + 0.9 * pD.r, zW * 0.97], [c3, pD.hx - 0.7 * pD.r, pD.hy + 0.85 * pD.r, zW * 1.03]]),
     people: [X.who('doc', pD, [[c2, 'doc257', oD]], { clipBelow: pD.hy + 3.45 * pD.r })], fore: [layer(EW, 'mid'), (g, tl, v, t) => { const h = hD(t); B.clipboard(g, h[0], h[1] - 0.42 * sC, sC, t); }] });
   X.key(c2, c3, 'clipboard', (t) => { const h = hD(t); return [h[0] - 0.4 * sC, h[1] - 0.95 * sC, h[0] + 0.4 * sC, h[1] + 0.1 * sC]; });
   // ---------- V4 "Out in the backyard," (yard_a_dusk): at the gingham table under the string lights, a mosquito buzzes by, he swats ----------
-  const YD = 'yard_a_dusk', o4 = { at: w(2, 'backyard,') - c3 }, q4 = seated(YD, 'tblHip', 'hero', 'swat257', o4), p4 = q4.p, z4 = X.headZ(p4, 420);
+  const YD = 'yard_a_dusk', o4 = { at: w(2, 'backyard') - c3 }, q4 = seated(YD, 'tblHip', 'hero', 'swat257', o4), p4 = q4.p, z4 = X.headZ(p4, 420);
   X.whip(c3, { dx: 150 });
   X.shot(YD, c3, c4, { label: '4 out in the backyard at dusk (he swats a mosquito)', cam: X.KC(c3, [[c3, p4.hx + 0.3 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.97], [c4, p4.hx + 0.35 * p4.r, p4.hy + 1.3 * p4.r, z4 * 1.05]]),
     people: [X.who('me', p4, [[c3, 'swat257', q4.o]])], fore: [layer(YD, 'patio'), (g, tl, v, t) => { const r = p4.r, u = t - c3; B.mosquito(g, p4.hx + 2.2 * r * p4.f + 0.5 * r * sin(u * 5), p4.hy - 0.4 * r + 0.4 * r * cos(u * 7), 0.75 * r, t, 0.2 * sin(u * 3)); }] });
   X.key(c3, c4, 'mosquito', (t) => { const r = p4.r, u = t - c3, x = p4.hx + 2.2 * r * p4.f + 0.5 * r * sin(u * 5), y = p4.hy - 0.4 * r + 0.4 * r * cos(u * 7); return [x - 0.5 * r, y - 0.5 * r, x + 0.4 * r, y + 0.45 * r]; });
   // ---------- V5 [board] "a mosquito bites him on the ankle.": it lands above his sock, bites on 'bites', a pink bump rises ----------
   X.whip(c4, { zoom: 0.16 });
-  X.board(B.biteBoard, c4, c5, { label: '5 board: the mosquito bites his ankle', bg: '#F28A5A', diagram: false, o: { skin: SKH, biteAt: w(2, 'bites') - c4, offAt: w(2, 'ankle.') - c4 + 0.25 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 560, 1000, 1.08]], false) });
+  X.board(B.biteBoard, c4, c5, { label: '5 board: the mosquito bites his ankle', bg: '#F28A5A', diagram: false, o: { skin: SKH, biteAt: w(2, 'bites') - c4, offAt: w(2, 'ankle') - c4 + 0.25 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 560, 1000, 1.08]], false) });
   // ---------- V6 "All night in bed, he scratches it until it bleeds." (bed_teen_s_dark): night, the same knee-up scratching, harder; a tiny red dot on 'bleeds' ----------
   const BD = 'bed_teen_s_dark', o6 = { sp: 19, ex: 'pain' }, q6 = sit(BD, { p: X.place(BD, 'seat', 'hero', 'scratch257', { seated: 1, ...o6 }, 0.25, -1, { by: 'hip' }), act: 'scratch257', o: { seated: 1, ...o6 } }), p6 = q6.p, z6 = X.headZ(p6, 360);
-  const tB = w(3, 'bleeds.');
+  const tB = w(3, 'bleeds');
   X.whip(c5, { dx: -150 });
   X.shot(BD, c5, c6, { label: '6 all night in bed he scratches until it bleeds', so: { night: 1 }, cam: X.KC(c5, [[c5, p6.hx + 0.7 * p6.r * p6.f, p6.hy + 380 / z6, z6 * 0.96], [c6, p6.hx + 0.8 * p6.r * p6.f, p6.hy + 380 / (z6 * 1.06), z6 * 1.06]]),
     people: [X.who('me', p6, [[c5 - 0.5, 'scratch257', q6.o]])] });
@@ -128,7 +128,7 @@ export default function spec() {
   X.key(c8, c9, 'shin', (t) => { const [K, A] = legAt(t), r = p9.rh || p9.r; return [min(K[0], A[0]) - 0.5 * r, min(K[1], A[1]) - 0.5 * r, max(K[0], A[0]) + 0.5 * r, max(K[1], A[1]) + 0.3 * r]; });
   // ---------- V10 [board] "hot to the touch.": heat waves off the puffy shin; a fingertip touches it and jerks back ----------
   X.whip(c9, { zoom: 0.16 });
-  X.board(B.hotBoard, c9, c10, { label: '10 board: hot to the touch', bg: '#F4E9DC', diagram: false, o: { skin: SKH, touchAt: w(5, 'touch.') - c9 - 0.15 }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 1000, 1.07]], false) });
+  X.board(B.hotBoard, c9, c10, { label: '10 board: hot to the touch', bg: '#F4E9DC', diagram: false, o: { skin: SKH, touchAt: w(5, 'touch') - c9 - 0.15 }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 1000, 1.07]], false) });
   // ---------- V11 "He tries to walk to the kitchen," (kitchen_f): hobbling in, wincing, reaching for the chair ----------
   const KF = 'kitchen_f', cb = pt(KF, 'chairBack'), p11 = X.place(KF, [-1.45, 1.49, -0.7], 'hero', 'limp257', {}, HM, 1), z11 = X.headZ(p11, 380);
   const ST = { tgt: [(cb[0] - p11.x) / (p11.sc * p11.f), (cb[1] - p11.y) / p11.sc] };
@@ -136,7 +136,7 @@ export default function spec() {
   X.shot(KF, c10, c11, { label: '11 he tries to walk to the kitchen (limping)', cam: X.KC(c10, [[c10, p11.hx - 0.2 * p11.r, p11.hy + 1.6 * p11.r, z11 * 0.95], [c11, p11.hx - 0.1 * p11.r, p11.hy + 1.5 * p11.r, z11 * 1.02]]),
     people: [X.who('me', p11, [[c10 - 0.3, 'limp257', ST]])], fore: [layer(KF, 'chair')] });
   // ---------- V12 "and the pain drops him to the floor." (kitchen_w): wobbling, the leg gives on 'drops', down on 'floor' (shake) ----------
-  const KW = 'kitchen_w', SPOT = [-0.6, 0.087, -0.9], tDr = w(6, 'drops'), tFl = w(6, 'floor.'), FA = { at: tFl - 0.6 - c11 }, p12 = X.place(KW, [SPOT[0], 0.71, SPOT[2]], 'hero', 'fall257', FA, HM, 1, { by: 'hip' }), z12 = X.headZ(p12, 300);
+  const KW = 'kitchen_w', SPOT = [-0.6, 0.087, -0.9], tDr = w(6, 'drops'), tFl = w(6, 'floor'), FA = { at: tFl - 0.6 - c11 }, p12 = X.place(KW, [SPOT[0], 0.71, SPOT[2]], 'hero', 'fall257', FA, HM, 1, { by: 'hip' }), z12 = X.headZ(p12, 300);
   const lie = (p, act, o, tt) => { const Q = ['Hd', 'S', 'H', 'KF', 'AF', 'AB', 'CF', 'CB'].map((n) => X.jointAt(p, act, tt, o, n)), h = Q[0], xs = Q.map((q) => q[0]).concat([h[0] - 1.1 * p.r, h[0] + 1.1 * p.r]), ys = Q.map((q) => q[1]).concat([h[1] - 1.1 * p.r, h[1] + 1.1 * p.r]), x0 = min(...xs), x1 = max(...xs), y0 = min(...ys), y1 = max(...ys);
     return { cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, z: min(X.headZ(p, 310), 1040 / (x1 - x0)) }; }, m12 = lie(p12, 'fall257', FA, 3);
   X.shake(tFl + 0.04, 24, 0.4);
@@ -171,7 +171,7 @@ export default function spec() {
   X.tops(c15, c16, [winter(p16, 'hot257', q16.o, c15, () => 0.6)]);
   // ---------- V17 "sweating, while his friends eat burgers." (yard_a two-shot): a friend nearer (main subject) bites a burger, he pours sweat, a 2nd friend eats too ----------
   const hip = pt(YA, 'tblHip'), m = ppm(YA, 'tblHip'), r0 = p16.r;
-  const oF1 = { bites: [w(8, 'eat') + 0.1 - c16] }, oF2 = { bites: [w(8, 'burgers.') + 0.15 - c16] };
+  const oF1 = { bites: [w(8, 'eat') + 0.1 - c16] }, oF2 = { bites: [w(8, 'burgers') + 0.15 - c16] };
   const qF1 = seated(YA, [hip[0] - 2.55 * r0, hip[1] + 0.25 * r0, m * 1.08], 'fr1', 'eat257', oF1, 1), pF1 = qF1.p;
   const qH = seated(YA, 'tblHip', 'heroW', 'hot257', {}, -1), pH = qH.p;
   const qF2 = seated(YA, [hip[0] + 2.35 * r0, hip[1] - 0.2 * r0, m * 0.92], 'fr2', 'eat257', oF2, -1), pF2 = qF2.p;
@@ -181,7 +181,7 @@ export default function spec() {
   X.shot(YA, c16, END, { label: '17 sweating while his friends eat burgers (two-shot)', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.99], [END, cx17, cy17 - 10, z17 * 1.03]]),
     people: [X.who('f1', pF1, [[c16, 'eat257', qF1.o]]), X.who('me', pH, [[c16, 'hot257', qH.o]]), X.who('f2', pF2, [[c16, 'eat257', qF2.o]])],
     fore: [layer(YA, 'patio'), bur(pF1, qF1.o, (t) => (t > c16 + oF1.bites[0] ? 1 : 0)), bur(pF2, qF2.o, (t) => (t > c16 + oF2.bites[0] ? 1 : 0))] });
-  X.tops(c16, END, [winter(pH, 'hot257', qH.o, c16, (t) => 0.6 + 0.4 * ss((t - w(8, 'sweating,')) / 0.3))]);
+  X.tops(c16, END, [winter(pH, 'hot257', qH.o, c16, (t) => 0.6 + 0.4 * ss((t - w(8, 'sweating')) / 0.3))]);
   X.key(c16, END, 'burger', (t) => { const h = X.jointAt(pF1, 'eat257', t - c16, qF1.o, 'CF'), s = 0.95 * pF1.r; return [h[0] - 0.5 * s, h[1] - 0.6 * s, h[0] + 0.6 * s, h[1] + 0.25 * s]; });
   // ---------- plates: the ER alarm glow + seats ----------
   const alarm = (ang) => (g, tl, v, so, t) => { (SE[ang] || []).forEach((f) => f()); const M = pt(ang, 'monitor'); if (so.alarm && M) glow(g, M[0], M[1], 300, 'rgba(255,40,40,0.9)', 0.3 + 0.3 * (sin(t * 12) > 0 ? 1 : 0)); };
@@ -190,6 +190,6 @@ export default function spec() {
   X.caps({ em: ['scratched', 'bug', 'bite', 'er.', 'backyard,', 'mosquito', 'ankle.', 'night', 'scratches', 'bleeds.', 'germs', 'fingernails', 'cut.', 'morning,', 'swollen', 'hot', 'kitchen,', 'pain', 'floor.', 'antibiotics', 'needle', 'summer,', 'winter', 'coat,', 'sweating,', 'burgers.'],
     yAt: (t) => (t > c8 - 0.05 && t < c9 + 0.05 ? 1720 : 1480) });
   X.sf(c1 - 0.1, 'whoosh', -12); X.sf(c1 + 0.1, 'beep', -14); X.sf(c1 + 0.5, 'beep', -14); X.sf(c6 - 0.1, 'whoosh', -12);
-  X.sf(w(2, 'bites') + 0.05, 'squish', -16); X.sf(tFl + 0.02, 'thump', -10); X.sf(w(5, 'touch.') - 0.1, 'sizzle', -16); X.sf(c15, 'lowhit', -9);
+  X.sf(w(2, 'bites') + 0.05, 'squish', -16); X.sf(tFl + 0.02, 'thump', -10); X.sf(w(5, 'touch') - 0.1, 'sizzle', -16); X.sf(c15, 'lowhit', -9);
   return X.done({ music: { t0: 0, t1: c15 }, beds: [[0, c1, 'room'], [c1, c3, 'ward']] });
 }
