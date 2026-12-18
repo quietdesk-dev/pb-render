@@ -1,0 +1,607 @@
+{
+ "s248_001": {
+  "start": 0.0,
+  "end": 3.735,
+  "onsets": [],
+  "text": "This guy scrolled in bed, and his eye went blind. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "scrolled",
+    0.576,
+    0.976
+   ],
+   [
+    "in",
+    1.026,
+    1.126
+   ],
+   [
+    "bed,",
+    1.176,
+    1.426
+   ],
+   [
+    "and",
+    1.476,
+    1.551
+   ],
+   [
+    "his",
+    1.576,
+    1.701
+   ],
+   [
+    "eye",
+    1.776,
+    2.026
+   ],
+   [
+    "went",
+    2.076,
+    2.2
+   ],
+   [
+    "blind.",
+    2.251,
+    2.73
+   ],
+   [
+    "Here's",
+    3.001,
+    3.226
+   ],
+   [
+    "why.",
+    3.301,
+    3.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s248_002": {
+  "start": 3.735,
+  "end": 7.295,
+  "onsets": [],
+  "text": "At two in the morning, he's lying on his side, scrolling in the dark.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.051,
+    4.126
+   ],
+   [
+    "two",
+    4.201,
+    4.351
+   ],
+   [
+    "in",
+    4.376,
+    4.476
+   ],
+   [
+    "the",
+    4.476,
+    4.526
+   ],
+   [
+    "morning,",
+    4.576,
+    4.876
+   ],
+   [
+    "he's",
+    4.951,
+    5.101
+   ],
+   [
+    "lying",
+    5.151,
+    5.451
+   ],
+   [
+    "on",
+    5.526,
+    5.576
+   ],
+   [
+    "his",
+    5.601,
+    5.701
+   ],
+   [
+    "side,",
+    5.776,
+    6.151
+   ],
+   [
+    "scrolling",
+    6.251,
+    6.726
+   ],
+   [
+    "in",
+    6.751,
+    6.851
+   ],
+   [
+    "the",
+    6.851,
+    6.901
+   ],
+   [
+    "dark.",
+    6.951,
+    7.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s248_003": {
+  "start": 7.295,
+  "end": 10.645,
+  "onsets": [],
+  "text": "One eye is in the pillow. The other is on the bright screen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    7.751,
+    7.926
+   ],
+   [
+    "eye",
+    7.976,
+    8.226
+   ],
+   [
+    "is",
+    8.276,
+    8.351
+   ],
+   [
+    "in",
+    8.376,
+    8.476
+   ],
+   [
+    "the",
+    8.476,
+    8.526
+   ],
+   [
+    "pillow.",
+    8.576,
+    8.94
+   ],
+   [
+    "The",
+    9.076,
+    9.126
+   ],
+   [
+    "other",
+    9.226,
+    9.426
+   ],
+   [
+    "is",
+    9.526,
+    9.626
+   ],
+   [
+    "on",
+    9.701,
+    9.801
+   ],
+   [
+    "the",
+    9.801,
+    9.851
+   ],
+   [
+    "bright",
+    9.901,
+    10.176
+   ],
+   [
+    "screen.",
+    10.226,
+    10.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s248_004": {
+  "start": 10.645,
+  "end": 14.435,
+  "onsets": [],
+  "text": "When he finally puts the phone down, one eye sees nothing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    11.051,
+    11.151
+   ],
+   [
+    "he",
+    11.176,
+    11.251
+   ],
+   [
+    "finally",
+    11.326,
+    11.75
+   ],
+   [
+    "puts",
+    11.801,
+    12.001
+   ],
+   [
+    "the",
+    12.051,
+    12.101
+   ],
+   [
+    "phone",
+    12.176,
+    12.451
+   ],
+   [
+    "down,",
+    12.501,
+    12.826
+   ],
+   [
+    "one",
+    12.901,
+    13.051
+   ],
+   [
+    "eye",
+    13.101,
+    13.276
+   ],
+   [
+    "sees",
+    13.351,
+    13.601
+   ],
+   [
+    "nothing.",
+    13.651,
+    13.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s248_005": {
+  "start": 14.435,
+  "end": 18.225,
+  "onsets": [],
+  "text": "He panics and runs to his parents' room, bumping into the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.735,
+    14.81
+   ],
+   [
+    "panics",
+    14.885,
+    15.285
+   ],
+   [
+    "and",
+    15.335,
+    15.41
+   ],
+   [
+    "runs",
+    15.485,
+    15.81
+   ],
+   [
+    "to",
+    15.86,
+    15.91
+   ],
+   [
+    "his",
+    15.935,
+    16.05
+   ],
+   [
+    "parents'",
+    16.11,
+    16.435
+   ],
+   [
+    "room,",
+    16.51,
+    16.81
+   ],
+   [
+    "bumping",
+    16.885,
+    17.185
+   ],
+   [
+    "into",
+    17.21,
+    17.36
+   ],
+   [
+    "the",
+    17.385,
+    17.46
+   ],
+   [
+    "door.",
+    17.535,
+    17.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s248_006": {
+  "start": 18.225,
+  "end": 21.525,
+  "onsets": [],
+  "text": "That eye got so used to the bright screen, it can't see in the dark.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    18.26,
+    18.36
+   ],
+   [
+    "eye",
+    18.385,
+    18.535
+   ],
+   [
+    "got",
+    18.585,
+    18.785
+   ],
+   [
+    "so",
+    18.835,
+    18.96
+   ],
+   [
+    "used",
+    19.01,
+    19.185
+   ],
+   [
+    "to",
+    19.21,
+    19.235
+   ],
+   [
+    "the",
+    19.285,
+    19.335
+   ],
+   [
+    "bright",
+    19.385,
+    19.66
+   ],
+   [
+    "screen,",
+    19.735,
+    20.135
+   ],
+   [
+    "it",
+    20.21,
+    20.26
+   ],
+   [
+    "can't",
+    20.31,
+    20.585
+   ],
+   [
+    "see",
+    20.66,
+    20.835
+   ],
+   [
+    "in",
+    20.86,
+    20.96
+   ],
+   [
+    "the",
+    20.96,
+    21.01
+   ],
+   [
+    "dark.",
+    21.06,
+    21.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s248_007": {
+  "start": 21.525,
+  "end": 24.095,
+  "onsets": [],
+  "text": "Minutes later, his sight slowly comes back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Minutes",
+    21.885,
+    22.16
+   ],
+   [
+    "later,",
+    22.21,
+    22.51
+   ],
+   [
+    "his",
+    22.585,
+    22.685
+   ],
+   [
+    "sight",
+    22.76,
+    23.01
+   ],
+   [
+    "slowly",
+    23.085,
+    23.435
+   ],
+   [
+    "comes",
+    23.485,
+    23.735
+   ],
+   [
+    "back.",
+    23.785,
+    24.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s248_008": {
+  "start": 24.095,
+  "end": 28.0,
+  "onsets": [],
+  "text": "The next night, he looks up what happened. In bed. With one eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.46,
+    24.51
+   ],
+   [
+    "next",
+    24.56,
+    24.81
+   ],
+   [
+    "night,",
+    24.86,
+    25.06
+   ],
+   [
+    "he",
+    25.11,
+    25.185
+   ],
+   [
+    "looks",
+    25.235,
+    25.41
+   ],
+   [
+    "up",
+    25.435,
+    25.585
+   ],
+   [
+    "what",
+    25.635,
+    25.735
+   ],
+   [
+    "happened.",
+    25.785,
+    26.22
+   ],
+   [
+    "In",
+    26.46,
+    26.56
+   ],
+   [
+    "bed.",
+    26.61,
+    26.94
+   ],
+   [
+    "With",
+    27.185,
+    27.335
+   ],
+   [
+    "one",
+    27.385,
+    27.56
+   ],
+   [
+    "eye.",
+    27.61,
+    27.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
