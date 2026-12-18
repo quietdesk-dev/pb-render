@@ -64,7 +64,7 @@ function bedBody(a, C, H0, d2, kpm) {
   return (g, tl, view, t) => {
     if (a.from != null && tl < a.from) return; if (a.until != null && tl > a.until) return;
     let H; try { H = headAt(a, tl); } catch (e) { return; }
-    const P = H.P, br = P.breath != null ? P.breath : 0.5 + 0.5 * sin(tl * 2 * PI / 3.4), lift = [0, -0.05 * r * br];
+    const P = H.P, br = P.breath != null ? P.breath : 0.5 + 0.5 * sin(tl * 2 * PI / 3.4), lift = [0, -0.07 * r * br];
     const N = add(H.h, dn, 0.95 * r), Sc = add(N, a1, 0.25 * r);
     g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
     // 1 the pillow dent: a soft shadow under + behind the head
