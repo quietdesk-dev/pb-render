@@ -189,7 +189,7 @@ function neckline(g, C, P) {   // torso frame (hip = 0, up = -y); the neck's cen
   crew(dip); g.fillStyle = NECK_SK(C); g.fill();
   const U = (o, col, lw) => { g.beginPath(); g.moveTo(x0 - o, -73.5); g.quadraticCurveTo(0.5, -73.5 + 2 * dip + 2 * o, x1 + o, -73.5); g.lineWidth = lw; g.strokeStyle = col; g.lineCap = 'round'; g.stroke(); };
   U(1.3, shade(top, k === 'hoodie' ? -0.2 : -0.1), k === 'hoodie' ? 3.4 : 2.4); U(0, rim, 1.3);   // the ribbed collar band + its edge
-  if (k === 'hoodie') for (const x of [-3, 6]) { line(g, [[x, -69 + dip * 0.4], [x + 1, -52]], '#F2F5F5', 1.4); circ(g, x + 1, -51, 1.3, '#F2F5F5'); }   // the right string sits exactly on people.js's own hoodie string (no double)
+  if (k === 'hoodie') for (const x of [-3, 6.5]) { line(g, [[x, -69 + dip * 0.4], [x + 0.4, -56]], '#F2F5F5', 1.3); circ(g, x + 0.4, -55.2, 1.3, '#F2F5F5'); }
   if (COLLAR.has(k)) { for (const sx of [-1, 1]) { const xe = sx < 0 ? x0 - 1.2 : x1 + 1.2, P3 = [[xe, -74.5], [0.5 + sx * 1.2, -67.5 + dip], [xe + sx * 5.5, -67]]; poly(g, P3, shade(top, -0.05)); line(g, [...P3, P3[0]], rim, 0.9); }
     if (k === 'polo') for (const y of [-63, -58]) circ(g, 0.8, y, 0.9, '#F4F4EE'); }
 }

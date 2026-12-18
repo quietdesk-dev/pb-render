@@ -454,13 +454,13 @@ export function armS(J, P, C, sd) { if (C.look !== 'real') return J.S; const wd 
 export const ARMFIX = { on: true };
 export function armE(J, P, C, sd) { const E0 = J['E' + sd]; if (C.look !== 'real' || !ARMFIX.on) return E0;
   const S = armS(J, P, C, sd), W = J['W' + sd], a = LEN.ua, b = LEN.fa, d = hypot(W[0] - S[0], W[1] - S[1]) || 1e-3, ux = (W[0] - S[0]) / d, uy = (W[1] - S[1]) / d;
-  const St = [S[0] + ux * d * a / (a + b), S[1] + uy * d * a / (a + b)], kS = sm((d - 0.86 * (a + b)) / (0.13 * (a + b)));   // near / past full reach: ease into a straight arm
+  const St = [S[0] + ux * d * a / (a + b), S[1] + uy * d * a / (a + b)], kS = sm((d - 0.76 * (a + b)) / (0.23 * (a + b)));   // near / past full reach: ease into a straight arm
   if (kS >= 1) return St;
   // the comfortable elbow point Q: a little below the shoulder, slightly out from the body (torso frame: out = +-x, down = +y). The forearm keeps its true
   // length; the elbow is the point of the forearm circle around the wrist nearest Q, so the UPPER arm can look shorter (it points toward the camera),
   // as in a front view. Every step is continuous in the wrist (no side flips, no pops).
-  const c = cos(P.lean), s = sin(P.lean), o = sd === 'F' ? 1 : -1, qx = 0.35 * o * c - s, qy = 0.35 * o * s + c, qn = hypot(qx, qy), K = 14, Q = [S[0] + qx / qn * K, S[1] + qy / qn * K];
-  const vx = Q[0] - W[0], vy = Q[1] - W[1], vn = hypot(vx, vy) || 1e-3, fl = b * min(1, vn / 10); let E = [W[0] + vx / vn * fl, W[1] + vy / vn * fl];   // a hand right at Q (by the armpit): the forearm points at the camera (shorter), never a spin
+  const c = cos(P.lean), s = sin(P.lean), o = sd === 'F' ? 1 : -1, qx = 0.35 * o * c - s, qy = 0.35 * o * s + c, qn = hypot(qx, qy), K = 28, Q = [S[0] + qx / qn * K, S[1] + qy / qn * K];
+  const vx = Q[0] - W[0], vy = Q[1] - W[1], vn = hypot(vx, vy) || 1e-3, fl = min(b, vn); let E = [W[0] + vx / vn * fl, W[1] + vy / vn * fl];   // K1b: never past Q (a hand on the belly keeps the elbow at the waist side, not up at the shoulder)   // a hand right at Q (by the armpit): the forearm points at the camera (shorter), never a spin
   const es = hypot(E[0] - S[0], E[1] - S[1]); if (es > a) E = [S[0] + (E[0] - S[0]) * a / es, S[1] + (E[1] - S[1]) * a / es];   // past the upper arm's reach: pull it in along its own line (the forearm then points at / away from the camera)
   return kS > 0 ? [lerp(E[0], St[0], kS), lerp(E[1], St[1], kS)] : E; }
 export function drawPerson(g, a, t, opt = {}) {
