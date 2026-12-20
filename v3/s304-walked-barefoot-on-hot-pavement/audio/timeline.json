@@ -1,0 +1,652 @@
+{
+ "s304_001": {
+  "start": 0.0,
+  "end": 3.535,
+  "onsets": [],
+  "text": "This girl walked barefoot, and her feet got burned. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "walked",
+    0.551,
+    0.78
+   ],
+   [
+    "barefoot,",
+    0.851,
+    1.201
+   ],
+   [
+    "and",
+    1.251,
+    1.326
+   ],
+   [
+    "her",
+    1.351,
+    1.426
+   ],
+   [
+    "feet",
+    1.501,
+    1.67
+   ],
+   [
+    "got",
+    1.776,
+    1.976
+   ],
+   [
+    "burned.",
+    2.026,
+    2.4
+   ],
+   [
+    "Here's",
+    2.751,
+    3.001
+   ],
+   [
+    "why.",
+    3.076,
+    3.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s304_002": {
+  "start": 3.535,
+  "end": 7.365,
+  "onsets": [],
+  "text": "She hops out of the car at a baking parking lot, no shoes on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.851,
+    3.926
+   ],
+   [
+    "hops",
+    3.976,
+    4.251
+   ],
+   [
+    "out",
+    4.301,
+    4.351
+   ],
+   [
+    "of",
+    4.401,
+    4.426
+   ],
+   [
+    "the",
+    4.451,
+    4.501
+   ],
+   [
+    "car",
+    4.576,
+    4.901
+   ],
+   [
+    "at",
+    4.951,
+    4.976
+   ],
+   [
+    "a",
+    4.976,
+    5.101
+   ],
+   [
+    "baking",
+    5.101,
+    5.426
+   ],
+   [
+    "parking",
+    5.476,
+    5.851
+   ],
+   [
+    "lot,",
+    5.901,
+    6.126
+   ],
+   [
+    "no",
+    6.201,
+    6.376
+   ],
+   [
+    "shoes",
+    6.451,
+    6.701
+   ],
+   [
+    "on.",
+    6.751,
+    7.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s304_003": {
+  "start": 7.365,
+  "end": 11.305,
+  "onsets": [],
+  "text": "The blacktop is way hotter than the air. It burns her feet in seconds.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.401,
+    7.451
+   ],
+   [
+    "blacktop",
+    7.501,
+    8.051
+   ],
+   [
+    "is",
+    8.101,
+    8.201
+   ],
+   [
+    "way",
+    8.276,
+    8.476
+   ],
+   [
+    "hotter",
+    8.526,
+    8.826
+   ],
+   [
+    "than",
+    8.876,
+    8.951
+   ],
+   [
+    "the",
+    8.976,
+    9.076
+   ],
+   [
+    "air.",
+    9.151,
+    9.42
+   ],
+   [
+    "It",
+    9.726,
+    9.801
+   ],
+   [
+    "burns",
+    9.851,
+    10.101
+   ],
+   [
+    "her",
+    10.126,
+    10.201
+   ],
+   [
+    "feet",
+    10.276,
+    10.451
+   ],
+   [
+    "in",
+    10.501,
+    10.601
+   ],
+   [
+    "seconds.",
+    10.676,
+    11.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s304_004": {
+  "start": 11.305,
+  "end": 14.025,
+  "onsets": [],
+  "text": "She yelps and hops from one foot to the other.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    11.426,
+    11.501
+   ],
+   [
+    "yelps",
+    11.576,
+    11.901
+   ],
+   [
+    "and",
+    11.951,
+    12.026
+   ],
+   [
+    "hops",
+    12.101,
+    12.401
+   ],
+   [
+    "from",
+    12.451,
+    12.601
+   ],
+   [
+    "one",
+    12.651,
+    12.826
+   ],
+   [
+    "foot",
+    12.901,
+    13.076
+   ],
+   [
+    "to",
+    13.126,
+    13.176
+   ],
+   [
+    "the",
+    13.201,
+    13.301
+   ],
+   [
+    "other.",
+    13.351,
+    13.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s304_005": {
+  "start": 14.025,
+  "end": 17.795,
+  "onsets": [],
+  "text": "A stranger drops his jacket on the ground so she can stand on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    14.274,
+    14.434
+   ],
+   [
+    "stranger",
+    14.434,
+    14.934
+   ],
+   [
+    "drops",
+    14.984,
+    15.284
+   ],
+   [
+    "his",
+    15.309,
+    15.434
+   ],
+   [
+    "jacket",
+    15.484,
+    15.834
+   ],
+   [
+    "on",
+    15.884,
+    15.984
+   ],
+   [
+    "the",
+    15.984,
+    16.034
+   ],
+   [
+    "ground",
+    16.084,
+    16.459
+   ],
+   [
+    "so",
+    16.509,
+    16.609
+   ],
+   [
+    "she",
+    16.659,
+    16.734
+   ],
+   [
+    "can",
+    16.759,
+    16.859
+   ],
+   [
+    "stand",
+    16.909,
+    17.234
+   ],
+   [
+    "on",
+    17.259,
+    17.409
+   ],
+   [
+    "it.",
+    17.459,
+    17.509
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s304_006": {
+  "start": 17.795,
+  "end": 20.795,
+  "onsets": [],
+  "text": "By night, big blisters cover the bottoms of both feet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    17.984,
+    18.134
+   ],
+   [
+    "night,",
+    18.184,
+    18.38
+   ],
+   [
+    "big",
+    18.584,
+    18.759
+   ],
+   [
+    "blisters",
+    18.809,
+    19.23
+   ],
+   [
+    "cover",
+    19.284,
+    19.534
+   ],
+   [
+    "the",
+    19.584,
+    19.634
+   ],
+   [
+    "bottoms",
+    19.684,
+    20.084
+   ],
+   [
+    "of",
+    20.109,
+    20.184
+   ],
+   [
+    "both",
+    20.234,
+    20.484
+   ],
+   [
+    "feet.",
+    20.559,
+    20.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s304_007": {
+  "start": 20.795,
+  "end": 24.765,
+  "onsets": [],
+  "text": "The doctor says they're second-degree burns, like she touched a hot stove.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.159,
+    21.209
+   ],
+   [
+    "doctor",
+    21.259,
+    21.584
+   ],
+   [
+    "says",
+    21.659,
+    21.859
+   ],
+   [
+    "they're",
+    21.909,
+    22.084
+   ],
+   [
+    "second-degree",
+    22.184,
+    22.884
+   ],
+   [
+    "burns,",
+    22.934,
+    23.309
+   ],
+   [
+    "like",
+    23.359,
+    23.484
+   ],
+   [
+    "she",
+    23.534,
+    23.609
+   ],
+   [
+    "touched",
+    23.659,
+    23.934
+   ],
+   [
+    "a",
+    23.959,
+    23.984
+   ],
+   [
+    "hot",
+    24.034,
+    24.284
+   ],
+   [
+    "stove.",
+    24.334,
+    24.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s304_008": {
+  "start": 24.765,
+  "end": 27.395,
+  "onsets": [],
+  "text": "For a week, she gets around on crutches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    25.209,
+    25.334
+   ],
+   [
+    "a",
+    25.334,
+    25.434
+   ],
+   [
+    "week,",
+    25.434,
+    25.69
+   ],
+   [
+    "she",
+    25.834,
+    25.909
+   ],
+   [
+    "gets",
+    25.959,
+    26.159
+   ],
+   [
+    "around",
+    26.209,
+    26.459
+   ],
+   [
+    "on",
+    26.534,
+    26.634
+   ],
+   [
+    "crutches.",
+    26.684,
+    27.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s304_009": {
+  "start": 27.395,
+  "end": 30.36,
+  "onsets": [],
+  "text": "Next summer, she wears snow boots to the pool party.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Next",
+    27.634,
+    27.859
+   ],
+   [
+    "summer,",
+    27.909,
+    28.184
+   ],
+   [
+    "she",
+    28.259,
+    28.334
+   ],
+   [
+    "wears",
+    28.384,
+    28.584
+   ],
+   [
+    "snow",
+    28.684,
+    29.009
+   ],
+   [
+    "boots",
+    29.084,
+    29.359
+   ],
+   [
+    "to",
+    29.409,
+    29.459
+   ],
+   [
+    "the",
+    29.484,
+    29.534
+   ],
+   [
+    "pool",
+    29.584,
+    29.8
+   ],
+   [
+    "party.",
+    29.859,
+    30.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
