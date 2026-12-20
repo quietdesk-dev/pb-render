@@ -9,7 +9,7 @@ import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, C
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards312.js';
 import '../lib/boards282.js';   // registers the brush282 prop
-const ANG = ['bed_teen_b', 'bed_door', 'bath_m', 'bed_teen_a', 'living_v', 'kitchen_c', 'yard_a', 'street_b', 'living_b'];
+const ANG = ['bed_teen_b', 'bed_door', 'bath_m', 'bed_teen_a', 'bed_teen_s', 'living_a', 'kitchen_c', 'yard_a', 'street_b', 'living_b'];
 const X = await S0('s312-slept-with-door-open', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyB, hair: 'quiff', beard: null, s: 0.98 };   // a TEEN: no beard, no bald head
@@ -31,17 +31,17 @@ export default function spec() {
     people: [{ ...X.who('me', p1, [[-1, 'sw312', o1]], { clipBelow: p1.hy + 1.5 * p1.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- 1b "open and almost died. Here's why." (bed_door): the bedroom door, wide open, a warm glow ----------
   const BD = 'bed_door', dr = pt(BD, 'door');
-  X.shot(BD, c1, c2, { label: '1b his door open (bed_door insert: the bedroom door wide open, glowing)', cam: X.KC(c1, [[c1, 817, 1480, 1.55], [c2, 817, 1440, 1.72]]), people: [], fore: [layer(BD, 'foot')] });
+  X.shot(BD, c1, c2, { label: '1b his door open (bed_door insert: the bedroom door wide open, glowing)', cam: X.KC(c1, [[c1, 817, 1340, 1.2], [c2, 817, 1330, 1.38]]), people: [], fore: [layer(BD, 'foot')] });
   // ---------- 2a "He goes to bed like always," (bath_m): brushing his teeth ----------
   const BM = 'bath_m', o2 = PS('eat', { prop: 'brush282', at: -0.5, bites: 3, ex: 'tired', sw: 1.5 }), p2 = standOn(X, BM, 'mir', 'hero', 'sw312', o2, 1), z2 = X.headZ(p2, 430);
   X.shot(BM, c2, c2b, { label: '2a he goes to bed like always (bathroom mirror: brushing his teeth)', cam: push(c2, c2b, p2.hx + 0.1 * p2.r, p2.hy + 1.2 * p2.r, z2 * 0.97, 1.13), people: [X.who('me', p2, [[c2 - 1, 'sw312', o2]])], fore: [layer(BM, 'vanity')] });
   // ---------- 2b "door wide open." (bed_teen_a): he sits on the bed edge, sleepy ----------
   const BE = 'bed_teen_a', o3 = PS('sitChair', { seated: 1, furn: false, ex: 'tired', sw: 1.2 }), q3 = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw312', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 420);
   X.shot(BE, c2b, c3, { label: '2b door wide open (bed edge, sleepy)', cam: push(c2b, c3, p3.hx + 0.1 * p3.r, p3.hy + 1.2 * p3.r, z3 * 0.95, 1.13), people: [X.who('me', p3, [[c2b - 1, 'sw312', q3.o]])], fore: [layer(BE, 'mid')] });
-  // ---------- 3 "Downstairs, an old lamp cord starts a small fire." (living_v insert): the lamp cord sparks, then a flame ----------
-  const LV = 'living_v', kS = (t) => ss((t - c3 - 0.2) / 1.7);
-  X.shot(LV, c3, c3b, { label: '3 downstairs an old lamp cord starts a small fire (living room insert: the cord sparks, a flame)', cam: X.KC(c3, [[c3, 900, 1500, 1.15], [c3b, 880, 1420, 1.45]]), people: [],
-    fore: [(g, a, b, t) => B.sparkCord(g, 1000, 1580, 1.0, kS(t), t)] });
+  // ---------- 3 "Downstairs, an old lamp cord starts a small fire." (living_a): dad dozes on the couch, the lamp cord on the coffee table sparks, then a flame ----------
+  const LA = 'living_a', kS = (t) => ss((t - c3 - 0.2) / 1.7), oD = PS('sitCouch', { seated: 1, furn: false, ex: 'tired', sw: 0.6 }), qD = seated(LA, 'couchHip', 'dad', 'sw312', oD, 1), pDd = qD.p, zD = X.headZ(pDd, 330);
+  X.shot(LA, c3, c3b, { label: '3 downstairs an old lamp cord starts a small fire (living room: dad dozes on the couch, the cord on the table sparks, a flame)', cam: X.KC(c3, [[c3, ...cc(930, 1560, 0.95)], [c3b, ...cc(940, 1540, 1.1)]]),
+    people: [X.who('dad', pDd, [[c3 - 1, 'sw312', qD.o]])], fore: [layer(LA, 'table'), (g, a, b, t) => B.sparkCord(g, 1130, 1800, 0.8, kS(t), t)] });
   // ---------- 4a "The flames climb the curtains," (kitchen_c insert): flames creep up the orange curtain ----------
   const KC = 'kitchen_c', wn = pt(KC, 'window'), kF = (t) => ss((t - c3b) / 1.6);
   X.shot(KC, c3b, c4b, { label: '4a the flames climb the curtains (kitchen insert: flames creep up the orange curtain)', cam: X.KC(c3b, [[c3b, wn[0], wn[1] + 260, 1.1], [c4b, wn[0], wn[1] + 200, 1.3]]), people: [],
@@ -57,13 +57,13 @@ export default function spec() {
   X.shot(BB, c5b, c6, { label: '5b the smoke and heat pour into his room (bed: asleep, smoke rolling along the ceiling over him)', cam: push(c5b, c6, p4.hx + 0.2 * p4.r, p4.hy + 0.9 * p4.r, z4 * 0.92, 1.13),
     people: [{ ...X.who('me', p4, [[c5b - 1, 'sw312', o4]], { clipBelow: p4.hy + 1.5 * p4.r }), front: true }], fore: [layer(BB, 'blanket'), (g, a, b, t) => B.smokePuffs(g, p4.hx + 0.5 * p4.r, p4.hy - 2.6 * p4.r, 5 * p4.r, 2.2 * p4.r, ss((t - c5b) / 0.5), t, -0.2, 10)] });
   // ---------- 6 "The smoke alarm wakes him up, coughing." (bed_teen_a): he sits up, a hand on his chest; the alarm rings ----------
-  const o5 = PS('clutchChest', { seated: 1, furn: false, ex: 'pain', sw: 1.4 }), q5 = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw312', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 420), r5 = p5.r;
-  X.shot(BE, c6, c7, { label: '6 the smoke alarm wakes him up, coughing (bed edge: a hand on his chest, the alarm rings)', cam: push(c6, c7, p5.hx - 0.1 * p5.r, p5.hy + 1.2 * p5.r, z5 * 0.9, 1.13),
-    people: [X.who('me', p5, [[c6 - 1, 'sw312', q5.o]])], fore: [layer(BE, 'mid'), (g, a, b, t) => B.alarm(g, p5.hx + 1.3 * r5, p5.hy - 2.0 * r5, 0.3 * r5, ss((t - c6) / 0.3), t)] });
+  const BS = 'bed_teen_s', o5 = PS('clutchChest', { seated: 1, furn: false, ex: 'pain', sw: 1.4 }), q5 = seated(BS, 'seat', 'hero', 'sw312', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 420), r5 = p5.r;
+  X.shot(BS, c6, c7, { label: '6 the smoke alarm wakes him up, coughing (bed edge: a hand on his chest, the alarm rings)', cam: push(c6, c7, p5.hx - 0.1 * p5.r, p5.hy + 1.2 * p5.r, z5 * 0.9, 1.13),
+    people: [X.who('me', p5, [[c6 - 1, 'sw312', q5.o]])], fore: [(g, a, b, t) => B.alarm(g, p5.hx + 1.3 * r5, p5.hy - 2.0 * r5, 0.3 * r5, ss((t - c6) / 0.3), t)] });
   // ---------- 7 "He runs out the front door with his whole family." (yard_a): the three run across the lawn ----------
-  const YA = 'yard_a', R1 = PS('run', { rate: 0.3, ex: 'scared' }), yp = (x) => [x, pt(YA, 'tblHead')[1] + 60, ppm(YA, 'tblHead')];
-  const p6 = X.place(YA, yp(760), 'hero', 'sw312', R1, 0.25, 1), p6d = X.place(YA, yp(470), 'dad', 'sw312', R1, 0.25, 1), p6m = X.place(YA, yp(200), 'mom', 'sw312', R1, 0.25, 1), z6 = X.headZ(p6, 300);
-  X.shot(YA, c7, c8, { label: '7 he runs out the front door with his whole family (yard: hero, dad and mom run across the lawn)', cam: push(c7, c8, 640, p6.hy + 1.6 * p6.r, z6 * 0.75, 1.13),
+  const YA = 'yard_a', RT = 0.12, R1 = PS('run', { rate: RT, ex: 'scared' }), dx0 = 2570 * RT * ((c8 - c7) / 2 + 1), yp = (x) => [x - dx0, pt(YA, 'tblHead')[1] + 60, ppm(YA, 'tblHead')];
+  const p6 = X.place(YA, yp(980), 'hero', 'sw312', R1, 0.25, 1), p6d = X.place(YA, yp(700), 'dad', 'sw312', R1, 0.25, 1), p6m = X.place(YA, yp(430), 'mom', 'sw312', R1, 0.25, 1), z6 = X.headZ(p6, 300);
+  X.shot(YA, c7, c8, { label: '7 he runs out the front door with his whole family (yard: hero, dad and mom run across the lawn)', cam: X.KC(c7, [[c7, ...cc(800, p6.hy + 1.9 * p6.r, 0.72)], [c8, ...cc(800, p6.hy + 1.9 * p6.r, 0.8)]]),
     people: [X.who('mom', p6m, [[c7 - 1, 'sw312', R1]]), X.who('dad', p6d, [[c7 - 1, 'sw312', R1]]), X.who('me', p6, [[c7 - 1, 'sw312', R1]])] });
   // ---------- 8a "Firefighters say a closed bedroom door" (street_b): a firefighter talks, hands flat ----------
   const SB = 'street_b', o6 = PS('talk', { beats: [0.2, 0.8, 1.4, 2.0], ex: 'focus' }), p7 = standOn(X, SB, 'walk', 'ff', 'sw312', o6, -1), z7 = X.headZ(p7, 400);
