@@ -5,7 +5,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carDriver, carRider, carSeat, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards280.js';
-const ANG = ['kitchen_c', 'kitchen_b', 'car_s', 'kitchen_a', 'kitchen_g', 'living_b', 'car_ps', 'clinic_b', 'clinic_d', 'street_c', 'living_a'];
+const ANG = ['kitchen_c', 'kitchen_b', 'car_s', 'kitchen_a', 'kitchen_g', 'living_b', 'street_b', 'car_ps', 'clinic_b', 'clinic_d', 'street_c', 'living_a'];
 const X = await S0('s280-tied-shoes-back-locked', ANG);
 const { sin, min, max, PI, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', s: 0.96 };   // a TEEN (school story): no beard, no bald head, no glasses
@@ -25,7 +25,7 @@ export default function spec() {
   // Hm: the model of the bent head (measured on the first gate: head = hip + L(sin th, -cos th), L = 3.45 r); a measured table TB (walks) overrides it
   const thOf = (o, lt) => lerp(o.a ?? 0, o.b ?? 1, ss((lt - (o.t0 ?? 0)) / (o.dur ?? 1))) + (o.wob ?? 0) * sin(lt * (o.wf ?? 5));
   const Hm = (p, o, ts) => (t) => { const th = thOf(o, t - ts), L = 3.45 * p.r; return [p.hx + p.f * L * sin(th), p.hy + L * (1 - Math.cos(th))]; };
-  const Ht = (tb, dx) => (t) => { let i = 0; while (i < tb.length - 2 && tb[i + 1][0] < t) i++; const a = tb[i], b = tb[min(i + 1, tb.length - 1)], k = b[0] > a[0] ? Math.max(0, Math.min(1, (t - a[0]) / (b[0] - a[0]))) : 0; return [lerp(a[1], b[1], k) + dx, lerp(a[2], b[2], k)]; };
+  const Ht = (tb, dx, kx = 1) => (t) => { let i = 0; while (i < tb.length - 2 && tb[i + 1][0] < t) i++; const a = tb[i], b = tb[min(i + 1, tb.length - 1)], k = b[0] > a[0] ? Math.max(0, Math.min(1, (t - a[0]) / (b[0] - a[0]))) : 0; return [tb[0][1] + (lerp(a[1], b[1], k) - tb[0][1]) * kx + dx, lerp(a[2], b[2], k)]; };
   // slideFor: the dx that puts the middle of the head's path at x = 800
   const slideFor = (p, o) => { const L = 3.45 * p.r, e = p.hx + p.f * L * sin(o.b ?? 1); return 800 - (p.hx + e) / 2; };
   // camera that follows the head: [x, y] = head + (dx, dy) radii; the camera never leaves the plate (1620 wide)
@@ -50,14 +50,14 @@ export default function spec() {
   slide(p5, slideFor(p5, o5)); console.log('P280 k5', p5.hx, p5.hy, p5.r);
   X.shot(K5, c4, c5, { label: '5 he bends down fast to tie his shoe', cam: follow(p5, Hm(p5, o5, c4 - 0.1), c4, c5, z5, -1.65, 1.8), people: [{ ...X.who('me', p5, [[c4 - 0.1, 'bend280', o5]]), yaw: 0.25 }] });
   // ---- V6 "something in his back grabs." (kitchen_g): a jolt, hands fly out ----
-  const K6 = 'kitchen_b', o6 = { p: 'shocked', a: 0.45, b: 0.8, t0: 0.5, dur: 0.8, at: w(3, 'grabs') - c5 - 0.3, ex: 'pain' }, p6 = standOn(X, K6, 'chair', 'hero', 'pose', PS('stand'), -1), z6 = X.headZ(p6, 300);
+  const K6 = 'street_b', o6 = { p: 'shocked', a: 0.45, b: 0.8, t0: 0.5, dur: 0.8, at: w(3, 'grabs') - c5 - 0.3, ex: 'pain' }, p6 = standOn(X, K6, 'curb', 'hero', 'pose', PS('stand'), -1), z6 = X.headZ(p6, 300);
   slide(p6, slideFor(p6, o6)); console.log('P280 k6', p6.hx, p6.hy, p6.r);
   X.shot(K6, c5, c6, { label: '6 something in his back grabs (jolt)', cam: follow(p6, Hm(p6, o6, c5 - 0.1), c5, c6, z6, 1.2, 1.7), people: [{ ...X.who('me', p6, [[c5 - 0.1, 'bend280', o6]]), yaw: 0.3 }] });
   // ---- V7 [board] "The muscles along his spine clamp down like a fist." ----
   X.board(B.spineBoard, c6, c7, { label: '7 board: the muscles along the spine clamp like a fist', bg: '#C0392B', o: { clamp: w(4, 'clamp') - c6 }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 990, 1.05]], false) });
   X.shake(w(4, 'clamp') + 0.05, 14, 0.25);
   // ---- V8 "He's stuck bent over like a question mark." (living_b): he shuffles past the couch, bent ----
-  const LB = 'living_b', W8 = { p: 'walk', rate: 0.28, a: 1.05, b: 1.1, t0: 0, dur: 1, wob: 0.03, wf: 3, ex: 'pain' }, p8 = slide(standOn(X, LB, 'stand', 'hero', 'pose', PS('stand'), 1), -310), z8 = X.headZ(p8, 300), H8 = Ht([[13.6, 562, 1632], [13.87, 640, 1672], [14.13, 709, 1723], [14.4, 813, 1717], [14.67, 884, 1691], [14.93, 962, 1661], [15.2, 1031, 1641], [15.47, 1101, 1655], [15.73, 1177, 1696], [16, 1251, 1749], [16.27, 1333, 1736], [16.53, 1394, 1702], [16.8, 1470, 1664], [17.07, 1540, 1639], [17.07, 1540, 1639]], -310);
+  const LB = 'living_b', W8 = { p: 'walk', rate: 0.15, a: 1.05, b: 1.1, t0: 0, dur: 1, wob: 0.03, wf: 3, ex: 'pain' }, p8 = slide(standOn(X, LB, 'stand', 'hero', 'pose', PS('stand'), 1), 198), z8 = X.headZ(p8, 300), H8 = Ht([[13.6, 562, 1632], [13.87, 640, 1672], [14.13, 709, 1723], [14.4, 813, 1717], [14.67, 884, 1691], [14.93, 962, 1661], [15.2, 1031, 1641], [15.47, 1101, 1655], [15.73, 1177, 1696], [16, 1251, 1749], [16.27, 1333, 1736], [16.53, 1394, 1702], [16.8, 1470, 1664], [17.07, 1540, 1639], [17.07, 1540, 1639]], 198, 0.54);
   X.shot(LB, c7, c8, { label: "8 he's stuck bent like a question mark, shuffling", cam: follow(p8, H8, c7, c8, z8, -1.6, 1.8, 0.98, 1.04), people: [{ ...X.who('me', p8, [[c7 - 0.2, 'bend280', W8]]), yaw: 0.35 }], fore: [layer(LB, 'couch')] });
   // ---- V9 "His mom has to fold him into the car" (car_ps): he folds in, knees up, bent forward ----
   const CP = 'car_ps', o9 = { p: 'sitChair', seated: 1, furn: false, a: 0.15, b: 1.0, t0: w(6, 'fold') - c8 - 0.2, dur: 0.7, ex: 'pain' }, q9 = sit(CP, carRider(X, CP, 'hero', -1, 'bend280', o9)), p9 = q9.p, z9 = X.headZ(p9, 320);
