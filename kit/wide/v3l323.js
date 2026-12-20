@@ -7,7 +7,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, carRider, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards323.js';
-const ANG = ['living_a', 'bath_h', 'kitchen_c', 'kitchen_b', 'living_b', 'kitchen_e', 'bath_m', 'bath_t', 'car_s', 'car_ps', 'clinic_c', 'clinic_d', 'hosp_h', 'hall_b'];
+const ANG = ['living_a', 'bath_h', 'kitchen_c', 'kitchen_a', 'living_b', 'kitchen_e', 'bath_m', 'bath_w', 'car_s', 'car_ps', 'clinic_c', 'clinic_d', 'hosp_h', 'hall_b'];
 const X = await S0('s323-tore-a-bag-with-his-teeth', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN ("his mom drives him"): no beard, no bald head, no glasses
@@ -22,13 +22,13 @@ export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
-  const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z];   // keep the camera inside the plate (no black band)
+  const cc = (x, y, z) => [min(max(x, 1.12 * 540 / z), 1620 - 1.12 * 540 / z), min(max(y, 1.12 * 960 / z), 2880 - 1.12 * 960 / z), z];   // keep the camera inside the plate (no black band)
   const push = (t0, t1, x, y, z, k = 1.05) => { const a = cc(x, y, z), b = cc(x, y, z * k); return X.KC(t0, [[t0, ...a], [t1, ...b]]); };
   // ---- cut times (absolute seconds, on words) ----
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c2b = w(2, 'tears') - 0.05, c3 = L0(3), c3b = w(3, 'shoots') - 0.07, c4 = L0(4), c5 = L0(5), c5b = w(5, 'and') - 0.05, c6 = L0(6), c6b = w(6, 'him') - 0.05,
     c7 = L0(7), c7b = w(7, 'crack') - 0.05, c7c = w(7, 'tooth') - 0.1, c8b = w(8, 'and') - 0.04, c9 = L0(9), c9b = w(9, 'hands') - 0.1;
   // ---------- 1a FRAME 0 "This guy ripped a bag with his teeth" (living_a): on the couch he pulls a snack bag with his teeth ----------
-  const LA = 'living_a', o1 = PS('eat', { prop: 'bag323', bites: 1, at: -0.2, seated: 1, furn: false, ex: 'focus', sw: 0.5 }), q1 = seated(LA, 'couchHip', 'hero', 'sw323', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 330);
+  const LA = 'living_a', o1 = PS('eat', { prop: 'bag323', bites: 4, at: -0.9, seated: 1, furn: false, ex: 'focus', sw: 0.5 }), q1 = seated(LA, 'couchHip', 'hero', 'sw323', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 330);
   X.shot(LA, 0, c1, { label: '1a he ripped a bag with his teeth (frame 0: on the couch, the snack bag in his teeth, pulling)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.4 * p1.r, z1 * 0.97, 1.05),
     people: [X.who('me', p1, [[-1, 'sw323', q1.o]])], fore: [layer(LA, 'table')] });
   // ---------- 1b "and screamed. Here's why." (bath_h, flash-forward): both hands on his cheeks, mouth wide open ----------
@@ -39,10 +39,10 @@ export default function spec() {
   const KC = 'kitchen_c', o3 = PS('shrug', { at: 0.2, ex: 'worried', sw: 0.4 }), p3 = standOn(X, KC, 'counter', 'hero', 'sw323', o3, 1), z3 = X.headZ(p3, 330);
   X.shot(KC, c2, c2b, { label: "2a he can't find scissors (kitchen counter: palms up, no scissors)", cam: push(c2, c2b, p3.hx + 0.2 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('me', p3, [[c2 - 0.3, 'sw323', o3]])] });
-  // ---------- 2b "so he tears into a snack bag." (kitchen_b): at the table, the bag in his teeth, pulling ----------
-  const KB = 'kitchen_b', o4 = PS('eat', { prop: 'bag323', bites: 2, at: 0.0, seated: 1, furn: false, ex: 'focus', sw: 0.5 }), q4 = seated(KB, 'seatHip', 'hero', 'sw323', o4, 1), p4 = q4.p, z4 = X.headZ(p4, 330);
-  X.shot(KB, c2b, c3, { label: '2b so he tears into a snack bag (kitchen table: the snack bag in his teeth, pulling hard)', cam: push(c2b, c3, p4.hx + 0.3 * p4.r, p4.hy + 1.5 * p4.r, z4 * 0.97, 1.05),
-    people: [X.who('me', p4, [[c2b - 1, 'sw323', q4.o]])] });
+  // ---------- 2b "so he tears into a snack bag." (kitchen_a): at the counter, the bag in his teeth, pulling ----------
+  const KA = 'kitchen_a', o4 = PS('eat', { prop: 'bag323', bites: 3, at: -0.3, ex: 'focus', sw: 0.5 }), p4 = standOn(X, KA, 'counter', 'hero', 'sw323', o4, 1), z4 = X.headZ(p4, 330);
+  X.shot(KA, c2b, c3, { label: '2b so he tears into a snack bag (kitchen counter: the snack bag in his teeth, pulling hard)', cam: push(c2b, c3, p4.hx + 0.3 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.05),
+    people: [X.who('me', p4, [[c2b - 1, 'sw323', o4]])] });
   // ---------- 3 [board] "Crack! A sharp pain shoots" ----------
   X.board(B.crackBoard323, c3, c3b, { label: '3 board: a big front tooth, a crack zig-zags down it, a chip drops off, soft spark lines', bg: '#7A2E3A', diagram: false, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c3b, 540, 975, 1.05]], false) });
   // ---------- 3b "through his front tooth." (living_b): behind the couch, a jump back, hands spread, wincing ----------
@@ -58,7 +58,7 @@ export default function spec() {
   X.shot(BM, c5, c5b, { label: '5a he gasps (bathroom mirror: both hands on his cheeks, mouth open)', cam: push(c5, c5b, p7.hx + 0.2 * p7.r, p7.hy + 1.3 * p7.r, z7 * 0.97, 1.05),
     people: [X.who('me', p7, [[c5 - 0.3, 'sw323', o7]])], fore: [layer(BM, 'vanity')] });
   // ---------- 5b "and tastes blood." (bath_t): a tissue pressed to his mouth, a red spot on it ----------
-  const BT = 'bath_t', o8 = PS('eat', { prop: 'tissue323', bites: 1, at: 0.0, ex: 'pain', sw: 0.3 }), p8 = standOn(X, BT, 'mid', 'hero', 'sw323', o8, 1), z8 = X.headZ(p8, 330);
+  const BT = 'bath_w', o8 = PS('eat', { prop: 'tissue323', bites: 1, at: 0.0, ex: 'pain', sw: 0.3 }), p8 = standOn(X, BT, 'mid', 'hero', 'sw323', o8, 1), z8 = X.headZ(p8, 330);
   X.shot(BT, c5b, c6, { label: '5b and tastes blood (bathroom: a tissue pressed to his mouth, a red spot on it)', cam: push(c5b, c6, p8.hx + 0.2 * p8.r, p8.hy + 1.3 * p8.r, z8 * 0.97, 1.05),
     people: [X.who('me', p8, [[c5b - 1, 'sw323', o8]])] });
   // ---------- 6a "His mom drives him" (car_s): mom at the wheel in profile, hurrying ----------
@@ -73,13 +73,11 @@ export default function spec() {
   const z11 = min(X.headZ(p10, 300), 1080 / (abs(p10.hx - pD.hx) + 3.2 * p10.r)), cx11 = (p10.hx + pD.hx) / 2, cy11 = max(960 / z11, (p10.hy + pD.hy) / 2 + 0.7 * p10.r);
   X.shot(CC, c7, c7b, { label: '7a the dentist says the crack (clinic: he sits mouth open, the dentist holds a penlight)', cam: push(c7, c7b, cx11, cy11, z11, 1.04),
     people: [X.who('doc', pD, [[c7 - 1, 'sw323', q10d.o]]), X.who('me', p10, [[c7 - 1, 'sw323', q10.o]])] });
-  // ---------- 7b "goes deep into the tooth." (clinic_d): seated, both hands on his cheeks, the dentist talks ----------
-  const CD = 'clinic_d', o11 = PS('handsFace', { seated: 1, furn: false, at: 0.1, ex: 'worried', sw: 0.3 }), o11d = PS('talk', { seated: 1, furn: false, beats: [0.2, 0.8], at: 0.1, ex: 'focus' });
-  const q11 = seated(CD, [pt(CD, 'patHip')[0] - 400, pt(CD, 'patHip')[1], ppm(CD, 'patHip')], 'hero', 'sw323', o11, 1), p11 = q11.p;
-  const q11d = seated(CD, [1290, pt(CD, 'docHead')[1] + 0.0, ppm(CD, 'docHead')], 'doc', 'sw323', o11d, -1), p11d = q11d.p;
-  const z12 = min(X.headZ(p11, 300), 1080 / (abs(p11.hx - p11d.hx) + 3.4 * p11.r)), cx12 = (p11.hx + p11d.hx) / 2;
-  X.shot(CD, c7b, c7c, { label: '7b goes deep into the tooth (clinic: seated, both hands on his cheeks, the dentist talks)', cam: push(c7b, c7c, cx12, p11.hy + 1.0 * p11.r, z12, 1.04),
-    people: [X.who('doc', p11d, [[c7b - 1, 'sw323', q11d.o]]), X.who('me', p11, [[c7b - 1, 'sw323', q11.o]])] });
+  // ---------- 7b "goes deep into the tooth." (clinic_d): seated, both hands on his cheeks, scared (hero alone) ----------
+  const CD = 'clinic_d', o11 = PS('handsFace', { seated: 1, furn: false, at: 0.1, ex: 'worried', sw: 0.3 });
+  const q11 = seated(CD, [pt(CD, 'patHip')[0] - 400, pt(CD, 'patHip')[1], ppm(CD, 'patHip')], 'hero', 'sw323', o11, 1), p11 = q11.p, z12 = X.headZ(p11, 300);
+  X.shot(CD, c7b, c7c, { label: '7b goes deep into the tooth (clinic: seated, both hands on his cheeks, scared)', cam: push(c7b, c7c, p11.hx + 0.2 * p11.r, p11.hy + 1.0 * p11.r, z12 * 0.97, 1.04),
+    people: [X.who('me', p11, [[c7b - 1, 'sw323', q11.o]])] });
   // ---------- 8a [board] "He needs a root canal" ----------
   X.board(B.toothBoard323, c7c, c8b, { label: '8a board: a tooth cutaway, the crack runs to the root, the nerve canal fills tan, a gold crown slides on', bg: '#2A5B8C', diagram: false, cam: X.KC(c7c, [[c7c, 540, 960, 1.0], [c8b, 540, 975, 1.04]], false) });
   // ---------- 8b "and a crown to save it." (clinic_d): the dentist holds up a gold crown ----------
@@ -93,7 +91,7 @@ export default function spec() {
     people: [X.who('doc', p13d, [[c9 - 1, 'sw323', o13d]]), X.who('me', p13, [[c9 - 1, 'sw323', o13]])] });
   // ---------- 9b THE PUNCHLINE "hands him a free pair of scissors." (hall_b): the dentist holds the scissors out, the hero stands BIG, deadpan ----------
   const HB = 'hall_b', o14 = PS('stand', { ex: 'flat', sw: 0.3 }), o14d = PS('holdUp', { prop: 'scissors323', at: 0.1, ex: 'focus', sw: 0.2 }), p14 = X.place(HB, 'head', 'hero', 'sw323', o14, 0.25, 1);
-  const p14d = X.place(HB, [p14.hx + 2.5 * p14.r, p14.hy + 0.02 * p14.r, ppm(HB, 'head')], 'doc', 'sw323', o14d, 0.25, -1), z15 = min(X.headZ(p14, 290), 1080 / (abs(p14.hx - p14d.hx) + 3.9 * p14.r));
+  const p14d = X.place(HB, [p14.hx + 2.2 * p14.r, p14.hy + 0.02 * p14.r, ppm(HB, 'head')], 'doc', 'sw323', o14d, 0.25, -1), z15 = min(X.headZ(p14, 290), 1080 / (abs(p14.hx - p14d.hx) + 3.4 * p14.r));
   X.shot(HB, c9b, END, { label: '9b PUNCHLINE: hands him a free pair of scissors (hall: the dentist holds the scissors out, the hero stands big and deadpan)', cam: push(c9b, END, (p14.hx + p14d.hx) / 2, p14.hy + 1.5 * p14.r, z15, 1.03),
     people: [X.who('doc', p14d, [[c9b - 1, 'sw323', o14d]]), X.who('me', p14, [[c9b - 1, 'sw323', o14]])] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));

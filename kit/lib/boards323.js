@@ -20,7 +20,7 @@ addProp('bag323', 7.5, 'h', { rot: -PI / 2, use: [0, -2.4], band: 2, draw(g) {  
   g.fillStyle = '#F2812C'; g.fill(); g.stroke();
   g.fillStyle = 'rgba(255,255,255,0.25)'; g.fillRect(-3.2, -2.0, 6.2, 0.8);
   g.strokeStyle = '#FFD23A'; g.lineWidth = 0.7; g.beginPath(); g.moveTo(-3.0, 0.5); for (let i = 1; i <= 5; i++) g.lineTo(-3.0 + i * 1.3, 0.5 + (i % 2 ? -0.7 : 0.7)); g.stroke(); } });
-addProp('tooth323', 6.0, 'd', { rot: 0, use: [0, 0], band: 0, draw(g) {   // a white, chipped piece of tooth (a small rounded wedge with a jagged break edge)
+addProp('tooth323', 4.0, 'h', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) {   // a white, chipped piece of tooth (a small rounded wedge with a jagged break edge)
   g.lineJoin = 'round'; g.lineWidth = 0.4; g.strokeStyle = INK;
   g.beginPath(); g.moveTo(-3.2, -2.2); g.quadraticCurveTo(0, -3.8, 3.2, -2.0); g.lineTo(2.4, 0.2); g.lineTo(3.0, 1.2); g.lineTo(1.0, 2.8); g.lineTo(0.2, 1.4); g.lineTo(-1.4, 3.0); g.lineTo(-2.6, 0.4); g.closePath();
   g.fillStyle = '#FFFDF4'; g.fill(); g.stroke(); g.strokeStyle = 'rgba(160,170,190,0.7)'; g.lineWidth = 0.22; g.beginPath(); g.moveTo(-2.0, -1.6); g.quadraticCurveTo(0, -2.6, 2.0, -1.5); g.stroke(); } });
@@ -29,12 +29,12 @@ addProp('tissue323', 6.0, 'h', { rot: -PI / 2, use: [0, -1.2], band: 2, draw(g) 
   g.beginPath(); for (let i = 0; i < 10; i++) { const a = i / 10 * PI * 2, r = 2.2 + 0.35 * sin(i * 2.7); g.lineTo(cos(a) * r - 0.4, sin(a) * r * 0.82); } g.closePath(); g.fillStyle = '#FFFFFF'; g.fill(); g.stroke();
   g.fillStyle = '#D93A3A'; ell(g, 1.1, -0.2, 0.75, 0.55, 0.4); g.fill(); g.fillStyle = '#B72B35'; ell(g, 1.3, -0.1, 0.38, 0.28, 0.4); g.fill();
   g.strokeStyle = 'rgba(140,150,180,0.6)'; g.lineWidth = 0.18; g.beginPath(); g.moveTo(-1.2, -0.8); g.lineTo(0.2, 0.3); g.stroke(); } });
-addProp('crown323', 5.5, 'd', { rot: 0, use: [0, 0], band: 0, draw(g) {   // a gold tooth crown: a cap with a wavy chewing edge and a shine
+addProp('crown323', 5.0, 'h', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) {   // a gold tooth crown: a cap with a wavy chewing edge and a shine
   g.lineJoin = 'round'; g.lineWidth = 0.4; g.strokeStyle = INK;
   g.beginPath(); g.moveTo(-3.4, 2.4); g.quadraticCurveTo(-3.9, -1.6, -2.6, -2.6); g.quadraticCurveTo(0, -3.6, 2.6, -2.6); g.quadraticCurveTo(3.9, -1.6, 3.4, 2.4);
   g.quadraticCurveTo(2.3, 1.2, 1.2, 2.4); g.quadraticCurveTo(0, 1.2, -1.2, 2.4); g.quadraticCurveTo(-2.3, 1.2, -3.4, 2.4); g.closePath();
   g.fillStyle = '#F2B83A'; g.fill(); g.stroke(); g.fillStyle = 'rgba(255,246,200,0.8)'; ell(g, -1.6, -1.2, 0.6, 1.3, 0.5); g.fill(); } });
-addProp('scissors323', 8.0, 'h', { rot: -PI / 2, use: [-0.6, 0], band: 2, draw(g) {   // two orange handle rings (base, -x) + two silver blades (tip, +x)
+addProp('scissors323', 11.0, 'h', { rot: -PI / 2, use: [-0.6, 0], band: 2, draw(g) {   // two orange handle rings (base, -x) + two silver blades (tip, +x)
   g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.32;
   for (const s of [-1, 1]) { g.beginPath(); g.moveTo(-0.2, 0); g.lineTo(3.7, s * 0.7); g.lineTo(3.9, s * 0.25); g.lineTo(0.2, -s * 0.1); g.closePath(); g.fillStyle = '#E3E9EF'; g.fill(); g.stroke(); }
   for (const s of [-1, 1]) { g.beginPath(); g.ellipse(-2.5, s * 1.15, 1.35, 0.95, s * 0.35, 0, 7); g.fillStyle = '#F2812C'; g.fill(); g.stroke(); g.beginPath(); g.ellipse(-2.5, s * 1.15, 0.72, 0.45, s * 0.35, 0, 7); g.fillStyle = '#FFF4E4'; g.fill(); g.stroke(); }
