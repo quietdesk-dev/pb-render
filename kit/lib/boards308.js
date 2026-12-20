@@ -19,7 +19,7 @@ const sprayArt = (g) => {
   g.beginPath(); g.roundRect(0.8, -1.2, 1.8, 2.4, 0.4); g.fillStyle = '#3F8AE0'; g.fill(); g.stroke();             // the blue collar
   g.beginPath(); g.roundRect(2.6, -0.55, 1.9, 1.1, 0.4); g.fillStyle = '#E6EAF0'; g.fill(); g.stroke(); };         // the nozzle
 // spray308 = sprayed at the nose (the drink pose puts `use` at the mouth: use = the nozzle end (screen frame after the art rotation: up = -y), 1.8 art units below the tip so the tip reaches the nostril); sprayHeld308 = held (use = the middle)
-addProp('spray308', 6.5, 'h', { rot: -PI / 2, use: [0, -2.7], band: 2, draw: sprayArt });
+addProp('spray308', 8.5, 'h', { rot: -PI / 2, use: [0, -2.7], band: 2, draw: sprayArt });
 addProp('sprayHeld308', 6.0, 'h', { rot: -PI / 2, use: [-1.2, 0], band: 2, draw: sprayArt });
 addProp('tissue308', 6.0, 'h', { rot: -PI / 2, use: [-0.5, 0], band: 2, draw(g) {
   g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineWidth = 0.3; g.strokeStyle = INK;
