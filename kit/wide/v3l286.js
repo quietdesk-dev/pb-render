@@ -15,8 +15,8 @@ CAST.dad = { ...REAL_CAST.guyD, skin: HE.skin, hair: 'short', hairCol: HE.hairCo
 CAST.doc = { ...REAL_CAST.docB };
 // ---- held props (side-on, drawn at real size by addProp) ----
 // the hot dog: a bun, a sausage, mustard (same geometry as the kit's sandwich)
-addProp('hotdog286', 8, 'w', { rot: -PI / 2, use: [-6.4, 0], band: 6, draw(g) {
-  g.lineJoin = 'round'; g.beginPath(); g.roundRect(-7.4, -3.2, 14.8, 6.4, 3.2); g.fillStyle = '#E3A65A'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#2A1A10'; g.stroke();
+addProp('hotdog286', 6.5, 'h', { rot: -PI / 2, use: [0, -6.4], band: 6, draw(g) {
+  g.rotate(PI / 2); g.lineJoin = 'round'; g.beginPath(); g.roundRect(-7.4, -3.2, 14.8, 6.4, 3.2); g.fillStyle = '#E3A65A'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#2A1A10'; g.stroke();
   g.beginPath(); g.roundRect(-8, -2.0, 16, 3.2, 1.6); g.fillStyle = '#C9423A'; g.fill(); g.stroke();
   g.beginPath(); g.roundRect(-7.4, 0.2, 14.8, 3.0, 1.5); g.fillStyle = '#F2BC6A'; g.fill(); g.stroke();
   g.strokeStyle = '#F6D84A'; g.lineWidth = 0.8; g.lineCap = 'round'; g.beginPath(); g.moveTo(-6, -1); for (let i = 0; i < 6; i++) g.lineTo(-6 + i * 2.4 + 1.2, -1 + (i % 2 ? 0.7 : -0.7)); g.stroke(); } });
@@ -55,11 +55,9 @@ export default function spec() {
   const YB = 'yard_b', o3 = PS('holdUp', { prop: 'brush286', ex: 'happy' }), p3 = standOn(X, YB, 'cook', 'dad', 'sw286', o3, 1), z3 = X.headZ(p3, 400);
   X.shot(YB, c2, c3, { label: '3a the dad holds up the wire brush at the griddle', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('dad', p3, [[c2 - 1, 'sw286', o3]])], fore: [layer(YB, 'grill')] });
-  // ---------- V3b "scrubs the grill with a wire brush." [board]: the brush scrubs the grate ----------
-  X.board(B.brushBoard, c3, c4, { label: '3b board: the brush scrubs the grill', bg: '#C8501E', diagram: false, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
-  // ---------- V4 "A tiny wire snaps off and hides in his hot dog." [board] ----------
-  const tSnap = w(3, 'snaps') - c4, tDog = w(3, 'hides') - c4 - 0.35, tShut = w(3, 'hot') - c4 - 0.1;
-  X.board(B.snapBoard, c4, c5, { label: '4 board: the bristle snaps off and hides in the hot dog', bg: '#C8501E', diagram: false, o: { snap: tSnap, dog: tDog, shut: tShut }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 975, 1.04]], false) });
+  // ---------- V3b + V4 "scrubs the grill with a wire brush. A tiny wire snaps off and hides in his hot dog." [ONE board: the brush scrubs, a bristle snaps off, the hot dog goes over it, the bun shuts, the x-ray ring] ----------
+  const tSnap = w(3, 'snaps') - c3, tDog = w(3, 'hides') - c3 - 0.25, tShut = w(3, 'hot') - c3 + 0.05;
+  X.board(B.snapBoard, c3, c5, { label: '3b board: the brush scrubs, the bristle snaps off and hides in the hot dog', bg: '#C8501E', diagram: false, o: { snap: tSnap, dog: tDog, shut: tShut }, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c5, 540, 985, 1.05]], false) });
   // ---------- V5a "That night, a sharp pain" (bed_teen_b): in bed, shoulders + arms above the blanket, winces ----------
   const BB = 'bed_teen_b', o5 = PS('lieBed', { ex: 'asleep' }), p5 = X.place(BB, 'lieHead', 'hero', 'sw286', o5, 0.25, 1), z5 = X.headZ(p5, 400);
   X.shot(BB, c5, c6, { label: '5a that night, in bed, a sharp pain', cam: push(c5, c6, p5.hx + 0.5 * p5.r, p5.hy + 1.2 * p5.r, z5 * 0.97, 1.05),
@@ -67,7 +65,7 @@ export default function spec() {
   // ---------- V5b "stabs his belly every time he moves." [board]: the wire pokes, a star at each jolt ----------
   X.board(B.bellyBoard, c6, c7, { label: '5b board: the wire stabs his belly at each move', bg: '#B83A6A', diagram: false, o: { skin: SK, top: CAST.hero.top }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 970, 1.04]], false) });
   // ---------- V6 "By morning, he can't stand up straight." (bath_m): hunched over the sink, hands on his belly ----------
-  const BM = 'bath_m', o6 = PS('clutchStomach', { ex: 'pain' }), p6 = standOn(X, BM, 'mir', 'hero', 'sw286', o6, 1), z6 = X.headZ(p6, 430);
+  const BM = 'bath_m', o6 = PS('clutchStomach', { ex: 'pain' }), p6 = standOn(X, BM, 'mir', 'hero', 'sw286', o6, 1), z6 = X.headZ(p6, 400);
   X.shot(BM, c7, c8, { label: "6 by morning he can't stand up straight (hunched at the sink)", cam: push(c7, c8, p6.hx, p6.hy + 1.15 * p6.r, z6 * 0.97, 1.05),
     people: [X.who('me', p6, [[c7 - 1, 'sw286', o6]])], fore: [layer(BM, 'vanity')] });
   // ---------- V7a "At the ER, a scan finds" (er2_a): the doctor beside the bed; he points at his belly ----------
