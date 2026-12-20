@@ -51,7 +51,7 @@ export default function spec() {
   X.board(B.spineBoard, c6, c7, { label: '7 board: the muscles along the spine clamp like a fist', bg: '#C0392B', o: { clamp: w(4, 'clamp') - c6 }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 990, 1.05]], false) });
   X.shake(w(4, 'clamp') + 0.05, 14, 0.25);
   // ---- V8 "He's stuck bent over like a question mark." (living_b): he shuffles past the couch, bent (stuckBent walk) ----
-  const LB = 'living_b', o8 = PS('stuckBent', { walk: 1, rate: 0.3, ex: 'pain' }), p8 = standOn(X, LB, 'stand', 'hero', 'pose', o8, 1), c8c = bentShot(p8, 'stuckBent', { H: [800, 2124], slideX: -160, camX: 830, hy: 880, head: 280 });
+  const LB = 'living_b', o8 = PS('stuckBent', { walk: 1, rate: 0.3, ex: 'pain' }), p8 = standOn(X, LB, 'stand', 'hero', 'pose', o8, 1), c8c = bentShot(p8, 'stuckBent', { H: [800, 2124], slideX: -50, camX: 850, hy: 880, head: 280 });
   X.shot(LB, c7, c8, { label: "8 he's stuck bent like a question mark, shuffling", cam: still(c7, c8, c8c, 0.98, 1.04), people: [X.who('me', p8, [[c7 - 0.2, 'pose', o8]])], fore: [layer(LB, 'couch')] });
   // ---- V9 "His mom has to fold him into the car like a lawn chair" (car_ps): he sits folded in, knees up ----
   const CP = 'car_ps', o9 = PS('sitChair', { seated: 1, furn: false, ex: 'pain' }), q9 = sit(CP, carRider(X, CP, 'hero', -1, 'pose', o9)), p9 = q9.p, z9 = X.headZ(p9, 320);
@@ -65,12 +65,12 @@ export default function spec() {
   const CD = 'clinic_d', o12 = PS('lieBed', { ex: 'pain' }), p12 = X.place(CD, 'lieHead', 'hero', 'pose', o12, 0.25, 1), z12 = X.headZ(p12, 330);
   X.shot(CD, c11, c12, { label: "12 he lies on the table: it'll take days", cam: X.KC(c11, [[c11, p12.hx + 0.5 * p12.r, p12.hy + 1.2 * p12.r, z12 * 0.97], [c12, p12.hx + 0.5 * p12.r, p12.hy + 1.15 * p12.r, z12 * 1.05]]), people: [{ ...X.who('me', p12, [[c11 - 1, 'pose', o12]], { clipBelow: p12.hy + 1.1 * p12.r }), front: true }], fore: [layer(CD, 'sheet')] });
   // ---- V13 "So for a week, he walks around bent in half." (street_c): stuckBent walking to school ----
-  const SC = 'street_c', o13 = PS('stuckBent', { walk: 1, rate: 0.25, ex: 'pain' }), p13 = standOn(X, SC, 'stroll', 'hero', 'pose', o13, 1), c13c = bentShot(p13, 'stuckBent', { H: [810, 1699], slideX: -250, camX: 810, hy: 880, head: 280 });
+  const SC = 'street_c', o13 = PS('stuckBent', { walk: 1, rate: 0.25, ex: 'pain' }), p13 = standOn(X, SC, 'stroll', 'hero', 'pose', o13, 1), c13c = bentShot(p13, 'stuckBent', { H: [810, 1699], slideX: -90, camX: 850, hy: 880, head: 280 });
   X.shot(SC, c12, c13, { label: '13 a week, bent in half, walking', cam: still(c12, c13, c13c, 0.98, 1.04), people: [X.who('me', p13, [[c12 - 0.3, 'pose', o13]])] });
   // ---- V14 THE GAG "Down there, he finds everything he ever lost under the couch." (living_a): bendOver, hands to the floor; the lost things pop out BIG above the caption ----
   const LA = 'living_a', o14 = PS('bendOver', { at: 0, ex: 'happy' }), p14 = standOn(X, LA, 'stand', 'hero', 'pose', PS('stand'), 1);
   const cg = bentShot(p14, 'bendOver', { shift: 0.55, hy: 760 }), zG = cg.z, camY = cg.y;   // the body on the left/top; the floor + the items sit lower, above the caption row (1480)
-  const s3 = 3.8 / zG, P0 = [[-150, 8], [-70, 24], [20, 4], [110, 26], [190, 6]], T0 = [[520, 1085], [765, 1070], [640, 1290], [905, 1290], [975, 1085]];   // item i lands at screen T0[i] (px); each call is clipped to its own cell
+  const s3 = 3.8 / zG, P0 = [[-150, 8], [-70, 24], [20, 4], [110, 26], [190, 6]], T0 = [[500, 1085], [735, 1070], [620, 1290], [870, 1290], [935, 1085]];   // item i lands at screen T0[i] (px); each call is clipped to its own cell
   const items = (g, a, b, t) => T0.forEach(([tx, ty], i) => { const ax = cg.x + (tx - 540) / zG, ay = camY + (ty - 960) / zG; g.save(); g.beginPath(); g.rect(ax - 130 / zG, ay - 130 / zG, 260 / zG, 260 / zG); g.clip(); B.itemsUnder(g, ax - P0[i][0] * s3, ay - P0[i][1] * s3, s3, t, tFind + 0.1 + (0 - i) * 0 , 0.33); g.restore(); });
   X.shot(LA, c13, END, { label: '14 gag: he finds everything he lost under the couch', cam: X.KC(c13, [[c13, cg.x, camY, zG * 0.98], [END, cg.x, camY, zG * 1.02]]), people: [X.who('me', p14, [[c13 - 0.1, 'pose', PS('stand')], [c13 + 0.1, 'pose', o14]])], fore: [layer(LA, 'table'), items] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
