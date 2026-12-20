@@ -14,6 +14,7 @@ CAST.hero = { ...HE, kind: 'tee', top: '#2FA36B', pants: '#2F3A5A' };
 CAST.dad = { ...REAL_CAST.guyD, skin: HE.skin, hair: 'short', hairCol: '#B4B0A8', brow: '#8E8A84', beard: 'tash', beardCol: '#B4B0A8', glasses: undefined, age: 1, kind: 'sweater', top: '#3F6FA8', pants: '#3D4250', s: 1.08 };   // clearly older: gray hair + mustache + a heavier build
 CAST.doc = { ...REAL_CAST.docB };
 const PS = (pose, o = {}) => ({ pose, ...o });
+const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
 // the wrapper: only face / head (a small sway, an optional later face, an open mouth)
 ACTIONS.sw307 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, mouth = null, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (ex2 && t >= exAt) P.ex = ex2; if (mouth != null) P.mouth = mouth; return P; };
 export default function spec() {
@@ -60,7 +61,7 @@ export default function spec() {
   // ---------- 8 [board] "It's rare, the doctor says, but a sharp chip can do it." ----------
   X.board(B.scratchBoard, c8, c9, { label: '8 board: a zoom ring on the throat wall, one thin scratch, a RARE tag', bg: '#2A1750', diagram: false, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
   // ---------- 9 THE PUNCHLINE "In the waiting room, his dad finishes the bag, chewing very carefully." (hosp_h): dad eats the last chips (the empty bag in his hand), the hero stares, BIG ----------
-  const HH = 'hosp_h', o9 = PS('stand', { ex: 'flat', sw: 0.3 }), o9d = PS('eat', { prop: 'chip307', bites: 3, at: 0.0, ex: 'focus' }), p9 = standOn(X, HH, 'push', 'hero', 'sw307', o9, 1);
+  const HH = 'hosp_h', o9 = PS('stand', { ex: 'flat', sw: 0.3 }), o9d = PS('eat', { prop: 'chip307', bites: 3, at: 0.0, ex: 'focus' }), p9 = slide(standOn(X, HH, 'push', 'hero', 'sw307', o9, 1), 330);
   const p9d = X.place(HH, [p9.hx + 2.5 * p9.r, p9.hy + 0.02 * p9.r, ppm(HH, 'pushHead')], 'dad', 'sw307', o9d, 0.25, -1), z9 = min(X.headZ(p9, 290), 1080 / (abs(p9.hx - p9d.hx) + 3.9 * p9.r));
   const bag9 = (g, tl, v, t) => { const H = X.jointAt(p9d, 'sw307', t - (c9 - 1), o9d, 'CB'); B.bagFx(g, H[0], H[1] - 0.15 * p9d.r, 2.6 * p9d.r, ss((t - c9) / 0.2)); };
   X.shot(HH, c9, END, { label: '9 PUNCHLINE: in the waiting room his dad finishes the bag, chewing very carefully (hospital: dad eats the last chips, the empty red bag in his hand; the hero stares, big)', cam: push(c9, END, (p9.hx + p9d.hx) / 2, p9.hy + 1.5 * p9.r, z9, 1.03),
