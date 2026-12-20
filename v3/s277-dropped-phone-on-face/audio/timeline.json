@@ -1,0 +1,632 @@
+{
+ "s277_001": {
+  "start": 0.0,
+  "end": 3.245,
+  "onsets": [],
+  "text": "This guy dropped his phone and broke his nose. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "dropped",
+    0.551,
+    0.851
+   ],
+   [
+    "his",
+    0.876,
+    1.001
+   ],
+   [
+    "phone",
+    1.076,
+    1.376
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "broke",
+    1.526,
+    1.726
+   ],
+   [
+    "his",
+    1.751,
+    1.876
+   ],
+   [
+    "nose.",
+    1.926,
+    2.35
+   ],
+   [
+    "Here's",
+    2.551,
+    2.801
+   ],
+   [
+    "why.",
+    2.876,
+    3.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s277_002": {
+  "start": 3.245,
+  "end": 6.245,
+  "onsets": [],
+  "text": "After soccer practice, his arms are dead tired.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    3.601,
+    3.851
+   ],
+   [
+    "soccer",
+    3.926,
+    4.251
+   ],
+   [
+    "practice,",
+    4.301,
+    4.726
+   ],
+   [
+    "his",
+    4.776,
+    4.901
+   ],
+   [
+    "arms",
+    4.976,
+    5.301
+   ],
+   [
+    "are",
+    5.326,
+    5.426
+   ],
+   [
+    "dead",
+    5.501,
+    5.7
+   ],
+   [
+    "tired.",
+    5.776,
+    6.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s277_003": {
+  "start": 6.245,
+  "end": 9.685,
+  "onsets": [],
+  "text": "That night, he scrolls in bed with his phone over his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    6.651,
+    6.801
+   ],
+   [
+    "night,",
+    6.851,
+    7.051
+   ],
+   [
+    "he",
+    7.101,
+    7.176
+   ],
+   [
+    "scrolls",
+    7.251,
+    7.676
+   ],
+   [
+    "in",
+    7.726,
+    7.826
+   ],
+   [
+    "bed",
+    7.876,
+    8.076
+   ],
+   [
+    "with",
+    8.101,
+    8.176
+   ],
+   [
+    "his",
+    8.201,
+    8.326
+   ],
+   [
+    "phone",
+    8.401,
+    8.651
+   ],
+   [
+    "over",
+    8.676,
+    8.851
+   ],
+   [
+    "his",
+    8.876,
+    9.001
+   ],
+   [
+    "face.",
+    9.051,
+    9.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s277_004": {
+  "start": 9.685,
+  "end": 12.115,
+  "onsets": [],
+  "text": "His arm gets tired, and the phone slips.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    9.751,
+    9.901
+   ],
+   [
+    "arm",
+    9.951,
+    10.226
+   ],
+   [
+    "gets",
+    10.276,
+    10.5
+   ],
+   [
+    "tired,",
+    10.576,
+    11.001
+   ],
+   [
+    "and",
+    11.051,
+    11.126
+   ],
+   [
+    "the",
+    11.151,
+    11.201
+   ],
+   [
+    "phone",
+    11.276,
+    11.551
+   ],
+   [
+    "slips.",
+    11.626,
+    12.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s277_005": {
+  "start": 12.115,
+  "end": 15.075,
+  "onsets": [],
+  "text": "The corner slams into the bridge of his nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.451,
+    12.501
+   ],
+   [
+    "corner",
+    12.551,
+    12.851
+   ],
+   [
+    "slams",
+    12.951,
+    13.376
+   ],
+   [
+    "into",
+    13.401,
+    13.551
+   ],
+   [
+    "the",
+    13.576,
+    13.626
+   ],
+   [
+    "bridge",
+    13.701,
+    13.951
+   ],
+   [
+    "of",
+    13.976,
+    14.026
+   ],
+   [
+    "his",
+    14.051,
+    14.176
+   ],
+   [
+    "nose.",
+    14.226,
+    14.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s277_006": {
+  "start": 15.075,
+  "end": 18.165,
+  "onsets": [],
+  "text": "His nose bleeds and swells up like a golf ball.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    15.354,
+    15.504
+   ],
+   [
+    "nose",
+    15.579,
+    15.954
+   ],
+   [
+    "bleeds",
+    16.029,
+    16.429
+   ],
+   [
+    "and",
+    16.479,
+    16.554
+   ],
+   [
+    "swells",
+    16.629,
+    17.004
+   ],
+   [
+    "up",
+    17.029,
+    17.179
+   ],
+   [
+    "like",
+    17.204,
+    17.329
+   ],
+   [
+    "a",
+    17.354,
+    17.379
+   ],
+   [
+    "golf",
+    17.429,
+    17.7
+   ],
+   [
+    "ball.",
+    17.779,
+    18.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s277_007": {
+  "start": 18.165,
+  "end": 22.805,
+  "onsets": [],
+  "text": "At the ER, the doctor numbs his nose and pushes the bone back into place.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.454,
+    18.529
+   ],
+   [
+    "the",
+    18.554,
+    18.654
+   ],
+   [
+    "ER,",
+    18.729,
+    19.254
+   ],
+   [
+    "the",
+    19.329,
+    19.379
+   ],
+   [
+    "doctor",
+    19.429,
+    19.754
+   ],
+   [
+    "numbs",
+    19.804,
+    20.004
+   ],
+   [
+    "his",
+    20.029,
+    20.154
+   ],
+   [
+    "nose",
+    20.229,
+    20.604
+   ],
+   [
+    "and",
+    20.654,
+    20.729
+   ],
+   [
+    "pushes",
+    20.804,
+    21.154
+   ],
+   [
+    "the",
+    21.204,
+    21.254
+   ],
+   [
+    "bone",
+    21.304,
+    21.604
+   ],
+   [
+    "back",
+    21.654,
+    21.854
+   ],
+   [
+    "into",
+    21.879,
+    22.05
+   ],
+   [
+    "place.",
+    22.104,
+    22.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s277_008": {
+  "start": 22.805,
+  "end": 26.095,
+  "onsets": [],
+  "text": "For a week, he wears a splint taped across his nose at school.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    22.979,
+    23.129
+   ],
+   [
+    "a",
+    23.129,
+    23.254
+   ],
+   [
+    "week,",
+    23.254,
+    23.51
+   ],
+   [
+    "he",
+    23.654,
+    23.729
+   ],
+   [
+    "wears",
+    23.779,
+    23.979
+   ],
+   [
+    "a",
+    23.979,
+    24.104
+   ],
+   [
+    "splint",
+    24.104,
+    24.38
+   ],
+   [
+    "taped",
+    24.479,
+    24.754
+   ],
+   [
+    "across",
+    24.779,
+    25.054
+   ],
+   [
+    "his",
+    25.079,
+    25.204
+   ],
+   [
+    "nose",
+    25.254,
+    25.554
+   ],
+   [
+    "at",
+    25.604,
+    25.679
+   ],
+   [
+    "school.",
+    25.729,
+    26.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s277_009": {
+  "start": 26.095,
+  "end": 30.37,
+  "onsets": [],
+  "text": "And the video he was watching? People dropping their phones on their faces.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    26.479,
+    26.554
+   ],
+   [
+    "the",
+    26.579,
+    26.629
+   ],
+   [
+    "video",
+    26.679,
+    27.004
+   ],
+   [
+    "he",
+    27.054,
+    27.129
+   ],
+   [
+    "was",
+    27.154,
+    27.254
+   ],
+   [
+    "watching?",
+    27.304,
+    27.8
+   ],
+   [
+    "People",
+    28.079,
+    28.404
+   ],
+   [
+    "dropping",
+    28.454,
+    28.779
+   ],
+   [
+    "their",
+    28.829,
+    28.954
+   ],
+   [
+    "phones",
+    29.029,
+    29.404
+   ],
+   [
+    "on",
+    29.429,
+    29.504
+   ],
+   [
+    "their",
+    29.529,
+    29.654
+   ],
+   [
+    "faces.",
+    29.729,
+    30.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
