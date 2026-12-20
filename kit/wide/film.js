@@ -16,7 +16,7 @@ export function setFrame(w, h) { W = w; H = h; }
 const sm = (x) => E.inOut(clamp(x));
 // acts where two bodies may touch (BODY-OVERLAP is skipped for a pair when either one does one of these, or has touch: true)
 export const TOUCH = new Set(['hug', 'handshake', 'shake', 'tackle', 'carry', 'highFive', 'lift', 'grab', 'piggy']);
-export const AIR = new Set(['run0', 'jog0', 'siu', 'cheer', 'sprint', 'run', 'jump', 'stumble', 'drive', 'lieBed', 'sitBed', 'sitUpBed', 'roll', 'kneel', 'crouchSet', 'sitTrack', 'jog', 'lean']);
+export const AIR = new Set(['run0', 'jog0', 'siu', 'cheer', 'sprint', 'run', 'jump', 'stumble', 'drive', 'lieBed', 'sitBed', 'sitUpBed', 'roll', 'kneel', 'crouchSet', 'sitTrack', 'jog', 'lean', 'standOnChair', 'lieBedPhone', 'crutches']);   // K3 12-20: + standOnChair (feet on a seat), lieBedPhone, crutches (swing-through)
 export function makeFilm(spec) {
   const dur = spec.dur, scenes = spec.scenes.map((s, i) => ({ ...s, i }));
   scenes.forEach((sc, i) => { sc.t1 = sc.t1 ?? (scenes[i + 1] ? scenes[i + 1].t0 : dur); sc.beats = sc.beats.map((b, k) => ({ ...b, t1: b.t1 ?? (sc.beats[k + 1] ? sc.beats[k + 1].t0 : sc.t1) }));
@@ -138,7 +138,8 @@ export function makeFilm(spec) {
       // K2 12-19 ARM CHECK (every real-look person, every shot): wrong-way / flat elbow, shoulder behind the back, bent wrist, a hand hidden with no pose flag
       // (by the body or below clipBelow), a stick arm, a hand off the wrist; NOPOSE = a real-look person not posed through the pose kit (kit/lib/poses.js)
       if (log && (CAST[a.who] || {}).look === 'real' && a.check !== false) { const id = a.id || a.who; if (P._arm) for (const [sd, code, d] of armCheck(P, a, a.clipBelow, SC(a))) (log.arm = log.arm || []).push([`${id}:${sd}`, code, `${P.pose || P.act}: ${d}`]);
-        if (!P.pose) (log.arm = log.arm || []).push([id, 'NOPOSE', `act "${P.act}" is not a pose-kit pose (use [t, 'pose', { pose: ... }])`]); }
+        if (!P.pose) (log.arm = log.arm || []).push([id, 'NOPOSE', `act "${P.act}" is not a pose-kit pose (use [t, 'pose', { pose: ... }])`]);
+        if (P.tiltBad) (log.arm = log.arm || []).push([id, 'TILT', `${P.pose}: o.tilt ${(P.tiltBad * 57.3).toFixed(0)} deg tips a STANDING body like a board (max 15): use the pose bendOver / stuckBent / tieShoe (K3)`]); }
       // U1 12-17 FACE ZONE (geometry, any look): each drawn person's head (drawn radius) + both arms as screen polylines, in draw order -> tools/face_intrude.py
       if (log && !a.extra && !half) { const s1 = SC(a), C1 = CAST[a.who] || {}, hk = C1.look === 'real' ? (C1.hk || 0.86) : 1, X1 = (q) => Math.round((P.x + q[0] * s1 * P.f - cam.x) * cam.z + W / 2), Y1 = (q) => Math.round((a.y + q[1] * s1 - cam.y) * cam.z + H / 2), seq = (log.fz = log.fz || []).length;
         log.fz.push([a.id || a.who, seq, X1(J.Hd), Y1(J.Hd), Math.round(31 * s1 * cam.z * hk), a.front ? 1 : 0]);

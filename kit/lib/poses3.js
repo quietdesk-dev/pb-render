@@ -48,6 +48,10 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
   // K3b 12-20 (boss: s280 tipped a STANDING body with o.tilt = a falling board, a doll): tilt > 0.26 rad (15 deg) on a standing, not seated pose flags P.tiltBad;
   //   the engine's ARM CHECK reports it as TILT (FAIL). Bending = the pose bendOver / stuckBent / tieShoe. No change to how any pose looks.
   const TILT_MAX = 0.26; for (const n of [...STANDING, 'walk', 'run']) { const f0 = POSES[n]; if (!f0) continue; POSES[n] = (t, o) => { const P = f0(t, o); if (o.tilt && abs(o.tilt) > TILT_MAX && !o.seated) P.tiltBad = o.tilt; return P; }; }
+  // armTo2: like armTo, but the shoulder angle blends along the SHORT arc (armTo's branch cut at -1.6 rad swings an arm that ends pointing back along a bent body over the head)
+  const armTo2 = (P, sd, from, to, k, o = {}) => { const sol = (q) => { const Q = { ...P, aF: P.aF.slice(), aB: P.aB.slice() }, [C, h] = typeof q === 'function' ? q(P) : q; putAt(Q, sd, C, h, o); return Q['a' + sd]; };
+    const A0 = k < 1 ? sol(from) : null, A1 = k > 0 ? sol(to) : null; if (!A0) { P['a' + sd] = A1; return; } if (!A1) { P['a' + sd] = A0; return; }
+    const u = A0[0] + wrap(A1[0] - A0[0]) * k, e = wrap(A0[1] - A0[0]) + (wrap(A1[1] - A1[0]) - wrap(A0[1] - A0[0])) * k; P['a' + sd] = [u, u + e, lerp(A0[2], A1[2], k)]; limitArm(P, sd, o); };
   Object.assign(POSES, {
     // --- kneel on one knee and lift (a partner's legs, or a box with prop: 'box') ---
     kneelLift: (t, o) => { const P = A.stand(t), t0 = at0(o, 0.5), k = ss((t - t0) / 0.8), br = 1.2 * sin(t * 1.6), to = o.to ?? 40;
@@ -58,22 +62,22 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       if (o.prop === 'box') { const C = [G[0] + 3, G[1] - 14]; P.mid = (g) => box(g, C); }
       return fin(P, 'kneelLift', o, { B: 'front', straight: 'FB' }); },
     // --- bend at the HIPS (legs planted, knees soft, the torso folds forward, the head goes down, the hands reach the shoes / the floor at o.to) ---
-    bendOver: (t, o) => { const P = A.stand(t); straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), k = ss((t - at0(o, 0.1)) / 0.7), br = sin(t * 1.4), to = o.to || [30, -8];
+    bendOver: (t, o) => { const P = A.stand(t); straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), k = ss((t - at0(o, 0.1)) / 0.7), br = sin(t * 1.4), to = o.to || [30, -20];
       P.rx -= 16 * k; P.ry += 16 * k; P.lean = lerp(P.lean, 1.5 + 0.02 * br, k); P.head += 0.45 * k; P.ex = o.ex || 'focus'; legTo(P, 'F', fF); legTo(P, 'B', fB);   // hips back, knees bend a little, the feet stay put
-      armTo(P, 'F', restQ('F', t), (Q) => [[to[0] - 2, to[1] - 3], PI / 2 - 0.2], k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => [[to[0] + 6, to[1] - 1], PI / 2 - 0.1], k);
+      armTo2(P, 'F', restQ('F', t), [[to[0] - 6, to[1] - 2], PI / 2 - 0.2], k); armTo2(P, 'B', restQ('B', t, 1.7), [[to[0] - 3, to[1] - 17], PI / 2 - 0.1], k);
       P.hF = P.hB = k > 0.6 ? 'palm' : 'open'; return fin(P, 'bendOver', o, { B: k > 0.4 ? 'front' : 'auto', backOK: 'FB' }); },
     // --- STUCK bent at about 90 deg (the back locked): one hand on the lower back, the other hangs; o.walk = shuffles forward bent (o.rate, default 0.55) ---
     stuckBent: (t, o) => { const P = o.walk ? A.walk(t, { ...o, rate: o.rate ?? 0.55 }) : A.stand(t); if (!o.walk) straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), k = ss((t - at0(o, 0)) / 0.5), sh = 0.6 * sin(t * 13) * k;
       P.rx -= 12 * k; P.ry += 8 * k; P.lean = lerp(P.lean, 1.38 + 0.015 * sh, k); P.head += 0.05 * k; P.ex = o.ex || 'pain'; P.mouth = 0.2; legTo(P, 'F', fF); legTo(P, 'B', fB);
-      armTo(P, 'B', restQ('B', t, 1.7), (Q) => [torsoPt(Q, -15, -22), -PI / 2 + 0.3], k, { backOK: 1 }); P.hB = 'palm';
-      armTo(P, 'F', restQ('F', t), (Q) => { const S = shoulderOf(Q); return [[S[0] + 8, S[1] + 60 + sh], 0.12]; }, k); P.hF = 'open';
+      armTo2(P, 'B', restQ('B', t, 1.7), (Q) => [torsoPt(Q, -15, -24), -PI / 2 + 0.3], k, { backOK: 1 }); P.hB = 'palm';
+      armTo2(P, 'F', restQ('F', t), (Q) => { const S = shoulderOf(Q); return [[S[0] + 8, S[1] + 60 + sh], 0.12]; }, k); P.hF = 'open';
       return fin(P, 'stuckBent', o, { backOK: 'B', straight: 'F', side: o.walk ? 'F' : '' }); },
     // --- one knee down, both hands at the shoe of the near foot (tying; P.shoeAt = the laces) ---
     tieShoe: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0)) / 0.5), br = sin(t * 1.6), lp = k * ss((t - at0(o, 0) - 0.5) / 0.3);
       P.rx = -6; P.ry = -52 + 0.5 * br; P.lean = lerp(0.3, 1.15 + 0.02 * br, k); P.head = 0.35 * k; P.ex = o.ex || 'focus';
       P.lB = [0.12, -PI / 2 - 0.16, 0.6]; legTo(P, 'F', [P.rx + 30, 0]); const J = joints(P), L = [J.AF[0] + 6, J.AF[1] - 9]; P.shoeAt = L;
       const lx = 2.2 * cos(t * 2 * PI * 1.4) * lp, ly = 1.6 * sin(t * 2 * PI * 1.4) * lp;   // the loop-and-pull of tying
-      armTo(P, 'F', restQ('F', t), (Q) => [[L[0] - 3 + lx, L[1] - 2 + ly], PI / 2 + 0.15], k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => [[L[0] + 5 - lx, L[1] + ly], PI / 2 + 0.3], k);
+      armTo2(P, 'F', restQ('F', t), [[L[0] - 5 + lx, L[1] - 4 + ly], PI / 2 + 0.15], k); armTo2(P, 'B', restQ('B', t, 1.7), [[L[0] - 4 - lx, L[1] - 15 + ly], PI / 2 + 0.3], k);
       P.hF = P.hB = lp > 0.5 ? 'grip' : 'palm'; return fin(P, 'tieShoe', o, { B: 'front' }); },
     // --- bags in both hands (o.n = 1 | 2 | 3 bags a hand, default 2), arms down and strained; o.walk = walking ---
     carryBags: (t, o) => { const P = A.walk(o.walk ? t : 0.4, o.walk ? o : {}); if (!o.walk) { const Q = A.stand(t); Object.assign(P, { rx: Q.rx, ry: Q.ry, lean: Q.lean, head: Q.head, lF: Q.lF, lB: Q.lB, dx: 0 }); }

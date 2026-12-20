@@ -71,7 +71,7 @@ export default function spec() {
   const pp14 = ppm(KI, 'islandHead'), p14 = X.place(KI, [hh[0] - 40, hh[1] + 170, pp14], 'hero', 'sw282', o14a, 0.25, 1), pB = X.place(KI, [hh[0] + 330, hh[1] + 560, pp14], 'bro', 'sw282', o14c, 0.25, -1), z14 = X.headZ(p14, 255);
   const cx14 = (p14.hx + pB.hx) / 2;
   X.shot(KI, c13, END, { label: '14 PUNCHLINE: his little brother asks who took his toothbrush (hero holds the bagged brush)', cam: push(c13, END, cx14, p14.hy + 1.2 * p14.r, z14 * 0.97, 1.03),
-    people: [X.who('me', p14, [[c13 - 1, 'sw282', o14a], [tW, 'sw282', o14b]], { clipBelow: clipI }), { ...X.who('bro', pB, [[c13 - 1, 'sw282', o14c]]), yaw: -0.3 }], fore: [layer(KI, 'island'), (g, a, b, t) => B.bagCard(g, cx14, p14.hy - 3.6 * p14.r, 3.4 * p14.r, ss((t - tW - 0.1) / 0.2))] });
+    people: [X.who('me', p14, [[c13 - 1, 'sw282', o14a], [tW, 'sw282', o14b]], { clipBelow: clipI }), { ...X.who('bro', pB, [[c13 - 1, 'sw282', o14c]]), yaw: -0.3 }], fore: [layer(KI, 'island'), (g, a, b, t) => B.bagCard(g, cx14, p14.hy - 3.15 * p14.r, 3.2 * p14.r, ss((t - tW - 0.1) / 0.2))] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['tongue', 'er', 'date', 'breath', 'scrubs', 'gags', 'stomach', 'mom', 'toothpaste', 'scan', 'toothbrush', 'pull', 'mouth', 'brother'], yAt: () => 1480 });
   X.sf(w(4, 'gags') + 0.02, 'pop', -11); X.sf(w(4, 'stomach') + 0.05, 'thump', -10); X.sf(w(6, 'toothbrush') - 0.05, 'ding', -13); X.sf(w(7, 'pull') + 0.02, 'pop', -12); X.sf(w(8, 'toothbrush') - 0.02, 'boing', -12);

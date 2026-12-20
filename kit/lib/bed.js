@@ -96,6 +96,10 @@ function bedBody(a, C, H0, d2, kpm) {
       g.strokeStyle = 'rgba(70,80,120,0.28)'; g.lineWidth = 0.06 * r; g.beginPath(); g.moveTo(...add(add(A, n1, 0.3 * r), a1, 0.1 * r)); g.lineTo(...add(add(B, n1, -0.3 * r), a1, 0.1 * r)); g.stroke(); }
     // 6 both arms from the shoulders, lying ON the blanket: the upper arm along the side, the forearm folded in over the belly, small flat hands
     { const arms = [-1, 1].map((sd) => { const S = add(add(Sc, n1, sd * 1.0 * r), a1, 0.15 * r), E = add(add(add(Sc0, n1, sd * 1.2 * r), a1, 1.05 * r), lift), W = add(add(add(E, a1, 0.3 * r), n1, -sd * 0.78 * r), lift, 0.6), u = nz([W[0] - E[0], W[1] - E[1]]); return { sd, S, E, W, u }; });   // upper arm down the side, forearm across the blanket toward the middle
+      // K3 12-20 (pose lieBedPhone, P.bedPhone = { drop, arm }): the hands hold a phone up over the chest (the elbows on the blanket); arm 1 -> 0 eases back to the arms above
+      const BP = P.bedPhone, PB = { w: 0.42, h: 0.62, held: 1.42, face: 0.18 }, Cp = BP ? add(H.h, dn, (PB.held + (PB.face - PB.held) * (BP.drop || 0)) * r) : null;   // = PHONE_BED in poses3.js (the drop must not pop)
+      if (BP) for (const q of arms) { const k = BP.arm ?? 1, Ep = add(add(add(Sc0, n1, q.sd * 1.18 * r), a1, 1.0 * r), lift), Cq = add(H.h, dn, PB.held * r), Wp = add(add(Cq, n1, q.sd * 0.27 * r), dn, 0.3 * r);
+        q.E = lerp2(q.E, Ep, k); q.W = lerp2(q.W, Wp, k); q.u = nz([q.W[0] - q.E[0], q.W[1] - q.E[1]]); }
       const UA = 0.4 * r, FA = 0.36 * r;
       for (const q of arms) { g.strokeStyle = INK; g.lineWidth = UA + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...q.E); g.stroke(); g.lineWidth = FA + 2 * lw; g.beginPath(); g.moveTo(...q.E); g.lineTo(...q.W); g.stroke(); }
       for (const q of arms) { const sl = [lerp2(q.S, q.E, 0.5)];
@@ -103,6 +107,9 @@ function bedBody(a, C, H0, d2, kpm) {
         if (!long) { g.strokeStyle = INK; g.lineWidth = 0.52 * r + 2 * lw; g.beginPath(); g.moveTo(...q.S); g.lineTo(...sl[0]); g.stroke(); g.strokeStyle = top; g.lineWidth = 0.52 * r; g.stroke(); }
         g.strokeStyle = 'rgba(20,10,30,0.16)'; g.lineWidth = 0.12 * r; g.beginPath(); g.moveTo(...add(q.S, n1, q.sd * 0.13 * r)); g.lineTo(...add(q.E, n1, q.sd * 0.13 * r)); g.stroke();
         if (long) { const c = q.W; g.fillStyle = shade(top, -0.18); g.beginPath(); g.ellipse(c[0], c[1], 0.23 * r, 0.13 * r, atan2(q.u[1], q.u[0]) + PI / 2, 0, 2 * PI); g.fill(); } }
+      if (BP && (BP.drop || 0) < 1) { const w = PB.w * r, h = PB.h * r; g.save(); g.translate(...Cp); g.rotate(0.25 * (BP.drop || 0)); g.beginPath(); g.roundRect(-w / 2 - 0.02 * r, -h / 2 - 0.02 * r, w + 0.04 * r, h + 0.04 * r, w * 0.2); g.fillStyle = INK; g.fill();   // the phone's back (the screen faces him)
+        g.beginPath(); g.roundRect(-w / 2, -h / 2, w, h, w * 0.18); g.fillStyle = '#2A3040'; g.fill(); g.lineWidth = 0.6 * r / 31; g.strokeStyle = '#6A7488'; g.stroke(); g.beginPath(); g.roundRect(-w / 2 + w * 0.12, -h / 2 + h * 0.08, w * 0.32, h * 0.22, w * 0.08); g.fillStyle = '#151820'; g.fill();
+        g.beginPath(); g.arc(-w / 2 + w * 0.28, -h / 2 + h * 0.19, w * 0.07, 0, 2 * PI); g.fillStyle = '#5A6680'; g.fill(); g.restore(); }
       // a flat hand, palm down: wider than the wrist, three finger gaps at the tip, the thumb toward the head
       for (const q of arms) { g.save(); g.translate(...q.W); g.rotate(atan2(q.u[1], q.u[0])); const th = (a1[0] * q.u[1] - a1[1] * q.u[0]) >= 0 ? 1 : -1;   // the thumb points up the body (toward the head)
         g.fillStyle = sk; g.strokeStyle = shade(sk, -0.42); g.lineWidth = lw;

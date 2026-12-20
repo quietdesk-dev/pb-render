@@ -178,3 +178,6 @@ export const POSE_LIST = {
 };
 export const pose = (name, o = {}) => ['pose', { ...o, pose: name }];
 A.pose = (t, o = {}) => { const f = POSES[o.pose]; if (!f) throw new Error(`K2 pose kit: no pose "${o.pose}" (see POSE_LIST in kit/lib/poses.js)`); return f(t, o); };
+// K3 12-20: nine more poses (kneelLift carryBags armSling standOnChair crutches handsThroat patBack lieBedPhone docSqueeze) + fall { stay: 1 }: kit/lib/poses3.js (additive)
+import { k3 } from './poses3.js';
+k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limitArm, torsoPt, fin, sitify, at0, ss, bump, straightLegs });
