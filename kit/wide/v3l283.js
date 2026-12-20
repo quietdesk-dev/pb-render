@@ -55,14 +55,12 @@ export default function spec() {
     people: [X.who('me', p6, [[c5 - 1, 'sw283', o6]])] });
   // ---------- V6 "He stumbles into a stranger's backyard, and his legs give out." (yard_c): bent over, he shuffles across the lawn by the garden bed ----------
   const YC = 'yard_c', o8 = PS('stuckBent', { at: 0.1, ex: 'tired', still: 1 }), p7 = standOn(X, YC, 'bed', 'hero', 'sw283', o8, 1), gC = pt(YC, 'bedFeet')[1];
-  const K7 = fit(p7.hx - 5.5 * p7.r, p7.hx + 7.5 * p7.r, p7.hy - 2.0 * p7.r, gC + 0.6 * p7.r);
-  X.shot(YC, c6, c7, { label: "6 he stumbles into a stranger's backyard and his legs give out (bent over by the garden bed, shaking)", cam: push(c6, c7, K7[0], K7[1], K7[2], 1.03),
+  X.shot(YC, c6, c7, { label: "6 he stumbles into a stranger's backyard and his legs give out (bent over by the garden bed, shaking)", cam: push(c6, c7, p7.hx, p7.hy + 2.6 * p7.r, X.headZ(p7, 250) * 0.8, 1.03),
     people: [X.who('me', p7, [[c6 - 1, 'sw283', o8]])] });
   // ---------- V7 "A neighbor at the grill dumps ice water all over him." (yard_b): the neighbor tips a bucket of ice water over him, he jolts ----------
   const YB = 'yard_b', tD = w(7, 'dumps') - 0.1, o9n = PS('holdUp', { prop: 'bucket283', at: 0.1, ex: 'determined', still: 1 }), p9n = standOn(X, YB, 'cook', 'nbr', 'sw283', o9n, 1), o9 = PS('shocked', { at: tD + 0.15 - (c7 - 1), ex: 'shocked', still: 1 }), p9 = slide(standOn(X, YB, 'cook', 'hero', 'sw283', o9, -1), 2.6 * p9n.r);
-  const gB = pt(YB, 'cookFeet')[1], K9 = fit(p9n.hx - 3.5 * p9n.r, p9.hx + 3.5 * p9n.r, p9n.hy - 2.5 * p9n.r, gB + 0.6 * p9n.r);
   const splash = (g, a, b, t) => B.iceSplash(g, p9.hx + 0.1 * p9.r, p9.hy + 0.9 * p9.r, 1.9 * p9.r, (t - tD) / 0.9);
-  X.shot(YB, c7, c8, { label: '7 a neighbor at the grill dumps ice water all over him (yard: the neighbor tips the bucket, he jolts)', cam: push(c7, c8, K9[0], K9[1], K9[2], 1.03),
+  X.shot(YB, c7, c8, { label: '7 a neighbor at the grill dumps ice water all over him (yard: the neighbor tips the bucket, he jolts)', cam: push(c7, c8, (p9n.hx + p9.hx) / 2, p9.hy + 2.6 * p9.r, X.headZ(p9, 250) * 0.8, 1.03),
     people: [X.who('nbr', p9n, [[c7 - 1, 'sw283', o9n]]), X.who('me', p9, [[c7 - 1, 'sw283', o9]])], fore: [splash] });
   // ---------- V8 "At the ER, doctors say that fast cooling saved his life." (er_adult_a): in the ER bed, relieved, the IV beside him ----------
   const EA = 'er_adult_a', o10 = PS('lieBed', { ex: 'relieved' }), pp = X.place(EA, 'head', 'hero', 'sw283', o10, 0.25, 1);
