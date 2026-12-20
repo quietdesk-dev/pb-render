@@ -114,7 +114,7 @@ export default function spec() {
   X.shot(KB, c13, END, { label: "10 the punchline: his hands on his cheeks, the brush on the table, FATHER'S DAY", cam: push(c13, END, cx10, cy10 - 0.4 * r10, z10 * 0.95, 1.14),
     people: [X.who('me', p10, [[c13 - 1, 'sw286', q10.o]])], fore: [layer(KB, 'mid'), brushT, card] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['hot', 'dog', 'surgery', 'dad', 'wire', 'brush', 'snaps', 'hides', 'pain', 'stabs', 'straight', 'scan', 'gut', 'pull', 'patch', 'hole', 'grill', 'gave', "father's", 'day'], yAt: () => 1480 });
+  X.caps({ em: ['hot', 'dog', 'surgery', 'dad', 'wire', 'brush', 'snaps', 'hides', 'pain', 'stabs', 'straight', 'scan', 'gut', 'pull', 'patch', 'hole', 'grill', 'gave', "father's", 'day'], yAt: (t) => (t >= c13 ? 1290 : 1480) });
   X.sf(w(3, 'snaps') + 0.02, 'tick', -10); X.sf(w(4, 'stabs') + 0.02, 'pop', -10); X.sf(w(6, 'finds') + 0.1, 'ding', -14); X.sf(w(7, 'pull') + 0.05, 'pop', -13); X.sf(w(9, "father's") - 0.05, 'boing', -12);
   return X.done({ music: { t0: 0, t1: c13 }, beds: [[c5, c8, 'room'], [c8, c11, 'ward']] });
 }
