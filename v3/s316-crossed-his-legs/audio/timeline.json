@@ -1,0 +1,672 @@
+{
+ "s316_001": {
+  "start": 0.0,
+  "end": 3.785,
+  "onsets": [],
+  "text": "This guy crossed his legs, and his foot stopped working. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.47
+   ],
+   [
+    "crossed",
+    0.526,
+    0.801
+   ],
+   [
+    "his",
+    0.826,
+    0.951
+   ],
+   [
+    "legs,",
+    1.026,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "his",
+    1.501,
+    1.626
+   ],
+   [
+    "foot",
+    1.701,
+    1.876
+   ],
+   [
+    "stopped",
+    1.926,
+    2.226
+   ],
+   [
+    "working.",
+    2.276,
+    2.67
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s316_002": {
+  "start": 3.785,
+  "end": 7.605,
+  "onsets": [],
+  "text": "He sits in class with one leg crossed over the other, right on the knee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.076,
+    4.151
+   ],
+   [
+    "sits",
+    4.226,
+    4.426
+   ],
+   [
+    "in",
+    4.451,
+    4.551
+   ],
+   [
+    "class",
+    4.601,
+    4.951
+   ],
+   [
+    "with",
+    5.001,
+    5.126
+   ],
+   [
+    "one",
+    5.201,
+    5.376
+   ],
+   [
+    "leg",
+    5.426,
+    5.65
+   ],
+   [
+    "crossed",
+    5.726,
+    6.001
+   ],
+   [
+    "over",
+    6.051,
+    6.151
+   ],
+   [
+    "the",
+    6.176,
+    6.226
+   ],
+   [
+    "other,",
+    6.326,
+    6.576
+   ],
+   [
+    "right",
+    6.676,
+    6.876
+   ],
+   [
+    "on",
+    6.926,
+    7.026
+   ],
+   [
+    "the",
+    7.026,
+    7.076
+   ],
+   [
+    "knee.",
+    7.126,
+    7.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s316_003": {
+  "start": 7.605,
+  "end": 11.165,
+  "onsets": [],
+  "text": "At home, he plays games on the couch the same way all evening.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    7.826,
+    7.901
+   ],
+   [
+    "home,",
+    7.951,
+    8.301
+   ],
+   [
+    "he",
+    8.376,
+    8.451
+   ],
+   [
+    "plays",
+    8.501,
+    8.776
+   ],
+   [
+    "games",
+    8.826,
+    9.176
+   ],
+   [
+    "on",
+    9.226,
+    9.326
+   ],
+   [
+    "the",
+    9.326,
+    9.376
+   ],
+   [
+    "couch",
+    9.426,
+    9.75
+   ],
+   [
+    "the",
+    9.801,
+    9.851
+   ],
+   [
+    "same",
+    9.926,
+    10.176
+   ],
+   [
+    "way",
+    10.226,
+    10.401
+   ],
+   [
+    "all",
+    10.451,
+    10.65
+   ],
+   [
+    "evening.",
+    10.726,
+    11.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s316_004": {
+  "start": 11.165,
+  "end": 14.705,
+  "onsets": [],
+  "text": "When he stands up, his foot is numb and slaps the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    11.551,
+    11.651
+   ],
+   [
+    "he",
+    11.676,
+    11.751
+   ],
+   [
+    "stands",
+    11.801,
+    12.101
+   ],
+   [
+    "up,",
+    12.151,
+    12.301
+   ],
+   [
+    "his",
+    12.351,
+    12.501
+   ],
+   [
+    "foot",
+    12.576,
+    12.751
+   ],
+   [
+    "is",
+    12.801,
+    12.901
+   ],
+   [
+    "numb",
+    12.976,
+    13.226
+   ],
+   [
+    "and",
+    13.276,
+    13.351
+   ],
+   [
+    "slaps",
+    13.426,
+    13.776
+   ],
+   [
+    "the",
+    13.826,
+    13.876
+   ],
+   [
+    "floor.",
+    13.951,
+    14.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s316_005": {
+  "start": 14.705,
+  "end": 17.385,
+  "onsets": [],
+  "text": "He can't lift the front of his foot, and he trips over it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.988,
+    15.063
+   ],
+   [
+    "can't",
+    15.113,
+    15.363
+   ],
+   [
+    "lift",
+    15.438,
+    15.638
+   ],
+   [
+    "the",
+    15.663,
+    15.713
+   ],
+   [
+    "front",
+    15.763,
+    15.938
+   ],
+   [
+    "of",
+    15.963,
+    16.013
+   ],
+   [
+    "his",
+    16.038,
+    16.163
+   ],
+   [
+    "foot,",
+    16.238,
+    16.438
+   ],
+   [
+    "and",
+    16.488,
+    16.563
+   ],
+   [
+    "he",
+    16.588,
+    16.663
+   ],
+   [
+    "trips",
+    16.713,
+    16.963
+   ],
+   [
+    "over",
+    16.988,
+    17.263
+   ],
+   [
+    "it.",
+    17.313,
+    17.363
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s316_006": {
+  "start": 17.385,
+  "end": 19.375,
+  "onsets": [],
+  "text": "His mom takes him to the doctor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.713,
+    17.863
+   ],
+   [
+    "mom",
+    17.938,
+    18.288
+   ],
+   [
+    "takes",
+    18.338,
+    18.588
+   ],
+   [
+    "him",
+    18.613,
+    18.713
+   ],
+   [
+    "to",
+    18.763,
+    18.813
+   ],
+   [
+    "the",
+    18.838,
+    18.888
+   ],
+   [
+    "doctor.",
+    18.938,
+    19.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s316_007": {
+  "start": 19.375,
+  "end": 24.185,
+  "onsets": [],
+  "text": "The doctor presses the side of his knee. A nerve got squashed by his own leg.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.688,
+    19.738
+   ],
+   [
+    "doctor",
+    19.788,
+    20.113
+   ],
+   [
+    "presses",
+    20.163,
+    20.513
+   ],
+   [
+    "the",
+    20.563,
+    20.638
+   ],
+   [
+    "side",
+    20.713,
+    20.988
+   ],
+   [
+    "of",
+    21.013,
+    21.063
+   ],
+   [
+    "his",
+    21.088,
+    21.213
+   ],
+   [
+    "knee.",
+    21.288,
+    21.56
+   ],
+   [
+    "A",
+    21.913,
+    21.963
+   ],
+   [
+    "nerve",
+    22.038,
+    22.363
+   ],
+   [
+    "got",
+    22.413,
+    22.588
+   ],
+   [
+    "squashed",
+    22.638,
+    23.06
+   ],
+   [
+    "by",
+    23.113,
+    23.238
+   ],
+   [
+    "his",
+    23.263,
+    23.363
+   ],
+   [
+    "own",
+    23.413,
+    23.613
+   ],
+   [
+    "leg.",
+    23.663,
+    23.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s316_008": {
+  "start": 24.185,
+  "end": 26.195,
+  "onsets": [],
+  "text": "Weeks later, his foot works again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Weeks",
+    24.363,
+    24.613
+   ],
+   [
+    "later,",
+    24.663,
+    24.988
+   ],
+   [
+    "his",
+    25.063,
+    25.213
+   ],
+   [
+    "foot",
+    25.288,
+    25.463
+   ],
+   [
+    "works",
+    25.513,
+    25.738
+   ],
+   [
+    "again.",
+    25.788,
+    26.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s316_009": {
+  "start": 26.195,
+  "end": 29.89,
+  "onsets": [],
+  "text": "Now he sits with both feet flat on the floor, like a robot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.563,
+    26.813
+   ],
+   [
+    "he",
+    26.863,
+    26.963
+   ],
+   [
+    "sits",
+    27.038,
+    27.28
+   ],
+   [
+    "with",
+    27.313,
+    27.438
+   ],
+   [
+    "both",
+    27.513,
+    27.763
+   ],
+   [
+    "feet",
+    27.838,
+    28.063
+   ],
+   [
+    "flat",
+    28.138,
+    28.413
+   ],
+   [
+    "on",
+    28.463,
+    28.563
+   ],
+   [
+    "the",
+    28.563,
+    28.613
+   ],
+   [
+    "floor,",
+    28.688,
+    29.013
+   ],
+   [
+    "like",
+    29.063,
+    29.213
+   ],
+   [
+    "a",
+    29.213,
+    29.338
+   ],
+   [
+    "robot.",
+    29.338,
+    29.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
