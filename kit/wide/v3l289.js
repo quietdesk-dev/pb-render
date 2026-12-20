@@ -75,7 +75,7 @@ export default function spec() {
     people: [{ ...X.who('me', p10, [[c11 - 1, 'sw289', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- V7 "Soon his legs give out, and he falls getting out of bed." (living_a): he stands, then his legs buckle and he drops ----------
   const LA = 'kitchen_e', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = X.place(LA, 'fridgeHead', 'hero', 'sw289', o11, 0.25, -1), z11 = X.headZ(p11, 380) * 0.97;
-  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops, kitchen by the fridge)', cam: X.KC(c12, [[c12, p11.hx, p11.hy + 1.3 * p11.r, z11], [tFall - 0.1, p11.hx, p11.hy + 1.3 * p11.r, z11 * 1.02], [tFall + 0.3, p11.hx + 0.7 * p11.r, p11.hy + 1.5 * p11.r, z11 * 1.02], [c13, p11.hx + 1.0 * p11.r, p11.hy + 1.6 * p11.r, z11 * 1.12]]),
+  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops, kitchen by the fridge)', cam: X.KC(c12, [[c12, p11.hx, p11.hy + 1.3 * p11.r, z11 * 0.98], [tFall - 0.1, p11.hx, p11.hy + 1.3 * p11.r, z11 * 0.98], [tFall + 0.3, p11.hx + 0.6 * p11.r, p11.hy + 1.3 * p11.r, z11 * 0.88], [c13, p11.hx + 0.9 * p11.r, p11.hy + 1.3 * p11.r, z11 * 0.9]]),
     people: [X.who('me', p11, [[c12 - 1, 'sw289', o11], [tFall, 'sw289', o11f]])] });
   // ---------- V8a "In the hospital, he has to" (hall_b): the hospital hallway, he shrugs, the nurse beside him encourages ----------
   const HB = 'hall_b', o12 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.2 }), o12n = PS('talk', { beats: [0.2, 0.8], ex: 'happy' }), p12 = X.place(HB, 'head', 'hero', 'sw289', o12, 0.25, 1), hd12 = pt(HB, 'head');
