@@ -72,7 +72,7 @@ export function squeezeBoard(g, u, o = {}) { const sq = o.sq ?? 0.25, sk = o.ski
   fo(); g.fillStyle = INK; g.lineWidth = 22; g.strokeStyle = INK; g.stroke(); g.fillStyle = sk; g.fill(); g.strokeStyle = 'rgba(0,0,0,0.25)'; g.lineWidth = 5; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(900 - i * 20, 1196 + i * 8); g.lineTo(930 - i * 16, 1222 - i * 4); g.stroke(); }
   // the ghost: how a healthy foot flexes (dashed, green) while the real one stays put
   const fl = u > sq + 0.1 ? 0.5 + 0.5 * sin((u - sq) * 6) : 0; g.save(); g.translate(700, 1090); g.rotate(-0.8 * fl); g.translate(-700, -1090); g.setLineDash([22, 16]); g.strokeStyle = '#2AE070'; g.lineWidth = 12; g.globalAlpha = 0.9 * k; fo(); g.stroke(); g.restore();
-  if (k > 0.5) { g.strokeStyle = '#FF3A2A'; g.lineWidth = 22; g.lineCap = 'round'; g.beginPath(); g.moveTo(860, 1050); g.lineTo(940, 1130); g.moveTo(940, 1050); g.lineTo(860, 1130); g.stroke(); }
+  const kx = ss((u - (sq + 1.0)) / 0.15); if (kx > 0) { glow(g, 900, 1090, 260 * kx, 'rgba(255,60,40,1)', 0.5 * kx); g.strokeStyle = '#FF3A2A'; g.lineWidth = 14 + 14 * kx; g.lineCap = 'round'; g.beginPath(); g.moveTo(860, 1050); g.lineTo(940, 1130); g.moveTo(940, 1050); g.lineTo(860, 1130); g.stroke(); }
   // the gloved hand squeezing from above
   const hx = 280, hy = 780 + 70 * k, GL = '#3AA0F2', GD = '#1E6AC0';
   g.save(); g.translate(hx, hy); g.lineJoin = 'round'; g.lineCap = 'round';

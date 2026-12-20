@@ -14,7 +14,7 @@ CAST.mom = { ...REAL_CAST.girlA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.ha
 CAST.doc = { ...REAL_CAST.docA };
 const PS = (pose, o = {}) => ({ pose, ...o });
 // sw278: a kit pose with a small head sway (head only; the arms stay the kit's) so nobody is frozen
-ACTIONS.sw278 = (t, o = {}) => { const P = ACTIONS.pose(t, o); P.head += (o.sw ?? 0.06) * sin(t * 3.1); return P; };
+ACTIONS.sw278 = (t, o = {}) => { const P = ACTIONS.pose(t, o); P.head += (o.sw ?? 0.1) * sin(t * 3.1); return P; };
 export default function spec() {
   const { w } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -28,7 +28,7 @@ export default function spec() {
   const c9 = w(5, 'achilles') + 0.2, c10 = w(5, 'snapped') + 0.02, c11 = w(6, "can't") - 0.05, c12 = w(6, 'so') - 0.05, c13 = w(7, 'the') - 0.05, c14 = w(7, 'squeezes') + 0.25;
   const c15 = w(8, 'he') - 0.05, c16 = w(8, 'boot') - 0.05, c17 = w(9, 'and') - 0.05, c18 = w(9, 'rushing') + 0.35;
   // ---------- V1 FRAME 0 "This guy ran across the street" (street_b_walk): he sprints along the crosswalk (tracked) ----------
-  const SW = 'street_b_walk', R1 = PS('run', { rate: 0.6 }), T1 = -0.3, p1 = slide(standOn(X, SW, 'walk', 'hero', 'pose', R1, 1), -300), z1 = X.headZ(p1, 340), hx1 = (t) => JX(p1, 'pose', R1, T1)(t)[0];
+  const SW = 'street_b_walk', R1 = PS('run', { rate: 0.35 }), T1 = -0.3, p1 = slide(standOn(X, SW, 'walk', 'hero', 'pose', R1, 1), -330), z1 = X.headZ(p1, 340), hx1 = (t) => JX(p1, 'pose', R1, T1)(t)[0];
   X.shot(SW, 0, c1, { label: '1 he sprints across the street (frame 0)', cam: X.KC(0, [[0, hx1(0) + 0.3 * p1.r, p1.hy + 1.9 * p1.r, z1 * 0.97], [c1, hx1(c1) + 0.3 * p1.r, p1.hy + 1.8 * p1.r, z1 * 1.04, (u) => u]]),
     people: [{ ...X.who('me', p1, [[T1, 'sw278', R1]]), yaw: 0.4 }] });
   // ---------- V2 "and needed surgery." (er2_c flash-forward): propped up in the ER bed, pointing at his leg in pain ----------
@@ -50,7 +50,7 @@ export default function spec() {
   const SB = 'street_b', sg = pt(SB, 'pedSig'), tS = c5;
   X.shot(SB, c5, c6, { label: '4a insert: the walk sign blinks', cam: push(c5, c6, sg[0] + 60, sg[1] + 330, 1.5, 1.05), fore: [(g, a, b, t) => B.blinkGlow(g, sg[0], sg[1], t - tS)] });
   // ---------- V4b "and he sprints." (street_c): he bolts across the crosswalk (tracked) ----------
-  const SC = 'street_c', R5 = PS('run', { rate: 0.5 }), T5 = c6 - 0.3, p5 = slide(standOn(X, SC, 'walk', 'hero', 'pose', R5, 1), -560), z5 = X.headZ(p5, 340), hx5 = (t) => JX(p5, 'pose', R5, T5)(t)[0];
+  const SC = 'street_c', R5 = PS('run', { rate: 0.35 }), T5 = c6 - 0.3, p5 = slide(standOn(X, SC, 'walk', 'hero', 'pose', R5, 1), -580), z5 = X.headZ(p5, 340), hx5 = (t) => JX(p5, 'pose', R5, T5)(t)[0];
   X.shot(SC, c6, c7, { label: '4b he sprints across', cam: X.KC(c6, [[c6, hx5(c6) + 0.3 * p5.r, p5.hy + 1.9 * p5.r, z5 * 0.97], [c7, hx5(c7) + 0.3 * p5.r, p5.hy + 1.8 * p5.r, z5 * 1.04, (u) => u]]),
     people: [{ ...X.who('me', p5, [[T5, 'sw278', R5]]), yaw: 0.4 }] });
   // ---------- V5 [board] "Halfway across, it feels like someone kicked his leg." (the crosswalk from above; the burst at his back leg on 'kicked') ----------
