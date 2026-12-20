@@ -134,3 +134,17 @@ export function cabinetBoard(g, u, o = {}) { bg(g, '#FFD88A', '#E8742A', 540, 80
   for (const x of [640, 760, 880]) { g.fillStyle = INK; rr(g, x - 42, 1050, 84, 100, 14); g.fill(); g.fillStyle = '#E8283A'; rr(g, x - 36, 1056, 72, 88, 10); g.fill(); }
   g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(130, 1180, 820, 330);
   vig(g, 0.3, 520, 1300); grain(g, u); }
+
+// ---- "the chair spins right out from under him": a sneaker + pant leg on the seat, the chair shoots away to the right, the leg drops ----
+export function spinBoard(g, u, o = {}) { const sh = o.shoot ?? 0.45, k = ss((u - sh) / 0.8), pants = o.pants || '#2A3E7A';
+  bg(g, '#FFE08A', '#E8742A', 540, 800); g.fillStyle = '#F2C27A'; g.fillRect(0, 1380, 1080, 540); g.fillStyle = INK; g.fillRect(0, 1372, 1080, 14); g.fillStyle = 'rgba(255,255,255,0.18)'; g.fillRect(0, 1386, 1080, 60);
+  const S = 4.4, cx = 330 + 900 * k, seatY = 1380 - 72 * S, drop = ss((u - sh - 0.1) / 0.55), ly = seatY - 4 + (1380 - seatY + 4) * drop * 0.9;
+  g.lineJoin = 'round'; g.lineCap = 'round';
+  for (let i = 0; i < 4 && k > 0.02 && k < 0.98; i++) { g.strokeStyle = 'rgba(255,255,255,0.75)'; g.lineWidth = 12; const yy = 1000 + i * 90; g.beginPath(); g.moveTo(cx - 420 - i * 30, yy); g.lineTo(cx - 240 - i * 30, yy); g.stroke(); }
+  deskChair(g, cx, 1380, S, 0.5 * k, '#3A3F5A', u * 30);
+  // the leg: the pants from the top of the frame down to the sneaker (the sneaker rides the seat, then drops to the floor and tips over)
+  const lx = 330 + 70 * drop, rot = -0.5 * drop;
+  g.save(); g.translate(lx, ly); g.rotate(rot);
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-52, -860, 104, 860, 18); g.fill(); g.fillStyle = pants; g.beginPath(); g.roundRect(-44, -860, 88, 850, 14); g.fill(); g.fillStyle = 'rgba(255,255,255,0.14)'; g.fillRect(-36, -860, 14, 840);
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-64, -34, 200, 44, 20); g.fill(); g.fillStyle = '#F6F6FA'; g.beginPath(); g.roundRect(-58, -29, 188, 34, 16); g.fill(); g.fillStyle = '#E8283A'; g.fillRect(-58, -12, 188, 8); g.restore();
+  vig(g, 0.3, 520, 1300); grain(g, u); }
