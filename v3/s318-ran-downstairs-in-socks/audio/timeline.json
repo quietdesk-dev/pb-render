@@ -1,0 +1,652 @@
+{
+ "s318_001": {
+  "start": 0.0,
+  "end": 3.695,
+  "onsets": [],
+  "text": "This guy ran downstairs in socks and hit his head. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "ran",
+    0.551,
+    0.776
+   ],
+   [
+    "downstairs",
+    0.826,
+    1.426
+   ],
+   [
+    "in",
+    1.476,
+    1.576
+   ],
+   [
+    "socks",
+    1.651,
+    2.001
+   ],
+   [
+    "and",
+    2.026,
+    2.101
+   ],
+   [
+    "hit",
+    2.151,
+    2.251
+   ],
+   [
+    "his",
+    2.276,
+    2.401
+   ],
+   [
+    "head.",
+    2.451,
+    2.69
+   ],
+   [
+    "Here's",
+    3.001,
+    3.226
+   ],
+   [
+    "why.",
+    3.301,
+    3.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s318_002": {
+  "start": 3.695,
+  "end": 6.485,
+  "onsets": [],
+  "text": "He's late, so he sprints for the stairs in his socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.901,
+    4.051
+   ],
+   [
+    "late,",
+    4.126,
+    4.376
+   ],
+   [
+    "so",
+    4.451,
+    4.551
+   ],
+   [
+    "he",
+    4.576,
+    4.651
+   ],
+   [
+    "sprints",
+    4.701,
+    5.001
+   ],
+   [
+    "for",
+    5.051,
+    5.101
+   ],
+   [
+    "the",
+    5.151,
+    5.201
+   ],
+   [
+    "stairs",
+    5.276,
+    5.651
+   ],
+   [
+    "in",
+    5.676,
+    5.726
+   ],
+   [
+    "his",
+    5.751,
+    5.851
+   ],
+   [
+    "socks.",
+    5.926,
+    6.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s318_003": {
+  "start": 6.485,
+  "end": 9.465,
+  "onsets": [],
+  "text": "His foot slides on the wood, and both feet fly out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    6.801,
+    6.926
+   ],
+   [
+    "foot",
+    7.001,
+    7.176
+   ],
+   [
+    "slides",
+    7.251,
+    7.676
+   ],
+   [
+    "on",
+    7.726,
+    7.826
+   ],
+   [
+    "the",
+    7.826,
+    7.901
+   ],
+   [
+    "wood,",
+    7.976,
+    8.201
+   ],
+   [
+    "and",
+    8.251,
+    8.326
+   ],
+   [
+    "both",
+    8.401,
+    8.651
+   ],
+   [
+    "feet",
+    8.726,
+    8.926
+   ],
+   [
+    "fly",
+    8.976,
+    9.226
+   ],
+   [
+    "out.",
+    9.276,
+    9.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s318_004": {
+  "start": 9.465,
+  "end": 12.755,
+  "onsets": [],
+  "text": "He bumps down every step, and his head smacks the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.876,
+    9.951
+   ],
+   [
+    "bumps",
+    10.001,
+    10.24
+   ],
+   [
+    "down",
+    10.301,
+    10.551
+   ],
+   [
+    "every",
+    10.601,
+    10.851
+   ],
+   [
+    "step,",
+    10.926,
+    11.201
+   ],
+   [
+    "and",
+    11.251,
+    11.326
+   ],
+   [
+    "his",
+    11.351,
+    11.476
+   ],
+   [
+    "head",
+    11.526,
+    11.751
+   ],
+   [
+    "smacks",
+    11.826,
+    12.176
+   ],
+   [
+    "the",
+    12.226,
+    12.276
+   ],
+   [
+    "floor.",
+    12.351,
+    12.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s318_005": {
+  "start": 12.755,
+  "end": 16.005,
+  "onsets": [],
+  "text": "At the bottom, he lies there, dizzy, hand on his head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    13.076,
+    13.151
+   ],
+   [
+    "the",
+    13.176,
+    13.226
+   ],
+   [
+    "bottom,",
+    13.276,
+    13.626
+   ],
+   [
+    "he",
+    13.676,
+    13.751
+   ],
+   [
+    "lies",
+    13.801,
+    14.151
+   ],
+   [
+    "there,",
+    14.201,
+    14.351
+   ],
+   [
+    "dizzy,",
+    14.426,
+    14.726
+   ],
+   [
+    "hand",
+    14.826,
+    15.076
+   ],
+   [
+    "on",
+    15.101,
+    15.201
+   ],
+   [
+    "his",
+    15.226,
+    15.351
+   ],
+   [
+    "head.",
+    15.401,
+    15.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s318_006": {
+  "start": 16.005,
+  "end": 18.625,
+  "onsets": [],
+  "text": "His mom runs over and says, 'Don't move!'",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.293,
+    16.443
+   ],
+   [
+    "mom",
+    16.518,
+    16.843
+   ],
+   [
+    "runs",
+    16.893,
+    17.143
+   ],
+   [
+    "over",
+    17.193,
+    17.468
+   ],
+   [
+    "and",
+    17.518,
+    17.593
+   ],
+   [
+    "says,",
+    17.668,
+    18.01
+   ],
+   [
+    "'Don't",
+    18.093,
+    18.243
+   ],
+   [
+    "move!'",
+    18.293,
+    18.618
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s318_007": {
+  "start": 18.625,
+  "end": 21.845,
+  "onsets": [],
+  "text": "At the ER, the doctor checks his head and says he got lucky.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.693,
+    18.768
+   ],
+   [
+    "the",
+    18.793,
+    18.893
+   ],
+   [
+    "ER,",
+    18.968,
+    19.493
+   ],
+   [
+    "the",
+    19.568,
+    19.618
+   ],
+   [
+    "doctor",
+    19.668,
+    19.968
+   ],
+   [
+    "checks",
+    20.018,
+    20.268
+   ],
+   [
+    "his",
+    20.293,
+    20.418
+   ],
+   [
+    "head",
+    20.468,
+    20.693
+   ],
+   [
+    "and",
+    20.718,
+    20.793
+   ],
+   [
+    "says",
+    20.868,
+    21.093
+   ],
+   [
+    "he",
+    21.118,
+    21.193
+   ],
+   [
+    "got",
+    21.243,
+    21.443
+   ],
+   [
+    "lucky.",
+    21.493,
+    21.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s318_008": {
+  "start": 21.845,
+  "end": 25.455,
+  "onsets": [],
+  "text": "He has bruises everywhere and a sore tailbone for weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.243,
+    22.318
+   ],
+   [
+    "has",
+    22.343,
+    22.468
+   ],
+   [
+    "bruises",
+    22.543,
+    22.918
+   ],
+   [
+    "everywhere",
+    22.993,
+    23.518
+   ],
+   [
+    "and",
+    23.568,
+    23.643
+   ],
+   [
+    "a",
+    23.668,
+    23.718
+   ],
+   [
+    "sore",
+    23.818,
+    24.08
+   ],
+   [
+    "tailbone",
+    24.168,
+    24.718
+   ],
+   [
+    "for",
+    24.768,
+    24.893
+   ],
+   [
+    "weeks.",
+    24.968,
+    25.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s318_009": {
+  "start": 25.455,
+  "end": 29.64,
+  "onsets": [],
+  "text": "Now he takes the stairs one step at a time, and his little brother passes him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.818,
+    26.068
+   ],
+   [
+    "he",
+    26.118,
+    26.193
+   ],
+   [
+    "takes",
+    26.243,
+    26.493
+   ],
+   [
+    "the",
+    26.543,
+    26.593
+   ],
+   [
+    "stairs",
+    26.643,
+    27.018
+   ],
+   [
+    "one",
+    27.093,
+    27.268
+   ],
+   [
+    "step",
+    27.318,
+    27.543
+   ],
+   [
+    "at",
+    27.568,
+    27.593
+   ],
+   [
+    "a",
+    27.593,
+    27.768
+   ],
+   [
+    "time,",
+    27.768,
+    28.143
+   ],
+   [
+    "and",
+    28.193,
+    28.268
+   ],
+   [
+    "his",
+    28.293,
+    28.418
+   ],
+   [
+    "little",
+    28.468,
+    28.618
+   ],
+   [
+    "brother",
+    28.668,
+    28.89
+   ],
+   [
+    "passes",
+    28.943,
+    29.343
+   ],
+   [
+    "him.",
+    29.368,
+    29.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
