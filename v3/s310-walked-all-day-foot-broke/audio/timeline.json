@@ -1,0 +1,642 @@
+{
+ "s310_001": {
+  "start": 0.0,
+  "end": 3.265,
+  "onsets": [],
+  "text": "This guy walked all day, and his foot broke. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "walked",
+    0.551,
+    0.826
+   ],
+   [
+    "all",
+    0.876,
+    1.076
+   ],
+   [
+    "day,",
+    1.126,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "his",
+    1.551,
+    1.676
+   ],
+   [
+    "foot",
+    1.751,
+    1.926
+   ],
+   [
+    "broke.",
+    1.976,
+    2.27
+   ],
+   [
+    "Here's",
+    2.576,
+    2.826
+   ],
+   [
+    "why.",
+    2.901,
+    3.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s310_002": {
+  "start": 3.265,
+  "end": 7.255,
+  "onsets": [],
+  "text": "He barely walks on a normal day, but this weekend he walks everywhere.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.551,
+    3.626
+   ],
+   [
+    "barely",
+    3.676,
+    3.976
+   ],
+   [
+    "walks",
+    4.026,
+    4.251
+   ],
+   [
+    "on",
+    4.276,
+    4.376
+   ],
+   [
+    "a",
+    4.401,
+    4.451
+   ],
+   [
+    "normal",
+    4.526,
+    4.876
+   ],
+   [
+    "day,",
+    4.926,
+    5.126
+   ],
+   [
+    "but",
+    5.176,
+    5.276
+   ],
+   [
+    "this",
+    5.326,
+    5.5
+   ],
+   [
+    "weekend",
+    5.576,
+    6.001
+   ],
+   [
+    "he",
+    6.026,
+    6.101
+   ],
+   [
+    "walks",
+    6.151,
+    6.401
+   ],
+   [
+    "everywhere.",
+    6.451,
+    6.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s310_003": {
+  "start": 7.255,
+  "end": 9.545,
+  "onsets": [],
+  "text": "By night, the front of his foot starts to ache.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    7.426,
+    7.576
+   ],
+   [
+    "night,",
+    7.626,
+    7.83
+   ],
+   [
+    "the",
+    7.951,
+    8.001
+   ],
+   [
+    "front",
+    8.076,
+    8.251
+   ],
+   [
+    "of",
+    8.276,
+    8.326
+   ],
+   [
+    "his",
+    8.351,
+    8.476
+   ],
+   [
+    "foot",
+    8.551,
+    8.726
+   ],
+   [
+    "starts",
+    8.776,
+    9.051
+   ],
+   [
+    "to",
+    9.101,
+    9.176
+   ],
+   [
+    "ache.",
+    9.226,
+    9.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s310_004": {
+  "start": 9.545,
+  "end": 12.245,
+  "onsets": [],
+  "text": "He ignores it and walks even more the next day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.851,
+    9.926
+   ],
+   [
+    "ignores",
+    9.976,
+    10.451
+   ],
+   [
+    "it",
+    10.501,
+    10.576
+   ],
+   [
+    "and",
+    10.626,
+    10.701
+   ],
+   [
+    "walks",
+    10.751,
+    11.026
+   ],
+   [
+    "even",
+    11.076,
+    11.351
+   ],
+   [
+    "more",
+    11.401,
+    11.551
+   ],
+   [
+    "the",
+    11.576,
+    11.626
+   ],
+   [
+    "next",
+    11.676,
+    11.9
+   ],
+   [
+    "day.",
+    11.976,
+    12.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s310_005": {
+  "start": 12.245,
+  "end": 14.945,
+  "onsets": [],
+  "text": "Now every step is a stab, and he limps.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    12.601,
+    12.776
+   ],
+   [
+    "every",
+    12.826,
+    13.076
+   ],
+   [
+    "step",
+    13.126,
+    13.376
+   ],
+   [
+    "is",
+    13.401,
+    13.476
+   ],
+   [
+    "a",
+    13.501,
+    13.526
+   ],
+   [
+    "stab,",
+    13.601,
+    13.951
+   ],
+   [
+    "and",
+    14.001,
+    14.076
+   ],
+   [
+    "he",
+    14.101,
+    14.176
+   ],
+   [
+    "limps.",
+    14.226,
+    14.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s310_006": {
+  "start": 14.945,
+  "end": 18.115,
+  "onsets": [],
+  "text": "The x-ray shows a tiny crack in a bone in his foot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.205,
+    15.305
+   ],
+   [
+    "x-ray",
+    15.38,
+    15.855
+   ],
+   [
+    "shows",
+    15.93,
+    16.13
+   ],
+   [
+    "a",
+    16.18,
+    16.23
+   ],
+   [
+    "tiny",
+    16.305,
+    16.655
+   ],
+   [
+    "crack",
+    16.73,
+    17.055
+   ],
+   [
+    "in",
+    17.08,
+    17.13
+   ],
+   [
+    "a",
+    17.155,
+    17.205
+   ],
+   [
+    "bone",
+    17.28,
+    17.63
+   ],
+   [
+    "in",
+    17.655,
+    17.705
+   ],
+   [
+    "his",
+    17.73,
+    17.855
+   ],
+   [
+    "foot.",
+    17.93,
+    18.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s310_007": {
+  "start": 18.115,
+  "end": 21.815,
+  "onsets": [],
+  "text": "The doctor says too much walking, too soon, wore the bone out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.58,
+    18.63
+   ],
+   [
+    "doctor",
+    18.68,
+    19.03
+   ],
+   [
+    "says",
+    19.08,
+    19.3
+   ],
+   [
+    "too",
+    19.38,
+    19.505
+   ],
+   [
+    "much",
+    19.53,
+    19.73
+   ],
+   [
+    "walking,",
+    19.805,
+    20.255
+   ],
+   [
+    "too",
+    20.33,
+    20.48
+   ],
+   [
+    "soon,",
+    20.58,
+    20.93
+   ],
+   [
+    "wore",
+    21.03,
+    21.23
+   ],
+   [
+    "the",
+    21.255,
+    21.305
+   ],
+   [
+    "bone",
+    21.355,
+    21.605
+   ],
+   [
+    "out.",
+    21.655,
+    21.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s310_008": {
+  "start": 21.815,
+  "end": 24.765,
+  "onsets": [],
+  "text": "He has to wear a big boot and rest for weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.23,
+    22.305
+   ],
+   [
+    "has",
+    22.33,
+    22.45
+   ],
+   [
+    "to",
+    22.505,
+    22.58
+   ],
+   [
+    "wear",
+    22.63,
+    22.805
+   ],
+   [
+    "a",
+    22.855,
+    22.905
+   ],
+   [
+    "big",
+    22.98,
+    23.155
+   ],
+   [
+    "boot",
+    23.23,
+    23.455
+   ],
+   [
+    "and",
+    23.505,
+    23.58
+   ],
+   [
+    "rest",
+    23.63,
+    23.905
+   ],
+   [
+    "for",
+    23.955,
+    24.08
+   ],
+   [
+    "weeks.",
+    24.155,
+    24.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s310_009": {
+  "start": 24.765,
+  "end": 28.21,
+  "onsets": [],
+  "text": "That weekend, his friends push him around the mall in a shopping cart.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    24.93,
+    25.105
+   ],
+   [
+    "weekend,",
+    25.155,
+    25.655
+   ],
+   [
+    "his",
+    25.705,
+    25.83
+   ],
+   [
+    "friends",
+    25.88,
+    26.16
+   ],
+   [
+    "push",
+    26.23,
+    26.405
+   ],
+   [
+    "him",
+    26.43,
+    26.53
+   ],
+   [
+    "around",
+    26.58,
+    26.805
+   ],
+   [
+    "the",
+    26.83,
+    26.88
+   ],
+   [
+    "mall",
+    26.93,
+    27.205
+   ],
+   [
+    "in",
+    27.255,
+    27.305
+   ],
+   [
+    "a",
+    27.33,
+    27.38
+   ],
+   [
+    "shopping",
+    27.455,
+    27.83
+   ],
+   [
+    "cart.",
+    27.88,
+    28.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
