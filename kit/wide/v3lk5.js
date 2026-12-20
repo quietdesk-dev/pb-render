@@ -16,6 +16,6 @@ export default function spec() {
     X.shot(s.plate, s.t0, t1, { label: `K5 ${i + 1} ${s.plate} (drawn people)`, cam: X.KC(s.t0, s.cam.map(([t, x, y, z]) => [t, x, y, z])), people: [], fore });
   }
   for (const a of ANG) regPlate(a, () => {});   // register the plates as sets (as every spec does)
-  X.caps({ em: ['cold', 'medicine', 'died', 'awful', 'another', 'doctor', 'liver'] });
+  X.caps({ em: ['cold', 'medicine', 'died', 'awful', 'doctor', 'liver'] });
   return X.done({ music: { t0: 0, t1: END } });
 }
