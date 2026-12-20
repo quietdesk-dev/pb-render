@@ -1,0 +1,622 @@
+{
+ "s319_001": {
+  "start": 0.0,
+  "end": 3.525,
+  "onsets": [],
+  "text": "This guy got so stressed, his hair fell out. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.451
+   ],
+   [
+    "got",
+    0.501,
+    0.701
+   ],
+   [
+    "so",
+    0.751,
+    0.901
+   ],
+   [
+    "stressed,",
+    0.976,
+    1.351
+   ],
+   [
+    "his",
+    1.401,
+    1.501
+   ],
+   [
+    "hair",
+    1.551,
+    1.726
+   ],
+   [
+    "fell",
+    1.801,
+    1.976
+   ],
+   [
+    "out.",
+    2.026,
+    2.18
+   ],
+   [
+    "Here's",
+    2.601,
+    2.851
+   ],
+   [
+    "why.",
+    2.926,
+    3.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s319_002": {
+  "start": 3.525,
+  "end": 5.735,
+  "onsets": [],
+  "text": "It's finals week, and he barely sleeps.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.576,
+    3.726
+   ],
+   [
+    "finals",
+    3.776,
+    4.201
+   ],
+   [
+    "week,",
+    4.276,
+    4.501
+   ],
+   [
+    "and",
+    4.551,
+    4.626
+   ],
+   [
+    "he",
+    4.651,
+    4.726
+   ],
+   [
+    "barely",
+    4.801,
+    5.101
+   ],
+   [
+    "sleeps.",
+    5.201,
+    5.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s319_003": {
+  "start": 5.735,
+  "end": 8.455,
+  "onsets": [],
+  "text": "He passes his exams, and life calms down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.026,
+    6.101
+   ],
+   [
+    "passes",
+    6.151,
+    6.501
+   ],
+   [
+    "his",
+    6.526,
+    6.626
+   ],
+   [
+    "exams,",
+    6.676,
+    7.201
+   ],
+   [
+    "and",
+    7.251,
+    7.326
+   ],
+   [
+    "life",
+    7.376,
+    7.59
+   ],
+   [
+    "calms",
+    7.676,
+    8.02
+   ],
+   [
+    "down.",
+    8.076,
+    8.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s319_004": {
+  "start": 8.455,
+  "end": 11.845,
+  "onsets": [],
+  "text": "Two months later, he finds a clump of hair in the shower drain.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    8.826,
+    8.926
+   ],
+   [
+    "months",
+    8.976,
+    9.251
+   ],
+   [
+    "later,",
+    9.301,
+    9.526
+   ],
+   [
+    "he",
+    9.576,
+    9.651
+   ],
+   [
+    "finds",
+    9.701,
+    9.951
+   ],
+   [
+    "a",
+    9.951,
+    10.051
+   ],
+   [
+    "clump",
+    10.051,
+    10.251
+   ],
+   [
+    "of",
+    10.276,
+    10.326
+   ],
+   [
+    "hair",
+    10.376,
+    10.601
+   ],
+   [
+    "in",
+    10.626,
+    10.701
+   ],
+   [
+    "the",
+    10.701,
+    10.776
+   ],
+   [
+    "shower",
+    10.851,
+    11.151
+   ],
+   [
+    "drain.",
+    11.201,
+    11.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s319_005": {
+  "start": 11.845,
+  "end": 14.815,
+  "onsets": [],
+  "text": "Then his brush is full of hair, every single day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    11.876,
+    11.976
+   ],
+   [
+    "his",
+    12.001,
+    12.126
+   ],
+   [
+    "brush",
+    12.201,
+    12.476
+   ],
+   [
+    "is",
+    12.526,
+    12.626
+   ],
+   [
+    "full",
+    12.701,
+    12.851
+   ],
+   [
+    "of",
+    12.876,
+    12.926
+   ],
+   [
+    "hair,",
+    12.976,
+    13.276
+   ],
+   [
+    "every",
+    13.376,
+    13.626
+   ],
+   [
+    "single",
+    13.701,
+    14.051
+   ],
+   [
+    "day.",
+    14.101,
+    14.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s319_006": {
+  "start": 14.815,
+  "end": 17.035,
+  "onsets": [],
+  "text": "He freaks out and goes to the doctor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.094,
+    15.169
+   ],
+   [
+    "freaks",
+    15.244,
+    15.544
+   ],
+   [
+    "out",
+    15.594,
+    15.794
+   ],
+   [
+    "and",
+    15.819,
+    15.894
+   ],
+   [
+    "goes",
+    15.944,
+    16.194
+   ],
+   [
+    "to",
+    16.244,
+    16.294
+   ],
+   [
+    "the",
+    16.319,
+    16.369
+   ],
+   [
+    "doctor.",
+    16.419,
+    16.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s319_007": {
+  "start": 17.035,
+  "end": 21.325,
+  "onsets": [],
+  "text": "The doctor says stress can make lots of hairs fall out at once, months later.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.294,
+    17.344
+   ],
+   [
+    "doctor",
+    17.394,
+    17.744
+   ],
+   [
+    "says",
+    17.819,
+    18.019
+   ],
+   [
+    "stress",
+    18.094,
+    18.444
+   ],
+   [
+    "can",
+    18.494,
+    18.569
+   ],
+   [
+    "make",
+    18.619,
+    18.794
+   ],
+   [
+    "lots",
+    18.844,
+    19.119
+   ],
+   [
+    "of",
+    19.144,
+    19.194
+   ],
+   [
+    "hairs",
+    19.244,
+    19.544
+   ],
+   [
+    "fall",
+    19.619,
+    19.844
+   ],
+   [
+    "out",
+    19.869,
+    20.019
+   ],
+   [
+    "at",
+    20.094,
+    20.169
+   ],
+   [
+    "once,",
+    20.169,
+    20.51
+   ],
+   [
+    "months",
+    20.644,
+    20.919
+   ],
+   [
+    "later.",
+    20.969,
+    21.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s319_008": {
+  "start": 21.325,
+  "end": 24.405,
+  "onsets": [],
+  "text": "It stops after a few months, and the hair grows back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    21.694,
+    21.794
+   ],
+   [
+    "stops",
+    21.844,
+    22.219
+   ],
+   [
+    "after",
+    22.269,
+    22.494
+   ],
+   [
+    "a",
+    22.519,
+    22.544
+   ],
+   [
+    "few",
+    22.594,
+    22.769
+   ],
+   [
+    "months,",
+    22.819,
+    23.119
+   ],
+   [
+    "and",
+    23.169,
+    23.244
+   ],
+   [
+    "the",
+    23.269,
+    23.319
+   ],
+   [
+    "hair",
+    23.369,
+    23.594
+   ],
+   [
+    "grows",
+    23.644,
+    23.919
+   ],
+   [
+    "back.",
+    23.969,
+    24.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s319_009": {
+  "start": 24.405,
+  "end": 28.47,
+  "onsets": [],
+  "text": "Then the doctor says, 'Try not to stress.' He stresses about it all night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    24.719,
+    24.869
+   ],
+   [
+    "the",
+    24.894,
+    24.944
+   ],
+   [
+    "doctor",
+    24.994,
+    25.369
+   ],
+   [
+    "says,",
+    25.444,
+    25.769
+   ],
+   [
+    "'Try",
+    25.844,
+    26.069
+   ],
+   [
+    "not",
+    26.119,
+    26.25
+   ],
+   [
+    "to",
+    26.319,
+    26.344
+   ],
+   [
+    "stress.'",
+    26.419,
+    26.81
+   ],
+   [
+    "He",
+    27.044,
+    27.119
+   ],
+   [
+    "stresses",
+    27.169,
+    27.544
+   ],
+   [
+    "about",
+    27.594,
+    27.819
+   ],
+   [
+    "it",
+    27.844,
+    27.869
+   ],
+   [
+    "all",
+    27.944,
+    28.119
+   ],
+   [
+    "night.",
+    28.169,
+    28.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
