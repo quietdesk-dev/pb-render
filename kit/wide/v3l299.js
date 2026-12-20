@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, quad, glow, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards299.js';
-const ANG = ['bed_teen_a', 'er2_a', 'living_v', 'living_w', 'kitchen_e', 'living_a', 'hall_b', 'er_adult_b', 'street_b'];
+const ANG = ['bed_teen_a', 'er2_a', 'living_v', 'living_w', 'kitchen_c', 'living_a', 'hall_b', 'er_adult_b', 'street_b'];
 const X = await S0('s299-gamed-all-night', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, kind: 'tee', top: '#7A5AE0', pants: '#2F3A5A', s: 0.97 };   // a TEEN (mom in the house): no beard, no bald head, no glasses
@@ -19,7 +19,7 @@ ACTIONS.sw299 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, mouth = null, 
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
-  const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 1260 / z), z];
+  const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z];
   const push = (t0, t1, x, y, z, k = 1.04) => { const a = cc(x, y, z), b = cc(x, y, z * k); return X.KC(t0, [[t0, ...a], [t1, ...b]]); };
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c2b = w(2, 'and') - 0.05, c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c6b = w(6, 'rolls') - 0.1, c7 = L0(7), c8 = L0(8), c9 = L0(9);
   // ---------- 1a FRAME 0 "This guy played a video game" (bed_teen_a): on the bed edge, the pad in his hand, a steady screen glow ----------
@@ -38,8 +38,8 @@ export default function spec() {
   const LW = 'living_w', o3 = PS('sitCouch', { ex: 'determined', sw: 0.3 }), q3 = seated(LW, 'couchHip', 'hero', 'sw299', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 230);
   X.shot(LW, c2b, c3, { label: '2b plays a new game all night (living room wide: on the couch, hunched)', cam: push(c2b, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.6 * p3.r, z3, 1.04), people: [X.who('me', p3, [[c2b - 1, 'sw299', q3.o]])], fore: [layer(LW, 'table')] });
   // ---------- 3 "By sunrise, he's exhausted," (kitchen_e): at the fridge at dawn, a drink, tired ----------
-  const KE = 'kitchen_e', o4 = PS('drink', { prop: 'cup', at: 0.1, ex: 'tired', sw: 0.3 }), p4 = X.place(KE, 'fridgeHead', 'hero', 'sw299', o4, 0.25, 1), z4 = X.headZ(p4, 235);
-  X.shot(KE, c3, c4, { label: '3 by sunrise he is exhausted (kitchen: a tired drink of water)', cam: push(c3, c4, p4.hx, p4.hy + 1.3 * p4.r, z4, 1.04), people: [X.who('me', p4, [[c3 - 1, 'sw299', o4]])] });
+  const KE = 'kitchen_c', o4 = PS('drink', { prop: 'cup', at: 0.1, ex: 'tired', sw: 0.3 }), p4 = standOn(X, KE, 'counter', 'hero', 'sw299', o4, 1), z4 = X.headZ(p4, 300);
+  X.shot(KE, c3, c4, { label: '3 by sunrise he is exhausted (kitchen counter: a tired drink of water)', cam: push(c3, c4, p4.hx, p4.hy + 1.3 * p4.r, z4, 1.04), people: [X.who('me', p4, [[c3 - 1, 'sw299', o4]])] });
   // ---------- 4 [board] "The last level is full of fast, flashing lights." ----------
   X.board(B.levelBoard, c4, c5, { label: '4 board: a calm still of the last game level with steady lightning icons (NO flashing)', bg: '#24104F', diagram: false, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 975, 1.05]], false) });
   // ---------- 5 "Suddenly his body goes stiff, and he starts to shake." (living_a): on the couch he goes rigid and slumps (calm camera, no flashing) ----------
