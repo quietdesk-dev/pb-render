@@ -84,11 +84,11 @@ export default function spec() {
   const KB = 'kitchen_b', o12 = PS('shrug', { seated: 1, furn: false, at: 0.1, hold: 3, ex: 'shocked', mouth: 0.4 }), q12 = seated(KB, 'seatHip', 'hero', 'sw296', o12, 1), p12 = q12.p;
   const sh = pt(KB, 'seatHead'), o12m = PS('holdUp', { prop: 'peas296', ex: 'happy', at: 0.1 }), pM = X.place(KB, [sh[0] + 2.7 * p12.r, sh[1] - 0.5 * p12.r, ppm(KB, 'seatHead')], 'mom', 'sw296', o12m, 0.25, -1), pl = pt(KB, 'plate');
   const z12 = min(X.headZ(p12, 420), 1080 / (abs(p12.hx - pM.hx) + 3.6 * p12.r)), cx12 = (p12.hx + pM.hx) / 2, cy12 = max(960 / z12, p12.hy + 0.8 * p12.r), tR = w(9, 'same') - 0.1;
-  const kcx = cx12, kcy = cy12, zz = z12 * 0.98, cam12 = X.KC(c16, [[c16, kcx, kcy, zz], [tR - 0.02, kcx, kcy, zz * 1.01], [tR + 0.25, kcx - 0.15 * p12.r, kcy, zz * 1.25], [END, kcx - 0.15 * p12.r, kcy, zz * 1.28]]);
+  const kcx = cx12, kcy = cy12, zz = z12 * 0.98, cam12 = X.KC(c16, [[c16, kcx, kcy, zz], [tR - 0.02, kcx, kcy, zz * 1.01], [tR + 0.25, kcx, kcy, zz * 1.14], [END, kcx, kcy, zz * 1.16]]);
   X.shot(KB, c16, END, { label: '9 PUNCHLINE: he shrugs, big; mom holds up the same bag; a bowl of hot peas on the table; framing change + ring: the bag = the bowl', cam: cam12,
     people: [X.who('mom', pM, [[c16 - 1, 'sw296', o12m]], { clipBelow: pl[1] }), X.who('me', p12, [[c16 - 1, 'sw296', q12.o]])],
     fore: [layer(KB, 'mid'), (g, a, b, t) => B.bowlPeas(g, p12.hx + 1.45 * p12.r, pl[1] + 0.3 * p12.r, 2.5 * p12.r, t, ss((t - w(9, 'cooked')) / 0.3)),
-      zoomAt(p12, 'sw296', q12.o, c16 - 1, (g, r, t) => B.ringPunch(g, r, t, 1), { on: tR, rk: 1.4, dxk: 1.6, dyk: 0.1, others: [pM], dir: 1, cam: [kcx - 0.15 * p12.r, zz * 1.28] })] });
+      zoomAt(p12, 'sw296', q12.o, c16 - 1, (g, r, t) => B.ringPunch(g, r, t, 1), { on: tR, rk: 1.4, dxk: 1.6, dyk: 0.1, others: [pM], dir: 1, cam: [kcx, zz * 1.16] })] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['iced', 'frostbite', 'peas', 'asleep', 'blisters', 'froze', 'wrap', 'same'], yAt: () => 1480 });
   X.sf(w(2, 'twists') + 0.1, 'thump', -9); X.sf(w(3, 'bag') - 0.05, 'pop', -11); X.sf(c7, 'tick', -12); X.sf(w(6, 'blisters'), 'pop', -12); X.sf(w(7, 'froze'), 'ding', -12); X.sf(tR, 'boing', -12);
