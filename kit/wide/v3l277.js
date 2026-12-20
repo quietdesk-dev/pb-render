@@ -85,7 +85,7 @@ export default function spec() {
   splintOn(p13, 'live277', o13, c15 - 1, c16);
   // ---------- V14 THE PUNCHLINE "People dropping their phones on their faces." (living_b): hero BIG, phone up, the clip in a bubble above him ----------
   const LB = 'living_b', o14 = { p: 'holdUp', prop: 'phone', at: 0.15, seated: 1, furn: false, ex: 'curious', nod: 0.03 }, q14 = seated(LB, 'couchHip', 'hero', 'live277', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 385);
-  const cy14 = p14.hy - 0.1 * p14.r, bub = [p14.hx + 0.1 * p14.r, p14.hy - 3.6 * p14.r], bR = 1.8 * p14.r;
+  const cy14 = p14.hy - 0.1 * p14.r, bub = [p14.hx + 0.1 * p14.r, p14.hy - 3.2 * p14.r], bR = 1.65 * p14.r;
   X.shot(LB, c16, END, { label: '14 people dropping their phones on their faces (hero big, the clip bubble)', cam: X.KC(c16, [[c16, p14.hx, cy14, z14 * 0.98], [END, p14.hx, cy14 - 8, z14 * 1.1]]),
     people: [{ ...X.who('me', p14, [[c16 - 1, 'live277', o14]]), yaw: 0.3 }], fore: [layer(LB, 'couch')] });
   splintOn(p14, 'live277', o14, c16 - 1, END);
