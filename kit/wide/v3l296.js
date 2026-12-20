@@ -43,7 +43,7 @@ export default function spec() {
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw296', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- V2a "He twists his ankle in gym," (field_a): he lands from a jump, his ankle gives, he falls ----------
   const FD = 'field_a', tF = w(2, 'twists') + 0.1, o3a = PS('cheer', { at: 0.05, ex: 'happy' }), o3b = PS('fall', { stay: 1, ex: 'pain', at: 0.05 }), p3 = slide(standOn(X, FD, 'field', 'hero', 'sw296', o3a, -1), 80), z3 = X.headZ(p3, 270);
-  X.shot(FD, c2, c3, { label: '2a he twists his ankle in gym (field wide, high: he lands, his ankle gives, he falls)', cam: push(c2, c3, p3.hx, p3.hy + 4.9 * p3.r, z3 * 0.97, 1.04), people: [X.who('me', p3, [[c2 - 1, 'sw296', o3a], [tF, 'sw296', o3b]])] });
+  X.shot(FD, c2, c3, { label: '2a he twists his ankle in gym (field wide, high: he lands, his ankle gives, he falls)', cam: push(c2, c3, 1000, 1915, 1.0, 1.04), people: [X.who('me', p3, [[c2 - 1, 'sw296', o3a], [tF, 'sw296', o3b]])] });
   // ---------- V2b "he grabs frozen peas from the freezer." (kitchen_e): he holds up the bag of peas ----------
   const KE = 'kitchen_e', o4 = PS('holdUp', { prop: 'peas296', ex: 'determined', at: 0.15 }), p4 = X.place(KE, 'fridgeHead', 'hero', 'sw296', o4, 0.25, 1), z4 = X.headZ(p4, 400);
   X.shot(KE, c3, c4, { label: '2b he grabs frozen peas from the freezer (kitchen: he holds up the bag)', cam: push(c3, c4, p4.hx - 0.2 * p4.r, p4.hy + 1.1 * p4.r, z4 * 0.97, 1.05), people: [X.who('me', p4, [[c3 - 1, 'sw296', o4]])] });
