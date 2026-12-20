@@ -2,11 +2,11 @@
 // no same pose back to back, no framing used twice. Models: v3l288.js, v3l287.js.
 // Shots (who: pose): 1a living_a_party hero holdUp ring (frame 0, zoom ring) | 1b clinic_a hero sitChair pain (flash) | 2a living_b_party hero holdUp ring | 2b board ring pushed on | 3 bath_m hero winceHand (tugs) |
 //   4a board pull + twist | 4b bed_teen_a hero shrug (seated, finger swells, zoom ring) | 5a kitchen_e hero holdUp swollen finger (zoom ring) | 5b kitchen_a friend shocked | 6a board soap/ice/butter |
-//   6b bath_s hero winceHand (seated) | 7a clinic_b doc docTool (cutter) | 7b clinic_c CLOSE hero holdUp (seated) + doc cutter at the ring | 8a street_c hero talk | 8b board finger bends | 9 kitchen_b hero holdUp ring BIG + gumball machine zoom ring.
+//   6b bath_s hero winceHand (seated) | 7a er2_b hero lieBed (ER) | 7b clinic_c CLOSE hero holdUp (seated) + doc cutter at the ring | 8a street_c hero talk | 8b board finger bends | 9 kitchen_b hero holdUp ring BIG + gumball machine zoom ring.
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards290.js';
-const ANG = ['living_a_party', 'clinic_a', 'living_b_party', 'bath_m', 'bed_teen_a', 'kitchen_e', 'kitchen_a', 'bath_s', 'clinic_b', 'clinic_c', 'street_c', 'kitchen_b'];
+const ANG = ['living_a_party', 'clinic_a', 'living_b_party', 'bath_m', 'bed_teen_a', 'kitchen_e', 'kitchen_a', 'bath_s', 'er2_b', 'clinic_c', 'street_c', 'kitchen_b'];
 const X = await S0('s290-tried-on-a-ring', ANG);
 const { sin, cos, max, min, PI, abs, hypot, atan2 } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.96 };   // a TEEN at a party: no beard, no bald head, no glasses
@@ -63,21 +63,22 @@ export default function spec() {
     fore: [ringOn(p6, 'sw290', o6, c7 - 1), zoomAt(p6, 'sw290', o6, c7 - 1, (g, r) => B.puffFinger(g, r, SK, 1), { on: c7 + 0.1, dxk: 1.5, dyk: 0.25, cam: [p6.hx - 0.1 * p6.r, z6 * 0.95] })] });
   // ---------- V5b "the tighter the ring squeezes." (kitchen_a): a friend reacts, shocked ----------
   const KA = 'kitchen_a', o7 = PS('shocked', { at: 0.1, ex: 'shocked' }), p7 = standOn(X, KA, 'counter', 'pal', 'sw290', o7, -1), z7 = X.headZ(p7, 440);
-  X.shot(KA, c8, c9, { label: '5b the tighter the ring squeezes (a friend watches, shocked)', cam: push(c8, c9, p7.hx - 0.2 * p7.r, p7.hy + 1.1 * p7.r, z7 * 0.96, 1.05), people: [X.who('pal', p7, [[c8 - 1, 'sw290', o7]])] });
+  X.shot(KA, c8, c9, { label: '5b the tighter the ring squeezes (a friend watches, shocked)', cam: push(c8, c9, p7.hx + 1.35 * p7.r, p7.hy + 1.1 * p7.r, z7 * 0.96, 1.05), people: [X.who('pal', p7, [[c8 - 1, 'sw290', o7]])] });
   // ---------- V6a [board] "Soap, ice, and butter" ----------
   X.board(B.homeBoard, c9, c10, { label: "6a board: soap, ice and butter each try; the ring stays (red X)", bg: '#7A4A12', diagram: false, o: { skin: SK, dur: c10 - c9 }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.04]], false) });
   // ---------- V6b "don't move it at all." (bath_s): on the lid he winces at his hand ----------
   const BS = 'bath_s', o8 = PS('winceHand', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q8 = seated(BS, 'loHip', 'hero', 'sw290', o8, -1), p8 = q8.p, z8 = X.headZ(p8, 400);
   X.shot(BS, c10, c11, { label: "6b don't move it at all (on the closed lid, wincing at his hand)", cam: push(c10, c11, p8.hx - 0.3 * p8.r, p8.hy + 1.2 * p8.r, z8 * 0.97, 1.05), people: [{ ...X.who('me', p8, [[c10 - 1, 'sw290', q8.o]]), yaw: 0.3 }], fore: [ringOn(p8, 'sw290', q8.o, c10 - 1)] });
-  // ---------- V7a "At the ER, the doctor" (clinic_b): the doctor holds up the tiny ring cutter ----------
-  const CB = 'clinic_b', o9 = PS('docTool', { prop: 'cutter290', furn: false, ex: 'focus', at: 0.1 }), q9 = seated(CB, 'docHip', 'doc', 'sw290', o9, -1), p9 = q9.p, z9 = X.headZ(p9, 360);
-  X.shot(CB, c11, c12, { label: '7a at the ER the doctor holds up the tiny ring cutter', cam: push(c11, c12, p9.hx + 0.5 * p9.r, p9.hy + 1.6 * p9.r, z9 * 0.97, 1.05), people: [X.who('doc', p9, [[c11 - 1, 'sw290', o9]])] });
+  // ---------- V7a "At the ER, the doctor" (er2_b): he lies in the ER bed, shoulders + arms above the blanket, nervous ----------
+  const EB = 'er2_b', o9 = PS('lieBed', { ex: 'worried' }), p9 = X.place(EB, 'head', 'hero', 'sw290', o9, 0.25, 1), z9 = X.headZ(p9, 400);
+  X.shot(EB, c11, c12, { label: '7a at the ER (he lies in the ER bed, nervous)', cam: X.KC(c11, [[c11, p9.hx + 0.3 * p9.r, p9.hy + 0.9 * p9.r, z9 * 0.96], [c12, p9.hx + 0.3 * p9.r, p9.hy + 0.85 * p9.r, z9 * 1.04]]),
+    people: [{ ...X.who('me', p9, [[c11 - 1, 'sw290', o9]], { clipBelow: p9.hy + 0.95 * p9.r }), front: true }], fore: [layer(EB, 'mid')] });
   // ---------- V7b "cuts the ring off with a tiny saw." (clinic_c CLOSE): the doctor's saw meets the ring on his raised finger ----------
   const KC = 'clinic_c', o10h = PS('holdUp', { furn: false, ex: 'worried', at: 0.05 }), o10d = PS('docTool', { prop: 'cutter290', furn: false, ex: 'focus', at: 0.05 });
   const q10h = seated(KC, 'patHip', 'hero', 'sw290', o10h, 1), pH2 = q10h.p;
   const HA = X.jointAt(pH2, 'sw290', 1.0, q10h.o, 'CF'), docKey0 = pt(KC, 'docHip'), q10d0 = seated(KC, 'docHip', 'doc', 'sw290', o10d, -1), DH = X.jointAt(q10d0.p, 'sw290', 1.0, q10d0.o, 'CF');
   const shift = HA[0] - DH[0] + 0.15 * pH2.r, q10d = seated(KC, [docKey0[0] + shift, docKey0[1], ppm(KC, 'docHip')], 'doc', 'sw290', o10d, -1), pD2 = q10d.p;
-  const cx10 = pH2.hx + 0.9 * pH2.r, cy10 = pH2.hy + 2.0 * pH2.r, z10 = X.headZ(pH2, 400);
+  const cx10 = pH2.hx + 0.9 * pH2.r, cy10 = pH2.hy + 2.0 * pH2.r, z10 = X.headZ(pH2, 340);
   X.shot(KC, c12, c13, { label: '7b the doctor cuts the ring off with a tiny saw (clinic CLOSE: the cutter at the ring on his finger)', cam: push(c12, c13, cx10, cy10, z10 * 0.95, 1.08),
     people: [{ ...X.who('me', pH2, [[c12 - 1, 'sw290', q10h.o]]), yaw: 0.5 }, { ...X.who('doc', pD2, [[c12 - 1, 'sw290', q10d.o]]), yaw: 0.5 }], fore: [ringOn(pH2, 'sw290', q10h.o, c12 - 1)] });
   // ---------- V8a "His finger finally shrinks," (street_c): he walks out and wiggles his hand in a wave ----------
