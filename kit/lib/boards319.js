@@ -26,10 +26,9 @@ addProp('brush319', 7.5, 'h', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) {   
 // ---------- overlay: a hair clump at the shower drain (x, y = the spot on the floor, s = clump width in px) ----------
 export function clumpFx319(g, x, y, s, k = 1, t = 0) {
   if (k <= 0) return; g.save(); g.globalAlpha = min(1, k);
-  ell(g, x, y + 0.04 * s, 0.62 * s, 0.2 * s); g.fillStyle = '#9AA6B4'; g.fill(); g.lineWidth = 0.035 * s; g.strokeStyle = INK; g.stroke();   // the drain plate
-  g.strokeStyle = '#5A6674'; g.lineWidth = 0.025 * s; for (let i = -2; i <= 2; i++) { g.beginPath(); g.moveTo(x + i * 0.17 * s, y - 0.09 * s); g.lineTo(x + i * 0.17 * s, y + 0.17 * s); g.stroke(); }
-  g.fillStyle = HAIR; g.beginPath(); for (let i = 0; i < 16; i++) { const a = i / 16 * PI * 2, r = (0.5 + 0.1 * sin(i * 2.1 + 0.7)) * s; g.lineTo(x + cos(a) * r, y - 0.06 * s + sin(a) * r * 0.36); } g.closePath(); g.fill(); g.lineWidth = 0.03 * s; g.strokeStyle = INK; g.stroke();
-  g.strokeStyle = HAIR; g.lineWidth = 0.03 * s; g.lineCap = 'round'; for (let i = 0; i < 9; i++) { const a = -2.9 + i * 0.7; g.beginPath(); g.moveTo(x + cos(a) * 0.35 * s, y - 0.05 * s + sin(a) * 0.12 * s); g.quadraticCurveTo(x + cos(a) * 0.65 * s, y + sin(a) * 0.3 * s, x + cos(a) * 0.8 * s, y + 0.1 * s + sin(a) * 0.1 * s + 0.04 * s * sin(i)); g.stroke(); }
+  ell(g, x, y + 0.03 * s, 0.34 * s, 0.1 * s); g.fillStyle = '#9AA6B4'; g.fill(); g.lineWidth = 0.03 * s; g.strokeStyle = INK; g.stroke();   // the drain plate
+  g.fillStyle = HAIR; g.beginPath(); for (let i = 0; i < 18; i++) { const a = i / 18 * PI * 2, r = (0.3 + 0.05 * sin(i * 2.1 + 0.7)) * s; g.lineTo(x + cos(a) * r, y - 0.03 * s + sin(a) * r * 0.45); } g.closePath(); g.fill(); g.lineWidth = 0.025 * s; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = 'rgba(255,255,255,0.16)'; ell(g, x - 0.08 * s, y - 0.1 * s, 0.12 * s, 0.035 * s, -0.2); g.fill();
   g.restore();
 }
 

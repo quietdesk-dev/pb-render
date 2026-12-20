@@ -1,13 +1,13 @@
 // kit/wide/v3l319.js (W7u 12-20, K2/K3): s319 "What If You Got So Stressed Your Hair Fell Out". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. A TEEN hero (finals, "his mom drives him"); mom clearly older (gray hair), same skin as the hero; docB = the doctor.
 // Models: v3l323.js, v3l315.js, v3l304.js (walk), v3l300.js, v3l313.js. Props/board/overlay in boards319.js.
-// Shots (who: pose): 1a class_a hero handsFace (seated, stressed, frame 0) | 1b bath_h hero holdUp hair clump | 2a bed_teen_a_dark hero sitChair (desk, night) | 2b bed_door hero lieBed (awake) | 3a yard_w hero cheer |
+// Shots (who: pose): 1a class_a hero handsFace (seated, stressed, frame 0) | 1b bath_h hero holdUp hair clump | 2a bed_teen_a hero sitChair (desk, night) | 2b kitchen_b hero drink coffee | 3a yard_w hero cheer |
 //   3b living_a hero sitCouch | 4a kitchen_c hero stand | 4b bath_s hero handsFace (a hair clump at the drain) | 5a hall_b hero holdUp brush + mom stand | 5b bath_m hero shocked | 6a car_s mom drive | 6b car_ps hero clutchChest |
 //   7a clinic_c hero sitChair + doc talk | 7b clinic_d hero handsFace (seated) | 8 board hair cycle | 8a street_c hero walk | 8b yard_b hero stand | 9a clinic_d doc talk (alone) | 9b bed_teen_b_dark hero lieBed, BIG (punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, carRider, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards319.js';
-const ANG = ['class_a', 'bath_h', 'bed_teen_a_dark', 'bed_door', 'yard_w', 'living_a', 'kitchen_c', 'bath_s', 'hall_b', 'bath_m', 'car_s', 'car_ps', 'clinic_c', 'clinic_d', 'street_c', 'yard_b', 'bed_teen_b_dark'];
+const ANG = ['class_a', 'bath_h', 'bed_teen_a', 'kitchen_b', 'yard_w', 'living_a', 'kitchen_c', 'bath_s', 'hall_b', 'bath_m', 'car_s', 'car_ps', 'clinic_c', 'clinic_d', 'street_c', 'yard_b', 'bed_teen_b_dark'];
 const X = await S0('s319-got-stressed-hair-fell-out', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN ("finals", "his mom drives him"): no beard, no bald head, no glasses
@@ -38,13 +38,13 @@ export default function spec() {
   X.shot(BH, c1, c2, { label: '1b his hair fell out (bathroom: he holds up a big dark clump of hair, stunned)', cam: push(c1, c2, p2.hx + 0.2 * p2.r, p2.hy + 1.4 * p2.r, z2 * 0.97, 1.05),
     people: [X.who('me', p2, [[c1 - 0.3, 'sw319', o2]])] });
   // ---------- 2a "It's finals week," (bed_teen_a_dark): at his desk at night, tired ----------
-  const BA = 'bed_teen_a_dark', o3 = PS('sitChair', { seated: 1, furn: false, ex: 'tired', sw: 0.5 }), q3 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw319', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 330);
+  const BA = 'bed_teen_a', o3 = PS('sitChair', { seated: 1, furn: false, ex: 'tired', sw: 0.5 }), q3 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw319', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 330);
   X.shot(BA, c2, c2b, { label: "2a it's finals week (his room at night: on the bed edge by the desk, tired)", cam: push(c2, c2b, p3.hx + 0.4 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('me', p3, [[c2 - 1, 'sw319', q3.o]])], fore: [layer(BA, 'mid')] });
-  // ---------- 2b "and he barely sleeps." (bed_door): in bed at dawn, eyes open, wiped out ----------
-  const BD = 'bed_door', o4 = PS('lieBed', { ex: 'tired' }), p4 = X.place(BD, 'lieHead', 'hero', 'sw319', o4, 0.25, 1), z4 = X.headZ(p4, 330);
-  X.shot(BD, c2b, c3, { label: 'and he barely sleeps (2b: in bed at dawn, eyes open, wiped out)', cam: push(c2b, c3, p4.hx + 0.5 * p4.r, p4.hy + 0.9 * p4.r, z4 * 0.97, 1.05),
-    people: [{ ...X.who('me', p4, [[c2b - 1, 'sw319', o4]], { clipBelow: p4.hy + 1.5 * p4.r }), front: true }], fore: [layer(BD, 'foot')] });
+  // ---------- 2b "and he barely sleeps." (kitchen_b): at the table, coffee, wiped out ----------
+  const KB = 'kitchen_b', o4 = PS('drink', { prop: 'cup', seated: 1, furn: false, at: 0.2, sip: 0.8, ex: 'tired', sw: 0.3 }), q4 = seated(KB, 'seatHip', 'hero', 'sw319', o4, 1), p4 = q4.p, z4 = X.headZ(p4, 330);
+  X.shot(KB, c2b, c3, { label: 'and he barely sleeps (2b: kitchen table, a cup of coffee, wiped out)', cam: push(c2b, c3, p4.hx + 0.3 * p4.r, p4.hy + 1.5 * p4.r, z4 * 0.97, 1.05),
+    people: [X.who('me', p4, [[c2b - 1, 'sw319', q4.o]])] });
   // ---------- 3a "He passes his exams," (yard_w): on the lawn, fists up, a hop ----------
   const YW = 'yard_w', o5 = PS('cheer', { at: 0.2, ex: 'happy', sw: 0.2 }), p5 = standOn(X, YW, 'lawn', 'hero', 'sw319', o5, 1), z5 = X.headZ(p5, 330);
   X.shot(YW, c3, c3b, { label: '3a he passes his exams (the yard lawn: fists up, a happy hop)', cam: push(c3, c3b, p5.hx + 0.2 * p5.r, p5.hy + 1.3 * p5.r, z5 * 0.97, 1.05),
@@ -95,7 +95,7 @@ export default function spec() {
   X.shot(SC, c8, c8b, { label: 'it stops after a few months (street: he walks along the sidewalk, easy)', cam: push(c8, c8b, 810, p14.hy + 1.5 * p14.r, z15 * 0.97, 1.04), people: [X.who('me', p14, [[T8, 'sw319', R8]])] });
   // ---------- 8b "and the hair grows back." (yard_b): standing easy in the yard, a small smile ----------
   const YB = 'yard_b', o15 = PS('stand', { ex: 'happy', sw: 0.4 }), p15 = standOn(X, YB, 'cook', 'hero', 'sw319', o15, 1), z16 = X.headZ(p15, 330);
-  X.shot(YB, c8b, c9, { label: 'and the hair grows back (yard: standing easy, a small smile, a full head of hair)', cam: push(c8b, c9, p15.hx + 0.2 * p15.r, p15.hy + 1.3 * p15.r, z16 * 0.97, 1.05),
+  X.shot(YB, c8b, c9, { label: 'and the hair grows back (yard: standing easy, a small smile, a full head of hair)', cam: push(c8b, c9, p15.hx + 0.2 * p15.r, p15.hy + 0.9 * p15.r, z16 * 0.97, 1.05),
     people: [X.who('me', p15, [[c8b - 0.3, 'sw319', o15]])] });
   // ---------- 9a "Then the doctor says, 'Try not to stress.'" (clinic_d): the doctor alone, talking, calm ----------
   const o16 = PS('talk', { beats: [0.4, 1.2, 1.9], at: 0.1, ex: 'focus', sw: 0.2 }), p16 = X.place(CD, [1180, pt(CD, 'docHead')[1], ppm(CD, 'docHead')], 'doc', 'sw319', o16, 0.25, -1), z17 = X.headZ(p16, 400);
