@@ -18,9 +18,9 @@ function sneaker(g, ox = 0, oy = 0) {
   g.strokeStyle = '#fff'; g.lineWidth = 0.4; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(-1.4 + i * 1.5, -0.8 + i * 0.5); g.lineTo(-0.2 + i * 1.5, -0.3 + i * 0.5); g.stroke(); }
   g.restore();
 }
-addProp('shoes322', 10, 'w', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) { sneaker(g, 0, -1.6); sneaker(g, 0.8, 2.6); } });
+addProp('shoes322', 13, 'w', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) { sneaker(g, 0, -1.6); sneaker(g, 0.8, 2.6); } });
 // ---------- the pin: a long silver pin with a big red head ----------
-addProp('pin322', 3.4, 'h', { rot: -PI / 2, use: [0, 0.6], band: 1, draw(g) {
+addProp('pin322', 6, 'h', { rot: -PI / 2, use: [0, 0.6], band: 1, draw(g) {
   g.lineCap = 'round'; g.lineWidth = 0.7; g.strokeStyle = INK; g.beginPath(); g.moveTo(0, -2); g.lineTo(0, 3.4); g.stroke();
   g.lineWidth = 0.38; g.strokeStyle = '#DCE2EA'; g.beginPath(); g.moveTo(0, -1.9); g.lineTo(0, 3.3); g.stroke();
   g.beginPath(); g.arc(0, -2.5, 1.0, 0, 7); g.fillStyle = '#E0202E'; g.fill(); g.lineWidth = 0.4; g.strokeStyle = INK; g.stroke(); } });
@@ -54,7 +54,7 @@ export function redRing(g, r, t) {
 }
 // ---------- ring art 3: a bare leg, a red flush that creeps up from the ankle ----------
 export function legRing(g, r, t) {
-  g.fillStyle = '#FFF4D6'; g.fillRect(-r, -r, 2 * r, 2 * r); const k = r / 100, up = ss((t - 0.1) / 1.0);
+  g.fillStyle = '#FFF4D6'; g.fillRect(-r, -r, 2 * r, 2 * r); const k = r / 100, up = 0.8 * ss((t - 0.3) / 1.8);
   g.save(); g.lineJoin = 'round'; g.lineCap = 'round';
   g.beginPath(); g.moveTo(-34 * k, -125 * k); g.quadraticCurveTo(-46 * k, -30 * k, -30 * k, 55 * k); g.lineTo(-36 * k, 100 * k); g.lineTo(30 * k, 100 * k); g.lineTo(28 * k, 55 * k); g.quadraticCurveTo(46 * k, -30 * k, 38 * k, -125 * k); g.closePath();
   g.fillStyle = SKIN1; g.fill(); g.save(); g.clip();

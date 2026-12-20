@@ -2,7 +2,7 @@
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. TEEN hero (guyB, blond quiff, orange sneakers); doctor = docB (a woman, clearly different); little brother = kidA in the hero's skin + blond hair.
 // Models: v3l307.js, v3l321.js, v3l320.js, v3l303.js (walk follow), v3l262.js (IV bag). Heel / red heel / leg = zoom RINGS (art in boards322.js), never a pose.
 // Shots (who: pose): 1a class_a hero winceHand seated (frame 0) | 1b er2_a hero sitChair (flash-forward) | 2a bed_teen_a hero holdUp new shoes | 2b street_b hero carryBags (mall bags) | 3a bath_m hero tieShoe + blister ring |
-//   3b kitchen_b hero holdUp pin (seated) | 4 street_c hero walk (follow) | 5a bath_w hero stand + red heel ring | 5b hall_b hero handsOnHead | 6a bed_teen_b hero lieBed | 6b living_a hero sitCouch + leg ring |
+//   3b kitchen_b hero holdUp pin (seated) | 4 street_c hero walk (follow) | 5a bath_w hero stand + red heel ring | 5b hall_b hero shocked | 6a bed_teen_b hero lieBed | 6b living_a hero sitCouch + leg ring |
 //   7a clinic_c hero sitChair + doc talk | 7b board skin | 8a er_adult_b hero lieBed + IV | 8b hosp_h hero stand + IV pole | 9a yard_b hero walk | 9b living_b brother holdUp shoes + hero armsCrossed BIG (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
@@ -58,8 +58,8 @@ export default function spec() {
   const BW = 'bath_w', o8 = PS('stand', { ex: 'worried', sw: 0.3 }), p8 = standOn(X, BW, 'mid', 'hero', 'sw322', o8, -1), z8 = X.headZ(p8, 290), cam8 = cc(p8.hx + 0.3 * p8.r, p8.hy + 1.8 * p8.r, z8 * 0.9);
   X.shot(BW, c5, c5b, { label: '5a his heel turns red (bathroom: he looks down; a ring shows the heel red, hot and puffy)', cam: push(c5, c5b, cam8[0], cam8[1], cam8[2], 1.03), people: [X.who('me', p8, [[c5 - 1, 'sw322', o8]])], fore: [ring(B.redRing, c5, p8, cam8, 2.2)] });
   // ---------- 5b "hot, and puffy." (hall_b): hands on his head, it is awful ----------
-  const HB = 'hall_b', o9 = PS('handsOnHead', { at: 0.1, ex: 'worried', sw: 0.3 }), p9 = X.place(HB, 'head', 'hero', 'sw322', o9, 0.25, 1), z9 = X.headZ(p9, 300);
-  X.shot(HB, c5b, c6, { label: '5b hot and puffy (hall: hands on his head)', cam: push(c5b, c6, p9.hx + 0.2 * p9.r, p9.hy + 1.5 * p9.r, z9, 1.04), people: [X.who('me', p9, [[c5b - 1, 'sw322', o9]])] });
+  const HB = 'hall_b', o9 = PS('shocked', { at: 0.1, ex: 'worried', sw: 0.3 }), p9 = X.place(HB, 'head', 'hero', 'sw322', o9, 0.25, 1), z9 = X.headZ(p9, 300);
+  X.shot(HB, c5b, c6, { label: '5b hot and puffy (hall: shocked, hands spread)', cam: push(c5b, c6, p9.hx + 0.2 * p9.r, p9.hy + 1.5 * p9.r, z9, 1.04), people: [X.who('me', p9, [[c5b - 1, 'sw322', o9]])] });
   // ---------- 6a "He gets a fever," (bed_teen_b): in bed, sweaty and flushed ----------
   const BB = 'bed_teen_b', o10 = PS('lieBed', { ex: 'pain' }), p10 = X.place(BB, 'lieHead', 'hero', 'sw322', o10, 0.25, 1), z10 = X.headZ(p10, 300);
   X.shot(BB, c6, c6b, { label: '6a he gets a fever (bedroom: in bed, flushed and sweaty)', cam: push(c6, c6b, p10.hx + 0.5 * p10.r, p10.hy + 1.2 * p10.r, z10, 1.04),
