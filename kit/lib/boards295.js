@@ -25,9 +25,9 @@ export function knifeArt(g, x, y, h, rot = 0, sheen = 0) { g.save(); g.translate
   if (sheen > 0) { g.globalAlpha = sheen; g.fillStyle = '#FFFFFF'; g.fillRect(0.1, -5.6, 0.5, 5.2); }
   g.restore(); }
 // held props (real size)
-addProp('knife295', 8, 'h', { rot: 0, use: [0, 3.2], draw(g) { g.lineJoin = 'round'; g.lineWidth = 0.4; g.strokeStyle = INK;
-  g.beginPath(); g.roundRect(-0.95, 0.2, 1.9, 6.0, 0.8); g.fillStyle = WOOD; g.fill(); g.stroke();
-  g.beginPath(); g.moveTo(-0.95, 0.2); g.lineTo(-0.95, -5.2); g.quadraticCurveTo(-0.9, -6.2, 1.0, -6.8); g.lineTo(1.0, 0.2); g.closePath(); g.fillStyle = STEEL; g.fill(); g.stroke(); } });
+addProp('knife295', 8, 'h', { rot: -PI / 2, use: [-3.2, 0], band: 2, draw(g) { g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineWidth = 0.4; g.strokeStyle = INK;
+  g.beginPath(); g.roundRect(-6.2, -0.95, 6.4, 1.9, 0.8); g.fillStyle = WOOD; g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(0.2, -0.95); g.lineTo(5.2, -0.95); g.quadraticCurveTo(6.2, -0.9, 6.8, 1.0); g.lineTo(0.2, 0.95); g.closePath(); g.fillStyle = STEEL; g.fill(); g.stroke(); } });
 addProp('needle295', 3.2, 'h', { rot: 0, use: [0, 1.2], draw(g) { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.9; g.beginPath(); g.arc(0, 0, 2.2, -2.3, 1.1); g.stroke(); g.strokeStyle = STEEL2; g.lineWidth = 0.5; g.stroke();
   g.strokeStyle = '#2A6AD8'; g.lineWidth = 0.35; g.beginPath(); g.moveTo(1.0, 1.9); g.quadraticCurveTo(2.6, 3.4, 1.4, 5.0); g.stroke(); } });
 
@@ -56,7 +56,7 @@ export function tableScene(g, x, y, r, u, k = 1) { if (k <= 0) return; g.save();
   g.beginPath(); g.moveTo(sx - q, sy); g.lineTo(sx + q, sy); g.moveTo(sx, sy - q); g.lineTo(sx, sy + q); g.stroke();
   g.restore(); }
 // the dog standing on the table (plate px), facing f (-1 = left), tongue out, height ~1.9 r
-export function dogOnTable(g, x, y, r, f, u, k = 1) { if (k <= 0) return; g.save(); g.globalAlpha = k; const s = 0.0092 * r;
+export function dogOnTable(g, x, y, r, f, u, k = 1) { if (k <= 0) return; g.save(); g.globalAlpha = k; const s = 0.0088 * r;
   g.fillStyle = 'rgba(0,0,0,0.2)'; ell(g, x, y + 0.03 * r, 0.82 * r, 0.1 * r); g.fill();
   dog207(g, x, y, s, u * 0.3, f, 0);
   g.save(); g.translate(x, y); g.scale(s * f, s); const lick = 0.5 + 0.5 * sin(u * 9); g.fillStyle = INK; ell(g, 112 + 3 * lick, -80, 13, 7, 0.5); g.fill(); g.fillStyle = '#F07A92'; ell(g, 112 + 3 * lick, -80, 10, 4.6, 0.5); g.fill(); g.restore();

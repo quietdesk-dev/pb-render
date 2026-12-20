@@ -72,7 +72,7 @@ export default function spec() {
   X.shot(CC, c12, c13, { label: '7a the doctor says the ice froze his skin (clinic: he sits on the exam table, the doctor talks)', cam: push(c12, c13, cx9, cy9, z9 * 0.98, 1.05),
     people: [X.who('doc', pD, [[c12 - 1, 'sw296', q9d.o]]), X.who('me', p9, [[c12 - 1, 'sw296', q9.o]])] });
   // ---------- V7b [board] "like frostbite." ----------
-  X.board(B.ankleBoard, c13, c14, { label: '7b board: the ankle goes grey-blue, a poke gets no feeling (frostbite)', bg: '#4A5E8A', diagram: false, o: { skin: SK, mode: 'numb' }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 975, 1.05]], false) });
+  X.board(B.ankleBoard, c13, c14, { label: '7b board: the ankle goes grey-blue, a poke gets no feeling (frostbite)', bg: '#4A5E8A', diagram: false, o: { skin: SK, mode: 'numb', sleeve: CAST.hero.top }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 975, 1.05]], false) });
   // ---------- V8a "He has to wrap it" (street_c): on crutches, waist-up ----------
   const SC = 'street_c', o10 = PS('crutches', { walk: 1, rate: 0.5, ex: 'pain' }), p10 = standOn(X, SC, 'walk', 'hero', 'sw296', o10, 1), z10 = X.headZ(p10, 360);
   X.shot(SC, c14, c15, { label: '8a he has to wrap it (street, waist-up: on crutches, wincing)', cam: push(c14, c15, p10.hx + 0.2 * p10.r, p10.hy + 1.6 * p10.r, z10 * 0.97, 1.05), people: [X.who('me', p10, [[c14 - 1, 'sw296', o10]])] });
@@ -82,8 +82,8 @@ export default function spec() {
   X.shot(BA, c15, c16, { label: '8b keep off it for weeks (bed edge: sad, a wrapped ankle)', cam: push(c15, c16, p11.hx + 0.1 * p11.r, p11.hy + 2.2 * p11.r, z11 * 0.9, 1.05), people: [X.who('me', p11, [[c15 - 1, 'sw296', q11.o]])], fore: [wrap] });
   // ---------- V9 THE PUNCHLINE "his mom cooked dinner with the same bag of peas." (kitchen_b): he holds his head, BIG; mom holds up the bag; a bowl of hot peas; zoom ring: bag = bowl ----------
   const KB = 'kitchen_b', o12 = PS('shrug', { seated: 1, furn: false, at: 0.1, hold: 3, ex: 'shocked', mouth: 0.4 }), q12 = seated(KB, 'seatHip', 'hero', 'sw296', o12, 1), p12 = q12.p;
-  const sh = pt(KB, 'seatHead'), o12m = PS('holdUp', { prop: 'peas296', ex: 'happy', at: 0.1 }), pM = X.place(KB, [sh[0] + 2.9 * p12.r, sh[1] - 0.5 * p12.r, ppm(KB, 'seatHead')], 'mom', 'sw296', o12m, 0.25, -1), pl = pt(KB, 'plate');
-  const z12 = min(X.headZ(p12, 420), 1080 / (abs(p12.hx - pM.hx) + 2.8 * p12.r)), cx12 = (p12.hx + pM.hx) / 2, cy12 = max(960 / z12, p12.hy + 0.8 * p12.r), tR = w(9, 'same') - 0.1;
+  const sh = pt(KB, 'seatHead'), o12m = PS('holdUp', { prop: 'peas296', ex: 'happy', at: 0.1 }), pM = X.place(KB, [sh[0] + 2.7 * p12.r, sh[1] - 0.5 * p12.r, ppm(KB, 'seatHead')], 'mom', 'sw296', o12m, 0.25, -1), pl = pt(KB, 'plate');
+  const z12 = min(X.headZ(p12, 420), 1080 / (abs(p12.hx - pM.hx) + 3.6 * p12.r)), cx12 = (p12.hx + pM.hx) / 2, cy12 = max(960 / z12, p12.hy + 0.8 * p12.r), tR = w(9, 'same') - 0.1;
   X.shot(KB, c16, END, { label: '9 PUNCHLINE: he holds his head, big; mom holds up the same bag; a bowl of hot peas on the table; ring: the bag = the bowl', cam: push(c16, END, cx12, cy12, z12 * 0.98, 1.05),
     people: [X.who('mom', pM, [[c16 - 1, 'sw296', o12m]], { clipBelow: pl[1] }), X.who('me', p12, [[c16 - 1, 'sw296', q12.o]])],
     fore: [layer(KB, 'mid'), (g, a, b, t) => B.bowlPeas(g, p12.hx + 0.1 * p12.r, pl[1] - 0.15 * p12.r, 3.2 * p12.r, t, ss((t - w(9, 'cooked')) / 0.3)),
