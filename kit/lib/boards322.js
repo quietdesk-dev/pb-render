@@ -18,9 +18,9 @@ function sneaker(g, ox = 0, oy = 0) {
   g.strokeStyle = '#fff'; g.lineWidth = 0.4; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(-1.4 + i * 1.5, -0.8 + i * 0.5); g.lineTo(-0.2 + i * 1.5, -0.3 + i * 0.5); g.stroke(); }
   g.restore();
 }
-addProp('shoes322', 11, 'w', { rot: 0, use: [0, 2], band: 2, draw(g) { sneaker(g, 0, -1.6); sneaker(g, 0.8, 2.6); } });
+addProp('shoes322', 10, 'w', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) { sneaker(g, 0, -1.6); sneaker(g, 0.8, 2.6); } });
 // ---------- the pin: a long silver pin with a big red head ----------
-addProp('pin322', 3.4, 'h', { rot: 0, use: [0, 1.6], band: 1, draw(g) {
+addProp('pin322', 3.4, 'h', { rot: -PI / 2, use: [0, 0.6], band: 1, draw(g) {
   g.lineCap = 'round'; g.lineWidth = 0.7; g.strokeStyle = INK; g.beginPath(); g.moveTo(0, -2); g.lineTo(0, 3.4); g.stroke();
   g.lineWidth = 0.38; g.strokeStyle = '#DCE2EA'; g.beginPath(); g.moveTo(0, -1.9); g.lineTo(0, 3.3); g.stroke();
   g.beginPath(); g.arc(0, -2.5, 1.0, 0, 7); g.fillStyle = '#E0202E'; g.fill(); g.lineWidth = 0.4; g.strokeStyle = INK; g.stroke(); } });
