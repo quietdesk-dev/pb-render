@@ -51,7 +51,7 @@ export default function spec() {
   X.board(B.spineBoard, c6, c7, { label: '7 board: the muscles along the spine clamp like a fist', bg: '#C0392B', o: { clamp: w(4, 'clamp') - c6 }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 990, 1.05]], false) });
   X.shake(w(4, 'clamp') + 0.05, 14, 0.25);
   // ---- V8 "He's stuck bent over like a question mark." (living_b): he shuffles past the couch, bent (stuckBent walk) ----
-  const LB = 'living_b', o8 = PS('stuckBent', { walk: 1, rate: 0.3, ex: 'pain' }), p8 = standOn(X, LB, 'stand', 'hero', 'pose', o8, 1), c8c = bentShot(p8, 'stuckBent', { H: [800, 2124], slideX: -50, camX: 850, hy: 880, head: 280 });
+  const LB = 'living_b', o8 = PS('stuckBent', { walk: 1, rate: 0.15, ex: 'pain' }), p8 = standOn(X, LB, 'stand', 'hero', 'pose', o8, 1), c8c = bentShot(p8, 'stuckBent', { H: [800, 2124], slideX: 456, camX: 850, hy: 880, head: 280 });
   X.shot(LB, c7, c8, { label: "8 he's stuck bent like a question mark, shuffling", cam: still(c7, c8, c8c, 0.98, 1.04), people: [X.who('me', p8, [[c7 - 0.2, 'pose', o8]])], fore: [layer(LB, 'couch')] });
   // ---- V9 "His mom has to fold him into the car like a lawn chair" (car_ps): he sits folded in, knees up ----
   const CP = 'car_ps', o9 = PS('sitChair', { seated: 1, furn: false, ex: 'pain' }), q9 = sit(CP, carRider(X, CP, 'hero', -1, 'pose', o9)), p9 = q9.p, z9 = X.headZ(p9, 320);
