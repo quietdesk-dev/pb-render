@@ -86,7 +86,7 @@ export const POSES = {
   sitCouch: (t, o) => { const P = A.seated(t, { furn: false }); P.lean -= 0.14; P.head += 0.08; const J = joints(P);
     putAt(P, 'F', [lerp(J.H[0], J.KF[0], 0.7), lerp(J.H[1], J.KF[1], 0.7) - 6], 1.3); putAt(P, 'B', [J.H[0] - 17, J.H[1] + 4], 0.4); P.hF = 'palm'; P.hB = 'palm'; return fin(P, 'sitCouch', o); },
   lieBed: (t, o) => fin(A.bedHead(t, o), 'lieBed', o, { F: 'hide', B: 'hide' }),   // with clipBelow at the chin on a bed plate: bed.js draws the body + arms on the blanket
-  drive: (t, o) => fin(A.drive(t, o), 'drive', o, { straight: 'FB', backOK: 'B', hideOK: 'B' }),   // the far arm reaches the far rim behind the body / seat (hidden in every driver shot)
+  drive: (t, o) => fin(A.drive(t, o), 'drive', o, { straight: 'FB', backOK: 'B', B: 'front' }),   // W5a 12-20: BOTH hands show on the rim (the far arm is drawn in front of the torso; it was hidden behind the body in every driver shot)
   // --- hands + props ---
   holdCup: (t, o) => { const P = A.hold(t, { prop: o.prop || 'cup' }); rest(P, 'B', t, 1); limitArm(P, 'F', { hold: 1 }); if (o.seated) sitify(P, t, o); return fin(P, 'holdCup', o); },
   drink: (t, o) => { const P = A.stand(t), t0 = at0(o, 0.2), up = ss((t - t0) / 0.5) * (1 - ss((t - t0 - 0.5 - (o.sip ?? 1.3)) / 0.5)), tip = ss((t - t0 - 0.45) / 0.35) * (1 - ss((t - t0 - 0.35 - (o.sip ?? 1.3)) / 0.35)), nm = o.prop || 'cup';
@@ -158,7 +158,7 @@ export const POSES = {
     holdTo(P, 'F', 'stetho', restQ('F', t), 0, (Q) => { const S = shoulderOf(Q), tg = o.to || [S[0] + 50, S[1] + 32]; return useAt(Q, 'F', 'stetho', tg, PI / 2, true); }, k);
     armTo(P, 'B', restQ('B', t, 1.7), [12, 52, 0.5], k); P.hB = k > 0.5 ? 'palm' : 'open'; if (o.seated) sitify(P, t, o); return fin(P, 'docExam', o); },
   docTool: (t, o) => { const P = A.talk(t), k = ss((t - at0(o)) / 0.4), nm = o.prop || 'syringe'; P.head += 0.08 * k; P.ex = o.ex || 'focus';
-    holdTo(P, 'F', nm, restQ('F', t), 0.2, (Q) => { const S = shoulderOf(Q); return holdAt(Q, 'F', nm, [S[0] + 30, S[1] + 22 + 1.2 * sin(t * 3)], nm === 'penlight' ? -0.5 : 0); }, k); rest(P, 'B', t, 1);
+    holdTo(P, 'F', nm, restQ('F', t), 0.2, (Q) => { const S = shoulderOf(Q); return holdAt(Q, 'F', nm, [S[0] + 30, S[1] + 22 + 1.2 * sin(t * 3)], 0); }, k); rest(P, 'B', t, 1);
     if (o.seated) sitify(P, t, o); return fin(P, 'docTool', o); },
   // --- transitions (the old rig's mocap) ---
   sitDown: (t, o) => fin(A.sitDown(t, o), 'sitDown', o, { hideOK: 'B', straight: 'B' }),
