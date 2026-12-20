@@ -131,54 +131,64 @@ function bedBody(a, C, H0, d2, kpm) {
 export const K4BED = { quilt: '#8FB3E0', sheet: '#F4F1EA', pillow: '#FBFAF6' };
 function k4Bed(sc, pts) {
   if (!/^(bed_|er2?_)/.test(sc.set)) return;
-  const keys = [['lieHead', 'lieChest'], ['head', 'chest']].filter(([h, c]) => pts[h] && pts[c]);
+  const keys = [['lieHead', 'lieChest'], ['head', 'chest']].filter(([h, c]) => pts[h] && pts[c]), axis = keys[0];
   for (const a of sc.people || []) {
     const C = CAST[a.who] || {}; if (C.look !== 'real' || a.extra || a.noBed) continue;
     let H; try { H = headAt(a, a.from ?? 0); } catch (e) { continue; }
     const pr = keys.find(([h]) => hypot(pts[h][0] - H.h[0], pts[h][1] - H.h[1]) < 2.0 * H.r); if (!pr) continue;   // 2 r: sitting up puts the head ~1.7 r above the lie point
     a.lieSpot = sc.set + ':' + pr[0]; if (!a.k4) continue;
-    const hp = pts[pr[0]], cp = pts[pr[1]], d2 = nz([cp[0] - hp[0], cp[1] - hp[1]]), P = H.P, J = joints(P), s = PSC(a), hip = [P.x + J.H[0] * s * P.f, a.y + J.H[1] * s];
-    const lying = !!P.seatless || /^lie/.test(P.pose || '');
-    if (!lying) a.clipBelow = hip[1] - 0.12 * H.r;
+    const ax = pr[0] === 'head' && axis ? axis : pr, d2 = nz([pts[ax[1]][0] - pts[ax[0]][0], pts[ax[1]][1] - pts[ax[0]][1]]), P = H.P, lying = !!P.seatless || /^lie/.test(P.pose || ''), side = Math.abs(d2[0]) > 0.5;
+    if (!lying) { a.clipBelow = (() => { const J = joints(P), s = PSC(a); return a.y + J.H[1] * s - 0.12 * H.r; })(); a.hideBelow = 'FB';   // sitting up: the hands rest under the quilt
+      if (side) { a.f = d2[0] > 0 ? 1 : -1; a.k4face = 1.0; } }                                                                           // legs along the bed: he faces down the bed, side on
     a.front = true; a._k4bed = lying ? 'lie' : 'sit';
-    const item = k4BedItem(a, C, H, d2, lying, hip, hypot(cp[0] - hp[0], cp[1] - hp[1]) / 0.37);
+    const item = k4BedItem(a, C, d2, lying, side);
     let at = -1; (sc.fore || []).forEach((f, i) => { if (f && (f._layer === 'blanket' || f._layer === 'mid' || f._layer === 'sheet')) at = i; });
     sc.fore = [...(sc.fore || [])]; sc.fore.splice(at + 1, 0, item);
   }
 }
-function k4BedItem(a, C, H0, d2, lying, hip0, kpm) {
-  const r = H0.r, nd = perp(d2), sk = C.skin || '#D9A178', top = C.top || '#5E6A8A', Q = K4BED;
-  const quad = (g, pts, col, ol, lw) => { g.beginPath(); g.moveTo(...pts[0]); for (let i = 1; i < pts.length; i++) { const p0 = pts[i - 1], p1 = pts[i], m = lerp2(p0, p1, 0.5); g.quadraticCurveTo(p0[0], p0[1], m[0], m[1]); } g.closePath(); g.fillStyle = col; g.fill(); if (ol) { g.lineWidth = lw; g.strokeStyle = ol; g.stroke(); } };
+function k4BedItem(a, C, d2, lying, side) {
+  const sk = C.skin || '#D9A178', top = C.top || '#5E6A8A', Q = K4BED, nd = perp(d2), up0 = nd[1] < 0 ? nd : [-nd[0], -nd[1]];
   const ellA = (g, c, ax, rA, rB, col, ol, lw) => { g.save(); g.translate(c[0], c[1]); g.rotate(atan2(ax[1], ax[0])); g.beginPath(); g.ellipse(0, 0, rA, rB, 0, 0, 2 * PI); g.fillStyle = col; g.fill(); if (ol) { g.lineWidth = lw; g.strokeStyle = ol; g.stroke(); } g.restore(); };
+  const smooth = (g, pts, col, ol, lw) => { g.beginPath(); const m = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; let s0 = m(pts[pts.length - 1], pts[0]); g.moveTo(...s0); for (let i = 0; i < pts.length; i++) { const n = m(pts[i], pts[(i + 1) % pts.length]); g.quadraticCurveTo(pts[i][0], pts[i][1], n[0], n[1]); } g.closePath(); g.fillStyle = col; g.fill(); if (ol) { g.lineWidth = lw; g.strokeStyle = ol; g.stroke(); } };
+  const capL = (g, A, B, w, col, ol) => { g.save(); g.lineCap = 'round'; g.beginPath(); g.moveTo(...A); g.lineTo(...B); g.lineWidth = w + 2.2; g.strokeStyle = ol; g.stroke(); g.lineWidth = w; g.strokeStyle = col; g.stroke(); g.restore(); };
+  // a quilt lying along the bed: base = where it starts on the mattress line, prof = [[along, height], ...] (in r), drape = how far it hangs down
+  const quilt = (g, base, dir, up, prof, r, drape) => { const P = (x, h) => [base[0] + dir[0] * x * r + up[0] * h * r, base[1] + dir[1] * x * r + up[1] * h * r];
+    const topE = prof.map(([x, h]) => P(x, h)), last = prof[prof.length - 1][0], first = prof[0][0];
+    smooth(g, [...topE, P(last + 0.15, 0.1), P(last + 0.05, -drape), P(first, -drape)], Q.quilt, shade(Q.quilt, -0.38), 0.05 * r);
+    g.save(); g.globalAlpha = 0.16; smooth(g, prof.filter((_, i) => i > 0 && i < prof.length - 1).map(([x, h]) => P(x, h * 0.72)).concat([P(last - 0.3, 0.15), P(first + 0.4, 0.15)]), '#FFFFFF'); g.restore();   // the body shape under it
+    for (const f of [0.35, 0.65]) { const x = first + (last - first) * f; g.beginPath(); g.moveTo(...P(x, 0.05)); g.lineTo(...P(x + 0.25, -drape * 0.8)); g.lineWidth = 0.035 * r; g.strokeStyle = shade(Q.quilt, -0.2); g.stroke(); }   // folds where it drapes
+    smooth(g, [P(first, prof[0][1] + 0.04), P(first + 0.38, prof[0][1] * 0.98), P(first + 0.38, -drape), P(first, -drape)], Q.sheet, shade(Q.sheet, -0.3), 0.04 * r); };   // the folded-over sheet at the top
+  const hand = (g, c, dir, r) => { ellA(g, c, dir, 0.24 * r, 0.17 * r, sk, shade(sk, -0.4), 0.035 * r); for (const f of [-0.08, 0, 0.08]) { const p0 = [c[0] + dir[0] * 0.12 * r + dir[1] * f * r, c[1] + dir[1] * 0.12 * r - dir[0] * f * r]; g.beginPath(); g.moveTo(...p0); g.lineTo(p0[0] + dir[0] * 0.1 * r, p0[1] + dir[1] * 0.1 * r); g.lineWidth = 0.022 * r; g.strokeStyle = shade(sk, -0.35); g.stroke(); } };
   const it = (g, tl) => {
-    const H = headAt(a, tl), hd = H.h, lw = 0.045 * r;
-    if (lying) {
-      // the pillow under the head (its long side across the bed), a soft dent
-      const pc = add(hd, d2, -0.12 * r); ellA(g, pc, nd, 1.55 * r, 0.78 * r, Q.pillow, shade(Q.pillow, -0.3), lw); ellA(g, add(hd, d2, 0.15 * r), nd, 0.95 * r, 0.42 * r, 'rgba(60,70,90,0.13)');
-      // shoulders + the top of the shirt (upright under the head), then the quilt over the body from the chest
-      const N = add(hd, [0, 1], 0.95 * r), sh = add(N, d2, 0.25 * r), Lq = min(6 * r, max(3 * r, 1.25 * kpm));   // the body length along the bed, foreshortened like the plate
-      quad(g, [add(sh, nd, -1.25 * r), add(add(sh, nd, -1.15 * r), d2, -0.35 * r), add(sh, d2, -0.42 * r), add(add(sh, nd, 1.15 * r), d2, -0.35 * r), add(sh, nd, 1.25 * r), add(add(sh, nd, 1.3 * r), d2, 1.0 * r), add(add(sh, nd, -1.3 * r), d2, 1.0 * r)], top, shade(top, -0.35), lw);
-      g.save(); g.lineCap = 'round'; g.strokeStyle = shade(sk, -0.06); g.lineWidth = 0.55 * r; g.beginPath(); g.moveTo(...add(hd, [0, 1], 0.6 * r)); g.lineTo(...add(sh, d2, -0.2 * r)); g.stroke(); g.restore();
-      const hem = add(sh, d2, 0.55 * r), far = add(hem, d2, Lq), knee = add(hem, d2, 0.62 * Lq);
-      const body = [add(hem, nd, -1.75 * r), add(hem, nd, 1.75 * r), add(add(hem, d2, 0.45 * Lq), nd, 1.85 * r), add(add(far, d2, 0.1 * r), nd, 1.6 * r), add(far, d2, 0.4 * r), add(add(far, d2, 0.1 * r), nd, -1.6 * r), add(add(hem, d2, 0.45 * Lq), nd, -1.85 * r)];
-      quad(g, body, Q.quilt, shade(Q.quilt, -0.35), lw);
-      ellA(g, add(hem, d2, 0.3 * Lq), d2, 0.33 * Lq, 0.95 * r, 'rgba(255,255,255,0.16)'); ellA(g, knee, d2, 0.12 * Lq, 0.7 * r, 'rgba(255,255,255,0.14)');   // the body + knees under it
-      for (const k of [-1, 1]) { g.beginPath(); g.moveTo(...add(add(hem, d2, 0.25 * Lq), nd, k * 1.2 * r)); g.lineTo(...add(add(hem, d2, 0.8 * Lq), nd, k * 1.05 * r)); g.lineWidth = 0.05 * r; g.strokeStyle = shade(Q.quilt, -0.18); g.stroke(); }   // folds down the sides of the legs
-      quad(g, [add(hem, nd, -1.8 * r), add(hem, nd, 1.8 * r), add(add(hem, nd, 1.78 * r), d2, 0.42 * r), add(add(hem, nd, -1.78 * r), d2, 0.42 * r)], Q.sheet, shade(Q.sheet, -0.3), lw);   // the folded-over sheet at the chest
-      // the arms lying ON the quilt: upper arms down the sides, forearms across the belly, hands resting (same skin as the face)
-      const bre = 0.012 * r * Math.sin(tl * 2 * PI / 3.8);
-      for (const k of [-1, 1]) { const S = add(add(sh, nd, k * 1.12 * r), d2, 0.05 * r), E = add(add(hem, nd, k * 1.32 * r), d2, 1.35 * r + bre), W = add(add(hem, nd, k * 0.38 * r), d2, 1.75 * r), Hc = add(W, nd, -k * 0.18 * r);
-        g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; g.strokeStyle = shade(top, -0.35); g.lineWidth = 0.5 * r; g.beginPath(); g.moveTo(...S); g.lineTo(...E); g.lineTo(...W); g.stroke(); g.strokeStyle = top; g.lineWidth = 0.4 * r; g.stroke();
-        g.strokeStyle = shade(sk, -0.4); g.lineWidth = 0.34 * r; g.beginPath(); g.moveTo(...lerp2(E, W, 0.88)); g.lineTo(...Hc); g.stroke(); g.strokeStyle = sk; g.lineWidth = 0.26 * r; g.stroke(); g.restore();
-        ellA(g, Hc, nd, 0.27 * r, 0.21 * r, sk, shade(sk, -0.4), lw); for (const f of [-0.1, 0, 0.1]) { const p0 = add(add(Hc, nd, -k * 0.2 * r), d2, f * r); g.beginPath(); g.moveTo(...p0); g.lineTo(...add(p0, nd, -k * 0.14 * r)); g.lineWidth = 0.025 * r; g.strokeStyle = shade(sk, -0.35); g.stroke(); } }
-    } else {
-      // sitting up: the pillow behind the back, the quilt over the legs from the waist down the bed axis
-      const J = joints(H.P), s = PSC(a), hip = [H.P.x + J.H[0] * s * H.P.f, a.y + J.H[1] * s], back = add(hip, [0, -1], 1.55 * r);
-      ellA(g, add(back, d2, -0.35 * r), nd, 1.7 * r, 0.85 * r, Q.pillow, shade(Q.pillow, -0.3), lw);
-      const hem = add(hip, [0, 1], -0.2 * r), Lq = min(5 * r, max(2.6 * r, 1.0 * kpm)), far = add(hem, d2, Lq), knee = add(hem, d2, 0.55 * Lq);
-      quad(g, [add(hem, nd, -1.7 * r), add(hem, nd, 1.7 * r), add(add(knee, d2, -0.2 * r), nd, 1.85 * r), add(add(far, d2, 0.1 * r), nd, 1.6 * r), add(far, d2, 0.4 * r), add(add(far, d2, 0.1 * r), nd, -1.6 * r), add(add(knee, d2, -0.2 * r), nd, -1.85 * r)], Q.quilt, shade(Q.quilt, -0.35), lw);
-      ellA(g, knee, d2, 0.16 * Lq, 1.0 * r, 'rgba(255,255,255,0.15)');
-      quad(g, [add(hem, nd, -1.75 * r), add(hem, nd, 1.75 * r), add(add(hem, nd, 1.72 * r), d2, 0.38 * r), add(add(hem, nd, -1.72 * r), d2, 0.38 * r)], Q.sheet, shade(Q.sheet, -0.3), lw);
+    const H = headAt(a, tl), hd = H.h, r = H.r, s = PSC(a), lw = 0.045 * r;
+    if (lying && side) {   // seen from the side of the bed: head on the pillow, the body along the bed under the quilt, the near hand + forearm resting on the belly
+      const dir = d2, up = up0, P = (x, h) => [hd[0] + dir[0] * x * r + up[0] * h * r, hd[1] + dir[1] * x * r + up[1] * h * r];
+      ellA(g, P(-0.15, -0.62), dir, 1.15 * r, 0.42 * r, Q.pillow, shade(Q.pillow, -0.3), lw); ellA(g, P(0.05, -0.32), dir, 0.7 * r, 0.16 * r, 'rgba(60,70,90,0.12)');
+      capL(g, P(0.55, -0.25), P(0.95, -0.3), 0.5 * r, shade(sk, -0.05), shade(sk, -0.4));                                      // the neck
+      smooth(g, [P(0.75, 0.15), P(1.25, 0.25), P(1.6, 0.2), P(1.6, -0.95), P(0.8, -0.95), P(0.68, -0.4)], top, shade(top, -0.38), lw);   // shoulders + the top of the shirt
+      const L = (150 * s) / r;   // chest -> toes, in r
+      quilt(g, P(1.35, -0.9), dir, up, [[0, 1.0], [0.3 * L, 0.95], [0.48 * L, 0.88], [0.62 * L, 0.62], [0.74 * L, 0.72], [0.9 * L, 0.5], [1.0 * L, 0.78], [1.04 * L, 0.6]].map(([x, h]) => [x, h]), r, 0.32);
+      const S = P(0.95, -0.35), E = P(1.95, -0.55), Hc = P(2.55, 0.18), W = [Hc[0] - dir[0] * 0.22 * r + up[0] * 0.05 * r, Hc[1] - dir[1] * 0.22 * r + up[1] * 0.05 * r];
+      hand(g, P(2.85, 0.22), dir, r);   // the far hand peeks past the near one
+      capL(g, S, E, 0.42 * r, top, shade(top, -0.38)); capL(g, E, W, 0.34 * r, top, shade(top, -0.38)); hand(g, Hc, dir, r);
+    } else if (lying) {   // seen from the foot end: shoulders across, the quilt toward the camera, both forearms folded on the belly
+      const N = add(hd, [0, 1], 0.95 * r), sh = add(N, d2, 0.25 * r), L = Math.min(4 * r, 150 * s * 0.45), P = (x, h) => [sh[0] + d2[0] * x + nd[0] * h, sh[1] + d2[1] * x + nd[1] * h];
+      ellA(g, add(hd, d2, -0.12 * r), nd, 1.5 * r, 0.75 * r, Q.pillow, shade(Q.pillow, -0.3), lw);
+      smooth(g, [P(-0.4 * r, -1.2 * r), P(-0.4 * r, 1.2 * r), P(0.9 * r, 1.3 * r), P(0.9 * r, -1.3 * r)], top, shade(top, -0.38), lw);
+      smooth(g, [P(0.5 * r, -1.75 * r), P(0.5 * r, 1.75 * r), P(0.5 * r + 0.5 * L, 1.85 * r), P(0.5 * r + L, 1.6 * r), P(0.5 * r + 1.08 * L, 0), P(0.5 * r + L, -1.6 * r), P(0.5 * r + 0.5 * L, -1.85 * r)], Q.quilt, shade(Q.quilt, -0.38), lw);
+      smooth(g, [P(0.5 * r, -1.78 * r), P(0.5 * r, 1.78 * r), P(0.9 * r, 1.76 * r), P(0.9 * r, -1.76 * r)], Q.sheet, shade(Q.sheet, -0.3), lw);
+      for (const k of [-1, 1]) { const S = P(0.1 * r, k * 1.1 * r), E = P(1.3 * r, k * 1.3 * r), Hc = P(1.75 * r, k * 0.35 * r); capL(g, S, E, 0.4 * r, top, shade(top, -0.38)); capL(g, E, Hc, 0.33 * r, top, shade(top, -0.38)); hand(g, Hc, nd.map((v) => -k * v), r); }
+    } else if (side) {   // sitting up, side on: a pillow behind the back, the quilt over the legs down the bed
+      const J = joints(H.P), hip = [H.P.x + J.H[0] * s * H.P.f, a.y + J.H[1] * s], dir = d2, up = [0, -1], P = (x, h) => [hip[0] + dir[0] * x * r + up[0] * h * r, hip[1] + dir[1] * x * r + up[1] * h * r];
+      ellA(g, P(-0.85, 1.25), dir, 0.48 * r, 1.25 * r, Q.pillow, shade(Q.pillow, -0.3), lw);
+      const L = (100 * s * 0.88) / r;
+      quilt(g, P(-0.45, -0.35), dir, up, [[0, 0.5], [0.3 * L, 0.72], [0.6 * L, 0.95], [0.85 * L, 0.62], [1.0 * L, 0.78], [1.06 * L, 0.3]], r, 0.32);
+    } else {   // sitting up, seen from the foot end: the pillow behind the shoulders, the quilt over the lap toward the camera
+      const J = joints(H.P), hip = [H.P.x + J.H[0] * s * H.P.f, a.y + J.H[1] * s], L = Math.min(2.6 * r, 100 * s * 0.4), P = (x, h) => [hip[0] + d2[0] * x + nd[0] * h, hip[1] + d2[1] * x + nd[1] * h - 0.15 * r];
+      ellA(g, [hip[0], hip[1] - 1.75 * r], [1, 0], 1.3 * r, 0.7 * r, Q.pillow, shade(Q.pillow, -0.3), lw);
+      smooth(g, [P(0, -1.6 * r), P(0, 1.6 * r), P(0.55 * L, 1.9 * r), P(L, 1.75 * r), P(1.08 * L, 0), P(L, -1.75 * r), P(0.55 * L, -1.9 * r)], Q.quilt, shade(Q.quilt, -0.38), lw);
+      for (const k of [-0.6, 0.6]) ellA(g, P(0.55 * L, k * r), d2, 0.22 * L, 0.55 * r, 'rgba(255,255,255,0.17)');   // the knees under it
+      smooth(g, [P(0, -1.62 * r), P(0, 1.62 * r), P(0.3 * r, 1.66 * r), P(0.3 * r, -1.66 * r)], Q.sheet, shade(Q.sheet, -0.3), lw);
     }
   };
   it._layer = 'k4bed'; return it;

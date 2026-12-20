@@ -53,7 +53,7 @@ function arm3(F, J, P, C, sd, t) {   // shoulder (side of the chest) -> elbow (a
   const swing = String((P.k2 || {}).side || '').includes(sd), kHead = swing ? 0 : ss((44 - dist(Cc, Hd)) / 14), [hfx] = hf(Cc);   // a swinging arm (walk / run / wave / fall) stays at its own side
   const c = cos(P.lean), s = sin(P.lean), dx = Cc[0] - J.H[0], dy = Cc[1] - J.H[1], hx = dx * c + dy * s, hy = -dx * s + dy * c;
   const kFwd = swing ? 0 : ss((hx - 4) / 6) * ss((8 - hy) / 6) * ss((hy + 86) / 6), kIn = kFwd;   // a hand forward of the hanging line, at body height, comes in front of the body
-  const zBody = lerp(zg * (D.SW - 2.5), zg * (D.SW - 5) * 0.42, kIn), zW = lerp(zBody, clamp(hfx, -30, 30), kHead), xs = lerp(0, Hd[0] + 6 - Cc[0], kHead * 0.85);
+  const zBody = lerp(zg * (D.SW - 2.5), zg * (D.SW - 5) * 0.42, kIn), comp = P.hold && P.hold[sd] && /^(drink|eat)$/.test(P.pose || '') ? 0.3 : 1, zW = lerp(zBody, clamp(hfx * comp, -30, 30), kHead)   /* a cup / food at the mouth comes in front of the mouth (the rig's hand sits beside it) */, xs = lerp(0, Hd[0] + 6 - Cc[0], kHead * 0.85);
   const W3 = [W[0] + xs, W[1], zW], C3 = [Cc[0] + xs, Cc[1], zW], S3 = [Ss[0], Ss[1], zS];
   const a = LEN.ua, b = LEN.fa, u = [W3[0] - S3[0], W3[1] - S3[1], W3[2] - S3[2]], d0 = hypot(...u) || 1e-3, d = min(d0, (a + b) * 0.999), un = u.map((v) => v / d0);
   const Er = J['E' + sd], pole0 = [Er[0] - J.S[0], Er[1] - J.S[1], zg * 3], pd = pole0[0] * un[0] + pole0[1] * un[1] + pole0[2] * un[2];

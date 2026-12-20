@@ -30,7 +30,7 @@ export default function spec() {
   const SC = 'street_c', o5 = PS('walk', { ex: 'neutral' }), p5 = standOn(X, SC, 'stroll', 'pal', 'pose', o5, 1), f5 = pt(SC, 'strollFeet')[1];
   X.shot(SC, T[4], T[5], { label: '5 walk travels (wide, still camera)', cam: cam(4, p5.hx + 1.6 * p5.r, (p5.hy - p5.r + f5) / 2, 0.62), people: [X.who('me', p5, [[T[4], 'pose', o5]])] });
   // 6 RUN that travels (yard_a), rate 0.6: slower cadence AND slower travel, feet planted
-  const YA = 'yard_a', o6 = PS('run', { rate: 0.6, ex: 'worried' }), p6 = standOn(X, YA, 'swing', 'hero', 'pose', o6, -1), f6 = pt(YA, 'swingFeet')[1];
+  const YA = 'street_c', o6 = PS('run', { rate: 0.6, ex: 'worried' }), p6 = standOn(X, YA, 'curb', 'hero', 'pose', o6, -1), f6 = pt(YA, 'curbFeet')[1];
   X.shot(YA, T[5], T[6], { label: '6 run travels (rate 0.6)', cam: cam(5, p6.hx - 1.6 * p6.r, (p6.hy - p6.r + f6) / 2, 0.62), people: [X.who('me', p6, [[T[5], 'pose', o6]])] });
   // 7 standing, talking (front) + a turn to 3/4 at 1.2 s (kitchen_e)
   const KE = 'kitchen_e', o7 = PS('talk', { beats: [0.2, 0.9, 1.6], face: 'front' }), o7b = PS('stand', { face: 'q3' }), p7 = X.place(KE, 'fridgeHead', 'hero', 'pose', o7, 0.25, 1);
@@ -38,7 +38,7 @@ export default function spec() {
   // 8 clutchStomach front (kitchen_e), 9 holdUp 3/4 light skin (living_a), 10 bendOver side (kitchen_e), 11 sitCouch (living_a)
   const o8 = PS('clutchStomach', { ex: 'pain', face: 'front' }), p8 = X.place(KE, 'fridgeHead', 'hero', 'pose', o8, 0.25, 1);
   X.shot(KE, T[7], T[8], { label: '8 clutchStomach front', cam: cam(7, p8.hx, p8.hy + 2.2 * p8.r, X.headZ(p8, 260)), people: [X.who('me', p8, [[T[7] - 1, 'pose', o8]])] });
-  const LA = 'living_a', o9 = PS('holdUp', { prop: 'phone', ex: 'focus' }), p9 = standOn(X, LA, 'stand', 'pal', 'pose', o9, 1), f9 = pt(LA, 'standFeet')[1];
+  const LA = 'living_a', o9 = PS('holdUp', { prop: 'phone', ex: 'focus' }), p9 = standOn(X, LA, 'floor', 'pal', 'pose', o9, 1), f9 = pt(LA, 'floorFeet')[1];
   X.shot(LA, T[8], T[9], { label: '9 holdUp 3/4 light skin', cam: cam(8, p9.hx + 0.5 * p9.r, (p9.hy - p9.r + f9) / 2, 0.75), people: [X.who('me', p9, [[T[8] - 1, 'pose', o9]])] });
   const o10 = PS('bendOver', { at: 0.2, ex: 'pain', heave: 1 }), p10 = X.place(KE, 'fridgeHead', 'hero', 'pose', PS('stand'), 0.25, -1);
   X.shot(KE, T[9], T[10], { label: '10 bendOver side', cam: cam(9, p10.hx, p10.hy + 2.2 * p10.r, X.headZ(p10, 230)), people: [X.who('me', p10, [[T[9] - 1, 'pose', o10]])] });

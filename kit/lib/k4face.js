@@ -10,6 +10,7 @@ export const TURN = 0.4;
 // the facing of person a at scene time t: an orbit (a.yawAt) drives the whole body; else the current act's face, turning over TURN s from the last act's
 export function faceAt(a, t, P) {
   if (typeof a.yawAt === 'function') return Math.max(-1.1, Math.min(1.1, a.yawAt(t)));
+  if (a.k4face != null) return a.k4face;   // set by the K4 bed (sitting up side on)
   const acts = a.act || []; let i = 0; while (i + 1 < acts.length && t >= acts[i + 1][0]) i++;
   const thOf = (A) => (A ? faceTh((A[2] || {}).pose || A[1], A[2] || {}) : null);
   let th = P && P.face != null ? P.face : thOf(acts[i]); if (th == null) th = FACE.q3;
