@@ -21,7 +21,7 @@ function box(g, w, h, col, tag, flip, glow = 0, t = 0) {
     g.fillStyle = 'rgba(255,255,255,0.9)'; g.beginPath(); g.arc(0, h * 0.12, h * 0.1, 0, 7); g.fill(); g.fillStyle = col; g.fillRect(-h * 0.03, h * 0.12 - h * 0.075, h * 0.06, h * 0.15); g.fillRect(-h * 0.075, h * 0.12 - h * 0.03, h * 0.15, h * 0.06);   // a plus sign
     g.fillStyle = 'rgba(255,255,255,0.6)'; rr(g, -w / 2 + 40, h * 0.34, w - 80, h * 0.07, 8); g.fill(); rr(g, -w / 2 + 40, h * 0.44, (w - 80) * 0.7, h * 0.07, 8); g.fill();
   } else {
-    g.fillStyle = '#F4F2EA'; rr(g, -w / 2, -h / 2, w, h, 20); g.fill();
+    g.fillStyle = col; rr(g, -w / 2, -h / 2, w, h, 20); g.fill(); g.fillStyle = '#F4F2EA'; rr(g, -w / 2 + 16, -h / 2 + 16, w - 32, h - 32, 12); g.fill();
     g.fillStyle = '#C8C4B8'; for (let i = 0; i < 9; i++) { const y = -h / 2 + 40 + i * h * 0.075; if (i === 3) continue; rr(g, -w / 2 + 34, y, (w - 68) * (i % 2 ? 0.8 : 1), h * 0.032, 6); g.fill(); }
     // the same ingredient word, tiny among the other lines, glowing
     const y = -h / 2 + 40 + 3 * h * 0.075 + h * 0.016; g.save(); g.shadowColor = `rgba(255,70,50,${0.9 * glow})`; g.shadowBlur = 40 * glow; g.fillStyle = glow > 0.05 ? `rgb(${Math.round(lerp(120, 230, glow))},${Math.round(lerp(120, 50, glow))},${Math.round(lerp(120, 40, glow))})` : '#78788A';
