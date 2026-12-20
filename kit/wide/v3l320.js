@@ -2,10 +2,10 @@
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. Models: v3l306.js, v3l292.js, v3l294.js, v3l289.js.
 // Shots (who: pose): 1a field_a hero clutchChest (frame 0) | 1b er_adult_a hero lieBed (flash) | 2 class_a hero clutchChest (seated) | 3 living_a hero stand (a pained breath) | 4 street_c hero shrug |
 //   5 yard_b hero handsOnHead | 6 street_b coach phoneCall + teammate shocked | 7 board lung | 8 er2_a hero sitChair (seated, bed) + doc talk | 9a field_a hero point + shoe ring | 9b field_a coach phoneCall + hero shrug BIG (the punchline).
-import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
+import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards320.js';
-const ANG = ['field_a', 'er_adult_a', 'class_a', 'living_a', 'street_c', 'street_a', 'yard_b', 'clinic_c'];
+const ANG = ['field_a', 'er_adult_a', 'class_a', 'living_a', 'street_c', 'car_ps', 'yard_b', 'clinic_c'];
 const X = await S0('s320-ignored-a-chest-pinch', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN (class, soccer practice, coach): no beard, no bald head, no glasses
@@ -42,12 +42,10 @@ export default function spec() {
   const c4b = w(4, 'and') - 0.05;
   const SC = 'street_c', o5 = PS('shrug', { ex: 'flat', hold: 1.2, at: 0.2 }), p5 = standOn(X, SC, 'walk', 'hero', 'sw320', o5, 1), z5 = X.headZ(p5, 420);
   X.shot(SC, c4, c4b, { label: '4a he shrugs it off, it is nothing (street, waist-up)', cam: push(c4, c4b, p5.hx + 0.2 * p5.r, p5.hy + 2.0 * p5.r, z5 * 0.9, 1.05), people: [X.who('me', p5, [[c4 - 1, 'sw320', o5]])] });
-  // ---------- 4b "and goes to soccer practice anyway." (street_a, another street): he walks off, the camera follows ----------
-  const SA = 'street_a', R4 = PS('walk', { rate: 0.3, ex: 'flat', swing: 0.2 }), T4 = c4b - 0.3, p5b = standOn(X, SA, 'side', 'hero', 'pose', R4, 1), z5b = X.headZ(p5b, 360);
-  const d4 = (ACTIONS.pose(c5 - T4, R4).dx || 0) * p5b.f * p5b.sc, sh4 = 760 - 0.5 * d4 - p5b.hx; slide(p5b, sh4);
-  const hx4 = (t) => { const J = X.jointAt(p5b, 'pose', t - T4, R4, 'Hd'), d = (ACTIONS.pose(t - T4, R4).dx || 0) * p5b.f * p5b.sc; return J[0] + d; };
-  const cx4 = (t) => max(540 / z5b + 10, min(1620 - 540 / z5b - 10, hx4(t) + 0.3 * p5b.r)), kf4 = []; for (let t = c4b; t < c5; t += 0.3) kf4.push([t, cx4(t), p5b.hy + 1.9 * p5b.r, z5b * 0.97]); kf4.push([c5, cx4(c5), p5b.hy + 1.9 * p5b.r, z5b * 0.99]);
-  X.shot(SA, c4b, c5, { label: '4b he walks off to practice (another street, he walks, camera follows)', cam: X.KC(c4b, kf4), people: [X.who('me', p5b, [[T4, 'pose', R4]])] });
+  // ---------- 4b "and goes to soccer practice anyway." (car_ps): he rides to practice in the passenger seat, thinking it over ----------
+  const CP = 'car_ps', o5b = PS('thinking', { ex: 'flat', at: 0.2 }), q5b = carRider(X, CP, 'hero', 1, 'sw320', o5b), p5b = q5b.p, z5b = X.headZ(p5b, 400);
+  (SE[CP] = SE[CP] || []).push(carSeat(X, q5b));
+  X.shot(CP, c4b, c5, { label: '4b he rides to practice anyway (car: passenger seat, thinking it over)', cam: push(c4b, c5, p5b.hx + 0.1 * p5b.r, p5b.hy + 1.3 * p5b.r, z5b * 0.96, 1.06), people: [X.who('me', p5b, [[c4b - 1, 'sw320', q5b.o]])] });
   // ---------- 5 "By the end, he's gasping and can't catch his breath." (yard_b): hands on his head, gasping ----------
   const YB = 'yard_b', o6 = PS('clutchStomach', { at: 0.2, ex: 'worried' }), p6 = standOn(X, YB, 'cook', 'hero', 'sw320', o6, -1), z6 = X.headZ(p6, 360);
   X.shot(YB, c5, c6, { label: '5 gasping, cannot catch his breath (yard, hands on his head)', cam: push(c5, c6, p6.hx + 0.3 * p6.r, p6.hy + 1.5 * p6.r, z6 * 0.97, 1.05), people: [X.who('me', p6, [[c5 - 1, 'sw320', o6]])] });
