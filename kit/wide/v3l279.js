@@ -86,7 +86,7 @@ export default function spec() {
   // ---------- V16 [board] "All he wanted from that cabinet" ----------
   X.board(B.cabinetBoard, c16, c17, { label: '16 board: the bandage box on the top shelf of the cabinet', bg: '#E8742A', diagram: false, cam: X.KC(c16, [[c16, 540, 960, 1.0], [c17, 540, 975, 1.05]], false) });
   // ---------- V17 "was a bandage for a paper cut." (living_a, the left seat): THE PUNCHLINE, hero big, he HOLDS UP the bandage box at chest height, a zoom ring beside it shows the tiny paper-cut finger ----------
-  const o17 = PS('holdUp', { prop: 'bandage279', seated: 1, furn: false, ex: 'sad', at: 0 }), q17 = seated(LA, 'couchHip', 'hero', 'sw279', o17, 1), p17 = q17.p, r17 = p17.r, z17 = X.headZ(p17, 380);
+  const o17 = PS('holdCup', { prop: 'bandage279', seated: 1, furn: false, ex: 'sad', at: 0 }), q17 = seated(LA, 'couchHip', 'hero', 'sw279', o17, 1), p17 = q17.p, r17 = p17.r, z17 = X.headZ(p17, 380);
   const cutRing = (g, a, b, t) => { const k = ss((t - (w(9, 'paper') - 0.35)) / 0.2); if (k <= 0) return; const Hd = X.jointAt(p17, 'sw279', t - (c17 - 1), q17.o, 'CF'), R = 0.7 * r17, cx = Hd[0] + p17.f * 1.7 * r17, cy = Hd[1] - 0.9 * r17;
     g.save(); g.translate(cx, cy); g.scale(k, k); g.beginPath(); g.arc(0, 0, R, 0, 7); g.fillStyle = INKC; g.fill(); g.beginPath(); g.arc(0, 0, R * 0.93, 0, 7); g.fillStyle = '#FFF4D6'; g.fill();
     g.save(); g.beginPath(); g.arc(0, 0, R * 0.93, 0, 7); g.clip(); g.fillStyle = INKC; g.beginPath(); g.roundRect(-R * 0.2, -R * 1.2, R * 0.46, R * 1.5, R * 0.23); g.fill(); g.fillStyle = SK; g.beginPath(); g.roundRect(-R * 0.15, -R * 1.2, R * 0.36, R * 1.45, R * 0.18); g.fill();
