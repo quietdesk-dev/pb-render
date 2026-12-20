@@ -5,7 +5,7 @@ import { S0, ss, lerp, pt, ppm, layer, regPlate, carDriver, carRider, carSeat, s
 import { REAL_CAST } from '../lib/real.js';
 import { SEAT_U } from './people.js';
 import * as B from '../lib/boards272.js';
-const ANG = ['class_b', 'clinic_c', 'class_a', 'street_w_walk', 'street_a', 'street_c', 'kitchen_b', 'car_d', 'car_p', 'clinic_b', 'clinic_a', 'bed_teen_b_dark', 'diner2_a'];
+const ANG = ['class_b', 'clinic_c', 'class_a', 'street_w_walk', 'street_a', 'street_c', 'kitchen_b', 'car_s', 'car_p', 'clinic_b', 'clinic_a', 'bed_teen_b_dark', 'diner2_a'];
 const X = await S0('s272-tipped-chair-back', ANG);
 const { sin, min } = Math;
 const HB = REAL_CAST.guyB, SK = HB.skin, HC = HB.hairCol, TOP = '#E83A6A';
@@ -83,10 +83,10 @@ export default function spec() {
   const KW = 'kitchen_b', q10 = seated(KW, 'seatHip', 'hero', 'pose', { pose: 'shrug', at: 0.15, hold: 1.2, ex: 'worried' }, 1), p10 = q10.p, z10 = X.headZ(p10, 360);
   X.shot(KW, c9, c10, { label: "10 he can't remember falling (kitchen, shrug)", cam: push(c9, c10, p10.hx + 0.2 * p10.r, p10.hy + 1.6 * p10.r, z10 * 0.97),
     people: [{ ...X.who('me', p10, [[c9, 'pose', q10.o]]), yaw: 0.25 }] });
-  // ---------- V11 "so his mom takes him" (car_d): mom drives, both hands on the wheel, worried (framed low; the caption moves down for this shot) ----------
-  const CDd = 'car_d', qD = sit(CDd, carDriver(X, CDd, 'mom', -1, { steer: 0.1, ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 440);
-  X.shot(CDd, c10, c11, { label: '11 his mom takes him (driving, hands on the wheel)', cam: push(c10, c11, pD.hx, pD.hy + 0.35 * pD.r, zD, 1.03),
-    people: [X.who('mom', pD, [[c10 - 1, qD.act, qD.o]])], fore: [layer(CDd, 'dash')] });
+  // ---------- V11 "so his mom takes him" (car_s, driver profile): mom drives, both hands on the wheel, worried (car_d's front view hid both hands under the dash) ----------
+  const CDd = 'car_s', qD = sit(CDd, carDriver(X, CDd, 'mom', 1, { steer: 0.1, ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 400), gX = pt(CDd, 'gripL')[0];
+  X.shot(CDd, c10, c11, { label: '11 his mom takes him (driving, hands on the wheel)', cam: push(c10, c11, (pD.hx + gX) / 2, pD.hy + 0.9 * pD.r, zD * 0.97, 1.04),
+    people: [X.who('mom', pD, [[c10 - 1, qD.act, qD.o]])], fore: [layer(CDd, 'console')] });
   // ---------- V12 "to the ER." (car_p, passenger): hands in his lap, dizzy head sway ----------
   const CP = 'car_p', q12 = sit(CP, carRider(X, CP, 'hero', -1, 'sway272', { p: 'sitChair', furn: false })), p12 = q12.p, z12 = X.headZ(p12, 420);
   X.shot(CP, c11, c12, { label: '12 to the ER (dazed rider)', cam: push(c11, c12, p12.hx, p12.hy + 0.5 * p12.r, z12 * 0.97),
@@ -129,7 +129,7 @@ export default function spec() {
   for (const a of ANG) if (a !== DN) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (clean cuts: no whooshes on cuts; the slip whoosh is the chair's own sound) ----------
   X.caps({ em: ['tipped', 'chair', 'brain', 'leans', 'two', 'legs', 'smacks', 'floor', 'bounces', 'skull', 'same', 'question', "can't", 'remember', 'mom', 'er', 'eyes', 'memory', 'concussion', 'days', 'rest', 'friends', 'knocked', 'bear'],
-    yAt: (t) => (t >= c10 && t < c11 ? 1200 : 1480) });   // the drive shot: the caption sits above her hands on the wheel
+    yAt: () => 1480 });
   X.sf(o1.slip + 0.05, 'whoosh', -12); X.sf(w(3, 'smacks') + 0.02, 'thump', -7); X.sf(w(3, 'bounces') + 0.02, 'pop', -13);
   X.sf(w(6, 'concussion'), 'ding', -15); X.sf(tGag, 'lowhit', -9); X.sf(w(8, 'bear'), 'thump', -10);
   return X.done({ music: { t0: 0, t1: tGag }, beds: [[0, c1, 'room'], [c2, c4, 'room'], [c12, c15, 'ward']] });
