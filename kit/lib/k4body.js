@@ -118,7 +118,7 @@ LOOK.body4 = function k4body(g, J, P, C, t, a) {
 // ---------- the K4 BODY CHECK (per person per frame): [[side, CODE, detail], ...] ----------
 const rgb = (c) => { if (c[0] === '#') { const n = parseInt(c.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; } return c.match(/\d+(\.\d+)?/g).slice(0, 3).map(Number); };
 const SLIDE = new Map();   // id|shot -> { F: [t, x, slid], B: ... }
-export const K4C = { facing: 0.45, skin: 6, slide: 12, lieSets: /^(bed_|er2?_)/ };
+export const K4C = { facing: 0.45, skin: 6, slide: 12, slipV: 10, lieSets: /^(bed_|er2?_)/ };
 export function k4Check(P, a, J, tl, s1, shot, clipY) {
   const out = [], C = CAST[a.who] || {}, id = (a.id || a.who) + '|' + shot;
   // FACING: the feet + chest vs the head, as drawn. The K2/K1 draw = profile shoes + a profile torso (th 1.57) under the head's yaw.
@@ -134,6 +134,8 @@ export function k4Check(P, a, J, tl, s1, shot, clipY) {
   for (const sd of ['F', 'B']) { const A = J['A' + sd], on = !still && A[1] > -3 && A[1] >= J[sd === 'F' ? 'AB' : 'AF'][1] - 0.5, ax = K ? P.rx + (A[0] - P.rx) * sin(K.th) : A[0], wx = P.x + ax * s1 * P.f, p = st[sd];   // K4: the foot where it is DRAWN
     if (on && p && tl - p[0] > 0 && tl - p[0] < 0.16) { const sl = p[2] + abs(wx - p[1]) / s1; st[sd] = [tl, wx, sl]; if (sl > K4C.slide) out.push([sd, 'SLIDE', `${P.pose || P.act}: the planted ${sd} foot slid ${sl.toFixed(0)} u`]); }
     else st[sd] = on ? [tl, wx, 0] : null; }
+  // SLIDE (analytic, walk / run): P._slip = how far the body moved minus how far the planted foot carried it (people.js); its rate = the feet skating (running in place = huge)
+  if (P._slip != null && !still) { const q = st.slip; if (q && tl - q[0] > 0 && tl - q[0] < 0.16) { const v = abs(P._slip - q[1]) / (tl - q[0]); if (v > K4C.slipV) out.push(['body', 'SLIDE', `${P.pose || P.act}: the feet skate ${v.toFixed(0)} u/s (the body and the steps disagree: walking / running in place)`]); } st.slip = [tl, P._slip]; }
   // LIE: a person placed at a bed / ER-bed lie point must be under a drawn blanket with the head on a pillow (K4 bed)
   if (a.lieSpot && !a._k4bed) out.push(['body', 'LIE', `at ${a.lieSpot}: not under a blanket (use the K4 bed: lieBed / sitBed in a K4 spec)`]);
   return out;
