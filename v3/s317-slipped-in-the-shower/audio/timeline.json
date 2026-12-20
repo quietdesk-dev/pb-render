@@ -1,0 +1,647 @@
+{
+ "s317_001": {
+  "start": 0.0,
+  "end": 3.365,
+  "onsets": [],
+  "text": "This guy slipped in the shower and couldn't get up. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "slipped",
+    0.576,
+    0.826
+   ],
+   [
+    "in",
+    0.851,
+    0.951
+   ],
+   [
+    "the",
+    0.951,
+    1.026
+   ],
+   [
+    "shower",
+    1.101,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "couldn't",
+    1.626,
+    1.801
+   ],
+   [
+    "get",
+    1.851,
+    1.976
+   ],
+   [
+    "up.",
+    2.026,
+    2.22
+   ],
+   [
+    "Here's",
+    2.526,
+    2.776
+   ],
+   [
+    "why.",
+    2.851,
+    3.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s317_002": {
+  "start": 3.365,
+  "end": 7.025,
+  "onsets": [],
+  "text": "He's rushing in a steamy shower, soap suds all over the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.551,
+    3.701
+   ],
+   [
+    "rushing",
+    3.776,
+    4.101
+   ],
+   [
+    "in",
+    4.126,
+    4.176
+   ],
+   [
+    "a",
+    4.201,
+    4.226
+   ],
+   [
+    "steamy",
+    4.301,
+    4.651
+   ],
+   [
+    "shower,",
+    4.726,
+    5.101
+   ],
+   [
+    "soap",
+    5.226,
+    5.451
+   ],
+   [
+    "suds",
+    5.526,
+    5.801
+   ],
+   [
+    "all",
+    5.876,
+    6.076
+   ],
+   [
+    "over",
+    6.101,
+    6.251
+   ],
+   [
+    "the",
+    6.276,
+    6.326
+   ],
+   [
+    "floor.",
+    6.401,
+    6.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s317_003": {
+  "start": 7.025,
+  "end": 9.925,
+  "onsets": [],
+  "text": "His foot slides out from under him, and he crashes down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.101,
+    7.226
+   ],
+   [
+    "foot",
+    7.301,
+    7.476
+   ],
+   [
+    "slides",
+    7.551,
+    7.976
+   ],
+   [
+    "out",
+    8.026,
+    8.201
+   ],
+   [
+    "from",
+    8.251,
+    8.351
+   ],
+   [
+    "under",
+    8.401,
+    8.601
+   ],
+   [
+    "him,",
+    8.651,
+    8.801
+   ],
+   [
+    "and",
+    8.851,
+    8.926
+   ],
+   [
+    "he",
+    8.951,
+    9.026
+   ],
+   [
+    "crashes",
+    9.076,
+    9.501
+   ],
+   [
+    "down.",
+    9.551,
+    9.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s317_004": {
+  "start": 9.925,
+  "end": 12.655,
+  "onsets": [],
+  "text": "His wrist smacks the edge of the tub with a crack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    10.326,
+    10.476
+   ],
+   [
+    "wrist",
+    10.551,
+    10.801
+   ],
+   [
+    "smacks",
+    10.901,
+    11.251
+   ],
+   [
+    "the",
+    11.301,
+    11.351
+   ],
+   [
+    "edge",
+    11.451,
+    11.626
+   ],
+   [
+    "of",
+    11.651,
+    11.726
+   ],
+   [
+    "the",
+    11.726,
+    11.776
+   ],
+   [
+    "tub",
+    11.851,
+    12.076
+   ],
+   [
+    "with",
+    12.101,
+    12.201
+   ],
+   [
+    "a",
+    12.201,
+    12.326
+   ],
+   [
+    "crack.",
+    12.326,
+    12.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s317_005": {
+  "start": 12.655,
+  "end": 15.475,
+  "onsets": [],
+  "text": "He can't get up, so he yells for his dad.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.976,
+    13.051
+   ],
+   [
+    "can't",
+    13.101,
+    13.301
+   ],
+   [
+    "get",
+    13.351,
+    13.476
+   ],
+   [
+    "up,",
+    13.501,
+    13.701
+   ],
+   [
+    "so",
+    13.776,
+    13.876
+   ],
+   [
+    "he",
+    13.901,
+    13.976
+   ],
+   [
+    "yells",
+    14.051,
+    14.376
+   ],
+   [
+    "for",
+    14.426,
+    14.526
+   ],
+   [
+    "his",
+    14.551,
+    14.676
+   ],
+   [
+    "dad.",
+    14.726,
+    15.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s317_006": {
+  "start": 15.475,
+  "end": 20.165,
+  "onsets": [],
+  "text": "His dad runs in, wraps him in a towel, and calls 911.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    15.759,
+    15.909
+   ],
+   [
+    "dad",
+    15.984,
+    16.259
+   ],
+   [
+    "runs",
+    16.309,
+    16.584
+   ],
+   [
+    "in,",
+    16.634,
+    16.884
+   ],
+   [
+    "wraps",
+    16.984,
+    17.234
+   ],
+   [
+    "him",
+    17.259,
+    17.384
+   ],
+   [
+    "in",
+    17.409,
+    17.459
+   ],
+   [
+    "a",
+    17.459,
+    17.609
+   ],
+   [
+    "towel,",
+    17.609,
+    18.034
+   ],
+   [
+    "and",
+    18.084,
+    18.159
+   ],
+   [
+    "calls",
+    18.234,
+    18.584
+   ],
+   [
+    "911.",
+    18.659,
+    19.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s317_007": {
+  "start": 20.165,
+  "end": 23.085,
+  "onsets": [],
+  "text": "At the ER, the x-ray shows a broken wrist.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.234,
+    20.309
+   ],
+   [
+    "the",
+    20.334,
+    20.434
+   ],
+   [
+    "ER,",
+    20.509,
+    21.084
+   ],
+   [
+    "the",
+    21.159,
+    21.259
+   ],
+   [
+    "x-ray",
+    21.334,
+    21.809
+   ],
+   [
+    "shows",
+    21.884,
+    22.109
+   ],
+   [
+    "a",
+    22.159,
+    22.209
+   ],
+   [
+    "broken",
+    22.284,
+    22.709
+   ],
+   [
+    "wrist.",
+    22.759,
+    23.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s317_008": {
+  "start": 23.085,
+  "end": 25.595,
+  "onsets": [],
+  "text": "He gets a cast that has to stay dry.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.459,
+    23.534
+   ],
+   [
+    "gets",
+    23.584,
+    23.784
+   ],
+   [
+    "a",
+    23.809,
+    23.859
+   ],
+   [
+    "cast",
+    23.934,
+    24.28
+   ],
+   [
+    "that",
+    24.359,
+    24.459
+   ],
+   [
+    "has",
+    24.509,
+    24.65
+   ],
+   [
+    "to",
+    24.709,
+    24.784
+   ],
+   [
+    "stay",
+    24.834,
+    25.059
+   ],
+   [
+    "dry.",
+    25.109,
+    25.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s317_009": {
+  "start": 25.595,
+  "end": 29.63,
+  "onsets": [],
+  "text": "Now he showers with his arm up in a plastic bag, like he has a question.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.959,
+    26.234
+   ],
+   [
+    "he",
+    26.284,
+    26.384
+   ],
+   [
+    "showers",
+    26.484,
+    26.884
+   ],
+   [
+    "with",
+    26.909,
+    26.984
+   ],
+   [
+    "his",
+    27.009,
+    27.134
+   ],
+   [
+    "arm",
+    27.209,
+    27.434
+   ],
+   [
+    "up",
+    27.459,
+    27.609
+   ],
+   [
+    "in",
+    27.634,
+    27.684
+   ],
+   [
+    "a",
+    27.709,
+    27.734
+   ],
+   [
+    "plastic",
+    27.784,
+    28.15
+   ],
+   [
+    "bag,",
+    28.234,
+    28.584
+   ],
+   [
+    "like",
+    28.634,
+    28.759
+   ],
+   [
+    "he",
+    28.784,
+    28.859
+   ],
+   [
+    "has",
+    28.884,
+    29.009
+   ],
+   [
+    "a",
+    29.034,
+    29.059
+   ],
+   [
+    "question.",
+    29.109,
+    29.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
