@@ -29,7 +29,7 @@ export default function spec() {
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c2b = w(2, 'and') - 0.05, c3 = L0(3), c4 = L0(4), c5 = L0(5), c5b = w(5, 'wakes') - 0.05, c6 = L0(6), c6b = w(6, 'him') - 0.05, c7 = L0(7), c7b = w(7, 'itself') - 0.05,
     c8 = L0(8), c8b = w(8, 'worse') - 0.05, c9 = L0(9), c9b = w(9, 'breathing') - 0.05;
   // ---------- 1a FRAME 0 "This guy used nasal spray daily" (bath_m): at the mirror he sprays his nose ----------
-  const BM = 'bath_m', k1 = -0.3, o1 = PS('drink', { prop: 'spray308', at: 0, sip: 1.0, tipA: 0, ex: 'focus', sw: 0.4 }), p1 = standOn(X, BM, 'mir', 'hero', 'sw308', o1, 1), z1 = X.headZ(p1, 330);
+  const BM = 'bath_m', k1 = -0.3, o1 = PS('drink', { prop: 'spray308', at: 0, sip: 1.0, tipA: 1.3, ex: 'focus', sw: 0.4 }), p1 = standOn(X, BM, 'mir', 'hero', 'sw308', o1, 1), z1 = X.headZ(p1, 330);
   X.shot(BM, 0, c1, { label: '1a he used nasal spray daily (frame 0: bathroom mirror, the blue spray bottle at his nose, a puff)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97, 1.05),
     people: [X.who('me', p1, [[k1, 'sw308', o1]])], fore: [layer(BM, 'vanity')] });
   X.tops(0, c1, [puff(p1, 'sw308', o1, k1, 0, 1.0)]);
@@ -42,12 +42,12 @@ export default function spec() {
   X.shot(KB, c2, c2b, { label: '2a he gets a stuffy nose (kitchen table, tired, mouth open)', cam: push(c2, c2b, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('me', p3, [[c2 - 1, 'sw308', q3.o]])] });
   // ---------- 2b "and the spray clears it fast." (living_b): standing behind the couch he sprays and breathes in, relieved ----------
-  const LB = 'living_b', k4 = c2b - 0.3, o4 = PS('drink', { prop: 'spray308', at: 0, sip: 0.7, tipA: 0, ex: 'happy', sw: 0.4 }), p4 = standOn(X, LB, 'behind', 'hero', 'sw308', o4, 1), z4 = X.headZ(p4, 330);
+  const LB = 'living_b', k4 = c2b - 0.3, o4 = PS('drink', { prop: 'spray308', at: 0, sip: 0.7, tipA: 1.3, ex: 'happy', sw: 0.4 }), p4 = standOn(X, LB, 'behind', 'hero', 'sw308', o4, 1), z4 = X.headZ(p4, 330);
   X.shot(LB, c2b, c3, { label: '2b and the spray clears it fast (behind the couch: he sprays, relieved)', cam: push(c2b, c3, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.05),
     people: [X.who('me', p4, [[k4, 'sw308', o4]])], fore: [layer(LB, 'couch')] });
   X.tops(c2b, c3, [puff(p4, 'sw308', o4, k4, 0, 0.7)]);
   // ---------- 3 "It wears off, so he sprays again, then again." (class_a): holds the bottle up, then two more sprays ----------
-  const CA = 'class_a', o5a = PS('holdUp', { prop: 'sprayHeld308', seated: 1, furn: false, at: 0.05, ex: 'worried', sw: 0.4 }), o5 = PS('drink', { prop: 'spray308', seated: 1, furn: false, at: 0, sip: 0.25, tipA: 0, ex: 'focus', sw: 0.3 }),
+  const CA = 'class_a', o5a = PS('holdUp', { prop: 'sprayHeld308', seated: 1, furn: false, at: 0.05, ex: 'worried', sw: 0.4 }), o5 = PS('drink', { prop: 'spray308', seated: 1, furn: false, at: 0, sip: 0.25, tipA: 1.3, ex: 'focus', sw: 0.3 }),
     q5 = seated(CA, 'hip', 'hero', 'sw308', o5a, 1), p5 = q5.p, z5 = X.headZ(p5, 320), tS1 = w(3, 'sprays') - 0.45, tS2 = w(3, 'then') - 0.45;
   X.shot(CA, c3, c4, { label: '3 it wears off, so he sprays again, then again (class: the bottle up, then two sprays at his desk)', cam: push(c3, c4, p5.hx + 0.2 * p5.r, p5.hy + 1.3 * p5.r, z5 * 0.97, 1.05),
     people: [{ ...X.who('me', p5, [[c3 - 1, 'sw308', q5.o], [tS1, 'sw308', { ...o5, seated: 1 }], [tS2, 'sw308', { ...o5, seated: 1 }]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
