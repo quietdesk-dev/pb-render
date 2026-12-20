@@ -1,0 +1,627 @@
+{
+ "s292_001": {
+  "start": 0.0,
+  "end": 3.625,
+  "onsets": [],
+  "text": "This guy worked out while sick and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.21
+   ],
+   [
+    "guy",
+    0.276,
+    0.551
+   ],
+   [
+    "worked",
+    0.601,
+    0.826
+   ],
+   [
+    "out",
+    0.851,
+    1.051
+   ],
+   [
+    "while",
+    1.076,
+    1.226
+   ],
+   [
+    "sick",
+    1.326,
+    1.551
+   ],
+   [
+    "and",
+    1.601,
+    1.676
+   ],
+   [
+    "almost",
+    1.726,
+    2.101
+   ],
+   [
+    "died.",
+    2.176,
+    2.55
+   ],
+   [
+    "Here's",
+    2.926,
+    3.176
+   ],
+   [
+    "why.",
+    3.251,
+    3.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s292_002": {
+  "start": 3.625,
+  "end": 6.905,
+  "onsets": [],
+  "text": "He has a fever, but he refuses to miss a single practice.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.901,
+    3.976
+   ],
+   [
+    "has",
+    4.001,
+    4.101
+   ],
+   [
+    "a",
+    4.126,
+    4.176
+   ],
+   [
+    "fever,",
+    4.276,
+    4.651
+   ],
+   [
+    "but",
+    4.701,
+    4.801
+   ],
+   [
+    "he",
+    4.826,
+    4.901
+   ],
+   [
+    "refuses",
+    4.951,
+    5.46
+   ],
+   [
+    "to",
+    5.526,
+    5.601
+   ],
+   [
+    "miss",
+    5.651,
+    5.826
+   ],
+   [
+    "a",
+    5.876,
+    5.926
+   ],
+   [
+    "single",
+    6.001,
+    6.26
+   ],
+   [
+    "practice.",
+    6.326,
+    6.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s292_003": {
+  "start": 6.905,
+  "end": 10.575,
+  "onsets": [],
+  "text": "He runs sprint after sprint while the virus is still in his body.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.301,
+    7.376
+   ],
+   [
+    "runs",
+    7.426,
+    7.726
+   ],
+   [
+    "sprint",
+    7.801,
+    8.076
+   ],
+   [
+    "after",
+    8.126,
+    8.376
+   ],
+   [
+    "sprint",
+    8.451,
+    8.776
+   ],
+   [
+    "while",
+    8.801,
+    8.926
+   ],
+   [
+    "the",
+    8.951,
+    9.001
+   ],
+   [
+    "virus",
+    9.076,
+    9.476
+   ],
+   [
+    "is",
+    9.526,
+    9.601
+   ],
+   [
+    "still",
+    9.676,
+    9.901
+   ],
+   [
+    "in",
+    9.926,
+    9.976
+   ],
+   [
+    "his",
+    10.001,
+    10.126
+   ],
+   [
+    "body.",
+    10.176,
+    10.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s292_004": {
+  "start": 10.575,
+  "end": 14.135,
+  "onsets": [],
+  "text": "The virus reaches his heart, and the heart muscle swells.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.951,
+    11.001
+   ],
+   [
+    "virus",
+    11.051,
+    11.451
+   ],
+   [
+    "reaches",
+    11.501,
+    11.826
+   ],
+   [
+    "his",
+    11.851,
+    11.976
+   ],
+   [
+    "heart,",
+    12.026,
+    12.326
+   ],
+   [
+    "and",
+    12.376,
+    12.451
+   ],
+   [
+    "the",
+    12.476,
+    12.526
+   ],
+   [
+    "heart",
+    12.576,
+    12.826
+   ],
+   [
+    "muscle",
+    12.876,
+    13.151
+   ],
+   [
+    "swells.",
+    13.226,
+    13.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s292_005": {
+  "start": 14.135,
+  "end": 17.545,
+  "onsets": [],
+  "text": "Riding home, his chest aches, and his heart races.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Riding",
+    14.423,
+    14.773
+   ],
+   [
+    "home,",
+    14.848,
+    15.198
+   ],
+   [
+    "his",
+    15.273,
+    15.398
+   ],
+   [
+    "chest",
+    15.448,
+    15.748
+   ],
+   [
+    "aches,",
+    15.798,
+    16.073
+   ],
+   [
+    "and",
+    16.123,
+    16.198
+   ],
+   [
+    "his",
+    16.223,
+    16.348
+   ],
+   [
+    "heart",
+    16.398,
+    16.648
+   ],
+   [
+    "races.",
+    16.698,
+    17.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s292_006": {
+  "start": 17.545,
+  "end": 19.885,
+  "onsets": [],
+  "text": "In the kitchen, he gets dizzy and collapses.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    17.598,
+    17.698
+   ],
+   [
+    "the",
+    17.698,
+    17.748
+   ],
+   [
+    "kitchen,",
+    17.798,
+    18.173
+   ],
+   [
+    "he",
+    18.248,
+    18.323
+   ],
+   [
+    "gets",
+    18.373,
+    18.598
+   ],
+   [
+    "dizzy",
+    18.673,
+    18.973
+   ],
+   [
+    "and",
+    19.023,
+    19.098
+   ],
+   [
+    "collapses.",
+    19.148,
+    19.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s292_007": {
+  "start": 19.885,
+  "end": 23.695,
+  "onsets": [],
+  "text": "At the ER, doctors find his swollen heart beating all wrong.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.198,
+    20.273
+   ],
+   [
+    "the",
+    20.298,
+    20.398
+   ],
+   [
+    "ER,",
+    20.448,
+    20.948
+   ],
+   [
+    "doctors",
+    21.023,
+    21.498
+   ],
+   [
+    "find",
+    21.548,
+    21.773
+   ],
+   [
+    "his",
+    21.798,
+    21.898
+   ],
+   [
+    "swollen",
+    21.973,
+    22.373
+   ],
+   [
+    "heart",
+    22.423,
+    22.673
+   ],
+   [
+    "beating",
+    22.748,
+    23.073
+   ],
+   [
+    "all",
+    23.123,
+    23.298
+   ],
+   [
+    "wrong.",
+    23.348,
+    23.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s292_008": {
+  "start": 23.695,
+  "end": 26.745,
+  "onsets": [],
+  "text": "He spends a week in the hospital, hooked to a heart monitor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.048,
+    24.123
+   ],
+   [
+    "spends",
+    24.173,
+    24.398
+   ],
+   [
+    "a",
+    24.398,
+    24.548
+   ],
+   [
+    "week",
+    24.548,
+    24.773
+   ],
+   [
+    "in",
+    24.798,
+    24.898
+   ],
+   [
+    "the",
+    24.898,
+    24.948
+   ],
+   [
+    "hospital,",
+    24.998,
+    25.523
+   ],
+   [
+    "hooked",
+    25.598,
+    25.798
+   ],
+   [
+    "to",
+    25.848,
+    25.873
+   ],
+   [
+    "a",
+    25.873,
+    26.048
+   ],
+   [
+    "heart",
+    26.048,
+    26.298
+   ],
+   [
+    "monitor.",
+    26.348,
+    26.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s292_009": {
+  "start": 26.745,
+  "end": 30.15,
+  "onsets": [],
+  "text": "He didn't want to miss one practice. He missed the whole season.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    27.073,
+    27.148
+   ],
+   [
+    "didn't",
+    27.173,
+    27.323
+   ],
+   [
+    "want",
+    27.373,
+    27.523
+   ],
+   [
+    "to",
+    27.548,
+    27.598
+   ],
+   [
+    "miss",
+    27.623,
+    27.773
+   ],
+   [
+    "one",
+    27.823,
+    27.998
+   ],
+   [
+    "practice.",
+    28.048,
+    28.59
+   ],
+   [
+    "He",
+    28.848,
+    28.923
+   ],
+   [
+    "missed",
+    28.973,
+    29.16
+   ],
+   [
+    "the",
+    29.223,
+    29.273
+   ],
+   [
+    "whole",
+    29.323,
+    29.548
+   ],
+   [
+    "season.",
+    29.623,
+    30.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
