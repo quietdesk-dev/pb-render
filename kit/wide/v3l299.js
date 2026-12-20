@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, quad, glow, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards299.js';
-const ANG = ['bed_teen_a', 'er2_a', 'living_v', 'living_w', 'kitchen_e', 'living_a', 'hall_b', 'er_adult_b', 'street_c'];
+const ANG = ['bed_teen_a', 'er2_a', 'living_v', 'living_w', 'kitchen_e', 'living_a', 'hall_b', 'er_adult_b', 'street_b'];
 const X = await S0('s299-gamed-all-night', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, kind: 'tee', top: '#7A5AE0', pants: '#2F3A5A', s: 0.97 };   // a TEEN (mom in the house): no beard, no bald head, no glasses
