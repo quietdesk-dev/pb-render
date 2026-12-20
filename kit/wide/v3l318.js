@@ -77,7 +77,7 @@ export default function spec() {
   X.shot(CL, c8b, c9, { label: '8b and a sore tailbone for weeks (class: he sits stiffly at his desk, wincing)', cam: push(c8b, c9, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.05),
     people: [{ ...X.who('me', p10, [[c8b - 1, 'sw318', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB', yaw: 0.5 }], fore: [layer(CL, 'mid')] });
   // ---------- 9 THE PUNCHLINE "Now he takes the stairs one step at a time, and his little brother passes him." (hall_b): he creeps along, the kid sprints past ----------
-  const RH = PS('walk', { rate: 0.18, ex: 'flat', swing: 0.3 }), RK = PS('run', { rate: 0.2, ex: 'happy' }), T9 = c9 - 0.3, tm = w(9, 'passes') + 0.1, CX = 800, TK = tm - 1.3;
+  const RH = PS('walk', { rate: 0.18, ex: 'flat', swing: 0.3 }), RK = PS('run', { rate: 0.2, ex: 'happy' }), T9 = c9 - 0.3, tm = w(9, 'passes') + 0.1, CX = 800, TK = tm - 0.65;
   const onFloor = (who, act, o, f) => { const p = X.place(HB, 'head', who, act, o, 0.25, f), a = X.jointAt(p, act, 0, PS('stand'), 'AB'), fl = pt(HB, 'feet'), dy = fl[1] - a[1] - 0.12 * p.r; p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };
   const p11 = X.place(HB, 'head', 'hero', 'sw318', RH, 0.25, 1), p12 = onFloor('bro', 'sw318', RK, 1), dh = dxOf(p11, RH, T9), dk = dxOf(p12, RK, TK);
   slide(p11, CX - (p11.hx + dh(tm))); slide(p12, CX + 0.8 * p12.r - (p12.hx + dk(tm)));
