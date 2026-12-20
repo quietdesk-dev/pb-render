@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, carRider, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards326.js';
-const ANG = ['bed_teen_b', 'living_a', 'bath_m', 'kitchen_e', 'car_s', 'car_ps', 'er_adult_b', 'er2_a', 'kitchen_c'];
+const ANG = ['bed_teen_a', 'living_a', 'bath_m', 'bath_w', 'kitchen_e', 'car_s', 'car_ps', 'er_adult_b', 'er2_a', 'kitchen_c'];
 const X = await S0('s326-took-cold-medicine', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, kind: 'hoodie', top: '#E8704A', pants: '#2F3A5A', s: 0.97 };   // a TEEN: no beard, no glasses, no bald head
@@ -37,17 +37,17 @@ export default function spec() {
   // ---- cut times ----
   const c2 = L0(2), c3 = L0(3), c3b = w(3, 'takes') - 0.05, c4 = L0(4), c5 = L0(5), c5b = w(5, 'throwing') - 0.1, c6 = L0(6), c6b = w(6, 'him') - 0.05, c7 = L0(7), c8 = L0(8), c9 = L0(9), tL = w(7, 'liver') - 0.4, tD = w(8, 'days') - 0.2, tW = w(9, 'back') - 0.35;
   // ---------- 1 FRAME 0 "This guy took cold medicine" (bed_teen_b): sick in bed, he sips water to swallow a pill ----------
-  const BB = 'bed_teen_b', o1 = PS('drink', { at: 0.2, ex: 'tired', sw: 0.6 }), p1 = X.place(BB, 'head', 'hero', 'sw326', o1, 0.25, 1), z1 = X.headZ(p1, 380);
-  X.shot(BB, 0, c2, { label: '1 he took cold medicine (frame 0: sick in bed, he sips water to swallow a pill)', cam: push(0, c2, p1.hx + 0.3 * p1.r, p1.hy + 1.6 * p1.r, z1 * 0.95, 1.06), people: [X.who('me', p1, [[-1, 'sw326', o1]], { clipBelow: p1.hy + 3.0 * p1.r })], fore: [layer(BB, 'blanket')] });
+  const BB = 'bed_teen_a', o1 = PS('drink', { at: 0.2, ex: 'tired', sw: 0.6 }), p1 = X.place(BB, 'head', 'hero', 'sw326', o1, 0.25, 1), z1 = X.headZ(p1, 380);
+  X.shot(BB, 0, c2, { label: '1 he took cold medicine (frame 0: sick in bed, he sips water to swallow a pill)', cam: push(0, c2, p1.hx + 0.3 * p1.r, p1.hy + 1.6 * p1.r, z1 * 0.95, 1.06), people: [X.who('me', p1, [[-1, 'sw326', o1]])], fore: [layer(BB, 'mid')] });
   // ---------- 2 "He's sick, so he takes a pill from one box." (living_a): on the couch, he reads the front of a box ----------
   const LA = 'living_a', o2 = PS('holdUp', { prop: 'box326', seated: 1, furn: false, at: 0.1, ex: 'tired', sw: 0.4 }), q2 = seated(LA, 'couchHip', 'hero', 'sw326', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 340);
   X.shot(LA, c2, c3, { label: "2 he's sick, he takes a pill from one box (living room: on the couch he holds up the blue box)", cam: push(c2, c3, p2.hx + 0.3 * p2.r, p2.hy + 1.4 * p2.r, z2 * 0.95, 1.05), people: [X.who('me', p2, [[c2 - 1, 'sw326', q2.o]])], fore: [layer(LA, 'table')] });
   // ---------- 3a "Hours later, he still feels awful," (bath_m): at the bathroom cabinet, thinking ----------
-  const BM = 'bath_m', o3 = PS('thinking', { at: 0.1, ex: 'tired', sw: 0.4 }), p3 = standOn(X, BM, 'mir', 'hero', 'sw326', o3, 1), z3 = X.headZ(p3, 360);
-  X.shot(BM, c3, c3b, { label: '3a hours later he still feels awful (bathroom mirror: thinking, tired)', cam: push(c3, c3b, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05), people: [X.who('me', p3, [[c3 - 1, 'sw326', o3]])] });
+  const BM = 'bath_m', o3 = PS('winceHand', { at: 0.1, ex: 'tired', sw: 0.4 }), p3 = standOn(X, BM, 'mir', 'hero', 'sw326', o3, 1), z3 = X.headZ(p3, 360);
+  X.shot(BM, c3, c3b, { label: '3a hours later he still feels awful (bathroom mirror: a hand to his sore head, tired)', cam: push(c3, c3b, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05), people: [X.who('me', p3, [[c3 - 1, 'sw326', o3]])] });
   // ---------- 3b "so he takes another kind." (bath_m, the other spot): he holds up a different box ----------
-  const o3b = PS('holdUp', { prop: 'box326b', at: 0.1, ex: 'focus', sw: 0.3 }), p3b = standOn(X, BM, 'mid', 'hero', 'sw326', o3b, -1), z3b = X.headZ(p3b, 400);
-  X.shot(BM, c3b, c4, { label: '3b so he takes another kind (bathroom, the other side: he holds up a different, green box)', cam: push(c3b, c4, p3b.hx - 0.3 * p3b.r, p3b.hy + 1.4 * p3b.r, z3b * 0.95, 1.05), people: [X.who('me', p3b, [[c3b - 1, 'sw326', o3b]])] });
+  const o3b = PS('holdUp', { prop: 'box326b', at: 0.1, ex: 'focus', sw: 0.3 }), p3b = standOn(X, 'bath_w', 'mid', 'hero', 'sw326', o3b, 1), z3b = X.headZ(p3b, 400);
+  X.shot('bath_w', c3b, c4, { label: '3b so he takes another kind (bathroom, wide plate: he holds up a different, green box)', cam: push(c3b, c4, p3b.hx + 0.3 * p3b.r, p3b.hy + 1.4 * p3b.r, z3b * 0.95, 1.05), people: [X.who('me', p3b, [[c3b - 1, 'sw326', o3b]])] });
   // ---------- 4 [board] "Both boxes hide the same medicine in tiny letters." ----------
   X.board(B.boxesBoard, c4, c5, { label: '4 board: two different boxes flip to their backs, the same word glows on both', bg: '#1A2656', diagram: false, o: { flipAt: w(4, 'hide') - c4 - 0.2 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 975, 1.05]], false) });
   // ---------- 5a "By morning, his stomach hurts," (kitchen_e): bent over the counter, hands on his belly ----------
