@@ -82,9 +82,9 @@ export default function spec() {
   X.shot(KA, c7b, c8, { label: '7b the x-ray shows a broken wrist (clinic: the doctor holds up the x-ray)', cam: push(c7b, c8, p11.hx + 0.5 * p11.r, p11.hy + 1.0 * p11.r, z11 * 0.95, 1.07),
     people: [X.who('doc', p11, [[c7b - 1, 'sw317', o11]])] });
   // ---------- 8 "He gets a cast that has to stay dry." (clinic_c): he sits on the exam table, his arm in a sling, a white cast on the forearm ----------
-  const KL = 'clinic_c', o12 = PS('armSling', { seated: 1, furn: false, ex: 'flat' }), q12 = seated(KL, 'patHip', 'hero', 'sw317', o12, 1), p12 = q12.p, z12 = X.headZ(p12, 420), tC = c8 + 0.1;
+  const KL = 'clinic_c', o12 = PS('armSling', { seated: 1, furn: false, ex: 'flat' }), q12 = seated(KL, 'patHip', 'hero', 'sw317', o12, 1), p12 = q12.p, z12 = X.headZ(p12, 340), tC = c8 + 0.1;
   const castOn = (g, tl, v, t) => { const u = t - (c8 - 1), E = X.jointAt(p12, 'sw317', u, q12.o, 'EF'), Wr = X.jointAt(p12, 'sw317', u, q12.o, 'WF'); B.castFx(g, E, Wr, p12.r, ss((t - tC) / 0.25)); };
-  X.shot(KL, c8, c9, { label: '8 he gets a cast that has to stay dry (clinic: he sits on the table, arm in a sling, a white cast on the forearm)', cam: push(c8, c9, p12.hx + 0.3 * p12.r, p12.hy + 1.2 * p12.r, z12 * 0.95, 1.08),
+  X.shot(KL, c8, c9, { label: '8 he gets a cast that has to stay dry (clinic: he sits on the table, arm in a sling, a white cast on the forearm)', cam: push(c8, c9, p12.hx + 0.3 * p12.r, p12.hy + 1.2 * p12.r, z12 * 0.92, 1.05),
     people: [{ ...X.who('me', p12, [[c8 - 1, 'sw317', q12.o]]), yaw: 0.4 }], fore: [castOn] });
   // ---------- 9a "Now he showers with his arm" (bed_teen_a): on the bed edge he pulls a plastic bag over his cast arm ----------
   const BA = 'bed_teen_a', o13 = PS('sitChair', { seated: 1, furn: false, ex: 'flat', sw: 0.5 }), q13 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw317', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 350);
