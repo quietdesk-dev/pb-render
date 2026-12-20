@@ -64,7 +64,7 @@ export default function spec() {
   // ---------- V7a "Doctors slide a tube into her chest" (er_adult_b): she lies in bed, the doctor holds the tube ----------
   const EA = 'er_adult_b', o7 = PS('lieBed', { ex: 'pain' }), oT = PS('holdUp', { prop: 'tube285', ex: 'focus', at: 0.2 }), pp = X.place(EA, 'head', 'hero', 'sw285', o7, 0.25, 1), pd = X.place(EA, [800, pt(EA, 'doc')[1], ppm(EA, 'doc')], 'doc', 'sw285', oT, 0.25, 1);
   const zD2 = min(X.headZ(pd, 400), 1080 / (abs(pp.hx - pd.hx) + 3.2 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
-  X.shot(EA, c11, c12, { label: '7a doctors slide a tube into her chest (ER bed, the doctor with the tube)', cam: push(c11, c12, pp.hx + 0.5 * (pd.hx - pp.hx), pp.hy + 1.1 * pd.r, Math.max(zD2, X.headZ(pp, 340)), 1.05),
+  X.shot(EA, c11, c12, { label: '7a doctors slide a tube into her chest (ER bed, the doctor with the tube)', cam: push(c11, c12, pp.hx + 0.5 * (pd.hx - pp.hx), pp.hy + 1.1 * pd.r, Math.max(zD2, X.headZ(pp, 300)), 1.05),
     people: [X.who('doc', pd, [[c11 - 1, 'sw285', oT]], { clipBelow: pt(EA, 'bedEdge')[1] }), { ...X.who('me', pp, [[c11 - 1, 'sw285', o7]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }], fore: [layer(EA, 'mid')] });
   // ---------- V7b "so she can breathe again." (er2_c): propped up in the bed, pointing at her chest, relieved ----------
   const o8 = PS('point', { seated: 1, furn: false, bed: 1, ex: 'worried' }), q8 = X.place(E2, 'head', 'hero', 'pose', o8, 0.25, 1), hd8 = pt(E2, 'head'), p8 = X.place(E2, [hd8[0] - 0.4 * q8.r, hd8[1] - 1.7 * q8.r, ppm(E2, 'head')], 'hero', 'sw285', o8, 0.25, 1), z8 = X.headZ(p8, 450); sit(E2, { p: p8, act: 'sw285', o: o8 });
