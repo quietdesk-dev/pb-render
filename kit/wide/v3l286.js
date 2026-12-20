@@ -1,5 +1,5 @@
 // kit/wide/v3l286.js (W6i 12-20, K2): s286 "What If You Ate a Grilled Hot Dog". Poses ONLY from the K2/K3 pose kit, clean cuts (no pans, no orbits), no same pose back to back. Models: v3l278.js, v3l274.js, v3l282.js.
-// Shots (who: pose): 1 yard_a hero eat | 2 er2_c hero lieBed (flash) | 3a yard_b dad holdUp (brush) | 3b board: scrubbing | 4 board: the bristle snaps, hides in the hot dog | 5a bed_teen_b hero lieBed | 5b board: belly stab |
+// Shots (who: pose): 1 yard_a hero eat | 2 er2_c hero lieBed (flash) | 3a yard_b dad holdUp (brush) | 3b board: scrubbing | 4a yard_b dad point + bristle ping | 4b board: it hides in the hot dog | 5a bed_teen_b hero lieBed | 5b board: belly stab |
 //   6 bath_m hero clutchStomach | 7a er2_a hero point (propped) | 7b board: scan | 8 er_adult_b hero lieBed + doc holdUp (tongs) | 9a kitchen_e dad holdUp (brush) | 9b board: old brush |
 //   10 kitchen_b hero handsFace (seated) alone, the brush on the table + Father's Day card (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
@@ -44,7 +44,7 @@ export default function spec() {
   // ---- word times ----
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = w(2, 'scrubs') - 0.05, c4 = L0(3), c5 = L0(4), c6 = w(4, 'stabs') - 0.05, c7 = L0(5), c8 = L0(6), c9 = w(6, 'wire') - 0.05, c10 = L0(7), c11 = L0(8), c12 = w(8, 'old') - 0.05, c13 = L0(9);
   // ---------- V1 FRAME 0 "This guy ate a hot dog" (yard_a): seated at the gingham table, biting a hot dog, big ----------
-  const YA = 'yard_a', o1 = PS('eat', { prop: 'hotdog286', at: 0.2, bites: 1, ex: 'happy' }), q1 = seated(YA, 'tblHip', 'hero', 'sw286', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
+  const YA = 'yard_a', o1 = PS('eat', { prop: 'hotdog286', at: -0.5, bites: 1, ex: 'happy' }), q1 = seated(YA, 'tblHip', 'hero', 'sw286', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
   X.shot(YA, 0, c1, { label: '1 he bites a hot dog at the cookout table (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05),
     people: [X.who('me', p1, [[-1, 'sw286', q1.o]])], fore: [layer(YA, 'patio')] });
   // ---------- V2 "and needed surgery." (er2_c flash-forward): in the ER bed, in pain ----------
@@ -55,9 +55,16 @@ export default function spec() {
   const YB = 'yard_b', o3 = PS('holdUp', { prop: 'brush286', ex: 'happy' }), p3 = standOn(X, YB, 'cook', 'dad', 'sw286', o3, 1), z3 = X.headZ(p3, 400);
   X.shot(YB, c2, c3, { label: '3a the dad holds up the wire brush at the griddle', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('dad', p3, [[c2 - 1, 'sw286', o3]])], fore: [layer(YB, 'grill')] });
-  // ---------- V3b + V4 "scrubs the grill with a wire brush. A tiny wire snaps off and hides in his hot dog." [ONE board: the brush scrubs, a bristle snaps off, the hot dog goes over it, the bun shuts, the x-ray ring] ----------
-  const tSnap = w(3, 'snaps') - c3, tDog = w(3, 'hides') - c3 - 0.25, tShut = w(3, 'hot') - c3 + 0.05;
-  X.board(B.snapBoard, c3, c5, { label: '3b board: the brush scrubs, the bristle snaps off and hides in the hot dog', bg: '#C8501E', diagram: false, o: { snap: tSnap, dog: tDog, shut: tShut }, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c5, 540, 985, 1.05]], false) });
+  // ---------- V3b "scrubs the grill with a wire brush." [board]: the brush scrubs the grate ----------
+  const c4a = w(3, 'tiny') - 0.05, c4b = w(3, 'hides') - 0.15;
+  X.board(B.brushBoard, c3, c4a, { label: '3b board: the brush scrubs the grill', bg: '#C8501E', diagram: false, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4a, 540, 975, 1.05]], false) });
+  // ---------- V4a "A tiny wire snaps off and" (yard_b): the dad points at the grill; a bristle pings off the griddle and lands on a hot dog ----------
+  const o4 = PS('point', { ex: 'worried' }), p4 = standOn(X, YB, 'cook', 'dad', 'sw286', o4, 1), z4 = X.headZ(p4, 380), gd = pt(YB, 'griddle'), tSn = w(3, 'snaps') + 0.02;
+  const ping = (g, a, b, t) => { const k = (t - tSn) / 0.8; if (k < 0 || k > 1) return; const r = p4.r, x = gd[0] + (-0.2 + 1.4 * k) * r, y = gd[1] - 0.6 * r - 1.6 * r * sin(k * PI) * (1 - 0.1 * k); g.save(); g.translate(x, y); g.rotate(k * 11); g.strokeStyle = '#120E18'; g.lineWidth = 0.2 * r; g.lineCap = 'round'; g.beginPath(); g.moveTo(-0.45 * r, 0); g.lineTo(0.45 * r, 0); g.stroke(); g.strokeStyle = '#FFFFFF'; g.lineWidth = 0.1 * r; g.stroke(); g.restore(); };
+  X.shot(YB, c4a, c4b, { label: '4a the dad points at the grill, a bristle pings off', cam: push(c4a, c4b, p4.hx + 0.3 * p4.r, p4.hy + 1.5 * p4.r, z4 * 0.97, 1.05),
+    people: [X.who('dad', p4, [[c4a - 1, 'sw286', o4]])], fore: [layer(YB, 'grill'), ping] });
+  // ---------- V4b "hides in his hot dog." [board]: the wire lies on the grate, the hot dog goes over it, the bun shuts, the x-ray ring ----------
+  X.board(B.snapBoard, c4b, c5, { label: '4b board: the wire hides in the hot dog', bg: '#C8501E', diagram: false, o: { snap: -3, dog: 0.15, shut: 0.7 }, cam: X.KC(c4b, [[c4b, 540, 960, 1.0], [c5, 540, 975, 1.04]], false) });
   // ---------- V5a "That night, a sharp pain" (bed_teen_b): in bed, shoulders + arms above the blanket, winces ----------
   const BB = 'bed_teen_b', o5 = PS('lieBed', { ex: 'asleep' }), p5 = X.place(BB, 'lieHead', 'hero', 'sw286', o5, 0.25, 1), z5 = X.headZ(p5, 400);
   X.shot(BB, c5, c6, { label: '5a that night, in bed, a sharp pain', cam: push(c5, c6, p5.hx + 0.5 * p5.r, p5.hy + 1.2 * p5.r, z5 * 0.97, 1.05),
@@ -104,7 +111,7 @@ export default function spec() {
   const card = (g, a, b, t) => { const k = ss((t - tCard) / 0.2), cx = p10.hx + 0.4 * r10, cy = p10.hy - 2.3 * r10, W = 4.2 * r10, H = 1.5 * r10; if (k <= 0) return;
     g.save(); g.translate(cx, cy); g.rotate(-0.04); g.scale(k, k); g.fillStyle = 'rgba(0,0,0,0.3)'; g.beginPath(); g.roundRect(-W / 2 + 6, -H / 2 + 8, W, H, 16); g.fill(); g.fillStyle = '#120E18'; g.beginPath(); g.roundRect(-W / 2 - 5, -H / 2 - 5, W + 10, H + 10, 20); g.fill(); g.fillStyle = '#FFD84A'; g.beginPath(); g.roundRect(-W / 2, -H / 2, W, H, 16); g.fill();
     fitText(g, 'Happy', 0, -0.26 * H, W * 0.8, H * 0.3, { col: '#2A1A10' }); fitText(g, "FATHER'S DAY", 0, 0.2 * H, W * 0.88, H * 0.42, { col: '#E8283A', stroke: ['#2A1A10', 6] }); g.restore(); };
-  X.shot(KB, c13, END, { label: "10 the punchline: his hands on his cheeks, the brush on the table, FATHER'S DAY", cam: push(c13, END, cx10, cy10 - 0.4 * r10, z10 * 0.97, 1.03),
+  X.shot(KB, c13, END, { label: "10 the punchline: his hands on his cheeks, the brush on the table, FATHER'S DAY", cam: push(c13, END, cx10, cy10 - 0.4 * r10, z10 * 0.95, 1.14),
     people: [X.who('me', p10, [[c13 - 1, 'sw286', q10.o]])], fore: [layer(KB, 'mid'), brushT, card] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['hot', 'dog', 'surgery', 'dad', 'wire', 'brush', 'snaps', 'hides', 'pain', 'stabs', 'straight', 'scan', 'gut', 'pull', 'patch', 'hole', 'grill', 'gave', "father's", 'day'], yAt: () => 1480 });
