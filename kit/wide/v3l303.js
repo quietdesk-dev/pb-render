@@ -1,7 +1,7 @@
 // kit/wide/v3l303.js (W7b 12-20, K2/K3): s303 "What If You Stretched Too Hard in Bed". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice. Models: v3l302.js (bed + seated bed edge), v3l289.js (family cast, boards), v3l288.js (bed_door foot layer).
-// Shots (who: pose): 1a bed_teen_b hero lieBed (frame 0, stretching in bed) | 1b bed_teen_a hero shocked (seated, leg locked) | 2a bed_door hero handsOnHead (big morning stretch) | 2b board foot points |
-//   3a board calf knot | 3b bed_teen_b hero lieBed (wide, gritting teeth) | 4 kitchen_e mom shocked | 5 living_b dad holdUp(bat) | 6a board mom pulls the toes back | 6b bed_teen_a hero shrug (seated, relief) |
+// Shots (who: pose): 1a bed_teen_b hero lieBed (frame 0, stretching in bed) | 1b bed_door hero shocked (leg locked) | 2a bed_teen_a hero cheer? see below (big morning stretch) | 2b board foot points |
+//   3a bed_teen_b hero lieBed (wide, gritting teeth) | 3b board calf knot | 4 kitchen_e mom shocked | 5 living_b dad holdUp(bat) | 6a board mom pulls the toes back | 6b bed_teen_a hero shrug (seated, relief) |
 //   7 street_c hero walk (penguin) | 8 class_a hero point (seated) | 9a bed_teen_b dad lieBed (next morning) | 9b bed_door hero holdUp(bat) deadpan, big + AAAAH! (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
@@ -27,40 +27,42 @@ export default function spec() {
   const BB = 'bed_teen_b', o1 = PS('lieBed', { ex: 'tired', sw: 1.6 }), p1 = X.place(BB, 'lieHead', 'hero', 'sw303', o1, 0.25, 1), z1 = X.headZ(p1, 420);
   X.shot(BB, 0, c1, { label: '1a he stretches in bed (frame 0: in bed, head rolling back, arms above the blanket)', cam: push(0, c1, p1.hx + 1.0 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.06),
     people: [{ ...X.who('me', p1, [[-1, 'sw303', o1]], { clipBelow: p1.hy + 1.5 * p1.r }), front: true }], fore: [layer(BB, 'blanket')] });
-  // ---------- V1b "and his leg locked up." (bed_teen_a): on the bed edge, jumping back, wincing ----------
-  const BA = 'bed_teen_a', o2 = PS('shocked', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q2 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw303', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 400);
-  X.shot(BA, c1, c2, { label: '1b and his leg locked up (bed edge: startled, wincing)', cam: push(c1, c2, p2.hx + 0.2 * p2.r, p2.hy + 1.5 * p2.r, z2 * 0.97, 1.05),
-    people: [X.who('me', p2, [[c1 - 1, 'sw303', q2.o]])], fore: [layer(BA, 'mid')] });
-  // ---------- V2a "He wakes up and does a huge stretch," (bed_door): at the foot of the bed, hands up behind his head, a big yawn-stretch ----------
-  const BD = 'bed_door', ftD = pt(BD, 'footTop')[1], o3 = PS('handsOnHead', { at: 0.2, ex: 'tired' }), p3 = X.place(BD, 'momHead', 'hero', 'sw303', o3, 0.25, 1), z3 = X.headZ(p3, 400);
-  X.shot(BD, c2, c2b, { label: '2a he wakes up and does a huge stretch (at the foot of the bed: arms up, a big yawn)', cam: push(c2, c2b, p3.hx, p3.hy + 1.3 * p3.r, z3 * 0.9, 1.06),
-    people: [X.who('me', p3, [[c2 - 1, 'sw303', o3]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot')] });
+  // ---------- V1b "and his leg locked up." (bed_door): standing at the foot of the bed, jumping back, wincing ----------
+  const BD = 'bed_door', ftD = pt(BD, 'footTop')[1], o2 = PS('shocked', { at: 0.1, ex: 'pain' }), p2 = X.place(BD, 'momHead', 'hero', 'sw303', o2, 0.25, 1), z2 = X.headZ(p2, 400);
+  X.shot(BD, c1, c2, { label: '1b and his leg locked up (at the foot of the bed: startled, wincing)', cam: push(c1, c2, p2.hx + 0.2 * p2.r, p2.hy + 1.4 * p2.r, z2 * 0.95, 1.05),
+    people: [X.who('me', p2, [[c1 - 1, 'sw303', o2]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot')] });
+  // ---------- V2a "He wakes up and does a huge stretch," (bed_teen_a): sitting on the bed edge, fists up, a big stretch ----------
+  const BA = 'bed_teen_a', o3 = PS('cheer', { seated: 1, furn: false, at: 0.2, ex: 'tired' }), q3 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw303', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 400);
+  X.shot(BA, c2, c2b, { label: '2a he wakes up and does a huge stretch (bed edge: arms up, a big yawn)', cam: push(c2, c2b, p3.hx + 0.2 * p3.r, p3.hy + 1.6 * p3.r, z3 * 0.9, 1.06),
+    people: [X.who('me', p3, [[c2 - 1, 'sw303', q3.o]])], fore: [layer(BA, 'mid')] });
   // ---------- V2b [board] "toes pointed like a ballerina." ----------
   X.board(B.footBoard, c2b, c3, { label: '2b board: the foot flexes, then points hard like a ballerina', bg: '#FFD6EA', diagram: false, o: { skin: SK }, cam: X.KC(c2b, [[c2b, 540, 960, 1.0], [c3, 540, 975, 1.05]], false) });
-  // ---------- V3a [board] "His calf muscle squeezes into" ----------
-  X.board(B.calfBoard, c3, c3b, { label: '3a board: the calf muscle bunches up into a hard knot', bg: '#FF8A8A', diagram: false, o: { skin: SK }, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c3b, 540, 975, 1.04]], false) });
-  // ---------- V3b "a rock-hard knot and won't let go." (bed_teen_b, wide): in bed, gritting his teeth ----------
+  // ---------- V3a "His calf muscle squeezes into" (bed_teen_b, wide): in bed, wincing, a hand-free grimace ----------
   const o4 = PS('lieBed', { ex: 'pain', sw: 0.4 }), p4 = X.place(BB, 'lieHead', 'hero', 'sw303', o4, 0.25, 1), z4 = X.headZ(p4, 280);
-  X.shot(BB, c3b, c4, { label: "3b a rock-hard knot and won't let go (bed, wide: gritting his teeth)", cam: push(c3b, c4, p4.hx + 2.4 * p4.r, p4.hy + 1.6 * p4.r, z4 * 0.97, 1.05),
-    people: [{ ...X.who('me', p4, [[c3b - 1, 'sw303', o4]], { clipBelow: p4.hy + 1.5 * p4.r }), front: true }], fore: [layer(BB, 'blanket')] });
+  X.shot(BB, c3, c3b, { label: '3a his calf muscle squeezes (bed, wide: wincing)', cam: push(c3, c3b, p4.hx + 2.4 * p4.r, p4.hy + 1.6 * p4.r, z4 * 0.97, 1.05),
+    people: [{ ...X.who('me', p4, [[c3 - 1, 'sw303', o4]], { clipBelow: p4.hy + 1.5 * p4.r }), front: true }], fore: [layer(BB, 'blanket')] });
+  // ---------- V3b [board] "a rock-hard knot and won't let go." ----------
+  X.board(B.calfBoard, c3b, c4, { label: "3b board: the calf muscle bunches up into a hard rock-hard knot, won't let go", bg: '#FF8A8A', diagram: false, o: { skin: SK }, cam: X.KC(c3b, [[c3b, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- V4 "He screams so loud the whole house wakes up." (kitchen_e): mom at the fridge jumps ----------
   const KE = 'kitchen_e', o5 = PS('shocked', { at: 0.15, ex: 'shocked' }), p5 = X.place(KE, 'fridgeHead', 'mom', 'sw303', o5, 0.25, 1), z5 = X.headZ(p5, 380);
   X.shot(KE, c4, c5, { label: 'V4 he screams so loud the whole house wakes up (mom at the fridge jumps back)', cam: push(c4, c5, p5.hx, p5.hy + 1.3 * p5.r, z5 * 0.97, 1.06),
     people: [X.who('mom', p5, [[c4 - 1, 'sw303', o5]])] });
   // ---------- V5 "His dad runs in holding a baseball bat." (living_b): dad in the living room, the bat up, charging ----------
-  const LB = 'living_b', o6 = PS('holdUp', { prop: 'bat303', at: 0.1, ex: 'determined' }), p6 = standOn(X, LB, 'stand', 'dad', 'sw303', o6, 1), z6 = X.headZ(p6, 340);
+  const LB = 'living_b', o6 = PS('holdUp', { prop: 'bat303', at: 0.1, ex: 'determined' }), p6 = standOn(X, LB, 'behind', 'dad', 'sw303', o6, 1), z6 = X.headZ(p6, 340);
   X.shot(LB, c5, c6, { label: 'V5 his dad runs in holding a baseball bat (living room, the bat up, charging)', cam: X.KC(c5, [[c5, p6.hx + 0.3 * p6.r, p6.hy + 1.9 * p6.r, z6 * 0.8], [c6, p6.hx + 0.1 * p6.r, p6.hy + 1.5 * p6.r, z6 * 1.0]]),
-    people: [X.who('dad', p6, [[c5 - 1, 'sw303', o6]])] });
+    people: [X.who('dad', p6, [[c5 - 1, 'sw303', o6]])], fore: [layer(LB, 'couch')] });
   // ---------- V6a [board] "His mom pulls his toes back toward his knee," ----------
   X.board(B.pullBoard, c6, c6b, { label: '6a board: mom pulls his toes back toward his knee, the knot melts', bg: '#BFF0D2', diagram: false, o: { skin: SK }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c6b, 540, 975, 1.05]], false) });
   // ---------- V6b "and the knot lets go." (bed_teen_a): on the bed edge, a relieved shrug ----------
   const o7 = PS('shrug', { seated: 1, furn: false, at: 0.1, hold: 1.2, ex: 'happy' }), q7 = seated(BA, X.proj(BA, [0.25, 0.54, -1.08]), 'hero', 'sw303', o7, -1), p7 = q7.p, z7 = X.headZ(p7, 330);
   X.shot(BA, c6b, c7, { label: 'V6b and the knot lets go (bed edge, the other side: a relieved shrug)', cam: push(c6b, c7, p7.hx - 0.5 * p7.r, p7.hy + 1.2 * p7.r, z7 * 0.92, 1.06),
     people: [X.who('me', p7, [[c6b - 1, 'sw303', q7.o]])], fore: [layer(BA, 'mid')] });
-  // ---------- V7 "All day, his calf is so sore he walks like a penguin." (street_c): a stiff, slow waddle along the sidewalk ----------
-  const SC = 'street_c', o8 = PS('walk', { rate: 0.5, ex: 'pain', swing: 0.2 }), p8 = standOn(X, SC, 'walk', 'hero', 'sw303', o8, 1), z8 = X.headZ(p8, 330);
-  X.shot(SC, c7, c8, { label: 'V7 all day his calf is sore, he walks like a penguin (sidewalk, a stiff slow waddle)', cam: push(c7, c8, p8.hx + 0.2 * p8.r, p8.hy + 1.9 * p8.r, z8 * 0.97, 1.05),
-    people: [X.who('me', p8, [[c7 - 1, 'sw303', o8]])] });
+  // ---------- V7 "All day, his calf is so sore he walks like a penguin." (street_c): a stiff, slow waddle along the sidewalk, the camera follows ----------
+  const SC = 'street_c', R8 = PS('walk', { rate: 0.3, ex: 'pain', swing: 0.2 }), T8 = c7 - 0.3, p8 = (() => { const p = standOn(X, SC, 'walk', 'hero', 'pose', R8, 1); const dx = -430; p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; })(), z8 = X.headZ(p8, 330);
+  const hx8 = (t) => { const J = X.jointAt(p8, 'pose', t - T8, R8, 'Hd'), d = (ACTIONS.pose(t - T8, R8).dx || 0) * p8.f * p8.sc; return J[0] + d; };
+  const cx8 = (t) => max(620, min(1000, hx8(t) + 0.3 * p8.r)), kf8 = []; for (let t = c7; t < c8; t += 0.3) kf8.push([t, cx8(t), p8.hy + 1.9 * p8.r, z8 * (0.97 + 0.02 * (t - c7))]); kf8.push([c8, cx8(c8), p8.hy + 1.9 * p8.r, z8 * 1.03]);
+  X.shot(SC, c7, c8, { label: 'V7 all day his calf is sore, he walks like a penguin (sidewalk, a stiff slow waddle, the camera follows)', cam: X.KC(c7, kf8),
+    people: [X.who('me', p8, [[T8, 'sw303', R8]])] });
   // ---------- V8 "He tells everyone at school it was a sports injury." (class_a): at his desk, pointing at his leg, proud ----------
   const CA = 'class_a', o9 = PS('point', { seated: 1, furn: false, at: 0.15, ex: 'happy' }), q9 = seated(CA, 'hip', 'hero', 'sw303', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 380);
   X.shot(CA, c8, c9, { label: 'V8 he tells everyone at school it was a sports injury (class: at his desk, proudly pointing)', cam: push(c8, c9, p9.hx + 0.3 * p9.r, p9.hy + 1.5 * p9.r, z9 * 0.97, 1.05),
@@ -71,9 +73,10 @@ export default function spec() {
     people: [{ ...X.who('dad', p10, [[c9 - 1, 'sw303', o10]], { clipBelow: p10.hy + 1.5 * p10.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- V9b THE PUNCHLINE "Same scream." (bed_door): the hero at the foot of the bed, big and deadpan, the bat in hand, AAAAH! over the dad's room ----------
   const o11 = PS('holdUp', { prop: 'bat303', at: 0.1, ex: 'flat' }), p11 = X.place(BD, 'momHead', 'hero', 'sw303', o11, 0.25, -1), z11 = X.headZ(p11, 420);
-  const scream = (g, a, b, t) => { const k = ss((t - c9b) / 0.15); if (k <= 0) return; g.save(); g.translate(p11.hx - 3.4 * p11.r, p11.hy - 1.6 * p11.r); g.scale(k, k); g.rotate(-0.08);
-    g.fillStyle = '#FFFFFF'; g.strokeStyle = '#120e18'; g.lineWidth = 12; g.beginPath(); g.roundRect(-300, -110, 600, 220, 70); g.fill(); g.stroke(); g.fillStyle = '#E02A2A'; fitText(g, 'AAAAAH!', -270, -85, 540, 170, { font: '900 {px}px "Arial Black", Arial' }); g.restore(); };
-  X.shot(BD, c9b, END, { label: 'V9b PUNCHLINE: same scream (the hero at the foot of the bed, big and deadpan, the bat in his hand; AAAAAH! from the dad)', cam: push(c9b, END, p11.hx - 0.6 * p11.r, p11.hy + 1.1 * p11.r, z11 * 0.95, 1.06),
+  const cam9 = (t) => { const k = ss((t - c9b) / (END - c9b)), zc = z11 * 0.95 * (1 + 0.06 * k); return [p11.hx - 0.6 * p11.r, p11.hy + 1.1 * p11.r, zc]; };
+  const scream = (g, a, b, t) => { const k = ss((t - c9b) / 0.15); if (k <= 0) return; const [cx, cy, zc] = cam9(t), sx = 330, sy = 380; g.save(); g.translate(cx + (sx - 540) / zc, cy + (sy - 960) / zc); g.scale(k / zc, k / zc); g.rotate(-0.08);
+    g.fillStyle = '#FFFFFF'; g.strokeStyle = '#120e18'; g.lineWidth = 10; g.beginPath(); g.roundRect(-250, -90, 500, 180, 60); g.fill(); g.stroke(); g.fillStyle = '#E02A2A'; fitText(g, 'AAAAAH!', -225, -68, 450, 136); g.restore(); };
+  X.shot(BD, c9b, END, { label: 'V9b PUNCHLINE: same scream (the hero at the foot of the bed, big and deadpan, the bat in his hand; AAAAAH! from the dad)', cam: X.KC(c9b, [[c9b, ...cam9(c9b)], [END, ...cam9(END)]]),
     people: [X.who('me', p11, [[c9b - 1, 'sw303', o11]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot'), scream] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['stretched', 'locked', 'stretch', 'ballerina', 'knot', 'screams', 'bat', 'penguin', 'injury', 'scream'], yAt: () => 1480 });
