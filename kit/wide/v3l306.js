@@ -1,7 +1,7 @@
 // kit/wide/v3l306.js (W7f 12-20, K2/K3): s306 "What If You Touched Your Cold Sore". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face/lean), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. Models: v3l296.js (rings, seated, ER flash), v3l293.js (car_ps rider, bed_teen_a seat), v3l303.js (class_a).
 // Shots (who: pose): 1a bath_m hero point + ring lip/sore (frame 0) | 1b er2_c hero lieBed (flash) | 2 bed_teen_a hero phone (seated, looks at the sore on the phone) | 3 class_a hero handsFace (seated) | 4 board eye + virus |
-//   5 living_a hero sitCouch (seated, squinting, a bright glow) | 6 car_ps hero winceHand | 7 clinic_c hero sitChair + doc talk | 8 kitchen_e hero stand + mom holdUp drops | 9 bed_teen_a hero wave BIG in oven mitts (the punchline).
+//   5 living_a hero sitCouch (seated, squinting, a bright glow) | 6 car_ps hero winceHand | 7 clinic_c hero sitChair + doc talk | 8 kitchen_e hero stand + mom holdUp drops | 9 bed_teen_a hero armsCrossed BIG in oven mitts (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards306.js';
@@ -60,13 +60,13 @@ export default function spec() {
   // ---------- V8 "Eye drops and pills stop it before it does." (kitchen_e): mom holds up the eye-drop bottle, he stands with his head tipped back ----------
   const KE = 'kitchen_e', o8 = PS('stand', { ex: 'worried', hd: -0.12 }), p8 = X.place(KE, 'fridgeHead', 'hero', 'sw306', o8, 0.25, -1), fh = pt(KE, 'fridgeHead');
   const o8m = PS('holdUp', { prop: 'drops306', ex: 'happy', at: 0.1 }), pM = X.place(KE, [fh[0] - 2.2 * p8.r, fh[1] - 0.15 * p8.r, ppm(KE, 'fridgeHead')], 'mom', 'sw306', o8m, 0.25, 1);
-  const z8 = min(X.headZ(p8, 360), 1080 / (abs(p8.hx - pM.hx) + 5.0 * p8.r)), cx8 = (p8.hx + pM.hx) / 2, cy8 = min(p8.hy + 1.2 * p8.r, 2850 - 960 / (1.08 * z8 * 0.97 * 1.05));
+  const z8 = min(X.headZ(p8, 360), 1080 / (abs(p8.hx - pM.hx) + 5.0 * p8.r)), cx8 = (p8.hx + pM.hx) / 2, cy8 = p8.hy + 0.05 * p8.r;
   X.shot(KE, c8, c9, { label: '8 eye drops and pills stop it (kitchen: mom holds up the eye-drop bottle, he stands, head tipped back)', cam: push(c8, c9, cx8, cy8, z8 * 0.97, 1.05),
     people: [X.who('mom', pM, [[c8 - 1, 'sw306', o8m]]), X.who('me', p8, [[c8 - 1, 'sw306', o8]])] });
   // ---------- V9 THE PUNCHLINE "Now he sleeps with oven mitts on, so he can't touch his face." (bed_teen_a): he sits on the bed deadpan, BIG, giant oven mitts on both hands ----------
-  const o9 = PS('wave', { seated: 1, furn: false, at: 0.1, ex: 'flat' }), q9 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw306', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 420), tM = w(9, 'oven') - 0.15;
-  const mitts = (g, a, b, t) => { const k = ss((t - tM) / 0.2); if (k <= 0) return; for (const [J, d] of [['CB', -1], ['CF', 1]]) { const H = X.jointAt(p9, 'sw306', t - (c9 - 1), q9.o, J); B.mitt(g, H[0], H[1] - 0.15 * p9.r, p9.r * 1.6, d, k); } };
-  X.shot(BA, c9, END, { label: '9 PUNCHLINE: he sleeps with oven mitts on so he cannot touch his face (bed edge, wide: deadpan, BIG, a giant oven mitt on each hand, one waving)', cam: push(c9, END, p9.hx + 0.2 * p9.r, p9.hy + 1.9 * p9.r, z9 * 0.9, 1.03),
+  const o9 = PS('armsCrossed', { seated: 1, furn: false, at: 0.1, ex: 'flat' }), q9 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw306', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 420), tM = w(9, 'oven') - 0.15;
+  const mitts = (g, a, b, t) => { const k = ss((t - tM) / 0.2); if (k <= 0) return; for (const [J, d] of [['CB', -1], ['CF', 1]]) { const H = X.jointAt(p9, 'sw306', t - (c9 - 1), q9.o, J); B.mitt(g, H[0], H[1] - 0.15 * p9.r, p9.r * 1.35, d, k); } };
+  X.shot(BA, c9, END, { label: '9 PUNCHLINE: he sleeps with oven mitts on so he cannot touch his face (bed edge, wide: deadpan, BIG, a giant oven mitt on each hand, arms crossed)', cam: push(c9, END, p9.hx + 0.2 * p9.r, p9.hy + 1.9 * p9.r, z9 * 0.9, 1.03),
     people: [X.who('me', p9, [[c9 - 1, 'sw306', q9.o]])], fore: [mitts] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['sore', 'blind', 'poking', 'finger', 'virus', 'burn', 'blurry', 'scar', 'drops', 'mitts'], yAt: (t) => (t >= c9 ? 1250 : 1480) });
