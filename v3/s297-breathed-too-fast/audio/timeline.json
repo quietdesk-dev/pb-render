@@ -1,0 +1,632 @@
+{
+ "s297_001": {
+  "start": 0.0,
+  "end": 3.755,
+  "onsets": [],
+  "text": "This girl breathed so fast, her hands locked up. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "breathed",
+    0.576,
+    0.951
+   ],
+   [
+    "so",
+    1.026,
+    1.201
+   ],
+   [
+    "fast,",
+    1.301,
+    1.651
+   ],
+   [
+    "her",
+    1.701,
+    1.776
+   ],
+   [
+    "hands",
+    1.826,
+    2.101
+   ],
+   [
+    "locked",
+    2.151,
+    2.426
+   ],
+   [
+    "up.",
+    2.476,
+    2.68
+   ],
+   [
+    "Here's",
+    2.976,
+    3.226
+   ],
+   [
+    "why.",
+    3.301,
+    3.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s297_002": {
+  "start": 3.755,
+  "end": 6.755,
+  "onsets": [],
+  "text": "The teacher hands out a test she forgot to study for.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.051,
+    4.101
+   ],
+   [
+    "teacher",
+    4.151,
+    4.476
+   ],
+   [
+    "hands",
+    4.526,
+    4.751
+   ],
+   [
+    "out",
+    4.776,
+    4.901
+   ],
+   [
+    "a",
+    4.926,
+    4.951
+   ],
+   [
+    "test",
+    5.026,
+    5.326
+   ],
+   [
+    "she",
+    5.376,
+    5.451
+   ],
+   [
+    "forgot",
+    5.501,
+    5.801
+   ],
+   [
+    "to",
+    5.826,
+    5.876
+   ],
+   [
+    "study",
+    5.926,
+    6.176
+   ],
+   [
+    "for.",
+    6.251,
+    6.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s297_003": {
+  "start": 6.755,
+  "end": 9.875,
+  "onsets": [],
+  "text": "Her heart pounds, and she starts breathing faster and faster.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    6.826,
+    6.901
+   ],
+   [
+    "heart",
+    6.951,
+    7.15
+   ],
+   [
+    "pounds,",
+    7.276,
+    7.726
+   ],
+   [
+    "and",
+    7.776,
+    7.851
+   ],
+   [
+    "she",
+    7.901,
+    7.976
+   ],
+   [
+    "starts",
+    8.026,
+    8.29
+   ],
+   [
+    "breathing",
+    8.351,
+    8.676
+   ],
+   [
+    "faster",
+    8.751,
+    9.176
+   ],
+   [
+    "and",
+    9.226,
+    9.301
+   ],
+   [
+    "faster.",
+    9.376,
+    9.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s297_004": {
+  "start": 9.875,
+  "end": 13.915,
+  "onsets": [],
+  "text": "Breathing that fast blows out too much of a gas her body needs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Breathing",
+    10.326,
+    10.651
+   ],
+   [
+    "that",
+    10.701,
+    10.876
+   ],
+   [
+    "fast",
+    10.951,
+    11.301
+   ],
+   [
+    "blows",
+    11.351,
+    11.626
+   ],
+   [
+    "out",
+    11.651,
+    11.81
+   ],
+   [
+    "too",
+    11.901,
+    12.001
+   ],
+   [
+    "much",
+    12.051,
+    12.251
+   ],
+   [
+    "of",
+    12.301,
+    12.326
+   ],
+   [
+    "a",
+    12.326,
+    12.426
+   ],
+   [
+    "gas",
+    12.426,
+    12.651
+   ],
+   [
+    "her",
+    12.676,
+    12.751
+   ],
+   [
+    "body",
+    12.801,
+    13.076
+   ],
+   [
+    "needs.",
+    13.126,
+    13.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s297_005": {
+  "start": 13.915,
+  "end": 17.845,
+  "onsets": [],
+  "text": "Her fingers tingle, then her hands curl up like claws and won't open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    14.198,
+    14.273
+   ],
+   [
+    "fingers",
+    14.348,
+    14.72
+   ],
+   [
+    "tingle,",
+    14.798,
+    15.173
+   ],
+   [
+    "then",
+    15.248,
+    15.348
+   ],
+   [
+    "her",
+    15.373,
+    15.448
+   ],
+   [
+    "hands",
+    15.498,
+    15.798
+   ],
+   [
+    "curl",
+    15.873,
+    16.098
+   ],
+   [
+    "up",
+    16.123,
+    16.273
+   ],
+   [
+    "like",
+    16.298,
+    16.44
+   ],
+   [
+    "claws",
+    16.573,
+    17.023
+   ],
+   [
+    "and",
+    17.073,
+    17.148
+   ],
+   [
+    "won't",
+    17.198,
+    17.37
+   ],
+   [
+    "open.",
+    17.448,
+    17.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s297_006": {
+  "start": 17.845,
+  "end": 20.435,
+  "onsets": [],
+  "text": "Her friend rushes her to the nurse's office.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    18.273,
+    18.348
+   ],
+   [
+    "friend",
+    18.423,
+    18.698
+   ],
+   [
+    "rushes",
+    18.773,
+    19.073
+   ],
+   [
+    "her",
+    19.098,
+    19.173
+   ],
+   [
+    "to",
+    19.223,
+    19.273
+   ],
+   [
+    "the",
+    19.298,
+    19.348
+   ],
+   [
+    "nurse's",
+    19.398,
+    19.748
+   ],
+   [
+    "office.",
+    19.823,
+    20.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s297_007": {
+  "start": 20.435,
+  "end": 23.845,
+  "onsets": [],
+  "text": "The nurse helps her slow down, one long breath at a time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.698,
+    20.748
+   ],
+   [
+    "nurse",
+    20.798,
+    21.023
+   ],
+   [
+    "helps",
+    21.073,
+    21.298
+   ],
+   [
+    "her",
+    21.323,
+    21.398
+   ],
+   [
+    "slow",
+    21.473,
+    21.748
+   ],
+   [
+    "down,",
+    21.798,
+    22.173
+   ],
+   [
+    "one",
+    22.248,
+    22.423
+   ],
+   [
+    "long",
+    22.473,
+    22.673
+   ],
+   [
+    "breath",
+    22.723,
+    22.948
+   ],
+   [
+    "at",
+    22.973,
+    22.998
+   ],
+   [
+    "a",
+    22.998,
+    23.148
+   ],
+   [
+    "time.",
+    23.148,
+    23.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s297_008": {
+  "start": 23.845,
+  "end": 26.565,
+  "onsets": [],
+  "text": "Ten minutes later, her hands finally open up again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Ten",
+    23.898,
+    24.048
+   ],
+   [
+    "minutes",
+    24.073,
+    24.348
+   ],
+   [
+    "later,",
+    24.398,
+    24.698
+   ],
+   [
+    "her",
+    24.773,
+    24.873
+   ],
+   [
+    "hands",
+    24.923,
+    25.273
+   ],
+   [
+    "finally",
+    25.348,
+    25.773
+   ],
+   [
+    "open",
+    25.823,
+    26.073
+   ],
+   [
+    "up",
+    26.098,
+    26.223
+   ],
+   [
+    "again.",
+    26.248,
+    26.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s297_009": {
+  "start": 26.565,
+  "end": 30.11,
+  "onsets": [],
+  "text": "Then the teacher texts the class: it was only a practice test.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    26.923,
+    27.073
+   ],
+   [
+    "the",
+    27.098,
+    27.148
+   ],
+   [
+    "teacher",
+    27.198,
+    27.523
+   ],
+   [
+    "texts",
+    27.598,
+    27.873
+   ],
+   [
+    "the",
+    27.898,
+    27.948
+   ],
+   [
+    "class:",
+    27.998,
+    28.42
+   ],
+   [
+    "it",
+    28.673,
+    28.723
+   ],
+   [
+    "was",
+    28.748,
+    28.823
+   ],
+   [
+    "only",
+    28.873,
+    29.148
+   ],
+   [
+    "a",
+    29.173,
+    29.198
+   ],
+   [
+    "practice",
+    29.248,
+    29.648
+   ],
+   [
+    "test.",
+    29.698,
+    29.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
