@@ -12,7 +12,7 @@ const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', s: 0.96 };   // a TEEN (school): no beard, no bald head, no glasses
 CAST.hero = { ...HE, kind: 'tee', top: '#3A8FE0', pants: '#2F3A5A' };
 CAST.mom = { ...REAL_CAST.girlA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.hairCol, hair: 'long', kind: 'sweater', top: '#E8704A', pants: '#3A3F5A', s: 1.02 };   // family: his skin + hair
-CAST.dad = { ...REAL_CAST.guyA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.hairCol, hair: 'short', beard: 'stubble', kind: 'polo', top: '#2E8A6A', pants: '#3D4250', s: 1.04 };   // family
+CAST.dad = { ...REAL_CAST.guyA, skin: HE.skin, hair: 'short', hairCol: '#B4B0A8', brow: '#8E8A84', beard: 'tash', beardCol: '#B4B0A8', glasses: '#2A2A30', age: 1, kind: 'sweater', top: '#8A5A3A', pants: '#3D4250', s: 1.12 };   /* OLDER dad (W7c): gray hair, gray mustache, glasses, lines, taller */   // family
 const PS = (pose, o = {}) => ({ pose, ...o });
 // sw303: a kit pose with a small head sway (head only; the arms stay the kit's); sw = sway amount
 ACTIONS.sw303 = (t, o = {}) => { const { sw = 0.2, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); return P; };
@@ -73,8 +73,8 @@ export default function spec() {
     people: [{ ...X.who('dad', p10, [[c9 - 1, 'sw303', o10]], { clipBelow: p10.hy + 1.5 * p10.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- V9b THE PUNCHLINE "Same scream." (bed_door): the hero at the foot of the bed, big and deadpan, the bat in hand, AAAAH! over the dad's room ----------
   const o11 = PS('holdUp', { prop: 'bat303', at: 0.1, ex: 'flat' }), p11 = X.place(BD, 'momHead', 'hero', 'sw303', o11, 0.25, -1), z11 = X.headZ(p11, 420);
-  const scream = (g, a, b, t) => { const k = ss((t - c9b) / 0.15); if (k <= 0) return; const r = p11.r, u = r / 195; g.save(); g.translate(p11.hx + 0.05 * r, p11.hy - 2.25 * r); g.scale(k * u, k * u); g.rotate(-0.06);
-    g.fillStyle = '#FFFFFF'; g.strokeStyle = '#120e18'; g.lineWidth = 10; g.beginPath(); g.roundRect(-225, -78, 450, 156, 56); g.fill(); g.stroke(); g.fillStyle = '#E02A2A'; fitText(g, 'AAAAAH!', -200, -58, 400, 116); g.restore(); };
+  const scream = (g, a, b, t) => { const k = ss((t - c9b) / 0.15); if (k <= 0) return; const r = p11.r, u = r / 195; g.save(); g.translate(p11.hx + 0.35 * r, p11.hy - 1.9 * r); g.scale(k * u, k * u); g.rotate(-0.06);
+    g.fillStyle = '#FFFFFF'; g.strokeStyle = '#120e18'; g.lineWidth = 10; g.beginPath(); g.roundRect(-225, -78, 450, 156, 56); g.fill(); g.stroke(); fitText(g, 'AAAAAH!', 0, 0, 400, 116, { col: '#E02A2A' }); g.restore(); };
   X.shot(BD, c9b, END, { label: 'V9b PUNCHLINE: same scream (the hero at the foot of the bed, big and deadpan, the bat in his hand; AAAAAH! from the dad)', cam: push(c9b, END, p11.hx - 0.6 * p11.r, p11.hy + 1.1 * p11.r, z11 * 0.95, 1.06),
     people: [X.who('me', p11, [[c9b - 1, 'sw303', o11]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot'), scream] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
