@@ -45,9 +45,9 @@ export default function spec() {
   X.shot(LA, c2, c3, { label: '3 on the couch: he needs something', cam: push(c2, c3, p3.hx - 0.2 * p3.r, p3.hy + 1.7 * p3.r, z3 * 0.95, 1.05),
     people: [X.who('me', p3, [[c2 - 1, 'sw279', q3.o]])], fore: [layer(LA, 'table')] });
   // ---------- V4 "from the very top cabinet." (kitchen_c): he stands under the cabinet and looks up at it ----------
-  const KC = 'kitchen_c', o4 = PS('stand', { ex: 'focus' }), p4 = standOn(X, KC, 'counter', 'hero', 'look279', o4, 1), z4 = X.headZ(p4, 300);
-  X.shot(KC, c3, c4, { label: '4 under the top cabinet, looking up', cam: push(c3, c4, p4.hx, p4.hy - 0.5 * p4.r, z4 * 0.95, 1.06),
-    people: [X.who('me', p4, [[c3 - 1, 'look279', o4]])] });
+  const KC = 'kitchen_c', o4 = PS('handsOnHead', { ex: 'worried' }), p4 = standOn(X, KC, 'counter', 'hero', 'pose', o4, 1), z4 = X.headZ(p4, 300);
+  X.shot(KC, c3, c4, { label: '4 under the top cabinet, hands on his head (ugh)', cam: push(c3, c4, p4.hx, p4.hy - 0.5 * p4.r, z4 * 0.95, 1.06),
+    people: [X.who('me', p4, [[c3 - 1, 'sw279', o4]])] });
   // ---------- V5 "Too lazy to get the step stool," (bed_door): he shrugs at the door ----------
   const BD = 'bed_door', o5 = PS('shrug', { ex: 'worried', at: 0.1, hold: 1.3 }), p5 = X.place(BD, 'momHead', 'hero', 'sw279', o5, 0.25, -1), z5 = X.headZ(p5, 400);
   X.shot(BD, c4, c5, { label: '5 too lazy for the step stool (shrug at the bedroom door)', cam: push(c4, c5, p5.hx, p5.hy + 1.5 * p5.r, z5 * 0.97, 1.05),
@@ -81,7 +81,7 @@ export default function spec() {
   // ---------- V15 "For a month, he hops around on crutches." (street_c): crutches under both arms, swinging along ----------
   const SC = 'street_c', o15 = PS('crutches', { walk: 1, rate: 0.9, ex: 'determined' }), p15 = standOn(X, SC, 'stroll', 'hero', 'pose', PS('stand'), 1), z15 = X.headZ(p15, 300);
   shiftP(p15, 50, 0);
-  X.shot(SC, c15, c16, { label: '15 a month on crutches (street)', cam: push(c15, c16, p15.hx + 1.2 * p15.r, p15.hy + 2.4 * p15.r, z15 * 0.85, 1.14),
+  X.shot(SC, c15, c16, { label: '15 a month on crutches (street)', cam: push(c15, c16, p15.hx + 1.2 * p15.r, p15.hy + 2.4 * p15.r, z15 * 0.78, 1.3),
     people: [X.who('me', p15, [[c15 - 0.3, 'sw279', o15]])] });
   // ---------- V16 [board] "All he wanted from that cabinet" ----------
   X.board(B.cabinetBoard, c16, c17, { label: '16 board: the bandage box on the top shelf of the cabinet', bg: '#E8742A', diagram: false, cam: X.KC(c16, [[c16, 540, 960, 1.0], [c17, 540, 975, 1.05]], false) });

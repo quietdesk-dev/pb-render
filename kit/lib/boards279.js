@@ -54,7 +54,7 @@ export function chairBoard(g, u, o = {}) { bg(g, '#8AD8FF', '#2A6AC8', 540, 800)
   vig(g, 0.3, 520, 1300); grain(g, u); }
 
 // ---- side cut-away of the ankle: at o.snap the foot rolls over and the shin bone cracks ----
-export function ankleBoard(g, u, o = {}) { const sn = o.snap ?? 0.7, sk = o.skin || '#C98A5E', k = ss((u - sn) / 0.2), roll = 0.62 * k;
+export function ankleBoard(g, u, o = {}) { const sn = o.snap ?? 0.7, sk = o.skin || '#C98A5E', k = ss((u - sn) / 0.2), roll = 0.62 * k + 0.22 * ss((u - 0.25) / 0.45) * (1 - k);
   bg(g, '#FFE08A', '#E8742A', 540, 700); g.fillStyle = '#FFB84A'; g.fillRect(0, 1480, 1080, 440); g.fillStyle = INK; g.fillRect(0, 1472, 1080, 12);
   const AX = 520, AY = 1190;   // the ankle pivot
   g.lineJoin = 'round'; g.lineCap = 'round';
