@@ -22,7 +22,7 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
-  const JX = (p, act, o, t0, nm = 'Hd') => (t) => { const J = X.jointAt(p, act, t - t0, o, nm), d = (ACTIONS[act](t - t0, o).dx || 0) * p.f * p.sc; return [J[0] + d, J[1]]; };
+  const JX = (p, act, o, t0, nm = 'H') => (t) => { const J = X.jointAt(p, act, t - t0, o, nm), d = (ACTIONS[act](t - t0, o).dx || 0) * p.f * p.sc; return [J[0] + d, J[1]]; };
   const SK = HE.skin;
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = w(2, 'but') - 0.05, c4 = L0(3), c5 = w(3, 'while') - 0.05, c6 = L0(4), c7 = w(4, 'and') - 0.05, c8 = L0(5), c9 = w(5, 'and') - 0.05, c10 = L0(6), c11 = L0(7), c12 = w(7, 'swollen') - 0.05, c13 = L0(8), c14 = w(8, 'hooked') - 0.05, c15 = L0(9), c16 = w(9, 'missed') - 0.3;
   const tFall = w(6, 'collapses') - 0.1;
@@ -40,7 +40,7 @@ export default function spec() {
   X.shot(BA, c2, c3, { label: '2a he has a fever (on the bed edge, holds up a thermometer)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.06),
     people: [X.who('me', p3, [[c2 - 1, 'sw292', q3.o]])], fore: [layer(BA, 'mid')] });
   // ---------- V2b "but he refuses to miss a single practice." (living_a): arms crossed, stubborn, sports bag at his feet ----------
-  const LA = 'living_a', o4 = PS('armsCrossed', { ex: 'determined' }), p4 = standOn(X, LA, 'stand', 'hero', 'sw292', o4, -1), z4 = X.headZ(p4, 330);
+  const LA = 'living_a', o4 = PS('armsCrossed', { ex: 'determined' }), p4 = standOn(X, LA, 'floor', 'hero', 'sw292', o4, -1), z4 = X.headZ(p4, 330);
   X.shot(LA, c3, c4, { label: '2b but he refuses to miss practice (arms crossed)', cam: push(c3, c4, p4.hx - 0.3 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97, 1.05),
     people: [X.who('me', p4, [[c3 - 1, 'sw292', o4]])] });
   // ---------- V3a "He runs sprint after sprint" (field_a, closer, the other way) ----------
