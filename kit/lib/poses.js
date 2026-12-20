@@ -53,7 +53,10 @@ export const realMouth = (P) => facePt(P, 1.5, 15.5), realEar = (P) => facePt(P,
 // K2b 12-20 (boss: standing knees bow like bananas): a STANDING pose keeps only a soft knee (the idle mocap stands with ~30 deg of knee); the hip is lifted so the feet stay on the floor
 const STANDING = new Set(['stand', 'talk', 'point', 'wave', 'shrug', 'armsCrossed', 'thinking', 'handsOnHead', 'handsFace', 'shocked', 'clutchStomach', 'clutchChest', 'winceHand', 'holdCup', 'drink', 'phone', 'phoneCall', 'eat', 'holdUp', 'carryBag', 'openDoor', 'hug', 'docExam', 'docTool']);
 const straightLegs = (P, k = 0.25) => { const J0 = joints(P), y0 = Math.max(J0.AF[1], J0.AB[1]); for (const n of ['lF', 'lB']) { const [a, b, c] = P[n], m = 0.6 * a + 0.4 * b; P[n] = [m + (a - m) * k, m + (b - m) * k, c * k]; } const J1 = joints(P); P.ry -= Math.max(J1.AF[1], J1.AB[1]) - y0; };
-const fin = (P, name, o, k2 = {}) => { P.pose = name; P.k2 = { ...k2, ...(o.k2 || {}) }; if (o.ex) P.ex = o.ex; if (STANDING.has(name) && !P.seat && !o.seated && o.knees !== 'soft') straightLegs(P); return P; };
+// W5a 12-20 o.tilt (rad, < 0 = back): the whole upper body (torso, head, both arms as solved) turns rigidly about the hip, e.g. rocking back on two chair legs.
+//   The arms keep their pose relative to the body (joint limits unchanged); a spec draws the tipped chair itself. Hands holding props: avoid (the prop angle is not turned).
+const tiltAll = (P, th) => { P.lean += th; for (const sd of ['F', 'B']) { const q = P['a' + sd]; P['a' + sd] = [q[0] - th, q[1] - th, q[2]]; } };   // arm angles are world, V(a) = [sin a, cos a]: a rigid turn by +th of the body is -th for them
+const fin = (P, name, o, k2 = {}) => { if (o.tilt) tiltAll(P, o.tilt); P.pose = name; P.k2 = { ...k2, ...(o.k2 || {}) }; if (o.ex) P.ex = o.ex; if (STANDING.has(name) && !P.seat && !o.seated && o.knees !== 'soft') straightLegs(P); return P; };
 const at0 = (o, d = 0.15) => o.at ?? d;
 
 // ---------- props for the kit (real sizes; the SCALE check measures them) ----------

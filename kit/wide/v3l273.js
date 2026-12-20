@@ -1,7 +1,7 @@
 // kit/wide/v3l273.js (W5b 12-19, K2 REBUILD): s273 "What If You Put On Your Shoes Without Looking". Old spec: v3l273.js.pre-k2.
 // K2 rules: every person is posed ONLY by the pose kit (no hand-typed arms), clean cuts only (no whips, no pans, no orbits), no same pose back to back.
-// Shot list (pose per view): 1 holdUp(sneaker) yard | 2 lieBed ER | 3 point yard dusk | 4 board | 5 walk street | 6 shocked curb | 7 board | 8 sitChair(pain) class |
-//   9 board | 10 drive (mom) | 11 clutchStomach car | 12 docTool(penlight) | 13 foot insert | 14 board | 15 sitChair ER bed | 16 docTool(syringe) nurse | 17 lieBed asleep (gag) | 18 gag board.
+// Shot list (pose per view): 1 holdUp(sneaker) yard patio | 2 lieBed ER | 3 point yard dusk | 4 board | 5 walk street | 6 shocked curb | 7 board | 8 sitChair(pain) class |
+//   9 board | 10 drive (mom) | 11 clutchStomach car | 12 docExam | 13 foot insert | 14 board | 15 clutchChest ER bed | 16 docTool(syringe) nurse | 17 lieBed asleep (gag) | 18 gag board.
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carDriver, carRider, carSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST, SKIN } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
@@ -35,9 +35,9 @@ export default function spec() {
   const c7 = w(4, 'In') - 0.05, c8 = w(4, 'climbs') - 0.05, c9 = w(5, 'His') - 0.05, c10 = w(5, 'and') - 0.05, c11 = w(6, 'In') - 0.05, c12 = w(6, 'find') - 0.05;
   const c13 = w(7, 'A') - 0.05, c14 = w(7, 'shoe') - 0.05, c15 = w(8, 'getting') - 0.05, tGag = w(9, 'Now') - 0.05, c17 = w(9, 'so') - 0.05;
   // ---- V1 FRAME 0 "This guy put on his shoes" (yard_a lawn, day): he holds up a red sneaker, big ----
-  const YA = 'yard_a', o1 = PS('holdUp', { prop: 'sneaker273' }), p1 = standOn(X, YA, 'lawn', 'hero', 'pose', o1, 1), z1 = X.headZ(p1, 400);
+  const YA = 'yard_a', o1 = PS('holdUp', { prop: 'sneaker273' }), p1 = X.place(YA, 'tblHead', 'hero', 'pose', o1, 0.25, 1), z1 = X.headZ(p1, 400);
   X.shot(YA, 0, c1, { label: '1 he holds up his red sneaker (frame 0)', cam: X.KC(0, [[0, p1.hx, p1.hy + 1.7 * p1.r, z1 * 0.97], [c1, p1.hx, p1.hy + 1.65 * p1.r, z1 * 1.05]]),
-    people: [{ ...X.who('me', p1, [[-1, 'pose', o1]]), yaw: 0.3 }] });
+    people: [{ ...X.who('me', p1, [[-1, 'pose', o1]], { clipBelow: pt(YA, 'tableTop')[1] }), yaw: 0.3 }], fore: [layer(YA, 'patio')] });
   // ---- V2 "and landed in the ER. Here's" (er2_c flash-forward): lying in the ER bed in pain ----
   const E2 = 'er2_c', o2 = PS('lieBed', { ex: 'pain' }), p2 = X.place(E2, 'head', 'hero', 'pose', o2, 0.25, 1), z2 = X.headZ(p2, 420);
   X.shot(E2, c1, c2, { label: '2 landed in the ER (flash-forward, in the bed)', cam: X.KC(c1, [[c1, p2.hx + 0.5 * p2.r, p2.hy + 0.5 * p2.r, z2 * 0.97], [c2, p2.hx + 0.5 * p2.r, p2.hy + 0.45 * p2.r, z2 * 1.05]]),
@@ -61,7 +61,7 @@ export default function spec() {
   // ---- V8 "In class, a cramp starts in his foot" (class_a, desk): seated, palms on his thighs, pain ----
   const CA = 'class_a', o8 = PS('sitChair', { seated: 1, furn: false, ex: 'pain' }), q8 = seated(CA, 'hip', 'hero', 'pose', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 430);
   X.shot(CA, c7, c8, { label: '8 in class a cramp starts (seated, pain)', cam: X.KC(c7, [[c7, p8.hx, p8.hy + 1.5 * p8.r, z8 * 0.98], [c8, p8.hx, p8.hy + 1.45 * p8.r, z8 * 1.04]]),
-    people: [X.who('me', p8, [[c7 - 1, 'pose', { ...o8, ex: 'calm' }], [w(4, 'cramp') - 0.1, 'pose', o8]], { clipBelow: 2112 })], fore: [layer(CA, 'mid')] });
+    people: [X.who('me', p8, [[c7 - 1, 'pose', { ...o8, ex: 'calm' }], [w(4, 'cramp') - 0.1, 'pose', o8]], { clipBelow: 2112, hideBelow: 'FB' })], fore: [layer(CA, 'mid')] });
   // ---- V9 [board] "and climbs up his leg." ----
   X.board(B.crampBoard, c8, c9, { label: '9 board: the cramp climbs up his leg', bg: '#F2B84A', o: { start: 0.05, climb: w(4, 'leg') - c8, pants: CAST.hero.pants }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 930, 1.06]], false) });
   // ---- V10 "His mom picks him up," (car_d): mom drives, worried ----
@@ -73,8 +73,8 @@ export default function spec() {
   X.shot(CP, c10, c11, { label: '11 in the car, his belly is hard as a rock', cam: X.KC(c10, [[c10, p11.hx, p11.hy + 1.3 * p11.r, z11 * 0.97], [c11, p11.hx, p11.hy + 1.25 * p11.r, z11 * 1.04]]),
     people: [X.who('me', p11, [[c10 - 1, q11.act, q11.o]])], fore: [layer(CP, 'dash')] });
   // ---- V12 "In the ER, doctors" (er2_w): the doctor holds up a penlight ----
-  const EW = 'er2_w', oD = PS('docTool', { prop: 'penlight' }), pD = X.place(EW, 'nurse', 'doc', 'pose', oD, 0.25, -1), zD = X.headZ(pD, 430);
-  X.shot(EW, c11, c12, { label: '12 in the ER: a doctor holds a penlight', cam: X.KC(c11, [[c11, pD.hx - 0.7 * pD.r, pD.hy + 0.8 * pD.r, zD * 0.97], [c12, pD.hx - 0.7 * pD.r, pD.hy + 0.75 * pD.r, zD * 1.03]]),
+  const EW = 'er2_w', oD = PS('docExam'), pD = X.place(EW, 'nurse', 'doc', 'pose', oD, 0.25, -1), zD = X.headZ(pD, 430);
+  X.shot(EW, c11, c12, { label: '12 in the ER: the doctor leans in to examine', cam: X.KC(c11, [[c11, pD.hx - 0.7 * pD.r, pD.hy + 0.8 * pD.r, zD * 0.97], [c12, pD.hx - 0.7 * pD.r, pD.hy + 0.75 * pD.r, zD * 1.03]]),
     people: [X.who('doc', pD, [[c11 - 1, 'pose', oD]], { clipBelow: pD.hy + 3.45 * pD.r })], fore: [layer(EW, 'mid')] });
   // ---- V13 "find a tiny bite on his toe." (er2_c insert): his bare foot on the blanket, two red dots on 'bite' ----
   const FX = [820, 2120], s13 = 0.62, fx13 = FX[0] - 120, fy13 = FX[1] - 380, z13 = 1.55, tBite = w(6, 'bite');
@@ -84,7 +84,7 @@ export default function spec() {
   // ---- V14 [board] "A black widow had been hiding in his shoe" ----
   X.board(B.widowBoard, c13, c14, { label: '14 board: a black widow hiding in his shoe', bg: '#1A1E5A', o: { glint: w(7, 'widow') - c13 }, cam: X.KC(c13, [[c13, 540, 1000, 1.0], [c14, 560, 1080, 1.1]], false) });
   // ---- V15 "all night. He spends the night" (er2_a_night): propped up in the ER bed, seated pose ----
-  const EA = 'er2_a_night', o15 = PS('sitChair', { seated: 1, furn: false, bed: 1, ex: 'pain' }), p15 = propped(EA, 'hero', 'pose', o15, 1, 1.7), z15 = X.headZ(p15, 430); sit(EA, { p: p15, act: 'pose', o: o15 });
+  const EA = 'er2_a_night', o15 = PS('clutchChest', { seated: 1, furn: false, bed: 1, ex: 'pain' }), p15 = propped(EA, 'hero', 'pose', o15, 1, 1.7), z15 = X.headZ(p15, 430); sit(EA, { p: p15, act: 'pose', o: o15 });
   X.shot(EA, c14, c15, { label: '15 he spends the night in the ER (propped up)', cam: X.KC(c14, [[c14, p15.hx - 0.2 * p15.r, p15.hy + 1.2 * p15.r, z15 * 0.97], [c15, p15.hx - 0.2 * p15.r, p15.hy + 1.15 * p15.r, z15 * 1.05]]),
     people: [{ ...X.who('me', p15, [[c14 - 1, 'pose', o15]]), yaw: 0.4 }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---- V16 "getting medicine for the pain." (er2_b_night): the nurse holds up the syringe next to the IV ----
