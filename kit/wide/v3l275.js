@@ -46,15 +46,15 @@ export default function spec() {
   // ---- V2 "needed surgery. Here's why." (er2_a flash-forward): propped up in the ER bed, hands on his chest, in pain ----
   const EA = 'er2_a', o2 = PS('clutchChest', { seated: 1, furn: false, bed: 1, ex: 'pain' }), p2 = propped(EA, 'hero', 'pose', o2, 1, 1.7), z2 = X.headZ(p2, 420); sit(EA, { p: p2, act: 'pose', o: o2 });
   X.shot(EA, c1, c2, { label: '2 needed surgery (ER bed, in pain)', cam: X.KC(c1, [[c1, p2.hx + 0.1 * p2.r, p2.hy + 1.4 * p2.r, z2 * 0.96], [c2, p2.hx + 0.2 * p2.r, p2.hy + 1.35 * p2.r, z2 * 1.05]]),
-    people: [{ ...X.who('me', p2, [[c1 - 1, 'sw275', o2]], { clipBelow: p2.hy + 3.3 * p2.r }), yaw: 0.5 }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
+    people: [{ ...X.who('me', p2, [[c1 - 1, 'sw275', { ...o2, amp: 2.5 }], [c1 + 0.7, 'sw275', { ...o2, amp: 2.5, ex: 'sad' }], [c1 + 1.3, 'sw275', { ...o2, amp: 2.5, ex: 'pain' }], [c1 + 1.9, 'sw275', { ...o2, amp: 2.5, ex: 'asleep' }]], { clipBelow: p2.hy + 3.3 * p2.r }), yaw: 0.5 }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---- V3 "After a big shopping trip, the" (car_d): mom drives home, happy ----
   const CD = 'car_d', qD = sit(CD, carDriver(X, CD, 'mom', -1, { steer: 0.2, ex: 'happy' })), pD = qD.p, zD = X.headZ(pD, 410);
-  X.shot(CD, c2, c3, { label: '3 after a big shopping trip: mom drives', cam: X.KC(c2, [[c2, pD.hx, pD.hy + 0.25 * pD.r, zD * 0.97], [c3, pD.hx, pD.hy + 0.2 * pD.r, zD * 1.05]]), people: [X.who('mom', pD, [[c2 - 1, qD.act, qD.o]])], fore: [layer(CD, 'dash')] });
+  X.shot(CD, c2, c3, { label: '3 after a big shopping trip: mom drives', cam: X.KC(c2, [[c2, pD.hx, pD.hy + 0.25 * pD.r, zD * 0.97], [c3, pD.hx, pD.hy + 0.2 * pD.r, zD * 1.05]]), people: [X.who('mom', pD, [[c2 - 1, 'sw275', { ...qD.o, amp: 2 }], [c2 + 0.7, 'sw275', { ...qD.o, amp: 2, ex: 'worried' }]])], fore: [layer(CD, 'dash')] });
   // ---- V4 "car is packed with groceries." (car_ps): he sits buried under a pile of bags on his lap, the egg carton on top ----
   const CS = 'car_ps', o4 = PS('clutchStomach', { seated: 1, furn: false, rock: 0, ex: 'worried' }), q4 = sit(CS, carRider(X, CS, 'hero', -1, 'pose', o4)), p4 = q4.p, z4 = X.headZ(p4, 420);
   const pile = () => { const Hp = X.jointAt(p4, 'pose', 0, o4, 'H'), r = p4.r; return [Hp[0] + p4.f * 0.75 * r, Hp[1] + 0.1 * r]; };
   X.shot(CS, c3, c4, { label: '4 the car is packed: buried under bags, eggs on top', cam: X.KC(c3, [[c3, p4.hx + 0.8 * p4.r * p4.f, p4.hy + 1.4 * p4.r, z4 * 0.97], [c4, p4.hx + 0.8 * p4.r * p4.f, p4.hy + 1.35 * p4.r, z4 * 1.05]]),
-    people: [X.who('me', p4, [[c3 - 1, q4.act, q4.o]])], fore: [(g, tl, v, t) => { const [x, y] = pile(), r = p4.r, s = 2.4 * r / 100;
+    people: [X.who('me', p4, [[c3 - 1, 'sw275', { ...q4.o, amp: 2 }], [c3 + 0.9, 'sw275', { ...q4.o, amp: 2, ex: 'scared' }]])], fore: [(g, tl, v, t) => { const [x, y] = pile(), r = p4.r, s = 2.4 * r / 100;
       B.groceryBag(g, x + 0.65 * r * p4.f, y - 2.4 * r, s, B.BAGC[1], 1, 0.02 * sin(t * 3)); B.groceryBag(g, x - 0.45 * r * p4.f, y - 2.55 * r, s, B.BAGC[3], 0, -0.02 * sin(t * 3 + 1)); B.groceryBag(g, x + 0.1 * r * p4.f, y - 2.1 * r, s, B.BAGC[0], 2, 0);
       B.eggCarton(g, x + 0.1 * r * p4.f, y - 2.05 * r + 0.03 * r * sin(t * 6), 1.9 * r, 0, 0, t); }] });
   X.key(c3, c4, 'eggs', () => { const [x, y] = pile(), r = p4.r; return [x + 0.1 * r * p4.f - 0.95 * r, y - 2.7 * r, x + 0.1 * r * p4.f + 0.95 * r, y - 2.05 * r]; });
@@ -92,6 +92,7 @@ export default function spec() {
     people: [{ ...X.who('me', pP, [[c11 - 1, 'sw275', q12.o]]), yaw: 0.5 }, { ...X.who('doc', pDc, [[c11 - 1, 'sw275', q12d.o]]), yaw: 0.5 }] });
   // ---- V13 [board] "tore right off the bone." ----
   X.board(B.elbowBoard, c12, c13, { label: '13 board: the tendon tore off the bone', bg: '#7A2A8A', o: { mode: 'torn' }, cam: X.KC(c12, [[c12, 540, 990, 1.0], [c13, 540, 950, 1.07]], false) });
+  X.tops(c12, c13, [(g, a, b, t) => { const k = ss((t - c12 - 0.45) / 0.08) * (1 - ss((t - c12 - 0.8) / 0.3)); if (k > 0) glow(g, 580, 1210, 340, 'rgba(255,90,70,0.95)', 0.8 * k); }]);
   // ---- V14 "A few days later, a surgeon" (er2_w): the surgeon holds up the needle holder, ready ----
   const EW = 'er2_w', oS = PS('docTool', { prop: 'needle275' }), pS = X.place(EW, 'nurse', 'surg', 'pose', oS, 0.25, -1), zS = X.headZ(pS, 380);
   X.shot(EW, c13, c14, { label: '14 a few days later: the surgeon', cam: X.KC(c13, [[c13, pS.hx - 0.4 * pS.r, pS.hy + 1.0 * pS.r, zS * 0.96], [c14, pS.hx - 0.4 * pS.r, pS.hy + 0.95 * pS.r, zS * 1.04]]),
