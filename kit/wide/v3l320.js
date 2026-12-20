@@ -42,10 +42,10 @@ export default function spec() {
   const c4b = w(4, 'and') - 0.05;
   const SC = 'street_c', o5 = PS('shrug', { ex: 'flat', hold: 1.2, at: 0.2 }), p5 = standOn(X, SC, 'walk', 'hero', 'sw320', o5, 1), z5 = X.headZ(p5, 420);
   X.shot(SC, c4, c4b, { label: '4a he shrugs it off, it is nothing (street, waist-up)', cam: push(c4, c4b, p5.hx + 0.2 * p5.r, p5.hy + 2.0 * p5.r, z5 * 0.9, 1.05), people: [X.who('me', p5, [[c4 - 1, 'sw320', o5]])] });
-  // ---------- 4b "and goes to soccer practice anyway." (car_ps): he rides to practice in the passenger seat, thinking it over ----------
-  const CP = 'car_ps', o5b = PS('thinking', { ex: 'flat', at: 0.2 }), q5b = carRider(X, CP, 'hero', 1, 'sw320', o5b), p5b = q5b.p, z5b = X.headZ(p5b, 400);
+  // ---------- 4b "and goes to soccer practice anyway." (car_ps): he rides to practice in the passenger seat, hand to his cheek, uneasy ----------
+  const CP = 'car_ps', o5b = PS('winceHand', { ex: 'worried', at: 0.2 }), q5b = carRider(X, CP, 'hero', 1, 'sw320', o5b), p5b = q5b.p, z5b = X.headZ(p5b, 400);
   (SE[CP] = SE[CP] || []).push(carSeat(X, q5b));
-  X.shot(CP, c4b, c5, { label: '4b he rides to practice anyway (car: passenger seat, thinking it over)', cam: push(c4b, c5, p5b.hx + 0.1 * p5b.r, p5b.hy + 1.3 * p5b.r, z5b * 0.96, 1.06), people: [X.who('me', p5b, [[c4b - 1, 'sw320', q5b.o]])] });
+  X.shot(CP, c4b, c5, { label: '4b he rides to practice anyway (car: passenger seat, hand to his cheek, uneasy)', cam: push(c4b, c5, p5b.hx + 0.1 * p5b.r, p5b.hy + 1.3 * p5b.r, z5b * 0.96, 1.06), people: [X.who('me', p5b, [[c4b - 1, 'sw320', q5b.o]])] });
   // ---------- 5 "By the end, he's gasping and can't catch his breath." (yard_b): hands on his head, gasping ----------
   const YB = 'yard_b', o6 = PS('clutchStomach', { at: 0.2, ex: 'worried' }), p6 = standOn(X, YB, 'cook', 'hero', 'sw320', o6, -1), z6 = X.headZ(p6, 360);
   X.shot(YB, c5, c6, { label: '5 gasping, cannot catch his breath (yard, hands on his head)', cam: push(c5, c6, p6.hx + 0.3 * p6.r, p6.hy + 1.5 * p6.r, z6 * 0.97, 1.05), people: [X.who('me', p6, [[c5 - 1, 'sw320', o6]])] });
