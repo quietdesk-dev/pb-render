@@ -78,7 +78,7 @@ export default function spec() {
   X.shot(BM, c12, c13, { label: '12 iron pills later the craving is gone (bathroom mirror: he holds up the iron pills, a no-ice ring beside him)', cam: stepN(c12, c13, p12.hx - 0.9 * p12.r, p12.hy + 1.15 * p12.r, z12, 0.85, [[w(8, 'iron') - 0.15, 1.16], [w(8, 'craving') + 0.1, 1.16]]),
     people: [X.who('me', p12, [[c12 - 1, 'sw288', o12]])], fore: [layer(BM, 'vanity'), noRing] });
   // ---------- V13 THE PUNCHLINE "Now he can't stand ice. He drinks his soda warm." (kitchen_e): at the fridge he sips a warm can, steam rising, big ----------
-  const KE = 'kitchen_e', tSip = w(9, 'drinks') - 0.5 - (c13 - 1), o13 = PS('drink', { prop: 'can', at: tSip, sip: 0.35, ex: 'neutral' }), p13 = X.place(KE, 'fridgeHead', 'hero', 'sw288', o13, 0.25, 1), z13 = X.headZ(p13, 400);
+  const KE = 'kitchen_e', tSip = w(9, 'drinks') - 0.5 - (c13 - 1), o13 = PS('drink', { prop: 'can', at: tSip, sip: 0.0, ex: 'neutral' }), p13 = X.place(KE, 'fridgeHead', 'hero', 'sw288', o13, 0.25, 1), z13 = X.headZ(p13, 400);
   const tRing = w(9, 'drinks') - 0.1;
   const ringAt = (g, a, b, t) => { const k = ss((t - tRing) / 0.25); if (k <= 0) return; const r0 = 0.9 * p13.r, cx = p13.hx - 2.2 * p13.r, cy = p13.hy + 0.9 * p13.r; g.save(); g.translate(cx, cy); g.scale(k, k);
     g.beginPath(); g.arc(0, 0, r0 + 0.08 * p13.r, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(0, 0, r0, 0, 7); g.fillStyle = '#FFE9C8'; g.fill(); g.save(); g.beginPath(); g.arc(0, 0, r0, 0, 7); g.clip();
