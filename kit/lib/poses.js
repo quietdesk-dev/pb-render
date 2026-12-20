@@ -5,7 +5,8 @@
 // P.k2 flags tell the body draw (k2body.js) what the pose means: { B: 'front' | 'back' | 'hide', F: ..., straight: 'F' | 'B' | 'FB', backOK: 'F' | 'B' | 'FB' }.
 // Options every pose takes: ex (face), seated (1 = the same pose on a chair / bed edge / couch; furn: false = no chair drawn), at (s, when the move starts).
 // The list with one line each: POSE_LIST below (also printed at the top of HUNDRED-BUILD-BRIEF.md "K2 POSE KIT").
-import { ACTIONS, CAST, HELD, LEN, reach, shoulderOf, headOf, mouthOf, holdAt, useAt, joints, legTo, wrap } from '../wide/people.js';
+import { ACTIONS, CAST, HELD, LEN, reach, shoulderOf, headOf, mouthOf, holdAt, useAt, joints, legTo, wrap, K4S } from '../wide/people.js';
+import { faceTh } from './k4face.js';
 import { addProp } from './acts.js';
 import { clamp, lerp } from '../engine.js';
 const { sin, cos, PI, max, min, abs } = Math, A = ACTIONS;
@@ -25,9 +26,9 @@ export function putAt(P, sd, C, h, o = {}) { reach(P, sd, C, h); limitArm(P, sd,
 export function put(P, sd, dx, dy, h, o = {}) { const S = shoulderOf(P); putAt(P, sd, [S[0] + dx, S[1] + dy], h, o); }
 // rest: the near hand hangs by the front edge of the body, the far hand just behind its back edge (both visible, like a front view)
 // (torso-frame points, so a leaning body keeps them outside its outline: hip = 0, up = -y, front = +x)
-const RQ = { F: [21, -4, 0.2], B: [-21, -4, -0.1] };
+const RQ = { F: [21, -4, 0.2], B: [-21, -4, -0.1] }, RQ4 = { F: [3, -3, 0.12], B: [1, -3, 0.08] };   // K4: the hands hang straight under the shoulders (k4body.js spreads them sideways by the facing)
 const torsoPt = (P, x, y) => { const c = cos(P.lean), s = sin(P.lean); return [P.rx + x * c - y * s, P.ry + x * s + y * c]; };
-const restQ = (sd, t, k = 0) => (P) => [torsoPt(P, RQ[sd][0] + 1.5 * sin(t * 1.3 + k), RQ[sd][1] + 1.5 * sin(t * 1.1 + k)), RQ[sd][2]];
+const restQ = (sd, t, k = 0) => (P) => { const q = K4S.cur ? RQ4[sd] : RQ[sd], j = K4S.cur ? 0 : 1.5; return [torsoPt(P, q[0] + j * sin(t * 1.3 + k), q[1] + j * sin(t * 1.1 + k)), q[2]]; };   // K4: no hand jiggle
 const rest = (P, sd, t, k = 0) => { const [C, h] = restQ(sd, t, k)(P); putAt(P, sd, C, h); P['h' + sd] = 'open'; };
 // POSE-TO-POSE in JOINT space (no straight-line hand paths through the shoulder = no IK flips): solve the arm at both ends, blend the angles
 const normU = (u) => { let x = wrap(u); if (x < -1.6) x += 2 * PI; return x; };
@@ -56,7 +57,8 @@ const straightLegs = (P, k = 0.25) => { const J0 = joints(P), y0 = Math.max(J0.A
 // W5a 12-20 o.tilt (rad, < 0 = back): the whole upper body (torso, head, both arms as solved) turns rigidly about the hip, e.g. rocking back on two chair legs.
 //   The arms keep their pose relative to the body (joint limits unchanged); a spec draws the tipped chair itself. Hands holding props: avoid (the prop angle is not turned).
 const tiltAll = (P, th) => { P.lean += th; for (const sd of ['F', 'B']) { const q = P['a' + sd]; P['a' + sd] = [q[0] - th, q[1] - th, q[2]]; } };   // arm angles are world, V(a) = [sin a, cos a]: a rigid turn by +th of the body is -th for them
-const fin = (P, name, o, k2 = {}) => { if (o.tilt) tiltAll(P, o.tilt); P.pose = name; P.k2 = { ...k2, ...(o.k2 || {}) }; if (o.ex) P.ex = o.ex; if (STANDING.has(name) && !P.seat && !o.seated && o.knees !== 'soft') straightLegs(P); return P; };
+const fin = (P, name, o, k2 = {}) => { if (o.k4) { P.k4 = 1; P.face = faceTh(name, o); if (P.dx) P.dx *= Math.abs(sin(P.face)); }   // K4: the walk / run travel is foreshortened like the stride (feet stay planted)
+  if (o.tilt) tiltAll(P, o.tilt); P.pose = name; P.k2 = { ...k2, ...(o.k2 || {}) }; if (o.ex) P.ex = o.ex; if (STANDING.has(name) && !P.seat && !o.seated && o.knees !== 'soft') straightLegs(P); return P; };
 const at0 = (o, d = 0.15) => o.at ?? d;
 
 // ---------- props for the kit (real sizes; the SCALE check measures them) ----------
@@ -133,7 +135,7 @@ export const POSES = {
   shocked: (t, o) => { const P = A.shocked(t, o), k = ss(t / 0.15), tr = (q) => 1.2 * sin(t * 23 + q) * ss((t - 0.4) / 0.2); armTo(P, 'F', restQ('F', t), [32 + tr(1), 18 + tr(2), PI - 0.6], k); armTo(P, 'B', restQ('B', t, 1.7), [24 + tr(3), 24 + tr(4), PI - 0.5], k); P.hF = P.hB = 'spread';
     return fin(P, 'shocked', o, { B: k > 0.4 ? 'front' : 'auto' }); },   // palms out at the chest (never over the face)
   // --- pain ---
-  clutchStomach: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn ?? false }) : A.stand(t), k = ss((t - at0(o, 0.2)) / 0.3), rk = (o.rock ?? 1) * k * sin((t - at0(o, 0.2)) * 2 * PI * 0.9);
+  clutchStomach: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn ?? false }) : A.stand(t), k = ss((t - at0(o, 0.2)) / 0.3), rk = (o.rock ?? (o.k4 ? 0 : 1)) * k * sin((t - at0(o, 0.2)) * 2 * PI * 0.9);
     P.lean += 0.2 * k + 0.04 * rk; P.head += 0.14 * k; P.ex = o.ex || (k > 0.5 ? 'pain' : 'neutral'); P.mouth = 0.25 * k; P.mouthO = 1;
     armTo(P, 'F', restQ('F', t), (Q) => [torsoPt(Q, 9, -33), 2.0], k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => [torsoPt(Q, 4, -24), 1.9], k); P.hF = P.hB = 'palm';
     return fin(P, 'clutchStomach', o, { B: k > 0.3 ? 'front' : 'auto' }); },
@@ -177,7 +179,7 @@ export const POSE_LIST = {
   sitDown: 'sits down onto a chair (mocap)', standUp: 'stands up from a chair (mocap)',
 };
 export const pose = (name, o = {}) => ['pose', { ...o, pose: name }];
-A.pose = (t, o = {}) => { const f = POSES[o.pose]; if (!f) throw new Error(`K2 pose kit: no pose "${o.pose}" (see POSE_LIST in kit/lib/poses.js)`); return f(t, o); };
+A.pose = (t, o = {}) => { const f = POSES[o.pose]; if (!f) throw new Error(`K2 pose kit: no pose "${o.pose}" (see POSE_LIST in kit/lib/poses.js)`); const k0 = K4S.cur; K4S.cur = o.k4 ? o : null; try { return f(t, o); } finally { K4S.cur = k0; } };   // K4: still clips + no jiggle while a K4 pose is built
 // K3 12-20: twelve more poses (bendOver stuckBent tieShoe kneelLift carryBags armSling standOnChair crutches handsThroat patBack lieBedPhone docSqueeze) + fall { stay: 1 }: kit/lib/poses3.js (additive)
 import { k3 } from './poses3.js';
 k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limitArm, torsoPt, fin, sitify, at0, ss, bump, straightLegs });

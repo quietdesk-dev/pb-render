@@ -8,7 +8,8 @@
 import { clamp, lerp, E } from '../engine.js';
 import { drawPerson, poseAt, joints, checkPose, SC, PX, U_IN, SCALE, CAST, W2, armS, armE } from './people.js';
 import { scaleVerdict } from '../sizes.js';
-import { armCheck } from '../lib/k2body.js';   // K2 12-19: the ARM CHECK (real-look people)
+import { armCheck } from '../lib/k2body.js';
+import { k4Check } from '../lib/k4body.js';   // K4 12-20: FACING / SKIN / SLIDE / LIE   // K2 12-19: the ARM CHECK (real-look people)
 import { WSETS, FLOOR, IN as IN0 } from './wsets.js';
 import { KEYS } from './p11sets.js';
 let W = 1920, H = 1080;   // shorts v3 (2026-11-24): setFrame(1080, 1920) = 9:16 Shorts; 16:9 stays the default
@@ -139,13 +140,15 @@ export function makeFilm(spec) {
       // (by the body or below clipBelow), a stick arm, a hand off the wrist; NOPOSE = a real-look person not posed through the pose kit (kit/lib/poses.js)
       if (log && (CAST[a.who] || {}).look === 'real' && a.check !== false) { const id = a.id || a.who; if (P._arm) for (const [sd, code, d] of armCheck(P, a, a.clipBelow, SC(a))) (log.arm = log.arm || []).push([`${id}:${sd}`, code, `${P.pose || P.act}: ${d}`]);
         if (!P.pose) (log.arm = log.arm || []).push([id, 'NOPOSE', `act "${P.act}" is not a pose-kit pose (use [t, 'pose', { pose: ... }])`]);
+        if (!a.extra) for (const [sd, code, d] of k4Check(P, a, J, tl, SC(a), String(sc.t0), a.clipBelow)) (log.k4 = log.k4 || []).push([`${id}:${sd}`, code, d]);
+        log.k4on = globalThis.K4CHECK ? 1 : 0;
         if (P.tiltBad) (log.arm = log.arm || []).push([id, 'TILT', `${P.pose}: o.tilt ${(P.tiltBad * 57.3).toFixed(0)} deg tips a STANDING body like a board (max 15): use the pose bendOver / stuckBent / tieShoe (K3)`]); }
       // U1 12-17 FACE ZONE (geometry, any look): each drawn person's head (drawn radius) + both arms as screen polylines, in draw order -> tools/face_intrude.py
       if (log && !a.extra && !half) { const s1 = SC(a), C1 = CAST[a.who] || {}, hk = C1.look === 'real' ? (C1.hk || 0.86) : 1, X1 = (q) => Math.round((P.x + q[0] * s1 * P.f - cam.x) * cam.z + W / 2), Y1 = (q) => Math.round((a.y + q[1] * s1 - cam.y) * cam.z + H / 2), seq = (log.fz = log.fz || []).length;
-        log.fz.push([a.id || a.who, seq, X1(J.Hd), Y1(J.Hd), Math.round(31 * s1 * cam.z * hk), a.front ? 1 : 0]);
-        for (const sd of ['B', 'F']) { const q2 = P._arm && P._arm[sd], pts = [armS(J, P, C1, sd), armE(J, P, C1, sd), J['W' + sd], q2 ? q2.Cc : J['C' + sd]]; (log.ar = log.ar || []).push([a.id || a.who, seq, sd === 'B' && q2 && q2.w >= 0.5 ? 'BF' : sd, ...pts.flatMap((q) => [X1(q), Y1(q)]), +(5.3 * (C1.wide || 1) * s1 * cam.z).toFixed(1), +(6.5 * (C1.handK || 1.25) * s1 * cam.z).toFixed(1), P.hold && P.hold[sd] ? 1 : 0]); } }
+        const HdD = P._k4 ? P._k4.Hd : J.Hd; log.fz.push([a.id || a.who, seq, X1(HdD), Y1(HdD), Math.round(31 * s1 * cam.z * hk), a.front ? 1 : 0]);
+        for (const sd of ['B', 'F']) { const q2 = P._arm && P._arm[sd], q4 = P._k4 && P._k4.arms[sd], pts = q4 ? [q4.S, q4.E, q4.W, q4.Cc] : [armS(J, P, C1, sd), armE(J, P, C1, sd), J['W' + sd], q2 ? q2.Cc : J['C' + sd]]; (log.ar = log.ar || []).push([a.id || a.who, seq, sd === 'B' && (q4 ? q4.front : q2 && q2.w >= 0.5) ? 'BF' : sd, ...pts.flatMap((q) => [X1(q), Y1(q)]), +(5.3 * (C1.wide || 1) * s1 * cam.z).toFixed(1), +(6.5 * (C1.handK || 1.25) * s1 * cam.z).toFixed(1), P.hold && P.hold[sd] ? 1 : 0]); } }
       if (a.marks) for (const [m0, m1, kind] of a.marks) if (tl >= m0 && tl <= m1) drawMark(g, kind, tl - m0, m1 - tl, P, J, SC(a), a.y);
-      { const s1 = SC(a); HD.push({ id: a.id || a.who, x: (P.x + J.Hd[0] * s1 * P.f - cam.x) * cam.z + W / 2 + half, y: (a.y + J.Hd[1] * s1 - cam.y) * cam.z + H / 2, r: 31 * s1 * cam.z }); }
+      { const s1 = SC(a), Hq = P._k4 ? P._k4.Hd : J.Hd; HD.push({ id: a.id || a.who, x: (P.x + Hq[0] * s1 * P.f - cam.x) * cam.z + W / 2 + half, y: (a.y + J.Hd[1] * s1 - cam.y) * cam.z + H / 2, r: 31 * s1 * cam.z }); }
       if (a.tag) { const q = typeof a.tag === 'function' ? a.tag(tl, t) : a.tag; if (q) { const [txt, col, to] = Array.isArray(q) ? q : [q, '#FFFFFF'], sc = SC(a), hx = P.x + J.Hd[0] * sc * P.f, hy = a.y + J.Hd[1] * sc - 58 * sc, px = Math.max(18, 30 * sc);   // p06: the number that floats over each head (it belongs to the head: it moves with it)
         TG.push({ txt, col, hx, hy, px, m, id: a.id || a.who, to }); } }
       if (log && a.check !== false && !a.extra) { const C0 = CAST[a.who] || {}, hx = (C0.top || '#888888').replace('#', ''), lum = (0.2126 * parseInt(hx.slice(0, 2), 16) + 0.7152 * parseInt(hx.slice(2, 4), 16) + 0.0722 * parseInt(hx.slice(4, 6), 16)) / 255; if (!C0.real && !C0.look && lum < 0.16) log.fails.push(`${a.who}:${'look'}: SILHOUETTE black head on a near-black top (${C0.top})`); }   // boss + creator: never flat silhouettes

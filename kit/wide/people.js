@@ -43,7 +43,7 @@ export const CAST = {
   shaw: { top: '#2F5A3E', kind: 'coat', inner: '#8D939B', pants: '#30343C', shoe: '#2A2A2E', sole: '#4A4A50', hair: 'bob', hairCol: '#2B1D16', s: 0.97 },
 };
 // LOOK (A2, 12-16): opt-in hooks for the 'real cartoon' people (kit/lib/real.js sets them; a cast entry with look: 'real' uses them). Unset = the old look.
-export const LOOK = { head: null, torso: null, neck: null, body: null };   // K2 12-19: + body (kit/lib/k2body.js: tapered arms, real hands, per-frame arm layering)   // K1 12-18: + neck (drawn BEFORE the torso, so the shirt's neckline sits over its base)
+export const LOOK = { head: null, torso: null, neck: null, body: null, body4: null };   // K2 12-19: + body (kit/lib/k2body.js: tapered arms, real hands, per-frame arm layering)   // K1 12-18: + neck (drawn BEFORE the torso, so the shirt's neckline sits over its base)
 // ---------- real people: a short 'person' spec -> a cast entry = a flat cartoon caricature in our style (drawn by code; no photos, no logos) ----------
 // person({ skin, hair: 'crop'|'swept', hairCol, beard: 'full'|'stubble'|'tash'|null, beardCol, ht (height in inches; 69 = 5 ft 9 in), build: 'slim'|'wide',
 //          top: 'jersey' (or any CAST kind), col, stripes: [c1, c2], sleeve, trim, num, numCol, shorts, socks, shoe, sole, headband })
@@ -68,7 +68,18 @@ export function sampleClip(name, t) {
   const q = A.map((a, k) => (k >= 2 && k < 12 ? alerp(a, B[k], f) : lerp(a, B[k], f)));
   return { rx: q[0], ry: q[1], lean: q[2], head: q[3], aF: [q[4], q[5], 0], aB: [q[6], q[7], 0], lF: [q[8], q[9], q[12]], lB: [q[10], q[11], q[13]], dur: c.dur, speed: c.speed };
 }
-const base = (t, clip = 'idle') => { const p = sampleClip(clip, t) || { rx: 0, ry: -98, lean: 0, head: 0, aF: [0.05, 0.35, 0], aB: [-0.05, 0.3, 0], lF: [0.05, -0.05, 0], lB: [-0.05, -0.08, 0] };
+// K4 12-20 (creator: "why do they always sway back and forth?"): while a K4 pose is being built (K4S.cur set by ACTIONS.pose in poses.js), the
+// still clips (idle, idle2, talk1, sitIdle, sitTalk) are sampled at ONE frame + a slow breath (no hip / lean sway). Locomotion clips play as before.
+export const K4S = { cur: null, still: new Set(['idle', 'idle2', 'talk1', 'sitIdle', 'sitTalk']) };
+const breathe = (p, t) => { const b = sin(t * 2 * PI / 3.8); p.lean += 0.006 * b; p.head -= 0.008 * b; return p; };
+// K4 FOOT LOCK: the root travels exactly as far as the planted (lowest) foot pushes back, so a K4 walk / run never skates (the old dx = clip speed
+// moved the body ~1.5x faster than the feet: the planted foot slid ~60 u a step). Table per clip, one loop, built once.
+const FL = {};
+export function footLockDx(clip, tau) { const c = CL && CL[clip]; if (!c) return 0; let T = FL[clip];
+  if (!T) { const n = 240, dt = c.dur / n, R = [0]; let acc = 0; for (let i = 0; i < n; i++) { const A = joints(base0(i * dt, clip)), B = joints(base0((i + 1) * dt, clip)), sd = A.AF[1] >= A.AB[1] ? 'F' : 'B'; acc += max(0, A['A' + sd][0] - B['A' + sd][0]); R.push(acc); } T = FL[clip] = { R, n, dur: c.dur }; }
+  const k = Math.floor(tau / T.dur), u = (tau - k * T.dur) / T.dur * T.n, i = Math.min(T.n - 1, Math.floor(u)), f = u - i; return k * T.R[T.n] + lerp(T.R[i], T.R[i + 1], f); }
+const base = (t, clip = 'idle') => { if (K4S.cur && K4S.still.has(clip)) { const q = base0(0.4, clip); return breathe(q, t); } return base0(t, clip); };
+const base0 = (t, clip = 'idle') => { const p = sampleClip(clip, t) || { rx: 0, ry: -98, lean: 0, head: 0, aF: [0.05, 0.35, 0], aB: [-0.05, 0.3, 0], lF: [0.05, -0.05, 0], lB: [-0.05, -0.08, 0] };
   return { ...p, hF: 'open', hB: 'open', ex: 'neutral', look: 0, mouth: 0, hold: {}, back: [], front: [], grips: [], targets: [], dx: 0 }; };
 
 // ---------- IK ----------
@@ -218,8 +229,8 @@ export const ACTIONS = {
     P.ry = -97 - hop * 14; P.rx = 0; plant(P, 8, -8, hop * 12, hop * 10); P.ex = 'grin'; P.mouth = 0.8; P.head = -0.15;
     const S = shoulderOf(P), pump = sin(t * 2 * PI * 1.6) * 0.18; P.aF = [lerp(0.1, 2.3 + pump, up), lerp(0.3, 2.45 + pump, up), 0]; P.aB = [lerp(-0.1, 2.95 - pump, up), lerp(0.3, 3.05 - pump, up), 0]; P.hF = P.hB = 'fist'; return P; },
   // ---- 7-8: walk / run (Mixamo, foot-locked: the root moves at the clip's speed) ----
-  walk: (t, o) => { const P = base(t * (o.rate || 1), 'walk'); P.dx = t * (CL.walk.speed * 100) * (o.rate || 1); P.ex = o.ex || 'neutral'; P.hF = P.hB = 'open'; return P; },
-  run: (t, o) => { const P = base(t, 'run'); P.dx = t * (CL.run.speed * 100) * (o.rate || 1); P.ex = o.ex || 'determined'; P.hF = P.hB = 'fist'; P.mouth = 0.2; return P; },
+  walk: (t, o) => { const P = base(t * (o.rate || 1), 'walk'); P.dx = K4S.cur ? footLockDx('walk', t * (o.rate || 1)) : t * (CL.walk.speed * 100) * (o.rate || 1); P.ex = o.ex || 'neutral'; P.hF = P.hB = 'open'; return P; },
+  run: (t, o) => { const P = base(K4S.cur ? t * (o.rate || 1) : t, 'run');   /* K4 12-20: the cadence follows o.rate (rate 0.1 ran at full cadence = running in place) */ P.dx = K4S.cur ? footLockDx('run', t * (o.rate || 1)) : t * (CL.run.speed * 100) * (o.rate || 1); P.ex = o.ex || 'determined'; P.hF = P.hB = 'fist'; P.mouth = 0.2; return P; },
   // ---- 9-11: sit down / seated / stand up (the real 18 in seat is at u -SEAT_U; the hip sits 9 u above it) ----
   sitDown: (t, o) => { const c = CL.standToSit, P = base(min(t, c.dur - 0.01), 'standToSit'); P.dx = -53.3; lowerSeat(P); if (o.furn !== false) { P.back.push((g) => W2.chair(g, 4, o.col)); P.chair = 1; } if (t > c.dur - 0.2) P.seat = { y: -SEAT_U }; P.ex = 'calm'; return P; },
   seated: (t, o) => { const P = base(t, o.talk ? 'sitTalk' : 'sitIdle'); if (!CL.sitTalk) Object.assign(P, base(t, 'sitIdle')); lowerSeat(P); if (o.furn !== false) { P.back.push((g) => W2.chair(g, 4, o.col)); P.chair = 1; } P.seat = { y: -SEAT_U }; P.ex = 'calm'; P.mouth = o.talk ? 0.25 * max(0, sin(t * 11)) : 0; return P; },
@@ -499,6 +510,7 @@ export function drawPerson(g, a, t, opt = {}) {
     drawHand(g, J, P, sd, t, dark, C); };
   // order: far arm, far leg, torso, near leg, head, near arm (+ held props wrapped by the hands)
   P.k2off = a.k2 === false || !K2.on;
+  if (C.look === 'real' && a.k4 && LOOK.body4 && !P.k2off) { LOOK.body4(g, J, P, C, t, a); for (const fn of P.front) fn(g); g.restore(); return { P, J }; }   // K4 12-20: one facing for feet, hips, chest + head (kit/lib/k4body.js)
   if (C.look === 'real' && LOOK.body && !P.k2off) { LOOK.body(g, J, P, C, t, a, { leg, torso: () => drawTorso(g, J, P, C) }); for (const fn of P.front) fn(g); g.restore(); return { P, J }; }   // K2: the real-look body (kit/lib/k2body.js)
   if (C.look === 'real' && LOOK.neck) LOOK.neck(g, J, P, C, t, a);   // K1: the neck under everything, the shirt over its base
   arm('B', true); leg('B', true); drawTorso(g, J, P, C); leg('F', false);

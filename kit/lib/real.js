@@ -196,4 +196,5 @@ function neckline(g, C, P) {   // torso frame (hip = 0, up = -y); the neck's cen
 const rr2 = (g, x, y, w, h, col) => { g.beginPath(); g.roundRect(x, y, w, h, 1.2); g.fillStyle = col; g.fill(); };
 
 LOOK.head = drawReal; LOOK.torso = drawRealTorso; LOOK.neck = drawRealNeck;
-import './k2body.js';   // K2 12-19: the real-look body (tapered arms, real hands, arm layering, joint limits); K2.on = false (people.js) = off
+import './k2body.js';
+import './k4body.js';   // K4 12-20: the one-facing body (opt-in per spec: S0(stub, ANG, { K4: true }))   // K2 12-19: the real-look body (tapered arms, real hands, arm layering, joint limits); K2.on = false (people.js) = off

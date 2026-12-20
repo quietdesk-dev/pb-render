@@ -59,6 +59,7 @@ function limb(g, segs, col, dark) {   // segs: [[A, B, ra, rb], ...] one colour:
 function drawArm(g, L, C, P, dark, part) {
   const q = L.q, S = L.S, E = L.E, W = L.W, sk = shade(C.skin || '#D9A178', dark ? -0.15 : 0), sleeve = dark ? shade(C.sleeve || C.top, -0.2) : (C.sleeve || C.top);
   const rS = 5.75 * q, rE = 4.8 * q, rW = 3.7 * q, fore = part === 'fore';
+  (P._skinLog = P._skinLog || []).push(sk);   // K4 check: the skin actually drawn
   const pb = [L.Cc[0] - sin(L.hd) * 4.2, L.Cc[1] - cos(L.hd) * 4.2];   // palm base (the hand starts here)
   if (C.sleeveShort) {
     const M = lerpP(S, E, 0.55);

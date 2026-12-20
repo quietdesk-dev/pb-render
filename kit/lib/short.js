@@ -27,9 +27,9 @@ export { BED };
 export { P, SC, PL, layer, pt, ppm, quad, contact, glow, onQuad, clockHands, regPlate, ACTIONS, joints, CAST, PW, PH };
 export const INK = '#120e18';
 
-export async function S0(stub, angles) {
-  await loadPlates(angles); SC.n = 0;
-  const T = await tl(globalThis.V3_STUB || stub), X = { T, dur: T.dur, S: [], sfx: [], portals: [], whips: [], shakes: [], rolls: [], live: {}, K: {} };
+export async function S0(stub, angles, opts = {}) {   // K4 12-20: opts { K4: true } = the K4 body kit (one facing, same skin, no sway, travel, the K4 bed) + the K4 BODY CHECK; { k4check: true } = the check only
+  await loadPlates(angles); SC.n = 0; globalThis.K4CHECK = !!(opts.K4 || opts.k4check);
+  const T = await tl(globalThis.V3_STUB || stub), X = { T, dur: T.dur, S: [], sfx: [], portals: [], whips: [], shakes: [], rolls: [], live: {}, K: {}, K4: !!opts.K4 };
   X.L0 = (n) => T.lines[n - 1].t0; X.L1 = (n) => T.lines[n - 1].t1; X.w = (n, s, k) => wAt(T, n, s, k);
   // ---------- projection of a 3D set point into a plate (meta.cam) -> [x, y, px per metre] ----------
   X.proj = (ang, p) => { const c = PL[ang].meta.cam, P0 = c.pos, L = c.look, n = (v) => { const l = hypot(...v); return v.map((q) => q / l); }, cr = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
@@ -73,7 +73,8 @@ export async function S0(stub, angles) {
   X.board = (fn, t0, t1, o = {}) => { const tl0 = o.tl0 ?? t0, cam = o.cam || X.KC(t0, [[t0, 540, 960, 1], [t1, 540, 960 + (o.drift ?? 30), o.push ?? 1.06]], false);
     X.S.push(SC('board', t0, t1, () => ({ so: { bg: o.bg || '#000', diagram: o.diagram !== false, part: o.label, draw: (g, tl2) => fn(g, tl2 + (t0 - tl0), o.o || {}) }, beats: [[t0, t1, cam, o.label || fn.name]] }))); };
   // a person spec for X.shot (wraps v3lib P): p = X.place(...), acts [[tAbs, act, o]], extra = {clipBelow, air, z, ...}
-  X.who = (id, p, acts, extra = {}) => ({ ...P(id, p.who, p.x, acts, { y: p.y, s: p.s, f: p.f, z: extra.z, touch: extra.touch ?? true }), air: extra.air ?? true, autoChair: false, ...(extra.clipBelow != null ? { clipBelow: extra.clipBelow } : {}) });
+  X.who = (id, p, acts, extra = {}) => { if (X.K4) acts = acts.map(([t, act, o]) => [t, act, { ...(o || {}), k4: 1, ...(extra.face != null && (o || {}).face == null ? { face: extra.face } : {}) }]);   // K4: every act is built as a K4 pose (still clips, no jiggle, facing)
+    return { ...P(id, p.who, p.x, acts, { y: p.y, s: p.s, f: p.f, z: extra.z, touch: extra.touch ?? true }), air: extra.air ?? true, autoChair: false, ...(extra.clipBelow != null ? { clipBelow: extra.clipBelow } : {}), ...(X.K4 ? { k4: 1 } : {}) }; };
   // ---------- an offscreen board picture (portals, frame in frame, a screen in the set) ----------
   const OC = new OffscreenCanvas(1080, 1920), og = OC.getContext('2d');
   X.pic = (fn, u, o = {}) => { og.setTransform(1, 0, 0, 1, 0, 0); og.globalAlpha = 1; og.clearRect(0, 0, 1080, 1920); fn(og, u, o); return OC; };
