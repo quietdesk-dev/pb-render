@@ -8,7 +8,7 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carDriver
 import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards276.js';
-const ANG = ['class_a', 'er2_c', 'class_b', 'street_b', 'street_c', 'car_s', 'car_p', 'er2_w', 'er_adult_b', 'kitchen_b', 'kitchen_e'];
+const ANG = ['class_a', 'er2_c', 'class_b', 'street_b', 'street_c', 'car_s', 'car_p', 'er2_w', 'er2_b', 'kitchen_b', 'kitchen_e'];
 const X = await S0('s276-chewed-pen-cap', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = REAL_CAST.guyA;
@@ -54,24 +54,24 @@ export default function spec() {
   X.shot(CB, c2, c3, { label: "3 here's what happened (class_b, he holds the pen up)", cam: push(c2, c3, p3.hx - 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.98, 1.05),
     people: [{ ...X.who('me', p3, [[-1, 'live276', o3]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CB, 'mid')] });
   // ---------- V4 "In the middle of a test," (class_a, the classmate beside him): she looks up, hands on her cheeks ----------
-  const o4 = { p: 'handsFace', at: 0.1, seated: 1, furn: false, ex: 'shocked' }, p4 = X.place(CL, 'headL', 'mate', 'live276', o4, 0.25, 1), q4 = sit(CL, { p: p4, act: 'live276', o: o4 }), z4 = X.headZ(p4, 400);
-  X.shot(CL, c3, c4, { label: '4 in the middle of a test (a classmate looks up)', cam: push(c3, c4, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.98, 1.05),
-    people: [{ ...X.who('mate', p4, [[c3 - 1, 'live276', o4]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CL, 'mid')] });
+  const o4 = { p: 'handsFace', at: 0.1, seated: 1, furn: false, ex: 'shocked' }, p4 = X.place(CB, 'headL', 'mate', 'live276', o4, 0.25, 1), q4 = sit(CB, { p: p4, act: 'live276', o: o4 }), z4 = X.headZ(p4, 400);
+  X.shot(CB, c3, c4, { label: '4 in the middle of a test (a classmate looks up)', cam: push(c3, c4, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.98, 1.05),
+    people: [{ ...X.who('mate', p4, [[c3 - 1, 'live276', o4]]), yaw: 0.4 }], fore: [layer(CB, 'mid')] });
   // ---------- V5 [board] "the fire alarm blares." ----------
   X.board(B.alarmBoard, c4, c5, { label: '5 board: the fire alarm blares', bg: '#D81E2A', diagram: false, o: { ring: w(2, 'blares') - c4 - 0.1 }, cam: X.KC(c4, [[c4, 540, 940, 1.0], [c5, 540, 960, 1.07]], false) });
   // ---------- V6 [board] "He gasps, and the pen cap shoots down his windpipe." ----------
   X.board(B.windpipeBoard, c5, c6, { label: '6 board: the cap shoots down his windpipe', bg: '#1A2448', o: { shoot: w(3, 'shoots') - c5 - 0.05, skin: HE.skin }, cam: X.KC(c5, [[c5, 540, 900, 1.0], [c6, 540, 960, 1.06]], false) });
   // ---------- V7 "Outside with his class," (street_b): two classmates talk, a dumb-founded shrug ----------
   const SA = 'street_b', oA = { pose: 'talk', beats: [0.2, 0.9], ex: 'happy' }, oB = { pose: 'shrug', at: 0.3, hold: 1.0, ex: 'worried' };
-  const pA = standOn(X, SA, 'curb', 'mate', 'live276', { ...oA, p: 'talk' }, 1), pB = standOn(X, SA, 'hood', 'pal', 'live276', { ...oB, p: 'shrug' }, -1), mxA = (pA.hx + pB.hx) / 2, zAB = min(X.headZ(pA, 340), 950 / (abs(pA.hx - pB.hx) + 5 * pA.r));
+  const pA = standOn(X, SA, 'walk', 'mate', 'live276', { ...oA, p: 'talk' }, 1), pB = standOn(X, SA, 'hood', 'pal', 'live276', { ...oB, p: 'shrug' }, -1), mxA = (pA.hx + pB.hx) / 2, zAB = min(X.headZ(pA, 340), 950 / (abs(pA.hx - pB.hx) + 5 * pA.r));
   X.shot(SA, c6, c7, { label: '7 outside with his class (two classmates)', cam: push(c6, c7, mxA, (pA.hy + pB.hy) / 2 + 1.7 * pA.r, zAB * 0.98, 1.04),
     people: [{ ...X.who('pal', pB, [[c6 - 1, 'live276', { ...oB, p: 'shrug' }]]), yaw: 0.3 }, { ...X.who('mate', pA, [[c6 - 1, 'live276', { ...oA, p: 'talk' }]]), yaw: 0.3 }] });
   // ---------- V8 "he can barely pull in any air." (street_c): hunched, both hands on his chest ----------
-  const SC = 'street_c', o8 = { p: 'clutchChest', ex: 'pain', nod: 0.03, hz: 3.4 }, p8 = standOn(X, SC, 'curb', 'hero', 'live276', o8, 1), z8 = X.headZ(p8, 430);
+  const SC = 'street_c', o8 = { p: 'clutchChest', ex: 'pain', nod: 0.03, hz: 3.4 }, p8 = standOn(X, SC, 'walk', 'hero', 'live276', o8, 1), z8 = X.headZ(p8, 430);
   X.shot(SC, c7, c8, { label: '8 he can barely pull in any air (street, hands on his chest)', cam: push(c7, c8, p8.hx - 0.2 * p8.r, p8.hy + 1.4 * p8.r, z8 * 0.98, 1.05),
     people: [{ ...X.who('me', p8, [[c7 - 1, 'live276', o8]]), yaw: 0.4 }] });
   // ---------- V9 "In his mom's car," (car_s): mom drives, worried, both hands on the wheel ----------
-  const CDd = 'car_s', qD = sit(CDd, carDriver(X, CDd, 'mom', 1, { steer: [[0, -0.3], [1.6, -0.36], [2.6, -0.3]], ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 450), gX = pt(CDd, 'gripL')[0];
+  const CDd = 'car_s', qD = sit(CDd, carDriver(X, CDd, 'mom', 1, { steer: [[0, -0.3], [1.6, -0.36], [2.6, -0.3]], ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 380), gX = pt(CDd, 'gripL')[0];
   X.shot(CDd, c8, c9, { label: "9 in his mom's car (driving, hands on the wheel)", cam: push(c8, c9, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97, 1.04),
     people: [X.who('mom', pD, [[c8 - 1, qD.act, qD.o]])], fore: [layer(CDd, 'console')] });
   // ---------- V10 "every breath comes out as a whistle." (car_p): he sits hunched, the whistle lines at his mouth ----------
@@ -84,14 +84,13 @@ export default function spec() {
   // ---------- V11 "At the ER, the" (er2_w): the doctor holds up the X-ray film ----------
   const EW = 'er2_w', oD = { p: 'holdUp', prop: 'xray276', at: 0.05, ex: 'focus' }, pDc = X.place(EW, 'nurse', 'doc', 'live276', oD, 0.25, -1), zDc = X.headZ(pDc, 430);
   X.shot(EW, c10, c11, { label: '11 at the ER: the doctor holds up the X-ray', cam: push(c10, c11, pDc.hx - 0.6 * pDc.r, pDc.hy + 0.9 * pDc.r, zDc * 0.97, 1.04),
-    people: [X.who('doc', pDc, [[c10 - 1, 'live276', oD]], { clipBelow: pDc.hy + 3.45 * pDc.r })], fore: [layer(EW, 'mid')] });
+    people: [X.who('doc', pDc, [[c10 - 1, 'live276', oD]], { clipBelow: pDc.hy + 4.8 * pDc.r })], fore: [layer(EW, 'mid')] });
   // ---------- V12 [board] "shows nothing, because the cap is plastic." ----------
   X.board(B.xrayBoard, c11, c12, { label: '12 board: the X-ray shows nothing (plastic is see-through)', bg: '#1E3A5C', diagram: false, o: { ghost: w(6, 'plastic') - c11 - 0.5, hold: 1 }, cam: X.KC(c11, [[c11, 540, 940, 1.0], [c12, 540, 980, 1.06]], false) });
-  // ---------- V13 "So doctors send a" (er_adult_b): he lies in bed, the doctor behind the bed explains ----------
-  const ER = 'er_adult_b', o13 = { p: 'lieBed', ex: 'worried', nod: 0.03, hz: 1.4 }, p13 = X.place(ER, 'head', 'hero', 'pose', { pose: 'lieBed' }, 0.25, 1), oDc = { p: 'talk', beats: [0.15, 0.55], ex: 'focus' }, pDd = X.place(ER, 'doc', 'doc', 'live276', oDc, 0.25, -1);
-  const zE = min(X.headZ(p13, 360), 1000 / (abs(pDd.hx - p13.hx) + 5 * p13.r)), cxE = (pDd.hx + p13.hx) / 2, cyE = (pDd.hy + p13.hy) / 2 + 0.7 * p13.r;
-  X.shot(ER, c12, c13, { label: '13 so doctors send a camera (he in bed, the doctor explains)', cam: push(c12, c13, cxE, cyE, zE * 0.98, 1.04),
-    people: [{ ...X.who('me', p13, [[c12 - 1, 'live276', o13]], { clipBelow: p13.hy + 0.95 * p13.r }), front: true }, { ...X.who('doc', pDd, [[c12 - 1, 'live276', oDc]]), yaw: 0.2 }], fore: [layer(ER, 'mid')] });
+  // ---------- V13 "So doctors send a" (er2_b): the doctor talks, standing straight ----------
+  const EB = 'er2_b', oDc = { p: 'talk', beats: [0.15, 0.6, 1.1], ex: 'focus' }, pDd = X.place(EB, 'nurse', 'doc', 'live276', oDc, 0.25, -1), zE = X.headZ(pDd, 420);
+  X.shot(EB, c12, c13, { label: '13 so doctors send a camera (the doctor explains)', cam: push(c12, c13, pDd.hx - 0.6 * pDd.r, pDd.hy + 0.9 * pDd.r, zE * 0.97, 1.04),
+    people: [{ ...X.who('doc', pDd, [[c12 - 1, 'live276', oDc]], { clipBelow: pDd.hy + 4.8 * pDd.r }), yaw: 0.3 }], fore: [layer(EB, 'mid')] });
   // ---------- V14 [board] "camera down his throat and pull it out." ----------
   X.board(B.scopeBoard, c13, c14, { label: '14 board: a camera down his throat, the claw pulls the cap out', bg: '#3A2E5A', o: { grab: w(7, 'pull') - c13 - 0.35, pull: w(7, 'pull') - c13 + 0.05, skin: HE.skin }, cam: X.KC(c13, [[c13, 540, 920, 1.0], [c14, 540, 940, 1.06]], false) });
   // ---------- V15 "Back home, he spots a tiny" (kitchen_b): at the table he holds a pen cap up, curious ----------
