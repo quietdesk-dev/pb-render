@@ -54,7 +54,7 @@ export default function spec() {
   X.shot(KE, c2, c3, { label: "3 here's what happened (kitchen, he holds the pen up)", cam: push(c2, c3, p3.hx - 0.3 * p3.r, p3.hy + 1.4 * p3.r, z3 * 0.98, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'live276', o3]]), yaw: 0.3 }] });
   // ---------- V4 "In the middle of a test," (class_a, the classmate beside him): she looks up, hands on her cheeks ----------
-  const o4 = { p: 'handsFace', at: 0.1, seated: 1, furn: false, ex: 'shocked' }, p4 = X.place(CB, 'headL', 'mate', 'live276', o4, 0.25, 1), q4 = sit(CB, { p: p4, act: 'live276', o: o4 }), z4 = X.headZ(p4, 385);
+  const CB = 'class_b', o4 = { p: 'handsFace', at: 0.1, seated: 1, furn: false, ex: 'shocked' }, p4 = X.place(CB, 'headL', 'mate', 'live276', o4, 0.25, 1), q4 = sit(CB, { p: p4, act: 'live276', o: o4 }), z4 = X.headZ(p4, 385);
   X.shot(CB, c3, c5, { label: '4 in the middle of a test, the fire alarm blares (a classmate looks up, the red light flashes)', cam: push(c3, c5, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.96, 1.16),
     people: [{ ...X.who('mate', p4, [[c3 - 1, 'live276', o4]]), yaw: 0.4 }], fore: [layer(CB, 'mid')] });
   X.tops(c3, c5, [(g, a, b, t) => { const k = ss((t - w(2, 'alarm')) / 0.15), fl = sin((t - w(2, 'alarm')) * 22) > 0 ? 1 : 0.3, r = p4.r, lx = p4.hx + 2.5 * r, ly = p4.hy - 2.3 * r; if (k <= 0) return; g.save(); g.globalAlpha = k;
