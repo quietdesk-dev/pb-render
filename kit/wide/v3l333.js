@@ -72,7 +72,7 @@ export default function spec() {
     people: [X.who('me', p9, [[c5b - 1, 'sw333', o9]])], fore: [storm(cam9, { dark: 0.3, clouds: 1, rain: 1.3 })], });
   X.tops(c5b, c6, [(g, a, b, t) => B.zapFx333(g, p9.hx, p9.hy + 1.2 * p9.r, p9.r, t, ss((t - c5b) / 0.15))]);
   // ---------- 6a "He drops," (yard_w, wide): he sways, then falls onto the wet lawn ----------
-  const o10 = PS('stand', { ex: 'pain', sw: 0.3 }), o10f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p10 = slide(standOn(X, YW, 'lawn', 'hero', 'sw333', o10, 1), -150), z10 = X.headZ(p10, 300);
+  const YW = 'yard_w', o10 = PS('stand', { ex: 'pain', sw: 0.3 }), o10f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p10 = slide(standOn(X, YW, 'lawn', 'hero', 'sw333', o10, 1), -150), z10 = X.headZ(p10, 300);
   const k10 = (t, x, y, z) => cc(x, y, z);
   X.shot(YW, c6, c6b, { label: '6a he drops (lawn: he sways and falls onto the wet grass)', cam: X.KC(c6, [[c6, ...k10(0, p10.hx, p10.hy + 1.5 * p10.r, z10)], [tFall, ...k10(0, p10.hx, p10.hy + 1.5 * p10.r, z10 * 1.03)], [tFall + 0.5, ...k10(0, p10.hx, p10.hy + 2.3 * p10.r, z10 * 0.78)], [c6b, ...k10(0, p10.hx, p10.hy + 2.3 * p10.r, z10 * 0.8)]]),
     people: [X.who('me', p10, [[c6 - 1, 'sw333', o10], [tFall, 'sw333', o10f]])], fore: [storm(cc(p10.hx, p10.hy + 2.0 * p10.r, z10 * 0.85), { dark: 0.3, clouds: 1, rain: 1.2 })] });
