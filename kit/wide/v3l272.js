@@ -35,8 +35,8 @@ export default function spec() {
   const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'in') - 0.05, cTwo = w(2, 'two') - 0.05, c4 = w(3, 'his') - 0.05, c5 = w(3, 'brain') - 0.05, c6 = w(4, 'walking') - 0.05, c7 = w(4, 'asks') - 0.05;
   const c8 = w(4, 'over') - 0.05, c9 = w(5, 'he') - 0.05, c10 = w(5, 'so') - 0.05, c11 = w(5, 'er') - 0.05, c12 = w(6, 'doctors') - 0.05, c13 = w(6, 'eyes') - 0.05, c14 = w(6, 'memory') - 0.05;
   const c15 = w(7, 'for') - 0.05, c16 = w(7, 'stay') - 0.05, c17 = w(8, 'he') - 0.05, tGag = w(8, 'friends') - 0.05, c19 = w(8, 'knocked') - 0.05;
-  // ---------- V1 FRAME 0 "This guy tipped his chair back" (class_b): rocked back on two chair legs, hands behind his head, grinning; on 'back' it slips ----------
-  const CB = 'class_b', m1 = ppm(CB, 'head'), H1 = [pt(CB, 'head')[0], 2240 - 0.4 * m1, m1], o1 = { p: 'handsOnHead', slip: w(1, 'back') - 0.05, ex: 'happy', at: -1 };
+  // ---------- V1 FRAME 0 "This guy tipped his chair back" (class_b): rocked back on two chair legs, grinning, talking with his hands; on 'back' it slips ----------
+  const CB = 'class_b', m1 = ppm(CB, 'head'), H1 = [pt(CB, 'head')[0], 2240 - 0.4 * m1, m1], o1 = { p: 'talk', slip: w(1, 'back') - 0.05, ex: 'happy', beats: [0.1, 0.75] };
   const p1 = X.place(CB, H1, 'hero', 'rock272', o1, 0.25, 1), z1 = X.headZ(p1, 400); sit(CB, { p: p1, act: 'rock272', o: o1 });
   X.shot(CB, 0, c1, { label: '1 he tipped his chair back (frame 0, it slips)', cam: push(0, c1, p1.hx - 0.3 * p1.r + 120 / z1, p1.hy + 1.4 * p1.r, z1 * 0.92, 1.05),
     people: [{ ...X.who('me', p1, [[0, 'rock272', o1]]), yaw: 0.8 }], fore: [layer(CB, 'mid')] });
@@ -49,9 +49,9 @@ export default function spec() {
   const CL = 'class_a', oT = { pose: 'handsFace', at: 0.1 }, pT = X.place(CL, 'head', 'teach', 'pose', oT, 0.25, -1), zT = X.headZ(pT, 420);
   X.shot(CL, c2, c3, { label: "3 here's what happened (the teacher, shocked)", cam: push(c2, c3, pT.hx - 0.3 * pT.r, pT.hy + 1.1 * pT.r, zT * 0.97),
     people: [{ ...X.who('teach', pT, [[c2, 'pose', oT]], { clipBelow: pt(CL, 'deskTop')[1] + 30 }), yaw: 0.4 }], fore: [layer(CL, 'mid')] });
-  // ---------- V4 "In class, he leans back on two" (class_b wider): rocking on two legs, chatting ----------
-  const o4 = { p: 'talk', ex: 'happy', beats: [0.3, 1.1] }, p4 = X.place(CB, H1, 'hero', 'rock272', o4, 0.25, 1), z4 = X.headZ(p4, 330); sit(CB, { p: p4, act: 'rock272', o: o4 });
-  X.shot(CB, c3, cTwo, { label: '4 in class he leans back on two chair legs (wide, chatting)', cam: push(c3, cTwo, p4.hx - 0.5 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97, 1.08),
+  // ---------- V4 "In class, he leans back on two" (class_b wider): rocking on two legs, hands up on his head, relaxed ----------
+  const o4 = { p: 'handsOnHead', ex: 'happy', at: -1 }, p4 = X.place(CB, H1, 'hero', 'rock272', o4, 0.25, 1), z4 = X.headZ(p4, 330); sit(CB, { p: p4, act: 'rock272', o: o4 });
+  X.shot(CB, c3, cTwo, { label: '4 in class he leans back on two chair legs (wide, hands on head)', cam: push(c3, cTwo, p4.hx - 0.5 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97, 1.08),
     people: [{ ...X.who('me', p4, [[c3 - 1, 'rock272', o4]]), yaw: 0.8 }], fore: [layer(CB, 'mid')] });
   // ---------- V4b "two chair legs." (class_b, the desk on the left): a classmate points at him, grinning (a new subject, not the teacher view again) ----------
   const oP = { pose: 'point', seated: 1, at: 0.1, ex: 'happy' }, pP = X.place(CB, 'headL', 'mate', 'pose', oP, 0.25, 1), zP = X.headZ(pP, 380); sit(CB, { p: pP, act: 'pose', o: oP });
@@ -60,11 +60,11 @@ export default function spec() {
   // ---------- V5 [board] "His head smacks the floor," ----------
   X.board(B.floorBoard, c4, c5, { label: '5 board: his head smacks the floor', bg: '#F2B233', diagram: false, o: { hit: w(3, 'smacks') - c4, skin: SK, hair: HC, top: TOP }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 990, 1.06]], false) });
   // ---------- V6 "brain bounces inside his skull." (class_a, his desk from the front): holding his head, dizzy; the skull cutaway beside him ----------
-  const o6 = { p: 'handsOnHead', ex: 'dizzy', at: 0.05 }, q6 = { p: X.place(CL, 'head', 'hero', 'sway272', { ...o6, seated: 1 }, 0.25, 1), act: 'sway272', o: { ...o6, seated: 1 } }, p6 = sit(CL, q6).p, z6 = X.headZ(p6, 400);
+  const o6 = { p: 'handsOnHead', ex: 'dizzy', at: 0.05 }, q6 = { p: X.place(CL, 'head', 'hero', 'pose', { ...o6, pose: o6.p, seated: 1 }, 0.25, 1), act: 'pose', o: { ...o6, pose: o6.p, seated: 1 } }, p6 = sit(CL, q6).p, z6 = X.headZ(p6, 400);
   const bR6 = 0.18 * 1080 / z6, bub6 = [p6.hx + 1.6 * p6.r, p6.hy - 1.7 * p6.r];
   X.shot(CL, c5, c6, { label: '6 his brain bounces inside his skull (cutaway)', cam: push(c5, c6, p6.hx + 0.8 * p6.r, p6.hy + 0.1 * p6.r, z6 * 0.97, 1.04),
-    people: [{ ...X.who('me', p6, [[c5, 'sway272', q6.o]]), yaw: 0.6 }], fore: [layer(CL, 'mid')] });
-  X.tops(c5, c6, [(g, a, b, t) => { const h = X.jointAt(p6, 'sway272', t - c5, q6.o, 'Hd'); B.skullBubble(g, bub6[0], bub6[1], bR6, t - c5, h[0] + 0.7 * p6.r, h[1] - 0.6 * p6.r, w(3, 'bounces') - c5, ss((t - c5) / 0.2), SK, HC); }]);
+    people: [{ ...X.who('me', p6, [[c5, 'pose', q6.o]]), yaw: 0.6 }], fore: [layer(CL, 'mid')] });
+  X.tops(c5, c6, [(g, a, b, t) => { const h = X.jointAt(p6, 'pose', t - c5, q6.o, 'Hd'); B.skullBubble(g, bub6[0], bub6[1], bR6, t - c5, h[0] + 0.7 * p6.r, h[1] - 0.6 * p6.r, w(3, 'bounces') - c5, ss((t - c5) / 0.2), SK, HC); }]);
   X.key(c5, c6, 'skull', () => [bub6[0] - bR6, bub6[1] - bR6, bub6[0] + bR6, bub6[1] + bR6]);
   // ---------- V7 "Walking home," (street_w_walk wide, still camera): he and his friend walk ----------
   const SW = 'street_w_walk', R7 = { pose: 'walk', rate: 0.55 }, T7 = c6 - 0.3, p7 = standOn(X, SW, 'walk', 'hero', 'pose', R7, -1), q7 = standOn(X, SW, 'far', 'pal', 'pose', R7, -1), z7 = X.headZ(p7, 210);
@@ -84,7 +84,7 @@ export default function spec() {
   X.shot(KW, c9, c10, { label: "10 he can't remember falling (kitchen, shrug)", cam: push(c9, c10, p10.hx + 0.2 * p10.r, p10.hy + 1.6 * p10.r, z10 * 0.97),
     people: [{ ...X.who('me', p10, [[c9, 'pose', q10.o]]), yaw: 0.25 }] });
   // ---------- V11 "so his mom takes him" (car_d): mom drives, both hands on the wheel, worried (framed low; the caption moves down for this shot) ----------
-  const CDd = 'car_d', qD = sit(CDd, carDriver(X, CDd, 'mom', -1, { steer: 0.5, ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 440);
+  const CDd = 'car_d', qD = sit(CDd, carDriver(X, CDd, 'mom', -1, { steer: 0.1, ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 440);
   X.shot(CDd, c10, c11, { label: '11 his mom takes him (driving, hands on the wheel)', cam: push(c10, c11, pD.hx, pD.hy + 0.35 * pD.r, zD, 1.03),
     people: [X.who('mom', pD, [[c10 - 1, qD.act, qD.o]])], fore: [layer(CDd, 'dash')] });
   // ---------- V12 "to the ER." (car_p, passenger): hands in his lap, dizzy head sway ----------
@@ -129,7 +129,7 @@ export default function spec() {
   for (const a of ANG) if (a !== DN) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   // ---------- captions + sound (clean cuts: no whooshes on cuts; the slip whoosh is the chair's own sound) ----------
   X.caps({ em: ['tipped', 'chair', 'brain', 'leans', 'two', 'legs', 'smacks', 'floor', 'bounces', 'skull', 'same', 'question', "can't", 'remember', 'mom', 'er', 'eyes', 'memory', 'concussion', 'days', 'rest', 'friends', 'knocked', 'bear'],
-    yAt: () => 1480 });
+    yAt: (t) => (t >= c10 && t < c11 ? 1200 : 1480) });   // the drive shot: the caption sits above her hands on the wheel
   X.sf(o1.slip + 0.05, 'whoosh', -12); X.sf(w(3, 'smacks') + 0.02, 'thump', -7); X.sf(w(3, 'bounces') + 0.02, 'pop', -13);
   X.sf(w(6, 'concussion'), 'ding', -15); X.sf(tGag, 'lowhit', -9); X.sf(w(8, 'bear'), 'thump', -10);
   return X.done({ music: { t0: 0, t1: tGag }, beds: [[0, c1, 'room'], [c2, c4, 'room'], [c12, c15, 'ward']] });
