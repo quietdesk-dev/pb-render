@@ -127,13 +127,13 @@ export const POSES = {
   shocked: (t, o) => { const P = A.shocked(t, o), k = ss(t / 0.15), tr = (q) => 1.2 * sin(t * 23 + q) * ss((t - 0.4) / 0.2); armTo(P, 'F', restQ('F', t), [32 + tr(1), 18 + tr(2), PI - 0.6], k); armTo(P, 'B', restQ('B', t, 1.7), [24 + tr(3), 24 + tr(4), PI - 0.5], k); P.hF = P.hB = 'spread';
     return fin(P, 'shocked', o, { B: k > 0.4 ? 'front' : 'auto' }); },   // palms out at the chest (never over the face)
   // --- pain ---
-  clutchStomach: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn }) : A.stand(t), k = ss((t - at0(o, 0.2)) / 0.3), rk = (o.rock ?? 1) * k * sin((t - at0(o, 0.2)) * 2 * PI * 0.9);
+  clutchStomach: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn ?? false }) : A.stand(t), k = ss((t - at0(o, 0.2)) / 0.3), rk = (o.rock ?? 1) * k * sin((t - at0(o, 0.2)) * 2 * PI * 0.9);
     P.lean += 0.2 * k + 0.04 * rk; P.head += 0.14 * k; P.ex = o.ex || (k > 0.5 ? 'pain' : 'neutral'); P.mouth = 0.25 * k; P.mouthO = 1;
     armTo(P, 'F', restQ('F', t), (Q) => [torsoPt(Q, 9, -33), 2.0], k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => [torsoPt(Q, 4, -24), 1.9], k); P.hF = P.hB = 'palm';
     return fin(P, 'clutchStomach', o, { B: k > 0.3 ? 'front' : 'auto' }); },
-  clutchChest: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn }) : A.stand(t), k = ss((t - at0(o)) / 0.3), b = sin(t * 2.4) * k; P.lean += 0.16 * k + 0.02 * b; P.head += 0.12 * k; P.ex = o.ex || (k > 0.5 ? 'pain' : 'neutral'); P.mouth = 0.3 * k;
+  clutchChest: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn ?? false }) : A.stand(t), k = ss((t - at0(o)) / 0.3), b = sin(t * 2.4) * k; P.lean += 0.16 * k + 0.02 * b; P.head += 0.12 * k; P.ex = o.ex || (k > 0.5 ? 'pain' : 'neutral'); P.mouth = 0.3 * k;
     armTo(P, 'F', restQ('F', t), [10, 34, 1.9], k); armTo(P, 'B', restQ('B', t, 1.7), [8, 42, 2.0], k); P.hF = P.hB = 'palm'; return fin(P, 'clutchChest', o, { B: k > 0.3 ? 'front' : 'auto' }); },
-  winceHand: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn }) : A.stand(t), k = ss((t - at0(o)) / 0.3), sh = k * 2.2 * sin(t * 26) * (1 - ss((t - at0(o) - 0.9) / 0.6)); P.lean += 0.06 * k; P.head += 0.1 * k; P.ex = o.ex || (k > 0.5 ? 'pain' : 'neutral'); P.mouth = 0.35 * k; P.mouthO = 1;
+  winceHand: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn ?? false }) : A.stand(t), k = ss((t - at0(o)) / 0.3), sh = k * 2.2 * sin(t * 26) * (1 - ss((t - at0(o) - 0.9) / 0.6)); P.lean += 0.06 * k; P.head += 0.1 * k; P.ex = o.ex || (k > 0.5 ? 'pain' : 'neutral'); P.mouth = 0.35 * k; P.mouthO = 1;
     armTo(P, 'F', restQ('F', t), [30, 34 + sh, 2.3], k); P.hF = k > 0.5 ? 'spread' : 'open'; const J = joints(P);
     armTo(P, 'B', restQ('B', t, 1.7), [J.WF[0] - 3 - shoulderOf(P)[0], J.WF[1] + 3 - shoulderOf(P)[1], 1.4], k); P.hB = k > 0.5 ? 'grip' : 'open'; return fin(P, 'winceHand', o, { B: k > 0.3 ? 'front' : 'auto' }); },
   fall: (t, o) => fin(A.fall(t, o), 'fall', o, { backOK: 'FB', straight: 'FB' }),
