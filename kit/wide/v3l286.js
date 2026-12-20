@@ -1,6 +1,6 @@
 // kit/wide/v3l286.js (W6i 12-20, K2): s286 "What If You Ate a Grilled Hot Dog". Poses ONLY from the K2/K3 pose kit, clean cuts (no pans, no orbits), no same pose back to back. Models: v3l278.js, v3l274.js, v3l282.js.
 // Shots (who: pose): 1 yard_a hero eat | 2 er2_c hero lieBed (flash) | 3a yard_b dad holdUp (brush) | 3b board: scrubbing | 4 board: the bristle snaps, hides in the hot dog | 5a bed_teen_b hero lieBed | 5b board: belly stab |
-//   6 bath_m hero clutchStomach | 7a er2_a hero point (propped) + doc talk | 7b board: scan | 8 er_adult_b hero lieBed + doc holdUp (tongs) | 9a kitchen_e dad holdUp (brush) | 9b board: old brush |
+//   6 bath_m hero clutchStomach | 7a er2_a hero point (propped) | 7b board: scan | 8 er_adult_b hero lieBed + doc holdUp (tongs) | 9a kitchen_e dad holdUp (brush) | 9b board: old brush |
 //   10 kitchen_b hero handsFace (seated) alone, the brush on the table + Father's Day card (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
@@ -71,10 +71,9 @@ export default function spec() {
   // ---------- V7a "At the ER, a scan finds" (er2_a): the doctor beside the bed; he points at his belly ----------
   const EA = 'er2_a', o7 = PS('point', { seated: 1, furn: false, bed: 1, ex: 'pain' }), q0 = X.place(EA, 'head', 'hero', 'pose', o7, 0.25, 1), hd7 = pt(EA, 'head'), p7 = X.place(EA, [hd7[0] - 0.4 * q0.r, hd7[1] - 1.7 * q0.r, ppm(EA, 'head')], 'hero', 'pose', o7, 0.25, 1);
   sit(EA, { p: p7, act: 'pose', o: o7 });
-  const oDt = PS('talk', { beats: [0.3, 1.0], ex: 'focus' }), pD7 = X.place(EA, 'doc', 'doc', 'sw286', oDt, 0.25, 1);
-  const z7 = min(X.headZ(pD7, 340), 1080 / (abs(p7.hx - pD7.hx) + 3.2 * pD7.r)), cx7 = (p7.hx + pD7.hx) / 2, cy7 = (p7.hy + pD7.hy) / 2 + 0.7 * pD7.r;
-  X.shot(EA, c8, c9, { label: '7a at the ER the doctor talks, he points at his belly', cam: push(c8, c9, cx7, cy7, z7 * 0.98, 1.05),
-    people: [X.who('doc', pD7, [[c8 - 1, 'sw286', oDt]]), { ...X.who('me', p7, [[c8 - 1, 'sw286', o7]]), yaw: 0.3 }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
+  const z7 = X.headZ(p7, 360), cx7 = p7.hx + 0.3 * p7.r, cy7 = p7.hy + 1.0 * p7.r;
+  X.shot(EA, c8, c9, { label: '7a at the ER, in the bed, he points at his belly', cam: push(c8, c9, cx7, cy7, z7 * 0.98, 1.05),
+    people: [{ ...X.who('me', p7, [[c8 - 1, 'sw286', o7]]), yaw: 0.3 }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V7b "a wire poking through his gut." [board]: the scan ----------
   X.board(B.scanBoard, c9, c10, { label: '7b board: the scan shows a bright wire through the gut wall', bg: '#2A6AC8', diagram: false, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.04]], false) });
   // ---------- V8 "Surgeons pull it out and patch the hole." (er_adult_b): he lies in bed, the doctor holds up the tongs with the tiny wire ----------
@@ -99,10 +98,10 @@ export default function spec() {
   const z10 = X.headZ(p10, 400), cx10 = p10.hx + 0.5 * p10.r, cy10 = p10.hy + 1.45 * p10.r, tb = pt(KB, 'table'), r10 = p10.r;
   const tCard = w(9, "father's") - 0.25;
   // the old brush lies on the table (head toward him), with a red bow on the handle
-  const brushT = (g) => { const x0 = p10.hx + 0.2 * r10, y0 = tb[1] - 0.35 * r10, sc = r10 * 0.0125; B.brushShape(g, x0, y0, sc, -0.05, { miss: [2, 6], rust: 1 });
+  const brushT = (g) => { const x0 = p10.hx + 0.2 * r10, y0 = tb[1] + 0.3 * r10, sc = r10 * 0.0125; B.brushShape(g, x0, y0, sc, -0.05, { miss: [2, 6], rust: 1 });
     g.save(); g.translate(x0 + 215 * sc, y0 - 6 * sc); g.fillStyle = '#120E18'; g.beginPath(); g.ellipse(-26 * sc, 0, 52 * sc, 38 * sc, 0.5, 0, 7); g.ellipse(26 * sc, 0, 52 * sc, 38 * sc, -0.5, 0, 7); g.fill();
     g.fillStyle = '#E8283A'; g.beginPath(); g.ellipse(-26 * sc, 0, 44 * sc, 30 * sc, 0.5, 0, 7); g.ellipse(26 * sc, 0, 44 * sc, 30 * sc, -0.5, 0, 7); g.fill(); g.fillStyle = '#B81828'; g.beginPath(); g.arc(0, 0, 18 * sc, 0, 7); g.fill(); g.restore(); };
-  const card = (g, a, b, t) => { const k = ss((t - tCard) / 0.2), cx = p10.hx - 0.35 * r10, cy = p10.hy - 2.9 * r10, W = 4.3 * r10, H = 1.9 * r10; if (k <= 0) return;
+  const card = (g, a, b, t) => { const k = ss((t - tCard) / 0.2), cx = p10.hx + 0.4 * r10, cy = p10.hy - 2.3 * r10, W = 4.2 * r10, H = 1.5 * r10; if (k <= 0) return;
     g.save(); g.translate(cx, cy); g.rotate(-0.04); g.scale(k, k); g.fillStyle = 'rgba(0,0,0,0.3)'; g.beginPath(); g.roundRect(-W / 2 + 6, -H / 2 + 8, W, H, 16); g.fill(); g.fillStyle = '#120E18'; g.beginPath(); g.roundRect(-W / 2 - 5, -H / 2 - 5, W + 10, H + 10, 20); g.fill(); g.fillStyle = '#FFD84A'; g.beginPath(); g.roundRect(-W / 2, -H / 2, W, H, 16); g.fill();
     fitText(g, 'Happy', 0, -0.26 * H, W * 0.8, H * 0.3, { col: '#2A1A10' }); fitText(g, "FATHER'S DAY", 0, 0.2 * H, W * 0.88, H * 0.42, { col: '#E8283A', stroke: ['#2A1A10', 6] }); g.restore(); };
   X.shot(KB, c13, END, { label: "10 the punchline: his hands on his cheeks, the brush on the table, FATHER'S DAY", cam: push(c13, END, cx10, cy10 - 0.4 * r10, z10 * 0.97, 1.03),
