@@ -55,7 +55,7 @@ export default function spec() {
   const KC = 'kitchen_c', o3 = PS('phone', { at: 0.1, ex: 'worried', sw: 0.3 }), p3 = standOn(X, KC, 'counter', 'hero', 'sw324', o3, 1), z3 = X.headZ(p3, 360);
   X.shot(KC, c2, c2b, { label: "2a she's late for class (kitchen: she grabs her phone, worried)", cam: push(c2, c2b, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05), people: [X.who('me', p3, [[c2 - 1, 'sw324', o3]])] });
   // ---------- 2b "hurries out the door with her phone." (yard_w): she hurries across the lawn, the camera follows ----------
-  const YW = 'field_a', R2 = PS('walk', { rate: 0.7, ex: 'worried', swing: 0.4, sw: 0.1 }), T2 = c2b - 0.3, f2 = follow(YW, 'field', R2, T2, -200, 330, c2b, c3);
+  const YW = 'field_a', R2 = PS('walk', { rate: 0.45, ex: 'worried', swing: 0.4, sw: 0.1 }), T2 = c2b - 0.3, f2 = follow(YW, 'field', R2, T2, -420, 330, c2b, c3);
   X.shot(YW, c2b, c3, { label: '2b she hurries out the door (park field: a brisk walk, the camera follows)', cam: X.KC(c2b, f2.kf), people: [X.who('me', f2.p, [[T2, 'sw324', R2]])] });
   // ---------- 3 "Behind the wheel, she looks down to answer a text." (car_d): hands on the wheel, her head dips to the phone ----------
   const CD = 'car_d', q4 = sit(CD, carDriver(X, CD, 'hero', -1, { steer: 0.05, ex: 'happy' })), p4 = q4.p, z4 = X.headZ(p4, 430);

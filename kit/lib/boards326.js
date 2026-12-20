@@ -35,15 +35,15 @@ function box(g, w, h, col, tag, flip, glow = 0, t = 0) {
 export function boxesBoard(g, u, o = {}) {
   bgf(g, '#3A5A9A', '#10183A', 540, 800); const fl = o.flipAt ?? 1.1, f = ss((u - fl) / 0.55), gl = ss((u - fl - 0.5) / 0.35), inK = ss(u / 0.4);
   g.save(); g.fillStyle = 'rgba(255,255,255,0.08)'; rr(g, 60, 1660, 960, 24, 12); g.fill(); g.restore();
-  g.save(); g.translate(540 - 300 * inK + 0 + 0, 740); g.translate(-190 + 0, 0); g.rotate(-0.05 + 0.01 * sin(u * 2)); g.translate(0, 0); box(g, 440, 700, '#2A8AE8', 'COLD RELIEF', f, gl, u); g.restore();
-  g.save(); g.translate(540 + 300 * inK + 0, 900); g.translate(190 + 0, 0); g.rotate(0.05 - 0.01 * sin(u * 2)); box(g, 440, 700, '#2FA860', 'NIGHT COLD', f, gl, u + 0.3); g.restore();
+  g.save(); g.translate(300, 760); g.scale(inK, inK); g.rotate(-0.05 + 0.01 * sin(u * 2)); box(g, 440, 700, '#2A8AE8', 'COLD RELIEF', f, gl, u); g.restore();
+  g.save(); g.translate(780, 900); g.scale(inK, inK); g.rotate(0.05 - 0.01 * sin(u * 2)); box(g, 440, 700, '#2FA860', 'NIGHT COLD', f, gl, u + 0.3); g.restore();
   const eq = ss((u - fl - 0.7) / 0.3); if (eq > 0) { g.save(); g.globalAlpha = eq; g.translate(540, 1270); g.scale(0.8 + 0.2 * eq, 0.8 + 0.2 * eq); fitText(g, 'SAME MEDICINE', 0, 0, 940, 130, { col: '#FFD23A', stroke: [INK, 10] }); g.restore(); }
   fitText(g, 'TWO BOXES', 540, 160, 900, 130, { col: '#FFFFFF', stroke: [INK, 10] });
   vig(g, 0.3, 520, 1300); grain(g, u);
 }
 
 // ---------- hand props (1 unit = 1 inch): a box the hero holds up, front side out ----------
-for (const [nm, col, tag] of [['box326', '#2A8AE8', 'COLD RELIEF'], ['box326b', '#2FA860', 'NIGHT COLD']]) addProp(nm, 7, 'h', { rot: 0, use: [0, 0], band: 2, draw(g) {
+for (const [nm, col, tag] of [['box326', '#2A8AE8', 'COLD RELIEF'], ['box326b', '#2FA860', 'NIGHT COLD']]) addProp(nm, 8, 'h', { rot: -PI / 2, use: [0, 0], band: 5, draw(g) {
   g.save(); g.scale(0.0125, 0.0125); box(g, 400, 600, col, tag, 0, 0, 0); g.restore(); } });
 
 // ---------- zoom-ring art (r = ring radius) ----------
