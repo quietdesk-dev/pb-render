@@ -7,7 +7,7 @@ import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, 
 import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards305.js';
-const ANG = ['kitchen_e', 'er_adult_a', 'class_a', 'hall_b', 'bath_m_night', 'kitchen_c', 'kitchen_b', 'bed_teen_s', 'bed_teen_b', 'car_w', 'car_ps', 'clinic_d', 'hosp_h', 'living_c'];
+const ANG = ['kitchen_e', 'er_adult_a', 'class_a', 'hall_b', 'bath_m_night', 'kitchen_c', 'kitchen_b', 'bed_teen_s', 'car_w', 'car_ps', 'clinic_d', 'hosp_h', 'living_c'];
 const X = await S0('s305-always-thirsty', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN (class, "his mom drives him"): no beard, no bald head, no glasses
@@ -64,11 +64,7 @@ export default function spec() {
   X.shot(KB, c7, c8, { label: "4b he's lost weight and looks wiped out (sitting at the table, drained)", cam: push(c7, c8, p7.hx + 0.3 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.06), people: [X.who('me', p7, [[c7 - 1, 'sw305', q7.o]])], fore: [layer(KB, 'mid')] });
   // ---------- 5a "One morning he's too weak to stand," (bed_teen_a): on the bed edge, slumped, a hand on his belly ----------
   const BA = 'bed_teen_s', o8 = PS('clutchStomach', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q8 = seated(BA, 'seat', 'hero', 'sw305', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 330);
-  X.shot(BA, c8, c9, { label: "5a one morning he's too weak to stand (on the bed edge, slumped)", cam: push(c8, c9, p8.hx + 0.2 * p8.r, p8.hy + 1.7 * p8.r, z8 * 0.97, 1.06), people: [X.who('me', p8, [[c8 - 1, 'sw305', q8.o]])], fore: [layer(BA, 'mid')] });
-  // ---------- 5b "and he's breathing fast." (bed_teen_b): lying in bed, his chest heaving ----------
-  const BB = 'bed_teen_b', o9 = PS('lieBed', { ex: 'pain' }), p9 = X.place(BB, 'lieHead', 'hero', 'sw305', o9, 0.25, 1), z9 = X.headZ(p9, 400);
-  X.shot(BB, c9, c10, { label: "5b and he's breathing fast (in bed, wincing)", cam: push(c9, c10, p9.hx + 0.5 * p9.r, p9.hy + 1.2 * p9.r, z9 * 0.97, 1.05),
-    people: [{ ...X.who('me', p9, [[c9 - 1, 'sw305', o9]], { clipBelow: p9.hy + 1.5 * p9.r }), front: true }], fore: [layer(BB, 'blanket')] });
+  X.shot(BA, c8, c10, { label: "5a one morning he's too weak to stand, and he's breathing fast (on the bed edge: slumped, then a hand on the chest)", cam: push(c8, c10, p8.hx + 0.2 * p8.r, p8.hy + 1.7 * p8.r, z8 * 0.97, 1.08), people: [X.who('me', p8, [[c8 - 1, 'sw305', q8.o], [c9, 'sw305', { ...q8.o, pose: 'clutchChest', at: 0.05 }]])], fore: [layer(BA, 'mid')] });
   // ---------- 6a "His mom drives him" (car_w WIDE, <= 1.5 s): mom drives, he slumps beside her ----------
   const CW = 'car_w', qM = sit(CW, carDriver(X, CW, 'mom', -1, { ex: 'worried' })), pM = qM.p, o10 = PS('sitChair', { furn: false, at: 0.1, ex: 'tired' }), qH = sit(CW, carRider(X, CW, 'hero', -1, 'sw305', o10, 'pHip')), pH = qH.p, z10 = X.headZ(pM, 240);
   X.shot(CW, c10, c11, { label: '6a his mom drives him (car wide: mom at the wheel, he slumps in the passenger seat)', cam: push(c10, c11, (pM.hx + pH.hx) / 2, pM.hy + 1.6 * pM.r, z10 * 0.97, 1.04), people: [X.who('mom', pM, [[c10 - 1, qM.act, qM.o]]), X.who('me', pH, [[c10 - 1, 'sw305', qH.o]])], fore: [layer(CW, 'dash')] });
@@ -84,13 +80,13 @@ export default function spec() {
   const HH = 'hosp_h', o13 = PS('stand', { ex: 'focus' }), p13 = standOn(X, HH, 'push', 'hero', 'sw305', o13, 1);
   p13.x += 380; p13.hx += 380; p13.chest = [p13.chest[0] + 380, p13.chest[1]]; p13.belly = [p13.belly[0] + 380, p13.belly[1]];
   const o13n = PS('holdUp', { prop: 'meter305', ex: 'happy', at: 0.1 }), p13n = X.place(HH, [p13.hx + 3.4 * p13.r, p13.hy, ppm(HH, 'pushHead')], 'nurse', 'sw305', o13n, 0.25, -1), z13 = min(X.headZ(p13, 330), 1080 / (abs(p13.hx - p13n.hx) + 3.6 * p13.r));
-  X.shot(HH, c14, c15, { label: '8 a nurse shows him how to check his blood sugar (hospital corridor: she holds up a small meter, he looks)', cam: push(c14, c15, (p13.hx + p13n.hx) / 2, p13.hy + 1.5 * p13.r, z13 * 0.97, 1.05), people: [X.who('me', p13, [[c14 - 1, 'sw305', o13]]), X.who('nurse', p13n, [[c14 - 1, 'sw305', o13n]])] });
+  X.shot(HH, c14, c15, { label: '8 a nurse shows him how to check his blood sugar (hospital corridor: she holds up a small meter, he looks)', cam: push(c14, c15, (p13.hx + p13n.hx) / 2, p13.hy + 1.5 * p13.r, z13 * 0.97, 1.05), people: [X.who('me', p13, [[c14 - 1, 'sw305', o13]]), X.who('nurse', p13n, [[c14 - 1, 'sw305', o13n]])], fore: [zoomAt(p13n, 'sw305', o13n, c14 - 1, (g, r, t) => B.ringMeter(g, r, t), { on: w(8, 'check') - 0.1, rk: 1.0, dxk: 1.6, dyk: 1.7, joint: 'CF', others: [p13], dir: 1, cam: [(p13.hx + p13n.hx) / 2, z13 * 1.0] })] });
   // ---------- 9a [board] "That night, he watches a whole movie" ----------
   X.board(B.movieBoard, c15, c16, { label: '9a board: a TV, a night-city movie, the progress bar fills, THE END', bg: '#140E30', diagram: false, cam: X.KC(c15, [[c15, 540, 960, 1.0], [c16, 540, 975, 1.05]], false) });
   // ---------- 9b PUNCHLINE "without getting up once." (living_c): in the armchair, a big bowl of popcorn, a ring: BATHROOM TRIPS 0 ----------
   const LC = 'living_c', o15 = PS('holdUp', { seated: 1, furn: false, prop: 'popcorn305', at: 0.1, ex: 'happy' }), q15 = seated(LC, 'armHip', 'hero', 'sw305', o15, -1), p15 = q15.p, z15 = X.headZ(p15, 340), tR = w(9, 'getting') - 0.2;
   X.shot(LC, c16, END, { label: '9b PUNCHLINE: he never gets up (armchair, a big bowl of popcorn; ring: BATHROOM TRIPS 0)', cam: X.KC(c16, [[c16, p15.hx - 0.4 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.95], [tR - 0.02, p15.hx - 0.4 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.97], [tR + 0.25, p15.hx - 0.2 * p15.r, p15.hy + 1.3 * p15.r, z15 * 1.0], [END, p15.hx - 0.2 * p15.r, p15.hy + 1.3 * p15.r, z15 * 1.03]]),
-    people: [X.who('me', p15, [[c16 - 1, 'sw305', q15.o]])], fore: [layer(LC, 'arm'), zoomAt(p15, 'sw305', q15.o, c16 - 1, (g, r, t) => B.ringTrips(g, r, t), { on: tR, rk: 1.1, dxk: 2.4, dyk: 0.9, dir: 1, cam: [p15.hx - 0.2 * p15.r, z15 * 1.03] })] });
+    people: [X.who('me', p15, [[c16 - 1, 'sw305', q15.o]])], fore: [layer(LC, 'arm'), zoomAt(p15, 'sw305', q15.o, c16 - 1, (g, r, t) => B.ringTrips(g, r, t), { on: tR, rk: 1.45, dxk: 2.0, dyk: 0.6, dir: 1, cam: [p15.hx - 0.2 * p15.r, z15 * 1.03] })] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['thirsty', 'killed', 'glass', 'never', 'bathroom', 'night', 'weight', 'weak', 'breathing', 'ER', 'insulin', 'diabetes', 'sugar', 'movie', 'once'], yAt: () => 1480 });
   X.sf(w(2, 'never') - 0.05, 'tick', -12); X.sf(w(3, 'again') + 0.5, 'tick', -12); X.sf(w(7, 'insulin') - 0.05, 'pop', -12); X.sf(w(8, 'sugar') - 0.05, 'ding', -12); X.sf(tR + 0.1, 'boing', -12);
