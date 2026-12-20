@@ -32,7 +32,7 @@ export default function spec() {
   X.shot(EA, c1, c2, { label: '1b and could not breathe (flash-forward: in the ER bed, gasping)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.7 * p2.r, z2 * 0.98, 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw320', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- 2 "He feels a sharp pinch in his chest while sitting in class." (class_a): at his desk, a hand-press on his chest ----------
-  const CA = 'class_a', o3 = PS('clutchChest', { seated: 1, furn: false, at: 0.5, ex: 'pain' }), q3 = seated(CA, 'hip', 'hero', 'sw320', o3, 1), p3 = lift(q3.p, 0.9 * q3.p.r), z3 = X.headZ(p3, 380);
+  const CA = 'class_a', o3 = PS('clutchChest', { seated: 1, furn: false, at: 0.5, ex: 'pain' }), q3 = (() => { const oo = { seated: 1, ...o3 }, p = X.place(CA, 'hip', 'hero', 'sw320', oo, 0.25, 1, { by: 'hip' }); lift(p, 0.9 * p.r); const q = { p, act: 'sw320', o: oo }; (SE[CA] = SE[CA] || []).push(clinicSeat(X, q)); return q; })(), p3 = q3.p, z3 = X.headZ(p3, 380);
   X.shot(CA, c2, c3, { label: '2 a sharp pinch in his chest in class (at his desk, hands on his chest)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'sw320', q3.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- 3 "It hurts more every time he breathes in." (living_a): standing at home, a pained breath ----------
@@ -45,7 +45,7 @@ export default function spec() {
   const YB = 'yard_b', o6 = PS('clutchStomach', { at: 0.2, ex: 'pain' }), p6 = standOn(X, YB, 'cook', 'hero', 'sw320', o6, -1), z6 = X.headZ(p6, 360);
   X.shot(YB, c5, c6, { label: '5 gasping, cannot catch his breath (yard, hands on his head)', cam: push(c5, c6, p6.hx + 0.3 * p6.r, p6.hy + 1.5 * p6.r, z6 * 0.97, 1.05), people: [X.who('me', p6, [[c5 - 1, 'sw320', o6]])] });
   // ---------- 6 "His coach calls an ambulance." (street_b): the coach has the phone at his ear, a teammate shocked ----------
-  const SB = 'street_b', o7 = PS('phoneCall', { at: 0.1, ex: 'worried' }), o7t = PS('shocked', { at: 0.2, ex: 'shocked' }), p7 = standOn(X, SB, 'curb', 'coach', 'sw320', o7, 1), p7t = slide(standOn(X, SB, 'curb', 'tm', 'sw320', o7t, -1), 2.7 * p7.r), z7 = min(X.headZ(p7, 330), 1080 / (abs(p7.hx - p7t.hx) + 6.4 * p7.r));
+  const SB = 'street_b', o7 = PS('phoneCall', { at: 0.1, ex: 'worried' }), o7t = PS('shocked', { at: 0.2, ex: 'shocked' }), p7 = standOn(X, SB, 'curb', 'coach', 'sw320', o7, 1), p7t = slide(standOn(X, SB, 'curb', 'tm', 'sw320', o7t, -1), 2.4 * p7.r), z7 = min(X.headZ(p7, 330), 1080 / (abs(p7.hx - p7t.hx) + 8.0 * p7.r));
   X.shot(SB, c6, c7, { label: '6 his coach calls an ambulance (street: phone at his ear, a teammate shocked)', cam: push(c6, c7, (p7.hx + p7t.hx) / 2, p7.hy + 1.4 * p7.r, z7 * 0.98, 1.04),
     people: [X.who('tm', p7t, [[c6 - 1, 'sw320', o7t]]), X.who('coach', p7, [[c6 - 1, 'sw320', o7]])] });
   // ---------- 7 [board] "At the ER, the x-ray shows one of his lungs has collapsed." ----------
@@ -65,7 +65,7 @@ export default function spec() {
   X.shot(FD, c9, c10, { label: '9a he says his shoe feels funny (field, hero BIG pointing at his shoe; a ring shows the orange shoe)', cam: push(c9, c10, p9.hx + 0.8 * p9.r, p9.hy + 3.4 * p9.r, z9 * 0.97, 1.03),
     people: [X.who('me', p9, [[c9 - 1, 'sw320', o9]])], fore: [ring(p9)] });
   // ---------- 9b THE PUNCHLINE "The coach calls an ambulance anyway." (field_a): the coach is on the phone AGAIN, he stands there deadpan, BIG ----------
-  const o10 = PS('shrug', { at: 0.1, hold: 3, ex: 'flat' }), o10c = PS('phoneCall', { at: 0.15, ex: 'worried' }), p10 = slide(standOn(X, FD, 'field', 'hero', 'sw320', o10, -1), 1.9 * 100), p10c = slide(standOn(X, FD, 'field', 'coach', 'sw320', o10c, 1), -1.9 * 100);
+  const o10 = PS('shrug', { at: 0.1, hold: 3, ex: 'flat' }), o10c = PS('phoneCall', { at: 0.15, ex: 'worried' }), p10 = slide(standOn(X, FD, 'field', 'hero', 'sw320', o10, -1), 2.3 * 100), p10c = slide(standOn(X, FD, 'field', 'coach', 'sw320', o10c, 1), -2.3 * 100);
   const z10 = min(X.headZ(p10, 280), 1080 / (abs(p10.hx - p10c.hx) + 4.2 * p10.r));
   X.shot(FD, c10, END, { label: '9b PUNCHLINE: the coach calls an ambulance anyway (field: coach on the phone, the hero deadpan next to him, big)', cam: push(c10, END, (p10.hx + p10c.hx) / 2, p10.hy + 1.9 * p10.r, z10 * 0.96, 1.03),
     people: [X.who('coach', p10c, [[c10 - 1, 'sw320', o10c]]), X.who('me', p10, [[c10 - 1, 'sw320', o10]])] });
