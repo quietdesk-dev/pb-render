@@ -43,7 +43,7 @@ export default function spec() {
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw296', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- V2a "He twists his ankle in gym," (field_a): he lands from a jump, his ankle gives, he falls ----------
   const FD = 'field_a', tF = w(2, 'twists') + 0.1, o3a = PS('cheer', { at: 0.05, ex: 'happy' }), o3b = PS('fall', { stay: 1, ex: 'pain', at: 0.05 }), p3 = slide(standOn(X, FD, 'field', 'hero', 'sw296', o3a, -1), 80), z3 = X.headZ(p3, 270);
-  X.shot(FD, c2, c3, { label: '2a he twists his ankle in gym (field wide, high: he lands, his ankle gives, he falls)', cam: push(c2, c3, p3.hx, p3.hy + 3.1 * p3.r, z3 * 0.97, 1.04), people: [X.who('me', p3, [[c2 - 1, 'sw296', o3a], [tF, 'sw296', o3b]])] });
+  X.shot(FD, c2, c3, { label: '2a he twists his ankle in gym (field wide, high: he lands, his ankle gives, he falls)', cam: push(c2, c3, p3.hx, p3.hy + 4.9 * p3.r, z3 * 0.97, 1.04), people: [X.who('me', p3, [[c2 - 1, 'sw296', o3a], [tF, 'sw296', o3b]])] });
   // ---------- V2b "he grabs frozen peas from the freezer." (kitchen_e): he holds up the bag of peas ----------
   const KE = 'kitchen_e', o4 = PS('holdUp', { prop: 'peas296', ex: 'determined', at: 0.15 }), p4 = X.place(KE, 'fridgeHead', 'hero', 'sw296', o4, 0.25, 1), z4 = X.headZ(p4, 400);
   X.shot(KE, c3, c4, { label: '2b he grabs frozen peas from the freezer (kitchen: he holds up the bag)', cam: push(c3, c4, p4.hx - 0.2 * p4.r, p4.hy + 1.1 * p4.r, z4 * 0.97, 1.05), people: [X.who('me', p4, [[c3 - 1, 'sw296', o4]])] });
@@ -82,13 +82,13 @@ export default function spec() {
   X.shot(BA, c15, c16, { label: '8b keep off it for weeks (bed edge: sad, a wrapped ankle)', cam: push(c15, c16, p11.hx + 0.1 * p11.r, p11.hy + 2.2 * p11.r, z11 * 0.9, 1.05), people: [X.who('me', p11, [[c15 - 1, 'sw296', q11.o]])], fore: [wrap] });
   // ---------- V9 THE PUNCHLINE "his mom cooked dinner with the same bag of peas." (kitchen_b): he holds his head, BIG; mom holds up the bag; a bowl of hot peas; zoom ring: bag = bowl ----------
   const KB = 'kitchen_b', o12 = PS('shrug', { seated: 1, furn: false, at: 0.1, hold: 3, ex: 'shocked', mouth: 0.4 }), q12 = seated(KB, 'seatHip', 'hero', 'sw296', o12, 1), p12 = q12.p;
-  const sh = pt(KB, 'seatHead'), o12m = PS('holdUp', { prop: 'peas296', ex: 'happy', at: 0.1 }), pM = X.place(KB, [sh[0] + 2.7 * p12.r, sh[1] - 0.5 * p12.r, ppm(KB, 'seatHead')], 'mom', 'sw296', o12m, 0.25, -1), pl = pt(KB, 'plate');
+  const sh = pt(KB, 'seatHead'), o12m = PS('holdUp', { prop: 'peas296', ex: 'happy', at: 0.1 }), pM = X.place(KB, [sh[0] + 2.7 * p12.r, sh[1] - 0.2 * p12.r, ppm(KB, 'seatHead')], 'mom', 'sw296', o12m, 0.25, -1), pl = pt(KB, 'plate');
   const z12 = min(X.headZ(p12, 420), 1080 / (abs(p12.hx - pM.hx) + 3.6 * p12.r)), cx12 = (p12.hx + pM.hx) / 2, cy12 = max(960 / z12, p12.hy + 0.8 * p12.r), tR = w(9, 'same') - 0.1;
-  const kcx = cx12, kcy = cy12, zz = z12 * 0.98, cam12 = X.KC(c16, [[c16, kcx, kcy, zz], [tR - 0.02, kcx, kcy, zz * 1.01], [tR + 0.25, kcx, kcy, zz * 1.14], [END, kcx, kcy, zz * 1.16]]);
+  const kcx = cx12, kcy = cy12, zz = z12 * 0.98, cam12 = X.KC(c16, [[c16, kcx, kcy, zz], [tR - 0.02, kcx, kcy, zz * 1.01], [tR + 0.25, kcx, kcy, zz * 1.08], [END, kcx, kcy, zz * 1.09]]);
   X.shot(KB, c16, END, { label: '9 PUNCHLINE: he shrugs, big; mom holds up the same bag; a bowl of hot peas on the table; framing change + ring: the bag = the bowl', cam: cam12,
     people: [X.who('mom', pM, [[c16 - 1, 'sw296', o12m]], { clipBelow: pl[1] }), X.who('me', p12, [[c16 - 1, 'sw296', q12.o]])],
     fore: [layer(KB, 'mid'), (g, a, b, t) => B.bowlPeas(g, p12.hx + 1.45 * p12.r, pl[1] + 0.3 * p12.r, 2.5 * p12.r, t, ss((t - w(9, 'cooked')) / 0.3)),
-      zoomAt(p12, 'sw296', q12.o, c16 - 1, (g, r, t) => B.ringPunch(g, r, t, 1), { on: tR, rk: 1.4, dxk: 1.6, dyk: 0.1, others: [pM], dir: 1, cam: [kcx, zz * 1.16] })] });
+      zoomAt(p12, 'sw296', q12.o, c16 - 1, (g, r, t) => B.ringPunch(g, r, t, 1), { on: tR, rk: 1.4, dxk: 1.6, dyk: 0.8, others: [pM], dir: 1, cam: [kcx, zz * 1.09] })] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['iced', 'frostbite', 'peas', 'asleep', 'blisters', 'froze', 'wrap', 'same'], yAt: () => 1480 });
   X.sf(w(2, 'twists') + 0.1, 'thump', -9); X.sf(w(3, 'bag') - 0.05, 'pop', -11); X.sf(c7, 'tick', -12); X.sf(w(6, 'blisters'), 'pop', -12); X.sf(w(7, 'froze'), 'ding', -12); X.sf(tR, 'boing', -12);
