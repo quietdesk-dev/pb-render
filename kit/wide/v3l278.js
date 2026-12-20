@@ -56,7 +56,7 @@ export default function spec() {
   // ---------- V5 [board] "Halfway across, it feels like someone kicked his leg." (the crosswalk from above; the burst at his back leg on 'kicked') ----------
   X.board(B.crossBoard, c7, c8, { label: '5 board: halfway across, a kick at his leg', bg: '#5A66C8', diagram: false, o: { hit: w(4, 'kicked') - c7, top: CAST.hero.top, hair: HE.hairCol, skin: SK }, cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
   // ---------- V6 "But nobody's there." (street_b curb): the jolt (shocked), then a shrug on 'nobody's there' ----------
-  const o6 = PS('shocked', { ex: 'pain' }), p6 = standOn(X, SB, 'curb', 'hero', 'pose', PS('stand'), -1), z6 = X.headZ(p6, 420), tN = w(4, "nobody's") - 0.05;
+  const o6 = PS('shocked', { ex: 'pain' }), p6 = standOn(X, SB, 'curb', 'hero', 'pose', PS('stand'), -1), z6 = X.headZ(p6, 370), tN = w(4, "nobody's") - 0.05;
   X.shot(SB, c8, c9, { label: "6 he jolts, then nobody's there (shrug)", cam: push(c8, c9, p6.hx - 0.3 * p6.r, p6.hy + 1.0 * p6.r, z6 * 0.97, 1.05),
     people: [{ ...X.who('me', p6, [[c8 - 1, 'sw278', o6], [tN, 'sw278', PS('shrug', { ex: 'worried', at: 0.1 })]]), yaw: 0.3 }] });
   // ---------- V7 [board] "His Achilles tendon, the thick cord above his heel, just snapped." (the cut-away; it snaps on 'snapped') ----------
@@ -74,7 +74,7 @@ export default function spec() {
   X.shot(CS, c12, c13, { label: '10 his mom drives him to the clinic', cam: push(c12, c13, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97, 1.04),
     people: [X.who('mom', pD, [[c12 - 1, qD.act, qD.o]])], fore: [layer(CS, 'console')] });
   // ---------- V11 "The doctor" (clinic_d): he sits on the table pointing at his calf, the doctor leans in ----------
-  const CD = 'clinic_d', o11 = PS('point', { seated: 1, furn: false, ex: 'pain' }), q11 = seated(CD, 'patHip', 'hero', 'pose', o11, 1), p11 = q11.p, oD = PS('docTool', { prop: 'penlight' }), pDo = X.place(CD, 'docHead', 'doc', 'pose', oD, 0.25, -1), z11 = 0.68;
+  const CD = 'clinic_d', o11 = PS('point', { seated: 1, furn: false, ex: 'pain' }), q11 = seated(CD, [pt(CD, 'patHip')[0] - 330, pt(CD, 'patHip')[1], ppm(CD, 'patHip')], 'hero', 'pose', o11, 1), p11 = q11.p, oD = PS('docTool', { prop: 'penlight' }), pDo = X.place(CD, [1420, pt(CD, 'docHead')[1], ppm(CD, 'docHead')], 'doc', 'pose', oD, 0.25, -1), z11 = 0.68;
   X.shot(CD, c13, c14, { label: '11 the doctor looks at his leg (clinic)', cam: push(c13, c14, (p11.hx + pDo.hx) / 2, p11.hy + 1.6 * p11.r, z11, 1.03),
     people: [X.who('me', p11, [[c13 - 1, 'sw278', o11]]), X.who('doc', pDo, [[c13 - 1, 'sw278', oD]])], fore: [layer(CD, 'mid')] });
   // ---------- V12 [board] "squeezes his calf, and his foot doesn't move." (the blue-gloved hand; the ghost foot flexes, his stays limp) ----------
@@ -83,9 +83,9 @@ export default function spec() {
   const LA = 'living_a', o13 = PS('sitCouch', { seated: 1, furn: false, ex: 'worried' }), q13 = seated(LA, 'couchHip', 'hero', 'pose', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 380), tb = pt(LA, 'tableTop'), bs = p13.r / 110, fl13 = pt(LA, 'standFeet')[1];
   const bootT = (g, a, b, t) => B.boot(g, tb[0] + 0.2 * p13.r, tb[1] + 6, bs), crut = (g, a, b, t) => B.crutches(g, p13.hx + 3.0 * p13.r, fl13 - 560 * p13.r / 72, p13.r / 72);
   X.shot(LA, c15, c16, { label: '13 on the couch: surgery, then a boot', cam: push(c15, c16, p13.hx + 0.6 * p13.r, p13.hy + 1.6 * p13.r, z13 * 0.95, 1.05),
-    people: [X.who('me', p13, [[c15 - 1, 'sw278', o13]])], fore: [bootT, crut] });
+    people: [X.who('me', p13, [[c15 - 1, 'sw278', o13]])], fore: [layer(LA, 'table'), bootT, crut] });
   // ---------- V14 "boot and crutches for months." (living_a insert): the boot on the coffee table, the crutches leaning ----------
-  X.shot(LA, c16, c17, { label: '14 insert: the boot and crutches', cam: push(c16, c17, tb[0] + 0.9 * p13.r, tb[1] - 0.6 * p13.r, 1080 / (6.5 * p13.r), 1.06), fore: [bootT, crut] });
+  X.shot(LA, c16, c17, { label: '14 insert: the boot and crutches', cam: push(c16, c17, tb[0] + 0.9 * p13.r, tb[1] - 0.6 * p13.r, 1080 / (6.5 * p13.r), 1.06), fore: [layer(LA, 'table'), bootT, crut] });
   // ---------- V15 [board] "And the class he was rushing to" (the locker + the timetable, first period "?") ----------
   X.board(B.scheduleBoard, c17, c18, { label: '15 board: the class he was rushing to (?)', bg: '#F2A02A', diagram: false, cam: X.KC(c17, [[c17, 540, 960, 1.0], [c18, 540, 970, 1.04]], false) });
   // ---------- V16 "Gym." (field_a): THE PUNCHLINE, hero big on the sideline with the boot + crutches, a ball on the grass ----------
