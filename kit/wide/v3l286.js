@@ -105,7 +105,7 @@ export default function spec() {
   const z10 = X.headZ(p10, 400), cx10 = p10.hx + 0.5 * p10.r, cy10 = p10.hy + 1.45 * p10.r, tb = pt(KB, 'table'), r10 = p10.r;
   const tCard = w(9, "father's") - 0.25;
   // the old brush lies on the table (head toward him), with a red bow on the handle
-  const brushT = (g) => { const x0 = p10.hx + 0.2 * r10, y0 = tb[1] + 0.3 * r10, sc = r10 * 0.0125; B.brushShape(g, x0, y0, sc, -0.05, { miss: [2, 6], rust: 1 });
+  const brushT = (g) => { const x0 = p10.hx + 0.2 * r10, y0 = tb[1] - 0.2 * r10, sc = r10 * 0.0125; B.brushShape(g, x0, y0, sc, -0.05, { miss: [2, 6], rust: 1 });
     g.save(); g.translate(x0 + 215 * sc, y0 - 6 * sc); g.fillStyle = '#120E18'; g.beginPath(); g.ellipse(-26 * sc, 0, 52 * sc, 38 * sc, 0.5, 0, 7); g.ellipse(26 * sc, 0, 52 * sc, 38 * sc, -0.5, 0, 7); g.fill();
     g.fillStyle = '#E8283A'; g.beginPath(); g.ellipse(-26 * sc, 0, 44 * sc, 30 * sc, 0.5, 0, 7); g.ellipse(26 * sc, 0, 44 * sc, 30 * sc, -0.5, 0, 7); g.fill(); g.fillStyle = '#B81828'; g.beginPath(); g.arc(0, 0, 18 * sc, 0, 7); g.fill(); g.restore(); };
   const card = (g, a, b, t) => { const k = ss((t - tCard) / 0.2), cx = p10.hx + 0.4 * r10, cy = p10.hy - 2.3 * r10, W = 4.2 * r10, H = 1.5 * r10; if (k <= 0) return;
@@ -114,7 +114,7 @@ export default function spec() {
   X.shot(KB, c13, END, { label: "10 the punchline: his hands on his cheeks, the brush on the table, FATHER'S DAY", cam: push(c13, END, cx10, cy10 - 0.4 * r10, z10 * 0.95, 1.14),
     people: [X.who('me', p10, [[c13 - 1, 'sw286', q10.o]])], fore: [layer(KB, 'mid'), brushT, card] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['hot', 'dog', 'surgery', 'dad', 'wire', 'brush', 'snaps', 'hides', 'pain', 'stabs', 'straight', 'scan', 'gut', 'pull', 'patch', 'hole', 'grill', 'gave', "father's", 'day'], yAt: (t) => (t >= c13 ? 1290 : 1480) });
+  X.caps({ em: ['hot', 'dog', 'surgery', 'dad', 'wire', 'brush', 'snaps', 'hides', 'pain', 'stabs', 'straight', 'scan', 'gut', 'pull', 'patch', 'hole', 'grill', 'gave', "father's", 'day'], yAt: () => 1480 });
   X.sf(w(3, 'snaps') + 0.02, 'tick', -10); X.sf(w(4, 'stabs') + 0.02, 'pop', -10); X.sf(w(6, 'finds') + 0.1, 'ding', -14); X.sf(w(7, 'pull') + 0.05, 'pop', -13); X.sf(w(9, "father's") - 0.05, 'boing', -12);
   return X.done({ music: { t0: 0, t1: c13 }, beds: [[c5, c8, 'room'], [c8, c11, 'ward']] });
 }
