@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards302.js';
-const ANG = ['bed_teen_b', 'bed_teen_s', 'class_a', 'bed_teen_b_dark', 'bed_teen_a_dark', 'bath_m', 'kitchen_b', 'clinic_c', 'living_a'];
+const ANG = ['bed_teen_b', 'bath_m', 'class_a', 'bed_teen_b_dark', 'bed_teen_a_dark', 'bath_s', 'kitchen_b', 'clinic_c', 'living_a'];
 const X = await S0('s302-slept-in-his-smartwatch', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.96 };   // a TEEN (school, class): no beard, no bald head, no glasses
@@ -38,9 +38,9 @@ export default function spec() {
     people: [{ ...X.who('me', p1, [[-1, 'sw302', o1]], { clipBelow: p1.hy + 1.5 * p1.r }), front: true }],
     fore: [layer(BB, 'blanket'), (g, a, b, t) => { const [W, E] = lieWrist(BB, p1, 'sw302', o1, -1, t, 1); B.watchOn(g, W, E, p1.r, t, 0); }] });
   // ---------- V2 "and woke up burned." (bed_teen_a): on the bed edge he shakes his wrist, the watch glows red, steam ----------
-  const BA = 'bed_teen_s', o2 = PS('winceHand', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q2 = seated(BA, 'seat', 'hero', 'sw302', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 400);
-  X.shot(BA, c1, c2, { label: '2 and woke up burned (bed edge: he shakes his wrist, the watch glows red)', cam: push(c1, c2, p2.hx + 0.3 * p2.r, p2.hy + 1.5 * p2.r, z2 * 0.97, 1.05),
-    people: [X.who('me', p2, [[c1 - 1, 'sw302', q2.o]])], fore: [wristFx(p2, 'sw302', q2.o, c1 - 1, (t) => 0.5 + 0.5 * ss((t - c1) / 0.5))] });
+  const BA = 'bath_m', o2 = PS('winceHand', { at: 0.1, ex: 'pain' }), p2 = standOn(X, BA, 'mir', 'hero', 'sw302', o2, 1), z2 = X.headZ(p2, 400);
+  X.shot(BA, c1, c2, { label: '2 and woke up burned (bathroom mirror: he shakes his wrist, the watch glows red)', cam: push(c1, c2, p2.hx + 0.3 * p2.r, p2.hy + 1.5 * p2.r, z2 * 0.97, 1.05),
+    people: [X.who('me', p2, [[c1 - 1, 'sw302', o2]])], fore: [layer(BA, 'vanity'), wristFx(p2, 'sw302', o2, c1 - 1, (t) => 0.5 + 0.5 * ss((t - c1) / 0.5))] });
   // ---------- V3 "He never takes it off," (class_a): at his desk, proudly pointing, the watch on his wrist ----------
   const CA = 'class_a', o3 = PS('point', { seated: 1, furn: false, at: 0.15, ex: 'happy' }), q3 = seated(CA, 'hip', 'hero', 'sw302', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 380);
   X.shot(CA, c2, c3, { label: '3 he never takes it off (class: at his desk, proudly pointing, the watch on his wrist)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
@@ -58,10 +58,10 @@ export default function spec() {
   const BS = 'bed_teen_a_dark', o7 = PS('shocked', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q7 = seated(BS, X.proj(BS, [-0.3, 0.54, -1.08]), 'hero', 'sw302', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 380);
   X.shot(BS, c6, c7, { label: '7 he wakes up to a burning pain (night, on the bed edge, startled)', cam: push(c6, c7, p7.hx + 0.2 * p7.r, p7.hy + 1.6 * p7.r, z7 * 0.97, 1.05),
     people: [X.who('me', p7, [[c6 - 1, 'sw302', q7.o]])], fore: [wristFx(p7, 'sw302', q7.o, c6 - 1, 0.8)] });
-  // ---------- V8 "on his wrist." (bath_m): at the sink, running water over the sore wrist, the watch glowing ----------
-  const BM = 'bath_m', o8 = PS('winceHand', { at: 0.1, ex: 'pain' }), p8 = standOn(X, BM, 'mir', 'hero', 'sw302', o8, 1), z8 = X.headZ(p8, 360);
-  X.shot(BM, c7, c8, { label: '8 on his wrist (bathroom mirror: he holds the sore wrist, the watch glows)', cam: push(c7, c8, p8.hx + 0.1 * p8.r, p8.hy + 1.6 * p8.r, z8 * 0.97, 1.05),
-    people: [X.who('me', p8, [[c7 - 1, 'sw302', o8]])], fore: [layer(BM, 'vanity'), wristFx(p8, 'sw302', o8, c7 - 1, 0.7)] });
+  // ---------- V8 "on his wrist." (bath_s): sitting on the toilet lid, the sore wrist held up, the watch glowing ----------
+  const BT = 'bath_s', o8 = PS('winceHand', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q8 = seated(BT, 'loHip', 'hero', 'sw302', o8, -1), p8 = q8.p, z8 = X.headZ(p8, 380);
+  X.shot(BT, c7, c8, { label: '8 on his wrist (bathroom: on the toilet lid, the sore wrist held up, the watch glows)', cam: push(c7, c8, p8.hx - 0.2 * p8.r, p8.hy + 1.5 * p8.r, z8 * 0.97, 1.05),
+    people: [X.who('me', p8, [[c7 - 1, 'sw302', q8.o]])], fore: [wristFx(p8, 'sw302', q8.o, c7 - 1, 0.7)] });
   // ---------- V9 [board] "a big blister has formed" ----------
   X.board(B.blisterBoard, c8, c9, { label: '9 board: the wrist with the watch lifted away, a big blister under it', bg: '#D86A5A', diagram: false, o: { skin: SK }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
   // ---------- V10 "right under the watch." (kitchen_c): at the table he holds up the watch he took off ----------
