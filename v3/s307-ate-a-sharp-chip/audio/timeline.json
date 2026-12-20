@@ -1,0 +1,577 @@
+{
+ "s307_001": {
+  "start": 0.0,
+  "end": 3.475,
+  "onsets": [],
+  "text": "This guy ate a chip and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.526,
+    0.701
+   ],
+   [
+    "a",
+    0.701,
+    0.826
+   ],
+   [
+    "chip",
+    0.826,
+    1.101
+   ],
+   [
+    "and",
+    1.151,
+    1.226
+   ],
+   [
+    "landed",
+    1.276,
+    1.651
+   ],
+   [
+    "in",
+    1.701,
+    1.801
+   ],
+   [
+    "the",
+    1.801,
+    1.851
+   ],
+   [
+    "ER.",
+    2.176,
+    2.426
+   ],
+   [
+    "Here's",
+    2.751,
+    3.001
+   ],
+   [
+    "why.",
+    3.076,
+    3.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s307_002": {
+  "start": 3.475,
+  "end": 6.615,
+  "onsets": [],
+  "text": "He's watching the game, crunching chips by the handful.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.776,
+    3.901
+   ],
+   [
+    "watching",
+    3.951,
+    4.301
+   ],
+   [
+    "the",
+    4.326,
+    4.376
+   ],
+   [
+    "game,",
+    4.426,
+    4.776
+   ],
+   [
+    "crunching",
+    4.851,
+    5.226
+   ],
+   [
+    "chips",
+    5.276,
+    5.55
+   ],
+   [
+    "by",
+    5.601,
+    5.726
+   ],
+   [
+    "the",
+    5.751,
+    5.801
+   ],
+   [
+    "handful.",
+    5.851,
+    6.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s307_003": {
+  "start": 6.615,
+  "end": 9.125,
+  "onsets": [],
+  "text": "One big, sharp chip goes down sideways.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    6.701,
+    6.951
+   ],
+   [
+    "big,",
+    7.026,
+    7.276
+   ],
+   [
+    "sharp",
+    7.401,
+    7.651
+   ],
+   [
+    "chip",
+    7.701,
+    7.92
+   ],
+   [
+    "goes",
+    7.976,
+    8.176
+   ],
+   [
+    "down",
+    8.226,
+    8.476
+   ],
+   [
+    "sideways.",
+    8.551,
+    9.125
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s307_004": {
+  "start": 9.125,
+  "end": 11.455,
+  "onsets": [],
+  "text": "It scrapes the whole way down his throat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    9.376,
+    9.451
+   ],
+   [
+    "scrapes",
+    9.501,
+    9.826
+   ],
+   [
+    "the",
+    9.876,
+    9.926
+   ],
+   [
+    "whole",
+    9.976,
+    10.226
+   ],
+   [
+    "way",
+    10.276,
+    10.476
+   ],
+   [
+    "down",
+    10.526,
+    10.701
+   ],
+   [
+    "his",
+    10.726,
+    10.851
+   ],
+   [
+    "throat.",
+    10.926,
+    11.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s307_005": {
+  "start": 11.455,
+  "end": 13.855,
+  "onsets": [],
+  "text": "After that, every swallow hurts.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    11.676,
+    11.926
+   ],
+   [
+    "that,",
+    11.976,
+    12.15
+   ],
+   [
+    "every",
+    12.276,
+    12.526
+   ],
+   [
+    "swallow",
+    12.601,
+    13.026
+   ],
+   [
+    "hurts.",
+    13.076,
+    13.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s307_006": {
+  "start": 13.855,
+  "end": 17.215,
+  "onsets": [],
+  "text": "His dad drives him to the ER with the bag in his lap.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.138,
+    14.288
+   ],
+   [
+    "dad",
+    14.363,
+    14.663
+   ],
+   [
+    "drives",
+    14.713,
+    15.063
+   ],
+   [
+    "him",
+    15.088,
+    15.238
+   ],
+   [
+    "to",
+    15.288,
+    15.763
+   ],
+   [
+    "the",
+    15.763,
+    15.763
+   ],
+   [
+    "ER",
+    15.763,
+    15.963
+   ],
+   [
+    "with",
+    16.063,
+    16.188
+   ],
+   [
+    "the",
+    16.188,
+    16.263
+   ],
+   [
+    "bag",
+    16.313,
+    16.588
+   ],
+   [
+    "in",
+    16.613,
+    16.663
+   ],
+   [
+    "his",
+    16.688,
+    16.813
+   ],
+   [
+    "lap.",
+    16.863,
+    17.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s307_007": {
+  "start": 17.215,
+  "end": 20.115,
+  "onsets": [],
+  "text": "The doctor looks down his throat and finds a scratch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.563,
+    17.613
+   ],
+   [
+    "doctor",
+    17.663,
+    17.963
+   ],
+   [
+    "looks",
+    18.013,
+    18.21
+   ],
+   [
+    "down",
+    18.263,
+    18.463
+   ],
+   [
+    "his",
+    18.488,
+    18.613
+   ],
+   [
+    "throat",
+    18.688,
+    18.988
+   ],
+   [
+    "and",
+    19.038,
+    19.113
+   ],
+   [
+    "finds",
+    19.188,
+    19.463
+   ],
+   [
+    "a",
+    19.488,
+    19.513
+   ],
+   [
+    "scratch.",
+    19.588,
+    20.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s307_008": {
+  "start": 20.115,
+  "end": 23.525,
+  "onsets": [],
+  "text": "It's rare, the doctor says, but a sharp chip can do it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    20.463,
+    20.613
+   ],
+   [
+    "rare,",
+    20.688,
+    21.038
+   ],
+   [
+    "the",
+    21.113,
+    21.163
+   ],
+   [
+    "doctor",
+    21.213,
+    21.588
+   ],
+   [
+    "says,",
+    21.663,
+    21.988
+   ],
+   [
+    "but",
+    22.038,
+    22.138
+   ],
+   [
+    "a",
+    22.163,
+    22.213
+   ],
+   [
+    "sharp",
+    22.313,
+    22.588
+   ],
+   [
+    "chip",
+    22.638,
+    22.78
+   ],
+   [
+    "can",
+    22.913,
+    23.038
+   ],
+   [
+    "do",
+    23.088,
+    23.238
+   ],
+   [
+    "it.",
+    23.288,
+    23.338
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s307_009": {
+  "start": 23.525,
+  "end": 27.53,
+  "onsets": [],
+  "text": "In the waiting room, his dad finishes the bag, chewing very carefully.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    23.888,
+    23.988
+   ],
+   [
+    "the",
+    23.988,
+    24.063
+   ],
+   [
+    "waiting",
+    24.113,
+    24.438
+   ],
+   [
+    "room,",
+    24.488,
+    24.788
+   ],
+   [
+    "his",
+    24.838,
+    24.963
+   ],
+   [
+    "dad",
+    25.038,
+    25.338
+   ],
+   [
+    "finishes",
+    25.388,
+    25.738
+   ],
+   [
+    "the",
+    25.788,
+    25.838
+   ],
+   [
+    "bag,",
+    25.888,
+    26.23
+   ],
+   [
+    "chewing",
+    26.313,
+    26.613
+   ],
+   [
+    "very",
+    26.663,
+    26.88
+   ],
+   [
+    "carefully.",
+    26.938,
+    27.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
