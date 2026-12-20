@@ -14,7 +14,7 @@ CAST.hero = { ...HE, kind: 'tee', top: '#E8503A', pants: '#2F3A5A' };
 CAST.doc = { ...REAL_CAST.docA };
 const PS = (pose, o = {}) => ({ pose, ...o });
 // sw300: a kit pose with a small head sway (head only; the arms stay the kit's) + optional cheeks puffed (P.puff)
-ACTIONS.sw300 = (t, o = {}) => { const { sw = 0.2, puff = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (puff) P.puff = puff; return P; };
+ACTIONS.sw300 = (t, o = {}) => { const { sw = 0.2, puff = 0, ex2, exAt = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (puff) P.puff = puff; if (ex2 && t >= exAt) P.ex = ex2; return P; };
 // rock300: a visibly active person (frame 0): a head nod + a small body rock, kit arms untouched
 ACTIONS.rock300 = (t, o = {}) => { const { amp = 1, ...r } = o, P = ACTIONS.pose(t, r); P.head += amp * 0.1 * sin(t * 9); P.lean += amp * 0.04 * sin(t * 7); return P; };
 export default function spec() {
@@ -39,7 +39,7 @@ export default function spec() {
   X.shot(K2, c1, c2, { label: '2 his eye filled with blood (flash-forward: kitchen, shocked, one eye red)', cam: push(c1, c2, p2.hx + 0.1 * p2.r, p2.hy + 1.2 * p2.r, z2 * 0.97, 1.05), people: [{ ...X.who('me', p2, [[c1 - 1, 'sw300', o2]]), yaw: YAW }] });
   X.tops(c1, c2, [redOn(p2, 'sw300', o2, c1 - 1, YAW, ramp(c1 + 0.1, c1 + 0.5))]);
   // ---------- V3 "He wants a gym selfie," (bath_m): the mirror selfie, phone up ----------
-  const BM = 'bath_m', o3 = PS('phone', { at: 0.3, ex: 'proud' }), p3 = standOn(X, BM, 'mir', 'hero', 'sw300', o3, 1), z3 = X.headZ(p3, 400);
+  const BM = 'bath_m', o3 = PS('phone', { at: 0.3, ex: 'proud', ex2: 'grin', exAt: 1.8 }), p3 = standOn(X, BM, 'mir', 'hero', 'sw300', o3, 1), z3 = X.headZ(p3, 400);
   X.shot(BM, c2, c3, { label: '3 he wants a gym selfie (bathroom mirror: phone up, flexing for the selfie)', cam: push(c2, c3, p3.hx + 0.1 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.97, 1.05), people: [X.who('me', p3, [[c2 - 1, 'sw300', o3]])], fore: [layer(BM, 'vanity')] });
   // ---------- V4 [board] "so he grabs the heaviest weight he owns." ----------
   X.board(B.rackBoard, c3, c4, { label: '4 board: a dumbbell rack, light to heavy; the heaviest (90) lifts out', bg: '#1E2438', diagram: false, o: {}, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
@@ -82,9 +82,9 @@ export default function spec() {
   X.shot(KE, c13, c14, { label: '14 finally he can see clearly again (kitchen: both eyes clear, he cheers)', cam: push(c13, c14, p14.hx, p14.hy + 1.1 * p14.r, z14 * 0.97, 1.05), people: [X.who('me', p14, [[c13 - 1, 'sw300', o14]])] });
   // ---------- V15 THE PUNCHLINE "And the gym selfie got two likes. One was his mom." (living_a): on the couch, BIG, the phone up; the phone card: two hearts, one from Mom ----------
   const o15 = PS('phone', { seated: 1, furn: false, at: 0.3, ex: 'sad' }), q15 = seated(LA, 'couchHip', 'hero', 'sw300', o15, 1), p15 = q15.p, r15 = p15.r, z15 = X.headZ(p15, 380);
-  const cx15 = p15.hx + 0.5 * r15, cy15 = p15.hy - 0.4 * r15;
-  X.shot(LA, c14, END, { label: '15 PUNCHLINE: the gym selfie got two likes, one from Mom (couch: BIG, the phone card with two hearts + Mom)', cam: X.KC(c14, [[c14, cx15, cy15, z15 * 0.97], [tMom - 0.1, cx15, cy15, z15 * 0.97], [tMom + 0.2, cx15 + 0.3 * r15, cy15 - 0.2 * r15, z15 * 1.1], [END, cx15 + 0.3 * r15, cy15 - 0.2 * r15, z15 * 1.12]]),
-    people: [X.who('me', p15, [[c14 - 1, 'sw300', q15.o]])], fore: [layer(LA, 'table'), (g, a, b, t) => B.likesCard(g, p15.hx + 0.2 * r15, p15.hy - 3.5 * r15, 2.9 * r15, t - tCard, ss((t - tCard) / 0.15))] });
+  const cx15 = p15.hx + 0.8 * r15, cy15 = p15.hy + 0.9 * r15, tS1 = c14 + 1.2;
+  X.shot(LA, c14, END, { label: '15 PUNCHLINE: the gym selfie got two likes, one from Mom (couch: BIG, the phone card beside his head: two hearts + Mom)', cam: X.KC(c14, [[c14, cx15, cy15, z15 * 0.93], [tS1, cx15, cy15, z15 * 0.93], [tS1 + 0.25, cx15, cy15, z15 * 1.03], [tMom - 0.1, cx15, cy15, z15 * 1.03], [tMom + 0.2, cx15, cy15 - 0.1 * r15, z15 * 1.16], [END, cx15, cy15 - 0.1 * r15, z15 * 1.18]]),
+    people: [X.who('me', p15, [[c14 - 1, 'sw300', q15.o]])], fore: [layer(LA, 'table'), (g, a, b, t) => B.likesCard(g, p15.hx + 1.0 * r15, p15.hy - 1.3 * r15, 2.5 * r15, t - tCard, ss((t - tCard) / 0.15))] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['lifted', 'heavy', 'eye', 'blood', 'selfie', 'heaviest', 'breath', 'pushes', 'pressure', 'bursts', 'vessel', 'blob', 'vision', 'doctor', 'pooled', 'months', 'clearly', 'two', 'likes', 'mom'], yAt: () => 1480 });
   X.sf(w(1, 'lifted') + 0.05, 'pop', -12); X.sf(w(3, 'pushes') - 0.02, 'thump', -9); X.sf(w(4, 'bursts') - 0.02, 'pop', -10); X.sf(w(8, 'clearly') - 0.05, 'ding', -12); X.sf(tMom, 'boing', -12);
