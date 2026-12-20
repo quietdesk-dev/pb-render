@@ -1,0 +1,622 @@
+{
+ "s309_001": {
+  "start": 0.0,
+  "end": 4.015,
+  "onsets": [],
+  "text": "This girl did her mascara and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "did",
+    0.526,
+    0.626
+   ],
+   [
+    "her",
+    0.651,
+    0.751
+   ],
+   [
+    "mascara",
+    0.801,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "landed",
+    1.626,
+    2.026
+   ],
+   [
+    "in",
+    2.076,
+    2.176
+   ],
+   [
+    "the",
+    2.176,
+    2.226
+   ],
+   [
+    "ER.",
+    2.551,
+    2.776
+   ],
+   [
+    "Here's",
+    3.201,
+    3.451
+   ],
+   [
+    "why.",
+    3.526,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s309_002": {
+  "start": 4.015,
+  "end": 6.655,
+  "onsets": [],
+  "text": "She's running late, so she does her makeup in the back seat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.226,
+    4.376
+   ],
+   [
+    "running",
+    4.426,
+    4.676
+   ],
+   [
+    "late,",
+    4.726,
+    4.926
+   ],
+   [
+    "so",
+    4.976,
+    5.076
+   ],
+   [
+    "she",
+    5.126,
+    5.201
+   ],
+   [
+    "does",
+    5.251,
+    5.401
+   ],
+   [
+    "her",
+    5.426,
+    5.501
+   ],
+   [
+    "makeup",
+    5.551,
+    5.901
+   ],
+   [
+    "in",
+    5.926,
+    6.001
+   ],
+   [
+    "the",
+    6.001,
+    6.051
+   ],
+   [
+    "back",
+    6.101,
+    6.326
+   ],
+   [
+    "seat.",
+    6.401,
+    6.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s309_003": {
+  "start": 6.655,
+  "end": 9.775,
+  "onsets": [],
+  "text": "Her mom hits the brakes, and the wand jabs her eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    7.051,
+    7.151
+   ],
+   [
+    "mom",
+    7.226,
+    7.551
+   ],
+   [
+    "hits",
+    7.601,
+    7.826
+   ],
+   [
+    "the",
+    7.876,
+    7.926
+   ],
+   [
+    "brakes,",
+    7.976,
+    8.301
+   ],
+   [
+    "and",
+    8.351,
+    8.426
+   ],
+   [
+    "the",
+    8.451,
+    8.526
+   ],
+   [
+    "wand",
+    8.601,
+    8.926
+   ],
+   [
+    "jabs",
+    8.976,
+    9.301
+   ],
+   [
+    "her",
+    9.326,
+    9.426
+   ],
+   [
+    "eye.",
+    9.476,
+    9.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s309_004": {
+  "start": 9.775,
+  "end": 12.515,
+  "onsets": [],
+  "text": "She yelps, and her eye floods with tears.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    10.151,
+    10.251
+   ],
+   [
+    "yelps,",
+    10.326,
+    10.676
+   ],
+   [
+    "and",
+    10.726,
+    10.801
+   ],
+   [
+    "her",
+    10.826,
+    10.95
+   ],
+   [
+    "eye",
+    11.026,
+    11.251
+   ],
+   [
+    "floods",
+    11.326,
+    11.62
+   ],
+   [
+    "with",
+    11.651,
+    11.75
+   ],
+   [
+    "tears.",
+    11.851,
+    12.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s309_005": {
+  "start": 12.515,
+  "end": 14.925,
+  "onsets": [],
+  "text": "She rubs it, and it burns even worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    12.626,
+    12.701
+   ],
+   [
+    "rubs",
+    12.751,
+    13.026
+   ],
+   [
+    "it,",
+    13.076,
+    13.151
+   ],
+   [
+    "and",
+    13.201,
+    13.276
+   ],
+   [
+    "it",
+    13.301,
+    13.351
+   ],
+   [
+    "burns",
+    13.426,
+    13.826
+   ],
+   [
+    "even",
+    13.876,
+    14.126
+   ],
+   [
+    "worse.",
+    14.176,
+    14.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s309_006": {
+  "start": 14.925,
+  "end": 19.095,
+  "onsets": [],
+  "text": "At the ER, the doctor puts yellow dye in her eye and shines a blue light.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    15.208,
+    15.283
+   ],
+   [
+    "the",
+    15.308,
+    15.408
+   ],
+   [
+    "ER,",
+    15.458,
+    15.858
+   ],
+   [
+    "the",
+    15.908,
+    15.958
+   ],
+   [
+    "doctor",
+    16.008,
+    16.308
+   ],
+   [
+    "puts",
+    16.358,
+    16.558
+   ],
+   [
+    "yellow",
+    16.633,
+    16.908
+   ],
+   [
+    "dye",
+    16.983,
+    17.283
+   ],
+   [
+    "in",
+    17.308,
+    17.358
+   ],
+   [
+    "her",
+    17.383,
+    17.533
+   ],
+   [
+    "eye",
+    17.608,
+    17.858
+   ],
+   [
+    "and",
+    17.908,
+    17.983
+   ],
+   [
+    "shines",
+    18.083,
+    18.433
+   ],
+   [
+    "a",
+    18.458,
+    18.508
+   ],
+   [
+    "blue",
+    18.583,
+    18.808
+   ],
+   [
+    "light.",
+    18.858,
+    19.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s309_007": {
+  "start": 19.095,
+  "end": 20.725,
+  "onsets": [],
+  "text": "The scratch glows bright.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.533,
+    19.583
+   ],
+   [
+    "scratch",
+    19.633,
+    19.983
+   ],
+   [
+    "glows",
+    20.033,
+    20.358
+   ],
+   [
+    "bright.",
+    20.433,
+    20.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s309_008": {
+  "start": 20.725,
+  "end": 24.295,
+  "onsets": [],
+  "text": "A scratch like that can get infected, so she gets eye drops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.108,
+    21.158
+   ],
+   [
+    "scratch",
+    21.233,
+    21.583
+   ],
+   [
+    "like",
+    21.608,
+    21.71
+   ],
+   [
+    "that",
+    21.783,
+    21.91
+   ],
+   [
+    "can",
+    21.983,
+    22.058
+   ],
+   [
+    "get",
+    22.108,
+    22.208
+   ],
+   [
+    "infected,",
+    22.233,
+    22.783
+   ],
+   [
+    "so",
+    22.858,
+    22.958
+   ],
+   [
+    "she",
+    23.008,
+    23.083
+   ],
+   [
+    "gets",
+    23.133,
+    23.358
+   ],
+   [
+    "eye",
+    23.433,
+    23.658
+   ],
+   [
+    "drops.",
+    23.708,
+    24.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s309_009": {
+  "start": 24.295,
+  "end": 28.5,
+  "onsets": [],
+  "text": "On the way home, her mom hits a bump. They both grab their eyes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    24.658,
+    24.758
+   ],
+   [
+    "the",
+    24.758,
+    24.808
+   ],
+   [
+    "way",
+    24.858,
+    25.033
+   ],
+   [
+    "home,",
+    25.083,
+    25.383
+   ],
+   [
+    "her",
+    25.458,
+    25.558
+   ],
+   [
+    "mom",
+    25.633,
+    25.958
+   ],
+   [
+    "hits",
+    26.008,
+    26.208
+   ],
+   [
+    "a",
+    26.208,
+    26.308
+   ],
+   [
+    "bump.",
+    26.308,
+    26.6
+   ],
+   [
+    "They",
+    26.908,
+    26.983
+   ],
+   [
+    "both",
+    27.033,
+    27.28
+   ],
+   [
+    "grab",
+    27.358,
+    27.658
+   ],
+   [
+    "their",
+    27.708,
+    27.858
+   ],
+   [
+    "eyes.",
+    27.933,
+    28.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
