@@ -4,6 +4,7 @@
 //   13 er_adult_b lieBed + doc talk | 14 board: X-ray | 15 street_c crutches walk | 16 board: the bandage box in the cabinet | 17 living_a (right seat) point (seated): the paper-cut finger + the bandage box big (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
+import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards279.js';
 const ANG = ['kitchen_a', 'er2_c', 'living_a', 'kitchen_c', 'bed_door', 'kitchen_w', 'car_ps', 'er_adult_b', 'street_c'];
 const X = await S0('s279-stood-on-rolling-chair', ANG);
@@ -12,6 +13,8 @@ const HE = { ...REAL_CAST.guyA, hair: 'curly', s: 0.96 };   // a young guy: no b
 CAST.hero = { ...HE, kind: 'tee', top: '#E8A83A', pants: '#2A3E7A' };
 CAST.doc = { ...REAL_CAST.docB };
 const INKC = '#120E18';
+// the bandage box held in the hand (real size): a white box, a red cross panel, two plasters peeking out
+addProp('bandage279', 12, 'h', { rot: 0, use: [0, 0], band: 4, draw(g) { g.save(); g.translate(0, 4.6); g.scale(0.1, 0.1); B.bandageBox(g, 0, 0, 1); g.restore(); } });
 const PS = (pose, o = {}) => ({ pose, ...o });
 // sw279: a kit pose with a small head sway (head only; the arms stay the kit's) so nobody is frozen
 // look279: the stand pose with the head tipped up (head only)
@@ -82,16 +85,15 @@ export default function spec() {
     people: [X.who('me', p15, [[c15 - 0.3, 'sw279', o15]])] });
   // ---------- V16 [board] "All he wanted from that cabinet" ----------
   X.board(B.cabinetBoard, c16, c17, { label: '16 board: the bandage box on the top shelf of the cabinet', bg: '#E8742A', diagram: false, cam: X.KC(c16, [[c16, 540, 960, 1.0], [c17, 540, 975, 1.05]], false) });
-  // ---------- V17 "was a bandage for a paper cut." (living_a, the left seat): THE PUNCHLINE, hero big, the paper-cut finger up (zoom ring to its right), the bandage box big on the table ----------
-  const o17 = PS('point', { seated: 1, furn: false, ex: 'sad', at: 0 }), q17 = seated(LA, 'couchHip', 'hero', 'sw279', o17, 1), p17 = q17.p, r17 = p17.r, z17 = X.headZ(p17, 280), tb = pt(LA, 'tableTop');
-  const boxT = (g) => B.bandageBox(g, p17.hx - 2.2 * r17, tb[1] + 0.1 * r17, r17 / 62);
-  const cutRing = (g, a, b, t) => { const k = ss((t - (w(9, 'paper') - 0.35)) / 0.2); if (k <= 0) return; const Hd = X.jointAt(p17, 'sw279', t - (c17 - 1), q17.o, 'CF'), R = 0.8 * r17, cx = Hd[0] + p17.f * 1.15 * r17, cy = Hd[1] - 0.3 * r17;
+  // ---------- V17 "was a bandage for a paper cut." (living_a, the left seat): THE PUNCHLINE, hero big, he HOLDS UP the bandage box at chest height, a zoom ring beside it shows the tiny paper-cut finger ----------
+  const o17 = PS('holdUp', { prop: 'bandage279', seated: 1, furn: false, ex: 'sad', at: 0 }), q17 = seated(LA, 'couchHip', 'hero', 'sw279', o17, 1), p17 = q17.p, r17 = p17.r, z17 = X.headZ(p17, 380);
+  const cutRing = (g, a, b, t) => { const k = ss((t - (w(9, 'paper') - 0.35)) / 0.2); if (k <= 0) return; const Hd = X.jointAt(p17, 'sw279', t - (c17 - 1), q17.o, 'CF'), R = 0.7 * r17, cx = Hd[0] + p17.f * 1.7 * r17, cy = Hd[1] - 0.9 * r17;
     g.save(); g.translate(cx, cy); g.scale(k, k); g.beginPath(); g.arc(0, 0, R, 0, 7); g.fillStyle = INKC; g.fill(); g.beginPath(); g.arc(0, 0, R * 0.93, 0, 7); g.fillStyle = '#FFF4D6'; g.fill();
     g.save(); g.beginPath(); g.arc(0, 0, R * 0.93, 0, 7); g.clip(); g.fillStyle = INKC; g.beginPath(); g.roundRect(-R * 0.2, -R * 1.2, R * 0.46, R * 1.5, R * 0.23); g.fill(); g.fillStyle = SK; g.beginPath(); g.roundRect(-R * 0.15, -R * 1.2, R * 0.36, R * 1.45, R * 0.18); g.fill();
     g.strokeStyle = '#E8283A'; g.lineWidth = R * 0.07; g.lineCap = 'round'; g.beginPath(); g.moveTo(-R * 0.1, -R * 0.55); g.lineTo(R * 0.14, -R * 0.62); g.stroke(); g.fillStyle = '#E8283A'; g.beginPath(); g.arc(R * 0.0, -R * 0.57, R * 0.04, 0, 7); g.fill(); g.restore();
     g.strokeStyle = INKC; g.lineWidth = R * 0.08; g.beginPath(); g.arc(0, 0, R, 0, 7); g.stroke(); g.restore(); };
-  X.shot(LA, c17, END, { label: '17 the punchline: a paper-cut finger, the bandage box big on the table', cam: push(c17, END, p17.hx + 0.45 * r17, p17.hy + 1.6 * r17, z17 * 0.92, 1.05),
-    people: [X.who('me', p17, [[c17 - 1, 'sw279', q17.o]])], fore: [layer(LA, 'table'), boxT, cutRing] });
+  X.shot(LA, c17, END, { label: '17 the punchline: he holds up the bandage box, the paper-cut finger in the ring', cam: push(c17, END, p17.hx + 0.6 * r17 * p17.f, p17.hy + 1.5 * r17, z17 * 0.97, 1.05),
+    people: [X.who('me', p17, [[c17 - 1, 'sw279', q17.o]])], fore: [layer(LA, 'table'), cutRing] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['rolling', 'chair', 'broke', 'ankle', 'cabinet', 'lazy', 'stool', 'climbs', 'spins', 'lands', 'snaps', 'swells', 'balloon', 'x-ray', 'broken', 'crutches', 'bandage', 'paper', 'cut'], yAt: () => 1480 });
   X.sf(w(4, 'spins') + 0.02, 'boing', -12); X.sf(w(4, 'out') + 0.05, 'thump', -9); X.sf(w(5, 'snaps') + 0.02, 'pop', -9); X.sf(w(6, 'balloon') - 0.1, 'boing', -13); X.sf(w(7, 'broken') - 0.1, 'ding', -14); X.sf(w(9, 'cut') - 0.05, 'tick', -12);
