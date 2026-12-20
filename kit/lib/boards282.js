@@ -103,3 +103,13 @@ export function scopeBoard(g, u, o = {}) { const gb = o.grab ?? 0.9, pl = o.pull
   for (const s of [-1, 1]) { g.beginPath(); g.moveTo(2, s * 7); g.lineTo(34, s * (24 - 20 * grip)); g.stroke(); } g.restore();
   g.restore();
   vig(g, 0.32, 520, 1300); grain(g, u); }
+
+// the punchline sticker: the sealed bag with the toothbrush in it (pops in at k 0..1), centre (cx, cy), width W
+export function bagCard(g, cx, cy, W, k) { if (k <= 0) return; const H = W * 1.15;
+  g.save(); g.translate(cx, cy); g.rotate(-0.05); g.scale(k, k);
+  g.fillStyle = 'rgba(0,0,0,0.3)'; rr(g, -W / 2 + 6, -H / 2 + 9, W, H, 20); g.fill(); g.fillStyle = INK; rr(g, -W / 2 - 6, -H / 2 - 6, W + 12, H + 12, 24); g.fill(); g.fillStyle = '#FFF3B8'; rr(g, -W / 2, -H / 2, W, H, 18); g.fill();
+  g.fillStyle = 'rgba(210,235,255,0.9)'; rr(g, -W * 0.3, -H * 0.38, W * 0.6, H * 0.76, 10); g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke();
+  g.fillStyle = '#E8302A'; g.fillRect(-W * 0.3, -H * 0.4, W * 0.6, H * 0.07);
+  g.save(); g.rotate(0.12); const s = W / 330; g.scale(s, s); g.translate(0, 20); g.fillStyle = INK; rr(g, -18, -130, 36, 300, 16); g.fill(); g.fillStyle = '#3AA0E8'; rr(g, -13, -125, 26, 290, 12); g.fill();
+  g.fillStyle = INK; rr(g, -34, -190, 68, 90, 14); g.fill(); g.fillStyle = '#F6F8FC'; rr(g, -29, -185, 58, 80, 10); g.fill(); g.fillStyle = '#C8D8F0'; for (let i = 0; i < 5; i++) g.fillRect(-24 + i * 11, -182, 6, 22); g.restore();
+  g.restore(); }
