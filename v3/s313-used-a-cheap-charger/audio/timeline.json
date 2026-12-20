@@ -1,0 +1,657 @@
+{
+ "s313_001": {
+  "start": 0.0,
+  "end": 3.765,
+  "onsets": [],
+  "text": "This guy used a cheap charger and almost died. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "used",
+    0.551,
+    0.776
+   ],
+   [
+    "a",
+    0.801,
+    0.826
+   ],
+   [
+    "cheap",
+    0.901,
+    1.151
+   ],
+   [
+    "charger",
+    1.201,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "almost",
+    1.826,
+    2.13
+   ],
+   [
+    "died.",
+    2.201,
+    2.58
+   ],
+   [
+    "Here's",
+    2.901,
+    3.126
+   ],
+   [
+    "what",
+    3.176,
+    3.301
+   ],
+   [
+    "happened.",
+    3.351,
+    3.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s313_002": {
+  "start": 3.765,
+  "end": 7.455,
+  "onsets": [],
+  "text": "His charger breaks, so he buys the cheapest one at a gas station.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.101,
+    4.226
+   ],
+   [
+    "charger",
+    4.276,
+    4.701
+   ],
+   [
+    "breaks,",
+    4.751,
+    5.051
+   ],
+   [
+    "so",
+    5.101,
+    5.201
+   ],
+   [
+    "he",
+    5.226,
+    5.301
+   ],
+   [
+    "buys",
+    5.351,
+    5.701
+   ],
+   [
+    "the",
+    5.751,
+    5.801
+   ],
+   [
+    "cheapest",
+    5.876,
+    6.276
+   ],
+   [
+    "one",
+    6.326,
+    6.451
+   ],
+   [
+    "at",
+    6.501,
+    6.526
+   ],
+   [
+    "a",
+    6.526,
+    6.676
+   ],
+   [
+    "gas",
+    6.676,
+    6.901
+   ],
+   [
+    "station.",
+    6.951,
+    7.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s313_003": {
+  "start": 7.455,
+  "end": 10.215,
+  "onsets": [],
+  "text": "That night, he plugs in his phone by the bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    7.851,
+    8.001
+   ],
+   [
+    "night,",
+    8.051,
+    8.276
+   ],
+   [
+    "he",
+    8.326,
+    8.401
+   ],
+   [
+    "plugs",
+    8.476,
+    8.776
+   ],
+   [
+    "in",
+    8.801,
+    8.851
+   ],
+   [
+    "his",
+    8.876,
+    9.001
+   ],
+   [
+    "phone",
+    9.076,
+    9.351
+   ],
+   [
+    "by",
+    9.401,
+    9.526
+   ],
+   [
+    "the",
+    9.551,
+    9.601
+   ],
+   [
+    "bed.",
+    9.651,
+    9.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s313_004": {
+  "start": 10.215,
+  "end": 13.355,
+  "onsets": [],
+  "text": "Inside, the cheap charger has almost no insulation.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside,",
+    10.401,
+    10.926
+   ],
+   [
+    "the",
+    10.976,
+    11.026
+   ],
+   [
+    "cheap",
+    11.076,
+    11.326
+   ],
+   [
+    "charger",
+    11.376,
+    11.776
+   ],
+   [
+    "has",
+    11.826,
+    11.976
+   ],
+   [
+    "almost",
+    12.026,
+    12.401
+   ],
+   [
+    "no",
+    12.476,
+    12.651
+   ],
+   [
+    "insulation.",
+    12.676,
+    13.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s313_005": {
+  "start": 13.355,
+  "end": 16.455,
+  "onsets": [],
+  "text": "He grabs the plug, and a jolt shoots up his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.726,
+    13.801
+   ],
+   [
+    "grabs",
+    13.851,
+    14.201
+   ],
+   [
+    "the",
+    14.251,
+    14.301
+   ],
+   [
+    "plug,",
+    14.376,
+    14.651
+   ],
+   [
+    "and",
+    14.701,
+    14.776
+   ],
+   [
+    "a",
+    14.801,
+    14.826
+   ],
+   [
+    "jolt",
+    14.901,
+    15.226
+   ],
+   [
+    "shoots",
+    15.301,
+    15.526
+   ],
+   [
+    "up",
+    15.551,
+    15.651
+   ],
+   [
+    "his",
+    15.676,
+    15.801
+   ],
+   [
+    "arm.",
+    15.851,
+    16.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s313_006": {
+  "start": 16.455,
+  "end": 19.555,
+  "onsets": [],
+  "text": "He falls out of bed, and his dad finds him on the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.737,
+    16.812
+   ],
+   [
+    "falls",
+    16.887,
+    17.112
+   ],
+   [
+    "out",
+    17.187,
+    17.237
+   ],
+   [
+    "of",
+    17.287,
+    17.337
+   ],
+   [
+    "bed,",
+    17.412,
+    17.687
+   ],
+   [
+    "and",
+    17.762,
+    17.837
+   ],
+   [
+    "his",
+    17.862,
+    17.987
+   ],
+   [
+    "dad",
+    18.062,
+    18.362
+   ],
+   [
+    "finds",
+    18.437,
+    18.737
+   ],
+   [
+    "him",
+    18.762,
+    18.887
+   ],
+   [
+    "on",
+    18.937,
+    19.037
+   ],
+   [
+    "the",
+    19.037,
+    19.087
+   ],
+   [
+    "floor.",
+    19.162,
+    19.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s313_007": {
+  "start": 19.555,
+  "end": 23.475,
+  "onsets": [],
+  "text": "His dad calls 911 and rushes him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    19.912,
+    20.062
+   ],
+   [
+    "dad",
+    20.137,
+    20.43
+   ],
+   [
+    "calls",
+    20.487,
+    20.762
+   ],
+   [
+    "911",
+    20.837,
+    21.862
+   ],
+   [
+    "and",
+    21.912,
+    21.987
+   ],
+   [
+    "rushes",
+    22.037,
+    22.362
+   ],
+   [
+    "him",
+    22.387,
+    22.537
+   ],
+   [
+    "to",
+    22.587,
+    23.087
+   ],
+   [
+    "the",
+    23.087,
+    23.087
+   ],
+   [
+    "ER.",
+    23.087,
+    23.312
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s313_008": {
+  "start": 23.475,
+  "end": 26.875,
+  "onsets": [],
+  "text": "He's okay, but the doctor says it could have been much worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    23.787,
+    23.912
+   ],
+   [
+    "okay,",
+    23.962,
+    24.46
+   ],
+   [
+    "but",
+    24.687,
+    24.787
+   ],
+   [
+    "the",
+    24.812,
+    24.862
+   ],
+   [
+    "doctor",
+    24.912,
+    25.262
+   ],
+   [
+    "says",
+    25.337,
+    25.562
+   ],
+   [
+    "it",
+    25.612,
+    25.662
+   ],
+   [
+    "could",
+    25.712,
+    25.812
+   ],
+   [
+    "have",
+    25.837,
+    25.862
+   ],
+   [
+    "been",
+    25.912,
+    26.012
+   ],
+   [
+    "much",
+    26.062,
+    26.28
+   ],
+   [
+    "worse.",
+    26.362,
+    26.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s313_009": {
+  "start": 26.875,
+  "end": 31.12,
+  "onsets": [],
+  "text": "His hair stays up for days, and kids at school ask what gel he uses.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    27.212,
+    27.312
+   ],
+   [
+    "hair",
+    27.362,
+    27.587
+   ],
+   [
+    "stays",
+    27.637,
+    27.887
+   ],
+   [
+    "up",
+    27.912,
+    28.062
+   ],
+   [
+    "for",
+    28.112,
+    28.212
+   ],
+   [
+    "days,",
+    28.262,
+    28.662
+   ],
+   [
+    "and",
+    28.737,
+    28.812
+   ],
+   [
+    "kids",
+    28.887,
+    29.112
+   ],
+   [
+    "at",
+    29.137,
+    29.187
+   ],
+   [
+    "school",
+    29.237,
+    29.562
+   ],
+   [
+    "ask",
+    29.637,
+    29.887
+   ],
+   [
+    "what",
+    29.937,
+    30.062
+   ],
+   [
+    "gel",
+    30.112,
+    30.387
+   ],
+   [
+    "he",
+    30.437,
+    30.512
+   ],
+   [
+    "uses.",
+    30.562,
+    31.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
