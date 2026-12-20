@@ -39,7 +39,7 @@ export default function spec() {
   const push = (t0, t1, x, y, z, k = 1.05) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   const L = (p, o) => ({ ...X.who('me', p, [[-1, 'live276', o]]) });
   // ---- word times (the cloud take, every cut sits on a word) ----
-  const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'in') - 0.05, c4 = w(2, 'fire') - 0.05, c5 = w(3, 'gasps') - 0.05 - 0.03, cA = w(2, 'fire') - 0.05, cG = w(3, 'pen') - 0.05, c6 = w(3, 'windpipe') + 0.4, c7 = w(4, 'he') - 0.05;
+  const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'in') - 0.05, c4 = w(2, 'fire') - 0.05, c5 = w(3, 'gasps') - 0.05 - 0.03, cAl = w(2, 'fire') - 0.05, cG = w(3, 'pen') - 0.05, c6 = w(3, 'windpipe') + 0.4, c7 = w(4, 'he') - 0.05;
   const c8 = w(5, 'in') - 0.05, c9 = w(5, 'every') - 0.05, c10 = w(6, 'at') - 0.05, c11 = w(6, 'shows') - 0.05, c12 = w(7, 'so') - 0.05, c13 = w(7, 'camera') - 0.05, c14 = w(8, 'back') - 0.05;
   const c15 = w(8, 'hole') - 0.05, tGag = w(9, 'for') - 0.05;
   // ---------- V1 FRAME 0 "This guy chewed on his pen" (class_a): the pen cap in his teeth ----------
@@ -56,10 +56,10 @@ export default function spec() {
     people: [{ ...X.who('me', p3, [[c2 - 1, 'live276', o3]]), yaw: 0.3 }] });
   // ---------- V4a "In the middle of a test," (class_a): the TEACHER at the front hands out the test (no kid gasps) ----------
   const CA = 'class_a', o4 = { p: 'talk', beats: [0.2, 0.8], ex: 'focus' }, p4 = X.place(CA, 'head', 'teach', 'live276', o4, 0.25, -1), z4 = X.headZ(p4, 420);
-  X.shot(CA, c3, cA, { label: '4a in the middle of a test (the teacher at the front)', cam: push(c3, cA, p4.hx - 0.3 * p4.r, p4.hy + 1.1 * p4.r, z4 * 0.97, 1.05),
+  X.shot(CA, c3, cAl, { label: '4a in the middle of a test (the teacher at the front)', cam: push(c3, cAl, p4.hx - 0.3 * p4.r, p4.hy + 1.1 * p4.r, z4 * 0.97, 1.05),
     people: [{ ...X.who('teach', p4, [[c3 - 1, 'live276', o4]], { clipBelow: pt(CA, 'deskTop')[1] + 30 }), yaw: 0.4 }], fore: [layer(CA, 'mid')] });
   // ---------- V4b "the fire alarm blares." [board]: the red alarm box flashes, the test paper below ----------
-  X.board(B.alarmBoard, cA, c5, { label: '4b board: the red fire alarm flashes', bg: '#F6EBC8', diagram: false, o: { ring: w(2, 'alarm') - cA - 0.05 }, cam: X.KC(cA, [[cA, 540, 900, 1.0], [c5, 540, 940, 1.07]], false) });
+  X.board(B.alarmBoard, cAl, c5, { label: '4b board: the red fire alarm flashes', bg: '#F6EBC8', diagram: false, o: { ring: w(2, 'alarm') - cAl - 0.05 }, cam: X.KC(cAl, [[cAl, 540, 900, 1.0], [c5, 540, 940, 1.07]], false) });
   // ---------- V5 "He gasps," (class_a): the HERO (orange shirt) at his desk, both hands to his chest/throat, right before the windpipe board ----------
   const o5 = { p: 'clutchChest', seated: 1, furn: false, ex: 'pain', nod: 0.06, hz: 6 }, q5 = seated(CA, 'hip', 'hero', 'live276', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 400);
   X.shot(CA, c5, cG, { label: '5 he gasps (the hero, hands at his throat/chest)', cam: push(c5, cG, p5.hx, p5.hy + 1.0 * p5.r, z5 * 0.97, 1.08),
