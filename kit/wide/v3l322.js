@@ -13,7 +13,7 @@ const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyB, kind: 'tee', top: '#2F8FD8', pants: '#2F3A5A', shoe: '#FF7A1A', s: 0.97 };   // a TEEN (school): no beard, no glasses, no bald head
 CAST.hero = HE;
 CAST.doc = { ...REAL_CAST.docB };
-CAST.bro = { ...REAL_CAST.kidA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.brow, freckles: 0 };   // the hero's little brother: same skin + hair colour, clearly smaller
+CAST.bro = { ...REAL_CAST.kidA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.brow, freckles: 0, s: 0.9 };   // the hero's little brother: same skin + hair colour, clearly smaller
 const PS = (pose, o = {}) => ({ pose, ...o });
 const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
 const lift = (p, dy) => { if (p.y != null) p.y -= dy; p.hy -= dy; p.chest = [p.chest[0], p.chest[1] - dy]; p.belly = [p.belly[0], p.belly[1] - dy]; return p; };
@@ -89,7 +89,7 @@ export default function spec() {
   for (let t = c9; t < c9b; t += 0.3) kf15.push([t, hx15(t) + 0.3 * p15.r, p15.hy + 1.9 * p15.r, z15 * 0.97]); kf15.push([c9b, hx15(c9b) + 0.3 * p15.r, p15.hy + 1.9 * p15.r, z15 * 1.0]);
   X.shot(YB, c9, c9b, { label: '9a back home (backyard: he walks in, the camera follows)', cam: X.KC(c9, kf15), people: [X.who('me', p15, [[T9, 'sw322', R9]])], fore: [layer(YB, 'grill')] });
   // ---------- 9b THE PUNCHLINE "his little brother asks if he can have the shoes." (living_b): the brother on the couch holds up the orange sneakers, hopeful; the hero stands behind the couch, arms crossed, BIG ----------
-  const LB = 'living_b', o16 = PS('armsCrossed', { ex: 'flat', sw: 0.2 }), o16b = PS('holdUp', { prop: 'shoesK322', seated: 1, furn: false, at: 0.2, ex: 'happy', sw: 0.3 });
+  const LB = 'living_b', o16 = PS('armsCrossed', { ex: 'flat', sw: 0.2 }), o16b = PS('holdUp', { prop: 'shoes322', seated: 1, furn: false, at: 0.2, ex: 'happy', sw: 0.3 });
   const p16 = standOn(X, LB, 'behind', 'hero', 'sw322', o16, 1), q16b = seated(LB, 'couchHip2', 'bro', 'sw322', o16b, -1), p16b = q16b.p;
   const z16 = min(X.headZ(p16, 290), 1080 / (abs(p16.hx - p16b.hx) + 3.2 * p16.r)), cx16 = (p16.hx + p16b.hx) / 2, cy16 = max(960 / z16, (p16.hy + p16b.hy) / 2 + 1.0 * p16.r);
   X.shot(LB, c9b, END, { label: '9b PUNCHLINE: his little brother asks for the shoes (living room: the brother on the couch holds up the orange sneakers, hopeful; the hero stands behind the couch, arms crossed, big)', cam: push(c9b, END, cx16, cy16, z16, 1.03),
