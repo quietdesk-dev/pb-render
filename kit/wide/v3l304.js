@@ -4,11 +4,11 @@
 // Shots (who: pose): 1a street_c hero walk (frame 0, feet in view) | 1b bed_teen_a hero sitChair (flash) | 2a car_ps_lot hero winceHand | 2b street_a hero stand |
 //   3a board heat | 3b street_b hero shocked | 4a field_a hero handsOnHead | 4b street_c hero cheer (hop) | 5a yard_b stranger shrug + jacket falls | 5b street_b hero stand on the jacket |
 //   6a bed_teen_b hero lieBed | 6b board blistered soles | 7a clinic_c hero sitChair + doc talk (seated) | 7b board stove | 8a living_a hero sitCouch | 8b hosp_h hero crutches walk |
-//   9a living_b_party hero holdCup (behind the couch) | 9b yard_w hero shrug BIG in snow boots + friend shocked (the punchline).
+//   9a living_c_party hero holdCup (seated in the armchair) | 9b yard_w hero shrug BIG in snow boots + friend shocked (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST, SKIN } from '../lib/real.js';
 import * as B from '../lib/boards304.js';
-const ANG = ['street_c', 'bed_teen_a', 'car_ps_lot', 'street_a', 'street_b', 'field_a', 'yard_b', 'bed_teen_b', 'clinic_c', 'living_a', 'hosp_h', 'living_b_party', 'yard_w'];
+const ANG = ['street_c', 'bed_teen_a', 'car_ps_lot', 'street_a', 'street_b', 'field_a', 'yard_b', 'bed_teen_b', 'clinic_c', 'living_a', 'hosp_h', 'living_c_party', 'yard_w'];
 const X = await S0('s304-walked-barefoot-on-hot-pavement', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const SK = SKIN.s3;   // her skin
@@ -87,9 +87,9 @@ export default function spec() {
   // ---------- 8b "on crutches." (hosp_h): crutches under both arms, swinging down the corridor ----------
   const HH = 'hosp_h', o13 = PS('crutches', { walk: 1, rate: 0.5, ex: 'determined' }), p13 = slide(standOn(X, HH, 'push', 'hero', 'sw304', o13, 1), 560), z13 = X.headZ(p13, 280);
   X.shot(HH, c8b, c9, { label: '8b on crutches (hosp_h corridor: swinging along on crutches)', cam: push(c8b, c9, p13.hx + 0.8 * p13.r, p13.hy + 2.6 * p13.r, z13 * 0.97, 1.05), people: [X.who('me', p13, [[c8b - 0.3, 'sw304', o13]])] });
-  // ---------- 9a "Next summer, she wears" (living_b_party): W7p 12-20: the HERO (yellow tee, same cast), standing behind the party couch with a cup, happy (the friend in red was NOT her; yard->yard_w was SAME VIEW) ----------
-  const YC = 'living_b_party', o14 = PS('holdCup', { prop: 'cup', ex: 'happy' }), p14 = standOn(X, YC, 'behind', 'hero', 'sw304', o14, 1), z14 = X.headZ(p14, 340);
-  X.shot(YC, c9, c9b, { label: '9a next summer, a party (living_b_party: the hero, in her yellow tee, stands behind the couch with a cup, happy)', cam: push(c9, c9b, p14.hx + 0.3 * p14.r, p14.hy + 1.5 * p14.r, z14 * 0.97, 1.04), people: [X.who('me', p14, [[c9 - 1, 'sw304', o14]])], fore: [layer(YC, 'couch')] });
+  // ---------- 9a "Next summer, she wears" (living_c_party): W7p 12-20: the HERO (yellow tee, same cast), seated in the party armchair with a cup, happy (the friend in red was NOT her; yard->yard_w was SAME VIEW; a standing shot behind the couch showed her legs under it) ----------
+  const YC = 'living_c_party', o14 = PS('holdCup', { seated: 1, furn: false, prop: 'cup', ex: 'happy' }), q14 = seated(YC, 'armHip', 'hero', 'sw304', o14, -1), p14 = q14.p, z14 = X.headZ(p14, 330);
+  X.shot(YC, c9, c9b, { label: '9a next summer, a party (living_c_party: the hero, in her yellow tee, sits in the armchair with a cup, happy)', cam: X.KC(c9, [[c9, p14.hx, p14.hy + (960 - 800) / z14, z14 * 0.97], [c9b, p14.hx, p14.hy + (960 - 800) / (z14 * 1.04), z14 * 1.04]]), people: [X.who('me', p14, [[c9 - 1, 'sw304', q14.o]])], fore: [layer(YC, 'arm')] });
   // ---------- 9b THE PUNCHLINE "snow boots to the pool party." (yard_w, the lawn): she is BIG, in snow boots on bare legs, deadpan; a friend stares ----------
   const YW = 'yard_w', o15 = PS('shrug', { at: 0.1, hold: 3, ex: 'flat' }), o15f = PS('shocked', { at: 0.2, ex: 'shocked' });
   const p15 = standOn(X, YW, 'lawn', 'heroB', 'sw304', o15, 1), ft15 = pt(YW, 'lawnFeet')[1], p15f = slide(standOn(X, YW, 'lawn', 'fr2', 'sw304', o15f, -1), -2.5 * p15.r);
