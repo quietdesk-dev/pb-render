@@ -112,7 +112,7 @@ export function drawHandK2(g, L, C, P, dark) {
 LOOK.body = function k2body(g, J, P, C, t, a, cb) {
   P._a = a; const L = armPlan(J, P, C); P._arm = L;
   if (LOOK.neck) LOOK.neck(g, J, P, C, t, a);
-  if (L.B.w < 1) drawArm(g, L.B, C, P, true, 'all');                       // the far arm behind the body
+  drawArm(g, L.B, C, P, true, 'all');                                     // the far arm behind the body (always: a far forearm in front still shows its upper arm at the back edge, never a pole)
   const Fback = L.F.flag === 'back' || L.F.flag === 'hide'; if (Fback) drawArm(g, L.F, C, P, false, 'all');
   cb.leg('B', true); cb.torso(); cb.leg('F', false);
   if (P.mid) P.mid(g);
@@ -126,7 +126,7 @@ export function armCheck(P, a, clipY, s1 = 1) {
   const out = [], L = P._arm; if (!L) return out; const K = P.k2 || {};
   for (const sd of ['F', 'B']) { const q = L[sd];
     if (q.flex < (q.body > 0.5 ? -2.7 : -0.05) || q.flex > 3.0) out.push([sd, 'ELBOW', `drawn elbow ${(q.flex * 57.3).toFixed(0)} deg (${q.flex < 0 ? 'wrong way' : 'folded flat'})`]);   // a hand on the body may bow the elbow out (front view)
-    if (q.uRel < -1.15 && !q.backOK) out.push([sd, 'SHOULDER', `upper arm ${(q.uRel * 57.3).toFixed(0)} deg behind the back`]);
+    if (q.uRel < -1.15 && q.uRel > -2.3 && !q.backOK) out.push([sd, 'SHOULDER', `upper arm ${(q.uRel * 57.3).toFixed(0)} deg behind the back`]);
     if (abs(q.dev) > 0.95) out.push([sd, 'WRIST', `wrist bent ${(q.dev * 57.3).toFixed(0)} deg`]);
     if (q.hidden && !q.hideOK) out.push([sd, 'HIDDEN', 'hand covered by the body (no pose flag)']);
     if (clipY != null && (a.y ?? 0) + q.Cc[1] * s1 > clipY && !q.hideOK) out.push([sd, 'HIDDEN', 'hand cut off below the clip line (no pose flag)']);
