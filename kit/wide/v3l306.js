@@ -61,11 +61,11 @@ export default function spec() {
   const KE = 'kitchen_e', o8 = PS('stand', { ex: 'worried', hd: -0.12 }), p8 = X.place(KE, 'fridgeHead', 'hero', 'sw306', o8, 0.25, -1), fh = pt(KE, 'fridgeHead');
   const o8m = PS('holdUp', { prop: 'drops306', ex: 'happy', at: 0.1 }), pM = X.place(KE, [fh[0] - 2.2 * p8.r, fh[1] - 0.15 * p8.r, ppm(KE, 'fridgeHead')], 'mom', 'sw306', o8m, 0.25, 1);
   const z8 = min(X.headZ(p8, 360), 1080 / (abs(p8.hx - pM.hx) + 5.0 * p8.r)), cx8 = (p8.hx + pM.hx) / 2, cy8 = p8.hy + 0.05 * p8.r;
-  X.shot(KE, c8, c9, { label: '8 eye drops and pills stop it (kitchen: mom holds up the eye-drop bottle, he stands, head tipped back)', cam: push(c8, c9, cx8, cy8, z8 * 0.97, 1.05),
+  X.shot(KE, c8, c9, { label: '8 eye drops and pills stop it (kitchen: mom holds up the eye-drop bottle, he stands, head tipped back)', cam: push(c8, c9, cx8, cy8, z8 * 1.2, 1.04),
     people: [X.who('mom', pM, [[c8 - 1, 'sw306', o8m]]), X.who('me', p8, [[c8 - 1, 'sw306', o8]])] });
   // ---------- V9 THE PUNCHLINE "Now he sleeps with oven mitts on, so he can't touch his face." (bed_teen_a): he sits on the bed deadpan, BIG, giant oven mitts on both hands ----------
   const o9 = PS('armsCrossed', { seated: 1, furn: false, at: 0.1, ex: 'flat' }), q9 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw306', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 420), tM = w(9, 'oven') - 0.15;
-  const mitts = (g, a, b, t) => { const k = ss((t - tM) / 0.2); if (k <= 0) return; for (const [J, d] of [['CB', -1], ['CF', 1]]) { const H = X.jointAt(p9, 'sw306', t - (c9 - 1), q9.o, J); B.mitt(g, H[0], H[1] - 0.15 * p9.r, p9.r * 1.35, d, k); } };
+  const mitts = (g, a, b, t) => { const k = ss((t - tM) / 0.2); if (k <= 0) return; for (const [J, d] of [['CB', -1], ['CF', 1]]) { const H = X.jointAt(p9, 'sw306', t - (c9 - 1), q9.o, J); B.mitt(g, H[0] + d * 0.55 * p9.r, H[1] - 0.15 * p9.r, p9.r * 1.05, d, k); } };
   X.shot(BA, c9, END, { label: '9 PUNCHLINE: he sleeps with oven mitts on so he cannot touch his face (bed edge, wide: deadpan, BIG, a giant oven mitt on each hand, arms crossed)', cam: push(c9, END, p9.hx + 0.2 * p9.r, p9.hy + 1.9 * p9.r, z9 * 0.9, 1.03),
     people: [X.who('me', p9, [[c9 - 1, 'sw306', q9.o]])], fore: [mitts] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
