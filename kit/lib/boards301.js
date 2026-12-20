@@ -37,7 +37,7 @@ export function calBoard(g, u, o = {}) {
   g.fillStyle = INK; rr(g, x0 - 18, y0 - 18, W + 36, chh * 5 + 36, 36); g.fill(); g.fillStyle = '#FFFDF4'; rr(g, x0 - 6, y0 - 6, W + 12, chh * 5 + 12, 30); g.fill();
   g.strokeStyle = '#B9B2A0'; g.lineWidth = 5; for (let i = 1; i < 7; i++) { g.beginPath(); g.moveTo(x0 + i * cw, y0); g.lineTo(x0 + i * cw, y0 + chh * 5); g.stroke(); } for (let j = 1; j < 5; j++) { g.beginPath(); g.moveTo(x0, y0 + j * chh); g.lineTo(x0 + W, y0 + j * chh); g.stroke(); }
   // days 1..30; pill marks start sparse, then fill every day (a visible ramp, no counts)
-  const rate = 11, t0 = 0.5;
+  const rate = 26, t0 = 0.15;
   for (let d = 0; d < 30; d++) { const cx = x0 + (d % 7) * cw + cw / 2, cy = y0 + Math.floor(d / 7) * chh + chh / 2;
     g.fillStyle = '#6B6558'; g.font = '800 30px Arial'; g.textAlign = 'left'; g.textBaseline = 'top'; g.fillText(String(d + 1), cx - cw / 2 + 12, cy - chh / 2 + 8);
     const sparse = d < 10 && d % 3 !== 0; if (sparse) continue;
@@ -57,7 +57,7 @@ export function brainBoard(g, u, o = {}) {
   bgf(g, '#6A4AB8', '#1D1440', 540, 800);
   const k = ss(u / 0.4);
   // one slow cycle (period 3.0 s): pill on (brain up, calm) -> pill wears off (brain sinks) -> pain bolt
-  const ph = (u % 3.0) / 3.0, up = ph < 0.4 ? ss(ph / 0.15) : 1 - ss((ph - 0.4) / 0.3), hurt = ph > 0.65 ? 1 : 0, ang = lerp(0.22, -0.22, up);   // brain end sits LOW when hurting
+  const ph = ((u + 0.6) % 3.0) / 3.0, up = ph < 0.4 ? ss(ph / 0.15) : 1 - ss((ph - 0.4) / 0.3), hurt = ph > 0.65 ? 1 : 0, ang = lerp(0.22, -0.22, up);   // brain end sits LOW when hurting
   const px = 540, py = 1250;
   // the stand
   g.fillStyle = INK; g.beginPath(); g.moveTo(px - 150, 1620); g.lineTo(px, py - 8); g.lineTo(px + 150, 1620); g.closePath(); g.fill(); g.fillStyle = '#F2C21A'; g.beginPath(); g.moveTo(px - 128, 1604); g.lineTo(px, py + 26); g.lineTo(px + 128, 1604); g.closePath(); g.fill();
