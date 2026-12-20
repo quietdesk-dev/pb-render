@@ -74,15 +74,15 @@ export default function spec() {
   const EB = 'er2_b', o13 = PS('lieBed', { ex: 'worried' }), oD = PS('docTool', { prop: 'scalpel291', ex: 'focus', at: 0.05, furn: false });
   const p13 = X.place(EB, 'head', 'hero', 'sw291', o13, 0.25, 1), pD0 = X.place(EB, 'doc', 'doc', 'sw291', oD, 0.25, 1);
   const HA = X.jointAt(p13, 'sw291', 1.0, o13, 'Hd'), DH = X.jointAt(pD0, 'sw291', 1.0, oD, 'CF'), dk = pt(EB, 'doc');
-  const pD = X.place(EB, [dk[0] + (HA[0] - 0.55 * p13.r - DH[0]), dk[1], ppm(EB, 'doc')], 'doc', 'sw291', oD, 0.25, 1);
+  const pD = X.place(EB, [dk[0] + (HA[0] - 0.55 * p13.r - DH[0]), dk[1] + (HA[1] + 0.7 * p13.r - DH[1]), ppm(EB, 'doc')], 'doc', 'sw291', oD, 0.25, 1);
   const spanX = abs(pD.hx - p13.hx) + 4.2 * p13.r, spanY = abs(p13.hy - pD.hy) + 6.0 * p13.r, z13 = min(1080 / spanX, 1920 / spanY), cx13 = (p13.hx + pD.hx) / 2, cy13 = (pD.hy - 1.5 * pD.r + p13.hy + 3.5 * p13.r) / 2;
   X.shot(EB, c12, c13, { label: '13 at the ER a doctor opens it up and drains it (he lies in bed, the doctor holds a scalpel at the bump)', cam: push(c12, c13, cx13, cy13, z13, 1.03),
     people: [X.who('doc', pD, [[c12 - 1, 'sw291', oD]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', p13, [[c12 - 1, 'sw291', o13]], { clipBelow: p13.hy + 1.15 * p13.r }), front: true }], fore: [layer(EB, 'mid'), bumpOn(p13, 'sw291', o13, c12 - 1, 1.0)] });
   // ---------- V14 [board] drain ----------
   X.board(B.drainBoard, c13, c14, { label: '14 board: the bump shrinks, a clean gauze pad covers it, a green check', bg: '#1E6E86', diagram: false, o: { skin: SK }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 975, 1.05]], false) });
   // ---------- V15 "He leaves with a big bandage" (street_c): he walks, a big white bandage on his chin ----------
-  const SC = 'street_c', o15 = PS('wave', { ex: 'neutral', at: 0.2 }), p15 = standOn(X, SC, 'walk', 'hero', 'sw291', o15, 1), z15 = X.headZ(p15, 400);
-  X.shot(SC, c14, c15, { label: '15 he leaves with a big bandage (street: waist-up, he waves goodbye, the bandage on his chin)', cam: push(c14, c15, p15.hx + 0.2 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.98, 1.05),
+  const SC = 'street_c', o15 = PS('carryBag', { ex: 'neutral' }), p15 = standOn(X, SC, 'walk', 'hero', 'sw291', o15, 1), z15 = X.headZ(p15, 400);
+  X.shot(SC, c14, c15, { label: '15 he leaves with a big bandage (street: waist-up, he holds a bag of medicine, the bandage on his chin)', cam: push(c14, c15, p15.hx + 0.2 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.98, 1.05),
     people: [X.who('me', p15, [[c14 - 1, 'sw291', o15]])], fore: [bandOn(p15, 'sw291', o15, c14 - 1)] });
   // ---------- V16 "right on his chin." (car_ps): in the car he points ahead, the bandage on his chin (profile) ----------
   const CS = 'car_ps', o16 = PS('point', { ex: 'neutral', at: 0.2 }), q16 = sit(CS, carRider(X, CS, 'hero', -1, 'sw291', o16)), p16 = q16.p, z16 = X.headZ(p16, 420);
