@@ -63,7 +63,7 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       return fin(P, 'kneelLift', o, { B: 'front', straight: 'FB' }); },
     // --- bend at the HIPS (legs planted, knees soft, the torso folds forward, the head goes down, the hands reach the shoes / the floor at o.to) ---
     bendOver: (t, o) => { const P = A.stand(t); straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), k = ss((t - at0(o, 0.1)) / 0.7), br = sin(t * 1.4), to = o.to || [34, -10];
-      P.rx -= 16 * k; P.ry += 26 * k; P.lean = lerp(P.lean, 1.45 + 0.02 * br, k); P.head -= 0.25 * k; P.ex = o.ex || 'focus'; legTo(P, 'F', fF); legTo(P, 'B', fB);   // hips back, knees bend a little, the feet stay put
+      P.rx -= 16 * k; P.ry += 26 * k; P.lean = lerp(P.lean, 1.45 + 0.02 * br, k); P.head -= 0.45 * k; P.ex = o.ex || 'focus'; legTo(P, 'F', fF); legTo(P, 'B', fB);   // hips back, knees bend a little, the feet stay put
       armTo2(P, 'F', restQ('F', t), [[to[0] - 6, to[1] - 2], PI / 2 - 0.2], k); armTo2(P, 'B', restQ('B', t, 1.7), [[to[0] - 3, to[1] - 17], PI / 2 - 0.1], k);
       P.hF = P.hB = k > 0.6 ? 'palm' : 'open'; return fin(P, 'bendOver', o, { B: k > 0.4 ? 'front' : 'auto', backOK: 'FB' }); },
     // --- STUCK bent at about 90 deg (the back locked): one hand on the lower back, the other hangs; o.walk = shuffles forward bent (o.rate, default 0.55) ---
@@ -125,8 +125,8 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
     // --- both hands at the throat (choking): the elbows low, a shake, mouth open ---
     handsThroat: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0.1)) / 0.25), sh = (q) => 1.3 * sin(t * 19 + q) * k;
       P.lean += 0.1 * k; P.head -= 0.12 * k; P.ex = o.ex || (k > 0.4 ? 'scared' : 'neutral'); P.mouth = 0.55 * k; P.mouthO = 1;
-      armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; const X = o.tx ?? 19, Y = o.ty ?? 40; return [[Hd[0] + X * cos(a) - Y * sin(a) + sh(1), Hd[1] + X * sin(a) + Y * cos(a) + sh(2)], o.th ?? -PI / 2 - 0.35]; }, k);
-      armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; const X = o.bx ?? 13, Y = o.by ?? 42; return [[Hd[0] + X * cos(a) - Y * sin(a) + 0.6 * sh(3), Hd[1] + X * sin(a) + Y * cos(a) + 0.6 * sh(4)], o.bh ?? -PI / 2 - 0.2]; }, k);
+      armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; const X = o.tx ?? 7, Y = o.ty ?? 29; return [[Hd[0] + X * cos(a) - Y * sin(a) + sh(1), Hd[1] + X * sin(a) + Y * cos(a) + sh(2)], o.th ?? -PI / 2 - 0.35]; }, k);
+      armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; const X = o.bx ?? 3, Y = o.by ?? 31; return [[Hd[0] + X * cos(a) - Y * sin(a) + 0.6 * sh(3), Hd[1] + X * sin(a) + Y * cos(a) + 0.6 * sh(4)], o.bh ?? -PI / 2 - 0.2]; }, k);
       P.hF = P.hB = k > 0.5 ? 'grip' : 'open'; if (o.seated) sitify(P, t, o);
       return fin(P, 'handsThroat', o, { B: k > 0.3 ? 'front' : 'auto', low: 'FB', lowK: k }); },
     // --- pats a partner's back: the partner stands IN FRONT facing the same way (their back to you), hip o.to u ahead (default 64); o.dy = pat height (u, + = lower) ---

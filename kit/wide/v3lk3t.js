@@ -31,10 +31,10 @@ export default function spec() {
   X.shot(LW, T[4], T[5], { label: '5 standOnChair (desk, reach)', cam: cam(4, fr(p5, f5 + 0.3 * p5.r)), people: [X.who('me', p5, [[T[4], 'pose', o5]])] });
   // 6 crutches on the new street_a spot (side)
   const SA = 'street_a', o6 = PS('crutches'), p6 = standOn(X, SA, 'side', 'hero', 'pose', o6, 1), f6 = pt(SA, 'sideFeet')[1];
-  X.shot(SA, T[5], T[6], { label: '6 crutches (street_a side)', cam: cam(5, fr(p6, f6)), people: [X.who('me', p6, [[T[5] - 1, 'pose', o6]])], fore: [layer(SA, 'car')] });
+  X.shot(SA, T[5], T[6], { label: '6 crutches (street_a side)', cam: wide(5, p6, f6, 0, 0.7), people: [X.who('me', p6, [[T[5] - 1, 'pose', o6]])], fore: [layer(SA, 'car')] });
   // 7 carryBags walking (3 a hand)
-  const SC3 = 'street_c', o7 = PS('carryBags', { n: 3, walk: 1, rate: 0.8 }), p7 = standOn(X, SC3, 'walk', 'mom', 'pose', o7, 1), f7 = pt(SC3, 'walkFeet')[1];
-  X.shot(SC3, T[6], T[7], { label: '7 carryBags (walk, 3 bags)', cam: follow(6, p7, o7, T[6] - 0.6, f7), people: [X.who('mom', p7, [[T[6] - 0.6, 'pose', o7]])] });
+  const SC3 = 'street_c', o7 = PS('carryBags', { n: 3, walk: 1, rate: 0.6 }), p7 = standOn(X, SC3, 'stroll', 'mom', 'pose', o7, 1), f7 = pt(SC3, 'strollFeet')[1];
+  X.shot(SC3, T[6], T[7], { label: '7 carryBags (walk, 3 bags)', cam: follow(6, p7, o7, T[6], f7), people: [X.who('mom', p7, [[T[6], 'pose', o7]])] });
   // 8 patBack: mom chokes (handsThroat) at the curb, the hero behind pats her back
   const SB = 'street_b', o8a = PS('handsThroat'), o8b = PS('patBack'), pA = standOn(X, SB, 'curb', 'mom', 'pose', o8a, 1), pB0 = standOn(X, SB, 'curb', 'hero', 'pose', o8b, 1), pB = { ...pB0, x: pA.x - 64 * pB0.sc, hx: pB0.hx - 64 * pB0.sc }, f8 = pt(SB, 'curbFeet')[1];
   X.shot(SB, T[7], T[8], { label: '8 patBack + handsThroat', cam: cam(7, fr({ ...pA, hx: (pA.hx + pB.hx) / 2 }, f8)), people: [X.who('mom', pA, [[T[7] - 1, 'pose', o8a]]), X.who('me', pB, [[T[7] - 1, 'pose', o8b]])] });
@@ -47,14 +47,14 @@ export default function spec() {
   const o10 = PS('bendOver', { at: 0.3 }), p10 = standOn(X, LW, 'stand', 'hero', 'pose', o10, 1);
   X.shot(LW, T[9], T[10], { label: '10 bendOver', cam: wide(9, p10, f5, 25, 0.85), people: [X.who('me', p10, [[T[9], 'pose', o10]])] });
   // 11 stuckBent shuffling (street_c)
-  const o11 = PS('stuckBent', { walk: 1 }), p11 = standOn(X, SC3, 'walk', 'hero', 'pose', o11, 1);
-  X.shot(SC3, T[10], T[11], { label: '11 stuckBent (walk)', cam: follow(10, p11, o11, T[10] - 0.8, f7), people: [X.who('me', p11, [[T[10] - 0.8, 'pose', o11]])] });
+  const o11 = PS('stuckBent', { walk: 1 }), p11 = standOn(X, SC3, 'stroll', 'hero', 'pose', o11, 1);
+  X.shot(SC3, T[10], T[11], { label: '11 stuckBent (walk)', cam: follow(10, p11, o11, T[10], f7), people: [X.who('me', p11, [[T[10], 'pose', o11]])] });
   // 12 tieShoe (living room floor)
   const o12 = PS('tieShoe'), p12 = standOn(X, LW, 'floor', 'hero', 'pose', o12, 1);
   X.shot(LW, T[11], T[12], { label: '12 tieShoe', cam: wide(11, p12, f4, 30, 0.8), people: [X.who('me', p12, [[T[11] - 0.6, 'pose', o12]])] });
   // 13 fall { stay: 1 } at 0.3 s: the lying body stays on the spot where he stood (camera fixed on the standing spot)
-  const o13 = PS('fall', { stay: 1, ex: 'pain' }), p13 = standOn(X, LW, 'stand', 'hero', 'pose', PS('stand'), 1);
-  X.shot(LW, T[12], T[13], { label: '13 fall stay', cam: wide(12, p13, f5, -10, 0.62), people: [X.who('me', p13, [[T[12] - 1, 'pose', PS('stand')], [T[12] + 0.3, 'pose', o13]])] });
+  const o13 = PS('fall', { stay: 1, ex: 'pain' }), p13 = standOn(X, LW, 'stand', 'hero', 'pose', PS('stand'), -1);
+  X.shot(LW, T[12], T[13], { label: '13 fall stay', cam: wide(12, p13, f5, -20, 0.62), people: [X.who('me', p13, [[T[12] - 1, 'pose', PS('stand')], [T[12] + 0.3, 'pose', o13]])] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: [], yAt: () => 1400 });
   return X.done({ music: { t0: 0, t1: END }, beds: [[0, END, 'room']] });
