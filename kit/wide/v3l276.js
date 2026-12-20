@@ -61,9 +61,9 @@ export default function spec() {
   // ---------- V4b "the fire alarm blares." [board]: the red alarm box flashes, the test paper below ----------
   X.board(B.alarmBoard, cAl, c5, { label: '4b board: the red fire alarm flashes', bg: '#F6EBC8', diagram: false, o: { ring: w(2, 'alarm') - cAl - 0.05 }, cam: X.KC(cAl, [[cAl, 540, 900, 1.0], [c5, 540, 940, 1.07]], false) });
   // ---------- V5 "He gasps," (class_a): the HERO (orange shirt) at his desk, both hands to his chest/throat, right before the windpipe board ----------
-  const o5 = { p: 'clutchChest', seated: 1, furn: false, ex: 'pain', nod: 0.06, hz: 6 }, q5 = seated(CA, 'hip', 'hero', 'live276', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 400);
-  X.shot(CA, c5, cG, { label: '5 he gasps (the hero, hands at his throat/chest)', cam: push(c5, cG, p5.hx, p5.hy + 1.0 * p5.r, z5 * 0.97, 1.08),
-    people: [{ ...X.who('me', p5, [[c5 - 0.3, 'live276', o5]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
+  const o5 = { p: 'clutchChest', ex: 'pain', nod: 0.05, hz: 6, at: 0.1 }, p5 = X.place(CA, 'head', 'hero', 'live276', o5, 0.25, 1), z5 = X.headZ(p5, 360);
+  X.shot(CA, c5, cG, { label: '5 he gasps (the hero stands, both hands at his throat/chest)', cam: push(c5, cG, p5.hx, p5.hy + 1.5 * p5.r, z5 * 0.97, 1.06),
+    people: [{ ...X.who('me', p5, [[c5 - 0.3, 'live276', o5]], { clipBelow: pt(CA, 'deskTop')[1] + 30 }), yaw: 0.2 }], fore: [layer(CA, 'mid')] });
   // ---------- V6 [board] "He gasps, and the pen cap shoots down his windpipe." ----------
   X.board(B.windpipeBoard, cG, c6, { label: '6 board: the cap shoots down his windpipe', bg: '#1A2448', o: { shoot: w(3, 'shoots') - cG - 0.05, skin: HE.skin }, cam: X.KC(cG, [[cG, 540, 900, 1.0], [c6, 540, 960, 1.06]], false) });
   // ---------- V7 "Outside with his class," (street_b): two classmates talk, a dumb-founded shrug ----------
