@@ -137,3 +137,21 @@ export function ironBoard(g, u, o = {}) {
   g.save(); g.translate(150, 250); g.rotate(-0.12); g.fillStyle = INK; rr(g, -92, -92, 184, 184, 28); g.fill(); g.fillStyle = '#C9D2DC'; rr(g, -82, -82, 164, 164, 22); g.fill(); fitText(g, 'Fe', 0, 8, 120, 90, { col: '#2A3550' }); g.restore();
   vig(g, 0.3, 520, 1300); grain(g, u);
 }
+
+// ---------- 4. no-ice board: a big ice cube wobbles (a smug face), then a red no-sign stamps down on it ("he can't stand ice") ----------
+export function noIceBoard(g, u, o = {}) {
+  bgf(g, '#5FD0C8', '#14606E', 540, 860); const st = o.stamp ?? 0.7, k = ss((u - st) / 0.22), cx = 540, cy = 930;
+  g.fillStyle = 'rgba(255,255,255,0.12)'; for (let i = 0; i < 7; i++) { ell(g, 120 + i * 140, 1560 + 50 * sin(i * 2 + u), 100, 100); g.fill(); }
+  g.fillStyle = 'rgba(0,0,0,0.18)'; ell(g, cx, cy + 330, 300 - 40 * k, 50); g.fill();
+  const wob = (1 - k) * 0.05 * sin(u * 9), sh = k > 0 ? 7 * sin(u * 45) * (1 - ss((u - st - 0.3) / 0.4)) : 0;
+  g.save(); g.translate(cx + sh, cy); g.rotate(wob); cubeArt(g, 0, 0, 4.1); g.restore();
+  // the face on the cube: smug before the stamp, sick after
+  g.save(); g.translate(cx + sh, cy + 20); g.lineCap = 'round'; g.strokeStyle = INK; g.fillStyle = INK;
+  if (k < 0.5) { for (const sd of [-1, 1]) { g.beginPath(); g.arc(sd * 105, -40, 30, 0, 7); g.fill(); } g.lineWidth = 14; g.beginPath(); g.arc(0, 40, 95, 0.15 * PI, 0.85 * PI); g.stroke(); }
+  else { g.lineWidth = 14; for (const sd of [-1, 1]) { g.beginPath(); g.moveTo(sd * 105 - 28, -70); g.lineTo(sd * 105 + 28, -10); g.moveTo(sd * 105 + 28, -70); g.lineTo(sd * 105 - 28, -10); g.stroke(); } g.beginPath(); g.arc(0, 130, 80, 1.15 * PI, 1.85 * PI); g.stroke(); }
+  g.restore();
+  if (k > 0) { g.save(); g.translate(cx, cy); const sc = lerp(1.7, 1, k); g.scale(sc, sc); g.globalAlpha = k; g.lineCap = 'round'; const R = 400;
+    g.strokeStyle = INK; g.lineWidth = 86; g.beginPath(); g.arc(0, 0, R, 0, 7); g.moveTo(-R * 0.71, -R * 0.71); g.lineTo(R * 0.71, R * 0.71); g.stroke();
+    g.strokeStyle = '#E8283A'; g.lineWidth = 64; g.stroke(); g.restore(); }
+  vig(g, 0.3, 520, 1300); grain(g, u);
+}
