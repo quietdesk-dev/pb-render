@@ -105,3 +105,4 @@ export function phoneCard(g, cx, cy, W, k, t = 0) { if (k <= 0) return; const H 
   g.strokeStyle = '#FFFFFF'; g.lineWidth = W * 0.07; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(-W * 0.14, -H * 0.02); g.lineTo(-W * 0.03, H * 0.08); g.lineTo(W * 0.16, -H * 0.12); g.stroke();
   g.fillStyle = 'rgba(120,200,255,0.9)'; g.strokeStyle = INK; g.lineWidth = 4; for (let i = 0; i < 5; i++) { const ph = ((t * 1.3 + i * 0.37) % 1), x = (-0.36 + i * 0.18) * W, y = H / 2 + ph * W * 0.5; g.beginPath(); g.ellipse(x, y, W * 0.035, W * 0.055, 0, 0, 7); g.fill(); g.stroke(); }
   g.restore(); }
+export function phoneBoard(g, u, o = {}) { bg(g, '#9CE0F4', '#2E7FB8', 540, 900); for (let i = 0; i < 7; i++) { g.fillStyle = 'rgba(255,255,255,0.35)'; ell(g, 140 + i * 140 + 12 * sin(u * 1.5 + i), 300 + (i % 3) * 420 + 20 * sin(u * 1.1 + i), 44, 44); g.fill(); } phoneCard(g, 540, 930, 540, ss(u / 0.3), u); vig(g, 0.3, 520, 1300); grain(g, u); }
