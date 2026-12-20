@@ -16,14 +16,14 @@ const PS = (pose, o = {}) => ({ pose, ...o });
 // sw285: a kit pose with a small head sway (head only; the arms stay the kit's) so nobody is frozen
 ACTIONS.sw285 = (t, o = {}) => { const { sw = 0.2, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); return P; };
 export default function spec() {
-  const { w } = X, END = X.dur, SE = {};
+  const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   const SK = HE.skin;
   // ---- word times ----
   const c1 = w(1, 'and') - 0.05, c2 = w(2, 'her') - 0.07, c3 = w(2, 'home') - 0.05, c4 = w(3, 'so') - 0.07, c4b = w(3, 'scrolling') - 0.12, c5 = w(4, 'a') - 0.07, c6 = w(4, 'and') - 0.05, c7 = w(5, 'the') - 0.07;
-  const c8 = w(5, 'chest') - 0.05, c9 = w(6, 'at') - 0.07, c10 = w(6, 'cracked') - 0.05, c11 = w(7, 'doctors') - 0.05, c12 = w(7, 'so') - 0.05, c13 = w(8, 'back') - 0.05, c14 = w(9, 'she') - 0.07, c15 = w(9, 'not') - 0.4;
+  const c8 = w(5, 'chest') - 0.05, c9 = w(6, 'at') - 0.07, c10 = w(6, 'cracked') - 0.05, c11 = w(7, 'doctors') - 0.05, c12 = w(7, 'into') - 0.05, c13 = w(8, 'back') - 0.05, c14 = L0(9), c15 = w(9, 'not') - 0.4;
   // the unused belt: hangs from the pillar by her shoulder
   const hang = (ang, p) => (g, a, b, t) => { const A = pt(ang, 'beltTopP'); B.beltHang(g, p.hx + 1.7 * p.r * (A[0] < p.hx ? -1 : 1), p.hy + 1.1 * p.r, 2.0 * p.r, 0.16 * p.r, t); };
   // ---------- V1a FRAME 0 "This girl skipped her seatbelt" (car_p): front passenger seat, scrolling, the belt hanging unused ----------
@@ -31,7 +31,7 @@ export default function spec() {
   X.shot(CP, 0, c1, { label: '1a she scrolls, the belt hangs unused (car, frame 0)', cam: push(0, c1, p1.hx, p1.hy + 0.35 * p1.r, z1 * 0.97, 1.12), people: [X.who('me', p1, [[0, 'sw285', q1.o]])], fore: [layer(CP, 'dash'), hang(CP, p1)] });
   // ---------- V1b "and almost died. Here's what happened." (er2_c flash-forward): in the ER bed, in pain ----------
   const E2 = 'er2_c', o2 = PS('lieBed', { ex: 'pain' }), p2 = X.place(E2, 'head', 'hero', 'sw285', o2, 0.25, 1), z2 = X.headZ(p2, 385);
-  X.shot(E2, c1, c2, { label: '1b almost died (flash-forward, in the ER bed)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.5 * p2.r, z2 * 0.98, 1.06),
+  X.shot(E2, c1, c2, { label: '1b almost died (flash-forward, in the ER bed)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.5 * p2.r, z2 * 0.9, 1.22),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw285', o2]], { clipBelow: p2.hy + 0.95 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- V2a "Her mom picks up pizza," (diner2_a): mom at the counter holds up a pizza box ----------
   const DA = 'diner2_a', o3 = PS('holdUp', { prop: 'pizzabox285', ex: 'happy', at: 0.2 }), p3 = X.place(DA, 'head', 'mom', 'sw285', o3, 0.25, 1), z3 = X.headZ(p3, 420);
@@ -71,13 +71,13 @@ export default function spec() {
   X.shot(E2, c12, c13, { label: '7b so she can breathe again (ER bed, propped up, pointing at her chest)', cam: push(c12, c13, p8.hx - 0.2 * p8.r, p8.hy + 1.2 * p8.r, z8 * 0.97, 1.05), people: [{ ...X.who('me', p8, [[c12 - 1, 'sw285', o8]]), yaw: 0.4 }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- V8 "Back home, her mom brings in the pizza from the back seat." (yard_w): mom holds the pizza box ----------
   const YW = 'yard_w', o9 = PS('holdUp', { prop: 'pizzabox285', ex: 'happy', at: 0.2 }), p9 = standOn(X, YW, 'lawn', 'mom', 'sw285', o9, -1), z9 = X.headZ(p9, 420);
-  X.shot(YW, c13, c14, { label: '8 back home her mom brings in the pizza (yard, the box held up)', cam: push(c13, c14, p9.hx, p9.hy + 0.5 * p9.r, z9 * 0.97, 1.1), people: [X.who('mom', p9, [[c13 - 1, 'sw285', o9]])] });
+  X.shot(YW, c13, c14, { label: '8 back home her mom brings in the pizza (yard, the box held up)', cam: push(c13, c14, p9.hx, p9.hy + 0.5 * p9.r, z9 * 0.95, 1.3), people: [X.who('mom', p9, [[c13 - 1, 'sw285', o9]])] });
   // ---------- V9a [board] "She had buckled it in." (the back seat: the pizza box with the seatbelt across it) ----------
   X.board(B.beltBoard, c14, c15, { label: '9a board: she had buckled the pizza in (back seat, belt across the box)', bg: '#7A3AA8', diagram: false, o: { click: w(9, 'buckled') - c14 + 0.45 }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 975, 1.05]], false) });
   // ---------- V9b THE PUNCHLINE "Not one slice moved." (kitchen_b): she stares at the perfect pizza, hands on her cheeks ----------
   const KB = 'kitchen_b', o10 = PS('handsFace', { seated: 1, ex: 'shocked', at: 0.1 }), q10 = seated(KB, 'seatHip', 'hero', 'sw285', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 380), pl = pt(KB, 'plate');
-  const pizza = (g, a, b, t) => B.pizzaCard(g, pl[0] - 2.3 * p10.r, pl[1] - 0.6 * p10.r, 3.4 * p10.r, t - c15);
-  X.shot(KB, c15, END, { label: '9b PUNCHLINE: not one slice moved (hero big, the perfect pizza beside her)', cam: push(c15, END, p10.hx - 1.2 * p10.r, p10.hy + 1.6 * p10.r, z10 * 0.95, 1.03), people: [X.who('me', p10, [[c15 - 1, 'sw285', q10.o]])], fore: [layer(KB, 'mid'), pizza] });
+  const pizza = (g, a, b, t) => B.pizzaCard(g, pl[0] - 1.45 * p10.r, pl[1] - 0.6 * p10.r, 3.0 * p10.r, t - c15);
+  X.shot(KB, c15, END, { label: '9b PUNCHLINE: not one slice moved (hero big, the perfect pizza beside her)', cam: push(c15, END, p10.hx - 1.0 * p10.r, p10.hy + 1.6 * p10.r, z10 * 0.92, 1.03), people: [X.who('me', p10, [[c15 - 1, 'sw285', q10.o]])], fore: [layer(KB, 'mid'), pizza] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['seatbelt', 'died', 'pizza', 'minutes', 'truck', 'red', 'slam', 'stops', 'flying', 'chest', 'dashboard', 'er', 'cracked', 'ribs', 'hole', 'lung', 'tube', 'breathe', 'buckled', 'slice'], yAt: () => 1480 });
   X.sf(w(4, 'slam') + 0.02, 'thump', -8); X.sf(w(5, 'dashboard') - 0.15, 'pop', -9); X.sf(w(6, 'cracked') + 0.02, 'pop', -12); X.sf(w(9, 'buckled') + 0.4, 'ding', -12); X.sf(w(9, 'moved') - 0.02, 'boing', -12);
