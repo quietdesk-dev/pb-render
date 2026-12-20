@@ -22,6 +22,7 @@ ACTIONS.rock290 = (t, o = {}) => { const { amp = 1, ...r } = o, P = ACTIONS.pose
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
+  const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   // zoom ring beside a joint, pushed clear of the head(s): never over a face. inner(g, r) draws in the circle (origin = centre).
   const zoomAt = (p, act, o, t0, inner, { on = 0, rk = 0.8, dxk = 1.05, dyk = 0.5, joint = 'CF', others = [], dir = 0, cam = null } = {}) => (g, a, b, t) => {
@@ -62,8 +63,8 @@ export default function spec() {
   X.shot(KE, c7, c8, { label: '5a the more it swells (he holds up the swollen finger; zoom ring: the ring squeezing)', cam: push(c7, c8, p6.hx - 0.1 * p6.r, p6.hy + 1.3 * p6.r, z6 * 0.95, 1.06), people: [X.who('me', p6, [[c7 - 1, 'sw290', o6]])],
     fore: [ringOn(p6, 'sw290', o6, c7 - 1), zoomAt(p6, 'sw290', o6, c7 - 1, (g, r) => B.puffFinger(g, r, SK, 1), { on: c7 + 0.1, dxk: 1.5, dyk: 0.25, cam: [p6.hx - 0.1 * p6.r, z6 * 0.95] })] });
   // ---------- V5b "the tighter the ring squeezes." (kitchen_a): a friend reacts, shocked ----------
-  const KA = 'kitchen_a', o7 = PS('shocked', { at: 0.1, ex: 'shocked' }), p7 = standOn(X, KA, 'counter', 'pal', 'sw290', o7, -1), z7 = X.headZ(p7, 440);
-  X.shot(KA, c8, c9, { label: '5b the tighter the ring squeezes (a friend watches, shocked)', cam: push(c8, c9, p7.hx + 3.2 * p7.r, p7.hy + 1.1 * p7.r, z7 * 0.96, 1.05), people: [X.who('pal', p7, [[c8 - 1, 'sw290', o7]])] });
+  const KA = 'kitchen_a', o7 = PS('shocked', { at: 0.1, ex: 'shocked' }), p7 = slide(standOn(X, KA, 'counter', 'pal', 'sw290', o7, -1), -330), z7 = X.headZ(p7, 380);
+  X.shot(KA, c8, c9, { label: '5b the tighter the ring squeezes (a friend watches, shocked)', cam: push(c8, c9, p7.hx + 0.1 * p7.r, p7.hy + 1.1 * p7.r, z7 * 0.96, 1.05), people: [X.who('pal', p7, [[c8 - 1, 'sw290', o7]])] });
   // ---------- V6a [board] "Soap, ice, and butter" ----------
   X.board(B.homeBoard, c9, c10, { label: "6a board: soap, ice and butter each try; the ring stays (red X)", bg: '#7A4A12', diagram: false, o: { skin: SK, dur: c10 - c9 }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.04]], false) });
   // ---------- V6b "don't move it at all." (bath_s): on the lid he winces at his hand ----------
