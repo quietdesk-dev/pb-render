@@ -1,0 +1,662 @@
+{
+ "s276_001": {
+  "start": 0.0,
+  "end": 3.565,
+  "onsets": [],
+  "text": "This guy chewed on his pen and almost died. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "chewed",
+    0.551,
+    0.801
+   ],
+   [
+    "on",
+    0.826,
+    0.901
+   ],
+   [
+    "his",
+    0.926,
+    1.04
+   ],
+   [
+    "pen",
+    1.126,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "almost",
+    1.576,
+    1.91
+   ],
+   [
+    "died.",
+    2.001,
+    2.38
+   ],
+   [
+    "Here's",
+    2.601,
+    2.826
+   ],
+   [
+    "what",
+    2.876,
+    2.976
+   ],
+   [
+    "happened.",
+    3.026,
+    3.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s276_002": {
+  "start": 3.565,
+  "end": 6.465,
+  "onsets": [],
+  "text": "In the middle of a test, the fire alarm blares.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    3.826,
+    3.926
+   ],
+   [
+    "the",
+    3.926,
+    3.976
+   ],
+   [
+    "middle",
+    4.026,
+    4.201
+   ],
+   [
+    "of",
+    4.251,
+    4.301
+   ],
+   [
+    "a",
+    4.301,
+    4.426
+   ],
+   [
+    "test,",
+    4.426,
+    4.72
+   ],
+   [
+    "the",
+    4.776,
+    4.851
+   ],
+   [
+    "fire",
+    4.926,
+    5.226
+   ],
+   [
+    "alarm",
+    5.326,
+    5.701
+   ],
+   [
+    "blares.",
+    5.776,
+    6.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s276_003": {
+  "start": 6.465,
+  "end": 9.275,
+  "onsets": [],
+  "text": "He gasps, and the pen cap shoots down his windpipe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.526,
+    6.601
+   ],
+   [
+    "gasps,",
+    6.676,
+    7.126
+   ],
+   [
+    "and",
+    7.176,
+    7.251
+   ],
+   [
+    "the",
+    7.276,
+    7.326
+   ],
+   [
+    "pen",
+    7.376,
+    7.576
+   ],
+   [
+    "cap",
+    7.651,
+    7.876
+   ],
+   [
+    "shoots",
+    7.976,
+    8.25
+   ],
+   [
+    "down",
+    8.301,
+    8.476
+   ],
+   [
+    "his",
+    8.501,
+    8.626
+   ],
+   [
+    "windpipe.",
+    8.676,
+    9.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s276_004": {
+  "start": 9.275,
+  "end": 12.175,
+  "onsets": [],
+  "text": "Outside with his class, he can barely pull in any air.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Outside",
+    9.601,
+    10.076
+   ],
+   [
+    "with",
+    10.101,
+    10.176
+   ],
+   [
+    "his",
+    10.201,
+    10.326
+   ],
+   [
+    "class,",
+    10.376,
+    10.726
+   ],
+   [
+    "he",
+    10.776,
+    10.851
+   ],
+   [
+    "can",
+    10.876,
+    11.001
+   ],
+   [
+    "barely",
+    11.051,
+    11.35
+   ],
+   [
+    "pull",
+    11.401,
+    11.576
+   ],
+   [
+    "in",
+    11.601,
+    11.651
+   ],
+   [
+    "any",
+    11.676,
+    11.826
+   ],
+   [
+    "air.",
+    11.901,
+    12.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s276_005": {
+  "start": 12.175,
+  "end": 15.625,
+  "onsets": [],
+  "text": "In his mom's car, every breath comes out as a whistle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    12.551,
+    12.601
+   ],
+   [
+    "his",
+    12.626,
+    12.751
+   ],
+   [
+    "mom's",
+    12.801,
+    13.15
+   ],
+   [
+    "car,",
+    13.201,
+    13.526
+   ],
+   [
+    "every",
+    13.601,
+    13.851
+   ],
+   [
+    "breath",
+    13.901,
+    14.126
+   ],
+   [
+    "comes",
+    14.176,
+    14.401
+   ],
+   [
+    "out",
+    14.451,
+    14.626
+   ],
+   [
+    "as",
+    14.676,
+    14.751
+   ],
+   [
+    "a",
+    14.776,
+    14.826
+   ],
+   [
+    "whistle.",
+    14.901,
+    15.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s276_006": {
+  "start": 15.625,
+  "end": 19.415,
+  "onsets": [],
+  "text": "At the ER, the X-ray shows nothing, because the cap is plastic.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    15.912,
+    15.987
+   ],
+   [
+    "the",
+    16.012,
+    16.112
+   ],
+   [
+    "ER,",
+    16.162,
+    16.612
+   ],
+   [
+    "the",
+    16.662,
+    16.762
+   ],
+   [
+    "X-ray",
+    16.837,
+    17.287
+   ],
+   [
+    "shows",
+    17.362,
+    17.612
+   ],
+   [
+    "nothing,",
+    17.662,
+    17.962
+   ],
+   [
+    "because",
+    18.012,
+    18.237
+   ],
+   [
+    "the",
+    18.287,
+    18.362
+   ],
+   [
+    "cap",
+    18.437,
+    18.687
+   ],
+   [
+    "is",
+    18.712,
+    18.812
+   ],
+   [
+    "plastic.",
+    18.887,
+    19.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s276_007": {
+  "start": 19.415,
+  "end": 22.815,
+  "onsets": [],
+  "text": "So doctors send a camera down his throat and pull it out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    19.837,
+    19.937
+   ],
+   [
+    "doctors",
+    19.987,
+    20.337
+   ],
+   [
+    "send",
+    20.387,
+    20.537
+   ],
+   [
+    "a",
+    20.562,
+    20.587
+   ],
+   [
+    "camera",
+    20.662,
+    20.987
+   ],
+   [
+    "down",
+    21.037,
+    21.212
+   ],
+   [
+    "his",
+    21.237,
+    21.362
+   ],
+   [
+    "throat",
+    21.437,
+    21.712
+   ],
+   [
+    "and",
+    21.762,
+    21.837
+   ],
+   [
+    "pull",
+    21.887,
+    22.062
+   ],
+   [
+    "it",
+    22.087,
+    22.137
+   ],
+   [
+    "out.",
+    22.187,
+    22.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s276_008": {
+  "start": 22.815,
+  "end": 26.645,
+  "onsets": [],
+  "text": "Back home, he spots a tiny hole in the top of every pen cap.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    22.937,
+    23.162
+   ],
+   [
+    "home,",
+    23.212,
+    23.58
+   ],
+   [
+    "he",
+    23.787,
+    23.862
+   ],
+   [
+    "spots",
+    23.912,
+    24.287
+   ],
+   [
+    "a",
+    24.287,
+    24.437
+   ],
+   [
+    "tiny",
+    24.437,
+    24.812
+   ],
+   [
+    "hole",
+    24.862,
+    25.162
+   ],
+   [
+    "in",
+    25.187,
+    25.262
+   ],
+   [
+    "the",
+    25.262,
+    25.312
+   ],
+   [
+    "top",
+    25.362,
+    25.612
+   ],
+   [
+    "of",
+    25.637,
+    25.712
+   ],
+   [
+    "every",
+    25.762,
+    26.012
+   ],
+   [
+    "pen",
+    26.062,
+    26.262
+   ],
+   [
+    "cap.",
+    26.337,
+    26.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s276_009": {
+  "start": 26.645,
+  "end": 30.65,
+  "onsets": [],
+  "text": "It's there so air can still get through, for guys exactly like him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    26.987,
+    27.112
+   ],
+   [
+    "there",
+    27.162,
+    27.312
+   ],
+   [
+    "so",
+    27.387,
+    27.587
+   ],
+   [
+    "air",
+    27.687,
+    27.887
+   ],
+   [
+    "can",
+    27.937,
+    28.037
+   ],
+   [
+    "still",
+    28.087,
+    28.312
+   ],
+   [
+    "get",
+    28.362,
+    28.512
+   ],
+   [
+    "through,",
+    28.587,
+    28.887
+   ],
+   [
+    "for",
+    28.962,
+    29.087
+   ],
+   [
+    "guys",
+    29.162,
+    29.537
+   ],
+   [
+    "exactly",
+    29.587,
+    30.087
+   ],
+   [
+    "like",
+    30.137,
+    30.312
+   ],
+   [
+    "him.",
+    30.337,
+    30.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

@@ -93,7 +93,7 @@ export function scopeBoard(g, u, o = {}) { bg(g, '#3A2E5A', '#0C0A1A'); const gr
   if (pl > 0.85) { const k = ss((pl - 0.85) / 0.15); for (let i = 0; i < 10; i++) { const a = i / 10 * 2 * PI; g.strokeStyle = `rgba(255,230,120,${1 - k})`; g.lineWidth = 9; g.beginPath(); g.moveTo(540 + cos(a) * 130 * k, 320 + sin(a) * 130 * k); g.lineTo(540 + cos(a) * 190 * k, 320 + sin(a) * 190 * k); g.stroke(); } }
   vig(g, 0.5, 480, 1250); grain(g, u); }
 
-export function holeBoard(g, u, o = {}) { const mode = o.mode || 'hole';
+export function holeBoard(g, u, o = {}) { let mode = o.mode || 'hole'; if (mode === 'both') { mode = u < (o.split ?? 2) ? 'hole' : 'air'; if (mode === 'air') u -= (o.split ?? 2); }
   if (mode === 'hole') { bg(g, '#F4E6C8', '#C8A872'); g.fillStyle = '#9A6A3A'; g.fillRect(0, 1380, 1080, 540); g.fillStyle = '#B88450'; g.fillRect(0, 1380, 1080, 36);   // the table
     const rp = fr(u * 0.9), z = 1 + 0.04 * sin(u * 2); g.save(); g.translate(540, 760); g.scale(z, z); penCap(g, 0, 0, 2.15, 0.12, { col: CAPBLUE }); g.restore();
     const hx = 540 + sin(0.12) * 288 * 1.0 * 1, hy = 760 - cos(0.12) * 288 * 1.0; const k = ss((u - (o.at ?? 0.4)) / 0.3);   // the hole = the tip of the tilted cap
