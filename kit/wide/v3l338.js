@@ -2,11 +2,11 @@
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. Hero = a young man (guyC, no beard, orange hoodie); doctor = docB (a woman in a coat, clearly different). hall_b = the hospital hallway (line 6 only).
 // Phone screens are simple shapes (boards338.js). Models: v3l332.js, v3l310.js (follow cam for the run).
 // Shots (who: pose): 1a bed_teen_b hero lieBedPhone (frame 0) | 1b er2_c hero sitChair | 2a bed_teen_a hero sitChair + rub | 2b living_a hero phone seated | 3 board results | 4a living_b_day hero holdUp phone | 4b living_a_day hero handsFace |
-//   5 kitchen_c hero clutchChest | 6a street_c hero run (follow) | 6b hall_b hero talk (gasping) | 7 er2_b hero lieBed + doc docTool | 8a clinic_b doc talk | 8b clinic_a hero shrug | 9 bed_teen_b_dark hero lieBedPhone BIG + red warning (the punchline).
+//   5 kitchen_c hero clutchChest | 6a street_b hero run (follow) | 6b hall_b hero talk (gasping) | 7 er2_b hero lieBed + doc docTool | 8a clinic_b doc talk | 8b clinic_a hero shrug | 9 bed_teen_b_dark hero lieBedPhone BIG + red warning (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards338.js';
-const ANG = ['bed_teen_b', 'er2_c', 'bed_teen_a', 'living_a', 'living_b_day', 'bath_m', 'kitchen_c', 'street_c', 'hall_b', 'er2_b', 'clinic_b', 'clinic_a', 'bed_teen_b_dark'];
+const ANG = ['bed_teen_b', 'er2_c', 'bed_teen_a', 'living_a', 'living_b_day', 'bath_m', 'kitchen_c', 'street_b', 'hall_b', 'er2_b', 'clinic_b', 'clinic_a', 'bed_teen_b_dark'];
 const X = await S0('s338-googled-his-symptoms', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyC, beard: null };
@@ -48,10 +48,10 @@ export default function spec() {
   const KC = 'kitchen_c', o7 = PS('clutchChest', { at: 0.2, ex: 'scared', sw: 0.4 }), p7 = standOn(X, KC, 'counter', 'hero', 'sw338', o7, 1), z7 = X.headZ(p7, 330);
   X.shot(KC, c5, c6, { label: "5 his heart races, he's sure he's dying (kitchen: both palms on his chest, hunched, scared)", cam: push(c5, c6, p7.hx + 0.2 * p7.r, p7.hy + 1.4 * p7.r, z7 * 0.97, 1.05), people: [X.who('me', p7, [[c5 - 0.3, 'sw338', o7]])] });
   // ---------- 6a "He sprints to the ER" (street_c): he runs along the sidewalk, the camera follows ----------
-  const SC = 'street_c', R8 = PS('run', { rate: 0.5, ex: 'scared', swing: 0.4, sw: 0.1 }), T8 = c6 - 0.3, p8 = slide(standOn(X, SC, 'stroll', 'hero', 'sw338', R8, 1), -330), z8 = X.headZ(p8, 330);
+  const SC = 'street_b', R8 = PS('run', { rate: 0.5, ex: 'scared', swing: 0.4, sw: 0.1 }), T8 = c6 - 0.3, p8 = slide(standOn(X, SC, 'walk', 'hero', 'sw338', R8, 1), -330), z8 = X.headZ(p8, 330);
   const hx8 = (t) => { const J = X.jointAt(p8, 'sw338', t - T8, R8, 'Hd'), d = (ACTIONS.sw338(t - T8, R8).dx || 0) * p8.f * p8.sc; return J[0] + d; }, kf8 = [];
   for (let t = c6; t < c6b; t += 0.3) kf8.push([t, ...cc(hx8(t) + 0.3 * p8.r, p8.hy + 1.9 * p8.r, z8 * 0.97)]); kf8.push([c6b, ...cc(hx8(c6b) + 0.3 * p8.r, p8.hy + 1.9 * p8.r, z8)]);
-  X.shot(SC, c6, c6b, { label: '6a he sprints to the ER (sidewalk: running hard, the camera follows)', cam: X.KC(c6, kf8), people: [X.who('me', p8, [[T8, 'sw338', R8]])] });
+  X.shot(SC, c6, c6b, { label: '6a he sprints to the ER (street: running hard, the camera follows)', cam: X.KC(c6, kf8), people: [X.who('me', p8, [[T8, 'sw338', R8]])] });
   // ---------- 6b "and gasps, 'I think I'm dying.'" (hall_b = the hospital hallway): gasping, talking with his hands ----------
   const HB = 'hall_b', o9 = PS('talk', { beats: [0.2, 0.9, 1.6], at: 0.1, ex: 'scared', mouth: 0.8, sw: 0.4 }), p9 = X.place(HB, 'head', 'hero', 'sw338', o9, 0.25, 1), z9 = X.headZ(p9, 330);
   X.shot(HB, c6b, c7, { label: "6b he gasps, 'I think I'm dying' (hospital hallway: gasping, talking with his hands)", cam: push(c6b, c7, p9.hx + 0.2 * p9.r, p9.hy + 1.4 * p9.r, z9 * 0.97, 1.05), people: [X.who('me', p9, [[c6b - 0.3, 'sw338', o9]])] });
