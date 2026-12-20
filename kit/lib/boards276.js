@@ -58,6 +58,7 @@ export function windpipeBoard(g, u, o = {}) { bg(g, '#2A3A6A', '#0A0F24'); const
   penCap(g, cx, cy, 0.52, spin + PI / 2 * 0, { alpha: 1 });
   if (k >= 1) { const hit = ss((u - sh - 0.45) / 0.15); glow(g, 540, 1060, 260, 'rgba(255,50,40,1)', 0.35 + 0.3 * (0.5 + 0.5 * sin(u * 12)));
     for (let i = 0; i < 8; i++) { const a = i / 8 * 2 * PI + u, R = 120 + 40 * sin(u * 9 + i); g.strokeStyle = INK; g.lineWidth = 14; g.beginPath(); g.moveTo(540 + R * cos(a), 1060 + R * sin(a)); g.lineTo(540 + (R + 50) * cos(a), 1060 + (R + 50) * sin(a)); g.stroke(); g.strokeStyle = '#FFE14A'; g.lineWidth = 7; g.stroke(); }
+    { const fl = 0.5 + 0.5 * sin(u * 16); g.fillStyle = `rgba(255,40,40,${0.12 + 0.2 * fl})`; ell(g, 540 - 330, 1480, 170, 260); g.fill(); ell(g, 540 + 330, 1480, 170, 260); g.fill(); for (let j = 0; j < 3; j++) { const rp = fr(u * 1.4 + j / 3); g.strokeStyle = `rgba(255,200,80,${0.8 * (1 - rp)})`; g.lineWidth = 16 * (1 - rp) + 3; g.beginPath(); g.arc(540, 1060, 90 + 330 * rp, 0, 7); g.stroke(); } }
     if (hit > 0) { g.strokeStyle = `rgba(255,255,255,${0.6 * hit})`; g.lineWidth = 8; for (const sd of [-1, 1]) for (let j = 0; j < 3; j++) { g.beginPath(); g.moveTo(540 + sd * (170 + 40 * j), fork[1] + 200 + 50 * j); g.lineTo(540 + sd * (170 + 40 * j), fork[1] + 270 + 50 * j); g.stroke(); } } }   // the lungs, starved
   vig(g, 0.5, 480, 1250); grain(g, u); }
 
@@ -93,7 +94,7 @@ export function scopeBoard(g, u, o = {}) { bg(g, '#3A2E5A', '#0C0A1A'); const gr
   if (pl > 0.85) { const k = ss((pl - 0.85) / 0.15); for (let i = 0; i < 10; i++) { const a = i / 10 * 2 * PI; g.strokeStyle = `rgba(255,230,120,${1 - k})`; g.lineWidth = 9; g.beginPath(); g.moveTo(540 + cos(a) * 130 * k, 320 + sin(a) * 130 * k); g.lineTo(540 + cos(a) * 190 * k, 320 + sin(a) * 190 * k); g.stroke(); } }
   vig(g, 0.5, 480, 1250); grain(g, u); }
 
-export function holeBoard(g, u, o = {}) { let mode = o.mode || 'hole'; if (mode === 'both') { mode = u < (o.split ?? 2) ? 'hole' : 'air'; if (mode === 'air') u -= (o.split ?? 2); }
+export function holeBoard(g, u, o = {}) { const mode = o.mode || 'hole';
   if (mode === 'hole') { bg(g, '#F4E6C8', '#C8A872'); g.fillStyle = '#9A6A3A'; g.fillRect(0, 1380, 1080, 540); g.fillStyle = '#B88450'; g.fillRect(0, 1380, 1080, 36);   // the table
     const rp = fr(u * 0.9), z = 1 + 0.04 * sin(u * 2); g.save(); g.translate(540, 760); g.scale(z, z); penCap(g, 0, 0, 2.15, 0.12, { col: CAPBLUE }); g.restore();
     const hx = 540 + sin(0.12) * 288 * 1.0 * 1, hy = 760 - cos(0.12) * 288 * 1.0; const k = ss((u - (o.at ?? 0.4)) / 0.3);   // the hole = the tip of the tilted cap
@@ -110,3 +111,6 @@ export function holeBoard(g, u, o = {}) { let mode = o.mode || 'hole'; if (mode 
   glow(g, 540, 1190, 150, 'rgba(160,230,255,1)', 0.6 + 0.2 * sin(u * 8));
   for (const sd of [-1, 1]) { const b = 0.5 + 0.5 * sin(u * 3); g.strokeStyle = `rgba(190,255,200,${0.5 + 0.4 * b})`; g.lineWidth = 12; g.beginPath(); g.arc(540 + sd * 330, 1480, 70 + 18 * b, 0, 7); g.stroke(); }   // the lungs keep getting air
   vig(g, 0.5, 480, 1250); grain(g, u); }
+// the air-through-the-hole picture inside a round bubble (plate px): centred (x, y), radius R
+export function airBubble(g, x, y, R, t, k = 1) { if (k <= 0) return; const s = R / 400; g.save(); g.globalAlpha = k; g.beginPath(); g.arc(x, y, R + 0.04 * R, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(x, y, R, 0, 7); g.clip();
+  g.translate(x - 540 * s, y - 1130 * s); g.scale(s, s); holeBoard(g, t, { mode: 'air' }); g.restore(); }
