@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards302.js';
-const ANG = ['bed_teen_b', 'bath_m', 'class_a', 'bed_teen_b_dark', 'bed_teen_a_dark', 'bath_s', 'kitchen_b', 'clinic_c', 'living_a'];
+const ANG = ['bed_teen_b', 'bath_m', 'class_a', 'bed_teen_b_dark', 'bed_teen_a_dark', 'bath_s', 'kitchen_b', 'clinic_c', 'clinic_a', 'bed_teen_a', 'living_a'];
 const X = await S0('s302-slept-in-his-smartwatch', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.96 };   // a TEEN (school, class): no beard, no bald head, no glasses
@@ -31,7 +31,7 @@ export default function spec() {
     const E = [S0[0] + n1[0] * sd * 1.2 * r + a1[0] * 1.05 * r, S0[1] + n1[1] * sd * 1.2 * r + a1[1] * 1.05 * r], W = [E[0] + a1[0] * 0.3 * r - n1[0] * sd * 0.78 * r, E[1] + a1[1] * 0.3 * r - n1[1] * sd * 0.78 * r]; return [W, E]; };
   // ---- word times ----
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = w(4, "doesn't") - 0.05, c6 = L0(5), c7 = w(5, 'on') - 0.05, c8 = w(6, 'blister') - 0.05, c9 = w(6, 'right') - 0.05, c10 = L0(7), c11 = L0(7), c12 = L0(8), c13 = L0(9);
-  const c3a = w(2, 'count') - 0.05, c4m = c3 + 1.3, c12m = w(8, 'recalled') - 0.05;
+  const c3a = w(2, 'so') - 0.05, c3b = c3 + 0.15, c11b = w(7, 'and') - 0.05, c12s = w(8, 'that') - 0.05;
   const tHot = w(3, 'overheat'), tBest = w(9, 'best');
   // ---------- V1 FRAME 0 "This guy slept in his smartwatch" (bed_teen_b): asleep, shoulders + both arms above the blanket, tossing ----------
   const BB = 'bed_teen_b', o1 = PS('lieBed', { ex: 'tired', sw: 0.9 }), p1 = X.place(BB, 'lieHead', 'hero', 'sw302', o1, 0.25, 1), z1 = X.headZ(p1, 420);
@@ -46,11 +46,12 @@ export default function spec() {
   const CA = 'class_a', o3 = PS('point', { seated: 1, furn: false, at: 0.15, ex: 'happy' }), q3 = seated(CA, 'hip', 'hero', 'sw302', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 380);
   X.shot(CA, c2, c3a, { label: '3 he never takes it off (class: at his desk, proudly pointing, the watch on his wrist)', cam: push(c2, c3a, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'sw302', q3.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid'), wristFx(p3, 'sw302', q3.o, c2 - 1, 0, false)] });
-  // ---------- V3b [board] "so it can count his sleep." ----------
-  X.board(B.sleepBoard, c3a, c3, { label: '3b board: the watch face with a moon, a sleep-stage chart draws itself', bg: '#10143A', diagram: false, cam: X.KC(c3a, [[c3a, 540, 960, 1.0], [c3, 540, 975, 1.06]], false) });
+  // ---------- V3b "so it can count his sleep." (bed_teen_a): on the bed edge he checks his sleep stats on his phone ----------
+  const BA = 'bed_teen_a', o3b = PS('phone', { seated: 1, furn: false, at: 0.1, ex: 'happy' }), q3b = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw302', o3b, 1), p3b = q3b.p, z3b = X.headZ(p3b, 400);
+  X.shot(BA, c3a, c3b, { label: '3b so it can count his sleep (bed edge: he checks his sleep stats on his phone)', cam: push(c3a, c3b, p3b.hx + 0.2 * p3b.r, p3b.hy + 1.5 * p3b.r, z3b * 0.97, 1.05),
+    people: [X.who('me', p3b, [[c3a - 1, 'sw302', q3b.o]])], fore: [layer(BA, 'mid')] });
   // ---------- V4 [board] "That night, the battery inside starts to overheat." ----------
-  X.board(B.batteryBoard, c3, c4m, { label: '4 board: the watch cutaway, the battery goes green -> yellow -> red, heat waves, a thermometer climbs', bg: '#7A1A22', diagram: false, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4m, 540, 975, 1.04]], false) });
-  X.board(B.batteryBoard, c4m, c4, { label: '4b board: closer on the battery, red, the thermometer tops out', bg: '#7A1A22', diagram: false, tl0: c3, cam: X.KC(c4m, [[c4m, 440, 900, 1.3], [c4, 440, 920, 1.4]], false) });
+  X.board(B.batteryBoard, c3b, c4, { label: '4 board: the watch cutaway, the battery goes green -> yellow -> red, heat waves, a thermometer climbs', bg: '#7A1A22', diagram: false, tl0: c3, cam: X.KC(c3b, [[c3b, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- V5 "He's in such a deep sleep," (bed_teen_b_dark): wide, asleep, a faint glow at his wrist ----------
   const BD = 'bed_teen_b_dark', o5 = PS('lieBed', { ex: 'tired', sw: 0.05 }), p5 = X.place(BD, 'lieHead', 'hero', 'sw302', o5, 0.25, 1), z5 = X.headZ(p5, 270);
   X.shot(BD, c4, c5, { label: '5 deep sleep (night, wide: asleep under the blanket, a faint glow at his wrist)', cam: push(c4, c5, p5.hx + 2.6 * p5.r, p5.hy + 1.4 * p5.r, z5 * 0.97, 1.05),
@@ -75,11 +76,14 @@ export default function spec() {
   // ---------- V11 "The doctor says it's a burn, and the watch has to go back." (clinic_c): he sits, the bandaged wrist; the doctor talks ----------
   const KL = 'clinic_c', o11 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), o11d = PS('talk', { seated: 1, furn: false, beats: [0.3, 1.2, 2.2], ex: 'neutral' }), q11 = seated(KL, 'patHip', 'hero', 'sw302', o11, 1), q11d = seated(KL, 'docHip', 'doc', 'sw302', o11d, -1), pP = q11.p, pDc = q11d.p;
   const z11 = min(X.headZ(pP, 320), 1080 / (abs(pDc.hx - pP.hx) + 4.6 * pP.r)), cx11 = (pP.hx - pP.r + pDc.hx + pDc.r) / 2, cy11 = (pP.hy + pDc.hy) / 2 + 1.0 * pP.r;
-  X.shot(KL, c11, c12, { label: "11 the doctor says it's a burn, the watch has to go back (clinic: he sits, a bandaged wrist; the doctor talks)", cam: X.KC(c11, [[c11, cx11, cy11, z11 * 0.88], [c11 + 1.5, cx11, cy11, z11 * 0.9], [c11 + 1.7, cx11, cy11, z11 * 1.0], [c12, cx11, cy11, z11 * 1.02]]),
+  X.shot(KL, c11, c11b, { label: "11 the doctor says it's a burn, the watch has to go back (clinic: he sits, a bandaged wrist; the doctor talks)", cam: push(c11, c11b, cx11, cy11, z11 * 0.96, 1.04),
     people: [{ ...X.who('me', pP, [[c11 - 1, 'sw302', q11.o]]), yaw: 0.5 }, { ...X.who('doc', pDc, [[c11 - 1, 'sw302', q11d.o]]), yaw: 0.5 }], fore: [wristFx(pP, 'sw302', q11.o, c11 - 1, 0, false, true)] });
+  // ---------- V11b "and the watch has to go back." (clinic_a): he sits on the exam table and holds out the watch ----------
+  const KA = 'clinic_a', o11b = PS('holdUp', { prop: 'watch302', seated: 1, furn: false, at: 0.1, ex: 'neutral' }), q11b = seated(KA, 'patHip', 'hero', 'sw302', o11b, 1), p11b = q11b.p, z11b = X.headZ(p11b, 400);
+  X.shot(KA, c11b, c12s, { label: '11b and the watch has to go back (clinic: he holds out the watch)', cam: push(c11b, c12s, p11b.hx + 0.3 * p11b.r, p11b.hy + 1.4 * p11b.r, z11b * 0.97, 1.05),
+    people: [X.who('me', p11b, [[c11b - 1, 'sw302', q11b.o]])] });
   // ---------- V12 [board] "Later, that watch gets recalled for burning people." ----------
-  X.board(B.recallBoard, c12, c12m, { label: '12 board: a news-style RECALLED card, a warning triangle, a generic watch, BURN HAZARD', bg: '#B5121B', diagram: false, cam: X.KC(c12, [[c12, 540, 960, 1.0], [c12m, 540, 975, 1.04]], false) });
-  X.board(B.recallBoard, c12m, c13, { label: '12b board: closer on the warning triangle and the watch', bg: '#B5121B', diagram: false, tl0: c12, cam: X.KC(c12m, [[c12m, 540, 860, 1.35], [c13, 540, 850, 1.42]], false) });
+  X.board(B.recallBoard, c12s, c13, { label: '12 board: a news-style RECALLED card, a warning triangle, a generic watch, BURN HAZARD', bg: '#B5121B', diagram: false, tl0: c12, cam: X.KC(c12s, [[c12s, 540, 960, 1.0], [c13, 540, 975, 1.05]], false) });
   // ---------- V13b THE PUNCHLINE "had the best sleep of his life." (living_a): on the couch, BIG, a bandaged wrist, a shrug; a ring: SLEEP SCORE 100 BEST EVER ----------
   const LA = 'living_a', o13 = PS('shrug', { seated: 1, furn: false, at: 0.2, hold: 1.4, ex: 'happy' }), q13 = seated(LA, 'couchHip', 'hero', 'sw302', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 300), r13 = p13.r;
   const cx13 = p13.hx - 1.2 * r13, cy13 = p13.hy + 0.9 * r13;
