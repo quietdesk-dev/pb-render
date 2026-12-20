@@ -32,7 +32,7 @@ export default function spec() {
   X.shot(SW, 0, c1, { label: '1 he sprints across the street (frame 0)', cam: X.KC(0, [[0, hx1(0) + 0.3 * p1.r, p1.hy + 1.9 * p1.r, z1 * 0.97], [c1, hx1(c1) + 0.3 * p1.r, p1.hy + 1.8 * p1.r, z1 * 1.04, (u) => u]]),
     people: [{ ...X.who('me', p1, [[T1, 'sw278', R1]]), yaw: 0.4 }] });
   // ---------- V2 "and needed surgery." (er2_c flash-forward): propped up in the ER bed, pointing at his leg in pain ----------
-  const E2 = 'er2_c', o2 = PS('point', { seated: 1, furn: false, bed: 1, ex: 'pain' }), q0 = X.place(E2, 'head', 'hero', 'pose', o2, 0.25, 1), hd2 = pt(E2, 'head'), p2 = X.place(E2, [hd2[0] - 0.4 * q0.r, hd2[1] - 1.7 * q0.r, ppm(E2, 'head')], 'hero', 'pose', o2, 0.25, 1), z2 = X.headZ(p2, 420); sit(E2, { p: p2, act: 'pose', o: o2 });
+  const E2 = 'er2_c', o2 = PS('point', { seated: 1, furn: false, bed: 1, ex: 'pain' }), q0 = X.place(E2, 'head', 'hero', 'pose', o2, 0.25, 1), hd2 = pt(E2, 'head'), p2 = X.place(E2, [hd2[0] - 0.4 * q0.r, hd2[1] - 1.7 * q0.r, ppm(E2, 'head')], 'hero', 'pose', o2, 0.25, 1), z2 = X.headZ(p2, 380); sit(E2, { p: p2, act: 'pose', o: o2 });
   X.shot(E2, c1, c2, { label: '2 needed surgery (flash-forward: in the ER, pointing at his leg)', cam: push(c1, c2, p2.hx - 0.2 * p2.r, p2.hy + 1.2 * p2.r, z2 * 0.97, 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw278', o2]]), yaw: 0.4 }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- V3a "He wakes up late" (bed_teen_b): asleep, then eyes open (shocked) on 'wakes' ----------
@@ -40,8 +40,8 @@ export default function spec() {
   X.shot(BB, c2, c3, { label: '3a he wakes up (in bed)', cam: push(c2, c3, p3.hx + 0.8 * p3.r, p3.hy + 0.5 * p3.r, z3 * 0.97, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'sw278', o3], [w(2, 'wakes') - 0.05, 'sw278', PS('lieBed', { ex: 'shocked' })]], { clipBelow: p3.hy + 0.95 * p3.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- V3b "late for school" (bed_teen_b insert): the alarm clock ----------
-  const ck = pt(BB, 'clock'), zc = 1.9;
-  X.shot(BB, c3, c4, { label: '3b insert: the alarm clock (late)', cam: push(c3, c4, ck[0], ck[1] + 120, zc, 1.04), fore: [layer(BB, 'blanket')] });
+  const zc = 1.25, tC = c3;
+  X.shot(BB, c3, c4, { label: '3b insert: the alarm clock (late)', cam: push(c3, c4, 900, 1300, zc, 1.04), fore: [(g, a, b, t) => B.alarmClock(g, 900, 1300, 1.0, t - tC)] });
   // ---------- V3c "and jumps out of bed." (bed_door): he leaps up beside the bed (shocked) ----------
   const BD = 'bed_door', o4 = PS('shocked', { ex: 'shocked', at: 0.05 }), p4 = X.place(BD, 'momHead', 'hero', 'pose', o4, 0.25, -1), z4 = X.headZ(p4, 400);
   X.shot(BD, c4, c5, { label: '3c he jumps out of bed', cam: push(c4, c5, p4.hx, p4.hy + 1.5 * p4.r, z4 * 0.97, 1.05),
@@ -74,14 +74,14 @@ export default function spec() {
   X.shot(CS, c12, c13, { label: '10 his mom drives him to the clinic', cam: push(c12, c13, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97, 1.04),
     people: [X.who('mom', pD, [[c12 - 1, qD.act, qD.o]])], fore: [layer(CS, 'console')] });
   // ---------- V11 "The doctor" (clinic_d): he sits on the table pointing at his calf, the doctor leans in ----------
-  const CD = 'clinic_d', o11 = PS('point', { seated: 1, furn: false, ex: 'pain' }), q11 = seated(CD, 'patHip', 'hero', 'pose', o11, 1), p11 = q11.p, oD = PS('docTool', { prop: 'penlight' }), pDo = X.place(CD, 'docHead', 'doc', 'pose', oD, 0.25, -1), z11 = X.headZ(p11, 290);
-  X.shot(CD, c13, c14, { label: '11 the doctor looks at his leg (clinic)', cam: push(c13, c14, (p11.hx + pDo.hx) / 2, p11.hy + 1.6 * p11.r, z11 * 0.92, 1.03),
+  const CD = 'clinic_d', o11 = PS('point', { seated: 1, furn: false, ex: 'pain' }), q11 = seated(CD, 'patHip', 'hero', 'pose', o11, 1), p11 = q11.p, oD = PS('docTool', { prop: 'penlight' }), pDo = X.place(CD, 'docHead', 'doc', 'pose', oD, 0.25, -1), z11 = 1.25;
+  X.shot(CD, c13, c14, { label: '11 the doctor looks at his leg (clinic)', cam: push(c13, c14, (p11.hx + pDo.hx) / 2, p11.hy + 1.9 * p11.r, z11, 1.03),
     people: [X.who('me', p11, [[c13 - 1, 'sw278', o11]]), X.who('doc', pDo, [[c13 - 1, 'sw278', oD]])], fore: [layer(CD, 'mid')] });
   // ---------- V12 [board] "squeezes his calf, and his foot doesn't move." (the blue-gloved hand; the ghost foot flexes, his stays limp) ----------
   X.board(B.squeezeBoard, c14, c15, { label: "12 board: the doctor squeezes his calf, the foot doesn't move", bg: '#4AA6C8', o: { sq: w(7, 'squeezes') - c14 + 0.05, skin: SK }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 975, 1.05]], false) });
   // ---------- V13 "He needs surgery, then a" (living_a): on the couch, the boot on the table, the crutches beside ----------
-  const LA = 'living_a', o13 = PS('sitCouch', { seated: 1, furn: false, ex: 'worried' }), q13 = seated(LA, 'couchHip', 'hero', 'pose', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 380), tb = pt(LA, 'tableTop'), bs = p13.r / 55, fl13 = pt(LA, 'standFeet')[1];
-  const bootT = (g, a, b, t) => B.boot(g, tb[0] + 0.2 * p13.r, tb[1] + 6, bs), crut = (g, a, b, t) => B.crutches(g, p13.hx + 3.0 * p13.r, fl13 - 560 * p13.r / 47, p13.r / 47);
+  const LA = 'living_a', o13 = PS('sitCouch', { seated: 1, furn: false, ex: 'worried' }), q13 = seated(LA, 'couchHip', 'hero', 'pose', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 380), tb = pt(LA, 'tableTop'), bs = p13.r / 110, fl13 = pt(LA, 'standFeet')[1];
+  const bootT = (g, a, b, t) => B.boot(g, tb[0] + 0.2 * p13.r, tb[1] + 6, bs), crut = (g, a, b, t) => B.crutches(g, p13.hx + 3.0 * p13.r, fl13 - 560 * p13.r / 72, p13.r / 72);
   X.shot(LA, c15, c16, { label: '13 on the couch: surgery, then a boot', cam: push(c15, c16, p13.hx + 0.6 * p13.r, p13.hy + 1.6 * p13.r, z13 * 0.95, 1.05),
     people: [X.who('me', p13, [[c15 - 1, 'sw278', o13]])], fore: [bootT, crut] });
   // ---------- V14 "boot and crutches for months." (living_a insert): the boot on the coffee table, the crutches leaning ----------
@@ -89,9 +89,9 @@ export default function spec() {
   // ---------- V15 [board] "And the class he was rushing to" (the locker + the timetable, first period "?") ----------
   X.board(B.scheduleBoard, c17, c18, { label: '15 board: the class he was rushing to (?)', bg: '#F2A02A', diagram: false, cam: X.KC(c17, [[c17, 540, 960, 1.0], [c18, 540, 970, 1.04]], false) });
   // ---------- V16 "Gym." (field_a): THE PUNCHLINE, hero big on the sideline with the boot + crutches, a ball on the grass ----------
-  const FD = 'field_a', o16 = PS('shrug', { ex: 'worried' }), p16 = X.place(FD, 'fieldHead', 'hero', 'pose', o16, 0.25, 1), z16 = X.headZ(p16, 430), ft = pt(FD, 'fieldFeet'), bs16 = p16.r / 55;
-  X.shot(FD, c18, END, { label: '16 Gym. (hero big, boot + crutches)', cam: push(c18, END, p16.hx + 0.5 * p16.r, p16.hy + 1.9 * p16.r, z16 * 0.95, 1.05),
-    people: [X.who('me', p16, [[c18 - 1, 'sw278', o16]])], fore: [(g) => B.boot(g, ft[0] + 0.7 * p16.r, ft[1], bs16), (g) => B.crutches(g, ft[0] + 2.6 * p16.r, ft[1] - 560 * p16.r / 47, p16.r / 47)] });
+  const FD = 'field_a', o16 = PS('shrug', { ex: 'worried' }), p16 = X.place(FD, 'fieldHead', 'hero', 'pose', o16, 0.25, 1), z16 = X.headZ(p16, 265), ft = pt(FD, 'fieldFeet'), bs16 = p16.r / 110;
+  X.shot(FD, c18, END, { label: '16 Gym. (hero big, boot + crutches)', cam: push(c18, END, p16.hx + 0.9 * p16.r, (p16.hy + ft[1]) / 2, z16 * 0.97, 1.03),
+    people: [X.who('me', p16, [[c18 - 1, 'sw278', o16]])], fore: [(g) => B.boot(g, ft[0] + 0.5 * p16.r, ft[1], bs16), (g) => B.crutches(g, ft[0] + 2.4 * p16.r, ft[1] - 560 * p16.r / 72, p16.r / 72)] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['street', 'surgery', 'late', 'jumps', 'walk', 'sprints', 'kicked', 'nobody', 'tendon', 'snapped', 'toes', 'mom', 'clinic', 'squeezes', "doesn't", 'move', 'boot', 'crutches', 'gym'], yAt: () => 1480 });
   X.sf(w(3, 'blinking'), 'ding', -14); X.sf(w(4, 'kicked') + 0.02, 'pop', -10); X.sf(w(5, 'snapped') + 0.01, 'thump', -9); X.sf(w(7, 'squeezes') + 0.1, 'pop', -14); X.sf(w(9, 'gym') - 0.02, 'boing', -12);

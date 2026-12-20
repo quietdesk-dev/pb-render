@@ -117,3 +117,14 @@ export function crutches(g, x, y, s) { g.save(); g.translate(x, y); g.scale(s, s
   g.restore(); }
 // the plate's own signal blinks: a pulsing orange glow at (x, y) on a 0.4 s on/off (u = s since the insert started)
 export function blinkGlow(g, x, y, u) { const on = Math.floor(u * 2.5) % 2 === 0; glow(g, x, y, 190, 'rgba(255,150,30,1)', on ? 0.85 : 0.12); }
+// a big ringing alarm clock (red, two bells, the hands at 8:00 = late) centred at (x, y), s = 1 -> ~460 px wide; u = s since the shot started (it shakes)
+export function alarmClock(g, x, y, s, u) { const sh = 9 * sin(u * 60) * min(1, u * 4 + 0.3); g.save(); g.translate(x + sh, y); g.scale(s, s); g.lineJoin = 'round'; g.lineCap = 'round';
+  g.fillStyle = 'rgba(0,0,0,0.25)'; ell(g, 6, 250, 200, 34); g.fill();
+  for (const sx of [-1, 1]) { g.save(); g.translate(sx * 150, -190); g.rotate(sx * 0.6); g.fillStyle = INK; ell(g, 0, 0, 92, 64); g.fill(); g.fillStyle = '#FFD84A'; ell(g, 0, 0, 82, 54); g.fill(); g.fillStyle = 'rgba(255,255,255,0.5)'; ell(g, -20, -18, 34, 14); g.fill(); g.restore(); }
+  g.strokeStyle = INK; g.lineWidth = 34; g.beginPath(); g.moveTo(-120, 230); g.lineTo(-170, 290); g.moveTo(120, 230); g.lineTo(170, 290); g.stroke();
+  ell(g, 0, 0, 236, 236); g.fillStyle = INK; g.fill(); ell(g, 0, 0, 222, 222); g.fillStyle = '#E8283A'; g.fill(); ell(g, 0, 0, 176, 176); g.fillStyle = INK; g.fill(); ell(g, 0, 0, 168, 168); g.fillStyle = '#FFFDF2'; g.fill();
+  g.fillStyle = INK; for (let i = 0; i < 12; i++) { const a = i * PI / 6; ell(g, 138 * sin(a), -138 * cos(a), 7, 7); g.fill(); }
+  g.strokeStyle = INK; g.lineWidth = 16; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -120); g.stroke(); g.lineWidth = 22; g.beginPath(); g.moveTo(0, 0); g.lineTo(-96, 28 - 28); g.stroke();   // minute at 12, hour at 8-ish
+  g.fillStyle = INK; ell(g, 0, 0, 16, 16); g.fill();
+  g.strokeStyle = '#FF3A2A'; g.lineWidth = 12; for (const sx of [-1, 1]) for (let i = 0; i < 3; i++) { const a = -0.9 + i * 0.5; g.beginPath(); g.moveTo(sx * (260 + 20 * i) , -60 - 70 * i + 120); g.lineTo(sx * (320 + 20 * i), -100 - 80 * i + 120); g.stroke(); }
+  g.restore(); }
