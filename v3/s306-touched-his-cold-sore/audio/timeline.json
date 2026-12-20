@@ -1,0 +1,637 @@
+{
+ "s306_001": {
+  "start": 0.0,
+  "end": 3.975,
+  "onsets": [],
+  "text": "This guy touched his cold sore and almost went blind. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "touched",
+    0.576,
+    0.851
+   ],
+   [
+    "his",
+    0.876,
+    1.0
+   ],
+   [
+    "cold",
+    1.051,
+    1.376
+   ],
+   [
+    "sore",
+    1.451,
+    1.726
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "almost",
+    1.876,
+    2.25
+   ],
+   [
+    "went",
+    2.301,
+    2.451
+   ],
+   [
+    "blind.",
+    2.501,
+    2.98
+   ],
+   [
+    "Here's",
+    3.276,
+    3.526
+   ],
+   [
+    "why.",
+    3.601,
+    3.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s306_002": {
+  "start": 3.975,
+  "end": 7.215,
+  "onsets": [],
+  "text": "He wakes up with a cold sore on his lip and keeps poking it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.326,
+    4.401
+   ],
+   [
+    "wakes",
+    4.451,
+    4.651
+   ],
+   [
+    "up",
+    4.676,
+    4.826
+   ],
+   [
+    "with",
+    4.851,
+    4.951
+   ],
+   [
+    "a",
+    4.976,
+    5.026
+   ],
+   [
+    "cold",
+    5.101,
+    5.426
+   ],
+   [
+    "sore",
+    5.501,
+    5.751
+   ],
+   [
+    "on",
+    5.776,
+    5.851
+   ],
+   [
+    "his",
+    5.876,
+    6.001
+   ],
+   [
+    "lip",
+    6.051,
+    6.251
+   ],
+   [
+    "and",
+    6.276,
+    6.351
+   ],
+   [
+    "keeps",
+    6.401,
+    6.66
+   ],
+   [
+    "poking",
+    6.726,
+    7.101
+   ],
+   [
+    "it.",
+    7.151,
+    7.201
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s306_003": {
+  "start": 7.215,
+  "end": 9.715,
+  "onsets": [],
+  "text": "Then he rubs his eye with the same finger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.651,
+    7.751
+   ],
+   [
+    "he",
+    7.801,
+    7.876
+   ],
+   [
+    "rubs",
+    7.926,
+    8.151
+   ],
+   [
+    "his",
+    8.176,
+    8.301
+   ],
+   [
+    "eye",
+    8.376,
+    8.626
+   ],
+   [
+    "with",
+    8.676,
+    8.801
+   ],
+   [
+    "the",
+    8.801,
+    8.851
+   ],
+   [
+    "same",
+    8.926,
+    9.176
+   ],
+   [
+    "finger.",
+    9.251,
+    9.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s306_004": {
+  "start": 9.715,
+  "end": 13.725,
+  "onsets": [],
+  "text": "The virus gets in, and his eye turns red and starts to burn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.976,
+    10.026
+   ],
+   [
+    "virus",
+    10.076,
+    10.476
+   ],
+   [
+    "gets",
+    10.526,
+    10.751
+   ],
+   [
+    "in,",
+    10.801,
+    11.026
+   ],
+   [
+    "and",
+    11.101,
+    11.176
+   ],
+   [
+    "his",
+    11.201,
+    11.326
+   ],
+   [
+    "eye",
+    11.401,
+    11.65
+   ],
+   [
+    "turns",
+    11.701,
+    12.001
+   ],
+   [
+    "red",
+    12.076,
+    12.326
+   ],
+   [
+    "and",
+    12.351,
+    12.426
+   ],
+   [
+    "starts",
+    12.476,
+    12.77
+   ],
+   [
+    "to",
+    12.826,
+    12.901
+   ],
+   [
+    "burn.",
+    12.951,
+    13.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s306_005": {
+  "start": 13.725,
+  "end": 16.755,
+  "onsets": [],
+  "text": "By night, bright light hurts, and everything looks blurry.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    13.989,
+    14.139
+   ],
+   [
+    "night,",
+    14.189,
+    14.414
+   ],
+   [
+    "bright",
+    14.489,
+    14.764
+   ],
+   [
+    "light",
+    14.814,
+    15.039
+   ],
+   [
+    "hurts,",
+    15.089,
+    15.389
+   ],
+   [
+    "and",
+    15.439,
+    15.514
+   ],
+   [
+    "everything",
+    15.564,
+    15.989
+   ],
+   [
+    "looks",
+    16.039,
+    16.22
+   ],
+   [
+    "blurry.",
+    16.314,
+    16.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s306_006": {
+  "start": 16.755,
+  "end": 19.215,
+  "onsets": [],
+  "text": "His mom takes him to the eye doctor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.114,
+    17.239
+   ],
+   [
+    "mom",
+    17.314,
+    17.664
+   ],
+   [
+    "takes",
+    17.714,
+    17.964
+   ],
+   [
+    "him",
+    17.989,
+    18.114
+   ],
+   [
+    "to",
+    18.164,
+    18.214
+   ],
+   [
+    "the",
+    18.239,
+    18.339
+   ],
+   [
+    "eye",
+    18.414,
+    18.614
+   ],
+   [
+    "doctor.",
+    18.664,
+    19.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s306_007": {
+  "start": 19.215,
+  "end": 22.865,
+  "onsets": [],
+  "text": "The doctor says the virus can scar the clear front of his eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.489,
+    19.539
+   ],
+   [
+    "doctor",
+    19.589,
+    19.889
+   ],
+   [
+    "says",
+    19.939,
+    20.139
+   ],
+   [
+    "the",
+    20.189,
+    20.239
+   ],
+   [
+    "virus",
+    20.289,
+    20.689
+   ],
+   [
+    "can",
+    20.739,
+    20.864
+   ],
+   [
+    "scar",
+    20.939,
+    21.289
+   ],
+   [
+    "the",
+    21.314,
+    21.364
+   ],
+   [
+    "clear",
+    21.439,
+    21.689
+   ],
+   [
+    "front",
+    21.764,
+    21.964
+   ],
+   [
+    "of",
+    21.989,
+    22.039
+   ],
+   [
+    "his",
+    22.064,
+    22.189
+   ],
+   [
+    "eye.",
+    22.264,
+    22.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s306_008": {
+  "start": 22.865,
+  "end": 25.275,
+  "onsets": [],
+  "text": "Eye drops and pills stop it before it does.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Eye",
+    22.939,
+    23.114
+   ],
+   [
+    "drops",
+    23.189,
+    23.564
+   ],
+   [
+    "and",
+    23.614,
+    23.689
+   ],
+   [
+    "pills",
+    23.764,
+    24.039
+   ],
+   [
+    "stop",
+    24.089,
+    24.389
+   ],
+   [
+    "it",
+    24.414,
+    24.464
+   ],
+   [
+    "before",
+    24.514,
+    24.764
+   ],
+   [
+    "it",
+    24.789,
+    24.839
+   ],
+   [
+    "does.",
+    24.889,
+    25.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s306_009": {
+  "start": 25.275,
+  "end": 28.95,
+  "onsets": [],
+  "text": "Now he sleeps with oven mitts on, so he can't touch his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.639,
+    25.864
+   ],
+   [
+    "he",
+    25.914,
+    25.989
+   ],
+   [
+    "sleeps",
+    26.064,
+    26.414
+   ],
+   [
+    "with",
+    26.439,
+    26.564
+   ],
+   [
+    "oven",
+    26.614,
+    26.864
+   ],
+   [
+    "mitts",
+    26.914,
+    27.139
+   ],
+   [
+    "on,",
+    27.189,
+    27.414
+   ],
+   [
+    "so",
+    27.489,
+    27.589
+   ],
+   [
+    "he",
+    27.614,
+    27.689
+   ],
+   [
+    "can't",
+    27.739,
+    27.94
+   ],
+   [
+    "touch",
+    28.014,
+    28.239
+   ],
+   [
+    "his",
+    28.264,
+    28.389
+   ],
+   [
+    "face.",
+    28.439,
+    28.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
