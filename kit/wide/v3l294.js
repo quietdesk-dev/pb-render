@@ -49,9 +49,9 @@ export default function spec() {
   X.shot(FD, c4, c5, { label: '5 he jumps, grabs (field, tight: both arms up)', cam: push(c4, c5, p5.hx + 0.2 * p5.r, p5.hy + 1.1 * p5.r, z5 * 0.97, 1.05), people: [X.who('me', p5, [[c4 - 1, 'rock294', o5]])] });
   // ---------- V6 [board] "the top bar, and swings like a monkey." (BACK view, no face) ----------
   X.board(B.hangBoard, c5, c6, { label: '6 board: BACK view, he hangs from the top bar and swings (no face)', bg: '#2B1B5E', diagram: false, o: { skin: SK }, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 975, 1.05]], false) });
-  // ---------- V7 "But nobody tied" (field_a, wide, low, left): two teammates cheer + wave, no hero ----------
-  const o7a = PS('cheer', { at: 0.1, ex: 'happy' }), o7b = PS('wave', { at: 0.2, ex: 'happy' }), p7a = slide(standOn(X, FD, 'field', 't1', 'rock294', o7a, 1), -250), p7b = slide(standOn(X, FD, 'field', 't2', 'sw294', o7b, -1), 260), z7 = X.headZ(p7a, 290);
-  X.shot(FD, c6, c7, { label: '7 but nobody tied (field wide: two teammates cheer + wave)', cam: push(c6, c7, (p7a.hx + p7b.hx) / 2, p7a.hy + 1.6 * p7a.r, min(z7, 1080 / (abs(p7a.hx - p7b.hx) + 4.2 * p7a.r)), 1.04),
+  // ---------- V7 "But nobody tied" (field_a, wide, low, left): two teammates cheer + point, no hero ----------
+  const o7a = PS('cheer', { at: 0.1, ex: 'happy' }), o7b = PS('point', { at: 0.2, ex: 'happy' }), p7a = slide(standOn(X, FD, 'field', 't1', 'rock294', o7a, 1), -250), p7b = slide(standOn(X, FD, 'field', 't2', 'sw294', o7b, -1), 260), z7 = X.headZ(p7a, 290);
+  X.shot(FD, c6, c7, { label: '7 but nobody tied (field wide: two teammates cheer + point)', cam: push(c6, c7, (p7a.hx + p7b.hx) / 2, p7a.hy + 1.6 * p7a.r, min(z7, 1080 / (abs(p7a.hx - p7b.hx) + 4.2 * p7a.r)), 1.04),
     people: [X.who('t1', p7a, [[c6 - 1, 'rock294', o7a]]), X.who('t2', p7b, [[c6 - 1, 'sw294', o7b]])] });
   // ---------- V8 [board] "the goal to the ground." ----------
   X.board(B.stakeBoard, c7, c8, { label: '8 board: the goal foot on the grass, no stake, no sandbag (red X)', bg: '#3A2A6A', diagram: false, o: { skin: SK }, cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
@@ -61,7 +61,7 @@ export default function spec() {
   // ---------- V10 [board] "slams onto his chest." ----------
   X.board(B.tipBoard, c9, c10, { label: '10 board: the unanchored frame tips forward, the bar lands on his chest', bg: '#3A1E5E', diagram: false, o: { skin: SK }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.05]], false) });
   // ---------- V11 "His teammates lift it off him," (street_a): he clutches his chest, a teammate shocked behind ----------
-  const SA = 'street_a', o11 = PS('clutchChest', { ex: 'pain', at: 0.1 }), o11b = PS('shocked', { ex: 'shocked', at: 0.1 }), p11 = standOn(X, SA, 'side', 'hero', 'sw294', o11, 1), p11b = standOn(X, SA, 'side2', 't1', 'sw294', o11b, 1), z11 = X.headZ(p11, 300);
+  const SA = 'street_a', o11 = PS('clutchChest', { ex: 'pain', at: 0.1 }), o11b = PS('shocked', { ex: 'shocked', at: 0.1 }), p11 = standOn(X, SA, 'side', 'hero', 'sw294', o11, 1), p11b = slide(standOn(X, SA, 'side2', 't1', 'sw294', o11b, 1), -150), z11 = X.headZ(p11, 300);
   X.shot(SA, c10, c11, { label: '11 teammates lift it off (street: he clutches his chest, a teammate shocked behind)', cam: push(c10, c11, (p11.hx + p11b.hx) / 2, p11.hy + 1.4 * p11.r, min(z11 * 0.97, 1080 / (abs(p11.hx - p11b.hx) + 5 * p11.r)), 1.05),
     people: [X.who('t1', p11b, [[c10 - 1, 'sw294', o11b]]), X.who('me', p11, [[c10 - 1, 'sw294', o11]])] });
   // ---------- V12 "At the ER, doctors find" (er_adult_b): he lies in bed, the doctor beside him ----------
