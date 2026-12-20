@@ -1,6 +1,6 @@
 // kit/wide/v3l311.js (W7g 12-20, K2/K3): s311 "What If You Fell Asleep in the Sun". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face/dx), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, no two boards in a row. Models: v3l309.js (this builder), v3l283.js (run / walk with a slide).
-// Shots (who: pose): 1a yard_a hero sitChair asleep, headphones (frame 0) | 1b er_adult_a hero lieBed, red face | 2a board sun + UV meter | 2b yard_a CLOSE hero asleep, headphones | 3 yard_b hero handsOnHead wakes |
+// Shots (who: pose): 1a yard_a hero sitChair asleep, headphones (frame 0) | 1b er_adult_a hero lieBed, red face | 2a board sun + UV meter | 2b yard_a CLOSE hero asleep, headphones | 3 yard_b hero shrug wakes |
 //   4 bath_m hero shocked (red) | 5 bed_teen_b hero lieBed shivers | 6a car_d mom drive | 6b car_p hero winceHand (rear seat) | 7a clinic_c hero sitChair + doc talk | 7b board skin blister + water leaves |
 //   8 er_adult_b hero lieBed + nurse docTool syringe + IV stand | 9a street_b hero walk, sun glare | 9b street_c hero run, towel on head (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, carDriver, standOn, ACTIONS, CAST } from '../lib/short.js';
@@ -24,7 +24,8 @@ export default function spec() {
   const V = { run: 2570, walk: 586 };   // measured in the cloud (12-20): px/s per unit of rate
   const midAt = (p, kind, rate, f, T, tm, C) => slide(p, (C - f * V[kind] * rate * (tm - T)) - p.hx);
   // an overlay on the head of the real hero (head units): draw(g, k, u), kf(t) = 0..1
-  const headOn = (p, act, o, t0, kf, draw) => (g, tl, v, t) => { const k = kf(t); if (k <= 0) return; const u = t - t0, P = ACTIONS[act](u, o), H = X.jointAt(p, act, u, o, 'Hd'), hk = (CAST[p.who] || {}).hk || 0.86;
+  const hdAt = (p, act, u, o) => { const H = X.jointAt(p, act, u, o, 'Hd'), P = ACTIONS[act](u, o); return [H[0] + (P.dx || 0) * p.f * p.sc, H[1]]; };
+  const headOn = (p, act, o, t0, kf, draw) => (g, tl, v, t) => { const k = kf(t); if (k <= 0) return; const u = t - t0, P = ACTIONS[act](u, o), H = hdAt(p, act, u, o), hk = (CAST[p.who] || {}).hk || 0.86;
     g.save(); g.translate(H[0], H[1]); g.scale(p.f * p.sc, p.sc); g.translate(-2.5 * sin(P.lean), 2.5 * cos(P.lean)); g.rotate(P.lean + P.head); g.scale(hk, hk); draw(g, k, u); g.restore(); };
   const one = () => 1, ramp = (a, b) => (t) => ss((t - a) / (b - a));
   const burn = (k0) => (g, k) => B.burnFace(g, k * k0), burnPh = (g, k) => { B.burnFace(g, 0.35 * k); B.phones(g); };
@@ -42,12 +43,12 @@ export default function spec() {
   // ---------- 2a [board] "She lies on a towel in the yard" ----------
   X.board(B.sunBoard, c2, c3, { label: '2a board: the sun arcs over the lawn, the girl asleep on a towel turns red, a UV meter climbs', bg: '#4AA8F0', diagram: false, cam: X.KC(c2, [[c2, 540, 960, 1.0], [c3, 540, 975, 1.05]], false) });
   // ---------- 2b "with headphones on." (yard_a, a CLOSE on her face and the headphones) ----------
-  const o3 = PS('sitChair', { furn: false, ex: 'asleep' }), q3 = seated(YA, 'tblHip', 'hero', 'sw311', { ...o3, sw: 0.7, fr: 1.3 }, 1), p3 = q3.p, z3 = X.headZ(p3, 560);
+  const o3 = PS('sitChair', { furn: false, ex: 'asleep' }), q3 = seated(YA, 'tblHip', 'hero', 'sw311', { ...o3, sw: 0.7, fr: 1.3 }, 1), p3 = q3.p, z3 = X.headZ(p3, 470);
   X.shot(YA, c3, c4, { label: '2b with headphones on (yard_a CLOSE on her asleep face and the headphones)', cam: push(c3, c4, p3.hx - 0.15 * p3.r, p3.hy + 0.9 * p3.r, z3 * 0.97, 1.05), people: [{ ...X.who('me', p3, [[c3 - 1, 'sw311', q3.o]]), yaw: 0.3 }], fore: [layer(YA, 'patio')] });
   X.tops(c3, c4, [headOn(p3, 'sw311', q3.o, c3 - 1, one, burnPh)]);
-  // ---------- 3 "She falls asleep and wakes up hours later." (yard_b): by the back door she wakes, hands on her head, shocked, redder ----------
-  const YB = 'yard_b', o4 = PS('handsOnHead', { ex: 'asleep', ex2: 'shocked', exAt: w(3, 'wakes') - c4 + 1.0 }), p4 = standOn(X, YB, 'cook', 'hero', 'sw311', o4, 1), z4 = X.headZ(p4, 400);
-  X.shot(YB, c4, c5, { label: '3 she wakes up hours later (back door, hands on her head, shocked)', cam: push(c4, c5, p4.hx + 0.2 * p4.r, p4.hy + 1.7 * p4.r, z4 * 0.97, 1.05), people: [{ ...X.who('me', p4, [[c4 - 1, 'sw311', o4]]), yaw: 0.4 }], fore: [layer(YB, 'grill')] });
+  // ---------- 3 "She falls asleep and wakes up hours later." (yard_b): by the back door she wakes, a dazed shrug, shocked, redder ----------
+  const YB = 'yard_b', o4 = PS('shrug', { ex: 'asleep', ex2: 'shocked', exAt: w(3, 'wakes') - c4 + 1.0 }), p4 = standOn(X, YB, 'cook', 'hero', 'sw311', o4, 1), z4 = X.headZ(p4, 400);
+  X.shot(YB, c4, c5, { label: '3 she wakes up hours later (back door, a dazed shrug, shocked)', cam: push(c4, c5, p4.hx + 0.2 * p4.r, p4.hy + 1.7 * p4.r, z4 * 0.97, 1.05), people: [{ ...X.who('me', p4, [[c4 - 1, 'sw311', o4]]), yaw: 0.4 }], fore: [layer(YB, 'grill')] });
   X.tops(c4, c5, [headOn(p4, 'sw311', o4, c4 - 1, ramp(w(3, 'asleep'), w(3, 'wakes')), burn(0.8))]);
   // ---------- 4 "Her back is bright red and burning hot." (bath_m): at the mirror, shocked, very red ----------
   const BM = 'bath_m', o5 = PS('shocked', { ex: 'shocked' }), p5 = standOn(X, BM, 'mir', 'hero', 'sw311', o5, 1), z5 = X.headZ(p5, 430);
@@ -84,11 +85,11 @@ export default function spec() {
   // ---------- 9a "Walking out, the sun comes from behind a cloud," (street_b): she walks out, the sun flares ----------
   const SB = 'street_b', R9 = PS('walk', { rate: 0.3, ex: 'worried' }), T9 = c12 - 0.3, p11 = midAt(standOn(X, SB, 'walk', 'hero', 'sw311', PS('stand'), 1), 'walk', 0.3, 1, T9, (c12 + c13) / 2, 660), z11 = X.headZ(p11, 330);
   X.shot(SB, c12, c13, { label: '9a walking out the sun comes from behind a cloud (street_b: she walks, the sun flares)', cam: push(c12, c13, 660, p11.hy + 1.9 * p11.r, z11 * 0.97, 1.04), people: [{ ...X.who('me', p11, [[T9, 'sw311', R9]]), yaw: 0.3 }] });
-  X.tops(c12, c13, [headOn(p11, 'sw311', R9, T9, one, burn(1)), (g, tl, v, t) => { const H = X.jointAt(p11, 'sw311', t - T9, R9, 'Hd'); B.sunGlare(g, H[0] + 3.0 * p11.r, H[1] - 3.4 * p11.r, 6 * p11.r, ss((t - (w(9, 'sun') - 0.05)) / 0.35), t); }]);
+  X.tops(c12, c13, [headOn(p11, 'sw311', R9, T9, one, burn(1)), (g, tl, v, t) => { const H = hdAt(p11, 'sw311', t - T9, R9); B.sunGlare(g, H[0] + 3.0 * p11.r, H[1] - 3.4 * p11.r, 6 * p11.r, ss((t - (w(9, 'sun') - 0.05)) / 0.35), t); }]);
   // ---------- 9b PUNCHLINE "and she runs to the car with a towel over her head." (street_c): she runs, a striped towel over her head, the sun glaring ----------
   const SC = 'street_c', R12 = PS('run', { rate: 0.08, ex: 'worried' }), T12 = c13 - 0.3, p12 = midAt(standOn(X, SC, 'walk', 'hero', 'sw311', PS('stand'), 1), 'run', 0.08, 1, T12, (c13 + END) / 2, 800), z12 = X.headZ(p12, 300);
   X.shot(SC, c13, END, { label: '9b PUNCHLINE: she runs to the car with a towel over her head (street_c: running, a striped towel on her head, sun glare)', cam: push(c13, END, 800, p12.hy + 1.5 * p12.r, z12 * 0.97, 1.03), people: [{ ...X.who('me', p12, [[T12, 'sw311', R12]]), yaw: 0.3 }] });
-  X.tops(c13, END, [headOn(p12, 'sw311', R12, T12, ramp(c13, c13 + 0.3), (g, k) => { B.burnFace(g, k); B.towelHead(g, k); }), (g, tl, v, t) => { const H = X.jointAt(p12, 'sw311', t - T12, R12, 'Hd'); B.sunGlare(g, H[0] + 2.8 * p12.r, H[1] - 3.6 * p12.r, 6 * p12.r, 0.9, t); }]);
+  X.tops(c13, END, [headOn(p12, 'sw311', R12, T12, ramp(c13, c13 + 0.3), (g, k) => { B.burnFace(g, k); B.towelHead(g, k); }), (g, tl, v, t) => { const H = hdAt(p12, 'sw311', t - T12, R12); B.sunGlare(g, H[0] + 2.8 * p12.r, H[1] - 3.6 * p12.r, 6 * p12.r, 0.9, t); }]);
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['napped', 'sun', 'IV', 'towel', 'headphones', 'asleep', 'red', 'burning', 'blisters', 'shivers', 'headache', 'ER', 'second-degree', 'burn', 'water', 'nurse', 'cloud', 'runs'], yAt: () => 1480 });
   X.sf(w(4, 'burning') - 0.05, 'pop', -12); X.sf(w(5, 'shivers') - 0.05, 'tick', -12); X.sf(w(7, 'burn') - 0.05, 'ding', -12); X.sf(w(8, 'hooks') - 0.05, 'tick', -12); X.sf(w(9, 'cloud') + 0.05, 'ding', -10); X.sf(w(9, 'runs') - 0.05, 'boing', -12);
