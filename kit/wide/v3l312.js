@@ -29,12 +29,12 @@ export default function spec() {
   const BB = 'bed_teen_b', o1 = PS('lieBed', { ex: 'calm' }), p1 = X.place(BB, 'lieHead', 'hero', 'sw312', o1, 0.25, 1), z1 = X.headZ(p1, 420);
   X.shot(BB, 0, c1, { label: '1a slept (bed, asleep, calm) (frame 0)', cam: push(0, c1, p1.hx + 0.5 * p1.r, p1.hy + 1.2 * p1.r, z1 * 0.95, 1.13),
     people: [{ ...X.who('me', p1, [[-1, 'sw312', o1]], { clipBelow: p1.hy + 1.5 * p1.r }), front: true }], fore: [layer(BB, 'blanket')] });
-  // ---------- 1b "and almost died. Here's why." (bed_teen_a flash-forward): he sits up on the bed edge, scared, hand on his chest ----------
-  const BD = 'bed_door', BE = 'bed_teen_a', o1b = PS('sitChair', { seated: 1, furn: false, ex: 'worried', sw: 1.0 }), q1b = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw312', o1b, 1), p1b = q1b.p, z1b = X.headZ(p1b, 420);
-  X.shot(BE, c1, c2, { label: '1b and almost died (bed edge: awake, scared)', cam: push(c1, c2, p1b.hx + 0.1 * p1b.r, p1b.hy + 1.2 * p1b.r, z1b * 0.95, 1.13), people: [X.who('me', p1b, [[c1 - 1, 'sw312', q1b.o]])], fore: [layer(BE, 'mid')] });
-  // ---------- 2a "He goes to bed like always," (bath_m): brushing his teeth ----------
-  const BM = 'bath_m', o2 = PS('eat', { prop: 'brush282', at: -0.5, bites: 3, ex: 'tired', sw: 1.5 }), p2 = standOn(X, BM, 'mir', 'hero', 'sw312', o2, 1), z2 = X.headZ(p2, 430);
-  X.shot(BM, c2, c2b, { label: '2a he goes to bed like always (bathroom mirror: brushing his teeth)', cam: push(c2, c2b, p2.hx + 0.1 * p2.r, p2.hy + 1.2 * p2.r, z2 * 0.97, 1.13), people: [X.who('me', p2, [[c2 - 1, 'sw312', o2]])], fore: [layer(BM, 'vanity')] });
+  // ---------- 1b "and almost died. Here's why." (bath_m): at the bedtime mirror, brushing his teeth ----------
+  const BD = 'bed_door', BE = 'bed_teen_a', BM = 'bath_m', o2 = PS('eat', { prop: 'brush282', at: -0.5, bites: 3, ex: 'tired', sw: 1.5 }), p2 = standOn(X, BM, 'mir', 'hero', 'sw312', o2, 1), z2 = X.headZ(p2, 430);
+  X.shot(BM, c1, c2, { label: '1b and almost died (bathroom mirror: a normal bedtime, brushing his teeth)', cam: push(c1, c2, p2.hx + 0.1 * p2.r, p2.hy + 1.2 * p2.r, z2 * 0.97, 1.13), people: [X.who('me', p2, [[c1 - 1, 'sw312', o2]])], fore: [layer(BM, 'vanity')] });
+  // ---------- 2a "He goes to bed like always," (bed_teen_a): he sits on the bed edge, sleepy ----------
+  const o1b = PS('sitChair', { seated: 1, furn: false, ex: 'tired', sw: 1.0 }), q1b = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw312', o1b, 1), p1b = q1b.p, z1b = X.headZ(p1b, 420);
+  X.shot(BE, c2, c2b, { label: '2a he goes to bed like always (bed edge, sleepy)', cam: push(c2, c2b, p1b.hx + 0.1 * p1b.r, p1b.hy + 1.2 * p1b.r, z1b * 0.95, 1.13), people: [X.who('me', p1b, [[c2 - 1, 'sw312', q1b.o]])], fore: [layer(BE, 'mid')] });
   // ---------- 2b "door wide open." (bed_door insert): the bedroom door, wide open, a warm glow ----------
   X.shot(BD, c2b, c3, { label: '2b door wide open (bed_door insert: the bedroom door wide open, glowing)', cam: X.KC(c2b, [[c2b, 817, 1340, 1.2], [c3, 817, 1330, 1.38]]), people: [], fore: [layer(BD, 'foot')] });
   // ---------- 3 "Downstairs, an old lamp cord starts a small fire." (living_a): dad dozes on the couch, the lamp cord on the coffee table sparks, then a flame ----------
