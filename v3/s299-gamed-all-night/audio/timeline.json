@@ -1,0 +1,627 @@
+{
+ "s299_001": {
+  "start": 0.0,
+  "end": 3.275,
+  "onsets": [],
+  "text": "This guy played a video game and had a seizure. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "played",
+    0.526,
+    0.726
+   ],
+   [
+    "a",
+    0.751,
+    0.776
+   ],
+   [
+    "video",
+    0.826,
+    1.126
+   ],
+   [
+    "game",
+    1.176,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "had",
+    1.576,
+    1.701
+   ],
+   [
+    "a",
+    1.726,
+    1.751
+   ],
+   [
+    "seizure.",
+    1.826,
+    2.27
+   ],
+   [
+    "Here's",
+    2.576,
+    2.826
+   ],
+   [
+    "why.",
+    2.901,
+    3.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s299_002": {
+  "start": 3.275,
+  "end": 6.595,
+  "onsets": [],
+  "text": "He skips the boring warning screen and plays a new game all night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.601,
+    3.676
+   ],
+   [
+    "skips",
+    3.726,
+    4.001
+   ],
+   [
+    "the",
+    4.051,
+    4.101
+   ],
+   [
+    "boring",
+    4.176,
+    4.551
+   ],
+   [
+    "warning",
+    4.601,
+    4.901
+   ],
+   [
+    "screen",
+    4.951,
+    5.251
+   ],
+   [
+    "and",
+    5.276,
+    5.351
+   ],
+   [
+    "plays",
+    5.401,
+    5.626
+   ],
+   [
+    "a",
+    5.651,
+    5.676
+   ],
+   [
+    "new",
+    5.726,
+    5.851
+   ],
+   [
+    "game",
+    5.901,
+    6.126
+   ],
+   [
+    "all",
+    6.176,
+    6.351
+   ],
+   [
+    "night.",
+    6.401,
+    6.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s299_003": {
+  "start": 6.595,
+  "end": 10.165,
+  "onsets": [],
+  "text": "By sunrise, he's exhausted, but he's one level from the end.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    7.001,
+    7.151
+   ],
+   [
+    "sunrise,",
+    7.226,
+    7.751
+   ],
+   [
+    "he's",
+    7.801,
+    7.926
+   ],
+   [
+    "exhausted,",
+    7.976,
+    8.526
+   ],
+   [
+    "but",
+    8.576,
+    8.676
+   ],
+   [
+    "he's",
+    8.701,
+    8.851
+   ],
+   [
+    "one",
+    8.926,
+    9.101
+   ],
+   [
+    "level",
+    9.151,
+    9.426
+   ],
+   [
+    "from",
+    9.476,
+    9.626
+   ],
+   [
+    "the",
+    9.626,
+    9.676
+   ],
+   [
+    "end.",
+    9.776,
+    10.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s299_004": {
+  "start": 10.165,
+  "end": 13.645,
+  "onsets": [],
+  "text": "The last level is full of fast, flashing lights.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.526,
+    10.601
+   ],
+   [
+    "last",
+    10.651,
+    10.951
+   ],
+   [
+    "level",
+    11.001,
+    11.276
+   ],
+   [
+    "is",
+    11.326,
+    11.426
+   ],
+   [
+    "full",
+    11.501,
+    11.676
+   ],
+   [
+    "of",
+    11.701,
+    11.776
+   ],
+   [
+    "fast,",
+    11.876,
+    12.301
+   ],
+   [
+    "flashing",
+    12.376,
+    12.801
+   ],
+   [
+    "lights.",
+    12.851,
+    13.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s299_005": {
+  "start": 13.645,
+  "end": 16.685,
+  "onsets": [],
+  "text": "Suddenly his body goes stiff, and he starts to shake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Suddenly",
+    13.95,
+    14.275
+   ],
+   [
+    "his",
+    14.325,
+    14.45
+   ],
+   [
+    "body",
+    14.5,
+    14.8
+   ],
+   [
+    "goes",
+    14.85,
+    15.075
+   ],
+   [
+    "stiff,",
+    15.15,
+    15.45
+   ],
+   [
+    "and",
+    15.5,
+    15.575
+   ],
+   [
+    "he",
+    15.6,
+    15.675
+   ],
+   [
+    "starts",
+    15.725,
+    16.04
+   ],
+   [
+    "to",
+    16.1,
+    16.175
+   ],
+   [
+    "shake.",
+    16.25,
+    16.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s299_006": {
+  "start": 16.685,
+  "end": 19.985,
+  "onsets": [],
+  "text": "His mom hears the thump and rolls him onto his side.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.0,
+    17.15
+   ],
+   [
+    "mom",
+    17.225,
+    17.575
+   ],
+   [
+    "hears",
+    17.625,
+    17.875
+   ],
+   [
+    "the",
+    17.925,
+    18.0
+   ],
+   [
+    "thump",
+    18.1,
+    18.375
+   ],
+   [
+    "and",
+    18.425,
+    18.5
+   ],
+   [
+    "rolls",
+    18.55,
+    18.825
+   ],
+   [
+    "him",
+    18.85,
+    18.95
+   ],
+   [
+    "onto",
+    18.975,
+    19.2
+   ],
+   [
+    "his",
+    19.225,
+    19.325
+   ],
+   [
+    "side.",
+    19.4,
+    19.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s299_007": {
+  "start": 19.985,
+  "end": 24.705,
+  "onsets": [],
+  "text": "At the ER, doctors say his brain is extra sensitive to flashing lights.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.2,
+    20.275
+   ],
+   [
+    "the",
+    20.3,
+    20.4
+   ],
+   [
+    "ER,",
+    20.475,
+    20.95
+   ],
+   [
+    "doctors",
+    21.025,
+    21.35
+   ],
+   [
+    "say",
+    21.425,
+    21.625
+   ],
+   [
+    "his",
+    21.675,
+    21.8
+   ],
+   [
+    "brain",
+    21.875,
+    22.225
+   ],
+   [
+    "is",
+    22.275,
+    22.375
+   ],
+   [
+    "extra",
+    22.45,
+    22.8
+   ],
+   [
+    "sensitive",
+    22.875,
+    23.36
+   ],
+   [
+    "to",
+    23.425,
+    23.5
+   ],
+   [
+    "flashing",
+    23.575,
+    24.0
+   ],
+   [
+    "lights.",
+    24.05,
+    24.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s299_008": {
+  "start": 24.705,
+  "end": 27.445,
+  "onsets": [],
+  "text": "He'd never had a seizure before, so nobody knew.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He'd",
+    24.775,
+    24.875
+   ],
+   [
+    "never",
+    24.925,
+    25.15
+   ],
+   [
+    "had",
+    25.2,
+    25.325
+   ],
+   [
+    "a",
+    25.35,
+    25.375
+   ],
+   [
+    "seizure",
+    25.45,
+    25.775
+   ],
+   [
+    "before,",
+    25.825,
+    26.225
+   ],
+   [
+    "so",
+    26.3,
+    26.425
+   ],
+   [
+    "nobody",
+    26.5,
+    26.875
+   ],
+   [
+    "knew.",
+    26.925,
+    27.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s299_009": {
+  "start": 27.445,
+  "end": 30.5,
+  "onsets": [],
+  "text": "That screen he always skips? It was a seizure warning.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    27.475,
+    27.625
+   ],
+   [
+    "screen",
+    27.675,
+    28.0
+   ],
+   [
+    "he",
+    28.025,
+    28.1
+   ],
+   [
+    "always",
+    28.15,
+    28.5
+   ],
+   [
+    "skips?",
+    28.575,
+    29.02
+   ],
+   [
+    "It",
+    29.275,
+    29.325
+   ],
+   [
+    "was",
+    29.35,
+    29.475
+   ],
+   [
+    "a",
+    29.475,
+    29.625
+   ],
+   [
+    "seizure",
+    29.625,
+    29.95
+   ],
+   [
+    "warning.",
+    30.0,
+    30.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
