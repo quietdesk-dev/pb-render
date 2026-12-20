@@ -405,7 +405,7 @@ export function poseAt(a, t) {
   setPropScale(a);
   const acts = a.act; let i = 0; while (i + 1 < acts.length && t >= acts[i + 1][0]) i++;
   const xs = []; let x = a.x || 0; for (let k = 0; k <= i; k++) { const A = acts[k]; if (A[2] && A[2].x != null) x = A[2].x; xs.push(x); if (k < i) { const P1 = ACTIONS[A[1]](acts[k + 1][0] - A[0], A[2] || {}); x += (P1.dx || 0) * (A[2]?.f ?? a.f ?? 1) * SC(a); } }
-  const cur = acts[i], o0 = cur[2] || {}, o = a.mAt ? { ...o0, _m: a.mAt(t) } : o0, tt = t - cur[0], P = ACTIONS[cur[1]](tt, o); P.act = cur[1] === 'pose' ? o.pose || 'pose' : cur[1];   // K2: a pose-kit pose keeps its own name (sitChair, lieBed, fall ...) for the engine's sit / lie / air checks P.x = a.xAt ? a.xAt(t) : xs[i] + (P.dx || 0) * (o.f ?? a.f ?? 1) * SC(a); P.f = o.f ?? a.f ?? 1;
+  const cur = acts[i], o0 = cur[2] || {}, o = a.mAt ? { ...o0, _m: a.mAt(t) } : o0, tt = t - cur[0], P = ACTIONS[cur[1]](tt, o); P.act = cur[1] === 'pose' ? o.pose || 'pose' : cur[1]; P.x = a.xAt ? a.xAt(t) : xs[i] + (P.dx || 0) * (o.f ?? a.f ?? 1) * SC(a); P.f = o.f ?? a.f ?? 1;   // K2 12-19: a pose-kit pose keeps its own name as P.act (sitChair, lieBed, fall ...) for the engine's sit / lie / air checks
   const bl = o.blend ?? 0.3;
   if (i > 0 && tt < bl) { const pr = acts[i - 1], Q = ACTIONS[pr[1]](cur[0] - pr[0] + tt, a.mAt ? { ...(pr[2] || {}), _m: o._m } : pr[2] || {}), u = sm(tt / bl), fq = pr[2]?.f ?? a.f ?? 1;
     if (fq === P.f && !a.xAt) Q.rx += (xs[i - 1] + (Q.dx || 0) * fq * SC(a) - P.x) / (SC(a) * P.f);
