@@ -1,0 +1,607 @@
+{
+ "s335_001": {
+  "start": 0.0,
+  "end": 3.855,
+  "onsets": [],
+  "text": "This girl breathed helium and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "breathed",
+    0.576,
+    0.876
+   ],
+   [
+    "helium",
+    0.926,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "landed",
+    1.526,
+    1.926
+   ],
+   [
+    "in",
+    1.976,
+    2.076
+   ],
+   [
+    "the",
+    2.076,
+    2.126
+   ],
+   [
+    "ER.",
+    2.476,
+    2.726
+   ],
+   [
+    "Here's",
+    3.051,
+    3.301
+   ],
+   [
+    "why.",
+    3.376,
+    3.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s335_002": {
+  "start": 3.855,
+  "end": 6.395,
+  "onsets": [],
+  "text": "At her friend's party, there are balloons everywhere.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.126,
+    4.176
+   ],
+   [
+    "her",
+    4.201,
+    4.276
+   ],
+   [
+    "friend's",
+    4.351,
+    4.61
+   ],
+   [
+    "party,",
+    4.676,
+    5.051
+   ],
+   [
+    "there",
+    5.126,
+    5.226
+   ],
+   [
+    "are",
+    5.251,
+    5.326
+   ],
+   [
+    "balloons",
+    5.376,
+    5.826
+   ],
+   [
+    "everywhere.",
+    5.876,
+    6.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s335_003": {
+  "start": 6.395,
+  "end": 9.255,
+  "onsets": [],
+  "text": "She breathes in from one to make her voice squeaky.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.776,
+    6.851
+   ],
+   [
+    "breathes",
+    6.901,
+    7.226
+   ],
+   [
+    "in",
+    7.301,
+    7.426
+   ],
+   [
+    "from",
+    7.476,
+    7.601
+   ],
+   [
+    "one",
+    7.651,
+    7.826
+   ],
+   [
+    "to",
+    7.876,
+    7.926
+   ],
+   [
+    "make",
+    7.976,
+    8.126
+   ],
+   [
+    "her",
+    8.151,
+    8.226
+   ],
+   [
+    "voice",
+    8.276,
+    8.501
+   ],
+   [
+    "squeaky.",
+    8.551,
+    8.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s335_004": {
+  "start": 9.255,
+  "end": 11.855,
+  "onsets": [],
+  "text": "Everyone laughs, so she takes a much bigger breath.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everyone",
+    9.301,
+    9.701
+   ],
+   [
+    "laughs,",
+    9.751,
+    10.101
+   ],
+   [
+    "so",
+    10.176,
+    10.276
+   ],
+   [
+    "she",
+    10.326,
+    10.401
+   ],
+   [
+    "takes",
+    10.451,
+    10.676
+   ],
+   [
+    "a",
+    10.701,
+    10.726
+   ],
+   [
+    "much",
+    10.776,
+    10.98
+   ],
+   [
+    "bigger",
+    11.076,
+    11.326
+   ],
+   [
+    "breath.",
+    11.376,
+    11.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s335_005": {
+  "start": 11.855,
+  "end": 15.225,
+  "onsets": [],
+  "text": "Helium leaves no room for oxygen in her lungs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Helium",
+    12.151,
+    12.551
+   ],
+   [
+    "leaves",
+    12.601,
+    12.876
+   ],
+   [
+    "no",
+    12.926,
+    13.101
+   ],
+   [
+    "room",
+    13.176,
+    13.401
+   ],
+   [
+    "for",
+    13.451,
+    13.56
+   ],
+   [
+    "oxygen",
+    13.651,
+    14.101
+   ],
+   [
+    "in",
+    14.151,
+    14.201
+   ],
+   [
+    "her",
+    14.226,
+    14.326
+   ],
+   [
+    "lungs.",
+    14.376,
+    14.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s335_006": {
+  "start": 15.225,
+  "end": 18.235,
+  "onsets": [],
+  "text": "Her eyes roll back, and she faints onto the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.503,
+    15.628
+   ],
+   [
+    "eyes",
+    15.703,
+    16.028
+   ],
+   [
+    "roll",
+    16.078,
+    16.303
+   ],
+   [
+    "back,",
+    16.353,
+    16.603
+   ],
+   [
+    "and",
+    16.653,
+    16.728
+   ],
+   [
+    "she",
+    16.778,
+    16.878
+   ],
+   [
+    "faints",
+    16.953,
+    17.228
+   ],
+   [
+    "onto",
+    17.253,
+    17.453
+   ],
+   [
+    "the",
+    17.478,
+    17.528
+   ],
+   [
+    "floor.",
+    17.603,
+    17.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s335_007": {
+  "start": 18.235,
+  "end": 22.225,
+  "onsets": [],
+  "text": "Her friends call 911, and paramedics rush her to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    18.303,
+    18.378
+   ],
+   [
+    "friends",
+    18.453,
+    18.75
+   ],
+   [
+    "call",
+    18.803,
+    19.028
+   ],
+   [
+    "911,",
+    19.103,
+    20.103
+   ],
+   [
+    "and",
+    20.153,
+    20.228
+   ],
+   [
+    "paramedics",
+    20.278,
+    20.878
+   ],
+   [
+    "rush",
+    20.953,
+    21.178
+   ],
+   [
+    "her",
+    21.203,
+    21.303
+   ],
+   [
+    "to",
+    21.353,
+    21.853
+   ],
+   [
+    "the",
+    21.853,
+    21.853
+   ],
+   [
+    "ER.",
+    21.853,
+    22.078
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s335_008": {
+  "start": 22.225,
+  "end": 26.465,
+  "onsets": [],
+  "text": "The doctor says fainting was the lucky outcome, and this can be much worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.603,
+    22.653
+   ],
+   [
+    "doctor",
+    22.703,
+    23.028
+   ],
+   [
+    "says",
+    23.103,
+    23.303
+   ],
+   [
+    "fainting",
+    23.378,
+    23.828
+   ],
+   [
+    "was",
+    23.878,
+    24.003
+   ],
+   [
+    "the",
+    24.003,
+    24.078
+   ],
+   [
+    "lucky",
+    24.128,
+    24.403
+   ],
+   [
+    "outcome,",
+    24.478,
+    24.928
+   ],
+   [
+    "and",
+    25.003,
+    25.078
+   ],
+   [
+    "this",
+    25.128,
+    25.278
+   ],
+   [
+    "can",
+    25.328,
+    25.403
+   ],
+   [
+    "be",
+    25.428,
+    25.503
+   ],
+   [
+    "much",
+    25.553,
+    25.77
+   ],
+   [
+    "worse.",
+    25.853,
+    26.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s335_009": {
+  "start": 26.465,
+  "end": 30.74,
+  "onsets": [],
+  "text": "At school, everyone begs for the squeaky voice again. She just stares.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.703,
+    26.803
+   ],
+   [
+    "school,",
+    26.853,
+    27.23
+   ],
+   [
+    "everyone",
+    27.353,
+    27.803
+   ],
+   [
+    "begs",
+    27.878,
+    28.203
+   ],
+   [
+    "for",
+    28.253,
+    28.303
+   ],
+   [
+    "the",
+    28.353,
+    28.403
+   ],
+   [
+    "squeaky",
+    28.453,
+    28.803
+   ],
+   [
+    "voice",
+    28.853,
+    29.103
+   ],
+   [
+    "again.",
+    29.153,
+    29.45
+   ],
+   [
+    "She",
+    29.753,
+    29.828
+   ],
+   [
+    "just",
+    29.853,
+    30.028
+   ],
+   [
+    "stares.",
+    30.103,
+    30.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
