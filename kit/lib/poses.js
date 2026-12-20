@@ -123,7 +123,7 @@ export const POSES = {
     armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 19, Hd[1] - 7], PI + 0.5]; }, k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q); return [[Hd[0] - 21, Hd[1] - 7], PI - 0.5]; }, k);
     P.hF = P.hB = 'palm'; if (o.seated) sitify(P, t, o); return fin(P, 'handsOnHead', o); },
   handsFace: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.3); P.ex = o.ex || 'shocked'; P.mouth = 0.85 * k; P.mouthO = 1;
-    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 15, Hd[1] + 22], PI - 0.05]; }, k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q); return [[Hd[0] - 13, Hd[1] + 22], PI + 0.05]; }, k);
+    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 21, Hd[1] + 27], PI - 0.2]; }, k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q); return [[Hd[0] - 13, Hd[1] + 22], PI + 0.05]; }, k);
     P.hF = P.hB = 'palm'; if (o.seated) sitify(P, t, o); return fin(P, 'handsFace', o, { B: k > 0.5 ? 'front' : 'auto', low: 'FB', lowK: k }); },   // K2b: palms on the cheeks, forearms up from below (never across the eyes)
   cheer: (t, o) => { const P = A.cheer(t, o), k = ss((t - 0.05) / 0.25), pump = 4 * sin(t * 2 * PI * 1.6); armTo(P, 'F', restQ('F', t), [30, -64 + pump, PI - 0.5], k); armTo(P, 'B', restQ('B', t, 1.7), [-30, -62 - pump, PI + 0.5], k); P.hF = P.hB = k > 0.5 ? 'fist' : 'open';
     return fin(P, 'cheer', o, { straight: 'FB' }); },   // a V: both fists up and OUT (the far arm shows beside the head, never a stub on top of it)
