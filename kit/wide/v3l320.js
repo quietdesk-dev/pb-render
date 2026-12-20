@@ -46,7 +46,7 @@ export default function spec() {
   X.shot(YB, c5, c6, { label: '5 gasping, cannot catch his breath (yard, hands on his head)', cam: push(c5, c6, p6.hx + 0.3 * p6.r, p6.hy + 1.5 * p6.r, z6 * 0.97, 1.05), people: [X.who('me', p6, [[c5 - 1, 'sw320', o6]])] });
   // ---------- 6 "His coach calls an ambulance." (street_b): the coach has the phone at his ear, a teammate shocked ----------
   const SB = 'street_b', o7 = PS('phoneCall', { at: 0.1, ex: 'worried' }), o7t = PS('shocked', { at: 0.2, ex: 'shocked' }), p7 = standOn(X, SB, 'curb', 'coach', 'sw320', o7, 1), p7t = slide(standOn(X, SB, 'curb', 'tm', 'sw320', o7t, -1), 2.4 * p7.r), z7 = min(X.headZ(p7, 330), 1080 / (abs(p7.hx - p7t.hx) + 8.0 * p7.r));
-  X.shot(SB, c6, c7, { label: '6 his coach calls an ambulance (street: phone at his ear, a teammate shocked)', cam: push(c6, c7, (p7.hx + p7t.hx) / 2, p7.hy + 1.4 * p7.r, z7 * 0.98, 1.04),
+  X.shot(SB, c6, c7, { label: '6 his coach calls an ambulance (street: phone at his ear, a teammate shocked)', cam: push(c6, c7, (p7.hx + p7t.hx) / 2 + 0.9 * p7.r, p7.hy + 0.9 * p7.r, z7 * 0.92, 1.04),
     people: [X.who('tm', p7t, [[c6 - 1, 'sw320', o7t]]), X.who('coach', p7, [[c6 - 1, 'sw320', o7]])] });
   // ---------- 7 [board] "At the ER, the x-ray shows one of his lungs has collapsed." ----------
   X.board(B.lungBoard, c7, c8, { label: '7 board: x-ray, one lung sags small', bg: '#0C2A55', diagram: false, cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
