@@ -51,12 +51,13 @@ export default function spec() {
   X.shot(SB, c5, c6, { label: "5 he gets confused and can't find his street (street, wide: lost at the curb, palms up, lost)", cam: push(c5, c6, p6.hx - 0.2 * p6.r, p6.hy + 2.6 * p6.r, z6 * 0.97, 1.05),
     people: [X.who('me', p6, [[c5 - 1, 'sw283', o6]])] });
   // ---------- V6 "He stumbles into a stranger's backyard, and his legs give out." (yard_c): bent over, he shuffles across the lawn by the garden bed ----------
-  const YC = 'yard_c', o8 = PS('stuckBent', { at: 0.1, ex: 'tired' }), p7 = standOn(X, YC, 'bed', 'hero', 'sw283', o8, 1), z7 = X.headZ(p7, 330);
-  X.shot(YC, c6, c7, { label: "6 he stumbles into a stranger's backyard and his legs give out (bent over by the garden bed, shaking)", cam: push(c6, c7, p7.hx + 1.5 * p7.r, p7.hy + 1.9 * p7.r, z7 * 0.78, 1.04),
+  const YC = 'yard_c', o8 = PS('stuckBent', { at: 0.1, ex: 'tired' }), p7 = standOn(X, YC, 'bed', 'hero', 'sw283', o8, 1), gC = pt(YC, 'bedFeet')[1];
+  const z7 = min(1080 / (1.08 * 6.6 * p7.r), 1920 / (1.08 * (gC - p7.hy + 2.4 * p7.r))), cy7 = min((p7.hy - 1.2 * p7.r + gC + 0.5 * p7.r) / 2, 2860 - 960 / (1.08 * z7));
+  X.shot(YC, c6, c7, { label: "6 he stumbles into a stranger's backyard and his legs give out (bent over by the garden bed, shaking)", cam: push(c6, c7, p7.hx + 1.7 * p7.r, cy7, z7, 1.03),
     people: [X.who('me', p7, [[c6 - 1, 'sw283', o8]])] });
   // ---------- V7 "A neighbor at the grill dumps ice water all over him." (yard_b): the neighbor tips a bucket of ice water over him, he jolts ----------
-  const YB = 'yard_b', tD = w(7, 'dumps') - 0.1, o9n = PS('holdUp', { prop: 'bucket283', at: 0.1, ex: 'determined' }), p9n = standOn(X, YB, 'cook', 'nbr', 'sw283', o9n, 1), o9 = PS('shocked', { at: tD + 0.15 - (c7 - 1), ex: 'shocked' }), p9 = slide(standOn(X, YB, 'cook', 'hero', 'sw283', o9, -1), 3.1 * p9n.r);
-  const cx9 = 810, cy9 = 1560, z9 = 0.9;
+  const YB = 'yard_b', tD = w(7, 'dumps') - 0.1, o9n = PS('holdUp', { prop: 'bucket283', at: 0.1, ex: 'determined' }), p9n = standOn(X, YB, 'cook', 'nbr', 'sw283', o9n, 1), o9 = PS('shocked', { at: tD + 0.15 - (c7 - 1), ex: 'shocked' }), p9 = slide(standOn(X, YB, 'cook', 'hero', 'sw283', o9, -1), 2.6 * p9n.r);
+  const gB = pt(YB, 'cookFeet')[1], cx9 = (p9n.hx + p9.hx) / 2, z9 = min(1080 / (1.08 * (abs(p9n.hx - p9.hx) + 5 * p9n.r)), 1920 / (1.08 * (gB - p9n.hy + 2.8 * p9n.r))), cy9 = min((p9n.hy - 1.4 * p9n.r + gB + 0.6 * p9n.r) / 2, 2860 - 960 / (1.08 * z9));
   const splash = (g, a, b, t) => B.iceSplash(g, p9.hx + 0.1 * p9.r, p9.hy + 0.9 * p9.r, 1.9 * p9.r, (t - tD) / 0.9);
   X.shot(YB, c7, c8, { label: '7 a neighbor at the grill dumps ice water all over him (yard: the neighbor tips the bucket, he jolts)', cam: push(c7, c8, cx9, cy9, z9, 1.03),
     people: [X.who('nbr', p9n, [[c7 - 1, 'sw283', o9n]]), X.who('me', p9, [[c7 - 1, 'sw283', o9]])], fore: [splash] });
@@ -72,7 +73,7 @@ export default function spec() {
   X.shot(FD, c9, END, { label: '9 PUNCHLINE: the coach has an ice tub with his name on it (field, the other side: he stands big and deadpan with a water jug beside the tub)', cam: X.KC(c9, [[c9, cx11, cy11, z11 * 0.97], [END, cx11, cy11, z11 * 1.0]]),
     people: [X.who('me', p11, [[c9 - 1, 'sw283', o11]])], fore: [tub] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['heat', 'died', 'tryouts', 'water', 'heats', 'confused', 'backyard', 'ice', 'ER', 'cooling', 'tub'], yAt: () => 1480 });
+  X.caps({ em: ['heat', 'died', 'tryouts', 'water', 'heats', 'confused', 'backyard', 'ice', 'ER', 'cooling', 'tub'], yAt: (t) => (t >= c9 ? 1250 : 1480) });
   X.sf(w(3, 'without') - 0.02, 'thump', -12); X.sf(w(6, 'give') + 0.05, 'thump', -9); X.sf(tD + 0.1, 'pop', -10); X.sf(w(8, 'saved'), 'ding', -12); X.sf(tT, 'boing', -12);
   return X.done({ music: { t0: 0, t1: c9 }, beds: [[c8, c9, 'room']] });
 }
