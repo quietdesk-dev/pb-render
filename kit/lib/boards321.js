@@ -38,10 +38,14 @@ export function bucketFx(g, x, y, s, k = 1) {
 
 // ---------- the ring art: a zoom circle with the tray and ONE small ice chip, a little sparkle ----------
 export function iceRing(g, r, t) {
-  g.fillStyle = '#EAF6FF'; g.fillRect(-r, -r, 2 * r, 2 * r);
-  g.save(); g.translate(0, r * 0.05); drawTray(g, r / 5.2);
-  const a = 0.5 + 0.5 * sin(t * 2.5); g.strokeStyle = `rgba(255,255,255,${0.6 + 0.3 * a})`; g.lineWidth = r * 0.03; g.lineCap = 'round';
-  for (const [x, y] of [[-1.6, -2.3], [1.7, -2.1]]) { const X = x * r / 5.2, Y = y * r / 5.2, d = r * 0.09; g.beginPath(); g.moveTo(X - d, Y); g.lineTo(X + d, Y); g.moveTo(X, Y - d); g.lineTo(X, Y + d); g.stroke(); }
+  g.fillStyle = '#DDF1FF'; g.fillRect(-r, -r, 2 * r, 2 * r);
+  g.save(); g.lineJoin = 'round';
+  g.beginPath(); g.ellipse(0, r * 0.45, r * 0.95, r * 0.34, 0, 0, 7); g.fillStyle = '#C9CED6'; g.fill(); g.lineWidth = r * 0.04; g.strokeStyle = INK; g.stroke();   // the tray
+  g.beginPath(); g.ellipse(0, r * 0.42, r * 0.8, r * 0.26, 0, 0, 7); g.fillStyle = '#EEF1F6'; g.fill();
+  g.beginPath(); g.roundRect(-r * 0.3, -r * 0.32, r * 0.6, r * 0.6, r * 0.1); g.fillStyle = 'rgba(150,215,255,0.95)'; g.fill(); g.lineWidth = r * 0.045; g.strokeStyle = INK; g.stroke();   // ONE ice chip
+  g.fillStyle = 'rgba(255,255,255,0.9)'; g.beginPath(); g.roundRect(-r * 0.22, -r * 0.24, r * 0.16, r * 0.34, r * 0.05); g.fill();
+  const a = 0.5 + 0.5 * sin(t * 2.5); g.strokeStyle = `rgba(255,255,255,${0.7 + 0.3 * a})`; g.lineWidth = r * 0.035; g.lineCap = 'round';
+  for (const [x, y] of [[-0.55, -0.45], [0.55, -0.5]]) { const d = r * 0.1; g.beginPath(); g.moveTo(x * r - d, y * r); g.lineTo(x * r + d, y * r); g.moveTo(x * r, y * r - d); g.lineTo(x * r, y * r + d); g.stroke(); }
   g.restore();
 }
 
@@ -50,16 +54,16 @@ export function tubeBoard(g, u) {
   g.fillStyle = rad(g, 540, 900, 80, 1350, [[0, '#2B6A8F'], [0.6, '#16345A'], [1, '#08142B']]); g.fillRect(0, 0, 1080, 1920);
   const cx = 540, top = 400, bot = 1380, tear = ss((u - 0.8) / 0.9);
   // the tube (a long soft pipe) with ribbed lines
-  g.save(); g.lineCap = 'round'; for (const [w, c] of [[160, INK], [132, '#E58A98'], [96, '#7A1F34']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(cx, top); g.lineTo(cx, bot); g.stroke(); }
-  g.strokeStyle = 'rgba(255,200,205,0.35)'; g.lineWidth = 7; for (let y = top + 60; y < bot - 40; y += 95) { g.beginPath(); g.moveTo(cx - 62, y); g.quadraticCurveTo(cx, y + 18, cx + 62, y); g.stroke(); } g.restore();
+  g.save(); g.lineCap = 'round'; for (const [w, c] of [[210, INK], [180, '#E58A98'], [140, '#7A1F34']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(cx, top); g.lineTo(cx, bot); g.stroke(); }
+  g.strokeStyle = 'rgba(255,200,205,0.35)'; g.lineWidth = 7; for (let y = top + 60; y < bot - 40; y += 95) { g.beginPath(); g.moveTo(cx - 85, y); g.quadraticCurveTo(cx, y + 20, cx + 85, y); g.stroke(); } g.restore();
   // the tear: a small jagged red notch in the right wall, steady
-  if (tear > 0) { g.save(); g.globalAlpha = tear; g.lineJoin = 'round'; g.lineCap = 'round'; const ty = 1000; for (const [w, c] of [[30, INK], [15, '#FF4A3D']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(cx + 54, ty - 70); g.lineTo(cx + 92, ty - 30); g.lineTo(cx + 56, ty + 5); g.lineTo(cx + 94, ty + 45); g.lineTo(cx + 58, ty + 80); g.stroke(); } g.restore(); }
+  if (tear > 0) { g.save(); g.globalAlpha = tear; g.lineJoin = 'round'; g.lineCap = 'round'; const ty = 1000; for (const [w, c] of [[30, INK], [15, '#FF4A3D']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(cx + 74, ty - 70); g.lineTo(cx + 116, ty - 30); g.lineTo(cx + 76, ty + 5); g.lineTo(cx + 118, ty + 45); g.lineTo(cx + 78, ty + 80); g.stroke(); } g.restore(); }
   // the mouth (top): an open oval, and the stomach (bottom): a soft bean
   g.save(); g.beginPath(); g.ellipse(cx, top - 20, 150, 60, 0, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.ellipse(cx, top - 20, 128, 44, 0, 0, 7); g.fillStyle = '#C24A5A'; g.fill(); g.restore();
   g.save(); g.beginPath(); g.moveTo(cx - 60, bot - 10); g.bezierCurveTo(cx - 330, bot + 40, cx - 300, bot + 420, cx + 60, bot + 400); g.bezierCurveTo(cx + 330, bot + 380, cx + 360, bot + 60, cx + 70, bot - 10); g.closePath();
   g.fillStyle = '#F2A07A'; g.fill(); g.lineWidth = 16; g.strokeStyle = INK; g.stroke(); g.restore();
   fitText(g, 'MOUTH', cx, top - 100, 380, 60, { col: '#FFFFFF', stroke: [INK, 8] });
-  fitText(g, 'STOMACH', cx, bot + 230, 520, 80, { col: '#FFFFFF', stroke: [INK, 8] });
+  fitText(g, 'STOMACH', cx, bot + 330, 520, 80, { col: '#FFFFFF', stroke: [INK, 8] });
   const t = ss((u - 1.4) / 0.35); if (t > 0) { g.save(); g.translate(cx, 130); g.scale(0.85 + 0.15 * t, 0.85 + 0.15 * t); g.globalAlpha = t; rr(g, -330, -80, 660, 160, 38); g.fillStyle = '#FFD23A'; g.fill(); g.lineWidth = 14; g.strokeStyle = INK; g.stroke(); fitText(g, 'VERY RARE', 0, 4, 600, 120, { col: INK }); g.restore(); }
   vig(g, 0.3, 520, 1300); grain(g, u);
 }
