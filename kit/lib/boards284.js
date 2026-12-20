@@ -120,3 +120,5 @@ export function phoneHeld(g, hx, hy, r, k, t = 0, sk = '#C98A5E') { if (k <= 0) 
   g.fillStyle = sk; for (let i = 0; i < 4; i++) { rr(g, -0.6 * W, -0.3 * r + i * 0.3 * r, 1.2 * W - 4, 0.3 * r, 0.15 * r); g.fill(); }
   g.fillStyle = INK; rr(g, -0.62 * W - 6, -0.9 * r - 6, 0.34 * W + 12, 1.0 * r + 12, 0.17 * W); g.fill(); g.fillStyle = sk; rr(g, -0.62 * W, -0.9 * r, 0.34 * W, 1.0 * r, 0.17 * W); g.fill(); g.restore();
   g.save(); g.fillStyle = 'rgba(120,200,255,0.9)'; g.strokeStyle = INK; g.lineWidth = 4; for (let i = 0; i < 5; i++) { const ph = (((t * 1.3 + i * 0.37) % 1) + 1) % 1, x = hx + (-0.34 + i * 0.17) * W, y = cy + H / 2 + ph * 1.1 * r + 0.1 * r; g.globalAlpha = Math.min(1, k * 2) * (1 - ph * 0.5); ell(g, x, y, W * 0.035, W * 0.055); g.fill(); g.stroke(); } g.restore(); }
+// W6l: knock then shock as ONE board (the creator hates the same tub picture coming back): the rim close-up until o.split, then the side cut-away with the soft current.
+export function shockBoard(g, u, o = {}) { const sp = o.split ?? 1.75; if (u < sp) knockBoard(g, u, o); else currentBoard(g, u - sp, { ...o, start: 0.15 }); }

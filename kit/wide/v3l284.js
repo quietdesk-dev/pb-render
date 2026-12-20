@@ -33,13 +33,13 @@ export default function spec() {
   // ---- cut times (word-timed) ----
   const c1 = 1.65, c2 = 3.525, c3 = 6.0, c4 = 8.0, c6 = 10.7, c7 = 13.0, c8 = 14.45, c9 = 16.2, c10 = 17.9, c11 = 19.925, c12 = 21.6, c13 = 22.45, c14 = 24.5, c15 = 26.35, c16 = 27.725;
   // ---------- V1 FRAME 0 "This guy texted in the bath" (bath_t): in the tub, texting, an orange cord over the rim ----------
-  const BT = 'bath_t', o1 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q1 = seated(BT, 'tubHip', 'hero', 'rock284', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 420);
+  const BT = 'bath_t', o1 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q1 = seated(BT, 'tubHip', 'hero', 'rock284', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 350);
   const hand1 = JX(p1, 'sw284', q1.o, 0);
   const cordOn = (hf, tEnd, mode = 'hold') => (g, tl, v, t) => { const H = hf(t), R = [1730, 1706], E = mode === 'hold' ? [1040, 1700] : [1010, 1690];
     if (mode === 'hold') { cordLine(g, [...bez(R, [1500, 1730], [1250, 1690], E), ...bez(E, [1010, 1560], [H[0] + 60, H[1] + 130], [H[0] + 8, H[1] + 18])]); }
     else if (mode === 'rim') { cordLine(g, bez(R, [1500, 1730], [1250, 1690], E)); plugEnd(g, E[0], E[1] - 8, -0.12); }
     else { cordLine(g, [...bez(R, [1500, 1730], [1250, 1690], [1060, 1688]), ...bez([1060, 1688], [1040, 1650], [1020, 1620], [1000, 1640])]); } };
-  X.shot(BT, 0, c1, { label: '1 texting in the bath (cord over the rim, frame 0)', cam: push(0, c1, p1.hx, p1.hy + 1.15 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-0.3, 'rock284', q1.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c1, 'rim')] });
+  X.shot(BT, 0, c1, { label: '1 texting in the bath (cord over the rim, frame 0)', cam: push(0, c1, p1.hx + 1.3 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-0.3, 'rock284', q1.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c1, 'rim')] });
   // ---------- V2 "almost died." (er_adult_a flash-forward): in the ER bed, in pain ----------
   const EA = 'er_adult_a', o2 = PS('lieBed', { ex: 'pain' }), p2 = X.place(EA, 'head', 'hero', 'pose', o2, 0.25, 1), z2 = X.headZ(p2, 385);
   X.shot(EA, c1, c2, { label: '2 almost died (flash-forward, in the ER bed)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.5 * p2.r, z2 * 0.98, 1.05),
@@ -51,9 +51,9 @@ export default function spec() {
   // ---------- V4 [board] "He rests the cord on the tub's edge" ----------
   X.board(B.cordBoard, c3, c4, { label: "4 board: the cord rests on the tub's edge", bg: '#3C8FC0', diagram: false, o: { lay: w(3, 'rests') - c3 + 0.1, skin: SK, top: CAST.hero.top }, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- V5 "and keeps texting." (bath_t): texting, the cord and its plug on the rim ----------
-  const o6 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q6 = seated(BT, 'tubHip', 'hero', 'sw284', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 480), hp6 = X.jointAt(p6, 'sw284', c4 + 1.0 - (c4 - 1), q6.o, 'CF');   // CLOSE on the hands + phone (new view)
-  const cx6 = hp6[0] - 0.25 * p6.r, cy6 = hp6[1] + 0.2 * p6.r;
-  X.shot(BT, c4, c6, { label: '5 and keeps texting (bath, CLOSE on the hand and the phone, the cord on the rim)', cam: X.KC(c4, [[c4, cx6, cy6, z6 * 0.86], [c4 + 1.2, cx6, cy6, z6 * 0.9], [c4 + 1.8, cx6, cy6, z6 * 1.02], [c6, cx6, cy6, z6 * 1.06]]), people: [X.who('me', p6, [[c4 - 1, 'sw284', q6.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c6, 'rim')] });
+  const o6 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q6 = seated(BT, 'tubHip', 'hero', 'sw284', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 245);   // CLOSE on the hands + phone (new view)
+  const cx6 = p6.hx - 2.2 * p6.r, cy6 = p6.hy + 2.0 * p6.r;
+  X.shot(BT, c4, c6, { label: '5 and keeps texting (bath, WIDE tub, the cord on the rim)', cam: step(c4, c6, c4 + 1.3, cx6, cy6, z6, 0.88, 1.0), people: [X.who('me', p6, [[c4 - 1, 'sw284', q6.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c6, 'rim')] });
   // ---------- V7 "Downstairs, his mom yells that dinner's ready." (kitchen_e): mom at the fridge, calling ----------
   const KE = 'kitchen_e', o7 = PS('talk', { beats: [0.3, 0.9, 1.5, 2.1], ex: 'neutral' }), p7 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'sw284', o7, 0.3, 1), z7 = X.headZ(p7, 400);
   X.shot(KE, c6, c7, { label: "7 downstairs mom yells that dinner's ready (kitchen, calling)", cam: push(c6, c7, p7.hx, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05), people: [X.who('mom', p7, [[c6 - 0.3, 'sw284', o7]])], fore: [layer(KE, 'mid')] });
@@ -61,12 +61,7 @@ export default function spec() {
   const o8 = PS('shocked', { ex: 'shocked', at: w(5, 'jumps') - c7 - 0.1 }), q8 = seated(BT, 'tubHip', 'hero', 'sw284', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 470);
   X.shot(BT, c7, c8, { label: '8 he jumps (bath, CLOSE on the face)', cam: push(c7, c8, p8.hx, p8.hy + 0.3 * p8.r, z8 * 0.97, 1.03), people: [X.who('me', p8, [[c7 - 1, 'sw284', q8.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c8, 'rim')] });
   // ---------- V9 [board] "and his elbow knocks the cord into the water." ----------
-  X.board(B.knockBoard, c8, c9, { label: '9 board: his elbow knocks the cord into the water', bg: '#3C8FC0', diagram: false, o: { hit: w(5, 'knocks') - c8 - 0.15, skin: SK, top: CAST.hero.top }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
-  // ---------- V10 "Electricity from the wall" (bath_t): the cord in the water, he winces ----------
-  const o10 = PS('winceHand', { ex: 'pain', at: 0.1 }), q10 = seated(BT, 'tubHip', 'hero', 'sw284', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 240);
-  X.shot(BT, c9, c10, { label: '10 electricity from the wall (WIDE tub, the cord in the foam, he winces)', cam: push(c9, c10, p10.hx - 2.2 * p10.r, p10.hy + 2.0 * p10.r, z10 * 0.97, 1.05), people: [X.who('me', p10, [[c9 - 1, 'sw284', q10.o]])], fore: [(g, tl, v, t) => cordOn(() => [0, 0], c10, 'water')(g, tl, v, t), layer(BT, 'tub')] });
-  // ---------- V11 [board] "shoots through the water and through him." (soft glow, no flash) ----------
-  X.board(B.currentBoard, c10, c11, { label: '11 board: the current shoots through the water and through him (soft glow)', bg: '#C07A5A', diagram: false, o: { start: 0.15, skin: SK, hair: HE.hairCol, top: CAST.hero.top }, cam: X.KC(c10, [[c10, 540, 960, 1.0], [c11, 540, 985, 1.05]], false) });
+  X.board(B.shockBoard, c8, c11, { label: '9 board: his elbow knocks the cord into the water, then the current shoots through the water and him', bg: '#3C8FC0', diagram: false, o: { split: c9 - c8, hit: w(5, 'knocks') - c8 - 0.15, skin: SK, hair: HE.hairCol, top: CAST.hero.top }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9 - 0.05, 540, 975, 1.03], [c9, 540, 960, 1.0], [c11, 540, 985, 1.06]], false) });
   // ---------- V12 "His mom hears him scream," (kitchen_e): both hands on her cheeks ----------
   const o12 = PS('shocked', { ex: 'scared', at: 0.2 }), p12 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'sw284', o12, 0.3, 1), z12 = X.headZ(p12, 430);
   X.shot(KE, c11, c12, { label: '12 his mom hears him scream (kitchen, hands to her cheeks)', cam: push(c11, c12, p12.hx, p12.hy + 1.4 * p12.r, z12 * 0.97, 1.05), people: [X.who('mom', p12, [[c11 - 1, 'sw284', o12]])], fore: [layer(KE, 'mid')] });
