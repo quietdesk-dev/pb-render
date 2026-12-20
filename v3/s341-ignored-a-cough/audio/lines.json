@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s341_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ignored a cough and landed in the hospital. Here's why.",
+  "file": "audio/s341_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s341_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He catches a cold, but the cough never leaves.",
+  "file": "audio/s341_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s341_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Weeks go by, and he tells everyone it's just allergies.",
+  "file": "audio/s341_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s341_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a fever hits, and every deep breath hurts.",
+  "file": "audio/s341_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s341_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An infection is filling the tiny air sacs in his lungs.",
+  "file": "audio/s341_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s341_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom takes him to the clinic.",
+  "file": "audio/s341_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s341_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An X-ray shows pneumonia, and he goes straight to the hospital.",
+  "file": "audio/s341_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s341_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After a few days of treatment, he can breathe again.",
+  "file": "audio/s341_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s341_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At school, a friend asks, \"How are your allergies?\" He says, \"Apparently, I don't have any.\"",
+  "file": "audio/s341_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

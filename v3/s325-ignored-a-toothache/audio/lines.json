@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s325_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ignored a toothache and almost died. Here's why.",
+  "file": "audio/s325_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s325_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His tooth aches, but he skips the dentist and takes pills.",
+  "file": "audio/s325_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s325_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Days later, his cheek swells up like a baseball.",
+  "file": "audio/s325_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s325_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The infection is spreading from the tooth into his jaw and neck.",
+  "file": "audio/s325_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s325_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he has a fever, and it hurts to swallow.",
+  "file": "audio/s325_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s325_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom rushes him to the ER.",
+  "file": "audio/s325_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s325_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says the infection was heading for his bloodstream.",
+  "file": "audio/s325_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s325_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They drain it, and a dentist finally fixes the tooth.",
+  "file": "audio/s325_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s325_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On his way out, the dentist hands him a lollipop. Sugar-free.",
+  "file": "audio/s325_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s337_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl ignored a headache and almost died. Here's why.",
+  "file": "audio/s337_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s337_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She blames finals week and keeps studying.",
+  "file": "audio/s337_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s337_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the next day, her neck is stiff, and light hurts her eyes.",
+  "file": "audio/s337_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s337_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs are swelling the covering around her brain.",
+  "file": "audio/s337_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s337_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now she has a fever, and she can barely get out of bed.",
+  "file": "audio/s337_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s337_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom drives her to the ER.",
+  "file": "audio/s337_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s337_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says it's meningitis. It's rare, but it can get worse in hours.",
+  "file": "audio/s337_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s337_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets strong medicine right away, and she recovers.",
+  "file": "audio/s337_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s337_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "As they wheel her out, she asks, \"Do I still have to take my final?\"",
+  "file": "audio/s337_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

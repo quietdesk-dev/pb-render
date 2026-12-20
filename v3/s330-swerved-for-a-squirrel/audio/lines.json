@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s330_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl swerved for a squirrel and wrecked her car. Here's why.",
+  "file": "audio/s330_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s330_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's driving home when a squirrel dashes onto the road.",
+  "file": "audio/s330_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s330_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She panics and yanks the wheel hard.",
+  "file": "audio/s330_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s330_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her car skids off the road and slams into a tree.",
+  "file": "audio/s330_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s330_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The airbag knocks her dizzy, and her wrist throbs.",
+  "file": "audio/s330_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s330_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A neighbor runs out and calls 911.",
+  "file": "audio/s330_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s330_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the doctor says swerving causes more injuries than the animal does.",
+  "file": "audio/s330_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s330_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her car is totaled, but the squirrel isn't even scratched.",
+  "file": "audio/s330_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s330_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, the same squirrel crosses again. She brakes, and he doesn't even look up.",
+  "file": "audio/s330_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

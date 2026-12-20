@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s334_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy drove through a flooded road and almost died. Here's why.",
+  "file": "audio/s334_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s334_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After a big storm, the road to his house is covered in water.",
+  "file": "audio/s334_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s334_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It looks shallow, so he just drives right in.",
+  "file": "audio/s334_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s334_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Halfway across, his car starts to float.",
+  "file": "audio/s334_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s334_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The engine dies, and water seeps in around his feet.",
+  "file": "audio/s334_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s334_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He rolls down the window and waves for help.",
+  "file": "audio/s334_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s334_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters wade out and pull him to dry ground.",
+  "file": "audio/s334_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s334_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the doctor says twelve inches of water can float a car.",
+  "file": "audio/s334_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s334_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way out, he finally reads the sign: \"Turn around, don't drown.\"",
+  "file": "audio/s334_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

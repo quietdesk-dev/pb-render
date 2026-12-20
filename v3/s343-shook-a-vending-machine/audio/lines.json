@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s343_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy shook a vending machine and almost died. Here's why.",
+  "file": "audio/s343_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s343_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His snack gets stuck, and he's out of change.",
+  "file": "audio/s343_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s343_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he grabs the sides and shakes it hard.",
+  "file": "audio/s343_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s343_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The heavy machine starts to tip toward him.",
+  "file": "audio/s343_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s343_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It crashes down and pins his leg to the floor.",
+  "file": "audio/s343_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s343_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Teachers hear him yell and run in.",
+  "file": "audio/s343_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s343_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They lift it off, and paramedics rush him out with a broken leg.",
+  "file": "audio/s343_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s343_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says machines like this have killed people, which is why they have warning labels.",
+  "file": "audio/s343_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s343_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A nurse hands him a bag of chips from the hospital machine. It dropped on the first try.",
+  "file": "audio/s343_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

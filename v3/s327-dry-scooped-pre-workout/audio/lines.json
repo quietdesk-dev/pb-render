@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s327_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dry-scooped his pre-workout and landed in the ER. Here's why.",
+  "file": "audio/s327_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s327_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's late for the gym, so he swallows a scoop of powder with no water.",
+  "file": "audio/s327_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s327_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The powder hits his throat, and he starts coughing hard.",
+  "file": "audio/s327_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s327_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some of it slips into his lungs, and his chest burns.",
+  "file": "audio/s327_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s327_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his heart starts pounding like a drum.",
+  "file": "audio/s327_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s327_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His roommate calls 911.",
+  "file": "audio/s327_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s327_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, the doctor says the caffeine and the cough hit him at once.",
+  "file": "audio/s327_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s327_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After a night of monitoring, he's fine.",
+  "file": "audio/s327_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s327_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back home, he reads the tub: \"Mix with water.\" It's right above the scoop.",
+  "file": "audio/s327_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

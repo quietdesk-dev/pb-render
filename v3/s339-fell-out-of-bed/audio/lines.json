@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s339_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy fell out of bed and needed the ER. Here's why.",
+  "file": "audio/s339_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s339_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He games late into the night, then finally falls asleep.",
+  "file": "audio/s339_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s339_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the middle of a dream, he rolls right off the mattress.",
+  "file": "audio/s339_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s339_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lands on his arm, and something cracks.",
+  "file": "audio/s339_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s339_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom runs in, and he can't lift his arm.",
+  "file": "audio/s339_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s339_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the car, he holds his arm and tries to explain.",
+  "file": "audio/s339_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s339_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the X-ray shows a clean break.",
+  "file": "audio/s339_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s339_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A friend visits and asks how it happened.",
+  "file": "audio/s339_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s339_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, \"Skydiving.\" His mom walks in and says, \"He fell out of bed.\"",
+  "file": "audio/s339_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

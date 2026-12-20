@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s324_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl texted while driving and almost died. Here's why.",
+  "file": "audio/s324_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's late for class, so she hurries out the door with her phone.",
+  "file": "audio/s324_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind the wheel, she looks down to answer a text.",
+  "file": "audio/s324_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For five seconds, her eyes never leave the screen.",
+  "file": "audio/s324_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She looks up too late, and her car slams into stopped traffic.",
+  "file": "audio/s324_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, doctors find a broken arm and a concussion.",
+  "file": "audio/s324_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At highway speed, five seconds is a whole football field.",
+  "file": "audio/s324_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She leaves with a cast, and her phone doesn't have a scratch.",
+  "file": "audio/s324_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The text she was sending said: \"Drive safe!\"",
+  "file": "audio/s324_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

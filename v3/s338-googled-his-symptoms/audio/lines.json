@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s338_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy googled his symptoms and landed in the ER. Here's why.",
+  "file": "audio/s338_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s338_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up dizzy, so he searches his symptoms online.",
+  "file": "audio/s338_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s338_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The first result says it could be something terrifying.",
+  "file": "audio/s338_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s338_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He scrolls for two hours, and every page is scarier than the last.",
+  "file": "audio/s338_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s338_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His heart starts racing, and he's sure he's dying.",
+  "file": "audio/s338_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s338_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sprints to the ER and gasps, \"I think I'm dying.\"",
+  "file": "audio/s338_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s338_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor runs every test, and everything is normal.",
+  "file": "audio/s338_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s338_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She asks how much he slept. \"Two hours, in two days.\"",
+  "file": "audio/s338_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s338_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, he googles \"why am I so tired?\" The first result is terrifying.",
+  "file": "audio/s338_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
