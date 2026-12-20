@@ -64,7 +64,7 @@ export default function spec() {
   console.log('P280 k9', p9.hx, p9.hy, p9.r, p9.f);
   X.shot(CP, c8, c9, { label: '9 mom folds him into the car (bent, knees up)', cam: follow(p9, Hm(p9, o9, c8 - 0.1), c8, c9, z9, 1.2, 1.6), people: [X.who('me', p9, [[c8 - 0.1, 'bend280', q9.o]])], fore: [layer(CP, 'console')] });
   // ---- V10 "like a lawn chair." (car_s): mom at the wheel, a glance ----
-  X.shot(CS, c9, c10, { label: '10 mom drives, "like a lawn chair"', cam: X.KC(c9, [[c9, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97], [c10, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 1.04]]), people: [X.who('mom', pD, [[c9 - 1, qD.act, qD.o]])], fore: [layer(CS, 'console')] });
+  X.shot(CS, c9, c10, { label: '10 mom drives, "like a lawn chair"', cam: X.KC(c9, [[c9, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97], [c10, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 1.04]]), people: [X.who('mom', pD, [[c9 - 1, qD.act, qD.o], [w(6, 'lawn') - 0.05, qD.act, { ...qD.o, ex: 'shocked' }]])], fore: [layer(CS, 'console')] });
   // ---- V11 "The doctor says his back muscles locked up," (clinic_b): the doctor explains ----
   const KB = 'clinic_b', o11 = PS('talk', { beats: [0.3, 0.9, 1.4] }), q11 = seated(KB, 'docHip', 'doc', 'pose', o11, -1), p11 = q11.p, z11 = X.headZ(p11, 420);
   X.shot(KB, c10, c11, { label: '11 the doctor: his back muscles locked up', cam: X.KC(c10, [[c10, p11.hx - 0.3 * p11.r, p11.hy + 1.3 * p11.r, z11 * 0.97], [c11, p11.hx - 0.3 * p11.r, p11.hy + 1.3 * p11.r, z11 * 1.04]]), people: [{ ...X.who('doc', p11, [[c10 - 1, 'pose', q11.o]]), yaw: -0.3 }] });
@@ -76,7 +76,7 @@ export default function spec() {
   X.shot(SC, c12, c13, { label: '13 a week, bent in half, walking', cam: follow(p13, H13, c12, c13, z13, -1.7, 1.8, 0.98, 1.04), people: [{ ...X.who('me', p13, [[T13, 'bend280', W13]]), yaw: 0.4 }] });
   // ---- V14 THE GAG "Down there, he finds everything he ever lost under the couch." (living_a): bent in half at the couch, the lost things pop out ----
   const LA = 'living_a', o14 = { p: 'stand', a: 1.1, b: 1.35, t0: 0, dur: 1.5, ex: 'happy' }, p14 = standOn(X, LA, 'stand', 'hero', 'pose', PS('stand'), 1), z14 = X.headZ(p14, 300);
-  slide(p14, slideFor(p14, o14) - 40); console.log('P280 k14', p14.hx, p14.hy, p14.r); const H14 = Hm(p14, o14, c13 - 0.1), fl = [p14.x, pt(LA, 'standFeet')[1]], sI = p14.r / 50, hE = H14(END);
+  slide(p14, slideFor(p14, o14) - 40); console.log('P280 k14', p14.hx, p14.hy, p14.r); const H14 = Hm(p14, o14, c13 - 0.1), fl = [p14.x, pt(LA, 'standFeet')[1]], sI = p14.r / 28, hE = H14(END);
   const items = (g, a, b, t) => B.itemsUnder(g, hE[0] + 1.9 * p14.r, hE[1] + 2.3 * p14.r, sI, t, tFind + 0.1, 0.33);
   X.shot(LA, c13, END, { label: '14 gag: he finds everything he lost under the couch', cam: follow(p14, H14, c13, END, z14, -1.5, 1.8, 0.98, 1.04), people: [{ ...X.who('me', p14, [[c13 - 0.1, 'bend280', o14]]), yaw: 0.3 }], fore: [layer(LA, 'table'), items] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
