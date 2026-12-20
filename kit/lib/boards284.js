@@ -98,3 +98,10 @@ export function heartBoard(g, u, o = {}) {
   g.fillStyle = INK; rr(g, 280, 1160, 520, 180, 30); g.fill(); g.fillStyle = '#9AA6B0'; for (let i = 0; i < 3; i++) { ell(g, 360 + i * 180, 1250, 40, 40); g.fill(); }
   g.fillStyle = INK; rr(g, 520, 1480, 40, 300, 14); g.fill();
   vig(g, 0.3, 520, 1300); grain(g, u); }
+// the punchline card: a big phone, water dripping off it, and a blue water-drop badge with a check (no text). k = 0..1 appear
+export function phoneCard(g, cx, cy, W, k, t = 0) { if (k <= 0) return; const H = W * 1.9; g.save(); g.translate(cx, cy); g.scale(0.7 + 0.3 * k, 0.7 + 0.3 * k); g.globalAlpha = k; g.rotate(-0.06);
+  g.fillStyle = INK; rr(g, -W / 2 - 10, -H / 2 - 10, W + 20, H + 20, W * 0.16); g.fill(); g.fillStyle = '#E8ECF2'; rr(g, -W / 2, -H / 2, W, H, W * 0.13); g.fill(); g.fillStyle = '#12243C'; rr(g, -W * 0.44, -H * 0.45, W * 0.88, H * 0.9, W * 0.08); g.fill();
+  g.fillStyle = '#2E86E8'; g.beginPath(); g.moveTo(0, -H * 0.3); g.bezierCurveTo(W * 0.34, H * 0.02, W * 0.26, H * 0.2, 0, H * 0.2); g.bezierCurveTo(-W * 0.26, H * 0.2, -W * 0.34, H * 0.02, 0, -H * 0.3); g.fill(); g.strokeStyle = INK; g.lineWidth = 6; g.stroke();
+  g.strokeStyle = '#FFFFFF'; g.lineWidth = W * 0.07; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(-W * 0.14, -H * 0.02); g.lineTo(-W * 0.03, H * 0.08); g.lineTo(W * 0.16, -H * 0.12); g.stroke();
+  g.fillStyle = 'rgba(120,200,255,0.9)'; g.strokeStyle = INK; g.lineWidth = 4; for (let i = 0; i < 5; i++) { const ph = ((t * 1.3 + i * 0.37) % 1), x = (-0.36 + i * 0.18) * W, y = H / 2 + ph * W * 0.5; g.beginPath(); g.ellipse(x, y, W * 0.035, W * 0.055, 0, 0, 7); g.fill(); g.stroke(); }
+  g.restore(); }
