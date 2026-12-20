@@ -50,7 +50,7 @@ export default function spec() {
   slide(p5, slideFor(p5, o5)); console.log('P280 k5', p5.hx, p5.hy, p5.r);
   X.shot(K5, c4, c5, { label: '5 he bends down fast to tie his shoe', cam: follow(p5, Hm(p5, o5, c4 - 0.1), c4, c5, z5, 0.2, 1.3), people: [{ ...X.who('me', p5, [[c4 - 0.1, 'bend280', o5]]), yaw: 0.25 }] });
   // ---- V6 "something in his back grabs." (kitchen_g): a jolt, hands fly out ----
-  const K6 = 'kitchen_g', o6 = { p: 'shocked', a: 0.45, b: 0.8, t0: 0.5, dur: 0.8, at: w(3, 'grabs') - c5 - 0.3, ex: 'pain' }, p6 = standOn(X, K6, 'chair', 'hero', 'pose', PS('stand'), -1), z6 = X.headZ(p6, 410);
+  const K6 = 'kitchen_c', o6 = { p: 'shocked', a: 0.45, b: 0.8, t0: 0.5, dur: 0.8, at: w(3, 'grabs') - c5 - 0.3, ex: 'pain' }, p6 = standOn(X, K6, 'chair', 'hero', 'pose', PS('stand'), -1), z6 = X.headZ(p6, 410);
   slide(p6, slideFor(p6, o6)); console.log('P280 k6', p6.hx, p6.hy, p6.r);
   X.shot(K6, c5, c6, { label: '6 something in his back grabs (jolt)', cam: follow(p6, Hm(p6, o6, c5 - 0.1), c5, c6, z6, -0.2, 1.2), people: [{ ...X.who('me', p6, [[c5 - 0.1, 'bend280', o6]]), yaw: 0.3 }] });
   // ---- V7 [board] "The muscles along his spine clamp down like a fist." ----
@@ -69,15 +69,15 @@ export default function spec() {
   const KB = 'clinic_b', o11 = PS('talk', { beats: [0.3, 0.9, 1.4] }), q11 = seated(KB, 'docHip', 'doc', 'pose', o11, -1), p11 = q11.p, z11 = X.headZ(p11, 420);
   X.shot(KB, c10, c11, { label: '11 the doctor: his back muscles locked up', cam: X.KC(c10, [[c10, p11.hx - 0.3 * p11.r, p11.hy + 1.3 * p11.r, z11 * 0.97], [c11, p11.hx - 0.3 * p11.r, p11.hy + 1.3 * p11.r, z11 * 1.04]]), people: [{ ...X.who('doc', p11, [[c10 - 1, 'pose', q11.o]]), yaw: -0.3 }] });
   // ---- V12 "and it'll take days." (clinic_d): he lies on the exam table, in pain ----
-  const CD = 'clinic_d', o12 = PS('lieBed', { ex: 'pain' }), p12 = X.place(CD, 'lieHead', 'hero', 'pose', o12, 0.25, 1), z12 = X.headZ(p12, 400);
+  const CD = 'clinic_d', o12 = PS('lieBed', { ex: 'pain' }), p12 = X.place(CD, 'lieHead', 'hero', 'pose', o12, 0.25, 1), z12 = X.headZ(p12, 330);
   X.shot(CD, c11, c12, { label: "12 he lies on the table: it'll take days", cam: X.KC(c11, [[c11, p12.hx + 0.5 * p12.r, p12.hy + 1.2 * p12.r, z12 * 0.97], [c12, p12.hx + 0.5 * p12.r, p12.hy + 1.15 * p12.r, z12 * 1.05]]), people: [{ ...X.who('me', p12, [[c11 - 1, 'pose', o12]], { clipBelow: p12.hy + 1.1 * p12.r }), front: true }], fore: [layer(CD, 'sheet')] });
   // ---- V13 "So for a week, he walks around bent in half." (street_c): walking to school, bent in half ----
   const SC = 'street_c', W13 = { p: 'walk', rate: 0.3, a: 1.2, b: 1.3, t0: 0, dur: 2, wob: 0.03, wf: 3, ex: 'pain' }, p13 = slide(standOn(X, SC, 'walk', 'hero', 'pose', PS('stand'), 1), -700), z13 = X.headZ(p13, 380), T13 = c12 - 0.3, H13 = Ht([[24, 1387, 1388], [24.27, 1442, 1420], [24.53, 1519, 1453], [24.8, 1581, 1439], [25.07, 1651, 1432], [25.33, 1709, 1412], [25.6, 1764, 1418], [25.87, 1822, 1447], [26.13, 1874, 1494], [26.4, 1944, 1488], [26.6, 1979, 1469]], -700);
   X.shot(SC, c12, c13, { label: '13 a week, bent in half, walking', cam: follow(p13, H13, c12, c13, z13, 0.4, 1.4, 0.98, 1.04), people: [{ ...X.who('me', p13, [[T13, 'bend280', W13]]), yaw: 0.4 }] });
   // ---- V14 THE GAG "Down there, he finds everything he ever lost under the couch." (living_a): bent in half at the couch, the lost things pop out ----
   const LA = 'living_a', o14 = { p: 'stand', a: 1.1, b: 1.35, t0: 0, dur: 1.5, ex: 'happy' }, p14 = standOn(X, LA, 'stand', 'hero', 'pose', PS('stand'), 1), z14 = X.headZ(p14, 340);
-  slide(p14, slideFor(p14, o14) - 120); console.log('P280 k14', p14.hx, p14.hy, p14.r); const H14 = Hm(p14, o14, c13 - 0.1), fl = [p14.x, pt(LA, 'standFeet')[1]], sI = p14.r / 70, hE = H14(END);
-  const items = (g, a, b, t) => B.itemsUnder(g, hE[0] + 1.0 * p14.r, fl[1] - 0.15 * p14.r, sI, t, tFind + 0.1, 0.33);
+  slide(p14, slideFor(p14, o14) - 120); console.log('P280 k14', p14.hx, p14.hy, p14.r); const H14 = Hm(p14, o14, c13 - 0.1), fl = [p14.x, pt(LA, 'standFeet')[1]], sI = p14.r / 95, hE = H14(END);
+  const items = (g, a, b, t) => B.itemsUnder(g, hE[0] + 1.3 * p14.r, hE[1] + 2.0 * p14.r, sI, t, tFind + 0.1, 0.33);
   X.shot(LA, c13, END, { label: '14 gag: he finds everything he lost under the couch', cam: follow(p14, H14, c13, END, z14, 0.7, 1.4, 0.98, 1.04), people: [{ ...X.who('me', p14, [[c13 - 0.1, 'bend280', o14]]), yaw: 0.3 }], fore: [layer(LA, 'table'), items] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['shoes', 'stand', 'back', 'honking', 'bends', 'fast', 'grabs', 'muscles', 'spine', 'clamp', 'fist', 'stuck', 'bent', 'question', 'mark', 'fold', 'car', 'lawn', 'chair', 'doctor', 'locked', 'days', 'week', 'half', 'lost', 'couch', 'everything'], yAt: () => 1480 });
