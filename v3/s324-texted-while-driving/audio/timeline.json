@@ -1,0 +1,612 @@
+{
+ "s324_001": {
+  "start": 0.0,
+  "end": 3.745,
+  "onsets": [],
+  "text": "This girl texted while driving and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.47
+   ],
+   [
+    "texted",
+    0.551,
+    0.951
+   ],
+   [
+    "while",
+    1.001,
+    1.151
+   ],
+   [
+    "driving",
+    1.226,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "almost",
+    1.876,
+    2.21
+   ],
+   [
+    "died.",
+    2.301,
+    2.68
+   ],
+   [
+    "Here's",
+    3.051,
+    3.301
+   ],
+   [
+    "why.",
+    3.376,
+    3.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_002": {
+  "start": 3.745,
+  "end": 7.365,
+  "onsets": [],
+  "text": "She's late for class, so she hurries out the door with her phone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.101,
+    4.251
+   ],
+   [
+    "late",
+    4.301,
+    4.476
+   ],
+   [
+    "for",
+    4.526,
+    4.626
+   ],
+   [
+    "class,",
+    4.676,
+    5.026
+   ],
+   [
+    "so",
+    5.101,
+    5.201
+   ],
+   [
+    "she",
+    5.251,
+    5.326
+   ],
+   [
+    "hurries",
+    5.376,
+    5.726
+   ],
+   [
+    "out",
+    5.751,
+    5.86
+   ],
+   [
+    "the",
+    5.901,
+    5.951
+   ],
+   [
+    "door",
+    6.001,
+    6.251
+   ],
+   [
+    "with",
+    6.276,
+    6.376
+   ],
+   [
+    "her",
+    6.401,
+    6.501
+   ],
+   [
+    "phone.",
+    6.576,
+    6.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_003": {
+  "start": 7.365,
+  "end": 9.765,
+  "onsets": [],
+  "text": "Behind the wheel, she looks down to answer a text.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Behind",
+    7.401,
+    7.701
+   ],
+   [
+    "the",
+    7.726,
+    7.776
+   ],
+   [
+    "wheel,",
+    7.851,
+    8.126
+   ],
+   [
+    "she",
+    8.201,
+    8.276
+   ],
+   [
+    "looks",
+    8.326,
+    8.52
+   ],
+   [
+    "down",
+    8.576,
+    8.801
+   ],
+   [
+    "to",
+    8.851,
+    8.926
+   ],
+   [
+    "answer",
+    8.976,
+    9.226
+   ],
+   [
+    "a",
+    9.251,
+    9.276
+   ],
+   [
+    "text.",
+    9.351,
+    9.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_004": {
+  "start": 9.765,
+  "end": 12.985,
+  "onsets": [],
+  "text": "For five seconds, her eyes never leave the screen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    10.076,
+    10.176
+   ],
+   [
+    "five",
+    10.251,
+    10.526
+   ],
+   [
+    "seconds,",
+    10.601,
+    10.926
+   ],
+   [
+    "her",
+    10.976,
+    11.1
+   ],
+   [
+    "eyes",
+    11.176,
+    11.526
+   ],
+   [
+    "never",
+    11.576,
+    11.801
+   ],
+   [
+    "leave",
+    11.851,
+    12.026
+   ],
+   [
+    "the",
+    12.051,
+    12.101
+   ],
+   [
+    "screen.",
+    12.151,
+    12.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_005": {
+  "start": 12.985,
+  "end": 16.675,
+  "onsets": [],
+  "text": "She looks up too late, and her car slams into stopped traffic.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    13.288,
+    13.363
+   ],
+   [
+    "looks",
+    13.413,
+    13.588
+   ],
+   [
+    "up",
+    13.613,
+    13.763
+   ],
+   [
+    "too",
+    13.813,
+    13.963
+   ],
+   [
+    "late,",
+    14.013,
+    14.213
+   ],
+   [
+    "and",
+    14.263,
+    14.338
+   ],
+   [
+    "her",
+    14.363,
+    14.438
+   ],
+   [
+    "car",
+    14.513,
+    14.813
+   ],
+   [
+    "slams",
+    14.888,
+    15.288
+   ],
+   [
+    "into",
+    15.313,
+    15.488
+   ],
+   [
+    "stopped",
+    15.538,
+    15.888
+   ],
+   [
+    "traffic.",
+    15.938,
+    16.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_006": {
+  "start": 16.675,
+  "end": 20.105,
+  "onsets": [],
+  "text": "In the ER, doctors find a broken arm and a concussion.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    16.838,
+    16.938
+   ],
+   [
+    "the",
+    16.938,
+    16.988
+   ],
+   [
+    "ER,",
+    17.338,
+    17.563
+   ],
+   [
+    "doctors",
+    17.688,
+    18.163
+   ],
+   [
+    "find",
+    18.213,
+    18.388
+   ],
+   [
+    "a",
+    18.388,
+    18.488
+   ],
+   [
+    "broken",
+    18.488,
+    18.863
+   ],
+   [
+    "arm",
+    18.938,
+    19.238
+   ],
+   [
+    "and",
+    19.288,
+    19.363
+   ],
+   [
+    "a",
+    19.363,
+    19.463
+   ],
+   [
+    "concussion.",
+    19.463,
+    20.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_007": {
+  "start": 20.105,
+  "end": 23.805,
+  "onsets": [],
+  "text": "At highway speed, five seconds is a whole football field.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.463,
+    20.538
+   ],
+   [
+    "highway",
+    20.588,
+    20.963
+   ],
+   [
+    "speed,",
+    21.013,
+    21.388
+   ],
+   [
+    "five",
+    21.488,
+    21.763
+   ],
+   [
+    "seconds",
+    21.838,
+    22.163
+   ],
+   [
+    "is",
+    22.213,
+    22.288
+   ],
+   [
+    "a",
+    22.338,
+    22.388
+   ],
+   [
+    "whole",
+    22.438,
+    22.688
+   ],
+   [
+    "football",
+    22.763,
+    23.138
+   ],
+   [
+    "field.",
+    23.213,
+    23.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_008": {
+  "start": 23.805,
+  "end": 26.555,
+  "onsets": [],
+  "text": "She leaves with a cast, and her phone doesn't have a scratch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.913,
+    23.988
+   ],
+   [
+    "leaves",
+    24.038,
+    24.313
+   ],
+   [
+    "with",
+    24.338,
+    24.438
+   ],
+   [
+    "a",
+    24.463,
+    24.513
+   ],
+   [
+    "cast,",
+    24.588,
+    24.938
+   ],
+   [
+    "and",
+    24.988,
+    25.063
+   ],
+   [
+    "her",
+    25.088,
+    25.163
+   ],
+   [
+    "phone",
+    25.238,
+    25.563
+   ],
+   [
+    "doesn't",
+    25.613,
+    25.838
+   ],
+   [
+    "have",
+    25.863,
+    25.988
+   ],
+   [
+    "a",
+    26.013,
+    26.038
+   ],
+   [
+    "scratch.",
+    26.088,
+    26.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_009": {
+  "start": 26.555,
+  "end": 29.44,
+  "onsets": [],
+  "text": "The text she was sending said: \"Drive safe!\"",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.963,
+    27.013
+   ],
+   [
+    "text",
+    27.063,
+    27.313
+   ],
+   [
+    "she",
+    27.363,
+    27.438
+   ],
+   [
+    "was",
+    27.463,
+    27.538
+   ],
+   [
+    "sending",
+    27.613,
+    27.963
+   ],
+   [
+    "said:",
+    28.038,
+    28.3
+   ],
+   [
+    "\"Drive",
+    28.538,
+    28.888
+   ],
+   [
+    "safe!\"",
+    28.963,
+    29.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
