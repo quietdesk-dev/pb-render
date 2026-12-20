@@ -91,7 +91,7 @@ export default function spec() {
   const CA = 'class_a', o15 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'flat', sw: 0.3 }), q15 = seated(CA, 'hip', 'hero', 'sw313', o15, 1), p15 = q15.p, z16 = X.headZ(p15, 340);
   const hdC = pt(CA, 'head'), o16 = PS('point', { ex: 'happy', at: 0.35, sw: 0.5 }), p16 = X.place(CA, [hdC[0] + 2.4 * p15.r, hdC[1] - 0.1 * p15.r, ppm(CA, 'head')], 'friend', 'sw313', o16, 0.25, -1);
   const hair9b = (g, a, b, t) => { const H = X.jointAt(p15, 'sw313', t - (c9b - 1), q15.o, 'Hd'); B.hairUp(g, H[0], H[1], p15.rh || p15.r, haircol, 1, t); };
-  X.shot(CA, c9b, END, { label: '9b PUNCHLINE: kids at school ask what gel he uses (class: he sits at his desk, hair straight up, BIG; a classmate points at his hair)', cam: push(c9b, END, p15.hx + 1.25 * p15.r, p15.hy + 1.0 * p15.r, z16 * 1.0, 1.04),
+  X.shot(CA, c9b, END, { label: '9b PUNCHLINE: kids at school ask what gel he uses (class: he sits at his desk, hair straight up, BIG; a classmate points at his hair)', cam: push(c9b, END, p15.hx + 1.25 * p15.r, p15.hy + 0.5 * p15.r, z16 * 1.0, 1.04),
     people: [{ ...X.who('me', p15, [[c9b - 1, 'sw313', q15.o]], { clipBelow: 2112 }), hideBelow: 'FB' }, { ...X.who('friend', p16, [[c9b - 1, 'sw313', o16]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid'), hair9b] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['cheap', 'charger', 'died', 'cheapest', 'gas', 'insulation', 'jolt', 'floor', '911', 'ER', 'worse', 'hair', 'gel'], yAt: (t) => (t >= c9b ? 1560 : 1480) });
