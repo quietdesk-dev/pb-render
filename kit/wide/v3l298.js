@@ -42,7 +42,7 @@ export default function spec() {
   X.shot(EA, c1, c2, { label: '1b almost died (flash-forward: in the ER bed, an oxygen mask)', cam: push(c1, c2, p2.hx + 0.4 * p2.r, p2.hy + 0.8 * p2.r, z2 * 0.97, 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw298', o2]], { clipBelow: p2.hy + 1.1 * p2.r }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails'), maskOn(p2, 'sw298', o2, c1 - 1)] });
   // ---------- V2a "After a big snowstorm," (street_a): he trudges along the sidewalk toward the car ----------
-  const SA = 'street_a', o3 = PS('walk', { rate: 0.7, ex: 'determined' }), p3 = standOn(X, SA, 'side2', 'hero', 'sw298', o3, -1), z3 = X.headZ(p3, 330);
+  const SA = 'street_a', o3 = PS('stand', { ex: 'determined' }), p3 = standOn(X, SA, 'side2', 'hero', 'sw298', o3, -1), z3 = X.headZ(p3, 330);
   X.shot(SA, c2, c3, { label: '2a after a big snowstorm (street: he trudges to the car, waist-up, snow falling)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.6 * p3.r, z3 * 0.97, 1.05), people: [X.who("me", p3, [[c2 - 1, "sw298", o3]])],
     });
   // ---------- V2b "he starts the car and waits inside for the heat." (car_d): driver medium, he holds up his phone ----------
@@ -79,7 +79,7 @@ export default function spec() {
   // ---------- V9 THE PUNCHLINE "He never saw the text: school was canceled for snow." (kitchen_b): he holds the phone up, BIG; the framing tightens + a ring: the message ----------
   const KB = 'kitchen_b', o10 = PS('holdUp', { seated: 1, furn: false, prop: 'phone', at: 0.1, ex: 'shocked', mouth: 0.4 }), q10 = seated(KB, 'seatHip', 'hero', 'sw298', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 430), tR = w(9, 'school') - 0.35;
   X.shot(KB, c12, END, { label: '9 PUNCHLINE: he holds up the phone, big; framing change + a ring: NO SCHOOL TODAY: SNOW DAY', cam: X.KC(c12, [[c12, p10.hx + 0.5 * p10.r, p10.hy + 1.4 * p10.r, z10 * 0.9], [tR - 0.02, p10.hx + 0.5 * p10.r, p10.hy + 1.4 * p10.r, z10 * 0.92], [tR + 0.25, p10.hx + 0.9 * p10.r, p10.hy + 1.3 * p10.r, z10 * 1.12], [END, p10.hx + 0.9 * p10.r, p10.hy + 1.3 * p10.r, z10 * 1.15]]),
-    people: [X.who('me', p10, [[c12 - 1, 'sw298', q10.o]])], fore: [layer(KB, 'mid'), zoomAt(p10, 'sw298', q10.o, c12 - 1, (g, r, t) => B.ringText(g, r, t), { on: tR, rk: 1.5, dxk: 1.6, dyk: 0.1, dir: 1, cam: [p10.hx + 0.9 * p10.r, z10 * 1.15] })] });
+    people: [X.who('me', p10, [[c12 - 1, 'sw298', q10.o]])], fore: [layer(KB, 'mid'), zoomAt(p10, 'sw298', q10.o, c12 - 1, (g, r, t) => B.ringText(g, r, t), { on: tR, rk: 1.15, dxk: 2.3, dyk: 1.0, dir: 1, cam: [p10.hx + 0.9 * p10.r, z10 * 1.15] })] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['warmed', 'died', 'snowstorm', 'tailpipe', 'gas', 'smell', 'color', 'headache', 'sleepy', 'drags', 'oxygen', 'phone', 'text', 'canceled'], yAt: () => 1480 });
   X.sf(w(3, 'tailpipe') - 0.05, 'thump', -9); X.sf(w(4, 'gas') - 0.05, 'tick', -12); X.sf(w(6, 'drags') - 0.05, 'thump', -9); X.sf(w(7, 'oxygen') - 0.05, 'pop', -12); X.sf(w(8, 'phone') - 0.05, 'ding', -12); X.sf(tR + 0.1, 'boing', -12);
