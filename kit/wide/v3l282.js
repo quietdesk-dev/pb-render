@@ -1,6 +1,6 @@
 // kit/wide/v3l282.js (W6g 12-20, K2): s282 "What If You Brushed Your Tongue Too Far". Poses ONLY from the K2 pose kit (wrappers change only face/head), clean cuts (no whips, pans, orbits), no same pose back to back.
 // Shots (hero pose): 1 bath_m eat(brush) | 2 er2_c lieBed (flash) | 3 bed_teen_a phone (seated) | 4 bed_door handsFace | 5 bath_m eat(brush) | 6 bath_w clutchStomach (gag) | 7 board: down the throat |
-//   8 car_s mom drive | 9 car_ps holdUp(tube) | 10 er2_w doc holdUp(tablet) | 11 board: the scan | 12 er_adult_b lieBed + doc talk | 13 board: scope pulls it out | 14 kitchen2_i stand -> holdUp(bagged brush) + brother point (the punchline).
+//   8 car_s mom drive | 9 car_ps holdUp(tube) | 10 er2_w doc holdUp(tablet) | 11 board: the scan | 12 er_adult_b lieBed + doc talk | 13 board: scope pulls it out | 14 kitchen2_i stand -> holdUp(bagged brush) + brother shrug (the punchline).
 // Gaps vs the script table (no K2 pose): breathe-into-hand (L2 = he texts/looks at his phone, worried), hide-the-bag (L8 = he holds the bagged brush up), brother walking in (he stands in the shot).
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carDriver, carRider, carSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
@@ -67,11 +67,11 @@ export default function spec() {
   X.board(B.scopeBoard, c12, c13, { label: '13 board: a scope grips the brush and pulls it out through his mouth', bg: '#5A3AA8', diagram: false, o: { grab: w(7, 'doctors') - c12 + 0.1, pull: w(7, 'pull') - c12 - 0.1, skin: SK, hair: HE.hairCol, top: CAST.hero.top }, cam: X.KC(c12, [[c12, 540, 960, 1.0], [c13, 540, 985, 1.05]], false) });
   // ---------- V14 THE PUNCHLINE "Back home, his little brother walks in and asks who took his toothbrush." (kitchen2_i) ----------
   const KI = 'kitchen2_i', hh = pt(KI, 'islandHead'), clipI = pt(KI, 'islandBack')[1] - 4, tW = w(8, 'who') - 0.2, tA = w(8, 'asks') - 0.15;
-  const o14a = PS('stand', { ex: 'happy' }), o14b = PS('holdUp', { prop: 'bagbrush282', at: 0.05, ex: 'shocked' }), o14c = PS('stand', { ex: 'curious' }), o14d = PS('point', { ex: 'curious', at: 0.05 });
-  const pp14 = ppm(KI, 'islandHead'), p14 = X.place(KI, [hh[0] - 40, hh[1] + 170, pp14], 'hero', 'sw282', o14a, 0.25, 1), pB = X.place(KI, [hh[0] + 250, hh[1] + 700, pp14], 'bro', 'sw282', o14c, 0.25, -1), z14 = X.headZ(p14, 290);
+  const o14a = PS('stand', { ex: 'happy' }), o14b = PS('holdUp', { prop: 'bagbrush282', at: 0.05, ex: 'shocked' }), o14c = PS('shrug', { ex: 'curious', at: 0.2 }), o14d = PS('shrug', { ex: 'curious', at: 0.05 });
+  const pp14 = ppm(KI, 'islandHead'), p14 = X.place(KI, [hh[0] - 40, hh[1] + 170, pp14], 'hero', 'sw282', o14a, 0.25, 1), pB = X.place(KI, [hh[0] + 250, hh[1] + 600, pp14], 'bro', 'sw282', o14c, 0.25, -1), z14 = X.headZ(p14, 290);
   const cx14 = (p14.hx + pB.hx) / 2;
   X.shot(KI, c13, END, { label: '14 PUNCHLINE: his little brother asks who took his toothbrush (hero holds the bagged brush)', cam: push(c13, END, cx14, p14.hy + 1.2 * p14.r, z14 * 0.97, 1.03),
-    people: [X.who('me', p14, [[c13 - 1, 'sw282', o14a], [tW, 'sw282', o14b]], { clipBelow: clipI }), { ...X.who('bro', pB, [[c13 - 1, 'sw282', o14c], [tA, 'sw282', o14d]], { clipBelow: clipI }), yaw: -0.3 }], fore: [layer(KI, 'island')] });
+    people: [X.who('me', p14, [[c13 - 1, 'sw282', o14a], [tW, 'sw282', o14b]], { clipBelow: clipI }), { ...X.who('bro', pB, [[c13 - 1, 'sw282', o14c]], { clipBelow: clipI }), yaw: -0.3 }], fore: [layer(KI, 'island')] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['tongue', 'er', 'date', 'breath', 'scrubs', 'gags', 'stomach', 'mom', 'toothpaste', 'scan', 'toothbrush', 'pull', 'mouth', 'brother'], yAt: () => 1480 });
   X.sf(w(4, 'gags') + 0.02, 'pop', -11); X.sf(w(4, 'stomach') + 0.05, 'thump', -10); X.sf(w(6, 'toothbrush') - 0.05, 'ding', -13); X.sf(w(7, 'pull') + 0.02, 'pop', -12); X.sf(w(8, 'toothbrush') - 0.02, 'boing', -12);
