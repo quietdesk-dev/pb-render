@@ -16,7 +16,7 @@ CAST.doc = { ...REAL_CAST.docA };
 CAST.nurse = { ...REAL_CAST.nurseA };
 const PS = (pose, o = {}) => ({ pose, ...o });
 const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
-ACTIONS.sw321 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (ex2 && t >= exAt) P.ex = ex2; return P; };
+ACTIONS.sw321 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, heave = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1) + heave * 0.1 * sin(t * 8); P.lean += heave * 0.05 * sin(t * 8); if (ex2 && t >= exAt) P.ex = ex2; return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -25,7 +25,7 @@ export default function spec() {
   const push = (t0, t1, x, y, z, k = 1.04) => { const a = cc(x, y, z), b = cc(x, y, z * k); return X.KC(t0, [[t0, ...a], [t1, ...b]]); };
   const c1 = w(1, 'he') - 0.05, c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c5b = w(5, 'and') - 0.05, c6 = L0(6), c7 = L0(7), c8 = L0(8), c9 = L0(9);
   // ---------- 1a FRAME 0 "This guy threw up so hard" (bath_m): bent over at the hips next to a bucket (nothing shown) ----------
-  const BM = 'bath_m', o1 = PS('bendOver', { at: 0.05, ex: 'pain' }), p1 = standOn(X, BM, 'mid', 'hero', 'sw321', o1, -1), z1 = X.headZ(p1, 300);
+  const BM = 'bath_m', o1 = PS('bendOver', { at: -0.35, ex: 'pain', heave: 1 }), p1 = standOn(X, BM, 'mid', 'hero', 'sw321', o1, -1), z1 = X.headZ(p1, 300);
   const bucket1 = (g, tl, v, t) => { const H = X.jointAt(p1, 'sw321', t - (-1), o1, 'CF'), D = X.jointAt(p1, 'sw321', t - (-1), o1, 'Hd'); B.bucketFx(g, D[0] - p1.f * 0.4 * p1.r, H[1] + 0.6 * p1.r, 1.5 * p1.r, ss((t + 0.2) / 0.2)); };
   X.shot(BM, 0, c1, { label: '1a he threw up so hard (frame 0: bathroom, bent over at the hips next to a bucket)', cam: push(0, c1, p1.hx + p1.f * 1.3 * p1.r, p1.hy + 2.2 * p1.r, z1 * 0.9, 1.04), people: [X.who('me', p1, [[-1, 'sw321', o1]])], fore: [bucket1] });
   // ---------- 1b "he almost died. Here's what happened." (er2_a, flash-forward): he sits on the ER bed, pale and scared ----------
@@ -55,7 +55,7 @@ export default function spec() {
   // ---------- 7 [board] "The doctor says it's very rare, but vomiting hard enough can do it." ----------
   X.board(B.tubeBoard, c7, c8, { label: '7 board: mouth, food tube, stomach; a small tear in the tube; VERY RARE', bg: '#16345A', diagram: false, cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
   // ---------- 8 "He gets treated right away and stays a few days." (er_adult_b): he lies in the hospital bed, calmer ----------
-  const EB = 'er_adult_b', o9 = PS('lieBed', { ex: 'tired' }), p9 = X.place(EB, 'head', 'hero', 'sw321', o9, 0.25, 1), z9 = X.headZ(p9, 300);
+  const EB = 'er_adult_b', o9 = PS('lieBed', { ex: 'worried', ex2: 'tired', exAt: 1.2, sw: 1.0 }), p9 = X.place(EB, 'head', 'hero', 'sw321', o9, 0.25, 1), z9 = X.headZ(p9, 300);
   X.shot(EB, c8, c9, { label: '8 treated right away, stays a few days (hospital bed: he lies back, calmer)', cam: push(c8, c9, p9.hx + 0.2 * p9.r, p9.hy + 1.5 * p9.r, z9, 1.04),
     people: [{ ...X.who('me', p9, [[c8 - 1, 'sw321', o9]], { clipBelow: p9.hy + 1.15 * p9.r }), front: true, yaw: 0.15 }], fore: [layer(EB, 'mid')] });
   // ---------- 9 THE PUNCHLINE "His first meal in the hospital is one ice chip." (clinic_c): the hero sits BIG, a nurse holds a tray with ONE ice chip; a zoom ring shows it ----------
