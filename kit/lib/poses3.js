@@ -62,8 +62,8 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       if (o.prop === 'box') { const C = [G[0] + 3, G[1] - 14]; P.mid = (g) => box(g, C); }
       return fin(P, 'kneelLift', o, { B: 'front', straight: 'FB' }); },
     // --- bend at the HIPS (legs planted, knees soft, the torso folds forward, the head goes down, the hands reach the shoes / the floor at o.to) ---
-    bendOver: (t, o) => { const P = A.stand(t); straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), k = ss((t - at0(o, 0.1)) / 0.7), br = sin(t * 1.4), to = o.to || [30, -20];
-      P.rx -= 16 * k; P.ry += 16 * k; P.lean = lerp(P.lean, 1.5 + 0.02 * br, k); P.head += 0.45 * k; P.ex = o.ex || 'focus'; legTo(P, 'F', fF); legTo(P, 'B', fB);   // hips back, knees bend a little, the feet stay put
+    bendOver: (t, o) => { const P = A.stand(t); straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), k = ss((t - at0(o, 0.1)) / 0.7), br = sin(t * 1.4), to = o.to || [34, -10];
+      P.rx -= 16 * k; P.ry += 26 * k; P.lean = lerp(P.lean, 1.45 + 0.02 * br, k); P.head -= 0.25 * k; P.ex = o.ex || 'focus'; legTo(P, 'F', fF); legTo(P, 'B', fB);   // hips back, knees bend a little, the feet stay put
       armTo2(P, 'F', restQ('F', t), [[to[0] - 6, to[1] - 2], PI / 2 - 0.2], k); armTo2(P, 'B', restQ('B', t, 1.7), [[to[0] - 3, to[1] - 17], PI / 2 - 0.1], k);
       P.hF = P.hB = k > 0.6 ? 'palm' : 'open'; return fin(P, 'bendOver', o, { B: k > 0.4 ? 'front' : 'auto', backOK: 'FB' }); },
     // --- STUCK bent at about 90 deg (the back locked): one hand on the lower back, the other hangs; o.walk = shuffles forward bent (o.rate, default 0.55) ---
@@ -74,7 +74,7 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       return fin(P, 'stuckBent', o, { backOK: 'B', straight: 'F', side: o.walk ? 'F' : '' }); },
     // --- one knee down, both hands at the shoe of the near foot (tying; P.shoeAt = the laces) ---
     tieShoe: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0)) / 0.5), br = sin(t * 1.6), lp = k * ss((t - at0(o, 0) - 0.5) / 0.3);
-      P.rx = -6; P.ry = -52 + 0.5 * br; P.lean = lerp(0.3, 1.15 + 0.02 * br, k); P.head = 0.35 * k; P.ex = o.ex || 'focus';
+      P.rx = -6; P.ry = -52 + 0.5 * br; P.lean = lerp(0.3, 1.05 + 0.02 * br, k); P.head = -0.05 * k; P.ex = o.ex || 'focus';
       P.lB = [0.12, -PI / 2 - 0.16, 0.6]; legTo(P, 'F', [P.rx + 30, 0]); const J = joints(P), L = [J.AF[0] + 6, J.AF[1] - 9]; P.shoeAt = L;
       const lx = 2.2 * cos(t * 2 * PI * 1.4) * lp, ly = 1.6 * sin(t * 2 * PI * 1.4) * lp;   // the loop-and-pull of tying
       armTo2(P, 'F', restQ('F', t), [[L[0] - 5 + lx, L[1] - 4 + ly], PI / 2 + 0.15], k); armTo2(P, 'B', restQ('B', t, 1.7), [[L[0] - 4 - lx, L[1] - 15 + ly], PI / 2 + 0.3], k);
@@ -105,7 +105,7 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       P.ry -= h; P.rx += roll; P.lean += 0.04 * wob; P.head -= 0.03 * wob; P.ex = o.ex || 'scared'; P.mouth = 0.15;
       const k = ss((t - at0(o, 0)) / 0.3), kr = o.reach ? ss((t - (o.reachAt ?? at0(o, 0))) / 0.45) : 0;
       armTo(P, 'B', restQ('B', t, 1.7), [-36, 24 - 3 * wob, -PI / 2 - 0.55], k, { backOK: 1 }); P.hB = 'spread';
-      const Q1 = [44, 8 + 4 * wob, PI / 2 + 0.35]; if (kr > 0) armTo(P, 'F', Q1, [14, -64, PI - 0.08], kr); else armTo(P, 'F', restQ('F', t), Q1, k);
+      const Q1 = [44, 8 + 4 * wob, PI / 2 + 0.35]; if (kr > 0) armTo(P, 'F', Q1, [48, -44, PI - 0.8], kr); else armTo(P, 'F', restQ('F', t), Q1, k);
       P.hF = kr > 0.5 ? 'palm' : 'spread';
       if (ch === 'desk') P.back.push((g) => deskChair(g, 4, h, roll, o.col)); else if (ch === 'kitchen') P.back.push((g) => W2.chair(g, 4, o.col)); P.chair = ch ? 1 : 0; P.onSeat = h;
       return fin(P, 'standOnChair', o, { backOK: 'B', straight: kr > 0.5 ? 'FB' : 'B' }); },
@@ -117,10 +117,10 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       P.lean += 0.07; P.ry += 1; P.ex = o.ex || 'determined';
       legTo(P, hurt, [P.rx - 8, -24]); P['l' + hurt][2] = 0.4;   // the hurt foot held up behind, knee bent
       if (o.walk) { const u = (t / T) % 1; legTo(P, good, [P.rx + 4 + D * (ss((u - 0.42) / 0.5) - ss((u - 0.4) / 0.6)), -6 * fsw]); }   // the good foot stays planted in the world, then swings through with the body
-      const Lc = 162, tip = { F: [P.rx + 30 + P._tipOff, -5 * lift], B: [P.rx + 12 + P._tipOff, -5 * lift] }, padN = { F: torsoPt(P, 13, -60), B: torsoPt(P, -11, -60) }, cr = {};
-      for (const sd of ['F', 'B']) { const T1 = tip[sd], q = padN[sd], d = hypot(q[0] - T1[0], q[1] - T1[1]) || 1, P0 = [T1[0] + (q[0] - T1[0]) * Lc / d, T1[1] + (q[1] - T1[1]) * Lc / d], G = [P0[0] + (T1[0] - P0[0]) * 0.42, P0[1] + (T1[1] - P0[1]) * 0.42];
+      const Lc = 162, GR = o.grip ?? 0.37, tip = { F: [P.rx + 30 + P._tipOff, -5 * lift], B: [P.rx + 12 + P._tipOff, -5 * lift] }, padN = { F: torsoPt(P, 13, -60), B: torsoPt(P, -11, -60) }, cr = {};
+      for (const sd of ['F', 'B']) { const T1 = tip[sd], q = padN[sd], d = hypot(q[0] - T1[0], q[1] - T1[1]) || 1, P0 = [T1[0] + (q[0] - T1[0]) * Lc / d, T1[1] + (q[1] - T1[1]) * Lc / d], G = [P0[0] + (T1[0] - P0[0]) * GR, P0[1] + (T1[1] - P0[1]) * GR];
         cr[sd] = [P0, T1]; putAt(P, sd, G, PI / 2 - 0.25); P['h' + sd] = 'grip'; }
-      P.back.push((g) => crutch(g, ...cr.B, 0.42, '#A9B2BC')); const mid0 = P.mid; P.mid = (g) => { if (mid0) mid0(g); crutch(g, ...cr.F); }; P.crutchTips = [cr.F[1], cr.B[1]];
+      P.back.push((g) => crutch(g, ...cr.B, GR, '#A9B2BC')); const mid0 = P.mid; P.mid = (g) => { if (mid0) mid0(g); crutch(g, ...cr.F, GR); }; P.crutchTips = [cr.F[1], cr.B[1]];
       return fin(P, 'crutches', o, { hideOK: 'B' }); },
     // --- both hands at the throat (choking): the elbows low, a shake, mouth open ---
     handsThroat: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0.1)) / 0.25), sh = (q) => 1.3 * sin(t * 19 + q) * k;
@@ -129,11 +129,11 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; const X = o.bx ?? 13, Y = o.by ?? 42; return [[Hd[0] + X * cos(a) - Y * sin(a) + 0.6 * sh(3), Hd[1] + X * sin(a) + Y * cos(a) + 0.6 * sh(4)], o.bh ?? -PI / 2 - 0.2]; }, k);
       P.hF = P.hB = k > 0.5 ? 'grip' : 'open'; if (o.seated) sitify(P, t, o);
       return fin(P, 'handsThroat', o, { B: k > 0.3 ? 'front' : 'auto', low: 'FB', lowK: k }); },
-    // --- pats a partner's back: the partner stands IN FRONT facing the same way (their back to you), hip o.to u ahead (default 34); o.dy = pat height (u, + = lower) ---
-    patBack: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0.1)) / 0.4), r = o.rate ?? 2.2, pat = k * 0.5 * (1 - cos(2 * PI * r * max(0, t - at0(o, 0.1) - 0.4))), to = o.to ?? 34;
+    // --- pats a partner's back: the partner stands IN FRONT facing the same way (their back to you), hip o.to u ahead (default 64); o.dy = pat height (u, + = lower) ---
+    patBack: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0.1)) / 0.4), r = o.rate ?? 2.2, pat = k * 0.5 * (1 - cos(2 * PI * r * max(0, t - at0(o, 0.1) - 0.4))), to = o.to ?? 64;
       P.lean += 0.07 * k; P.head += 0.08 * k; P.ex = o.ex || 'worried';
-      armTo(P, 'F', restQ('F', t), (Q) => [[to - 15 - 6 * pat, -148 + (o.dy ?? 0)], PI - 0.55], k); P.hF = k > 0.4 ? 'palm' : 'open'; rest(P, 'B', t, 1.7);
-      return fin(P, 'patBack', o); },
+      armTo(P, 'F', restQ('F', t), (Q) => [[to - 15 - 4 * pat, -142 + (o.dy ?? 0)], PI - 0.3], k); P.hF = k > 0.4 ? 'palm' : 'open'; rest(P, 'B', t, 1.7);
+      return fin(P, 'patBack', o, { low: 'F', lowK: k }); },
     // --- lying in bed holding a phone up over the chest (bedHead + clipBelow at the chin; bed.js draws the arms + the phone); o.drop = s: it falls onto the face ---
     lieBedPhone: (t, o) => { const P = A.bedHead(t, { ex: 'focus', lookAt: [[0, 0]], ...o }), td = o.drop, dk = td == null ? 0 : ss((t - td) / 0.22), hit = td == null ? 0 : max(0, 1 - (t - td - 0.22) / 0.9) * (t > td + 0.22 ? 1 : 0);
       P.lookUp = 0.35 * (1 - dk); P.head += 0.03 * (1 - dk); if (dk > 0) { P.ex = o.dropEx || (t > td + 0.22 ? 'pain' : 'shocked'); P.mouth = 0.5 * dk; P.mouthO = 1; P.head += 0.12 * hit * sin((t - td) * 30); }
@@ -141,14 +141,14 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       if (dk > 0) P.front.push((g) => { const Hd = headOf(P), r = 31, y = lerp(PHONE_BED.held, PHONE_BED.face, dk) * r; phoneBack(g, [Hd[0] + 0.5 * dk, Hd[1] + y], PHONE_BED.w * r, PHONE_BED.h * r, 0.25 * dk); });
       return fin(P, 'lieBedPhone', o, { F: 'hide', B: 'hide' }); },
     // --- the doctor bends over and squeezes a calf at o.to (actor-local u, default [46, -72]: a patient sitting on the exam table end) with both hands ---
-    docSqueeze: (t, o) => { const P = A.stand(t); straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), to = o.to || [46, -72], k = ss((t - at0(o, 0.1)) / 0.5), sq = k * max(0, sin(2 * PI * (o.rate ?? 0.9) * max(0, t - at0(o, 0.1) - 0.5))) ** 2;
-      P.rx -= 8 * k; P.ry += 12 * k; P.lean += 0.78 * k; P.head += 0.25 * k; P.ex = o.ex || 'focus'; legTo(P, 'F', fF); legTo(P, 'B', fB);   // hips back + knees bent, the feet stay planted
-      armTo(P, 'F', restQ('F', t), (Q) => [[to[0] - 5 + 1.2 * sq, to[1] + 2], PI / 2 + 0.3], k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => [[to[0] + 1 - 1.2 * sq, to[1] - 6], PI / 2 + 0.55], k);
+    docSqueeze: (t, o) => { const P = A.stand(t); straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), to = o.to || [64, -66], k = ss((t - at0(o, 0.1)) / 0.5), sq = k * max(0, sin(2 * PI * (o.rate ?? 0.9) * max(0, t - at0(o, 0.1) - 0.5))) ** 2;
+      P.rx -= 8 * k; P.ry += (o.dip ?? 22) * k; P.lean += (o.bend ?? 0.55) * k; P.head += 0.12 * k; P.ex = o.ex || 'focus'; legTo(P, 'F', fF); legTo(P, 'B', fB);   // hips back + knees bent, the feet stay planted
+      armTo2(P, 'F', restQ('F', t), (Q) => [[to[0] - 5 + 1.2 * sq, to[1] + 2], PI / 2 + 0.3], k); armTo2(P, 'B', restQ('B', t, 1.7), (Q) => [[to[0] - 9 - 1.2 * sq, to[1] - 3], PI / 2 + 0.55], k);
       P.hF = P.hB = k > 0.6 ? (sq > 0.3 ? 'grip' : 'palm') : 'open'; P.squeeze = sq;
-      return fin(P, 'docSqueeze', o, { B: k > 0.4 ? 'front' : 'auto' }); },
+      return fin(P, 'docSqueeze', o, { B: k > 0.4 ? 'front' : 'auto', straight: 'B' }); },
   });
   Object.assign(POSE_LIST, {
-    bendOver: 'bends at the HIPS, legs planted, the head down, the hands to the shoes / the floor (o.to = actor-local u, default [30, -8]); never use tilt for this',
+    bendOver: 'bends at the HIPS, legs planted, the head down, the hands to the shoes / the floor (o.to = actor-local u, default [34, -10]); never use tilt for this',
     stuckBent: 'stuck bent at ~90 deg, one hand on the lower back, the other hangs (o.walk = shuffles forward bent, o.rate)',
     tieShoe: 'one knee down, both hands at the near shoe, tying (P.shoeAt = the laces)',
     kneelLift: 'kneels on one knee and lifts with both hands (a partner\'s legs; prop: \'box\' draws a box) from the floor to chest height at o.at (o.to = how far ahead, u; P.liftAt = the hands)',
