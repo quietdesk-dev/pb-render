@@ -1,0 +1,607 @@
+{
+ "s339_001": {
+  "start": 0.0,
+  "end": 3.415,
+  "onsets": [],
+  "text": "This guy fell out of bed and needed the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "fell",
+    0.576,
+    0.726
+   ],
+   [
+    "out",
+    0.776,
+    0.826
+   ],
+   [
+    "of",
+    0.876,
+    0.926
+   ],
+   [
+    "bed",
+    1.001,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "needed",
+    1.451,
+    1.701
+   ],
+   [
+    "the",
+    1.726,
+    1.776
+   ],
+   [
+    "ER.",
+    2.126,
+    2.351
+   ],
+   [
+    "Here's",
+    2.726,
+    2.976
+   ],
+   [
+    "why.",
+    3.051,
+    3.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s339_002": {
+  "start": 3.415,
+  "end": 6.805,
+  "onsets": [],
+  "text": "He games late into the night, then finally falls asleep.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.701,
+    3.776
+   ],
+   [
+    "games",
+    3.826,
+    4.101
+   ],
+   [
+    "late",
+    4.176,
+    4.376
+   ],
+   [
+    "into",
+    4.401,
+    4.551
+   ],
+   [
+    "the",
+    4.576,
+    4.626
+   ],
+   [
+    "night,",
+    4.676,
+    4.86
+   ],
+   [
+    "then",
+    4.926,
+    5.076
+   ],
+   [
+    "finally",
+    5.176,
+    5.601
+   ],
+   [
+    "falls",
+    5.676,
+    5.951
+   ],
+   [
+    "asleep.",
+    6.001,
+    6.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s339_003": {
+  "start": 6.805,
+  "end": 9.885,
+  "onsets": [],
+  "text": "In the middle of a dream, he rolls right off the mattress.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    6.876,
+    6.976
+   ],
+   [
+    "the",
+    6.976,
+    7.026
+   ],
+   [
+    "middle",
+    7.076,
+    7.276
+   ],
+   [
+    "of",
+    7.351,
+    7.401
+   ],
+   [
+    "a",
+    7.401,
+    7.526
+   ],
+   [
+    "dream,",
+    7.526,
+    7.876
+   ],
+   [
+    "he",
+    7.951,
+    8.051
+   ],
+   [
+    "rolls",
+    8.126,
+    8.476
+   ],
+   [
+    "right",
+    8.551,
+    8.751
+   ],
+   [
+    "off",
+    8.776,
+    8.92
+   ],
+   [
+    "the",
+    8.951,
+    9.001
+   ],
+   [
+    "mattress.",
+    9.051,
+    9.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s339_004": {
+  "start": 9.885,
+  "end": 12.235,
+  "onsets": [],
+  "text": "He lands on his arm, and something cracks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.951,
+    10.026
+   ],
+   [
+    "lands",
+    10.076,
+    10.351
+   ],
+   [
+    "on",
+    10.376,
+    10.476
+   ],
+   [
+    "his",
+    10.501,
+    10.626
+   ],
+   [
+    "arm,",
+    10.701,
+    10.976
+   ],
+   [
+    "and",
+    11.026,
+    11.101
+   ],
+   [
+    "something",
+    11.151,
+    11.426
+   ],
+   [
+    "cracks.",
+    11.501,
+    11.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s339_005": {
+  "start": 12.235,
+  "end": 15.155,
+  "onsets": [],
+  "text": "His mom runs in, and he can't lift his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    12.301,
+    12.451
+   ],
+   [
+    "mom",
+    12.526,
+    12.876
+   ],
+   [
+    "runs",
+    12.926,
+    13.226
+   ],
+   [
+    "in,",
+    13.276,
+    13.476
+   ],
+   [
+    "and",
+    13.526,
+    13.601
+   ],
+   [
+    "he",
+    13.626,
+    13.701
+   ],
+   [
+    "can't",
+    13.751,
+    14.001
+   ],
+   [
+    "lift",
+    14.051,
+    14.226
+   ],
+   [
+    "his",
+    14.251,
+    14.376
+   ],
+   [
+    "arm.",
+    14.426,
+    14.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s339_006": {
+  "start": 15.155,
+  "end": 18.525,
+  "onsets": [],
+  "text": "In the car, he holds his arm and tries to explain.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    15.464,
+    15.564
+   ],
+   [
+    "the",
+    15.564,
+    15.614
+   ],
+   [
+    "car,",
+    15.689,
+    15.964
+   ],
+   [
+    "he",
+    16.039,
+    16.114
+   ],
+   [
+    "holds",
+    16.164,
+    16.464
+   ],
+   [
+    "his",
+    16.489,
+    16.614
+   ],
+   [
+    "arm",
+    16.689,
+    16.964
+   ],
+   [
+    "and",
+    16.989,
+    17.064
+   ],
+   [
+    "tries",
+    17.114,
+    17.41
+   ],
+   [
+    "to",
+    17.464,
+    17.489
+   ],
+   [
+    "explain.",
+    17.589,
+    18.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s339_007": {
+  "start": 18.525,
+  "end": 21.035,
+  "onsets": [],
+  "text": "At the ER, the X-ray shows a clean break.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.589,
+    18.664
+   ],
+   [
+    "the",
+    18.689,
+    18.789
+   ],
+   [
+    "ER,",
+    18.864,
+    19.289
+   ],
+   [
+    "the",
+    19.339,
+    19.439
+   ],
+   [
+    "X-ray",
+    19.514,
+    19.989
+   ],
+   [
+    "shows",
+    20.064,
+    20.264
+   ],
+   [
+    "a",
+    20.289,
+    20.339
+   ],
+   [
+    "clean",
+    20.414,
+    20.689
+   ],
+   [
+    "break.",
+    20.739,
+    21.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s339_008": {
+  "start": 21.035,
+  "end": 23.545,
+  "onsets": [],
+  "text": "A friend visits and asks how it happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.414,
+    21.464
+   ],
+   [
+    "friend",
+    21.539,
+    21.814
+   ],
+   [
+    "visits",
+    21.889,
+    22.264
+   ],
+   [
+    "and",
+    22.289,
+    22.364
+   ],
+   [
+    "asks",
+    22.439,
+    22.714
+   ],
+   [
+    "how",
+    22.764,
+    22.914
+   ],
+   [
+    "it",
+    22.939,
+    22.989
+   ],
+   [
+    "happened.",
+    23.039,
+    23.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s339_009": {
+  "start": 23.545,
+  "end": 28.15,
+  "onsets": [],
+  "text": "He says, \"Skydiving.\" His mom walks in and says, \"He fell out of bed.\"",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.614,
+    23.689
+   ],
+   [
+    "says,",
+    23.764,
+    24.12
+   ],
+   [
+    "\"Skydiving.\"",
+    24.314,
+    25.01
+   ],
+   [
+    "His",
+    25.464,
+    25.589
+   ],
+   [
+    "mom",
+    25.664,
+    25.989
+   ],
+   [
+    "walks",
+    26.039,
+    26.289
+   ],
+   [
+    "in",
+    26.364,
+    26.464
+   ],
+   [
+    "and",
+    26.489,
+    26.564
+   ],
+   [
+    "says,",
+    26.639,
+    26.964
+   ],
+   [
+    "\"He",
+    27.039,
+    27.114
+   ],
+   [
+    "fell",
+    27.189,
+    27.364
+   ],
+   [
+    "out",
+    27.464,
+    27.539
+   ],
+   [
+    "of",
+    27.614,
+    27.664
+   ],
+   [
+    "bed.\"",
+    27.739,
+    28.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
