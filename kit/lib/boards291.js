@@ -92,14 +92,16 @@ export function nickBoard(g, u, o = {}) { const sk = o.skin || '#E0A47A';
   // a big magnified ring-free caption bar is not used: the picture explains itself
   vig(g, 0.34, 520, 1300); grain(g, u); }
 
-// ---------- the chin in profile (for the bump boards): facing right ----------
+// ---------- the face, front view (for the bump boards): an egg with eyes, nose, mouth; the chin is at the bottom ----------
 function chinProfile(g, sk, cx, cy, s = 1) { g.save(); g.translate(cx, cy); g.scale(s, s);
-  g.beginPath(); g.moveTo(-430, -520); g.lineTo(-430, 200); g.quadraticCurveTo(-300, 520, 0, 560); g.quadraticCurveTo(250, 590, 330, 470); g.quadraticCurveTo(380, 330, 360, 160); g.quadraticCurveTo(350, 60, 420, -10); g.lineTo(430, -520); g.closePath();
-  g.fillStyle = sk; g.fill(); g.lineWidth = 18; g.lineJoin = 'round'; g.strokeStyle = INK; g.stroke(); g.strokeStyle = INK; g.lineWidth = 16; g.lineCap = 'round'; g.beginPath(); g.moveTo(330, -120); g.quadraticCurveTo(405, -90, 440, -40); g.stroke(); g.restore(); }
+  g.fillStyle = INK; ell(g, 0, 0, 430 + 12, 560 + 12); g.fill(); g.fillStyle = sk; ell(g, 0, 0, 430, 560); g.fill();
+  for (const sd of [-1, 1]) { g.fillStyle = INK; ell(g, sd * 150, -170, 70, 80); g.fill(); g.fillStyle = '#FFFFFF'; ell(g, sd * 150, -170, 60, 70); g.fill(); g.fillStyle = INK; ell(g, sd * 150, -158, 28, 32); g.fill(); }
+  g.strokeStyle = INK; g.lineWidth = 18; g.lineCap = 'round'; g.beginPath(); g.moveTo(-30, 20); g.quadraticCurveTo(0, 60, 40, 24); g.stroke();   // the nose
+  g.beginPath(); g.moveTo(-160, 230); g.quadraticCurveTo(0, 330, 160, 230); g.stroke(); g.restore(); }
 // ---------- 3. bumpBoard: the chin swells, soft throb rings ----------
 export function bumpBoard(g, u, o = {}) { const sk = o.skin || '#E0A47A';
-  bgf(g, '#F2926A', '#8A2A4A', 540, 900); const cx = 540, cy = 900; chinProfile(g, sk, cx, cy, 1.15);
-  const k = ss(u / 1.1), bx = cx + 230, by = cy + 560 * 1.15 - 20, R = 40 + 150 * k;
+  bgf(g, '#F2926A', '#8A2A4A', 540, 900); const cx = 540, cy = 800; chinProfile(g, sk, cx, cy, 1);
+  const k = ss(u / 1.1), bx = cx + 90, by = cy + 560 - 15, R = 40 + 150 * k;
   if (k > 0.2) for (let i = 0; i < 3; i++) { const ph = ((u * 1.2 + i / 3) % 1); g.strokeStyle = `rgba(255,255,255,${0.35 * (1 - ph)})`; g.lineWidth = 12; g.beginPath(); g.arc(bx, by, R * (1.15 + 0.8 * ph), 0, 7); g.stroke(); }
   g.fillStyle = INK; ell(g, bx, by, R + 12, R * 0.92 + 12); g.fill(); g.fillStyle = BUMP; ell(g, bx, by, R, R * 0.92); g.fill(); g.fillStyle = BUMP2; ell(g, bx - 0.2 * R, by - 0.25 * R, 0.6 * R, 0.4 * R); g.fill(); g.fillStyle = 'rgba(255,255,255,0.7)'; ell(g, bx - 0.4 * R, by - 0.42 * R, 0.2 * R, 0.12 * R, -0.5); g.fill();
   vig(g, 0.34, 520, 1300); grain(g, u); }
@@ -115,8 +117,8 @@ export function grapeBoard(g, u, o = {}) { const sk = o.skin || '#E0A47A';
   g.restore(); vig(g, 0.34, 520, 1300); grain(g, u); }
 // ---------- 5. drainBoard: the bump shrinks, a clean gauze pad slides over it, a green check ----------
 export function drainBoard(g, u, o = {}) { const sk = o.skin || '#E0A47A';
-  bgf(g, '#7ADBC8', '#1E6E86', 540, 900); const cx = 540, cy = 900; chinProfile(g, sk, cx, cy, 1.15);
-  const sh = ss((u - 0.1) / 0.55), bx = cx + 230, by = cy + 560 * 1.15 - 20, R = 190 - 140 * sh;
+  bgf(g, '#7ADBC8', '#1E6E86', 540, 900); const cx = 540, cy = 800; chinProfile(g, sk, cx, cy, 1);
+  const sh = ss((u - 0.1) / 0.55), bx = cx + 90, by = cy + 560 - 15, R = 190 - 140 * sh;
   g.fillStyle = INK; ell(g, bx, by, R + 12, R * 0.92 + 12); g.fill(); g.fillStyle = BUMP; ell(g, bx, by, R, R * 0.92); g.fill(); g.fillStyle = BUMP2; ell(g, bx - 0.2 * R, by - 0.25 * R, 0.6 * R, 0.4 * R); g.fill();
   // the gauze pad slides in from the right and covers it
   const pk = ss((u - 0.6) / 0.45); if (pk > 0) { g.save(); g.translate(lerp(520, 0, pk), 0); g.fillStyle = INK; rr(g, bx - 175, by - 125, 350, 250, 36); g.fill(); g.fillStyle = '#F7F3EA'; rr(g, bx - 160, by - 110, 320, 220, 28); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, bx - 100, by - 70, 200, 140, 18); g.fill(); g.strokeStyle = 'rgba(160,130,90,0.55)'; g.lineWidth = 8; g.strokeRect(bx - 100, by - 70, 200, 140); g.restore(); }

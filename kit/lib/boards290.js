@@ -25,7 +25,7 @@ export function ringArt(g, cx, cy, R, a = 1) { g.save(); g.globalAlpha *= a; g.l
   g.fillStyle = 'rgba(255,255,255,0.55)'; g.beginPath(); g.moveTo(cx - gr * 0.6, gy - gr * 0.45); g.lineTo(cx - gr * 0.1, gy - gr * 0.45); g.lineTo(cx - gr * 0.35, gy + gr * 0.2); g.closePath(); g.fill();
   g.restore(); }
 // held prop: a ring ~1.5 in across (cartoon size so it reads on a phone)
-addProp('ring290', 1.9, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { ringArt(g, 0, 0, 4); } });
+addProp('ring290', 3.0, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { ringArt(g, 0, 0, 4); } });
 // the ring cutter: a hand grip + a stem with a small round saw blade at the tip (tip = +y, like the kit's syringe)
 addProp('cutter290', 7.5, 'h', { rot: 0, use: [0, 11], draw(g) {
   g.lineJoin = 'round'; g.beginPath(); g.roundRect(-1.9, -8, 3.8, 10, 1.4); g.fillStyle = '#E8473B'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#120E18'; g.stroke();

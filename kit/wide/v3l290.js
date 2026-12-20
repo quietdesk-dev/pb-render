@@ -2,7 +2,7 @@
 // no same pose back to back, no framing used twice. Models: v3l288.js, v3l287.js.
 // Shots (who: pose): 1a living_a_party hero holdUp ring (frame 0, zoom ring) | 1b clinic_a hero sitChair pain (flash) | 2a living_b_party hero holdUp ring | 2b board ring pushed on | 3 bath_m hero winceHand (tugs) |
 //   4a board pull + twist | 4b bed_teen_a hero shrug (seated, finger swells, zoom ring) | 5a kitchen_e hero holdUp swollen finger (zoom ring) | 5b kitchen_a friend shocked | 6a board soap/ice/butter |
-//   6b bath_s hero winceHand (seated) | 7a clinic_b doc docTool (cutter) | 7b clinic_c CLOSE hero holdUp (seated) + doc cutter at the ring | 8a street_c hero wave | 8b board finger bends | 9 kitchen_b hero holdUp ring BIG + gumball machine zoom ring.
+//   6b bath_s hero winceHand (seated) | 7a clinic_b doc docTool (cutter) | 7b clinic_c CLOSE hero holdUp (seated) + doc cutter at the ring | 8a street_c hero talk | 8b board finger bends | 9 kitchen_b hero holdUp ring BIG + gumball machine zoom ring.
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards290.js';
@@ -24,9 +24,9 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   // zoom ring beside a joint, pushed clear of the head(s): never over a face. inner(g, r) draws in the circle (origin = centre).
-  const zoomAt = (p, act, o, t0, inner, { on = 0, rk = 0.8, dxk = 1.05, dyk = 0.5, joint = 'CF', others = [], dir = 0, xmax = 1e9 } = {}) => (g, a, b, t) => {
+  const zoomAt = (p, act, o, t0, inner, { on = 0, rk = 0.8, dxk = 1.05, dyk = 0.5, joint = 'CF', others = [], dir = 0, cam = null } = {}) => (g, a, b, t) => {
     const k = on == null ? 1 : ss((t - on) / 0.25); if (k <= 0) return;
-    const H = X.jointAt(p, act, t - t0, o, joint), r = rk * p.r, d = dir || (H[0] >= p.hx ? 1 : -1); let cx = min(H[0] + d * dxk * p.r, xmax), cy = H[1] + dyk * p.r;
+    const H = X.jointAt(p, act, t - t0, o, joint), r = rk * p.r, d = dir || (H[0] >= p.hx ? 1 : -1); const xmax = cam ? cam[0] + 540 / (cam[1] * 1.08) - r - 24 : 1e9, xmin = cam ? cam[0] - 540 / (cam[1] * 1.08) + r + 24 : -1e9; let cx = max(xmin, min(H[0] + d * dxk * p.r, xmax)), cy = H[1] + dyk * p.r;
     const heads = [p, ...others], far = () => heads.every((h) => hypot(cx - h.hx, cy - h.hy) > 1.35 * h.r + r * 1.05); for (let i = 0; i < 40 && !far(); i++) cy += 0.1 * p.r;
     g.save(); g.translate(cx, cy); g.scale(k, k); g.beginPath(); g.arc(0, 0, r, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(0, 0, r * 0.93, 0, 7); g.fillStyle = '#FFF4D6'; g.fill();
     g.save(); g.beginPath(); g.arc(0, 0, r * 0.93, 0, 7); g.clip(); inner(g, r * 0.93, t); g.restore(); g.restore(); };
@@ -39,7 +39,7 @@ export default function spec() {
   // ---------- V1a FRAME 0 "This guy tried on a ring" (living_a_party): on the couch he holds the little ring up, a big zoom ring beside it ----------
   const LA = 'living_a_party', o1 = PS('holdUp', { prop: 'ring290', at: 0.15, ex: 'happy', seated: 1, furn: false }), q1 = seated(LA, 'couchHip', 'hero', 'rock290', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
   X.shot(LA, 0, c1, { label: '1a he holds up a tiny ring at the party (frame 0, zoom ring on the ring)', cam: push(0, c1, p1.hx + 0.1 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-1, 'rock290', q1.o]])],
-    fore: [layer(LA, 'table'), zoomAt(p1, 'rock290', q1.o, -1, (g, r) => B.ringArt(g, 0, r * 0.12, r * 0.52), { on: null, dxk: 1.35, dyk: 0.2 })] });
+    fore: [layer(LA, 'table'), zoomAt(p1, 'rock290', q1.o, -1, (g, r) => B.ringArt(g, 0, r * 0.12, r * 0.52), { on: null, dxk: 1.35, dyk: 0.2, cam: [p1.hx + 0.1 * p1.r, z1 * 0.97] })] });
   // ---------- V1b "and almost lost his finger." (clinic_a flash-forward): on the exam table, sore ----------
   const CA = 'clinic_a', o2 = PS('sitChair', { furn: false, ex: 'pain', at: 0.1 }), q2 = seated(CA, 'patHip', 'hero', 'sw290', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 380);
   X.shot(CA, c1, c2, { label: '1b almost lost his finger (flash-forward: on the clinic table, worried)', cam: push(c1, c2, p2.hx - 0.6 * p2.r, p2.hy + 2.0 * p2.r, z2 * 0.97, 1.05), people: [X.who('me', p2, [[c1 - 1, 'sw290', q2.o]])] });
@@ -56,14 +56,14 @@ export default function spec() {
   // ---------- V4b "and his finger starts to swell." (bed_teen_a): on the bed edge, shrugs at the hand; a zoom ring shows the finger puffing ----------
   const BA = 'bed_teen_a', o5 = PS('shrug', { at: 0.2, hold: 1.4, ex: 'worried', seated: 1, furn: false }), q5 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw290', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 400);
   X.shot(BA, c6, c7, { label: '4b his finger starts to swell (on the bed edge; a zoom ring shows the puffy finger)', cam: push(c6, c7, p5.hx + 0.2 * p5.r, p5.hy + 1.3 * p5.r, z5 * 0.97, 1.05), people: [X.who('me', p5, [[c6 - 1, 'sw290', q5.o]])],
-    fore: [zoomAt(p5, 'sw290', q5.o, c6 - 1, (g, r, t) => B.puffFinger(g, r, SK, ss((t - tSwell) / 0.8)), { on: tSwell - 0.2, dxk: 1.4, dyk: 0.2 })] });
+    fore: [zoomAt(p5, 'sw290', q5.o, c6 - 1, (g, r, t) => B.puffFinger(g, r, SK, ss((t - tSwell) / 0.8)), { on: tSwell - 0.2, dxk: 1.4, dyk: 0.2, cam: [p5.hx + 0.2 * p5.r, z5 * 0.97] })] });
   // ---------- V5a "The more it swells," (kitchen_e): he holds up the swollen finger; a zoom ring shows the ring squeezing ----------
   const KE = 'kitchen_e', o6 = PS('holdUp', { at: 0.1, ex: 'worried' }), p6 = X.place(KE, 'fridgeHead', 'hero', 'sw290', o6, 0.25, 1), z6 = X.headZ(p6, 400);
   X.shot(KE, c7, c8, { label: '5a the more it swells (he holds up the swollen finger; zoom ring: the ring squeezing)', cam: push(c7, c8, p6.hx - 0.1 * p6.r, p6.hy + 1.3 * p6.r, z6 * 0.95, 1.06), people: [X.who('me', p6, [[c7 - 1, 'sw290', o6]])],
-    fore: [ringOn(p6, 'sw290', o6, c7 - 1), zoomAt(p6, 'sw290', o6, c7 - 1, (g, r) => B.puffFinger(g, r, SK, 1), { on: c7 + 0.1, dxk: 1.5, dyk: 0.25 })] });
+    fore: [ringOn(p6, 'sw290', o6, c7 - 1), zoomAt(p6, 'sw290', o6, c7 - 1, (g, r) => B.puffFinger(g, r, SK, 1), { on: c7 + 0.1, dxk: 1.5, dyk: 0.25, cam: [p6.hx - 0.1 * p6.r, z6 * 0.95] })] });
   // ---------- V5b "the tighter the ring squeezes." (kitchen_a): a friend reacts, shocked ----------
-  const KA = 'kitchen_a', o7 = PS('shocked', { at: 0.1, ex: 'shocked' }), p7 = standOn(X, KA, 'counter', 'pal', 'sw290', o7, -1), z7 = X.headZ(p7, 380);
-  X.shot(KA, c8, c9, { label: '5b the tighter the ring squeezes (a friend watches, shocked)', cam: push(c8, c9, p7.hx, p7.hy + 1.45 * p7.r, z7 * 0.96, 1.05), people: [X.who('pal', p7, [[c8 - 1, 'sw290', o7]])] });
+  const KA = 'kitchen_a', o7 = PS('shocked', { at: 0.1, ex: 'shocked' }), p7 = standOn(X, KA, 'counter', 'pal', 'sw290', o7, -1), z7 = X.headZ(p7, 440);
+  X.shot(KA, c8, c9, { label: '5b the tighter the ring squeezes (a friend watches, shocked)', cam: push(c8, c9, p7.hx - 0.2 * p7.r, p7.hy + 1.1 * p7.r, z7 * 0.96, 1.05), people: [X.who('pal', p7, [[c8 - 1, 'sw290', o7]])] });
   // ---------- V6a [board] "Soap, ice, and butter" ----------
   X.board(B.homeBoard, c9, c10, { label: "6a board: soap, ice and butter each try; the ring stays (red X)", bg: '#7A4A12', diagram: false, o: { skin: SK, dur: c10 - c9 }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.04]], false) });
   // ---------- V6b "don't move it at all." (bath_s): on the lid he winces at his hand ----------
@@ -77,18 +77,18 @@ export default function spec() {
   const q10h = seated(KC, 'patHip', 'hero', 'sw290', o10h, 1), pH2 = q10h.p;
   const HA = X.jointAt(pH2, 'sw290', 1.0, q10h.o, 'CF'), docKey0 = pt(KC, 'docHip'), q10d0 = seated(KC, 'docHip', 'doc', 'sw290', o10d, -1), DH = X.jointAt(q10d0.p, 'sw290', 1.0, q10d0.o, 'CF');
   const shift = HA[0] - DH[0] + 0.15 * pH2.r, q10d = seated(KC, [docKey0[0] + shift, docKey0[1], ppm(KC, 'docHip')], 'doc', 'sw290', o10d, -1), pD2 = q10d.p;
-  const cx10 = (pH2.hx + pD2.hx) / 2, cy10 = pH2.hy + 2.0 * pH2.r, z10 = X.headZ(pH2, 400);
+  const cx10 = pH2.hx + 0.9 * pH2.r, cy10 = pH2.hy + 2.0 * pH2.r, z10 = X.headZ(pH2, 400);
   X.shot(KC, c12, c13, { label: '7b the doctor cuts the ring off with a tiny saw (clinic CLOSE: the cutter at the ring on his finger)', cam: push(c12, c13, cx10, cy10, z10 * 0.95, 1.08),
     people: [{ ...X.who('me', pH2, [[c12 - 1, 'sw290', q10h.o]]), yaw: 0.5 }, { ...X.who('doc', pD2, [[c12 - 1, 'sw290', q10d.o]]), yaw: 0.5 }], fore: [ringOn(pH2, 'sw290', q10h.o, c12 - 1)] });
   // ---------- V8a "His finger finally shrinks," (street_c): he walks out and wiggles his hand in a wave ----------
-  const SC = 'street_c', o11 = PS('wave', { at: 0.1, ex: 'happy' }), p11 = standOn(X, SC, 'walk', 'hero', 'sw290', o11, -1), z11 = X.headZ(p11, 460);
-  X.shot(SC, c13, c14, { label: '8a his finger finally shrinks (outside, he waves the hand, no ring)', cam: push(c13, c14, p11.hx, p11.hy + 0.7 * p11.r, z11 * 0.97, 1.05), people: [X.who('me', p11, [[c13 - 1, 'sw290', o11]])] });
+  const SC = 'street_c', o11 = PS('talk', { beats: [0.3, 0.9, 1.5], ex: 'happy' }), p11 = standOn(X, SC, 'walk', 'hero', 'sw290', o11, -1), z11 = X.headZ(p11, 400);
+  X.shot(SC, c13, c14, { label: '8a his finger finally shrinks (outside, gesturing with the free hand, no ring)', cam: push(c13, c14, p11.hx, p11.hy + 0.7 * p11.r, z11 * 0.97, 1.05), people: [X.who('me', p11, [[c13 - 1, 'sw290', o11]])] });
   // ---------- V8b [board] "and he can bend it again." ----------
   X.board(B.bendBoard, c14, c15, { label: '8b board: the finger bends and straightens easily; the ring is off', bg: '#1A5A4A', diagram: false, o: { skin: SK }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 975, 1.05]], false) });
   // ---------- V9 THE PUNCHLINE "The ring cost a quarter, from a gumball machine." (kitchen_b): he holds the cut ring up BIG; a zoom ring shows the gumball machine with a quarter ----------
-  const KB = 'kitchen_b', o12 = PS('holdUp', { prop: 'ring290', seated: 1, furn: false, at: 0.05, ex: 'flat' }), q12 = seated(KB, 'seatHip', 'hero', 'sw290', o12, 1), p12 = q12.p, z12 = X.headZ(p12, 400);
+  const KB = 'kitchen_b', o12 = PS('holdUp', { prop: 'ring290', seated: 1, furn: false, at: 0.05, ex: 'happy' }), q12 = seated(KB, 'seatHip', 'hero', 'sw290', o12, 1), p12 = q12.p, z12 = X.headZ(p12, 400);
   X.shot(KB, c15, END, { label: '9 PUNCHLINE: he holds up the cut ring, big; zoom ring: the gumball machine and a quarter', cam: push(c15, END, p12.hx + 0.3 * p12.r, p12.hy + 1.4 * p12.r, z12 * 0.95, 1.07), people: [X.who('me', p12, [[c15 - 1, 'sw290', q12.o]])],
-    fore: [layer(KB, 'mid'), zoomAt(p12, 'sw290', q12.o, c15 - 1, (g, r) => B.gumballMachine(g, 0, r * 0.78, r * 0.0062), { on: w(9, 'quarter') - 0.1, rk: 0.95, dxk: 1.7, dyk: 0.35 })] });
+    fore: [layer(KB, 'mid'), zoomAt(p12, 'sw290', q12.o, c15 - 1, (g, r) => B.gumballMachine(g, 0, r * 0.78, r * 0.0062), { on: w(9, 'quarter') - 0.1, rk: 0.95, dxk: 1.7, dyk: 0.35, cam: [p12.hx + 0.3 * p12.r, z12 * 0.95] })] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['ring', 'finger', 'party', 'swell', 'tighter', 'squeezes', 'soap', 'ice', 'butter', 'ER', 'doctor', 'saw', 'shrinks', 'bend', 'quarter', 'gumball'], yAt: () => 1480 });
   X.sf(w(2, 'jams'), 'pop', -12); X.sf(w(3, 'slides') + 0.1, 'pop', -13); X.sf(w(4, 'pulls') + 0.05, 'tick', -12); X.sf(w(5, 'squeezes') - 0.05, 'thump', -11); X.sf(w(7, 'cuts'), 'ding', -12); X.sf(w(8, 'bend') - 0.05, 'pop', -12); X.sf(w(9, 'quarter') - 0.05, 'boing', -12);
