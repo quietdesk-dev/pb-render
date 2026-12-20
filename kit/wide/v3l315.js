@@ -32,7 +32,7 @@ export default function spec() {
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c3b = w(3, 'spot') - 0.05, c4b = w(4, 'and') - 0.05, c5 = L0(5), c5b = w(5, 'and') - 0.05, c6 = L0(6), c6b = w(6, 'him') - 0.05,
     c7 = L0(7), c7b = w(7, 'rarely') - 0.05, c8 = L0(8), c8b = w(8, 'an') - 0.05, c9 = L0(9), c9b = w(9, 'and') - 0.05, c9c = w(9, "'why") - 0.05;
   // ---------- 1a FRAME 0 "This guy plucked a nose hair" (bath_m): at the mirror the tweezers are at his nostril, he yanks, then winces ----------
-  const BM = 'bath_m', k1 = -0.5, o1 = PS('drink', { prop: 'tweez315', at: 0, sip: 0.4, tipA: 0, ex: 'focus', ex2: 'pain', exAt: 0.95, sw: 0.4 }), p1 = standOn(X, BM, 'mir', 'hero', 'sw315', o1, 1), z1 = X.headZ(p1, 330);
+  const BM = 'bath_m', k1 = -0.5, o1 = PS('drink', { prop: 'tweez315', at: 0, sip: 0.4, ex: 'focus', ex2: 'pain', exAt: 0.95, sw: 0.4 }), p1 = standOn(X, BM, 'mir', 'hero', 'sw315', o1, 1), z1 = X.headZ(p1, 330);
   X.shot(BM, 0, c1, { label: '1a he plucked a nose hair (frame 0: bathroom mirror, tweezers at his nostril, a yank, a wince)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05),
     people: [X.who('me', p1, [[k1, 'sw315', o1]])], fore: [layer(BM, 'vanity')] });
   // ---------- 1b "and needed the hospital. Here's why." (er2_c flash-forward): in the ER bed, a red puffy nose ----------
@@ -41,7 +41,7 @@ export default function spec() {
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw315', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   X.tops(c1, c2, [nose(p2, 'sw315', o2, c1 - 1, () => 1, true)]);
   // ---------- 2 "One long nose hair bugs him, so he yanks it out." (bed_teen_a): on the bed edge, tweezers up to his nose, a yank on "yanks" ----------
-  const BA = 'bed_teen_a', k2 = c2 - 0.3, y2 = w(2, 'yanks'), o3 = PS('drink', { prop: 'tweez315', seated: 1, furn: false, at: 4.1 - k2, sip: y2 - 0.08 - k2 - (4.1 - k2) - 0.5, tipA: 0, ex: 'focus', ex2: 'pain', exAt: y2 - k2, sw: 0.4 });
+  const BA = 'bed_teen_a', k2 = c2 - 0.3, y2 = w(2, 'yanks'), o3 = PS('drink', { prop: 'tweez315', seated: 1, furn: false, at: 4.1 - k2, sip: y2 - 0.08 - k2 - (4.1 - k2) - 0.5, ex: 'focus', ex2: 'pain', exAt: y2 - k2, sw: 0.4 });
   const q3 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw315', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 330);
   X.shot(BA, c2, c3, { label: '2 one long nose hair bugs him, so he yanks it out (bed edge: tweezers at the nose, a yank on "yanks")', cam: push(c2, c3, p3.hx + 0.4 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('me', p3, [[k2, 'sw315', q3.o]])], fore: [layer(BA, 'mid')] });
@@ -63,7 +63,7 @@ export default function spec() {
     people: [{ ...X.who('me', p6, [[c5 - 1, 'sw315', o6]], { clipBelow: p6.hy + 1.5 * p6.r }), front: true }], fore: [layer(BB, 'blanket')] });
   X.tops(c5, c5b, [nose(p6, 'sw315', o6, c5 - 1, (t) => 1.1 + 0.3 * ss((t - c5) / 1.5), true)]);
   // ---------- 5b "and he has a fever and a headache." (kitchen_b): at the table, both hands on his head ----------
-  const KB = 'kitchen_b', o7 = PS('drink', { prop: 'thermo315', seated: 1, furn: false, at: 0.1, sip: 1.2, tipA: 0, ex: 'pain', sw: 0.3 }), q7 = seated(KB, 'seatHip', 'hero', 'sw315', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 330);
+  const KB = 'kitchen_b', o7 = PS('drink', { prop: 'thermo315', seated: 1, furn: false, at: 0.1, sip: 1.2, ex: 'pain', sw: 0.3 }), q7 = seated(KB, 'seatHip', 'hero', 'sw315', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 330);
   X.shot(KB, c5b, c6, { label: '5b he has a fever and a headache (kitchen table: a thermometer in his mouth, a red swollen nose, pained)', cam: push(c5b, c6, p7.hx + 0.3 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05),
     people: [X.who('me', p7, [[c5b - 1, 'sw315', q7.o]])] });
   X.tops(c5b, c6, [nose(p7, 'sw315', q7.o, c5b - 1, () => 1.3)]);
