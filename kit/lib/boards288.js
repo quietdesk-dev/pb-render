@@ -23,7 +23,7 @@ function cubeArt(g, x, y, s, rot = 0, a = 1) {
   g.strokeStyle = '#FFFFFF'; g.lineWidth = 9; g.lineCap = 'round'; g.beginPath(); g.moveTo(-38, -22); g.lineTo(-38, -38); g.lineTo(-22, -38); g.stroke();
   g.restore();
 }
-addProp('iceCube288', 1.2, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.save(); g.scale(0.05, 0.05); cubeArt(g, 0, 0, 1, 0.25); g.restore(); } });
+addProp('iceCube288', 2.6, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.save(); g.scale(0.05, 0.05); cubeArt(g, 0, 0, 1, 0.25); g.restore(); } });
 // a clear plastic cup, three-quarters full of ice cubes (side view), like the kit's cup
 addProp('iceCup288', 5.2, 'h', { rot: -PI / 2, use: [-4.6, -6.5], band: 7, draw(g) {
   g.lineJoin = 'round'; g.beginPath(); g.moveTo(-5, -6.5); g.lineTo(5, -6.5); g.lineTo(3.9, 6.5); g.lineTo(-3.9, 6.5); g.closePath(); g.fillStyle = 'rgba(190,230,250,0.92)'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#120E18'; g.stroke();

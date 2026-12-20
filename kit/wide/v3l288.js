@@ -1,7 +1,7 @@
 // kit/wide/v3l288.js (W6o 12-20, K2/K3): s288 "What If You Chewed Ice All Day". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice. Models: v3l284.js, v3l286.js, v3l287.js.
-// Shots (hero pose): 1 living_a eat(ice cube) (frame 0) | 2 clinic_a sitChair pain (flash) | 3 class_a eat(ice) | 4 car_ps holdCup(cup of ice) | 5 bed_teen_a_dark eat(ice) -> shrug (tired) |
-//   6 kitchen_b eat(sandwich) | 7 board tooth crack + pain bolt | 8 clinic_c WIDE two-shot hero thinking + dentist talk | 9 board cracks grow | 10 clinic_c CLOSE hero sitChair + dentist docTool(syringe) |
+// Shots (hero pose): 1 living_a eat(ice cube) (frame 0) | 2 clinic_a sitChair pain (flash) | 3 class_a eat(ice) | 4 car_ps drink(cup of ice) | 5 bed_teen_a_dark eat(ice) -> shrug (tired) |
+//   6 kitchen_b eat(sandwich) | 7 board tooth crack + pain bolt | 8 clinic_c WIDE two-shot hero shrug + dentist talk | 9 board cracks grow | 10 clinic_c CLOSE hero sitChair + dentist docTool(syringe) |
 //   11 board blood tube + iron meter | 12 bath_m holdUp(iron pill bottle) + 'no ice' ring | 13 kitchen_e drink (warm soda, big, steam ring) = the punchline.
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, standOn, ACTIONS, CAST, INK, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
@@ -38,8 +38,8 @@ export default function spec() {
   X.shot(CL, c2, c3, { label: '3 he crunches ice all day, in class (at his desk, crunching a cube)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'sw288', q3.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CL, 'mid')] });
   // ---------- V4 "in the car," (car_ps): a cup of ice in his hand ----------
-  const CS = 'car_ps', o4 = PS('holdCup', { prop: 'iceCup288', ex: 'happy' }), q4 = sit(CS, carRider(X, CS, 'hero', -1, 'sw288', o4)), p4 = q4.p, z4 = X.headZ(p4, 400);
-  X.shot(CS, c3, c4, { label: '4 in the car (a cup of ice, profile)', cam: push(c3, c4, p4.hx, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.08), people: [X.who('me', p4, [[c3 - 1, 'sw288', q4.o]])], fore: [layer(CS, 'console')] });
+  const CS = 'car_ps', o4 = PS('drink', { prop: 'iceCup288', ex: 'happy', at: 0.0, sip: 1.0 }), q4 = sit(CS, carRider(X, CS, 'hero', -1, 'sw288', o4)), p4 = q4.p, z4 = X.headZ(p4, 400);
+  X.shot(CS, c3, c4, { label: '4 in the car (sips a cup of ice, profile)', cam: push(c3, c4, p4.hx, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.08), people: [X.who('me', p4, [[c3 - 1, 'sw288', q4.o]])], fore: [layer(CS, 'console')] });
   // ---------- V5 "even at night. He's always tired too, but he thinks that's just school." (bed_teen_a_dark): crunches in bed, then a tired shrug; two zoom steps ----------
   const BD = 'bed_teen_a_dark', tShrug = w(3, 'always') - 0.05, o5a = PS('eat', { prop: 'iceCube288', bites: 1, at: 0.55, ex: 'focus' }), o5b = PS('shrug', { at: 0.05, hold: 1.6, ex: 'flat' });
   const q5 = seated(BD, X.proj(BD, [-0.3, 0.54, -1.08]), 'hero', 'sw288', o5a, 1), p5 = q5.p, z5 = X.headZ(p5, 400);
@@ -52,7 +52,7 @@ export default function spec() {
   // ---------- V7 [board] "The crack goes deep, and pain shoots up his jaw." ----------
   X.board(B.toothBoard, c6, c8, { label: '7 board: the crack runs down the tooth into the root; the nerve glows, pain bolts rise', bg: '#B8324A', diagram: false, o: { bolt: w(5, 'pain') - c6 - 0.1 }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
   // ---------- V8 "The dentist says" (clinic_c WIDE): the dentist talks, he sits thinking on the exam table ----------
-  const KC = 'clinic_c', o8h = PS('thinking', { furn: false, ex: 'worried', at: 0.1 }), o8d = PS('talk', { furn: false, beats: [0.5, 1.3, 2.1], ex: 'neutral' });
+  const KC = 'clinic_c', o8h = PS('shrug', { furn: false, ex: 'worried', at: 0.4, hold: 1.8 }), o8d = PS('talk', { furn: false, beats: [0.5, 1.3, 2.1], ex: 'neutral' });
   const q8h = seated(KC, 'patHip', 'hero', 'sw288', o8h, 1), q8d = seated(KC, 'docHip', 'doc', 'sw288', o8d, -1), pH = q8h.p, pD = q8d.p;
   const z8 = min(X.headZ(pH, 300), 1080 / (abs(pD.hx - pH.hx) + 4.6 * pH.r)), cx8 = (pH.hx - pH.r + pD.hx + pD.r) / 2, cy8 = (pH.hy + pD.hy) / 2 + 1.0 * pH.r;
   X.shot(KC, c8, c9, { label: '8 the dentist says (clinic WIDE two-shot: he sits thinking, the dentist talks)', cam: push(c8, c9, cx8, cy8, z8 * 0.97, 1.04),
@@ -78,7 +78,7 @@ export default function spec() {
   X.shot(BM, c12, c13, { label: '12 iron pills later the craving is gone (bathroom mirror: he holds up the iron pills, a no-ice ring beside him)', cam: stepN(c12, c13, p12.hx - 0.9 * p12.r, p12.hy + 1.15 * p12.r, z12, 0.85, [[w(8, 'iron') - 0.15, 1.16], [w(8, 'craving') + 0.1, 1.16]]),
     people: [X.who('me', p12, [[c12 - 1, 'sw288', o12]])], fore: [layer(BM, 'vanity'), noRing] });
   // ---------- V13 THE PUNCHLINE "Now he can't stand ice. He drinks his soda warm." (kitchen_e): at the fridge he sips a warm can, steam rising, big ----------
-  const KE = 'kitchen_e', tSip = w(9, 'drinks') - 0.5 - (c13 - 1), o13 = PS('drink', { prop: 'can', at: tSip, sip: 0.9, ex: 'neutral' }), p13 = X.place(KE, 'fridgeHead', 'hero', 'sw288', o13, 0.25, 1), z13 = X.headZ(p13, 400);
+  const KE = 'kitchen_e', tSip = w(9, 'drinks') - 0.5 - (c13 - 1), o13 = PS('drink', { prop: 'can', at: tSip, sip: 0.9, tipA: 0.8, ex: 'neutral' }), p13 = X.place(KE, 'fridgeHead', 'hero', 'sw288', o13, 0.25, 1), z13 = X.headZ(p13, 400);
   const tRing = w(9, 'drinks') - 0.1;
   const ringAt = (g, a, b, t) => { const k = ss((t - tRing) / 0.25); if (k <= 0) return; const r0 = 0.9 * p13.r, cx = p13.hx - 2.2 * p13.r, cy = p13.hy + 0.9 * p13.r; g.save(); g.translate(cx, cy); g.scale(k, k);
     g.beginPath(); g.arc(0, 0, r0 + 0.08 * p13.r, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(0, 0, r0, 0, 7); g.fillStyle = '#FFE9C8'; g.fill(); g.save(); g.beginPath(); g.arc(0, 0, r0, 0, 7); g.clip();
