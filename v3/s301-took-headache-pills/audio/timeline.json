@@ -1,0 +1,647 @@
+{
+ "s301_001": {
+  "start": 0.0,
+  "end": 4.205,
+  "onsets": [],
+  "text": "This guy took headache pills, and his headaches got worse. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "took",
+    0.551,
+    0.676
+   ],
+   [
+    "headache",
+    0.726,
+    1.0
+   ],
+   [
+    "pills,",
+    1.126,
+    1.501
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "his",
+    1.651,
+    1.776
+   ],
+   [
+    "headaches",
+    1.826,
+    2.22
+   ],
+   [
+    "got",
+    2.276,
+    2.476
+   ],
+   [
+    "worse.",
+    2.526,
+    2.9
+   ],
+   [
+    "Here's",
+    3.276,
+    3.526
+   ],
+   [
+    "why.",
+    3.601,
+    3.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s301_002": {
+  "start": 4.205,
+  "end": 7.095,
+  "onsets": [],
+  "text": "Every time his head hurts, he grabs pills from the cabinet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    4.251,
+    4.501
+   ],
+   [
+    "time",
+    4.551,
+    4.801
+   ],
+   [
+    "his",
+    4.826,
+    4.951
+   ],
+   [
+    "head",
+    5.001,
+    5.176
+   ],
+   [
+    "hurts,",
+    5.226,
+    5.526
+   ],
+   [
+    "he",
+    5.576,
+    5.651
+   ],
+   [
+    "grabs",
+    5.701,
+    6.02
+   ],
+   [
+    "pills",
+    6.101,
+    6.426
+   ],
+   [
+    "from",
+    6.476,
+    6.626
+   ],
+   [
+    "the",
+    6.626,
+    6.676
+   ],
+   [
+    "cabinet.",
+    6.726,
+    7.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s301_003": {
+  "start": 7.095,
+  "end": 9.975,
+  "onsets": [],
+  "text": "Soon he's taking them almost every single day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Soon",
+    7.551,
+    7.776
+   ],
+   [
+    "he's",
+    7.826,
+    7.97
+   ],
+   [
+    "taking",
+    8.026,
+    8.326
+   ],
+   [
+    "them",
+    8.351,
+    8.476
+   ],
+   [
+    "almost",
+    8.526,
+    8.926
+   ],
+   [
+    "every",
+    8.976,
+    9.226
+   ],
+   [
+    "single",
+    9.301,
+    9.626
+   ],
+   [
+    "day.",
+    9.676,
+    9.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s301_004": {
+  "start": 9.975,
+  "end": 13.225,
+  "onsets": [],
+  "text": "But the headaches come back every morning, worse than before.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    10.301,
+    10.401
+   ],
+   [
+    "the",
+    10.426,
+    10.476
+   ],
+   [
+    "headaches",
+    10.526,
+    10.9
+   ],
+   [
+    "come",
+    10.951,
+    11.126
+   ],
+   [
+    "back",
+    11.176,
+    11.401
+   ],
+   [
+    "every",
+    11.451,
+    11.701
+   ],
+   [
+    "morning,",
+    11.751,
+    12.126
+   ],
+   [
+    "worse",
+    12.201,
+    12.426
+   ],
+   [
+    "than",
+    12.476,
+    12.576
+   ],
+   [
+    "before.",
+    12.626,
+    13.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s301_005": {
+  "start": 13.225,
+  "end": 16.095,
+  "onsets": [],
+  "text": "At school, he can't even look at the bright board.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    13.501,
+    13.601
+   ],
+   [
+    "school,",
+    13.651,
+    14.026
+   ],
+   [
+    "he",
+    14.101,
+    14.176
+   ],
+   [
+    "can't",
+    14.226,
+    14.426
+   ],
+   [
+    "even",
+    14.451,
+    14.676
+   ],
+   [
+    "look",
+    14.726,
+    14.851
+   ],
+   [
+    "at",
+    14.876,
+    14.926
+   ],
+   [
+    "the",
+    14.951,
+    15.001
+   ],
+   [
+    "bright",
+    15.051,
+    15.326
+   ],
+   [
+    "board.",
+    15.376,
+    15.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s301_006": {
+  "start": 16.095,
+  "end": 19.755,
+  "onsets": [],
+  "text": "The doctor says taking them that often is causing the headaches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.378,
+    16.428
+   ],
+   [
+    "doctor",
+    16.478,
+    16.828
+   ],
+   [
+    "says",
+    16.903,
+    17.153
+   ],
+   [
+    "taking",
+    17.203,
+    17.503
+   ],
+   [
+    "them",
+    17.553,
+    17.728
+   ],
+   [
+    "that",
+    17.778,
+    17.878
+   ],
+   [
+    "often",
+    17.953,
+    18.253
+   ],
+   [
+    "is",
+    18.303,
+    18.403
+   ],
+   [
+    "causing",
+    18.478,
+    18.853
+   ],
+   [
+    "the",
+    18.878,
+    18.928
+   ],
+   [
+    "headaches.",
+    18.978,
+    19.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s301_007": {
+  "start": 19.755,
+  "end": 23.405,
+  "onsets": [],
+  "text": "His brain got used to the pills, so it hurts every time they wear off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    19.828,
+    19.953
+   ],
+   [
+    "brain",
+    20.028,
+    20.353
+   ],
+   [
+    "got",
+    20.403,
+    20.578
+   ],
+   [
+    "used",
+    20.628,
+    20.803
+   ],
+   [
+    "to",
+    20.828,
+    20.878
+   ],
+   [
+    "the",
+    20.903,
+    20.953
+   ],
+   [
+    "pills,",
+    21.028,
+    21.378
+   ],
+   [
+    "so",
+    21.453,
+    21.553
+   ],
+   [
+    "it",
+    21.578,
+    21.628
+   ],
+   [
+    "hurts",
+    21.703,
+    21.978
+   ],
+   [
+    "every",
+    22.053,
+    22.303
+   ],
+   [
+    "time",
+    22.353,
+    22.653
+   ],
+   [
+    "they",
+    22.678,
+    22.778
+   ],
+   [
+    "wear",
+    22.828,
+    23.003
+   ],
+   [
+    "off.",
+    23.053,
+    23.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s301_008": {
+  "start": 23.405,
+  "end": 26.875,
+  "onsets": [],
+  "text": "He stops, and for a week, it gets worse before it gets better.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.753,
+    23.828
+   ],
+   [
+    "stops,",
+    23.903,
+    24.428
+   ],
+   [
+    "and",
+    24.503,
+    24.578
+   ],
+   [
+    "for",
+    24.628,
+    24.778
+   ],
+   [
+    "a",
+    24.778,
+    24.903
+   ],
+   [
+    "week,",
+    24.903,
+    25.153
+   ],
+   [
+    "it",
+    25.228,
+    25.278
+   ],
+   [
+    "gets",
+    25.328,
+    25.553
+   ],
+   [
+    "worse",
+    25.628,
+    25.87
+   ],
+   [
+    "before",
+    25.928,
+    26.178
+   ],
+   [
+    "it",
+    26.203,
+    26.253
+   ],
+   [
+    "gets",
+    26.303,
+    26.51
+   ],
+   [
+    "better.",
+    26.578,
+    26.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s301_009": {
+  "start": 26.875,
+  "end": 30.43,
+  "onsets": [],
+  "text": "Back in class, he can look at the board again. Pop quiz.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    27.303,
+    27.528
+   ],
+   [
+    "in",
+    27.553,
+    27.653
+   ],
+   [
+    "class,",
+    27.703,
+    28.078
+   ],
+   [
+    "he",
+    28.128,
+    28.203
+   ],
+   [
+    "can",
+    28.253,
+    28.328
+   ],
+   [
+    "look",
+    28.378,
+    28.503
+   ],
+   [
+    "at",
+    28.528,
+    28.578
+   ],
+   [
+    "the",
+    28.603,
+    28.653
+   ],
+   [
+    "board",
+    28.703,
+    28.928
+   ],
+   [
+    "again.",
+    28.953,
+    29.27
+   ],
+   [
+    "Pop",
+    29.653,
+    29.87
+   ],
+   [
+    "quiz.",
+    29.928,
+    30.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
