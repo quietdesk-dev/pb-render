@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s310_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy walked all day, and his foot broke. Here's why.",
+  "file": "audio/s310_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s310_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He barely walks on a normal day, but this weekend he walks everywhere.",
+  "file": "audio/s310_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s310_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By night, the front of his foot starts to ache.",
+  "file": "audio/s310_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s310_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He ignores it and walks even more the next day.",
+  "file": "audio/s310_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s310_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now every step is a stab, and he limps.",
+  "file": "audio/s310_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s310_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The x-ray shows a tiny crack in a bone in his foot.",
+  "file": "audio/s310_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s310_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says too much walking, too soon, wore the bone out.",
+  "file": "audio/s310_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s310_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He has to wear a big boot and rest for weeks.",
+  "file": "audio/s310_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s310_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That weekend, his friends push him around the mall in a shopping cart.",
+  "file": "audio/s310_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

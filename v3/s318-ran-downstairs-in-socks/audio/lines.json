@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s318_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ran downstairs in socks and hit his head. Here's why.",
+  "file": "audio/s318_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s318_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's late, so he sprints for the stairs in his socks.",
+  "file": "audio/s318_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s318_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His foot slides on the wood, and both feet fly out.",
+  "file": "audio/s318_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s318_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He bumps down every step, and his head smacks the floor.",
+  "file": "audio/s318_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s318_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the bottom, he lies there, dizzy, hand on his head.",
+  "file": "audio/s318_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s318_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom runs over and says, 'Don't move!'",
+  "file": "audio/s318_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s318_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the doctor checks his head and says he got lucky.",
+  "file": "audio/s318_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s318_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He has bruises everywhere and a sore tailbone for weeks.",
+  "file": "audio/s318_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s318_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he takes the stairs one step at a time, and his little brother passes him.",
+  "file": "audio/s318_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

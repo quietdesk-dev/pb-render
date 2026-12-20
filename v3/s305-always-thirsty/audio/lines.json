@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s305_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy was always thirsty, and it almost killed him. Here's why.",
+  "file": "audio/s305_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s305_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drinks glass after glass of water, and it's never enough.",
+  "file": "audio/s305_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s305_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs to the bathroom again and again, even at night.",
+  "file": "audio/s305_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s305_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom notices he's lost weight and looks wiped out.",
+  "file": "audio/s305_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s305_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One morning he's too weak to stand, and he's breathing fast.",
+  "file": "audio/s305_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s305_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom drives him straight to the ER.",
+  "file": "audio/s305_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s305_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says his body stopped making insulin. It's type one diabetes.",
+  "file": "audio/s305_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s305_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A nurse shows him how to check his blood sugar.",
+  "file": "audio/s305_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s305_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, he watches a whole movie without getting up once.",
+  "file": "audio/s305_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

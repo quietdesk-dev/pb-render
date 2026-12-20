@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s317_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slipped in the shower and couldn't get up. Here's why.",
+  "file": "audio/s317_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s317_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's rushing in a steamy shower, soap suds all over the floor.",
+  "file": "audio/s317_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s317_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His foot slides out from under him, and he crashes down.",
+  "file": "audio/s317_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s317_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His wrist smacks the edge of the tub with a crack.",
+  "file": "audio/s317_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s317_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't get up, so he yells for his dad.",
+  "file": "audio/s317_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s317_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad runs in, wraps him in a towel, and calls 911.",
+  "file": "audio/s317_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s317_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the x-ray shows a broken wrist.",
+  "file": "audio/s317_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s317_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets a cast that has to stay dry.",
+  "file": "audio/s317_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s317_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he showers with his arm up in a plastic bag, like he has a question.",
+  "file": "audio/s317_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

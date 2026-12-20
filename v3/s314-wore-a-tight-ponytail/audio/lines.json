@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s314_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl wore a tight ponytail and lost her hair. Here's why.",
+  "file": "audio/s314_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s314_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pulls her hair back as hard as she can, every single day.",
+  "file": "audio/s314_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s314_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By afternoon, her scalp is sore.",
+  "file": "audio/s314_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s314_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She even sleeps in the ponytail.",
+  "file": "audio/s314_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s314_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Little hairs start breaking along her hairline.",
+  "file": "audio/s314_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s314_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her hairline starts to move back.",
+  "file": "audio/s314_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s314_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dermatologist says the pulling hurts the roots, and it can become permanent.",
+  "file": "audio/s314_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s314_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she wears it loose and low from then on.",
+  "file": "audio/s314_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s314_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next week, half her class shows up in hats, and nobody knows why.",
+  "file": "audio/s314_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

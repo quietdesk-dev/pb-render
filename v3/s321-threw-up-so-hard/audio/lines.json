@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s321_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy threw up so hard, he almost died. Here's what happened.",
+  "file": "audio/s321_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s321_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He catches a stomach bug and throws up all night.",
+  "file": "audio/s321_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s321_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By morning, he's still heaving, again and again.",
+  "file": "audio/s321_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s321_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a sharp, awful pain hits his chest.",
+  "file": "audio/s321_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s321_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom hears him and drives him to the ER.",
+  "file": "audio/s321_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s321_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The scan shows a tear in the tube between his mouth and stomach.",
+  "file": "audio/s321_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s321_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says it's very rare, but vomiting hard enough can do it.",
+  "file": "audio/s321_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s321_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets treated right away and stays a few days.",
+  "file": "audio/s321_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s321_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His first meal in the hospital is one ice chip.",
+  "file": "audio/s321_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

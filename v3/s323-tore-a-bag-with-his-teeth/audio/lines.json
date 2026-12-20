@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s323_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ripped a bag with his teeth and screamed. Here's why.",
+  "file": "audio/s323_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s323_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't find scissors, so he tears into a snack bag.",
+  "file": "audio/s323_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s323_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Crack! A sharp pain shoots through his front tooth.",
+  "file": "audio/s323_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s323_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A piece of his tooth is in his hand.",
+  "file": "audio/s323_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s323_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gasps and tastes blood.",
+  "file": "audio/s323_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s323_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom drives him to an emergency dentist.",
+  "file": "audio/s323_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s323_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dentist says the crack goes deep into the tooth.",
+  "file": "audio/s323_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s323_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He needs a root canal and a crown to save it.",
+  "file": "audio/s323_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s323_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On his way out, the dentist hands him a free pair of scissors.",
+  "file": "audio/s323_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

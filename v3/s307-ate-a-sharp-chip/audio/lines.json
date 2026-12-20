@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s307_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a chip and landed in the ER. Here's why.",
+  "file": "audio/s307_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s307_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's watching the game, crunching chips by the handful.",
+  "file": "audio/s307_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s307_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One big, sharp chip goes down sideways.",
+  "file": "audio/s307_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s307_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It scrapes the whole way down his throat.",
+  "file": "audio/s307_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s307_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After that, every swallow hurts.",
+  "file": "audio/s307_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s307_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad drives him to the ER with the bag in his lap.",
+  "file": "audio/s307_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s307_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor looks down his throat and finds a scratch.",
+  "file": "audio/s307_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s307_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's rare, the doctor says, but a sharp chip can do it.",
+  "file": "audio/s307_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s307_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the waiting room, his dad finishes the bag, chewing very carefully.",
+  "file": "audio/s307_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

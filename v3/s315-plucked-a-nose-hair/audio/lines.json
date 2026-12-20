@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s315_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy plucked a nose hair and needed the hospital. Here's why.",
+  "file": "audio/s315_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s315_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One long nose hair bugs him, so he yanks it out.",
+  "file": "audio/s315_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s315_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It stings, and a small bump forms at the spot.",
+  "file": "audio/s315_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s315_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He squeezes it, and his nose turns red and puffy.",
+  "file": "audio/s315_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s315_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By morning, his whole nose is swollen, and he has a fever and a headache.",
+  "file": "audio/s315_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s315_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom rushes him to the ER.",
+  "file": "audio/s315_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s315_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says an infection there can, rarely, spread toward the brain.",
+  "file": "audio/s315_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s315_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets strong medicine through an IV for days.",
+  "file": "audio/s315_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s315_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back home, his dad opens a drawer and hands him tiny scissors. 'Why didn't you ask me?'",
+  "file": "audio/s315_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

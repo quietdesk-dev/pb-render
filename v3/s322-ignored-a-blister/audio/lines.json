@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s322_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ignored a blister and landed in the hospital. Here's why.",
+  "file": "audio/s322_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s322_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets new shoes and wears them to the mall all day.",
+  "file": "audio/s322_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s322_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A blister forms on his heel, and he pops it himself.",
+  "file": "audio/s322_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s322_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wears the same shoes again the next day.",
+  "file": "audio/s322_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s322_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His heel turns red, hot, and puffy.",
+  "file": "audio/s322_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s322_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets a fever, and the redness creeps up his leg.",
+  "file": "audio/s322_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s322_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, the doctor says the infection spread through his skin.",
+  "file": "audio/s322_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s322_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets strong medicine through an IV.",
+  "file": "audio/s322_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s322_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back home, his little brother asks if he can have the shoes.",
+  "file": "audio/s322_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

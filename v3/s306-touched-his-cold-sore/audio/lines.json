@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s306_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy touched his cold sore and almost went blind. Here's why.",
+  "file": "audio/s306_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s306_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up with a cold sore on his lip and keeps poking it.",
+  "file": "audio/s306_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s306_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he rubs his eye with the same finger.",
+  "file": "audio/s306_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s306_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The virus gets in, and his eye turns red and starts to burn.",
+  "file": "audio/s306_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s306_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By night, bright light hurts, and everything looks blurry.",
+  "file": "audio/s306_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s306_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom takes him to the eye doctor.",
+  "file": "audio/s306_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s306_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says the virus can scar the clear front of his eye.",
+  "file": "audio/s306_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s306_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Eye drops and pills stop it before it does.",
+  "file": "audio/s306_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s306_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he sleeps with oven mitts on, so he can't touch his face.",
+  "file": "audio/s306_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
