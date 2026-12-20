@@ -63,7 +63,7 @@ export default function spec() {
   const o7 = PS('phone', { at: 0.1, ex: 'tired', sw: 1.5 }), q7 = sit(CD, carRider(X, CD, 'hero', -1, 'sw298', o7, 'dHip')), p7 = q7.p, z7 = X.headZ(p7, 560);
   X.shot(CD, c8, c9 - 1.75, { label: "5b then sleepy, like he's carsick (car front, tight on his face: heavy eyes)", cam: push(c8, c9 - 1.75, p7.hx - 0.1 * p7.r, p7.hy + 1.1 * p7.r, z7 * 0.95, 1.06), people: [X.who('me', p7, [[c8 - 1, 'sw298', q7.o]])], fore: [layer(CD, 'dash')] });
   // ---------- V6a "His dad sees him slumped over" (street_a): the dad stops, shocked ----------
-  const o8 = PS('shocked', { ex: 'scared', at: 0.1 }), p8 = standOn(X, SA, 'hoodFeet', 'dad', 'sw298', o8, -1), z8 = X.headZ(p8, 360);
+  const o8 = PS('shocked', { ex: 'scared', at: 0.1 }), p8 = standOn(X, SA, 'hood', 'dad', 'sw298', o8, -1), z8 = X.headZ(p8, 360);
   X.shot(SA, c9 - 1.75, c9, { label: '6a his dad sees him slumped over (street: the dad stops, shocked)', cam: push(c9 - 1.75, c9, p8.hx + 0.3 * p8.r, p8.hy + 1.6 * p8.r, z8 * 0.97, 1.05), people: [X.who('dad', p8, [[c9 - 1.8, 'sw298', o8]])] });
   // ---------- V6b [board] "and drags him out into the snow." ----------
   X.board(B.dragBoard, c9, c10, { label: '6b board: the dad drags him out through the snow (no faces)', bg: '#3A5A9A', diagram: false, o: { skin: SK }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.05]], false) });
