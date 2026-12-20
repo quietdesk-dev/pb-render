@@ -1,0 +1,652 @@
+{
+ "s315_001": {
+  "start": 0.0,
+  "end": 3.775,
+  "onsets": [],
+  "text": "This guy plucked a nose hair and needed the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "plucked",
+    0.551,
+    0.801
+   ],
+   [
+    "a",
+    0.826,
+    0.876
+   ],
+   [
+    "nose",
+    0.926,
+    1.226
+   ],
+   [
+    "hair",
+    1.276,
+    1.501
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "needed",
+    1.676,
+    1.876
+   ],
+   [
+    "the",
+    1.901,
+    1.951
+   ],
+   [
+    "hospital.",
+    2.001,
+    2.5
+   ],
+   [
+    "Here's",
+    2.851,
+    3.101
+   ],
+   [
+    "why.",
+    3.176,
+    3.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s315_002": {
+  "start": 3.775,
+  "end": 6.265,
+  "onsets": [],
+  "text": "One long nose hair bugs him, so he yanks it out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    3.951,
+    4.126
+   ],
+   [
+    "long",
+    4.176,
+    4.376
+   ],
+   [
+    "nose",
+    4.426,
+    4.701
+   ],
+   [
+    "hair",
+    4.751,
+    4.951
+   ],
+   [
+    "bugs",
+    5.001,
+    5.226
+   ],
+   [
+    "him,",
+    5.251,
+    5.401
+   ],
+   [
+    "so",
+    5.476,
+    5.576
+   ],
+   [
+    "he",
+    5.601,
+    5.676
+   ],
+   [
+    "yanks",
+    5.726,
+    5.951
+   ],
+   [
+    "it",
+    5.976,
+    6.026
+   ],
+   [
+    "out.",
+    6.076,
+    6.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s315_003": {
+  "start": 6.265,
+  "end": 9.055,
+  "onsets": [],
+  "text": "It stings, and a small bump forms at the spot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    6.676,
+    6.776
+   ],
+   [
+    "stings,",
+    6.851,
+    7.251
+   ],
+   [
+    "and",
+    7.301,
+    7.376
+   ],
+   [
+    "a",
+    7.401,
+    7.426
+   ],
+   [
+    "small",
+    7.501,
+    7.776
+   ],
+   [
+    "bump",
+    7.851,
+    8.076
+   ],
+   [
+    "forms",
+    8.151,
+    8.476
+   ],
+   [
+    "at",
+    8.501,
+    8.551
+   ],
+   [
+    "the",
+    8.576,
+    8.626
+   ],
+   [
+    "spot.",
+    8.701,
+    9.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s315_004": {
+  "start": 9.055,
+  "end": 12.555,
+  "onsets": [],
+  "text": "He squeezes it, and his nose turns red and puffy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.526,
+    9.601
+   ],
+   [
+    "squeezes",
+    9.651,
+    10.126
+   ],
+   [
+    "it,",
+    10.176,
+    10.276
+   ],
+   [
+    "and",
+    10.351,
+    10.426
+   ],
+   [
+    "his",
+    10.451,
+    10.576
+   ],
+   [
+    "nose",
+    10.651,
+    10.97
+   ],
+   [
+    "turns",
+    11.026,
+    11.326
+   ],
+   [
+    "red",
+    11.401,
+    11.676
+   ],
+   [
+    "and",
+    11.701,
+    11.776
+   ],
+   [
+    "puffy.",
+    11.826,
+    12.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s315_005": {
+  "start": 12.555,
+  "end": 16.585,
+  "onsets": [],
+  "text": "By morning, his whole nose is swollen, and he has a fever and a headache.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    12.601,
+    12.751
+   ],
+   [
+    "morning,",
+    12.801,
+    13.176
+   ],
+   [
+    "his",
+    13.226,
+    13.351
+   ],
+   [
+    "whole",
+    13.401,
+    13.651
+   ],
+   [
+    "nose",
+    13.701,
+    14.026
+   ],
+   [
+    "is",
+    14.076,
+    14.151
+   ],
+   [
+    "swollen,",
+    14.251,
+    14.701
+   ],
+   [
+    "and",
+    14.751,
+    14.826
+   ],
+   [
+    "he",
+    14.851,
+    14.926
+   ],
+   [
+    "has",
+    14.951,
+    15.051
+   ],
+   [
+    "a",
+    15.076,
+    15.126
+   ],
+   [
+    "fever",
+    15.226,
+    15.601
+   ],
+   [
+    "and",
+    15.651,
+    15.726
+   ],
+   [
+    "a",
+    15.751,
+    15.776
+   ],
+   [
+    "headache.",
+    15.826,
+    16.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s315_006": {
+  "start": 16.585,
+  "end": 18.735,
+  "onsets": [],
+  "text": "His mom rushes him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.869,
+    16.994
+   ],
+   [
+    "mom",
+    17.069,
+    17.394
+   ],
+   [
+    "rushes",
+    17.444,
+    17.744
+   ],
+   [
+    "him",
+    17.769,
+    17.919
+   ],
+   [
+    "to",
+    17.969,
+    18.019
+   ],
+   [
+    "the",
+    18.044,
+    18.144
+   ],
+   [
+    "ER.",
+    18.219,
+    18.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s315_007": {
+  "start": 18.735,
+  "end": 22.675,
+  "onsets": [],
+  "text": "The doctor says an infection there can, rarely, spread toward the brain.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.994,
+    19.044
+   ],
+   [
+    "doctor",
+    19.094,
+    19.419
+   ],
+   [
+    "says",
+    19.469,
+    19.669
+   ],
+   [
+    "an",
+    19.694,
+    19.744
+   ],
+   [
+    "infection",
+    19.794,
+    20.294
+   ],
+   [
+    "there",
+    20.344,
+    20.48
+   ],
+   [
+    "can,",
+    20.569,
+    20.894
+   ],
+   [
+    "rarely,",
+    21.019,
+    21.444
+   ],
+   [
+    "spread",
+    21.544,
+    21.844
+   ],
+   [
+    "toward",
+    21.894,
+    22.119
+   ],
+   [
+    "the",
+    22.144,
+    22.194
+   ],
+   [
+    "brain.",
+    22.244,
+    22.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s315_008": {
+  "start": 22.675,
+  "end": 26.195,
+  "onsets": [],
+  "text": "He gets strong medicine through an IV for days.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.044,
+    23.119
+   ],
+   [
+    "gets",
+    23.169,
+    23.369
+   ],
+   [
+    "strong",
+    23.419,
+    23.794
+   ],
+   [
+    "medicine",
+    23.844,
+    24.269
+   ],
+   [
+    "through",
+    24.319,
+    24.494
+   ],
+   [
+    "an",
+    24.519,
+    24.594
+   ],
+   [
+    "IV",
+    24.644,
+    25.294
+   ],
+   [
+    "for",
+    25.344,
+    25.444
+   ],
+   [
+    "days.",
+    25.494,
+    25.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s315_009": {
+  "start": 26.195,
+  "end": 31.28,
+  "onsets": [],
+  "text": "Back home, his dad opens a drawer and hands him tiny scissors. 'Why didn't you ask me?'",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    26.369,
+    26.594
+   ],
+   [
+    "home,",
+    26.644,
+    26.969
+   ],
+   [
+    "his",
+    27.044,
+    27.169
+   ],
+   [
+    "dad",
+    27.244,
+    27.544
+   ],
+   [
+    "opens",
+    27.594,
+    27.944
+   ],
+   [
+    "a",
+    27.969,
+    28.019
+   ],
+   [
+    "drawer",
+    28.094,
+    28.444
+   ],
+   [
+    "and",
+    28.469,
+    28.544
+   ],
+   [
+    "hands",
+    28.594,
+    28.819
+   ],
+   [
+    "him",
+    28.844,
+    28.969
+   ],
+   [
+    "tiny",
+    29.044,
+    29.369
+   ],
+   [
+    "scissors.",
+    29.444,
+    29.91
+   ],
+   [
+    "'Why",
+    30.269,
+    30.394
+   ],
+   [
+    "didn't",
+    30.419,
+    30.569
+   ],
+   [
+    "you",
+    30.594,
+    30.669
+   ],
+   [
+    "ask",
+    30.744,
+    30.994
+   ],
+   [
+    "me?'",
+    31.044,
+    31.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
