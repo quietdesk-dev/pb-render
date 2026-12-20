@@ -1,0 +1,637 @@
+{
+ "s282_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This guy brushed his tongue and ended up in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "brushed",
+    0.576,
+    0.826
+   ],
+   [
+    "his",
+    0.851,
+    0.976
+   ],
+   [
+    "tongue",
+    1.051,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "ended",
+    1.526,
+    1.776
+   ],
+   [
+    "up",
+    1.851,
+    1.951
+   ],
+   [
+    "in",
+    1.976,
+    2.076
+   ],
+   [
+    "the",
+    2.076,
+    2.126
+   ],
+   [
+    "ER.",
+    2.451,
+    2.676
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s282_002": {
+  "start": 3.725,
+  "end": 7.065,
+  "onsets": [],
+  "text": "He has a big date tonight, and he's scared his breath smells bad.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.051,
+    4.126
+   ],
+   [
+    "has",
+    4.151,
+    4.251
+   ],
+   [
+    "a",
+    4.276,
+    4.301
+   ],
+   [
+    "big",
+    4.351,
+    4.526
+   ],
+   [
+    "date",
+    4.576,
+    4.801
+   ],
+   [
+    "tonight,",
+    4.851,
+    5.176
+   ],
+   [
+    "and",
+    5.226,
+    5.301
+   ],
+   [
+    "he's",
+    5.326,
+    5.426
+   ],
+   [
+    "scared",
+    5.476,
+    5.751
+   ],
+   [
+    "his",
+    5.776,
+    5.901
+   ],
+   [
+    "breath",
+    5.976,
+    6.201
+   ],
+   [
+    "smells",
+    6.276,
+    6.676
+   ],
+   [
+    "bad.",
+    6.726,
+    7.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s282_003": {
+  "start": 7.065,
+  "end": 10.725,
+  "onsets": [],
+  "text": "So he scrubs his tongue hard, pushing the brush way to the back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.451,
+    7.551
+   ],
+   [
+    "he",
+    7.576,
+    7.651
+   ],
+   [
+    "scrubs",
+    7.701,
+    8.026
+   ],
+   [
+    "his",
+    8.051,
+    8.176
+   ],
+   [
+    "tongue",
+    8.251,
+    8.476
+   ],
+   [
+    "hard,",
+    8.551,
+    8.91
+   ],
+   [
+    "pushing",
+    9.001,
+    9.301
+   ],
+   [
+    "the",
+    9.326,
+    9.376
+   ],
+   [
+    "brush",
+    9.426,
+    9.676
+   ],
+   [
+    "way",
+    9.726,
+    9.901
+   ],
+   [
+    "to",
+    9.951,
+    10.001
+   ],
+   [
+    "the",
+    10.026,
+    10.076
+   ],
+   [
+    "back.",
+    10.126,
+    10.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s282_004": {
+  "start": 10.725,
+  "end": 14.645,
+  "onsets": [],
+  "text": "He gags, and the whole brush slides down his throat into his stomach.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.876,
+    10.951
+   ],
+   [
+    "gags,",
+    11.001,
+    11.376
+   ],
+   [
+    "and",
+    11.426,
+    11.501
+   ],
+   [
+    "the",
+    11.526,
+    11.576
+   ],
+   [
+    "whole",
+    11.626,
+    11.876
+   ],
+   [
+    "brush",
+    11.951,
+    12.226
+   ],
+   [
+    "slides",
+    12.301,
+    12.751
+   ],
+   [
+    "down",
+    12.801,
+    12.976
+   ],
+   [
+    "his",
+    13.001,
+    13.126
+   ],
+   [
+    "throat",
+    13.201,
+    13.451
+   ],
+   [
+    "into",
+    13.476,
+    13.626
+   ],
+   [
+    "his",
+    13.651,
+    13.751
+   ],
+   [
+    "stomach.",
+    13.801,
+    14.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s282_005": {
+  "start": 14.645,
+  "end": 18.555,
+  "onsets": [],
+  "text": "His mom rushes him to the ER, and he's still holding the toothpaste.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.927,
+    15.077
+   ],
+   [
+    "mom",
+    15.152,
+    15.477
+   ],
+   [
+    "rushes",
+    15.527,
+    15.827
+   ],
+   [
+    "him",
+    15.852,
+    16.002
+   ],
+   [
+    "to",
+    16.052,
+    16.102
+   ],
+   [
+    "the",
+    16.127,
+    16.227
+   ],
+   [
+    "ER,",
+    16.302,
+    16.802
+   ],
+   [
+    "and",
+    16.852,
+    16.927
+   ],
+   [
+    "he's",
+    16.952,
+    17.052
+   ],
+   [
+    "still",
+    17.102,
+    17.327
+   ],
+   [
+    "holding",
+    17.377,
+    17.702
+   ],
+   [
+    "the",
+    17.727,
+    17.777
+   ],
+   [
+    "toothpaste.",
+    17.852,
+    18.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s282_006": {
+  "start": 18.555,
+  "end": 22.445,
+  "onsets": [],
+  "text": "At the ER, a scan shows the toothbrush lying in his stomach.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.952,
+    19.027
+   ],
+   [
+    "the",
+    19.052,
+    19.152
+   ],
+   [
+    "ER,",
+    19.202,
+    19.74
+   ],
+   [
+    "a",
+    19.852,
+    19.902
+   ],
+   [
+    "scan",
+    19.977,
+    20.352
+   ],
+   [
+    "shows",
+    20.427,
+    20.652
+   ],
+   [
+    "the",
+    20.702,
+    20.777
+   ],
+   [
+    "toothbrush",
+    20.852,
+    21.377
+   ],
+   [
+    "lying",
+    21.452,
+    21.802
+   ],
+   [
+    "in",
+    21.827,
+    21.877
+   ],
+   [
+    "his",
+    21.902,
+    22.002
+   ],
+   [
+    "stomach.",
+    22.052,
+    22.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s282_007": {
+  "start": 22.445,
+  "end": 26.255,
+  "onsets": [],
+  "text": "It's too long to pass, so doctors pull it out through his mouth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    22.827,
+    22.97
+   ],
+   [
+    "too",
+    23.027,
+    23.127
+   ],
+   [
+    "long",
+    23.177,
+    23.402
+   ],
+   [
+    "to",
+    23.452,
+    23.527
+   ],
+   [
+    "pass,",
+    23.577,
+    23.977
+   ],
+   [
+    "so",
+    24.052,
+    24.152
+   ],
+   [
+    "doctors",
+    24.202,
+    24.66
+   ],
+   [
+    "pull",
+    24.752,
+    24.927
+   ],
+   [
+    "it",
+    24.952,
+    25.002
+   ],
+   [
+    "out",
+    25.027,
+    25.227
+   ],
+   [
+    "through",
+    25.277,
+    25.427
+   ],
+   [
+    "his",
+    25.452,
+    25.577
+   ],
+   [
+    "mouth.",
+    25.627,
+    25.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s282_008": {
+  "start": 26.255,
+  "end": 29.98,
+  "onsets": [],
+  "text": "Back home, his little brother walks in and asks who took his toothbrush.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    26.427,
+    26.652
+   ],
+   [
+    "home,",
+    26.702,
+    27.027
+   ],
+   [
+    "his",
+    27.102,
+    27.227
+   ],
+   [
+    "little",
+    27.277,
+    27.452
+   ],
+   [
+    "brother",
+    27.502,
+    27.752
+   ],
+   [
+    "walks",
+    27.802,
+    28.052
+   ],
+   [
+    "in",
+    28.127,
+    28.277
+   ],
+   [
+    "and",
+    28.327,
+    28.402
+   ],
+   [
+    "asks",
+    28.477,
+    28.777
+   ],
+   [
+    "who",
+    28.802,
+    28.902
+   ],
+   [
+    "took",
+    28.952,
+    29.102
+   ],
+   [
+    "his",
+    29.127,
+    29.24
+   ],
+   [
+    "toothbrush.",
+    29.302,
+    29.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
