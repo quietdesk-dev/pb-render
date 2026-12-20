@@ -99,7 +99,7 @@ export default function spec() {
     people: [{ ...X.who('friend', p17, [[c9b - 1, 'sw313', q17.o]], { clipBelow: 2450 }), yaw: 0.3 }], fore: [layer(CB, 'mid')] });
   // ---------- 9b2 THE PUNCHLINE "what gel he uses." (class_a): at his desk, hair straight up, BIG; a classmate points at it ----------
   const CA = 'class_a', o15 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'flat', sw: 0.3 }), q15 = seated(CA, 'hip', 'hero', 'sw313', o15, 1), p15 = q15.p, z16 = X.headZ(p15, 440);
-  const   const hair9b = (g, a, b, t) => { const H = X.jointAt(p15, 'sw313', t - (c9c - 1), q15.o, 'Hd'); B.hairUp(g, H[0], H[1], p15.rh || p15.r, haircol, 1, t); };
+  const hair9b = (g, a, b, t) => { const H = X.jointAt(p15, 'sw313', t - (c9c - 1), q15.o, 'Hd'); B.hairUp(g, H[0], H[1], p15.rh || p15.r, haircol, 1, t); };
   X.shot(CA, c9c, END, { label: '9b2 PUNCHLINE: what gel he uses (class: he sits at his desk, hair straight up, BIG, deadpan; the classmate was in the shot before)', cam: push(c9c, END, p15.hx + 0.2 * p15.r, p15.hy + 0.9 * p15.r, z16 * 0.95, 1.12),
     people: [{ ...X.who('me', p15, [[c9c - 1, 'sw313', q15.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid'), hair9b] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
