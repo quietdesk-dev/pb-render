@@ -41,7 +41,7 @@ export function bumpHead(g, x, y, r, f, k = 1, t = 0, o = {}) { if (k <= 0) retu
   g.fillStyle = INK; ell(g, bx, by, R + 0.035 * r, R * 0.95 + 0.035 * r); g.fill(); g.fillStyle = BUMP; ell(g, bx, by, R, R * 0.95); g.fill();
   g.fillStyle = BUMP2; ell(g, bx - 0.2 * R, by - 0.25 * R, 0.55 * R, 0.4 * R); g.fill(); g.fillStyle = 'rgba(255,255,255,0.65)'; ell(g, bx - 0.38 * R, by - 0.42 * R, 0.2 * R, 0.12 * R, -0.5); g.fill(); g.restore(); }
 // a big bandage on the chin: a white gauze pad with an ink outline, two cream tape strips crossing it
-export function bandage(g, x, y, r, f, k = 1, o = {}) { if (k <= 0) return; const bx = x + (o.dx ?? 0.12) * r * f, by = y + (o.dy ?? 0.97) * r, W = (o.w ?? 0.8) * r, H = (o.h ?? 0.5) * r;
+export function bandage(g, x, y, r, f, k = 1, o = {}) { if (k <= 0) return; const bx = x + (o.dx ?? 0.12) * r * f, by = y + (o.dy ?? 0.9) * r, W = (o.w ?? 0.8) * r, H = (o.h ?? 0.55) * r;
   g.save(); g.globalAlpha = k; g.translate(bx, by); g.rotate(0.06 * f);
   g.fillStyle = INK; rr(g, -W / 2 - 0.045 * r, -H / 2 - 0.045 * r, W + 0.09 * r, H + 0.09 * r, 0.1 * r); g.fill(); g.fillStyle = '#F7F3EA'; rr(g, -W / 2, -H / 2, W, H, 0.08 * r); g.fill();
   g.fillStyle = '#FFFFFF'; rr(g, -0.3 * W, -0.32 * H, 0.6 * W, 0.64 * H, 0.05 * r); g.fill(); g.strokeStyle = 'rgba(160,130,90,0.55)'; g.lineWidth = 0.025 * r; g.strokeRect(-0.3 * W, -0.32 * H, 0.6 * W, 0.64 * H);
