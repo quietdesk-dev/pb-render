@@ -25,7 +25,7 @@ export default function spec() {
   const c1 = w(1, 'and') - 0.05, c2 = w(2, 'her') - 0.07, c3 = w(2, 'home') - 0.05, c4 = w(3, 'so') - 0.07, c4b = w(3, 'scrolling') - 0.12, c5 = w(4, 'a') - 0.07, c6 = w(4, 'and') - 0.05, c7 = w(5, 'the') - 0.07;
   const c8 = w(5, 'chest') - 0.05, c9 = w(6, 'at') - 0.07, c10 = w(6, 'cracked') - 0.05, c11 = w(7, 'doctors') - 0.05, c12 = w(7, 'so') - 0.05, c13 = w(8, 'back') - 0.05, c14 = w(9, 'she') - 0.07, c15 = w(9, 'not') - 0.4;
   // the unused belt: hangs from the pillar by her shoulder
-  const hang = (ang, p) => (g, a, b, t) => { const A = pt(ang, 'beltTopP'); B.beltHang(g, p.hx + 0.9 * p.r * (A[0] < p.hx ? -1 : 1), p.hy + 0.5 * p.r, 2.2 * p.r, 0.16 * p.r, t); };
+  const hang = (ang, p) => (g, a, b, t) => { const A = pt(ang, 'beltTopP'); B.beltHang(g, p.hx + 1.7 * p.r * (A[0] < p.hx ? -1 : 1), p.hy + 1.1 * p.r, 2.0 * p.r, 0.16 * p.r, t); };
   // ---------- V1a FRAME 0 "This girl skipped her seatbelt" (car_p): front passenger seat, scrolling, the belt hanging unused ----------
   const CP = 'car_p', o1 = PS('phone', { seated: 1, ex: 'happy', at: 0.1 }), q1 = sit(CP, carRider(X, CP, 'hero', -1, 'sw285', o1)), p1 = q1.p, z1 = X.headZ(p1, 420);
   X.shot(CP, 0, c1, { label: '1a she scrolls, the belt hangs unused (car, frame 0)', cam: push(0, c1, p1.hx, p1.hy + 0.35 * p1.r, z1 * 0.97, 1.12), people: [X.who('me', p1, [[0, 'sw285', q1.o]])], fore: [layer(CP, 'dash'), hang(CP, p1)] });
@@ -62,8 +62,8 @@ export default function spec() {
   // ---------- V6b [board] "shows cracked ribs and a hole in her lung." ----------
   X.board(B.xrayBoard, c10, c11, { label: '6b board: the X-ray: cracked ribs, a hole in her lung', bg: '#1E4F7A', diagram: false, o: { crack: w(6, 'cracked') - c10, lung: w(6, 'hole') - c10 - 0.1 }, cam: X.KC(c10, [[c10, 540, 960, 1.0], [c11, 540, 985, 1.05]], false) });
   // ---------- V7a "Doctors slide a tube into her chest" (er_adult_b): she lies in bed, the doctor holds the tube ----------
-  const EA = 'er_adult_b', o7 = PS('lieBed', { ex: 'pain' }), oT = PS('holdUp', { prop: 'tube285', ex: 'focus', at: 0.2 }), pp = X.place(EA, 'head', 'hero', 'sw285', o7, 0.25, 1), pd = X.place(EA, 'doc', 'doc', 'sw285', oT, 0.25, 1);
-  const zD2 = min(X.headZ(pd, 360), 1080 / (abs(pp.hx - pd.hx) + 3 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
+  const EA = 'er_adult_b', o7 = PS('lieBed', { ex: 'pain' }), oT = PS('holdUp', { prop: 'tube285', ex: 'focus', at: 0.2 }), pp = X.place(EA, 'head', 'hero', 'sw285', o7, 0.25, 1), pd = X.place(EA, [800, pt(EA, 'doc')[1], ppm(EA, 'doc')], 'doc', 'sw285', oT, 0.25, 1);
+  const zD2 = min(X.headZ(pd, 400), 1080 / (abs(pp.hx - pd.hx) + 3.2 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
   X.shot(EA, c11, c12, { label: '7a doctors slide a tube into her chest (ER bed, the doctor with the tube)', cam: push(c11, c12, cxD, cyD, zD2, 1.05),
     people: [X.who('doc', pd, [[c11 - 1, 'sw285', oT]], { clipBelow: pt(EA, 'bedEdge')[1] }), { ...X.who('me', pp, [[c11 - 1, 'sw285', o7]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }], fore: [layer(EA, 'mid')] });
   // ---------- V7b "so she can breathe again." (er2_c): propped up in the bed, pointing at her chest, relieved ----------
@@ -75,8 +75,8 @@ export default function spec() {
   // ---------- V9a [board] "She had buckled it in." (the back seat: the pizza box with the seatbelt across it) ----------
   X.board(B.beltBoard, c14, c15, { label: '9a board: she had buckled the pizza in (back seat, belt across the box)', bg: '#7A3AA8', diagram: false, o: { click: w(9, 'buckled') - c14 + 0.45 }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 975, 1.05]], false) });
   // ---------- V9b THE PUNCHLINE "Not one slice moved." (kitchen_b): she stares at the perfect pizza, hands on her cheeks ----------
-  const KB = 'kitchen_b', o10 = PS('handsFace', { seated: 1, ex: 'shocked', at: 0.1 }), q10 = seated(KB, 'seatHip', 'hero', 'sw285', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 340), pl = pt(KB, 'plate');
-  const pizza = (g, a, b, t) => B.pizzaCard(g, pl[0] - 3.0 * p10.r, pl[1] - 0.9 * p10.r, 4.6 * p10.r, t - c15);
+  const KB = 'kitchen_b', o10 = PS('handsFace', { seated: 1, ex: 'shocked', at: 0.1 }), q10 = seated(KB, 'seatHip', 'hero', 'sw285', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 380), pl = pt(KB, 'plate');
+  const pizza = (g, a, b, t) => B.pizzaCard(g, pl[0] - 2.3 * p10.r, pl[1] - 0.6 * p10.r, 3.4 * p10.r, t - c15);
   X.shot(KB, c15, END, { label: '9b PUNCHLINE: not one slice moved (hero big, the perfect pizza beside her)', cam: push(c15, END, p10.hx - 1.2 * p10.r, p10.hy + 1.6 * p10.r, z10 * 0.95, 1.03), people: [X.who('me', p10, [[c15 - 1, 'sw285', q10.o]])], fore: [layer(KB, 'mid'), pizza] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['seatbelt', 'died', 'pizza', 'minutes', 'truck', 'red', 'slam', 'stops', 'flying', 'chest', 'dashboard', 'er', 'cracked', 'ribs', 'hole', 'lung', 'tube', 'breathe', 'buckled', 'slice'], yAt: () => 1480 });
