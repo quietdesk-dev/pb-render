@@ -7,7 +7,8 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards301.js';
-const ANG = ['kitchen_c', 'bed_teen_a', 'living_a', 'bath_m', 'bed_teen_b', 'kitchen_b', 'class_b', 'class_a', 'clinic_c', 'clinic_b', 'yard_a', 'street_b'];
+import '../lib/boards288.js';   // registers the pills288 prop (loose pills in a hand)
+const ANG = ['kitchen_c', 'bed_teen_a', 'living_a', 'bath_m', 'bed_teen_b', 'kitchen_b', 'class_b', 'class_a', 'clinic_c', 'clinic_d', 'yard_a', 'street_b'];
 const X = await S0('s301-took-headache-pills', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.98 };   // a TEEN (school): no beard, no bald head, no glasses
@@ -25,8 +26,8 @@ export default function spec() {
   const c1 = w(1, 'headaches') + 0.1, c2 = L0(2), c3 = w(2, 'grabs') - 0.05, c4 = L0(3), c5 = L0(4), c6 = w(4, 'every') - 0.05, c7 = L0(5), c8 = w(5, 'bright') - 0.05, c9 = L0(6), c10 = w(6, 'is') - 0.05, c11 = L0(7), c12 = L0(8), c13 = w(8, 'before') - 0.05, c14 = L0(9), c15 = w(9, 'pop') - 0.45;
   const tQ = w(9, 'pop') - 0.1;
   // ---------- 1a FRAME 0 "This guy took headache pills," (kitchen_c): at the counter he swallows a pill with a glass of water, wincing ----------
-  const K1 = 'kitchen_c', o1 = PS('drink', { prop: 'cup', at: 0.3, sip: 2.0, ex: 'pain' }), p1 = standOn(X, K1, 'counter', 'hero', 'sw301', o1, 1), z1 = X.headZ(p1, 540);
-  X.shot(K1, 0, c1, { label: '1a took headache pills (kitchen counter: he swallows a pill with a glass of water, wincing) (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.0 * p1.r, z1 * 0.97, 1.05),
+  const K1 = 'kitchen_c', o1 = PS('eat', { prop: 'pills288', at: 0, bites: 2, ex: 'pain' }), p1 = standOn(X, K1, 'counter', 'hero', 'sw301', o1, 1), z1 = X.headZ(p1, 540);
+  X.shot(K1, 0, c1, { label: '1a took headache pills (kitchen counter: he pops pills into his mouth, wincing) (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.0 * p1.r, z1 * 0.97, 1.05),
     people: [X.who('me', p1, [[-1, 'sw301', o1]])] });
   // ---------- 1b "and his headaches got worse. Here's why." (bed_teen_a): on the bed edge, pained ----------
   const BE = 'bed_teen_a', o2 = PS('sitChair', { seated: 1, furn: false, ex: 'pain', sw: 1.2 }), q2 = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw301', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 420);
@@ -51,7 +52,7 @@ export default function spec() {
   X.shot(KB, c6, c7, { label: '4b every morning, worse than before (breakfast table, pained)', cam: push(c6, c7, p6.hx + 0.3 * p6.r, p6.hy + 1.4 * p6.r, z6 * 0.9, 1.06),
     people: [X.who('me', p6, [[c6 - 1, 'sw301', q6.o]])], fore: [layer(KB, 'mid')] });
   // ---------- 5a "At school, he can't even look" (class_b): at his desk, squinting, face turned away ----------
-  const CB = 'class_b', o7 = PS('handsOnHead', { seated: 1, furn: false, at: 0.1, ex: 'pain', sw: 0.8 }), q7 = seated(CB, [pt(CB, 'hip')[0], pt(CB, 'hip')[1] - 260, ppm(CB, 'hip')], 'hero', 'sw301', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 340);
+  const CB = 'class_b', o7 = PS('armsCrossed', { seated: 1, furn: false, ex: 'pain', sw: 0.8 }), q7 = seated(CB, [pt(CB, 'hip')[0], pt(CB, 'hip')[1] - 260, ppm(CB, 'hip')], 'hero', 'sw301', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 340);
   X.shot(CB, c7, c8, { label: "5a at school he can't even look (class, the other side: he squints, face turned away)", cam: push(c7, c8, p7.hx + 0.9 * p7.r, p7.hy + 1.3 * p7.r, z7 * 0.95, 1.06),
     people: [{ ...X.who('me', p7, [[c7 - 1, 'sw301', q7.o]], { clipBelow: 2450 }), yaw: 0.45 }], fore: [layer(CB, 'mid')] });
   // ---------- 5b "at the bright board." (class_a insert): the chalkboard, too bright; a soft glare ----------
@@ -64,7 +65,7 @@ export default function spec() {
   X.shot(KL, c9, c10, { label: '6a the doctor says taking them that often (clinic two-shot: he sits, the doctor talks)', cam: push(c9, c10, cx8, cy8, z8 * 0.95, 1.1),
     people: [{ ...X.who('me', pP, [[c9 - 1, 'sw301', q8.o]]), yaw: 0.5 }, { ...X.who('doc', pD, [[c9 - 1, 'sw301', q8d.o]]), yaw: 0.5 }] });
   // ---------- 6b "is causing the headaches." (clinic_b): the doctor holds up the pill bottle ----------
-  const KA = 'clinic_b', o9 = PS('holdUp', { prop: 'pillbottle301', at: 0.1, ex: 'focus' }), p9 = X.place(KA, [pt(KA, 'docHead')[0] - 260, pt(KA, 'docHead')[1], ppm(KA, 'docHead')], 'doc', 'sw301', o9, 0.25, -1), z9 = X.headZ(p9, 420);
+  const KA = 'clinic_d', o9 = PS('holdUp', { prop: 'pillbottle301', at: 0.1, ex: 'focus' }), p9 = X.place(KA, [1290, pt(KA, 'docHead')[1], ppm(KA, 'docHead')], 'doc', 'sw301', o9, 0.25, -1), z9 = X.headZ(p9, 420);
   X.shot(KA, c10, c11, { label: '6b is causing the headaches (clinic: the doctor holds up the pill bottle)', cam: push(c10, c11, p9.hx - 0.4 * p9.r, p9.hy + 1.0 * p9.r, z9 * 0.95, 1.05),
     people: [X.who('doc', p9, [[c10 - 1, 'sw301', o9]])] });
   // ---------- 7 [board] "His brain got used to the pills, so it hurts every time they wear off." ----------
