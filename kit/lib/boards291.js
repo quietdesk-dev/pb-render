@@ -36,12 +36,12 @@ export function foam(g, x, y, r, f, k = 1, t = 0) { if (k <= 0) return; g.save()
   for (const [dx, dy, rad_] of pts) { g.fillStyle = '#FFFFFF'; ell(g, x + dx * r, y + dy * r + 0.02 * r * sin(t * 3 + dx * 9), rad_ * r, rad_ * r * 0.9); g.fill(); g.fillStyle = 'rgba(150,170,200,0.28)'; ell(g, x + dx * r + 0.04 * r, y + dy * r + 0.06 * r, rad_ * r * 0.6, rad_ * r * 0.42); g.fill(); }
   g.restore(); }
 // the chin bump: a red dome (k 0..1, 1 = grape size), a bright glint, throb rings at the larger sizes (soft). cx offset: o.dx (head radii, along facing), o.dy
-export function bumpHead(g, x, y, r, f, k = 1, t = 0, o = {}) { if (k <= 0) return; const bx = x + (o.dx ?? 0.3) * r * f, by = y + (o.dy ?? 0.84) * r, R = r * (0.07 + 0.3 * k);
+export function bumpHead(g, x, y, r, f, k = 1, t = 0, o = {}) { if (k <= 0) return; const bx = x + (o.dx ?? 0.3) * r * f, by = y + (o.dy ?? 0.95) * r, R = r * (0.07 + 0.3 * k);
   g.save(); if (k > 0.5) { g.strokeStyle = `rgba(240,90,90,${0.2 + 0.1 * sin(t * 6)})`; g.lineWidth = 0.05 * r; for (let i = 0; i < 2; i++) { g.beginPath(); g.arc(bx, by, R * (1.35 + 0.22 * i + 0.05 * sin(t * 6 + i)), 0, 7); g.stroke(); } }
   g.fillStyle = INK; ell(g, bx, by, R + 0.035 * r, R * 0.95 + 0.035 * r); g.fill(); g.fillStyle = BUMP; ell(g, bx, by, R, R * 0.95); g.fill();
   g.fillStyle = BUMP2; ell(g, bx - 0.2 * R, by - 0.25 * R, 0.55 * R, 0.4 * R); g.fill(); g.fillStyle = 'rgba(255,255,255,0.65)'; ell(g, bx - 0.38 * R, by - 0.42 * R, 0.2 * R, 0.12 * R, -0.5); g.fill(); g.restore(); }
 // a big bandage on the chin: a white gauze pad with an ink outline, two cream tape strips crossing it
-export function bandage(g, x, y, r, f, k = 1, o = {}) { if (k <= 0) return; const bx = x + (o.dx ?? 0.12) * r * f, by = y + (o.dy ?? 0.82) * r, W = (o.w ?? 0.85) * r, H = (o.h ?? 0.62) * r;
+export function bandage(g, x, y, r, f, k = 1, o = {}) { if (k <= 0) return; const bx = x + (o.dx ?? 0.12) * r * f, by = y + (o.dy ?? 0.97) * r, W = (o.w ?? 0.8) * r, H = (o.h ?? 0.5) * r;
   g.save(); g.globalAlpha = k; g.translate(bx, by); g.rotate(0.06 * f);
   g.fillStyle = INK; rr(g, -W / 2 - 0.045 * r, -H / 2 - 0.045 * r, W + 0.09 * r, H + 0.09 * r, 0.1 * r); g.fill(); g.fillStyle = '#F7F3EA'; rr(g, -W / 2, -H / 2, W, H, 0.08 * r); g.fill();
   g.fillStyle = '#FFFFFF'; rr(g, -0.3 * W, -0.32 * H, 0.6 * W, 0.64 * H, 0.05 * r); g.fill(); g.strokeStyle = 'rgba(160,130,90,0.55)'; g.lineWidth = 0.025 * r; g.strokeRect(-0.3 * W, -0.32 * H, 0.6 * W, 0.64 * H);

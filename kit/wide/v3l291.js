@@ -61,7 +61,7 @@ export default function spec() {
   // ---------- V9 "Two days later, a bump on his chin swells up and throbs." (class_a): at his desk, hands on his cheeks, a small bump swelling ----------
   const CL = 'class_a', o9 = PS('handsFace', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q9 = seated(CL, 'hip', 'hero', 'sw291', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 400), tSw = w(5, 'swells');
   X.shot(CL, c8, c9, { label: '9 two days later a bump on his chin swells up (class: hands on his cheeks, a small bump)', cam: push(c8, c9, p9.hx + 0.3 * p9.r, p9.hy + 1.5 * p9.r, z9 * 0.97, 1.05),
-    people: [{ ...X.who('me', p9, [[c8 - 1, 'sw291', q9.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CL, 'mid'), bumpOn(p9, 'sw291', q9.o, c8 - 1, (t) => 0.28 + 0.2 * ss((t - tSw + 0.1) / 0.5), { dy: 0.9 })] });
+    people: [{ ...X.who('me', p9, [[c8 - 1, 'sw291', q9.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CL, 'mid'), bumpOn(p9, 'sw291', q9.o, c8 - 1, (t) => 0.28 + 0.2 * ss((t - tSw + 0.1) / 0.5), { dy: 1.0 })] });
   // ---------- V10 [board] bump swells + throbs ----------
   X.board(B.bumpBoard, c9, c10, { label: '10 board: the chin in profile, a red bump swells, soft throb rings', bg: '#8A2A4A', diagram: false, o: { skin: SK }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.05]], false) });
   // ---------- V11 "By the weekend, it's hot, hard," (bed_teen_a): on the bed edge he checks the big bump on his phone ----------
@@ -77,7 +77,7 @@ export default function spec() {
   const pD = X.place(EB, [dk[0] + (HA[0] - 0.55 * p13.r - DH[0]), dk[1] + (HA[1] + 0.7 * p13.r - DH[1]), ppm(EB, 'doc')], 'doc', 'sw291', oD, 0.25, 1);
   const spanX = abs(pD.hx - p13.hx) + 4.2 * p13.r, spanY = abs(p13.hy - pD.hy) + 6.0 * p13.r, z13 = min(1080 / spanX, 1920 / spanY), cx13 = (p13.hx + pD.hx) / 2, cy13 = (pD.hy - 1.5 * pD.r + p13.hy + 3.5 * p13.r) / 2;
   X.shot(EB, c12, c13, { label: '13 at the ER a doctor opens it up and drains it (he lies in bed, the doctor holds a scalpel at the bump)', cam: push(c12, c13, cx13, cy13, z13, 1.03),
-    people: [X.who('doc', pD, [[c12 - 1, 'sw291', oD]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', p13, [[c12 - 1, 'sw291', o13]], { clipBelow: p13.hy + 1.15 * p13.r }), front: true }], fore: [layer(EB, 'mid'), bumpOn(p13, 'sw291', o13, c12 - 1, 1.0)] });
+    people: [{ ...X.who('me', p13, [[c12 - 1, 'sw291', o13]], { clipBelow: p13.hy + 1.15 * p13.r }), front: true }, X.who('doc', pD, [[c12 - 1, 'sw291', oD]], { clipBelow: pt(EB, 'bedEdge')[1] })], fore: [layer(EB, 'mid'), bumpOn(p13, 'sw291', o13, c12 - 1, 1.0)] });
   // ---------- V14 [board] drain ----------
   X.board(B.drainBoard, c13, c14, { label: '14 board: the bump shrinks, a clean gauze pad covers it, a green check', bg: '#1E6E86', diagram: false, o: { skin: SK }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 975, 1.05]], false) });
   // ---------- V15 "He leaves with a big bandage" (street_c): he walks, a big white bandage on his chin ----------
@@ -87,7 +87,7 @@ export default function spec() {
   // ---------- V16 "right on his chin." (car_ps): in the car he points ahead, the bandage on his chin (profile) ----------
   const CS = 'car_ps', o16 = PS('point', { ex: 'neutral', at: 0.2 }), q16 = sit(CS, carRider(X, CS, 'hero', -1, 'sw291', o16)), p16 = q16.p, z16 = X.headZ(p16, 420);
   X.shot(CS, c15, c16, { label: '16 right on his chin (in the car, profile, the bandage on his chin)', cam: push(c15, c16, p16.hx, p16.hy + 1.3 * p16.r, z16 * 0.96, 1.07), people: [X.who('me', p16, [[c15 - 1, 'sw291', q16.o]])],
-    fore: [layer(CS, 'console'), bandOn(p16, 'sw291', q16.o, c15 - 1, { dx: 0.45, dy: 0.8, w: 0.7, h: 0.58 })] });
+    fore: [layer(CS, 'console'), bandOn(p16, 'sw291', q16.o, c15 - 1, { dx: 0.45, dy: 0.95, w: 0.7, h: 0.5 })] });
   // ---------- V17 THE PUNCHLINE "All that, to shave off six little chin hairs." (living_a): on the couch, BIG, the bandage, shrug, a ring with SIX hairs ----------
   const LA = 'living_a', o17 = PS('shrug', { at: 0.3, hold: 1.8, ex: 'happy', furn: false }), q17 = seated(LA, 'couchHip', 'hero', 'sw291', o17, 1), p17 = q17.p, z17 = X.headZ(p17, 400), r17 = p17.r, tR = L0(9) + 0.7;
   const ring = (g, a, b, t) => { const h = HD(p17, 'sw291', q17.o, c16 - 1)(t); B.hairsRing(g, h[0] - 2.3 * r17, h[1] - 0.2 * r17, 0.8 * r17, ss((t - tR) / 0.25), SK, t); };
