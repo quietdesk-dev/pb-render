@@ -35,6 +35,11 @@ addProp('pills288', 4.2, 'h', { rot: -PI / 2, use: [0, 0], band: 3, draw(g) {
   g.lineJoin = 'round'; g.beginPath(); g.roundRect(-3.2, -3.6, 6.4, 8.6, 1.1); g.fillStyle = '#F29A22'; g.fill(); g.lineWidth = 0.45; g.strokeStyle = '#120E18'; g.stroke();
   g.beginPath(); g.roundRect(-3.5, -6.0, 7.0, 2.8, 0.9); g.fillStyle = '#FFFFFF'; g.fill(); g.stroke();
   g.fillStyle = '#FFFFFF'; g.fillRect(-3.2, -1.7, 6.4, 4.4); g.strokeRect(-3.2, -1.7, 6.4, 4.4); g.fillStyle = '#E8283A'; g.fillRect(-0.55, -0.9, 1.1, 2.8); g.fillRect(-1.6, 0.0, 3.2, 1.0); } });
+// a blood-draw syringe, bigger than the kit's (reads at phone size): a clear barrel full of dark red blood, a silver needle
+addProp('bloodSyringe288', 8.5, 'h', { rot: 0, use: [0, 13], draw(g) {
+  g.beginPath(); g.moveTo(-0.3, 6); g.lineTo(0.3, 6); g.lineTo(0.12, 13); g.lineTo(-0.12, 13); g.closePath(); g.fillStyle = '#C9D2DC'; g.fill(); g.lineWidth = 0.3; g.strokeStyle = '#120E18'; g.stroke();
+  g.beginPath(); g.roundRect(-1.7, -6, 3.4, 12, 0.7); g.fillStyle = 'rgba(235,246,252,0.97)'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#120E18'; g.stroke();
+  g.fillStyle = '#C8142E'; g.fillRect(-1.35, -1, 2.7, 6.6); g.fillStyle = '#F4F6F8'; g.fillRect(-3, -6.7, 6, 1.0); g.fillRect(-0.5, -11, 1, 4.4); g.fillRect(-1.9, -11.8, 3.8, 1.0); } });
 // a soda can (warm): the kit's can, plus steam is drawn by the spec
 // ---------- the molar ----------
 const MOLAR = [[-150, 0], [-190, -90, -170, -190, -90, -190], [-50, -190, -20, -150, 0, -150], [20, -150, 50, -190, 90, -190], [170, -190, 190, -90, 150, 0], [140, 90, 120, 230, 70, 330], [55, 355, 30, 340, 28, 300], [22, 220, 18, 120, 0, 70], [-18, 120, -22, 230, -28, 300], [-30, 340, -55, 355, -70, 330], [-120, 230, -140, 90, -150, 0]];
