@@ -37,4 +37,13 @@ export function close(g, u) { bg(g); const p = Math.round(u), cw = 540, ch = 640
   for (let i = 0; i < 6; i++) { const n = NAMES[p * 3 + (i >> 1)]; if (!n) continue; const c = i % 2, r = i >> 1, face = c ? 'q3' : 'front';
     g.save(); g.beginPath(); g.rect(c * cw + 2, r * ch + 2, cw - 4, ch - 4); g.clip(); fig(g, n, tOf(n), c * cw + cw * 0.5, r * ch + ch + 300, 1.9, { face, who: WHO(n, 1) }); g.restore(); label(g, `${n} ${face}`, c * cw + cw / 2, r * ch + 28, '#B0302A', 22); }
 }
-export const PAGES = { grid: Math.ceil(NAMES.length / 3), ba: Math.ceil(BA.length / 3), close: Math.ceil(NAMES.length / 3) };
+// bent + floor poses need room (they reach past a 180 px cell): wide@p, 3 poses a page, [front | 3/4 | side] x [light row, dark row], cells 360 x 320
+const WIDE = ['bendOver', 'stuckBent', 'tieShoe', 'docSqueeze', 'fall', 'kneelLift'];
+export function wide(g, u) { bg(g); const p = Math.round(u), cw = 360, ch = 320;
+  for (let k = 0; k < 3; k++) { const n = WIDE[p * 3 + k]; if (!n) continue;
+    for (const dark of [0, 1]) { const r = k * 2 + dark, y0 = r * ch; g.fillStyle = k % 2 ? 'rgba(0,0,0,0.035)' : 'rgba(255,255,255,0.25)'; g.fillRect(0, y0, 1080, ch);
+      ['front', 'q3', 'side'].forEach((face, c) => { g.save(); g.beginPath(); g.rect(c * cw + 2, y0 + 30, cw - 4, ch - 32); g.clip();
+        try { fig(g, n, tOf(n), c * cw + cw * (n === 'fall' ? 0.62 : 0.4), y0 + ch - 34, 0.5, { face, who: WHO(n, dark) }); } catch (e) { label(g, 'ERR ' + e.message.slice(0, 18), c * cw + cw / 2, y0 + 160, '#C00', 13); }
+        g.restore(); label(g, `${n} ${face} ${dark ? 'dark' : 'light'}`, c * cw + cw / 2, y0 + 24, '#B0302A', 17); }); } }
+}
+export const PAGES = { grid: Math.ceil(NAMES.length / 3), ba: Math.ceil(BA.length / 3), close: Math.ceil(NAMES.length / 3), wide: 2 };
