@@ -101,7 +101,7 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
     handsThroat: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0.1)) / 0.25), sh = (q) => 1.3 * sin(t * 19 + q) * k;
       P.lean += 0.1 * k; P.head -= 0.12 * k; P.ex = o.ex || (k > 0.4 ? 'scared' : 'neutral'); P.mouth = 0.55 * k; P.mouthO = 1;
       armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; return [[Hd[0] + 25 * cos(a) - 40 * sin(a) + sh(1), Hd[1] + 25 * sin(a) + 40 * cos(a) + sh(2)], PI - 0.2]; }, k);
-      armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; return [[Hd[0] - 24 * cos(a) - 42 * sin(a) + 0.6 * sh(3), Hd[1] - 24 * sin(a) + 42 * cos(a) + 0.6 * sh(4)], PI + 0.25]; }, k);
+      armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; return [[Hd[0] + 5 * cos(a) - 42 * sin(a) + 0.6 * sh(3), Hd[1] + 5 * sin(a) + 42 * cos(a) + 0.6 * sh(4)], PI - 0.1]; }, k);
       P.hF = k > 0.5 ? 'spread' : 'open'; P.hB = k > 0.5 ? 'palm' : 'open'; if (o.seated) sitify(P, t, o);
       return fin(P, 'handsThroat', o, { B: k > 0.3 ? 'front' : 'auto', low: 'FB', lowK: k }); },
     // --- pats a partner's back: the partner stands IN FRONT facing the same way (their back to you), hip o.to u ahead (default 34); o.dy = pat height (u, + = lower) ---

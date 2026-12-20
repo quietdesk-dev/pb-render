@@ -25,7 +25,7 @@ addProp('tablet282', 9, 'h', { rot: -PI / 2, use: [0, 0], band: 6, draw(g) {
   g.strokeStyle = '#9CD8FF'; g.lineWidth = 0.35; for (let i = 0; i < 5; i++) { g.beginPath(); g.moveTo(-3.2, -5.6 + i * 1.5); g.quadraticCurveTo(0, -6.4 + i * 1.5, 3.2, -5.6 + i * 1.5); g.stroke(); }
   g.strokeStyle = '#E8F6FF'; g.lineWidth = 0.5; g.beginPath(); g.moveTo(0, -6.4); g.lineTo(0, 1.8); g.stroke();
   g.fillStyle = '#F6F8FC'; g.beginPath(); g.roundRect(-0.9, 1.9, 1.8, 4.6, 0.6); g.fill(); g.fillStyle = '#3AA0E8'; g.fillRect(-0.45, 1.9, 0.9, 3.2); } });
-addProp('bagbrush282', 8, 'h', { rot: -PI / 2, use: [0, 0], band: 3.5, draw(g) {
+addProp('bagbrush282', 11.4, 'h', { rot: -PI / 2, use: [0, 0], band: 3.5, draw(g) {
   g.lineJoin = 'round'; g.fillStyle = 'rgba(232,244,255,0.78)'; g.beginPath(); g.roundRect(-3.2, -9.5, 6.4, 19, 0.8); g.fill(); g.lineWidth = 0.5; g.strokeStyle = INK; g.stroke();
   g.fillStyle = 'rgba(255,255,255,0.5)'; g.fillRect(1.2, -8.5, 0.8, 13);
   g.save(); g.rotate(0.12); g.fillStyle = '#3AA0E8'; g.beginPath(); g.roundRect(-0.9, -6, 1.8, 14, 0.8); g.fill(); g.stroke();
