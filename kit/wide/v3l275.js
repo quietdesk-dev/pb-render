@@ -40,9 +40,9 @@ export default function spec() {
   const c8 = w(5, 'something') - 0.05, c9 = w(5, 'rubber') - 0.05, c10 = w(6, 'lump') - 0.05, c11 = w(7, 'the') - 0.05, c12 = w(7, 'tore') - 0.05, c13 = w(8, 'a') - 0.05, c14 = w(8, 'sews') - 0.05;
   const c15 = w(9, 'back') - 0.05, tGag = w(9, 'shows') - 0.05, tNot = w(9, 'not');
   // ---- V1 FRAME 0 (yard_c): he walks across the lawn with every bag hooked on both hands ----
-  const YC = 'yard_c', W1 = PS('carryBag', { walk: 1, rate: 0.5, ex: 'worried' }), p1 = standOn(X, YC, 'bed', 'hero', 'sw275', W1, 1), z1 = X.headZ(p1, 450), T1 = -0.4, hF1 = HJ(p1, 'sw275', W1, T1, 'CF'), hB1 = HJ(p1, 'sw275', W1, T1, 'CB'), hd1 = HJ(p1, 'sw275', W1, T1, 'Hd');
+  const YC = 'yard_c', W1 = PS('carryBag', { ex: 'worried' }), p1 = standOn(X, YC, 'bed', 'hero', 'sw275', W1, 1), z1 = X.headZ(p1, 450), T1 = -0.4, hF1 = HJ(p1, 'sw275', W1, T1, 'CF'), hB1 = HJ(p1, 'sw275', W1, T1, 'CB'), hd1 = HJ(p1, 'sw275', W1, T1, 'Hd');
   X.shot(YC, 0, c1, { label: '1 he carries every bag at once (frame 0)', cam: X.KC(0, [[0, hd1(0)[0] + 0.3 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97], [c1, hd1(c1)[0] + 0.3 * p1.r, p1.hy + 1.45 * p1.r, z1 * 1.03, (u) => u]]),
-    people: [{ ...X.who('me', p1, [[T1, 'sw275', { ...W1, amp: 1.5 }]]), yaw: 0.35 }], fore: [layer(YC, 'bed'), (g, tl, v, t) => { bags(g, hF1(t), p1.r, 4, t, B.BAGC, 0); bags(g, hB1(t), p1.r, 3, t, B.BAGC, 4); }] });
+    people: [{ ...X.who('me', p1, [[T1, 'sw275', { ...W1, amp: 2.2 }]]), yaw: 0.35 }], fore: [layer(YC, 'bed'), (g, tl, v, t) => { bags(g, hF1(t), p1.r, 4, t, B.BAGC, 0); bags(g, hB1(t), p1.r, 3, t, B.BAGC, 4); }] });
   // ---- V2 "needed surgery. Here's why." (er2_a flash-forward): propped up in the ER bed, hands on his chest, in pain ----
   const EA = 'er2_a', o2 = PS('clutchChest', { seated: 1, furn: false, bed: 1, ex: 'pain' }), p2 = propped(EA, 'hero', 'pose', o2, 1, 1.7), z2 = X.headZ(p2, 420); sit(EA, { p: p2, act: 'pose', o: o2 });
   X.shot(EA, c1, c2, { label: '2 needed surgery (ER bed, in pain)', cam: X.KC(c1, [[c1, p2.hx + 0.1 * p2.r, p2.hy + 1.4 * p2.r, z2 * 0.96], [c2, p2.hx + 0.2 * p2.r, p2.hy + 1.35 * p2.r, z2 * 1.05]]),
