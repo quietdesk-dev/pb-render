@@ -1,0 +1,617 @@
+{
+ "s290_001": {
+  "start": 0.0,
+  "end": 3.785,
+  "onsets": [],
+  "text": "This guy tried on a ring and almost lost his finger. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "tried",
+    0.576,
+    0.826
+   ],
+   [
+    "on",
+    0.851,
+    0.926
+   ],
+   [
+    "a",
+    0.951,
+    1.001
+   ],
+   [
+    "ring",
+    1.076,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "almost",
+    1.526,
+    1.901
+   ],
+   [
+    "lost",
+    1.951,
+    2.201
+   ],
+   [
+    "his",
+    2.226,
+    2.351
+   ],
+   [
+    "finger.",
+    2.401,
+    2.73
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s290_002": {
+  "start": 3.785,
+  "end": 7.325,
+  "onsets": [],
+  "text": "At a party, he jams a tiny ring on his finger as a joke.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.101,
+    4.151
+   ],
+   [
+    "a",
+    4.151,
+    4.301
+   ],
+   [
+    "party,",
+    4.301,
+    4.676
+   ],
+   [
+    "he",
+    4.751,
+    4.826
+   ],
+   [
+    "jams",
+    4.876,
+    5.226
+   ],
+   [
+    "a",
+    5.226,
+    5.376
+   ],
+   [
+    "tiny",
+    5.376,
+    5.776
+   ],
+   [
+    "ring",
+    5.851,
+    6.051
+   ],
+   [
+    "on",
+    6.101,
+    6.151
+   ],
+   [
+    "his",
+    6.176,
+    6.301
+   ],
+   [
+    "finger",
+    6.351,
+    6.601
+   ],
+   [
+    "as",
+    6.676,
+    6.751
+   ],
+   [
+    "a",
+    6.751,
+    6.901
+   ],
+   [
+    "joke.",
+    6.901,
+    7.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s290_003": {
+  "start": 7.325,
+  "end": 9.785,
+  "onsets": [],
+  "text": "It slides on, but it won't come back off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.651,
+    7.751
+   ],
+   [
+    "slides",
+    7.826,
+    8.226
+   ],
+   [
+    "on,",
+    8.276,
+    8.501
+   ],
+   [
+    "but",
+    8.551,
+    8.651
+   ],
+   [
+    "it",
+    8.676,
+    8.726
+   ],
+   [
+    "won't",
+    8.776,
+    8.96
+   ],
+   [
+    "come",
+    9.026,
+    9.201
+   ],
+   [
+    "back",
+    9.251,
+    9.476
+   ],
+   [
+    "off.",
+    9.526,
+    9.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s290_004": {
+  "start": 9.785,
+  "end": 13.215,
+  "onsets": [],
+  "text": "He pulls and twists, and his finger starts to swell.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.126,
+    10.201
+   ],
+   [
+    "pulls",
+    10.276,
+    10.651
+   ],
+   [
+    "and",
+    10.701,
+    10.776
+   ],
+   [
+    "twists,",
+    10.851,
+    11.251
+   ],
+   [
+    "and",
+    11.301,
+    11.376
+   ],
+   [
+    "his",
+    11.401,
+    11.526
+   ],
+   [
+    "finger",
+    11.576,
+    11.851
+   ],
+   [
+    "starts",
+    11.901,
+    12.22
+   ],
+   [
+    "to",
+    12.276,
+    12.351
+   ],
+   [
+    "swell.",
+    12.426,
+    12.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s290_005": {
+  "start": 13.215,
+  "end": 16.165,
+  "onsets": [],
+  "text": "The more it swells, the tighter the ring squeezes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.477,
+    13.527
+   ],
+   [
+    "more",
+    13.577,
+    13.802
+   ],
+   [
+    "it",
+    13.827,
+    13.927
+   ],
+   [
+    "swells,",
+    14.002,
+    14.452
+   ],
+   [
+    "the",
+    14.502,
+    14.552
+   ],
+   [
+    "tighter",
+    14.627,
+    14.952
+   ],
+   [
+    "the",
+    15.002,
+    15.077
+   ],
+   [
+    "ring",
+    15.127,
+    15.302
+   ],
+   [
+    "squeezes.",
+    15.352,
+    15.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s290_006": {
+  "start": 16.165,
+  "end": 18.745,
+  "onsets": [],
+  "text": "Soap, ice, and butter don't move it at all.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Soap,",
+    16.327,
+    16.602
+   ],
+   [
+    "ice,",
+    16.727,
+    17.052
+   ],
+   [
+    "and",
+    17.127,
+    17.202
+   ],
+   [
+    "butter",
+    17.277,
+    17.552
+   ],
+   [
+    "don't",
+    17.602,
+    17.777
+   ],
+   [
+    "move",
+    17.827,
+    18.052
+   ],
+   [
+    "it",
+    18.102,
+    18.227
+   ],
+   [
+    "at",
+    18.277,
+    18.352
+   ],
+   [
+    "all.",
+    18.402,
+    18.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s290_007": {
+  "start": 18.745,
+  "end": 22.265,
+  "onsets": [],
+  "text": "At the ER, the doctor cuts the ring off with a tiny saw.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.052,
+    19.127
+   ],
+   [
+    "the",
+    19.152,
+    19.252
+   ],
+   [
+    "ER,",
+    19.327,
+    19.802
+   ],
+   [
+    "the",
+    19.852,
+    19.902
+   ],
+   [
+    "doctor",
+    19.952,
+    20.3
+   ],
+   [
+    "cuts",
+    20.377,
+    20.627
+   ],
+   [
+    "the",
+    20.677,
+    20.752
+   ],
+   [
+    "ring",
+    20.802,
+    20.977
+   ],
+   [
+    "off",
+    21.027,
+    21.227
+   ],
+   [
+    "with",
+    21.252,
+    21.352
+   ],
+   [
+    "a",
+    21.377,
+    21.427
+   ],
+   [
+    "tiny",
+    21.502,
+    21.877
+   ],
+   [
+    "saw.",
+    21.952,
+    22.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s290_008": {
+  "start": 22.265,
+  "end": 25.245,
+  "onsets": [],
+  "text": "His finger finally shrinks, and he can bend it again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    22.677,
+    22.802
+   ],
+   [
+    "finger",
+    22.852,
+    23.177
+   ],
+   [
+    "finally",
+    23.277,
+    23.702
+   ],
+   [
+    "shrinks,",
+    23.802,
+    24.127
+   ],
+   [
+    "and",
+    24.177,
+    24.252
+   ],
+   [
+    "he",
+    24.277,
+    24.352
+   ],
+   [
+    "can",
+    24.402,
+    24.527
+   ],
+   [
+    "bend",
+    24.577,
+    24.802
+   ],
+   [
+    "it",
+    24.827,
+    24.877
+   ],
+   [
+    "again.",
+    24.927,
+    25.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s290_009": {
+  "start": 25.245,
+  "end": 28.03,
+  "onsets": [],
+  "text": "The ring cost a quarter, from a gumball machine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.627,
+    25.702
+   ],
+   [
+    "ring",
+    25.752,
+    25.927
+   ],
+   [
+    "cost",
+    25.977,
+    26.227
+   ],
+   [
+    "a",
+    26.252,
+    26.277
+   ],
+   [
+    "quarter,",
+    26.352,
+    26.727
+   ],
+   [
+    "from",
+    26.802,
+    26.902
+   ],
+   [
+    "a",
+    26.927,
+    26.977
+   ],
+   [
+    "gumball",
+    27.052,
+    27.477
+   ],
+   [
+    "machine.",
+    27.502,
+    27.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
