@@ -14,7 +14,7 @@ CAST.mom = { ...REAL_CAST.girlA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.ha
 CAST.doc = { ...REAL_CAST.docA };
 const PS = (pose, o = {}) => ({ pose, ...o });
 // sw278: a kit pose with a small head sway (head only; the arms stay the kit's) so nobody is frozen
-ACTIONS.sw278 = (t, o = {}) => { const P = ACTIONS.pose(t, o); P.head += (o.sw ?? 0.1) * sin(t * 3.1); return P; };
+ACTIONS.sw278 = (t, o = {}) => { const P = ACTIONS.pose(t, o); P.head += (o.sw ?? 0.2) * sin(t * 3.1); return P; };
 export default function spec() {
   const { w } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -70,7 +70,7 @@ export default function spec() {
   X.shot(CP, c11, c12, { label: "9 he can't push off his toes (car, in pain)", cam: push(c11, c12, p9.hx, p9.hy + 1.3 * p9.r, z9 * 0.97, 1.05),
     people: [X.who('me', p9, [[c11 - 1, 'sw278', q9.o]])], fore: [layer(CP, 'console')] });
   // ---------- V10 "so his mom drives him to the clinic." (car_s): mom at the wheel, worried ----------
-  const CS = 'car_s', qD = sit(CS, carDriver(X, CS, 'mom', 1, { steer: [[0, -0.3], [1.6, -0.36], [2.6, -0.3]], ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 390), gX = pt(CS, 'gripL')[0];
+  const CS = 'car_s', qD = sit(CS, carDriver(X, CS, 'mom', 1, { steer: [[0, -0.3], [0.8, -0.62], [1.6, -0.2], [2.6, -0.5]], ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 390), gX = pt(CS, 'gripL')[0];
   X.shot(CS, c12, c13, { label: '10 his mom drives him to the clinic', cam: push(c12, c13, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97, 1.04),
     people: [X.who('mom', pD, [[c12 - 1, qD.act, qD.o]])], fore: [layer(CS, 'console')] });
   // ---------- V11 "The doctor" (clinic_d): he sits on the table pointing at his calf, the doctor leans in ----------
