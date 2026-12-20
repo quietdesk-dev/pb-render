@@ -41,12 +41,12 @@ export default function spec() {
   X.shot(BA, c2, c3, { label: '2a he has a fever (on the bed edge, holds up a thermometer)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.06),
     people: [X.who('me', p3, [[c2 - 1, 'sw292', q3.o]])], fore: [layer(BA, 'mid')] });
   // ---------- V2b "but he refuses to miss a single practice." (living_a): arms crossed, stubborn, sports bag at his feet ----------
-  const LA = 'living_a', o4 = PS('armsCrossed', { ex: 'determined' }), p4 = standOn(X, LA, 'floor', 'hero', 'sw292', o4, -1), z4 = X.headZ(p4, 330);
-  X.shot(LA, c3, c4, { label: '2b but he refuses to miss practice (arms crossed)', cam: push(c3, c4, p4.hx - 0.3 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97, 1.05),
+  const LA = 'living_a', o4 = PS('armsCrossed', { ex: 'determined' }), p4 = standOn(X, LA, 'floor', 'hero', 'sw292', o4, -1), z4 = X.headZ(p4, 400);
+  X.shot(LA, c3, c4, { label: '2b but he refuses to miss practice (arms crossed)', cam: push(c3, c4, p4.hx - 0.3 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.05),
     people: [X.who('me', p4, [[c3 - 1, 'sw292', o4]])] });
   // ---------- V3a "He runs sprint after sprint" (field_a, closer, the other way) ----------
-  const R3 = PS('run', { rate: 0.12 }), T3 = c4 - 0.3, p5 = midAt(standOn(X, FD, 'field', 'hero', 'sw292', PS('stand'), -1), 'run', 0.12, -1, T3, (c4 + c5) / 2, 780), z5 = X.headZ(p5, 420);
-  X.shot(FD, c4, c5, { label: '3a sprint after sprint (closer, running the other way)', cam: X.KC(c4, [[c4, 780, p5.hy + 1.3 * p5.r, z5 * 0.97], [c5, 780, p5.hy + 1.25 * p5.r, z5 * 1.03]]),
+  const R3 = PS('run', { rate: 0.12 }), T3 = c4 - 0.3, p5 = midAt(standOn(X, FD, 'field', 'hero', 'sw292', PS('stand'), -1), 'run', 0.12, -1, T3, (c4 + c5) / 2, 780), z5 = X.headZ(p5, 340);
+  X.shot(FD, c4, c5, { label: '3a sprint after sprint (closer, running the other way)', cam: X.KC(c4, [[c4, 780, p5.hy + 1.9 * p5.r, z5 * 0.97], [c5, 780, p5.hy + 1.85 * p5.r, z5 * 1.03]]),
     people: [{ ...X.who('me', p5, [[T3, 'pose', R3]]), yaw: 0.3 }] });
   // ---------- V3b "while the virus is still in his body." (bath_m): at the bathroom mirror, worn out ----------
   const LB = 'bath_m', o6 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.1 }), p6 = standOn(X, LB, 'mir', 'hero', 'sw292', o6, 1), z6 = X.headZ(p6, 330);
@@ -85,7 +85,7 @@ export default function spec() {
     people: [{ ...X.who('me', p12, [[c14 - 1, 'sw292', o12]], { clipBelow: p12.hy + 1.5 * p12.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- V9a "He didn't want to miss one practice." (field_a, wide): his team keeps practicing without him ----------
   const R13 = PS('run', { rate: 0.1 }), R14 = PS('run', { rate: 0.13 }), T13 = c15 - 0.3, tm13 = (c15 + c16) / 2;
-  const p13 = midAt(standOn(X, FD, 'field', 'tm1', 'sw292', PS('stand'), 1), 'run', 0.1, 1, T13, tm13, 700), p14 = midAt(standOn(X, FD, 'field', 'tm2', 'sw292', PS('stand'), 1), 'run', 0.13, 1, T13, tm13, 980), z13 = X.headZ(p13, 300);
+  const p13 = midAt(standOn(X, FD, 'field', 'tm1', 'sw292', PS('stand'), 1), 'run', 0.1, 1, T13, tm13, 560), p14 = midAt(standOn(X, FD, 'field', 'tm2', 'sw292', PS('stand'), 1), 'run', 0.13, 1, T13, tm13, 1060), z13 = X.headZ(p13, 300);
   const cy13 = Math.min(p13.hy + 2.6 * p13.r, 2880 - 960 / (z13 * 0.97) - 8);
   X.shot(FD, c15, c16, { label: '9a he did not want to miss one practice (his teammates run on without him, wide)', cam: X.KC(c15, [[c15, 810, cy13, z13 * 0.97], [c16, 810, cy13, z13 * 1.0]]),
     people: [X.who('tm1', p13, [[T13, 'pose', R13]]), X.who('tm2', p14, [[T13, 'pose', R14]])] });
