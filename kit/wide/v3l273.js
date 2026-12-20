@@ -17,8 +17,8 @@ CAST.doc = { ...REAL_CAST.docB };
 CAST.nurse = { ...REAL_CAST.nurseA };
 const SKH = HE.skin;
 // his red sneaker as a held prop (side view, toe right; the hand pinches the collar at the back)
-addProp('sneaker273', 11, 'w', { rot: -0.5, use: [-6, -2.2], band: 3, draw(g) {
-  g.lineJoin = 'round'; g.beginPath(); g.moveTo(-10, -4); g.lineTo(-5, -4.6); g.quadraticCurveTo(-1, -3.4, 3, -1.4); g.quadraticCurveTo(9, -0.8, 10, 2); g.lineTo(10, 4); g.lineTo(-10, 4); g.closePath();
+addProp('sneaker273', 11, 'h', { rot: -PI / 2, use: [-3.4, 1.5], band: 4, draw(g) {
+  g.rotate(-PI / 2); g.lineJoin = 'round'; g.beginPath(); g.moveTo(-10, -4); g.lineTo(-5, -4.6); g.quadraticCurveTo(-1, -3.4, 3, -1.4); g.quadraticCurveTo(9, -0.8, 10, 2); g.lineTo(10, 4); g.lineTo(-10, 4); g.closePath();
   g.fillStyle = B.RED; g.fill(); g.lineWidth = 0.7; g.strokeStyle = '#2A0A10'; g.stroke();
   g.fillStyle = '#F6F4EE'; g.fillRect(-10.3, 3.8, 20.6, 2.6); g.lineWidth = 0.5; g.strokeRect(-10.3, 3.8, 20.6, 2.6);
   g.fillStyle = '#FFFFFF'; g.fillRect(-1.5, -1.6, 5, 0.7); g.fillRect(0.2, -0.6, 5, 0.7); g.fillStyle = '#2A0A10'; g.beginPath(); g.ellipse(-6.5, -4.2, 3, 0.8, 0, 0, 2 * PI); g.fill(); } });
@@ -37,7 +37,7 @@ export default function spec() {
   // ---- V1 FRAME 0 "This guy put on his shoes" (yard_a lawn, day): he holds up a red sneaker, big ----
   const YA = 'yard_a', o1 = PS('holdUp', { prop: 'sneaker273' }), p1 = X.place(YA, 'tblHead', 'hero', 'pose', o1, 0.25, 1), z1 = X.headZ(p1, 400);
   X.shot(YA, 0, c1, { label: '1 he holds up his red sneaker (frame 0)', cam: X.KC(0, [[0, p1.hx, p1.hy + 1.7 * p1.r, z1 * 0.97], [c1, p1.hx, p1.hy + 1.65 * p1.r, z1 * 1.05]]),
-    people: [{ ...X.who('me', p1, [[-1, 'pose', o1]], { clipBelow: pt(YA, 'tableTop')[1] }), yaw: 0.3 }], fore: [layer(YA, 'patio')] });
+    people: [{ ...X.who('me', p1, [[-1, 'pose', o1]], { clipBelow: pt(YA, 'tableTop')[1] }), hideBelow: 'B', yaw: 0.3 }], fore: [layer(YA, 'patio')] });
   // ---- V2 "and landed in the ER. Here's" (er2_c flash-forward): lying in the ER bed in pain ----
   const E2 = 'er2_c', o2 = PS('lieBed', { ex: 'pain' }), p2 = X.place(E2, 'head', 'hero', 'pose', o2, 0.25, 1), z2 = X.headZ(p2, 420);
   X.shot(E2, c1, c2, { label: '2 landed in the ER (flash-forward, in the bed)', cam: X.KC(c1, [[c1, p2.hx + 0.5 * p2.r, p2.hy + 0.5 * p2.r, z2 * 0.97], [c2, p2.hx + 0.5 * p2.r, p2.hy + 0.45 * p2.r, z2 * 1.05]]),
@@ -61,7 +61,7 @@ export default function spec() {
   // ---- V8 "In class, a cramp starts in his foot" (class_a, desk): seated, palms on his thighs, pain ----
   const CA = 'class_a', o8 = PS('sitChair', { seated: 1, furn: false, ex: 'pain' }), q8 = seated(CA, 'hip', 'hero', 'pose', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 430);
   X.shot(CA, c7, c8, { label: '8 in class a cramp starts (seated, pain)', cam: X.KC(c7, [[c7, p8.hx, p8.hy + 1.5 * p8.r, z8 * 0.98], [c8, p8.hx, p8.hy + 1.45 * p8.r, z8 * 1.04]]),
-    people: [X.who('me', p8, [[c7 - 1, 'pose', { ...o8, ex: 'calm' }], [w(4, 'cramp') - 0.1, 'pose', o8]], { clipBelow: 2112, hideBelow: 'FB' })], fore: [layer(CA, 'mid')] });
+    people: [{ ...X.who('me', p8, [[c7 - 1, 'pose', { ...o8, ex: 'calm' }], [w(4, 'cramp') - 0.1, 'pose', o8]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---- V9 [board] "and climbs up his leg." ----
   X.board(B.crampBoard, c8, c9, { label: '9 board: the cramp climbs up his leg', bg: '#F2B84A', o: { start: 0.05, climb: w(4, 'leg') - c8, pants: CAST.hero.pants }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 930, 1.06]], false) });
   // ---- V10 "His mom picks him up," (car_d): mom drives, worried ----
