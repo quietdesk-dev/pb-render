@@ -74,8 +74,8 @@ export default function spec() {
   X.shot(CS, c12, c13, { label: '10 his mom drives him to the clinic', cam: push(c12, c13, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97, 1.04),
     people: [X.who('mom', pD, [[c12 - 1, qD.act, qD.o]])], fore: [layer(CS, 'console')] });
   // ---------- V11 "The doctor" (clinic_d): he sits on the table pointing at his calf, the doctor leans in ----------
-  const CD = 'clinic_d', o11 = PS('point', { seated: 1, furn: false, ex: 'pain' }), q11 = seated(CD, 'patHip', 'hero', 'pose', o11, 1), p11 = q11.p, oD = PS('docTool', { prop: 'penlight' }), pDo = X.place(CD, 'docHead', 'doc', 'pose', oD, 0.25, -1), z11 = 1.25;
-  X.shot(CD, c13, c14, { label: '11 the doctor looks at his leg (clinic)', cam: push(c13, c14, (p11.hx + pDo.hx) / 2, p11.hy + 1.9 * p11.r, z11, 1.03),
+  const CD = 'clinic_d', o11 = PS('point', { seated: 1, furn: false, ex: 'pain' }), q11 = seated(CD, 'patHip', 'hero', 'pose', o11, 1), p11 = q11.p, oD = PS('docTool', { prop: 'penlight' }), pDo = X.place(CD, 'docHead', 'doc', 'pose', oD, 0.25, -1), z11 = 0.68;
+  X.shot(CD, c13, c14, { label: '11 the doctor looks at his leg (clinic)', cam: push(c13, c14, (p11.hx + pDo.hx) / 2, p11.hy + 1.6 * p11.r, z11, 1.03),
     people: [X.who('me', p11, [[c13 - 1, 'sw278', o11]]), X.who('doc', pDo, [[c13 - 1, 'sw278', oD]])], fore: [layer(CD, 'mid')] });
   // ---------- V12 [board] "squeezes his calf, and his foot doesn't move." (the blue-gloved hand; the ghost foot flexes, his stays limp) ----------
   X.board(B.squeezeBoard, c14, c15, { label: "12 board: the doctor squeezes his calf, the foot doesn't move", bg: '#4AA6C8', o: { sq: w(7, 'squeezes') - c14 + 0.05, skin: SK }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 975, 1.05]], false) });
