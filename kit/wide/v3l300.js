@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK, fitText } from '../lib/short.js';
 import { REAL_CAST, HAIRC } from '../lib/real.js';
 import * as B from '../lib/boards300.js';
-const ANG = ['living_b', 'kitchen_c', 'bath_m', 'field_a', 'street_c', 'clinic_c', 'er_adult_b', 'living_a', 'bed_teen_b', 'kitchen_e'];
+const ANG = ['living_b', 'kitchen_a', 'kitchen_c', 'bath_m', 'field_a', 'street_c', 'clinic_c', 'er_adult_b', 'living_a', 'bed_teen_b', 'kitchen_e'];
 const X = await S0('s300-lifted-too-heavy', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyC, beard: null, s: 0.95 };   // a TEEN (his mom likes the selfie): no beard, no bald head, no glasses
@@ -29,7 +29,7 @@ export default function spec() {
   const one = () => 1, ramp = (a, b, v0 = 0, v1 = 1) => (t) => lerp(v0, v1, ss((t - a) / (b - a)));
   const YAW = 0.15;
   // ---- cut times (word-timed) ----
-  const c1 = w(1, 'his') - 0.05, c2 = L0(2), c3 = w(2, 'so') - 0.05, c4 = L0(3), c5 = w(3, 'pushes') - 0.05, c6 = w(4, 'bursts') - 0.05, c7 = L0(5), c8 = w(5, 'blob') - 0.1, c9 = L0(6), c10 = w(6, 'blood') - 0.05,
+  const c1 = w(1, 'his') - 0.05, c2 = L0(2), c3 = w(2, 'so') - 0.05, c4 = L0(3), c5 = w(3, 'pushes') - 0.05, c6 = L0(4), c6b = w(4, 'tiny') - 0.05, c7 = L0(5), c8 = w(5, 'blob') - 0.1, c9 = L0(6), c10 = w(6, 'blood') - 0.05,
     c11 = L0(7), c12 = w(7, 'soak') - 0.05, c13 = L0(8), c14 = L0(9), tCard = w(9, 'got'), tMom = w(9, 'One');
   // ---------- V1 FRAME 0 "This guy lifted so heavy," (living_b): behind the couch, a big dumbbell heaved up, face straining ----------
   const YA = 'living_b', o1 = PS('holdUp', { prop: 'dumbbell300', at: -0.6, ex: 'determined' }), p1 = standOn(X, YA, 'behind', 'hero', 'rock300', o1, 1), z1 = X.headZ(p1, 360);
@@ -48,8 +48,11 @@ export default function spec() {
   X.shot(FA, c4, c5, { label: '5 he holds his breath (field: the dumbbell up, cheeks puffed)', cam: push(c4, c5, p5.hx + 0.1 * p5.r, p5.hy + 1.3 * p5.r, z5 * 0.97, 1.05), people: [X.who('me', p5, [[c4 - 1, 'sw300', o5]])] });
   // ---------- V6 [board] "and pushes with everything he's got. The pressure" ----------
   X.board(B.pressureBoard, c5, c6, { label: '6 board: the pressure dial shoots into the red, a vessel bulges', bg: '#8A2A1E', diagram: false, o: {}, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 975, 1.05]], false) });
+  // ---------- V6b "The pressure bursts a" (kitchen_a): both palms on his chest, hunched, straining ----------
+  const KA = 'kitchen_a', o6b = PS('clutchChest', { at: 0.9, ex: 'pain' }), p6b = standOn(X, KA, 'counter', 'hero', 'sw300', o6b, 1), z6b = X.headZ(p6b, 380);
+  X.shot(KA, c6, c6b, { label: '6b the pressure bursts (kitchen: both palms on his chest, hunched)', cam: push(c6, c6b, p6b.hx + 0.3 * p6b.r, p6b.hy + 1.4 * p6b.r, z6b * 0.97, 1.05), people: [X.who('me', p6b, [[c6 - 1, 'sw300', o6b]])] });
   // ---------- V7 [board] "bursts a tiny blood vessel in the back of his eye." ----------
-  X.board(B.eyeBoard, c6, c7, { label: '7 board: an eyeball cut-away, a tiny vessel at the back bursts, a red patch spreads', bg: '#4A2A7A', diagram: false, o: {}, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 980, 1.06]], false) });
+  X.board(B.eyeBoard, c6b, c7, { label: '7 board: an eyeball cut-away, a tiny vessel at the back bursts, a red patch spreads', bg: '#4A2A7A', diagram: false, o: {}, cam: X.KC(c6b, [[c6b, 540, 960, 1.0], [c7, 540, 980, 1.06]], false) });
   // ---------- V8 "Suddenly, a dark blob" (street_c): he stops on the sidewalk and shrugs, confused, one eye red ----------
   const SC = 'street_c', o8 = PS('shrug', { at: 0.9, hold: 1.5, ex: 'worried' }), p8 = standOn(X, SC, 'walk', 'hero', 'sw300', o8, 1), z8 = X.headZ(p8, 400);
   X.shot(SC, c7, c8, { label: '8 suddenly (street: he stops and shrugs, confused, one eye red)', cam: push(c7, c8, p8.hx + 0.2 * p8.r, p8.hy + 1.3 * p8.r, z8 * 0.97, 1.05), people: [{ ...X.who('me', p8, [[c7 - 1, 'sw300', o8]]), yaw: YAW }] });

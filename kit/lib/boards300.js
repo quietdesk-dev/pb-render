@@ -87,9 +87,9 @@ export function eyeBoard(g, u, o = {}) { const sk = o.skin || '#C98A5A';
   // the tiny vessel on the back wall: thin red branches; at u 0.5 the main one bursts (a small red patch grows and spreads)
   const wx = cx + R - 70; g.strokeStyle = '#D84A4A'; g.lineCap = 'round'; for (const [dy, a] of [[-130, -0.6], [-40, -0.2], [60, 0.25], [150, 0.6]]) { g.lineWidth = 9; g.beginPath(); g.moveTo(wx + 30, cy + dy); g.quadraticCurveTo(wx - 10, cy + dy + 30 * a, wx - 55, cy + dy + 90 * a); g.stroke(); }
   g.lineWidth = 18; g.beginPath(); g.moveTo(wx + 40, cy - 20); g.quadraticCurveTo(wx - 20, cy - 10, wx - 80, cy - 20); g.stroke();
-  const kb = ss((u - 0.45) / 1.6); if (kb > 0) { g.save(); g.beginPath(); g.arc(cx, cy, R - 6, 0, 7); g.clip(); const rr_ = 60 + 250 * kb; g.fillStyle = rad(g, wx - 80, cy - 20, 0, rr_, [[0, `rgba(215,40,48,${0.95})`], [0.75, 'rgba(215,40,48,0.85)'], [1, 'rgba(215,40,48,0)']]); g.beginPath(); g.arc(wx - 80, cy - 20, rr_, 0, 7); g.fill(); g.restore(); }
+  const kb = ss((u - 0.3) / 1.4); if (kb > 0) { g.save(); g.beginPath(); g.arc(cx, cy, R - 6, 0, 7); g.clip(); const rr_ = 60 + 250 * kb; g.fillStyle = rad(g, wx - 80, cy - 20, 0, rr_, [[0, `rgba(215,40,48,${0.95})`], [0.75, 'rgba(215,40,48,0.85)'], [1, 'rgba(215,40,48,0)']]); g.beginPath(); g.arc(wx - 80, cy - 20, rr_, 0, 7); g.fill(); g.restore(); }
   // the pop: a soft ring at the burst
-  const kr = ss((u - 0.42) / 0.35); if (kr > 0 && kr < 1) { g.strokeStyle = `rgba(255,255,255,${0.7 * (1 - kr)})`; g.lineWidth = 16; g.beginPath(); g.arc(wx - 80, cy - 20, 40 + 150 * kr, 0, 7); g.stroke(); }
+  const kr = ss((u - 0.28) / 0.35); if (kr > 0 && kr < 1) { g.strokeStyle = `rgba(255,255,255,${0.7 * (1 - kr)})`; g.lineWidth = 16; g.beginPath(); g.arc(wx - 80, cy - 20, 40 + 150 * kr, 0, 7); g.stroke(); }
   vig(g, 0.34, 520, 1300); grain(g, u); }
 
 // ---------- 4. blobBoard: his point of view: the room with a dark blob growing in the middle ----------
