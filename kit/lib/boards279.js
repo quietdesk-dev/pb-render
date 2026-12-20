@@ -138,13 +138,14 @@ export function cabinetBoard(g, u, o = {}) { bg(g, '#FFD88A', '#E8742A', 540, 80
 // ---- "the chair spins right out from under him": a sneaker + pant leg on the seat, the chair shoots away to the right, the leg drops ----
 export function spinBoard(g, u, o = {}) { const sh = o.shoot ?? 0.45, k = ss((u - sh) / 0.8), pants = o.pants || '#2A3E7A';
   bg(g, '#FFE08A', '#E8742A', 540, 800); g.fillStyle = '#F2C27A'; g.fillRect(0, 1380, 1080, 540); g.fillStyle = INK; g.fillRect(0, 1372, 1080, 14); g.fillStyle = 'rgba(255,255,255,0.18)'; g.fillRect(0, 1386, 1080, 60);
-  const S = 4.4, cx = 330 + 900 * k, seatY = 1380 - 72 * S, drop = ss((u - sh - 0.1) / 0.55), ly = seatY - 4 + (1380 - seatY + 4) * drop * 0.9;
+  const S = 4.4, cx = 330 + 900 * k, seatY = 1380 - 72 * S;
   g.lineJoin = 'round'; g.lineCap = 'round';
   for (let i = 0; i < 4 && k > 0.02 && k < 0.98; i++) { g.strokeStyle = 'rgba(255,255,255,0.75)'; g.lineWidth = 12; const yy = 1000 + i * 90; g.beginPath(); g.moveTo(cx - 420 - i * 30, yy); g.lineTo(cx - 240 - i * 30, yy); g.stroke(); }
   deskChair(g, cx, 1380, S, 0.5 * k, '#3A3F5A', u * 30);
-  // the leg: the pants from the top of the frame down to the sneaker (the sneaker rides the seat, then drops to the floor and tips over)
-  const lx = 330 + 70 * drop, rot = -0.5 * drop;
-  g.save(); g.translate(lx, ly); g.rotate(rot);
-  g.fillStyle = INK; g.beginPath(); g.roundRect(-52, -860, 104, 860, 18); g.fill(); g.fillStyle = pants; g.beginPath(); g.roundRect(-44, -860, 88, 850, 14); g.fill(); g.fillStyle = 'rgba(255,255,255,0.14)'; g.fillRect(-36, -860, 14, 840);
-  g.fillStyle = INK; g.beginPath(); g.roundRect(-64, -34, 200, 44, 20); g.fill(); g.fillStyle = '#F6F6FA'; g.beginPath(); g.roundRect(-58, -29, 188, 34, 16); g.fill(); g.fillStyle = '#E8283A'; g.fillRect(-58, -12, 188, 8); g.restore();
+  // the body: a shirt hem + pants hanging from a hip pivot at the top, the sneaker on the seat; when the chair leaves he tips and the legs swing up
+  const ang = 0.95 * ss((u - sh - 0.05) / 0.7), L = seatY - 4 - 150;
+  g.save(); g.translate(330, 150); g.rotate(ang);
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-58, -170, 116, 190, 18); g.fill(); g.fillStyle = '#E8A83A'; g.beginPath(); g.roundRect(-50, -170, 100, 176, 14); g.fill();
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-52, 0, 104, L + 10, 18); g.fill(); g.fillStyle = pants; g.beginPath(); g.roundRect(-44, 0, 88, L, 14); g.fill(); g.fillStyle = 'rgba(255,255,255,0.14)'; g.fillRect(-36, 6, 14, L - 20);
+  g.translate(0, L); g.fillStyle = INK; g.beginPath(); g.roundRect(-64, -34, 200, 44, 20); g.fill(); g.fillStyle = '#F6F6FA'; g.beginPath(); g.roundRect(-58, -29, 188, 34, 16); g.fill(); g.fillStyle = '#E8283A'; g.fillRect(-58, -12, 188, 8); g.restore();
   vig(g, 0.3, 520, 1300); grain(g, u); }

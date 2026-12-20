@@ -28,7 +28,7 @@ export default function spec() {
   const shiftP = (p, dx, dy) => { p.x += dx; p.hx += dx; p.y += dy; p.hy += dy; p.chest = [p.chest[0] + dx, p.chest[1] + dy]; p.belly = [p.belly[0] + dx, p.belly[1] + dy]; return p; };
   // ---- word times ----
   const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'from') - 0.05, c4 = L0(3), c5 = w(3, 'he') - 0.05, c6 = L0(4), c7 = w(4, 'spins') - 0.05, c8 = c7 + 1.5;
-  const c9 = w(5, 'side') - 0.05, c11 = L0(6), c12 = w(6, 'swells') - 0.05, c13 = L0(7), c14 = w(7, 'an') - 0.05, c15 = L0(8), c16 = L0(9), c17 = w(9, 'was') - 0.05;
+  const c9 = w(5, 'lands') + 0.2, c11 = L0(6), c12 = w(6, 'swells') - 0.05, c13 = L0(7), c14 = w(7, 'an') - 0.05, c15 = L0(8), c16 = L0(9), c17 = w(9, 'was') - 0.05;
   // ---------- V1 FRAME 0 "This guy stood on a rolling chair" (kitchen_a): up on the rolling chair, reaching for the top cabinet, the chair already wobbling ----------
   const KA = 'kitchen_a', o1 = PS('standOnChair', { chair: 'desk', reach: 1, reachAt: -0.3, ex: 'scared' }), p1 = standOn(X, KA, 'counter', 'hero', 'pose', PS('stand'), -1), z1 = X.headZ(p1, 280), H1 = H(p1, o1, 1);
   X.shot(KA, 0, c1, { label: '1 he stands on the rolling chair, reaching for the top cabinet (frame 0)', cam: push(0, c1, H1[0], H1[1] + 1.2 * p1.r, z1 * 0.95, 1.05),
@@ -84,13 +84,13 @@ export default function spec() {
   X.board(B.cabinetBoard, c16, c17, { label: '16 board: the bandage box on the top shelf of the cabinet', bg: '#E8742A', diagram: false, cam: X.KC(c16, [[c16, 540, 960, 1.0], [c17, 540, 975, 1.05]], false) });
   // ---------- V17 "was a bandage for a paper cut." (living_a, the left seat): THE PUNCHLINE, hero big, the paper-cut finger up (zoom ring to its right), the bandage box big on the table ----------
   const o17 = PS('point', { seated: 1, furn: false, ex: 'sad', at: 0 }), q17 = seated(LA, 'couchHip', 'hero', 'sw279', o17, 1), p17 = q17.p, r17 = p17.r, z17 = X.headZ(p17, 280), tb = pt(LA, 'tableTop');
-  const boxT = (g) => B.bandageBox(g, p17.hx - 2.0 * r17, tb[1] + 0.1 * r17, r17 / 44);
-  const cutRing = (g, a, b, t) => { const k = ss((t - (w(9, 'paper') - 0.35)) / 0.2); if (k <= 0) return; const Hd = X.jointAt(p17, 'sw279', t - (c17 - 1), q17.o, 'CF'), R = 0.95 * r17, cx = Hd[0] + p17.f * 1.7 * r17, cy = Hd[1] - 0.3 * r17;
+  const boxT = (g) => B.bandageBox(g, p17.hx - 2.2 * r17, tb[1] + 0.1 * r17, r17 / 62);
+  const cutRing = (g, a, b, t) => { const k = ss((t - (w(9, 'paper') - 0.35)) / 0.2); if (k <= 0) return; const Hd = X.jointAt(p17, 'sw279', t - (c17 - 1), q17.o, 'CF'), R = 0.8 * r17, cx = Hd[0] + p17.f * 1.15 * r17, cy = Hd[1] - 0.3 * r17;
     g.save(); g.translate(cx, cy); g.scale(k, k); g.beginPath(); g.arc(0, 0, R, 0, 7); g.fillStyle = INKC; g.fill(); g.beginPath(); g.arc(0, 0, R * 0.93, 0, 7); g.fillStyle = '#FFF4D6'; g.fill();
     g.save(); g.beginPath(); g.arc(0, 0, R * 0.93, 0, 7); g.clip(); g.fillStyle = INKC; g.beginPath(); g.roundRect(-R * 0.2, -R * 1.2, R * 0.46, R * 1.5, R * 0.23); g.fill(); g.fillStyle = SK; g.beginPath(); g.roundRect(-R * 0.15, -R * 1.2, R * 0.36, R * 1.45, R * 0.18); g.fill();
     g.strokeStyle = '#E8283A'; g.lineWidth = R * 0.07; g.lineCap = 'round'; g.beginPath(); g.moveTo(-R * 0.1, -R * 0.55); g.lineTo(R * 0.14, -R * 0.62); g.stroke(); g.fillStyle = '#E8283A'; g.beginPath(); g.arc(R * 0.0, -R * 0.57, R * 0.04, 0, 7); g.fill(); g.restore();
     g.strokeStyle = INKC; g.lineWidth = R * 0.08; g.beginPath(); g.arc(0, 0, R, 0, 7); g.stroke(); g.restore(); };
-  X.shot(LA, c17, END, { label: '17 the punchline: a paper-cut finger, the bandage box big on the table', cam: push(c17, END, p17.hx + 0.2 * r17, p17.hy + 1.6 * r17, z17 * 0.96, 1.1),
+  X.shot(LA, c17, END, { label: '17 the punchline: a paper-cut finger, the bandage box big on the table', cam: push(c17, END, p17.hx + 0.45 * r17, p17.hy + 1.6 * r17, z17 * 0.92, 1.05),
     people: [X.who('me', p17, [[c17 - 1, 'sw279', q17.o]])], fore: [layer(LA, 'table'), boxT, cutRing] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['rolling', 'chair', 'broke', 'ankle', 'cabinet', 'lazy', 'stool', 'climbs', 'spins', 'lands', 'snaps', 'swells', 'balloon', 'x-ray', 'broken', 'crutches', 'bandage', 'paper', 'cut'], yAt: () => 1480 });
