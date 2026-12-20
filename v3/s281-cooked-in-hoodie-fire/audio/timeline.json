@@ -1,0 +1,647 @@
+{
+ "s281_001": {
+  "start": 0.0,
+  "end": 3.375,
+  "onsets": [],
+  "text": "This guy cooked in his hoodie and caught fire. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.52
+   ],
+   [
+    "cooked",
+    0.601,
+    0.801
+   ],
+   [
+    "in",
+    0.826,
+    0.876
+   ],
+   [
+    "his",
+    0.901,
+    1.026
+   ],
+   [
+    "hoodie",
+    1.076,
+    1.326
+   ],
+   [
+    "and",
+    1.376,
+    1.451
+   ],
+   [
+    "caught",
+    1.501,
+    1.751
+   ],
+   [
+    "fire.",
+    1.826,
+    2.2
+   ],
+   [
+    "Here's",
+    2.451,
+    2.676
+   ],
+   [
+    "what",
+    2.726,
+    2.826
+   ],
+   [
+    "happened.",
+    2.876,
+    3.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s281_002": {
+  "start": 3.375,
+  "end": 6.225,
+  "onsets": [],
+  "text": "Late at night, he's gaming in his room, and he's starving.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Late",
+    3.726,
+    3.926
+   ],
+   [
+    "at",
+    3.951,
+    4.026
+   ],
+   [
+    "night,",
+    4.076,
+    4.276
+   ],
+   [
+    "he's",
+    4.326,
+    4.476
+   ],
+   [
+    "gaming",
+    4.526,
+    4.826
+   ],
+   [
+    "in",
+    4.851,
+    4.901
+   ],
+   [
+    "his",
+    4.926,
+    5.051
+   ],
+   [
+    "room,",
+    5.126,
+    5.401
+   ],
+   [
+    "and",
+    5.451,
+    5.526
+   ],
+   [
+    "he's",
+    5.551,
+    5.651
+   ],
+   [
+    "starving.",
+    5.701,
+    6.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s281_003": {
+  "start": 6.225,
+  "end": 9.215,
+  "onsets": [],
+  "text": "He makes a grilled cheese, leaning right over the flame.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.526,
+    6.601
+   ],
+   [
+    "makes",
+    6.626,
+    6.826
+   ],
+   [
+    "a",
+    6.851,
+    6.876
+   ],
+   [
+    "grilled",
+    6.951,
+    7.251
+   ],
+   [
+    "cheese,",
+    7.326,
+    7.801
+   ],
+   [
+    "leaning",
+    7.876,
+    8.151
+   ],
+   [
+    "right",
+    8.226,
+    8.426
+   ],
+   [
+    "over",
+    8.451,
+    8.576
+   ],
+   [
+    "the",
+    8.601,
+    8.651
+   ],
+   [
+    "flame.",
+    8.726,
+    9.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s281_004": {
+  "start": 9.215,
+  "end": 12.575,
+  "onsets": [],
+  "text": "His baggy sleeve catches, and the flame races up his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    9.551,
+    9.676
+   ],
+   [
+    "baggy",
+    9.726,
+    10.026
+   ],
+   [
+    "sleeve",
+    10.101,
+    10.41
+   ],
+   [
+    "catches,",
+    10.501,
+    10.951
+   ],
+   [
+    "and",
+    11.001,
+    11.076
+   ],
+   [
+    "the",
+    11.101,
+    11.151
+   ],
+   [
+    "flame",
+    11.226,
+    11.576
+   ],
+   [
+    "races",
+    11.626,
+    11.951
+   ],
+   [
+    "up",
+    11.976,
+    12.076
+   ],
+   [
+    "his",
+    12.101,
+    12.226
+   ],
+   [
+    "arm.",
+    12.276,
+    12.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s281_005": {
+  "start": 12.575,
+  "end": 16.135,
+  "onsets": [],
+  "text": "He panics and runs, which only feeds the fire more air.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.876,
+    12.951
+   ],
+   [
+    "panics",
+    13.001,
+    13.401
+   ],
+   [
+    "and",
+    13.451,
+    13.526
+   ],
+   [
+    "runs,",
+    13.601,
+    14.001
+   ],
+   [
+    "which",
+    14.051,
+    14.176
+   ],
+   [
+    "only",
+    14.226,
+    14.476
+   ],
+   [
+    "feeds",
+    14.551,
+    14.826
+   ],
+   [
+    "the",
+    14.851,
+    14.901
+   ],
+   [
+    "fire",
+    14.976,
+    15.276
+   ],
+   [
+    "more",
+    15.326,
+    15.551
+   ],
+   [
+    "air.",
+    15.601,
+    15.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s281_006": {
+  "start": 16.135,
+  "end": 20.175,
+  "onsets": [],
+  "text": "Then he remembers what they taught him in school: stop, drop and roll.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    16.421,
+    16.521
+   ],
+   [
+    "he",
+    16.546,
+    16.621
+   ],
+   [
+    "remembers",
+    16.671,
+    17.121
+   ],
+   [
+    "what",
+    17.171,
+    17.27
+   ],
+   [
+    "they",
+    17.321,
+    17.446
+   ],
+   [
+    "taught",
+    17.521,
+    17.746
+   ],
+   [
+    "him",
+    17.771,
+    17.871
+   ],
+   [
+    "in",
+    17.896,
+    17.996
+   ],
+   [
+    "school:",
+    18.071,
+    18.571
+   ],
+   [
+    "stop,",
+    18.696,
+    19.096
+   ],
+   [
+    "drop",
+    19.221,
+    19.621
+   ],
+   [
+    "and",
+    19.671,
+    19.746
+   ],
+   [
+    "roll.",
+    19.821,
+    20.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s281_007": {
+  "start": 20.175,
+  "end": 23.205,
+  "onsets": [],
+  "text": "He hits the rug and rolls until the flames are out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.571,
+    20.646
+   ],
+   [
+    "hits",
+    20.696,
+    20.896
+   ],
+   [
+    "the",
+    20.946,
+    21.021
+   ],
+   [
+    "rug",
+    21.096,
+    21.346
+   ],
+   [
+    "and",
+    21.371,
+    21.446
+   ],
+   [
+    "rolls",
+    21.496,
+    21.921
+   ],
+   [
+    "until",
+    21.971,
+    22.146
+   ],
+   [
+    "the",
+    22.171,
+    22.221
+   ],
+   [
+    "flames",
+    22.296,
+    22.646
+   ],
+   [
+    "are",
+    22.696,
+    22.796
+   ],
+   [
+    "out.",
+    22.846,
+    23.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s281_008": {
+  "start": 23.205,
+  "end": 26.535,
+  "onsets": [],
+  "text": "At the ER, nurses cool the burns and wrap his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    23.546,
+    23.621
+   ],
+   [
+    "the",
+    23.646,
+    23.746
+   ],
+   [
+    "ER,",
+    23.821,
+    24.321
+   ],
+   [
+    "nurses",
+    24.396,
+    24.79
+   ],
+   [
+    "cool",
+    24.871,
+    25.121
+   ],
+   [
+    "the",
+    25.146,
+    25.221
+   ],
+   [
+    "burns",
+    25.271,
+    25.671
+   ],
+   [
+    "and",
+    25.696,
+    25.771
+   ],
+   [
+    "wrap",
+    25.821,
+    26.021
+   ],
+   [
+    "his",
+    26.046,
+    26.171
+   ],
+   [
+    "arm.",
+    26.221,
+    26.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s281_009": {
+  "start": 26.535,
+  "end": 30.81,
+  "onsets": [],
+  "text": "The smoke alarm never beeped. Its battery was in his game controller.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.896,
+    26.971
+   ],
+   [
+    "smoke",
+    27.046,
+    27.346
+   ],
+   [
+    "alarm",
+    27.396,
+    27.821
+   ],
+   [
+    "never",
+    27.871,
+    28.096
+   ],
+   [
+    "beeped.",
+    28.171,
+    28.49
+   ],
+   [
+    "Its",
+    28.846,
+    28.98
+   ],
+   [
+    "battery",
+    29.046,
+    29.421
+   ],
+   [
+    "was",
+    29.471,
+    29.621
+   ],
+   [
+    "in",
+    29.671,
+    29.721
+   ],
+   [
+    "his",
+    29.746,
+    29.87
+   ],
+   [
+    "game",
+    29.921,
+    30.146
+   ],
+   [
+    "controller.",
+    30.196,
+    30.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
