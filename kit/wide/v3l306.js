@@ -64,15 +64,15 @@ export default function spec() {
   X.shot(KE, c8, c9, { label: '8 eye drops and pills stop it (kitchen: mom holds up the eye-drop bottle, he stands, head tipped back)', cam: push(c8, c9, cx8, cy8, z8 * 1.2, 1.04),
     people: [X.who('mom', pM, [[c8 - 1, 'sw306', o8m]]), X.who('me', p8, [[c8 - 1, 'sw306', o8]])] });
   // ---------- V9 THE PUNCHLINE "Now he sleeps with oven mitts on, so he can't touch his face." (bed_teen_a): he sits on the bed deadpan, BIG, giant oven mitts on both hands ----------
-  const o9 = PS('shrug', { seated: 1, furn: false, at: 0.1, hold: 3, ex: 'flat' }), q9 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw306', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 420), tM = w(9, 'oven') - 0.15;
+  const o9 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'flat' }), q9 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw306', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 420), tM = w(9, 'oven') - 0.15;
   // W7h: a mitt ON each hand: drawn at the WRIST joint, pointing along the forearm (elbow -> hand), like s290's ring at the hand joint. Nothing floats.
   const mitts = (g, a, b, t) => { const k = ss((t - tM) / 0.2); g.save(); g.fillStyle = 'rgba(12,20,64,0.30)'; g.fillRect(0, 0, 1620, 2880); g.restore(); if (k <= 0) return;
     for (const [JW, JE, JC, d] of [['WB', 'EB', 'CB', -1], ['WF', 'EF', 'CF', 1]]) { const u = t - (c9 - 1), Wr = X.jointAt(p9, 'sw306', u, q9.o, JW), E = X.jointAt(p9, 'sw306', u, q9.o, JE), Hh = X.jointAt(p9, 'sw306', u, q9.o, JC), th = atan2(Hh[0] - Wr[0], -(Hh[1] - Wr[1])) || 0;
       g.save(); g.translate(Wr[0], Wr[1]); g.rotate(th); B.mitt(g, 0, 0.12 * p9.r, p9.r * 1.0, d, k); g.restore(); } };
-  X.shot(BA, c9, END, { label: '9 PUNCHLINE: he sleeps with oven mitts on so he cannot touch his face (bed edge, wide: deadpan, BIG, a giant oven mitt on each hand, shrugging at night)', cam: push(c9, END, p9.hx + 0.2 * p9.r, p9.hy + 1.9 * p9.r, z9 * 0.9, 1.03),
+  X.shot(BA, c9, END, { label: '9 PUNCHLINE: he sleeps with oven mitts on so he cannot touch his face (bed edge, wide: deadpan, BIG, a giant oven mitt on each hand, palms on his lap, night)', cam: push(c9, END, p9.hx + 0.2 * p9.r, p9.hy + 1.9 * p9.r, z9 * 0.9, 1.03),
     people: [X.who('me', p9, [[c9 - 1, 'sw306', q9.o]])], fore: [mitts] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['sore', 'blind', 'poking', 'finger', 'virus', 'burn', 'blurry', 'scar', 'drops', 'mitts'], yAt: (t) => (t >= c9 ? 1250 : 1480) });
+  X.caps({ em: ['sore', 'blind', 'poking', 'finger', 'virus', 'burn', 'blurry', 'scar', 'drops', 'mitts'], yAt: (t) => (t >= c9 ? 1560 : 1480) });
   X.sf(w(3, 'rubs') + 0.05, 'pop', -12); X.sf(w(4, 'virus') + 0.1, 'thump', -10); X.sf(w(7, 'scar'), 'ding', -12); X.sf(w(8, 'drops'), 'tick', -12); X.sf(tM + 0.1, 'boing', -12);
   return X.done({ music: { t0: 0, t1: c9 }, beds: [[c7, c8, 'ward']] });
 }
