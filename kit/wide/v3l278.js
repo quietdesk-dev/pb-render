@@ -66,7 +66,7 @@ export default function spec() {
   X.shot(SC, c10, c11, { label: '8 he drops to the street', cam: push(c10, c11, p8.hx, p8.hy + 1.4 * p8.r, z8 * 0.97, 1.04),
     people: [{ ...X.who('me', p8, [[c10 - 1, 'sw278', PS('stand')], [c10 + 0.02, 'sw278', o8]]), yaw: 0.3 }] });
   // ---------- V9 "He can't push off his toes," (car_ps): in the passenger seat, grimacing ----------
-  const CP = 'car_ps', q9 = sit(CP, carRider(X, CP, 'hero', 1, 'pose', PS('sitChair', { seated: 1, furn: false, ex: 'pain' }))), p9 = q9.p, z9 = X.headZ(p9, 420);
+  const CP = 'car_ps', q9 = sit(CP, carRider(X, CP, 'hero', 1, 'pose', PS('sitChair', { seated: 1, furn: false, ex: 'pain' }))), p9 = q9.p, z9 = X.headZ(p9, 360);
   X.shot(CP, c11, c12, { label: "9 he can't push off his toes (car, in pain)", cam: push(c11, c12, p9.hx, p9.hy + 1.3 * p9.r, z9 * 0.97, 1.05),
     people: [X.who('me', p9, [[c11 - 1, 'sw278', q9.o]])], fore: [layer(CP, 'console')] });
   // ---------- V10 "so his mom drives him to the clinic." (car_s): mom at the wheel, worried ----------
