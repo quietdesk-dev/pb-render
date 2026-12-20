@@ -75,7 +75,7 @@ export default function spec() {
   const BB = 'bed_teen_b', o15 = PS('lieBed', { ex: 'tired' }), p15 = X.place(BB, 'lieHead', 'hero', 'sw310', o15, 0.25, 1), z15 = X.headZ(p15, 300);
   X.shot(BB, c8b, c9, { label: '8b rest for weeks (bedroom: lying in bed, resting)', cam: push(c8b, c9, p15.hx + 0.5 * p15.r, p15.hy + 1.2 * p15.r, z15, 1.04), people: [{ ...X.who('me', p15, [[c8b - 1, 'sw310', o15]], { clipBelow: p15.hy + 1.5 * p15.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- 9 THE PUNCHLINE "his friends push him around the mall in a shopping cart." (street_b): he sits in a cart, grinning, a friend pushes ----------
-  const o16 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'happy', sw: 0.5 }), p16 = X.place(SB, 'curb', 'hero', 'sw310', o16, 0.25, 1, { by: 'hip' }); lift(p16, 4.0 * p16.r);
+  const o16 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'happy', sw: 0.5 }), p16 = X.place(SB, 'curbFeet', 'hero', 'sw310', o16, 0.25, 1, { by: 'hip' }); lift(p16, 4.0 * p16.r);
   const R16 = PS('walk', { rate: 0.3, ex: 'happy', swing: 0.3, sw: 0.1 }), p17 = slide(standOn(X, SB, 'curb', 'fr1', 'sw310', R16, 1), -3.6 * p16.r), z16 = X.headZ(p16, 270), cam16 = cc(p16.hx - 0.4 * p16.r, p16.hy + 2.9 * p16.r, z16), bootR = (g, tl, v, t) => ring(B.bootRing, c9, p16, cam16, 3.1)(g, tl, v, t);
   X.shot(SB, c9, END, { label: '9 PUNCHLINE: his friends push him around the mall in a shopping cart (street: he sits grinning in a cart, a friend walks behind pushing it; a ring shows the big boot)',
     cam: push(c9, END, cam16[0], cam16[1], cam16[2], 1.03), people: [X.who('fr1', p17, [[c9 - 1, 'sw310', R16]]), X.who('me', p16, [[c9 - 1, 'sw310', o16]])],
