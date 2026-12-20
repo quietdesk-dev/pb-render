@@ -47,9 +47,9 @@ export default function spec() {
   X.shot(CA, c2, c3a, { label: '3 he never takes it off (class: at his desk, proudly pointing, the watch on his wrist)', cam: push(c2, c3a, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'sw302', q3.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid'), wristFx(p3, 'sw302', q3.o, c2 - 1, 0, false)] });
   // ---------- V3b "so it can count his sleep." (bed_teen_a): on the bed edge he checks his sleep stats on his phone ----------
-  const BA = 'bed_teen_a', o3b = PS('phone', { seated: 1, furn: false, at: 0.1, ex: 'happy' }), q3b = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw302', o3b, 1), p3b = q3b.p, z3b = X.headZ(p3b, 400);
-  X.shot(BA, c3a, c3b, { label: '3b so it can count his sleep (bed edge: he checks his sleep stats on his phone)', cam: push(c3a, c3b, p3b.hx + 0.2 * p3b.r, p3b.hy + 1.5 * p3b.r, z3b * 0.97, 1.05),
-    people: [X.who('me', p3b, [[c3a - 1, 'sw302', q3b.o]])], fore: [layer(BA, 'mid')] });
+  const BE = 'bed_teen_a', o3b = PS('phone', { seated: 1, furn: false, at: 0.1, ex: 'happy' }), q3b = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw302', o3b, 1), p3b = q3b.p, z3b = X.headZ(p3b, 400);
+  X.shot(BE, c3a, c3b, { label: '3b so it can count his sleep (bed edge: he checks his sleep stats on his phone)', cam: push(c3a, c3b, p3b.hx + 0.2 * p3b.r, p3b.hy + 1.5 * p3b.r, z3b * 0.97, 1.05),
+    people: [X.who('me', p3b, [[c3a - 1, 'sw302', q3b.o]])], fore: [layer(BE, 'mid')] });
   // ---------- V4 [board] "That night, the battery inside starts to overheat." ----------
   X.board(B.batteryBoard, c3b, c4, { label: '4 board: the watch cutaway, the battery goes green -> yellow -> red, heat waves, a thermometer climbs', bg: '#7A1A22', diagram: false, tl0: c3, cam: X.KC(c3b, [[c3b, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- V5 "He's in such a deep sleep," (bed_teen_b_dark): wide, asleep, a faint glow at his wrist ----------
