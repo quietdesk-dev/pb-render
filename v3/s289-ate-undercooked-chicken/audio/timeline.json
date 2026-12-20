@@ -1,0 +1,627 @@
+{
+ "s289_001": {
+  "start": 0.0,
+  "end": 3.475,
+  "onsets": [],
+  "text": "This guy ate undercooked chicken and couldn't walk. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ate",
+    0.576,
+    0.77
+   ],
+   [
+    "undercooked",
+    0.826,
+    1.276
+   ],
+   [
+    "chicken",
+    1.326,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "couldn't",
+    1.876,
+    2.076
+   ],
+   [
+    "walk.",
+    2.126,
+    2.44
+   ],
+   [
+    "Here's",
+    2.751,
+    3.001
+   ],
+   [
+    "why.",
+    3.076,
+    3.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s289_002": {
+  "start": 3.475,
+  "end": 6.475,
+  "onsets": [],
+  "text": "He cooks dinner for the first time, for his mom's birthday.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.751,
+    3.826
+   ],
+   [
+    "cooks",
+    3.876,
+    4.101
+   ],
+   [
+    "dinner",
+    4.176,
+    4.401
+   ],
+   [
+    "for",
+    4.451,
+    4.501
+   ],
+   [
+    "the",
+    4.551,
+    4.601
+   ],
+   [
+    "first",
+    4.676,
+    4.926
+   ],
+   [
+    "time,",
+    4.976,
+    5.276
+   ],
+   [
+    "for",
+    5.326,
+    5.426
+   ],
+   [
+    "his",
+    5.451,
+    5.576
+   ],
+   [
+    "mom's",
+    5.626,
+    5.951
+   ],
+   [
+    "birthday.",
+    6.001,
+    6.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s289_003": {
+  "start": 6.475,
+  "end": 9.695,
+  "onsets": [],
+  "text": "The chicken looks done outside, but the middle is still raw.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    6.851,
+    6.901
+   ],
+   [
+    "chicken",
+    6.951,
+    7.276
+   ],
+   [
+    "looks",
+    7.326,
+    7.52
+   ],
+   [
+    "done",
+    7.576,
+    7.726
+   ],
+   [
+    "outside,",
+    7.776,
+    8.276
+   ],
+   [
+    "but",
+    8.326,
+    8.426
+   ],
+   [
+    "the",
+    8.451,
+    8.501
+   ],
+   [
+    "middle",
+    8.551,
+    8.801
+   ],
+   [
+    "is",
+    8.851,
+    8.926
+   ],
+   [
+    "still",
+    8.976,
+    9.201
+   ],
+   [
+    "raw.",
+    9.276,
+    9.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s289_004": {
+  "start": 9.695,
+  "end": 13.185,
+  "onsets": [],
+  "text": "Germs in the raw part give him days of stomach cramps.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    10.051,
+    10.501
+   ],
+   [
+    "in",
+    10.526,
+    10.626
+   ],
+   [
+    "the",
+    10.626,
+    10.676
+   ],
+   [
+    "raw",
+    10.726,
+    10.94
+   ],
+   [
+    "part",
+    11.001,
+    11.326
+   ],
+   [
+    "give",
+    11.376,
+    11.501
+   ],
+   [
+    "him",
+    11.526,
+    11.676
+   ],
+   [
+    "days",
+    11.726,
+    12.051
+   ],
+   [
+    "of",
+    12.076,
+    12.126
+   ],
+   [
+    "stomach",
+    12.176,
+    12.501
+   ],
+   [
+    "cramps.",
+    12.551,
+    12.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s289_005": {
+  "start": 13.185,
+  "end": 16.005,
+  "onsets": [],
+  "text": "He feels better, but soon his feet start tingling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.251,
+    13.326
+   ],
+   [
+    "feels",
+    13.376,
+    13.626
+   ],
+   [
+    "better,",
+    13.676,
+    13.926
+   ],
+   [
+    "but",
+    14.001,
+    14.126
+   ],
+   [
+    "soon",
+    14.201,
+    14.426
+   ],
+   [
+    "his",
+    14.451,
+    14.576
+   ],
+   [
+    "feet",
+    14.626,
+    14.851
+   ],
+   [
+    "start",
+    14.901,
+    15.1
+   ],
+   [
+    "tingling.",
+    15.176,
+    15.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s289_006": {
+  "start": 16.005,
+  "end": 19.735,
+  "onsets": [],
+  "text": "His body, still fighting the germs, attacks his own nerves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.293,
+    16.418
+   ],
+   [
+    "body,",
+    16.468,
+    16.843
+   ],
+   [
+    "still",
+    16.918,
+    17.143
+   ],
+   [
+    "fighting",
+    17.243,
+    17.618
+   ],
+   [
+    "the",
+    17.643,
+    17.693
+   ],
+   [
+    "germs,",
+    17.743,
+    18.168
+   ],
+   [
+    "attacks",
+    18.218,
+    18.568
+   ],
+   [
+    "his",
+    18.593,
+    18.693
+   ],
+   [
+    "own",
+    18.743,
+    18.943
+   ],
+   [
+    "nerves.",
+    18.993,
+    19.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s289_007": {
+  "start": 19.735,
+  "end": 23.025,
+  "onsets": [],
+  "text": "Soon his legs give out, and he falls getting out of bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Soon",
+    19.868,
+    20.093
+   ],
+   [
+    "his",
+    20.118,
+    20.243
+   ],
+   [
+    "legs",
+    20.318,
+    20.618
+   ],
+   [
+    "give",
+    20.668,
+    20.818
+   ],
+   [
+    "out,",
+    20.868,
+    21.068
+   ],
+   [
+    "and",
+    21.118,
+    21.193
+   ],
+   [
+    "he",
+    21.218,
+    21.293
+   ],
+   [
+    "falls",
+    21.368,
+    21.668
+   ],
+   [
+    "getting",
+    21.718,
+    21.918
+   ],
+   [
+    "out",
+    22.018,
+    22.118
+   ],
+   [
+    "of",
+    22.218,
+    22.268
+   ],
+   [
+    "bed.",
+    22.318,
+    22.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s289_008": {
+  "start": 23.025,
+  "end": 26.395,
+  "onsets": [],
+  "text": "In the hospital, he has to learn to walk again, one step at a time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    23.093,
+    23.193
+   ],
+   [
+    "the",
+    23.193,
+    23.243
+   ],
+   [
+    "hospital,",
+    23.293,
+    23.818
+   ],
+   [
+    "he",
+    23.893,
+    23.968
+   ],
+   [
+    "has",
+    23.993,
+    24.11
+   ],
+   [
+    "to",
+    24.168,
+    24.193
+   ],
+   [
+    "learn",
+    24.293,
+    24.468
+   ],
+   [
+    "to",
+    24.518,
+    24.543
+   ],
+   [
+    "walk",
+    24.643,
+    24.818
+   ],
+   [
+    "again,",
+    24.843,
+    25.168
+   ],
+   [
+    "one",
+    25.268,
+    25.443
+   ],
+   [
+    "step",
+    25.518,
+    25.768
+   ],
+   [
+    "at",
+    25.818,
+    25.843
+   ],
+   [
+    "a",
+    25.843,
+    25.993
+   ],
+   [
+    "time.",
+    25.993,
+    26.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s289_009": {
+  "start": 26.395,
+  "end": 29.84,
+  "onsets": [],
+  "text": "His mom never touched the chicken. She's a vegetarian.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    26.768,
+    26.918
+   ],
+   [
+    "mom",
+    26.993,
+    27.318
+   ],
+   [
+    "never",
+    27.368,
+    27.59
+   ],
+   [
+    "touched",
+    27.668,
+    27.943
+   ],
+   [
+    "the",
+    27.968,
+    28.018
+   ],
+   [
+    "chicken.",
+    28.068,
+    28.44
+   ],
+   [
+    "She's",
+    28.743,
+    28.868
+   ],
+   [
+    "a",
+    28.893,
+    28.918
+   ],
+   [
+    "vegetarian.",
+    28.968,
+    29.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
