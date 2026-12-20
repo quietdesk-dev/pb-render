@@ -97,7 +97,7 @@ export const POSES = {
   eat: (t, o) => { const P = A.eat(max(0, t - at0(o, 0)), { prop: o.prop || 'sandwich', bites: o.bites }), nm = o.prop || 'sandwich', tt = max(0, t - at0(o, 0)), N = o.bites ?? 2, GAP = 1.2, T1 = 0.85;
     const upk = ss(tt / 0.55), bt = Array.from({ length: N }, (_, k) => T1 + k * GAP), last = bt[N - 1], dn = ss((tt - last - 0.75) / 0.55); let near = 0; for (const b of bt) near = max(near, ss((tt - b + 0.38) / 0.38) * (1 - ss((tt - b - 0.05) / 0.33)));
     const hold0 = P.hold.F, k = upk * (1 - dn); P.head -= 0.36 * near * 0.6;
-    holdTo(P, 'F', nm, (Q) => [shoulderOf(Q).map((v, i) => v + [26, 48][i]), 0.6], -0.05, (Q) => { const M = realMouth(Q), R2 = [M[0] + 16, M[1] + 12], G = [lerp(R2[0], M[0] + 2, near), lerp(R2[1], M[1] + 1, near)]; const H = HELD[nm], use = H.useOf ? H.useOf({ bite: hold0 && hold0.o ? hold0.o.bite : 0 }) : H.use; return useAt(Q, 'F', nm, G, -0.05, near > 0.97, use, 2.62); }, k);
+    holdTo(P, 'F', nm, (Q) => [shoulderOf(Q).map((v, i) => v + [26, 48][i]), 0.6], -0.05, (Q) => { const M = realMouth(Q), R2 = [M[0] + 17, M[1] + 16], G = [lerp(R2[0], M[0] + 3, near), lerp(R2[1], M[1] + 6, near)];   // the food meets the mouth from below (never over the eyes) const H = HELD[nm], use = H.useOf ? H.useOf({ bite: hold0 && hold0.o ? hold0.o.bite : 0 }) : H.use; return useAt(Q, 'F', nm, G, -0.05, near > 0.97, use, 2.62); }, k);
     if (hold0) P.hold.F.o = hold0.o; rest(P, 'B', t, 1); if (o.seated) sitify(P, t, o); return fin(P, 'eat', o); },
   holdUp: (t, o) => { const P = A.holdShow(t, { prop: o.prop || 'phone', at: at0(o) }); if (o.seated) sitify(P, t, o); return fin(P, 'holdUp', o); },
   carryBag: (t, o) => { const P = A.walk(o.walk ? t : 0.4, o.walk ? o : {}); if (!o.walk) { const Q = A.stand(t); Object.assign(P, { rx: Q.rx, ry: Q.ry, lean: Q.lean, head: Q.head, lF: Q.lF, lB: Q.lB, dx: 0 }); }
@@ -114,7 +114,7 @@ export const POSES = {
   armsCrossed: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0)) / 0.35); P.lean -= 0.03 * k; armTo(P, 'B', restQ('B', t, 1.7), [21, 44, 1.75], k); armTo(P, 'F', restQ('F', t), [6, 46, -1.45], k); P.hF = P.hB = k > 0.6 ? 'fist' : 'open';
     if (o.seated) sitify(P, t, o); return fin(P, 'armsCrossed', o, { B: k > 0.3 ? 'front' : 'auto' }); },
   thinking: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.4); P.head += 0.05 * k;
-    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 14, Hd[1] + 25], PI - 0.7]; }, k); P.hF = k > 0.5 ? 'fist' : 'open';
+    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 18, Hd[1] + 29], PI - 0.75]; }, k); P.hF = k > 0.5 ? 'fist' : 'open';
     armTo(P, 'B', restQ('B', t, 1.7), [16, 46, 1.65], k); P.hB = k > 0.5 ? 'palm' : 'open'; P.ex = o.ex || 'curious'; if (o.seated) sitify(P, t, o); return fin(P, 'thinking', o, { B: k > 0.3 ? 'front' : 'auto' }); },
   handsOnHead: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.35); P.head -= 0.06 * k; P.ex = o.ex || 'shocked'; P.mouth = 0.6 * k;
     armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 19, Hd[1] - 7], PI + 0.5]; }, k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q); return [[Hd[0] - 21, Hd[1] - 7], PI - 0.5]; }, k);
