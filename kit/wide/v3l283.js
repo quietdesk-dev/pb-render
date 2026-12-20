@@ -15,7 +15,7 @@ CAST.friend = { ...REAL_CAST.guyE, kind: 'tee', top: '#2F6FD8', pants: '#2A2E3A'
 CAST.nbr = { ...REAL_CAST.guyD, kind: 'shirt', top: '#E8A23A', pants: '#B9946A' };
 CAST.doc = { ...REAL_CAST.docA };
 const PS = (pose, o = {}) => ({ pose, ...o });
-ACTIONS.sw283 = (t, o = {}) => { const { sw = 0.2, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (!Number.isFinite(P.dx)) P.dx = t * 100 * (r.rate || 1); return P; };
+ACTIONS.sw283 = (t, o = {}) => { const { sw = 0.2, still = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (!Number.isFinite(P.dx)) P.dx = still ? 0 : t * 100 * (r.rate || 1); return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
@@ -54,13 +54,13 @@ export default function spec() {
   X.shot(SB, c5, c6, { label: "5 he gets confused and can't find his street (street, wide: lost at the curb, palms up, lost)", cam: push(c5, c6, p6.hx - 0.2 * p6.r, p6.hy + 2.6 * p6.r, z6 * 0.97, 1.05),
     people: [X.who('me', p6, [[c5 - 1, 'sw283', o6]])] });
   // ---------- V6 "He stumbles into a stranger's backyard, and his legs give out." (yard_c): bent over, he shuffles across the lawn by the garden bed ----------
-  const YC = 'yard_c', o8 = PS('stuckBent', { at: 0.1, ex: 'tired' }), p7 = standOn(X, YC, 'bed', 'hero', 'sw283', o8, 1), gC = pt(YC, 'bedFeet')[1];
-  const H7 = heads(p7, o8, c6, c7), K7 = fit(min(p7.hx, ...H7.map((q) => q[0])) - 1.8 * p7.r, max(p7.hx, ...H7.map((q) => q[0])) + 2.0 * p7.r, min(p7.hy, ...H7.map((q) => q[1])) - 1.5 * p7.r, gC + 0.4 * p7.r);
+  const YC = 'yard_c', o8 = PS('stuckBent', { at: 0.1, ex: 'tired', still: 1 }), p7 = standOn(X, YC, 'bed', 'hero', 'sw283', o8, 1), gC = pt(YC, 'bedFeet')[1];
+  const K7 = fit(p7.hx - 5.5 * p7.r, p7.hx + 7.5 * p7.r, p7.hy - 2.0 * p7.r, gC + 0.6 * p7.r);
   X.shot(YC, c6, c7, { label: "6 he stumbles into a stranger's backyard and his legs give out (bent over by the garden bed, shaking)", cam: push(c6, c7, K7[0], K7[1], K7[2], 1.03),
     people: [X.who('me', p7, [[c6 - 1, 'sw283', o8]])] });
   // ---------- V7 "A neighbor at the grill dumps ice water all over him." (yard_b): the neighbor tips a bucket of ice water over him, he jolts ----------
-  const YB = 'yard_b', tD = w(7, 'dumps') - 0.1, o9n = PS('holdUp', { prop: 'bucket283', at: 0.1, ex: 'determined' }), p9n = standOn(X, YB, 'cook', 'nbr', 'sw283', o9n, 1), o9 = PS('shocked', { at: tD + 0.15 - (c7 - 1), ex: 'shocked' }), p9 = slide(standOn(X, YB, 'cook', 'hero', 'sw283', o9, -1), 2.6 * p9n.r);
-  const gB = pt(YB, 'cookFeet')[1], H9 = heads(p9n, o9n, c7, c8).concat(heads(p9, o9, c7, c8)), K9 = fit(min(...H9.map((q) => q[0])) - 2.4 * p9n.r, max(...H9.map((q) => q[0])) + 2.4 * p9n.r, min(...H9.map((q) => q[1])) - 1.9 * p9n.r, gB + 0.4 * p9n.r);
+  const YB = 'yard_b', tD = w(7, 'dumps') - 0.1, o9n = PS('holdUp', { prop: 'bucket283', at: 0.1, ex: 'determined', still: 1 }), p9n = standOn(X, YB, 'cook', 'nbr', 'sw283', o9n, 1), o9 = PS('shocked', { at: tD + 0.15 - (c7 - 1), ex: 'shocked', still: 1 }), p9 = slide(standOn(X, YB, 'cook', 'hero', 'sw283', o9, -1), 2.6 * p9n.r);
+  const gB = pt(YB, 'cookFeet')[1], K9 = fit(p9n.hx - 3.5 * p9n.r, p9.hx + 3.5 * p9n.r, p9n.hy - 2.5 * p9n.r, gB + 0.6 * p9n.r);
   const splash = (g, a, b, t) => B.iceSplash(g, p9.hx + 0.1 * p9.r, p9.hy + 0.9 * p9.r, 1.9 * p9.r, (t - tD) / 0.9);
   X.shot(YB, c7, c8, { label: '7 a neighbor at the grill dumps ice water all over him (yard: the neighbor tips the bucket, he jolts)', cam: push(c7, c8, K9[0], K9[1], K9[2], 1.03),
     people: [X.who('nbr', p9n, [[c7 - 1, 'sw283', o9n]]), X.who('me', p9, [[c7 - 1, 'sw283', o9]])], fore: [splash] });
