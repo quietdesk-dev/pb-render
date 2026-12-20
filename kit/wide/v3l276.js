@@ -40,7 +40,7 @@ export default function spec() {
   // ---- word times (the cloud take, every cut sits on a word) ----
   const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'in') - 0.05, c4 = w(2, 'fire') - 0.05, c5 = w(3, 'gasps') - 0.05, c6 = w(4, 'outside') - 0.05, c7 = w(4, 'he') - 0.05;
   const c8 = w(5, 'in') - 0.05, c9 = w(5, 'every') - 0.05, c10 = w(6, 'at') - 0.05, c11 = w(6, 'shows') - 0.05, c12 = w(7, 'so') - 0.05, c13 = w(7, 'camera') - 0.05, c14 = w(8, 'back') - 0.05;
-  const c15 = w(8, 'hole') - 0.05, c16 = w(9, 'its') - 0.05, tGag = w(9, 'for') - 0.05;
+  const c15 = w(8, 'hole') - 0.05, c16 = w(9, "it's") - 0.05, tGag = w(9, 'for') - 0.05;
   // ---------- V1 FRAME 0 "This guy chewed on his pen" (class_a): the pen cap in his teeth ----------
   const CL = 'class_a', o1 = { p: 'eat', prop: 'pen276', bites: 3, at: 0.2, seated: 1, furn: false, ex: 'focus' }, q1 = seated(CL, 'hip', 'hero', 'live276', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 430);
   X.shot(CL, 0, c1, { label: '1 he chews on his pen (frame 0, the cap in his teeth)', cam: push(0, c1, p1.hx, p1.hy + 1.5 * p1.r, z1 * 0.98, 1.05),
@@ -99,7 +99,7 @@ export default function spec() {
   X.shot(KB, c14, c15, { label: '15 back home he spots a tiny hole (kitchen, he holds a cap up)', cam: push(c14, c15, p15.hx + 0.2 * p15.r, p15.hy + 1.5 * p15.r, z15 * 0.97, 1.05),
     people: [{ ...X.who('me', p15, [[-1, 'live276', o15]]), yaw: 0.25 }] });
   // ---------- V16 [board] "hole in the top of every pen cap." then "so air can still get through," ----------
-  X.board(B.holeBoard, c15, tGag, { label: '16 board: the tiny hole in a pen cap, then the air passes through it', bg: '#F4E6C8', o: { mode: 'both', split: w(9, 'its') - c15 - 0.05, at: 0.25 }, cam: X.KC(c15, [[c15, 540, 940, 1.0], [tGag, 540, 960, 1.05]], false) });
+  X.board(B.holeBoard, c15, tGag, { label: '16 board: the tiny hole in a pen cap, then the air passes through it', bg: '#F4E6C8', o: { mode: 'both', split: w(9, "it's") - c15 - 0.05, at: 0.25 }, cam: X.KC(c15, [[c15, 540, 940, 1.0], [tGag, 540, 960, 1.05]], false) });
   // ---------- V17 THE PUNCHLINE "for guys exactly like him." (kitchen_e): hero BIG, palms up, a grin ----------
   const KE = 'kitchen_e', o17 = { p: 'shrug', at: 0.3, hold: 1.4, ex: 'happy', nod: 0.04 }, p17 = X.place(KE, 'fridgeHead', 'hero', 'live276', o17, 0.3, 1), z17 = X.headZ(p17, 430);
   X.shot(KE, tGag, END, { label: '17 for guys exactly like him (the hero big, palms up)', cam: push(tGag, END, p17.hx, p17.hy + 1.3 * p17.r, z17 * 0.98, 1.05),
