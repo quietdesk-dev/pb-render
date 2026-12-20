@@ -3,9 +3,10 @@
 //   poses@p : page p, 3 poses a row: [front settled | 3/4 settled | front mid-move 1 | front mid-move 2]
 //   close@p : page p, 6 poses at 2.2x (upper body: arms + hands at full detail)
 //   ba@p    : page p, before (K1 draw, k2: false) | after (K2), same pose + time
-import { drawPerson, poseAt, joints, SC } from '../wide/people.js';
+import { drawPerson, poseAt, joints, SC, loadClips } from '../wide/people.js';
 import './real.js';
 import { POSES } from './poses.js';
+await loadClips();   // the mocap clips (walk / run / sit) are not loaded on a peek page by default
 const NAMES = Object.keys(POSES);
 const WHO = (n) => (/^doc/.test(n) ? 'docA' : /^(hug|handsFace|clutchChest|phoneCall|carryBag|shrug|drink)$/.test(n) ? 'girlB' : 'guyA');
 const T = { walk: [0.9, 0.3, 0.6], run: [0.9, 0.2, 0.45], fall: [1.8, 0.3, 0.6], getUp: [2.0, 0.45, 0.9], sitDown: [1.6, 0.5, 1.0], standUp: [1.6, 0.5, 1.0], drink: [1.6, 0.4, 2.6], eat: [1.0, 0.4, 2.2], openDoor: [1.6, 0.4, 1.2], cheer: [1.0, 0.25, 0.5], wave: [1.5, 0.3, 0.9], shocked: [1.0, 0.1, 0.3], talk: [0.75, 0.35, 1.2] };
