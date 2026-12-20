@@ -1,0 +1,622 @@
+{
+ "s312_001": {
+  "start": 0.0,
+  "end": 3.645,
+  "onsets": [],
+  "text": "This guy slept with his door open and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "slept",
+    0.576,
+    0.851
+   ],
+   [
+    "with",
+    0.876,
+    0.976
+   ],
+   [
+    "his",
+    1.001,
+    1.126
+   ],
+   [
+    "door",
+    1.176,
+    1.426
+   ],
+   [
+    "open",
+    1.476,
+    1.826
+   ],
+   [
+    "and",
+    1.876,
+    1.951
+   ],
+   [
+    "almost",
+    2.001,
+    2.31
+   ],
+   [
+    "died.",
+    2.376,
+    2.75
+   ],
+   [
+    "Here's",
+    2.976,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s312_002": {
+  "start": 3.645,
+  "end": 6.855,
+  "onsets": [],
+  "text": "He goes to bed like always, door wide open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.951,
+    4.026
+   ],
+   [
+    "goes",
+    4.076,
+    4.27
+   ],
+   [
+    "to",
+    4.326,
+    4.401
+   ],
+   [
+    "bed",
+    4.451,
+    4.626
+   ],
+   [
+    "like",
+    4.651,
+    4.826
+   ],
+   [
+    "always,",
+    4.876,
+    5.326
+   ],
+   [
+    "door",
+    5.401,
+    5.651
+   ],
+   [
+    "wide",
+    5.726,
+    6.051
+   ],
+   [
+    "open.",
+    6.101,
+    6.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s312_003": {
+  "start": 6.855,
+  "end": 9.775,
+  "onsets": [],
+  "text": "Downstairs, an old lamp cord starts a small fire.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Downstairs,",
+    6.926,
+    7.576
+   ],
+   [
+    "an",
+    7.626,
+    7.676
+   ],
+   [
+    "old",
+    7.751,
+    7.976
+   ],
+   [
+    "lamp",
+    8.026,
+    8.25
+   ],
+   [
+    "cord",
+    8.326,
+    8.651
+   ],
+   [
+    "starts",
+    8.701,
+    8.976
+   ],
+   [
+    "a",
+    9.001,
+    9.026
+   ],
+   [
+    "small",
+    9.101,
+    9.376
+   ],
+   [
+    "fire.",
+    9.451,
+    9.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s312_004": {
+  "start": 9.775,
+  "end": 12.945,
+  "onsets": [],
+  "text": "The flames climb the curtains, and smoke fills the house.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.151,
+    10.201
+   ],
+   [
+    "flames",
+    10.276,
+    10.651
+   ],
+   [
+    "climb",
+    10.701,
+    10.976
+   ],
+   [
+    "the",
+    11.001,
+    11.051
+   ],
+   [
+    "curtains,",
+    11.101,
+    11.526
+   ],
+   [
+    "and",
+    11.576,
+    11.651
+   ],
+   [
+    "smoke",
+    11.726,
+    12.051
+   ],
+   [
+    "fills",
+    12.126,
+    12.401
+   ],
+   [
+    "the",
+    12.451,
+    12.501
+   ],
+   [
+    "house.",
+    12.551,
+    12.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s312_005": {
+  "start": 12.945,
+  "end": 16.825,
+  "onsets": [],
+  "text": "With his door open, the smoke and heat pour right into his room.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "With",
+    13.326,
+    13.426
+   ],
+   [
+    "his",
+    13.451,
+    13.576
+   ],
+   [
+    "door",
+    13.626,
+    13.876
+   ],
+   [
+    "open,",
+    13.926,
+    14.301
+   ],
+   [
+    "the",
+    14.351,
+    14.426
+   ],
+   [
+    "smoke",
+    14.501,
+    14.851
+   ],
+   [
+    "and",
+    14.876,
+    14.951
+   ],
+   [
+    "heat",
+    15.001,
+    15.15
+   ],
+   [
+    "pour",
+    15.276,
+    15.551
+   ],
+   [
+    "right",
+    15.626,
+    15.801
+   ],
+   [
+    "into",
+    15.826,
+    16.001
+   ],
+   [
+    "his",
+    16.026,
+    16.151
+   ],
+   [
+    "room.",
+    16.226,
+    16.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s312_006": {
+  "start": 16.825,
+  "end": 19.035,
+  "onsets": [],
+  "text": "The smoke alarm wakes him up, coughing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.082,
+    17.157
+   ],
+   [
+    "smoke",
+    17.232,
+    17.532
+   ],
+   [
+    "alarm",
+    17.582,
+    17.982
+   ],
+   [
+    "wakes",
+    18.032,
+    18.232
+   ],
+   [
+    "him",
+    18.257,
+    18.357
+   ],
+   [
+    "up,",
+    18.382,
+    18.53
+   ],
+   [
+    "coughing.",
+    18.607,
+    19.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s312_007": {
+  "start": 19.035,
+  "end": 21.625,
+  "onsets": [],
+  "text": "He runs out the front door with his whole family.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.357,
+    19.432
+   ],
+   [
+    "runs",
+    19.482,
+    19.707
+   ],
+   [
+    "out",
+    19.732,
+    19.84
+   ],
+   [
+    "the",
+    19.882,
+    19.932
+   ],
+   [
+    "front",
+    20.007,
+    20.207
+   ],
+   [
+    "door",
+    20.257,
+    20.507
+   ],
+   [
+    "with",
+    20.557,
+    20.632
+   ],
+   [
+    "his",
+    20.657,
+    20.782
+   ],
+   [
+    "whole",
+    20.832,
+    21.082
+   ],
+   [
+    "family.",
+    21.157,
+    21.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s312_008": {
+  "start": 21.625,
+  "end": 26.545,
+  "onsets": [],
+  "text": "Firefighters say a closed bedroom door can keep a room much cooler and safer.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Firefighters",
+    22.007,
+    22.707
+   ],
+   [
+    "say",
+    22.757,
+    22.932
+   ],
+   [
+    "a",
+    22.982,
+    23.032
+   ],
+   [
+    "closed",
+    23.107,
+    23.507
+   ],
+   [
+    "bedroom",
+    23.582,
+    23.957
+   ],
+   [
+    "door",
+    24.007,
+    24.257
+   ],
+   [
+    "can",
+    24.307,
+    24.407
+   ],
+   [
+    "keep",
+    24.457,
+    24.607
+   ],
+   [
+    "a",
+    24.632,
+    24.682
+   ],
+   [
+    "room",
+    24.732,
+    24.932
+   ],
+   [
+    "much",
+    24.982,
+    25.16
+   ],
+   [
+    "cooler",
+    25.257,
+    25.632
+   ],
+   [
+    "and",
+    25.682,
+    25.757
+   ],
+   [
+    "safer.",
+    25.832,
+    26.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s312_009": {
+  "start": 26.545,
+  "end": 30.56,
+  "onsets": [],
+  "text": "That night, he shuts his door. The cat scratches at it until morning.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    26.707,
+    26.882
+   ],
+   [
+    "night,",
+    26.932,
+    27.14
+   ],
+   [
+    "he",
+    27.307,
+    27.407
+   ],
+   [
+    "shuts",
+    27.482,
+    27.707
+   ],
+   [
+    "his",
+    27.732,
+    27.857
+   ],
+   [
+    "door.",
+    27.907,
+    28.2
+   ],
+   [
+    "The",
+    28.607,
+    28.657
+   ],
+   [
+    "cat",
+    28.707,
+    28.932
+   ],
+   [
+    "scratches",
+    28.982,
+    29.432
+   ],
+   [
+    "at",
+    29.507,
+    29.582
+   ],
+   [
+    "it",
+    29.632,
+    29.707
+   ],
+   [
+    "until",
+    29.757,
+    29.982
+   ],
+   [
+    "morning.",
+    30.032,
+    30.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
