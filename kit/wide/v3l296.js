@@ -7,7 +7,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards296.js';
-const ANG = ['living_a', 'er2_c', 'field_a', 'kitchen_e', 'living_b', 'bed_door', 'bed_teen_b', 'clinic_c', 'street_c', 'bed_teen_a', 'kitchen_b'];
+const ANG = ['living_a', 'er2_c', 'kitchen_e', 'living_b', 'bed_door', 'bed_teen_b', 'clinic_c', 'street_c', 'bed_teen_a', 'kitchen_b'];
 const X = await S0('s296-iced-his-ankle', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.96 };   // a TEEN hurt in gym class: no beard, no bald head, no glasses
@@ -41,9 +41,10 @@ export default function spec() {
   const E2 = 'er2_c', o2 = PS('lieBed', { ex: 'worried' }), p2 = X.place(E2, 'head', 'hero', 'sw296', o2, 0.25, 1), z2 = X.headZ(p2, 400);
   X.shot(E2, c1, c2, { label: '1b frostbite (flash-forward: in the ER bed, worried)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.6 * p2.r, z2 * 0.98, 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw296', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
-  // ---------- V2a "He twists his ankle in gym," (field_a): he lands from a jump, his ankle gives, he falls ----------
-  const FD = 'field_a', tF = w(2, 'twists') + 0.1, o3a = PS('cheer', { at: 0.05, ex: 'happy' }), o3b = PS('fall', { stay: 1, ex: 'pain', at: 0.05 }), p3 = slide(standOn(X, FD, 'field', 'hero', 'sw296', o3a, -1), -20), z3 = X.headZ(p3, 270);
-  X.shot(FD, c2, c3, { label: '2a he twists his ankle in gym (field wide, high: he lands, his ankle gives, he falls)', cam: push(c2, c3, 1070, 1915, 1.0, 1.04), people: [X.who('me', p3, [[c2 - 1, 'sw296', o3a], [tF, 'sw296', o3b]])] });
+  // ---------- V2a "He twists his ankle in gym," (living_a, close, the right end of the couch): a close cut of his face, wincing in pain (W7c: replaces the fall that was cut at the frame edge) ----------
+  const o3 = PS('sitCouch', { seated: 1, furn: false, at: 0.1, ex: 'pain', sw: 1.2 }), q3 = seated(LA, 'couchHip2', 'hero', 'sw296', o3, -1), p3 = q3.p, z3 = X.headZ(p3, 600);
+  X.shot(LA, c2, c3, { label: '2a he twists his ankle in gym (close on his face: wincing in pain on the couch)', cam: push(c2, c3, p3.hx + 0.2 * p3.r, p3.hy + 0.55 * p3.r, z3 * 0.97, 1.06),
+    people: [X.who('me', p3, [[c2 - 1, 'sw296', q3.o]])], fore: [layer(LA, 'table')] });
   // ---------- V2b "he grabs frozen peas from the freezer." (kitchen_e): he holds up the bag of peas ----------
   const KE = 'kitchen_e', o4 = PS('holdUp', { prop: 'peas296', ex: 'determined', at: 0.15 }), p4 = X.place(KE, 'fridgeHead', 'hero', 'sw296', o4, 0.25, 1), z4 = X.headZ(p4, 400);
   X.shot(KE, c3, c4, { label: '2b he grabs frozen peas from the freezer (kitchen: he holds up the bag)', cam: push(c3, c4, p4.hx - 0.2 * p4.r, p4.hy + 1.1 * p4.r, z4 * 0.97, 1.05), people: [X.who('me', p4, [[c3 - 1, 'sw296', o4]])] });
