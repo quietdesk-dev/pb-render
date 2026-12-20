@@ -28,7 +28,7 @@ export default function spec() {
   const c9 = w(5, 'achilles') + 0.2, c10 = w(5, 'snapped') + 0.02, c11 = w(6, "can't") - 0.05, c12 = w(6, 'so') - 0.05, c13 = w(7, 'the') - 0.05, c14 = w(7, 'squeezes') + 0.25;
   const c15 = w(8, 'he') - 0.05, c16 = w(8, 'boot') - 0.05, c17 = w(9, 'and') - 0.05, c18 = w(9, 'rushing') + 0.35;
   // ---------- V1 FRAME 0 "This guy ran across the street" (street_b_walk): he sprints along the crosswalk (tracked) ----------
-  const SW = 'street_b_walk', R1 = PS('run', { rate: 0.35 }), T1 = -0.3, p1 = slide(standOn(X, SW, 'walk', 'hero', 'pose', R1, 1), 250), z1 = X.headZ(p1, 340), hx1 = (t) => JX(p1, 'pose', R1, T1)(t)[0];
+  const SW = 'street_b_walk', R1 = PS('run', { rate: 0.35 }), T1 = -0.3, p1 = slide(standOn(X, SW, 'walk', 'hero', 'pose', R1, 1), 60), z1 = X.headZ(p1, 340), hx1 = (t) => JX(p1, 'pose', R1, T1)(t)[0];
   X.shot(SW, 0, c1, { label: '1 he sprints across the street (frame 0)', cam: X.KC(0, [[0, hx1(0) + 0.3 * p1.r, p1.hy + 1.9 * p1.r, z1 * 0.97], [c1, hx1(c1) + 0.3 * p1.r, p1.hy + 1.8 * p1.r, z1 * 1.04, (u) => u]]),
     people: [{ ...X.who('me', p1, [[T1, 'sw278', R1]]), yaw: 0.4 }] });
   // ---------- V2 "and needed surgery." (er2_c flash-forward): propped up in the ER bed, pointing at his leg in pain ----------
