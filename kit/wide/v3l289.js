@@ -6,7 +6,7 @@ import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, standOn, A
 import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards289.js';
-const ANG = ['yard_a', 'street_a', 'kitchen_e', 'living_a_party', 'kitchen_a', 'bath_s', 'bed_teen_b', 'bath_m', 'bed_teen_a', 'class_a', 'hall_b', 'hosp_h', 'kitchen_b'];
+const ANG = ['yard_a', 'street_a', 'kitchen_e', 'living_a_party', 'kitchen_a', 'bath_s', 'bed_teen_b', 'bath_m', 'bed_teen_a', 'class_a', 'hall_b', 'hosp_h', 'kitchen_b', 'kitchen_c'];
 const X = await S0('s289-ate-undercooked-chicken', ANG);
 const { sin, cos, min, max, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', s: 0.96 };   // a TEEN (cooks for his mom's birthday): no beard, no bald head, no glasses
@@ -74,8 +74,8 @@ export default function spec() {
   X.shot(CA, c11, c12, { label: '6b attacks his own nerves (at his desk in class, points at his tingling hand)', cam: push(c11, c12, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.06),
     people: [{ ...X.who('me', p10, [[c11 - 1, 'sw289', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- V7 "Soon his legs give out, and he falls getting out of bed." (living_a): he stands, then his legs buckle and he drops ----------
-  const LA = 'kitchen_e', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = X.place(LA, [pt(LA, 'fridgeHead')[0] - 400, pt(LA, 'fridgeHead')[1], ppm(LA, 'fridgeHead')], 'hero', 'sw289', o11, 0.25, -1), z11 = X.headZ(p11, 380) * 0.97;
-  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops, kitchen by the fridge)', cam: X.KC(c12, [[c12, p11.hx, p11.hy + 1.3 * p11.r, z11 * 0.98], [tFall - 0.1, p11.hx, p11.hy + 1.3 * p11.r, z11 * 0.98], [tFall + 0.3, p11.hx + 0.1 * p11.r, p11.hy + 1.15 * p11.r, z11 * 0.88], [c13, p11.hx + 0.1 * p11.r, p11.hy + 1.1 * p11.r, z11 * 0.9]]),
+  const LA = 'kitchen_c', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p11 = standOn(X, LA, 'counter', 'hero', 'sw289', o11, -1), z11 = X.headZ(p11, 300);
+  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops to the kitchen floor)', cam: X.KC(c12, [[c12, p11.hx + 0.6 * p11.r, p11.hy + 1.9 * p11.r, z11 * 0.8], [c13, p11.hx + 0.6 * p11.r, p11.hy + 1.9 * p11.r, z11 * 0.8 * 1.14]]),
     people: [X.who('me', p11, [[c12 - 1, 'sw289', o11], [tFall, 'sw289', o11f]])] });
   // ---------- V8a "In the hospital, he has to" (hall_b): the hospital hallway, he shrugs, the nurse beside him encourages ----------
   const HB = 'hall_b', o12 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.2 }), o12n = PS('talk', { beats: [0.2, 0.8], ex: 'happy' }), p12 = X.place(HB, 'head', 'hero', 'sw289', o12, 0.25, 1), hd12 = pt(HB, 'head');
