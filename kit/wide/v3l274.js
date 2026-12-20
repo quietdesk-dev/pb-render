@@ -23,7 +23,7 @@ addProp('bill274', 12, 'h', { rot: -PI / 2, use: [-7.5, 0], band: 4, draw(g) {
   g.fillStyle = '#C8C4B8'; for (let i = 0; i < 5; i++) g.fillRect(-6 + i * 2.2, -4.4, 0.7, 8.8 - (i % 2) * 2);
   g.fillStyle = '#E8302A'; g.fillRect(5.6, -4.4, 2.2, 8.8); } });
 // face / head only wrappers around a pose (arms stay the kit's)
-ACTIONS.sw274 = (t, o = {}) => { const { amp = 1, ...r } = o, P = ACTIONS.pose(t, r); P.head += amp * 0.07 * sin(t * 3.1); P.lean += amp * 0.022 * sin(t * 2.3 + 1); return P; };
+ACTIONS.sw274 = (t, o = {}) => { const { amp = 1.6, ...r } = o, P = ACTIONS.pose(t, r); P.head += amp * 0.07 * sin(t * 3.1); P.lean += amp * 0.022 * sin(t * 2.3 + 1); return P; };
 ACTIONS.cold274 = (t, o = {}) => { const P = ACTIONS.pose(t, o); P.head += 0.025 * sin(t * 41); P.lean += 0.006 * sin(t * 37); return P; };
 ACTIONS.fall274 = (t, o = {}) => { const P = ACTIONS.pose(t, { ...o, pose: 'fall' }); P.ex = t < 0.5 ? 'dizzy' : 'asleep'; return P; };
 ACTIONS.bill274 = (t, o = {}) => { const { shockAt = 1, ...r } = o, P = ACTIONS.pose(t, { ...r, pose: 'holdUp' }); P.ex = t < shockAt ? 'curious' : 'shocked'; P.mouth = t < shockAt ? 0.1 : 0.55; return P; };
@@ -35,7 +35,7 @@ export default function spec() {
   const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
   const JX = (p, act, o, t0, nm = 'Hd') => (t) => { const J = X.jointAt(p, act, t - t0, o, nm), d = (ACTIONS[act](t - t0, o).dx || 0) * p.f * p.sc; return [J[0] + d, J[1]]; };
   // ---- word times ----
-  const c1 = w(1, "Here's") - 0.05, c2 = w(2, 'his', 0) - 0.05, tLow = w(2, 'low'), c3 = w(2, 'his', 1) - 0.05, c4 = w(3, 'so') - 0.05, tCrank = w(3, 'cranks'), c5 = w(3, 'and') - 0.05;
+  const c1 = w(1, 'out') + 0.12, c2 = w(2, 'his', 0) - 0.05, tLow = w(2, 'low'), c3 = w(2, 'his', 1) - 0.05, c4 = w(3, 'so') - 0.05, tCrank = w(3, 'cranks'), c5 = w(3, 'and') - 0.05;
   const c6 = w(4, 'the', 0) - 0.05, tOpens = w(4, 'opens'), c7 = w(4, 'and') - 0.05, tDrops = w(4, 'drops'), c8 = w(5, 'stumbles') - 0.04, c9 = w(5, 'and') - 0.06, tBlack = w(5, 'black');
   const c10 = w(6, 'his', 0) - 0.05, tProps = w(6, 'props') - 0.05, c12 = w(7, 'at') - 0.05, c13 = w(7, 'says') - 0.05;
   const tGag = w(8, 'then') - 0.05, tBill = w(8, 'bill'), c15 = w(8, 'and') - 0.05, tTurns = w(8, 'turns');
@@ -46,7 +46,7 @@ export default function spec() {
     fore: [(g, tl, v, t) => B.spray(g, sh1[0], sh1[1] + 20, p1.hy - 0.95 * p1.r, 2.4 * p1.r, t, 0.55), layer(BH, 'glass'), (g, tl, v, t) => { steamy(g, p1.hx - 2.2 * p1.r, p1.hy + 2.0 * p1.r, 1.7 * p1.r, t, 1); steamy(g, p1.hx + 2.2 * p1.r, p1.hy + 2.0 * p1.r, 1.7 * p1.r, t + 3, 1); }] });
   X.tops(0, c1, [(g, a, b, t) => { const h = X.jointAt(p1, 'sw274', t + 0.3, { ...o1, amp: 0.5 }, 'Hd'); B.redFlush(g, h[0], h[1], p1.rh, 0.8); sweatDrops(g, h[0], h[1], p1.rh, t, 2, 0.8); }]);
   // ---- V2 "passed out. Here's what happened." (living_w flash-forward): he sways, then slips back onto the rug ----
-  const LW = 'living_w', o2 = PS('fall', { at: 0.1 }), p2 = slide(standOn(X, LW, 'stand', 'hero', 'fall274', o2, 1), 520), H2a = JX(p2, 'fall274', o2, 0)(0), H2b = JX(p2, 'fall274', o2, 0)(1.6);
+  const LW = 'living_w', o2 = PS('fall', { at: 0.4 }), p2 = slide(standOn(X, LW, 'stand', 'hero', 'fall274', o2, 1), 520), H2a = JX(p2, 'fall274', o2, 0)(0), H2b = JX(p2, 'fall274', o2, 0)(1.6);
   const x2a = min(H2a[0], H2b[0]) - 2.2 * p2.r, x2b = max(H2a[0], H2b[0]) + 2.2 * p2.r, z2 = min(X.headZ(p2, 300), 1000 / (x2b - x2a)), cx2 = (x2a + x2b) / 2, cy2 = (H2a[1] + H2b[1]) / 2 + 1.0 * p2.r;
   X.shot(LW, c1, c2, { label: '2 passed out on the living room rug (flash-forward, slips back)', cam: X.KC(c1, [[c1, cx2, cy2, z2 * 0.98], [c2, cx2, cy2, z2 * 1.04]]), people: [X.who('me', p2, [[c1 - 1, 'fall274', o2]])] });
   // ---- V3 "His dad keeps the heat so low," (bed_door): dad, arms crossed, smug, beside the thermostat going LOW ----
@@ -102,7 +102,7 @@ export default function spec() {
   // ---- V16 "and turns the heat all the way up." (bed_door): dad reaches to the thermostat, the dial goes LOW -> MAX ----
   const o16 = PS('point', { ex: 'determined' }), p16 = X.place(BD, [1150, 984, ppm(BD, 'dadHead')], 'dad', 'pose', o16, 0.25, 1), z16 = X.headZ(p16, 420), kUp = (t) => ss((t - tTurns + 0.1) / 0.7), cx16 = (p16.hx + TH[0]) / 2;
   X.shot(BD, c15, END, { label: '16 dad turns the heat all the way up (MAX)', so: { under: (g, tl, v, t) => B.thermostat(g, TH[0], TH[1], THs, kUp(t), t) },
-    cam: X.KC(c15, [[c15, cx16, p16.hy + 1.0 * p16.r, z16 * 0.98], [END, cx16, p16.hy + 0.95 * p16.r, z16 * 1.07]]), people: [{ ...X.who('dad', p16, [[c15 - 1, 'sw274', { ...o16, amp: 0.5 }]], { clipBelow: ftD + 2 }), yaw: 0.45 }], fore: [layer(BD, 'foot')] });
+    cam: X.KC(c15, [[c15, cx16, p16.hy + 1.0 * p16.r, z16 * 0.98], [END, cx16, p16.hy + 0.95 * p16.r, z16 * 1.07]]), people: [{ ...X.who('dad', p16, [[c15 - 1, 'sw274', { ...o16, amp: 1.2, ex: 'determined' }], [tTurns + 0.35, 'sw274', { ...o16, amp: 1.2, ex: 'happy' }]], { clipBelow: ftD + 2 }), yaw: 0.45 }], fore: [layer(BD, 'foot')] });
   X.key(c15, END, 'thermostat', () => [TH[0] - THs / 2, TH[1] - 0.63 * THs, TH[0] + THs / 2, TH[1] + 0.63 * THs]);
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['super', 'hot', 'shower', 'passed', 'out', 'dad', 'heat', 'low', 'freezing', 'cranks', 'forever', 'blood', 'vessels', 'pressure', 'drops', 'stumbles', 'black', 'mom', 'rug', 'legs', 'couch', 'clinic', 'doctor', 'faint', 'bill', 'all', 'way', 'up'], yAt: () => 1480 });
