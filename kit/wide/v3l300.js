@@ -1,12 +1,12 @@
 // kit/wide/v3l300.js (W6x 12-20, K2/K3): s300 "What If You Lifted Too Heavy". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice. Models: v3l293.js (overlay on the eye, ER/clinic), v3l287.js (clinic_c two-shot), v3l294.js (living_a couch), v3l295.js (my own).
-// Shots (who: pose): 1 yard_a hero holdUp(dumbbell) (frame 0) | 2 kitchen_c hero shocked + red eye | 3 bath_m hero phone (the mirror selfie) | 4 board rack, the heaviest lifts out | 5 field_a hero holdUp(dumbbell, cheeks puffed) |
-//   6 board pressure dial + vessel | 7 board eye cut-away, a vessel bursts | 8 street_c hero shrug (red eye) | 9 board POV dark blob | 10 clinic_c hero sitChair + doc talk (red eye) | 11 clinic_b doc talk |
+// Shots (who: pose): 1 living_b hero holdUp(dumbbell) (frame 0) | 2 kitchen_c hero shocked + red eye | 3 bath_m hero phone (the mirror selfie) | 4 board rack, the heaviest lifts out | 5 field_a hero holdUp(dumbbell, cheeks puffed) |
+//   6 board pressure dial + vessel | 7 board eye cut-away, a vessel bursts | 8 street_c hero shrug (red eye) | 9 board POV dark blob | 10 clinic_c hero sitChair + doc talk (red eye) | 11 er_adult_b doc talk |
 //   12 living_a hero sitCouch (wide) | 13 bed_teen_b hero lieBed | 14 kitchen_e hero cheer (eyes clear) | 15 living_a hero phone (seated, BIG) + the phone card: two hearts, one from Mom (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK, fitText } from '../lib/short.js';
 import { REAL_CAST, HAIRC } from '../lib/real.js';
 import * as B from '../lib/boards300.js';
-const ANG = ['yard_a', 'kitchen_c', 'bath_m', 'field_a', 'street_c', 'clinic_c', 'clinic_b', 'living_a', 'bed_teen_b', 'kitchen_e'];
+const ANG = ['living_b', 'kitchen_c', 'bath_m', 'field_a', 'street_c', 'clinic_c', 'er_adult_b', 'living_a', 'bed_teen_b', 'kitchen_e'];
 const X = await S0('s300-lifted-too-heavy', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyC, beard: null, s: 0.95 };   // a TEEN (his mom likes the selfie): no beard, no bald head, no glasses
@@ -31,11 +31,11 @@ export default function spec() {
   // ---- cut times (word-timed) ----
   const c1 = w(1, 'his') - 0.05, c2 = L0(2), c3 = w(2, 'so') - 0.05, c4 = L0(3), c5 = w(3, 'pushes') - 0.05, c6 = w(4, 'bursts') - 0.05, c7 = L0(5), c8 = w(5, 'blob') - 0.1, c9 = L0(6), c10 = w(6, 'blood') - 0.05,
     c11 = L0(7), c12 = w(7, 'soak') - 0.05, c13 = L0(8), c14 = L0(9), tCard = w(9, 'got'), tMom = w(9, 'One');
-  // ---------- V1 FRAME 0 "This guy lifted so heavy," (yard_a): on the lawn, a big dumbbell heaved up, face straining ----------
-  const YA = 'yard_a', o1 = PS('holdUp', { prop: 'dumbbell300', at: -0.6, ex: 'determined' }), p1 = standOn(X, YA, 'lawn', 'hero', 'rock300', o1, 1), z1 = X.headZ(p1, 360);
-  X.shot(YA, 0, c1, { label: '1 he heaves a big dumbbell up on the lawn, face straining (frame 0)', cam: push(0, c1, p1.hx + 0.1 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-1, 'rock300', o1]])] });
+  // ---------- V1 FRAME 0 "This guy lifted so heavy," (living_b): behind the couch, a big dumbbell heaved up, face straining ----------
+  const YA = 'living_b', o1 = PS('holdUp', { prop: 'dumbbell300', at: -0.6, ex: 'determined' }), p1 = standOn(X, YA, 'behind', 'hero', 'rock300', o1, 1), z1 = X.headZ(p1, 360);
+  X.shot(YA, 0, c1, { label: '1 he heaves a big dumbbell up behind the couch, face straining (frame 0)', cam: push(0, c1, p1.hx + 0.1 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-1, 'rock300', o1]])], fore: [layer(YA, 'couch')] });
   // ---------- V2 "his eye filled with blood." (kitchen_c flash-forward): he stares at us, shocked, one eye red ----------
-  const K2 = 'kitchen_c', o2 = PS('shocked', { at: 0.3, ex: 'shocked' }), p2 = standOn(X, K2, 'counter', 'hero', 'sw300', o2, 1), z2 = X.headZ(p2, 430);
+  const K2 = 'kitchen_c', o2 = PS('shocked', { at: 0.3, ex: 'shocked' }), p2 = standOn(X, K2, 'counter', 'hero', 'sw300', o2, 1), z2 = X.headZ(p2, 360);
   X.shot(K2, c1, c2, { label: '2 his eye filled with blood (flash-forward: kitchen, shocked, one eye red)', cam: push(c1, c2, p2.hx + 0.1 * p2.r, p2.hy + 1.2 * p2.r, z2 * 0.97, 1.05), people: [{ ...X.who('me', p2, [[c1 - 1, 'sw300', o2]]), yaw: YAW }] });
   X.tops(c1, c2, [redOn(p2, 'sw300', o2, c1 - 1, YAW, ramp(c1 + 0.1, c1 + 0.5))]);
   // ---------- V3 "He wants a gym selfie," (bath_m): the mirror selfie, phone up ----------
@@ -62,9 +62,9 @@ export default function spec() {
   X.shot(KL, c9, c10, { label: '10 an eye doctor sees blood (clinic: he sits on the table, one eye red, the doctor talks)', cam: X.KC(c9, [[c9, cx10, cy10, z10 * 0.97], [c10, cx10, cy10, z10 * 1.04]]),
     people: [{ ...X.who('me', pP, [[c9 - 1, 'sw300', q10.o]]), yaw: 0.5 }, { ...X.who('doc', pDc, [[c9 - 1, 'sw300', q10d.o]]), yaw: 0.5 }] });
   X.tops(c9, c10, [redOn(pP, 'sw300', q10.o, c9 - 1, 0.5, one)]);
-  // ---------- V11 "pooled inside his eye." (clinic_b): the doctor alone, explaining ----------
-  const CB = 'clinic_b', o11 = PS('talk', { seated: 1, furn: false, beats: [0.2, 0.8, 1.3], ex: 'focus' }), q11 = seated(CB, 'docHip', 'doc', 'sw300', o11, -1), p11 = q11.p, z11 = X.headZ(p11, 420);
-  X.shot(CB, c10, c11, { label: '11 blood pooled inside his eye (clinic: the doctor explains)', cam: push(c10, c11, p11.hx, p11.hy + 1.3 * p11.r, z11 * 0.97, 1.05), people: [X.who('doc', p11, [[c10 - 1, 'sw300', q11.o]])] });
+  // ---------- V11 "pooled inside his eye." (er_adult_b): the eye doctor alone beside the bed, explaining ----------
+  const EA = 'er_adult_b', o11 = PS('talk', { beats: [0.2, 0.8, 1.3], ex: 'focus' }), p11 = X.place(EA, 'doc', 'doc', 'sw300', o11, 0.25, 1), z11 = X.headZ(p11, 420);
+  X.shot(EA, c10, c11, { label: '11 blood pooled inside his eye (the eye doctor explains, beside the bed)', cam: push(c10, c11, p11.hx + 0.2 * p11.r, p11.hy + 1.2 * p11.r, z11 * 0.97, 1.05), people: [X.who('doc', p11, [[c10 - 1, 'sw300', o11]], { clipBelow: pt(EA, 'bedEdge')[1] })], fore: [layer(EA, 'mid')] });
   // ---------- V12 "It takes months" (living_a): he waits on the couch, wide ----------
   const LA = 'living_a', o12 = PS('sitCouch', { seated: 1, furn: false, ex: 'calm' }), q12 = seated(LA, 'couchHip', 'hero', 'sw300', o12, 1), p12 = q12.p, z12 = X.headZ(p12, 300);
   X.shot(LA, c11, c12, { label: '12 it takes months (living room, wide: he waits on the couch, the red eye fading)', cam: push(c11, c12, p12.hx - 0.2 * p12.r, p12.hy + 2.0 * p12.r, z12 * 0.95, 1.04), people: [{ ...X.who('me', p12, [[c11 - 1, 'sw300', q12.o]]), yaw: YAW }], fore: [layer(LA, 'table')] });
@@ -81,7 +81,7 @@ export default function spec() {
   const o15 = PS('phone', { seated: 1, furn: false, at: 0.3, ex: 'sad' }), q15 = seated(LA, 'couchHip', 'hero', 'sw300', o15, 1), p15 = q15.p, r15 = p15.r, z15 = X.headZ(p15, 380);
   const cx15 = p15.hx + 0.5 * r15, cy15 = p15.hy - 0.4 * r15;
   X.shot(LA, c14, END, { label: '15 PUNCHLINE: the gym selfie got two likes, one from Mom (couch: BIG, the phone card with two hearts + Mom)', cam: X.KC(c14, [[c14, cx15, cy15, z15 * 0.97], [tMom - 0.1, cx15, cy15, z15 * 0.97], [tMom + 0.2, cx15 + 0.3 * r15, cy15 - 0.2 * r15, z15 * 1.1], [END, cx15 + 0.3 * r15, cy15 - 0.2 * r15, z15 * 1.12]]),
-    people: [X.who('me', p15, [[c14 - 1, 'sw300', q15.o]])], fore: [layer(LA, 'table'), (g, a, b, t) => B.likesCard(g, p15.hx + 0.85 * r15, p15.hy - 3.4 * r15, 2.9 * r15, t - tCard, ss((t - tCard) / 0.15))] });
+    people: [X.who('me', p15, [[c14 - 1, 'sw300', q15.o]])], fore: [layer(LA, 'table'), (g, a, b, t) => B.likesCard(g, p15.hx + 0.2 * r15, p15.hy - 3.5 * r15, 2.9 * r15, t - tCard, ss((t - tCard) / 0.15))] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['lifted', 'heavy', 'eye', 'blood', 'selfie', 'heaviest', 'breath', 'pushes', 'pressure', 'bursts', 'vessel', 'blob', 'vision', 'doctor', 'pooled', 'months', 'clearly', 'two', 'likes', 'mom'], yAt: () => 1480 });
   X.sf(w(1, 'lifted') + 0.05, 'pop', -12); X.sf(w(3, 'pushes') - 0.02, 'thump', -9); X.sf(w(4, 'bursts') - 0.02, 'pop', -10); X.sf(w(8, 'clearly') - 0.05, 'ding', -12); X.sf(tMom, 'boing', -12);

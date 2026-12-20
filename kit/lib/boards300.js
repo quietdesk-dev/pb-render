@@ -21,7 +21,7 @@ export function dumbbellArt(g, x, y, W, glow = 0) { g.save(); g.translate(x, y);
   g.fillStyle = '#B8BCC8'; g.beginPath(); g.roundRect(-5.6, -0.55, 11.2, 1.1, 0.4); g.fill(); g.stroke();
   for (const sd of [-1, 1]) { g.fillStyle = IRON2; g.beginPath(); g.roundRect(sd * 4.6 - 1.4, -3.6, 2.8, 7.2, 0.8); g.fill(); g.stroke(); g.fillStyle = IRON; g.beginPath(); g.roundRect(sd * 6.3 - 0.9, -2.6, 1.8, 5.2, 0.7); g.fill(); g.stroke(); g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(sd * 4.6 - 0.9, -3.0, 0.6, 5.0); }
   g.restore(); }
-addProp('dumbbell300', 14, 'w', { rot: 0, use: [0, 0], band: 2, draw(g) { g.lineJoin = 'round'; g.lineWidth = 0.4; g.strokeStyle = INK;
+addProp('dumbbell300', 14, 'h', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) { g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineWidth = 0.4; g.strokeStyle = INK;
   g.fillStyle = '#B8BCC8'; g.beginPath(); g.roundRect(-5.6, -0.55, 11.2, 1.1, 0.4); g.fill(); g.stroke();
   for (const sd of [-1, 1]) { g.fillStyle = IRON2; g.beginPath(); g.roundRect(sd * 4.6 - 1.4, -3.6, 2.8, 7.2, 0.8); g.fill(); g.stroke(); g.fillStyle = IRON; g.beginPath(); g.roundRect(sd * 6.3 - 0.9, -2.6, 1.8, 5.2, 0.7); g.fill(); g.stroke(); } } });
 
@@ -36,8 +36,8 @@ export function likesCard(g, x, y, w, u, k = 1) { if (k <= 0) return; const h = 
   g.fillStyle = '#EEF0F6'; rr(g, w * 0.05, h * 0.08, w * 0.9, h * 0.38, w * 0.05); g.fill(); g.fillStyle = IRON; g.beginPath(); g.arc(w * 0.16, h * 0.27, h * 0.12, 0, 7); g.fill(); fitText(g, 'gym selfie', w * 0.56, h * 0.27, w * 0.6, h * 0.2, { col: '#2A2E3A' });
   if (k1 > 0) { g.save(); g.translate(w * 0.17, h * 0.72); g.scale(k1, k1); heart(0, 0, h * 0.1, '#F2536A'); g.restore(); }
   if (k2 > 0) { g.save(); g.translate(w * 0.36, h * 0.72); g.scale(k2, k2); heart(0, 0, h * 0.1, '#F2536A'); g.restore(); }
-  fitText(g, k2 > 0.5 ? '2 likes' : '1 like', w * 0.66, h * 0.72, w * 0.4, h * 0.17, { col: '#2A2E3A' });
-  if (k3 > 0) { g.save(); g.translate(w * 0.86, h * 0.9); g.scale(k3, k3); g.fillStyle = INK; rr(g, -w * 0.3, -h * 0.17, w * 0.6, h * 0.34, h * 0.1); g.fill(); g.fillStyle = '#FFE14D'; rr(g, -w * 0.28, -h * 0.145, w * 0.56, h * 0.29, h * 0.09); g.fill(); fitText(g, 'Mom', 0, 0, w * 0.46, h * 0.2, { col: INK }); g.restore(); }
+  fitText(g, k2 > 0.5 ? '2 likes' : '1 like', w * 0.62, h * 0.72, w * 0.36, h * 0.17, { col: '#2A2E3A' });
+  if (k3 > 0) { g.save(); g.translate(w * 0.7, h * 0.72); g.scale(k3, k3); g.fillStyle = INK; rr(g, -w * 0.25, -h * 0.17, w * 0.5, h * 0.34, h * 0.1); g.fill(); g.fillStyle = '#FFE14D'; rr(g, -w * 0.23, -h * 0.145, w * 0.46, h * 0.29, h * 0.09); g.fill(); fitText(g, 'Mom', 0, 0, w * 0.4, h * 0.2, { col: INK }); g.restore(); }
   g.restore(); }
 
 // ---------- 1. rackBoard: dumbbells light to heavy, the heaviest lifts out ----------
