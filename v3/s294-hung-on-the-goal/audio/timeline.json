@@ -1,0 +1,607 @@
+{
+ "s294_001": {
+  "start": 0.0,
+  "end": 4.085,
+  "onsets": [],
+  "text": "This guy hung on a soccer goal and almost died. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.301,
+    0.601
+   ],
+   [
+    "hung",
+    0.651,
+    0.876
+   ],
+   [
+    "on",
+    0.901,
+    0.976
+   ],
+   [
+    "a",
+    1.001,
+    1.051
+   ],
+   [
+    "soccer",
+    1.126,
+    1.476
+   ],
+   [
+    "goal",
+    1.526,
+    1.776
+   ],
+   [
+    "and",
+    1.826,
+    1.901
+   ],
+   [
+    "almost",
+    1.951,
+    2.28
+   ],
+   [
+    "died.",
+    2.376,
+    2.75
+   ],
+   [
+    "Here's",
+    3.101,
+    3.326
+   ],
+   [
+    "what",
+    3.376,
+    3.501
+   ],
+   [
+    "happened.",
+    3.551,
+    3.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s294_002": {
+  "start": 4.085,
+  "end": 8.005,
+  "onsets": [],
+  "text": "After months on the bench, he finally scores his first goal ever.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    4.451,
+    4.701
+   ],
+   [
+    "months",
+    4.776,
+    5.051
+   ],
+   [
+    "on",
+    5.126,
+    5.226
+   ],
+   [
+    "the",
+    5.226,
+    5.276
+   ],
+   [
+    "bench,",
+    5.326,
+    5.626
+   ],
+   [
+    "he",
+    5.676,
+    5.751
+   ],
+   [
+    "finally",
+    5.826,
+    6.251
+   ],
+   [
+    "scores",
+    6.326,
+    6.676
+   ],
+   [
+    "his",
+    6.701,
+    6.826
+   ],
+   [
+    "first",
+    6.901,
+    7.15
+   ],
+   [
+    "goal",
+    7.201,
+    7.426
+   ],
+   [
+    "ever.",
+    7.476,
+    7.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s294_003": {
+  "start": 8.005,
+  "end": 11.535,
+  "onsets": [],
+  "text": "He jumps, grabs the top bar, and swings like a monkey.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.076,
+    8.151
+   ],
+   [
+    "jumps,",
+    8.226,
+    8.69
+   ],
+   [
+    "grabs",
+    8.826,
+    9.201
+   ],
+   [
+    "the",
+    9.251,
+    9.301
+   ],
+   [
+    "top",
+    9.351,
+    9.626
+   ],
+   [
+    "bar,",
+    9.676,
+    9.976
+   ],
+   [
+    "and",
+    10.026,
+    10.101
+   ],
+   [
+    "swings",
+    10.201,
+    10.551
+   ],
+   [
+    "like",
+    10.576,
+    10.701
+   ],
+   [
+    "a",
+    10.726,
+    10.776
+   ],
+   [
+    "monkey.",
+    10.826,
+    11.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s294_004": {
+  "start": 11.535,
+  "end": 13.855,
+  "onsets": [],
+  "text": "But nobody tied the goal to the ground.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    11.576,
+    11.676
+   ],
+   [
+    "nobody",
+    11.751,
+    12.126
+   ],
+   [
+    "tied",
+    12.201,
+    12.451
+   ],
+   [
+    "the",
+    12.476,
+    12.526
+   ],
+   [
+    "goal",
+    12.576,
+    12.801
+   ],
+   [
+    "to",
+    12.851,
+    12.901
+   ],
+   [
+    "the",
+    12.926,
+    12.976
+   ],
+   [
+    "ground.",
+    13.026,
+    13.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s294_005": {
+  "start": 13.855,
+  "end": 17.015,
+  "onsets": [],
+  "text": "It tips forward, and the heavy bar slams onto his chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    14.138,
+    14.213
+   ],
+   [
+    "tips",
+    14.263,
+    14.488
+   ],
+   [
+    "forward,",
+    14.538,
+    14.913
+   ],
+   [
+    "and",
+    14.963,
+    15.038
+   ],
+   [
+    "the",
+    15.063,
+    15.113
+   ],
+   [
+    "heavy",
+    15.163,
+    15.388
+   ],
+   [
+    "bar",
+    15.438,
+    15.713
+   ],
+   [
+    "slams",
+    15.788,
+    16.163
+   ],
+   [
+    "onto",
+    16.188,
+    16.388
+   ],
+   [
+    "his",
+    16.413,
+    16.538
+   ],
+   [
+    "chest.",
+    16.588,
+    17.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s294_006": {
+  "start": 17.015,
+  "end": 20.195,
+  "onsets": [],
+  "text": "His teammates lift it off him, and he can barely breathe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.388,
+    17.51
+   ],
+   [
+    "teammates",
+    17.588,
+    18.013
+   ],
+   [
+    "lift",
+    18.088,
+    18.263
+   ],
+   [
+    "it",
+    18.288,
+    18.338
+   ],
+   [
+    "off",
+    18.388,
+    18.563
+   ],
+   [
+    "him,",
+    18.588,
+    18.738
+   ],
+   [
+    "and",
+    18.788,
+    18.863
+   ],
+   [
+    "he",
+    18.888,
+    18.963
+   ],
+   [
+    "can",
+    19.013,
+    19.163
+   ],
+   [
+    "barely",
+    19.238,
+    19.538
+   ],
+   [
+    "breathe.",
+    19.613,
+    19.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s294_007": {
+  "start": 20.195,
+  "end": 23.405,
+  "onsets": [],
+  "text": "At the ER, doctors find three broken ribs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.463,
+    20.538
+   ],
+   [
+    "the",
+    20.563,
+    20.663
+   ],
+   [
+    "ER,",
+    20.738,
+    21.238
+   ],
+   [
+    "doctors",
+    21.313,
+    21.738
+   ],
+   [
+    "find",
+    21.788,
+    22.013
+   ],
+   [
+    "three",
+    22.088,
+    22.313
+   ],
+   [
+    "broken",
+    22.363,
+    22.763
+   ],
+   [
+    "ribs.",
+    22.813,
+    23.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s294_008": {
+  "start": 23.405,
+  "end": 25.505,
+  "onsets": [],
+  "text": "He spends the rest of the season on the couch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.463,
+    23.538
+   ],
+   [
+    "spends",
+    23.588,
+    23.838
+   ],
+   [
+    "the",
+    23.863,
+    23.913
+   ],
+   [
+    "rest",
+    23.963,
+    24.188
+   ],
+   [
+    "of",
+    24.213,
+    24.288
+   ],
+   [
+    "the",
+    24.288,
+    24.363
+   ],
+   [
+    "season",
+    24.438,
+    24.813
+   ],
+   [
+    "on",
+    24.888,
+    24.988
+   ],
+   [
+    "the",
+    24.988,
+    25.038
+   ],
+   [
+    "couch.",
+    25.088,
+    25.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s294_009": {
+  "start": 25.505,
+  "end": 28.93,
+  "onsets": [],
+  "text": "His first goal ever didn't even count. He was offside.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    25.838,
+    25.963
+   ],
+   [
+    "first",
+    26.038,
+    26.27
+   ],
+   [
+    "goal",
+    26.338,
+    26.588
+   ],
+   [
+    "ever",
+    26.638,
+    26.838
+   ],
+   [
+    "didn't",
+    26.888,
+    27.038
+   ],
+   [
+    "even",
+    27.063,
+    27.288
+   ],
+   [
+    "count.",
+    27.363,
+    27.62
+   ],
+   [
+    "He",
+    27.938,
+    28.013
+   ],
+   [
+    "was",
+    28.038,
+    28.138
+   ],
+   [
+    "offside.",
+    28.213,
+    28.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

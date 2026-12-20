@@ -76,21 +76,22 @@ export function stakeBoard(g, u, o = {}) { bg(g, '#FFD08A', '#3A2A6A', 540, 600)
   g.fillStyle = 'rgba(0,0,0,0.22)'; ell(g, 470, 1166, 280, 18); g.fill();
   vig(g, 0.34, 540, 1000); grain(g, u); }
 
-// ---------- 4. tipBoard: side silhouette: he hangs on the bar, the unanchored frame tips forward, the bar lands on his chest ----------
+// ---------- 4. tipBoard: side silhouette: he hangs on the bar (seen end-on), the unanchored frame tips forward, the bar lands on his chest ----------
 export function tipBoard(g, u, o = {}) { const sk = o.skin || '#8A5A3A';
   bg(g, '#F0A060', '#3A1E5E', 540, 600); const gy = 1250; grass(g, gy);
-  const bx = 300, ang0 = 0, T = ss((u - 0.2) / 0.62), ang = T * 1.5, wob = u < 0.2 ? 0.01 * sin(u * 40) : 0;
-  // the frame tips forward (rotates about its back foot at (bx, gy)); a post + crossbar seen from the side, bar at the top
+  const bx = 110, L = 620, T = ss((u - 0.2) / 0.62), ang = T * 1.45, wob = u < 0.2 ? 0.012 * sin(u * 40) : 0, hang = 1 - ss((u - 0.42) / 0.14), lie = ss((u - 0.46) / 0.14);
+  const kid = (alpha) => { g.save(); g.globalAlpha *= alpha; const hx = 34, hy = -L;   // hanging, hands on the bar circle, in the frame's coordinates
+    stroke(g, hx, hy + 8, hx + 6, hy + 150, 40, sk, 8); stroke(g, hx + 6, hy + 150, hx + 14, hy + 330, 96, JERSEY, 9); stroke(g, hx + 14, hy + 325, hx + 6, hy + 480, 58, SHORTS, 8); stroke(g, hx + 6, hy + 475, hx + 12, hy + 530, 54, '#FFFFFF', 8);
+    g.fillStyle = INK; ell(g, hx + 30, hy + 120, 66, 70); g.fill(); g.fillStyle = '#241812'; ell(g, hx + 30, hy + 120, 58, 62); g.fill(); g.fillStyle = sk; ell(g, hx + 52, hy + 134, 40, 44); g.fill(); g.restore(); };
   g.save(); g.translate(bx, gy); g.rotate(ang + wob);
-  stroke(g, 0, 0, 0, -720, 52, WHITE); stroke(g, 0, -720, 260, -720, 46, WHITE);   // upright + top bar reaching forward (side view)
-  // the kid hangs from the bar end (arms up, legs dangling) while the frame turns
-  const hx = 250, hy = -722; stroke(g, hx, hy + 6, hx - 10, hy + 160, 40, sk, 8); g.fillStyle = INK; ell(g, hx, hy, 32, 28); g.fill(); g.fillStyle = sk; ell(g, hx, hy, 25, 22); g.fill();
-  stroke(g, hx - 10, hy + 150, hx - 10, hy + 360, 96, JERSEY, 9); stroke(g, hx - 10, hy + 350, hx - 20, hy + 520, 56, SHORTS, 8); stroke(g, hx - 20, hy + 510, hx - 14, hy + 560, 52, '#FFFFFF', 8);
-  g.fillStyle = INK; ell(g, hx - 6, hy + 118, 70, 74); g.fill(); g.fillStyle = '#241812'; ell(g, hx - 6, hy + 118, 62, 66); g.fill(); g.fillStyle = sk; ell(g, hx + 14, hy + 134, 44, 48); g.fill();
-  g.restore();
-  // impact: soft rings + dust once the bar lands (u >= 0.85)
-  const im = max(0, u - 0.85); if (im > 0) { for (let i = 0; i < 3; i++) { const r = 40 + im * 900 + i * 60; g.strokeStyle = `rgba(255,240,200,${max(0, 0.7 - im * 2.2 - i * 0.12)})`; g.lineWidth = 12; g.beginPath(); g.arc(bx + 700, gy - 30, r, PI * 1.05, PI * 1.95); g.stroke(); }
-    g.fillStyle = `rgba(255,255,255,${max(0, 0.6 - im * 2)})`; for (let i = 0; i < 6; i++) { ell(g, bx + 520 + i * 70, gy - 20 - 40 * im * (1 + i % 2), 40 + 20 * im * 6, 26); g.fill(); } }
+  stroke(g, 0, 0, 0, -L, 54, WHITE); g.fillStyle = INK; g.beginPath(); g.arc(0, -L, 42, 0, 7); g.fill(); g.fillStyle = WHITE; g.beginPath(); g.arc(0, -L, 34, 0, 7); g.fill();   // the post + the crossbar end-on
+  if (hang > 0) kid(hang); g.restore();
+  // lying on his back on the grass, the bar end across his chest
+  if (lie > 0) { g.save(); g.globalAlpha = lie; const cx = bx + L * 0.99, y0 = gy - 58;
+    stroke(g, cx + 20, y0, cx + 250, y0, 96, JERSEY, 9); stroke(g, cx + 240, y0, cx + 420, y0 + 4, 58, SHORTS, 8); stroke(g, cx + 410, y0 + 4, cx + 470, y0 + 4, 54, '#FFFFFF', 8);
+    g.fillStyle = INK; ell(g, cx - 110, y0 - 4, 70, 66); g.fill(); g.fillStyle = '#241812'; ell(g, cx - 110, y0 - 8, 62, 58); g.fill(); g.fillStyle = sk; ell(g, cx - 104, y0 + 4, 44, 40); g.fill(); g.restore(); }
+  const im = max(0, u - 0.82); if (im > 0) { for (let i = 0; i < 3; i++) { const r = 50 + im * 800 + i * 55; g.strokeStyle = `rgba(255,240,200,${max(0, 0.7 - im * 2.4 - i * 0.12)})`; g.lineWidth = 12; g.beginPath(); g.arc(bx + L * 0.99 + 40, gy - 70, r, PI * 1.1, PI * 1.9); g.stroke(); }
+    g.fillStyle = `rgba(255,255,255,${max(0, 0.55 - im * 2)})`; for (let i = 0; i < 5; i++) { ell(g, bx + 520 + i * 90, gy - 24 - 30 * im * (1 + i % 2), 36 + 90 * im, 22); g.fill(); } }
   vig(g, 0.34, 540, 1000); grain(g, u); }
 
 // ---------- 5. xrayBoard: a ribcage, three ribs crack (yellow), a soft pulse ----------
