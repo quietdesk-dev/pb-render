@@ -53,7 +53,7 @@ export function movieBoard(g, u) { bgf(g, '#4A3A8A', '#140E30', 540, 800);
   const end = ss((u - 1.5) / 0.3); if (end > 0) { g.fillStyle = `rgba(10,8,24,${0.85 * end})`; g.fillRect(110, 600, 860, 520); fitText(g, 'THE END', 540, 860, 700, 150, { col: '#FFFFFF' }); }
   g.restore();
   const pr = ss(u / 1.7); g.fillStyle = INK; rr(g, 120, 1280, 840, 56, 28); g.fill(); g.fillStyle = '#6A6A86'; rr(g, 128, 1288, 824, 40, 20); g.fill(); g.fillStyle = '#E8473B'; rr(g, 128, 1288, max(40, 824 * pr), 40, 20); g.fill();
-  fitText(g, '2 HR MOVIE', 540, 1460, 860, 110, { col: '#FFE9A8' });
+  fitText(g, '2 HR MOVIE', 540, 380, 860, 120, { col: '#FFE9A8' });
   vig(g, 0.3, 540, 1000); grain(g, u); }
 
 // ---------- prop art: horizontal, the top at +x (draw() rotates it upright); units are arbitrary, addProp scales to the real height ----------
