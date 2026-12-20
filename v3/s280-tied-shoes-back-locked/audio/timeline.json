@@ -1,0 +1,637 @@
+{
+ "s280_001": {
+  "start": 0.0,
+  "end": 3.625,
+  "onsets": [],
+  "text": "This guy tied his shoes and couldn't stand back up. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "tied",
+    0.576,
+    0.826
+   ],
+   [
+    "his",
+    0.851,
+    0.976
+   ],
+   [
+    "shoes",
+    1.051,
+    1.401
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "couldn't",
+    1.551,
+    1.726
+   ],
+   [
+    "stand",
+    1.776,
+    2.051
+   ],
+   [
+    "back",
+    2.101,
+    2.326
+   ],
+   [
+    "up.",
+    2.351,
+    2.55
+   ],
+   [
+    "Here's",
+    2.901,
+    3.176
+   ],
+   [
+    "why.",
+    3.251,
+    3.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s280_002": {
+  "start": 3.625,
+  "end": 6.745,
+  "onsets": [],
+  "text": "He's late for school, and his ride is honking outside.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.926,
+    4.076
+   ],
+   [
+    "late",
+    4.126,
+    4.326
+   ],
+   [
+    "for",
+    4.376,
+    4.476
+   ],
+   [
+    "school,",
+    4.551,
+    4.926
+   ],
+   [
+    "and",
+    4.976,
+    5.051
+   ],
+   [
+    "his",
+    5.076,
+    5.201
+   ],
+   [
+    "ride",
+    5.276,
+    5.601
+   ],
+   [
+    "is",
+    5.626,
+    5.726
+   ],
+   [
+    "honking",
+    5.801,
+    6.126
+   ],
+   [
+    "outside.",
+    6.176,
+    6.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s280_003": {
+  "start": 6.745,
+  "end": 10.995,
+  "onsets": [],
+  "text": "He bends down fast to tie his shoe, and something in his back grabs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.126,
+    7.201
+   ],
+   [
+    "bends",
+    7.251,
+    7.501
+   ],
+   [
+    "down",
+    7.551,
+    7.826
+   ],
+   [
+    "fast",
+    7.901,
+    8.201
+   ],
+   [
+    "to",
+    8.226,
+    8.276
+   ],
+   [
+    "tie",
+    8.326,
+    8.551
+   ],
+   [
+    "his",
+    8.576,
+    8.701
+   ],
+   [
+    "shoe,",
+    8.801,
+    9.051
+   ],
+   [
+    "and",
+    9.101,
+    9.176
+   ],
+   [
+    "something",
+    9.251,
+    9.601
+   ],
+   [
+    "in",
+    9.626,
+    9.676
+   ],
+   [
+    "his",
+    9.701,
+    9.826
+   ],
+   [
+    "back",
+    9.876,
+    10.04
+   ],
+   [
+    "grabs.",
+    10.151,
+    10.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s280_004": {
+  "start": 10.995,
+  "end": 14.195,
+  "onsets": [],
+  "text": "The muscles along his spine clamp down like a fist.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.051,
+    11.101
+   ],
+   [
+    "muscles",
+    11.151,
+    11.501
+   ],
+   [
+    "along",
+    11.551,
+    11.876
+   ],
+   [
+    "his",
+    11.901,
+    12.001
+   ],
+   [
+    "spine",
+    12.076,
+    12.476
+   ],
+   [
+    "clamp",
+    12.551,
+    12.79
+   ],
+   [
+    "down",
+    12.901,
+    13.176
+   ],
+   [
+    "like",
+    13.201,
+    13.326
+   ],
+   [
+    "a",
+    13.351,
+    13.376
+   ],
+   [
+    "fist.",
+    13.451,
+    13.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s280_005": {
+  "start": 14.195,
+  "end": 16.605,
+  "onsets": [],
+  "text": "He's stuck bent over like a question mark.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    14.479,
+    14.604
+   ],
+   [
+    "stuck",
+    14.679,
+    14.954
+   ],
+   [
+    "bent",
+    15.029,
+    15.254
+   ],
+   [
+    "over",
+    15.279,
+    15.529
+   ],
+   [
+    "like",
+    15.579,
+    15.704
+   ],
+   [
+    "a",
+    15.729,
+    15.754
+   ],
+   [
+    "question",
+    15.804,
+    16.229
+   ],
+   [
+    "mark.",
+    16.279,
+    16.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s280_006": {
+  "start": 16.605,
+  "end": 20.075,
+  "onsets": [],
+  "text": "His mom has to fold him into the car like a lawn chair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.954,
+    17.104
+   ],
+   [
+    "mom",
+    17.179,
+    17.504
+   ],
+   [
+    "has",
+    17.554,
+    17.7
+   ],
+   [
+    "to",
+    17.754,
+    17.829
+   ],
+   [
+    "fold",
+    17.904,
+    18.154
+   ],
+   [
+    "him",
+    18.179,
+    18.279
+   ],
+   [
+    "into",
+    18.304,
+    18.454
+   ],
+   [
+    "the",
+    18.479,
+    18.554
+   ],
+   [
+    "car",
+    18.629,
+    18.979
+   ],
+   [
+    "like",
+    19.029,
+    19.179
+   ],
+   [
+    "a",
+    19.204,
+    19.254
+   ],
+   [
+    "lawn",
+    19.329,
+    19.629
+   ],
+   [
+    "chair.",
+    19.704,
+    20.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s280_007": {
+  "start": 20.075,
+  "end": 23.635,
+  "onsets": [],
+  "text": "The doctor says his back muscles locked up, and it'll take days.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.479,
+    20.529
+   ],
+   [
+    "doctor",
+    20.579,
+    20.929
+   ],
+   [
+    "says",
+    21.004,
+    21.179
+   ],
+   [
+    "his",
+    21.204,
+    21.329
+   ],
+   [
+    "back",
+    21.379,
+    21.604
+   ],
+   [
+    "muscles",
+    21.654,
+    21.979
+   ],
+   [
+    "locked",
+    22.029,
+    22.329
+   ],
+   [
+    "up,",
+    22.379,
+    22.579
+   ],
+   [
+    "and",
+    22.629,
+    22.704
+   ],
+   [
+    "it'll",
+    22.729,
+    22.87
+   ],
+   [
+    "take",
+    22.929,
+    23.12
+   ],
+   [
+    "days.",
+    23.229,
+    23.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s280_008": {
+  "start": 23.635,
+  "end": 26.515,
+  "onsets": [],
+  "text": "So for a week, he walks around bent in half.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    24.029,
+    24.154
+   ],
+   [
+    "for",
+    24.204,
+    24.354
+   ],
+   [
+    "a",
+    24.354,
+    24.479
+   ],
+   [
+    "week,",
+    24.479,
+    24.72
+   ],
+   [
+    "he",
+    24.879,
+    24.954
+   ],
+   [
+    "walks",
+    25.004,
+    25.254
+   ],
+   [
+    "around",
+    25.304,
+    25.529
+   ],
+   [
+    "bent",
+    25.579,
+    25.754
+   ],
+   [
+    "in",
+    25.779,
+    25.879
+   ],
+   [
+    "half.",
+    25.929,
+    26.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s280_009": {
+  "start": 26.515,
+  "end": 29.67,
+  "onsets": [],
+  "text": "Down there, he finds everything he ever lost under the couch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Down",
+    26.679,
+    26.904
+   ],
+   [
+    "there,",
+    26.954,
+    27.154
+   ],
+   [
+    "he",
+    27.204,
+    27.279
+   ],
+   [
+    "finds",
+    27.329,
+    27.604
+   ],
+   [
+    "everything",
+    27.679,
+    28.104
+   ],
+   [
+    "he",
+    28.154,
+    28.254
+   ],
+   [
+    "ever",
+    28.304,
+    28.504
+   ],
+   [
+    "lost",
+    28.554,
+    28.854
+   ],
+   [
+    "under",
+    28.879,
+    29.004
+   ],
+   [
+    "the",
+    29.029,
+    29.079
+   ],
+   [
+    "couch.",
+    29.129,
+    29.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
