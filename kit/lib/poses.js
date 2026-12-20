@@ -57,7 +57,7 @@ const straightLegs = (P, k = 0.25) => { const J0 = joints(P), y0 = Math.max(J0.A
 // W5a 12-20 o.tilt (rad, < 0 = back): the whole upper body (torso, head, both arms as solved) turns rigidly about the hip, e.g. rocking back on two chair legs.
 //   The arms keep their pose relative to the body (joint limits unchanged); a spec draws the tipped chair itself. Hands holding props: avoid (the prop angle is not turned).
 const tiltAll = (P, th) => { P.lean += th; for (const sd of ['F', 'B']) { const q = P['a' + sd]; P['a' + sd] = [q[0] - th, q[1] - th, q[2]]; } };   // arm angles are world, V(a) = [sin a, cos a]: a rigid turn by +th of the body is -th for them
-const fin = (P, name, o, k2 = {}) => { if (o.k4) { P.k4 = 1; P.face = faceTh(name, o); if (P.dx) P.dx *= Math.abs(sin(P.face)); }   // K4: the walk / run travel is foreshortened like the stride (feet stay planted)
+const fin = (P, name, o, k2 = {}) => { if (o.k4) { P.k4 = 1; P.face = faceTh(name, o); if (P.dx) P.dx *= Math.abs(sin(P.face)); if (P.lean > 0.5 && !P.seatless && name !== 'fall') P.head = Math.min(P.head, 0.62 - P.lean); }   /* K4: bent over = the head stays up-ish (<= 35 deg); the near-front face rotated 60-90 deg read as a head lying sideways */   // K4: the walk / run travel is foreshortened like the stride (feet stay planted)
   if (o.tilt) tiltAll(P, o.tilt); P.pose = name; P.k2 = { ...k2, ...(o.k2 || {}) }; if (o.ex) P.ex = o.ex; if (STANDING.has(name) && !P.seat && !o.seated && o.knees !== 'soft') straightLegs(P); return P; };
 const at0 = (o, d = 0.15) => o.at ?? d;
 

@@ -101,7 +101,7 @@ LOOK.body4 = function k4body(g, J, P, C, t, a) {
     for (const sd of ['B', 'F']) if (!arms[sd].front) drawArm4(g, arms[sd], C, P, sd === 'B');
     if (LOOK.neck) LOOK.neck(g, Jp, P, C, t, a);
     P.lean = lean0; P.head = head0;
-    for (const L of legs) { const sd = L.sd, far = L === legs[0] && F.th > 0.25, col = far ? shade(C.pants, -0.08) : C.pants, wd = C.wide || 1, sl = C.slim || 1;
+    for (const L of (a._k4bed === 'sit' ? [] : legs)) { const sd = L.sd,   /* sitting up in a K4 bed: the quilt draws the legs (knees under it) */ far = L === legs[0] && F.th > 0.25, col = far ? shade(C.pants, -0.08) : C.pants, wd = C.wide || 1, sl = C.slim || 1;
       const Hh = F.pr([J.H[0], J.H[1] - 3], L.z0), K = F.pr(J['K' + sd], L.z0 * 1.04), A = F.pr(J['A' + sd], L.z0 * 1.08);
       if (C.shorts) { const M = [lerp(Hh[0], K[0], 0.62), lerp(Hh[1], K[1], 0.62)]; limb(g, [[M, K, 5.2 * sl, 5 * sl], [K, A, 5 * sl, 4.2 * sl]], C.skin); limb(g, [[Hh, M, 7.6 * wd * sl, 6.6 * wd * sl]], col); (P._k4skin = P._k4skin || []).push(C.skin); }
       else limb(g, [[Hh, K, 7.4 * wd * sl, 5.9 * wd * sl], [K, A, 5.9 * wd * sl, 4.7 * wd * sl]], col);
