@@ -76,8 +76,8 @@ export default function spec() {
   X.shot(SC, c12, c13, { label: '13 a week, bent in half, walking', cam: follow(p13, H13, c12, c13, z13, -1.7, 1.8, 0.98, 1.04), people: [{ ...X.who('me', p13, [[T13, 'bend280', W13]]), yaw: 0.4 }] });
   // ---- V14 THE GAG "Down there, he finds everything he ever lost under the couch." (living_a): bent in half at the couch, the lost things pop out ----
   const LA = 'living_a', o14 = { p: 'stand', a: 1.1, b: 1.35, t0: 0, dur: 1.5, ex: 'happy' }, p14 = standOn(X, LA, 'stand', 'hero', 'pose', PS('stand'), 1), z14 = X.headZ(p14, 300);
-  slide(p14, slideFor(p14, o14) - 40); console.log('P280 k14', p14.hx, p14.hy, p14.r); const H14 = Hm(p14, o14, c13 - 0.1), fl = [p14.x, pt(LA, 'standFeet')[1]], sI = p14.r / 95, hE = H14(END);
-  const items = (g, a, b, t) => B.itemsUnder(g, hE[0] + 1.3 * p14.r, hE[1] + 2.0 * p14.r, sI, t, tFind + 0.1, 0.33);
+  slide(p14, slideFor(p14, o14) - 40); console.log('P280 k14', p14.hx, p14.hy, p14.r); const H14 = Hm(p14, o14, c13 - 0.1), fl = [p14.x, pt(LA, 'standFeet')[1]], sI = p14.r / 50, hE = H14(END);
+  const items = (g, a, b, t) => B.itemsUnder(g, hE[0] + 1.9 * p14.r, hE[1] + 2.3 * p14.r, sI, t, tFind + 0.1, 0.33);
   X.shot(LA, c13, END, { label: '14 gag: he finds everything he lost under the couch', cam: follow(p14, H14, c13, END, z14, -1.5, 1.8, 0.98, 1.04), people: [{ ...X.who('me', p14, [[c13 - 0.1, 'bend280', o14]]), yaw: 0.3 }], fore: [layer(LA, 'table'), items] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['shoes', 'stand', 'back', 'honking', 'bends', 'fast', 'grabs', 'muscles', 'spine', 'clamp', 'fist', 'stuck', 'bent', 'question', 'mark', 'fold', 'car', 'lawn', 'chair', 'doctor', 'locked', 'days', 'week', 'half', 'lost', 'couch', 'everything'], yAt: () => 1480 });
