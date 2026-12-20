@@ -48,7 +48,7 @@ export default function spec() {
   // ---------- 2b [board] "of water, and it's never enough." ----------
   X.board(B.glassesBoard, c3, c4, { label: "2b board: glass after glass drains, the empties pile up", bg: '#16508A', diagram: false, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- 3a "He runs to the bathroom" (hall_b): he runs along the hall, the camera follows ----------
-  const HB = 'hall_b', R4 = PS('run', { rate: 0.6, ex: 'worried' }), T4 = c4 - 0.3, p4 = X.place(HB, 'head', 'hero', 'sw305', R4, 0.25, 1), z4 = X.headZ(p4, 330) * 0.95;
+  const HB = 'hall_b', R4 = PS('run', { rate: 0.35, ex: 'worried' }), T4 = c4 - 0.3, p4 = X.place(HB, 'head', 'hero', 'sw305', R4, 0.25, 1), z4 = X.headZ(p4, 330) * 0.95;
   const dx4 = (t) => (ACTIONS.pose(t - T4, R4).dx || 0) * p4.f * p4.sc, hx4 = (t) => X.jointAt(p4, 'sw305', t - T4, R4, 'Hd')[0] + dx4(t);
   { const sh = (810 - dx4(c5) / 2) - p4.hx; p4.x += sh; p4.hx += sh; p4.chest = [p4.chest[0] + sh, p4.chest[1]]; p4.belly = [p4.belly[0] + sh, p4.belly[1]]; }
   const half4 = 540 / z4, cx4 = (t) => max(half4, min(1620 - half4, hx4(t) + 0.3 * p4.r)), kf4 = []; for (let t = c4; t < c5; t += 0.2) kf4.push([t, cx4(t), p4.hy + 1.8 * p4.r, z4 * (0.98 + 0.02 * (t - c4))]); kf4.push([c5, cx4(c5), p4.hy + 1.8 * p4.r, z4 * 1.03]);
