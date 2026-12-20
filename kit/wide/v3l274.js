@@ -32,6 +32,7 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const camOn = (p, t0, t1, z, dx = 0, dy = 1.2, k0 = 0.97, k1 = 1.04) => X.KC(t0, [[t0, p.hx + dx * p.r, p.hy + dy * p.r, z * k0], [t1, p.hx + dx * p.r, p.hy + dy * p.r, z * k1]]);
   const PS = (pose, o = {}) => ({ pose, ...o });
+  const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
   const JX = (p, act, o, t0, nm = 'Hd') => (t) => { const J = X.jointAt(p, act, t - t0, o, nm), d = (ACTIONS[act](t - t0, o).dx || 0) * p.f * p.sc; return [J[0] + d, J[1]]; };
   // ---- word times ----
   const c1 = w(1, 'passed') - 0.05, c2 = w(2, 'his', 0) - 0.05, tLow = w(2, 'low'), c3 = w(2, 'his', 1) - 0.05, c4 = w(3, 'so') - 0.05, tCrank = w(3, 'cranks'), c5 = w(3, 'and') - 0.05;
@@ -39,13 +40,13 @@ export default function spec() {
   const c10 = w(6, 'his', 0) - 0.05, tProps = w(6, 'props') - 0.05, c12 = w(7, 'at') - 0.05, c13 = w(7, 'says') - 0.05;
   const tGag = w(8, 'then') - 0.05, tBill = w(8, 'bill'), c15 = w(8, 'and') - 0.05, tTurns = w(8, 'turns');
   // ---- V1 FRAME 0 (bath_h): shoulders up over the frosted glass, spray + steam, dizzy ----
-  const BH = 'bath_h', o1 = PS('stand', { ex: 'dizzy' }), p1 = standOn(X, BH, 'sh', 'hero', 'sw274', o1, 1), z1 = X.headZ(p1, 560), sh1 = pt(BH, 'showerhead');
+  const BH = 'bath_h', o1 = PS('stand', { ex: 'dizzy' }), p1 = standOn(X, BH, 'sh', 'hero', 'sw274', o1, 1), z1 = X.headZ(p1, 480), sh1 = pt(BH, 'showerhead');
   X.shot(BH, 0, c1, { label: '1 super hot shower (shoulders up over the glass, steam, dizzy)', cam: camOn(p1, 0, c1, z1, 0, 0.9, 0.98, 1.06),
-    people: [{ ...X.who('me', p1, [[-0.3, 'sw274', o1]], { clipBelow: p1.hy + 1.75 * p1.r }), hideBelow: 'FB' }],
+    people: [{ ...X.who('me', p1, [[-0.3, 'sw274', o1]], { clipBelow: p1.hy + 2.6 * p1.r }), hideBelow: 'FB' }],
     fore: [(g, tl, v, t) => B.spray(g, sh1[0], sh1[1] + 20, p1.hy - 0.95 * p1.r, 2.4 * p1.r, t, 0.55), layer(BH, 'glass'), (g, tl, v, t) => { steamy(g, p1.hx - 2.2 * p1.r, p1.hy + 2.0 * p1.r, 1.7 * p1.r, t, 1); steamy(g, p1.hx + 2.2 * p1.r, p1.hy + 2.0 * p1.r, 1.7 * p1.r, t + 3, 1); B.steamWall(g, p1.hx - 3 * p1.r, p1.hx + 3 * p1.r, p1.hy + 1.2 * p1.r, 2.2 * p1.r, t, 0.9); }] });
   X.tops(0, c1, [(g, a, b, t) => { const h = X.jointAt(p1, 'sw274', t + 0.3, o1, 'Hd'); B.redFlush(g, h[0], h[1], p1.rh, 0.8); sweatDrops(g, h[0], h[1], p1.rh, t, 2, 0.8); }]);
   // ---- V2 "passed out. Here's what happened." (living_w flash-forward): he sways, then slips back onto the rug ----
-  const LW = 'living_w', o2 = PS('fall', { at: 0.15 }), p2 = standOn(X, LW, 'stand', 'hero', 'fall274', o2, 1), H2a = JX(p2, 'fall274', o2, 0)(0), H2b = JX(p2, 'fall274', o2, 0)(1.6);
+  const LW = 'living_w', o2 = PS('fall', { at: 0.15 }), p2 = slide(standOn(X, LW, 'stand', 'hero', 'fall274', o2, 1), 520), H2a = JX(p2, 'fall274', o2, 0)(0), H2b = JX(p2, 'fall274', o2, 0)(1.6);
   const x2a = min(H2a[0], H2b[0]) - 2.2 * p2.r, x2b = max(H2a[0], H2b[0]) + 2.2 * p2.r, z2 = min(X.headZ(p2, 300), 1000 / (x2b - x2a)), cx2 = (x2a + x2b) / 2, cy2 = (H2a[1] + H2b[1]) / 2 + 1.0 * p2.r;
   X.shot(LW, c1, c2, { label: '2 passed out on the living room rug (flash-forward, slips back)', cam: X.KC(c1, [[c1, cx2, cy2, z2 * 0.98], [c2, cx2, cy2, z2 * 1.04]]), people: [X.who('me', p2, [[c1 - 1, 'fall274', o2]])] });
   // ---- V3 "His dad keeps the heat so low," (bed_door): dad, arms crossed, smug, beside the thermostat going LOW ----
