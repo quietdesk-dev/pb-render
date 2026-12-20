@@ -10,16 +10,15 @@ const ell = (g, x, y, a, b, r = 0) => { g.beginPath(); g.ellipse(x, y, a, b, r, 
 
 addProp('tie314', 5.0, 'h', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) {   // a red elastic ring with a darker inner ring
   g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.3;
-  g.beginPath(); g.ellipse(0, 0, 1.9, 1.5, 0, 0, 7); g.fillStyle = '#E8503A'; g.fill(); g.stroke();
-  g.beginPath(); g.ellipse(0, 0, 0.95, 0.7, 0, 0, 7); g.fillStyle = '#7A1E16'; g.fill(); g.stroke(); } });
+  g.beginPath(); g.ellipse(0, 0, 1.5, 1.2, 0, 0, 7); g.lineWidth = 1.5; g.strokeStyle = INK; g.stroke(); g.lineWidth = 0.9; g.strokeStyle = '#E8503A'; g.stroke(); } });
 
 // the receding hairline (cx, cy = head centre, r = p.rh, f = facing, k 0..1). Design units: rh / 31 * 0.84 per unit; hairline at about y -20.
 export function hairlineFx314(g, cx, cy, r, f, k, skin) {
   if (k <= 0) return; const s = 0.84 * r / 31, X = (x) => cx + f * x * s, Y = (y) => cy + y * s;
   g.save(); g.fillStyle = skin;
-  ell(g, X(0), Y(-21), 17 * s * k, 7 * s * k);   // the front moves back
+  ell(g, X(0), Y(-22), 19 * s * k, 10 * s * k);   // the front moves back
   g.fill();
-  for (const sx of [-1, 1]) { ell(g, X(sx * 19), Y(-14), 5.5 * s * k, 9 * s * k, sx * 0.35); g.fill(); }   // the temples (an M shape)
+  for (const sx of [-1, 1]) { ell(g, X(sx * 20), Y(-15), 7 * s * k, 11 * s * k, sx * 0.35); g.fill(); }   // the temples (an M shape)
   g.restore();
 }
 
