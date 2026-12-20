@@ -1,0 +1,607 @@
+{
+ "s321_001": {
+  "start": 0.0,
+  "end": 3.365,
+  "onsets": [],
+  "text": "This guy threw up so hard, he almost died. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.451
+   ],
+   [
+    "threw",
+    0.526,
+    0.676
+   ],
+   [
+    "up",
+    0.701,
+    0.826
+   ],
+   [
+    "so",
+    0.876,
+    1.051
+   ],
+   [
+    "hard,",
+    1.101,
+    1.401
+   ],
+   [
+    "he",
+    1.451,
+    1.526
+   ],
+   [
+    "almost",
+    1.576,
+    1.88
+   ],
+   [
+    "died.",
+    1.951,
+    2.33
+   ],
+   [
+    "Here's",
+    2.551,
+    2.776
+   ],
+   [
+    "what",
+    2.826,
+    2.926
+   ],
+   [
+    "happened.",
+    2.976,
+    3.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s321_002": {
+  "start": 3.365,
+  "end": 6.215,
+  "onsets": [],
+  "text": "He catches a stomach bug and throws up all night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.676,
+    3.751
+   ],
+   [
+    "catches",
+    3.801,
+    4.151
+   ],
+   [
+    "a",
+    4.201,
+    4.226
+   ],
+   [
+    "stomach",
+    4.301,
+    4.651
+   ],
+   [
+    "bug",
+    4.726,
+    5.001
+   ],
+   [
+    "and",
+    5.051,
+    5.126
+   ],
+   [
+    "throws",
+    5.201,
+    5.476
+   ],
+   [
+    "up",
+    5.501,
+    5.626
+   ],
+   [
+    "all",
+    5.651,
+    5.826
+   ],
+   [
+    "night.",
+    5.876,
+    6.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s321_003": {
+  "start": 6.215,
+  "end": 8.835,
+  "onsets": [],
+  "text": "By morning, he's still heaving, again and again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    6.476,
+    6.626
+   ],
+   [
+    "morning,",
+    6.676,
+    6.976
+   ],
+   [
+    "he's",
+    7.051,
+    7.151
+   ],
+   [
+    "still",
+    7.201,
+    7.426
+   ],
+   [
+    "heaving,",
+    7.501,
+    7.901
+   ],
+   [
+    "again",
+    7.976,
+    8.276
+   ],
+   [
+    "and",
+    8.326,
+    8.401
+   ],
+   [
+    "again.",
+    8.426,
+    8.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s321_004": {
+  "start": 8.835,
+  "end": 11.625,
+  "onsets": [],
+  "text": "Then a sharp, awful pain hits his chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    9.226,
+    9.351
+   ],
+   [
+    "a",
+    9.401,
+    9.451
+   ],
+   [
+    "sharp,",
+    9.551,
+    9.926
+   ],
+   [
+    "awful",
+    10.026,
+    10.34
+   ],
+   [
+    "pain",
+    10.426,
+    10.776
+   ],
+   [
+    "hits",
+    10.826,
+    11.001
+   ],
+   [
+    "his",
+    11.026,
+    11.151
+   ],
+   [
+    "chest.",
+    11.201,
+    11.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s321_005": {
+  "start": 11.625,
+  "end": 14.875,
+  "onsets": [],
+  "text": "His mom hears him and drives him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    11.951,
+    12.101
+   ],
+   [
+    "mom",
+    12.176,
+    12.501
+   ],
+   [
+    "hears",
+    12.551,
+    12.826
+   ],
+   [
+    "him",
+    12.851,
+    13.026
+   ],
+   [
+    "and",
+    13.076,
+    13.151
+   ],
+   [
+    "drives",
+    13.201,
+    13.551
+   ],
+   [
+    "him",
+    13.576,
+    13.726
+   ],
+   [
+    "to",
+    13.776,
+    13.826
+   ],
+   [
+    "the",
+    13.851,
+    13.951
+   ],
+   [
+    "ER.",
+    14.026,
+    14.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s321_006": {
+  "start": 14.875,
+  "end": 18.415,
+  "onsets": [],
+  "text": "The scan shows a tear in the tube between his mouth and stomach.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.141,
+    15.216
+   ],
+   [
+    "scan",
+    15.291,
+    15.641
+   ],
+   [
+    "shows",
+    15.716,
+    15.916
+   ],
+   [
+    "a",
+    15.916,
+    16.091
+   ],
+   [
+    "tear",
+    16.091,
+    16.391
+   ],
+   [
+    "in",
+    16.416,
+    16.516
+   ],
+   [
+    "the",
+    16.516,
+    16.591
+   ],
+   [
+    "tube",
+    16.666,
+    16.941
+   ],
+   [
+    "between",
+    16.991,
+    17.241
+   ],
+   [
+    "his",
+    17.266,
+    17.391
+   ],
+   [
+    "mouth",
+    17.466,
+    17.791
+   ],
+   [
+    "and",
+    17.841,
+    17.916
+   ],
+   [
+    "stomach.",
+    17.991,
+    18.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s321_007": {
+  "start": 18.415,
+  "end": 22.275,
+  "onsets": [],
+  "text": "The doctor says it's very rare, but vomiting hard enough can do it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.816,
+    18.866
+   ],
+   [
+    "doctor",
+    18.916,
+    19.291
+   ],
+   [
+    "says",
+    19.366,
+    19.566
+   ],
+   [
+    "it's",
+    19.616,
+    19.766
+   ],
+   [
+    "very",
+    19.841,
+    20.116
+   ],
+   [
+    "rare,",
+    20.191,
+    20.516
+   ],
+   [
+    "but",
+    20.566,
+    20.666
+   ],
+   [
+    "vomiting",
+    20.741,
+    21.216
+   ],
+   [
+    "hard",
+    21.291,
+    21.541
+   ],
+   [
+    "enough",
+    21.566,
+    21.81
+   ],
+   [
+    "can",
+    21.866,
+    21.991
+   ],
+   [
+    "do",
+    22.041,
+    22.166
+   ],
+   [
+    "it.",
+    22.216,
+    22.266
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s321_008": {
+  "start": 22.275,
+  "end": 25.375,
+  "onsets": [],
+  "text": "He gets treated right away and stays a few days.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.741,
+    22.816
+   ],
+   [
+    "gets",
+    22.866,
+    23.091
+   ],
+   [
+    "treated",
+    23.141,
+    23.466
+   ],
+   [
+    "right",
+    23.541,
+    23.741
+   ],
+   [
+    "away",
+    23.791,
+    24.141
+   ],
+   [
+    "and",
+    24.191,
+    24.266
+   ],
+   [
+    "stays",
+    24.316,
+    24.616
+   ],
+   [
+    "a",
+    24.641,
+    24.666
+   ],
+   [
+    "few",
+    24.716,
+    24.866
+   ],
+   [
+    "days.",
+    24.916,
+    25.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s321_009": {
+  "start": 25.375,
+  "end": 28.36,
+  "onsets": [],
+  "text": "His first meal in the hospital is one ice chip.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    25.691,
+    25.816
+   ],
+   [
+    "first",
+    25.891,
+    26.166
+   ],
+   [
+    "meal",
+    26.216,
+    26.466
+   ],
+   [
+    "in",
+    26.491,
+    26.566
+   ],
+   [
+    "the",
+    26.566,
+    26.616
+   ],
+   [
+    "hospital",
+    26.666,
+    27.191
+   ],
+   [
+    "is",
+    27.266,
+    27.366
+   ],
+   [
+    "one",
+    27.441,
+    27.63
+   ],
+   [
+    "ice",
+    27.716,
+    27.99
+   ],
+   [
+    "chip.",
+    28.066,
+    28.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
