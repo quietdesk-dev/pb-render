@@ -43,7 +43,7 @@ export const CAST = {
   shaw: { top: '#2F5A3E', kind: 'coat', inner: '#8D939B', pants: '#30343C', shoe: '#2A2A2E', sole: '#4A4A50', hair: 'bob', hairCol: '#2B1D16', s: 0.97 },
 };
 // LOOK (A2, 12-16): opt-in hooks for the 'real cartoon' people (kit/lib/real.js sets them; a cast entry with look: 'real' uses them). Unset = the old look.
-export const LOOK = { head: null, torso: null, neck: null };   // K1 12-18: + neck (drawn BEFORE the torso, so the shirt's neckline sits over its base)
+export const LOOK = { head: null, torso: null, neck: null, body: null };   // K2 12-19: + body (kit/lib/k2body.js: tapered arms, real hands, per-frame arm layering)   // K1 12-18: + neck (drawn BEFORE the torso, so the shirt's neckline sits over its base)
 // ---------- real people: a short 'person' spec -> a cast entry = a flat cartoon caricature in our style (drawn by code; no photos, no logos) ----------
 // person({ skin, hair: 'crop'|'swept', hairCol, beard: 'full'|'stubble'|'tash'|null, beardCol, ht (height in inches; 69 = 5 ft 9 in), build: 'slim'|'wide',
 //          top: 'jersey' (or any CAST kind), col, stripes: [c1, c2], sleeve, trim, num, numCol, shorts, socks, shoe, sole, headband })
@@ -452,7 +452,19 @@ export function armS(J, P, C, sd) { if (C.look !== 'real') return J.S; const wd 
 // true forearm length (the hand, the held prop, GRIP / TARGET / FACE ZONE stay exactly where the pose put them); the elbow hangs down and a little out.
 // Old black-head look: J.E unchanged. ARMFIX.on = false: the old draw.
 export const ARMFIX = { on: true };
-export function armE(J, P, C, sd) { const E0 = J['E' + sd]; if (C.look !== 'real' || !ARMFIX.on) return E0;
+// K2 12-19 (creator: elbows bend the wrong way, stick arms, hands covered by the body): the drawn elbow gets HUMAN JOINT LIMITS by construction:
+// (1) the wrist stays near straight (k2body.js turns the drawn hand to the forearm, |wrist| <= 0.6 rad), (2) the upper arm is never a stub (< 0.62 of its length:
+// the elbow is pushed out along its own line), (3) the elbow only folds the natural way (a wrong-side elbow is mirrored across the shoulder-wrist line; the mirror is
+// the identity on that line, so it never pops). Every step is continuous in the wrist. K2.on = false (or a person with k2: false) = the K1 elbow.
+export const K2 = { on: true, wrist: 0.6, stub: 0.62 };
+const mirrorOn = (S, W, E) => { const dx = W[0] - S[0], dy = W[1] - S[1], n2 = dx * dx + dy * dy || 1e-6, k = ((E[0] - S[0]) * dx + (E[1] - S[1]) * dy) / n2, F = [S[0] + dx * k, S[1] + dy * k]; return [2 * F[0] - E[0], 2 * F[1] - E[1]]; };
+export function k2Elbow(S, W, E, h) { const a = LEN.ua, b = LEN.fa;
+  { const es = dist(S, E) || 1e-3, m = a * K2.stub; if (es < m) E = [S[0] + (E[0] - S[0]) * m / es, S[1] + (E[1] - S[1]) * m / es]; }   // no stub: push the elbow out along its own line (continuous)
+  { const th = PI - Math.abs(wrap(dirTo(E, W) - dirTo(S, E))), k = sm((0.8 - th) / 0.6); if (k > 0) { const [u] = twoBone(S, W, a, b, 1), En = add(S, V(u, a)); E = [lerp(E[0], En[0], k), lerp(E[1], En[1], k)]; } }   // (3) never folded flat (inner angle < 0.2-0.5 rad): ease to the natural two-bone elbow (the inner angle has no +-180 wrap)
+  if (wrap(dirTo(E, W) - dirTo(S, E)) < 0) E = mirrorOn(S, W, E);   // (4) the natural side
+  return E; }
+export function armE(J, P, C, sd) { const E = armE1(J, P, C, sd); if (C.look !== 'real' || !ARMFIX.on || !K2.on || P.k2off) return E; return k2Elbow(armS(J, P, C, sd), J['W' + sd], E, J['h' + sd]); }
+function armE1(J, P, C, sd) { const E0 = J['E' + sd]; if (C.look !== 'real' || !ARMFIX.on) return E0;
   const S = armS(J, P, C, sd), W = J['W' + sd], a = LEN.ua, b = LEN.fa, d = hypot(W[0] - S[0], W[1] - S[1]) || 1e-3, ux = (W[0] - S[0]) / d, uy = (W[1] - S[1]) / d;
   const St = [S[0] + ux * d * a / (a + b), S[1] + uy * d * a / (a + b)], kS = sm((d - 0.76 * (a + b)) / (0.23 * (a + b)));   // near / past full reach: ease into a straight arm
   if (kS >= 1) return St;
@@ -479,6 +491,8 @@ export function drawPerson(g, a, t, opt = {}) {
     else { line(g, [S, E1, Wr], col, 10.5 * wd); const d = [Wr[0] - E1[0], Wr[1] - E1[1]], n = hypot(d[0], d[1]) || 1; line(g, [[Wr[0] - d[0] / n * 3.5, Wr[1] - d[1] / n * 3.5], [Wr[0] - d[0] / n * 1, Wr[1] - d[1] / n * 1]], shade(col, -0.22), 10.5 * wd, 'butt'); }
     drawHand(g, J, P, sd, t, dark, C); };
   // order: far arm, far leg, torso, near leg, head, near arm (+ held props wrapped by the hands)
+  P.k2off = a.k2 === false || !K2.on;
+  if (C.look === 'real' && LOOK.body && !P.k2off) { LOOK.body(g, J, P, C, t, a, { leg, torso: () => drawTorso(g, J, P, C) }); for (const fn of P.front) fn(g); g.restore(); return { P, J }; }   // K2: the real-look body (kit/lib/k2body.js)
   if (C.look === 'real' && LOOK.neck) LOOK.neck(g, J, P, C, t, a);   // K1: the neck under everything, the shirt over its base
   arm('B', true); leg('B', true); drawTorso(g, J, P, C); leg('F', false);
   if (P.mid) P.mid(g);

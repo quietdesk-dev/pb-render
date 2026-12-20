@@ -53,7 +53,7 @@ def main():
                 continue
             judged += 1
             for arm in f.get('ar') or []:
-                over = (arm[0] == h[0] and arm[1] == h[1] and arm[2] == 'F') or (arm[0] != h[0] and arm[1] > h[1])
+                over = (arm[0] == h[0] and arm[1] == h[1] and arm[2] in ('F', 'BF')) or (arm[0] != h[0] and arm[1] > h[1])
                 if over and hit(h, arm):
                     hits.add(f'{h[0]}<-{arm[0]}:{arm[2]}')
         for k in list(streak):

@@ -17,7 +17,8 @@ import { tl, wAt, P, SC, caps } from '../wide/v3lib.js';
 import { PL, loadPlates, regPlate, layer as layer0, pt, ppm, quad, contact, glow, onQuad, clockHands, PW, PH } from '../wide/v3cplates.js';
 import { ACTIONS, joints, CAST } from '../wide/people.js';
 import { driveGrips } from './acts.js';
-import { bedInject, BED } from './bed.js';   // W2n 12-18: the in-bed body (shoulders, arms on the blanket, body bump) added by X.shot
+import { bedInject, BED } from './bed.js';
+import './poses.js'; export { pose, POSES, POSE_LIST } from './poses.js';   // K2 12-19: the pose kit (ACTIONS.pose); the only way to pose people   // W2n 12-18: the in-bed body (shoulders, arms on the blanket, body bump) added by X.shot
 // layer(name, L, o): the plate layer as a fore item, tagged with its layer name (bed.js inserts the bed body right after 'blanket' / 'mid')
 const layer = (name, L, o) => Object.assign(layer0(name, L, o), { _layer: L });
 const { sin, cos, max, min, PI, abs, exp, hypot, tan, floor } = Math;
