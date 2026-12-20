@@ -15,7 +15,7 @@ CAST.mom = { ...REAL_CAST.girlA, skin: REAL_CAST.girlC.skin, hairCol: REAL_CAST.
 CAST.doc = { ...REAL_CAST.docB };
 const hkOf = (p) => (CAST[p.who] || {}).hk || 0.86;
 addProp('wand309', 5, 'h', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.wandArt(g); } });
-addProp('dye309', 4, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.dyeArt(g); } });
+addProp('dye309', 2.85, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.dyeArt(g); } });
 const PS = (pose, o = {}) => ({ pose, ...o });
 ACTIONS.sw309 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (ex2 && t >= exAt) P.ex = ex2; return P; };
 export default function spec() {
@@ -59,16 +59,13 @@ export default function spec() {
   // ---------- 6a "At the ER, the doctor puts yellow" (clinic_d): she sits on the exam table, the doctor holds up a small yellow dropper ----------
   const E2 = 'clinic_d', o7 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), q7 = seated(E2, [pt(E2, 'patHip')[0] - 400, pt(E2, 'patHip')[1], ppm(E2, 'patHip')], 'hero', 'sw309', o7, 1), p7 = q7.p, oDo = PS('holdUp', { prop: 'dye309', ex: 'focus', at: 0.1 }), pDo = X.place(E2, [1290, pt(E2, 'docHead')[1], ppm(E2, 'docHead')], 'doc', 'sw309', oDo, 0.25, -1);
   X.shot(E2, c7, c8, { label: '6a at the ER the doctor puts yellow dye (she sits on the exam table, the doctor holds up a small yellow dropper)', cam: push(c7, c8, (p7.hx + pDo.hx) / 2, p7.hy + 1.6 * p7.r, 0.64, 1.04), people: [{ ...X.who('me', p7, [[c7 - 1, 'sw309', q7.o]]), yaw: 0.5 }, X.who('doc', pDo, [[c7 - 1, 'sw309', oDo]])], fore: [layer(E2, 'mid')] });
-  X.tops(c7, c8, [eyeOn(p7, 'sw309', q7.o, c7 - 1, 0.5, one, red)]);
-  // ---------- 6b "dye in her eye and shines a blue light." (er_adult_b): lying in bed, the doctor leans in with the penlight, a blue glow ----------
+  // ---------- 6b "dye in her eye and shines a blue light." (er_adult_b): lying in bed, the doctor standing behind the bed with the penlight, a blue glow on her face ----------
   const EB = 'er_adult_b', o8 = PS('lieBed', { ex: 'worried' }), oD8 = PS('docTool', { prop: 'penlight', ex: 'focus', at: 0.05, furn: false });
-  const p8 = X.place(EB, 'head', 'hero', 'sw309', o8, 0.25, 1), pD0 = X.place(EB, 'doc', 'doc', 'sw309', oD8, 0.25, 1);
-  const HA = X.jointAt(p8, 'sw309', 1.0, o8, 'Hd'), DH = X.jointAt(pD0, 'sw309', 1.0, oD8, 'CF'), dk = pt(EB, 'doc');
-  const pD8 = X.place(EB, [dk[0] + (HA[0] - 1.55 * p8.r - DH[0]), dk[1] + (HA[1] + 1.35 * p8.r - DH[1]), ppm(EB, 'doc')], 'doc', 'sw309', oD8, 0.25, 1);
-  const spanX = abs(pD8.hx - p8.hx) + 4.2 * p8.r, spanY = abs(p8.hy - pD8.hy) + 6.0 * p8.r, z8 = min(1080 / spanX, 1920 / spanY), cx8 = (p8.hx + pD8.hx) / 2, cy8 = (pD8.hy - 1.5 * pD8.r + p8.hy + 3.5 * p8.r) / 2, tB = w(6, 'blue') - 0.1;
-  X.shot(EB, c8, c9, { label: '6b dye in her eye and a blue light (she lies in bed, the doctor beside the bed shines a penlight, a blue glow)', cam: push(c8, c9, cx8, cy8, z8, 1.03),
+  const p8 = X.place(EB, 'head', 'hero', 'sw309', o8, 0.25, 1), pD8 = X.place(EB, 'doc', 'doc', 'sw309', oD8, 0.25, 1), tB = w(6, 'blue') - 0.1;
+  const z8 = min(1080 / (abs(pD8.hx - p8.hx) + 4.2 * p8.r), 1920 / (abs(p8.hy - pD8.hy) + 6.0 * p8.r)), cx8 = (p8.hx + pD8.hx) / 2, cy8 = (pD8.hy - 1.5 * pD8.r + p8.hy + 3.5 * p8.r) / 2;
+  X.shot(EB, c8, c9, { label: '6b dye in her eye and a blue light (she lies in bed, the doctor behind the bed shines a penlight, a blue glow on her face)', cam: push(c8, c9, cx8, cy8, z8, 1.03),
     people: [{ ...X.who('me', p8, [[c8 - 1, 'sw309', o8]], { clipBelow: p8.hy + 1.15 * p8.r }), front: true, yaw: 0.15 }, X.who('doc', pD8, [[c8 - 1, 'sw309', oD8]], { clipBelow: pt(EB, 'bedEdge')[1] })],
-    fore: [layer(EB, 'mid'), (g, a, b, t) => { const H = X.jointAt(pD8, 'sw309', t - (c8 - 1), oD8, 'CF'); B.lightGlow(g, H[0], H[1], 2.2 * p8.r, ss((t - tB) / 0.3), t); }] });
+    fore: [layer(EB, 'mid'), (g, a, b, t) => { const H = X.jointAt(p8, 'sw309', t - (c8 - 1), o8, 'Hd'); B.lightGlow(g, H[0], H[1], 1.9 * p8.r, ss((t - tB) / 0.3), t); }] });
   // ---------- 7 [board] "The scratch glows bright." ----------
   X.board(B.glowBoard, c9, c10, { label: '7 board: an eye under a blue light, the scratch glows yellow-green', bg: '#0A0E2E', diagram: false, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.05]], false) });
   // ---------- 8a "A scratch like that can get infected," (clinic_c): the two-shot, the doctor talks ----------
