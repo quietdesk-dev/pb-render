@@ -18,7 +18,7 @@ const ell = (g, x, y, a, b, r = 0) => { g.beginPath(); g.ellipse(x, y, a, b, r, 
 const bgf = (g, c0, c1, cx = 540, cy = 900) => { g.fillStyle = rad(g, cx, cy, 80, 1350, [[0, c0], [1, c1]]); g.fillRect(0, 0, 1080, 1920); };
 
 // ---------- flames: a cluster of tongues; (x, y) = the base centre, w = base width, h = height, k = 0..1 grow ----------
-export function flames(g, x, y, w, h, k = 1, t = 0, outline = true) { if (k <= 0) return; const n = max(3, Math.round(w / (h * 0.35))); g.save(); g.translate(x, y); g.lineJoin = 'round';
+export function flames(g, x, y, w, h, k = 1, t = 0, outline = true) { if (k <= 0) return; const n = max(3, min(7, Math.round(w / (max(h, w * 0.5) * 0.35)))); g.save(); g.translate(x, y); g.lineJoin = 'round';
   for (const [col, sc, ink] of [['#E8412A', 1, 1], ['#FF9A1F', 0.74, 0], ['#FFE24A', 0.44, 0]]) {
     for (let i = 0; i < n; i++) { const fx = (n === 1 ? 0 : (i / (n - 1) - 0.5) * w * (1 - 0.35 * (1 - sc))), fl = 0.75 + 0.25 * sin(t * (7 + i * 1.3) + i * 2.1), hh = h * k * sc * fl * (0.7 + 0.3 * (1 - abs2(i / (n - 1 || 1) - 0.5) * 1.4)), ww = (w / n) * 0.95 * sc * (0.6 + 0.4 * k), sw = 0.12 * hh * sin(t * 5 + i);
       g.beginPath(); g.moveTo(fx - ww, 0); g.bezierCurveTo(fx - ww * 1.05, -hh * 0.35, fx - ww * 0.3 + sw, -hh * 0.6, fx + sw * 1.4, -hh); g.bezierCurveTo(fx + ww * 0.3 + sw, -hh * 0.6, fx + ww * 1.05, -hh * 0.35, fx + ww, 0); g.closePath();
