@@ -1,0 +1,232 @@
+{
+ "_doc": "K5 12-20: the 3 shots of the drawn-people test (v3lk5.js). World = plate px (1620x2880). item: sprite or swap [[t, sprite], ...] (shot time), anchor (sprite anchor name) placed at 'at' with scale k (world px per sprite px), rot (rad, about the anchor), clipY (sprite px: hide below), breathe (amp), blink [[t, len]], talk [t0, t1] (mouth flaps), prop {col, anchor, dx, dy, w, h (sprite px), lift [t, px]}. shape = a code blanket polygon (world px) drawn in order. layer = a plate layer drawn in order.",
+ "shots": [
+  {
+   "plate": "bed_teen_b",
+   "t0": 0,
+   "t1": 3.545,
+   "cam": [
+    [
+     0,
+     1060,
+     900,
+     1.12
+    ],
+    [
+     3.545,
+     1065,
+     890,
+     1.18
+    ]
+   ],
+   "draw": [
+    {
+     "item": "hero",
+     "swap": [
+      [
+       0,
+       "heroOffer_tired"
+      ]
+     ],
+     "anchor": "hem",
+     "at": [
+      1020,
+      1410
+     ],
+     "k": 0.56,
+     "clipY": 1940,
+     "breathe": 0.01,
+     "blink": [
+      [
+       1.6,
+       0.16
+      ]
+     ],
+     "prop": {
+      "col": "#2A8AE8",
+      "anchor": "palm",
+      "dx": -20,
+      "dy": -150,
+      "w": 170,
+      "h": 250,
+      "lift": [
+       1.0,
+       26
+      ]
+     }
+    },
+    {
+     "layer": "blanket"
+    }
+   ]
+  },
+  {
+   "plate": "bath_w",
+   "t0": 3.545,
+   "t1": 6.945,
+   "cam": [
+    [
+     3.545,
+     730,
+     1520,
+     2.3
+    ],
+    [
+     6.945,
+     730,
+     1500,
+     2.42
+    ]
+   ],
+   "draw": [
+    {
+     "item": "hero",
+     "swap": [
+      [
+       0,
+       "heroCross_tired"
+      ],
+      [
+       2.241,
+       "heroOffer_tired"
+      ]
+     ],
+     "anchor": "feet",
+     "at": [
+      726,
+      1913
+     ],
+     "k": 0.233,
+     "breathe": 0.01,
+     "blink": [
+      [
+       0.9,
+       0.16
+      ]
+     ],
+     "prop": {
+      "col": "#2FA860",
+      "anchor": "palm",
+      "dx": -20,
+      "dy": -150,
+      "w": 170,
+      "h": 250,
+      "from": 2.241,
+      "lift": [
+       2.25,
+       30
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "plate": "er_adult_b",
+   "t0": 6.945,
+   "t1": 10.375,
+   "cam": [
+    [
+     6.945,
+     900,
+     1450,
+     0.88
+    ],
+    [
+     10.375,
+     905,
+     1460,
+     0.93
+    ]
+   ],
+   "draw": [
+    {
+     "item": "doc",
+     "swap": [
+      [
+       0,
+       "doc_calm"
+      ]
+     ],
+     "anchor": "feet",
+     "at": [
+      366,
+      2505
+     ],
+     "k": 0.505,
+     "breathe": 0.008,
+     "blink": [
+      [
+       2.6,
+       0.16
+      ]
+     ],
+     "talk": [
+      0.3,
+      3.0
+     ]
+    },
+    {
+     "item": "heroHead",
+     "swap": [
+      [
+       0,
+       "heroHead_tired"
+      ]
+     ],
+     "anchor": "head",
+     "at": [
+      1265,
+      1690
+     ],
+     "k": 0.488,
+     "rot": 1.2,
+     "breathe": 0.0,
+     "blink": [
+      [
+       1.2,
+       0.18
+      ]
+     ]
+    },
+    {
+     "shape": "shoulders",
+     "col": "#E6ECE2",
+     "rim": "#8FB3A6",
+     "pts": [
+      [
+       960,
+       1800
+      ],
+      [
+       1010,
+       1735
+      ],
+      [
+       1110,
+       1702
+      ],
+      [
+       1195,
+       1718
+      ],
+      [
+       1235,
+       1765
+      ],
+      [
+       1200,
+       1830
+      ],
+      [
+       1000,
+       1850
+      ]
+     ]
+    },
+    {
+     "layer": "mid"
+    }
+   ]
+  }
+ ]
+}

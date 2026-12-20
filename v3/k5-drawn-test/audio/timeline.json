@@ -1,0 +1,212 @@
+{
+ "k5_001": {
+  "start": 0.0,
+  "end": 3.545,
+  "onsets": [],
+  "text": "This guy took cold medicine and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "took",
+    0.551,
+    0.66
+   ],
+   [
+    "cold",
+    0.801,
+    1.126
+   ],
+   [
+    "medicine",
+    1.176,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "almost",
+    1.801,
+    2.13
+   ],
+   [
+    "died.",
+    2.201,
+    2.58
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.54
+   ]
+  ],
+  "words_src": "K5 test: cut from s326 _take.wav (s326_001, no processing)"
+ },
+ "k5_002": {
+  "start": 3.545,
+  "end": 6.945,
+  "onsets": [],
+  "text": "Hours later, he still feels awful, so he takes another kind.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hours",
+    3.936,
+    4.261
+   ],
+   [
+    "later,",
+    4.311,
+    4.586
+   ],
+   [
+    "he",
+    4.636,
+    4.711
+   ],
+   [
+    "still",
+    4.761,
+    4.986
+   ],
+   [
+    "feels",
+    5.036,
+    5.286
+   ],
+   [
+    "awful,",
+    5.361,
+    5.711
+   ],
+   [
+    "so",
+    5.786,
+    5.886
+   ],
+   [
+    "he",
+    5.911,
+    5.986
+   ],
+   [
+    "takes",
+    6.036,
+    6.261
+   ],
+   [
+    "another",
+    6.286,
+    6.53
+   ],
+   [
+    "kind.",
+    6.586,
+    6.94
+   ]
+  ],
+  "words_src": "K5 test: cut from s326 _take.wav (s326_003, no processing)"
+ },
+ "k5_003": {
+  "start": 6.945,
+  "end": 10.025,
+  "onsets": [],
+  "text": "The doctor says he took too much, and it's hurting his liver.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.249,
+    7.299
+   ],
+   [
+    "doctor",
+    7.349,
+    7.674
+   ],
+   [
+    "says",
+    7.724,
+    7.899
+   ],
+   [
+    "he",
+    7.924,
+    7.999
+   ],
+   [
+    "took",
+    8.049,
+    8.16
+   ],
+   [
+    "too",
+    8.299,
+    8.474
+   ],
+   [
+    "much,",
+    8.524,
+    8.749
+   ],
+   [
+    "and",
+    8.824,
+    8.899
+   ],
+   [
+    "it's",
+    8.924,
+    9.024
+   ],
+   [
+    "hurting",
+    9.099,
+    9.424
+   ],
+   [
+    "his",
+    9.449,
+    9.574
+   ],
+   [
+    "liver.",
+    9.624,
+    9.91
+   ]
+  ],
+  "words_src": "K5 test: cut from s326 _take.wav (s326_007, no processing)"
+ }
+}
