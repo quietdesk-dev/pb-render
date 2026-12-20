@@ -63,7 +63,7 @@ export function padCard(g, cx, cy, s, u) { const k = ss(u / 0.22), pop = ss((u -
   g.restore(); }
 
 // ---- the fleece sleeve over a gas burner (close-up, no skin): the fuzz lights up like dry grass, then the fire climbs ----
-export function fabricBoard(g, u, o = {}) { const ig = o.catch ?? 0.7, top = o.top || '#2FB8E8';
+export function fabricBoard(g, u, o = {}) { const air = o.air ? 1 : 0, ig = air ? -3 : (o.catch ?? 0.7), top = o.top || '#2FB8E8';
   bg(g, '#5A2A18', '#140A10', 540, 1250);
   const kk = ss((u - ig) / 1.6);
   // the burner: a dark cooktop with a steel ring and the blue gas flame
@@ -80,7 +80,8 @@ export function fabricBoard(g, u, o = {}) { const ig = o.catch ?? 0.7, top = o.t
   for (let i = 0; i < 260; i++) { const f = rnd(i), q = f * 0.98, x = lerp(lerp(sh[0], 900, q), lerp(900, cuff[0], q), q) + (rnd(i + 40) - 0.5) * 300, y = lerp(sh[1], cuff[1], q) + (rnd(i + 90) - 0.5) * 40;   // the fleece fuzz
     const lit = kk > 1 - q + 0.02 ? 1 : 0; g.fillStyle = lit ? (rnd(i + 5) > 0.5 ? '#FFB43A' : '#FF6A2A') : (rnd(i + 7) > 0.5 ? shade(top, 1.25) : shade(top, 0.9)); ell(g, x, y, 5 + 5 * rnd(i + 3), 4 + 3 * rnd(i + 8)); g.fill(); }
   // the fire: starts at the cuff, climbs up the sleeve
-  if (u > ig) { const n = 9; for (let i = 0; i < n; i++) { const f = i / (n - 1); if (f > kk * 1.02) continue; const x = lerp(cuff[0], 900, f * 0.7) + (f > 0.5 ? (f - 0.5) * 180 : 0), y = lerp(cuff[1], sh[1], f) + 20 * sin(i), s = 3.0 * (1 - 0.35 * f) * min(1, (kk - f) * 4 + 0.35); flameFx(g, x + 20 * sin(i * 2), y, s, u, i); } }
+  if (u > ig) { const n = 9; for (let i = 0; i < n; i++) { const f = i / (n - 1); if (f > kk * 1.02) continue; const x = lerp(cuff[0], 900, f * 0.7) + (f > 0.5 ? (f - 0.5) * 180 : 0), y = lerp(cuff[1], sh[1], f) + 20 * sin(i), s = (3.0 + 1.3 * air) * (1 - 0.35 * f) * min(1, (kk - f) * 4 + 0.35); flameFx(g, x + 20 * sin(i * 2), y, s, u, i); } }
+  if (air) { g.strokeStyle = 'rgba(255,255,255,0.3)'; g.lineWidth = 7; g.lineCap = 'round'; for (let i = 0; i < 9; i++) { const y = 380 + i * 135 + 30 * sin(i * 2.3), x = ((u * 900 + i * 260) % 1500) - 300; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 170, y - 40); g.stroke(); } }   // the air rushing in
   g.fillStyle = 'rgba(30,20,30,0.28)'; for (let i = 0; i < 6; i++) { const y = 900 - ((u * 120 + i * 150) % 900); ell(g, 560 + 90 * sin(u + i), y + 700, 60 + i * 12, 40 + i * 8); g.fill(); }   // smoke wisps
   vig(g, 0.5, 520, 1300); grain(g, u); }
 
