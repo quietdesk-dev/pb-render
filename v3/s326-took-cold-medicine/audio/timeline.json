@@ -1,0 +1,607 @@
+{
+ "s326_001": {
+  "start": 0.0,
+  "end": 3.545,
+  "onsets": [],
+  "text": "This guy took cold medicine and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "took",
+    0.551,
+    0.66
+   ],
+   [
+    "cold",
+    0.801,
+    1.126
+   ],
+   [
+    "medicine",
+    1.176,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "almost",
+    1.801,
+    2.13
+   ],
+   [
+    "died.",
+    2.201,
+    2.58
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s326_002": {
+  "start": 3.545,
+  "end": 6.335,
+  "onsets": [],
+  "text": "He's sick, so he takes a pill from one box.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.876,
+    4.001
+   ],
+   [
+    "sick,",
+    4.101,
+    4.376
+   ],
+   [
+    "so",
+    4.476,
+    4.576
+   ],
+   [
+    "he",
+    4.601,
+    4.676
+   ],
+   [
+    "takes",
+    4.726,
+    4.951
+   ],
+   [
+    "a",
+    4.976,
+    5.001
+   ],
+   [
+    "pill",
+    5.076,
+    5.301
+   ],
+   [
+    "from",
+    5.351,
+    5.501
+   ],
+   [
+    "one",
+    5.551,
+    5.726
+   ],
+   [
+    "box.",
+    5.776,
+    6.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s326_003": {
+  "start": 6.335,
+  "end": 9.735,
+  "onsets": [],
+  "text": "Hours later, he still feels awful, so he takes another kind.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hours",
+    6.726,
+    7.051
+   ],
+   [
+    "later,",
+    7.101,
+    7.376
+   ],
+   [
+    "he",
+    7.426,
+    7.501
+   ],
+   [
+    "still",
+    7.551,
+    7.776
+   ],
+   [
+    "feels",
+    7.826,
+    8.076
+   ],
+   [
+    "awful,",
+    8.151,
+    8.501
+   ],
+   [
+    "so",
+    8.576,
+    8.676
+   ],
+   [
+    "he",
+    8.701,
+    8.776
+   ],
+   [
+    "takes",
+    8.826,
+    9.051
+   ],
+   [
+    "another",
+    9.076,
+    9.32
+   ],
+   [
+    "kind.",
+    9.376,
+    9.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s326_004": {
+  "start": 9.735,
+  "end": 13.575,
+  "onsets": [],
+  "text": "Both boxes hide the same medicine in tiny letters.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Both",
+    10.151,
+    10.36
+   ],
+   [
+    "boxes",
+    10.426,
+    10.901
+   ],
+   [
+    "hide",
+    10.976,
+    11.251
+   ],
+   [
+    "the",
+    11.276,
+    11.326
+   ],
+   [
+    "same",
+    11.401,
+    11.651
+   ],
+   [
+    "medicine",
+    11.701,
+    12.126
+   ],
+   [
+    "in",
+    12.176,
+    12.276
+   ],
+   [
+    "tiny",
+    12.351,
+    12.676
+   ],
+   [
+    "letters.",
+    12.726,
+    13.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s326_005": {
+  "start": 13.575,
+  "end": 16.945,
+  "onsets": [],
+  "text": "By morning, his stomach hurts, and he can't stop throwing up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    13.839,
+    13.989
+   ],
+   [
+    "morning,",
+    14.039,
+    14.339
+   ],
+   [
+    "his",
+    14.389,
+    14.489
+   ],
+   [
+    "stomach",
+    14.539,
+    14.864
+   ],
+   [
+    "hurts,",
+    14.914,
+    15.214
+   ],
+   [
+    "and",
+    15.264,
+    15.339
+   ],
+   [
+    "he",
+    15.364,
+    15.439
+   ],
+   [
+    "can't",
+    15.489,
+    15.714
+   ],
+   [
+    "stop",
+    15.764,
+    16.039
+   ],
+   [
+    "throwing",
+    16.089,
+    16.414
+   ],
+   [
+    "up.",
+    16.464,
+    16.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s326_006": {
+  "start": 16.945,
+  "end": 18.935,
+  "onsets": [],
+  "text": "His sister drives him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.014,
+    17.114
+   ],
+   [
+    "sister",
+    17.189,
+    17.464
+   ],
+   [
+    "drives",
+    17.539,
+    17.914
+   ],
+   [
+    "him",
+    17.939,
+    18.089
+   ],
+   [
+    "to",
+    18.139,
+    18.189
+   ],
+   [
+    "the",
+    18.214,
+    18.314
+   ],
+   [
+    "ER.",
+    18.389,
+    18.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s326_007": {
+  "start": 18.935,
+  "end": 22.015,
+  "onsets": [],
+  "text": "The doctor says he took too much, and it's hurting his liver.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.239,
+    19.289
+   ],
+   [
+    "doctor",
+    19.339,
+    19.664
+   ],
+   [
+    "says",
+    19.714,
+    19.889
+   ],
+   [
+    "he",
+    19.914,
+    19.989
+   ],
+   [
+    "took",
+    20.039,
+    20.15
+   ],
+   [
+    "too",
+    20.289,
+    20.464
+   ],
+   [
+    "much,",
+    20.514,
+    20.739
+   ],
+   [
+    "and",
+    20.814,
+    20.889
+   ],
+   [
+    "it's",
+    20.914,
+    21.014
+   ],
+   [
+    "hurting",
+    21.089,
+    21.414
+   ],
+   [
+    "his",
+    21.439,
+    21.564
+   ],
+   [
+    "liver.",
+    21.614,
+    21.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s326_008": {
+  "start": 22.015,
+  "end": 24.875,
+  "onsets": [],
+  "text": "After days of treatment, he is going to be fine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    22.339,
+    22.589
+   ],
+   [
+    "days",
+    22.639,
+    22.914
+   ],
+   [
+    "of",
+    22.939,
+    23.014
+   ],
+   [
+    "treatment,",
+    23.089,
+    23.489
+   ],
+   [
+    "he",
+    23.564,
+    23.639
+   ],
+   [
+    "is",
+    23.664,
+    23.739
+   ],
+   [
+    "going",
+    23.789,
+    23.964
+   ],
+   [
+    "to",
+    23.989,
+    24.014
+   ],
+   [
+    "be",
+    24.064,
+    24.164
+   ],
+   [
+    "fine.",
+    24.239,
+    24.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s326_009": {
+  "start": 24.875,
+  "end": 28.93,
+  "onsets": [],
+  "text": "The warning was on the back of both boxes. He only read the fronts.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.064,
+    25.139
+   ],
+   [
+    "warning",
+    25.214,
+    25.614
+   ],
+   [
+    "was",
+    25.664,
+    25.789
+   ],
+   [
+    "on",
+    25.864,
+    25.964
+   ],
+   [
+    "the",
+    25.964,
+    26.014
+   ],
+   [
+    "back",
+    26.064,
+    26.314
+   ],
+   [
+    "of",
+    26.339,
+    26.389
+   ],
+   [
+    "both",
+    26.439,
+    26.64
+   ],
+   [
+    "boxes.",
+    26.714,
+    27.28
+   ],
+   [
+    "He",
+    27.514,
+    27.589
+   ],
+   [
+    "only",
+    27.639,
+    27.964
+   ],
+   [
+    "read",
+    28.039,
+    28.239
+   ],
+   [
+    "the",
+    28.264,
+    28.314
+   ],
+   [
+    "fronts.",
+    28.389,
+    28.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
