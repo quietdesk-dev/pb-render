@@ -22,6 +22,9 @@ export default function spec() {
   const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
   const V = { run: 2570, walk: 586 };   // measured in the cloud (12-20): px/s per unit of rate
   const midAt = (p, kind, rate, f, T, tm, C) => slide(p, (C - f * V[kind] * rate * (tm - T)) - p.hx);
+  // camera fit from the real joints (W7c): the box [x0,x1]x[y0,y1] in plate px -> [cx, cy, z], kept inside the 1620x2880 plate on BOTH axes (engine scale 1.08)
+  const fit = (x0, x1, y0, y1) => { const z = min(1080 / (1.08 * (x1 - x0)), 1920 / (1.08 * (y1 - y0))), hw = 540 / (1.08 * z), hh = 960 / (1.08 * z); return [max(hw, min(1620 - hw, (x0 + x1) / 2)), max(hh, min(2880 - hh, (y0 + y1) / 2)), z]; };
+  const heads = (p, o, t0, t1) => { const out = []; for (let t = t0; t <= t1; t += 0.25) out.push(X.jointAt(p, 'sw283', t - (t0 - 1) , o, 'Hd')); return out; };
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c7 = L0(7), c8 = L0(8), c9 = L0(9);
   // ---------- V1a FRAME 0 "This guy ran in the heat" (street_c): he jogs along the sunny sidewalk, wobbling ----------
   const SC = 'street_c', R1 = PS('run', { rate: 0.12, ex: 'tired' }), T1 = -0.3, p1 = midAt(standOn(X, SC, 'walk', 'hero', 'sw283', PS('stand'), 1), 'run', 0.12, 1, T1, c1 / 2, 800), z1 = X.headZ(p1, 320);
@@ -52,14 +55,14 @@ export default function spec() {
     people: [X.who('me', p6, [[c5 - 1, 'sw283', o6]])] });
   // ---------- V6 "He stumbles into a stranger's backyard, and his legs give out." (yard_c): bent over, he shuffles across the lawn by the garden bed ----------
   const YC = 'yard_c', o8 = PS('stuckBent', { at: 0.1, ex: 'tired' }), p7 = standOn(X, YC, 'bed', 'hero', 'sw283', o8, 1), gC = pt(YC, 'bedFeet')[1];
-  const z7 = min(1080 / (1.08 * 6.6 * p7.r), 1920 / (1.08 * (gC - p7.hy + 2.4 * p7.r))), cy7 = min((p7.hy - 1.2 * p7.r + gC + 0.5 * p7.r) / 2, 2860 - 960 / (1.08 * z7));
-  X.shot(YC, c6, c7, { label: "6 he stumbles into a stranger's backyard and his legs give out (bent over by the garden bed, shaking)", cam: push(c6, c7, p7.hx + 1.7 * p7.r, cy7, z7, 1.03),
+  const H7 = heads(p7, o8, c6, c7), K7 = fit(min(p7.hx, ...H7.map((q) => q[0])) - 1.8 * p7.r, max(p7.hx, ...H7.map((q) => q[0])) + 2.0 * p7.r, min(p7.hy, ...H7.map((q) => q[1])) - 1.5 * p7.r, gC + 0.4 * p7.r);
+  X.shot(YC, c6, c7, { label: "6 he stumbles into a stranger's backyard and his legs give out (bent over by the garden bed, shaking)", cam: push(c6, c7, K7[0], K7[1], K7[2], 1.03),
     people: [X.who('me', p7, [[c6 - 1, 'sw283', o8]])] });
   // ---------- V7 "A neighbor at the grill dumps ice water all over him." (yard_b): the neighbor tips a bucket of ice water over him, he jolts ----------
   const YB = 'yard_b', tD = w(7, 'dumps') - 0.1, o9n = PS('holdUp', { prop: 'bucket283', at: 0.1, ex: 'determined' }), p9n = standOn(X, YB, 'cook', 'nbr', 'sw283', o9n, 1), o9 = PS('shocked', { at: tD + 0.15 - (c7 - 1), ex: 'shocked' }), p9 = slide(standOn(X, YB, 'cook', 'hero', 'sw283', o9, -1), 2.6 * p9n.r);
-  const gB = pt(YB, 'cookFeet')[1], cx9 = (p9n.hx + p9.hx) / 2, z9 = min(1080 / (1.08 * (abs(p9n.hx - p9.hx) + 5 * p9n.r)), 1920 / (1.08 * (gB - p9n.hy + 2.8 * p9n.r))), cy9 = min((p9n.hy - 1.4 * p9n.r + gB + 0.6 * p9n.r) / 2, 2860 - 960 / (1.08 * z9));
+  const gB = pt(YB, 'cookFeet')[1], H9 = heads(p9n, o9n, c7, c8).concat(heads(p9, o9, c7, c8)), K9 = fit(min(...H9.map((q) => q[0])) - 2.4 * p9n.r, max(...H9.map((q) => q[0])) + 2.4 * p9n.r, min(...H9.map((q) => q[1])) - 1.9 * p9n.r, gB + 0.4 * p9n.r);
   const splash = (g, a, b, t) => B.iceSplash(g, p9.hx + 0.1 * p9.r, p9.hy + 0.9 * p9.r, 1.9 * p9.r, (t - tD) / 0.9);
-  X.shot(YB, c7, c8, { label: '7 a neighbor at the grill dumps ice water all over him (yard: the neighbor tips the bucket, he jolts)', cam: push(c7, c8, cx9, cy9, z9, 1.03),
+  X.shot(YB, c7, c8, { label: '7 a neighbor at the grill dumps ice water all over him (yard: the neighbor tips the bucket, he jolts)', cam: push(c7, c8, K9[0], K9[1], K9[2], 1.03),
     people: [X.who('nbr', p9n, [[c7 - 1, 'sw283', o9n]]), X.who('me', p9, [[c7 - 1, 'sw283', o9]])], fore: [splash] });
   // ---------- V8 "At the ER, doctors say that fast cooling saved his life." (er_adult_a): in the ER bed, relieved, the IV beside him ----------
   const EA = 'er_adult_a', o10 = PS('lieBed', { ex: 'relieved' }), pp = X.place(EA, 'head', 'hero', 'sw283', o10, 0.25, 1);
@@ -68,12 +71,12 @@ export default function spec() {
     people: [{ ...X.who('me', pp, [[c8 - 1, 'sw283', o10]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V9 THE PUNCHLINE "...the coach has an ice tub with his name on it." (field_a, the other side): he stands big and deadpan holding a water jug beside the ice tub ----------
   const o11 = PS('holdUp', { prop: 'bottle283', at: 0.1, ex: 'flat' }), p11 = standOn(X, FD, 'field', 'hero', 'sw283', o11, -1), gY = pt(FD, 'fieldFeet')[1];
-  const z11 = min(X.headZ(p11, 340), 1920 / (gY - p11.hy + 1.5 * p11.r)), cx11 = p11.hx - 1.5 * p11.r, cy11 = (p11.hy - 1.5 * p11.r + gY + 0.9 * p11.r) / 2, tT = w(9, 'coach') - 0.1;
-  const tub = (g, a, b, t) => { const k = ss((t - tT) / 0.25); if (k <= 0) return; g.save(); g.globalAlpha = k; B.iceTub(g, p11.hx - 2.7 * p11.r, gY + 0.1 * p11.r, 4.4 * p11.r / 600, 'JAKE', t); g.restore(); };
-  X.shot(FD, c9, END, { label: '9 PUNCHLINE: the coach has an ice tub with his name on it (field, the other side: he stands big and deadpan with a water jug beside the tub)', cam: X.KC(c9, [[c9, cx11, cy11, z11 * 0.97], [END, cx11, cy11, z11 * 1.0]]),
+  const K11 = fit(p11.hx - 6.2 * p11.r, p11.hx + 2.0 * p11.r, p11.hy - 1.6 * p11.r, gY + 1.5 * p11.r), z11 = K11[2], cx11 = K11[0], cy11 = K11[1], tT = w(9, 'coach') - 0.1;
+  const tub = (g, a, b, t) => { const k = ss((t - tT) / 0.25); if (k <= 0) return; g.save(); g.globalAlpha = k; B.iceTub(g, p11.hx - 2.8 * p11.r, gY + 0.1 * p11.r, 4.2 * p11.r / 600, 'JAKE', t); g.restore(); };
+  X.shot(FD, c9, END, { label: '9 PUNCHLINE: the coach has an ice tub with his name on it (field, the other side: he stands big and deadpan with a water jug beside the tub)', cam: X.KC(c9, [[c9, cx11, cy11, z11], [END, cx11, cy11, z11 * 1.0]]),
     people: [X.who('me', p11, [[c9 - 1, 'sw283', o11]])], fore: [tub] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['heat', 'died', 'tryouts', 'water', 'heats', 'confused', 'backyard', 'ice', 'ER', 'cooling', 'tub'], yAt: (t) => (t >= c9 ? 1250 : 1480) });
+  X.caps({ em: ['heat', 'died', 'tryouts', 'water', 'heats', 'confused', 'backyard', 'ice', 'ER', 'cooling', 'tub'], yAt: (t) => (t >= c9 ? 1230 : 1480) });
   X.sf(w(3, 'without') - 0.02, 'thump', -12); X.sf(w(6, 'give') + 0.05, 'thump', -9); X.sf(tD + 0.1, 'pop', -10); X.sf(w(8, 'saved'), 'ding', -12); X.sf(tT, 'boing', -12);
   return X.done({ music: { t0: 0, t1: c9 }, beds: [[c8, c9, 'room']] });
 }
