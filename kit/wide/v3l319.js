@@ -95,7 +95,7 @@ export default function spec() {
   X.shot(SC, c8, c8b, { label: 'it stops after a few months (street: he walks along the sidewalk, easy)', cam: push(c8, c8b, 810, p14.hy + 1.5 * p14.r, z15 * 0.97, 1.04), people: [X.who('me', p14, [[T8, 'sw319', R8]])] });
   // ---------- 8b "and the hair grows back." (yard_b): standing easy in the yard, a small smile ----------
   const YB = 'yard_b', o15 = PS('stand', { ex: 'happy', sw: 0.4 }), p15 = standOn(X, YB, 'cook', 'hero', 'sw319', o15, 1), z16 = X.headZ(p15, 330);
-  X.shot(YB, c8b, c9, { label: 'and the hair grows back (yard: standing easy, a small smile, a full head of hair)', cam: push(c8b, c9, p15.hx + 0.2 * p15.r, p15.hy + 0.9 * p15.r, z16 * 0.97, 1.05),
+  X.shot(YB, c8b, c9, { label: 'and the hair grows back (yard: standing easy, a small smile, a full head of hair)', cam: push(c8b, c9, p15.hx + 0.2 * p15.r, min(p15.hy + 0.9 * p15.r, 2560 - 960 / z16), z16 * 0.97, 1.05),
     people: [X.who('me', p15, [[c8b - 0.3, 'sw319', o15]])] });
   // ---------- 9a "Then the doctor says, 'Try not to stress.'" (clinic_d): the doctor alone, talking, calm ----------
   const o16 = PS('talk', { beats: [0.4, 1.2, 1.9], at: 0.1, ex: 'focus', sw: 0.2 }), p16 = X.place(CD, [1180, pt(CD, 'docHead')[1], ppm(CD, 'docHead')], 'doc', 'sw319', o16, 0.25, -1), z17 = X.headZ(p16, 400);
