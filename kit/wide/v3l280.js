@@ -18,6 +18,7 @@ export default function spec() {
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
   // fr: frame the BENT body: the box of head, wrists and ankles at pose time tl (act-local s), with the feet at fy; kz = zoom factor
   const fr = (p, o, tl, fy, kz = 1) => { const pts = ['Hd', 'WF', 'WB', 'AF', 'AB', 'KF'].map((n) => X.jointAt(p, 'pose', tl, o, n)); let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; pts.forEach(([x, y]) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); });
+    console.log('P280 fr', JSON.stringify({ px: p.x | 0, hx: p.hx | 0, py: p.y | 0, hy: p.hy | 0, r: p.r | 0, f: p.f, sc: p.sc, fy: fy | 0, pts: pts.map((q) => q.map((v) => v | 0)) }));
     x0 = Math.min(x0, p.x) - 1.5 * p.r; x1 = Math.max(x1, p.x) + 1.5 * p.r; y0 -= 1.3 * p.r; y1 = Math.max(y1, fy) + 0.2 * p.r; return { x: (x0 + x1) / 2, y: (y0 + y1) / 2, z: Math.min(1.6, 1500 / (y1 - y0), 980 / (x1 - x0)) * kz }; };
   const still = (t0, t1, c, k0 = 0.97, k1 = 1.04) => X.KC(t0, [[t0, c.x, c.y, c.z * k0], [t1, c.x, c.y, c.z * k1]]);
   // follow a walker: the camera x moves with him (a slow tracking move, not a pan between places)
