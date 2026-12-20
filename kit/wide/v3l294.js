@@ -61,8 +61,8 @@ export default function spec() {
   // ---------- V10 [board] "slams onto his chest." ----------
   X.board(B.tipBoard, c9, c10, { label: '10 board: the unanchored frame tips forward, the bar lands on his chest', bg: '#3A1E5E', diagram: false, o: { skin: SK }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.05]], false) });
   // ---------- V11 "His teammates lift it off him," (street_a): he clutches his chest, a teammate shocked behind ----------
-  const SA = 'street_a', o11 = PS('clutchChest', { ex: 'pain', at: 0.1 }), o11b = PS('shocked', { ex: 'shocked', at: 0.1 }), p11 = standOn(X, SA, 'side', 'hero', 'sw294', o11, 1), p11b = slide(standOn(X, SA, 'side2', 't1', 'sw294', o11b, 1), -150), z11 = X.headZ(p11, 300);
-  X.shot(SA, c10, c11, { label: '11 teammates lift it off (street: he clutches his chest, a teammate shocked behind)', cam: push(c10, c11, (p11.hx + p11b.hx) / 2, p11.hy + 1.4 * p11.r, min(z11 * 0.97, 1080 / (abs(p11.hx - p11b.hx) + 5 * p11.r)), 1.05),
+  const SA = 'street_a', o11 = PS('clutchChest', { ex: 'pain', at: 0.1 }), o11b = PS('shocked', { ex: 'shocked', at: 0.1 }), p11 = standOn(X, SA, 'side', 'hero', 'sw294', o11, 1), p11b = slide(standOn(X, SA, 'side2', 't1', 'sw294', o11b, 1), 190), z11 = X.headZ(p11, 300);
+  X.shot(SA, c10, c11, { label: '11 teammates lift it off (street: he clutches his chest, a teammate shocked behind)', cam: push(c10, c11, (p11.hx + p11b.hx) / 2, p11.hy + 1.4 * p11.r, min(z11 * 0.97, 1080 / (abs(p11.hx - p11b.hx) + 6.5 * p11.r)), 1.05),
     people: [X.who('t1', p11b, [[c10 - 1, 'sw294', o11b]]), X.who('me', p11, [[c10 - 1, 'sw294', o11]])] });
   // ---------- V12 "At the ER, doctors find" (er_adult_b): he lies in bed, the doctor beside him ----------
   const EB = 'er_adult_b', o12 = PS('lieBed', { ex: 'worried' }), oDt = PS('talk', { beats: [0.2, 0.9], ex: 'focus' }), pp = X.place(EB, 'head', 'hero', 'sw294', o12, 0.25, 1), pd = X.place(EB, 'doc', 'doc', 'sw294', oDt, 0.25, 1);
