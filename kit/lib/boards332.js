@@ -40,9 +40,9 @@ export function castFx332(g, E, W, r, col = '#FF5CA8') {
   g.restore();
 }
 // juice flying out of a glass: orange drops fanned up and out from (x, y), k 0..1 grows
-export function splashFx332(g, x, y, r, k, fade = 1) {
+export function splashFx332(g, x, y, r, k, fade = 1, side = -1) {
   if (k <= 0) return; g.save(); g.globalAlpha = fade; g.fillStyle = '#F7931E'; g.strokeStyle = INK; g.lineWidth = 2;
-  for (let i = 0; i < 9; i++) { const a = -PI * (0.1 + 0.8 * i / 8), d = (0.8 + 0.35 * (i % 3)) * r * 1.8 * k, px = x + cos(a) * d, py = y + sin(a) * d + 0.7 * r * k * k * (0.6 + 0.3 * (i % 2)), s = (0.16 + 0.05 * (i % 3)) * r;
+  for (let i = 0; i < 9; i++) { const a0 = -PI * (0.08 + 0.4 * i / 8), a = side < 0 ? -PI - a0 : a0, d = (0.8 + 0.35 * (i % 3)) * r * 1.8 * k, px = x + cos(a) * d, py = y + sin(a) * d + 0.7 * r * k * k * (0.6 + 0.3 * (i % 2)), s = (0.16 + 0.05 * (i % 3)) * r;
     g.beginPath(); g.ellipse(px, py, s, s * 1.3, a + PI / 2, 0, 7); g.fill(); g.stroke(); }
   g.restore();
 }

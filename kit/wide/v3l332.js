@@ -46,7 +46,7 @@ export default function spec() {
   // ---------- 4b "she jumps, trips on the kitchen rug," (kitchen_g): she jumps back, the juice flies ----------
   const KG = 'kitchen_g', o6 = PS('shocked', { at: 0.1, ex: 'shocked', mouth: 0.7, sw: 0.1 }), p6 = slide(standOn(X, KG, 'counter', 'sis', 'sw332', o6, -1), 860 - pt('kitchen_g', 'counterHead')[0]), z6 = X.headZ(p6, 330), kT = c4b - 0.2;
   X.shot(KG, c4b, c4c, { label: '4b she jumps back and trips (kitchen: arms flung out, juice flying)', cam: push(c4b, c4c, p6.hx, p6.hy + 1.4 * p6.r, z6 * 0.97, 1.05),
-    people: [X.who('sis', p6, [[kT, 'sw332', o6]])], fore: [(g, a, b, t) => { const H = X.jointAt(p6, 'sw332', t - kT, o6, 'CF'); B.splashFx332(g, H[0], H[1], p6.r, ss((t - c4b - 0.1) / 0.5), 1 - ss((t - c4c + 0.4) / 0.4)); }] });
+    people: [X.who('sis', p6, [[kT, 'sw332', o6]])], fore: [(g, a, b, t) => { const H = X.jointAt(p6, 'sw332', t - kT, o6, 'CF'); B.splashFx332(g, H[0] - 1.2 * p6.r, H[1] + 0.9 * p6.r, p6.r, ss((t - c4b - 0.1) / 0.5), 1 - ss((t - c4c + 0.4) / 0.4), -1); }] });
   // ---------- 4c "and lands on her arm." (kitchen_w, wide, <= 1.5 s): she stands, then drops to the floor ----------
   const KW = 'kitchen2_w', o7 = PS('stand', { ex: 'shocked', sw: 1.2 }), o7f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p7 = standOn(X, KW, 'counter', 'sis', 'sw332', o7, -1), fy7 = pt(KW, 'counterFeet')[1],
     z7 = min(1920 / (fy7 - p7.hy + 2.2 * p7.r), 1080 / (8.2 * p7.r)), cy7 = (p7.hy - 1.4 * p7.r + fy7 + 0.8 * p7.r) / 2;
