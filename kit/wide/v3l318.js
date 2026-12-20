@@ -44,7 +44,7 @@ export default function spec() {
   X.shot(BD, c2, c2b, { label: "2a he's late (bedroom: he checks the phone, shocked)", cam: push(c2, c2b, p3.hx + 0.2 * p3.r, p3.hy + 1.5 * p3.r, z3, 1.04),
     people: [X.who('me', p3, [[c2 - 1, 'sw318', o3]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot')] });
   // ---------- 2b "so he sprints for the stairs in his socks." (living_a): he runs across the living room, the camera follows ----------
-  const LC = 'living_a', R4 = PS('run', { rate: 0.2, ex: 'determined' }), T4 = c2b - 0.3, p4 = standR(LA, 'floor', 'hero', 'sw318', R4, 1), z4 = X.headZ(p4, 330) * 0.88, f4 = follow(p4, R4, T4, c2b, c3, 760), half4 = 540 / z4;
+  const LA = 'living_a', R4 = PS('run', { rate: 0.2, ex: 'determined' }), T4 = c2b - 0.3, p4 = standR(LA, 'floor', 'hero', 'sw318', R4, 1), z4 = X.headZ(p4, 330) * 0.88, f4 = follow(p4, R4, T4, c2b, c3, 760), half4 = 540 / z4;
   const kf4 = []; for (let t = c2b; t < c3; t += 0.2) kf4.push([t, ...cc(f4.hx(t) + 0.2 * p4.r, p4.hy + 2.4 * p4.r, z4 * (0.98 + 0.02 * (t - c2b)))]); kf4.push([c3, ...cc(f4.hx(c3) + 0.2 * p4.r, p4.hy + 2.4 * p4.r, z4 * 1.03)]);
   X.shot(LA, c2b, c3, { label: '2b he sprints for the stairs in his socks (living room, the camera follows him across)', cam: X.KC(c2b, kf4), people: [X.who('me', p4, [[T4, 'sw318', R4]])] });
   // ---------- 3 "His foot slides on the wood, and both feet fly out." (kitchen_c): he stands, then his feet fly out and he drops (wide, head to floor in frame) ----------
