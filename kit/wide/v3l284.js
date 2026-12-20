@@ -33,13 +33,13 @@ export default function spec() {
   // ---- cut times (word-timed) ----
   const c1 = 1.65, c2 = 3.525, c3 = 6.0, c4 = 8.0, c6 = 10.7, c7 = 13.0, c8 = 14.45, c9 = 16.2, c10 = 17.9, c11 = 19.925, c12 = 21.6, c13 = 22.45, c14 = 24.5, c15 = 26.35, c16 = 27.725;
   // ---------- V1 FRAME 0 "This guy texted in the bath" (bath_t): in the tub, texting, an orange cord over the rim ----------
-  const BT = 'bath_t', o1 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q1 = seated(BT, 'tubHip', 'hero', 'rock284', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 350);
+  const BT = 'bath_t', o1 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q1 = seated(BT, 'tubHip', 'hero', 'rock284', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 410);
   const hand1 = JX(p1, 'sw284', q1.o, 0);
   const cordOn = (hf, tEnd, mode = 'hold') => (g, tl, v, t) => { const H = hf(t), R = [1730, 1706], E = mode === 'hold' ? [1040, 1700] : [1010, 1690];
     if (mode === 'hold') { cordLine(g, [...bez(R, [1500, 1730], [1250, 1690], E), ...bez(E, [1010, 1560], [H[0] + 60, H[1] + 130], [H[0] + 8, H[1] + 18])]); }
     else if (mode === 'rim') { cordLine(g, bez(R, [1500, 1730], [1250, 1690], E)); plugEnd(g, E[0], E[1] - 8, -0.12); }
     else { cordLine(g, [...bez(R, [1500, 1730], [1250, 1690], [1060, 1688]), ...bez([1060, 1688], [1040, 1650], [1020, 1620], [1000, 1640])]); } };
-  X.shot(BT, 0, c1, { label: '1 texting in the bath (cord over the rim, frame 0)', cam: push(0, c1, p1.hx + 1.3 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-0.3, 'rock284', q1.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c1, 'rim')] });
+  X.shot(BT, 0, c1, { label: '1 texting in the bath (cord over the rim, frame 0)', cam: push(0, c1, p1.hx - 0.8 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-0.3, 'rock284', q1.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c1, 'rim')] });
   // ---------- V2 "almost died." (er_adult_a flash-forward): in the ER bed, in pain ----------
   const EA = 'er_adult_a', o2 = PS('lieBed', { ex: 'pain' }), p2 = X.place(EA, 'head', 'hero', 'pose', o2, 0.25, 1), z2 = X.headZ(p2, 385);
   X.shot(EA, c1, c2, { label: '2 almost died (flash-forward, in the ER bed)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.5 * p2.r, z2 * 0.98, 1.05),
