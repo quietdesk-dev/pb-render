@@ -30,6 +30,11 @@ addProp('iceCup288', 5.2, 'h', { rot: -PI / 2, use: [-4.6, -6.5], band: 7, draw(
   for (const [x, y, r] of [[-2.4, -1.6, 2.1], [1.9, -2.6, 2.2], [-0.4, 1.8, 2.1], [2.6, 2.2, 1.7], [-2.7, 3.4, 1.6]]) { g.save(); g.translate(x, y); g.rotate(x * 0.4); g.fillStyle = '#F4FCFF'; g.fillRect(-r, -r, 2 * r, 2 * r); g.lineWidth = 0.35; g.strokeStyle = '#2A4A62'; g.strokeRect(-r, -r, 2 * r, 2 * r); g.restore(); }
   g.fillStyle = '#E8473B'; g.fillRect(2.3, -9.8, 0.9, 5.4); g.fillRect(2.3, -9.8, 3.6, 0.9);   // a straw
   g.beginPath(); g.moveTo(-5, -6.5); g.lineTo(5, -6.5); g.strokeStyle = '#120E18'; g.lineWidth = 0.7; g.stroke(); } });
+// an orange pill bottle (white cap, white label with a red cross band), held in a fist
+addProp('pills288', 4.2, 'h', { rot: -PI / 2, use: [0, 0], band: 3, draw(g) {
+  g.lineJoin = 'round'; g.beginPath(); g.roundRect(-3.2, -3.6, 6.4, 8.6, 1.1); g.fillStyle = '#F29A22'; g.fill(); g.lineWidth = 0.45; g.strokeStyle = '#120E18'; g.stroke();
+  g.beginPath(); g.roundRect(-3.5, -6.0, 7.0, 2.8, 0.9); g.fillStyle = '#FFFFFF'; g.fill(); g.stroke();
+  g.fillStyle = '#FFFFFF'; g.fillRect(-3.2, -1.7, 6.4, 4.4); g.strokeRect(-3.2, -1.7, 6.4, 4.4); g.fillStyle = '#E8283A'; g.fillRect(-0.55, -0.9, 1.1, 2.8); g.fillRect(-1.6, 0.0, 3.2, 1.0); } });
 // a soda can (warm): the kit's can, plus steam is drawn by the spec
 // ---------- the molar ----------
 const MOLAR = [[-150, 0], [-190, -90, -170, -190, -90, -190], [-50, -190, -20, -150, 0, -150], [20, -150, 50, -190, 90, -190], [170, -190, 190, -90, 150, 0], [140, 90, 120, 230, 70, 330], [55, 355, 30, 340, 28, 300], [22, 220, 18, 120, 0, 70], [-18, 120, -22, 230, -28, 300], [-30, 340, -55, 355, -70, 330], [-120, 230, -140, 90, -150, 0]];

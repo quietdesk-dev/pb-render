@@ -1,0 +1,642 @@
+{
+ "s288_001": {
+  "start": 0.0,
+  "end": 3.425,
+  "onsets": [],
+  "text": "This guy chewed ice so much, his tooth cracked. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "chewed",
+    0.526,
+    0.776
+   ],
+   [
+    "ice",
+    0.826,
+    1.026
+   ],
+   [
+    "so",
+    1.101,
+    1.251
+   ],
+   [
+    "much,",
+    1.301,
+    1.526
+   ],
+   [
+    "his",
+    1.576,
+    1.7
+   ],
+   [
+    "tooth",
+    1.776,
+    2.001
+   ],
+   [
+    "cracked.",
+    2.051,
+    2.43
+   ],
+   [
+    "Here's",
+    2.726,
+    2.976
+   ],
+   [
+    "why.",
+    3.051,
+    3.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s288_002": {
+  "start": 3.425,
+  "end": 7.005,
+  "onsets": [],
+  "text": "He crunches ice all day, in class, in the car, even at night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.726,
+    3.801
+   ],
+   [
+    "crunches",
+    3.851,
+    4.226
+   ],
+   [
+    "ice",
+    4.301,
+    4.551
+   ],
+   [
+    "all",
+    4.626,
+    4.826
+   ],
+   [
+    "day,",
+    4.876,
+    5.076
+   ],
+   [
+    "in",
+    5.126,
+    5.201
+   ],
+   [
+    "class,",
+    5.251,
+    5.601
+   ],
+   [
+    "in",
+    5.651,
+    5.751
+   ],
+   [
+    "the",
+    5.751,
+    5.826
+   ],
+   [
+    "car,",
+    5.901,
+    6.251
+   ],
+   [
+    "even",
+    6.326,
+    6.551
+   ],
+   [
+    "at",
+    6.601,
+    6.676
+   ],
+   [
+    "night.",
+    6.726,
+    6.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s288_003": {
+  "start": 7.005,
+  "end": 10.135,
+  "onsets": [],
+  "text": "He's always tired too, but he thinks that's just school.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    7.376,
+    7.501
+   ],
+   [
+    "always",
+    7.551,
+    7.87
+   ],
+   [
+    "tired",
+    7.926,
+    8.27
+   ],
+   [
+    "too,",
+    8.351,
+    8.576
+   ],
+   [
+    "but",
+    8.626,
+    8.726
+   ],
+   [
+    "he",
+    8.751,
+    8.826
+   ],
+   [
+    "thinks",
+    8.876,
+    9.076
+   ],
+   [
+    "that's",
+    9.126,
+    9.326
+   ],
+   [
+    "just",
+    9.351,
+    9.501
+   ],
+   [
+    "school.",
+    9.551,
+    9.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s288_004": {
+  "start": 10.135,
+  "end": 12.965,
+  "onsets": [],
+  "text": "Then at dinner, he bites down, and a back tooth splits.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    10.226,
+    10.351
+   ],
+   [
+    "at",
+    10.401,
+    10.501
+   ],
+   [
+    "dinner,",
+    10.551,
+    10.826
+   ],
+   [
+    "he",
+    10.901,
+    10.976
+   ],
+   [
+    "bites",
+    11.026,
+    11.29
+   ],
+   [
+    "down,",
+    11.351,
+    11.651
+   ],
+   [
+    "and",
+    11.701,
+    11.776
+   ],
+   [
+    "a",
+    11.801,
+    11.826
+   ],
+   [
+    "back",
+    11.876,
+    12.04
+   ],
+   [
+    "tooth",
+    12.151,
+    12.376
+   ],
+   [
+    "splits.",
+    12.426,
+    12.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s288_005": {
+  "start": 12.965,
+  "end": 15.965,
+  "onsets": [],
+  "text": "The crack goes deep, and pain shoots up his jaw.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.301,
+    13.351
+   ],
+   [
+    "crack",
+    13.401,
+    13.6
+   ],
+   [
+    "goes",
+    13.701,
+    13.926
+   ],
+   [
+    "deep,",
+    14.001,
+    14.201
+   ],
+   [
+    "and",
+    14.251,
+    14.326
+   ],
+   [
+    "pain",
+    14.401,
+    14.726
+   ],
+   [
+    "shoots",
+    14.801,
+    15.026
+   ],
+   [
+    "up",
+    15.051,
+    15.151
+   ],
+   [
+    "his",
+    15.176,
+    15.301
+   ],
+   [
+    "jaw.",
+    15.351,
+    15.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s288_006": {
+  "start": 15.965,
+  "end": 19.995,
+  "onsets": [],
+  "text": "The dentist says chewing ice makes tiny cracks that grow over time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.229,
+    16.304
+   ],
+   [
+    "dentist",
+    16.379,
+    16.779
+   ],
+   [
+    "says",
+    16.829,
+    17.004
+   ],
+   [
+    "chewing",
+    17.079,
+    17.404
+   ],
+   [
+    "ice",
+    17.479,
+    17.754
+   ],
+   [
+    "makes",
+    17.804,
+    18.02
+   ],
+   [
+    "tiny",
+    18.104,
+    18.429
+   ],
+   [
+    "cracks",
+    18.504,
+    18.879
+   ],
+   [
+    "that",
+    18.929,
+    19.029
+   ],
+   [
+    "grow",
+    19.079,
+    19.304
+   ],
+   [
+    "over",
+    19.329,
+    19.52
+   ],
+   [
+    "time.",
+    19.579,
+    19.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s288_007": {
+  "start": 19.995,
+  "end": 23.855,
+  "onsets": [],
+  "text": "Then a blood test shows why he craves it: he's low on iron.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    20.379,
+    20.504
+   ],
+   [
+    "a",
+    20.529,
+    20.554
+   ],
+   [
+    "blood",
+    20.629,
+    20.854
+   ],
+   [
+    "test",
+    20.929,
+    21.204
+   ],
+   [
+    "shows",
+    21.254,
+    21.479
+   ],
+   [
+    "why",
+    21.529,
+    21.704
+   ],
+   [
+    "he",
+    21.729,
+    21.804
+   ],
+   [
+    "craves",
+    21.854,
+    22.204
+   ],
+   [
+    "it:",
+    22.254,
+    22.32
+   ],
+   [
+    "he's",
+    22.579,
+    22.754
+   ],
+   [
+    "low",
+    22.829,
+    23.104
+   ],
+   [
+    "on",
+    23.154,
+    23.279
+   ],
+   [
+    "iron.",
+    23.354,
+    23.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s288_008": {
+  "start": 23.855,
+  "end": 27.065,
+  "onsets": [],
+  "text": "A few weeks of iron pills later, the craving is gone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    24.179,
+    24.229
+   ],
+   [
+    "few",
+    24.279,
+    24.429
+   ],
+   [
+    "weeks",
+    24.479,
+    24.679
+   ],
+   [
+    "of",
+    24.704,
+    24.779
+   ],
+   [
+    "iron",
+    24.854,
+    25.154
+   ],
+   [
+    "pills",
+    25.204,
+    25.504
+   ],
+   [
+    "later,",
+    25.554,
+    25.804
+   ],
+   [
+    "the",
+    25.854,
+    25.904
+   ],
+   [
+    "craving",
+    25.979,
+    26.329
+   ],
+   [
+    "is",
+    26.379,
+    26.479
+   ],
+   [
+    "gone.",
+    26.529,
+    26.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s288_009": {
+  "start": 27.065,
+  "end": 30.16,
+  "onsets": [],
+  "text": "Now he can't stand ice. He drinks his soda warm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    27.204,
+    27.429
+   ],
+   [
+    "he",
+    27.454,
+    27.529
+   ],
+   [
+    "can't",
+    27.579,
+    27.804
+   ],
+   [
+    "stand",
+    27.854,
+    28.129
+   ],
+   [
+    "ice.",
+    28.179,
+    28.52
+   ],
+   [
+    "He",
+    28.804,
+    28.879
+   ],
+   [
+    "drinks",
+    28.929,
+    29.179
+   ],
+   [
+    "his",
+    29.204,
+    29.304
+   ],
+   [
+    "soda",
+    29.379,
+    29.679
+   ],
+   [
+    "warm.",
+    29.729,
+    30.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
