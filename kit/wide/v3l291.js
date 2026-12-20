@@ -56,8 +56,8 @@ export default function spec() {
   // ---------- V7 [board] "Tiny cuts open up, and germs slip into the hair roots." ----------
   X.board(B.nickBoard, c6, c7, { label: '7 board: tiny nicks open in the skin, germs drop in and dive down the hair roots', bg: '#4A2A5E', diagram: false, o: { skin: SK }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 975, 1.05]], false) });
   // ---------- V8 "the hair roots." (bath_w WIDE, <= 1.5 s): he stands on the bath mat, a hand at his chin ----------
-  const BW = 'bath_w', o8 = PS('thinking', { ex: 'worried', at: 0.2 }), p8 = standOn(X, BW, 'mid', 'hero', 'sw291', o8, 1), z8 = X.headZ(p8, 230);
-  X.shot(BW, c7, c8, { label: '8 hair roots (bathroom WIDE: he stands, a hand at his chin)', cam: push(c7, c8, p8.hx, p8.hy + 1.9 * p8.r, z8 * 0.98, 1.03), people: [X.who('me', p8, [[c7 - 1, 'sw291', o8]])] });
+  const BW = 'bath_w', o8 = PS('shrug', { ex: 'worried', at: 0.2, hold: 1.2 }), p8 = standOn(X, BW, 'mid', 'hero', 'sw291', o8, 1), z8 = X.headZ(p8, 230);
+  X.shot(BW, c7, c8, { label: '8 hair roots (bathroom WIDE: he stands and shrugs)', cam: push(c7, c8, p8.hx, p8.hy + 1.9 * p8.r, z8 * 0.98, 1.03), people: [X.who('me', p8, [[c7 - 1, 'sw291', o8]])] });
   // ---------- V9 "Two days later, a bump on his chin swells up and throbs." (class_a): at his desk, hands on his cheeks, a small bump swelling ----------
   const CL = 'class_a', o9 = PS('handsFace', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q9 = seated(CL, 'hip', 'hero', 'sw291', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 400), tSw = w(5, 'swells');
   X.shot(CL, c8, c9, { label: '9 two days later a bump on his chin swells up (class: hands on his cheeks, a small bump)', cam: push(c8, c9, p9.hx + 0.3 * p9.r, p9.hy + 1.5 * p9.r, z9 * 0.97, 1.05),
@@ -72,17 +72,17 @@ export default function spec() {
   X.board(B.grapeBoard, c11, c12, { label: '12 board: the bump next to a real grape (same size)', bg: '#3A2478', diagram: false, o: { skin: SK }, cam: X.KC(c11, [[c11, 540, 960, 1.0], [c12, 540, 975, 1.05]], false) });
   // ---------- V13 "At the ER, a doctor opens it up and drains it." (er2_b): he lies in bed, the doctor at the head with a scalpel at his chin ----------
   const EB = 'er2_b', o13 = PS('lieBed', { ex: 'worried' }), oD = PS('docTool', { prop: 'scalpel291', ex: 'focus', at: 0.05, furn: false });
-  const p13 = X.place(EB, 'head', 'hero', 'sw291', o13, 0.25, 1), pD0 = X.place(EB, 'nurse', 'doc', 'sw291', oD, 0.25, -1);
-  const HA = X.jointAt(p13, 'sw291', 1.0, o13, 'Hd'), DH = X.jointAt(pD0, 'sw291', 1.0, oD, 'CF'), nk = pt(EB, 'nurse');
-  const pD = X.place(EB, [nk[0] + (HA[0] + 0.1 * p13.r - DH[0]), nk[1], ppm(EB, 'nurse')], 'doc', 'sw291', oD, 0.25, -1);
-  const z13 = min(X.headZ(p13, 380), 1080 / (abs(pD.hx - p13.hx) + 3.4 * p13.r)), cx13 = (p13.hx + pD.hx) / 2, cy13 = p13.hy + 1.0 * p13.r;
-  X.shot(EB, c12, c13, { label: '13 at the ER a doctor opens it up and drains it (he lies in bed, the doctor holds a scalpel at the bump)', cam: push(c12, c13, cx13, cy13, z13 * 0.98, 1.06),
+  const p13 = X.place(EB, 'head', 'hero', 'sw291', o13, 0.25, 1), pD0 = X.place(EB, 'doc', 'doc', 'sw291', oD, 0.25, 1);
+  const HA = X.jointAt(p13, 'sw291', 1.0, o13, 'Hd'), DH = X.jointAt(pD0, 'sw291', 1.0, oD, 'CF'), dk = pt(EB, 'doc');
+  const pD = X.place(EB, [dk[0] + (HA[0] - 0.55 * p13.r - DH[0]), dk[1], ppm(EB, 'doc')], 'doc', 'sw291', oD, 0.25, 1);
+  const spanX = abs(pD.hx - p13.hx) + 4.2 * p13.r, spanY = abs(p13.hy - pD.hy) + 6.0 * p13.r, z13 = min(1080 / spanX, 1920 / spanY), cx13 = (p13.hx + pD.hx) / 2, cy13 = (pD.hy - 1.5 * pD.r + p13.hy + 3.5 * p13.r) / 2;
+  X.shot(EB, c12, c13, { label: '13 at the ER a doctor opens it up and drains it (he lies in bed, the doctor holds a scalpel at the bump)', cam: push(c12, c13, cx13, cy13, z13, 1.03),
     people: [X.who('doc', pD, [[c12 - 1, 'sw291', oD]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', p13, [[c12 - 1, 'sw291', o13]], { clipBelow: p13.hy + 1.15 * p13.r }), front: true }], fore: [layer(EB, 'mid'), bumpOn(p13, 'sw291', o13, c12 - 1, 1.0)] });
   // ---------- V14 [board] drain ----------
   X.board(B.drainBoard, c13, c14, { label: '14 board: the bump shrinks, a clean gauze pad covers it, a green check', bg: '#1E6E86', diagram: false, o: { skin: SK }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 975, 1.05]], false) });
   // ---------- V15 "He leaves with a big bandage" (street_c): he walks, a big white bandage on his chin ----------
-  const SC = 'street_c', o15 = PS('walk', { rate: 0.45, ex: 'neutral' }), p15 = standOn(X, SC, 'walk', 'hero', 'sw291', o15, 1), z15 = X.headZ(p15, 400);
-  X.shot(SC, c14, c15, { label: '15 he leaves with a big bandage (street: waist-up, walking, the bandage on his chin)', cam: push(c14, c15, p15.hx + 0.2 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.98, 1.05),
+  const SC = 'street_c', o15 = PS('wave', { ex: 'neutral', at: 0.2 }), p15 = standOn(X, SC, 'walk', 'hero', 'sw291', o15, 1), z15 = X.headZ(p15, 400);
+  X.shot(SC, c14, c15, { label: '15 he leaves with a big bandage (street: waist-up, he waves goodbye, the bandage on his chin)', cam: push(c14, c15, p15.hx + 0.2 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.98, 1.05),
     people: [X.who('me', p15, [[c14 - 1, 'sw291', o15]])], fore: [bandOn(p15, 'sw291', o15, c14 - 1)] });
   // ---------- V16 "right on his chin." (car_ps): in the car he points ahead, the bandage on his chin (profile) ----------
   const CS = 'car_ps', o16 = PS('point', { ex: 'neutral', at: 0.2 }), q16 = sit(CS, carRider(X, CS, 'hero', -1, 'sw291', o16)), p16 = q16.p, z16 = X.headZ(p16, 420);
@@ -90,8 +90,8 @@ export default function spec() {
     fore: [layer(CS, 'console'), bandOn(p16, 'sw291', q16.o, c15 - 1, { dx: 0.45, dy: 0.8, w: 0.7, h: 0.58 })] });
   // ---------- V17 THE PUNCHLINE "All that, to shave off six little chin hairs." (living_a): on the couch, BIG, the bandage, shrug, a ring with SIX hairs ----------
   const LA = 'living_a', o17 = PS('shrug', { at: 0.3, hold: 1.8, ex: 'happy', furn: false }), q17 = seated(LA, 'couchHip', 'hero', 'sw291', o17, 1), p17 = q17.p, z17 = X.headZ(p17, 400), r17 = p17.r, tR = L0(9) + 0.7;
-  const ring = (g, a, b, t) => { const h = HD(p17, 'sw291', q17.o, c16 - 1)(t); B.hairsRing(g, h[0] - 2.75 * r17, h[1] - 0.15 * r17, 0.9 * r17, ss((t - tR) / 0.25), SK, t); };
-  X.shot(LA, c16, END, { label: '17 PUNCHLINE: on the couch he shrugs, big, the bandage on his chin, a ring: SIX HAIRS', cam: stepN(c16, END, p17.hx - 1.2 * r17, p17.hy + 1.5 * r17, z17 * 0.95, 1.0, [[tR + 0.35, 1.13]]),
+  const ring = (g, a, b, t) => { const h = HD(p17, 'sw291', q17.o, c16 - 1)(t); B.hairsRing(g, h[0] - 2.3 * r17, h[1] - 0.2 * r17, 0.8 * r17, ss((t - tR) / 0.25), SK, t); };
+  X.shot(LA, c16, END, { label: '17 PUNCHLINE: on the couch he shrugs, big, the bandage on his chin, a ring: SIX HAIRS', cam: X.KC(c16, [[c16, p17.hx - 1.0 * r17, p17.hy + 1.5 * r17, z17 * 0.88], [tR + 0.3, p17.hx - 1.0 * r17, p17.hy + 1.5 * r17, z17 * 0.9], [tR + 0.55, p17.hx - 0.7 * r17, p17.hy + 1.5 * r17, z17 * 1.0], [END, p17.hx - 0.7 * r17, p17.hy + 1.5 * r17, z17 * 1.02]]),
     people: [X.who('me', p17, [[c16 - 1, 'sw291', q17.o]])], fore: [layer(LA, 'table'), bandOn(p17, 'sw291', q17.o, c16 - 1), ring] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['shaved', 'close', 'ER', 'first', 'razor', 'again', 'grain', 'cuts', 'germs', 'bump', 'swells', 'throbs', 'hot', 'hard', 'grape', 'drains', 'bandage', 'chin', 'six', 'hairs'], yAt: () => 1480 });
