@@ -51,15 +51,15 @@ export default function spec() {
   // ---------- V4 [board] "He rests the cord on the tub's edge" ----------
   X.board(B.cordBoard, c3, c4, { label: "4 board: the cord rests on the tub's edge", bg: '#3C8FC0', diagram: false, o: { lay: w(3, 'rests') - c3 + 0.1, skin: SK, top: CAST.hero.top }, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- V5 "and keeps texting." (bath_t): texting, the cord and its plug on the rim ----------
-  const o6 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q6 = seated(BT, 'tubHip', 'hero', 'sw284', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 600), hp6 = X.jointAt(p6, 'sw284', c4 + 1.0 - (c4 - 1), q6.o, 'CF');   // CLOSE on the hands + phone (new view)
-  const cx6 = hp6[0] + 0.5 * p6.r, cy6 = hp6[1] + 0.3 * p6.r;
+  const o6 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q6 = seated(BT, 'tubHip', 'hero', 'sw284', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 480), hp6 = X.jointAt(p6, 'sw284', c4 + 1.0 - (c4 - 1), q6.o, 'CF');   // CLOSE on the hands + phone (new view)
+  const cx6 = hp6[0] - 0.25 * p6.r, cy6 = hp6[1] + 0.2 * p6.r;
   X.shot(BT, c4, c6, { label: '5 and keeps texting (bath, CLOSE on the hand and the phone, the cord on the rim)', cam: X.KC(c4, [[c4, cx6, cy6, z6 * 0.86], [c4 + 1.2, cx6, cy6, z6 * 0.9], [c4 + 1.8, cx6, cy6, z6 * 1.02], [c6, cx6, cy6, z6 * 1.06]]), people: [X.who('me', p6, [[c4 - 1, 'sw284', q6.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c6, 'rim')] });
   // ---------- V7 "Downstairs, his mom yells that dinner's ready." (kitchen_e): mom at the fridge, calling ----------
   const KE = 'kitchen_e', o7 = PS('talk', { beats: [0.3, 0.9, 1.5, 2.1], ex: 'neutral' }), p7 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'sw284', o7, 0.3, 1), z7 = X.headZ(p7, 400);
   X.shot(KE, c6, c7, { label: "7 downstairs mom yells that dinner's ready (kitchen, calling)", cam: push(c6, c7, p7.hx, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05), people: [X.who('mom', p7, [[c6 - 0.3, 'sw284', o7]])], fore: [layer(KE, 'mid')] });
   // ---------- V8 "He jumps," (bath_t): the jolt, both hands to the chest ----------
-  const o8 = PS('shocked', { ex: 'shocked', at: w(5, 'jumps') - c7 - 0.1 }), q8 = seated(BT, 'tubHip', 'hero', 'sw284', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 700);
-  X.shot(BT, c7, c8, { label: '8 he jumps (bath, CLOSE on the face)', cam: push(c7, c8, p8.hx, p8.hy + 0.35 * p8.r, z8 * 0.97, 1.05), people: [X.who('me', p8, [[c7 - 1, 'sw284', q8.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c8, 'rim')] });
+  const o8 = PS('shocked', { ex: 'shocked', at: w(5, 'jumps') - c7 - 0.1 }), q8 = seated(BT, 'tubHip', 'hero', 'sw284', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 470);
+  X.shot(BT, c7, c8, { label: '8 he jumps (bath, CLOSE on the face)', cam: push(c7, c8, p8.hx, p8.hy + 0.3 * p8.r, z8 * 0.97, 1.03), people: [X.who('me', p8, [[c7 - 1, 'sw284', q8.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c8, 'rim')] });
   // ---------- V9 [board] "and his elbow knocks the cord into the water." ----------
   X.board(B.knockBoard, c8, c9, { label: '9 board: his elbow knocks the cord into the water', bg: '#3C8FC0', diagram: false, o: { hit: w(5, 'knocks') - c8 - 0.15, skin: SK, top: CAST.hero.top }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
   // ---------- V10 "Electricity from the wall" (bath_t): the cord in the water, he winces ----------
