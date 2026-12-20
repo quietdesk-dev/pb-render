@@ -23,7 +23,7 @@ export default function spec() {
   const push = (t0, t1, x, y, z, k = 1.05) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   const HD = (p, act, o, t0) => (t) => X.jointAt(p, act, t - t0, o, 'Hd');
   // the splint on his nose from t0 to t1 (tape + metal plate), following the head joint
-  const splintOn = (p, act, o, t0, t1) => X.tops(t0, t1, [(g, a, b, t) => { const h = HD(p, act, o, t0)(t); B.splint(g, h[0], h[1], p.r, p.f, ss((t - t0) / 0.1)); }]);
+  const splintOn = (p, act, o, t0, t1) => X.tops(t0 + 1, t1, [(g, a, b, t) => { const h = HD(p, act, o, t0)(t); B.splint(g, h[0], h[1], p.r, p.f, ss((t - t0 - 1) / 0.1)); }]);   // overlay starts exactly at the shot start (t0 = shot start - 1)
   // ---- word times ----
   const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'after') - 0.05, c4 = w(3, 'that') - 0.05, c5 = w(4, 'gets') - 0.05;
   const c9 = w(6, 'swells') - 0.05, c10 = w(7, 'at') - 0.05, c11 = w(7, 'and') - 0.05, c12 = w(8, 'for') - 0.05, c14 = w(8, 'at') - 0.05 + 0.0, c15 = w(9, 'and') - 0.05, c16 = w(9, 'people') - 0.05;
@@ -43,11 +43,11 @@ export default function spec() {
     people: [{ ...X.who('me', p3, [[c2 - 1, 'live277', o3]]), yaw: 0.3 }], fore: [layer(LA, 'table')] });
   // ---------- V4 "After soccer practice, his arms are dead tired." (field_a): head down, a heavy lean, arms hanging ----------
   const FD = 'field_a', o4 = { p: 'stand', ex: 'tired', lean: 0.1, hd: 0.14, nod: 0.05, hz: 1.3 }, p4 = standOn(X, FD, 'field', 'hero', 'live277', o4, 1), z4 = X.headZ(p4, 385);
-  X.shot(FD, c3, c4, { label: '4 after soccer practice his arms are dead tired (field, a heavy lean)', cam: push(c3, c4, p4.hx - 0.2 * p4.r, p4.hy + 1.5 * p4.r, z4 * 0.98, 1.22),
+  X.shot(FD, c3, c4, { label: '4 after soccer practice his arms are dead tired (field, a heavy lean)', cam: push(c3, c4, p4.hx - 0.2 * p4.r, p4.hy + 1.5 * p4.r, z4 * 0.95, 1.3),
     people: [{ ...X.who('me', p4, [[c3 - 1, 'live277', o4]]), yaw: 0.3 }] });
   // ---------- V5 "That night, he scrolls in bed with his phone over his face." (bed_teen_a_dark): sitting up in bed, the phone in his hand, the screen glow ----------
   const BD = 'bed_teen_a_dark', o5 = { p: 'phone', at: 0.1, seated: 1, furn: false, ex: 'tired', nod: 0.05 }, q5 = sit(BD, { p: X.place(BD, seatB(BD), 'hero', 'live277', o5, 0.25, 1, { by: 'hip' }), act: 'live277', o: o5 }), p5 = q5.p, z5 = X.headZ(p5, 385);
-  X.shot(BD, c4, c5, { label: '5 that night he scrolls in bed (dark room, the phone in his hand)', cam: push(c4, c5, p5.hx, p5.hy + 0.1 * p5.r, z5 * 1.2, 1.06),
+  X.shot(BD, c4, c5, { label: '5 that night he scrolls in bed (dark room, the phone in his hand)', cam: push(c4, c5, p5.hx, p5.hy + 0.1 * p5.r, z5 * 1.2, 1.2),
     people: [{ ...X.who('me', p5, [[c4 - 1, 'live277', o5]], { clipBelow: pt(BD, 'chestTop')[1] + 6.5 * p5.r }), hideBelow: 'FB', yaw: 0.2 }], fore: [layer(BD, 'mid')] });
   // ---------- V7 [board] "the phone slips. The corner slams into the bridge of his nose." ----------
   X.board(B.slamBoard, c5, c7b, { label: '7 board: the phone slips, the corner slams into his nose, the bone cracks', bg: '#2A3A6A',
