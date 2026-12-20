@@ -16,7 +16,7 @@ const { sin, abs, max, min, floor } = Math;
 const ss = (x) => { const u = clamp(x); return u * u * u * (u * (u * 6 - 15) + 10); };
 const bump = (t, t0, up, hold, dn) => ss((t - t0) / up) * (1 - ss((t - t0 - up - hold) / dn));
 const rnd = (k, s) => { const v = sin(k * 12.9898 + s * 78.233) * 43758.5453; return v - floor(v); };
-export const K4L = { beats: [], words: [], on: true, shift: 11, shiftSeat: 7, yaw: 0.22, shiftDur: 0.85 };
+export const K4L = { beats: [], words: [], on: true, shift: 17, shiftSeat: 11, yaw: 0.3, shiftDur: 0.7 };   // K4b round 2: sized so the creator SEES it (round 1 at 11 u / 0.22 barely moved the motion gate)
 // called by S0 for a K4 spec: every word [w, t0, t1] + the stressed-word onsets (content words, long words, the caption em words), >= 0.75 s apart
 const STOP = new Set('the a an and or but so to of in on at by for from with as is are was were be been it its it\'s he she they his her their him them this that these those then than there here just only very too not no yes do does did has have had will would can could should one two'.split(' '));
 export function k4Words(T, em = []) {
@@ -39,15 +39,15 @@ export function k4life(P, t, o, name, limitArm) {
   const first = 0.3 + 0.8 * rnd(1, s), pickW = (k) => (rnd(k, s) < 0.15 ? 0 : (k % 2 ? 1 : -1) * (0.7 + 0.3 * rnd(k + 50, s)));
   { const w = sched(first, 2.3, 1.1, pickW, K4L.shiftDur, 9) * amp;
     if (seated) { P.k4w = 0; P.k4ws = w * K4L.shiftSeat; P.k4wn = w * K4L.shiftSeat * 1.1; }
-    else { P.k4w = w * K4L.shift; P.k4ws = w * K4L.shift * 0.45; P.k4wn = w * K4L.shift * 0.35; } }
+    else { P.k4w = w * K4L.shift; P.k4ws = w * K4L.shift * 0.6; P.k4wn = w * K4L.shift * 0.55; } }
   // 2. head: a held look-aside, on its own clock
-  { const T0 = T; T = T0 - 0.35; P.k4yaw = sched(first, 2.3, 1.1, (k) => [0, 1, 0, -0.8][(k + s) % 4] * K4L.yaw * (0.7 + 0.3 * rnd(k + 20, s)), 0.6, 9) * amp; T = T0; }   // the same clock as the shifts (salt 9), 0.35 s behind
+  { const T0 = T; T = T0 - 0.35; P.k4yaw = sched(first, 2.3, 1.1, (k) => [0, 1, 0, -0.8][(k + s) % 4] * K4L.yaw * (0.7 + 0.3 * rnd(k + 20, s)), 0.45, 9) * amp; T = T0; }   // the same clock as the shifts (salt 9), 0.35 s behind
   // 3. gestures on stressed words (the free hand), else a small nod
   const free = (o.free ?? FREE[name] ?? '').split('').filter((sd) => !(P.hold && P.hold[sd]));
   let bi = -1, kb = 0; K4L.beats.forEach((b, i) => { const k = bump(T, b - 0.12, 0.24, 0.38, 0.42); if (k > kb) { kb = k; bi = i; } });
   if (kb > 0.001) {
-    const sd = free.length ? free[bi % free.length] : null, va = 0.75 + 0.25 * rnd(bi, s);
-    if (sd) { const J = joints(P), S = shoulderOf(P), C0 = J['C' + sd], h0 = J['h' + sd], G = seated ? [S[0] + 18, S[1] + 40] : [S[0] + 14, S[1] + 44], k = kb * va * amp;   // forearm forward-up at the SIDE (k4body puts it out by P.k4g)
+    const sd = free.length ? free[bi % free.length] : null, va = 0.55 + 0.45 * rnd(bi, s);   // each beat a different height: back-to-back beats keep the hand moving
+    if (sd) { const J = joints(P), S = shoulderOf(P), C0 = J['C' + sd], h0 = J['h' + sd], G = seated ? [S[0] + 20, S[1] + 36] : [S[0] + 18, S[1] + 38], k = kb * va * amp;   // forearm forward-up at the SIDE (k4body puts it out by P.k4g)
       (P.k4g = P.k4g || {})[sd] = k;
       reach(P, sd, [lerp(C0[0], G[0], k), lerp(C0[1], G[1], k)], lerp(h0, 1.25, k)); if (limitArm) limitArm(P, sd); P['h' + sd] = k > 0.35 ? 'palm' : P['h' + sd]; }
     P.head -= 0.06 * kb * va * amp; }

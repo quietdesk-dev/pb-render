@@ -56,7 +56,7 @@ function arm3(F, J, P, C, sd, t) {   // shoulder (side of the chest) -> elbow (a
   const kFwd = swing ? 0 : ss((hx - 4) / 6) * ss((8 - hy) / 6) * ss((hy + 86) / 6) * (1 - lowFree) * (1 - ((P.k4g && P.k4g[sd]) || 0)), kIn = kFwd;   // a hand forward of the hanging line, ABOVE the belt (or holding / flagged), comes in front of the body
   const kG = (P.k4g && P.k4g[sd]) || 0;   // K4b: a talking gesture (k4life.js) lifts the forearm OUT at the side, palm up
   const kThigh = P.seat ? lowFree * ss((hx - 6) / 6) * (1 - kG) : 0;   // K4b: seated, an empty hand forward on the lap rests on ITS OWN thigh (never between the legs)
-  const zBody = lerp(lerp(lerp(zg * (D.SW - 1.5), zg * (D.SW - 5) * 0.42, kIn), zg * D.LZ * 1.08, kThigh), zg * (D.SW + 4), kG), comp = P.hold && P.hold[sd] && /^(drink|eat)$/.test(P.pose || '') ? 0.3 : 1, zW = lerp(zBody, clamp(hfx * comp, -30, 30), kHead)   /* a cup / food at the mouth comes in front of the mouth (the rig's hand sits beside it) */, xs = lerp(0, Hd[0] + 6 - Cc[0], kHead * 0.85);
+  const zBody = lerp(lerp(lerp(zg * (D.SW - 1.5), zg * (D.SW - 5) * 0.42, kIn), zg * D.LZ * 1.08, kThigh), zg * (D.SW + 6), kG), comp = P.hold && P.hold[sd] && /^(drink|eat)$/.test(P.pose || '') ? 0.3 : 1, zW = lerp(zBody, clamp(hfx * comp, -30, 30), kHead)   /* a cup / food at the mouth comes in front of the mouth (the rig's hand sits beside it) */, xs = lerp(0, Hd[0] + 6 - Cc[0], kHead * 0.85);
   const zU = P.k4ws || 0, W3 = [W[0] + xs, W[1], zW + zU], C3 = [Cc[0] + xs, Cc[1], zW + zU], S3 = [Ss[0], Ss[1], zS + zU];   // K4b: zU = the shoulders' side shift (weight shift, k4life.js); the arm goes with them
   const a = LEN.ua, b = LEN.fa, u = [W3[0] - S3[0], W3[1] - S3[1], W3[2] - S3[2]], d0 = hypot(...u) || 1e-3, d = min(d0, (a + b) * 0.999), un = u.map((v) => v / d0);
   const Er = J['E' + sd], pole0 = [Er[0] - J.S[0], Er[1] - J.S[1], zg * 3], pd = pole0[0] * un[0] + pole0[1] * un[1] + pole0[2] * un[2];
@@ -92,7 +92,7 @@ function torso4(g, F, Hs, Ss, P, C) {
 
 // ---------- the K4 body draw (people.js drawPerson calls it for a person with a.k4 and the real look) ----------
 LOOK.body4 = function k4body(g, J, P, C, t, a) {
-  if (a._k4bed) { P.k4w = P.k4ws = P.k4wn = 0; P.k4yaw = 0; }   // K4b: in a K4 bed the quilt / pillow are drawn for the still body
+  if (a._k4bed === 'lie') { P.k4w = P.k4ws = P.k4wn = 0; P.k4yaw = 0; } else if (a._k4bed) P.k4w = 0;   // K4b: lying in a K4 bed = still (the quilt is drawn for that body); sitting up = the upper body + head still move
   const th = faceAt(a, t, P), F = k4Frame(J, P, C, th), D = F.D, zH = P.k4w || 0, zU = P.k4ws || 0, zN = P.k4wn ?? zU, Hs = F.pr(J.H, zH), Ss = F.pr(torsoPt(P, 0, -74), zU), HdS = F.pr(headOf(P), zN);   // K4b: zH / zU / zN = the hips / shoulders / head side shift of a weight shift (k4life.js); feet stay put
   // ARM CHECK keeps reading the rig arms (elbows, wrists, detached hands); K4 draws every hand (no body hides one in 3D unless the pose says so)
   P._a = a; const L2 = armPlan(J, P, C); for (const sd of ['F', 'B']) L2[sd].hidden = false; P._arm = L2;
