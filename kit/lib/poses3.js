@@ -79,7 +79,7 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
     standOnChair: (t, o) => { const P = A.stand(t); straightLegs(P); const ch = o.chair ?? 'desk', h = o.h ?? (ch === 'desk' ? 66 : SEAT_U), roll = ch === 'desk' ? (o.roll ?? 1) * (3.5 * sin(t * 1.7) + 1.5 * sin(t * 3.1)) : 0, wob = sin(t * 2.3) + 0.5 * sin(t * 3.7 + 1);
       P.ry -= h; P.rx += roll; P.lean += 0.04 * wob; P.head -= 0.03 * wob; P.ex = o.ex || 'scared'; P.mouth = 0.15;
       const k = ss((t - at0(o, 0)) / 0.3), kr = o.reach ? ss((t - (o.reachAt ?? at0(o, 0))) / 0.45) : 0;
-      armTo(P, 'B', restQ('B', t, 1.7), [-40, 14 - 4 * wob, -PI / 2 - 0.35], k, { backOK: 1 }); P.hB = 'spread';
+      armTo(P, 'B', restQ('B', t, 1.7), [-36, 24 - 3 * wob, -PI / 2 - 0.55], k, { backOK: 1 }); P.hB = 'spread';
       const Q1 = [44, 8 + 4 * wob, PI / 2 + 0.35]; if (kr > 0) armTo(P, 'F', Q1, [14, -64, PI - 0.08], kr); else armTo(P, 'F', restQ('F', t), Q1, k);
       P.hF = kr > 0.5 ? 'palm' : 'spread';
       if (ch === 'desk') P.back.push((g) => deskChair(g, 4, h, roll, o.col)); else if (ch === 'kitchen') P.back.push((g) => W2.chair(g, 4, o.col)); P.chair = ch ? 1 : 0; P.onSeat = h;
@@ -100,8 +100,8 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
     // --- both hands at the throat (choking): the elbows low, a shake, mouth open ---
     handsThroat: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0.1)) / 0.25), sh = (q) => 1.3 * sin(t * 19 + q) * k;
       P.lean += 0.1 * k; P.head -= 0.12 * k; P.ex = o.ex || (k > 0.4 ? 'scared' : 'neutral'); P.mouth = 0.55 * k; P.mouthO = 1;
-      armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; return [[Hd[0] + 11 * cos(a) - 34 * sin(a) + sh(1), Hd[1] + 11 * sin(a) + 34 * cos(a) + sh(2)], -PI / 2 + 0.5]; }, k);
-      armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; return [[Hd[0] - 6 * cos(a) - 35 * sin(a) + sh(3), Hd[1] - 6 * sin(a) + 35 * cos(a) + sh(4)], PI / 2 - 0.35]; }, k);
+      armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; return [[Hd[0] + 25 * cos(a) - 40 * sin(a) + sh(1), Hd[1] + 25 * sin(a) + 40 * cos(a) + sh(2)], PI - 0.2]; }, k);
+      armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q), a = Q.lean + Q.head; return [[Hd[0] - 24 * cos(a) - 42 * sin(a) + 0.6 * sh(3), Hd[1] - 24 * sin(a) + 42 * cos(a) + 0.6 * sh(4)], PI + 0.25]; }, k);
       P.hF = k > 0.5 ? 'spread' : 'open'; P.hB = k > 0.5 ? 'palm' : 'open'; if (o.seated) sitify(P, t, o);
       return fin(P, 'handsThroat', o, { B: k > 0.3 ? 'front' : 'auto', low: 'FB', lowK: k }); },
     // --- pats a partner's back: the partner stands IN FRONT facing the same way (their back to you), hip o.to u ahead (default 34); o.dy = pat height (u, + = lower) ---
@@ -116,9 +116,9 @@ export function k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limi
       if (dk > 0) P.front.push((g) => { const Hd = headOf(P), r = 31, y = lerp(PHONE_BED.held, PHONE_BED.face, dk) * r; phoneBack(g, [Hd[0] + 0.5 * dk, Hd[1] + y], PHONE_BED.w * r, PHONE_BED.h * r, 0.25 * dk); });
       return fin(P, 'lieBedPhone', o, { F: 'hide', B: 'hide' }); },
     // --- the doctor bends over and squeezes a calf at o.to (actor-local u, default [46, -72]: a patient sitting on the exam table end) with both hands ---
-    docSqueeze: (t, o) => { const P = A.stand(t); straightLegs(P); const to = o.to || [46, -72], k = ss((t - at0(o, 0.1)) / 0.5), sq = k * max(0, sin(2 * PI * (o.rate ?? 0.9) * max(0, t - at0(o, 0.1) - 0.5))) ** 2;
-      P.rx -= 8 * k; P.ry += 3 * k; P.lean += 0.72 * k; P.head += 0.25 * k; P.ex = o.ex || 'focus';
-      armTo(P, 'F', restQ('F', t), (Q) => [[to[0] - 4 + 1.2 * sq, to[1] - 2], PI / 2 + 0.25], k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => [[to[0] + 5 - 1.2 * sq, to[1] + 3], PI / 2 + 0.45], k);
+    docSqueeze: (t, o) => { const P = A.stand(t); straightLegs(P); const J0 = joints(P), fF = J0.AF.slice(), fB = J0.AB.slice(), to = o.to || [46, -72], k = ss((t - at0(o, 0.1)) / 0.5), sq = k * max(0, sin(2 * PI * (o.rate ?? 0.9) * max(0, t - at0(o, 0.1) - 0.5))) ** 2;
+      P.rx -= 8 * k; P.ry += 12 * k; P.lean += 0.78 * k; P.head += 0.25 * k; P.ex = o.ex || 'focus'; legTo(P, 'F', fF); legTo(P, 'B', fB);   // hips back + knees bent, the feet stay planted
+      armTo(P, 'F', restQ('F', t), (Q) => [[to[0] - 5 + 1.2 * sq, to[1] + 2], PI / 2 + 0.3], k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => [[to[0] + 1 - 1.2 * sq, to[1] - 6], PI / 2 + 0.55], k);
       P.hF = P.hB = k > 0.6 ? (sq > 0.3 ? 'grip' : 'palm') : 'open'; P.squeeze = sq;
       return fin(P, 'docSqueeze', o, { B: k > 0.4 ? 'front' : 'auto' }); },
   });

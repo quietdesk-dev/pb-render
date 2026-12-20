@@ -29,8 +29,8 @@ export default function spec() {
   const c9 = w(6, 'swells') - 0.05, c10 = w(7, 'at') - 0.05, c11 = w(7, 'and') - 0.05, c12 = w(8, 'for') - 0.05, c14 = w(8, 'at') - 0.05 + 0.0, c15 = w(9, 'and') - 0.05, c16 = w(9, 'people') - 0.05;
   const c7b = w(5, 'of') - 0.05;
   // ---------- V1 FRAME 0 "This guy dropped his phone" (bed_teen_a): sitting up in bed with his phone; on 'broke' he jolts, shocked ----------
-  const BA = 'bed_teen_a', o1 = { p: 'phone', at: 0.1, seated: 1, furn: false, ex: 'tired', ex2: 'shocked', exAt: 1.0 + w(1, 'dropped') }, q1 = sit(BA, { p: X.place(BA, seatB(BA), 'hero', 'live277', o1, 0.25, 1, { by: 'hip' }), act: 'live277', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 385);
-  X.shot(BA, 0, c1, { label: '1 he drops his phone (frame 0, sitting up in bed with the phone)', cam: push(0, c1, p1.hx, p1.hy + 1.5 * p1.r, z1 * 0.98, 1.05),
+  const BA = 'bed_teen_a', o1 = { p: 'phone', at: 0.1, seated: 1, furn: false, ex: 'tired', nod: 0.1, hz: 5.5, ex2: 'shocked', exAt: 1.0 + w(1, 'dropped') }, q1 = sit(BA, { p: X.place(BA, seatB(BA), 'hero', 'live277', o1, 0.25, 1, { by: 'hip' }), act: 'live277', o: o1 }), p1 = q1.p, z1 = X.headZ(p1, 385);
+  X.shot(BA, 0, c1, { label: '1 he drops his phone (frame 0, sitting up in bed with the phone)', cam: push(0, c1, p1.hx, p1.hy + 1.5 * p1.r, z1 * 0.98, 1.16),
     people: [{ ...X.who('me', p1, [[-1, 'live277', o1]], { clipBelow: pt(BA, 'chestTop')[1] + 6.5 * p1.r }), hideBelow: 'FB', yaw: 0.2 }], fore: [layer(BA, 'mid')] });
   // ---------- V2 "and broke his nose." (street_c flash-forward): standing, a splint taped on his nose ----------
   const SC = 'street_c', o2 = { p: 'stand', ex: 'sad', nod: 0.03 }, p2 = standOn(X, SC, 'walk', 'hero', 'live277', o2, 1), z2 = X.headZ(p2, 385);
@@ -43,7 +43,7 @@ export default function spec() {
     people: [{ ...X.who('me', p3, [[c2 - 1, 'live277', o3]]), yaw: 0.3 }], fore: [layer(LA, 'table')] });
   // ---------- V4 "After soccer practice, his arms are dead tired." (field_a): head down, a heavy lean, arms hanging ----------
   const FD = 'field_a', o4 = { p: 'stand', ex: 'tired', lean: 0.1, hd: 0.14, nod: 0.05, hz: 1.3 }, p4 = standOn(X, FD, 'field', 'hero', 'live277', o4, 1), z4 = X.headZ(p4, 385);
-  X.shot(FD, c3, c4, { label: '4 after soccer practice his arms are dead tired (field, a heavy lean)', cam: push(c3, c4, p4.hx - 0.2 * p4.r, p4.hy + 1.5 * p4.r, z4 * 0.98, 1.05),
+  X.shot(FD, c3, c4, { label: '4 after soccer practice his arms are dead tired (field, a heavy lean)', cam: push(c3, c4, p4.hx - 0.2 * p4.r, p4.hy + 1.5 * p4.r, z4 * 0.98, 1.22),
     people: [{ ...X.who('me', p4, [[c3 - 1, 'live277', o4]]), yaw: 0.3 }] });
   // ---------- V5 "That night, he scrolls in bed with his phone over his face." (bed_teen_a_dark): sitting up in bed, the phone in his hand, the screen glow ----------
   const BD = 'bed_teen_a_dark', o5 = { p: 'phone', at: 0.1, seated: 1, furn: false, ex: 'tired', nod: 0.05 }, q5 = sit(BD, { p: X.place(BD, seatB(BD), 'hero', 'live277', o5, 0.25, 1, { by: 'hip' }), act: 'live277', o: o5 }), p5 = q5.p, z5 = X.headZ(p5, 385);
@@ -51,10 +51,10 @@ export default function spec() {
     people: [{ ...X.who('me', p5, [[c4 - 1, 'live277', o5]], { clipBelow: pt(BD, 'chestTop')[1] + 6.5 * p5.r }), hideBelow: 'FB', yaw: 0.2 }], fore: [layer(BD, 'mid')] });
   // ---------- V7 [board] "the phone slips. The corner slams into the bridge of his nose." ----------
   X.board(B.slamBoard, c5, c7b, { label: '7 board: the phone slips, the corner slams into his nose, the bone cracks', bg: '#2A3A6A',
-    o: { tremble: 0.1, slip: w(4, 'slips') - c5 - 0.02, hit: w(5, 'slams') - c5 + 0.02, skin: HE.skin }, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c7b, 540, 980, 1.05]], false) });
+    o: { tremble: 0.1, slip: w(4, 'slips') - c5 - 0.02, hit: w(5, 'slams') - c5 + 0.02, skin: HE.skin }, cam: X.KC(c5, [[c5, 540, 880, 1.0], [c7b, 540, 1040, 1.3]], false) });
   // ---------- V8a "His nose bleeds" (bath_m): both hands on his cheeks, blood drips ----------
   const BM = 'bath_m', o8 = { p: 'handsFace', at: 0.1, ex: 'pain', nod: 0.03 }, p8 = standOn(X, BM, 'mir', 'hero', 'live277', o8, 1), z8 = X.headZ(p8, 385);
-  X.shot(BM, c7b, c9, { label: '8a his nose bleeds (bathroom mirror, hands on his cheeks)', cam: push(c7b, c9, p8.hx - 0.2 * p8.r, p8.hy + 1.3 * p8.r, z8 * 0.98, 1.05),
+  X.shot(BM, c7b, c9, { label: '8a his nose bleeds (bathroom mirror, hands on his cheeks)', cam: push(c7b, c9, p8.hx - 0.2 * p8.r, p8.hy + 1.3 * p8.r, z8 * 0.98, 1.25),
     people: [{ ...X.who('me', p8, [[c7b - 1, 'live277', o8]]), yaw: 0.2 }] });
   X.tops(c7b, c9, [(g, a, b, t) => { const h = HD(p8, 'live277', o8, c7b)(t); B.noseHurt(g, h[0], h[1], p8.r, p8.f, t, 0.12 * ss((t - c7b) / 0.5), ss((t - w(6, 'bleeds') + 0.1) / 0.2), 0, HE.skin); }]);
   // ---------- V8b "and swells up like a golf ball." (bath_t): he jolts back, the swelling grows into a golf ball ----------
@@ -86,7 +86,7 @@ export default function spec() {
   // ---------- V14 THE PUNCHLINE "People dropping their phones on their faces." (living_b): hero BIG, phone up, the clip in a bubble above him ----------
   const LB = 'living_b', o14 = { p: 'holdUp', prop: 'phone', at: 0.15, seated: 1, furn: false, ex: 'curious', nod: 0.03 }, q14 = seated(LB, 'couchHip', 'hero', 'live277', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 385);
   const cy14 = p14.hy - 0.1 * p14.r, bub = [p14.hx + 0.1 * p14.r, p14.hy - 3.6 * p14.r], bR = 1.8 * p14.r;
-  X.shot(LB, c16, END, { label: '14 people dropping their phones on their faces (hero big, the clip bubble)', cam: X.KC(c16, [[c16, p14.hx, cy14, z14 * 0.98], [END, p14.hx, cy14 - 8, z14 * 1.0]]),
+  X.shot(LB, c16, END, { label: '14 people dropping their phones on their faces (hero big, the clip bubble)', cam: X.KC(c16, [[c16, p14.hx, cy14, z14 * 0.98], [END, p14.hx, cy14 - 8, z14 * 1.1]]),
     people: [{ ...X.who('me', p14, [[c16 - 1, 'live277', o14]]), yaw: 0.3 }], fore: [layer(LB, 'couch')] });
   splintOn(p14, 'live277', o14, c16 - 1, END);
   X.tops(c16, END, [(g, a, b, t) => B.clipBubble(g, bub[0], bub[1], bR, t - c16, ss((t - c16) / 0.2))]);
