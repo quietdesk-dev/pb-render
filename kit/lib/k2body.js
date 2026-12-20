@@ -129,7 +129,7 @@ export function armCheck(P, a, clipY, s1 = 1) {
     if (q.uRel < -1.15 && q.uRel > -2.3 && !q.backOK) out.push([sd, 'SHOULDER', `upper arm ${(q.uRel * 57.3).toFixed(0)} deg behind the back`]);
     if (abs(q.dev) > 0.95) out.push([sd, 'WRIST', `wrist bent ${(q.dev * 57.3).toFixed(0)} deg`]);
     if (q.hidden && !q.hideOK) out.push([sd, 'HIDDEN', 'hand covered by the body (no pose flag)']);
-    if (clipY != null && (a.y ?? 0) + q.Cc[1] * s1 > clipY && !q.hideOK) out.push([sd, 'HIDDEN', 'hand cut off below the clip line (no pose flag)']);
+    if (clipY != null && (a.y ?? 0) + q.Cc[1] * s1 > clipY && !q.hideOK && !String(a.hideBelow || '').includes(sd)) out.push([sd, 'HIDDEN', 'hand cut off below the clip line (no pose flag)']);
     if (q.flex < 0.06 && q.reach > 0.96 && !q.straightOK) out.push([sd, 'STICK', 'arm locked straight (no pose flag)']);
     if (dist(q.W, q.Cc) > HR + 1.5) out.push([sd, 'DETACHED', `hand ${dist(q.W, q.Cc).toFixed(1)} u off the wrist`]);
   }

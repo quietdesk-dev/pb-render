@@ -27,7 +27,7 @@ export default function spec() {
   //      It counts as 2 views (it turns >= 45 deg). The next view must be >= 45 deg from where it ENDS (or another place / subject).
   const tO0 = w(4, '<word>') - 0.05, tO1 = w(5, '<word>') - 0.05, OR = X.orbit('<orbit>', tO0, tO1), qO = seated('<orbit>', '<pivot seat point>', 'hero', 'pose', { pose: 'sitChair' }), pO = qO.p, zO = X.headZ(pO, 400);
   X.shot('<orbit>', tO0, tO1, { label: 'N orbit: <what he does>', so: OR.so, cam: X.KC(tO0, [[tO0, pO.hx, pO.hy + 1.5 * pO.r, zO * 0.97], [tO1, pO.hx, pO.hy + 1.6 * pO.r, zO * 1.02]]),
-    people: [{ ...X.who('me', pO, [[tO0, 'pose', qO.o]], { clipBelow: pO.hy + 3.2 * pO.r }), yawAt: OR.yawAt }] });
+    people: [{ ...X.who('me', pO, [[tO0, 'pose', qO.o]], { clipBelow: pO.hy + 3.2 * pO.r, hideBelow: 'FB' }), yawAt: OR.yawAt }] });
   // ---- a BOARD (only where it makes sense): its own world, moving; every label through fitText(g, txt, x, y, w, h) so it fits its sign/box ----
   X.whip(L0(3), { zoom: 0.16 });
   X.board(BX.someBoard, L0(3), w(3, '<word>') - 0.05, { label: 'N board: <what it shows>', bg: '#F2706A' });
