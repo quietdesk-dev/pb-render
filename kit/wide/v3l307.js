@@ -1,7 +1,7 @@
 // kit/wide/v3l307.js (W7o 12-20, K2/K3): s307 "What If You Ate a Sharp Chip". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. A TEEN hero ("his dad drives him"); the dad is clearly older (gray hair). Models: v3l313.js, v3l317.js, v3l320.js, v3l305.js.
 // Shots (who: pose): 1a kitchen_c hero eat chip (frame 0) | 1b er2_a hero sitChair (flash-forward) | 2 living_a hero eat (couch, TV game) | 3 board chip tumbles down the throat | 4 living_b hero handsThroat (behind the couch) |
-//   5 bath_m hero drink (wince) | 6a car_s dad drive | 6b car_ps hero holdUp chip bag | 7 clinic_c hero sitChair (mouth open) + doc docTool penlight | 8 board scratch + RARE |
+//   5 bath_m hero drink (wince) | 6a car_s dad drive | 6b car_ps hero holdCup chip bag | 7 clinic_c hero sitChair (mouth open) + doc docTool penlight | 8 board scratch + RARE |
 //   9 hosp_h dad eat (the empty bag in his other hand) + hero stand deadpan, BIG (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, carRider, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
@@ -11,7 +11,7 @@ const X = await S0('s307-ate-a-sharp-chip', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN ("his dad drives him"): no beard, no bald head, no glasses
 CAST.hero = { ...HE, kind: 'tee', top: '#2FA36B', pants: '#2F3A5A' };
-CAST.dad = { ...REAL_CAST.guyD, skin: HE.skin, hair: 'short', hairCol: '#B4B0A8', brow: '#8E8A84', beard: 'tash', beardCol: '#B4B0A8', glasses: undefined, age: 1, kind: 'sweater', top: '#7A4A3A', pants: '#3D4250', s: 1.08 };   // clearly older: gray hair + mustache + a heavier build
+CAST.dad = { ...REAL_CAST.guyD, skin: HE.skin, hair: 'short', hairCol: '#B4B0A8', brow: '#8E8A84', beard: 'tash', beardCol: '#B4B0A8', glasses: undefined, age: 1, kind: 'sweater', top: '#3F6FA8', pants: '#3D4250', s: 1.08 };   // clearly older: gray hair + mustache + a heavier build
 CAST.doc = { ...REAL_CAST.docB };
 const PS = (pose, o = {}) => ({ pose, ...o });
 // the wrapper: only face / head (a small sway, an optional later face, an open mouth)
@@ -49,7 +49,7 @@ export default function spec() {
   const CS = 'car_s', qS = sit(CS, carDriver(X, CS, 'dad', 1, { steer: 0.5, shake: 1, ex: 'worried' })), pS = qS.p, z6 = X.headZ(pS, 300);
   X.shot(CS, c6, c6b, { label: '6a his dad drives him to the ER (car: dad at the wheel in profile, hurrying)', cam: push(c6, c6b, pS.hx + 0.9 * pS.r * pS.f, pS.hy + 1.5 * pS.r, z6, 1.04), people: [X.who('dad', pS, [[c6 - 1, qS.act, qS.o]])], fore: [layer(CS, 'console')] });
   // ---------- 6b "with the bag in his lap." (car_ps): the hero in the passenger seat holds up the red chip bag ----------
-  const CP = 'car_ps', o7 = PS('holdUp', { prop: 'chipBag307', at: 0.1, ex: 'worried', sw: 0.3 }), q7 = sit(CP, carRider(X, CP, 'hero', 1, 'sw307', o7)), p7 = q7.p, z7 = X.headZ(p7, 300);
+  const CP = 'car_ps', o7 = PS('holdCup', { prop: 'chipBag307', at: 0.1, ex: 'worried', sw: 0.3 }), q7 = sit(CP, carRider(X, CP, 'hero', 1, 'sw307', o7)), p7 = q7.p, z7 = X.headZ(p7, 300);
   X.shot(CP, c6b, c7, { label: '6b with the bag in his lap (car: passenger seat, he holds the red chip bag, uneasy)', cam: push(c6b, c7, p7.hx + 0.1 * p7.r, p7.hy + 1.3 * p7.r, z7, 1.04), people: [X.who('me', p7, [[c6b - 1, 'sw307', q7.o]])], fore: [layer(CP, 'console')] });
   // ---------- 7 "The doctor looks down his throat and finds a scratch." (clinic_c): he sits on the exam table, mouth open; the doctor holds a penlight ----------
   const CC = 'clinic_c', o8 = PS('sitChair', { seated: 1, furn: false, dangle: 1, at: 0.1, ex: 'worried', mouth: 0.7 }), o8d = PS('docTool', { prop: 'penlight', seated: 1, furn: false, at: 0.1, ex: 'focus' });

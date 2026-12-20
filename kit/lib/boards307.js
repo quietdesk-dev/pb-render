@@ -10,16 +10,16 @@ const { sin, cos, max, min, PI } = Math;
 const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
 
 // ---------- the chip (origin = centre, ~10 units wide): a jagged triangle with a darker toasted edge ----------
-function chipShape(g, k = 1) {
-  g.beginPath(); g.moveTo(-5.2 * k, 3.6 * k); g.lineTo(-3.2 * k, -0.6 * k); g.lineTo(-4.4 * k, -3.2 * k); g.lineTo(-0.8 * k, -2.2 * k); g.lineTo(1.2 * k, -4.4 * k); g.lineTo(2.4 * k, -1.6 * k); g.lineTo(5.4 * k, 0.6 * k); g.lineTo(3.0 * k, 1.6 * k); g.lineTo(3.6 * k, 4.2 * k); g.lineTo(-0.6 * k, 2.6 * k); g.closePath();
+function chipShape(g, k = 1) {   // a tortilla triangle: slightly wavy edges, one sharp tip up
+  g.beginPath(); g.moveTo(0, -5.6 * k); g.quadraticCurveTo(2.0 * k, -2.0 * k, 5.6 * k, 3.4 * k); g.quadraticCurveTo(2.6 * k, 4.6 * k, 0.4 * k, 3.6 * k); g.quadraticCurveTo(-2.4 * k, 4.8 * k, -5.6 * k, 3.4 * k); g.quadraticCurveTo(-2.0 * k, -2.0 * k, 0, -5.6 * k); g.closePath();
 }
 function drawChip(g, k = 1) {
   g.save(); g.lineJoin = 'round'; chipShape(g, k); g.fillStyle = '#F2B83A'; g.fill(); g.lineWidth = 0.55 * k; g.strokeStyle = INK; g.stroke();
   g.save(); chipShape(g, k * 0.72); g.fillStyle = '#FFD86B'; g.fill(); g.restore();
-  g.fillStyle = '#C98A1E'; for (const [x, y] of [[-2, 0.4], [0.6, -0.8], [1.4, 1.6], [-0.4, 2]]) { g.beginPath(); g.arc(x * k, y * k, 0.28 * k, 0, 7); g.fill(); }
+  g.fillStyle = '#C98A1E'; for (const [x, y] of [[-1.6, 1.4], [0.4, -1.2], [1.8, 2.0], [-0.2, 2.2], [0.2, 0.6]]) { g.beginPath(); g.arc(x * k, y * k, 0.28 * k, 0, 7); g.fill(); }
   g.restore();
 }
-addProp('chip307', 2.6, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { drawChip(g, 1); } });
+addProp('chip307', 4.4, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { drawChip(g, 1); } });
 
 // ---------- the bag (origin = centre, 9 wide x 12 tall): red foil bag, crimped top and bottom, a yellow zig-zag stripe and a chip picture ----------
 function drawBag(g, k = 1) {
@@ -55,7 +55,7 @@ export function chipBoard(g, u) {
   const d = ss((u - 0.15) / 2.3), cy = lerp(Y0 + 120, Y1 - 220, d), cx = 540 + 38 * sin(d * 9), rot = 1.45 + 1.1 * sin(d * 7) * (1 - d * 0.3);
   // scratch lines left on the wall behind it
   g.save(); g.lineCap = 'round'; for (const [dx, a] of [[-1, 0.0], [1, 0.3]]) { for (let i = 0; i < 9; i++) { const y = lerp(Y0 + 170, cy, i / 8) + a * 30; if (y > cy - 10) continue; const x = 540 + dx * 118; g.strokeStyle = INK; g.lineWidth = 17; g.beginPath(); g.moveTo(x, y); g.lineTo(x + dx * 14 * (1 + rnd(i)), y + 50); g.stroke(); g.strokeStyle = '#FF4A3D'; g.lineWidth = 9; g.beginPath(); g.moveTo(x, y); g.lineTo(x + dx * 14 * (1 + rnd(i)), y + 50); g.stroke(); } } g.restore();
-  g.save(); g.translate(cx, cy); g.rotate(rot); drawChip(g, 30); g.restore();
+  g.save(); g.translate(cx, cy); g.rotate(rot); drawChip(g, 44); g.restore();
   // small crumb dust where it scrapes
   g.fillStyle = 'rgba(255,220,120,0.8)'; for (let i = 0; i < 6; i++) { const p = (u * 1.2 + i / 6) % 1; g.beginPath(); g.arc(540 + (i % 2 ? 100 : -100) * (0.8 + p * 0.6), cy - 40 - p * 70, 7 * (1 - p), 0, 7); g.fill(); }
   vig(g, 0.35, 520, 1300); grain(g, u);
