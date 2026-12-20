@@ -52,9 +52,9 @@ function cap(g, A, B, ra, rb) {   // a tapered capsule A(ra) -> B(rb) as one pat
 const lerpP = (A, B, u) => [lerp(A[0], B[0], u), lerp(A[1], B[1], u)];
 function limb(g, segs, col, dark) {   // segs: [[A, B, ra, rb], ...] one colour: a base fill, an under-shade, a thin outline
   const path = () => { g.beginPath(); for (const [A, B, ra, rb] of segs) cap(g, A, B, ra, rb); };
+  for (const sg of segs) { g.beginPath(); cap(g, ...sg); g.lineWidth = 1.5; g.strokeStyle = shade(col, dark ? -0.42 : -0.34); g.stroke(); }   // outline first: the fills cover the inner seams (no ball joints)
   path(); g.fillStyle = shade(col, -0.16); g.fill();
   g.save(); path(); g.clip(); g.translate(-1.1, -1.6); path(); g.fillStyle = col; g.fill(); g.restore();
-  path(); g.lineWidth = 0.7; g.strokeStyle = shade(col, dark ? -0.42 : -0.34); g.stroke();
 }
 function drawArm(g, L, C, P, dark, part) {
   const q = L.q, S = L.S, E = L.E, W = L.W, sk = shade(C.skin || '#D9A178', dark ? -0.15 : 0), sleeve = dark ? shade(C.sleeve || C.top, -0.2) : (C.sleeve || C.top);
