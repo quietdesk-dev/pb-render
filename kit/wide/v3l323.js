@@ -1,13 +1,13 @@
 // kit/wide/v3l323.js (W7u 12-20, K2/K3): s323 "What If You Opened a Bag With Your Teeth". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. A TEEN hero ("his mom drives him"); mom clearly older (gray hair), same skin as the hero; docA = the dentist.
 // Models: v3l315.js, v3l307.js, v3l305.js (clinic_d two-shot), v3l313.js (clinic_d doc alone). Props + boards in boards323.js (the bag in his teeth = the 'eat' pose with the bag at the mouth).
-// Shots (who: pose): 1a living_a hero eat bag (couch, frame 0) | 1b bath_h hero handsFace (scream) | 2a kitchen_c hero shrug | 2b kitchen_b hero eat bag (seated) | 3 board crack | 3b living_b hero shocked |
-//   4 kitchen_e hero holdUp tooth chip | 5a bath_m hero handsFace | 5b bath_t hero eat tissue | 6a car_s mom drive | 6b car_ps hero holdCup tissue | 7a clinic_c hero sitChair (mouth open) + doc docTool penlight |
+// Shots (who: pose): 1a living_a hero eat bag (couch, frame 0) | 1b bath_h hero handsFace (scream) | 2a kitchen_c hero shrug | 2b bed_teen_a hero eat bag (seated) | 3 board crack | 3b living_b hero shocked |
+//   4 kitchen_e hero holdUp tooth chip | 5a bath_m hero handsFace | 5b bath_w hero eat tissue | 6a car_s mom drive | 6b car_ps hero holdCup tissue | 7a clinic_c hero sitChair (mouth open) + doc docTool penlight |
 //   7b clinic_d hero handsFace (seated) + doc talk | 8a board root canal + crown | 8b clinic_d doc holdUp crown | 9a hosp_h hero holdCup tissue + doc talk | 9b hall_b doc holdUp scissors + hero stand, BIG (punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, carRider, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards323.js';
-const ANG = ['living_a', 'bath_h', 'kitchen_c', 'kitchen_a', 'living_b', 'kitchen_e', 'bath_m', 'bath_w', 'car_s', 'car_ps', 'clinic_c', 'clinic_d', 'hosp_h', 'hall_b'];
+const ANG = ['living_a', 'bath_h', 'kitchen_c', 'bed_teen_a', 'living_b', 'kitchen_e', 'bath_m', 'bath_w', 'car_s', 'car_ps', 'clinic_c', 'clinic_d', 'hosp_h', 'hall_b'];
 const X = await S0('s323-tore-a-bag-with-his-teeth', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN ("his mom drives him"): no beard, no bald head, no glasses
@@ -39,10 +39,10 @@ export default function spec() {
   const KC = 'kitchen_c', o3 = PS('shrug', { at: 0.2, ex: 'worried', sw: 0.4 }), p3 = standOn(X, KC, 'counter', 'hero', 'sw323', o3, 1), z3 = X.headZ(p3, 330);
   X.shot(KC, c2, c2b, { label: "2a he can't find scissors (kitchen counter: palms up, no scissors)", cam: push(c2, c2b, p3.hx + 0.2 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('me', p3, [[c2 - 0.3, 'sw323', o3]])] });
-  // ---------- 2b "so he tears into a snack bag." (kitchen_a): at the counter, the bag in his teeth, pulling ----------
-  const KA = 'kitchen_a', o4 = PS('eat', { prop: 'bag323', bites: 3, at: -0.3, ex: 'focus', sw: 0.5 }), p4 = standOn(X, KA, 'counter', 'hero', 'sw323', o4, 1), z4 = X.headZ(p4, 330);
-  X.shot(KA, c2b, c3, { label: '2b so he tears into a snack bag (kitchen counter: the snack bag in his teeth, pulling hard)', cam: push(c2b, c3, p4.hx + 0.3 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.05),
-    people: [X.who('me', p4, [[c2b - 1, 'sw323', o4]])] });
+  // ---------- 2b "so he tears into a snack bag." (bed_teen_a): on the edge of his bed, the bag in his teeth, pulling ----------
+  const BA = 'bed_teen_a', o4 = PS('eat', { prop: 'bag323', bites: 3, at: -0.3, seated: 1, furn: false, ex: 'focus', sw: 0.5 }), q4 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw323', o4, 1), p4 = q4.p, z4 = X.headZ(p4, 330);
+  X.shot(BA, c2b, c3, { label: '2b so he tears into a snack bag (his bed edge: the snack bag in his teeth, pulling hard)', cam: push(c2b, c3, p4.hx + 0.4 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.05),
+    people: [X.who('me', p4, [[c2b - 1, 'sw323', q4.o]])], fore: [layer(BA, 'mid')] });
   // ---------- 3 [board] "Crack! A sharp pain shoots" ----------
   X.board(B.crackBoard323, c3, c3b, { label: '3 board: a big front tooth, a crack zig-zags down it, a chip drops off, soft spark lines', bg: '#7A2E3A', diagram: false, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c3b, 540, 975, 1.05]], false) });
   // ---------- 3b "through his front tooth." (living_b): behind the couch, a jump back, hands spread, wincing ----------
