@@ -67,7 +67,7 @@ export function noseHurt(g, x, y, r, f, t, sw = 0, bl = 0, golf = 0, skin = '#E0
     if (golf > 0) { g.globalAlpha = golf; g.fillStyle = 'rgba(140,120,130,0.55)'; for (let i = 0; i < 9; i++) { const a = i * 2.4, d = 0.6 * R * ((i * 0.37) % 1); ell(g, nx + d * cos(a), ny + d * sin(a), 0.09 * R, 0.09 * R); g.fill(); } g.fillStyle = '#E8606A'; ell(g, nx, ny, R, R * 0.92); g.globalAlpha = 0.18 * golf; g.fill(); }
     g.restore(); } }
 // a nose splint: tape across the bridge + a thin metal plate (plate px), facing f, around the head centre
-export function splint(g, x, y, r, f, k = 1) { if (k <= 0) return; g.save(); g.globalAlpha = k; const nx = x + 0.1 * r * f, ny = y + 0.3 * r; g.translate(nx, ny); g.rotate(0.05 * f);
+export function splint(g, x, y, r, f, k = 1) { if (k <= 0) return; g.save(); g.globalAlpha = k; const nx = x + 0.1 * r * f, ny = y + 0.45 * r; g.translate(nx, ny); g.rotate(0.05 * f);
   g.fillStyle = INK; g.beginPath(); g.roundRect(-0.2 * r, -0.36 * r, 0.4 * r, 0.62 * r, 0.08 * r); g.fill(); g.fillStyle = '#C9CED6'; g.beginPath(); g.roundRect(-0.16 * r, -0.32 * r, 0.32 * r, 0.54 * r, 0.06 * r); g.fill();
   g.fillStyle = INK; g.beginPath(); g.roundRect(-0.5 * r, -0.12 * r, 1.0 * r, 0.26 * r, 0.04 * r); g.fill(); g.fillStyle = '#F4E8D0'; g.beginPath(); g.roundRect(-0.47 * r, -0.09 * r, 0.94 * r, 0.2 * r, 0.03 * r); g.fill();   // the tape
   g.strokeStyle = 'rgba(160,130,90,0.5)'; g.lineWidth = 0.02 * r; g.beginPath(); g.moveTo(-0.45 * r, 0); g.lineTo(0.45 * r, 0); g.stroke(); g.restore(); }

@@ -47,7 +47,7 @@ export default function spec() {
     people: [{ ...X.who('me', p4, [[c3 - 1, 'live277', o4]]), yaw: 0.3 }] });
   // ---------- V5 "That night, he scrolls in bed with his phone over his face." (bed_teen_a_dark): sitting up in bed, the phone in his hand, the screen glow ----------
   const BD = 'bed_teen_a_dark', o5 = { p: 'phone', at: 0.1, seated: 1, furn: false, ex: 'tired', nod: 0.05 }, q5 = sit(BD, { p: X.place(BD, seatB(BD), 'hero', 'live277', o5, 0.25, 1, { by: 'hip' }), act: 'live277', o: o5 }), p5 = q5.p, z5 = X.headZ(p5, 385);
-  X.shot(BD, c4, c5, { label: '5 that night he scrolls in bed (dark room, the phone in his hand)', cam: push(c4, c5, p5.hx, p5.hy + 1.5 * p5.r, z5 * 0.98, 1.06),
+  X.shot(BD, c4, c5, { label: '5 that night he scrolls in bed (dark room, the phone in his hand)', cam: push(c4, c5, p5.hx, p5.hy + 0.55 * p5.r, z5 * 0.98, 1.06),
     people: [{ ...X.who('me', p5, [[c4 - 1, 'live277', o5]], { clipBelow: pt(BD, 'chestTop')[1] + 6.5 * p5.r }), hideBelow: 'FB', yaw: 0.2 }], fore: [layer(BD, 'mid')] });
   // ---------- V7 [board] "the phone slips. The corner slams into the bridge of his nose." ----------
   X.board(B.slamBoard, c5, c7b, { label: '7 board: the phone slips, the corner slams into his nose, the bone cracks', bg: '#2A3A6A',
@@ -71,7 +71,7 @@ export default function spec() {
   // ---------- V11 "For a week, he wears a splint taped" (street_c walking): the splint on his nose, walking to school ----------
   const o11 = { pose: 'walk', rate: 0.5 }, p11 = standOn(X, SC, 'walk', 'hero', 'pose', o11, -1), z11 = X.headZ(p11, 385), T11 = c12 - 0.3;
   const hx11 = (t) => X.jointAt(p11, 'pose', t - T11, o11, 'Hd')[0] + (ACTIONS.pose(t - T11, o11).dx || 0) * p11.f * p11.sc;
-  X.shot(SC, c12, c14, { label: '11 for a week he wears a splint (walking to school)', cam: X.KC(c12, [[c12, hx11(c12) - 0.3 * p11.r, p11.hy + 1.5 * p11.r, z11 * 0.98], [c14, hx11(c14) - 0.3 * p11.r, p11.hy + 1.4 * p11.r, z11 * 1.04, (u) => u]]),
+  X.shot(SC, c12, c14, { label: '11 for a week he wears a splint (walking to school)', cam: X.KC(c12, [0, 0.25, 0.5, 0.75, 1].map((k) => { const t = c12 + k * (c14 - c12); return [t, hx11(t) - 0.3 * p11.r, p11.hy + (1.5 - 0.1 * k) * p11.r, z11 * (0.98 + 0.06 * k)]; })),
     people: [{ ...X.who('me', p11, [[T11, 'pose', o11]]), yaw: 0.4 }] });
   X.tops(c12, c14, [(g, a, b, t) => { const h = X.jointAt(p11, 'pose', t - T11, o11, 'Hd'), dx = (ACTIONS.pose(t - T11, o11).dx || 0) * p11.f * p11.sc; B.splint(g, h[0] + dx, h[1], p11.r, p11.f, 1); }]);
   // ---------- V12 "across his nose at school." (class_b): at his desk, the splint, a worried look ----------
@@ -86,7 +86,7 @@ export default function spec() {
   splintOn(p13, 'live277', o13, c15 - 1, c16);
   // ---------- V14 THE PUNCHLINE "People dropping their phones on their faces." (living_b): hero BIG, phone up, the clip in a bubble above him ----------
   const LB = 'living_b', o14 = { p: 'holdUp', prop: 'phone', at: 0.15, seated: 1, furn: false, ex: 'curious', nod: 0.03 }, q14 = seated(LB, 'couchHip', 'hero', 'live277', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 385);
-  const cy14 = p14.hy - 1.3 * p14.r, bub = [p14.hx + 0.1 * p14.r, p14.hy - 3.1 * p14.r], bR = 1.55 * p14.r;
+  const cy14 = p14.hy - 1.3 * p14.r, bub = [p14.hx + 0.1 * p14.r, p14.hy - 3.9 * p14.r], bR = 2.0 * p14.r;
   X.shot(LB, c16, END, { label: '14 people dropping their phones on their faces (hero big, the clip bubble)', cam: X.KC(c16, [[c16, p14.hx, cy14, z14 * 0.98], [END, p14.hx, cy14 - 8, z14 * 1.0]]),
     people: [{ ...X.who('me', p14, [[c16 - 1, 'live277', o14]]), yaw: 0.3 }], fore: [layer(LB, 'couch')] });
   splintOn(p14, 'live277', o14, c16 - 1, END);
