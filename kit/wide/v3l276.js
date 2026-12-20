@@ -8,7 +8,7 @@ import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carDriver
 import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards276.js';
-const ANG = ['class_a', 'er2_c', 'class_b', 'street_b', 'street_c', 'car_s', 'car_p', 'er2_w', 'er2_b', 'kitchen_b', 'kitchen_e'];
+const ANG = ['class_a', 'er2_c', 'street_b', 'street_c', 'car_s', 'car_p', 'er2_w', 'er2_b', 'kitchen_b', 'kitchen_e'];
 const X = await S0('s276-chewed-pen-cap', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = REAL_CAST.guyA;
@@ -16,6 +16,7 @@ CAST.hero = { ...HE, beard: null, kind: 'tee', top: '#E8683A', pants: '#2A3E7A' 
 CAST.mom = { ...REAL_CAST.girlD, skin: HE.skin, hairCol: HE.hairCol, brow: HE.hairCol, hair: 'long', kind: 'sweater', top: '#2E9E8A', pants: '#3A3F5A', s: 1.02 };
 CAST.mate = { ...REAL_CAST.girlC, kind: 'hoodie', top: '#3AA0E8', pants: '#2A2E3A' };
 CAST.pal = { ...REAL_CAST.guyE, beard: undefined, kind: 'tee', top: '#F2B233', pants: '#24262E' };
+CAST.teach = { ...REAL_CAST.girlD, glasses: '#2A2A30', kind: 'blazer', top: '#C8305A', inner: '#F6E7D8', pants: '#2A2E3A', s: 1.0 };
 CAST.doc = { ...REAL_CAST.docB };
 // ---- props (plate-free hand props, real size): the pen (cap end to the mouth), a big pen cap, an X-ray film ----
 addProp('pen276', 5.6, 'h', { rot: -PI / 2, use: [0, -13], band: 1.8, draw(g) {
@@ -38,12 +39,12 @@ export default function spec() {
   const push = (t0, t1, x, y, z, k = 1.05) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   const L = (p, o) => ({ ...X.who('me', p, [[-1, 'live276', o]]) });
   // ---- word times (the cloud take, every cut sits on a word) ----
-  const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'in') - 0.05, c4 = w(2, 'fire') - 0.05, c5 = w(3, 'gasps') - 0.05 - 0.03, c6 = w(3, 'windpipe') + 0.4, c7 = w(4, 'he') - 0.05;
+  const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'in') - 0.05, c4 = w(2, 'fire') - 0.05, c5 = w(3, 'gasps') - 0.05 - 0.03, cA = w(2, 'fire') - 0.05, cG = w(3, 'pen') - 0.05, c6 = w(3, 'windpipe') + 0.4, c7 = w(4, 'he') - 0.05;
   const c8 = w(5, 'in') - 0.05, c9 = w(5, 'every') - 0.05, c10 = w(6, 'at') - 0.05, c11 = w(6, 'shows') - 0.05, c12 = w(7, 'so') - 0.05, c13 = w(7, 'camera') - 0.05, c14 = w(8, 'back') - 0.05;
   const c15 = w(8, 'hole') - 0.05, tGag = w(9, 'for') - 0.05;
   // ---------- V1 FRAME 0 "This guy chewed on his pen" (class_a): the pen cap in his teeth ----------
-  const CL = 'class_a', o1 = { p: 'eat', prop: 'pen276', bites: 3, at: 0.35, seated: 1, furn: false, ex: 'focus', nod: 0.09, hz: 5 }, q1 = seated(CL, 'hip', 'hero', 'live276', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 390);
-  X.shot(CL, 0, c1, { label: '1 he chews on his pen (frame 0, the cap in his teeth)', cam: push(0, c1, p1.hx, p1.hy + 1.5 * p1.r, z1 * 0.98, 1.05),
+  const CL = 'class_a', o1 = { p: 'eat', prop: 'pen276', bites: 4, at: 0.0, seated: 1, furn: false, ex: 'focus', nod: 0.09, hz: 5 }, q1 = seated(CL, 'hip', 'hero', 'live276', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 390);
+  X.shot(CL, 0, c1, { label: '1 he chews on his pen (frame 0, the cap in his teeth)', cam: push(0, c1, p1.hx, p1.hy + 1.5 * p1.r, z1 * 0.98, 1.12),
     people: [{ ...X.who('me', p1, [[-1, 'live276', o1]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CL, 'mid')] });
   // ---------- V2 "almost died." (er2_c flash-forward): in the ER bed, gasping ----------
   const E2 = 'er2_c', o2 = { p: 'lieBed', ex: 'pain' }, p2 = X.place(E2, 'head', 'hero', 'pose', { pose: 'lieBed', ex: 'pain' }, 0.25, 1), z2 = X.headZ(p2, 385);
@@ -53,15 +54,18 @@ export default function spec() {
   const KE = 'kitchen_e', o3 = { p: 'holdUp', prop: 'pen276', at: 0.1, ex: 'curious' }, p3 = X.place(KE, 'fridgeHead', 'hero', 'live276', o3, 0.3, -1), z3 = X.headZ(p3, 385);
   X.shot(KE, c2, c3, { label: "3 here's what happened (kitchen, he holds the pen up)", cam: push(c2, c3, p3.hx - 0.3 * p3.r, p3.hy + 1.4 * p3.r, z3 * 0.98, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'live276', o3]]), yaw: 0.3 }] });
-  // ---------- V4 "In the middle of a test," (class_a, the classmate beside him): she looks up, hands on her cheeks ----------
-  const CB = 'class_b', o4 = { p: 'handsFace', at: 0.1, seated: 1, furn: false, ex: 'shocked' }, p4 = X.place(CB, 'headL', 'mate', 'live276', o4, 0.25, 1), q4 = sit(CB, { p: p4, act: 'live276', o: o4 }), z4 = X.headZ(p4, 385);
-  X.shot(CB, c3, c5, { label: '4 in the middle of a test, the fire alarm blares (a classmate looks up, the red light flashes)', cam: push(c3, c5, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.91, 1.15),
-    people: [{ ...X.who('mate', p4, [[c3 - 1, 'live276', o4]]), yaw: 0.4 }], fore: [layer(CB, 'mid')] });
-  X.tops(c3, c5, [(g, a, b, t) => { const k = ss((t - w(2, 'alarm')) / 0.15), fl = sin((t - w(2, 'alarm')) * 22) > 0 ? 1 : 0.3, r = p4.r, lx = p4.hx + 2.5 * r, ly = p4.hy - 2.3 * r; if (k <= 0) return; g.save(); g.globalAlpha = k;
-    glow(g, lx, ly, 6 * r, 'rgba(255,40,30,1)', 0.5 * fl); glow(g, p4.hx, p4.hy + r, 9 * r, 'rgba(255,40,30,1)', 0.16 * fl);
-    g.fillStyle = INK; g.beginPath(); g.arc(lx, ly, 0.62 * r, 0, 7); g.fill(); g.fillStyle = fl > 0.5 ? '#FF3A2A' : '#8A1A14'; g.beginPath(); g.arc(lx, ly, 0.5 * r, 0, 7); g.fill(); g.restore(); }]);
+  // ---------- V4a "In the middle of a test," (class_a): the TEACHER at the front hands out the test (no kid gasps) ----------
+  const CA = 'class_a', o4 = { p: 'talk', beats: [0.2, 0.8], ex: 'focus' }, p4 = X.place(CA, 'head', 'teach', 'live276', o4, 0.25, -1), z4 = X.headZ(p4, 420);
+  X.shot(CA, c3, cA, { label: '4a in the middle of a test (the teacher at the front)', cam: push(c3, cA, p4.hx - 0.3 * p4.r, p4.hy + 1.1 * p4.r, z4 * 0.97, 1.05),
+    people: [{ ...X.who('teach', p4, [[c3 - 1, 'live276', o4]], { clipBelow: pt(CA, 'deskTop')[1] + 30 }), yaw: 0.4 }], fore: [layer(CA, 'mid')] });
+  // ---------- V4b "the fire alarm blares." [board]: the red alarm box flashes, the test paper below ----------
+  X.board(B.alarmBoard, cA, c5, { label: '4b board: the red fire alarm flashes', bg: '#F6EBC8', diagram: false, o: { ring: w(2, 'alarm') - cA - 0.05 }, cam: X.KC(cA, [[cA, 540, 900, 1.0], [c5, 540, 940, 1.07]], false) });
+  // ---------- V5 "He gasps," (class_a): the HERO (orange shirt) at his desk, both hands to his chest/throat, right before the windpipe board ----------
+  const o5 = { p: 'clutchChest', seated: 1, furn: false, ex: 'pain', nod: 0.06, hz: 6 }, q5 = seated(CA, 'hip', 'hero', 'live276', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 400);
+  X.shot(CA, c5, cG, { label: '5 he gasps (the hero, hands at his throat/chest)', cam: push(c5, cG, p5.hx, p5.hy + 1.0 * p5.r, z5 * 0.97, 1.08),
+    people: [{ ...X.who('me', p5, [[c5 - 0.3, 'live276', o5]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- V6 [board] "He gasps, and the pen cap shoots down his windpipe." ----------
-  X.board(B.windpipeBoard, c5, c6, { label: '6 board: the cap shoots down his windpipe', bg: '#1A2448', o: { shoot: w(3, 'shoots') - c5 - 0.05, skin: HE.skin }, cam: X.KC(c5, [[c5, 540, 900, 1.0], [c6, 540, 960, 1.06]], false) });
+  X.board(B.windpipeBoard, cG, c6, { label: '6 board: the cap shoots down his windpipe', bg: '#1A2448', o: { shoot: w(3, 'shoots') - cG - 0.05, skin: HE.skin }, cam: X.KC(cG, [[cG, 540, 900, 1.0], [c6, 540, 960, 1.06]], false) });
   // ---------- V7 "Outside with his class," (street_b): two classmates talk, a dumb-founded shrug ----------
   const SA = 'street_b', oA = { pose: 'talk', beats: [0.2, 0.9], ex: 'happy' }, oB = { pose: 'shrug', at: 0.3, hold: 1.0, ex: 'worried' };
   const pA = standOn(X, SA, 'walk', 'mate', 'live276', { ...oA, p: 'talk' }, 1), pB = standOn(X, SA, 'curb', 'pal', 'live276', { ...oB, p: 'shrug' }, -1), mxA = (pA.hx + pB.hx) / 2, zAB = min(X.headZ(pA, 340), 950 / (abs(pA.hx - pB.hx) + 5 * pA.r));
