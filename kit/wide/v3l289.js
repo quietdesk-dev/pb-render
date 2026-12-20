@@ -74,8 +74,8 @@ export default function spec() {
   X.shot(CA, c11, c12, { label: '6b attacks his own nerves (at his desk in class, points at his tingling hand)', cam: push(c11, c12, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.06),
     people: [{ ...X.who('me', p10, [[c11 - 1, 'sw289', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- V7 "Soon his legs give out, and he falls getting out of bed." (living_a): he stands, then his legs buckle and he drops ----------
-  const LA = 'living_b', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = slide(standOn(X, LA, 'floor', 'hero', 'sw289', o11, 1), -250), z11 = X.headZ(p11, 340);
-  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops)', cam: X.KC(c12, [[c12, p11.hx, p11.hy + 1.2 * p11.r, z11 * 0.95], [tFall - 0.1, p11.hx, p11.hy + 1.2 * p11.r, z11 * 0.97], [tFall + 0.3, p11.hx - 0.7 * p11.r, p11.hy + 1.7 * p11.r, z11 * 0.98], [c13, p11.hx - 0.9 * p11.r, p11.hy + 1.9 * p11.r, z11 * 1.05]]),
+  const LA = 'living_b', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = slide(standOn(X, LA, 'floor', 'hero', 'sw289', o11, 1), -200), z11 = X.headZ(p11, 340);
+  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops)', cam: X.KC(c12, [[c12, p11.hx, p11.hy + 1.2 * p11.r, z11 * 0.95], [tFall - 0.1, p11.hx, p11.hy + 1.2 * p11.r, z11 * 0.97], [tFall + 0.3, p11.hx - 1.2 * p11.r, p11.hy + 3.0 * p11.r, z11 * 0.96], [c13, p11.hx - 1.6 * p11.r, p11.hy + 3.2 * p11.r, z11 * 1.02]]),
     people: [X.who('me', p11, [[c12 - 1, 'sw289', o11], [tFall, 'sw289', o11f]])] });
   // ---------- V8a "In the hospital, he has to" (hall_b): the hospital hallway, he shrugs, the nurse beside him encourages ----------
   const HB = 'hall_b', o12 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.2 }), o12n = PS('talk', { beats: [0.2, 0.8], ex: 'happy' }), p12 = X.place(HB, 'head', 'hero', 'sw289', o12, 0.25, 1), hd12 = pt(HB, 'head');
@@ -91,8 +91,8 @@ export default function spec() {
   X.board(B.plateBoard, c15, c16, { label: "9a board: the chicken platter untouched, mom's plate clean, a bowl of salad", bg: '#F08A4A', diagram: false, cam: X.KC(c15, [[c15, 540, 960, 1.0], [c16, 540, 975, 1.04]], false) });
   // ---------- V9b "the chicken. She's a vegetarian." (kitchen_b) THE PUNCHLINE: he shrugs, big; mom holds up her salad; the untouched platter on the table ----------
   const KB = 'kitchen_b', o14 = PS('shrug', { seated: 1, furn: false, at: 0.1, hold: 1.6, ex: 'shocked', mouth: 0.4 }), q14 = seated(KB, 'seatHip', 'hero', 'sw289', o14, 1), p14 = q14.p;
-  const sh14 = pt(KB, 'seatHead'), o14m = PS('holdUp', { prop: 'salad289', ex: 'happy', at: 0.1 }), pM14 = X.place(KB, [sh14[0] + 3.3 * p14.r, sh14[1] - 0.9 * p14.r, ppm(KB, 'seatHead')], 'mom', 'sw289', o14m, 0.25, -1);
-  const z14 = min(X.headZ(p14, 345), 1080 / (abs(p14.hx - pM14.hx) + 3.0 * p14.r)), cx14 = (p14.hx + pM14.hx) / 2, cy14 = max(960 / z14, p14.hy + 1.5 * p14.r), pl = pt(KB, 'plate');
+  const sh14 = pt(KB, 'seatHead'), o14m = PS('holdUp', { prop: 'salad289', ex: 'happy', at: 0.1 }), pM14 = X.place(KB, [sh14[0] + 3.3 * p14.r, sh14[1] - 0.5 * p14.r, ppm(KB, 'seatHead')], 'mom', 'sw289', o14m, 0.25, -1);
+  const z14 = min(X.headZ(p14, 345), 1080 / (abs(p14.hx - pM14.hx) + 3.0 * p14.r)), cx14 = (p14.hx + pM14.hx) / 2, cy14 = max(960 / z14, p14.hy + 0.8 * p14.r), pl = pt(KB, 'plate');
   X.shot(KB, c16, END, { label: "9b the punchline: he holds his head, big; mom holds up her salad; the chicken platter untouched on the table", cam: push(c16, END, cx14, cy14, z14 * 0.98, 1.05),
     people: [X.who('mom', pM14, [[c16 - 1, 'sw289', o14m]], { clipBelow: pl[1] }), X.who('me', p14, [[c16 - 1, 'sw289', q14.o]])], fore: [layer(KB, 'mid'), (g) => B.platterDraw(g, p14.hx + 0.1 * p14.r, pl[1] - 0.2 * p14.r, 3.8 * p14.r, 4, 1)] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
