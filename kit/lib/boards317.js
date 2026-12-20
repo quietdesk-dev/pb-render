@@ -34,20 +34,19 @@ export function slipBoard(g, u, o = {}) {
 // ---------- wristBoard: forearm bones, the tub edge hits the wrist, a crack line appears ----------
 export function wristBoard(g, u, o = {}) {
   bgf(g, '#7A4AA8', '#241346', 540, 800);
-  const k = ss(u / 0.4), hit = ss((u - 0.9) / 0.25), shake = hit > 0 && hit < 1 ? 8 * sin(u * 60) : 0;
-  g.save(); g.translate(shake, 0); g.globalAlpha = k;
-  // forearm bone pair (long), wrist at right
-  g.lineJoin = 'round'; g.lineCap = 'round';
-  for (const [y, w2] of [[760, 62], [880, 54]]) { g.lineWidth = w2 + 18; g.strokeStyle = INK; g.beginPath(); g.moveTo(110, y); g.lineTo(840, y); g.stroke(); g.lineWidth = w2; g.strokeStyle = '#F6EEDC'; g.beginPath(); g.moveTo(110, y); g.lineTo(840, y); g.stroke(); }
-  // the wrist knuckle blocks
-  for (let i = 0; i < 4; i++) { rr(g, 870 + (i % 2) * 70, 700 + i * 60, 90, 62, 22); g.fillStyle = '#F6EEDC'; g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); }
-  // the crack
-  if (hit > 0) { g.save(); g.globalAlpha = hit; g.strokeStyle = '#E8302A'; g.lineWidth = 16; g.beginPath(); g.moveTo(810, 700); g.lineTo(840, 745); g.lineTo(800, 785); g.lineTo(845, 830); g.lineTo(805, 900); g.stroke(); g.restore(); }
+  const skin = o.skin || '#B97C55', k = ss(u / 0.4), hit = ss((u - 0.85) / 0.2), shake = hit > 0 && hit < 1 ? 8 * sin(u * 60) : 0;
+  g.save(); g.translate(shake, 0); g.globalAlpha = k; g.lineJoin = 'round'; g.lineCap = 'round';
+  // a forearm + hand (skin), the wrist at x ~ 700
+  g.lineWidth = 190; g.strokeStyle = INK; g.beginPath(); g.moveTo(60, 960); g.lineTo(700, 960); g.stroke(); g.lineWidth = 166; g.strokeStyle = skin; g.beginPath(); g.moveTo(60, 960); g.lineTo(700, 960); g.stroke();
+  g.fillStyle = 'rgba(255,255,255,0.14)'; g.fillRect(60, 900, 640, 26);
+  g.beginPath(); g.ellipse(840, 960, 160, 105, 0, 0, 7); g.fillStyle = skin; g.fill(); g.lineWidth = 12; g.strokeStyle = INK; g.stroke();
+  for (let i = 0; i < 4; i++) { rr(g, 930, 885 + i * 42, 150, 34, 17); g.fillStyle = skin; g.fill(); g.stroke(); }
   g.restore();
-  // the tub edge coming down on it
-  const d = ss((u - 0.35) / 0.55), ey = lerp(120, 1010, d);
-  g.save(); rr(g, 640, ey - 260, 440, 260, 40); g.fillStyle = '#EDEDF2'; g.fill(); g.lineWidth = 14; g.strokeStyle = INK; g.stroke(); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(650, ey - 40, 420, 30); g.restore();
-  if (hit > 0 && hit < 1) { g.save(); g.strokeStyle = '#FFD23A'; g.lineWidth = 12; g.lineCap = 'round'; for (let i = 0; i < 8; i++) { const a = -PI + i * PI / 7; g.beginPath(); g.moveTo(830 + cos(a) * 150, 800 + sin(a) * 150 * 0.8); g.lineTo(830 + cos(a) * 230, 800 + sin(a) * 230 * 0.8); g.stroke(); } g.restore(); }
+  // the tub edge (white rim over a pink tile apron) comes down on the wrist
+  const d = ss((u - 0.3) / 0.55), ey = lerp(60, 840, d);
+  g.save(); rr(g, 520, ey - 330, 440, 150, 36); g.fillStyle = '#F4F4F8'; g.fill(); g.lineWidth = 14; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#F06292'; g.fillRect(540, ey - 180, 400, 180); g.strokeRect(540, ey - 180, 400, 180); g.strokeStyle = '#C2185B'; g.lineWidth = 6; for (let x = 640; x < 940; x += 100) { g.beginPath(); g.moveTo(x, ey - 180); g.lineTo(x, ey); g.stroke(); } g.restore();
+  if (hit > 0) { g.save(); g.globalAlpha = hit; g.strokeStyle = '#E8302A'; g.lineWidth = 22; g.beginPath(); g.moveTo(640, 830); g.lineTo(700, 910); g.lineTo(650, 970); g.lineTo(715, 1030); g.lineTo(660, 1100); g.stroke(); g.restore(); }
+  if (hit > 0 && hit < 1) { g.save(); g.strokeStyle = '#FFD23A'; g.lineWidth = 14; g.lineCap = 'round'; for (let i = 0; i < 8; i++) { const a = -PI + i * PI / 7; g.beginPath(); g.moveTo(690 + cos(a) * 190, 960 + sin(a) * 150); g.lineTo(690 + cos(a) * 290, 960 + sin(a) * 230); g.stroke(); } g.restore(); }
   vig(g, 0.3, 520, 1300); grain(g, u); }
 
 // ---------- the held x-ray film (a dark film with a white wrist and a red crack) ----------
@@ -65,12 +64,14 @@ export function castFx(g, E, Hh, r, k = 1) {
     g.strokeStyle = 'rgba(120,130,150,0.55)'; g.lineWidth = 0.04 * r; for (let i = 1; i < 4; i++) { g.beginPath(); g.moveTo(-W, -(L * (0.2 * i))); g.lineTo(W, -(L * (0.2 * i) + 0.1 * r)); g.stroke(); } });
 }
 export function bagFx(g, E, Hh, r, k = 1, t = 0) {
-  if (k <= 0) return; frame(g, E, Hh, (L) => { g.globalAlpha = k; g.lineJoin = 'round'; const W = 0.72 * r, top = -(L + 0.75 * r), bot = -L * 0.1;
-    g.beginPath(); g.moveTo(-W * 0.55, bot); g.quadraticCurveTo(-W * 1.15, top * 0.55, -W * 0.8, top); g.quadraticCurveTo(0, top - 0.25 * r + 0.03 * r * sin(t * 3), W * 0.8, top); g.quadraticCurveTo(W * 1.15, top * 0.55, W * 0.55, bot); g.closePath();
-    g.fillStyle = 'rgba(205,235,255,0.42)'; g.fill(); g.lineWidth = 0.07 * r; g.strokeStyle = INK; g.stroke();
-    g.strokeStyle = 'rgba(255,255,255,0.9)'; g.lineWidth = 0.08 * r; g.lineCap = 'round'; g.beginPath(); g.moveTo(-W * 0.62, bot + 0.25 * r); g.quadraticCurveTo(-W * 0.9, top * 0.5, -W * 0.55, top + 0.2 * r); g.stroke();
-    // the tied band at the elbow end
-    g.fillStyle = '#E8473B'; g.beginPath(); g.roundRect(-W * 0.62, bot - 0.1 * r, W * 1.24, 0.2 * r, 0.08 * r); g.fill(); g.lineWidth = 0.05 * r; g.strokeStyle = INK; g.stroke(); });
+  if (k <= 0) return; frame(g, E, Hh, (L) => { g.globalAlpha = k; g.lineJoin = 'round'; const W = 0.8 * r, top = -(L + 0.85 * r), bot = -L * 0.12, wob = 0.03 * r * sin(t * 3);
+    g.beginPath(); g.moveTo(-W * 0.75, bot); g.lineTo(-W * 1.05, bot - 0.2 * r); g.quadraticCurveTo(-W * 1.25, top * 0.55, -W * 0.85, top + 0.1 * r); g.quadraticCurveTo(-W * 0.4, top - 0.2 * r + wob, 0, top - 0.05 * r); g.quadraticCurveTo(W * 0.4, top - 0.2 * r - wob, W * 0.85, top + 0.1 * r);
+    g.quadraticCurveTo(W * 1.25, top * 0.55, W * 1.05, bot - 0.2 * r); g.lineTo(W * 0.75, bot); g.closePath();
+    g.fillStyle = 'rgba(200,236,255,0.5)'; g.fill(); g.lineWidth = 0.07 * r; g.strokeStyle = INK; g.stroke();
+    g.strokeStyle = 'rgba(255,255,255,0.95)'; g.lineWidth = 0.07 * r; g.lineCap = 'round'; g.beginPath(); g.moveTo(-W * 0.85, bot - 0.3 * r); g.quadraticCurveTo(-W * 1.05, top * 0.5, -W * 0.7, top + 0.3 * r); g.stroke();
+    g.lineWidth = 0.04 * r; g.strokeStyle = 'rgba(80,120,150,0.7)'; for (let i = 0; i < 4; i++) { const y = bot - 0.5 * r - i * 0.5 * r; g.beginPath(); g.moveTo(W * 0.3, y); g.lineTo(W * 0.75, y - 0.18 * r); g.stroke(); }
+    // gathered neck at the elbow end, tied with a white twist-tie
+    g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(-W * 0.62, bot - 0.02 * r, W * 1.24, 0.14 * r, 0.06 * r); g.fill(); g.lineWidth = 0.05 * r; g.strokeStyle = INK; g.stroke(); });
 }
 // a towel wrapped over the shoulders, centred at (x, y), width w
 export function towelFx(g, x, y, w, k = 1) {
