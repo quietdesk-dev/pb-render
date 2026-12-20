@@ -62,7 +62,7 @@ function brush(g, x, y, ang, len = 250, w = 36) {
   g.fillStyle = 'rgba(255,255,255,0.7)'; rr(g, -len + 20, -w * 0.2, len * 0.45, 6, 3); g.fill(); g.restore();
 }
 
-export function throatBoard(g, u, o = {}) { const sl = o.slide ?? 0.9, k = ss((u - sl) / 1.5), gag = o.gag ?? 0.1;
+export function throatBoard(g, u, o = {}) { const sl = o.slide ?? 0.9, k = ss((u - sl) / 1.1), gag = o.gag ?? 0.1;
   bg(g, '#6AD0C8', '#1E6E96', 540, 800);
   g.save(); g.translate(0, 18 * sin(u * 1.3)); body(g, u, o);
   // the brush: before k it pokes out of the mouth, then it slides along the pipe and lies in the stomach
@@ -113,3 +113,15 @@ export function bagCard(g, cx, cy, W, k) { if (k <= 0) return; const H = W * 1.1
   g.save(); g.rotate(0.12); const s = W / 330; g.scale(s, s); g.translate(0, 20); g.fillStyle = INK; rr(g, -18, -130, 36, 300, 16); g.fill(); g.fillStyle = '#3AA0E8'; rr(g, -13, -125, 26, 290, 12); g.fill();
   g.fillStyle = INK; rr(g, -34, -190, 68, 90, 14); g.fill(); g.fillStyle = '#F6F8FC'; rr(g, -29, -185, 58, 80, 10); g.fill(); g.fillStyle = '#C8D8F0'; for (let i = 0; i < 5; i++) g.fillRect(-24 + i * 11, -182, 6, 22); g.restore();
   g.restore(); }
+
+// the mouth, front view: a big open mouth, the brush scrubs the tongue then pushes to the very back (o.push = s it starts); a little gag shake at the end
+export function mouthBoard(g, u, o = {}) { const ps = o.push ?? 0.7, k = ss((u - ps) / 0.9), sc = sin(u * 9) * 22 * (1 - k) * (u < ps ? 1 : 0), shake = k > 0.95 ? 7 * sin(u * 45) : 0, sk = o.skin || '#C98A5E';
+  bg(g, '#FF9A7A', '#B8325A', 540, 900); g.save(); g.translate(shake, 0);
+  g.fillStyle = INK; ell(g, 540, 940, 420, 620); g.fill(); g.fillStyle = '#5A0E24'; ell(g, 540, 940, 396, 596); g.fill();   // the open mouth
+  g.fillStyle = '#2A0612'; ell(g, 540, 700, 190, 170); g.fill(); g.fillStyle = '#E8788A'; ell(g, 540, 800, 40, 90); g.fill(); g.fillStyle = INK; g.lineWidth = 5; g.strokeStyle = INK; ell(g, 540, 800, 40, 90); g.stroke();   // the back of the throat + the uvula
+  g.fillStyle = '#F6F2EA'; for (let i = 0; i < 6; i++) { rr(g, 190 + i * 112, 410 - 20 * sin(i / 5 * PI), 100, 120, 26); g.fill(); g.strokeStyle = INK; g.lineWidth = 5; g.stroke(); }   // top teeth
+  g.fillStyle = INK; ell(g, 540, 1180, 330, 300); g.fill(); g.fillStyle = '#E56A80'; ell(g, 540, 1180, 318, 288); g.fill(); g.fillStyle = '#C2485F'; g.fillRect(535, 930, 10, 480); g.fillStyle = 'rgba(255,255,255,0.18)'; ell(g, 440, 1090, 90, 40, -0.3); g.fill();   // the tongue
+  const bx = lerp(760, 560, k) + sc, by = lerp(1210, 1000, k), ang = PI + lerp(-0.1, -0.5, k); g.save(); g.translate(bx, by); g.rotate(ang + PI); g.restore();
+  brush(g, bx, by, PI - 0.05 * (1 - k) + 0.35 * k, 520, 70);
+  if (k > 0.92) { g.strokeStyle = 'rgba(255,255,200,0.85)'; g.lineWidth = 9; g.lineCap = 'round'; for (let i = 0; i < 4; i++) { const a = -PI / 2 + (i - 1.5) * 0.45; g.beginPath(); g.moveTo(540 + 250 * cos(a), 640 + 250 * sin(a)); g.lineTo(540 + 330 * cos(a), 640 + 330 * sin(a)); g.stroke(); } }
+  g.restore(); vig(g, 0.35, 520, 1300); grain(g, u); }

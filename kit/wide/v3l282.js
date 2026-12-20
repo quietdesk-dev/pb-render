@@ -5,7 +5,7 @@
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, clinicSeat, carDriver, carRider, carSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards282.js';
-const ANG = ['bath_m', 'er2_c', 'bed_teen_a', 'bed_door', 'bath_w', 'car_s', 'car_ps', 'er2_w', 'er_adult_b', 'kitchen2_i'];
+const ANG = ['bath_m', 'er2_c', 'bed_teen_a', 'bed_door', 'bath_w', 'car_s', 'car_ps', 'er2_w', 'er_adult_b', 'living_a', 'kitchen2_i'];
 const X = await S0('s282-brushed-tongue-toothbrush', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, beard: null, hair: 'quiff', hairCol: REAL_CAST.guyA.hairCol };
@@ -23,8 +23,8 @@ export default function spec() {
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   const SK = HE.skin;
   // ---- word times ----
-  const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'and') - 0.05, c4 = w(3, 'so') - 0.05, c5 = w(4, 'gags') - 0.05, c6 = w(4, 'slides') - 0.05, c7 = w(5, 'his') - 0.05;
-  const c8 = w(5, 'and') - 0.05, c9 = w(6, 'at') - 0.05, c10 = w(6, 'shows') - 0.05, c11 = w(7, "it's") - 0.05, c12 = w(7, 'to') + 0.1, c13 = w(8, 'back') - 0.05, c14 = w(8, 'who') - 0.3;
+  const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'tonight') - 0.1, c4 = 7.15, c4b = w(3, 'pushing') - 0.05, c5 = w(4, 'gags') - 0.05, c6 = w(4, 'slides') - 0.05, c7 = 14.45;
+  const c8 = w(5, 'and') - 0.05, c9 = w(6, 'at') - 0.05, c10 = w(6, 'shows') - 0.05, c11 = w(7, "it's") - 0.05, c12 = 23.75, c13 = 26.2, c13b = w(8, 'and') - 0.05, c14 = w(8, 'who') - 0.3;
   // ---------- V1 FRAME 0 "This guy brushed his tongue" (bath_m): at the mirror, the brush deep in his mouth, gagging ----------
   const BM = 'bath_m', o1 = PS('eat', { prop: 'brush282', at: -0.5, bites: 3, ex: 'worried' }), p1 = standOn(X, BM, 'mir', 'hero', 'sw282', o1, 1), z1 = X.headZ(p1, 450);
   X.shot(BM, 0, c1, { label: '1 he brushes his tongue (mirror, frame 0)', cam: push(0, c1, p1.hx, p1.hy + 1.15 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-0.3, 'sw282', o1]])], fore: [layer(BM, 'vanity')] });
@@ -34,14 +34,16 @@ export default function spec() {
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw282', o2]], { clipBelow: p2.hy + 0.95 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- V3 "Here's why. He has a big date tonight," (bed_teen_a): on the bed edge, looking at his phone, worried ----------
   const BA = 'bed_teen_a', o3 = PS('phone', { seated: 1, ex: 'worried' }), q3 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw282', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 430);
-  X.shot(BA, c2, c3, { label: '3 a big date tonight (bed edge, on his phone, worried)', cam: push(c2, c3, p3.hx + 0.2 * p3.r, p3.hy + 1.4 * p3.r, z3 * 0.97, 1.05), people: [X.who('me', p3, [[c2 - 1, 'sw282', q3.o]])] });
+  X.shot(BA, c2, c3, { label: '3 a big date tonight (bed edge, on his phone, worried)', cam: push(c2, c3, p3.hx + 0.2 * p3.r, p3.hy + 1.4 * p3.r, z3 * 0.97, 1.05), people: [X.who('me', p3, [[c2 - 1, 'sw282', q3.o], [w(2, 'big') - 0.05, 'sw282', { ...q3.o, ex: 'happy' }]])] });
   // ---------- V4 "and he's scared his breath smells bad." (bed_door): standing, both hands on his cheeks ----------
   const BD = 'bed_door', o4 = PS('handsFace', { ex: 'worried' }), p4 = X.place(BD, 'momHead', 'hero', 'pose', o4, 0.25, 1), z4 = X.headZ(p4, 400);
   X.shot(BD, c3, c4, { label: "4 scared his breath smells bad (hands to his cheeks)", cam: push(c3, c4, p4.hx, p4.hy + 1.5 * p4.r, z4 * 0.97, 1.05),
     people: [{ ...X.who('me', p4, [[c3 - 1, 'sw282', o4]], { clipBelow: pt(BD, 'footTop')[1] }), hideBelow: 'FB' }], fore: [layer(BD, 'foot')] });
   // ---------- V5 "So he scrubs his tongue hard, pushing the brush way to the back." (bath_m): the brush strokes ----------
   const o5 = PS('eat', { prop: 'brush282', at: 0.1, bites: 3, ex: 'worried' }), p5 = standOn(X, BM, 'mir', 'hero', 'sw282', o5, 1), z5 = X.headZ(p5, 470);
-  X.shot(BM, c4, c5, { label: '5 he scrubs his tongue hard (mirror, closer)', cam: push(c4, c5, p5.hx, p5.hy + 1.1 * p5.r, z5 * 0.97, 1.06), people: [X.who('me', p5, [[c4 - 0.2, 'sw282', o5]])], fore: [layer(BM, 'vanity')] });
+  X.shot(BM, c4, c4b, { label: '5 he scrubs his tongue hard (mirror, closer)', cam: push(c4, c4b, p5.hx, p5.hy + 1.1 * p5.r, z5 * 0.97, 1.06), people: [X.who('me', p5, [[c4 - 0.2, 'sw282', o5]])], fore: [layer(BM, 'vanity')] });
+  // ---------- V5b [board] "pushing the brush way to the back." ----------
+  X.board(B.mouthBoard, c4b, c5, { label: '5b board: the brush pushes to the back of his tongue', bg: '#B8325A', diagram: false, o: { push: 0.35, skin: SK }, cam: X.KC(c4b, [[c4b, 540, 960, 1.0], [c5, 540, 975, 1.06]], false) });
   // ---------- V6 "He gags," (bath_w wide): hunched, both hands on his belly ----------
   const BW = 'bath_w', o6 = PS('clutchStomach', { ex: 'pain', at: 0.1 }), p6 = standOn(X, BW, 'mid', 'hero', 'sw282', o6, 1), z6 = X.headZ(p6, 230);
   X.shot(BW, c5, c6, { label: '6 he gags (bathroom wide, hunched)', cam: push(c5, c6, p6.hx, p6.hy + 1.9 * p6.r, z6 * 0.98, 1.03), people: [X.who('me', p6, [[c5 - 0.1, 'sw282', o6]])] });
@@ -64,14 +66,17 @@ export default function spec() {
   X.shot(EB, c11, c12, { label: "12 it's too long to pass (ER bed, the doctor explains)", cam: push(c11, c12, cxD, cyD, zD2, 1.04),
     people: [X.who('doc', pd, [[c11 - 1, 'sw282', oDt]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', pp, [[c11 - 1, 'sw282', o12]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }], fore: [layer(EB, 'mid')] });
   // ---------- V13 [board] "so doctors pull it out through his mouth." ----------
-  X.board(B.scopeBoard, c12, c13, { label: '13 board: a scope grips the brush and pulls it out through his mouth', bg: '#5A3AA8', diagram: false, o: { grab: w(7, 'doctors') - c12 + 0.1, pull: w(7, 'pull') - c12 - 0.1, skin: SK, hair: HE.hairCol, top: CAST.hero.top }, cam: X.KC(c12, [[c12, 540, 960, 1.0], [c13, 540, 985, 1.05]], false) });
-  // ---------- V14 THE PUNCHLINE "Back home, his little brother walks in and asks who took his toothbrush." (kitchen2_i) ----------
-  const KI = 'kitchen2_i', hh = pt(KI, 'islandHead'), clipI = pt(KI, 'islandBack')[1] - 4, tW = w(8, 'who') - 0.2, tA = w(8, 'asks') - 0.15;
-  const o14a = PS('stand', { ex: 'happy' }), o14b = PS('holdUp', { prop: 'bagbrush282', at: 0.05, ex: 'shocked' }), o14c = PS('shrug', { ex: 'curious', at: 0.2 }), o14d = PS('shrug', { ex: 'curious', at: 0.05 });
+  X.board(B.scopeBoard, c12, c13, { label: '13 board: a scope grips the brush and pulls it out through his mouth', bg: '#5A3AA8', diagram: false, o: { grab: w(7, 'doctors') - c12 + 0.25, pull: w(7, 'pull') - c12 + 0.05, skin: SK, hair: HE.hairCol, top: CAST.hero.top }, cam: X.KC(c12, [[c12, 540, 960, 1.0], [c13, 540, 985, 1.05]], false) });
+  // ---------- V14a "Back home," (living_a): on the couch, relieved ----------
+  const LA = 'living_a', o14x = PS('sitCouch', { seated: 1, furn: false, ex: 'happy' }), q14x = seated(LA, 'couchHip', 'hero', 'sw282', o14x, 1), p14x = q14x.p, z14x = X.headZ(p14x, 380);
+  X.shot(LA, c13, c13b, { label: '14a back home (on the couch, relieved)', cam: push(c13, c13b, p14x.hx - 0.4 * p14x.r, p14x.hy + 1.6 * p14x.r, z14x * 0.95, 1.05), people: [X.who('me', p14x, [[c13 - 1, 'sw282', q14x.o]])], fore: [layer(LA, 'table')] });
+  // ---------- V14 THE PUNCHLINE "his little brother walks in and asks who took his toothbrush." (kitchen2_i) ----------
+  const KI = 'kitchen2_i', hh = pt(KI, 'islandHead'), tW = w(8, 'who') - 0.2;
+  const o14a = PS('stand', { ex: 'happy' }), o14b = PS('holdUp', { prop: 'bagbrush282', at: 0.05, ex: 'shocked' }), o14c = PS('shrug', { ex: 'curious', at: 0.2 });
   const pp14 = ppm(KI, 'islandHead'), p14 = X.place(KI, [hh[0] - 40, hh[1] + 170, pp14], 'hero', 'sw282', o14a, 0.25, 1), pB = X.place(KI, [hh[0] + 330, hh[1] + 560, pp14], 'bro', 'sw282', o14c, 0.25, -1), z14 = X.headZ(p14, 255);
   const cx14 = (p14.hx + pB.hx) / 2;
-  X.shot(KI, c13, END, { label: '14 PUNCHLINE: his little brother asks who took his toothbrush (hero holds the bagged brush)', cam: push(c13, END, cx14, p14.hy + 1.2 * p14.r, z14 * 0.97, 1.03),
-    people: [X.who('me', p14, [[c13 - 1, 'sw282', o14a], [tW, 'sw282', o14b]], { clipBelow: clipI }), { ...X.who('bro', pB, [[c13 - 1, 'sw282', o14c]]), yaw: -0.3 }], fore: [layer(KI, 'island'), (g, a, b, t) => B.bagCard(g, cx14, p14.hy - 3.15 * p14.r, 3.2 * p14.r, ss((t - tW - 0.1) / 0.2))] });
+  X.shot(KI, c13b, END, { label: '14 PUNCHLINE: his little brother asks who took his toothbrush (hero holds the bagged brush)', cam: push(c13b, END, cx14, p14.hy + 1.2 * p14.r, z14 * 0.97, 1.03),
+    people: [X.who('me', p14, [[c13b - 1, 'sw282', o14a], [tW, 'sw282', o14b]], { clipBelow: pt(KI, 'islandBack')[1] - 4 }), { ...X.who('bro', pB, [[c13b - 1, 'sw282', o14c]]), yaw: -0.3 }], fore: [layer(KI, 'island'), (g, a, b, t) => B.bagCard(g, cx14, p14.hy - 3.15 * p14.r, 3.2 * p14.r, ss((t - tW - 0.1) / 0.2))] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['tongue', 'er', 'date', 'breath', 'scrubs', 'gags', 'stomach', 'mom', 'toothpaste', 'scan', 'toothbrush', 'pull', 'mouth', 'brother'], yAt: () => 1480 });
   X.sf(w(4, 'gags') + 0.02, 'pop', -11); X.sf(w(4, 'stomach') + 0.05, 'thump', -10); X.sf(w(6, 'toothbrush') - 0.05, 'ding', -13); X.sf(w(7, 'pull') + 0.02, 'pop', -12); X.sf(w(8, 'toothbrush') - 0.02, 'boing', -12);
