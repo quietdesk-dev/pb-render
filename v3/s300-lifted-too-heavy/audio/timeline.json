@@ -1,0 +1,617 @@
+{
+ "s300_001": {
+  "start": 0.0,
+  "end": 3.945,
+  "onsets": [],
+  "text": "This guy lifted so heavy, his eye filled with blood. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.276,
+    0.551
+   ],
+   [
+    "lifted",
+    0.601,
+    0.926
+   ],
+   [
+    "so",
+    1.001,
+    1.176
+   ],
+   [
+    "heavy,",
+    1.251,
+    1.526
+   ],
+   [
+    "his",
+    1.601,
+    1.726
+   ],
+   [
+    "eye",
+    1.801,
+    2.051
+   ],
+   [
+    "filled",
+    2.126,
+    2.376
+   ],
+   [
+    "with",
+    2.401,
+    2.51
+   ],
+   [
+    "blood.",
+    2.601,
+    2.94
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s300_002": {
+  "start": 3.945,
+  "end": 7.795,
+  "onsets": [],
+  "text": "He wants a gym selfie, so he grabs the heaviest weight he owns.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.301,
+    4.376
+   ],
+   [
+    "wants",
+    4.426,
+    4.651
+   ],
+   [
+    "a",
+    4.701,
+    4.751
+   ],
+   [
+    "gym",
+    4.826,
+    5.126
+   ],
+   [
+    "selfie,",
+    5.226,
+    5.626
+   ],
+   [
+    "so",
+    5.701,
+    5.801
+   ],
+   [
+    "he",
+    5.826,
+    5.901
+   ],
+   [
+    "grabs",
+    5.951,
+    6.351
+   ],
+   [
+    "the",
+    6.401,
+    6.451
+   ],
+   [
+    "heaviest",
+    6.526,
+    6.951
+   ],
+   [
+    "weight",
+    7.001,
+    7.201
+   ],
+   [
+    "he",
+    7.226,
+    7.301
+   ],
+   [
+    "owns.",
+    7.351,
+    7.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s300_003": {
+  "start": 7.795,
+  "end": 10.835,
+  "onsets": [],
+  "text": "He holds his breath and pushes with everything he's got.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.176,
+    8.251
+   ],
+   [
+    "holds",
+    8.301,
+    8.601
+   ],
+   [
+    "his",
+    8.626,
+    8.751
+   ],
+   [
+    "breath",
+    8.826,
+    9.126
+   ],
+   [
+    "and",
+    9.176,
+    9.251
+   ],
+   [
+    "pushes",
+    9.326,
+    9.701
+   ],
+   [
+    "with",
+    9.726,
+    9.85
+   ],
+   [
+    "everything",
+    9.901,
+    10.326
+   ],
+   [
+    "he's",
+    10.351,
+    10.5
+   ],
+   [
+    "got.",
+    10.551,
+    10.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s300_004": {
+  "start": 10.835,
+  "end": 14.775,
+  "onsets": [],
+  "text": "The pressure bursts a tiny blood vessel in the back of his eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.351,
+    11.401
+   ],
+   [
+    "pressure",
+    11.451,
+    11.776
+   ],
+   [
+    "bursts",
+    11.851,
+    12.151
+   ],
+   [
+    "a",
+    12.151,
+    12.326
+   ],
+   [
+    "tiny",
+    12.326,
+    12.726
+   ],
+   [
+    "blood",
+    12.801,
+    13.026
+   ],
+   [
+    "vessel",
+    13.076,
+    13.401
+   ],
+   [
+    "in",
+    13.451,
+    13.526
+   ],
+   [
+    "the",
+    13.526,
+    13.576
+   ],
+   [
+    "back",
+    13.626,
+    13.826
+   ],
+   [
+    "of",
+    13.851,
+    13.901
+   ],
+   [
+    "his",
+    13.926,
+    14.051
+   ],
+   [
+    "eye.",
+    14.101,
+    14.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s300_005": {
+  "start": 14.775,
+  "end": 17.795,
+  "onsets": [],
+  "text": "Suddenly, a dark blob blocks the middle of his vision.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Suddenly,",
+    15.102,
+    15.527
+   ],
+   [
+    "a",
+    15.602,
+    15.652
+   ],
+   [
+    "dark",
+    15.727,
+    16.01
+   ],
+   [
+    "blob",
+    16.077,
+    16.402
+   ],
+   [
+    "blocks",
+    16.452,
+    16.802
+   ],
+   [
+    "the",
+    16.852,
+    16.902
+   ],
+   [
+    "middle",
+    16.952,
+    17.152
+   ],
+   [
+    "of",
+    17.177,
+    17.227
+   ],
+   [
+    "his",
+    17.252,
+    17.377
+   ],
+   [
+    "vision.",
+    17.427,
+    17.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s300_006": {
+  "start": 17.795,
+  "end": 20.985,
+  "onsets": [],
+  "text": "An eye doctor sees blood pooled inside his eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    18.177,
+    18.277
+   ],
+   [
+    "eye",
+    18.352,
+    18.577
+   ],
+   [
+    "doctor",
+    18.627,
+    19.002
+   ],
+   [
+    "sees",
+    19.077,
+    19.327
+   ],
+   [
+    "blood",
+    19.402,
+    19.677
+   ],
+   [
+    "pooled",
+    19.752,
+    20.052
+   ],
+   [
+    "inside",
+    20.102,
+    20.477
+   ],
+   [
+    "his",
+    20.502,
+    20.627
+   ],
+   [
+    "eye.",
+    20.677,
+    20.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s300_007": {
+  "start": 20.985,
+  "end": 24.085,
+  "onsets": [],
+  "text": "It takes months for his eye to soak the blood back up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    21.277,
+    21.327
+   ],
+   [
+    "takes",
+    21.377,
+    21.602
+   ],
+   [
+    "months",
+    21.677,
+    21.952
+   ],
+   [
+    "for",
+    22.002,
+    22.102
+   ],
+   [
+    "his",
+    22.127,
+    22.252
+   ],
+   [
+    "eye",
+    22.327,
+    22.577
+   ],
+   [
+    "to",
+    22.627,
+    22.702
+   ],
+   [
+    "soak",
+    22.777,
+    22.96
+   ],
+   [
+    "the",
+    23.027,
+    23.077
+   ],
+   [
+    "blood",
+    23.127,
+    23.352
+   ],
+   [
+    "back",
+    23.402,
+    23.627
+   ],
+   [
+    "up.",
+    23.652,
+    23.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s300_008": {
+  "start": 24.085,
+  "end": 26.145,
+  "onsets": [],
+  "text": "Finally, he can see clearly again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Finally,",
+    24.302,
+    24.802
+   ],
+   [
+    "he",
+    24.877,
+    24.952
+   ],
+   [
+    "can",
+    25.002,
+    25.127
+   ],
+   [
+    "see",
+    25.177,
+    25.327
+   ],
+   [
+    "clearly",
+    25.402,
+    25.752
+   ],
+   [
+    "again.",
+    25.802,
+    26.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s300_009": {
+  "start": 26.145,
+  "end": 29.78,
+  "onsets": [],
+  "text": "And the gym selfie got two likes. One was his mom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    26.502,
+    26.577
+   ],
+   [
+    "the",
+    26.602,
+    26.652
+   ],
+   [
+    "gym",
+    26.702,
+    27.002
+   ],
+   [
+    "selfie",
+    27.077,
+    27.452
+   ],
+   [
+    "got",
+    27.502,
+    27.65
+   ],
+   [
+    "two",
+    27.777,
+    27.952
+   ],
+   [
+    "likes.",
+    28.002,
+    28.42
+   ],
+   [
+    "One",
+    28.752,
+    28.927
+   ],
+   [
+    "was",
+    28.977,
+    29.077
+   ],
+   [
+    "his",
+    29.102,
+    29.227
+   ],
+   [
+    "mom.",
+    29.302,
+    29.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
