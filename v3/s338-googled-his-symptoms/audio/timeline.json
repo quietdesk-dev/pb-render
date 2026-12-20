@@ -1,0 +1,627 @@
+{
+ "s338_001": {
+  "start": 0.0,
+  "end": 3.945,
+  "onsets": [],
+  "text": "This guy googled his symptoms and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "googled",
+    0.551,
+    0.876
+   ],
+   [
+    "his",
+    0.901,
+    1.026
+   ],
+   [
+    "symptoms",
+    1.101,
+    1.526
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "landed",
+    1.701,
+    2.101
+   ],
+   [
+    "in",
+    2.151,
+    2.251
+   ],
+   [
+    "the",
+    2.251,
+    2.301
+   ],
+   [
+    "ER.",
+    2.651,
+    2.901
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s338_002": {
+  "start": 3.945,
+  "end": 7.285,
+  "onsets": [],
+  "text": "He wakes up dizzy, so he searches his symptoms online.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.226,
+    4.301
+   ],
+   [
+    "wakes",
+    4.351,
+    4.551
+   ],
+   [
+    "up",
+    4.576,
+    4.726
+   ],
+   [
+    "dizzy,",
+    4.801,
+    5.101
+   ],
+   [
+    "so",
+    5.176,
+    5.276
+   ],
+   [
+    "he",
+    5.301,
+    5.376
+   ],
+   [
+    "searches",
+    5.451,
+    5.801
+   ],
+   [
+    "his",
+    5.826,
+    5.926
+   ],
+   [
+    "symptoms",
+    5.976,
+    6.351
+   ],
+   [
+    "online.",
+    6.401,
+    6.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s338_003": {
+  "start": 7.285,
+  "end": 9.795,
+  "onsets": [],
+  "text": "The first result says it could be something terrifying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.426,
+    7.476
+   ],
+   [
+    "first",
+    7.551,
+    7.776
+   ],
+   [
+    "result",
+    7.801,
+    8.151
+   ],
+   [
+    "says",
+    8.201,
+    8.376
+   ],
+   [
+    "it",
+    8.401,
+    8.451
+   ],
+   [
+    "could",
+    8.501,
+    8.576
+   ],
+   [
+    "be",
+    8.601,
+    8.676
+   ],
+   [
+    "something",
+    8.726,
+    9.026
+   ],
+   [
+    "terrifying.",
+    9.101,
+    9.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s338_004": {
+  "start": 9.795,
+  "end": 13.955,
+  "onsets": [],
+  "text": "He scrolls for two hours, and every page is scarier than the last.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.076,
+    10.151
+   ],
+   [
+    "scrolls",
+    10.201,
+    10.626
+   ],
+   [
+    "for",
+    10.676,
+    10.776
+   ],
+   [
+    "two",
+    10.851,
+    11.026
+   ],
+   [
+    "hours,",
+    11.076,
+    11.476
+   ],
+   [
+    "and",
+    11.526,
+    11.601
+   ],
+   [
+    "every",
+    11.676,
+    11.92
+   ],
+   [
+    "page",
+    12.001,
+    12.376
+   ],
+   [
+    "is",
+    12.426,
+    12.501
+   ],
+   [
+    "scarier",
+    12.576,
+    13.001
+   ],
+   [
+    "than",
+    13.051,
+    13.126
+   ],
+   [
+    "the",
+    13.151,
+    13.201
+   ],
+   [
+    "last.",
+    13.251,
+    13.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s338_005": {
+  "start": 13.955,
+  "end": 16.715,
+  "onsets": [],
+  "text": "His heart starts racing, and he's sure he's dying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.026,
+    14.126
+   ],
+   [
+    "heart",
+    14.176,
+    14.426
+   ],
+   [
+    "starts",
+    14.476,
+    14.801
+   ],
+   [
+    "racing,",
+    14.851,
+    15.251
+   ],
+   [
+    "and",
+    15.326,
+    15.401
+   ],
+   [
+    "he's",
+    15.426,
+    15.551
+   ],
+   [
+    "sure",
+    15.626,
+    15.776
+   ],
+   [
+    "he's",
+    15.801,
+    15.951
+   ],
+   [
+    "dying.",
+    16.001,
+    16.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s338_006": {
+  "start": 16.715,
+  "end": 20.305,
+  "onsets": [],
+  "text": "He sprints to the ER and gasps, \"I think I'm dying.\"",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.993,
+    17.068
+   ],
+   [
+    "sprints",
+    17.118,
+    17.418
+   ],
+   [
+    "to",
+    17.468,
+    17.518
+   ],
+   [
+    "the",
+    17.543,
+    17.643
+   ],
+   [
+    "ER",
+    17.718,
+    18.193
+   ],
+   [
+    "and",
+    18.218,
+    18.293
+   ],
+   [
+    "gasps,",
+    18.368,
+    18.87
+   ],
+   [
+    "\"I",
+    19.018,
+    19.118
+   ],
+   [
+    "think",
+    19.168,
+    19.318
+   ],
+   [
+    "I'm",
+    19.368,
+    19.518
+   ],
+   [
+    "dying.\"",
+    19.568,
+    19.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s338_007": {
+  "start": 20.305,
+  "end": 23.255,
+  "onsets": [],
+  "text": "The doctor runs every test, and everything is normal.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.468,
+    20.518
+   ],
+   [
+    "doctor",
+    20.568,
+    20.918
+   ],
+   [
+    "runs",
+    20.968,
+    21.193
+   ],
+   [
+    "every",
+    21.243,
+    21.49
+   ],
+   [
+    "test,",
+    21.568,
+    21.868
+   ],
+   [
+    "and",
+    21.918,
+    21.993
+   ],
+   [
+    "everything",
+    22.068,
+    22.518
+   ],
+   [
+    "is",
+    22.568,
+    22.668
+   ],
+   [
+    "normal.",
+    22.743,
+    23.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s338_008": {
+  "start": 23.255,
+  "end": 26.885,
+  "onsets": [],
+  "text": "She asks how much he slept. \"Two hours, in two days.\"",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.368,
+    23.468
+   ],
+   [
+    "asks",
+    23.518,
+    23.818
+   ],
+   [
+    "how",
+    23.868,
+    24.043
+   ],
+   [
+    "much",
+    24.093,
+    24.293
+   ],
+   [
+    "he",
+    24.318,
+    24.393
+   ],
+   [
+    "slept.",
+    24.468,
+    24.85
+   ],
+   [
+    "\"Two",
+    25.268,
+    25.418
+   ],
+   [
+    "hours,",
+    25.468,
+    25.893
+   ],
+   [
+    "in",
+    25.943,
+    26.043
+   ],
+   [
+    "two",
+    26.118,
+    26.268
+   ],
+   [
+    "days.\"",
+    26.318,
+    26.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s338_009": {
+  "start": 26.885,
+  "end": 31.4,
+  "onsets": [],
+  "text": "That night, he googles \"why am I so tired?\" The first result is terrifying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    27.018,
+    27.168
+   ],
+   [
+    "night,",
+    27.218,
+    27.418
+   ],
+   [
+    "he",
+    27.468,
+    27.543
+   ],
+   [
+    "googles",
+    27.593,
+    27.993
+   ],
+   [
+    "\"why",
+    28.093,
+    28.293
+   ],
+   [
+    "am",
+    28.343,
+    28.418
+   ],
+   [
+    "I",
+    28.468,
+    28.568
+   ],
+   [
+    "so",
+    28.643,
+    28.79
+   ],
+   [
+    "tired?\"",
+    28.868,
+    29.35
+   ],
+   [
+    "The",
+    29.668,
+    29.718
+   ],
+   [
+    "first",
+    29.768,
+    30.018
+   ],
+   [
+    "result",
+    30.043,
+    30.418
+   ],
+   [
+    "is",
+    30.468,
+    30.568
+   ],
+   [
+    "terrifying.",
+    30.643,
+    31.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
