@@ -7,7 +7,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, carDriver, standOn, ACTIONS, CAST, joints, quad } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards316.js';
-const ANG = ['living_a', 'bed_teen_a', 'class_a', 'living_w', 'living_v', 'class_b', 'hall_b', 'kitchen_c', 'car_s', 'car_ps', 'clinic_c', 'street_b'];
+const ANG = ['living_a', 'bed_teen_a', 'class_a', 'living_w', 'living_v', 'kitchen_b', 'hall_b', 'kitchen_c', 'car_s', 'car_ps', 'clinic_c', 'street_b'];
 const X = await S0('s316-crossed-his-legs', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyE, hair: 'buzz', beard: null, s: 0.96 };   // a TEEN (class, "his mom takes him"): no beard, no bald head, no glasses
@@ -83,10 +83,10 @@ export default function spec() {
   const SB = 'street_b', o11 = PS('cheer', { ex: 'happy', at: 0.2 }), o11m = PS('stand', { ex: 'happy', sw: 0.5 }), p11 = standOn(X, SB, 'walk', 'hero', 'sw316', o11, 1), z12 = X.headZ(p11, 330), p11m = standOn(X, SB, 'curb', 'mom', 'sw316', o11m, 1); { const sh = 0.9 * p11m.r; p11m.x += sh; p11m.hx += sh; p11m.chest = [p11m.chest[0] + sh, p11m.chest[1]]; p11m.belly = [p11m.belly[0] + sh, p11m.belly[1]]; }
   X.shot(SB, c8, c9, { label: '8 weeks later his foot works again (street: he hops with his fists up, mom smiles beside him)', cam: push(c8, c9, (p11.hx + p11m.hx) / 2, p11.hy + 1.6 * p11.r, z12 * 0.9, 1.05),
     people: [X.who('mom', p11m, [[c8 - 1, 'sw316', o11m]]), X.who('me', p11, [[c8 - 1, 'sw316', o11]])] });
-  // ---------- 9a "Now he sits with both" (class_b): 3/4 from the right, bolt upright at his desk, stiff ----------
-  const CB = 'class_b', o12 = PS('sitCouch', { seated: 1, furn: false, at: 0.1, ex: 'flat', sw: 0, ln: 0.14, hd: -0.08 }), q12 = seated(CB, 'hip', 'hero', 'sw316', o12, 1), p12 = q12.p, z13 = X.headZ(p12, 340);
-  X.shot(CB, c9, c9b, { label: '9a now he sits with both (class, 3/4 view: bolt upright at his desk, stiff)', cam: push(c9, c9b, p12.hx + 0.2 * p12.r, p12.hy + 1.5 * p12.r, z13 * 0.97, 1.04),
-    people: [{ ...X.who('me', p12, [[c9 - 1, 'sw316', q12.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CB, 'mid')] });
+  // ---------- 9a "Now he sits with both" (kitchen_b): at the kitchen table, bolt upright, stiff ----------
+  const KB = 'kitchen_b', o12 = PS('sitCouch', { seated: 1, furn: false, at: 0.1, ex: 'flat', sw: 0, ln: 0.14, hd: -0.08 }), q12 = seated(KB, 'seatHip', 'hero', 'sw316', o12, 1), p12 = q12.p, z13 = X.headZ(p12, 380);
+  X.shot(KB, c9, c9b, { label: '9a now he sits with both (kitchen table: bolt upright, stiff)', cam: push(c9, c9b, p12.hx + 0.2 * p12.r, p12.hy + 1.5 * p12.r, z13 * 0.97, 1.04),
+    people: [X.who('me', p12, [[c9 - 1, 'sw316', q12.o]])] });
   // ---------- 9b THE PUNCHLINE "feet flat on the floor, like a robot." (living_w): on a plain chair on the rug, bolt upright, both feet flat on the floor, BIG ----------
   const o13 = PS('sitChair', { furn: true, at: 0.1, ex: 'flat', sw: 0, hd: -0.05 }), p13 = standOn(X, LW, 'stand', 'hero', 'sw316', o13, 1), z14 = X.headZ(p13, 300);
   X.shot(LW, c9b, END, { label: '9b PUNCHLINE: both feet flat on the floor like a robot (living room: on a chair, bolt upright, stiff, both feet flat on the rug)', cam: push(c9b, END, p13.hx + 0.1 * p13.r, p13.hy + 2.9 * p13.r, z14 * 0.95, 1.03),
