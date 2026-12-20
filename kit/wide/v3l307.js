@@ -50,7 +50,7 @@ export default function spec() {
   X.shot(CS, c6, c6b, { label: '6a his dad drives him to the ER (car: dad at the wheel in profile, hurrying)', cam: push(c6, c6b, pS.hx + 0.9 * pS.r * pS.f, pS.hy + 1.5 * pS.r, z6, 1.04), people: [X.who('dad', pS, [[c6 - 1, qS.act, qS.o]])], fore: [layer(CS, 'console')] });
   // ---------- 6b "with the bag in his lap." (car_ps): the hero in the passenger seat holds up the red chip bag ----------
   const CP = 'car_ps', o7 = PS('holdCup', { prop: 'chipBag307', at: 0.1, ex: 'worried', sw: 0.3 }), q7 = sit(CP, carRider(X, CP, 'hero', 1, 'sw307', o7)), p7 = q7.p, z7 = X.headZ(p7, 300);
-  X.shot(CP, c6b, c7, { label: '6b with the bag in his lap (car: passenger seat, he holds the red chip bag, uneasy)', cam: push(c6b, c7, p7.hx + 0.1 * p7.r, p7.hy + 1.3 * p7.r, z7, 1.04), people: [X.who('me', p7, [[c6b - 1, 'sw307', q7.o]])], fore: [layer(CP, 'console')] });
+  X.shot(CP, c6b, c7, { label: '6b with the bag in his lap (car: passenger seat, he holds the red chip bag, uneasy)', cam: push(c6b, c7, p7.hx + 0.1 * p7.r, p7.hy + 1.3 * p7.r, z7, 1.04), people: [X.who('me', p7, [[c6b - 1, 'sw307', q7.o]])] });
   // ---------- 7 "The doctor looks down his throat and finds a scratch." (clinic_c): he sits on the exam table, mouth open; the doctor holds a penlight ----------
   const CC = 'clinic_c', o8 = PS('sitChair', { seated: 1, furn: false, dangle: 1, at: 0.1, ex: 'worried', mouth: 0.7 }), o8d = PS('docTool', { prop: 'penlight', seated: 1, furn: false, at: 0.1, ex: 'focus' });
   const q8 = seated(CC, 'patHip', 'hero', 'sw307', o8, 1), p8 = q8.p, q8d = seated(CC, 'docHip', 'doc', 'sw307', o8d, -1), pD = q8d.p;
