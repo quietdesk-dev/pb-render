@@ -1,0 +1,617 @@
+{
+ "s305_001": {
+  "start": 0.0,
+  "end": 3.825,
+  "onsets": [],
+  "text": "This guy was always thirsty, and it almost killed him. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "was",
+    0.576,
+    0.701
+   ],
+   [
+    "always",
+    0.776,
+    1.151
+   ],
+   [
+    "thirsty,",
+    1.226,
+    1.651
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "it",
+    1.801,
+    1.851
+   ],
+   [
+    "almost",
+    1.876,
+    2.21
+   ],
+   [
+    "killed",
+    2.301,
+    2.576
+   ],
+   [
+    "him.",
+    2.601,
+    2.76
+   ],
+   [
+    "Here's",
+    3.101,
+    3.351
+   ],
+   [
+    "why.",
+    3.426,
+    3.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s305_002": {
+  "start": 3.825,
+  "end": 7.145,
+  "onsets": [],
+  "text": "He drinks glass after glass of water, and it's never enough.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.126,
+    4.201
+   ],
+   [
+    "drinks",
+    4.251,
+    4.5
+   ],
+   [
+    "glass",
+    4.576,
+    4.926
+   ],
+   [
+    "after",
+    4.976,
+    5.226
+   ],
+   [
+    "glass",
+    5.276,
+    5.601
+   ],
+   [
+    "of",
+    5.626,
+    5.701
+   ],
+   [
+    "water,",
+    5.776,
+    6.051
+   ],
+   [
+    "and",
+    6.126,
+    6.201
+   ],
+   [
+    "it's",
+    6.226,
+    6.351
+   ],
+   [
+    "never",
+    6.426,
+    6.651
+   ],
+   [
+    "enough.",
+    6.701,
+    7.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s305_003": {
+  "start": 7.145,
+  "end": 10.235,
+  "onsets": [],
+  "text": "He runs to the bathroom again and again, even at night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.501,
+    7.576
+   ],
+   [
+    "runs",
+    7.626,
+    7.901
+   ],
+   [
+    "to",
+    7.951,
+    8.001
+   ],
+   [
+    "the",
+    8.026,
+    8.076
+   ],
+   [
+    "bathroom",
+    8.126,
+    8.576
+   ],
+   [
+    "again",
+    8.626,
+    8.901
+   ],
+   [
+    "and",
+    8.926,
+    9.001
+   ],
+   [
+    "again,",
+    9.026,
+    9.38
+   ],
+   [
+    "even",
+    9.501,
+    9.726
+   ],
+   [
+    "at",
+    9.776,
+    9.851
+   ],
+   [
+    "night.",
+    9.901,
+    10.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s305_004": {
+  "start": 10.235,
+  "end": 13.835,
+  "onsets": [],
+  "text": "His mom notices he's lost weight and looks wiped out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    10.551,
+    10.701
+   ],
+   [
+    "mom",
+    10.751,
+    11.026
+   ],
+   [
+    "notices",
+    11.076,
+    11.526
+   ],
+   [
+    "he's",
+    11.551,
+    11.701
+   ],
+   [
+    "lost",
+    11.776,
+    12.101
+   ],
+   [
+    "weight",
+    12.176,
+    12.426
+   ],
+   [
+    "and",
+    12.476,
+    12.551
+   ],
+   [
+    "looks",
+    12.601,
+    12.826
+   ],
+   [
+    "wiped",
+    12.876,
+    13.126
+   ],
+   [
+    "out.",
+    13.176,
+    13.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s305_005": {
+  "start": 13.835,
+  "end": 17.245,
+  "onsets": [],
+  "text": "One morning he's too weak to stand, and he's breathing fast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    14.095,
+    14.245
+   ],
+   [
+    "morning",
+    14.295,
+    14.57
+   ],
+   [
+    "he's",
+    14.62,
+    14.77
+   ],
+   [
+    "too",
+    14.845,
+    15.02
+   ],
+   [
+    "weak",
+    15.07,
+    15.27
+   ],
+   [
+    "to",
+    15.32,
+    15.395
+   ],
+   [
+    "stand,",
+    15.445,
+    15.82
+   ],
+   [
+    "and",
+    15.87,
+    15.945
+   ],
+   [
+    "he's",
+    15.97,
+    16.12
+   ],
+   [
+    "breathing",
+    16.17,
+    16.52
+   ],
+   [
+    "fast.",
+    16.595,
+    17.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s305_006": {
+  "start": 17.245,
+  "end": 19.775,
+  "onsets": [],
+  "text": "His mom drives him straight to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.32,
+    17.445
+   ],
+   [
+    "mom",
+    17.52,
+    17.87
+   ],
+   [
+    "drives",
+    17.92,
+    18.27
+   ],
+   [
+    "him",
+    18.295,
+    18.42
+   ],
+   [
+    "straight",
+    18.495,
+    18.845
+   ],
+   [
+    "to",
+    18.895,
+    18.945
+   ],
+   [
+    "the",
+    18.97,
+    19.07
+   ],
+   [
+    "ER.",
+    19.12,
+    19.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s305_007": {
+  "start": 19.775,
+  "end": 24.605,
+  "onsets": [],
+  "text": "The doctor says his body stopped making insulin. It's type one diabetes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.045,
+    20.095
+   ],
+   [
+    "doctor",
+    20.145,
+    20.47
+   ],
+   [
+    "says",
+    20.545,
+    20.72
+   ],
+   [
+    "his",
+    20.745,
+    20.87
+   ],
+   [
+    "body",
+    20.92,
+    21.27
+   ],
+   [
+    "stopped",
+    21.32,
+    21.67
+   ],
+   [
+    "making",
+    21.72,
+    21.995
+   ],
+   [
+    "insulin.",
+    22.045,
+    22.5
+   ],
+   [
+    "It's",
+    22.87,
+    23.01
+   ],
+   [
+    "type",
+    23.07,
+    23.32
+   ],
+   [
+    "one",
+    23.37,
+    23.545
+   ],
+   [
+    "diabetes.",
+    23.595,
+    24.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s305_008": {
+  "start": 24.605,
+  "end": 27.105,
+  "onsets": [],
+  "text": "A nurse shows him how to check his blood sugar.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    24.67,
+    24.72
+   ],
+   [
+    "nurse",
+    24.77,
+    25.02
+   ],
+   [
+    "shows",
+    25.095,
+    25.32
+   ],
+   [
+    "him",
+    25.345,
+    25.445
+   ],
+   [
+    "how",
+    25.495,
+    25.645
+   ],
+   [
+    "to",
+    25.67,
+    25.72
+   ],
+   [
+    "check",
+    25.77,
+    25.97
+   ],
+   [
+    "his",
+    25.995,
+    26.12
+   ],
+   [
+    "blood",
+    26.17,
+    26.395
+   ],
+   [
+    "sugar.",
+    26.47,
+    26.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s305_009": {
+  "start": 27.105,
+  "end": 30.2,
+  "onsets": [],
+  "text": "That night, he watches a whole movie without getting up once.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    27.245,
+    27.395
+   ],
+   [
+    "night,",
+    27.445,
+    27.67
+   ],
+   [
+    "he",
+    27.72,
+    27.795
+   ],
+   [
+    "watches",
+    27.845,
+    28.17
+   ],
+   [
+    "a",
+    28.22,
+    28.245
+   ],
+   [
+    "whole",
+    28.295,
+    28.52
+   ],
+   [
+    "movie",
+    28.595,
+    28.92
+   ],
+   [
+    "without",
+    28.97,
+    29.245
+   ],
+   [
+    "getting",
+    29.295,
+    29.495
+   ],
+   [
+    "up",
+    29.52,
+    29.67
+   ],
+   [
+    "once.",
+    29.72,
+    30.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
