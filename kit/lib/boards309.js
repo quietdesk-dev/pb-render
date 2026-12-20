@@ -69,3 +69,7 @@ export function tears(g, ex, ey, k, u) { if (k <= 0) return; g.save(); g.fillSty
   for (let i = 0; i < 3; i++) { const ph = (u * 0.9 + i / 3) % 1, x = ex + (i - 1) * 2.4, y = ey + 3 + ph * 16; g.beginPath(); g.moveTo(x, y - 3); g.bezierCurveTo(x + 2.4, y, x + 2.2, y + 2.6, x, y + 2.6); g.bezierCurveTo(x - 2.2, y + 2.6, x - 2.4, y, x, y - 3); g.fill(); g.stroke(); } g.restore(); }
 // a soft blue glow (plate px): the penlight's light, centre x, y, radius r, k 0..1
 export function lightGlow(g, x, y, r, k, u) { if (k <= 0) return; g.save(); const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(150,215,255,${0.85 * k})`); gr.addColorStop(1, 'rgba(150,215,255,0)'); g.fillStyle = gr; g.beginPath(); g.arc(x, y, r * (1 + 0.04 * sin(u * 5)), 0, 7); g.fill(); g.restore(); }
+
+// upright (no rotate in draw; the dyebottle293 pattern that passes the scale check): a small yellow dropper bottle, the nozzle at -y
+export function dyeUp(g) { g.lineJoin = 'round'; g.beginPath(); g.moveTo(-0.4, -9); g.lineTo(0.4, -9); g.lineTo(0.5, -6.6); g.lineTo(-0.5, -6.6); g.closePath(); g.fillStyle = '#F4F6FA'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = INK; g.stroke();
+  g.beginPath(); g.roundRect(-2.7, -6.6, 5.4, 14.6, 1.7); g.fillStyle = '#FFE23A'; g.fill(); g.stroke(); g.fillStyle = '#FFF8EA'; g.fillRect(-2.7, -1.6, 5.4, 5.6); g.fillStyle = '#E8A21A'; g.beginPath(); g.arc(0, 1.2, 1.7, 0, 7); g.fill(); g.stroke(); }
