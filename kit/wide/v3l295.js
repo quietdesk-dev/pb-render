@@ -87,7 +87,7 @@ export default function spec() {
   const KB = 'kitchen_b', o17 = PS('shrug', { seated: 1, furn: false, at: 1.0, hold: 1.8, ex: 'shocked' }), q17 = seated(KB, 'seatHip', 'hero', 'sw295', o17, 1), p17 = q17.p, r17 = p17.r, tb = pt(KB, 'table');
   const ty = tb[1] - 0.08 * r17, zH = X.headZ(p17, 360), zW = 1080 / (4.4 * r17), zV = 1920 / ((ty - p17.hy) + 1.7 * r17), z17 = min(zH, zW, zV), cx17 = p17.hx + 1.15 * r17, cy17 = (p17.hy - 1.3 * r17 + ty + 0.4 * r17) / 2;
   const tL = w(9, 'licked');
-  X.shot(KB, c16, END, { label: '17 PUNCHLINE: at the kitchen table she shrugs, big; the empty plate, the licked-clean knife and the dog standing on the table', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.96], [tL - 0.1, cx17, cy17, z17 * 0.96], [tL + 0.2, cx17 + 0.5 * r17, cy17 - 0.1 * r17, z17 * 1.12], [END, cx17 + 0.5 * r17, cy17 - 0.1 * r17, z17 * 1.15]]),
+  X.shot(KB, c16, END, { label: '17 PUNCHLINE: at the kitchen table she shrugs, big; the empty plate, the licked-clean knife and the dog standing on the table', cam: X.KC(c16, [[c16, cx17, cy17, z17 * 0.96], [tL, cx17, cy17, z17 * 0.96], [tL + 0.25, cx17, cy17, z17 * 1.02], [END, cx17, cy17, z17 * 1.04]]),
     people: [X.who('me', p17, [[c16 - 1, 'sw295', q17.o]])], fore: [layer(KB, 'mid'), (g, a, b, t) => { B.dogOnTable(g, p17.hx + 2.5 * r17, ty - 0.12 * r17, r17 * 1.15, -1, t - c16, ss((t - c16) / 0.2)); B.tableScene(g, p17.hx + 1.05 * r17, ty + 0.02 * r17, r17 * 1.2, t - c16, ss((t - c16) / 0.2)); }] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['knife', 'surgery', 'sandwich', 'grabs', 'blade', 'cut', 'deep', 'finger', 'bend', 'ER', 'cord', 'stitch', 'splint', 'texting', 'dog', 'ate', 'licked', 'clean'], yAt: () => 1480 });
