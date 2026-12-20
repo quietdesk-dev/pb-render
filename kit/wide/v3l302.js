@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards302.js';
-const ANG = ['bed_teen_b', 'bed_teen_a', 'class_a', 'bed_teen_b_dark', 'bed_teen_s_dark', 'bath_m', 'kitchen_c', 'clinic_c', 'living_a'];
+const ANG = ['bed_teen_b', 'bed_teen_s', 'class_a', 'bed_teen_b_dark', 'bed_teen_a_dark', 'bath_m', 'kitchen_b', 'clinic_c', 'living_a'];
 const X = await S0('s302-slept-in-his-smartwatch', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.96 };   // a TEEN (school, class): no beard, no bald head, no glasses
@@ -25,20 +25,22 @@ export default function spec() {
   const wristFx = (p, act, o, t0, hot, glow = true, band = false) => (g, a, b, t) => { const W = J(p, act, o, t0, t, 'WF'), E = J(p, act, o, t0, t, 'EF'), h = typeof hot === 'function' ? hot(t) : hot;
     if (glow) B.glowOn(g, W, E, p.r, t, h); if (band) B.bandageOn(g, W, E, p.r); else B.watchOn(g, W, E, p.r, t, h); };
   // a lying person's hand (the bed body draws the arms folded on the blanket): the point between the chest and the belly of the bed axis
-  const lieHand = (ang, k = 0.55, dy = 0) => { const h = pt(ang, 'lieHead'), c = pt(ang, 'lieChest'); return [c[0] + k * (c[0] - h[0]), c[1] + k * (c[1] - h[1]) + dy]; };
+  // the in-bed body (bed.js) draws the wrists near the chest line: rebuild its arm geometry (a1 ~ down, d2 = the bed axis) to put the watch on the near wrist
+  const lieWrist = (ang, p, act, o, t0, t, sd = 1) => { const h = J(p, act, o, t0, t, 'Hd'), r = p.r, hp = pt(ang, 'lieHead'), cp = pt(ang, 'lieChest'), l = hypot(cp[0] - hp[0], cp[1] - hp[1]) || 1, d2 = [(cp[0] - hp[0]) / l, (cp[1] - hp[1]) / l];
+    let a1 = [0.25 * d2[0], 1 + 0.25 * d2[1]]; const q = hypot(a1[0], a1[1]); a1 = [a1[0] / q, a1[1] / q]; const n1 = [a1[1], -a1[0]], S0 = [h[0] + a1[0] * 0.25 * r, h[1] + 0.95 * r + a1[1] * 0.25 * r];
+    const E = [S0[0] + n1[0] * sd * 1.2 * r + a1[0] * 1.05 * r, S0[1] + n1[1] * sd * 1.2 * r + a1[1] * 1.05 * r], W = [E[0] + a1[0] * 0.3 * r - n1[0] * sd * 0.78 * r, E[1] + a1[1] * 0.3 * r - n1[1] * sd * 0.78 * r]; return [W, E]; };
   // ---- word times ----
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = w(4, "doesn't") - 0.05, c6 = L0(5), c7 = w(5, 'on') - 0.05, c8 = w(6, 'a') - 0.05, c9 = w(6, 'right') - 0.05, c10 = L0(7), c11 = L0(7), c12 = L0(8), c13 = L0(9);
   const tHot = w(3, 'overheat'), tBest = w(9, 'best');
   // ---------- V1 FRAME 0 "This guy slept in his smartwatch" (bed_teen_b): asleep, shoulders + both arms above the blanket, tossing ----------
   const BB = 'bed_teen_b', o1 = PS('lieBed', { ex: 'tired', sw: 0.9 }), p1 = X.place(BB, 'lieHead', 'hero', 'sw302', o1, 0.25, 1), z1 = X.headZ(p1, 420);
-  const hand1 = lieHand(BB, 0.5, 20);
   X.shot(BB, 0, c1, { label: '1 he sleeps in his smartwatch (frame 0: in bed, tossing, the watch on his wrist)', cam: push(0, c1, p1.hx + 1.0 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05),
     people: [{ ...X.who('me', p1, [[-1, 'sw302', o1]], { clipBelow: p1.hy + 1.5 * p1.r }), front: true }],
-    fore: [layer(BB, 'blanket'), (g, a, b, t) => B.watchOn(g, [hand1[0] + 0.35 * p1.r, hand1[1]], [hand1[0] - 0.4 * p1.r, hand1[1] - 0.05 * p1.r], p1.r, t, 0)] });
+    fore: [layer(BB, 'blanket'), (g, a, b, t) => { const [W, E] = lieWrist(BB, p1, 'sw302', o1, -1, t, 1); B.watchOn(g, W, E, p1.r, t, 0); }] });
   // ---------- V2 "and woke up burned." (bed_teen_a): on the bed edge he shakes his wrist, the watch glows red, steam ----------
-  const BA = 'bed_teen_a', o2 = PS('winceHand', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q2 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw302', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 400);
+  const BA = 'bed_teen_s', o2 = PS('winceHand', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q2 = seated(BA, 'seat', 'hero', 'sw302', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 400);
   X.shot(BA, c1, c2, { label: '2 and woke up burned (bed edge: he shakes his wrist, the watch glows red)', cam: push(c1, c2, p2.hx + 0.3 * p2.r, p2.hy + 1.5 * p2.r, z2 * 0.97, 1.05),
-    people: [X.who('me', p2, [[c1 - 1, 'sw302', q2.o]])], fore: [layer(BA, 'mid'), wristFx(p2, 'sw302', q2.o, c1 - 1, (t) => 0.5 + 0.5 * ss((t - c1) / 0.5))] });
+    people: [X.who('me', p2, [[c1 - 1, 'sw302', q2.o]])], fore: [wristFx(p2, 'sw302', q2.o, c1 - 1, (t) => 0.5 + 0.5 * ss((t - c1) / 0.5))] });
   // ---------- V3 "He never takes it off," (class_a): at his desk, proudly pointing, the watch on his wrist ----------
   const CA = 'class_a', o3 = PS('point', { seated: 1, furn: false, at: 0.15, ex: 'happy' }), q3 = seated(CA, 'hip', 'hero', 'sw302', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 380);
   X.shot(CA, c2, c3, { label: '3 he never takes it off (class: at his desk, proudly pointing, the watch on his wrist)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
@@ -47,14 +49,13 @@ export default function spec() {
   X.board(B.batteryBoard, c3, c4, { label: '4 board: the watch cutaway, the battery goes green -> yellow -> red, heat waves, a thermometer climbs', bg: '#7A1A22', diagram: false, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- V5 "He's in such a deep sleep," (bed_teen_b_dark): wide, asleep, a faint glow at his wrist ----------
   const BD = 'bed_teen_b_dark', o5 = PS('lieBed', { ex: 'tired', sw: 0.05 }), p5 = X.place(BD, 'lieHead', 'hero', 'sw302', o5, 0.25, 1), z5 = X.headZ(p5, 270);
-  const hand5 = lieHand(BD, 0.5, 20);
   X.shot(BD, c4, c5, { label: '5 deep sleep (night, wide: asleep under the blanket, a faint glow at his wrist)', cam: push(c4, c5, p5.hx + 2.6 * p5.r, p5.hy + 1.4 * p5.r, z5 * 0.97, 1.05),
     people: [{ ...X.who('me', p5, [[c4 - 1, 'sw302', o5]], { clipBelow: p5.hy + 1.5 * p5.r }), front: true }],
-    fore: [layer(BD, 'blanket'), (g, a, b, t) => { const W = [hand5[0] + 0.35 * p5.r, hand5[1]], E = [hand5[0] - 0.4 * p5.r, hand5[1] - 0.05 * p5.r]; B.glowOn(g, W, E, p5.r, t, 0.45, false); B.watchOn(g, W, E, p5.r, t, 0.35); }] });
+    fore: [layer(BD, 'blanket'), (g, a, b, t) => { const [W, E] = lieWrist(BD, p5, 'sw302', o5, c4 - 1, t, 1); B.glowOn(g, W, E, p5.r, t, 0.45, false); B.watchOn(g, W, E, p5.r, t, 0.35); }] });
   // ---------- V6 [board] "he doesn't feel it at first." ----------
   X.board(B.wristBoard, c5, c6, { label: "6 board: the sleeping wrist at night, the watch glows hotter, he doesn't stir", bg: '#12123A', diagram: false, o: { skin: SK }, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 975, 1.05]], false) });
   // ---------- V7 "He wakes up to a burning pain" (bed_teen_s_dark): on the bed edge in the dark, startled awake ----------
-  const BS = 'bed_teen_s_dark', o7 = PS('shocked', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q7 = seated(BS, 'seat', 'hero', 'sw302', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 380);
+  const BS = 'bed_teen_a_dark', o7 = PS('shocked', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q7 = seated(BS, X.proj(BS, [-0.3, 0.54, -1.08]), 'hero', 'sw302', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 380);
   X.shot(BS, c6, c7, { label: '7 he wakes up to a burning pain (night, on the bed edge, startled)', cam: push(c6, c7, p7.hx + 0.2 * p7.r, p7.hy + 1.6 * p7.r, z7 * 0.97, 1.05),
     people: [X.who('me', p7, [[c6 - 1, 'sw302', q7.o]])], fore: [wristFx(p7, 'sw302', q7.o, c6 - 1, 0.8)] });
   // ---------- V8 "on his wrist." (bath_m): at the sink, running water over the sore wrist, the watch glowing ----------
@@ -64,9 +65,9 @@ export default function spec() {
   // ---------- V9 [board] "a big blister has formed" ----------
   X.board(B.blisterBoard, c8, c9, { label: '9 board: the wrist with the watch lifted away, a big blister under it', bg: '#D86A5A', diagram: false, o: { skin: SK }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
   // ---------- V10 "right under the watch." (kitchen_c): at the table he holds up the watch he took off ----------
-  const KC = 'kitchen_c', o10 = PS('holdUp', { prop: 'watch302', seated: 1, furn: false, at: 0.1, ex: 'worried' }), q10 = seated(KC, 'seatHip', 'hero', 'sw302', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 400);
+  const KC = 'kitchen_b', o10 = PS('holdUp', { prop: 'watch302', seated: 1, furn: false, at: 0.1, ex: 'worried' }), q10 = seated(KC, 'seatHip', 'hero', 'sw302', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 400);
   X.shot(KC, c9, c10, { label: '10 right under the watch (kitchen table: he holds up the watch he took off)', cam: push(c9, c10, p10.hx + 0.5 * p10.r, p10.hy + 1.4 * p10.r, z10 * 0.97, 1.05),
-    people: [X.who('me', p10, [[c9 - 1, 'sw302', q10.o]])], fore: [layer(KC, 'mid')] });
+    people: [X.who('me', p10, [[c9 - 1, 'sw302', q10.o]])], fore: [] });
   // ---------- V11 "The doctor says it's a burn, and the watch has to go back." (clinic_c): he sits, the bandaged wrist; the doctor talks ----------
   const KL = 'clinic_c', o11 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), o11d = PS('talk', { seated: 1, furn: false, beats: [0.3, 1.2, 2.2], ex: 'neutral' }), q11 = seated(KL, 'patHip', 'hero', 'sw302', o11, 1), q11d = seated(KL, 'docHip', 'doc', 'sw302', o11d, -1), pP = q11.p, pDc = q11d.p;
   const z11 = min(X.headZ(pP, 320), 1080 / (abs(pDc.hx - pP.hx) + 4.6 * pP.r)), cx11 = (pP.hx - pP.r + pDc.hx + pDc.r) / 2, cy11 = (pP.hy + pDc.hy) / 2 + 1.0 * pP.r;
@@ -76,8 +77,8 @@ export default function spec() {
   X.board(B.recallBoard, c12, c13, { label: '12 board: a news-style RECALLED card, a warning triangle, a generic watch, BURN HAZARD', bg: '#B5121B', diagram: false, cam: X.KC(c12, [[c12, 540, 960, 1.0], [c13, 540, 975, 1.05]], false) });
   // ---------- V13 THE PUNCHLINE "His watch says he had the best sleep of his life." (living_a): on the couch, BIG, a bandaged wrist, reading the app; a ring: SLEEP SCORE 100 BEST EVER ----------
   const LA = 'living_a', o13 = PS('phone', { seated: 1, furn: false, at: 0.1, ex: 'flat' }), q13 = seated(LA, 'couchHip', 'hero', 'sw302', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 300), r13 = p13.r;
-  const cx13 = p13.hx - 0.2 * r13, cy13 = p13.hy + 0.9 * r13;
-  const ring = (g, a, b, t) => { const k = ss((t - (tBest - 0.1)) / 0.3); B.scoreRing(g, p13.hx - p13.f * 3.1 * r13 + 0 * r13, p13.hy + 1.0 * r13, 1.55 * r13, k, t); };
+  const cx13 = p13.hx - 1.0 * r13, cy13 = p13.hy + 0.9 * r13;
+  const ring = (g, a, b, t) => { const k = ss((t - (tBest - 0.1)) / 0.3); B.scoreRing(g, cx13 - 1.9 * r13, p13.hy + 0.7 * r13, 1.45 * r13, k, t); };
   const band13 = (g, a, b, t) => { const W = J(p13, 'sw302', q13.o, c13 - 1, t, 'WB'), E = J(p13, 'sw302', q13.o, c13 - 1, t, 'EB'); B.bandageOn(g, W, E, r13); };
   X.shot(LA, c13, END, { label: '13 PUNCHLINE: on the couch he reads his phone, big, a bandaged wrist; a ring: SLEEP SCORE 100 BEST EVER', cam: X.KC(c13, [[c13, cx13, cy13, z13 * 0.96], [END, cx13, cy13, z13 * 1.0]]),
     people: [X.who('me', p13, [[c13 - 1, 'sw302', q13.o]])], fore: [layer(LA, 'table'), band13, ring] });

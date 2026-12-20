@@ -16,13 +16,11 @@ const bgf = (g, c0, c1, cx = 540, cy = 900) => { g.fillStyle = rad(g, cx, cy, 80
 const HOT = (k) => { const a = [[70, 190, 90], [250, 200, 50], [235, 60, 40]], f = cl(k) * 2, i = min(1, Math.floor(f)), q = f - i, A = a[i], B = a[i + 1]; return `rgb(${Math.round(lerp(A[0], B[0], q))},${Math.round(lerp(A[1], B[1], q))},${Math.round(lerp(A[2], B[2], q))})`; };
 
 // ---------- the held watch (S10: the watch he took off): a square face on a strap loop, upright ----------
-addProp('watch302', 9, 'h', { rot: 0, use: [0, 0], draw(g) {
-  g.lineJoin = 'round'; g.lineWidth = 0.45; g.strokeStyle = '#120E18';
-  g.beginPath(); g.roundRect(-2.1, -7.2, 4.2, 14.4, 1.3); g.fillStyle = '#3A3F4C'; g.fill(); g.stroke();
-  g.beginPath(); g.roundRect(-1.2, -6.4, 2.4, 12.8, 0.8); g.fillStyle = '#242832'; g.fill();
-  g.beginPath(); g.roundRect(-3.4, -3.4, 6.8, 6.8, 1.6); g.fillStyle = '#1B1E26'; g.fill(); g.stroke();
-  g.beginPath(); g.roundRect(-2.7, -2.7, 5.4, 5.4, 1.1); g.fillStyle = '#FF7A3D'; g.fill();
-  g.fillStyle = '#FFE9C8'; g.fillRect(-1.5, -0.35, 3, 0.7); g.fillRect(-0.35, -1.7, 0.7, 2.4); } });
+addProp('watch302', 3.4, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) {
+  g.lineJoin = 'round'; g.lineWidth = 0.4; g.strokeStyle = '#120E18';
+  g.beginPath(); g.ellipse(0, 0.2, 1.9, 2.3, 0, 0, 7); g.lineWidth = 1.5; g.strokeStyle = '#120E18'; g.stroke(); g.lineWidth = 0.9; g.strokeStyle = '#4A5160'; g.stroke();
+  g.lineWidth = 0.4; g.strokeStyle = '#120E18'; g.beginPath(); g.roundRect(-1.5, -3.1, 3.0, 2.8, 0.6); g.fillStyle = '#1B1E26'; g.fill(); g.stroke();
+  g.beginPath(); g.roundRect(-1.15, -2.8, 2.3, 2.2, 0.4); g.fillStyle = '#FF7A3D'; g.fill(); g.fillStyle = '#FFE9C8'; g.fillRect(-0.15, -2.4, 0.3, 1.0); g.fillRect(-0.15, -1.5, 0.8, 0.3); } });
 
 // ---------- wrist overlays: W = wrist point, E = elbow point (world plate px), r = head radius ----------
 const wr = (W, E) => { const a = atan2(W[1] - E[1], W[0] - E[0]); return { a, cx: lerp(W[0], E[0], 0.1), cy: lerp(W[1], E[1], 0.1) }; };
