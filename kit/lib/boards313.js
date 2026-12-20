@@ -11,7 +11,7 @@ const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
 const ell = (g, x, y, a, b, r = 0) => { g.beginPath(); g.ellipse(x, y, a, b, r, 0, 7); };
 
 // ---------- props ----------
-addProp('charger313', 4.6, 'h', { rot: -PI / 2, use: [-1, 0], band: 2, draw(g) {
+addProp('charger313', 7.5, 'h', { rot: -PI / 2, use: [-1, 0], band: 2, draw(g) {
   g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineWidth = 0.38; g.strokeStyle = INK;
   g.beginPath(); g.moveTo(-4.5, 0); g.bezierCurveTo(-6.2, 0.5, -6.6, 3.2, -9.4, 3.4); g.lineWidth = 0.9; g.stroke(); g.strokeStyle = '#F4F1E6'; g.lineWidth = 0.55; g.stroke();   // the cable stub
   g.lineWidth = 0.38; g.strokeStyle = INK;
@@ -20,7 +20,7 @@ addProp('charger313', 4.6, 'h', { rot: -PI / 2, use: [-1, 0], band: 2, draw(g) {
   g.fillStyle = '#E2573F'; g.fillRect(-4.1, 0.9, 5.6, 0.9);                                                               // a red stripe
   for (const y of [-1.4, 1.4]) { g.beginPath(); g.roundRect(2, y - 0.35, 3, 0.7, 0.2); g.fillStyle = '#C9CED6'; g.fill(); g.stroke(); }   // two prongs
 } });
-addProp('chargerOld313', 4.6, 'h', { rot: -PI / 2, use: [-1, 0], band: 2, draw(g) {
+addProp('chargerOld313', 7.5, 'h', { rot: -PI / 2, use: [-1, 0], band: 2, draw(g) {
   g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineCap = 'round'; g.lineWidth = 0.38; g.strokeStyle = INK;
   g.beginPath(); g.moveTo(-4.5, 0); g.bezierCurveTo(-6.0, 0.4, -6.4, 2.2, -7.2, 2.6); g.lineWidth = 0.9; g.stroke(); g.strokeStyle = '#F4F1E6'; g.lineWidth = 0.55; g.stroke();   // the cable breaks off
   g.strokeStyle = '#D9822B'; g.lineWidth = 0.28; for (const dy of [-0.35, 0, 0.35]) { g.beginPath(); g.moveTo(-7.2, 2.6 + dy * 0.6); g.lineTo(-8.5 - dy, 3.7 + dy * 2.2); g.stroke(); }   // frayed copper strands
@@ -77,6 +77,26 @@ export function chargerBoard(g, u, o = {}) {
     g.restore(); g.lineWidth = 16; g.strokeStyle = INK; rr(g, 190, 560, 700, 720, 70); g.globalAlpha = 1 - open; g.stroke(); g.globalAlpha = 1; }
   g.restore();
   vig(g, 0.3, 540, 1000); grain(g, u); }
+
+// ---------- board 2: the jolt runs up his arm ----------
+export function armBoard(g, u, o = {}) {
+  const skin = o.skin || '#8A5A3C', tee = o.tee || '#E0B23A';
+  g.fillStyle = rad(g, 540, 900, 80, 1350, [[0, '#4A2F8C'], [1, '#150E33']]); g.fillRect(0, 0, 1080, 1920);
+  const k = ss(u / 0.3), hand = [720, 1480], wr = [690, 1300], el = [560, 960], sh = [430, 560];
+  g.save(); g.translate(540, 960); g.scale(0.92 + 0.08 * k, 0.92 + 0.08 * k); g.translate(-540, -960);
+  const limb = (pts, col, wd) => { g.lineCap = 'round'; g.lineJoin = 'round'; g.strokeStyle = INK; g.lineWidth = wd + 18; g.beginPath(); pts.forEach((p, i) => (i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]))); g.stroke(); g.strokeStyle = col; g.lineWidth = wd; g.stroke(); };
+  limb([wr, el], skin, 150); limb([el, sh], skin, 170); limb([[el[0] - 6, el[1] - 20], sh, [sh[0] - 50, sh[1] - 140]], tee, 210);   // forearm, upper arm, the sleeve up top
+  // the fist holding a yellow plug (prongs down) with a cord
+  g.strokeStyle = INK; g.lineWidth = 36; g.beginPath(); g.moveTo(hand[0] + 10, hand[1] + 40); g.bezierCurveTo(hand[0] + 60, hand[1] + 240, 900, 1700, 880, 1860); g.stroke(); g.strokeStyle = '#F4F1E6'; g.lineWidth = 20; g.stroke();
+  rr(g, hand[0] - 90, hand[1] - 70, 190, 170, 30); g.fillStyle = '#FFC933'; g.fill(); g.lineWidth = 12; g.strokeStyle = INK; g.stroke(); g.fillStyle = '#E2573F'; g.fillRect(hand[0] - 78, hand[1] + 40, 166, 26);
+  for (const dx of [-45, 45]) { rr(g, hand[0] + dx - 14, hand[1] - 150, 28, 90, 6); g.fillStyle = '#C9CED6'; g.fill(); g.stroke(); }
+  rr(g, wr[0] - 100, wr[1] - 60, 160, 150, 60); g.fillStyle = skin; g.fill(); g.stroke();   // the hand
+  // the jolt: a steady zigzag up the arm with a travelling glow (no flashing)
+  const pts = [[hand[0], hand[1] - 60], wr, el, sh], kk = ss((u - 0.2) / 0.4);
+  if (kk > 0) { g.save(); g.globalAlpha = kk; for (let i = 0; i + 1 < pts.length; i++) bolt(g, pts[i][0], pts[i][1], pts[i + 1][0], pts[i + 1][1], u, 6, 46, 16, '#FFD84A', '#FFFFFF'); g.restore();
+    const ph = (u * 0.9) % 1, seg = Math.min(2, Math.floor(ph * 3)), q = ph * 3 - seg, gx = lerp(pts[seg][0], pts[seg + 1][0], q), gy = lerp(pts[seg][1], pts[seg + 1][1], q);
+    g.fillStyle = rad(g, gx, gy, 0, 110, [[0, 'rgba(255,240,150,0.95)'], [1, 'rgba(255,200,60,0)']]); g.fillRect(gx - 120, gy - 120, 240, 240); }
+  g.restore(); vig(g, 0.3, 540, 1000); grain(g, u); }
 
 // ---------- overlays (plate px) ----------
 export function cordFx(g, a, b, sag, k = 1, col = '#F4F1E6') {   // a cord arc from a to b hanging down by sag
