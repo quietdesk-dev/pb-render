@@ -16,10 +16,8 @@ export default function spec() {
   const { w } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
-  // fr: frame the BENT body: the box of head, wrists and ankles at pose time tl (act-local s), with the feet at fy; kz = zoom factor
-  const fr = (p, o, tl, fy, kz = 1) => { const pts = ['Hd', 'WF', 'WB', 'AF', 'AB', 'KF'].map((n) => X.jointAt(p, 'pose', tl, o, n)); let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9; pts.forEach(([x, y]) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); });
-    console.log('P280 fr', JSON.stringify({ px: p.x | 0, hx: p.hx | 0, py: p.y | 0, hy: p.hy | 0, r: p.r | 0, f: p.f, sc: p.sc, fy: fy | 0, pts: pts.map((q) => q.map((v) => v | 0)) }));
-    x0 = Math.min(x0, p.x) - 1.5 * p.r; x1 = Math.max(x1, p.x) + 1.5 * p.r; y0 -= 1.3 * p.r; y1 = Math.max(y1, fy) + 0.2 * p.r; return { x: (x0 + x1) / 2, y: (y0 + y1) / 2, z: Math.min(1.6, 1500 / (y1 - y0), 980 / (x1 - x0)) * kz }; };
+  // fr: frame the bent person by the real head joint (Hd) at pose time tl: the head in the upper third, the hips under it; hd = head px wide on screen; dx = extra shift (head radii, + = ahead)
+  const fr = (p, o, tl, fy, hd = 300, dx = 0) => { const H = X.jointAt(p, 'pose', tl, o, 'Hd'), z = X.headZ(p, hd); return { x: (H[0] + p.x) / 2 + dx * p.r * p.f, y: H[1] + 2.0 * p.r, z }; };
   const still = (t0, t1, c, k0 = 0.97, k1 = 1.04) => X.KC(t0, [[t0, c.x, c.y, c.z * k0], [t1, c.x, c.y, c.z * k1]]);
   // follow a walker: the camera x moves with him (a slow tracking move, not a pan between places)
   const trail = (p, o, ts, t0, t1, c, k = 0.85) => X.KC(t0, Array.from({ length: 8 }, (_, j) => { const t = t0 + (t1 - t0) * j / 7, dx = (ACTIONS.pose(Math.max(0, t - ts), o).dx || 0) * p.sc * p.f; return [t, Math.max(540 / (c.z * k), Math.min(1620 - 540 / (c.z * k), c.x + dx)), c.y, c.z * k]; }));
@@ -65,7 +63,7 @@ export default function spec() {
   X.shot(SC, c12, c13, { label: '13 a week, bent in half, walking', cam: trail(p13, o13, c12 - 0.3, c12, c13, c13c, 0.85), people: [X.who('me', p13, [[c12 - 0.3, 'pose', o13]])] });
   // ---- V14 THE GAG "Down there, he finds everything he ever lost under the couch." (living_a): bendOver, hands to the floor; the lost things pop out BIG above the caption ----
   const LA = 'living_a', o14 = PS('bendOver', { at: 0, ex: 'happy' }), p14 = standOn(X, LA, 'stand', 'hero', 'pose', PS('stand'), 1), f14 = pt(LA, 'standFeet')[1];
-  const cg = fr(p14, o14, 1.2, f14, 0.95), zG = cg.z, camY = cg.y + 120 / zG;   // the body stays big on the left/top; the floor + the items sit in the lower half above the caption row (1480)
+  const cg = fr(p14, o14, 1.2, f14, 300, -0.3), zG = cg.z, camY = cg.y + 120 / zG;   // the body stays big on the left/top; the floor + the items sit in the lower half above the caption row (1480)
   const s3 = 3.3 / zG, P0 = [[-150, 8], [-70, 24], [20, 4], [110, 26], [190, 6]], T0 = [[600, 1075], [830, 1075], [975, 1090], [700, 1290], [920, 1290]];   // item i lands at screen T0[i] (px); each call is clipped to its own cell
   const items = (g, a, b, t) => T0.forEach(([tx, ty], i) => { const ax = cg.x + (tx - 540) / zG, ay = camY + (ty - 960) / zG; g.save(); g.beginPath(); g.rect(ax - 125 / zG, ay - 125 / zG, 250 / zG, 250 / zG); g.clip(); B.itemsUnder(g, ax - P0[i][0] * s3, ay - P0[i][1] * s3, s3, t, tFind + 0.1 + (0 - i) * 0 , 0.33); g.restore(); });
   X.shot(LA, c13, END, { label: '14 gag: he finds everything he lost under the couch', cam: X.KC(c13, [[c13, cg.x, camY, zG * 0.98], [END, cg.x, camY, zG * 1.02]]), people: [X.who('me', p14, [[c13 - 0.1, 'pose', PS('stand')], [c13 + 0.1, 'pose', o14]])], fore: [layer(LA, 'table'), items] });
