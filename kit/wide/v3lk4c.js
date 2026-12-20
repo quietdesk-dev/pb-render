@@ -3,6 +3,7 @@
 import { S0, pt, ppm, layer, regPlate, standOn, CAST, PL } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { couchLie } from '../lib/bed.js';
+import '../lib/boards326.js';   // the box326 / box326b props
 const ANG = ['living_a', 'bed_teen_b', 'bath_w', 'kitchen_c', 'er2_a'];
 const X = await S0('s326-took-cold-medicine', ANG, { K4: true });
 CAST.hero = { ...REAL_CAST.guyA, kind: 'hoodie', top: '#E8704A', pants: '#2F3A5A', s: 0.97 };
