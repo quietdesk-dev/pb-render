@@ -1,0 +1,572 @@
+{
+ "s314_001": {
+  "start": 0.0,
+  "end": 3.495,
+  "onsets": [],
+  "text": "This girl wore a tight ponytail and lost her hair. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "wore",
+    0.551,
+    0.726
+   ],
+   [
+    "a",
+    0.776,
+    0.826
+   ],
+   [
+    "tight",
+    0.901,
+    1.11
+   ],
+   [
+    "ponytail",
+    1.201,
+    1.801
+   ],
+   [
+    "and",
+    1.826,
+    1.901
+   ],
+   [
+    "lost",
+    1.951,
+    2.201
+   ],
+   [
+    "her",
+    2.226,
+    2.301
+   ],
+   [
+    "hair.",
+    2.351,
+    2.67
+   ],
+   [
+    "Here's",
+    2.826,
+    3.076
+   ],
+   [
+    "why.",
+    3.151,
+    3.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s314_002": {
+  "start": 3.495,
+  "end": 6.875,
+  "onsets": [],
+  "text": "She pulls her hair back as hard as she can, every single day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.876,
+    3.951
+   ],
+   [
+    "pulls",
+    4.001,
+    4.226
+   ],
+   [
+    "her",
+    4.251,
+    4.326
+   ],
+   [
+    "hair",
+    4.376,
+    4.551
+   ],
+   [
+    "back",
+    4.601,
+    4.801
+   ],
+   [
+    "as",
+    4.826,
+    4.926
+   ],
+   [
+    "hard",
+    5.001,
+    5.251
+   ],
+   [
+    "as",
+    5.276,
+    5.326
+   ],
+   [
+    "she",
+    5.376,
+    5.451
+   ],
+   [
+    "can,",
+    5.526,
+    5.826
+   ],
+   [
+    "every",
+    5.901,
+    6.151
+   ],
+   [
+    "single",
+    6.226,
+    6.551
+   ],
+   [
+    "day.",
+    6.601,
+    6.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s314_003": {
+  "start": 6.875,
+  "end": 9.225,
+  "onsets": [],
+  "text": "By afternoon, her scalp is sore.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    7.276,
+    7.426
+   ],
+   [
+    "afternoon,",
+    7.476,
+    8.051
+   ],
+   [
+    "her",
+    8.101,
+    8.176
+   ],
+   [
+    "scalp",
+    8.251,
+    8.576
+   ],
+   [
+    "is",
+    8.601,
+    8.676
+   ],
+   [
+    "sore.",
+    8.751,
+    9.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s314_004": {
+  "start": 9.225,
+  "end": 11.035,
+  "onsets": [],
+  "text": "She even sleeps in the ponytail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    9.326,
+    9.401
+   ],
+   [
+    "even",
+    9.426,
+    9.651
+   ],
+   [
+    "sleeps",
+    9.751,
+    10.101
+   ],
+   [
+    "in",
+    10.151,
+    10.251
+   ],
+   [
+    "the",
+    10.251,
+    10.301
+   ],
+   [
+    "ponytail.",
+    10.351,
+    10.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s314_005": {
+  "start": 11.035,
+  "end": 13.915,
+  "onsets": [],
+  "text": "Little hairs start breaking along her hairline.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Little",
+    11.401,
+    11.601
+   ],
+   [
+    "hairs",
+    11.651,
+    11.926
+   ],
+   [
+    "start",
+    11.976,
+    12.201
+   ],
+   [
+    "breaking",
+    12.251,
+    12.526
+   ],
+   [
+    "along",
+    12.576,
+    12.826
+   ],
+   [
+    "her",
+    12.851,
+    12.926
+   ],
+   [
+    "hairline.",
+    12.976,
+    13.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s314_006": {
+  "start": 13.915,
+  "end": 16.055,
+  "onsets": [],
+  "text": "Her hairline starts to move back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    14.202,
+    14.302
+   ],
+   [
+    "hairline",
+    14.352,
+    14.827
+   ],
+   [
+    "starts",
+    14.877,
+    15.202
+   ],
+   [
+    "to",
+    15.252,
+    15.302
+   ],
+   [
+    "move",
+    15.352,
+    15.577
+   ],
+   [
+    "back.",
+    15.627,
+    15.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s314_007": {
+  "start": 16.055,
+  "end": 20.185,
+  "onsets": [],
+  "text": "The dermatologist says the pulling hurts the roots, and it can become permanent.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.352,
+    16.402
+   ],
+   [
+    "dermatologist",
+    16.452,
+    17.352
+   ],
+   [
+    "says",
+    17.402,
+    17.652
+   ],
+   [
+    "the",
+    17.702,
+    17.752
+   ],
+   [
+    "pulling",
+    17.827,
+    18.152
+   ],
+   [
+    "hurts",
+    18.202,
+    18.477
+   ],
+   [
+    "the",
+    18.527,
+    18.602
+   ],
+   [
+    "roots,",
+    18.677,
+    18.977
+   ],
+   [
+    "and",
+    19.052,
+    19.127
+   ],
+   [
+    "it",
+    19.152,
+    19.202
+   ],
+   [
+    "can",
+    19.252,
+    19.327
+   ],
+   [
+    "become",
+    19.352,
+    19.677
+   ],
+   [
+    "permanent.",
+    19.752,
+    20.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s314_008": {
+  "start": 20.185,
+  "end": 22.915,
+  "onsets": [],
+  "text": "So she wears it loose and low from then on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    20.627,
+    20.727
+   ],
+   [
+    "she",
+    20.777,
+    20.852
+   ],
+   [
+    "wears",
+    20.902,
+    21.152
+   ],
+   [
+    "it",
+    21.202,
+    21.302
+   ],
+   [
+    "loose",
+    21.402,
+    21.702
+   ],
+   [
+    "and",
+    21.752,
+    21.852
+   ],
+   [
+    "low",
+    21.927,
+    22.177
+   ],
+   [
+    "from",
+    22.227,
+    22.352
+   ],
+   [
+    "then",
+    22.377,
+    22.477
+   ],
+   [
+    "on.",
+    22.527,
+    22.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s314_009": {
+  "start": 22.915,
+  "end": 26.92,
+  "onsets": [],
+  "text": "The next week, half her class shows up in hats, and nobody knows why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.252,
+    23.302
+   ],
+   [
+    "next",
+    23.352,
+    23.602
+   ],
+   [
+    "week,",
+    23.652,
+    23.877
+   ],
+   [
+    "half",
+    23.952,
+    24.127
+   ],
+   [
+    "her",
+    24.152,
+    24.227
+   ],
+   [
+    "class",
+    24.277,
+    24.577
+   ],
+   [
+    "shows",
+    24.652,
+    24.852
+   ],
+   [
+    "up",
+    24.877,
+    25.002
+   ],
+   [
+    "in",
+    25.027,
+    25.127
+   ],
+   [
+    "hats,",
+    25.177,
+    25.527
+   ],
+   [
+    "and",
+    25.602,
+    25.677
+   ],
+   [
+    "nobody",
+    25.727,
+    26.102
+   ],
+   [
+    "knows",
+    26.152,
+    26.402
+   ],
+   [
+    "why.",
+    26.477,
+    26.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
