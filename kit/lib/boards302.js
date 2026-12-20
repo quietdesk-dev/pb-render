@@ -107,7 +107,7 @@ export function blisterBoard(g, u, o = {}) { const sk = o.skin || '#E0A47A', k =
 export function recallBoard(g, u, o = {}) { const k = ss(u / 0.5);
   bgf(g, '#E04040', '#4A0A12', 540, 800); g.fillStyle = 'rgba(255,255,255,0.08)'; for (let i = 0; i < 6; i++) { g.save(); g.translate(180 + i * 160, 1500); g.rotate(-0.4); g.fillRect(-14, -400, 28, 800); g.restore(); }
   g.save(); g.translate(0, 220 * (1 - k)); g.globalAlpha = k;
-  g.fillStyle = INK; rr(g, 100, 380, 880, 1180, 50); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, 116, 396, 848, 1148, 38); g.fill();
+  g.fillStyle = INK; rr(g, 100, 380, 880, 980, 50); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, 116, 396, 848, 948, 38); g.fill();
   g.fillStyle = INK; rr(g, 116, 396, 848, 260, 38); g.fill(); g.fillStyle = '#F2C21A'; rr(g, 128, 408, 824, 236, 30); g.fill(); fitText(g, 'RECALLED', 540, 526, 760, 150, { col: '#B5121B', stroke: [INK, 8] });
   // the warning triangle
   g.fillStyle = INK; g.beginPath(); g.moveTo(300, 740); g.lineTo(470, 1060); g.lineTo(130, 1060); g.closePath(); g.fill(); g.fillStyle = '#F2C21A'; g.beginPath(); g.moveTo(300, 780); g.lineTo(430, 1036); g.lineTo(170, 1036); g.closePath(); g.fill(); g.fillStyle = INK; rr(g, 286, 850, 28, 110, 12); g.fill(); g.beginPath(); g.arc(300, 1000, 17, 0, 7); g.fill();
@@ -115,7 +115,7 @@ export function recallBoard(g, u, o = {}) { const k = ss(u / 0.5);
   const wx = 740, wy = 930; g.lineCap = 'round'; for (let i = 0; i < 3; i++) { const ph = (u * 0.6 + i / 3) % 1; g.strokeStyle = `rgba(235,80,50,${0.7 * (1 - ph)})`; g.lineWidth = 18; g.beginPath(); for (let s = 0; s <= 8; s++) { const yy = wy - 170 - ph * 130 - s * 16, xx = wx - 70 + i * 70 + 14 * sin(s * 0.9 + u * 3 + i); if (s) g.lineTo(xx, yy); else g.moveTo(xx, yy); } g.stroke(); }
   g.fillStyle = INK; rr(g, wx - 70, wy - 230, 140, 460, 34); g.fill(); g.fillStyle = '#4A5160'; rr(g, wx - 58, wy - 218, 116, 436, 26); g.fill(); g.fillStyle = INK; rr(g, wx - 120, wy - 110, 240, 220, 46); g.fill(); g.fillStyle = '#FF7A3D'; rr(g, wx - 106, wy - 96, 212, 192, 36); g.fill(); g.fillStyle = 'rgba(255,255,255,0.85)'; g.fillRect(wx - 6, wy - 56, 12, 58); g.fillRect(wx - 6, wy - 6, 50, 12);
   // the ticker bar
-  g.fillStyle = INK; rr(g, 150, 1240, 780, 230, 30); g.fill(); g.fillStyle = '#B5121B'; rr(g, 162, 1252, 756, 206, 22); g.fill(); fitText(g, 'BURN HAZARD', 540, 1355, 700, 110, { col: '#FFFFFF', stroke: [INK, 7] });
+  g.fillStyle = INK; rr(g, 150, 1090, 780, 210, 30); g.fill(); g.fillStyle = '#B5121B'; rr(g, 162, 1102, 756, 186, 22); g.fill(); fitText(g, 'BURN HAZARD', 540, 1195, 700, 100, { col: '#FFFFFF', stroke: [INK, 7] });
   g.restore(); vig(g, 0.34, 520, 1300); grain(g, u); }
 
 // ---------- 5. sleepBoard: the watch counts his sleep (a moon on the watch face, a sleep-stage chart drawing itself) ----------
@@ -127,8 +127,9 @@ export function sleepBoard(g, u, o = {}) { const k = ss(u / 0.4), dr = cl(u / 1.
   for (let i = 0; i < 3; i++) fitText(g, 'Z', 100 + i * 60, -120 - i * 40, 50 + 16 * i, 56 + 16 * i, { col: '#CFE3FF', stroke: [INK, 5] });
   g.restore();
   // the sleep-stage chart: a step line that goes deep and stays there
+  g.save(); g.translate(0, -170);
   g.fillStyle = INK; rr(g, 70, 1000, 940, 640, 50); g.fill(); g.fillStyle = '#1B2257'; rr(g, 84, 1014, 912, 612, 40); g.fill();
   g.strokeStyle = 'rgba(255,255,255,0.14)'; g.lineWidth = 6; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(130, 1100 + i * 140); g.lineTo(950, 1100 + i * 140); g.stroke(); }
   const pts = [[130, 1100], [260, 1100], [260, 1380], [420, 1380], [420, 1240], [520, 1240], [520, 1520], [760, 1520], [760, 1380], [950, 1380]]; let len = 0; const seg = []; for (let i = 1; i < pts.length; i++) { const l = hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(l); len += l; }
   g.lineWidth = 26; g.lineCap = 'round'; g.lineJoin = 'round'; for (const [w, col] of [[40, INK], [22, '#43E39A']]) { g.lineWidth = w; g.strokeStyle = col; g.beginPath(); g.moveTo(...pts[0]); let rem = dr * len; for (let i = 1; i < pts.length && rem > 0; i++) { const f = min(1, rem / seg[i - 1]); g.lineTo(pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * f, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * f); rem -= seg[i - 1]; } g.stroke(); }
-  vig(g, 0.36, 520, 1300); grain(g, u); }
+  g.restore(); vig(g, 0.36, 520, 1300); grain(g, u); }

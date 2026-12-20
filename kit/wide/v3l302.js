@@ -83,15 +83,15 @@ export default function spec() {
     people: [X.who('doc', p11b, [[c11b - 1, 'sw302', q11b.o]])] });
   // ---------- V12 [board] "Later, that watch gets recalled for burning people." ----------
   X.board(B.recallBoard, c12, c12m, { label: '12 board: a news-style RECALLED card, a warning triangle, a generic watch, BURN HAZARD', bg: '#B5121B', diagram: false, cam: X.KC(c12, [[c12, 540, 960, 1.0], [c12m, 540, 975, 1.04]], false) });
-  X.board(B.recallBoard, c12m, c13, { label: '12b board: closer on the warning triangle and the watch', bg: '#B5121B', diagram: false, tl0: c12, cam: X.KC(c12m, [[c12m, 540, 1050, 1.35], [c13, 540, 1040, 1.42]], false) });
+  X.board(B.recallBoard, c12m, c13, { label: '12b board: closer on the warning triangle and the watch', bg: '#B5121B', diagram: false, tl0: c12, cam: X.KC(c12m, [[c12m, 540, 860, 1.35], [c13, 540, 850, 1.42]], false) });
   // ---------- V13a "His watch says he" (living_b): behind the couch he reads his phone ----------
   const LB = 'living_b', o13a = PS('phone', { seated: 1, furn: false, at: 0.1, ex: 'focus' }), q13a = seated(LB, 'couchHip', 'hero', 'sw302', o13a, 1), p13a = q13a.p, z13a = X.headZ(p13a, 330);
   X.shot(LB, c13, c13a, { label: '13a his watch says (behind the couch: he reads his phone)', cam: push(c13, c13a, p13a.hx + 0.3 * p13a.r, p13a.hy + 1.5 * p13a.r, z13a * 0.97, 1.05),
     people: [X.who('me', p13a, [[c13 - 1, 'sw302', q13a.o]])], fore: [layer(LB, 'couch')] });
   // ---------- V13b THE PUNCHLINE "had the best sleep of his life." (living_a): on the couch, BIG, a bandaged wrist, a shrug; a ring: SLEEP SCORE 100 BEST EVER ----------
   const LA = 'living_a', o13 = PS('shrug', { seated: 1, furn: false, at: 0.2, hold: 1.4, ex: 'happy' }), q13 = seated(LA, 'couchHip', 'hero', 'sw302', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 300), r13 = p13.r;
-  const cx13 = p13.hx - 1.0 * r13, cy13 = p13.hy + 0.9 * r13;
-  const ring = (g, a, b, t) => { const k = ss((t - (tBest - 0.1)) / 0.3); B.scoreRing(g, cx13 - 1.9 * r13, p13.hy + 0.7 * r13, 1.45 * r13, k, t); };
+  const cx13 = p13.hx - 1.2 * r13, cy13 = p13.hy + 0.9 * r13;
+  const ring = (g, a, b, t) => { const k = ss((t - (tBest - 0.1)) / 0.3); B.scoreRing(g, cx13 - 1.7 * r13, p13.hy + 0.7 * r13, 1.6 * r13, k, t); };
   const band13 = (g, a, b, t) => { const W = J(p13, 'sw302', q13.o, c13a - 1, t, 'WB'), E = J(p13, 'sw302', q13.o, c13a - 1, t, 'EB'); B.bandageOn(g, W, E, r13); };
   X.shot(LA, c13a, END, { label: '13b PUNCHLINE: on the couch he shrugs, big, a bandaged wrist; a ring: SLEEP SCORE 100 BEST EVER', cam: X.KC(c13a, [[c13a, cx13, cy13, z13 * 0.96], [END, cx13, cy13, z13 * 1.0]]),
     people: [X.who('me', p13, [[c13a - 1, 'sw302', q13.o]])], fore: [layer(LA, 'table'), band13, ring] });
