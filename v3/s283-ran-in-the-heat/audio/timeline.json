@@ -1,0 +1,652 @@
+{
+ "s283_001": {
+  "start": 0.0,
+  "end": 3.415,
+  "onsets": [],
+  "text": "This guy ran in the heat and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ran",
+    0.576,
+    0.801
+   ],
+   [
+    "in",
+    0.826,
+    0.926
+   ],
+   [
+    "the",
+    0.926,
+    0.976
+   ],
+   [
+    "heat",
+    1.051,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "almost",
+    1.451,
+    1.78
+   ],
+   [
+    "died.",
+    1.851,
+    2.23
+   ],
+   [
+    "Here's",
+    2.476,
+    2.726
+   ],
+   [
+    "why.",
+    2.801,
+    3.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s283_002": {
+  "start": 3.415,
+  "end": 6.565,
+  "onsets": [],
+  "text": "Tryouts are a week away, so he trains every afternoon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Tryouts",
+    3.476,
+    3.951
+   ],
+   [
+    "are",
+    3.976,
+    4.051
+   ],
+   [
+    "a",
+    4.076,
+    4.126
+   ],
+   [
+    "week",
+    4.201,
+    4.376
+   ],
+   [
+    "away,",
+    4.426,
+    4.751
+   ],
+   [
+    "so",
+    4.826,
+    4.926
+   ],
+   [
+    "he",
+    4.951,
+    5.026
+   ],
+   [
+    "trains",
+    5.101,
+    5.476
+   ],
+   [
+    "every",
+    5.551,
+    5.801
+   ],
+   [
+    "afternoon.",
+    5.851,
+    6.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s283_003": {
+  "start": 6.565,
+  "end": 9.875,
+  "onsets": [],
+  "text": "On the hottest day yet, he runs extra laps without water.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    6.926,
+    7.026
+   ],
+   [
+    "the",
+    7.026,
+    7.076
+   ],
+   [
+    "hottest",
+    7.126,
+    7.46
+   ],
+   [
+    "day",
+    7.526,
+    7.701
+   ],
+   [
+    "yet,",
+    7.751,
+    7.926
+   ],
+   [
+    "he",
+    7.976,
+    8.051
+   ],
+   [
+    "runs",
+    8.101,
+    8.401
+   ],
+   [
+    "extra",
+    8.476,
+    8.826
+   ],
+   [
+    "laps",
+    8.876,
+    9.176
+   ],
+   [
+    "without",
+    9.201,
+    9.501
+   ],
+   [
+    "water.",
+    9.551,
+    9.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s283_004": {
+  "start": 9.875,
+  "end": 13.175,
+  "onsets": [],
+  "text": "His body heats up faster than his sweat can cool it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    10.226,
+    10.351
+   ],
+   [
+    "body",
+    10.401,
+    10.676
+   ],
+   [
+    "heats",
+    10.726,
+    10.951
+   ],
+   [
+    "up",
+    10.976,
+    11.126
+   ],
+   [
+    "faster",
+    11.201,
+    11.576
+   ],
+   [
+    "than",
+    11.626,
+    11.701
+   ],
+   [
+    "his",
+    11.726,
+    11.826
+   ],
+   [
+    "sweat",
+    11.901,
+    12.06
+   ],
+   [
+    "can",
+    12.176,
+    12.301
+   ],
+   [
+    "cool",
+    12.376,
+    12.651
+   ],
+   [
+    "it.",
+    12.701,
+    13.076
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s283_005": {
+  "start": 13.175,
+  "end": 16.505,
+  "onsets": [],
+  "text": "On the way home, he gets confused and can't find his street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    13.251,
+    13.351
+   ],
+   [
+    "the",
+    13.351,
+    13.401
+   ],
+   [
+    "way",
+    13.451,
+    13.626
+   ],
+   [
+    "home,",
+    13.676,
+    13.976
+   ],
+   [
+    "he",
+    14.026,
+    14.101
+   ],
+   [
+    "gets",
+    14.151,
+    14.37
+   ],
+   [
+    "confused",
+    14.426,
+    15.026
+   ],
+   [
+    "and",
+    15.051,
+    15.126
+   ],
+   [
+    "can't",
+    15.176,
+    15.401
+   ],
+   [
+    "find",
+    15.451,
+    15.676
+   ],
+   [
+    "his",
+    15.701,
+    15.776
+   ],
+   [
+    "street.",
+    15.826,
+    16.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s283_006": {
+  "start": 16.505,
+  "end": 20.025,
+  "onsets": [],
+  "text": "He stumbles into a stranger's backyard, and his legs give out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.783,
+    16.858
+   ],
+   [
+    "stumbles",
+    16.933,
+    17.358
+   ],
+   [
+    "into",
+    17.383,
+    17.583
+   ],
+   [
+    "a",
+    17.633,
+    17.658
+   ],
+   [
+    "stranger's",
+    17.733,
+    18.283
+   ],
+   [
+    "backyard,",
+    18.333,
+    18.858
+   ],
+   [
+    "and",
+    18.908,
+    18.983
+   ],
+   [
+    "his",
+    19.008,
+    19.133
+   ],
+   [
+    "legs",
+    19.208,
+    19.533
+   ],
+   [
+    "give",
+    19.583,
+    19.733
+   ],
+   [
+    "out.",
+    19.783,
+    19.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s283_007": {
+  "start": 20.025,
+  "end": 23.385,
+  "onsets": [],
+  "text": "A neighbor at the grill dumps ice water all over him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    20.458,
+    20.508
+   ],
+   [
+    "neighbor",
+    20.583,
+    20.958
+   ],
+   [
+    "at",
+    21.008,
+    21.058
+   ],
+   [
+    "the",
+    21.083,
+    21.133
+   ],
+   [
+    "grill",
+    21.208,
+    21.483
+   ],
+   [
+    "dumps",
+    21.558,
+    21.833
+   ],
+   [
+    "ice",
+    21.908,
+    22.13
+   ],
+   [
+    "water",
+    22.208,
+    22.508
+   ],
+   [
+    "all",
+    22.583,
+    22.758
+   ],
+   [
+    "over",
+    22.783,
+    23.033
+   ],
+   [
+    "him.",
+    23.083,
+    23.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s283_008": {
+  "start": 23.385,
+  "end": 27.495,
+  "onsets": [],
+  "text": "At the ER, doctors say that fast cooling saved his life.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    23.708,
+    23.783
+   ],
+   [
+    "the",
+    23.808,
+    23.908
+   ],
+   [
+    "ER,",
+    23.983,
+    24.533
+   ],
+   [
+    "doctors",
+    24.633,
+    25.058
+   ],
+   [
+    "say",
+    25.133,
+    25.333
+   ],
+   [
+    "that",
+    25.383,
+    25.533
+   ],
+   [
+    "fast",
+    25.633,
+    25.94
+   ],
+   [
+    "cooling",
+    26.033,
+    26.458
+   ],
+   [
+    "saved",
+    26.533,
+    26.808
+   ],
+   [
+    "his",
+    26.833,
+    26.958
+   ],
+   [
+    "life.",
+    27.008,
+    27.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s283_009": {
+  "start": 27.495,
+  "end": 31.729,
+  "onsets": [],
+  "text": "At his first practice, the coach has an ice tub with his name on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    27.833,
+    27.883
+   ],
+   [
+    "his",
+    27.908,
+    28.033
+   ],
+   [
+    "first",
+    28.083,
+    28.31
+   ],
+   [
+    "practice,",
+    28.383,
+    28.88
+   ],
+   [
+    "the",
+    29.108,
+    29.158
+   ],
+   [
+    "coach",
+    29.233,
+    29.508
+   ],
+   [
+    "has",
+    29.558,
+    29.683
+   ],
+   [
+    "an",
+    29.708,
+    29.783
+   ],
+   [
+    "ice",
+    29.858,
+    30.1
+   ],
+   [
+    "tub",
+    30.183,
+    30.433
+   ],
+   [
+    "with",
+    30.483,
+    30.583
+   ],
+   [
+    "his",
+    30.608,
+    30.733
+   ],
+   [
+    "name",
+    30.783,
+    30.983
+   ],
+   [
+    "on",
+    31.033,
+    31.183
+   ],
+   [
+    "it.",
+    31.233,
+    31.729
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
