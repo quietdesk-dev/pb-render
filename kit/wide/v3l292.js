@@ -16,7 +16,7 @@ CAST.tm2 = { ...REAL_CAST.guyE, kind: 'tee', top: '#2F6FD8', pants: '#2A2E3A', s
 CAST.doc = { ...REAL_CAST.docA };
 addProp('thermo292', 12, 'h', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.thermoArt(g); } });
 const PS = (pose, o = {}) => ({ pose, ...o });
-ACTIONS.sw292 = (t, o = {}) => { const { sw = 0.2, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); return P; };
+ACTIONS.sw292 = (t, o = {}) => { const { sw = 0.2, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (!Number.isFinite(P.dx)) { console.log('DX-NAN', r.pose, t, P.dx); P.dx = t * 100 * (r.rate || 1); } return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
