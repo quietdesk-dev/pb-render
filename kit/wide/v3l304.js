@@ -66,7 +66,7 @@ export default function spec() {
     people: [X.who('man', p8m, [[c5 - 1, 'sw304', o8m]])], fore: [fall] });
   // ---------- 5b "on the ground so she can stand on it." (street_b, wide): she stands on the jacket on the ground, relieved ----------
   const o9 = PS('stand', { ex: 'happy' }), p9 = standOn(X, SB, 'curb', 'hero', 'sw304', o9, 1), z9 = min(X.headZ(p9, 280), 1760 / (pt(SB, 'curbFeet')[1] - p9.hy + 2.4 * p9.r)), ft9 = pt(SB, 'curbFeet')[1];
-  const jacket = (g, a, b, t) => { const k = ss((t - c5b - 0.15) / 0.25); if (k <= 0) return; g.save(); g.translate(p9.hx, ft9 + 0.1 * p9.r); g.scale(k, k); jacketShape(g, p9.r); g.restore(); };
+  const jacket = (g, a, b, t) => { const k = ss((t - c5b - 0.15) / 0.25); if (k <= 0) return; g.save(); g.translate(p9.hx, ft9 - 0.5 * p9.r); g.scale(k, k * 0.6); jacketShape(g, p9.r); g.restore(); };
   X.shot(SB, c5b, c6, { label: '5b she stands on the jacket on the ground (street_b wide, bare feet on the jacket, relieved)', cam: push(c5b, c6, p9.hx, (p9.hy - 1.3 * p9.r + ft9 + 0.5 * p9.r) / 2, z9 * 0.97, 1.03), people: [X.who('me', p9, [[c5b - 1, 'sw304', o9]])], fore: [jacket] });
   // ---------- 6a "By night, big blisters cover" (bed_teen_b): in bed, shoulders + arms above the blanket, wincing ----------
   const BB = 'bed_teen_b', o10 = PS('lieBed', { ex: 'worried' }), p10 = X.place(BB, 'lieHead', 'hero', 'sw304', o10, 0.25, 1), z10 = X.headZ(p10, 420);
@@ -87,15 +87,18 @@ export default function spec() {
   // ---------- 8b "on crutches." (hosp_h): crutches under both arms, swinging down the corridor ----------
   const HH = 'hosp_h', o13 = PS('crutches', { walk: 1, rate: 0.5, ex: 'determined' }), p13 = slide(standOn(X, HH, 'push', 'hero', 'sw304', o13, 1), 560), z13 = X.headZ(p13, 280);
   X.shot(HH, c8b, c9, { label: '8b on crutches (hosp_h corridor: swinging along on crutches)', cam: push(c8b, c9, p13.hx + 0.8 * p13.r, p13.hy + 2.6 * p13.r, z13 * 0.97, 1.05), people: [X.who('me', p13, [[c8b - 0.3, 'sw304', o13]])] });
-  // ---------- 9a "Next summer, she wears" (yard_a): the pool party, she sits at the patio table with a cup, happy (the boots are under the table) ----------
-  const YA = 'yard_a', o14 = PS('holdCup', { seated: 1, furn: false, prop: 'cup', ex: 'happy' }), q14 = seated(YA, 'tblHip', 'heroB', 'sw304', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 380);
-  X.shot(YA, c9, c9b, { label: '9a next summer at the pool party (yard_a: she sits at the patio table with a cup, happy)', cam: push(c9, c9b, p14.hx + 0.3 * p14.r, p14.hy + 1.5 * p14.r, z14 * 0.97, 1.04), people: [X.who('me', p14, [[c9 - 1, 'sw304', q14.o]])], fore: [layer(YA, 'patio')] });
+  // ---------- 9a "Next summer, she wears" (yard_a): the pool party, a friend sits at the patio table with a cup, happy: the party ----------
+  const YA = 'yard_a', o14 = PS('holdCup', { seated: 1, furn: false, prop: 'cup', ex: 'happy' }), q14 = seated(YA, 'tblHip', 'fr1', 'sw304', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 380);
+  X.shot(YA, c9, c9b, { label: '9a next summer at the pool party (yard_a: a friend sits at the patio table with a cup: the party)', cam: push(c9, c9b, p14.hx + 0.3 * p14.r, p14.hy + 1.5 * p14.r, z14 * 0.97, 1.04), people: [X.who('fr1', p14, [[c9 - 1, 'sw304', q14.o]])], fore: [layer(YA, 'patio')] });
   // ---------- 9b THE PUNCHLINE "snow boots to the pool party." (yard_w, the lawn): she is BIG, in snow boots on bare legs, deadpan; a friend stares ----------
   const YW = 'yard_w', o15 = PS('shrug', { at: 0.1, hold: 3, ex: 'flat' }), o15f = PS('shocked', { at: 0.2, ex: 'shocked' });
   const p15 = standOn(X, YW, 'lawn', 'heroB', 'sw304', o15, 1), ft15 = pt(YW, 'lawnFeet')[1], p15f = slide(standOn(X, YW, 'lawn', 'fr2', 'sw304', o15f, -1), -2.5 * p15.r);
   const z15 = min(X.headZ(p15, 320), 1080 / (abs(p15f.hx - p15.hx) + 4.2 * p15.r), 1840 / (ft15 - p15.hy + 1.6 * p15.r));
+  // fluffy white snow-boot cuffs on both boots (the rig draws the blue boots; the cuffs sit at the top of each shaft)
+  const cuffs = (g, aa, bb, t) => { for (const n of ['B', 'F']) { const K = X.jointAt(p15, 'sw304', t - (c9b - 1), o15, 'K' + n), A = X.jointAt(p15, 'sw304', t - (c9b - 1), o15, 'A' + n), x = lerp(K[0], A[0], 0.56), y = lerp(K[1], A[1], 0.56), r = p15.sc;
+    g.save(); g.translate(x, y); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 3.5; for (const dx of [-8, -2.7, 2.7, 8]) { g.beginPath(); g.arc(dx * r, 0, 4.6 * r, 0, 7); g.fill(); g.stroke(); } g.beginPath(); g.arc(-8 * r, 0, 4.2 * r, 0, 7); g.arc(-2.7 * r, 0, 4.2 * r, 0, 7); g.arc(2.7 * r, 0, 4.2 * r, 0, 7); g.arc(8 * r, 0, 4.2 * r, 0, 7); g.fill(); g.restore(); } };
   X.shot(YW, c9b, END, { label: '9b PUNCHLINE: snow boots to the pool party (yard_w lawn: she is big in snow boots on bare legs, a friend stares)', cam: push(c9b, END, (p15.hx + p15f.hx) / 2, (p15.hy - 1.3 * p15.r + ft15 + 0.2 * p15.r) / 2, z15 * 0.98, 1.03),
-    people: [X.who('fr2', p15f, [[c9b - 1, 'sw304', o15f]]), X.who('me', p15, [[c9b - 1, 'sw304', o15]])] });
+    people: [X.who('fr2', p15f, [[c9b - 1, 'sw304', o15f]]), X.who('me', p15, [[c9b - 1, 'sw304', o15]])], fore: [cuffs] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['barefoot', 'burned', 'baking', 'hotter', 'burns', 'yelps', 'hops', 'jacket', 'blisters', 'second-degree', 'stove', 'crutches', 'snow', 'boots'], yAt: (t) => (t >= c9b ? 1180 : 1480), px: 70 });
   X.sf(w(3, 'burns') - 0.05, 'pop', -12); X.sf(w(4, 'yelps') - 0.05, 'boing', -12); X.sf(w(6, 'blisters') - 0.05, 'pop', -12); X.sf(w(7, 'stove') - 0.05, 'ding', -12); X.sf(w(9, 'boots') - 0.05, 'boing', -12);

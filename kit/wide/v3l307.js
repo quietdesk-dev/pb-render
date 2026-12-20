@@ -24,7 +24,7 @@ export default function spec() {
   const push = (t0, t1, x, y, z, k = 1.04) => { const a = cc(x, y, z), b = cc(x, y, z * k); return X.KC(t0, [[t0, ...a], [t1, ...b]]); };
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c6b = w(6, 'with') - 0.05, c7 = L0(7), c8 = L0(8), c9 = L0(9);
   // ---------- 1a FRAME 0 "This guy ate a chip" (kitchen_c): at the counter he bites a big sharp chip ----------
-  const KC = 'kitchen_c', o1 = PS('eat', { prop: 'chip307', bites: 1, at: -0.3, ex: 'happy', sw: 0.5 }), p1 = standOn(X, KC, 'counter', 'hero', 'sw307', o1, 1), z1 = X.headZ(p1, 300);
+  const KC = 'kitchen_c', o1 = PS('eat', { prop: 'chip307', bites: 1, at: -0.15, ex: 'happy', sw: 0.5 }), p1 = standOn(X, KC, 'counter', 'hero', 'sw307', o1, 1), z1 = X.headZ(p1, 300);
   X.shot(KC, 0, c1, { label: '1a he ate a chip (frame 0: kitchen counter, he bites a big sharp chip)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.2 * p1.r, z1, 1.04), people: [X.who('me', p1, [[-1, 'sw307', o1]])] });
   // ---------- 1b "and landed in the ER. Here's why." (er2_a, flash-forward): he sits on the ER bed, worried ----------
   const EA = 'er2_a', o2 = PS('sitChair', { seated: 1, furn: false, bed: 1, at: 0.1, ex: 'worried', sw: 0.6 }), q20 = X.place(EA, 'head', 'hero', 'sw307', o2, 0.25, 1), hd2 = pt(EA, 'head'), p2 = X.place(EA, [hd2[0] - 0.4 * q20.r, hd2[1] - 1.7 * q20.r, ppm(EA, 'head')], 'hero', 'sw307', o2, 0.25, 1), z2 = X.headZ(p2, 300);
