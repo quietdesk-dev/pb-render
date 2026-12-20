@@ -31,7 +31,7 @@ export default function spec() {
   const tFall = w(7, 'give') + 0.05;
   // ---------- V1a FRAME 0 "This guy ate undercooked chicken" (yard_a): at the birthday table he bites a chicken leg ----------
   const YA = 'yard_a', o1 = PS('eat', { prop: 'drum289', at: -0.3, bites: 1, ex: 'happy' }), q1 = seated(YA, 'tblHip', 'hero', 'sw289', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
-  X.shot(YA, 0, c1, { label: '1a he bites a chicken leg at the birthday table (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05),
+  X.shot(YA, 0, c1, { label: '1a he bites a chicken leg at the birthday table (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.88, 1.22),
     people: [X.who('me', p1, [[-1, 'sw289', q1.o]])], fore: [layer(YA, 'patio'), (g) => B.platterDraw(g, p1.hx - 1.1 * p1.r, pt(YA, 'tableTop')[1] + 0.35 * p1.r, 3.6 * p1.r, 3, 1)] });
   // ---------- V1b "and couldn't walk." (street_a, flash-forward): on crutches, one slow step ----------
   const SA = 'street_a', o2 = PS('crutches', { walk: 1, rate: 0.4, ex: 'pain' }), p2 = standOn(X, SA, 'side', 'hero', 'sw289', o2, 1), z2 = X.headZ(p2, 300);
@@ -75,8 +75,11 @@ export default function spec() {
     people: [{ ...X.who('me', p10, [[c11 - 1, 'sw289', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- V7 "Soon his legs give out, and he falls getting out of bed." (living_a): he stands, then his legs buckle and he drops ----------
   const LA = 'kitchen_c', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p11 = standOn(X, LA, 'counter', 'hero', 'sw289', o11, 1), z11 = X.headZ(p11, 300);
-  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops to the kitchen floor)', cam: X.KC(c12, [[c12, p11.hx - 0.3 * p11.r, p11.hy + 1.4 * p11.r, z11 * 1.0], [tFall - 0.2, p11.hx - 0.3 * p11.r, p11.hy + 1.4 * p11.r, z11 * 1.04], [tFall + 0.5, p11.hx - 0.6 * p11.r, p11.hy + 1.9 * p11.r, z11 * 0.8], [c13, p11.hx - 0.6 * p11.r, p11.hy + 1.9 * p11.r, z11 * 0.85]]),
-    people: [{ ...X.who('me', p11, [[c12 - 1, 'pose', o11], [tFall, 'pose', o11f]]), yaw: 0.45 }] });
+  const BM = 'bath_m', o11a = PS('winceHand', { ex: 'pain', at: 0.1 }), p11a = standOn(X, BM, 'mir', 'hero', 'sw289', o11a, -1), z11a = X.headZ(p11a, 300), c12b = w(7, 'give') - 0.1;
+  X.shot(BM, c12, c12b, { label: '7a soon his legs hurt (bathroom, wider, wincing at his leg)', cam: push(c12, c12b, p11a.hx, p11a.hy + 2.0 * p11a.r, z11a * 0.9, 1.05),
+    people: [X.who('me', p11a, [[c12 - 1, 'sw289', o11a]])], fore: [layer(BM, 'vanity')] });
+  X.shot(LA, c12b, c13, { label: '7b his legs give out (he stands, buckles and drops to the kitchen floor)', cam: X.KC(c12b, [[c12b, p11.hx - 0.3 * p11.r, p11.hy + 1.4 * p11.r, z11 * 1.0], [tFall - 0.1, p11.hx - 0.3 * p11.r, p11.hy + 1.4 * p11.r, z11 * 1.04], [tFall + 0.5, p11.hx - 0.6 * p11.r, p11.hy + 1.9 * p11.r, z11 * 0.8], [c13, p11.hx - 0.6 * p11.r, p11.hy + 1.9 * p11.r, z11 * 0.85]]),
+    people: [{ ...X.who('me', p11, [[c12b - 1, 'pose', o11], [tFall, 'pose', o11f]]), yaw: 0.45 }] });
   // ---------- V8a "In the hospital, he has to" (hall_b): the hospital hallway, he shrugs, the nurse beside him encourages ----------
   const HB = 'hall_b', o12 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.2 }), o12n = PS('talk', { beats: [0.2, 0.8], ex: 'happy' }), p12 = X.place(HB, 'head', 'hero', 'sw289', o12, 0.25, 1), hd12 = pt(HB, 'head');
   const pN12 = X.place(HB, [hd12[0] + 0.9 * p12.r * 3.2, hd12[1] + 20, ppm(HB, 'head')], 'nurse', 'sw289', o12n, 0.25, -1);

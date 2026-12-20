@@ -88,9 +88,9 @@ export default function spec() {
   X.shot(CS, c11, c12, { label: '12 breathing gets hard (car: mom drives fast, scared)', cam: push(c11, c12, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97, 1.04), people: [X.who('mom', pD, [[c11 - 1, qD.act, qD.o]])], fore: [layer(CS, 'console')] });
   // ---------- V13 "At the ER, a shot" (er2_b): she lies in bed, the doctor at the bed gives the shot (syringe at her shoulder) ----------
   const EB = 'er2_b', o13 = PS('lieBed', { ex: 'worried', puff: 1 }), oD = PS('docTool', { prop: 'syringe', ex: 'focus', at: 0.05, furn: false });
-  const p13 = X.place(EB, 'head', 'hero', 'sw293', o13, 0.25, 1), pD0 = X.place(EB, 'doc', 'doc', 'sw293', oD, 0.25, -1);
+  const p13 = X.place(EB, 'head', 'hero', 'sw293', o13, 0.25, 1), pD0 = X.place(EB, 'doc', 'doc', 'sw293', oD, 0.25, 1);
   const HA = X.jointAt(p13, 'sw293', 1.0, o13, 'Hd'), DH = X.jointAt(pD0, 'sw293', 1.0, oD, 'CF'), dk = pt(EB, 'doc');
-  const pD13 = X.place(EB, [dk[0] + (p13.hx - 2.8 * p13.r - pD0.hx), dk[1], ppm(EB, 'doc')], 'doc', 'sw293', oD, 0.25, -1);   // the doctor stands beside the bed head (his head 2.8 r from hers), the syringe hand at her shoulder
+  const pD13 = X.place(EB, [dk[0] + (HA[0] - 1.55 * p13.r - DH[0]), dk[1] + (HA[1] + 1.35 * p13.r - DH[1]), ppm(EB, 'doc')], 'doc', 'sw293', oD, 0.25, 1);   // the doctor stands left of the bed head facing her, the syringe hand at her shoulder
   const spanX = abs(pD13.hx - p13.hx) + 4.2 * p13.r, spanY = abs(p13.hy - pD13.hy) + 6.0 * p13.r, z13 = min(1080 / spanX, 1920 / spanY), cx13 = (p13.hx + pD13.hx) / 2, cy13 = (pD13.hy - 1.5 * pD13.r + p13.hy + 3.5 * p13.r) / 2;
   X.shot(EB, c12, c13, { label: '13 at the ER a shot (she lies in bed, the doctor beside the bed holds the syringe at her shoulder)', cam: push(c12, c13, cx13, cy13, z13, 1.03),
     people: [{ ...X.who('me', p13, [[c12 - 1, 'sw293', o13]], { clipBelow: p13.hy + 1.15 * p13.r }), front: true, yaw: YAW }, X.who('doc', pD13, [[c12 - 1, 'sw293', oD]], { clipBelow: pt(EB, 'bedEdge')[1] })],

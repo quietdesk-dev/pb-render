@@ -70,14 +70,11 @@ export function drumBoard(g, u, o = {}) { bg(g, '#FFEBB8', '#E88A38', 540, 800);
 function germ(g, x, y, R, t = 0, a = 1) { g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(0.25 * sin(t * 6));
   g.strokeStyle = INK; g.lineWidth = R * 0.18; g.lineCap = 'round'; for (let i = 0; i < 10; i++) { const aa = i * 0.628; g.beginPath(); g.moveTo(cos(aa) * R * 0.8, sin(aa) * R * 0.8); g.lineTo(cos(aa) * R * 1.35, sin(aa) * R * 1.35); g.stroke(); }
   g.beginPath(); g.arc(0, 0, R * 1.05, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(0, 0, R, 0, 7); g.fillStyle = '#5BC24A'; g.fill();
-  for (const sx of [-1, 1]) { g.beginPath(); g.arc(sx * R * 0.34, -R * 0.1, R * 0.26, 0, 7); g.fillStyle = '#FFFFFF'; g.fill(); g.beginPath(); g.arc(sx * R * 0.34 + R * 0.05, -R * 0.08, R * 0.1, 0, 7); g.fillStyle = INK; g.fill(); }
-  g.restore(); }
+  g.fillStyle = '#3F9B33'; for (const [dx, dy, k] of [[-0.35, -0.2, 0.22], [0.3, 0.1, 0.18], [-0.05, 0.4, 0.15]]) { g.beginPath(); g.arc(dx * R, dy * R, k * R, 0, 7); g.fill(); } g.restore(); }
 // ---- a body-defender cell: round, white-blue, angry brows ----
 function cell(g, x, y, R, t = 0, a = 1) { g.save(); g.globalAlpha *= a; g.translate(x, y);
   g.beginPath(); g.arc(0, 0, R * 1.07, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(0, 0, R, 0, 7); g.fillStyle = rad(g, -R * 0.3, -R * 0.3, R * 0.1, R, [[0, '#FFFFFF'], [1, '#9CC8F2']]); g.fill();
-  for (const sx of [-1, 1]) { g.beginPath(); g.arc(sx * R * 0.34, -R * 0.05, R * 0.2, 0, 7); g.fillStyle = '#FFFFFF'; g.fill(); g.lineWidth = R * 0.05; g.strokeStyle = INK; g.stroke(); g.beginPath(); g.arc(sx * R * 0.34, -R * 0.02, R * 0.08, 0, 7); g.fillStyle = INK; g.fill();
-    g.lineWidth = R * 0.12; g.lineCap = 'round'; g.beginPath(); g.moveTo(sx * R * 0.62, -R * 0.42); g.lineTo(sx * R * 0.12, -R * 0.24); g.stroke(); }
-  g.beginPath(); g.arc(0, R * 0.42, R * 0.3, 3.4, 6.0); g.lineWidth = R * 0.1; g.strokeStyle = INK; g.stroke(); g.restore(); }
+  g.beginPath(); g.arc(R * 0.1, R * 0.05, R * 0.34, 0, 7); g.fillStyle = '#5B4FC8'; g.fill(); g.lineWidth = R * 0.06; g.strokeStyle = INK; g.stroke(); g.beginPath(); g.arc(R * 0.02, -R * 0.05, R * 0.1, 0, 7); g.fillStyle = 'rgba(255,255,255,0.55)'; g.fill(); g.restore(); }
 
 // ---- board: a nerve (a cable with a pale coating and an orange core): germs run off, the defender cells turn and bite the coating, the signal sparks stop ----
 export function nerveBoard(g, u, o = {}) { bg(g, '#3A4FB8', '#0B1238', 540, 860);
