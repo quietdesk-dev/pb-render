@@ -73,10 +73,9 @@ export default function spec() {
     people: [{ ...X.who('dad', p10, [[c9 - 1, 'sw303', o10]], { clipBelow: p10.hy + 1.5 * p10.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- V9b THE PUNCHLINE "Same scream." (bed_door): the hero at the foot of the bed, big and deadpan, the bat in hand, AAAAH! over the dad's room ----------
   const o11 = PS('holdUp', { prop: 'bat303', at: 0.1, ex: 'flat' }), p11 = X.place(BD, 'momHead', 'hero', 'sw303', o11, 0.25, -1), z11 = X.headZ(p11, 420);
-  const cam9 = (t) => { const k = ss((t - c9b) / (END - c9b)), zc = z11 * 0.95 * (1 + 0.06 * k); return [p11.hx - 0.6 * p11.r, p11.hy + 1.1 * p11.r, zc]; };
-  const scream = (g, a, b, t) => { const k = ss((t - c9b) / 0.15); if (k <= 0) return; const [cx, cy, zc] = cam9(t), sx = 330, sy = 380; g.save(); g.translate(cx + (sx - 540) / zc, cy + (sy - 960) / zc); g.scale(k / zc, k / zc); g.rotate(-0.08);
-    g.fillStyle = '#FFFFFF'; g.strokeStyle = '#120e18'; g.lineWidth = 10; g.beginPath(); g.roundRect(-250, -90, 500, 180, 60); g.fill(); g.stroke(); g.fillStyle = '#E02A2A'; fitText(g, 'AAAAAH!', -225, -68, 450, 136); g.restore(); };
-  X.shot(BD, c9b, END, { label: 'V9b PUNCHLINE: same scream (the hero at the foot of the bed, big and deadpan, the bat in his hand; AAAAAH! from the dad)', cam: X.KC(c9b, [[c9b, ...cam9(c9b)], [END, ...cam9(END)]]),
+  const scream = (g, a, b, t) => { const k = ss((t - c9b) / 0.15); if (k <= 0) return; const r = p11.r, u = r / 195; g.save(); g.translate(p11.hx + 0.05 * r, p11.hy - 2.25 * r); g.scale(k * u, k * u); g.rotate(-0.06);
+    g.fillStyle = '#FFFFFF'; g.strokeStyle = '#120e18'; g.lineWidth = 10; g.beginPath(); g.roundRect(-225, -78, 450, 156, 56); g.fill(); g.stroke(); g.fillStyle = '#E02A2A'; fitText(g, 'AAAAAH!', -200, -58, 400, 116); g.restore(); };
+  X.shot(BD, c9b, END, { label: 'V9b PUNCHLINE: same scream (the hero at the foot of the bed, big and deadpan, the bat in his hand; AAAAAH! from the dad)', cam: push(c9b, END, p11.hx - 0.6 * p11.r, p11.hy + 1.1 * p11.r, z11 * 0.95, 1.06),
     people: [X.who('me', p11, [[c9b - 1, 'sw303', o11]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot'), scream] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['stretched', 'locked', 'stretch', 'ballerina', 'knot', 'screams', 'bat', 'penguin', 'injury', 'scream'], yAt: () => 1480 });

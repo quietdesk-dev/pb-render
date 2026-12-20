@@ -111,9 +111,9 @@ export function pullBoard(g, u, o = {}) { const sk = o.skin || SK0; bgf(g, '#BFF
   const T = [AX + cos(lerp(-0.1, -1.35, k)) * 255, AY + sin(lerp(-0.1, -1.35, k)) * 255];
   g.save(); g.translate(T[0] + 16, T[1] - 30); g.rotate(-0.2 + lerp(0, -0.5, k)); hand(g, sk, 1.15); g.restore();
   g.save(); g.translate(T[0] + 90, T[1] + 40); g.rotate(-0.5 + lerp(0, -0.4, k)); hand(g, sk, 1.0); g.restore();
-  // a big arrow showing "toes toward the knee"
-  g.save(); g.globalAlpha = 0.95 * ss((u - 0.1) / 0.3) * (1 - 0.7 * rel); g.fillStyle = '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 9; g.lineJoin = 'round';
-  g.beginPath(); g.moveTo(940, 760); g.lineTo(1010, 640); g.lineTo(1010, 700); g.bezierCurveTo(1040, 840, 960, 960, 900, 1000); g.lineTo(880, 950); g.bezierCurveTo(930, 920, 970, 820, 930, 740); g.lineTo(930, 760); g.closePath(); g.fill(); g.stroke(); g.restore();
+  // a big yellow arrow above the foot, pointing back toward the knee
+  g.save(); g.globalAlpha = 0.95 * ss((u - 0.1) / 0.3) * (1 - 0.8 * rel); g.fillStyle = '#FFD84A'; g.strokeStyle = INK; g.lineWidth = 9; g.lineJoin = 'round';
+  g.beginPath(); g.moveTo(880, 700); g.lineTo(560, 700); g.lineTo(560, 640); g.lineTo(420, 740); g.lineTo(560, 840); g.lineTo(560, 780); g.lineTo(880, 780); g.closePath(); g.fill(); g.stroke(); g.restore();
   // the green check when the knot lets go
   const c = ss((u - 1.9) / 0.3); if (c > 0) { g.save(); g.translate(300, 500); g.scale(c, c); g.lineCap = 'round'; for (const q of [[INK, 56], ['#2FD07A', 38]]) { g.strokeStyle = q[0]; g.lineWidth = q[1]; g.beginPath(); g.moveTo(-90, 0); g.lineTo(-30, 70); g.lineTo(100, -80); g.stroke(); } g.restore(); }
   vig(g, 0.3, 520, 1300); grain(g, u); }
