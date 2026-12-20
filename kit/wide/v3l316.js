@@ -80,17 +80,17 @@ export default function spec() {
   // ---------- 7b [board] "A nerve got squashed by his own leg." ----------
   X.board(B.nerveBoard, c7b, c8, { label: '7b board: a nerve (yellow cord) squashed between the top leg and the knee bone, the foot below goes grey and droops', bg: '#2A1850', diagram: false, o: { skin: HE.skin, pants: CAST.hero.pants }, cam: X.KC(c7b, [[c7b, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
   // ---------- 8 "Weeks later, his foot works again." (street_b): he hops, fists up, mom next to him smiling ----------
-  const SB = 'street_b', o11 = PS('cheer', { ex: 'happy', at: 0.2 }), o11m = PS('stand', { ex: 'happy', sw: 0.5 }), p11 = standOn(X, SB, 'walk', 'hero', 'sw316', o11, 1), z12 = X.headZ(p11, 330), p11m = standOn(X, SB, 'curb', 'mom', 'sw316', o11m, 1); { const sh = 0.5 * p11m.r + 0.0; p11m.x += sh; p11m.hx += sh; p11m.chest = [p11m.chest[0] + sh, p11m.chest[1]]; p11m.belly = [p11m.belly[0] + sh, p11m.belly[1]]; }
+  const SB = 'street_b', o11 = PS('cheer', { ex: 'happy', at: 0.2 }), o11m = PS('stand', { ex: 'happy', sw: 0.5 }), p11 = standOn(X, SB, 'walk', 'hero', 'sw316', o11, 1), z12 = X.headZ(p11, 330), p11m = standOn(X, SB, 'curb', 'mom', 'sw316', o11m, 1); { const sh = 0.9 * p11m.r; p11m.x += sh; p11m.hx += sh; p11m.chest = [p11m.chest[0] + sh, p11m.chest[1]]; p11m.belly = [p11m.belly[0] + sh, p11m.belly[1]]; }
   X.shot(SB, c8, c9, { label: '8 weeks later his foot works again (street: he hops with his fists up, mom smiles beside him)', cam: push(c8, c9, (p11.hx + p11m.hx) / 2, p11.hy + 1.6 * p11.r, z12 * 0.9, 1.05),
     people: [X.who('mom', p11m, [[c8 - 1, 'sw316', o11m]]), X.who('me', p11, [[c8 - 1, 'sw316', o11]])] });
   // ---------- 9a "Now he sits with both" (class_b): 3/4 from the right, bolt upright at his desk, stiff ----------
   const CB = 'class_b', o12 = PS('sitCouch', { seated: 1, furn: false, at: 0.1, ex: 'flat', sw: 0, ln: 0.14, hd: -0.08 }), q12 = seated(CB, 'hip', 'hero', 'sw316', o12, 1), p12 = q12.p, z13 = X.headZ(p12, 340);
   X.shot(CB, c9, c9b, { label: '9a now he sits with both (class, 3/4 view: bolt upright at his desk, stiff)', cam: push(c9, c9b, p12.hx + 0.2 * p12.r, p12.hy + 1.5 * p12.r, z13 * 0.97, 1.04),
     people: [{ ...X.who('me', p12, [[c9 - 1, 'sw316', q12.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CB, 'mid')] });
-  // ---------- 9b THE PUNCHLINE "feet flat on the floor, like a robot." (bed_teen_a): bed edge, bolt upright, both feet flat, BIG ----------
-  const o13 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'flat', sw: 0, hd: -0.05 }), q13 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw316', o13, 1), p13 = q13.p, z14 = X.headZ(p13, 300);
-  X.shot(BA, c9b, END, { label: '9b PUNCHLINE: both feet flat on the floor like a robot (bed edge: bolt upright, stiff, big, both feet on the floor)', cam: push(c9b, END, p13.hx + 0.2 * p13.r, p13.hy + 2.7 * p13.r, z14 * 0.95, 1.03),
-    people: [X.who('me', p13, [[c9b - 1, 'sw316', q13.o]])] });
+  // ---------- 9b THE PUNCHLINE "feet flat on the floor, like a robot." (living_w): on a plain chair on the rug, bolt upright, both feet flat on the floor, BIG ----------
+  const o13 = PS('sitChair', { furn: true, at: 0.1, ex: 'flat', sw: 0, hd: -0.05 }), p13 = standOn(X, LW, 'stand', 'hero', 'sw316', o13, 1), z14 = X.headZ(p13, 300);
+  X.shot(LW, c9b, END, { label: '9b PUNCHLINE: both feet flat on the floor like a robot (living room: on a chair, bolt upright, stiff, both feet flat on the rug)', cam: push(c9b, END, p13.hx + 0.1 * p13.r, p13.hy + 2.9 * p13.r, z14 * 0.95, 1.03),
+    people: [X.who('me', p13, [[c9b - 1, 'sw316', o13]])] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['legs', 'foot', 'nerve', 'knee', 'numb', 'flat', 'robot', 'trips'], yAt: (t) => (t >= c9b ? 1560 : 1480) });
   X.sf(w(4, 'slaps') + 0.05, 'thump', -10); X.sf(tFall, 'thump', -9); X.sf(c7b + 0.2, 'ding', -12); X.sf(w(9, 'robot'), 'tick', -12); X.sf(w(2, 'crossed') + 0.1, 'pop', -13);
