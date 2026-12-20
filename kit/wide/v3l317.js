@@ -68,7 +68,7 @@ export default function spec() {
   X.shot(BT, c6b, c6c, { label: '6b wraps him in a towel (in the tub, a towel drapes over his shoulders)', cam: push(c6b, c6c, p8.hx + 0.2 * p8.r, p8.hy + 1.3 * p8.r, z8 * 0.97, 1.08),
     people: [X.who('me', p8, [[c6b - 1, 'sw317', q8.o]])], fore: [layer(BT, 'tub'), (g, tl, v, t) => B.towelFx(g, p8.hx, p8.hy + 1.75 * p8.r, 3.6 * p8.r, ss((t - tT) / 0.25))] });
   // ---------- 6c "and calls 911." (living_a): dad at the phone ----------
-  const LA = 'living_a', o9 = PS('phoneCall', { ex: 'worried' }), p9 = standOn(X, LA, 'counter', 'dad', 'sw317', o9, 1), z9 = X.headZ(p9, 360);
+  const LA = 'living_a', o9 = PS('phoneCall', { ex: 'worried' }), p9 = standOn(X, LA, 'stand', 'dad', 'sw317', o9, 1), z9 = X.headZ(p9, 360);
   X.shot(LA, c6c, c7, { label: '6c and calls 911 (living room: dad on the phone, worried)', cam: push(c6c, c7, p9.hx - 0.2 * p9.r, p9.hy + 1.5 * p9.r, z9 * 0.97, 1.07),
     people: [X.who('dad', p9, [[c6c - 1, 'sw317', o9]])] });
   // ---------- 7a "At the ER," (er2_a): he sits on the ER bed, wrist in his lap ----------
