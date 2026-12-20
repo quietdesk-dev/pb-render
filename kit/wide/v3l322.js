@@ -2,7 +2,7 @@
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. TEEN hero (guyB, blond quiff, orange sneakers); doctor = docB (a woman, clearly different); little brother = kidA in the hero's skin + blond hair.
 // Models: v3l307.js, v3l321.js, v3l320.js, v3l303.js (walk follow), v3l262.js (IV bag). Heel / red heel / leg = zoom RINGS (art in boards322.js), never a pose.
 // Shots (who: pose): 1a class_a hero winceHand seated (frame 0) | 1b er2_a hero sitChair (flash-forward) | 2a bed_teen_a hero holdUp new shoes | 2b street_b hero carryBags (mall bags) | 3a bath_m hero tieShoe + blister ring |
-//   3b kitchen_b hero holdUp pin (seated) | 4 street_c hero walk (follow) | 5a bath_w hero stand + red heel ring | 5b hall_b hero shocked | 6a bed_teen_b hero lieBed | 6b living_a hero sitCouch + leg ring |
+//   3b kitchen_b hero sitChair + pop ring | 4 street_c hero walk (follow) | 5a bath_w hero stand + red heel ring | 5b hall_b hero shocked | 6a bed_teen_b hero lieBed | 6b living_a hero sitCouch + leg ring |
 //   7a clinic_c hero sitChair + doc talk | 7b board skin | 8a er_adult_b hero lieBed + IV | 8b hosp_h hero stand + IV pole | 9a yard_b hero walk | 9b living_b brother holdUp shoes + hero armsCrossed BIG (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
@@ -47,8 +47,8 @@ export default function spec() {
   const BM = 'bath_m', o5 = PS('tieShoe', { at: 0.1, ex: 'focus', sw: 0.2 }), p5 = standOn(X, BM, 'mid', 'hero', 'sw322', o5, 1), z5 = X.headZ(p5, 270), cam5 = cc(p5.hx + 0.3 * p5.r, p5.hy + 1.8 * p5.r, z5 * 0.9);
   X.shot(BM, c3, c3b, { label: '3a a blister forms on his heel (bathroom: one knee down at the shoe; a ring shows the blister growing)', cam: push(c3, c3b, cam5[0], cam5[1], cam5[2], 1.03), people: [X.who('me', p5, [[c3 - 1, 'sw322', o5]])], fore: [ring(B.blisterRing, c3, p5, cam5, 2.2)] });
   // ---------- 3b "and he pops it himself." (kitchen_b): at the table he holds the pin up, a grimace ----------
-  const KB = 'kitchen_b', o6 = PS('holdUp', { prop: 'pin322', seated: 1, furn: false, at: 0.1, ex: 'determined', sw: 0.2 }), q6 = seated(KB, 'seatHip', 'hero', 'sw322', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 300);
-  X.shot(KB, c3b, c4, { label: '3b and pops it himself (kitchen: seated at the table, he holds a pin up, grimace)', cam: push(c3b, c4, p6.hx + 0.3 * p6.r, p6.hy + 1.4 * p6.r, z6, 1.04), people: [X.who('me', p6, [[c3b - 1, 'sw322', q6.o]])], fore: [layer(KB, 'mid')] });
+  const KB = 'kitchen_b', o6 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'determined', sw: 0.2 }), q6 = seated(KB, 'seatHip', 'hero', 'sw322', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 280), cam6 = cc(p6.hx + 0.3 * p6.r, p6.hy + 1.4 * p6.r, z6);
+  X.shot(KB, c3b, c4, { label: '3b and pops it himself (kitchen: seated at the table, a grimace; a ring shows the pin popping the blister)', cam: push(c3b, c4, cam6[0], cam6[1], cam6[2], 1.04), people: [X.who('me', p6, [[c3b - 1, 'sw322', q6.o]])], fore: [layer(KB, 'mid'), ring(B.popRing, c3b, p6, cam6, 2.0)] });
   // ---------- 4 "He wears the same shoes again the next day." (street_c): he walks on, the camera follows ----------
   const SC = 'street_c', R4 = PS('walk', { rate: 0.3, ex: 'flat', swing: 0.25, sw: 0.1 }), T4 = c4 - 0.3, p7 = slide(standOn(X, SC, 'walk', 'hero', 'sw322', R4, 1), -330), z7 = X.headZ(p7, 330);
   const hx7 = (t) => { const J = X.jointAt(p7, 'sw322', t - T4, R4, 'Hd'), d = (ACTIONS.sw322(t - T4, R4).dx || 0) * p7.f * p7.sc; return J[0] + d; }, kf7 = [];
@@ -89,9 +89,9 @@ export default function spec() {
   for (let t = c9; t < c9b; t += 0.3) kf15.push([t, hx15(t) + 0.3 * p15.r, p15.hy + 1.9 * p15.r, z15 * 0.97]); kf15.push([c9b, hx15(c9b) + 0.3 * p15.r, p15.hy + 1.9 * p15.r, z15 * 1.0]);
   X.shot(YB, c9, c9b, { label: '9a back home (backyard: he walks in, the camera follows)', cam: X.KC(c9, kf15), people: [X.who('me', p15, [[T9, 'sw322', R9]])], fore: [layer(YB, 'grill')] });
   // ---------- 9b THE PUNCHLINE "his little brother asks if he can have the shoes." (living_b): the brother on the couch holds up the orange sneakers, hopeful; the hero stands behind the couch, arms crossed, BIG ----------
-  const LB = 'living_b', o16 = PS('armsCrossed', { ex: 'flat', sw: 0.2 }), o16b = PS('holdUp', { prop: 'shoes322', seated: 1, furn: false, at: 0.2, ex: 'happy', sw: 0.3 });
+  const LB = 'living_b', o16 = PS('armsCrossed', { ex: 'flat', sw: 0.2 }), o16b = PS('holdUp', { prop: 'shoesK322', seated: 1, furn: false, at: 0.2, ex: 'happy', sw: 0.3 });
   const p16 = standOn(X, LB, 'behind', 'hero', 'sw322', o16, 1), q16b = seated(LB, 'couchHip2', 'bro', 'sw322', o16b, -1), p16b = q16b.p;
-  const z16 = min(X.headZ(p16, 290), 1080 / (abs(p16.hx - p16b.hx) + 4.0 * p16.r)), cx16 = (p16.hx + p16b.hx) / 2, cy16 = max(960 / z16, (p16.hy + p16b.hy) / 2 + 1.0 * p16.r);
+  const z16 = min(X.headZ(p16, 290), 1080 / (abs(p16.hx - p16b.hx) + 3.2 * p16.r)), cx16 = (p16.hx + p16b.hx) / 2, cy16 = max(960 / z16, (p16.hy + p16b.hy) / 2 + 1.0 * p16.r);
   X.shot(LB, c9b, END, { label: '9b PUNCHLINE: his little brother asks for the shoes (living room: the brother on the couch holds up the orange sneakers, hopeful; the hero stands behind the couch, arms crossed, big)', cam: push(c9b, END, cx16, cy16, z16, 1.03),
     people: [X.who('me', p16, [[c9b - 1, 'sw322', o16]]), X.who('bro', p16b, [[c9b - 1, 'sw322', q16b.o]])], fore: [layer(LB, 'couch')] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));

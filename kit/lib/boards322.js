@@ -19,6 +19,7 @@ function sneaker(g, ox = 0, oy = 0) {
   g.restore();
 }
 addProp('shoes322', 13, 'w', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) { sneaker(g, 0, -1.6); sneaker(g, 0.8, 2.6); } });
+addProp('shoesK322', 8.2, 'w', { rot: -PI / 2, use: [0, 0], band: 2, draw(g) { sneaker(g, 0, -1.6); sneaker(g, 0.8, 2.6); } });   // the same pair for the little brother (the SCALE check measures in the holder's inches)
 // ---------- the pin: a long silver pin with a big red head ----------
 addProp('pin322', 6, 'h', { rot: -PI / 2, use: [0, 0.6], band: 1, draw(g) {
   g.lineCap = 'round'; g.lineWidth = 0.7; g.strokeStyle = INK; g.beginPath(); g.moveTo(0, -2); g.lineTo(0, 3.4); g.stroke();
@@ -37,6 +38,18 @@ export function blisterRing(g, r, t) {
   // the blister: a clear raised bubble with a shine
   const br = (10 + 24 * grow) * k; g.beginPath(); g.ellipse(2 * k, -2 * k, br, br * 1.15, 0, 0, 7); g.fillStyle = 'rgba(255,238,225,0.95)'; g.fill(); g.lineWidth = 4 * k; g.strokeStyle = '#C97A68'; g.stroke();
   g.fillStyle = 'rgba(255,255,255,0.85)'; g.beginPath(); g.ellipse(-6 * k, -10 * k, br * 0.28, br * 0.4, -0.5, 0, 7); g.fill();
+  g.restore();
+}
+// ---------- ring art 1b: the pin pops the blister (a pin comes in, the bubble flattens, a clear drop flies off) ----------
+export function popRing(g, r, t) {
+  g.fillStyle = '#FFF4D6'; g.fillRect(-r, -r, 2 * r, 2 * r); const k = r / 100, come = ss(t / 0.6), pop = ss((t - 0.55) / 0.2);
+  g.save(); g.lineJoin = 'round'; g.lineCap = 'round'; g.translate(0, 10 * k);
+  g.beginPath(); g.ellipse(0, 20 * k, 110 * k, 80 * k, 0, 0, 7); g.fillStyle = SKIN1; g.fill(); g.lineWidth = 6 * k; g.strokeStyle = INK; g.stroke();
+  const br = (34 - 16 * pop) * k; g.beginPath(); g.ellipse(0, 12 * k, br, br * (1.15 - 0.5 * pop), 0, 0, 7); g.fillStyle = 'rgba(255,238,225,0.95)'; g.fill(); g.lineWidth = 4 * k; g.strokeStyle = '#C97A68'; g.stroke();
+  if (pop < 0.2) { g.fillStyle = 'rgba(255,255,255,0.85)'; g.beginPath(); g.ellipse(-8 * k, 2 * k, br * 0.28, br * 0.4, -0.5, 0, 7); g.fill(); }
+  if (pop > 0) for (let i = 0; i < 3; i++) { const a = -0.6 - i * 0.55, d = (20 + 46 * pop) * k; g.beginPath(); g.ellipse(cos(a) * d, 12 * k + sin(a) * d, 6 * k, 8 * k, a, 0, 7); g.fillStyle = 'rgba(190,230,255,0.9)'; g.fill(); g.lineWidth = 3 * k; g.strokeStyle = INK; g.stroke(); }
+  const px = lerp(150, 14, come) * k, py = lerp(-130, -12, come) * k; g.save(); g.translate(px, py); g.rotate(-0.78); g.lineWidth = 12 * k; g.strokeStyle = INK; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, -96 * k); g.stroke();
+  g.lineWidth = 6 * k; g.strokeStyle = '#DCE2EA'; g.beginPath(); g.moveTo(0, -2 * k); g.lineTo(0, -94 * k); g.stroke(); g.beginPath(); g.arc(0, -108 * k, 17 * k, 0, 7); g.fillStyle = '#E0202E'; g.fill(); g.lineWidth = 5 * k; g.strokeStyle = INK; g.stroke(); g.restore();
   g.restore();
 }
 // ---------- ring art 2: the same heel, now red, hot and puffy (a same-skin flush, heat waves) ----------
