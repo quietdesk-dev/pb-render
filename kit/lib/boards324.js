@@ -25,7 +25,7 @@ export function phoneBoard(g, u, o = {}) {
   const t0 = o.t0 ?? 0.35, step = o.step ?? 0.6, n = cl((u - t0) / step), cnt = min(5, 1 + Math.floor(max(0, (u - t0) / step)));
   bgf(g, '#2A3F78', '#0C1430', 540, 700);
   // the phone
-  const px = 150, py = 220, pw = 460, ph = 900; g.save(); g.lineJoin = 'round';
+  const px = 150, py = 200, pw = 460, ph = 860; g.save(); g.lineJoin = 'round';
   g.fillStyle = 'rgba(0,0,0,0.35)'; rr(g, px + 14, py + 20, pw, ph, 64); g.fill();
   g.fillStyle = INK; rr(g, px - 12, py - 12, pw + 24, ph + 24, 70); g.fill(); g.fillStyle = '#0F1A38'; rr(g, px, py, pw, ph, 58); g.fill();
   g.fillStyle = '#EAF2FF'; rr(g, px + 28, py + 70, pw - 56, ph - 140, 26); g.fill();
@@ -37,18 +37,18 @@ export function phoneBoard(g, u, o = {}) {
   // a soft glow around the phone: the eyes are stuck on it
   g.save(); g.globalAlpha = 0.25 + 0.1 * sin(u * 4); g.fillStyle = rad(g, px + pw / 2, py + ph / 2, 200, 640, [[0, 'rgba(120,180,255,0.55)'], [1, 'rgba(120,180,255,0)']]); g.fillRect(0, 0, 1080, 1920); g.restore();
   // the counter on the right: big number + ring filling in five steps
-  const cx = 800, cy = 560; g.save(); g.lineCap = 'round'; g.lineWidth = 34; g.strokeStyle = 'rgba(255,255,255,0.2)'; g.beginPath(); g.arc(cx, cy, 150, 0, 7); g.stroke();
+  const cx = 800, cy = 520; g.save(); g.lineCap = 'round'; g.lineWidth = 34; g.strokeStyle = 'rgba(255,255,255,0.2)'; g.beginPath(); g.arc(cx, cy, 150, 0, 7); g.stroke();
   g.strokeStyle = cnt >= 5 ? '#FF6A4A' : '#FFD23A'; g.beginPath(); g.arc(cx, cy, 150, -PI / 2, -PI / 2 + 2 * PI * min(1, n / 5 * 1.0)); g.stroke(); g.restore();
   g.save(); g.translate(cx, cy + 6); const pop = 1 + 0.15 * (1 - ss((u - t0 - (cnt - 1) * step) / 0.2)); g.scale(pop, pop); fitText(g, String(cnt), 0, 0, 170, 190, { col: cnt >= 5 ? '#FF6A4A' : '#FFFFFF', stroke: [INK, 10] }); g.restore();
   fitText(g, 'SECONDS', cx, cy + 250, 330, 70, { col: '#FFFFFF', stroke: [INK, 8] });
   // the road: the car keeps going, a stopped car waits ahead
-  const ry = 1220; g.fillStyle = INK; g.fillRect(0, ry - 8, 1080, 520); g.fillStyle = '#3B4258'; g.fillRect(0, ry, 1080, 504);
-  g.fillStyle = '#F2C230'; for (let i = 0; i < 12; i++) g.fillRect(((i * 120 - u * 260) % 1320 + 1320) % 1320 - 120, ry + 244, 70, 12);
+  const ry = 1500; g.fillStyle = INK; g.fillRect(0, ry - 8, 1080, 440); g.fillStyle = '#3B4258'; g.fillRect(0, ry, 1080, 424);
+  g.fillStyle = '#F2C230'; for (let i = 0; i < 12; i++) g.fillRect(((i * 120 - u * 260) % 1320 + 1320) % 1320 - 120, ry + 300, 70, 12);
   const sc = 1, car = (x, y, col, front) => { g.save(); g.translate(x, y); g.lineJoin = 'round'; g.fillStyle = INK; rr(g, -150, -70, 300, 140, 50); g.fill(); g.fillStyle = col; rr(g, -142, -62, 284, 124, 44); g.fill();
     g.fillStyle = INK; rr(g, -78, -112, 170, 90, 34); g.fill(); g.fillStyle = '#8FC6F0'; rr(g, -70, -104, 154, 74, 28); g.fill(); g.fillStyle = '#FFF2B0'; rr(g, front ? 118 : -142, -34, 26, 24, 8); g.fill();
     for (const wx of [-86, 86]) { g.fillStyle = INK; ell(g, wx, 66, 38, 38); g.fill(); g.fillStyle = '#C9D2DC'; ell(g, wx, 66, 14, 14); g.fill(); } g.restore(); };
-  const gx = lerp(170, 640, ss(u / 3.0)); car(gx, ry + 260, '#2A6FD8', true); car(930, ry + 260, '#E8503A', false);
-  g.fillStyle = '#E8473B'; rr(g, 782, ry + 236, 26, 24, 8); g.fill();
+  const gx = lerp(170, 640, ss(u / 3.0)); car(gx, ry + 190, '#2A6FD8', true); car(930, ry + 190, '#E8503A', false);
+  g.fillStyle = '#E8473B'; rr(g, 782, ry + 166, 26, 24, 8); g.fill();
   fitText(g, 'EYES OFF THE ROAD', 540, 110, 900, 130, { col: '#FFFFFF', stroke: [INK, 10] });
   vig(g, 0.3, 520, 1300); grain(g, u);
 }

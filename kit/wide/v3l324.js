@@ -7,7 +7,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, carPovHands, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards324.js';
-const ANG = ['car_s', 'er2_a', 'kitchen_c', 'yard_w', 'car_d', 'car_w', 'car_v', 'er_adult_b', 'hosp_h', 'living_b'];
+const ANG = ['car_s', 'er2_a', 'kitchen_c', 'street_b', 'car_d', 'car_w', 'car_v', 'er_adult_b', 'hosp_h', 'living_b'];
 const X = await S0('s324-texted-while-driving', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.girlC, s: 0.97 };
@@ -41,7 +41,7 @@ export default function spec() {
   const c1 = w(1, 'almost') - 0.05, c2 = L0(2), c2b = w(2, 'hurries') - 0.05, c3 = L0(3), c3d = w(3, 'looks') - 0.05, c4 = L0(4), c5 = L0(5), tS = w(5, 'and') - 0.05, tHit = w(5, 'slams'), c6 = L0(6), tB = w(6, 'broken') - 0.3, c7 = L0(7), c8 = L0(8), c9 = L0(9), tPh = w(8, 'phone') - 0.1, tR = w(9, 'drive') - 0.45;
   // ---------- 1a FRAME 0 "This girl texted while driving" (car_s): she drives, eyes down on the phone glowing on the console ----------
   const CS = 'car_s', q1 = sit(CS, carDriver(X, CS, 'hero', 1, { steer: 0.3, ex: 'focus' })), p1 = q1.p, z1 = X.headZ(p1, 400), cs = pt(CS, 'consoleTop');
-  const o1 = { ...q1.o, dip: 0.4, dipAt: -9, sw: 0.5 }, phoneC = (g, a, b, t) => { const r = p1.r, x = cs[0] - 0.9 * r, y = cs[1] - 0.12 * r, gl = 0.75 + 0.25 * sin(t * 6);
+  const HH1 = X.jointAt(p1, 'sw324', 1, { ...q1.o, dip: 0.6, dipAt: -9, sw: 0.5 }, 'H'), o1 = { ...q1.o, dip: 0.6, dipAt: -9, sw: 0.5 }, phoneC = (g, a, b, t) => { const r = p1.r * 0.9, x = HH1[0] + 1.25 * p1.r, y = HH1[1] - 1.15 * p1.r, gl = 0.75 + 0.25 * sin(t * 6);
     g.save(); g.translate(x, y); g.rotate(-0.12); g.fillStyle = `rgba(120,190,255,${0.35 * gl})`; g.beginPath(); g.ellipse(0, -0.3 * r, 1.3 * r, 0.9 * r, 0, 0, 7); g.fill(); g.lineJoin = 'round';
     g.fillStyle = INK; g.beginPath(); g.roundRect(-0.62 * r, -0.82 * r, 1.24 * r, 0.85 * r, 0.12 * r); g.fill(); g.fillStyle = '#7FC2FF'; g.beginPath(); g.roundRect(-0.54 * r, -0.76 * r, 1.08 * r, 0.73 * r, 0.09 * r); g.fill();
     g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(-0.4 * r, -0.64 * r, 0.7 * r, 0.16 * r, 0.06 * r); g.fill(); g.beginPath(); g.roundRect(-0.4 * r, -0.4 * r, 0.5 * r, 0.16 * r, 0.06 * r); g.fill(); g.restore(); };
@@ -55,8 +55,8 @@ export default function spec() {
   const KC = 'kitchen_c', o3 = PS('phone', { at: 0.1, ex: 'worried', sw: 0.3 }), p3 = standOn(X, KC, 'counter', 'hero', 'sw324', o3, 1), z3 = X.headZ(p3, 360);
   X.shot(KC, c2, c2b, { label: "2a she's late for class (kitchen: she grabs her phone, worried)", cam: push(c2, c2b, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05), people: [X.who('me', p3, [[c2 - 1, 'sw324', o3]])] });
   // ---------- 2b "hurries out the door with her phone." (yard_w): she hurries across the lawn, the camera follows ----------
-  const YW = 'yard_w', R2 = PS('walk', { rate: 0.7, ex: 'worried', swing: 0.4, sw: 0.1 }), T2 = c2b - 0.3, f2 = follow(YW, 'lawn', R2, T2, -300, 330, c2b, c3);
-  X.shot(YW, c2b, c3, { label: '2b she hurries out the door (front lawn: a brisk walk, the camera follows)', cam: X.KC(c2b, f2.kf), people: [X.who('me', f2.p, [[T2, 'sw324', R2]])] });
+  const YW = 'street_b', R2 = PS('walk', { rate: 0.7, ex: 'worried', swing: 0.4, sw: 0.1 }), T2 = c2b - 0.3, f2 = follow(YW, 'walk', R2, T2, -330, 330, c2b, c3);
+  X.shot(YW, c2b, c3, { label: '2b she hurries out the door (street: a brisk walk, the camera follows)', cam: X.KC(c2b, f2.kf), people: [X.who('me', f2.p, [[T2, 'sw324', R2]])] });
   // ---------- 3 "Behind the wheel, she looks down to answer a text." (car_d): hands on the wheel, her head dips to the phone ----------
   const CD = 'car_d', q4 = sit(CD, carDriver(X, CD, 'hero', -1, { steer: 0.05, ex: 'happy' })), p4 = q4.p, z4 = X.headZ(p4, 430);
   const o4 = { ...q4.o, dip: 0.42, dipAt: c3d - (c3 - 1), ex2: 'focus', exAt: c3d - (c3 - 1), sw: 0.3 };
@@ -69,7 +69,7 @@ export default function spec() {
   X.shot(CW, c5, tS, { label: '5a she looks up too late (car wide: her head comes up, scared)', cam: push(c5, tS, p5.hx - 0.5 * p5.r, p5.hy + 1.6 * p5.r, z5 * 0.97, 1.04), people: [X.who('me', p5, [[c5 - 1, 'sw324', o5]])], fore: [layer(CW, 'dash')] });
   // ---------- 5b "and her car slams into stopped traffic." (car_v POV): the stopped car rushes in, the cartoon crash star ----------
   const CV = 'car_v', rl = pt(CV, 'roadFar'), jl = (t) => (t > tHit && t < tHit + 0.4 ? 26 * sin((t - tHit) * 40) * (1 - (t - tHit) / 0.4) : 0);
-  const rear = (g, a, b, t) => B.rearFx(g, rl[0] + 40, rl[1] + 120, 1.15, ss((t - tS - 0.1) / (tHit - tS - 0.1))), bang = (g, a, b, t) => B.burst(g, rl[0] + 40, rl[1] + 80, 520, ss((t - tHit) / 0.5));
+  const rear = (g, a, b, t) => B.rearFx(g, rl[0] + 40, rl[1] + 120, 1.15, ss((t - tS - 0.1) / (tHit - tS - 0.1))), bang = (g, a, b, t) => B.burst(g, rl[0] + 40, rl[1] + 80, 400, ss((t - tHit) / 0.5));
   X.shot(CV, tS, c6, { label: '5b her car slams into stopped traffic (POV: the stopped car rushes in; a cartoon crash star)', pov: true,
     cam: X.KC(tS, [[tS, rl[0], rl[1] + 380, 1.0], [tHit, rl[0], rl[1] + 380, 1.05], [tHit + 0.05, rl[0] + 14, rl[1] + 400, 1.08], [tHit + 0.2, rl[0] - 10, rl[1] + 372, 1.07], [c6, rl[0], rl[1] + 380, 1.09]]),
     fore: [layer(CV, 'dash'), carPovHands(CV, { t0: tS, sleeve: CAST.hero.top, shake: 0.3 }), rear, bang] });
@@ -79,7 +79,7 @@ export default function spec() {
   X.shot(EB, c6, c7, { label: '6 in the ER doctors find a broken arm and a concussion (in bed, the doctor beside; a ring shows the broken arm bone)',
     cam: X.KC(c6, [[c6, cxD, cyD, zD], [tB - 0.02, cxD, cyD, zD * 1.03], [tB + 0.25, pp.hx - 0.2 * pp.r, pp.hy + 0.9 * pp.r, zD * 1.5], [c7, pp.hx - 0.2 * pp.r, pp.hy + 0.9 * pp.r, zD * 1.54]]),
     people: [X.who('doc', pd, [[c6 - 1, 'sw324', o9d]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', pp, [[c6 - 1, 'sw324', o9]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }],
-    fore: [layer(EB, 'mid'), zoomAt(pp, 'sw324', o9, c6 - 1, B.ringArm, { on: tB, rk: 1.2, dxk: 2.6, dyk: 0.2, joint: 'Hd', others: [pd], dir: 1, cam: [pp.hx - 0.2 * pp.r, zD * 1.5] })] });
+    fore: [layer(EB, 'mid'), zoomAt(pp, 'sw324', o9, c6 - 1, B.ringArm, { on: tB, rk: 1.2, dxk: 2.2, dyk: 0.2, joint: 'Hd', others: [pd], dir: 1, cam: [pp.hx - 0.2 * pp.r, zD * 1.5] })] });
   // ---------- 7 [board] "At highway speed, five seconds is a whole football field." ----------
   X.board(B.fieldBoard, c7, c8, { label: '7 board: a football field from above, a car crosses it in five seconds', bg: '#1B4A2C', diagram: false, cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
   // ---------- 8 "She leaves with a cast, and her phone doesn't have a scratch." (hosp_h): she walks out, her arm in a sling/cast; a ring shows the phone without a scratch ----------
