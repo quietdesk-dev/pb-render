@@ -50,7 +50,10 @@ function sitify(P, t, o) {
 // the REAL-LOOK face points (real.js draws a near-front face inside the head circle: the mouth at (1.5, 15.5), the near ear at (22, 3), turned with the head)
 const facePt = (P, x, y) => { const Hd = headOf(P), a = P.lean + P.head, c = cos(a), s = sin(a); return [Hd[0] + x * c - y * s, Hd[1] + x * s + y * c]; };
 export const realMouth = (P) => facePt(P, 1.5, 15.5), realEar = (P) => facePt(P, 22, 3);
-const fin = (P, name, o, k2 = {}) => { P.pose = name; P.k2 = { ...k2, ...(o.k2 || {}) }; if (o.ex) P.ex = o.ex; return P; };
+// K2b 12-20 (boss: standing knees bow like bananas): a STANDING pose keeps only a soft knee (the idle mocap stands with ~30 deg of knee); the hip is lifted so the feet stay on the floor
+const STANDING = new Set(['stand', 'talk', 'point', 'wave', 'shrug', 'armsCrossed', 'thinking', 'handsOnHead', 'handsFace', 'shocked', 'clutchStomach', 'clutchChest', 'winceHand', 'holdCup', 'drink', 'phone', 'phoneCall', 'eat', 'holdUp', 'carryBag', 'openDoor', 'hug', 'docExam', 'docTool']);
+const straightLegs = (P, k = 0.25) => { const J0 = joints(P), y0 = Math.max(J0.AF[1], J0.AB[1]); for (const n of ['lF', 'lB']) { const [a, b, c] = P[n], m = 0.6 * a + 0.4 * b; P[n] = [m + (a - m) * k, m + (b - m) * k, c * k]; } const J1 = joints(P); P.ry -= Math.max(J1.AF[1], J1.AB[1]) - y0; };
+const fin = (P, name, o, k2 = {}) => { P.pose = name; P.k2 = { ...k2, ...(o.k2 || {}) }; if (o.ex) P.ex = o.ex; if (STANDING.has(name) && !P.seat && !o.seated && o.knees !== 'soft') straightLegs(P); return P; };
 const at0 = (o, d = 0.15) => o.at ?? d;
 
 // ---------- props for the kit (real sizes; the SCALE check measures them) ----------
@@ -72,8 +75,8 @@ export const POSES = {
     armTo(P, 'F', restQ('F', t), [34, 34, 1.35], kF); P.hF = kF > 0.35 ? 'palm' : 'open'; armTo(P, 'B', restQ('B', t, 1.7), [28, 40, 1.25], kB); P.hB = kB > 0.35 ? 'palm' : 'open';
     P.ex = P.ex === 'neutral' ? 'calm' : P.ex; if (o.seated) sitify(P, t, o); return fin(P, 'talk', o); },
   walk: (t, o) => { const P = A.walk(t, o), sw = o.swing ?? 0.6; for (const sd of ['F', 'B']) { const r = sd === 'F' ? [0.12, 0.42, 0.1] : [-0.12, 0.3, -0.05]; P['a' + sd] = P['a' + sd].map((v, i) => lerp(r[i], v, sw)); limitArm(P, sd); }   // a calmer arm swing than the raw mocap (arms read as crossing the chest)
-    return fin(P, 'walk', o, { backOK: 'FB', hideOK: 'B' }); },
-  run: (t, o) => { const P = A.run(t, o), sw = o.swing ?? 0.75; for (const sd of ['F', 'B']) { const r = [0.2, 1.7, 0]; P['a' + sd] = P['a' + sd].map((v, i) => lerp(r[i], v, sw)); limitArm(P, sd); } return fin(P, 'run', o, { backOK: 'FB', hideOK: 'B' }); },   // bent running arms, a calmer pump
+    return fin(P, 'walk', o, { backOK: 'FB', hideOK: 'B', side: 'FB' }); },
+  run: (t, o) => { const P = A.run(t, o), sw = o.swing ?? 0.75; for (const sd of ['F', 'B']) { const r = [0.2, 1.7, 0]; P['a' + sd] = P['a' + sd].map((v, i) => lerp(r[i], v, sw)); limitArm(P, sd); } return fin(P, 'run', o, { backOK: 'FB', hideOK: 'B', side: 'FB' }); },   // bent running arms, a calmer pump
   // --- sitting, lying, driving ---
   sitChair: (t, o) => { const P = A.seated(t, { furn: o.furn, col: o.col, talk: o.talk }), J = joints(P);
     putAt(P, 'F', [lerp(J.H[0], J.KF[0], 0.62), lerp(J.H[1], J.KF[1], 0.62) - 6], 1.2); putAt(P, 'B', [lerp(J.H[0], J.KB[0], 0.55), lerp(J.H[1], J.KB[1], 0.55) - 6], 1.15); P.hF = P.hB = 'palm'; return fin(P, 'sitChair', o); },
@@ -84,21 +87,21 @@ export const POSES = {
   // --- hands + props ---
   holdCup: (t, o) => { const P = A.hold(t, { prop: o.prop || 'cup' }); rest(P, 'B', t, 1); limitArm(P, 'F', { hold: 1 }); if (o.seated) sitify(P, t, o); return fin(P, 'holdCup', o); },
   drink: (t, o) => { const P = A.stand(t), t0 = at0(o, 0.2), up = ss((t - t0) / 0.5) * (1 - ss((t - t0 - 0.5 - (o.sip ?? 1.3)) / 0.5)), tip = ss((t - t0 - 0.45) / 0.35) * (1 - ss((t - t0 - 0.35 - (o.sip ?? 1.3)) / 0.35)), nm = o.prop || 'cup';
-    P.head -= 0.16 * tip; P.lean -= 0.03 * tip; P.ex = o.ex || (tip > 0.5 ? 'calm' : 'neutral'); P.mouth = tip > 0.5 ? 0.25 : 0;
-    holdTo(P, 'F', nm, (Q) => [shoulderOf(Q).map((v, i) => v + [26, 48][i]), 0.6], 0, (Q) => { const M = realMouth(Q); return useAt(Q, 'F', nm, [M[0] + 1, M[1] + 1], (nm === 'cup' ? 0.35 : 0.5) + (nm === 'cup' ? 0.95 : 1.6) * tip, up > 0.98); }, up);
-    rest(P, 'B', t, 1); if (o.seated) sitify(P, t, o); return fin(P, 'drink', o); },
+    P.head -= 0.05 * tip; P.lean -= 0.03 * tip; P.ex = o.ex || (tip > 0.5 ? 'calm' : 'neutral'); P.mouth = tip > 0.5 ? 0.25 : 0;
+    holdTo(P, 'F', nm, (Q) => [shoulderOf(Q).map((v, i) => v + [26, 48][i]), 0.6], 0, (Q) => { const M = realMouth(Q); return useAt(Q, 'F', nm, [M[0] + 2, M[1] + 7], (nm === 'cup' ? 0.35 : 0.5) + (o.tipA ?? (nm === 'cup' ? 1.9 : 1.6)) * tip, up > 0.98); }, up);
+    rest(P, 'B', t, 1); if (o.seated) sitify(P, t, o); return fin(P, 'drink', o, { low: 'F', lowK: up }); },   // K2b: the elbow hangs low, the cup comes up from below and tilts
   phone: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0.1)) / 0.45), tap = k > 0.9 ? max(0, sin(t * 2 * PI * 3.2)) : 0; P.head += 0.4 * k; P.lean += 0.04 * k; P.ex = o.ex || (k > 0.5 ? 'focus' : 'neutral'); P.glow = k;
     holdTo(P, 'F', 'phone', restQ('F', t), 0.2, (Q) => { const S = shoulderOf(Q); return holdAt(Q, 'F', 'phone', [S[0] + 27, S[1] + 46], 0.65); }, k); const J = joints(P);
     armTo(P, 'B', restQ('B', t, 1.7), [J.CF[0] - 4 - 1.5 * tap - shoulderOf(P)[0], J.CF[1] - 9 - shoulderOf(P)[1], PI / 2 + 0.25], k); P.hB = k > 0.5 ? 'point' : 'open'; P.phoneC = J.CF;
     if (o.seated) sitify(P, t, o); return fin(P, 'phone', o, { B: k > 0.4 ? 'front' : 'auto' }); },
   phoneCall: (t, o) => { const P = A.talk(t), k = ss((t - at0(o)) / 0.4); P.head += 0.06 * k;
     holdTo(P, 'F', 'phone', restQ('F', t), 0.3, (Q) => { const E = realEar(Q); return holdAt(Q, 'F', 'phone', [E[0] + 2, E[1] + 4], PI - 0.15); }, k); rest(P, 'B', t, 1);
-    if (o.seated) sitify(P, t, o); return fin(P, 'phoneCall', o); },
+    if (o.seated) sitify(P, t, o); return fin(P, 'phoneCall', o, { low: 'F', lowK: k }); },
   eat: (t, o) => { const P = A.eat(max(0, t - at0(o, 0)), { prop: o.prop || 'sandwich', bites: o.bites }), nm = o.prop || 'sandwich', tt = max(0, t - at0(o, 0)), N = o.bites ?? 2, GAP = 1.2, T1 = 0.85;
     const upk = ss(tt / 0.55), bt = Array.from({ length: N }, (_, k) => T1 + k * GAP), last = bt[N - 1], dn = ss((tt - last - 0.75) / 0.55); let near = 0; for (const b of bt) near = max(near, ss((tt - b + 0.38) / 0.38) * (1 - ss((tt - b - 0.05) / 0.33)));
     const hold0 = P.hold.F, k = upk * (1 - dn); P.head -= 0.36 * near * 0.6; P.targets = P.targets.filter((T) => T.name !== nm && T.prop !== nm);
     holdTo(P, 'F', nm, (Q) => [shoulderOf(Q).map((v, i) => v + [26, 48][i]), 0.6], -0.05, (Q) => { const M = realMouth(Q), R2 = [M[0] + 17, M[1] + 16], G = [lerp(R2[0], M[0] + 3, near), lerp(R2[1], M[1] + 6, near)]; const H = HELD[nm], use = H.useOf ? H.useOf({ bite: hold0 && hold0.o ? hold0.o.bite : 0 }) : H.use; return useAt(Q, 'F', nm, G, 1.2, false, use, 2.62); }, k);
-    if (hold0) P.hold.F.o = hold0.o; rest(P, 'B', t, 1); if (o.seated) sitify(P, t, o); return fin(P, 'eat', o); },
+    if (hold0) P.hold.F.o = hold0.o; rest(P, 'B', t, 1); if (o.seated) sitify(P, t, o); return fin(P, 'eat', o, { low: 'F', lowK: k }); },
   holdUp: (t, o) => { const P = A.holdShow(t, { prop: o.prop || 'phone', at: at0(o) }); if (o.seated) sitify(P, t, o); return fin(P, 'holdUp', o); },
   carryBag: (t, o) => { const P = A.walk(o.walk ? t : 0.4, o.walk ? o : {}); if (!o.walk) { const Q = A.stand(t); Object.assign(P, { rx: Q.rx, ry: Q.ry, lean: Q.lean, head: Q.head, lF: Q.lF, lB: Q.lB, dx: 0 }); }
     P.lean -= 0.05; const S = shoulderOf(P); holdAt(P, 'F', 'shopBag', [S[0] + 9, S[1] + 64 + 1.2 * sin(t * 5)], 0.04 * sin(t * 2.5)); limitArm(P, 'F', { hold: 1 }); rest(P, 'B', t, 1); P.hB = 'open';
@@ -107,21 +110,21 @@ export const POSES = {
   // --- gestures ---
   point: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0.1)) / 0.35), ov = 0.05 * sin(clamp((t - at0(o, 0.1) - 0.3) / 0.25) * PI); P.lean += 0.05 * k; P.head -= 0.05 * k; P.ex = o.ex || 'determined';
     armTo(P, 'F', restQ('F', t), [68, -6, PI / 2 + 0.06 + ov], k); P.hF = k > 0.4 ? 'point' : 'open'; rest(P, 'B', t, 1.7); if (o.seated) sitify(P, t, o); return fin(P, 'point', o, { straight: 'F' }); },
-  wave: (t, o) => fin(A.wave(t, o), 'wave', o, { straight: 'F' }),
+  wave: (t, o) => fin(A.wave(t, o), 'wave', o, { straight: 'F', side: 'F' }),
   shrug: (t, o) => { const P = A.talk(t), k = ss((t - at0(o)) / 0.3) * (1 - ss((t - at0(o) - (o.hold ?? 1.2)) / 0.35)); P.ry -= 2.5 * k; P.head += 0.14 * k; P.lean -= 0.04 * k;
     armTo(P, 'F', restQ('F', t), [32, 42, 1.95], k); armTo(P, 'B', restQ('B', t, 1.7), [26, 44, 1.85], k); P.hF = P.hB = k > 0.4 ? 'palm' : 'open';
     P.ex = o.ex || (k > 0.4 ? 'flat' : 'neutral'); P.mouth = 0.08; if (o.seated) sitify(P, t, o); return fin(P, 'shrug', o, { B: k > 0.3 ? 'front' : 'auto' }); },
   armsCrossed: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0)) / 0.35); P.lean -= 0.03 * k; armTo(P, 'B', restQ('B', t, 1.7), [21, 44, 1.75], k); armTo(P, 'F', restQ('F', t), [6, 46, -1.45], k); P.hF = P.hB = k > 0.6 ? 'fist' : 'open';
     if (o.seated) sitify(P, t, o); return fin(P, 'armsCrossed', o, { B: k > 0.3 ? 'front' : 'auto' }); },
   thinking: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.4); P.head += 0.05 * k;
-    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 18, Hd[1] + 29], PI - 0.75]; }, k); P.hF = k > 0.5 ? 'fist' : 'open';
-    armTo(P, 'B', restQ('B', t, 1.7), [16, 46, 1.65], k); P.hB = k > 0.5 ? 'palm' : 'open'; P.ex = o.ex || 'curious'; if (o.seated) sitify(P, t, o); return fin(P, 'thinking', o, { B: k > 0.3 ? 'front' : 'auto' }); },
+    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 13, Hd[1] + 31], PI - 0.25]; }, k); P.hF = k > 0.5 ? 'fist' : 'open';
+    armTo(P, 'B', restQ('B', t, 1.7), [16, 46, 1.65], k); P.hB = k > 0.5 ? 'palm' : 'open'; P.ex = o.ex || 'curious'; if (o.seated) sitify(P, t, o); return fin(P, 'thinking', o, { B: k > 0.3 ? 'front' : 'auto', low: 'F', lowK: k }); },   // K2b: fist under the chin, the elbow low by the chest
   handsOnHead: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.35); P.head -= 0.06 * k; P.ex = o.ex || 'shocked'; P.mouth = 0.6 * k;
     armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 19, Hd[1] - 7], PI + 0.5]; }, k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q); return [[Hd[0] - 21, Hd[1] - 7], PI - 0.5]; }, k);
     P.hF = P.hB = 'palm'; if (o.seated) sitify(P, t, o); return fin(P, 'handsOnHead', o); },
   handsFace: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.3); P.ex = o.ex || 'shocked'; P.mouth = 0.85 * k; P.mouthO = 1;
-    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 16, Hd[1] + 21], PI - 0.15]; }, k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q); return [[Hd[0] - 15, Hd[1] + 21], PI + 0.15]; }, k);
-    P.hF = P.hB = 'palm'; if (o.seated) sitify(P, t, o); return fin(P, 'handsFace', o, { B: k > 0.5 ? 'front' : 'auto' }); },
+    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 15, Hd[1] + 22], PI - 0.05]; }, k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q); return [[Hd[0] - 13, Hd[1] + 22], PI + 0.05]; }, k);
+    P.hF = P.hB = 'palm'; if (o.seated) sitify(P, t, o); return fin(P, 'handsFace', o, { B: k > 0.5 ? 'front' : 'auto', low: 'FB', lowK: k }); },   // K2b: palms on the cheeks, forearms up from below (never across the eyes)
   cheer: (t, o) => { const P = A.cheer(t, o), k = ss((t - 0.05) / 0.25), pump = 4 * sin(t * 2 * PI * 1.6); armTo(P, 'F', restQ('F', t), [30, -64 + pump, PI - 0.5], k); armTo(P, 'B', restQ('B', t, 1.7), [-30, -62 - pump, PI + 0.5], k); P.hF = P.hB = k > 0.5 ? 'fist' : 'open';
     return fin(P, 'cheer', o, { straight: 'FB' }); },   // a V: both fists up and OUT (the far arm shows beside the head, never a stub on top of it)
   shocked: (t, o) => { const P = A.shocked(t, o), k = ss(t / 0.15), tr = (q) => 1.2 * sin(t * 23 + q) * ss((t - 0.4) / 0.2); armTo(P, 'F', restQ('F', t), [32 + tr(1), 18 + tr(2), PI - 0.6], k); armTo(P, 'B', restQ('B', t, 1.7), [24 + tr(3), 24 + tr(4), PI - 0.5], k); P.hF = P.hB = 'spread';
@@ -136,13 +139,13 @@ export const POSES = {
   winceHand: (t, o) => { const P = o.seated ? A.seated(t, { furn: o.furn ?? false }) : A.stand(t), k = ss((t - at0(o)) / 0.3), sh = k * 2.2 * sin(t * 26) * (1 - ss((t - at0(o) - 0.9) / 0.6)); P.lean += 0.06 * k; P.head += 0.1 * k; P.ex = o.ex || (k > 0.5 ? 'pain' : 'neutral'); P.mouth = 0.35 * k; P.mouthO = 1;
     armTo(P, 'F', restQ('F', t), [30, 34 + sh, 2.3], k); P.hF = k > 0.5 ? 'spread' : 'open'; const J = joints(P);
     armTo(P, 'B', restQ('B', t, 1.7), [J.WF[0] - 3 - shoulderOf(P)[0], J.WF[1] + 3 - shoulderOf(P)[1], 1.4], k); P.hB = k > 0.5 ? 'grip' : 'open'; return fin(P, 'winceHand', o, { B: k > 0.3 ? 'front' : 'auto' }); },
-  fall: (t, o) => fin(A.fall(t, o), 'fall', o, { backOK: 'FB', straight: 'FB' }),
+  fall: (t, o) => fin(A.fall(t, o), 'fall', o, { backOK: 'FB', straight: 'FB', side: 'FB' }),
   getUp: (t, o) => { const P = A.stand(0); const a = ss(t / 0.6), b = ss((t - 0.45) / 0.95), c2 = ss((t - 0.2) / 0.5);
     P.rx = lerp(-8, 0, b); P.ry = lerp(-14, -98, b); P.lean = lerp(lerp(-1.05, 0.55, a), 0.02, b); P.head = lerp(0.3, 0.08, a) - 0.08 * b;
     legTo(P, 'F', [lerp(56, 12, c2), 0]); legTo(P, 'B', [lerp(46, -6, c2), 0]); const J = joints(P);
     const push = 1 - ss((t - 0.7) / 0.35); putAt(P, 'B', [lerp(J.H[0] - 14, J.H[0] + 12, 1 - push), lerp(-3, J.H[1] + 6, 1 - push)], lerp(0.3, 0.25, 1 - push), { backOK: 1 }); P.hB = push > 0.5 ? 'palm' : 'open';
     const kn = bump(t, 0.35, 0.3, 0.45, 0.4); putAt(P, 'F', [lerp(J.H[0] + 16, J.KF[0] + 2, kn), lerp(J.H[1] + 8, J.KF[1] - 5, kn)], lerp(0.4, 1.4, kn)); P.hF = kn > 0.5 ? 'palm' : 'open';
-    P.ex = o.ex || (t < 0.9 ? 'pain' : 'determined'); P.mouth = 0.2; P.floor = t < 0.5 ? 1 : 0; return fin(P, 'getUp', o, { backOK: 'B', hideOK: 'B', straight: 'B' }); },
+    P.ex = o.ex || (t < 0.9 ? 'pain' : 'determined'); P.mouth = 0.2; P.floor = t < 0.5 ? 1 : 0; return fin(P, 'getUp', o, { backOK: 'B', hideOK: 'B', straight: 'B', side: 'FB' }); },
   // --- two people ---
   hug: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.45); P.lean += 0.1 * k; P.head += 0.12 * k; P.ex = o.ex || (k > 0.5 ? 'calm' : 'happy');
     armTo(P, 'F', restQ('F', t), [30, 22, 2.2], k); armTo(P, 'B', restQ('B', t, 1.7), [28, 26, 2.1], k); P.hF = 'palm'; P.hB = 'palm';

@@ -173,7 +173,7 @@ export function scrubs(g, p, act, o, t0, t, cap = '#5FC8E0', mask = '#CFEFF8') {
 //   (front views; the B-pillar anchor is BEHIND him) or the full pillar strap (profiles), across the chest to the buckle. Put it in `fore` BEFORE layer(ang, 'dash'|'console').
 const carProf = (ang) => /^car_(s|ps)(_|$)/.test(ang);
 export function carDriver(X, ang, who, f, o = {}) { const p = X.place(ang, 'dHip', who, 'drive', {}, 0.25, f, { by: 'hip' }), sq = carProf(ang) ? 0.35 : 1, [a, b] = sq < 1 || f === 1 ? ['gripL', 'gripR'] : ['gripR', 'gripL'];
-  return { p, act: 'drive', o: { ...driveGrips(p, pt(ang, a), pt(ang, b), pt(ang, 'hub'), sq), ...o } }; }
+  return { p, act: 'pose', o: { pose: 'drive', ...driveGrips(p, pt(ang, a), pt(ang, b), pt(ang, 'hub'), sq), ...o } }; }   // K2b 12-20: the pose kit's drive (same hands on the rim + joint limits)
 export function carRider(X, ang, who, f, act = 'calmWatch', o = {}, hip = 'pHip') { const oo = { seated: 1, ...o }; return { p: X.place(ang, hip, who, act, oo, 0.25, f, { by: 'hip' }), act, o: oo }; }
 export const carBelt = (X, ang, q, t0, top, low, w = 0.16) => (g, tl, v, t) => { const { p, act, o } = q, S = X.jointAt(p, act, t - t0, o, 'S'), H = X.jointAt(p, act, t - t0, o, 'H'), r = p.r, B = pt(ang, low);
   let A = pt(ang, top); const side = Math.sign(A[0] - S[0]) || 1, sh = [S[0] + side * 0.55 * r, S[1] - 0.05 * r], hip = [H[0] - side * 0.5 * r, H[1] - 0.1 * r];

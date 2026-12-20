@@ -76,34 +76,35 @@ function drawArm(g, L, C, P, dark, part) {
 }
 
 // ---------- hands ----------
-function finger(g, A, ang, len, wid, col, ol) { const B = [A[0] + sin(ang) * len, A[1] + cos(ang) * len]; g.beginPath(); cap(g, A, B, wid * 0.52, wid * 0.46); g.fillStyle = col; g.fill(); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); }
+function finger(g, A, ang, len, wid, col, ol) { const B = [A[0] + sin(ang) * len, A[1] + cos(ang) * len]; g.beginPath(); cap(g, A, B, wid * 0.52, wid * 0.46); g.fillStyle = col; g.fill(); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); }
+let FW = 0.85;   // K2b 12-20 (boss: hands read as mittens at phone size): finger outlines thick enough to separate the fingers on a phone
 export function drawHandK2(g, L, C, P, dark) {
   const sd = L.sd, Cc = L.Cc, h = L.hd, kind = P['h' + sd] || 'open', hold = P.hold && P.hold[sd], col = shade(C.skin || '#D9A178', dark ? -0.15 : 0), ol = shade(C.skin || '#D9A178', dark ? -0.45 : -0.36);
-  const HK = (C.handK || 1.05) * 1.08, ax = V(h), pv = [ax[1], -ax[0]], at = (u, v) => [Cc[0] + (ax[0] * u + pv[0] * v), Cc[1] + (ax[1] * u + pv[1] * v)];
+  const HK = (C.handK || 1.05) * 1.19, ax = V(h), pv = [ax[1], -ax[0]], at = (u, v) => [Cc[0] + (ax[0] * u + pv[0] * v), Cc[1] + (ax[1] * u + pv[1] * v)];
   const fa = (d) => h + d, thumbDir = (d) => h + d;   // + v = the thumb side (forward on a hanging hand); a bigger angle turns toward + v
   g.save(); g.translate(Cc[0], Cc[1]); g.scale(HK, HK); g.translate(-Cc[0], -Cc[1]); g.lineJoin = 'round';
   const palm = (u0 = -4.6, u1 = 1.6, v0 = -3.5, v1 = 3.4) => { const p = [at(u0, v0 + 0.6), at(u0, v1 - 0.6), at(u1, v1), at(u1, v0)]; g.beginPath(); g.moveTo(...p[0]); for (const x of p.slice(1)) g.lineTo(...x); g.closePath(); g.lineWidth = 2.2; g.strokeStyle = col; g.stroke(); g.fillStyle = col; g.fill(); g.beginPath(); g.moveTo(...p[0]); for (const x of p.slice(1)) g.lineTo(...x); g.closePath(); };
   const fingers = (spread, lens, curl = 0) => { const vs = [2.45, 0.82, -0.82, -2.45]; for (let i = 0; i < 4; i++) finger(g, at(1.0, vs[i] * (1 + 0.15 * abs(spread))), fa(spread * (1.5 - i) / 1.5), lens[i] * (1 - 0.42 * curl), 1.78, col, ol); };
-  const thumb = (d, len = 4.5, u = -2.4) => finger(g, at(u, 3.1), thumbDir(d), len, 2.15, col, ol);
-  const folded = (u0 = 0.4, u1 = 3.4) => { const vs = [2.45, 0.82, -0.82, -2.45]; for (const v of vs) { g.beginPath(); cap(g, at(u0, v), at(u1, v), 0.92, 0.92); g.fillStyle = col; g.fill(); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); } };
+  const thumb = (d, len = 4.5, u = -2.4) => { const w0 = FW; FW = 1.1; finger(g, at(u, 3.1), thumbDir(d), len * 1.12, 2.5, col, ol); FW = w0; };   // K2b: a bigger thumb with a strong outline (it is what makes a hand read as a hand)
+  const folded = (u0 = 0.4, u1 = 3.4) => { const vs = [2.45, 0.82, -0.82, -2.45]; for (const v of vs) { g.beginPath(); cap(g, at(u0, v), at(u1, v), 0.95, 0.95); g.fillStyle = col; g.fill(); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); } };
   if (hold) {   // the wrap: palm behind the prop, the prop, then fingers + thumb in front
     const H = HELD[hold.name] || {}, sm = !!H.small, PKc = propK(P._a || {});
-    if (sm) palm(-3.8, 1.0, -2.8, 2.7); else palm(); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke();
+    if (sm) palm(-3.8, 1.0, -2.8, 2.7); else palm(); g.lineWidth = FW; g.strokeStyle = ol; g.stroke();
     if (H.draw) { g.save(); g.translate(Cc[0], Cc[1]); g.rotate(-hold.a); g.scale(PKc / HK, PKc / HK); H.draw(g, hold.o || {}); g.restore(); }
-    if (H.band) { const bw = sm ? 3 : 5, bd = H.band * PKc / HK * (sm ? 0.8 : 1); g.save(); g.translate(Cc[0], Cc[1]); g.rotate(-hold.a); for (let i = 0; i < 4; i++) { const x0 = -bd / 2 - 1.2 + i * (bd + 2.4) / 4; g.beginPath(); g.roundRect(x0, -bw / 2, (bd + 2.4) / 4 - 0.2, bw, 1.2); g.fillStyle = col; g.fill(); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); } g.restore(); }
+    if (H.band) { const bw = sm ? 3 : 5, bd = H.band * PKc / HK * (sm ? 0.8 : 1); g.save(); g.translate(Cc[0], Cc[1]); g.rotate(-hold.a); for (let i = 0; i < 4; i++) { const x0 = -bd / 2 - 1.2 + i * (bd + 2.4) / 4; g.beginPath(); g.roundRect(x0, -bw / 2, (bd + 2.4) / 4 - 0.2, bw, 1.2); g.fillStyle = col; g.fill(); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); } g.restore(); }
     else if (hold.name !== 'ball' && hold.name !== 'basketball' && hold.name !== 'medball') folded(sm ? 0.2 : 0.4, sm ? 2.6 : 3.3);
     thumb(0.25, sm ? 3.4 : 4.0, sm ? -1.6 : -2.0);
   } else if (kind === 'fist' || kind === 'knob' || kind === 'grip') {
-    palm(-4.4, 1.2, -3.4, 3.4); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); folded(0.2, 3.4); finger(g, at(-2.2, 3.3), thumbDir(-0.55), 4.0, 2.15, col, ol);
+    palm(-4.4, 1.2, -3.4, 3.4); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); folded(0.2, 3.4); thumb(-0.55, 4.0, -2.2);
   } else if (kind === 'point') {
-    palm(-4.4, 1.2, -3.4, 3.4); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); { const vs = [0.82, -0.82, -2.45]; for (const v of vs) { g.beginPath(); cap(g, at(0.2, v), at(3.0, v), 0.92, 0.92); g.fillStyle = col; g.fill(); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); } }
+    palm(-4.4, 1.2, -3.4, 3.4); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); { const vs = [0.82, -0.82, -2.45]; for (const v of vs) { g.beginPath(); cap(g, at(0.2, v), at(3.0, v), 0.92, 0.92); g.fillStyle = col; g.fill(); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); } }
     finger(g, at(0.6, 2.35), fa(0), 7.2, 1.85, col, ol); thumb(-0.15, 3.8, -1.8);
   } else if (kind === 'wave' || kind === 'spread') {
-    palm(); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); fingers(0.34, [5.7, 6.3, 5.9, 4.8]); thumb(0.95, 4.8);
+    palm(); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); fingers(0.34, [5.7, 6.3, 5.9, 4.8]); thumb(0.95, 4.8);
   } else if (kind === 'palm') {
-    palm(); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); fingers(0.05, [5.5, 6.1, 5.7, 4.6]); thumb(0.4, 4.6);
+    palm(); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); fingers(0.05, [5.5, 6.1, 5.7, 4.6]); thumb(0.4, 4.6);
   } else {   // open / relaxed: fingers together, a light curl
-    palm(); g.lineWidth = 0.55; g.strokeStyle = ol; g.stroke(); fingers(0.08, [5.4, 6.0, 5.6, 4.5], 0.22); thumb(0.5, 4.4);
+    palm(); g.lineWidth = FW; g.strokeStyle = ol; g.stroke(); fingers(0.08, [5.4, 6.0, 5.6, 4.5], 0.22); thumb(0.5, 4.4);
   }
   g.restore();
 }
