@@ -34,9 +34,9 @@ export default function spec() {
   const FD = 'field_a';
   // ---------- V1 FRAME 0 "This guy hung on a soccer goal" (field_a wide): he leaps up at the far goal, arms up ----------
   const o1 = PS('cheer', { at: 0.1, ex: 'happy' }), p1 = standOn(X, FD, 'field', 'hero', 'rock294', o1, 1), z1 = X.headZ(p1, 300);
-  X.shot(FD, 0, c1, { label: '1 he leaps up at the far goal, arms up (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.6 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-1, 'rock294', o1]])] });
+  X.shot(FD, 0, c1, { label: '1 he leaps up at the far goal, arms up (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.6 * p1.r, z1 * 0.97, 1.05), people: [X.who('me', p1, [[-1, 'rock294', { ...o1, amp: 3 }]])] });
   // ---------- V2 "and almost died." (er_adult_a flash-forward): in the ER bed, in pain ----------
-  const EA = 'er_adult_a', o2 = PS('lieBed', { ex: 'pain' }), p2 = X.place(EA, 'head', 'hero', 'sw294', o2, 0.25, 1), z2 = X.headZ(p2, 385);
+  const EA = 'er_adult_a', o2 = PS('lieBed', { ex: 'pain', sw: 0.8, ex2: 'worried', exAt: 1.0 }), p2 = X.place(EA, 'head', 'hero', 'sw294', o2, 0.25, 1), z2 = X.headZ(p2, 385);
   X.shot(EA, c1, c2, { label: '2 almost died (flash-forward: in the ER bed, in pain)', cam: push(c1, c2, p2.hx + 0.4 * p2.r, p2.hy + 0.8 * p2.r, z2 * 0.97, 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw294', o2]], { clipBelow: p2.hy + 1.1 * p2.r }), front: true }], fore: [layer(EA, 'mid')] });
   // ---------- V3 "After months on the bench," (field_a close, low, from the left): he sits on the sideline bench, glum ----------
@@ -60,10 +60,10 @@ export default function spec() {
   X.shot(FD, c8, c9, { label: '9 it tips forward (field wide, high: he is hit and falls)', cam: push(c8, c9, p9.hx, p9.hy + 1.9 * p9.r, z9 * 0.97, 1.04), people: [X.who('me', p9, [[c8 - 1, 'sw294', o9a], [tF, 'sw294', o9b]])] });
   // ---------- V10 [board] "slams onto his chest." ----------
   X.board(B.tipBoard, c9, c10, { label: '10 board: the unanchored frame tips forward, the bar lands on his chest', bg: '#3A1E5E', diagram: false, o: { skin: SK }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.05]], false) });
-  // ---------- V11 "His teammates lift it off him," (street_a): he clutches his chest, a teammate shocked behind ----------
-  const SA = 'street_a', o11 = PS('clutchChest', { ex: 'pain', at: 0.1 }), o11b = PS('shocked', { ex: 'shocked', at: 0.1 }), p11 = standOn(X, SA, 'side', 'hero', 'sw294', o11, 1), p11b = slide(standOn(X, SA, 'side2', 't1', 'sw294', o11b, 1), 190), z11 = X.headZ(p11, 300);
-  X.shot(SA, c10, c11, { label: '11 teammates lift it off (street: he clutches his chest, a teammate shocked behind)', cam: push(c10, c11, (p11.hx + p11b.hx) / 2, p11.hy + 1.4 * p11.r, min(z11 * 0.97, 1080 / (abs(p11.hx - p11b.hx) + 6.5 * p11.r)), 1.05),
-    people: [X.who('t1', p11b, [[c10 - 1, 'sw294', o11b]]), X.who('me', p11, [[c10 - 1, 'sw294', o11]])] });
+  // ---------- V11 "His teammates lift it off him," (street_a): he clutches his chest on the sidewalk, alone, close ----------
+  const SA = 'street_a', o11 = PS('clutchChest', { ex: 'pain', at: 0.1 }), p11 = standOn(X, SA, 'side', 'hero', 'sw294', o11, 1), z11 = X.headZ(p11, 340);
+  X.shot(SA, c10, c11, { label: '11 teammates lift it off (street, close: he clutches his chest, hurting)', cam: X.KC(c10, [[c10, p11.hx + 0.2 * p11.r, p11.hy + 1.5 * p11.r, z11 * 0.9], [c10 + 1.4, p11.hx + 0.2 * p11.r, p11.hy + 1.5 * p11.r, z11 * 0.95], [c11, p11.hx + 0.1 * p11.r, p11.hy + 1.3 * p11.r, z11 * 1.1]]),
+    people: [X.who('me', p11, [[c10 - 1, 'sw294', o11]])] });
   // ---------- V12 "At the ER, doctors find" (er_adult_b): he lies in bed, the doctor beside him ----------
   const EB = 'er_adult_b', o12 = PS('lieBed', { ex: 'worried' }), oDt = PS('talk', { beats: [0.2, 0.9], ex: 'focus' }), pp = X.place(EB, 'head', 'hero', 'sw294', o12, 0.25, 1), pd = X.place(EB, 'doc', 'doc', 'sw294', oDt, 0.25, 1);
   const zD = min(X.headZ(pd, 330), 1080 / (abs(pp.hx - pd.hx) + 3 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
