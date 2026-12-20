@@ -55,10 +55,11 @@ export default function spec() {
     people: [{ ...X.who('me', p3, [[-1, 'live276', o3]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CB, 'mid')] });
   // ---------- V4 "In the middle of a test," (class_a, the classmate beside him): she looks up, hands on her cheeks ----------
   const o4 = { p: 'handsFace', at: 0.1, seated: 1, furn: false, ex: 'shocked' }, p4 = X.place(CB, 'headL', 'mate', 'live276', o4, 0.25, 1), q4 = sit(CB, { p: p4, act: 'live276', o: o4 }), z4 = X.headZ(p4, 385);
-  X.shot(CB, c3, c4, { label: '4 in the middle of a test (a classmate looks up)', cam: push(c3, c4, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.98, 1.05),
+  X.shot(CB, c3, c5, { label: '4 in the middle of a test, the fire alarm blares (a classmate looks up, the red light flashes)', cam: push(c3, c5, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.98, 1.05),
     people: [{ ...X.who('mate', p4, [[c3 - 1, 'live276', o4]]), yaw: 0.4 }], fore: [layer(CB, 'mid')] });
-  // ---------- V5 [board] "the fire alarm blares." ----------
-  X.board(B.alarmBoard, c4, c5, { label: '5 board: the fire alarm blares', bg: '#D81E2A', diagram: false, o: { ring: w(2, 'blares') - c4 - 0.1 }, cam: X.KC(c4, [[c4, 540, 940, 1.0], [c5, 540, 960, 1.07]], false) });
+  X.tops(c3, c5, [(g, a, b, t) => { const k = ss((t - w(2, 'alarm')) / 0.15), fl = sin((t - w(2, 'alarm')) * 22) > 0 ? 1 : 0.3, r = p4.r, lx = p4.hx + 2.5 * r, ly = p4.hy - 2.3 * r; if (k <= 0) return; g.save(); g.globalAlpha = k;
+    glow(g, lx, ly, 6 * r, 'rgba(255,40,30,1)', 0.5 * fl); glow(g, p4.hx, p4.hy + r, 9 * r, 'rgba(255,40,30,1)', 0.16 * fl);
+    g.fillStyle = INK; g.beginPath(); g.arc(lx, ly, 0.62 * r, 0, 7); g.fill(); g.fillStyle = fl > 0.5 ? '#FF3A2A' : '#8A1A14'; g.beginPath(); g.arc(lx, ly, 0.5 * r, 0, 7); g.fill(); g.restore(); }]);
   // ---------- V6 [board] "He gasps, and the pen cap shoots down his windpipe." ----------
   X.board(B.windpipeBoard, c5, c6, { label: '6 board: the cap shoots down his windpipe', bg: '#1A2448', o: { shoot: w(3, 'shoots') - c5 - 0.05, skin: HE.skin }, cam: X.KC(c5, [[c5, 540, 900, 1.0], [c6, 540, 960, 1.06]], false) });
   // ---------- V7 "Outside with his class," (street_b): two classmates talk, a dumb-founded shrug ----------
