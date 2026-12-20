@@ -1,12 +1,12 @@
 // kit/wide/v3l321.js (W7o 12-20, K2/K3): s321 "What If You Threw Up Way Too Hard". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces, vomit is NEVER shown (a bucket + bent-over posture only). A TEEN hero ("his mom drives him"); mom is clearly older (gray hair).
 // Models: v3l307.js, v3l317.js, v3l320.js, v3l309.js, v3l301.js, v3l280.js.
-// Shots (who: pose): 1a bath_m hero bendOver + bucket (frame 0) | 1b er2_a hero sitChair (flash-forward) | 2 bed_teen_b hero lieBed + bucket | 3 bath_t hero clutchStomach | 4 hall_b hero clutchChest |
+// Shots (who: pose): 1a bath_m hero bendOver + bucket (frame 0) | 1b er2_a hero sitChair (flash-forward) | 2 bed_teen_b hero lieBed + bucket | 3 bath_w hero clutchStomach | 4 hall_b hero clutchChest |
 //   5a kitchen_b mom shocked (seated) | 5b car_s mom drive | 6 clinic_d doc holdUp scan | 7 board tube + tear | 8 er_adult_b hero lieBed (IV days) | 9 clinic_c hero sitChair BIG + nurse docTool tray + ring: ONE ice chip (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards321.js';
-const ANG = ['bath_m', 'er2_a', 'bed_teen_b', 'bath_t', 'hall_b', 'kitchen_b', 'car_s', 'clinic_d', 'er_adult_b', 'clinic_c'];
+const ANG = ['bath_m', 'er2_a', 'bed_teen_b', 'bath_w', 'hall_b', 'kitchen_b', 'car_s', 'clinic_d', 'er_adult_b', 'clinic_c'];
 const X = await S0('s321-threw-up-so-hard', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyE, hair: 'buzz', beard: null, s: 0.96 };   // a TEEN ("his mom drives him"): no beard, no bald head, no glasses
@@ -38,7 +38,7 @@ export default function spec() {
   X.shot(BB, c2, c3, { label: '2 a stomach bug, throws up all night (bedroom: in bed, a blue bucket by the pillow)', cam: push(c2, c3, p3.hx + 0.5 * p3.r, p3.hy + 1.2 * p3.r, z3, 1.04),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'sw321', o3]], { clipBelow: p3.hy + 1.5 * p3.r }), front: true }], fore: [layer(BB, 'blanket'), (g, tl, v, t) => B.bucketFx(g, p3.hx - 2.2 * p3.r, p3.hy + 3.2 * p3.r, 1.7 * p3.r, ss((t - c2) / 0.2))] });
   // ---------- 3 [bath_t] "By morning, he's still heaving, again and again." (bath_t): standing hunched, both hands on his belly ----------
-  const BT = 'bath_t', o4 = PS('clutchStomach', { at: 0.1, rock: 1, ex: 'pain', sw: 0.3 }), p4 = standOn(X, BT, 'mir', 'hero', 'sw321', o4, 1), z4 = X.headZ(p4, 280);
+  const BT = 'bath_w', o4 = PS('clutchStomach', { at: 0.1, rock: 1, ex: 'pain', sw: 0.3 }), p4 = standOn(X, BT, 'mid', 'hero', 'sw321', o4, 1), z4 = X.headZ(p4, 300);
   X.shot(BT, c3, c4, { label: "3 by morning he's still heaving, again and again (bathroom: hunched, both hands on his belly)", cam: push(c3, c4, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4, 1.04), people: [X.who('me', p4, [[c3 - 1, 'sw321', o4]])] });
   // ---------- 4 "Then a sharp, awful pain hits his chest." (hall_b): he stops in the hall, both palms on his chest ----------
   const HB = 'hall_b', o5 = PS('clutchChest', { at: 0.15, ex: 'shocked', sw: 0.3 }), p5 = X.place(HB, 'head', 'hero', 'sw321', o5, 0.25, 1), z5 = X.headZ(p5, 300);
