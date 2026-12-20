@@ -42,7 +42,7 @@ function holdTo(P, sd, name, from, a0, goal, k, o = {}) { let a1 = a0; const A0 
 const restBoth = (P, t) => { rest(P, 'F', t, 0); rest(P, 'B', t, 1.7); };
 // the same pose sitting: the act's upper body (lean, arms, head, held props) on the seated hips + legs; hand targets / grips move with it
 function sitify(P, t, o) {
-  const Q = A.seated(t, { furn: o.furn, col: o.col }), dx = Q.rx - P.rx, dy = Q.ry - P.ry, mv = (q) => (q ? [q[0] + dx, q[1] + dy] : q);
+  const Q = A.seated(t, { furn: o.furn ?? false, col: o.col })   /* K2: seated:1 = on a seat in the plate (no chair drawn); furn:true draws one */, dx = Q.rx - P.rx, dy = Q.ry - P.ry, mv = (q) => (q ? [q[0] + dx, q[1] + dy] : q);
   P.rx = Q.rx; P.ry = Q.ry; P.lF = Q.lF; P.lB = Q.lB; P.seat = Q.seat; if (Q.chair) P.chair = Q.chair; P.back.push(...Q.back); P.dx = 0;
   for (const G of P.grips) G.at = mv(G.at); for (const T of P.targets) { T.at = mv(T.at); if (T.p) T.p = mv(T.p); } P.ballAt = mv(P.ballAt); P.phoneC = mv(P.phoneC);
   return P;
@@ -96,8 +96,8 @@ export const POSES = {
     if (o.seated) sitify(P, t, o); return fin(P, 'phoneCall', o); },
   eat: (t, o) => { const P = A.eat(max(0, t - at0(o, 0)), { prop: o.prop || 'sandwich', bites: o.bites }), nm = o.prop || 'sandwich', tt = max(0, t - at0(o, 0)), N = o.bites ?? 2, GAP = 1.2, T1 = 0.85;
     const upk = ss(tt / 0.55), bt = Array.from({ length: N }, (_, k) => T1 + k * GAP), last = bt[N - 1], dn = ss((tt - last - 0.75) / 0.55); let near = 0; for (const b of bt) near = max(near, ss((tt - b + 0.38) / 0.38) * (1 - ss((tt - b - 0.05) / 0.33)));
-    const hold0 = P.hold.F, k = upk * (1 - dn); P.head -= 0.36 * near * 0.6;
-    holdTo(P, 'F', nm, (Q) => [shoulderOf(Q).map((v, i) => v + [26, 48][i]), 0.6], -0.05, (Q) => { const M = realMouth(Q), R2 = [M[0] + 17, M[1] + 16], G = [lerp(R2[0], M[0] + 3, near), lerp(R2[1], M[1] + 6, near)]; const H = HELD[nm], use = H.useOf ? H.useOf({ bite: hold0 && hold0.o ? hold0.o.bite : 0 }) : H.use; return useAt(Q, 'F', nm, G, -0.05, near > 0.97, use, 2.62); }, k);
+    const hold0 = P.hold.F, k = upk * (1 - dn); P.head -= 0.36 * near * 0.6; P.targets = P.targets.filter((T) => T.name !== nm && T.prop !== nm);
+    holdTo(P, 'F', nm, (Q) => [shoulderOf(Q).map((v, i) => v + [26, 48][i]), 0.6], -0.05, (Q) => { const M = realMouth(Q), R2 = [M[0] + 17, M[1] + 16], G = [lerp(R2[0], M[0] + 3, near), lerp(R2[1], M[1] + 6, near)]; const H = HELD[nm], use = H.useOf ? H.useOf({ bite: hold0 && hold0.o ? hold0.o.bite : 0 }) : H.use; return useAt(Q, 'F', nm, G, 1.2, false, use, 2.62); }, k);
     if (hold0) P.hold.F.o = hold0.o; rest(P, 'B', t, 1); if (o.seated) sitify(P, t, o); return fin(P, 'eat', o); },
   holdUp: (t, o) => { const P = A.holdShow(t, { prop: o.prop || 'phone', at: at0(o) }); if (o.seated) sitify(P, t, o); return fin(P, 'holdUp', o); },
   carryBag: (t, o) => { const P = A.walk(o.walk ? t : 0.4, o.walk ? o : {}); if (!o.walk) { const Q = A.stand(t); Object.assign(P, { rx: Q.rx, ry: Q.ry, lean: Q.lean, head: Q.head, lF: Q.lF, lB: Q.lB, dx: 0 }); }
