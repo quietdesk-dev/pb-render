@@ -1,5 +1,5 @@
 // K4 12-20 BED PLATES test (not a Short): every bed / ER bed plate geometry, lying (lieBed) then sitting up (holdCup), K4 on. s262 audio.
-import { S0, pt, ppm, CAST } from '../lib/short.js';
+import { S0, pt, ppm, regPlate, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 const ANG = ['bed_adult_a', 'bed_adult_s', 'bed_door', 'bed_kid_a', 'bed_kid_b', 'bed_kid_s', 'bed_teen_a', 'bed_teen_b', 'bed_teen_s', 'er_adult_a', 'er_adult_b', 'er_alt_a', 'er_alt_b', 'er_kid_a', 'er_kid_b', 'er2_a', 'er2_b', 'er2_c', 'er2_w'];
 const X = await S0('s262-skipped-water-er', ANG, { K4: true });
@@ -17,6 +17,7 @@ export default function spec() {
     X.shot(B, t0 + dt, t0 + 2 * dt, { label: `${B} sit up`, cam: X.KC(t0 + dt, [[t0 + dt, pS.hx + d[0] * 1.0 * r, pS.hy + 1.6 * r, X.headZ(pS, 220)], [t0 + 2 * dt, pS.hx + d[0] * 1.0 * r, pS.hy + 1.6 * r, X.headZ(pS, 220)]]),
       people: [X.who('me', pS, [[-1, 'pose', oS]])] });
   });
+  for (const a of ANG) regPlate(a, () => {});
   X.caps({ em: [] });
   return X.done({ music: { t0: 0, t1: END } });
 }

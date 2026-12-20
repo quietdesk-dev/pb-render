@@ -101,7 +101,7 @@ function report(log) {
   { const NM = { FACING: 'K4 FACING MISMATCH (feet / chest vs head)', SKIN: 'K4 SKIN TONE (hands + arms = the face)', SLIDE: 'K4 FOOT SLIDE (planted feet stay put; no running in place)', LIE: 'K4 LYING NOT UNDER BLANKET (bed spot = blanket + pillow)' };
     if (!log.some((L) => L.k4on)) lines.push('K4 BODY CHECK: SKIP (not a K4 spec)');
     else { const t0 = {}, last = {}, dd = {}, bad = { FACING: [], SKIN: [], SLIDE: [], LIE: [] }; const close = (k) => { const code = k.split(' ')[1]; if (last[k] - t0[k] >= 0.15 && bad[code]) bad[code].push(`${k.split(' ')[0]} ${t0[k].toFixed(1)}-${last[k].toFixed(1)} s (${dd[k]})`); delete t0[k]; };
-      for (const L of log) { const on = new Map(); if (!L.zt) for (const [id, code, d] of L.k4 || []) on.set(id + ' ' + code, d); for (const k of Object.keys(t0)) if (!on.has(k)) close(k); for (const [k, d] of on) { if (t0[k] == null) { t0[k] = L.t; dd[k] = d; } last[k] = L.t; } }
+      for (const L of log) { const on = new Map(); if (!L.zt) for (const [id, code, d] of L.k4 || []) on.set(id + ' ' + code, d); for (const k of Object.keys(t0)) if (!on.has(k) && !(/ SLIDE$/.test(k) && L.t - last[k] < 0.4)) close(k); for (const [k, d] of on) { if (t0[k] == null) { t0[k] = L.t; dd[k] = d; } last[k] = L.t; } }
       for (const k of Object.keys(t0)) close(k);
       for (const c of Object.keys(NM)) lines.push(bad[c].length ? `${NM[c]}: FAIL ${bad[c].length}: ${bad[c].slice(0, 12).join('; ')}` : `${NM[c]}: PASS`); } }
   if (f0) lines.push(f0.nh ? `FRAME-0: PASS (${f0.nh} face(s) on screen)` : 'FRAME-0: FAIL (nobody on screen at frame 0)');
