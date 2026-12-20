@@ -83,7 +83,7 @@ export const POSES = {
   sitCouch: (t, o) => { const P = A.seated(t, { furn: false }); P.lean -= 0.14; P.head += 0.08; const J = joints(P);
     putAt(P, 'F', [lerp(J.H[0], J.KF[0], 0.7), lerp(J.H[1], J.KF[1], 0.7) - 6], 1.3); putAt(P, 'B', [J.H[0] - 17, J.H[1] + 4], 0.4); P.hF = 'palm'; P.hB = 'palm'; return fin(P, 'sitCouch', o); },
   lieBed: (t, o) => fin(A.bedHead(t, o), 'lieBed', o, { F: 'hide', B: 'hide' }),   // with clipBelow at the chin on a bed plate: bed.js draws the body + arms on the blanket
-  drive: (t, o) => fin(A.drive(t, o), 'drive', o, { straight: 'FB' }),
+  drive: (t, o) => fin(A.drive(t, o), 'drive', o, { straight: 'FB', backOK: 'B', hideOK: 'B' }),   // the far arm reaches the far rim behind the body / seat (hidden in every driver shot)
   // --- hands + props ---
   holdCup: (t, o) => { const P = A.hold(t, { prop: o.prop || 'cup' }); rest(P, 'B', t, 1); limitArm(P, 'F', { hold: 1 }); if (o.seated) sitify(P, t, o); return fin(P, 'holdCup', o); },
   drink: (t, o) => { const P = A.stand(t), t0 = at0(o, 0.2), up = ss((t - t0) / 0.5) * (1 - ss((t - t0 - 0.5 - (o.sip ?? 1.3)) / 0.5)), tip = ss((t - t0 - 0.45) / 0.35) * (1 - ss((t - t0 - 0.35 - (o.sip ?? 1.3)) / 0.35)), nm = o.prop || 'cup';
@@ -117,7 +117,7 @@ export const POSES = {
   armsCrossed: (t, o) => { const P = A.stand(t), k = ss((t - at0(o, 0)) / 0.35); P.lean -= 0.03 * k; armTo(P, 'B', restQ('B', t, 1.7), [21, 44, 1.75], k); armTo(P, 'F', restQ('F', t), [6, 46, -1.45], k); P.hF = P.hB = k > 0.6 ? 'fist' : 'open';
     if (o.seated) sitify(P, t, o); return fin(P, 'armsCrossed', o, { B: k > 0.3 ? 'front' : 'auto' }); },
   thinking: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.4); P.head += 0.05 * k;
-    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 13, Hd[1] + 31], PI - 0.25]; }, k); P.hF = k > 0.5 ? 'fist' : 'open';
+    armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 3, Hd[1] + 31], PI - 0.15]; }, k); P.hF = k > 0.5 ? 'fist' : 'open';
     armTo(P, 'B', restQ('B', t, 1.7), [16, 46, 1.65], k); P.hB = k > 0.5 ? 'palm' : 'open'; P.ex = o.ex || 'curious'; if (o.seated) sitify(P, t, o); return fin(P, 'thinking', o, { B: k > 0.3 ? 'front' : 'auto', low: 'F', lowK: k }); },   // K2b: fist under the chin, the elbow low by the chest
   handsOnHead: (t, o) => { const P = A.stand(t), k = ss((t - at0(o)) / 0.35); P.head -= 0.06 * k; P.ex = o.ex || 'shocked'; P.mouth = 0.6 * k;
     armTo(P, 'F', restQ('F', t), (Q) => { const Hd = headOf(Q); return [[Hd[0] + 19, Hd[1] - 7], PI + 0.5]; }, k); armTo(P, 'B', restQ('B', t, 1.7), (Q) => { const Hd = headOf(Q); return [[Hd[0] - 21, Hd[1] - 7], PI - 0.5]; }, k);

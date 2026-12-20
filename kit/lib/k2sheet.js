@@ -7,7 +7,9 @@ import { drawPerson, poseAt, joints, SC, loadClips } from '../wide/people.js';
 import './real.js';
 import { POSES } from './poses.js';
 await loadClips();   // the mocap clips (walk / run / sit) are not loaded on a peek page by default
-const NAMES = Object.keys(POSES);
+let NAMES = Object.keys(POSES);
+// K2b 12-20: fix@p = the boss's fixed poses only (same layout as poses@p)
+const FIX = ['stand', 'talk', 'point', 'thinking', 'handsFace', 'eat', 'drink', 'phoneCall', 'run', 'wave', 'fall', 'walk', 'holdCup', 'phone', 'docTool'];
 const WHO = (n) => (/^doc/.test(n) ? 'docA' : /^(hug|handsFace|clutchChest|phoneCall|carryBag|shrug|drink)$/.test(n) ? 'girlB' : 'guyA');
 const T = { walk: [0.9, 0.3, 0.6], run: [0.9, 0.2, 0.45], fall: [1.8, 0.3, 0.6], getUp: [2.0, 0.45, 0.9], sitDown: [1.6, 0.5, 1.0], standUp: [1.6, 0.5, 1.0], drink: [1.6, 0.4, 2.6], eat: [1.0, 0.4, 2.2], openDoor: [1.6, 0.4, 1.2], cheer: [1.0, 0.25, 0.5], wave: [1.5, 0.3, 0.9], shocked: [1.0, 0.1, 0.3], talk: [0.75, 0.35, 1.2], shrug: [0.9, 0.2, 0.4] };
 const times = (n) => T[n] || [1.6, 0.25, 0.45];
@@ -35,4 +37,5 @@ export function ba(g, u) { bg(g); const p = Math.round(u), ch = 640;
     g.fillStyle = r % 2 ? 'rgba(0,0,0,0.035)' : 'rgba(255,255,255,0.25)'; g.fillRect(0, y0, 1080, ch); label(g, n, 540, y0 + 30, '#B0302A');
     [[false, 'BEFORE (K1)'], [true, 'AFTER (K2)']].forEach(([on, tag], c) => { g.save(); g.beginPath(); g.rect(c * 540, y0 + 40, 540, ch - 40); g.clip(); fig(g, n, tS, c * 540 + 240, y0 + ch - 24, 0.95, { yaw: 0.4, k2: on ? undefined : false }); g.restore(); label(g, tag, c * 540 + 270, y0 + 64, on ? '#1F7A3A' : '#8A2A2A'); }); }
 }
-export const PAGES = { poses: Math.ceil(NAMES.length / 3), close: Math.ceil(NAMES.length / 6), ba: Math.ceil(BA.length / 3) };
+export function fix(g, u) { const keep = NAMES; NAMES = FIX; try { poses(g, u); } finally { NAMES = keep; } }
+export const PAGES = { fix: Math.ceil(FIX.length / 3), poses: Math.ceil(NAMES.length / 3), close: Math.ceil(NAMES.length / 6), ba: Math.ceil(BA.length / 3) };
