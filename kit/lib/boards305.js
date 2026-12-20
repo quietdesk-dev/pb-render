@@ -42,6 +42,20 @@ export function insulinBoard(g, u) { bgf(g, '#3A2A6A', '#120A2A', 540, 760);
     g.fillStyle = INK; rr(g, x - 40, 1520, 80, 70, 14); g.fill(); g.lineWidth = 16; g.strokeStyle = INK; g.beginPath(); g.arc(x, 1520, 30, PI, 0); g.stroke(); g.fillStyle = '#FFD24A'; rr(g, x - 32, 1528, 64, 54, 10); g.fill(); g.lineWidth = 9; g.strokeStyle = '#FFD24A'; g.beginPath(); g.arc(x, 1520, 28, PI, 0); g.stroke(); }
   vig(g, 0.32, 540, 1000); grain(g, u); }
 
+
+// ---------- 3. movieBoard: a TV, a night-city movie, the progress bar fills all the way, THE END ----------
+export function movieBoard(g, u) { bgf(g, '#4A3A8A', '#140E30', 540, 800);
+  g.fillStyle = INK; rr(g, 70, 560, 940, 640, 50); g.fill(); g.fillStyle = '#2A2540'; rr(g, 86, 576, 908, 608, 40); g.fill();
+  g.save(); rr(g, 110, 600, 860, 520, 24); g.clip(); g.fillStyle = lin(g, 0, 600, 0, 1120, [[0, '#1A2A6A'], [1, '#E8704A']]); g.fillRect(110, 600, 860, 520);
+  for (let i = 0; i < 18; i++) { g.fillStyle = 'rgba(255,255,255,0.8)'; g.beginPath(); g.arc(140 + rnd(i) * 800, 620 + rnd(i + 7) * 200, 3 + 3 * rnd(i + 3), 0, 7); g.fill(); }
+  g.fillStyle = '#FFE9A8'; ell(g, 760, 720, 60, 60); g.fill();
+  for (let i = 0; i < 9; i++) { const x = 110 + i * 100, h = 140 + 150 * rnd(i + 11); g.fillStyle = '#10142E'; g.fillRect(x, 1120 - h, 92, h); g.fillStyle = '#FFD24A'; for (let j = 0; j < 4; j++) g.fillRect(x + 14 + (j % 2) * 40, 1120 - h + 24 + ((j / 2) | 0) * 50, 18, 22); }
+  const end = ss((u - 1.5) / 0.3); if (end > 0) { g.fillStyle = `rgba(10,8,24,${0.85 * end})`; g.fillRect(110, 600, 860, 520); fitText(g, 'THE END', 540, 860, 700, 150, { col: '#FFFFFF' }); }
+  g.restore();
+  const pr = ss(u / 1.7); g.fillStyle = INK; rr(g, 120, 1280, 840, 56, 28); g.fill(); g.fillStyle = '#6A6A86'; rr(g, 128, 1288, 824, 40, 20); g.fill(); g.fillStyle = '#E8473B'; rr(g, 128, 1288, max(40, 824 * pr), 40, 20); g.fill();
+  fitText(g, '2 HR MOVIE', 540, 1460, 860, 110, { col: '#FFE9A8' });
+  vig(g, 0.3, 540, 1000); grain(g, u); }
+
 // ---------- prop art: horizontal, the top at +x (draw() rotates it upright); units are arbitrary, addProp scales to the real height ----------
 export function bottleArt(g) { g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.8;
   g.fillStyle = '#9BDCF4'; g.beginPath(); g.moveTo(-8, -3.2); g.lineTo(4, -3.2); g.quadraticCurveTo(6.4, -3.2, 7.4, -1.4); g.lineTo(8.2, -1.2); g.lineTo(8.2, 1.2); g.lineTo(7.4, 1.4); g.quadraticCurveTo(6.4, 3.2, 4, 3.2); g.lineTo(-8, 3.2); g.closePath(); g.fill(); g.stroke();

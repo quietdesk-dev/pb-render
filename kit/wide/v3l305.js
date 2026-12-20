@@ -7,7 +7,7 @@ import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, 
 import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards305.js';
-const ANG = ['kitchen_e', 'er_adult_a', 'class_a', 'hall_b', 'bath_m_night', 'kitchen_c', 'kitchen_b', 'bed_teen_a', 'bed_teen_b', 'car_w', 'car_d', 'clinic_d', 'hosp_h', 'living_a', 'living_c'];
+const ANG = ['kitchen_e', 'er_adult_a', 'class_a', 'hall_b', 'bath_m_night', 'kitchen_c', 'kitchen_b', 'bed_teen_s', 'bed_teen_b', 'car_w', 'car_ps', 'clinic_d', 'hosp_h', 'living_c'];
 const X = await S0('s305-always-thirsty', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN (class, "his mom drives him"): no beard, no bald head, no glasses
@@ -63,18 +63,18 @@ export default function spec() {
   const KB = 'kitchen_b', o7 = PS('sitChair', { seated: 1, furn: false, ex: 'tired' }), q7 = seated(KB, 'seatHip', 'hero', 'sw305', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 380);
   X.shot(KB, c7, c8, { label: "4b he's lost weight and looks wiped out (sitting at the table, drained)", cam: push(c7, c8, p7.hx + 0.3 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.06), people: [X.who('me', p7, [[c7 - 1, 'sw305', q7.o]])], fore: [layer(KB, 'mid')] });
   // ---------- 5a "One morning he's too weak to stand," (bed_teen_a): on the bed edge, slumped, a hand on his belly ----------
-  const BA = 'bed_teen_a', o8 = PS('clutchStomach', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q8 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw305', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 360);
-  X.shot(BA, c8, c9, { label: "5a one morning he's too weak to stand (on the bed edge, slumped)", cam: push(c8, c9, p8.hx + 0.2 * p8.r, p8.hy + 1.5 * p8.r, z8 * 0.97, 1.06), people: [X.who('me', p8, [[c8 - 1, 'sw305', q8.o]])], fore: [layer(BA, 'mid')] });
+  const BA = 'bed_teen_s', o8 = PS('clutchStomach', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q8 = seated(BA, 'seat', 'hero', 'sw305', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 330);
+  X.shot(BA, c8, c9, { label: "5a one morning he's too weak to stand (on the bed edge, slumped)", cam: push(c8, c9, p8.hx + 0.2 * p8.r, p8.hy + 1.7 * p8.r, z8 * 0.97, 1.06), people: [X.who('me', p8, [[c8 - 1, 'sw305', q8.o]])], fore: [layer(BA, 'mid')] });
   // ---------- 5b "and he's breathing fast." (bed_teen_b): lying in bed, his chest heaving ----------
   const BB = 'bed_teen_b', o9 = PS('lieBed', { ex: 'pain' }), p9 = X.place(BB, 'lieHead', 'hero', 'sw305', o9, 0.25, 1), z9 = X.headZ(p9, 400);
   X.shot(BB, c9, c10, { label: "5b and he's breathing fast (in bed, wincing)", cam: push(c9, c10, p9.hx + 0.5 * p9.r, p9.hy + 1.2 * p9.r, z9 * 0.97, 1.05),
     people: [{ ...X.who('me', p9, [[c9 - 1, 'sw305', o9]], { clipBelow: p9.hy + 1.5 * p9.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- 6a "His mom drives him" (car_w WIDE, <= 1.5 s): mom drives, he slumps beside her ----------
-  const CW = 'car_w', qM = sit(CW, carDriver(X, CW, 'mom', -1, { ex: 'worried' })), pM = qM.p, o10 = PS('clutchChest', { furn: false, at: 0.1, ex: 'tired' }), qH = sit(CW, carRider(X, CW, 'hero', -1, 'sw305', o10, 'pHip')), pH = qH.p, z10 = X.headZ(pM, 240);
+  const CW = 'car_w', qM = sit(CW, carDriver(X, CW, 'mom', -1, { ex: 'worried' })), pM = qM.p, o10 = PS('sitChair', { furn: false, at: 0.1, ex: 'tired' }), qH = sit(CW, carRider(X, CW, 'hero', -1, 'sw305', o10, 'pHip')), pH = qH.p, z10 = X.headZ(pM, 240);
   X.shot(CW, c10, c11, { label: '6a his mom drives him (car wide: mom at the wheel, he slumps in the passenger seat)', cam: push(c10, c11, (pM.hx + pH.hx) / 2, pM.hy + 1.6 * pM.r, z10 * 0.97, 1.04), people: [X.who('mom', pM, [[c10 - 1, qM.act, qM.o]]), X.who('me', pH, [[c10 - 1, 'sw305', qH.o]])], fore: [layer(CW, 'dash')] });
-  // ---------- 6b "straight to the ER." (car_d): mom's hands tight on the wheel ----------
-  const CD = 'car_d', qD = sit(CD, carDriver(X, CD, 'mom', -1, { ex: 'worried' })), pD = qD.p, z11 = X.headZ(pD, 400);
-  X.shot(CD, c11, c12, { label: '6b straight to the ER (car front: mom drives fast, both hands on the wheel)', cam: push(c11, c12, pD.hx - 0.1 * pD.r, pD.hy + 1.3 * pD.r, z11 * 0.95, 1.05), people: [X.who('mom', pD, [[c11 - 1, qD.act, qD.o]])], fore: [layer(CD, 'dash')] });
+  // ---------- 6b "straight to the ER." (car_ps): he rides in the passenger seat, a hand on his chest, breathing hard ----------
+  const CD = 'car_ps', qD = sit(CD, carRider(X, CD, 'hero', 1, 'sw305', PS('clutchChest', { furn: false, at: 0.2, ex: 'tired' }))), pD = qD.p, z11 = X.headZ(pD, 380);
+  X.shot(CD, c11, c12, { label: '6b straight to the ER (passenger profile: a hand on his chest, breathing hard)', cam: push(c11, c12, pD.hx, pD.hy + 1.3 * pD.r, z11 * 0.95, 1.05), people: [X.who('me', pD, [[c11 - 1, 'sw305', qD.o]])], fore: [layer(CD, 'console')] });
   // ---------- 7a "The doctor says his body" (clinic_d): he sits on the exam table, the doctor talks ----------
   const CC = 'clinic_d', o12 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), q12 = seated(CC, [pt(CC, 'patHip')[0] - 400, pt(CC, 'patHip')[1], ppm(CC, 'patHip')], 'hero', 'sw305', o12, 1), p12 = q12.p, oD = PS('talk', { beats: [0.2, 0.8], ex: 'focus' }), pDo = X.place(CC, [1290, pt(CC, 'docHead')[1], ppm(CC, 'docHead')], 'doc', 'sw305', oD, 0.25, -1);
   X.shot(CC, c12, c13, { label: '7a the doctor says his body (clinic: he sits on the table, the doctor talks)', cam: push(c12, c13, (p12.hx + pDo.hx) / 2, p12.hy + 1.6 * p12.r, 0.64, 1.04), people: [X.who('me', p12, [[c12 - 1, 'sw305', q12.o]]), X.who('doc', pDo, [[c12 - 1, 'sw305', oD]])], fore: [layer(CC, 'mid')] });
@@ -85,9 +85,8 @@ export default function spec() {
   p13.x += 380; p13.hx += 380; p13.chest = [p13.chest[0] + 380, p13.chest[1]]; p13.belly = [p13.belly[0] + 380, p13.belly[1]];
   const o13n = PS('holdUp', { prop: 'meter305', ex: 'happy', at: 0.1 }), p13n = X.place(HH, [p13.hx + 3.4 * p13.r, p13.hy, ppm(HH, 'pushHead')], 'nurse', 'sw305', o13n, 0.25, -1), z13 = min(X.headZ(p13, 330), 1080 / (abs(p13.hx - p13n.hx) + 3.6 * p13.r));
   X.shot(HH, c14, c15, { label: '8 a nurse shows him how to check his blood sugar (hospital corridor: she holds up a small meter, he looks)', cam: push(c14, c15, (p13.hx + p13n.hx) / 2, p13.hy + 1.5 * p13.r, z13 * 0.97, 1.05), people: [X.who('me', p13, [[c14 - 1, 'sw305', o13]]), X.who('nurse', p13n, [[c14 - 1, 'sw305', o13n]])] });
-  // ---------- 9a "That night, he watches a whole movie" (living_a): on the couch in the evening ----------
-  const LA = 'living_a', o14 = PS('sitCouch', { seated: 1, furn: false, ex: 'happy' }), q14 = seated(LA, 'couchHip', 'hero', 'sw305', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 330);
-  X.shot(LA, c15, c16, { label: '9a that night he watches a whole movie (on the couch)', cam: push(c15, c16, p14.hx + 0.3 * p14.r, p14.hy + 1.5 * p14.r, z14 * 0.97, 1.05), people: [X.who('me', p14, [[c15 - 1, 'sw305', q14.o]])], fore: [layer(LA, 'table')] });
+  // ---------- 9a [board] "That night, he watches a whole movie" ----------
+  X.board(B.movieBoard, c15, c16, { label: '9a board: a TV, a night-city movie, the progress bar fills, THE END', bg: '#140E30', diagram: false, cam: X.KC(c15, [[c15, 540, 960, 1.0], [c16, 540, 975, 1.05]], false) });
   // ---------- 9b PUNCHLINE "without getting up once." (living_c): in the armchair, a big bowl of popcorn, a ring: BATHROOM TRIPS 0 ----------
   const LC = 'living_c', o15 = PS('holdUp', { seated: 1, furn: false, prop: 'popcorn305', at: 0.1, ex: 'happy' }), q15 = seated(LC, 'armHip', 'hero', 'sw305', o15, -1), p15 = q15.p, z15 = X.headZ(p15, 340), tR = w(9, 'getting') - 0.2;
   X.shot(LC, c16, END, { label: '9b PUNCHLINE: he never gets up (armchair, a big bowl of popcorn; ring: BATHROOM TRIPS 0)', cam: X.KC(c16, [[c16, p15.hx - 0.4 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.95], [tR - 0.02, p15.hx - 0.4 * p15.r, p15.hy + 1.4 * p15.r, z15 * 0.97], [tR + 0.25, p15.hx - 0.2 * p15.r, p15.hy + 1.3 * p15.r, z15 * 1.0], [END, p15.hx - 0.2 * p15.r, p15.hy + 1.3 * p15.r, z15 * 1.03]]),
