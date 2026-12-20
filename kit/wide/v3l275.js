@@ -40,7 +40,7 @@ export default function spec() {
   const c8 = w(5, 'something') - 0.05, c9 = w(5, 'rubber') - 0.05, c10 = w(6, 'lump') - 0.05, c11 = w(7, 'the') - 0.05, c12 = w(7, 'tore') - 0.05, c13 = w(8, 'a') - 0.05, c14 = w(8, 'sews') - 0.05;
   const c15 = w(9, 'back') - 0.05, tGag = w(9, 'shows') - 0.05, tNot = w(9, 'not');
   // ---- V1 FRAME 0 (yard_c): he walks across the lawn with every bag hooked on both hands ----
-  const YC = 'yard_c', W1 = PS('carryBag', { walk: 1, rate: 0.5, ex: 'worried' }), p1 = standOn(X, YC, 'bed', 'hero', 'sw275', W1, 1), z1 = X.headZ(p1, 560), T1 = -0.4, hF1 = HJ(p1, 'sw275', W1, T1, 'CF'), hB1 = HJ(p1, 'sw275', W1, T1, 'CB'), hd1 = HJ(p1, 'sw275', W1, T1, 'Hd');
+  const YC = 'yard_c', W1 = PS('carryBag', { walk: 1, rate: 0.5, ex: 'worried' }), p1 = standOn(X, YC, 'bed', 'hero', 'sw275', W1, 1), z1 = X.headZ(p1, 450), T1 = -0.4, hF1 = HJ(p1, 'sw275', W1, T1, 'CF'), hB1 = HJ(p1, 'sw275', W1, T1, 'CB'), hd1 = HJ(p1, 'sw275', W1, T1, 'Hd');
   X.shot(YC, 0, c1, { label: '1 he carries every bag at once (frame 0)', cam: X.KC(0, [[0, hd1(0)[0] + 0.3 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97], [c1, hd1(c1)[0] + 0.3 * p1.r, p1.hy + 1.45 * p1.r, z1 * 1.03, (u) => u]]),
     people: [{ ...X.who('me', p1, [[T1, 'sw275', { ...W1, amp: 1.5 }]]), yaw: 0.35 }], fore: [layer(YC, 'bed'), (g, tl, v, t) => { bags(g, hF1(t), p1.r, 4, t, B.BAGC, 0); bags(g, hB1(t), p1.r, 3, t, B.BAGC, 4); }] });
   // ---- V2 "needed surgery. Here's why." (er2_a flash-forward): propped up in the ER bed, hands on his chest, in pain ----
@@ -52,7 +52,7 @@ export default function spec() {
   X.shot(CD, c2, c3, { label: '3 after a big shopping trip: mom drives', cam: X.KC(c2, [[c2, pD.hx, pD.hy + 0.25 * pD.r, zD * 0.97], [c3, pD.hx, pD.hy + 0.2 * pD.r, zD * 1.05]]), people: [X.who('mom', pD, [[c2 - 1, qD.act, qD.o]])], fore: [layer(CD, 'dash')] });
   // ---- V4 "car is packed with groceries." (car_ps): he sits buried under a pile of bags on his lap, the egg carton on top ----
   const CS = 'car_ps', o4 = PS('clutchStomach', { seated: 1, furn: false, rock: 0, ex: 'worried' }), q4 = sit(CS, carRider(X, CS, 'hero', -1, 'pose', o4)), p4 = q4.p, z4 = X.headZ(p4, 420);
-  const pile = () => { const Hp = X.jointAt(p4, 'pose', 0, o4, 'Hd'), r = p4.r; return [Hp[0] + p4.f * 0.75 * r, Hp[1] + 0.1 * r]; };
+  const pile = () => { const Hp = X.jointAt(p4, 'pose', 0, o4, 'H'), r = p4.r; return [Hp[0] + p4.f * 0.75 * r, Hp[1] + 0.1 * r]; };
   X.shot(CS, c3, c4, { label: '4 the car is packed: buried under bags, eggs on top', cam: X.KC(c3, [[c3, p4.hx + 0.8 * p4.r * p4.f, p4.hy + 1.4 * p4.r, z4 * 0.97], [c4, p4.hx + 0.8 * p4.r * p4.f, p4.hy + 1.35 * p4.r, z4 * 1.05]]),
     people: [X.who('me', p4, [[c3 - 1, q4.act, q4.o]])], fore: [(g, tl, v, t) => { const [x, y] = pile(), r = p4.r, s = 2.4 * r / 100;
       B.groceryBag(g, x + 0.65 * r * p4.f, y - 2.4 * r, s, B.BAGC[1], 1, 0.02 * sin(t * 3)); B.groceryBag(g, x - 0.45 * r * p4.f, y - 2.55 * r, s, B.BAGC[3], 0, -0.02 * sin(t * 3 + 1)); B.groceryBag(g, x + 0.1 * r * p4.f, y - 2.1 * r, s, B.BAGC[0], 2, 0);
@@ -110,7 +110,7 @@ export default function spec() {
   const m0 = X.place(KI, 'islandHead', 'mom', 'sw275', oM, 0.25, 1), mm = X.place(KI, [hK.hx - 2.5 * hK.r, clipK - 3.0 * m0.r, ppK], 'mom', 'sw275', oM, 0.25, 1);
   const L17 = mm.hx - 1.35 * mm.r, R17 = hK.hx + 1.55 * hK.r, z17 = min(X.headZ(hK, 420), 1000 / (R17 - L17)), cx17 = (L17 + R17) / 2, cy17 = (hK.hy + mm.hy) / 2 + 0.8 * hK.r;
   X.shot(KI, tGag, END, { label: '17 gag: mom shows him the eggs, not one cracked', cam: X.KC(tGag, [[tGag, cx17, cy17, z17 * 0.98], [END, cx17, cy17 - 6, z17 * 1.04]]),
-    people: [{ ...X.who('mom', mm, [[tGag - 1, 'sw275', { ...oM, amp: 0.6 }]], { clipBelow: clipK }), yaw: 0.8 }, { ...X.who('me', hK, [[tGag - 1, 'dead275', o17]], { clipBelow: clipK }), hideBelow: 'FB', yaw: 0.45 }],
+    people: [{ ...X.who('mom', mm, [[tGag - 1, 'sw275', { ...oM, amp: 0.6 }]], { clipBelow: clipK }), hideBelow: 'B', yaw: 0.8 }, { ...X.who('me', hK, [[tGag - 1, 'dead275', o17]], { clipBelow: clipK }), hideBelow: 'FB', yaw: 0.45 }],
     fore: [layer(KI, 'island'), (g, tl, v, t) => { const k = ss((t - tNot + 0.05) / 0.25) * (1 - ss((t - tNot - 0.9) / 0.4)); if (k > 0) { const h = X.jointAt(mm, 'sw275', t - tGag + 1, oM, 'CF'); glow(g, h[0], h[1] - 0.5 * mm.r, 1.3 * mm.r, 'rgba(255,240,170,0.95)', 0.6 * k); } }] });
   X.tops(tGag, END, [(g, a, b, t) => { const S = X.jointAt(hK, 'dead275', t - tGag, o17, 'S'); B.sling(g, [S[0] - 3, S[1] - 2], [S[0] + 0.4 * hK.f * hK.r, clipK + 0.2 * hK.r], [S[0] + 0.9 * hK.f * hK.r, clipK + 0.35 * hK.r], hK.r); }]);
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
