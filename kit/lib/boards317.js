@@ -26,7 +26,7 @@ export function slipBoard(g, u, o = {}) {
   const skin = o.skin || '#B97C55';
   g.beginPath(); g.moveTo(-60, -520); g.lineTo(-10, -520); g.lineTo(0, -40); g.quadraticCurveTo(150, -30, 170, 5); g.lineTo(170, 30); g.lineTo(-90, 30); g.quadraticCurveTo(-95, -10, -60, -520); g.closePath();
   g.fillStyle = skin; g.fill(); g.lineWidth = 12; g.strokeStyle = INK; g.stroke();
-  g.fillStyle = 'rgba(255,255,255,0.18)'; g.fillRect(-45, -480, 12, 400); g.restore();
+  g.fillStyle = 'rgba(255,255,255,0.18)'; g.fillRect(-45, -480, 12, 400); for (let i = 0; i < 4; i++) { ell(g, 150 + i * 6, -8 - i * 0 + 0, 14, 12); g.fillStyle = skin; g.fill(); g.lineWidth = 8; g.strokeStyle = INK; g.stroke(); } g.restore();
   g.save(); g.setLineDash([46, 34]); g.lineWidth = 14; g.lineCap = 'round'; g.strokeStyle = '#2E86C1'; g.globalAlpha = 0.9 * ss((u - 0.3) / 0.3);
   g.beginPath(); g.moveTo(300, 1160); g.quadraticCurveTo(560, 960, 820, 1150); g.stroke(); g.restore();
   vig(g, 0.28, 520, 1300); grain(g, u); }
@@ -65,13 +65,16 @@ export function castFx(g, E, Hh, r, k = 1) {
 }
 export function bagFx(g, E, Hh, r, k = 1, t = 0) {
   if (k <= 0) return; frame(g, E, Hh, (L) => { g.globalAlpha = k; g.lineJoin = 'round'; const W = 0.8 * r, top = -(L + 0.85 * r), bot = -L * 0.12, wob = 0.03 * r * sin(t * 3);
-    g.beginPath(); g.moveTo(-W * 0.75, bot); g.lineTo(-W * 1.05, bot - 0.2 * r); g.quadraticCurveTo(-W * 1.25, top * 0.55, -W * 0.85, top + 0.1 * r); g.quadraticCurveTo(-W * 0.4, top - 0.2 * r + wob, 0, top - 0.05 * r); g.quadraticCurveTo(W * 0.4, top - 0.2 * r - wob, W * 0.85, top + 0.1 * r);
-    g.quadraticCurveTo(W * 1.25, top * 0.55, W * 1.05, bot - 0.2 * r); g.lineTo(W * 0.75, bot); g.closePath();
-    g.fillStyle = 'rgba(200,236,255,0.5)'; g.fill(); g.lineWidth = 0.07 * r; g.strokeStyle = INK; g.stroke();
-    g.strokeStyle = 'rgba(255,255,255,0.95)'; g.lineWidth = 0.07 * r; g.lineCap = 'round'; g.beginPath(); g.moveTo(-W * 0.85, bot - 0.3 * r); g.quadraticCurveTo(-W * 1.05, top * 0.5, -W * 0.7, top + 0.3 * r); g.stroke();
-    g.lineWidth = 0.04 * r; g.strokeStyle = 'rgba(80,120,150,0.7)'; for (let i = 0; i < 4; i++) { const y = bot - 0.5 * r - i * 0.5 * r; g.beginPath(); g.moveTo(W * 0.3, y); g.lineTo(W * 0.75, y - 0.18 * r); g.stroke(); }
-    // gathered neck at the elbow end, tied with a white twist-tie
-    g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(-W * 0.62, bot - 0.02 * r, W * 1.24, 0.14 * r, 0.06 * r); g.fill(); g.lineWidth = 0.05 * r; g.strokeStyle = INK; g.stroke(); });
+    // a crinkled outline: left edge up, over the top, right edge down; small zig-zags make it read as thin plastic (not a jar)
+    const pts = [[-W * 0.7, bot]]; const N = 7; for (let i = 1; i <= N; i++) { const f = i / N, x = -W * (1.05 + 0.2 * sin(f * 3)) * (1 - 0.3 * f * f), y = lerp(bot - 0.2 * r, top + 0.2 * r, f); pts.push([x + (i % 2 ? -1 : 1) * 0.07 * r, y]); }
+    pts.push([-W * 0.3, top - 0.1 * r + wob]); pts.push([0, top - 0.2 * r]); pts.push([W * 0.3, top - 0.1 * r - wob]); for (let i = N; i >= 1; i--) { const f = i / N, x = W * (1.05 + 0.2 * sin(f * 3)) * (1 - 0.3 * f * f), y = lerp(bot - 0.2 * r, top + 0.2 * r, f); pts.push([x + (i % 2 ? 1 : -1) * 0.07 * r, y]); } pts.push([W * 0.7, bot]);
+    g.beginPath(); pts.forEach((q, i) => (i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1]))); g.closePath();
+    g.fillStyle = 'rgba(205,238,255,0.38)'; g.fill(); g.lineWidth = 0.06 * r; g.strokeStyle = INK; g.stroke();
+    g.strokeStyle = 'rgba(255,255,255,0.95)'; g.lineWidth = 0.07 * r; g.lineCap = 'round'; g.beginPath(); g.moveTo(-W * 0.78, bot - 0.35 * r); g.lineTo(-W * 0.9, top * 0.55); g.lineTo(-W * 0.7, top + 0.35 * r); g.stroke();
+    g.lineWidth = 0.035 * r; g.strokeStyle = 'rgba(70,110,140,0.75)'; for (let i = 0; i < 5; i++) { const y = bot - 0.35 * r - i * 0.45 * r; g.beginPath(); g.moveTo(W * 0.2, y); g.lineTo(W * 0.5, y - 0.12 * r); g.lineTo(W * 0.8, y + 0.05 * r); g.stroke(); }
+    // the gathered, ruffled neck at the elbow end, tied with a white twist-tie + a little tail
+    g.strokeStyle = INK; g.lineWidth = 0.05 * r; for (let i = -2; i <= 2; i++) { g.beginPath(); g.moveTo(i * W * 0.28, bot - 0.02 * r); g.lineTo(i * W * 0.34, bot + 0.3 * r); g.stroke(); }
+    g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(-W * 0.52, bot + 0.02 * r, W * 1.04, 0.12 * r, 0.05 * r); g.fill(); g.stroke(); });
 }
 // a towel wrapped over the shoulders, centred at (x, y), width w
 export function towelFx(g, x, y, w, k = 1) {

@@ -17,7 +17,7 @@ CAST.dad = { ...REAL_CAST.guyD, skin: HE.skin, hair: 'short', hairCol: '#B4B0A8'
 CAST.doc = { ...REAL_CAST.docA };
 const PS = (pose, o = {}) => ({ pose, ...o });
 const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
-ACTIONS.sw317 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (ex2 && t >= exAt) P.ex = ex2; return P; };
+ACTIONS.sw317 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, hd = 0, ln = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1) + hd; P.lean += ln; if (ex2 && t >= exAt) P.ex = ex2; return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
@@ -87,12 +87,12 @@ export default function spec() {
   X.shot(KL, c8, c9, { label: '8 he gets a cast that has to stay dry (clinic: he sits on the table, arm in a sling, a white cast on the forearm)', cam: push(c8, c9, p12.hx + 0.3 * p12.r, p12.hy + 1.2 * p12.r, z12 * 0.95, 1.08),
     people: [{ ...X.who('me', p12, [[c8 - 1, 'sw317', q12.o]]), yaw: 0.4 }], fore: [castOn] });
   // ---------- 9a "Now he showers with his arm" (bed_teen_a): on the bed edge he pulls a plastic bag over his cast arm ----------
-  const BA = 'bed_teen_a', o13 = PS('sitChair', { seated: 1, furn: false, ex: 'flat', sw: 0.5 }), q13 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw317', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 400);
+  const BA = 'bed_teen_a', o13 = PS('sitChair', { seated: 1, furn: false, ex: 'flat', sw: 0.5 }), q13 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw317', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 350);
   const bag9a = (g, tl, v, t) => { const u = t - (c9 - 1), E = X.jointAt(p13, 'sw317', u, q13.o, 'EF'), Wr = X.jointAt(p13, 'sw317', u, q13.o, 'WF'), Hh = X.jointAt(p13, 'sw317', u, q13.o, 'CF'); B.castFx(g, E, Wr, p13.r, 1); B.bagFx(g, E, Hh, p13.r, ss((t - c9) / 0.3), t); };
-  X.shot(BA, c9, c9b, { label: '9a now he showers with his arm (bedroom: on the bed edge, a plastic bag over the cast arm)', cam: push(c9, c9b, p13.hx + 0.2 * p13.r, p13.hy + 1.5 * p13.r, z13 * 0.95, 1.07),
+  X.shot(BA, c9, c9b, { label: '9a now he showers with his arm (bedroom: on the bed edge, a plastic bag over the cast arm)', cam: push(c9, c9b, p13.hx + 0.2 * p13.r, p13.hy + 1.5 * p13.r, z13 * 0.92, 1.05),
     people: [X.who('me', p13, [[c9 - 1, 'sw317', q13.o]])], fore: [bag9a] });
   // ---------- 9b THE PUNCHLINE "up in a plastic bag, like he has a question." (bath_h): head BIG, the bagged cast arm shoots up like a raised hand; spray + steam ----------
-  const o14 = PS('wave', { at: 0.05, ex: 'curious', sw: 0 }), p14 = standOn(X, BH, 'sh', 'hero', 'sw317', o14, -1), z14 = X.headZ(p14, 380), sh14 = pt(BH, 'showerhead');
+  const o14 = PS('wave', { at: 0.05, ex: 'curious', sw: 0, hd: -0.18, ln: -0.12 }), p14 = standOn(X, BH, 'sh', 'hero', 'sw317', o14, 1), z14 = X.headZ(p14, 380), sh14 = pt(BH, 'showerhead');
   const bag9b = (g, tl, v, t) => { const u = t - (c9b - 1), E = X.jointAt(p14, 'sw317', u, o14, 'EF'), Wr = X.jointAt(p14, 'sw317', u, o14, 'WF'), Hh = X.jointAt(p14, 'sw317', u, o14, 'CF'); B.castFx(g, E, Wr, p14.r, 1); B.bagFx(g, E, Hh, p14.r, 1, t); };
   X.shot(BH, c9b, END, { label: '9b PUNCHLINE: showering, head BIG, the bagged cast arm held straight up like a raised hand with a question (spray + steam)', cam: X.KC(c9b, [[c9b, ...cc(p14.hx, p14.hy - 1.0 * p14.r, z14 * 0.85)], [END, ...cc(p14.hx, p14.hy - 1.0 * p14.r, z14 * 0.89)]]),
     people: [{ ...X.who('me', p14, [[c9b - 1, 'sw317', o14]], { clipBelow: p14.hy + 5 * p14.r }), hideBelow: 'B' }],
