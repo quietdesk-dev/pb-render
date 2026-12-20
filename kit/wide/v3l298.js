@@ -42,7 +42,7 @@ export default function spec() {
   X.shot(EA, c1, c2, { label: '1b almost died (flash-forward: in the ER bed, an oxygen mask)', cam: push(c1, c2, p2.hx + 0.4 * p2.r, p2.hy + 0.8 * p2.r, z2 * 0.97, 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw298', o2]], { clipBelow: p2.hy + 1.1 * p2.r }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails'), maskOn(p2, 'sw298', o2, c1 - 1)] });
   // ---------- V2a "After a big snowstorm," (street_a): he trudges along the sidewalk toward the car ----------
-  const SA = 'street_a', o3 = PS('walk', { rate: 0.7, ex: 'determined' }), p3 = standOn(X, SA, 'side2', 'hero', 'sw298', o3, 1), z3 = X.headZ(p3, 330);
+  const SA = 'street_a', o3 = PS('walk', { rate: 0.7, ex: 'determined' }), p3 = standOn(X, SA, 'side2', 'hero', 'sw298', o3, -1), z3 = X.headZ(p3, 330);
   X.shot(SA, c2, c3, { label: '2a after a big snowstorm (street: he trudges to the car, waist-up, snow falling)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.6 * p3.r, z3 * 0.97, 1.05), people: [X.who("me", p3, [[c2 - 1, "sw298", o3]])],
     });
   // ---------- V2b "he starts the car and waits inside for the heat." (car_d): driver medium, he holds up his phone ----------
@@ -63,13 +63,13 @@ export default function spec() {
   const o7 = PS('phone', { at: 0.1, ex: 'tired', sw: 1.5 }), q7 = sit(CD, carRider(X, CD, 'hero', -1, 'sw298', o7, 'dHip')), p7 = q7.p, z7 = X.headZ(p7, 560);
   X.shot(CD, c8, c9 - 1.75, { label: "5b then sleepy, like he's carsick (car front, tight on his face: heavy eyes)", cam: push(c8, c9 - 1.75, p7.hx - 0.1 * p7.r, p7.hy + 1.1 * p7.r, z7 * 0.95, 1.06), people: [X.who('me', p7, [[c8 - 1, 'sw298', q7.o]])], fore: [layer(CD, 'dash')] });
   // ---------- V6a "His dad sees him slumped over" (street_a): the dad stops, shocked ----------
-  const o8 = PS('shocked', { ex: 'scared', at: 0.1 }), p8 = standOn(X, SA, 'side', 'dad', 'sw298', o8, 1), z8 = X.headZ(p8, 360);
+  const o8 = PS('shocked', { ex: 'scared', at: 0.1 }), p8 = standOn(X, SA, 'hoodFeet', 'dad', 'sw298', o8, -1), z8 = X.headZ(p8, 360);
   X.shot(SA, c9 - 1.75, c9, { label: '6a his dad sees him slumped over (street: the dad stops, shocked)', cam: push(c9 - 1.75, c9, p8.hx + 0.3 * p8.r, p8.hy + 1.6 * p8.r, z8 * 0.97, 1.05), people: [X.who('dad', p8, [[c9 - 1.8, 'sw298', o8]])] });
   // ---------- V6b [board] "and drags him out into the snow." ----------
   X.board(B.dragBoard, c9, c10, { label: '6b board: the dad drags him out through the snow (no faces)', bg: '#3A5A9A', diagram: false, o: { skin: SK }, cam: X.KC(c9, [[c9, 540, 960, 1.0], [c10, 540, 975, 1.05]], false) });
   // ---------- V7 "At the ER, he breathes pure oxygen through a mask for hours." (er_adult_b): he lies in bed in the mask, the doctor beside him; at "for hours" the camera tightens + a clock ring ----------
   const EB = 'er_adult_b', o9 = PS('lieBed', { ex: 'tired' }), o9d = PS('talk', { beats: [0.3, 1.1], ex: 'focus' }), pp = X.place(EB, 'head', 'hero', 'sw298', o9, 0.25, 1), pd = X.place(EB, 'doc', 'doc', 'sw298', o9d, 0.25, 1);
-  const zD = min(X.headZ(pp, 330), 1080 / (abs(pp.hx - pd.hx) + 3.4 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r, tH = w(7, 'hours') - 0.3;
+  const zD = min(X.headZ(pp, 400), 1080 / (abs(pp.hx - pd.hx) + 3.0 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r, tH = w(7, 'hours') - 0.3;
   X.shot(EB, c10, c11, { label: '7 at the ER he breathes pure oxygen through a mask (in bed, the doctor beside; a tighter framing + a clock ring at "for hours")',
     cam: X.KC(c10, [[c10, cxD, cyD, zD], [tH - 0.02, cxD, cyD, zD * 1.03], [tH + 0.25, pp.hx - 0.2 * pp.r, pp.hy + 0.9 * pp.r, zD * 1.5], [c11, pp.hx - 0.2 * pp.r, pp.hy + 0.9 * pp.r, zD * 1.54]]),
     people: [X.who('doc', pd, [[c10 - 1, 'sw298', o9d]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', pp, [[c10 - 1, 'sw298', o9]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }],
