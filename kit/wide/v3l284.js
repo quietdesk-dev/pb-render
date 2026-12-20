@@ -52,8 +52,8 @@ export default function spec() {
   X.board(B.cordBoard, c3, c4, { label: "4 board: the cord rests on the tub's edge", bg: '#3C8FC0', diagram: false, o: { lay: w(3, 'rests') - c3 + 0.1, skin: SK, top: CAST.hero.top }, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- V5 "and keeps texting." (bath_t): texting, the cord and its plug on the rim ----------
   const o6 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q6 = seated(BT, 'tubHip', 'hero', 'sw284', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 245);   // CLOSE on the hands + phone (new view)
-  const cx6 = p6.hx - 2.2 * p6.r, cy6 = p6.hy + 2.0 * p6.r;
-  X.shot(BT, c4, c6, { label: '5 and keeps texting (bath, WIDE tub, the cord on the rim)', cam: step(c4, c6, c4 + 1.3, cx6, cy6, z6, 0.88, 1.0), people: [X.who('me', p6, [[c4 - 1, 'sw284', q6.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c6, 'rim')] });
+  const cx6 = p6.hx - 3.4 * p6.r, cy6 = p6.hy + 2.0 * p6.r;
+  X.shot(BT, c4, c6, { label: '5 and keeps texting (bath, WIDE tub, the cord on the rim)', cam: step(c4, c6, c4 + 1.3, cx6, cy6, z6, 1.0, 1.15), people: [X.who('me', p6, [[c4 - 1, 'sw284', q6.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c6, 'rim')] });
   // ---------- V7 "Downstairs, his mom yells that dinner's ready." (kitchen_e): mom at the fridge, calling ----------
   const KE = 'kitchen_e', o7 = PS('talk', { beats: [0.3, 0.9, 1.5, 2.1], ex: 'neutral' }), p7 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'sw284', o7, 0.3, 1), z7 = X.headZ(p7, 400);
   X.shot(KE, c6, c7, { label: "7 downstairs mom yells that dinner's ready (kitchen, calling)", cam: push(c6, c7, p7.hx, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05), people: [X.who('mom', p7, [[c6 - 0.3, 'sw284', o7]])], fore: [layer(KE, 'mid')] });
