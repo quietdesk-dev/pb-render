@@ -51,7 +51,7 @@ export default function spec() {
     people: [X.who('me', p5, [[c3b - 0.3, 'sw323', o5]])], fore: [layer(LB, 'couch')] });
   // ---------- 4 "A piece of his tooth is in his hand." (kitchen_e): at the fridge, he holds up a white tooth chip ----------
   const KE = 'kitchen_e', o6 = PS('holdUp', { prop: 'tooth323', at: 0.1, ex: 'worried', sw: 0.3 }), p6 = X.place(KE, 'fridgeHead', 'hero', 'sw323', o6, 0.25, 1), z6 = X.headZ(p6, 330);
-  X.shot(KE, c4, c5, { label: '4 a piece of his tooth is in his hand (kitchen at the fridge: he holds up a white tooth chip, stunned)', cam: push(c4, c5, p6.hx + 0.2 * p6.r, p6.hy + 1.6 * p6.r, z6 * 0.97, 1.05),
+  X.shot(KE, c4, c5, { label: '4 a piece of his tooth is in his hand (kitchen at the fridge: he holds up a white tooth chip, stunned)', cam: push(c4, c5, p6.hx + 0.2 * p6.r, p6.hy + 0.9 * p6.r, z6 * 0.97, 1.05),
     people: [X.who('me', p6, [[c4 - 0.3, 'sw323', o6]])] });
   // ---------- 5a "He gasps" (bath_m): at the mirror, both hands on his cheeks, mouth open ----------
   const BM = 'bath_m', o7 = PS('handsFace', { at: 0.05, ex: 'pain', mouth: 0.8, sw: 0.3 }), p7 = standOn(X, BM, 'mir', 'hero', 'sw323', o7, 1), z7 = X.headZ(p7, 330);
