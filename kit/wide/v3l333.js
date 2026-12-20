@@ -50,7 +50,7 @@ export default function spec() {
   X.shot(SC, c2b, c3, { label: '2b while he walks through the park (path wide, <= 1.5 s: he strolls past, dark clouds, a light drizzle)', cam: push(c2b, c3, cam4, 1.03),
     people: [X.who('me', p4, [[T4, 'sw333', R4]])], fore: [storm(cam4, { dark: 0.22, clouds: 1, rain: 0.35 })] });
   // ---------- 3a "Rain pours down," (street_b): both hands on his head against the rain ----------
-  const SB = 'street_b', o5 = PS('shrug', { at: 0.1, ex: 'worried', sw: 0.2 }), p5 = standOn(X, SB, 'walk', 'hero', 'sw333', o5, 1), cam5 = frame(p5, 330, 1000, 330);
+  const SB = 'street_b', o5 = PS('shrug', { at: 0.1, ex: 'worried', sw: 0.2 }), p5 = standOn(X, SB, 'stroll', 'hero', 'sw333', o5, 1), cam5 = frame(p5, 330, 1000, 0);
   X.shot(SB, c3, c3b, { label: '3a rain pours down (sidewalk: he shrugs, palms up, heavy rain)', cam: push(c3, c3b, cam5, 1.05), people: [X.who('me', p5, [[c3 - 1, 'sw333', o5]])], fore: [storm(cam5, { dark: 0.28, clouds: 1, rain: 1.5 })] });
   // ---------- 3b "so he runs under the biggest tree." (yard_a): he runs left across the lawn to a big tree ----------
   const YA = 'yard_a', R6 = PS('run', { rate: 0.1, ex: 'worried', sw: 0.1 }), T6 = c3b - 0.3, p6 = midAt(standOn(X, YA, 'swing', 'hero', 'sw333', PS('stand'), -1), R6, -1, T6, (c3b + c4) / 2, 880), z6 = X.headZ(p6, 300), cam6 = cc(800, p6.hy + 1.9 * p6.r, z6 * 0.97);
@@ -67,7 +67,7 @@ export default function spec() {
   // ---------- 5a [board] "Lightning hits the tree," ----------
   X.board(B.boltBoard333, c5, c5b, { label: '5a board: a stormy night, one steady bolt hits the big tree, the power zigzags down the trunk toward the man leaning on it', bg: '#0B1030', diagram: false, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c5b, 540, 975, 1.05]], false) });
   // ---------- 5b "and the power jumps into him." (street_c, closer, facing right): a yellow zap around him ----------
-  const o9 = PS('shocked', { at: 0.05, ex: 'shocked', sw: 0.1 }), p9 = standOn(X, SC, 'stroll', 'hero', 'sw333', o9, 1), cam9 = frame(p9, 330, 1060, 0);
+  const o9 = PS('shocked', { at: 0.05, ex: 'shocked', sw: 0.1 }), p9 = standOn(X, SC, 'walk', 'hero', 'sw333', o9, 1), cam9 = frame(p9, 330, 1200, -110);
   X.shot(SC, c5b, c6, { label: '5b the power jumps into him (sidewalk close: he jolts, a steady yellow zap around his body)', cam: push(c5b, c6, cam9, 1.05),
     people: [X.who('me', p9, [[c5b - 1, 'sw333', o9]])], fore: [storm(cam9, { dark: 0.3, clouds: 1, rain: 1.3 })], });
   X.tops(c5b, c6, [(g, a, b, t) => B.zapFx333(g, p9.hx, p9.hy + 1.2 * p9.r, p9.r, t, ss((t - c5b) / 0.15))]);
@@ -78,7 +78,7 @@ export default function spec() {
     people: [X.who('me', p10, [[c6 - 1, 'sw333', o10], [tFall, 'sw333', o10f]])], fore: [storm(cc(p10.hx, p10.hy + 2.0 * p10.r, z10 * 0.85), { dark: 0.3, clouds: 1, rain: 1.2 })] });
   // ---------- 6b "and a stranger calls 911." (street_a): a stranger at the car hood, phone at his ear, rain ----------
   const o11 = PS('phoneCall', { at: 0.1, ex: 'worried', sw: 0.2 }), p11 = standOn(X, SA, 'side2', 'stranger', 'sw333', o11, 1), z11 = X.headZ(p11, 330), cam11 = cc(p11.hx, p11.hy + (960 - 1000) / z11, z11);
-  X.shot(SA, c6b, c7, { label: '6b a stranger calls 911 (sidewalk: phone at his ear, rain)', cam: push(c6b, c7, cam11, 1.04), people: [X.who('stranger', p11, [[c6b - 1, 'sw333', o11]])], fore: [storm(cam11, { dark: 0.28, clouds: 1, rain: 1.4 })] });
+  X.shot(SA, c6b, c7, { label: '6b a stranger calls 911 (sidewalk: phone at his ear, rain)', cam: push(c6b, c7, cam11, 1.04), people: [X.who('stranger', p11, [[c6b - 1, 'sw333', o11]])], fore: [storm(cam11, { dark: 0.1, clouds: 1, rain: 0.8 })] });
   // ---------- 7a "In the ER, doctors check his heart" (er_adult_b): in the bed, the doctor listens with a stethoscope ----------
   const EB = 'er_adult_b', o12 = PS('lieBed', { ex: 'worried' }), oD = PS('docExam', { ex: 'focus' }), pp = X.place(EB, 'head', 'hero', 'sw333', o12, 0.25, 1), pd = X.place(EB, 'doc', 'doc', 'sw333', oD, 0.25, 1);
   const zD = min(X.headZ(pd, 330), 1080 / (abs(pp.hx - pd.hx) + 3 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
@@ -104,9 +104,9 @@ export default function spec() {
   // ---------- 9b THE PUNCHLINE "from his mom. Seen an hour ago." (living_c_day): he sits BIG in the armchair, deadpan, the phone up; the callout adds Seen 1 hour ago ----------
   const YD = 'living_c_day', o17 = PS('holdUp', { prop: 'phone', seated: 1, furn: false, at: 0.0, ex: 'flat', sw: 0.2 }), q17 = seated(YD, 'armHip', 'hero', 'sw333', o17, -1), p17 = q17.p, z17 = X.headZ(p17, 330), cam17 = cc(p17.hx, p17.hy + (960 - 1250) / z17, z17 * 0.97);
   X.shot(YD, c9b, END, { label: '9b PUNCHLINE: from his mom, Seen 1 hour ago (armchair: the hero BIG, deadpan, phone up; callout: Come inside!! Storm!! Seen 1 hour ago)', cam: push(c9b, END, cam17, 1.03),
-    people: [X.who('me', p17, [[c9b - 1, 'sw333', q17.o]])], fore: [layer(YD, 'arm'), (g, tl, v, t) => B.msgCard333(g, cam17, t, { t0: c9b - 1, seen: w(9, 'seen') - 0.1 })] });
+    people: [X.who('me', p17, [[c9b - 1, 'sw333', q17.o]])], fore: [layer(YD, 'arm'), (g, tl, v, t) => B.msgCard333(g, cam17, t, { t0: c9b - 1, seen: w(9, 'seen') - 0.1, y: 1110 })] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['tree', 'died', 'clouds', 'rain', 'runs', 'biggest', 'Thunder', 'trunk', 'dry', 'Lightning', 'power', 'drops', '911', 'ER', 'heart', 'burns', 'lucky', 'lightning', 'injuries', 'buzzes', 'Come', 'inside', 'Storm', 'mom', 'Seen', 'hour'], yAt: (t) => (t >= c9b ? 1500 : 1480) });
+  X.caps({ em: ['tree', 'died', 'clouds', 'rain', 'runs', 'biggest', 'Thunder', 'trunk', 'dry', 'Lightning', 'power', 'drops', '911', 'ER', 'heart', 'burns', 'lucky', 'lightning', 'injuries', 'buzzes', 'Come', 'inside', 'Storm', 'mom', 'Seen', 'hour'], yAt: (t) => (t >= c9b ? 330 : 1480) });
   X.sf(w(4, 'cracks') - 0.05, 'thump', -7); X.sf(w(5, 'hits') - 0.05, 'zap', -10); X.sf(tFall + 0.35, 'thump', -9); X.sf(w(9, 'buzzes') - 0.05, 'ding', -12); X.sf(w(9, 'inside') - 0.7, 'pop', -12);
   return X.done({ music: { t0: 0, t1: c9b }, beds: [[c7, c8b, 'ward']] });
 }

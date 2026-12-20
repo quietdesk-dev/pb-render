@@ -80,7 +80,7 @@ export function burnFx333(g, hx, hy, u, f, k = 1) {
 // ---------- the phone message (callout): a phone screen with Mom's text; seen = the grey 'Seen 1 hour ago' line. tail = the plate point of the phone in his hand ----------
 // o = { t0: s the card pops in, seen: s the 'Seen' line appears (or null), tail: [x, y] }
 export function msgCard333(g, cam, t, o) {
-  const [cx, cy, z] = cam, k = ss((t - o.t0) / 0.22); if (k <= 0) return; const sc = 1 + 0.05 * sin(PI * min(1, (t - o.t0) / 0.3)), PW = 880 / z, PH = (o.seen != null ? 640 : 560) / z, mx = cx, my = cy - 960 / z + (230 / z) + PH / 2;
+  const [cx, cy, z] = cam, k = ss((t - o.t0) / 0.22); if (k <= 0) return; const sc = 1 + 0.05 * sin(PI * min(1, (t - o.t0) / 0.3)), PW = 880 / z, PH = (o.seen != null ? 640 : 560) / z, mx = cx, my = cy - 960 / z + ((o.y ?? 230) / z) + PH / 2;
   g.save(); g.globalAlpha = k;
   if (o.tail) { g.fillStyle = 'rgba(255,255,255,0.28)'; g.strokeStyle = INK; g.lineWidth = 3 / z; g.beginPath(); g.moveTo(mx - PW * 0.18, my + PH / 2 - 8 / z); g.lineTo(o.tail[0], o.tail[1]); g.lineTo(mx + PW * 0.18, my + PH / 2 - 8 / z); g.closePath(); g.fill(); g.stroke(); }
   g.translate(mx, my); g.scale(sc / z, sc / z); const W = 880, H = o.seen != null ? 640 : 560;   // everything below in screen px
