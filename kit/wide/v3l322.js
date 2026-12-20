@@ -92,8 +92,9 @@ export default function spec() {
   const LB = 'living_b', o16 = PS('holdUp', { prop: 'shoes322', at: 0.15, ex: 'flat', sw: 0.2 }), o16b = PS('shrug', { seated: 1, furn: false, at: 0.2, hold: 2, ex: 'happy', sw: 0.3 });
   const p16 = standOn(X, LB, 'behind', 'hero', 'sw322', o16, 1), q16b = seated(LB, 'couchHip2', 'bro', 'sw322', o16b, -1), p16b = q16b.p;
   const z16 = min(X.headZ(p16, 290), 1080 / (abs(p16.hx - p16b.hx) + 3.2 * p16.r)), cx16 = (p16.hx + p16b.hx) / 2, cy16 = max(960 / z16, (p16.hy + p16b.hy) / 2 + 1.0 * p16.r);
-  X.shot(LB, c9b, END, { label: '9b PUNCHLINE: his little brother asks for the shoes (living room: the brother on the couch asks with his palms up, hopeful; the hero stands behind the couch holding up the orange sneakers, deadpan, big)', cam: push(c9b, END, cx16, cy16, z16, 1.03),
-    people: [X.who('me', p16, [[c9b - 1, 'sw322', o16]]), X.who('bro', p16b, [[c9b - 1, 'sw322', q16b.o]])], fore: [layer(LB, 'couch')] });
+  const cam16 = cc(cx16, cy16, z16);
+  X.shot(LB, c9b, END, { label: '9b PUNCHLINE: his little brother asks for the shoes (living room: the brother on the couch asks with his palms up, hopeful; the hero stands behind the couch holding up the orange sneakers, deadpan, big)', cam: push(c9b, END, cx16, cy16, z16, 1.03), 
+    people: [X.who('me', p16, [[c9b - 1, 'sw322', o16]]), X.who('bro', p16b, [[c9b - 1, 'sw322', q16b.o]])], fore: [layer(LB, 'couch'), ring(B.shoeRing, c9b, p16, cam16, 0)] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['blister', 'hospital', 'shoes', 'mall', 'heel', 'pops', 'red', 'hot', 'puffy', 'fever', 'redness', 'infection', 'IV', 'brother'], yAt: (t) => (t >= c9b ? 1560 : 1480) });
   X.sf(w(3, 'pops'), 'pop', -12); X.sf(w(5, 'puffy') - 0.1, 'thump', -11); X.sf(w(7, 'infection'), 'ding', -12); X.sf(w(9, 'shoes'), 'boing', -12);

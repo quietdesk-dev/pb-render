@@ -111,3 +111,9 @@ export function skinBoard(g, u) {
   vig(g, 0.3, 520, 1300); grain(g, u);
 }
 const abs0 = (x) => (x < 0 ? -x : x);
+
+// ---------- ring art 4: the new orange sneakers, big (the punchline object) ----------
+export function shoeRing(g, r, t) {
+  g.fillStyle = '#FFF4D6'; g.fillRect(-r, -r, 2 * r, 2 * r); const k = r / 9, b = 1 + 0.04 * sin(t * 5);
+  g.save(); g.scale(k * b, k * b); sneaker(g, 0, -3.2); sneaker(g, 0.9, 3.4); g.restore();
+}
