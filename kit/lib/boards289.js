@@ -44,14 +44,14 @@ export function platterDraw(g, cx, cy, W, n = 4, a = 1) { g.save(); g.globalAlph
 
 // ---- board: a drumstick cut open: golden crust, pink raw middle, a thermometer reading low ----
 export function drumBoard(g, u, o = {}) { bg(g, '#FFEBB8', '#E88A38', 540, 800);
-  const k = ss((u - 0.45) / 0.45), kn = ss((u - 0.05) / 0.3) * (1 - ss((u - 0.55) / 0.35)), CX = 500, CY = 900;
+  const k = ss((u - 0.35) / 0.35), kn = ss((u - 0.05) / 0.3) * (1 - ss((u - 0.55) / 0.35)), CX = 500, CY = 900;
   g.fillStyle = '#C98A3A'; g.fillRect(0, 1480, 1080, 440); g.fillStyle = INK; g.fillRect(0, 1472, 1080, 14);
   g.save(); g.fillStyle = 'rgba(0,0,0,0.25)'; ell(g, CX + 20, 1500, 380, 40); g.fill(); g.restore();
   // the whole drumstick (outside)
   const sw = 3 * sin(u * 3);
-  drumArt(g, CX - 40, CY + sw, 78, -0.3);
+  if (k < 1) drumArt(g, CX - 40, CY + sw, 78, -0.3, {});
   // the cross-section opens at the cut: a pink raw middle inside a golden ring
-  if (k > 0) { g.save(); g.translate(CX - 40, CY + 6); g.rotate(-0.3); g.beginPath(); g.ellipse(-70, 0, 290 * k, 230 * k, 0, 0, 7); g.fillStyle = INK; g.fill();
+  if (k > 0) { g.save(); g.translate(CX + 10, CY + 6); g.rotate(-0.3); g.beginPath(); g.ellipse(-70, 0, 290 * k, 230 * k, 0, 0, 7); g.fillStyle = INK; g.fill();
     g.beginPath(); g.ellipse(-70, 0, 275 * k, 215 * k, 0, 0, 7); g.fillStyle = GOLD2; g.fill(); g.beginPath(); g.ellipse(-70, 0, 235 * k, 175 * k, 0, 0, 7); g.fillStyle = PINK; g.fill();
     g.fillStyle = 'rgba(255,255,255,0.4)'; ell(g, -110, -50, 90 * k, 40 * k, -0.4); g.fill(); g.strokeStyle = 'rgba(190,70,90,0.5)'; g.lineWidth = 8; for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(-150 + i * 40, -40 + (i % 2) * 70, 38 * k, 0.4, 2.8); g.stroke(); }
     g.beginPath(); g.ellipse(-70, 0, 46 * k, 34 * k, 0, 0, 7); g.fillStyle = BONE; g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); g.restore(); }

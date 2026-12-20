@@ -6,7 +6,7 @@ import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, standOn, A
 import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards289.js';
-const ANG = ['yard_a', 'street_a', 'kitchen_e', 'living_a_party', 'kitchen_a', 'bath_s', 'bed_teen_b', 'living_b', 'bed_teen_a', 'bed_teen_s', 'living_a', 'hall_b', 'hosp_h', 'kitchen_b'];
+const ANG = ['yard_a', 'street_a', 'kitchen_e', 'living_a_party', 'kitchen_a', 'bath_s', 'bed_teen_b', 'living_b', 'bed_teen_a', 'class_a', 'living_a', 'hall_b', 'hosp_h', 'kitchen_b'];
 const X = await S0('s289-ate-undercooked-chicken', ANG);
 const { sin, cos, min, max, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', s: 0.96 };   // a TEEN (cooks for his mom's birthday): no beard, no bald head, no glasses
@@ -15,7 +15,7 @@ CAST.mom = { ...REAL_CAST.girlA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.ha
 CAST.nurse = { ...REAL_CAST.nurseA, hair: 'bob', hairCol: '#3B2416' };
 // ---- held props (side-on, drawn at real size by addProp) ----
 addProp('drum289', 7, 'h', { rot: -PI / 2, use: [0, -5.6], band: 3, draw(g) { g.rotate(PI / 2); g.translate(-2, 0); B.drumArt(g, 0, 0, 1, 0); } });
-addProp('pan289', 12, 'h', { rot: -PI / 2, use: [-4, 0], band: 2.6, draw(g) { g.rotate(-PI / 2); B.panArt(g); } });
+addProp('pan289', 17, 'h', { rot: -PI / 2, use: [-4, 0], band: 2.6, draw(g) { g.rotate(-PI / 2); B.panArt(g); } });
 addProp('salad289', 9, 'h', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.saladArt(g); } });
 const PS = (pose, o = {}) => ({ pose, ...o });
 // sw289: a kit pose with a small head sway (head only; the arms stay the kit's)
@@ -30,7 +30,7 @@ export default function spec() {
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = w(2, 'his') - 0.2, c4 = L0(3), c5 = w(3, 'but') - 0.05, c6 = L0(4), c7 = w(4, 'days') - 0.05, c8 = L0(5), c9 = w(5, 'but') - 0.05, c10 = L0(6), c11 = w(6, 'attacks') - 0.15, c12 = L0(7), c13 = L0(8), c14 = w(8, 'learn') - 0.05, c15 = L0(9), c16 = w(9, 'the') - 0.02;
   const tFall = w(7, 'give') + 0.05;
   // ---------- V1a FRAME 0 "This guy ate undercooked chicken" (yard_a): at the birthday table he bites a chicken leg ----------
-  const YA = 'yard_a', o1 = PS('eat', { prop: 'drum289', at: -0.5, bites: 1, ex: 'happy' }), q1 = seated(YA, 'tblHip', 'hero', 'sw289', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
+  const YA = 'yard_a', o1 = PS('eat', { prop: 'drum289', at: -0.3, bites: 1, ex: 'happy' }), q1 = seated(YA, 'tblHip', 'hero', 'sw289', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
   X.shot(YA, 0, c1, { label: '1a he bites a chicken leg at the birthday table (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05),
     people: [X.who('me', p1, [[-1, 'sw289', q1.o]])], fore: [layer(YA, 'patio')] });
   // ---------- V1b "and couldn't walk." (street_a, flash-forward): on crutches, one slow step ----------
@@ -42,13 +42,13 @@ export default function spec() {
   X.shot(KE, c2, c3, { label: '2a he cooks dinner: holds up a pan of chicken', cam: push(c2, c3, p3.hx, p3.hy + 1.3 * p3.r, z3 * 0.97, 1.06),
     people: [X.who('me', p3, [[c2 - 1, 'sw289', o3]])] });
   // ---------- V2b "for his mom's birthday." (living_a_party): mom cheers under the HAPPY BIRTHDAY banner ----------
-  const LP = 'living_a_party', o4 = PS('cheer', { ex: 'happy' }), p4 = standOn(X, LP, 'floor', 'mom', 'sw289', o4, 1), z4 = X.headZ(p4, 340);
-  X.shot(LP, c3, c4, { label: "2b for his mom's birthday (mom cheers under the HAPPY BIRTHDAY banner)", cam: push(c3, c4, p4.hx, p4.hy + 1.2 * p4.r, z4 * 0.97, 1.06),
-    people: [X.who('mom', p4, [[c3 - 1, 'sw289', o4]])], fore: [layer(LP, 'table')] });
+  const LP = 'living_a_party', o4 = PS('holdCup', { seated: 1, furn: false, at: 0.1, ex: 'happy' }), q4 = seated(LP, 'couchHip', 'mom', 'sw289', o4, 1), p4 = q4.p, z4 = X.headZ(p4, 330);
+  X.shot(LP, c3, c4, { label: "2b for his mom's birthday (mom on the couch under the HAPPY BIRTHDAY banner, a party cup)", cam: push(c3, c4, p4.hx + 0.2 * p4.r, p4.hy + 1.2 * p4.r, z4 * 0.97, 1.06),
+    people: [X.who('mom', p4, [[c3 - 1, 'sw289', q4.o]])], fore: [layer(LP, 'table')] });
   // ---------- V3a "The chicken looks done outside," (kitchen_a): he points proudly at a golden platter on the counter ----------
-  const KA = 'kitchen_a', o5 = PS('point', { ex: 'happy', at: 0.1 }), p5 = standOn(X, KA, 'counter', 'hero', 'sw289', o5, 1), z5 = X.headZ(p5, 330), cl5 = pt(KA, 'counterL');
-  X.shot(KA, c4, c5, { label: '3a the chicken looks done outside (he points proudly at the golden platter on the counter)', cam: push(c4, c5, p5.hx + 0.8 * p5.r, p5.hy + 1.9 * p5.r, z5 * 0.97, 1.05),
-    people: [X.who('me', p5, [[c4 - 1, 'sw289', o5]])], fore: [(g) => B.platterDraw(g, cl5[0] + 3.4 * p5.r, cl5[1] - 0.5 * p5.r, 4.2 * p5.r, 4, 1)] });
+  const KA = 'kitchen_a', o5 = PS('point', { ex: 'happy', at: 0.1 }), p5 = standOn(X, KA, 'counter', 'hero', 'sw289', o5, -1), z5 = X.headZ(p5, 330), cl5 = pt(KA, 'counterL');
+  X.shot(KA, c4, c5, { label: '3a the chicken looks done outside (he points proudly at the golden platter on the counter)', cam: push(c4, c5, p5.hx - 0.6 * p5.r, p5.hy + 1.9 * p5.r, z5 * 0.97, 1.05),
+    people: [X.who('me', p5, [[c4 - 1, 'sw289', o5]])], fore: [(g) => B.platterDraw(g, p5.hx - 3.0 * p5.r, cl5[1] + 0.2 * p5.r, 4.2 * p5.r, 4, 1)] });
   // ---------- V3b "but the middle is still raw." [board]: a drumstick cut open: pink in the middle ----------
   X.board(B.drumBoard, c5, c6, { label: '3b board: the drumstick is cut open, the middle is still pink', bg: '#E88A38', diagram: false, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c6, 540, 975, 1.05]], false) });
   // ---------- V4a "Germs in the raw part give him" (bath_s): sitting on the closed lid, both hands on his belly ----------
@@ -69,14 +69,14 @@ export default function spec() {
     people: [X.who('me', p9, [[c9 - 1, 'sw289', q9.o]])], fore: [layer(BA, 'mid')] });
   // ---------- V6a "His body, still fighting the germs, attacks his own nerves." [board] ----------
   X.board(B.nerveBoard, c10, c11, { label: '6a board: the defender cells turn on the nerve and bite its coating', bg: '#1B2A6B', diagram: false, cam: X.KC(c10, [[c10, 540, 960, 1.0], [c11, 540, 975, 1.05]], false) });
-  // ---------- V6b "attacks his own nerves." (bed_teen_s): on the bed edge, hand at his chin, thinking, worried ----------
-  const BT = 'bed_teen_s', o10 = PS('thinking', { seated: 1, furn: false, at: 0.1, ex: 'worried' }), p10 = X.place(BT, 'seat', 'hero', 'sw289', o10, 0.25, 1, { by: 'hip' }), z10 = X.headZ(p10, 360), q10 = { p: p10, act: 'sw289', o: o10 };
-  (SE[BT] = SE[BT] || []).push(clinicSeat(X, q10));
-  X.shot(BT, c11, c12, { label: '6b attacks his own nerves (on the bed edge, hand at his chin, worried)', cam: push(c11, c12, p10.hx, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.06),
-    people: [X.who('me', p10, [[c11 - 1, 'sw289', o10]])] });
+  // ---------- V6b "attacks his own nerves." (class_a): at his desk in class he holds up his tingling hand, shaking it, worried ----------
+  const CA = 'class_a', o10 = PS('winceHand', { seated: 1, furn: false, at: 0.1, ex: 'worried' }), q10 = seated(CA, 'hip', 'hero', 'sw289', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 360);
+  X.shot(CA, c11, c12, { label: '6b attacks his own nerves (at his desk in class, shakes his tingling hand)', cam: push(c11, c12, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.06),
+    people: [{ ...X.who('me', p10, [[c11 - 1, 'sw289', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- V7 "Soon his legs give out, and he falls getting out of bed." (living_a): he stands, then his legs buckle and he drops ----------
-  const LA = 'living_a', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = standOn(X, LA, 'floor', 'hero', 'sw289', o11, 1), z11 = X.headZ(p11, 260);
-  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops)', cam: X.KC(c12, [[c12, p11.hx, p11.hy + 1.9 * p11.r, z11 * 0.92], [tFall, p11.hx, p11.hy + 1.9 * p11.r, z11 * 0.97], [c13, p11.hx, p11.hy + 2.6 * p11.r, z11 * 1.12]]),
+  const LA = 'living_a', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = slide(standOn(X, LA, 'floor', 'hero', 'sw289', o11, 1), -430), z11 = X.headZ(p11, 250);
+  const zk = z11 * 0.9, cxl = (z) => Math.min(1620 - 540 / z, Math.max(540 / z, p11.hx)), cyl = (z, dy) => Math.min(2880 - 960 / z, p11.hy + dy * p11.r);
+  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops)', cam: X.KC(c12, [[c12, cxl(zk), cyl(zk, 2.0), zk], [tFall, cxl(zk * 1.04), cyl(zk * 1.04, 2.0), zk * 1.04], [c13, cxl(zk * 1.2), cyl(zk * 1.2, 2.6), zk * 1.2]]),
     people: [X.who('me', p11, [[c12 - 1, 'sw289', o11], [tFall, 'sw289', o11f]])], fore: [layer(LA, 'table')] });
   // ---------- V8a "In the hospital, he has to" (hall_b): the hospital hallway, he shrugs, the nurse beside him encourages ----------
   const HB = 'hall_b', o12 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.2 }), o12n = PS('talk', { beats: [0.2, 0.8], ex: 'happy' }), p12 = X.place(HB, 'head', 'hero', 'sw289', o12, 0.25, 1), hd12 = pt(HB, 'head');
@@ -90,14 +90,14 @@ export default function spec() {
     people: [X.who('me', p13, [[c14 - 1, 'sw289', o13]])] });
   // ---------- V9a "His mom never touched" [board]: the birthday table: the platter untouched, mom's plate clean, a salad ----------
   X.board(B.plateBoard, c15, c16, { label: "9a board: the chicken platter untouched, mom's plate clean, a bowl of salad", bg: '#F08A4A', diagram: false, cam: X.KC(c15, [[c15, 540, 960, 1.0], [c16, 540, 975, 1.04]], false) });
-  // ---------- V9b "the chicken. She's a vegetarian." (kitchen_b) THE PUNCHLINE: he holds his head, big; mom holds up her salad; the untouched platter on the table ----------
-  const KB = 'kitchen_b', o14 = PS('handsOnHead', { seated: 1, furn: false, at: 0.1, ex: 'shocked', mouth: 0.4 }), q14 = seated(KB, 'seatHip', 'hero', 'sw289', o14, 1), p14 = q14.p;
+  // ---------- V9b "the chicken. She's a vegetarian." (kitchen_b) THE PUNCHLINE: he shrugs, big; mom holds up her salad; the untouched platter on the table ----------
+  const KB = 'kitchen_b', o14 = PS('shrug', { seated: 1, furn: false, at: 0.1, hold: 1.6, ex: 'shocked', mouth: 0.4 }), q14 = seated(KB, 'seatHip', 'hero', 'sw289', o14, 1), p14 = q14.p;
   const sh14 = pt(KB, 'seatHead'), o14m = PS('holdUp', { prop: 'salad289', ex: 'happy', at: 0.1 }), pM14 = X.place(KB, [sh14[0] + 3.3 * p14.r, sh14[1] - 0.9 * p14.r, ppm(KB, 'seatHead')], 'mom', 'sw289', o14m, 0.25, -1);
   const z14 = min(X.headZ(p14, 270), 1080 / (abs(p14.hx - pM14.hx) + 3.8 * p14.r)), cx14 = (p14.hx + pM14.hx) / 2, cy14 = max(960 / z14, p14.hy + 1.5 * p14.r), pl = pt(KB, 'plate');
   X.shot(KB, c16, END, { label: "9b the punchline: he holds his head, big; mom holds up her salad; the chicken platter untouched on the table", cam: push(c16, END, cx14, cy14, z14 * 0.98, 1.05),
     people: [X.who('mom', pM14, [[c16 - 1, 'sw289', o14m]], { clipBelow: pl[1] }), X.who('me', p14, [[c16 - 1, 'sw289', q14.o]])], fore: [layer(KB, 'mid'), (g) => B.platterDraw(g, p14.hx + 0.1 * p14.r, pl[1] - 0.2 * p14.r, 3.8 * p14.r, 4, 1)] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['undercooked', 'chicken', 'walk', 'cooks', 'birthday', 'raw', 'germs', 'cramps', 'tingling', 'nerves', 'legs', 'falls', 'hospital', 'step', 'vegetarian'], yAt: () => 1480 });
+  X.caps({ em: ['chicken', 'walk', 'cooks', 'birthday', 'raw', 'germs', 'cramps', 'tingling', 'nerves', 'legs', 'falls', 'hospital', 'step', 'vegetarian'], yAt: () => 1480 });
   X.sf(w(3, 'raw') - 0.05, 'pop', -12); X.sf(w(6, 'attacks') + 0.05, 'pop', -12); X.sf(tFall + 0.35, 'thump', -9); X.sf(w(9, "she's") - 0.05, 'boing', -12);
   return X.done({ music: { t0: 0, t1: c16 }, beds: [[c6, c13, 'room'], [c13, c15, 'ward']] });
 }
