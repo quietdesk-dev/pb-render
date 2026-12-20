@@ -56,7 +56,7 @@ export function tableScene(g, x, y, r, u, k = 1) { if (k <= 0) return; g.save();
   g.beginPath(); g.moveTo(sx - q, sy); g.lineTo(sx + q, sy); g.moveTo(sx, sy - q); g.lineTo(sx, sy + q); g.stroke();
   g.restore(); }
 // the dog standing on the table (plate px), facing f (-1 = left), tongue out, height ~1.9 r
-export function dogOnTable(g, x, y, r, f, u, k = 1) { if (k <= 0) return; g.save(); g.globalAlpha = k; const s = 0.0088 * r;
+export function dogOnTable(g, x, y, r, f, u, k = 1) { if (k <= 0) return; g.save(); g.globalAlpha = k; const s = 0.0078 * r;
   g.fillStyle = 'rgba(0,0,0,0.2)'; ell(g, x, y + 0.03 * r, 0.82 * r, 0.1 * r); g.fill();
   dog207(g, x, y, s, u * 0.3, f, 0);
   g.save(); g.translate(x, y); g.scale(s * f, s); const lick = 0.5 + 0.5 * sin(u * 9); g.fillStyle = INK; ell(g, 112 + 3 * lick, -80, 13, 7, 0.5); g.fill(); g.fillStyle = '#F07A92'; ell(g, 112 + 3 * lick, -80, 10, 4.6, 0.5); g.fill(); g.restore();
@@ -149,4 +149,17 @@ export function stitchBoard(g, u, o = {}) { bgf(g, '#CDEBD8', '#1F6E4E', 540, 76
   arm(g, o.skin || '#E0A47A', gap, bend, st, max(0, u - 0.45));
   const nk = ss((u - 0.3) / 0.3) * (1 - ss((u - 0.85) / 0.2)); if (nk > 0) { g.save(); g.globalAlpha = nk; g.translate(360, 640 - 80 * (1 - nk)); g.rotate(0.4); g.strokeStyle = INK; g.lineWidth = 34; g.lineCap = 'round'; g.beginPath(); g.arc(0, 0, 110, -2.3, 1.1); g.stroke(); g.strokeStyle = STEEL2; g.lineWidth = 18; g.stroke(); g.restore(); }
   const ck = ss((u - 1.1) / 0.25); if (ck > 0) { g.save(); g.translate(900, 1560); g.scale(ck, ck); g.fillStyle = INK; g.beginPath(); g.arc(0, 0, 120, 0, 7); g.fill(); g.fillStyle = '#3FBF6A'; g.beginPath(); g.arc(0, 0, 108, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 46; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(-50, 4); g.lineTo(-12, 44); g.lineTo(54, -40); g.stroke(); g.strokeStyle = '#FFFFFF'; g.lineWidth = 24; g.stroke(); g.restore(); }
+  vig(g, 0.34, 520, 1300); grain(g, u); }
+
+// ---------- 6. emptyBoard: the plate, empty, a few crumbs, a smear, a question mark (the sandwich is gone) ----------
+export function emptyBoard(g, u, o = {}) {
+  bgf(g, '#FFE3A8', '#B8743A', 540, 760);
+  g.fillStyle = INK; rr(g, -20, 1280, 1120, 700, 0); g.fill(); g.fillStyle = '#D9A066'; g.fillRect(-20, 1290, 1120, 640); g.fillStyle = 'rgba(255,255,255,0.25)'; g.fillRect(0, 1300, 1080, 26);
+  const k = ss(u / 0.3);
+  g.fillStyle = 'rgba(0,0,0,0.25)'; ell(g, 548, 1460, 470, 80); g.fill();
+  g.fillStyle = INK; ell(g, 540, 1420, 480, 124); g.fill(); g.fillStyle = '#F7F7F2'; ell(g, 540, 1412, 456, 108); g.fill(); g.fillStyle = 'rgba(150,150,165,0.35)'; ell(g, 540, 1416, 300, 62); g.fill();
+  g.fillStyle = '#C48A56'; for (const [x, y, a, b] of [[330, 1400, 22, 12], [440, 1440, 14, 8], [620, 1380, 18, 10], [720, 1430, 24, 12], [560, 1420, 12, 7], [800, 1400, 12, 7]]) { ell(g, x, y, a, b, 0.3); g.fill(); }
+  g.strokeStyle = '#B8743A'; g.lineWidth = 16; g.lineCap = 'round'; g.beginPath(); g.moveTo(410, 1385); g.quadraticCurveTo(500, 1360, 610, 1400); g.stroke();
+  g.save(); g.globalAlpha = k; g.translate(540, 760 + 18 * sin(u * 4)); g.rotate(0.06 * sin(u * 3)); g.fillStyle = INK; g.font = '700 760px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.lineJoin = 'round'; g.lineWidth = 60; g.strokeStyle = INK; g.strokeText('?', 0, 0); g.fillStyle = '#FFE14D'; g.fillText('?', 0, 0); g.restore();
   vig(g, 0.34, 520, 1300); grain(g, u); }
