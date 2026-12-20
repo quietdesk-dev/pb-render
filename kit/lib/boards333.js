@@ -59,7 +59,7 @@ export function canopy333(g, cx, cy, R) {
 // ---------- a yellow zap beside the body (the power jumps into him): three steady zigzags per side, never over the face ----------
 export function zapFx333(g, cx, cy, u, t, k = 1) {
   if (k <= 0) return; g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; g.globalAlpha = min(1, k);
-  const lines = [[-1.5, -1.9, 3.2], [1.6, -1.9, 3.4], [-1.2, 1.4, 3.0], [1.3, 1.4, 3.1], [-1.9, 0.2, 2.0], [1.9, 0.4, 2.2]];
+  const lines = [[-1.8, 0.5, 3.0], [1.8, 0.5, 3.2], [-1.3, 1.5, 2.6], [1.3, 1.5, 2.7], [-2.3, 0.9, 2.4], [2.3, 0.9, 2.5]];
   for (const [dx, y0, len] of lines) {
     const pts = []; for (let i = 0; i <= 6; i++) pts.push([cx + dx * u + (i % 2 ? 1 : -1) * 0.34 * u * (i > 0 && i < 6 ? 1 : 0.2), cy + y0 * u + (len * u * i) / 6]);
     for (const [w, c] of [[0.2, 'rgba(255,226,90,0.5)'], [0.1, '#FFE45A'], [0.045, '#FFFFFF']]) { g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.lineWidth = w * u; g.strokeStyle = c; g.stroke(); }

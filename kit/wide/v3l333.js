@@ -38,7 +38,7 @@ export default function spec() {
     people: [X.who('me', p1, [[-0.6, 'sw333', o1]])],
     fore: [tree(cam1, { trunk: { x: 880, y0: 300, y1: 2200, w: 300 }, canopy: { x: 560, y: 150, R: 340 } }), storm(cam1, { dark: 0.2, rain: 1.0 })] });
   // ---------- 1b "and almost died. Here's why." (er2_c flash-forward): in the ER bed, worried ----------
-  const E2 = 'er2_c', o2 = PS('lieBed', { ex: 'worried' }), p2 = X.place(E2, 'head', 'hero', 'sw333', o2, 0.25, 1), z2 = X.headZ(p2, 330);
+  const E2 = 'er2_c', o2 = PS('lieBed', { ex: 'worried', ex2: 'pain', exAt: 1.5 }), p2 = X.place(E2, 'head', 'hero', 'sw333', o2, 0.25, 1), z2 = X.headZ(p2, 330);
   X.shot(E2, c1, c2, { label: '1b almost died (flash-forward: in the ER bed, worried)', cam: push(c1, c2, cc(p2.hx + 0.5 * p2.r, p2.hy + 0.6 * p2.r, z2 * 0.98), 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw333', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- 2a "Dark clouds roll in" (yard_c): he looks up, dark clouds roll in over the garden ----------
@@ -57,7 +57,7 @@ export default function spec() {
   X.shot(YA, c3b, c4, { label: '3b so he runs under the biggest tree (he runs left toward a big tree, rain)', cam: push(c3b, c4, cam6, 1.03),
     people: [X.who('me', p6, [[T6, 'sw333', R6]])], fore: [tree(cam6, { trunk: { x: 70, y0: 150, y1: 1900, w: 250 }, canopy: { x: 300, y: 110, R: 330 } }), storm(cam6, { dark: 0.28, clouds: 1, rain: 1.3 })] });
   // ---------- 4a "Thunder cracks," (street_a): he flinches, hands spread, the big tree overhead ----------
-  const SA = 'street_a', o7 = PS('shocked', { at: 0.1, ex: 'shocked', sw: 0.1 }), p7 = standOn(X, SA, 'side', 'hero', 'sw333', o7, 1), cam7 = frame(p7, 330, 1040, 0);
+  const SA = 'street_a', o7 = PS('shocked', { at: 0.1, ex: 'shocked', sw: 0.1 }), p7 = standOn(X, SA, 'side', 'hero', 'sw333', o7, 1), cam7 = frame(p7, 330, 1040, 200);
   X.shot(SA, c4, c4b, { label: '4a thunder cracks (sidewalk: he flinches, hands spread, the tree overhead)', cam: push(c4, c4b, cam7, 1.05),
     people: [X.who('me', p7, [[c4 - 1, 'sw333', PS('stand', { ex: 'worried' })], [w(4, 'cracks') - 0.05, 'sw333', o7]])], fore: [tree(cam7, { canopy: { x: 540, y: 110, R: 380 } }), storm(cam7, { dark: 0.3, clouds: 1, rain: 1.3 })] });
   // ---------- 4b "and he leans on the trunk to stay dry." (yard_c): he leans his back on the trunk, arms crossed ----------
@@ -67,10 +67,10 @@ export default function spec() {
   // ---------- 5a [board] "Lightning hits the tree," ----------
   X.board(B.boltBoard333, c5, c5b, { label: '5a board: a stormy night, one steady bolt hits the big tree, the power zigzags down the trunk toward the man leaning on it', bg: '#0B1030', diagram: false, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c5b, 540, 975, 1.05]], false) });
   // ---------- 5b "and the power jumps into him." (street_c, closer, facing right): a yellow zap around him ----------
-  const o9 = PS('shocked', { at: 0.05, ex: 'shocked', sw: 0.1 }), p9 = standOn(X, SC, 'walk', 'hero', 'sw333', o9, 1), cam9 = frame(p9, 330, 1200, -110);
+  const o9 = PS('shocked', { at: 0.05, ex: 'shocked', sw: 0.1 }), p9 = standOn(X, SC, 'walk', 'hero', 'sw333', o9, 1), cam9 = frame(p9, 330, 1200, 0);
   X.shot(SC, c5b, c6, { label: '5b the power jumps into him (sidewalk close: he jolts, a steady yellow zap around his body)', cam: push(c5b, c6, cam9, 1.05),
     people: [X.who('me', p9, [[c5b - 1, 'sw333', o9]])], fore: [storm(cam9, { dark: 0.3, clouds: 1, rain: 1.3 })], });
-  X.tops(c5b, c6, [(g, a, b, t) => B.zapFx333(g, p9.hx, p9.hy + 1.2 * p9.r, p9.r, t, ss((t - c5b) / 0.15))]);
+  X.tops(c5b, c6, [(g, a, b, t) => B.zapFx333(g, p9.hx, p9.hy + 1.0 * p9.r, p9.r, t, ss((t - c5b) / 0.15))]);
   // ---------- 6a "He drops," (yard_w, wide): he sways, then falls onto the wet lawn ----------
   const YW = 'yard_w', o10 = PS('stand', { ex: 'pain', sw: 0.3 }), o10f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p10 = slide(standOn(X, YW, 'lawn', 'hero', 'sw333', o10, 1), -150), z10 = X.headZ(p10, 300);
   const k10 = (t, x, y, z) => cc(x, y, z);
@@ -78,9 +78,9 @@ export default function spec() {
     people: [X.who('me', p10, [[c6 - 1, 'sw333', o10], [tFall, 'sw333', o10f]])], fore: [storm(cc(p10.hx, p10.hy + 2.0 * p10.r, z10 * 0.85), { dark: 0.3, clouds: 1, rain: 1.2 })] });
   // ---------- 6b "and a stranger calls 911." (street_a): a stranger at the car hood, phone at his ear, rain ----------
   const o11 = PS('phoneCall', { at: 0.1, ex: 'worried', sw: 0.2 }), p11 = standOn(X, SA, 'side2', 'stranger', 'sw333', o11, 1), z11 = X.headZ(p11, 330), cam11 = cc(p11.hx, p11.hy + (960 - 1000) / z11, z11);
-  X.shot(SA, c6b, c7, { label: '6b a stranger calls 911 (sidewalk: phone at his ear, rain)', cam: push(c6b, c7, cam11, 1.04), people: [X.who('stranger', p11, [[c6b - 1, 'sw333', o11]])], fore: [storm(cam11, { dark: 0.1, clouds: 1, rain: 0.8 })] });
+  X.shot(SA, c6b, c7, { label: '6b a stranger calls 911 (sidewalk: phone at his ear, rain)', cam: push(c6b, c7, cam11, 1.1), people: [X.who('stranger', p11, [[c6b - 1, 'sw333', o11], [c6b + 0.9, 'sw333', PS('talk', { beats: [0.2, 0.8], at: 0.0, ex: 'worried', sw: 0.2 })]])], fore: [storm(cam11, { dark: 0.1, clouds: 1, rain: 0.8 })] });
   // ---------- 7a "In the ER, doctors check his heart" (er_adult_b): in the bed, the doctor listens with a stethoscope ----------
-  const EB = 'er_adult_b', o12 = PS('lieBed', { ex: 'worried' }), oD = PS('docExam', { ex: 'focus' }), pp = X.place(EB, 'head', 'hero', 'sw333', o12, 0.25, 1), pd = X.place(EB, 'doc', 'doc', 'sw333', oD, 0.25, 1);
+  const EB = 'er_adult_b', o12 = PS('lieBed', { ex: 'worried' }), oD = PS('docExam', { ex: 'focus', ex2: 'worried', exAt: 1.5 }), pp = X.place(EB, 'head', 'hero', 'sw333', o12, 0.25, 1), pd = X.place(EB, 'doc', 'doc', 'sw333', oD, 0.25, 1);
   const zD = min(X.headZ(pd, 330), 1080 / (abs(pp.hx - pd.hx) + 3 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
   X.shot(EB, c7, c7b, { label: '7a in the ER the doctor checks his heart (ER bed: the doctor listens with a stethoscope)', cam: push(c7, c7b, cc(cxD, cyD, zD), 1.04),
     people: [X.who('doc', pd, [[c7 - 1, 'sw333', oD]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', pp, [[c7 - 1, 'sw333', o12]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }], fore: [layer(EB, 'mid')] });
@@ -94,12 +94,12 @@ export default function spec() {
   X.shot(EB, c8, c8b, { label: "8a they say he's lucky (ER: close on the doctor, talking)", cam: push(c8, c8b, cc(p14.hx + 0.2 * p14.r, p14.hy + 1.5 * p14.r, z14), 1.05),
     people: [X.who('doc', p14, [[c8 - 1, 'sw333', o14]], { clipBelow: pt(EB, 'bedEdge')[1] })], fore: [layer(EB, 'mid')] });
   // ---------- 8b "standing under a tree is a top cause of lightning injuries." (er_adult_a): he lies there, staring ----------
-  const EAA = 'er_adult_a', o15 = PS('lieBed', { ex: 'worried' }), p15 = X.place(EAA, 'head', 'hero', 'sw333', o15, 0.25, 1), z15 = X.headZ(p15, 330);
-  X.shot(EAA, c8b, c9, { label: '8b standing under a tree is a top cause (ER bed: he stares at the ceiling)', cam: push(c8b, c9, cc(p15.hx + 0.5 * p15.r, p15.hy + 0.5 * p15.r, z15 * 0.98), 1.05),
+  const EAA = 'er_adult_a', o15 = PS('lieBed', { ex: 'worried', ex2: 'sad', exAt: 1.6 }), p15 = X.place(EAA, 'head', 'hero', 'sw333', o15, 0.25, 1), z15 = X.headZ(p15, 330);
+  X.shot(EAA, c8b, c9, { label: '8b standing under a tree is a top cause (ER bed: he stares at the ceiling)', cam: push(c8b, c9, cc(p15.hx + 0.5 * p15.r, p15.hy + 0.5 * p15.r, z15 * 0.98), 1.12),
     people: [{ ...X.who('me', p15, [[c8b - 1, 'sw333', o15]], { clipBelow: p15.hy + 0.95 * p15.r }), front: true }], fore: [layer(EAA, 'blanket'), layer(EAA, 'rails')] });
   // ---------- 9a "His phone buzzes: Come inside!! Storm!!" (kitchen_b): at the table, his phone lights up, a callout shows Mom's text ----------
-  const KB = 'kitchen_b', o16 = PS('phone', { seated: 1, furn: false, ex: 'focus', at: 0.1, sw: 0.2 }), q16 = seated(KB, 'seatHip', 'hero', 'sw333', o16, 1), p16 = q16.p, z16 = X.headZ(p16, 330), cam16 = cc(p16.hx + 0.1 * p16.r, p16.hy + (960 - 1180) / z16, z16);
-  X.shot(KB, c9, c9b, { label: '9a his phone buzzes (kitchen table: he looks at his phone, a callout shows Mom text: Come inside!! Storm!!)', cam: push(c9, c9b, cam16, 1.04), people: [X.who('me', p16, [[c9 - 1, 'sw333', q16.o]])],
+  const KB = 'kitchen_b', o16 = PS('phone', { seated: 1, furn: false, ex: 'focus', ex2: 'flat', exAt: 1.6, at: 0.1, sw: 0.2 }), q16 = seated(KB, 'seatHip', 'hero', 'sw333', o16, 1), p16 = q16.p, z16 = X.headZ(p16, 330), cam16 = cc(p16.hx + 0.1 * p16.r, p16.hy + (960 - 1180) / z16, z16);
+  X.shot(KB, c9, c9b, { label: '9a his phone buzzes (kitchen table: he looks at his phone, a callout shows Mom text: Come inside!! Storm!!)', cam: push(c9, c9b, cam16, 1.1), people: [X.who('me', p16, [[c9 - 1, 'sw333', q16.o]])],
     fore: [(g, tl, v, t) => B.msgCard333(g, cam16, t, { t0: w(9, 'inside') - 0.7, seen: null })] });
   // ---------- 9b THE PUNCHLINE "from his mom. Seen an hour ago." (living_c_day): he sits BIG in the armchair, deadpan, the phone up; the callout adds Seen 1 hour ago ----------
   const YD = 'living_c_day', o17 = PS('holdUp', { prop: 'phone', seated: 1, furn: false, at: 0.0, ex: 'flat', sw: 0.2 }), q17 = seated(YD, 'armHip', 'hero', 'sw333', o17, -1), p17 = q17.p, z17 = X.headZ(p17, 330), cam17 = cc(p17.hx, p17.hy + (960 - 1250) / z17, z17 * 0.97);
