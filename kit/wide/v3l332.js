@@ -7,13 +7,14 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards332.js';
-const ANG = ['living_b', 'er2_c', 'living_a', 'kitchen_c', 'kitchen_g', 'kitchen_w', 'kitchen_f', 'kitchen2_i', 'er2_a', 'bed_teen_a', 'street_c', 'kitchen_a'];
+const ANG = ['living_b', 'er2_c', 'living_a', 'living_b_day', 'kitchen_c', 'kitchen_g', 'kitchen_f', 'kitchen2_i', 'er2_a', 'bed_teen_a', 'street_c', 'kitchen_a'];
 const X = await S0('s332-scared-his-sister', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN: no beard, no bald head, no glasses
 CAST.hero = { ...HE, kind: 'tee', top: '#2F7FD8', pants: '#2A2E3A' };
 CAST.sis = { ...REAL_CAST.girlB, skin: HE.skin, hair: 'ponytail', hairCol: HE.hairCol, brow: HE.hairCol, eye: HE.eye, freckles: 0, kind: 'hoodie', top: '#F2C230', pants: '#8FB0DA', s: 0.88 };   // his younger sister: his skin + hair color, a different build
 const PS = (pose, o = {}) => ({ pose, ...o });
+const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
 ACTIONS.sw332 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, mouth = null, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (ex2 && t >= exAt) P.ex = ex2; if (mouth != null) P.mouth = mouth; return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
@@ -32,29 +33,29 @@ export default function spec() {
   X.shot(E2, c1, c2, { label: '1b it went horribly wrong (flash-forward: his sister in the ER bed, worried)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.6 * p2.r, z2 * 0.98, 1.05),
     people: [{ ...X.who('sis', p2, [[c1 - 1, 'sw332', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- 2 "He's bored, so he waits behind the hallway door." (living_a): bored, plotting, an open door leaf beside him ----------
-  const LA = 'living_a', o3 = PS('thinking', { at: 0.1, ex: 'flat', ex2: 'happy', exAt: w(2, 'so') - c2, sw: 0.4 }), p3 = standOn(X, LA, 'floor', 'hero', 'sw332', o3, 1), z3 = X.headZ(p3, 330), fl3 = pt(LA, 'floorFeet')[1];
-  X.shot(LA, c2, c3, { label: '2 he is bored, so he waits behind the hallway door (living room: plotting, grinning, an open door leaf beside him)', cam: push(c2, c3, p3.hx + 0.9 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.97, 1.05),
-    people: [X.who('me', p3, [[c2 - 0.3, 'sw332', o3]])], fore: [(g) => B.doorFx332(g, p3.hx + 1.35 * p3.r, fl3 - 0.12 * p3.r, 9.2 * p3.r, 3.4 * p3.r, 1, 1)] });
+  const LA = 'living_a', o3 = PS('shrug', { at: 0.1, ex: 'flat', ex2: 'happy', exAt: w(2, 'so') - c2, sw: 0.4 }), p3 = standOn(X, LA, 'behind', 'hero', 'sw332', o3, 1), z3 = X.headZ(p3, 330), fl3 = pt(LA, 'behindFeet')[1];
+  X.shot(LA, c2, c3, { label: '2 he is bored, so he waits behind the hallway door (living room: plotting, grinning, an open door leaf beside him)', cam: push(c2, c3, p3.hx - 0.9 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.97, 1.05),
+    people: [X.who('me', p3, [[c2 - 0.3, 'sw332', o3]])], fore: [layer(LA, 'table'), (g) => B.doorFx332(g, p3.hx - 1.35 * p3.r, fl3 - 0.12 * p3.r, 9.2 * p3.r, 3.4 * p3.r, -1, 1)] });
   // ---------- 3 "His sister walks past with a full glass of juice." (living_a): she stands behind the coffee table with the juice ----------
-  const o4 = PS('holdCup', { prop: 'glass332', at: 0.1, ex: 'happy', sw: 0.4 }), p4 = standOn(X, LA, 'behind', 'sis', 'sw332', o4, -1), z4 = X.headZ(p4, 330);
-  X.shot(LA, c3, c4, { label: '3 his sister walks past with a full glass of juice (living room: she holds the glass of orange juice)', cam: push(c3, c4, p4.hx, p4.hy + 1.4 * p4.r, z4 * 0.97, 1.05),
-    people: [X.who('sis', p4, [[c3 - 0.3, 'sw332', o4]])], fore: [layer(LA, 'table')] });
+  const LBD = 'living_b_day', o4 = PS('holdCup', { prop: 'glass332', at: 0.1, ex: 'happy', sw: 0.4 }), p4 = standOn(X, LBD, 'behind', 'sis', 'sw332', o4, -1), z4 = X.headZ(p4, 330);
+  X.shot(LBD, c3, c4, { label: '3 his sister walks past with a full glass of juice (living room: she holds the glass of orange juice)', cam: push(c3, c4, p4.hx, p4.hy + 1.4 * p4.r, z4 * 0.97, 1.05),
+    people: [X.who('sis', p4, [[c3 - 0.3, 'sw332', o4]])], fore: [layer(LBD, 'couch')] });
   // ---------- 4a "He leaps out," (kitchen_c): he jumps out arms spread, mouth open (BOO) ----------
   const KC = 'kitchen_c', o5 = PS('shocked', { at: 0.15, ex: 'happy', mouth: 0.9, sw: 0.1 }), p5 = standOn(X, KC, 'counter', 'hero', 'sw332', o5, 1), z5 = X.headZ(p5, 330);
   X.shot(KC, c4, c4b, { label: '4a he leaps out (kitchen: he jumps out, arms spread, yelling boo)', cam: push(c4, c4b, p5.hx + 0.2 * p5.r, p5.hy + 1.4 * p5.r, z5 * 0.97, 1.05), people: [X.who('me', p5, [[c4 - 0.2, 'sw332', o5]])] });
   // ---------- 4b "she jumps, trips on the kitchen rug," (kitchen_g): she jumps back, the juice flies ----------
-  const KG = 'kitchen_g', o6 = PS('shocked', { at: 0.1, ex: 'shocked', mouth: 0.7, sw: 0.1 }), p6 = standOn(X, KG, 'counter', 'sis', 'sw332', o6, -1), z6 = X.headZ(p6, 330), kT = c4b - 0.2;
+  const KG = 'kitchen_g', o6 = PS('shocked', { at: 0.1, ex: 'shocked', mouth: 0.7, sw: 0.1 }), p6 = slide(standOn(X, KG, 'counter', 'sis', 'sw332', o6, -1), 860 - pt('kitchen_g', 'counterHead')[0]), z6 = X.headZ(p6, 330), kT = c4b - 0.2;
   X.shot(KG, c4b, c4c, { label: '4b she jumps back and trips (kitchen: arms flung out, juice flying)', cam: push(c4b, c4c, p6.hx, p6.hy + 1.4 * p6.r, z6 * 0.97, 1.05),
     people: [X.who('sis', p6, [[kT, 'sw332', o6]])], fore: [(g, a, b, t) => { const H = X.jointAt(p6, 'sw332', t - kT, o6, 'CF'); B.splashFx332(g, H[0], H[1], p6.r, ss((t - c4b - 0.1) / 0.5), 1 - ss((t - c4c + 0.4) / 0.4)); }] });
   // ---------- 4c "and lands on her arm." (kitchen_w, wide, <= 1.5 s): she stands, then drops to the floor ----------
-  const KW = 'kitchen_w', o7 = PS('stand', { ex: 'shocked', sw: 1.2 }), o7f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p7 = standOn(X, KW, 'counter', 'sis', 'sw332', o7, 1), fy7 = pt(KW, 'counterFeet')[1],
+  const KW = 'kitchen_c', o7 = PS('stand', { ex: 'shocked', sw: 1.2 }), o7f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p7 = standOn(X, KW, 'counter', 'sis', 'sw332', o7, -1), fy7 = pt(KW, 'counterFeet')[1],
     z7 = min(1920 / (fy7 - p7.hy + 2.2 * p7.r), 1080 / (8.2 * p7.r)), cy7 = (p7.hy - 1.4 * p7.r + fy7 + 0.8 * p7.r) / 2;
-  X.shot(KW, c4c, c5, { label: '4c she lands on her arm (kitchen wide: she drops to the floor)', cam: X.KC(c4c, [[c4c, ...cc(p7.hx, cy7, z7 * 1.0)], [c5, ...cc(p7.hx, cy7, z7 * 1.04)]]),
+  X.shot(KW, c4c, c5, { label: '4c she lands on her arm (kitchen, pulled back: she drops to the floor)', cam: X.KC(c4c, [[c4c, ...cc(p7.hx, cy7, z7 * 1.0)], [c5, ...cc(p7.hx, cy7, z7 * 1.04)]]),
     people: [X.who('sis', p7, [[c4c - 1, 'sw332', o7], [c4c + 0.1, 'sw332', o7f]])] });
   // ---------- 5a [board] "Crack!" ----------
   X.board(B.crackBoard332, c5, c5b, { label: '5a board: a bone with a crack, spark lines burst', bg: '#4A1F5E', diagram: false, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c5b, 540, 975, 1.05]], false) });
   // ---------- 5b "A sharp pain shoots up her arm." (kitchen_f): she holds her hurt hand, wincing ----------
-  const KF = 'kitchen_f', o8 = PS('winceHand', { at: 0.1, ex: 'pain', sw: 0.3 }), p8 = standOn(X, KF, 'counter', 'sis', 'sw332', o8, 1), z8 = X.headZ(p8, 330);
+  const KF = 'kitchen_f', o8 = PS('winceHand', { at: 0.1, ex: 'pain', sw: 0.3 }), p8 = slide(standOn(X, KF, 'counter', 'sis', 'sw332', o8, 1), 880 - pt('kitchen_f', 'counterHead')[0]), z8 = X.headZ(p8, 330);
   X.shot(KF, c5b, c6, { label: '5b a sharp pain shoots up her arm (kitchen: she holds her hurt wrist, wincing)', cam: push(c5b, c6, p8.hx + 0.3 * p8.r, p8.hy + 1.4 * p8.r, z8 * 0.97, 1.05), people: [X.who('sis', p8, [[c5b - 0.3, 'sw332', o8]])] });
   // ---------- 6 "He freezes, then calls their mom." (kitchen2_i): hands on his face, then the phone at his ear ----------
   const KI = 'kitchen2_i', o9 = PS('handsFace', { ex: 'shocked', sw: 0.2 }), o9b = PS('phoneCall', { at: 0.1, ex: 'worried', sw: 0.3 }), p9 = standOn(X, KI, 'island', 'hero', 'sw332', o9, 1), z9 = X.headZ(p9, 330);
@@ -73,15 +74,15 @@ export default function spec() {
     people: [X.who('sis', p11, [[k11, 'sw332', q11.o]])], fore: [layer(BA, 'mid')] });
   X.tops(c8, c8b, [(g, a, b, t) => { const E = X.jointAt(p11, 'sw332', t - k11, q11.o, 'EB'), W = X.jointAt(p11, 'sw332', t - k11, q11.o, 'WB'); B.castFx332(g, E, W, p11.r); }]);
   // ---------- 8b "and he carries her backpack for a month." (street_c): he holds her pink backpack, straining ----------
-  const SC = 'street_c', o12 = PS('holdUp', { prop: 'backpack332', at: 0.1, ex: 'pain', sw: 0.4 }), p12 = standOn(X, SC, 'walk', 'hero', 'sw332', o12, 1), z12 = X.headZ(p12, 330);
+  const SC = 'street_c', o12 = PS('holdCup', { prop: 'backpack332', at: 0.1, ex: 'pain', sw: 0.4 }), p12 = standOn(X, SC, 'walk', 'hero', 'sw332', o12, 1), z12 = X.headZ(p12, 330);
   X.shot(SC, c8b, c9, { label: '8b he carries her backpack for a month (sidewalk: he holds her pink backpack, straining)', cam: push(c8b, c9, p12.hx + 0.2 * p12.r, p12.hy + 1.5 * p12.r, z12 * 0.97, 1.05), people: [X.who('me', p12, [[c8b - 0.3, 'sw332', o12]])] });
   // ---------- 9b "A week later, she jumps out of the closet and yells boo." (living_b): she waits by the open closet door, then hops out, fists up ----------
   const LB2 = 'living_b', o13 = PS('stand', { ex: 'happy', sw: 0.5 }), o13b = PS('cheer', { at: 0.05, ex: 'happy', mouth: 0.9, sw: 0.1 }), p13 = standOn(X, LB2, 'floor', 'sis', 'sw332', o13, -1), z13 = X.headZ(p13, 330), fl13 = pt(LB2, 'floorFeet')[1];
   X.shot(LB2, c9, c9c, { label: '9b a week later she jumps out of the closet and yells boo (living room: the closet door open beside her, she hops out, fists up)', cam: push(c9, c9c, p13.hx - 0.7 * p13.r, p13.hy + 1.3 * p13.r, z13 * 0.97, 1.04),
     people: [X.who('sis', p13, [[c9 - 0.3, 'sw332', o13], [tYell - 0.15, 'sw332', o13b]])], fore: [(g) => B.doorFx332(g, p13.hx - 1.45 * p13.r, fl13 - 0.12 * p13.r, 9.2 * p13.r, 3.2 * p13.r, -1, 1)] });
-  // ---------- 9c THE PUNCHLINE "He screams louder." (kitchen_a): the hero BIG, both hands on his head, screaming ----------
-  const KA = 'kitchen_a', o14 = PS('handsOnHead', { at: 0.0, ex: 'scared', mouth: 1.0, sw: 0.8 }), p14 = standOn(X, KA, 'counter', 'hero', 'sw332', o14, 1), z14 = X.headZ(p14, 330);
-  X.shot(KA, c9c, END, { label: '9c PUNCHLINE: he screams louder (kitchen: the hero big, both hands on his head, screaming)', cam: X.KC(c9c, [[c9c, p14.hx, p14.hy + (960 - 800) / z14, z14 * 0.97], [END, p14.hx, p14.hy + (960 - 800) / (z14 * 1.03), z14 * 1.03]]),
+  // ---------- 9c THE PUNCHLINE "He screams louder." (kitchen_a): the hero BIG, jumping back, arms out, screaming ----------
+  const KA = 'kitchen_a', o14 = PS('shocked', { at: 0.0, ex: 'scared', mouth: 1.0, sw: 0.4 }), p14 = slide(standOn(X, KA, 'counter', 'hero', 'sw332', o14, 1), 800 - pt('kitchen_a', 'counterHead')[0]), z14 = X.headZ(p14, 330);
+  X.shot(KA, c9c, END, { label: '9c PUNCHLINE: he screams louder (kitchen: the hero big, jumping back, arms out, screaming)', cam: X.KC(c9c, [[c9c, p14.hx, p14.hy + (960 - 800) / z14, z14 * 0.97], [END, p14.hx, p14.hy + (960 - 800) / (z14 * 1.03), z14 * 1.03]]),
     people: [X.who('me', p14, [[c9c - 0.3, 'sw332', o14]])] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['scared', 'sister', 'wrong', 'bored', 'door', 'juice', 'leaps', 'trips', 'rug', 'Crack', 'pain', 'ER', 'X-ray', 'broken', 'cast', 'backpack', 'closet', 'boo', 'screams', 'louder'], yAt: (t) => (t >= c9c ? 1180 : 1480) });
