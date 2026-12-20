@@ -22,14 +22,15 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
-  const JX = (p, act, o, t0, nm = 'H') => (t) => { const J = X.jointAt(p, act, t - t0, o, nm), d = (ACTIONS[act](t - t0, o).dx || 0) * p.f * p.sc; return [J[0] + d, J[1]]; };
+  // measured in the cloud dry (12-20): run travels ~2570 px/s per unit of rate, walk ~586 px/s; so a fixed camera at C and the runner centred there at the middle of the shot
+  const V = { run: 2570, walk: 586 };
+  const midAt = (p, kind, rate, f, T, tm, C) => slide(p, (C - f * V[kind] * rate * (tm - T)) - p.hx);
   const SK = HE.skin;
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = w(2, 'but') - 0.05, c4 = L0(3), c5 = w(3, 'while') - 0.05, c6 = L0(4), c7 = w(4, 'and') - 0.05, c8 = L0(5), c9 = w(5, 'and') - 0.05, c10 = L0(6), c11 = L0(7), c12 = w(7, 'swollen') - 0.05, c13 = L0(8), c14 = w(8, 'hooked') - 0.05, c15 = L0(9), c16 = w(9, 'missed') - 0.3;
   const tFall = w(6, 'collapses') - 0.1;
   // ---------- V1a FRAME 0 "This guy worked out while sick" (field_a): he sprints across the field ----------
-  const FD = 'field_a', R1 = PS('run', { rate: 0.35 }), T1 = -0.3, p1 = slide(standOn(X, FD, 'field', 'hero', 'sw292', PS('stand'), 1), -200), z1 = X.headZ(p1, 300), hx1 = (t) => JX(p1, 'pose', R1, T1)(t)[0];
-  const cx1 = (hx1(0) + hx1(c1)) / 2;
-  X.shot(FD, 0, c1, { label: '1a he sprints across the field (frame 0)', cam: X.KC(0, [[0, cx1, p1.hy + 1.9 * p1.r, z1 * 0.97], [c1, cx1, p1.hy + 1.85 * p1.r, z1 * 1.03]]),
+  const FD = 'field_a', R1 = PS('run', { rate: 0.12 }), T1 = -0.3, p1 = midAt(standOn(X, FD, 'field', 'hero', 'sw292', PS('stand'), 1), 'run', 0.12, 1, T1, c1 / 2, 800), z1 = X.headZ(p1, 300);
+  X.shot(FD, 0, c1, { label: '1a he sprints across the field (frame 0)', cam: X.KC(0, [[0, 800, p1.hy + 1.9 * p1.r, z1 * 0.97], [c1, 800, p1.hy + 1.85 * p1.r, z1 * 1.03]]),
     people: [{ ...X.who('me', p1, [[T1, 'pose', R1]]), yaw: 0.3 }] });
   // ---------- V1b "and almost died. Here's why." (er_adult_a flash-forward): in the ER bed, in pain ----------
   const EA = 'er_adult_a', o2 = PS('lieBed', { ex: 'pain' }), p2 = X.place(EA, 'head', 'hero', 'sw292', o2, 0.25, 1), z2 = X.headZ(p2, 385);
@@ -44,9 +45,8 @@ export default function spec() {
   X.shot(LA, c3, c4, { label: '2b but he refuses to miss practice (arms crossed)', cam: push(c3, c4, p4.hx - 0.3 * p4.r, p4.hy + 1.9 * p4.r, z4 * 0.97, 1.05),
     people: [X.who('me', p4, [[c3 - 1, 'sw292', o4]])] });
   // ---------- V3a "He runs sprint after sprint" (field_a, closer, the other way) ----------
-  const R3 = PS('run', { rate: 0.35 }), T3 = c4 - 0.3, p5 = slide(standOn(X, FD, 'field', 'hero', 'sw292', PS('stand'), -1), 260), z5 = X.headZ(p5, 420), hx5 = (t) => JX(p5, 'pose', R3, T3)(t)[0];
-  const cx5 = (hx5(c4) + hx5(c5)) / 2;
-  X.shot(FD, c4, c5, { label: '3a sprint after sprint (closer, running the other way)', cam: X.KC(c4, [[c4, cx5, p5.hy + 1.3 * p5.r, z5 * 0.97], [c5, cx5, p5.hy + 1.25 * p5.r, z5 * 1.03]]),
+  const R3 = PS('run', { rate: 0.12 }), T3 = c4 - 0.3, p5 = midAt(standOn(X, FD, 'field', 'hero', 'sw292', PS('stand'), -1), 'run', 0.12, -1, T3, (c4 + c5) / 2, 780), z5 = X.headZ(p5, 420);
+  X.shot(FD, c4, c5, { label: '3a sprint after sprint (closer, running the other way)', cam: X.KC(c4, [[c4, 780, p5.hy + 1.3 * p5.r, z5 * 0.97], [c5, 780, p5.hy + 1.25 * p5.r, z5 * 1.03]]),
     people: [{ ...X.who('me', p5, [[T3, 'pose', R3]]), yaw: 0.3 }] });
   // ---------- V3b "while the virus is still in his body." (bath_m): at the bathroom mirror, worn out ----------
   const LB = 'bath_m', o6 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.1 }), p6 = standOn(X, LB, 'mir', 'hero', 'sw292', o6, 1), z6 = X.headZ(p6, 330);
@@ -76,19 +76,18 @@ export default function spec() {
   // ---------- V7b "his swollen heart beating all wrong." [board] ----------
   X.board(B.ecgBoard, c12, c13, { label: '7b board: the monitor line is jumpy and uneven', bg: '#0E3A3A', diagram: false, o: { irr: true }, cam: X.KC(c12, [[c12, 540, 960, 1.04], [c13, 540, 985, 1.0]], false) });
   // ---------- V8a "He spends a week in the hospital," (hosp_h): he walks slowly down the corridor ----------
-  const HH = 'hosp_h', o11 = PS('walk', { rate: 0.35 }), p11 = slide(standOn(X, HH, 'push', 'hero', 'sw292', PS('stand'), 1), -250), z11 = X.headZ(p11, 300), hx11 = (t) => JX(p11, 'pose', o11, c13 - 0.3)(t)[0];
-  const cx11 = (hx11(c13) + hx11(c14)) / 2;
-  X.shot(HH, c13, c14, { label: '8a he spends a week in the hospital (walks slowly down the corridor)', cam: X.KC(c13, [[c13, cx11, p11.hy + 2.2 * p11.r, z11 * 0.97], [c14, cx11, p11.hy + 2.15 * p11.r, z11 * 1.03]]),
-    people: [X.who('me', p11, [[c13 - 0.3, 'pose', o11]])] });
+  const HH = 'hosp_h', o11 = PS('walk', { rate: 0.35 }), T11 = c13 - 0.3, p11 = midAt(standOn(X, HH, 'push', 'hero', 'sw292', PS('stand'), 1), 'walk', 0.35, 1, T11, (c13 + c14) / 2, 580), z11 = X.headZ(p11, 300);
+  X.shot(HH, c13, c14, { label: '8a he spends a week in the hospital (walks slowly down the corridor)', cam: X.KC(c13, [[c13, 580, p11.hy + 2.2 * p11.r, z11 * 0.97], [c14, 580, p11.hy + 2.15 * p11.r, z11 * 1.03]]),
+    people: [X.who('me', p11, [[T11, 'pose', o11]])] });
   // ---------- V8b "hooked to a heart monitor." (bed_teen_b): in bed, shoulders + arms above the blanket ----------
   const BB = 'bed_teen_b', o12 = PS('lieBed', { ex: 'worried' }), p12 = X.place(BB, 'lieHead', 'hero', 'sw292', o12, 0.25, 1), z12 = X.headZ(p12, 400);
   X.shot(BB, c14, c15, { label: '8b hooked to a heart monitor (in bed)', cam: push(c14, c15, p12.hx + 0.5 * p12.r, p12.hy + 1.2 * p12.r, z12 * 0.97, 1.05),
     people: [{ ...X.who('me', p12, [[c14 - 1, 'sw292', o12]], { clipBelow: p12.hy + 1.5 * p12.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- V9a "He didn't want to miss one practice." (field_a, wide): his team keeps practicing without him ----------
-  const R13 = PS('run', { rate: 0.3 }), R14 = PS('run', { rate: 0.4 }), T13 = c15 - 0.3;
-  const p13 = slide(standOn(X, FD, 'field', 'tm1', 'sw292', PS('stand'), 1), -330), p14 = slide(standOn(X, FD, 'field', 'tm2', 'sw292', PS('stand'), 1), -60), z13 = X.headZ(p13, 230), hx13 = (t) => JX(p13, 'pose', R13, T13)(t)[0];
-  const cx13 = (hx13(c15) + hx13(c16)) / 2 + 120;
-  X.shot(FD, c15, c16, { label: '9a he did not want to miss one practice (his teammates run on without him, wide)', cam: X.KC(c15, [[c15, cx13, p13.hy + 3.0 * p13.r, z13 * 0.97], [c16, cx13, p13.hy + 2.95 * p13.r, z13 * 1.03]]),
+  const R13 = PS('run', { rate: 0.1 }), R14 = PS('run', { rate: 0.13 }), T13 = c15 - 0.3, tm13 = (c15 + c16) / 2;
+  const p13 = midAt(standOn(X, FD, 'field', 'tm1', 'sw292', PS('stand'), 1), 'run', 0.1, 1, T13, tm13, 700), p14 = midAt(standOn(X, FD, 'field', 'tm2', 'sw292', PS('stand'), 1), 'run', 0.13, 1, T13, tm13, 980), z13 = X.headZ(p13, 300);
+  const cy13 = Math.min(p13.hy + 2.6 * p13.r, 2880 - 960 / (z13 * 0.97) - 8);
+  X.shot(FD, c15, c16, { label: '9a he did not want to miss one practice (his teammates run on without him, wide)', cam: X.KC(c15, [[c15, 810, cy13, z13 * 0.97], [c16, 810, cy13, z13 * 1.0]]),
     people: [X.who('tm1', p13, [[T13, 'pose', R13]]), X.who('tm2', p14, [[T13, 'pose', R14]])] });
   // ---------- V9b "He missed the whole season." (living_a) THE PUNCHLINE: on the couch, big, in his team jersey, the team on TV without him ----------
   const o15 = PS('sitCouch', { ex: 'sad', at: 0.1 }), q15 = seated(LA, 'couchHip', 'hero', 'sw292', o15, 1), p15 = q15.p, z15 = X.headZ(p15, 330);
