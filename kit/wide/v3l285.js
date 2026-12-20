@@ -64,7 +64,7 @@ export default function spec() {
   // ---------- V7a "Doctors slide a tube into her chest" (er_adult_b): she lies in bed, the doctor holds the tube ----------
   const EA = 'er_adult_b', o7 = PS('lieBed', { ex: 'pain' }), oT = PS('holdUp', { prop: 'tube285', ex: 'focus', at: 0.2 }), pp = X.place(EA, 'head', 'hero', 'sw285', o7, 0.25, 1), pd = X.place(EA, [800, pt(EA, 'doc')[1], ppm(EA, 'doc')], 'doc', 'sw285', oT, 0.25, 1);
   const zD2 = min(X.headZ(pd, 400), 1080 / (abs(pp.hx - pd.hx) + 3.2 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
-  X.shot(EA, c11, c12, { label: '7a doctors slide a tube into her chest (ER bed, the doctor with the tube)', cam: push(c11, c12, pp.hx + 0.35 * (pd.hx - pp.hx), pp.hy + 0.9 * pd.r, Math.max(zD2, X.headZ(pp, 440)), 1.05),
+  X.shot(EA, c11, c12, { label: '7a doctors slide a tube into her chest (ER bed, the doctor with the tube)', cam: push(c11, c12, pp.hx + 0.5 * (pd.hx - pp.hx), pp.hy + 1.1 * pd.r, Math.max(zD2, X.headZ(pp, 340)), 1.05),
     people: [X.who('doc', pd, [[c11 - 1, 'sw285', oT]], { clipBelow: pt(EA, 'bedEdge')[1] }), { ...X.who('me', pp, [[c11 - 1, 'sw285', o7]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }], fore: [layer(EA, 'mid')] });
   // ---------- V7b "so she can breathe again." (er2_c): propped up in the bed, pointing at her chest, relieved ----------
   const o8 = PS('point', { seated: 1, furn: false, bed: 1, ex: 'worried' }), q8 = X.place(E2, 'head', 'hero', 'pose', o8, 0.25, 1), hd8 = pt(E2, 'head'), p8 = X.place(E2, [hd8[0] - 0.4 * q8.r, hd8[1] - 1.7 * q8.r, ppm(E2, 'head')], 'hero', 'sw285', o8, 0.25, 1), z8 = X.headZ(p8, 450); sit(E2, { p: p8, act: 'sw285', o: o8 });
@@ -77,7 +77,7 @@ export default function spec() {
   // ---------- V9b THE PUNCHLINE "Not one slice moved." (kitchen_b): she stares at the perfect pizza, hands on her cheeks ----------
   const KB = 'kitchen_b', o10 = PS('shrug', { seated: 1, ex: 'shocked', at: 0.1, hold: 5 }), q10 = seated(KB, 'seatHip', 'hero', 'sw285', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 430), pl = pt(KB, 'plate');
   // the open pizza box on the table BESIDE her (to her right, clear of her face), every slice in place; she is big and reacts (a shrug: palms up, mouth open)
-  const bs = 2.7 * p10.r, bx = p10.hx + 2.25 * p10.r, by = pl[1] - 0.2 * p10.r;
+  const bs = 2.4 * p10.r, bx = p10.hx + 2.1 * p10.r, by = pl[1] - 0.2 * p10.r;
   const pizza = (g, a, b, t) => B.pizzaCard(g, bx, by, bs, t - c15);
   X.shot(KB, c15, END, { label: '9b PUNCHLINE: not one slice moved (hero big, the open box of untouched pizza on the table beside her)', cam: push(c15, END, p10.hx + 1.05 * p10.r, p10.hy + 1.2 * p10.r, z10, 1.03), people: [X.who('me', p10, [[c15 - 1, 'sw285', q10.o]])], fore: [layer(KB, 'mid'), pizza] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
