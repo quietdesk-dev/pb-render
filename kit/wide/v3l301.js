@@ -59,11 +59,10 @@ export default function spec() {
   const CA = 'class_a', bd = pt(CA, 'board'), kg = (t) => ss((t - c8) / 0.35);
   X.shot(CA, c8, c9, { label: '5b insert: the bright chalkboard, a soft glare', cam: X.KC(c8, [[c8, bd[0], bd[1] + 120, 1.15], [c9, bd[0], bd[1] + 100, 1.28]]),
     people: [], fore: [layer(CA, 'mid'), (g, a, b, t) => B.glare(g, bd[0], bd[1], 520, kg(t), t)] });
-  // ---------- 6a "The doctor says taking them that often" (clinic_c): he sits on the exam table, the doctor talks ----------
-  const KL = 'clinic_c', o8 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), o8d = PS('talk', { beats: [0.2, 0.8, 1.4], ex: 'focus' }), q8 = seated(KL, 'patHip', 'hero', 'sw301', o8, 1), q8d = seated(KL, 'docHip', 'doc', 'sw301', o8d, -1), pP = q8.p, pD = q8d.p;
-  const z8 = min(X.headZ(pP, 300), 1080 / (abs(pD.hx - pP.hx) + 4.6 * pP.r)), cx8 = (pP.hx - pP.r + pD.hx + pD.r) / 2, cy8 = (pP.hy + pD.hy) / 2 + 1.0 * pP.r;
-  X.shot(KL, c9, c10, { label: '6a the doctor says taking them that often (clinic two-shot: he sits, the doctor talks)', cam: push(c9, c10, cx8, cy8, z8 * 0.95, 1.1),
-    people: [{ ...X.who('me', pP, [[c9 - 1, 'sw301', q8.o]]), yaw: 0.5 }, { ...X.who('doc', pD, [[c9 - 1, 'sw301', q8d.o]]), yaw: 0.5 }] });
+  // ---------- 6a "The doctor says taking them that often" (clinic_c): he sits on the exam table and listens, worried (the doctor is in the next shot) ----------
+  const KL = 'clinic_c', o8 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), q8 = seated(KL, 'patHip', 'hero', 'sw301', o8, 1), pP = q8.p, z8 = X.headZ(pP, 420);
+  X.shot(KL, c9, c10, { label: '6a the doctor says taking them that often (clinic: he sits on the exam table and listens, worried)', cam: push(c9, c10, pP.hx + 0.5 * pP.r, pP.hy + 1.2 * pP.r, z8 * 0.95, 1.07),
+    people: [{ ...X.who('me', pP, [[c9 - 1, 'sw301', q8.o]]), yaw: 0.4 }] });
   // ---------- 6b "is causing the headaches." (clinic_b): the doctor holds up the pill bottle ----------
   const KA = 'clinic_d', o9 = PS('holdUp', { prop: 'pillbottle301', at: 0.1, ex: 'focus' }), p9 = X.place(KA, [1290, pt(KA, 'docHead')[1], ppm(KA, 'docHead')], 'doc', 'sw301', o9, 0.25, -1), z9 = X.headZ(p9, 420);
   X.shot(KA, c10, c11, { label: '6b is causing the headaches (clinic: the doctor holds up the pill bottle)', cam: push(c10, c11, p9.hx - 0.4 * p9.r, p9.hy + 1.0 * p9.r, z9 * 0.95, 1.05),
@@ -75,7 +74,7 @@ export default function spec() {
   X.shot(YA, c12, c13, { label: '8a he stops, and for a week it gets worse (patio table, rough)', cam: push(c12, c13, p10.hx + 0.3 * p10.r, p10.hy + 1.3 * p10.r, z10 * 0.92, 1.06),
     people: [X.who('me', p10, [[c12 - 1, 'sw301', q10.o]])], fore: [layer(YA, 'patio')] });
   // ---------- 8b "before it gets better." (street_b): he strolls, easier ----------
-  const SB = 'street_b', o11 = PS('walk', { ex: 'happy' }), p11 = standOn(X, SB, 'stroll', 'hero', 'sw301', o11, -1), z11 = X.headZ(p11, 360);
+  const SB = 'street_b', o11 = PS('talk', { beats: [0.3, 0.9], ex: 'happy' }), p11 = standOn(X, SB, 'walk', 'hero', 'sw301', o11, -1), z11 = X.headZ(p11, 360);
   X.shot(SB, c13, c14, { label: '8b before it gets better (street: he strolls, a lighter face)', cam: push(c13, c14, p11.hx, p11.hy + 1.5 * p11.r, z11 * 0.97, 1.05),
     people: [X.who('me', p11, [[c13 - 1, 'sw301', o11]])] });
   // ---------- 9a "Back in class, he can look at the board again." (class_a insert): the same chalkboard, now calm and readable, only a faint glow ----------
@@ -83,8 +82,8 @@ export default function spec() {
   X.shot(CA, c14, c15, { label: '9a back in class he can look at the board again (class insert: the same chalkboard, calm, only a faint glow)', cam: X.KC(c14, [[c14, bd[0] - 60, bd[1] + 420, 0.95], [c15, bd[0] - 60, bd[1] + 400, 1.0]]),
     people: [], fore: [layer(CA, 'mid'), (g, a, b, t) => B.glare(g, bd[0], bd[1], 520, kg2(t), t)] });
   // ---------- 9b THE PUNCHLINE "Pop quiz." (class_b): BIG, palms up (oh no); a POP QUIZ! card pops above his head ----------
-  const o13 = PS('shrug', { seated: 1, furn: false, at: 0.05, ex: 'shocked' }), q13 = seated(CB, [pt(CB, 'hip')[0], pt(CB, 'hip')[1] - 260, ppm(CB, 'hip')], 'hero', 'sw301', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 340), r13 = p13.r;
-  const cm = (g, a, b, t) => B.quizCard(g, p13.hx + 0.5 * r13, p13.hy - 3.1 * r13, 4.4 * r13, ss((t - tQ) / 0.3), t);
+  const o13 = PS('shrug', { seated: 1, furn: false, at: 0.05, ex: 'shocked' }), q13 = seated(CB, [pt(CB, 'hip')[0], pt(CB, 'hip')[1] - 260, ppm(CB, 'hip')], 'hero', 'sw301', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 430), r13 = p13.r;
+  const cm = (g, a, b, t) => B.quizCard(g, p13.hx + 0.5 * r13, p13.hy - 2.7 * r13, 4.0 * r13, ss((t - tQ) / 0.3), t);
   X.shot(CB, c15, END, { label: '9b PUNCHLINE: he shrugs, shocked, big; a POP QUIZ! card pops above his head', cam: X.KC(c15, [[c15, ...cc(p13.hx + 0.5 * r13, p13.hy + 0.8 * r13, z13 * 0.98)], [END, ...cc(p13.hx + 0.5 * r13, p13.hy + 0.8 * r13, z13 * 1.03)]]),
     people: [{ ...X.who('me', p13, [[c15 - 1, 'sw301', q13.o]], { clipBelow: 2450 }), yaw: -0.15 }], fore: [layer(CB, 'mid'), cm] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
