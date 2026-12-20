@@ -1,12 +1,12 @@
 // kit/wide/v3l289.js (W6q 12-20, K2/K3): s289 "What If You Ate Undercooked Chicken". Poses ONLY from the K2/K3 pose kit, clean cuts (no pans, no orbits), no same pose back to back, no framing used twice. Models: v3l286.js, v3l287.js, v3l284.js.
 // Shots (who: pose): 1a yard_a hero eat (frame 0) | 1b street_a hero crutches (flash) | 2a kitchen_e hero holdUp pan | 2b living_a_party mom cheer (birthday banner) | 3a kitchen_a hero point at the golden platter | 3b board raw middle |
-//   4a bath_s hero clutchStomach (seated) | 4b bed_teen_b hero lieBed (pain) | 5a living_b hero cheer (feels better) | 5b bed_teen_a hero shocked (seated, feet) | 6a board nerve | 6b bed_teen_s hero thinking (seated) |
-//   7 yard_b hero stand -> fall (legs give out) | 8a hall_b hero shrug + nurse talk | 8b hosp_h hero crutches walk | 9a board platter + salad | 9b kitchen_b hero handsOnHead (seated) + mom holdUp salad, platter on the table (the punchline).
+//   4a bath_s hero clutchStomach (seated) | 4b bed_teen_b hero lieBed (pain) | 5a bath_m hero cheer (feels better) | 5b bed_teen_a hero shocked (seated, feet) | 6a board nerve | 6b bed_teen_s hero thinking (seated) |
+//   7 living_b hero stand -> fall (legs give out) | 8a hall_b hero shrug + nurse talk | 8b hosp_h hero crutches walk | 9a board platter + salad | 9b kitchen_b hero handsOnHead (seated) + mom holdUp salad, platter on the table (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards289.js';
-const ANG = ['yard_a', 'street_a', 'kitchen_e', 'living_a_party', 'kitchen_a', 'bath_s', 'bed_teen_b', 'living_b', 'bed_teen_a', 'class_a', 'yard_b', 'hall_b', 'hosp_h', 'kitchen_b'];
+const ANG = ['yard_a', 'street_a', 'kitchen_e', 'living_a_party', 'kitchen_a', 'bath_s', 'bed_teen_b', 'bath_m', 'bed_teen_a', 'class_a', 'living_b', 'hall_b', 'hosp_h', 'kitchen_b'];
 const X = await S0('s289-ate-undercooked-chicken', ANG);
 const { sin, cos, min, max, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', s: 0.96 };   // a TEEN (cooks for his mom's birthday): no beard, no bald head, no glasses
@@ -59,10 +59,10 @@ export default function spec() {
   const BB = 'bed_teen_b', o7 = PS('lieBed', { ex: 'pain' }), p7 = X.place(BB, 'lieHead', 'hero', 'sw289', o7, 0.25, 1), z7 = X.headZ(p7, 400);
   X.shot(BB, c7, c8, { label: '4b days of stomach cramps (in bed, wincing)', cam: push(c7, c8, p7.hx + 0.5 * p7.r, p7.hy + 1.2 * p7.r, z7 * 0.97, 1.05),
     people: [{ ...X.who('me', p7, [[c7 - 1, 'sw289', o7]], { clipBelow: p7.hy + 1.5 * p7.r }), front: true }], fore: [layer(BB, 'blanket')] });
-  // ---------- V5a "He feels better," (living_b): behind the couch, fist up, a relieved cheer ----------
-  const LB = 'living_b', o8 = PS('cheer', { ex: 'happy', at: 0.1 }), p8 = standOn(X, LB, 'behind', 'hero', 'sw289', o8, 1), z8 = X.headZ(p8, 330);
-  X.shot(LB, c8, c9, { label: '5a he feels better (behind the couch, a happy cheer)', cam: push(c8, c9, p8.hx, p8.hy + 1.3 * p8.r, z8 * 0.97, 1.06),
-    people: [{ ...X.who('me', p8, [[c8 - 1, 'sw289', o8]], { clipBelow: pt(LB, 'couchHip')[1] }), hideBelow: 'FB' }], fore: [layer(LB, 'couch')] });
+  // ---------- V5a "He feels better," (bath_m): at the bathroom mirror, fist up, a relieved cheer ----------
+  const LB = 'bath_m', o8 = PS('cheer', { ex: 'happy', at: 0.1 }), p8 = standOn(X, LB, 'mir', 'hero', 'sw289', o8, 1), z8 = X.headZ(p8, 330);
+  X.shot(LB, c8, c9, { label: '5a he feels better (at the bathroom mirror, a relieved cheer)', cam: push(c8, c9, p8.hx, p8.hy + 1.3 * p8.r, z8 * 0.97, 1.06),
+    people: [X.who('me', p8, [[c8 - 1, 'sw289', o8]])], fore: [layer(LB, 'vanity')] });
   // ---------- V5b "but soon his feet start tingling." (bed_teen_a): on the bed edge he stares down at his feet, startled ----------
   const BA = 'bed_teen_a', o9 = PS('shocked', { seated: 1, furn: false, at: 0.1, ex: 'worried' }), q9 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw289', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 350);
   X.shot(BA, c9, c10, { label: '5b but soon his feet start tingling (on the bed edge, startled)', cam: push(c9, c10, p9.hx + 0.2 * p9.r, p9.hy + 1.5 * p9.r, z9 * 0.97, 1.06),
@@ -74,8 +74,8 @@ export default function spec() {
   X.shot(CA, c11, c12, { label: '6b attacks his own nerves (at his desk in class, points at his tingling hand)', cam: push(c11, c12, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.06),
     people: [{ ...X.who('me', p10, [[c11 - 1, 'sw289', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- V7 "Soon his legs give out, and he falls getting out of bed." (living_a): he stands, then his legs buckle and he drops ----------
-  const LA = 'yard_b', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = standOn(X, LA, 'cook', 'hero', 'sw289', o11, 1), z11 = X.headZ(p11, 300);
-  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops)', cam: X.KC(c12, [[c12, p11.hx + 0.4 * p11.r, p11.hy + 2.3 * p11.r, z11 * 0.94], [tFall - 0.1, p11.hx + 0.4 * p11.r, p11.hy + 2.3 * p11.r, z11 * 0.96], [tFall + 0.3, p11.hx + 0.8 * p11.r, p11.hy + 2.8 * p11.r, z11 * 1.06], [c13, p11.hx + 0.8 * p11.r, p11.hy + 2.9 * p11.r, z11 * 1.1]]),
+  const LA = 'living_b', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = slide(standOn(X, LA, 'floor', 'hero', 'sw289', o11, 1), -430), z11 = X.headZ(p11, 340);
+  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops)', cam: X.KC(c12, [[c12, p11.hx, p11.hy + 1.2 * p11.r, z11 * 0.95], [tFall - 0.1, p11.hx, p11.hy + 1.2 * p11.r, z11 * 0.97], [tFall + 0.3, p11.hx, p11.hy + 1.6 * p11.r, z11 * 1.0], [c13, p11.hx, p11.hy + 1.7 * p11.r, z11 * 1.06]]),
     people: [X.who('me', p11, [[c12 - 1, 'sw289', o11], [tFall, 'sw289', o11f]])] });
   // ---------- V8a "In the hospital, he has to" (hall_b): the hospital hallway, he shrugs, the nurse beside him encourages ----------
   const HB = 'hall_b', o12 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.2 }), o12n = PS('talk', { beats: [0.2, 0.8], ex: 'happy' }), p12 = X.place(HB, 'head', 'hero', 'sw289', o12, 0.25, 1), hd12 = pt(HB, 'head');
