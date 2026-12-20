@@ -88,7 +88,7 @@ export function fabricBoard(g, u, o = {}) { const air = o.air ? 1 : 0, ig = air 
 // ---- STOP / DROP / ROLL: three stacked panels, each pops in on its word (o.t = [s, s, s]) ----
 export function dropBoard(g, u, o = {}) { const T = o.t || [0.05, 0.7, 1.35];
   bg(g, '#243A7A', '#0A1030', 540, 900);
-  for (let i = 0; i < 3; i++) { const k = ss((u - T[i]) / 0.28), y0 = 90 + i * 590, hot = i === 2 ? 1 : 0; if (k <= 0) continue;
+  for (let i = 0; i < 3; i++) { const k = 0.35 + 0.65 * ss((u - T[i]) / 0.28), y0 = 90 + i * 590, hot = i === 2 ? 1 : 0;
     g.save(); g.translate(540, y0 + 270); g.scale(0.7 + 0.3 * k, 0.7 + 0.3 * k); g.globalAlpha = k; const col = ['#E8402A', '#F2A02A', '#3AA0E8'][i];
     g.fillStyle = 'rgba(0,0,0,0.3)'; rr(g, -470, -250 + 14, 940, 540, 40); g.fill(); g.fillStyle = INK; rr(g, -480, -260, 960, 540, 44); g.fill(); g.fillStyle = col; rr(g, -466, -246, 932, 512, 34); g.fill();
     g.fillStyle = 'rgba(255,255,255,0.14)'; rr(g, -466, -246, 932, 150, 34); g.fill();

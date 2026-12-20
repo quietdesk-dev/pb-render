@@ -27,14 +27,14 @@ export default function spec() {
   // the fire on the near sleeve: follows the forearm joints of the person's pose (shot-local time t - t0)
   const fire = (p, o, t0, k, sc = 1.0) => (g, a, b, t) => { const kk = typeof k === 'function' ? k(t) : k, E = X.jointAt(p, 'sw281', t - t0, o, 'EF'), W = X.jointAt(p, 'sw281', t - t0, o, 'WF'); B.sleeveFire(g, E, W, p.r, t, kk, sc); };
   // ---- word times ----
-  const c1 = w(1, 'and') - 0.05, c2 = w(2, 'late') - 0.05, c3 = w(2, 'starving') - 0.05, c4 = w(3, 'he') - 0.07, c5 = w(4, 'his') - 0.07, c5b = w(4, 'flame') + 0.15, c6 = w(5, 'he') - 0.07;
+  const c1 = w(1, 'and') - 0.05, c2 = w(2, 'late') - 0.05, c3 = w(2, 'room') - 0.05, c4 = w(3, 'he') - 0.07, c5 = w(4, 'his') - 0.07, c5b = w(4, 'flame') + 0.15, c6 = w(5, 'he') - 0.07;
   const c7 = w(5, 'which') - 0.05, c8 = w(6, 'then') - 0.07, c9 = w(6, 'school') - 0.1 + 0.1, c10 = w(7, 'he') - 0.07, c11 = w(7, 'rolls') - 0.05, c12 = w(8, 'at') - 0.07, c13 = w(8, 'cool') - 0.05;
   const c14 = w(9, 'the') - 0.07, c15 = w(9, 'its') - 0.15;
   // ---------- V1a FRAME 0 "This guy cooked in his hoodie" (kitchen2_i): behind the island, the sleeve is on fire, he jerks back ----------
   const KI = 'kitchen2_i', hh = pt(KI, 'islandHead'), clipI = pt(KI, 'islandBack')[1] - 4, pp = ppm(KI, 'islandHead');
-  const o1 = PS('shocked', { ex: 'shocked', at: 0.0 }), p1 = X.place(KI, [hh[0] - 40, hh[1] + 170, pp], 'hero', 'sw281', o1, 0.25, 1), z1 = X.headZ(p1, 340);
-  X.shot(KI, 0, c1, { label: '1a he cooks, the sleeve is on fire, he jerks back (frame 0)', cam: push(0, c1, p1.hx, p1.hy + 1.1 * p1.r, z1 * 0.97, 1.05),
-    people: [X.who('me', p1, [[-0.4, 'sw281', o1]], { clipBelow: clipI })], fore: [layer(KI, 'island'), fire(p1, o1, -0.4, 1, 1.0)] });
+  const o1 = PS('shocked', { ex: 'shocked', at: 0.12 }), p1 = X.place(KI, [hh[0] - 40, hh[1] + 170, pp], 'hero', 'sw281', o1, 0.25, 1), z1 = X.headZ(p1, 340);
+  X.shot(KI, 0, c1, { label: '1a he cooks, the sleeve is on fire, he jerks back (frame 0)', cam: push(0, c1, p1.hx, p1.hy + 1.1 * p1.r, z1 * 0.97, 1.12),
+    people: [X.who('me', p1, [[0, 'sw281', o1]], { clipBelow: clipI })], fore: [layer(KI, 'island'), fire(p1, o1, 0, 1, 1.0)] });
   // ---------- V1b "and caught fire. Here's what happened." (kitchen2_w wide): he shakes the burning arm ----------
   const K1 = 'kitchen_b', o2 = PS('winceHand', { ex: 'pain', at: 0.1 }), p2 = X.place(K1, [1000, 840, ppm(K1, 'seatHead')], 'hero', 'sw281', o2, 0.25, 1), z2 = X.headZ(p2, 450);
   X.shot(K1, c1, c2, { label: "1b caught fire (kitchen, shaking the burning arm)", cam: push(c1, c2, p2.hx, p2.hy + 0.35 * p2.r, z2 * 0.97, 1.05),
@@ -51,7 +51,7 @@ export default function spec() {
   const pan = (g, a, b, t) => { const C = X.jointAt(p5, 'sw281', t - (c4 - 1), o5, 'CF'), x = C[0] + 0.1 * p5.r, y = cl5[1] + 0.2 * p5.r, s = p5.r / 110;
     g.save(); g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.ellipse(x + 8 * s, y + 18 * s, 74 * s, 16 * s, 0, 0, 7); g.fill(); g.fillStyle = INK; g.beginPath(); g.ellipse(x, y, 76 * s, 20 * s, 0, 0, 7); g.fill(); g.fillStyle = '#6E7486'; g.beginPath(); g.ellipse(x, y - 2 * s, 68 * s, 15 * s, 0, 0, 7); g.fill(); g.fillStyle = INK; g.fillRect(x + 62 * s, y - 6 * s, 64 * s, 11 * s); g.restore();
     B.flameFx(g, x - 30 * s, y + 6 * s, 0.5 * s, t, 1); B.flameFx(g, x + 20 * s, y + 8 * s, 0.45 * s, t, 3); };
-  X.shot(KB, c4, c5, { label: '3 a grilled cheese, leaning over the flame (stove)', cam: push(c4, c5, p5.hx, p5.hy + 0.9 * p5.r, z5 * 0.97, 1.06),
+  X.shot(KB, c4, c5, { label: '3 a grilled cheese, leaning over the flame (stove)', cam: push(c4, c5, p5.hx, p5.hy + 0.9 * p5.r, z5 * 0.97, 1.3),
     people: [X.who('me', p5, [[c4 - 1, 'sw281', o5]])], fore: [pan] });
   // ---------- V4a [board] "His baggy sleeve catches," (the fleece fuzz lights up like dry grass) ----------
   X.board(B.fabricBoard, c5, c5b, { label: '4a board: the baggy sleeve catches', bg: '#5A2A18', diagram: false, o: { catch: w(4, 'catches') - c5 - 0.1, top: CAST.hero.top }, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c5b, 540, 975, 1.05]], false) });
@@ -93,8 +93,8 @@ export default function spec() {
   X.shot(BD, c14, c15, { label: '9a the smoke alarm never beeped (dad holds the empty alarm)', cam: push(c14, c15, p12.hx, p12.hy + 1.5 * p12.r, z12 * 0.97, 1.05),
     people: [{ ...X.who('dad', p12, [[c14 - 1, 'sw281', o12]], { clipBelow: pt(BD, 'footTop')[1] }), hideBelow: 'FB' }], fore: [layer(BD, 'foot')] });
   // ---------- V9b THE PUNCHLINE "Its battery was in his game controller." (bed_teen_a): hero big on the bed edge, the big controller card with the battery popped out ----------
-  const o13 = PS('shrug', { seated: 1, ex: 'shocked', at: 0.1 }), q13 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw281', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 285);
-  const card = (g, a, b, t) => B.padCard(g, p13.hx - 2.55 * p13.r, p13.hy - 0.5 * p13.r, 0.42 * p13.r / 110 * 2.0, t - (w(9, 'battery') - 0.15));
+  const o13 = PS('shrug', { seated: 1, ex: 'shocked', at: 0.1 }), q13 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw281', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 340);
+  const card = (g, a, b, t) => B.padCard(g, p13.hx - 3.0 * p13.r, p13.hy - 1.0 * p13.r, 0.38 * p13.r / 110 * 2.0, t - (w(9, 'battery') - 0.15));
   X.shot(BA, c15, END, { label: '9b PUNCHLINE: the battery was in his controller (hero big + the controller card)', cam: push(c15, END, p13.hx - 0.6 * p13.r, p13.hy + 1.4 * p13.r, z13 * 0.95, 1.03),
     people: [X.who('me', p13, [[c15 - 1, 'sw281', o13]])], fore: [card] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
