@@ -51,19 +51,20 @@ export default function spec() {
   // ---------- V4 [board] "He rests the cord on the tub's edge" ----------
   X.board(B.cordBoard, c3, c4, { label: "4 board: the cord rests on the tub's edge", bg: '#3C8FC0', diagram: false, o: { lay: w(3, 'rests') - c3 + 0.1, skin: SK, top: CAST.hero.top }, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
   // ---------- V5 "and keeps texting." (bath_t): texting, the cord and its plug on the rim ----------
-  const o6 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q6 = seated(BT, 'tubHip', 'hero', 'sw284', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 430);
-  X.shot(BT, c4, c6, { label: '5 and keeps texting (bath, the cord on the rim)', cam: step(c4, c6, c4 + 1.3, p6.hx + 0.1 * p6.r, p6.hy + 1.3 * p6.r, z6, 0.85, 0.99), people: [X.who('me', p6, [[c4 - 1, 'sw284', q6.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c6, 'rim')] });
+  const o6 = PS('holdUp', { prop: 'phone', ex: 'focus', at: -0.5 }), q6 = seated(BT, 'tubHip', 'hero', 'sw284', o6, 1), p6 = q6.p, z6 = X.headZ(p6, 600), hp6 = X.jointAt(p6, 'sw284', c4 + 1.0 - (c4 - 1), q6.o, 'CF');   // CLOSE on the hands + phone (new view)
+  const cx6 = hp6[0] + 0.5 * p6.r, cy6 = hp6[1] + 0.3 * p6.r;
+  X.shot(BT, c4, c6, { label: '5 and keeps texting (bath, CLOSE on the hand and the phone, the cord on the rim)', cam: X.KC(c4, [[c4, cx6, cy6, z6 * 0.86], [c4 + 1.2, cx6, cy6, z6 * 0.9], [c4 + 1.8, cx6, cy6, z6 * 1.02], [c6, cx6, cy6, z6 * 1.06]]), people: [X.who('me', p6, [[c4 - 1, 'sw284', q6.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c6, 'rim')] });
   // ---------- V7 "Downstairs, his mom yells that dinner's ready." (kitchen_e): mom at the fridge, calling ----------
   const KE = 'kitchen_e', o7 = PS('talk', { beats: [0.3, 0.9, 1.5, 2.1], ex: 'neutral' }), p7 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'sw284', o7, 0.3, 1), z7 = X.headZ(p7, 400);
   X.shot(KE, c6, c7, { label: "7 downstairs mom yells that dinner's ready (kitchen, calling)", cam: push(c6, c7, p7.hx, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05), people: [X.who('mom', p7, [[c6 - 0.3, 'sw284', o7]])], fore: [layer(KE, 'mid')] });
   // ---------- V8 "He jumps," (bath_t): the jolt, both hands to the chest ----------
-  const o8 = PS('shocked', { ex: 'shocked', at: w(5, 'jumps') - c7 - 0.1 }), q8 = seated(BT, 'tubHip', 'hero', 'sw284', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 440);
-  X.shot(BT, c7, c8, { label: '8 he jumps (bath, hands to the chest, the cord on the rim)', cam: push(c7, c8, p8.hx, p8.hy + 1.2 * p8.r, z8 * 0.97, 1.05), people: [X.who('me', p8, [[c7 - 1, 'sw284', q8.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c8, 'rim')] });
+  const o8 = PS('shocked', { ex: 'shocked', at: w(5, 'jumps') - c7 - 0.1 }), q8 = seated(BT, 'tubHip', 'hero', 'sw284', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 700);
+  X.shot(BT, c7, c8, { label: '8 he jumps (bath, CLOSE on the face)', cam: push(c7, c8, p8.hx, p8.hy + 0.35 * p8.r, z8 * 0.97, 1.05), people: [X.who('me', p8, [[c7 - 1, 'sw284', q8.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c8, 'rim')] });
   // ---------- V9 [board] "and his elbow knocks the cord into the water." ----------
   X.board(B.knockBoard, c8, c9, { label: '9 board: his elbow knocks the cord into the water', bg: '#3C8FC0', diagram: false, o: { hit: w(5, 'knocks') - c8 - 0.15, skin: SK, top: CAST.hero.top }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
   // ---------- V10 "Electricity from the wall" (bath_t): the cord in the water, he winces ----------
-  const o10 = PS('winceHand', { ex: 'pain', at: 0.1 }), q10 = seated(BT, 'tubHip', 'hero', 'sw284', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 400);
-  X.shot(BT, c9, c10, { label: '10 electricity from the wall (the cord in the foam, he winces)', cam: push(c9, c10, p10.hx, p10.hy + 1.2 * p10.r, z10 * 0.97, 1.05), people: [X.who('me', p10, [[c9 - 1, 'sw284', q10.o]])], fore: [(g, tl, v, t) => cordOn(() => [0, 0], c10, 'water')(g, tl, v, t), layer(BT, 'tub')] });
+  const o10 = PS('winceHand', { ex: 'pain', at: 0.1 }), q10 = seated(BT, 'tubHip', 'hero', 'sw284', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 240);
+  X.shot(BT, c9, c10, { label: '10 electricity from the wall (WIDE tub, the cord in the foam, he winces)', cam: push(c9, c10, p10.hx - 2.2 * p10.r, p10.hy + 2.0 * p10.r, z10 * 0.97, 1.05), people: [X.who('me', p10, [[c9 - 1, 'sw284', q10.o]])], fore: [(g, tl, v, t) => cordOn(() => [0, 0], c10, 'water')(g, tl, v, t), layer(BT, 'tub')] });
   // ---------- V11 [board] "shoots through the water and through him." (soft glow, no flash) ----------
   X.board(B.currentBoard, c10, c11, { label: '11 board: the current shoots through the water and through him (soft glow)', bg: '#C07A5A', diagram: false, o: { start: 0.15, skin: SK, hair: HE.hairCol, top: CAST.hero.top }, cam: X.KC(c10, [[c10, 540, 960, 1.0], [c11, 540, 985, 1.05]], false) });
   // ---------- V12 "His mom hears him scream," (kitchen_e): both hands on her cheeks ----------
@@ -83,9 +84,9 @@ export default function spec() {
   X.board(B.heartBoard, c15, c16, { label: '16 board: his heart on a monitor, calm', bg: '#5A8DA8', diagram: false, o: {}, cam: X.KC(c15, [[c15, 540, 960, 1.0], [c16, 540, 975, 1.05]], false) });
   // ---------- V17 THE PUNCHLINE "And his phone? Waterproof. Not a scratch." (bed_teen_a): on the bed edge, holds up the dripping phone, a big phone card ----------
   const BA = 'bed_teen_a', tW = w(9, 'waterproof') - 0.1, o17a = PS('thinking', { ex: 'worried', at: 0 }), o17b = PS('holdUp', { prop: 'phone', ex: 'happy', at: 0.1 });
-  const q17 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw284', o17b, 1), p17 = q17.p, z17 = X.headZ(p17, 430);
-  X.shot(BA, c16, END, { label: '17 PUNCHLINE: the dripping phone is fine (back home, holds it up, big phone card)', cam: step(c16, END, tW, p17.hx, p17.hy - 0.8 * p17.r, z17, 0.84, 0.99),
-    people: [X.who('me', p17, [[c16 - 1, 'sw284', { ...q17.o, ex: 'worried' }], [tW, 'sw284', q17.o]])], fore: [(g, a, b, t) => B.phoneCard(g, p17.hx, p17.hy - 2.9 * p17.r, 1.6 * p17.r, ss((t - w(9, 'phone') - 0.05) / 0.25), t)] });
+  const q17 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw284', o17b, 1), p17 = q17.p, z17 = X.headZ(p17, 380), hand17 = JX(p17, 'sw284', q17.o, c16 - 1);
+  X.shot(BA, c16, END, { label: '17 PUNCHLINE: the dripping phone is fine (back home, holds it up, big phone card)', cam: step(c16, END, tW, p17.hx, p17.hy + 0.9 * p17.r, z17, 0.88, 1.04),
+    people: [X.who('me', p17, [[c16 - 1, 'sw284', { ...q17.o, ex: 'worried' }], [tW, 'sw284', q17.o]])], fore: [(g, a, b, t) => { const H = hand17(t); B.phoneHeld(g, H[0], H[1], p17.r, ss((t - w(9, 'phone') - 0.05) / 0.25), t, SK); }] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['bath', 'died', 'battery', 'low', 'cord', 'tub', 'mom', 'dinner', 'jumps', 'elbow', 'water', 'electricity', 'scream', 'plug', 'er', 'heart', 'monitor', 'phone', 'waterproof', 'scratch'], yAt: () => 1480 });
   X.sf(w(5, 'water') - 0.02, 'pop', -11); X.sf(w(6, 'shoots') + 0.02, 'thump', -10); X.sf(w(7, 'scream') + 0.05, 'thump', -10); X.sf(w(7, 'plug') - 0.02, 'pop', -11); X.sf(w(8, 'monitor') + 0.1, 'beep', -13); X.sf(w(9, 'waterproof') - 0.02, 'ding', -12); X.sf(w(9, 'scratch') - 0.02, 'boing', -13);

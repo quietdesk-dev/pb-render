@@ -106,3 +106,17 @@ export function phoneCard(g, cx, cy, W, k, t = 0) { if (k <= 0) return; const H 
   g.fillStyle = 'rgba(120,200,255,0.9)'; g.strokeStyle = INK; g.lineWidth = 4; for (let i = 0; i < 5; i++) { const ph = ((t * 1.3 + i * 0.37) % 1), x = (-0.36 + i * 0.18) * W, y = H / 2 + ph * W * 0.5; g.beginPath(); g.ellipse(x, y, W * 0.035, W * 0.055, 0, 0, 7); g.fill(); g.stroke(); }
   g.restore(); }
 export function phoneBoard(g, u, o = {}) { bg(g, '#9CE0F4', '#2E7FB8', 540, 900); for (let i = 0; i < 7; i++) { g.fillStyle = 'rgba(255,255,255,0.35)'; ell(g, 140 + i * 140 + 12 * sin(u * 1.5 + i), 300 + (i % 3) * 420 + 20 * sin(u * 1.1 + i), 44, 44); g.fill(); } phoneCard(g, 540, 930, 540, ss(u / 0.3), u); vig(g, 0.3, 520, 1300); grain(g, u); }
+// W6l 12-20: the punchline phone HELD in his hand (plate coords): (hx,hy) = his fist, r = head radius, k = 0..1 appear. Big, dripping, a green check + water drop on the screen, fingers wrap the lower body, a thumb on the screen edge. No floating card.
+export function phoneHeld(g, hx, hy, r, k, t = 0, sk = '#C98A5E') { if (k <= 0) return; const W = 1.5 * r, H = 2.7 * r, cx = hx + 0.1 * r, cy = hy - 0.42 * H + 0.32 * r;
+  g.save(); g.globalAlpha = Math.min(1, k * 2); g.translate(cx, cy); g.rotate(-0.07); g.scale(0.85 + 0.15 * k, 0.85 + 0.15 * k);
+  g.fillStyle = INK; rr(g, -W / 2 - 9, -H / 2 - 9, W + 18, H + 18, W * 0.16); g.fill(); g.fillStyle = '#E8ECF2'; rr(g, -W / 2, -H / 2, W, H, W * 0.13); g.fill(); g.fillStyle = '#12243C'; rr(g, -W * 0.44, -H * 0.46, W * 0.88, H * 0.92, W * 0.08); g.fill();
+  g.fillStyle = '#2FB36B'; ell(g, 0, -H * 0.06, W * 0.3, W * 0.3); g.fill(); g.strokeStyle = INK; g.lineWidth = 6; g.stroke();
+  g.strokeStyle = '#FFFFFF'; g.lineWidth = W * 0.07; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(-W * 0.14, -H * 0.05); g.lineTo(-W * 0.03, H * 0.03); g.lineTo(W * 0.16, -H * 0.14); g.stroke();
+  g.fillStyle = '#6EC8F8'; g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(0, H * 0.2); g.bezierCurveTo(W * 0.14, H * 0.29, W * 0.11, H * 0.36, 0, H * 0.36); g.bezierCurveTo(-W * 0.11, H * 0.36, -W * 0.14, H * 0.29, 0, H * 0.2); g.fill(); g.stroke();
+  g.fillStyle = 'rgba(140,215,255,0.95)'; for (const [x, y] of [[-0.3, -0.38], [0.28, -0.3], [-0.34, 0.1], [0.33, 0.18]]) { ell(g, x * W, y * H, W * 0.035, W * 0.05); g.fill(); }
+  g.restore();
+  // the hand: four fingers across the lower body, a thumb up the left edge (drawn over the phone)
+  g.save(); g.translate(hx, hy); g.rotate(-0.07); g.fillStyle = INK; for (let i = 0; i < 4; i++) { rr(g, -0.6 * W - 6, -0.3 * r + i * 0.3 * r - 6, 1.2 * W + 12, 0.3 * r + 12, 0.15 * r); g.fill(); }
+  g.fillStyle = sk; for (let i = 0; i < 4; i++) { rr(g, -0.6 * W, -0.3 * r + i * 0.3 * r, 1.2 * W - 4, 0.3 * r, 0.15 * r); g.fill(); }
+  g.fillStyle = INK; rr(g, -0.62 * W - 6, -0.9 * r - 6, 0.34 * W + 12, 1.0 * r + 12, 0.17 * W); g.fill(); g.fillStyle = sk; rr(g, -0.62 * W, -0.9 * r, 0.34 * W, 1.0 * r, 0.17 * W); g.fill(); g.restore();
+  g.save(); g.fillStyle = 'rgba(120,200,255,0.9)'; g.strokeStyle = INK; g.lineWidth = 4; for (let i = 0; i < 5; i++) { const ph = (((t * 1.3 + i * 0.37) % 1) + 1) % 1, x = hx + (-0.34 + i * 0.17) * W, y = cy + H / 2 + ph * 1.1 * r + 0.1 * r; g.globalAlpha = Math.min(1, k * 2) * (1 - ph * 0.5); ell(g, x, y, W * 0.035, W * 0.055); g.fill(); g.stroke(); } g.restore(); }
