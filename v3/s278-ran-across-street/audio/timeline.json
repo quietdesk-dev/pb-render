@@ -1,0 +1,622 @@
+{
+ "s278_001": {
+  "start": 0.0,
+  "end": 3.475,
+  "onsets": [],
+  "text": "This guy ran across the street and needed surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ran",
+    0.576,
+    0.801
+   ],
+   [
+    "across",
+    0.826,
+    1.126
+   ],
+   [
+    "the",
+    1.176,
+    1.226
+   ],
+   [
+    "street",
+    1.276,
+    1.576
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "needed",
+    1.751,
+    2.026
+   ],
+   [
+    "surgery.",
+    2.101,
+    2.64
+   ],
+   [
+    "Here's",
+    2.776,
+    3.026
+   ],
+   [
+    "why.",
+    3.101,
+    3.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s278_002": {
+  "start": 3.475,
+  "end": 6.305,
+  "onsets": [],
+  "text": "He wakes up late for school and jumps out of bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.751,
+    3.826
+   ],
+   [
+    "wakes",
+    3.876,
+    4.076
+   ],
+   [
+    "up",
+    4.151,
+    4.251
+   ],
+   [
+    "late",
+    4.301,
+    4.526
+   ],
+   [
+    "for",
+    4.576,
+    4.676
+   ],
+   [
+    "school",
+    4.751,
+    5.151
+   ],
+   [
+    "and",
+    5.201,
+    5.276
+   ],
+   [
+    "jumps",
+    5.326,
+    5.626
+   ],
+   [
+    "out",
+    5.701,
+    5.751
+   ],
+   [
+    "of",
+    5.801,
+    5.851
+   ],
+   [
+    "bed.",
+    5.901,
+    6.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s278_003": {
+  "start": 6.305,
+  "end": 9.065,
+  "onsets": [],
+  "text": "The walk sign starts blinking, and he sprints.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    6.651,
+    6.726
+   ],
+   [
+    "walk",
+    6.776,
+    7.001
+   ],
+   [
+    "sign",
+    7.076,
+    7.401
+   ],
+   [
+    "starts",
+    7.451,
+    7.76
+   ],
+   [
+    "blinking,",
+    7.826,
+    8.226
+   ],
+   [
+    "and",
+    8.276,
+    8.351
+   ],
+   [
+    "he",
+    8.376,
+    8.451
+   ],
+   [
+    "sprints.",
+    8.526,
+    8.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s278_004": {
+  "start": 9.065,
+  "end": 13.745,
+  "onsets": [],
+  "text": "Halfway across, it feels like someone kicked his leg. But nobody's there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Halfway",
+    9.426,
+    9.751
+   ],
+   [
+    "across,",
+    9.801,
+    10.226
+   ],
+   [
+    "it",
+    10.301,
+    10.401
+   ],
+   [
+    "feels",
+    10.476,
+    10.751
+   ],
+   [
+    "like",
+    10.801,
+    11.001
+   ],
+   [
+    "someone",
+    11.076,
+    11.351
+   ],
+   [
+    "kicked",
+    11.426,
+    11.601
+   ],
+   [
+    "his",
+    11.626,
+    11.751
+   ],
+   [
+    "leg.",
+    11.801,
+    12.09
+   ],
+   [
+    "But",
+    12.326,
+    12.451
+   ],
+   [
+    "nobody's",
+    12.526,
+    13.051
+   ],
+   [
+    "there.",
+    13.101,
+    13.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s278_005": {
+  "start": 13.745,
+  "end": 17.295,
+  "onsets": [],
+  "text": "His Achilles tendon, the thick cord above his heel, just snapped.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.028,
+    14.153
+   ],
+   [
+    "Achilles",
+    14.203,
+    14.678
+   ],
+   [
+    "tendon,",
+    14.753,
+    15.128
+   ],
+   [
+    "the",
+    15.178,
+    15.253
+   ],
+   [
+    "thick",
+    15.328,
+    15.43
+   ],
+   [
+    "cord",
+    15.578,
+    15.878
+   ],
+   [
+    "above",
+    15.903,
+    16.078
+   ],
+   [
+    "his",
+    16.103,
+    16.228
+   ],
+   [
+    "heel,",
+    16.278,
+    16.578
+   ],
+   [
+    "just",
+    16.628,
+    16.803
+   ],
+   [
+    "snapped.",
+    16.878,
+    17.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s278_006": {
+  "start": 17.295,
+  "end": 20.875,
+  "onsets": [],
+  "text": "He can't push off his toes, so his mom drives him to the clinic.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    17.678,
+    17.753
+   ],
+   [
+    "can't",
+    17.803,
+    17.978
+   ],
+   [
+    "push",
+    18.028,
+    18.228
+   ],
+   [
+    "off",
+    18.253,
+    18.403
+   ],
+   [
+    "his",
+    18.428,
+    18.55
+   ],
+   [
+    "toes,",
+    18.628,
+    19.003
+   ],
+   [
+    "so",
+    19.078,
+    19.178
+   ],
+   [
+    "his",
+    19.203,
+    19.328
+   ],
+   [
+    "mom",
+    19.403,
+    19.728
+   ],
+   [
+    "drives",
+    19.778,
+    20.128
+   ],
+   [
+    "him",
+    20.153,
+    20.303
+   ],
+   [
+    "to",
+    20.353,
+    20.403
+   ],
+   [
+    "the",
+    20.428,
+    20.478
+   ],
+   [
+    "clinic.",
+    20.528,
+    20.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s278_007": {
+  "start": 20.875,
+  "end": 23.985,
+  "onsets": [],
+  "text": "The doctor squeezes his calf, and his foot doesn't move.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.253,
+    21.303
+   ],
+   [
+    "doctor",
+    21.353,
+    21.653
+   ],
+   [
+    "squeezes",
+    21.728,
+    22.103
+   ],
+   [
+    "his",
+    22.128,
+    22.25
+   ],
+   [
+    "calf,",
+    22.328,
+    22.678
+   ],
+   [
+    "and",
+    22.728,
+    22.803
+   ],
+   [
+    "his",
+    22.828,
+    22.978
+   ],
+   [
+    "foot",
+    23.053,
+    23.228
+   ],
+   [
+    "doesn't",
+    23.278,
+    23.553
+   ],
+   [
+    "move.",
+    23.603,
+    23.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s278_008": {
+  "start": 23.985,
+  "end": 27.065,
+  "onsets": [],
+  "text": "He needs surgery, then a boot and crutches for months.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.328,
+    24.403
+   ],
+   [
+    "needs",
+    24.453,
+    24.678
+   ],
+   [
+    "surgery,",
+    24.753,
+    25.253
+   ],
+   [
+    "then",
+    25.328,
+    25.428
+   ],
+   [
+    "a",
+    25.453,
+    25.503
+   ],
+   [
+    "boot",
+    25.578,
+    25.828
+   ],
+   [
+    "and",
+    25.878,
+    25.953
+   ],
+   [
+    "crutches",
+    26.003,
+    26.378
+   ],
+   [
+    "for",
+    26.428,
+    26.528
+   ],
+   [
+    "months.",
+    26.578,
+    26.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s278_009": {
+  "start": 27.065,
+  "end": 30.001,
+  "onsets": [],
+  "text": "And the class he was rushing to that morning? Gym.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    27.328,
+    27.403
+   ],
+   [
+    "the",
+    27.428,
+    27.478
+   ],
+   [
+    "class",
+    27.528,
+    27.828
+   ],
+   [
+    "he",
+    27.853,
+    27.928
+   ],
+   [
+    "was",
+    27.953,
+    28.078
+   ],
+   [
+    "rushing",
+    28.153,
+    28.503
+   ],
+   [
+    "to",
+    28.553,
+    28.603
+   ],
+   [
+    "that",
+    28.653,
+    28.828
+   ],
+   [
+    "morning?",
+    28.878,
+    29.23
+   ],
+   [
+    "Gym.",
+    29.553,
+    29.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
