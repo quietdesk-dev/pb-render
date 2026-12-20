@@ -55,7 +55,7 @@ export default function spec() {
     people: [{ ...X.who('me', p3, [[c2 - 1, 'live276', o3]]), yaw: 0.3 }] });
   // ---------- V4 "In the middle of a test," (class_a, the classmate beside him): she looks up, hands on her cheeks ----------
   const CB = 'class_b', o4 = { p: 'handsFace', at: 0.1, seated: 1, furn: false, ex: 'shocked' }, p4 = X.place(CB, 'headL', 'mate', 'live276', o4, 0.25, 1), q4 = sit(CB, { p: p4, act: 'live276', o: o4 }), z4 = X.headZ(p4, 385);
-  X.shot(CB, c3, c5, { label: '4 in the middle of a test, the fire alarm blares (a classmate looks up, the red light flashes)', cam: push(c3, c5, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.96, 1.16),
+  X.shot(CB, c3, c5, { label: '4 in the middle of a test, the fire alarm blares (a classmate looks up, the red light flashes)', cam: push(c3, c5, p4.hx + 0.2 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.91, 1.15),
     people: [{ ...X.who('mate', p4, [[c3 - 1, 'live276', o4]]), yaw: 0.4 }], fore: [layer(CB, 'mid')] });
   X.tops(c3, c5, [(g, a, b, t) => { const k = ss((t - w(2, 'alarm')) / 0.15), fl = sin((t - w(2, 'alarm')) * 22) > 0 ? 1 : 0.3, r = p4.r, lx = p4.hx + 2.5 * r, ly = p4.hy - 2.3 * r; if (k <= 0) return; g.save(); g.globalAlpha = k;
     glow(g, lx, ly, 6 * r, 'rgba(255,40,30,1)', 0.5 * fl); glow(g, p4.hx, p4.hy + r, 9 * r, 'rgba(255,40,30,1)', 0.16 * fl);
@@ -101,9 +101,9 @@ export default function spec() {
   // ---------- V16 [board] "hole in the top of every pen cap." ----------
   X.board(B.holeBoard, c15, c16, { label: '16 board: the tiny hole in the top of a pen cap', bg: '#F4E6C8', o: { mode: 'hole', at: 0.25 }, cam: X.KC(c15, [[c15, 540, 940, 1.0], [c16, 540, 960, 1.06]], false) });
   // ---------- V17 THE PUNCHLINE "It's there so air can still get through, for guys exactly like him." (kitchen_e): hero BIG, an air bubble above him, a palms-up shrug on 'for' ----------
-  const o17a = { p: 'talk', beats: [0.2, 0.9, 1.5], ex: 'happy', nod: 0.04 }, o17b = { p: 'shrug', at: 0.1, hold: 1.4, ex: 'happy', nod: 0.04 }, p17 = X.place(KE, 'fridgeHead', 'hero', 'live276', o17a, 0.3, 1), z17 = X.headZ(p17, 385);
-  const cy17 = p17.hy - 1.3 * p17.r, bub = [p17.hx + 0.1 * p17.r, p17.hy - 3.1 * p17.r], bR = 1.55 * p17.r;
-  X.shot(KE, c16, END, { label: "17 it's there so air can still get through, for guys exactly like him (hero big, the air bubble)", cam: X.KC(c16, [[c16, p17.hx, cy17, z17 * 0.96], [END, p17.hx, cy17 - 10, z17 * 1.08]]),
+  const o17a = { p: 'talk', beats: [0.2, 0.9, 1.5], ex: 'happy', nod: 0.04 }, o17b = { p: 'shrug', at: 0.1, hold: 1.4, ex: 'happy', nod: 0.04 }, p17 = X.place(KE, 'fridgeHead', 'hero', 'live276', o17a, 0.3, 1), z17 = X.headZ(p17, 330);
+  const cy17 = p17.hy + 0.5 * p17.r, bub = [p17.hx + 2.15 * p17.r, p17.hy - 0.7 * p17.r], bR = 1.0 * p17.r;
+  X.shot(KE, c16, END, { label: "17 it's there so air can still get through, for guys exactly like him (hero big, the air bubble)", cam: X.KC(c16, [[c16, p17.hx, cy17, z17 * 0.97], [END, p17.hx, cy17 - 6, z17 * 1.05]]),
     people: [{ ...X.who('me', p17, [[c16 - 1, 'live276', o17a], [tGag, 'live276', o17b]]), yaw: 0.2 }] });
   X.tops(c16, END, [(g, a, b, t) => B.airBubble(g, bub[0], bub[1], bR, t - c16, ss((t - c16) / 0.2))]);
   X.key(c16, END, 'bubble', () => [bub[0] - bR, bub[1] - bR, bub[0] + bR, bub[1] + bR]);
