@@ -2,13 +2,13 @@
 // Shot list (hero pose): 1 run street_b_walk | 2 point (propped) ER | 3a lieBed bed_teen_b | 3b clock insert | 3c shocked bed_door (jumps out) | 4a signal insert street_b | 4b run street_c |
 //   5 board: crosswalk from above (the kick) | 6 shocked -> shrug street_b | 7 board: the heel cord snaps | 8 fall street_c | 9 sitChair car_ps | 10 mom drive car_s | 11 clinic two-shot (point + doc exam) |
 //   12 board: squeeze test | 13 sitCouch living_a | 14 boot insert | 15 board: timetable "?" | 16 shrug field_a (Gym, hero big, boot + crutches).
-import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carDriver, carRider, carSeat, standOn, ACTIONS, CAST } from '../lib/short.js';
+import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carDriver, carRider, carSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards278.js';
 const ANG = ['street_b_walk', 'er2_c', 'bed_teen_b', 'bed_door', 'street_b', 'street_c', 'car_ps', 'car_s', 'clinic_d', 'living_a', 'field_a'];
 const X = await S0('s278-ran-across-street', ANG);
 const { sin, min, max, PI, hypot } = Math;
-const HE = REAL_CAST.guyD;
+const HE = { ...REAL_CAST.guyA, hair: 'curly', s: 0.96 };   // W6d 12-20: a TEEN (school story): no beard, no bald head, no glasses
 CAST.hero = { ...HE, kind: 'tee', top: '#2FB8E8', pants: '#2A3E7A' };
 CAST.mom = { ...REAL_CAST.girlA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.hairCol, hair: 'long', kind: 'sweater', top: '#E8704A', pants: '#3A3F5A', s: 1.02 };   // family: his skin + hair
 CAST.doc = { ...REAL_CAST.docA };
@@ -81,7 +81,8 @@ export default function spec() {
   X.board(B.squeezeBoard, c14, c15, { label: "12 board: the doctor squeezes his calf, the foot doesn't move", bg: '#4AA6C8', o: { sq: w(7, 'squeezes') - c14 + 0.05, skin: SK }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 975, 1.05]], false) });
   // ---------- V13 "He needs surgery, then a" (living_a): on the couch, the boot on the table, the crutches beside ----------
   const LA = 'living_a', o13 = PS('sitCouch', { seated: 1, furn: false, ex: 'worried' }), q13 = seated(LA, 'couchHip', 'hero', 'pose', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 380), tb = pt(LA, 'tableTop'), bs = p13.r / 110, fl13 = pt(LA, 'standFeet')[1];
-  const bootT = (g, a, b, t) => B.boot(g, tb[0] + 0.2 * p13.r, tb[1] + 6, bs), crut = (g, a, b, t) => B.crutches(g, p13.hx + 3.0 * p13.r, fl13 - 560 * p13.r / 72, p13.r / 72);
+  const bootT = (g, a, b, t) => B.boot(g, tb[0] + 0.2 * p13.r, tb[1] + 6, bs), armX = p13.hx + (X.ARMDX ?? 3.3) * p13.r, armY = fl13 - (X.ARMH ?? 1.9) * p13.r,   // the couch's right arm: the crutches' tops rest on it, feet on the floor in front of it
+    crut = (g, a, b, t) => { const r = p13.r, w = 0.2 * r; B.crutchLine(g, armX - 0.25 * r, armY, armX - 1.35 * r, fl13, w, '#E8A83A'); B.crutchLine(g, armX + 0.05 * r, armY + 0.02 * r, armX - 1.0 * r, fl13 + 0.04 * r, w, '#F2C25A'); };
   X.shot(LA, c15, c16, { label: '13 on the couch: surgery, then a boot', cam: push(c15, c16, p13.hx + 0.6 * p13.r, p13.hy + 1.6 * p13.r, z13 * 0.95, 1.05),
     people: [X.who('me', p13, [[c15 - 1, 'sw278', o13]])], fore: [layer(LA, 'table'), bootT, crut] });
   // ---------- V14 "boot and crutches for months." (living_a insert): the boot on the coffee table, the crutches leaning ----------
@@ -89,9 +90,16 @@ export default function spec() {
   // ---------- V15 [board] "And the class he was rushing to" (the locker + the timetable, first period "?") ----------
   X.board(B.scheduleBoard, c17, c18, { label: '15 board: the class he was rushing to (?)', bg: '#F2A02A', diagram: false, cam: X.KC(c17, [[c17, 540, 960, 1.0], [c18, 540, 970, 1.04]], false) });
   // ---------- V16 "Gym." (field_a): THE PUNCHLINE, hero big on the sideline with the boot + crutches, a ball on the grass ----------
-  const FD = 'field_a', o16 = PS('shrug', { ex: 'worried' }), p16 = X.place(FD, 'fieldHead', 'hero', 'pose', o16, 0.25, 1), z16 = X.headZ(p16, 265), ft = pt(FD, 'fieldFeet'), bs16 = p16.r / 110;
-  X.shot(FD, c18, END, { label: '16 Gym. (hero big, boot + crutches)', cam: push(c18, END, p16.hx + 0.9 * p16.r, (p16.hy + ft[1]) / 2, z16 * 0.97, 1.03),
-    people: [X.who('me', p16, [[c18 - 1, 'sw278', o16]])], fore: [(g) => B.boot(g, ft[0] + 0.5 * p16.r, ft[1], bs16), (g) => B.crutches(g, ft[0] + 2.4 * p16.r, ft[1] - 560 * p16.r / 72, p16.r / 72)] });
+  const FD = 'field_a', o16 = PS('stand', { ex: 'worried' }), p16 = X.place(FD, 'fieldHead', 'hero', 'pose', o16, 0.25, 1), z16 = X.headZ(p16, 285), ft = pt(FD, 'fieldFeet'), bs16 = p16.r / 110, T16 = c18 - 1;
+  // held crutches: pads in the armpits, each shaft runs through a hand (the hands grip them), tips on the grass; the boot is on his near foot
+  const held = (g) => { const r = p16.r, S = X.jointAt(p16, 'sw278', 0, o16, 'S'), fy = ft[1];
+    [['CB', -0.3, '#F2C25A'], ['CF', 0.3, '#E8A83A']].forEach(([nm, sx, col]) => { const Hn = X.jointAt(p16, 'sw278', 0, o16, nm), x0 = S[0] + sx * r, y0 = S[1] + 0.45 * r, k = (fy - y0) / max(0.5 * r, Hn[1] - y0), x1 = x0 + max(-1.6 * r, min(1.6 * r, (Hn[0] - x0) * k)); B.crutchLine(g, x0, y0, x1, fy, 0.2 * r, col, (Hn[1] - y0) / (fy - y0)); }); };
+  const boot16 = (g) => { const A = X.jointAt(p16, 'sw278', 0, o16, 'AF'); B.boot(g, A[0] + 0.45 * p16.r, ft[1], bs16 * 0.95); };
+  const gymCard = (g, a, b, t) => { const k = ss((t - (w(9, 'gym') - 0.25)) / 0.2), r = p16.r, cx = p16.hx - 1.95 * r, cy = p16.hy - 1.2 * r, W = 2.3 * r, H = 1.5 * r; if (k <= 0) return;
+    g.save(); g.translate(cx, cy); g.rotate(-0.05); g.scale(k, k); g.fillStyle = 'rgba(0,0,0,0.3)'; g.beginPath(); g.roundRect(-W / 2 + 6, -H / 2 + 8, W, H, 14); g.fill(); g.fillStyle = '#0E0E16'; g.beginPath(); g.roundRect(-W / 2 - 5, -H / 2 - 5, W + 10, H + 10, 18); g.fill(); g.fillStyle = '#FFD84A'; g.beginPath(); g.roundRect(-W / 2, -H / 2, W, H, 14); g.fill();
+    fitText(g, '1st class', 0, -0.3 * H, W * 0.86, H * 0.28, { col: '#2A1A10' }); fitText(g, 'GYM', 0, 0.2 * H, W * 0.86, H * 0.5, { col: '#E8283A', stroke: ['#2A1A10', 6] }); g.restore(); };
+  X.shot(FD, c18, END, { label: '16 Gym. (hero big, boot + crutches held, 1st class: GYM card)', cam: push(c18, END, p16.hx + 0.9 * p16.r, (p16.hy + ft[1]) / 2, z16 * 0.97, 1.03),
+    people: [X.who('me', p16, [[T16, 'sw278', o16]])], fore: [boot16, held, gymCard] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['street', 'surgery', 'late', 'jumps', 'walk', 'sprints', 'kicked', 'nobody', 'tendon', 'snapped', 'toes', 'mom', 'clinic', 'squeezes', "doesn't", 'move', 'boot', 'crutches', 'gym'], yAt: () => 1480 });
   X.sf(w(3, 'blinking'), 'ding', -14); X.sf(w(4, 'kicked') + 0.02, 'pop', -10); X.sf(w(5, 'snapped') + 0.01, 'thump', -9); X.sf(w(7, 'squeezes') + 0.1, 'pop', -14); X.sf(w(9, 'gym') - 0.02, 'boing', -12);

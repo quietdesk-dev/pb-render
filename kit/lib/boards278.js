@@ -115,6 +115,13 @@ export function crutches(g, x, y, s) { g.save(); g.translate(x, y); g.scale(s, s
     g.strokeStyle = INK; g.lineWidth = 30; g.beginPath(); g.moveTo(-46, 0); g.lineTo(46, 0); g.stroke(); g.strokeStyle = '#7A4AC8'; g.lineWidth = 20; g.stroke();
     g.strokeStyle = INK; g.lineWidth = 22; g.beginPath(); g.moveTo(-26, 250); g.lineTo(26, 250); g.stroke(); g.strokeStyle = '#2E2E36'; g.lineWidth = 12; g.stroke(); g.restore(); }
   g.restore(); }
+
+// W6d: ONE crutch from the pad (x0, y0) to the rubber tip (x1, y1) (plate px), w = shaft width; the hand grip sits at k along the shaft (0.42). Used held (pad in the armpit, shaft through the hand) or leaning on the couch arm.
+export function crutchLine(g, x0, y0, x1, y1, w, col = '#E8A83A', k = 0.42) { const L = hypot(x1 - x0, y1 - y0) || 1, ux = (x1 - x0) / L, uy = (y1 - y0) / L, nx = -uy, ny = ux; g.save(); g.lineCap = 'round';
+  g.strokeStyle = INK; g.lineWidth = w * 1.5; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.strokeStyle = col; g.lineWidth = w; g.stroke();
+  const gx = x0 + (x1 - x0) * k, gy = y0 + (y1 - y0) * k; g.strokeStyle = INK; g.lineWidth = w * 1.55; g.beginPath(); g.moveTo(gx - nx * w * 1.5, gy - ny * w * 1.5); g.lineTo(gx + nx * w * 1.5, gy + ny * w * 1.5); g.stroke(); g.strokeStyle = '#2E2E36'; g.lineWidth = w * 0.95; g.stroke();
+  g.strokeStyle = INK; g.lineWidth = w * 1.9; g.beginPath(); g.moveTo(x0 - nx * w * 2.2, y0 - ny * w * 2.2); g.lineTo(x0 + nx * w * 2.2, y0 + ny * w * 2.2); g.stroke(); g.strokeStyle = '#7A4AC8'; g.lineWidth = w * 1.3; g.stroke();
+  g.strokeStyle = INK; g.lineWidth = w * 1.7; g.beginPath(); g.moveTo(x1 - ux * w * 0.2, y1 - uy * w * 0.2); g.lineTo(x1, y1); g.stroke(); g.restore(); }
 // the plate's own signal blinks: a pulsing orange glow at (x, y) on a 0.4 s on/off (u = s since the insert started)
 export function blinkGlow(g, x, y, u) { const on = Math.floor(u * 2.5) % 2 === 0; glow(g, x, y, 190, 'rgba(255,150,30,1)', on ? 0.85 : 0.12); }
 // a big ringing alarm clock (red, two bells, the hands at 8:00 = late) centred at (x, y), s = 1 -> ~460 px wide; u = s since the shot started (it shakes)
