@@ -80,15 +80,25 @@ export function nerveBoard(g, u, o = {}) {
   const cord = (pts, col, w) => { g.strokeStyle = col; g.lineWidth = w; g.beginPath(); g.moveTo(pts[0][0], pts[0][1]); for (let i = 1; i < pts.length; i++) g.lineTo(pts[i][0], pts[i][1]); g.stroke(); };
   cord(cordTop, INK, 36); cord(cordTop, '#FFD84A', 22);
   g.save(); g.globalAlpha = 1; const lo = '#B8A870'; cord(cordBot, INK, 36); cord(cordBot, dead > 0 ? '#7E8794' : '#FFD84A', 22); g.restore();
-  // the top leg presses down onto the bump (pants colour, a rounded block from the upper right)
-  const topY = lerp(ky - 330, py - 56, press);
-  g.save(); g.fillStyle = pants; g.lineWidth = 14; g.strokeStyle = INK; rr(g, px - 120, topY - 340, 560, 340, 90); g.fill(); g.stroke(); g.fillStyle = 'rgba(255,255,255,0.14)'; g.fillRect(px - 100, topY - 320, 520, 36); g.restore();
+  // the top leg presses down onto the bump: a diagonal pants leg from the upper right, a shoe at the far end
+  const topY = lerp(ky - 330, py - 70, press), tipX = px + 36, tipY = topY - 20;
+  limb(g, [[tipX + 520, tipY - 340], [tipX + 150, tipY - 120], [tipX, tipY]], pants, 250, true); shoe(g, tipX + 540, tipY - 350, 9, 1, '#F4F4EE', '#C3C9D0', -0.6);
   // the squashed spot: the cord is pinched (a small dark kink) + a spark ring
   if (press > 0.6) { const a = ss((press - 0.6) / 0.4); g.save(); g.globalAlpha = a * (0.6 + 0.4 * tw); g.strokeStyle = '#FF5A3A'; g.lineWidth = 12; g.lineCap = 'round'; for (let i = 0; i < 8; i++) { const an = i * PI / 4 + 0.2; g.beginPath(); g.moveTo(px + cos(an) * 70, py + 6 + sin(an) * 56); g.lineTo(px + cos(an) * 112, py + 6 + sin(an) * 90); g.stroke(); } g.restore(); }
   // signal pulses run down the cord until the pinch, then stop
   for (let i = 0; i < 4; i++) { const k = ((u * 0.9 + i * 0.25) % 1), y = lerp(330, py - 70, k); if (dead > 0.2 || u > 1.3) continue; g.fillStyle = '#FFF6B0'; g.beginPath(); g.arc(kx + 150 + (k > 0.55 ? lerp(0, -144, ss((k - 0.55) / 0.45)) : 0), y, 15, 0, 7); g.fill(); }
   // the foot at the bottom: warm and lit, then grey and drooping (lights out)
   const droop = 0.55 * dead;
-  g.save(); g.globalAlpha = 1; footArt(g, 480, 1520, 1.15, dead < 0.5, droop, sk); g.restore();
+  g.save(); g.globalAlpha = 1; footArt(g, 470, 1500, 1.5, dead < 0.5, droop, sk); g.restore();
   if (dead > 0) { g.save(); g.globalAlpha = ss(dead); g.fillStyle = INK; for (let i = 0; i < 3; i++) { const zz = 40 + 16 * i; g.save(); g.translate(790 + 40 * i, 1360 - 70 * i); g.font = `900 ${zz}px Arial`; g.fillText('z', 0, 0); g.restore(); } g.restore(); }
   vig(g, 0.34, 540, 1000); grain(g, u); }
+
+// ---------- the game on the TV (drawn over the plate's tv quad: x0, y0, w, h in plate px) ----------
+export function gameTV(g, x0, y0, tw, th, t) {
+  g.save(); g.beginPath(); g.roundRect(x0, y0, tw, th, 8); g.clip();
+  const gr = g.createLinearGradient(0, y0, 0, y0 + th); gr.addColorStop(0, '#2B1B6B'); gr.addColorStop(1, '#0F6AA8'); g.fillStyle = gr; g.fillRect(x0, y0, tw, th);
+  g.fillStyle = 'rgba(255,255,255,0.8)'; for (let i = 0; i < 14; i++) { const sx = x0 + ((i * 97 + 31) % 100) / 100 * tw, sy = y0 + ((i * 53 + (t * 40 * (1 + (i % 3))) ) % 100) / 100 * th; g.fillRect(sx, sy, tw * 0.012, tw * 0.012); }
+  for (let i = 0; i < 4; i++) { const ex = x0 + tw * (0.18 + 0.22 * i) + tw * 0.04 * sin(t * 2 + i), ey = y0 + th * (0.2 + 0.07 * ((i + 1) % 2)); g.fillStyle = ['#FF5A3A', '#FFD84A', '#7CE06A', '#FF7AD0'][i]; g.fillRect(ex, ey, tw * 0.1, th * 0.09); g.fillStyle = INK; g.fillRect(ex + tw * 0.02, ey + th * 0.03, tw * 0.015, th * 0.025); g.fillRect(ex + tw * 0.065, ey + th * 0.03, tw * 0.015, th * 0.025); }
+  const sx = x0 + tw * (0.5 + 0.32 * sin(t * 1.7)), sy = y0 + th * 0.8; g.fillStyle = '#F4F4EE'; g.beginPath(); g.moveTo(sx, sy - th * 0.12); g.lineTo(sx + tw * 0.06, sy + th * 0.06); g.lineTo(sx - tw * 0.06, sy + th * 0.06); g.closePath(); g.fill();
+  const by = ((t * 1.6) % 1); g.fillStyle = '#FFF08A'; g.fillRect(sx - tw * 0.006, sy - th * 0.14 - by * th * 0.5, tw * 0.012, th * 0.06);
+  g.restore(); }
