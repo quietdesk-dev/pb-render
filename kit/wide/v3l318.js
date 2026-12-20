@@ -7,7 +7,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards318.js';
-const ANG = ['hall_b', 'er2_a', 'bed_door', 'living_w', 'kitchen_c', 'kitchen_f', 'kitchen_g', 'clinic_c', 'bed_teen_b', 'class_a'];
+const ANG = ['living_a', 'kitchen_g', 'er2_a', 'bed_door', 'living_w', 'kitchen_c', 'kitchen_f', 'clinic_c', 'bed_teen_b', 'class_a'];
 const X = await S0('s318-ran-downstairs-in-socks', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyE, hair: 'buzz', beard: null, s: 0.96 };   // a TEEN: no beard, no bald head, no glasses
@@ -31,9 +31,9 @@ export default function spec() {
   const c1 = w(1, 'hit') - 0.05, c2 = L0(2), c2b = w(2, 'sprints') - 0.05, c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c7 = L0(7), c8 = L0(8), c8b = w(8, 'and') - 0.05, c9 = L0(9);
   const tFall = w(3, 'both') - 0.3;
   // ---------- 1a FRAME 0 "This guy ran downstairs in socks" (hall_b): he sprints down the hall in his socks, the camera follows ----------
-  const HB = 'hall_b', R1 = PS('run', { rate: 0.2, ex: 'determined' }), T1 = -0.3, p1 = X.place(HB, 'head', 'hero', 'sw318', R1, 0.25, 1), z1 = X.headZ(p1, 320) * 0.88, f1 = follow(p1, R1, T1, 0, c1, 760), half1 = 540 / z1;
+  const HB = 'living_a', R1 = PS('run', { rate: 0.2, ex: 'determined' }), T1 = -0.3, p1 = standR(HB, 'floor', 'hero', 'sw318', R1, 1), z1 = X.headZ(p1, 320) * 0.88, f1 = follow(p1, R1, T1, 0, c1, 760), half1 = 540 / z1;
   const kf1 = []; for (let t = 0; t < c1; t += 0.2) kf1.push([t, ...cc(f1.hx(t) + 0.2 * p1.r, p1.hy + 2.6 * p1.r, z1)]); kf1.push([c1, ...cc(f1.hx(c1) + 0.2 * p1.r, p1.hy + 2.6 * p1.r, z1)]);
-  X.shot(HB, 0, c1, { label: '1a he ran downstairs in socks (frame 0: sprinting down the hall, the camera follows)', cam: X.KC(0, kf1), people: [X.who('me', p1, [[T1, 'sw318', R1]])] });
+  X.shot(HB, 0, c1, { label: '1a he ran downstairs in socks (frame 0: sprinting across the living room toward the stairs, the camera follows)', cam: X.KC(0, kf1), people: [X.who('me', p1, [[T1, 'sw318', R1]])] });
   // ---------- 1b "and hit his head. Here's why." (er2_a, flash-forward): he sits on the ER bed, dizzy ----------
   const EA = 'er2_a', o2 = PS('sitChair', { seated: 1, furn: false, bed: 1, at: 0.1, ex: 'worried', sw: 0.6 }), q20 = X.place(EA, 'head', 'hero', 'sw318', o2, 0.25, 1), hd2 = pt(EA, 'head'), p2 = X.place(EA, [hd2[0] - 0.4 * q20.r, hd2[1] - 1.7 * q20.r, ppm(EA, 'head')], 'hero', 'sw318', o2, 0.25, 1), z2 = X.headZ(p2, 300);
   (SE[EA] = SE[EA] || []).push(clinicSeat(X, { p: p2, act: 'sw318', o: o2 }));
@@ -77,12 +77,12 @@ export default function spec() {
   X.shot(CL, c8b, c9, { label: '8b and a sore tailbone for weeks (class: he sits stiffly at his desk, wincing)', cam: push(c8b, c9, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.05),
     people: [{ ...X.who('me', p10, [[c8b - 1, 'sw318', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB', yaw: 0.5 }], fore: [layer(CL, 'mid')] });
   // ---------- 9 THE PUNCHLINE "Now he takes the stairs one step at a time, and his little brother passes him." (hall_b): he creeps along, the kid sprints past ----------
-  const RH = PS('walk', { rate: 0.18, ex: 'flat', swing: 0.3 }), RK = PS('run', { rate: 0.2, ex: 'happy' }), T9 = c9 - 0.3, tm = w(9, 'passes') + 0.1, CX = 800, TK = tm - 0.65;
-  const onFloor = (who, act, o, f) => { const p = X.place(HB, 'head', who, act, o, 0.25, f), a = X.jointAt(p, act, 0, PS('stand'), 'AB'), fl = pt(HB, 'feet'), dy = fl[1] - a[1] - 0.12 * p.r; p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };
-  const p11 = X.place(HB, 'head', 'hero', 'sw318', RH, 0.25, 1), p12 = onFloor('bro', 'sw318', RK, 1), dh = dxOf(p11, RH, T9), dk = dxOf(p12, RK, TK);
+  const RH = PS('walk', { rate: 0.18, ex: 'flat', swing: 0.3 }), RK = PS('run', { rate: 0.2, ex: 'happy' }), T9 = c9 - 0.3, tm = w(9, 'passes') + 0.1, TK = tm - 0.65;
+  const onFloor = (who, act, o, f) => { const p = X.place('kitchen_g', 'counterHead', who, act, o, 0.25, f), a = X.jointAt(p, act, 0, PS('stand'), 'AB'), fl = pt('kitchen_g', 'counterFeet'), dy = fl[1] - a[1] - 0.12 * p.r; p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };
+  const CX = pt('kitchen_g', 'counterHead')[0] + 150, p11 = onFloor('hero', 'sw318', RH, 1), p12 = onFloor('bro', 'sw318', RK, 1), dh = dxOf(p11, RH, T9), dk = dxOf(p12, RK, TK);
   slide(p11, CX - (p11.hx + dh(tm))); slide(p12, CX + 0.8 * p12.r - (p12.hx + dk(tm)));
-  const z11 = min(X.headZ(p11, 300), 1920 / (p11.hy + 8 * p11.r - (p11.hy - 1.5 * p11.r)));
-  X.shot(HB, c9, END, { label: '9 PUNCHLINE: he creeps along slowly, his little brother sprints past him (hall, the hero big, the kid passes)', cam: X.KC(c9, [[c9, ...cc(CX - 0.6 * p11.r, p11.hy + 4.5 * p11.r, z11 * 0.95)], [END, ...cc(CX, p11.hy + 4.5 * p11.r, z11 * 0.98)]]),
+  const fy9 = pt('kitchen_g', 'counterFeet')[1], z11 = min(1920 / (fy9 - p11.hy + 2.2 * p11.r), 1080 / (9 * p11.r)), cy9 = (p11.hy - 1.4 * p11.r + fy9 + 0.8 * p11.r) / 2;
+  X.shot('kitchen_g', c9, END, { label: '9 PUNCHLINE: he creeps along slowly (careful step), his little brother runs full-body past him (kitchen wide, both full-body)', cam: X.KC(c9, [[c9, ...cc(CX, cy9, z11)], [END, ...cc(CX, cy9, z11 * 1.02)]]),
     people: [X.who('me', p11, [[T9, 'sw318', RH]]), X.who('bro', p12, [[c9 - 1, 'sw318', PS('stand', { ex: 'worried' })], [TK, 'sw318', RK]])] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['downstairs', 'socks', 'head', 'late', 'sprints', 'slides', 'fly', 'bumps', 'smacks', 'dizzy', 'mom', 'move', 'ER', 'lucky', 'bruises', 'tailbone', 'weeks', 'step', 'passes'], yAt: (t) => (t >= c9 ? 1560 : 1480) });
