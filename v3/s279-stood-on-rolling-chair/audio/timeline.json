@@ -1,0 +1,637 @@
+{
+ "s279_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This guy stood on a rolling chair and broke his ankle. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "stood",
+    0.551,
+    0.751
+   ],
+   [
+    "on",
+    0.776,
+    0.876
+   ],
+   [
+    "a",
+    0.926,
+    0.976
+   ],
+   [
+    "rolling",
+    1.051,
+    1.451
+   ],
+   [
+    "chair",
+    1.501,
+    1.826
+   ],
+   [
+    "and",
+    1.876,
+    1.951
+   ],
+   [
+    "broke",
+    2.001,
+    2.226
+   ],
+   [
+    "his",
+    2.251,
+    2.376
+   ],
+   [
+    "ankle.",
+    2.426,
+    2.78
+   ],
+   [
+    "Here's",
+    3.126,
+    3.376
+   ],
+   [
+    "what",
+    3.426,
+    3.551
+   ],
+   [
+    "happened.",
+    3.601,
+    4.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s279_002": {
+  "start": 4.075,
+  "end": 6.895,
+  "onsets": [],
+  "text": "He needs something from the very top cabinet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.401,
+    4.476
+   ],
+   [
+    "needs",
+    4.526,
+    4.751
+   ],
+   [
+    "something",
+    4.801,
+    5.151
+   ],
+   [
+    "from",
+    5.201,
+    5.351
+   ],
+   [
+    "the",
+    5.351,
+    5.426
+   ],
+   [
+    "very",
+    5.501,
+    5.75
+   ],
+   [
+    "top",
+    5.801,
+    6.06
+   ],
+   [
+    "cabinet.",
+    6.126,
+    6.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s279_003": {
+  "start": 6.895,
+  "end": 10.225,
+  "onsets": [],
+  "text": "Too lazy to get the step stool, he rolls over his desk chair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Too",
+    6.951,
+    7.126
+   ],
+   [
+    "lazy",
+    7.176,
+    7.526
+   ],
+   [
+    "to",
+    7.576,
+    7.626
+   ],
+   [
+    "get",
+    7.676,
+    7.801
+   ],
+   [
+    "the",
+    7.826,
+    7.876
+   ],
+   [
+    "step",
+    7.926,
+    8.151
+   ],
+   [
+    "stool,",
+    8.201,
+    8.551
+   ],
+   [
+    "he",
+    8.626,
+    8.726
+   ],
+   [
+    "rolls",
+    8.801,
+    9.176
+   ],
+   [
+    "over",
+    9.201,
+    9.376
+   ],
+   [
+    "his",
+    9.401,
+    9.526
+   ],
+   [
+    "desk",
+    9.601,
+    9.851
+   ],
+   [
+    "chair.",
+    9.901,
+    10.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s279_004": {
+  "start": 10.225,
+  "end": 13.965,
+  "onsets": [],
+  "text": "He climbs on, and the chair spins right out from under him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.601,
+    10.676
+   ],
+   [
+    "climbs",
+    10.726,
+    11.076
+   ],
+   [
+    "on,",
+    11.126,
+    11.376
+   ],
+   [
+    "and",
+    11.426,
+    11.501
+   ],
+   [
+    "the",
+    11.526,
+    11.576
+   ],
+   [
+    "chair",
+    11.626,
+    11.901
+   ],
+   [
+    "spins",
+    11.976,
+    12.376
+   ],
+   [
+    "right",
+    12.451,
+    12.651
+   ],
+   [
+    "out",
+    12.701,
+    12.901
+   ],
+   [
+    "from",
+    12.951,
+    13.051
+   ],
+   [
+    "under",
+    13.076,
+    13.276
+   ],
+   [
+    "him.",
+    13.326,
+    13.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s279_005": {
+  "start": 13.965,
+  "end": 17.005,
+  "onsets": [],
+  "text": "He lands on the side of his foot, and his ankle snaps.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.245,
+    14.32
+   ],
+   [
+    "lands",
+    14.37,
+    14.72
+   ],
+   [
+    "on",
+    14.77,
+    14.87
+   ],
+   [
+    "the",
+    14.87,
+    14.92
+   ],
+   [
+    "side",
+    14.995,
+    15.22
+   ],
+   [
+    "of",
+    15.245,
+    15.295
+   ],
+   [
+    "his",
+    15.32,
+    15.445
+   ],
+   [
+    "foot,",
+    15.52,
+    15.745
+   ],
+   [
+    "and",
+    15.795,
+    15.87
+   ],
+   [
+    "his",
+    15.895,
+    16.02
+   ],
+   [
+    "ankle",
+    16.095,
+    16.37
+   ],
+   [
+    "snaps.",
+    16.445,
+    16.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s279_006": {
+  "start": 17.005,
+  "end": 19.795,
+  "onsets": [],
+  "text": "In the car, his ankle swells up like a balloon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    17.295,
+    17.395
+   ],
+   [
+    "the",
+    17.395,
+    17.47
+   ],
+   [
+    "car,",
+    17.545,
+    17.895
+   ],
+   [
+    "his",
+    17.945,
+    18.07
+   ],
+   [
+    "ankle",
+    18.145,
+    18.47
+   ],
+   [
+    "swells",
+    18.545,
+    18.87
+   ],
+   [
+    "up",
+    18.945,
+    19.045
+   ],
+   [
+    "like",
+    19.07,
+    19.195
+   ],
+   [
+    "a",
+    19.195,
+    19.295
+   ],
+   [
+    "balloon.",
+    19.295,
+    19.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s279_007": {
+  "start": 19.795,
+  "end": 23.115,
+  "onsets": [],
+  "text": "At the ER, an X-ray shows the bone is broken.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.17,
+    20.245
+   ],
+   [
+    "the",
+    20.27,
+    20.37
+   ],
+   [
+    "ER,",
+    20.445,
+    20.97
+   ],
+   [
+    "an",
+    21.045,
+    21.12
+   ],
+   [
+    "X-ray",
+    21.195,
+    21.67
+   ],
+   [
+    "shows",
+    21.745,
+    21.995
+   ],
+   [
+    "the",
+    22.02,
+    22.07
+   ],
+   [
+    "bone",
+    22.12,
+    22.37
+   ],
+   [
+    "is",
+    22.395,
+    22.495
+   ],
+   [
+    "broken.",
+    22.545,
+    22.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s279_008": {
+  "start": 23.115,
+  "end": 25.655,
+  "onsets": [],
+  "text": "For a month, he hops around on crutches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    23.395,
+    23.47
+   ],
+   [
+    "a",
+    23.47,
+    23.57
+   ],
+   [
+    "month,",
+    23.57,
+    23.87
+   ],
+   [
+    "he",
+    23.945,
+    24.02
+   ],
+   [
+    "hops",
+    24.07,
+    24.32
+   ],
+   [
+    "around",
+    24.37,
+    24.62
+   ],
+   [
+    "on",
+    24.695,
+    24.795
+   ],
+   [
+    "crutches.",
+    24.845,
+    25.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s279_009": {
+  "start": 25.655,
+  "end": 28.85,
+  "onsets": [],
+  "text": "All he wanted from that cabinet was a bandage for a paper cut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    25.72,
+    25.87
+   ],
+   [
+    "he",
+    25.895,
+    25.97
+   ],
+   [
+    "wanted",
+    26.02,
+    26.37
+   ],
+   [
+    "from",
+    26.42,
+    26.52
+   ],
+   [
+    "that",
+    26.57,
+    26.71
+   ],
+   [
+    "cabinet",
+    26.82,
+    27.22
+   ],
+   [
+    "was",
+    27.27,
+    27.395
+   ],
+   [
+    "a",
+    27.395,
+    27.495
+   ],
+   [
+    "bandage",
+    27.495,
+    27.945
+   ],
+   [
+    "for",
+    27.995,
+    28.145
+   ],
+   [
+    "a",
+    28.145,
+    28.245
+   ],
+   [
+    "paper",
+    28.245,
+    28.52
+   ],
+   [
+    "cut.",
+    28.57,
+    28.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
