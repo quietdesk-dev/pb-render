@@ -95,5 +95,5 @@ export default function spec() {
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['phone', 'nose', 'broke', 'tired', 'scrolls', 'slips', 'slams', 'bridge', 'bleeds', 'swells', 'golf', 'ball', 'numbs', 'bone', 'splint', 'video', 'faces'], yAt: () => 1480 });
   X.sf(w(4, 'slips') + 0.2, 'whoosh', -12); X.sf(w(5, 'slams') + 0.02, 'thump', -6); X.sf(w(5, 'slams') + 0.12, 'pop', -9); X.sf(w(6, 'golf'), 'boing', -13); X.sf(w(7, 'back') + 0.05, 'pop', -9); X.sf(c16, 'lowhit', -10);
-  return X.done({ music: { t0: 0, t1: c16 }, beds: [[0, c1, 'room'], [c5, c6, 'room'], [c10, c12, 'ward']] });
+  return X.done({ music: { t0: 0, t1: c16 }, beds: [[0, c1, 'room'], [c10, c12, 'ward']] });
 }
