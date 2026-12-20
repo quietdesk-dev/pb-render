@@ -59,9 +59,9 @@ export default function spec() {
   X.shot(BB, c5, c5b, { label: '5a he sleeps with his mouth open (in bed, eyes closed, mouth open)', cam: push(c5, c5b, p6.hx + 0.4 * p6.r, p6.hy + 0.8 * p6.r, z6 * 0.97, 1.05),
     people: [{ ...X.who('me', p6, [[c5 - 1, 'sw308', o6]], { clipBelow: p6.hy + 1.5 * p6.r }), front: true }], fore: [layer(BB, 'blanket')] });
   // ---------- 5b "and wakes up with a sore throat." (bed_door): standing at the foot of the bed, hands at his throat, wincing ----------
-  const BD = 'bed_door', ftD = pt(BD, 'footTop')[1], o7 = PS('handsThroat', { at: 0.1, ex: 'pain', sw: 0.3 }), p7 = X.place(BD, 'momHead', 'hero', 'sw308', o7, 0.25, 1), z7 = X.headZ(p7, 330);
-  X.shot(BD, c5b, c6, { label: '5b and wakes up with a sore throat (bedroom door end: standing at the foot of the bed, hands at his throat, wincing)', cam: push(c5b, c6, p7.hx + 0.2 * p7.r, p7.hy + 1.4 * p7.r, z7 * 0.95, 1.05),
-    people: [X.who('me', p7, [[c5b - 1, 'sw308', o7]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot')] });
+  const BR = 'bed_door', ftD = pt(BR, 'footTop')[1], o7 = PS('handsThroat', { at: 0.1, ex: 'pain', sw: 0.3 }), p7 = X.place(BR, 'momHead', 'hero', 'sw308', o7, 0.25, 1), z7 = X.headZ(p7, 330);
+  X.shot(BR, c5b, c6, { label: '5b and wakes up with a sore throat (bedroom door end: standing at the foot of the bed, hands at his throat, wincing)', cam: push(c5b, c6, p7.hx + 0.2 * p7.r, p7.hy + 1.4 * p7.r, z7 * 0.95, 1.05),
+    people: [X.who('me', p7, [[c5b - 1, 'sw308', o7]], { clipBelow: ftD + 2 })], fore: [layer(BR, 'foot')] });
   // ---------- 6a "His mom takes" (car_s): mom at the wheel in profile ----------
   const CS = 'car_s', qS = sit(CS, carDriver(X, CS, 'mom', 1, { steer: 0.4, ex: 'worried' })), pS = qS.p, z8 = X.headZ(pS, 320);
   X.shot(CS, c6, c6b, { label: '6a his mom takes (car: mom at the wheel in profile)', cam: push(c6, c6b, pS.hx + 0.9 * pS.r * pS.f, pS.hy + 1.5 * pS.r, z8 * 0.98, 1.05), people: [X.who('mom', pS, [[c6 - 1, qS.act, qS.o]])], fore: [layer(CS, 'console')] });
