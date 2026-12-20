@@ -71,7 +71,7 @@ export default function spec() {
   X.shot(CDd, c9, c10, { label: '10 his mom picks him up (driving)', cam: X.KC(c9, [[c9, pD10.hx, pD10.hy + 0.25 * pD10.r, zD10 * 0.97], [c10, pD10.hx, pD10.hy + 0.2 * pD10.r, zD10 * 1.05]]),
     people: [X.who('mom', pD10, [[c9 - 1, qD.act, qD.o]])], fore: [layer(CDd, 'dash')] });
   // ---- V11 "and his belly is hard as a rock." (car_ps, the passenger seat): both hands on his belly, hunched ----
-  const CP = 'car_ps', q11 = sit(CP, carRider(X, CP, 'hero', 1, 'sw273', PS('clutchStomach', { seated: 1, furn: false, rock: 0.5 }))), p11 = q11.p, z11 = X.headZ(p11, 430);
+  const CP = 'car_ps', q11 = sit(CP, carRider(X, CP, 'hero', 1, 'pose', PS('clutchStomach', { seated: 1, furn: false, rock: 0.5 }))), p11 = q11.p, z11 = X.headZ(p11, 430);
   X.shot(CP, c10, c11, { label: '11 in the car, his belly is hard as a rock', cam: X.KC(c10, [[c10, p11.hx, p11.hy + 1.3 * p11.r, z11 * 0.97], [c11, p11.hx, p11.hy + 1.25 * p11.r, z11 * 1.04]]),
     people: [X.who('me', p11, [[c10 - 1, q11.act, q11.o]])], fore: [layer(CP, 'dash')] });
   // ---- V12 "In the ER, doctors" (er2_w): the doctor holds up a penlight ----
