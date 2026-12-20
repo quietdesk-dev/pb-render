@@ -65,9 +65,9 @@ export function breathBoard(g, u, o = {}) { const calm = !!o.calm, hz = calm ? 0
   if (calm) bgf(g, '#2FA58E', '#0E3A4A', 540, 900); else bgf(g, '#B23A52', '#2A0F3A', 540, 900);
   g.fillStyle = 'rgba(255,255,255,0.07)'; for (let i = 0; i < 5; i++) { ell(g, 100 + i * 220, 1700 + 24 * sin(i * 2.3), 120, 120); g.fill(); }
   const beat = max(0, sin(u * hz * 2 * PI)), pop = 1 + (calm ? 0.04 : 0.1) * beat;
-  heart(g, 540, 470, 1.25 * pop * k);
-  g.strokeStyle = calm ? 'rgba(150,255,220,0.5)' : 'rgba(255,170,170,0.55)'; g.lineWidth = 12; for (let i = 0; i < 2; i++) { const ph = (u * hz + i * 0.5) % 1; g.globalAlpha = (1 - ph) * 0.8; g.beginPath(); g.arc(540, 470, 250 + ph * 130, 0, 7); g.stroke(); } g.globalAlpha = 1;
-  pulseLine(g, 70, 870, 940, u, calm ? 1.2 : 3.6, calm ? '#B6FFE0' : '#FFE9A8');
+  heart(g, 540, 430, 1.1 * pop * k);
+  g.strokeStyle = calm ? 'rgba(150,255,220,0.5)' : 'rgba(255,170,170,0.55)'; g.lineWidth = 12; for (let i = 0; i < 2; i++) { const ph = (u * hz + i * 0.5) % 1; g.globalAlpha = (1 - ph) * 0.8; g.beginPath(); g.arc(540, 430, 220 + ph * 120, 0, 7); g.stroke(); } g.globalAlpha = 1;
+  pulseLine(g, 70, 790, 940, u, calm ? 1.2 : 3.6, calm ? '#B6FFE0' : '#FFE9A8');
   const inf = sin(u * (calm ? 0.35 : 1.6) * 2 * PI);
   lungs(g, 540, 1180, 0.95, inf, calm ? ['#C8F5E4', '#6FD3B0', '#2A7F78'] : ['#FFC4CC', '#E87A90', '#8A2E4A']);
   g.lineCap = 'round'; g.lineJoin = 'round'; for (let i = 0; i < 4; i++) { const ph = ((u * (calm ? 0.4 : 1.7)) + i / 4) % 1, dir = inf > 0 ? 1 : -1, x = 540 + (i - 1.5) * 38, y = 960 - dir * 0; g.strokeStyle = `rgba(235,250,255,${0.8 * sin(ph * PI)})`; g.lineWidth = 12; g.beginPath(); g.moveTo(x, 940 - 60 * ph * dir); g.lineTo(x, 900 - 60 * ph * dir); g.stroke(); }

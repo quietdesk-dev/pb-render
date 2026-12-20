@@ -28,14 +28,14 @@ export default function spec() {
   const c1 = w(1, 'locked') - 0.05, c2 = L0(2), c3 = w(2, 'forgot') - 0.05, c4 = L0(3), c5 = w(3, 'faster') - 0.13, c6 = w(4, 'blows') - 0.23, c7 = L0(5) - 0.3, c8 = w(5, 'up') - 0.02, c9 = L0(6), c10 = w(6, "nurse's") - 0.05, c11 = w(7, 'down'), c12 = L0(8), c13 = L0(9) - 0.25, c14 = w(9, 'class') + 0.2;
   const tIt = w(9, 'it') - 0.1, tPr = w(9, 'practice') - 0.15;
   // ---------- V1 FRAME 0 "This girl breathed so fast, her hands locked up." (class_a): at her desk, panicking, both hands up by her face, breathing fast ----------
-  const CA = 'class_a', o1 = PS('handsFace', { seated: 1, furn: false, at: 0.05, ex: 'shocked' }), q1 = seated(CA, 'hip', 'hero', 'sw297', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 330);
-  X.shot(CA, 0, c1, { label: '1 frame 0: at her desk she panics, both hands up at her face, breathing fast', cam: push(0, c1, p1.hx + 0.3 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.97, 1.05),
+  const CA = 'class_a', o1 = PS('handsFace', { seated: 1, furn: false, at: 0.05, ex: 'shocked' }), q1 = seated(CA, 'hip', 'hero', 'sw297', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
+  X.shot(CA, 0, c1, { label: '1 frame 0: at her desk she panics, both hands up at her face, breathing fast', cam: push(0, c1, p1.hx + 0.3 * p1.r, p1.hy + 1.1 * p1.r, z1 * 0.97, 1.05),
     people: [{ ...X.who('me', p1, [[-1, 'sw297', q1.o]], { clipBelow: 2112 }) }], fore: [layer(CA, 'mid')] });
   // ---------- V2 [board] "her hands locked up." ----------
   X.board(B.clawBoard, c1, c2, { label: '2 board: both hands locked in stiff claws, tingling sparkles', bg: '#7A1F48', diagram: false, o: { skin: SK }, cam: X.KC(c1, [[c1, 540, 960, 1.0], [c2, 540, 975, 1.05]], false) });
   // ---------- V3 "The teacher hands out a test" (class_b): the teacher stands by the globe and holds out a test sheet ----------
-  const CB = 'class_b', TC = { ex: 'neutral', prop: 'paper297', at: 0.1 }, o3 = PS('holdUp', TC), p3 = X.place(CB, [700, 1080, 0.9], 'tch', 'sw297', o3, 0.25, 1), z3 = X.headZ(p3, 360);
-  X.shot(CB, c2, c3, { label: '3 the teacher hands out a test (class: she stands by the globe holding out a test sheet)', cam: push(c2, c3, p3.hx + 0.5 * p3.r, p3.hy + 1.7 * p3.r, z3 * 0.97, 1.05),
+  const CB = 'class_b', TC = { ex: 'neutral', prop: 'paper297', at: 0.1 }, o3 = PS('holdUp', TC), p3 = X.place(CB, [700, 1080, ppm(CB, 'head')], 'tch', 'sw297', o3, 0.25, 1), z3 = X.headZ(p3, 430);
+  X.shot(CB, c2, c3, { label: '3 the teacher hands out a test (class: she stands by the globe holding out a test sheet)', cam: push(c2, c3, p3.hx + 0.5 * p3.r, p3.hy + 0.9 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('tch', p3, [[c2 - 1, 'sw297', o3]], { clipBelow: 2000 })], fore: [layer(CB, 'mid')] });
   // ---------- V3b "a test she forgot to study for." (class_a, insert): a TEST sheet drops on the empty desk ----------
   const dk = pt(CA, 'deskTop'), kd = (t) => ss((t - c3) / 0.35);
@@ -44,22 +44,22 @@ export default function spec() {
   // ---------- V4 [board] "Her heart pounds, and she starts breathing" ----------
   X.board(B.breathBoard, c4, c5, { label: '4 board: the heart pounds, the pulse line races, the lungs puff fast', bg: '#B23A52', diagram: false, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 975, 1.05]], false) });
   // ---------- V5 "faster and faster." (class_b): at her desk, both hands on her chest, breathing fast ----------
-  const o5 = PS('clutchChest', { seated: 1, furn: false, at: 0.1, ex: 'scared' }), q5 = seated(CB, 'hip', 'hero', 'sw297', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 360);
-  X.shot(CB, c5, c6, { label: '5 faster and faster (class, the other side: both palms on her chest, breathing hard)', cam: push(c5, c6, p5.hx - 0.2 * p5.r, p5.hy + 1.5 * p5.r, z5 * 0.97, 1.05),
-    people: [{ ...X.who('me', p5, [[c5 - 1, 'sw297', q5.o]], { clipBelow: 2200 }), yaw: 0.3 }], fore: [layer(CB, 'mid')] });
+  const o5 = PS('clutchChest', { seated: 1, furn: false, at: 0.1, ex: 'scared' }), q5 = seated(CB, 'hip', 'hero', 'sw297', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 420);
+  X.shot(CB, c5, c6, { label: '5 faster and faster (class, the other side: both palms on her chest, breathing hard)', cam: push(c5, c6, p5.hx + 0.9 * p5.r, p5.hy + 1.1 * p5.r, z5 * 0.97, 1.05),
+    people: [{ ...X.who('me', p5, [[c5 - 1, 'sw297', q5.o]], { clipBelow: 2450 }), yaw: 0.3 }], fore: [layer(CB, 'mid')] });
   // ---------- V6 [board] "Breathing that fast blows out too much of a gas her body needs." ----------
   X.board(B.gasBoard, c6, c7, { label: '6 board: CO2 molecules rush out of the lungs, the CO2 meter drops', bg: '#2A6F9A', diagram: false, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 975, 1.05]], false) });
   // ---------- V7 "Her fingers tingle, then her hands curl" (hall_b): she stumbles into the hallway holding up a stiff, shaking hand ----------
-  const HB = 'hall_b', o7 = PS('winceHand', { at: 0.1, ex: 'pain' }), p7 = X.place(HB, 'head', 'hero', 'sw297', o7, 0.25, 1), z7 = X.headZ(p7, 330);
-  X.shot(HB, c7, c8, { label: '7 her fingers tingle, her hand curls (hallway: she holds up a stiff, shaking hand)', cam: push(c7, c8, p7.hx + 0.3 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05),
+  const HB = 'hall_b', o7 = PS('winceHand', { at: 0.1, ex: 'pain' }), p7 = X.place(HB, 'head', 'hero', 'sw297', o7, 0.25, 1), z7 = X.headZ(p7, 440);
+  X.shot(HB, c7, c8, { label: '7 her fingers tingle, her hand curls (hallway: she holds up a stiff, shaking hand)', cam: push(c7, c8, p7.hx + 0.3 * p7.r, p7.hy + 0.7 * p7.r, z7 * 0.97, 1.05),
     people: [X.who('me', p7, [[c7 - 1, 'sw297', o7]])] });
   // ---------- V8 "up like claws and won't open." (hall_b, her friend): the friend sees it and gasps, hands on her cheeks ----------
-  const o8 = PS('handsFace', { at: 0.1, ex: 'shocked' }), p8 = X.place(HB, 'head', 'fr', 'sw297', o8, 0.25, -1), z8 = X.headZ(p8, 430);
-  X.shot(HB, c8, c9, { label: "8 up like claws and won't open (hallway: her friend gasps, hands on her cheeks)", cam: push(c8, c9, p8.hx - 0.2 * p8.r, p8.hy + 1.0 * p8.r, z8 * 0.97, 1.05),
+  const o8 = PS('handsFace', { at: 0.1, ex: 'shocked' }), p8 = X.place(HB, 'head', 'fr', 'sw297', o8, 0.25, -1), z8 = X.headZ(p8, 470);
+  X.shot(HB, c8, c9, { label: "8 up like claws and won't open (hallway: her friend gasps, hands on her cheeks)", cam: push(c8, c9, p8.hx - 0.2 * p8.r, p8.hy + 0.65 * p8.r, z8 * 0.97, 1.05),
     people: [X.who('fr', p8, [[c8 - 1, 'sw297', o8]])] });
   // ---------- V9 "Her friend rushes her to the nurse's office." (clinic_a): the friend runs in toward the nurse ----------
-  const KA = 'clinic_a', o9 = PS('run', { rate: 1.1, ex: 'worried' }), p9 = X.place(KA, 'docHead', 'fr', 'sw297', o9, 0.25, 1), z9 = X.headZ(p9, 400);
-  X.shot(KA, c9, c10, { label: "9 her friend rushes her to the nurse's office (clinic: the friend runs in)", cam: push(c9, c10, p9.hx - 0.3 * p9.r, p9.hy + 1.2 * p9.r, z9 * 0.97, 1.05),
+  const KA = 'clinic_a', o9 = PS('wave', { at: 0.05, ex: 'shocked' }), p9 = X.place(KA, 'docHead', 'fr', 'sw297', o9, 0.25, 1), z9 = X.headZ(p9, 440);
+  X.shot(KA, c9, c10, { label: "9 her friend rushes her to the nurse's office (clinic: the friend runs in)", cam: push(c9, c10, p9.hx - 0.3 * p9.r, p9.hy + 0.7 * p9.r, z9 * 0.97, 1.05),
     people: [X.who('fr', p9, [[c9 - 1, 'sw297', o9]])] });
   // ---------- V10 "The nurse helps her slow down," (clinic_c): she sits on the cot, the nurse coaches her ----------
   const KL = 'clinic_c', o10 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), o10d = PS('talk', { seated: 1, furn: false, beats: [0.3, 1.1, 1.9], ex: 'neutral' }), q10 = seated(KL, 'patHip', 'hero', 'sw297', o10, 1), q10d = seated(KL, 'docHip', 'nurse', 'sw297', o10d, -1), pP = q10.p, pN = q10d.p;
@@ -69,16 +69,16 @@ export default function spec() {
   // ---------- V11 [board] "one long breath at a time." ----------
   X.board(B.breathBoard, c11, c12, { label: '11 board: slow calm breaths, the heart slows, the lungs fill in green', bg: '#2FA58E', diagram: false, o: { calm: 1 }, cam: X.KC(c11, [[c11, 540, 960, 1.0], [c12, 540, 975, 1.05]], false) });
   // ---------- V12 "Ten minutes later, her hands finally open up again." (street_c): walking home, she wiggles her open fingers in a wave ----------
-  const SC = 'street_c', o12 = PS('wave', { at: 0.3, ex: 'happy' }), p12 = standOn(X, SC, 'walk', 'hero', 'sw297', o12, -1), z12 = X.headZ(p12, 400);
+  const SC = 'street_c', o12 = PS('wave', { at: 0.3, ex: 'happy' }), p12 = standOn(X, SC, 'walk', 'hero', 'sw297', o12, -1), z12 = X.headZ(p12, 440);
   X.shot(SC, c12, c13, { label: '12 ten minutes later her hands open up again (outside, walking home, a happy wave)', cam: push(c12, c13, p12.hx, p12.hy + 0.7 * p12.r, z12 * 0.97, 1.05),
     people: [X.who('me', p12, [[c12 - 1, 'sw297', o12]])] });
   // ---------- V13 "Then the teacher texts the class:" (class_a): the teacher at the chalkboard texts on her phone ----------
-  const o13 = PS('phone', { at: 0.1, ex: 'neutral' }), p13 = X.place(CA, [1150, 1090, 0.92], 'tch', 'sw297', o13, 0.25, -1), z13 = X.headZ(p13, 380);
-  X.shot(CA, c13, c14, { label: '13 then the teacher texts the class (class: she types on her phone at the chalkboard)', cam: push(c13, c14, p13.hx - 0.3 * p13.r, p13.hy + 1.6 * p13.r, z13 * 0.97, 1.05),
+  const o13 = PS('phone', { at: 0.1, ex: 'neutral' }), p13 = X.place(CA, [1150, 1090, ppm(CA, 'head')], 'tch', 'sw297', o13, 0.25, -1), z13 = X.headZ(p13, 440);
+  X.shot(CA, c13, c14, { label: '13 then the teacher texts the class (class: she types on her phone at the chalkboard)', cam: push(c13, c14, p13.hx - 0.3 * p13.r, p13.hy + 0.8 * p13.r, z13 * 0.97, 1.05),
     people: [X.who('tch', p13, [[c13 - 1, 'sw297', o13]], { clipBelow: 2000 })], fore: [layer(CA, 'mid')] });
   // ---------- V14 THE PUNCHLINE "it was only a practice test." (bed_teen_a): on the bed edge, BIG, she reads the text, then grabs her head; a card: ONLY A PRACTICE TEST ----------
-  const BE = 'bed_teen_a', o14 = PS('phone', { seated: 1, furn: false, at: 0.05, ex: 'focus' }), o14b = PS('handsOnHead', { seated: 1, furn: false, at: 0.1, ex: 'shocked' }), q14 = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw297', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 330), r14 = p14.r;
-  const cm = (g, a, b, t) => B.msgCard(g, p14.hx + 0.1 * r14, p14.hy - 2.9 * r14, 5.2 * r14, ss((t - (tIt - 0.05)) / 0.3), t);
+  const BE = 'bed_teen_a', o14 = PS('phone', { seated: 1, furn: false, at: 0.05, ex: 'focus' }), o14b = PS('handsOnHead', { seated: 1, furn: false, at: 0.1, ex: 'shocked' }), q14 = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw297', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 400), r14 = p14.r;
+  const cm = (g, a, b, t) => B.msgCard(g, p14.hx + 0.1 * r14, p14.hy - 2.9 * r14, 4.3 * r14, ss((t - (tIt - 0.05)) / 0.3), t);
   X.shot(BE, c14, END, { label: '14 PUNCHLINE: on the bed edge she reads it, then grabs her head; a card: ONLY A PRACTICE TEST', cam: X.KC(c14, [[c14, ...cc(p14.hx, p14.hy - 0.45 * r14, z14 * 0.95)], [END, ...cc(p14.hx, p14.hy - 0.45 * r14, z14 * 1.0)]]),
     people: [X.who('me', p14, [[c14 - 1, 'sw297', q14.o], [tPr, 'sw297', PS('handsOnHead', { seated: 1, furn: false, at: 0, ex: 'shocked' })]])], fore: [layer(BE, 'mid'), cm] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
