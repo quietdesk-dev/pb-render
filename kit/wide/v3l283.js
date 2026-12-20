@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards283.js';
-const ANG = ['street_c', 'street_b', 'bed_door', 'field_a', 'yard_w', 'yard_c', 'yard_b', 'er_adult_a'];
+const ANG = ['street_c', 'street_b', 'bed_door', 'field_a', 'yard_c', 'yard_b', 'er_adult_a'];
 const X = await S0('s283-ran-in-the-heat', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyB, hair: 'quiff', beard: null, s: 0.96 };   // a TEEN trying out for the team: no beard, no bald head, no glasses
@@ -22,7 +22,7 @@ export default function spec() {
   const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
   const V = { run: 2570, walk: 586 };   // measured in the cloud (12-20): px/s per unit of rate
   const midAt = (p, kind, rate, f, T, tm, C) => slide(p, (C - f * V[kind] * rate * (tm - T)) - p.hx);
-  const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c6b = w(6, 'and') - 0.05, c7 = L0(7), c8 = L0(8), c9 = L0(9);
+  const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c7 = L0(7), c8 = L0(8), c9 = L0(9);
   // ---------- V1a FRAME 0 "This guy ran in the heat" (street_c): he jogs along the sunny sidewalk, wobbling ----------
   const SC = 'street_c', R1 = PS('run', { rate: 0.12, ex: 'tired' }), T1 = -0.3, p1 = midAt(standOn(X, SC, 'walk', 'hero', 'sw283', PS('stand'), 1), 'run', 0.12, 1, T1, c1 / 2, 800), z1 = X.headZ(p1, 320);
   X.shot(SC, 0, c1, { label: '1a he jogs along the sunny sidewalk (frame 0)', cam: X.KC(0, [[0, 800, p1.hy + 1.9 * p1.r, z1 * 0.97], [c1, 800, p1.hy + 1.85 * p1.r, z1 * 1.03]]),
@@ -33,42 +33,38 @@ export default function spec() {
     people: [X.who('me', p2, [[c1 - 1, 'sw283', o2]])] });
   // ---------- V2 "Tryouts are a week away, so he trains every afternoon." (bed_door): he points at the calendar on his wall, the date circled ----------
   const BD = 'bed_door', o3 = PS('point', { at: 0.2, ex: 'determined' }), p3 = X.place(BD, 'momHead', 'hero', 'sw283', o3, 0.25, 1), z3 = X.headZ(p3, 330), tCir = w(2, 'week');
-  const cal = (g, a, b, t) => { const r = p3.r, x0 = p3.hx + 2.4 * r, y0 = p3.hy - 1.3 * r, W = 3.0 * r, H = 3.4 * r; g.save(); g.lineJoin = 'round'; g.fillStyle = '#FFFDF4'; g.strokeStyle = '#120e18'; g.lineWidth = 0.07 * r; g.beginPath(); g.roundRect(x0, y0, W, H, 0.1 * r); g.fill(); g.stroke();
+  const cal = (g, a, b, t) => { const r = p3.r, x0 = p3.hx + 1.9 * r, y0 = p3.hy - 1.3 * r, W = 2.8 * r, H = 3.3 * r; g.save(); g.lineJoin = 'round'; g.fillStyle = '#FFFDF4'; g.strokeStyle = '#120e18'; g.lineWidth = 0.07 * r; g.beginPath(); g.roundRect(x0, y0, W, H, 0.1 * r); g.fill(); g.stroke();
     g.fillStyle = '#D8332A'; g.beginPath(); g.roundRect(x0, y0, W, 0.8 * r, [0.1 * r, 0.1 * r, 0, 0]); g.fill(); g.stroke(); fitText(g, 'TRYOUTS', x0 + W / 2, y0 + 0.4 * r, W * 0.82, 0.55 * r, { col: '#FFFFFF' });
     g.strokeStyle = 'rgba(40,40,60,0.45)'; g.lineWidth = 0.03 * r; for (let i = 1; i < 5; i++) { g.beginPath(); g.moveTo(x0 + i * W / 5, y0 + 0.9 * r); g.lineTo(x0 + i * W / 5, y0 + H - 0.1 * r); g.stroke(); } for (let j = 1; j < 4; j++) { g.beginPath(); g.moveTo(x0 + 0.1 * r, y0 + 0.8 * r + j * (H - 0.9 * r) / 4); g.lineTo(x0 + W - 0.1 * r, y0 + 0.8 * r + j * (H - 0.9 * r) / 4); g.stroke(); }
     const k = ss((t - tCir) / 0.35); if (k > 0) { g.strokeStyle = '#E02A2A'; g.lineWidth = 0.12 * r; g.lineCap = 'round'; g.beginPath(); g.ellipse(x0 + 3.5 * W / 5, y0 + 0.8 * r + 2.5 * (H - 0.9 * r) / 4, 0.6 * r, 0.42 * r, -0.2, -PI / 2, -PI / 2 + 2 * PI * k); g.stroke(); } g.restore(); };
-  X.shot(BD, c2, c3, { label: '2 tryouts are a week away (bedroom: he points at the wall calendar, the date circled)', cam: push(c2, c3, p3.hx + 1.4 * p3.r, p3.hy + 1.2 * p3.r, z3 * 0.9, 1.05),
+  X.shot(BD, c2, c3, { label: '2 tryouts are a week away (bedroom: he points at the wall calendar, the date circled)', cam: push(c2, c3, p3.hx + 2.1 * p3.r, p3.hy + 1.2 * p3.r, z3 * 0.9, 1.05),
     people: [X.who('me', p3, [[c2 - 1, 'sw283', o3]], { clipBelow: pt(BD, 'footTop')[1] + 2 })], fore: [cal, layer(BD, 'foot')] });
   // ---------- V3 "On the hottest day yet, he runs extra laps without water." (field_a): drenched, he waves off the bottle his friend holds out ----------
-  const FD = 'field_a', o4 = PS('wave', { at: w(3, 'without') - c3, ex: 'tired' }), o4f = PS('holdUp', { prop: 'bottle283', at: 0.2, ex: 'worried' }), p4 = standOn(X, FD, 'field', 'hero', 'sw283', o4, 1), p4f = slide(standOn(X, FD, 'field', 'friend', 'sw283', o4f, -1), 3.4 * p4.r);
+  const FD = 'field_a', o4 = PS('shrug', { at: w(3, 'without') - c3, hold: 1.4, ex: 'tired' }), o4f = PS('holdUp', { prop: 'bottle283', at: 0.2, ex: 'worried' }), p4 = standOn(X, FD, 'field', 'hero', 'sw283', o4, 1), p4f = slide(standOn(X, FD, 'field', 'friend', 'sw283', o4f, -1), 3.4 * p4.r);
   const z4 = min(X.headZ(p4, 300), 1080 / (abs(p4.hx - p4f.hx) + 3.2 * p4.r)), cx4 = (p4.hx + p4f.hx) / 2;
   X.shot(FD, c3, c4, { label: '3 hottest day yet, extra laps, no water (field: the friend holds out a bottle, he waves it off)', cam: push(c3, c4, cx4, p4.hy + 1.9 * p4.r, z4, 1.05),
     people: [X.who('friend', p4f, [[c3 - 1, 'sw283', o4f]]), X.who('me', p4, [[c3 - 1, 'sw283', o4]])] });
   // ---------- V4 [board] "His body heats up faster than his sweat can cool it." ----------
   X.board(B.heatBoard, c4, c5, { label: '4 board: a body fills red, the thermometer climbs 98.6 to 105 F, sweat drops cannot keep up', bg: '#8A2A10', diagram: false, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 975, 1.05]], false) });
   // ---------- V5 "On the way home, he gets confused and can't find his street." (street_b, wide, the other way): he stands at the curb, lost ----------
-  const o6 = PS('thinking', { at: 0.2, ex: 'worried' }), p6 = standOn(X, SB, 'curb', 'hero', 'sw283', o6, -1), z6 = X.headZ(p6, 250);
-  X.shot(SB, c5, c6, { label: "5 he gets confused and can't find his street (street, wide: lost at the curb, hand on his chin)", cam: push(c5, c6, p6.hx - 0.2 * p6.r, p6.hy + 2.6 * p6.r, z6 * 0.97, 1.05),
+  const o6 = PS('handsOnHead', { at: 0.2, ex: 'worried' }), p6 = standOn(X, SB, 'curb', 'hero', 'sw283', o6, -1), z6 = X.headZ(p6, 250);
+  X.shot(SB, c5, c6, { label: "5 he gets confused and can't find his street (street, wide: lost at the curb, hands on his head)", cam: push(c5, c6, p6.hx - 0.2 * p6.r, p6.hy + 2.6 * p6.r, z6 * 0.97, 1.05),
     people: [X.who('me', p6, [[c5 - 1, 'sw283', o6]])] });
-  // ---------- V6a "He stumbles into a stranger's backyard," (yard_w): a slow, staggering walk across the lawn ----------
-  const YW = 'yard_w', R7 = PS('walk', { rate: 0.3, ex: 'tired', swing: 0.2 }), T7 = c6 - 0.3, p7 = midAt(standOn(X, YW, 'lawn', 'hero', 'sw283', PS('stand'), 1), 'walk', 0.3, 1, T7, (c6 + c6b) / 2, 640), z7 = X.headZ(p7, 330);
-  X.shot(YW, c6, c6b, { label: "6a he stumbles into a stranger's backyard (staggering across the lawn)", cam: X.KC(c6, [[c6, 640, p7.hy + 1.9 * p7.r, z7 * 0.97], [c6b, 640, p7.hy + 1.85 * p7.r, z7 * 1.03]]),
+  // ---------- V6 "He stumbles into a stranger's backyard, and his legs give out." (yard_c): bent over, he shuffles across the lawn by the garden bed ----------
+  const YC = 'yard_c', R7 = PS('stuckBent', { walk: 1, rate: 0.35, ex: 'tired' }), T7 = c6 - 0.3, p7 = midAt(standOn(X, YC, 'bed', 'hero', 'sw283', PS('stand'), 1), 'walk', 0.35, 1, T7, (c6 + c7) / 2, 830), z7 = X.headZ(p7, 330);
+  X.shot(YC, c6, c7, { label: "6 he stumbles into a stranger's backyard and his legs give out (bent over, shuffling past the garden bed)", cam: X.KC(c6, [[c6, 830, p7.hy + 1.8 * p7.r, z7 * 0.95], [c7, 830, p7.hy + 1.75 * p7.r, z7 * 1.0]]),
     people: [X.who('me', p7, [[T7, 'sw283', R7]])] });
-  // ---------- V6b "and his legs give out." (yard_c): bent over by the garden bed, knees shaking ----------
-  const YC = 'yard_c', o8 = PS('bendOver', { at: 0.1, ex: 'tired', to: [30, 6] }), p8 = standOn(X, YC, 'bed', 'hero', 'sw283', o8, -1), z8 = X.headZ(p8, 330);
-  X.shot(YC, c6b, c7, { label: '6b and his legs give out (by the garden bed: bent over, shaking)', cam: push(c6b, c7, p8.hx, p8.hy + 1.8 * p8.r, z8 * 0.95, 1.05),
-    people: [X.who('me', p8, [[c6b - 1, 'sw283', o8]])] });
   // ---------- V7 "A neighbor at the grill dumps ice water all over him." (yard_b): he drops on the grass, the neighbor tips a bucket over him ----------
-  const YB = 'yard_b', tD = w(7, 'dumps') - 0.1, o9 = PS('fall', { stay: 1, ex: 'pain', at: 0.1 }), o9n = PS('holdUp', { prop: 'bucket283', at: 0.1, ex: 'determined' }), p9n = standOn(X, YB, 'cook', 'nbr', 'sw283', o9n, 1), p9 = slide(standOn(X, YB, 'cook', 'hero', 'sw283', o9, 1), 3.6 * p9n.r);
-  const z9 = min(X.headZ(p9n, 300), 1080 / (abs(p9n.hx - p9.hx) + 4.2 * p9n.r)), cx9 = (p9n.hx + p9.hx) / 2;
+  const YB = 'yard_b', tD = w(7, 'dumps') - 0.1, o9 = PS('fall', { stay: 1, ex: 'pain', at: 0.1 }), o9n = PS('holdUp', { prop: 'bucket283', at: 0.1, ex: 'determined' }), p9n = standOn(X, YB, 'cook', 'nbr', 'sw283', o9n, 1), p9 = slide(standOn(X, YB, 'cook', 'hero', 'sw283', o9, -1), 3.6 * p9n.r), gB = pt(YB, 'cookFeet')[1];
+  const z9 = min(X.headZ(p9n, 300), 1080 / (abs(p9n.hx - p9.hx) + 4.4 * p9n.r), 1920 / (gB - p9n.hy + 3.4 * p9n.r)), cx9 = (p9n.hx + p9.hx) / 2, cy9 = (p9n.hy - 1.7 * p9n.r + gB + 0.8 * p9n.r) / 2;
   const splash = (g, a, b, t) => B.iceSplash(g, p9.hx - 0.4 * p9.r, p9.hy + 1.2 * p9.r, 1.7 * p9.r, (t - tD) / 0.9);
-  X.shot(YB, c7, c8, { label: '7 a neighbor at the grill dumps ice water all over him (yard: he drops, the neighbor tips the bucket)', cam: push(c7, c8, cx9, p9n.hy + 2.3 * p9n.r, z9, 1.04),
+  X.shot(YB, c7, c8, { label: '7 a neighbor at the grill dumps ice water all over him (yard: he drops, the neighbor tips the bucket)', cam: push(c7, c8, cx9, cy9, z9, 1.03),
     people: [X.who('nbr', p9n, [[c7 - 1, 'sw283', o9n]]), X.who('me', p9, [[c7, 'sw283', o9]])], fore: [splash] });
-  // ---------- V8 "At the ER, doctors say that fast cooling saved his life." (er_adult_a): in the ER bed, the doctor talks ----------
-  const EA = 'er_adult_a', o10 = PS('lieBed', { ex: 'relieved' }), o10d = PS('talk', { ex: 'happy' }), pp = X.place(EA, 'head', 'hero', 'sw283', o10, 0.25, 1), pd = X.place(EA, 'doc', 'doc', 'sw283', o10d, 0.25, 1);
-  const zD = min(X.headZ(pd, 330), 1080 / (abs(pp.hx - pd.hx) + 3 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
-  X.shot(EA, c8, c9, { label: '8 at the ER, doctors say fast cooling saved his life (ER bed: the doctor talks)', cam: push(c8, c9, cxD, cyD, zD, 1.04),
-    people: [X.who('doc', pd, [[c8 - 1, 'sw283', o10d]]), { ...X.who('me', pp, [[c8 - 1, 'sw283', o10]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
+  // ---------- V8 "At the ER, doctors say that fast cooling saved his life." (er_adult_a): in the ER bed, relieved, the IV beside him ----------
+  const EA = 'er_adult_a', o10 = PS('lieBed', { ex: 'relieved' }), pp = X.place(EA, 'head', 'hero', 'sw283', o10, 0.25, 1);
+  const zD = X.headZ(pp, 400), cxD = pp.hx + 0.5 * pp.r, cyD = pp.hy + 0.6 * pp.r;
+  X.shot(EA, c8, c9, { label: '8 at the ER, doctors say fast cooling saved his life (ER bed: the doctor talks)', cam: push(c8, c9, cxD, cyD, zD * 0.98, 1.05),
+    people: [{ ...X.who('me', pp, [[c8 - 1, 'sw283', o10]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- V9 THE PUNCHLINE "...the coach has an ice tub with his name on it." (field_a, the other side): he stands big and deadpan holding a water jug beside the ice tub ----------
   const o11 = PS('holdUp', { prop: 'bottle283', at: 0.1, ex: 'flat' }), p11 = standOn(X, FD, 'field', 'hero', 'sw283', o11, -1), gY = pt(FD, 'fieldFeet')[1];
   const z11 = min(X.headZ(p11, 270), 1920 / (gY - p11.hy + 2.8 * p11.r)), cx11 = p11.hx - 1.5 * p11.r, cy11 = (p11.hy - 1.5 * p11.r + gY + 1.0 * p11.r) / 2, tT = w(9, 'ice') - 0.1;
