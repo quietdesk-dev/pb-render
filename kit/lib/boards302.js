@@ -117,3 +117,18 @@ export function recallBoard(g, u, o = {}) { const k = ss(u / 0.5);
   // the ticker bar
   g.fillStyle = INK; rr(g, 150, 1240, 780, 230, 30); g.fill(); g.fillStyle = '#B5121B'; rr(g, 162, 1252, 756, 206, 22); g.fill(); fitText(g, 'BURN HAZARD', 540, 1355, 700, 110, { col: '#FFFFFF', stroke: [INK, 7] });
   g.restore(); vig(g, 0.34, 520, 1300); grain(g, u); }
+
+// ---------- 5. sleepBoard: the watch counts his sleep (a moon on the watch face, a sleep-stage chart drawing itself) ----------
+export function sleepBoard(g, u, o = {}) { const k = ss(u / 0.4), dr = cl(u / 1.2);
+  bgf(g, '#4A58B8', '#10143A', 540, 700); for (let i = 0; i < 14; i++) { g.fillStyle = `rgba(255,255,255,${0.35 + 0.3 * sin(u * 3 + i)})`; g.beginPath(); g.arc(70 + rnd(i + 5) * 940, 80 + rnd(i + 41) * 600, 4 + 4 * rnd(i + 9), 0, 7); g.fill(); }
+  g.save(); g.translate(540, 560 + 40 * (1 - k)); g.globalAlpha = k;
+  g.fillStyle = INK; rr(g, -330, -330, 660, 660, 130); g.fill(); g.fillStyle = '#8D96A8'; rr(g, -312, -312, 624, 624, 116); g.fill(); g.fillStyle = INK; rr(g, -268, -268, 536, 536, 92); g.fill(); g.fillStyle = '#0E1330'; rr(g, -254, -254, 508, 508, 82); g.fill();
+  g.fillStyle = '#F6E7A8'; g.beginPath(); g.arc(-40, -30, 120, 0, 7); g.fill(); g.fillStyle = '#0E1330'; g.beginPath(); g.arc(10, -60, 112, 0, 7); g.fill();
+  for (let i = 0; i < 3; i++) fitText(g, 'Z', 100 + i * 60, -120 - i * 40, 50 + 16 * i, 56 + 16 * i, { col: '#CFE3FF', stroke: [INK, 5] });
+  g.restore();
+  // the sleep-stage chart: a step line that goes deep and stays there
+  g.fillStyle = INK; rr(g, 70, 1000, 940, 640, 50); g.fill(); g.fillStyle = '#1B2257'; rr(g, 84, 1014, 912, 612, 40); g.fill();
+  g.strokeStyle = 'rgba(255,255,255,0.14)'; g.lineWidth = 6; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(130, 1100 + i * 140); g.lineTo(950, 1100 + i * 140); g.stroke(); }
+  const pts = [[130, 1100], [260, 1100], [260, 1380], [420, 1380], [420, 1240], [520, 1240], [520, 1520], [760, 1520], [760, 1380], [950, 1380]]; let len = 0; const seg = []; for (let i = 1; i < pts.length; i++) { const l = hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(l); len += l; }
+  g.lineWidth = 26; g.lineCap = 'round'; g.lineJoin = 'round'; for (const [w, col] of [[40, INK], [22, '#43E39A']]) { g.lineWidth = w; g.strokeStyle = col; g.beginPath(); g.moveTo(...pts[0]); let rem = dr * len; for (let i = 1; i < pts.length && rem > 0; i++) { const f = min(1, rem / seg[i - 1]); g.lineTo(pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * f, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * f); rem -= seg[i - 1]; } g.stroke(); }
+  vig(g, 0.36, 520, 1300); grain(g, u); }

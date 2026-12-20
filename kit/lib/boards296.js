@@ -58,7 +58,8 @@ export function ankleBoard(g, u, o = {}) { const sk = o.skin || '#8A5A3A', m = o
     g.fillStyle = 'rgba(255,255,255,0.45)'; ell(g, fx, tipY - 6, 20, 14); g.fill(); g.restore();
     const mw = 560, mx = 260, my = 1640; g.fillStyle = INK; rr(g, mx - 12, my - 12, mw + 24, 60, 30); g.fill(); g.fillStyle = '#2A2F48'; rr(g, mx, my, mw, 36, 18); g.fill(); const fill = lerp(1, 0.04, ss(u / 0.55)); g.fillStyle = '#4CD08A'; rr(g, mx, my, max(26, mw * fill), 36, 18); g.fill();
     g.strokeStyle = '#E8473B'; g.lineWidth = 22; g.lineCap = 'round'; if (u > 0.55) { const a = ss((u - 0.55) / 0.2); g.globalAlpha = a; g.beginPath(); g.moveTo(880, 1625); g.lineTo(940, 1685); g.moveTo(940, 1625); g.lineTo(880, 1685); g.stroke(); g.globalAlpha = 1; } }
-  if (m === 'blister') { bgf(g, '#7A3A7A', '#2A1040', 540, 800); drawAnkle(g, 540, 1000, 0.95, { skin: sk, patch: 1, bub: ss(u / 0.9), frost: 0.2 }, u); }
+  if (m === 'blister') { bgf(g, '#7A3A7A', '#2A1040', 540, 800); drawAnkle(g, 540, 1000, 0.95, { skin: sk, patch: 1, bub: ss(u / 0.7) + 0.4 * ss((u - 1.0) / 0.5) + 0.04 * sin(u * 8), frost: 0.2 }, u);
+    for (let i = 0; i < 2; i++) { const a = ss((u - 1.0 - 0.18 * i) / 0.5); if (a > 0 && a < 1) { g.strokeStyle = `rgba(255,220,160,${0.5 * (1 - a)})`; g.lineWidth = 10; g.beginPath(); g.arc(520, 940, 120 + a * 260, 0, 7); g.stroke(); } } }
   vig(g, 0.34, 540, 1000); grain(g, u); }
 
 // ---------- zoom-ring art (r = ring radius) ----------
