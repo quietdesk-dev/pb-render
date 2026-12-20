@@ -20,9 +20,10 @@ export function tieDraw(g, cx, cy, R, thick = 0.36, a = 1) { g.save(); g.globalA
 
 // ---- overlay: a hair tie around a wrist, drawn in a plate shot (x, y = the wrist, ang = the forearm direction, r = the head radius) ----
 export function tieRing(g, x, y, ang, r, a = 1) { g.save(); g.globalAlpha *= a; g.translate(x, y); g.rotate(ang);
-  const A = 0.16 * r, B = 0.36 * r; g.lineJoin = 'round';
-  ell(g, 0, 0, A * 1.45, B * 1.12); g.fillStyle = INK; g.fill(); ell(g, 0, 0, A * 1.1, B); g.fillStyle = TIE; g.fill();
-  g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = 0.05 * r; g.lineCap = 'round'; g.beginPath(); g.ellipse(0, 0, A * 0.8, B * 0.85, 0, 3.6, 4.6); g.stroke();
+  const A = 0.15 * r, Bq = 0.34 * r; g.lineJoin = 'round'; g.lineCap = 'round';
+  g.strokeStyle = INK; g.lineWidth = 0.2 * r; g.beginPath(); g.ellipse(0, 0, A, Bq, 0, 0, 7); g.stroke();
+  g.strokeStyle = TIE; g.lineWidth = 0.12 * r; g.beginPath(); g.ellipse(0, 0, A, Bq, 0, 0, 7); g.stroke();
+  g.strokeStyle = 'rgba(255,255,255,0.65)'; g.lineWidth = 0.035 * r; g.beginPath(); g.ellipse(0, 0, A, Bq, 0, 3.7, 4.6); g.stroke();
   g.restore(); }
 
 // ---- overlay: a swollen bump on the wrist (same skin, a soft highlight, no color change), k = 0..1 grown, R = max radius ----
@@ -137,3 +138,8 @@ export function nurseWrist(g, u, o = {}) { const sk = o.skin || '#D9A178', sl = 
   // a pop mark when the tie is free
   const pk = ss((u - 0.85) / 0.15) * (1 - ss((u - 1.1) / 0.3)); if (pk > 0) { g.save(); g.globalAlpha = pk; g.strokeStyle = '#FFE14A'; g.lineWidth = 14; g.lineCap = 'round'; for (let i = 0; i < 6; i++) { const a = -PI / 2 + (i - 2.5) * 0.5; g.beginPath(); g.moveTo(x + 300 + 120 * cos(a), wy - 40 + 120 * sin(a)); g.lineTo(x + 300 + 190 * cos(a), wy - 40 + 190 * sin(a)); g.stroke(); } g.restore(); }
   vig(g, 0.3, 520, 1300); grain(g, u); }
+
+// ---- one board: the squeeze, then the cut-away with the germs (one board, so no two board styles in a row) ----
+export function wristBoard(g, u, o = {}) { const sw = o.swap ?? 1.3, ph = ss((u - sw) / 0.22);
+  if (ph < 1) bandBoard(g, u, o);
+  if (ph > 0) { g.save(); g.globalAlpha = ph; germBoard(g, max(0, u - sw + 0.2), o); g.restore(); } }
