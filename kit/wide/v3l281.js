@@ -56,7 +56,7 @@ export default function spec() {
   // ---------- V4a [board] "His baggy sleeve catches," (the fleece fuzz lights up like dry grass) ----------
   X.board(B.fabricBoard, c5, c5b, { label: '4a board: the baggy sleeve catches', bg: '#5A2A18', diagram: false, o: { catch: w(4, 'catches') - c5 - 0.1, top: CAST.hero.top }, cam: X.KC(c5, [[c5, 540, 960, 1.0], [c5b, 540, 975, 1.05]], false) });
   // ---------- V4b "and the flame races up his arm." (kitchen2_e): hands on his head, the flame climbs ----------
-  const KW = 'kitchen2_w', o6 = PS('handsOnHead', { ex: 'shocked', at: 0.1 }), p6 = standOn(X, KW, 'counter', 'hero', 'sw281', o6, 1), z6 = X.headZ(p6, 450);
+  const KW = 'kitchen2_w', o6 = PS('shocked', { ex: 'shocked', at: 0.1 }), p6 = standOn(X, KW, 'counter', 'hero', 'sw281', o6, 1), z6 = X.headZ(p6, 450);
   X.shot(KW, c5b, c6, { label: '4b the flame races up his arm (kitchen wide, hands up)', cam: push(c5b, c6, p6.hx, p6.hy + 0.5 * p6.r, z6 * 0.97, 1.05),
     people: [X.who('me', p6, [[c5b - 1, 'sw281', o6]])], fore: [fire(p6, o6, c5b - 1, 1, 1.15)] });
   // ---------- V5a "He panics and runs," (living_w): runs through the living room, the sleeve burning ----------
@@ -94,7 +94,7 @@ export default function spec() {
     people: [{ ...X.who('dad', p12, [[c14 - 1, 'sw281', o12]], { clipBelow: pt(BD, 'footTop')[1] }), hideBelow: 'FB' }], fore: [layer(BD, 'foot')] });
   // ---------- V9b THE PUNCHLINE "Its battery was in his game controller." (bed_teen_a): hero big on the bed edge, the big controller card with the battery popped out ----------
   const o13 = PS('shrug', { seated: 1, ex: 'shocked', at: 0.1 }), q13 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw281', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 285);
-  const card = (g, a, b, t) => B.padCard(g, p13.hx - 2.3 * p13.r, p13.hy - 1.0 * p13.r, 0.3 * p13.r / 110 * 2.0, t - (w(9, 'battery') - 0.15));
+  const card = (g, a, b, t) => B.padCard(g, p13.hx - 2.55 * p13.r, p13.hy - 0.5 * p13.r, 0.42 * p13.r / 110 * 2.0, t - (w(9, 'battery') - 0.15));
   X.shot(BA, c15, END, { label: '9b PUNCHLINE: the battery was in his controller (hero big + the controller card)', cam: push(c15, END, p13.hx - 0.6 * p13.r, p13.hy + 1.4 * p13.r, z13 * 0.95, 1.03),
     people: [X.who('me', p13, [[c15 - 1, 'sw281', o13]])], fore: [card] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
