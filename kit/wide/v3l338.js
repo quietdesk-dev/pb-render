@@ -6,7 +6,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards338.js';
-const ANG = ['bed_teen_b', 'er2_c', 'bed_teen_a', 'living_a', 'living_b_day', 'living_a_day', 'kitchen_c', 'street_c', 'hall_b', 'er2_b', 'clinic_b', 'clinic_a', 'bed_teen_b_dark'];
+const ANG = ['bed_teen_b', 'er2_c', 'bed_teen_a', 'living_a', 'living_b_day', 'bath_m', 'kitchen_c', 'street_c', 'hall_b', 'er2_b', 'clinic_b', 'clinic_a', 'bed_teen_b_dark'];
 const X = await S0('s338-googled-his-symptoms', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyC, beard: null };
@@ -42,8 +42,8 @@ export default function spec() {
   const LB = 'living_b_day', o5 = PS('holdUp', { prop: 'phone', at: 0.1, ex: 'worried', sw: 0.4 }), p5 = standOn(X, LB, 'behind', 'hero', 'sw338', o5, -1), z5 = X.headZ(p5, 330);
   X.shot(LB, c4, c4b, { label: '4a he scrolls for two hours (living room: behind the couch, the phone held up, worried)', cam: push(c4, c4b, p5.hx, p5.hy + 1.3 * p5.r, z5 * 0.97, 1.05), people: [X.who('me', p5, [[c4 - 0.3, 'sw338', o5]])], fore: [layer(LB, 'couch')] });
   // ---------- 4b "and every page is scarier than the last." (living_a_day): hands on his cheeks, shocked ----------
-  const LD = 'living_a_day', o6 = PS('handsFace', { at: 0.3, ex: 'shocked', sw: 0.2 }), p6 = standOn(X, LD, 'behind', 'hero', 'sw338', o6, 1), z6 = X.headZ(p6, 330);
-  X.shot(LD, c4b, c5, { label: '4b every page is scarier than the last (living room: hands on his cheeks, shocked)', cam: push(c4b, c5, p6.hx, p6.hy + 1.3 * p6.r, z6 * 0.97, 1.05), people: [X.who('me', p6, [[c4b - 0.3, 'sw338', o6]])], fore: [layer(LD, 'table')] });
+  const LD = 'bath_m', o6 = PS('handsFace', { at: 0.3, ex: 'shocked', sw: 0.2 }), p6 = standOn(X, LD, 'mir', 'hero', 'sw338', o6, 1), z6 = X.headZ(p6, 330);
+  X.shot(LD, c4b, c5, { label: '4b every page is scarier than the last (bathroom: at the mirror, hands on his cheeks, shocked)', cam: push(c4b, c5, p6.hx, p6.hy + 1.3 * p6.r, z6 * 0.97, 1.05), people: [X.who('me', p6, [[c4b - 0.3, 'sw338', o6]])], fore: [layer(LD, 'vanity')] });
   // ---------- 5 "His heart starts racing, and he's sure he's dying." (kitchen_c): both palms on the chest, hunched ----------
   const KC = 'kitchen_c', o7 = PS('clutchChest', { at: 0.2, ex: 'scared', sw: 0.4 }), p7 = standOn(X, KC, 'counter', 'hero', 'sw338', o7, 1), z7 = X.headZ(p7, 330);
   X.shot(KC, c5, c6, { label: "5 his heart races, he's sure he's dying (kitchen: both palms on his chest, hunched, scared)", cam: push(c5, c6, p7.hx + 0.2 * p7.r, p7.hy + 1.4 * p7.r, z7 * 0.97, 1.05), people: [X.who('me', p7, [[c5 - 0.3, 'sw338', o7]])] });
