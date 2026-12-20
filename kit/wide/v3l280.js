@@ -32,12 +32,12 @@ export default function spec() {
   const c8 = w(6, 'mom') - 0.05, c9 = w(6, 'like') - 0.05, c10 = w(7, 'doctor') - 0.05, c11 = w(7, 'locked') - 0.05, c12 = w(8, 'so') - 0.05, c13 = w(9, 'down') - 0.05, tFind = w(9, 'finds');
   // ---- V1 FRAME 0 "This guy tied his shoes" (kitchen_c): already down on one knee, tying (tieShoe) ----
   const K1 = 'kitchen_c', o1 = PS('tieShoe', { at: 0, ex: 'determined' }), p1 = standOn(X, K1, 'chair', 'hero', 'pose', o1, 1), c1c = bentShot(p1, 'tieShoe', { H: [750, 2150], slideX: 250, camX: 900, hy: 820 });
-  X.shot(K1, 0, c1, { label: '1 he ties his shoe on one knee (frame 0)', cam: still(0, c1, c1c, 0.97, 1.05), people: [X.who('me', p1, [[-0.7, 'pose', o1]])] });
+  X.shot(K1, 0, c1, { label: '1 he ties his shoe on one knee (frame 0)', cam: still(0, c1, c1c, 0.97, 1.05), people: [X.who('me', p1, [[-0.2, 'pose', o1]])] });
   // ---- V2 [board] "shoes and couldn't stand back up." the hands tie the laces; a jolt on 'stand' ----
   X.board(B.laceBoard, c1, c2, { label: '2 board: his hands tie the laces tight', bg: '#F2B84A', diagram: false, o: { skin: HE.skin, sleeve: CAST.hero.top, jolt: w(1, 'stand') - c1 }, cam: X.KC(c1, [[c1, 540, 960, 1.0], [c2, 540, 985, 1.05]], false) });
   // ---- V3 "Here's why." (kitchen_b): stuck bent over (stuckBent: hand on the lower back, frozen) ----
   const K3 = 'kitchen_b', o3 = PS('stuckBent', { at: 0, ex: 'pain' }), p3 = standOn(X, K3, 'chair', 'hero', 'pose', o3, 1), c3c = bentShot(p3, 'stuckBent');
-  X.shot(K3, c2, c3, { label: "3 he's stuck bent over and can't rise", cam: still(c2, c3, c3c), people: [X.who('me', p3, [[c2 - 0.1, 'pose', o3]])] });
+  X.shot(K3, c2, c3, { label: "3 he's stuck bent over and can't rise", cam: still(c2, c3, c3c), people: [X.who('me', p3, [[c2 - 0.1, 'pose', PS('bendOver', { at: 0, ex: 'worried' })], [c2 + 1.3, 'pose', o3]])] });
   // ---- V4 "his ride is honking outside." (car_s): mom at the wheel, hand on the horn ----
   const CS = 'car_s', qD = sit(CS, carDriver(X, CS, 'mom', 1, { steer: [[0, -0.3], [1.6, -0.36], [2.6, -0.3]], ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 390), gX = pt(CS, 'gripL')[0];
   X.shot(CS, c3, c4, { label: '4 his mom honks outside (car)', cam: X.KC(c3, [[c3, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97], [c4, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 1.04]]), people: [X.who('mom', pD, [[c3 - 1, qD.act, qD.o]])], fore: [layer(CS, 'console')] });
@@ -51,7 +51,7 @@ export default function spec() {
   X.board(B.spineBoard, c6, c7, { label: '7 board: the muscles along the spine clamp like a fist', bg: '#C0392B', o: { clamp: w(4, 'clamp') - c6 }, cam: X.KC(c6, [[c6, 540, 960, 1.0], [c7, 540, 990, 1.05]], false) });
   X.shake(w(4, 'clamp') + 0.05, 14, 0.25);
   // ---- V8 "He's stuck bent over like a question mark." (living_b): he shuffles past the couch, bent (stuckBent walk) ----
-  const LB = 'living_b', o8 = PS('stuckBent', { walk: 1, rate: 0.07, ex: 'pain' }), p8 = standOn(X, LB, 'stand', 'hero', 'pose', o8, 1), c8c = bentShot(p8, 'stuckBent', { H: [800, 2124], slideX: 560, camX: 850, hy: 880, head: 280 });
+  const LB = 'living_b', o8 = PS('stuckBent', { walk: 1, rate: 0.09, ex: 'pain' }), p8 = standOn(X, LB, 'stand', 'hero', 'pose', o8, 1), c8c = bentShot(p8, 'stuckBent', { H: [800, 2124], slideX: 560, camX: 850, hy: 880, head: 280 });
   X.shot(LB, c7, c8, { label: "8 he's stuck bent like a question mark, shuffling", cam: still(c7, c8, c8c, 0.98, 1.04), people: [X.who('me', p8, [[c7 - 0.2, 'pose', o8]])], fore: [layer(LB, 'couch')] });
   // ---- V9 "His mom has to fold him into the car like a lawn chair" (car_ps): he sits folded in, knees up ----
   const CP = 'car_ps', o9 = PS('sitChair', { seated: 1, furn: false, ex: 'pain' }), q9 = sit(CP, carRider(X, CP, 'hero', -1, 'pose', o9)), p9 = q9.p, z9 = X.headZ(p9, 320);
