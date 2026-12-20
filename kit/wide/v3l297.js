@@ -1,7 +1,7 @@
 // kit/wide/v3l297.js (W7a 12-20, K2/K3): s297 "What If You Breathed Too Fast". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, never two boards in a row, every framing <= 2.5 s. Models: v3l302.js, v3l289.js.
-// Shots (who: pose): 1 class_a hero handsFace (frame 0) | 2 board claw hands | 3 class_b teacher holdUp (test sheet) | 3b class_a insert: a TEST sheet drops on the desk | 4 board breath (heart + lungs, fast) |
-//   5 class_b hero clutchChest | 6 board gas (CO2 leaves, meter drops) | 7 hall_b hero winceHand | 8 hall_b friend handsFace | 9 clinic_a friend talk | 10 clinic_c hero sitChair + nurse talk |
+// Shots (who: pose): 1 class_a hero handsFace (frame 0) | 2 clinic_c hero winceHand (flash-forward) | 3 class_b teacher holdUp (test sheet) | 3b class_a insert: a TEST sheet drops on the desk | 4 board breath (heart + lungs, fast) |
+//   5 class_b hero clutchChest | 6 board gas (CO2 leaves, meter drops) | 7 hall_b hero winceHand | 8 board claw hands | 9 clinic_a friend talk | 10 clinic_c hero sitChair + nurse talk |
 //   11 board calm breath | 12 street_c hero talk (open hands) | 13 class_a teacher phone (texts) | 14 bed_teen_a hero phone -> shrug, NEW MESSAGE card: ONLY A PRACTICE TEST (the punchline, big).
 // Kit gap (logged): no "claw hands" pose (both hands curled in front of the chest): the claws are a board (clawBoard) + winceHand.
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
@@ -25,14 +25,16 @@ export default function spec() {
   const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z];   // keep the camera inside the plate (no black band)
   const push = (t0, t1, x, y, z, k = 1.06) => { const a = cc(x, y, z), b = cc(x, y, z * k); return X.KC(t0, [[t0, ...a], [t1, ...b]]); };
   // ---- word times (every cut on a word / line start) ----
-  const c1 = w(1, 'locked') - 0.05, c2 = L0(2), c3 = w(2, 'forgot') - 0.05, c4 = L0(3), c5 = w(3, 'faster') - 0.13, c6 = w(4, 'blows') - 0.23, c7 = L0(5) - 0.3, c8 = w(5, 'up') - 0.02, c9 = L0(6), c10 = w(6, "nurse's") - 0.05, c11 = w(7, 'down'), c12 = L0(8), c13 = L0(9) - 0.25, c14 = w(9, 'class') + 0.2;
+  const c1 = w(1, 'her') - 0.1, c2 = L0(2), c3 = w(2, 'forgot') - 0.05, c4 = L0(3), c5 = w(3, 'faster') - 0.13, c6 = w(4, 'blows') - 0.23, c7 = L0(5) - 0.3, c8 = w(5, 'up') - 0.02, c9 = L0(6), c10 = w(6, "nurse's") - 0.05, c11 = w(7, 'down'), c12 = L0(8), c13 = L0(9) - 0.25, c14 = w(9, 'class') + 0.2;
   const tIt = w(9, 'it') - 0.1, tPr = w(9, 'practice') - 0.15;
   // ---------- V1 FRAME 0 "This girl breathed so fast, her hands locked up." (class_a): at her desk, panicking, both hands up by her face, breathing fast ----------
   const CA = 'class_a', o1 = PS('handsFace', { seated: 1, furn: false, at: 0.05, ex: 'shocked' }), q1 = seated(CA, 'hip', 'hero', 'sw297', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
   X.shot(CA, 0, c1, { label: '1 frame 0: at her desk she panics, both hands up at her face, breathing fast', cam: push(0, c1, p1.hx + 0.3 * p1.r, p1.hy + 1.1 * p1.r, z1 * 0.97, 1.05),
     people: [{ ...X.who('me', p1, [[-1, 'sw297', q1.o]], { clipBelow: 2112 }) }], fore: [layer(CA, 'mid')] });
-  // ---------- V2 [board] "her hands locked up." ----------
-  X.board(B.clawBoard, c1, c2, { label: '2 board: both hands locked in stiff claws, tingling sparkles', bg: '#7A1F48', diagram: false, o: { skin: SK }, cam: X.KC(c1, [[c1, 540, 960, 1.0], [c2, 540, 975, 1.05]], false) });
+  // ---------- V2 "her hands locked up." (clinic_c, flash-forward, close): on the exam table she holds up a stiff, shaking hand ----------
+  const KL = 'clinic_c', o2 = PS('winceHand', { seated: 1, furn: false, at: 0.1, ex: 'pain' }), q2 = seated(KL, 'patHip', 'hero', 'sw297', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 440);
+  X.shot(KL, c1, c2, { label: '2 her hands locked up (flash-forward, clinic CLOSE: she holds up a stiff, shaking hand)', cam: push(c1, c2, p2.hx + 0.3 * p2.r, p2.hy + 1.0 * p2.r, z2 * 0.97, 1.05),
+    people: [{ ...X.who('me', p2, [[c1 - 1, 'sw297', q2.o]]), yaw: 0.2 }] });
   // ---------- V3 "The teacher hands out a test" (class_b): the teacher stands by the globe and holds out a test sheet ----------
   const CB = 'class_b', TC = { ex: 'neutral', prop: 'paper297', at: 0.1 }, o3 = PS('holdUp', TC), p3 = X.place(CB, [700, 1080, ppm(CB, 'head')], 'tch', 'sw297', o3, 0.25, 1), z3 = X.headZ(p3, 430);
   X.shot(CB, c2, c3, { label: '3 the teacher hands out a test (class: she stands by the globe holding out a test sheet)', cam: push(c2, c3, p3.hx + 0.5 * p3.r, p3.hy + 0.9 * p3.r, z3 * 0.97, 1.05),
@@ -53,16 +55,14 @@ export default function spec() {
   const HB = 'hall_b', o7 = PS('winceHand', { at: 0.1, ex: 'pain' }), p7 = X.place(HB, 'head', 'hero', 'sw297', o7, 0.25, 1), z7 = X.headZ(p7, 440);
   X.shot(HB, c7, c8, { label: '7 her fingers tingle, her hand curls (hallway: she holds up a stiff, shaking hand)', cam: push(c7, c8, p7.hx + 0.3 * p7.r, p7.hy + 0.7 * p7.r, z7 * 0.97, 1.05),
     people: [X.who('me', p7, [[c7 - 1, 'sw297', o7]])] });
-  // ---------- V8 "up like claws and won't open." (hall_b, her friend): the friend sees it and gasps, hands on her cheeks ----------
-  const o8 = PS('handsFace', { at: 0.1, ex: 'shocked' }), p8 = X.place(HB, 'head', 'fr', 'sw297', o8, 0.25, -1), z8 = X.headZ(p8, 470);
-  X.shot(HB, c8, c9, { label: "8 up like claws and won't open (hallway: her friend gasps, hands on her cheeks)", cam: push(c8, c9, p8.hx - 0.2 * p8.r, p8.hy + 0.65 * p8.r, z8 * 0.97, 1.05),
-    people: [X.who('fr', p8, [[c8 - 1, 'sw297', o8]])] });
+  // ---------- V8 [board] "up like claws and won't open." ----------
+  X.board(B.clawBoard, c8, c9, { label: "8 board: both hands locked in stiff claws, tingling sparkles", bg: '#7A1F48', diagram: false, o: { skin: SK }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
   // ---------- V9 "Her friend rushes her to the nurse's office." (clinic_a): the friend talks in toward the nurse ----------
   const KA = 'clinic_a', o9 = PS('talk', { beats: [0.2, 0.7, 1.2], ex: 'worried' }), p9 = X.place(KA, [pt(KA, 'docHead')[0] - 260, pt(KA, 'docHead')[1], ppm(KA, 'docHead')], 'fr', 'sw297', o9, 0.25, 1), z9 = X.headZ(p9, 440);
   X.shot(KA, c9, c10, { label: "9 her friend rushes her to the nurse's office (clinic: the friend talks in)", cam: push(c9, c10, p9.hx - 0.3 * p9.r, p9.hy + 0.7 * p9.r, z9 * 0.97, 1.05),
     people: [X.who('fr', p9, [[c9 - 1, 'sw297', o9]])] });
   // ---------- V10 "The nurse helps her slow down," (clinic_c): she sits on the cot, the nurse coaches her ----------
-  const KL = 'clinic_c', o10 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), o10d = PS('talk', { seated: 1, furn: false, beats: [0.3, 1.1, 1.9], ex: 'neutral' }), q10 = seated(KL, 'patHip', 'hero', 'sw297', o10, 1), q10d = seated(KL, 'docHip', 'nurse', 'sw297', o10d, -1), pP = q10.p, pN = q10d.p;
+  const o10 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), o10d = PS('talk', { seated: 1, furn: false, beats: [0.3, 1.1, 1.9], ex: 'neutral' }), q10 = seated(KL, 'patHip', 'hero', 'sw297', o10, 1), q10d = seated(KL, 'docHip', 'nurse', 'sw297', o10d, -1), pP = q10.p, pN = q10d.p;
   const z10 = min(X.headZ(pP, 320), 1080 / (abs(pN.hx - pP.hx) + 4.6 * pP.r)), cx10 = (pP.hx - pP.r + pN.hx + pN.r) / 2, cy10 = (pP.hy + pN.hy) / 2 + 1.0 * pP.r;
   X.shot(KL, c10, c11, { label: '10 the nurse helps her slow down (clinic: she sits, the nurse coaches her)', cam: push(c10, c11, cx10, cy10, z10 * 0.96, 1.04),
     people: [{ ...X.who('me', pP, [[c10 - 1, 'sw297', q10.o]]), yaw: 0.5 }, { ...X.who('nurse', pN, [[c10 - 1, 'sw297', q10d.o]]), yaw: 0.5 }] });
