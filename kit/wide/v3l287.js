@@ -7,7 +7,7 @@ import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
 import * as B from '../lib/boards287.js';
 import * as B2 from '../lib/boards274.js';
-const ANG = ['bed_teen_a', 'er_adult_a', 'class_a', 'bath_h', 'bath_m', 'bath_s', 'bed_door', 'kitchen_b', 'clinic_c', 'er_adult_b', 'er2_b'];
+const ANG = ['bed_teen_a', 'er_adult_a', 'class_a', 'bath_h', 'bath_m', 'bath_s', 'bed_door', 'kitchen_b', 'clinic_c', 'er_adult_b'];
 const X = await S0('s287-wore-a-hair-tie', ANG);
 const { sin, cos, min, max, PI, abs, atan2 } = Math;
 const HE = { ...REAL_CAST.girlB, hair: 'long', s: 0.9 };   // a TEEN girl (auburn hair, light skin, freckles): loose hair so "tie her hair back" makes sense
@@ -16,7 +16,7 @@ CAST.doc = { ...REAL_CAST.docB };
 CAST.nurse = { ...REAL_CAST.nurseA, hair: 'bob', hairCol: '#3B2416' };   // looks different from the hero (skin, hair)
 const SK = HE.skin;
 // ---- held props (real size) ----
-addProp('hairtie287', 2.2, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { B.tieDraw(g, 0, 0, 3.4, 0.42); } });
+addProp('hairtie287', 3.4, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { B.tieDraw(g, 0, 0, 3.4, 0.42); } });
 addProp('golf287', 1.9, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { B.golfBall(g, 0, 0, 3); } });
 const PS = (pose, o = {}) => ({ pose, ...o });
 // sw287: a kit pose with a small head sway (head only; the arms stay the kit's) + an optional calm mouth
@@ -68,7 +68,9 @@ export default function spec() {
     people: [X.who('me', p8, [[c8 - 1, 'sw287', o8]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot'), bumpFx] });
   // ---------- V8 "as big as a golf ball." (kitchen_b): she holds a golf ball up, shocked ----------
   const KB = 'kitchen_b', o9 = PS('holdUp', { prop: 'golf287', seated: 1, furn: false, at: 0.05, ex: 'shocked' }), q9 = seated(KB, 'seatHip', 'hero', 'sw287', o9, 1), p9 = q9.p, z9 = X.headZ(p9, 420);
-  const zoomGolf = (g, a, b, t) => { const k = ss((t - (tGolf - 0.1)) / 0.25); if (k <= 0) return; const H = X.jointAt(p9, 'sw287', t - (c9 - 1), q9.o, 'CF'), r = 1.2 * p9.r, cx = H[0] - 1.3 * p9.r, cy = H[1] - 2.2 * p9.r;
+  // W6n 12-20: the zoom ring sits BESIDE the wrist (away from the head, never over the face): pushed down until it clears the head circle
+  const zoomGolf = (g, a, b, t) => { const k = ss((t - (tGolf - 0.1)) / 0.25); if (k <= 0) return; const H = X.jointAt(p9, 'sw287', t - (c9 - 1), q9.o, 'CF'), r = 0.8 * p9.r, dir = H[0] >= p9.hx ? 1 : -1;
+    let cx = H[0] + dir * 1.4 * p9.r, cy = H[1] + 0.5 * p9.r; for (let i = 0; i < 40 && Math.hypot(cx - p9.hx, cy - p9.hy) < 1.35 * p9.r + r * 1.05; i++) cy += 0.1 * p9.r;
     g.save(); g.translate(cx, cy); g.scale(k, k); g.beginPath(); g.arc(0, 0, r, 0, 7); g.fillStyle = '#120E18'; g.fill(); g.beginPath(); g.arc(0, 0, r * 0.93, 0, 7); g.fillStyle = '#FFF4D6'; g.fill(); B.golfBall(g, 0, 0, r * 0.66); g.restore(); };
   X.shot(KB, c9, c10, { label: '8 as big as a golf ball (she holds one up, shocked)', cam: push(c9, c10, p9.hx + 0.3 * p9.r, p9.hy + 1.4 * p9.r, z9 * 0.97, 1.06),
     people: [X.who('me', p9, [[c9 - 1, 'sw287', q9.o]])], fore: [layer(KB, 'mid'), zoomGolf] });
@@ -91,13 +93,11 @@ export default function spec() {
     people: [X.who('nurse', pN12, [[c13 - 1, 'sw287', o12n]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', p12, [[c13 - 1, 'sw287', o12]], { clipBelow: p12.hy + p12.r * 0.95 }), front: true }], fore: [layer(EB, 'mid')] });
   // ---------- V13 "The nurse pulls" [board]: close-up, the hair tie is pinched off the nurse's wrist ----------
   X.board(B.nurseWrist, c14, c15, { label: "13 board insert: the nurse's wrist, the hair tie is pulled off", bg: '#1F6A6A', diagram: false, o: { skin: CAST.nurse.skin, sleeve: CAST.nurse.top }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 975, 1.04]], false) });
-  // ---------- V14 "a hair tie off her own wrist." (er2_b) THE PUNCHLINE: she sits up in bed, shocked, big; the nurse holds up the hair tie (zoom ring) ----------
-  const E2 = 'er2_b', o14 = PS('lieBed', { ex: 'shocked', mouth: 0.4 }), o14n = PS('holdUp', { prop: 'hairtie287', at: 0.1, ex: 'happy' }), p14 = X.place(E2, 'head', 'hero', 'sw287', o14, 0.25, 1), pN14 = X.place(E2, dpt(E2, 'doc', 480), 'nurse', 'sw287', o14n, 0.25, 1);
-  const z14 = min(X.headZ(p14, 300), 1080 / (abs(p14.hx - pN14.hx) + 2.5 * pN14.r)), cx14 = (p14.hx + pN14.hx) / 2, cy14 = (p14.hy + pN14.hy) / 2 + 0.8 * pN14.r;
-  const zoomTie = (g, a, b, t) => { const k = ss((t - (c15 - 0.1)) / 0.25); if (k <= 0) return; const H = X.jointAt(pN14, 'sw287', t - (c15 - 1), o14n, 'CF'), r = 1.35 * pN14.r, cx = H[0] + 0.2 * pN14.r, cy = H[1] - 2.2 * pN14.r;
-    g.save(); g.translate(cx, cy); g.scale(k, k); g.beginPath(); g.arc(0, 0, r, 0, 7); g.fillStyle = '#120E18'; g.fill(); g.beginPath(); g.arc(0, 0, r * 0.93, 0, 7); g.fillStyle = '#FFF4D6'; g.fill(); B.tieDraw(g, 0, 0, r * 0.62, 0.4); g.restore(); };
-  X.shot(E2, c15, END, { label: '14 the punchline: she is in bed, shocked; the nurse holds up a hair tie off her own wrist', cam: push(c15, END, cx14, cy14, z14 * 0.98, 1.05),
-    people: [X.who('nurse', pN14, [[c15 - 1, 'sw287', o14n]], { clipBelow: pt(E2, 'bedEdge')[1] }), { ...X.who('me', p14, [[c15 - 1, 'sw287', o14]], { clipBelow: p14.hy + p14.r * 0.95 }), front: true }], fore: [layer(E2, 'mid'), zoomTie] });
+  // ---------- V14 "a hair tie off her own wrist." (er_adult_b, NEW framing) THE PUNCHLINE (W6n): she SITS UP in the hospital bed, shocked, big; the nurse stands close and holds the hair tie up (the tie is big in her hand) ----------
+  const E2 = 'er_adult_b', o14 = PS('point', { seated: 1, furn: false, at: 0.1, ex: 'shocked', mouth: 0.4 }), o14n = PS('holdUp', { prop: 'hairtie287', at: 0.1, ex: 'happy' }), p14 = X.place(E2, 'head', 'hero', 'sw287', o14, 0.25, 1), pN14 = X.place(E2, dpt(E2, 'doc', 600), 'nurse', 'sw287', o14n, 0.25, 1);
+  const z14 = min(X.headZ(p14, 280), 1080 / (abs(p14.hx - pN14.hx) + 3.2 * pN14.r)), cx14 = (p14.hx + pN14.hx) / 2, cy14 = (p14.hy + pN14.hy) / 2 + 1.3 * pN14.r;
+  X.shot(E2, c15, END, { label: '14 the punchline: she sits up in bed, shocked and big; the nurse beside her holds up the hair tie off her own wrist', cam: push(c15, END, cx14, cy14, z14 * 0.98, 1.05),
+    people: [X.who('nurse', pN14, [[c15 - 1, 'sw287', o14n]], { clipBelow: pt(E2, 'bedEdge')[1] }), X.who('me', p14, [[c15 - 1, 'sw287', o14]])], fore: [layer(E2, 'mid')] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['hair', 'tie', 'surgery', 'wrist', 'shower', 'squeezes', 'germs', 'trapped', 'bump', 'golf', 'ball', 'medicine', 'surgeons', 'cut', 'infection', 'nurse', 'own'], yAt: () => 1480 });
   X.sf(tTight + 0.02, 'tick', -12); X.sf(tBump + 0.02, 'pop', -12); X.sf(tGolf + 0.02, 'thump', -12); X.sf(tPull + 0.1, 'pop', -12); X.sf(w(9, 'own') - 0.05, 'boing', -12);
