@@ -7,7 +7,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards332.js';
-const ANG = ['living_b', 'er2_c', 'living_a', 'living_b_day', 'kitchen_c', 'kitchen_g', 'kitchen_f', 'kitchen2_i', 'er2_a', 'bed_teen_a', 'street_c', 'kitchen_a'];
+const ANG = ['living_b', 'er2_c', 'living_a', 'living_b_day', 'kitchen_c', 'kitchen_g', 'kitchen2_w', 'kitchen_f', 'kitchen2_i', 'er2_a', 'bed_teen_a', 'street_c', 'kitchen_a'];
 const X = await S0('s332-scared-his-sister', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN: no beard, no bald head, no glasses
@@ -48,7 +48,7 @@ export default function spec() {
   X.shot(KG, c4b, c4c, { label: '4b she jumps back and trips (kitchen: arms flung out, juice flying)', cam: push(c4b, c4c, p6.hx, p6.hy + 1.4 * p6.r, z6 * 0.97, 1.05),
     people: [X.who('sis', p6, [[kT, 'sw332', o6]])], fore: [(g, a, b, t) => { const H = X.jointAt(p6, 'sw332', t - kT, o6, 'CF'); B.splashFx332(g, H[0], H[1], p6.r, ss((t - c4b - 0.1) / 0.5), 1 - ss((t - c4c + 0.4) / 0.4)); }] });
   // ---------- 4c "and lands on her arm." (kitchen_w, wide, <= 1.5 s): she stands, then drops to the floor ----------
-  const KW = 'kitchen_c', o7 = PS('stand', { ex: 'shocked', sw: 1.2 }), o7f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p7 = standOn(X, KW, 'counter', 'sis', 'sw332', o7, -1), fy7 = pt(KW, 'counterFeet')[1],
+  const KW = 'kitchen2_w', o7 = PS('stand', { ex: 'shocked', sw: 1.2 }), o7f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p7 = standOn(X, KW, 'counter', 'sis', 'sw332', o7, -1), fy7 = pt(KW, 'counterFeet')[1],
     z7 = min(1920 / (fy7 - p7.hy + 2.2 * p7.r), 1080 / (8.2 * p7.r)), cy7 = (p7.hy - 1.4 * p7.r + fy7 + 0.8 * p7.r) / 2;
   X.shot(KW, c4c, c5, { label: '4c she lands on her arm (kitchen, pulled back: she drops to the floor)', cam: X.KC(c4c, [[c4c, ...cc(p7.hx, cy7, z7 * 1.0)], [c5, ...cc(p7.hx, cy7, z7 * 1.04)]]),
     people: [X.who('sis', p7, [[c4c - 1, 'sw332', o7], [c4c + 0.1, 'sw332', o7f]])] });
