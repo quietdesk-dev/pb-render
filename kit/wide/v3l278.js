@@ -11,7 +11,7 @@ const { sin, min, max, PI, hypot } = Math;
 const HE = REAL_CAST.guyD;
 CAST.hero = { ...HE, kind: 'tee', top: '#2FB8E8', pants: '#2A3E7A' };
 CAST.mom = { ...REAL_CAST.girlA, skin: HE.skin, hairCol: HE.hairCol, brow: HE.hairCol, hair: 'long', kind: 'sweater', top: '#E8704A', pants: '#3A3F5A', s: 1.02 };   // family: his skin + hair
-CAST.doc = { ...REAL_CAST.docB };
+CAST.doc = { ...REAL_CAST.docA };
 const PS = (pose, o = {}) => ({ pose, ...o });
 // sw278: a kit pose with a small head sway (head only; the arms stay the kit's) so nobody is frozen
 ACTIONS.sw278 = (t, o = {}) => { const P = ACTIONS.pose(t, o); P.head += (o.sw ?? 0.06) * sin(t * 3.1); return P; };
@@ -47,10 +47,10 @@ export default function spec() {
   X.shot(BD, c4, c5, { label: '3c he jumps out of bed', cam: push(c4, c5, p4.hx, p4.hy + 1.5 * p4.r, z4 * 0.97, 1.05),
     people: [{ ...X.who('me', p4, [[c4 - 1, 'sw278', o4]], { clipBelow: pt(BD, 'footTop')[1] }), hideBelow: 'FB' }], fore: [layer(BD, 'foot')] });
   // ---------- V4a "The walk sign starts blinking," (street_b insert): the signal box, the orange hand blinks ----------
-  const SB = 'street_b', sg = pt(SB, 'pedSig'), sgm = sg[2], hS = 0.5 * sgm * 1.6, tS = c5;
-  X.shot(SB, c5, c6, { label: '4a insert: the walk sign blinks', cam: push(c5, c6, sg[0], sg[1] + 20, 1080 / (3.2 * sgm * 1.0), 1.06), fore: [(g, a, b, t) => B.signalBox(g, sg[0], sg[1], hS * 1.5, t - tS, 1)] });
+  const SB = 'street_b', sg = pt(SB, 'pedSig'), tS = c5;
+  X.shot(SB, c5, c6, { label: '4a insert: the walk sign blinks', cam: push(c5, c6, sg[0] + 60, sg[1] + 330, 1.5, 1.05), fore: [(g, a, b, t) => B.blinkGlow(g, sg[0], sg[1], t - tS)] });
   // ---------- V4b "and he sprints." (street_c): he bolts across the crosswalk (tracked) ----------
-  const SC = 'street_c', R5 = PS('run', { rate: 0.6 }), T5 = c6 - 0.3, p5 = slide(standOn(X, SC, 'walk', 'hero', 'pose', R5, 1), -240), z5 = X.headZ(p5, 340), hx5 = (t) => JX(p5, 'pose', R5, T5)(t)[0];
+  const SC = 'street_c', R5 = PS('run', { rate: 0.5 }), T5 = c6 - 0.3, p5 = slide(standOn(X, SC, 'walk', 'hero', 'pose', R5, 1), -560), z5 = X.headZ(p5, 340), hx5 = (t) => JX(p5, 'pose', R5, T5)(t)[0];
   X.shot(SC, c6, c7, { label: '4b he sprints across', cam: X.KC(c6, [[c6, hx5(c6) + 0.3 * p5.r, p5.hy + 1.9 * p5.r, z5 * 0.97], [c7, hx5(c7) + 0.3 * p5.r, p5.hy + 1.8 * p5.r, z5 * 1.04, (u) => u]]),
     people: [{ ...X.who('me', p5, [[T5, 'sw278', R5]]), yaw: 0.4 }] });
   // ---------- V5 [board] "Halfway across, it feels like someone kicked his leg." (the crosswalk from above; the burst at his back leg on 'kicked') ----------
@@ -70,18 +70,18 @@ export default function spec() {
   X.shot(CP, c11, c12, { label: "9 he can't push off his toes (car, in pain)", cam: push(c11, c12, p9.hx, p9.hy + 1.3 * p9.r, z9 * 0.97, 1.05),
     people: [X.who('me', p9, [[c11 - 1, 'sw278', q9.o]])], fore: [layer(CP, 'console')] });
   // ---------- V10 "so his mom drives him to the clinic." (car_s): mom at the wheel, worried ----------
-  const CS = 'car_s', qD = sit(CS, carDriver(X, CS, 'mom', -1, { steer: 0.1, ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 420);
-  X.shot(CS, c12, c13, { label: '10 his mom drives him to the clinic', cam: push(c12, c13, pD.hx, pD.hy + 0.25 * pD.r, zD * 0.97, 1.05),
+  const CS = 'car_s', qD = sit(CS, carDriver(X, CS, 'mom', 1, { steer: [[0, -0.3], [1.6, -0.36], [2.6, -0.3]], ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 470), gX = pt(CS, 'gripL')[0];
+  X.shot(CS, c12, c13, { label: '10 his mom drives him to the clinic', cam: push(c12, c13, (pD.hx + gX) / 2, pD.hy + 1.25 * pD.r, zD * 0.97, 1.04),
     people: [X.who('mom', pD, [[c12 - 1, qD.act, qD.o]])], fore: [layer(CS, 'console')] });
   // ---------- V11 "The doctor" (clinic_d): he sits on the table pointing at his calf, the doctor leans in ----------
-  const CD = 'clinic_d', o11 = PS('point', { seated: 1, furn: false, ex: 'pain' }), q11 = seated(CD, 'patHip', 'hero', 'pose', o11, 1), p11 = q11.p, oD = PS('docExam'), pDo = X.place(CD, 'docHead', 'doc', 'pose', oD, 0.25, -1), z11 = X.headZ(p11, 330);
-  X.shot(CD, c13, c14, { label: '11 the doctor looks at his leg (clinic)', cam: push(c13, c14, (p11.hx + pDo.hx) / 2, p11.hy + 1.5 * p11.r, z11 * 0.9, 1.05),
+  const CD = 'clinic_d', o11 = PS('point', { seated: 1, furn: false, ex: 'pain' }), q11 = seated(CD, 'patHip', 'hero', 'pose', o11, 1), p11 = q11.p, oD = PS('docExam'), pDo = X.place(CD, 'docHead', 'doc', 'pose', oD, 0.25, -1), z11 = X.headZ(p11, 290);
+  X.shot(CD, c13, c14, { label: '11 the doctor looks at his leg (clinic)', cam: push(c13, c14, (p11.hx + pDo.hx) / 2, p11.hy + 1.6 * p11.r, z11 * 0.92, 1.03),
     people: [X.who('me', p11, [[c13 - 1, 'sw278', o11]]), X.who('doc', pDo, [[c13 - 1, 'sw278', oD]])], fore: [layer(CD, 'mid')] });
   // ---------- V12 [board] "squeezes his calf, and his foot doesn't move." (the blue-gloved hand; the ghost foot flexes, his stays limp) ----------
   X.board(B.squeezeBoard, c14, c15, { label: "12 board: the doctor squeezes his calf, the foot doesn't move", bg: '#4AA6C8', o: { sq: w(7, 'squeezes') - c14 + 0.05, skin: SK }, cam: X.KC(c14, [[c14, 540, 960, 1.0], [c15, 540, 975, 1.05]], false) });
   // ---------- V13 "He needs surgery, then a" (living_a): on the couch, the boot on the table, the crutches beside ----------
-  const LA = 'living_a', o13 = PS('sitCouch', { seated: 1, furn: false, ex: 'worried' }), q13 = seated(LA, 'couchHip', 'hero', 'pose', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 380), tb = pt(LA, 'tableTop'), bs = p13.r / 150;
-  const bootT = (g, a, b, t) => B.boot(g, tb[0] + 0.2 * p13.r, tb[1] + 6, bs * 0.9), crut = (g, a, b, t) => B.crutches(g, p13.hx + 2.3 * p13.r, p13.hy + 0.5 * p13.r, p13.r / 330);
+  const LA = 'living_a', o13 = PS('sitCouch', { seated: 1, furn: false, ex: 'worried' }), q13 = seated(LA, 'couchHip', 'hero', 'pose', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 380), tb = pt(LA, 'tableTop'), bs = p13.r / 55, fl13 = pt(LA, 'standFeet')[1];
+  const bootT = (g, a, b, t) => B.boot(g, tb[0] + 0.2 * p13.r, tb[1] + 6, bs), crut = (g, a, b, t) => B.crutches(g, p13.hx + 3.0 * p13.r, fl13 - 560 * p13.r / 47, p13.r / 47);
   X.shot(LA, c15, c16, { label: '13 on the couch: surgery, then a boot', cam: push(c15, c16, p13.hx + 0.6 * p13.r, p13.hy + 1.6 * p13.r, z13 * 0.95, 1.05),
     people: [X.who('me', p13, [[c15 - 1, 'sw278', o13]])], fore: [bootT, crut] });
   // ---------- V14 "boot and crutches for months." (living_a insert): the boot on the coffee table, the crutches leaning ----------
@@ -89,9 +89,9 @@ export default function spec() {
   // ---------- V15 [board] "And the class he was rushing to" (the locker + the timetable, first period "?") ----------
   X.board(B.scheduleBoard, c17, c18, { label: '15 board: the class he was rushing to (?)', bg: '#F2A02A', diagram: false, cam: X.KC(c17, [[c17, 540, 960, 1.0], [c18, 540, 970, 1.04]], false) });
   // ---------- V16 "Gym." (field_a): THE PUNCHLINE, hero big on the sideline with the boot + crutches, a ball on the grass ----------
-  const FD = 'field_a', o16 = PS('shrug', { ex: 'worried' }), p16 = X.place(FD, 'fieldHead', 'hero', 'pose', o16, 0.25, 1), z16 = X.headZ(p16, 330), ft = pt(FD, 'fieldFeet'), bs16 = p16.r / 150;
+  const FD = 'field_a', o16 = PS('shrug', { ex: 'worried' }), p16 = X.place(FD, 'fieldHead', 'hero', 'pose', o16, 0.25, 1), z16 = X.headZ(p16, 430), ft = pt(FD, 'fieldFeet'), bs16 = p16.r / 55;
   X.shot(FD, c18, END, { label: '16 Gym. (hero big, boot + crutches)', cam: push(c18, END, p16.hx + 0.5 * p16.r, p16.hy + 1.9 * p16.r, z16 * 0.95, 1.05),
-    people: [X.who('me', p16, [[c18 - 1, 'sw278', o16]])], fore: [(g) => B.boot(g, ft[0] - 0.55 * p16.r, ft[1] - 0.05 * p16.r, bs16 * 0.8), (g) => B.crutches(g, ft[0] + 2.0 * p16.r, ft[1] - 3.55 * p16.r, p16.r / 330)] });
+    people: [X.who('me', p16, [[c18 - 1, 'sw278', o16]])], fore: [(g) => B.boot(g, ft[0] + 0.7 * p16.r, ft[1], bs16), (g) => B.crutches(g, ft[0] + 2.6 * p16.r, ft[1] - 560 * p16.r / 47, p16.r / 47)] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['street', 'surgery', 'late', 'jumps', 'walk', 'sprints', 'kicked', 'nobody', 'tendon', 'snapped', 'toes', 'mom', 'clinic', 'squeezes', "doesn't", 'move', 'boot', 'crutches', 'gym'], yAt: () => 1480 });
   X.sf(w(3, 'blinking'), 'ding', -14); X.sf(w(4, 'kicked') + 0.02, 'pop', -10); X.sf(w(5, 'snapped') + 0.01, 'thump', -9); X.sf(w(7, 'squeezes') + 0.1, 'pop', -14); X.sf(w(9, 'gym') - 0.02, 'boing', -12);

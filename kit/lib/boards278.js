@@ -115,3 +115,5 @@ export function crutches(g, x, y, s) { g.save(); g.translate(x, y); g.scale(s, s
     g.strokeStyle = INK; g.lineWidth = 30; g.beginPath(); g.moveTo(-46, 0); g.lineTo(46, 0); g.stroke(); g.strokeStyle = '#7A4AC8'; g.lineWidth = 20; g.stroke();
     g.strokeStyle = INK; g.lineWidth = 22; g.beginPath(); g.moveTo(-26, 250); g.lineTo(26, 250); g.stroke(); g.strokeStyle = '#2E2E36'; g.lineWidth = 12; g.stroke(); g.restore(); }
   g.restore(); }
+// the plate's own signal blinks: a pulsing orange glow at (x, y) on a 0.4 s on/off (u = s since the insert started)
+export function blinkGlow(g, x, y, u) { const on = Math.floor(u * 2.5) % 2 === 0; glow(g, x, y, 190, 'rgba(255,150,30,1)', on ? 0.85 : 0.12); }
