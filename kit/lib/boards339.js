@@ -10,11 +10,11 @@ const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
 const dot = (g, x, y, r, c) => { g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = c; g.fill(); };
 
 // ---------- props ----------
-addProp('pad339', 6, 'w', { rot: 0, use: [0, 0], band: 3, draw(g) {
-  rr(g, -6, -2.4, 12, 4.8, 2.2); g.fillStyle = '#1E1E22'; g.fill(); dot(g, -3.6, 1.6, 2, '#1E1E22'); dot(g, 3.6, 1.6, 2, '#1E1E22');
+addProp('pad339', 6, 'h', { rot: -PI / 2, use: [0, 0], band: 3, draw(g) {   // rot/use/band as the K2-proven xray285 / pizzabox285; the pad is drawn LONG ALONG y so it reads horizontal once held
+  g.rotate(PI / 2); rr(g, -6, -2.4, 12, 4.8, 2.2); g.fillStyle = '#1E1E22'; g.fill(); g.lineWidth = 0.3; g.strokeStyle = INK; g.stroke(); dot(g, -3.6, 1.6, 2, '#1E1E22'); dot(g, 3.6, 1.6, 2, '#1E1E22');
   dot(g, 3.4, -0.6, 0.7, '#E8473B'); dot(g, 2.2, 0.4, 0.7, '#3AD86A'); dot(g, -3.2, -0.4, 0.9, '#5A5E68'); g.fillStyle = 'rgba(120,190,255,0.9)'; g.fillRect(-1.2, -1.9, 2.4, 0.8); } });
 // an X-ray film: a dark-blue sheet, the arm bones (two long bones), the forearm bone snapped clean in the middle, a small red ring at the break
-addProp('xray339', 7, 'w', { rot: 0, use: [0, 0], band: 3, draw(g) {
+addProp('xray339', 10, 'h', { rot: -PI / 2, use: [0, 0], band: 6, draw(g) {   // rot/use/band as the K2-proven xray285
   g.lineJoin = 'round'; g.lineCap = 'round'; g.lineWidth = 0.5; g.strokeStyle = INK; rr(g, -6, -7.6, 12, 15.2, 1); g.fillStyle = '#0E2A4A'; g.fill(); g.stroke();
   g.strokeStyle = '#EAF4FF'; g.lineWidth = 2.3; g.beginPath(); g.moveTo(-1.4, -6.2); g.lineTo(-1.2, -0.6); g.stroke(); g.beginPath(); g.moveTo(-0.3, 1.2); g.lineTo(0.2, 6.4); g.stroke();   // the bone, snapped, the lower half shifted
   g.lineWidth = 1.5; g.beginPath(); g.moveTo(2.3, -6.2); g.lineTo(2.4, 6.4); g.stroke();   // the second forearm bone, whole
