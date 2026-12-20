@@ -22,7 +22,7 @@ addProp('pen276', 5.6, 'h', { rot: -PI / 2, use: [0, -13], band: 1.8, draw(g) {
   g.lineJoin = 'round'; g.lineCap = 'round'; g.fillStyle = '#F4F6FA'; g.beginPath(); g.roundRect(-1.1, -6, 2.2, 10.5, 0.6); g.fill(); g.lineWidth = 0.55; g.strokeStyle = INK; g.stroke();
   g.fillStyle = B.CAPBLUE; g.beginPath(); g.roundRect(-1.5, -13, 3, 8, 1.1); g.fill(); g.stroke(); g.fillStyle = '#C9D2E0'; g.fillRect(1.1, -12, 0.9, 5.5);
   g.fillStyle = INK; g.beginPath(); g.moveTo(-0.7, 4.5); g.lineTo(0.7, 4.5); g.lineTo(0, 6.3); g.closePath(); g.fill(); } });
-addProp('cap276', 3.0, 'h', { rot: -PI / 2, use: [0, 0], band: 2.5, draw(g) {
+addProp('cap276', 5.0, 'h', { rot: -PI / 2, use: [0, 0], band: 2.5, draw(g) {
   g.lineJoin = 'round'; g.fillStyle = B.CAPBLUE; g.beginPath(); g.moveTo(-2, 9); g.lineTo(-2, -7); g.quadraticCurveTo(-2, -9, 0, -9); g.quadraticCurveTo(2, -9, 2, -7); g.lineTo(2, 9); g.closePath(); g.fill(); g.lineWidth = 0.5; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#C9D2E0'; g.fillRect(1.4, -5, 0.9, 10); g.fillStyle = INK; g.beginPath(); g.ellipse(0, -8.1, 0.5, 0.3, 0, 0, 7); g.fill(); } });
 addProp('xray276', 17, 'h', { rot: -PI / 2, use: [0, 0], band: 5, draw(g) {
@@ -42,7 +42,7 @@ export default function spec() {
   const c8 = w(5, 'in') - 0.05, c9 = w(5, 'every') - 0.05, c10 = w(6, 'at') - 0.05, c11 = w(6, 'shows') - 0.05, c12 = w(7, 'so') - 0.05, c13 = w(7, 'camera') - 0.05, c14 = w(8, 'back') - 0.05;
   const c15 = w(8, 'hole') - 0.05, c16 = w(9, "it's") - 0.05, tGag = w(9, 'for') - 0.05;
   // ---------- V1 FRAME 0 "This guy chewed on his pen" (class_a): the pen cap in his teeth ----------
-  const CL = 'class_a', o1 = { p: 'eat', prop: 'pen276', bites: 3, at: 0.2, seated: 1, furn: false, ex: 'focus' }, q1 = seated(CL, 'hip', 'hero', 'live276', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 430);
+  const CL = 'class_a', o1 = { p: 'eat', prop: 'pen276', bites: 3, at: 0.2, seated: 1, furn: false, ex: 'focus' }, q1 = seated(CL, 'hip', 'hero', 'live276', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 390);
   X.shot(CL, 0, c1, { label: '1 he chews on his pen (frame 0, the cap in his teeth)', cam: push(0, c1, p1.hx, p1.hy + 1.5 * p1.r, z1 * 0.98, 1.05),
     people: [{ ...X.who('me', p1, [[-1, 'live276', o1]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CL, 'mid')] });
   // ---------- V2 "almost died." (er2_c flash-forward): in the ER bed, gasping ----------
@@ -63,7 +63,7 @@ export default function spec() {
   X.board(B.windpipeBoard, c5, c6, { label: '6 board: the cap shoots down his windpipe', bg: '#1A2448', o: { shoot: w(3, 'shoots') - c5 - 0.05, skin: HE.skin }, cam: X.KC(c5, [[c5, 540, 900, 1.0], [c6, 540, 960, 1.06]], false) });
   // ---------- V7 "Outside with his class," (street_b): two classmates talk, a dumb-founded shrug ----------
   const SA = 'street_b', oA = { pose: 'talk', beats: [0.2, 0.9], ex: 'happy' }, oB = { pose: 'shrug', at: 0.3, hold: 1.0, ex: 'worried' };
-  const pA = standOn(X, SA, 'walk', 'mate', 'live276', { ...oA, p: 'talk' }, 1), pB = standOn(X, SA, 'hood', 'pal', 'live276', { ...oB, p: 'shrug' }, -1), mxA = (pA.hx + pB.hx) / 2, zAB = min(X.headZ(pA, 340), 950 / (abs(pA.hx - pB.hx) + 5 * pA.r));
+  const pA = standOn(X, SA, 'walk', 'mate', 'live276', { ...oA, p: 'talk' }, 1), pB = standOn(X, SA, 'curb', 'pal', 'live276', { ...oB, p: 'shrug' }, -1), mxA = (pA.hx + pB.hx) / 2, zAB = min(X.headZ(pA, 340), 950 / (abs(pA.hx - pB.hx) + 5 * pA.r));
   X.shot(SA, c6, c7, { label: '7 outside with his class (two classmates)', cam: push(c6, c7, mxA, (pA.hy + pB.hy) / 2 + 1.7 * pA.r, zAB * 0.98, 1.04),
     people: [{ ...X.who('pal', pB, [[c6 - 1, 'live276', { ...oB, p: 'shrug' }]]), yaw: 0.3 }, { ...X.who('mate', pA, [[c6 - 1, 'live276', { ...oA, p: 'talk' }]]), yaw: 0.3 }] });
   // ---------- V8 "he can barely pull in any air." (street_c): hunched, both hands on his chest ----------
