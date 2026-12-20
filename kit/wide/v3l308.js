@@ -1,13 +1,13 @@
 // kit/wide/v3l308.js (W7q 12-20, K2/K3): s308 "What If You Used Nasal Spray Every Day". Poses ONLY from the K2/K3 pose kit (the wrapper changes only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. A TEEN hero (his mom drives him); the mom is clearly older. Models: v3l313.js, v3l320.js, v3l305.js.
 // Shots (who: pose): 1a bath_m hero drink (spray at the nose, frame 0) | 1b bed_teen_a hero holdCup (a tissue, stuffed) | 2a kitchen_b hero sitChair (stuffy) | 2b living_b hero drink (spray, relief) |
-//   3 class_a hero holdUp -> drink -> drink (sprays again, then again) | 4 board nose passage | 5a bed_teen_b hero lieBed (asleep, mouth open) | 5b bed_teen_a_dark hero handsThroat (sore throat) |
-//   6a car_s mom drive | 6b car_ps hero holdCup (tissue) | 7a clinic_c hero sitChair + doc talk | 7b clinic_b doc holdUp spray + head shake | 8a living_a hero armsCrossed (tissue pile) |
-//   8b class_b hero thinking | 9a bed_teen_b_dark hero lieBed (smiling, mouth closed) | 9b board his face, air flows in through his nose (the punchline).
+//   3 class_a hero holdUp -> drink -> drink (sprays again, then again) | 4 board nose passage | 5a bed_teen_b hero lieBed (asleep, mouth open) | 5b bed_door hero handsThroat (sore throat) |
+//   6a car_s mom drive | 6b car_ps hero holdCup (tissue) | 7a clinic_c hero sitChair + doc holdUp spray + head shake | 7b clinic_a hero shrug | 8a living_a hero armsCrossed (tissue pile) |
+//   8b class_b hero sitChair | 9a bed_teen_b_dark hero lieBed (smiling, mouth closed) | 9b board his face, air flows in through his nose (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, carDriver, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards308.js';
-const ANG = ['bath_m', 'bed_teen_a', 'kitchen_b', 'living_b', 'class_a', 'bed_teen_b', 'bed_teen_a_dark', 'car_s', 'car_ps', 'clinic_c', 'clinic_b', 'living_a', 'class_b', 'bed_teen_b_dark'];
+const ANG = ['bath_m', 'bed_teen_a', 'kitchen_b', 'living_b', 'class_a', 'bed_teen_b', 'bed_door', 'car_s', 'car_ps', 'clinic_c', 'clinic_a', 'living_a', 'class_b', 'bed_teen_b_dark'];
 const X = await S0('s308-used-nasal-spray-daily', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN (his mom drives him): no beard, no bald head, no glasses
@@ -58,10 +58,10 @@ export default function spec() {
   const BB = 'bed_teen_b', o6 = PS('lieBed', { ex: 'asleep', sw: 0.2, mouth: 0.5 }), p6 = X.place(BB, 'lieHead', 'hero', 'sw308', o6, 0.25, 1), z6 = X.headZ(p6, 330);
   X.shot(BB, c5, c5b, { label: '5a he sleeps with his mouth open (in bed, eyes closed, mouth open)', cam: push(c5, c5b, p6.hx + 0.4 * p6.r, p6.hy + 0.8 * p6.r, z6 * 0.97, 1.05),
     people: [{ ...X.who('me', p6, [[c5 - 1, 'sw308', o6]], { clipBelow: p6.hy + 1.5 * p6.r }), front: true }], fore: [layer(BB, 'blanket')] });
-  // ---------- 5b "and wakes up with a sore throat." (bed_teen_a_dark): sits up on the bed edge, hands at his throat ----------
-  const BS = 'bed_teen_a_dark', o7 = PS('handsThroat', { seated: 1, furn: false, at: 0.1, ex: 'pain', sw: 0.3 }), q7 = seated(BS, X.proj(BS, [-0.3, 0.54, -1.08]), 'hero', 'sw308', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 330);
-  X.shot(BS, c5b, c6, { label: '5b and wakes up with a sore throat (dark bedroom, bed edge: hands at his throat, wincing)', cam: push(c5b, c6, p7.hx + 0.4 * p7.r, p7.hy + 1.3 * p7.r, z7 * 0.97, 1.05),
-    people: [X.who('me', p7, [[c5b - 1, 'sw308', q7.o]])], fore: [layer(BS, 'mid')] });
+  // ---------- 5b "and wakes up with a sore throat." (bed_door): standing at the foot of the bed, hands at his throat, wincing ----------
+  const BD = 'bed_door', ftD = pt(BD, 'footTop')[1], o7 = PS('handsThroat', { at: 0.1, ex: 'pain', sw: 0.3 }), p7 = X.place(BD, 'momHead', 'hero', 'sw308', o7, 0.25, 1), z7 = X.headZ(p7, 330);
+  X.shot(BD, c5b, c6, { label: '5b and wakes up with a sore throat (bedroom door end: standing at the foot of the bed, hands at his throat, wincing)', cam: push(c5b, c6, p7.hx + 0.2 * p7.r, p7.hy + 1.4 * p7.r, z7 * 0.95, 1.05),
+    people: [X.who('me', p7, [[c5b - 1, 'sw308', o7]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot')] });
   // ---------- 6a "His mom takes" (car_s): mom at the wheel in profile ----------
   const CS = 'car_s', qS = sit(CS, carDriver(X, CS, 'mom', 1, { steer: 0.4, ex: 'worried' })), pS = qS.p, z8 = X.headZ(pS, 320);
   X.shot(CS, c6, c6b, { label: '6a his mom takes (car: mom at the wheel in profile)', cam: push(c6, c6b, pS.hx + 0.9 * pS.r * pS.f, pS.hy + 1.5 * pS.r, z8 * 0.98, 1.05), people: [X.who('mom', pS, [[c6 - 1, qS.act, qS.o]])], fore: [layer(CS, 'console')] });
@@ -70,15 +70,15 @@ export default function spec() {
   (SE[CP] = SE[CP] || []).push(carSeat(X, q9));
   X.shot(CP, c6b, c7, { label: '6b him to the doctor (car: passenger seat, a tissue in his hand, tired)', cam: push(c6b, c7, p9.hx + 0.1 * p9.r, p9.hy + 1.3 * p9.r, z9 * 0.96, 1.06), people: [X.who('me', p9, [[c6b - 1, 'sw308', q9.o]])] });
   // ---------- 7a "The doctor says" (clinic_c): he sits on the exam table, the doctor sits and talks ----------
-  const CC = 'clinic_c', o10 = PS('sitChair', { seated: 1, furn: false, dangle: 1, at: 0.1, ex: 'worried', sw: 0.3 }), o10d = PS('talk', { seated: 1, furn: false, beats: [0.5, 1.4], at: 0.1, ex: 'focus' }),
+  const CC = 'clinic_c', o10 = PS('sitChair', { seated: 1, furn: false, dangle: 1, at: 0.1, ex: 'worried', sw: 0.3 }), o10d = PS('holdUp', { prop: 'sprayHeld308', seated: 1, furn: false, at: 0.1, ex: 'worried', shake: 0.8 }),
     q10 = seated(CC, 'patHip', 'hero', 'sw308', o10, 1), p10 = q10.p, q10d = seated(CC, 'docHip', 'doc', 'sw308', o10d, -1), pD = q10d.p;
   const z10 = min(X.headZ(p10, 300), 1080 / (abs(p10.hx - pD.hx) + 3.2 * p10.r)), cx10 = (p10.hx + pD.hx) / 2, cy10 = max(960 / z10, (p10.hy + pD.hy) / 2 + 0.7 * p10.r);
   X.shot(CC, c7, c7b, { label: '7a the doctor says (clinic: he sits on the exam table, the doctor sits and talks)', cam: push(c7, c7b, cx10, cy10, z10 * 0.98, 1.05),
     people: [X.who('doc', pD, [[c7 - 1, 'sw308', q10d.o]]), X.who('me', p10, [[c7 - 1, 'sw308', q10.o]])] });
-  // ---------- 7b "the spray itself is now causing the stuffy nose." (clinic_b): the doctor on her stool holds the spray bottle up and shakes his head ----------
-  const KA = 'clinic_b', o11 = PS('holdUp', { prop: 'sprayHeld308', seated: 1, furn: false, at: 0.1, ex: 'worried', shake: 0.7 }), q11 = seated(KA, 'docHip', 'doc', 'sw308', o11, -1), p11 = q11.p, z11 = X.headZ(p11, 330);
-  X.shot(KA, c7b, c8, { label: '7b the spray itself is now causing the stuffy nose (clinic: the doctor on his stool holds the spray bottle up and shakes his head)', cam: push(c7b, c8, p11.hx + 0.5 * p11.r, p11.hy + 1.6 * p11.r, z11 * 0.95, 1.06),
-    people: [X.who('doc', p11, [[c7b - 1, 'sw308', q11.o]])] });
+  // ---------- 7b "the spray itself is now causing the stuffy nose." (clinic_a): the patient medium: he shrugs, surprised ----------
+  const KA = 'clinic_a', o11 = PS('shrug', { seated: 1, furn: false, dangle: 1, at: 0.1, ex: 'shocked', sw: 0.3, hold: 1.5 }), q11 = seated(KA, 'patHip', 'hero', 'sw308', o11, 1), p11 = q11.p, z11 = X.headZ(p11, 330);
+  X.shot(KA, c7b, c8, { label: '7b the spray itself is now causing the stuffy nose (clinic: patient medium, he shrugs, surprised)', cam: push(c7b, c8, p11.hx - 0.6 * p11.r, p11.hy + 2.0 * p11.r, z11 * 0.95, 1.06),
+    people: [X.who('me', p11, [[c7b - 1, 'sw308', q11.o]])] });
   // ---------- 8a "Quitting cold turkey" (living_a): on the couch, arms crossed, sniffling, a pile of used tissues on the table ----------
   const LA = 'living_a', o12 = PS('armsCrossed', { seated: 1, furn: false, at: 0.1, ex: 'tired', sw: 0.5, mouth: 0.25 }), q12 = seated(LA, 'couchHip', 'hero', 'sw308', o12, 1), p12 = q12.p, z12 = X.headZ(p12, 320);
   const tb = pt(LA, 'tableTop'), pile = (g, a, b, t) => { const s = 0.5 * p12.r, k = ss((t - c8) / 0.3); for (let i = 0; i < 6; i++) { const x = tb[0] + (i - 2.5) * 0.85 * s, y = tb[1] - (0.5 + 0.5 * (i % 2)) * s - 0.15 * s * (i % 3); g.save(); g.globalAlpha = k; g.fillStyle = '#FFFFFF'; g.strokeStyle = 'rgba(40,40,70,0.7)'; g.lineWidth = 0.1 * s; g.beginPath();
@@ -86,8 +86,8 @@ export default function spec() {
   X.shot(LA, c8, c8b, { label: '8a quitting cold turkey (living room: on the couch, arms crossed, sniffling, used tissues piled on the table)', cam: push(c8, c8b, p12.hx + 0.6 * p12.r, p12.hy + 1.6 * p12.r, z12 * 0.9, 1.05),
     people: [X.who('me', p12, [[c8 - 1, 'sw308', q12.o]])], fore: [layer(LA, 'table'), pile] });
   // ---------- 8b "makes it worse for a few days." (class_b): at school he sits miserable, hand at his chin ----------
-  const CB = 'class_b', o13 = PS('thinking', { seated: 1, furn: false, at: 0.1, ex: 'pain', sw: 0.4, mouth: 0.3 }), q13 = seated(CB, [pt(CB, 'hip')[0], pt(CB, 'hip')[1] - 260, ppm(CB, 'hip')], 'hero', 'sw308', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 330);
-  X.shot(CB, c8b, c9, { label: '8b makes it worse for a few days (class, the other side: he sits miserable, hand at his chin)', cam: push(c8b, c9, p13.hx + 0.6 * p13.r, p13.hy + 1.2 * p13.r, z13 * 0.95, 1.06),
+  const CB = 'class_b', o13 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'pain', sw: 0.5, mouth: 0.3 }), q13 = seated(CB, [pt(CB, 'hip')[0], pt(CB, 'hip')[1] - 260, ppm(CB, 'hip')], 'hero', 'sw308', o13, 1), p13 = q13.p, z13 = X.headZ(p13, 330);
+  X.shot(CB, c8b, c9, { label: '8b makes it worse for a few days (class, the other side: he sits miserable, mouth open)', cam: push(c8b, c9, p13.hx + 0.6 * p13.r, p13.hy + 1.2 * p13.r, z13 * 0.95, 1.06),
     people: [{ ...X.who('me', p13, [[c8b - 1, 'sw308', q13.o]], { clipBelow: 2450 }), yaw: 0.3 }], fore: [layer(CB, 'mid')] });
   // ---------- 9a "That night, he lies in bed" (bed_teen_b_dark, wide): in bed in the dark, calm, mouth closed ----------
   const BD = 'bed_teen_b_dark', o14 = PS('lieBed', { ex: 'happy', sw: 0.2, mouth: 0 }), p14 = X.place(BD, 'lieHead', 'hero', 'sw308', o14, 0.25, 1), z14 = X.headZ(p14, 270);
