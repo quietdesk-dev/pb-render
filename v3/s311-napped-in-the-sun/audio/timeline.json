@@ -1,0 +1,632 @@
+{
+ "s311_001": {
+  "start": 0.0,
+  "end": 3.395,
+  "onsets": [],
+  "text": "This girl napped in the sun and needed an IV. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "napped",
+    0.551,
+    0.776
+   ],
+   [
+    "in",
+    0.801,
+    0.976
+   ],
+   [
+    "the",
+    1.051,
+    1.326
+   ],
+   [
+    "sun",
+    1.376,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.751
+   ],
+   [
+    "needed",
+    1.776,
+    1.826
+   ],
+   [
+    "an",
+    1.876,
+    2.201
+   ],
+   [
+    "IV.",
+    2.276,
+    2.57
+   ],
+   [
+    "Here's",
+    2.726,
+    2.976
+   ],
+   [
+    "why.",
+    3.051,
+    3.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s311_002": {
+  "start": 3.395,
+  "end": 6.675,
+  "onsets": [],
+  "text": "She lies on a towel in the yard with headphones on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.776,
+    3.851
+   ],
+   [
+    "lies",
+    3.901,
+    4.226
+   ],
+   [
+    "on",
+    4.276,
+    4.326
+   ],
+   [
+    "a",
+    4.326,
+    4.476
+   ],
+   [
+    "towel",
+    4.476,
+    4.876
+   ],
+   [
+    "in",
+    4.901,
+    5.001
+   ],
+   [
+    "the",
+    5.001,
+    5.051
+   ],
+   [
+    "yard",
+    5.101,
+    5.401
+   ],
+   [
+    "with",
+    5.426,
+    5.526
+   ],
+   [
+    "headphones",
+    5.576,
+    6.076
+   ],
+   [
+    "on.",
+    6.126,
+    6.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s311_003": {
+  "start": 6.675,
+  "end": 8.945,
+  "onsets": [],
+  "text": "She falls asleep and wakes up hours later.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.776,
+    6.851
+   ],
+   [
+    "falls",
+    6.901,
+    7.126
+   ],
+   [
+    "asleep",
+    7.176,
+    7.576
+   ],
+   [
+    "and",
+    7.626,
+    7.701
+   ],
+   [
+    "wakes",
+    7.751,
+    7.976
+   ],
+   [
+    "up",
+    8.001,
+    8.151
+   ],
+   [
+    "hours",
+    8.201,
+    8.526
+   ],
+   [
+    "later.",
+    8.576,
+    8.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s311_004": {
+  "start": 8.945,
+  "end": 11.385,
+  "onsets": [],
+  "text": "Her back is bright red and burning hot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    9.226,
+    9.301
+   ],
+   [
+    "back",
+    9.351,
+    9.601
+   ],
+   [
+    "is",
+    9.651,
+    9.751
+   ],
+   [
+    "bright",
+    9.826,
+    10.101
+   ],
+   [
+    "red",
+    10.176,
+    10.451
+   ],
+   [
+    "and",
+    10.501,
+    10.576
+   ],
+   [
+    "burning",
+    10.626,
+    10.926
+   ],
+   [
+    "hot.",
+    10.976,
+    11.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s311_005": {
+  "start": 11.385,
+  "end": 14.945,
+  "onsets": [],
+  "text": "By night, blisters rise, and she shivers with a headache.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    11.701,
+    11.851
+   ],
+   [
+    "night,",
+    11.901,
+    12.151
+   ],
+   [
+    "blisters",
+    12.226,
+    12.626
+   ],
+   [
+    "rise,",
+    12.701,
+    13.101
+   ],
+   [
+    "and",
+    13.176,
+    13.251
+   ],
+   [
+    "she",
+    13.301,
+    13.401
+   ],
+   [
+    "shivers",
+    13.501,
+    13.851
+   ],
+   [
+    "with",
+    13.901,
+    14.001
+   ],
+   [
+    "a",
+    14.026,
+    14.051
+   ],
+   [
+    "headache.",
+    14.101,
+    14.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s311_006": {
+  "start": 14.945,
+  "end": 17.055,
+  "onsets": [],
+  "text": "Her mom takes her to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.226,
+    15.326
+   ],
+   [
+    "mom",
+    15.376,
+    15.726
+   ],
+   [
+    "takes",
+    15.776,
+    16.026
+   ],
+   [
+    "her",
+    16.051,
+    16.126
+   ],
+   [
+    "to",
+    16.176,
+    16.226
+   ],
+   [
+    "the",
+    16.251,
+    16.351
+   ],
+   [
+    "ER.",
+    16.426,
+    16.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s311_007": {
+  "start": 17.055,
+  "end": 21.345,
+  "onsets": [],
+  "text": "The doctor says it's a second-degree burn, and her body is low on water.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.301,
+    17.351
+   ],
+   [
+    "doctor",
+    17.401,
+    17.776
+   ],
+   [
+    "says",
+    17.851,
+    18.051
+   ],
+   [
+    "it's",
+    18.101,
+    18.226
+   ],
+   [
+    "a",
+    18.276,
+    18.326
+   ],
+   [
+    "second-degree",
+    18.426,
+    19.126
+   ],
+   [
+    "burn,",
+    19.201,
+    19.551
+   ],
+   [
+    "and",
+    19.601,
+    19.676
+   ],
+   [
+    "her",
+    19.701,
+    19.776
+   ],
+   [
+    "body",
+    19.826,
+    20.201
+   ],
+   [
+    "is",
+    20.251,
+    20.351
+   ],
+   [
+    "low",
+    20.426,
+    20.701
+   ],
+   [
+    "on",
+    20.751,
+    20.901
+   ],
+   [
+    "water.",
+    20.976,
+    21.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s311_008": {
+  "start": 21.345,
+  "end": 23.885,
+  "onsets": [],
+  "text": "A nurse hooks her up to an IV.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.741,
+    21.901
+   ],
+   [
+    "nurse",
+    21.901,
+    22.226
+   ],
+   [
+    "hooks",
+    22.276,
+    22.476
+   ],
+   [
+    "her",
+    22.501,
+    22.576
+   ],
+   [
+    "up",
+    22.676,
+    22.776
+   ],
+   [
+    "to",
+    22.826,
+    22.851
+   ],
+   [
+    "an",
+    22.926,
+    22.976
+   ],
+   [
+    "IV.",
+    23.026,
+    23.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s311_009": {
+  "start": 23.885,
+  "end": 29.33,
+  "onsets": [],
+  "text": "Walking out, the sun comes from behind a cloud, and she runs to the car with a towel over her head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Walking",
+    24.176,
+    24.501
+   ],
+   [
+    "out,",
+    24.551,
+    24.72
+   ],
+   [
+    "the",
+    24.876,
+    24.951
+   ],
+   [
+    "sun",
+    25.026,
+    25.276
+   ],
+   [
+    "comes",
+    25.326,
+    25.576
+   ],
+   [
+    "from",
+    25.626,
+    25.726
+   ],
+   [
+    "behind",
+    25.776,
+    26.126
+   ],
+   [
+    "a",
+    26.151,
+    26.176
+   ],
+   [
+    "cloud,",
+    26.251,
+    26.726
+   ],
+   [
+    "and",
+    26.776,
+    26.851
+   ],
+   [
+    "she",
+    26.901,
+    27.001
+   ],
+   [
+    "runs",
+    27.051,
+    27.301
+   ],
+   [
+    "to",
+    27.351,
+    27.401
+   ],
+   [
+    "the",
+    27.426,
+    27.476
+   ],
+   [
+    "car",
+    27.551,
+    27.876
+   ],
+   [
+    "with",
+    27.926,
+    28.026
+   ],
+   [
+    "a",
+    28.051,
+    28.101
+   ],
+   [
+    "towel",
+    28.176,
+    28.551
+   ],
+   [
+    "over",
+    28.576,
+    28.751
+   ],
+   [
+    "her",
+    28.801,
+    28.926
+   ],
+   [
+    "head.",
+    28.976,
+    29.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
