@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s291_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy shaved too close and landed in the ER. Here's why.",
+  "file": "audio/s291_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s291_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his first shave ever, and he uses his dad's old razor.",
+  "file": "audio/s291_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s291_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes over the same spot again and again, against the grain.",
+  "file": "audio/s291_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s291_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Tiny cuts open up, and germs slip into the hair roots.",
+  "file": "audio/s291_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s291_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two days later, a bump on his chin swells up and throbs.",
+  "file": "audio/s291_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s291_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the weekend, it's hot, hard, and the size of a grape.",
+  "file": "audio/s291_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s291_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, a doctor opens it up and drains it.",
+  "file": "audio/s291_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s291_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He leaves with a big bandage right on his chin.",
+  "file": "audio/s291_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s291_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All that, to shave off six little chin hairs.",
+  "file": "audio/s291_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

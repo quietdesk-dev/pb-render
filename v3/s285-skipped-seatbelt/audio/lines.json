@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s285_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl skipped her seatbelt and almost died. Here's what happened.",
+  "file": "audio/s285_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s285_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom picks up pizza, and home is just two minutes away.",
+  "file": "audio/s285_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s285_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she rides up front, no seatbelt, scrolling her phone.",
+  "file": "audio/s285_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s285_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A truck runs a red light, and her mom slams the brakes.",
+  "file": "audio/s285_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s285_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The car stops, but she keeps flying, chest first into the dashboard.",
+  "file": "audio/s285_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s285_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, an X-ray shows cracked ribs and a hole in her lung.",
+  "file": "audio/s285_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s285_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Doctors slide a tube into her chest so she can breathe again.",
+  "file": "audio/s285_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s285_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back home, her mom brings in the pizza from the back seat.",
+  "file": "audio/s285_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s285_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She had buckled it in. Not one slice moved.",
+  "file": "audio/s285_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
