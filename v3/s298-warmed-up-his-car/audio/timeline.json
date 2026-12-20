@@ -1,0 +1,657 @@
+{
+ "s298_001": {
+  "start": 0.0,
+  "end": 3.505,
+  "onsets": [],
+  "text": "This guy warmed up his car and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "warmed",
+    0.601,
+    0.901
+   ],
+   [
+    "up",
+    0.926,
+    1.026
+   ],
+   [
+    "his",
+    1.051,
+    1.176
+   ],
+   [
+    "car",
+    1.251,
+    1.576
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "almost",
+    1.726,
+    2.05
+   ],
+   [
+    "died.",
+    2.126,
+    2.5
+   ],
+   [
+    "Here's",
+    2.701,
+    2.951
+   ],
+   [
+    "why.",
+    3.026,
+    3.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s298_002": {
+  "start": 3.505,
+  "end": 7.685,
+  "onsets": [],
+  "text": "After a big snowstorm, he starts the car and waits inside for the heat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    3.801,
+    4.001
+   ],
+   [
+    "a",
+    4.001,
+    4.126
+   ],
+   [
+    "big",
+    4.126,
+    4.301
+   ],
+   [
+    "snowstorm,",
+    4.376,
+    5.001
+   ],
+   [
+    "he",
+    5.051,
+    5.126
+   ],
+   [
+    "starts",
+    5.176,
+    5.501
+   ],
+   [
+    "the",
+    5.526,
+    5.576
+   ],
+   [
+    "car",
+    5.651,
+    5.951
+   ],
+   [
+    "and",
+    6.001,
+    6.076
+   ],
+   [
+    "waits",
+    6.126,
+    6.376
+   ],
+   [
+    "inside",
+    6.426,
+    6.851
+   ],
+   [
+    "for",
+    6.901,
+    6.951
+   ],
+   [
+    "the",
+    7.001,
+    7.051
+   ],
+   [
+    "heat.",
+    7.101,
+    7.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s298_003": {
+  "start": 7.685,
+  "end": 10.015,
+  "onsets": [],
+  "text": "But the snow is piled up over the tailpipe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    7.726,
+    7.826
+   ],
+   [
+    "the",
+    7.851,
+    7.926
+   ],
+   [
+    "snow",
+    8.026,
+    8.376
+   ],
+   [
+    "is",
+    8.426,
+    8.526
+   ],
+   [
+    "piled",
+    8.601,
+    8.951
+   ],
+   [
+    "up",
+    8.976,
+    9.101
+   ],
+   [
+    "over",
+    9.126,
+    9.251
+   ],
+   [
+    "the",
+    9.276,
+    9.326
+   ],
+   [
+    "tailpipe.",
+    9.376,
+    9.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s298_004": {
+  "start": 10.015,
+  "end": 13.295,
+  "onsets": [],
+  "text": "A gas with no smell and no color creeps into the car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    10.301,
+    10.351
+   ],
+   [
+    "gas",
+    10.426,
+    10.726
+   ],
+   [
+    "with",
+    10.776,
+    10.901
+   ],
+   [
+    "no",
+    10.951,
+    11.126
+   ],
+   [
+    "smell",
+    11.226,
+    11.576
+   ],
+   [
+    "and",
+    11.626,
+    11.701
+   ],
+   [
+    "no",
+    11.751,
+    11.92
+   ],
+   [
+    "color",
+    12.001,
+    12.3
+   ],
+   [
+    "creeps",
+    12.376,
+    12.651
+   ],
+   [
+    "into",
+    12.676,
+    12.826
+   ],
+   [
+    "the",
+    12.851,
+    12.901
+   ],
+   [
+    "car.",
+    12.951,
+    13.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s298_005": {
+  "start": 13.295,
+  "end": 16.755,
+  "onsets": [],
+  "text": "He gets a headache, then feels sleepy, like he's carsick.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.676,
+    13.751
+   ],
+   [
+    "gets",
+    13.801,
+    14.001
+   ],
+   [
+    "a",
+    14.026,
+    14.051
+   ],
+   [
+    "headache,",
+    14.101,
+    14.49
+   ],
+   [
+    "then",
+    14.676,
+    14.826
+   ],
+   [
+    "feels",
+    14.876,
+    15.101
+   ],
+   [
+    "sleepy,",
+    15.176,
+    15.576
+   ],
+   [
+    "like",
+    15.651,
+    15.776
+   ],
+   [
+    "he's",
+    15.801,
+    15.95
+   ],
+   [
+    "carsick.",
+    16.001,
+    16.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s298_006": {
+  "start": 16.755,
+  "end": 20.375,
+  "onsets": [],
+  "text": "His dad sees him slumped over and drags him out into the snow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.039,
+    17.189
+   ],
+   [
+    "dad",
+    17.264,
+    17.539
+   ],
+   [
+    "sees",
+    17.614,
+    17.814
+   ],
+   [
+    "him",
+    17.839,
+    17.989
+   ],
+   [
+    "slumped",
+    18.064,
+    18.389
+   ],
+   [
+    "over",
+    18.439,
+    18.689
+   ],
+   [
+    "and",
+    18.739,
+    18.814
+   ],
+   [
+    "drags",
+    18.864,
+    19.189
+   ],
+   [
+    "him",
+    19.214,
+    19.314
+   ],
+   [
+    "out",
+    19.364,
+    19.514
+   ],
+   [
+    "into",
+    19.539,
+    19.689
+   ],
+   [
+    "the",
+    19.714,
+    19.789
+   ],
+   [
+    "snow.",
+    19.864,
+    20.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s298_007": {
+  "start": 20.375,
+  "end": 24.605,
+  "onsets": [],
+  "text": "At the ER, he breathes pure oxygen through a mask for hours.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.714,
+    20.789
+   ],
+   [
+    "the",
+    20.814,
+    20.914
+   ],
+   [
+    "ER,",
+    20.989,
+    21.464
+   ],
+   [
+    "he",
+    21.539,
+    21.614
+   ],
+   [
+    "breathes",
+    21.664,
+    21.97
+   ],
+   [
+    "pure",
+    22.064,
+    22.31
+   ],
+   [
+    "oxygen",
+    22.389,
+    22.914
+   ],
+   [
+    "through",
+    22.964,
+    23.089
+   ],
+   [
+    "a",
+    23.114,
+    23.164
+   ],
+   [
+    "mask",
+    23.214,
+    23.539
+   ],
+   [
+    "for",
+    23.589,
+    23.71
+   ],
+   [
+    "hours.",
+    23.789,
+    24.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s298_008": {
+  "start": 24.605,
+  "end": 27.275,
+  "onsets": [],
+  "text": "The whole time in the car, he had his phone in his hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.664,
+    24.714
+   ],
+   [
+    "whole",
+    24.764,
+    25.0
+   ],
+   [
+    "time",
+    25.064,
+    25.339
+   ],
+   [
+    "in",
+    25.364,
+    25.439
+   ],
+   [
+    "the",
+    25.439,
+    25.489
+   ],
+   [
+    "car,",
+    25.539,
+    25.864
+   ],
+   [
+    "he",
+    25.939,
+    26.014
+   ],
+   [
+    "had",
+    26.064,
+    26.189
+   ],
+   [
+    "his",
+    26.214,
+    26.339
+   ],
+   [
+    "phone",
+    26.414,
+    26.614
+   ],
+   [
+    "in",
+    26.639,
+    26.689
+   ],
+   [
+    "his",
+    26.714,
+    26.839
+   ],
+   [
+    "hand.",
+    26.889,
+    27.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s298_009": {
+  "start": 27.275,
+  "end": 30.76,
+  "onsets": [],
+  "text": "He never saw the text: school was canceled for snow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    27.614,
+    27.689
+   ],
+   [
+    "never",
+    27.739,
+    27.964
+   ],
+   [
+    "saw",
+    28.039,
+    28.189
+   ],
+   [
+    "the",
+    28.214,
+    28.264
+   ],
+   [
+    "text:",
+    28.339,
+    28.73
+   ],
+   [
+    "school",
+    29.039,
+    29.364
+   ],
+   [
+    "was",
+    29.414,
+    29.53
+   ],
+   [
+    "canceled",
+    29.589,
+    30.039
+   ],
+   [
+    "for",
+    30.089,
+    30.189
+   ],
+   [
+    "snow.",
+    30.264,
+    30.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
