@@ -1,6 +1,6 @@
 // kit/wide/v3l288.js (W6o 12-20, K2/K3): s288 "What If You Chewed Ice All Day". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice. Models: v3l284.js, v3l286.js, v3l287.js.
-// Shots (hero pose): 1 living_a eat(ice cube) (frame 0) | 2 clinic_a sitChair pain (flash) | 3 class_a eat(ice) | 4 car_ps drink(cup of ice) | 5 bed_teen_a_dark eat(ice) -> shrug (tired) |
+// Shots (hero pose): 1 living_a eat(ice cube) (frame 0) | 2 clinic_a sitChair pain (flash) | 3 class_a holdCup(cup of ice) | 4 car_ps eat(ice cube) | 5 bed_teen_a_dark holdCup(cup of ice) -> shrug (tired) |
 //   6 kitchen_b eat(sandwich) | 7 board tooth crack + pain bolt | 8 clinic_c WIDE two-shot hero shrug + dentist talk | 9 board cracks grow | 10 clinic_c CLOSE hero sitChair + dentist docTool(syringe) |
 //   11 board blood tube + iron meter | 12 bath_m holdUp(iron pill bottle) + 'no ice' ring | 13 kitchen_e drink (warm soda, big, steam ring) = the punchline.
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, standOn, ACTIONS, CAST, INK, fitText } from '../lib/short.js';
@@ -34,16 +34,16 @@ export default function spec() {
   const CA = 'clinic_a', o2 = PS('sitChair', { furn: false, ex: 'pain', at: 0.1 }), q2 = seated(CA, 'patHip', 'hero', 'sw288', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 380);
   X.shot(CA, c1, c2, { label: '2 his tooth cracked (flash-forward: on the clinic table, sore)', cam: push(c1, c2, p2.hx - 0.6 * p2.r, p2.hy + 2.0 * p2.r, z2 * 0.97, 1.05), people: [X.who('me', p2, [[c1 - 1, 'sw288', q2.o]])] });
   // ---------- V3 "He crunches ice all day, in class," (class_a): at his desk, crunching a cube ----------
-  const CL = 'class_a', o3 = PS('eat', { prop: 'iceCube288', bites: 2, at: 0.625, ex: 'focus' }), q3 = seated(CL, 'hip', 'hero', 'sw288', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 400);
-  X.shot(CL, c2, c3, { label: '3 he crunches ice all day, in class (at his desk, crunching a cube)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
+  const CL = 'class_a', o3 = PS('holdCup', { prop: 'iceCup288', ex: 'focus' }), q3 = seated(CL, 'hip', 'hero', 'sw288', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 400);
+  X.shot(CL, c2, c3, { label: '3 he crunches ice all day, in class (at his desk, a cup of ice in his hand)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'sw288', q3.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CL, 'mid')] });
   // ---------- V4 "in the car," (car_ps): a cup of ice in his hand ----------
-  const CS = 'car_ps', o4 = PS('drink', { prop: 'iceCup288', ex: 'happy', at: 0.0, sip: 1.0 }), q4 = sit(CS, carRider(X, CS, 'hero', -1, 'sw288', o4)), p4 = q4.p, z4 = X.headZ(p4, 400);
-  X.shot(CS, c3, c4, { label: '4 in the car (sips a cup of ice, profile)', cam: push(c3, c4, p4.hx, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.08), people: [X.who('me', p4, [[c3 - 1, 'sw288', q4.o]])], fore: [layer(CS, 'console')] });
+  const CS = 'car_ps', o4 = PS('eat', { prop: 'iceCube288', bites: 1, at: 0.45, ex: 'happy' }), q4 = sit(CS, carRider(X, CS, 'hero', -1, 'sw288', o4)), p4 = q4.p, z4 = X.headZ(p4, 400);
+  X.shot(CS, c3, c4, { label: '4 in the car (crunching a cube, profile)', cam: push(c3, c4, p4.hx, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.08), people: [X.who('me', p4, [[c3 - 1, 'sw288', q4.o]])], fore: [layer(CS, 'console')] });
   // ---------- V5 "even at night. He's always tired too, but he thinks that's just school." (bed_teen_a_dark): crunches in bed, then a tired shrug; two zoom steps ----------
-  const BD = 'bed_teen_a_dark', tShrug = w(3, 'always') - 0.05, o5a = PS('eat', { prop: 'iceCube288', bites: 1, at: 0.55, ex: 'focus' }), o5b = PS('shrug', { at: 0.05, hold: 1.6, ex: 'flat' });
+  const BD = 'bed_teen_a_dark', tShrug = w(3, 'always') - 0.05, o5a = PS('holdCup', { prop: 'iceCup288', ex: 'focus' }), o5b = PS('shrug', { at: 0.05, hold: 1.6, ex: 'flat' });
   const q5 = seated(BD, X.proj(BD, [-0.3, 0.54, -1.08]), 'hero', 'sw288', o5a, 1), p5 = q5.p, z5 = X.headZ(p5, 400);
-  X.shot(BD, c4, c5, { label: '5 even at night, crunching in bed; then a tired shrug ("just school")', cam: stepN(c4, c5, p5.hx + 0.2 * p5.r, p5.hy + 1.5 * p5.r, z5, 0.84, [[tShrug - 0.2, 1.16], [w(3, 'school') - 0.45, 1.16]]),
+  X.shot(BD, c4, c5, { label: '5 even at night, a cup of ice in bed; then a tired shrug ("just school")', cam: stepN(c4, c5, p5.hx + 0.2 * p5.r, p5.hy + 1.5 * p5.r, z5, 0.84, [[tShrug - 0.2, 1.16], [w(3, 'school') - 0.45, 1.16]]),
     people: [X.who('me', p5, [[c4 - 1, 'sw288', q5.o], [tShrug, 'sw288', { ...o5b, seated: 1 }]])] });
   // ---------- V6 "Then at dinner, he bites down, and a back tooth splits." (kitchen_b): bites a sandwich, freezes, winces ----------
   const KB = 'kitchen_b', tSplit = w(4, 'splits') - 0.1, o6a = PS('eat', { prop: 'sandwich', bites: 1, at: 1.0, ex: 'happy', ex2: 'pain', exAt: tSplit - (c5 - 1) }), q6 = seated(KB, 'seatHip', 'hero', 'sw288', o6a, 1), p6 = q6.p, z6 = X.headZ(p6, 380);
@@ -78,7 +78,7 @@ export default function spec() {
   X.shot(BM, c12, c13, { label: '12 iron pills later the craving is gone (bathroom mirror: he holds up the iron pills, a no-ice ring beside him)', cam: stepN(c12, c13, p12.hx - 0.9 * p12.r, p12.hy + 1.15 * p12.r, z12, 0.85, [[w(8, 'iron') - 0.15, 1.16], [w(8, 'craving') + 0.1, 1.16]]),
     people: [X.who('me', p12, [[c12 - 1, 'sw288', o12]])], fore: [layer(BM, 'vanity'), noRing] });
   // ---------- V13 THE PUNCHLINE "Now he can't stand ice. He drinks his soda warm." (kitchen_e): at the fridge he sips a warm can, steam rising, big ----------
-  const KE = 'kitchen_e', tSip = w(9, 'drinks') - 0.5 - (c13 - 1), o13 = PS('drink', { prop: 'can', at: tSip, sip: 0.9, tipA: 0.8, ex: 'neutral' }), p13 = X.place(KE, 'fridgeHead', 'hero', 'sw288', o13, 0.25, 1), z13 = X.headZ(p13, 400);
+  const KE = 'kitchen_e', tSip = w(9, 'drinks') - 0.5 - (c13 - 1), o13 = PS('drink', { prop: 'can', at: tSip, sip: 0.9, tipA: 1.2, ex: 'neutral' }), p13 = X.place(KE, 'fridgeHead', 'hero', 'sw288', o13, 0.25, 1), z13 = X.headZ(p13, 400);
   const tRing = w(9, 'drinks') - 0.1;
   const ringAt = (g, a, b, t) => { const k = ss((t - tRing) / 0.25); if (k <= 0) return; const r0 = 0.9 * p13.r, cx = p13.hx - 2.2 * p13.r, cy = p13.hy + 0.9 * p13.r; g.save(); g.translate(cx, cy); g.scale(k, k);
     g.beginPath(); g.arc(0, 0, r0 + 0.08 * p13.r, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(0, 0, r0, 0, 7); g.fillStyle = '#FFE9C8'; g.fill(); g.save(); g.beginPath(); g.arc(0, 0, r0, 0, 7); g.clip();
