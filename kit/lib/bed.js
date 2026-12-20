@@ -144,7 +144,7 @@ function k4Bed(sc, pts, meta = {}) {
     a.lieSpot = sc.set + ':' + pr[0]; if (!a.k4) continue;
     const ax = pr[0] === 'head' && axis ? axis : pr, d2 = nz([pts[ax[1]][0] - pts[ax[0]][0], pts[ax[1]][1] - pts[ax[0]][1]]), P = H.P, lying = !!P.seatless || /^lie/.test(P.pose || ''), side = Math.abs(d2[0]) > 0.5;
     if (!lying) { a.clipBelow = (() => { const J = joints(P), s = PSC(a); return a.y + J.H[1] * s - 0.12 * H.r; })(); a.hideBelow = 'FB';   // sitting up: the hands rest under the quilt
-      if (side) { a.f = d2[0] > 0 ? 1 : -1; a.k4face = 1.0; a.act = (a.act || []).map((A) => [A[0], A[1], { ...(A[2] || {}), f: a.f }]); }   // K4b: the facing goes into every act (poseAt reads o.f first), so he faces down the bed, where the quilt goes }                                                                           // legs along the bed: he faces down the bed, side on
+      if (side) { a.f = d2[0] > 0 ? 1 : -1; a.k4face = 1.0; a.act = (a.act || []).map((A) => [A[0], A[1], { ...(A[2] || {}), f: a.f }]); } }   /* K4b: the facing goes into every act (poseAt reads o.f first), so he faces down the bed, where the quilt goes */                                                                           // legs along the bed: he faces down the bed, side on
     a.front = true; a._k4bed = lying ? 'lie' : 'sit';
     const item = k4BedItem(a, C, d2, lying, side);
     let at = -1; (sc.fore || []).forEach((f, i) => { if (f && (f._layer === 'blanket' || f._layer === 'mid' || f._layer === 'sheet')) at = i; });
