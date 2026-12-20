@@ -2,8 +2,8 @@
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. A TEEN hero (his mom drives him); mom + dad are clearly older (gray hair), same skin as the hero; docA = the doctor.
 // Models: v3l304.js, v3l307.js, v3l308.js, v3l320.js. Props: tweezers / tissue / scissors in boards315.js (the drink trick: the tip lands at the nostril).
 // Shots (who: pose): 1a bath_m hero drink (tweezers, frame 0) | 1b er2_c hero lieBed (flash) | 2 bed_teen_a hero drink seated (tweezers yank) | 3 board bump | 4a living_b_day hero eat (tissue at the nose, behind the couch) |
-//   4b class_a hero sitChair (red nose) | 5a bed_teen_b hero lieBed (swollen) | 5b kitchen_b hero handsOnHead (seated) | 6a car_s mom drive | 6b car_ps hero holdCup (tissue) | 7a clinic_c hero sitChair + doc talk |
-//   7b board brain | 8a er_adult_a hero lieBedPhone | 8b board days + IV | 9a bath_m dad openDoor | 9b bath_h dad holdUp scissors + hero stand | 9c living_c_day hero holdUp scissors, BIG (the punchline).
+//   4b class_a hero sitChair (red nose) | 5a bed_teen_b hero lieBed (swollen) | 5b kitchen_b hero drink (thermometer, seated) | 6a car_s mom drive | 6b car_ps hero holdCup (tissue) | 7a clinic_c hero sitChair + doc talk |
+//   7b board brain | 8a er_adult_a hero lieBedPhone | 8b board days + IV | 9a bath_m dad talk (a drawer slides open) | 9b bath_h dad holdUp scissors + hero stand | 9c living_c_day hero holdUp scissors, BIG (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, carRider, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards315.js';
@@ -27,7 +27,7 @@ export default function spec() {
   const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
   const lift = (p, dy) => { if (p.y != null) p.y -= dy; p.hy -= dy; p.chest = [p.chest[0], p.chest[1] - dy]; p.belly = [p.belly[0], p.belly[1] - dy]; return p; };
   // the red, puffy nose over the hero's own nose (X.tops: may sit on a face); fixed = a lying head (use the placed head spot)
-  const nose = (p, act, o, tKey, kf, fixed = false) => (g, a, b, t) => { const k = kf(t); if (k <= 0) return; const H = fixed ? [p.hx, p.hy] : X.jointAt(p, act, t - tKey, o, 'H'); B.noseFx315(g, H[0], H[1], p.rh || p.r, p.f, k, t); };
+  const nose = (p, act, o, tKey, kf, fixed = false) => (g, a, b, t) => { const k = kf(t); if (k <= 0) return; const H = fixed ? [p.hx, p.hy] : X.jointAt(p, act, t - tKey, o, 'Hd'); B.noseFx315(g, H[0], H[1], p.rh || p.r, p.f, k, t); };
   // ---- cut times (absolute seconds, on words) ----
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c3b = w(3, 'spot') - 0.05, c4b = w(4, 'and') - 0.05, c5 = L0(5), c5b = w(5, 'and') - 0.05, c6 = L0(6), c6b = w(6, 'him') - 0.05,
     c7 = L0(7), c7b = w(7, 'rarely') - 0.05, c8 = L0(8), c8b = w(8, 'an') - 0.05, c9 = L0(9), c9b = w(9, 'and') - 0.05, c9c = w(9, "'why") - 0.05;
@@ -63,8 +63,8 @@ export default function spec() {
     people: [{ ...X.who('me', p6, [[c5 - 1, 'sw315', o6]], { clipBelow: p6.hy + 1.5 * p6.r }), front: true }], fore: [layer(BB, 'blanket')] });
   X.tops(c5, c5b, [nose(p6, 'sw315', o6, c5 - 1, (t) => 1.1 + 0.3 * ss((t - c5) / 1.5), true)]);
   // ---------- 5b "and he has a fever and a headache." (kitchen_b): at the table, both hands on his head ----------
-  const KB = 'kitchen_b', o7 = PS('handsOnHead', { seated: 1, furn: false, at: 0.1, ex: 'pain', sw: 0.3 }), q7 = seated(KB, 'seatHip', 'hero', 'sw315', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 330);
-  X.shot(KB, c5b, c6, { label: '5b he has a fever and a headache (kitchen table: both hands on his head, a red swollen nose)', cam: push(c5b, c6, p7.hx + 0.3 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05),
+  const KB = 'kitchen_b', o7 = PS('drink', { prop: 'thermo315', seated: 1, furn: false, at: 0.1, sip: 1.2, tipA: 0, ex: 'pain', sw: 0.3 }), q7 = seated(KB, 'seatHip', 'hero', 'sw315', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 330);
+  X.shot(KB, c5b, c6, { label: '5b he has a fever and a headache (kitchen table: a thermometer in his mouth, a red swollen nose, pained)', cam: push(c5b, c6, p7.hx + 0.3 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05),
     people: [X.who('me', p7, [[c5b - 1, 'sw315', q7.o]])] });
   X.tops(c5b, c6, [nose(p7, 'sw315', q7.o, c5b - 1, () => 1.3)]);
   // ---------- 6a "His mom rushes him" (car_s): mom at the wheel in profile, hurrying ----------
@@ -84,19 +84,20 @@ export default function spec() {
   // ---------- 7b [board] "spread toward the brain." ----------
   X.board(B.brainBoard315, c7b, c8, { label: '7b board: a head from the side, a red spot at the nose, germ dots drift up toward the brain', bg: '#2A1750', diagram: false, cam: X.KC(c7b, [[c7b, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
   // ---------- 8a "He gets strong medicine through an IV" (er_adult_a): in the ER bed, scrolling his phone, the IV beside him ----------
-  const EA = 'er_adult_a', o11 = PS('lieBedPhone', { ex: 'tired' }), p11 = X.place(EA, 'head', 'hero', 'sw315', o11, 0.25, 1), z11 = X.headZ(p11, 330);
-  X.shot(EA, c8, c8b, { label: '8a he gets strong medicine through an IV (ER bed: scrolling his phone, a red nose, the IV beside him)', cam: push(c8, c8b, p11.hx + 0.6 * p11.r, p11.hy + 0.9 * p11.r, z11 * 0.97, 1.05),
+  const EA = 'er_adult_a', o11 = PS('lieBedPhone', { ex: 'tired' }), p11 = X.place(EA, 'head', 'hero', 'sw315', o11, 0.25, 1), ivp = pt(EA, 'iv'), z11 = min(X.headZ(p11, 300), 1080 / (abs(ivp[0] - p11.hx) + 3.6 * p11.r)), cx11 = (p11.hx + ivp[0]) / 2;
+  X.shot(EA, c8, c8b, { label: '8a he gets strong medicine through an IV (ER bed: scrolling his phone, a red nose, the IV beside him)', cam: push(c8, c8b, cx11, max(p11.hy + 0.2 * p11.r, ivp[1] + 0.6 * p11.r), z11 * 0.97, 1.05),
     people: [{ ...X.who('me', p11, [[c8 - 1, 'sw315', o11]], { clipBelow: p11.hy + 1.0 * p11.r }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   X.tops(c8, c8b, [nose(p11, 'sw315', o11, c8 - 1, () => 1.1, true)]);
   // ---------- 8b [board] "for days." ----------
   X.board(B.daysBoard315, c8b, c9, { label: '8b board: a hospital window, sun and moon wheel round twice, an IV bag drips', bg: '#2F7FD8', diagram: false, cam: X.KC(c8b, [[c8b, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
   // ---------- 9a "Back home, his dad opens a drawer" (bath_m): dad opens the vanity cabinet door ----------
-  const o12 = PS('openDoor', { at: 0.2, ex: 'focus', sw: 0.2 }), p12 = standOn(X, BM, 'mid', 'dad', 'sw315', o12, 1), z12 = X.headZ(p12, 330);
-  X.shot(BM, c9, c9b, { label: '9a back home, his dad opens a drawer (bathroom: dad at the vanity, pulling the cabinet open)', cam: push(c9, c9b, p12.hx + 0.3 * p12.r, p12.hy + 1.3 * p12.r, z12 * 0.97, 1.05),
-    people: [X.who('dad', p12, [[c9 - 1, 'sw315', o12]])] });
+  const o12 = PS('talk', { beats: [0.3, 1.2], at: 0.1, ex: 'focus', sw: 0.2 }), p12 = standOn(X, BM, 'mir', 'dad', 'sw315', o12, 1), z12 = X.headZ(p12, 330), tOp = w(9, 'opens') - 0.1;
+  const vanY = pt(BM, 'counter')[1];
+  X.shot(BM, c9, c9b, { label: '9a back home, his dad opens a drawer (bathroom: dad at the vanity, a drawer slides open with tiny scissors inside)', cam: push(c9, c9b, p12.hx + 0.1 * p12.r, p12.hy + 1.6 * p12.r, z12 * 0.97, 1.04),
+    people: [X.who('dad', p12, [[c9 - 1, 'sw315', o12]])], fore: [layer(BM, 'vanity'), (g, a, b, t) => B.drawerFx315(g, p12.hx, vanY, p12.r, ss((t - tOp) / 0.5))] });
   // ---------- 9b "and hands him tiny scissors." (bath_h): dad holds the tiny scissors out, the hero stands flat-faced ----------
   const BH = 'bath_h', o13 = PS('stand', { ex: 'flat', sw: 0.3 }), o13d = PS('holdUp', { prop: 'scissors315', at: 0.1, ex: 'focus', sw: 0.2 });
-  const p13 = standOn(X, BH, 'sh', 'hero', 'sw315', o13, 1), p13d = X.place(BH, 'loHead', 'dad', 'sw315', o13d, 0.25, -1), z13 = min(X.headZ(p13, 300), 1080 / (abs(p13d.hx - p13.hx) + 4.0 * p13.r)), cx13 = (p13.hx + p13d.hx) / 2;
+  const p13 = standOn(X, BH, 'sh', 'hero', 'sw315', o13, 1), p13d = X.place(BH, [p13.hx + 2.5 * p13.r, p13.hy + 0.02 * p13.r, ppm(BH, 'shHead')], 'dad', 'sw315', o13d, 0.25, -1), z13 = min(X.headZ(p13, 300), 1080 / (abs(p13d.hx - p13.hx) + 4.0 * p13.r)), cx13 = (p13.hx + p13d.hx) / 2;
   X.shot(BH, c9b, c9c, { label: '9b and hands him tiny scissors (bathroom: dad holds the tiny scissors out to the hero, who stands flat-faced)', cam: push(c9b, c9c, cx13, p13.hy + 1.3 * p13.r, z13 * 0.98, 1.04),
     people: [X.who('dad', p13d, [[c9b - 1, 'sw315', o13d]]), X.who('me', p13, [[c9b - 1, 'sw315', o13]])] });
   // ---------- 9c THE PUNCHLINE "'Why didn't you ask me?'" (living_c_day): the hero sits BIG in the armchair holding the tiny scissors, deadpan ----------

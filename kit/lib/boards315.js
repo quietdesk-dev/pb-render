@@ -4,7 +4,7 @@
 //   bumpBoard315   close-up of the skin beside a nostril: a hair follicle, a small bump forms and grows red
 //   brainBoard315  side cutaway of a head: a red spot at the nose, plain germ dots drift up a dotted path toward the brain (RARE is said in the caption, not drawn)
 //   daysBoard315   a hospital window: sun and moon wheel round twice (days pass) beside an IV bag that drips
-// Props: tweez315 (tweezers, tips up), tissue315 (a white tissue wad), scissors315 (tiny orange-handled scissors)
+// Props: tweez315 (tweezers, tips up), thermo315 (a digital thermometer), tissue315 (a white tissue wad), scissors315 (tiny orange-handled scissors)
 // Overlay (plate px, via X.tops): noseFx315 (a red, puffy nose over the hero's own nose)
 import { INK, ss, lerp, rad, lin, shade } from './boards.js';
 import { addProp } from './acts.js';
@@ -14,15 +14,20 @@ const stroke = (g, w = 12, c = INK) => { g.lineWidth = w; g.strokeStyle = c; g.l
 const SK = '#7A4E34';   // the board skin (a lit version of the hero's s6)
 
 // ---------- props (art along x, base at -x, tip at +x; rot -PI/2 points the tip up) ----------
-addProp('tweez315', 5.2, 'h', { rot: -PI / 2, use: [0, -1.5], band: 1, draw(g) {
+addProp('tweez315', 6.5, 'h', { rot: -PI / 2, use: [0, -2.7], band: 2, draw(g) {   // same bbox + use as the nasal spray (spray308), so the arm reaches the nostril the same way
   g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.34;
-  for (const s of [-1, 1]) { g.beginPath(); g.moveTo(-3.3, s * 0.95); g.lineTo(2.8, s * 0.12); g.lineTo(3.3, s * 0.05); g.lineTo(2.8, s * 0.5); g.lineTo(-3.3, s * 1.45); g.closePath(); g.fillStyle = s < 0 ? '#C9D2DC' : '#E3E9EF'; g.fill(); g.stroke(); }
-  g.fillStyle = '#7A8896'; g.beginPath(); g.roundRect(-3.5, -1.5, 1.0, 3.0, 0.3); g.fill(); g.stroke(); } });
+  for (const s of [-1, 1]) { g.beginPath(); g.moveTo(-4.6, s * 0.95); g.lineTo(4.2, s * 0.14); g.lineTo(4.5, s * 0.05); g.lineTo(4.2, s * 0.5); g.lineTo(-4.6, s * 1.5); g.closePath(); g.fillStyle = s < 0 ? '#C9D2DC' : '#E3E9EF'; g.fill(); g.stroke(); }
+  g.fillStyle = '#E8503A'; g.beginPath(); g.roundRect(-4.7, -1.6, 1.6, 3.2, 0.3); g.fill(); g.stroke(); } });
+addProp('thermo315', 6.5, 'h', { rot: -PI / 2, use: [0, -2.7], band: 2, draw(g) {   // a digital thermometer: white stick, a small blue screen, a silver tip
+  g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.34;
+  g.beginPath(); g.roundRect(-4.6, -0.95, 7.6, 1.9, 0.7); g.fillStyle = '#F4F7FB'; g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(3.0, -0.6); g.lineTo(4.5, -0.2); g.lineTo(4.5, 0.2); g.lineTo(3.0, 0.6); g.closePath(); g.fillStyle = '#C9D2DC'; g.fill(); g.stroke();
+  g.fillStyle = '#3F8AE0'; g.beginPath(); g.roundRect(-3.7, -0.55, 3.0, 1.1, 0.25); g.fill(); g.stroke(); g.fillStyle = '#F2812C'; g.beginPath(); g.arc(0.8, 0, 0.3, 0, 7); g.fill(); } });
 addProp('tissue315', 6.0, 'h', { rot: -PI / 2, use: [0, -1.2], band: 2, draw(g) {
   g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineWidth = 0.3; g.strokeStyle = INK;
   g.beginPath(); for (let i = 0; i < 10; i++) { const a = i / 10 * PI * 2, r = 2.2 + 0.35 * sin(i * 2.7); g.lineTo(cos(a) * r - 0.4, sin(a) * r * 0.82); } g.closePath(); g.fillStyle = '#FFFFFF'; g.fill(); g.stroke();
   g.strokeStyle = 'rgba(140,150,180,0.6)'; g.lineWidth = 0.18; g.beginPath(); g.moveTo(-1.2, -0.8); g.lineTo(0.2, 0.3); g.moveTo(0.7, -1.2); g.lineTo(1.2, 0.8); g.stroke(); } });
-addProp('scissors315', 5.4, 'h', { rot: -PI / 2, use: [-0.6, 0], band: 2, draw(g) {   // two orange handle rings (base, -x) + two silver blades (tip, +x)
+addProp('scissors315', 8.0, 'h', { rot: -PI / 2, use: [-0.6, 0], band: 2, draw(g) {   // two orange handle rings (base, -x) + two silver blades (tip, +x)
   g.rotate(-PI / 2); g.lineJoin = 'round'; g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 0.32;
   for (const s of [-1, 1]) { g.beginPath(); g.moveTo(-0.2, 0); g.lineTo(3.7, s * 0.7); g.lineTo(3.9, s * 0.25); g.lineTo(0.2, -s * 0.1); g.closePath(); g.fillStyle = '#E3E9EF'; g.fill(); g.stroke(); }
   for (const s of [-1, 1]) { g.beginPath(); g.ellipse(-2.5, s * 1.15, 1.35, 0.95, s * 0.35, 0, 7); g.fillStyle = '#F2812C'; g.fill(); g.stroke(); g.beginPath(); g.ellipse(-2.5, s * 1.15, 0.72, 0.45, s * 0.35, 0, 7); g.fillStyle = '#FFF4E4'; g.fill(); g.stroke(); }
@@ -110,3 +115,14 @@ export function daysBoard315(g, u) {
   g.fillStyle = 'rgba(220,240,255,0.9)'; g.beginPath(); g.roundRect(bx - 34, by + 210, 68, 120, 22); g.fill(); stroke(g, 8);
   const dy = (u * 2.6) % 1; g.fillStyle = '#8FD0F5'; ell(g, bx, by + 240 + 70 * dy, 9, 14); g.fill();
   g.strokeStyle = 'rgba(190,225,245,0.9)'; g.lineWidth = 9; g.beginPath(); g.moveTo(bx, by + 330); g.bezierCurveTo(bx, by + 520, bx - 60, by + 640, bx - 140, by + 760); g.stroke(); }
+
+// ---------- overlay: a vanity drawer pulled open toward the camera, tiny scissors inside (plate px; cx, y = the counter front; r = the person's head radius; k 0..1 = how far open) ----------
+export function drawerFx315(g, cx, y, r, k) {
+  if (k <= 0) return; const W = 3.6 * r, H = 0.9 * r, d = 0.8 * r * k;
+  g.save(); g.lineJoin = 'round';
+  g.beginPath(); g.moveTo(cx - W / 2, y); g.lineTo(cx + W / 2, y); g.lineTo(cx + W / 2 + 0.25 * r, y + d); g.lineTo(cx - W / 2 - 0.25 * r, y + d); g.closePath(); g.fillStyle = '#3B2A22'; g.fill(); stroke(g, 0.05 * r);   // the dark inside
+  g.fillStyle = '#E6EAF0'; g.strokeStyle = INK; g.lineWidth = 0.04 * r; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(cx - 0.2 * r, y + 0.35 * d); g.lineTo(cx + 0.9 * r, y + 0.2 * d + s * 0.1 * r); g.lineTo(cx + 0.95 * r, y + 0.25 * d + s * 0.05 * r); g.lineTo(cx - 0.1 * r, y + 0.4 * d + s * 0.05 * r); g.closePath(); g.fill(); g.stroke(); }
+  g.fillStyle = '#F2812C'; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(cx - 0.5 * r, y + 0.4 * d + s * 0.12 * r, 0.22 * r, 0.14 * r, 0, 0, 7); g.fill(); g.stroke(); }
+  g.beginPath(); g.roundRect(cx - (W + 0.5 * r) / 2, y + d, W + 0.5 * r, H, 0.08 * r); g.fillStyle = '#B07A4A'; g.fill(); stroke(g, 0.05 * r);   // the drawer front
+  g.beginPath(); g.roundRect(cx - 0.45 * r, y + d + 0.3 * H, 0.9 * r, 0.16 * r, 0.08 * r); g.fillStyle = '#D9DEE6'; g.fill(); stroke(g, 0.035 * r);
+  g.restore(); }
