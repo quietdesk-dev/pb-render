@@ -1,0 +1,622 @@
+{
+ "s332_001": {
+  "start": 0.0,
+  "end": 3.645,
+  "onsets": [],
+  "text": "This guy scared his sister, and it went horribly wrong. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "scared",
+    0.526,
+    0.801
+   ],
+   [
+    "his",
+    0.826,
+    0.926
+   ],
+   [
+    "sister,",
+    1.001,
+    1.326
+   ],
+   [
+    "and",
+    1.376,
+    1.451
+   ],
+   [
+    "it",
+    1.476,
+    1.526
+   ],
+   [
+    "went",
+    1.576,
+    1.701
+   ],
+   [
+    "horribly",
+    1.776,
+    2.176
+   ],
+   [
+    "wrong.",
+    2.226,
+    2.56
+   ],
+   [
+    "Here's",
+    2.851,
+    3.101
+   ],
+   [
+    "why.",
+    3.176,
+    3.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s332_002": {
+  "start": 3.645,
+  "end": 5.975,
+  "onsets": [],
+  "text": "He's bored, so he waits behind the hallway door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.751,
+    3.901
+   ],
+   [
+    "bored,",
+    3.976,
+    4.276
+   ],
+   [
+    "so",
+    4.326,
+    4.426
+   ],
+   [
+    "he",
+    4.451,
+    4.526
+   ],
+   [
+    "waits",
+    4.576,
+    4.81
+   ],
+   [
+    "behind",
+    4.876,
+    5.151
+   ],
+   [
+    "the",
+    5.176,
+    5.226
+   ],
+   [
+    "hallway",
+    5.276,
+    5.651
+   ],
+   [
+    "door.",
+    5.701,
+    5.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s332_003": {
+  "start": 5.975,
+  "end": 8.825,
+  "onsets": [],
+  "text": "His sister walks past with a full glass of juice.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    6.326,
+    6.426
+   ],
+   [
+    "sister",
+    6.476,
+    6.726
+   ],
+   [
+    "walks",
+    6.776,
+    7.01
+   ],
+   [
+    "past",
+    7.101,
+    7.451
+   ],
+   [
+    "with",
+    7.476,
+    7.576
+   ],
+   [
+    "a",
+    7.601,
+    7.651
+   ],
+   [
+    "full",
+    7.726,
+    7.901
+   ],
+   [
+    "glass",
+    7.951,
+    8.251
+   ],
+   [
+    "of",
+    8.276,
+    8.351
+   ],
+   [
+    "juice.",
+    8.426,
+    8.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s332_004": {
+  "start": 8.825,
+  "end": 13.085,
+  "onsets": [],
+  "text": "He leaps out, she jumps, trips on the kitchen rug, and lands on her arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.176,
+    9.251
+   ],
+   [
+    "leaps",
+    9.301,
+    9.551
+   ],
+   [
+    "out,",
+    9.601,
+    9.826
+   ],
+   [
+    "she",
+    9.901,
+    9.976
+   ],
+   [
+    "jumps,",
+    10.051,
+    10.426
+   ],
+   [
+    "trips",
+    10.501,
+    10.776
+   ],
+   [
+    "on",
+    10.826,
+    10.926
+   ],
+   [
+    "the",
+    10.926,
+    10.976
+   ],
+   [
+    "kitchen",
+    11.026,
+    11.326
+   ],
+   [
+    "rug,",
+    11.376,
+    11.626
+   ],
+   [
+    "and",
+    11.676,
+    11.751
+   ],
+   [
+    "lands",
+    11.801,
+    12.076
+   ],
+   [
+    "on",
+    12.151,
+    12.201
+   ],
+   [
+    "her",
+    12.226,
+    12.301
+   ],
+   [
+    "arm.",
+    12.376,
+    12.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s332_005": {
+  "start": 13.085,
+  "end": 16.055,
+  "onsets": [],
+  "text": "Crack! A sharp pain shoots up her arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Crack!",
+    13.151,
+    13.49
+   ],
+   [
+    "A",
+    14.227,
+    14.277
+   ],
+   [
+    "sharp",
+    14.352,
+    14.59
+   ],
+   [
+    "pain",
+    14.727,
+    15.052
+   ],
+   [
+    "shoots",
+    15.127,
+    15.377
+   ],
+   [
+    "up",
+    15.402,
+    15.502
+   ],
+   [
+    "her",
+    15.527,
+    15.652
+   ],
+   [
+    "arm.",
+    15.702,
+    16.052
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s332_006": {
+  "start": 16.055,
+  "end": 17.885,
+  "onsets": [],
+  "text": "He freezes, then calls their mom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.127,
+    16.202
+   ],
+   [
+    "freezes,",
+    16.277,
+    16.752
+   ],
+   [
+    "then",
+    16.802,
+    16.952
+   ],
+   [
+    "calls",
+    17.027,
+    17.302
+   ],
+   [
+    "their",
+    17.352,
+    17.477
+   ],
+   [
+    "mom.",
+    17.527,
+    17.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s332_007": {
+  "start": 17.885,
+  "end": 20.895,
+  "onsets": [],
+  "text": "At the ER, the X-ray shows a broken arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.327,
+    18.402
+   ],
+   [
+    "the",
+    18.427,
+    18.527
+   ],
+   [
+    "ER,",
+    18.602,
+    19.077
+   ],
+   [
+    "the",
+    19.127,
+    19.227
+   ],
+   [
+    "X-ray",
+    19.302,
+    19.777
+   ],
+   [
+    "shows",
+    19.852,
+    20.052
+   ],
+   [
+    "a",
+    20.077,
+    20.102
+   ],
+   [
+    "broken",
+    20.152,
+    20.527
+   ],
+   [
+    "arm.",
+    20.577,
+    20.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s332_008": {
+  "start": 20.895,
+  "end": 24.195,
+  "onsets": [],
+  "text": "She gets a bright cast, and he carries her backpack for a month.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    21.277,
+    21.352
+   ],
+   [
+    "gets",
+    21.402,
+    21.577
+   ],
+   [
+    "a",
+    21.577,
+    21.677
+   ],
+   [
+    "bright",
+    21.677,
+    21.91
+   ],
+   [
+    "cast,",
+    22.027,
+    22.352
+   ],
+   [
+    "and",
+    22.402,
+    22.477
+   ],
+   [
+    "he",
+    22.502,
+    22.577
+   ],
+   [
+    "carries",
+    22.627,
+    22.952
+   ],
+   [
+    "her",
+    22.977,
+    23.052
+   ],
+   [
+    "backpack",
+    23.102,
+    23.552
+   ],
+   [
+    "for",
+    23.602,
+    23.702
+   ],
+   [
+    "a",
+    23.702,
+    23.802
+   ],
+   [
+    "month.",
+    23.802,
+    24.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s332_009": {
+  "start": 24.195,
+  "end": 28.54,
+  "onsets": [],
+  "text": "A week later, she jumps out of the closet and yells boo. He screams louder.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    24.492,
+    24.652
+   ],
+   [
+    "week",
+    24.652,
+    24.852
+   ],
+   [
+    "later,",
+    24.902,
+    25.177
+   ],
+   [
+    "she",
+    25.252,
+    25.327
+   ],
+   [
+    "jumps",
+    25.377,
+    25.652
+   ],
+   [
+    "out",
+    25.702,
+    25.752
+   ],
+   [
+    "of",
+    25.802,
+    25.827
+   ],
+   [
+    "the",
+    25.852,
+    25.902
+   ],
+   [
+    "closet",
+    25.952,
+    26.377
+   ],
+   [
+    "and",
+    26.427,
+    26.502
+   ],
+   [
+    "yells",
+    26.552,
+    26.852
+   ],
+   [
+    "boo.",
+    26.927,
+    27.21
+   ],
+   [
+    "He",
+    27.502,
+    27.577
+   ],
+   [
+    "screams",
+    27.627,
+    28.027
+   ],
+   [
+    "louder.",
+    28.077,
+    28.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
