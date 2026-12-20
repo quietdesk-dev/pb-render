@@ -83,8 +83,8 @@ export default function spec() {
   const KW = 'kitchen_b', q10 = seated(KW, 'seatHip', 'hero', 'pose', { pose: 'shrug', at: 0.15, hold: 1.2, ex: 'worried' }, 1), p10 = q10.p, z10 = X.headZ(p10, 360);
   X.shot(KW, c9, c10, { label: "10 he can't remember falling (kitchen, shrug)", cam: push(c9, c10, p10.hx + 0.2 * p10.r, p10.hy + 1.6 * p10.r, z10 * 0.97),
     people: [{ ...X.who('me', p10, [[c9, 'pose', q10.o]]), yaw: 0.25 }] });
-  // ---------- V11 "so his mom takes him" (car_s, driver profile): mom drives, both hands on the wheel, worried (car_d's front view hid both hands under the dash) ----------
-  const CDd = 'car_s', qD = sit(CDd, carDriver(X, CDd, 'mom', 1, { steer: 0.1, ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 400), gX = pt(CDd, 'gripL')[0];
+  // ---------- V11 "so his mom takes him" (car_s, driver profile): mom drives, both hands on the wheel, worried (car_d's front view hid both hands under the dash; the wheel turned ~18 deg so the lower hand clears the console) ----------
+  const CDd = 'car_s', qD = sit(CDd, carDriver(X, CDd, 'mom', 1, { steer: [[0, -0.3], [1.6, -0.36], [2.6, -0.3]], ex: 'worried' })), pD = qD.p, zD = X.headZ(pD, 430), gX = pt(CDd, 'gripL')[0];
   X.shot(CDd, c10, c11, { label: '11 his mom takes him (driving, hands on the wheel)', cam: push(c10, c11, (pD.hx + gX) / 2, pD.hy + 0.9 * pD.r, zD * 0.97, 1.04),
     people: [X.who('mom', pD, [[c10 - 1, qD.act, qD.o]])], fore: [layer(CDd, 'console')] });
   // ---------- V12 "to the ER." (car_p, passenger): hands in his lap, dizzy head sway ----------
