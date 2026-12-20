@@ -35,6 +35,10 @@ export function crackRing(g, r, t) {
   const c = bones(g, k, '#EAF4FF'); crackMark(g, c[0] + 18 * k, c[1] + 3 * k, k, grow); g.restore();
   g.fillStyle = '#FF4A3A'; g.beginPath(); g.arc(r * 0.62, -r * 0.62, 5 * k * (1 + 0.1 * sin(t * 5)), 0, 7); g.fill();
 }
+export function filmRing(g, r, t) {
+  g.fillStyle = '#0E2A4A'; g.fillRect(-r, -r, 2 * r, 2 * r); const k = r / 150;
+  g.save(); g.translate(-20 * k, -2 * k); footPath(g, k); g.fillStyle = 'rgba(70,130,190,0.35)'; g.fill(); g.lineWidth = 5 * k; g.strokeStyle = '#7FB6E8'; g.stroke(); bones(g, k, '#EAF4FF'); g.restore();
+}
 // ---------- ring 2: the front of the foot aches (skin foot, throb waves at the front) ----------
 export function acheRing(g, r, t) {
   g.fillStyle = '#FFF4D6'; g.fillRect(-r, -r, 2 * r, 2 * r); const k = r / 150, pul = 0.5 + 0.5 * sin(t * 6);
