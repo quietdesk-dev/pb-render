@@ -1,0 +1,602 @@
+{
+ "s295_001": {
+  "start": 0.0,
+  "end": 3.575,
+  "onsets": [],
+  "text": "This girl caught a falling knife and needed surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.44
+   ],
+   [
+    "caught",
+    0.501,
+    0.651
+   ],
+   [
+    "a",
+    0.676,
+    0.701
+   ],
+   [
+    "falling",
+    0.801,
+    1.176
+   ],
+   [
+    "knife",
+    1.226,
+    1.526
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "needed",
+    1.701,
+    1.976
+   ],
+   [
+    "surgery.",
+    2.051,
+    2.55
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s295_002": {
+  "start": 3.575,
+  "end": 6.795,
+  "onsets": [],
+  "text": "She's making a sandwich, and the knife slides off the counter.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    3.901,
+    4.026
+   ],
+   [
+    "making",
+    4.076,
+    4.326
+   ],
+   [
+    "a",
+    4.351,
+    4.401
+   ],
+   [
+    "sandwich,",
+    4.476,
+    4.976
+   ],
+   [
+    "and",
+    5.026,
+    5.101
+   ],
+   [
+    "the",
+    5.126,
+    5.176
+   ],
+   [
+    "knife",
+    5.226,
+    5.476
+   ],
+   [
+    "slides",
+    5.551,
+    5.976
+   ],
+   [
+    "off",
+    6.026,
+    6.176
+   ],
+   [
+    "the",
+    6.201,
+    6.251
+   ],
+   [
+    "counter.",
+    6.301,
+    6.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s295_003": {
+  "start": 6.795,
+  "end": 9.755,
+  "onsets": [],
+  "text": "Without thinking, she grabs it, right by the blade.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Without",
+    7.176,
+    7.476
+   ],
+   [
+    "thinking,",
+    7.526,
+    7.876
+   ],
+   [
+    "she",
+    7.951,
+    8.026
+   ],
+   [
+    "grabs",
+    8.076,
+    8.451
+   ],
+   [
+    "it,",
+    8.501,
+    8.58
+   ],
+   [
+    "right",
+    8.726,
+    8.91
+   ],
+   [
+    "by",
+    8.976,
+    9.101
+   ],
+   [
+    "the",
+    9.126,
+    9.176
+   ],
+   [
+    "blade.",
+    9.226,
+    9.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s295_004": {
+  "start": 9.755,
+  "end": 13.065,
+  "onsets": [],
+  "text": "The cut is deep, and one finger won't bend anymore.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.026,
+    10.101
+   ],
+   [
+    "cut",
+    10.151,
+    10.326
+   ],
+   [
+    "is",
+    10.376,
+    10.476
+   ],
+   [
+    "deep,",
+    10.551,
+    10.826
+   ],
+   [
+    "and",
+    10.901,
+    10.976
+   ],
+   [
+    "one",
+    11.026,
+    11.201
+   ],
+   [
+    "finger",
+    11.276,
+    11.576
+   ],
+   [
+    "won't",
+    11.626,
+    11.826
+   ],
+   [
+    "bend",
+    11.876,
+    12.126
+   ],
+   [
+    "anymore.",
+    12.151,
+    12.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s295_005": {
+  "start": 13.065,
+  "end": 16.545,
+  "onsets": [],
+  "text": "At the ER, doctors find the blade cut the cord that bends it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    13.352,
+    13.427
+   ],
+   [
+    "the",
+    13.452,
+    13.552
+   ],
+   [
+    "ER,",
+    13.602,
+    14.027
+   ],
+   [
+    "doctors",
+    14.102,
+    14.552
+   ],
+   [
+    "find",
+    14.602,
+    14.827
+   ],
+   [
+    "the",
+    14.852,
+    14.902
+   ],
+   [
+    "blade",
+    14.952,
+    15.24
+   ],
+   [
+    "cut",
+    15.302,
+    15.44
+   ],
+   [
+    "the",
+    15.552,
+    15.602
+   ],
+   [
+    "cord",
+    15.652,
+    15.952
+   ],
+   [
+    "that",
+    15.977,
+    16.052
+   ],
+   [
+    "bends",
+    16.102,
+    16.402
+   ],
+   [
+    "it.",
+    16.452,
+    16.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s295_006": {
+  "start": 16.545,
+  "end": 19.335,
+  "onsets": [],
+  "text": "Surgeons stitch the two ends back together.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Surgeons",
+    17.027,
+    17.452
+   ],
+   [
+    "stitch",
+    17.527,
+    17.802
+   ],
+   [
+    "the",
+    17.852,
+    17.902
+   ],
+   [
+    "two",
+    17.977,
+    18.152
+   ],
+   [
+    "ends",
+    18.202,
+    18.402
+   ],
+   [
+    "back",
+    18.452,
+    18.62
+   ],
+   [
+    "together.",
+    18.727,
+    19.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s295_007": {
+  "start": 19.335,
+  "end": 22.805,
+  "onsets": [],
+  "text": "Her hand goes in a splint for months, so no texting with that hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    19.402,
+    19.477
+   ],
+   [
+    "hand",
+    19.527,
+    19.777
+   ],
+   [
+    "goes",
+    19.827,
+    20.077
+   ],
+   [
+    "in",
+    20.127,
+    20.177
+   ],
+   [
+    "a",
+    20.202,
+    20.227
+   ],
+   [
+    "splint",
+    20.277,
+    20.527
+   ],
+   [
+    "for",
+    20.577,
+    20.702
+   ],
+   [
+    "months,",
+    20.777,
+    21.102
+   ],
+   [
+    "so",
+    21.177,
+    21.277
+   ],
+   [
+    "no",
+    21.327,
+    21.5
+   ],
+   [
+    "texting",
+    21.577,
+    21.952
+   ],
+   [
+    "with",
+    21.977,
+    22.077
+   ],
+   [
+    "that",
+    22.102,
+    22.252
+   ],
+   [
+    "hand.",
+    22.302,
+    22.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s295_008": {
+  "start": 22.805,
+  "end": 25.795,
+  "onsets": [],
+  "text": "Back home, she finally checks on her sandwich.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    23.077,
+    23.302
+   ],
+   [
+    "home,",
+    23.352,
+    23.677
+   ],
+   [
+    "she",
+    23.752,
+    23.827
+   ],
+   [
+    "finally",
+    23.902,
+    24.302
+   ],
+   [
+    "checks",
+    24.377,
+    24.627
+   ],
+   [
+    "on",
+    24.652,
+    24.727
+   ],
+   [
+    "her",
+    24.752,
+    24.827
+   ],
+   [
+    "sandwich.",
+    24.902,
+    25.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s295_009": {
+  "start": 25.795,
+  "end": 28.16,
+  "onsets": [],
+  "text": "The dog ate it. And he licked the knife clean.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.852,
+    25.902
+   ],
+   [
+    "dog",
+    25.952,
+    26.227
+   ],
+   [
+    "ate",
+    26.277,
+    26.452
+   ],
+   [
+    "it.",
+    26.502,
+    26.56
+   ],
+   [
+    "And",
+    26.827,
+    26.902
+   ],
+   [
+    "he",
+    26.927,
+    27.002
+   ],
+   [
+    "licked",
+    27.052,
+    27.14
+   ],
+   [
+    "the",
+    27.277,
+    27.327
+   ],
+   [
+    "knife",
+    27.377,
+    27.6
+   ],
+   [
+    "clean.",
+    27.677,
+    28.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
