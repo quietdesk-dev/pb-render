@@ -75,11 +75,11 @@ export default function spec() {
     fore: [layer(CV, 'dash'), carPovHands(CV, { t0: tS, sleeve: CAST.hero.top, shake: 0.3 }), rear, bang] });
   // ---------- 6 "In the ER, doctors find a broken arm and a concussion." (er_adult_b): she lies in bed, the doctor beside; a ring shows the broken arm bone ----------
   const EB = 'er_adult_b', o9 = PS('lieBed', { ex: 'pain' }), o9d = PS('talk', { beats: [0.3, 1.1, 1.9], ex: 'focus' }), pp = X.place(EB, 'head', 'hero', 'sw324', o9, 0.25, 1), pd = X.place(EB, 'doc', 'doc', 'sw324', o9d, 0.25, 1);
-  const zD = min(X.headZ(pp, 400), 1080 / (abs(pp.hx - pd.hx) + 3.0 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r;
+  const zD = min(X.headZ(pp, 400), 1080 / (abs(pp.hx - pd.hx) + 3.0 * pd.r)), cxD = (pp.hx + pd.hx) / 2, cyD = (pp.hy + pd.hy) / 2 + 0.6 * pd.r; const ct = cc(pp.hx - 0.2 * pp.r, pp.hy + 0.9 * pp.r, zD * 1.5);
   X.shot(EB, c6, c7, { label: '6 in the ER doctors find a broken arm and a concussion (in bed, the doctor beside; a ring shows the broken arm bone)',
-    cam: X.KC(c6, [[c6, cxD, cyD, zD], [tB - 0.02, cxD, cyD, zD * 1.03], [tB + 0.25, pp.hx - 0.2 * pp.r, pp.hy + 0.9 * pp.r, zD * 1.5], [c7, pp.hx - 0.2 * pp.r, pp.hy + 0.9 * pp.r, zD * 1.54]]),
+    cam: X.KC(c6, [[c6, cxD, cyD, zD], [tB - 0.02, cxD, cyD, zD * 1.03], [tB + 0.25, ...ct], [c7, ct[0], ct[1], ct[2] * 1.03]]),
     people: [X.who('doc', pd, [[c6 - 1, 'sw324', o9d]], { clipBelow: pt(EB, 'bedEdge')[1] }), { ...X.who('me', pp, [[c6 - 1, 'sw324', o9]], { clipBelow: pp.hy + pp.r * 0.95 }), front: true }],
-    fore: [layer(EB, 'mid'), zoomAt(pp, 'sw324', o9, c6 - 1, B.ringArm, { on: tB, rk: 1.2, dxk: 2.2, dyk: 0.2, joint: 'Hd', others: [pd], dir: 1, cam: [pp.hx - 0.2 * pp.r, zD * 1.5] })] });
+    fore: [layer(EB, 'mid'), zoomAt(pp, 'sw324', o9, c6 - 1, B.ringArm, { on: tB, rk: 1.2, dxk: 2.2, dyk: 0.2, joint: 'Hd', others: [pd], dir: 1, cam: [ct[0], ct[2] * 1.03] })] });
   // ---------- 7 [board] "At highway speed, five seconds is a whole football field." ----------
   X.board(B.fieldBoard, c7, c8, { label: '7 board: a football field from above, a car crosses it in five seconds', bg: '#1B4A2C', diagram: false, cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
   // ---------- 8 "She leaves with a cast, and her phone doesn't have a scratch." (hosp_h): she walks out, her arm in a sling/cast; a ring shows the phone without a scratch ----------
