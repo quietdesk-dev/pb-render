@@ -1,10 +1,10 @@
 // kit/wide/v3l304.js (W7n 12-20, K2/K3): s304 "What If You Walked Barefoot on Hot Pavement". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face/dx), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice, no two boards in a row, objects have no faces. Models: v3l311.js (girl hero, clinic, walk), v3l301.js (two shots per line), v3l320.js.
 // Hero = a TEEN-ish girl (girlC, bare legs in shorts, BAREFOOT = foot colour = her skin). street_a/b/c are ONE place family: never cut street -> street.
-// Shots (who: pose): 1a street_c hero walk (frame 0, feet in view) | 1b bed_teen_a hero sitChair (flash) | 2a car_ps_lot hero holdUp flip-flops | 2b street_a hero stand |
-//   3a board heat | 3b street_b hero shocked | 4a field_a hero handsOnHead | 4b street_c hero cheer (hop) | 5a yard_b stranger holdUp jacket + hero winceHand | 5b street_b hero stand on the jacket |
+// Shots (who: pose): 1a street_c hero walk (frame 0, feet in view) | 1b bed_teen_a hero sitChair (flash) | 2a car_ps_lot hero winceHand | 2b street_a hero stand |
+//   3a board heat | 3b street_b hero shocked | 4a field_a hero handsOnHead | 4b street_c hero cheer (hop) | 5a yard_b stranger shrug + jacket falls | 5b street_b hero stand on the jacket |
 //   6a bed_teen_b hero lieBed | 6b board blistered soles | 7a clinic_c hero sitChair + doc talk (seated) | 7b board stove | 8a living_a hero sitCouch | 8b hosp_h hero crutches walk |
-//   9a yard_a hero stand + friend + snow boots | 9b yard_w hero shrug BIG in snow boots + friend shocked (the punchline).
+//   9a yard_a hero holdCup (seated) | 9b yard_w hero shrug BIG in snow boots + friend shocked (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, standOn, ACTIONS, CAST, INK } from '../lib/short.js';
 import { REAL_CAST, SKIN } from '../lib/real.js';
 import * as B from '../lib/boards304.js';
@@ -40,8 +40,8 @@ export default function spec() {
   const BE = 'bed_teen_a', o2 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), q2 = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw304', o2, 1), p2 = q2.p, z2 = X.headZ(p2, 400);
   X.shot(BE, c1, c2, { label: '1b her feet got burned (flash-forward: on the bed edge, a pained face)', cam: push(c1, c2, p2.hx + 0.1 * p2.r, p2.hy + 1.2 * p2.r, z2 * 0.95, 1.05), people: [X.who('me', p2, [[c1 - 1, 'sw304', q2.o]])], fore: [layer(BE, 'mid')] });
   // ---------- 2a "She hops out of the car" (car_ps_lot): in the passenger seat she holds up her flip-flops ----------
-  const CP = 'car_ps_lot', o3 = PS('holdUp', { prop: 'flip304', at: 0.2, ex: 'worried' }), q3 = sit(CP, carRider(X, CP, 'hero', 1, 'sw304', o3)), p3 = q3.p, z3 = X.headZ(p3, 400);
-  X.shot(CP, c2, c2b, { label: '2a she hops out of the car (parking-lot car, she holds her flip-flops up, no shoes on)', cam: push(c2, c2b, p3.hx + 0.1 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.96, 1.05), people: [X.who('me', p3, [[c2 - 1, 'sw304', q3.o]])] });
+  const CP = 'car_ps_lot', o3 = PS('winceHand', { at: 0.2, ex: 'worried' }), q3 = sit(CP, carRider(X, CP, 'hero', 1, 'sw304', o3)), p3 = q3.p, z3 = X.headZ(p3, 400);
+  X.shot(CP, c2, c2b, { label: '2a she hops out of the car (parking-lot car, she winces, shoes off)', cam: push(c2, c2b, p3.hx + 0.1 * p3.r, p3.hy + 1.3 * p3.r, z3 * 0.96, 1.05), people: [X.who('me', p3, [[c2 - 1, 'sw304', q3.o]])] });
   // ---------- 2b "at a baking parking lot, no shoes on." (street_a, behind the hood): she stands, looking worried ----------
   const SA = 'street_a', o4 = PS('stand', { ex: 'worried' }), p4 = standOn(X, SA, 'hood', 'hero', 'sw304', o4, 1), z4 = X.headZ(p4, 430);
   X.shot(SA, c2b, c3, { label: '2b at a baking parking lot (street_a, behind the car hood, standing, worried)', cam: push(c2b, c3, p4.hx + 0.4 * p4.r, p4.hy + 1.2 * p4.r, z4 * 0.97, 1.05), people: [X.who('me', p4, [[c2b - 1, 'sw304', o4]])], fore: [layer(SA, 'car')] });
@@ -54,19 +54,19 @@ export default function spec() {
   const FD = 'field_a', o6 = PS('handsOnHead', { at: 0.1, ex: 'shocked' }), p6 = standOn(X, FD, 'field', 'hero', 'sw304', o6, -1), z6 = X.headZ(p6, 400);
   X.shot(FD, c4, c4b, { label: '4a she yelps (field: hands on her head)', cam: push(c4, c4b, p6.hx + 0.2 * p6.r, p6.hy + 1.5 * p6.r, z6 * 0.97, 1.05), people: [X.who('me', p6, [[c4 - 1, 'sw304', o6]])] });
   // ---------- 4b "and hops from one foot to the other." (street_c, the curb): she hops, fists up ----------
-  const o7 = PS('cheer', { ex: 'worried' }), p7 = standOn(X, SC, 'curb', 'hero', 'sw304', o7, 1), z7 = X.headZ(p7, 400);
-  X.shot(SC, c4b, c5, { label: '4b hops from one foot to the other (street_c at the curb: she hops, fists up)', cam: push(c4b, c5, p7.hx + 0.1 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05), people: [X.who('me', p7, [[c4b - 1, 'sw304', { ...o7, still: 1 }]])] });
-  // ---------- 5a "A stranger drops his jacket" (yard_b): a man holds out a jacket, she holds a hand up, wincing ----------
-  const YB = 'yard_b', o8 = PS('winceHand', { at: 0.1, ex: 'worried' }), o8m = PS('holdUp', { prop: 'jacket304', at: 0.2, ex: 'curious' }), p8 = standOn(X, YB, 'cook', 'hero', 'sw304', o8, 1), p8m = slide(standOn(X, YB, 'cook', 'man', 'sw304', o8m, 1), -3.0 * p8.r);
-  const z8 = min(X.headZ(p8, 330), 1080 / (abs(p8.hx - p8m.hx) + 4.4 * p8.r)), cx8 = (p8.hx + p8m.hx) / 2;
-  X.shot(YB, c5, c5b, { label: '5a a stranger drops his jacket (yard_b: the man holds out a jacket, she holds a hand up)', cam: push(c5, c5b, cx8, p8.hy + 1.5 * p8.r, z8 * 0.97, 1.04),
-    people: [X.who('man', p8m, [[c5 - 1, 'sw304', o8m]]), X.who('me', p8, [[c5 - 1, 'sw304', o8]])] });
+  const o7 = PS('cheer', { ex: 'worried' }), p7 = standOn(X, SC, 'stroll', 'hero', 'sw304', o7, -1), z7 = X.headZ(p7, 400);
+  X.shot(SC, c4b, c5, { label: '4b hops from one foot to the other (street_c on the sidewalk: she hops, fists up)', cam: push(c4b, c5, p7.hx + 0.1 * p7.r, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05), people: [X.who('me', p7, [[c4b - 1, 'sw304', { ...o7, still: 1 }]])] });
+  // ---------- 5a "A stranger drops his jacket" (yard_b): a man holds his hands out, palms up, and his jacket falls past him ----------
+  const YB = 'yard_b', o8m = PS('shrug', { at: 0.1, hold: 3, ex: 'curious' }), p8m = standOn(X, YB, 'cook', 'man', 'sw304', o8m, 1), z8 = X.headZ(p8m, 360), tJ = w(5, 'drops') - 0.1;
+  const jacketShape = (g, r) => { g.beginPath(); g.ellipse(0, 0, 2.3 * r, 0.62 * r, 0, 0, 7); g.fillStyle = '#26407E'; g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
+    for (const s of [-1, 1]) { g.beginPath(); g.ellipse(s * 2.4 * r, 0.1 * r, 0.9 * r, 0.3 * r, s * 0.25, 0, 7); g.fillStyle = '#26407E'; g.fill(); g.stroke(); }
+    g.strokeStyle = '#E8E4D8'; g.lineWidth = 5; g.beginPath(); g.moveTo(0, -0.5 * r); g.lineTo(0, 0.55 * r); g.stroke(); };
+  const fall = (g, a, b, t) => { const k = (t - tJ) / 0.5; if (k <= 0 || k > 1.2) return; const r = p8m.r * 0.42, y = p8m.hy + 1.7 * p8m.r + 4.2 * p8m.r * k * k; g.save(); g.translate(p8m.hx + 1.55 * p8m.r, y); g.rotate(1.2 * k); jacketShape(g, r); g.restore(); };
+  X.shot(YB, c5, c5b, { label: '5a a stranger drops his jacket (yard_b: the man holds his hands out and a navy jacket falls past him)', cam: push(c5, c5b, p8m.hx + 0.5 * p8m.r, p8m.hy + 1.5 * p8m.r, z8 * 0.97, 1.04),
+    people: [X.who('man', p8m, [[c5 - 1, 'sw304', o8m]])], fore: [fall] });
   // ---------- 5b "on the ground so she can stand on it." (street_b, wide): she stands on the jacket on the ground, relieved ----------
   const o9 = PS('stand', { ex: 'happy' }), p9 = standOn(X, SB, 'curb', 'hero', 'sw304', o9, 1), z9 = min(X.headZ(p9, 280), 1760 / (pt(SB, 'curbFeet')[1] - p9.hy + 2.4 * p9.r)), ft9 = pt(SB, 'curbFeet')[1];
-  const jacket = (g, a, b, t) => { const k = ss((t - c5b - 0.15) / 0.25); if (k <= 0) return; const r = p9.r, cx = p9.hx, cy = ft9 + 0.1 * r; g.save(); g.translate(cx, cy); g.scale(k, k);
-    g.beginPath(); g.ellipse(0, 0, 2.3 * r, 0.62 * r, 0, 0, 7); g.fillStyle = '#26407E'; g.fill(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
-    for (const s of [-1, 1]) { g.beginPath(); g.ellipse(s * 2.4 * r, 0.1 * r, 0.9 * r, 0.3 * r, s * 0.25, 0, 7); g.fillStyle = '#26407E'; g.fill(); g.stroke(); }
-    g.strokeStyle = '#E8E4D8'; g.lineWidth = 5; g.beginPath(); g.moveTo(0, -0.5 * r); g.lineTo(0, 0.55 * r); g.stroke(); g.restore(); };
+  const jacket = (g, a, b, t) => { const k = ss((t - c5b - 0.15) / 0.25); if (k <= 0) return; g.save(); g.translate(p9.hx, ft9 + 0.1 * p9.r); g.scale(k, k); jacketShape(g, p9.r); g.restore(); };
   X.shot(SB, c5b, c6, { label: '5b she stands on the jacket on the ground (street_b wide, bare feet on the jacket, relieved)', cam: push(c5b, c6, p9.hx, (p9.hy - 1.3 * p9.r + ft9 + 0.5 * p9.r) / 2, z9 * 0.97, 1.03), people: [X.who('me', p9, [[c5b - 1, 'sw304', o9]])], fore: [jacket] });
   // ---------- 6a "By night, big blisters cover" (bed_teen_b): in bed, shoulders + arms above the blanket, wincing ----------
   const BB = 'bed_teen_b', o10 = PS('lieBed', { ex: 'worried' }), p10 = X.place(BB, 'lieHead', 'hero', 'sw304', o10, 0.25, 1), z10 = X.headZ(p10, 420);
@@ -87,20 +87,17 @@ export default function spec() {
   // ---------- 8b "on crutches." (hosp_h): crutches under both arms, swinging down the corridor ----------
   const HH = 'hosp_h', o13 = PS('crutches', { walk: 1, rate: 0.5, ex: 'determined' }), p13 = slide(standOn(X, HH, 'push', 'hero', 'sw304', o13, 1), 560), z13 = X.headZ(p13, 280);
   X.shot(HH, c8b, c9, { label: '8b on crutches (hosp_h corridor: swinging along on crutches)', cam: push(c8b, c9, p13.hx + 0.8 * p13.r, p13.hy + 2.6 * p13.r, z13 * 0.97, 1.05), people: [X.who('me', p13, [[c8b - 0.3, 'sw304', o13]])] });
-  // ---------- 9a "Next summer, she wears" (yard_a): the pool party, friends in swim tops, she walks up in her usual look ----------
-  const YA = 'yard_a', o14 = PS('stand', { ex: 'happy' }), p14 = standOn(X, YA, 'lawn', 'heroB', 'sw304', o14, 1), o14f = PS('wave', { at: 0.2, ex: 'happy' }), p14f = slide(standOn(X, YA, 'lawn', 'fr1', 'sw304', o14f, -1), -3.0 * p14.r);
-  const z14 = min(X.headZ(p14, 300), 1080 / (abs(p14.hx - p14f.hx) + 4.4 * p14.r)), cx14 = (p14.hx + p14f.hx) / 2;
-  X.shot(YA, c9, c9b, { label: '9a next summer at the pool party (yard_a: a friend waves, she stands in her snow boots)', cam: push(c9, c9b, cx14, p14.hy + 1.9 * p14.r, z14 * 0.97, 1.04),
-    people: [X.who('fr1', p14f, [[c9 - 1, 'sw304', o14f]]), X.who('me', p14, [[c9 - 1, 'sw304', o14]])] });
-  // ---------- 9b THE PUNCHLINE "snow boots to the pool party." (yard_w, the lawn): she is BIG, in snow boots on bare legs, deadpan; two friends stare ----------
-  const YW = 'yard_w', o15 = PS('shrug', { at: 0.1, hold: 3, ex: 'flat' }), o15f = PS('shocked', { at: 0.2, ex: 'shocked' }), o15g = PS('point', { at: 0.3, ex: 'shocked' });
-  const p15 = standOn(X, YW, 'lawn', 'heroB', 'sw304', o15, 1), ft15 = pt(YW, 'lawnFeet')[1];
-  const p15f = slide(standOn(X, YW, 'lawn', 'fr2', 'sw304', o15f, -1), -2.6 * p15.r), p15g = slide(standOn(X, YW, 'lawn', 'fr1', 'sw304', o15g, -1), 2.7 * p15.r);
-  const z15 = min(X.headZ(p15, 270), 1080 / (abs(p15g.hx - p15f.hx) + 3.6 * p15.r), 1700 / (ft15 - p15.hy + 2.4 * p15.r));
-  X.shot(YW, c9b, END, { label: '9b PUNCHLINE: snow boots to the pool party (yard_w lawn: she is big in snow boots on bare legs, two friends stare)', cam: push(c9b, END, (p15.hx + (p15f.hx + p15g.hx) / 2) / 2, (p15.hy - 1.2 * p15.r + ft15 + 0.2 * p15.r) / 2, z15 * 0.98, 1.03),
-    people: [X.who('fr2', p15f, [[c9b - 1, 'sw304', o15f]]), X.who('fr1', p15g, [[c9b - 1, 'sw304', o15g]]), X.who('me', p15, [[c9b - 1, 'sw304', o15]])] });
+  // ---------- 9a "Next summer, she wears" (yard_a): the pool party, she sits at the patio table with a cup, happy (the boots are under the table) ----------
+  const YA = 'yard_a', o14 = PS('holdCup', { seated: 1, furn: false, prop: 'cup', ex: 'happy' }), q14 = seated(YA, 'tblHip', 'heroB', 'sw304', o14, 1), p14 = q14.p, z14 = X.headZ(p14, 380);
+  X.shot(YA, c9, c9b, { label: '9a next summer at the pool party (yard_a: she sits at the patio table with a cup, happy)', cam: push(c9, c9b, p14.hx + 0.3 * p14.r, p14.hy + 1.5 * p14.r, z14 * 0.97, 1.04), people: [X.who('me', p14, [[c9 - 1, 'sw304', q14.o]])], fore: [layer(YA, 'patio')] });
+  // ---------- 9b THE PUNCHLINE "snow boots to the pool party." (yard_w, the lawn): she is BIG, in snow boots on bare legs, deadpan; a friend stares ----------
+  const YW = 'yard_w', o15 = PS('shrug', { at: 0.1, hold: 3, ex: 'flat' }), o15f = PS('shocked', { at: 0.2, ex: 'shocked' });
+  const p15 = standOn(X, YW, 'lawn', 'heroB', 'sw304', o15, 1), ft15 = pt(YW, 'lawnFeet')[1], p15f = slide(standOn(X, YW, 'lawn', 'fr2', 'sw304', o15f, -1), -2.5 * p15.r);
+  const z15 = min(X.headZ(p15, 320), 1080 / (abs(p15f.hx - p15.hx) + 4.2 * p15.r), 1840 / (ft15 - p15.hy + 1.6 * p15.r));
+  X.shot(YW, c9b, END, { label: '9b PUNCHLINE: snow boots to the pool party (yard_w lawn: she is big in snow boots on bare legs, a friend stares)', cam: push(c9b, END, (p15.hx + p15f.hx) / 2, (p15.hy - 1.3 * p15.r + ft15 + 0.2 * p15.r) / 2, z15 * 0.98, 1.03),
+    people: [X.who('fr2', p15f, [[c9b - 1, 'sw304', o15f]]), X.who('me', p15, [[c9b - 1, 'sw304', o15]])] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['barefoot', 'burned', 'baking', 'hotter', 'burns', 'yelps', 'hops', 'jacket', 'blisters', 'second-degree', 'stove', 'crutches', 'snow', 'boots'], yAt: (t) => (t >= c9b ? 1180 : 1480) });
+  X.caps({ em: ['barefoot', 'burned', 'baking', 'hotter', 'burns', 'yelps', 'hops', 'jacket', 'blisters', 'second-degree', 'stove', 'crutches', 'snow', 'boots'], yAt: (t) => (t >= c9b ? 1180 : 1480), px: 70 });
   X.sf(w(3, 'burns') - 0.05, 'pop', -12); X.sf(w(4, 'yelps') - 0.05, 'boing', -12); X.sf(w(6, 'blisters') - 0.05, 'pop', -12); X.sf(w(7, 'stove') - 0.05, 'ding', -12); X.sf(w(9, 'boots') - 0.05, 'boing', -12);
   return X.done({ music: { t0: 0, t1: c9b }, beds: [[c7, c7b, 'ward']] });
 }
