@@ -14,21 +14,22 @@ const HE = { ...REAL_CAST.guyE, hair: 'buzz', beard: null, s: 0.96 };   // a TEE
 CAST.hero = { ...HE, kind: 'hoodie', top: '#E0763A', pants: '#2F3A5A' };
 CAST.mom = { ...REAL_CAST.girlC, skin: HE.skin, hairCol: HE.hairCol, brow: HE.hairCol, hair: 'bob', age: 1, kind: 'jacket', top: '#B8478A', inner: '#F6E7D8', pants: '#34405A', s: 1.02 };   // family: his skin + hair, clearly older
 CAST.doc = { ...REAL_CAST.docA };
+const a2 = (x) => (x > 0 ? 1 : -1);
 const PS = (pose, o = {}) => ({ pose, ...o });
 // the wrapper: only face / head / lean; cross: 1 tucks the far leg behind the near one (the top leg is the overlay)
-ACTIONS.sw316 = (t, o = {}) => { const { sw = 0.2, hd = 0, ln = 0, cross = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1) + hd; P.lean += ln; if (cross && P.lF && P.lB) P.lB = P.lF.slice(); return P; };
+ACTIONS.sw316 = (t, o = {}) => { const { sw = 0.2, hd = 0, ln = 0, cross = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1) + hd; if (o.ticks) P.head += 0.2 * (ss((t - 0.5) / 0.06) - ss((t - 0.9) / 0.06) - ss((t - 1.1) / 0.06) + ss((t - 1.5) / 0.06)); P.lean += ln; if (cross && P.lF && P.lB) P.lB = P.lF.slice(); return P; };
 export default function spec() {
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   // the crossed top leg drawn on the seated hero (every frame follows the pose)
-  const crossFx = (q, t0) => (g, a, b, t) => { const u = t - t0, H = X.jointAt(q.p, q.act, u, q.o, 'H'), K = X.jointAt(q.p, q.act, u, q.o, 'KF'), A = X.jointAt(q.p, q.act, u, q.o, 'AF'); B.crossLeg(g, H, K, A, q.p.f, q.p.sc, CAST.hero, 1, q.o.sag || 0); };
+  const crossFx = (q, t0) => (g, a, b, t) => { const u = t - t0, H = X.jointAt(q.p, q.act, u, q.o, 'H'), K = X.jointAt(q.p, q.act, u, q.o, 'KF'), A = X.jointAt(q.p, q.act, u, q.o, 'AF'); B.crossLeg(g, H, K, A, q.p.f, q.p.sc, CAST.hero, 1, q.o.bob ? 0.45 + 0.45 * sin(u * 7) : (q.o.sag || 0)); };
   // ---- cut times (absolute seconds, on words) ----
   const c1 = w(1, 'stopped') - 0.05, c2 = L0(2), c2b = w(2, 'leg') - 0.05, c3 = L0(3), c3b = w(3, 'on') - 0.05, c4 = L0(4), c4b = w(4, 'foot') - 0.05, c5 = L0(5), tFall = w(5, 'trips') - 0.1, c6 = L0(6), c6b = w(6, 'him') - 0.05,
     c7 = L0(7), c7b = w(7, 'A') - 0.05, c8 = L0(8), c9 = L0(9), c9b = w(9, 'feet') - 0.05;
   // ---------- 1a FRAME 0 "This guy crossed his legs, and his foot" (living_a): on the couch, one leg crossed tight over the other ----------
-  const LA = 'living_a', o1 = PS('sitCouch', { seated: 1, furn: false, at: 0.1, ex: 'determined', sw: 0.5, cross: 1 }), q1 = seated(LA, 'couchHip', 'hero', 'sw316', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 360);
+  const LA = 'living_a', o1 = PS('sitCouch', { seated: 1, furn: false, at: 0.1, ex: 'determined', sw: 2.2, cross: 1, bob: 1 }), q1 = seated(LA, 'couchHip', 'hero', 'sw316', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 360);
   X.shot(LA, 0, c1, { label: '1a he crossed his legs (frame 0: on the couch, one leg crossed over the other)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 2.9 * p1.r, z1 * 0.97, 1.05),
     people: [X.who('me', p1, [[-1, 'sw316', q1.o]])], fore: [crossFx(q1, -1), layer(LA, 'table')] });
   // ---------- 1b "stopped working. Here's why." (bed_teen_a): on the bed edge, palms up, scared, staring at the dead foot ----------
@@ -41,7 +42,7 @@ export default function spec() {
   // ---------- 2b [board] "one leg crossed over the other, right on the knee." ----------
   X.board(B.legsDesk, c2b, c3, { label: '2b board: under the desk one leg crossed over the other, a red ring pulses on the knee', bg: '#1B5E7A', diagram: false, o: { pants: CAST.hero.pants }, cam: X.KC(c2b, [[c2b, 540, 960, 1.0], [c3, 540, 975, 1.05]], false) });
   // ---------- 3a "At home, he plays games on" (living_w): wide on the couch, crossed legs, thumbs on a phone ----------
-  const LW = 'living_w', o4 = PS('phone', { seated: 1, furn: false, at: 0.1, ex: 'focus', sw: 0.3, cross: 1 }), q4 = seated(LW, 'couchHip', 'hero', 'sw316', o4, 1), p4 = q4.p, z4 = X.headZ(p4, 300);
+  const LW = 'living_w', o4 = PS('phone', { seated: 1, furn: false, at: 0.1, ex: 'focus', sw: 1.2, cross: 1, bob: 1 }), q4 = seated(LW, 'couchHip', 'hero', 'sw316', o4, 1), p4 = q4.p, z4 = X.headZ(p4, 300);
   X.shot(LW, c3, c3b, { label: '3a at home he plays games on the couch (wide, crossed legs, on his phone)', cam: push(c3, c3b, p4.hx + 0.2 * p4.r, p4.hy + 2.6 * p4.r, z4 * 0.97, 1.05),
     people: [X.who('me', p4, [[c3 - 1, 'sw316', q4.o]])], fore: [crossFx(q4, c3 - 1), layer(LW, 'table')] });
   // ---------- 3b "the couch the same way all evening." (living_v): the TV from the couch, his game keeps going (no person: an insert) ----------
@@ -62,7 +63,7 @@ export default function spec() {
   X.shot(HB, c4b, c5, { label: '4b his foot is numb and slaps the floor (down the hall, a stiff walk, the camera follows)', cam: X.KC(c4b, kf7), people: [X.who('me', p7, [[T7, 'sw316', R7]])], fore: [slap7] });
   // ---------- 5 "He can't lift the front of his foot, and he trips over it." (kitchen_c): he steps, then drops to the tiles ----------
   const KC = 'kitchen_c', o8 = PS('stand', { ex: 'worried', hd: 0.15 }), o8f = PS('fall', { ex: 'pain', stay: 1, at: 0.05 }), p8 = standOn(X, KC, 'counter', 'hero', 'sw316', o8, 1), z8 = X.headZ(p8, 300);
-  X.shot(KC, c5, c6, { label: '5 he cannot lift the front of his foot and trips (kitchen: he stands, then falls)', cam: X.KC(c5, [[c5, p8.hx - 0.3 * p8.r, p8.hy + 1.4 * p8.r, z8 * 1.0], [tFall - 0.2, p8.hx - 0.3 * p8.r, p8.hy + 1.4 * p8.r, z8 * 1.04], [tFall + 0.5, p8.hx - 0.6 * p8.r, p8.hy + 1.9 * p8.r, z8 * 0.8], [c6, p8.hx - 0.6 * p8.r, p8.hy + 1.9 * p8.r, z8 * 0.85]]),
+  X.shot(KC, c5, c6, { label: '5 he cannot lift the front of his foot and trips (kitchen: he stands, then falls)', cam: X.KC(c5, [[c5, p8.hx - 0.3 * p8.r, p8.hy + 1.4 * p8.r, z8 * 1.0], [c5 + 1.2, p8.hx - 0.3 * p8.r, p8.hy + 1.4 * p8.r, z8 * 1.14], [tFall - 0.2, p8.hx - 0.3 * p8.r, p8.hy + 1.4 * p8.r, z8 * 1.15], [tFall + 0.5, p8.hx - 0.6 * p8.r, p8.hy + 1.9 * p8.r, z8 * 0.8], [c6, p8.hx - 0.6 * p8.r, p8.hy + 1.9 * p8.r, z8 * 0.85]]),
     people: [{ ...X.who('me', p8, [[c5 - 1, 'sw316', o8], [tFall, 'sw316', o8f]]), yaw: 0.45 }] });
   // ---------- 6a "His mom takes him" (car_s): mom at the wheel in profile ----------
   const CS = 'car_s', qS = sit(CS, carDriver(X, CS, 'mom', 1, { steer: 0.3, ex: 'worried' })), pS = qS.p, z9 = X.headZ(pS, 400);
@@ -88,7 +89,7 @@ export default function spec() {
   X.shot(KB, c9, c9b, { label: '9a now he sits with both (kitchen table: bolt upright, stiff)', cam: push(c9, c9b, p12.hx + 0.2 * p12.r, p12.hy + 1.5 * p12.r, z13 * 0.97, 1.04),
     people: [X.who('me', p12, [[c9 - 1, 'sw316', q12.o]])] });
   // ---------- 9b THE PUNCHLINE "feet flat on the floor, like a robot." (living_w): on a plain chair on the rug, bolt upright, both feet flat on the floor, BIG ----------
-  const o13 = PS('sitChair', { furn: true, at: 0.1, ex: 'flat', sw: 0, hd: -0.05 }), p13 = standOn(X, LW, 'stand', 'hero', 'sw316', o13, 1), z14 = X.headZ(p13, 300);
+  const o13 = PS('sitChair', { furn: true, at: 0.1, ex: 'flat', sw: 0, hd: -0.1, ticks: 1 }), p13 = standOn(X, LW, 'stand', 'hero', 'sw316', o13, 1), z14 = X.headZ(p13, 300);
   X.shot(LW, c9b, END, { label: '9b PUNCHLINE: both feet flat on the floor like a robot (living room: on a chair, bolt upright, stiff, both feet flat on the rug)', cam: push(c9b, END, p13.hx + 0.1 * p13.r, p13.hy + 2.9 * p13.r, z14 * 0.95, 1.03),
     people: [X.who('me', p13, [[c9b - 1, 'sw316', o13]])] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
