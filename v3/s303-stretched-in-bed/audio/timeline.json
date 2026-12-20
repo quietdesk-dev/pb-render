@@ -1,0 +1,637 @@
+{
+ "s303_001": {
+  "start": 0.0,
+  "end": 3.545,
+  "onsets": [],
+  "text": "This guy stretched in bed, and his leg locked up. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "stretched",
+    0.551,
+    0.901
+   ],
+   [
+    "in",
+    0.951,
+    1.051
+   ],
+   [
+    "bed,",
+    1.101,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "his",
+    1.501,
+    1.626
+   ],
+   [
+    "leg",
+    1.676,
+    1.901
+   ],
+   [
+    "locked",
+    1.951,
+    2.226
+   ],
+   [
+    "up.",
+    2.276,
+    2.48
+   ],
+   [
+    "Here's",
+    2.801,
+    3.051
+   ],
+   [
+    "why.",
+    3.126,
+    3.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s303_002": {
+  "start": 3.545,
+  "end": 7.395,
+  "onsets": [],
+  "text": "He wakes up and does a huge stretch, toes pointed like a ballerina.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.826,
+    3.901
+   ],
+   [
+    "wakes",
+    3.951,
+    4.176
+   ],
+   [
+    "up",
+    4.226,
+    4.401
+   ],
+   [
+    "and",
+    4.426,
+    4.501
+   ],
+   [
+    "does",
+    4.526,
+    4.651
+   ],
+   [
+    "a",
+    4.676,
+    4.726
+   ],
+   [
+    "huge",
+    4.801,
+    5.101
+   ],
+   [
+    "stretch,",
+    5.151,
+    5.58
+   ],
+   [
+    "toes",
+    5.701,
+    6.07
+   ],
+   [
+    "pointed",
+    6.151,
+    6.501
+   ],
+   [
+    "like",
+    6.526,
+    6.651
+   ],
+   [
+    "a",
+    6.676,
+    6.701
+   ],
+   [
+    "ballerina.",
+    6.751,
+    7.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s303_003": {
+  "start": 7.395,
+  "end": 11.655,
+  "onsets": [],
+  "text": "His calf muscle squeezes into a rock-hard knot and won't let go.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.826,
+    7.951
+   ],
+   [
+    "calf",
+    8.026,
+    8.301
+   ],
+   [
+    "muscle",
+    8.351,
+    8.626
+   ],
+   [
+    "squeezes",
+    8.701,
+    9.176
+   ],
+   [
+    "into",
+    9.201,
+    9.401
+   ],
+   [
+    "a",
+    9.451,
+    9.501
+   ],
+   [
+    "rock-hard",
+    9.576,
+    10.126
+   ],
+   [
+    "knot",
+    10.176,
+    10.451
+   ],
+   [
+    "and",
+    10.501,
+    10.576
+   ],
+   [
+    "won't",
+    10.626,
+    10.801
+   ],
+   [
+    "let",
+    10.851,
+    11.001
+   ],
+   [
+    "go.",
+    11.051,
+    11.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s303_004": {
+  "start": 11.655,
+  "end": 14.285,
+  "onsets": [],
+  "text": "He screams so loud the whole house wakes up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.726,
+    11.801
+   ],
+   [
+    "screams",
+    11.851,
+    12.201
+   ],
+   [
+    "so",
+    12.276,
+    12.451
+   ],
+   [
+    "loud",
+    12.501,
+    12.801
+   ],
+   [
+    "the",
+    12.826,
+    12.876
+   ],
+   [
+    "whole",
+    12.926,
+    13.126
+   ],
+   [
+    "house",
+    13.176,
+    13.401
+   ],
+   [
+    "wakes",
+    13.451,
+    13.676
+   ],
+   [
+    "up.",
+    13.726,
+    13.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s303_005": {
+  "start": 14.285,
+  "end": 16.775,
+  "onsets": [],
+  "text": "His dad runs in holding a baseball bat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.561,
+    14.711
+   ],
+   [
+    "dad",
+    14.786,
+    15.086
+   ],
+   [
+    "runs",
+    15.136,
+    15.436
+   ],
+   [
+    "in",
+    15.486,
+    15.586
+   ],
+   [
+    "holding",
+    15.636,
+    15.961
+   ],
+   [
+    "a",
+    15.986,
+    16.011
+   ],
+   [
+    "baseball",
+    16.061,
+    16.511
+   ],
+   [
+    "bat.",
+    16.561,
+    16.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s303_006": {
+  "start": 16.775,
+  "end": 21.035,
+  "onsets": [],
+  "text": "His mom pulls his toes back toward his knee, and the knot lets go.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.161,
+    17.311
+   ],
+   [
+    "mom",
+    17.361,
+    17.686
+   ],
+   [
+    "pulls",
+    17.736,
+    17.961
+   ],
+   [
+    "his",
+    17.986,
+    18.1
+   ],
+   [
+    "toes",
+    18.161,
+    18.486
+   ],
+   [
+    "back",
+    18.536,
+    18.761
+   ],
+   [
+    "toward",
+    18.811,
+    19.061
+   ],
+   [
+    "his",
+    19.086,
+    19.211
+   ],
+   [
+    "knee,",
+    19.286,
+    19.511
+   ],
+   [
+    "and",
+    19.561,
+    19.636
+   ],
+   [
+    "the",
+    19.661,
+    19.711
+   ],
+   [
+    "knot",
+    19.761,
+    20.011
+   ],
+   [
+    "lets",
+    20.061,
+    20.27
+   ],
+   [
+    "go.",
+    20.336,
+    20.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s303_007": {
+  "start": 21.035,
+  "end": 24.155,
+  "onsets": [],
+  "text": "All day, his calf is so sore he walks like a penguin.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    21.111,
+    21.311
+   ],
+   [
+    "day,",
+    21.361,
+    21.586
+   ],
+   [
+    "his",
+    21.636,
+    21.76
+   ],
+   [
+    "calf",
+    21.836,
+    22.086
+   ],
+   [
+    "is",
+    22.111,
+    22.161
+   ],
+   [
+    "so",
+    22.236,
+    22.411
+   ],
+   [
+    "sore",
+    22.511,
+    22.786
+   ],
+   [
+    "he",
+    22.836,
+    22.936
+   ],
+   [
+    "walks",
+    23.011,
+    23.311
+   ],
+   [
+    "like",
+    23.336,
+    23.461
+   ],
+   [
+    "a",
+    23.486,
+    23.511
+   ],
+   [
+    "penguin.",
+    23.561,
+    23.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s303_008": {
+  "start": 24.155,
+  "end": 26.725,
+  "onsets": [],
+  "text": "He tells everyone at school it was a sports injury.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.211,
+    24.286
+   ],
+   [
+    "tells",
+    24.336,
+    24.561
+   ],
+   [
+    "everyone",
+    24.636,
+    25.011
+   ],
+   [
+    "at",
+    25.036,
+    25.086
+   ],
+   [
+    "school",
+    25.161,
+    25.536
+   ],
+   [
+    "it",
+    25.561,
+    25.611
+   ],
+   [
+    "was",
+    25.636,
+    25.736
+   ],
+   [
+    "a",
+    25.736,
+    25.836
+   ],
+   [
+    "sports",
+    25.836,
+    26.161
+   ],
+   [
+    "injury.",
+    26.211,
+    26.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s303_009": {
+  "start": 26.725,
+  "end": 30.59,
+  "onsets": [],
+  "text": "The next morning, his dad stretches in bed. Same scream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.061,
+    27.111
+   ],
+   [
+    "next",
+    27.161,
+    27.436
+   ],
+   [
+    "morning,",
+    27.486,
+    27.811
+   ],
+   [
+    "his",
+    27.861,
+    27.986
+   ],
+   [
+    "dad",
+    28.061,
+    28.361
+   ],
+   [
+    "stretches",
+    28.411,
+    28.836
+   ],
+   [
+    "in",
+    28.886,
+    28.986
+   ],
+   [
+    "bed.",
+    29.036,
+    29.32
+   ],
+   [
+    "Same",
+    29.711,
+    29.986
+   ],
+   [
+    "scream.",
+    30.061,
+    30.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
