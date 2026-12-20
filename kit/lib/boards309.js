@@ -73,3 +73,9 @@ export function lightGlow(g, x, y, r, k, u) { if (k <= 0) return; g.save(); cons
 // upright (no rotate in draw; the dyebottle293 pattern that passes the scale check): a small yellow dropper bottle, the nozzle at -y
 export function dyeUp(g) { g.lineJoin = 'round'; g.beginPath(); g.moveTo(-0.4, -9); g.lineTo(0.4, -9); g.lineTo(0.5, -6.6); g.lineTo(-0.5, -6.6); g.closePath(); g.fillStyle = '#F4F6FA'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = INK; g.stroke();
   g.beginPath(); g.roundRect(-2.7, -6.6, 5.4, 14.6, 1.7); g.fillStyle = '#FFE23A'; g.fill(); g.stroke(); g.fillStyle = '#FFF8EA'; g.fillRect(-2.7, -1.6, 5.4, 5.6); g.fillStyle = '#E8A21A'; g.beginPath(); g.arc(0, 1.2, 1.7, 0, 7); g.fill(); g.stroke(); }
+
+// the yellow dye: k 0..1 = a droplet falls into the eye (head units), then a yellow-green tint on the eye
+export function dyeDrop(g, ex, ey, k, u) { if (k <= 0) return; g.save(); const f = Math.min(1, k / 0.8), y = lerp(-17, ey - 1, f * f);
+  if (k < 0.85) { g.fillStyle = '#FFE23A'; g.strokeStyle = INK; g.lineWidth = 0.5; g.beginPath(); g.moveTo(ex, y - 3); g.bezierCurveTo(ex + 2.2, y, ex + 2, y + 2.4, ex, y + 2.4); g.bezierCurveTo(ex - 2, y + 2.4, ex - 2.2, y, ex, y - 3); g.fill(); g.stroke(); }
+  const t = ss((k - 0.8) / 0.2); if (t > 0) { g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgba(255,226,58,${0.9 * t})`; g.beginPath(); g.ellipse(ex, ey, 6.6, 4.6, 0, 0, 7); g.fill(); }
+  g.restore(); }
