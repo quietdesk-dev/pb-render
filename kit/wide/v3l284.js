@@ -54,17 +54,17 @@ export default function spec() {
   const KE = 'kitchen_e', o7 = PS('talk', { beats: [0.3, 0.9, 1.5, 2.1], ex: 'neutral' }), p7 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'sw284', o7, 0.3, 1), z7 = X.headZ(p7, 400);
   X.shot(KE, c6, c7, { label: "7 downstairs mom yells that dinner's ready (kitchen, calling)", cam: push(c6, c7, p7.hx, p7.hy + 1.5 * p7.r, z7 * 0.97, 1.05), people: [X.who('mom', p7, [[c6 - 0.3, 'sw284', o7]])], fore: [layer(KE, 'mid')] });
   // ---------- V8 "He jumps," (bath_t): the jolt, both hands to the chest ----------
-  const o8 = PS('handsOnHead', { ex: 'shocked', at: w(5, 'jumps') - c7 - 0.1 }), q8 = seated(BT, 'tubHip', 'hero', 'sw284', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 440);
+  const o8 = PS('shocked', { ex: 'shocked', at: w(5, 'jumps') - c7 - 0.1 }), q8 = seated(BT, 'tubHip', 'hero', 'sw284', o8, 1), p8 = q8.p, z8 = X.headZ(p8, 440);
   X.shot(BT, c7, c8, { label: '8 he jumps (bath, hands to the chest, the cord on the rim)', cam: push(c7, c8, p8.hx, p8.hy + 1.2 * p8.r, z8 * 0.97, 1.05), people: [X.who('me', p8, [[c7 - 1, 'sw284', q8.o]])], fore: [layer(BT, 'tub'), cordOn(() => [0, 0], c8, 'rim')] });
   // ---------- V9 [board] "and his elbow knocks the cord into the water." ----------
   X.board(B.knockBoard, c8, c9, { label: '9 board: his elbow knocks the cord into the water', bg: '#3C8FC0', diagram: false, o: { hit: w(5, 'knocks') - c8 - 0.15, skin: SK, top: CAST.hero.top }, cam: X.KC(c8, [[c8, 540, 960, 1.0], [c9, 540, 975, 1.05]], false) });
   // ---------- V10 "Electricity from the wall" (bath_t): the cord in the water, he winces ----------
-  const o10 = PS('shocked', { ex: 'pain', at: 0.1 }), q10 = seated(BT, 'tubHip', 'hero', 'sw284', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 400);
+  const o10 = PS('winceHand', { ex: 'pain', at: 0.1 }), q10 = seated(BT, 'tubHip', 'hero', 'sw284', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 400);
   X.shot(BT, c9, c10, { label: '10 electricity from the wall (the cord in the foam, he winces)', cam: push(c9, c10, p10.hx, p10.hy + 1.2 * p10.r, z10 * 0.97, 1.05), people: [X.who('me', p10, [[c9 - 1, 'sw284', q10.o]])], fore: [(g, tl, v, t) => cordOn(() => [0, 0], c10, 'water')(g, tl, v, t), layer(BT, 'tub')] });
   // ---------- V11 [board] "shoots through the water and through him." (soft glow, no flash) ----------
   X.board(B.currentBoard, c10, c11, { label: '11 board: the current shoots through the water and through him (soft glow)', bg: '#C07A5A', diagram: false, o: { start: 0.15, skin: SK, hair: HE.hairCol, top: CAST.hero.top }, cam: X.KC(c10, [[c10, 540, 960, 1.0], [c11, 540, 985, 1.05]], false) });
   // ---------- V12 "His mom hears him scream," (kitchen_e): both hands on her cheeks ----------
-  const o12 = PS('handsOnHead', { ex: 'shocked', at: 0.2 }), p12 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'sw284', o12, 0.3, 1), z12 = X.headZ(p12, 430);
+  const o12 = PS('shocked', { ex: 'scared', at: 0.2 }), p12 = X.place(KE, [0.7, 1.49, -1.75], 'mom', 'sw284', o12, 0.3, 1), z12 = X.headZ(p12, 430);
   X.shot(KE, c11, c12, { label: '12 his mom hears him scream (kitchen, hands to her cheeks)', cam: push(c11, c12, p12.hx, p12.hy + 1.4 * p12.r, z12 * 0.97, 1.05), people: [X.who('mom', p12, [[c11 - 1, 'sw284', o12]])], fore: [layer(KE, 'mid')] });
   // ---------- V13 "runs upstairs," (living_w): mom runs across the room ----------
   const LW = 'living_w', R13 = PS('run', { rate: 0.5, ex: 'scared' }), p13 = standOn(X, LW, 'floor', 'mom', 'sw284', R13, 1), z13 = X.headZ(p13, 230);
