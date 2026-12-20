@@ -39,9 +39,10 @@ const pipeAt = (s) => { const n = PIPE.length - 1, f = cl(s) * n, i = min(n - 1,
 function body(g, u, o = {}) {
   const sk = o.skin || '#C98A5E', hair = o.hair || '#2A1A10';
   g.fillStyle = INK; ell(g, 540, 1290, 330, 560); g.fill();   // torso (dark outline first)
-  g.fillStyle = shade(sk, -0.05); ell(g, 540, 1290, 318, 548); g.fill();
+  g.fillStyle = o.top || '#F2B233'; ell(g, 540, 1290, 318, 548); g.fill(); g.fillStyle = 'rgba(0,0,0,0.12)'; ell(g, 640, 1330, 220, 500); g.fill();
   g.fillStyle = INK; rr(g, 440, 700, 230, 360, 60); g.fill(); g.fillStyle = shade(sk, -0.05); rr(g, 450, 700, 210, 360, 54); g.fill();
   g.fillStyle = INK; ell(g, 520, 470, 250, 270); g.fill(); g.fillStyle = sk; ell(g, 520, 470, 240, 260); g.fill();   // head
+  g.fillStyle = INK; ell(g, 284, 512, 30, 36); g.fill(); g.fillStyle = sk; ell(g, 288, 512, 24, 30); g.fill(); g.fillStyle = INK; ell(g, 624, 500, 36, 50); g.fill(); g.fillStyle = shade(sk, -0.1); ell(g, 624, 500, 28, 42); g.fill();   // nose + ear
   g.fillStyle = hair; g.beginPath(); g.ellipse(560, 330, 230, 150, 0, PI, 2 * PI); g.fill(); g.fillStyle = INK; ell(g, 370, 500, 8, 8); g.fill();
   g.fillStyle = INK; ell(g, 392, 392, 14, 18); g.fill(); g.fillStyle = '#FFF'; ell(g, 388, 388, 5, 6); g.fill();   // eye
   g.strokeStyle = INK; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(350, 560); g.quadraticCurveTo(372, 574, 396, 562); g.stroke();   // lips
