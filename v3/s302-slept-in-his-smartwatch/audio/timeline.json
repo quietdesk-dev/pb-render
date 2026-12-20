@@ -1,0 +1,617 @@
+{
+ "s302_001": {
+  "start": 0.0,
+  "end": 3.825,
+  "onsets": [],
+  "text": "This guy slept in his smartwatch and woke up burned. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.548
+   ],
+   [
+    "slept",
+    0.623,
+    0.898
+   ],
+   [
+    "in",
+    0.923,
+    0.973
+   ],
+   [
+    "his",
+    0.998,
+    1.098
+   ],
+   [
+    "smartwatch",
+    1.148,
+    1.773
+   ],
+   [
+    "and",
+    1.798,
+    1.873
+   ],
+   [
+    "woke",
+    1.923,
+    2.123
+   ],
+   [
+    "up",
+    2.148,
+    2.298
+   ],
+   [
+    "burned.",
+    2.348,
+    2.77
+   ],
+   [
+    "Here's",
+    3.123,
+    3.348
+   ],
+   [
+    "why.",
+    3.423,
+    3.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s302_002": {
+  "start": 3.825,
+  "end": 6.685,
+  "onsets": [],
+  "text": "He never takes it off, so it can count his sleep.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.098,
+    4.173
+   ],
+   [
+    "never",
+    4.223,
+    4.448
+   ],
+   [
+    "takes",
+    4.498,
+    4.748
+   ],
+   [
+    "it",
+    4.773,
+    4.823
+   ],
+   [
+    "off,",
+    4.873,
+    5.123
+   ],
+   [
+    "so",
+    5.198,
+    5.298
+   ],
+   [
+    "it",
+    5.323,
+    5.373
+   ],
+   [
+    "can",
+    5.423,
+    5.548
+   ],
+   [
+    "count",
+    5.623,
+    5.848
+   ],
+   [
+    "his",
+    5.873,
+    5.973
+   ],
+   [
+    "sleep.",
+    6.048,
+    6.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s302_003": {
+  "start": 6.685,
+  "end": 9.305,
+  "onsets": [],
+  "text": "That night, the battery inside starts to overheat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    6.848,
+    7.023
+   ],
+   [
+    "night,",
+    7.073,
+    7.26
+   ],
+   [
+    "the",
+    7.323,
+    7.373
+   ],
+   [
+    "battery",
+    7.423,
+    7.798
+   ],
+   [
+    "inside",
+    7.848,
+    8.323
+   ],
+   [
+    "starts",
+    8.373,
+    8.648
+   ],
+   [
+    "to",
+    8.698,
+    8.773
+   ],
+   [
+    "overheat.",
+    8.823,
+    9.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s302_004": {
+  "start": 9.305,
+  "end": 12.665,
+  "onsets": [],
+  "text": "He's in such a deep sleep, he doesn't feel it at first.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    9.673,
+    9.823
+   ],
+   [
+    "in",
+    9.873,
+    9.973
+   ],
+   [
+    "such",
+    10.023,
+    10.223
+   ],
+   [
+    "a",
+    10.248,
+    10.298
+   ],
+   [
+    "deep",
+    10.373,
+    10.573
+   ],
+   [
+    "sleep,",
+    10.648,
+    10.948
+   ],
+   [
+    "he",
+    10.998,
+    11.073
+   ],
+   [
+    "doesn't",
+    11.098,
+    11.323
+   ],
+   [
+    "feel",
+    11.398,
+    11.573
+   ],
+   [
+    "it",
+    11.598,
+    11.648
+   ],
+   [
+    "at",
+    11.673,
+    11.748
+   ],
+   [
+    "first.",
+    11.823,
+    12.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s302_005": {
+  "start": 12.665,
+  "end": 15.195,
+  "onsets": [],
+  "text": "He wakes up to a burning pain on his wrist.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.943,
+    13.018
+   ],
+   [
+    "wakes",
+    13.068,
+    13.268
+   ],
+   [
+    "up",
+    13.293,
+    13.443
+   ],
+   [
+    "to",
+    13.493,
+    13.568
+   ],
+   [
+    "a",
+    13.618,
+    13.668
+   ],
+   [
+    "burning",
+    13.743,
+    14.093
+   ],
+   [
+    "pain",
+    14.143,
+    14.418
+   ],
+   [
+    "on",
+    14.443,
+    14.518
+   ],
+   [
+    "his",
+    14.543,
+    14.668
+   ],
+   [
+    "wrist.",
+    14.743,
+    15.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s302_006": {
+  "start": 15.195,
+  "end": 18.935,
+  "onsets": [],
+  "text": "By breakfast, a big blister has formed right under the watch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    15.493,
+    15.643
+   ],
+   [
+    "breakfast,",
+    15.693,
+    16.2
+   ],
+   [
+    "a",
+    16.318,
+    16.368
+   ],
+   [
+    "big",
+    16.443,
+    16.618
+   ],
+   [
+    "blister",
+    16.693,
+    17.068
+   ],
+   [
+    "has",
+    17.118,
+    17.243
+   ],
+   [
+    "formed",
+    17.318,
+    17.668
+   ],
+   [
+    "right",
+    17.768,
+    17.993
+   ],
+   [
+    "under",
+    18.018,
+    18.168
+   ],
+   [
+    "the",
+    18.218,
+    18.293
+   ],
+   [
+    "watch.",
+    18.368,
+    18.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s302_007": {
+  "start": 18.935,
+  "end": 22.045,
+  "onsets": [],
+  "text": "The doctor says it's a burn, and the watch has to go back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.193,
+    19.243
+   ],
+   [
+    "doctor",
+    19.293,
+    19.643
+   ],
+   [
+    "says",
+    19.718,
+    19.893
+   ],
+   [
+    "it's",
+    19.918,
+    20.018
+   ],
+   [
+    "a",
+    20.043,
+    20.093
+   ],
+   [
+    "burn,",
+    20.168,
+    20.543
+   ],
+   [
+    "and",
+    20.593,
+    20.668
+   ],
+   [
+    "the",
+    20.693,
+    20.768
+   ],
+   [
+    "watch",
+    20.843,
+    21.168
+   ],
+   [
+    "has",
+    21.218,
+    21.36
+   ],
+   [
+    "to",
+    21.418,
+    21.468
+   ],
+   [
+    "go",
+    21.518,
+    21.693
+   ],
+   [
+    "back.",
+    21.743,
+    22.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s302_008": {
+  "start": 22.045,
+  "end": 25.135,
+  "onsets": [],
+  "text": "Later, that watch gets recalled for burning people.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Later,",
+    22.443,
+    22.843
+   ],
+   [
+    "that",
+    22.943,
+    23.118
+   ],
+   [
+    "watch",
+    23.168,
+    23.43
+   ],
+   [
+    "gets",
+    23.493,
+    23.718
+   ],
+   [
+    "recalled",
+    23.768,
+    24.243
+   ],
+   [
+    "for",
+    24.293,
+    24.393
+   ],
+   [
+    "burning",
+    24.443,
+    24.743
+   ],
+   [
+    "people.",
+    24.793,
+    25.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s302_009": {
+  "start": 25.135,
+  "end": 27.95,
+  "onsets": [],
+  "text": "His watch says he had the best sleep of his life.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    25.468,
+    25.618
+   ],
+   [
+    "watch",
+    25.693,
+    25.993
+   ],
+   [
+    "says",
+    26.043,
+    26.193
+   ],
+   [
+    "he",
+    26.218,
+    26.293
+   ],
+   [
+    "had",
+    26.343,
+    26.493
+   ],
+   [
+    "the",
+    26.518,
+    26.568
+   ],
+   [
+    "best",
+    26.643,
+    26.893
+   ],
+   [
+    "sleep",
+    26.968,
+    27.218
+   ],
+   [
+    "of",
+    27.243,
+    27.293
+   ],
+   [
+    "his",
+    27.318,
+    27.443
+   ],
+   [
+    "life.",
+    27.493,
+    27.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
