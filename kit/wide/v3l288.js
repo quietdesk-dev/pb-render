@@ -1,12 +1,12 @@
 // kit/wide/v3l288.js (W6o 12-20, K2/K3): s288 "What If You Chewed Ice All Day". Poses ONLY from the K2/K3 pose kit (wrappers change only head/face), clean cuts (no pans, no orbits),
 // no same pose back to back, no framing used twice. Models: v3l284.js, v3l286.js, v3l287.js.
-// Shots (hero pose): 1 living_a eat(ice cube) (frame 0) | 2 clinic_a sitChair pain (flash) | 3 class_a holdUp(cup of ice) | 4 car_ps eat(ice cube) | 5 bed_teen_a_dark holdCup(cup of ice) -> shrug (tired) |
+// Shots (hero pose): 1 living_a eat(ice cube) (frame 0) | 2 clinic_a sitChair pain (flash) | 3 class_a holdUp(cup of ice) | 4 car_ps eat(ice cube) | 5 bed_teen_a_dark holdCup(cup of ice) -> bed_door shrug (tired) -> shrug (tired) |
 //   6 kitchen_b eat(sandwich) | 7 board tooth crack + pain bolt | 8 clinic_c WIDE two-shot hero shrug + dentist talk | 9 board cracks grow | 10 clinic_c CLOSE hero sitChair + dentist docTool(syringe) |
 //   11 board blood tube + iron meter | 12 bath_m holdUp(iron pill bottle) + 'no ice' ring | 13 kitchen_e drink (warm soda, big, steam ring) = the punchline.
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carRider, standOn, ACTIONS, CAST, INK, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards288.js';
-const ANG = ['living_a', 'clinic_a', 'class_a', 'car_ps', 'bed_teen_a_dark', 'bed_teen_b_dark', 'kitchen_b', 'clinic_c', 'bath_m', 'kitchen_e'];
+const ANG = ['living_a', 'clinic_a', 'class_a', 'car_ps', 'bed_teen_a_dark', 'bed_door', 'kitchen_b', 'clinic_c', 'bath_m', 'kitchen_e'];
 const X = await S0('s288-chewed-ice', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.96 };   // a TEEN (school, class, "just school"): no beard, no bald head, no glasses
@@ -44,10 +44,10 @@ export default function spec() {
   const BD = 'bed_teen_a_dark', o5a = PS('holdCup', { prop: 'iceCup288', ex: 'focus' });
   const q5 = seated(BD, X.proj(BD, [-0.3, 0.54, -1.08]), 'hero', 'sw288', o5a, 1), p5 = q5.p, z5 = X.headZ(p5, 400);
   X.shot(BD, c4, c4b, { label: '5a even at night (a cup of ice in his hand on the bed edge)', cam: push(c4, c4b, p5.hx + 0.2 * p5.r, p5.hy + 1.5 * p5.r, z5 * 0.95, 1.1), people: [X.who('me', p5, [[c4 - 1, 'sw288', q5.o]])] });
-  // ---------- V5b "He's always tired too, but he thinks that's just school." (bed_teen_b_dark): lying in bed, worn out ----------
-  const BB = 'bed_teen_b_dark', o5b = PS('lieBed', { ex: 'flat' }), p5b = X.place(BB, 'lieHead', 'hero', 'sw288', o5b, 0.25, 1), z5b = X.headZ(p5b, 400);
-  X.shot(BB, c4b, c5, { label: "5b he's always tired too (lying in bed, worn out)", cam: push(c4b, c5, p5b.hx + 0.5 * p5b.r, p5b.hy + 1.2 * p5b.r, z5b * 0.97, 1.08),
-    people: [{ ...X.who('me', p5b, [[c4b - 1, 'sw288', o5b]], { clipBelow: p5b.hy + 1.5 * p5b.r }), front: true }], fore: [layer(BB, 'blanket')] });
+  // ---------- V5b "He's always tired too, but he thinks that's just school." (bed_door): at the foot of the bed, a tired shrug ----------
+  const BB = 'bed_door', ftD = pt(BB, 'footTop')[1], o5b = PS('shrug', { at: 0.25, hold: 1.5, ex: 'flat' }), p5b = X.place(BB, 'momHead', 'hero', 'sw288', o5b, 0.25, 1), z5b = X.headZ(p5b, 420);
+  X.shot(BB, c4b, c5, { label: "5b he's always tired too, but he thinks that's just school (at the foot of the bed, a tired shrug)", cam: push(c4b, c5, p5b.hx, p5b.hy + 1.3 * p5b.r, z5b * 0.95, 1.08),
+    people: [X.who('me', p5b, [[c4b - 1, 'sw288', o5b]], { clipBelow: ftD + 2 })], fore: [layer(BB, 'foot')] });
   // ---------- V6 "Then at dinner, he bites down, and a back tooth splits." (kitchen_b): bites a sandwich, freezes, winces ----------
   const KB = 'kitchen_b', tSplit = w(4, 'splits') - 0.1, o6a = PS('eat', { prop: 'sandwich', bites: 1, at: 1.0, ex: 'happy', ex2: 'pain', exAt: tSplit - (c5 - 1) }), q6 = seated(KB, 'seatHip', 'hero', 'sw288', o6a, 1), p6 = q6.p, z6 = X.headZ(p6, 380);
   X.shot(KB, c5, c6, { label: '6 at dinner he bites down, and a back tooth splits (sandwich, then a wince)', cam: push(c5, c6, p6.hx + 0.5 * p6.r, p6.hy + 1.45 * p6.r, z6 * 0.93, 1.1),
