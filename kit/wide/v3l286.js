@@ -1,7 +1,7 @@
 // kit/wide/v3l286.js (W6i 12-20, K2): s286 "What If You Ate a Grilled Hot Dog". Poses ONLY from the K2/K3 pose kit, clean cuts (no pans, no orbits), no same pose back to back. Models: v3l278.js, v3l274.js, v3l282.js.
 // Shots (who: pose): 1 yard_a hero eat | 2 er2_c hero lieBed (flash) | 3a yard_b dad holdUp (brush) | 3b board: scrubbing | 4 board: the bristle snaps, hides in the hot dog | 5a bed_teen_b hero lieBed | 5b board: belly stab |
 //   6 bath_m hero clutchStomach | 7a er2_a hero point (propped) + doc talk | 7b board: scan | 8 er_adult_b hero lieBed + doc holdUp (tongs) | 9a kitchen_e dad holdUp (brush) | 9b board: old brush |
-//   10 kitchen_b hero handsFace (seated) + dad shrug, the brush on the table + Father's Day card (the punchline).
+//   10 kitchen_b hero handsFace (seated) alone, the brush on the table + Father's Day card (the punchline).
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, standOn, ACTIONS, CAST, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { addProp } from '../lib/acts.js';
@@ -15,7 +15,7 @@ CAST.dad = { ...REAL_CAST.guyD, skin: HE.skin, hair: 'short', hairCol: HE.hairCo
 CAST.doc = { ...REAL_CAST.docB };
 // ---- held props (side-on, drawn at real size by addProp) ----
 // the hot dog: a bun, a sausage, mustard (same geometry as the kit's sandwich)
-addProp('hotdog286', 6.5, 'w', { rot: -PI / 2, use: [-6.4, 0], band: 6, draw(g) {
+addProp('hotdog286', 8, 'w', { rot: -PI / 2, use: [-6.4, 0], band: 6, draw(g) {
   g.lineJoin = 'round'; g.beginPath(); g.roundRect(-7.4, -3.2, 14.8, 6.4, 3.2); g.fillStyle = '#E3A65A'; g.fill(); g.lineWidth = 0.5; g.strokeStyle = '#2A1A10'; g.stroke();
   g.beginPath(); g.roundRect(-8, -2.0, 16, 3.2, 1.6); g.fillStyle = '#C9423A'; g.fill(); g.stroke();
   g.beginPath(); g.roundRect(-7.4, 0.2, 14.8, 3.0, 1.5); g.fillStyle = '#F2BC6A'; g.fill(); g.stroke();
@@ -44,7 +44,7 @@ export default function spec() {
   // ---- word times ----
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = w(2, 'scrubs') - 0.05, c4 = L0(3), c5 = L0(4), c6 = w(4, 'stabs') - 0.05, c7 = L0(5), c8 = L0(6), c9 = w(6, 'wire') - 0.05, c10 = L0(7), c11 = L0(8), c12 = w(8, 'old') - 0.05, c13 = L0(9);
   // ---------- V1 FRAME 0 "This guy ate a hot dog" (yard_a): seated at the gingham table, biting a hot dog, big ----------
-  const YA = 'yard_a', o1 = PS('eat', { prop: 'hotdog286', at: -0.4, bites: 2, ex: 'happy' }), q1 = seated(YA, 'tblHip', 'hero', 'sw286', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 430);
+  const YA = 'yard_a', o1 = PS('eat', { prop: 'hotdog286', at: 0.2, bites: 1, ex: 'happy' }), q1 = seated(YA, 'tblHip', 'hero', 'sw286', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 400);
   X.shot(YA, 0, c1, { label: '1 he bites a hot dog at the cookout table (frame 0)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.3 * p1.r, z1 * 0.97, 1.05),
     people: [X.who('me', p1, [[-1, 'sw286', q1.o]])], fore: [layer(YA, 'patio')] });
   // ---------- V2 "and needed surgery." (er2_c flash-forward): in the ER bed, in pain ----------
@@ -53,7 +53,7 @@ export default function spec() {
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw286', o2]], { clipBelow: p2.hy + 0.95 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- V3a "At the cookout, his dad" (yard_b): the dad at the griddle holds up the wire brush ----------
   const YB = 'yard_b', o3 = PS('holdUp', { prop: 'brush286', ex: 'happy' }), p3 = standOn(X, YB, 'cook', 'dad', 'sw286', o3, 1), z3 = X.headZ(p3, 400);
-  X.shot(YB, c2, c3, { label: '3a the dad holds up the wire brush at the griddle', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.15 * p3.r, z3 * 0.97, 1.05),
+  X.shot(YB, c2, c3, { label: '3a the dad holds up the wire brush at the griddle', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [X.who('dad', p3, [[c2 - 1, 'sw286', o3]])], fore: [layer(YB, 'grill')] });
   // ---------- V3b "scrubs the grill with a wire brush." [board]: the brush scrubs the grate ----------
   X.board(B.brushBoard, c3, c4, { label: '3b board: the brush scrubs the grill', bg: '#C8501E', diagram: false, cam: X.KC(c3, [[c3, 540, 960, 1.0], [c4, 540, 975, 1.05]], false) });
@@ -98,15 +98,17 @@ export default function spec() {
   X.board(B.oldBrush, c12, c13, { label: '9b board: the old brush, bristles missing', bg: '#F2A02A', diagram: false, cam: X.KC(c12, [[c12, 540, 960, 1.0], [c13, 540, 975, 1.04]], false) });
   // ---------- V10 "It's the one he gave his dad for Father's Day." (kitchen_b): THE PUNCHLINE: he holds his cheeks, the brush on the table, the Father's Day card ----------
   const KB = 'kitchen_b', o10 = PS('handsFace', { ex: 'shocked' }), q10 = seated(KB, 'seatHip', 'hero', 'sw286', o10, 1), p10 = q10.p;
-  const oS = PS('shrug', { ex: 'worried' }), pD10 = X.place(KB, 'fridgeHead', 'dad', 'sw286', oS, 0.25, -1);
-  const z10 = min(X.headZ(p10, 360), 1000 / (abs(p10.hx - pD10.hx) + 4.2 * p10.r)), cx10 = (p10.hx + pD10.hx) / 2, cy10 = p10.hy + 1.3 * p10.r, tb = pt(KB, 'table'), r10 = p10.r;
+  const z10 = X.headZ(p10, 400), cx10 = p10.hx + 0.5 * p10.r, cy10 = p10.hy + 1.45 * p10.r, tb = pt(KB, 'table'), r10 = p10.r;
   const tCard = w(9, "father's") - 0.25;
-  const brushT = (g) => { B.brushShape(g, p10.hx + 0.9 * r10, tb[1] - 0.02 * r10, r10 * 0.0105 * 190, -0.1, { miss: [2, 6], rust: 1 }); g.save(); g.translate(p10.hx + 4.5 * r10, tb[1] - 0.55 * r10); g.rotate(-0.1); g.fillStyle = '#120E18'; g.beginPath(); g.arc(-0.2 * r10, 0, 0.5 * r10, 0, 7); g.fill(); g.fillStyle = '#E8283A'; g.beginPath(); g.arc(-0.2 * r10, 0, 0.42 * r10, 0, 7); g.fill(); g.restore(); };
+  // the old brush lies on the table (head toward him), with a red bow on the handle
+  const brushT = (g) => { const x0 = p10.hx + 0.2 * r10, y0 = tb[1] - 0.35 * r10, sc = r10 * 0.0125; B.brushShape(g, x0, y0, sc, -0.05, { miss: [2, 6], rust: 1 });
+    g.save(); g.translate(x0 + 215 * sc, y0 - 6 * sc); g.fillStyle = '#120E18'; g.beginPath(); g.ellipse(-26 * sc, 0, 52 * sc, 38 * sc, 0.5, 0, 7); g.ellipse(26 * sc, 0, 52 * sc, 38 * sc, -0.5, 0, 7); g.fill();
+    g.fillStyle = '#E8283A'; g.beginPath(); g.ellipse(-26 * sc, 0, 44 * sc, 30 * sc, 0.5, 0, 7); g.ellipse(26 * sc, 0, 44 * sc, 30 * sc, -0.5, 0, 7); g.fill(); g.fillStyle = '#B81828'; g.beginPath(); g.arc(0, 0, 18 * sc, 0, 7); g.fill(); g.restore(); };
   const card = (g, a, b, t) => { const k = ss((t - tCard) / 0.2), cx = p10.hx - 0.35 * r10, cy = p10.hy - 2.9 * r10, W = 4.3 * r10, H = 1.9 * r10; if (k <= 0) return;
     g.save(); g.translate(cx, cy); g.rotate(-0.04); g.scale(k, k); g.fillStyle = 'rgba(0,0,0,0.3)'; g.beginPath(); g.roundRect(-W / 2 + 6, -H / 2 + 8, W, H, 16); g.fill(); g.fillStyle = '#120E18'; g.beginPath(); g.roundRect(-W / 2 - 5, -H / 2 - 5, W + 10, H + 10, 20); g.fill(); g.fillStyle = '#FFD84A'; g.beginPath(); g.roundRect(-W / 2, -H / 2, W, H, 16); g.fill();
     fitText(g, 'Happy', 0, -0.26 * H, W * 0.8, H * 0.3, { col: '#2A1A10' }); fitText(g, "FATHER'S DAY", 0, 0.2 * H, W * 0.88, H * 0.42, { col: '#E8283A', stroke: ['#2A1A10', 6] }); g.restore(); };
   X.shot(KB, c13, END, { label: "10 the punchline: his hands on his cheeks, the brush on the table, FATHER'S DAY", cam: push(c13, END, cx10, cy10 - 0.4 * r10, z10 * 0.97, 1.03),
-    people: [X.who('me', p10, [[c13 - 1, 'sw286', q10.o]]), X.who('dad', pD10, [[c13 - 1, 'sw286', oS]])], fore: [layer(KB, 'mid'), brushT, card] });
+    people: [X.who('me', p10, [[c13 - 1, 'sw286', q10.o]])], fore: [layer(KB, 'mid'), brushT, card] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['hot', 'dog', 'surgery', 'dad', 'wire', 'brush', 'snaps', 'hides', 'pain', 'stabs', 'straight', 'scan', 'gut', 'pull', 'patch', 'hole', 'grill', 'gave', "father's", 'day'], yAt: () => 1480 });
   X.sf(w(3, 'snaps') + 0.02, 'tick', -10); X.sf(w(4, 'stabs') + 0.02, 'pop', -10); X.sf(w(6, 'finds') + 0.1, 'ding', -14); X.sf(w(7, 'pull') + 0.05, 'pop', -13); X.sf(w(9, "father's") - 0.05, 'boing', -12);
