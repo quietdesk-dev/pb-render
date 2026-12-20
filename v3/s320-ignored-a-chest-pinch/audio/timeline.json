@@ -1,0 +1,622 @@
+{
+ "s320_001": {
+  "start": 0.0,
+  "end": 3.475,
+  "onsets": [],
+  "text": "This guy ignored a chest pinch and couldn't breathe. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ignored",
+    0.576,
+    0.951
+   ],
+   [
+    "a",
+    0.976,
+    1.001
+   ],
+   [
+    "chest",
+    1.051,
+    1.35
+   ],
+   [
+    "pinch",
+    1.426,
+    1.726
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "couldn't",
+    1.876,
+    2.076
+   ],
+   [
+    "breathe.",
+    2.126,
+    2.5
+   ],
+   [
+    "Here's",
+    2.776,
+    3.026
+   ],
+   [
+    "why.",
+    3.101,
+    3.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s320_002": {
+  "start": 3.475,
+  "end": 6.765,
+  "onsets": [],
+  "text": "He feels a sharp pinch in his chest while sitting in class.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.801,
+    3.876
+   ],
+   [
+    "feels",
+    3.926,
+    4.151
+   ],
+   [
+    "a",
+    4.201,
+    4.251
+   ],
+   [
+    "sharp",
+    4.351,
+    4.58
+   ],
+   [
+    "pinch",
+    4.701,
+    4.951
+   ],
+   [
+    "in",
+    4.976,
+    5.026
+   ],
+   [
+    "his",
+    5.051,
+    5.17
+   ],
+   [
+    "chest",
+    5.226,
+    5.57
+   ],
+   [
+    "while",
+    5.601,
+    5.751
+   ],
+   [
+    "sitting",
+    5.826,
+    6.051
+   ],
+   [
+    "in",
+    6.076,
+    6.176
+   ],
+   [
+    "class.",
+    6.226,
+    6.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s320_003": {
+  "start": 6.765,
+  "end": 9.105,
+  "onsets": [],
+  "text": "It hurts more every time he breathes in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.051,
+    7.126
+   ],
+   [
+    "hurts",
+    7.176,
+    7.451
+   ],
+   [
+    "more",
+    7.501,
+    7.701
+   ],
+   [
+    "every",
+    7.751,
+    8.001
+   ],
+   [
+    "time",
+    8.051,
+    8.326
+   ],
+   [
+    "he",
+    8.351,
+    8.426
+   ],
+   [
+    "breathes",
+    8.476,
+    8.801
+   ],
+   [
+    "in.",
+    8.851,
+    9.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s320_004": {
+  "start": 9.105,
+  "end": 12.725,
+  "onsets": [],
+  "text": "He tells himself it's nothing and goes to soccer practice anyway.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.426,
+    9.501
+   ],
+   [
+    "tells",
+    9.551,
+    9.776
+   ],
+   [
+    "himself",
+    9.801,
+    10.176
+   ],
+   [
+    "it's",
+    10.201,
+    10.351
+   ],
+   [
+    "nothing",
+    10.426,
+    10.751
+   ],
+   [
+    "and",
+    10.801,
+    10.876
+   ],
+   [
+    "goes",
+    10.926,
+    11.17
+   ],
+   [
+    "to",
+    11.226,
+    11.301
+   ],
+   [
+    "soccer",
+    11.376,
+    11.701
+   ],
+   [
+    "practice",
+    11.751,
+    12.151
+   ],
+   [
+    "anyway.",
+    12.201,
+    12.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s320_005": {
+  "start": 12.725,
+  "end": 15.835,
+  "onsets": [],
+  "text": "By the end, he's gasping and can't catch his breath.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    13.001,
+    13.126
+   ],
+   [
+    "the",
+    13.151,
+    13.251
+   ],
+   [
+    "end,",
+    13.301,
+    13.551
+   ],
+   [
+    "he's",
+    13.626,
+    13.776
+   ],
+   [
+    "gasping",
+    13.851,
+    14.326
+   ],
+   [
+    "and",
+    14.376,
+    14.451
+   ],
+   [
+    "can't",
+    14.501,
+    14.71
+   ],
+   [
+    "catch",
+    14.776,
+    15.026
+   ],
+   [
+    "his",
+    15.051,
+    15.176
+   ],
+   [
+    "breath.",
+    15.226,
+    15.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s320_006": {
+  "start": 15.835,
+  "end": 17.805,
+  "onsets": [],
+  "text": "His coach calls an ambulance.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.118,
+    16.24
+   ],
+   [
+    "coach",
+    16.293,
+    16.59
+   ],
+   [
+    "calls",
+    16.643,
+    16.918
+   ],
+   [
+    "an",
+    16.943,
+    16.993
+   ],
+   [
+    "ambulance.",
+    17.068,
+    17.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s320_007": {
+  "start": 17.805,
+  "end": 21.585,
+  "onsets": [],
+  "text": "At the ER, the x-ray shows one of his lungs has collapsed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.018,
+    18.093
+   ],
+   [
+    "the",
+    18.118,
+    18.218
+   ],
+   [
+    "ER,",
+    18.268,
+    18.743
+   ],
+   [
+    "the",
+    18.793,
+    18.893
+   ],
+   [
+    "x-ray",
+    18.968,
+    19.443
+   ],
+   [
+    "shows",
+    19.518,
+    19.743
+   ],
+   [
+    "one",
+    19.793,
+    19.893
+   ],
+   [
+    "of",
+    19.918,
+    19.968
+   ],
+   [
+    "his",
+    19.993,
+    20.118
+   ],
+   [
+    "lungs",
+    20.193,
+    20.518
+   ],
+   [
+    "has",
+    20.543,
+    20.66
+   ],
+   [
+    "collapsed.",
+    20.718,
+    21.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s320_008": {
+  "start": 21.585,
+  "end": 25.535,
+  "onsets": [],
+  "text": "The doctor says it happens out of nowhere, mostly to tall, thin guys.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.643,
+    21.693
+   ],
+   [
+    "doctor",
+    21.743,
+    22.068
+   ],
+   [
+    "says",
+    22.143,
+    22.318
+   ],
+   [
+    "it",
+    22.368,
+    22.418
+   ],
+   [
+    "happens",
+    22.468,
+    22.793
+   ],
+   [
+    "out",
+    22.893,
+    22.943
+   ],
+   [
+    "of",
+    22.993,
+    23.043
+   ],
+   [
+    "nowhere,",
+    23.093,
+    23.518
+   ],
+   [
+    "mostly",
+    23.618,
+    23.993
+   ],
+   [
+    "to",
+    24.043,
+    24.068
+   ],
+   [
+    "tall,",
+    24.193,
+    24.568
+   ],
+   [
+    "thin",
+    24.693,
+    24.893
+   ],
+   [
+    "guys.",
+    24.943,
+    25.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s320_009": {
+  "start": 25.535,
+  "end": 30.31,
+  "onsets": [],
+  "text": "The next day, he says his shoe feels funny. The coach calls an ambulance anyway.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.868,
+    25.918
+   ],
+   [
+    "next",
+    25.968,
+    26.2
+   ],
+   [
+    "day,",
+    26.268,
+    26.493
+   ],
+   [
+    "he",
+    26.543,
+    26.618
+   ],
+   [
+    "says",
+    26.693,
+    26.868
+   ],
+   [
+    "his",
+    26.893,
+    27.018
+   ],
+   [
+    "shoe",
+    27.118,
+    27.343
+   ],
+   [
+    "feels",
+    27.418,
+    27.668
+   ],
+   [
+    "funny.",
+    27.743,
+    28.02
+   ],
+   [
+    "The",
+    28.368,
+    28.443
+   ],
+   [
+    "coach",
+    28.493,
+    28.79
+   ],
+   [
+    "calls",
+    28.843,
+    29.068
+   ],
+   [
+    "an",
+    29.093,
+    29.168
+   ],
+   [
+    "ambulance",
+    29.243,
+    29.743
+   ],
+   [
+    "anyway.",
+    29.793,
+    30.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
