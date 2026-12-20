@@ -15,7 +15,7 @@ CAST.mom = { ...REAL_CAST.girlA, skin: REAL_CAST.girlC.skin, hairCol: REAL_CAST.
 CAST.doc = { ...REAL_CAST.docB };
 const hkOf = (p) => (CAST[p.who] || {}).hk || 0.86;
 addProp('wand309', 5, 'h', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.wandArt(g); } });
-addProp('dye309', 4, 'h', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.dyeArt(g); } });
+addProp('dye309', 4, 'd', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.dyeArt(g); } });
 const PS = (pose, o = {}) => ({ pose, ...o });
 ACTIONS.sw309 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (ex2 && t >= exAt) P.ex = ex2; return P; };
 export default function spec() {
