@@ -40,7 +40,7 @@ export default function spec() {
   // ---- word times (the cloud take, every cut sits on a word) ----
   const c1 = w(1, 'and') - 0.05, c2 = w(1, "here's") - 0.05, c3 = w(2, 'in') - 0.05, c4 = w(2, 'fire') - 0.05, c5 = w(3, 'gasps') - 0.05 - 0.03, c6 = w(3, 'windpipe') + 0.4, c7 = w(4, 'he') - 0.05;
   const c8 = w(5, 'in') - 0.05, c9 = w(5, 'every') - 0.05, c10 = w(6, 'at') - 0.05, c11 = w(6, 'shows') - 0.05, c12 = w(7, 'so') - 0.05, c13 = w(7, 'camera') - 0.05, c14 = w(8, 'back') - 0.05;
-  const c15 = w(8, 'hole') - 0.05, c16 = w(9, "it's") - 0.05, tGag = w(9, 'for') - 0.05;
+  const c15 = w(8, 'hole') - 0.05, tGag = w(9, 'for') - 0.05;
   // ---------- V1 FRAME 0 "This guy chewed on his pen" (class_a): the pen cap in his teeth ----------
   const CL = 'class_a', o1 = { p: 'eat', prop: 'pen276', bites: 3, at: 0.35, seated: 1, furn: false, ex: 'focus', nod: 0.09, hz: 5 }, q1 = seated(CL, 'hip', 'hero', 'live276', o1, 1), p1 = q1.p, z1 = X.headZ(p1, 390);
   X.shot(CL, 0, c1, { label: '1 he chews on his pen (frame 0, the cap in his teeth)', cam: push(0, c1, p1.hx, p1.hy + 1.5 * p1.r, z1 * 0.98, 1.05),
@@ -99,14 +99,16 @@ export default function spec() {
   X.shot(KB, c14, c15, { label: '15 back home he spots a tiny hole (kitchen, he holds a cap up)', cam: push(c14, c15, p15.hx + 0.2 * p15.r, p15.hy + 1.5 * p15.r, z15 * 0.97, 1.05),
     people: [{ ...X.who('me', p15, [[-1, 'live276', o15]]), yaw: 0.25 }] });
   // ---------- V16 [board] "hole in the top of every pen cap." ----------
-  X.board(B.holeBoard, c15, c16, { label: '16 board: the tiny hole in the top of a pen cap', bg: '#F4E6C8', o: { mode: 'hole', at: 0.25 }, cam: X.KC(c15, [[c15, 540, 940, 1.0], [c16, 540, 960, 1.06]], false) });
-  // ---------- V17 THE PUNCHLINE "It's there so air can still get through, for guys exactly like him." (kitchen_e): hero BIG, an air bubble above him, a palms-up shrug on 'for' ----------
-  const o17a = { p: 'talk', beats: [0.2, 0.9, 1.5], ex: 'happy', nod: 0.04 }, o17b = { p: 'shrug', at: 0.1, hold: 1.4, ex: 'happy', nod: 0.04 }, p17 = X.place(KE, 'fridgeHead', 'hero', 'live276', o17a, 0.3, 1), z17 = X.headZ(p17, 330);
-  const cy17 = p17.hy + 0.5 * p17.r, bub = [p17.hx + 2.15 * p17.r, p17.hy - 0.7 * p17.r], bR = 1.0 * p17.r;
-  X.shot(KE, c16, END, { label: "17 it's there so air can still get through, for guys exactly like him (hero big, the air bubble)", cam: X.KC(c16, [[c16, p17.hx, cy17, z17 * 0.97], [END, p17.hx, cy17 - 6, z17 * 1.05]]),
-    people: [{ ...X.who('me', p17, [[c16 - 1, 'live276', o17a], [tGag, 'live276', o17b]]), yaw: 0.2 }] });
-  X.tops(c16, END, [(g, a, b, t) => B.airBubble(g, bub[0], bub[1], bR, t - c16, ss((t - c16) / 0.2))]);
-  X.key(c16, END, 'bubble', () => [bub[0] - bR, bub[1] - bR, bub[0] + bR, bub[1] + bR]);
+  const cH = w(9, "it's") - 0.05 + 0.0, cA = w(9, 'air') - 0.05;
+  X.board(B.holeBoard, c15, cH, { label: '16 board: the tiny hole in the top of a pen cap', bg: '#F4E6C8', o: { mode: 'hole', at: 0.25 }, cam: X.KC(c15, [[c15, 540, 940, 1.0], [cH, 540, 960, 1.05]], false) });
+  // ---------- V17 "It's there so" (kitchen_e): he explains, palms open ----------
+  const o17a = { p: 'talk', beats: [0.1, 0.7], ex: 'happy', nod: 0.04 }, p17 = X.place(KE, 'fridgeHead', 'hero', 'live276', o17a, 0.3, 1), z17 = X.headZ(p17, 385);
+  X.shot(KE, cH, cA, { label: "17 it's there so (he explains)", cam: push(cH, cA, p17.hx, p17.hy + 1.4 * p17.r, z17 * 0.97, 1.05), people: [{ ...X.who('me', p17, [[cH - 1, 'live276', o17a]]), yaw: 0.2 }] });
+  // ---------- V18 [board] "air can still get through," ----------
+  X.board(B.holeBoard, cA, tGag, { label: '18 board: air still gets through the hole', bg: '#2A3A6A', o: { mode: 'air' }, cam: X.KC(cA, [[cA, 540, 960, 1.0], [tGag, 540, 980, 1.05]], false) });
+  // ---------- V19 THE PUNCHLINE "for guys exactly like him." (kitchen_e, hero BIG): palms up, a grin ----------
+  const o19 = { p: 'shrug', at: 0.2, hold: 1.4, ex: 'happy', nod: 0.04 }, p19 = X.place(KE, 'fridgeHead', 'hero', 'live276', o19, 0.3, 1), z19 = X.headZ(p19, 385);
+  X.shot(KE, tGag, END, { label: '19 for guys exactly like him (hero big, palms up)', cam: push(tGag, END, p19.hx, p19.hy + 1.4 * p19.r, z19 * 0.97, 1.06), people: [{ ...X.who('me', p19, [[tGag - 1, 'live276', o19]]), yaw: 0.2 }] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['pen', 'died', 'alarm', 'cap', 'windpipe', 'air', 'whistle', 'x-ray', 'nothing', 'plastic', 'camera', 'throat', 'hole', 'tiny', 'guys'], yAt: () => 1480 });
   X.sf(w(2, 'blares'), 'ding', -12); X.sf(w(3, 'shoots'), 'pop', -10); X.sf(w(5, 'whistle'), 'ding', -15); X.sf(w(7, 'pull') + 0.05, 'pop', -9); X.sf(w(8, 'hole') + 0.02, 'ding', -13); X.sf(tGag, 'lowhit', -10);
