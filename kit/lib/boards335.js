@@ -14,13 +14,19 @@ function balloonShape(g, col, hi, s = 1) {   // knot at (0,0), body up (-y), uni
   g.fillStyle = col; g.beginPath(); g.ellipse(0, -5.2, 4.2, 5.2, 0, 0, 7); g.fill();
   g.fillStyle = hi; g.beginPath(); g.ellipse(-1.5, -7.2, 1.1, 1.9, -0.4, 0, 7); g.fill(); g.restore();
 }
-addProp('bal335', 9, 'h', { rot: 0, use: [0, 0], band: 0, draw(g) { balloonShape(g, '#E8283A', 'rgba(255,255,255,0.6)'); } });
-addProp('bal335b', 14, 'h', { rot: 0, use: [0, 0], band: 0, draw(g) { balloonShape(g, '#F2C230', 'rgba(255,255,255,0.65)'); } });
+// hand-held (the 'bottle' layout): grip at the body centre, the knotted neck at the top = the mouth point
+function heldBalloon(g, col, hi) {
+  g.lineJoin = 'round'; g.fillStyle = INK; g.beginPath(); g.ellipse(0, 3, 4.6, 5.4, 0, 0, 7); g.fill(); g.beginPath(); g.moveTo(-1.5, -2); g.lineTo(1.5, -2); g.lineTo(1, -4.4); g.lineTo(-1, -4.4); g.closePath(); g.fill();
+  g.fillStyle = col; g.beginPath(); g.ellipse(0, 3, 3.9, 4.7, 0, 0, 7); g.fill(); g.beginPath(); g.moveTo(-1, -1.8); g.lineTo(1, -1.8); g.lineTo(0.6, -3.9); g.lineTo(-0.6, -3.9); g.closePath(); g.fill();
+  g.fillStyle = hi; g.beginPath(); g.ellipse(-1.4, 1, 0.9, 1.8, -0.35, 0, 7); g.fill();
+}
+addProp('bal335', 11, 'h', { rot: -PI / 2, use: [0, -4], band: 6, draw(g) { heldBalloon(g, '#E8283A', 'rgba(255,255,255,0.6)'); } });
+addProp('bal335b', 15, 'h', { rot: -PI / 2, use: [0, -4], band: 6, draw(g) { heldBalloon(g, '#F2C230', 'rgba(255,255,255,0.65)'); } });
 
 // a bunch of party balloons on strings floating near a ceiling (plate px; x, y = the bunch centre, s = px per unit)
 export function partyBalloons(g, x, y, s, t) {
   const cols = ['#E8283A', '#2F7FD8', '#F2C230', '#2FB36A', '#E86AB0', '#7A5AC8'];
-  for (let i = 0; i < 6; i++) { const bx = x + (i - 2.5) * 5.2 * s + 0.5 * s * sin(t * 1.3 + i), by = y + (i % 2 ? 4 : -4) * s + 0.8 * s * sin(t * 1.7 + i * 2);
+  for (let i = 0; i < 6; i++) { const bx = x + (i - 2.5) * 3.8 * s + 0.5 * s * sin(t * 1.3 + i), by = y + (i % 2 ? 4 : -4) * s + 0.8 * s * sin(t * 1.7 + i * 2);
     g.save(); g.translate(bx, by + 5 * s); g.strokeStyle = 'rgba(40,40,60,0.7)'; g.lineWidth = max(2, 0.18 * s); g.beginPath(); g.moveTo(0, 2 * s); g.quadraticCurveTo(2 * s * sin(t + i), 8 * s, 0.5 * s * (i - 2.5), 16 * s); g.stroke();
     balloonShape(g, cols[i], 'rgba(255,255,255,0.55)', s * 0.9); g.restore(); }
 }

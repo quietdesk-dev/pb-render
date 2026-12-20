@@ -34,14 +34,14 @@ export default function spec() {
   // ---------- 2 "At her friend's party, there are balloons everywhere." (kitchen_c): she waves hello, a bunch of balloons floats behind ----------
   const KC = 'kitchen_c', o3 = PS('wave', { at: 0.2, ex: 'happy', sw: 0.4 }), p3 = standOn(X, KC, 'counter', 'hero', 'sw335', o3, 1), cam3 = CM(p3, 330, 1.7, 0.2);
   X.shot(KC, c2, c3, { label: "2 at her friend's party balloons everywhere (kitchen: she waves, a bunch of balloons at the ceiling)", cam: push(c2, c3, ...cam3, 1.04),
-    people: [X.who('me', p3, [[c2 - 1, 'sw335', o3]])], fore: [(g, tl, v, t) => B.partyBalloons(g, p3.hx - 1.1 * p3.r * 1.6, p3.hy - 2.7 * p3.r, p3.r * 0.55, t)] });
+    people: [X.who('me', p3, [[c2 - 1, 'sw335', o3]])], fore: [(g, tl, v, t) => B.partyBalloons(g, p3.hx + 2.3 * p3.r, p3.hy - 0.5 * p3.r, p3.r * 0.1, t)] });
   // ---------- 3 "She breathes in from one to make her voice squeaky." (living_b_party): behind the couch she sips air from a balloon, a friend laughs ----------
   const LB = 'living_b_party', o4 = PS('drink', { prop: 'bal335', at: 1.4, sip: 1.2, tipA: 0.15, ex: 'happy', sw: 0.3 }), p4 = standOn(X, LB, 'behind', 'hero', 'sw335', o4, 1);
   const o4f = PS('sitCouch', { ex: 'happy', sw: 0.5 }), q4f = seated(LB, 'couchHip2', 'fr2', 'sw335', o4f, -1);
   X.shot(LB, c3, c4, { label: '3 she breathes in from one to make her voice squeaky (behind the couch, balloon at her lips, a friend on the couch grins)', cam: push(c3, c4, ...cc(p4.hx + 1.4 * p4.r, p4.hy + 1.5 * p4.r, X.headZ(p4, 280)), 1.04),
     people: [X.who('me', p4, [[c3 - 1, 'sw335', o4]]), X.who('f', q4f.p, [[c3 - 1, 'sw335', q4f.o]])], fore: [layer(LB, 'couch')] });
   // ---------- 4a "Everyone laughs," (kitchen_e): two friends crack up ----------
-  const KE = 'kitchen_e', oA = PS('cheer', { ex: 'happy', sw: 0.2 }), oB = PS('shrug', { ex: 'happy', sw: 0.2 }), fh = pt(KE, 'fridgeHead'), pA = X.place(KE, 'fridgeHead', 'fr1', 'sw335', oA, 0.25, 1), pB = X.place(KE, [fh[0] - 330, fh[1] + 20, fh[2]], 'fr2', 'sw335', oB, 0.25, 1);
+  const KE = 'kitchen_e', oA = PS('cheer', { at: 0.1, ex: 'happy', sw: 0.2 }), oB = PS('shrug', { at: 0.1, ex: 'happy', sw: 0.2 }), fh = pt(KE, 'fridgeHead'), pA = X.place(KE, 'fridgeHead', 'fr1', 'sw335', oA, 0.25, 1), pB = X.place(KE, [fh[0] - 330, fh[1] + 20, ppm(KE, 'fridgeHead')], 'fr2', 'sw335', oB, 0.25, 1);
   X.shot(KE, c4, c4b, { label: '4a everyone laughs (kitchen: two friends crack up, one cheers, one shrugs and grins)', cam: push(c4, c4b, ...cc((pA.hx + pB.hx) / 2, pA.hy + 1.5 * pA.r, X.headZ(pA, 300) * 0.9), 1.04),
     people: [X.who('f1', pA, [[c4 - 1, 'sw335', oA]]), X.who('f2', pB, [[c4 - 1, 'sw335', oB]])], fore: [layer(KE, 'mid')] });
   // ---------- 4b "so she takes a much bigger breath." (living_c_party): in the armchair, a BIG yellow balloon at her lips ----------
@@ -75,7 +75,7 @@ export default function spec() {
   (SE[EA] = SE[EA] || []).push(clinicSeat(X, { p: p12, act: 'sw335', o: o12 }));
   X.shot(EA, c8b, c9, { label: '8b this can be much worse (ER bed: she sits up, shaken)', cam: push(c8b, c9, ...cam12, 1.04), people: [{ ...X.who('me', p12, [[c8b - 1, 'sw335', o12]]), yaw: 0.3 }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- 9a "At school, everyone begs for the squeaky voice again." (class_b): two classmates beg with their hands together ----------
-  const CB = 'class_b', oF = PS('cheer', { ex: 'happy', sw: 0.3 }), oG = PS('point', { ex: 'happy', sw: 0.3 }), h1 = pt(CB, 'headL'), pF = X.place(CB, 'headL', 'fr1', 'sw335', oF, 0.25, 1), pG = X.place(CB, [h1[0] + 420, h1[1], h1[2]], 'fr2', 'sw335', oG, 0.25, 1);
+  const CB = 'class_b', oF = PS('cheer', { at: 0.1, ex: 'happy', sw: 0.3 }), oG = PS('point', { at: 0.1, ex: 'happy', sw: 0.3 }), h1 = pt(CB, 'headL'), pF = X.place(CB, 'headL', 'fr1', 'sw335', oF, 0.25, 1), pG = X.place(CB, [h1[0] + 420, h1[1], ppm(CB, 'headL')], 'fr2', 'sw335', oG, 0.25, 1);
   X.shot(CB, c9, c9b, { label: '9a everyone begs for the squeaky voice again (classroom: two classmates beg and point at her desk)', cam: push(c9, c9b, ...cc((pF.hx + pG.hx) / 2, pF.hy + 1.5 * pF.r, X.headZ(pF, 300) * 0.9), 1.04),
     people: [X.who('f1', pF, [[c9 - 1, 'sw335', oF]]), X.who('f2', pG, [[c9 - 1, 'sw335', oG]])], fore: [layer(CB, 'mid')] });
   // ---------- 9b THE PUNCHLINE "She just stares." (class_a): she sits at her desk, arms crossed, deadpan, BIG ----------
