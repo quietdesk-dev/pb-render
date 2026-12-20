@@ -26,11 +26,13 @@ export default function spec() {
   const dxOf = (p, R, T) => (t) => (ACTIONS.pose(t - T, R).dx || 0) * p.f * p.sc;
   // a running / walking person that stays in frame: placed so that at the shot's middle he is at x = C; the camera follows him
   const follow = (p, R, T, t0, t1, C) => { const dx = dxOf(p, R, T); slide(p, C - (p.hx + (dx(t0) + dx(t1)) / 2)); return { dx, hx: (t) => p.hx + dx(t) }; };
+  // standOn, but the feet are aligned with the STAND pose (a run / walk pose at t = 0 has an ankle in the air and would shift the person)
+  const standR = (ang, key, who, act, o, f) => { const p = X.place(ang, key + 'Head', who, act, o, 0.25, f), a = X.jointAt(p, act, 0, PS('stand'), 'AB'), fl = pt(ang, key + 'Feet'), dy = fl[1] - a[1] - 0.12 * p.r; p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };
   const c1 = w(1, 'hit') - 0.05, c2 = L0(2), c2b = w(2, 'sprints') - 0.05, c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c7 = L0(7), c8 = L0(8), c8b = w(8, 'and') - 0.05, c9 = L0(9);
   const tFall = w(3, 'both') - 0.3;
   // ---------- 1a FRAME 0 "This guy ran downstairs in socks" (hall_b): he sprints down the hall in his socks, the camera follows ----------
   const HB = 'hall_b', R1 = PS('run', { rate: 0.2, ex: 'determined' }), T1 = -0.3, p1 = X.place(HB, 'head', 'hero', 'sw318', R1, 0.25, 1), z1 = X.headZ(p1, 320) * 0.88, f1 = follow(p1, R1, T1, 0, c1, 760), half1 = 540 / z1;
-  const kf1 = []; for (let t = 0; t < c1; t += 0.2) kf1.push([t, max(half1, min(1620 - half1, f1.hx(t) + 0.2 * p1.r)), p1.hy + 2.6 * p1.r, z1]); kf1.push([c1, max(half1, min(1620 - half1, f1.hx(c1) + 0.2 * p1.r)), p1.hy + 2.6 * p1.r, z1]);
+  const kf1 = []; for (let t = 0; t < c1; t += 0.2) kf1.push([t, ...cc(f1.hx(t) + 0.2 * p1.r, p1.hy + 2.6 * p1.r, z1)]); kf1.push([c1, ...cc(f1.hx(c1) + 0.2 * p1.r, p1.hy + 2.6 * p1.r, z1)]);
   X.shot(HB, 0, c1, { label: '1a he ran downstairs in socks (frame 0: sprinting down the hall, the camera follows)', cam: X.KC(0, kf1), people: [X.who('me', p1, [[T1, 'sw318', R1]])] });
   // ---------- 1b "and hit his head. Here's why." (er2_a, flash-forward): he sits on the ER bed, dizzy ----------
   const EA = 'er2_a', o2 = PS('sitChair', { seated: 1, furn: false, bed: 1, at: 0.1, ex: 'worried', sw: 0.6 }), q20 = X.place(EA, 'head', 'hero', 'sw318', o2, 0.25, 1), hd2 = pt(EA, 'head'), p2 = X.place(EA, [hd2[0] - 0.4 * q20.r, hd2[1] - 1.7 * q20.r, ppm(EA, 'head')], 'hero', 'sw318', o2, 0.25, 1), z2 = X.headZ(p2, 300);
@@ -42,22 +44,22 @@ export default function spec() {
   X.shot(BD, c2, c2b, { label: "2a he's late (bedroom: he checks the phone, shocked)", cam: push(c2, c2b, p3.hx + 0.2 * p3.r, p3.hy + 1.5 * p3.r, z3, 1.04),
     people: [X.who('me', p3, [[c2 - 1, 'sw318', o3]], { clipBelow: ftD + 2 })], fore: [layer(BD, 'foot')] });
   // ---------- 2b "so he sprints for the stairs in his socks." (living_c): he runs across the living room, the camera follows ----------
-  const LC = 'living_c', R4 = PS('run', { rate: 0.2, ex: 'determined' }), T4 = c2b - 0.3, p4 = standOn(X, LC, 'floor', 'hero', 'sw318', R4, 1), z4 = X.headZ(p4, 330) * 0.88, f4 = follow(p4, R4, T4, c2b, c3, 760), half4 = 540 / z4;
-  const kf4 = []; for (let t = c2b; t < c3; t += 0.2) kf4.push([t, max(half4, min(1620 - half4, f4.hx(t) + 0.2 * p4.r)), p4.hy + 2.4 * p4.r, z4 * (0.98 + 0.02 * (t - c2b))]); kf4.push([c3, max(half4, min(1620 - half4, f4.hx(c3) + 0.2 * p4.r)), p4.hy + 2.4 * p4.r, z4 * 1.03]);
+  const LC = 'living_c', R4 = PS('run', { rate: 0.2, ex: 'determined' }), T4 = c2b - 0.3, p4 = standR(LC, 'floor', 'hero', 'sw318', R4, 1), z4 = X.headZ(p4, 330) * 0.88, f4 = follow(p4, R4, T4, c2b, c3, 760), half4 = 540 / z4;
+  const kf4 = []; for (let t = c2b; t < c3; t += 0.2) kf4.push([t, ...cc(f4.hx(t) + 0.2 * p4.r, p4.hy + 2.4 * p4.r, z4 * (0.98 + 0.02 * (t - c2b)))]); kf4.push([c3, ...cc(f4.hx(c3) + 0.2 * p4.r, p4.hy + 2.4 * p4.r, z4 * 1.03)]);
   X.shot(LC, c2b, c3, { label: '2b he sprints for the stairs in his socks (living room, the camera follows him across)', cam: X.KC(c2b, kf4), people: [X.who('me', p4, [[T4, 'sw318', R4]])] });
   // ---------- 3 "His foot slides on the wood, and both feet fly out." (kitchen_c): he stands, then his feet fly out and he drops (wide, head to floor in frame) ----------
   const KC = 'kitchen_c', o5 = PS('stand', { ex: 'shocked', sw: 1.2 }), o5f = PS('fall', { stay: 1, at: 0.05 }), p5 = standOn(X, KC, 'counter', 'hero', 'sw318', o5, 1), fy5 = pt(KC, 'counterFeet')[1], z5 = min(1920 / (fy5 - p5.hy + 2.2 * p5.r), 1080 / (8.2 * p5.r)), cy5 = (p5.hy - 1.4 * p5.r + fy5 + 0.8 * p5.r) / 2;
-  X.shot(KC, c3, c4, { label: '3 his foot slides and both feet fly out (kitchen: he stands, then drops, wide)', cam: X.KC(c3, [[c3, ...cc(p5.hx + 2.2 * p5.r, cy5, z5 * 1.0)], [c4, ...cc(p5.hx + 2.2 * p5.r, cy5, z5 * 1.04)]]),
+  X.shot(KC, c3, c4, { label: '3 his foot slides and both feet fly out (kitchen: he stands, then drops, wide)', cam: X.KC(c3, [[c3, ...cc(p5.hx - 2.2 * p5.r * p5.f, cy5, z5 * 1.0)], [c4, ...cc(p5.hx - 2.2 * p5.r * p5.f, cy5, z5 * 1.04)]]),
     people: [{ ...X.who('me', p5, [[c3 - 1, 'sw318', o5], [tFall, 'sw318', o5f]]), yaw: 0.45 }] });
   // ---------- 4 [board] "He bumps down every step, and his head smacks the floor." ----------
   X.board((g, u) => B.stairsBoard(g, u, { skin: CAST.hero.skin, shirt: CAST.hero.top, hair: CAST.hero.hairCol }), c4, c5, { label: '4 board: he bumps down every wooden step, a big smack on the floor (stars, a red burst)', bg: '#7B4A26', diagram: false, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 975, 1.05]], false) });
   // ---------- 5 "At the bottom, he lies there, dizzy, hand on his head." (kitchen_a): lying on the floor, dizzy, a hand on his head (wide) ----------
   const KA = 'kitchen_a', o6 = PS('fall', { stay: 1, at: 0.05 }), p6 = standOn(X, KA, 'counter', 'hero', 'sw318', PS('stand'), -1), fy6 = pt(KA, 'counterFeet')[1], z6 = min(1920 / (fy6 - p6.hy + 2.2 * p6.r), 1080 / (8.2 * p6.r)), cy6 = (p6.hy - 1.4 * p6.r + fy6 + 0.8 * p6.r) / 2;
-  X.shot(KA, c5, c6, { label: '5 at the bottom he lies there, dizzy, hand on his head (kitchen floor, wide)', cam: push(c5, c6, p6.hx - 2.2 * p6.r, cy6, z6, 1.04),
+  X.shot(KA, c5, c6, { label: '5 at the bottom he lies there, dizzy, hand on his head (kitchen floor, wide)', cam: push(c5, c6, p6.hx - 2.2 * p6.r * p6.f, cy6, z6, 1.04),
     people: [{ ...X.who('me', p6, [[c5 - 1.7, 'sw318', o6]]), yaw: 0.45 }] });
   // ---------- 6 "His mom runs over and says, 'Don't move!'" (kitchen_e): mom runs in, the camera follows ----------
-  const KE = 'kitchen_e', R7 = PS('run', { rate: 0.2, ex: 'shocked' }), T7 = c6 - 0.3, p7 = standOn(X, KE, 'counter', 'mom', 'sw318', R7, -1), z7 = X.headZ(p7, 330) * 0.88, f7 = follow(p7, R7, T7, c6, c7, 810), half7 = 540 / z7;
-  const kf7 = []; for (let t = c6; t < c7; t += 0.2) kf7.push([t, max(half7, min(1620 - half7, f7.hx(t) - 0.2 * p7.r)), p7.hy + 2.6 * p7.r, z7 * (0.98 + 0.02 * (t - c6))]); kf7.push([c7, max(half7, min(1620 - half7, f7.hx(c7) - 0.2 * p7.r)), p7.hy + 2.6 * p7.r, z7 * 1.03]);
+  const KE = 'kitchen_e', R7 = PS('run', { rate: 0.2, ex: 'shocked' }), T7 = c6 - 0.3, p7 = standR(KE, 'counter', 'mom', 'sw318', R7, -1), z7 = X.headZ(p7, 330) * 0.88, f7 = follow(p7, R7, T7, c6, c7, 810), half7 = 540 / z7;
+  const kf7 = []; for (let t = c6; t < c7; t += 0.2) kf7.push([t, ...cc(f7.hx(t) - 0.2 * p7.r, p7.hy + 2.6 * p7.r, z7 * (0.98 + 0.02 * (t - c6)))]); kf7.push([c7, ...cc(f7.hx(c7) - 0.2 * p7.r, p7.hy + 2.6 * p7.r, z7 * 1.03)]);
   X.shot(KE, c6, c7, { label: "6 his mom runs over and says don't move (kitchen: mom runs in, shocked, the camera follows)", cam: X.KC(c6, kf7), people: [X.who('mom', p7, [[T7, 'sw318', R7]])] });
   // ---------- 7 "At the ER, the doctor checks his head and says he got lucky." (clinic_c): he sits on the table, the doctor shines a penlight ----------
   const CC = 'clinic_c', o8 = PS('sitChair', { seated: 1, furn: false, dangle: 1, at: 0.1, ex: 'worried' }), o8d = PS('docTool', { prop: 'penlight', seated: 1, furn: false, at: 0.1, ex: 'focus' });
@@ -76,7 +78,7 @@ export default function spec() {
     people: [X.who('me', p10, [[c8b - 1, 'sw318', q10.o]])], fore: [layer(KB, 'mid')] });
   // ---------- 9 THE PUNCHLINE "Now he takes the stairs one step at a time, and his little brother passes him." (hall_b): he creeps along, the kid sprints past ----------
   const RH = PS('walk', { rate: 0.18, ex: 'flat', swing: 0.3 }), RK = PS('run', { rate: 0.2, ex: 'happy' }), T9 = c9 - 0.3, tm = w(9, 'passes') + 0.1, CX = 800;
-  const onFloor = (who, act, o, f) => { const p = X.place(HB, 'head', who, act, o, 0.25, f), a = X.jointAt(p, act, 0, o, 'AB'), fl = pt(HB, 'feet'), dy = fl[1] - a[1] - 0.12 * p.r; p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };
+  const onFloor = (who, act, o, f) => { const p = X.place(HB, 'head', who, act, o, 0.25, f), a = X.jointAt(p, act, 0, PS('stand'), 'AB'), fl = pt(HB, 'feet'), dy = fl[1] - a[1] - 0.12 * p.r; p.y += dy; p.hy += dy; p.chest = [p.chest[0], p.chest[1] + dy]; p.belly = [p.belly[0], p.belly[1] + dy]; return p; };
   const p11 = X.place(HB, 'head', 'hero', 'sw318', RH, 0.25, 1), p12 = onFloor('bro', 'sw318', RK, 1), dh = dxOf(p11, RH, T9), dk = dxOf(p12, RK, T9);
   slide(p11, CX - (p11.hx + dh(tm))); slide(p12, CX + 5 * p12.r - (p12.hx + dk(tm)));
   const z11 = min(X.headZ(p11, 300), 1920 / (p11.hy + 8 * p11.r - (p11.hy - 1.5 * p11.r)));
