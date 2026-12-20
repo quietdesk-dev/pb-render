@@ -26,7 +26,7 @@ export function putAt(P, sd, C, h, o = {}) { reach(P, sd, C, h); limitArm(P, sd,
 export function put(P, sd, dx, dy, h, o = {}) { const S = shoulderOf(P); putAt(P, sd, [S[0] + dx, S[1] + dy], h, o); }
 // rest: the near hand hangs by the front edge of the body, the far hand just behind its back edge (both visible, like a front view)
 // (torso-frame points, so a leaning body keeps them outside its outline: hip = 0, up = -y, front = +x)
-const RQ = { F: [21, -4, 0.2], B: [-21, -4, -0.1] }, RQ4 = { F: [3, -3, 0.12], B: [1, -3, 0.08] };   // K4: the hands hang straight under the shoulders (k4body.js spreads them sideways by the facing)
+const RQ = { F: [21, -4, 0.2], B: [-21, -4, -0.1] }, RQ4 = { F: [2, -1, 0.08], B: [0, -1, 0.05] };   // K4: the hands hang straight under the shoulders (k4body.js spreads them sideways by the facing)
 const torsoPt = (P, x, y) => { const c = cos(P.lean), s = sin(P.lean); return [P.rx + x * c - y * s, P.ry + x * s + y * c]; };
 const restQ = (sd, t, k = 0) => (P) => { const q = K4S.cur ? RQ4[sd] : RQ[sd], j = K4S.cur ? 0 : 1.5; return [torsoPt(P, q[0] + j * sin(t * 1.3 + k), q[1] + j * sin(t * 1.1 + k)), q[2]]; };   // K4: no hand jiggle
 const rest = (P, sd, t, k = 0) => { const [C, h] = restQ(sd, t, k)(P); putAt(P, sd, C, h); P['h' + sd] = 'open'; };

@@ -135,7 +135,7 @@ function k4Bed(sc, pts) {
   for (const a of sc.people || []) {
     const C = CAST[a.who] || {}; if (C.look !== 'real' || a.extra || a.noBed) continue;
     let H; try { H = headAt(a, a.from ?? 0); } catch (e) { continue; }
-    const pr = keys.find(([h]) => hypot(pts[h][0] - H.h[0], pts[h][1] - H.h[1]) < 1.6 * H.r); if (!pr) continue;
+    const pr = keys.find(([h]) => hypot(pts[h][0] - H.h[0], pts[h][1] - H.h[1]) < 2.0 * H.r); if (!pr) continue;   // 2 r: sitting up puts the head ~1.7 r above the lie point
     a.lieSpot = sc.set + ':' + pr[0]; if (!a.k4) continue;
     const hp = pts[pr[0]], cp = pts[pr[1]], d2 = nz([cp[0] - hp[0], cp[1] - hp[1]]), P = H.P, J = joints(P), s = PSC(a), hip = [P.x + J.H[0] * s * P.f, a.y + J.H[1] * s];
     const lying = !!P.seatless || /^lie/.test(P.pose || '');

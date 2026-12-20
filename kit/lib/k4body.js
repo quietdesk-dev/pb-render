@@ -50,13 +50,13 @@ function shoe(g, F, A, toe, zA, C, far) {   // a shoe as a small solid: heel -> 
 function arm3(F, J, P, C, sd, t) {   // shoulder (side of the chest) -> elbow (a 3D two-bone solve, bent like the rig) -> the rig's own wrist + hand
   const zg = sd === 'F' ? 1 : -1, D = F.D, Ss = torsoPt(P, 0, -66), zS = zg * (D.SW - 5), W = J['W' + sd], Cc = J['C' + sd], wd = C.wide || 1;
   const Hd = headOf(P), ha = P.lean + P.head, hf = (q) => { const dx = q[0] - Hd[0], dy = q[1] - Hd[1]; return [dx * cos(ha) + dy * sin(ha), -dx * sin(ha) + dy * cos(ha)]; };   // a point in the head frame (x = across the face)
-  const kHead = ss((44 - dist(Cc, Hd)) / 14), [hfx] = hf(Cc);
+  const swing = String((P.k2 || {}).side || '').includes(sd), kHead = swing ? 0 : ss((44 - dist(Cc, Hd)) / 14), [hfx] = hf(Cc);   // a swinging arm (walk / run / wave / fall) stays at its own side
   const c = cos(P.lean), s = sin(P.lean), dx = Cc[0] - J.H[0], dy = Cc[1] - J.H[1], hx = dx * c + dy * s, hy = -dx * s + dy * c;
-  const kFwd = ss((hx - (D.fx - 3)) / 5) * ss((8 - hy) / 6) * ss((hy + 86) / 6), kIn = max(kFwd, bodyK(Cc, J, P, C));
+  const kFwd = swing ? 0 : ss((hx - 4) / 6) * ss((8 - hy) / 6) * ss((hy + 86) / 6), kIn = kFwd;   // a hand forward of the hanging line, at body height, comes in front of the body
   const zBody = lerp(zg * (D.SW - 2.5), zg * (D.SW - 5) * 0.42, kIn), zW = lerp(zBody, clamp(hfx, -30, 30), kHead), xs = lerp(0, Hd[0] + 6 - Cc[0], kHead * 0.85);
   const W3 = [W[0] + xs, W[1], zW], C3 = [Cc[0] + xs, Cc[1], zW], S3 = [Ss[0], Ss[1], zS];
   const a = LEN.ua, b = LEN.fa, u = [W3[0] - S3[0], W3[1] - S3[1], W3[2] - S3[2]], d0 = hypot(...u) || 1e-3, d = min(d0, (a + b) * 0.999), un = u.map((v) => v / d0);
-  const Er = J['E' + sd], pole0 = [Er[0] - J.S[0], Er[1] - J.S[1], zg * 10], pd = pole0[0] * un[0] + pole0[1] * un[1] + pole0[2] * un[2];
+  const Er = J['E' + sd], pole0 = [Er[0] - J.S[0], Er[1] - J.S[1], zg * 3], pd = pole0[0] * un[0] + pole0[1] * un[1] + pole0[2] * un[2];
   let pl = pole0.map((v, i) => v - pd * un[i]); const pn = hypot(...pl); pl = pn < 1e-3 ? [0, 0, zg] : pl.map((v) => v / pn);
   const al = (a * a - b * b + d * d) / (2 * d), h = sqrt(max(0, a * a - al * al)), E3 = [0, 1, 2].map((i) => S3[i] + un[i] * al + pl[i] * h);
   const P2 = (q) => F.pr([q[0], q[1]], q[2]), Sp = P2(S3), Ep = P2(E3), Wp = P2(W3), Cp = P2(C3);
