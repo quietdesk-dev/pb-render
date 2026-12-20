@@ -1,0 +1,632 @@
+{
+ "s293_001": {
+  "start": 0.0,
+  "end": 3.385,
+  "onsets": [],
+  "text": "This girl dyed her hair, and her face swelled up. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "dyed",
+    0.526,
+    0.751
+   ],
+   [
+    "her",
+    0.776,
+    0.876
+   ],
+   [
+    "hair,",
+    0.926,
+    1.176
+   ],
+   [
+    "and",
+    1.226,
+    1.301
+   ],
+   [
+    "her",
+    1.326,
+    1.401
+   ],
+   [
+    "face",
+    1.476,
+    1.701
+   ],
+   [
+    "swelled",
+    1.776,
+    2.076
+   ],
+   [
+    "up.",
+    2.101,
+    2.3
+   ],
+   [
+    "Here's",
+    2.626,
+    2.876
+   ],
+   [
+    "why.",
+    2.951,
+    3.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s293_002": {
+  "start": 3.385,
+  "end": 7.065,
+  "onsets": [],
+  "text": "She buys a box of hair dye and skips the skin test on the label.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.701,
+    3.776
+   ],
+   [
+    "buys",
+    3.826,
+    4.101
+   ],
+   [
+    "a",
+    4.101,
+    4.201
+   ],
+   [
+    "box",
+    4.201,
+    4.526
+   ],
+   [
+    "of",
+    4.551,
+    4.601
+   ],
+   [
+    "hair",
+    4.651,
+    4.826
+   ],
+   [
+    "dye",
+    4.876,
+    5.176
+   ],
+   [
+    "and",
+    5.226,
+    5.301
+   ],
+   [
+    "skips",
+    5.376,
+    5.676
+   ],
+   [
+    "the",
+    5.726,
+    5.776
+   ],
+   [
+    "skin",
+    5.851,
+    6.176
+   ],
+   [
+    "test",
+    6.251,
+    6.501
+   ],
+   [
+    "on",
+    6.551,
+    6.651
+   ],
+   [
+    "the",
+    6.651,
+    6.701
+   ],
+   [
+    "label.",
+    6.751,
+    7.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s293_003": {
+  "start": 7.065,
+  "end": 10.195,
+  "onsets": [],
+  "text": "She paints it on, and her scalp starts to itch and burn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.501,
+    7.576
+   ],
+   [
+    "paints",
+    7.626,
+    7.876
+   ],
+   [
+    "it",
+    7.901,
+    7.951
+   ],
+   [
+    "on,",
+    8.001,
+    8.251
+   ],
+   [
+    "and",
+    8.301,
+    8.376
+   ],
+   [
+    "her",
+    8.401,
+    8.476
+   ],
+   [
+    "scalp",
+    8.551,
+    8.901
+   ],
+   [
+    "starts",
+    8.951,
+    9.251
+   ],
+   [
+    "to",
+    9.301,
+    9.376
+   ],
+   [
+    "itch",
+    9.451,
+    9.651
+   ],
+   [
+    "and",
+    9.701,
+    9.776
+   ],
+   [
+    "burn.",
+    9.826,
+    10.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s293_004": {
+  "start": 10.195,
+  "end": 13.795,
+  "onsets": [],
+  "text": "Her body is allergic to one of the chemicals in the dye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    10.626,
+    10.701
+   ],
+   [
+    "body",
+    10.751,
+    11.101
+   ],
+   [
+    "is",
+    11.151,
+    11.251
+   ],
+   [
+    "allergic",
+    11.301,
+    11.73
+   ],
+   [
+    "to",
+    11.826,
+    11.851
+   ],
+   [
+    "one",
+    11.951,
+    12.051
+   ],
+   [
+    "of",
+    12.076,
+    12.151
+   ],
+   [
+    "the",
+    12.151,
+    12.201
+   ],
+   [
+    "chemicals",
+    12.251,
+    12.751
+   ],
+   [
+    "in",
+    12.801,
+    12.901
+   ],
+   [
+    "the",
+    12.901,
+    12.976
+   ],
+   [
+    "dye.",
+    13.026,
+    13.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s293_005": {
+  "start": 13.795,
+  "end": 16.605,
+  "onsets": [],
+  "text": "By morning, her eyes are swollen almost shut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    14.053,
+    14.203
+   ],
+   [
+    "morning,",
+    14.253,
+    14.528
+   ],
+   [
+    "her",
+    14.578,
+    14.703
+   ],
+   [
+    "eyes",
+    14.778,
+    15.078
+   ],
+   [
+    "are",
+    15.103,
+    15.203
+   ],
+   [
+    "swollen",
+    15.303,
+    15.728
+   ],
+   [
+    "almost",
+    15.778,
+    16.178
+   ],
+   [
+    "shut.",
+    16.278,
+    16.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s293_006": {
+  "start": 16.605,
+  "end": 19.775,
+  "onsets": [],
+  "text": "Her lips and throat start to swell, and breathing gets hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    16.903,
+    17.003
+   ],
+   [
+    "lips",
+    17.078,
+    17.328
+   ],
+   [
+    "and",
+    17.378,
+    17.453
+   ],
+   [
+    "throat",
+    17.528,
+    17.803
+   ],
+   [
+    "start",
+    17.853,
+    18.078
+   ],
+   [
+    "to",
+    18.103,
+    18.178
+   ],
+   [
+    "swell,",
+    18.253,
+    18.578
+   ],
+   [
+    "and",
+    18.628,
+    18.703
+   ],
+   [
+    "breathing",
+    18.753,
+    19.103
+   ],
+   [
+    "gets",
+    19.153,
+    19.353
+   ],
+   [
+    "hard.",
+    19.403,
+    19.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s293_007": {
+  "start": 19.775,
+  "end": 23.335,
+  "onsets": [],
+  "text": "At the ER, a shot and medicine bring the swelling down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.178,
+    20.253
+   ],
+   [
+    "the",
+    20.278,
+    20.378
+   ],
+   [
+    "ER,",
+    20.428,
+    20.928
+   ],
+   [
+    "a",
+    21.003,
+    21.053
+   ],
+   [
+    "shot",
+    21.153,
+    21.403
+   ],
+   [
+    "and",
+    21.428,
+    21.503
+   ],
+   [
+    "medicine",
+    21.553,
+    21.978
+   ],
+   [
+    "bring",
+    22.028,
+    22.178
+   ],
+   [
+    "the",
+    22.203,
+    22.253
+   ],
+   [
+    "swelling",
+    22.328,
+    22.703
+   ],
+   [
+    "down.",
+    22.753,
+    23.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s293_008": {
+  "start": 23.335,
+  "end": 25.465,
+  "onsets": [],
+  "text": "Her mom finally reads the box.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    23.403,
+    23.503
+   ],
+   [
+    "mom",
+    23.553,
+    23.903
+   ],
+   [
+    "finally",
+    23.978,
+    24.428
+   ],
+   [
+    "reads",
+    24.478,
+    24.753
+   ],
+   [
+    "the",
+    24.803,
+    24.853
+   ],
+   [
+    "box.",
+    24.903,
+    25.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s293_009": {
+  "start": 25.465,
+  "end": 29.74,
+  "onsets": [],
+  "text": "The color she picked: Natural Brown. The same color it already was.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.753,
+    25.803
+   ],
+   [
+    "color",
+    25.853,
+    26.128
+   ],
+   [
+    "she",
+    26.178,
+    26.253
+   ],
+   [
+    "picked:",
+    26.328,
+    26.64
+   ],
+   [
+    "Natural",
+    26.978,
+    27.378
+   ],
+   [
+    "Brown.",
+    27.428,
+    27.87
+   ],
+   [
+    "The",
+    28.078,
+    28.153
+   ],
+   [
+    "same",
+    28.228,
+    28.478
+   ],
+   [
+    "color",
+    28.553,
+    28.828
+   ],
+   [
+    "it",
+    28.853,
+    28.903
+   ],
+   [
+    "already",
+    28.953,
+    29.228
+   ],
+   [
+    "was.",
+    29.278,
+    29.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
