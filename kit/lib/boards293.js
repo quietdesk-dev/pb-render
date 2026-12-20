@@ -61,14 +61,14 @@ export function tableBox(g, x, y, h, hair, name, k = 1) { if (k <= 0) return; g.
 // ---------- 1. boxBoard: the box + the label card with SKIN TEST FIRST, skipped ----------
 export function boxBoard(g, u, o = {}) { const hair = o.hair || '#6A4327';
   bgf(g, '#B88AE8', '#3A2478', 540, 800); g.fillStyle = 'rgba(255,255,255,0.08)'; for (let i = 0; i < 5; i++) { ell(g, 150 + i * 200, 1760 + 30 * sin(i * 3), 120, 120); g.fill(); }
-  const kb = ss(u / 0.35); boxArt(g, 540, 640 + 40 * (1 - kb), 560, 800, hair, null, 0.7 + 0.3 * kb);
-  const kc = ss((u - 0.3) / 0.3), cy = 1420 + 160 * (1 - kc); g.save(); g.globalAlpha = kc;
+  const kb = ss(u / 0.35); boxArt(g, 540, 560 + 40 * (1 - kb), 480, 680, hair, null, 0.7 + 0.3 * kb);
+  const kc = ss((u - 0.3) / 0.3), cy = 1160 + 160 * (1 - kc); g.save(); g.globalAlpha = kc;
   g.fillStyle = INK; rr(g, 70, cy - 150, 940, 300, 36); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, 86, cy - 134, 908, 268, 28); g.fill();
   g.fillStyle = INK; rr(g, 120, cy - 60, 120, 120, 14); g.fill(); g.fillStyle = '#F7F7F7'; rr(g, 130, cy - 50, 100, 100, 8); g.fill();   // the empty check box
   fitText(g, 'SKIN TEST FIRST', 640, cy - 20, 640, 120, { col: '#1A1E2A', stroke: ['#FFFFFF', 1] }); fitText(g, 'WAIT 48 HOURS', 640, cy + 78, 520, 62, { col: '#6A6F80', stroke: ['#FFFFFF', 1] });
   const kx = ss((u - 1.1) / 0.18); if (kx > 0) { g.strokeStyle = INK; g.lineWidth = 34; g.lineCap = 'round'; g.beginPath(); g.moveTo(138, cy - 54); g.lineTo(138 + 84 * kx, cy - 54 + 108 * kx); g.moveTo(222, cy - 54); g.lineTo(222 - 84 * kx, cy - 54 + 108 * kx); g.stroke(); g.strokeStyle = '#E8302A'; g.lineWidth = 20; g.stroke(); }
   g.restore();
-  const ks = ss((u - 1.35) / 0.2); if (ks > 0) { g.save(); g.translate(560, 1010); g.rotate(-0.14); g.scale(0.7 + 0.3 * ks, 0.7 + 0.3 * ks); g.globalAlpha = ks; g.fillStyle = INK; rr(g, -330, -84, 660, 168, 26); g.fill(); g.fillStyle = '#E8302A'; rr(g, -316, -70, 632, 140, 20); g.fill(); fitText(g, 'SKIPPED', 0, 0, 560, 112, { col: '#FFFFFF', stroke: [INK, 6] }); g.restore(); }
+  const ks = ss((u - 1.35) / 0.2); if (ks > 0) { g.save(); g.translate(620, 930); g.rotate(-0.14); g.scale(0.7 + 0.3 * ks, 0.7 + 0.3 * ks); g.globalAlpha = ks; g.fillStyle = INK; rr(g, -330, -84, 660, 168, 26); g.fill(); g.fillStyle = '#E8302A'; rr(g, -316, -70, 632, 140, 20); g.fill(); fitText(g, 'SKIPPED', 0, 0, 560, 112, { col: '#FFFFFF', stroke: [INK, 6] }); g.restore(); }
   vig(g, 0.34, 520, 1300); grain(g, u); }
 
 // ---------- 2. allergyBoard: a molecule lands on the scalp, the alarm rings, plain defender cells rush in ----------
@@ -76,10 +76,9 @@ export function allergyBoard(g, u, o = {}) { const sk = o.skin || '#E0A47A';
   bgf(g, '#B060D8', '#2E1A5E', 540, 800);
   // the scalp: a skin band with a hair shaft coming out of it, cut-away side view
   g.fillStyle = INK; g.fillRect(-10, 1228, 1100, 700); g.fillStyle = sk; g.fillRect(0, 1240, 1080, 150); g.fillStyle = shade(sk, -0.14); g.fillRect(0, 1390, 1080, 530);
-  g.fillStyle = INK; rr(g, 786, 1010, 54, 260, 22); g.fill(); g.fillStyle = o.hair || '#6A4327'; rr(g, 794, 1018, 38, 246, 16); g.fill();
   // the molecule: a hexagon ring of six atoms + two bumps (green, no eyes), drops in then sits on the skin
-  const k = ss(u / 0.55), mx = lerp(300, 420, k), my = lerp(330, 1100, k) + (k >= 1 ? 6 * sin(u * 6) : 0);
-  g.save(); g.translate(mx, my); g.rotate(u * 0.5); g.strokeStyle = INK; g.lineWidth = 30; g.lineCap = 'round'; g.beginPath(); for (let i = 0; i <= 6; i++) { const a = i * PI / 3; g[i ? 'lineTo' : 'moveTo'](cos(a) * 92, sin(a) * 92); } g.stroke();
+  const k = ss(u / 0.55), mx = lerp(300, 420, k), my = lerp(330, 1060, k) + (k >= 1 ? 6 * sin(u * 6) : 0);
+  g.save(); g.translate(mx, my); g.scale(1.45, 1.45); g.rotate(u * 0.5); g.strokeStyle = INK; g.lineWidth = 30; g.lineCap = 'round'; g.beginPath(); for (let i = 0; i <= 6; i++) { const a = i * PI / 3; g[i ? 'lineTo' : 'moveTo'](cos(a) * 92, sin(a) * 92); } g.stroke();
   g.strokeStyle = '#7ED03A'; g.lineWidth = 16; g.stroke(); for (let i = 0; i < 6; i++) { const a = i * PI / 3; g.fillStyle = INK; g.beginPath(); g.arc(cos(a) * 92, sin(a) * 92, 36, 0, 7); g.fill(); g.fillStyle = i % 2 ? '#3FA83A' : '#A8E85A'; g.beginPath(); g.arc(cos(a) * 92, sin(a) * 92, 28, 0, 7); g.fill(); }
   g.restore();
   // the alarm bell (top right): swings, soft red rings
@@ -87,7 +86,7 @@ export function allergyBoard(g, u, o = {}) { const sk = o.skin || '#E0A47A';
     g.rotate(0.18 * sin(u * 14)); g.fillStyle = INK; g.beginPath(); g.moveTo(-150, 120); g.quadraticCurveTo(-140, -150, 0, -150); g.quadraticCurveTo(140, -150, 150, 120); g.closePath(); g.fill(); g.fillStyle = '#FFD84A'; g.beginPath(); g.moveTo(-130, 106); g.quadraticCurveTo(-122, -128, 0, -128); g.quadraticCurveTo(122, -128, 130, 106); g.closePath(); g.fill();
     g.fillStyle = 'rgba(255,255,255,0.5)'; ell(g, -52, -60, 24, 52, 0.4); g.fill(); g.fillStyle = INK; ell(g, 0, 140, 44, 34); g.fill(); g.fillStyle = '#FFB020'; ell(g, 0, 138, 32, 24); g.fill(); g.restore(); }
   // the defenders: 9 plain blue cells (white shine, no faces) stream from the right toward the molecule
-  const kd = ss((u - 0.7) / 0.9); if (kd > 0) for (let i = 0; i < 9; i++) { const sx = 1180 + 140 * (i % 3), sy = 1040 + 140 * ((i * 5) % 4) - 200, ex = mx + 140 + 90 * (i % 3) - 60 * ((i * 7) % 3), ey = my - 80 + 100 * (i % 4) - 30, a = cl(kd * 1.5 - i * 0.06, 0, 1), x = lerp(sx, ex, ss(a)), y = lerp(sy, ey, ss(a)) + 8 * sin(u * 8 + i), R = 54 + 8 * rnd(i);
+  const kd = ss((u - 0.35) / 0.8); if (kd > 0) for (let i = 0; i < 9; i++) { const sx = 1180 + 140 * (i % 3), sy = 1040 + 140 * ((i * 5) % 4) - 200, ex = mx + 140 + 90 * (i % 3) - 60 * ((i * 7) % 3), ey = my - 80 + 100 * (i % 4) - 30, a = cl(kd * 1.5 - i * 0.06, 0, 1), x = lerp(sx, ex, ss(a)), y = lerp(sy, ey, ss(a)) + 8 * sin(u * 8 + i), R = 54 + 8 * rnd(i);
     g.fillStyle = INK; g.beginPath(); g.arc(x, y, R + 9, 0, 7); g.fill(); g.fillStyle = '#3FA0F0'; g.beginPath(); g.arc(x, y, R, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,0.55)'; ell(g, x - 0.3 * R, y - 0.38 * R, 0.34 * R, 0.2 * R, -0.5); g.fill(); g.fillStyle = 'rgba(20,60,140,0.25)'; ell(g, x + 0.25 * R, y + 0.3 * R, 0.5 * R, 0.4 * R); g.fill(); }
   vig(g, 0.34, 520, 1300); grain(g, u); }
 
