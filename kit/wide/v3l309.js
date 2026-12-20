@@ -15,7 +15,6 @@ CAST.mom = { ...REAL_CAST.girlA, skin: REAL_CAST.girlC.skin, hairCol: REAL_CAST.
 CAST.doc = { ...REAL_CAST.docB };
 const hkOf = (p) => (CAST[p.who] || {}).hk || 0.86;
 addProp('wand309', 5, 'h', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); B.wandArt(g); } });
-addProp('dye309', 4.5, 'h', { rot: -PI / 2, use: [0, 0], band: 2.4, draw(g) { B.dyeUp(g); } });
 const PS = (pose, o = {}) => ({ pose, ...o });
 ACTIONS.sw309 = (t, o = {}) => { const { sw = 0.2, ex2, exAt = 0, ...r } = o, P = ACTIONS.pose(t, r); P.head += sw * 0.3 * sin(t * 3.1); if (ex2 && t >= exAt) P.ex = ex2; return P; };
 export default function spec() {
@@ -57,8 +56,9 @@ export default function spec() {
   X.shot(CL, c6, c7, { label: '5 she rubs it and it burns even worse (at her desk in class, wincing, the red eye)', cam: push(c6, c7, p6.hx + 0.3 * p6.r, p6.hy + 1.5 * p6.r, z6 * 0.97, 1.06), people: [{ ...X.who('me', p6, [[c6 - 1, 'sw309', q6.o]], { clipBelow: 2112 }), hideBelow: 'FB', yaw: 0.5 }], fore: [layer(CL, 'mid')] });
   X.tops(c6, c7, [eyeOn(p6, 'sw309', q6.o, c6 - 1, 0.5, one, red)]);
   // ---------- 6a "At the ER, the doctor puts yellow" (clinic_d): she sits on the exam table, the doctor holds up a small yellow dropper ----------
-  const E2 = 'clinic_d', o7 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), q7 = seated(E2, [pt(E2, 'patHip')[0] - 400, pt(E2, 'patHip')[1], ppm(E2, 'patHip')], 'hero', 'sw309', o7, 1), p7 = q7.p, oDo = PS('holdUp', { prop: 'dye309', ex: 'focus', at: 0.1 }), pDo = X.place(E2, [1290, pt(E2, 'docHead')[1], ppm(E2, 'docHead')], 'doc', 'sw309', oDo, 0.25, -1);
-  X.shot(E2, c7, c8, { label: '6a at the ER the doctor puts yellow dye (she sits on the exam table, the doctor holds up a small yellow dropper)', cam: push(c7, c8, (p7.hx + pDo.hx) / 2, p7.hy + 1.6 * p7.r, 0.64, 1.04), people: [{ ...X.who('me', p7, [[c7 - 1, 'sw309', q7.o]]), yaw: 0.5 }, X.who('doc', pDo, [[c7 - 1, 'sw309', oDo]])], fore: [layer(E2, 'mid')] });
+  const E2 = 'clinic_d', o7 = PS('sitChair', { seated: 1, furn: false, ex: 'worried' }), q7 = seated(E2, [pt(E2, 'patHip')[0] - 400, pt(E2, 'patHip')[1], ppm(E2, 'patHip')], 'hero', 'sw309', o7, 1), p7 = q7.p, oDo = PS('talk', { beats: [0.2, 0.9], ex: 'focus' }), pDo = X.place(E2, [1290, pt(E2, 'docHead')[1], ppm(E2, 'docHead')], 'doc', 'sw309', oDo, 0.25, -1);
+  X.shot(E2, c7, c8, { label: '6a at the ER the doctor puts yellow dye (she sits on the exam table, the doctor talks, a yellow dye drop falls into her eye)', cam: push(c7, c8, (p7.hx + pDo.hx) / 2, p7.hy + 1.6 * p7.r, 0.64, 1.04), people: [{ ...X.who('me', p7, [[c7 - 1, 'sw309', q7.o]]), yaw: 0.5 }, X.who('doc', pDo, [[c7 - 1, 'sw309', oDo]])], fore: [layer(E2, 'mid')] });
+  X.tops(c7, c8, [eyeOn(p7, 'sw309', q7.o, c7 - 1, 0.5, (t) => ss((t - (c8 - 1.0)) / 0.95), (g, c, k) => B.dyeDrop(g, c, -1.5, k))]);
   // ---------- 6b "dye in her eye and shines a blue light." (er_adult_b): lying in bed, the doctor standing behind the bed with the penlight, a blue glow on her face ----------
   const EB = 'er_adult_b', o8 = PS('lieBed', { ex: 'worried' }), oD8 = PS('docTool', { prop: 'penlight', ex: 'focus', at: 0.05, furn: false });
   const p8 = X.place(EB, 'head', 'hero', 'sw309', o8, 0.25, 1), pD8 = X.place(EB, 'doc', 'doc', 'sw309', oD8, 0.25, 1), tB = w(6, 'blue') - 0.1;
@@ -81,7 +81,7 @@ export default function spec() {
   X.shot(CS, c12, c13, { label: '9a on the way home her mom hits a bump (profile, the car jolts)', cam: X.KC(c12, [[c12, pS.hx + 0.9 * pS.r * pS.f, pS.hy + 1.5 * pS.r, z10 * 0.98], [c13, pS.hx + 0.9 * pS.r * pS.f, pS.hy + 1.45 * pS.r, z10 * 1.03]]), people: [X.who('mom', pS, [[c12 - 1, qS.act, qS.o]])], fore: [layer(CS, 'console')] });
   X.shake(w(9, 'bump'), 14, 0.45);
   // ---------- 9b PUNCHLINE "They both grab their eyes." (car_w): mom at the wheel, the girl beside her, both hands to their faces ----------
-  const CW = 'car_w', oM = PS('handsFace', { furn: false, at: 0.1, ex: 'pain' }), oH = PS('handsFace', { furn: false, at: 0.25, ex: 'pain' }), qM = sit(CW, carRider(X, CW, 'mom', -1, 'sw309', oM, 'dHip')), qH = sit(CW, carRider(X, CW, 'hero', -1, 'sw309', oH, 'pHip')), pM = qM.p, pH = qH.p, z11 = min(X.headZ(pH, 290), 1080 / (abs(pM.hx - pH.hx) + 2.5 * pH.r));
+  const CW = 'car_w', oM = PS('handsFace', { furn: false, at: 0.1, ex: 'pain' }), oH = PS('handsFace', { furn: false, at: 0.25, ex: 'pain' }), qM = sit(CW, carRider(X, CW, 'mom', -1, 'sw309', oM, 'dHip')), qH = sit(CW, carRider(X, CW, 'hero', -1, 'sw309', oH, 'pHip')), pM = qM.p, pH = qH.p, z11 = min(X.headZ(pH, 320), 1080 / (abs(pM.hx - pH.hx) + 2.3 * pH.r));
   X.shot(CW, c13, END, { label: '9b PUNCHLINE: they both grab their eyes (car wide: mom and the girl, both hands to their faces)', cam: push(c13, END, (pM.hx + pH.hx) / 2, (pM.hy + pH.hy) / 2 + 1.5 * pH.r, z11 * 0.97, 1.05), people: [X.who('mom', pM, [[c13 - 1, 'sw309', qM.o]]), X.who('me', pH, [[c13 - 1, 'sw309', qH.o]])], fore: [layer(CW, 'dash')] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
   X.caps({ em: ['mascara', 'ER', 'late', 'brakes', 'wand', 'jabs', 'yelps', 'tears', 'burns', 'dye', 'blue', 'scratch', 'glows', 'infected', 'drops', 'bump', 'eyes'], yAt: () => 1480 });
