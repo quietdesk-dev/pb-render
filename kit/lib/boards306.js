@@ -57,9 +57,9 @@ export function ringLip(g, r, t, sk = '#C68642') { g.fillStyle = '#E9C9A0'; g.fi
 
 // ---------- the oven mitt (drawn over a hand at (x, y); r = head radius; the mitt points up, thumb to the side d = +1 / -1) ----------
 export function mitt(g, x, y, r, d = 1, k = 1) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.lineJoin = 'round'; g.lineWidth = 0.07 * r; g.strokeStyle = INK;
-  const W = 0.52 * r, H = 0.78 * r;
-  g.beginPath(); g.moveTo(-W, 0.35 * r); g.lineTo(-W, -H * 0.55); g.quadraticCurveTo(-W, -H * 1.05, 0, -H * 1.05); g.quadraticCurveTo(W, -H * 1.05, W, -H * 0.55); g.lineTo(W, 0.35 * r); g.closePath(); g.fillStyle = '#D6402F'; g.fill(); g.stroke();
-  ell(g, d * W * 1.0, -H * 0.1, 0.26 * r, 0.34 * r, d * 0.5); g.fillStyle = '#D6402F'; g.fill(); g.stroke();
-  g.fillStyle = '#F4EBDD'; rr(g, -W - 0.04 * r, 0.12 * r, 2 * W + 0.08 * r, 0.3 * r, 0.06 * r); g.fill(); g.stroke();
-  g.fillStyle = 'rgba(255,255,255,0.5)'; for (let i = 0; i < 3; i++) for (let j = 0; j < 2; j++) { g.beginPath(); g.arc(-0.24 * r + i * 0.24 * r, -0.5 * r + j * 0.3 * r + (i % 2) * 0.1 * r, 0.05 * r, 0, 7); g.fill(); }
+  const W = 0.42 * r, H = 0.95 * r;   // a tall glove-shaped mitt: a mitten body with ONE thumb out to the side d, a cuff band at the wrist, a hanging loop
+  g.beginPath(); g.moveTo(-W, 0.3 * r); g.lineTo(-W, -H * 0.62); g.quadraticCurveTo(-W, -H, 0, -H); g.quadraticCurveTo(W, -H, W, -H * 0.62); g.lineTo(W, 0.3 * r); g.closePath(); g.fillStyle = '#D6402F'; g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(d * W * 0.85, -H * 0.05); g.quadraticCurveTo(d * W * 2.0, -H * 0.1, d * W * 1.9, -H * 0.38); g.quadraticCurveTo(d * W * 1.7, -H * 0.5, d * W * 1.0, -H * 0.3); g.closePath(); g.fillStyle = '#D6402F'; g.fill(); g.stroke();
+  g.fillStyle = '#F4EBDD'; rr(g, -W - 0.04 * r, 0.1 * r, 2 * W + 0.08 * r, 0.3 * r, 0.06 * r); g.fill(); g.stroke();
+  g.strokeStyle = 'rgba(255,255,255,0.55)'; g.lineWidth = 0.05 * r; for (let i = -1; i <= 1; i++) { g.beginPath(); g.moveTo(i * 0.24 * r, -H * 0.85); g.lineTo(i * 0.24 * r, -0.05 * r); g.stroke(); } for (let j = 0; j < 3; j++) { g.beginPath(); g.moveTo(-W * 0.9, -H * 0.7 + j * 0.3 * r); g.lineTo(W * 0.9, -H * 0.7 + j * 0.3 * r); g.stroke(); }
   g.restore(); }
