@@ -96,7 +96,7 @@ export default function spec() {
     people: [X.who('dad', p12, [[c9 - 1, 'sw315', o12]])] });
   // ---------- 9b "and hands him tiny scissors." (bath_h): dad holds the tiny scissors out, the hero stands flat-faced ----------
   const BH = 'bath_h', o13 = PS('stand', { ex: 'flat', sw: 0.3 }), o13d = PS('holdUp', { prop: 'scissors315', at: 0.1, ex: 'focus', sw: 0.2 });
-  const p13 = standOn(X, BH, 'sh', 'hero', 'sw315', o13, 1), p13d = standOn(X, BH, 'lo', 'dad', 'sw315', o13d, -1), z13 = min(X.headZ(p13, 300), 1080 / (abs(p13d.hx - p13.hx) + 4.0 * p13.r)), cx13 = (p13.hx + p13d.hx) / 2;
+  const p13 = standOn(X, BH, 'sh', 'hero', 'sw315', o13, 1), p13d = X.place(BH, 'loHead', 'dad', 'sw315', o13d, 0.25, -1), z13 = min(X.headZ(p13, 300), 1080 / (abs(p13d.hx - p13.hx) + 4.0 * p13.r)), cx13 = (p13.hx + p13d.hx) / 2;
   X.shot(BH, c9b, c9c, { label: '9b and hands him tiny scissors (bathroom: dad holds the tiny scissors out to the hero, who stands flat-faced)', cam: push(c9b, c9c, cx13, p13.hy + 1.3 * p13.r, z13 * 0.98, 1.04),
     people: [X.who('dad', p13d, [[c9b - 1, 'sw315', o13d]]), X.who('me', p13, [[c9b - 1, 'sw315', o13]])] });
   // ---------- 9c THE PUNCHLINE "'Why didn't you ask me?'" (living_c_day): the hero sits BIG in the armchair holding the tiny scissors, deadpan ----------
