@@ -78,8 +78,8 @@ export default function spec() {
   X.shot(HH, c7, c7b, { label: '7a at the ER (hospital corridor: he stands holding his hurt wrist, wincing)', cam: push(c7, c7b, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.07),
     people: [X.who('me', p10, [[c7 - 1, 'sw317', o10]])] });
   // ---------- 7b "the x-ray shows a broken wrist." (clinic_d): the doctor holds up the x-ray ----------
-  const KA = 'clinic_d', o11 = PS('holdUp', { prop: 'xray317', at: 0.1, ex: 'focus' }), p11 = X.place(KA, [1180, pt(KA, 'docHead')[1], ppm(KA, 'docHead')], 'doc', 'sw317', o11, 0.25, -1), z11 = X.headZ(p11, 420);
-  X.shot(KA, c7b, c8, { label: '7b the x-ray shows a broken wrist (clinic: the doctor holds up the x-ray)', cam: push(c7b, c8, p11.hx + 0.5 * p11.r, p11.hy + 1.0 * p11.r, z11 * 0.95, 1.07),
+  const KA = 'clinic_d', o11 = PS('holdUp', { prop: 'xray317', at: 0.1, ex: 'focus' }), p11 = X.place(KA, [1180, pt(KA, 'docHead')[1], ppm(KA, 'docHead')], 'doc', 'sw317', o11, 0.25, -1), z11 = X.headZ(p11, 340);
+  X.shot(KA, c7b, c8, { label: '7b the x-ray shows a broken wrist (clinic: the doctor holds up the x-ray)', cam: push(c7b, c8, p11.hx + 0.5 * p11.r, p11.hy + 1.0 * p11.r, z11 * 0.92, 1.05),
     people: [X.who('doc', p11, [[c7b - 1, 'sw317', o11]])] });
   // ---------- 8 "He gets a cast that has to stay dry." (clinic_c): he sits on the exam table, his arm in a sling, a white cast on the forearm ----------
   const KL = 'clinic_c', o12 = PS('armSling', { seated: 1, furn: false, ex: 'flat' }), q12 = seated(KL, 'patHip', 'hero', 'sw317', o12, 1), p12 = q12.p, z12 = X.headZ(p12, 340), tC = c8 + 0.1;
