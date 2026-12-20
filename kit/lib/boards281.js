@@ -18,13 +18,13 @@ addProp('pad281', 9, 'h', { rot: -PI / 2, use: [0, 0], band: 5, draw(g) {
   g.fillStyle = '#6A708A'; g.beginPath(); g.arc(-3.4, -1.2, 1.3, 0, 7); g.fill(); g.beginPath(); g.arc(3.4, 0.8, 1.3, 0, 7); g.fill();
   g.fillStyle = '#E8504A'; g.beginPath(); g.arc(4.4, -2.5, 0.65, 0, 7); g.fill(); g.fillStyle = '#4AB0E8'; g.beginPath(); g.arc(2.9, -1.4, 0.65, 0, 7); g.fill(); g.fillStyle = '#F2C84A'; g.beginPath(); g.arc(5.9, -1.4, 0.65, 0, 7); g.fill();
   g.fillStyle = '#9AA0B8'; g.fillRect(-4.6, -3.2, 1.2, 0.4); g.fillRect(-4.2, -3.6, 0.4, 1.2); } });
-addProp('alarm281', 10, 'h', { rot: 0, use: [0, 0], band: 5, draw(g) {
+addProp('alarm281', 10, 'h', { rot: -PI / 2, use: [0, 0], band: 5, draw(g) {
   g.lineJoin = 'round'; g.fillStyle = '#F4F6F8'; g.beginPath(); g.arc(0, 0, 5.4, 0, 7); g.fill(); g.lineWidth = 0.55; g.strokeStyle = INK; g.stroke();
   g.fillStyle = '#DDE2EA'; g.beginPath(); g.arc(0, 0, 3.6, 0, 7); g.fill(); g.fillStyle = '#9AA2B2'; for (let i = 0; i < 6; i++) { const a = i * PI / 3; g.beginPath(); g.arc(2.4 * cos(a), 2.4 * sin(a), 0.5, 0, 7); g.fill(); }
   g.fillStyle = '#2A2E3C'; g.fillRect(-1.4, -4.6, 2.8, 0.7); g.fillStyle = '#E8302A'; g.beginPath(); g.arc(3.7, -3.2, 0.7, 0, 7); g.fill();
   g.fillStyle = '#1A1E2A'; g.beginPath(); g.roundRect(-3.4, 3.2, 6.8, 2.6, 0.5); g.fill(); g.strokeStyle = '#5A6070'; g.lineWidth = 0.3; g.stroke(); } });   // the open, EMPTY battery tray
 
-addProp('gauze281', 6, 'h', { rot: 0, use: [0, 0], band: 3, draw(g) {
+addProp('gauze281', 6, 'h', { rot: -PI / 2, use: [0, 0], band: 3, draw(g) {
   g.lineJoin = 'round'; g.fillStyle = '#F4F6FA'; g.beginPath(); g.roundRect(-3.4, -3.2, 6.8, 6.4, 1.2); g.fill(); g.lineWidth = 0.5; g.strokeStyle = INK; g.stroke();
   g.strokeStyle = '#B8C0D0'; g.lineWidth = 0.35; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(-3, -1.8 + i * 1.8); g.lineTo(3, -1.4 + i * 1.8); g.stroke(); } g.fillStyle = '#3AA0E8'; g.fillRect(-3.4, -0.5, 6.8, 1); } });
 
