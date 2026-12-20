@@ -20,7 +20,7 @@ addProp('bag323', 7.5, 'h', { rot: -PI / 2, use: [0, -2.4], band: 2, draw(g) {  
   g.fillStyle = '#F2812C'; g.fill(); g.stroke();
   g.fillStyle = 'rgba(255,255,255,0.25)'; g.fillRect(-3.2, -2.0, 6.2, 0.8);
   g.strokeStyle = '#FFD23A'; g.lineWidth = 0.7; g.beginPath(); g.moveTo(-3.0, 0.5); for (let i = 1; i <= 5; i++) g.lineTo(-3.0 + i * 1.3, 0.5 + (i % 2 ? -0.7 : 0.7)); g.stroke(); } });
-addProp('tooth323', 4.2, 'd', { rot: 0, use: [0, 0], band: 0, draw(g) {   // a white, chipped piece of tooth (a small rounded wedge with a jagged break edge)
+addProp('tooth323', 6.0, 'd', { rot: 0, use: [0, 0], band: 0, draw(g) {   // a white, chipped piece of tooth (a small rounded wedge with a jagged break edge)
   g.lineJoin = 'round'; g.lineWidth = 0.4; g.strokeStyle = INK;
   g.beginPath(); g.moveTo(-3.2, -2.2); g.quadraticCurveTo(0, -3.8, 3.2, -2.0); g.lineTo(2.4, 0.2); g.lineTo(3.0, 1.2); g.lineTo(1.0, 2.8); g.lineTo(0.2, 1.4); g.lineTo(-1.4, 3.0); g.lineTo(-2.6, 0.4); g.closePath();
   g.fillStyle = '#FFFDF4'; g.fill(); g.stroke(); g.strokeStyle = 'rgba(160,170,190,0.7)'; g.lineWidth = 0.22; g.beginPath(); g.moveTo(-2.0, -1.6); g.quadraticCurveTo(0, -2.6, 2.0, -1.5); g.stroke(); } });

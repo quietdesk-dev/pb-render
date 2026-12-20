@@ -1,0 +1,577 @@
+{
+ "s323_001": {
+  "start": 0.0,
+  "end": 3.425,
+  "onsets": [],
+  "text": "This guy ripped a bag with his teeth and screamed. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.523
+   ],
+   [
+    "ripped",
+    0.573,
+    0.748
+   ],
+   [
+    "a",
+    0.773,
+    0.798
+   ],
+   [
+    "bag",
+    0.848,
+    1.123
+   ],
+   [
+    "with",
+    1.148,
+    1.223
+   ],
+   [
+    "his",
+    1.248,
+    1.37
+   ],
+   [
+    "teeth",
+    1.448,
+    1.723
+   ],
+   [
+    "and",
+    1.748,
+    1.823
+   ],
+   [
+    "screamed.",
+    1.898,
+    2.45
+   ],
+   [
+    "Here's",
+    2.723,
+    2.948
+   ],
+   [
+    "why.",
+    3.023,
+    3.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s323_002": {
+  "start": 3.425,
+  "end": 6.805,
+  "onsets": [],
+  "text": "He can't find scissors, so he tears into a snack bag.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.698,
+    3.773
+   ],
+   [
+    "can't",
+    3.823,
+    3.998
+   ],
+   [
+    "find",
+    4.048,
+    4.298
+   ],
+   [
+    "scissors,",
+    4.373,
+    4.773
+   ],
+   [
+    "so",
+    4.823,
+    4.923
+   ],
+   [
+    "he",
+    4.948,
+    5.023
+   ],
+   [
+    "tears",
+    5.098,
+    5.423
+   ],
+   [
+    "into",
+    5.448,
+    5.648
+   ],
+   [
+    "a",
+    5.698,
+    5.748
+   ],
+   [
+    "snack",
+    5.823,
+    6.11
+   ],
+   [
+    "bag.",
+    6.173,
+    6.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s323_003": {
+  "start": 6.805,
+  "end": 9.805,
+  "onsets": [],
+  "text": "Crack! A sharp pain shoots through his front tooth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Crack!",
+    6.873,
+    7.2
+   ],
+   [
+    "A",
+    7.598,
+    7.648
+   ],
+   [
+    "sharp",
+    7.723,
+    7.92
+   ],
+   [
+    "pain",
+    8.048,
+    8.398
+   ],
+   [
+    "shoots",
+    8.473,
+    8.748
+   ],
+   [
+    "through",
+    8.798,
+    8.923
+   ],
+   [
+    "his",
+    8.948,
+    9.073
+   ],
+   [
+    "front",
+    9.123,
+    9.273
+   ],
+   [
+    "tooth.",
+    9.348,
+    9.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s323_004": {
+  "start": 9.805,
+  "end": 11.555,
+  "onsets": [],
+  "text": "A piece of his tooth is in his hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    9.873,
+    9.923
+   ],
+   [
+    "piece",
+    9.973,
+    10.198
+   ],
+   [
+    "of",
+    10.223,
+    10.273
+   ],
+   [
+    "his",
+    10.298,
+    10.42
+   ],
+   [
+    "tooth",
+    10.498,
+    10.773
+   ],
+   [
+    "is",
+    10.823,
+    10.898
+   ],
+   [
+    "in",
+    10.948,
+    10.998
+   ],
+   [
+    "his",
+    11.023,
+    11.148
+   ],
+   [
+    "hand.",
+    11.198,
+    11.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s323_005": {
+  "start": 11.555,
+  "end": 13.855,
+  "onsets": [],
+  "text": "He gasps and tastes blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.798,
+    11.898
+   ],
+   [
+    "gasps",
+    11.973,
+    12.423
+   ],
+   [
+    "and",
+    12.473,
+    12.548
+   ],
+   [
+    "tastes",
+    12.623,
+    12.998
+   ],
+   [
+    "blood.",
+    13.073,
+    13.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s323_006": {
+  "start": 13.855,
+  "end": 16.815,
+  "onsets": [],
+  "text": "His mom drives him to an emergency dentist.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.138,
+    14.288
+   ],
+   [
+    "mom",
+    14.363,
+    14.713
+   ],
+   [
+    "drives",
+    14.763,
+    15.138
+   ],
+   [
+    "him",
+    15.163,
+    15.313
+   ],
+   [
+    "to",
+    15.363,
+    15.463
+   ],
+   [
+    "an",
+    15.513,
+    15.563
+   ],
+   [
+    "emergency",
+    15.613,
+    16.263
+   ],
+   [
+    "dentist.",
+    16.313,
+    16.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s323_007": {
+  "start": 16.815,
+  "end": 19.845,
+  "onsets": [],
+  "text": "The dentist says the crack goes deep into the tooth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.188,
+    17.263
+   ],
+   [
+    "dentist",
+    17.338,
+    17.788
+   ],
+   [
+    "says",
+    17.838,
+    18.038
+   ],
+   [
+    "the",
+    18.088,
+    18.163
+   ],
+   [
+    "crack",
+    18.238,
+    18.49
+   ],
+   [
+    "goes",
+    18.613,
+    18.863
+   ],
+   [
+    "deep",
+    18.938,
+    19.138
+   ],
+   [
+    "into",
+    19.163,
+    19.313
+   ],
+   [
+    "the",
+    19.338,
+    19.413
+   ],
+   [
+    "tooth.",
+    19.488,
+    19.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s323_008": {
+  "start": 19.845,
+  "end": 22.675,
+  "onsets": [],
+  "text": "He needs a root canal and a crown to save it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.163,
+    20.238
+   ],
+   [
+    "needs",
+    20.288,
+    20.513
+   ],
+   [
+    "a",
+    20.538,
+    20.588
+   ],
+   [
+    "root",
+    20.663,
+    20.81
+   ],
+   [
+    "canal",
+    20.913,
+    21.338
+   ],
+   [
+    "and",
+    21.388,
+    21.463
+   ],
+   [
+    "a",
+    21.488,
+    21.513
+   ],
+   [
+    "crown",
+    21.588,
+    21.938
+   ],
+   [
+    "to",
+    21.988,
+    22.063
+   ],
+   [
+    "save",
+    22.138,
+    22.413
+   ],
+   [
+    "it.",
+    22.463,
+    22.513
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s323_009": {
+  "start": 22.675,
+  "end": 26.22,
+  "onsets": [],
+  "text": "On his way out, the dentist hands him a free pair of scissors.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    22.988,
+    23.088
+   ],
+   [
+    "his",
+    23.113,
+    23.238
+   ],
+   [
+    "way",
+    23.288,
+    23.463
+   ],
+   [
+    "out,",
+    23.513,
+    23.7
+   ],
+   [
+    "the",
+    23.838,
+    23.888
+   ],
+   [
+    "dentist",
+    23.938,
+    24.338
+   ],
+   [
+    "hands",
+    24.388,
+    24.638
+   ],
+   [
+    "him",
+    24.663,
+    24.788
+   ],
+   [
+    "a",
+    24.813,
+    24.863
+   ],
+   [
+    "free",
+    24.938,
+    25.13
+   ],
+   [
+    "pair",
+    25.188,
+    25.413
+   ],
+   [
+    "of",
+    25.438,
+    25.513
+   ],
+   [
+    "scissors.",
+    25.588,
+    26.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
