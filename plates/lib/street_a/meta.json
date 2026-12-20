@@ -155,6 +155,26 @@
    -747.7,
    2591.4,
    0.8997
+  ],
+  "sideFeet": [
+   213.3,
+   2557.5,
+   0.9031
+  ],
+  "sideHead": [
+   223.9,
+   1052.2,
+   0.9048
+  ],
+  "side2Feet": [
+   391.7,
+   2421.5,
+   0.9169
+  ],
+  "side2Head": [
+   398.1,
+   1130.6,
+   0.9182
   ]
  },
  "ppm": {
@@ -184,7 +204,11 @@
   "sign": 5322.6,
   "crosswalk": 5303.1,
   "road": 21182.1,
-  "floor": 1871.2
+  "floor": 1871.2,
+  "sideFeet": 1807.1,
+  "sideHead": 1744.1,
+  "side2Feet": 1550.5,
+  "side2Head": 1504.0
  },
  "quads": {},
  "notes": "street day: BY THE CAR (b12, boss ruling: waist-up): from the road, low, abeam the front wheel: a person standing on the sidewalk BEHIND the hood (hoodFeet; the car = layer car hides him from the hip down, band ~17%), the headlight + fender at the left, the picket fence + hedges + a house behind"
