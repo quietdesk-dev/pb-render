@@ -22,6 +22,7 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const push = (t0, t1, x, y, z, k = 1.06) => X.KC(t0, [[t0, x, y, z], [t1, x, y, z * k]]);
   const slide = (p, dx) => { p.x += dx; p.hx += dx; p.chest = [p.chest[0] + dx, p.chest[1]]; p.belly = [p.belly[0] + dx, p.belly[1]]; return p; };
+  const lift = (p, dy) => { if (p.y != null) p.y -= dy; p.hy -= dy; p.chest = [p.chest[0], p.chest[1] - dy]; p.belly = [p.belly[0], p.belly[1] - dy]; return p; };
   const c1 = w(1, 'and') - 0.05, c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c7 = L0(7), c8 = L0(8), c9 = L0(9), c10 = w(9, 'coach') - 0.15;
   // ---------- 1a FRAME 0 "This guy ignored a chest pinch" (field_a): on the field he winces, both hands on his chest ----------
   const FD = 'field_a', o1 = PS('clutchChest', { at: 0.05, ex: 'pain' }), p1 = standOn(X, FD, 'field', 'hero', 'sw320', o1, 1), z1 = X.headZ(p1, 330);
@@ -31,20 +32,20 @@ export default function spec() {
   X.shot(EA, c1, c2, { label: '1b and could not breathe (flash-forward: in the ER bed, gasping)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.7 * p2.r, z2 * 0.98, 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw320', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(EA, 'blanket'), layer(EA, 'rails')] });
   // ---------- 2 "He feels a sharp pinch in his chest while sitting in class." (class_a): at his desk, a hand-press on his chest ----------
-  const CA = 'class_a', o3 = PS('clutchChest', { seated: 1, furn: false, at: 0.5, ex: 'pain' }), q3 = seated(CA, 'hip', 'hero', 'sw320', o3, 1), p3 = q3.p, z3 = X.headZ(p3, 380);
+  const CA = 'class_a', o3 = PS('clutchChest', { seated: 1, furn: false, at: 0.5, ex: 'pain' }), q3 = seated(CA, 'hip', 'hero', 'sw320', o3, 1), p3 = lift(q3.p, 0.9 * q3.p.r), z3 = X.headZ(p3, 380);
   X.shot(CA, c2, c3, { label: '2 a sharp pinch in his chest in class (at his desk, hands on his chest)', cam: push(c2, c3, p3.hx + 0.3 * p3.r, p3.hy + 1.5 * p3.r, z3 * 0.97, 1.05),
     people: [{ ...X.who('me', p3, [[c2 - 1, 'sw320', q3.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- 3 "It hurts more every time he breathes in." (living_a): standing at home, a pained breath ----------
   const LA = 'living_a', p4 = standOn(X, LA, 'floor', 'hero', 'br320', {}, -1), z4 = X.headZ(p4, 400);
   X.shot(LA, c3, c4, { label: '3 it hurts more with every breath (living room: he winces on each breath in)', cam: push(c3, c4, p4.hx - 0.3 * p4.r, p4.hy + 1.3 * p4.r, z4 * 0.97, 1.05), people: [X.who('me', p4, [[c3 - 1, 'br320', {}]])] });
   // ---------- 4 "He tells himself it's nothing and goes to soccer practice anyway." (street_c): shrugs it off ----------
-  const SC = 'street_c', o5 = PS('shrug', { ex: 'flat', hold: 1.4, at: 0.3 }), p5 = standOn(X, SC, 'walk', 'hero', 'sw320', o5, 1), z5 = X.headZ(p5, 420);
-  X.shot(SC, c4, c5, { label: '4 he shrugs it off, it is nothing (street, waist-up)', cam: push(c4, c5, p5.hx + 0.2 * p5.r, p5.hy + 1.4 * p5.r, z5 * 0.98, 1.05), people: [X.who('me', p5, [[c4 - 1, 'sw320', o5]])] });
+  const SC = 'street_c', o5 = PS('shrug', { ex: 'flat', hold: 1.8, at: 0.2 }), p5 = standOn(X, SC, 'walk', 'hero', 'sw320', o5, 1), z5 = X.headZ(p5, 420);
+  X.shot(SC, c4, c5, { label: '4 he shrugs it off, it is nothing (street, waist-up)', cam: push(c4, c5, p5.hx + 0.2 * p5.r, p5.hy + 2.0 * p5.r, z5 * 0.9, 1.05), people: [X.who('me', p5, [[c4 - 1, 'sw320', o5]])] });
   // ---------- 5 "By the end, he's gasping and can't catch his breath." (yard_b): hands on his head, gasping ----------
-  const YB = 'yard_b', o6 = PS('handsOnHead', { at: 0.2, ex: 'pain' }), p6 = standOn(X, YB, 'cook', 'hero', 'sw320', o6, -1), z6 = X.headZ(p6, 360);
+  const YB = 'yard_b', o6 = PS('clutchStomach', { at: 0.2, ex: 'pain' }), p6 = standOn(X, YB, 'cook', 'hero', 'sw320', o6, -1), z6 = X.headZ(p6, 360);
   X.shot(YB, c5, c6, { label: '5 gasping, cannot catch his breath (yard, hands on his head)', cam: push(c5, c6, p6.hx + 0.3 * p6.r, p6.hy + 1.5 * p6.r, z6 * 0.97, 1.05), people: [X.who('me', p6, [[c5 - 1, 'sw320', o6]])] });
   // ---------- 6 "His coach calls an ambulance." (street_b): the coach has the phone at his ear, a teammate shocked ----------
-  const SB = 'street_b', o7 = PS('phoneCall', { at: 0.1, ex: 'worried' }), o7t = PS('shocked', { at: 0.2, ex: 'shocked' }), p7 = standOn(X, SB, 'curb', 'coach', 'sw320', o7, 1), p7t = slide(standOn(X, SB, 'curb', 'tm', 'sw320', o7t, -1), 3.4 * p7.r), z7 = min(X.headZ(p7, 330), 1080 / (abs(p7.hx - p7t.hx) + 4.4 * p7.r));
+  const SB = 'street_b', o7 = PS('phoneCall', { at: 0.1, ex: 'worried' }), o7t = PS('shocked', { at: 0.2, ex: 'shocked' }), p7 = standOn(X, SB, 'curb', 'coach', 'sw320', o7, 1), p7t = slide(standOn(X, SB, 'curb', 'tm', 'sw320', o7t, -1), 2.7 * p7.r), z7 = min(X.headZ(p7, 330), 1080 / (abs(p7.hx - p7t.hx) + 6.4 * p7.r));
   X.shot(SB, c6, c7, { label: '6 his coach calls an ambulance (street: phone at his ear, a teammate shocked)', cam: push(c6, c7, (p7.hx + p7t.hx) / 2, p7.hy + 1.4 * p7.r, z7 * 0.98, 1.04),
     people: [X.who('tm', p7t, [[c6 - 1, 'sw320', o7t]]), X.who('coach', p7, [[c6 - 1, 'sw320', o7]])] });
   // ---------- 7 [board] "At the ER, the x-ray shows one of his lungs has collapsed." ----------
@@ -52,19 +53,19 @@ export default function spec() {
   // ---------- 8 "The doctor says it happens out of nowhere, mostly to tall, thin guys." (er2_a): he sits on the bed, the doctor talks ----------
   const E2 = 'er2_a', o8 = PS('sitChair', { seated: 1, furn: false, bed: 1, at: 0.1, ex: 'worried' }), q80 = X.place(E2, 'head', 'hero', 'sw320', o8, 0.25, 1), hd8 = pt(E2, 'head'), p8 = X.place(E2, [hd8[0] - 0.4 * q80.r, hd8[1] - 1.7 * q80.r, ppm(E2, 'head')], 'hero', 'sw320', o8, 0.25, 1);
   (SE[E2] = SE[E2] || []).push(clinicSeat(X, { p: p8, act: 'sw320', o: o8 }));
-  const o8d = PS('talk', { beats: [0.4, 1.3, 2.4], ex: 'focus' }), pD = X.place(E2, [hd8[0] + 3.1 * p8.r, hd8[1] + 0.2 * p8.r, ppm(E2, 'head')], 'doc', 'sw320', o8d, 0.25, -1);
-  const z8 = min(X.headZ(p8, 330), 1080 / (abs(p8.hx - pD.hx) + 3.6 * p8.r));
+  const o8d = PS('talk', { beats: [0.4, 1.3, 2.4], ex: 'focus' }), pD = X.place(E2, [hd8[0] + 2.7 * p8.r, hd8[1] + 0.2 * p8.r, ppm(E2, 'head')], 'doc', 'sw320', o8d, 0.25, -1);
+  const z8 = min(X.headZ(p8, 330), 1080 / (abs(p8.hx - pD.hx) + 4.6 * p8.r));
   X.shot(E2, c8, c9, { label: '8 the doctor says it happens to tall, thin guys (ER: he sits on the bed, the doctor talks)', cam: push(c8, c9, (p8.hx + pD.hx) / 2, p8.hy + 1.0 * p8.r, z8 * 0.98, 1.04),
     people: [X.who('doc', pD, [[c8 - 1, 'sw320', o8d]]), { ...X.who('me', p8, [[c8 - 1, 'sw320', o8]]), yaw: 0.3 }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- 9a "The next day, he says his shoe feels funny." (field_a): hero BIG, points down; a ring shows the shoe ----------
-  const o9 = PS('point', { at: 0.15, ex: 'flat' }), p9 = slide(standOn(X, FD, 'field', 'hero', 'sw320', o9, -1), -150), z9 = X.headZ(p9, 270), ft = pt(FD, 'fieldFeet');
-  const ring = (px) => (g, a, b, t) => { const k = ss((t - c9 - 0.9) / 0.25); if (k <= 0) return; const r = 1.45 * px.r, cx = px.hx + 3.0 * px.r, cy = ft[1] - 3.2 * px.r;
+  const o9 = PS('point', { at: 0.15, ex: 'flat' }), p9 = slide(standOn(X, FD, 'field', 'hero', 'sw320', o9, 1), -150), z9 = X.headZ(p9, 270), ft = pt(FD, 'fieldFeet');
+  const ring = (px) => (g, a, b, t) => { const k = ss((t - c9 - 0.9) / 0.25); if (k <= 0) return; const r = 1.45 * px.r, cx = px.hx + 2.6 * px.r, cy = ft[1] - 3.2 * px.r;
     g.save(); g.translate(cx, cy); g.scale(k, k); g.beginPath(); g.arc(0, 0, r, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(0, 0, r * 0.93, 0, 7); g.fillStyle = '#FFF4D6'; g.fill();
     g.save(); g.beginPath(); g.arc(0, 0, r * 0.93, 0, 7); g.clip(); B.ringShoe(g, r * 0.93, t); g.restore(); g.restore(); };
-  X.shot(FD, c9, c10, { label: '9a he says his shoe feels funny (field, hero BIG pointing at his shoe; a ring shows the orange shoe)', cam: push(c9, c10, p9.hx + 1.2 * p9.r, p9.hy + 3.4 * p9.r, z9 * 0.97, 1.03),
+  X.shot(FD, c9, c10, { label: '9a he says his shoe feels funny (field, hero BIG pointing at his shoe; a ring shows the orange shoe)', cam: push(c9, c10, p9.hx + 0.8 * p9.r, p9.hy + 3.4 * p9.r, z9 * 0.97, 1.03),
     people: [X.who('me', p9, [[c9 - 1, 'sw320', o9]])], fore: [ring(p9)] });
   // ---------- 9b THE PUNCHLINE "The coach calls an ambulance anyway." (field_a): the coach is on the phone AGAIN, he stands there deadpan, BIG ----------
-  const o10 = PS('shrug', { at: 0.1, hold: 3, ex: 'flat' }), o10c = PS('phoneCall', { at: 0.15, ex: 'worried' }), p10 = slide(standOn(X, FD, 'field', 'hero', 'sw320', o10, 1), 150), p10c = slide(standOn(X, FD, 'field', 'coach', 'sw320', o10c, 1), -80);
+  const o10 = PS('shrug', { at: 0.1, hold: 3, ex: 'flat' }), o10c = PS('phoneCall', { at: 0.15, ex: 'worried' }), p10 = slide(standOn(X, FD, 'field', 'hero', 'sw320', o10, -1), 1.9 * 100), p10c = slide(standOn(X, FD, 'field', 'coach', 'sw320', o10c, 1), -1.9 * 100);
   const z10 = min(X.headZ(p10, 280), 1080 / (abs(p10.hx - p10c.hx) + 4.2 * p10.r));
   X.shot(FD, c10, END, { label: '9b PUNCHLINE: the coach calls an ambulance anyway (field: coach on the phone, the hero deadpan next to him, big)', cam: push(c10, END, (p10.hx + p10c.hx) / 2, p10.hy + 1.9 * p10.r, z10 * 0.96, 1.03),
     people: [X.who('coach', p10c, [[c10 - 1, 'sw320', o10c]]), X.who('me', p10, [[c10 - 1, 'sw320', o10]])] });
