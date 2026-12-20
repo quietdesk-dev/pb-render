@@ -44,7 +44,7 @@ export function platterDraw(g, cx, cy, W, n = 4, a = 1) { g.save(); g.globalAlph
 
 // ---- board: a drumstick cut open: golden crust, pink raw middle, a thermometer reading low ----
 export function drumBoard(g, u, o = {}) { bg(g, '#FFEBB8', '#E88A38', 540, 800);
-  const k = ss((u - 0.35) / 0.35), kn = ss((u - 0.05) / 0.3) * (1 - ss((u - 0.55) / 0.35)), CX = 500, CY = 900;
+  const k = ss((u - 0.35) / 0.35), kn = ss((u - 0.05) / 0.25) * (1 - ss((u - 0.4) / 0.2)), CX = 500, CY = 900;
   g.fillStyle = '#C98A3A'; g.fillRect(0, 1480, 1080, 440); g.fillStyle = INK; g.fillRect(0, 1472, 1080, 14);
   g.save(); g.fillStyle = 'rgba(0,0,0,0.25)'; ell(g, CX + 20, 1500, 380, 40); g.fill(); g.restore();
   // the whole drumstick (outside)
