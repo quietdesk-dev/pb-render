@@ -42,7 +42,7 @@ export default function spec() {
   X.shot(E2, c1, c2, { label: '1b frostbite (flash-forward: in the ER bed, worried)', cam: push(c1, c2, p2.hx + 0.5 * p2.r, p2.hy + 0.6 * p2.r, z2 * 0.98, 1.05),
     people: [{ ...X.who('me', p2, [[c1 - 1, 'sw296', o2]], { clipBelow: p2.hy + 1.15 * p2.r }), front: true }], fore: [layer(E2, 'blanket'), layer(E2, 'rails')] });
   // ---------- V2a "He twists his ankle in gym," (living_a, close, the right end of the couch): a close cut of his face, wincing in pain (W7c: replaces the fall that was cut at the frame edge) ----------
-  const o3 = PS('sitCouch', { seated: 1, furn: false, at: 0.1, ex: 'pain', sw: 1.2 }), q3 = seated(LA, 'couchHip2', 'hero', 'sw296', o3, -1), p3 = q3.p, z3 = X.headZ(p3, 600);
+  const o3 = PS('sitCouch', { seated: 1, furn: false, at: 0.1, ex: 'pain', sw: 1.2 }), q3 = seated(LA, 'couchHip2', 'hero', 'sw296', o3, -1), p3 = q3.p, z3 = X.headZ(p3, 530);
   X.shot(LA, c2, c3, { label: '2a he twists his ankle in gym (close on his face: wincing in pain on the couch)', cam: push(c2, c3, p3.hx + 0.2 * p3.r, p3.hy + 0.55 * p3.r, z3 * 0.97, 1.06),
     people: [X.who('me', p3, [[c2 - 1, 'sw296', q3.o]])], fore: [layer(LA, 'table')] });
   // ---------- V2b "he grabs frozen peas from the freezer." (kitchen_e): he holds up the bag of peas ----------
