@@ -70,13 +70,13 @@ export default function spec() {
   // ---------- V6a "His body, still fighting the germs, attacks his own nerves." [board] ----------
   X.board(B.nerveBoard, c10, c11, { label: '6a board: the defender cells turn on the nerve and bite its coating', bg: '#1B2A6B', diagram: false, cam: X.KC(c10, [[c10, 540, 960, 1.0], [c11, 540, 975, 1.05]], false) });
   // ---------- V6b "attacks his own nerves." (class_a): at his desk in class he holds up his tingling hand, shaking it, worried ----------
-  const CA = 'class_a', o10 = PS('wave', { seated: 1, furn: false, at: 0.1, ex: 'worried' }), q10 = seated(CA, 'hip', 'hero', 'sw289', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 360);
-  X.shot(CA, c11, c12, { label: '6b attacks his own nerves (at his desk in class, waves his tingling hand)', cam: push(c11, c12, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.06),
+  const CA = 'class_a', o10 = PS('point', { seated: 1, furn: false, at: 0.1, ex: 'worried' }), q10 = seated(CA, 'hip', 'hero', 'sw289', o10, 1), p10 = q10.p, z10 = X.headZ(p10, 360);
+  X.shot(CA, c11, c12, { label: '6b attacks his own nerves (at his desk in class, points at his tingling hand)', cam: push(c11, c12, p10.hx + 0.3 * p10.r, p10.hy + 1.5 * p10.r, z10 * 0.97, 1.06),
     people: [{ ...X.who('me', p10, [[c11 - 1, 'sw289', q10.o]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid')] });
   // ---------- V7 "Soon his legs give out, and he falls getting out of bed." (living_a): he stands, then his legs buckle and he drops ----------
   const LA = 'living_a', o11 = PS('stand', { ex: 'worried' }), o11f = PS('fall', { ex: 'pain', stay: 1 }), p11 = slide(standOn(X, LA, 'floor', 'hero', 'sw289', o11, 1), -430);
-  const cyl = (z) => Math.min(2880 - 960 / z, Math.max(960 / z, p11.hy + 880)), cxl = (z) => Math.min(1620 - 540 / z, Math.max(540 / z, p11.hx + 100));
-  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops)', cam: X.KC(c12, [[c12, cxl(1.0), cyl(1.0), 1.0], [tFall, cxl(1.03), cyl(1.03), 1.03], [c13, cxl(1.15), cyl(1.15), 1.15]]),
+  const cyl = (z) => Math.min(2880 - 960 / z, Math.max(960 / z, p11.hy + 850)), cxl = (z) => Math.min(1620 - 540 / z, Math.max(540 / z, p11.hx + 100));
+  X.shot(LA, c12, c13, { label: '7 his legs give out (he stands, buckles and drops)', cam: X.KC(c12, [[c12, cxl(0.84), cyl(0.84), 0.84], [tFall - 0.1, cxl(0.86), cyl(0.86), 0.86], [tFall + 0.3, cxl(0.97), cyl(0.97), 0.97], [c13, cxl(1.0), cyl(1.0), 1.0]]),
     people: [X.who('me', p11, [[c12 - 1, 'sw289', o11], [tFall, 'sw289', o11f]])], fore: [layer(LA, 'table')] });
   // ---------- V8a "In the hospital, he has to" (hall_b): the hospital hallway, he shrugs, the nurse beside him encourages ----------
   const HB = 'hall_b', o12 = PS('shrug', { ex: 'worried', hold: 1.2, at: 0.2 }), o12n = PS('talk', { beats: [0.2, 0.8], ex: 'happy' }), p12 = X.place(HB, 'head', 'hero', 'sw289', o12, 0.25, 1), hd12 = pt(HB, 'head');
