@@ -58,7 +58,7 @@ export default function spec() {
   const o7 = PS('standOnChair', { chair: 'desk', reach: 1, reachAt: 0.5, ex: 'scared', at: 0 }), p7 = standOn(X, KA, 'counter', 'hero', 'pose', PS('stand'), 1), H7 = H(p7, o7, 1), z7 = X.headZ(p7, 230);
   X.shot(KA, c6, c7, { label: '7 he climbs on the chair (full body)', cam: push(c6, c7, H7[0] - 0.4 * p7.r, H7[1] + 2.0 * p7.r, z7 * 0.95, 1.14), people: [X.who('me', p7, [[c6 - 1, 'sw279', PS('stand')], [c6 + 0.35, 'sw279', o7]])] });
   // ---------- V8 [board] "spins right out from under him." the chair shoots away, the leg drops ----------
-  X.board(B.spinBoard, c7, c8, { label: '8 board: the chair shoots away, his leg drops', bg: '#E8742A', diagram: false, o: { shoot: w(4, 'out') - c7 - 0.5, pants: CAST.hero.pants }, cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
+  X.board(B.spinBoard, c7, c8, { label: '8 board: the chair shoots away, his leg drops', bg: '#E8742A', diagram: false, o: { shoot: w(4, 'out') - c7 - 0.25, pants: CAST.hero.pants, skin: SK }, cam: X.KC(c7, [[c7, 540, 960, 1.0], [c8, 540, 975, 1.05]], false) });
   // ---------- V9 (kitchen_c) "right out from under him. He lands" : he drops to the tiles ----------
   const o9 = PS('fall', { stay: 1, ex: 'scared', at: 0.05 }), p9 = standOn(X, KC, 'counter', 'hero', 'pose', PS('stand'), -1), z9 = X.headZ(p9, 300);
   X.shot(KC, c8, c9, { label: '9 he drops to the kitchen floor', cam: push(c8, c9, p9.hx + 0.6 * p9.r, p9.hy + 1.9 * p9.r, z9 * 0.8, 1.14),

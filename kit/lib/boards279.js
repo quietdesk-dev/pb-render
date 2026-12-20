@@ -138,14 +138,21 @@ export function cabinetBoard(g, u, o = {}) { bg(g, '#FFD88A', '#E8742A', 540, 80
 // ---- "the chair spins right out from under him": a sneaker + pant leg on the seat, the chair shoots away to the right, the leg drops ----
 export function spinBoard(g, u, o = {}) { const sh = o.shoot ?? 0.45, k = ss((u - sh) / 0.8), pants = o.pants || '#2A3E7A';
   bg(g, '#FFE08A', '#E8742A', 540, 800); g.fillStyle = '#F2C27A'; g.fillRect(0, 1380, 1080, 540); g.fillStyle = INK; g.fillRect(0, 1372, 1080, 14); g.fillStyle = 'rgba(255,255,255,0.18)'; g.fillRect(0, 1386, 1080, 60);
-  const S = 4.4, cx = 330 + 900 * k, seatY = 1380 - 72 * S;
+  const S = 3.6, cx = 330 + 900 * k, seatY = 1380 - 72 * S;
   g.lineJoin = 'round'; g.lineCap = 'round';
   for (let i = 0; i < 4 && k > 0.02 && k < 0.98; i++) { g.strokeStyle = 'rgba(255,255,255,0.75)'; g.lineWidth = 12; const yy = 1000 + i * 90; g.beginPath(); g.moveTo(cx - 420 - i * 30, yy); g.lineTo(cx - 240 - i * 30, yy); g.stroke(); }
   deskChair(g, cx, 1380, S, 0.5 * k, '#3A3F5A', u * 30);
-  // the body: a shirt hem + pants hanging from a hip pivot at the top, the sneaker on the seat; when the chair leaves he tips and the legs swing up
-  const ang = 0.5 * ss((u - sh - 0.05) / 0.7), L = seatY - 4 - 150;
-  g.save(); g.translate(400, 150); g.rotate(ang);
-  g.fillStyle = INK; g.beginPath(); g.roundRect(-58, -170, 116, 190, 18); g.fill(); g.fillStyle = '#E8A83A'; g.beginPath(); g.roundRect(-50, -170, 100, 176, 14); g.fill();
+  // the whole guy from the side: head, hoodie, flailing arms, pants, sneaker; he stands on the seat, then tips back about the hip when the chair leaves
+  const sk = o.skin || '#8A5A3A', ang = 0.55 * ss((u - sh - 0.05) / 0.7), HY = 640, L = seatY - 4 - HY, fl = sin(u * 20) * 0.08 * ss((u - sh) / 0.3);
+  g.save(); g.translate(330, HY); g.rotate(ang);
+  const limb = (x0, y0, x1, y1, w, col) => { g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = w + 10; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.strokeStyle = col; g.lineWidth = w; g.stroke(); };
   g.fillStyle = INK; g.beginPath(); g.roundRect(-52, 0, 104, L + 10, 18); g.fill(); g.fillStyle = pants; g.beginPath(); g.roundRect(-44, 0, 88, L, 14); g.fill(); g.fillStyle = 'rgba(255,255,255,0.14)'; g.fillRect(-36, 6, 14, L - 20);
-  g.translate(0, L); g.fillStyle = INK; g.beginPath(); g.roundRect(-64, -34, 200, 44, 20); g.fill(); g.fillStyle = '#F6F6FA'; g.beginPath(); g.roundRect(-58, -29, 188, 34, 16); g.fill(); g.fillStyle = '#E8283A'; g.fillRect(-58, -12, 188, 8); g.restore();
+  g.save(); g.translate(0, L); g.fillStyle = INK; g.beginPath(); g.roundRect(-64, -34, 200, 44, 20); g.fill(); g.fillStyle = '#F6F6FA'; g.beginPath(); g.roundRect(-58, -29, 188, 34, 16); g.fill(); g.fillStyle = '#E8283A'; g.fillRect(-58, -12, 188, 8); g.restore();
+  limb(-50, -250, -190 + 40 * fl * 10, -450 - 20 * fl * 10, 46, '#E8A83A'); limb(50, -250, 190 - 40 * fl * 10, -440 + 20 * fl * 10, 46, '#E8A83A');
+  g.fillStyle = sk; for (const [hx, hy] of [[-190 + 40 * fl * 10, -450 - 20 * fl * 10], [190 - 40 * fl * 10, -440 + 20 * fl * 10]]) { g.beginPath(); g.arc(hx, hy, 30, 0, 7); g.fillStyle = INK; g.fill(); g.beginPath(); g.arc(hx, hy, 24, 0, 7); g.fillStyle = sk; g.fill(); }
+  g.fillStyle = INK; g.beginPath(); g.roundRect(-84, -330, 168, 350, 34); g.fill(); g.fillStyle = '#E8A83A'; g.beginPath(); g.roundRect(-76, -322, 152, 334, 28); g.fill(); g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(40, -322, 36, 334);
+  g.fillStyle = INK; g.beginPath(); g.arc(0, -420, 104, 0, 7); g.fill(); g.fillStyle = sk; g.beginPath(); g.arc(0, -420, 96, 0, 7); g.fill();
+  g.fillStyle = '#120E18'; for (let i = 0; i < 7; i++) { g.beginPath(); g.arc(-84 + i * 28, -496 + 8 * abs(i - 3) * 0.6, 24, 0, 7); g.fill(); }
+  for (const ex of [-34, 34]) { g.fillStyle = INK; g.beginPath(); g.arc(ex, -432, 26, 0, 7); g.fill(); g.fillStyle = '#FFF'; g.beginPath(); g.arc(ex, -432, 21, 0, 7); g.fill(); g.fillStyle = INK; g.beginPath(); g.arc(ex + 4, -430, 9, 0, 7); g.fill(); }
+  g.fillStyle = INK; g.beginPath(); g.ellipse(4, -366, 22, 30, 0, 0, 7); g.fill(); g.fillStyle = '#8A1A2A'; g.beginPath(); g.ellipse(4, -362, 15, 22, 0, 0, 7); g.fill(); g.restore();
   vig(g, 0.3, 520, 1300); grain(g, u); }
