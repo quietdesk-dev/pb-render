@@ -19,24 +19,26 @@ export function bagArt(g, w, h, lw = 0.07) { const L = Math.min(w, h) * lw; g.sa
   g.fillStyle = '#F4FAFF'; g.fillRect(x0 + w * 0.08, y0 + h * 0.2, w * 0.84, h * 0.6);
   for (let i = 0; i < 9; i++) { const px = x0 + w * (0.2 + 0.2 * (i % 4) + 0.1 * ((i >> 2) % 2)), py = y0 + h * (0.34 + 0.15 * (i >> 2)); g.beginPath(); g.arc(px, py, h * 0.065, 0, 7); g.fillStyle = i % 2 ? PEA : PEA2; g.fill(); g.lineWidth = L * 0.55; g.stroke(); }
   g.fillStyle = 'rgba(255,255,255,0.55)'; g.fillRect(x0 + w * 0.12, y0 + h * 0.1, w * 0.1, h * 0.8); g.restore(); }
-addProp('peas296', 9, 'h', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); bagArt(g, 7, 10, 0.06); } });
+addProp('peas296', 12, 'h', { rot: -PI / 2, use: [0, 0], band: 0, draw(g) { g.rotate(-PI / 2); bagArt(g, 7, 10, 0.06); } });
 
 // the ankle lying sideways (foot to the right), centre (cx, cy), scale S (1 = 1100 px long). o: bagK 0..1 (drops onto the ankle), bagOff, frost 0..1, tint 0..1 (blue-grey numb), bub 0..1 (blisters), patch 0..1 (red-purple freeze patch), skin
 export function drawAnkle(g, cx, cy, S, o = {}, t = 0) { const sk = o.skin || '#8A5A3A'; g.save(); g.translate(cx, cy); g.scale(S, S); g.lineJoin = 'round'; g.lineCap = 'round';
-  const shapes = [() => rr(g, -560, -105, 500, 210, 100), () => ell(g, -60, 0, 108, 112), () => ell(g, 110, 48, 225, 80, 0.05), () => ell(g, -90, 38, 108, 98), () => ell(g, 285, 60, 70, 56)];
+  const shapes = [() => { g.beginPath(); g.moveTo(-480, -135); g.lineTo(-60, -92); g.lineTo(-60, 92); g.lineTo(-480, 135); g.quadraticCurveTo(-600, 135, -600, 0); g.quadraticCurveTo(-600, -135, -480, -135); g.closePath(); },
+    () => ell(g, -60, 0, 100, 100),
+    () => { g.beginPath(); g.moveTo(-120, -80); g.quadraticCurveTo(-215, -20, -205, 70); g.quadraticCurveTo(-200, 140, -120, 140); g.lineTo(250, 140); g.quadraticCurveTo(375, 138, 372, 70); g.quadraticCurveTo(368, 30, 300, 20); g.quadraticCurveTo(150, 0, 20, -70); g.closePath(); }];
   for (const sh of shapes) { sh(); g.fillStyle = INK; g.fill(); g.lineWidth = 22; g.strokeStyle = INK; g.stroke(); }
   for (const sh of shapes) { sh(); g.fillStyle = sk; g.fill(); }
-  g.strokeStyle = shade ? shade(sk, -0.3) : 'rgba(0,0,0,0.3)'; g.lineWidth = 7; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(240 + i * 26, 95); g.lineTo(255 + i * 26, 118); g.stroke(); }   // toe lines
+  g.strokeStyle = shade ? shade(sk, -0.3) : 'rgba(0,0,0,0.3)'; g.lineWidth = 7; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(300 + i * 18, 78 + i * 6); g.lineTo(330 + i * 12, 112 + i * 5); g.stroke(); }   // toe lines
   g.fillStyle = 'rgba(255,255,255,0.14)'; ell(g, -300, -50, 190, 34, 0); g.fill();   // a soft shine on the calf
-  const pk = o.patch || 0; if (pk > 0) { g.save(); g.globalAlpha = 0.55 * pk; g.fillStyle = '#B2506E'; rr(g, -215, -95, 310, 190, 60); g.fill(); g.restore(); }
-  const tn = o.tint || 0; if (tn > 0) { g.save(); g.globalAlpha = 0.5 * tn; g.fillStyle = '#9FB4D8'; ell(g, -60, 0, 135, 135); g.fill(); ell(g, 90, 50, 150, 70, 0.05); g.fill(); g.restore(); }
+  const pk = o.patch || 0; if (pk > 0) { g.save(); g.globalAlpha = 0.55 * pk; g.fillStyle = '#B2506E'; rr(g, -230, -100, 330, 220, 60); g.fill(); g.restore(); }
+  const tn = o.tint || 0; if (tn > 0) { g.save(); g.globalAlpha = 0.5 * tn; g.fillStyle = '#9FB4D8'; ell(g, -60, 0, 135, 135); g.fill(); ell(g, 110, 80, 200, 70, 0.05); g.fill(); g.restore(); }
   const fr = o.frost || 0; if (fr > 0) { g.save(); g.strokeStyle = 'rgba(235,248,255,0.92)'; g.lineWidth = 7;
     for (let i = 0; i < 16; i++) { const a = i * 2.399, d = (50 + 150 * fr) * (0.45 + 0.55 * ((i * 37 % 10) / 10)), x = -60 + cos(a) * d, y = sin(a) * d * 0.8, L = 22 + 16 * (i % 3);
       for (let k = 0; k < 3; k++) { g.beginPath(); g.moveTo(x - cos(k * 1.047) * L, y - sin(k * 1.047) * L); g.lineTo(x + cos(k * 1.047) * L, y + sin(k * 1.047) * L); g.stroke(); } }
     g.globalAlpha = 0.28 * fr; g.fillStyle = '#DDF0FF'; ell(g, -60, 0, 60 + 120 * fr, 60 + 100 * fr); g.fill(); g.restore(); }
   const bb = o.bub || 0; if (bb > 0) { for (let i = 0; i < 6; i++) { const bx = -170 + 60 * (i % 3) + 18 * (i >> 2), by = -40 + 62 * (i >> 1) % 124 - 30, R = (30 + 14 * ((i * 5) % 3)) * bb;
       ell(g, bx, by, R, R * 0.9); g.fillStyle = 'rgba(255,236,180,0.85)'; g.fill(); g.lineWidth = 6; g.strokeStyle = 'rgba(150,70,70,0.9)'; g.stroke(); g.fillStyle = 'rgba(255,255,255,0.8)'; ell(g, bx - R * 0.3, by - R * 0.35, R * 0.28, R * 0.18); g.fill(); } }
-  const bk = o.bagK ?? 0; if (bk > 0) { g.save(); g.translate(-70, -30 - (1 - bk) * 520); g.rotate(-0.07); g.globalAlpha = min(1, bk * 2); bagArt(g, 380, 210, 0.05); g.restore(); }
+  const bk = o.bagK ?? 0; if (bk > 0) { g.save(); g.translate(-60, -60 - (1 - bk) * 560); g.rotate(-0.07); g.globalAlpha = min(1, bk * 2); bagArt(g, 470, 260, 0.05); g.restore(); }
   g.restore(); }
 
 // ---------- boards ----------
@@ -48,15 +50,16 @@ export function ankleBoard(g, u, o = {}) { const sk = o.skin || '#8A5A3A', m = o
     const a = -PI / 2 + ss(u / 1.4) * 3 * 2 * PI * 0.5; g.lineWidth = 18; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + cos(a) * (R - 55), cy + sin(a) * (R - 55)); g.stroke(); g.lineWidth = 12; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + cos(a * 12) * (R - 30), cy + sin(a * 12) * (R - 30)); g.stroke();
     g.fillStyle = '#CFE6FF'; g.font = '900 120px Arial Black, Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; for (let i = 0; i < 3; i++) { g.globalAlpha = 0.35 + 0.5 * ((u * 1.3 + i * 0.33) % 1); g.fillText('z', 800 + i * 70, 760 - ((u * 1.3 + i * 0.33) % 1) * 90 - i * 70); } g.globalAlpha = 1; }
   if (m === 'numb') { bgf(g, '#4A5E8A', '#161A30', 540, 800); drawAnkle(g, 540, 1150, 0.95, { skin: sk, frost: 0.7, tint: ss(u / 0.6), patch: 0.4 }, u);
-    // a finger pokes the ankle: nothing happens (grey meter at zero)
-    const k = ss(u / 0.45), py = lerp(520, 905, k) + 22 * max(0, sin(u * 9)) * (u > 0.5 ? 1 : 0); g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 92; g.beginPath(); g.moveTo(520, 300); g.lineTo(520, py); g.stroke(); g.strokeStyle = sk; g.lineWidth = 74; g.beginPath(); g.moveTo(520, 300); g.lineTo(520, py); g.stroke(); g.restore();
-    const mw = 560, mx = 270, my = 250; g.fillStyle = INK; rr(g, mx - 12, my - 12, mw + 24, 60, 30); g.fill(); g.fillStyle = '#2A2F48'; rr(g, mx, my, mw, 36, 18); g.fill(); const fill = lerp(1, 0.04, ss(u / 0.7)); g.fillStyle = '#4CD08A'; rr(g, mx, my, max(26, mw * fill), 36, 18); g.fill();
-    g.strokeStyle = '#E8473B'; g.lineWidth = 22; g.lineCap = 'round'; if (u > 0.7) { const a = ss((u - 0.7) / 0.2); g.globalAlpha = a; g.beginPath(); g.moveTo(790, 150); g.lineTo(850, 210); g.moveTo(850, 150); g.lineTo(790, 210); g.stroke(); g.globalAlpha = 1; } }
+    // a hand pokes the ankle: nothing happens (grey feeling meter drains to zero)
+    const k = ss(u / 0.3), tipY = lerp(560, 985, k) + 24 * max(0, sin(u * 9)) * (u > 0.35 ? 1 : 0), fx = 490; g.save(); g.lineCap = 'round'; g.strokeStyle = INK; g.lineWidth = 92; g.beginPath(); g.moveTo(fx, 240); g.lineTo(fx, tipY); g.stroke(); g.strokeStyle = sk; g.lineWidth = 74; g.beginPath(); g.moveTo(fx, 240); g.lineTo(fx, tipY); g.stroke();
+    g.fillStyle = INK; ell(g, fx, 250, 150, 130); g.fill(); g.fillStyle = sk; ell(g, fx, 250, 134, 114); g.fill(); g.restore();
+    const mw = 560, mx = 260, my = 1640; g.fillStyle = INK; rr(g, mx - 12, my - 12, mw + 24, 60, 30); g.fill(); g.fillStyle = '#2A2F48'; rr(g, mx, my, mw, 36, 18); g.fill(); const fill = lerp(1, 0.04, ss(u / 0.55)); g.fillStyle = '#4CD08A'; rr(g, mx, my, max(26, mw * fill), 36, 18); g.fill();
+    g.strokeStyle = '#E8473B'; g.lineWidth = 22; g.lineCap = 'round'; if (u > 0.55) { const a = ss((u - 0.55) / 0.2); g.globalAlpha = a; g.beginPath(); g.moveTo(880, 1625); g.lineTo(940, 1685); g.moveTo(940, 1625); g.lineTo(880, 1685); g.stroke(); g.globalAlpha = 1; } }
   if (m === 'blister') { bgf(g, '#7A3A7A', '#2A1040', 540, 800); drawAnkle(g, 540, 1000, 0.95, { skin: sk, patch: 1, bub: ss(u / 0.9), frost: 0.2 }, u); }
   vig(g, 0.34, 540, 1000); grain(g, u); }
 
 // ---------- zoom-ring art (r = ring radius) ----------
-export function ringAnkle(g, r, t) { g.fillStyle = '#5BA6E0'; g.fillRect(-r, -r, 2 * r, 2 * r); drawAnkle(g, 0.1 * r, 0.05 * r, r / 480, { skin: '#8A5A3A', bagK: 1, frost: ss(t * 0.8) }, t); }
+export function ringAnkle(g, r, t) { g.fillStyle = '#5BA6E0'; g.fillRect(-r, -r, 2 * r, 2 * r); drawAnkle(g, 0.12 * r, 0.1 * r, r / 640, { skin: '#8A5A3A', bagK: 1, frost: ss(t * 0.8) }, t); }
 export function ringPunch(g, r, t, m = 1) { g.fillStyle = '#FFE9B8'; g.fillRect(-r, -r, 2 * r, 2 * r);
   g.save(); g.translate(-0.5 * r, -0.05 * r); g.rotate(-0.18); bagArt(g, 0.62 * r, 0.9 * r, 0.06); g.restore();
   g.strokeStyle = INK; g.lineWidth = 0.07 * r; g.lineCap = 'round'; g.beginPath(); g.moveTo(-0.08 * r, -0.12 * r); g.lineTo(0.2 * r, -0.12 * r); g.moveTo(-0.08 * r, 0.08 * r); g.lineTo(0.2 * r, 0.08 * r); g.stroke();
