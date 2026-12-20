@@ -7,7 +7,7 @@
 import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, carSeat, carDriver, standOn, ACTIONS, CAST } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards313.js';
-const ANG = ['living_b', 'yard_a', 'kitchen_c', 'diner2_a', 'bed_teen_a_dark', 'bed_teen_s_dark', 'bed_door', 'hall_b', 'car_s', 'er2_a', 'clinic_d', 'bath_m', 'class_a'];
+const ANG = ['living_b', 'yard_a', 'kitchen_c', 'diner2_a', 'bed_teen_a_dark', 'bed_teen_s_dark', 'bed_door', 'hall_b', 'car_s', 'er2_a', 'clinic_d', 'bath_m', 'class_a', 'class_b'];
 const X = await S0('s313-used-a-cheap-charger', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyA, hair: 'curly', beard: null, s: 0.97 };   // a TEEN (school, "his dad"): no beard, no bald head, no glasses
@@ -25,8 +25,8 @@ export default function spec() {
   const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z];
   const push = (t0, t1, x, y, z, k = 1.06) => { const a = cc(x, y, z), b = cc(x, y, z * k); return X.KC(t0, [[t0, ...a], [t1, ...b]]); };
   // ---- cut times (absolute seconds, on words) ----
-  const c1 = w(1, 'almost') - 0.05, c2 = L0(2), c2b = w(2, 'buys') - 0.05, c3 = L0(3), c4 = L0(4), c5 = L0(5), c5b = w(5, 'jolt') - 0.1, c6 = L0(6), tFall = w(6, 'falls') - 0.1, c6b = w(6, 'dad') - 0.05,
-    c7 = L0(7), c7b = w(7, 'and') - 0.05, c8 = L0(8), c8b = w(8, 'doctor') - 0.05, c9 = L0(9), c9b = w(9, 'and') - 0.05;
+  const c1 = w(1, 'almost') - 0.05, c2 = L0(2), c2b = w(2, 'buys') - 0.05, c3 = L0(3), c3x = w(3, 'phone') - 0.05, c4 = L0(4), c4b = w(4, 'the') - 0.05, c5 = L0(5), c5b = w(5, 'jolt') - 0.1, c6 = L0(6), tFall = w(6, 'falls') - 0.1, c6b = w(6, 'dad') - 0.05,
+    c7 = L0(7), c7b = w(7, 'and') - 0.05, c8 = L0(8), c8b = w(8, 'doctor') - 0.05, c9 = L0(9), c9b = w(9, 'and') - 0.05, c9c = w(9, 'gel') - 0.25;
   const haircol = '#1A1416';
   // ---------- 1a FRAME 0 "This guy used a cheap charger" (living_b): behind the couch he holds up a yellow charger, plugging it in ----------
   const LB = 'living_b', o1 = PS('holdUp', { prop: 'charger313', at: 0.05, ex: 'focus', sw: 0.6 }), p1 = standOn(X, LB, 'behind', 'hero', 'sw313', o1, 1), z1 = X.headZ(p1, 440);
@@ -44,14 +44,20 @@ export default function spec() {
   const DN = 'diner2_a', o4 = PS('carryBag', { ex: 'happy', sw: 0.4 }), p4 = X.place(DN, 'head', 'hero', 'sw313', o4, 0.25, 1), z4 = X.headZ(p4, 380), hdD = pt(DN, 'head');
   X.shot(DN, c2b, c3, { label: '2b so he buys the cheapest one at a gas station (counter, a bag in his hand, a gas pump sign)', cam: push(c2b, c3, p4.hx + 0.1 * p4.r, p4.hy + 1.5 * p4.r, z4 * 0.97, 1.05),
     people: [X.who('me', p4, [[c2b - 1, 'sw313', o4]])], fore: [layer(DN, 'mid'), (g, a, b, t) => B.pumpSign(g, hdD[0] + 2.0 * p4.r, hdD[1] - 1.9 * p4.r, 1.1 * p4.r / 70, ss((t - c2b) / 0.3))] });
-  // ---------- 3 "That night, he plugs in his phone by the bed." (bed_teen_a_dark): sitting on the bed edge, the phone on a cord from the wall outlet ----------
+  // ---------- 3a "That night, he plugs in his" (bed_teen_a_dark): sitting on the bed edge, the phone on a cord from the wall outlet ----------
   const BA = 'bed_teen_a_dark', o5 = PS('phone', { seated: 1, furn: false, at: 0.1, ex: 'focus', sw: 0.5 }), q5 = seated(BA, X.proj(BA, [-0.3, 0.54, -1.08]), 'hero', 'sw313', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 400);
   const out5 = [p5.hx + 3.0 * p5.r, p5.hy + 5.6 * p5.r];
-  const cord5 = (g, a, b, t) => { const u = t - (c3 - 1), W = X.jointAt(p5, 'sw313', u, q5.o, 'WF'); B.cordFx(g, W, out5, 1.4 * p5.r, ss((t - c3 - 0.4) / 0.5)); B.socketFx(g, out5[0], out5[1], 0.013 * p5.r, 1); };
-  X.shot(BA, c3, c4, { label: '3 that night he plugs in his phone by the bed (dark bedroom: sitting on the bed edge, the cord runs down to the outlet)', cam: push(c3, c4, p5.hx + 0.7 * p5.r, p5.hy + 2.3 * p5.r, z5 * 0.85, 1.1),
+  const cord5 = (g, a, b, t) => { const u = t - (c3 - 1), W = X.jointAt(p5, 'sw313', u, q5.o, 'WF'); B.cordFx(g, W, out5, 1.4 * p5.r, ss((t - c3 - 0.3) / 0.5)); B.socketFx(g, out5[0], out5[1], 0.013 * p5.r, 1); };
+  X.shot(BA, c3, c3x, { label: '3a that night he plugs in his phone (dark bedroom: sitting on the bed edge, the cord runs down to the outlet)', cam: push(c3, c3x, p5.hx + 0.7 * p5.r, p5.hy + 2.3 * p5.r, z5 * 0.85, 1.22),
     people: [X.who('me', p5, [[c3 - 1, 'sw313', q5.o]])], fore: [layer(BA, 'mid'), cord5] });
+  // ---------- 3b "phone by the bed. Inside," (bed_teen_a_dark insert): close on the outlet, the yellow charger plugged in, soft green rings = charging ----------
+  const ins5 = (g, a, b, t) => { const r = p5.r, u = t - c3x; g.save(); g.fillStyle = '#26307A'; g.beginPath(); g.roundRect(out5[0] - 2.6 * r, out5[1] - 3.2 * r, 5.2 * r, 6.4 * r, 0.3 * r); g.fill(); g.restore();
+    B.cordFx(g, [out5[0] - 0.9 * r, out5[1] - 3.0 * r], [out5[0] - 0.1 * r, out5[1] - 0.6 * r], 0.5 * r, ss(u / 0.3)); B.socketFx(g, out5[0], out5[1], 0.034 * r, ss(u / 0.25));
+    g.save(); g.strokeStyle = '#7CF0B0'; g.lineWidth = 0.08 * r; for (let i = 0; i < 3; i++) { const ph = (u * 0.8 + i / 3) % 1; g.globalAlpha = 0.8 * (1 - ph) * ss(u / 0.4); g.beginPath(); g.ellipse(out5[0], out5[1], 1.1 * r + 1.2 * r * ph, 1.4 * r + 1.4 * r * ph, 0, 0, 7); g.stroke(); } g.restore(); };
+  X.shot(BA, c3x, c4b, { label: '3b by the bed (insert: close on the wall outlet, the yellow charger plugged in, soft green rings)', cam: X.KC(c3x, [[c3x, ...cc(out5[0], out5[1] - 0.4 * p5.r, z5 * 1.25)], [c4b, ...cc(out5[0], out5[1] - 0.4 * p5.r, z5 * 1.45)]]),
+    people: [], fore: [layer(BA, 'mid'), ins5] });
   // ---------- 4 [board] "Inside, the cheap charger has almost no insulation." ----------
-  X.board(B.chargerBoard, c4, c5, { label: '4 board: the yellow charger opens: two bare copper wire ends with a tiny gap and a small spark, a red ring pulses on the gap', bg: '#14233A', diagram: false, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 985, 1.07]], false) });
+  X.board(B.chargerBoard, c4b, c5, { label: '4 board: the yellow charger opens: two bare copper wire ends with a tiny gap and a small spark, a red ring pulses on the gap', bg: '#14233A', diagram: false, cam: X.KC(c4, [[c4b, 540, 960, 1.0], [c5, 540, 985, 1.07]], false) });
   // ---------- 5a "He grabs the plug," (bed_teen_s_dark): on the bed edge, he holds the plug up ----------
   const BS = 'bed_teen_s_dark', o7 = PS('holdUp', { prop: 'charger313', seated: 1, furn: false, at: 0.1, ex: 'worried', sw: 0.4 }), q7 = seated(BS, 'seat', 'hero', 'sw313', o7, 1), p7 = q7.p, z7 = X.headZ(p7, 420);
   X.shot(BS, c5, c5b, { label: '5a he grabs the plug (bed edge: he holds the yellow plug up, worried)', cam: push(c5, c5b, p7.hx + 0.4 * p7.r, p7.hy + 1.3 * p7.r, z7 * 0.97, 1.05),
@@ -67,9 +73,9 @@ export default function spec() {
   X.shot(BD, c6b, c7, { label: '6b and his dad finds him on the floor (bedroom door: dad in the doorway, hands on his head)', cam: push(c6b, c7, p10.hx + 0.1 * p10.r, p10.hy + 1.4 * p10.r, z10 * 0.95, 1.06),
     people: [X.who('dad', p10, [[c6b - 1, 'sw313', o10]])], fore: [layer(BD, 'foot')] });
   // ---------- 7a "His dad calls 911" (hall_b): dad on the phone, worried ----------
-  const HB = 'hall_b', o11 = PS('phoneCall', { ex: 'worried', sw: 0.4 }), p11 = X.place(HB, 'head', 'dad', 'sw313', o11, 0.25, 1), z11 = X.headZ(p11, 400);
+  const HB = 'hall_b', o11s = PS('shocked', { ex: 'worried', at: 0.05 }), o11 = PS('phoneCall', { ex: 'worried', sw: 0.4 }), p11 = X.place(HB, 'head', 'dad', 'sw313', o11, 0.25, 1), z11 = X.headZ(p11, 400);
   X.shot(HB, c7, c7b, { label: '7a his dad calls 911 (hall: dad on the phone, worried)', cam: push(c7, c7b, p11.hx + 0.2 * p11.r, p11.hy + 1.5 * p11.r, z11 * 0.97, 1.06),
-    people: [X.who('dad', p11, [[c7 - 1, 'sw313', o11]])] });
+    people: [X.who('dad', p11, [[c7 - 1, 'sw313', o11s], [w(7, 'calls') - 0.15, 'sw313', o11]])] });
   // ---------- 7b "and rushes him to the ER." (car_s): dad at the wheel in profile, hurrying ----------
   const CS = 'car_s', qS = sit(CS, carDriver(X, CS, 'dad', 1, { steer: 0.5, shake: 1, ex: 'scared' })), pS = qS.p, z12 = X.headZ(pS, 400);
   X.shot(CS, c7b, c8, { label: '7b and rushes him to the ER (car: dad at the wheel in profile, hurrying)', cam: push(c7b, c8, pS.hx + 0.9 * pS.r * pS.f, pS.hy + 1.5 * pS.r, z12 * 0.98, 1.05), people: [X.who('dad', pS, [[c7b - 1, qS.act, qS.o]])], fore: [layer(CS, 'console')] });
@@ -87,14 +93,18 @@ export default function spec() {
   const hair9a = (g, a, b, t) => { const H = X.jointAt(p14, 'sw313', t - (c9 - 1), o14, 'Hd'); B.hairUp(g, H[0], H[1], p14.rh || p14.r, haircol, ss((t - c9) / 0.3), t); };
   X.shot(BM, c9, c9b, { label: '9a his hair stays up for days (bathroom mirror: his hair stands straight up, palms up)', cam: push(c9, c9b, p14.hx + 0.2 * p14.r, p14.hy + 1.1 * p14.r, z15 * 0.97, 1.05),
     people: [X.who('me', p14, [[c9 - 1, 'sw313', o14]])], fore: [layer(BM, 'vanity'), hair9a] });
-  // ---------- 9b THE PUNCHLINE "and kids at school ask what gel he uses." (class_a): at his desk, hair straight up, BIG; a classmate points at it ----------
+  // ---------- 9b1 "and kids at school ask" (class_b): a classmate laughs and points off-screen ----------
+  const CB = 'class_b', o17 = PS('point', { seated: 1, furn: false, at: 0.15, ex: 'happy', sw: 0.5 }), q17 = seated(CB, [pt(CB, 'hip')[0], pt(CB, 'hip')[1] - 260, ppm(CB, 'hip')], 'friend', 'sw313', o17, 1), p17 = q17.p, z17 = X.headZ(p17, 400);
+  X.shot(CB, c9b, c9c, { label: '9b1 and kids at school ask (class, the other side: a classmate laughs and points)', cam: push(c9b, c9c, p17.hx + 0.6 * p17.r, p17.hy + 1.2 * p17.r, z17 * 0.95, 1.1),
+    people: [{ ...X.who('friend', p17, [[c9b - 1, 'sw313', q17.o]], { clipBelow: 2450 }), yaw: 0.3 }], fore: [layer(CB, 'mid')] });
+  // ---------- 9b2 THE PUNCHLINE "what gel he uses." (class_a): at his desk, hair straight up, BIG; a classmate points at it ----------
   const CA = 'class_a', o15 = PS('sitChair', { seated: 1, furn: false, at: 0.1, ex: 'flat', sw: 0.3 }), q15 = seated(CA, 'hip', 'hero', 'sw313', o15, 1), p15 = q15.p, z16 = X.headZ(p15, 340);
-  const hdC = pt(CA, 'head'), o16 = PS('point', { ex: 'happy', at: 0.35, sw: 0.5 }), p16 = X.place(CA, [hdC[0] + 2.4 * p15.r, hdC[1] - 0.1 * p15.r, ppm(CA, 'head')], 'friend', 'sw313', o16, 0.25, -1);
-  const hair9b = (g, a, b, t) => { const H = X.jointAt(p15, 'sw313', t - (c9b - 1), q15.o, 'Hd'); B.hairUp(g, H[0], H[1], p15.rh || p15.r, haircol, 1, t); };
-  X.shot(CA, c9b, END, { label: '9b PUNCHLINE: kids at school ask what gel he uses (class: he sits at his desk, hair straight up, BIG; a classmate points at his hair)', cam: push(c9b, END, p15.hx + 1.25 * p15.r, p15.hy + 0.5 * p15.r, z16 * 1.0, 1.04),
-    people: [{ ...X.who('me', p15, [[c9b - 1, 'sw313', q15.o]], { clipBelow: 2112 }), hideBelow: 'FB' }, { ...X.who('friend', p16, [[c9b - 1, 'sw313', o16]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid'), hair9b] });
+  const hdC = pt(CA, 'head'), o16 = PS('point', { ex: 'happy', at: 0.2, sw: 0.5 }), p16 = X.place(CA, [hdC[0] + 2.4 * p15.r, hdC[1] - 0.1 * p15.r, ppm(CA, 'head')], 'friend', 'sw313', o16, 0.25, -1);
+  const hair9b = (g, a, b, t) => { const H = X.jointAt(p15, 'sw313', t - (c9c - 1), q15.o, 'Hd'); B.hairUp(g, H[0], H[1], p15.rh || p15.r, haircol, 1, t); };
+  X.shot(CA, c9c, END, { label: '9b2 PUNCHLINE: what gel he uses (class: he sits at his desk, hair straight up, BIG; a classmate points at his hair)', cam: push(c9c, END, p15.hx + 1.25 * p15.r, p15.hy + 0.5 * p15.r, z16 * 0.95, 1.18),
+    people: [{ ...X.who('me', p15, [[c9c - 1, 'sw313', q15.o]], { clipBelow: 2112 }), hideBelow: 'FB' }, { ...X.who('friend', p16, [[c9c - 1, 'sw313', o16]], { clipBelow: 2112 }), hideBelow: 'FB' }], fore: [layer(CA, 'mid'), hair9b] });
   for (const a of ANG) regPlate(a, () => (SE[a] || []).forEach((f) => f()));
-  X.caps({ em: ['cheap', 'charger', 'died', 'cheapest', 'gas', 'insulation', 'jolt', 'floor', '911', 'ER', 'worse', 'hair', 'gel'], yAt: (t) => (t >= c9b ? 1560 : 1480) });
+  X.caps({ em: ['cheap', 'charger', 'died', 'cheapest', 'gas', 'insulation', 'jolt', 'floor', '911', 'ER', 'worse', 'hair', 'gel'], yAt: (t) => (t >= c9c ? 1560 : 1480) });
   X.sf(w(2, 'buys') + 0.1, 'pop', -13); X.sf(w(4, 'no') - 0.1, 'tick', -12); X.sf(c5b + 0.05, 'zap', -11); X.sf(tFall + 0.15, 'thump', -9); X.sf(c8 + 0.1, 'ding', -13); X.sf(w(9, 'gel'), 'boing', -12);
   return X.done({ music: { t0: 0, t1: c9b }, beds: [[c8, c9, 'ward']] });
 }
