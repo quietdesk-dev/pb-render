@@ -29,7 +29,7 @@ const headAt = (a, tl) => { const P = poseAt(a, tl), J = joints(P), s = PSC(a); 
 export function bedInject(sc) {
   if (!BED.on || !sc || !PL[sc.set]) return sc;
   const pairs = LIE(sc.set), pts = PL[sc.set].meta.points || {};
-  k4Bed(sc, pts);   // K4 12-20: mark everyone at a lie point (the LIE check) + the K4 bed (blanket + pillow) for K4 people
+  k4Bed(sc, pts, PL[sc.set].meta); k4Couch(sc, pts, PL[sc.set].meta);   // K4b: lying on a couch (lieCouch)   // K4 12-20: mark everyone at a lie point (the LIE check) + the K4 bed (blanket + pillow) for K4 people
   for (const a of sc.people || []) { if (a._k4bed) continue;
     if (!a.front || a.clipBelow == null || a.noBed || a.extra) continue;
     const C = CAST[a.who] || {}; if (C.look !== 'real') continue;
@@ -129,13 +129,18 @@ function bedBody(a, C, H0, d2, kpm) {
 //   chest down the bed axis (a sheet fold at the top, the body shape under it), both arms lying ON the quilt (same skin as the face). The spec keeps clipBelow at the chin.
 //   SITTING UP (any seated pose there): a pillow behind the back, the quilt over the legs from the waist down the bed axis; clipBelow = the waist (set here).
 export const K4BED = { quilt: '#8FB3E0', sheet: '#F4F1EA', pillow: '#FBFAF6' };
-function k4Bed(sc, pts) {
+// K4b 12-20 (creator: "a pillow floating behind a sitting hero, no bed reads"): only the plate's real IN-BED spot counts (bed_*: lieHead, the pillow;
+// er*: head). bed_*'s 'head' is the bed-EDGE sit spot (normal sit, no quilt). SITTING UP in bed needs the bed to read: the lie point inside the
+// plate with room (K4SIT: x 12-88% of the width, y above 85%): bed_teen_b / bed_kid_b (+ dark) and the ER beds. Elsewhere a sit-up pose there = a normal sit.
+export const K4SIT = (meta, h) => !!h && h[0] >= 0.12 * (meta.w || 1620) && h[0] <= 0.88 * (meta.w || 1620) && h[1] > 0 && h[1] <= 0.85 * (meta.h || 2880);
+function k4Bed(sc, pts, meta = {}) {
   if (!/^(bed_|er2?_)/.test(sc.set)) return;
-  const keys = [['lieHead', 'lieChest'], ['head', 'chest']].filter(([h, c]) => pts[h] && pts[c]), axis = keys[0];
+  const keys = (/^bed_/.test(sc.set) ? [['lieHead', 'lieChest']] : [['head', 'chest']]).filter(([h, c]) => pts[h] && pts[c]), axis = keys[0];
   for (const a of sc.people || []) {
     const C = CAST[a.who] || {}; if (C.look !== 'real' || a.extra || a.noBed) continue;
     let H; try { H = headAt(a, a.from ?? 0); } catch (e) { continue; }
     const pr = keys.find(([h]) => hypot(pts[h][0] - H.h[0], pts[h][1] - H.h[1]) < 2.0 * H.r); if (!pr) continue;   // 2 r: sitting up puts the head ~1.7 r above the lie point
+    if (!lyingAt(H.P) && !K4SIT(meta, pts[pr[0]])) continue;   // K4b: sitting up where the bed can't read = a normal sit (no pillow / quilt, not a lie spot)
     a.lieSpot = sc.set + ':' + pr[0]; if (!a.k4) continue;
     const ax = pr[0] === 'head' && axis ? axis : pr, d2 = nz([pts[ax[1]][0] - pts[ax[0]][0], pts[ax[1]][1] - pts[ax[0]][1]]), P = H.P, lying = !!P.seatless || /^lie/.test(P.pose || ''), side = Math.abs(d2[0]) > 0.5;
     if (!lying) { a.clipBelow = (() => { const J = joints(P), s = PSC(a); return a.y + J.H[1] * s - 0.12 * H.r; })(); a.hideBelow = 'FB';   // sitting up: the hands rest under the quilt
@@ -146,7 +151,22 @@ function k4Bed(sc, pts) {
     sc.fore = [...(sc.fore || [])]; sc.fore.splice(at + 1, 0, item);
   }
 }
-function k4BedItem(a, C, d2, lying, side) {
+const lyingAt = (P) => !!P.seatless || /^lie/.test(P.pose || '');
+// K4b 12-20 LYING ON A COUCH (pose lieCouch): the head on a cushion on the LEFT armrest, the body along the seat (from the plate's couchHip / couchHip2
+// seat points: the armrest sits ~0.7 seat-gap left of couchHip, the head ~0.34 of the sitting hip-to-head height above the seat). null = no couch or
+// the armrest is off the plate (use sitCouch). Place: const c = couchLie(PL, 'living_a'); X.place('living_a', c.head, 'hero', 'pose', { pose: 'lieCouch' }, 0.25, 1)
+// + clipBelow: p.hy + 0.95 * p.r, front: true (like lieBed). o.quilt: 0 = no blanket (the clothes are drawn), default a blanket. The table layer stays in front.
+export function couchLie(PLx, ang) { const m = PLx[ang] && PLx[ang].meta, p = m && m.points; if (!p || !p.couchHip || !p.couchHip2 || !p.couchHead) return null;
+  const d = p.couchHip2[0] - p.couchHip[0], hh = p.couchHip[1] - p.couchHead[1], x = p.couchHip[0] - 0.7 * d, y = p.couchHip[1] - 0.34 * hh, dy = (p.couchHip2[1] - p.couchHip[1]) / (d || 1), n = Math.hypot(1, dy);
+  if (!(d > 0) || x < 0.06 * (m.w || 1620) || x > 0.94 * (m.w || 1620)) return null; return { head: [x, y, (m.ppm || {}).couchHip], dir: [1 / n, dy / n] }; }   // head = [px, py, px per metre] for X.place
+function k4Couch(sc, pts, meta) {
+  for (const a of sc.people || []) { const C = CAST[a.who] || {}; if (C.look !== 'real' || a.extra || !a.k4 || a._k4bed) continue;
+    let H; try { H = headAt(a, a.from ?? 0); } catch (e) { continue; } if (H.P.pose !== 'lieCouch') continue;
+    const o = ((a.act || [])[0] || [])[2] || {}, cl = couchLie(PL, sc.set), d2 = o.dir || (cl ? cl.dir : [1, 0]);
+    a.front = true; a._k4bed = 'lie'; if (a.clipBelow == null) a.clipBelow = H.h[1] + 0.95 * H.r;
+    const item = k4BedItem(a, C, d2, true, true, { quilt: o.quilt ?? 1, couch: 1 }); sc.fore = [item, ...(sc.fore || [])]; }   // first: the plate's table layer + the spec's fore items stay in front
+}
+function k4BedItem(a, C, d2, lying, side, opt = {}) {
   const sk = C.skin || '#D9A178', top = C.top || '#5E6A8A', Q = K4BED, nd = perp(d2), up0 = nd[1] < 0 ? nd : [-nd[0], -nd[1]];
   const ellA = (g, c, ax, rA, rB, col, ol, lw) => { g.save(); g.translate(c[0], c[1]); g.rotate(atan2(ax[1], ax[0])); g.beginPath(); g.ellipse(0, 0, rA, rB, 0, 0, 2 * PI); g.fillStyle = col; g.fill(); if (ol) { g.lineWidth = lw; g.strokeStyle = ol; g.stroke(); } g.restore(); };
   const smooth = (g, pts, col, ol, lw) => { g.beginPath(); const m = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; let s0 = m(pts[pts.length - 1], pts[0]); g.moveTo(...s0); for (let i = 0; i < pts.length; i++) { const n = m(pts[i], pts[(i + 1) % pts.length]); g.quadraticCurveTo(pts[i][0], pts[i][1], n[0], n[1]); } g.closePath(); g.fillStyle = col; g.fill(); if (ol) { g.lineWidth = lw; g.strokeStyle = ol; g.stroke(); } };
@@ -163,11 +183,17 @@ function k4BedItem(a, C, d2, lying, side) {
     const H = headAt(a, tl), hd = H.h, r = H.r, s = PSC(a), lw = 0.045 * r;
     if (lying && side) {   // seen from the side of the bed: head on the pillow, the body along the bed under the quilt, the near hand + forearm resting on the belly
       const dir = d2, up = up0, P = (x, h) => [hd[0] + dir[0] * x * r + up[0] * h * r, hd[1] + dir[1] * x * r + up[1] * h * r];
-      ellA(g, P(-0.15, -0.62), dir, 1.15 * r, 0.42 * r, Q.pillow, shade(Q.pillow, -0.3), lw); ellA(g, P(0.05, -0.32), dir, 0.7 * r, 0.16 * r, 'rgba(60,70,90,0.12)');
+      const pil = opt.couch ? '#F2C94C' : Q.pillow; ellA(g, P(-0.15, -0.62), dir, 1.15 * r, 0.42 * r, pil, shade(pil, -0.3), lw); ellA(g, P(0.05, -0.32), dir, 0.7 * r, 0.16 * r, 'rgba(60,70,90,0.12)');   // K4b: on a couch = a cushion
       capL(g, P(0.55, -0.25), P(0.95, -0.3), 0.5 * r, shade(sk, -0.05), shade(sk, -0.4));                                      // the neck
       smooth(g, [P(0.75, 0.15), P(1.25, 0.25), P(1.6, 0.2), P(1.6, -0.95), P(0.8, -0.95), P(0.68, -0.4)], top, shade(top, -0.38), lw);   // shoulders + the top of the shirt
       const L = (150 * s) / r;   // chest -> toes, in r
-      quilt(g, P(1.35, -0.9), dir, up, [[0, 1.0], [0.3 * L, 0.95], [0.48 * L, 0.88], [0.62 * L, 0.62], [0.74 * L, 0.72], [0.9 * L, 0.5], [1.0 * L, 0.78], [1.04 * L, 0.6]].map(([x, h]) => [x, h]), r, 0.32);
+      if (opt.quilt === 0) {   // K4b: no blanket (lieCouch quilt: 0): the clothes lying along the seat: the torso, the hips, both legs (the far one a little higher), the shoes
+        const pants = C.pants || '#2F3A5A', shoe = C.shoe || '#F4F4EE', xh = 0.42 * L + 1.35, Lg = (x, h) => P(x, h - 0.9);
+        smooth(g, [Lg(1.3, 0.05), Lg(1.3, 1.05), Lg(xh - 0.3, 1.0), Lg(xh, 0.9), Lg(xh, 0.05)], top, shade(top, -0.38), lw);
+        for (const [hk, col] of [[0.62, shade(pants, -0.1)], [0.36, pants]]) { const Hp = Lg(xh - 0.25, hk), K = Lg(xh + 0.3 * L, hk + 0.08), A2 = Lg(0.98 * L + 1.35, hk - 0.05); capL(g, Hp, K, 0.62 * r, col, shade(pants, -0.4)); capL(g, K, A2, 0.5 * r, col, shade(pants, -0.4));
+          ellA(g, add(A2, dir, 0.28 * r), dir, 0.36 * r, 0.2 * r, shoe, shade(shoe, -0.4), lw); ellA(g, add(add(A2, dir, 0.3 * r), up, 0.22 * r), up, 0.3 * r, 0.16 * r, shoe, shade(shoe, -0.4), lw); }
+        smooth(g, [Lg(xh - 0.45, 0.05), Lg(xh - 0.45, 1.0), Lg(xh + 0.15, 0.95), Lg(xh + 0.15, 0.05)], pants, shade(pants, -0.4), lw);
+      } else { const q0 = Q.quilt; if (opt.couch) Q.quilt = '#8E7CC3'; try { quilt(g, P(1.35, -0.9), dir, up, [[0, 1.0], [0.3 * L, 0.95], [0.48 * L, 0.88], [0.62 * L, 0.62], [0.74 * L, 0.72], [0.9 * L, 0.5], [1.0 * L, 0.78], [1.04 * L, 0.6]], r, 0.32); } finally { Q.quilt = q0; } }   // a couch = a violet throw
       const S = P(0.95, -0.35), E = P(1.95, -0.55), Hc = P(2.55, 0.18), W = [Hc[0] - dir[0] * 0.22 * r + up[0] * 0.05 * r, Hc[1] - dir[1] * 0.22 * r + up[1] * 0.05 * r];
       hand(g, P(2.85, 0.22), dir, r);   // the far hand peeks past the near one
       capL(g, S, E, 0.42 * r, top, shade(top, -0.38)); capL(g, E, W, 0.34 * r, top, shade(top, -0.38)); hand(g, Hc, dir, r);

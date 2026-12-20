@@ -79,6 +79,7 @@ export function footLockDx(clip, tau) { const c = CL && CL[clip]; if (!c) return
   if (!T) { const n = 240, dt = c.dur / n, R = [0]; let acc = 0; for (let i = 0; i < n; i++) { const A = joints(base0(i * dt, clip)), B = joints(base0((i + 1) * dt, clip)), sd = A.AF[1] >= A.AB[1] ? 'F' : 'B'; acc += max(0, A['A' + sd][0] - B['A' + sd][0]); R.push(acc); } T = FL[clip] = { R, n, dur: c.dur }; }
   const k = Math.floor(tau / T.dur), u = (tau - k * T.dur) / T.dur * T.n, i = Math.min(T.n - 1, Math.floor(u)), f = u - i; return k * T.R[T.n] + lerp(T.R[i], T.R[i + 1], f); }
 const base = (t, clip = 'idle') => { if (K4S.cur && K4S.still.has(clip)) { const q = base0(0.4, clip); return breathe(q, t); } return base0(t, clip); };
+export const baseK4 = (t, clip = 'idle') => base(t, clip);   // K4b 12-20: acts.js builds its acts on this while a K4 pose is built (holdUp's idle2 swayed)
 const base0 = (t, clip = 'idle') => { const p = sampleClip(clip, t) || { rx: 0, ry: -98, lean: 0, head: 0, aF: [0.05, 0.35, 0], aB: [-0.05, 0.3, 0], lF: [0.05, -0.05, 0], lB: [-0.05, -0.08, 0] };
   return { ...p, hF: 'open', hB: 'open', ex: 'neutral', look: 0, mouth: 0, hold: {}, back: [], front: [], grips: [], targets: [], dx: 0 }; };
 

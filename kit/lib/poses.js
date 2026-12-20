@@ -7,6 +7,7 @@
 // The list with one line each: POSE_LIST below (also printed at the top of HUNDRED-BUILD-BRIEF.md "K2 POSE KIT").
 import { ACTIONS, CAST, HELD, LEN, reach, shoulderOf, headOf, mouthOf, holdAt, useAt, joints, legTo, wrap, K4S } from '../wide/people.js';
 import { faceTh } from './k4face.js';
+import { k4life } from './k4life.js';   // K4b 12-20: weight shifts, head turns, gestures on stressed words, prop lift (no sway)
 import { addProp } from './acts.js';
 import { clamp, lerp } from '../engine.js';
 const { sin, cos, PI, max, min, abs } = Math, A = ACTIONS;
@@ -87,7 +88,8 @@ export const POSES = {
     putAt(P, 'F', [lerp(J.H[0], J.KF[0], 0.62), lerp(J.H[1], J.KF[1], 0.62) - 6], 1.2); putAt(P, 'B', [lerp(J.H[0], J.KB[0], 0.55), lerp(J.H[1], J.KB[1], 0.55) - 6], 1.15); P.hF = P.hB = 'palm'; return fin(P, 'sitChair', o); },
   sitCouch: (t, o) => { const P = A.seated(t, { furn: false }); P.lean -= 0.14; P.head += 0.08; const J = joints(P);
     putAt(P, 'F', [lerp(J.H[0], J.KF[0], 0.7), lerp(J.H[1], J.KF[1], 0.7) - 6], 1.3); putAt(P, 'B', [J.H[0] - 17, J.H[1] + 4], 0.4); P.hF = 'palm'; P.hB = 'palm'; return fin(P, 'sitCouch', o); },
-  lieBed: (t, o) => fin(A.bedHead(t, o), 'lieBed', o, { F: 'hide', B: 'hide' }),   // with clipBelow at the chin on a bed plate: bed.js draws the body + arms on the blanket
+  lieBed: (t, o) => fin(A.bedHead(t, o), 'lieBed', o, { F: 'hide', B: 'hide' }),
+  lieCouch: (t, o) => fin(A.bedHead(t, o), 'lieCouch', o, { F: 'hide', B: 'hide' }),   // K4b: lying on a couch, head on a cushion on the armrest (K4 only; bed.js couchLie + k4Couch draw the body)   // with clipBelow at the chin on a bed plate: bed.js draws the body + arms on the blanket
   drive: (t, o) => fin(A.drive(t, o), 'drive', o, { straight: 'FB', backOK: 'B', B: 'front' }),   // W5a 12-20: BOTH hands show on the rim (the far arm is drawn in front of the torso; it was hidden behind the body in every driver shot)
   // --- hands + props ---
   holdCup: (t, o) => { const P = A.hold(t, { prop: o.prop || 'cup' }); rest(P, 'B', t, 1); limitArm(P, 'F', { hold: 1 }); if (o.seated) sitify(P, t, o); return fin(P, 'holdCup', o); },
@@ -107,7 +109,7 @@ export const POSES = {
     const hold0 = P.hold.F, k = upk * (1 - dn); P.head -= 0.36 * near * 0.6; P.targets = P.targets.filter((T) => T.name !== nm && T.prop !== nm);
     holdTo(P, 'F', nm, (Q) => [shoulderOf(Q).map((v, i) => v + [26, 48][i]), 0.6], -0.05, (Q) => { const M = realMouth(Q), R2 = [M[0] + 17, M[1] + 16], G = [lerp(R2[0], M[0] + 3, near), lerp(R2[1], M[1] + 6, near)]; const H = HELD[nm], use = H.useOf ? H.useOf({ bite: hold0 && hold0.o ? hold0.o.bite : 0 }) : H.use; return useAt(Q, 'F', nm, G, 1.2, false, use, 2.62); }, k);
     if (hold0) P.hold.F.o = hold0.o; rest(P, 'B', t, 1); if (o.seated) sitify(P, t, o); return fin(P, 'eat', o, { low: 'F', lowK: k }); },
-  holdUp: (t, o) => { const P = A.holdShow(t, { prop: o.prop || 'phone', at: at0(o) }); if (o.seated) sitify(P, t, o); return fin(P, 'holdUp', o); },
+  holdUp: (t, o) => { const P = A.holdShow(t, { prop: o.prop || 'phone', at: at0(o) }); if (K4S.cur) rest(P, 'B', t, 1);   /* K4b: the free arm hangs at the side (holdShow's restArm put the hand in front of the crotch) */ if (o.seated) sitify(P, t, o); return fin(P, 'holdUp', o); },
   carryBag: (t, o) => { const P = A.walk(o.walk ? t : 0.4, o.walk ? o : {}); if (!o.walk) { const Q = A.stand(t); Object.assign(P, { rx: Q.rx, ry: Q.ry, lean: Q.lean, head: Q.head, lF: Q.lF, lB: Q.lB, dx: 0 }); }
     P.lean -= 0.05; const S = shoulderOf(P); holdAt(P, 'F', 'shopBag', [S[0] + 9, S[1] + 64 + 1.2 * sin(t * 5)], 0.04 * sin(t * 2.5)); limitArm(P, 'F', { hold: 1 }); rest(P, 'B', t, 1); P.hB = 'open';
     return fin(P, 'carryBag', o, { straight: 'F' }); },
@@ -168,7 +170,7 @@ export const POSES = {
 };
 export const POSE_LIST = {
   stand: 'idle standing, hands relaxed at the sides', talk: 'talking with open-palm gestures (o.beats = act-local times, o.per)', walk: 'walk (o.rate)', run: 'run (o.rate)',
-  sitChair: 'sit on a chair, palms on the thighs (o.talk, o.furn)', sitCouch: 'sit back on a couch, one palm on the thigh (no chair drawn)', lieBed: 'in bed (bedHead + clipBelow at the chin; bed.js draws the arms)',
+  sitChair: 'sit on a chair, palms on the thighs (o.talk, o.furn)', sitCouch: 'sit back on a couch, one palm on the thigh (no chair drawn)', lieBed: 'in bed (bedHead + clipBelow at the chin; bed.js draws the arms)', lieCouch: 'K4 only: lying on a couch, head on an armrest cushion (place the head at couchLie(PL, ang).head; clipBelow at the chin; o.quilt 0 = no throw)',
   drive: 'both hands on the wheel (o.gF / o.gB / o.hub from driveGrips, o.steer)', holdCup: 'holds a cup at the chest (o.prop)', drink: 'lifts the cup and sips (o.prop)',
   phone: 'looks at the phone, the other thumb taps', phoneCall: 'phone at the ear', eat: 'bites food (o.prop sandwich|apple|..., o.bites)', holdUp: 'shows a prop up at chest height (o.prop)',
   carryBag: 'a shopping bag hanging from the hand (o.walk = walking)', openDoor: 'grips the knob, pulls the door open (draws its own door)', point: 'points forward', wave: 'waves',
@@ -179,7 +181,7 @@ export const POSE_LIST = {
   sitDown: 'sits down onto a chair (mocap)', standUp: 'stands up from a chair (mocap)',
 };
 export const pose = (name, o = {}) => ['pose', { ...o, pose: name }];
-A.pose = (t, o = {}) => { const f = POSES[o.pose]; if (!f) throw new Error(`K2 pose kit: no pose "${o.pose}" (see POSE_LIST in kit/lib/poses.js)`); const k0 = K4S.cur; K4S.cur = o.k4 ? o : null; try { return f(t, o); } finally { K4S.cur = k0; } };   // K4: still clips + no jiggle while a K4 pose is built
+A.pose = (t, o = {}) => { const f = POSES[o.pose]; if (!f) throw new Error(`K2 pose kit: no pose "${o.pose}" (see POSE_LIST in kit/lib/poses.js)`); const k0 = K4S.cur; K4S.cur = o.k4 ? o : null; try { const P = f(t, o); return o.k4 ? k4life(P, t, o, o.pose, limitArm) : P; } finally { K4S.cur = k0; } };   // K4: still clips + no jiggle while a K4 pose is built
 // K3 12-20: twelve more poses (bendOver stuckBent tieShoe kneelLift carryBags armSling standOnChair crutches handsThroat patBack lieBedPhone docSqueeze) + fall { stay: 1 }: kit/lib/poses3.js (additive)
 import { k3 } from './poses3.js';
 k3({ POSES, POSE_LIST, STANDING, restQ, rest, armTo, putAt, limitArm, torsoPt, fin, sitify, at0, ss, bump, straightLegs });

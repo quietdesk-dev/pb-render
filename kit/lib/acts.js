@@ -15,13 +15,13 @@
 //   holdShow  {at, prop}        holds a prop up at chest height to show it (the gum ball, a pepper), a small presenting move
 // Props (real sizes for the SCALE check): gum (a stick piece), gumball (the pulled-out ball), pepper (a small red chili), mint.
 import { clamp, lerp } from '../engine.js';
-import { ACTIONS, CAST, HELD, PK, U_IN, sampleClip, reach, shoulderOf, headOf, mouthOf, useAt, holdAt, scaleMark, LIB } from '../wide/people.js';
+import { ACTIONS, CAST, HELD, PK, U_IN, sampleClip, reach, shoulderOf, headOf, mouthOf, useAt, holdAt, scaleMark, LIB, K4S, baseK4 } from '../wide/people.js';
 import { SIZE } from '../sizes.js';
 import { p2p } from '../wide/v3cacts.js';
 import '../wide/v3dacts.js';
 const { sin, cos, max, min, PI, abs } = Math, A = ACTIONS;
 const cl = (x) => clamp(x), ss = (x) => { const u = clamp(x); return u * u * u * (u * (u * 6 - 15) + 10); };
-const base = (t, clip = 'idle') => { const p = sampleClip(clip, t) || { rx: 0, ry: -98, lean: 0, head: 0, aF: [0.05, 0.35, 0], aB: [-0.05, 0.3, 0], lF: [0.05, -0.05, 0], lB: [-0.05, -0.08, 0] };
+const base = (t, clip = 'idle') => { if (K4S.cur && K4S.still.has(clip)) return baseK4(t, clip);   /* K4b: a K4 pose = no mocap sway */ const p = sampleClip(clip, t) || { rx: 0, ry: -98, lean: 0, head: 0, aF: [0.05, 0.35, 0], aB: [-0.05, 0.3, 0], lF: [0.05, -0.05, 0], lB: [-0.05, -0.08, 0] };
   return { ...p, hF: 'open', hB: 'open', ex: 'neutral', look: 0, mouth: 0, hold: {}, back: [], front: [], grips: [], targets: [], dx: 0 }; };
 const baseS = (t, o, clip = 'idle') => (o && o.seated ? A.seated(t, { furn: false }) : base(t, clip));   // o.seated: the same act sitting (on a bed edge / a log / a seat in the plate)
 // o.dangle (builder 11, the clinic exam table): a seated act with the shins HANGING (thighs forward, shins near vertical, a slow small swing) instead of the

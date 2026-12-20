@@ -52,9 +52,11 @@ function arm3(F, J, P, C, sd, t) {   // shoulder (side of the chest) -> elbow (a
   const Hd = headOf(P), ha = P.lean + P.head, hf = (q) => { const dx = q[0] - Hd[0], dy = q[1] - Hd[1]; return [dx * cos(ha) + dy * sin(ha), -dx * sin(ha) + dy * cos(ha)]; };   // a point in the head frame (x = across the face)
   const swing = String((P.k2 || {}).side || '').includes(sd), kHead = swing ? 0 : ss((44 - dist(Cc, Hd)) / 14), [hfx] = hf(Cc);   // a swinging arm (walk / run / wave / fall) stays at its own side
   const c = cos(P.lean), s = sin(P.lean), dx = Cc[0] - J.H[0], dy = Cc[1] - J.H[1], hx = dx * c + dy * s, hy = -dx * s + dy * c;
-  const kFwd = swing ? 0 : ss((hx - 4) / 6) * ss((8 - hy) / 6) * ss((hy + 86) / 6), kIn = kFwd;   // a hand forward of the hanging line, at body height, comes in front of the body
-  const zBody = lerp(zg * (D.SW - 2.5), zg * (D.SW - 5) * 0.42, kIn), comp = P.hold && P.hold[sd] && /^(drink|eat)$/.test(P.pose || '') ? 0.3 : 1, zW = lerp(zBody, clamp(hfx * comp, -30, 30), kHead)   /* a cup / food at the mouth comes in front of the mouth (the rig's hand sits beside it) */, xs = lerp(0, Hd[0] + 6 - Cc[0], kHead * 0.85);
-  const W3 = [W[0] + xs, W[1], zW], C3 = [Cc[0] + xs, Cc[1], zW], S3 = [Ss[0], Ss[1], zS];
+  const held = !!(P.hold && P.hold[sd]), flagF = ((P.k2 || {})[sd] || '') === 'front', lowFree = held || flagF ? 0 : ss((hy + 18) / 6);   // K4b: 1 = an EMPTY hand at / below the belt (creator: the free hand hung in front of the crotch)
+  const kFwd = swing ? 0 : ss((hx - 4) / 6) * ss((8 - hy) / 6) * ss((hy + 86) / 6) * (1 - lowFree), kIn = kFwd;   // a hand forward of the hanging line, ABOVE the belt (or holding / flagged), comes in front of the body
+  const kThigh = P.seat ? lowFree * ss((hx - 6) / 6) : 0;   // K4b: seated, an empty hand forward on the lap rests on ITS OWN thigh (never between the legs)
+  const zBody = lerp(lerp(zg * (D.SW - 1.5), zg * (D.SW - 5) * 0.42, kIn), zg * D.LZ * 1.08, kThigh), comp = P.hold && P.hold[sd] && /^(drink|eat)$/.test(P.pose || '') ? 0.3 : 1, zW = lerp(zBody, clamp(hfx * comp, -30, 30), kHead)   /* a cup / food at the mouth comes in front of the mouth (the rig's hand sits beside it) */, xs = lerp(0, Hd[0] + 6 - Cc[0], kHead * 0.85);
+  const zU = P.k4ws || 0, W3 = [W[0] + xs, W[1], zW + zU], C3 = [Cc[0] + xs, Cc[1], zW + zU], S3 = [Ss[0], Ss[1], zS + zU];   // K4b: zU = the shoulders' side shift (weight shift, k4life.js); the arm goes with them
   const a = LEN.ua, b = LEN.fa, u = [W3[0] - S3[0], W3[1] - S3[1], W3[2] - S3[2]], d0 = hypot(...u) || 1e-3, d = min(d0, (a + b) * 0.999), un = u.map((v) => v / d0);
   const Er = J['E' + sd], pole0 = [Er[0] - J.S[0], Er[1] - J.S[1], zg * 3], pd = pole0[0] * un[0] + pole0[1] * un[1] + pole0[2] * un[2];
   let pl = pole0.map((v, i) => v - pd * un[i]); const pn = hypot(...pl); pl = pn < 1e-3 ? [0, 0, zg] : pl.map((v) => v / pn);
@@ -62,7 +64,7 @@ function arm3(F, J, P, C, sd, t) {   // shoulder (side of the chest) -> elbow (a
   const P2 = (q) => F.pr([q[0], q[1]], q[2]), Sp = P2(S3), Ep = P2(E3), Wp = P2(W3), Cp = P2(C3);
   let hd = dist(Wp, Cp) > 2.2 ? dirTo(Wp, Cp) : dirTo(Ep, Wp); const fd = dirTo(Ep, Wp), dv = wrap(hd - fd); if (abs(dv) > 0.7) hd = fd + sign(dv) * 0.7;
   const Cd = P.hold && P.hold[sd] ? Cp : [Wp[0] + sin(hd) * 6.5, Wp[1] + cos(hd) * 6.5];
-  const fl = (P.k2 || {})[sd] || 'auto', front = fl === 'hide' || fl === 'back' ? false : sd === 'F' ? F.th >= 0.3 || kFwd > 0.5 || kHead > 0.5 : kFwd > 0.5 || kHead > 0.5 || fl === 'front';
+  const fl = (P.k2 || {})[sd] || 'auto', front = fl === 'hide' || fl === 'back' ? false : sd === 'F' ? F.th >= 0.3 || kFwd > 0.5 || kHead > 0.5 || kThigh > 0.5 : kFwd > 0.5 || kHead > 0.5 || kThigh > 0.5 || fl === 'front';
   return { sd, S: Sp, E: Ep, W: Wp, Cc: Cd, hd, front, kHead, q: 0.75 + 0.25 * wd };
 }
 function drawArm4(g, L, C, P, far) {
@@ -89,7 +91,8 @@ function torso4(g, F, Hs, Ss, P, C) {
 
 // ---------- the K4 body draw (people.js drawPerson calls it for a person with a.k4 and the real look) ----------
 LOOK.body4 = function k4body(g, J, P, C, t, a) {
-  const th = faceAt(a, t, P), F = k4Frame(J, P, C, th), D = F.D, Hs = F.pr(J.H), Ss = F.pr(torsoPt(P, 0, -74)), HdS = F.pr(headOf(P));
+  if (a._k4bed) { P.k4w = P.k4ws = P.k4wn = 0; P.k4yaw = 0; }   // K4b: in a K4 bed the quilt / pillow are drawn for the still body
+  const th = faceAt(a, t, P), F = k4Frame(J, P, C, th), D = F.D, zH = P.k4w || 0, zU = P.k4ws || 0, zN = P.k4wn ?? zU, Hs = F.pr(J.H, zH), Ss = F.pr(torsoPt(P, 0, -74), zU), HdS = F.pr(headOf(P), zN);   // K4b: zH / zU / zN = the hips / shoulders / head side shift of a weight shift (k4life.js); feet stay put
   // ARM CHECK keeps reading the rig arms (elbows, wrists, detached hands); K4 draws every hand (no body hides one in 3D unless the pose says so)
   P._a = a; const L2 = armPlan(J, P, C); for (const sd of ['F', 'B']) L2[sd].hidden = false; P._arm = L2;
   const arms = { F: arm3(F, J, P, C, 'F', t), B: arm3(F, J, P, C, 'B', t) };
@@ -102,17 +105,17 @@ LOOK.body4 = function k4body(g, J, P, C, t, a) {
     if (LOOK.neck) LOOK.neck(g, Jp, P, C, t, a);
     P.lean = lean0; P.head = head0;
     for (const L of (a._k4bed === 'sit' ? [] : legs)) { const sd = L.sd,   /* sitting up in a K4 bed: the quilt draws the legs (knees under it) */ far = L === legs[0] && F.th > 0.25, col = far ? shade(C.pants, -0.08) : C.pants, wd = C.wide || 1, sl = C.slim || 1;
-      const Hh = F.pr([J.H[0], J.H[1] - 3], L.z0), K = F.pr(J['K' + sd], L.z0 * 1.04), A = F.pr(J['A' + sd], L.z0 * 1.08);
+      const Hh = F.pr([J.H[0], J.H[1] - 3], L.z0 + zH), K = F.pr(J['K' + sd], L.z0 * 1.04 + zH * 0.5), A = F.pr(J['A' + sd], L.z0 * 1.08);   // K4b: the hips shift, the knees half, the ankles stay planted
       if (C.shorts) { const M = [lerp(Hh[0], K[0], 0.62), lerp(Hh[1], K[1], 0.62)]; limb(g, [[M, K, 5.2 * sl, 5 * sl], [K, A, 5 * sl, 4.2 * sl]], C.skin); limb(g, [[Hh, M, 7.6 * wd * sl, 6.6 * wd * sl]], col); (P._k4skin = P._k4skin || []).push(C.skin); }
       else limb(g, [[Hh, K, 7.4 * wd * sl, 5.9 * wd * sl], [K, A, 5.9 * wd * sl, 4.7 * wd * sl]], col);
       shoe(g, F, J['A' + sd], P['l' + sd][2] || 0, L.z0 * 1.08, C, far); }
     P.lean = leanS; P.head = haS - leanS;
     torso4(g, F, Hs, Ss, P, C);
     if (P.mid) P.mid(g);
-    LOOK.head(g, Jp, P, C, t, { ...a, yaw: th, yawAt: undefined });
+    LOOK.head(g, Jp, P, C, t, { ...a, yaw: th + (P.k4yaw || 0), yawAt: undefined });   // K4b: k4yaw = a small look-aside (<= 0.25, k4life.js)
   } finally { P.lean = lean0; P.head = head0; P.lookCam = lc0; }
   for (const sd of ['B', 'F']) if (arms[sd].front) drawArm4(g, arms[sd], C, P, sd === 'B');
-  P._k4 = { th, feet: th, chest: th, head: th, Hd: HdS, arms };   // what was DRAWN (film.js: FACE ZONE + the K4 BODY CHECK read it)
+  P._k4 = { th, feet: th, chest: th, head: th + (P.k4yaw || 0), Hd: HdS, arms };   // what was DRAWN (film.js: FACE ZONE + the K4 BODY CHECK read it)
 };
 
 // ---------- the K4 BODY CHECK (per person per frame): [[side, CODE, detail], ...] ----------

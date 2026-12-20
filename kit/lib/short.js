@@ -18,6 +18,7 @@ import { PL, loadPlates, regPlate, layer as layer0, pt, ppm, quad, contact, glow
 import { ACTIONS, joints, CAST } from '../wide/people.js';
 import { driveGrips } from './acts.js';
 import { bedInject, BED } from './bed.js';
+import { k4Words } from './k4life.js';
 import './poses.js'; export { pose, POSES, POSE_LIST } from './poses.js';   // K2 12-19: the pose kit (ACTIONS.pose); the only way to pose people   // W2n 12-18: the in-bed body (shoulders, arms on the blanket, body bump) added by X.shot
 // layer(name, L, o): the plate layer as a fore item, tagged with its layer name (bed.js inserts the bed body right after 'blanket' / 'mid')
 const layer = (name, L, o) => Object.assign(layer0(name, L, o), { _layer: L });
@@ -30,6 +31,7 @@ export const INK = '#120e18';
 export async function S0(stub, angles, opts = {}) {   // K4 12-20: opts { K4: true } = the K4 body kit (one facing, same skin, no sway, travel, the K4 bed) + the K4 BODY CHECK; { k4check: true } = the check only
   await loadPlates(angles); SC.n = 0; globalThis.K4CHECK = !!(opts.K4 || opts.k4check);
   const T = await tl(globalThis.V3_STUB || stub), X = { T, dur: T.dur, S: [], sfx: [], portals: [], whips: [], shakes: [], rolls: [], live: {}, K: {}, K4: !!opts.K4 };
+  if (X.K4) k4Words(T);   // K4b: the gesture beats (X.caps adds its em words)
   X.L0 = (n) => T.lines[n - 1].t0; X.L1 = (n) => T.lines[n - 1].t1; X.w = (n, s, k) => wAt(T, n, s, k);
   // ---------- projection of a 3D set point into a plate (meta.cam) -> [x, y, px per metre] ----------
   X.proj = (ang, p) => { const c = PL[ang].meta.cam, P0 = c.pos, L = c.look, n = (v) => { const l = hypot(...v); return v.map((q) => q / l); }, cr = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
@@ -73,7 +75,7 @@ export async function S0(stub, angles, opts = {}) {   // K4 12-20: opts { K4: tr
   X.board = (fn, t0, t1, o = {}) => { const tl0 = o.tl0 ?? t0, cam = o.cam || X.KC(t0, [[t0, 540, 960, 1], [t1, 540, 960 + (o.drift ?? 30), o.push ?? 1.06]], false);
     X.S.push(SC('board', t0, t1, () => ({ so: { bg: o.bg || '#000', diagram: o.diagram !== false, part: o.label, draw: (g, tl2) => fn(g, tl2 + (t0 - tl0), o.o || {}) }, beats: [[t0, t1, cam, o.label || fn.name]] }))); };
   // a person spec for X.shot (wraps v3lib P): p = X.place(...), acts [[tAbs, act, o]], extra = {clipBelow, air, z, ...}
-  X.who = (id, p, acts, extra = {}) => { if (X.K4) acts = acts.map(([t, act, o]) => [t, act, { ...(o || {}), k4: 1, ...(extra.face != null && (o || {}).face == null ? { face: extra.face } : {}) }]);   // K4: every act is built as a K4 pose (still clips, no jiggle, facing)
+  X.who = (id, p, acts, extra = {}) => { if (X.K4) acts = acts.map(([t, act, o]) => [t, act, { ...(o || {}), k4: 1, _ta: t, _id: id + ':' + p.who, ...(extra.face != null && (o || {}).face == null ? { face: extra.face } : {}) }]);   // K4b: _ta / _id = scene time + seed for k4life.js   // K4: every act is built as a K4 pose (still clips, no jiggle, facing)
     return { ...P(id, p.who, p.x, acts, { y: p.y, s: p.s, f: p.f, z: extra.z, touch: extra.touch ?? true }), air: extra.air ?? true, autoChair: false, ...(extra.clipBelow != null ? { clipBelow: extra.clipBelow } : {}), ...(X.K4 ? { k4: 1 } : {}) }; };
   // ---------- an offscreen board picture (portals, frame in frame, a screen in the set) ----------
   const OC = new OffscreenCanvas(1080, 1920), og = OC.getContext('2d');
@@ -92,7 +94,8 @@ export async function S0(stub, angles, opts = {}) {   // K4 12-20: opts { K4: tr
     let a = 0; for (const [t0, amp, len] of X.shakes) if (t >= t0 && t < t0 + len) a += amp * (1 - (t - t0) / len); o.shake = [a * sin(t * 97), a * cos(t * 83)]; return o; };
   // ---------- captions + masks ----------
   let CB = null, capY = () => 1400; const masks = [];
-  X.caps = (o = {}) => { capY = o.yAt || capY; CB = caps(T, { col: '#3CF08A', px: 80, ...o, yAt: capY }); };
+  X.caps = (o = {}) => { capY = o.yAt || capY; if (X.K4) k4Words(T, o.em || []);   // K4b: the stressed words drive the K4 gestures
+    CB = caps(T, { col: '#3CF08A', px: 80, ...o, yAt: capY }); };
   const maskList = () => { const out = []; let cur = null; for (let t = 0; t < X.dur; t += 1 / 30) { const y = Math.round(capY(t)); if (!cur || cur[2] !== y - 115) { if (cur) cur[1] = +t.toFixed(2); cur = [+t.toFixed(2), 0, y - 115, y + 115]; out.push(cur); } } if (cur) cur[1] = +X.dur.toFixed(2); return out; };
   // ---------- sound ----------
   X.sf = (t, name, gain = -10) => X.sfx.push({ t: +max(0, t).toFixed(3), name, gain });
