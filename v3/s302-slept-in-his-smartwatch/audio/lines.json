@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s302_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slept in his smartwatch and woke up burned. Here's why.",
+  "file": "audio/s302_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s302_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He never takes it off, so it can count his sleep.",
+  "file": "audio/s302_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s302_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, the battery inside starts to overheat.",
+  "file": "audio/s302_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s302_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's in such a deep sleep, he doesn't feel it at first.",
+  "file": "audio/s302_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s302_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up to a burning pain on his wrist.",
+  "file": "audio/s302_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s302_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By breakfast, a big blister has formed right under the watch.",
+  "file": "audio/s302_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s302_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says it's a burn, and the watch has to go back.",
+  "file": "audio/s302_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s302_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Later, that watch gets recalled for burning people.",
+  "file": "audio/s302_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s302_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And his sleep score that night? Great. Perfect sleep.",
+  "file": "audio/s302_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

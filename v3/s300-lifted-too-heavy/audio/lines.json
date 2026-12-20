@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s300_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy lifted so heavy, his eye filled with blood. Here's why.",
+  "file": "audio/s300_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s300_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants a gym selfie, so he grabs the heaviest weight he owns.",
+  "file": "audio/s300_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s300_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He holds his breath and pushes with everything he's got.",
+  "file": "audio/s300_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s300_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The pressure bursts a tiny blood vessel in the back of his eye.",
+  "file": "audio/s300_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s300_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Suddenly, a dark blob blocks the middle of his vision.",
+  "file": "audio/s300_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s300_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An eye doctor sees blood pooled inside his eye.",
+  "file": "audio/s300_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s300_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes months for his eye to soak the blood back up.",
+  "file": "audio/s300_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s300_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Finally, he can see clearly again.",
+  "file": "audio/s300_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s300_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And the gym selfie got two likes. One was his mom.",
+  "file": "audio/s300_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s297_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl breathed so fast, her hands locked up. Here's why.",
+  "file": "audio/s297_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s297_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher hands out a test she forgot to study for.",
+  "file": "audio/s297_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s297_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her heart pounds, and she starts breathing faster and faster.",
+  "file": "audio/s297_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s297_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Breathing that fast blows out too much of a gas her body needs.",
+  "file": "audio/s297_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s297_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her fingers tingle, then her hands curl up like claws and won't open.",
+  "file": "audio/s297_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s297_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friend rushes her to the nurse's office.",
+  "file": "audio/s297_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s297_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The nurse helps her slow down, one long breath at a time.",
+  "file": "audio/s297_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s297_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten minutes later, her hands finally open up again.",
+  "file": "audio/s297_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s297_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the teacher texts the class: it was only a practice test.",
+  "file": "audio/s297_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

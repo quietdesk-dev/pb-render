@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s298_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy warmed up his car and almost died. Here's why.",
+  "file": "audio/s298_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s298_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After a big snowstorm, he starts the car and waits inside for the heat.",
+  "file": "audio/s298_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s298_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But the snow is piled up over the tailpipe.",
+  "file": "audio/s298_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s298_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A gas with no smell and no color creeps into the car.",
+  "file": "audio/s298_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s298_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets a headache, then feels sleepy, like he's carsick.",
+  "file": "audio/s298_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s298_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad sees him slumped over and drags him out into the snow.",
+  "file": "audio/s298_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s298_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, he breathes pure oxygen through a mask for hours.",
+  "file": "audio/s298_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s298_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole time in the car, he had his phone in his hand.",
+  "file": "audio/s298_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s298_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He never saw the text: school was canceled for snow.",
+  "file": "audio/s298_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
