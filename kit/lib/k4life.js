@@ -47,8 +47,9 @@ export function k4life(P, t, o, name, limitArm) {
   let bi = -1, kb = 0; K4L.beats.forEach((b, i) => { const k = bump(T, b - 0.12, 0.24, 0.38, 0.42); if (k > kb) { kb = k; bi = i; } });
   if (kb > 0.001) {
     const sd = free.length ? free[bi % free.length] : null, va = 0.75 + 0.25 * rnd(bi, s);
-    if (sd) { const J = joints(P), S = shoulderOf(P), C0 = J['C' + sd], h0 = J['h' + sd], G = seated ? [S[0] + 30, S[1] + 36] : [S[0] + 24, S[1] + 38], k = kb * va * amp;
-      reach(P, sd, [lerp(C0[0], G[0], k), lerp(C0[1], G[1], k)], lerp(h0, 1.45, k)); if (limitArm) limitArm(P, sd); P['h' + sd] = k > 0.35 ? 'palm' : P['h' + sd]; }
+    if (sd) { const J = joints(P), S = shoulderOf(P), C0 = J['C' + sd], h0 = J['h' + sd], G = seated ? [S[0] + 18, S[1] + 40] : [S[0] + 14, S[1] + 44], k = kb * va * amp;   // forearm forward-up at the SIDE (k4body puts it out by P.k4g)
+      (P.k4g = P.k4g || {})[sd] = k;
+      reach(P, sd, [lerp(C0[0], G[0], k), lerp(C0[1], G[1], k)], lerp(h0, 1.25, k)); if (limitArm) limitArm(P, sd); P['h' + sd] = k > 0.35 ? 'palm' : P['h' + sd]; }
     P.head -= 0.06 * kb * va * amp; }
   // 4. prop lift while the line names the prop
   if (LIFT.test(name)) for (const sd of ['F', 'B']) { const H = P.hold && P.hold[sd]; if (!H) continue; const nm = (o.names || [String(H.name || o.prop || '').toLowerCase().replace(/\d+[a-z]?$/, '')]).filter(Boolean);

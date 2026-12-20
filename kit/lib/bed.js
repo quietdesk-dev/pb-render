@@ -144,7 +144,7 @@ function k4Bed(sc, pts, meta = {}) {
     a.lieSpot = sc.set + ':' + pr[0]; if (!a.k4) continue;
     const ax = pr[0] === 'head' && axis ? axis : pr, d2 = nz([pts[ax[1]][0] - pts[ax[0]][0], pts[ax[1]][1] - pts[ax[0]][1]]), P = H.P, lying = !!P.seatless || /^lie/.test(P.pose || ''), side = Math.abs(d2[0]) > 0.5;
     if (!lying) { a.clipBelow = (() => { const J = joints(P), s = PSC(a); return a.y + J.H[1] * s - 0.12 * H.r; })(); a.hideBelow = 'FB';   // sitting up: the hands rest under the quilt
-      if (side) { a.f = d2[0] > 0 ? 1 : -1; a.k4face = 1.0; } }                                                                           // legs along the bed: he faces down the bed, side on
+      if (side) { a.f = d2[0] > 0 ? 1 : -1; a.k4face = 1.0; a.act = (a.act || []).map((A) => [A[0], A[1], { ...(A[2] || {}), f: a.f }]); }   // K4b: the facing goes into every act (poseAt reads o.f first), so he faces down the bed, where the quilt goes }                                                                           // legs along the bed: he faces down the bed, side on
     a.front = true; a._k4bed = lying ? 'lie' : 'sit';
     const item = k4BedItem(a, C, d2, lying, side);
     let at = -1; (sc.fore || []).forEach((f, i) => { if (f && (f._layer === 'blanket' || f._layer === 'mid' || f._layer === 'sheet')) at = i; });
@@ -206,9 +206,9 @@ function k4BedItem(a, C, d2, lying, side, opt = {}) {
       for (const k of [-1, 1]) { const S = P(0.1 * r, k * 1.1 * r), E = P(1.3 * r, k * 1.3 * r), Hc = P(1.75 * r, k * 0.35 * r); capL(g, S, E, 0.4 * r, top, shade(top, -0.38)); capL(g, E, Hc, 0.33 * r, top, shade(top, -0.38)); hand(g, Hc, nd.map((v) => -k * v), r); }
     } else if (side) {   // sitting up, side on: a pillow behind the back, the quilt over the legs down the bed
       const J = joints(H.P), hip = [H.P.x + J.H[0] * s * H.P.f, a.y + J.H[1] * s], dir = d2, up = [0, -1], P = (x, h) => [hip[0] + dir[0] * x * r + up[0] * h * r, hip[1] + dir[1] * x * r + up[1] * h * r];
-      ellA(g, P(-0.85, 1.25), dir, 0.48 * r, 1.25 * r, Q.pillow, shade(Q.pillow, -0.3), lw);
+      ellA(g, P(-0.8, 1.0), [dir[0] * 0.94 + 0.34 * Math.sign(dir[0] || 1) * 0, -0.34], 0.5 * r, 0.95 * r, Q.pillow, shade(Q.pillow, -0.3), lw);
       const L = (100 * s * 0.88) / r;
-      quilt(g, P(-0.45, -0.35), dir, up, [[0, 0.5], [0.3 * L, 0.72], [0.6 * L, 0.95], [0.85 * L, 0.62], [1.0 * L, 0.78], [1.06 * L, 0.3]], r, 0.32);
+      quilt(g, P(-0.95, -0.35), dir, up, [[0, 0.62], [0.12 * L, 0.66], [0.3 * L, 0.72], [0.6 * L, 0.95], [0.85 * L, 0.62], [1.0 * L, 0.78], [1.06 * L, 0.3]], r, 0.32);
     } else {   // sitting up, seen from the foot end: the pillow behind the shoulders, the quilt over the lap toward the camera
       const J = joints(H.P), hip = [H.P.x + J.H[0] * s * H.P.f, a.y + J.H[1] * s], L = Math.min(2.6 * r, 100 * s * 0.4), P = (x, h) => [hip[0] + d2[0] * x + nd[0] * h, hip[1] + d2[1] * x + nd[1] * h - 0.15 * r];
       ellA(g, [hip[0], hip[1] - 1.75 * r], [1, 0], 1.3 * r, 0.7 * r, Q.pillow, shade(Q.pillow, -0.3), lw);
