@@ -22,8 +22,8 @@ export default function spec() {
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z];
   const push = (t0, t1, x, y, z, k = 1.08) => { const a = cc(x, y, z), b = cc(x, y, z * k); return X.KC(t0, [[t0, ...a], [t1, ...b]]); };
-  const c1 = w(1, "couldn't") - 0.05, c2 = L0(2), c2b = w(2, 'soap') - 0.05, c3 = L0(3), c3b = w(3, 'and') - 0.05, c4 = L0(4), c5 = L0(5), c5b = w(5, 'so') - 0.05, c6 = L0(6), c6b = w(6, 'wraps') - 0.05, c6c = w(6, 'and') - 0.05,
-    c7 = L0(7), c7b = w(7, 'x-ray') - 0.05, c8 = L0(8), c9 = L0(9), c9b = w(9, 'up') - 0.35, tBag = w(9, 'plastic') - 0.2;
+  const c1 = w(1, 'get') - 0.05, c2 = L0(2), c2b = w(2, 'soap') - 0.05, c3 = L0(3), c3b = w(3, 'and') - 0.05, c4 = L0(4), c5 = L0(5), c5b = w(5, 'so') - 0.05, c6 = L0(6), c6b = w(6, 'wraps') - 0.05, c6c = w(6, 'and') - 0.05,
+    c7 = L0(7), c7b = w(7, 'shows') - 0.05, c8 = L0(8), c9 = L0(9), c9b = w(9, 'up') - 0.35, tBag = w(9, 'plastic') - 0.2;
   // ---------- 1a FRAME 0 "This guy slipped in the shower" (bath_w, wide): his feet fly and he drops to the floor ----------
   const BW = 'bath_w', o1 = PS('stand', { ex: 'shocked', sw: 1 }), o1f = PS('fall', { ex: 'pain', stay: 1, at: 0.0 }), p1 = standOn(X, BW, 'mid', 'hero', 'sw317', o1, 1), z1 = X.headZ(p1, 300);
   X.shot(BW, 0, c1, { label: '1a he slipped in the shower (frame 0: wide bathroom, his feet fly out and he drops)', cam: push(0, c1, p1.hx + 0.2 * p1.r, p1.hy + 1.5 * p1.r, z1 * 0.9, 1.06),
