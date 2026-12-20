@@ -1,0 +1,602 @@
+{
+ "s286_001": {
+  "start": 0.0,
+  "end": 3.455,
+  "onsets": [],
+  "text": "This guy ate a hot dog and needed surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ate",
+    0.576,
+    0.726
+   ],
+   [
+    "a",
+    0.776,
+    0.826
+   ],
+   [
+    "hot",
+    0.876,
+    1.126
+   ],
+   [
+    "dog",
+    1.201,
+    1.526
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "needed",
+    1.701,
+    1.976
+   ],
+   [
+    "surgery.",
+    2.051,
+    2.57
+   ],
+   [
+    "Here's",
+    2.701,
+    2.951
+   ],
+   [
+    "why.",
+    3.026,
+    3.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s286_002": {
+  "start": 3.455,
+  "end": 6.935,
+  "onsets": [],
+  "text": "At the cookout, his dad scrubs the grill with a wire brush.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    3.776,
+    3.851
+   ],
+   [
+    "the",
+    3.876,
+    3.926
+   ],
+   [
+    "cookout,",
+    3.976,
+    4.401
+   ],
+   [
+    "his",
+    4.451,
+    4.576
+   ],
+   [
+    "dad",
+    4.651,
+    4.951
+   ],
+   [
+    "scrubs",
+    5.026,
+    5.376
+   ],
+   [
+    "the",
+    5.426,
+    5.476
+   ],
+   [
+    "grill",
+    5.526,
+    5.776
+   ],
+   [
+    "with",
+    5.826,
+    5.926
+   ],
+   [
+    "a",
+    5.951,
+    6.001
+   ],
+   [
+    "wire",
+    6.076,
+    6.376
+   ],
+   [
+    "brush.",
+    6.426,
+    6.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s286_003": {
+  "start": 6.935,
+  "end": 10.645,
+  "onsets": [],
+  "text": "A tiny wire snaps off and hides in his hot dog.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    7.226,
+    7.276
+   ],
+   [
+    "tiny",
+    7.351,
+    7.701
+   ],
+   [
+    "wire",
+    7.776,
+    8.101
+   ],
+   [
+    "snaps",
+    8.176,
+    8.551
+   ],
+   [
+    "off",
+    8.601,
+    8.826
+   ],
+   [
+    "and",
+    8.851,
+    8.926
+   ],
+   [
+    "hides",
+    9.001,
+    9.376
+   ],
+   [
+    "in",
+    9.401,
+    9.451
+   ],
+   [
+    "his",
+    9.476,
+    9.601
+   ],
+   [
+    "hot",
+    9.651,
+    9.83
+   ],
+   [
+    "dog.",
+    9.951,
+    10.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s286_004": {
+  "start": 10.645,
+  "end": 14.685,
+  "onsets": [],
+  "text": "That night, a sharp pain stabs his belly every time he moves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    10.701,
+    10.876
+   ],
+   [
+    "night,",
+    10.926,
+    11.12
+   ],
+   [
+    "a",
+    11.351,
+    11.401
+   ],
+   [
+    "sharp",
+    11.501,
+    11.73
+   ],
+   [
+    "pain",
+    11.876,
+    12.226
+   ],
+   [
+    "stabs",
+    12.276,
+    12.601
+   ],
+   [
+    "his",
+    12.626,
+    12.751
+   ],
+   [
+    "belly",
+    12.801,
+    13.101
+   ],
+   [
+    "every",
+    13.151,
+    13.401
+   ],
+   [
+    "time",
+    13.451,
+    13.701
+   ],
+   [
+    "he",
+    13.726,
+    13.801
+   ],
+   [
+    "moves.",
+    13.851,
+    14.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s286_005": {
+  "start": 14.685,
+  "end": 16.835,
+  "onsets": [],
+  "text": "By morning, he can't stand up straight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    14.949,
+    15.099
+   ],
+   [
+    "morning,",
+    15.149,
+    15.424
+   ],
+   [
+    "he",
+    15.474,
+    15.549
+   ],
+   [
+    "can't",
+    15.599,
+    15.824
+   ],
+   [
+    "stand",
+    15.874,
+    16.149
+   ],
+   [
+    "up",
+    16.174,
+    16.299
+   ],
+   [
+    "straight.",
+    16.374,
+    16.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s286_006": {
+  "start": 16.835,
+  "end": 20.385,
+  "onsets": [],
+  "text": "At the ER, a scan finds a wire poking through his gut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    17.124,
+    17.199
+   ],
+   [
+    "the",
+    17.224,
+    17.324
+   ],
+   [
+    "ER,",
+    17.399,
+    17.899
+   ],
+   [
+    "a",
+    17.974,
+    18.024
+   ],
+   [
+    "scan",
+    18.099,
+    18.474
+   ],
+   [
+    "finds",
+    18.549,
+    18.799
+   ],
+   [
+    "a",
+    18.824,
+    18.874
+   ],
+   [
+    "wire",
+    18.949,
+    19.32
+   ],
+   [
+    "poking",
+    19.374,
+    19.749
+   ],
+   [
+    "through",
+    19.799,
+    19.974
+   ],
+   [
+    "his",
+    19.999,
+    20.124
+   ],
+   [
+    "gut.",
+    20.199,
+    20.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s286_007": {
+  "start": 20.385,
+  "end": 22.885,
+  "onsets": [],
+  "text": "Surgeons pull it out and patch the hole.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Surgeons",
+    20.874,
+    21.31
+   ],
+   [
+    "pull",
+    21.399,
+    21.574
+   ],
+   [
+    "it",
+    21.599,
+    21.649
+   ],
+   [
+    "out",
+    21.699,
+    21.874
+   ],
+   [
+    "and",
+    21.899,
+    21.974
+   ],
+   [
+    "patch",
+    22.024,
+    22.299
+   ],
+   [
+    "the",
+    22.349,
+    22.399
+   ],
+   [
+    "hole.",
+    22.449,
+    22.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s286_008": {
+  "start": 22.885,
+  "end": 25.945,
+  "onsets": [],
+  "text": "Back home, his dad holds up the old grill brush.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Back",
+    23.174,
+    23.399
+   ],
+   [
+    "home,",
+    23.449,
+    23.774
+   ],
+   [
+    "his",
+    23.849,
+    23.974
+   ],
+   [
+    "dad",
+    24.049,
+    24.349
+   ],
+   [
+    "holds",
+    24.399,
+    24.674
+   ],
+   [
+    "up",
+    24.699,
+    24.799
+   ],
+   [
+    "the",
+    24.824,
+    24.924
+   ],
+   [
+    "old",
+    24.974,
+    25.199
+   ],
+   [
+    "grill",
+    25.249,
+    25.474
+   ],
+   [
+    "brush.",
+    25.549,
+    25.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s286_009": {
+  "start": 25.945,
+  "end": 28.47,
+  "onsets": [],
+  "text": "It's the one he gave his dad for Father's Day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    26.274,
+    26.374
+   ],
+   [
+    "the",
+    26.399,
+    26.449
+   ],
+   [
+    "one",
+    26.499,
+    26.624
+   ],
+   [
+    "he",
+    26.649,
+    26.724
+   ],
+   [
+    "gave",
+    26.774,
+    26.974
+   ],
+   [
+    "his",
+    26.999,
+    27.124
+   ],
+   [
+    "dad",
+    27.199,
+    27.474
+   ],
+   [
+    "for",
+    27.524,
+    27.624
+   ],
+   [
+    "Father's",
+    27.674,
+    28.09
+   ],
+   [
+    "Day.",
+    28.149,
+    28.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
