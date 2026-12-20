@@ -66,7 +66,7 @@ export default function spec() {
     people: [X.who('me', p5, [[c6b - 1, 'sw312', q5.o]])], fore: [layer(BE, 'mid')] });
   // ---------- 7 "He runs out the front door with his whole family." (yard_a): the three run across the lawn ----------
   const YA = 'yard_a', RT = 0.09, R1 = PS('run', { rate: RT, ex: 'scared' }), yp = (x) => [x - 2570 * RT, pt(YA, 'tblHead')[1] + 60, ppm(YA, 'tblHead')];   // x = where he is at the cut
-  const p6 = X.place(YA, yp(760), 'hero', 'sw312', R1, 0.25, 1), p6d = X.place(YA, yp(550), 'dad', 'sw312', R1, 0.25, 1), p6m = X.place(YA, yp(340), 'mom', 'sw312', R1, 0.25, 1), z6 = X.headZ(p6, 300);
+  const p6 = X.place(YA, yp(1000), 'hero', 'sw312', R1, 0.25, 1), p6d = X.place(YA, yp(640), 'dad', 'sw312', R1, 0.25, 1), p6m = X.place(YA, yp(280), 'mom', 'sw312', R1, 0.25, 1), z6 = X.headZ(p6, 300);
   X.shot(YA, c7, c8, { label: '7 he runs out the front door with his whole family (yard: hero, dad and mom run across the lawn)', cam: X.KC(c7, [[c7, ...cc(800, p6.hy + 1.9 * p6.r, 0.72)], [c8, ...cc(800, p6.hy + 1.9 * p6.r, 0.8)]]),
     people: [X.who('mom', p6m, [[c7 - 1, 'sw312', R1]]), X.who('dad', p6d, [[c7 - 1, 'sw312', R1]]), X.who('me', p6, [[c7 - 1, 'sw312', R1]])] });
   // ---------- 8a "Firefighters say a closed bedroom door" (street_b): a firefighter talks, hands flat ----------
