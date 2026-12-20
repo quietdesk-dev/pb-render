@@ -458,12 +458,16 @@ export const ARMFIX = { on: true };
 // the identity on that line, so it never pops). Every step is continuous in the wrist. K2.on = false (or a person with k2: false) = the K1 elbow.
 export const K2 = { on: true, wrist: 0.6, stub: 0.62 };
 const mirrorOn = (S, W, E) => { const dx = W[0] - S[0], dy = W[1] - S[1], n2 = dx * dx + dy * dy || 1e-6, k = ((E[0] - S[0]) * dx + (E[1] - S[1]) * dy) / n2, F = [S[0] + dx * k, S[1] + dy * k]; return [2 * F[0] - E[0], 2 * F[1] - E[1]]; };
-export function k2Elbow(S, W, E, h) { const a = LEN.ua, b = LEN.fa;
+// (4) the natural side: a side-view rule (the forearm turns toward the facing side) for a hand AWAY from the body (reaching, at the face, swinging back);
+// a hand ON the body (chest, belly, hip) keeps the K1 front-view elbow (out at the body side, never across the chest). The two blend by where the hand is (no pop).
+export const bodyK = (Cc, J, P, C) => { const wd = C.wide || 1, sl = C.slim || 1, bx = 12 * wd * sl, fx = 11 * wd * sl, c = cos(P.lean), s = sin(P.lean), dx = Cc[0] - J.H[0], dy = Cc[1] - J.H[1], hx = dx * c + dy * s, hy = -dx * s + dy * c;
+  return sm((hx + bx + 4) / 6) * sm((fx + 10 - hx) / 6) * sm((hy + 84) / 6) * sm((8 - hy) / 6); };
+export function k2Elbow(S, W, E, h, body = 0) { const a = LEN.ua, b = LEN.fa;
   { const es = dist(S, E) || 1e-3, m = a * K2.stub; if (es < m) E = [S[0] + (E[0] - S[0]) * m / es, S[1] + (E[1] - S[1]) * m / es]; }   // no stub: push the elbow out along its own line (continuous)
   { const th = PI - Math.abs(wrap(dirTo(E, W) - dirTo(S, E))), k = sm((0.8 - th) / 0.6); if (k > 0) { const [u] = twoBone(S, W, a, b, 1), En = add(S, V(u, a)); E = [lerp(E[0], En[0], k), lerp(E[1], En[1], k)]; } }   // (3) never folded flat (inner angle < 0.2-0.5 rad): ease to the natural two-bone elbow (the inner angle has no +-180 wrap)
-  if (wrap(dirTo(E, W) - dirTo(S, E)) < 0) E = mirrorOn(S, W, E);   // (4) the natural side
+  if (wrap(dirTo(E, W) - dirTo(S, E)) < 0) { const Em = mirrorOn(S, W, E), m = 1 - body; E = [lerp(E[0], Em[0], m), lerp(E[1], Em[1], m)]; }   // (4) the natural side
   return E; }
-export function armE(J, P, C, sd) { const E = armE1(J, P, C, sd); if (C.look !== 'real' || !ARMFIX.on || !K2.on || P.k2off) return E; return k2Elbow(armS(J, P, C, sd), J['W' + sd], E, J['h' + sd]); }
+export function armE(J, P, C, sd) { const E = armE1(J, P, C, sd); if (C.look !== 'real' || !ARMFIX.on || !K2.on || P.k2off) return E; return k2Elbow(armS(J, P, C, sd), J['W' + sd], E, J['h' + sd], bodyK(J['C' + sd], J, P, C)); }
 function armE1(J, P, C, sd) { const E0 = J['E' + sd]; if (C.look !== 'real' || !ARMFIX.on) return E0;
   const S = armS(J, P, C, sd), W = J['W' + sd], a = LEN.ua, b = LEN.fa, d = hypot(W[0] - S[0], W[1] - S[1]) || 1e-3, ux = (W[0] - S[0]) / d, uy = (W[1] - S[1]) / d;
   const St = [S[0] + ux * d * a / (a + b), S[1] + uy * d * a / (a + b)], kS = sm((d - 0.76 * (a + b)) / (0.23 * (a + b)));   // near / past full reach: ease into a straight arm

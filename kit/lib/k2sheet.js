@@ -33,6 +33,6 @@ const BA = ['holdCup', 'phone', 'clutchStomach', 'handsFace', 'talk', 'drink', '
 export function ba(g, u) { bg(g); const p = Math.round(u), ch = 640;
   for (let r = 0; r < 3; r++) { const n = BA[p * 3 + r]; if (!n) continue; const [tS] = times(n), y0 = r * ch;
     g.fillStyle = r % 2 ? 'rgba(0,0,0,0.035)' : 'rgba(255,255,255,0.25)'; g.fillRect(0, y0, 1080, ch); label(g, n, 540, y0 + 30, '#B0302A');
-    [[false, 'BEFORE (K1)'], [true, 'AFTER (K2)']].forEach(([on, tag], c) => { g.save(); g.beginPath(); g.rect(c * 540, y0 + 40, 540, ch - 40); g.clip(); fig(g, n, tS, c * 540 + 230, y0 + ch + 190, 1.55, { yaw: 0.4, k2: on ? undefined : false }); g.restore(); label(g, tag, c * 540 + 270, y0 + 64, on ? '#1F7A3A' : '#8A2A2A'); }); }
+    [[false, 'BEFORE (K1)'], [true, 'AFTER (K2)']].forEach(([on, tag], c) => { g.save(); g.beginPath(); g.rect(c * 540, y0 + 40, 540, ch - 40); g.clip(); fig(g, n, tS, c * 540 + 240, y0 + ch - 24, 0.95, { yaw: 0.4, k2: on ? undefined : false }); g.restore(); label(g, tag, c * 540 + 270, y0 + 64, on ? '#1F7A3A' : '#8A2A2A'); }); }
 }
 export const PAGES = { poses: Math.ceil(NAMES.length / 3), close: Math.ceil(NAMES.length / 6), ba: Math.ceil(BA.length / 3) };

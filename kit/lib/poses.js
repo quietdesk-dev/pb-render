@@ -25,7 +25,7 @@ export function putAt(P, sd, C, h, o = {}) { reach(P, sd, C, h); limitArm(P, sd,
 export function put(P, sd, dx, dy, h, o = {}) { const S = shoulderOf(P); putAt(P, sd, [S[0] + dx, S[1] + dy], h, o); }
 // rest: the near hand hangs by the front edge of the body, the far hand just behind its back edge (both visible, like a front view)
 // (torso-frame points, so a leaning body keeps them outside its outline: hip = 0, up = -y, front = +x)
-const RQ = { F: [16, -6, 0.25], B: [-19, -6, -0.1] };
+const RQ = { F: [21, -4, 0.2], B: [-21, -4, -0.1] };
 const torsoPt = (P, x, y) => { const c = cos(P.lean), s = sin(P.lean); return [P.rx + x * c - y * s, P.ry + x * s + y * c]; };
 const restQ = (sd, t, k = 0) => (P) => [torsoPt(P, RQ[sd][0] + 1.5 * sin(t * 1.3 + k), RQ[sd][1] + 1.5 * sin(t * 1.1 + k)), RQ[sd][2]];
 const rest = (P, sd, t, k = 0) => { const [C, h] = restQ(sd, t, k)(P); putAt(P, sd, C, h); P['h' + sd] = 'open'; };

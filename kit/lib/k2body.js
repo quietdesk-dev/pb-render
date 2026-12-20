@@ -8,8 +8,9 @@
 //  - HANDS: palm + four fingers + thumb in six shapes (open, palm, spread/wave, point, fist, grip around a held prop), readable at phone size.
 // Every frame it leaves P._arm = { F, B } (drawn geometry + flags) for the engine's ARM CHECK (film.js -> filmc.mjs).
 // Kill switches: K2.on = false (people.js) for everyone, or `k2: false` on one person spec = the K1 draw.
-import { LOOK, HELD, LEN, armS, armE, propK, wrap } from '../wide/people.js';
-import { clamp, lerp, shade } from '../engine.js';
+import { LOOK, HELD, LEN, armS, armE, propK, wrap, bodyK } from '../wide/people.js';
+import { clamp, lerp, shade as shadeHex } from '../engine.js';
+const shade = (c, k) => { if (c[0] === '#') return shadeHex(c, k); const m = c.match(/\d+(\.\d+)?/g).map(Number), f = (v) => Math.round(k < 0 ? v * (1 + k) : v + (255 - v) * k); return `rgb(${f(m[0])},${f(m[1])},${f(m[2])})`; };   // engine shade() only reads hex
 const { sin, cos, PI, hypot, atan2, abs, max, min } = Math;
 const V = (a, l = 1) => [sin(a) * l, cos(a) * l];
 const dirTo = (p, q) => atan2(q[0] - p[0], q[1] - p[1]);
@@ -24,7 +25,8 @@ export function armPlan(J, P, C) {
   const tf = (q) => { const dx = q[0] - H[0], dy = q[1] - H[1]; return [dx * c + dy * s, -dx * s + dy * c]; };   // world -> torso frame (hip 0, up = -y, front = +x)
   const out = {};
   for (const sd of ['F', 'B']) {
-    const S = armS(J, P, C, sd), E = armE(J, P, C, sd), W = J['W' + sd], hold = P.hold && P.hold[sd];
+    const S = armS(J, P, C, sd), W = J['W' + sd], hold = P.hold && P.hold[sd]; let E = armE(J, P, C, sd);
+    if (has(K.straight, sd)) { const k = 0.65 * bodyK(J['C' + sd], J, P, C), St = lerpP(S, W, LEN.ua / (LEN.ua + LEN.fa)); E = lerpP(E, St, k); }   // a hanging, loaded arm (a bag) hangs nearly straight
     const fd = dirTo(E, W); let hd = J['h' + sd], Cc = J['C' + sd];
     const dev = wrap(hd - fd), lim = hold ? 0.8 : WMAX; if (abs(dev) > lim) { hd = fd + Math.sign(dev) * lim; if (!hold) Cc = [W[0] + sin(hd) * HR, W[1] + cos(hd) * HR]; }   // the wrist stays near straight (a held prop keeps its place + angle; only the palm turns)
     const [hx, hy] = tf(Cc), flag = K[sd] || 'auto';
@@ -34,7 +36,7 @@ export function armPlan(J, P, C) {
     const hidden = (w < 0.5 && inBody && sd === 'B') || (sd === 'F' && (flag === 'back' || flag === 'hide') && inBody);
     out[sd] = { sd, S, E, W, Cc, hd, w, flag, hidden, hideOK: flag === 'hide' || has(K.hideOK, sd),
       flex: wrap(dirTo(E, W) - dirTo(S, E)), uRel: wrap(dirTo(S, E) + P.lean), dev: wrap(hd - fd),
-      straightOK: has(K.straight, sd), backOK: has(K.backOK, sd), reach: dist(S, W) / (LEN.ua + LEN.fa), q: 0.75 + 0.25 * wd };
+      body: bodyK(J['C' + sd], J, P, C), straightOK: has(K.straight, sd), backOK: has(K.backOK, sd), reach: dist(S, W) / (LEN.ua + LEN.fa), q: 0.75 + 0.25 * wd };
   }
   return out;
 }
@@ -123,7 +125,7 @@ LOOK.body = function k2body(g, J, P, C, t, a, cb) {
 export function armCheck(P, a, clipY, s1 = 1) {
   const out = [], L = P._arm; if (!L) return out; const K = P.k2 || {};
   for (const sd of ['F', 'B']) { const q = L[sd];
-    if (q.flex < -0.05 || q.flex > 3.0) out.push([sd, 'ELBOW', `drawn elbow ${(q.flex * 57.3).toFixed(0)} deg (wrong way)`]);
+    if (q.flex < (q.body > 0.5 ? -2.7 : -0.05) || q.flex > 3.0) out.push([sd, 'ELBOW', `drawn elbow ${(q.flex * 57.3).toFixed(0)} deg (${q.flex < 0 ? 'wrong way' : 'folded flat'})`]);   // a hand on the body may bow the elbow out (front view)
     if (q.uRel < -1.15 && !q.backOK) out.push([sd, 'SHOULDER', `upper arm ${(q.uRel * 57.3).toFixed(0)} deg behind the back`]);
     if (abs(q.dev) > 0.95) out.push([sd, 'WRIST', `wrist bent ${(q.dev * 57.3).toFixed(0)} deg`]);
     if (q.hidden && !q.hideOK) out.push([sd, 'HIDDEN', 'hand covered by the body (no pose flag)']);
