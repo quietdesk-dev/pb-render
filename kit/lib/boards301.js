@@ -30,10 +30,10 @@ function pillMark(g, x, y, s, k) { if (k <= 0) return; g.save(); g.translate(x, 
   g.beginPath(); g.roundRect(-34, -16, 68, 32, 16); g.stroke(); g.beginPath(); g.moveTo(0, -16); g.lineTo(0, 16); g.stroke(); g.restore(); }
 export function calBoard(g, u, o = {}) {
   bgf(g, '#F7E7B8', '#C98A4A', 540, 900);
-  const k0 = ss(u / 0.4), W = 920, x0 = 80, y0 = 520, cw = W / 7, chh = 190;
+  const k0 = ss(u / 0.4), W = 920, x0 = 80, y0 = 440, cw = W / 7, chh = 190;
   g.save(); g.globalAlpha = k0; g.translate(0, (1 - k0) * 60);
-  g.fillStyle = INK; rr(g, x0 - 18, 250, W + 36, 220, 40); g.fill(); g.fillStyle = '#D8483E'; rr(g, x0 - 6, 262, W + 12, 196, 32); g.fill();
-  fitText(g, 'THIS MONTH', 540, 360, W * 0.82, 130, { col: '#FFFFFF', stroke: [INK, 8] });
+  g.fillStyle = INK; rr(g, x0 - 18, 170, W + 36, 220, 40); g.fill(); g.fillStyle = '#D8483E'; rr(g, x0 - 6, 182, W + 12, 196, 32); g.fill();
+  fitText(g, 'THIS MONTH', 540, 280, W * 0.82, 130, { col: '#FFFFFF', stroke: [INK, 8] });
   g.fillStyle = INK; rr(g, x0 - 18, y0 - 18, W + 36, chh * 5 + 36, 36); g.fill(); g.fillStyle = '#FFFDF4'; rr(g, x0 - 6, y0 - 6, W + 12, chh * 5 + 12, 30); g.fill();
   g.strokeStyle = '#B9B2A0'; g.lineWidth = 5; for (let i = 1; i < 7; i++) { g.beginPath(); g.moveTo(x0 + i * cw, y0); g.lineTo(x0 + i * cw, y0 + chh * 5); g.stroke(); } for (let j = 1; j < 5; j++) { g.beginPath(); g.moveTo(x0, y0 + j * chh); g.lineTo(x0 + W, y0 + j * chh); g.stroke(); }
   // days 1..30; pill marks start sparse, then fill every day (a visible ramp, no counts)
