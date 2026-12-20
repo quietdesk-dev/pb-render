@@ -9,7 +9,7 @@ import { S0, ss, lerp, pt, ppm, layer, regPlate, clinicSeat, standOn, ACTIONS, C
 import { REAL_CAST } from '../lib/real.js';
 import * as B from '../lib/boards312.js';
 import '../lib/boards282.js';   // registers the brush282 prop
-const ANG = ['bed_teen_b', 'bed_door', 'bath_m', 'bed_teen_a', 'bed_teen_s', 'living_a', 'kitchen_c', 'yard_a', 'street_b', 'living_b'];
+const ANG = ['bed_teen_b', 'bed_door', 'bath_m', 'bed_teen_a', 'living_a', 'kitchen_c', 'yard_a', 'street_b', 'living_b'];
 const X = await S0('s312-slept-with-door-open', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const HE = { ...REAL_CAST.guyB, hair: 'quiff', beard: null, s: 0.98 };   // a TEEN: no beard, no bald head
@@ -56,13 +56,17 @@ export default function spec() {
   const o4 = PS('lieBed', { ex: 'worried', sw: 0.5 }), p4 = X.place(BB, 'lieHead', 'hero', 'sw312', o4, 0.25, 1), z4 = X.headZ(p4, 420);
   X.shot(BB, c5b, c6, { label: '5b the smoke and heat pour into his room (bed: asleep, smoke rolling along the ceiling over him)', cam: push(c5b, c6, p4.hx + 0.2 * p4.r, p4.hy + 0.9 * p4.r, z4 * 0.92, 1.13),
     people: [{ ...X.who('me', p4, [[c5b - 1, 'sw312', o4]], { clipBelow: p4.hy + 1.5 * p4.r }), front: true }], fore: [layer(BB, 'blanket'), (g, a, b, t) => B.smokePuffs(g, p4.hx + 0.5 * p4.r, p4.hy - 2.6 * p4.r, 5 * p4.r, 2.2 * p4.r, ss((t - c5b) / 0.5), t, -0.2, 10)] });
-  // ---------- 6 "The smoke alarm wakes him up, coughing." (bed_teen_a): he sits up, a hand on his chest; the alarm rings ----------
-  const BS = 'bed_teen_s', o5 = PS('clutchChest', { seated: 1, furn: false, ex: 'pain', sw: 1.4 }), q5 = seated(BS, 'seat', 'hero', 'sw312', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 420), r5 = p5.r;
-  X.shot(BS, c6, c7, { label: '6 the smoke alarm wakes him up, coughing (bed edge: a hand on his chest, the alarm rings)', cam: push(c6, c7, p5.hx - 0.1 * p5.r, p5.hy + 1.2 * p5.r, z5 * 0.9, 1.13),
-    people: [X.who('me', p5, [[c6 - 1, 'sw312', q5.o]])], fore: [(g, a, b, t) => B.alarm(g, p5.hx + 1.3 * r5, p5.hy - 2.0 * r5, 0.3 * r5, ss((t - c6) / 0.3), t)] });
+  // ---------- 6a "The smoke alarm" (bed_teen_a insert): the alarm on the bedroom wall, ringing, a red light ----------
+  const c6b = w(6, 'wakes') - 0.05;
+  X.shot(BE, c6, c6b, { label: '6a the smoke alarm (bedroom insert: the alarm on the wall rings, a red light, sound arcs)', cam: X.KC(c6, [[c6, 900, 780, 1.3], [c6b, 900, 760, 1.5]]), people: [],
+    fore: [layer(BE, 'mid'), (g, a, b, t) => B.alarm(g, 900, 640, 130, ss((t - c6) / 0.25), t)] });
+  // ---------- 6b "wakes him up, coughing." (bed_teen_a): he sits up, a hand on his chest ----------
+  const o5 = PS('clutchChest', { seated: 1, furn: false, ex: 'pain', sw: 1.4 }), q5 = seated(BE, X.proj(BE, [-0.3, 0.54, -1.08]), 'hero', 'sw312', o5, 1), p5 = q5.p, z5 = X.headZ(p5, 420);
+  X.shot(BE, c6b, c7, { label: '6b wakes him up, coughing (bed edge: sits up, a hand on his chest)', cam: push(c6b, c7, p5.hx - 0.1 * p5.r, p5.hy + 1.2 * p5.r, z5 * 0.9, 1.13),
+    people: [X.who('me', p5, [[c6b - 1, 'sw312', q5.o]])], fore: [layer(BE, 'mid')] });
   // ---------- 7 "He runs out the front door with his whole family." (yard_a): the three run across the lawn ----------
-  const YA = 'yard_a', RT = 0.12, R1 = PS('run', { rate: RT, ex: 'scared' }), dx0 = 2570 * RT * ((c8 - c7) / 2 + 1), yp = (x) => [x - dx0, pt(YA, 'tblHead')[1] + 60, ppm(YA, 'tblHead')];
-  const p6 = X.place(YA, yp(980), 'hero', 'sw312', R1, 0.25, 1), p6d = X.place(YA, yp(700), 'dad', 'sw312', R1, 0.25, 1), p6m = X.place(YA, yp(430), 'mom', 'sw312', R1, 0.25, 1), z6 = X.headZ(p6, 300);
+  const YA = 'yard_a', RT = 0.09, R1 = PS('run', { rate: RT, ex: 'scared' }), yp = (x) => [x - 2570 * RT, pt(YA, 'tblHead')[1] + 60, ppm(YA, 'tblHead')];   // x = where he is at the cut
+  const p6 = X.place(YA, yp(760), 'hero', 'sw312', R1, 0.25, 1), p6d = X.place(YA, yp(550), 'dad', 'sw312', R1, 0.25, 1), p6m = X.place(YA, yp(340), 'mom', 'sw312', R1, 0.25, 1), z6 = X.headZ(p6, 300);
   X.shot(YA, c7, c8, { label: '7 he runs out the front door with his whole family (yard: hero, dad and mom run across the lawn)', cam: X.KC(c7, [[c7, ...cc(800, p6.hy + 1.9 * p6.r, 0.72)], [c8, ...cc(800, p6.hy + 1.9 * p6.r, 0.8)]]),
     people: [X.who('mom', p6m, [[c7 - 1, 'sw312', R1]]), X.who('dad', p6d, [[c7 - 1, 'sw312', R1]]), X.who('me', p6, [[c7 - 1, 'sw312', R1]])] });
   // ---------- 8a "Firefighters say a closed bedroom door" (street_b): a firefighter talks, hands flat ----------
