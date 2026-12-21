@@ -24,7 +24,7 @@ def R(name):
 
 # ------------------------------------------------------------------ the two looks
 def look_params(base, look, who):
-    P = dict(base); P['flat_skin'] = True; P['facemix'] = 1.0
+    P = dict(base); P['flat_skin'] = True; P['facemix'] = 1.0; P['iris'] = '#6E4628' if who == 'hero' else '#4E3422'
     lips = [t for t in base['targets'] if t[0].startswith('mouth-')]
     if who == 'hero':
         P['clothes'] = ["male_casualsuit02/male_casualsuit02.mhclo", "toigo_fisherman_sweater", "shoes05/shoes05.mhclo"]; P['jeans_only'] = True
@@ -33,13 +33,13 @@ def look_params(base, look, who):
         else:
             P['targets'] = lips + [("head-scale-vert-incr", 0.12), ("head-round", 0.35), ("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0),
                                    ("measure-neck-circ-incr", 0.2)]
-            P['head_scale'] = 1.17
+            P['head_scale'] = 1.2
     else:
         if look == 'A':
             P['targets'] = lips + [("head-square", 0.3)]; P['head_scale'] = 1.0
         else:
             P['targets'] = lips + [("head-square", 0.2), ("head-scale-vert-incr", 0.08), ("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)]
-            P['head_scale'] = 1.15
+            P['head_scale'] = 1.18
     return P
 
 
@@ -59,7 +59,7 @@ def skin_like(o, src, rig):
 def flat_head(P):
     """The whole head in flat skin (emission = exactly the lit skin tone): no shadow shapes on faces, only the ink lines."""
     body, rig = P['body'], P['rig']; co = PP.rest_coords(body); hz = PP.RS(rig)['head'][1].z
-    cut = hz - float(ARGS.get('flat_below', '0.02')); mats = body.data.materials
+    cut = hz - float(ARGS.get('flat_below', '0.11')); mats = body.data.materials
     mats.append(K.toon_mat(P['name'] + '_skinflat', P['skin'], emit=True)); i_s = len(mats) - 1
     mats.append(K.toon_mat(P['name'] + '_lipsflat', P['lips'], emit=True)); i_l = len(mats) - 1
     n = 0
@@ -84,11 +84,24 @@ def trim_jeans(P):
     log(f'  jeans trimmed above {hem + 0.02:.2f} m ({len(dead)} verts)')
 
 
+def hide_pants_under_coat(P):
+    o = next(o for o in P['meshes'] if 'suit' in o.name and 'boots' not in o.name)
+    names = [m.name for m in o.data.materials]
+    ic = next(i for i, n in enumerate(names) if n.endswith(P['coat'])); ip = next(i for i, n in enumerate(names) if n.endswith(P['pants']))
+    co = [(o.matrix_world @ v.co) for v in o.data.vertices]
+    hem = min(co[v].z for p in o.data.polygons if p.material_index == ic for v in p.vertices)
+    n = 0
+    for p in o.data.polygons:
+        if p.material_index == ip and all(co[v].z > hem + 0.03 for v in p.vertices): p.material_index = ic; n += 1
+    log(f'  pants under the coat -> coat colour: {n} faces (hem {hem:.2f})')
+
+
 def build(who):
     P = look_params(PP.HERO if who == 'hero' else PP.DOCTOR, LOOK, who)
     P = PP.build(P); P['rig']['head_scale'] = P['head_scale']
     flat_head(P)
     if who == 'hero': trim_jeans(P)
+    if who == 'doctor': hide_pants_under_coat(P)
     if who == 'doctor':
         PP.coat_extras(P); suit = next(o for o in P['meshes'] if 'suit' in o.name and 'boots' not in o.name)
         for o in list(bpy.data.objects):
@@ -330,14 +343,20 @@ def plan_shots(Hr, Dr, clips, metas):
     i1 = next((i for i, z in enumerate(hz) if z <= hend + 0.006), len(hz) - 1); i1 = min(len(hz) - 1, i1 + 8)
     pl.s0, pl.s1 = i0 / 30, i1 / 30; pl.h0, pl.hend = S[i0]['hip'].z, S[i1]['hip'].z
     m1 = metas['bed']; seat = K.plate_pt(m1, 'seat')
-    pl.Hs = V((seat.x, seat.y + float(ARGS.get('seat_back', '0.09')), seat.z + float(ARGS.get('seat_up', '0.085'))))
+    pl.Hs = V((float(ARGS.get('seat_x', '0.05')), seat.y + float(ARGS.get('seat_back', '0.14')), 0.0))
     pl.yaw_s = 0.0
     dS = S[i1]['hip'] - S[i0]['hip']; dS.z = 0
     pl.R0 = pl.Hs.copy(); pl.R0.z = 0; pl.R0 -= Matrix.Rotation(pl.yaw_s, 3, 'Z') @ dS
-    pl.dz = pl.Hs.z - pl.hend
-    log(f'sit: {pl.s1 - pl.s0:.2f}s used of {(len(S) - 1) / 30:.2f}s, hip {pl.h0:.2f}->{pl.hend:.2f} m, backward {dS.length:.2f} m, seat raise {pl.dz * 100:.1f} cm')
+    meshes(True)
+    pe = sample(S, pl.s1); set_pose(hr, pe, pe['hip'].z, (0, 0), 0); UPD()
+    dg = bpy.context.evaluated_depsgraph_get(); bo = Hr['body']; me = bo.evaluated_get(dg).to_mesh(); rt = wpos(hr, 'root')
+    near = [bo.matrix_world @ v.co for v in me.vertices]; near = [q for q in near if (q.xy - rt.xy).length < 0.2 and q.z < rt.z + 0.05]
+    butt = min(q.z for q in near); bo.evaluated_get(dg).to_mesh_clear(); meshes(False)
+    pl.dz = seat.z + 0.012 - butt; pl.Hs.z = pl.hend + pl.dz
+    log(f'seat: buttocks {butt:.2f} m in the clip -> raise {pl.dz * 100:.1f} cm; hip target {pl.Hs.z:.2f} m')
+    log(f'sit: {pl.s1 - pl.s0:.2f}s used of {(len(S) - 1) / 30:.2f}s, hip {pl.h0:.2f}->{pl.hend:.2f} m, backward {dS.length:.2f} m')
     # --- timing
-    pl.Tw = float(ARGS.get('walk_s', '1.0')); pl.Ttr = float(ARGS.get('turn_s', '0.6')); pl.Thold = float(ARGS.get('hold_s', '0.7'))
+    pl.Tw = float(ARGS.get('walk_s', '0.85')); pl.Ttr = float(ARGS.get('turn_s', '0.6')); pl.Thold = float(ARGS.get('hold_s', '0.7'))
     k = math.ceil((pl.Tw - pl.tds) / TW); pl.tc_end = pl.tds + max(0, k) * TW
     pl.WE = pl.R0 - V((float(ARGS.get('turn_slide', '0.12')), 0, 0))
     pl.T1 = pl.Tw + pl.Ttr + (pl.s1 - pl.s0) + pl.Thold
@@ -434,7 +453,7 @@ def pose_shot2(pl, Hr, Dr, clips, t, LIE):
             for s in 'LR': pl.pinD[s].z = rig_data(dr)['rest']['foot.L'].translation.z
             set_pose(dr, p, p['hip'].z + pl.dzd, (pl.doc_feet.x + d.x, pl.doc_feet.y + d.y), pl.yaw_d)
         for s in 'LR': foot_ik(dr, s, pl.pinD[s], pl.yaw_d)
-    look_at(dr, pl.pat_head + V((0, 0, 0.05)), w=0.55, parts=(('head', 1.0),), eyes=True)
+    look_at(dr, pl.pat_head + V((0, 0, 0.05)), w=0.95, parts=(('neck01', 0.35), ('head', 0.65)), eyes=True)
     lids(dr, blink_amt(t, (0.9, 2.7)))
     # patient: lying pose (stored), turns the head on the pillow to the doctor, blinks
     for n, mb in LIE['basis'].items(): hr.pose.bones[n].matrix_basis = mb
@@ -460,7 +479,7 @@ def blanket(Hr, hexc):
     xc = sum(p.x for p in pts) / len(pts); ymin = min(p.y for p in pts); zbed = min(p.z for p in pts) + 0.02
     top_y = PP.world_bone(rig, 'neck01').y - float(ARGS.get('blanket_neck', '0.025'))
     hits = [o for o in objs_of(rig) if o.type == 'MESH' and not o.hide_render and 'faceball' not in o.name]
-    nx, ny = 30, 46; half = float(ARGS.get('blanket_half', '0.50')); x0, x1 = xc - half, xc + half; y0, y1 = ymin - 0.16, top_y
+    nx, ny = 30, 46; half = float(ARGS.get('blanket_half', '0.47')); x0, x1 = xc - half, xc + half; y0, y1 = ymin - 0.16, top_y
     Z = [[zbed] * nx for _ in range(ny)]
     for j in range(ny):
         for i in range(nx):
@@ -469,8 +488,8 @@ def blanket(Hr, hexc):
                 mi = o.matrix_world.inverted(); org = mi @ V((x, y, 3.0)); dv = (mi.to_3x3() @ V((0, 0, -1))).normalized()
                 hit, loc, n, idx = o.ray_cast(org, dv, depsgraph=dg)
                 if hit: best = max(best, (o.matrix_world @ loc).z)
-            Z[j][i] = best + 0.03
-    for it in range(8):
+            Z[j][i] = best + 0.04
+    for it in range(14):
         Z = [[(Z[j][i] * 2 + Z[max(0, j - 1)][i] + Z[min(ny - 1, j + 1)][i] + Z[j][max(0, i - 1)] + Z[j][min(nx - 1, i + 1)]) / 6
               for i in range(nx)] for j in range(ny)]
     # re-lift over the body after smoothing (smoothing must never sink the cloth into him)
@@ -480,7 +499,7 @@ def blanket(Hr, hexc):
             for o in hits:
                 mi = o.matrix_world.inverted(); org = mi @ V((x, y, 3.0)); dv = (mi.to_3x3() @ V((0, 0, -1))).normalized()
                 hit, loc, n, idx = o.ray_cast(org, dv, depsgraph=dg)
-                if hit: Z[j][i] = max(Z[j][i], (o.matrix_world @ loc).z + 0.022)
+                if hit: Z[j][i] = max(Z[j][i], (o.matrix_world @ loc).z + 0.045)
     bm = bmesh.new(); vs = []; E = 5
     for j in range(ny):
         row = []
@@ -488,15 +507,13 @@ def blanket(Hr, hexc):
             x = x0 + (x1 - x0) * i / (nx - 1); y = y0 + (y1 - y0) * j / (ny - 1); z = Z[j][i]
             e = min(i, nx - 1 - i)
             if e < E:
-                k = (E - e) / E; z -= 0.26 * k ** 1.5; x += (0.025 * k) * (1 if i > nx / 2 else -1)
+                k = (E - e) / E; z -= 0.17 * k ** 1.5; x += (0.025 * k) * (1 if i > nx / 2 else -1)
             if j < 3: z -= 0.18 * ((3 - j) / 3) ** 1.5
             row.append(bm.verts.new((x, y, z)))
         vs.append(row)
     for j in range(ny - 1):
         for i in range(nx - 1): bm.faces.new((vs[j][i], vs[j][i + 1], vs[j + 1][i + 1], vs[j + 1][i]))
     o = PP.mesh_from_bm(bm, 'prop.blanket')
-    tx = bpy.data.textures.new('wrink', 'CLOUDS'); tx.noise_scale = 0.12
-    dp = o.modifiers.new('wr', 'DISPLACE'); dp.texture = tx; dp.strength = 0.018; dp.mid_level = 0.3; dp.texture_coords = 'GLOBAL'
     sol = o.modifiers.new('th', 'SOLIDIFY'); sol.thickness = 0.018; sol.offset = 1
     sub = o.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 2
     PP.prim_mat(o, hexc)
@@ -507,7 +524,7 @@ def blanket(Hr, hexc):
         r = []
         for i in range(nx):
             e = min(i, nx - 1 - i); kk = (E - e) / E if e < E else 0
-            r.append(bm.verts.new((x0 + (x1 - x0) * i / (nx - 1) + (0.025 * kk) * (1 if i > nx / 2 else -1), y, Z[j][i] + dz - 0.26 * kk ** 1.5)))
+            r.append(bm.verts.new((x0 + (x1 - x0) * i / (nx - 1) + (0.025 * kk) * (1 if i > nx / 2 else -1), y, Z[j][i] + dz - 0.17 * kk ** 1.5)))
         rows.append(r)
     for a in range(len(rows) - 1):
         for i in range(nx - 1): bm.faces.new((rows[a][i], rows[a][i + 1], rows[a + 1][i + 1], rows[a + 1][i]))
