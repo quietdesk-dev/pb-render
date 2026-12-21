@@ -1,0 +1,137 @@
+{
+ "k5_001": {
+  "start": 0.0,
+  "end": 3.545,
+  "onsets": [],
+  "text": "This guy took cold medicine and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "took",
+    0.551,
+    0.66
+   ],
+   [
+    "cold",
+    0.801,
+    1.126
+   ],
+   [
+    "medicine",
+    1.176,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "almost",
+    1.801,
+    2.13
+   ],
+   [
+    "died.",
+    2.201,
+    2.58
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.54
+   ]
+  ],
+  "words_src": "K9 test: the first 2 lines of the k5-drawn-test take (cut at 7.3 s, no processing)"
+ },
+ "k5_002": {
+  "start": 3.545,
+  "end": 6.945,
+  "onsets": [],
+  "text": "Hours later, he still feels awful, so he takes another kind.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hours",
+    3.936,
+    4.261
+   ],
+   [
+    "later,",
+    4.311,
+    4.586
+   ],
+   [
+    "he",
+    4.636,
+    4.711
+   ],
+   [
+    "still",
+    4.761,
+    4.986
+   ],
+   [
+    "feels",
+    5.036,
+    5.286
+   ],
+   [
+    "awful,",
+    5.361,
+    5.711
+   ],
+   [
+    "so",
+    5.786,
+    5.886
+   ],
+   [
+    "he",
+    5.911,
+    5.986
+   ],
+   [
+    "takes",
+    6.036,
+    6.261
+   ],
+   [
+    "another",
+    6.286,
+    6.53
+   ],
+   [
+    "kind.",
+    6.586,
+    6.94
+   ]
+  ],
+  "words_src": "K9 test: the first 2 lines of the k5-drawn-test take (cut at 7.3 s, no processing)"
+ }
+}

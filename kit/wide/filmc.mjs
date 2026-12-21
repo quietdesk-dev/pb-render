@@ -16,7 +16,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const args = {}; { const a = process.argv.slice(2); for (let i = 0; i < a.length; i++) if (a[i].startsWith('--')) { const k = a[i].slice(2); args[k] = a[i + 1] && !a[i + 1].startsWith('--') ? a[++i] : true; } }
 const TY = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.png': 'image/png' };
 const PLATES = (process.env.PB_PLATES_BASE || 'C:/Users/ycbar/Videos/Powerbound/shorts-v3/_work').replace(/[\/]+$/, '') + '/' + (args.plates || 'plates');
-const server = http.createServer((req, res) => { const u0 = decodeURIComponent(req.url.split('?')[0]), p = u0.startsWith('/platesout/') ? path.join(PLATES, u0.slice(11)) : path.join(ROOT, u0);
+const CLIPLIB = (process.env.PB_CLIPLIB || 'C:/Users/ycbar/Videos/Powerbound/cliplib').replace(/[\/]+$/, '');   // K9 12-21: the 3D people clip library (kit/lib/clips.js), served at /cliplib/
+const server = http.createServer((req, res) => { const u0 = decodeURIComponent(req.url.split('?')[0]), p = u0.startsWith('/platesout/') ? path.join(PLATES, u0.slice(11)) : u0.startsWith('/cliplib/') ? path.join(CLIPLIB, u0.slice(9)) : path.join(ROOT, u0);
   if (!fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'Content-Type': TY[path.extname(p)] || 'application/octet-stream', 'Cache-Control': 'no-store' }); fs.createReadStream(p).pipe(res); }).listen(0);
 const PORT = server.address().port, FPS = +(args.fps || 30);
 const CHANNEL = process.env.PB_BROWSER_CHANNEL || 'msedge';
