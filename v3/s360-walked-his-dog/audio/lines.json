@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s360_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy walked his dog and almost lost a finger. Here's what happened.",
+  "file": "audio/s360_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s360_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wraps the leash around his fingers, so he can scroll with his other hand.",
+  "file": "audio/s360_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s360_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A cat darts across the street.",
+  "file": "audio/s360_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s360_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dog lunges after it, full speed.",
+  "file": "audio/s360_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s360_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The leash yanks tight around his fingers, and he hears a pop.",
+  "file": "audio/s360_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s360_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His finger swells up like a sausage and won't bend.",
+  "file": "audio/s360_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s360_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the X-ray shows a broken finger.",
+  "file": "audio/s360_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s360_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wears a splint for six weeks.",
+  "file": "audio/s360_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s360_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his dog carries its own leash in its mouth, like a newspaper.",
+  "file": "audio/s360_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

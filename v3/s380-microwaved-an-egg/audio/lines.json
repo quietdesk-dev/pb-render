@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s380_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy microwaved an egg, and it went horribly wrong. Here's what happened.",
+  "file": "audio/s380_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s380_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up from a nap starving, and all that's left is a hard-boiled egg.",
+  "file": "audio/s380_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s380_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts it in the microwave for two whole minutes.",
+  "file": "audio/s380_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s380_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside the yolk, tiny pockets of water get hotter than boiling.",
+  "file": "audio/s380_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s380_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes it to the couch, bites it, and it bursts right in his face.",
+  "file": "audio/s380_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s380_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Hot yolk burns his lips and cheek, and his ear is ringing.",
+  "file": "audio/s380_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s380_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom drives him to urgent care with ice on his face.",
+  "file": "audio/s380_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s380_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says the burns will heal in about two weeks.",
+  "file": "audio/s380_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s380_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, his little sister draws a face on every egg in the fridge.",
+  "file": "audio/s380_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
