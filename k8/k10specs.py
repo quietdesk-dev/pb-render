@@ -34,7 +34,7 @@ C('g', 'stand', '34', 'stand', T=3.6, mx='Breathing Idle', act='stand', note='st
 C('g', 'clutch_stomach', '34', 'stand', T=3.2, mx='Breathing Idle', act='clutch_stomach', gaze='down', note='bent a little, both hands on the belly')
 C('g', 'eat', '34', 'seat', T=3.2, mx='Sitting Idle', act='eat', note='seated: right hand food to the mouth, bite, chew (prop at hands.R)')
 C('g', 'hold_hand', '34', 'stand', T=3.2, mx='Breathing Idle', act='hold_hand', gaze='hand', note='cradles the hurt right hand at the chest with the left')
-C('g', 'laugh', '34', 'stand', T=3.0, mx='Laughing', act='plain', note='laughs (Mixamo Laughing)')
+C('g', 'laugh', '34', 'stand', T=3.0, mx='Breathing Idle', act='laugh', note='belly laugh, hand on the stomach')
 C('g', 'vr', '34', 'stand', T=2.4, mx='Breathing Idle', act='vr', note='VR headset baked on; swings / punches at nothing')
 C('g', 'stand_up', '34', 'once', T=4.2, mx='Sit To Stand', tail='Breathing Idle', act='plain', kind='seat', note='rises from a seat; loopFrom = standing tail')
 C('g', 'reach', '34', 'stand', T=3.2, mx='Breathing Idle', act='reach', gaze='hand', note='right arm reaches forward ~0.6 m at chest height and back (hands.R)')

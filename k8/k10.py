@@ -24,7 +24,7 @@ NEW = {
               iris='#6E4628', phen={"gender": 0.0, "age": 0.3, "muscle": 0.45, "weight": 0.42, "proportions": 0.5, "height": 0.38, "cupsize": 0.4, "firmness": 0.5, "race": AFR},
               clothes=["toigo_basic_tucked_t-shirt", "male_casualsuit02/male_casualsuit02.mhclo", "shoes05/shoes05.mhclo"], brows="eyebrow009/eyebrow009.mhclo",
               jeans_only=True, targets=[("mouth-lowerlip-volume-decr", 0.2), ("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)],
-              head_scale=1.0, curls=True, hair_th=0.022, hair_min=0.3, hair_gamma=0.7, recolor=[('t-shirt', 'top')], fat=('t-shirt',), hairdo='puff'),
+              head_scale=1.0, curls=True, hair_th=0.022, hair_min=0.3, hair_gamma=0.7, recolor=[('t-shirt', 'top')], fat=('t-shirt',), longer=0.055, hairdo='puff'),
     'm': dict(name='mom', skin='#5A3720', lips='#4E2C1A', hair='#17120F', streak='#77726E', brow='#120d0b', top='#D9A23C', inner='#F4F1EA', pants='#2A2C35',
               shoe='#3B2A22', sole='#3B2A22', iris='#5E3C22',
               phen={"gender": 0.0, "age": 0.62, "muscle": 0.4, "weight": 0.62, "proportions": 0.5, "height": 0.45, "cupsize": 0.55, "firmness": 0.45, "race": AFR},
@@ -104,6 +104,18 @@ def build_new(code):
         if any(k in o.name.lower() for k in P.get('fat', ())):
             dp = o.modifiers.new('fat', 'DISPLACE'); dp.strength = float(P.get('fat_amt', 0.006)); dp.mid_level = 0.0; top = o
     unmask_arms(P)
+    if top is not None and P.get('longer'):
+        h0 = min((top.matrix_world @ v.co).z for v in top.data.vertices); L_ = P['longer']
+        for v in top.data.vertices:
+            z = (top.matrix_world @ v.co).z
+            if z < h0 + 0.12: v.co.z -= L_ * (1 - (z - h0) / 0.12)
+        for o in P['meshes']:
+            if 'casualsuit' not in o.name.lower(): continue
+            vg = o.vertex_groups.new(name='waistband')
+            for v in o.data.vertices:
+                z = (o.matrix_world @ v.co).z
+                if z > h0 - L_ + 0.02: vg.add([v.index], min(1.0, (z - h0 + L_ - 0.02) / 0.03), 'REPLACE')
+            dp = o.modifiers.new('waistin', 'DISPLACE'); dp.strength = -0.014; dp.mid_level = 0.0; dp.vertex_group = 'waistband'
     if top is not None: tuck_in(P, top)
     hs = PP.RS(rig)['head']; h0, h1 = hs[1], hs[2]; hc = (h0 + h1) / 2; L = (h1 - h0).length
     hairs = [P['hairobj']]
@@ -118,8 +130,7 @@ def build_new(code):
 
 
 def build_char(code):
-    if code == 'g': return B.build('hero')
-    P = B.build('doctor') if code == 'dr' else build_new(code)
+    P = B.build('hero') if code == 'g' else B.build('doctor') if code == 'dr' else build_new(code)
     # heads are flat emission, so the smoothed face normals only made false ink lines (cheek / forehead): ink the real shape
     md = P['body'].modifiers.get('facenorm')
     if md: P['body'].modifiers.remove(md); log('  facenorm removed')
@@ -198,6 +209,16 @@ def a_plain():
         blinks=(0.7, X.Tp * 0.72), raise_=0.25)
 
 
+def a_laugh():
+    """Belly laugh: hand on the stomach, bent forward with quick shakes, one throw-back of the head, eyes squeezed, mouth open."""
+    u = X.u; T = X.Tp; back = win(u, 0.5 * T, 0.85 * T, 0.3, 0.3); sh = abs(per(u, 2.7))
+    rotw('spine03', X.Lf, 13 - 15 * back + 2.0 * sh); rotw('spine01', X.Lf, 7 - 9 * back + 2.5 * sh)
+    bl = wb('spine04'); pr = bl + X.F * (X.belly_fwd + 0.03) - X.Lf * 0.02 + UP * 0.02; fr = (X.Lf + X.F * 0.15 - UP * 0.2).normalized()
+    ik('R', palm_to_wrist(pr, fr), 1.0, fr, -X.F, pole=wb('upperarm01.R') - X.Lf * 0.5 - UP * 0.3 - X.F * 0.1); fing('R', base=12, live=2); fing('L', base=8, live=5)
+    if 'jaw' in X.rig.pose.bones: rotw('jaw', X.Lf, -(11 + 5 * sh))
+    act([(-9, g_face() - UP * 0.35), (0.5 * T, g_face() + UP * 0.55), (0.85 * T, g_face() - UP * 0.35)], w_head=0.8, lid=0.62, raise_=0.6, tilt=3.0)
+
+
 def a_stand():
     for s in 'LR': fing(s)
     T = X.Tp
@@ -216,7 +237,7 @@ def a_sit():
 
 def cheek_palm(s='R', fwd=0.03):
     sx = 1 if s == 'L' else -1
-    return hcw() + X.Lf * sx * (X.face_half + 0.012) + X.F * fwd - UP * 0.035
+    return hcw() + X.Lf * sx * (X.face_half + 0.012) + X.F * fwd - UP * 0.075
 
 
 def hand_on_cheek(s='R', w=1.0, fwd=0.03, press=0.0):
@@ -261,7 +282,7 @@ def a_drink():
     mouth = hcw() + X.F * (X.mouth_fwd + 0.07) - UP * 0.11 - X.Lf * 0.02
     p = rest.lerp(mouth, w)
     fd = (X.F * 0.7 + X.Lf * 0.5 + UP * 0.25 * w).normalized(); pm = X.Lf
-    ik('R', palm_to_wrist(p, fd), 1.0, fd, pm); fing('R', base=42, perf={1: -18}, live=1.5); fing('L')
+    ik('R', palm_to_wrist(p, fd), 1.0, fd, pm, pole=wb('upperarm01.R') - UP * 0.6 + X.F * 0.1 - X.Lf * 0.3); fing('R', base=42, perf={1: -18}, live=1.5); fing('L')
     rotw('neck01', X.Lf, -9 * sip)
     act([(-9, g_face()), (0.3 * T, g_hand()), (0.55 * T, g_face())], w_head=0.5, blinks=(0.2 * T,), lid=0.45 * sip)
 
@@ -273,7 +294,7 @@ def a_eat():
     mouth = hcw() + X.F * (X.mouth_fwd + 0.05) - UP * 0.1
     p = rest.lerp(mouth, w)
     fd = (X.F * 0.6 + X.Lf * 0.5 + UP * 0.35 * w).normalized(); pm = (X.Lf + UP * 0.4).normalized()
-    ik('R', palm_to_wrist(p, fd), 1.0, fd, pm); fing('R', base=40, perf={1: -15}, live=1.5)
+    ik('R', palm_to_wrist(p, fd), 1.0, fd, pm, pole=wb('upperarm01.R') - UP * 0.6 + X.F * 0.15 - X.Lf * 0.2); fing('R', base=40, perf={1: -15}, live=1.5)
     if 'jaw' in X.rig.pose.bones:
         chew = (0.5 + 0.5 * per(u, 3.2)) * win(u, 1.0, T - 0.3, 0.2, 0.25) + 0.6 * bite
         rotw('jaw', X.Lf, -7 * chew)
@@ -436,7 +457,13 @@ def a_lie():
 
 
 def a_bedsit():
-    a_lie()
+    u = X.u; T = X.Tp; rotw('spine01', X.Lf, -1.5 * per(u, 0.3))
+    for s, sx in (('R', -1), ('L', 1)):
+        p = X.lie_hand[s] + UP * 0.006 * per(u, 0.3, 0.5 * sx); fd = X.lie_fd[s]
+        ik(s, palm_to_wrist(p, fd), 1.0, fd, -UP, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.45 - UP * 0.35)
+        fing(s, base=14, live=4)
+    fw = hcw() + V((0, -1.5, -0.15)); hd = hcw() + V((0, -0.8, -0.65)); cm = g_cam(); near = hcw() + (cm - hcw()).normalized() * 1.5
+    act([(-9, near), (0.35 * T, hd), (0.6 * T, fw), (0.8 * T, near)], w_head=0.8, lag=0.18, blinks=(0.2 * T, 0.62 * T), lid=0.12, worry=0.6, tilt=1.8)
 
 
 def a_fall():
@@ -546,10 +573,11 @@ def setup_lie(inc):
     B.ARGS['incline'] = str(inc)
     lie_pose(inc, MZ)
     neck_y = PP.world_bone(rig, 'neck01').y; hipc = (PP.world_bone(rig, 'upperleg01.L') + PP.world_bone(rig, 'upperleg01.R')) / 2
-    top_y = (neck_y - 0.42) if inc < 45 else (hipc.y + 0.06)
+    top_y = (neck_y - 0.42) if inc < 45 else (hipc.y - 0.08)
     B.ARGS['blanket_neck'] = str(neck_y - top_y); B.ARGS['blanket_half'] = '0.5'
     hide = [o for o in B.objs_of(rig) if o.type == 'MESH' and ('shoe' in o.name.lower())]
     for o in hide: o.hide_render = True
+    B.ARGS['blanket_drop'] = '0' if X.c.get('plate') else '1'
     X.props = B.blanket(X.P, X.c.get('blanket', '#DDE3EA')) + [B.pillow(X.P)]
     for o in X.props: o.pass_index = 0
     # hands rest ON the blanket (bedsit: on the thighs) / on the chest above the blanket line (lying)
@@ -606,7 +634,7 @@ def make_cam():
             loc = c0 + V((math.sin(az), -math.cos(az), 0)) * D; loc.z = CH; look = V((c0.x, c0.y, lh))
         else:
             loc = V((X.cam_x, -D, CH)); look = V((X.cam_x, 0, lh))
-        X.cam = K.camera(loc, look, lens=50); UPD(); X.W, X.H = (3000 if X.base in ('lie', 'once') else 2400), 3600
+        X.cam = K.camera(loc, look, lens=50); UPD(); X.W, X.H = (3000 if X.base in ('lie', 'once', 'bedsit') or X.c['action'] == 'drive' else 2400), 3600
         X.camera = 'inplace' if X.base == 'walk' else ('fixed' if X.base == 'once' else 'inplace')
         f = -(X.cam.matrix_world.to_3x3().col[2]); depth = (X.origin_w - loc).dot(f)
         tanh = (X.H / 2) / (X.c['ppm'] * depth); X.cam.data.lens = 18.0 / tanh
@@ -823,8 +851,16 @@ else:
     log(f'measures: face half {X.face_half:.3f}, mouth fwd {X.mouth_fwd:.3f}, belly fwd {X.belly_fwd:.3f}')
     if c['act'] == 'vr':
         hb_ = PP.world_bone(rig, 'head'); ht = PP.world_bone(rig, 'head', True); hcc = (hb_ + ht) / 2
-        vr = PP.blob('prop.vr', hcc + fw * (X.mouth_fwd + 0.02) + V((0, 0, 0.035)), (0.095, 0.05, 0.055), '#2A2D33', rig=rig, bone='head')
-        strap = PP.torus('prop.vrstrap', hcc + V((0, 0, 0.03)), 0.105, 0.008, '#1E2024', scale=(1.0, 1.1, 1.0), rot=(math.radians(8), 0, 0), rig=rig, bone='head')
+        eo = next(o for o in P['meshes'] if any(k in o.name.lower() for k in ('high-poly', 'low-poly', 'eyes')) and 'brow' not in o.name.lower())
+        ev = eo.evaluated_get(bpy.context.evaluated_depsgraph_get()); em = ev.to_mesh(); ec = sum((eo.matrix_world @ v.co for v in em.vertices), V()) / len(em.vertices); ev.to_mesh_clear()
+        bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0)
+        for v in bm.verts: v.co = V((v.co.x * 0.175, v.co.y * 0.085, v.co.z * 0.095))
+        vr = PP.mesh_from_bm(bm, 'prop.vr'); yw = math.atan2(fw.x, -fw.y)
+        vr.matrix_world = Matrix.Translation(ec + fw * 0.05 + V((0, 0, 0.004))) @ Matrix.Rotation(yw, 4, 'Z')
+        bv = vr.modifiers.new('bv', 'BEVEL'); bv.width = 0.026; bv.segments = 4
+        PP.prim_mat(vr, '#3A3F48'); PP.bone_parent(vr, rig, 'head')
+        strap = PP.torus('prop.vrstrap', V((hcc.x, hcc.y, ec.z + 0.012)) - fw * 0.005, 0.098, 0.012, '#1E2024', scale=(0.95, 1.12, 1.0), rot=(math.radians(6), 0, yw), rig=rig, bone='head')
+        log(f'vr: eyes at {[round(x, 3) for x in ec]}, head centre {[round(x, 3) for x in hcc]}')
         X.props += [vr, strap]
     if c['act'] == 'reach':
         ch = PP.world_bone(rig, 'spine01'); X.reach_pt = ch + X.F * 0.62 - X.Lf * 0.12 - UP * 0.02

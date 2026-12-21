@@ -684,6 +684,9 @@ def blanket(Hr, hexc, y_foot=None):
             if e < E:
                 k = (E - e) / E; z -= 0.08 * k ** 1.3; x += (0.025 * k) * (1 if i > nx / 2 else -1)
             if j < 3: z -= 0.06 * ((3 - j) / 3) ** 1.3
+            if ARGS.get('blanket_drop') == '1':   # no plate mattress underneath: hang the sides and the foot end down like a made bed
+                ks = max(0.0, (5 - e) / 5) if e < 5 else 0.0; kf = max(0.0, (5 - j) / 5) if j < 5 else 0.0
+                z = z + (zbed - 0.22 - z) * max(ks, kf) ** 0.8
             z = max([z] + [HB.get((j + a, i + b), -9.0) + 0.015 - 0.006 * (abs(a) + abs(b)) for a in (-2, -1, 0, 1, 2) for b in (-2, -1, 0, 1, 2)])   # never dips into him, even between rays
             row.append(bm.verts.new((x, y, z)))
         vs.append(row)
