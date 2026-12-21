@@ -1,0 +1,702 @@
+{
+ "s380_001": {
+  "start": 0.0,
+  "end": 4.255,
+  "onsets": [],
+  "text": "This guy microwaved an egg, and it went horribly wrong. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "microwaved",
+    0.601,
+    1.301
+   ],
+   [
+    "an",
+    1.326,
+    1.401
+   ],
+   [
+    "egg,",
+    1.476,
+    1.751
+   ],
+   [
+    "and",
+    1.801,
+    1.876
+   ],
+   [
+    "it",
+    1.901,
+    1.951
+   ],
+   [
+    "went",
+    2.001,
+    2.126
+   ],
+   [
+    "horribly",
+    2.201,
+    2.601
+   ],
+   [
+    "wrong.",
+    2.651,
+    2.98
+   ],
+   [
+    "Here's",
+    3.351,
+    3.576
+   ],
+   [
+    "what",
+    3.626,
+    3.751
+   ],
+   [
+    "happened.",
+    3.801,
+    4.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s380_002": {
+  "start": 4.255,
+  "end": 8.375,
+  "onsets": [],
+  "text": "He wakes up from a nap starving, and all that's left is a hard-boiled egg.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.601,
+    4.676
+   ],
+   [
+    "wakes",
+    4.726,
+    4.926
+   ],
+   [
+    "up",
+    4.951,
+    5.076
+   ],
+   [
+    "from",
+    5.126,
+    5.226
+   ],
+   [
+    "a",
+    5.251,
+    5.276
+   ],
+   [
+    "nap",
+    5.326,
+    5.551
+   ],
+   [
+    "starving,",
+    5.601,
+    6.076
+   ],
+   [
+    "and",
+    6.126,
+    6.201
+   ],
+   [
+    "all",
+    6.251,
+    6.426
+   ],
+   [
+    "that's",
+    6.476,
+    6.701
+   ],
+   [
+    "left",
+    6.776,
+    7.051
+   ],
+   [
+    "is",
+    7.101,
+    7.176
+   ],
+   [
+    "a",
+    7.226,
+    7.276
+   ],
+   [
+    "hard-boiled",
+    7.351,
+    8.051
+   ],
+   [
+    "egg.",
+    8.126,
+    8.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s380_003": {
+  "start": 8.375,
+  "end": 11.505,
+  "onsets": [],
+  "text": "He puts it in the microwave for two whole minutes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.726,
+    8.801
+   ],
+   [
+    "puts",
+    8.851,
+    9.026
+   ],
+   [
+    "it",
+    9.051,
+    9.076
+   ],
+   [
+    "in",
+    9.126,
+    9.201
+   ],
+   [
+    "the",
+    9.201,
+    9.251
+   ],
+   [
+    "microwave",
+    9.301,
+    9.951
+   ],
+   [
+    "for",
+    10.001,
+    10.101
+   ],
+   [
+    "two",
+    10.176,
+    10.351
+   ],
+   [
+    "whole",
+    10.401,
+    10.651
+   ],
+   [
+    "minutes.",
+    10.701,
+    11.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s380_004": {
+  "start": 11.505,
+  "end": 15.395,
+  "onsets": [],
+  "text": "Inside the yolk, tiny pockets of water get hotter than boiling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    11.601,
+    12.051
+   ],
+   [
+    "the",
+    12.076,
+    12.126
+   ],
+   [
+    "yolk,",
+    12.201,
+    12.526
+   ],
+   [
+    "tiny",
+    12.626,
+    12.95
+   ],
+   [
+    "pockets",
+    13.001,
+    13.376
+   ],
+   [
+    "of",
+    13.401,
+    13.476
+   ],
+   [
+    "water",
+    13.526,
+    13.776
+   ],
+   [
+    "get",
+    13.826,
+    13.951
+   ],
+   [
+    "hotter",
+    14.001,
+    14.301
+   ],
+   [
+    "than",
+    14.351,
+    14.476
+   ],
+   [
+    "boiling.",
+    14.526,
+    14.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s380_005": {
+  "start": 15.395,
+  "end": 19.005,
+  "onsets": [],
+  "text": "He takes it to the couch, bites it, and it bursts right in his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.645,
+    15.72
+   ],
+   [
+    "takes",
+    15.77,
+    15.995
+   ],
+   [
+    "it",
+    16.02,
+    16.07
+   ],
+   [
+    "to",
+    16.12,
+    16.17
+   ],
+   [
+    "the",
+    16.195,
+    16.245
+   ],
+   [
+    "couch,",
+    16.32,
+    16.7
+   ],
+   [
+    "bites",
+    16.845,
+    17.17
+   ],
+   [
+    "it,",
+    17.22,
+    17.32
+   ],
+   [
+    "and",
+    17.395,
+    17.47
+   ],
+   [
+    "it",
+    17.495,
+    17.545
+   ],
+   [
+    "bursts",
+    17.62,
+    17.97
+   ],
+   [
+    "right",
+    18.045,
+    18.27
+   ],
+   [
+    "in",
+    18.295,
+    18.345
+   ],
+   [
+    "his",
+    18.37,
+    18.495
+   ],
+   [
+    "face.",
+    18.545,
+    18.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s380_006": {
+  "start": 19.005,
+  "end": 22.295,
+  "onsets": [],
+  "text": "Hot yolk burns his lips and cheek, and his ear is ringing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hot",
+    19.37,
+    19.595
+   ],
+   [
+    "yolk",
+    19.67,
+    19.895
+   ],
+   [
+    "burns",
+    19.97,
+    20.245
+   ],
+   [
+    "his",
+    20.27,
+    20.395
+   ],
+   [
+    "lips",
+    20.47,
+    20.695
+   ],
+   [
+    "and",
+    20.72,
+    20.795
+   ],
+   [
+    "cheek,",
+    20.87,
+    21.17
+   ],
+   [
+    "and",
+    21.22,
+    21.295
+   ],
+   [
+    "his",
+    21.32,
+    21.445
+   ],
+   [
+    "ear",
+    21.52,
+    21.72
+   ],
+   [
+    "is",
+    21.77,
+    21.87
+   ],
+   [
+    "ringing.",
+    21.945,
+    22.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s380_007": {
+  "start": 22.295,
+  "end": 25.725,
+  "onsets": [],
+  "text": "His mom drives him to urgent care with ice on his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    22.645,
+    22.795
+   ],
+   [
+    "mom",
+    22.87,
+    23.17
+   ],
+   [
+    "drives",
+    23.22,
+    23.545
+   ],
+   [
+    "him",
+    23.57,
+    23.67
+   ],
+   [
+    "to",
+    23.72,
+    23.795
+   ],
+   [
+    "urgent",
+    23.87,
+    24.22
+   ],
+   [
+    "care",
+    24.295,
+    24.545
+   ],
+   [
+    "with",
+    24.595,
+    24.72
+   ],
+   [
+    "ice",
+    24.795,
+    25.045
+   ],
+   [
+    "on",
+    25.07,
+    25.145
+   ],
+   [
+    "his",
+    25.17,
+    25.295
+   ],
+   [
+    "face.",
+    25.345,
+    25.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s380_008": {
+  "start": 25.725,
+  "end": 29.225,
+  "onsets": [],
+  "text": "The doctor says the burns will heal in about two weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.07,
+    26.12
+   ],
+   [
+    "doctor",
+    26.17,
+    26.47
+   ],
+   [
+    "says",
+    26.545,
+    26.745
+   ],
+   [
+    "the",
+    26.795,
+    26.845
+   ],
+   [
+    "burns",
+    26.895,
+    27.27
+   ],
+   [
+    "will",
+    27.32,
+    27.445
+   ],
+   [
+    "heal",
+    27.52,
+    27.845
+   ],
+   [
+    "in",
+    27.895,
+    27.945
+   ],
+   [
+    "about",
+    27.97,
+    28.21
+   ],
+   [
+    "two",
+    28.345,
+    28.52
+   ],
+   [
+    "weeks.",
+    28.57,
+    28.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s380_009": {
+  "start": 29.225,
+  "end": 32.711,
+  "onsets": [],
+  "text": "That night, his little sister draws a face on every egg in the fridge.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    29.37,
+    29.495
+   ],
+   [
+    "night,",
+    29.545,
+    29.745
+   ],
+   [
+    "his",
+    29.795,
+    29.92
+   ],
+   [
+    "little",
+    29.97,
+    30.145
+   ],
+   [
+    "sister",
+    30.22,
+    30.495
+   ],
+   [
+    "draws",
+    30.545,
+    30.82
+   ],
+   [
+    "a",
+    30.82,
+    30.97
+   ],
+   [
+    "face",
+    30.97,
+    31.27
+   ],
+   [
+    "on",
+    31.345,
+    31.42
+   ],
+   [
+    "every",
+    31.495,
+    31.77
+   ],
+   [
+    "egg",
+    31.845,
+    32.07
+   ],
+   [
+    "in",
+    32.095,
+    32.17
+   ],
+   [
+    "the",
+    32.17,
+    32.22
+   ],
+   [
+    "fridge.",
+    32.295,
+    32.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
