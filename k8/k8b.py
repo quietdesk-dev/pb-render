@@ -346,14 +346,14 @@ def plan_shots(Hr, Dr, clips, metas):
     i1 = next((i for i, z in enumerate(hz) if z <= hend + 0.006), len(hz) - 1); i1 = min(len(hz) - 1, i1 + 8)
     pl.s0, pl.s1 = i0 / 30, i1 / 30; pl.h0, pl.hend = S[i0]['hip'].z, S[i1]['hip'].z
     m1 = metas['bed']; seat = K.plate_pt(m1, 'seat')
-    pl.Hs = V((float(ARGS.get('seat_x', '-0.45')), seat.y + float(ARGS.get('seat_back', '0.14')), 0.0))
+    pl.Hs = V((float(ARGS.get('seat_x', '-0.33')), seat.y + float(ARGS.get('seat_back', '0.20')), 0.0))
     pl.yaw_s = math.radians(float(ARGS.get('sit_yaw', '-30')))
     dS = S[i1]['hip'] - S[i0]['hip']; dS.z = 0
     pl.R0 = pl.Hs.copy(); pl.R0.z = 0; pl.R0 -= Matrix.Rotation(pl.yaw_s, 3, 'Z') @ dS
     pe = sample(S, pl.s1); set_pose(hr, pe, pe['hip'].z, (0, 0), 0)
     hipj = min(wpos(hr, 'upperleg01.L').z, wpos(hr, 'upperleg01.R').z)
     butt = hipj - float(ARGS.get('butt_below_hip', '0.09'))
-    pl.dz = seat.z - float(ARGS.get('sink', '0.03')) + 0.012 - butt; pl.Hs.z = pl.hend + pl.dz
+    pl.dz = seat.z - float(ARGS.get('sink', '0.06')) + 0.012 - butt; pl.Hs.z = pl.hend + pl.dz
     log(f'seat: hip joints {hipj:.2f}, buttocks ~{butt:.2f} m in the clip -> raise {pl.dz * 100:.1f} cm; hip target {pl.Hs.z:.2f} m')
     log(f'sit: {pl.s1 - pl.s0:.2f}s used of {(len(S) - 1) / 30:.2f}s, hip {pl.h0:.2f}->{pl.hend:.2f} m, backward {dS.length:.2f} m')
     # --- timing
@@ -375,7 +375,7 @@ def plan_shots(Hr, Dr, clips, metas):
     for s in 'LR':
         hj = wpos(hr, f'upperleg01.{s}'); kn = wpos(hr, f'lowerleg01.{s}'); ft = wpos(hr, f'foot.{s}')
         Lt, Ls = (kn - hj).length, (ft - kn).length
-        dzk = hj.z - (ankle0 + Ls * 0.97); reach = math.sqrt(max(0.0, Lt * Lt - dzk * dzk)) + float(ARGS.get('shin_fwd', '0.04'))
+        dzk = hj.z - (ankle0 + Ls * 0.97); reach = math.sqrt(max(0.0, Lt * Lt - dzk * dzk)) + float(ARGS.get('shin_fwd', '0.0'))
         sd = hj - hc; sd.z = 0
         q = hj + fw * reach + sd * 0.6; q.z = ankle0; F[s] = q
         log(f'  seated leg {s}: thigh {Lt:.2f} shin {Ls:.2f}, hip joint z {hj.z:.2f}, thigh slope {math.degrees(math.asin(max(-1, min(1, dzk / Lt)))):.0f} deg, feet {reach:.2f} m ahead')
@@ -500,7 +500,8 @@ def pose_shot2(pl, Hr, Dr, clips, t, LIE):
 
 # ------------------------------------------------------------------ ER: lying pose + draped blanket
 def pose_lie(Hr, m2):
-    hr = Hr['rig']; reset_pose(hr); PP.legs_stand(hr, 0.09); PP.arms_down(hr, out=0.11, fwd=-0.03)
+    hr = Hr['rig']; reset_pose(hr); PP.legs_stand(hr, 0.09); PP.arms_down(hr, out=0.06, fwd=-0.03)
+    for sd in 'LR': PP.rot(hr, f'upperleg01.{sd}', (1, 0, 0), -float(ARGS.get('incline', '24')))   # legs flat on the bed, back propped up
     PP.rot(hr, 'neck01', (1, 0, 0), 6)
     ls = float(ARGS.get('lie_scale', '0.95')); inc = -90 + float(ARGS.get('incline', '24'))
     PP.place(hr, V((0, 0, 0)), rx=inc, s=ls); hc = PP.head_center(hr)
@@ -534,7 +535,7 @@ def blanket(Hr, hexc, y_foot=None):
     xc = sum(p.x for p in pts) / len(pts); ymin = min(p.y for p in pts); zbed = min(p.z for p in pts) + 0.02
     top_y = PP.world_bone(rig, 'neck01').y - float(ARGS.get('blanket_neck', '0.06'))
     hits = [o for o in objs_of(rig) if o.type == 'MESH' and not o.hide_render and 'faceball' not in o.name]
-    nx, ny = 30, 60; half = float(ARGS.get('blanket_half', '0.45')); x0, x1 = xc - half, xc + half; y0, y1 = (y_foot if y_foot is not None else ymin - 0.16), top_y
+    nx, ny = 30, 60; half = float(ARGS.get('blanket_half', '0.52')); x0, x1 = xc - half, xc + half; y0, y1 = (y_foot if y_foot is not None else ymin - 0.16), top_y
     Z = [[zbed] * nx for _ in range(ny)]
     for j in range(ny):
         for i in range(nx):
@@ -547,6 +548,7 @@ def blanket(Hr, hexc, y_foot=None):
     for it in range(22):
         Z = [[(Z[j][i] * 2 + Z[max(0, j - 1)][i] + Z[min(ny - 1, j + 1)][i] + Z[j][max(0, i - 1)] + Z[j][min(nx - 1, i + 1)]) / 6
               for i in range(nx)] for j in range(ny)]
+    HB = {}
     # re-lift over the body after smoothing (smoothing must never sink the cloth into him)
     for j in range(ny):
         for i in range(nx):
@@ -554,7 +556,7 @@ def blanket(Hr, hexc, y_foot=None):
             for o in hits:
                 mi = o.matrix_world.inverted(); org = mi @ V((x, y, 3.0)); dv = (mi.to_3x3() @ V((0, 0, -1))).normalized()
                 hit, loc, n, idx = o.ray_cast(org, dv, depsgraph=dg)
-                if hit: Z[j][i] = max(Z[j][i], (o.matrix_world @ loc).z + 0.03)
+                if hit: Z[j][i] = max(Z[j][i], (o.matrix_world @ loc).z + 0.03); HB[(j, i)] = max(HB.get((j, i), 0.0), (o.matrix_world @ loc).z + 0.03)
     bm = bmesh.new(); vs = []; E = 5
     for j in range(ny):
         row = []
@@ -564,6 +566,7 @@ def blanket(Hr, hexc, y_foot=None):
             if e < E:
                 k = (E - e) / E; z -= 0.08 * k ** 1.3; x += (0.025 * k) * (1 if i > nx / 2 else -1)
             if j < 3: z -= 0.06 * ((3 - j) / 3) ** 1.3
+            z = max(z, HB.get((j, i), -9.0))      # the edge drape never dips into him (no hands poking through)
             row.append(bm.verts.new((x, y, z)))
         vs.append(row)
     for j in range(ny - 1):
