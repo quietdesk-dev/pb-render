@@ -344,7 +344,7 @@ def plan_shots(Hr, Dr, clips, metas):
     pl.s0, pl.s1 = i0 / 30, i1 / 30; pl.h0, pl.hend = S[i0]['hip'].z, S[i1]['hip'].z
     m1 = metas['bed']; seat = K.plate_pt(m1, 'seat')
     pl.Hs = V((float(ARGS.get('seat_x', '0.05')), seat.y + float(ARGS.get('seat_back', '0.14')), 0.0))
-    pl.yaw_s = 0.0
+    pl.yaw_s = math.radians(float(ARGS.get('sit_yaw', '38')))
     dS = S[i1]['hip'] - S[i0]['hip']; dS.z = 0
     pl.R0 = pl.Hs.copy(); pl.R0.z = 0; pl.R0 -= Matrix.Rotation(pl.yaw_s, 3, 'Z') @ dS
     pe = sample(S, pl.s1); set_pose(hr, pe, pe['hip'].z, (0, 0), 0)
@@ -471,13 +471,13 @@ def pose_lie(Hr, m2):
     return {'basis': {pb.name: pb.matrix_basis.copy() for pb in hr.pose.bones}, 'mw': hr.matrix_world.copy()}
 
 
-def blanket(Hr, hexc):
+def blanket(Hr, hexc, y_foot=None):
     rig = Hr['rig']; dg = bpy.context.evaluated_depsgraph_get()
     body = Hr['body']; me = body.evaluated_get(dg).to_mesh(); pts = [body.matrix_world @ v.co for v in me.vertices]; body.evaluated_get(dg).to_mesh_clear()
     xc = sum(p.x for p in pts) / len(pts); ymin = min(p.y for p in pts); zbed = min(p.z for p in pts) + 0.02
     top_y = PP.world_bone(rig, 'neck01').y - float(ARGS.get('blanket_neck', '0.025'))
     hits = [o for o in objs_of(rig) if o.type == 'MESH' and not o.hide_render and 'faceball' not in o.name]
-    nx, ny = 30, 46; half = float(ARGS.get('blanket_half', '0.47')); x0, x1 = xc - half, xc + half; y0, y1 = ymin - 0.16, top_y
+    nx, ny = 30, 60; half = float(ARGS.get('blanket_half', '0.45')); x0, x1 = xc - half, xc + half; y0, y1 = (y_foot if y_foot is not None else ymin - 0.16), top_y
     Z = [[zbed] * nx for _ in range(ny)]
     for j in range(ny):
         for i in range(nx):
@@ -486,8 +486,8 @@ def blanket(Hr, hexc):
                 mi = o.matrix_world.inverted(); org = mi @ V((x, y, 3.0)); dv = (mi.to_3x3() @ V((0, 0, -1))).normalized()
                 hit, loc, n, idx = o.ray_cast(org, dv, depsgraph=dg)
                 if hit: best = max(best, (o.matrix_world @ loc).z)
-            Z[j][i] = best + 0.04
-    for it in range(14):
+            Z[j][i] = best + 0.07
+    for it in range(22):
         Z = [[(Z[j][i] * 2 + Z[max(0, j - 1)][i] + Z[min(ny - 1, j + 1)][i] + Z[j][max(0, i - 1)] + Z[j][min(nx - 1, i + 1)]) / 6
               for i in range(nx)] for j in range(ny)]
     # re-lift over the body after smoothing (smoothing must never sink the cloth into him)
@@ -497,7 +497,7 @@ def blanket(Hr, hexc):
             for o in hits:
                 mi = o.matrix_world.inverted(); org = mi @ V((x, y, 3.0)); dv = (mi.to_3x3() @ V((0, 0, -1))).normalized()
                 hit, loc, n, idx = o.ray_cast(org, dv, depsgraph=dg)
-                if hit: Z[j][i] = max(Z[j][i], (o.matrix_world @ loc).z + 0.045)
+                if hit: Z[j][i] = max(Z[j][i], (o.matrix_world @ loc).z + 0.03)
     bm = bmesh.new(); vs = []; E = 5
     for j in range(ny):
         row = []
@@ -505,8 +505,8 @@ def blanket(Hr, hexc):
             x = x0 + (x1 - x0) * i / (nx - 1); y = y0 + (y1 - y0) * j / (ny - 1); z = Z[j][i]
             e = min(i, nx - 1 - i)
             if e < E:
-                k = (E - e) / E; z -= 0.17 * k ** 1.5; x += (0.025 * k) * (1 if i > nx / 2 else -1)
-            if j < 3: z -= 0.18 * ((3 - j) / 3) ** 1.5
+                k = (E - e) / E; z -= 0.08 * k ** 1.3; x += (0.025 * k) * (1 if i > nx / 2 else -1)
+            if j < 3: z -= 0.06 * ((3 - j) / 3) ** 1.3
             row.append(bm.verts.new((x, y, z)))
         vs.append(row)
     for j in range(ny - 1):
@@ -522,7 +522,7 @@ def blanket(Hr, hexc):
         r = []
         for i in range(nx):
             e = min(i, nx - 1 - i); kk = (E - e) / E if e < E else 0
-            r.append(bm.verts.new((x0 + (x1 - x0) * i / (nx - 1) + (0.025 * kk) * (1 if i > nx / 2 else -1), y, Z[j][i] + dz - 0.17 * kk ** 1.5)))
+            r.append(bm.verts.new((x0 + (x1 - x0) * i / (nx - 1) + (0.025 * kk) * (1 if i > nx / 2 else -1), y, Z[j][i] + dz - 0.08 * kk ** 1.3)))
         rows.append(r)
     for a in range(len(rows) - 1):
         for i in range(nx - 1): bm.faces.new((rows[a][i], rows[a][i + 1], rows[a + 1][i + 1], rows[a + 1][i]))
@@ -615,7 +615,7 @@ else:
     m2 = metas['er']; meshes(False); LIE = pose_lie(Hr, m2); meshes(True)
     for o in objs_of(hr):
         if o.type == 'MESH': o.pass_index = 1
-    blk = blanket(Hr, ARGS.get('blanket_col', '#2C6FA8'))
+    bed_end = K.plate_pt(m2, 'bedEdge'); blk = blanket(Hr, ARGS.get('blanket_col', '#2C6FA8'), y_foot=bed_end.y + 0.06)
     cam1 = K.plate_cam(metas['bed']); cam2 = K.plate_cam(m2)
     a, b = (int(x) for x in WHAT.split('-'))
     frames = list(range(a, min(b, NF), STEP))
