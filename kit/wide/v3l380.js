@@ -10,14 +10,14 @@ import { icePack } from '../lib/boards325.js';
 const ANG = ['living_a', 'bed_teen_a', 'kitchen_w', 'living_c', 'bath_m', 'car_s', 'car_p', 'clinic_c', 'kitchen_e'];
 const X = await S0('s380-microwaved-an-egg', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
-const CL = { G_hold_face: 'k9s_hero_stand', G_stand_up: 'k9s_hero_stand', G_reach: 'k9s_hero_stand', G_eat: 'k9s_hero_sitbox', G_mirror: 'k9s_hero_stand', M_drive: 'k9s_hero_sitbox', G_ride: 'k9s_hero_sitbox',
-  G_sit: 'k9s_hero_sitbox', DR_doc_treat: 'k9s_hero_stand', S_hold_up: 'k9s_hero_stand', G_laugh: 'k9s_hero_stand' };
+const CL = { G_hold_face: 'g_hold_face_front', G_stand_up: 'g_stand_up_34', G_reach: 'g_reach_34', G_eat: 'g_eat_34', G_mirror: 'g_mirror_front', M_drive: 'm_drive_side', G_ride: 'g_ride_34_cheek',
+  G_sit: 'g_sit_34', DR_doc_treat: 'dr_doc_treat_34_hi', S_hold_up: 's_hold_up_front', G_laugh: 'g_laugh_34' };
 const C = await useClips(X, [...new Set(Object.values(CL))]);
 const cm = (fn, id) => (g, t) => { const s = C.meta(CL[id]).pxPerM / 100; g.save(); g.scale(s, s); fn(g, t); g.restore(); };
 const ss2 = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };
 export default function spec() {
   const { w, L0 } = X, END = X.dur;
-  const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z];
+  const cc = (x, y, z0) => { const z = max(z0, 0.67); return [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z]; };
   const camOn = (P, t0, t1, hpx, o = {}) => { const [hx, hy, r] = P.headAt(t0 + 0.05), z = hpx / (2 * r), x = hx + (o.dx || 0) * r, y = hy + (o.dy ?? 1.6) * r; return X.KC(t0, [[t0, ...cc(x, y, z * 0.97)], [t1, ...cc(x, y, z * 0.97 * (o.k ?? 1.05))]]); };
   const camTwo = (P, Q, t0, t1, o = {}) => { const [ax, ay, ar] = P.headAt(t0 + 0.05), [bx, by, br] = Q.headAt(t0 + 0.05), z = min(o.zmax ?? 2, 1080 / (abs(ax - bx) + 5 * max(ar, br))), x = (ax + bx) / 2 + (o.dx || 0), y = (ay + by) / 2 + (o.dy ?? 1.8) * max(ar, br);
     return X.KC(t0, [[t0, ...cc(x, y, z * 0.97)], [t1, ...cc(x, y, z * 0.97 * (o.k ?? 1.04))]]); };
@@ -48,7 +48,7 @@ export default function spec() {
   // ---------- 7a "His mom drives him to" (car_s) | 7b "urgent care with ice on his face." (car_p) ----------
   const m7 = C.person('car_s', { id: 'mom', at: 'dHip', acts: [[c7, CL.M_drive]], shadow: false });
   X.shot('car_s', c7, c7b, { label: '7a his mom drives him (car: mom at the wheel)', cam: camOn(m7, c7, c7b, 380, { dx: 0.8, dy: 1.6 }), people: [], fore: C.fore([m7], [layer('car_s', 'console')]) });
-  const g7 = C.person('car_p', { id: 'hero', at: 'pHip', acts: [[c7b, CL.G_ride, { prop: { hand: 'L', draw: cm(icePack, 'G_ride'), r: 60 } }]], shadow: false });
+  const g7 = C.person('car_p', { id: 'hero', at: 'pHip', acts: [[c7b, CL.G_ride, { prop: { hand: 'R', draw: cm(icePack, 'G_ride'), r: 60 } }]], shadow: false });
   X.shot('car_p', c7b, c8, { label: '7b to urgent care with ice on his face (passenger seat)', cam: camOn(g7, c7b, c8, 400, { dy: 1.5 }), people: [], fore: [...C.fore([g7], [layer('car_p', 'dash')]), burn(g7, c7b - 1)] });
   // ---------- 8 "The doctor says the burns will heal in about two weeks." (clinic_c): he sits, the doctor dabs burn cream ----------
   const A8 = 'clinic_c', g8 = C.person(A8, { id: 'hero', at: 'patHip', acts: [[c8, CL.G_sit]], shadow: false }), d8 = C.person(A8, { id: 'doc', at: [1235, 2420], flip: true, acts: [[c8, CL.DR_doc_treat, { prop: { hand: 'R', draw: cm(B.burnCream, 'DR_doc_treat'), r: 40 } }]] });
