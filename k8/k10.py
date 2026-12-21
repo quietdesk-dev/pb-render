@@ -526,7 +526,7 @@ def a_shocked():
     rotw('spine03', X.Lf, -6 * s * (1 - 0.5 * m))
     for sd, sx in (('R', -1), ('L', 1)):
         up_p = ch + X.F * 0.22 + X.Lf * sx * 0.17 + UP * 0.12; fu = (UP + X.Lf * sx * 0.15).normalized()
-        mo_p = hc + X.F * (X.mouth_fwd + 0.03) + X.Lf * sx * 0.045 - UP * 0.07; fm = (UP + X.Lf * -sx * 0.35).normalized()
+        mo_p = hc + X.F * (X.mouth_fwd + 0.03) + X.Lf * sx * 0.05 - UP * 0.125; fm = (UP * 0.8 + X.Lf * -sx * 0.6).normalized()
         p = up_p.lerp(mo_p, m) + UP * 0.003 * per(u, 7.0, sx)
         fd = fu.lerp(fm, m).normalized(); pm = X.F.lerp(-X.F, m).normalized() if m < 0.5 else -X.F
         ik(sd, palm_to_wrist(p, fd), s, fd, pm); fing(sd, base=-8 * (1 - m) + 8 * m, live=3.0)
