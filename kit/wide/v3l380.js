@@ -12,6 +12,7 @@ const X = await S0('s380-microwaved-an-egg', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const CL = { G_hold_face: 'g_hold_face_front', G_stand_up: 'g_stand_up_34', G_reach: 'g_reach_34', G_eat: 'g_eat_34', G_mirror: 'g_mirror_front', M_drive: 'm_drive_side', G_ride: 'g_ride_34_cheek',
   G_sit: 'g_sit_34', DR_doc_treat: 'dr_doc_treat_34_hi', S_hold_up: 's_hold_up_front', G_laugh: 'g_laugh_34' };
+HTMLImageElement.prototype.decode = async () => {};   // this page only: clips.js decodes ALL frames at boot (1.4-3.7 GB here -> EncodingError on the runner); without it frames decode when drawn
 const C = await useClips(X, [...new Set(Object.values(CL))]);
 const cm = (fn, id) => (g, t) => { const s = C.meta(CL[id]).pxPerM / 100; g.save(); g.scale(s, s); fn(g, t); g.restore(); };
 const ss2 = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };
