@@ -12,22 +12,22 @@ const ANG = ['bed_teen_b', 'bath_s', 'kitchen_e', 'bath_w', 'car_s', 'car_ps', '
 const X = await S0('s326-took-cold-medicine', ANG);
 const { sin, cos, max, min, PI, abs } = Math;
 const CL = {
-  G_lie_awake: 'k9s_hero_sitbox', G_drink: 'k9s_hero_stand', G_hold_up: 'k9s_hero_stand', G_clutch_stomach: 'k9s_hero_stand', S_drive: 'k9s_hero_sitbox', G_ride: 'k9s_hero_sitbox',
-  DR_doc_explain: 'k9s_hero_stand', G_sit_up_bed: 'k9s_hero_sitbox', M_stand: 'k9s_hero_stand', G_eat: 'k9s_hero_sitbox' };
+  G_lie_awake: 'g_lie_awake_34_p_bed_teen_b', G_drink: 'g_drink_34', G_hold_up: 'g_hold_up_front', G_clutch_stomach: 'g_clutch_stomach_34', S_drive: 's_drive_side', G_ride: 'g_ride_34',
+  DR_doc_explain: 'dr_doc_explain_34', G_sit_up_bed: 'g_sit_up_bed_front', M_stand: 'm_stand_34', G_eat: 'g_eat_34' };
 const C = await useClips(X, [...new Set(Object.values(CL))]);
 const cm = (fn, id) => (g, t) => { const s = C.meta(CL[id]).pxPerM / 100; g.save(); g.scale(s, s); fn(g, t); g.restore(); };
 const ss2 = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };
 export default function spec() {
   const { w, L0 } = X, END = X.dur;
-  const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z];
+  const cc = (x, y, z0) => { const z = max(z0, 0.67); return [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z]; };
   const camOn = (P, t0, t1, hpx, o = {}) => { const [hx, hy, r] = P.headAt(t0 + 0.05), z = hpx / (2 * r), x = hx + (o.dx || 0) * r, y = hy + (o.dy ?? 1.6) * r; return X.KC(t0, [[t0, ...cc(x, y, z * 0.97)], [t1, ...cc(x, y, z * 0.97 * (o.k ?? 1.05))]]); };
   const camTwo = (P, Q, t0, t1, o = {}) => { const [ax, ay, ar] = P.headAt(t0 + 0.05), [bx, by, br] = Q.headAt(t0 + 0.05), z = min(o.zmax ?? 2, 1080 / (abs(ax - bx) + 5 * max(ar, br))), x = (ax + bx) / 2 + (o.dx || 0), y = (ay + by) / 2 + (o.dy ?? 1.8) * max(ar, br);
     return X.KC(t0, [[t0, ...cc(x, y, z * 0.97)], [t1, ...cc(x, y, z * 0.97 * (o.k ?? 1.04))]]); };
   const c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c6b = w(6, 'him') - 0.05, c7 = L0(7), c8 = L0(8), c9 = L0(9), c9b = w(9, 'soup') - 0.1, tScan = w(7, 'liver') - 0.6;
   // ---------- 1 FRAME 0 "This guy took cold medicine" (bed_teen_b): sick in bed; two medicine boxes on the nightstand ----------
-  const A1 = 'bed_teen_b', lh = pt(A1, 'lieHead'), g1 = C.person(A1, { id: 'hero', at: [lh[0] + 120, lh[1] + 330], h: 0.5, acts: [[0, CL.G_lie_awake]], clipBelow: 2060 });
+  const A1 = 'bed_teen_b', lh = pt(A1, 'lieHead'), g1 = C.person(A1, { id: 'hero', acts: [[0, CL.G_lie_awake]] });
   const sick = (P) => (g, tl, v, t) => { const [hx, hy, r] = P.headAt(t); flush(g, hx, hy, r * 1.05, 0.55); };
-  X.shot(A1, 0, c2, { label: '1 he took cold medicine (frame 0: sick in bed, two medicine boxes on the nightstand)', cam: camOn(g1, 0, c2, 330, { dx: 0.6, dy: 1.3 }), people: [], fore: [...C.fore([g1], [layer(A1, 'blanket')]), sick(g1)] });
+  X.shot(A1, 0, c2, { label: '1 he took cold medicine (frame 0: sick in bed, two medicine boxes on the nightstand)', cam: camOn(g1, 0, c2, 330, { dx: 0.6, dy: 1.3 }), people: [], fore: [...C.fore([g1]), sick(g1)] });
   // ---------- 2 "He's sick, so he takes a pill from one box." (bath_s): water from a cup, the blue box on the counter ----------
   const A2 = 'bath_s', g2 = C.person(A2, { id: 'hero', at: [620, 2560], acts: [[c2, CL.G_drink, { prop: { hand: 'R', draw: cm(B.cup, 'G_drink'), r: 45 } }]] });
   X.shot(A2, c2, c3, { label: '2 he takes a pill from one box (bathroom: he swallows it with a cup of water)', cam: camOn(g2, c2, c3, 320, { dx: -0.6, dy: 2.0 }), people: [], fore: C.fore([g2]) });
@@ -49,7 +49,7 @@ export default function spec() {
   const A7 = 'er2_b', hd7 = pt(A7, 'head'), g7 = C.person(A7, { id: 'hero', at: [hd7[0] - 60, hd7[1] + 260], h: 0.6, acts: [[c7, CL.G_lie_awake]], clipBelow: 2100 }),
     d7 = C.person(A7, { id: 'doc', at: 'docFeet', acts: [[c7, CL.DR_doc_explain]] });
   const scan = (g, tl, v, t) => { const [mx, my] = pt(A7, 'monitor'); B.scanLiver(g, mx + 60, my - 40, 360, ss2((t - tScan) / 0.3), t - tScan); };
-  X.shot(A7, c7, c8, { label: "7 the doctor says he took too much, it's hurting his liver (ER: the doctor beside the bed, a liver scan pops up on the wall screen)", cam: camTwo(g7, d7, c7, c8, { dy: 1.2 }), people: [], fore: [scan, ...C.fore([d7, g7], [layer(A7, 'mid')])] });
+  X.shot(A7, c7, c8, { label: "7 the doctor says he took too much, it's hurting his liver (ER: the doctor beside the bed, a liver scan pops up on the wall screen)", cam: camOn(d7, c7, c8, 330, { dx: 1.2, dy: 1.6 }), people: [], fore: [scan, ...C.fore([d7], [layer(A7, 'mid')])] });
   // ---------- 8 "After days of treatment, he is going to be fine." (er2_a): sitting up in the bed, an IV bag, feeling better ----------
   const A8 = 'er2_a', hd8 = pt(A8, 'head'), g8 = C.person(A8, { id: 'hero', at: [hd8[0] - 40, hd8[1] + 180], h: 0.6, acts: [[c8, CL.G_sit_up_bed]], clipBelow: 2300 });
   const iv = (g) => { const [ix, iy] = pt(A8, 'iv'); B.ivBag(g, ix, iy, 220); };
@@ -57,7 +57,7 @@ export default function spec() {
   // ---------- 9a "For his next cold, his mom serves him" (kitchen_b): mom at the table, the giant bowl in front of her ----------
   const A9 = 'kitchen_b', tb = pt(A9, 'table'), bw = C.floorAt(A9, tb[0], tb[1], 0.75), bowlW = 1.7 * bw[2], bowl = (g, tl, v, t) => B.giantBowl(g, tb[0] - 120, tb[1] - 0.12 * bowlW, bowlW, t);
   const m9 = C.person(A9, { id: 'mom', at: [1380, 2380], flip: true, acts: [[c9, CL.M_stand]] }), g9 = C.person(A9, { id: 'hero', at: 'seatHip', acts: [[c9, CL.G_eat, { prop: { hand: 'R', draw: cm(spoon, 'G_eat'), r: 40 } }]], shadow: false });
-  X.shot(A9, c9, c9b, { label: '9a for his next cold his mom serves him (kitchen: mom beside a soup bowl as big as a bathtub)', cam: camTwo(g9, m9, c9, c9b, { dy: 2.2 }), people: [], fore: [...C.fore([g9, m9]), bowl] });
+  X.shot(A9, c9, c9b, { label: '9a for his next cold his mom serves him (kitchen: mom beside a soup bowl as big as a bathtub)', cam: camOn(m9, c9, c9b, 300, { dx: -1.4, dy: 2.4 }), people: [], fore: [...C.fore([m9]), bowl] });
   // ---------- 9b PUNCHLINE "chicken soup in a bowl the size of a bathtub." : close on him at the giant bowl, spoon up ----------
   X.shot(A9, c9b, END, { label: '9b PUNCHLINE: he sits at the bathtub-size bowl, tiny spoon up, big in frame', cam: camOn(g9, c9b, END, 480, { dx: 0.9, dy: 2.2, k: 1.04 }), people: [], fore: [...C.fore([g9]), bowl] });
   // ---- plate details: two boxes on the nightstand; the blue box on the bathroom counter ----
