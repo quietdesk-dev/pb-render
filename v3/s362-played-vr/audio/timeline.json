@@ -1,0 +1,632 @@
+{
+ "s362_001": {
+  "start": 0.0,
+  "end": 4.025,
+  "onsets": [],
+  "text": "This guy played VR and ended up in the ER. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.47
+   ],
+   [
+    "played",
+    0.526,
+    0.801
+   ],
+   [
+    "VR",
+    0.876,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "ended",
+    1.576,
+    1.826
+   ],
+   [
+    "up",
+    1.901,
+    2.001
+   ],
+   [
+    "in",
+    2.026,
+    2.126
+   ],
+   [
+    "the",
+    2.126,
+    2.176
+   ],
+   [
+    "ER.",
+    2.526,
+    2.776
+   ],
+   [
+    "Here's",
+    3.126,
+    3.351
+   ],
+   [
+    "what",
+    3.401,
+    3.526
+   ],
+   [
+    "happened.",
+    3.576,
+    3.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s362_002": {
+  "start": 4.025,
+  "end": 7.565,
+  "onsets": [],
+  "text": "He gets a new headset and clears a little space in the living room.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.376,
+    4.451
+   ],
+   [
+    "gets",
+    4.501,
+    4.701
+   ],
+   [
+    "a",
+    4.701,
+    4.801
+   ],
+   [
+    "new",
+    4.801,
+    4.926
+   ],
+   [
+    "headset",
+    4.976,
+    5.376
+   ],
+   [
+    "and",
+    5.426,
+    5.501
+   ],
+   [
+    "clears",
+    5.576,
+    5.901
+   ],
+   [
+    "a",
+    5.901,
+    6.001
+   ],
+   [
+    "little",
+    6.001,
+    6.176
+   ],
+   [
+    "space",
+    6.251,
+    6.626
+   ],
+   [
+    "in",
+    6.676,
+    6.776
+   ],
+   [
+    "the",
+    6.776,
+    6.826
+   ],
+   [
+    "living",
+    6.876,
+    7.151
+   ],
+   [
+    "room.",
+    7.201,
+    7.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s362_003": {
+  "start": 7.565,
+  "end": 10.665,
+  "onsets": [],
+  "text": "In the game, he's in a boxing ring, swinging hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    7.926,
+    8.026
+   ],
+   [
+    "the",
+    8.026,
+    8.076
+   ],
+   [
+    "game,",
+    8.126,
+    8.451
+   ],
+   [
+    "he's",
+    8.526,
+    8.676
+   ],
+   [
+    "in",
+    8.726,
+    8.776
+   ],
+   [
+    "a",
+    8.776,
+    8.901
+   ],
+   [
+    "boxing",
+    8.901,
+    9.376
+   ],
+   [
+    "ring,",
+    9.426,
+    9.751
+   ],
+   [
+    "swinging",
+    9.876,
+    10.226
+   ],
+   [
+    "hard.",
+    10.301,
+    10.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s362_004": {
+  "start": 10.665,
+  "end": 14.705,
+  "onsets": [],
+  "text": "In real life, he's drifting closer and closer to the TV.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    11.051,
+    11.151
+   ],
+   [
+    "real",
+    11.226,
+    11.501
+   ],
+   [
+    "life,",
+    11.551,
+    11.876
+   ],
+   [
+    "he's",
+    11.926,
+    12.07
+   ],
+   [
+    "drifting",
+    12.126,
+    12.476
+   ],
+   [
+    "closer",
+    12.551,
+    12.976
+   ],
+   [
+    "and",
+    13.026,
+    13.101
+   ],
+   [
+    "closer",
+    13.151,
+    13.526
+   ],
+   [
+    "to",
+    13.576,
+    13.626
+   ],
+   [
+    "the",
+    13.676,
+    13.726
+   ],
+   [
+    "TV.",
+    13.801,
+    14.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s362_005": {
+  "start": 14.705,
+  "end": 17.875,
+  "onsets": [],
+  "text": "He throws his biggest punch, right through the screen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.988,
+    15.063
+   ],
+   [
+    "throws",
+    15.138,
+    15.438
+   ],
+   [
+    "his",
+    15.463,
+    15.588
+   ],
+   [
+    "biggest",
+    15.663,
+    15.96
+   ],
+   [
+    "punch,",
+    16.038,
+    16.38
+   ],
+   [
+    "right",
+    16.513,
+    16.738
+   ],
+   [
+    "through",
+    16.813,
+    16.988
+   ],
+   [
+    "the",
+    17.013,
+    17.063
+   ],
+   [
+    "screen.",
+    17.138,
+    17.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s362_006": {
+  "start": 17.875,
+  "end": 20.825,
+  "onsets": [],
+  "text": "The TV crashes down, and his hand is cut open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.013,
+    18.088
+   ],
+   [
+    "TV",
+    18.163,
+    18.588
+   ],
+   [
+    "crashes",
+    18.638,
+    19.063
+   ],
+   [
+    "down,",
+    19.113,
+    19.438
+   ],
+   [
+    "and",
+    19.488,
+    19.563
+   ],
+   [
+    "his",
+    19.588,
+    19.713
+   ],
+   [
+    "hand",
+    19.763,
+    20.038
+   ],
+   [
+    "is",
+    20.063,
+    20.163
+   ],
+   [
+    "cut",
+    20.213,
+    20.388
+   ],
+   [
+    "open.",
+    20.438,
+    20.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s362_007": {
+  "start": 20.825,
+  "end": 24.325,
+  "onsets": [],
+  "text": "At the ER, he gets eight stitches across his knuckles.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    21.213,
+    21.288
+   ],
+   [
+    "the",
+    21.313,
+    21.413
+   ],
+   [
+    "ER,",
+    21.488,
+    21.963
+   ],
+   [
+    "he",
+    22.038,
+    22.113
+   ],
+   [
+    "gets",
+    22.163,
+    22.388
+   ],
+   [
+    "eight",
+    22.438,
+    22.638
+   ],
+   [
+    "stitches",
+    22.688,
+    23.088
+   ],
+   [
+    "across",
+    23.138,
+    23.413
+   ],
+   [
+    "his",
+    23.438,
+    23.563
+   ],
+   [
+    "knuckles.",
+    23.613,
+    24.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s362_008": {
+  "start": 24.325,
+  "end": 25.605,
+  "onsets": [],
+  "text": "The TV doesn't make it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.363,
+    24.438
+   ],
+   [
+    "TV",
+    24.513,
+    24.888
+   ],
+   [
+    "doesn't",
+    24.938,
+    25.188
+   ],
+   [
+    "make",
+    25.238,
+    25.463
+   ],
+   [
+    "it.",
+    25.513,
+    25.563
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s362_009": {
+  "start": 25.605,
+  "end": 30.53,
+  "onsets": [],
+  "text": "Now he plays VR in the backyard, standing in a kiddie pool so he can't wander off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.013,
+    26.238
+   ],
+   [
+    "he",
+    26.288,
+    26.363
+   ],
+   [
+    "plays",
+    26.413,
+    26.713
+   ],
+   [
+    "VR",
+    26.788,
+    27.138
+   ],
+   [
+    "in",
+    27.163,
+    27.238
+   ],
+   [
+    "the",
+    27.238,
+    27.288
+   ],
+   [
+    "backyard,",
+    27.338,
+    27.89
+   ],
+   [
+    "standing",
+    28.013,
+    28.413
+   ],
+   [
+    "in",
+    28.438,
+    28.488
+   ],
+   [
+    "a",
+    28.488,
+    28.588
+   ],
+   [
+    "kiddie",
+    28.588,
+    28.813
+   ],
+   [
+    "pool",
+    28.888,
+    29.213
+   ],
+   [
+    "so",
+    29.263,
+    29.363
+   ],
+   [
+    "he",
+    29.388,
+    29.463
+   ],
+   [
+    "can't",
+    29.513,
+    29.738
+   ],
+   [
+    "wander",
+    29.788,
+    30.088
+   ],
+   [
+    "off.",
+    30.163,
+    30.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
