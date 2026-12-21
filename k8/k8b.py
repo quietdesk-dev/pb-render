@@ -343,7 +343,7 @@ def plan_shots(Hr, Dr, clips, metas):
     i1 = next((i for i, z in enumerate(hz) if z <= hend + 0.006), len(hz) - 1); i1 = min(len(hz) - 1, i1 + 8)
     pl.s0, pl.s1 = i0 / 30, i1 / 30; pl.h0, pl.hend = S[i0]['hip'].z, S[i1]['hip'].z
     m1 = metas['bed']; seat = K.plate_pt(m1, 'seat')
-    pl.Hs = V((float(ARGS.get('seat_x', '0.05')), seat.y + float(ARGS.get('seat_back', '0.14')), 0.0))
+    pl.Hs = V((float(ARGS.get('seat_x', '-0.30')), seat.y + float(ARGS.get('seat_back', '0.14')), 0.0))
     pl.yaw_s = math.radians(float(ARGS.get('sit_yaw', '38')))
     dS = S[i1]['hip'] - S[i0]['hip']; dS.z = 0
     pl.R0 = pl.Hs.copy(); pl.R0.z = 0; pl.R0 -= Matrix.Rotation(pl.yaw_s, 3, 'Z') @ dS
