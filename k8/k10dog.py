@@ -87,6 +87,21 @@ def paws(vs=None):
     return {s_: vs[PAW[s_]].copy() for s_ in 'LR'}
 
 
+# in-place gait -> travel speed from the planted front paw vertex (walk / run only)
+v = 0.0
+if ACTION in ('walk', 'run'):
+    smp = []
+    for k in range(0, 61):
+        at(k * TA / 60); smp.append(paws())
+    lo = min(min(p['L'].z, p['R'].z) for p in smp); sp = []
+    for k in range(1, 61):
+        for s_ in 'LR':
+            if smp[k][s_].z < lo + 0.02 and smp[k - 1][s_].z < lo + 0.02:
+                sp.append(-(smp[k][s_] - smp[k - 1][s_]).dot(F) / (TA / 60))
+    sp.sort(); v = sp[len(sp) // 2] if sp else 0.0
+    log(f'gait speed {v:.2f} m/s from {len(sp)} planted samples (spread {sp[len(sp)//5] if sp else 0:.2f}..{sp[4*len(sp)//5] if sp else 0:.2f})')
+
+
 def travel(t): return F * v * t
 
 
