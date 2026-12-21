@@ -225,8 +225,34 @@ def a_stand():
     act([(-9, g_face()), (0.25 * T, g_left()), (0.5 * T, g_down()), (0.7 * T, g_face())], blinks=(0.6, 0.27 * T + 0.1, 0.72 * T), tilt=2.2)
 
 
+THIGH_A = 0.62
+
+
+def measure_thighs():
+    """How far the cloth stands above the hip-knee line where the palm rests (ray casts on the seated pose, meshes visible)."""
+    X.thigh = {}
+    for s in 'LR':
+        a, b = wb(f'upperleg01.{s}'), wb(f'lowerleg01.{s}'); best = 0.07
+        for t in (THIGH_A - 0.12, THIGH_A, THIGH_A + 0.14, THIGH_A + 0.26):
+            q = a.lerp(b, t)
+            for o in X.P['meshes']:
+                if not any(k in o.name.lower() for k in ('casualsuit', 'pants', 'suit')): continue   # the legs' cloth only, never a sleeve or the chest
+                h = PP.surf(o, q + UP * 0.4, -UP)
+                if h is not None and 0 < (h - q).z < 0.2: best = max(best, (h - q).z)
+        X.thigh[s] = best
+    log(f'thigh tops {[(k, round(v, 3)) for k, v in X.thigh.items()]}')
+
+
 def seat_hands(th=None):
-    B.seated_settle(X.rig, 1.0, 1.0, th)
+    """Upright seat, palms resting ON the thighs (never sunk into the cloth)."""
+    B.seated_settle(X.rig, 1.0, 0.0, th)
+    for s, sx in (('L', 1), ('R', -1)):
+        a, b = wb(f'upperleg01.{s}'), wb(f'lowerleg01.{s}'); d = (b - a).normalized(); n = (UP - d * d.z).normalized()
+        off = getattr(X, 'thigh', {}).get(s, 0.09)
+        palm = a.lerp(b, THIGH_A) + UP * (off + 0.03) + d * 0.006 * per(X.u, 0.3, sx)
+        fd = (d - X.Lf * sx * 0.18).normalized()
+        ik(s, palm_to_wrist(palm, fd) + n * 0.012, 1.0, fd, -n, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.35 - X.F * 0.25 - UP * 0.2)
+        fing(s, base=-4, live=3.0)
 
 
 def a_sit():
@@ -634,7 +660,7 @@ def make_cam():
             loc = c0 + V((math.sin(az), -math.cos(az), 0)) * D; loc.z = CH; look = V((c0.x, c0.y, lh))
         else:
             loc = V((X.cam_x, -D, CH)); look = V((X.cam_x, 0, lh))
-        X.cam = K.camera(loc, look, lens=50); UPD(); X.W, X.H = (3000 if X.base in ('lie', 'once', 'bedsit') or X.c['action'] == 'drive' else 2400), 3600
+        X.cam = K.camera(loc, look, lens=50); UPD(); X.W, X.H = (4400 if X.base in ('lie', 'once') else 3000 if X.base == 'bedsit' or X.c['action'] == 'drive' else 2400), 3600
         X.camera = 'inplace' if X.base == 'walk' else ('fixed' if X.base == 'once' else 'inplace')
         f = -(X.cam.matrix_world.to_3x3().col[2]); depth = (X.origin_w - loc).dot(f)
         tanh = (X.H / 2) / (X.c['ppm'] * depth); X.cam.data.lens = 18.0 / tanh
@@ -849,6 +875,7 @@ else:
     s2 = PP.surf(body, hc + fw * 0.25 - V((0, 0, 0.05)), -fw); X.mouth_fwd = (s2 - hc).dot(fw) if s2 else 0.09
     bl = PP.world_bone(rig, 'spine04'); s3 = PP.surf(body, bl + fw * 0.4, -fw); X.belly_fwd = (s3 - bl).dot(fw) if s3 else 0.14
     log(f'measures: face half {X.face_half:.3f}, mouth fwd {X.mouth_fwd:.3f}, belly fwd {X.belly_fwd:.3f}')
+    if X.base == 'seat': measure_thighs()
     if c['act'] == 'vr':
         hb_ = PP.world_bone(rig, 'head'); ht = PP.world_bone(rig, 'head', True); hcc = (hb_ + ht) / 2
         eo = next(o for o in P['meshes'] if any(k in o.name.lower() for k in ('high-poly', 'low-poly', 'eyes')) and 'brow' not in o.name.lower())
