@@ -11,6 +11,7 @@ const X = await S0('s362-played-vr', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
 const CL = { G_vr: 'g_vr_34', G_hold_up: 'g_hold_up_front', G_hold_hand: 'g_hold_hand_34', G_sit: 'g_sit_34', DR_doc_treat: 'dr_doc_treat_34', G_carry: 'g_carry_side' };
 const HEADSET_OVERLAY = false;   // false when the vr clip is rendered WITH the headset
+HTMLImageElement.prototype.decode = async () => {};   // this page only: clips.js decodes ALL frames at boot (1.4-3.7 GB here -> EncodingError on the runner); without it frames decode when drawn
 const C = await useClips(X, [...new Set(Object.values(CL))]);
 const cm = (fn, id) => (g, t) => { const s = C.meta(CL[id]).pxPerM / 100; g.save(); g.scale(s, s); fn(g, t); g.restore(); };
 const ss2 = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };
