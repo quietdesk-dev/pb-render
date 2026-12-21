@@ -39,7 +39,7 @@ C('g', 'vr', '34', 'stand', T=2.4, mx='Breathing Idle', act='vr', note='VR heads
 C('g', 'stand_up', '34', 'once', T=4.2, mx='Sit To Stand', tail='Breathing Idle', act='plain', kind='seat', note='rises from a seat; loopFrom = standing tail')
 C('g', 'reach', '34', 'stand', T=3.2, mx='Breathing Idle', act='reach', gaze='hand', note='right arm reaches forward ~0.6 m at chest height and back (hands.R)')
 C('g', 'walk', 'side', 'walk', mx='Walking', act='plain', note='walk cycle, mps, plays by distance')
-C('g', 'fall', 'side', 'once', T=3.6, mx='Fall Flat', act='plain', note='falls forward flat; loopFrom = lying tail')
+C('g', 'fall', 'side', 'once', T=3.6, mx='Fall Flat', act='fall', note='falls forward flat; loopFrom = lying tail')
 C('g', 'carry', 'side', 'walk', mx='Walking', act='carry', note='walks carrying something big in both hands (prop between hands.L/R)')
 C('g', 'lie_awake', '34', 'lie', T=3.6, var='p_bed_teen_b', act='lie', plate='bed_teen_b', blanket='#747CA8', note='PLATE-LOCKED to bed_teen_b (lieHead); our blanket in the plate colour: skip the plate blanket layer')
 C('g', 'sit_up_bed', '34', 'bedsit', T=3.6, var='p_er_adult_a', act='bedsit', plate='er_adult_a', blanket='#92C2A6', note='PLATE-LOCKED to er_adult_a; our blanket in the plate colour: skip the plate blanket layer')
