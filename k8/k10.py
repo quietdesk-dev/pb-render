@@ -111,7 +111,6 @@ def build_new(code):
         o = PP.blob(P['name'] + '.puff', h1 + V((0, 0.045, 0.02)), (0.085, 0.078, 0.07), P['hair'], rig=rig, bone='head'); curly(o, 0.014, 0.010); hairs.append(o)
     if P['hairdo'] == 'bun':
         o = PP.blob(P['name'] + '.bun', hc + V((0, 0.105, -0.045)), (0.055, 0.045, 0.048), P['hair'], rig=rig, bone='head'); hairs.append(o)
-        for h in hairs: K.set_mat(h, streak_mat(h.name + '_st', P['hair'], P['streak']))
     for h in hairs: h.visible_shadow = False
     P['browobj'] = B.brow_keys(P)
     log(f'built {P["name"]} (head length {L:.3f})')
@@ -120,8 +119,11 @@ def build_new(code):
 
 def build_char(code):
     if code == 'g': return B.build('hero')
-    if code == 'dr': return B.build('doctor')
-    return build_new(code)
+    P = B.build('doctor') if code == 'dr' else build_new(code)
+    # heads are flat emission, so the smoothed face normals only made false ink lines (cheek / forehead): ink the real shape
+    md = P['body'].modifiers.get('facenorm')
+    if md: P['body'].modifiers.remove(md); log('  facenorm removed')
+    return P
 
 
 # ------------------------------------------------------------------ small helpers (world space; the rig's armature space only inside ik/rot)
