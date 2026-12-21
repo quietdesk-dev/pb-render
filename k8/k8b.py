@@ -346,18 +346,18 @@ def plan_shots(Hr, Dr, clips, metas):
     i1 = next((i for i, z in enumerate(hz) if z <= hend + 0.006), len(hz) - 1); i1 = min(len(hz) - 1, i1 + 8)
     pl.s0, pl.s1 = i0 / 30, i1 / 30; pl.h0, pl.hend = S[i0]['hip'].z, S[i1]['hip'].z
     m1 = metas['bed']; seat = K.plate_pt(m1, 'seat')
-    pl.Hs = V((float(ARGS.get('seat_x', '-0.33')), seat.y + float(ARGS.get('seat_back', '0.20')), 0.0))
-    pl.yaw_s = math.radians(float(ARGS.get('sit_yaw', '-30')))
+    pl.Hs = V((float(ARGS.get('seat_x', '-0.33')), seat.y + float(ARGS.get('seat_back', '0.24')), 0.0))
+    pl.yaw_s = math.radians(float(ARGS.get('sit_yaw', '-40')))
     dS = S[i1]['hip'] - S[i0]['hip']; dS.z = 0
     pl.R0 = pl.Hs.copy(); pl.R0.z = 0; pl.R0 -= Matrix.Rotation(pl.yaw_s, 3, 'Z') @ dS
     pe = sample(S, pl.s1); set_pose(hr, pe, pe['hip'].z, (0, 0), 0)
     hipj = min(wpos(hr, 'upperleg01.L').z, wpos(hr, 'upperleg01.R').z)
     butt = hipj - float(ARGS.get('butt_below_hip', '0.09'))
-    pl.dz = seat.z - float(ARGS.get('sink', '0.06')) + 0.012 - butt; pl.Hs.z = pl.hend + pl.dz
+    pl.dz = seat.z - float(ARGS.get('sink', '0.05')) + 0.012 - butt; pl.Hs.z = pl.hend + pl.dz
     log(f'seat: hip joints {hipj:.2f}, buttocks ~{butt:.2f} m in the clip -> raise {pl.dz * 100:.1f} cm; hip target {pl.Hs.z:.2f} m')
     log(f'sit: {pl.s1 - pl.s0:.2f}s used of {(len(S) - 1) / 30:.2f}s, hip {pl.h0:.2f}->{pl.hend:.2f} m, backward {dS.length:.2f} m')
     # --- timing
-    pl.Tw = float(ARGS.get('walk_s', '0.55')); pl.Ttr = float(ARGS.get('turn_s', '0.6')); pl.Thold = float(ARGS.get('hold_s', '0.7'))
+    pl.Tw = float(ARGS.get('walk_s', '0.55')); pl.Ttr = float(ARGS.get('turn_s', '0.6')); pl.Thold = float(ARGS.get('hold_s', '1.0'))
     k = math.ceil((pl.Tw - pl.tds) / TW); pl.tc_end = pl.tds + max(0, k) * TW
     pl.WE = pl.R0 - V((float(ARGS.get('turn_slide', '0.12')) * pl.wdir, 0, 0))
     pl.T1 = pl.Tw + pl.Ttr + (pl.s1 - pl.s0) + pl.Thold
@@ -454,14 +454,26 @@ def pose_shot1(pl, Hr, clips, t):
         for s in 'LR': foot_ik(hr, s, pl.pinS[s], pl.yaw_s)
         return 'sit'
     th = c - pl.s1; Pend = sample(S, pl.s1)
-    if I:
-        e = ss(th / 0.5); p = blend(Pend, sample(I, th), e)
-        zi = sample(I, th)['hip'].z - I[0]['hip'].z
-        set_pose(hr, p, pl.Hs.z + zi * e, (pl.Hs.x, pl.Hs.y), pl.yaw_s)
-    else:
-        set_pose(hr, Pend, pl.Hs.z, (pl.Hs.x, pl.Hs.y), pl.yaw_s)
+    set_pose(hr, Pend, pl.Hs.z + 0.004 * math.sin(2 * math.pi * th / 1.6), (pl.Hs.x, pl.Hs.y), pl.yaw_s)
     for s in 'LR': foot_ik(hr, s, pl.pinS[s], pl.yaw_s)
+    seated_settle(hr, ss(th / float(ARGS.get('settle_s', '0.55'))))
     return 'hold'
+
+
+def seated_settle(hr, w):
+    """From the clip's end pose to a relaxed upright seat: back straightens, hands come to rest on the thighs."""
+    if w <= 0: return
+    Mi3 = hr.matrix_world.inverted().to_3x3(); up = (Mi3 @ V((0, 0, 1))).normalized()
+    lean = (PP.H(hr, 'neck01') - PP.H(hr, 'spine05')).normalized(); q = lean.rotation_difference(up)
+    q = Quaternion(q.axis, q.angle * w * float(ARGS.get('upright', '0.8'))) if q.angle > 1e-4 else Quaternion()
+    Rb = hr.pose.bones['spine05'].matrix.to_3x3().normalized(); PP.set_rot(hr, 'spine05', q.to_matrix() @ Rb)
+    for sd in 'LR':
+        sx = 1 if sd == 'L' else -1
+        hj, kn = PP.H(hr, f'upperleg01.{sd}'), PP.H(hr, f'lowerleg01.{sd}')
+        tg = hj.lerp(kn, 0.62) + up * 0.075 + (kn - hj).cross(up).normalized() * (0.0 * sx)
+        S0 = PP.H(hr, f'upperarm01.{sd}')
+        PP.two_bone(hr, *PP.ARM[sd], PP.H(hr, f'wrist.{sd}').lerp(tg, w), S0 + V((sx * 0.35, 0.25, -0.2)))
+        PP.orient_hand(hr, sd, (kn - hj).normalized().lerp(-up, 0.25), -up)
 
 
 def pose_shot2(pl, Hr, Dr, clips, t, LIE):
@@ -493,7 +505,7 @@ def pose_shot2(pl, Hr, Dr, clips, t, LIE):
     hr.matrix_world = LIE['mw']; UPD()
     w = 0.45 + 0.55 * ss((t - 0.35) / 0.6)
     dh = PP.world_bone(dr, 'head') + V((0, 0, 0.04))
-    look_at(hr, dh.lerp(pl.cam2, float(ARGS.get('face_cam', '0.45'))), w=w, parts=(('neck01', 0.3), ('head', 0.6)), maxdeg=60, eyes=False)
+    look_at(hr, dh.lerp(pl.cam2, float(ARGS.get('face_cam', '0.35'))), w=w, parts=(('neck01', 0.3), ('head', 0.6)), maxdeg=60, eyes=False)
     look_at(hr, dh, w=1.0, parts=(), eyes=True)
     lids(hr, blink_amt(t, (1.5, 3.1)))
 
@@ -533,7 +545,7 @@ def blanket(Hr, hexc, y_foot=None):
     rig = Hr['rig']; dg = bpy.context.evaluated_depsgraph_get()
     body = Hr['body']; me = body.evaluated_get(dg).to_mesh(); pts = [body.matrix_world @ v.co for v in me.vertices]; body.evaluated_get(dg).to_mesh_clear()
     xc = sum(p.x for p in pts) / len(pts); ymin = min(p.y for p in pts); zbed = min(p.z for p in pts) + 0.02
-    top_y = PP.world_bone(rig, 'neck01').y - float(ARGS.get('blanket_neck', '0.06'))
+    top_y = PP.world_bone(rig, 'neck01').y - float(ARGS.get('blanket_neck', '0.14'))
     hits = [o for o in objs_of(rig) if o.type == 'MESH' and not o.hide_render and 'faceball' not in o.name]
     nx, ny = 30, 60; half = float(ARGS.get('blanket_half', '0.52')); x0, x1 = xc - half, xc + half; y0, y1 = (y_foot if y_foot is not None else ymin - 0.16), top_y
     Z = [[zbed] * nx for _ in range(ny)]
