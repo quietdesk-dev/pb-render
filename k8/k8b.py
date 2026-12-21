@@ -347,13 +347,11 @@ def plan_shots(Hr, Dr, clips, metas):
     pl.yaw_s = 0.0
     dS = S[i1]['hip'] - S[i0]['hip']; dS.z = 0
     pl.R0 = pl.Hs.copy(); pl.R0.z = 0; pl.R0 -= Matrix.Rotation(pl.yaw_s, 3, 'Z') @ dS
-    meshes(True)
-    pe = sample(S, pl.s1); set_pose(hr, pe, pe['hip'].z, (0, 0), 0); UPD()
-    dg = bpy.context.evaluated_depsgraph_get(); bo = Hr['body']; me = bo.evaluated_get(dg).to_mesh(); rt = wpos(hr, 'root')
-    near = [bo.matrix_world @ v.co for v in me.vertices]; near = [q for q in near if (q.xy - rt.xy).length < 0.2 and q.z < rt.z + 0.05]
-    butt = min(q.z for q in near); bo.evaluated_get(dg).to_mesh_clear(); meshes(False)
+    pe = sample(S, pl.s1); set_pose(hr, pe, pe['hip'].z, (0, 0), 0)
+    hipj = min(wpos(hr, 'upperleg01.L').z, wpos(hr, 'upperleg01.R').z)
+    butt = hipj - float(ARGS.get('butt_below_hip', '0.09'))
     pl.dz = seat.z + 0.012 - butt; pl.Hs.z = pl.hend + pl.dz
-    log(f'seat: buttocks {butt:.2f} m in the clip -> raise {pl.dz * 100:.1f} cm; hip target {pl.Hs.z:.2f} m')
+    log(f'seat: hip joints {hipj:.2f}, buttocks ~{butt:.2f} m in the clip -> raise {pl.dz * 100:.1f} cm; hip target {pl.Hs.z:.2f} m')
     log(f'sit: {pl.s1 - pl.s0:.2f}s used of {(len(S) - 1) / 30:.2f}s, hip {pl.h0:.2f}->{pl.hend:.2f} m, backward {dS.length:.2f} m')
     # --- timing
     pl.Tw = float(ARGS.get('walk_s', '0.85')); pl.Ttr = float(ARGS.get('turn_s', '0.6')); pl.Thold = float(ARGS.get('hold_s', '0.7'))
