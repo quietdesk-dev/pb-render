@@ -9,6 +9,7 @@ const X = await S0('s360-walked-his-dog', ANG);
 const { sin, max, min, abs, hypot } = Math;
 const CL = { G_hold_hand: 'g_hold_hand_34', G_walk: 'g_walk_side', G_fall: 'g_fall_side', M_shocked: 'm_stand_34', DR_doc_explain: 'dr_doc_explain_34', G_laugh: 'g_laugh_34',
   D_lunge: 'dog_lunge_34', D_walk: 'dog_walk_side', D_run: 'dog_run_side', D_idle: 'dog_idle_34' };
+HTMLImageElement.prototype.decode = async () => {};   // this page only: clips.js decodes ALL frames at boot (1.4-3.7 GB here -> EncodingError on the runner); without it frames decode when drawn
 const C = await useClips(X, [...new Set(Object.values(CL))]);
 const ss2 = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };
 const INK = '#120e18', RED = '#D8283A';
