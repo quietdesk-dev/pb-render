@@ -519,7 +519,7 @@ def pillow(Hr):
     hr = Hr['rig']; I = math.radians(float(ARGS.get('incline', '24'))); th = float(ARGS.get('pillow_th', '0.2'))
     n = V((0, math.sin(I), -math.cos(I))); c = PP.head_center(hr) + n * (0.1 + th / 2)
     bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0)
-    for v in bm.verts: v.co = V((v.co.x * 0.56, v.co.y * 0.38, v.co.z * th))
+    for v in bm.verts: v.co = V((v.co.x * 0.46, v.co.y * 0.30, v.co.z * th))
     o = PP.mesh_from_bm(bm, 'prop.pillow')
     o.rotation_euler = (I, 0, 0); o.location = c
     bv = o.modifiers.new('bv', 'BEVEL'); bv.width = 0.05; bv.segments = 3
@@ -566,7 +566,7 @@ def blanket(Hr, hexc, y_foot=None):
             if e < E:
                 k = (E - e) / E; z -= 0.08 * k ** 1.3; x += (0.025 * k) * (1 if i > nx / 2 else -1)
             if j < 3: z -= 0.06 * ((3 - j) / 3) ** 1.3
-            z = max(z, HB.get((j, i), -9.0))      # the edge drape never dips into him (no hands poking through)
+            z = max([z] + [HB.get((j + a, i + b), -9.0) + 0.015 for a in (-1, 0, 1) for b in (-1, 0, 1)])   # never dips into him, even between rays
             row.append(bm.verts.new((x, y, z)))
         vs.append(row)
     for j in range(ny - 1):
