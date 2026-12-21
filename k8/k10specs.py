@@ -55,6 +55,61 @@ C('dr', 'doc_treat', '34', 'stand', T=3.2, var='hi', mx='Breathing Idle', act='d
 C('dr', 'hand_over', 'side', 'stand', T=3.0, mx='Breathing Idle', act='hand_over', note='right arm extends forward with an object and back (prop at hands.R)')
 
 
+# ---------------- wave 2: the rest of CLIP-NEEDS.md. A(action, angle, chars, base, **kw): one line per action, one clip per person
+def A(action, angle, chars, base, **kw):
+    for ch in chars.split():
+        if f'{ch}_{action}_{angle}' not in CLIPS: C(ch, action, angle, base, wave=2, **dict(kw))
+
+
+BI, SI = 'Breathing Idle', 'Sitting Idle'
+# actions that already exist, for the other people
+for _a, _g, _ch in (('sit', '34', 's m'), ('hold_up', 'front', 'm dr f'), ('laugh', '34', 's f'), ('shocked', 'front', 'g s'), ('ride', '34', 's'), ('stand', '34', 's t'), ('lie_awake', '34', 's f'),
+                    ('reach', '34', 's m f t'), ('sit_up_bed', 'front', 's'), ('hold_face', 'front', 's'), ('fall', 'side', 's'), ('hold_hand', '34', 's'), ('eat', '34', 's'), ('mirror', 'front', 's'),
+                    ('drink', '34', 's'), ('carry', 'side', 's'), ('walk', 'side', 's m f u'), ('drive', 'side', 'g f'), ('hand_over', 'side', 's m f t'), ('doc_treat', '34', 'u')):
+    _src = next(d for d in list(CLIPS.values()) if d['action'] == _a and d['angle'] == _g and not d['var'])
+    A(_a, _g, _ch, _src['base'], **{k: v for k, v in _src.items() if k not in ('id', 'char', 'action', 'angle', 'base', 'var', 'wave')})
+# new actions
+A('run', 'side', 'g s f', 'walk', mx='Running', act='run', ppm=1000, note='run cycle, mps, plays by distance')
+A('phone_call', '34', 'g m f t', 'stand', T=4.0, mx=BI, act='phone_call', note='phone baked in the right hand at the ear; talks')
+A('point', '34', 'g s m f', 'stand', T=3.2, mx=BI, act='point', note='right arm points ahead (screen right), glances at the viewer side')
+A('hold_leg', '34', 'g s', 'seat', T=3.2, mx=SI, act='hold_leg', note='both hands on the right knee, pain')
+A('sit_phone', '34', 'g', 'seat', T=3.6, mx=SI, act='sit_phone', gaze='hand', note='phone baked in the right hand, thumb scrolls')
+A('hold_head', '34', 'g s', 'stand', T=3.2, mx=BI, act='hold_head', gaze='down', note='right palm on the forehead, dizzy sway')
+A('bend_over', 'side', 'g s', 'stand', T=3.0, mx=BI, act='bend_over', gaze='down', wide=True, note='bent at the hips, both hands working ~0.3 m off the floor')
+A('hands_work', '34', 'g s', 'stand', T=3.2, mx=BI, act='hands_work', gaze='hand', note='both hands working at counter height (~0.98 m)')
+A('lie_bed', '34', 'g s', 'lie', T=3.6, act='lie_sleep', note='asleep in bed under our baked blanket (#DDE3EA); same frame + origin as lie_awake')
+A('lie_floor', '34', 'g s f', 'lie', T=3.6, act='lie_floor', floor=True, incline=0, note='flat on the back on the floor, dazed (eyes open for a moment); origin = the hip contact on the floor')
+A('shrug', 'front', 'g s', 'stand', T=2.6, mx=BI, act='shrug')
+A('game', '34', 'g', 'seat', T=3.2, mx=SI, act='game', note='controller baked in both hands (do not draw one), leans in')
+A('hands_head', 'front', 'g s m', 'stand', T=3.0, mx=BI, act='hands_head', note='both hands on the head, panic')
+A('wave', 'front', 's f', 'stand', T=2.4, mx=BI, act='wave')
+A('arms_up', 'front', 'g s', 'stand', T=3.0, mx=BI, act='arms_up', ppm=1000)
+A('jump', 'side', 'g s', 'stand', T=2.4, mx=BI, act='jump', ppm=900, note='crouch, straight jump (~0.35 m) with the right arm up, land')
+A('talk', '34', 'f t u', 'stand', T=4.0, mx='Talking (1)', act='talk')
+A('clutch_chest', '34', 'g s', 'stand', T=3.0, mx=BI, act='clutch_chest', gaze='down')
+A('cough', '34', 'g s', 'stand', T=3.0, mx=BI, act='cough', note='three coughs into the right elbow')
+A('kneel', '34', 'g s', 'stand', T=3.2, mx=BI, act='kneel', gaze='down', note='on the right knee, both hands working ~0.15 m off the floor')
+A('spray', '34', 'g s m', 'stand', T=3.0, mx=BI, act='spray', note='right arm sprays ahead, sweeping (can at hands.R)')
+A('throw', 'side', 'g f', 'stand', T=2.6, mx=BI, act='throw', wide=True, note='overhand throw: the ball leaves hands.R at frame 15 (1.0 s)')
+A('crutches', 'side', 'g', 'walk', mx='Sad Walk', act='crutches', note='both crutches baked; mps, plays by distance')
+A('cook', '34', 'g s', 'stand', T=3.0, mx=BI, act='cook', gaze='hand', note='left hand holds the pan handle (hands.L), right hand stirs (hands.R)')
+A('lift', '34', 'g f u', 'stand', T=2.8, mx=BI, act='lift', gaze='down', note='knees bent, both hands pull up something heavy (load between hands.L/R)')
+A('push_cart', 'side', 'g', 'walk', mx='Walking', act='push_cart', note='hands on a bar 1.02 m high, 0.44 m ahead')
+A('rub_eyes', 'front', 'g s', 'stand', T=2.8, mx=BI, act='rub_eyes')
+A('sleep_sit', '34', 'g', 'seat', T=3.6, mx=SI, act='sleep_sit', gaze='down', note='asleep, slumped, eyes closed')
+A('bounce', 'side', 'g s f', 'stand', T=1.2, mx=BI, act='bounce', ppm=800, note='trampoline bounce, contact in the first 0.28 s of the loop, ~0.6 m high')
+A('catch', '34', 'g f', 'stand', T=2.6, mx=BI, act='catch', note='the ball arrives between the hands at frame 14 (0.95 s), then held at the chest')
+A('hang', 'front', 'g', 'stand', T=3.0, mx=BI, act='hang', ppm=900, note='hangs from a bar 2.25 m high (hands.L/R)')
+A('laptop', '34', 'g', 'seat', T=3.2, mx=SI, act='laptop', gaze='hand', note='laptop baked on the lap (do not draw one)')
+A('ride_bike', 'side', 'g', 'seat', T=2.0, mx=SI, act='ride_bike', seat_h=0.92, ppm=1000, note='pedals (1 turn / s); saddle 0.92 m, crank centre 0.26 m ahead + 0.30 m up, bar 0.56 m ahead + 1.08 m up; draw the bike')
+A('sit_bath', '34', 'g', 'seat', T=3.6, mx=SI, act='sit_bath', seat_h=0.12, note='sits low, legs forward; the tub + foam cover him to the chest')
+A('ride_cart', 'side', 'g', 'stand', T=2.8, mx=BI, act='ride_cart', note='stands on the cart rack (0.16 m up), bar 0.40 m ahead + 1.16 m up')
+A('ride_scooter', 'side', 'g', 'stand', T=2.8, mx=BI, act='ride_scooter', note='stands on the deck (0.12 m up), bar 0.40 m ahead + 1.08 m up; draw the scooter')
+A('splits', 'front', 'g s', 'stand', T=3.4, mx=BI, act='splits', wide=True, ppm=1000, note='slides down into the splits; loopFrom = stuck at the bottom')
+A('stuck_window', '34', 'g', 'stand', T=3.0, mx=BI, act='stuck_window', wide=True, note='horizontal, hips at 1.15 m; the wall hides what is behind the hips, legs kick')
+# s_treadmill_side = the same frames as s_run_side (in place); the packer writes it as a copy
+
+
 def clip(cid):
     return CLIPS[cid]
 

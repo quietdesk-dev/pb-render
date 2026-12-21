@@ -529,7 +529,8 @@ def a_fall():
     act([(-9, g_face())], w_head=0.0, blinks=(0.3, X.Tp * 0.75), worry=0.6, lid=0.2)
 
 
-ACTS = {k[2:]: v for k, v in globals().items() if k.startswith('a_')}
+exec(compile(open(os.path.join(HERE, 'k10acts2.py'), encoding='utf8').read(), 'k10acts2.py', 'exec'), globals())
+ACTS = {k[2:]: v for k, v in list(globals().items()) if k.startswith('a_')}
 
 
 # ------------------------------------------------------------------ base poses
@@ -570,7 +571,7 @@ def setup_stand(S, seat=False):
     B.set_pose(rig, p0, p0['hip'].z + X.dz, (0, 0), X.yaw)
     hc = (B.wpos(rig, 'upperleg01.L') + B.wpos(rig, 'upperleg01.R')) / 2
     X.origin_w = V((hc.x, hc.y, SH)); X.root_w = V((hc.x, hc.y, 0))
-    X.F = V((math.sin(X.want), -math.cos(X.want), 0))
+    X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
     if X.c.get('legs') == 'src':
         X.pin = None; log(f'seat: source legs, raise {X.dz * 100:.1f} cm'); return
     Fp = {}
@@ -633,15 +634,16 @@ def setup_lie(inc):
     neck_y = PP.world_bone(rig, 'neck01').y; hipc = (PP.world_bone(rig, 'upperleg01.L') + PP.world_bone(rig, 'upperleg01.R')) / 2
     top_y = (neck_y - 0.42) if inc < 45 else (hipc.y - 0.08)
     B.ARGS['blanket_neck'] = str(neck_y - top_y); B.ARGS['blanket_half'] = '0.5'
-    hide = [o for o in B.objs_of(rig) if o.type == 'MESH' and ('shoe' in o.name.lower())]
+    floor = bool(X.c.get('floor'))
+    hide = [] if floor else [o for o in B.objs_of(rig) if o.type == 'MESH' and ('shoe' in o.name.lower())]
     for o in hide: o.hide_render = True
     B.ARGS['blanket_drop'] = '0' if X.c.get('plate') else '1'
-    X.props = B.blanket(X.P, X.c.get('blanket', '#DDE3EA')) + [B.pillow(X.P)]
+    X.props = [] if floor else B.blanket(X.P, X.c.get('blanket', '#DDE3EA')) + [B.pillow(X.P)]
     if inc >= 45 and not X.c.get('plate'):   # the turned-down fold would stick out past the hanging sides
         for o in [o for o in X.props if o.name.startswith('prop.fold')]: X.props.remove(o); bpy.data.objects.remove(o, do_unlink=True)
     for o in X.props: o.pass_index = 0
     # hands rest ON the blanket (bedsit: on the thighs) / on the chest above the blanket line (lying)
-    dg = bpy.context.evaluated_depsgraph_get(); blk = X.props[0]
+    dg = bpy.context.evaluated_depsgraph_get(); blk = X.props[0] if X.props else X.P['body']
     def top_at(x, y):
         best = None
         for o in [blk, X.P['body']] + [o for o in B.objs_of(rig) if o.type == 'MESH' and 'faceball' not in o.name and o != X.P['body'] and not o.hide_render]:
@@ -654,6 +656,8 @@ def setup_lie(inc):
         if inc < 45: x, y = sx * 0.07, neck_y - 0.33 + (0.02 if s == 'R' else -0.04)
         else: x, y = sx * 0.13, hipc.y - 0.22
         X.lie_hand[s] = V((x, y, top_at(x, y) + 0.03)); X.lie_fd[s] = (V((-sx * 0.8, -0.5, 0))).normalized()
+    if floor:   # sprawled: right arm out on the floor, left hand on the belly
+        sh = PP.world_bone(rig, 'upperarm01.R'); X.lie_hand['R'] = V((sh.x - 0.42, sh.y - 0.16, MZ + 0.05)); X.lie_fd['R'] = V((-0.9, -0.35, 0)).normalized()
     X.base_lie = {pb.name: pb.matrix_basis.copy() for pb in rig.pose.bones}; X.mw_lie = rig.matrix_world.copy()
     X.axis = V((0, 1, 0)); X.F = V((0, 0, 1)); X.Lf = V((1, 0, 0))
     X.origin_w = V((hipc.x, hipc.y, MZ)); X.root_w = X.origin_w.copy()
@@ -694,7 +698,7 @@ def make_cam():
             loc = c0 + V((math.sin(az), -math.cos(az), 0)) * D; loc.z = CH; look = V((c0.x, c0.y, lh))
         else:
             loc = V((X.cam_x, -D, CH)); look = V((X.cam_x, 0, lh))
-        X.cam = K.camera(loc, look, lens=50); UPD(); X.W, X.H = (4400 if X.base in ('lie', 'once') else 3000 if X.base == 'bedsit' or X.c.get('action') == 'drive' else 2400), 3600
+        X.cam = K.camera(loc, look, lens=50); UPD(); X.W, X.H = (4400 if X.c.get('wide') or X.base in ('lie', 'once') else 3000 if X.base == 'bedsit' or X.c.get('action') == 'drive' else 2400), 3600
         X.camera = 'inplace' if X.base == 'walk' else ('fixed' if X.base == 'once' else 'inplace')
         f = -(X.cam.matrix_world.to_3x3().col[2]); depth = (X.origin_w - loc).dot(f)
         tanh = (X.H / 2) / (X.c['ppm'] * depth); X.cam.data.lens = 18.0 / tanh
@@ -728,7 +732,9 @@ def frame(t):
         rig.matrix_world = mw
         for pb in rig.pose.bones: pb.matrix_basis = bones[pb.name]
         for kb, v in zip(keys, kv): kb.value = v
-        X.cam.location = cl; UPD(); return
+        X.cam.location = cl; UPD()
+        if X.props and X.c['act'] in PLACE: PLACE[X.c['act']](k); UPD()
+        return
     solve_frame(t); UPD()
     POSES[k] = (rig.matrix_world.copy(), {pb.name: pb.matrix_basis.copy() for pb in rig.pose.bones}, [kb.value for kb in keys], X.cam.location.copy())
 
@@ -771,6 +777,7 @@ def solve_frame(t):
         if getattr(X, 'ref_shift', None) is not None:
             rig.matrix_world = Matrix.Translation(X.ref_shift) @ rig.matrix_world
             for s in 'LR': B.foot_ik(rig, s, X.pin[s], X.fyaw[s])
+        if X.c['act'] in PRE: UPD(); PRE[X.c['act']](t, X.u)
     UPD()
     if X.base in ('lie', 'bedsit'): pass
     else: X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
@@ -834,7 +841,7 @@ if PART.startswith('still:'):
     sc.render.resolution_x, sc.render.resolution_y = 1080, 1350
     TIMES['face'] = round(K.render(os.path.join(K.OUT, f'{c["id"]}_face.png')), 2)
 else:
-    X.base = c['base']; X.kind = c.get('kind', 'seat' if c['base'] in ('seat', 'lie', 'bedsit') else 'feet'); X.seat_h = 0.46
+    X.base = c['base']; X.kind = c.get('kind', 'seat' if c['base'] in ('seat', 'lie', 'bedsit') else 'feet'); X.seat_h = c.get('seat_h', 0.46)
     X.want = math.radians(SP.ANG[c['angle']]); X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
     X.lf = 0.0; X.loopblend = c['loop']; X.cam_x = 0.0; X.cam_follow = False; X.mps = None; X.pin_once = False; X.Stail = None
     names = [n for n in (c.get('mx'), c.get('tail')) if n]
@@ -854,6 +861,8 @@ else:
         setup_stand(X.S, seat=(X.base == 'seat'))
         if c['act'] == 'shocked': X.pin0 = {s: X.pin[s].copy() for s in 'LR'}
         X.T = c['T'] if c['act'] != 'shocked' else X.lf + X.Tp
+        if c['act'] in ONEOFF: X.lf = ONEOFF[c['act']]; X.Tp = c['T'] - X.lf
+        if c['act'] in NOPIN: X.pin = None
     elif X.base == 'walk':
         X.S = clips[c['mx']]; setup_walk(X.S); X.Tp = X.N / FPS; X.T = X.Tp; X.cam_follow = True
         X.v = X.mps; X.cam_x0 = 0.0; X.root_w = V((0, 0, 0)); X.origin_w = V((0, 0, 0))
@@ -899,7 +908,7 @@ else:
         X.cam_x = de.x / 2
         log(f'once: main {X.Tm:.2f}s, tail {X.Tp:.2f}s from {X.lf:.2f}s, travel {de.length:.2f} m, floor fix {X.dz * 100:.1f} cm')
     elif X.base in ('lie', 'bedsit'):
-        X.Tp = X.T = c['T']; B.meshes(True); setup_lie(24 if X.base == 'lie' else 62); B.meshes(False)
+        X.Tp = X.T = c['T']; B.meshes(True); setup_lie(c.get('incline', 24) if X.base == 'lie' else 62); B.meshes(False)
     # per-character measurements in the frame-0 pose (meshes visible for the ray casts)
     X.u = 0.0; X.t = 0.0
     B.meshes(True); UPD()
@@ -938,7 +947,9 @@ else:
     B.meshes(False)
     X.N = round(X.T * FPS) if X.base != 'walk' else X.N
     make_cam()
-    if X.base == 'seat': solve_frame(0.0); B.meshes(True); measure_thighs(); B.meshes(False)   # on the final leg pose
+    if X.base == 'seat' and c['act'] != 'ride_bike': solve_frame(0.0); B.meshes(True); measure_thighs(); B.meshes(False)   # on the final leg pose
+    if c['act'] in MAKE:
+        solve_frame(0.0); UPD(); X.props += MAKE[c['act']](); log('props', [o.name for o in X.props])
     # pre-pass: framing (render border), anchors, foot slide
     frames = list(range(X.N)); ext = [1e9, 1e9, -1e9, -1e9]; A = []; prev = {}
     X.rf0 = None; toes_all = []
@@ -977,7 +988,7 @@ else:
     sc.render.border_min_y = (X.H - y1) / X.H + 1e-6; sc.render.border_max_y = (X.H - y0) / X.H - 1e-6
     meta = {'id': c['id'], 'char': SP.CHARS[c['char']], 'action': c['action'], 'angle': c['angle'], 'fps': FPS, 'camera': X.camera, 'plate': c.get('plate'),
             'pxPerM': round(pp0, 1), 'mps': round(X.mps, 4) if X.mps else None, 'facing': 'front' if c['angle'] == 'front' else 'right', 'loop': bool(c['loop']),
-            'loopFrom': (int(round(X.lf * FPS)) if X.lf > 0 else None), 'kind': X.kind, 'seatH': round(X.origin_w.z, 3) if X.kind == 'seat' else None,
+            'loopFrom': (int(round(X.lf * FPS)) if X.lf > 0 else None), 'kind': X.kind, 'seatH': 0.0 if c.get('floor') else round(X.origin_w.z, 3) if X.kind == 'seat' else None,
             'gaze': c['gaze'], 'note': c.get('note', ''), 'origin': [round(v, 1) for v in org], 'full': [X.W, X.H], 'offset': [x0, y0], 'frames': A}
     json.dump(meta, open(os.path.join(K.OUT, f'anchors_{c["id"]}.json'), 'w'), indent=0)
     sl = 0.0
