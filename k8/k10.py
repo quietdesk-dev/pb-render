@@ -172,9 +172,26 @@ def build_new(code):
     return P
 
 
+def bake_pockets(P):
+    """The pocket patches were shrink-wrapped live, so a corner snapped onto the sleeve / hand as soon as it came near: freeze the wrap in the rest pose."""
+    rig = P['rig']; old = rig.data.pose_position; rig.data.pose_position = 'REST'; UPD(); n = 0
+    for o in B.objs_of(rig):
+        wr = o.modifiers.get('wrap') if o.type == 'MESH' else None
+        if wr is None: continue
+        wr.offset = 0.007
+        for m in o.modifiers: m.show_viewport = (m == wr)
+        UPD(); ev = o.evaluated_get(bpy.context.evaluated_depsgraph_get()); em = ev.to_mesh(); co = [v.co.copy() for v in em.vertices]; ev.to_mesh_clear()
+        assert len(co) == len(o.data.vertices)
+        for v, q in zip(o.data.vertices, co): v.co = q
+        o.modifiers.remove(wr); n += 1
+        for m in o.modifiers: m.show_viewport = True
+    rig.data.pose_position = old; UPD(); log(f'  baked {n} pocket wraps')
+
+
 def build_char(code):
     if not PART.startswith('still:') and SP.clip(PART)['act'] == 'laugh': PP.EXTRA_T[:] = [('mouth-angles-up', 1.0), ('mouth-scale-horiz-incr', 0.6)]
     P = B.build('hero') if code == 'g' else B.build('doctor') if code == 'dr' else build_new(code)
+    if code == 'dr': bake_pockets(P)
     # heads are flat emission, so the smoothed face normals only made false ink lines (cheek / forehead): ink the real shape
     md = P['body'].modifiers.get('facenorm')
     if md: P['body'].modifiers.remove(md); log('  facenorm removed')
