@@ -94,7 +94,7 @@ if ACTION in ('walk', 'run'):
     log(f'gait speed {v:.2f} m/s from {len(sp)} planted samples')
 
 # camera like k10 (D 4.5 m, camera height 1.0 m, look at 0.4 m), ppm at the body floor point
-D = 4.5; cam = K.camera((0, -D, 1.0), (0, 0, 0.4), lens=50); W, Hh = 2400, 2400
+D = 4.5; cam = K.camera((0, -D, 1.0), (0, 0, 0.4), lens=50); W, Hh = 2400, 2400; bpy.context.view_layer.update()
 fdir = -(cam.matrix_world.to_3x3().col[2]); depth = (V((0, 0, 0)) - cam.location).dot(fdir)
 cam.data.lens = 18.0 / ((Hh / 2) / (PPM * depth)); sc.camera = cam; sc.render.resolution_x, sc.render.resolution_y = W, Hh; K.sun_from_cam(cam)
 proj = lambda P: (lambda q: [q.x * W, (1 - q.y) * Hh])(w2c(sc, cam, P))
