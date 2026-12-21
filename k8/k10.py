@@ -878,7 +878,6 @@ else:
     s2 = PP.surf(body, hc + fw * 0.25 - V((0, 0, 0.05)), -fw); X.mouth_fwd = (s2 - hc).dot(fw) if s2 else 0.09
     bl = PP.world_bone(rig, 'spine04'); s3 = PP.surf(body, bl + fw * 0.4, -fw); X.belly_fwd = (s3 - bl).dot(fw) if s3 else 0.14
     log(f'measures: face half {X.face_half:.3f}, mouth fwd {X.mouth_fwd:.3f}, belly fwd {X.belly_fwd:.3f}')
-    if X.base == 'seat': measure_thighs()
     if c['act'] == 'laugh':   # a dark mouth + upper teeth just inside the lips (hidden while the mouth is shut)
         gi = body.vertex_groups['lips'].index; ev = body.evaluated_get(bpy.context.evaluated_depsgraph_get()); em = ev.to_mesh()
         lp = [body.matrix_world @ v.co for v in em.vertices if any(g.group == gi and g.weight > 0.5 for g in v.groups)]; ev.to_mesh_clear()
@@ -908,6 +907,7 @@ else:
     B.meshes(False)
     X.N = round(X.T * FPS) if X.base != 'walk' else X.N
     make_cam()
+    if X.base == 'seat': solve_frame(0.0); B.meshes(True); measure_thighs(); B.meshes(False)   # on the final leg pose
     # pre-pass: framing (render border), anchors, foot slide
     frames = list(range(X.N)); ext = [1e9, 1e9, -1e9, -1e9]; A = []; prev = {}
     X.rf0 = None; toes_all = []
