@@ -30,7 +30,7 @@ NEW = {
               phen={"gender": 0.0, "age": 0.62, "muscle": 0.4, "weight": 0.62, "proportions": 0.5, "height": 0.45, "cupsize": 0.55, "firmness": 0.45, "race": AFR},
               clothes=["toigo_fisherman_sweater", "toigo_wool_pants", "toigo_flats"], brows="eyebrow001/eyebrow001.mhclo",
               targets=[("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)], head_scale=1.0, curls=False, hair_th=0.02, hair_min=0.1, hair_gamma=1.2,
-              recolor=[('wool_pants', 'pants'), ('flats', 'shoe')], fat=('sweater',), hairdo='bun'),
+              recolor=[('wool_pants', 'pants'), ('flats', 'shoe')], fat=('sweater',), fat_amt=0.008, hairdo='bun'),
 }
 
 
@@ -57,9 +57,38 @@ def streak_mat(name, base, streak):
     tc = nt.nodes.new('ShaderNodeTexCoord'); wv = nt.nodes.new('ShaderNodeTexWave'); wv.wave_type = 'BANDS'; wv.bands_direction = 'X'
     wv.inputs['Scale'].default_value = 9.0; wv.inputs['Distortion'].default_value = 3.0
     rp = nt.nodes.new('ShaderNodeValToRGB'); cr = rp.color_ramp; cr.interpolation = 'CONSTANT'
-    cr.elements[0].position = 0.0; cr.elements[0].color = K.lin(base); cr.elements[1].position = 0.94; cr.elements[1].color = K.lin(streak)
+    cr.elements[0].position = 0.0; cr.elements[0].color = K.lin(base); cr.elements[1].position = 0.975; cr.elements[1].color = K.lin(streak)
     nt.links.new(tc.outputs['Object'], wv.inputs['Vector']); nt.links.new(wv.outputs['Fac'], rp.inputs[0]); nt.links.new(rp.outputs[0], df.inputs[0])
     nt.links.new(df.outputs[0], out.inputs[0]); return mt
+
+
+def unmask_arms(P):
+    """The jeans-only suit keeps its long-sleeve delete group on the body, so short sleeves showed no forearms:
+    drop every body vertex above the waist from the suit's mask group (the top's own mask still hides the torso)."""
+    body = P['body']; rs = PP.RS(P['rig']); waist = rs['spine03'][1].z if 'spine03' in rs else 0.95
+    log('  body modifiers', [(m.name, m.type, getattr(m, 'vertex_group', '')) for m in body.modifiers], 'groups', [g.name for g in body.vertex_groups if 'lips' not in g.name][:0] or len(body.vertex_groups))
+    if not P.get('jeans_only'): return
+    for md in body.modifiers:
+        if md.type != 'MASK' or not md.vertex_group: continue
+        if 'casualsuit' not in md.vertex_group.lower(): continue
+        vg = body.vertex_groups.get(md.vertex_group)
+        if vg is None: continue
+        up = [v.index for v in body.data.vertices if (body.matrix_world @ v.co).z > waist]
+        vg.remove(up); log(f'  unmask {md.vertex_group}: {len(up)} verts above {waist:.2f}')
+
+
+def tuck_in(P, top):
+    """Pull the bottoms' waistband in under the top's hem so it never pokes through the top at the back."""
+    hem = min((top.matrix_world @ v.co).z for v in top.data.vertices)
+    for o in P['meshes']:
+        nm = o.name.lower()
+        if not any(k in nm for k in ('pants', 'casualsuit', 'jeans')) or o == top: continue
+        vg = o.vertex_groups.new(name='waistband')
+        for v in o.data.vertices:
+            z = (o.matrix_world @ v.co).z
+            if z > hem - 0.06: vg.add([v.index], min(1.0, (z - hem + 0.06) / 0.05), 'REPLACE')
+        dp = o.modifiers.new('tuckin', 'DISPLACE'); dp.strength = -0.010; dp.mid_level = 0.0; dp.vertex_group = 'waistband'
+        log(f'  tuck-in {o.name}: hem {hem:.2f}')
 
 
 def build_new(code):
@@ -71,9 +100,12 @@ def build_new(code):
             if key in nm: K.set_mat(o, K.toon_mat(o.name + '_rc', P[col]))
     B.flat_head(P)
     if P.get('tuck'): tuck(P, *P['tuck'])
+    top = None
     for o in P['meshes']:
         if any(k in o.name.lower() for k in P.get('fat', ())):
-            dp = o.modifiers.new('fat', 'DISPLACE'); dp.strength = 0.006; dp.mid_level = 0.0
+            dp = o.modifiers.new('fat', 'DISPLACE'); dp.strength = float(P.get('fat_amt', 0.006)); dp.mid_level = 0.0; top = o
+    unmask_arms(P)
+    if top is not None: tuck_in(P, top)
     hs = PP.RS(rig)['head']; h0, h1 = hs[1], hs[2]; hc = (h0 + h1) / 2; L = (h1 - h0).length
     hairs = [P['hairobj']]
     if P['hairdo'] == 'puff':
@@ -81,8 +113,6 @@ def build_new(code):
     if P['hairdo'] == 'bun':
         o = PP.blob(P['name'] + '.bun', hc + V((0, 0.105, -0.045)), (0.055, 0.045, 0.048), P['hair'], rig=rig, bone='head'); hairs.append(o)
         for h in hairs: K.set_mat(h, streak_mat(h.name + '_st', P['hair'], P['streak']))
-        nb = PP.RS(rig)['neck01'][1]   # the white top shows at the neckline
-        PP.torus(P['name'] + '.collar', nb + V((0, 0.0, -0.035)), 0.062, 0.011, P['inner'], scale=(1.05, 1.0, 0.8), rot=(math.radians(-14), 0, 0), rig=rig, bone='spine01')
     for h in hairs: h.visible_shadow = False
     P['browobj'] = B.brow_keys(P)
     log(f'built {P["name"]} (head length {L:.3f})')
