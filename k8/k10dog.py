@@ -21,7 +21,9 @@ fo = B.comp_extras(sc); fo.mute = True
 before = set(bpy.data.objects)
 bpy.ops.import_scene.gltf(filepath=os.path.join(HERE, 'assets', 'dog_shiba.glb'))
 new = [o for o in bpy.data.objects if o not in before]
-arm = next(o for o in new if o.type == 'ARMATURE'); mesh = [o for o in new if o.type == 'MESH']
+arm = next(o for o in new if o.type == 'ARMATURE')
+mesh = [o for o in new if o.type == 'MESH' and any(m.type == 'ARMATURE' for m in o.modifiers)]
+for o in [o for o in new if o.type == 'MESH' and o not in mesh]: log('drop extra mesh', o.name); bpy.data.objects.remove(o, do_unlink=True)
 for o in mesh:
     for i, s in enumerate(o.material_slots):
         nm = s.material.name.split('.')[0] if s.material else 'Main'
