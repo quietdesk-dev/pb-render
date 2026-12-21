@@ -77,7 +77,7 @@ def asset_path(frag, sub):
 
 
 # ------------------------------------------------------------------ look
-def toon_mat(name, hexcol, alpha_img=None, emit=False):
+def toon_mat(name, hexcol, alpha_img=None, emit=False, cutoff=0.35):
     """Diffuse (its colour lands in the DiffCol pass; the compositor turns DiffDir into 2 tones) or pure emission."""
     mt = bpy.data.materials.new(name); mt.use_nodes = True
     nt = mt.node_tree; nt.nodes.clear()
@@ -90,7 +90,8 @@ def toon_mat(name, hexcol, alpha_img=None, emit=False):
     if alpha_img is not None:
         tx = nt.nodes.new('ShaderNodeTexImage'); tx.image = alpha_img
         tr = nt.nodes.new('ShaderNodeBsdfTransparent'); mx = nt.nodes.new('ShaderNodeMixShader')
-        nt.links.new(tx.outputs['Alpha'], mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(sh.outputs[0], mx.inputs[2])
+        gt = nt.nodes.new('ShaderNodeMath'); gt.operation = 'GREATER_THAN'; gt.inputs[1].default_value = cutoff
+        nt.links.new(tx.outputs['Alpha'], gt.inputs[0]); nt.links.new(gt.outputs[0], mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(sh.outputs[0], mx.inputs[2])
         last = mx
     nt.links.new(last.outputs[0], out.inputs[0])
     return mt
@@ -131,7 +132,7 @@ def scene_setup(res=1.0, samples=None):
     vl.use_pass_diffuse_direct = True; vl.use_pass_diffuse_color = True; vl.use_pass_emit = True
     # sun: key light from camera-left, above
     for o in [o for o in bpy.data.objects if o.type == 'LIGHT']: bpy.data.objects.remove(o)
-    ld = bpy.data.lights.new('sun', 'SUN'); ld.energy = 1.0; ld.angle = math.radians(0.6)
+    ld = bpy.data.lights.new('sun', 'SUN'); ld.energy = math.pi; ld.angle = 0.0
     sun = bpy.data.objects.new('sun', ld); sc.collection.objects.link(sun)
     sun.rotation_euler = Euler((math.radians(52), 0, math.radians(-32)))
     sc['sun'] = sun.name
@@ -148,7 +149,7 @@ def ink_setup(sc, res):
     for ls in list(fs.linesets): fs.linesets.remove(ls)
     inkc = bpy.data.collections.get('INK') or bpy.data.collections.new('INK')
     if inkc.name not in sc.collection.children: sc.collection.children.link(inkc)
-    for name, types, th in (('outer', ('external_contour',), 3.4), ('inner', ('silhouette', 'border', 'crease', 'contour', 'material_boundary'), 2.0)):
+    for name, types, th in (('outer', ('external_contour',), 3.6), ('inner', ('silhouette', 'border', 'crease', 'contour'), 2.3)):
         ls = fs.linesets.new(name)
         ls.select_by_visibility = True; ls.visibility = 'VISIBLE'; ls.select_by_edge_types = True
         ls.select_by_collection = True; ls.collection = inkc
@@ -169,7 +170,7 @@ def comp_setup(sc):
     cr = ramp.color_ramp; cr.interpolation = 'CONSTANT'
     shade = [float(x) for x in ARGS.get('shade', '0.64,0.6,0.78').split(',')]
     cr.elements[0].position = 0.0; cr.elements[0].color = (*shade, 1)
-    cr.elements[1].position = float(ARGS.get('term', '0.16')); cr.elements[1].color = (1, 1, 1, 1)
+    cr.elements[1].position = float(ARGS.get('term', '0.26')); cr.elements[1].color = (1, 1, 1, 1)
     mul = N('CompositorNodeMixRGB'); mul.blend_type = 'MULTIPLY'; mul.inputs[0].default_value = 1
     L(rl.outputs['DiffCol'], mul.inputs[1]); L(ramp.outputs[0], mul.inputs[2])
     add = N('CompositorNodeMixRGB'); add.blend_type = 'ADD'; add.inputs[0].default_value = 1

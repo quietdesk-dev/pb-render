@@ -9,23 +9,23 @@ V = Vector
 UPD = lambda: bpy.context.view_layer.update()
 
 HERO = dict(
-    name='hero', skin='#5E3A22', lips='#4A2716', hair='#141011', brow='#120d0b', top='#F07A3A', jeans='#1F2A4A', shoe='#F4F4F2', sole='#DADADA',
+    name='hero', skin='#5E3A22', lips='#52301C', hair='#141011', brow='#120d0b', top='#F07A3A', jeans='#1F2A4A', shoe='#F4F4F2', sole='#DADADA',
     phen={"gender": 1.0, "age": 0.3, "muscle": 0.5, "weight": 0.42, "proportions": 0.5, "height": 0.42, "cupsize": 0.5, "firmness": 0.5,
           "race": {"asian": 0.0, "caucasian": 0.0, "african": 1.0}},
     clothes=["male_casualsuit02/male_casualsuit02.mhclo", "shoes05/shoes05.mhclo"], brows="eyebrow009/eyebrow009.mhclo",
-    targets=[("head-scale-vert-incr", 0.15), ("head-round", 0.3), ("l-eye-scale-incr", 0.8), ("r-eye-scale-incr", 0.8),
+    targets=[("head-scale-vert-incr", 0.15), ("head-round", 0.3), ("mouth-lowerlip-volume-decr", 0.35), ("mouth-upperlip-volume-decr", 0.3), ("l-eye-scale-incr", 0.8), ("r-eye-scale-incr", 0.8),
              ("measure-neck-circ-incr", 0.2)],
-    head_scale=1.13, curls=True)
+    head_scale=1.13, curls=True, hair_th=0.03, hair_min=0.25, hair_gamma=0.7)
 DOCTOR = dict(
-    name='doctor', skin='#B9825A', lips='#9A5E44', hair='#2A1E17', brow='#24190f', coat='#F7F8FA', shirt='#A9C8EE', tie='#2F4E8C', pants='#2B2F3A',
+    name='doctor', skin='#B9825A', lips='#A87050', hair='#2A1E17', brow='#24190f', coat='#F7F8FA', shirt='#A9C8EE', tie='#2F4E8C', pants='#2B2F3A',
     shoe='#1E1A1A', sole='#1E1A1A', glasses='#1c1c22',
     phen={"gender": 1.0, "age": 0.56, "muscle": 0.45, "weight": 0.55, "proportions": 0.5, "height": 0.6, "cupsize": 0.5, "firmness": 0.5,
           "race": {"asian": 0.35, "caucasian": 0.4, "african": 0.25}},
     clothes=["toigo_suit_with_dinner_jacket/toigo_suit_with_dinner_jacket.mhclo", "toigo_ankle_boots_male/toigo_ankle_boots_male.mhclo",
              "spamrakuen_tbm_glasses"],
     brows="eyebrow001/eyebrow001.mhclo",
-    targets=[("head-scale-vert-incr", 0.1), ("l-eye-scale-incr", 0.7), ("r-eye-scale-incr", 0.7)],
-    head_scale=1.1, curls=False)
+    targets=[("head-scale-vert-incr", 0.1), ("mouth-lowerlip-volume-decr", 0.6), ("mouth-upperlip-volume-decr", 0.5), ("head-square", 0.3), ("l-eye-scale-incr", 0.7), ("r-eye-scale-incr", 0.7)],
+    head_scale=1.1, curls=False, hair_th=0.026, hair_min=0.08, hair_gamma=1.4)
 
 
 def find_frag(name, sub='clothes'):
@@ -96,7 +96,7 @@ def assign_comps(o, info, pick):
         bmesh.ops.delete(bm, geom=[bm.faces[i] for i in dele], context='FACES'); bm.to_mesh(o.data); bm.free()
 
 
-def extend_hem(o, faces_of, length, flare=1.10, steps=4):
+def extend_hem(o, faces_of, length, flare=1.10, steps=4, front=0.0):
     """Lab coat: extrude the bottom boundary of one island straight down (rest pose), flaring a little."""
     bm = bmesh.new(); bm.from_mesh(o.data); bm.faces.ensure_lookup_table(); bm.verts.ensure_lookup_table()
     fs = set(faces_of); vs = {v for fi in fs for v in bm.faces[fi].verts}
@@ -110,6 +110,7 @@ def extend_hem(o, faces_of, length, flare=1.10, steps=4):
         k = flare ** (1 / steps)
         for v in nv:
             v.co.z -= length / steps; v.co.x = cx + (v.co.x - cx) * k; v.co.y = cy + (v.co.y - cy) * k
+            if v.co.y < cy: v.co.y -= front / steps
         edges = [g for g in r['geom'] if isinstance(g, bmesh.types.BMEdge) and g.is_boundary]
     bm.to_mesh(o.data); bm.free()
 
@@ -140,24 +141,66 @@ def bone_parent(o, rig, bone):
     UPD(); o.matrix_world = mw
 
 
+def rest_coords(body):
+    saved = [(m, m.show_viewport) for m in body.modifiers]
+    for m, _ in saved: m.show_viewport = False
+    dg = bpy.context.evaluated_depsgraph_get(); ev = body.evaluated_get(dg); me = ev.to_mesh()
+    co = [v.co.copy() for v in me.vertices]; ev.to_mesh_clear()
+    for m, s in saved: m.show_viewport = s
+    return co
+
+
 def hair_shell(P):
     body, rig = P['body'], P['rig']
     o = body_copy(body, 'scalp', P['name'] + '.hair')
     if len(o.data.vertices) < 50:
         bpy.data.objects.remove(o); o = body_copy(body, 'helper-hair', P['name'] + '.hair')
     for p in o.data.polygons: p.use_smooth = True
-    sol = o.modifiers.new('thick', 'SOLIDIFY'); sol.thickness = float(ARGS.get('hair_th', '0.016' if P['curls'] else '0.02')); sol.offset = 1.0
-    sol.use_even_offset = True; sol.use_rim = True
+    zs = [v.co.z for v in o.data.vertices]; zlo, zhi = min(zs), max(zs)
+    g = o.vertex_groups.new(name='thick'); gam = P.get('hair_gamma', 0.8)
+    for v in o.data.vertices:
+        w = max(0.0, min(1.0, (v.co.z - zlo) / (zhi - zlo))) ** gam
+        if v.co.y < -0.02 and not P['curls']: w = min(1.0, w * 1.15)      # a little lift at the front
+        g.add([v.index], w, 'REPLACE')
+    sol = o.modifiers.new('thick', 'SOLIDIFY'); sol.thickness = P.get('hair_th', 0.03); sol.offset = 1.0
+    sol.use_even_offset = True; sol.use_rim = True; sol.vertex_group = 'thick'; sol.thickness_vertex_group = P.get('hair_min', 0.12)
     if not P['curls']:
-        sm = o.modifiers.new('smooth', 'CORRECTIVE_SMOOTH'); sm.iterations = 6
+        sm = o.modifiers.new('smooth', 'SMOOTH'); sm.factor = 0.6; sm.iterations = 6
     sub = o.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 2
     if P['curls']:
         tx = bpy.data.textures.new('curls', 'VORONOI'); tx.noise_scale = float(ARGS.get('curl_size', '0.016')); tx.distance_metric = 'DISTANCE'
         tx.color_mode = 'INTENSITY'; tx.noise_intensity = 1.0
-        dp = o.modifiers.new('curl', 'DISPLACE'); dp.texture = tx; dp.texture_coords = 'LOCAL'; dp.strength = float(ARGS.get('curl_amp', '0.008')); dp.mid_level = 0.6
+        dp = o.modifiers.new('curl', 'DISPLACE'); dp.texture = tx; dp.texture_coords = 'LOCAL'; dp.strength = float(ARGS.get('curl_amp', '0.009')); dp.mid_level = 0.6
+        dp.vertex_group = 'thick'
     K.set_mat(o, K.toon_mat(o.name + '_m', P['hair']))
     bone_parent(o, rig, 'head'); K.to_ink([o])
     return o
+
+
+def face_normals(P):
+    """Cartoon face shading: blend the face's normals toward a head-sized ellipsoid (Data Transfer), so the cel line runs
+    in one clean curve across the face instead of following every real-anatomy bump."""
+    body, rig = P['body'], P['rig']; co = rest_coords(body)
+    hz = RS(rig)['head'][1].z
+    g = body.vertex_groups.new(name='k8face'); pts = []
+    for i, c in enumerate(co):
+        if c.z < hz - 0.03 or abs(c.x) > 0.13 or c.y > 0.12: continue
+        w = max(0.0, min(1.0, (c.z - (hz - 0.015)) / 0.05))
+        if w > 0: g.add([i], w, 'REPLACE')
+        if w > 0.9: pts.append(c)
+    xs = [p.x for p in pts]; ys = [p.y for p in pts]; zz = [p.z for p in pts]
+    ctr = V(((max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2 - 0.01, (max(zz) + min(zz)) / 2 - 0.01))
+    hs = V(((max(xs) - min(xs)) / 2 * 0.85, (max(ys) - min(ys)) / 2 * 0.95, (max(zz) - min(zz)) / 2 * 1.05))
+    bm = bmesh.new(); bmesh.ops.create_uvsphere(bm, u_segments=48, v_segments=32, radius=1.0)
+    for v in bm.verts: v.co = V((v.co.x * hs.x, v.co.y * hs.y, v.co.z * hs.z))
+    ell = mesh_from_bm(bm, P['name'] + '.faceball'); ell.location = ctr
+    for p in ell.data.polygons: p.use_smooth = True
+    ell.hide_render = True; ell.visible_camera = False; ell.visible_shadow = False
+    bone_parent(ell, rig, 'head')
+    dt = body.modifiers.new('facenorm', 'DATA_TRANSFER'); dt.object = ell; dt.use_object_transform = True
+    dt.use_loop_data = True; dt.data_types_loops = {'CUSTOM_NORMAL'}; dt.loop_mapping = 'POLYINTERP_NEAREST'
+    dt.vertex_group = 'k8face'; dt.mix_factor = float(ARGS.get('facemix', '0.85'))
+    log(f'  face normals: ctr {tuple(round(x, 3) for x in ctr)} half {tuple(round(x, 3) for x in hs)} verts {len(pts)}')
 
 
 def prim_mat(o, hexc, ink=True):
@@ -202,9 +245,11 @@ def tube(name, a, b, r, hexc, rig=None, bone=None):
     return o
 
 
-def blob(name, center, size, hexc, rig=None, bone=None, rot=(0, 0, 0)):
+def blob(name, center, size, hexc, rig=None, bone=None, rot=(0, 0, 0), taper=0.0):
     bm = bmesh.new(); bmesh.ops.create_uvsphere(bm, u_segments=24, v_segments=14, radius=1.0)
-    for v in bm.verts: v.co = V((v.co.x * size[0], v.co.y * size[1], v.co.z * size[2]))
+    for v in bm.verts:
+        t = 1 - taper * (1 - v.co.z) / 2
+        v.co = V((v.co.x * size[0] * t, v.co.y * size[1], v.co.z * size[2]))
     o = mesh_from_bm(bm, name)
     o.matrix_world = Matrix.Translation(center) @ Euler(rot).to_matrix().to_4x4()
     prim_mat(o, hexc)
@@ -250,7 +295,7 @@ def build(P):
         if t == 'Eyes':
             img = K.first_image(o); mt = bpy.data.materials.new(o.name + '_eye'); mt.use_nodes = True; nt = mt.node_tree; nt.nodes.clear()
             tx = nt.nodes.new('ShaderNodeTexImage'); tx.image = img; em = nt.nodes.new('ShaderNodeEmission'); em.inputs[1].default_value = 1.0
-            bc = nt.nodes.new('ShaderNodeBrightContrast'); bc.inputs[1].default_value = 0.04; bc.inputs[2].default_value = 0.35
+            bc = nt.nodes.new('ShaderNodeBrightContrast'); bc.inputs[1].default_value = 0.04; bc.inputs[2].default_value = 0.12
             tr = nt.nodes.new('ShaderNodeBsdfTransparent'); mx = nt.nodes.new('ShaderNodeMixShader'); out = nt.nodes.new('ShaderNodeOutputMaterial')
             nt.links.new(tx.outputs[0], bc.inputs[0]); nt.links.new(bc.outputs[0], em.inputs[0])
             nt.links.new(tx.outputs['Alpha'], mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(em.outputs[0], mx.inputs[2])
@@ -273,16 +318,17 @@ def build(P):
             def pick(d):
                 if d is coat: return P['coat']
                 if d['zc'] < 0.9: return P['pants']
-                if d['n'] < 0.04 * coat['n'] and d['zc'] > 1.3: return P['tie']
+                if d['w'] < 0.07 and d['zc'] > 1.45 and d['lum'] < 0.3: return P['tie']
                 if d['lum'] < 0.3: return P['coat']   # lapel facings / dark trims on the jacket -> white coat
                 return P['shirt']
             assign_comps(o, info_c, pick)
             if ARGS.get('hem', '1') == '1':
                 info2 = comp_info(o); coat2 = max((d for d in info2 if d['zc'] > 0.9), key=lambda d: d['w'] * d['n'])
-                extend_hem(o, coat2['faces'], float(ARGS.get('hem_len', '0.30')))
+                extend_hem(o, coat2['faces'], float(ARGS.get('hem_len', '0.30')), flare=float(ARGS.get('flare', '1.22')), front=float(ARGS.get('front', '0.05')))
         else:
             c = K.mean_color(K.first_image(o)); log('other mesh', o.name, c)
             K.set_mat(o, K.toon_mat(o.name + '_m', tuple(float(x) for x in c) + (1,) if c is not None else K.lin('#888888'))); K.to_ink([o])
+    face_normals(P)
     P['hairobj'] = hair_shell(P)
     pb = rig.pose.bones['head']; pb.scale = (P['head_scale'],) * 3
     return P
@@ -390,7 +436,7 @@ def arms_down(rig, out=0.10, fwd=0.04, bend=0.07, palm_in=True):
         W = S + V((sx * out, -fwd, -0.5))
         two_bone(rig, *ARM[s], W, S + V((sx * 0.05, 0.4, -0.25)))
         orient_hand(rig, s, V((sx * 0.06, -0.12, -1)), V((-sx, 0.15, 0)) if palm_in else V((0, 1, 0)))
-        curl(rig, s, 22, thumb=[5, 10, 10])
+        curl(rig, s, 14, thumb=[0, 6, 6])
 
 
 def legs_stand(rig, apart=0.10):
@@ -434,7 +480,7 @@ def hoodie_extras(P):
     # hood lying down on the upper back + a thick collar roll around the neck
     torus(P['name'] + '.hoodroll', nb + V((0, 0.012, -0.03)), 0.072, 0.024, col, scale=(1.08, 1.0, 0.9), rot=(math.radians(-24), 0, 0), rig=rig, bone='spine01')
     hb = surf(top, nb + V((0, 0, -0.1)), (0, -1, 0)) or (nb + V((0, 0.07, -0.1)))
-    blob(P['name'] + '.hood', hb + V((0, 0.03, -0.005)), (0.115, 0.045, 0.1), col, rig=rig, bone='spine01', rot=(math.radians(-12), 0, 0))
+    blob(P['name'] + '.hood', hb + V((0, 0.028, -0.03)), (0.13, 0.042, 0.12), col, rig=rig, bone='spine01', rot=(math.radians(-10), 0, 0), taper=0.45)
     # strings (white) from the collar front
     for sx in (1, -1):
         a = surf(top, nb + V((sx * 0.035, 0, -0.05)), (0, 1, 0)) or (nb + V((sx * 0.035, -0.085, -0.05)))

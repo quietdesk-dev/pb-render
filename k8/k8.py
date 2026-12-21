@@ -99,8 +99,55 @@ def med_box(H, tag='prop.box'):
     return out
 
 
+def blanket(H, top_y, hexc='#0F5A92'):
+    """A drape over the lying patient (world space): heights from raycasts down onto his meshes, smoothed, hanging at the sides."""
+    rig = H['rig']; meshes = [o for o in objs_of(rig) if o.type == 'MESH' and not o.hide_render and 'faceball' not in o.name]
+    dg = bpy.context.evaluated_depsgraph_get()
+    pts = [o.matrix_world @ v.co for o in [H['body']] for v in o.evaluated_get(dg).to_mesh().vertices]
+    H['body'].evaluated_get(dg).to_mesh_clear()
+    xc = sum(p.x for p in pts) / len(pts); ymin = min(p.y for p in pts); zbed = min(p.z for p in pts) + 0.03
+    nx, ny = 26, 40; x0, x1 = xc - 0.47, xc + 0.47; y0, y1 = ymin - 0.12, top_y
+    Z = [[zbed] * nx for _ in range(ny)]
+    for j in range(ny):
+        for i in range(nx):
+            x = x0 + (x1 - x0) * i / (nx - 1); y = y0 + (y1 - y0) * j / (ny - 1); best = zbed
+            for o in meshes:
+                mi = o.matrix_world.inverted(); org = mi @ V((x, y, 3.0)); d = (mi.to_3x3() @ V((0, 0, -1))).normalized()
+                hit, loc, n, idx = o.ray_cast(org, d, depsgraph=dg)
+                if hit: best = max(best, (o.matrix_world @ loc).z)
+            Z[j][i] = best + 0.035
+    for it in range(6):
+        Z = [[(Z[j][i] * 2 + Z[max(0, j - 1)][i] + Z[min(ny - 1, j + 1)][i] + Z[j][max(0, i - 1)] + Z[j][min(nx - 1, i + 1)]) / 6 for i in range(nx)] for j in range(ny)]
+    bm = bmesh.new(); vs = []
+    for j in range(ny):
+        row = []
+        for i in range(nx):
+            x = x0 + (x1 - x0) * i / (nx - 1); y = y0 + (y1 - y0) * j / (ny - 1); z = Z[j][i]
+            e = min(i, nx - 1 - i)
+            if e < 3: z -= (3 - e) * 0.07          # hang over the mattress sides
+            row.append(bm.verts.new((x, y, z)))
+        vs.append(row)
+    for j in range(ny - 1):
+        for i in range(nx - 1): bm.faces.new((vs[j][i], vs[j][i + 1], vs[j + 1][i + 1], vs[j + 1][i]))
+    o = PP.mesh_from_bm(bm, 'prop.blanket'); o['owner'] = rig.name
+    sol = o.modifiers.new('th', 'SOLIDIFY'); sol.thickness = 0.02; sol.offset = 1
+    sub = o.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 2
+    PP.prim_mat(o, hexc)
+    # folded white sheet band at the top edge
+    bm = bmesh.new(); vv = []
+    for k, (dy, dz) in enumerate(((-0.09, 0.012), (0.0, 0.02))):
+        y = y1 + dy; j = min(ny - 1, max(0, int((y - y0) / (y1 - y0) * (ny - 1))))
+        vv.append([bm.verts.new((x0 + (x1 - x0) * i / (nx - 1), y, Z[j][i] + dz - (max(0, 3 - min(i, nx - 1 - i)) * 0.07))) for i in range(nx)])
+    for i in range(nx - 1): bm.faces.new((vv[0][i], vv[0][i + 1], vv[1][i + 1], vv[1][i]))
+    b = PP.mesh_from_bm(bm, 'prop.sheet'); b['owner'] = rig.name
+    sol = b.modifiers.new('th', 'SOLIDIFY'); sol.thickness = 0.012; sol.offset = 1
+    sub = b.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 1
+    PP.prim_mat(b, '#F2F4F6')
+    log(f'blanket x {x0:.2f}..{x1:.2f} y {y0:.2f}..{y1:.2f} zbed {zbed:.2f}')
+
+
 def pose_lie(H):
-    rig = H['rig']; reset_pose(rig); PP.legs_stand(rig, 0.09); PP.arms_down(rig, out=0.13, fwd=-0.02)
+    rig = H['rig']; reset_pose(rig); PP.legs_stand(rig, 0.09); PP.arms_down(rig, out=0.11, fwd=-0.03)
     PP.rot(rig, 'neck01', (1, 0, 0), 12); PP.rot(rig, 'head', (1, 0, 0), 14)
     PP.rot(rig, 'neck01', (0, 0, 1), 16); PP.rot(rig, 'head', (0, 0, 1), 20)
 
@@ -117,7 +164,7 @@ def pose_doc_gesture(D):
 
 
 def scenes(H, D):
-    meta = {k: json.load(open(os.path.join(HERE, 'plates', k + '.json'))) for k in ('bed_teen_a', 'er2_b', 'kitchen2_e')}
+    meta = {k: json.load(open(os.path.join(HERE, 'plates', k + '.json'))) for k in ('bed_teen_a', 'er_adult_b', 'kitchen2_e')}
     hr, dr = H['rig'], D['rig']
     # 1. bedroom: sitting up holding the medicine box
     m = meta['bed_teen_a']; show_only([hr]); pose_sit_box(H)
@@ -128,7 +175,7 @@ def scenes(H, D):
     med_box(H); show_only([hr])
     cam = K.plate_cam(m); K.sun_from_cam(cam); R('scene_bed')
     # 2. ER: lying under the blanket (plate mid layer), doctor beside the bed gesturing to him
-    m = meta['er2_b']
+    m = meta['er_adult_b']
     for o in bpy.data.objects:
         if o.name.startswith('prop.'): o.hide_render = True
     pose_lie(H); PP.place(hr, V((0, 0, 0)), rx=-90 + float(ARGS.get('incline', '9')))
@@ -138,6 +185,9 @@ def scenes(H, D):
     show_only([hr, dr])
     for o in bpy.data.objects:
         if o.name.startswith('prop.'): o.hide_render = True
+    blanket(H, PP.world_bone(hr, 'spine02').y)
+    for o in bpy.data.objects:
+        if o.name in ('prop.blanket', 'prop.sheet'): o.hide_render = False
     cam = K.plate_cam(m); K.sun_from_cam(cam); R('scene_er')
     # 3. kitchen: standing 3/4 idle
     m = meta['kitchen2_e']; show_only([hr])
