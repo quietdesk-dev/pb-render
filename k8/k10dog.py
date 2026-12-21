@@ -104,6 +104,7 @@ if ACTION in ('walk', 'run'):
     for s_, run in segs:
         if len(run) < 10: continue   # real stance only (short dips are swing grazes)
         d = -(smp[run[-1]][s_] - smp[run[0]][s_]).dot(F); sp.append((d / ((run[-1] - run[0]) * TA / 60), len(run)))
+    sp = [(a, w) for a, w in sp if a > 0]   # a paw moving forward near the floor is a swing, not a stance
     v = sum(a * w for a, w in sp) / max(1, sum(w for a, w in sp)) if sp else 0.0
     log(f'gait speed {v:.2f} m/s from stance windows {[(round(a, 2), w) for a, w in sp]}')
 
