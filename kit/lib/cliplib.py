@@ -68,8 +68,10 @@ def cmd_add(a):
     ims = [Image.open(f).convert('RGBA') for f in files]
     infos = [alpha_info(im, kind, pxm) for im in ims]
     M = 6; ux0 = max(0, min(i[0][0] for i in infos) - M); uy0 = max(0, min(i[0][1] for i in infos) - M)
+    ox, oy = an.get('offset', [0, 0])   # K10: the PNGs are already cropped by the renderer; offset = their top-left in the full frame
     ux1 = min(ims[0].size[0], max(i[0][2] for i in infos) + M); uy1 = min(ims[0].size[1], max(i[0][3] for i in infos) + M)
-    sh = lambda p: [round(p[0] - ux0, 1), round(p[1] - uy0, 1)] + list(p[2:])
+    sh = lambda p: [round(p[0] - ux0 - ox, 1), round(p[1] - uy0 - oy, 1)] + list(p[2:])
+    shl = lambda p: [round(p[0] - ux0, 1), round(p[1] - uy0, 1)] + list(p[2:])   # alpha-found points (PNG px)
     if arg(a, '--origin'): org = [float(v) for v in arg(a, '--origin').split(',')]
     elif an.get('origin'): org = an['origin']
     elif kind == 'feet': org = infos[0][2]
@@ -79,16 +81,18 @@ def cmd_add(a):
     for k, (im, (bb, head, base)) in enumerate(zip(ims, infos)):
         q = AF[k] if k < len(AF) else {}
         nm = f'f{k:04d}.png'; im.crop((ux0, uy0, ux1, uy1)).save(os.path.join(out, nm), optimize=True)
-        fr = {'f': nm, 'box': sh([bb[0], bb[1]]) + sh([bb[2], bb[3]]), 'head': sh(q.get('head', head)), 'base': sh(q.get('base', base or org))}
+        fr = {'f': nm, 'box': shl([bb[0], bb[1]]) + shl([bb[2], bb[3]]), 'head': sh(q['head']) if q.get('head') else shl(head), 'base': sh(q['base']) if q.get('base') else (shl(base) if base else sh(org))}
         if q.get('hands'): fr['hands'] = {s: sh(v) for s, v in q['hands'].items()}
         if q.get('feet'): fr['feet'] = {s: sh(v) for s, v in q['feet'].items()}   # K9b: [x, y, planted 0/1] per foot (FOOT SLIDE)
         if q.get('org'): fr['org'] = sh(q['org'])                                   # K9b: this frame's root ground point (px)
         if q.get('root'): fr['root'] = [round(float(v), 4) for v in q['root']]      # K9b: root travel since frame 0, metres [dx right, dz toward camera]
         frames.append(fr)
     meta = {'id': cid, 'char': arg(a, '--char', '?'), 'action': arg(a, '--action', '?'), 'angle': arg(a, '--angle', 'front'), 'fps': fps, 'n': len(frames),
-            'loop': bool(an['loop']) if 'loop' in an else arg(a, '--loop', '0') == '1', 'camera': an.get('camera', 'inplace'), 'kind': kind, 'pxPerM': pxm, 'w': ux1 - ux0, 'h': uy1 - uy0, 'origin': sh(org), 'crop': [ux0, uy0], 'full': list(ims[0].size), 'plate': an.get('plate'), 'mps': an.get('mps'), 'facing': an.get('facing', arg(a, '--facing', 'front')), 'src': [os.path.basename(f) for f in files], 'frames': frames}
+            'loop': bool(an['loop']) if 'loop' in an else arg(a, '--loop', '0') == '1', 'camera': an.get('camera', 'inplace'), 'kind': kind, 'pxPerM': pxm, 'w': ux1 - ux0, 'h': uy1 - uy0, 'origin': sh(org), 'crop': [ux0 + ox, uy0 + oy], 'full': list(an.get('full', ims[0].size)), 'plate': an.get('plate'), 'mps': an.get('mps'), 'facing': an.get('facing', arg(a, '--facing', 'front')), 'src': [os.path.basename(f) for f in files], 'frames': frames}
+    for k in ('loopFrom', 'seatH', 'gaze', 'note'):   # K10 extras (CLIPS-README: clip.json extras)
+        if an.get(k) is not None: meta[k] = an[k]
     json.dump(meta, open(os.path.join(out, 'clip.json'), 'w', encoding='utf-8'), indent=1)
-    ix = load_index(LIB); ix['clips'][cid] = {k: meta[k] for k in ('char', 'action', 'angle', 'fps', 'n', 'loop', 'kind', 'pxPerM', 'w', 'h', 'mps', 'facing')}; save_index(LIB, ix)
+    ix = load_index(LIB); ix['clips'][cid] = {k: meta.get(k) for k in ('char', 'action', 'angle', 'fps', 'n', 'loop', 'loopFrom', 'kind', 'seatH', 'camera', 'plate', 'pxPerM', 'w', 'h', 'mps', 'facing', 'gaze')}; save_index(LIB, ix)
     print(f'ADDED {cid}: {len(frames)} frame(s) {meta["w"]}x{meta["h"]} -> {out}')
 
 

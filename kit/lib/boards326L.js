@@ -7,7 +7,7 @@ const { sin, cos, max, min, PI } = Math;
 const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
 
 export const medBox = (col, tag) => (g) => { g.lineWidth = 0.8; g.strokeStyle = INK; g.fillStyle = col; rr(g, -6, -17, 12, 18, 1.2); g.fill(); g.stroke();
-  g.fillStyle = '#FFFFFF'; rr(g, -4.8, -15.6, 9.6, 5.4, 0.8); g.fill(); fitText(g, tag, 0, -12.9, 8.6, 3.6, { col: '#10182E' });
+  g.fillStyle = '#FFFFFF'; rr(g, -4.8, -15.6, 9.6, 5.4, 0.8); g.fill(); g.fillStyle = '#10182E'; g.font = `900 ${tag.length > 6 ? 1.5 : 2.2}px Arial`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(tag, 0, -12.9, 8.6);
   g.fillStyle = 'rgba(255,255,255,0.92)'; g.beginPath(); g.arc(0, -5.5, 2.6, 0, 7); g.fill(); g.fillStyle = col; g.fillRect(-0.7, -7.5, 1.4, 4); g.fillRect(-2, -6.2, 4, 1.4); };
 export const cup = (g) => { g.lineWidth = 0.7; g.strokeStyle = INK; g.fillStyle = '#F2F6FA'; g.beginPath(); g.moveTo(-3.4, -10); g.lineTo(3.4, -10); g.lineTo(2.8, 2); g.lineTo(-2.8, 2); g.closePath(); g.fill(); g.stroke(); g.fillStyle = 'rgba(90,170,240,0.55)'; g.fillRect(-3, -6, 6, 7.6); };
 

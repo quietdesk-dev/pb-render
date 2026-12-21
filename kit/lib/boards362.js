@@ -33,7 +33,7 @@ export function driftBoard(g, u, o = {}) {
 }
 
 export const headsetBox = (g) => { g.lineWidth = 0.8; g.strokeStyle = INK; g.fillStyle = '#F4F6FA'; rr(g, -14, -20, 28, 18, 1.5); g.fill(); g.stroke();
-  g.fillStyle = '#1A1E2A'; rr(g, -9, -15, 18, 8, 3); g.fill(); g.fillStyle = '#4AA8F0'; g.fillRect(-14, -5, 28, 2.4); fitText(g, 'VR', 8, -16.6, 7, 3, { col: '#1A1E2A' }); };
+  g.fillStyle = '#1A1E2A'; rr(g, -9, -15, 18, 8, 3); g.fill(); g.fillStyle = '#4AA8F0'; g.fillRect(-14, -5, 28, 2.4); g.fillStyle = '#1A1E2A'; g.font = '900 2.6px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('VR', 8, -17.2); };
 export const towel = (g) => { g.lineWidth = 0.7; g.strokeStyle = INK; g.fillStyle = '#F2F2F6'; g.beginPath(); g.moveTo(-5, -4); g.quadraticCurveTo(0, -7, 5, -4); g.lineTo(6, 6); g.quadraticCurveTo(0, 9, -6, 6); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#C83A4A'; g.beginPath(); g.arc(1, 1, 2.4, 0, 7); g.fill(); };
 // the worn headset, drawn over the face: cx, cy = head centre (px), r = head radius (px), f = 1 / -1 facing
 export function headset(g, cx, cy, r, f = 1) { g.save(); g.translate(cx, cy); g.scale(f, 1); g.lineJoin = 'round'; g.lineWidth = max(3, r * 0.06); g.strokeStyle = INK;
