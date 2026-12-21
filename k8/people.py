@@ -414,7 +414,9 @@ def hand_frame(rig, s, rest=False):
 
 def orient_hand(rig, s, fdir, palm):
     f0, p0 = hand_frame(rig, s)
-    f1 = V(fdir).normalized(); p1 = V(palm); p1 = (p1 - f1 * p1.dot(f1)).normalized()
+    f1 = V(fdir).normalized(); p1 = V(palm); p1 = (p1 - f1 * p1.dot(f1))
+    if p1.length < 0.05: p1 = p0 - f1 * p0.dot(f1)   # palm (nearly) along the finger direction: keep the current palm, never a collapsed frame
+    p1 = p1.normalized()
     A = Matrix((f0, p0, f0.cross(p0))).transposed(); B = Matrix((f1, p1, f1.cross(p1))).transposed()
     Rd = B @ A.inverted()
     pb = rig.pose.bones[f'wrist.{s}']; UPD(); R = pb.matrix.to_3x3().normalized()

@@ -79,22 +79,15 @@ def unmask_arms(P):
 
 
 def tuck_in(P, top):
-    """Pull the bottoms in only where the top covers them (a short ray out along the normal hits the top), so the
-    waistband never pokes through the top and nothing below the hem moves."""
-    from mathutils.bvhtree import BVHTree
-    dg = bpy.context.evaluated_depsgraph_get(); bt = BVHTree.FromObject(top, dg)
-    tinv = top.matrix_world.inverted(); cx = PP.RS(P['rig'])['spine03'][1].x
-    for o in P['meshes']:
-        nm = o.name.lower()
-        if not any(k in nm for k in ('pants', 'jeans')) or o == top: continue
-        dead = []
-        for v in o.data.vertices:
-            pw = o.matrix_world @ v.co; nw = (o.matrix_world.to_3x3() @ v.normal).normalized()
-            hit = bt.ray_cast(tinv @ (pw - nw * 0.002), (tinv.to_3x3() @ nw).normalized(), 0.05)
-            if hit[0] is not None and abs((top.matrix_world @ hit[0]).x - cx) < 0.2: dead.append(v.index)   # torso only, never a sleeve
-        bm = bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table()
-        bmesh.ops.delete(bm, geom=[bm.verts[i] for i in dead], context='VERTS'); bm.to_mesh(o.data); bm.free(); n = len(dead)
-        log(f'  tuck-in {o.name}: {n} covered verts removed')
+    """Push the top's lower band (hem up to 14 cm) out a little more so the bottoms' waistband never pokes through it
+    (removing or pulling in the waistband opened skin gaps instead)."""
+    hem = min((top.matrix_world @ v.co).z for v in top.data.vertices)
+    vg = top.vertex_groups.new(name='hemband')
+    for v in top.data.vertices:
+        z = (top.matrix_world @ v.co).z
+        if z < hem + 0.14: vg.add([v.index], max(0.0, min(1.0, (hem + 0.14 - z) / 0.06)), 'REPLACE')
+    dp = top.modifiers.new('hemfat', 'DISPLACE'); dp.strength = 0.010; dp.mid_level = 0.0; dp.vertex_group = 'hemband'
+    log(f'  hem band out on {top.name}: hem {hem:.2f}')
 
 
 def build_new(code):
@@ -363,7 +356,9 @@ def a_doc_explain():
     to_pat = (pat - gp).normalized()
     f1, p1 = to_pat, UP; f2, p2 = (to_pat - UP * 0.15).normalized(), -UP
     sideh = to_pat.cross(UP).normalized(); f3, p3 = (to_pat + sideh * 0.25).normalized(), (UP + to_pat * 0.35).normalized()
-    fd = f1.lerp(f2, u2).lerp(f3, u3); pv = p1.lerp(p2, u2).lerp(p3, u3)
+    fd = f1.lerp(f2, u2).lerp(f3, u3)
+    # the palm turns over through the side (a plain lerp UP -> -UP passes through zero and collapsed the hand frame = stretched fingers)
+    pv = (p1.lerp(p2, u2) + sideh * math.sin(math.pi * u2)).lerp(p3, u3)
     ik('R', palm_to_wrist(gp, fd), 1.0, fd, pv)
     fing('R', base=-6 * (1 - u2) - 6 * u3, perf={2: -26 * u2, 3: 75 * u2, 4: 80 * u2, 5: 80 * u2, 1: 35 * u2}, live=3.0); fing('L')
     act([(-9, pat), (0.55 * T, pat + X.Lf * 0.1 + UP * 0.1), (0.7 * T, pat)], w_head=0.9, blinks=(0.9, 0.58 * T), raise_=0.45, tilt=1.8, nods=(0.75, 0.75 * T))
@@ -432,8 +427,10 @@ def a_lie():
         S0 = wb(f'upperarm01.{s}')
         ik(s, palm_to_wrist(p, fd), 1.0, fd, -UP, pole=S0 + X.Lf * sx * 0.45 - X.axis * 0.15)
         fing(s, base=14, live=2.5)
-    ce = X.cam.matrix_world.translation.copy(); up_ = hcw() + X.axis * 0.6 + UP * 1.2
-    act([(-9, up_), (0.35 * T, ce), (0.75 * T, up_)], w_head=0.55, lag=0.18, blinks=(0.2 * T, 0.6 * T), lid=0.12, worry=0.55, tilt=1.0)
+    # lying: the head may only roll on the pillow (turn about the body axis), never lift off it -> gaze points flattened onto the plane across the body
+    hc = hcw(); ce = X.cam.matrix_world.translation.copy(); ce = ce - X.axis * (ce - hc).dot(X.axis)
+    up_ = hc + UP * 1.2 + X.axis * 0.05
+    act([(-9, up_), (0.35 * T, ce), (0.75 * T, up_)], w_head=0.4, lag=0.18, blinks=(0.2 * T, 0.6 * T), lid=0.12, worry=0.55, tilt=0.6)
 
 
 def a_bedsit():
