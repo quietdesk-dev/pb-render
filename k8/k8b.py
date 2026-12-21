@@ -567,8 +567,8 @@ def act_hero1(pl, Hr, t):
     t0 = pl.Tw + pl.Ttr + (pl.s1 - pl.s0)          # seated from here
     ahead = V((pl.WE.x, pl.WE.y, 0)) + fw * 2.5 + V((0, 0, 1.2))
     floor = V((pl.Hs.x, pl.Hs.y, 0)) + fs * 1.3
-    keys = [(-9, ahead), (pl.Tw - 0.3, seat + V((0.25, -0.1, 0))), (pl.Tw + 0.2, floor), (t0 - 0.2, floor + V((0, 0, 0.9))),
-            (t0 + 0.45, V((0.9, 1.6, 1.3))), (t0 + 0.85, V((-1.2, 1.4, 1.2))), (t0 + 1.25, floor + V((0, 0, -0.2)))]
+    keys = [(-9, ahead), (pl.Tw - 0.32, seat + V((0.25, -0.25, 0))), (pl.Tw - 0.02, floor), (t0 - 0.2, floor + V((0, 0, 0.9))),
+            (t0 + 0.45, V((pl.Hs.x + 1.1, pl.Hs.y - 1.6, 1.25))), (t0 + 0.85, V((pl.Hs.x - 1.5, pl.Hs.y - 0.9, 1.15))), (t0 + 1.25, floor + V((0, 0, -0.2)))]
     act(hr, Hr, keys, t, w_head=0.75, blinks=(pl.Tw - 0.32, pl.Tw + 0.25, t0 + 0.47, t0 + 0.87, t0 + 1.3),
         lid_keys=[(-9, 0.0), (pl.Tw - 0.3, 0.25), (pl.Tw + 0.4, 0.1), (t0 + 0.4, 0.0), (t0 + 1.25, 0.35)],
         brow_w=[(-9, 0.15), (t0 + 1.2, 0.7)], brow_r=[(-9, 0.0), (t0 + 0.4, 0.35), (t0 + 1.2, 0.0)], tilt=2.0, nods=(t0 + 1.3,))
@@ -592,20 +592,21 @@ def pose_shot2(pl, Hr, Dr, clips, t, LIE):
         brow_r=[(-9, 0.2), (0.5, 0.55), (1.1, 0.2), (2.9, 0.6), (3.4, 0.25)], brow_w=[(-9, 0.0)], tilt=1.8, nods=(0.75, 1.3, 3.0, 3.55))
     # doctor hands: 3 explaining gestures with the near hand (present palm-up -> index points at the monitor -> open palm toward him)
     sd = pl.gside; Mi = dr.matrix_world.inverted(); S0 = PP.H(dr, f'upperarm01.{sd}'); sx = 1 if sd == 'L' else -1
-    G1 = pl.gest; G2 = pl.gest + V((-0.08, 0.14, 0.07)); G3 = pl.gest + V((0.04, -0.04, 0.03))
-    gp = key_pt([(-9, G1), (1.55, G2), (2.55, G3)], t, 0.35) + V((0.025 * math.sin(2 * math.pi * t / 1.3), 0.0, 0.03 * math.sin(2 * math.pi * t / 0.95)))
+    G1 = pl.gest; G2 = pl.gest + V((0.04, -0.02, -0.05)); G3 = pl.gest + V((0.05, -0.04, -0.07))
+    gp = key_pt([(-9, G1), (1.55, G2), (2.55, G3)], t, 0.35) + V((0.025 * math.sin(2 * math.pi * t / 1.3), 0.0, 0.02 * math.sin(2 * math.pi * t / 0.95) - 0.01))
     gw = ss((t - 0.1) / 0.45)
     if gw > 0:
         PP.two_bone(dr, *PP.ARM[sd], PP.H(dr, f'wrist.{sd}').lerp(Mi @ gp, gw), S0 + V((sx * 0.3, 0.3, -0.3)))
         to_pat = (pl.pat_chest + V((0, 0, 0.08)) - gp).normalized(); to_mon = (mon - gp).normalized()
         f1, p1 = to_pat, V((0, 0, 1))
-        f2, p2 = to_mon, (to_pat.cross(V((0, 0, 1))) * -sx).normalized()
-        f3, p3 = (to_pat + V((0, 0, 0.5))).normalized(), -to_pat
+        f2, p2 = (to_pat + V((0, 0, -0.15))).normalized(), V((0, 0, -1))
+        sideh = to_pat.cross(V((0, 0, 1))).normalized()
+        f3, p3 = (to_pat + sideh * 0.25).normalized(), (V((0, 0, 1)) + to_pat * 0.35).normalized()
         u2, u3 = ss((t - 1.55) / 0.3) * (1 - ss((t - 2.55) / 0.3)), ss((t - 2.55) / 0.3)
         fd = f1.lerp(f2, u2).lerp(f3, u3); pv = p1.lerp(p2, u2).lerp(p3, u3)
         tw = 0.15 * math.sin(2 * math.pi * t / 1.1); fd = (fd + pv * tw).normalized()
         PP.orient_hand(dr, sd, Mi.to_3x3() @ fd, Mi.to_3x3() @ pv)
-        fingers(dr, sd, base=-6 * (1 - u2), per={2: -16 * u2, 3: 60 * u2, 4: 70 * u2, 5: 70 * u2, 1: 30 * u2}, t=t, live=4.0)
+        fingers(dr, sd, base=-6 * (1 - u2) - 6 * u3, per={2: -26 * u2, 3: 75 * u2, 4: 80 * u2, 5: 80 * u2, 1: 35 * u2}, t=t, live=3.0)
     # patient: propped on the pillow, worried brows; eyes to the doctor first, head follows; follows the pointing to the monitor
     for n, mb in LIE['basis'].items(): hr.pose.bones[n].matrix_basis = mb
     hr.matrix_world = LIE['mw']; UPD()
@@ -706,7 +707,9 @@ def blanket(Hr, hexc, y_foot=None):
     sol = b.modifiers.new('th', 'SOLIDIFY'); sol.thickness = 0.014; sol.offset = 1
     sub = b.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 2
     PP.prim_mat(b, ARGS.get('fold_col', '#E8EEF4'))
-    for q in (o, b): q.pass_index = 1
+    for q, hx in ((o, hexc), (b, ARGS.get('fold_col', '#E8EEF4'))):
+        q.pass_index = 1
+        if ARGS.get('blanket_flat', '1') == '1': K.set_mat(q, K.toon_mat(q.name + '_flat', hx, emit=True))
     log(f'blanket: x {x0:.2f}..{x1:.2f} y {y0:.2f}..{y1:.2f} bed z {zbed:.2f}')
     return [o, b]
 
