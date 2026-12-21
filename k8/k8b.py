@@ -336,6 +336,9 @@ def plan_shots(Hr, Dr, clips, metas):
     ids = min(range(len(zs)), key=lambda i: max(zs[i]))
     pl.tds = ids / 30
     pl.yaw_w = math.atan2(0, 1) - math.atan2(dW.y, dW.x)
+    pl.wdir = float(ARGS.get('walk_dir', '-1'))
+    if pl.wdir < 0: pl.yaw_w += math.pi
+    pl.yaw_w = math.atan2(math.sin(pl.yaw_w), math.cos(pl.yaw_w))
     log(f'walk: {len(W)} fr, {TW:.2f}s, stride {dW.length:.2f} m/cycle ({dW.length / TW:.2f} m/s), floor fix {pl.dzw * 100:.1f} cm, double support at {pl.tds:.2f}s')
     # --- sit: trim, hip heights, seat target
     hz = [p['hip'].z for p in S]; h0 = hz[0]; hend = min(hz)
@@ -343,20 +346,20 @@ def plan_shots(Hr, Dr, clips, metas):
     i1 = next((i for i, z in enumerate(hz) if z <= hend + 0.006), len(hz) - 1); i1 = min(len(hz) - 1, i1 + 8)
     pl.s0, pl.s1 = i0 / 30, i1 / 30; pl.h0, pl.hend = S[i0]['hip'].z, S[i1]['hip'].z
     m1 = metas['bed']; seat = K.plate_pt(m1, 'seat')
-    pl.Hs = V((float(ARGS.get('seat_x', '-0.30')), seat.y + float(ARGS.get('seat_back', '0.14')), 0.0))
-    pl.yaw_s = math.radians(float(ARGS.get('sit_yaw', '38')))
+    pl.Hs = V((float(ARGS.get('seat_x', '-0.45')), seat.y + float(ARGS.get('seat_back', '0.14')), 0.0))
+    pl.yaw_s = math.radians(float(ARGS.get('sit_yaw', '-30')))
     dS = S[i1]['hip'] - S[i0]['hip']; dS.z = 0
     pl.R0 = pl.Hs.copy(); pl.R0.z = 0; pl.R0 -= Matrix.Rotation(pl.yaw_s, 3, 'Z') @ dS
     pe = sample(S, pl.s1); set_pose(hr, pe, pe['hip'].z, (0, 0), 0)
     hipj = min(wpos(hr, 'upperleg01.L').z, wpos(hr, 'upperleg01.R').z)
     butt = hipj - float(ARGS.get('butt_below_hip', '0.09'))
-    pl.dz = seat.z + 0.012 - butt; pl.Hs.z = pl.hend + pl.dz
+    pl.dz = seat.z - float(ARGS.get('sink', '0.03')) + 0.012 - butt; pl.Hs.z = pl.hend + pl.dz
     log(f'seat: hip joints {hipj:.2f}, buttocks ~{butt:.2f} m in the clip -> raise {pl.dz * 100:.1f} cm; hip target {pl.Hs.z:.2f} m')
     log(f'sit: {pl.s1 - pl.s0:.2f}s used of {(len(S) - 1) / 30:.2f}s, hip {pl.h0:.2f}->{pl.hend:.2f} m, backward {dS.length:.2f} m')
     # --- timing
-    pl.Tw = float(ARGS.get('walk_s', '0.85')); pl.Ttr = float(ARGS.get('turn_s', '0.6')); pl.Thold = float(ARGS.get('hold_s', '0.7'))
+    pl.Tw = float(ARGS.get('walk_s', '0.55')); pl.Ttr = float(ARGS.get('turn_s', '0.6')); pl.Thold = float(ARGS.get('hold_s', '0.7'))
     k = math.ceil((pl.Tw - pl.tds) / TW); pl.tc_end = pl.tds + max(0, k) * TW
-    pl.WE = pl.R0 - V((float(ARGS.get('turn_slide', '0.12')), 0, 0))
+    pl.WE = pl.R0 - V((float(ARGS.get('turn_slide', '0.12')) * pl.wdir, 0, 0))
     pl.T1 = pl.Tw + pl.Ttr + (pl.s1 - pl.s0) + pl.Thold
     pl.N1 = int(round(pl.T1 * FPS))
     # pins
@@ -365,13 +368,32 @@ def plan_shots(Hr, Dr, clips, metas):
     sp = sample(S, pl.s0); set_pose(hr, sp, sp['hip'].z + pl.dzw, (pl.R0.x, pl.R0.y), pl.yaw_s)
     pl.pinS = {s: wpos(hr, f'foot.{s}') for s in 'LR'}
     for s in 'LR': pl.pinW[s].z = ankle0; pl.pinS[s].z = ankle0
-    back = min('LR', key=lambda s: pl.pinW[s].x)     # the trailing foot steps first
+    # seated feet: shins near vertical under the knees; the stand spot moves so the feet never slide
+    Pend = sample(S, pl.s1); set_pose(hr, Pend, pl.Hs.z, (pl.Hs.x, pl.Hs.y), pl.yaw_s)
+    fw = V((math.sin(pl.yaw_s), -math.cos(pl.yaw_s), 0)); hc = (wpos(hr, 'upperleg01.L') + wpos(hr, 'upperleg01.R')) / 2
+    F = {}
+    for s in 'LR':
+        hj = wpos(hr, f'upperleg01.{s}'); kn = wpos(hr, f'lowerleg01.{s}'); ft = wpos(hr, f'foot.{s}')
+        Lt, Ls = (kn - hj).length, (ft - kn).length
+        dzk = hj.z - (ankle0 + Ls * 0.97); reach = math.sqrt(max(0.0, Lt * Lt - dzk * dzk)) + float(ARGS.get('shin_fwd', '0.04'))
+        sd = hj - hc; sd.z = 0
+        q = hj + fw * reach + sd * 0.6; q.z = ankle0; F[s] = q
+        log(f'  seated leg {s}: thigh {Lt:.2f} shin {Ls:.2f}, hip joint z {hj.z:.2f}, thigh slope {math.degrees(math.asin(max(-1, min(1, dzk / Lt)))):.0f} deg, feet {reach:.2f} m ahead')
+    dl = (F['L'] + F['R'] - pl.pinS['L'] - pl.pinS['R']) / 2; dl.z = 0
+    pl.R0 = pl.R0 + dl; pl.delta = dl; pl.pinS = F
+    pl.WE = pl.R0 - V((float(ARGS.get('turn_slide', '0.12')) * pl.wdir, 0, 0))
+    set_pose(hr, walk_pose(pl, W, pl.Tw), *walk_place(pl, W, pl.Tw))
+    pl.pinW = {s: wpos(hr, f'foot.{s}') for s in 'LR'}
+    for s in 'LR': pl.pinW[s].z = ankle0
+    log(f'stand spot {pl.R0.x:.2f},{pl.R0.y:.2f} (moved {dl.length * 100:.0f} cm for the seated feet); walk end {pl.WE.x:.2f}; seat hip {pl.Hs.x:.2f},{pl.Hs.y:.2f},{pl.Hs.z:.2f}')
+    back = (min if pl.wdir > 0 else max)('LR', key=lambda s: pl.pinW[s].x)     # the trailing foot steps first
     pl.order = [back, 'R' if back == 'L' else 'L']
     log(f'shot1: walk {pl.Tw:.2f}s + turn {pl.Ttr:.2f}s + sit {pl.s1 - pl.s0:.2f}s + hold {pl.Thold:.2f}s = {pl.T1:.2f}s ({pl.N1} frames)')
     # --- shot 2 (ER)
     m2 = metas['er']; pl.T2 = NF / FPS - pl.T1
     pl.doc_feet = K.plate_pt(m2, 'docFeet'); pl.doc_feet.z = 0; pl.doc_feet.x += float(ARGS.get('doc_dx', '0.05'))
-    pl.pat_head = K.plate_pt(m2, 'head')
+    pl.pat_head = K.plate_pt(m2, 'head'); pl.pat_chest = K.plate_pt(m2, 'chest')
+    c = m2['cam']['pos']; pl.cam2 = V((c[0], -c[2], c[1]))
     to = pl.pat_head - pl.doc_feet; pl.yaw_d = math.atan2(to.y, to.x) - math.atan2(-1, 0) + math.radians(float(ARGS.get('doc_turn', '-12')))
     pl.tc0 = float(ARGS.get('talk_t0', '0.4'))
     dr = Dr['rig']; ank_d = rig_data(dr)['rest']['foot.L'].translation.z
@@ -383,6 +405,10 @@ def plan_shots(Hr, Dr, clips, metas):
     pl.dzd = ank_d - min(fz)
     drift = max((max((a - fxy[s][0]).xy.length for a in fxy[s])) for s in 'LR')
     pl.pin_doc = drift < 0.06
+    p0 = T[int(pl.tc0 * 30)]; set_pose(dr, p0, p0['hip'].z, (pl.doc_feet.x, pl.doc_feet.y), pl.yaw_d)
+    pl.gside = min('LR', key=lambda s: (wpos(dr, f'upperarm01.{s}') - pl.pat_head).length)
+    pl.gest = V(tuple(float(x) for x in ARGS.get('gest', '-0.38,1.88,1.04').split(',')))
+    log(f'doctor gesture arm {pl.gside}, hand at {tuple(round(x, 2) for x in pl.gest)}')
     log(f'talk: {len(T) / 30:.2f}s clip, foot drift {drift * 100:.1f} cm -> pin feet {pl.pin_doc}, floor fix {pl.dzd * 100:.1f} cm')
     meshes(True)
     log(f'shot2: {pl.T2:.2f}s; lids bones: {rig_data(hr)["lids"]}')
@@ -424,7 +450,7 @@ def pose_shot1(pl, Hr, clips, t):
         p = sample(S, c)
         prog = max(0.0, min(1.0, (pl.h0 - p['hip'].z) / max(1e-3, pl.h0 - pl.hend)))
         d = p['hip'] - sample(S, pl.s0)['hip']; d.z = 0; d = Matrix.Rotation(pl.yaw_s, 3, 'Z') @ d
-        set_pose(hr, p, p['hip'].z + pl.dzw * (1 - prog) + pl.dz * prog, (pl.R0.x + d.x, pl.R0.y + d.y), pl.yaw_s)
+        set_pose(hr, p, p['hip'].z + pl.dzw * (1 - prog) + pl.dz * prog, (pl.R0.x + d.x - pl.delta.x * prog, pl.R0.y + d.y - pl.delta.y * prog), pl.yaw_s)
         for s in 'LR': foot_ik(hr, s, pl.pinS[s], pl.yaw_s)
         return 'sit'
     th = c - pl.s1; Pend = sample(S, pl.s1)
@@ -452,12 +478,23 @@ def pose_shot2(pl, Hr, Dr, clips, t, LIE):
             set_pose(dr, p, p['hip'].z + pl.dzd, (pl.doc_feet.x + d.x, pl.doc_feet.y + d.y), pl.yaw_d)
         for s in 'LR': foot_ik(dr, s, pl.pinD[s], pl.yaw_d)
     look_at(dr, pl.pat_head + V((0, 0, 0.05)), w=0.95, parts=(('neck01', 0.35), ('head', 0.65)), eyes=True)
+    # the near hand: open palm presenting toward the patient, low (under the wall monitor), small talking beats
+    gw = ss((t - 0.15) / 0.5); sd = pl.gside
+    if gw > 0:
+        G = pl.gest + V((0.03 * math.sin(2 * math.pi * t / 1.5), 0.0, 0.03 * math.sin(2 * math.pi * t / 1.05)))
+        Mi = dr.matrix_world.inverted(); S0 = PP.H(dr, f'upperarm01.{sd}'); sx = 1 if sd == 'L' else -1
+        tgt = PP.H(dr, f'wrist.{sd}').lerp(Mi @ G, gw)
+        PP.two_bone(dr, *PP.ARM[sd], tgt, S0 + V((sx * 0.3, 0.3, -0.3)))
+        fd = (pl.pat_chest + V((0, 0, 0.08)) - G).normalized()
+        PP.orient_hand(dr, sd, Mi.to_3x3() @ fd, Mi.to_3x3() @ V((0, 0, 1)))
     lids(dr, blink_amt(t, (0.9, 2.7)))
     # patient: lying pose (stored), turns the head on the pillow to the doctor, blinks
     for n, mb in LIE['basis'].items(): hr.pose.bones[n].matrix_basis = mb
     hr.matrix_world = LIE['mw']; UPD()
-    w = ss((t - 0.35) / 0.6)
-    look_at(hr, PP.world_bone(dr, 'head') + V((0, 0, 0.04)), w=w, parts=(('neck01', 0.3), ('head', 0.6)), maxdeg=55)
+    w = 0.45 + 0.55 * ss((t - 0.35) / 0.6)
+    dh = PP.world_bone(dr, 'head') + V((0, 0, 0.04))
+    look_at(hr, dh.lerp(pl.cam2, float(ARGS.get('face_cam', '0.45'))), w=w, parts=(('neck01', 0.3), ('head', 0.6)), maxdeg=60, eyes=False)
+    look_at(hr, dh, w=1.0, parts=(), eyes=True)
     lids(hr, blink_amt(t, (1.5, 3.1)))
 
 
@@ -465,17 +502,37 @@ def pose_shot2(pl, Hr, Dr, clips, t, LIE):
 def pose_lie(Hr, m2):
     hr = Hr['rig']; reset_pose(hr); PP.legs_stand(hr, 0.09); PP.arms_down(hr, out=0.11, fwd=-0.03)
     PP.rot(hr, 'neck01', (1, 0, 0), 6)
-    ls = float(ARGS.get('lie_scale', '0.95')); inc = -90 + float(ARGS.get('incline', '9'))
+    ls = float(ARGS.get('lie_scale', '0.95')); inc = -90 + float(ARGS.get('incline', '24'))
     PP.place(hr, V((0, 0, 0)), rx=inc, s=ls); hc = PP.head_center(hr)
-    PP.place(hr, K.plate_pt(m2, 'head') - hc + V((0, 0.05, -0.01)), rx=inc, s=ls)
+    loc = K.plate_pt(m2, 'head') - hc + V((0, 0.05, -0.01)); PP.place(hr, loc, rx=inc, s=ls)
+    meshes(True); UPD(); dg = bpy.context.evaluated_depsgraph_get(); bo = Hr['body']; me = bo.evaluated_get(dg).to_mesh()
+    hy = PP.head_center(hr).y; pts = [(bo.matrix_world @ v.co).z for v in me.vertices if (bo.matrix_world @ v.co).y < hy - 0.45]
+    bo.evaluated_get(dg).to_mesh_clear(); meshes(False)
+    if pts:
+        sh = float(ARGS.get('lie_bed_z', '0.65')) - min(pts); loc.z += sh; PP.place(hr, loc, rx=inc, s=ls)
+        log(f'lying: incline {inc + 90:.0f} deg, body lowest {min(pts):.2f} -> shift {sh * 100:.1f} cm, head z {PP.head_center(hr).z:.2f}')
     return {'basis': {pb.name: pb.matrix_basis.copy() for pb in hr.pose.bones}, 'mw': hr.matrix_world.copy()}
+
+
+def pillow(Hr):
+    hr = Hr['rig']; I = math.radians(float(ARGS.get('incline', '24'))); th = float(ARGS.get('pillow_th', '0.2'))
+    n = V((0, math.sin(I), -math.cos(I))); c = PP.head_center(hr) + n * (0.1 + th / 2)
+    bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0)
+    for v in bm.verts: v.co = V((v.co.x * 0.56, v.co.y * 0.38, v.co.z * th))
+    o = PP.mesh_from_bm(bm, 'prop.pillow')
+    o.rotation_euler = (I, 0, 0); o.location = c
+    bv = o.modifiers.new('bv', 'BEVEL'); bv.width = 0.05; bv.segments = 3
+    sub = o.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 2
+    PP.prim_mat(o, ARGS.get('pillow_col', '#EEF2F6')); o.pass_index = 1
+    log(f'pillow at {tuple(round(x, 2) for x in c)}')
+    return o
 
 
 def blanket(Hr, hexc, y_foot=None):
     rig = Hr['rig']; dg = bpy.context.evaluated_depsgraph_get()
     body = Hr['body']; me = body.evaluated_get(dg).to_mesh(); pts = [body.matrix_world @ v.co for v in me.vertices]; body.evaluated_get(dg).to_mesh_clear()
     xc = sum(p.x for p in pts) / len(pts); ymin = min(p.y for p in pts); zbed = min(p.z for p in pts) + 0.02
-    top_y = PP.world_bone(rig, 'neck01').y - float(ARGS.get('blanket_neck', '0.025'))
+    top_y = PP.world_bone(rig, 'neck01').y - float(ARGS.get('blanket_neck', '0.06'))
     hits = [o for o in objs_of(rig) if o.type == 'MESH' and not o.hide_render and 'faceball' not in o.name]
     nx, ny = 30, 60; half = float(ARGS.get('blanket_half', '0.45')); x0, x1 = xc - half, xc + half; y0, y1 = (y_foot if y_foot is not None else ymin - 0.16), top_y
     Z = [[zbed] * nx for _ in range(ny)]
@@ -613,10 +670,11 @@ else:
     log(f'RETARGET {time.time() - t1:.1f}s')
     pl = plan_shots(Hr, Dr, clips, metas)
     m2 = metas['er']; meshes(False); LIE = pose_lie(Hr, m2); meshes(True)
+    pl.pat_head = PP.head_center(hr); PIL = pillow(Hr)
     for o in objs_of(hr):
         if o.type == 'MESH': o.pass_index = 1
     bed_end = K.plate_pt(m2, 'bedEdge'); blk = blanket(Hr, ARGS.get('blanket_col', '#2C6FA8'), y_foot=bed_end.y + 0.06)
-    cam1 = K.plate_cam(metas['bed']); cam2 = K.plate_cam(m2)
+    cam1 = K.plate_cam(metas['bed']); cam2 = K.plate_cam(m2); sc.camera = cam1
     a, b = (int(x) for x in WHAT.split('-'))
     frames = list(range(a, min(b, NF), STEP))
     # skate / contact summary over the whole shot 1 (feet on the floor)
@@ -629,6 +687,13 @@ else:
             if q.z < ank + 0.02 and s in prev and prev[s][0].z < ank + 0.02 and prev[s][1] == ph:
                 slide[ph] = max(slide[ph], (q - prev[s][0]).xy.length)
             prev[s] = (q, ph)
+    from bpy_extras.object_utils import world_to_camera_view as w2c
+    ux, uy = [], []
+    for f in range(0, pl.N1, 2):
+        pose_shot1(pl, Hr, clips, f / FPS)
+        for n in ('head', 'wrist.L', 'wrist.R', 'finger3-3.L', 'finger3-3.R', 'foot.L', 'foot.R', 'lowerarm01.L', 'lowerarm01.R'):
+            q = w2c(sc, cam1, hr.matrix_world @ hr.pose.bones[n].tail); ux.append(q.x); uy.append(q.y)
+    log(f'shot1 framing (bones, 0..1): x {min(ux):.3f}..{max(ux):.3f}, y {min(uy):.3f}..{max(uy):.3f}')
     log('planted-foot max slide per frame (cm): ' + ', '.join(f'{k} {v * 100:.1f}' for k, v in slide.items()) + f'; lowest ankle vs floor {lowz * 100:.1f} cm')
     meshes(True)
     for f in frames:
@@ -640,7 +705,7 @@ else:
                 if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
         else:
             pose_shot2(pl, Hr, Dr, clips, (f - pl.N1) / FPS, LIE); meshes(True)
-            vis = [o for o in objs_of(hr) + objs_of(dr) if not ('shoe' in o.name.lower() and o in objs_of(hr))] + blk
+            vis = [o for o in objs_of(hr) + objs_of(dr) if not ('shoe' in o.name.lower() and o in objs_of(hr))] + blk + [PIL]
             visible(vis); sc.camera = cam2; K.sun_from_cam(cam2); fo.mute = False
         sc.frame_current = f
         R(f'{LOOK}_{f:04d}')
