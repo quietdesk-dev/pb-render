@@ -106,6 +106,21 @@ def tuck_in(P, top):
     log(f'  hem band out on {top.name}: hem {hem:.2f}')
 
 
+def lengthen(P, top, L_):
+    """Hang the top's hem lower and slim the waistband under it, so no gap opens at the back when the hips tilt."""
+    h0 = min((top.matrix_world @ v.co).z for v in top.data.vertices)
+    for v in top.data.vertices:
+        z = (top.matrix_world @ v.co).z
+        if z < h0 + 0.12: v.co.z -= L_ * (1 - (z - h0) / 0.12)
+    for o in P['meshes']:
+        if 'casualsuit' not in o.name.lower(): continue
+        vg = o.vertex_groups.new(name='waistband')
+        for v in o.data.vertices:
+            z = (o.matrix_world @ v.co).z
+            if z > h0 - L_ + 0.02: vg.add([v.index], min(1.0, (z - h0 + L_ - 0.02) / 0.03), 'REPLACE')
+        dp = o.modifiers.new('waistin', 'DISPLACE'); dp.strength = -0.014; dp.mid_level = 0.0; dp.vertex_group = 'waistband'
+
+
 def build_new(code):
     D = NEW[code]; P = dict(D); P['flat_skin'] = True; P['facemix'] = 1.0
     P = PP.build(P); rig = P['rig']; rig['head_scale'] = P['head_scale']
@@ -120,18 +135,7 @@ def build_new(code):
         if any(k in o.name.lower() for k in P.get('fat', ())):
             dp = o.modifiers.new('fat', 'DISPLACE'); dp.strength = float(P.get('fat_amt', 0.006)); dp.mid_level = 0.0; top = o
     unmask_arms(P)
-    if top is not None and P.get('longer'):
-        h0 = min((top.matrix_world @ v.co).z for v in top.data.vertices); L_ = P['longer']
-        for v in top.data.vertices:
-            z = (top.matrix_world @ v.co).z
-            if z < h0 + 0.12: v.co.z -= L_ * (1 - (z - h0) / 0.12)
-        for o in P['meshes']:
-            if 'casualsuit' not in o.name.lower(): continue
-            vg = o.vertex_groups.new(name='waistband')
-            for v in o.data.vertices:
-                z = (o.matrix_world @ v.co).z
-                if z > h0 - L_ + 0.02: vg.add([v.index], min(1.0, (z - h0 + L_ - 0.02) / 0.03), 'REPLACE')
-            dp = o.modifiers.new('waistin', 'DISPLACE'); dp.strength = -0.014; dp.mid_level = 0.0; dp.vertex_group = 'waistband'
+    if top is not None and P.get('longer'): lengthen(P, top, P['longer'])
     if top is not None: tuck_in(P, top)
     hs = PP.RS(rig)['head']; h0, h1 = hs[1], hs[2]; hc = (h0 + h1) / 2; L = (h1 - h0).length
     hairs = [P['hairobj']]
@@ -192,6 +196,8 @@ def build_char(code):
     if not PART.startswith('still:') and SP.clip(PART)['act'] == 'laugh': PP.EXTRA_T[:] = [('mouth-angles-up', 1.0), ('mouth-scale-horiz-incr', 0.6)]
     P = B.build('hero') if code == 'g' else B.build('doctor') if code == 'dr' else build_new(code)
     if code == 'dr': bake_pockets(P)
+    if code == 'g':
+        top = next(o for o in P['meshes'] if 'sweater' in o.name.lower()); lengthen(P, top, 0.05); tuck_in(P, top)
     # heads are flat emission, so the smoothed face normals only made false ink lines (cheek / forehead): ink the real shape
     md = P['body'].modifiers.get('facenorm')
     if md: P['body'].modifiers.remove(md); log('  facenorm removed')
@@ -304,9 +310,9 @@ def measure_thighs():
     log(f'thigh tops {[(k, round(v, 3)) for k, v in X.thigh.items()]}')
 
 
-def seat_hands(th=None):
-    """Upright seat, palms resting ON the thighs (never sunk into the cloth)."""
-    B.seated_settle(X.rig, 1.0, 0.0, th)
+def seat_hands(th=None, settle=True):
+    """Upright seat, palms resting ON the thighs (never sunk into the cloth). settle=False: only the hands (after the act bent the spine)."""
+    if settle: B.seated_settle(X.rig, 1.0, 0.0, th)
     for s, sx in (('L', 1), ('R', -1)):
         a, b = wb(f'upperleg01.{s}'), wb(f'lowerleg01.{s}'); d = (b - a).normalized(); n = (UP - d * d.z).normalized()
         off = getattr(X, 'thigh', {}).get(s, 0.09)

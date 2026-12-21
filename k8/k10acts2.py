@@ -52,7 +52,7 @@ MAKE['phone_call'] = lambda: [box('prop.phone', (0.072, 0.15, 0.010), phone_c(),
 def a_point():
     u = X.u; T = X.Tp; w = win(u, 0.35, T - 0.55, 0.45, 0.5); S0 = wb('upperarm01.R')
     tg = S0 + X.F * 0.52 + X.Lf * 0.10 + UP * (0.03 + 0.012 * per(u, 1.3)); fd = (X.F + UP * 0.05).normalized()
-    ik('R', palm_to_wrist(tg, fd), w, fd, (-UP * 0.8 + X.Lf * 0.6)); fing('R', base=0, perf={3: 75 * w, 4: 80 * w, 5: 80 * w, 1: 35 * w}, live=1.5); fing('L')
+    ik('R', palm_to_wrist(tg, fd), w, fd, (-UP * 0.8 + X.Lf * 0.6)); fing('R', base=0, perf={2: -8 * w, 3: 108 * w, 4: 112 * w, 5: 112 * w, 1: 50 * w}, live=1.5); fing('L')
     far = tg + X.F * 1.5
     act([(-9, far), (0.55 * T, g_face() - UP * 0.1 - X.Lf * 0.8), (0.75 * T, far)], w_head=0.75, blinks=(0.2 * T, 0.57 * T), raise_=0.6)
 
@@ -60,8 +60,8 @@ def a_point():
 def a_hold_head():
     u = X.u; T = X.Tp
     rotw('spine03', X.Lf, 6); rotw('spine01', X.F, 2.5 * per(u, 0.35))
-    fd = (X.Lf * 0.85 + UP * 0.35).normalized()
-    ik('R', palm_to_wrist(hcw() + X.F * (X.mouth_fwd + 0.012) + UP * 0.045 + X.Lf * 0.01, fd), 1.0, fd, -X.F, pole=wb('upperarm01.R') - UP * 0.25 + X.F * 0.3 - X.Lf * 0.35)
+    fd = (X.Lf * 0.95 + UP * 0.12).normalized()
+    ik('R', palm_to_wrist(hcw() + X.F * (X.mouth_fwd + 0.016) + UP * 0.004 - X.Lf * 0.01, fd), 1.0, fd, -X.F, pole=wb('upperarm01.R') - UP * 0.25 + X.F * 0.3 - X.Lf * 0.35)
     fing('R', base=6, live=1.5); fing('L')
     act([(-9, g_down()), (0.5 * T, g_down() + X.F * 0.5), (0.8 * T, g_down())], w_head=0.35, blinks=(0.2 * T,), lid=0.6, worry=1.0, tilt=3.5)
 
@@ -108,7 +108,7 @@ def a_cough():
     u = X.u; T = X.Tp; c = max(pulse(u, 0.55, 0.85), pulse(u, 0.95, 1.25), 0.8 * pulse(u, 1.45, 1.75)); w = win(u, 0.2, 2.2, 0.35, 0.45)
     rotw('spine03', X.Lf, 5 * w + 9 * c); rotw('spine01', X.Lf, 3 * w + 6 * c)
     fd = (X.Lf + UP * 0.3).normalized()
-    ik('R', hcw() + X.F * (X.mouth_fwd + 0.05) + X.Lf * 0.17 - UP * 0.10, w, fd, (-X.F - UP * 0.3), pole=wb('upperarm01.R') + X.F * 0.7 + UP * 0.12 - X.Lf * 0.1); fing('R', base=45 * w, live=1.5); fing('L')
+    ik('R', wb('upperarm01.L') + X.F * 0.15 - X.Lf * 0.04 + UP * 0.05, w, fd, (-X.F - UP * 0.3), pole=wb('upperarm01.R') + X.F * 0.8 + UP * 0.22 + X.Lf * 0.05); fing('R', base=75 * w, live=1.5); fing('L')
     act([(-9, g_face()), (0.15, g_down() + X.F * 0.5), (0.85 * T, g_face())], w_head=0.5, blinks=(0.9 * T,), lid=0.95 * win(u, 0.4, 2.0, 0.15, 0.2), worry=0.8)
 
 
@@ -147,7 +147,7 @@ def a_cook():
 def a_spray():
     u = X.u; T = X.Tp; w = win(u, 0.3, T - 0.5, 0.4, 0.45); rotw('spine03', X.Lf, -5 * w); S0 = wb('upperarm01.R')
     p = S0 + X.F * 0.46 + X.Lf * (0.08 + 0.07 * per(u, 0.7)) - UP * 0.04; fd = (X.F * 0.9 + UP * 0.25).normalized()
-    ik('R', palm_to_wrist(p, fd), w, fd, X.Lf); fing('R', base=48 * w, perf={2: -28 * w, 1: -15 * w}, live=1.5); fing('L')
+    ik('R', palm_to_wrist(p, fd), w, fd, X.Lf); fing('R', base=82 * w, perf={2: -45 * w, 1: -35 * w}, live=1.5); fing('L')
     act([(-9, g_face()), (0.2 * T, p + X.F * 0.8), (0.85 * T, g_face())], w_head=0.75, blinks=(0.15 * T, 0.8 * T), lid=0.25 * w, raise_=0.2, worry=0.35 * w)
 
 
@@ -285,7 +285,7 @@ def a_splits():
 
 # ---------------- off the ground
 def pre_hang(t, u):
-    zb = 2.25; S = (wb('upperarm01.L') + wb('upperarm01.R')) / 2; slide(zb - 0.50 - S.z)
+    zb = 2.25; S = (wb('upperarm01.L') + wb('upperarm01.R')) / 2; slide(zb - 0.585 - S.z)
     for s, sg in (('L', 1), ('R', -1)): rotw(f'lowerleg01.{s}', X.Lf, 14 + 5 * per(u, 0.6, sg)); rotw(f'foot.{s}', X.Lf, 32)
     c = V((X.root_w.x, X.root_w.y, zb)); X.rig.matrix_world = Matrix.Translation(c) @ Matrix.Rotation(math.radians(3.5 * per(u, 0.4)), 4, X.F) @ Matrix.Translation(-c) @ X.rig.matrix_world; UPD(); X.bar = c
 
@@ -296,7 +296,7 @@ PRE['hang'] = pre_hang
 def a_hang():
     u = X.u; T = X.Tp
     for s, sx in (('R', -1), ('L', 1)):
-        fd = (UP * 0.9 + X.F * 0.15).normalized(); ik(s, palm_to_wrist(X.bar + X.Lf * sx * 0.24, fd, 0.08), 1.0, fd, X.F, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.5 + UP * 0.2); fing(s, base=72, perf={1: -30}, live=0.6)
+        fd = (UP * 0.9 + X.F * 0.15).normalized(); ik(s, palm_to_wrist(X.bar + X.Lf * sx * 0.21, fd, 0.08), 1.0, fd, X.F, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.5 + UP * 0.2); fing(s, base=105, perf={1: -50}, live=0.6)
     act([(-9, g_cam()), (0.35 * T, X.bar + X.F * 0.4), (0.65 * T, g_cam() - UP * 1.5)], w_head=0.45, blinks=(0.3 * T, 0.8 * T), worry=0.7, lid=0.15)
 
 
@@ -313,7 +313,7 @@ PRE['stuck_window'] = pre_stuck
 def a_stuck_window():
     u = X.u; T = X.Tp; rotw('spine03', X.Lf, -10); rotw('spine01', X.Lf, -8)
     for s, sx, ph in (('R', -1, 0.0), ('L', 1, 2.0)):
-        S0 = wb(f'upperarm01.{s}'); p = S0 + X.F * 0.42 + X.Lf * sx * (0.10 + 0.05 * per(u, 1.3, ph)) - UP * (0.04 - 0.10 * per(u, 1.3, ph)); fd = (X.F + UP * 0.25 * per(u, 1.3, ph)).normalized()
+        S0 = wb(f'upperarm01.{s}'); p = S0 + X.F * 0.42 + X.Lf * sx * (0.17 + 0.05 * per(u, 1.3, ph)) - UP * (0.12 - 0.08 * per(u, 1.3, ph)); fd = (X.F + UP * 0.25 * per(u, 1.3, ph)).normalized()
         ik(s, palm_to_wrist(p, fd), 1.0, fd, -UP, pole=S0 + X.Lf * sx * 0.5 - UP * 0.2); fing(s, base=2, live=6)
     act([(-9, g_face()), (0.35 * T, g_face() - X.Lf * 0.9), (0.7 * T, g_face())], w_head=0.9, blinks=(0.3 * T, 0.75 * T), worry=0.9, raise_=0.5)
 
@@ -328,7 +328,7 @@ def a_hold_leg():
 
 
 def a_sit_phone():
-    seat_hands(); u = X.u; T = X.Tp; rotw('spine01', X.Lf, 6); ch = wb('spine01')
+    seat_hands(); u = X.u; T = X.Tp; rotw('spine01', X.Lf, 6); seat_hands(settle=False); ch = wb('spine01')
     p = ch + X.F * 0.31 - UP * 0.09 - X.Lf * 0.03 + UP * 0.004 * per(u, 0.6); n = (-X.F * 0.75 + UP * 0.65).normalized(); fd = (X.Lf * 0.6 + X.F * 0.35 + UP * 0.55).normalized()
     ik('R', palm_to_wrist(p, fd), 1.0, fd, n); fing('R', base=20, perf={1: 14 * per(u, 1.4)}, live=1)
     act([(-9, p), (0.6 * T, g_face()), (0.75 * T, p)], w_head=0.7, blinks=(0.3 * T, 0.62 * T), tilt=1.5, lid=0.12)
@@ -379,7 +379,7 @@ MAKE['laptop'] = mk_laptop
 
 
 def a_sleep_sit():
-    u = X.u; seat_hands(); br = per(u, 0.3); rotw('spine05', X.Lf, 5); rotw('spine03', X.Lf, 8 + 1.2 * br); rotw('spine01', X.Lf, 6); rotw('neck01', X.Lf, 14); rotw('head', X.Lf, 12 + 1.0 * br); rotw('head', X.F, -7)
+    u = X.u; seat_hands(); br = per(u, 0.3); rotw('spine05', X.Lf, 5); rotw('spine03', X.Lf, 8 + 1.2 * br); rotw('spine01', X.Lf, 6); rotw('neck01', X.Lf, 14); rotw('head', X.Lf, 12 + 1.0 * br); rotw('head', X.F, -7); seat_hands(settle=False)
     B.lids(X.rig, 1.0); B.brows(X.P, 0.0, 0.1)
     if 'jaw' in X.rig.pose.bones: rotw('jaw', X.Lf, 3)
 
@@ -410,10 +410,10 @@ def pre_bike(t, u):
 PRE['ride_bike'] = pre_bike
 
 
-def bars(f, z, half=0.2, base=60):
+def bars(f, z, half=0.2, base=100):
     c = V((X.root_w.x, X.root_w.y, z)) + X.F * f
     for s, sx in (('R', -1), ('L', 1)):
-        fd = (X.F * 0.9 - UP * 0.25).normalized(); ik(s, palm_to_wrist(c + X.Lf * sx * half + UP * 0.02, fd), 1.0, fd, -UP, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.35 - UP * 0.35 - X.F * 0.1); fing(s, base=base, perf={1: -20}, live=0.8)
+        fd = (X.F * 0.9 - UP * 0.25).normalized(); ik(s, palm_to_wrist(c + X.Lf * sx * half + UP * 0.02, fd), 1.0, fd, -UP, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.35 - UP * 0.35 - X.F * 0.1); fing(s, base=base, perf={1: -45}, live=0.8)
 
 
 def a_ride_bike():
@@ -450,7 +450,7 @@ def a_run():
 def a_push_cart():
     rotw('spine03', X.Lf, 6); r = wb('root')
     for s, sx in (('R', -1), ('L', 1)):
-        p = V((r.x, r.y, 1.02)) + X.F * 0.44 + X.Lf * sx * 0.19; fd = (X.F * 0.9 - UP * 0.2).normalized(); ik(s, palm_to_wrist(p, fd), 1.0, fd, -UP); fing(s, base=58, perf={1: -20}, live=0.8)
+        p = V((r.x, r.y, 1.02)) + X.F * 0.44 + X.Lf * sx * 0.19; fd = (X.F * 0.9 - UP * 0.2).normalized(); ik(s, palm_to_wrist(p, fd), 1.0, fd, -UP); fing(s, base=100, perf={1: -45}, live=0.8)
     act([(-9, g_face() - UP * 0.15)], w_head=0.6, blinks=(0.4,), raise_=0.2)
 
 
@@ -463,8 +463,8 @@ def a_crutches():
     else: q = (ph - st) / (1 - st); dx, lz = 0.06 - L / 2 + L * ss(q), 0.07 * math.sin(math.pi * q)
     d = {}
     for s, sx in (('R', -1), ('L', 1)):
-        S0 = wb(f'upperarm01.{s}'); top = S0 - UP * 0.10 + X.Lf * sx * 0.045 - X.F * 0.01; tip = V((r.x, r.y, 0.012 + lz)) + X.F * dx + X.Lf * sx * 0.27
-        ax = (top - tip).normalized(); grip = top - ax * 0.42; fd = (X.F * 0.85 - UP * 0.45).normalized()
+        S0 = wb(f'upperarm01.{s}'); top = S0 - UP * 0.19 + X.Lf * sx * 0.085 - X.F * 0.02; tip = V((r.x, r.y, 0.012 + lz)) + X.F * dx + X.Lf * sx * 0.30
+        ax = (top - tip).normalized(); grip = top - ax * 0.36; fd = (X.F * 0.85 - UP * 0.45).normalized()
         ik(s, palm_to_wrist(grip + X.Lf * sx * 0.012, fd, 0.07), 1.0, fd, -X.Lf * sx, pole=S0 - X.F * 0.4 - UP * 0.1 + X.Lf * sx * 0.1); fing(s, base=66, perf={1: -25}, live=0.6); d[s] = (tip.copy(), top.copy())
     CRUT[k] = d
     act([(-9, g_face() - UP * 0.5)], w_head=0.6, blinks=(0.4,), worry=0.6)
@@ -478,7 +478,7 @@ def mk_crutches():
         def cyl(a, b, rad):
             d = b - a; M = Matrix.Translation((a + b) / 2) @ d.to_track_quat('Z', 'Y').to_matrix().to_4x4()
             bmesh.ops.create_cone(bm, cap_ends=True, segments=12, radius1=rad, radius2=rad, depth=d.length, matrix=M)
-        cyl(V((0, 0, 0)), V((0, 0, 0.42)), 0.013); cyl(V((0, 0, ln - 0.42)) + V((0, -0.035, 0)), V((0, 0.035, ln - 0.42)), 0.014); cyl(V((0, -0.06, ln)), V((0, 0.06, ln)), 0.020)
+        cyl(V((0, 0, 0)), V((0, 0, 0.42)), 0.013); cyl(V((0, -0.035, ln - 0.36)), V((0, 0.035, ln - 0.36)), 0.014); cyl(V((0, -0.05, ln)), V((0, 0.05, ln)), 0.017)
         for y in (0.035, -0.035): cyl(V((0, 0, 0.42)), V((0, y, 0.52)), 0.010); cyl(V((0, y, 0.52)), V((0, y, ln - 0.01)), 0.010)
         o = PP.mesh_from_bm(bm, f'prop.crutch.{s}'); PP.prim_mat(o, '#B9BEC6'); X.crob[s] = o; out.append(o)
     pl_crutches(0); return out
