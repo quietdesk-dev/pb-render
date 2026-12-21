@@ -6,6 +6,7 @@ import k8lib as K
 from k8lib import log, lin, ARGS
 
 V = Vector
+EXTRA_T = []   # per-clip extra face targets (e.g. a grin)
 UPD = lambda: bpy.context.view_layer.update()
 
 HERO = dict(
@@ -276,7 +277,7 @@ def torus(name, center, R, r, hexc, scale=(1, 1, 1), rot=(0, 0, 0), rig=None, bo
 def build(P):
     m = K.mpfb()
     info = {"name": P['name'], "phenotype": P['phen'], "eyes": "high-poly/high-poly.mhclo", "eyebrows": P['brows'],
-            "targets": [{"target": t, "value": v} for t, v in P['targets']],
+            "targets": [{"target": t, "value": v} for t, v in P['targets'] + EXTRA_T],
             "clothes": [f for f in (find_frag(c) for c in P['clothes']) if f]}
     rig, body, meshes = K.human(info)
     P.update(rig=rig, body=body, meshes=meshes)

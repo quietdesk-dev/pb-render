@@ -130,6 +130,7 @@ def build_new(code):
 
 
 def build_char(code):
+    if not PART.startswith('still:') and SP.clip(PART)['act'] == 'laugh': PP.EXTRA_T[:] = [('mouth-angles-up', 1.0), ('mouth-scale-horiz-incr', 0.6)]
     P = B.build('hero') if code == 'g' else B.build('doctor') if code == 'dr' else build_new(code)
     # heads are flat emission, so the smoothed face normals only made false ink lines (cheek / forehead): ink the real shape
     md = P['body'].modifiers.get('facenorm')
@@ -215,8 +216,8 @@ def a_laugh():
     rotw('spine03', X.Lf, 13 - 15 * back + 2.0 * sh); rotw('spine01', X.Lf, 7 - 9 * back + 2.5 * sh)
     bl = wb('spine04'); pr = bl + X.F * (X.belly_fwd + 0.03) - X.Lf * 0.02 + UP * 0.02; fr = (X.Lf + X.F * 0.15 - UP * 0.2).normalized()
     ik('R', palm_to_wrist(pr, fr), 1.0, fr, -X.F, pole=wb('upperarm01.R') - X.Lf * 0.5 - UP * 0.3 - X.F * 0.1); fing('R', base=12, live=2); fing('L', base=8, live=5)
-    if 'jaw' in X.rig.pose.bones: rotw('jaw', X.Lf, -(11 + 5 * sh))
-    act([(-9, g_face() - UP * 0.35), (0.5 * T, g_face() + UP * 0.55), (0.85 * T, g_face() - UP * 0.35)], w_head=0.8, lid=0.62, raise_=0.6, tilt=3.0)
+    if 'jaw' in X.rig.pose.bones: rotw('jaw', X.Lf, 13 + 5 * sh)
+    act([(-9, g_face() - UP * 0.35), (0.5 * T, g_face() + UP * 0.55), (0.85 * T, g_face() - UP * 0.35)], w_head=0.7, lid=0.85, raise_=0.8, tilt=3.0)
 
 
 def a_stand():
@@ -232,8 +233,8 @@ def measure_thighs():
     """How far the cloth stands above the hip-knee line where the palm rests (ray casts on the seated pose, meshes visible)."""
     X.thigh = {}
     for s in 'LR':
-        a, b = wb(f'upperleg01.{s}'), wb(f'lowerleg01.{s}'); best = 0.07
-        for t in (THIGH_A - 0.12, THIGH_A, THIGH_A + 0.14, THIGH_A + 0.26):
+        a, b = wb(f'upperleg01.{s}'), wb(f'lowerleg01.{s}'); best = 0.05
+        for t in (THIGH_A - 0.03, THIGH_A, THIGH_A + 0.06):
             q = a.lerp(b, t)
             for o in X.P['meshes']:
                 if not any(k in o.name.lower() for k in ('casualsuit', 'pants', 'suit')): continue   # the legs' cloth only, never a sleeve or the chest
@@ -249,7 +250,7 @@ def seat_hands(th=None):
     for s, sx in (('L', 1), ('R', -1)):
         a, b = wb(f'upperleg01.{s}'), wb(f'lowerleg01.{s}'); d = (b - a).normalized(); n = (UP - d * d.z).normalized()
         off = getattr(X, 'thigh', {}).get(s, 0.09)
-        palm = a.lerp(b, THIGH_A) + UP * (off + 0.03) + d * 0.006 * per(X.u, 0.3, sx)
+        palm = a.lerp(b, THIGH_A) + UP * (off + 0.022) + d * 0.006 * per(X.u, 0.3, sx)
         fd = (d - X.Lf * sx * 0.18).normalized()
         ik(s, palm_to_wrist(palm, fd) + n * 0.012, 1.0, fd, -n, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.35 - X.F * 0.25 - UP * 0.2)
         fing(s, base=-4, live=3.0)
@@ -323,7 +324,7 @@ def a_eat():
     ik('R', palm_to_wrist(p, fd), 1.0, fd, pm, pole=wb('upperarm01.R') - UP * 0.6 + X.F * 0.15 - X.Lf * 0.2); fing('R', base=40, perf={1: -15}, live=1.5)
     if 'jaw' in X.rig.pose.bones:
         chew = (0.5 + 0.5 * per(u, 3.2)) * win(u, 1.0, T - 0.3, 0.2, 0.25) + 0.6 * bite
-        rotw('jaw', X.Lf, -7 * chew)
+        rotw('jaw', X.Lf, 7 * chew)
     rotw('neck01', X.Lf, 5 * w)
     act([(-9, g_hand()), (0.45 * T, g_face()), (0.8 * T, g_hand())], w_head=0.45, blinks=(0.4 * T, 0.9 * T), raise_=0.2)
 
@@ -605,6 +606,8 @@ def setup_lie(inc):
     for o in hide: o.hide_render = True
     B.ARGS['blanket_drop'] = '0' if X.c.get('plate') else '1'
     X.props = B.blanket(X.P, X.c.get('blanket', '#DDE3EA')) + [B.pillow(X.P)]
+    if inc >= 45 and not X.c.get('plate'):   # the turned-down fold would stick out past the hanging sides
+        for o in [o for o in X.props if o.name.startswith('prop.fold')]: X.props.remove(o); bpy.data.objects.remove(o, do_unlink=True)
     for o in X.props: o.pass_index = 0
     # hands rest ON the blanket (bedsit: on the thighs) / on the chest above the blanket line (lying)
     dg = bpy.context.evaluated_depsgraph_get(); blk = X.props[0]
@@ -876,6 +879,17 @@ else:
     bl = PP.world_bone(rig, 'spine04'); s3 = PP.surf(body, bl + fw * 0.4, -fw); X.belly_fwd = (s3 - bl).dot(fw) if s3 else 0.14
     log(f'measures: face half {X.face_half:.3f}, mouth fwd {X.mouth_fwd:.3f}, belly fwd {X.belly_fwd:.3f}')
     if X.base == 'seat': measure_thighs()
+    if c['act'] == 'laugh':   # a dark mouth + upper teeth just inside the lips (hidden while the mouth is shut)
+        gi = body.vertex_groups['lips'].index; ev = body.evaluated_get(bpy.context.evaluated_depsgraph_get()); em = ev.to_mesh()
+        lp = [body.matrix_world @ v.co for v in em.vertices if any(g.group == gi and g.weight > 0.5 for g in v.groups)]; ev.to_mesh_clear()
+        lc = sum(lp, V()) / len(lp); lf = max(p.dot(fw) for p in lp); lc += fw * (lf - lc.dot(fw)); yw = math.atan2(fw.x, -fw.y)
+        mc = PP.blob('prop.mouth', lc - fw * 0.032 - UP * 0.008, (0.026, 0.014, 0.022), '#3A1512', rig=rig, bone='jaw', rot=(0, 0, yw))
+        th = PP.blob('prop.teeth', lc - fw * 0.022 + UP * 0.003, (0.021, 0.010, 0.006), '#F4F2EC', rig=rig, bone='head', rot=(0, 0, yw))
+        for o in (mc, th):
+            for col in list(o.users_collection):
+                if 'ink' in col.name.lower(): col.objects.unlink(o)
+            if not o.users_collection: bpy.context.scene.collection.objects.link(o)
+        X.props += [mc, th]; log(f'mouth at {[round(x, 3) for x in lc]}')
     if c['act'] == 'vr':
         hb_ = PP.world_bone(rig, 'head'); ht = PP.world_bone(rig, 'head', True); hcc = (hb_ + ht) / 2
         eo = next(o for o in P['meshes'] if any(k in o.name.lower() for k in ('high-poly', 'low-poly', 'eyes')) and 'brow' not in o.name.lower())
