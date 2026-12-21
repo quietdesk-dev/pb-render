@@ -9,14 +9,14 @@ import * as B from '../lib/boards362.js';
 const ANG = ['living_w', 'bed_teen_a', 'living_c', 'living_b', 'kitchen_e', 'er2_a', 'street_a', 'yard_a'];
 const X = await S0('s362-played-vr', ANG);
 const { sin, cos, max, min, PI, abs, hypot } = Math;
-const CL = { G_vr: 'k9s_hero_stand', G_hold_up: 'k9s_hero_stand', G_hold_hand: 'k9s_hero_stand', G_sit: 'k9s_hero_sitbox', DR_doc_treat: 'k9s_hero_stand', G_carry: 'k9s_walk' };
-const HEADSET_OVERLAY = true;   // false when the vr clip is rendered WITH the headset
+const CL = { G_vr: 'g_vr_34', G_hold_up: 'g_hold_up_front', G_hold_hand: 'g_hold_hand_34', G_sit: 'g_sit_34', DR_doc_treat: 'dr_doc_treat_34', G_carry: 'g_carry_side' };
+const HEADSET_OVERLAY = false;   // false when the vr clip is rendered WITH the headset
 const C = await useClips(X, [...new Set(Object.values(CL))]);
 const cm = (fn, id) => (g, t) => { const s = C.meta(CL[id]).pxPerM / 100; g.save(); g.scale(s, s); fn(g, t); g.restore(); };
 const ss2 = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };
 export default function spec() {
   const { w, L0 } = X, END = X.dur;
-  const cc = (x, y, z) => [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z];
+  const cc = (x, y, z0) => { const z = max(z0, 0.67); return [min(max(x, 540 / z), 1620 - 540 / z), min(max(y, 960 / z), 2880 - 960 / z), z]; };
   const camOn = (P, t0, t1, hpx, o = {}) => { const [hx, hy, r] = P.headAt(t0 + 0.05), z = hpx / (2 * r), x = hx + (o.dx || 0) * r, y = hy + (o.dy ?? 1.6) * r; return X.KC(t0, [[t0, ...cc(x, y, z * 0.97)], [t1, ...cc(x, y, z * 0.97 * (o.k ?? 1.05))]]); };
   const camTwo = (P, Q, t0, t1, o = {}) => { const [ax, ay, ar] = P.headAt(t0 + 0.05), [bx, by, br] = Q.headAt(t0 + 0.05), z = min(o.zmax ?? 2, 1080 / (abs(ax - bx) + 5 * max(ar, br))), x = (ax + bx) / 2 + (o.dx || 0), y = (ay + by) / 2 + (o.dy ?? 1.8) * max(ar, br);
     return X.KC(t0, [[t0, ...cc(x, y, z * 0.97)], [t1, ...cc(x, y, z * 0.97 * (o.k ?? 1.04))]]); };
