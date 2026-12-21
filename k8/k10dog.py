@@ -101,6 +101,13 @@ if ACTION in ('walk', 'run'):
     sp.sort(); v = sp[len(sp) // 2] if sp else 0.0
     log(f'gait speed {v:.2f} m/s from {len(sp)} planted samples (spread {sp[len(sp)//5] if sp else 0:.2f}..{sp[4*len(sp)//5] if sp else 0:.2f})')
 
+# camera like k10 (D 4.5 m, camera height 1.0 m, look at 0.4 m), ppm at the body floor point
+D = 4.5; cam = K.camera((0, -D, 1.0), (0, 0, 0.4), lens=50); W, Hh = 2400, 2400; bpy.context.view_layer.update()
+fdir = -(cam.matrix_world.to_3x3().col[2]); depth = (V((0, 0, 0)) - cam.location).dot(fdir)
+cam.data.lens = 18.0 / ((Hh / 2) / (PPM * depth)); sc.camera = cam; sc.render.resolution_x, sc.render.resolution_y = W, Hh; K.sun_from_cam(cam)
+proj = lambda P: (lambda q: [q.x * W, (1 - q.y) * Hh])(w2c(sc, cam, P))
+ppm0 = (Hh / 2) / math.tan(cam.data.angle_y / 2) / depth
+
 
 def travel(t): return F * v * t
 
