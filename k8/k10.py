@@ -73,22 +73,27 @@ def unmask_arms(P):
         if 'casualsuit' not in md.vertex_group.lower(): continue
         vg = body.vertex_groups.get(md.vertex_group)
         if vg is None: continue
-        up = [v.index for v in body.data.vertices if (body.matrix_world @ v.co).z > waist]
-        vg.remove(up); log(f'  unmask {md.vertex_group}: {len(up)} verts above {waist:.2f}')
+        armg = {g.index for g in body.vertex_groups if any(k in g.name.lower() for k in ('upperarm', 'lowerarm', 'wrist', 'hand', 'finger', 'metacarpal'))}
+        up = [v.index for v in body.data.vertices if (body.matrix_world @ v.co).z > waist and sum(g.weight for g in v.groups if g.group in armg) > 0.5]
+        vg.remove(up); log(f'  unmask {md.vertex_group}: {len(up)} arm verts')
 
 
 def tuck_in(P, top):
-    """Pull the bottoms' waistband in under the top's hem so it never pokes through the top at the back."""
-    hem = min((top.matrix_world @ v.co).z for v in top.data.vertices)
+    """Pull the bottoms in only where the top covers them (a short ray out along the normal hits the top), so the
+    waistband never pokes through the top and nothing below the hem moves."""
+    from mathutils.bvhtree import BVHTree
+    dg = bpy.context.evaluated_depsgraph_get(); bt = BVHTree.FromObject(top, dg)
+    tinv = top.matrix_world.inverted()
     for o in P['meshes']:
         nm = o.name.lower()
-        if not any(k in nm for k in ('pants', 'casualsuit', 'jeans')) or o == top: continue
-        vg = o.vertex_groups.new(name='waistband')
+        if not any(k in nm for k in ('pants', 'jeans')) or o == top: continue
+        vg = o.vertex_groups.new(name='waistband'); n = 0
         for v in o.data.vertices:
-            z = (o.matrix_world @ v.co).z
-            if z > hem - 0.06: vg.add([v.index], min(1.0, (z - hem + 0.06) / 0.05), 'REPLACE')
-        dp = o.modifiers.new('tuckin', 'DISPLACE'); dp.strength = -0.010; dp.mid_level = 0.0; dp.vertex_group = 'waistband'
-        log(f'  tuck-in {o.name}: hem {hem:.2f}')
+            pw = o.matrix_world @ v.co; nw = (o.matrix_world.to_3x3() @ v.normal).normalized()
+            hit = bt.ray_cast(tinv @ (pw - nw * 0.002), (tinv.to_3x3() @ nw).normalized(), 0.035)
+            if hit[0] is not None: vg.add([v.index], 1.0, 'REPLACE'); n += 1
+        dp = o.modifiers.new('tuckin', 'DISPLACE'); dp.strength = -0.006; dp.mid_level = 0.0; dp.vertex_group = 'waistband'
+        log(f'  tuck-in {o.name}: {n} covered verts')
 
 
 def build_new(code):
