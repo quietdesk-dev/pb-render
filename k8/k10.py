@@ -83,17 +83,18 @@ def tuck_in(P, top):
     waistband never pokes through the top and nothing below the hem moves."""
     from mathutils.bvhtree import BVHTree
     dg = bpy.context.evaluated_depsgraph_get(); bt = BVHTree.FromObject(top, dg)
-    tinv = top.matrix_world.inverted()
+    tinv = top.matrix_world.inverted(); cx = PP.RS(P['rig'])['spine03'][1].x
     for o in P['meshes']:
         nm = o.name.lower()
         if not any(k in nm for k in ('pants', 'jeans')) or o == top: continue
-        vg = o.vertex_groups.new(name='waistband'); n = 0
+        dead = []
         for v in o.data.vertices:
             pw = o.matrix_world @ v.co; nw = (o.matrix_world.to_3x3() @ v.normal).normalized()
-            hit = bt.ray_cast(tinv @ (pw - nw * 0.002), (tinv.to_3x3() @ nw).normalized(), 0.035)
-            if hit[0] is not None: vg.add([v.index], 1.0, 'REPLACE'); n += 1
-        dp = o.modifiers.new('tuckin', 'DISPLACE'); dp.strength = -0.006; dp.mid_level = 0.0; dp.vertex_group = 'waistband'
-        log(f'  tuck-in {o.name}: {n} covered verts')
+            hit = bt.ray_cast(tinv @ (pw - nw * 0.002), (tinv.to_3x3() @ nw).normalized(), 0.05)
+            if hit[0] is not None and abs((top.matrix_world @ hit[0]).x - cx) < 0.2: dead.append(v.index)   # torso only, never a sleeve
+        bm = bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table()
+        bmesh.ops.delete(bm, geom=[bm.verts[i] for i in dead], context='VERTS'); bm.to_mesh(o.data); bm.free(); n = len(dead)
+        log(f'  tuck-in {o.name}: {n} covered verts removed')
 
 
 def build_new(code):

@@ -93,13 +93,19 @@ if ACTION in ('walk', 'run'):
     smp = []
     for k in range(0, 61):
         at(k * TA / 60); smp.append(paws())
-    lo = min(min(p['L'].z, p['R'].z) for p in smp); sp = []
-    for k in range(1, 61):
-        for s_ in 'LR':
-            if smp[k][s_].z < lo + 0.02 and smp[k - 1][s_].z < lo + 0.02:
-                sp.append(-(smp[k][s_] - smp[k - 1][s_]).dot(F) / (TA / 60))
-    sp.sort(); v = sp[len(sp) // 2] if sp else 0.0
-    log(f'gait speed {v:.2f} m/s from {len(sp)} planted samples (spread {sp[len(sp)//5] if sp else 0:.2f}..{sp[4*len(sp)//5] if sp else 0:.2f})')
+    lo = min(min(p['L'].z, p['R'].z) for p in smp); segs = []
+    for s_ in 'LR':   # stance windows: the paw within 2 cm of its lowest point; speed = its whole backward slide / time
+        zl = min(p[s_].z for p in smp); run = []
+        for k in range(0, 61):
+            if smp[k][s_].z < zl + 0.02: run.append(k)
+            elif run: segs.append((s_, run)); run = []
+        if run: segs.append((s_, run))
+    sp = []
+    for s_, run in segs:
+        if len(run) < 4: continue
+        d = -(smp[run[-1]][s_] - smp[run[0]][s_]).dot(F); sp.append((d / ((run[-1] - run[0]) * TA / 60), len(run)))
+    v = sum(a * w for a, w in sp) / max(1, sum(w for a, w in sp)) if sp else 0.0
+    log(f'gait speed {v:.2f} m/s from stance windows {[(round(a, 2), w) for a, w in sp]}')
 
 # camera like k10 (D 4.5 m, camera height 1.0 m, look at 0.4 m), ppm at the body floor point
 D = 4.5; cam = K.camera((0, -D, 1.0), (0, 0, 0.4), lens=50); W, Hh = 2400, 2400; bpy.context.view_layer.update()
