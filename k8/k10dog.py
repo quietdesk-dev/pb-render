@@ -71,34 +71,20 @@ N = max(8, round(TA * FPS)) if LOOP else round(TA * FPS)
 foot = {'L': 'FrontLowerLeg.L', 'R': 'FrontLowerLeg.R'}
 
 
-def paws(vs=None):
-    vs = vs or verts(); bd = bw('Body'); lo = min(p.z for p in vs)
-    out = {}
-    for s_, sg in (('L', 1), ('R', -1)):
-        c = [p for p in vs if p.z < lo + 0.05 and (p - bd).dot(F) > 0 and sg * (p - bd).dot(Lf) > 0]
-        if not c: c = [p for p in vs if p.z < lo + 0.05 and (p - bd).dot(F) > 0]
-        c.sort(key=lambda p: p.z); c = c[:max(3, len(c) // 3)]; out[s_] = sum(c, V()) / len(c)
-    return out
-# in-place gait -> travel speed from the planted front foot (walk / run only)
-v = 0.0
-if ACTION in ('walk', 'run'):
-    smp = []
-    for k in range(0, 61):
-        at(k * TA / 60); smp.append(paws())
-    lo = min(min(p['L'].z, p['R'].z) for p in smp); sp = []
-    for k in range(1, 61):
-        for s_ in 'LR':
-            if smp[k][s_].z < lo + 0.015 and smp[k - 1][s_].z < lo + 0.015:
-                sp.append(-(smp[k][s_] - smp[k - 1][s_]).dot(F) / (TA / 60))
-    sp.sort(); v = sp[len(sp) // 2] if sp else 0.0
-    log(f'gait speed {v:.2f} m/s from {len(sp)} planted samples')
+PAW = {}
 
-# camera like k10 (D 4.5 m, camera height 1.0 m, look at 0.4 m), ppm at the body floor point
-D = 4.5; cam = K.camera((0, -D, 1.0), (0, 0, 0.4), lens=50); W, Hh = 2400, 2400; bpy.context.view_layer.update()
-fdir = -(cam.matrix_world.to_3x3().col[2]); depth = (V((0, 0, 0)) - cam.location).dot(fdir)
-cam.data.lens = 18.0 / ((Hh / 2) / (PPM * depth)); sc.camera = cam; sc.render.resolution_x, sc.render.resolution_y = W, Hh; K.sun_from_cam(cam)
-proj = lambda P: (lambda q: [q.x * W, (1 - q.y) * Hh])(w2c(sc, cam, P))
-ppm0 = (Hh / 2) / math.tan(cam.data.angle_y / 2) / depth
+
+def paws(vs=None):
+    """The same paw vertex per front leg (picked once: the lowest vertex of that leg's region at time 0), tracked over time."""
+    vs = vs or verts()
+    if not PAW:
+        bd = bw('Body'); lo = min(p.z for p in vs)
+        for s_, sg in (('L', 1), ('R', -1)):
+            c = [(k, p) for k, p in enumerate(vs) if p.z < lo + 0.25 and (p - bd).dot(F) > 0 and sg * (p - bd).dot(Lf) > 0.005]
+            if not c: c = [(k, p) for k, p in enumerate(vs) if (p - bd).dot(F) > 0]
+            PAW[s_] = min(c, key=lambda kp: kp[1].z)[0]
+        log(f'paw vertices {PAW}')
+    return {s_: vs[PAW[s_]].copy() for s_ in 'LR'}
 
 
 def travel(t): return F * v * t
