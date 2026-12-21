@@ -90,7 +90,7 @@ def unmask_arms(P):
         vg = body.vertex_groups.get(md.vertex_group)
         if vg is None: continue
         armg = {g.index for g in body.vertex_groups if any(k in g.name.lower() for k in ('upperarm', 'lowerarm', 'wrist', 'hand', 'finger', 'metacarpal'))}
-        up = [v.index for v in body.data.vertices if (body.matrix_world @ v.co).z > waist and sum(g.weight for g in v.groups if g.group in armg) > 0.5]
+        up = [v.index for v in body.data.vertices if sum(g.weight for g in v.groups if g.group in armg) > 0.5]
         vg.remove(up); log(f'  unmask {md.vertex_group}: {len(up)} arm verts')
 
 
@@ -140,20 +140,32 @@ def build_new(code):
     if P['hairdo'] == 'bun':
         o = PP.blob(P['name'] + '.bun', hc + V((0, 0.105, -0.045)), (0.055, 0.045, 0.048), P['hair'], rig=rig, bone='head'); hairs.append(o)
     if P.get('mustache'):
-        gi = P['body'].vertex_groups['lips'].index; lp = [P['body'].matrix_world @ v.co for v in P['body'].data.vertices if any(g.group == gi and g.weight > 0.5 for g in v.groups)]
+        gi = P['body'].vertex_groups['lips'].index; UPD(); ev = P['body'].evaluated_get(bpy.context.evaluated_depsgraph_get()); em = ev.to_mesh()   # the shaped body, not the base mesh
+        lp = [P['body'].matrix_world @ v.co for v in em.vertices if any(g.group == gi and g.weight > 0.5 for g in v.groups)]; ev.to_mesh_clear()
         yf = min(q.y for q in lp); zt = max(q.z for q in lp); xc = sum(q.x for q in lp) / len(lp)
         for sx in (-1, 1): hairs.append(PP.blob(f'{P["name"]}.mst{sx}', V((xc + sx * 0.013, yf + 0.004, zt + 0.004)), (0.018, 0.009, 0.0065), P['hair'], rig=rig, bone='head', rot=(0, sx * math.radians(14), sx * math.radians(18))))
     if P.get('cap'):
         z0 = h1.z - 0.075; hv = [P['hairobj'].matrix_world @ v.co for v in P['hairobj'].data.vertices]; up_ = [q for q in hv if q.z > z0]
         cx = (min(q.x for q in up_) + max(q.x for q in up_)) / 2; cy = (min(q.y for q in up_) + max(q.y for q in up_)) / 2
         rx = (max(q.x for q in up_) - min(q.x for q in up_)) / 2 + 0.008; ry = (max(q.y for q in up_) - min(q.y for q in up_)) / 2 + 0.008; top_z = max(q.z for q in hv)
-        hairs.append(PP.blob(P['name'] + '.cap', V((cx, cy, z0)), (rx, ry, top_z - z0 + 0.014), P['cap'], rig=rig, bone='head'))
+        hairs.append(PP.blob(P['name'] + '.cap', V((cx, cy, z0)), (rx + 0.004, ry + 0.004, top_z - z0 + 0.014), P['cap'], rig=rig, bone='head')); dome = hairs[-1]
+        sz_ = top_z - z0 + 0.014
+        for v in dome.data.vertices:   # a fuller crown than an ellipsoid
+            q = max(0.0, min(0.999, v.co.z / sz_)); k = (1 - q ** 3) ** (1 / 3) / max(0.05, math.sqrt(1 - q * q)); v.co.x *= k; v.co.y *= k
+        ho = P['hairobj']; bm = bmesh.new(); bm.from_mesh(ho.data)   # no hair above the cap's edge
+        bmesh.ops.delete(bm, geom=[v for v in bm.verts if (ho.matrix_world @ v.co).z > z0 + 0.006], context='VERTS'); bm.to_mesh(ho.data); bm.free()
         hairs.append(PP.blob(P['name'] + '.brim', V((cx, cy - ry - 0.012, z0 + 0.004)), (rx * 0.82, 0.055, 0.007), P['cap'], rig=rig, bone='head', rot=(math.radians(10), 0, 0)))
     if P.get('stripe') and top is not None:   # a reflective band around the chest and each sleeve
         top.data.materials.append(K.toon_mat(P['name'] + '_stripe', P['stripe'])); mi = len(top.data.materials) - 1
         zs = [(top.matrix_world @ v.co).z for v in top.data.vertices]; zb = min(zs) + 0.52 * (max(zs) - min(zs))
+        bm = bmesh.new(); bm.from_mesh(top.data); mi4 = top.matrix_world.inverted()
+        for zc in (zb - 0.022, zb + 0.022):   # cut clean band edges into the mesh
+            bmesh.ops.bisect_plane(bm, geom=list(bm.verts) + list(bm.edges) + list(bm.faces), plane_co=mi4 @ V((0, 0, zc)), plane_no=(mi4.to_3x3() @ UP).normalized(), dist=1e-5)
+        bm.to_mesh(top.data); bm.free()
+        ag = {g.index for g in top.vertex_groups if any(k in g.name.lower() for k in ('upperarm', 'lowerarm'))}
+        slv = {v.index for v in top.data.vertices if sum(g.weight for g in v.groups if g.group in ag) > 0.5}
         for f in top.data.polygons:
-            if abs((top.matrix_world @ f.center).z - zb) < 0.022: f.material_index = mi
+            if abs((top.matrix_world @ f.center).z - zb) < 0.022 and not all(i in slv for i in f.vertices): f.material_index = mi
     for h in hairs: h.visible_shadow = False
     P['browobj'] = B.brow_keys(P)
     log(f'built {P["name"]} (head length {L:.3f})')
