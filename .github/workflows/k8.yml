@@ -31,7 +31,9 @@ jobs:
       - name: Cache Blender
         id: blcache
         uses: actions/cache@v4
-        with: { path: ~/blender, key: blender-${{ env.BL_VER }}-linux-x64-v1 }
+        with:
+          path: ~/blender
+          key: blender-${{ env.BL_VER }}-linux-x64-v1
       - name: Get Blender (blender.org)
         if: steps.blcache.outputs.cache-hit != 'true'
         run: |
@@ -47,7 +49,9 @@ jobs:
       - name: Cache MakeHuman packs (CC0) + MPFB
         id: mhcache
         uses: actions/cache@v4
-        with: { path: ~/mh, key: mh-mpfb-${{ env.MPFB_VER }}-cc0packs-v1 }
+        with:
+          path: ~/mh
+          key: mh-mpfb-${{ env.MPFB_VER }}-cc0packs-v1
       - name: Get MPFB + CC0 asset packs
         if: steps.mhcache.outputs.cache-hit != 'true'
         run: |
