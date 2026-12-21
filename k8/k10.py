@@ -691,11 +691,11 @@ def anchors_of(i, prev_toe):
     return a, toes
 
 
-def bone_pts():
+def bone_pts(named=False):
     rig = X.rig; pts = []
     for pb in rig.pose.bones:
         if pb.name.startswith(('orbicularis', 'levator', 'oris', 'risorius', 'temporalis', 'jaw', 'tongue', 'special', 'eye')): continue
-        pts.append(rig.matrix_world @ pb.head); pts.append(rig.matrix_world @ pb.tail)
+        for q in (rig.matrix_world @ pb.head, rig.matrix_world @ pb.tail): pts.append((pb.name, q) if named else q)
     return pts
 
 
@@ -827,18 +827,23 @@ else:
     X.toe_floor = min(min(d['L'].z, d['R'].z) for d in toes_all)
     if X.base == 'walk': X.cam.location.x = X.cam_x0
     pp0 = ppm_at(X.origin_w)
-    mg = 0.2 * pp0
+    mg = 0.2 * pp0; far = set()
     for i in frames:
         frame(i / FPS)
-        for q in bone_pts():
-            x, y = proj(q); ext = [min(ext[0], x), min(ext[1], y), max(ext[2], x), max(ext[3], y)]
+        for nm_, q in bone_pts(named=True):
+            x, y = proj(q)
+            if i == 0 and not (-0.1 * X.W < x < 1.1 * X.W and -0.1 * X.H < y < 1.1 * X.H): far.add(nm_)
+            ext = [min(ext[0], x), min(ext[1], y), max(ext[2], x), max(ext[3], y)]
         a, prev = anchors_of(i, prev if i else toes_all[1 % len(toes_all)]); A.append(a)
         if i == 0: org = a['org'] if X.kind == 'feet' else [round(v, 1) for v in proj(X.origin_w)]
     for o in X.props:
         for cc in o.bound_box:
             x, y = proj(o.matrix_world @ V(cc)); ext = [min(ext[0], x), min(ext[1], y), max(ext[2], x), max(ext[3], y)]
     x0 = max(0, int(ext[0] - mg)); y0 = max(0, int(ext[1] - mg)); x1 = min(X.W, int(ext[2] + mg)); y1 = min(X.H, int(ext[3] + mg * 0.6))
-    if X.camera != 'plate' and (x0 == 0 or y0 == 0 or x1 == X.W or y1 == X.H): log('::warning:: border hits the full frame edge', x0, y0, x1, y1)
+    if X.camera != 'plate' and (x0 == 0 or y0 == 0 or x1 == X.W or y1 == X.H):
+        log('::error:: border hits the full frame edge', x0, y0, x1, y1, 'far bones at frame 0:', sorted(far)[:12],
+            'props:', [(o.name, [round(v, 2) for v in o.matrix_world.translation]) for o in X.props], 'cam', [round(v, 2) for v in X.cam.location], 'ppm', round(pp0))
+        sys.exit(3)   # fail fast: a full-frame clip means something is off-camera (never spend hours rendering it)
     sc.render.use_border = True; sc.render.use_crop_to_border = True
     sc.render.border_min_x = x0 / X.W + 1e-6; sc.render.border_max_x = x1 / X.W - 1e-6
     sc.render.border_min_y = (X.H - y1) / X.H + 1e-6; sc.render.border_max_y = (X.H - y0) / X.H - 1e-6
