@@ -18,7 +18,7 @@ ss, lerp, UPD = B.ss, B.lerp, PP.UPD
 UP = V((0, 0, 1)); TIMES = {}
 
 # ------------------------------------------------------------------ the new people (look A rules: crew-neck tops, eyes +20%, flat heads)
-AFR = {"asian": 0.0, "caucasian": 0.0, "african": 1.0}
+AFR = {"asian": 0.0, "caucasian": 0.0, "african": 1.0}; CAU = {"asian": 0.0, "caucasian": 1.0, "african": 0.0}
 NEW = {
     's': dict(name='sister', skin='#5E3A22', lips='#5A3220', hair='#141011', brow='#120d0b', top='#1FA39B', jeans='#86A9D6', shoe='#F4F4F2', sole='#DADADA',
               iris='#6E4628', phen={"gender": 0.0, "age": 0.3, "muscle": 0.45, "weight": 0.42, "proportions": 0.5, "height": 0.38, "cupsize": 0.4, "firmness": 0.5, "race": AFR},
@@ -31,6 +31,22 @@ NEW = {
               clothes=["toigo_fisherman_sweater", "toigo_wool_pants", "toigo_flats"], brows="eyebrow001/eyebrow001.mhclo",
               targets=[("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)], head_scale=1.0, curls=False, hair_th=0.02, hair_min=0.1, hair_gamma=1.2,
               recolor=[('wool_pants', 'pants'), ('flats', 'shoe')], fat=('sweater',), fat_amt=0.008, hairdo='bun'),
+    # K10 wave 2: friend (light skin, red-brown hair), man (light-tan, gray hair + mustache), responder (medium-brown, navy uniform + cap)
+    'f': dict(name='friend', skin='#E8BE9C', lips='#C98C78', hair='#7A3B1F', brow='#5E2E18', top='#3E9B4F', jeans='#8C9198', shoe='#1E1F23', sole='#1E1F23',
+              iris='#4E7A52', phen={"gender": 1.0, "age": 0.3, "muscle": 0.45, "weight": 0.45, "proportions": 0.5, "height": 0.48, "cupsize": 0.5, "firmness": 0.5, "race": CAU},
+              clothes=["toigo_basic_tucked_t-shirt", "male_casualsuit02/male_casualsuit02.mhclo", "shoes05/shoes05.mhclo"], brows="eyebrow009/eyebrow009.mhclo",
+              jeans_only=True, targets=[("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)],
+              head_scale=1.0, curls=False, hair_th=0.03, hair_min=0.25, hair_gamma=0.8, recolor=[('t-shirt', 'top')], fat=('t-shirt',), longer=0.055, hairdo='short'),
+    't': dict(name='man', skin='#D3A07A', lips='#B27A62', hair='#8E8F92', brow='#6E6F73', top='#C23B35', jeans='#B79F74', shoe='#5B3A24', sole='#5B3A24',
+              iris='#4A5A6A', phen={"gender": 1.0, "age": 0.72, "muscle": 0.5, "weight": 0.62, "proportions": 0.5, "height": 0.52, "cupsize": 0.5, "firmness": 0.5, "race": CAU},
+              clothes=["toigo_basic_tucked_t-shirt", "male_casualsuit02/male_casualsuit02.mhclo", "shoes05/shoes05.mhclo"], brows="eyebrow001/eyebrow001.mhclo",
+              jeans_only=True, targets=[("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)],
+              head_scale=1.0, curls=False, hair_th=0.018, hair_min=0.12, hair_gamma=1.2, recolor=[('t-shirt', 'top')], fat=('t-shirt',), longer=0.055, hairdo='short', mustache=True),
+    'u': dict(name='responder', skin='#8A5A3A', lips='#71442E', hair='#15120F', brow='#120E0C', top='#26324F', jeans='#1F2840', shoe='#141416', sole='#141416', stripe='#D9DE57',
+              iris='#4A3020', phen={"gender": 1.0, "age": 0.55, "muscle": 0.72, "weight": 0.52, "proportions": 0.5, "height": 0.56, "cupsize": 0.5, "firmness": 0.5, "race": {"asian": 0.0, "caucasian": 0.4, "african": 0.6}},
+              clothes=["toigo_basic_tucked_t-shirt", "male_casualsuit02/male_casualsuit02.mhclo", "shoes05/shoes05.mhclo"], brows="eyebrow001/eyebrow001.mhclo",
+              jeans_only=True, targets=[("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)],
+              head_scale=1.0, curls=False, hair_th=0.010, hair_min=0.1, hair_gamma=1.0, recolor=[('t-shirt', 'top')], fat=('t-shirt',), longer=0.055, hairdo='short', cap='#1B2440'),
 }
 
 
@@ -123,6 +139,21 @@ def build_new(code):
         o = PP.blob(P['name'] + '.puff', h1 + V((0, 0.045, 0.02)), (0.085, 0.078, 0.07), P['hair'], rig=rig, bone='head'); curly(o, 0.014, 0.010); hairs.append(o)
     if P['hairdo'] == 'bun':
         o = PP.blob(P['name'] + '.bun', hc + V((0, 0.105, -0.045)), (0.055, 0.045, 0.048), P['hair'], rig=rig, bone='head'); hairs.append(o)
+    if P.get('mustache'):
+        gi = P['body'].vertex_groups['lips'].index; lp = [P['body'].matrix_world @ v.co for v in P['body'].data.vertices if any(g.group == gi and g.weight > 0.5 for g in v.groups)]
+        yf = min(q.y for q in lp); zt = max(q.z for q in lp); xc = sum(q.x for q in lp) / len(lp)
+        for sx in (-1, 1): hairs.append(PP.blob(f'{P["name"]}.mst{sx}', V((xc + sx * 0.013, yf + 0.004, zt + 0.004)), (0.018, 0.009, 0.0065), P['hair'], rig=rig, bone='head', rot=(0, sx * math.radians(14), sx * math.radians(18))))
+    if P.get('cap'):
+        z0 = h1.z - 0.075; hv = [P['hairobj'].matrix_world @ v.co for v in P['hairobj'].data.vertices]; up_ = [q for q in hv if q.z > z0]
+        cx = (min(q.x for q in up_) + max(q.x for q in up_)) / 2; cy = (min(q.y for q in up_) + max(q.y for q in up_)) / 2
+        rx = (max(q.x for q in up_) - min(q.x for q in up_)) / 2 + 0.008; ry = (max(q.y for q in up_) - min(q.y for q in up_)) / 2 + 0.008; top_z = max(q.z for q in hv)
+        hairs.append(PP.blob(P['name'] + '.cap', V((cx, cy, z0)), (rx, ry, top_z - z0 + 0.014), P['cap'], rig=rig, bone='head'))
+        hairs.append(PP.blob(P['name'] + '.brim', V((cx, cy - ry - 0.012, z0 + 0.004)), (rx * 0.82, 0.055, 0.007), P['cap'], rig=rig, bone='head', rot=(math.radians(10), 0, 0)))
+    if P.get('stripe') and top is not None:   # a reflective band around the chest and each sleeve
+        top.data.materials.append(K.toon_mat(P['name'] + '_stripe', P['stripe'])); mi = len(top.data.materials) - 1
+        zs = [(top.matrix_world @ v.co).z for v in top.data.vertices]; zb = min(zs) + 0.52 * (max(zs) - min(zs))
+        for f in top.data.polygons:
+            if abs((top.matrix_world @ f.center).z - zb) < 0.022: f.material_index = mi
     for h in hairs: h.visible_shadow = False
     P['browobj'] = B.brow_keys(P)
     log(f'built {P["name"]} (head length {L:.3f})')
