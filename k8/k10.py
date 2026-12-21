@@ -24,13 +24,13 @@ NEW = {
               iris='#6E4628', phen={"gender": 0.0, "age": 0.3, "muscle": 0.45, "weight": 0.42, "proportions": 0.5, "height": 0.38, "cupsize": 0.4, "firmness": 0.5, "race": AFR},
               clothes=["toigo_basic_tucked_t-shirt", "male_casualsuit02/male_casualsuit02.mhclo", "shoes05/shoes05.mhclo"], brows="eyebrow009/eyebrow009.mhclo",
               jeans_only=True, targets=[("mouth-lowerlip-volume-decr", 0.2), ("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)],
-              head_scale=1.0, curls=True, hair_th=0.022, hair_min=0.3, hair_gamma=0.7, recolor=[('t-shirt', 'top')], tuck=('t-shirt', 'casualsuit'), hairdo='puff'),
-    'm': dict(name='mom', skin='#5A3720', lips='#4E2C1A', hair='#17120F', streak='#8E8A86', brow='#120d0b', top='#D9A23C', inner='#F4F1EA', pants='#2A2C35',
+              head_scale=1.0, curls=True, hair_th=0.022, hair_min=0.3, hair_gamma=0.7, recolor=[('t-shirt', 'top')], fat=('t-shirt',), hairdo='puff'),
+    'm': dict(name='mom', skin='#5A3720', lips='#4E2C1A', hair='#17120F', streak='#77726E', brow='#120d0b', top='#D9A23C', inner='#F4F1EA', pants='#2A2C35',
               shoe='#3B2A22', sole='#3B2A22', iris='#5E3C22',
               phen={"gender": 0.0, "age": 0.62, "muscle": 0.4, "weight": 0.62, "proportions": 0.5, "height": 0.45, "cupsize": 0.55, "firmness": 0.45, "race": AFR},
               clothes=["toigo_fisherman_sweater", "toigo_wool_pants", "toigo_flats"], brows="eyebrow001/eyebrow001.mhclo",
               targets=[("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)], head_scale=1.0, curls=False, hair_th=0.02, hair_min=0.1, hair_gamma=1.2,
-              recolor=[('wool_pants', 'pants'), ('flats', 'shoe')], tuck=('sweater', 'wool_pants'), hairdo='bun'),
+              recolor=[('wool_pants', 'pants'), ('flats', 'shoe')], fat=('sweater',), hairdo='bun'),
 }
 
 
@@ -57,7 +57,7 @@ def streak_mat(name, base, streak):
     tc = nt.nodes.new('ShaderNodeTexCoord'); wv = nt.nodes.new('ShaderNodeTexWave'); wv.wave_type = 'BANDS'; wv.bands_direction = 'X'
     wv.inputs['Scale'].default_value = 9.0; wv.inputs['Distortion'].default_value = 3.0
     rp = nt.nodes.new('ShaderNodeValToRGB'); cr = rp.color_ramp; cr.interpolation = 'CONSTANT'
-    cr.elements[0].position = 0.0; cr.elements[0].color = K.lin(base); cr.elements[1].position = 0.86; cr.elements[1].color = K.lin(streak)
+    cr.elements[0].position = 0.0; cr.elements[0].color = K.lin(base); cr.elements[1].position = 0.94; cr.elements[1].color = K.lin(streak)
     nt.links.new(tc.outputs['Object'], wv.inputs['Vector']); nt.links.new(wv.outputs['Fac'], rp.inputs[0]); nt.links.new(rp.outputs[0], df.inputs[0])
     nt.links.new(df.outputs[0], out.inputs[0]); return mt
 
@@ -71,6 +71,9 @@ def build_new(code):
             if key in nm: K.set_mat(o, K.toon_mat(o.name + '_rc', P[col]))
     B.flat_head(P)
     if P.get('tuck'): tuck(P, *P['tuck'])
+    for o in P['meshes']:
+        if any(k in o.name.lower() for k in P.get('fat', ())):
+            dp = o.modifiers.new('fat', 'DISPLACE'); dp.strength = 0.006; dp.mid_level = 0.0
     hs = PP.RS(rig)['head']; h0, h1 = hs[1], hs[2]; hc = (h0 + h1) / 2; L = (h1 - h0).length
     hairs = [P['hairobj']]
     if P['hairdo'] == 'puff':
@@ -78,10 +81,8 @@ def build_new(code):
     if P['hairdo'] == 'bun':
         o = PP.blob(P['name'] + '.bun', hc + V((0, 0.105, -0.045)), (0.055, 0.045, 0.048), P['hair'], rig=rig, bone='head'); hairs.append(o)
         for h in hairs: K.set_mat(h, streak_mat(h.name + '_st', P['hair'], P['streak']))
-        top = next(o for o in P['meshes'] if 'sweater' in o.name.lower())
-        cz = PP.RS(rig)['spine01'][1].z - 0.07
-        band = PP.patch(P['name'] + '.inner', top, V((0, -0.3, cz)), 0.06, 0.30, hexc=P['inner'], rig=rig, offset=0.004, taper=-0.9)
-        B.skin_like(band, top, rig)
+        nb = PP.RS(rig)['neck01'][1]   # the white top shows at the neckline
+        PP.torus(P['name'] + '.collar', nb + V((0, 0.0, -0.035)), 0.062, 0.011, P['inner'], scale=(1.05, 1.0, 0.8), rot=(math.radians(-14), 0, 0), rig=rig, bone='spine01')
     for h in hairs: h.visible_shadow = False
     P['browobj'] = B.brow_keys(P)
     log(f'built {P["name"]} (head length {L:.3f})')
@@ -786,6 +787,10 @@ else:
         if X.rf0 is None:
             r0 = wb('root'); X.rf0 = V((r0.x, r0.y, 0))
         toes_all.append({s: wt(f'foot.{s}') for s in 'LR'})
+        if i % 10 == 0:
+            bad = [(pb.name, round((pb.tail - pb.head).length / max(1e-6, rig.data.bones[pb.name].length), 2)) for pb in rig.pose.bones
+                   if (pb.tail - pb.head).length > 1.25 * rig.data.bones[pb.name].length + 1e-4]
+            if bad: log(f'STRETCH frame {i}: {bad[:8]}')
     X.toe_floor = min(min(d['L'].z, d['R'].z) for d in toes_all)
     if X.base == 'walk': X.cam.location.x = X.cam_x0
     pp0 = ppm_at(X.origin_w)
