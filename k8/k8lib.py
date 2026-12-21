@@ -134,6 +134,7 @@ def scene_setup(res=1.0, samples=None):
     ld = bpy.data.lights.new('sun', 'SUN'); ld.energy = 1.0; ld.angle = math.radians(0.6)
     sun = bpy.data.objects.new('sun', ld); sc.collection.objects.link(sun)
     sun.rotation_euler = Euler((math.radians(52), 0, math.radians(-32)))
+    sc['sun'] = sun.name
     ink_setup(sc, res)
     comp_setup(sc)
     return sc
@@ -188,11 +189,34 @@ def camera(loc, look, lens=None, fov_v=None):
     cd = bpy.data.cameras.new('cam'); cam = bpy.data.objects.new('cam', cd); bpy.context.scene.collection.objects.link(cam)
     cam.location = Vector(loc); d = Vector(look) - Vector(loc)
     cam.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
-    if fov_v: cd.sensor_fit = 'VERTICAL'; cd.angle = math.radians(fov_v)
+    cd.sensor_fit = 'VERTICAL'; cd.sensor_height = 36.0
+    if fov_v: cd.lens = 18.0 / math.tan(math.radians(fov_v) / 2)
     if lens: cd.lens = lens
     cd.clip_start = 0.05; cd.clip_end = 100
     bpy.context.scene.camera = cam
     return cam
+
+
+def sun_from_cam(cam, right=0.55, up=0.75, fwd=0.45):
+    R = cam.matrix_world.to_3x3(); cr, cu, cf = R.col[0], R.col[1], -R.col[2]
+    d = (cr * right - cu * up + cf * fwd).normalized()
+    sun = bpy.data.objects[bpy.context.scene['sun']]
+    sun.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+
+
+def plate_cam(meta):
+    c = meta['cam']; b = lambda p: (p[0], -p[2], p[1])
+    return camera(b(c['pos']), b(c['look']), fov_v=c['fov'])
+
+
+def plate_pt(meta, key):
+    import numpy as np
+    c = meta['cam']; W, H = meta['w'], meta['h']; x, y, _ = meta['points'][key]
+    p = np.array(c['pos']); f = np.array(c['look']) - p; f /= np.linalg.norm(f)
+    r = np.cross(f, [0, 1, 0]); r /= np.linalg.norm(r); u = np.cross(r, f)
+    F = (H / 2) / math.tan(math.radians(c['fov'] / 2)); z = F / meta['ppm'][key]
+    P = p + z * (f + (x - W / 2) / F * r - (y - H / 2) / F * u)
+    return Vector((P[0], -P[2], P[1]))
 
 
 def render(path):
