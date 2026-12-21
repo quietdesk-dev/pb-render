@@ -1,7 +1,8 @@
 name: k8
 run-name: k8 ${{ inputs.script }} ${{ inputs.tag }}
 # K8 (2026-12-21): toon-3D people STILLS in Blender 4.5 (Cycles CPU, transparent PNG), MakeHuman/MPFB2 bodies (CC0 output).
-# No Mixamo data is used or stored here (poses are set by hand in k8/*.py).
+# K8b: Mixamo clips are stored ONLY encrypted (k8/mx/mx.tar.enc, AES-256 + PBKDF2). The key is the K8_MX_KEY secret, given only to
+# the decrypt step; clips are decrypted to $RUNNER_TEMP/mx (never out/, never cached) and deleted after Blender. Artifacts = rendered PNGs only.
 #   gh workflow run k8.yml -R yaruch-beep/pb-render -f script=k8/k8.py -f args="res=0.5" -f matrix='["hero","doctor"]' -f tag=t1
 # Each matrix entry = one job; the script gets part=<entry>. Artifact k8-<tag>-<n>-<run id>: out/ (PNGs, logs, timings).
 on:
@@ -74,13 +75,28 @@ jobs:
           python3 -m pip install -q --break-system-packages pillow numpy || python3 -m pip install -q pillow numpy
           ~/blender/blender -b --command extension install-file -r user_default -e ~/mh/mpfb.zip 2>&1 | tail -3
           nproc; free -m
+      - name: Decrypt motion (K8_MX_KEY secret, only if the pack is present)
+        env:
+          K8_MX_KEY: ${{ secrets.K8_MX_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -f k8/mx/mx.tar.enc ] && [ -n "${K8_MX_KEY}" ]; then
+            mkdir -p "$RUNNER_TEMP/mx"
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in k8/mx/mx.tar.enc | tar -x -C "$RUNNER_TEMP/mx"
+            echo "motion files: $(ls "$RUNNER_TEMP/mx" | wc -l)"
+          else
+            echo "no motion pack"
+          fi
       - name: Blender
         run: |
           set -euo pipefail
           T0=$(date +%s); mkdir -p out
-          ~/blender/blender -b -noaudio -P "${{ inputs.script }}" -- ${{ inputs.args }} part=${{ matrix.part }} 2>&1 | grep -v -E '^(Fra:|Read |  Time: |  Saved:)' | tee out/bl.log
+          MX_DIR="$RUNNER_TEMP/mx" ~/blender/blender -b -noaudio -P "${{ inputs.script }}" -- ${{ inputs.args }} part=${{ matrix.part }} 2>&1 | grep -v -E '^(Fra:|Read |  Time: |  Saved:)' | tee out/bl.log
           echo "BLENDER_SECONDS=$(( $(date +%s) - T0 ))" | tee -a out/bl.log
           grep -q "K8_DONE" out/bl.log || { echo "::error::blender failed"; exit 1; }
+      - name: Remove decrypted motion
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/mx"; find out -type f ! -name '*.png' ! -name '*.txt' ! -name '*.log' ! -name '*.json' ! -name '*.jpg' -delete 2>/dev/null || true
       - name: Post (optional k8/post.py)
         if: always()
         run: |

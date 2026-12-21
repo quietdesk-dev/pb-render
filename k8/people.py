@@ -199,7 +199,7 @@ def face_normals(P):
     bone_parent(ell, rig, 'head')
     dt = body.modifiers.new('facenorm', 'DATA_TRANSFER'); dt.object = ell; dt.use_object_transform = True
     dt.use_loop_data = True; dt.data_types_loops = {'CUSTOM_NORMAL'}; dt.loop_mapping = 'POLYINTERP_NEAREST'
-    dt.vertex_group = 'k8face'; dt.mix_factor = float(ARGS.get('facemix', '0.85'))
+    dt.vertex_group = 'k8face'; dt.mix_factor = float(P.get('facemix', ARGS.get('facemix', '0.85')))
     log(f'  face normals: ctr {tuple(round(x, 3) for x in ctr)} half {tuple(round(x, 3) for x in hs)} verts {len(pts)}')
 
 
@@ -310,10 +310,13 @@ def build(P):
             assign_comps(o, info_c, lambda d: P['shoe'] if d['lum'] > 0.35 or P['shoe'] == P['sole'] else ('#C9C9C9' if d['zmax'] < 0.04 else '#3A3F55'))
         elif 'glasses' in nm:
             img = K.first_image(o); K.set_mat(o, K.toon_mat(o.name + '_m', P['glasses'], alpha_img=img)); K.to_ink([o])
+        elif 'sweater' in nm:
+            K.set_mat(o, K.toon_mat(o.name + '_m', P['top'])); K.to_ink([o])
+            for p in o.data.polygons: p.use_smooth = True
         elif 'casualsuit' in nm:
             info_c = comp_info(o); K.to_ink([o])
             waist = 0.93
-            assign_comps(o, info_c, lambda d: P['top'] if d['zc'] > waist else P['jeans'])
+            assign_comps(o, info_c, lambda d: (None if P.get('jeans_only') else P['top']) if d['zc'] > waist else P['jeans'])
         elif 'suit' in nm:
             info_c = comp_info(o); K.to_ink([o])
             coat = max((d for d in info_c if d['zc'] > 0.9), key=lambda d: d['w'] * d['n'])
@@ -333,6 +336,9 @@ def build(P):
             K.set_mat(o, K.toon_mat(o.name + '_m', tuple(float(x) for x in c) + (1,) if c is not None else K.lin('#888888'))); K.to_ink([o])
     face_normals(P)
     P['hairobj'] = hair_shell(P)
+    if P.get('flat_skin'):      # no cast shadows from skin / hair / glasses (faces stay one flat tone + one clean terminator)
+        for o in [body, P['hairobj']] + [o for o in meshes if 'glasses' in o.name.lower() or m['OS'].get_object_type(o) in ('Eyes', 'Eyebrows')]:
+            o.visible_shadow = False
     pb = rig.pose.bones['head']; pb.scale = (P['head_scale'],) * 3
     return P
 

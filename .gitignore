@@ -6,3 +6,5 @@ node_modules/
 out/
 studio/node_modules/
 studio/package*.json
+*.fbx
+k8/mx/*.tar

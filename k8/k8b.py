@@ -1,0 +1,606 @@
+# K8b: the same ~8 s moving test in two looks (A realistic / B cartoony), people rendered transparent for our 2D plates.
+#   part = "<A|B>:<f0>-<f1>"  frames f0..f1-1 (15 fps)   |  "<A|B>:stills"  turnaround + face/neck/blink checks
+#   args: res=1 step=1 samples=16
+# Motion: Mixamo clips decrypted by the workflow into $MX_DIR (never written to out/). Retarget by bone direction onto the MPFB rig.
+import os, sys, math, json, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bpy, bmesh
+from mathutils import Vector as V, Matrix, Quaternion
+from mathutils.kdtree import KDTree
+import k8lib as K
+import people as PP
+from k8lib import log, ARGS
+
+PART = ARGS.get('part', 'A:stills'); LOOK, WHAT = PART.split(':', 1)
+RES = float(ARGS.get('res', '1.0')); STEP = int(ARGS.get('step', '1'))
+HERE = os.path.dirname(os.path.abspath(__file__)); MX = os.environ.get('MX_DIR', '')
+FPS = 15; NF = int(ARGS.get('frames', '120'))
+TIMES = {}; UPD = PP.UPD
+
+
+def R(name):
+    TIMES[name] = round(K.render(os.path.join(K.OUT, name + '.png')), 2)
+
+
+# ------------------------------------------------------------------ the two looks
+def look_params(base, look, who):
+    P = dict(base); P['flat_skin'] = True; P['facemix'] = 1.0
+    lips = [t for t in base['targets'] if t[0].startswith('mouth-')]
+    if who == 'hero':
+        P['clothes'] = ["male_casualsuit02/male_casualsuit02.mhclo", "toigo_fisherman_sweater", "shoes05/shoes05.mhclo"]; P['jeans_only'] = True
+        if look == 'A':
+            P['targets'] = lips + [("measure-neck-circ-incr", 0.1)]; P['head_scale'] = 1.0
+        else:
+            P['targets'] = lips + [("head-scale-vert-incr", 0.12), ("head-round", 0.35), ("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0),
+                                   ("measure-neck-circ-incr", 0.2)]
+            P['head_scale'] = 1.17
+    else:
+        if look == 'A':
+            P['targets'] = lips + [("head-square", 0.3)]; P['head_scale'] = 1.0
+        else:
+            P['targets'] = lips + [("head-square", 0.2), ("head-scale-vert-incr", 0.08), ("l-eye-scale-incr", 1.0), ("r-eye-scale-incr", 1.0)]
+            P['head_scale'] = 1.15
+    return P
+
+
+def skin_like(o, src, rig):
+    """Give a rigid extra (pocket patch) the clothing's bone weights so it deforms with the coat."""
+    sv = src.data.vertices; kd = KDTree(len(sv)); mw = src.matrix_world
+    for v in sv: kd.insert(mw @ v.co, v.index)
+    kd.balance(); names = {g.index: g.name for g in src.vertex_groups}
+    for v in o.data.vertices:
+        _, idx, _ = kd.find(o.matrix_world @ v.co)
+        for g in sv[idx].groups:
+            nm = names[g.group]; vg = o.vertex_groups.get(nm) or o.vertex_groups.new(name=nm); vg.add([v.index], g.weight, 'REPLACE')
+    am = o.modifiers.new('arm', 'ARMATURE'); am.object = rig
+    o.modifiers.move(len(o.modifiers) - 1, 0)
+
+
+def build(who):
+    P = look_params(PP.HERO if who == 'hero' else PP.DOCTOR, LOOK, who)
+    P = PP.build(P); P['rig']['head_scale'] = P['head_scale']
+    if who == 'doctor':
+        PP.coat_extras(P); suit = next(o for o in P['meshes'] if 'suit' in o.name and 'boots' not in o.name)
+        for o in list(bpy.data.objects):
+            if o.name.startswith('doctor.pocket') or o.name.startswith('doctor.chestpocket'): skin_like(o, suit, P['rig'])
+    return P
+
+
+def objs_of(rig):
+    out = [rig]
+    for o in bpy.data.objects:
+        p = o.parent
+        while p is not None:
+            if p == rig: out.append(o); break
+            p = p.parent
+    return out
+
+
+def meshes(flag):
+    for o in bpy.data.objects:
+        if o.type == 'MESH': o.hide_viewport = not flag
+    UPD()
+
+
+def reset_pose(rig):
+    for pb in rig.pose.bones:
+        pb.rotation_mode = 'QUATERNION'; pb.matrix_basis = Matrix.Identity(4)
+    rig.pose.bones['head'].scale = (rig.get('head_scale', 1.0),) * 3
+    rig.matrix_world = Matrix.Identity(4); UPD()
+
+
+# ------------------------------------------------------------------ Mixamo import + retarget (by bone direction, T-pose offsets)
+MAP = {'Hips': 'root', 'Spine': 'spine04', 'Spine1': 'spine03', 'Spine2': 'spine01', 'Neck': 'neck01', 'Head': 'head'}
+for _s, _S in (('Left', 'L'), ('Right', 'R')):
+    MAP.update({f'{_s}Shoulder': f'clavicle.{_S}', f'{_s}Arm': f'upperarm01.{_S}', f'{_s}ForeArm': f'lowerarm01.{_S}', f'{_s}Hand': f'wrist.{_S}',
+                f'{_s}UpLeg': f'upperleg01.{_S}', f'{_s}Leg': f'lowerleg01.{_S}', f'{_s}Foot': f'foot.{_S}', f'{_s}ToeBase': f'toes.{_S}'})
+RIGD = {}
+
+
+def rig_data(rig):
+    if rig.name in RIGD: return RIGD[rig.name]
+    topo = []
+
+    def rec(b):
+        topo.append(b.name)
+        for c in b.children: rec(c)
+    for b in rig.data.bones:
+        if b.parent is None: rec(b)
+    rest = {b.name: b.matrix_local.copy() for b in rig.data.bones}
+    d = dict(topo=topo, rest=rest, inv={k: m.inverted() for k, m in rest.items()})
+    lids = sorted(b.name for b in rig.data.bones if 'orbicularis' in b.name)
+    d['lids'] = lids
+    RIGD[rig.name] = d; return d
+
+
+def load_fbx(name):
+    path = os.path.join(MX, name + '.fbx')
+    before = set(bpy.data.objects)
+    bpy.context.scene.render.fps = 30; bpy.context.scene.render.fps_base = 1
+    bpy.ops.import_scene.fbx(filepath=path, ignore_leaf_bones=False, automatic_bone_orientation=False, use_anim=True)
+    new = [o for o in bpy.data.objects if o not in before]
+    arm = next(o for o in new if o.type == 'ARMATURE')
+    for o in new:
+        if o != arm: bpy.data.objects.remove(o, do_unlink=True)
+    arm.hide_render = True; arm.hide_viewport = False
+    S = {b.name.split(':')[-1]: b.name for b in arm.data.bones}
+    f0, f1 = arm.animation_data.action.frame_range
+    return dict(arm=arm, S=S, f0=int(f0), f1=int(f1))
+
+
+def offsets(rig, src):
+    """Pose the target into the source's rest (T-pose) by swinging limb directions; O[b] = source-rest^-1 @ target-T."""
+    reset_pose(rig); arm, S = src['arm'], src['S']; Wm = arm.matrix_world; R3 = Wm.to_3x3().normalized()
+    hw = lambda n: Wm @ arm.data.bones[S[n]].head_local
+    for side, sd in (('Left', 'L'), ('Right', 'R')):
+        chain = [(f'clavicle.{sd}', f'upperarm01.{sd}', f'{side}Shoulder', f'{side}Arm'),
+                 (f'upperarm01.{sd}', f'lowerarm01.{sd}', f'{side}Arm', f'{side}ForeArm'),
+                 (f'lowerarm01.{sd}', f'wrist.{sd}', f'{side}ForeArm', f'{side}Hand'),
+                 (f'wrist.{sd}', f'finger3-1.{sd}', f'{side}Hand', f'{side}HandMiddle1'),
+                 (f'upperleg01.{sd}', f'lowerleg01.{sd}', f'{side}UpLeg', f'{side}Leg'),
+                 (f'lowerleg01.{sd}', f'foot.{sd}', f'{side}Leg', f'{side}Foot'),
+                 (f'foot.{sd}', f'toes.{sd}', f'{side}Foot', f'{side}ToeBase')]
+        for tb, tc, sa, sb in chain:
+            if sa not in S or sb not in S: continue
+            cur = (PP.H(rig, tc) - PP.H(rig, tb)).normalized(); want = (hw(sb) - hw(sa)).normalized()
+            q = cur.rotation_difference(want); Rb = rig.pose.bones[tb].matrix.to_3x3().normalized()
+            PP.set_rot(rig, tb, q.to_matrix() @ Rb)
+    O = {}
+    for sn, tn in MAP.items():
+        if sn not in S or tn not in rig.pose.bones: continue
+        Rs = (R3 @ arm.data.bones[S[sn]].matrix_local.to_3x3()).normalized().to_quaternion()
+        Tt = rig.pose.bones[tn].matrix.to_3x3().normalized().to_quaternion()
+        O[tn] = (sn, Rs.inverted() @ Tt)
+    reset_pose(rig)
+    return O
+
+
+def bake(rig, src, O, max_s=None):
+    """-> list of poses (30 fps): {'loc': {bone: local quat}, 'root': world quat, 'hip': Vector (scaled)}"""
+    d = rig_data(rig); arm, S = src['arm'], src['S']; Wm = arm.matrix_world; R3 = Wm.to_3x3().normalized()
+    ratio = d['rest']['root'].translation.z / (Wm @ arm.data.bones[S['Hips']].head_local).z
+    sc = bpy.context.scene; out = []
+    f1 = src['f1'] if max_s is None else min(src['f1'], src['f0'] + int(max_s * 30))
+    for f in range(src['f0'], f1 + 1):
+        sc.frame_set(f)
+        rec = {tn: (R3 @ arm.pose.bones[S[sn]].matrix.to_3x3()).normalized().to_quaternion() @ o for tn, (sn, o) in O.items()}
+        M = {}; loc = {}
+        for n in d['topo']:
+            b = rig.data.bones[n]; Rb = d['rest'][n]
+            base = (M[b.parent.name] @ d['inv'][b.parent.name] @ Rb) if b.parent else Rb
+            if n in rec:
+                Mb = Matrix.LocRotScale(base.translation, rec[n], V((1, 1, 1))); M[n] = Mb
+                if b.parent: loc[n] = (base.inverted() @ Mb).to_quaternion()
+            else: M[n] = base
+        hip = (Wm @ arm.pose.bones[S['Hips']].head) * ratio
+        out.append({'loc': loc, 'root': rec['root'], 'hip': hip})
+    return out
+
+
+def sample(clip, t):
+    x = max(0.0, min(len(clip) - 1.0, t * 30)); i = int(x); a = x - i; j = min(i + 1, len(clip) - 1)
+    A, B = clip[i], clip[j]
+    return {'loc': {n: A['loc'][n].slerp(B['loc'][n], a) for n in A['loc']}, 'root': A['root'].slerp(B['root'], a), 'hip': A['hip'].lerp(B['hip'], a)}
+
+
+def blend(A, B, e):
+    ks = set(A['loc']) | set(B['loc']); I = Quaternion()
+    return {'loc': {n: A['loc'].get(n, I).slerp(B['loc'].get(n, I), e) for n in ks}, 'root': A['root'].slerp(B['root'], e), 'hip': A['hip'].lerp(B['hip'], e)}
+
+
+HANDS = {}
+
+
+def hand_rest(rig):
+    reset_pose(rig)
+    for s in 'LR': PP.curl(rig, s, 16, thumb=[0, 8, 8])
+    HANDS[rig.name] = {pb.name: pb.rotation_quaternion.copy() for pb in rig.pose.bones if pb.name.startswith('finger')}
+    reset_pose(rig)
+
+
+def set_pose(rig, pose, zr, xy, yaw):
+    d = rig_data(rig)
+    for pb in rig.pose.bones:
+        pb.rotation_mode = 'QUATERNION'; pb.rotation_quaternion = (1, 0, 0, 0); pb.location = (0, 0, 0)
+    for n, q in pose['loc'].items(): rig.pose.bones[n].rotation_quaternion = q
+    for n, q in HANDS.get(rig.name, {}).items(): rig.pose.bones[n].rotation_quaternion = q
+    Lr = d['inv']['root'] @ Matrix.LocRotScale(V((0, 0, zr)), pose['root'], V((1, 1, 1)))
+    pr = rig.pose.bones['root']; pr.location = Lr.translation; pr.rotation_quaternion = Lr.to_quaternion()
+    rig.matrix_world = Matrix.Translation(V((xy[0], xy[1], 0))) @ Matrix.Rotation(yaw, 4, 'Z')
+
+
+def wpos(rig, n):
+    UPD(); return rig.matrix_world @ rig.pose.bones[n].head
+
+
+def foot_ik(rig, s, target_w, foot_yaw):
+    """Pin the ankle (foot bone head) at a world point, foot flat with a world yaw."""
+    Mi = rig.matrix_world.inverted(); ta = Mi @ target_w
+    Hp = PP.H(rig, f'upperleg01.{s}')
+    fdir = Mi.to_3x3() @ V((math.sin(foot_yaw), -math.cos(foot_yaw), 0))
+    PP.two_bone(rig, *PP.LEG[s], ta, Hp + fdir * 1.0 + V((0, 0, -0.2)))
+    rest3 = rig_data(rig)['rest'][f'foot.{s}'].to_3x3()
+    yaw_rig = math.atan2(rig.matrix_world[1][0], rig.matrix_world[0][0])
+    PP.set_rot(rig, f'foot.{s}', Matrix.Rotation(foot_yaw - yaw_rig, 3, 'Z') @ rest3)
+
+
+FACE = {}
+
+
+def face_vec(rig, n):
+    k = (rig.name, n)
+    if k not in FACE: FACE[k] = rig_data(rig)['rest'][n].to_3x3().inverted() @ V((0, -1, 0))
+    UPD(); return (rig.pose.bones[n].matrix.to_3x3().normalized() @ FACE[k]).normalized()
+
+
+def look_at(rig, target_w, w=1.0, parts=(('neck01', 0.35), ('head', 0.65)), maxdeg=65, eyes=True):
+    if w <= 0: return
+    ta = rig.matrix_world.inverted() @ target_w
+    for n, amt in parts:
+        F = face_vec(rig, 'head'); Dd = (ta - PP.H(rig, 'head')).normalized()
+        q = F.rotation_difference(Dd); ang = min(q.angle, math.radians(maxdeg))
+        q = Quaternion(q.axis, ang * amt * w) if q.angle > 1e-4 else Quaternion()
+        Rb = rig.pose.bones[n].matrix.to_3x3().normalized(); PP.set_rot(rig, n, q.to_matrix() @ Rb)
+    if eyes:
+        for s in 'LR':
+            n = f'eye.{s}'
+            if n not in rig.pose.bones: continue
+            F = face_vec(rig, n); Dd = (ta - PP.H(rig, n)).normalized(); q = F.rotation_difference(Dd)
+            ang = min(q.angle, math.radians(28)) * w
+            if q.angle > 1e-4:
+                Rb = rig.pose.bones[n].matrix.to_3x3().normalized(); PP.set_rot(rig, n, Quaternion(q.axis, ang).to_matrix() @ Rb)
+
+
+def lids(rig, amount):
+    """Close the upper eyelids (orbicularis03) by amount 0..1."""
+    if amount <= 0: return
+    deg = float(ARGS.get('lid_deg', '34'))
+    for n in rig_data(rig)['lids']:
+        if n.startswith('orbicularis03'):
+            pb = rig.pose.bones[n]; pb.rotation_quaternion = Quaternion((1, 0, 0), math.radians(deg * amount)) @ pb.rotation_quaternion
+
+
+def blink_amt(t, times):
+    a = 0.0
+    for b in times:
+        dt = abs(t - b)
+        if dt < 0.04: a = max(a, 1.0)
+        elif dt < 0.1: a = max(a, 0.5)
+    return a
+
+
+ss = lambda u: (lambda x: x * x * (3 - 2 * x))(max(0.0, min(1.0, u)))
+lerp = lambda a, b, u: a + (b - a) * u
+
+
+# ------------------------------------------------------------------ blocking
+class Plan:
+    pass
+
+
+def plan_shots(Hr, Dr, clips, metas):
+    pl = Plan(); hr = Hr['rig']; dh = rig_data(hr)
+    W, S, I, T = clips['walk'], clips['sit'], clips.get('idle'), clips['talk']
+    ankle0 = dh['rest']['foot.L'].translation.z
+    # --- walk: cycle, heading, floor offset, double-support time
+    TW = (len(W) - 1) / 30; dW = W[-1]['hip'] - W[0]['hip']; dW.z = 0
+    pl.TW, pl.dW = TW, dW
+    meshes(False)
+    zs = []
+    for i, p in enumerate(W):
+        set_pose(hr, p, p['hip'].z, (0, 0), 0); zs.append((wpos(hr, 'foot.L').z, wpos(hr, 'foot.R').z))
+    minz = min(min(a, b) for a, b in zs); pl.dzw = ankle0 - minz
+    ids = min(range(len(zs)), key=lambda i: max(zs[i]))
+    pl.tds = ids / 30
+    pl.yaw_w = math.atan2(0, 1) - math.atan2(dW.y, dW.x)
+    log(f'walk: {len(W)} fr, {TW:.2f}s, stride {dW.length:.2f} m/cycle ({dW.length / TW:.2f} m/s), floor fix {pl.dzw * 100:.1f} cm, double support at {pl.tds:.2f}s')
+    # --- sit: trim, hip heights, seat target
+    hz = [p['hip'].z for p in S]; h0 = hz[0]; hend = min(hz)
+    i0 = next((i for i, z in enumerate(hz) if z < h0 - 0.01), 0); i0 = max(0, i0 - 8)
+    i1 = next((i for i, z in enumerate(hz) if z <= hend + 0.006), len(hz) - 1); i1 = min(len(hz) - 1, i1 + 8)
+    pl.s0, pl.s1 = i0 / 30, i1 / 30; pl.h0, pl.hend = S[i0]['hip'].z, S[i1]['hip'].z
+    m1 = metas['bed']; seat = K.plate_pt(m1, 'seat')
+    pl.Hs = V((seat.x, seat.y + float(ARGS.get('seat_back', '0.09')), seat.z + float(ARGS.get('seat_up', '0.085'))))
+    pl.yaw_s = 0.0
+    dS = S[i1]['hip'] - S[i0]['hip']; dS.z = 0
+    pl.R0 = pl.Hs.copy(); pl.R0.z = 0; pl.R0 -= Matrix.Rotation(pl.yaw_s, 3, 'Z') @ dS
+    pl.dz = pl.Hs.z - pl.hend
+    log(f'sit: {pl.s1 - pl.s0:.2f}s used of {(len(S) - 1) / 30:.2f}s, hip {pl.h0:.2f}->{pl.hend:.2f} m, backward {dS.length:.2f} m, seat raise {pl.dz * 100:.1f} cm')
+    # --- timing
+    pl.Tw = float(ARGS.get('walk_s', '1.0')); pl.Ttr = float(ARGS.get('turn_s', '0.6')); pl.Thold = float(ARGS.get('hold_s', '0.7'))
+    k = math.ceil((pl.Tw - pl.tds) / TW); pl.tc_end = pl.tds + max(0, k) * TW
+    pl.WE = pl.R0 - V((float(ARGS.get('turn_slide', '0.12')), 0, 0))
+    pl.T1 = pl.Tw + pl.Ttr + (pl.s1 - pl.s0) + pl.Thold
+    pl.N1 = int(round(pl.T1 * FPS))
+    # pins
+    set_pose(hr, walk_pose(pl, W, pl.Tw), *walk_place(pl, W, pl.Tw))
+    pl.pinW = {s: wpos(hr, f'foot.{s}') for s in 'LR'}
+    sp = sample(S, pl.s0); set_pose(hr, sp, sp['hip'].z + pl.dzw, (pl.R0.x, pl.R0.y), pl.yaw_s)
+    pl.pinS = {s: wpos(hr, f'foot.{s}') for s in 'LR'}
+    for s in 'LR': pl.pinW[s].z = ankle0; pl.pinS[s].z = ankle0
+    back = min('LR', key=lambda s: pl.pinW[s].x)     # the trailing foot steps first
+    pl.order = [back, 'R' if back == 'L' else 'L']
+    log(f'shot1: walk {pl.Tw:.2f}s + turn {pl.Ttr:.2f}s + sit {pl.s1 - pl.s0:.2f}s + hold {pl.Thold:.2f}s = {pl.T1:.2f}s ({pl.N1} frames)')
+    # --- shot 2 (ER)
+    m2 = metas['er']; pl.T2 = NF / FPS - pl.T1
+    pl.doc_feet = K.plate_pt(m2, 'docFeet'); pl.doc_feet.z = 0; pl.doc_feet.x += float(ARGS.get('doc_dx', '0.05'))
+    pl.pat_head = K.plate_pt(m2, 'head')
+    to = pl.pat_head - pl.doc_feet; pl.yaw_d = math.atan2(to.y, to.x) - math.atan2(-1, 0) + math.radians(float(ARGS.get('doc_turn', '-12')))
+    pl.tc0 = float(ARGS.get('talk_t0', '0.4'))
+    dr = Dr['rig']; ank_d = rig_data(dr)['rest']['foot.L'].translation.z
+    fz = []; fxy = {'L': [], 'R': []}
+    for i in range(int(pl.tc0 * 30), min(len(T), int((pl.tc0 + pl.T2) * 30) + 2)):
+        p = T[i]; set_pose(dr, p, p['hip'].z, (0, 0), 0)
+        for s in 'LR':
+            q = wpos(dr, f'foot.{s}'); fxy[s].append(q.copy()); fz.append(q.z)
+    pl.dzd = ank_d - min(fz)
+    drift = max((max((a - fxy[s][0]).xy.length for a in fxy[s])) for s in 'LR')
+    pl.pin_doc = drift < 0.06
+    log(f'talk: {len(T) / 30:.2f}s clip, foot drift {drift * 100:.1f} cm -> pin feet {pl.pin_doc}, floor fix {pl.dzd * 100:.1f} cm')
+    meshes(True)
+    log(f'shot2: {pl.T2:.2f}s; lids bones: {rig_data(hr)["lids"]}')
+    return pl
+
+
+def walk_pose(pl, W, t):
+    c = pl.tc_end - pl.Tw + t; k = math.floor(c / pl.TW); cm = c - k * pl.TW
+    return sample(W, cm)
+
+
+def walk_place(pl, W, t):
+    c = pl.tc_end - pl.Tw + t; k = math.floor(c / pl.TW); cm = c - k * pl.TW
+    ke = math.floor(pl.tc_end / pl.TW); cme = pl.tc_end - ke * pl.TW
+    hip = sample(W, cm)['hip'] + pl.dW * k; hip_e = sample(W, cme)['hip'] + pl.dW * ke
+    d = hip - hip_e; d.z = 0; d = Matrix.Rotation(pl.yaw_w, 3, 'Z') @ d
+    return sample(W, cm)['hip'].z + pl.dzw, (pl.WE.x + d.x, pl.WE.y + d.y), pl.yaw_w
+
+
+def pose_shot1(pl, Hr, clips, t):
+    hr = Hr['rig']; W, S, I = clips['walk'], clips['sit'], clips.get('idle')
+    if t <= pl.Tw:
+        p = walk_pose(pl, W, t); zr, xy, yaw = walk_place(pl, W, t); set_pose(hr, p, zr, xy, yaw); return 'walk'
+    if t <= pl.Tw + pl.Ttr:
+        u = (t - pl.Tw) / pl.Ttr; e = ss(u)
+        A = walk_pose(pl, W, pl.Tw); B = sample(S, pl.s0); p = blend(A, B, e)
+        zA = walk_place(pl, W, pl.Tw)[0]; zB = B['hip'].z + pl.dzw
+        ep = 1 - (1 - u) ** 2; xy = (lerp(pl.WE.x, pl.R0.x, ep), lerp(pl.WE.y, pl.R0.y, ep))
+        yaw = lerp(pl.yaw_w, pl.yaw_s, e)
+        set_pose(hr, p, lerp(zA, zB, e), xy, yaw)
+        for k, s in enumerate(pl.order):
+            a, b = (0.0, 0.55) if k == 0 else (0.42, 0.97)
+            v = (u - a) / (b - a); vv = ss(v)
+            tgt = pl.pinW[s].lerp(pl.pinS[s], vv) + V((0, 0, 0.055 * math.sin(math.pi * max(0, min(1, v)))))
+            foot_ik(hr, s, tgt, lerp(pl.yaw_w, pl.yaw_s, vv))
+        return 'turn'
+    ts = t - pl.Tw - pl.Ttr; c = pl.s0 + ts
+    if c <= pl.s1:
+        p = sample(S, c)
+        prog = max(0.0, min(1.0, (pl.h0 - p['hip'].z) / max(1e-3, pl.h0 - pl.hend)))
+        d = p['hip'] - sample(S, pl.s0)['hip']; d.z = 0; d = Matrix.Rotation(pl.yaw_s, 3, 'Z') @ d
+        set_pose(hr, p, p['hip'].z + pl.dzw * (1 - prog) + pl.dz * prog, (pl.R0.x + d.x, pl.R0.y + d.y), pl.yaw_s)
+        for s in 'LR': foot_ik(hr, s, pl.pinS[s], pl.yaw_s)
+        return 'sit'
+    th = c - pl.s1; Pend = sample(S, pl.s1)
+    if I:
+        e = ss(th / 0.5); p = blend(Pend, sample(I, th), e)
+        zi = sample(I, th)['hip'].z - I[0]['hip'].z
+        set_pose(hr, p, pl.Hs.z + zi * e, (pl.Hs.x, pl.Hs.y), pl.yaw_s)
+    else:
+        set_pose(hr, Pend, pl.Hs.z, (pl.Hs.x, pl.Hs.y), pl.yaw_s)
+    for s in 'LR': foot_ik(hr, s, pl.pinS[s], pl.yaw_s)
+    return 'hold'
+
+
+def pose_shot2(pl, Hr, Dr, clips, t, LIE):
+    hr, dr = Hr['rig'], Dr['rig']; T = clips['talk']
+    # doctor: talking clip, feet pinned, head toward the patient, blinks
+    c = pl.tc0 + t; p = sample(T, c); p0 = sample(T, pl.tc0)
+    d = p['hip'] - p0['hip']; d.z = 0; d = Matrix.Rotation(pl.yaw_d, 3, 'Z') @ d
+    set_pose(dr, p, p['hip'].z + pl.dzd, (pl.doc_feet.x + d.x, pl.doc_feet.y + d.y), pl.yaw_d)
+    if pl.pin_doc:
+        if not hasattr(pl, 'pinD'):
+            set_pose(dr, p0, p0['hip'].z + pl.dzd, (pl.doc_feet.x, pl.doc_feet.y), pl.yaw_d)
+            pl.pinD = {s: wpos(dr, f'foot.{s}') for s in 'LR'}
+            for s in 'LR': pl.pinD[s].z = rig_data(dr)['rest']['foot.L'].translation.z
+            set_pose(dr, p, p['hip'].z + pl.dzd, (pl.doc_feet.x + d.x, pl.doc_feet.y + d.y), pl.yaw_d)
+        for s in 'LR': foot_ik(dr, s, pl.pinD[s], pl.yaw_d)
+    look_at(dr, pl.pat_head + V((0, 0, 0.05)), w=0.55, parts=(('head', 1.0),), eyes=True)
+    lids(dr, blink_amt(t, (0.9, 2.7)))
+    # patient: lying pose (stored), turns the head on the pillow to the doctor, blinks
+    for n, mb in LIE['basis'].items(): hr.pose.bones[n].matrix_basis = mb
+    hr.matrix_world = LIE['mw']; UPD()
+    w = ss((t - 0.35) / 0.6)
+    look_at(hr, PP.world_bone(dr, 'head') + V((0, 0, 0.04)), w=w, parts=(('neck01', 0.3), ('head', 0.6)), maxdeg=55)
+    lids(hr, blink_amt(t, (1.5, 3.1)))
+
+
+# ------------------------------------------------------------------ ER: lying pose + draped blanket
+def pose_lie(Hr, m2):
+    hr = Hr['rig']; reset_pose(hr); PP.legs_stand(hr, 0.09); PP.arms_down(hr, out=0.11, fwd=-0.03)
+    PP.rot(hr, 'neck01', (1, 0, 0), 6)
+    ls = float(ARGS.get('lie_scale', '0.95')); inc = -90 + float(ARGS.get('incline', '9'))
+    PP.place(hr, V((0, 0, 0)), rx=inc, s=ls); hc = PP.head_center(hr)
+    PP.place(hr, K.plate_pt(m2, 'head') - hc + V((0, 0.05, -0.01)), rx=inc, s=ls)
+    return {'basis': {pb.name: pb.matrix_basis.copy() for pb in hr.pose.bones}, 'mw': hr.matrix_world.copy()}
+
+
+def blanket(Hr, hexc):
+    rig = Hr['rig']; dg = bpy.context.evaluated_depsgraph_get()
+    body = Hr['body']; me = body.evaluated_get(dg).to_mesh(); pts = [body.matrix_world @ v.co for v in me.vertices]; body.evaluated_get(dg).to_mesh_clear()
+    xc = sum(p.x for p in pts) / len(pts); ymin = min(p.y for p in pts); zbed = min(p.z for p in pts) + 0.02
+    top_y = PP.world_bone(rig, 'neck01').y - float(ARGS.get('blanket_neck', '0.025'))
+    hits = [o for o in objs_of(rig) if o.type == 'MESH' and not o.hide_render and 'faceball' not in o.name]
+    nx, ny = 30, 46; half = float(ARGS.get('blanket_half', '0.50')); x0, x1 = xc - half, xc + half; y0, y1 = ymin - 0.16, top_y
+    Z = [[zbed] * nx for _ in range(ny)]
+    for j in range(ny):
+        for i in range(nx):
+            x = x0 + (x1 - x0) * i / (nx - 1); y = y0 + (y1 - y0) * j / (ny - 1); best = zbed
+            for o in hits:
+                mi = o.matrix_world.inverted(); org = mi @ V((x, y, 3.0)); dv = (mi.to_3x3() @ V((0, 0, -1))).normalized()
+                hit, loc, n, idx = o.ray_cast(org, dv, depsgraph=dg)
+                if hit: best = max(best, (o.matrix_world @ loc).z)
+            Z[j][i] = best + 0.03
+    for it in range(8):
+        Z = [[(Z[j][i] * 2 + Z[max(0, j - 1)][i] + Z[min(ny - 1, j + 1)][i] + Z[j][max(0, i - 1)] + Z[j][min(nx - 1, i + 1)]) / 6
+              for i in range(nx)] for j in range(ny)]
+    # re-lift over the body after smoothing (smoothing must never sink the cloth into him)
+    for j in range(ny):
+        for i in range(nx):
+            x = x0 + (x1 - x0) * i / (nx - 1); y = y0 + (y1 - y0) * j / (ny - 1)
+            for o in hits:
+                mi = o.matrix_world.inverted(); org = mi @ V((x, y, 3.0)); dv = (mi.to_3x3() @ V((0, 0, -1))).normalized()
+                hit, loc, n, idx = o.ray_cast(org, dv, depsgraph=dg)
+                if hit: Z[j][i] = max(Z[j][i], (o.matrix_world @ loc).z + 0.022)
+    bm = bmesh.new(); vs = []; E = 5
+    for j in range(ny):
+        row = []
+        for i in range(nx):
+            x = x0 + (x1 - x0) * i / (nx - 1); y = y0 + (y1 - y0) * j / (ny - 1); z = Z[j][i]
+            e = min(i, nx - 1 - i)
+            if e < E:
+                k = (E - e) / E; z -= 0.26 * k ** 1.5; x += (0.025 * k) * (1 if i > nx / 2 else -1)
+            if j < 3: z -= 0.18 * ((3 - j) / 3) ** 1.5
+            row.append(bm.verts.new((x, y, z)))
+        vs.append(row)
+    for j in range(ny - 1):
+        for i in range(nx - 1): bm.faces.new((vs[j][i], vs[j][i + 1], vs[j + 1][i + 1], vs[j + 1][i]))
+    o = PP.mesh_from_bm(bm, 'prop.blanket')
+    tx = bpy.data.textures.new('wrink', 'CLOUDS'); tx.noise_scale = 0.12
+    dp = o.modifiers.new('wr', 'DISPLACE'); dp.texture = tx; dp.strength = 0.018; dp.mid_level = 0.3; dp.texture_coords = 'GLOBAL'
+    sol = o.modifiers.new('th', 'SOLIDIFY'); sol.thickness = 0.018; sol.offset = 1
+    sub = o.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 2
+    PP.prim_mat(o, hexc)
+    # folded-over top edge (turned-down band, same cloth, lighter) so the edge reads as fabric, not a slab
+    bm = bmesh.new(); rows = []
+    for k, (dy, dz) in enumerate(((-0.11, 0.006), (-0.03, 0.016), (0.0, 0.012))):
+        y = y1 + dy; j = min(ny - 1, max(0, int(round((y - y0) / (y1 - y0) * (ny - 1)))))
+        r = []
+        for i in range(nx):
+            e = min(i, nx - 1 - i); kk = (E - e) / E if e < E else 0
+            r.append(bm.verts.new((x0 + (x1 - x0) * i / (nx - 1) + (0.025 * kk) * (1 if i > nx / 2 else -1), y, Z[j][i] + dz - 0.26 * kk ** 1.5)))
+        rows.append(r)
+    for a in range(len(rows) - 1):
+        for i in range(nx - 1): bm.faces.new((rows[a][i], rows[a][i + 1], rows[a + 1][i + 1], rows[a + 1][i]))
+    b = PP.mesh_from_bm(bm, 'prop.fold')
+    sol = b.modifiers.new('th', 'SOLIDIFY'); sol.thickness = 0.014; sol.offset = 1
+    sub = b.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 2
+    PP.prim_mat(b, ARGS.get('fold_col', '#E8EEF4'))
+    for q in (o, b): q.pass_index = 1
+    log(f'blanket: x {x0:.2f}..{x1:.2f} y {y0:.2f}..{y1:.2f} bed z {zbed:.2f}')
+    return [o, b]
+
+
+# ------------------------------------------------------------------ render setup extras: soft-edged DiffDir blur + patient mask output
+def comp_extras(sc):
+    nt = sc.node_tree; rl = next(n for n in nt.nodes if n.type == 'R_LAYERS'); bw = next(n for n in nt.nodes if n.type == 'RGBTOBW')
+    bl = nt.nodes.new('CompositorNodeBlur'); px = float(ARGS.get('shade_blur', '5')) * RES
+    ok = False
+    for a, v in (('filter_type', 'GAUSS'), ('size_x', int(px)), ('size_y', int(px))):
+        try: setattr(bl, a, v); ok = True
+        except Exception: pass
+    for inp in bl.inputs:
+        if inp.name.lower() == 'size':
+            try: inp.default_value = (px, px) if hasattr(inp.default_value, '__len__') else px; ok = True
+            except Exception: pass
+    for l in list(nt.links):
+        if l.to_node == bw: nt.links.remove(l)
+    nt.links.new(rl.outputs['DiffDir'], bl.inputs[0]); nt.links.new(bl.outputs[0], bw.inputs[0])
+    log(f'shade blur {px:.0f}px set={ok}')
+    sc.view_layers[0].use_pass_object_index = True
+    idm = nt.nodes.new('CompositorNodeIDMask'); idm.index = 1; idm.use_antialiasing = True
+    nt.links.new(rl.outputs['IndexOB'], idm.inputs[0])
+    dl = nt.nodes.new('CompositorNodeDilateErode'); dl.distance = int(3 * RES) or 1
+    nt.links.new(idm.outputs[0], dl.inputs[0])
+    fo = nt.nodes.new('CompositorNodeOutputFile'); fo.base_path = K.OUT; fo.format.file_format = 'PNG'; fo.format.color_mode = 'BW'
+    fo.file_slots[0].path = f'mask_{LOOK}_'
+    nt.links.new(dl.outputs[0], fo.inputs[0])
+    return fo
+
+
+def visible(objs):
+    keep = set(objs)
+    for o in bpy.data.objects:
+        if o.type in ('MESH', 'ARMATURE'): o.hide_render = o not in keep or o.name.endswith('.faceball')
+
+
+# ------------------------------------------------------------------ main
+K.mpfb(); K.clear_scene(); sc = K.scene_setup(res=RES, samples=int(ARGS.get('samples', '16')))
+sc.render.use_persistent_data = True
+fo = comp_extras(sc)
+t0 = time.time()
+Hr = build('hero'); Dr = build('doctor')
+for P in (Hr, Dr):
+    for o in objs_of(P['rig']):
+        if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
+log(f'BUILD {time.time() - t0:.1f}s')
+hr, dr = Hr['rig'], Dr['rig']
+metas = {'bed': json.load(open(os.path.join(HERE, 'plates', 'bed_teen_s.json'))), 'er': json.load(open(os.path.join(HERE, 'plates', 'er_adult_b.json')))}
+
+if WHAT == 'stills':
+    fo.mute = True
+    for P, tag, angs in ((Hr, 'hero', (0, 45, 90, 180)), (Dr, 'doctor', (0, 45, 180))):
+        rig = P['rig']; visible(objs_of(rig)); reset_pose(rig); PP.neutral(P)
+        cam = K.camera((0, -6.2, 0.92), (0, 0, 0.86), lens=95)
+        K.sun_from_cam(cam)
+        for a in angs:
+            PP.place(rig, V((0, 0, 0)), rz=a); R(f'{LOOK}_still_{tag}_{a}')
+        for a in (0, 35, 180):
+            PP.place(rig, V((0, 0, 0)), rz=a); hc = PP.head_center(rig)
+            c2 = K.camera(hc + V((0, -1.25, -0.04)), hc + V((0, 0, -0.06)), lens=85); K.sun_from_cam(c2); R(f'{LOOK}_still_{tag}_face_{a}')
+        if tag == 'hero':
+            PP.place(rig, V((0, 0, 0)), rz=0); rig_data(rig)
+            lids(rig, 1.0); hc = PP.head_center(rig)
+            c2 = K.camera(hc + V((0, -1.25, -0.04)), hc + V((0, 0, -0.06)), lens=85); K.sun_from_cam(c2); R(f'{LOOK}_still_{tag}_blink')
+        P['rig'].matrix_world = Matrix.Translation(V((30, 0, 0)))
+else:
+    # motion parts
+    assert MX and os.path.isdir(MX), 'motion pack missing'
+    t1 = time.time(); meshes(False)
+    src = {k: load_fbx(f) for k, f in (('walk', 'Walking'), ('sit', 'Stand To Sit'), ('idle', 'Sitting Idle'), ('talk', ARGS.get('talk', 'Talking (1)')))}
+    hand_rest(hr); hand_rest(dr)
+    clips = {}
+    for k, s in src.items():
+        rig = dr if k == 'talk' else hr
+        O = offsets(rig, s); clips[k] = bake(rig, s, O, max_s=6.0 if k in ('idle', 'talk') else None)
+    for s in src.values(): bpy.data.objects.remove(s['arm'], do_unlink=True)
+    for a in list(bpy.data.actions): bpy.data.actions.remove(a)
+    meshes(True)
+    log(f'RETARGET {time.time() - t1:.1f}s')
+    pl = plan_shots(Hr, Dr, clips, metas)
+    m2 = metas['er']; meshes(False); LIE = pose_lie(Hr, m2); meshes(True)
+    for o in objs_of(hr):
+        if o.type == 'MESH': o.pass_index = 1
+    blk = blanket(Hr, ARGS.get('blanket_col', '#2C6FA8'))
+    cam1 = K.plate_cam(metas['bed']); cam2 = K.plate_cam(m2)
+    a, b = (int(x) for x in WHAT.split('-'))
+    frames = list(range(a, min(b, NF), STEP))
+    # skate / contact summary over the whole shot 1 (feet on the floor)
+    meshes(False); prev = {}; slide = {'walk': 0, 'turn': 0, 'sit': 0, 'hold': 0}; lowz = 9
+    ank = rig_data(hr)['rest']['foot.L'].translation.z
+    for f in range(0, pl.N1):
+        ph = pose_shot1(pl, Hr, clips, f / FPS)
+        for s in 'LR':
+            q = wpos(hr, f'foot.{s}'); lowz = min(lowz, q.z - ank)
+            if q.z < ank + 0.02 and s in prev and prev[s][0].z < ank + 0.02 and prev[s][1] == ph:
+                slide[ph] = max(slide[ph], (q - prev[s][0]).xy.length)
+            prev[s] = (q, ph)
+    log('planted-foot max slide per frame (cm): ' + ', '.join(f'{k} {v * 100:.1f}' for k, v in slide.items()) + f'; lowest ankle vs floor {lowz * 100:.1f} cm')
+    meshes(True)
+    for f in frames:
+        meshes(False)
+        if f < pl.N1:
+            ph = pose_shot1(pl, Hr, clips, f / FPS); meshes(True)
+            visible(objs_of(hr)); sc.camera = cam1; K.sun_from_cam(cam1); fo.mute = True
+            for o in objs_of(hr):
+                if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
+        else:
+            pose_shot2(pl, Hr, Dr, clips, (f - pl.N1) / FPS, LIE); meshes(True)
+            vis = [o for o in objs_of(hr) + objs_of(dr) if not ('shoe' in o.name.lower() and o in objs_of(hr))] + blk
+            visible(vis); sc.camera = cam2; K.sun_from_cam(cam2); fo.mute = False
+        sc.frame_current = f
+        R(f'{LOOK}_{f:04d}')
+    json.dump({'N1': pl.N1, 'NF': NF}, open(os.path.join(K.OUT, f'shots_{LOOK}.json'), 'w'))
+json.dump(TIMES, open(os.path.join(K.OUT, f'times_{LOOK}_{WHAT}.json'), 'w'), indent=1)
+v = [x for k, x in TIMES.items()]
+log('TIMES n=%d mean=%.1fs' % (len(v), sum(v) / max(1, len(v))))
+K.done()
