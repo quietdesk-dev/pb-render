@@ -11,7 +11,7 @@ import k8lib as K
 import people as PP
 from k8lib import log, ARGS
 
-PART = ARGS.get('part', 'A:stills'); LOOK, WHAT = PART.split(':', 1)
+PART = ARGS.get('part', 'A:stills'); LOOK, WHAT = PART.split(':', 1) if ':' in PART else ('A', PART)   # K10 imports this module
 RES = float(ARGS.get('res', '1.0')); STEP = int(ARGS.get('step', '1'))
 HERE = os.path.dirname(os.path.abspath(__file__)); MX = os.environ.get('MX_DIR', '')
 FPS = 15; NF = int(ARGS.get('frames', '120'))
@@ -748,91 +748,92 @@ def visible(objs):
 
 
 # ------------------------------------------------------------------ main
-K.mpfb(); K.clear_scene(); sc = K.scene_setup(res=RES, samples=int(ARGS.get('samples', '16')))
-sc.render.use_persistent_data = True
-fo = comp_extras(sc)
-t0 = time.time()
-Hr = build('hero'); Dr = build('doctor')
-for P in (Hr, Dr):
-    for o in objs_of(P['rig']):
-        if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
-log(f'BUILD {time.time() - t0:.1f}s')
-hr, dr = Hr['rig'], Dr['rig']
-metas = {'bed': json.load(open(os.path.join(HERE, 'plates', 'bed_teen_s.json'))), 'er': json.load(open(os.path.join(HERE, 'plates', 'er_adult_b.json')))}
+if __name__ == '__main__':   # K10: importable (k10.py reuses the helpers)
+    K.mpfb(); K.clear_scene(); sc = K.scene_setup(res=RES, samples=int(ARGS.get('samples', '16')))
+    sc.render.use_persistent_data = True
+    fo = comp_extras(sc)
+    t0 = time.time()
+    Hr = build('hero'); Dr = build('doctor')
+    for P in (Hr, Dr):
+        for o in objs_of(P['rig']):
+            if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
+    log(f'BUILD {time.time() - t0:.1f}s')
+    hr, dr = Hr['rig'], Dr['rig']
+    metas = {'bed': json.load(open(os.path.join(HERE, 'plates', 'bed_teen_s.json'))), 'er': json.load(open(os.path.join(HERE, 'plates', 'er_adult_b.json')))}
 
-if WHAT == 'stills':
-    fo.mute = True
-    for P, tag, angs in ((Hr, 'hero', (0, 45, 90, 180)), (Dr, 'doctor', (0, 45, 180))):
-        rig = P['rig']; visible(objs_of(rig)); reset_pose(rig); PP.neutral(P)
-        cam = K.camera((0, -6.2, 0.92), (0, 0, 0.86), lens=95)
-        K.sun_from_cam(cam)
-        for a in angs:
-            PP.place(rig, V((0, 0, 0)), rz=a); R(f'{LOOK}_still_{tag}_{a}')
-        for a in (0, 35, 180):
-            PP.place(rig, V((0, 0, 0)), rz=a); hc = PP.head_center(rig)
-            c2 = K.camera(hc + V((0, -1.25, -0.04)), hc + V((0, 0, -0.06)), lens=85); K.sun_from_cam(c2); R(f'{LOOK}_still_{tag}_face_{a}')
-        if tag == 'hero':
-            PP.place(rig, V((0, 0, 0)), rz=0); rig_data(rig)
-            lids(rig, 1.0); hc = PP.head_center(rig)
-            c2 = K.camera(hc + V((0, -1.25, -0.04)), hc + V((0, 0, -0.06)), lens=85); K.sun_from_cam(c2); R(f'{LOOK}_still_{tag}_blink')
-        P['rig'].matrix_world = Matrix.Translation(V((30, 0, 0)))
-else:
-    # motion parts
-    assert MX and os.path.isdir(MX), 'motion pack missing'
-    t1 = time.time(); meshes(False)
-    src = {k: load_fbx(f) for k, f in (('walk', 'Walking'), ('sit', 'Stand To Sit'), ('idle', 'Sitting Idle'), ('talk', ARGS.get('talk', 'Talking (1)')))}
-    hand_rest(hr); hand_rest(dr)
-    clips = {}
-    for k, s in src.items():
-        rig = dr if k == 'talk' else hr
-        O = offsets(rig, s); clips[k] = bake(rig, s, O, max_s=6.0 if k in ('idle', 'talk') else None)
-    for s in src.values(): bpy.data.objects.remove(s['arm'], do_unlink=True)
-    for a in list(bpy.data.actions): bpy.data.actions.remove(a)
-    meshes(True)
-    log(f'RETARGET {time.time() - t1:.1f}s')
-    pl = plan_shots(Hr, Dr, clips, metas)
-    m2 = metas['er']; meshes(False); LIE = pose_lie(Hr, m2); meshes(True)
-    pl.pat_head = PP.head_center(hr); PIL = pillow(Hr)
-    for o in objs_of(hr):
-        if o.type == 'MESH': o.pass_index = 1
-    bed_end = K.plate_pt(m2, 'bedEdge'); blk = blanket(Hr, ARGS.get('blanket_col', '#2C6FA8'), y_foot=bed_end.y + 0.06)
-    cam1 = K.plate_cam(metas['bed']); cam2 = K.plate_cam(m2); sc.camera = cam1
-    a, b = (int(x) for x in WHAT.split('-'))
-    frames = list(range(a, min(b, NF), STEP))
-    # skate / contact summary over the whole shot 1 (feet on the floor)
-    meshes(False); prev = {}; slide = {'walk': 0, 'turn': 0, 'sit': 0, 'hold': 0}; lowz = 9
-    ank = rig_data(hr)['rest']['foot.L'].translation.z
-    for f in range(0, pl.N1):
-        ph = pose_shot1(pl, Hr, clips, f / FPS)
-        for s in 'LR':
-            q = wpos(hr, f'foot.{s}'); lowz = min(lowz, q.z - ank)
-            if q.z < ank + 0.02 and s in prev and prev[s][0].z < ank + 0.02 and prev[s][1] == ph:
-                slide[ph] = max(slide[ph], (q - prev[s][0]).xy.length)
-            prev[s] = (q, ph)
-    from bpy_extras.object_utils import world_to_camera_view as w2c
-    ux, uy = [], []
-    for f in range(0, pl.N1, 2):
-        pose_shot1(pl, Hr, clips, f / FPS)
-        for n in ('head', 'wrist.L', 'wrist.R', 'finger3-3.L', 'finger3-3.R', 'foot.L', 'foot.R', 'lowerarm01.L', 'lowerarm01.R'):
-            q = w2c(sc, cam1, hr.matrix_world @ hr.pose.bones[n].tail); ux.append(q.x); uy.append(q.y)
-    log(f'shot1 framing (bones, 0..1): x {min(ux):.3f}..{max(ux):.3f}, y {min(uy):.3f}..{max(uy):.3f}')
-    log('planted-foot max slide per frame (cm): ' + ', '.join(f'{k} {v * 100:.1f}' for k, v in slide.items()) + f'; lowest ankle vs floor {lowz * 100:.1f} cm')
-    meshes(True)
-    for f in frames:
-        meshes(False)
-        if f < pl.N1:
-            ph = pose_shot1(pl, Hr, clips, f / FPS); act_hero1(pl, Hr, f / FPS); meshes(True)
-            visible(objs_of(hr)); sc.camera = cam1; K.sun_from_cam(cam1); fo.mute = True
-            for o in objs_of(hr):
-                if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
-        else:
-            pose_shot2(pl, Hr, Dr, clips, (f - pl.N1) / FPS, LIE); meshes(True)
-            vis = [o for o in objs_of(hr) + objs_of(dr) if not ('shoe' in o.name.lower() and o in objs_of(hr))] + blk + [PIL]
-            visible(vis); sc.camera = cam2; K.sun_from_cam(cam2); fo.mute = False
-        sc.frame_current = f
-        R(f'{LOOK}_{f:04d}')
-    json.dump({'N1': pl.N1, 'NF': NF}, open(os.path.join(K.OUT, f'shots_{LOOK}.json'), 'w'))
-json.dump(TIMES, open(os.path.join(K.OUT, f'times_{LOOK}_{WHAT}.json'), 'w'), indent=1)
-v = [x for k, x in TIMES.items()]
-log('TIMES n=%d mean=%.1fs' % (len(v), sum(v) / max(1, len(v))))
-K.done()
+    if WHAT == 'stills':
+        fo.mute = True
+        for P, tag, angs in ((Hr, 'hero', (0, 45, 90, 180)), (Dr, 'doctor', (0, 45, 180))):
+            rig = P['rig']; visible(objs_of(rig)); reset_pose(rig); PP.neutral(P)
+            cam = K.camera((0, -6.2, 0.92), (0, 0, 0.86), lens=95)
+            K.sun_from_cam(cam)
+            for a in angs:
+                PP.place(rig, V((0, 0, 0)), rz=a); R(f'{LOOK}_still_{tag}_{a}')
+            for a in (0, 35, 180):
+                PP.place(rig, V((0, 0, 0)), rz=a); hc = PP.head_center(rig)
+                c2 = K.camera(hc + V((0, -1.25, -0.04)), hc + V((0, 0, -0.06)), lens=85); K.sun_from_cam(c2); R(f'{LOOK}_still_{tag}_face_{a}')
+            if tag == 'hero':
+                PP.place(rig, V((0, 0, 0)), rz=0); rig_data(rig)
+                lids(rig, 1.0); hc = PP.head_center(rig)
+                c2 = K.camera(hc + V((0, -1.25, -0.04)), hc + V((0, 0, -0.06)), lens=85); K.sun_from_cam(c2); R(f'{LOOK}_still_{tag}_blink')
+            P['rig'].matrix_world = Matrix.Translation(V((30, 0, 0)))
+    else:
+        # motion parts
+        assert MX and os.path.isdir(MX), 'motion pack missing'
+        t1 = time.time(); meshes(False)
+        src = {k: load_fbx(f) for k, f in (('walk', 'Walking'), ('sit', 'Stand To Sit'), ('idle', 'Sitting Idle'), ('talk', ARGS.get('talk', 'Talking (1)')))}
+        hand_rest(hr); hand_rest(dr)
+        clips = {}
+        for k, s in src.items():
+            rig = dr if k == 'talk' else hr
+            O = offsets(rig, s); clips[k] = bake(rig, s, O, max_s=6.0 if k in ('idle', 'talk') else None)
+        for s in src.values(): bpy.data.objects.remove(s['arm'], do_unlink=True)
+        for a in list(bpy.data.actions): bpy.data.actions.remove(a)
+        meshes(True)
+        log(f'RETARGET {time.time() - t1:.1f}s')
+        pl = plan_shots(Hr, Dr, clips, metas)
+        m2 = metas['er']; meshes(False); LIE = pose_lie(Hr, m2); meshes(True)
+        pl.pat_head = PP.head_center(hr); PIL = pillow(Hr)
+        for o in objs_of(hr):
+            if o.type == 'MESH': o.pass_index = 1
+        bed_end = K.plate_pt(m2, 'bedEdge'); blk = blanket(Hr, ARGS.get('blanket_col', '#2C6FA8'), y_foot=bed_end.y + 0.06)
+        cam1 = K.plate_cam(metas['bed']); cam2 = K.plate_cam(m2); sc.camera = cam1
+        a, b = (int(x) for x in WHAT.split('-'))
+        frames = list(range(a, min(b, NF), STEP))
+        # skate / contact summary over the whole shot 1 (feet on the floor)
+        meshes(False); prev = {}; slide = {'walk': 0, 'turn': 0, 'sit': 0, 'hold': 0}; lowz = 9
+        ank = rig_data(hr)['rest']['foot.L'].translation.z
+        for f in range(0, pl.N1):
+            ph = pose_shot1(pl, Hr, clips, f / FPS)
+            for s in 'LR':
+                q = wpos(hr, f'foot.{s}'); lowz = min(lowz, q.z - ank)
+                if q.z < ank + 0.02 and s in prev and prev[s][0].z < ank + 0.02 and prev[s][1] == ph:
+                    slide[ph] = max(slide[ph], (q - prev[s][0]).xy.length)
+                prev[s] = (q, ph)
+        from bpy_extras.object_utils import world_to_camera_view as w2c
+        ux, uy = [], []
+        for f in range(0, pl.N1, 2):
+            pose_shot1(pl, Hr, clips, f / FPS)
+            for n in ('head', 'wrist.L', 'wrist.R', 'finger3-3.L', 'finger3-3.R', 'foot.L', 'foot.R', 'lowerarm01.L', 'lowerarm01.R'):
+                q = w2c(sc, cam1, hr.matrix_world @ hr.pose.bones[n].tail); ux.append(q.x); uy.append(q.y)
+        log(f'shot1 framing (bones, 0..1): x {min(ux):.3f}..{max(ux):.3f}, y {min(uy):.3f}..{max(uy):.3f}')
+        log('planted-foot max slide per frame (cm): ' + ', '.join(f'{k} {v * 100:.1f}' for k, v in slide.items()) + f'; lowest ankle vs floor {lowz * 100:.1f} cm')
+        meshes(True)
+        for f in frames:
+            meshes(False)
+            if f < pl.N1:
+                ph = pose_shot1(pl, Hr, clips, f / FPS); act_hero1(pl, Hr, f / FPS); meshes(True)
+                visible(objs_of(hr)); sc.camera = cam1; K.sun_from_cam(cam1); fo.mute = True
+                for o in objs_of(hr):
+                    if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
+            else:
+                pose_shot2(pl, Hr, Dr, clips, (f - pl.N1) / FPS, LIE); meshes(True)
+                vis = [o for o in objs_of(hr) + objs_of(dr) if not ('shoe' in o.name.lower() and o in objs_of(hr))] + blk + [PIL]
+                visible(vis); sc.camera = cam2; K.sun_from_cam(cam2); fo.mute = False
+            sc.frame_current = f
+            R(f'{LOOK}_{f:04d}')
+        json.dump({'N1': pl.N1, 'NF': NF}, open(os.path.join(K.OUT, f'shots_{LOOK}.json'), 'w'))
+    json.dump(TIMES, open(os.path.join(K.OUT, f'times_{LOOK}_{WHAT}.json'), 'w'), indent=1)
+    v = [x for k, x in TIMES.items()]
+    log('TIMES n=%d mean=%.1fs' % (len(v), sum(v) / max(1, len(v))))
+    K.done()
