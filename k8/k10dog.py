@@ -57,20 +57,34 @@ def verts():
 
 # scale + facing (forward = body -> head)
 at(0.0); vs = verts(); hz = max(v.z for v in vs) - min(v.z for v in vs)
-s = H_TARGET / hz; arm.scale = (s * arm.scale[0],) * 3; bpy.context.view_layer.update(); at(0.0)
+ROOT = arm
+while ROOT.parent: ROOT = ROOT.parent
+ROOT.rotation_mode = 'XYZ'
+s = H_TARGET / hz; ROOT.scale = tuple(x * s for x in ROOT.scale); bpy.context.view_layer.update(); at(0.0)
+vs = verts(); log(f'dog scaled x{s:.3f}: height {max(v.z for v in vs) - min(v.z for v in vs):.2f} m (root {ROOT.name})')
 fw = bw('Head') - bw('Body'); fw.z = 0; fw.normalize()
-want = math.radians(ANGD); cur = math.atan2(fw.x, -fw.y); arm.rotation_mode = 'XYZ'
-arm.rotation_euler.z += want - cur; bpy.context.view_layer.update(); at(0.0)
-vs = verts(); zmin = min(v.z for v in vs); arm.location.z -= zmin; bpy.context.view_layer.update()
+want = math.radians(ANGD); cur = math.atan2(fw.x, -fw.y)
+ROOT.rotation_euler.z += want - cur; bpy.context.view_layer.update(); at(0.0)
+vs = verts(); zmin = min(v.z for v in vs); ROOT.location.z -= zmin; bpy.context.view_layer.update()
 F = V((math.sin(want), -math.cos(want), 0)); Lf = V((math.cos(want), math.sin(want), 0))
 N = max(8, round(TA * FPS)) if LOOP else round(TA * FPS)
 foot = {'L': 'FrontLowerLeg.L', 'R': 'FrontLowerLeg.R'}
+
+
+def paws(vs=None):
+    vs = vs or verts(); bd = bw('Body'); lo = min(p.z for p in vs)
+    out = {}
+    for s_, sg in (('L', 1), ('R', -1)):
+        c = [p for p in vs if p.z < lo + 0.05 and (p - bd).dot(F) > 0 and sg * (p - bd).dot(Lf) > 0]
+        if not c: c = [p for p in vs if p.z < lo + 0.05 and (p - bd).dot(F) > 0]
+        c.sort(key=lambda p: p.z); c = c[:max(3, len(c) // 3)]; out[s_] = sum(c, V()) / len(c)
+    return out
 # in-place gait -> travel speed from the planted front foot (walk / run only)
 v = 0.0
 if ACTION in ('walk', 'run'):
     smp = []
     for k in range(0, 61):
-        at(k * TA / 60); smp.append({s_: bw(foot[s_], True) for s_ in 'LR'})
+        at(k * TA / 60); smp.append(paws())
     lo = min(min(p['L'].z, p['R'].z) for p in smp); sp = []
     for k in range(1, 61):
         for s_ in 'LR':
@@ -97,7 +111,7 @@ def mouth():
 
 A = []; ext = [1e9] * 2 + [-1e9] * 2; prev = None; toes = []
 for i in range(N):
-    at(i / FPS); toes.append({s_: bw(foot[s_], True) + travel(i / FPS) for s_ in 'LR'})
+    at(i / FPS); pw = paws(); toes.append({s_: pw[s_] + travel(i / FPS) for s_ in 'LR'})
 tfl = min(min(d['L'].z, d['R'].z) for d in toes)
 for i in range(N):
     t = i / FPS; at(t); tr = travel(t)
@@ -108,11 +122,11 @@ for i in range(N):
     pv = toes[i - 1] if i else toes[1]
     for s_ in 'LR':
         mv = toes[i][s_] - pv[s_]; mv.z = 0
-        fe[s_] = [round(c, 1) for c in proj(bw(foot[s_], True))] + [1 if (toes[i][s_].z - tfl < 0.02 and mv.length < 0.01) else 0]
+        fe[s_] = [round(c, 1) for c in proj(toes[i][s_] - tr)] + [1 if (toes[i][s_].z - tfl < 0.02 and mv.length < 0.01) else 0]
     org = V((body.x, body.y, 0)); a = {'org': [round(c, 1) for c in proj(org)], 'root': [round(tr.dot(V((1, 0, 0))), 4), round(-tr.dot(V((0, 1, 0))), 4)],
                                        'head': [round(hp[0], 1), round(hp[1], 1), round(r, 1)],
                                        'hands': {'L': [round(c, 1) for c in proj(mouth())], 'R': [round(c, 1) for c in proj(bw('Neck1'))]}, 'feet': fe}
-    pl = [bw(foot[s_], True) for s_ in 'LR' if fe[s_][2]]; m = (sum(pl, V()) / len(pl)) if pl else org; m.z = 0
+    pl = [toes[i][s_] - tr for s_ in 'LR' if fe[s_][2]]; m = (sum(pl, V()) / len(pl)) if pl else org; m.z = 0
     a['base'] = [round(c, 1) for c in proj(m)]; A.append(a)
 mg = 0.15 * ppm0
 x0, y0 = max(0, int(ext[0] - mg)), max(0, int(ext[1] - mg)); x1, y1 = min(W, int(ext[2] + mg)), min(Hh, int(ext[3] + mg * 0.5))
