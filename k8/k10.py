@@ -628,7 +628,24 @@ def ppm_at(P):
 
 
 # ------------------------------------------------------------------ one frame
+POSES = {}
+
+
 def frame(t):
+    """Pose frame t; the solved pose (bones, rig, brows, camera) is kept, so each frame is solved only once."""
+    k = round(t * FPS); rig = X.rig
+    keys = [kb for o in bpy.data.objects if o.type == 'MESH' and o.data.shape_keys for kb in o.data.shape_keys.key_blocks]
+    if k in POSES:
+        X.t = t; X.u = (t - X.lf) % X.Tp; mw, bones, kv, cl = POSES[k]
+        rig.matrix_world = mw
+        for pb in rig.pose.bones: pb.matrix_basis = bones[pb.name]
+        for kb, v in zip(keys, kv): kb.value = v
+        X.cam.location = cl; UPD(); return
+    solve_frame(t); UPD()
+    POSES[k] = (rig.matrix_world.copy(), {pb.name: pb.matrix_basis.copy() for pb in rig.pose.bones}, [kb.value for kb in keys], X.cam.location.copy())
+
+
+def solve_frame(t):
     X.t = t; X.u = (t - X.lf) % X.Tp
     rig = X.rig
     if X.base == 'walk':
@@ -827,6 +844,7 @@ else:
                    if (pb.tail - pb.head).length > 1.25 * rig.data.bones[pb.name].length + 1e-4]
             if bad: log(f'::error:: STRETCH frame {i}: {bad[:8]}'); sys.exit(4)
     X.toe_floor = min(min(d['L'].z, d['R'].z) for d in toes_all)
+    log(f'posed {len(POSES)} frames')
     if X.base == 'walk': X.cam.location.x = X.cam_x0
     pp0 = ppm_at(X.origin_w)
     mg = 0.2 * pp0; far = set()

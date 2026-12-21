@@ -520,14 +520,14 @@ FPN = {1: 'thumb', 2: 'index', 3: 'middle', 4: 'ring', 5: 'pinky'}
 
 def fingers(rig, s, base=0.0, per=None, t=0.0, live=3.0):
     """Extra curl per finger on top of the relaxed preset: base + per[finger] + a small living drift (degrees)."""
-    per = per or {}
+    per = per or {}; _, palm = PP.hand_frame(rig, s)   # the knuckles don't move while the fingers curl
     for fi in range(1, 6):
         d = base + per.get(fi, 0.0) + live * math.sin(1.7 * t + fi * 1.3)
         if abs(d) < 0.3: continue
         for j in range(1, 4):
             n = f'finger{fi}-{j}.{s}'
             if n not in rig.pose.bones: continue
-            _, palm = PP.hand_frame(rig, s); UPD(); y = rig.pose.bones[n].matrix.col[1].xyz.normalized()
+            UPD(); y = rig.pose.bones[n].matrix.col[1].xyz.normalized()
             ax = y.cross(palm)
             if ax.length < 1e-4: continue
             PP.rot(rig, n, ax, d * (0.5 if fi == 1 else (0.8 if j != 2 else 1.0)))
