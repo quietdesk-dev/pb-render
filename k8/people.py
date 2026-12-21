@@ -15,7 +15,7 @@ HERO = dict(
     clothes=["male_casualsuit02/male_casualsuit02.mhclo", "shoes05/shoes05.mhclo"], brows="eyebrow009/eyebrow009.mhclo",
     targets=[("head-scale-vert-incr", 0.15), ("head-round", 0.3), ("mouth-lowerlip-volume-decr", 0.35), ("mouth-upperlip-volume-decr", 0.3), ("l-eye-scale-incr", 0.8), ("r-eye-scale-incr", 0.8),
              ("measure-neck-circ-incr", 0.2)],
-    head_scale=1.13, curls=True, hair_th=0.03, hair_min=0.25, hair_gamma=0.7)
+    head_scale=1.13, curls=True, hair_th=0.026, hair_min=0.25, hair_gamma=0.7)
 DOCTOR = dict(
     name='doctor', skin='#B9825A', lips='#A87050', hair='#2A1E17', brow='#24190f', coat='#F7F8FA', shirt='#A9C8EE', tie='#2F4E8C', pants='#2B2F3A',
     shoe='#1E1A1A', sole='#1E1A1A', glasses='#1c1c22',
@@ -295,9 +295,12 @@ def build(P):
         if t == 'Eyes':
             img = K.first_image(o); mt = bpy.data.materials.new(o.name + '_eye'); mt.use_nodes = True; nt = mt.node_tree; nt.nodes.clear()
             tx = nt.nodes.new('ShaderNodeTexImage'); tx.image = img; em = nt.nodes.new('ShaderNodeEmission'); em.inputs[1].default_value = 1.0
-            bc = nt.nodes.new('ShaderNodeBrightContrast'); bc.inputs[1].default_value = 0.04; bc.inputs[2].default_value = 0.12
+            bw = nt.nodes.new('ShaderNodeRGBToBW'); rp = nt.nodes.new('ShaderNodeValToRGB'); cr = rp.color_ramp; cr.interpolation = 'CONSTANT'
+            cr.elements[0].position = 0.0; cr.elements[0].color = K.lin('#0E0B0B')
+            cr.elements[1].position = float(ARGS.get('eye_iris', '0.07')); cr.elements[1].color = K.lin(P.get('iris', '#3B2416'))
+            e3 = cr.elements.new(float(ARGS.get('eye_white', '0.33'))); e3.color = K.lin('#F3F2EE')
             tr = nt.nodes.new('ShaderNodeBsdfTransparent'); mx = nt.nodes.new('ShaderNodeMixShader'); out = nt.nodes.new('ShaderNodeOutputMaterial')
-            nt.links.new(tx.outputs[0], bc.inputs[0]); nt.links.new(bc.outputs[0], em.inputs[0])
+            nt.links.new(tx.outputs[0], bw.inputs[0]); nt.links.new(bw.outputs[0], rp.inputs[0]); nt.links.new(rp.outputs[0], em.inputs[0])
             nt.links.new(tx.outputs['Alpha'], mx.inputs[0]); nt.links.new(tr.outputs[0], mx.inputs[1]); nt.links.new(em.outputs[0], mx.inputs[2])
             nt.links.new(mx.outputs[0], out.inputs[0]); K.set_mat(o, mt)
         elif t == 'Eyebrows':

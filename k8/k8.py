@@ -178,16 +178,20 @@ def scenes(H, D):
     m = meta['er_adult_b']
     for o in bpy.data.objects:
         if o.name.startswith('prop.'): o.hide_render = True
-    pose_lie(H); PP.place(hr, V((0, 0, 0)), rx=-90 + float(ARGS.get('incline', '9')))
-    hc = PP.head_center(hr); PP.place(hr, K.plate_pt(m, 'head') - hc + V((0, 0.03, 0.0)), rx=-90 + float(ARGS.get('incline', '9')))
+    ls = float(ARGS.get('lie_scale', '0.95')); inc = -90 + float(ARGS.get('incline', '9'))
+    pose_lie(H); PP.place(hr, V((0, 0, 0)), rx=inc, s=ls)
+    hc = PP.head_center(hr); PP.place(hr, K.plate_pt(m, 'head') - hc + V((0, 0.06, 0.0)), rx=inc, s=ls)
     pose_doc_gesture(D); ft = K.plate_pt(m, 'docFeet'); ft.z = 0
     PP.place(dr, ft + V((0.05, 0, 0)), rz=90)
     show_only([hr, dr])
     for o in bpy.data.objects:
         if o.name.startswith('prop.'): o.hide_render = True
-    blanket(H, PP.world_bone(hr, 'spine02').y)
-    for o in bpy.data.objects:
-        if o.name in ('prop.blanket', 'prop.sheet'): o.hide_render = False
+    if ARGS.get('blanket3d', '0') == '1':
+        blanket(H, PP.world_bone(hr, 'spine02').y)
+        for o in bpy.data.objects:
+            if o.name in ('prop.blanket', 'prop.sheet'): o.hide_render = False
+    for o in objs_of(hr):
+        if 'shoes' in o.name: o.hide_render = True     # the plate blanket covers his legs; feet never poke out past the bed end
     cam = K.plate_cam(m); K.sun_from_cam(cam); R('scene_er')
     # 3. kitchen: standing 3/4 idle
     m = meta['kitchen2_e']; show_only([hr])

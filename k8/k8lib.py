@@ -199,6 +199,7 @@ def camera(loc, look, lens=None, fov_v=None):
 
 
 def sun_from_cam(cam, right=0.55, up=0.75, fwd=0.45):
+    bpy.context.view_layer.update()
     R = cam.matrix_world.to_3x3(); cr, cu, cf = R.col[0], R.col[1], -R.col[2]
     d = (cr * right - cu * up + cf * fwd).normalized()
     sun = bpy.data.objects[bpy.context.scene['sun']]
