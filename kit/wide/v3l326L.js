@@ -14,6 +14,7 @@ const { sin, cos, max, min, PI, abs } = Math;
 const CL = {
   G_lie_awake: 'g_lie_awake_34_p_bed_teen_b', G_drink: 'g_drink_34', G_hold_up: 'g_hold_up_front', G_clutch_stomach: 'g_clutch_stomach_34', S_drive: 's_drive_side', G_ride: 'g_ride_34',
   DR_doc_explain: 'dr_doc_explain_34', G_sit_up_bed: 'g_sit_up_bed_front', M_stand: 'm_stand_34', G_eat: 'g_eat_34' };
+HTMLImageElement.prototype.decode = async () => {};   // this page only: clips.js decodes ALL frames at boot (1.4-3.7 GB here -> EncodingError on the runner); without it frames decode when drawn
 const C = await useClips(X, [...new Set(Object.values(CL))]);
 const cm = (fn, id) => (g, t) => { const s = C.meta(CL[id]).pxPerM / 100; g.save(); g.scale(s, s); fn(g, t); g.restore(); };
 const ss2 = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };

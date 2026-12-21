@@ -32,7 +32,7 @@ export function driftBoard(g, u, o = {}) {
   vig(g, 0.3, 560, 1300); grain(g, u);
 }
 
-export const headsetBox = (g) => { g.lineWidth = 0.8; g.strokeStyle = INK; g.fillStyle = '#F4F6FA'; rr(g, -14, -20, 28, 18, 1.5); g.fill(); g.stroke();
+export const headsetBox = (g) => { g.translate(-4, 9); g.scale(0.72, 0.72); g.lineWidth = 0.8; g.strokeStyle = INK; g.fillStyle = '#F4F6FA'; rr(g, -14, -20, 28, 18, 1.5); g.fill(); g.stroke();
   g.fillStyle = '#1A1E2A'; rr(g, -9, -15, 18, 8, 3); g.fill(); g.fillStyle = '#4AA8F0'; g.fillRect(-14, -5, 28, 2.4); g.fillStyle = '#1A1E2A'; g.font = '900 2.6px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('VR', 8, -17.2); };
 export const towel = (g) => { g.lineWidth = 0.7; g.strokeStyle = INK; g.fillStyle = '#F2F2F6'; g.beginPath(); g.moveTo(-5, -4); g.quadraticCurveTo(0, -7, 5, -4); g.lineTo(6, 6); g.quadraticCurveTo(0, 9, -6, 6); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#C83A4A'; g.beginPath(); g.arc(1, 1, 2.4, 0, 7); g.fill(); };
 // the worn headset, drawn over the face: cx, cy = head centre (px), r = head radius (px), f = 1 / -1 facing
@@ -41,7 +41,7 @@ export function headset(g, cx, cy, r, f = 1) { g.save(); g.translate(cx, cy); g.
   g.fillStyle = '#F4F6FA'; rr(g, -0.62 * r, -0.28 * r, 1.42 * r, 0.56 * r, 0.18 * r); g.fill(); g.stroke(); g.fillStyle = '#1A1E2A'; rr(g, -0.46 * r, -0.18 * r, 1.12 * r, 0.36 * r, 0.12 * r); g.fill();
   g.fillStyle = 'rgba(120,200,255,0.5)'; g.fillRect(-0.4 * r, -0.12 * r, 0.3 * r, 0.06 * r); g.restore(); }
 // the cracked TV he carries (cm, held at the hands: a flat screen ~100 x 60 cm)
-export const tvBroken = (g) => { g.lineWidth = 1.2; g.strokeStyle = INK; g.fillStyle = '#16161E'; rr(g, -50, -45, 100, 60, 2); g.fill(); g.stroke();
+export const tvBroken = (g) => { g.translate(4, 14); g.scale(0.62, 0.62); g.lineWidth = 1.2; g.strokeStyle = INK; g.fillStyle = '#16161E'; rr(g, -50, -45, 100, 60, 2); g.fill(); g.stroke();
   g.strokeStyle = 'rgba(220,230,255,0.85)'; g.lineWidth = 0.8; const c = [8, -18]; for (let i = 0; i < 9; i++) { const a = i * 0.7 + 0.3, L = 18 + (i * 13) % 30; g.beginPath(); g.moveTo(c[0], c[1]); g.lineTo(c[0] + cos(a) * L, c[1] + sin(a) * L * 0.8); g.stroke(); }
   g.beginPath(); g.arc(c[0], c[1], 6, 0, 7); g.stroke(); };
 // a blue kiddie pool on the lawn (plate px: x, y = centre on the ground, w = width), water wobble
@@ -49,7 +49,6 @@ export function kiddiePool(g, x, y, w, u) { g.save(); g.translate(x, y); const h
   g.fillStyle = 'rgba(0,0,0,0.22)'; g.beginPath(); g.ellipse(0, h * 0.62, w * 0.52, h * 0.22, 0, 0, 7); g.fill();
   g.fillStyle = '#2E7AE8'; g.beginPath(); g.ellipse(0, h * 0.35, w / 2, h * 0.38, 0, 0, PI); g.lineTo(-w / 2, 0); g.ellipse(0, 0, w / 2, h * 0.38, 0, PI, 0, false); g.closePath(); g.fill(); g.stroke();
   g.fillStyle = '#7CD0FF'; g.beginPath(); g.ellipse(0, 0, w * 0.46, h * 0.32, 0, 0, 7); g.fill(); g.strokeStyle = 'rgba(255,255,255,0.6)'; g.lineWidth = max(3, w * 0.008); for (let i = 0; i < 3; i++) { g.beginPath(); g.ellipse(0, 0, w * (0.15 + 0.1 * i) + 6 * sin(u * 3 + i), h * (0.1 + 0.07 * i), 0, 0, 7); g.stroke(); }
-  g.fillStyle = '#FFD23A'; for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(-w * 0.4 + i * w * 0.16, h * 0.2, w * 0.03, 0, 7); g.fill(); }
   g.restore(); }
 // the front lip of the pool, drawn OVER his legs (same args)
 export function kiddiePoolFront(g, x, y, w) { g.save(); g.translate(x, y); const h = w * 0.3; g.lineWidth = max(6, w * 0.014); g.strokeStyle = INK; g.fillStyle = '#2E7AE8';
