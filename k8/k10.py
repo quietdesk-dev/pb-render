@@ -820,10 +820,10 @@ else:
         if X.rf0 is None:
             r0 = wb('root'); X.rf0 = V((r0.x, r0.y, 0))
         toes_all.append({s: wt(f'foot.{s}') for s in 'LR'})
-        if i % 10 == 0:
+        if i % 10 == 0 or i == X.N - 1:
             bad = [(pb.name, round((pb.tail - pb.head).length / max(1e-6, rig.data.bones[pb.name].length), 2)) for pb in rig.pose.bones
                    if (pb.tail - pb.head).length > 1.25 * rig.data.bones[pb.name].length + 1e-4]
-            if bad: log(f'STRETCH frame {i}: {bad[:8]}')
+            if bad: log(f'::error:: STRETCH frame {i}: {bad[:8]}'); sys.exit(4)
     X.toe_floor = min(min(d['L'].z, d['R'].z) for d in toes_all)
     if X.base == 'walk': X.cam.location.x = X.cam_x0
     pp0 = ppm_at(X.origin_w)

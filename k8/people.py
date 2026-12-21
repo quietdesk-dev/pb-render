@@ -372,7 +372,7 @@ def T(rig, n): UPD(); return rig.pose.bones[n].tail.copy()
 def set_rot(rig, n, R3):
     pb = rig.pose.bones[n]; UPD(); M = pb.matrix.copy()
     s = M.to_scale(); Mn = (R3.normalized().to_4x4() @ Matrix.Diagonal((*s, 1))); Mn.translation = M.translation
-    pb.matrix = Mn; UPD()
+    sc0 = pb.scale.copy(); pb.matrix = Mn; pb.scale = sc0; UPD()   # rotation only: never let the matrix write change the scale
 
 
 def rot(rig, n, axis, deg):

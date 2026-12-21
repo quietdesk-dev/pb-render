@@ -271,6 +271,7 @@ def set_pose(rig, pose, zr, xy, yaw):
     d = rig_data(rig)
     for pb in rig.pose.bones:
         pb.rotation_mode = 'QUATERNION'; pb.rotation_quaternion = (1, 0, 0, 0); pb.location = (0, 0, 0)
+        pb.scale = (rig.get('head_scale', 1.0),) * 3 if pb.name == 'head' else (1, 1, 1)   # scale drift must never carry over to the next frame
     for n, q in pose['loc'].items(): rig.pose.bones[n].rotation_quaternion = q
     for n, q in HANDS.get(rig.name, {}).items(): rig.pose.bones[n].rotation_quaternion = q
     Lr = d['inv']['root'] @ Matrix.LocRotScale(V((0, 0, zr)), pose['root'], V((1, 1, 1)))
