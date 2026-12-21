@@ -12,7 +12,8 @@ Library root (NOT OneDrive): C:/Users/ycbar/Videos/Powerbound/cliplib  (override
   python kit/lib/cliplib.py bump <version>     set the library version (also writes kit/lib/cliplib.json, which the cloud reads)
 
 anchors.json (optional, from the renderer, FULL-FRAME px; anything missing is found from the alpha):
-  {"pxPerM": 745, "origin": [x, y], "frames": [{"base": [x, y], "head": [x, y, r], "hands": {"R": [x, y], "L": [x, y]}}, ...]}
+  {"pxPerM": 745, "origin": [x, y], "mps": 1.4, "facing": "right", "frames": [{"base": [x, y], "head": [x, y, r], "hands": {"R": [x, y], "L": [x, y]},
+   "org": [x, y], "root": [dx_m, dz_m], "feet": {"L": [x, y, 1], "R": [x, y, 0]}}, ...]}     (full schema: kit/lib/CLIPS-README.md, "What the Blender exporter must write")
   pxPerM = rendered px per metre at the character's ground point; origin = the root's ground point (feet clip) or the seat contact (seat clip),
   ONE point for the whole clip (motion inside the clip is kept); base = this frame's ground / seat contact (contact shadow); head = centre + radius.
 Mixamo motion never goes in here: only rendered PNGs of our own characters (public release assets are fine).
@@ -62,6 +63,8 @@ def cmd_add(a):
     kind = arg(a, '--kind', 'feet'); fps = float(arg(a, '--fps', '15')); pxm = float(arg(a, '--pxm', '745'))
     an = json.load(open(arg(a, '--anchors'), encoding='utf-8')) if arg(a, '--anchors') else {}
     pxm = float(an.get('pxPerM', pxm)); AF = an.get('frames', [])
+    fps = float(an.get('fps', fps)); kind = an.get('kind', kind)   # K9b: the exporter's anchors.json wins over the CLI defaults
+    if AF and len(AF) != len(files): raise SystemExit(f'anchors.json has {len(AF)} frames for {len(files)} PNGs')
     ims = [Image.open(f).convert('RGBA') for f in files]
     infos = [alpha_info(im, kind, pxm) for im in ims]
     M = 6; ux0 = max(0, min(i[0][0] for i in infos) - M); uy0 = max(0, min(i[0][1] for i in infos) - M)
@@ -78,11 +81,14 @@ def cmd_add(a):
         nm = f'f{k:04d}.png'; im.crop((ux0, uy0, ux1, uy1)).save(os.path.join(out, nm), optimize=True)
         fr = {'f': nm, 'box': sh([bb[0], bb[1]]) + sh([bb[2], bb[3]]), 'head': sh(q.get('head', head)), 'base': sh(q.get('base', base or org))}
         if q.get('hands'): fr['hands'] = {s: sh(v) for s, v in q['hands'].items()}
+        if q.get('feet'): fr['feet'] = {s: sh(v) for s, v in q['feet'].items()}   # K9b: [x, y, planted 0/1] per foot (FOOT SLIDE)
+        if q.get('org'): fr['org'] = sh(q['org'])                                   # K9b: this frame's root ground point (px)
+        if q.get('root'): fr['root'] = [round(float(v), 4) for v in q['root']]      # K9b: root travel since frame 0, metres [dx right, dz toward camera]
         frames.append(fr)
     meta = {'id': cid, 'char': arg(a, '--char', '?'), 'action': arg(a, '--action', '?'), 'angle': arg(a, '--angle', 'front'), 'fps': fps, 'n': len(frames),
-            'loop': arg(a, '--loop', '0') == '1', 'kind': kind, 'pxPerM': pxm, 'w': ux1 - ux0, 'h': uy1 - uy0, 'origin': sh(org), 'src': [os.path.basename(f) for f in files], 'frames': frames}
+            'loop': bool(an['loop']) if 'loop' in an else arg(a, '--loop', '0') == '1', 'camera': an.get('camera', 'inplace'), 'kind': kind, 'pxPerM': pxm, 'w': ux1 - ux0, 'h': uy1 - uy0, 'origin': sh(org), 'crop': [ux0, uy0], 'full': list(ims[0].size), 'plate': an.get('plate'), 'mps': an.get('mps'), 'facing': an.get('facing', arg(a, '--facing', 'front')), 'src': [os.path.basename(f) for f in files], 'frames': frames}
     json.dump(meta, open(os.path.join(out, 'clip.json'), 'w', encoding='utf-8'), indent=1)
-    ix = load_index(LIB); ix['clips'][cid] = {k: meta[k] for k in ('char', 'action', 'angle', 'fps', 'n', 'loop', 'kind', 'pxPerM', 'w', 'h')}; save_index(LIB, ix)
+    ix = load_index(LIB); ix['clips'][cid] = {k: meta[k] for k in ('char', 'action', 'angle', 'fps', 'n', 'loop', 'kind', 'pxPerM', 'w', 'h', 'mps', 'facing')}; save_index(LIB, ix)
     print(f'ADDED {cid}: {len(frames)} frame(s) {meta["w"]}x{meta["h"]} -> {out}')
 
 
