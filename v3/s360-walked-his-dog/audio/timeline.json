@@ -1,0 +1,597 @@
+{
+ "s360_001": {
+  "start": 0.0,
+  "end": 4.025,
+  "onsets": [],
+  "text": "This guy walked his dog and almost lost a finger. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.23
+   ],
+   [
+    "guy",
+    0.323,
+    0.623
+   ],
+   [
+    "walked",
+    0.673,
+    0.898
+   ],
+   [
+    "his",
+    0.923,
+    1.048
+   ],
+   [
+    "dog",
+    1.123,
+    1.473
+   ],
+   [
+    "and",
+    1.498,
+    1.573
+   ],
+   [
+    "almost",
+    1.623,
+    1.998
+   ],
+   [
+    "lost",
+    2.048,
+    2.273
+   ],
+   [
+    "a",
+    2.298,
+    2.323
+   ],
+   [
+    "finger.",
+    2.398,
+    2.75
+   ],
+   [
+    "Here's",
+    3.023,
+    3.273
+   ],
+   [
+    "what",
+    3.323,
+    3.448
+   ],
+   [
+    "happened.",
+    3.498,
+    3.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s360_002": {
+  "start": 4.025,
+  "end": 7.665,
+  "onsets": [],
+  "text": "He wraps the leash around his fingers, so he can scroll with his other hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.323,
+    4.398
+   ],
+   [
+    "wraps",
+    4.448,
+    4.723
+   ],
+   [
+    "the",
+    4.773,
+    4.848
+   ],
+   [
+    "leash",
+    4.898,
+    5.123
+   ],
+   [
+    "around",
+    5.173,
+    5.398
+   ],
+   [
+    "his",
+    5.423,
+    5.548
+   ],
+   [
+    "fingers,",
+    5.598,
+    5.973
+   ],
+   [
+    "so",
+    6.023,
+    6.123
+   ],
+   [
+    "he",
+    6.148,
+    6.223
+   ],
+   [
+    "can",
+    6.248,
+    6.373
+   ],
+   [
+    "scroll",
+    6.448,
+    6.823
+   ],
+   [
+    "with",
+    6.848,
+    6.923
+   ],
+   [
+    "his",
+    6.948,
+    7.048
+   ],
+   [
+    "other",
+    7.098,
+    7.298
+   ],
+   [
+    "hand.",
+    7.348,
+    7.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s360_003": {
+  "start": 7.665,
+  "end": 9.635,
+  "onsets": [],
+  "text": "A cat darts across the street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    8.098,
+    8.148
+   ],
+   [
+    "cat",
+    8.223,
+    8.448
+   ],
+   [
+    "darts",
+    8.523,
+    8.823
+   ],
+   [
+    "across",
+    8.848,
+    9.148
+   ],
+   [
+    "the",
+    9.198,
+    9.248
+   ],
+   [
+    "street.",
+    9.298,
+    9.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s360_004": {
+  "start": 9.635,
+  "end": 12.765,
+  "onsets": [],
+  "text": "His dog lunges after it, full speed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    9.998,
+    10.148
+   ],
+   [
+    "dog",
+    10.223,
+    10.548
+   ],
+   [
+    "lunges",
+    10.598,
+    10.973
+   ],
+   [
+    "after",
+    11.048,
+    11.348
+   ],
+   [
+    "it,",
+    11.398,
+    11.498
+   ],
+   [
+    "full",
+    11.598,
+    11.798
+   ],
+   [
+    "speed.",
+    11.873,
+    12.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s360_005": {
+  "start": 12.765,
+  "end": 16.135,
+  "onsets": [],
+  "text": "The leash yanks tight around his fingers, and he hears a pop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.029,
+    13.104
+   ],
+   [
+    "leash",
+    13.154,
+    13.429
+   ],
+   [
+    "yanks",
+    13.504,
+    13.75
+   ],
+   [
+    "tight",
+    13.829,
+    14.054
+   ],
+   [
+    "around",
+    14.104,
+    14.329
+   ],
+   [
+    "his",
+    14.354,
+    14.454
+   ],
+   [
+    "fingers,",
+    14.504,
+    14.854
+   ],
+   [
+    "and",
+    14.904,
+    14.979
+   ],
+   [
+    "he",
+    15.004,
+    15.079
+   ],
+   [
+    "hears",
+    15.129,
+    15.329
+   ],
+   [
+    "a",
+    15.354,
+    15.404
+   ],
+   [
+    "pop.",
+    15.479,
+    15.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s360_006": {
+  "start": 16.135,
+  "end": 19.165,
+  "onsets": [],
+  "text": "His finger swells up like a sausage and won't bend.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.204,
+    16.329
+   ],
+   [
+    "finger",
+    16.379,
+    16.654
+   ],
+   [
+    "swells",
+    16.729,
+    17.054
+   ],
+   [
+    "up",
+    17.079,
+    17.229
+   ],
+   [
+    "like",
+    17.254,
+    17.379
+   ],
+   [
+    "a",
+    17.404,
+    17.454
+   ],
+   [
+    "sausage",
+    17.554,
+    18.054
+   ],
+   [
+    "and",
+    18.104,
+    18.179
+   ],
+   [
+    "won't",
+    18.229,
+    18.479
+   ],
+   [
+    "bend.",
+    18.554,
+    18.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s360_007": {
+  "start": 19.165,
+  "end": 21.925,
+  "onsets": [],
+  "text": "At the ER, the X-ray shows a broken finger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.329,
+    19.404
+   ],
+   [
+    "the",
+    19.429,
+    19.529
+   ],
+   [
+    "ER,",
+    19.604,
+    20.079
+   ],
+   [
+    "the",
+    20.129,
+    20.229
+   ],
+   [
+    "X-ray",
+    20.304,
+    20.779
+   ],
+   [
+    "shows",
+    20.854,
+    21.054
+   ],
+   [
+    "a",
+    21.079,
+    21.104
+   ],
+   [
+    "broken",
+    21.154,
+    21.504
+   ],
+   [
+    "finger.",
+    21.579,
+    21.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s360_008": {
+  "start": 21.925,
+  "end": 24.115,
+  "onsets": [],
+  "text": "He wears a splint for six weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.229,
+    22.304
+   ],
+   [
+    "wears",
+    22.354,
+    22.554
+   ],
+   [
+    "a",
+    22.579,
+    22.604
+   ],
+   [
+    "splint",
+    22.679,
+    22.979
+   ],
+   [
+    "for",
+    23.029,
+    23.129
+   ],
+   [
+    "six",
+    23.204,
+    23.429
+   ],
+   [
+    "weeks.",
+    23.479,
+    23.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s360_009": {
+  "start": 24.115,
+  "end": 27.75,
+  "onsets": [],
+  "text": "Now his dog carries its own leash in its mouth, like a newspaper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    24.279,
+    24.529
+   ],
+   [
+    "his",
+    24.579,
+    24.704
+   ],
+   [
+    "dog",
+    24.779,
+    25.1
+   ],
+   [
+    "carries",
+    25.154,
+    25.429
+   ],
+   [
+    "its",
+    25.454,
+    25.554
+   ],
+   [
+    "own",
+    25.604,
+    25.804
+   ],
+   [
+    "leash",
+    25.854,
+    26.104
+   ],
+   [
+    "in",
+    26.129,
+    26.179
+   ],
+   [
+    "its",
+    26.204,
+    26.354
+   ],
+   [
+    "mouth,",
+    26.429,
+    26.754
+   ],
+   [
+    "like",
+    26.829,
+    26.979
+   ],
+   [
+    "a",
+    27.004,
+    27.029
+   ],
+   [
+    "newspaper.",
+    27.079,
+    27.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
