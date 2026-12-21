@@ -694,7 +694,7 @@ def make_cam():
             loc = c0 + V((math.sin(az), -math.cos(az), 0)) * D; loc.z = CH; look = V((c0.x, c0.y, lh))
         else:
             loc = V((X.cam_x, -D, CH)); look = V((X.cam_x, 0, lh))
-        X.cam = K.camera(loc, look, lens=50); UPD(); X.W, X.H = (4400 if X.base in ('lie', 'once') else 3000 if X.base == 'bedsit' or X.c['action'] == 'drive' else 2400), 3600
+        X.cam = K.camera(loc, look, lens=50); UPD(); X.W, X.H = (4400 if X.base in ('lie', 'once') else 3000 if X.base == 'bedsit' or X.c.get('action') == 'drive' else 2400), 3600
         X.camera = 'inplace' if X.base == 'walk' else ('fixed' if X.base == 'once' else 'inplace')
         f = -(X.cam.matrix_world.to_3x3().col[2]); depth = (X.origin_w - loc).dot(f)
         tanh = (X.H / 2) / (X.c['ppm'] * depth); X.cam.data.lens = 18.0 / tanh
