@@ -56,9 +56,39 @@ def skin_like(o, src, rig):
     o.modifiers.move(len(o.modifiers) - 1, 0)
 
 
+def flat_head(P):
+    """The whole head in flat skin (emission = exactly the lit skin tone): no shadow shapes on faces, only the ink lines."""
+    body, rig = P['body'], P['rig']; co = PP.rest_coords(body); hz = PP.RS(rig)['head'][1].z
+    cut = hz - float(ARGS.get('flat_below', '0.02')); mats = body.data.materials
+    mats.append(K.toon_mat(P['name'] + '_skinflat', P['skin'], emit=True)); i_s = len(mats) - 1
+    mats.append(K.toon_mat(P['name'] + '_lipsflat', P['lips'], emit=True)); i_l = len(mats) - 1
+    n = 0
+    for p in body.data.polygons:
+        if all(co[v].z > cut for v in p.vertices):
+            p.material_index = i_l if p.material_index == 1 else i_s; n += 1
+    for o in P['meshes']:
+        if K.mpfb()['OS'].get_object_type(o) == 'Eyebrows':
+            K.set_mat(o, K.toon_mat(o.name + '_mf', P['brow'], alpha_img=K.first_image(o), emit=True))
+    log(f'  flat head: {n} faces')
+
+
+def trim_jeans(P):
+    top = next((o for o in P['meshes'] if 'sweater' in o.name), None); jn = next((o for o in P['meshes'] if 'casualsuit' in o.name), None)
+    if not top or not jn: return
+    hem = min((top.matrix_world @ v.co).z for v in top.data.vertices)
+    bm = bmesh.new(); bm.from_mesh(jn.data)
+    dead = [v for v in bm.verts if (jn.matrix_world @ v.co).z > hem + float(ARGS.get('jeans_over', '0.02'))]
+    bmesh.ops.delete(bm, geom=dead, context='VERTS'); bm.to_mesh(jn.data); bm.free()
+    for o in (top, jn):
+        dp = o.modifiers.new('fat', 'DISPLACE'); dp.strength = float(ARGS.get('cloth_fat', '0.004')); dp.mid_level = 0.0
+    log(f'  jeans trimmed above {hem + 0.02:.2f} m ({len(dead)} verts)')
+
+
 def build(who):
     P = look_params(PP.HERO if who == 'hero' else PP.DOCTOR, LOOK, who)
     P = PP.build(P); P['rig']['head_scale'] = P['head_scale']
+    flat_head(P)
+    if who == 'hero': trim_jeans(P)
     if who == 'doctor':
         PP.coat_extras(P); suit = next(o for o in P['meshes'] if 'suit' in o.name and 'boots' not in o.name)
         for o in list(bpy.data.objects):
@@ -139,9 +169,9 @@ def offsets(rig, src):
                  (f'wrist.{sd}', f'finger3-1.{sd}', f'{side}Hand', f'{side}HandMiddle1'),
                  (f'upperleg01.{sd}', f'lowerleg01.{sd}', f'{side}UpLeg', f'{side}Leg'),
                  (f'lowerleg01.{sd}', f'foot.{sd}', f'{side}Leg', f'{side}Foot'),
-                 (f'foot.{sd}', f'toes.{sd}', f'{side}Foot', f'{side}ToeBase')]
+                 (f'foot.{sd}', next((t for t in (f'toes.{sd}', f'toe3-1.{sd}', f'toe1-1.{sd}') if t in rig.pose.bones), ''), f'{side}Foot', f'{side}ToeBase')]
         for tb, tc, sa, sb in chain:
-            if sa not in S or sb not in S: continue
+            if sa not in S or sb not in S or tb not in rig.pose.bones or tc not in rig.pose.bones: continue
             cur = (PP.H(rig, tc) - PP.H(rig, tb)).normalized(); want = (hw(sb) - hw(sa)).normalized()
             q = cur.rotation_difference(want); Rb = rig.pose.bones[tb].matrix.to_3x3().normalized()
             PP.set_rot(rig, tb, q.to_matrix() @ Rb)
@@ -254,7 +284,7 @@ def look_at(rig, target_w, w=1.0, parts=(('neck01', 0.35), ('head', 0.65)), maxd
 def lids(rig, amount):
     """Close the upper eyelids (orbicularis03) by amount 0..1."""
     if amount <= 0: return
-    deg = float(ARGS.get('lid_deg', '34'))
+    deg = float(ARGS.get('lid_deg', '-38'))
     for n in rig_data(rig)['lids']:
         if n.startswith('orbicularis03'):
             pb = rig.pose.bones[n]; pb.rotation_quaternion = Quaternion((1, 0, 0), math.radians(deg * amount)) @ pb.rotation_quaternion
