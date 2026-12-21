@@ -108,7 +108,7 @@ export function drawReal(g, J, P, C, t, a) {
   // ears (behind the skull edge; the far one hides as he turns), skull, soft shade on the turned-away side
   const ear = (x) => { ell(g, x, 3, 4.2, 6.8, 0, sk); g.lineWidth = 1; g.strokeStyle = dk; g.stroke(); };
   const longH = C.hair === 'long' || C.hair === 'bob';
-  if (!longH) { ear(-26.5 + 8 * y); if (y < 0.6) ear(26.5); }
+  if (!longH) { ear(-26.5 + 8 * y); if (a.earSlide) ear(26.5 - 10 * y); else if (y < 0.6) ear(26.5); }   // K7d opt-in earSlide: the far ear slides behind the skull (no pop)
   SKULL(g, s); g.fillStyle = sk; g.fill(); g.lineWidth = 1.1; g.strokeStyle = dk; g.stroke();
   g.save(); SKULL(g, s); g.clip(); ell(g, -24 - 4 * y, 4, 9 + 8 * y, 30, 0, 'rgba(60,20,10,0.10)'); ell(g, s, 31, 20, 6, 0, 'rgba(60,20,10,0.10)');
   if (C.blush) for (const sx of [-1, 1]) ell(g, c + sx * (14 - (sx > 0 ? 3 * y : 0)), 9.5, 4.4, 2.6, 0, 'rgba(232,104,96,0.22)');
@@ -122,8 +122,8 @@ export function drawReal(g, J, P, C, t, a) {
   hairFront(g, C, c);
   if (C.age) { for (const yy of [-21, -18]) line(g, [[c - 8, yy], [c, yy - 0.8], [c + 8, yy]], shade(sk, -0.22), 0.7); for (const sx of [-1, 1]) line(g, [[c + sx * 8, 12], [c + sx * 9.5, 17]], shade(sk, -0.22), 0.8); }
   // eyes: BIG, the SAME size (the EYES check), brows that read at phone size
-  const bl = blinkAt(t, a.seed || 1), op = ex[0] * bl, wide = P.ex === 'shocked' || P.ex === 'scared', sq = P.ex === 'pain' ? 0.5 : ex[2] > 0.6 ? 0.28 : 0;
-  const ix = 0.6 + 1.6 * y - 1.4 * (P.lookCam || 0) + (yaw < 0 ? 0 : 0), iy = (P.head > 0.3 ? 1.2 : 0) - 1.9 * (P.lookUp || 0), EXs = [c - 10.5 * (1 - 0.1 * y), c + 10.5 * (1 - 0.25 * y)], ey = -1.5;
+  const bl = P.blink != null ? P.blink : blinkAt(t, a.seed || 1), op = ex[0] * bl, wide = P.ex === 'shocked' || P.ex === 'scared', sq = P.ex === 'pain' ? 0.5 : ex[2] > 0.6 ? 0.28 : 0;
+  const ix = P.eyeX != null ? P.eyeX : 0.6 + 1.6 * y - 1.4 * (P.lookCam || 0), iy = P.eyeY != null ? P.eyeY : (P.head > 0.3 ? 1.2 : 0) - 1.9 * (P.lookUp || 0), EXs = [c - 10.5 * (1 - 0.1 * y), c + 10.5 * (1 - 0.25 * y)], ey = -1.5;
   P._eyes = []; for (const x of EXs) P._eyes.push(eye(g, x, ey, C, P.shutEye != null && x === EXs[yaw < 0 ? 1 - P.shutEye : P.shutEye] ? 0 : P.ex === 'pain' ? min(op, 0.35) : op, ix, iy, sq, wide));
   if (P.shutEye != null) { const si = yaw < 0 ? 1 - P.shutEye : P.shutEye, sx = EXs[si]; P._eyes[si] = P._eyes[1 - si];   // W1e s222 opt-in: ONE eye glued shut (the EYES check sees two equal eyes); same skin, no redness
     if (P.cream) { ell(g, sx, ey + 0.5, 9.5 * P.cream, 7.5 * P.cream, 0, 'rgba(255,248,214,0.92)'); ell(g, sx - 2.5, ey - 2, 3.2 * P.cream, 1.6 * P.cream, -0.3, 'rgba(255,255,255,0.95)'); }

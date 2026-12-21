@@ -1,0 +1,582 @@
+{
+ "s325_001": {
+  "start": 0.0,
+  "end": 3.545,
+  "onsets": [],
+  "text": "This guy ignored a toothache and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.548
+   ],
+   [
+    "ignored",
+    0.598,
+    0.948
+   ],
+   [
+    "a",
+    0.973,
+    1.023
+   ],
+   [
+    "toothache",
+    1.098,
+    1.573
+   ],
+   [
+    "and",
+    1.623,
+    1.698
+   ],
+   [
+    "almost",
+    1.748,
+    2.08
+   ],
+   [
+    "died.",
+    2.148,
+    2.53
+   ],
+   [
+    "Here's",
+    2.823,
+    3.073
+   ],
+   [
+    "why.",
+    3.148,
+    3.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s325_002": {
+  "start": 3.545,
+  "end": 6.935,
+  "onsets": [],
+  "text": "His tooth aches, but he skips the dentist and takes pills.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    3.873,
+    3.998
+   ],
+   [
+    "tooth",
+    4.073,
+    4.298
+   ],
+   [
+    "aches,",
+    4.373,
+    4.648
+   ],
+   [
+    "but",
+    4.698,
+    4.798
+   ],
+   [
+    "he",
+    4.823,
+    4.898
+   ],
+   [
+    "skips",
+    4.973,
+    5.273
+   ],
+   [
+    "the",
+    5.323,
+    5.398
+   ],
+   [
+    "dentist",
+    5.448,
+    5.898
+   ],
+   [
+    "and",
+    5.923,
+    5.998
+   ],
+   [
+    "takes",
+    6.048,
+    6.29
+   ],
+   [
+    "pills.",
+    6.373,
+    6.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s325_003": {
+  "start": 6.935,
+  "end": 9.785,
+  "onsets": [],
+  "text": "Days later, his cheek swells up like a baseball.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Days",
+    7.298,
+    7.573
+   ],
+   [
+    "later,",
+    7.623,
+    7.923
+   ],
+   [
+    "his",
+    7.973,
+    8.098
+   ],
+   [
+    "cheek",
+    8.173,
+    8.448
+   ],
+   [
+    "swells",
+    8.523,
+    8.848
+   ],
+   [
+    "up",
+    8.873,
+    9.023
+   ],
+   [
+    "like",
+    9.048,
+    9.173
+   ],
+   [
+    "a",
+    9.198,
+    9.223
+   ],
+   [
+    "baseball.",
+    9.273,
+    9.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s325_004": {
+  "start": 9.785,
+  "end": 13.595,
+  "onsets": [],
+  "text": "The infection is spreading from the tooth into his jaw and neck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.098,
+    10.148
+   ],
+   [
+    "infection",
+    10.248,
+    10.773
+   ],
+   [
+    "is",
+    10.823,
+    10.898
+   ],
+   [
+    "spreading",
+    10.973,
+    11.373
+   ],
+   [
+    "from",
+    11.423,
+    11.573
+   ],
+   [
+    "the",
+    11.573,
+    11.648
+   ],
+   [
+    "tooth",
+    11.723,
+    11.973
+   ],
+   [
+    "into",
+    11.998,
+    12.173
+   ],
+   [
+    "his",
+    12.198,
+    12.323
+   ],
+   [
+    "jaw",
+    12.398,
+    12.723
+   ],
+   [
+    "and",
+    12.773,
+    12.848
+   ],
+   [
+    "neck.",
+    12.898,
+    13.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s325_005": {
+  "start": 13.595,
+  "end": 16.465,
+  "onsets": [],
+  "text": "Now he has a fever, and it hurts to swallow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    13.886,
+    14.136
+   ],
+   [
+    "he",
+    14.186,
+    14.261
+   ],
+   [
+    "has",
+    14.286,
+    14.411
+   ],
+   [
+    "a",
+    14.436,
+    14.486
+   ],
+   [
+    "fever,",
+    14.586,
+    14.936
+   ],
+   [
+    "and",
+    15.011,
+    15.086
+   ],
+   [
+    "it",
+    15.111,
+    15.161
+   ],
+   [
+    "hurts",
+    15.236,
+    15.511
+   ],
+   [
+    "to",
+    15.561,
+    15.636
+   ],
+   [
+    "swallow.",
+    15.711,
+    16.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s325_006": {
+  "start": 16.465,
+  "end": 18.535,
+  "onsets": [],
+  "text": "His mom rushes him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.536,
+    16.686
+   ],
+   [
+    "mom",
+    16.761,
+    17.111
+   ],
+   [
+    "rushes",
+    17.186,
+    17.511
+   ],
+   [
+    "him",
+    17.536,
+    17.686
+   ],
+   [
+    "to",
+    17.736,
+    17.786
+   ],
+   [
+    "the",
+    17.811,
+    17.911
+   ],
+   [
+    "ER.",
+    17.986,
+    18.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s325_007": {
+  "start": 18.535,
+  "end": 21.915,
+  "onsets": [],
+  "text": "The doctor says the infection was heading for his bloodstream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.886,
+    18.936
+   ],
+   [
+    "doctor",
+    18.986,
+    19.336
+   ],
+   [
+    "says",
+    19.411,
+    19.661
+   ],
+   [
+    "the",
+    19.711,
+    19.811
+   ],
+   [
+    "infection",
+    19.861,
+    20.386
+   ],
+   [
+    "was",
+    20.436,
+    20.561
+   ],
+   [
+    "heading",
+    20.611,
+    20.886
+   ],
+   [
+    "for",
+    20.936,
+    21.036
+   ],
+   [
+    "his",
+    21.061,
+    21.186
+   ],
+   [
+    "bloodstream.",
+    21.261,
+    21.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s325_008": {
+  "start": 21.915,
+  "end": 25.615,
+  "onsets": [],
+  "text": "They drain it, and a dentist finally fixes the tooth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    22.236,
+    22.336
+   ],
+   [
+    "drain",
+    22.411,
+    22.711
+   ],
+   [
+    "it,",
+    22.761,
+    22.84
+   ],
+   [
+    "and",
+    23.011,
+    23.086
+   ],
+   [
+    "a",
+    23.111,
+    23.161
+   ],
+   [
+    "dentist",
+    23.236,
+    23.661
+   ],
+   [
+    "finally",
+    23.736,
+    24.161
+   ],
+   [
+    "fixes",
+    24.236,
+    24.636
+   ],
+   [
+    "the",
+    24.686,
+    24.761
+   ],
+   [
+    "tooth.",
+    24.836,
+    25.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s325_009": {
+  "start": 25.615,
+  "end": 28.3,
+  "onsets": [],
+  "text": "On the way out, the dentist hands him a lollipop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    25.711,
+    25.811
+   ],
+   [
+    "the",
+    25.811,
+    25.861
+   ],
+   [
+    "way",
+    25.911,
+    26.086
+   ],
+   [
+    "out,",
+    26.136,
+    26.32
+   ],
+   [
+    "the",
+    26.411,
+    26.461
+   ],
+   [
+    "dentist",
+    26.511,
+    26.936
+   ],
+   [
+    "hands",
+    26.986,
+    27.236
+   ],
+   [
+    "him",
+    27.261,
+    27.361
+   ],
+   [
+    "a",
+    27.361,
+    27.511
+   ],
+   [
+    "lollipop.",
+    27.511,
+    28.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

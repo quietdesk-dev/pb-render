@@ -17,7 +17,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-24.04
-    timeout-minutes: 50
+    timeout-minutes: 300
     strategy:
       fail-fast: false
       matrix:
@@ -80,7 +80,11 @@ jobs:
           K8_MX_KEY: ${{ secrets.K8_MX_KEY }}
         run: |
           set -euo pipefail
-          if [ -f k8/mx/mx.tar.enc ] && [ -n "${K8_MX_KEY}" ]; then
+          if [ -f k8/mx/mx.tgz.enc ] && [ -n "${K8_MX_KEY}" ]; then
+            mkdir -p "$RUNNER_TEMP/mx"
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in k8/mx/mx.tgz.enc | tar -xz -C "$RUNNER_TEMP/mx"
+            echo "motion files: $(ls "$RUNNER_TEMP/mx" | wc -l)"
+          elif [ -f k8/mx/mx.tar.enc ] && [ -n "${K8_MX_KEY}" ]; then
             mkdir -p "$RUNNER_TEMP/mx"
             openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in k8/mx/mx.tar.enc | tar -x -C "$RUNNER_TEMP/mx"
             echo "motion files: $(ls "$RUNNER_TEMP/mx" | wc -l)"
