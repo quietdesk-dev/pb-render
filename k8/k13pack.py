@@ -60,6 +60,35 @@ def one(job):
     return arms, c
 
 
+def hem(D, m, nb, M, A_side=False):
+    """K15: the shirt's lower edge as ONE smooth curve. Some shirts (the teen girl's) end in steps in the 3D. Per frame a parabola through the visible edge (measured from the neck), eased over neighbouring frames,
+    moved down to the lowest points of the edge: only pants become shirt, never the other way. A clip whose edge is already smooth is left alone."""
+    N = m['n']; P = [f'{D}/r{k:04d}.png' for k in range(N)]; fit = []; dev = []
+    for k in range(N):
+        R = np.asarray(Image.open(P[k])) & 15; nx, ny = nb[k]; e = (R[:-1] == 1) & (R[1:] == 7); e[:max(0, int(ny + 0.25 * M))] = False
+        ys, xs = np.nonzero(e); q = {}
+        for x, y in zip(xs, ys): q[x] = max(q.get(x, 0), y)
+        if len(q) < 0.10 * M: fit.append(None); continue
+        x = np.array(sorted(q), float); y = np.array([q[int(i)] for i in x], float); u = (x - nx) / (0.1 * M); v = (y - ny) / M; w = np.ones(len(u))
+        for _ in range(8): c = np.polyfit(u, v, 2, w=np.sqrt(w)); r = v - np.polyval(c, u); w = 1 / np.maximum(0.006, np.abs(r))
+        lin = np.polyfit(u, v, 1)
+        if abs(lin[0]) * 10 > 0.7: fit.append(None); continue   # bent far over: the edge is not across the picture
+        ok = np.abs(r) < 0.05; c[2] += np.percentile(r[ok], 92); c[0] = min(0.004, max(-0.02, c[0])); r = v - np.polyval(c, u); c[2] += max(0.0, np.percentile(r[ok], 92)); dev.append(float(np.std(r[ok]))); fit.append(c)
+    med = 1000 * float(np.median(dev)) if dev else 0; use = med > float(os.environ.get('K13_HEM') or (5.5 if A_side else 3.2)); print(f'hem: edge uneven by {med:.1f} mm (rms), {"smoothed" if use else "left alone"}')
+    if not use: return
+    g = [0.5, 1.0, 0.5]; n = 0
+    for k in range(N):
+        if fit[k] is None: continue
+        z = [(w, fit[(k + d) % N] if m.get('loop') else fit[min(N - 1, max(0, k + d))]) for d, w in zip((-1, 0, 1), g)]; z = [(w, c) for w, c in z if c is not None]; c = sum(w * c for w, c in z) / sum(w for w, _ in z)
+        L = np.array(Image.open(P[k])); R = L & 15; nx, ny = nb[k]; X = np.arange(L.shape[1]); Y = np.round((np.polyval(c, (X - nx) / (0.1 * M))) * M + ny).astype(int); e = (R[:-1] == 1) & (R[1:] == 7); e[:max(0, int(ny + 0.25 * M))] = False
+        xs = np.nonzero(e.any(0))[0]
+        if not len(xs): continue
+        yy = np.arange(L.shape[0])[:, None]; pad = int(0.03 * M); t = (R == 7) & (yy <= Y[None]) & (yy > Y[None] - int(0.075 * M)); t[:, :max(0, xs.min() - pad)] = False; t[:, xs.max() + pad + 1:] = False   # all pants above the curve, the slivers beside the shirt too
+        L[t] = 1; n += int(t.sum())
+        Image.fromarray(L, 'L').save(P[k], optimize=True)
+    m['hem'] = 1; print(f'hem: {n // max(1, N)} px per frame became shirt')
+
+
 def main():
     d, cid, nid = sys.argv[1:4]; lib = sys.argv[4] if len(sys.argv) > 4 else 'C:/Users/ycbar/Videos/Powerbound/cliplib-k13'
     os.makedirs(lib, exist_ok=True); cliplib.LIB = lib; cliplib.HERE = lib   # HERE: its cliplib.json goes here, never over kit/lib/cliplib.json
@@ -73,6 +102,7 @@ def main():
     for k, (arms, _) in enumerate(res): m['frames'][k]['arms'] = arms
     nb = [a['neck'] for a, _ in res]; off = [c for _, c in res if c is not None]
     o = np.median(np.array(off), 0) if off else (0, 0.0); print(f'{nid}: collar seen in {len(off)}/{len(fs)} frames, offset {o}, spread {np.ptp(np.array(off), 0) if off else None}')
+    if A['kind'] == 'feet' and not any(k in A['action'] for k in ('fall', 'faint', 'yanked', 'lie', 'crawl')): hem(f'{lib}/{nid}', m, nb, M, A['angle'] == 'side')
     m['region'] = 1; m['collar'] = [[round(n[0] + o[0] - fr['head'][0], 1), round(n[1] + o[1] - fr['head'][1], 1)] for n, fr in zip(nb, m['frames'])]
     json.dump(m, open(p, 'w'), indent=1); print('collar - head', m['collar'][0], m['collar'][len(fs) // 2])
 
