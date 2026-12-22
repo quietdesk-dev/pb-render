@@ -80,8 +80,9 @@ export function drawHybrid(g, im, id, k, m, o, t) {
   const S = q.s / (C.hk || 0.86); hg.translate(700, 700); hg.scale(S, S); drawReal(hg, { Hd: [0, -2.5] }, P, C, t, { yaw: f.yaw ?? 0.5, seed: o.seed || 1, earSlide: true });
   sg.setTransform(1, 0, 0, 1, 0, 0); sg.globalCompositeOperation = 'source-over'; sg.clearRect(0, 0, 1400, 1400); for (let i = 0; i < 16; i++) sg.drawImage(HC, ow * cos(i * PI / 8), ow * sin(i * PI / 8)); sg.globalCompositeOperation = 'source-in'; sg.fillStyle = INK; sg.fillRect(0, 0, 1400, 1400);
   (g instanceof OffscreenCanvasRenderingContext2D ? RAWO : RAW).call(g, SC2, q.x - 700, q.y - 700); (g instanceof OffscreenCanvasRenderingContext2D ? RAWO : RAW).call(g, HC, q.x - 700, q.y - 700);
-  // 4 a raised hand goes back in front
-  if (B.ov && !o.handBehind) { g.save(); g.beginPath(); g.arc(q.x, q.y, 31.5 * q.s, 0, 7); g.clip(); (g instanceof OffscreenCanvasRenderingContext2D ? RAWO : RAW).call(g, B.ov, 0, 0); g.restore(); }
+  // 4 a held prop between the head and the hand: o.under(g, t, { hand, mouth, M, q }) in clip px, then a raised hand goes back in front
+  if (o.under) { const h0 = m.frames[k].hands.R, mx = 0.9 * 11 * (f.yaw ?? 0.5) * q.s, my = 18 * q.s, c = cos(tilt), n = sin(tilt); g.save(); o.under(g, t, { hand: [h0[0] + (sp ? (sp.dx || 0) * B.M : 0), h0[1] + (sp ? (sp.dy || 0) * B.M : 0)], mouth: [q.x + mx * c - my * n, q.y + mx * n + my * c], M: B.M, q, near: hypot(h0[0] - B.H[0], h0[1] - B.H[1]) < 1.35 * B.r }); g.restore(); }
+  if (B.ov && !o.handBehind) { g.save(); g.beginPath(); g.arc(q.x, q.y, (o.under ? 90 : 31.5) * q.s, 0, 7); g.clip(); (g instanceof OffscreenCanvasRenderingContext2D ? RAWO : RAW).call(g, B.ov, 0, 0); g.restore(); }
   return { q, B };
 }
 const RAW = CanvasRenderingContext2D.prototype.drawImage, RAWO = OffscreenCanvasRenderingContext2D.prototype.drawImage;

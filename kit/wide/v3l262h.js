@@ -76,6 +76,8 @@ ACTIONS.teach262 = (t, o = {}) => { const P = ACTIONS.calmWatch(t, {}), S = shou
   P.head += 0.08 * sin(t * 2.2) - 0.05; P.lean += 0.03 * sin(t * 1.9); reach(P, 'F', [S[0] + 32, S[1] + 16 - 5 * tp], -1.2 + 0.25 * tp); P.hF = 'fist';
   reach(P, 'B', [S[0] - 6, S[1] + 50], 1.6); P.hB = 'fist'; P.ex = 'flat'; P.mouth = 0.05; return P; };
 export default function spec() {
+  // the camera on a hybrid head: px = the cartoon head's width on screen (the old Short: about 380), at screen (sx, sy)
+  const hcam = (h, t0, t1, px, sx, sy, k = 1.07, HK = 1.55) => { const f = (t, q) => { const [x, y, r] = h.headAt(t), z = max(px * q / (1.63 * HK * r), 0.67); return [x + (540 - sx) / z, y - 0.45 * r + (960 - sy) / z, z]; }; return X.KC(t0, [[t0, ...f(t0 + 0.03, 1)], [t1, ...f(t1 - 0.03, k), (u) => 0.6 * u + 0.4 * ss(u)]]); };
   const { w, L0 } = X, END = X.dur, SE = {};
   const seated = (ang, key, who, act, o = {}, f = 1) => { const oo = { seated: 1, ...o }, p = X.place(ang, key, who, act, oo, 0.25, f, { by: 'hip' }), q = { p, act, o: oo }; (SE[ang] = SE[ang] || []).push(clinicSeat(X, q)); return q; };
   const sit = (ang, q) => { (SE[ang] = SE[ang] || []).push(carSeat(X, q)); return q; };
@@ -113,15 +115,15 @@ export default function spec() {
   // ---------- V4 "He drinks soda, not water," (living_a_day couch): he chugs a soda; a full water glass stands untouched on the coffee table ----------
   const LA = 'living_a_day', o4 = { at: w(2, 'drinks') - c3 - 0.15, yaw: 0.5 }, q4 = seated(LA, 'couchHip', 'hero', 'chug262', o4), p4 = q4.p, z4 = X.headZ(p4, 420), sC = 0.55 * p4.r / 110, tt = pt(LA, 'tableTop');
   X.whip(c3, { dx: 150 });
-  { const HK = 1.55, hp = X.jointAt(p4, 'chug262', 0, o4, 'H'), tB = w(2, 'drinks') - 0.2, h = C.person(LA, { id: 'me', at: [hp[0], hp[1], ppm(LA, 'couchHip')], shadow: false, acts: [[c3, 'g_eat_34', { root: false, trim: [5, 16], hold: max(0, tB - c3 - 0.45), loop: false, prop: { hand: 'R', r: 25, draw: (g, t) => { const k = ss((t - tB + 0.25) / 0.3), s0 = C.meta('g_eat_34').pxPerM * 0.0021; g.translate(lerp(12, -30, k), lerp(-20, -8, k)); B.sodaCan(g, 0, 0, s0, lerp(0.15, -1.0, k)); } } }]] });
+  { const HK = 1.55, hp = X.jointAt(p4, 'chug262', 0, o4, 'H'), tB = w(2, 'drinks') - 0.2, h = C.person(LA, { id: 'me', at: [hp[0], hp[1], ppm(LA, 'couchHip')], shadow: false, acts: [[c3, 'g_eat_34', { root: false, trim: [5, 16], hold: max(0, tB - c3 - 0.45), loop: false }]] });
     const im = new Image(); im.src = `/cliplib/g_eat_34/${C.meta('g_eat_34').frames[9].f}`;
-    X.shot(LA, c3, c4, { label: '4 he drinks soda, not water', cam: X.KC(c3, [[c3, p4.hx + 0.3 * p4.r, p4.hy + 1.2 * p4.r, z4 * 0.97], [c4, p4.hx + 0.3 * p4.r, p4.hy + 1.15 * p4.r, z4 * 1.05]]), people: [],
-      fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: HK, handFrom: { im, k: 9, rot: -0.15, dx: -0.035, dy: 0.02 }, face: (t) => { const k = ss((t - tB) / 0.3); return { ex: k > 0.5 ? 'happy' : 'calm', yaw: 0.7, tilt: -0.1 * k }; } })], [layer(LA, 'table')]), (g, tl, v, t) => B.waterGlass(g, p4.hx + 1.25 * p4.r, tt[1] + 6, 0.8 * p4.r / 175, t)] }); }
+    X.shot(LA, c3, c4, { label: '4 he drinks soda, not water', cam: hcam(h, c3, c4, 370, 500, 600), people: [],
+      fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: HK, handFrom: { im, k: 9, rot: -0.15, dx: -0.02, dy: 0.035 }, under: (g, t, q) => { const s0 = q.M * 0.00145, [hx, hy] = q.hand; if (!q.near) return B.sodaCan(g, hx, hy - 0.03 * q.M, s0, 0.1); const [mx, my] = q.mouth, a = atan2(hy - my, hx - mx); B.sodaCan(g, mx + cos(a) * 68 * s0, my + sin(a) * 68 * s0, s0, a - PI / 2); }, face: (t) => { const k = ss((t - tB) / 0.3); return { ex: k > 0.5 ? 'happy' : 'calm', yaw: 0.7, tilt: -0.1 * k }; } })], [layer(LA, 'table')]), (g, tl, v, t) => B.waterGlass(g, p4.hx + 1.25 * p4.r, tt[1] + 6, 0.8 * p4.r / 175, t)] }); }
   // ---------- V5 "and sweats through soccer practice." (field_a, waist-up): hands on hips, panting, sweat flying ----------
   const FD = 'field_a', o5 = {}, p5 = standOn(X, FD, 'field', 'hero', 'pant262', o5, 1), z5 = X.headZ(p5, 470);
   X.whip(c4, { dx: -150 });
-  { const a = [430, 2420], b = [1230, 2420], h = C.person(FD, { id: 'me', path: [[c4, ...a], [c5, ...b]], flip: 'auto', shadowA: 0.7, acts: [[c4, 'g_run_side', {}]] }), H = (t) => h.headAt(t), z = 0.8;
-    X.shot(FD, c4, c5, { label: '5 he sweats through soccer practice (he runs)', cam: X.KC(c4, [[c4, H(c4 + 0.02)[0] + 60, 1560, z], [c5, H(c5 - 0.05)[0] - 60, 1540, z * 1.12, (u) => u]]), people: [],
+  { const a = [420, 1950], b = [1180, 1950], h = C.person(FD, { id: 'me', path: [[c4, ...a], [c5, ...b]], flip: 'auto', shadowA: 0.7, acts: [[c4, 'g_run_side', {}]] }), H = (t) => h.headAt(t), z = 0.86;
+    X.shot(FD, c4, c5, { label: '5 he sweats through soccer practice (he runs)', cam: X.KC(c4, [[c4, H(c4 + 0.02)[0] + 90, 1500, z], [c5, H(c5 - 0.05)[0] + 20, 1480, z * 1.1, (u) => u]]), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, face: (t) => ({ ex: 'tired', mouth: 0.4 + 0.15 * sin(t * 9), mouthO: 1, yaw: 1, neck: 0.6 }) })]), (g, tl, v, t) => { const [x, y, r] = H(t); B.sweat(g, x, y - 0.3 * r, 2.1 * r, t, 1); }] }); }
   // ---------- V6 "He hardly ever pees," (bath_s): on the closed lid, bored, waiting ----------
   const BS = 'bath_s', o6 = { dangle: 1, swing: 0 }, q6 = seated(BS, 'loHip', 'hero', 'wait262', o6, -1), p6 = q6.p, z6 = X.headZ(p6, 400);
@@ -144,10 +146,10 @@ export default function spec() {
   const CO = 'class_orb', OR = X.orbit(CO, c9, c10, { yaw0: 0.15, u: (x) => 0.9 * ss(x) }), o10 = { seated: 1, at: w(5, 'stabbing') - c9 }, p10 = X.place(CO, desk(CO), 'hero', 'stab262', o10, 0.25, 1), z10 = X.headZ(p10, 450); sit(CO, { p: p10, act: 'stab262', o: o10 });
   X.whip(c9, { dx: 150 });
   { const tS = c9 + o10.at, S = X.jointAt(p10, 'stab262', 0.1, o10, 'S'), pp = ppm(CO, 'head'), m = C.meta('g_clutch_stomach_34'), f0 = m.frames[10], dy = (f0.org[1] - (f0.head[1] + 1.35 * f0.head[2])) / m.pxPerM * pp;
-    const h = C.person(CO, { id: 'me', at: [S[0] + 0.02 * pp, S[1] + dy, pp], shadow: false, clipBelow: 2012, acts: [[c9, 'g_clutch_stomach_34', { root: false, speed: 1.3 }]] });
-    X.shot(CO, c9, c10, { label: '10 orbit: a stabbing pain in class', so: OR.so, cam: X.KC(c9, [[c9, p10.hx, p10.hy + 1.05 * p10.r, z10 * 0.98], [c10, p10.hx, p10.hy + 1.0 * p10.r, z10 * 1.03]]), people: [],
+    const h = C.person(CO, { id: 'me', k: 0.86, at: [S[0] - 0.04 * pp, S[1] + 0.86 * dy - 0.1 * pp, pp], shadow: false, clipBelow: 2012, acts: [[c9, 'g_clutch_stomach_34', { root: false, speed: 1.3 }]] });
+    X.shot(CO, c9, c10, { label: '10 orbit: a stabbing pain in class', so: OR.so, cam: hcam(h, c9, c10, 385, 560, 640), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, face: (t) => { const k = ss((t - tS) / 0.15), q = wav(t - c9); return { ex: k > 0.3 ? (q > 0.4 ? 'pain' : 'scared') : 'focus', mouth: k > 0.3 ? 0.3 + 0.15 * q : 0.04, mouthO: k > 0.3 ? 1 : 0, yaw: 0.6, tilt: 0.05 * k * q }; } })]),
-        (g, tl, v, t) => { const [x, y, r] = h.headAt(t); B.painPulse(g, x + 0.35 * r, y + 4.4 * r, 1.4 * r, t - c9, ss((t - tS) / 0.15)); }] }); }
+        (g, tl, v, t) => { const [x, y, r] = h.headAt(t); B.painPulse(g, x + 0.5 * r, y + 4.0 * r, 1.3 * r, t - c9, ss((t - tS) / 0.15)); }] }); }
   // ---------- V11 "The pain comes in waves" (car_p): curled in the passenger seat, pain pulses ----------
   const CP = 'car_p', o11 = { seated: 1 }, q11 = sit(CP, carRider(X, CP, 'hero', -1, 'clutch262', o11)), p11 = q11.p, z11 = X.headZ(p11, 420);
   X.whip(c10, { dx: -150 });
@@ -162,9 +164,9 @@ export default function spec() {
   const oD = { hy: 12, talk: 1 }, pDc = X.place(EW, 'nurse', 'doc', 'hold262', oD, 0.25, -1), zDc = X.headZ(pDc, 430), hD = jW(pDc, 'hold262', oD, c12), sF = 1.0 * pDc.r / 230;
   X.whip(c12, { dx: 150 });
   { const pp = ppm(EW, 'nurse'), m = C.meta('dr_hold_up_front'), f0 = m.frames[0], S = X.jointAt(pDc, 'hold262', 0.1, oD, 'S'), dy = (f0.org[1] - (f0.head[1] + 1.35 * f0.head[2])) / m.pxPerM * pp, dx = (f0.org[0] - f0.head[0]) / m.pxPerM * pp;
-    const h = C.person(EW, { id: 'doc', at: [S[0] + dx, S[1] + dy, pp], shadow: false, clipBelow: pDc.hy + 3.45 * pDc.r, acts: [[c12, 'dr_hold_up_front', { root: false, prop: { hand: 'R', r: 40, draw: (g, t) => { const s0 = m.pxPerM * 0.00115; B.scanFilm(g, -10, 30 + 230 * s0, s0, 0.1, t); } } }]] });
-    X.shot(EW, c12, c13, { label: '13 a scan shows (doctor, film)', cam: X.KC(c12, [[c12, pDc.hx - 0.9 * pDc.r, pDc.hy + 0.7 * pDc.r, zDc * 0.97], [c13, pDc.hx - 0.9 * pDc.r, pDc.hy + 0.65 * pDc.r, zDc * 1.03]]), people: [],
-      fore: C.fore([HY.wrap(h, { C: CAST.doc, k: 1.5, face: (t) => ({ ex: 'calm', mouth: 0.15 + 0.2 * max(0, sin(t * 11)), yaw: -0.35, eyeY: 1 }) })], [layer(EW, 'mid')]) }); }
+    const h = C.person(EW, { id: 'doc', at: [S[0] + dx, S[1] + dy, pp], shadow: false, clipBelow: pDc.hy + 3.45 * pDc.r, acts: [[c12, 'dr_hold_up_front', { root: false }]] });
+    X.shot(EW, c12, c13, { label: '13 a scan shows (doctor, film)', cam: hcam(h, c12, c13, 365, 640, 640, 1.07, 1.5), people: [],
+      fore: C.fore([HY.wrap(h, { C: CAST.doc, k: 1.5, under: (g, t, q) => { const s0 = q.M * 0.0014; B.scanFilm(g, q.hand[0] - 152 * s0, q.hand[1] + 0.02 * q.M, s0, -0.06 + 0.03 * sin(t * 3), t); }, face: (t) => ({ ex: 'calm', mouth: 0.15 + 0.2 * max(0, sin(t * 11)), yaw: -0.35, eyeY: 1 }) })], [layer(EW, 'mid')]) }); }
   // ---------- V14 [board] "the stone stuck in the tube to his bladder." (the scan screen: the stone slides down and sticks on 'stuck') ----------
   X.whip(c13, { zoom: 0.16 });
   X.board(B.scanBoard262, c13, c14, { label: '14 board: the stone stuck in the tube', bg: '#1C2A4A', o: { stuckAt: w(7, 'stuck') - c13 + 0.1 }, cam: X.KC(c13, [[c13, 540, 960, 1.0], [c14, 540, 990, 1.06]], false) });
