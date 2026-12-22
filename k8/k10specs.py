@@ -119,7 +119,7 @@ A('sit_blast', '34', 'g', 'seat', T=1.55, mx=SI, act='sit_blast', loop=False, wi
 A('dry_scoop', '34', 'g', 'stand', T=2.4, mx=BI, act='dry_scoop', loop=False, note='one-shot: scoop (not baked, hands.R) at the mouth about 0.48-1.0 s, head tips back 0.6-1.0, down by 1.45; loopFrom = standing tail')
 A('drive', 'front', 'g s m', 'seat', T=2.0, mx=SI, act='drive_front', ppm=1200, note='driver seen through the windshield, both hands on a wheel (not baked) at 10 and 2, 0.34 m apart, small steering moves')
 A('yank', 'front', 'g s m', 'seat', T=1.5, mx=SI, act='yank_front', ppm=1200, loop=False, note='same start pose as drive_front; one-shot: 0.15-0.45 s the wheel goes 90 degrees to the DRIVER\'S left; loopFrom = holds it there')
-A('shake_machine', '34', 'g', 'stand', T=1.0, mx=BI, act='shake_machine', wide=True, note='grips something at 1.20 m, hands 0.50 m apart (hands.L/R), rocks it back and forth')
+A('shake_machine', '34', 'g', 'stand', T=1.0, mx=BI, act='shake_machine', wide=True, note='grips something at 1.00 m, hands 0.50 m apart (hands.L/R), rocks it back and forth')
 A('faint', 'side', 's g', 'stand', T=2.3, mx=BI, act='faint', wide=True, loop=False, ppm=900, cam_x=-0.45, note='one-shot: knees buckle, tips backward, flat on the back at 0.92 s, arms out, limp, eyes closed; loopFrom = lying tail')
 C('g', 'cough', '34', 'stand', T=1.3, var='fist', mx=BI, act='cough_fist', wave=4, note='bent forward, two coughs a loop into the right fist, left hand on the knee')
 C('dr', 'doc_explain', '34', 'stand', T=3.2, var='screen', mx=BI, act='doc_screen', wave=4, wide=True, note='left arm points at a screen up ahead, right hand palm-up, talking')

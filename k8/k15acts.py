@@ -22,9 +22,9 @@ def key(t, ks):
 def tilt_to(ang, hip):
     """The whole body turned about its left-right axis (+ = forward, face down), hips at the world point `hip`."""
     h = hipsz(); X.rig.matrix_world = Matrix.Translation(hip) @ Matrix.Rotation(math.radians(ang), 4, X.Lf) @ Matrix.Translation(-h) @ X.rig.matrix_world; UPD()
-def mouth_w(out=0.05):
-    """The mouth of the head as it is posed NOW (call act() first)."""
-    fv = (M3w() @ B.face_vec(X.rig, 'head')).normalized(); hu = (wt('head') - wb('head')).normalized(); return hcw() + fv * (X.mouth_fwd + out) - hu * 0.085
+def mouth_w(out=0.07):
+    """Where the CARTOON mouth is (the same spot as in the approved drink clips): the drawn head does not tip with the 3D head."""
+    return hcw() + X.F * (X.mouth_fwd + out) - UP * 0.11 - X.Lf * 0.02
 
 
 # ---------------- s360: a dog rips the leash
@@ -78,7 +78,7 @@ def a_sit_blast():
     for n, a in (('spine05', 9), ('spine03', 13), ('spine01', 8)): rotw(n, X.Lf, -(a * k + 0.35 * a * o) + 0.5 * tr)
     rotw('neck01', X.Lf, 5 * (1 - k) - 9 * k - 5 * o); rotw('head', X.Lf, -7 * k - 4 * o + 0.8 * tr); UPD(); hc = hcw()
     for s, sx in (('R', -1), ('L', 1)):
-        S0 = wb(f'upperarm01.{s}'); up_p = S0 + X.Lf * sx * (0.27 + 0.03 * o) + UP * (0.31 + 0.05 * o + 0.006 * tr) + X.F * 0.20; fu = (UP * 0.9 + X.Lf * sx * 0.45 + X.F * 0.1).normalized()
+        S0 = wb(f'upperarm01.{s}'); up_p = S0 + X.Lf * sx * (0.17 + 0.03 * o) + UP * (0.23 + 0.05 * o + 0.006 * tr) + X.F * 0.14; fu = (UP * 0.9 + X.Lf * sx * 0.45 + X.F * 0.1).normalized()
         if s == 'R': m = hc + X.F * (X.mouth_fwd + 0.05) - UP * 0.10; f0 = (X.F * 0.6 + X.Lf * 0.5 + UP * 0.35).normalized(); p0 = (X.Lf + UP * 0.4).normalized(); w = 1.0
         else: m = wb('finger3-1.L'); f0 = X.F; p0 = -UP; w = k
         ik(s, palm_to_wrist(m.lerp(up_p, k), f0.lerp(fu, k).normalized()), w, f0.lerp(fu, k).normalized(), (p0.lerp(X.F, k) + X.Lf * sx * 0.2 * math.sin(math.pi * k)).normalized(), pole=S0 - UP * 0.5 + X.Lf * sx * (0.15 + 0.35 * k) + X.F * 0.1)
@@ -90,9 +90,9 @@ def a_dry_scoop():
     """Right hand: a scoop to the open mouth, the head tips back, down again (scoop at hands.R, not baked)."""
     t = X.t; w = win(t, 0.12, 1.02, 0.36, 0.42); b = win(t, 0.46, 0.98, 0.18, 0.28); ch = wb('spine01')
     act_t([(-9, g_face()), (0.1, g_hand()), (0.45, g_face() + UP * 0.9), (1.25, g_face() + UP * 0.12)], w_head=0.35, blinks=(1.3,), lid=0.55 * b, raise_=0.35, tilt=0.5)
-    rotw('spine01', X.Lf, -5 * b); rotw('neck01', X.Lf, -13 * b); rotw('head', X.Lf, -13 * b - 3 * w)
+    rotw('spine01', X.Lf, -5 * b); rotw('neck01', X.Lf, -9 * b); rotw('head', X.Lf, -8 * b - 2 * w)
     if 'jaw' in X.rig.pose.bones: rotw('jaw', X.Lf, 12 * b)
-    UPD(); rest = ch + X.F * 0.27 - X.Lf * 0.09 - UP * 0.15; p = rest.lerp(mouth_w(0.045) + UP * 0.012, w)
+    UPD(); rest = ch + X.F * 0.27 - X.Lf * 0.09 - UP * 0.15; p = rest.lerp(mouth_w(0.07) + UP * 0.02 * b, w)
     fd = (X.F * 0.7 + X.Lf * 0.45 + UP * 0.1).lerp(X.Lf * 0.75 + UP * 0.30 - X.F * 0.35, w).normalized(); pm = (X.Lf * 0.5 + UP * 0.6).lerp(-X.F * 0.75 + UP * 0.35 - X.Lf * 0.2, w).normalized()
     ik('R', palm_to_wrist(p, fd), 1.0, fd, pm, pole=wb('upperarm01.R') - UP * 0.55 + X.F * 0.15 - X.Lf * (0.2 + 0.1 * w)); fing('R', base=44, perf={1: -15}, live=1); fing('L')
 
@@ -107,7 +107,7 @@ def a_cough_fist():
     """Two hard coughs a loop into the right fist, left hand on the knee."""
     u = X.u; T = X.Tp; c = max(pulse(u, 0.10, 0.48), pulse(u, 0.70, 1.08)); rotw('spine05', X.Lf, 5); rotw('spine03', X.Lf, 9 + 9 * c); rotw('spine01', X.Lf, 5 + 7 * c)
     act([(-9, g_down() + X.F * 0.45)], w_head=0.35, blinks=(), lid=0.35 + 0.6 * c, worry=0.9, tilt=0.8); rotw('head', X.Lf, 5 * c); UPD()
-    fd = (X.Lf * 0.8 + UP * 0.45 + X.F * 0.1).normalized(); ik('R', palm_to_wrist(mouth_w(0.035) - UP * 0.02, fd, 0.06), 1.0, fd, (-X.F * 0.8 - UP * 0.2).normalized(), pole=wb('upperarm01.R') - UP * 0.5 + X.F * 0.1 - X.Lf * 0.15); fist('R')
+    fd = (X.Lf * 0.8 + UP * 0.45 + X.F * 0.1).normalized(); ik('R', palm_to_wrist(mouth_w(0.06), fd, 0.06), 1.0, fd, (-X.F * 0.8 - UP * 0.2).normalized(), pole=wb('upperarm01.R') - UP * 0.5 + X.F * 0.1 - X.Lf * 0.15); fist('R')
     a, b = wb('upperleg01.L'), wb('lowerleg01.L'); d = (b - a).normalized(); n = (X.F - d * X.F.dot(d)).normalized(); fl = (d + X.Lf * -0.25).normalized(); ik('L', palm_to_wrist(a.lerp(b, 0.80) + n * 0.10, fl), 1.0, fl, -n, pole=wb('upperarm01.L') + X.Lf * 0.35 - X.F * 0.3); fing('L', base=18, live=1.5)
 
 
@@ -122,11 +122,11 @@ def a_doc_screen():
 # ---------------- s330 / s334: the driver seen through the windshield
 def wheel(turn):
     """Both hands on a rim (0.196 m radius, tilted) at 10 and 2; turn = degrees to the DRIVER'S left. The hub stays put (the first pose fixes it)."""
-    if not hasattr(X, 'hub'): X.hub = wb('spine01') + X.F * 0.36 - UP * 0.10
+    if not hasattr(X, 'hub'): X.hub = wb('spine01') + X.F * 0.36 - UP * 0.14
     U = (UP * 0.90 + X.F * 0.43).normalized(); X.hubU = U
     for s, a0 in (('R', 30.0), ('L', 150.0)):
-        a = math.radians(a0 + turn); rad = (-X.Lf * math.cos(a) + U * math.sin(a)).normalized(); p = X.hub + rad * 0.196; fd = (X.F * 0.95 + UP * 0.18).normalized(); sx = 1 if s == 'L' else -1
-        ik(s, palm_to_wrist(p + rad * 0.022, fd, 0.07), 1.0, fd, -rad, pole=wb(f'upperarm01.{s}') - UP * 0.55 + X.Lf * sx * 0.22); fing(s, base=92, perf={1: -42}, live=0.6)
+        a = math.radians(a0 + turn); rad = (-X.Lf * math.cos(a) + U * math.sin(a)).normalized(); p = X.hub + rad * 0.180; fd = (X.F * 0.95 + UP * 0.18).normalized(); sx = 1 if s == 'L' else -1
+        ik(s, palm_to_wrist(p + rad * 0.006, fd, 0.07), 1.0, fd, -rad, pole=wb(f'upperarm01.{s}') - UP * 0.55 + X.Lf * sx * 0.22); fing(s, base=92, perf={1: -42}, live=0.6)
 
 
 def a_drive_front():
@@ -149,7 +149,7 @@ PRE['shake_machine'] = pre_shake
 
 
 def a_shake_machine():
-    u = X.u; r = X.rock; c = X.root_w + X.F * (0.62 + 0.045 * per(u, 1.0, -0.6)); c.z = 1.20; rotw('spine03', X.Lf, 5 + 3 * r)
+    u = X.u; r = X.rock; c = X.root_w + X.F * (0.60 + 0.045 * per(u, 1.0, -0.6)); c.z = 1.00; rotw('spine03', X.Lf, 5 + 3 * r)
     for s, sx in (('R', -1), ('L', 1)):
         fd = (X.F * 0.75 + UP * 0.55).normalized(); ik(s, palm_to_wrist(c + X.Lf * sx * 0.25, fd), 1.0, fd, (-X.Lf * sx * 0.75 + X.F * 0.45).normalized(), pole=wb(f'upperarm01.{s}') - UP * 0.5 + X.Lf * sx * 0.2); fing(s, base=62, perf={1: -20}, live=0.8)
     act([(-9, c + X.F * 0.6 + UP * 0.1)], w_head=0.6, blinks=(), lid=0.35, worry=1.0, tilt=1.0)
@@ -173,5 +173,5 @@ def a_faint():
     for s, sx in (('R', -1), ('L', 1)):
         S0 = wb(f'upperarm01.{s}'); q0 = S0 - UP * 0.50 + X.F * 0.05 + X.Lf * sx * 0.06; q1 = S0 + X.F * 0.38 + UP * 0.12 + X.Lf * sx * 0.16; q2 = S0 + X.Lf * sx * 0.42 + X.F * (0.18 if s == 'R' else -0.10); q2.z = 0.055
         p = q0.lerp(q1, win(t, 0.34, 0.72, 0.28, 0.24)).lerp(q2, ld); fd = (-UP + X.F * 0.15).lerp(X.F + UP * 0.3, win(t, 0.34, 0.72, 0.28, 0.24)).lerp(X.Lf * sx + X.F * (0.3 if s == 'R' else -0.2), ld).normalized()
-        ik(s, palm_to_wrist(p, fd), 1.0, fd, (-X.Lf * sx).lerp(UP, ld).normalized() if ld < 0.98 else UP, pole=S0 + X.Lf * sx * 0.3 - X.F * 0.3 * (1 - ld) - UP * 0.3 * (1 - ld) + X.F * 0.35 * ld); fing(s, base=14, live=1.0)
+        ik(s, palm_to_wrist(p, fd), 1.0, fd, (-X.Lf * sx).lerp(UP, ld).normalized() if ld < 0.98 else UP, pole=S0 + X.Lf * sx * (0.3 + 0.15 * f) - (X.F * 0.3 + UP * 0.3) * (1 - f) + (X.F * 0.2 + UP * 0.12) * f); fing(s, base=14, live=1.0)
     B.lids(X.rig, ss((t - 0.05) / 0.3)); B.brows(X.P, 0.2, 0.2)
