@@ -31,6 +31,7 @@ function want(kind, id, k) { const key = `${kind}:${id}:${k}`; let e = LIVE.get(
   const m = META[id]; e = { v: null, use: ++TICK, pr: null }; LIVE.set(key, e); e.pr = (kind === 'f' ? fetchImg(`${BASE}${id}/${m.frames[k].f}`) : readRegion(`${BASE}${id}/r${String(k).padStart(4, '0')}.png`, m.w, m.h)).then((v) => { e.v = v; });
   e.pr.catch(() => {}); return e; }
 function get(kind, id, k) { const m = META[id]; if (!m) throw new Error(`clips: ${id} not loaded (list it in useClips)`); const e = want(kind, id, k); if (e.v == null && !LOOP) throw new Error('clips: this page does not wait for clip frames (filmc.html: window.renderAt = CLIP_RENDER(window.renderAt))'); if (e.v == null) MISS.set(`${kind}:${id}:${k}`, e); return e.v; }
+globalThis.__CLIP_WAIT = () => MISS.size > 0;   // hold.js: is this pass going to be drawn again (a frame is not here yet)?
 globalThis.__CLIP_REGION = (id, k) => get('r', id, k);   // hybridbody13.js reads it here (it also runs in plain node, without this file)
 export const frameOf = (id, k) => get('f', id, k);     // the decoded frame, or null = not here yet (this picture is drawn again)
 export const regionOf = (id, k) => get('r', id, k);    // its region map (one byte per pixel), or null
@@ -38,7 +39,7 @@ const ahead = (id, k) => { const m = META[id]; for (let i = 1; i <= AHEAD; i++) 
 export const needRegions = (id) => { if (!META[id].region) throw new Error(id + ' has no region maps'); REG_ON.add(id); };
 const trim = () => { let live = [...LIVE].filter(([, e]) => e.v != null); globalThis.CLIP_MAXLIVE = max(globalThis.CLIP_MAXLIVE, live.length); if (live.length <= KEEP) return; live.sort((a, b) => a[1].use - b[1].use); for (const [key, e] of live.slice(0, live.length - KEEP)) { if (e.v instanceof HTMLImageElement) e.v.src = ''; LIVE.delete(key); } };
 // filmc.html: window.renderAt = CLIP_RENDER(window.renderAt)
-globalThis.CLIP_RENDER = (draw) => (LOOP = true, async (t) => { for (let n = 0; ; n++) { MISS = new Map(); PEND = []; SNAP = []; globalThis.__CLIP_FH = []; globalThis.__HOLD = []; const log = draw(t), miss = [...MISS.values()]; if (!miss.length) { trim(); return log; } if (n > 12) throw new Error('clips: frames still missing after 12 tries at ' + t); await Promise.all(miss.map((e) => e.pr)); } });
+globalThis.CLIP_RENDER = (draw) => (LOOP = true, async (t) => { for (let n = 0; ; n++) { MISS = new Map(); PEND = []; SNAP = []; globalThis.__CLIP_FH = []; globalThis.__HOLD = []; globalThis.__HY_MOUTH = {}; const log = draw(t), miss = [...MISS.values()]; if (!miss.length) { trim(); return log; } if (n > 12) throw new Error('clips: frames still missing after 12 tries at ' + t); await Promise.all(miss.map((e) => e.pr)); } });
 
 async function loadClip(id) {
   if (META[id]) return META[id];
