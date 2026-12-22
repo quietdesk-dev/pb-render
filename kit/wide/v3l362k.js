@@ -33,6 +33,7 @@ import { useHybrid } from '../lib/hybrid.js';
 import { loadRegions } from '../lib/hybridbody13.js';
 const ANG = ['living_c', 'er2_a', 'er2_c', 'bed_teen_a', 'living_a', 'living_w', 'living_b', 'living_v', 'hall_b', 'class_a', 'field_a', 'street_b', 'beach_a', 'kitchen2_b', 'hosp_h', 'clinic_a', 'yard_c', 'yard_w'];
 const X = await S0('s362-played-vr', ANG);
+HTMLImageElement.prototype.decode = async () => {};   // many plates + clips: decode on draw (as in v3l262i)
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
 // ---------- the clips (new body = *_k13; swapped in as READY.txt lists them) ----------
 const K = { box34: 'g_vr_34', side: 'g_carry_side', big: 'g_throw_side', front: 'g_hold_up_front', up: 'g_hold_up_front', arms: 'g_arms_up_front', head: 'g_hands_head_front', carry: 'g_carry_side', hold: 'g_hold_hand_34', sit: 'g_sit_34', doc: 'dr_doc_treat_34' };
