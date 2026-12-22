@@ -10,7 +10,8 @@ FAIL when:
   FIXED      a thing of the room (steering wheel) moves more than FIX metres against the room; a hand is more than RIM units away from it
   GLUED      an eat / drink clip with the hand up where the spec draws at the raw hand (z.hand in `under`) without hold.js = nobody checked the mouth
   NO WHEEL   somebody drives (a *_drive_* clip) and no fixed wheel is there
-Limits (real frames, 2026-12-22, v3hold.js): new shots 0.0-0.1 units from the lips; the rejected ice cream covered the nose in every raised frame, the rejected glass sat 4.0-5.6 units off; wheel: new 3 px, old 60+ px.
+Limits (measured 2026-12-22 on v3hold.js): new shots at most 0.8 units from the lips, wheel 0.2 cm; the rejected ice cream 9.3 units, the rejected glass 11.0, the rejected wheel moved 3.6 cm.
+Not caught: a TOOL drawn at the raw hand (dentist's drill on crossed hands) is only listed as INFO: look at it, or use hold.js grip.
 """
 import argparse, json, math, sys
 MOUTH, HAND, TIP, RIM, FIX, UP = 2.5, 3.0, 3.0, 4.0, 0.010, 0.9
