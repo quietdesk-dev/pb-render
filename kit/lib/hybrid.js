@@ -29,7 +29,7 @@ function process(im, id, k, m, C, sprite) {
   for (let i = 0, p = 0; p < w * h; i += 4, p++) { if (d[i + 3] < 8) continue; const R = d[i], G = d[i + 1], B = d[i + 2], mx = max(R, G, B), mn = min(R, G, B), warm = R > G && G >= B, sat = mx ? (mx - mn) / mx : 0;
     if (mx < 52) { cls[p] = 1; continue; }
     if (doc) { cls[p] = warm && sat > 0.28 ? 2 : 4; continue; }
-    if (ff) { cls[p] = G > R ? 3 : R > G && R > B * 1.12 ? (sat > 0.52 && mx < 175 ? 1 : 2) : 4; continue; }
+    if (ff) { cls[p] = G > R * 1.2 ? 3 : R > G && R > B * 1.12 ? (sat > 0.52 && mx < 175 ? 1 : 2) : 4; continue; }
     cls[p] = warm && sat > 0.4 ? (mx > 150 || sat > 0.715 ? 3 : 2) : 4; }
   // hand masks: flood the skin from the palm, stopped by the dark outline, then grow to take the outline in
   const hm = new Uint8Array(w * h), HR = 0.125 * M; const isH = (p) => cls[p] === 2;
@@ -65,6 +65,7 @@ function process(im, id, k, m, C, sprite) {
     const mn = min(d[i], d[i + 1], d[i + 2]); if (c === 2 && (HM3[p] || doc || !BUN(id) && (mx - mn) / mx < 0.72 && hands.some(([, q]) => hypot(q[0] - p % w, q[1] - p / w) < 0.13 * M))) { const q = min(1.06, 1 - (1 - mx / vS) * 0.75); for (let j = 0; j < 3; j++) d[i + j] = sk[j] * q; }
     else if (!doc && (c === 2 || c === 3)) { const q = min(1.05, 1 - (1 - mx / vT) * 0.85); for (let j = 0; j < 3; j++) d[i + j] = top[j] * q; }
     else if (!doc && c === 4 && (d[i + 2] > d[i] * 1.25 || (ff && mx < 215) || (BUN(id) && mx < 70))) { const q = min(1.1, mx / (ff ? 150 : BUN(id) ? 50 : 78)); for (let j = 0; j < 3; j++) d[i + j] = pants[j] * q; } }
+  if (id === 'g_clutch_chest_34') { const ring = grow(hm, 5), ik = hex(INK); for (let p = 0; p < w * h; p++) if (ring[p] && !hm[p] && cls[p] === 3) for (let j = 0; j < 3; j++) d[p * 4 + j] = ik[j]; }   // a fist sunk into the shirt has no outline of its own in this clip
   g.putImageData(D, 0, 0);
   // the overlay: a raised hand + its forearm sleeve, drawn again over the head
   const kk = (C._k || 1.5) * 1.75 * r / 60, ov = new OffscreenCanvas(w, h), og = ov.getContext('2d', { willReadFrequently: true }), O = og.createImageData(w, h); let any = false;
