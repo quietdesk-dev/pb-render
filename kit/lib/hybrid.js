@@ -5,6 +5,7 @@
 //   const HY = useHybrid(C);  const p = C.person(...);  C.fore([HY.wrap(p, { C: CAST.hero, k: 1.5, face: (t) => ({ ex, mouth, mouthO, yaw, tilt, eyeX, eyeY }) })])
 import { drawReal } from './real.js';
 import { INK } from './boards.js';
+import { COLLAR } from './hybridcollars.js';   // per clip frame: collar - head bone (clip px), made by hybridpeek.collars()
 const { max, min, hypot, atan2, sin, cos, PI, abs, round } = Math;
 const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), rgb = (a) => `rgb(${a.map((v) => max(0, min(255, round(v)))).join(',')})`;
 const CHIN = 29.5, OUT_M = 0.0042;   // design units from the head centre to the chin; the clips' outline weight in metres
@@ -13,17 +14,22 @@ let CUR = null;
 const isImg = (im) => im instanceof HTMLImageElement && /\/cliplib\/([^/]+)\/f(\d+)\.png/.exec(im.src);
 
 // what kind of pixel is this? garment classes per clip character
-const DOC = (id) => id.startsWith('dr_');
+const DOC = (id) => id.startsWith('dr_'), FF = (id) => id.startsWith('f_'), BUN = (id) => /^[ms]_/.test(id);
+// the collar in head-bone coordinates, smoothed over the frames (median, then a soft mean): the head never jitters on the neck; the bounce comes from the clip's own head bone
+const SM = {}; const smooth = (id, m) => { if (SM[id]) return SM[id]; const a = COLLAR[id]; if (!a) return null; const n = a.length, front = /_front/.test(id), at = (i) => m.loop ? a[((i % n) + n) % n] : a[max(0, min(n - 1, i))], med = (v) => v.sort((x, y) => x - y)[v.length >> 1];
+  const b = a.map((_, i) => [0, 1].map((j) => med([-3, -2, -1, 0, 1, 2, 3].map((q) => at(i + q)[j])))), bt = (i) => m.loop ? b[((i % n) + n) % n] : b[max(0, min(n - 1, i))], W = [1, 3, 5, 6, 5, 3, 1];
+  return (SM[id] = b.map((_, i) => [0, 1].map((j) => W.reduce((t, w, q) => t + w * bt(i + q - 3)[j], 0) / 24 * (front && j === 0 ? 0 : 1)))); };
 function process(im, id, k, m, C, sprite) {
-  const key = `${id}:${k}:${C.top}:${C.skin}:${sprite ? 1 : 0}`; if (BODY[key]) return BODY[key];
+  const key = `${id}:${k}:${C._handOnly ? 1 : 0}:${C.top}:${C.skin}:${sprite ? 1 : 0}`; if (BODY[key]) return BODY[key];
   const w = im.naturalWidth, h = im.naturalHeight, cv = new OffscreenCanvas(w, h), g = cv.getContext('2d', { willReadFrequently: true }); RAWO.call(g, im, 0, 0);
-  const D = g.getImageData(0, 0, w, h), d = D.data, fr = m.frames[k], [cx, cy, r] = fr._head0 || fr.head, M = m.pxPerM, doc = DOC(id), hands = Object.entries(fr.hands || {}).filter((e) => e[1]);
+  const D = g.getImageData(0, 0, w, h), d = D.data, fr = m.frames[k], [cx, cy, r] = fr._head0 || fr.head, M = m.pxPerM, doc = DOC(id), ff = FF(id), hands = Object.entries(fr.hands || {}).filter((e) => e[1]);
   const sk = hex(C.skin), top = hex(C.top), pants = hex(C.pants || '#2A2E5A');
   // class: 0 empty, 1 dark (outline / hair), 2 skin, 3 shirt, 4 other
   const cls = new Uint8Array(w * h);
   for (let i = 0, p = 0; p < w * h; i += 4, p++) { if (d[i + 3] < 8) continue; const R = d[i], G = d[i + 1], B = d[i + 2], mx = max(R, G, B), mn = min(R, G, B), warm = R > G && G >= B, sat = mx ? (mx - mn) / mx : 0;
     if (mx < 52) { cls[p] = 1; continue; }
     if (doc) { cls[p] = warm && sat > 0.28 ? 2 : 4; continue; }
+    if (ff) { cls[p] = G > R ? 3 : R > G && R > B * 1.12 ? (sat > 0.52 && mx < 175 ? 1 : 2) : 4; continue; }
     cls[p] = warm && sat > 0.4 ? (mx > 150 || sat > 0.715 ? 3 : 2) : 4; }
   // hand masks: flood the skin from the palm, stopped by the dark outline, then grow to take the outline in
   const hm = new Uint8Array(w * h), HR = 0.125 * M; const isH = (p) => cls[p] === 2;
@@ -37,10 +43,12 @@ function process(im, id, k, m, C, sprite) {
   const x0 = max(8, round(cx - 1.5 * r)), x1 = min(w - 9, round(cx + 1.3 * r)), y0 = max(8, round(cy + 0.5 * r)), y1 = min(h - 9, round(cy + 1.9 * r)), T = [], shirt = (q) => cls[q] === 3 || (doc && cls[q] === 4 && ((q / w) | 0) > cy + 0.92 * r);
   for (let y = y0; y <= y1; y += 2) for (let x = x0; x <= x1; x += 2) { const p = y * w + x; if (cls[p] !== 2 || HM[p] || hands.some(([, q]) => hypot(q[0] - x, q[1] - y) < 0.15 * M)) continue; let c = 0; for (const [dx, dy] of [[0, 9], [-8, 4], [8, 4], [-8, 0], [8, 0]]) if (shirt(p + dy * w + dx)) c++; if (c) T.push([x, y]); }
   T.sort((a, b) => a[1] - b[1]); const yl = T.length ? T[Math.floor(T.length * 0.97)][1] : round(cy + 1.1 * r), xs = T.map((q) => q[0]).sort((a, b) => a - b), N = [xs.length ? (xs[Math.floor(xs.length * 0.1)] + xs[Math.floor(xs.length * 0.9)]) / 2 : cx, yl];
+  if (ff) { const far = (p) => hands.every(([, q]) => hypot(q[0] - p % w, q[1] - ((p / w) | 0)) > 0.1 * M), ar = []; for (let p = 0; p < w * h; p++) { const x = p % w, y = (p / w) | 0; if (cls[p] !== 2 || HM[p] && !far(p) || !far(p)) continue; if (abs(x - cx) < 1.15 * r && y < yl + 8) continue; ar.push(p); }   // bare arms -> long sleeves (his shirt), up to the wrist
+    const v3 = 170; for (const p of ar) { const i = p * 4, q = max(d[i], d[i + 1], d[i + 2]) / 235, near = hands.some(([, z]) => hypot(z[0] - p % w, z[1] - ((p / w) | 0)) < 0.1 * M + OUT_M * M * 1.3); if (near) { const k3 = hex(INK); d[i] = k3[0]; d[i + 1] = k3[1]; d[i + 2] = k3[2]; cls[p] = 1; } else { d[i] = d[i + 1] = d[i + 2] = v3 * q; cls[p] = 3; } hm[p] = 0; } }
   // cut the head + neck: everything above the collar that is not shirt, not its outline, not a hand
   const nearShirt = (p) => { for (let a = -5; a <= 5; a++) for (const q of [p + a, p + a * w]) if (q >= 0 && q < w * h && (cls[q] === 3 || (doc && cls[q] === 4 && q / w > cy + 0.92 * r))) return true; return false; };
   const cut = [];
-  for (let y = 0; y < min(h, yl + 6); y++) for (let x = max(0, round(cx - 1.35 * r)); x < min(w, cx + 1.35 * r); x++) { const p = y * w + x; if (!cls[p] || HM[p] || cls[p] === 3) continue; if (sprite && hands.some(([, q]) => q[1] < cy + 1.7 * r && hypot(q[0] - x, q[1] - y) < 0.12 * M) && cls[p] === 1 && y > cy + 0.95 * r && nearShirt(p)) continue; if (doc && cls[p] === 4 && y > cy + 0.92 * r) continue; if (cls[p] === 1 && y > cy + 0.6 * r && nearShirt(p)) continue; if (cls[p] === 4 && y > cy + 1.1 * r) continue; cut.push(p); }
+  for (let y = 0; y < min(h, yl + 6); y++) for (let x = max(0, round(cx - (BUN(id) ? 2.1 : 1.35) * r)); x < min(w, cx + 1.35 * r); x++) { const p = y * w + x; if (BUN(id) && x < cx - 1.35 * r && y > cy + 0.8 * r) continue; if (!cls[p] || HM[p] || cls[p] === 3) continue; if (sprite && hands.some(([, q]) => q[1] < cy + 1.7 * r && hypot(q[0] - x, q[1] - y) < 0.12 * M) && cls[p] === 1 && y > cy + 0.95 * r && nearShirt(p)) continue; if (doc && cls[p] === 4 && y > cy + 0.92 * r) continue; if (cls[p] === 1 && y > cy + 0.6 * r && nearShirt(p)) continue; if (cls[p] === 4 && y > cy + 1.1 * r) continue; cut.push(p); }
   { const c = new Uint8Array(w * h); for (const p of cut) c[p] = 1; const keep = []; for (const s0 of cut) { if (c[s0] !== 1) continue; const st = [s0], q0 = [s0]; c[s0] = 2; while (st.length) { const p = st.pop(); for (const q of [p + 1, p - 1, p + w, p - w]) if (c[q] === 1) { c[q] = 2; st.push(q); q0.push(q); } } if (q0.length > 700) for (const p of q0) keep.push(p); } cut.length = 0; for (const p of keep) cut.push(p); }   // only the head + neck, never a speck on a sleeve line
   const CUT = new Uint8Array(w * h); for (const p of cut) { d[p * 4 + 3] = 0; cls[p] = 0; CUT[p] = 1; }
   { const seen = new Uint8Array(w * h), yE = min(h - 2, yl + 6); for (let y = 1; y < yE; y++) for (let x = max(1, round(cx - 1.5 * r)); x < min(w - 1, cx + 1.5 * r); x++) { const s0 = y * w + x; if (!cls[s0] || seen[s0]) continue; const st = [s0], C0 = [s0]; seen[s0] = 1; while (st.length) { const p = st.pop(); for (const q of [p + 1, p - 1, p + w, p - w]) if (q > 0 && q < w * h && cls[q] && !seen[q]) { seen[q] = 1; st.push(q); C0.push(q); } } if (C0.length < 900) for (const p of C0) { d[p * 4 + 3] = 0; cls[p] = 0; CUT[p] = 1; } }   // loose crumbs
@@ -52,22 +60,23 @@ function process(im, id, k, m, C, sprite) {
   for (let p = 0, i = 0; p < w * h; p++, i += 4) { const c = cls[p]; if (!c || c === 1) continue; const mx = max(d[i], d[i + 1], d[i + 2]);
     const mn = min(d[i], d[i + 1], d[i + 2]); if (c === 2 && (HM3[p] || doc || (mx - mn) / mx < 0.72 && hands.some(([, q]) => hypot(q[0] - p % w, q[1] - p / w) < 0.13 * M))) { const q = min(1.06, 1 - (1 - mx / vS) * 0.75); for (let j = 0; j < 3; j++) d[i + j] = sk[j] * q; }
     else if (!doc && (c === 2 || c === 3)) { const q = min(1.05, 1 - (1 - mx / vT) * 0.85); for (let j = 0; j < 3; j++) d[i + j] = top[j] * q; }
-    else if (!doc && c === 4 && d[i + 2] > d[i] * 1.25) { const q = min(1.1, mx / 78); for (let j = 0; j < 3; j++) d[i + j] = pants[j] * q; } }
+    else if (!doc && c === 4 && (d[i + 2] > d[i] * 1.25 || (ff && mx < 215) || (BUN(id) && mx < 70))) { const q = min(1.1, mx / (ff ? 150 : BUN(id) ? 50 : 78)); for (let j = 0; j < 3; j++) d[i + j] = pants[j] * q; } }
   g.putImageData(D, 0, 0);
   // the overlay: a raised hand + its forearm sleeve, drawn again over the head
   const kk = (C._k || 1.5) * 1.75 * r / 60, ov = new OffscreenCanvas(w, h), og = ov.getContext('2d', { willReadFrequently: true }), O = og.createImageData(w, h); let any = false;
   for (const [, [hx, hy]] of hands) { if (hy > N[1] + 0.1 * M || abs(hx - cx) > 60 * kk) continue; any = true;
-    for (let p = 0; p < w * h; p++) { const x = p % w, y = (p / w) | 0, near = hypot(x - hx, y - hy); if (near > 0.3 * M) continue; if (HM[p] ? near < HR + 10 : (cls[p] === 3 || cls[p] === 1 || (doc && cls[p] === 4)) && near < 0.24 * M && y > hy - 0.02 * M && y < N[1] + 0.3 * r) { const i = p * 4; O.data[i] = d[i]; O.data[i + 1] = d[i + 1]; O.data[i + 2] = d[i + 2]; O.data[i + 3] = d[i + 3]; } } }
+    for (let p = 0; p < w * h; p++) { const x = p % w, y = (p / w) | 0, near = hypot(x - hx, y - hy); if (near > 0.3 * M) continue; if (HM[p] ? near < HR + 10 && (hm[p] || cls[p] === 1) : !C._handOnly && (cls[p] === 3 || cls[p] === 1 || (doc && cls[p] === 4)) && near < 0.24 * M && y > hy - 0.02 * M && y < N[1] + 0.3 * r) { const i = p * 4; O.data[i] = d[i]; O.data[i + 1] = d[i + 1]; O.data[i + 2] = d[i + 2]; O.data[i + 3] = d[i + 3]; } } }
   if (any) { og.putImageData(O, 0, 0); if (sprite) for (const [n, [hx, hy]] of hands) if (hypot(hx - cx, hy - cy) < 1.35 * r && sprite.B.hs[n]) { og.save(); og.translate(hx + (sprite.dx || 0) * M, hy + (sprite.dy || 0) * M); og.rotate(sprite.rot || 0); RAWO.call(og, sprite.B.hs[n], -200, -200); og.restore(); } const hO = og.createImageData(w, h); for (let p = 0; p < w * h; p++) if (HM[p] && O.data[p * 4 + 3]) hO.data[p * 4 + 3] = 255; const ho = new OffscreenCanvas(w, h); ho.getContext('2d').putImageData(hO, 0, 0); const e = new OffscreenCanvas(w, h), eg = e.getContext('2d'), q = OUT_M * M * 0.8; for (let i = 0; i < 12; i++) RAWO.call(eg, ho, q * cos(i * PI / 6), q * sin(i * PI / 6)); eg.globalCompositeOperation = 'source-in'; eg.fillStyle = INK; eg.fillRect(0, 0, w, h); og.globalCompositeOperation = 'destination-over'; RAWO.call(og, e, 0, 0); }
   const hs = {}; for (const [n, [hx, hy]] of hands) { const a = new OffscreenCanvas(400, 400), ag = a.getContext('2d'), I = ag.createImageData(400, 400); for (let y = 0; y < 400; y++) for (let x = 0; x < 400; x++) { const X = round(hx) - 200 + x, Y = round(hy) - 200 + y; if (X < 0 || Y < 0 || X >= w || Y >= h) continue; const p = Y * w + X; if (HM[p] && (hm[p] || cls[p] === 1) && hypot(X - hx, Y - hy) < HR + 10) for (let j = 0; j < 4; j++) I.data[(y * 400 + x) * 4 + j] = d[p * 4 + j]; } ag.putImageData(I, 0, 0); const b = new OffscreenCanvas(400, 400), bg = b.getContext('2d'), q = OUT_M * M * 0.7; for (let i = 0; i < 12; i++) RAWO.call(bg, a, q * cos(i * PI / 6), q * sin(i * PI / 6)); bg.globalCompositeOperation = 'source-in'; bg.fillStyle = INK; bg.fillRect(0, 0, 400, 400); bg.globalCompositeOperation = 'source-over'; RAWO.call(bg, a, 0, 0); hs[n] = b; }   // each hand cut out, for the sprite of a clear frame
+  const RN = [N[0] - cx, N[1] - cy, r], sm = smooth(id, m); if (sm && sm[k]) { N[0] = cx + sm[k][0]; N[1] = cy + sm[k][1]; }
   const ks = Object.keys(BODY); if (ks.length > 14) delete BODY[ks[0]];
-  return (BODY[key] = { hs, cv, ov: any ? ov : null, N, r, M, H: [cx, cy] });
+  return (BODY[key] = { RN, hs, cv, ov: any ? ov : null, N, r, M, H: [cx, cy] });
 }
 // the cartoon head's place: up from the collar along the clip's own neck direction. s = px per design unit (head height = k x the realistic head's height)
 function headPlace(B, k, face) { const s = k * 1.75 * B.r / 60, ux = B.H[0] - B.N[0], uy = B.H[1] - B.N[1], l = hypot(ux, uy) || 1, a = atan2(ux, -uy) * 0.8, vis = (face.neck ?? 0.34) * B.r, L = CHIN * s + vis; return { s, a, x: B.N[0] + sin(a) * L, y: B.N[1] - cos(a) * L, ux, uy, l }; }
 const HC = new OffscreenCanvas(1400, 1400), hg = HC.getContext('2d'), SC2 = new OffscreenCanvas(1400, 1400), sg = SC2.getContext('2d');
 export function drawHybrid(g, im, id, k, m, o, t) {
-  const C = { ...o.C, _k: o.k || 1.5 }, sp = o.handFrom ? { B: process(o.handFrom.im, id, o.handFrom.k, m, C), rot: o.handFrom.rot, dx: o.handFrom.dx, dy: o.handFrom.dy } : null, B = process(im, id, k, m, C, sp), f = (o.face && o.face(t)) || {}, q = headPlace(B, C._k, f), sk = hex(C.skin), tilt = q.a + (f.tilt || 0), ow = OUT_M * B.M;
+  const C = { ...o.C, _k: o.k || 1.5, _handOnly: o.handOnly }, sp = o.handFrom ? { B: process(o.handFrom.im, id, o.handFrom.k, m, C), rot: o.handFrom.rot, dx: o.handFrom.dx, dy: o.handFrom.dy } : null, B = process(im, id, k, m, C, sp), f = (o.face && o.face(t)) || {}, q = headPlace(B, C._k, f), sk = hex(C.skin), tilt = q.a + (f.tilt || 0), ow = OUT_M * B.M;
   // 1 neck, behind the collar: a skin column with the body's outline, shaded under the jaw
   const nw = 0.62 * B.r * (o.neckW || 1), bx = B.N[0], by = B.N[1] + 0.12 * B.r, tx = q.x - sin(tilt) * 10 * q.s, ty = q.y + cos(tilt) * 10 * q.s, chx = q.x - sin(tilt) * CHIN * q.s, chy = q.y + cos(tilt) * CHIN * q.s;
   const col = (w, st) => { g.lineCap = 'butt'; g.lineWidth = w; g.strokeStyle = st; g.beginPath(); g.moveTo(bx, by); g.lineTo(tx, ty); g.stroke(); };
@@ -81,13 +90,14 @@ export function drawHybrid(g, im, id, k, m, o, t) {
   sg.setTransform(1, 0, 0, 1, 0, 0); sg.globalCompositeOperation = 'source-over'; sg.clearRect(0, 0, 1400, 1400); for (let i = 0; i < 16; i++) sg.drawImage(HC, ow * cos(i * PI / 8), ow * sin(i * PI / 8)); sg.globalCompositeOperation = 'source-in'; sg.fillStyle = INK; sg.fillRect(0, 0, 1400, 1400);
   (g instanceof OffscreenCanvasRenderingContext2D ? RAWO : RAW).call(g, SC2, q.x - 700, q.y - 700); (g instanceof OffscreenCanvasRenderingContext2D ? RAWO : RAW).call(g, HC, q.x - 700, q.y - 700);
   // 4 a held prop between the head and the hand: o.under(g, t, { hand, mouth, M, q }) in clip px, then a raised hand goes back in front
-  if (o.under) { const h0 = m.frames[k].hands.R, mx = 0.9 * 11 * (f.yaw ?? 0.5) * q.s, my = 18 * q.s, c = cos(tilt), n = sin(tilt); g.save(); o.under(g, t, { hand: [h0[0] + (sp ? (sp.dx || 0) * B.M : 0), h0[1] + (sp ? (sp.dy || 0) * B.M : 0)], mouth: [q.x + mx * c - my * n, q.y + mx * n + my * c], M: B.M, q, near: hypot(h0[0] - B.H[0], h0[1] - B.H[1]) < 1.35 * B.r }); g.restore(); }
+  if (o.under) { const h0 = m.frames[k].hands.R, mx = 0.9 * 11 * (f.yaw ?? 0.5) * q.s, my = 18 * q.s, c = cos(tilt), n = sin(tilt); g.save(); o.under(g, t, { hand: [h0[0] + (sp ? (sp.dx || 0) * B.M : 0), h0[1] + (sp ? (sp.dy || 0) * B.M : 0)], mouth: [q.x + mx * c - my * n, q.y + mx * n + my * c], M: B.M, q, r: B.r, near: hypot(h0[0] - B.H[0], h0[1] - B.H[1]) < 1.35 * B.r, up: ((u) => u * u * (3 - 2 * u))(max(0, min(1, (2.3 * B.r - hypot(h0[0] - B.H[0], h0[1] - B.H[1])) / (1.0 * B.r)))) }); g.restore(); }
   if (B.ov && !o.handBehind) { g.save(); g.beginPath(); g.arc(q.x, q.y, (o.under ? 90 : 31.5) * q.s, 0, 7); g.clip(); (g instanceof OffscreenCanvasRenderingContext2D ? RAWO : RAW).call(g, B.ov, 0, 0); g.restore(); }
   return { q, B };
 }
 const RAW = CanvasRenderingContext2D.prototype.drawImage, RAWO = OffscreenCanvasRenderingContext2D.prototype.drawImage;
+export { process as hybridProcess };
 export function useHybrid(C) {
   const hook = (raw) => function (im, ...a) { const z = CUR && isImg(im); if (!z) return raw.call(this, im, ...a); drawHybrid(this, im, z[1], +z[2], C.meta(z[1]), CUR.o, CUR.t); };
   CanvasRenderingContext2D.prototype.drawImage = hook(RAW); OffscreenCanvasRenderingContext2D.prototype.drawImage = hook(RAWO);
-  return { wrap: (P, o) => ({ ...P, draw: (g, tl, v, t) => { CUR = { o, t }; try { P.draw(g, tl, v, t); } finally { CUR = null; } } }) };
+  return { wrap: (P, o) => ({ ...P, draw: (g, tl, v, t) => { if (o.on && !(t >= o.on[0] && t < o.on[1])) return; g.save(); if (o.clip) { g.beginPath(); o.clip(g, t); g.clip(); } if (o.move) { const [mx, my] = o.move(t, tl); g.translate(mx, my || 0); } CUR = { o, t }; try { P.draw(g, tl, v, t); } finally { CUR = null; g.restore(); } } }) };
 }
