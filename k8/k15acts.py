@@ -472,3 +472,32 @@ def a_duck_walk():
     for s, sx in (('L', 1), ('R', -1)): leg(s, a[s][0], X.F * 0.9 - UP * 0.2 + X.Lf * sx * 0.12, a[s][1], raw=True)
     rotw('spine05', X.Lf, 8); rotw('spine03', X.Lf, 14); rotw('spine01', X.Lf, 6); rotw('neck01', X.Lf, -16); UPD(); act([(-9, g_face())], w_head=0.35, blinks=(0.4,), worry=0.5); UPD(); hc = hcw(); S0 = wb('upperarm01.R'); fd = (X.F * 0.55 + X.Lf * 0.60 + UP * 0.10).normalized()
     ik('R', palm_to_wrist(hc + UP * 0.165 - X.F * 0.01, fd), 1.0, fd, -UP, pole=S0 - X.Lf * 0.45 + X.F * 0.15 + UP * 0.10); fing('R', base=6, live=1); fing('L')
+
+
+# ---------------- s367: jumps off the couch arm, elbow first
+STILLBASE += ('flying_elbow',); NOHANG += ('flying_elbow',); ONEOFF['flying_elbow'] = 1.2
+
+
+def pre_flying_elbow(t, u):
+    h = hipsz(); z0 = h.z; g = min(t, 1.2); x = 0.34 * g / 0.2 if g < 0.2 else 0.34 + 1.42 * (g - 0.2) if g < 0.87 else 1.29 + 0.20 * (1 - (1 - min(1.0, (g - 0.87) / 0.3)) ** 2)
+    z = key(g, [(0.0, 0.60 + z0 - 0.22), (0.2, 0.60 + z0 + 0.02)]) if g < 0.2 else 0.60 + z0 + 0.02 + 1.1 * (g - 0.2) - 3.65 * (g - 0.2) ** 2 if g < 0.87 else key(g, [(0.87, 0.60), (1.10, 0.17)]); z = max(0.16, z)
+    a = key(g, [(0.0, 22.0), (0.30, 82.0), (0.70, 96.0), (0.87, 112.0), (1.12, 90.0)]); roll = -76 * ss((g - 0.92) / 0.26); hip = V((h.x, h.y, 0)) + X.F * x + UP * z
+    tilt_to(a, hip); U, W = axes(a); X.rig.matrix_world = Matrix.Translation(hip) @ Matrix.Rotation(math.radians(roll), 4, U) @ Matrix.Translation(-hip) @ X.rig.matrix_world; UPD(); Rm = Matrix.Rotation(math.radians(roll), 3, U); W = Rm @ W; S = Rm @ X.Lf; ld = ss((g - 0.95) / 0.22); X.side_ax = S; X.ax = (U, W, S, ld); k = ss((g - 0.14) / 0.2)
+    for s, sx in (('L', 1), ('R', -1)):
+        hj = wb(f'upperleg01.{s}'); g0 = V((h.x, h.y, 0)) + X.F * (0.14 if s == 'L' else -0.16) + UP * (0.60 + X.pin[s].z) + X.Lf * sx * 0.10; g0 = hj + (g0 - hj) * min(1.0, 0.83 / max(0.01, (g0 - hj).length)); air = hj - U * (0.76 if s == 'L' else 0.66) - W * (0.06 if s == 'L' else 0.24); dn = hj - U * (0.66 if s == 'L' else 0.52) + W * (0.10 if s == 'L' else 0.22)
+        leg(s, g0.lerp(air, k).lerp(dn, ld), (X.F * 0.9 - UP * 0.3).lerp(W * 0.7 - U * 0.5, k), (X.F - UP * 0.1).lerp(-U * 0.9 + W * 0.2, k))
+
+
+PRE['flying_elbow'] = pre_flying_elbow
+
+
+def a_flying_elbow():
+    t = min(X.t, 1.2); U, W, S, ld = X.ax; k = ss((t - 0.10) / 0.24); rotw('neck01', S, -14 * k * (1 - ld)); rotw('spine03', S, -6 * k * (1 - ld) + 8 * ld + 0.6 * per(X.u, 1.6) * ld); UPD()
+    for s, sx in (('R', -1), ('L', 1)):
+        S0 = wb(f'upperarm01.{s}'); q0 = S0 + (X.F * 0.24 + UP * 0.10 if s == 'R' else -X.F * 0.26 - UP * 0.28) + X.Lf * sx * 0.08
+        if s == 'R': q1 = S0 + W * 0.10 + U * 0.02 + S * 0.10; pl = S0 + W * 0.40 + U * 0.16; f1 = (S * 0.6 - W * 0.6 + U * 0.3).normalized(); q2 = S0 + W * 0.26 + U * 0.16 + S * 0.10; f2 = (U * 0.7 + W * 0.5).normalized()
+        else: q1 = S0 - U * 0.42 - W * 0.16 + S * 0.20; pl = S0 - W * 0.3 + S * 0.35; f1 = (-U * 0.8 + S * 0.3 - W * 0.2).normalized(); q2 = S0 + W * 0.34 - U * 0.16; f2 = (W * 0.7 - U * 0.4 - S * 0.4).normalized()
+        fd = X.F.lerp(f1, k).lerp(f2, ld).normalized(); pm = (-X.Lf * sx).lerp(W if s == 'L' else -S * sx, k); pm = pm.normalized() if pm.length > 0.05 else W; ik(s, palm_to_wrist(q0.lerp(q1, k).lerp(q2, ld), fd), 1.0, fd, pm, pole=pl.lerp(S0 + W * 0.2 - U * 0.4, ld))
+        if s == 'R' and ld < 0.5: fist('R')
+        else: fing(s, base=10, live=1.5)
+    act_t([(-9, g_face())], w_head=0.1, blinks=(), lid=0.9 * ld, worry=ld, raise_=0.5 * (1 - ld), tilt=0.5)

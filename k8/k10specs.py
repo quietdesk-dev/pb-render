@@ -141,6 +141,8 @@ A('doorhit', 'side', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='doorhit', wide=T
 A('doorhit', 'front', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='doorhit', wide=True, loop=False, ppm=800, note='the same motion, seen from the front (same frame numbers)')
 A('pull_walk', 'side', 's g', 'walk', mx='Walking', act='pull_walk', note='walk cycle, mps; leans forward, left arm stretched back (somebody wrist at hands.L)')
 A('duck_walk', 'side', 'g', 'walk', mx='Walking', act='duck_walk', note='walk cycle, mps; ducked low, right palm on top of the head')
+A('flying_elbow', 'side', 'g', 'stand', T=1.8, mx=BI, act='flying_elbow', wide=True, loop=False, ppm=800, cam_x=0.75, note='one-shot: off a ledge 0.60 m up at 0-0.2 s, flat in the air, right elbow first, lands 0.87-1.1 s (1.5 m ahead), rolls on his side; loopFrom = lies there')
+A('throw', '34', 'g', 'stand', T=2.6, mx=BI, act='throw', wide=True, note='g_throw_side seen from 3/4: the ball leaves hands.R at frame 15')
 # s_treadmill_side = the same frames as s_run_side (in place); the packer writes it as a copy
 
 
