@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s471_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stood up in a job interview, and nobody could speak. Here's what happened.",
+  "file": "audio/s471_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s471_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The interview's on his laptop, so he only dresses up the top half.",
+  "file": "audio/s471_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s471_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Shirt, tie, jacket, and under the desk, duck pajamas.",
+  "file": "audio/s471_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s471_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's going great, and the boss is smiling.",
+  "file": "audio/s471_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s471_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his dog starts throwing up on the rug behind him.",
+  "file": "audio/s471_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s471_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps up to help, and the camera sees everything.",
+  "file": "audio/s471_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s471_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He slips on the rug and lands with both duck legs in the air.",
+  "file": "audio/s471_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s471_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The boss doesn't say a word, then asks where he got them.",
+  "file": "audio/s471_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s471_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On his first day, the whole office shows up in ties and duck pajamas.",
+  "file": "audio/s471_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
