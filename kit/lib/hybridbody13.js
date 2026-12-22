@@ -62,14 +62,14 @@ export function paint13(d, rg, w, h, m, k, C, sprite) {
   return { arm, HD, dHD, N, K, B, hands, r, M, cx, cy, ow }; }
 
 // ---- browser side: region maps + the canvases hybrid.js draws from ----
-const REG = {};   // clip id -> [Uint8Array per frame]
-const read = async (url, w, h) => { const im = new Image(); await new Promise((ok, no) => { im.onload = ok; im.onerror = () => no(new Error('no region map ' + url)); im.src = url; }); if (im.naturalWidth !== w || im.naturalHeight !== h) throw new Error('region map size ' + url);
-  const c = new OffscreenCanvas(w, h), g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0); const d = g.getImageData(0, 0, w, h).data, o = new Uint8Array(w * h); for (let p = 0; p < o.length; p++) o[p] = d[p * 4]; return o; };
-export async function loadRegions(C, ids, base = globalThis.CLIPLIB_BASE || '/cliplib/') { for (const id of ids) { const m = C.meta(id); if (!m.region) throw new Error(id + ' has no region maps'); REG[id] = []; for (let k = 0; k < m.n; k++) REG[id].push(await read(`${base}${id}/r${String(k).padStart(4, '0')}.png`, m.w, m.h)); } }
+const REG = {};   // clip id -> [Uint8Array per frame], only the plain-node harness fills it (setRegion)
+// K14: the maps load on demand with their frames (clips.js); loadRegions only checks that the clips have them (kept so old specs run unchanged)
+export async function loadRegions(C, ids) { for (const id of ids) if (!C.meta(id).region) throw new Error(id + ' has no region maps'); }
 export const setRegion = (id, k, a) => { (REG[id] = REG[id] || [])[k] = a; };   // plain-node harness
 // the same record hybrid.js process() makes: { hs, cv, ov, N, r, M, H }
 export function body13(im, id, k, m, C, sprite, RAWO) {
-  const w = m.w, h = m.h, rg = REG[id] && REG[id][k]; if (!rg) throw new Error(`hybridbody13: no region map ${id} ${k} (loadRegions)`);
+  const w = m.w, h = m.h, rg = REG[id] && REG[id][k] || (globalThis.__CLIP_REGION && globalThis.__CLIP_REGION(id, k)); if (!rg) throw { clipMiss: 1 };   // not decoded yet: hybrid.js skips this person, clips.js draws the picture again
+ 
   const cv = new OffscreenCanvas(w, h), g = cv.getContext('2d', { willReadFrequently: true }); RAWO.call(g, im, 0, 0); const D = g.getImageData(0, 0, w, h), d = D.data;
   const z = paint13(d, rg, w, h, m, k, C, sprite), { arm, HD, dHD, N, hands, r, M, cx, cy, ow } = z; g.putImageData(D, 0, 0);
   const da = edt(arm, w, h), RING = 1.2 * ow, dark = (p) => max(d[p * 4], d[p * 4 + 1], d[p * 4 + 2]) < 52, kk = (C._k || 1.5) * 1.75 * r / 60; let any = false;

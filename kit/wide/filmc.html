@@ -38,6 +38,7 @@ try {
       for (let i = 1; i <= sm.n; i++) { const k = i / sm.n; g.save(); g.globalAlpha = 0.42 * (1 - k * 0.7); if (sm.zoom) { const z = 1 + sm.zoom * k; g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); } g.drawImage(BUF, -(sm.dx || 0) * k, -(sm.dy || 0) * k); g.restore(); } }
     if (sp.post) sp.post(g, t, log);
     TXL = null; return log; };
+  if (globalThis.CLIP_RENDER) window.renderAt = globalThis.CLIP_RENDER(window.renderAt);   // K14: clip people decode on demand; the picture is drawn again until every frame it needs is there
   window.renderFrame = (i) => window.renderAt(i / window.FPS);
   window.READY = true;
 } catch (e) { window.BOOT_ERROR = String(e && e.stack || e); }
