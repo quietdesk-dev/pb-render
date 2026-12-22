@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s414_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a sandwich and ended up in surgery. Here's why.",
+  "file": "audio/s414_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s414_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His giant club sandwich is held together with long wooden toothpicks.",
+  "file": "audio/s414_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s414_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's laughing so hard with his friend, he doesn't notice one is gone.",
+  "file": "audio/s414_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s414_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Days later, a sharp pain stabs his belly, and it keeps getting worse.",
+  "file": "audio/s414_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s414_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets a fever, and his mom takes him to the ER.",
+  "file": "audio/s414_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s414_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A scan shows the toothpick poked a hole in his gut.",
+  "file": "audio/s414_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s414_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Surgeons take it out and patch the hole.",
+  "file": "audio/s414_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s414_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He spends a week in the hospital on IV medicine.",
+  "file": "audio/s414_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s414_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On his way out, the surgeon hands him the toothpick in a tiny jar.",
+  "file": "audio/s414_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

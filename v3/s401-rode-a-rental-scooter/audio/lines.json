@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s401_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy rode a rental scooter and woke up in the ER. Here's why.",
+  "file": "audio/s401_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s401_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He rents a scooter on his phone and skips the helmet.",
+  "file": "audio/s401_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s401_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes full speed down the bike lane.",
+  "file": "audio/s401_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s401_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He looks down at his phone for just a second.",
+  "file": "audio/s401_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s401_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The front wheel hits a pothole, and the scooter stops dead.",
+  "file": "audio/s401_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s401_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He flies over the handlebars and lands on his face.",
+  "file": "audio/s401_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s401_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, he has a broken jaw and a concussion.",
+  "file": "audio/s401_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s401_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His jaw gets wired shut.",
+  "file": "audio/s401_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s401_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For six weeks, his mom blends his pizza, and he drinks it through a straw.",
+  "file": "audio/s401_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

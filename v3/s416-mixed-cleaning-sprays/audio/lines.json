@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s416_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl mixed cleaning sprays and landed in the ER. Here's why.",
+  "file": "audio/s416_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s416_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom asks her to clean the bathroom, and she wants it done fast.",
+  "file": "audio/s416_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s416_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pours bleach in the toilet, then adds another cleaner to make it stronger.",
+  "file": "audio/s416_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s416_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The two mix and make a poison gas.",
+  "file": "audio/s416_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s416_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her eyes burn, she starts coughing, and her chest gets tight.",
+  "file": "audio/s416_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s416_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She stumbles out of the bathroom and opens every window.",
+  "file": "audio/s416_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s416_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom calls nine-one-one, and paramedics give her oxygen.",
+  "file": "audio/s416_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s416_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, doctors watch her lungs until she can breathe normally.",
+  "file": "audio/s416_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s416_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now the only thing she's allowed to clean is the dog.",
+  "file": "audio/s416_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

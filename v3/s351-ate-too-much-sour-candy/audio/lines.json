@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s351_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate way too much sour candy and paid for it. Here's why.",
+  "file": "audio/s351_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s351_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's movie night, and he grabs a giant bag of sour candy all for himself.",
+  "file": "audio/s351_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s351_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He eats them by the handful, faster and faster.",
+  "file": "audio/s351_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s351_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His tongue starts to sting, and then it burns.",
+  "file": "audio/s351_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s351_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The sour coating is acid, and it eats away the top layer of his tongue.",
+  "file": "audio/s351_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s351_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, his tongue is raw, and it is peeling.",
+  "file": "audio/s351_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s351_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the clinic, the doctor says it will heal in about a week.",
+  "file": "audio/s351_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s351_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For days, all he can eat is ice cream.",
+  "file": "audio/s351_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s351_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His little sister finishes the bag in front of him, one piece at a time.",
+  "file": "audio/s351_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

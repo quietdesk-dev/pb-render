@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s381_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy tried the splits and ended up at the doctor. Here's why.",
+  "file": "audio/s381_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s381_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His sister drops into the splits and laughs that he can't.",
+  "file": "audio/s381_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s381_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he tries it, with no warm-up.",
+  "file": "audio/s381_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s381_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He forces his legs apart, lower and lower.",
+  "file": "audio/s381_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s381_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a loud pop, and a pain shoots up the back of his thigh.",
+  "file": "audio/s381_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s381_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, a giant bruise covers the back of his leg.",
+  "file": "audio/s381_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s381_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says he tore the big muscle on the back of his thigh.",
+  "file": "audio/s381_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s381_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's on crutches for a month.",
+  "file": "audio/s381_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s381_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom sews a lightning bolt patch over the rip in his jeans.",
+  "file": "audio/s381_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

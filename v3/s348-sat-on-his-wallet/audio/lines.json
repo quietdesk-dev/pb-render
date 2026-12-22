@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s348_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat on his wallet, and his body paid for it. Here's why.",
+  "file": "audio/s348_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s348_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He keeps a fat wallet in his back pocket, stuffed with cards and receipts.",
+  "file": "audio/s348_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s348_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All day he sits on it, in class, in the car, and gaming at night.",
+  "file": "audio/s348_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s348_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It presses on the big nerve that runs down the back of his leg.",
+  "file": "audio/s348_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s348_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First his butt aches, then a burning tingle runs down to his foot.",
+  "file": "audio/s348_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s348_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One morning, his leg gives out as he gets out of bed.",
+  "file": "audio/s348_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s348_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor finds the cause right in his back pocket.",
+  "file": "audio/s348_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s348_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A thin wallet in his front pocket, and the pain fades.",
+  "file": "audio/s348_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s348_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor hangs his old wallet on the office wall, like a fish.",
+  "file": "audio/s348_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

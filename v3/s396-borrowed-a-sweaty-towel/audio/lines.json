@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s396_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy borrowed a sweaty towel and ended up at the doctor. Here's why.",
+  "file": "audio/s396_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s396_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After football practice, he realizes he forgot his towel.",
+  "file": "audio/s396_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s396_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he grabs a teammate's sweaty one and wipes off.",
+  "file": "audio/s396_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s396_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He has a fresh scrape on his knee, and the towel rubs right over it.",
+  "file": "audio/s396_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s396_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Days later, a red, hot lump the size of an egg grows on his knee.",
+  "file": "audio/s396_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s396_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom takes one look and drives him to the doctor.",
+  "file": "audio/s396_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s396_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says a tough germ from the towel got into the scrape.",
+  "file": "audio/s396_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s396_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drains the lump, and with strong medicine, it heals.",
+  "file": "audio/s396_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s396_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After practice, he dries off with a leaf blower.",
+  "file": "audio/s396_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

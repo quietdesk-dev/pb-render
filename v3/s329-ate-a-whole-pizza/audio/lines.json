@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s329_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a whole pizza alone and landed in the ER. Here's why.",
+  "file": "audio/s329_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s329_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's Friday night, and he orders a large pizza just for himself.",
+  "file": "audio/s329_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s329_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He eats every slice on the couch, then lies right down to sleep.",
+  "file": "audio/s329_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s329_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, a burning pain shoots up the middle of his chest.",
+  "file": "audio/s329_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s329_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Lying flat, acid from his stuffed stomach creeps up into his chest.",
+  "file": "audio/s329_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s329_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He thinks it's a heart attack and wakes up his mom.",
+  "file": "audio/s329_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s329_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She speeds to the ER in her pajamas.",
+  "file": "audio/s329_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s329_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Tests show his heart is fine. It's really bad heartburn from all that pizza.",
+  "file": "audio/s329_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s329_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When they get home, the dog is asleep in the empty pizza box.",
+  "file": "audio/s329_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

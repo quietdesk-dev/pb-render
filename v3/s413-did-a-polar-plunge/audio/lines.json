@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s413_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy jumped into freezing water and almost died. Here's what happened.",
+  "file": "audio/s413_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s413_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On New Year's Day, his friends dare him to do a polar plunge.",
+  "file": "audio/s413_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s413_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He doesn't wade in. He sprints and dives right in.",
+  "file": "audio/s413_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s413_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cold makes him gasp, and he sucks in a mouthful of sea water.",
+  "file": "audio/s413_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s413_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His chest locks up, and he can't catch his breath.",
+  "file": "audio/s413_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s413_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend sees him go under, runs in, and drags him out.",
+  "file": "audio/s413_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s413_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Paramedics wrap him in heat blankets and rush him to the ER.",
+  "file": "audio/s413_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s413_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Doctors warm him up and watch his lungs overnight.",
+  "file": "audio/s413_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s413_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next New Year's, he does his polar plunge in the bathtub, with one ice cube.",
+  "file": "audio/s413_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

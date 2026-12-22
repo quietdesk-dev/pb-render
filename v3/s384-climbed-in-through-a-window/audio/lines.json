@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s384_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy climbed in through a window and instantly regretted it. Here's what happened.",
+  "file": "audio/s384_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s384_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the end of the school day, he realizes he forgot his house key.",
+  "file": "audio/s384_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s384_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom is at work, so he looks for another way in.",
+  "file": "audio/s384_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s384_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tiny bathroom window is open, so he climbs in, headfirst.",
+  "file": "audio/s384_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s384_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Halfway through, his hips get stuck, with his legs kicking outside.",
+  "file": "audio/s384_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s384_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A neighbor sees his legs hanging out and calls nine-one-one.",
+  "file": "audio/s384_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s384_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters pull the whole window frame out to free him.",
+  "file": "audio/s384_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s384_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom pulls up to three fire trucks at her house.",
+  "file": "audio/s384_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s384_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And the whole time, the neighbor's dog was licking his feet.",
+  "file": "audio/s384_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

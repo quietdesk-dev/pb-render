@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s374_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy jumped on a trampoline and landed in the ER. Here's why.",
+  "file": "audio/s374_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s374_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His sister drags him outside to jump on the trampoline with her.",
+  "file": "audio/s374_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s374_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She lands right before he does, and the mat throws him way up high.",
+  "file": "audio/s374_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s374_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He flies higher than he ever has, and he panics.",
+  "file": "audio/s374_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s374_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He comes down on the edge of the frame, and his leg bends the wrong way.",
+  "file": "audio/s374_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s374_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His sister runs inside, screaming for their mom.",
+  "file": "audio/s374_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s374_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, the X-ray shows his shin is snapped.",
+  "file": "audio/s374_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s374_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He spends the summer on the couch in a cast, watching her jump.",
+  "file": "audio/s374_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s374_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He only jumps on the trampoline tied to a rope now, like a kite.",
+  "file": "audio/s374_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

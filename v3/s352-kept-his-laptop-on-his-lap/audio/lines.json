@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s352_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy kept his laptop on his lap and regretted it. Here's why.",
+  "file": "audio/s352_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s352_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He games on his laptop for hours, right on top of his legs.",
+  "file": "audio/s352_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s352_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bottom gets hot, but it feels kind of cozy, so he keeps going.",
+  "file": "audio/s352_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s352_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Day after day, that low heat sits on the same spot.",
+  "file": "audio/s352_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s352_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Slowly, it cooks his skin, and a red net pattern shows up.",
+  "file": "audio/s352_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s352_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom sees it and drives him to the doctor.",
+  "file": "audio/s352_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s352_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor calls it toasted skin, and it can take months to fade.",
+  "file": "audio/s352_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s352_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "With a cream and no more laptop on his lap, it slowly goes away.",
+  "file": "audio/s352_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s352_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his laptop sits on a cookie sheet, like it's going in the oven.",
+  "file": "audio/s352_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

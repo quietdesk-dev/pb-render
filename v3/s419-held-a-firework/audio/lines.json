@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s419_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy held a firework in his hand and almost lost it. Here's why.",
+  "file": "audio/s419_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s419_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the Fourth of July, and everyone is out with fireworks.",
+  "file": "audio/s419_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s419_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lights one and holds it up to look cool.",
+  "file": "audio/s419_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s419_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The fuse burns way faster than he thinks.",
+  "file": "audio/s419_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s419_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes off right in his hand with a huge bang.",
+  "file": "audio/s419_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s419_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom rushes him in, his hand burned and his ears ringing.",
+  "file": "audio/s419_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s419_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, surgeons save all his fingers.",
+  "file": "audio/s419_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s419_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His hand is wrapped like a boxing glove for a month.",
+  "file": "audio/s419_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s419_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next Fourth of July, he lights his sparkler from across the yard, taped to a fishing pole.",
+  "file": "audio/s419_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

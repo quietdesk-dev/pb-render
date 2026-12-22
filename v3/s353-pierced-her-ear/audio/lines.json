@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s353_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl pierced her ear and almost lost it. Here's why.",
+  "file": "audio/s353_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s353_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wants a new piercing high on her ear, so she does it herself.",
+  "file": "audio/s353_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s353_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pushes a sewing needle through the hard part of her ear.",
+  "file": "audio/s353_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s353_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A few days later, her ear is hot, red, and puffy.",
+  "file": "audio/s353_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s353_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs got into the stiff part that gives her ear its shape.",
+  "file": "audio/s353_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s353_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom sees it and gasps. It looks twice its size.",
+  "file": "audio/s353_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s353_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ER, the doctor says it could have left her ear lumpy forever.",
+  "file": "audio/s353_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s353_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Strong medicine kicks in, and her ear keeps its shape.",
+  "file": "audio/s353_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s353_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For her birthday, her mom buys her a giant box of clip-on earrings.",
+  "file": "audio/s353_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

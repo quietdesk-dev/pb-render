@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s324_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy chased the school bus and ended up in the ER. Here's what happened.",
+  "file": "audio/s324_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sleeps through his alarm and wakes up with two minutes to spare.",
+  "file": "audio/s324_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs a toaster waffle and runs out the door.",
+  "file": "audio/s324_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bus is already pulling away, so he sprints after it.",
+  "file": "audio/s324_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He waves his arms and runs full speed down the icy sidewalk.",
+  "file": "audio/s324_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His foot hits a patch of ice, and he flies forward, chin first.",
+  "file": "audio/s324_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom drives him to the ER, with a towel on his chin.",
+  "file": "audio/s324_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets six stitches in his chin and a chipped front tooth.",
+  "file": "audio/s324_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s324_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way home, he finds his waffle still frozen to the sidewalk.",
+  "file": "audio/s324_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

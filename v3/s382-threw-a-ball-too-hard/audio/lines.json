@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s382_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy threw a ball too hard and landed in the ER. Here's why.",
+  "file": "audio/s382_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s382_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a family barbecue, the guys start a contest: who can throw the farthest.",
+  "file": "audio/s382_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s382_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He winds up and throws the ball with everything he has.",
+  "file": "audio/s382_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s382_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Halfway through the throw, he hears a loud crack.",
+  "file": "audio/s382_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s382_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The twist was so strong, it snapped the bone in his upper arm.",
+  "file": "audio/s382_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s382_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His arm hangs limp, and his mom rushes him to the ER.",
+  "file": "audio/s382_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s382_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The X-ray shows the bone broke in a spiral, like a twisted candy cane.",
+  "file": "audio/s382_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s382_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He spends weeks in a sling.",
+  "file": "audio/s382_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s382_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the next barbecue, he throws lefty, and the ball lands on the grill.",
+  "file": "audio/s382_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

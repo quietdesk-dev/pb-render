@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s406_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stepped on a rake and ended up in the ER. Here's why.",
+  "file": "audio/s406_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s406_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom says no video games until the whole yard is raked.",
+  "file": "audio/s406_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s406_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drops the rake, teeth up, and dives into the leaf pile.",
+  "file": "audio/s406_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s406_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way back, he steps right on the rake.",
+  "file": "audio/s406_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s406_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The handle flies up and smacks him between the eyes.",
+  "file": "audio/s406_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s406_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom sees it from the kitchen window and drops her coffee.",
+  "file": "audio/s406_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s406_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She drives him to the ER, holding ice on his face.",
+  "file": "audio/s406_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s406_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets stitches on his forehead and a stripe-shaped bruise.",
+  "file": "audio/s406_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s406_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now the rake hangs on his bedroom wall, like a trophy.",
+  "file": "audio/s406_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

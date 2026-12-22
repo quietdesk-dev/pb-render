@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s418_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl stepped on a nail and ended up in the hospital. Here's why.",
+  "file": "audio/s418_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s418_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's running barefoot in the backyard and steps on an old board.",
+  "file": "audio/s418_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s418_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A rusty nail goes deep into her foot.",
+  "file": "audio/s418_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s418_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pulls it out, puts on a bandage, and tells no one.",
+  "file": "audio/s418_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s418_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, her jaw feels tight, like she's been chewing gum all day.",
+  "file": "audio/s418_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s418_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it locks shut, and her mom rushes her to the ER.",
+  "file": "audio/s418_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s418_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs from the dirt caused tetanus, and she was behind on her shots.",
+  "file": "audio/s418_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s418_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She spends weeks in the hospital before her muscles let go.",
+  "file": "audio/s418_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s418_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now her brother sweeps the backyard with a giant magnet, like he's looking for treasure.",
+  "file": "audio/s418_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
