@@ -43,4 +43,4 @@ export function leashBoard(g, u, o = {}) {
 }
 
 export const phone = (g) => { g.lineWidth = 0.7; g.strokeStyle = INK; g.fillStyle = '#1A1E2A'; rr(g, -3.8, -15, 7.6, 15.5, 1.2); g.fill(); g.stroke(); g.fillStyle = '#4AA8F0'; rr(g, -3.1, -14.2, 6.2, 13.8, 0.8); g.fill(); g.fillStyle = 'rgba(255,255,255,0.7)'; for (let i = 0; i < 4; i++) g.fillRect(-2.5, -13 + i * 3.2, 5, 1.6); };
-export const splint = (g) => { g.lineWidth = 0.6; g.strokeStyle = INK; g.fillStyle = '#E8ECF2'; rr(g, -1.4, -10, 2.8, 9, 1.2); g.fill(); g.stroke(); g.fillStyle = '#A8B8D0'; g.fillRect(-1.4, -7, 2.8, 1); g.fillRect(-1.4, -4, 2.8, 1); };
+export const splint = (g) => { g.scale(1.5, 1.5); g.lineWidth = 0.6; g.strokeStyle = INK; g.fillStyle = '#E8ECF2'; rr(g, -1.4, -10, 2.8, 9, 1.2); g.fill(); g.stroke(); g.fillStyle = '#A8B8D0'; g.fillRect(-1.4, -7, 2.8, 1); g.fillRect(-1.4, -4, 2.8, 1); };

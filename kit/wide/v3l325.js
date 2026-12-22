@@ -34,28 +34,28 @@ export default function spec() {
   X.shot(A2, c2, c3, { label: '2 he skips the dentist and takes pills (kitchen: water + a pill; a DENTIST note on the fridge behind him)', cam: camOn(g2, c2, c3, 300, { dx: 0.8, dy: 2.0 }), people: [], fore: C.fore([g2]) });
   // ---------- 3 "Days later, his cheek swells up like a baseball." (bath_m mirror, the camera is the mirror): a big round swelling on one cheek ----------
   const A3 = 'bath_m', g3 = C.person(A3, { id: 'hero', at: 'mirFeet', acts: [[c3, CL.G_mirror]] });
-  const swell = (P, t0) => (g, tl, v, t) => { const k = ss2((t - t0 - 0.4) / 0.9); if (k <= 0) return; const [hx, hy, r] = P.headAt(t), x = hx + 0.5 * r, y = hy + 0.42 * r, s = r * (0.15 + 0.3 * k);
-    g.save(); const gr = g.createRadialGradient(x - 0.3 * s, y - 0.35 * s, 0.1 * s, x, y, s); gr.addColorStop(0, '#7E5038'); gr.addColorStop(0.7, '#5E3A26'); gr.addColorStop(1, 'rgba(94,58,38,0)'); g.fillStyle = gr; g.beginPath(); g.arc(x, y, s, 0, 7); g.fill();
-    g.fillStyle = `rgba(255,90,70,${0.25 * k})`; g.beginPath(); g.arc(x, y, 0.8 * s, 0, 7); g.fill(); g.restore(); };
+  const swell = (P, t0) => (g, tl, v, t) => { const k = ss2((t - t0 - 0.4) / 0.9); if (k <= 0) return; const [hx, hy, r] = P.headAt(t), x = hx + 0.42 * r, y = hy + 0.74 * r, s = r * 0.32 * k;
+    g.save(); const gr = g.createRadialGradient(x - 0.3 * s, y - 0.35 * s, 0.1 * s, x, y, s); gr.addColorStop(0, '#684229'); gr.addColorStop(1, '#593722'); g.fillStyle = gr; g.beginPath(); g.arc(x, y, s, 0, 7); g.fill();
+    g.strokeStyle = '#120e18'; g.lineWidth = 0.035 * r; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, s, -1.1, 1.5); g.stroke(); g.fillStyle = `rgba(255,90,70,${0.22 * k})`; g.beginPath(); g.arc(x, y, 0.75 * s, 0, 7); g.fill(); g.restore(); };
   X.shot(A3, c3, c4, { label: '3 days later his cheek swells up like a baseball (bathroom mirror: one cheek puffs out)', cam: camOn(g3, c3, c4, 420, { dy: 1.2, k: 1.08 }), people: [], fore: [...C.fore([g3], [layer(A3, 'vanity')]), swell(g3, c3)] });
   // ---------- 4 [board] "The infection is spreading from the tooth into his jaw and neck." ----------
   X.board(B.toothBoard, c4, c5, { label: '4 board: a jaw cutaway, the infection glow spreads from the tooth into the jaw, then the neck', bg: '#2A0E1A', diagram: true, o: { jawAt: w(4, 'jaw') - c4 - 0.3, neckAt: w(4, 'neck') - c4 - 0.3 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 990, 1.06]], false) });
   // ---------- 5 "Now he has a fever, and it hurts to swallow." (bed_teen_b): in bed under the blanket, flushed, a hand at his throat ----------
   const A5 = 'bed_teen_b', lh = pt(A5, 'lieHead'), g5 = C.person(A5, { id: 'hero', acts: [[c5, CL.G_lie_awake]] });
   const red = (P) => (g, tl, v, t) => { const [hx, hy, r] = P.headAt(t); flush(g, hx, hy, r * 1.1, 0.8 + 0.2 * sin(t * 4)); };
-  X.shot(A5, c5, c6, { label: '5 now he has a fever and it hurts to swallow (in bed, flushed, a hand at his throat)', cam: camOn(g5, c5, c6, 360, { dy: 1.4 }), people: [], fore: [...C.fore([g5]), red(g5)] });
+  X.shot(A5, c5, c6, { label: '5 now he has a fever and it hurts to swallow (in bed, flushed, a hand at his throat)', cam: X.KC(c5, [[c5, ...cc(645, 1660, 0.84)], [c6, ...cc(645, 1660, 0.86)]]), people: [], fore: [...C.fore([g5]), red(g5)] });
   // ---------- 6a "His mom rushes" (car_s): mom at the wheel, driving fast ----------
-  const m6 = C.person('car_s', { id: 'mom', at: 'dHip', acts: [[c6, CL.M_drive, { root: false }]], shadow: false });
-  X.shot('car_s', c6, c6b, { label: '6a his mom rushes (car: mom at the wheel, fast)', cam: camOn(m6, c6, c6b, 380, { dx: 0.8, dy: 1.6 }), people: [], fore: C.fore([m6], [layer('car_s', 'console')]) });
+  const m6 = C.person('car_s', { id: 'mom', at: [355, 1999, 2009], k: 0.92, acts: [[c6, CL.M_drive, { root: false }]], shadow: false });
+  X.shot('car_s', c6, c6b, { label: '6a his mom rushes (car: mom at the wheel, fast)', cam: camOn(m6, c6, c6b, 315, { dx: 3, dy: 1.6, k: 1.02 }), people: [], fore: C.fore([m6], [layer('car_s', 'console')]) });
   // ---------- 6b "him to the ER." (car_p): he rides, an ice pack on his cheek ----------
-  const g6 = C.person('car_p', { id: 'hero', at: 'pHip', acts: [[c6b, CL.G_ride, { root: false, prop: { hand: 'R', draw: cm(B.icePack, 'G_ride'), r: 60 } }]], shadow: false });
+  const g6 = C.person('car_p', { id: 'hero', at: [810, 2300, 2076], k: 0.92, acts: [[c6b, CL.G_ride, { root: false, prop: { hand: 'R', draw: cm(B.icePack, 'G_ride'), r: 25 } }]], shadow: false });
   X.shot('car_p', c6b, c7, { label: '6b him to the ER (passenger seat, an ice pack on his cheek)', cam: camOn(g6, c6b, c7, 400, { dy: 1.5 }), people: [], fore: C.fore([g6], [layer('car_p', 'dash')]) });
   // ---------- 7 "The doctor says the infection was heading for his bloodstream." (er2_b): in the ER bed, the doctor checks his neck with a penlight ----------
   const A7 = 'er_adult_a', hd7 = pt(A7, 'head'), g7 = C.person(A7, { id: 'hero', acts: [[c7, CL.G_sit_er]] }),
     d7 = C.person(A7, { id: 'doc', at: [1150, 2550], flip: true, clipBelow: 2150, acts: [[c7, CL.DR_doc_exam, { prop: { hand: 'R', draw: cm(B.penlight, 'DR_doc_exam'), r: 40 } }]] });
   X.shot(A7, c7, c8, { label: '7 the doctor says it was heading for his bloodstream (ER bed, the doctor checks his neck with a penlight)', cam: camTwo(g7, d7, c7, c8), people: [], fore: C.fore([d7, g7], [layer(A7, 'rails')]) });
   // ---------- 8 "They drain it, and a dentist finally fixes the tooth." (clinic_c): he sits in the chair, the dentist works with a little mirror ----------
-  const A8 = 'clinic_c', g8 = C.person(A8, { id: 'hero', at: 'patHip', acts: [[c8, CL.G_sit, { root: false }]], shadow: false }), d8 = C.person(A8, { id: 'doc', at: [1080, 2560], acts: [[c8, CL.DR_doc_treat, { prop: { hand: 'R', draw: cm(B.dentalMirror, 'DR_doc_treat'), r: 40 } }]], flip: true });
+  const A8 = 'clinic_c', g8 = C.person(A8, { id: 'hero', at: 'patHip', acts: [[c8, CL.G_sit, { root: false }]], shadow: false }), d8 = C.person(A8, { id: 'doc', at: [1190, 2560], acts: [[c8, CL.DR_doc_treat, { prop: { hand: 'R', draw: cm(B.dentalMirror, 'DR_doc_treat'), r: 40 } }]], flip: true });
   X.shot(A8, c8, c9, { label: '8 they drain it and a dentist fixes the tooth (clinic: he sits, the dentist works on the tooth)', cam: camTwo(g8, d8, c8, c9), people: [], fore: C.fore([g8, d8]) });
   // ---------- 9a "On the way out, the dentist hands him" (hall_b): the dentist holds out a lollipop to him ----------
   const A9 = 'hall_b', hd9 = pt(A9, 'head'), g9 = C.person(A9, { id: 'hero', at: [200, 2900], acts: [[c9, CL.G_stand]] }),
@@ -63,7 +63,7 @@ export default function spec() {
   X.shot(A9, c9, c9b, { label: '9a on the way out the dentist hands him a lollipop (hallway, two-shot)', cam: camTwo(g9, d9, c9, c9b, { dy: 2.4 }), people: [], fore: C.fore([d9, g9]) });
   // ---------- 9b PUNCHLINE "a lollipop." : he holds it up, big, deadpan ----------
   const A10 = 'street_c', g10 = C.person(A10, { id: 'hero', at: 'walkFeet', acts: [[c9b, CL.G_hold_up, { prop: { hand: 'R', draw: cm(B.lollipop, 'G_hold_up'), r: 60 } }]] });
-  X.shot(A10, c9b, END, { label: '9b PUNCHLINE: close, he holds up the lollipop, deadpan', cam: camOn(g10, c9b, END, 400, { dx: -0.6, dy: 1.6, k: 1.04 }), people: [], fore: C.fore([g10]) });
+  X.shot(A10, c9b, END, { label: '9b PUNCHLINE: close, he holds up the lollipop, deadpan', cam: camOn(g10, c9b, END, 370, { dx: 0.45, dy: 1.6, k: 1.03 }), people: [], fore: C.fore([g10]) });
   // ---- plate details: the DENTIST note on the fridge ----
   regPlate('kitchen_e', (g) => { const [fx, fy] = pt('kitchen_e', 'fridge'); g.save(); g.translate(1290, 1230); g.rotate(-0.06); g.fillStyle = 'rgba(0,0,0,0.25)'; g.fillRect(8, 10, 230, 170); g.fillStyle = '#FFE45A'; g.fillRect(0, 0, 230, 170); g.fillStyle = '#E8283A'; g.beginPath(); g.arc(115, 8, 12, 0, 7); g.fill();
     g.fillStyle = '#1A1E2A'; g.font = '900 40px "Arial Black", Arial'; g.textAlign = 'center'; g.fillText('DENTIST', 115, 78); g.font = '700 34px Arial'; g.fillText('MON 3PM', 115, 128); g.restore(); });

@@ -12,7 +12,7 @@ const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
 export function yolkBoard(g, u, o = {}) {
   const ha = o.hotAt ?? 0.6, k = ss((u - ha) / 2.2);
   g.fillStyle = rad(g, 540, 860, 60, 1300, [[0, '#3A2A1A'], [1, '#0E0A08']]); g.fillRect(0, 0, 1080, 1920);
-  g.save(); g.translate(500, 900); const shk = k > 0.85 ? 6 * sin(u * 70) : 0; g.translate(shk, 0); g.lineJoin = 'round';
+  g.save(); g.translate(430, 900); g.scale(0.8, 0.8); const shk = k > 0.85 ? 6 * sin(u * 70) : 0; g.translate(shk, 0); g.lineJoin = 'round';
   g.fillStyle = 'rgba(0,0,0,0.4)'; g.beginPath(); g.ellipse(20, 560, 330, 50, 0, 0, 7); g.fill();
   g.lineWidth = 16; g.strokeStyle = INK; g.fillStyle = '#F8F4EC'; g.beginPath(); g.ellipse(0, 0, 360, 500, 0, 0, 7); g.fill(); g.stroke();   // the white (cut)
   g.fillStyle = rad(g, -60, -60, 20, 300, [[0, '#FFD84A'], [1, '#F0A820']]); g.beginPath(); g.arc(0, 40, 250, 0, 7); g.fill(); g.stroke();   // the yolk
@@ -25,8 +25,8 @@ export function yolkBoard(g, u, o = {}) {
   const tx = 940, t0 = 1500, t1 = 420, lv = lerp(t0, lerp(t0, t1, 0.25), 1) - (t0 - t1) * 0.72 * k, by = lerp(t0, t1, 0.62);
   g.lineWidth = 12; g.strokeStyle = INK; g.fillStyle = '#F4F4F8'; rr(g, tx - 44, t1 - 40, 88, t0 - t1 + 80, 44); g.fill(); g.stroke(); g.beginPath(); g.arc(tx, t0 + 60, 74, 0, 7); g.fill(); g.stroke();
   g.fillStyle = '#E8283A'; g.beginPath(); g.arc(tx, t0 + 60, 58, 0, 7); g.fill(); rr(g, tx - 24, lv, 48, t0 + 60 - lv, 20); g.fill();
-  g.strokeStyle = '#FFFFFF'; g.lineWidth = 8; g.setLineDash([22, 14]); g.beginPath(); g.moveTo(tx - 260, by); g.lineTo(tx + 60, by); g.stroke(); g.setLineDash([]);
-  fitText(g, 'BOILING', tx - 160, by - 50, 260, 70, { col: '#FFFFFF', stroke: [INK, 8] });
+  g.strokeStyle = '#FFFFFF'; g.lineWidth = 8; g.setLineDash([22, 14]); g.beginPath(); g.moveTo(tx - 215, by); g.lineTo(tx + 60, by); g.stroke(); g.setLineDash([]);
+  fitText(g, 'BOILING', tx - 135, by - 46, 165, 60, { col: '#FFFFFF', stroke: [INK, 8] });
   fitText(g, 'HOTTER THAN BOILING', 540, 180, 980, 130, { col: k > 0.6 ? '#FF6A3A' : '#FFD84A', stroke: [INK, 12] });
   vig(g, 0.35, 520, 1300); grain(g, u);
 }
