@@ -154,13 +154,13 @@ def thick(X, proj, tag):
     P, rig = X.P, X.rig; w = lambda n: PP.world_bone(rig, n); dg = bpy.context.evaluated_depsgraph_get()
     top = next((o for o in P['meshes'] if any(k in o.name.lower() for k in ('sweater', 't-shirt', 'suit_with'))), None)
     if top is None: return
-    ev = top.evaluated_get(dg); me = ev.to_mesh(); co = [ev.matrix_world @ v.co for v in me.vertices]; g = {s: {q.index for q in top.vertex_groups if q.name.endswith('.' + s) and any(k in q.name.lower() for k in ARMG)} for s in 'LR'}
-    wt = {s: [sum(q.weight for q in v.groups if q.group in g[s]) for v in me.vertices] for s in 'LR'}; ev.to_mesh_clear(); r = []
+    ev = top.evaluated_get(dg); me = ev.to_mesh(); co = [ev.matrix_world @ v.co for v in me.vertices]; g = {s + k: {q.index for q in top.vertex_groups if q.name.endswith('.' + s) and k in q.name.lower()} for s in 'LR' for k in ARMG}
+    wt = {s: [sum(q.weight for q in v.groups if q.group in g[s]) for v in me.vertices] for s in g}; ev.to_mesh_clear(); r = []
     for s in 'LR':
         S, E, W = w(f'upperarm01.{s}'), w(f'lowerarm01.{s}'), w(f'wrist.{s}'); bend = 180 - math.degrees((S - E).angle(W - E))
-        for nm, a, b in (('upper', S, E), ('fore', E, W)):
+        for nm, a, b, gk in (('upper', S, E, 'upperarm'), ('fore', E, W, 'lowerarm')):
             d = b - a; pa, pb = V((*proj(a), 0)), V((*proj(b), 0)); u = (pb - pa).normalized(); n = V((-u.y, u.x, 0)); rad = []; scr = []
-            for p, wq in zip(co, wt[s]):
+            for p, wq in zip(co, wt[s + gk]):
                 t = (p - a).dot(d) / d.length_squared
                 if wq < 0.7 or not 0.42 < t < 0.58: continue
                 rad.append((p - a - d * t).length); q = V((*proj(p), 0)); scr.append((q - pa).dot(n))
