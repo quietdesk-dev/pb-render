@@ -30,8 +30,8 @@ export default function spec() {
   const A2 = 'bed_teen_a', g2 = C.person(A2, { id: 'hero', at: [760, 2260], acts: [[c2, CL.G_hold_up, { prop: { hand: 'R', draw: cm(B.headsetBox, 'G_hold_up'), r: 80 } }]] });
   X.shot(A2, c2, c3, { label: '2 he gets a new headset (his room: he holds up the box, excited)', cam: camOn(g2, c2, c3, 360, { dx: 0.6, dy: 1.9 }), people: [], fore: C.fore([g2], [layer(A2, 'mid')]) });
   // ---------- 3 "In the game, he's in a boxing ring, swinging hard." (living_c): the game world around him: ring posts, red ropes, a spotlight ----------
-  const A3 = 'living_c', g3 = C.person(A3, { id: 'hero', at: [880, 1950], flip: true, acts: [[c3, CL.G_vr, { loop: true, trim: null }]] });
-  // the game world: an arena (crowd, spotlights, canvas floor, back ropes) covers the room; the front ropes stay below his knees
+  const A3 = 'living_c', g3 = C.person(A3, { id: 'hero', at: [880, 1950], k: 0.92, flip: true, acts: [[c3, CL.G_vr, { loop: true, trim: null }]] });
+  // the game world: an arena (crowd, spotlights, canvas floor, back ropes) covers the room (he is a touch smaller here so his whole head stays in the plate); the front ropes stay below his knees
   const ropes = (g, gx, y0, W, H, pp, n) => { const xs = [gx - W / 2, gx + W / 2]; g.lineCap = 'round'; for (const x of xs) { g.fillStyle = '#1A1E2A'; g.fillRect(x - 0.05 * pp, y0 - H, 0.1 * pp, H); g.fillStyle = '#E8283A'; g.fillRect(x - 0.07 * pp, y0 - H - 0.06 * pp, 0.14 * pp, 0.16 * pp); }
     for (let i = 0; i < n; i++) { const y = y0 - H * (0.92 - 0.3 * i); g.strokeStyle = '#120e18'; g.lineWidth = 0.06 * pp; g.beginPath(); g.moveTo(xs[0], y); g.lineTo(xs[1], y); g.stroke(); g.strokeStyle = ['#E8283A', '#F4F4F8', '#2A6AE8'][i]; g.lineWidth = 0.04 * pp; g.stroke(); } };
   const ring = (front) => (g, tl, v, t) => { const [gx, gy, pp] = g3.groundAt(c3 + 0.05); g.save();
@@ -45,9 +45,9 @@ export default function spec() {
   // ---------- 4 [board] "In real life, he's drifting closer and closer to the TV." ----------
   X.board(B.driftBoard, c4, c5, { label: '4 board: top view of the room, his dot drifts out of the play space toward the TV', bg: '#B8743A', diagram: true, o: { closeAt: w(4, 'closer') - c4 - 0.2, dur: c5 - c4 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 900, 1.06]], false) });
   // ---------- 5 "He throws his biggest punch, right through the screen." (living_b): the TV beside him; the screen cracks on "through" ----------
-  const A5 = 'living_a', g5 = C.person(A5, { id: 'hero', at: [380, 2110], acts: [[c5, CL.G_vr, { loop: true }]] });
-  const tv = (g, tl, v, t) => { const [gx, gy, pp] = g5.groundAt(t), x = gx + 0.6 * pp, y = gy - 1.16 * pp, w2 = 0.5 * pp, h2 = 0.42 * pp, k = ss2((t - tP) / 0.12);
-    g.save(); g.lineWidth = 0.03 * pp; g.strokeStyle = '#120e18'; g.fillStyle = '#3A2A1E'; g.fillRect(x - 0.22 * pp, gy - 0.95 * pp, 0.44 * pp, 0.95 * pp); g.strokeRect(x - 0.22 * pp, gy - 0.95 * pp, 0.44 * pp, 0.95 * pp);
+  const A5 = 'living_a', g5 = C.person(A5, { id: 'hero', at: [380, 2110], k: 0.87, acts: [[c5, CL.G_vr, { loop: true }]] });
+  const tv = (g, tl, v, t) => { const [gx, gy, pp] = g5.groundAt(t), x = gx + 0.6 * pp, y = gy - 1.06 * pp, w2 = 0.5 * pp, h2 = 0.42 * pp, k = ss2((t - tP) / 0.12);
+    g.save(); g.lineWidth = 0.03 * pp; g.strokeStyle = '#120e18'; g.fillStyle = '#3A2A1E'; g.fillRect(x - 0.22 * pp, gy - 0.85 * pp, 0.44 * pp, 0.85 * pp); g.strokeRect(x - 0.22 * pp, gy - 0.85 * pp, 0.44 * pp, 0.85 * pp);
     g.fillStyle = '#16161E'; g.fillRect(x - w2 / 2, y - h2 / 2, w2, h2); g.strokeRect(x - w2 / 2, y - h2 / 2, w2, h2); g.fillStyle = k > 0 ? '#22283A' : '#2A6AD8'; g.fillRect(x - w2 / 2 + 0.03 * pp, y - h2 / 2 + 0.03 * pp, w2 - 0.06 * pp, h2 - 0.06 * pp);
     if (k > 0) { g.strokeStyle = 'rgba(230,240,255,0.95)'; g.lineWidth = 0.012 * pp; const cx = x - 0.2 * w2, cy = y; for (let i = 0; i < 10; i++) { const a = i * 0.63 + 0.2, L = (0.2 + 0.25 * ((i * 7) % 5) / 5) * w2 * k; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + cos(a) * L, cy + sin(a) * L * 0.7); g.stroke(); }
       const b = ss2((t - tP) / 0.5); if (b < 1) { g.fillStyle = `rgba(255,255,255,${0.7 * (1 - b)})`; g.beginPath(); g.arc(cx, cy, 0.5 * pp * b + 0.05 * pp, 0, 7); g.fill(); } }
