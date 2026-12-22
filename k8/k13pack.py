@@ -94,6 +94,7 @@ def main():
     os.makedirs(lib, exist_ok=True); cliplib.LIB = lib; cliplib.HERE = lib   # HERE: its cliplib.json goes here, never over kit/lib/cliplib.json
     an = f'{d}/anchors_{cid}.json'; A = json.load(open(an)); A['id'] = nid; fs = sorted(f for f in glob.glob(f'{d}/{cid}_*.png') if f[-8:-4].isdigit()); assert len(fs) == len(A['frames']), (len(fs), len(A['frames']))
     cliplib.cmd_add([nid, *fs, '--char', A['char'], '--action', A['action'], '--angle', A['angle'], '--anchors', an])
+    if A['char'] == 'dog': return   # K15: a dog is drawn as rendered: no region maps, no collar
     p = f'{lib}/{nid}/clip.json'; m = json.load(open(p)); ox, oy = A['offset']; cx, cy = m['crop']; M = m['pxPerM']
     jobs = [(f, d, f'{lib}/{nid}/r{k:04d}.png', (cx, cy, ox, oy, m['w'], m['h']), (A['action'], A['frames'][k]['arms'], A['frames'][k]['head']), M, None) for k, f in enumerate(fs)]; NP = int(os.environ.get('K13_JOBS', '1'))
     if NP > 1:

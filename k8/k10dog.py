@@ -11,10 +11,12 @@ from k8lib import log, ARGS
 
 FPS = 15; PART = ARGS.get('part', 'dog_walk_side'); UP = V((0, 0, 1)); TIMES = {}
 SPEC = {'dog_walk_side': ('Walk', 90, True, 'walk'), 'dog_run_side': ('Gallop', 90, True, 'run'), 'dog_lunge_34': ('Attack', 40, True, 'lunge'),
-        'dog_idle_34': ('Idle', 40, True, 'idle')}
+        'dog_idle_34': ('Idle', 40, True, 'idle'),
+        'dog_sniff_34': ('Idle', 40, True, 'sniff'), 'dog_sleep_34': ('Death', 40, True, 'sleep')}   # K15
 ACT, ANGD, LOOP, ACTION = SPEC[PART]
 PPM = float(ARGS.get('ppm', '1100')); H_TARGET = float(ARGS.get('dog_h', '0.74'))   # head-top height of a medium mixed breed
 COL = {'Main': '#C98B42', 'Main_Light': '#F2DFBF', 'Black': '#2A1E18', 'Eyes_White': '#F3F2EE', 'Eyes_Pupil': '#3A2414', 'Eyes_Black': '#0E0B0B'}
+if ACTION == 'sleep': COL.update({k: COL['Main'] for k in COL if k.startswith('Eyes')})   # eyes shut
 
 K.clear_scene(); sc = K.scene_setup(res=PPM / 650, samples=int(ARGS.get('samples', '12'))); B.RES = PPM / 650
 fo = B.comp_extras(sc); fo.mute = True
@@ -39,9 +41,20 @@ TA = (f1 - f0) / fpsi
 log(f'dog action {act.name}: {f0}-{f1} @ {fpsi} fps = {TA:.2f}s')
 
 
+ASLEEP = False; SLEEP_T = 3.0
+
+
+def turn(n, deg):   # K15: a bone about the dog's left-right axis on top of the motion (+ = nose down)
+    pb = arm.pose.bones[n]; M = arm.matrix_world @ pb.matrix; q = M.translation.copy(); pb.matrix = arm.matrix_world.inverted() @ (Matrix.Translation(q) @ Matrix.Rotation(math.radians(deg), 4, Lf) @ Matrix.Translation(-q) @ M); bpy.context.view_layer.update()
+
+
 def at(t):
+    if ASLEEP:
+        sc.frame_set(int(f1)); bpy.context.view_layer.update(); br = 0.5 - 0.5 * math.cos(2 * math.pi * t / SLEEP_T); ROOT.scale.z = SZ * (1 + 0.035 * br); bpy.context.view_layer.update(); return
     f = f0 + (t % TA) * fpsi if LOOP else f0 + min(t, TA) * fpsi
     sc.frame_set(int(f), subframe=f - int(f)); bpy.context.view_layer.update()
+    if ACTION == 'sniff' and 'Lf' in globals():
+        k = 2 * math.pi * t / TA; b = max(0.0, math.sin(k * 6)) * (0.5 + 0.5 * math.sin(k)); turn('Neck1', -14); turn('Neck2', -7); turn('Head', 8 - 7 * b)
 
 
 def bw(n, tail=False):
@@ -67,7 +80,8 @@ want = math.radians(ANGD); cur = math.atan2(fw.x, -fw.y)
 ROOT.rotation_euler.z += want - cur; bpy.context.view_layer.update(); at(0.0)
 vs = verts(); zmin = min(v.z for v in vs); ROOT.location.z -= zmin; bpy.context.view_layer.update()
 F = V((math.sin(want), -math.cos(want), 0)); Lf = V((math.cos(want), math.sin(want), 0))
-N = max(8, round(TA * FPS)) if LOOP else round(TA * FPS)
+if ACTION == 'sleep': SZ = ROOT.scale.z; ASLEEP = True; at(0.0); ROOT.location.z -= min(v.z for v in verts()); bpy.context.view_layer.update()
+N = round(SLEEP_T * FPS) if ACTION == 'sleep' else max(8, round(TA * FPS)) if LOOP else round(TA * FPS)
 foot = {'L': 'FrontLowerLeg.L', 'R': 'FrontLowerLeg.R'}
 
 
