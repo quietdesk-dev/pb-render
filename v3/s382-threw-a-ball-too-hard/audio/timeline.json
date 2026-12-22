@@ -1,0 +1,672 @@
+{
+ "s382_001": {
+  "start": 0.0,
+  "end": 4.265,
+  "onsets": [],
+  "text": "This guy threw a ball too hard and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "threw",
+    0.551,
+    0.701
+   ],
+   [
+    "a",
+    0.701,
+    0.826
+   ],
+   [
+    "ball",
+    0.826,
+    1.09
+   ],
+   [
+    "too",
+    1.176,
+    1.376
+   ],
+   [
+    "hard",
+    1.426,
+    1.776
+   ],
+   [
+    "and",
+    1.826,
+    1.901
+   ],
+   [
+    "landed",
+    1.951,
+    2.351
+   ],
+   [
+    "in",
+    2.401,
+    2.501
+   ],
+   [
+    "the",
+    2.501,
+    2.551
+   ],
+   [
+    "ER.",
+    2.901,
+    3.151
+   ],
+   [
+    "Here's",
+    3.476,
+    3.726
+   ],
+   [
+    "why.",
+    3.801,
+    4.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s382_002": {
+  "start": 4.265,
+  "end": 8.425,
+  "onsets": [],
+  "text": "At a family barbecue, the guys start a contest: who can throw the farthest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.551,
+    4.576
+   ],
+   [
+    "a",
+    4.576,
+    4.676
+   ],
+   [
+    "family",
+    4.676,
+    5.026
+   ],
+   [
+    "barbecue,",
+    5.076,
+    5.601
+   ],
+   [
+    "the",
+    5.651,
+    5.726
+   ],
+   [
+    "guys",
+    5.801,
+    6.151
+   ],
+   [
+    "start",
+    6.201,
+    6.401
+   ],
+   [
+    "a",
+    6.401,
+    6.501
+   ],
+   [
+    "contest:",
+    6.501,
+    7.101
+   ],
+   [
+    "who",
+    7.151,
+    7.251
+   ],
+   [
+    "can",
+    7.301,
+    7.426
+   ],
+   [
+    "throw",
+    7.501,
+    7.726
+   ],
+   [
+    "the",
+    7.751,
+    7.801
+   ],
+   [
+    "farthest.",
+    7.876,
+    8.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s382_003": {
+  "start": 8.425,
+  "end": 11.735,
+  "onsets": [],
+  "text": "He winds up and throws the ball with everything he has.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.826,
+    8.901
+   ],
+   [
+    "winds",
+    8.951,
+    9.276
+   ],
+   [
+    "up",
+    9.301,
+    9.476
+   ],
+   [
+    "and",
+    9.501,
+    9.576
+   ],
+   [
+    "throws",
+    9.651,
+    9.976
+   ],
+   [
+    "the",
+    10.026,
+    10.076
+   ],
+   [
+    "ball",
+    10.126,
+    10.401
+   ],
+   [
+    "with",
+    10.451,
+    10.576
+   ],
+   [
+    "everything",
+    10.626,
+    11.051
+   ],
+   [
+    "he",
+    11.076,
+    11.151
+   ],
+   [
+    "has.",
+    11.201,
+    11.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s382_004": {
+  "start": 11.735,
+  "end": 14.965,
+  "onsets": [],
+  "text": "Halfway through the throw, he hears a loud crack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Halfway",
+    12.051,
+    12.451
+   ],
+   [
+    "through",
+    12.501,
+    12.626
+   ],
+   [
+    "the",
+    12.651,
+    12.726
+   ],
+   [
+    "throw,",
+    12.801,
+    13.176
+   ],
+   [
+    "he",
+    13.251,
+    13.326
+   ],
+   [
+    "hears",
+    13.376,
+    13.601
+   ],
+   [
+    "a",
+    13.651,
+    13.701
+   ],
+   [
+    "loud",
+    13.776,
+    14.08
+   ],
+   [
+    "crack.",
+    14.176,
+    14.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s382_005": {
+  "start": 14.965,
+  "end": 18.335,
+  "onsets": [],
+  "text": "The twist was so strong, it snapped the bone in his upper arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.244,
+    15.294
+   ],
+   [
+    "twist",
+    15.369,
+    15.669
+   ],
+   [
+    "was",
+    15.694,
+    15.769
+   ],
+   [
+    "so",
+    15.844,
+    16.019
+   ],
+   [
+    "strong,",
+    16.094,
+    16.519
+   ],
+   [
+    "it",
+    16.594,
+    16.694
+   ],
+   [
+    "snapped",
+    16.769,
+    17.094
+   ],
+   [
+    "the",
+    17.119,
+    17.169
+   ],
+   [
+    "bone",
+    17.219,
+    17.494
+   ],
+   [
+    "in",
+    17.519,
+    17.569
+   ],
+   [
+    "his",
+    17.594,
+    17.694
+   ],
+   [
+    "upper",
+    17.744,
+    17.969
+   ],
+   [
+    "arm.",
+    18.019,
+    18.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s382_006": {
+  "start": 18.335,
+  "end": 21.875,
+  "onsets": [],
+  "text": "His arm hangs limp, and his mom rushes him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.669,
+    18.819
+   ],
+   [
+    "arm",
+    18.869,
+    19.144
+   ],
+   [
+    "hangs",
+    19.194,
+    19.494
+   ],
+   [
+    "limp,",
+    19.569,
+    19.794
+   ],
+   [
+    "and",
+    19.844,
+    19.919
+   ],
+   [
+    "his",
+    19.944,
+    20.069
+   ],
+   [
+    "mom",
+    20.144,
+    20.469
+   ],
+   [
+    "rushes",
+    20.519,
+    20.819
+   ],
+   [
+    "him",
+    20.844,
+    20.994
+   ],
+   [
+    "to",
+    21.044,
+    21.094
+   ],
+   [
+    "the",
+    21.119,
+    21.219
+   ],
+   [
+    "ER.",
+    21.294,
+    21.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s382_007": {
+  "start": 21.875,
+  "end": 26.215,
+  "onsets": [],
+  "text": "The X-ray shows the bone broke in a spiral, like a twisted candy cane.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.269,
+    22.369
+   ],
+   [
+    "X-ray",
+    22.444,
+    22.919
+   ],
+   [
+    "shows",
+    22.994,
+    23.219
+   ],
+   [
+    "the",
+    23.244,
+    23.294
+   ],
+   [
+    "bone",
+    23.344,
+    23.694
+   ],
+   [
+    "broke",
+    23.744,
+    23.969
+   ],
+   [
+    "in",
+    23.994,
+    24.044
+   ],
+   [
+    "a",
+    24.069,
+    24.094
+   ],
+   [
+    "spiral,",
+    24.169,
+    24.694
+   ],
+   [
+    "like",
+    24.744,
+    24.869
+   ],
+   [
+    "a",
+    24.894,
+    24.919
+   ],
+   [
+    "twisted",
+    24.994,
+    25.33
+   ],
+   [
+    "candy",
+    25.419,
+    25.74
+   ],
+   [
+    "cane.",
+    25.819,
+    26.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s382_008": {
+  "start": 26.215,
+  "end": 28.105,
+  "onsets": [],
+  "text": "He spends weeks in a sling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    26.619,
+    26.694
+   ],
+   [
+    "spends",
+    26.744,
+    27.044
+   ],
+   [
+    "weeks",
+    27.119,
+    27.394
+   ],
+   [
+    "in",
+    27.444,
+    27.494
+   ],
+   [
+    "a",
+    27.519,
+    27.569
+   ],
+   [
+    "sling.",
+    27.644,
+    27.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s382_009": {
+  "start": 28.105,
+  "end": 31.729,
+  "onsets": [],
+  "text": "At the next barbecue, he throws lefty, and the ball lands on the grill.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    28.394,
+    28.469
+   ],
+   [
+    "the",
+    28.494,
+    28.544
+   ],
+   [
+    "next",
+    28.594,
+    28.8
+   ],
+   [
+    "barbecue,",
+    28.869,
+    29.369
+   ],
+   [
+    "he",
+    29.419,
+    29.494
+   ],
+   [
+    "throws",
+    29.569,
+    29.869
+   ],
+   [
+    "lefty,",
+    29.944,
+    30.294
+   ],
+   [
+    "and",
+    30.344,
+    30.419
+   ],
+   [
+    "the",
+    30.444,
+    30.494
+   ],
+   [
+    "ball",
+    30.544,
+    30.819
+   ],
+   [
+    "lands",
+    30.869,
+    31.144
+   ],
+   [
+    "on",
+    31.194,
+    31.294
+   ],
+   [
+    "the",
+    31.294,
+    31.344
+   ],
+   [
+    "grill.",
+    31.394,
+    31.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
