@@ -75,7 +75,8 @@ export function scanBoard262(g, u, o = {}) { const at = o.stuckAt ?? 0.5, k = ss
   for (let y = 0; y < 1920; y += 8) { g.fillStyle = 'rgba(0,0,0,0.12)'; g.fillRect(0, y, 1080, 3); }
   const sl = ((u * 0.9) % 1) * 1920; g.fillStyle = 'rgba(120,200,255,0.18)'; g.fillRect(0, sl - 30, 1080, 60);
   g.restore();
-  fitText(g, 'KIDNEY', 300, 260, 300, 80, { col: '#9FD0FF' }); fitText(g, 'BLADDER', 790, 1240, 300, 80, { col: '#9FD0FF' });
+  if (o.lab) { fitText(g, 'KIDNEY', 730, 400, 230, 80, { col: '#9FD0FF', stroke: ['#0E1426', 12] }); fitText(g, 'BLADDER', 540, 1240, 280, 80, { col: '#FFFFFF', stroke: ['#0E1426', 14] }); }   // K14: labels beside / on the organ, not half over it
+  else { fitText(g, 'KIDNEY', 300, 260, 300, 80, { col: '#9FD0FF' }); fitText(g, 'BLADDER', 790, 1240, 300, 80, { col: '#9FD0FF' }); }
   if (u > at) fitText(g, 'STONE', 790, 800, 300, 90, { col: '#FF6A6A' });
   g.fillStyle = '#3CF08A'; g.beginPath(); g.arc(150, 1700, 14 + 4 * sin(u * 6), 0, 7); g.fill(); }
 
