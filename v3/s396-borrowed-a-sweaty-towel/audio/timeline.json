@@ -1,0 +1,667 @@
+{
+ "s396_001": {
+  "start": 0.0,
+  "end": 4.265,
+  "onsets": [],
+  "text": "This guy borrowed a sweaty towel and ended up at the doctor. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "borrowed",
+    0.601,
+    0.976
+   ],
+   [
+    "a",
+    1.001,
+    1.051
+   ],
+   [
+    "sweaty",
+    1.126,
+    1.476
+   ],
+   [
+    "towel",
+    1.551,
+    1.951
+   ],
+   [
+    "and",
+    2.001,
+    2.076
+   ],
+   [
+    "ended",
+    2.126,
+    2.376
+   ],
+   [
+    "up",
+    2.401,
+    2.526
+   ],
+   [
+    "at",
+    2.551,
+    2.601
+   ],
+   [
+    "the",
+    2.626,
+    2.676
+   ],
+   [
+    "doctor.",
+    2.726,
+    3.15
+   ],
+   [
+    "Here's",
+    3.476,
+    3.726
+   ],
+   [
+    "why.",
+    3.801,
+    4.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s396_002": {
+  "start": 4.265,
+  "end": 7.635,
+  "onsets": [],
+  "text": "After football practice, he realizes he forgot his towel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    4.626,
+    4.876
+   ],
+   [
+    "football",
+    4.951,
+    5.31
+   ],
+   [
+    "practice,",
+    5.376,
+    5.826
+   ],
+   [
+    "he",
+    5.901,
+    5.976
+   ],
+   [
+    "realizes",
+    6.026,
+    6.551
+   ],
+   [
+    "he",
+    6.576,
+    6.651
+   ],
+   [
+    "forgot",
+    6.701,
+    7.026
+   ],
+   [
+    "his",
+    7.051,
+    7.17
+   ],
+   [
+    "towel.",
+    7.226,
+    7.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s396_003": {
+  "start": 7.635,
+  "end": 10.655,
+  "onsets": [],
+  "text": "So he grabs a teammate's sweaty one and wipes off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    8.026,
+    8.126
+   ],
+   [
+    "he",
+    8.151,
+    8.226
+   ],
+   [
+    "grabs",
+    8.276,
+    8.601
+   ],
+   [
+    "a",
+    8.626,
+    8.676
+   ],
+   [
+    "teammate's",
+    8.751,
+    9.151
+   ],
+   [
+    "sweaty",
+    9.226,
+    9.601
+   ],
+   [
+    "one",
+    9.651,
+    9.851
+   ],
+   [
+    "and",
+    9.901,
+    9.976
+   ],
+   [
+    "wipes",
+    10.026,
+    10.326
+   ],
+   [
+    "off.",
+    10.376,
+    10.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s396_004": {
+  "start": 10.655,
+  "end": 14.815,
+  "onsets": [],
+  "text": "He has a fresh scrape on his knee, and the towel rubs right over it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.001,
+    11.076
+   ],
+   [
+    "has",
+    11.101,
+    11.201
+   ],
+   [
+    "a",
+    11.226,
+    11.251
+   ],
+   [
+    "fresh",
+    11.326,
+    11.551
+   ],
+   [
+    "scrape",
+    11.626,
+    11.951
+   ],
+   [
+    "on",
+    11.976,
+    12.076
+   ],
+   [
+    "his",
+    12.101,
+    12.226
+   ],
+   [
+    "knee,",
+    12.301,
+    12.601
+   ],
+   [
+    "and",
+    12.651,
+    12.726
+   ],
+   [
+    "the",
+    12.751,
+    12.801
+   ],
+   [
+    "towel",
+    12.876,
+    13.251
+   ],
+   [
+    "rubs",
+    13.326,
+    13.626
+   ],
+   [
+    "right",
+    13.701,
+    13.901
+   ],
+   [
+    "over",
+    13.926,
+    14.226
+   ],
+   [
+    "it.",
+    14.276,
+    14.326
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s396_005": {
+  "start": 14.815,
+  "end": 18.775,
+  "onsets": [],
+  "text": "Days later, a red, hot lump the size of an egg grows on his knee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Days",
+    15.08,
+    15.33
+   ],
+   [
+    "later,",
+    15.38,
+    15.705
+   ],
+   [
+    "a",
+    15.705,
+    15.93
+   ],
+   [
+    "red,",
+    15.93,
+    16.205
+   ],
+   [
+    "hot",
+    16.33,
+    16.58
+   ],
+   [
+    "lump",
+    16.63,
+    16.8
+   ],
+   [
+    "the",
+    16.905,
+    16.98
+   ],
+   [
+    "size",
+    17.055,
+    17.38
+   ],
+   [
+    "of",
+    17.43,
+    17.48
+   ],
+   [
+    "an",
+    17.53,
+    17.58
+   ],
+   [
+    "egg",
+    17.655,
+    17.855
+   ],
+   [
+    "grows",
+    17.905,
+    18.205
+   ],
+   [
+    "on",
+    18.28,
+    18.33
+   ],
+   [
+    "his",
+    18.355,
+    18.48
+   ],
+   [
+    "knee.",
+    18.53,
+    18.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s396_006": {
+  "start": 18.775,
+  "end": 22.015,
+  "onsets": [],
+  "text": "His mom takes one look and drives him to the doctor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    19.18,
+    19.33
+   ],
+   [
+    "mom",
+    19.405,
+    19.73
+   ],
+   [
+    "takes",
+    19.78,
+    20.03
+   ],
+   [
+    "one",
+    20.105,
+    20.28
+   ],
+   [
+    "look",
+    20.33,
+    20.555
+   ],
+   [
+    "and",
+    20.58,
+    20.655
+   ],
+   [
+    "drives",
+    20.705,
+    21.055
+   ],
+   [
+    "him",
+    21.08,
+    21.23
+   ],
+   [
+    "to",
+    21.28,
+    21.33
+   ],
+   [
+    "the",
+    21.355,
+    21.405
+   ],
+   [
+    "doctor.",
+    21.455,
+    21.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s396_007": {
+  "start": 22.015,
+  "end": 25.735,
+  "onsets": [],
+  "text": "The doctor says a tough germ from the towel got into the scrape.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.355,
+    22.405
+   ],
+   [
+    "doctor",
+    22.455,
+    22.83
+   ],
+   [
+    "says",
+    22.88,
+    23.055
+   ],
+   [
+    "a",
+    23.055,
+    23.23
+   ],
+   [
+    "tough",
+    23.23,
+    23.42
+   ],
+   [
+    "germ",
+    23.505,
+    23.855
+   ],
+   [
+    "from",
+    23.905,
+    24.055
+   ],
+   [
+    "the",
+    24.055,
+    24.105
+   ],
+   [
+    "towel",
+    24.18,
+    24.58
+   ],
+   [
+    "got",
+    24.63,
+    24.78
+   ],
+   [
+    "into",
+    24.805,
+    24.955
+   ],
+   [
+    "the",
+    24.98,
+    25.03
+   ],
+   [
+    "scrape.",
+    25.105,
+    25.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s396_008": {
+  "start": 25.735,
+  "end": 28.825,
+  "onsets": [],
+  "text": "He drains the lump, and with strong medicine, it heals.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    25.805,
+    25.88
+   ],
+   [
+    "drains",
+    25.93,
+    26.305
+   ],
+   [
+    "the",
+    26.355,
+    26.43
+   ],
+   [
+    "lump,",
+    26.48,
+    26.705
+   ],
+   [
+    "and",
+    26.755,
+    26.83
+   ],
+   [
+    "with",
+    26.855,
+    26.98
+   ],
+   [
+    "strong",
+    27.03,
+    27.38
+   ],
+   [
+    "medicine,",
+    27.43,
+    27.88
+   ],
+   [
+    "it",
+    27.955,
+    28.03
+   ],
+   [
+    "heals.",
+    28.08,
+    28.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s396_009": {
+  "start": 28.825,
+  "end": 31.62,
+  "onsets": [],
+  "text": "After practice, he dries off with a leaf blower.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    29.005,
+    29.255
+   ],
+   [
+    "practice,",
+    29.305,
+    29.81
+   ],
+   [
+    "he",
+    29.905,
+    29.98
+   ],
+   [
+    "dries",
+    30.055,
+    30.43
+   ],
+   [
+    "off",
+    30.48,
+    30.655
+   ],
+   [
+    "with",
+    30.68,
+    30.78
+   ],
+   [
+    "a",
+    30.805,
+    30.855
+   ],
+   [
+    "leaf",
+    30.905,
+    31.08
+   ],
+   [
+    "blower.",
+    31.155,
+    31.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
