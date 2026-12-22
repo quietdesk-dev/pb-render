@@ -94,6 +94,7 @@ def main():
     os.makedirs(lib, exist_ok=True); cliplib.LIB = lib; cliplib.HERE = lib   # HERE: its cliplib.json goes here, never over kit/lib/cliplib.json
     an = f'{d}/anchors_{cid}.json'; A = json.load(open(an)); A['id'] = nid; fs = sorted(f for f in glob.glob(f'{d}/{cid}_*.png') if f[-8:-4].isdigit()); assert len(fs) == len(A['frames']), (len(fs), len(A['frames']))
     cliplib.cmd_add([nid, *fs, '--char', A['char'], '--action', A['action'], '--angle', A['angle'], '--anchors', an])
+    if A['char'] == 'dog': return   # K15: a dog is drawn as rendered: no region maps, no collar
     p = f'{lib}/{nid}/clip.json'; m = json.load(open(p)); ox, oy = A['offset']; cx, cy = m['crop']; M = m['pxPerM']
     jobs = [(f, d, f'{lib}/{nid}/r{k:04d}.png', (cx, cy, ox, oy, m['w'], m['h']), (A['action'], A['frames'][k]['arms'], A['frames'][k]['head']), M, None) for k, f in enumerate(fs)]; NP = int(os.environ.get('K13_JOBS', '1'))
     if NP > 1:
@@ -102,7 +103,7 @@ def main():
     for k, (arms, _) in enumerate(res): m['frames'][k]['arms'] = arms
     nb = [a['neck'] for a, _ in res]; off = [c for _, c in res if c is not None]
     o = np.median(np.array(off), 0) if off else (0, 0.0); print(f'{nid}: collar seen in {len(off)}/{len(fs)} frames, offset {o}, spread {np.ptp(np.array(off), 0) if off else None}')
-    if A['kind'] == 'feet' and not any(k in A['action'] for k in ('fall', 'faint', 'yanked', 'lie', 'crawl')): hem(f'{lib}/{nid}', m, nb, M, A['angle'] == 'side')
+    if A['kind'] == 'feet' and not any(k in A['action'] for k in ('fall', 'faint', 'yanked', 'lie', 'crawl', 'dive', 'sink', 'air_flail', 'doorhit', 'duck_walk', 'flying_elbow')): hem(f'{lib}/{nid}', m, nb, M, A['angle'] == 'side')
     if A['action'] == 'drive' and A['angle'] == 'side': m['noCuff'] = 'L'   # K15: the far cuff comes and goes behind the near arm: its line flickered
     m['region'] = 1; m['collar'] = [[round(n[0] + o[0] - fr['head'][0], 1), round(n[1] + o[1] - fr['head'][1], 1)] for n, fr in zip(nb, m['frames'])]
     json.dump(m, open(p, 'w'), indent=1); print('collar - head', m['collar'][0], m['collar'][len(fs) // 2])

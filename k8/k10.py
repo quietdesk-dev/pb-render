@@ -836,7 +836,7 @@ def solve_frame(t):
     if X.base in ('lie', 'bedsit'): pass
     else: X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
     if K13.ON: K13.pre(X, rotw)
-    if K13.ON and K13.F('hang', 1) and X.c.get('base') == 'stand' and X.c['act'] not in STILLBASE[:1] + ('faint',): hang_arms()
+    if K13.ON and K13.F('hang', 1) and X.c.get('base') == 'stand' and X.c['act'] not in NOHANG: hang_arms()
     if K13.ON and K13.F('hang', 1) and X.c.get('action') == 'stand_up' and t > X.Tm - 0.9: hang_arms(ss((t - X.Tm + 0.9) / 0.9))   # the arms sink to the sides while he straightens up
     ACTS[X.c['act']]()
     if X.c.get('wear') in WPOSE: WPOSE[X.c['wear']]()
@@ -853,7 +853,7 @@ def anchors_of(i, prev_toe):
     feet = {}
     for s in 'LR':
         pt = toes[s]; pv = prev_toe.get(s, pt); mv = (pt - pv); mv.z = 0
-        pl = 1 if (pt.z - X.toe_floor < 0.02 and mv.length < 0.01) else 0
+        pl = 1 if (pt.z - X.toe_floor < 0.02 and mv.length < 0.01 and X.c.get('act') not in NOPLANT) else 0
         feet[s] = [round(v, 1) for v in proj(V((pt.x, pt.y, pt.z)))] + [pl]
     a['feet'] = feet
     pls = [toes[s] for s in 'LR' if feet[s][2]]
