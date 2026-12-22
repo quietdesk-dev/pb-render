@@ -92,14 +92,6 @@ jobs:
             mkdir -p cliplib && unzip -q -o "/tmp/cl/cliplib-$V.zip" -d cliplib && rm -rf /tmp/cl
             echo "PB_CLIPLIB=$GITHUB_WORKSPACE/cliplib" >> "$GITHUB_ENV"; echo "clip library cliplib-$V: $(ls cliplib | wc -l) entries"
           else echo "no clips in this spec"; fi
-      - name: K13 clips (encrypted)
-        env: { GH_TOKEN: "${{ github.token }}", K8_MX_KEY: "${{ secrets.K8_MX_KEY }}" }
-        run: |
-          set -euo pipefail
-          gh release download k13-test -R "${{ github.repository }}" -D /tmp/k13
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in /tmp/k13/key.k8 -out "$RUNNER_TEMP/sk"
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass file:"$RUNNER_TEMP/sk" -in /tmp/k13/clips.tar.enc | tar -x -C cliplib
-          rm -f "$RUNNER_TEMP/sk"; ls cliplib | grep -c k13
       - name: Cheap gates (stepped dry + sound plan)
         id: cheap
         run: |

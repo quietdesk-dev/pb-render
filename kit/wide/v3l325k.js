@@ -3,7 +3,7 @@
 // SHOT TABLE (s = seconds; every picture drifts + pushes, layers slide at different speeds, a smear carries the move over the cut)
 //  1  0.00 This guy ignored a toothache | bed_teen_a  | sits, hand on his cheek, tooth throbs; the DENTIST call buzzes on the chest, he fakes a grin | g_hold_face_front
 //  2  1.57 and almost died              | hall_b      | his hospital bed races at us down the EMERGENCY hallway: oxygen mask, IV, red alarm   | g_sit_up_bed_front
-//  3  2.77 Here's why                   | board       | one giant tooth: a black hole cracks open and throbs
+//  3  3.05 Here's why                   | board       | one giant tooth: a black hole cracks open and throbs
 //  4  3.82 His tooth aches              | living_a_day| bites an ice cream cone on the couch: ZAP                                          | g_eat_34
 //  5  4.67 but he skips the dentist     | street_c    | walks right past a big DENTIST sign, whistling                                      | g_walk_side (full body)
 //  6  5.90 and takes pills              | kitchen_b   | standing at the table, washes pills down; a pill bottle + spilled pills             | g_drink_34
@@ -36,7 +36,7 @@ const X = await S0('s325-ignored-a-toothache', ANG);
 const { sin, cos, max, min, PI, abs, atan2, exp } = Math;
 X.dur = 29.0;   // half a second more for the lollipop
 // clips with the new slim body (cliplib-k13, READY.txt); every other id = the old body
-const NEW = new Set(['g_eat_34']), id = (n) => NEW.has(n) ? n + '_k13' : n;
+const K13 = ['g_eat_34_k13'], id = (n) => K13.includes(n + '_k13') ? n + '_k13' : n;   // (the workflow opens the clips NAMED here)
 const C = await useClips(X, ['g_hold_face_front', 'g_sit_up_bed_front', 'g_eat_34', 'g_walk_side', 'g_drink_34', 'g_hands_head_front', 'g_catch_34', 'g_sit_phone_34', 'g_lie_awake_34_p_bed_teen_b', 'g_clutch_chest_34', 'm_drive_side', 'g_ride_34_cheek', 'dr_doc_exam_34', 'g_sit_34', 'm_hold_up_front', 'dr_doc_treat_34_hi', 'g_arms_up_front', 'f_wave_front', 'dr_hand_over_side', 'g_reach_34', 'g_hold_up_front'].map(id));
 const BODY = 0.87, HQ = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 CAST.hero = { ...REAL_CAST.youR, hair: 'curly', hairCol: '#3B2416', brow: '#33200F', beard: null, kind: 'tee', top: '#FFC21F', pants: '#2C4A9A' };
@@ -137,7 +137,7 @@ export default function spec() {
   const put = (h, who, face, o = {}) => { const { swell, under, ...r } = o; if (swell || under) r.under = (g, t, z) => { const f = face(t); if (swell) cheek(g, z, f, typeof swell === 'function' ? swell(t) : swell, t, CAST[who].skin); if (under) under(g, t, z, f); }; return HY.wrap(h, { C: CAST[who], k: 1.55, face, ...r }); };
   const cut = (t, o) => X.whip(t, o || { dx: -150 });
   // ---- cut times, from the words ----
-  const c2 = w(1, 'and') - 0.05, c3 = w(1, "here's") - 0.05, c4 = w(2, 'his') - 0.05, c5 = w(2, 'but') - 0.03, c6 = w(2, 'and') - 0.03, c7 = w(3, 'days') - 0.05, c8 = w(3, 'his') - 0.04, c9 = w(3, 'like') - 0.03, c10 = w(4, 'the') - 0.05, c11 = w(4, 'into') - 0.05, c12 = w(5, 'now') - 0.05, c13 = w(5, 'and') - 0.05, c14 = w(6, 'his') - 0.05, c15 = w(6, 'him') - 0.03, c16 = w(7, 'the') - 0.05, c17 = w(7, 'was') - 0.05, c18 = w(8, 'they') - 0.09, c19 = w(8, 'and') - 0.05, c20 = w(8, 'fixes') - 0.09, c21 = w(8, 'tooth') + 0.16, c22 = w(9, 'on') - 0.05, c23 = w(9, 'the', 1), c24 = w(9, 'him') + 0.04;
+  const c2 = w(1, 'and') - 0.05, c3 = w(1, 'why') - 0.1, c4 = w(2, 'his') - 0.05, c5 = w(2, 'but') - 0.03, c6 = w(2, 'and') - 0.03, c7 = w(3, 'days') - 0.05, c8 = w(3, 'his') - 0.04, c9 = w(3, 'like') - 0.03, c10 = w(4, 'the') - 0.05, c11 = w(4, 'into') - 0.05, c12 = w(5, 'now') - 0.05, c13 = w(5, 'and') - 0.05, c14 = w(6, 'his') - 0.05, c15 = w(6, 'him') - 0.03, c16 = w(7, 'the') - 0.05, c17 = w(7, 'was') - 0.05, c18 = w(8, 'they') - 0.09, c19 = w(8, 'and') - 0.05, c20 = w(8, 'fixes') - 0.09, c21 = w(8, 'tooth') + 0.16, c22 = w(9, 'on') - 0.05, c23 = w(9, 'the', 1), c24 = w(9, 'him') + 0.04;
 
   // ---------- 1 FRAME 0 "This guy ignored a toothache" ----------
   { const A = 'bed_teen_a', h = hyb(A, 'me', 'g_hold_face_front', [700, 1090], 1130, 0, { speed: 1.4 }), tI = w(1, 'ignored'), g2 = (t) => ss((t - tI) / 0.12) * (1 - ss((t - tI - 0.75) / 0.15));
@@ -165,7 +165,7 @@ export default function spec() {
     cut(c4); X.shot(A, c4, c5, { label: '4 his tooth aches (one bite of ice cream: zap)', cam: hcam(h, c4, c5, 360, 520, 640), people: [],
       fore: C.fore([put(h, 'hero', (t) => ({ ex: kz(t) > 0.5 ? 'shocked' : 'happy', mouth: kz(t) > 0.5 ? 0.45 : 0.1, mouthO: 1, yaw: 0.6, tilt: -0.07 - 0.1 * kz(t) + 0.05 * kz(t) * sin(t * 45), browUp: kz(t) }), { move: par(c4, c5, PA * 0.5), handFrom: { k: 9, rot: -0.15, dx: 0.015, dy: 0.035 }, under: (g, t, z, f) => { zap(g, z, f, kz(t) * (0.8 + 0.2 * sin(t * 40))); const [hx, hy] = z.hand, [mx, my] = z.mouth, a = atan2(my - hy, mx - hx) + PI / 2; g.save(); g.translate(hx, hy); cone(g, 0.0125 * z.M, lerp(0.15, a, z.up)); g.restore(); } })], [layer(A, 'table', fgx(c4, c5))]) }); }
   // ---------- 5 "but he skips the dentist" ----------
-  { const A = 'street_c', wk = id('g_walk_side'), m = C.meta(wk), k = 0.52, gp = C.floorAt(A, 300, 2215)[2] * k * BODY, D = m.mps * gp * (c6 - c5) * 1.05, x0 = 330, h = C.person(A, { id: 'me', k, path: [[c5, x0, 2215], [c6, x0 + D, 2215]], flip: 'auto', shadowA: 0.6, acts: [[c5, wk, {}]] });
+  { const A = 'street_c', wk = id('g_walk_side'), m = C.meta(wk), k = 0.52, gp = C.floorAt(A, 300, 2215)[2] * k * BODY, D = m.mps * gp * (c6 - c5), x0 = 330, h = C.person(A, { id: 'me', k, path: [[c5, x0, 2215], [c6, x0 + D, 2215]], flip: 'auto', shadowA: 0.6, acts: [[c5, wk, {}]] });
     const note = (g, t, z, f) => { for (let i = 0; i < 2; i++) { const q = ((t - c5) * 1.3 + i * 0.5) % 1, [x, y] = spot(z, f, 30 + 26 * q, 10 - 34 * q), s = 0.0011 * z.M; g.save(); g.globalAlpha *= 1 - q; g.translate(x, y); g.rotate(0.2 * sin(t * 8 + i)); g.scale(s, s); g.fillStyle = INK; g.beginPath(); g.ellipse(0, 0, 22, 16, -0.35, 0, 7); g.fill(); g.fillRect(14, -92, 8, 92); g.beginPath(); g.moveTo(22, -92); g.quadraticCurveTo(54, -70, 46, -36); g.quadraticCurveTo(40, -58, 22, -60); g.fill(); g.restore(); } };
     cut(c5); X.shot(A, c5, c6, { label: '5 he skips the dentist (walks right past the sign)', cam: X.KC(c5, [[c5, x0 + 250, 1580, 0.86], [c6, x0 + D + 60, 1560, 0.93, (u) => u]]), people: [],
       fore: C.fore([put(h, 'hero', (t) => ({ ex: 'calm', mouth: 0.22, mouthO: 1, yaw: 0.95, tilt: -0.08 + 0.05 * sin(t * 12), eyeX: 3, eyeY: -2, browUp: 0.7, neck: 0.5 }), { neckW: 1.3, under: note })]) }); }
@@ -216,9 +216,9 @@ export default function spec() {
     cut(c15); X.shot(A, c15, c16, { label: '15 him to the ER (an ice pack on the cheek)', cam: hcam(h, c15, c16, 330, 560, 640, 1.09), people: [],
       fore: C.fore([put(h, 'hero', (t) => ({ ex: 'pain', mouth: 0.25 + 0.1 * sin(t * 9), yaw: 0.4, tilt: -0.14 + 0.04 * sin(t * 11), eyeX: 1.5 }), { swell: 1, neckW: 1.3, move: (t) => [par(c15, c16, PA * 0.6)(t)[0], 4 * sin(t * 27)], under: ice })], [layer(A, 'dash', fgx(c15, c16))]) }); }
   // ---------- 16 "The doctor says the infection" ----------
-  { const A = 'er2_c', h = hyb(A, 'me', 'g_sit_34', [1010, 1370], 1330, c16, { clipBelow: 1990, speed: 1.2 }), d = hyb(A, 'doc', 'dr_doc_exam_34', [330, 1000], 1290, c16, { clipBelow: 2150, speed: 1.2 });
+  { const A = 'er2_c', h = hyb(A, 'me', 'g_sit_34', [1010, 1370], 1330, c16, { clipBelow: 1990, speed: 1.2 }), d = hyb(A, 'doc', 'dr_doc_exam_34', [410, 1000], 1290, c16, { clipBelow: 2150, speed: 1.2 });
     const light = (g, t, z) => { const s = z.M * 0.01; g.save(); g.translate(...z.hand); g.rotate(0.95); g.scale(s, s); g.lineWidth = 0.8; g.strokeStyle = INK; g.fillStyle = 'rgba(255,245,150,0.6)'; g.beginPath(); g.moveTo(-1.2, -11); g.lineTo(-7, -38); g.lineTo(7, -38); g.lineTo(1.2, -11); g.fill(); g.fillStyle = '#E4E8F0'; rr(g, -1.4, -11, 2.8, 16, 1.2); g.fill(); g.stroke(); g.restore(); };
-    cut(c16); X.shot(A, c16, c17, { label: '16 the doctor checks the cheek', cam: X.KC(c16, [[c16, 740, 1640, 0.83], [c17, 780, 1590, 0.92, (u) => 0.7 * u + 0.3 * ss(u)]]), people: [],
+    cut(c16); X.shot(A, c16, c17, { label: '16 the doctor checks the cheek', cam: X.KC(c16, [[c16, 740, 1640, 0.83], [c17, 700, 1600, 0.9, (u) => 0.7 * u + 0.3 * ss(u)]]), people: [],
       fore: C.fore([put(h, 'hero', (t) => ({ ex: 'tired', mouth: 0.1, yaw: 0.1, tilt: 0.05 + 0.03 * sin(t * 4), eyeX: -3.4, eyeY: 0 }), { swell: 1, move: par(c16, c17, PA), under: (g, t, z, f) => flush(g, z, f, 0.7) }), put(d, 'doc', (t) => ({ ex: t > w(7, 'says') ? 'worried' : 'focus', mouth: 0.12 + 0.25 * max(0, sin(t * 15)), yaw: 0.75, tilt: 0.12 + 0.03 * sin(t * 5), eyeX: 2.5, eyeY: 1.5 }), { k: 1.5, move: par(c16, c17, PA), under: light })], [layer(A, 'blanket'), layer(A, 'rails', fgx(c16, c17))]) }); }
   // ---------- 17 "was heading for his bloodstream." ----------
   cut(c17, { zoom: 0.16 }); X.board(bloodB, c17, c18, { label: '17 board: heading for his bloodstream', bg: '#A82A4A', o: { at: w(7, 'bloodstream') - c17 }, cam: X.KC(c17, [[c17, 512, 840, 1.12], [c18, 562, 960, 1.04]], false) });
@@ -233,10 +233,10 @@ export default function spec() {
       fore: C.fore([put(h, 'nurse', (t) => ({ ex: 'worried', mouth: 0.12, yaw: 0.35, tilt: 0.13 + 0.03 * sin(t * 14), eyeX: -3, eyeY: 2.5, browUp: 0.4 }), { k: 1.5, handOnly: true, move: par(c18, c19, PA), under: (g, t, z) => { g.save(); g.translate(z.hand[0], z.hand[1]); jar(g, z.M, t); g.restore(); } })], [layer(A, 'mid'), tray]) });
     X.key(c18, c19, 'jar', (t) => { const [x, y] = h.handAt(t), q = h.pp; return [x - 0.1 * q, y - 0.18 * q, x + 0.1 * q, y + 0.1 * q]; }); }
   // ---------- 19 "and a dentist finally" ----------
-  { const A = 'clinic_c', h = hyb(A, 'me', 'g_sit_34', [450, 1800], 1010, c19, { hip: true, speed: 1.2 }), d = hyb(A, 'dent', 'dr_doc_treat_34_hi', [880, 850], 1010, c19, { flip: true, speed: 1.6 });
+  { const A = 'clinic_c', h = hyb(A, 'me', 'g_sit_34', [450, 1800], 1010, c19, { hip: true, speed: 1.2 }), d = hyb(A, 'dent', 'dr_doc_treat_34_hi', [850, 880], 960, c19, { flip: true, speed: 1.6 });
     const drill = (g, t, z) => { const s = z.M * 0.01; g.save(); g.translate(...z.hand); g.rotate(0.9 + 0.05 * sin(t * 40)); g.scale(s, s); g.lineWidth = 0.8; g.strokeStyle = INK; g.fillStyle = '#E4E8F0'; rr(g, -1.6, -15, 3.2, 21, 1.4); g.fill(); g.stroke(); g.fillStyle = '#2A8AF0'; g.fillRect(-1.6, -7, 3.2, 3); rr(g, -0.5, -21, 1, 6.5, 0.4); g.fillStyle = '#FFFFFF'; g.fill(); g.stroke(); g.restore(); };
     cut(c19); X.shot(A, c19, c20, { label: '19 a dentist finally works on it', cam: X.KC(c19, [[c19, 700, 1330, 0.98], [c20, 740, 1290, 1.08, (u) => 0.7 * u + 0.3 * ss(u)]]), people: [],
-      fore: C.fore([put(h, 'hero', (t) => ({ ex: 'shocked', mouth: 0.95, yaw: 0.6, tilt: -0.3 + 0.03 * sin(t * 20), eyeX: 3, eyeY: -1.5, browUp: 0.8 }), { swell: 0.4 }), put(d, 'dent', (t) => ({ ex: 'grin', mouth: 0, browUp: 0.8, yaw: 0.8, tilt: 0.16 + 0.03 * sin(t * 9), eyeX: 2.5, eyeY: 2.5 }), { k: 1.5, under: (g, t, z, f) => { grinB(g, z, f, 0.7); drill(g, t, z); } })]) }); }
+      fore: C.fore([put(h, 'hero', (t) => ({ ex: 'shocked', mouth: 0.95, yaw: 0.6, tilt: -0.3 + 0.03 * sin(t * 20), eyeX: 3, eyeY: -1.5, browUp: 0.8 }), { swell: 0.4 }), put(d, 'dent', (t) => ({ ex: 'grin', mouth: 0, browUp: 0.8, yaw: 0.8, tilt: 0.16 + 0.03 * sin(t * 9), eyeX: 2.5, eyeY: 2.5 }), { k: 1.3, under: (g, t, z, f) => { grinB(g, z, f, 0.8); drill(g, t, z); } })]) }); }
   // ---------- 20 "fixes the" ----------
   cut(c20, { zoom: 0.16 }); X.board(mouthB, c20, c21, { label: '20 board: fixes the tooth (filled, a gleam)', bg: '#E8B48A', o: { done: 0.34 }, cam: X.KC(c20, [[c20, 516, 820, 1.02], [c21, 556, 800, 1.16]], false) });
   // ---------- 21 "tooth." ----------
@@ -245,7 +245,7 @@ export default function spec() {
       fore: C.fore([put(h, 'hero', (t) => ({ ex: 'happy', mouth: 0, yaw: 0.2, tilt: 0.07 * sin(t * 11), browUp: 1, eyeY: -0.5 }), { move: (t) => [par(c21, c22, PA)(t)[0], -26 * abs(sin((t - c21) * 7))], under: (g, t, z, f) => { grinB(g, z, f, 1.15); star(g, z.mouth[0] - 5 * z.q.s, z.mouth[1] - 0.5 * z.q.s, 11 * z.q.s * (0.8 + 0.2 * sin(t * 18)) * back((t - c21 + 0.05) / 0.2), t); } })]) }); }
   // ---------- 22 "On the way out," ----------
   { const A = 'hall_b', h = hyb(A, 'me', 'f_wave_front', [740, 1220], 840, c22, { speed: 1.6 });
-    cut(c22); X.shot(A, c22, c23, { label: '22 on the way out (he waves bye)', cam: hcam(h, c22, c23, 290, 590, 700, 1.1), people: [], fore: C.fore([put(h, 'hero', (t) => ({ ex: 'grin', mouth: 0, yaw: 0.35, tilt: 0.07 * sin(t * 8), browUp: 0.9 }), { move: par(c22, c23, PA), under: (g, t, z, f) => grinB(g, z, f) })]) }); }
+    cut(c22); X.shot(A, c22, c23, { label: '22 on the way out (he waves bye)', cam: hcam(h, c22, c23, 350, 590, 700, 1.1), people: [], fore: C.fore([put(h, 'hero', (t) => ({ ex: 'grin', mouth: 0, yaw: 0.35, tilt: 0.07 * sin(t * 8), browUp: 0.9 }), { move: par(c22, c23, PA), under: (g, t, z, f) => grinB(g, z, f) })]) }); }
   // ---------- 23 "the dentist hands him" ----------
   { const A = 'hosp_h', pp = 700, o2 = { flip: true, trim: [9, 26], loop: false, speed: 1.9, shadow: true }, d = hyb(A, 'dent', 'dr_hand_over_side', [420, 1200], pp, c23, { trim: [8, 25], loop: false, speed: 1.7, shadow: true }), dh = d.handAt(c23 + 0.75), hh = hyb(A, 'me', 'g_reach_34', [1100, 1310], pp, c23, o2).handAt(c23 + 0.75), h = hyb(A, 'me', 'g_reach_34', [1100 + dh[0] + 0.1 * pp - hh[0], 1310], pp, c23, o2);
     cut(c23); X.shot(A, c23, c24, { label: '23 the dentist hands him a giant lollipop', cam: X.KC(c23, [[c23, 790, 1520, 0.92], [c24, 830, 1470, 1.02, (u) => 0.7 * u + 0.3 * ss(u)]]), people: [],
