@@ -37,7 +37,7 @@ const ANG = ['living_a_day', 'kitchen_c', 'kitchen_w', 'living_w', 'er_adult_a',
 const X = await S0('s369-jumped-up-in-a-doorway', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
-const K = { jump: 'g_jump_side', hitS: 'g_jump_side', hitF: 'g_arms_up_front_k13', bed: 'g_sit_up_bed_34_p_er_adult_a_k13', walk: 'g_walk_side_k13', run: 'g_run_side_k13', face: 'g_hands_head_front_k13', mom: 'm_shocked_front_k13', sit: 'g_sit_34_k13', exam: 'dr_doc_exam_34_k13', duck: 'g_walk_side_k13', s1: 'g_reach_34_k13', f1: 'g_reach_34_k13' };
+const K = { jump: 'g_jump_side_k13', hitS: 'g_doorhit_side_k13', hitF: 'g_arms_up_front_k13', bed: 'g_sit_up_bed_34_p_er_adult_a_k13', walk: 'g_walk_side_k13', run: 'g_run_side_k13', face: 'g_hands_head_front_k13', mom: 'm_shocked_front_k13', sit: 'g_sit_34_k13', exam: 'dr_doc_exam_34_k13', duck: 'g_walk_side_k13', s1: 'g_reach_34_k13', f1: 'g_reach_34_k13' };
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HK = 1.55, HY = useHybrid(C, { flat: true, body: BODY });
 await loadRegions(C, IDS.filter((id) => C.meta(id).region));
 CAST.hero = { ...REAL_CAST.guyB, hair: 'quiff', hairCol: '#5A3418', brow: '#4A2A14', eye: '#4C8A50', skin: '#F2C6A2', kind: 'tee', top: '#E8324A', pants: '#2A3A78' };
