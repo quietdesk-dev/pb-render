@@ -47,5 +47,6 @@ export default function spec() {
     const hs = L.map((c, j) => hyb(A, 'p' + j, c, cells[j], pp, t0, {}));
     X.shot(A, t0, t1, { label: 'sheet ' + i, cam: X.KC(t0, [[t0, 810, 1440, 1], [t1, 811, 1440, 1]]), people: [],
       fore: [(g) => { g.fillStyle = '#C5D6A0'; g.fillRect(-2000, -2000, 6000, 7000); }, ...hs.flatMap((h, j) => C.fore([HY.wrap(h, { C: who(L[j]), k: 1.55, face: () => ({ ex: 'calm', yaw: L[j].includes('side') ? 0.95 : L[j].includes('front') ? 0 : 0.55 }) })], [])), (g) => { g.fillStyle = '#111'; g.font = '700 20px Arial'; g.textAlign = 'center'; L.forEach((c, j) => g.fillText(c.replace('_k13', ''), cells[j][0], cells[j][1] - 175)); }] }); });
+  for (const a of ANG) regPlate(a, () => {});
   return X.done({});
 }
