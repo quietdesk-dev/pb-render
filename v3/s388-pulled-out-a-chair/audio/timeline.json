@@ -1,0 +1,642 @@
+{
+ "s388_001": {
+  "start": 0.0,
+  "end": 4.165,
+  "onsets": [],
+  "text": "This guy pulled out his friend's chair and instantly regretted it. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "pulled",
+    0.551,
+    0.776
+   ],
+   [
+    "out",
+    0.801,
+    0.926
+   ],
+   [
+    "his",
+    0.951,
+    1.051
+   ],
+   [
+    "friend's",
+    1.101,
+    1.4
+   ],
+   [
+    "chair",
+    1.476,
+    1.801
+   ],
+   [
+    "and",
+    1.851,
+    1.926
+   ],
+   [
+    "instantly",
+    2.001,
+    2.451
+   ],
+   [
+    "regretted",
+    2.501,
+    2.926
+   ],
+   [
+    "it.",
+    2.976,
+    3.026
+   ],
+   [
+    "Here's",
+    3.401,
+    3.651
+   ],
+   [
+    "why.",
+    3.726,
+    4.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s388_002": {
+  "start": 4.165,
+  "end": 7.285,
+  "onsets": [],
+  "text": "At lunch, his friend stands up to grab a napkin.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.526,
+    4.626
+   ],
+   [
+    "lunch,",
+    4.701,
+    5.051
+   ],
+   [
+    "his",
+    5.126,
+    5.251
+   ],
+   [
+    "friend",
+    5.301,
+    5.526
+   ],
+   [
+    "stands",
+    5.576,
+    5.876
+   ],
+   [
+    "up",
+    5.901,
+    6.051
+   ],
+   [
+    "to",
+    6.101,
+    6.151
+   ],
+   [
+    "grab",
+    6.201,
+    6.451
+   ],
+   [
+    "a",
+    6.476,
+    6.501
+   ],
+   [
+    "napkin.",
+    6.551,
+    7.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s388_003": {
+  "start": 7.285,
+  "end": 9.725,
+  "onsets": [],
+  "text": "He slides the chair back, just as a joke.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.351,
+    7.426
+   ],
+   [
+    "slides",
+    7.501,
+    7.901
+   ],
+   [
+    "the",
+    7.951,
+    8.001
+   ],
+   [
+    "chair",
+    8.051,
+    8.276
+   ],
+   [
+    "back,",
+    8.326,
+    8.54
+   ],
+   [
+    "just",
+    8.676,
+    8.926
+   ],
+   [
+    "as",
+    8.976,
+    9.051
+   ],
+   [
+    "a",
+    9.076,
+    9.126
+   ],
+   [
+    "joke.",
+    9.201,
+    9.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s388_004": {
+  "start": 9.725,
+  "end": 14.585,
+  "onsets": [],
+  "text": "His friend sits down on nothing and slams onto the hard floor, tailbone first.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    10.051,
+    10.176
+   ],
+   [
+    "friend",
+    10.226,
+    10.526
+   ],
+   [
+    "sits",
+    10.601,
+    10.79
+   ],
+   [
+    "down",
+    10.851,
+    11.076
+   ],
+   [
+    "on",
+    11.101,
+    11.201
+   ],
+   [
+    "nothing",
+    11.251,
+    11.576
+   ],
+   [
+    "and",
+    11.626,
+    11.701
+   ],
+   [
+    "slams",
+    11.776,
+    12.176
+   ],
+   [
+    "onto",
+    12.201,
+    12.376
+   ],
+   [
+    "the",
+    12.401,
+    12.451
+   ],
+   [
+    "hard",
+    12.501,
+    12.751
+   ],
+   [
+    "floor,",
+    12.826,
+    13.15
+   ],
+   [
+    "tailbone",
+    13.226,
+    13.701
+   ],
+   [
+    "first.",
+    13.776,
+    14.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s388_005": {
+  "start": 14.585,
+  "end": 17.525,
+  "onsets": [],
+  "text": "His friend can't get up, and the whole room goes silent.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.86,
+    14.985
+   ],
+   [
+    "friend",
+    15.035,
+    15.33
+   ],
+   [
+    "can't",
+    15.385,
+    15.585
+   ],
+   [
+    "get",
+    15.635,
+    15.76
+   ],
+   [
+    "up,",
+    15.785,
+    15.935
+   ],
+   [
+    "and",
+    15.985,
+    16.06
+   ],
+   [
+    "the",
+    16.085,
+    16.135
+   ],
+   [
+    "whole",
+    16.185,
+    16.435
+   ],
+   [
+    "room",
+    16.485,
+    16.735
+   ],
+   [
+    "goes",
+    16.785,
+    17.01
+   ],
+   [
+    "silent.",
+    17.085,
+    17.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s388_006": {
+  "start": 17.525,
+  "end": 19.785,
+  "onsets": [],
+  "text": "Paramedics carry him out on a stretcher.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Paramedics",
+    17.935,
+    18.53
+   ],
+   [
+    "carry",
+    18.585,
+    18.81
+   ],
+   [
+    "him",
+    18.835,
+    18.935
+   ],
+   [
+    "out",
+    18.96,
+    19.11
+   ],
+   [
+    "on",
+    19.135,
+    19.21
+   ],
+   [
+    "a",
+    19.235,
+    19.26
+   ],
+   [
+    "stretcher.",
+    19.31,
+    19.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s388_007": {
+  "start": 19.785,
+  "end": 23.865,
+  "onsets": [],
+  "text": "The X-ray shows a broken tailbone, and he can't sit for weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.11,
+    20.21
+   ],
+   [
+    "X-ray",
+    20.285,
+    20.76
+   ],
+   [
+    "shows",
+    20.835,
+    21.035
+   ],
+   [
+    "a",
+    21.085,
+    21.135
+   ],
+   [
+    "broken",
+    21.21,
+    21.585
+   ],
+   [
+    "tailbone,",
+    21.635,
+    22.16
+   ],
+   [
+    "and",
+    22.21,
+    22.285
+   ],
+   [
+    "he",
+    22.31,
+    22.385
+   ],
+   [
+    "can't",
+    22.435,
+    22.71
+   ],
+   [
+    "sit",
+    22.785,
+    22.96
+   ],
+   [
+    "for",
+    23.01,
+    23.135
+   ],
+   [
+    "weeks.",
+    23.21,
+    23.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s388_008": {
+  "start": 23.865,
+  "end": 27.575,
+  "onsets": [],
+  "text": "For a month, he carries his friend's donut pillow to every class.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    23.985,
+    24.11
+   ],
+   [
+    "a",
+    24.11,
+    24.21
+   ],
+   [
+    "month,",
+    24.21,
+    24.48
+   ],
+   [
+    "he",
+    24.635,
+    24.71
+   ],
+   [
+    "carries",
+    24.76,
+    25.085
+   ],
+   [
+    "his",
+    25.11,
+    25.235
+   ],
+   [
+    "friend's",
+    25.31,
+    25.66
+   ],
+   [
+    "donut",
+    25.71,
+    25.97
+   ],
+   [
+    "pillow",
+    26.06,
+    26.41
+   ],
+   [
+    "to",
+    26.46,
+    26.485
+   ],
+   [
+    "every",
+    26.585,
+    26.83
+   ],
+   [
+    "class.",
+    26.885,
+    27.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s388_009": {
+  "start": 27.575,
+  "end": 30.98,
+  "onsets": [],
+  "text": "The next day, every chair in the classroom is taped to the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.735,
+    27.785
+   ],
+   [
+    "next",
+    27.835,
+    28.06
+   ],
+   [
+    "day,",
+    28.135,
+    28.38
+   ],
+   [
+    "every",
+    28.485,
+    28.735
+   ],
+   [
+    "chair",
+    28.81,
+    29.11
+   ],
+   [
+    "in",
+    29.135,
+    29.21
+   ],
+   [
+    "the",
+    29.21,
+    29.26
+   ],
+   [
+    "classroom",
+    29.31,
+    29.835
+   ],
+   [
+    "is",
+    29.86,
+    29.96
+   ],
+   [
+    "taped",
+    30.01,
+    30.285
+   ],
+   [
+    "to",
+    30.335,
+    30.36
+   ],
+   [
+    "the",
+    30.41,
+    30.46
+   ],
+   [
+    "floor.",
+    30.535,
+    30.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
