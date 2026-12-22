@@ -7,8 +7,8 @@ import * as B from '../lib/boards360.js';
 const ANG = ['street_b', 'street_c', 'living_b', 'er2_b', 'hall_b', 'yard_a'];
 const X = await S0('s360-walked-his-dog', ANG);
 const { sin, max, min, abs, hypot } = Math;
-const CL = { G_hold_hand: 'g_hold_hand_34', G_walk: 'g_walk_side', G_fall: 'g_fall_side', M_shocked: 'm_stand_34', DR_doc_explain: 'dr_doc_explain_34', G_laugh: 'g_laugh_34',
-  D_lunge: 'dog_lunge_34', D_walk: 'dog_walk_side', D_run: 'dog_run_side', D_idle: 'dog_idle_34' };
+const CL = { G_hold_hand: 'g_hold_hand_34', G_hold_up: 'g_hold_up_front', G_fall: 'g_fall_side', M_shocked: 'm_stand_34', DR_doc_explain: 'dr_doc_explain_34', G_laugh: 'g_laugh_34',
+  D_lunge: 'dog_lunge_34', D_run: 'dog_run_side', D_idle: 'dog_idle_34' };
 HTMLImageElement.prototype.decode = async () => {};   // this page only: clips.js decodes ALL frames at boot (1.4-3.7 GB here -> EncodingError on the runner); without it frames decode when drawn
 const C = await useClips(X, [...new Set(Object.values(CL))]);
 const ss2 = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };
@@ -31,27 +31,27 @@ export default function spec() {
   const oneShot = (t, id, o = {}) => { const m = C.meta(id), lf = m.loopFrom; return lf ? [[t, id, { ...o, trim: [0, lf - 1], loop: false }], [t + lf / m.fps, id, { ...o, trim: [lf, m.n - 1], loop: true }]] : [[t, id, o]]; };
   const c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c6b = w(6, 'sausage') - 0.1, c7 = L0(7), c8 = L0(8), c9 = L0(9), tX = w(7, 'Xray') - 0.15;
   // 1 FRAME 0: the dog lunges, he grabs his hand
-  const A = 'street_b', g1 = C.person(A, { id: 'hero', at: [760, 2330], acts: [[0, CL.G_hold_hand, { prop: { hand: 'R', r: 30, draw: grab('h1', 'G_hold_hand') } }]] }), d1 = C.person(A, { id: 'dog', at: [1180, 2440], acts: [[0, CL.D_lunge, { loop: true, prop: { hand: 'R', r: 30, draw: grab('c1', 'D_lunge') } }]] });
+  const A = 'street_b', g1 = C.person(A, { id: 'hero', at: [620, 2330], acts: [[0, CL.G_hold_hand, { prop: { hand: 'R', r: 30, draw: grab('h1', 'G_hold_hand') } }]] }), d1 = C.person(A, { id: 'dog', at: [1010, 2440], acts: [[0, CL.D_lunge, { loop: true, prop: { hand: 'R', r: 30, draw: grab('c1', 'D_lunge') } }]] });
   X.shot(A, 0, c2, { label: '1 frame 0: his dog lunges on the leash, he grabs his hand', cam: camBox([g1, d1], 0, c2), people: [], fore: C.fore([g1, d1], [leash('h1', 'c1', 0.02)]) });
   // 2 walking, leash wrapped, phone in the other hand
-  const S = 'street_c', g2 = C.person(S, { id: 'hero', path: [[c2, 420, 2215], [c3, 900, 2215]], flip: 'auto', acts: [[c2, CL.G_walk, { prop: { hand: 'L', r: 30, draw: grab('h2', 'G_walk') } }]] }), d2 = C.person(S, { id: 'dog', path: [[c2, 860, 2260], [c3, 1340, 2260]], flip: 'auto', acts: [[c2, CL.D_walk, { prop: { hand: 'R', r: 30, draw: grab('c2', 'D_walk') } }]] });
-  X.shot(S, c2, c3, { label: '2 he walks the dog, the leash wrapped around his fingers', cam: camBox([g2, d2], c2, c3), people: [], fore: C.fore([g2, d2], [leash('h2', 'c2'), wraps('h2')]) });
+  const S = 'street_c', g2 = C.person(S, { id: 'hero', at: [430, 2215], acts: [[c2, CL.G_hold_up, { prop: { hand: 'R', r: 60, draw: (g, t) => { const m = C.meta(CL.G_hold_up), s = m.pxPerM / 100, fr = m.frames[Math.floor(max(0, t - c2) * m.fps + 1e-6) % m.n], R = fr.hands.R, Lh = fr.hands.L; g.save(); g.scale(s, s); B.phone(g); g.restore(); g.save(); g.translate(Lh[0] - R[0], Lh[1] - R[1]); grab('h2', 'G_hold_up')(g, t); g.restore(); } } }]] }), d2 = C.person(S, { id: 'dog', at: [900, 2260], acts: [[c2, CL.D_idle, { prop: { hand: 'R', r: 30, draw: grab('c2', 'D_idle') } }]] });
+  X.shot(S, c2, c3, { label: '2 the leash is wrapped around his fingers, the phone in his other hand', cam: camBox([g2, d2], c2, c3), people: [], fore: C.fore([g2, d2], [leash('h2', 'c2'), wraps('h2')]) });
   X.board(B.catBoard, c3, c4, { label: '3 board: a cat darts across the street', bg: '#4AA8FF', o: { dashAt: w(3, 'darts') - c3 - 0.15 }, cam: X.KC(c3, [[c3, 540, 960, 1], [c4, 540, 980, 1.05]], false) });
   // 4 the dog runs, he goes down behind it
-  const g4 = C.person(A, { id: 'hero', at: [560, 2290], acts: oneShot(c4 + 0.35, CL.G_fall) }), d4 = C.person(A, { id: 'dog', path: [[c4, 700, 2400], [c5, 1900, 2650]], flip: 'auto', acts: [[c4, CL.D_run]] });
-  X.shot(A, c4, c5, { label: '4 the dog bolts after the cat, he is pulled off his feet', cam: camBox([g4], c4, c5, { zmax: 1.1 }), people: [], fore: C.fore([g4, d4]) });
+  const g4 = C.person(A, { id: 'hero', at: [330, 2050], acts: [[c4, CL.G_fall, { trim: [10, 28], loop: false, speed: 0.65 }], [c4 + 19 / (15 * 0.65), CL.G_fall, { trim: [28, 28], loop: false }]], blend: 0 }), d4 = C.person(A, { id: 'dog', path: [[c4, 900, 2400], [c4 + 1.4, 2500, 2550]], flip: 'auto', acts: [[c4, CL.D_run]] });
+  X.shot(A, c4, c5, { label: '4 the dog bolts after the cat, he is pulled off his feet', cam: X.KC(c4, [[c4, ...cc(810, 1700, 0.67)], [c5, ...cc(810, 1700, 0.68)]]), people: [], fore: C.fore([g4, d4]) });
   X.board(B.leashBoard, c5, c6, { label: '5 board: the leash yanks tight around two fingers, POP', bg: '#F2C86A', o: { yankAt: w(5, 'yanks') - c5, popAt: w(5, 'pop') - c5 }, cam: X.KC(c5, [[c5, 540, 960, 1], [c6, 540, 960, 1.06]], false) });
   // 6a the finger swells; 6b mom gasps
-  const L = 'living_b', g6 = C.person(L, { id: 'hero', at: [560, 2780], acts: [[c6, CL.G_hold_hand, { prop: { hand: 'R', r: 30, draw: (g, t) => { const s = C.meta(CL.G_hold_hand).pxPerM / 100, k = 1 + 0.9 * ss2((t - w(6, 'swells')) / 0.6); g.save(); g.scale(s, s); g.fillStyle = '#A8503E'; g.strokeStyle = INK; g.lineWidth = 0.5; g.beginPath(); g.roundRect(-1.1 * k, -8.5 * k, 2.2 * k, 7.5 * k, 1.1 * k); g.fill(); g.stroke(); g.restore(); } } }]] });
+  const L = 'living_b', g6 = C.person(L, { id: 'hero', at: [560, 2780], acts: [[c6, CL.G_hold_hand, { prop: { hand: 'R', r: 30, draw: (g, t) => { const s = C.meta(CL.G_hold_hand).pxPerM / 100, k = 1 + 0.9 * ss2((t - w(6, 'swells')) / 0.6); g.save(); g.scale(s, s); g.translate(1.5, 2.5); g.rotate(0.2); g.fillStyle = '#A04A3A'; g.strokeStyle = INK; g.lineWidth = 0.5; g.beginPath(); g.roundRect(-1.1 * k, -8.5 * k, 2.2 * k, 7.5 * k, 1.1 * k); g.fill(); g.stroke(); g.restore(); } } }]] });
   X.shot(L, c6, c6b, { label: '6a his finger swells up', cam: camOn(g6, c6, c6b, 380, { dy: 1.7 }), people: [], fore: C.fore([g6]) });
-  const m6 = C.person(L, { id: 'mom', at: [1150, 2780], acts: oneShot(c6b - 0.3, CL.M_shocked) });
+  const m6 = C.person(L, { id: 'mom', at: [1000, 2500], acts: oneShot(c6b - 0.3, CL.M_shocked) });
   X.shot(L, c6b, c7, { label: '6b his mom gasps', cam: camOn(m6, c6b, c7, 400, { dy: 1.5 }), people: [], fore: C.fore([m6]) });
   // 7 the doctor + the X-ray
   const E = 'er2_b', d7 = C.person(E, { id: 'doc', at: 'docFeet', acts: [[c7, CL.DR_doc_explain]] }), mo = pt(E, 'monitor');
-  X.shot(E, c7, c8, { label: '7 the X-ray shows a broken finger', cam: camOn(d7, c7, c8, 300, { dx: 1.6, dy: 1.8 }), people: [], fore: C.fore([d7], [layer(E, 'mid'), (g, tl, v, t) => xray(g, mo[0] + 40, mo[1] - 60, 1.5, ss2((t - tX) / 0.25))]) });
+  X.shot(E, c7, c8, { label: '7 the X-ray shows a broken finger', cam: camOn(d7, c7, c8, 300, { dx: 1.6, dy: 1.8 }), people: [], fore: C.fore([d7], [layer(E, 'mid'), (g, tl, v, t) => xray(g, mo[0] - 80, mo[1] - 60, 1.5, ss2((t - tX) / 0.25))]) });
   // 8 out with a splint
-  const H = 'hall_b', g8 = C.person(H, { id: 'hero', path: [[c8, 480, 2700], [c9, 980, 2700]], flip: 'auto', acts: [[c8, CL.G_walk, { prop: { hand: 'L', r: 30, draw: grab('h8', 'G_walk', B.splint) } }]] });
-  X.shot(H, c8, c9, { label: '8 he walks out with a finger splint', cam: camBox([g8], c8, c9, { zmax: 1.2 }), people: [], fore: C.fore([g8]) });
+  const H = 'hall_b', g8 = C.person(H, { id: 'hero', at: [760, 2800], acts: [[c8, CL.G_hold_up, { prop: { hand: 'R', r: 40, draw: grab('h8', 'G_hold_up', B.splint) } }]] });
+  X.shot(H, c8, c9, { label: '8 he holds up his splinted finger in the hospital hallway', cam: camOn(g8, c8, c9, 360, { dx: 0.45, dy: 1.8 }), people: [], fore: C.fore([g8]) });
   // 9 PUNCHLINE: the dog holds its own leash in its mouth, he laughs
   const Y = 'yard_a', g9 = C.person(Y, { id: 'hero', at: [620, 2150], acts: [[c9, CL.G_laugh]] }), d9 = C.person(Y, { id: 'dog', at: [1040, 2250], flip: true, acts: [[c9, CL.D_idle, { prop: { hand: 'L', r: 40, draw: (g) => { const s = C.meta(CL.D_idle).pxPerM / 100; g.save(); g.scale(s, s); for (const [c, k] of [[INK, 3], [RED, 1.8]]) { g.strokeStyle = c; g.lineWidth = k; g.lineCap = 'round'; for (const r of [4, 6.5]) { g.beginPath(); g.ellipse(0, r * 0.8, r, r * 0.9, 0, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(-9, 0); g.lineTo(9, 0); g.stroke(); } g.restore(); } } }]] });
   X.shot(Y, c9, END, { label: '9 PUNCHLINE: the dog carries its own leash in its mouth, he laughs', cam: camBox([g9, d9], c9, END, { m: 1.2, zmax: 1.6 }), people: [], fore: C.fore([g9, d9]) });
