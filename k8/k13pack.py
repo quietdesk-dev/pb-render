@@ -26,9 +26,9 @@ def labels(rgb, M, arms):
     yy, xx = np.mgrid[0:R.shape[0], 0:R.shape[1]]
     for sd, rid in (('R', 2), ('L', 3)):
         _, Sh, El, Wr = [np.array(q, float) for q in arms[sd]]; u = El - Sh; t = ((xx - Sh[0]) * u[0] + (yy - Sh[1]) * u[1]) / max(1.0, float(u @ u))
-        bl = np.asarray(Image.fromarray(((R == rid) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.009 * M))); a2 = (R == rid) & (t > 0.62) | (bl > 127) & (t <= 0.62)   # the painted border is jagged at the armpit
+        v = Wr - El; q = np.clip(((xx - El[0]) * v[0] + (yy - El[1]) * v[1]) / max(1.0, float(v @ v)), 0, 1.6); f = np.hypot(xx - El[0] - q * v[0], yy - El[1] - q * v[1]) < 0.065 * M; pit = (t <= 0.62) & ~f
+        bl = np.asarray(Image.fromarray(((R == rid) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.009 * M))); a2 = (R == rid) & ~pit | (bl > 127) & pit   # the painted border is jagged at the armpit
         near = ((R == 1) | (R == rid) & ~a2) & (shift(a2, 0, 1, False) | shift(a2, 0, -1, False) | shift(a2, 1, 0, False) | shift(a2, -1, 0, False))
-        v = Wr - El; q = np.clip(((xx - El[0]) * v[0] + (yy - El[1]) * v[1]) / max(1.0, float(v @ v)), 0, 1); f = np.hypot(xx - El[0] - q * v[0], yy - El[1] - q * v[1]) < 0.06 * M
         E |= near & ((t > 0.42) | f)
     hd = z[R == 6]; front = np.isin(R, (2, 3, 4, 5)) & (z < (np.median(hd) if len(hd) else 0) - 30 / MM)
     cast = np.isin(R, (2, 3, 4, 5)); zc = np.where(cast & (yy > arms['neck'][1] + 0.05 * M), z, 999); S = np.zeros(R.shape, bool); L = int(round(0.026 * M))

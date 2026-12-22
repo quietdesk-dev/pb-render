@@ -425,7 +425,7 @@ def a_clutch_stomach():
     bl = wb('spine04'); df = X.belly_fwd
     pr = bl + X.F * (df + 0.03) - X.Lf * 0.03 + UP * 0.03; fr = (X.Lf + X.F * 0.15 - UP * 0.25).normalized()
     pl = bl + X.F * (df + 0.025) + X.Lf * 0.07 - UP * 0.06; fl = (-X.Lf + X.F * 0.15 + UP * 0.1).normalized()
-    if K13.ON: pr += UP * -K13.F('hdn', 0.05) - X.Lf * K13.F('hside', 0.04); pl += UP * -0.01   # K13: the hand on his own side, a little lower = the elbow stays in
+    if K13.ON: pr += UP * -K13.F('hdn', 0.0) - X.Lf * K13.F('hside', 0.05); pl += UP * -0.01   # K13: the hand on his own side, a little lower = the elbow stays in
     ik('R', palm_to_wrist(pr, fr), 1.0, fr, -X.F); ik('L', palm_to_wrist(pl, fl), 1.0, fl, -X.F)
     fing('R', base=12, live=2); fing('L', base=16, live=2)
     act([(-9, g_down()), (0.5 * T, g_down() + X.F * 0.6 + UP * 0.4), (0.75 * T, g_down())], w_head=0.6, blinks=(0.3 * T, 0.9 * T), lid=0.35, worry=1.0)

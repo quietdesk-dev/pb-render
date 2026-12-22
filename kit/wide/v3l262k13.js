@@ -75,7 +75,7 @@ export default function spec() {
   { const pp = ppm(EA, 'head'), h = hyb(EA, 'me', 'g_clutch_stomach_34_k13', [p2.hx, p2.hy - 0.24 * pp], pp, c1, { flip: true, clipBelow: lerp(p2.hy - 0.24 * pp, 2330, BODY), speed: 1.5, trim: [8, 47] });
     X.shot(EA, c1, c2, { label: '2 he ended up in the ER', cam: hcam(h, c1, c2, 360, 600, 600), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, move: par(c1, c2, PA), face: (t) => { const q = wav(t - c1); return { ex: q > 0.45 ? 'pain' : 'scared', mouth: 0.15 + 0.25 * q, mouthO: q > 0.6 ? 1 : 0, yaw: 0.55, tilt: 0.08 * q + 0.03 * sin(t * 9) }; } })], [layer(EA, 'blanket'), layer(EA, 'rails', fgx(c1, c2, FA))]),
-        (g, tl, v, t) => { const [x, y] = h.headAt(t); B.painPulse(g, x + 0.06 * pp * BODY, y + 0.52 * pp * BODY, 0.16 * pp * BODY, t - c1); }] }); }
+        (g, tl, v, t) => { const [x, y] = h.handAt(t); B.painPulse(g, x + par(c1, c2, PA)(t)[0], y, 0.16 * pp * BODY, t - c1); }] }); }
   // ---------- V3 "Here's why." (er2_w): the nurse alone holds up an IV fluid bag (no SFX on Here's) ----------
   const EW = 'er2_w', oN = { hy: -6 }, pN = X.place(EW, 'nurse', 'nurse', 'hold262', oN, 0.25, -1), zW = X.headZ(pN, 430), hN = jW(pN, 'hold262', oN, c2), sI = 1.1 * pN.r / 180;
   X.whip(c2, { dx: -150 });
@@ -127,7 +127,7 @@ export default function spec() {
     const desk10 = (g, t) => { const [a, b] = edge(t); g.moveTo(-400, -400); g.lineTo(2100, -400); g.lineTo(2100, a * 2100 + b + 2); g.lineTo(-400, -400 * a + b + 2); g.closePath(); };
     X.shot(CO, c9, c10, { label: '10 orbit: a stabbing pain in class', so: OR.so, cam: hcam(h, c9, c10, 335, 560, 640), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, clip: desk10, face: (t) => { const k = ss((t - tS) / 0.15), q = wav(t - c9); return { ex: k > 0.3 ? (q > 0.4 ? 'pain' : 'scared') : 'focus', mouth: k > 0.3 ? 0.3 + 0.15 * q : 0.04, mouthO: k > 0.3 ? 1 : 0, yaw: 0.6, tilt: 0.05 * k * q }; } })]),
-        (g, tl, v, t) => { const [x, y, r] = h.headAt(t); B.painPulse(g, x - 0.45 * r, y + 4.0 * r, 1.3 * r, t - c9, ss((t - tS) / 0.15)); }] }); }
+        (g, tl, v, t) => { const [, , r] = h.headAt(t), fk = m.frames[min(m.n - 1, Math.floor((t - c9) * 1.3 * m.fps + 1e-6))], og = fk.org || m.origin, Q = 0.86 * BODY * pp / m.pxPerM, x = S[0] - 0.04 * pp + (fk.hands.R[0] - og[0]) * Q, y = S[1] + 0.86 * BODY * dy - 0.1 * pp + (fk.hands.R[1] - og[1]) * Q; B.painPulse(g, x, y, 1.3 * r, t - c9, ss((t - tS) / 0.15)); }] }); }
   // ---------- V11 "The pain comes in waves" (car_p): curled in the passenger seat, pain pulses ----------
   const CP = 'car_p', o11 = { seated: 1 }, q11 = sit(CP, carRider(X, CP, 'hero', -1, 'clutch262', o11)), p11 = q11.p, z11 = X.headZ(p11, 420);
   X.whip(c10, { dx: -150 });
