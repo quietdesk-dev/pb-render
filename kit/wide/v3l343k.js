@@ -6,12 +6,12 @@ import { REAL_CAST } from '../lib/real.js';
 import { useClips } from '../lib/clips.js';
 import { useHybrid } from '../lib/hybrid.js';
 import { loadRegions } from '../lib/hybridbody13.js';
-const ANG = ['hall_b', 'class_a', 'hosp_h', 'er2_b', 'street_a'];
+const ANG = ['hall_b', 'class_a', 'hosp_h', 'er2_a', 'er2_b', 'street_a'];
 const X = await S0('s343-shook-a-vending-machine', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
 // ---------- the clips ----------
-const K = { shake: 'g_reach_34_k13', run: 'g_run_side_k13', walk: 'g_walk_side_k13', sit: 'g_sit_34_k13', up: 'g_arms_up_front_k13', head: 'g_hands_head_front_k13', stand: 'g_hold_up_front_k13', lie: 'g_sit_34_k13', fall: 'g_catch_34_k13', lift: 'g_reach_34_k13', bed: 'g_sit_up_bed_front_k13', doc: 'dr_doc_exam_34_k13', over: 'dr_hand_over_side_k13', docx: 'dr_doc_exam_34_k13' };
+const K = { shake: 'g_reach_34_k13', run: 'g_run_side_k13', walk: 'g_walk_side_k13', sit: 'g_sit_34_k13', up: 'g_arms_up_front_k13', head: 'g_hands_head_front_k13', stand: 'g_hold_up_front_k13', lie: 'g_sit_34_k13', fall: 'g_catch_34_k13', lift: 'g_reach_34_k13', bed: 'g_sit_up_bed_front_k13', doc: 'dr_doc_exam_34_k13', over: 'dr_hand_over_side_k13', docx: 'dr_doc_explain_34_k13' };
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 await loadRegions(C, IDS.filter((id) => C.meta(id).region));
 CAST.hero = { ...REAL_CAST.guyA, hair: 'short', kind: 'tee', top: '#FFC21F', pants: '#27407A' };
@@ -43,7 +43,7 @@ function man(ang, id, clip, t0, o) {
   P.toW = (t, q) => { const f = fr(t), og = f.org || m.origin, [gx, gy, gp] = P.groundAt(t), s = B * gp / m.pxPerM, [mx, my] = mv(t); return [gx + (q[0] - og[0]) * s * fl + mx, gy + (q[1] - og[1]) * s + my]; };
   P.handAt = (t, n = 'R') => P.toW(t, fr(t).hands[n]); P.elbowAt = (t, n = 'R') => { const a = fr(t).arms; return a ? P.toW(t, a[n][2]) : null; };
   P.hang = (t, n = 'R') => { const h = P.handAt(t, n), e = P.elbowAt(t, n) || [h[0] - 100 * fl, h[1] + 40]; return atan2(h[1] - e[1], h[0] - e[0]); };
-  P.M = (t = t0) => B * P.groundAt(t)[2]; P.fl = fl; P.mv = mv; return P; }
+  P.M = (t = t0) => B * P.groundAt(t)[2]; P.fl = fl; P.mv = mv; P.fr = fr; P.foot = (t, n = 'R') => { const f = fr(t), q = f.feet && f.feet[n]; return q ? P.toW(t, [q[0], q[1]]) : null; }; return P; }
 const wear = (P, c, face, o = {}) => HY.wrap(P, { C: c, k: HK, face, move: P.mv, ...o });
 const bust = (ang, id, clip, t0, x, y, pp, o = {}) => { const m = C.meta(clip), f = m.frames[(o.trim || [0])[0]], og = f.org || m.origin, s = pp * (o.k ?? 1) * BODY / m.pxPerM, fl = o.flip ? -1 : 1; return man(ang, id, clip, t0, { ...o, at: [x - (f.head[0] - og[0]) * s * fl, y - (f.head[1] - og[1]) * s, pp] }); };
 
@@ -74,7 +74,7 @@ function VM(ang, o) {
   const FACES = [['front', [1, 0, 0], [0, H / 2, 0], [[0, 0, -W / 2], [0, 0, W / 2], [0, H, W / 2], [0, H, -W / 2]]], ['back', [-1, 0, 0], [-D, H / 2, 0], [[-D, 0, W / 2], [-D, 0, -W / 2], [-D, H, -W / 2], [-D, H, W / 2]]],
     ['L', [0, 0, -1], [-D / 2, H / 2, -W / 2], [[-D, 0, -W / 2], [0, 0, -W / 2], [0, H, -W / 2], [-D, H, -W / 2]]], ['R', [0, 0, 1], [-D / 2, H / 2, W / 2], [[-D, 0, W / 2], [0, 0, W / 2], [0, H, W / 2], [-D, H, W / 2]]],
     ['top', [0, 1, 0], [-D / 2, H, 0], [[-D, H, -W / 2], [0, H, -W / 2], [0, H, W / 2], [-D, H, W / 2]]], ['bot', [0, -1, 0], [-D / 2, 0, 0], [[-D, 0, -W / 2], [0, 0, -W / 2], [0, 0, W / 2], [-D, 0, W / 2]]]];
-  const COL = { front: '#D32A2A', back: '#8A1A1A', L: '#B52121', R: '#B52121', top: '#E9574B', bot: '#33090A' };
+  const PAL = o.pal || {}, COL = { front: PAL.front || '#D32A2A', back: PAL.back || '#8A1A1A', L: PAL.side || '#B52121', R: PAL.side || '#B52121', top: PAL.top || '#E9574B', bot: '#33090A' };
   const slot = (r, c) => { const h = (r * 7 + c * 13 + 3) % 11; return { kind: h % 3 === 2 ? 2 : h % 4 === 1 ? 1 : 0, col: SNACK[(r * 5 + c * 3 + h) % 8] }; };
   const xw0 = -0.38, xw1 = 0.1, yw0 = 0.5, yw1 = 1.42;
   // one snack in the window: tilt rotates about its top-centre (the stuck one hangs off its coil)
@@ -97,7 +97,8 @@ function VM(ang, o) {
     // keypad + display + slots
     poly(g, q(0.15, 0.39, 0.5, 1.42), '#9AA3B8', lw); poly(g, q(0.18, 0.36, 1.22, 1.37, 0.02), '#0F2A1C', lw * 0.7); poly(g, q(0.2, 0.34, 1.27, 1.32, 0.03), st.red ? '#FF4A4A' : '#3CFF8B', 0);
     for (let i = 0; i < 3; i++) for (let j = 0; j < 4; j++) poly(g, q(0.185 + 0.062 * i, 0.235 + 0.062 * i, 0.6 + 0.12 * j, 0.66 + 0.12 * j, 0.03), '#D8DCE8', lw * 0.5);
-    poly(g, q(0.2, 0.34, 0.5, 0.56, 0.02), '#2A2E3C', lw * 0.6); poly(g, q(-0.38, 0.1, 0.08, 0.32, 0.01), '#0C0F1C', lw); poly(g, q(-0.38, 0.1, 0.3, 0.33, 0.015), '#6B7186', 0); };
+    poly(g, q(0.2, 0.34, 0.5, 0.56, 0.02), '#2A2E3C', lw * 0.6);
+    if (o.paper) { const c = [0.02, 1.2], R0 = 0.095, a = 0.12, cc = (ang, r) => V.fq(t, c[0] + r * Math.cos(ang), c[1] + r * Math.sin(ang), 0.07); poly(g, [V.fq(t, -0.3, 1.04, 0.07), V.fq(t, 0.1, 1.06, 0.07), V.fq(t, 0.08, 1.4, 0.07), V.fq(t, -0.32, 1.38, 0.07)], '#FFFFFF', lw); g.strokeStyle = '#E02020'; g.lineWidth = lw * 2.4; g.beginPath(); for (let i = 0; i <= 24; i++) { const p = cc(i / 24 * 2 * Math.PI, 0.11); i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]); } g.stroke(); const p1 = cc(2.4, 0.11), p2 = cc(5.5, 0.11); g.beginPath(); g.moveTo(p1[0], p1[1]); g.lineTo(p2[0], p2[1]); g.stroke(); poly(g, [V.fq(t, -0.2, 1.17, 0.075), V.fq(t, -0.09, 1.17, 0.075), V.fq(t, -0.09, 1.3, 0.075), V.fq(t, -0.2, 1.3, 0.075)], '#1B1E2E', 0); } poly(g, q(-0.38, 0.1, 0.08, 0.32, 0.01), '#0C0F1C', lw); poly(g, q(-0.38, 0.1, 0.3, 0.33, 0.015), '#6B7186', 0); };
   const side = (g, t, sd) => { const lw = 0.004 * V.Pj(t, 0, 0, 0)[2]; poly(g, [V.sq(t, sd, -0.12, 1.45), V.sq(t, sd, -0.04, 1.45), V.sq(t, sd, -0.04, 0.12), V.sq(t, sd, -0.12, 0.12)], 'rgba(255,255,255,0.18)', 0);
     if (st0.sticker) { const a0 = -0.5, b0 = 0.95, z = 0.26, P = (a, b) => V.sq(t, sd, a0 - a * z, b0 + b * z); poly(g, [P(-0.5, 0), P(0.5, 0), P(0.5, 1), P(-0.5, 1)], '#FFD23F', lw); poly(g, [P(-0.34, 0.1), P(0.34, 0.1), P(0.34, 0.5), P(-0.34, 0.5)], '#1B1E2E', 0); poly(g, [P(-0.26, 0.16), P(0.1, 0.16), P(0.3, 0.42), P(-0.06, 0.42)], '#FFFFFF', 0); poly(g, [P(0.12, 0.62), P(0.36, 0.62), P(0.36, 0.9), P(0.12, 0.9)], '#E23B3B', 0); } };
   const st0 = { sticker: !!o.sticker };
@@ -109,6 +110,7 @@ function VM(ang, o) {
   return V; }
 
 
+
 export default function spec() {
   const { w } = X, END = X.dur;
   const W9 = (n, word, fb, k = 0) => { try { return w(n, word, k); } catch (e) { return fb; } };
@@ -117,76 +119,95 @@ export default function spec() {
   const par = (t0, t1, Am) => (t) => [Am * (0.5 - cl((t - t0) / (t1 - t0))) * 2, 0];
   const hw = (P, t) => 1.63 * HK / BODY * P.headAt(t)[2];
   const hcam = (P, t0, t1, px, sx, sy, k = 1.09, o = {}) => { const d = o.dr ?? 46, f = (t, q, dx) => { const [x, y, r] = P.headAt(t), [mx, my] = P.mv(t), z = max(px * q / hw(P, t), 0.667); return [x + mx + (540 - sx - dx) / z, y + my - 0.45 * r + (960 - sy) / z, z]; }; return X.KC(t0, [[t0, ...f(t0 + 0.03, 1, d)], [t1, ...f(t1 - 0.03, k, -d), (u) => 0.7 * u + 0.3 * ss(u)]]); };
-  const A = 'hall_b', pl = (x, z) => X.proj(A, [x, 0, z]);
+  const A = 'hall_b', H2 = 'hosp_h', pl = (x, z) => X.proj(A, [x, 0, z]), plh = (x, z) => X.proj(H2, [x, 0, z]);
   // ---------- the words ----------
-  const T = { 1: 0, 15: W9(1, 'and', 1.6) - 0.05, 16: W9(1, "here's", 2.8) - 0.05, 2: W9(2, 'his', 3.7) - 0.05, 25: W9(2, 'and', 5.0) - 0.05, 3: W9(3, 'so', 6.3) - 0.04, 35: W9(3, 'grabs', 6.6) - 0.1, 36: W9(3, 'and', 7.6) - 0.05, 4: W9(4, 'the', 8.85) - 0.04, 45: W9(4, 'toward', 10.2) - 0.1,
-    5: W9(5, 'it', 11.1) - 0.1, 55: W9(5, 'and', 12.5) - 0.05, 6: W9(6, 'teachers', 14.3) - 0.05, 65: W9(6, 'and', 15.8) - 0.05, 7: W9(7, 'they', 16.7) - 0.05, 75: W9(7, 'paramedics', 18.1) - 0.1, 77: W9(7, 'with', 19.8) - 0.05,
-    8: W9(8, 'the', 21.0) - 0.05, 85: W9(8, 'killed', 23.0) - 0.05, 87: W9(8, 'which', 24.2) - 0.05, 9: W9(9, 'before', 26.4) - 0.05, 95: W9(9, 'the', 28.0) - 0.05, 97: W9(9, 'hospital', 29.4) - 0.1 };
-  const tFall = T[5] + 0.0, tLand = W9(5, 'down', 12.0) + 0.1, tLean = T[4] + 0.1;
-  // ---------- the machine's tilt over the whole story (same angle in every view) ----------
-  const rockAmp = (t) => (t < T[36] ? 0.025 : 0.03 + 0.05 * cl((t - T[36]) / (T[4] - T[36])));
-  const thStory = (t) => { if (t < T[4]) return rockAmp(t) * (1 + sin((t - T[35]) * 11));
-    if (t < tFall) { const u = cl((t - tLean) / (tFall - tLean)); return 0.06 + 0.3 * u ** 1.4 + 0.03 * sin((t - T[4]) * 9) * (1 - u); }
+  const T = { 15: W9(1, 'and', 1.6) - 0.05, 16: W9(1, "here's", 2.8) - 0.05, 2: W9(2, 'his', 3.6) - 0.05, 3: W9(3, 'so', 6.1) - 0.04, 35: W9(3, 'and', 7.55) - 0.05, 4: W9(4, 'the', 8.7) - 0.04, 45: W9(4, 'toward', 10.0) - 0.1,
+    5: W9(5, 'it', 10.9) - 0.04, 55: W9(5, 'and', 12.45) - 0.05, 6: W9(6, 'teachers', 13.8) - 0.05, 65: W9(6, 'and', 15.4) - 0.05, 7: W9(7, 'they', 15.95) - 0.05, 75: W9(7, 'paramedics', 17.6) - 0.1, 77: W9(7, 'with', 18.8) - 0.05,
+    8: W9(8, 'the', 19.75) - 0.05, 85: W9(8, 'killed', 22.0) - 0.05, 87: W9(8, 'which', 23.2) - 0.05, 9: W9(9, 'before', 25.0) - 0.05, 95: W9(9, 'the', 26.9) - 0.05, 97: W9(9, 'hospital', 28.3) - 0.1 };
+  const tFall = T[5], tLand = W9(5, 'down', 12.0) + 0.05;
+  // ---------- one tilt for the machine over the whole story (the same angle in every view) ----------
+  const thStory = (t) => { if (t < T[4]) return (0.025 + 0.05 * cl((t - T[35]) / (T[4] - T[35]))) * (1 + sin((t - T[3]) * 11));
+    if (t < tFall) { const u = cl((t - T[4] - 0.1) / (tFall - T[4] - 0.1)); return 0.06 + 0.3 * u ** 1.4 + 0.03 * sin((t - T[4]) * 9) * (1 - u); }
     if (t < tLand) { const v = cl((t - tFall) / (tLand - tFall)); return 0.36 + 1.06 * v * v; }
     const d = t - tLand; return 1.42 + 0.07 * exp(-d * 9) * abs(sin(d * 17)); };
-  const thLift = (t) => lerp(1.42, 1.05, ss((t - T[7] - 0.2) / 1.2));
+  const thLift = (t) => lerp(1.42, 0.95, ss((t - T[7] - 0.15) / 1.4));
   const dust = (g, x, y, d, s = 1) => { if (d < 0) return; for (let i = 0; i < 12; i++) { const a = PI + (i + 0.5) / 12 * PI, D2 = 380 * s * out3(d / 0.5); g.save(); g.globalAlpha = 0.75 * (1 - cl(d / 0.8)); el(g, x + 1.2 * D2 * cos(a), y + 30 + 0.35 * D2 * sin(a), (70 + 120 * d) * s, (52 + 90 * d) * s, 0, '#E9D9C4', 0); g.restore(); } };
   const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
-  // a hero standing at the machine, hands on its front edge: the machine follows his hands
-  const hm = (P, t) => { const a = P.handAt(t, 'L'), b = P.handAt(t, 'R'); return mid(a, b); };
+  const hm = (P, t) => mid(P.handAt(t, 'L'), P.handAt(t, 'R'));
   const glued = (mk, P, ex = -0.43, hy = 1.0) => { const tg = mk(null).fq(0, ex, hy, 0.02); return mk((t) => { const h = hm(P, t); return [h[0] - tg[0], 0]; }); };
   const LW = { at: [-0.55, -1.7], yaw: PI - 0.25, hx: 0.1 }, RW = { at: [0.55, -1.9], yaw: 0.25, hx: -0.1 };
-  // ---------- 1 FRAME 0 (hall_b) : he shakes the machine ----------
-  const heroAt = (side, z, o = {}) => man(A, 'me', o.clip || K.shake, o.t0 ?? 0, { at: pl(side.hx, z), k: o.k ?? 1, flip: side === LW, speed: o.speed ?? 1.15, shadow: true, ...o });
   const mkV = (side, z, th, extra = {}) => (sx) => VM(A, { p3: [side.at[0], 0, z], yaw: side.yaw, th, sx, sticker: true, ...extra });
-  const shaking = (side, z, th, o = {}) => { const P = heroAt(side, z, { ...o }), V = glued(mkV(side, z, th), P); return { P, V }; };
-  { const t0 = 0, t1 = T[15], z = -1.7, fa = (t) => ({ ex: 'angry', mouth: 0.3 + 0.2 * max(0, sin(t * 12)), yaw: 0.7, tilt: 0.06 * sin(t * 10), eyeX: 3 });
-    const { P, V } = shaking(LW, z, (t) => 0.05 * (1 + sin((t - 0.2) * 11)), { t0: t0 - 0.25 });
-    X.shot(A, t0, t1, { label: '1 frame 0: he shakes a vending machine', cam: cam(t0, t1, [640, 1940, 0.86], [680, 1920, 0.98]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true, jig: 0.03 * sin(t * 22) }); }, t0) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
-  // ---------- 1b "and almost died" : on the floor under the machine (the picture we come back to) ----------
-  { const t0 = T[15], t1 = T[16], z = -1.9, th = () => 1.42, fa = (t) => ({ ex: 'pain', mouth: 0.6 + 0.2 * sin(t * 11), mouthO: 1, yaw: 0.6, tilt: 0.05 * sin(t * 12), browUp: 1, eyeX: 2 }),
-      V = mkV(LW, z, th)(null), P = man(A, 'me', K.lie, t0, { at: pl(LW.hx + 0.9, z), k: 0.85, flip: true, speed: 1, shadow: true });
-    X.shot(A, t0, t1, { label: '1b almost died: pinned under the machine', cam: cam(t0, t1, [760, 2050, 0.8], [790, 2020, 0.9]), people: [], so: { under: U((g, t) => { V.shadow(g, t); }, t0) }, fore: [...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { V.draw(g, t, { broken: true, gone: 0.8 }); dust(g, V.Pj(t, 0, 0, 0)[0] + 300, V.Pj(t, 0, 0, 0)[1], 0.3); })] }); }
-  // ---------- 1c "Here's why." : calm, he walks up to the machine ----------
-  { const t0 = T[16], t1 = T[2], z = -2.6, th = () => 0, V = mkV(LW, z, th)(null), fa = () => ({ ex: 'calm', mouth: 0.05, yaw: 0.8 }), P = man(A, 'me', K.walk, t0, { at: pl(1.3, z), k: 0.85, flip: true, travel: true, speed: 1.0, shadow: true });
-    X.shot(A, t0, t1, { label: '1c here is why: he walks up to the machine', cam: cam(t0, t1, [700, 1850, 0.8], [690, 1840, 0.86]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true }); }, t0) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
-  // ---------- 2 "His snack gets stuck" : the window, a bag hanging on its coil ----------
-  { const t0 = T[2], t1 = T[25], th = (t) => 0.012 * sin((t - t0) * 13) * exp(-(t - t0) * 1.2), V = VM(A, { p3: [0.0, 0, -1.4], yaw: PI / 2, th, sticker: false });
-    X.shot(A, t0, t1, { label: '2 his snack is stuck on the coil', cam: cam(t0, t1, [780, 2290, 1.6], [790, 2240, 1.85]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true, jig: 0.07 * sin((t - t0) * 17) * exp(-(t - t0) * 0.7) }); }, t0) }, fore: [] }); }
-  // ---------- 2b "and he's out of change" : hands on his head, the display blinks 0 ----------
-  { const t0 = T[25], t1 = T[3], th = () => 0, V = VM(A, { p3: [0.55, 0, -1.4], yaw: PI / 2 + 0.2, th }), fa = (t) => ({ ex: 'sad', mouth: 0.15, yaw: 0.2 * sin(t * 3), tilt: 0.04 * sin(t * 6), browUp: 1 }), P = man(A, 'me', K.head, t0, { at: pl(-0.5, -1.4), k: 0.9, speed: 1.0, shadow: true });
-    X.shot(A, t0, t1, { label: "2b out of change (the display blinks red)", cam: cam(t0, t1, [790, 2050, 1.0], [800, 2020, 1.1]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true, red: sin(t * 9) > 0 }); }, t0) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
-  // ---------- 3a "So he grabs the sides" : close on his hands on the machine ----------
-  { const t0 = T[3], t1 = T[36], z = -1.5, fa = (t) => ({ ex: 'angry', mouth: 0.1, yaw: 0.8, tilt: 0.03 * sin(t * 9), eyeX: 3 }), { P, V } = shaking(LW, z, (t) => 0.02 * sin((t - t0) * 9), { t0: t0 - 0.2, k: 1.0, speed: 1.0 });
-    X.shot(A, t0, t1, { label: '3a he grabs the sides', cam: hcam(P, t0, t1, 360, 600, 700, 1.1), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true }); }, t0) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
-  // ---------- 3b "and shakes it hard" : the other wall, from further away, the machine bucks ----------
-  { const t0 = T[36], t1 = T[4], z = -2.4, fa = (t) => ({ ex: 'angry', mouth: 0.35 + 0.3 * max(0, sin(t * 13)), yaw: 0.7, tilt: 0.07 * sin(t * 11), eyeX: 3 }), { P, V } = shaking(RW, z, thStory, { t0: t0 - 0.2, k: 1.0, speed: 1.25 });
-    X.shot(A, t0, t1, { label: '3b he shakes it hard (other side)', cam: cam(t0, t1, [880, 1930, 0.82], [860, 1910, 0.92]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true, jig: 0.1 * sin(t * 25) }); }, t0) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
-  // ---------- 4 "The heavy machine starts to tip" : low, the back legs lift ----------
-  { const t0 = T[4], t1 = T[45], z = -1.6, fa = (t) => ({ ex: 'scared', mouth: 0.3, mouthO: 1, yaw: 0.8, browUp: 1, tilt: 0.04 * sin(t * 12), eyeX: 3 }), { P, V } = shaking(LW, z, thStory, { t0: t0 - 0.2, k: 1.0, speed: 1.0 });
-    X.shot(A, t0, t1, { label: '4 the heavy machine starts to tip', cam: cam(t0, t1, [640, 2150, 0.82], [640, 2120, 0.9]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true }); }, t0) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
-  // ---------- 4b "toward him" : it leans over the camera, his face ----------
-  { const t0 = T[45], t1 = T[5], z = -1.3, V = VM(A, { p3: [0.15, 0, z], yaw: PI / 2, th: (t) => thStory(t) * 0.8, sx: null }), fa = (t) => ({ ex: 'scared', mouth: 0.5, mouthO: 1, yaw: 0.2, browUp: 1, eyeX: 0, eyeY: -2 }), P = man(A, 'me', K.head, t0, { at: pl(0.1, z + 0.9), k: 0.95, speed: 1.2, shadow: true });
-    X.shot(A, t0, t1, { label: '4b toward him: the machine leans over us', cam: cam(t0, t1, [800, 2000, 0.9], [800, 1980, 1.05]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true }); }, t0) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
-  // ---------- 5 "It crashes down" : it lands, glass and snacks fly ----------
-  { const t0 = T[5], t1 = T[55], z = -1.7, V = mkV(LW, z, thStory)(null), fa = (t) => ({ ex: 'shocked', mouth: 0.6, mouthO: 1, yaw: 0.6, browUp: 1 }), P = man(A, 'me', K.lie, t0, { at: pl(LW.hx + 0.9, z), k: 0.85, flip: true, speed: 1, shadow: true, hold: 0.0 });
-    const hit = V.Pj(tLand, -0.2, 0, 0);
-    X.shot(A, t0, t1, { label: '5 it crashes down', cam: cam(t0, t1, [760, 2050, 0.78], [790, 2030, 0.85]), people: [], so: { under: U((g, t) => { V.shadow(g, t); }, t0) }, fore: [...(P ? C.fore([wear(P, CAST.hero, fa)]) : []), F((g, t) => { V.draw(g, t, { broken: t >= tLand, gone: t >= tLand ? 0.8 : 0, stuck: t < tLand }); const d = t - tLand; dust(g, hit[0] + 250, hit[1], d); if (d >= 0) glass(g, hit[0] + 330, hit[1] - 120, d, { n: 50, seed: 8, dir: -PI / 2, wide: 3.4, v: 900, s: 56, g: 2600, floor: hit[1] + 20 }); })] }); X.shake(tLand, 70, 0.45); }
-  // ---------- 5b "and pins his leg to the floor" : close on the leg under the edge ----------
-  { const t0 = T[55], t1 = T[6], z = -1.7, V = mkV(LW, z, () => 1.42)(null), fa = (t) => ({ ex: 'pain', mouth: 0.7, mouthO: 1, yaw: 0.6, tilt: 0.06 * sin(t * 13), browUp: 1 }), P = man(A, 'me', K.lie, t0, { at: pl(LW.hx + 0.9, z), k: 0.85, flip: true, speed: 1, shadow: true }), hit = V.Pj(t0, -0.2, 0, 0);
-    X.shot(A, t0, t1, { label: '5b it pins his leg', cam: cam(t0, t1, [hit[0] + 180, hit[1] - 100, 1.5], [hit[0] + 220, hit[1] - 120, 1.7]), people: [], so: { under: U((g, t) => { V.shadow(g, t); }, t0) }, fore: [...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { V.draw(g, t, { broken: true, gone: 0.8 }); })] }); }
-  // ---------- 6 "Teachers hear him yell" (class_a) ----------
-  { const AA = 'class_a', t0 = T[6], t1 = T[65], fa = (t) => ({ ex: 'shocked', mouth: 0.4, mouthO: 1, yaw: 0.9 * (t < t0 + 0.5 ? 0 : 1), browUp: 1 }), P = bust(AA, 'me', K.stand, t0, 800, 1300, 1300, { k: 0.9, speed: 1 });
-    X.shot(AA, t0, t1, { label: '6 teachers hear him yell (classroom)', cam: hcam(P, t0, t1, 330, 540, 640, 1.12), people: [], fore: C.fore([wear(P, CAST.teachA, fa)]) }); }
-  // ---------- 6b "and run in" : two teachers run down the hall ----------
+  const shaking = (side, z, th, o = {}) => { const P = man(A, 'me', o.clip || K.shake, o.t0 ?? 0, { at: pl(side.hx, z), k: o.k ?? 1, flip: side === LW, speed: o.speed ?? 1.15, shadow: true }), V = glued(mkV(side, z, th), P); return { P, V }; };
+  const mach = (V, st = {}) => U((g, t) => { V.shadow(g, t); V.draw(g, t, st); }, 0);
+  // ---------- 1 FRAME 0 (hall_b) : he shakes the machine ----------
+  { const t0 = 0, t1 = T[15], z = -1.7, fa = (t) => ({ ex: 'angry', mouth: 0.3 + 0.2 * max(0, sin(t * 12)), yaw: 0.7, tilt: 0.06 * sin(t * 10), eyeX: 3 }), { P, V } = shaking(LW, z, (t) => 0.05 * (1 + sin((t - 0.2) * 11)), { t0: t0 - 0.25 });
+    X.shot(A, t0, t1, { label: '1 frame 0: he shakes a vending machine', cam: hcam(P, t0, t1, 330, 560, 760, 1.12), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true, jig: 0.03 * sin(t * 22) }); }, t0) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
+  // ---------- 2 "and almost died" (er2_a) : the hospital bed, his leg in a big cast on pillows ----------
+  { const AA = 'er2_a', t0 = T[15], t1 = T[16], fa = (t) => ({ ex: sin(t * 5) > 0.2 ? 'scared' : 'pain', mouth: 0.2, mouthO: 1, yaw: -0.35, tilt: -0.07 + 0.04 * sin(t * 4), eyeX: -2, eyeY: 1, browUp: 1 }), P = bust(AA, 'me', K.up, t0, 720, 1800, 1464, { trim: [22, 47], speed: 0.9, clipBelow: 2350, mv: par(t0, t1, 12) });
+    X.shot(AA, t0, t1, { label: '2 almost died: in a hospital bed, leg in a cast', cam: hcam(P, t0, t1, 330, 600, 620, 1.1), people: [], fore: [...C.fore([wear(P, CAST.hero, fa)], [F((g, t) => { const s = 1 + 0.02 * sin(t * 7); g.save(); g.translate(1010, 2420); g.rotate(-0.42); for (const [c, lw] of [[INK, 12], ['#F7F7FB', 0]]) { rr(g, -330 * s, -80, 660 * s, 160, 70, c, 0); } rr(g, -330 * s, -80, 660 * s, 160, 70, '#F7F7FB', 9); g.strokeStyle = 'rgba(120,130,170,0.35)'; g.lineWidth = 6; for (const x of [-190, -60, 70, 200]) { g.beginPath(); g.moveTo(x, -78); g.lineTo(x + 18, 78); g.stroke(); } el(g, 350, 8, 70, 64, 0, '#E9C9A5', 8); g.restore(); }), layer(AA, 'blanket'), layer(AA, 'rails')])] }); }
+  // ---------- 3 "Here's why." (hall_b) : calm, he walks up to the machine ----------
+  { const t0 = T[16], t1 = T[2], z = -2.6, V = mkV(LW, z, () => 0)(null), fa = () => ({ ex: 'calm', mouth: 0.05, yaw: 0.8 }), P = man(A, 'me', K.walk, t0, { at: pl(1.3, z), k: 0.85, flip: true, travel: true, speed: 1.0, shadow: true });
+    X.shot(A, t0, t1, { label: '3 here is why: he walks up to the machine', cam: cam(t0, t1, [700, 1850, 0.8], [690, 1840, 0.86]), people: [], so: { under: mach(V, { stuck: true }) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
+  // ---------- 4 "His snack gets stuck, and he's out of change" : the window, then the red display ----------
+  { const t0 = T[2], t1 = T[3], tr = W9(2, 'out', 5.2) - 0.1, th = (t) => 0.012 * sin((t - t0) * 13) * exp(-(t - t0) * 1.2), V = VM(A, { p3: [0.0, 0, -1.4], yaw: PI / 2, th });
+    X.shot(A, t0, t1, { label: '4 his snack is stuck; out of change (display red)', cam: X.KC(t0, [[t0, 740, 2300, 1.55], [tr, 760, 2290, 1.7, (u) => ss(u)], [t1, 900, 2260, 2.0, (u) => ss(u)]]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true, jig: 0.07 * sin((t - t0) * 17) * exp(-(t - t0) * 0.7), red: t > tr && sin((t - tr) * 11) > -0.2 });
+      const d = t - tr; if (d > 0) { const c = V.fq(t, 0.27, 0.46, 0.1), fy = V.Pj(t, 0.3, 0, 0)[1], [x, y] = flight(c[0], c[1], 90, -250, d, fy + 10, 3200), pp = V.Pj(t, 0, 0, 0)[2]; g.save(); g.translate(x, y); g.scale(1, 0.75 + 0.25 * abs(cos(d * 16))); el(g, 0, 0, 0.045 * pp, 0.045 * pp, 0, '#F2C24B', 5); el(g, 0, 0, 0.026 * pp, 0.026 * pp, 0, null, 3, '#B8862B'); g.restore(); } }, t0) }, fore: [] }); }
+  // ---------- 5 "So he grabs the sides" : close on him gripping the machine ----------
+  { const t0 = T[3], t1 = T[35], z = -1.5, fa = (t) => ({ ex: 'angry', mouth: 0.1, yaw: 0.8, tilt: 0.03 * sin(t * 9), eyeX: 3 }), { P, V } = shaking(LW, z, (t) => 0.02 * sin((t - t0) * 9), { t0: t0 - 0.2, speed: 1.0 });
+    X.shot(A, t0, t1, { label: '5 he grabs the sides', cam: hcam(P, t0, t1, 440, 700, 640, 1.1), people: [], so: { under: mach(V, { stuck: true }) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
+  // ---------- 6 "and shakes it hard" : floor level, the machine's back lifts off the tiles and slams ----------
+  { const t0 = T[35], t1 = T[4], z = -1.6, th = (t) => 0.075 * (1 + sin((t - t0) * 14)), fa = () => ({ ex: 'angry', mouth: 0.3, yaw: 0.7 }), { P, V } = shaking(LW, z, th, { t0: t0 - 0.2, speed: 1.3 }), b0 = V.Pj(t0, 0, 0, 0);
+    X.shot(A, t0, t1, { label: '6 shakes it hard (floor level: the machine bucks)', cam: cam(t0, t1, [b0[0] + 80, b0[1] - 330, 1.75], [b0[0] + 120, b0[1] - 320, 1.9]), people: [], so: { under: mach(V, { stuck: true, jig: 0.1 * sin(t0 * 25) }) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
+  // ---------- 7 "The heavy machine starts to tip" : the other wall, wide ----------
+  { const t0 = T[4], t1 = T[45], z = -2.2, fa = (t) => ({ ex: 'scared', mouth: 0.3, mouthO: 1, yaw: 0.8, browUp: 1, tilt: 0.04 * sin(t * 12), eyeX: 3 }), { P, V } = shaking(RW, z, thStory, { t0: t0 - 0.2, speed: 1.0 });
+    X.shot(A, t0, t1, { label: '7 the heavy machine starts to tip (other wall)', cam: cam(t0, t1, [900, 1960, 0.82], [880, 1940, 0.92]), people: [], so: { under: mach(V, { stuck: true }) }, fore: C.fore([wear(P, CAST.hero, fa)]) }); }
+  // ---------- 8 "toward him" : through his eyes, the machine leans over the camera ----------
+  { const t0 = T[45], t1 = T[5], V = VM(A, { p3: [0.1, 0, -1.2], yaw: PI / 2, th: (t) => thStory(t) * 1.15 });
+    X.shot(A, t0, t1, { label: '8 toward him: the machine leans over us', cam: cam(t0, t1, [800, 2350, 1.0], [800, 2300, 1.25]), people: [], so: { under: mach(V, { stuck: true }) }, fore: [] }); X.shake(t1 - 0.12, 14, 0.12); }
+  // ---------- 9 "It crashes down" : he lets go, trips, the machine lands on his legs ----------
+  { const t0 = T[5], t1 = T[55], z = -1.7, V = mkV(LW, z, thStory)(null), tF = tLand - 0.95, fa = (t) => ({ ex: t < tLand ? 'shocked' : 'pain', mouth: 0.6, mouthO: 1, yaw: 0.6, browUp: 1 }), P = man(A, 'me', K.fall, tF, { at: pl(LW.hx, z), k: 0.9, trim: [6, 50], speed: 1.5, shadow: true }), hit = V.Pj(tLand, 0, 0, 0);
+    X.shot(A, t0, t1, { label: '9 it crashes down on his legs', cam: cam(t0, t1, [880, 2050, 0.75], [900, 2040, 0.8]), people: [], so: { under: U((g, t) => { V.shadow(g, t); }, t0) }, fore: [...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { V.draw(g, t, { broken: t >= tLand, gone: t >= tLand ? 0.8 : 0, stuck: t < tLand }); const d = t - tLand; dust(g, hit[0] + 300, hit[1], d); if (d >= 0) glass(g, hit[0] + 380, hit[1] - 160, d, { n: 50, seed: 8, dir: -PI / 2, wide: 3.4, v: 900, s: 56, g: 2600, floor: hit[1] + 20 }); })] }); X.shake(tLand, 70, 0.45); }
+  // ---------- 10 "and pins his leg to the floor" (a second corridor): the corner of the machine on his shin ----------
+  { const t0 = T[55], t1 = T[6], z = -1.5, V = VM(H2, { p3: X.proj(H2, [-0.45, 0, z]).length ? [-0.45, 0, z] : [0, 0, z], yaw: PI - 0.15, th: () => 1.42, sticker: true }), fa = (t) => ({ ex: 'pain', mouth: 0.7, mouthO: 1, yaw: 0.6, tilt: 0.06 * sin(t * 13), browUp: 1 }), P = man(H2, 'me', K.fall, t0 - 1.45, { at: plh(0.3, z), k: 0.9, trim: [6, 55], speed: 1.5, shadow: true }), c0 = V.Pj(t0, 0, V.H, 0);
+    X.shot(H2, t0, t1, { label: '10 pinned: the corner of the machine on his leg', cam: cam(t0, t1, [c0[0] + 220, c0[1] - 60, 1.35], [c0[0] + 260, c0[1] - 70, 1.5]), people: [], so: { under: U((g, t) => { V.shadow(g, t); }, t0) }, fore: [...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { V.draw(g, t, { broken: true, gone: 0.8 }); })] }); }
+  // ---------- 11 "Teachers hear him yell" (class_a) ----------
+  { const AA = 'class_a', t0 = T[6], t1 = T[65], fa = (t) => ({ ex: 'shocked', mouth: 0.4, mouthO: 1, yaw: t < t0 + 0.5 ? 0 : 0.9, browUp: 1 }), P = bust(AA, 'me', K.stand, t0, 800, 1300, 1300, { k: 0.9, speed: 1 });
+    X.shot(AA, t0, t1, { label: '11 teachers hear him yell (classroom)', cam: hcam(P, t0, t1, 330, 540, 640, 1.12), people: [], fore: C.fore([wear(P, CAST.teachA, fa)]) }); }
+  // ---------- 12 "and run in" (hall_b) : two teachers run down the hall ----------
   { const t0 = T[65], t1 = T[7], fa = () => ({ ex: 'angry', mouth: 0.3, yaw: 0.9 }), P1 = man(A, 'a', K.run, t0, { at: pl(0.9, -2.2), k: 0.9, flip: true, travel: true, speed: 1.15, shadow: true }), P2 = man(A, 'b', K.run, t0 - 0.2, { at: pl(1.9, -2.5), k: 0.88, flip: true, travel: true, speed: 1.05, shadow: true }), V = mkV(LW, -1.7, () => 1.42)(null);
-    X.shot(A, t0, t1, { label: '6b and run in', cam: cam(t0, t1, [820, 1900, 0.8], [700, 1890, 0.9]), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { broken: true, gone: 0.8 }); }, t0) }, fore: C.fore([wear(P2, CAST.teachB, fa), wear(P1, CAST.teachA, fa)]) }); }
-  // ---------- 7 "They lift it off" ----------
-  { const t0 = T[7], t1 = T[75], z = -1.7, fa = (t) => ({ ex: 'angry', mouth: 0.4, yaw: 0.8 }), P = man(A, 'a', K.lift, t0, { at: pl(-1.3, z), k: 0.9, speed: 1, shadow: true }), Q = man(A, 'b', K.lift, t0, { at: pl(-0.2, z - 0.2), k: 0.88, flip: true, speed: 1, shadow: true }), V = mkV(LW, z, thLift)(null), hp = P.handAt(t0 + 0.3, 'R'), fh = (t) => ({ ex: 'pain', mouth: 0.5, mouthO: 1, yaw: 0.5 }), H = man(A, 'me', K.lie, t0, { at: pl(LW.hx + 0.9, z), k: 0.85, flip: true, shadow: true });
-    X.shot(A, t0, t1, { label: '7 they lift it off', cam: cam(t0, t1, [760, 2030, 0.8], [780, 2010, 0.88]), people: [], so: { under: U((g, t) => { V.shadow(g, t); }, t0) }, fore: [...C.fore([wear(H, CAST.hero, fh)]), F((g, t) => V.draw(g, t, { broken: true, gone: 0.8 })), ...C.fore([wear(P, CAST.teachA, fa), wear(Q, CAST.teachB, fa)])] }); }
-  // ---------- the rest is built with the clips that are ready; see the next section ----------
-  for (const a of ANG) regPlate(a, () => {});
+    X.shot(A, t0, t1, { label: '12 and run in', cam: cam(t0, t1, [820, 1900, 0.8], [700, 1890, 0.9]), people: [], so: { under: mach(V, { broken: true, gone: 0.8 }) }, fore: C.fore([wear(P2, CAST.teachB, fa), wear(P1, CAST.teachA, fa)]) }); }
+  // ---------- 13 "They lift it off" : the slab rises off his legs; his face ----------
+  { const t0 = T[7], t1 = T[75], z = -1.7, V = mkV(LW, z, thLift)(null), fh = (t) => ({ ex: t < t0 + 1.0 ? 'pain' : 'sad', mouth: 0.4, mouthO: 1, yaw: 0.6, browUp: 1 }), H = man(A, 'me', K.fall, t0 - 2.2, { at: pl(LW.hx, z), k: 0.9, trim: [30, 55], speed: 1, shadow: true }), c0 = V.Pj(t0, 0, V.H, 0);
+    X.shot(A, t0, t1, { label: '13 they lift it off (it rises off his legs)', cam: cam(t0, t1, [c0[0] + 360, c0[1] + 40, 1.0], [c0[0] + 380, c0[1] + 20, 1.1]), people: [], so: { under: U((g, t) => { V.shadow(g, t); }, t0) }, fore: [...C.fore([wear(H, CAST.hero, fh)]), F((g, t) => V.draw(g, t, { broken: true, gone: 0.8 }))] }); }
+  // ---------- wheelchair (drawn around the seated hero; he rolls on it) ----------
+  const chair = (P, t, d = 1) => { const [hx, hy] = P.headAt(t), M = P.M(t), [mx, my] = P.mv(t), x = hx + mx - 0.05 * M * d, y = hy + my + 0.92 * M; return { x, y, M, d }; };
+  const chairBack = (g, c, t, spin) => { const { x, y, M, d } = c; g.save(); g.translate(x, y); g.lineCap = 'round'; for (const [col, lw] of [[INK, 17], ['#7C879E', 9]]) { g.strokeStyle = col; g.lineWidth = lw; g.beginPath(); g.moveTo(-0.28 * M * d, -0.55 * M); g.lineTo(-0.3 * M * d, 0.02 * M); g.stroke(); g.beginPath(); g.moveTo(-0.3 * M * d, -0.55 * M); g.lineTo(-0.52 * M * d, -0.62 * M); g.stroke(); } rr(g, -0.34 * M, -0.52 * M, 0.1 * M, 0.5 * M, 12, '#2E3B5A', 6); g.restore(); };
+  const chairFront = (g, c, t, spin) => { const { x, y, M, d } = c, wr = 0.3 * M; g.save(); g.translate(x, y); rr(g, -0.32 * M, 0, 0.62 * M, 0.08 * M, 10, '#2E3B5A', 6); g.translate(-0.05 * M * d, 0.34 * M); el(g, 0, 0, wr, wr, 0, null, 15, INK); el(g, 0, 0, wr, wr, 0, null, 7, '#8E99B0'); g.strokeStyle = '#8E99B0'; g.lineWidth = 4; for (let i = 0; i < 6; i++) { const a = spin + i * PI / 3; g.beginPath(); g.moveTo(0, 0); g.lineTo(wr * cos(a), wr * sin(a)); g.stroke(); } g.restore(); g.save(); g.translate(x + 0.42 * M * d, y + 0.5 * M); el(g, 0, 0, 0.09 * M, 0.09 * M, 0, '#8E99B0', 8); g.restore(); };
+  const castLeg = (g, P, t, d = 1) => { const [hx, hy] = P.headAt(t), M = P.M(t), [mx, my] = P.mv(t), x = hx + mx + 0.45 * M * d, y = hy + my + 0.95 * M; g.save(); g.translate(x, y); g.rotate(0.28 * d); rr(g, -0.07 * M, -0.1 * M, 0.2 * M, 0.55 * M, 20, '#F7F7FB', 8); g.strokeStyle = 'rgba(120,130,170,0.4)'; g.lineWidth = 4; for (const k of [0.05, 0.2, 0.35]) { g.beginPath(); g.moveTo(-0.06 * M, k * M); g.lineTo(0.12 * M, (k + 0.03) * M); g.stroke(); } g.restore(); };
+  const bag = (g, x, y, s, a = 0) => { g.save(); g.translate(x, y); g.rotate(a); g.scale(s, s); poly(g, [[-50, -62], [50, -62], [58, 58], [-58, 58]], '#E8C23A', 7); poly(g, [[-52, -62], [52, -62], [52, -44], [-52, -44]], '#C99A1E', 6); el(g, 0, 4, 28, 24, 0, '#E0262E', 5); fitText(g, 'CHIPS', 0, 30, 90, 26, { col: INK }); g.restore(); };
+  // ---------- 14 "and paramedics rush him out with a broken leg" (hosp_h) ----------
+  { const t0 = T[75] - 0.1, t1 = T[77], z = -1.8, v = 520, fa = () => ({ ex: 'pain', mouth: 0.3, mouthO: 1, yaw: 0.9 }), fb = () => ({ ex: 'angry', mouth: 0.2, yaw: 0.9 }), P = man(H2, 'me', K.sit, t0, { at: plh(-1.4, z), k: 0.9, speed: 0.01, flip: false, shadow: true, mv: (t) => [(t - t0) * v, 0] }), D = man(H2, 'a', K.walk, t0, { at: plh(-2.7, z), k: 0.9, travel: false, flip: false, speed: 2.3, shadow: true, mv: (t) => [(t - t0) * v, 0] });
+    X.shot(H2, t0, t1, { label: '14 paramedics rush him out (wheelchair)', cam: X.KC(t0, [[t0, ...plh(-0.4, z).slice(0, 2), 0.9], [t1, ...plh(1.3, z).slice(0, 2), 0.95]]), people: [], fore: [...C.fore([wear(D, CAST.medA, fb)]), F((g, t) => chairBack(g, chair(P, t), t, 0)), ...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { const c = chair(P, t); chairFront(g, c, t, (t - t0) * 9); castLeg(g, P, t); })] }); }
+  // ---------- 15 "the doctor says machines like this have killed people" (er2_b) ----------
+  { const A = 'er2_b', t0 = T[8], t1 = T[85], hp = pt(A, 'head'), hq = ppm(A, 'head'), dp = pt(A, 'doc'), dq = ppm(A, 'doc'), fa = (t) => ({ ex: 'scared', mouth: 0.1, yaw: -0.3, tilt: 0.04 * sin(t * 5), browUp: 1 }), fd = (t) => ({ ex: 'calm', mouth: 0.4 + 0.3 * max(0, sin(t * 11)), yaw: 0.6, tilt: 0.03 * sin(t * 4) }), P = bust(A, 'me', K.bed, t0, hp[0], hp[1], hq, { k: 0.95, speed: 1, neckOver: true }), D = man(A, 'd', K.docx, t0, { at: [dp[0], dp[1], dq], k: 0.95, speed: 1, shadow: true });
+    X.shot(A, t0, t1, { label: '15 the doctor tells him (er2_b)', cam: cam(t0, t1, [760, 1380, 0.9], [790, 1400, 1.02]), people: [], fore: C.fore([wear(P, CAST.hero, fa, { k: HK }), wear(D, CAST.doc, fd, { k: 1.5 })]) }); }
+  // ---------- 16 "...which is why they have warning labels." [board] ----------
+  { const t0 = T[85], t1 = T[9], L = t1 - t0, tl = T[87];
+    const board = (g, u) => { const t = t0 + u * L; const G = g.createRadialGradient(540, 900, 80, 540, 900, 1300); G.addColorStop(0, '#FFE46A'); G.addColorStop(1, '#C98A0E'); g.fillStyle = G; g.fillRect(-60, -60, 1200, 2040);
+      const k = out3((t - t0) / 0.35), s = popAt(t, tl, 0.3); g.save(); g.translate(540, 760); g.scale(k, k); poly(g, [[0, -330], [380, 330], [-380, 330]], '#FFFFFF', 26); poly(g, [[0, -250], [300, 280], [-300, 280]], '#FFD11F', 14);
+      g.save(); g.translate(-40, 80); el(g, -60, -70, 38, 38, 0, '#3B2A1A', 8); rr(g, -86, -34, 54, 120, 18, '#E24A4A', 8); g.restore(); g.save(); g.translate(90, 70); g.rotate(0.5 + 0.04 * sin(t * 10)); rr(g, -60, -150, 120, 290, 10, '#D32A2A', 8); rr(g, -40, -120, 80, 120, 6, '#2A2E3C', 5); g.restore(); g.restore();
+      g.save(); g.translate(540, 1280); g.scale(max(0.01, s), max(0.01, s)); g.rotate(-0.05); rr(g, -420, -120, 840, 240, 28, '#D32A2A', 12); fitText(g, 'WARNING:', 0, -42, 760, 90, { col: '#FFFFFF' }); fitText(g, 'DO NOT TILT', 0, 52, 760, 100, { col: '#FFFFFF' }); g.restore(); };
+    X.board(board, t0, t1, { label: '16 board: the warning label', bg: '#C98A0E', cam: X.KC(t0, [[t0, 540, 930, 1.0], [t1, 560, 960, 1.1, (u) => u]], false) }); }
+  // ---------- 17 "Before he goes home" (hosp_h) : wheelchair rolling to the exit, doctor beside ----------
+  { const t0 = T[9], t1 = T[95], z = -1.6, v = 260, fa = () => ({ ex: 'calm', mouth: 0.05, yaw: 0.9 }), fb = () => ({ ex: 'calm', mouth: 0.1, yaw: 0.9 }), P = man(H2, 'me', K.sit, t0, { at: plh(-1.6, z), k: 0.9, speed: 0.01, shadow: true, mv: (t) => [(t - t0) * v, 0] }), D = man(H2, 'd', K.walk, t0, { at: plh(-0.7, z - 0.4), k: 0.95, speed: 1.3, shadow: true, mv: (t) => [(t - t0) * v, 0] });
+    X.shot(H2, t0, t1, { label: '17 before he goes home (wheelchair out)', cam: X.KC(t0, [[t0, ...plh(-0.8, z).slice(0, 2), 0.85], [t1, ...plh(0.4, z).slice(0, 2), 0.92]]), people: [], fore: [...C.fore([wear(D, CAST.doc, fb, { k: 1.5 })]), F((g, t) => chairBack(g, chair(P, t), t, 0)), ...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { chairFront(g, chair(P, t), t, (t - t0) * 4); castLeg(g, P, t); })] }); }
+  // ---------- 18 "the doctor hands him a bag of chips" : the hand-over ----------
+  { const t0 = T[95], t1 = T[97], pp = 700, fa = () => ({ ex: 'shocked', mouth: 0.1, yaw: -0.6, browUp: 1 }), fd = () => ({ ex: 'calm', mouth: 0.1, yaw: 0.6 }), D = man(H2, 'd', K.over, t0, { at: [420, 1200, pp], k: 0.95, trim: [8, 25], loop: false, speed: 1.7, shadow: true }), dh = D.handAt(t0 + 0.75), hh = man(H2, 'me', 'g_catch_34_k13', t0, { at: [1100, 1285, pp], flip: true, trim: [7, 14], loop: false, speed: 0.9 }).handAt(t0 + 0.75), P = man(H2, 'me', 'g_catch_34_k13', t0, { at: [1100 + dh[0] + 0.17 * pp - hh[0], 1285, pp], flip: true, trim: [7, 14], loop: false, speed: 0.9, shadow: true });
+    X.shot(H2, t0, t1, { label: '18 the doctor hands him the chips', cam: cam(t0, t1, [820, 1000, 1.0], [800, 1010, 1.1]), people: [], fore: [...C.fore([wear(D, CAST.doc, fd, { k: 1.5 }), wear(P, CAST.hero, fa)]), F((g, t) => { const a = D.handAt(t), b = P.handAt(t, 'R'), u = cl((t - t0 - 0.3) / 0.5), x = lerp(a[0], b[0], u), y = lerp(a[1], b[1], u) - 28 * sin(u * PI); bag(g, x, y, 0.9); })] }); }
+  // ---------- 19 ENDING : the hospital machine behind him (blue, a bag stuck, a paper sign) ----------
+  { const t0 = T[97], t1 = END, z = -2.2, V = VM(H2, { p3: [0.6, 0, z], yaw: PI - 0.15, th: () => 0, pal: { front: '#2B6CC4', side: '#1F4F96', top: '#4B8BE0', back: '#163A70' }, paper: true }), fa = (t) => ({ ex: 'calm', mouth: 0, yaw: 0.2, tilt: 0.02, eyeX: 0 }), P = bust(H2, 'me', K.stand, t0, 540, 1100, 1500, { k: 1.0, speed: 0.9 });
+    X.shot(H2, t0, t1, { label: '19 ending: a bag of chips, and the hospital machine says do not shake', cam: hcam(P, t0, t1, 320, 540, 840, 1.1), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true }); }, t0) }, fore: [...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { const h = P.handAt(t, 'R'); bag(g, h[0], h[1] - 20, 1.1, 0.04 * sin(t * 3)); })] }); }
   X.caps({ em: ['vending', 'died', 'stuck', 'shakes', 'tip', 'crashes', 'pins', 'lift', 'broken', 'killed', 'warning', 'labels', 'chips'], yAt: () => 1500 });
   X.S.sort((a, b) => a.t0 - b.t0);
-  return X.done({ music: { t0: 0, t1: T[75] } });
+  return X.done({ music: { t0: 0, t1: T[97] } });
 }
