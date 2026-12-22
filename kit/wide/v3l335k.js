@@ -30,7 +30,7 @@ const ANG = ['living_a_party', 'er2_a', 'hall_b', 'living_c_party', 'living_b_pa
 const X = await S0('s335-breathed-helium', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
-const K = { drink: 's_drink_34_k13', laugh: 'g_laugh_34_k13', walk: 's_walk_side_k13', fall: 's_lie_floor_34_k13', lie: 's_lie_floor_34_k13', sitbed: 's_sit_up_bed_front_k13', hhead: 's_hands_work_34_k13', awake: 's_lie_awake_34_k13', flaugh: 'g_laugh_34_k13', fphone: 'g_hands_head_front_k13', fwalk: 'g_walk_side_k13', fhold: 'g_hold_up_front_k13', docx: 'dr_doc_exam_34_k13', frun: 'g_run_side_k13' };
+const K = { drink: 's_drink_34_k13', laugh: 'g_laugh_34_k13', walk: 's_walk_side_k13', fall: 's_faint_side_k13', lie: 's_lie_floor_34_k13', sitbed: 's_sit_up_bed_front_k13', hhead: 's_stand_34_k13', awake: 's_lie_awake_34_k13', flaugh: 'g_laugh_34_k13', fphone: 'g_hands_head_front_k13', fwalk: 'g_walk_side_k13', fhold: 'g_hold_up_front_k13', docx: 'dr_doc_exam_34_k13', frun: 'g_run_side_k13' };
 const SLIM = Object.values(K).every((n) => n.endsWith('_k13'));
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 let HOLD = null; if (SLIM) { await loadRegions(C, IDS.filter((id) => C.meta(id).region)); HOLD = (await import('../lib/hold.js')).HOLD; }
@@ -138,10 +138,10 @@ export default function spec() {
   { const A = 'living_b_party', t0 = T[11], t1 = T[12], P = man(A, 'me', K.hhead, t0, { at: [760, 2650], H: 1900, speed: 1.1, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'scared', mouth: 0.15, yaw: 0.5, tilt: 0.1 * sin(t * 5), eyeX: 2 * sin(t * 7) }); slide(11);
     X.shot(A, t0, t1, { label: '5b dizzy', cam: hcam(P, t0, t1, 350, 540, 640, 1.1), people: [], fore: [...C.fore([wear(P, CAST.hero, fa)], [layer(A, 'couch', fgx(t0, t1, FA))]), F((g, t) => { const [x, y, r] = P.headAt(t); dizzy(g, x + par(t0, t1, PA)(t)[0], y, r, t); })] }); }
   // ---------- 6a "Her eyes roll back, and she faints" (living_v_party): she tips and falls ----------
-  { const A = 'living_v_party', t0 = T[12], t1 = T[13], P = man(A, 'me', K.fall, t0, { at: [560, 2620], H: 1500, speed: 1.5, trim: [0, 37], loop: false }), fa = (t) => ({ ex: 'tired', mouth: 0.1, yaw: 0.95, tilt: -0.2 * ss((t - t0) / 0.8), blink: 1 }); slide(12);
+  { const A = 'living_v_party', t0 = T[12], t1 = T[13], P = man(A, 'me', K.fall, t0, { at: [560, 2620], H: 1500, speed: 1.3, trim: [0, 33], loop: false }), fa = (t) => ({ ex: 'tired', mouth: 0.1, yaw: 0.95, tilt: -0.2 * ss((t - t0) / 0.8), blink: 1 }); slide(12);
     X.shot(A, t0, t1, { label: '6a her eyes roll back, she tips over', cam: X.KC(t0, [[t0, 700, 1900, 0.75], [t1, 860, 1960, 0.84]]), people: [], fore: C.fore([wear(P, CAST.hero, fa)]) }); }
   // ---------- 6b "onto the floor." (living_a_party): flat on the floor, the balloon bobs down ----------
-  { const A = 'living_a_party', t0 = T[13], t1 = T[14], P = man(A, 'me', K.fall, t0 - 1.1, { at: [720, 2500], H: 1500, speed: 1.5, trim: [10, 55], loop: false, flip: true }), fa = () => ({ ex: 'tired', mouth: 0.05, yaw: 0.95, blink: 1 }); slide(13);
+  { const A = 'living_a_party', t0 = T[13], t1 = T[14], P = man(A, 'me', K.fall, t0, { at: [720, 2600], H: 1500, speed: 1.0, trim: [26, 33], loop: false, flip: true }), fa = () => ({ ex: 'tired', mouth: 0.05, yaw: 0.95, blink: 1 }); slide(13);
     X.shot(A, t0, t1, { label: '6b she lies on the floor (the balloon drifts down)', cam: X.KC(t0, [[t0, 700, 2250, 1.0], [t1, 760, 2250, 1.1]]), people: [], fore: [...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { const d = t - t0; balloonAt(g, 760 + 60 * sin(d * 3), lerp(1500, 2050, ss(d / 1.2)) + 16 * sin(d * 5), 110, '#2F7BFF', 0.2 * sin(d * 4)); })] }); }
   // ---------- 7a "Her friends call nine-one-one," (living_c_party): friend on the phone, she lies behind ----------
   { const A = 'living_c_party', t0 = T[14], t1 = T[15], P = man(A, 'fa', K.fphone, t0, { at: [1060, 2700], H: 1800, speed: 1.0, flip: true, mv: par(t0, t1, PA) }), Q = man(A, 'me', K.lie, t0, { at: [480, 2750], H: 1500, speed: 1.0 }), fa = (t) => ({ ex: 'scared', mouth: 0.3 + 0.3 * max(0, sin(t * 12)), yaw: 0.5, browUp: 1 }), fb = () => ({ ex: 'tired', mouth: 0.05, yaw: 0.5, blink: 1 }); slide(14);
