@@ -30,6 +30,7 @@ jobs:
           sparse-checkout: |
             k8
             kit/lib
+            kit/wide
       - name: Cache Blender
         id: blcache
         uses: actions/cache@v4
