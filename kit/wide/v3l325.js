@@ -36,7 +36,7 @@ export default function spec() {
   const A3 = 'bath_m', g3 = C.person(A3, { id: 'hero', at: 'mirFeet', acts: [[c3, CL.G_mirror]] });
   const swell = (P, t0) => (g, tl, v, t) => { const k = ss2((t - t0 - 0.4) / 0.9); if (k <= 0) return; const [hx, hy, r] = P.headAt(t), x = hx + 0.42 * r, y = hy + 0.74 * r, s = r * 0.32 * k;
     g.save(); const gr = g.createRadialGradient(x - 0.3 * s, y - 0.35 * s, 0.1 * s, x, y, s); gr.addColorStop(0, '#684229'); gr.addColorStop(1, '#593722'); g.fillStyle = gr; g.beginPath(); g.arc(x, y, s, 0, 7); g.fill();
-    g.strokeStyle = '#120e18'; g.lineWidth = 0.035 * r; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, s, -1.1, 1.5); g.stroke(); g.fillStyle = `rgba(255,90,70,${0.22 * k})`; g.beginPath(); g.arc(x, y, 0.75 * s, 0, 7); g.fill(); g.restore(); };
+    g.strokeStyle = '#120e18'; g.lineWidth = 0.035 * r; g.lineCap = 'round'; g.beginPath(); g.arc(x, y, s, -1.1, 1.5); g.stroke(); g.fillStyle = `rgba(255,90,70,${0.1 * k})`; g.beginPath(); g.arc(x, y, 0.75 * s, 0, 7); g.fill(); g.restore(); };
   X.shot(A3, c3, c4, { label: '3 days later his cheek swells up like a baseball (bathroom mirror: one cheek puffs out)', cam: camOn(g3, c3, c4, 420, { dy: 1.2, k: 1.08 }), people: [], fore: [...C.fore([g3], [layer(A3, 'vanity')]), swell(g3, c3)] });
   // ---------- 4 [board] "The infection is spreading from the tooth into his jaw and neck." ----------
   X.board(B.toothBoard, c4, c5, { label: '4 board: a jaw cutaway, the infection glow spreads from the tooth into the jaw, then the neck', bg: '#2A0E1A', diagram: true, o: { jawAt: w(4, 'jaw') - c4 - 0.3, neckAt: w(4, 'neck') - c4 - 0.3 }, cam: X.KC(c4, [[c4, 540, 960, 1.0], [c5, 540, 990, 1.06]], false) });
