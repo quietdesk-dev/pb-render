@@ -6,6 +6,7 @@
 import { drawReal } from './real.js';
 import { INK } from './boards.js';
 import { COLLAR } from './hybridcollars.js';   // per clip frame: collar - head bone (clip px), made by hybridpeek.collars()
+import { body13 } from './hybridbody13.js';   // K13: clips with a region map (clip.json region: 1)
 import { flatShirt } from './hybridflat.js';   // K12: the flat clothes look (opt-in: useHybrid(C, { flat: true }))
 const { max, min, hypot, atan2, sin, cos, PI, abs, round } = Math;
 const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), rgb = (a) => `rgb(${a.map((v) => max(0, min(255, round(v)))).join(',')})`;
@@ -22,6 +23,7 @@ const SM = {}; const smooth = (id, m) => { if (SM[id]) return SM[id]; const a = 
   return (SM[id] = b.map((_, i) => [0, 1].map((j) => W.reduce((t, w, q) => t + w * bt(i + q - 3)[j], 0) / 24 * (front && j === 0 ? 0 : 1)))); };
 function process(im, id, k, m, C, sprite) {
   const key = `${id}:${k}:${C._handOnly ? 1 : 0}:${C.top}:${C.skin}:${sprite ? 1 : 0}${C._flat ? ':flat' + C._nw : ''}`; if (BODY[key]) return BODY[key];
+  if (m.region && C._flat) { const ks = Object.keys(BODY); if (ks.length > 14) delete BODY[ks[0]]; return (BODY[key] = body13(im, id, k, m, C, sprite, RAWO)); }
   const w = im.naturalWidth, h = im.naturalHeight, cv = new OffscreenCanvas(w, h), g = cv.getContext('2d', { willReadFrequently: true }); RAWO.call(g, im, 0, 0);
   const D = g.getImageData(0, 0, w, h), d = D.data, fr = m.frames[k], [cx, cy, r] = fr._head0 || fr.head, M = m.pxPerM, doc = DOC(id), ff = FF(id), hands = Object.entries(fr.hands || {}).filter((e) => e[1]);
   const sk = hex(C.skin), top = hex(C.top), pants = hex(C.pants || '#2A2E5A');
