@@ -12,7 +12,7 @@ from k8lib import log, ARGS
 FPS = 15; PART = ARGS.get('part', 'dog_walk_side'); UP = V((0, 0, 1)); TIMES = {}
 SPEC = {'dog_walk_side': ('Walk', 90, True, 'walk'), 'dog_run_side': ('Gallop', 90, True, 'run'), 'dog_lunge_34': ('Attack', 40, True, 'lunge'),
         'dog_idle_34': ('Idle', 40, True, 'idle'),
-        'dog_sniff_34': ('Idle', 40, True, 'sniff'), 'dog_sleep_34': ('Death', 40, True, 'sleep')}   # K15
+        'dog_sniff_34': ('Idle', 40, True, 'sniff'), 'dog_sleep_34': ('Death', 40, True, 'sleep'), 'dog_up_34': ('Idle', 40, True, 'up')}   # K15
 ACT, ANGD, LOOP, ACTION = SPEC[PART]
 PPM = float(ARGS.get('ppm', '1100')); H_TARGET = float(ARGS.get('dog_h', '0.74'))   # head-top height of a medium mixed breed
 COL = {'Main': '#C98B42', 'Main_Light': '#F2DFBF', 'Black': '#2A1E18', 'Eyes_White': '#F3F2EE', 'Eyes_Pupil': '#3A2414', 'Eyes_Black': '#0E0B0B'}
@@ -48,11 +48,29 @@ def turn(n, deg):   # K15: a bone about the dog's left-right axis on top of the 
     pb = arm.pose.bones[n]; M = arm.matrix_world @ pb.matrix; q = M.translation.copy(); pb.matrix = arm.matrix_world.inverted() @ (Matrix.Translation(q) @ Matrix.Rotation(math.radians(deg), 4, Lf) @ Matrix.Translation(-q) @ M); bpy.context.view_layer.update()
 
 
+def swing(n, deg, ax):
+    pb = arm.pose.bones[n]; M = arm.matrix_world @ pb.matrix; q = M.translation.copy(); pb.matrix = arm.matrix_world.inverted() @ (Matrix.Translation(q) @ Matrix.Rotation(math.radians(deg), 4, ax) @ Matrix.Translation(-q) @ M); bpy.context.view_layer.update()
+
+
+def stand_up(t):   # K15 dog_up: on the hind legs, front paws forward, the head level and nodding, the tail wagging
+    P = arm.pose.bones; k = 2 * math.pi * t / TA; n = max(1, round(TA / 0.5)); pair = [(f'IKFrontLeg.{x}', f'FrontLowerLeg.{x}') for x in 'LR'] + [(f'IKBackLeg.{x}', f'BackLowerLeg.{x}') for x in 'LR']; rel = [P[b].matrix.inverted() @ P[a].matrix for a, b in pair]
+    pitch = 60 + 2.0 * math.sin(k * n); turn('Body', -pitch)
+    for x, d in (('L', 6), ('R', -6)): turn(f'BackShoulder.{x}', pitch - 8 + d)
+    for x, d in (('L', 1), ('R', -1)): turn(f'FrontUpperLeg.{x}', -14 + 8 * d * math.sin(k * n))
+    nod = max(0.0, math.sin(k * n)); turn('Neck1', 18); turn('Neck2', 12); turn('Head', 16 + 9 * nod)
+    swing('Tail1', 24 * math.sin(k * n * 2), UP); swing('Tail2', 14 * math.sin(k * n * 2 - 0.6), UP)
+    for (a, b), r in zip(pair, rel): P[a].matrix = P[b].matrix @ r
+    bpy.context.view_layer.update()
+
+
 def at(t):
     if ASLEEP:
         sc.frame_set(int(f1)); bpy.context.view_layer.update(); br = 0.5 - 0.5 * math.cos(2 * math.pi * t / SLEEP_T); ROOT.scale.z = SZ * (1 + 0.035 * br); bpy.context.view_layer.update(); return
+    if ACTION == 'up':
+        for pb in arm.pose.bones: pb.matrix_basis = Matrix()
     f = f0 + (t % TA) * fpsi if LOOP else f0 + min(t, TA) * fpsi
     sc.frame_set(int(f), subframe=f - int(f)); bpy.context.view_layer.update()
+    if ACTION == 'up' and 'Lf' in globals(): stand_up(t)
     if ACTION == 'sniff' and 'Lf' in globals():
         k = 2 * math.pi * t / TA; b = max(0.0, math.sin(k * 6)) * (0.5 + 0.5 * math.sin(k)); turn('Neck1', -14); turn('Neck2', -7); turn('Head', 8 - 7 * b)
 
@@ -81,6 +99,7 @@ ROOT.rotation_euler.z += want - cur; bpy.context.view_layer.update(); at(0.0)
 vs = verts(); zmin = min(v.z for v in vs); ROOT.location.z -= zmin; bpy.context.view_layer.update()
 F = V((math.sin(want), -math.cos(want), 0)); Lf = V((math.cos(want), math.sin(want), 0))
 if ACTION == 'sleep': SZ = ROOT.scale.z; ASLEEP = True; at(0.0); ROOT.location.z -= min(v.z for v in verts()); bpy.context.view_layer.update()
+if ACTION == 'up': at(0.0); ROOT.location.z -= min(v.z for v in verts()); bpy.context.view_layer.update()
 N = round(SLEEP_T * FPS) if ACTION == 'sleep' else max(8, round(TA * FPS)) if LOOP else round(TA * FPS)
 foot = {'L': 'FrontLowerLeg.L', 'R': 'FrontLowerLeg.R'}
 

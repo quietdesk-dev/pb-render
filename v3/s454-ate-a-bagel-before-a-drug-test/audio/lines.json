@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s454_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a bagel and lost his job. Here's why.",
+  "file": "audio/s454_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s454_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way to his new job, he eats a poppy seed bagel.",
+  "file": "audio/s454_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s454_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First, the boss hands him a cup for a drug test.",
+  "file": "audio/s454_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s454_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some strong drugs come from the same plant as poppy seeds.",
+  "file": "audio/s454_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s454_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Tiny bits stay on the seeds, and the test finds them.",
+  "file": "audio/s454_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s454_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two guards roll him out to the street in his chair.",
+  "file": "audio/s454_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s454_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He swears it was the bagel, and nobody believes him.",
+  "file": "audio/s454_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s454_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, he takes the test again and passes.",
+  "file": "audio/s454_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s454_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On his first day back, the boss slowly slides the bagels away from him.",
+  "file": "audio/s454_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

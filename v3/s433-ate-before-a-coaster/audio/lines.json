@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s433_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate before a roller coaster and ruined everyone's day. Here's why.",
+  "file": "audio/s433_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s433_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He eats three chili dogs and gets in the front car.",
+  "file": "audio/s433_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s433_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The track twists until his eyes and inner ears disagree, and he feels sick.",
+  "file": "audio/s433_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s433_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His face goes white, then green.",
+  "file": "audio/s433_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s433_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Upside down at the top of the loop, all three chili dogs come back out.",
+  "file": "audio/s433_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s433_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The chili falls, and the train comes around the loop, under it.",
+  "file": "audio/s433_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s433_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It rains chili on every row.",
+  "file": "audio/s433_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s433_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After the ride, a worker lines them up and turns on the hose.",
+  "file": "audio/s433_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s433_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ride photo, twenty people are screaming, and one has an umbrella.",
+  "file": "audio/s433_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

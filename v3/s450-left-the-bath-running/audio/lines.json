@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s450_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ran a bath and ended up in his neighbor's apartment. Here's what happened.",
+  "file": "audio/s450_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s450_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He turns on the water, and his phone rings in the kitchen.",
+  "file": "audio/s450_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s450_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his best friend, and they talk for an hour.",
+  "file": "audio/s450_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s450_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tub runs over, and water soaks into the old floor.",
+  "file": "audio/s450_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s450_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A tub that full can weigh over three hundred pounds.",
+  "file": "audio/s450_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s450_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs back and climbs in to pull the plug.",
+  "file": "audio/s450_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s450_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The floor cracks, and he drops straight down, tub and all.",
+  "file": "audio/s450_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s450_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tub lands on the couch downstairs. His neighbor's playing a video game.",
+  "file": "audio/s450_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s450_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The neighbor hands him the other controller, and they finish the game.",
+  "file": "audio/s450_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

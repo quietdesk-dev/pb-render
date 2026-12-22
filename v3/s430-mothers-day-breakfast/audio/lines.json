@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s430_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy surprised his mom, and she moved to a hotel. Here's what happened.",
+  "file": "audio/s430_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s430_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's Mother's Day, so he makes pancakes and lights a candle.",
+  "file": "audio/s430_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s430_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He carries it upstairs on a wobbly tray.",
+  "file": "audio/s430_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s430_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom sits up and smiles, and then the dog smells the pancakes.",
+  "file": "audio/s430_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s430_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog jumps on the bed, and breakfast goes flying.",
+  "file": "audio/s430_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s430_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Syrup soaks the bed, coffee soaks mom, and the candle hits the curtain.",
+  "file": "audio/s430_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s430_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The curtain catches fire, so he sprays the hose through her window.",
+  "file": "audio/s430_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s430_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The fire's out, but pancakes are floating down the hallway.",
+  "file": "audio/s430_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s430_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She lies by the hotel pool and says it's the best Mother's Day ever.",
+  "file": "audio/s430_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
