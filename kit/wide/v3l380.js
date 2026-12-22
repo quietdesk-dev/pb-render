@@ -26,8 +26,8 @@ export default function spec() {
   const burn = (P, t0) => (g, tl, v, t) => { const [hx, hy, r] = P.headAt(t); B.burnMark(g, hx - 0.25 * r, hy, r, ss2((t - t0) / 0.3)); };
   const c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c7 = L0(7), c7b = w(7, 'urgent') - 0.05, c8 = L0(8), c9 = L0(9), c9b = w(9, 'every') - 0.1, tB = w(5, 'bursts') - 0.05, tFr = w(9, 'fridge') - 0.5;
   // ---------- 1 FRAME 0 "This guy microwaved an egg, and it went horribly wrong." (living_a): yolk bursts off his face, hands up ----------
-  const A1 = 'living_a', fl = pt(A1, 'floorFeet'), g1 = C.person(A1, { id: 'hero', at: [fl[0] - 100, fl[1] + 120], acts: [[0, CL.G_hold_face]] });
-  X.shot(A1, 0, c2, { label: '1 he microwaved an egg and it went horribly wrong (frame 0: yolk bursts off his face, a hand up)', cam: camOn(g1, 0, c2, 330, { dy: 1.8 }), people: [], fore: [...C.fore([g1]), splat(g1, -0.15, 1.1), burn(g1, 0.3)] });
+  const A1 = 'living_a', fl = pt(A1, 'floorFeet'), g1 = C.person(A1, { id: 'hero', at: 'couchHip', acts: [[0, CL.G_hold_face, { root: false }]], shadow: false });
+  X.shot(A1, 0, c2, { label: '1 he microwaved an egg and it went horribly wrong (frame 0: yolk bursts off his face, a hand up)', cam: camOn(g1, 0, c2, 330, { dy: 1.8 }), people: [], fore: [...C.fore([g1], [layer(A1, 'table')]), splat(g1, -0.15, 1.1), burn(g1, 0.3)] });
   // ---------- 2 "He wakes up from a nap starving, and all that's left is a hard-boiled egg." (bed_teen_a): he gets up from his bed, rubbing his belly ----------
   const A2 = 'bed_teen_a', g2 = C.person(A2, { id: 'hero', at: [560, 2000], h: 0.39, acts: [[c2, CL.G_stand_up, { trim: [0, 39], loop: false }], [c2 + 40 / 15, CL.G_stand_up, { trim: [40, 63], loop: true }]] });
   X.shot(A2, c2, c3, { label: '2 he wakes up from a nap starving (his room: he gets up off the bed)', cam: camOn(g2, c2, c3, 240, { dx: 1.4, dy: 0.6, k: 1.03 }), people: [], fore: C.fore([g2], [layer(A2, 'mid')]) });
@@ -47,12 +47,12 @@ export default function spec() {
     for (let i = 0; i < 3; i++) { const rr = r * (0.35 + 0.22 * i + 0.06 * sin(t * 18 + i)); g.beginPath(); g.arc(hx + 0.95 * r, hy, rr, -0.7, 0.7); g.stroke(); } g.restore(); };
   X.shot(A6, c6, c7, { label: '6 hot yolk burns his lips and cheek, his ear is ringing (bathroom mirror: red burns, ring lines at his ear)', cam: camOn(g6, c6, c7, 440, { dx: 0.3, dy: 1.2, k: 1.07 }), people: [], fore: [...C.fore([g6], [layer(A6, 'vanity')]), burn(g6, c6 - 1), ringE] });
   // ---------- 7a "His mom drives him to" (car_s) | 7b "urgent care with ice on his face." (car_p) ----------
-  const m7 = C.person('car_s', { id: 'mom', at: 'dHip', acts: [[c7, CL.M_drive, { root: false }]], shadow: false });
-  X.shot('car_s', c7, c7b, { label: '7a his mom drives him (car: mom at the wheel)', cam: camOn(m7, c7, c7b, 380, { dx: 0.8, dy: 1.6 }), people: [], fore: C.fore([m7], [layer('car_s', 'console')]) });
-  const g7 = C.person('car_p', { id: 'hero', at: 'pHip', acts: [[c7b, CL.G_ride, { root: false, prop: { hand: 'R', draw: cm(icePack, 'G_ride'), r: 60 } }]], shadow: false });
+  const m7 = C.person('car_s', { id: 'mom', at: [355, 1999, 2009], k: 0.92, acts: [[c7, CL.M_drive, { root: false }]], shadow: false });
+  X.shot('car_s', c7, c7b, { label: '7a his mom drives him (car: mom at the wheel)', cam: camOn(m7, c7, c7b, 315, { dx: 3, dy: 1.6, k: 1.02 }), people: [], fore: C.fore([m7], [layer('car_s', 'console')]) });
+  const g7 = C.person('car_p', { id: 'hero', at: [810, 2300, 2076], k: 0.92, acts: [[c7b, CL.G_ride, { root: false, prop: { hand: 'R', draw: cm(icePack, 'G_ride'), r: 25 } }]], shadow: false });
   X.shot('car_p', c7b, c8, { label: '7b to urgent care with ice on his face (passenger seat)', cam: camOn(g7, c7b, c8, 400, { dy: 1.5 }), people: [], fore: [...C.fore([g7], [layer('car_p', 'dash')]), burn(g7, c7b - 1)] });
   // ---------- 8 "The doctor says the burns will heal in about two weeks." (clinic_c): he sits, the doctor dabs burn cream ----------
-  const A8 = 'clinic_c', g8 = C.person(A8, { id: 'hero', at: 'patHip', acts: [[c8, CL.G_sit, { root: false }]], shadow: false }), d8 = C.person(A8, { id: 'doc', at: [1080, 2560], flip: true, acts: [[c8, CL.DR_doc_treat, { prop: { hand: 'R', draw: cm(B.burnCream, 'DR_doc_treat'), r: 40 } }]] });
+  const A8 = 'clinic_c', g8 = C.person(A8, { id: 'hero', at: 'patHip', acts: [[c8, CL.G_sit, { root: false }]], shadow: false }), d8 = C.person(A8, { id: 'doc', at: [1190, 2560], flip: true, acts: [[c8, CL.DR_doc_treat, { prop: { hand: 'R', draw: cm(B.burnCream, 'DR_doc_treat'), r: 40 } }]] });
   X.shot(A8, c8, c9, { label: '8 the burns will heal in about two weeks (clinic: the doctor dabs burn cream)', cam: camTwo(g8, d8, c8, c9), people: [], fore: [...C.fore([g8, d8]), burn(g8, c8 - 1)] });
   // ---------- 9a "That night, his little sister draws a face" (kitchen_e): she holds up an egg with a marker face ----------
   const A9 = 'kitchen_e', s9 = C.person(A9, { id: 'sis', at: [760, 2650], acts: [[c9, CL.S_hold_up, { prop: { hand: 'R', draw: cm(B.faceEgg, 'S_hold_up'), r: 50 } }]] }),
@@ -60,7 +60,7 @@ export default function spec() {
   X.shot(A9, c9, c9b, { label: '9a his little sister draws a face (kitchen: she holds up a marker-face egg)', cam: camOn(s9, c9, c9b, 380, { dx: 0.6, dy: 1.8 }), people: [], fore: C.fore([s9]) });
   // ---------- 9b PUNCHLINE "on every egg in the fridge." : he cracks up, big; a ring: a fridge shelf where every egg has a face ----------
   const shelf = (g) => { g.save(); g.fillStyle = 'rgba(0,0,0,0.25)'; g.fillRect(200, 2010, 1390, 60); g.fillStyle = '#DCEBFA'; g.strokeStyle = '#120e18'; g.lineWidth = 9; g.fillRect(200, 1960, 1390, 70); g.strokeRect(200, 1960, 1390, 70);
-    for (let i = 0; i < 6; i++) { g.save(); g.translate(350 + i * 218, 1962); g.scale(22, 22); B.faceEgg(g); g.restore(); } g.restore(); };   // the fridge shelf in front: every egg has a marker face
+    for (let i = 0; i < 5; i++) { g.save(); g.translate(450 + i * 220, 1962); g.scale(22, 22); B.faceEgg(g); g.restore(); } g.restore(); };   // the fridge shelf in front: every egg has a marker face
   X.shot('kitchen_b', c9b, END, { label: '9b PUNCHLINE: he cracks up, big; a ring shows the fridge shelf, every egg with a face', cam: X.KC(c9b, [[c9b, ...cc(890, 1450, 0.9)], [END, ...cc(890, 1450, 0.94)]]), people: [], fore: [...C.fore([g9]), shelf] });
   for (const a of ANG) regPlate(a, () => {});
   X.caps({ em: ['egg', 'wrong', 'nap', 'starving', 'microwave', 'two', 'minutes', 'yolk', 'hotter', 'boiling', 'bites', 'bursts', 'face', 'burns', 'ear', 'ringing', 'ice', 'heal', 'sister', 'every', 'fridge'], yAt: (t) => (t >= c9b ? 1600 : 1480) });
