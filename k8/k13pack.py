@@ -103,6 +103,7 @@ def main():
     nb = [a['neck'] for a, _ in res]; off = [c for _, c in res if c is not None]
     o = np.median(np.array(off), 0) if off else (0, 0.0); print(f'{nid}: collar seen in {len(off)}/{len(fs)} frames, offset {o}, spread {np.ptp(np.array(off), 0) if off else None}')
     if A['kind'] == 'feet' and not any(k in A['action'] for k in ('fall', 'faint', 'yanked', 'lie', 'crawl')): hem(f'{lib}/{nid}', m, nb, M, A['angle'] == 'side')
+    if A['action'] == 'drive' and A['angle'] == 'side': m['noCuff'] = 'L'   # K15: the far cuff comes and goes behind the near arm: its line flickered
     m['region'] = 1; m['collar'] = [[round(n[0] + o[0] - fr['head'][0], 1), round(n[1] + o[1] - fr['head'][1], 1)] for n, fr in zip(nb, m['frames'])]
     json.dump(m, open(p, 'w'), indent=1); print('collar - head', m['collar'][0], m['collar'][len(fs) // 2])
 
