@@ -2,7 +2,7 @@
 // Opt-in: only a spec that imports this file uses it; film.js / short.js / people.js are untouched, so every old spec renders the same.
 // Read kit/lib/CLIPS-README.md. In a spec:
 //   import { useClips } from '../lib/clips.js';
-//   const C = await useClips(X, ['k9s_hero_stand', 'k9s_walk']);        // after S0: loads + decodes every frame of the listed clips (served at /cliplib/)
+//   const C = await useClips(X, ['k9s_hero_stand', 'k9s_walk']);        // after S0: loads the listed clips' data (served at /cliplib/); frames decode when needed
 //   const hero = C.person(ang, { id: 'hero', at: [x, y] | 'plateKey' | [x, y, ppm], h: 0, acts: [[tAbs, clipId, o], ...], blend: 0.3, k: 1, flip: false | true | 'auto',
 //                               path: [[tAbs, x, y], ...] })        // path = the ground point travels (plate px); walks play by DISTANCE (feet planted)
 //   X.shot(ang, t0, t1, { cam, people: [], fore: C.fore([hero], [layer(ang, 'blanket')]) });   // people first, then the plate occluders drawn OVER them
@@ -13,23 +13,43 @@ import { pt, ppm as ppm0, contact, PW } from '../wide/v3cplates.js';
 const { max, min, hypot, floor, round, abs } = Math;
 const ss = (x) => { const u = max(0, min(1, x)); return u * u * (3 - 2 * u); };
 const BASE = globalThis.CLIPLIB_BASE || '/cliplib/';
-const META = {}, IMG = {}, SLIDE_M = 0.035;   // a planted foot moving more than 3.5 cm between two clip frames = sliding
+const META = {}, SLIDE_M = 0.035;   // a planted foot moving more than 3.5 cm between two clip frames = sliding
 let PEND = [], SNAP = [], OFF = null; const HOOKED = new WeakSet();
 const v3 = { add: (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]], sub: (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]], mul: (a, k) => [a[0] * k, a[1] * k, a[2] * k], len: (a) => hypot(a[0], a[1], a[2]),
   nz: (a) => { const l = hypot(a[0], a[1], a[2]) || 1; return [a[0] / l, a[1] / l, a[2] / l]; } };
 
+// K14 (12-22): frames are decoded ON DEMAND, never all at startup (a dozen clips x 48 frames x ~5 MB crashed the cloud browser).
+// How a render stays deterministic: filmc.html draws a picture; every clip frame (or region map) it lacked is noted in MISS and left out; the loop (CLIP_RENDER) waits for exactly those
+// and draws the same picture again until nothing is missing. So the picture that is saved never depends on timing. Frames just ahead (AHEAD) are fetched early, so most pictures draw once.
+// KEEP = how many decoded frames stay (oldest use dropped first). Old specs need no change.
+const KEEP = globalThis.CLIP_KEEP || 44, AHEAD = 2; let TICK = 0, MISS = new Map(), LOOP = false; const REG_ON = new Set(); globalThis.CLIP_MAXLIVE = 0;
+const fetchImg = async (url) => { const im = new Image(); await new Promise((ok, no) => { im.onload = ok; im.onerror = () => no(new Error(`clip library: frame missing ${url}`)); im.src = url; }); if (im.decode) await im.decode(); return im; };
+async function readRegion(url, w, h) { const im = await fetchImg(url); if (im.naturalWidth !== w || im.naturalHeight !== h) throw new Error('region map size ' + url);
+  const c = new OffscreenCanvas(w, h), g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0); const d = g.getImageData(0, 0, w, h).data, o = new Uint8Array(w * h); for (let p = 0; p < o.length; p++) o[p] = d[p * 4]; return o; }
+const LIVE = new Map();   // 'f:id:k' | 'r:id:k' -> { v, use, pr }
+function want(kind, id, k) { const key = `${kind}:${id}:${k}`; let e = LIVE.get(key); if (e) { e.use = ++TICK; return e; }
+  const m = META[id]; e = { v: null, use: ++TICK, pr: null }; LIVE.set(key, e); e.pr = (kind === 'f' ? fetchImg(`${BASE}${id}/${m.frames[k].f}`) : readRegion(`${BASE}${id}/r${String(k).padStart(4, '0')}.png`, m.w, m.h)).then((v) => { e.v = v; });
+  e.pr.catch(() => {}); return e; }
+function get(kind, id, k) { const m = META[id]; if (!m) throw new Error(`clips: ${id} not loaded (list it in useClips)`); const e = want(kind, id, k); if (e.v == null && !LOOP) throw new Error('clips: this page does not wait for clip frames (filmc.html: window.renderAt = CLIP_RENDER(window.renderAt))'); if (e.v == null) MISS.set(`${kind}:${id}:${k}`, e); return e.v; }
+globalThis.__CLIP_REGION = (id, k) => get('r', id, k);   // hybridbody13.js reads it here (it also runs in plain node, without this file)
+export const frameOf = (id, k) => get('f', id, k);     // the decoded frame, or null = not here yet (this picture is drawn again)
+export const regionOf = (id, k) => get('r', id, k);    // its region map (one byte per pixel), or null
+const ahead = (id, k) => { const m = META[id]; for (let i = 1; i <= AHEAD; i++) { const q = k + i < m.n ? k + i : m.loop ? (k + i) % m.n : -1; if (q >= 0) { want('f', id, q); if (REG_ON.has(id)) want('r', id, q); } } };
+export const needRegions = (id) => { if (!META[id].region) throw new Error(id + ' has no region maps'); REG_ON.add(id); };
+const trim = () => { let live = [...LIVE].filter(([, e]) => e.v != null); globalThis.CLIP_MAXLIVE = max(globalThis.CLIP_MAXLIVE, live.length); if (live.length <= KEEP) return; live.sort((a, b) => a[1].use - b[1].use); for (const [key, e] of live.slice(0, live.length - KEEP)) { if (e.v instanceof HTMLImageElement) e.v.src = ''; LIVE.delete(key); } };
+// filmc.html: window.renderAt = CLIP_RENDER(window.renderAt)
+globalThis.CLIP_RENDER = (draw) => (LOOP = true, async (t) => { for (let n = 0; ; n++) { MISS = new Map(); PEND = []; SNAP = []; globalThis.__CLIP_FH = []; const log = draw(t), miss = [...MISS.values()]; if (!miss.length) { trim(); return log; } if (n > 12) throw new Error('clips: frames still missing after 12 tries at ' + t); await Promise.all(miss.map((e) => e.pr)); } });
+
 async function loadClip(id) {
   if (META[id]) return META[id];
   const r = await fetch(`${BASE}${id}/clip.json?v=${Date.now()}`); if (!r.ok) throw new Error(`clip library: no clip ${id} (${BASE}${id}/clip.json ${r.status})`);
-  const m = await r.json(); META[id] = m;
-  IMG[id] = await Promise.all(m.frames.map((fr) => new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = () => no(new Error(`clip library: frame missing ${id}/${fr.f}`)); im.src = `${BASE}${id}/${fr.f}`; })));
-  for (const im of IMG[id]) if (im.decode) await im.decode();
+  const m = await r.json(); META[id] = m; if (!m.region) return m; REG_ON.add(id);
   return m;
 }
 
 export async function useClips(X, ids) {
   for (const id of ids) await loadClip(id);
-  const C = {};
+  const C = { frameOf, regionOf };
   // a plate pixel on the plane y = h metres (0 = the floor; a mattress ~0.5) -> the 3D point; floorAt -> [x, y, ppm] on the plate
   C.floor3 = (ang, x, y, h = 0) => { const r = X.rayOf(ang, x, y); if (!r) throw new Error(`clips: plate ${ang} has no meta.cam`); const [dx, dy, dz, ox, oy, oz] = r;
     if (dy >= -1e-4 && h <= oy) throw new Error(`clips: (${x}, ${y}) on ${ang} is above the horizon (no floor there)`); const s = (h - oy) / dy; return [ox + dx * s, oy + dy * s, oz + dz * s]; };
@@ -74,10 +94,10 @@ export async function useClips(X, ids) {
     const actsAt = (t) => { let i = 0; while (i + 1 < acts.length && t >= acts[i + 1][0]) i++; const cur = acts[i], prev = i > 0 && blend > 0 && t < cur[0] + blend ? acts[i - 1] : null;
       return prev ? [[prev, 1 - ss((t - cur[0]) / blend)], [cur, ss((t - cur[0]) / blend)]] : [[cur, 1]]; };
     const at = (q, t) => info(q, gOf(q, t), t);
-    const drawOne = (g, q, t, alpha) => { const { T, fr, k } = at(q, t), im = IMG[q[1]][k], a = q[2] || {}, cb = a.clipBelow ?? o.clipBelow;
+    const drawOne = (g, q, t, alpha) => { const { T, fr, k } = at(q, t), im = frameOf(q[1], k), a = q[2] || {}, cb = a.clipBelow ?? o.clipBelow; ahead(q[1], k);
       g.save(); g.globalAlpha *= alpha; if (cb != null) { g.beginPath(); g.rect(-1e6, -1e6, 2e6, 1e6 + cb); g.clip(); }   // clipBelow = world y (as the rig's): nothing below it (legs under a blanket)
       g.translate(T.gx, T.gy); g.scale(T.s * T.f, T.s); g.translate(-T.ox, -T.oy);
-      g.drawImage(im, 0, 0);
+      if (im) g.drawImage(im, 0, 0);
       const pr = a.prop || o.prop, hd = pr && fr.hands && fr.hands[pr.hand || 'R'];
       if (hd && (pr.from == null || t >= pr.from) && (pr.to == null || t < pr.to)) { g.save(); g.translate(hd[0], hd[1]); if (T.f < 0) g.scale(-1, 1); if (pr.rot) g.rotate(pr.rot); pr.draw(g, t); g.restore(); }
       g.restore(); return { T, fr, pr: hd ? hd : null }; };
