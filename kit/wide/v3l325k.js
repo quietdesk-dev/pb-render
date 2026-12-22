@@ -2,7 +2,7 @@
 // Script = v3\s325-ignored-a-toothache\script.md (lib-v1; the voice in audio/ says exactly those words. script-v3.md is the OLDER text, its voice is audio-stale-v3).
 // SHOT TABLE (s = seconds; every picture drifts + pushes, layers slide at different speeds, a smear carries the move over the cut)
 //  1  0.00 This guy ignored a toothache | bed_teen_a  | sits, hand on his cheek, tooth throbs; the DENTIST call buzzes on the chest, he fakes a grin | g_hold_face_front
-//  2  1.57 and almost died              | er_alt_a    | propped in the ER bed, oxygen mask, eyes nearly shut, a weak heart line            | g_sit_up_bed_34
+//  2  1.57 and almost died              | hall_b      | his hospital bed races at us down the EMERGENCY hallway: oxygen mask, IV, red alarm   | g_sit_up_bed_front
 //  3  2.77 Here's why                   | board       | one giant tooth: a black hole cracks open and throbs
 //  4  3.82 His tooth aches              | living_a_day| bites an ice cream cone on the couch: ZAP                                          | g_eat_34
 //  5  4.67 but he skips the dentist     | street_c    | walks right past a big DENTIST sign, whistling                                      | g_walk_side (full body)
@@ -31,13 +31,13 @@ import { shade, grain, vig, rad, lin, rnd } from '../lib/boards.js';
 import * as B from '../lib/boards262.js';
 import { useClips } from '../lib/clips.js';
 import { useHybrid } from '../lib/hybrid.js';
-const ANG = ['bed_teen_a', 'er_alt_a', 'living_a_day', 'street_c', 'kitchen_b', 'bath_m', 'yard_w', 'class_a', 'bed_teen_b', 'kitchen_e', 'car_s', 'car_p', 'er2_c', 'er2_w', 'clinic_c', 'clinic_b', 'hall_b', 'hosp_h', 'street_w'];
+const ANG = ['bed_teen_a', 'living_a_day', 'street_c', 'kitchen_b', 'bath_m', 'yard_w', 'class_a', 'bed_teen_b', 'kitchen_e', 'car_s', 'car_p', 'er2_c', 'er2_w', 'clinic_c', 'clinic_b', 'hall_b', 'hosp_h', 'street_w'];
 const X = await S0('s325-ignored-a-toothache', ANG);
 const { sin, cos, max, min, PI, abs, atan2, exp } = Math;
 X.dur = 29.0;   // half a second more for the lollipop
 // clips with the new slim body (cliplib-k13, READY.txt); every other id = the old body
 const NEW = new Set(['g_eat_34']), id = (n) => NEW.has(n) ? n + '_k13' : n;
-const C = await useClips(X, ['g_hold_face_front', 'g_sit_up_bed_34_p_er_adult_a', 'g_eat_34', 'g_walk_side', 'g_drink_34', 'g_hands_head_front', 'g_catch_34', 'g_sit_phone_34', 'g_lie_awake_34_p_bed_teen_b', 'g_clutch_chest_34', 'm_drive_side', 'g_ride_34_cheek', 'dr_doc_exam_34', 'g_sit_34', 'm_hold_up_front', 'dr_doc_treat_34_hi', 'g_arms_up_front', 'f_wave_front', 'dr_hand_over_side', 'g_reach_34', 'g_hold_up_front'].map(id));
+const C = await useClips(X, ['g_hold_face_front', 'g_sit_up_bed_front', 'g_eat_34', 'g_walk_side', 'g_drink_34', 'g_hands_head_front', 'g_catch_34', 'g_sit_phone_34', 'g_lie_awake_34_p_bed_teen_b', 'g_clutch_chest_34', 'm_drive_side', 'g_ride_34_cheek', 'dr_doc_exam_34', 'g_sit_34', 'm_hold_up_front', 'dr_doc_treat_34_hi', 'g_arms_up_front', 'f_wave_front', 'dr_hand_over_side', 'g_reach_34', 'g_hold_up_front'].map(id));
 const BODY = 0.87, HQ = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 CAST.hero = { ...REAL_CAST.youR, hair: 'curly', hairCol: '#3B2416', brow: '#33200F', beard: null, kind: 'tee', top: '#FFC21F', pants: '#2C4A9A' };
 CAST.mom = { ...REAL_CAST.girlC, skin: CAST.hero.skin, hairCol: CAST.hero.hairCol, brow: '#33200F', kind: 'sweater', top: '#E84A8A', pants: '#4A3A6A' };
@@ -146,12 +146,18 @@ export default function spec() {
         (g, tl, v, t) => { g.save(); g.translate(1130 + fgx(0, c2).tf(t).dx, 1925); g.rotate(0.05 + 0.035 * sin(t * 60) * (sin(t * 7) > -0.4 ? 1 : 0)); phoneCall(g, 500, t); g.restore(); }] });
     X.key(0, c2, 'phone', () => [1000, 1425, 1260, 1925]); }
   // ---------- 2 "and almost died." ----------
-  { const A = 'er_alt_a', Q = [560, 2560, 0.74, 190, -40], T = ([x, y, z]) => [Q[0] + (x - Q[0]) * Q[2] + Q[3], Q[1] + (y - Q[1]) * Q[2] + Q[4], z * Q[2]], h0 = C.person(A, { id: 'me', shadow: false, acts: [[c2, id('g_sit_up_bed_34_p_er_adult_a'), {}]] }), h = { headAt: (t) => T(h0.headAt(t)) }, small = (P) => ({ ...P, draw: (g, tl, v, t) => { g.save(); g.translate(Q[0] + Q[3], Q[1] + Q[4]); g.scale(Q[2], Q[2]); g.translate(-Q[0], -Q[1]); P.draw(g, tl, { ...v, x0: v.x0 - 900, x1: v.x1 + 900, y0: v.y0 - 900, y1: v.y1 + 900 }, t); g.restore(); } });
-    const ecg = (g, tl, v, t) => { g.save(); g.beginPath(); g.moveTo(20, 1400); g.lineTo(470, 1385); g.lineTo(480, 1800); g.lineTo(20, 1840); g.clip(); g.strokeStyle = '#7CFF8A'; g.lineWidth = 13; g.lineJoin = 'round'; g.shadowColor = '#3CFF6A'; g.shadowBlur = 26; g.beginPath(); for (let i = 0; i <= 90; i++) { const x = 20 + 5.2 * i, p = ((i / 46 - (t - c2) * 0.9) % 1 + 1) % 1, a = p < 0.08 ? -110 * sin(p / 0.08 * PI) : p < 0.13 ? 60 * sin((p - 0.08) / 0.05 * PI) : 0; g.lineTo(x, 1610 + a * (1 - 0.5 * cl((t - c2) / 1.2))); } g.stroke(); g.restore(); };
-    const iv = (g, tl, v, t) => { g.save(); g.translate(1330, 1240); g.rotate(0.06 * sin((t - c2) * 6)); B.ivBag(g, 0, 0, 1.5, t); g.restore(); };
+  { const A = 'hall_b', VP = [862, 1271], pp = 1010, at = [840, 1880, pp], k = pp * BODY / C.meta(id('g_sit_up_bed_front')).pxPerM, h0 = C.person(A, { id: 'me', at, k: 1, shadow: false, acts: [[c2, id('g_sit_up_bed_front'), { root: false, speed: 1.3 }]] });
+    // the bed rolls straight at us down the EMERGENCY hallway: everything on it grows about the end of the hall. W(x, y) = clip px -> plate
+    const Z = (t) => lerp(0.8, 1.08, cl((t - c2) / (c3 - c2))), W = (x, y) => [at[0] + (x - 782) * k, at[1] + (y - 887) * k], jig = (t) => [5 * sin(t * 37), 6 * abs(sin(t * 29))], roll = (P) => ({ ...P, draw: (g, tl, v, t) => { const z = Z(t), [jx, jy] = jig(t); g.save(); g.translate(VP[0] + jx, VP[1] + jy); g.scale(z, z); g.translate(-VP[0], -VP[1]); P.draw(g, tl, { ...v, x0: -900, x1: 2600, y0: -900, y1: 3800 }, t); g.restore(); } });
+    const line = (g, pts, lw, c) => { g.lineCap = g.lineJoin = 'round'; for (const [q, w2] of [[INK, lw + 14], [c, lw]]) { g.strokeStyle = q; g.lineWidth = w2; g.beginPath(); pts.forEach((e, i) => g[i ? 'lineTo' : 'moveTo'](...W(...e))); g.stroke(); } };
+    const behind = (g, tl, v, t) => { g.strokeStyle = INK; g.lineWidth = 12; g.fillStyle = '#3A6EA8'; const [x, y] = W(440, 40), [x1] = W(1124, 0); rr(g, x, y, x1 - x, 620, 50); g.fill(); g.stroke(); line(g, [[1330, 900], [1330, -330], [1230, -330]], 16, '#C8D0DA'); g.save(); g.translate(...W(1230, -330)); g.rotate(0.09 * sin((t - c2) * 9)); B.ivBag(g, 0, 0, 1.35, t); g.restore(); };
+    const front = (g, tl, v, t) => { for (const sg of [-1, 1]) { const X0 = (x) => 772 + sg * x; line(g, [[X0(470), 640], [X0(850), 1180]], 24, '#DCE4EC'); line(g, [[X0(500), 780], [X0(850), 1290]], 24, '#DCE4EC'); for (const u of [0.02, 0.5, 1]) line(g, [[X0(lerp(470, 850, u)), lerp(640, 1180, u)], [X0(lerp(490, 850, u)), lerp(780, 1290, u)]], 18, '#DCE4EC'); }
+      const [x, y] = W(-90, 1300), [x1] = W(1634, 0); for (const q of [120, 1424]) { const [wx, wy] = W(q, 1720); g.fillStyle = '#2A3040'; g.strokeStyle = INK; g.lineWidth = 12; rr(g, wx - 30, wy - 130, 60, 130, 10); g.fill(); g.stroke(); g.beginPath(); g.arc(wx, wy + 20, 66, 0, 7); g.fill(); g.stroke(); g.fillStyle = '#C8D0DA'; g.beginPath(); g.arc(wx + 14 * cos(t * 30), wy + 20 + 14 * sin(t * 30), 20, 0, 7); g.fill(); }
+      g.fillStyle = lin(g, 0, y, 0, y + 260, [[0, '#4A86C4'], [1, '#2A5488']]); g.strokeStyle = INK; g.lineWidth = 12; rr(g, x, y, x1 - x, 250, 46); g.fill(); g.stroke(); g.fillStyle = 'rgba(255,255,255,0.25)'; rr(g, x + 40, y + 28, x1 - x - 80, 22, 11); g.fill(); };
+    const alarm = (g, tl, v, t) => { const q = 0.5 + 0.5 * sin((t - c2) * 11); g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = `rgba(255,${Math.round(lerp(190, 110, q))},${Math.round(lerp(190, 110, q))},1)`; g.fillRect(-600, -600, 2900, 4200); g.restore(); };
     const mask = (g, t, z, f) => onHead(g, z, f, (g, ow, yw) => { const x = 9 * yw, p = 0.5 + 0.5 * sin(t * 6); g.strokeStyle = '#4AD0B0'; g.lineWidth = 2; g.beginPath(); g.moveTo(-26, 4); g.lineTo(x - 9, 14); g.moveTo(26, 4); g.lineTo(x + 9, 14); g.stroke(); g.fillStyle = `rgba(200,250,240,${0.62 + 0.2 * p})`; g.strokeStyle = INK; g.lineWidth = 1.5; g.beginPath(); g.moveTo(x, 4); g.bezierCurveTo(x + 9, 6, x + 13, 17, x + 11, 23); g.quadraticCurveTo(x, 29, x - 11, 23); g.bezierCurveTo(x - 13, 17, x - 9, 6, x, 4); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#4AD0B0'; rr(g, x - 4, 24, 8, 7, 2); g.fill(); g.stroke(); });
-    cut(c2); X.shot(A, c2, c3, { label: '2 and almost died (ER bed, oxygen mask, a weak heart line)', cam: hcam(h, c2, c3, 330, 560, 760, 1.1), people: [],
-      fore: [ecg, iv, ...C.fore([small(put(h0, 'hero', (t) => ({ ex: 'tired', mouth: 0.05, yaw: 0.05, tilt: -0.16 + 0.03 * sin(t * 3), blink: 0.32 + 0.14 * sin(t * 5), eyeY: 2 }), { swell: 1, move: par(c2, c3, PA), under: mask }))], [layer(A, 'blanket'), layer(A, 'rails', fgx(c2, c3))])] }); }
+    cut(c2); X.shot(A, c2, c3, { label: '2 and almost died (his bed races down the ER hallway: oxygen mask, IV, red alarm light)', cam: X.KC(c2, [[c2, 880, 1540, 0.8], [c3, 845, 1560, 0.84]]), people: [],
+      fore: [alarm, roll({ draw: behind }).draw, ...C.fore([roll(put(h0, 'hero', (t) => ({ ex: 'tired', mouth: 0.05, yaw: 0.05, tilt: -0.14 + 0.05 * sin(t * 13), blink: 0.3 + 0.14 * sin(t * 5), eyeY: 2 }), { swell: 1, under: mask }))]), roll({ draw: front }).draw] }); }
   // ---------- 3 "Here's why." ----------
   cut(c3, { zoom: 0.16 }); X.board(toothB, c3, c4, { label: "3 board: here's why (a hole in the tooth)", bg: '#F0503A', cam: X.KC(c3, [[c3, 512, 930, 1.05], [c4, 566, 900, 1.2]], false) });
   // ---------- 4 "His tooth aches," ----------
