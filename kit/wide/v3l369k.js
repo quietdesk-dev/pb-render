@@ -70,7 +70,9 @@ const man = (ang, id, clip, t0, o) => {
   P.handAt = (t, n = 'R') => P.toW(t, P.fr(t).hands[n]); P.headW = (t) => P.toW(t, P.fr(t).head); P.H = 0.12 * P.M * 1.63 * HK / BODY; return P; };
 // a walker: v = clip metres per second (the frames run at the clip's own stride, so the feet stay planted), from x0 on the line y
 const walker = (A, id, clip, t0, x0, y, P, v, o = {}) => { const m = C.meta(clip), sg = o.flip ? -1 : 1; return man(A, id, clip, t0, { at: [x0, y, P], speed: v / (m.mps0 ?? m.mps), loop: true, shadow: true, ...o, mv: (t) => [sg * v * P * BODY * (t - t0), 0] }); };
-const wear = (P, c, face, o = {}) => HY.wrap(P, { C: c, k: HK, face, move: P.mv, ...o });
+// happy faces really smile (no O mouth) and keep the pupils in the open part of the eye
+const smile = (face) => (t) => { const f = face(t); return /happy|grin/.test(f.ex) ? { ...f, mouthO: 0, eyeY: max(-2.4, min(3, f.eyeY ?? 0)), browUp: f.browUp ?? 0.4 } : f; };
+const wear = (P, c, face, o = {}) => HY.wrap(P, { C: c, k: HK, face: smile(face), move: P.mv, ...o });
 // ---------- things on a head (head units: eyes at y -1.5, brows about -11, top -31) ----------
 const mark = (f, fn) => ({ under: (g, t, z) => { const q = z.q, e = f(t); g.save(); g.translate(q.x, q.y); g.rotate(q.a + (e.tilt || 0)); g.scale(q.s, q.s); fn(g, t, e); g.restore(); } });
 const bandage = (g, yaw, o = {}) => { // wound round the head: cut to the shape of the skull
