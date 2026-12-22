@@ -3,12 +3,12 @@
 STILLBASE = ('yanked', 'sit_blast', 'dry_scoop', 'yank_front', 'faint')   # one-shots on a frozen idle pose (the idle clip would jump where its short loop wraps)
 # k13body.pre: shoulders are levelled against the WORLD, which is wrong for a body in the air / on the floor
 def M3w(): return X.rig.matrix_world.to_3x3()
-def hang_arms():
+def hang_arms(w=1.0):
     """Resting arms hang at the side of the thigh, palm in (the idle motion carries both hands in front of the crotch). Runs BEFORE the act, so an act's own hands are not touched; 15 % of the idle's movement stays."""
     for s, sx in (('L', 1), ('R', -1)):
         S0 = wb(f'upperarm01.{s}'); W = wb(f'wrist.{s}'); L = min(0.985 * ((wb(f'lowerarm01.{s}') - S0).length + (W - wb(f'lowerarm01.{s}')).length), (W - S0).length * 1.02)
         o = X.Lf * sx * 0.075 + X.F * 0.015; g = S0 + o - UP * math.sqrt(max(0.01, L * L - o.length_squared)); fd = (-UP + X.F * 0.12 + X.Lf * sx * 0.02).normalized()
-        ik(s, g.lerp(W, 0.15), 1.0, fd, (-X.Lf * sx + X.F * 0.05).normalized(), pole=S0 - UP * 0.28 - X.F * 0.30 + X.Lf * sx * 0.10)
+        ik(s, g.lerp(W, 0.15), w, fd, (-X.Lf * sx + X.F * 0.05).normalized(), pole=S0 - UP * 0.28 - X.F * 0.30 + X.Lf * sx * 0.10)
 def act_t(*a, **k):   # act() with its keys / blinks in seconds from the START of a one-shot (X.u only runs inside the tail)
     u = X.u; X.u = X.t
     try: act(*a, **k)
