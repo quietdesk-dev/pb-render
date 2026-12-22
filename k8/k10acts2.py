@@ -99,7 +99,7 @@ def chest_pt(): return wb('spine01') + X.F * (X.belly_fwd + 0.045)
 
 def a_clutch_chest():
     u = X.u; T = X.Tp; pu = abs(per(u, 0.7)); rotw('spine03', X.Lf, 9 + 2 * pu)
-    fd = (X.Lf + UP * 0.35).normalized(); ik('R', palm_to_wrist(chest_pt() + X.Lf * 0.02, fd), 1.0, fd, -X.F); fing('R', base=22, live=2.5)
+    fd = (X.Lf + UP * 0.35).normalized(); ik('R', palm_to_wrist(chest_pt() + X.Lf * 0.02 + (X.F * 0.035 if K13.ON else V()), fd), 1.0, fd, -X.F); fing('R', base=22, live=2.5)
     fl = (-X.Lf + UP * 0.2).normalized(); ik('L', palm_to_wrist(chest_pt() - UP * 0.10 + X.F * 0.01, fl), 1.0, fl, -X.F); fing('L', base=14, live=2)
     act([(-9, g_down()), (0.4 * T, g_face()), (0.7 * T, g_down())], w_head=0.55, blinks=(0.2 * T, 0.45 * T, 0.9 * T), lid=0.25, worry=1.0)
 
@@ -514,3 +514,49 @@ def a_lie_floor():
         ik(s, palm_to_wrist(p, fd), 1.0, fd, -UP, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.5 + X.axis * (0.1 if s == 'R' else -0.2)); fing(s, base=16, live=3)
     a, b = lie_gaze(); op = win(u, 0.45 * T, 0.85 * T, 0.3, 0.3)   # dazed: the eyes open for a moment, then shut again
     act([(-9, a), (0.45 * T, a.lerp(b, 0.6)), (0.85 * T, a)], w_head=0.4, lid=1.0 - 0.62 * op, worry=0.6, tilt=0.8)
+
+
+# ---- K14 (12-22): boxing (VR Short): fists closed, no headset, no gloves. X.F = where he faces, right fist = the rear (power) hand.
+def _bx(t):   # channels: extension of the left / right arm 0..1, chest twist (deg, + = right shoulder forward), hip drop, travel (m), lean (deg)
+    a = X.c['act']; u = t % X.Tp if X.c['loop'] else t; p = lambda c, up=0.13, dn=0.24: ss((u - c) / up) * (1 - ss((u - c - up - 0.05) / dn))
+    bob = 0.012 * math.sin(4 * math.pi * u / X.Tp)
+    if a == 'box_side': l, r = p(0.20), p(1.00); return l, r, -16 * l + 24 * r, 0.05 + 0.015 * (l + r) + bob, 0.0, 5 + 4 * (l + r)
+    if a == 'box_front': r, l = p(0.20, 0.14, 0.28), p(0.98, 0.14, 0.28); return l, r, -14 * l + 22 * r, 0.05 + 0.02 * (l + r) + bob, 0.0, 6 + 3 * (l + r)
+    if a == 'box': l1, l2, r = p(0.15, 0.12, 0.2), p(0.62, 0.12, 0.2), p(1.18, 0.16, 0.34); l = max(l1, l2); return l, r, -15 * l + 32 * r - 10 * ss((u - 0.95) / 0.2) * (1 - ss((u - 1.18) / 0.12)), 0.055 + 0.012 * l + 0.035 * r + bob, 0.0, 6 + 3 * l + 8 * r
+    w = ss(u / 0.42); h = ss((u - 0.5) / 0.17); return 0.0, h, -34 * w * (1 - h) + 40 * h, 0.05 * w + 0.035 * h, 0.0, -7 * w * (1 - h) + 14 * h
+
+
+def _steps(t):   # box_side: front foot steps 0.25 m, the back foot follows, twice a loop -> (front, back, body) metres travelled
+    n = math.floor(t / X.Tp + 1e-6); u = t - n * X.Tp; S = 0.25; f = sum(S * ss((u - c) / 0.2) for c in (0.14, 0.94)); b = sum(S * ss((u - c) / 0.22) for c in (0.40, 1.20))
+    lf = max(0.045 * pulse(u, c, c + 0.2) for c in (0.14, 0.94)); lb_ = max(0.035 * pulse(u, c, c + 0.22) for c in (0.40, 1.20)); base = n * 2 * S
+    return base + f, base + b, base + 0.55 * f + 0.45 * b, lf, lb_
+
+
+def pre_box(t, u):
+    l, r, tw, dz, _, _ = _bx(t); a = X.c['act']; ff = fb = bd = lf = lb_ = 0.0
+    if a == 'box_side': ff, fb, bd, lf, lb_ = _steps(t)
+    if a == 'punch_big':
+        h = ss((t - 0.44) / 0.2); w = ss(t / 0.42) * (1 - ss((t - 0.44) / 0.16)); ff, lf, bd = 0.35 * h, 0.06 * pulse(t, 0.44, 0.64), -0.07 * w + 0.27 * h
+    rear = 0.9 * (r if a != 'punch_big' else ss((t - 0.5) / 0.17))   # the back heel turns out with the rear hand: the foot stays flat here, the knee does the work
+    slide(-dz, bd + 0.05 * r); X.k14foot = (ff, fb)
+    B.foot_ik(X.rig, 'L', X.pin['L'] + X.F * (0.17 + ff) - X.Lf * 0.03 + UP * lf, X.fyaw['L']); B.foot_ik(X.rig, 'R', X.pin['R'] - X.F * (0.20 - fb) - X.Lf * 0.03 + UP * lb_, X.fyaw['R'] - 0.35)
+
+
+for _a in ('box', 'box_front', 'box_side', 'punch_big'): PRE[_a] = pre_box
+
+
+def a_box():
+    t = X.t; l, r, tw, dz, _, lean = _bx(t); a = X.c['act']
+    for n, k in (('spine05', 0.2), ('spine03', 0.35), ('spine01', 0.45)): rotw(n, UP, tw * k)
+    rotw('spine03', X.Lf, lean * 0.6); rotw('spine01', X.Lf, lean * 0.4); UPD(); hc = hcw()
+    big = ss(t / 0.42) * (1 - ss((t - 0.5) / 0.1)) if a == 'punch_big' else 0.0
+    for s, sx, e in (('L', 1, l), ('R', -1, r)):
+        S0 = wb(f'upperarm01.{s}'); g = hc + X.F * (0.20 if s == 'R' else 0.25) + X.Lf * sx * 0.095 - UP * 0.17
+        x = S0 + X.F * 0.62 - X.Lf * sx * (0.10 if a != 'punch_big' else 0.05) + UP * (0.05 if a != 'punch_big' else 0.02)
+        if s == 'R' and big > 0: g = g.lerp(hc - X.F * 0.02 - X.Lf * 0.17 - UP * 0.10, big)
+        p = g.lerp(x, e); fd = (UP * 0.75 + X.F * 0.65 - X.Lf * sx * 0.1).normalized().lerp(X.F, ss(e * 1.4)).normalized(); pm = (-X.Lf * sx).lerp((-UP * 0.85 - X.Lf * sx * 0.3), ss(e * 1.2)).normalized()
+        ik(s, palm_to_wrist(p, fd, 0.06), 1.0, fd, pm, pole=S0 - UP * 0.5 + X.Lf * sx * (0.12 + 0.35 * e + 0.4 * (big if s == 'R' else 0)) - X.F * (0.05 + 0.5 * (big if s == 'R' else 0))); fing(s, base=92, perf={1: -32}, live=0.0)
+    act([(-9, g_face())], w_head=0.85, tilt=0.4, worry=0.0, raise_=0.0)
+
+
+a_box_front = a_box_side = a_punch_big = a_box

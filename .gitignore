@@ -9,3 +9,4 @@ studio/package*.json
 *.fbx
 k8/mx/*.tar
 k8/mx/*.tgz
+__pycache__/

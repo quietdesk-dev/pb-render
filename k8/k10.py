@@ -426,6 +426,11 @@ def a_clutch_stomach():
     pr = bl + X.F * (df + 0.03) - X.Lf * 0.03 + UP * 0.03; fr = (X.Lf + X.F * 0.15 - UP * 0.25).normalized()
     pl = bl + X.F * (df + 0.025) + X.Lf * 0.07 - UP * 0.06; fl = (-X.Lf + X.F * 0.15 + UP * 0.1).normalized()
     if K13.ON: pr += UP * -K13.F('hdn', 0.0) - X.Lf * K13.F('hside', 0.05); pl += UP * -0.01   # K13: the hand on his own side, a little lower = the elbow stays in
+    if K13.ON and K13.F('side', 1):   # K14: the right hand GRIPS his own right side (palm on the flank, thumb behind, fingers round to the front); the left hand presses the belly
+        hw = K13.F('flank', 0.150); pr = bl - X.Lf * hw + X.F * 0.045 + UP * 0.045; fr = (X.F * 0.85 - UP * 0.35 + X.Lf * 0.25).normalized()
+        ik('R', palm_to_wrist(pr, fr), 1.0, fr, (X.Lf - X.F * 0.15).normalized(), pole=wb('upperarm01.R') - X.Lf * 0.45 - X.F * 0.45 - UP * 0.3); ik('L', palm_to_wrist(pl - X.Lf * 0.02, fl), 1.0, fl, -X.F)
+        fing('R', base=20, live=2); fing('L', base=16, live=2)
+        act([(-9, g_down()), (0.5 * T, g_down() + X.F * 0.6 + UP * 0.4), (0.75 * T, g_down())], w_head=0.6, blinks=(0.3 * T, 0.9 * T), lid=0.35, worry=1.0); return
     ik('R', palm_to_wrist(pr, fr), 1.0, fr, -X.F); ik('L', palm_to_wrist(pl, fl), 1.0, fl, -X.F)
     fing('R', base=12, live=2); fing('L', base=16, live=2)
     act([(-9, g_down()), (0.5 * T, g_down() + X.F * 0.6 + UP * 0.4), (0.75 * T, g_down())], w_head=0.6, blinks=(0.3 * T, 0.9 * T), lid=0.35, worry=1.0)

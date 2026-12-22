@@ -19,7 +19,9 @@ F = lambda k, d: float(ARGS.get(k, d))
 ss = lambda x: (lambda u: u * u * (3 - 2 * u))(max(0.0, min(1.0, x)))
 # per act (3/4 view only): chest twist (deg toward the camera), degrees of forward lean taken away, degrees the whole body turns toward the camera.
 # Why: at 40 deg the neck sits in front of the shoulder line, so on screen the near half of the body is 3-4 times as wide as the far half.
+CAP = 0.12   # K14: where the slimming starts on the shoulder (cap=0.3: the round shoulder of a raised arm goes too)
 ACT = {'clutch_stomach': (F('twist', 16), F('unlean', 12), F('turn', 12)), 'eat': (F('twist', 20), F('unlean', 5), F('turn', 4))}
+ACT['box'] = (0.0, 0.0, 0.0)
 DEF = (F('twist', 14), F('unlean', 0), F('turn', 6))
 
 
@@ -57,7 +59,7 @@ def slim(P):
                     d = b - a; t = max(0.0, min(1.0, (p - a).dot(d) / d.length_squared)); q = a + d * t; r = (p - q).length
                     if best is None or r < best[0]: best = (r, base + t, q)
                 r, t, q = best
-                if t < 1: k = 1 + (k0 - 1) * ss((t + 0.12) / 0.34) if t < 0.5 else k0 + (ke - k0) * ss((t - 0.5) / 0.5)
+                if t < 1: k = 1 + (k0 - 1) * ss((t + F('cap', CAP)) / 0.34) if t < 0.5 else k0 + (ke - k0) * ss((t - 0.5) / 0.5)
                 else: k = ke + (kf - ke) * ss((t - 1) / 0.5) if t < 1.5 else kf + (1 - kf) * ss((t - 1.5) / 0.4)
                 k = 1 + (k - 1) * ss(w / 0.8)
                 jobs.append((i, p, q, t, k, w))
@@ -112,7 +114,7 @@ def pole(X, s, S0, p):
     """Elbow in: keep the pole's back / down parts, cut what points away from the body."""
     if not ON or not F('polein', 1): return p
     sx = 1 if s == 'L' else -1; d = p - S0; o = d.dot(X.Lf) * sx
-    k = F('out', {'eat': 0.15}.get(X.c['act'], 0.3)) if s == 'R' or X.c['angle'] != '34' else F('outfar', 1.0)   # 3/4 view: the far arm keeps its elbow out, else it disappears behind the chest
+    k = F('out', {'eat': 0.15, 'clutch_chest': 1.0, 'clutch_stomach': 0.8, 'box': 1.0, 'box_front': 1.0, 'box_side': 1.0, 'punch_big': 1.0}.get(X.c['act'], 0.3)) if s == 'R' or X.c['angle'] != '34' else F('outfar', 1.0)   # 3/4 view: the far arm keeps its elbow out, else it disappears behind the chest
     if o > 0: d -= X.Lf * sx * o * (1 - k)
     return S0 + d
 
@@ -127,13 +129,21 @@ def paint(P, extra=()):
     for o in bpy.data.objects:
         if o.type != 'MESH' or not len(o.data.polygons): continue
         nm = o.name.lower(); n = len(o.data.polygons)
+        if 'pocket' in nm: put(o, [1] * n); continue
+        if o in P['meshes'] and 'flats' in nm: put(o, [8] * n); continue
+        lowm = set()   # K14: the doctor's suit is one mesh: the material whose faces reach the ankles = the trousers
+        if 'suit_with' in nm:
+            zm = {}
+            for p in o.data.polygons: zm[p.material_index] = min(zm.get(p.material_index, 9), min((o.matrix_world @ o.data.vertices[i].co).z for i in p.vertices))
+            lowm = {k for k, z in zm.items() if z < 0.3}; log('  trousers materials', lowm, {k: round(z, 2) for k, z in zm.items()})
         if o in extra or nm.startswith('prop'): put(o, [9] * n); continue
         if o == body or (o in P['meshes'] and OS.get_object_type(o) == 'Clothes' and not any(k in nm for k in ('shoe', 'boot', 'glasses'))):
             wr = {(s, t): weights(o, s, g) for s in 'LR' for t, g in (('a', ARMG), ('h', HANDG))}; ids = []
             legs = any(k in nm for k in ('pants', 'casualsuit')) and o != body
             for p in o.data.polygons:
                 m = lambda key: sum(wr[key][i] for i in p.vertices) / len(p.vertices)
-                if m(('R', 'h')) > 0.5: ids.append(4 if o == body else 2)
+                if p.material_index in lowm: ids.append(7)
+                elif m(('R', 'h')) > 0.5: ids.append(4 if o == body else 2)
                 elif m(('L', 'h')) > 0.5: ids.append(5 if o == body else 3)
                 elif m(('R', 'a')) > 0.5: ids.append(2)
                 elif m(('L', 'a')) > 0.5: ids.append(3)

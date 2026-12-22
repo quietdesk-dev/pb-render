@@ -107,6 +107,11 @@ A('ride_cart', 'side', 'g', 'stand', T=2.8, mx=BI, act='ride_cart', note='stands
 A('ride_scooter', 'side', 'g', 'stand', T=2.8, mx=BI, act='ride_scooter', note='stands on the deck (0.12 m up), bar 0.40 m ahead + 1.08 m up; draw the scooter')
 A('splits', 'front', 'g s', 'stand', T=3.4, mx=BI, act='splits', wide=True, ppm=1000, note='slides down into the splits; loopFrom = stuck at the bottom')
 A('stuck_window', '34', 'g', 'stand', T=3.0, mx=BI, act='stuck_window', wide=True, note='horizontal, hips at 1.15 m; the wall hides what is behind the hips, legs kick')
+# K14 12-22: boxing for the VR Short (fists closed, headset NOT baked, gloves drawn in 2D)
+A('box', '34', 'g', 'stand', T=2.0, mx=BI, act='box', wide=True, note='on the spot: guard, jab, jab, big right cross')
+A('box', 'front', 'g', 'stand', T=1.6, mx=BI, act='box_front', wide=True, note='guard, right straight at the camera, left straight')
+A('box', 'side', 'g', 'stand', T=1.6, mx=BI, act='box_side', wide=True, note='guard, steps 0.25 m per punch (root travel 0.5 m per loop), left then right straight')
+A('punch_big', 'side', 'g', 'stand', T=1.4, mx=BI, act='punch_big', wide=True, loop=False, note='one-shot: wind-up 0-0.45 s, steps 0.35 m and throws the huge right 0.5-0.67 s, holds it out')
 # s_treadmill_side = the same frames as s_run_side (in place); the packer writes it as a copy
 
 
