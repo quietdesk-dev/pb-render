@@ -183,7 +183,7 @@ def w_pack(n=1):
     for sx in (-1, 1):
         pts = []; ctr = V((sx * 0.088 + sh.x, sh.y, sh.z - 0.045))
         for k in range(17):
-            a = math.radians(150 - k * 195 / 16); dr = V((0, -math.cos(a) * -1, math.sin(a)))   # behind the shoulder, over it, down the chest
+            a = math.radians(150 - k * 195 / 16); dr = V((0, -math.cos(a), math.sin(a)))   # behind the shoulder, over it, down the chest
             zc = ctr - UP * (0.0 if a > 0 else 0.0); h = surfs(zc + dr * 0.45, -dr, [top_mesh()])
             if h is not None and (h - zc).length < 0.26: pts.append((h, dr))
         pts2 = []
@@ -191,7 +191,7 @@ def w_pack(n=1):
         for k in range(1, 7):
             p = V((sh.x + sx * (0.088 + 0.045 * k / 6), 0, pts[-1][0].z - 0.026 * k)); h = surfs(p + f * 0.45, -f, [top_mesh()])
             if h is not None: pts2.append((h, f))
-        ribbon(f'wear.strap{sx}', pts + pts2, 0.042, '#7E2A1C' if n == 1 else '#22548C', 'cloth', off=0.026)
+        ribbon(f'wear.strap{sx}', pts + pts2, 0.042, '#7E2A1C' if n == 1 else '#22548C', 'cloth', off=0.018)
 
 
 WEAR['backpack'] = lambda: w_pack(1); WEAR['backpacks2'] = lambda: w_pack(2)
