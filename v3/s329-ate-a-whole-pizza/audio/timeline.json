@@ -1,0 +1,682 @@
+{
+ "s329_001": {
+  "start": 0.0,
+  "end": 4.595,
+  "onsets": [],
+  "text": "This guy ate a whole pizza alone and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.526,
+    0.701
+   ],
+   [
+    "a",
+    0.701,
+    0.851
+   ],
+   [
+    "whole",
+    0.851,
+    1.09
+   ],
+   [
+    "pizza",
+    1.176,
+    1.501
+   ],
+   [
+    "alone",
+    1.551,
+    1.951
+   ],
+   [
+    "and",
+    2.001,
+    2.076
+   ],
+   [
+    "landed",
+    2.126,
+    2.501
+   ],
+   [
+    "in",
+    2.551,
+    2.651
+   ],
+   [
+    "the",
+    2.651,
+    2.701
+   ],
+   [
+    "ER.",
+    3.001,
+    3.226
+   ],
+   [
+    "Here's",
+    3.601,
+    3.851
+   ],
+   [
+    "why.",
+    3.926,
+    4.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s329_002": {
+  "start": 4.595,
+  "end": 7.935,
+  "onsets": [],
+  "text": "It's Friday night, and he orders a large pizza just for himself.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.651,
+    4.801
+   ],
+   [
+    "Friday",
+    4.876,
+    5.251
+   ],
+   [
+    "night,",
+    5.301,
+    5.501
+   ],
+   [
+    "and",
+    5.551,
+    5.626
+   ],
+   [
+    "he",
+    5.651,
+    5.726
+   ],
+   [
+    "orders",
+    5.776,
+    6.026
+   ],
+   [
+    "a",
+    6.076,
+    6.126
+   ],
+   [
+    "large",
+    6.201,
+    6.56
+   ],
+   [
+    "pizza",
+    6.651,
+    6.976
+   ],
+   [
+    "just",
+    7.026,
+    7.276
+   ],
+   [
+    "for",
+    7.326,
+    7.426
+   ],
+   [
+    "himself.",
+    7.451,
+    7.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s329_003": {
+  "start": 7.935,
+  "end": 12.095,
+  "onsets": [],
+  "text": "He eats every slice on the couch, then lies right down to sleep.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.351,
+    8.426
+   ],
+   [
+    "eats",
+    8.476,
+    8.701
+   ],
+   [
+    "every",
+    8.751,
+    9.001
+   ],
+   [
+    "slice",
+    9.076,
+    9.426
+   ],
+   [
+    "on",
+    9.476,
+    9.576
+   ],
+   [
+    "the",
+    9.576,
+    9.626
+   ],
+   [
+    "couch,",
+    9.701,
+    10.051
+   ],
+   [
+    "then",
+    10.126,
+    10.276
+   ],
+   [
+    "lies",
+    10.351,
+    10.701
+   ],
+   [
+    "right",
+    10.776,
+    10.98
+   ],
+   [
+    "down",
+    11.051,
+    11.276
+   ],
+   [
+    "to",
+    11.301,
+    11.326
+   ],
+   [
+    "sleep.",
+    11.451,
+    11.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s329_004": {
+  "start": 12.095,
+  "end": 15.755,
+  "onsets": [],
+  "text": "At midnight, a burning pain shoots up the middle of his chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    12.301,
+    12.401
+   ],
+   [
+    "midnight,",
+    12.451,
+    12.86
+   ],
+   [
+    "a",
+    13.051,
+    13.101
+   ],
+   [
+    "burning",
+    13.176,
+    13.526
+   ],
+   [
+    "pain",
+    13.576,
+    13.876
+   ],
+   [
+    "shoots",
+    13.976,
+    14.226
+   ],
+   [
+    "up",
+    14.251,
+    14.351
+   ],
+   [
+    "the",
+    14.376,
+    14.426
+   ],
+   [
+    "middle",
+    14.476,
+    14.676
+   ],
+   [
+    "of",
+    14.701,
+    14.751
+   ],
+   [
+    "his",
+    14.776,
+    14.901
+   ],
+   [
+    "chest.",
+    14.951,
+    15.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s329_005": {
+  "start": 15.755,
+  "end": 19.465,
+  "onsets": [],
+  "text": "Lying flat, acid from his stuffed stomach creeps up into his chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Lying",
+    16.044,
+    16.394
+   ],
+   [
+    "flat,",
+    16.469,
+    16.73
+   ],
+   [
+    "acid",
+    16.894,
+    17.194
+   ],
+   [
+    "from",
+    17.244,
+    17.344
+   ],
+   [
+    "his",
+    17.369,
+    17.469
+   ],
+   [
+    "stuffed",
+    17.519,
+    17.794
+   ],
+   [
+    "stomach",
+    17.844,
+    18.12
+   ],
+   [
+    "creeps",
+    18.219,
+    18.494
+   ],
+   [
+    "up",
+    18.519,
+    18.644
+   ],
+   [
+    "into",
+    18.669,
+    18.844
+   ],
+   [
+    "his",
+    18.869,
+    18.99
+   ],
+   [
+    "chest.",
+    19.044,
+    19.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s329_006": {
+  "start": 19.465,
+  "end": 22.065,
+  "onsets": [],
+  "text": "He thinks it's a heart attack and wakes up his mom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.844,
+    19.919
+   ],
+   [
+    "thinks",
+    19.969,
+    20.144
+   ],
+   [
+    "it's",
+    20.169,
+    20.244
+   ],
+   [
+    "a",
+    20.269,
+    20.294
+   ],
+   [
+    "heart",
+    20.344,
+    20.519
+   ],
+   [
+    "attack",
+    20.569,
+    20.944
+   ],
+   [
+    "and",
+    20.969,
+    21.044
+   ],
+   [
+    "wakes",
+    21.094,
+    21.294
+   ],
+   [
+    "up",
+    21.319,
+    21.419
+   ],
+   [
+    "his",
+    21.444,
+    21.569
+   ],
+   [
+    "mom.",
+    21.619,
+    21.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s329_007": {
+  "start": 22.065,
+  "end": 24.815,
+  "onsets": [],
+  "text": "She speeds to the ER in her pajamas.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    22.394,
+    22.469
+   ],
+   [
+    "speeds",
+    22.519,
+    22.944
+   ],
+   [
+    "to",
+    22.994,
+    23.044
+   ],
+   [
+    "the",
+    23.069,
+    23.169
+   ],
+   [
+    "ER",
+    23.244,
+    23.719
+   ],
+   [
+    "in",
+    23.744,
+    23.794
+   ],
+   [
+    "her",
+    23.819,
+    23.894
+   ],
+   [
+    "pajamas.",
+    23.944,
+    24.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s329_008": {
+  "start": 24.815,
+  "end": 29.485,
+  "onsets": [],
+  "text": "Tests show his heart is fine. It's really bad heartburn from all that pizza.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Tests",
+    24.969,
+    25.244
+   ],
+   [
+    "show",
+    25.319,
+    25.494
+   ],
+   [
+    "his",
+    25.519,
+    25.644
+   ],
+   [
+    "heart",
+    25.694,
+    25.944
+   ],
+   [
+    "is",
+    25.994,
+    26.094
+   ],
+   [
+    "fine.",
+    26.169,
+    26.55
+   ],
+   [
+    "It's",
+    26.869,
+    26.994
+   ],
+   [
+    "really",
+    27.044,
+    27.294
+   ],
+   [
+    "bad",
+    27.344,
+    27.594
+   ],
+   [
+    "heartburn",
+    27.644,
+    28.169
+   ],
+   [
+    "from",
+    28.219,
+    28.319
+   ],
+   [
+    "all",
+    28.369,
+    28.519
+   ],
+   [
+    "that",
+    28.569,
+    28.69
+   ],
+   [
+    "pizza.",
+    28.769,
+    29.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s329_009": {
+  "start": 29.485,
+  "end": 33.15,
+  "onsets": [],
+  "text": "When they get home, the dog is asleep in the empty pizza box.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    29.619,
+    29.719
+   ],
+   [
+    "they",
+    29.744,
+    29.819
+   ],
+   [
+    "get",
+    29.869,
+    29.994
+   ],
+   [
+    "home,",
+    30.044,
+    30.419
+   ],
+   [
+    "the",
+    30.494,
+    30.569
+   ],
+   [
+    "dog",
+    30.644,
+    30.969
+   ],
+   [
+    "is",
+    31.019,
+    31.094
+   ],
+   [
+    "asleep",
+    31.144,
+    31.569
+   ],
+   [
+    "in",
+    31.619,
+    31.719
+   ],
+   [
+    "the",
+    31.719,
+    31.769
+   ],
+   [
+    "empty",
+    31.894,
+    32.169
+   ],
+   [
+    "pizza",
+    32.219,
+    32.544
+   ],
+   [
+    "box.",
+    32.594,
+    33.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
