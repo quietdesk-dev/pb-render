@@ -834,6 +834,7 @@ def solve_frame(t):
     if X.base in ('lie', 'bedsit'): pass
     else: X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
     if K13.ON: K13.pre(X, rotw)
+    if K13.ON and K13.F('hang', 1) and X.c.get('base') == 'stand' and X.c['act'] not in STILLBASE[:1] + ('faint',): hang_arms()
     ACTS[X.c['act']]()
     if X.c.get('wear') in WPOSE: WPOSE[X.c['wear']]()
 
