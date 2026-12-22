@@ -1,0 +1,6 @@
+// kit/lib/hybridpeek.js (K11): one clip frame, realistic vs hybrid at several head sizes, on a plain ground
+import { drawHybrid } from './hybrid.js'; import { REAL_CAST } from './real.js';
+const HERO = { ...REAL_CAST.guyE, beard: null, kind: 'tee', top: '#2F6FE8', pants: '#2A2E5A' }, LK = { g: HERO, dr: REAL_CAST.docA };
+export async function sheet(g, jobs, ks) { const W = 1800, cw = W / (ks.length + 1), ch = cw * 1.25; g.canvas.width = W; g.canvas.height = ch * jobs.length; g.fillStyle = '#8FB4C8'; g.fillRect(0, 0, W, g.canvas.height);
+  for (let r = 0; r < jobs.length; r++) { const [id, k, face, crop = 0.62, hf] = jobs[r], m = await (await fetch(`/cliplib/${id}/clip.json`)).json(), im = new Image(); im.src = `/cliplib/${id}/${m.frames[k].f}`; await im.decode(); let handFrom = null; if (hf) { const h2 = new Image(); h2.src = `/cliplib/${id}/${m.frames[hf[0]].f}`; await h2.decode(); handFrom = { im: h2, k: hf[0], rot: hf[1], dx: hf[2], dy: hf[3] }; }
+    [0, ...ks].forEach((kk, c) => { const s = ch / (m.h * crop + 160); g.save(); g.beginPath(); g.rect(c * cw, r * ch, cw, ch); g.clip(); g.translate(c * cw + cw / 2 - m.frames[k].head[0] * s, r * ch + 150 * s); g.scale(s, s); if (!kk) g.drawImage(im, 0, 0); else drawHybrid(g, im, id, k, m, { C: LK[id.split('_')[0]], k: kk, handFrom, face: () => face }, 0.5); g.restore(); }); } }
