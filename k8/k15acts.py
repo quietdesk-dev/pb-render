@@ -142,7 +142,7 @@ def a_yank_front():
 
 
 # ---------------- s343: shakes a machine
-def pre_shake(t, u): r = per(u, 1.0); X.rock = r; slide(-0.07 - 0.012 * abs(r), 0.04 + 0.10 * r); rotw('root', X.Lf, 9 + 3 * r); feet_to({'L': X.F * 0.20, 'R': -X.F * 0.24 - X.Lf * 0.03})
+def pre_shake(t, u): r = per(u, 1.0); X.rock = r; slide(-0.07 - 0.012 * abs(r), 0.04 + 0.10 * r); rotw('root', X.Lf, 4 + 2 * r); feet_to({'L': X.F * 0.20, 'R': -X.F * 0.24 - X.Lf * 0.03})
 
 
 PRE['shake_machine'] = pre_shake
