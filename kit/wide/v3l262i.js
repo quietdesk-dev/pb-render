@@ -60,7 +60,7 @@ export default function spec() {
   const gx0 = p1a.hx - 0.8 * p1a.r, gx1 = p1a.hx - 1.45 * p1a.r, hy1 = yT - 0.5 * 175 * sG, hOff = -0.33 * p1a.r;
   const o1 = { stand: 1, g0: toRig(p1a, [gx0 - hOff, hy1]), g1: toRig(p1a, [gx1 - hOff, hy1]), a0: 0.25, a1: 0.95 }, p1 = isl('push262', o1), z1 = X.headZ(p1, 440);
   const gX = (t) => lerp(gx0, gx1, ss((t - T1 - o1.a0) / (o1.a1 - o1.a0)));
-  { const pp = ppm(KI, 'islandHead'), h = hyb(KI, 'me', 'g_reach_34', [p1a.hx, clipK - 0.66 * pp], pp, 0, { flip: true, trim: [11, 47], loop: false, clipBelow: clipK, speed: 0.95 }), sg = 0.3 * pp / 175, gw = 42 * sg, x0 = h.handAt(0)[0] - gw * 0.75, xE = h.handAt(0.7)[0] - gw * 0.75;
+  { const pp = ppm(KI, 'islandHead'), h = hyb(KI, 'me', 'g_reach_34', [p1a.hx, clipK - (0.66 - 0.46 * (1 - BODY)) * pp], pp, 0, { flip: true, trim: [11, 47], loop: false, clipBelow: clipK, speed: 0.95 }), sg = 0.3 * pp / 175, gw = 42 * sg, x0 = h.handAt(0)[0] - gw * 0.75, xE = h.handAt(0.7)[0] - gw * 0.75;
     const gx = (t) => (t < 0.7 ? min(x0, h.handAt(t)[0] - gw * 0.75) : lerp(xE, xE - 0.1 * pp, 1 - Math.pow(1 - cl((t - 0.7) / 0.5), 3)));
     X.shot(KI, 0, c1, { label: '1 he slides the water away (frame 0)', cam: hcam(h, 0, c1, 350, 730, 640), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, move: par(0, c1, PA), face: (t) => ({ ex: 'angry', mouth: 0.06, yaw: 0.45 + 0.45 * sin(t * 11) * ss((t - 0.35) / 0.2) * (1 - ss((t - 1.5) / 0.4)), tilt: 0.05 * sin(t * 5), eyeY: 1 }) })], [layer(KI, 'island', fgx(0, c1, FA))]),
@@ -142,7 +142,7 @@ export default function spec() {
   const oD = { hy: 12, talk: 1 }, pDc = X.place(EW, 'nurse', 'doc', 'hold262', oD, 0.25, -1), zDc = X.headZ(pDc, 430), hD = jW(pDc, 'hold262', oD, c12), sF = 1.0 * pDc.r / 230;
   X.whip(c12, { dx: -150 });
   { const pp = ppm(EW, 'nurse'), m = C.meta('dr_hold_up_front'), f0 = m.frames[0], S = X.jointAt(pDc, 'hold262', 0.1, oD, 'S'), dy = (f0.org[1] - (f0.head[1] + 1.35 * f0.head[2])) / m.pxPerM * pp, dx = (f0.org[0] - f0.head[0]) / m.pxPerM * pp;
-    const h = C.person(EW, { id: 'doc', at: [S[0] + dx, S[1] + dy, pp], shadow: false, acts: [[c12, 'dr_hold_up_front', { root: false, trim: [19, 47], speed: 1.2 }]] });
+    const h = C.person(EW, { id: 'doc', at: [S[0] + dx * BODY, S[1] + dy * BODY - 0.3 * (1 - BODY) * pp, pp], shadow: false, acts: [[c12, 'dr_hold_up_front', { root: false, trim: [19, 47], speed: 1.2 }]] });
     X.shot(EW, c12, c13, { label: '13 a scan shows (doctor, film)', cam: hcam(h, c12, c13, 365, 640, 640, 1.07, 1.5), people: [],
       fore: C.fore([HY.wrap(h, { C: CAST.doc, k: 1.5, handOnly: true, move: par(c12, c13, PA), under: (g, t, q) => { const s0 = q.M * 0.0014; g.save(); g.translate(q.hand[0], q.hand[1]); g.rotate(-0.12 + 0.05 * sin(t * 3)); B.scanFilm(g, -132 * s0, 14 * s0, s0, 0, t); g.restore(); }, face: (t) => ({ ex: 'calm', mouth: 0.15 + 0.2 * max(0, sin(t * 11)), yaw: -0.35 - 0.1 * sin(t * 2.2), tilt: 0.05 * sin(t * 3), eyeY: 1 }) })], [layer(EW, 'mid'), tray]) }); }
   // ---------- V14 [board] "the stone stuck in the tube to his bladder." (the scan screen: the stone slides down and sticks on 'stuck') ----------

@@ -85,7 +85,7 @@ function flat1(q) {
   for (const [nm, [hx, hy]] of hands) { if (hy > N[1] + 0.03 * M || abs(hx - N[0]) > 1.7 * r) continue; const s = seed(nm, hx, hy, S, wall); if (s < 0) continue;
     const g = new Float32Array(n); let F = [s]; g[s] = 1; const P = [s]; while (F.length) { const nx = []; for (const p of F) { if (g[p] > 0.32 * M) continue; for (const u of [p + 1, p - 1, p + w, p - w]) if (u >= 0 && u < n && S[u] && !wall[u] && !g[u]) { g[u] = g[p] + 1; nx.push(u); P.push(u); } } F = nx; }
     let mx = 0, my = 0, c = 0; for (const p of P) if (g[p] > 0.05 * M && g[p] < 0.17 * M) { mx += p % w; my += floor(p / w); c++; } if (!c) continue; mx = mx / c - hx; my = my / c - hy; const l = hypot(mx, my) || 1; mx /= l; my /= l;
-    for (const p of P) { const x = p % w - hx, y = floor(p / w) - hy, u = x * mx + y * my, v = abs(x * my - y * mx); if (u > -0.02 * M && v < 0.05 * M) arm[p] = 1; } }
+    for (const p of P) { const x = p % w - hx, y = floor(p / w) - hy, u = x * mx + y * my, v = abs(x * my - y * mx); if (u > -0.02 * M && v < 0.043 * M) arm[p] = 1; } }
   const dA = edt(arm, w, h); for (let p = 0; p < n; p++) if (dA[p] <= 4 && S[p]) arm[p] = 1;
   if (q.dbg) q.dbg(arm, wall, w, h);
   // the neck: the wide hole of the 3D neck is closed up to our own neck, the shoulders run from the band to the shoulder in one line
@@ -105,7 +105,7 @@ function flat1(q) {
   // smooth silhouette (rounder at the shoulders)
   const dHm = edt(HD, w, h);
   const X = U8(); for (let p = 0; p < n; p++) X[p] = S[p] || HD[p] || PT[p] ? 1 : 0; const dX = edt(X, w, h); for (let p = 0; p < n; p++) t0[p] = dX[p] > R ? 1 : 0; const dx = edt(t0, w, h); for (let p = 0; p < n; p++) if (dx[p] > R && !BG[p]) X[p] = 1;
-  const sg = 0.0065 * M, SU = U8(), g2 = blur(X, w, h, 0.03 * M); for (let p = 0; p < n; p++) SU[p] = S[p] || HD[p] ? 1 : 0; const gX = blur(X, w, h, sg).map((v, p) => { const x = p % w, y = (p / w) | 0; if (y > N[1] + 1.6 * r || abs(x - N[0]) > 2.7 * r || arm[p]) return v; const yt = Yt(x); if (yt == null) return v; const k = cl(1.6 - abs(y - yt) / (0.35 * r)) * cl(abs(x - TOP[x < K.E[0] ? -1 : 1].last) / (0.3 * r)) * cl((dHm[p] - 0.04 * M) / (0.03 * M)); return v + (g2[p] - v) * k; }), gS = blur(SU, w, h, sg), dS = edt(S, w, h), B = U8(); for (let p = 0; p < n; p++) if (gX[p] > 0.5 && gS[p] > 0.5 * gX[p] && dS[p] < 12) B[p] = 1;
+  const sg = 0.0065 * M, SU = U8(), g2 = blur(X, w, h, 0.02 * M); for (let p = 0; p < n; p++) SU[p] = S[p] || HD[p] ? 1 : 0; const gX = blur(X, w, h, sg).map((v, p) => { const x = p % w, y = (p / w) | 0; if (y > N[1] + 1.6 * r || abs(x - N[0]) > 2.7 * r || arm[p]) return v; const yt = Yt(x); if (yt == null) return v; const k = cl(1.6 - abs(y - yt) / (0.25 * r)) * cl(abs(x - TOP[x < K.E[0] ? -1 : 1].last) / (0.3 * r)) * cl((dHm[p] - 0.04 * M) / (0.03 * M)); return v + (g2[p] - v) * k; }), gS = blur(SU, w, h, sg), dS = edt(S, w, h), B = U8(); for (let p = 0; p < n; p++) if (gX[p] > 0.5 && gS[p] > 0.5 * gX[p] && dS[p] < 12) B[p] = 1;
   // the hole of the neck is exact
   { const x0 = max(0, floor(K.E[0] - 1.3 * K.A)), x1 = min(w - 1, K.E[0] + 1.3 * K.A); for (let y = 0; y < min(h, N[1] + 0.5 * r); y++) for (let x = x0; x <= x1; x++) { const p = y * w + x; if (B[p] && !arm[p] && hole(x, y)) { B[p] = 0; CUTTED[p] = 1; } } }
   const dB = edt(B, w, h), nB = U8(); for (let p = 0; p < n; p++) nB[p] = B[p] ? 0 : 1; const dI = edt(nB, w, h);
