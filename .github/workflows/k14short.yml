@@ -102,7 +102,7 @@ jobs:
             mkdir -p cliplib /tmp/k14; gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p key.k8
             openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in /tmp/k14/key.k8 -out "$RUNNER_TEMP/sk"
             for c in $(grep -oE "[a-z]+_[a-z0-9_]+_k13'" "kit/wide/$SPEC.js" | tr -d "'" | sort -u); do
-              gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p "$c.tar.enc" || { echo "::error::clip $c is not in k14-clips yet"; exit 1; }
+              gh release download k15-clips -R "${{ github.repository }}" -D /tmp/k14 -p "$c.tar.enc" 2>/dev/null || gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p "$c.tar.enc" || { echo "::error::clip $c is not in k15-clips or k14-clips yet"; exit 1; }
               openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass file:"$RUNNER_TEMP/sk" -in "/tmp/k14/$c.tar.enc" | tar -x -C cliplib; rm -f "/tmp/k14/$c.tar.enc"
             done
             rm -f "$RUNNER_TEMP/sk"; echo "k13 clips: $(ls cliplib | grep -c _k13)"

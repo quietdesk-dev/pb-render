@@ -5,8 +5,9 @@ Adds to the normal clip folder: r%04d.png = one byte per pixel: region id (1 tor
 clip.json gets region: 1, frames[].arms (clavicle, shoulder, elbow, wrist per side + neck, clip px) and collar (collar point - head bone per frame, steady: neck bone + one offset)."""
 import sys, os, json, glob
 import numpy as np
+from multiprocessing import Pool
 from PIL import Image, ImageFilter
-KIT = 'C:/Users/ycbar/OneDrive/Documents/The Trial studio/shorts2d/kit/lib'
+KIT = os.environ.get('K13_KIT', 'C:/Users/ycbar/OneDrive/Documents/The Trial studio/shorts2d/kit/lib')   # K15: the cloud job sets K13_KIT=kit/lib
 ZR = 1.02; MM = ZR * 1000 / 255   # mm per depth level
 sys.path.insert(0, KIT); import cliplib
 _save = Image.Image.save; Image.Image.save = lambda im, fp, format=None, **k: _save(im, fp, format, compress_level=4)   # optimize=True took most of the packing time
@@ -44,26 +45,36 @@ def labels(rgb, M, arms, flat=False):
     return (R + 16 * E + 32 * front + 64 * S).astype(np.uint8), R, z
 
 
+def one(job):
+    """One frame: write its region map, return its arms and (when it can be seen) its collar point relative to the neck."""
+    f, d, out, crop, A3, M, fr = job; cx, cy, ox, oy, w, h = crop; act, ar, hd = A3
+    r = np.asarray(Image.open(os.path.join(d, 'r_' + os.path.basename(f))).convert('RGBA')); r = r[cy - oy:cy - oy + h, cx - ox:cx - ox + w]
+    sh = lambda q: [round(q[0] - cx, 1), round(q[1] - cy, 1)]
+    arms = {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}; L, R, z = labels(r, M, arms, act.startswith('lie')); Image.fromarray(L, 'L').save(out, optimize=True); n = arms['neck']
+    # the collar: where the neck's skin meets the shirt, unless an arm hides it
+    # K14: along the neck's own direction, so it also works for a side view and for somebody lying down
+    hx, hy = hd[0] - cx - n[0], hd[1] - cy - n[1]; hl = max(1.0, float(np.hypot(hx, hy))); ux, uy = hx / hl, hy / hl
+    if uy < -0.5: ux, uy = 0.0, -1.0
+    q = (R == 6) & (shift(R, int(round(3 * uy)), int(round(3 * ux)), 0) == 1); ys, xs = np.nonzero(q); du = (xs - n[0]) * ux + (ys - n[1]) * uy; dv = -(xs - n[0]) * uy + (ys - n[1]) * ux; ok = (np.abs(dv) < 0.12 * M) & (np.abs(du) < 0.14 * M); du, dv = du[ok], dv[ok]; c = None
+    if len(du) > 0.05 * M and np.ptp(dv) > 0.06 * M: a_, b_ = (np.percentile(dv, 2) + np.percentile(dv, 98)) / 2, np.percentile(du, 3); c = (-a_ * uy + b_ * ux, a_ * ux + b_ * uy)
+    return arms, c
+
+
 def main():
     d, cid, nid = sys.argv[1:4]; lib = sys.argv[4] if len(sys.argv) > 4 else 'C:/Users/ycbar/Videos/Powerbound/cliplib-k13'
     os.makedirs(lib, exist_ok=True); cliplib.LIB = lib; cliplib.HERE = lib   # HERE: its cliplib.json goes here, never over kit/lib/cliplib.json
     an = f'{d}/anchors_{cid}.json'; A = json.load(open(an)); A['id'] = nid; fs = sorted(f for f in glob.glob(f'{d}/{cid}_*.png') if f[-8:-4].isdigit()); assert len(fs) == len(A['frames']), (len(fs), len(A['frames']))
     cliplib.cmd_add([nid, *fs, '--char', A['char'], '--action', A['action'], '--angle', A['angle'], '--anchors', an])
-    p = f'{lib}/{nid}/clip.json'; m = json.load(open(p)); ox, oy = A['offset']; cx, cy = m['crop']; M = m['pxPerM']; off = []; nb = []
-    for k, f in enumerate(fs):
-        r = np.asarray(Image.open(os.path.join(d, 'r_' + os.path.basename(f))).convert('RGBA')); r = r[cy - oy:cy - oy + m['h'], cx - ox:cx - ox + m['w']]
-        ar = A['frames'][k]['arms']; sh = lambda q: [round(q[0] - cx, 1), round(q[1] - cy, 1)]
-        L, R, z = labels(r, M, {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}, A['action'].startswith('lie')); Image.fromarray(L, 'L').save(f'{lib}/{nid}/r{k:04d}.png', optimize=True)
-        m['frames'][k]['arms'] = {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}; n = m['frames'][k]['arms']['neck']; nb.append(n)
-        # the collar: where the neck's skin meets the shirt, unless an arm hides it
-        # K14: along the neck's own direction, so it also works for a side view and for somebody lying down
-        hd = A['frames'][k]['head']; hx, hy = hd[0] - cx - n[0], hd[1] - cy - n[1]; hl = max(1.0, float(np.hypot(hx, hy))); ux, uy = hx / hl, hy / hl
-        if uy < -0.5: ux, uy = 0.0, -1.0
-        q = (R == 6) & (shift(R, int(round(3 * uy)), int(round(3 * ux)), 0) == 1); ys, xs = np.nonzero(q); du = (xs - n[0]) * ux + (ys - n[1]) * uy; dv = -(xs - n[0]) * uy + (ys - n[1]) * ux; ok = (np.abs(dv) < 0.12 * M) & (np.abs(du) < 0.14 * M); du, dv = du[ok], dv[ok]
-        if len(du) > 0.05 * M and np.ptp(dv) > 0.06 * M: a_, b_ = (np.percentile(dv, 2) + np.percentile(dv, 98)) / 2, np.percentile(du, 3); off.append((-a_ * uy + b_ * ux, a_ * ux + b_ * uy))
+    p = f'{lib}/{nid}/clip.json'; m = json.load(open(p)); ox, oy = A['offset']; cx, cy = m['crop']; M = m['pxPerM']
+    jobs = [(f, d, f'{lib}/{nid}/r{k:04d}.png', (cx, cy, ox, oy, m['w'], m['h']), (A['action'], A['frames'][k]['arms'], A['frames'][k]['head']), M, None) for k, f in enumerate(fs)]; NP = int(os.environ.get('K13_JOBS', '1'))
+    if NP > 1:
+        with Pool(NP) as P: res = P.map(one, jobs, chunksize=1)
+    else: res = [one(j) for j in jobs]
+    for k, (arms, _) in enumerate(res): m['frames'][k]['arms'] = arms
+    nb = [a['neck'] for a, _ in res]; off = [c for _, c in res if c is not None]
     o = np.median(np.array(off), 0) if off else (0, 0.0); print(f'{nid}: collar seen in {len(off)}/{len(fs)} frames, offset {o}, spread {np.ptp(np.array(off), 0) if off else None}')
     m['region'] = 1; m['collar'] = [[round(n[0] + o[0] - fr['head'][0], 1), round(n[1] + o[1] - fr['head'][1], 1)] for n, fr in zip(nb, m['frames'])]
     json.dump(m, open(p, 'w'), indent=1); print('collar - head', m['collar'][0], m['collar'][len(fs) // 2])
 
 
-main()
+if __name__ == '__main__': main()
