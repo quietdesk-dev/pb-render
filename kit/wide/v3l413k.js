@@ -38,7 +38,7 @@ const ANG = ['beach_a', 'beach_c', 'sea_c', 'field_a', 'living_a_party', 'living
 const X = await S0('s413-did-a-polar-plunge', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
-const K = { arms: 'g_arms_up_front_k13', shock: 'g_shocked_front_k13', run: 'g_run_side_k13', dive: 'g_yanked_side_k13', laugh: 'g_laugh_34_k13', cough: 'g_cough_34_k13', catch: 'g_catch_34_k13', lie: 'g_lie_floor_34_k13', drink: 'g_drink_34_k13', cheek: 'g_ride_34_cheek_k13', fwave: 'f_wave_front_k13', flaugh: 'f_laugh_34_k13', fshock: 's_shocked_front_k13', frun: 't_run_side_k13', mup: 'm_hold_up_front_k13', mpoint: 'm_point_34_k13', med: 'u_walk_side_k13', exam: 'dr_doc_exam_34_k13' };
+const K = { arms: 'g_arms_up_front_k13', shock: 'g_shocked_front_k13', run: 'g_run_side_k13', dive: 'g_yanked_side_k13', laugh: 'g_laugh_34_k13', cough: 'g_cough_34_k13', catch: 'g_catch_34_k13', lie: 'g_lie_floor_34_k13', drink: 'g_drink_34_k13', cheek: 'g_ride_34_cheek_k13', fwave: 'f_wave_front_k13', flaugh: 'f_laugh_34_k13', fshock: 's_shocked_front_k13', frun: 'f_run_side_k13', mup: 'm_hold_up_front_k13', mpoint: 'm_point_34_k13', med: 'u_walk_side_k13', exam: 'dr_doc_exam_34_k13' };
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 await loadRegions(C, IDS.filter((id) => C.meta(id).region));
 CAST.hero = { ...REAL_CAST.guyB, kind: 'sweater', top: '#E8202F', pants: '#E8202F' };                       // red long johns
