@@ -1,0 +1,647 @@
+{
+ "s406_001": {
+  "start": 0.0,
+  "end": 3.575,
+  "onsets": [],
+  "text": "This guy stepped on a rake and ended up in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "stepped",
+    0.551,
+    0.801
+   ],
+   [
+    "on",
+    0.851,
+    0.901
+   ],
+   [
+    "a",
+    0.901,
+    1.026
+   ],
+   [
+    "rake",
+    1.026,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "ended",
+    1.451,
+    1.701
+   ],
+   [
+    "up",
+    1.776,
+    1.876
+   ],
+   [
+    "in",
+    1.901,
+    2.001
+   ],
+   [
+    "the",
+    2.001,
+    2.051
+   ],
+   [
+    "ER.",
+    2.351,
+    2.576
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s406_002": {
+  "start": 3.575,
+  "end": 6.995,
+  "onsets": [],
+  "text": "His mom says no video games until the whole yard is raked.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    3.901,
+    4.051
+   ],
+   [
+    "mom",
+    4.101,
+    4.376
+   ],
+   [
+    "says",
+    4.426,
+    4.601
+   ],
+   [
+    "no",
+    4.676,
+    4.851
+   ],
+   [
+    "video",
+    4.901,
+    5.176
+   ],
+   [
+    "games",
+    5.226,
+    5.526
+   ],
+   [
+    "until",
+    5.551,
+    5.726
+   ],
+   [
+    "the",
+    5.751,
+    5.801
+   ],
+   [
+    "whole",
+    5.851,
+    6.101
+   ],
+   [
+    "yard",
+    6.151,
+    6.451
+   ],
+   [
+    "is",
+    6.476,
+    6.576
+   ],
+   [
+    "raked.",
+    6.651,
+    6.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s406_003": {
+  "start": 6.995,
+  "end": 10.465,
+  "onsets": [],
+  "text": "He drops the rake, teeth up, and dives into the leaf pile.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.351,
+    7.426
+   ],
+   [
+    "drops",
+    7.476,
+    7.801
+   ],
+   [
+    "the",
+    7.851,
+    7.901
+   ],
+   [
+    "rake,",
+    7.951,
+    8.21
+   ],
+   [
+    "teeth",
+    8.351,
+    8.626
+   ],
+   [
+    "up,",
+    8.676,
+    8.826
+   ],
+   [
+    "and",
+    8.901,
+    8.976
+   ],
+   [
+    "dives",
+    9.051,
+    9.451
+   ],
+   [
+    "into",
+    9.476,
+    9.626
+   ],
+   [
+    "the",
+    9.651,
+    9.701
+   ],
+   [
+    "leaf",
+    9.751,
+    9.93
+   ],
+   [
+    "pile.",
+    10.001,
+    10.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s406_004": {
+  "start": 10.465,
+  "end": 12.735,
+  "onsets": [],
+  "text": "On the way back, he steps right on the rake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    10.826,
+    10.926
+   ],
+   [
+    "the",
+    10.926,
+    10.976
+   ],
+   [
+    "way",
+    11.026,
+    11.201
+   ],
+   [
+    "back,",
+    11.251,
+    11.501
+   ],
+   [
+    "he",
+    11.551,
+    11.626
+   ],
+   [
+    "steps",
+    11.676,
+    11.951
+   ],
+   [
+    "right",
+    12.026,
+    12.226
+   ],
+   [
+    "on",
+    12.276,
+    12.376
+   ],
+   [
+    "the",
+    12.376,
+    12.426
+   ],
+   [
+    "rake.",
+    12.476,
+    12.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s406_005": {
+  "start": 12.735,
+  "end": 16.005,
+  "onsets": [],
+  "text": "The handle flies up and smacks him between the eyes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.101,
+    13.151
+   ],
+   [
+    "handle",
+    13.201,
+    13.551
+   ],
+   [
+    "flies",
+    13.626,
+    13.976
+   ],
+   [
+    "up",
+    14.026,
+    14.201
+   ],
+   [
+    "and",
+    14.226,
+    14.301
+   ],
+   [
+    "smacks",
+    14.376,
+    14.701
+   ],
+   [
+    "him",
+    14.726,
+    14.826
+   ],
+   [
+    "between",
+    14.876,
+    15.126
+   ],
+   [
+    "the",
+    15.151,
+    15.251
+   ],
+   [
+    "eyes.",
+    15.326,
+    15.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s406_006": {
+  "start": 16.005,
+  "end": 19.465,
+  "onsets": [],
+  "text": "His mom sees it from the kitchen window and drops her coffee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.314,
+    16.464
+   ],
+   [
+    "mom",
+    16.539,
+    16.889
+   ],
+   [
+    "sees",
+    16.989,
+    17.239
+   ],
+   [
+    "it",
+    17.289,
+    17.364
+   ],
+   [
+    "from",
+    17.414,
+    17.564
+   ],
+   [
+    "the",
+    17.564,
+    17.614
+   ],
+   [
+    "kitchen",
+    17.664,
+    17.964
+   ],
+   [
+    "window",
+    18.014,
+    18.389
+   ],
+   [
+    "and",
+    18.439,
+    18.514
+   ],
+   [
+    "drops",
+    18.564,
+    18.864
+   ],
+   [
+    "her",
+    18.889,
+    18.964
+   ],
+   [
+    "coffee.",
+    19.014,
+    19.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s406_007": {
+  "start": 19.465,
+  "end": 23.125,
+  "onsets": [],
+  "text": "She drives him to the ER, holding ice on his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    19.889,
+    19.964
+   ],
+   [
+    "drives",
+    20.014,
+    20.389
+   ],
+   [
+    "him",
+    20.414,
+    20.564
+   ],
+   [
+    "to",
+    20.614,
+    20.664
+   ],
+   [
+    "the",
+    20.689,
+    20.789
+   ],
+   [
+    "ER,",
+    20.864,
+    21.439
+   ],
+   [
+    "holding",
+    21.514,
+    21.864
+   ],
+   [
+    "ice",
+    21.939,
+    22.214
+   ],
+   [
+    "on",
+    22.239,
+    22.314
+   ],
+   [
+    "his",
+    22.339,
+    22.464
+   ],
+   [
+    "face.",
+    22.514,
+    22.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s406_008": {
+  "start": 23.125,
+  "end": 26.265,
+  "onsets": [],
+  "text": "He gets stitches on his forehead and a stripe-shaped bruise.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.314,
+    23.389
+   ],
+   [
+    "gets",
+    23.439,
+    23.614
+   ],
+   [
+    "stitches",
+    23.664,
+    23.989
+   ],
+   [
+    "on",
+    24.014,
+    24.114
+   ],
+   [
+    "his",
+    24.139,
+    24.264
+   ],
+   [
+    "forehead",
+    24.339,
+    24.764
+   ],
+   [
+    "and",
+    24.814,
+    24.889
+   ],
+   [
+    "a",
+    24.914,
+    24.939
+   ],
+   [
+    "stripe-shaped",
+    24.989,
+    25.62
+   ],
+   [
+    "bruise.",
+    25.714,
+    26.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s406_009": {
+  "start": 26.265,
+  "end": 29.56,
+  "onsets": [],
+  "text": "Now the rake hangs on his bedroom wall, like a trophy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.614,
+    26.864
+   ],
+   [
+    "the",
+    26.914,
+    26.964
+   ],
+   [
+    "rake",
+    27.014,
+    27.239
+   ],
+   [
+    "hangs",
+    27.314,
+    27.664
+   ],
+   [
+    "on",
+    27.689,
+    27.764
+   ],
+   [
+    "his",
+    27.789,
+    27.914
+   ],
+   [
+    "bedroom",
+    27.989,
+    28.364
+   ],
+   [
+    "wall,",
+    28.414,
+    28.689
+   ],
+   [
+    "like",
+    28.739,
+    28.889
+   ],
+   [
+    "a",
+    28.914,
+    28.939
+   ],
+   [
+    "trophy.",
+    29.014,
+    29.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
