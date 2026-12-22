@@ -115,9 +115,9 @@ export async function loadRegions(C, ids) { for (const id of ids) if (!C.meta(id
 export const setRegion = (id, k, a) => { (REG[id] = REG[id] || [])[k] = a; };   // plain-node harness
 // the same record hybrid.js process() makes: { hs, cv, ov, N, r, M, H }
 export function body13(im, id, k, m, C, sprite, RAWO) {
-  const w = m.w, h = m.h, rg = REG[id] && REG[id][k] || (globalThis.__CLIP_REGION && globalThis.__CLIP_REGION(id, k)); if (!rg) throw { clipMiss: 1 };   // not decoded yet: hybrid.js skips this person, clips.js draws the picture again
+  const w = m.w, h = m.h; let rg = REG[id] && REG[id][k] || (globalThis.__CLIP_REGION && globalThis.__CLIP_REGION(id, k)); if (!rg) throw { clipMiss: 1 };   // not decoded yet: hybrid.js skips this person, clips.js draws the picture again
  
-  const cv = new OffscreenCanvas(w, h), g = cv.getContext('2d', { willReadFrequently: true }); RAWO.call(g, im, 0, 0); const D = g.getImageData(0, 0, w, h), d = D.data;
+  const cv = new OffscreenCanvas(w, h), g = cv.getContext('2d', { willReadFrequently: true }); RAWO.call(g, im, 0, 0); const D = g.getImageData(0, 0, w, h), d = D.data; if (C._hold) ({ rg, m } = C._hold.apply(d, rg, w, h, m, k));   // hold.js (opt-in): the arm is moved before it is painted, so its hand is at the prop
   const z = paint13(d, rg, w, h, m, k, C, sprite), { arm, HD, dHD, N, hands, r, M, cx, cy, ow } = z; g.putImageData(D, 0, 0);
   const da = edt(arm, w, h), RING = 1.2 * ow, dark = (p) => max(d[p * 4], d[p * 4 + 1], d[p * 4 + 2]) < 52, kk = (C._k || 1.5) * 1.75 * r / 60; let any = false;
   const ov = new OffscreenCanvas(w, h), og = ov.getContext('2d', { willReadFrequently: true }), O = og.createImageData(w, h), put = (I, q, p) => { for (let j = 0; j < 4; j++) I.data[q + j] = d[p * 4 + j]; };
@@ -126,4 +126,5 @@ export function body13(im, id, k, m, C, sprite, RAWO) {
   if (any) { og.putImageData(O, 0, 0); if (sprite) for (const [n, [hx, hy]] of hands) if (hypot(hx - cx, hy - cy) < 1.95 * r && sprite.B.hs[n]) { og.save(); og.translate(hx + (sprite.dx || 0) * M, hy + (sprite.dy || 0) * M); og.rotate(sprite.rot || 0); RAWO.call(og, sprite.B.hs[n], -200, -200); og.restore(); } }
   const hs = {}; for (const [n, [hx, hy]] of hands) { const a = new OffscreenCanvas(400, 400), ag = a.getContext('2d'), I = ag.createImageData(400, 400), own = n === 'R' ? 4 : 5; for (let y = 0; y < 400; y++) for (let x = 0; x < 400; x++) { const X = round(hx) - 200 + x, Y = round(hy) - 200 + y; if (X < 0 || Y < 0 || X >= w || Y >= h) continue; const p = Y * w + X; if (HD[p] && (rg[p] & 15) === own) put(I, (y * 400 + x) * 4, p); } ag.putImageData(I, 0, 0);
     const b = new OffscreenCanvas(400, 400), bg = b.getContext('2d'), q = ow * 0.8; for (let i = 0; i < 12; i++) RAWO.call(bg, a, q * cos(i * PI / 6), q * sin(i * PI / 6)); bg.globalCompositeOperation = 'source-in'; bg.fillStyle = INK; bg.fillRect(0, 0, 400, 400); bg.globalCompositeOperation = 'source-over'; RAWO.call(bg, a, 0, 0); hs[n] = b; }
-  return { hs, cv, ov: any ? ov : null, N, r, M, H: [cx, cy] }; }
+  let lb = null; if (C._hold) { lb = {}; for (const s of C._hold.sides) { const L = C._hold.limb(rg, w, h, M, m.frames[k].arms[s], s, (C._hold.onlyHand || []).includes(s)), dL = edt(L, w, h), own = s === 'R' ? [2, 4] : [3, 5], c = new OffscreenCanvas(w, h), cg = c.getContext('2d'), I = cg.createImageData(w, h); for (let p = 0; p < w * h; p++) if (L[p] || dL[p] < RING && dark(p) && (!(rg[p] & 15) || HD[p] || dL[p] < 0.8 * RING)) put(I, p * 4, p); cg.putImageData(I, 0, 0); lb[s] = c; } }   // hold.js: each holding forearm + hand alone, drawn again over the prop
+  return { hs, cv, ov: any ? ov : null, N, r, M, H: [cx, cy], lb }; }

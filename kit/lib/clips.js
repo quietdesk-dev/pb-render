@@ -38,7 +38,7 @@ const ahead = (id, k) => { const m = META[id]; for (let i = 1; i <= AHEAD; i++) 
 export const needRegions = (id) => { if (!META[id].region) throw new Error(id + ' has no region maps'); REG_ON.add(id); };
 const trim = () => { let live = [...LIVE].filter(([, e]) => e.v != null); globalThis.CLIP_MAXLIVE = max(globalThis.CLIP_MAXLIVE, live.length); if (live.length <= KEEP) return; live.sort((a, b) => a[1].use - b[1].use); for (const [key, e] of live.slice(0, live.length - KEEP)) { if (e.v instanceof HTMLImageElement) e.v.src = ''; LIVE.delete(key); } };
 // filmc.html: window.renderAt = CLIP_RENDER(window.renderAt)
-globalThis.CLIP_RENDER = (draw) => (LOOP = true, async (t) => { for (let n = 0; ; n++) { MISS = new Map(); PEND = []; SNAP = []; globalThis.__CLIP_FH = []; const log = draw(t), miss = [...MISS.values()]; if (!miss.length) { trim(); return log; } if (n > 12) throw new Error('clips: frames still missing after 12 tries at ' + t); await Promise.all(miss.map((e) => e.pr)); } });
+globalThis.CLIP_RENDER = (draw) => (LOOP = true, async (t) => { for (let n = 0; ; n++) { MISS = new Map(); PEND = []; SNAP = []; globalThis.__CLIP_FH = []; globalThis.__HOLD = []; const log = draw(t), miss = [...MISS.values()]; if (!miss.length) { trim(); return log; } if (n > 12) throw new Error('clips: frames still missing after 12 tries at ' + t); await Promise.all(miss.map((e) => e.pr)); } });
 
 async function loadClip(id) {
   if (META[id]) return META[id];
@@ -121,7 +121,7 @@ export async function useClips(X, ids) {
         // logs (screen px through the live transform = exactly what was drawn)
         const M = g.getTransform(), sk = hypot(M.a, M.b), S2 = (w) => [M.a * w[0] + M.c * w[1] + M.e, M.b * w[0] + M.d * w[1] + M.f];
         const h = fr.head, hs = S2(T.P(h[0], h[1])), r = h[2] * T.s * sk, b0 = S2(T.P(fr.box[0], fr.box[1])), b1 = S2(T.P(fr.box[2], fr.box[3]));
-        const e = { id, head: [hs[0], hs[1], r], box: [min(b0[0], b1[0]), min(b0[1], b1[1]), max(b0[0], b1[0]), max(b0[1], b1[1])], slide: [] };
+        const e = { id, clip: q[1], head: [hs[0], hs[1], r], box: [min(b0[0], b1[0]), min(b0[1], b1[1]), max(b0[0], b1[0]), max(b0[1], b1[1])], slide: [] };
         const pr = (q[2] || {}).prop || o.prop; if (held && pr) { const hp = S2(T.P(held[0], held[1])); e.hand = [hp[0], hp[1], (pr.r ?? 40) * T.s * sk]; }
         // CLIP FOOT SLIDE: a foot planted in this clip frame AND the one before must land on the same floor spot (world metres)
         if (L.length === 1 && fr.feet) { const gN = gOf(q, t); if (gN >= 1) { const A = info(q, gN - 1, t);
@@ -139,8 +139,8 @@ export async function useClips(X, ids) {
   C.fore = (people, over = []) => [...people.map((p) => p.draw), ...over, (g) => { const fh = []; for (const [id, x, y, w, h, d0] of SNAP) { const d1 = g.getImageData(x, y, w, h).data; let ch = 0;
       for (let i = 0; i < d0.length; i += 4) if (abs(d0[i] - d1[i]) + abs(d0[i + 1] - d1[i + 1]) + abs(d0[i + 2] - d1[i + 2]) > 60) ch++; if (ch / (d0.length / 4) > 0.55) fh.push(id); } SNAP = []; globalThis.__CLIP_FH = (globalThis.__CLIP_FH || []).concat(fh); }];
   // the gate logger (post pass, once per X): drains what the clip people drew this frame into the engine log
-  if (!HOOKED.has(X)) { HOOKED.add(X); X.over.unshift((g, t, log) => { const E = PEND; PEND = []; SNAP = []; const fh = globalThis.__CLIP_FH || []; globalThis.__CLIP_FH = [];
-    if (!log) return; if (E.length) log.cp = 1;
+  if (!HOOKED.has(X)) { HOOKED.add(X); X.over.unshift((g, t, log) => { const E = PEND; PEND = []; SNAP = []; const fh = globalThis.__CLIP_FH || [], ho = globalThis.__HOLD || []; globalThis.__CLIP_FH = []; globalThis.__HOLD = [];
+    if (!log) return; if (E.length) { log.cp = 1; log.cl = E.map((e) => [e.id, e.clip]); } if (ho.length) log.hold = ho;   // cl / hold: for tools/hold_check.py
     for (const e of E) { const [x, y, r] = e.head, seq = (log.fz = log.fz || []).length;
       log.heads.push([x, y, r, e.id]); log.bodies.push([round(e.box[0]), round(e.box[1]), round(e.box[2]), round(e.box[3]), e.id, 0]); log.fz.push([e.id, seq, round(x), round(y), round(r), 0]);
       if (e.hand) { const [hx, hy, hr] = e.hand; (log.ar = log.ar || []).push([e.id, seq, 'F', ...[0, 0, 0, 0].flatMap(() => [round(hx), round(hy)]), +(hr * 0.5).toFixed(1), +hr.toFixed(1), 1]); }
