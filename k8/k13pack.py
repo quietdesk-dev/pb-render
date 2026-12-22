@@ -5,7 +5,7 @@ Adds to the normal clip folder: r%04d.png = one byte per pixel: region id (1 tor
 clip.json gets region: 1, frames[].arms (clavicle, shoulder, elbow, wrist per side + neck, clip px) and collar (collar point - head bone per frame, steady: neck bone + one offset)."""
 import sys, os, json, glob
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 KIT = 'C:/Users/ycbar/OneDrive/Documents/The Trial studio/shorts2d/kit/lib'
 ZR = 1.02; MM = ZR * 1000 / 255   # mm per depth level
 sys.path.insert(0, KIT); import cliplib
@@ -25,11 +25,13 @@ def labels(rgb, M, arms):
     # the sleeve's edge on the chest also counts where the arm lies almost flat on it (small depth step): below the armpit every border sleeve / chest is a real edge
     yy, xx = np.mgrid[0:R.shape[0], 0:R.shape[1]]
     for sd, rid in (('R', 2), ('L', 3)):
-        _, Sh, El, Wr = [np.array(q, float) for q in arms[sd]]; u = El - Sh; t = ((xx - Sh[0]) * u[0] + (yy - Sh[1]) * u[1]) / max(1.0, float(u @ u)); a2 = R == rid
-        near = (R == 1) & (shift(a2, 0, 1, False) | shift(a2, 0, -1, False) | shift(a2, 1, 0, False) | shift(a2, -1, 0, False))
-        E |= near & (t > 0.52)
+        _, Sh, El, Wr = [np.array(q, float) for q in arms[sd]]; u = El - Sh; t = ((xx - Sh[0]) * u[0] + (yy - Sh[1]) * u[1]) / max(1.0, float(u @ u))
+        bl = np.asarray(Image.fromarray(((R == rid) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.009 * M))); a2 = (R == rid) & (t > 0.62) | (bl > 127) & (t <= 0.62)   # the painted border is jagged at the armpit
+        near = ((R == 1) | (R == rid) & ~a2) & (shift(a2, 0, 1, False) | shift(a2, 0, -1, False) | shift(a2, 1, 0, False) | shift(a2, -1, 0, False))
+        v = Wr - El; q = np.clip(((xx - El[0]) * v[0] + (yy - El[1]) * v[1]) / max(1.0, float(v @ v)), 0, 1); f = np.hypot(xx - El[0] - q * v[0], yy - El[1] - q * v[1]) < 0.06 * M
+        E |= near & ((t > 0.42) | f)
     hd = z[R == 6]; front = np.isin(R, (2, 3, 4, 5)) & (z < (np.median(hd) if len(hd) else 0) - 30 / MM)
-    cast = np.isin(R, (2, 3, 4, 5)); zc = np.where(cast, z, 999); S = np.zeros(R.shape, bool); L = int(round(0.026 * M))
+    cast = np.isin(R, (2, 3, 4, 5)); zc = np.where(cast & (yy > arms['neck'][1] + 0.05 * M), z, 999); S = np.zeros(R.shape, bool); L = int(round(0.026 * M))
     for s in range(1, L + 1):   # an arm or hand within L px above (a little to the left), at least 12 mm nearer to the camera
         S |= (R == 1) & (shift(zc, s, int(round(0.25 * s)), 999) < z - 12 / MM)
     return (R + 16 * E + 32 * front + 64 * S).astype(np.uint8), R, z
@@ -44,7 +46,7 @@ def main():
     for k, f in enumerate(fs):
         r = np.asarray(Image.open(os.path.join(d, 'r_' + os.path.basename(f))).convert('RGBA')); r = r[cy - oy:cy - oy + m['h'], cx - ox:cx - ox + m['w']]
         ar = A['frames'][k]['arms']; sh = lambda q: [round(q[0] - cx, 1), round(q[1] - cy, 1)]
-        L, R, z = labels(r, M, {s: [sh(q) for q in ar[s]] for s in 'LR'}); Image.fromarray(L, 'L').save(f'{lib}/{nid}/r{k:04d}.png', optimize=True)
+        L, R, z = labels(r, M, {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}); Image.fromarray(L, 'L').save(f'{lib}/{nid}/r{k:04d}.png', optimize=True)
         m['frames'][k]['arms'] = {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}; n = m['frames'][k]['arms']['neck']; nb.append(n)
         # the collar: where the neck's skin meets the shirt, unless an arm hides it
         q = (R == 6) & (shift(R, -3, 0, 0) == 1); ys, xs = np.nonzero(q); ok = (np.abs(xs - n[0]) < 0.12 * M) & (np.abs(ys - n[1]) < 0.14 * M); xs, ys = xs[ok], ys[ok]
