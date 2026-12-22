@@ -86,7 +86,8 @@ def pole(X, s, S0, p):
     """Elbow in: keep the pole's back / down parts, cut what points away from the body."""
     if not ON or not F('polein', 1): return p
     sx = 1 if s == 'L' else -1; d = p - S0; o = d.dot(X.Lf) * sx
-    if o > 0: d -= X.Lf * sx * o * (1 - F('out', 0.15))
+    k = F('out', 0.15) if s == 'R' or X.c['angle'] != '34' else F('outfar', 1.0)   # 3/4 view: the far arm keeps its elbow out, else it disappears behind the chest
+    if o > 0: d -= X.Lf * sx * o * (1 - k)
     return S0 + d
 
 
