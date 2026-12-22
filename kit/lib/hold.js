@@ -55,7 +55,7 @@ const elbow = (d, rg, w, h, M, sd, z, NEW) => { const sid = sd === 'R' ? 2 : 3; 
 
 // what hybrid.js / hybridbody13.js use: arms = { R: reach(...), L: ... } -> the frame's moved pixels + map + anchors
 export function moveArms(d, rg0, w, h, m, k, arms, o = {}) { const rg = rg0.slice(), fr = m.frames[k], f2 = { ...fr, hands: { ...fr.hands }, arms: { ...fr.arms } };
-  for (const sd of Object.keys(arms).sort((a, b) => ((o.behind || []).includes(b) ? 1 : 0) - ((o.behind || []).includes(a) ? 1 : 0))) { const z = arms[sd]; if (hypot(z.H2[0] - z.H[0], z.H2[1] - z.H[1]) > 1 || abs(z.om) > 0.01) { moveArm(d, rg, w, h, m.pxPerM, sd, z, { behind: (o.behind || []).includes(sd), solid: o.solid && o.solid[sd], coat: m.char === 'doctor' }); }
+  for (const sd of Object.keys(arms).sort((a, b) => ((o.behind || []).includes(a) ? 1 : 0) - ((o.behind || []).includes(b) ? 1 : 0))   /* the near arm first: the far hand behind it is filled whole before it moves */) { const z = arms[sd]; if (hypot(z.H2[0] - z.H[0], z.H2[1] - z.H[1]) > 1 || abs(z.om) > 0.01) { moveArm(d, rg, w, h, m.pxPerM, sd, z, { behind: (o.behind || []).includes(sd), solid: o.solid && o.solid[sd], coat: m.char === 'doctor' }); }
     f2.hands[sd] = z.H2; f2.arms[sd] = [fr.arms[sd][0], z.S, z.E2, z.W2]; }
   return { rg, m: { ...m, frames: { [k]: f2 } } }; }
 // which painted pixels are this arm's forearm + hand (they are drawn again over the prop)
@@ -126,7 +126,7 @@ export const wheel = (o) => { const steer = o.steer || (() => 0), shake = o.shak
     solve: (c) => { const { m, k, t, M } = c, fr = m.frames[k], arms = {}, G = {}; for (const sd of Object.keys(hold)) { G[sd] = rim(hold[sd] + steer(t), t); arms[sd] = reach(fr.arms[sd], fr.hands[sd], c.fromPlate(add(G[sd], o.palm || [0, 0])), M, (o.wrist || {})[sd] || 0); }
       return { arms, mid: (g) => { g.save(); g.setTransform(c.M0); draw(g, t); for (const sd of Object.keys(hold)) { const z = arms[sd], hs = c.toPlate(z.H2); note(g, { kind: 'fixed', who: c.who, prop: 'wheel', plate: hub(t), ppm: o.ppm, anchor: hub(t), hand: hs, grip: G[sd], s: c.q.s * c.sc, u: 1 }); } g.restore(); } }; } } }; };
 // a drive clip's plate with its own painted wheel: these numbers put ours in its place (cover = the plate's wheel painted over: door, door pull, trim)
-export const CAR = { car_s: { hub: [1028, 1545], a: 225, b: 75, lean: 0.33, post: [1392, 1652], w: 36, lw: 8, ppm: 1748,
+export const CAR = { car_s: { trim: [18, 33], hub: [1028, 1545], a: 225, b: 75, lean: 0.33, post: [1392, 1652], w: 36, lw: 8, ppm: 1748,
   cover: (g) => { g.save(); const G = g.createLinearGradient(0, 1470, 0, 1730); G.addColorStop(0, 'rgb(0,8,88)'); G.addColorStop(0.5, 'rgb(0,7,85)'); G.addColorStop(1, 'rgb(0,2,72)'); g.fillStyle = G; poly(g, [[1000, 1455], [1150, 1455], [1150, 1735], [880, 1735], [880, 1690], [940, 1560], [985, 1500]]); g.fill(); g.fillStyle = 'rgb(202,199,206)'; rr(g, 971, 1459, 193, 73, 5); g.fill(); g.fillStyle = 'rgb(246,92,22)'; g.fillRect(860, 1585, 170, 20); g.fillStyle = 'rgb(189,34,5)'; g.fillRect(860, 1604, 170, 81); g.fillStyle = 'rgb(130,20,2)'; g.fillRect(1024, 1585, 8, 100); g.restore(); } } };
 
 export const HOLD = { atMouth, grip, wheel, mouthOf, note, PROPS, CAR, FACE };
