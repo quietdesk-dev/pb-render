@@ -28,7 +28,7 @@ export default function spec() {
   // ---------- 1 FRAME 0 "This guy took cold medicine" (bed_teen_b): sick in bed; two medicine boxes on the nightstand ----------
   const A1 = 'bed_teen_b', lh = pt(A1, 'lieHead'), g1 = C.person(A1, { id: 'hero', acts: [[0, CL.G_lie_awake]] });
   const sick = (P) => (g, tl, v, t) => { const [hx, hy, r] = P.headAt(t); flush(g, hx, hy, r * 1.05, 0.55); };
-  X.shot(A1, 0, c2, { label: '1 he took cold medicine (frame 0: sick in bed, two medicine boxes on the nightstand)', cam: camOn(g1, 0, c2, 330, { dx: 0.6, dy: 1.3 }), people: [], fore: [...C.fore([g1]), sick(g1)] });
+  X.shot(A1, 0, c2, { label: '1 he took cold medicine (frame 0: sick in bed, two medicine boxes on the nightstand)', cam: X.KC(0, [[0, ...cc(645, 1650, 0.84)], [c2, ...cc(645, 1650, 0.86)]]), people: [], fore: [...C.fore([g1]), sick(g1)] });
   // ---------- 2 "He's sick, so he takes a pill from one box." (bath_s): water from a cup, the blue box on the counter ----------
   const A2 = 'bath_m', g2 = C.person(A2, { id: 'hero', at: 'mirFeet', acts: [[c2, CL.G_drink, { prop: { hand: 'R', draw: cm(B.cup, 'G_drink'), r: 45 } }]] });
   X.shot(A2, c2, c3, { label: '2 he takes a pill from one box (bathroom: he swallows it with a cup of water)', cam: camOn(g2, c2, c3, 340, { dx: 0.4, dy: 1.8 }), people: [], fore: C.fore([g2]) });
@@ -41,11 +41,11 @@ export default function spec() {
   const A5 = 'bath_w', g5 = C.person(A5, { id: 'hero', at: [1050, 2000], acts: [[c5, CL.G_clutch_stomach]], flip: true });
   X.shot(A5, c5, c6, { label: "5 by morning his stomach hurts, he can't stop throwing up (by the toilet, hands on his belly)", cam: camOn(g5, c5, c6, 340, { dx: 0.4, dy: 2.0 }), people: [], fore: C.fore([g5]) });
   // ---------- 6a "His sister drives" (car_s) ----------
-  const s6 = C.person('car_s', { id: 'sis', at: 'dHip', acts: [[c6, CL.S_drive, { root: false }]], shadow: false });
-  X.shot('car_s', c6, c6b, { label: '6a his sister drives (car: the sister at the wheel)', cam: camOn(s6, c6, c6b, 380, { dx: 0.8, dy: 1.6 }), people: [], fore: C.fore([s6], [layer('car_s', 'console')]) });
+  const s6 = C.person('car_s', { id: 'sis', at: [455, 1999, 2009], k: 0.95, acts: [[c6, CL.S_drive, { root: false }]], shadow: false });
+  X.shot('car_s', c6, c6b, { label: '6a his sister drives (car: the sister at the wheel)', cam: camOn(s6, c6, c6b, 325, { dx: 3, dy: 1.6, k: 1.02 }), people: [], fore: C.fore([s6], [layer('car_s', 'console')]) });
   // ---------- 6b "him to the ER." (car_ps): he slumps in the passenger seat ----------
-  const g6 = C.person('car_ps', { id: 'hero', at: 'pHip', acts: [[c6b, CL.G_ride, { root: false }]], shadow: false });
-  X.shot('car_ps', c6b, c7, { label: '6b him to the ER (passenger seat, slumped against the window)', cam: camOn(g6, c6b, c7, 400, { dy: 1.5 }), people: [], fore: [...C.fore([g6], [layer('car_ps', 'console')]), sick(g6)] });
+  const g6 = C.person('car_ps', { id: 'hero', at: [895, 1999, 2009], k: 0.95, acts: [[c6b, CL.G_ride, { root: false }]], shadow: false });
+  X.shot('car_ps', c6b, c7, { label: '6b him to the ER (passenger seat, slumped against the window)', cam: camOn(g6, c6b, c7, 330, { dx: 0.6, dy: 1.5, k: 1.02 }), people: [], fore: [...C.fore([g6], [layer('car_ps', 'console')]), sick(g6)] });
   // ---------- 7 "The doctor says he took too much, and it's hurting his liver." (er2_b): in the ER bed; the doctor points at a liver scan on the wall screen ----------
   const A7 = 'er2_b', hd7 = pt(A7, 'head'), g7 = C.person(A7, { id: 'hero', at: [hd7[0] - 60, hd7[1] + 260], h: 0.6, acts: [[c7, CL.G_lie_awake]], clipBelow: 2100 }),
     d7 = C.person(A7, { id: 'doc', at: 'docFeet', acts: [[c7, CL.DR_doc_explain]] });
@@ -54,7 +54,7 @@ export default function spec() {
   // ---------- 8 "After days of treatment, he is going to be fine." (er2_a): sitting up in the bed, an IV bag, feeling better ----------
   const A8 = 'er2_a', hd8 = pt(A8, 'head'), g8 = C.person(A8, { id: 'hero', at: [hd8[0] - 40, hd8[1] + 180], h: 0.6, acts: [[c8, CL.G_sit_up_bed]], clipBelow: 2300 });
   const iv = (g) => { const [ix, iy] = pt(A8, 'iv'); B.ivBag(g, ix, iy, 220); };
-  X.shot(A8, c8, c9, { label: '8 after days of treatment he is going to be fine (sitting up in the hospital bed, an IV, smiling)', cam: camOn(g8, c8, c9, 360, { dx: 0.5, dy: 1.6 }), people: [], fore: [iv, ...C.fore([g8], [layer(A8, 'blanket'), layer(A8, 'rails')])] });
+  X.shot(A8, c8, c9, { label: '8 after days of treatment he is going to be fine (sitting up in the hospital bed, an IV, smiling)', cam: X.KC(c8, [[c8, ...cc(640, 1760, 0.95)], [c9, ...cc(640, 1760, 0.97)]]), people: [], fore: [iv, ...C.fore([g8], [layer(A8, 'blanket'), layer(A8, 'rails')])] });
   // ---------- 9a "For his next cold, his mom serves him" (kitchen_b): mom at the table, the giant bowl in front of her ----------
   const A9 = 'kitchen_b', tb = pt(A9, 'table'), bw = C.floorAt(A9, tb[0], tb[1], 0.75), bowlW = 1100, bowl = (g, tl, v, t) => B.giantBowl(g, 900, 1640, bowlW, t);
   const m9 = C.person(A9, { id: 'mom', at: [1380, 2380], flip: true, acts: [[c9, CL.M_stand]] }), g9 = C.person(A9, { id: 'hero', at: 'seatHip', acts: [[c9, CL.G_eat, { root: false, prop: { hand: 'R', draw: cm(spoon, 'G_eat'), r: 40 } }]], shadow: false });
