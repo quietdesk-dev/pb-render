@@ -1,0 +1,707 @@
+{
+ "s417_001": {
+  "start": 0.0,
+  "end": 4.495,
+  "onsets": [],
+  "text": "This guy pulled his tooth with a door and instantly regretted it. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "pulled",
+    0.551,
+    0.776
+   ],
+   [
+    "his",
+    0.801,
+    0.926
+   ],
+   [
+    "tooth",
+    1.001,
+    1.25
+   ],
+   [
+    "with",
+    1.276,
+    1.376
+   ],
+   [
+    "a",
+    1.401,
+    1.451
+   ],
+   [
+    "door",
+    1.526,
+    1.876
+   ],
+   [
+    "and",
+    1.926,
+    2.001
+   ],
+   [
+    "instantly",
+    2.076,
+    2.501
+   ],
+   [
+    "regretted",
+    2.551,
+    2.976
+   ],
+   [
+    "it.",
+    3.026,
+    3.076
+   ],
+   [
+    "Here's",
+    3.401,
+    3.651
+   ],
+   [
+    "what",
+    3.701,
+    3.801
+   ],
+   [
+    "happened.",
+    3.851,
+    4.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s417_002": {
+  "start": 4.495,
+  "end": 8.185,
+  "onsets": [],
+  "text": "A basketball hits his mouth, and his front tooth gets loose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    4.701,
+    4.751
+   ],
+   [
+    "basketball",
+    4.826,
+    5.526
+   ],
+   [
+    "hits",
+    5.576,
+    5.751
+   ],
+   [
+    "his",
+    5.776,
+    5.901
+   ],
+   [
+    "mouth,",
+    5.976,
+    6.326
+   ],
+   [
+    "and",
+    6.376,
+    6.451
+   ],
+   [
+    "his",
+    6.476,
+    6.601
+   ],
+   [
+    "front",
+    6.651,
+    6.85
+   ],
+   [
+    "tooth",
+    6.976,
+    7.22
+   ],
+   [
+    "gets",
+    7.276,
+    7.501
+   ],
+   [
+    "loose.",
+    7.576,
+    7.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s417_003": {
+  "start": 8.185,
+  "end": 11.515,
+  "onsets": [],
+  "text": "He ties dental floss to the tooth and the other end to the doorknob.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.251,
+    8.326
+   ],
+   [
+    "ties",
+    8.376,
+    8.726
+   ],
+   [
+    "dental",
+    8.801,
+    9.101
+   ],
+   [
+    "floss",
+    9.176,
+    9.501
+   ],
+   [
+    "to",
+    9.551,
+    9.601
+   ],
+   [
+    "the",
+    9.626,
+    9.701
+   ],
+   [
+    "tooth",
+    9.776,
+    10.076
+   ],
+   [
+    "and",
+    10.126,
+    10.201
+   ],
+   [
+    "the",
+    10.226,
+    10.276
+   ],
+   [
+    "other",
+    10.326,
+    10.551
+   ],
+   [
+    "end",
+    10.601,
+    10.801
+   ],
+   [
+    "to",
+    10.851,
+    10.901
+   ],
+   [
+    "the",
+    10.926,
+    10.976
+   ],
+   [
+    "doorknob.",
+    11.026,
+    11.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s417_004": {
+  "start": 11.515,
+  "end": 14.515,
+  "onsets": [],
+  "text": "His friend slams the door as hard as he can.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    11.901,
+    12.051
+   ],
+   [
+    "friend",
+    12.101,
+    12.401
+   ],
+   [
+    "slams",
+    12.476,
+    12.876
+   ],
+   [
+    "the",
+    12.926,
+    13.001
+   ],
+   [
+    "door",
+    13.076,
+    13.326
+   ],
+   [
+    "as",
+    13.376,
+    13.476
+   ],
+   [
+    "hard",
+    13.551,
+    13.801
+   ],
+   [
+    "as",
+    13.826,
+    13.901
+   ],
+   [
+    "he",
+    13.926,
+    14.001
+   ],
+   [
+    "can.",
+    14.051,
+    14.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s417_005": {
+  "start": 14.515,
+  "end": 17.415,
+  "onsets": [],
+  "text": "The tooth rips out and flies across the room.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    14.776,
+    14.851
+   ],
+   [
+    "tooth",
+    14.926,
+    15.226
+   ],
+   [
+    "rips",
+    15.301,
+    15.526
+   ],
+   [
+    "out",
+    15.576,
+    15.776
+   ],
+   [
+    "and",
+    15.801,
+    15.876
+   ],
+   [
+    "flies",
+    15.951,
+    16.326
+   ],
+   [
+    "across",
+    16.376,
+    16.676
+   ],
+   [
+    "the",
+    16.726,
+    16.776
+   ],
+   [
+    "room.",
+    16.826,
+    17.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s417_006": {
+  "start": 17.415,
+  "end": 20.865,
+  "onsets": [],
+  "text": "They search everywhere and find it floating in the dog's water bowl.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    17.679,
+    17.779
+   ],
+   [
+    "search",
+    17.854,
+    18.129
+   ],
+   [
+    "everywhere",
+    18.179,
+    18.654
+   ],
+   [
+    "and",
+    18.704,
+    18.779
+   ],
+   [
+    "find",
+    18.854,
+    19.104
+   ],
+   [
+    "it",
+    19.129,
+    19.204
+   ],
+   [
+    "floating",
+    19.279,
+    19.654
+   ],
+   [
+    "in",
+    19.704,
+    19.804
+   ],
+   [
+    "the",
+    19.804,
+    19.854
+   ],
+   [
+    "dog's",
+    19.904,
+    20.279
+   ],
+   [
+    "water",
+    20.329,
+    20.554
+   ],
+   [
+    "bowl.",
+    20.604,
+    20.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s417_007": {
+  "start": 20.865,
+  "end": 24.765,
+  "onsets": [],
+  "text": "His mom rushes him and the tooth to the dentist, in a cup of milk.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    21.254,
+    21.404
+   ],
+   [
+    "mom",
+    21.479,
+    21.829
+   ],
+   [
+    "rushes",
+    21.904,
+    22.254
+   ],
+   [
+    "him",
+    22.304,
+    22.504
+   ],
+   [
+    "and",
+    22.554,
+    22.629
+   ],
+   [
+    "the",
+    22.654,
+    22.729
+   ],
+   [
+    "tooth",
+    22.804,
+    23.054
+   ],
+   [
+    "to",
+    23.104,
+    23.154
+   ],
+   [
+    "the",
+    23.179,
+    23.229
+   ],
+   [
+    "dentist,",
+    23.279,
+    23.779
+   ],
+   [
+    "in",
+    23.854,
+    23.904
+   ],
+   [
+    "a",
+    23.929,
+    23.954
+   ],
+   [
+    "cup",
+    24.004,
+    24.154
+   ],
+   [
+    "of",
+    24.179,
+    24.254
+   ],
+   [
+    "milk.",
+    24.329,
+    24.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s417_008": {
+  "start": 24.765,
+  "end": 28.835,
+  "onsets": [],
+  "text": "The dentist pushes it back in and splints it, and it actually stays.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.154,
+    25.229
+   ],
+   [
+    "dentist",
+    25.279,
+    25.68
+   ],
+   [
+    "pushes",
+    25.754,
+    26.079
+   ],
+   [
+    "it",
+    26.129,
+    26.179
+   ],
+   [
+    "back",
+    26.229,
+    26.479
+   ],
+   [
+    "in",
+    26.554,
+    26.679
+   ],
+   [
+    "and",
+    26.704,
+    26.779
+   ],
+   [
+    "splints",
+    26.854,
+    27.229
+   ],
+   [
+    "it,",
+    27.279,
+    27.354
+   ],
+   [
+    "and",
+    27.404,
+    27.479
+   ],
+   [
+    "it",
+    27.504,
+    27.554
+   ],
+   [
+    "actually",
+    27.604,
+    28.029
+   ],
+   [
+    "stays.",
+    28.079,
+    28.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s417_009": {
+  "start": 28.835,
+  "end": 32.5,
+  "onsets": [],
+  "text": "He eats corn on the cob with a fork now, one kernel at a time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    28.904,
+    28.979
+   ],
+   [
+    "eats",
+    29.029,
+    29.25
+   ],
+   [
+    "corn",
+    29.329,
+    29.629
+   ],
+   [
+    "on",
+    29.679,
+    29.779
+   ],
+   [
+    "the",
+    29.779,
+    29.829
+   ],
+   [
+    "cob",
+    29.904,
+    30.204
+   ],
+   [
+    "with",
+    30.229,
+    30.329
+   ],
+   [
+    "a",
+    30.329,
+    30.454
+   ],
+   [
+    "fork",
+    30.454,
+    30.71
+   ],
+   [
+    "now,",
+    30.779,
+    31.1
+   ],
+   [
+    "one",
+    31.254,
+    31.429
+   ],
+   [
+    "kernel",
+    31.504,
+    31.854
+   ],
+   [
+    "at",
+    31.904,
+    31.929
+   ],
+   [
+    "a",
+    31.929,
+    32.054
+   ],
+   [
+    "time.",
+    32.054,
+    32.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

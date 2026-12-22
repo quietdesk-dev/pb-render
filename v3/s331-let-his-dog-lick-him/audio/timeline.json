@@ -1,0 +1,617 @@
+{
+ "s331_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This guy let his dog lick him and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.301,
+    0.576
+   ],
+   [
+    "let",
+    0.626,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.876
+   ],
+   [
+    "dog",
+    0.951,
+    1.276
+   ],
+   [
+    "lick",
+    1.326,
+    1.476
+   ],
+   [
+    "him",
+    1.501,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "almost",
+    1.851,
+    2.21
+   ],
+   [
+    "died.",
+    2.301,
+    2.68
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s331_002": {
+  "start": 3.725,
+  "end": 6.795,
+  "onsets": [],
+  "text": "His dog loves licking his face, and he loves it too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.051,
+    4.176
+   ],
+   [
+    "dog",
+    4.251,
+    4.551
+   ],
+   [
+    "loves",
+    4.601,
+    4.901
+   ],
+   [
+    "licking",
+    4.951,
+    5.176
+   ],
+   [
+    "his",
+    5.201,
+    5.326
+   ],
+   [
+    "face,",
+    5.401,
+    5.701
+   ],
+   [
+    "and",
+    5.751,
+    5.826
+   ],
+   [
+    "he",
+    5.851,
+    5.926
+   ],
+   [
+    "loves",
+    5.976,
+    6.176
+   ],
+   [
+    "it",
+    6.226,
+    6.326
+   ],
+   [
+    "too.",
+    6.401,
+    6.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s331_003": {
+  "start": 6.795,
+  "end": 9.835,
+  "onsets": [],
+  "text": "One morning, he wakes up feeling like he has the flu.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    7.151,
+    7.326
+   ],
+   [
+    "morning,",
+    7.376,
+    7.676
+   ],
+   [
+    "he",
+    7.726,
+    7.801
+   ],
+   [
+    "wakes",
+    7.851,
+    8.051
+   ],
+   [
+    "up",
+    8.076,
+    8.226
+   ],
+   [
+    "feeling",
+    8.301,
+    8.601
+   ],
+   [
+    "like",
+    8.626,
+    8.751
+   ],
+   [
+    "he",
+    8.776,
+    8.851
+   ],
+   [
+    "has",
+    8.901,
+    9.051
+   ],
+   [
+    "the",
+    9.101,
+    9.151
+   ],
+   [
+    "flu.",
+    9.226,
+    9.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s331_004": {
+  "start": 9.835,
+  "end": 12.935,
+  "onsets": [],
+  "text": "By night, his fever climbs, and his legs go weak.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    9.876,
+    10.026
+   ],
+   [
+    "night,",
+    10.076,
+    10.301
+   ],
+   [
+    "his",
+    10.351,
+    10.476
+   ],
+   [
+    "fever",
+    10.551,
+    10.8
+   ],
+   [
+    "climbs,",
+    10.876,
+    11.351
+   ],
+   [
+    "and",
+    11.401,
+    11.476
+   ],
+   [
+    "his",
+    11.501,
+    11.626
+   ],
+   [
+    "legs",
+    11.701,
+    11.976
+   ],
+   [
+    "go",
+    12.026,
+    12.176
+   ],
+   [
+    "weak.",
+    12.251,
+    12.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s331_005": {
+  "start": 12.935,
+  "end": 16.525,
+  "onsets": [],
+  "text": "A rare germ from a dog's mouth is spreading through his blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    13.224,
+    13.274
+   ],
+   [
+    "rare",
+    13.349,
+    13.624
+   ],
+   [
+    "germ",
+    13.699,
+    14.049
+   ],
+   [
+    "from",
+    14.099,
+    14.199
+   ],
+   [
+    "a",
+    14.224,
+    14.274
+   ],
+   [
+    "dog's",
+    14.349,
+    14.724
+   ],
+   [
+    "mouth",
+    14.799,
+    15.149
+   ],
+   [
+    "is",
+    15.199,
+    15.249
+   ],
+   [
+    "spreading",
+    15.324,
+    15.699
+   ],
+   [
+    "through",
+    15.774,
+    15.949
+   ],
+   [
+    "his",
+    15.974,
+    16.099
+   ],
+   [
+    "blood.",
+    16.174,
+    16.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s331_006": {
+  "start": 16.525,
+  "end": 20.565,
+  "onsets": [],
+  "text": "His mom calls nine-one-one, and an ambulance races him in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.874,
+    17.024
+   ],
+   [
+    "mom",
+    17.099,
+    17.449
+   ],
+   [
+    "calls",
+    17.524,
+    17.899
+   ],
+   [
+    "nine-one-one,",
+    17.974,
+    18.624
+   ],
+   [
+    "and",
+    18.674,
+    18.749
+   ],
+   [
+    "an",
+    18.774,
+    18.849
+   ],
+   [
+    "ambulance",
+    18.924,
+    19.424
+   ],
+   [
+    "races",
+    19.499,
+    19.849
+   ],
+   [
+    "him",
+    19.874,
+    19.999
+   ],
+   [
+    "in.",
+    20.049,
+    20.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s331_007": {
+  "start": 20.565,
+  "end": 23.935,
+  "onsets": [],
+  "text": "The doctor says this almost never happens, but he got unlucky.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.699,
+    20.749
+   ],
+   [
+    "doctor",
+    20.799,
+    21.124
+   ],
+   [
+    "says",
+    21.199,
+    21.399
+   ],
+   [
+    "this",
+    21.449,
+    21.599
+   ],
+   [
+    "almost",
+    21.649,
+    22.049
+   ],
+   [
+    "never",
+    22.099,
+    22.324
+   ],
+   [
+    "happens,",
+    22.374,
+    22.799
+   ],
+   [
+    "but",
+    22.849,
+    22.949
+   ],
+   [
+    "he",
+    22.974,
+    23.049
+   ],
+   [
+    "got",
+    23.099,
+    23.249
+   ],
+   [
+    "unlucky.",
+    23.324,
+    23.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s331_008": {
+  "start": 23.935,
+  "end": 26.505,
+  "onsets": [],
+  "text": "After many days of treatment, he pulls through.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    24.299,
+    24.549
+   ],
+   [
+    "many",
+    24.599,
+    24.774
+   ],
+   [
+    "days",
+    24.824,
+    25.099
+   ],
+   [
+    "of",
+    25.124,
+    25.199
+   ],
+   [
+    "treatment,",
+    25.274,
+    25.649
+   ],
+   [
+    "he",
+    25.699,
+    25.774
+   ],
+   [
+    "pulls",
+    25.824,
+    26.099
+   ],
+   [
+    "through.",
+    26.174,
+    26.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s331_009": {
+  "start": 26.505,
+  "end": 29.869,
+  "onsets": [],
+  "text": "His mom bought the dog a toothbrush. The dog ate it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    26.824,
+    26.974
+   ],
+   [
+    "mom",
+    27.049,
+    27.374
+   ],
+   [
+    "bought",
+    27.424,
+    27.57
+   ],
+   [
+    "the",
+    27.649,
+    27.699
+   ],
+   [
+    "dog",
+    27.749,
+    28.024
+   ],
+   [
+    "a",
+    28.049,
+    28.099
+   ],
+   [
+    "toothbrush.",
+    28.174,
+    28.75
+   ],
+   [
+    "The",
+    29.024,
+    29.074
+   ],
+   [
+    "dog",
+    29.124,
+    29.424
+   ],
+   [
+    "ate",
+    29.474,
+    29.649
+   ],
+   [
+    "it.",
+    29.699,
+    29.749
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
