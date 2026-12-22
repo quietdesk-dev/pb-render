@@ -135,7 +135,10 @@ def build_new(code):
         if any(k in o.name.lower() for k in P.get('fat', ())):
             dp = o.modifiers.new('fat', 'DISPLACE'); dp.strength = float(P.get('fat_amt', 0.006)); dp.mid_level = 0.0; top = o
     for o in P['meshes']:
-        if 'wool_pants' in o.name.lower(): dp = o.modifiers.new('pantsfat', 'DISPLACE'); dp.strength = 0.010; dp.mid_level = 0.0   # the bent knee poked through
+        if 'wool_pants' in o.name.lower(): 
+            dp = o.modifiers.new('pantsfat', 'DISPLACE'); dp.strength = 0.010; dp.mid_level = 0.0   # the bent knee poked through
+            hz = PP.RS(rig)['upperleg01.L'][1].z; g = o.vertex_groups.new(name='legsonly'); dp.vertex_group = 'legsonly'   # legs only: at the waist it came through the sweater
+            for v in o.data.vertices: g.add([v.index], min(1.0, max(0.0, (hz - 0.10 - (o.matrix_world @ v.co).z) / 0.12)), 'REPLACE')
     unmask_arms(P)
     if top is not None and P.get('longer'): lengthen(P, top, P['longer'])
     if top is not None: tuck_in(P, top)
@@ -528,7 +531,7 @@ def a_shocked():
     rotw('spine03', X.Lf, -6 * s * (1 - 0.5 * m))
     for sd, sx in (('R', -1), ('L', 1)):
         up_p = ch + X.F * 0.22 + X.Lf * sx * 0.17 + UP * 0.12; fu = (UP + X.Lf * sx * 0.15).normalized()
-        mo_p = hc + X.F * (X.mouth_fwd + 0.03) + X.Lf * sx * 0.05 - UP * 0.125; fm = (UP * 0.8 + X.Lf * -sx * 0.6).normalized()
+        mo_p = hc + X.F * (X.mouth_fwd + 0.03) + X.Lf * sx * 0.05 - UP * (0.075 if X.c.get('char') in ('s', 'sister') else 0.125); fm = (UP * 0.8 + X.Lf * -sx * 0.6).normalized()
         p = up_p.lerp(mo_p, m) + UP * 0.003 * per(u, 7.0, sx)
         fd = fu.lerp(fm, m).normalized(); pm = X.F.lerp(-X.F, m).normalized() if m < 0.5 else -X.F
         ik(sd, palm_to_wrist(p, fd), s, fd, pm); fing(sd, base=-8 * (1 - m) + 8 * m, live=3.0)
@@ -878,7 +881,7 @@ if PART.startswith('still:'):
     sc.render.resolution_x, sc.render.resolution_y = 1080, 1350
     TIMES['face'] = round(K.render(os.path.join(K.OUT, f'{c["id"]}_face.png')), 2)
 else:
-    X.base = c['base']; X.kind = c.get('kind', 'seat' if c['base'] in ('seat', 'lie', 'bedsit') else 'feet'); X.seat_h = c.get('seat_h', 0.46)
+    X.base = c['base']; X.kind = c.get('kind', 'seat' if c['base'] in ('seat', 'lie', 'bedsit') else 'feet'); X.seat_h = c.get('seat_h', 0.41 if c.get('char') in ('s', 'sister') else 0.46)
     X.want = math.radians(SP.ANG[c['angle']]); X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
     X.lf = 0.0; X.loopblend = c['loop']; X.cam_x = 0.0; X.cam_follow = False; X.mps = None; X.pin_once = False; X.Stail = None
     names = [n for n in (c.get('mx'), c.get('tail')) if n]
