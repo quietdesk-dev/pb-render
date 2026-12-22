@@ -9,6 +9,7 @@ from PIL import Image, ImageFilter
 KIT = 'C:/Users/ycbar/OneDrive/Documents/The Trial studio/shorts2d/kit/lib'
 ZR = 1.02; MM = ZR * 1000 / 255   # mm per depth level
 sys.path.insert(0, KIT); import cliplib
+_save = Image.Image.save; Image.Image.save = lambda im, fp, format=None, **k: _save(im, fp, format, compress_level=4)   # optimize=True took most of the packing time
 
 
 def shift(a, dy, dx, fill):
@@ -24,17 +25,22 @@ def labels(rgb, M, arms):
     for dy, dx in ((0, 1), (1, 0), (1, 1), (1, -1)):
         j = cloth & (np.abs(shift(z, -dy, -dx, 999) - z) >= th) & shift(cloth.astype(np.int16), -dy, -dx, 0).astype(bool); E |= j
     # the sleeve's edge on the chest also counts where the arm lies almost flat on it (small depth step): below the armpit every border sleeve / chest is a real edge
-    yy, xx = np.mgrid[0:R.shape[0], 0:R.shape[1]]
+    yy, xx = np.mgrid[0:R.shape[0], 0:R.shape[1]].astype(np.float32)
+    step = np.zeros(R.shape, bool)   # K14: a real depth step (12 mm within 3 px): the shoulder seam behind a raised forearm has none
+    for dy, dx in ((0, 3), (3, 0), (0, -3), (-3, 0)): q = shift(z, dy, dx, 999); step |= (q < 999) & (np.abs(q - z) >= round(12 / MM))
     for sd, rid in (('R', 2), ('L', 3)):
         _, Sh, El, Wr = [np.array(q, float) for q in arms[sd]]; u = El - Sh; t = ((xx - Sh[0]) * u[0] + (yy - Sh[1]) * u[1]) / max(1.0, float(u @ u))
         v = Wr - El; q = np.clip(((xx - El[0]) * v[0] + (yy - El[1]) * v[1]) / max(1.0, float(v @ v)), 0, 1.6); f = np.hypot(xx - El[0] - q * v[0], yy - El[1] - q * v[1]) < 0.065 * M; pit = (t <= 0.62) & ~f
         bl = np.asarray(Image.fromarray(((R == rid) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.009 * M))); a2 = (R == rid) & ~pit | (bl > 127) & pit   # the painted border is jagged at the armpit
         near = ((R == 1) | (R == rid) & ~a2) & (shift(a2, 0, 1, False) | shift(a2, 0, -1, False) | shift(a2, 1, 0, False) | shift(a2, -1, 0, False))
-        E |= near & ((t > 0.42) | f)
+        E |= near & ((t > 0.42) | f & step)
     hd = z[R == 6]; front = np.isin(R, (2, 3, 4, 5)) & (z < (np.median(hd) if len(hd) else 0) - 30 / MM)
     cast = np.isin(R, (2, 3, 4, 5)); zc = np.where(cast & (yy > arms['neck'][1] + 0.05 * M), z, 999); S = np.zeros(R.shape, bool); L = int(round(0.026 * M))
-    for s in range(1, L + 1):   # an arm or hand within L px above (a little to the left), at least 12 mm nearer to the camera
-        S |= (R == 1) & (shift(zc, s, int(round(0.25 * s)), 999) < z - 12 / MM)
+    ys, xs = np.nonzero(zc < 999)   # K14: only the part of the picture under the arms
+    if len(ys):
+        y0, y1, x0, x1 = ys.min(), min(R.shape[0], ys.max() + L + 2), xs.min(), min(R.shape[1], xs.max() + L + 2); zb, Zb, T, Sb = zc[y0:y1, x0:x1], z[y0:y1, x0:x1] - 12 / MM, R[y0:y1, x0:x1] == 1, np.zeros((y1 - y0, x1 - x0), bool); Zb = np.where(T, Zb, -999).astype(np.float32)
+        for s in range(1, L + 1): Sb |= shift(zb, s, int(round(0.25 * s)), 999) < Zb   # an arm or hand within L px above (a little to the left), at least 12 mm nearer to the camera
+        S[y0:y1, x0:x1] = Sb
     return (R + 16 * E + 32 * front + 64 * S).astype(np.uint8), R, z
 
 

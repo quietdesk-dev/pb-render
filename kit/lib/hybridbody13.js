@@ -101,6 +101,8 @@ export function coat13(d, rg, w, h, m, k, C) {
     if (!id) { if (dH[p] < 3 * ow && dO[p] > 1.9 * ow) d[i + 3] = 0; else if (d[i + 3] > 8 && mx < 90) for (let j = 0; j < 3; j++) d[i + j] = ink[j]; continue; }
     if (HD[p]) { d[i + 3] = 255; if (mx < 52 && dHI[p] > 1.2 * ow) for (let j = 0; j < 3; j++) d[i + j] = ink[j]; else { const q = mx < 60 ? 0.86 : min(1.06, 1 - (1 - mx / vS) * 0.75); for (let j = 0; j < 3; j++) d[i + j] = sk[j] * q; } continue; }
     if (id <= 3) { let c = null; if (mx >= 150 && a <= b + 14) c = sat < 0.2 ? [246, 246, 248] : [160, 200, 244]; else if (mx > 95 && b > a) c = sat < 0.3 ? [246, 246, 248] : null; if (c) for (let j = 0; j < 3; j++) d[i + j] = c[j]; } }
+  { const F = U8(); for (let p = 0, i = 0; p < n; p++, i += 4) if (B[p] && max(d[i], d[i + 1], d[i + 2]) < 215 && d[i + 2] < d[i] + 60) F[p] = 1;   // specks and broken dashes of the 3D ink on the white cloth go; whole lines (lapel, sleeve, pocket) stay
+    for (const P of comps(F, w, h).L) { if (!P || P.length > 0.004 * M * M) continue; let x0 = w, x1 = 0, y0 = h, y1 = 0, dark = 0; for (const p of P) { const x = p % w, y = (p / w) | 0; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; if (d[p * 4] < 60) dark++; } if (hypot(x1 - x0, y1 - y0) < 0.05 * M) for (const p of P) { const i = p * 4; let edge = false; for (const q of [p - 1, p + 1, p - w, p + w]) if (!(rg[q] & 15)) edge = true; if (!edge) { d[i] = 246; d[i + 1] = 246; d[i + 2] = 248; } } } }
   return { arm, HD, dHD, N, K, B, hands, r, M, cx, cy, ow }; }
 
 // ---- browser side: region maps + the canvases hybrid.js draws from ----
