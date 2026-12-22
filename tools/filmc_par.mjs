@@ -1,0 +1,20 @@
+// tools/filmc_par.mjs (K15 12-22): makes kit/wide/filmc_par.mjs = the CURRENT kit/wide/filmc.mjs + two modes, so a render can be split over several jobs. filmc.mjs itself is not changed,
+// and every frame, check and encoder setting comes from it (this only adds code before its render loop).
+//   --chunk i/N --dir D [--dryonly 1 --step s]   frames of part i (0-based) of N: D/00123.jpg = the same screenshot the single job pipes into ffmpeg + D/log_i.bin (the per-frame check log)
+//   --join D --dry out/dry.json --step s         the stepped dry report from those logs;   --join D --out out/silent.mp4   all frames, in order, into the same ffmpeg command + the same report files
+import fs from 'node:fs';
+let s = fs.readFileSync('kit/wide/filmc.mjs', 'utf8').replace(/\r\n/g, '\n');
+const one = (re, why) => { const m = s.match(new RegExp(re.source, 'gm')); if (!m || m.length !== 1) { console.error(`filmc_par: filmc.mjs changed (${why}: ${m ? m.length : 0} matches): use k14short.yml and tell the LIB agent`); process.exit(1); } return m[0]; };
+const dry = one(/^if \(args\.dry\) \{ const log = \[\];.*$/, 'the dry line'), out = one(/^const out = args\.out;.*$/, 'the out line'), loop = one(/^for \(let f = Math\.round\(\(\+args\.from \|\| 0\) \* FPS\); f < f1; f\+\+\) \{ const L = await page\.evaluate\(\(i\) => window\.renderFrame\(i\), f\); const buf = await page\.screenshot\(\{ type: 'jpeg', quality: \+\(args\.q \|\| 92\) \}\);$/, 'the render loop');
+one(/^\s+if \(!ff\.stdin\.write\(buf\)\) await new Promise\(\(r\) => ff\.stdin\.once\('drain', r\)\); log\.push\(entry\(f, L\)\);.*$/, 'the frame write');
+s = s.replace(dry, () => `const v8_ = await import('node:v8'), pad_ = (f) => String(f).padStart(5, '0');
+if (args.chunk) { const [ci, cn] = args.chunk.split('/').map(Number), a = Math.floor(total * ci / cn), b = Math.floor(total * (ci + 1) / cn), st = args.dryonly ? +(args.step || 1) : 1, log = [], T0 = Date.now(); fs.mkdirSync(args.dir, { recursive: true });
+  for (let f = Math.max(0, a - 3); f < b; f++) { if (f >= a && f % st) continue; const L = await page.evaluate((i) => window.renderFrame(i), f); if (f < a) continue;   // 3 warm-up frames
+    if (!args.dryonly) fs.writeFileSync(path.join(args.dir, pad_(f) + '.jpg'), await page.screenshot({ type: 'jpeg', quality: +(args.q || 92) })); log.push(entry(f, L)); }
+  fs.writeFileSync(path.join(args.dir, 'log_' + ci + '.bin'), v8_.serialize({ total, a, b, st, log })); console.log('CHUNK ' + args.chunk + ' frames ' + a + '-' + (b - 1) + ' of ' + total + ' in ' + ((Date.now() - T0) / 1000).toFixed(0) + ' s'); await done(); }
+let JOIN_ = null; if (args.join) { const P = fs.readdirSync(args.join).filter((f) => /^log_\\d+\\.bin$/.test(f)).map((f) => v8_.deserialize(fs.readFileSync(path.join(args.join, f)))).sort((x, y) => x.a - y.a); let q = 0; for (const p of P) { if (p.total !== total || p.a !== q) { console.log('BOOT ERROR join: a part is missing or from another version at frame ' + q); await done(1); } q = p.b; } if (q !== total) { console.log('BOOT ERROR join: parts end at ' + q + ' of ' + total); await done(1); }
+  JOIN_ = new Map(P.flatMap((p) => p.log).map((e) => [e.f, e])); }
+` + dry.replace(/const L = await page\.evaluate\(\(i\) => window\.renderFrame\(i\), f\); log\.push\(entry\(f, L\)\);/, () => `if (JOIN_) { if (!JOIN_.has(f)) throw new Error('join: no log for frame ' + f); log.push(JOIN_.get(f)); continue; } const L = await page.evaluate((i) => window.renderFrame(i), f); log.push(entry(f, L));`));
+s = s.replace(loop, () => loop.replace('const L = await', `if (JOIN_) { const jb = fs.readFileSync(path.join(args.join, pad_(f) + '.jpg')); if (!ff.stdin.write(jb)) await new Promise((r) => ff.stdin.once('drain', r)); log.push(JOIN_.get(f)); continue; } const L = await`));
+if (!/if \(JOIN_\) \{ if \(!JOIN_\.has/.test(s) || !/const jb = fs\.readFileSync/.test(s)) { console.error('filmc_par: could not add the join mode'); process.exit(1); }
+fs.writeFileSync('kit/wide/filmc_par.mjs', s); console.log('filmc_par.mjs written');
