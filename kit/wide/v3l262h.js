@@ -118,7 +118,7 @@ export default function spec() {
   { const HK = 1.55, hp = X.jointAt(p4, 'chug262', 0, o4, 'H'), tB = w(2, 'drinks') - 0.2, h = C.person(LA, { id: 'me', at: [hp[0], hp[1], ppm(LA, 'couchHip')], shadow: false, acts: [[c3, 'g_eat_34', { root: false, trim: [5, 16], hold: max(0, tB - c3 - 0.45), loop: false }]] });
     const im = new Image(); im.src = `/cliplib/g_eat_34/${C.meta('g_eat_34').frames[9].f}`;
     X.shot(LA, c3, c4, { label: '4 he drinks soda, not water', cam: hcam(h, c3, c4, 370, 500, 600), people: [],
-      fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: HK, handFrom: { im, k: 9, rot: -0.15, dx: -0.02, dy: 0.035 }, under: (g, t, q) => { const s0 = q.M * 0.00145, [hx, hy] = q.hand; if (!q.near) return B.sodaCan(g, hx, hy - 0.03 * q.M, s0, 0.1); const [mx, my] = q.mouth, a = atan2(hy - my, hx - mx); B.sodaCan(g, mx + cos(a) * 68 * s0, my + sin(a) * 68 * s0, s0, a - PI / 2); }, face: (t) => { const k = ss((t - tB) / 0.3); return { ex: k > 0.5 ? 'happy' : 'calm', yaw: 0.7, tilt: -0.1 * k }; } })], [layer(LA, 'table')]), (g, tl, v, t) => B.waterGlass(g, p4.hx + 1.25 * p4.r, tt[1] + 6, 0.8 * p4.r / 175, t)] }); }
+      fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: HK, handFrom: { im, k: 9, rot: -0.15, dx: 0.015, dy: 0.035 }, under: (g, t, q) => { const s0 = q.M * 0.00145, [hx, hy] = q.hand; if (!q.near) return B.sodaCan(g, hx, hy - 0.03 * q.M, s0, 0.1); const [mx, my] = q.mouth, a = atan2(hy - my, hx - mx); B.sodaCan(g, mx + cos(a) * 68 * s0, my + sin(a) * 68 * s0, s0, a - PI / 2); }, face: (t) => { const k = ss((t - tB) / 0.3); return { ex: k > 0.5 ? 'happy' : 'calm', yaw: 0.7, tilt: -0.1 * k }; } })], [layer(LA, 'table')]), (g, tl, v, t) => B.waterGlass(g, p4.hx + 1.25 * p4.r, tt[1] + 6, 0.8 * p4.r / 175, t)] }); }
   // ---------- V5 "and sweats through soccer practice." (field_a, waist-up): hands on hips, panting, sweat flying ----------
   const FD = 'field_a', o5 = {}, p5 = standOn(X, FD, 'field', 'hero', 'pant262', o5, 1), z5 = X.headZ(p5, 470);
   X.whip(c4, { dx: -150 });
@@ -149,7 +149,7 @@ export default function spec() {
     const h = C.person(CO, { id: 'me', k: 0.86, at: [S[0] - 0.04 * pp, S[1] + 0.86 * dy - 0.1 * pp, pp], shadow: false, clipBelow: 2012, acts: [[c9, 'g_clutch_stomach_34', { root: false, speed: 1.3 }]] });
     X.shot(CO, c9, c10, { label: '10 orbit: a stabbing pain in class', so: OR.so, cam: hcam(h, c9, c10, 385, 560, 640), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, face: (t) => { const k = ss((t - tS) / 0.15), q = wav(t - c9); return { ex: k > 0.3 ? (q > 0.4 ? 'pain' : 'scared') : 'focus', mouth: k > 0.3 ? 0.3 + 0.15 * q : 0.04, mouthO: k > 0.3 ? 1 : 0, yaw: 0.6, tilt: 0.05 * k * q }; } })]),
-        (g, tl, v, t) => { const [x, y, r] = h.headAt(t); B.painPulse(g, x + 0.5 * r, y + 4.0 * r, 1.3 * r, t - c9, ss((t - tS) / 0.15)); }] }); }
+        (g, tl, v, t) => { const [x, y, r] = h.headAt(t); B.painPulse(g, x - 0.45 * r, y + 4.0 * r, 1.3 * r, t - c9, ss((t - tS) / 0.15)); }] }); }
   // ---------- V11 "The pain comes in waves" (car_p): curled in the passenger seat, pain pulses ----------
   const CP = 'car_p', o11 = { seated: 1 }, q11 = sit(CP, carRider(X, CP, 'hero', -1, 'clutch262', o11)), p11 = q11.p, z11 = X.headZ(p11, 420);
   X.whip(c10, { dx: -150 });
