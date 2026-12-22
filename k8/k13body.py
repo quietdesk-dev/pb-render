@@ -63,7 +63,8 @@ def ledge(P):
             te = sorted(t for t, _ in r)[int(len(r) * 0.98)]
             if te > 1.3 or te < 0.2: continue
             c = [l for t, l in r if t > te - 0.12]; b = [l for t, l in rad(body, s) if te - 0.12 < t < te + 0.08]
-            if c and b: q = (sum(c) / len(c)) / (sum(b) / len(b)); out[s] = (te, max(1.0, min(1.6, q))); log(f'  short sleeve {o.name} {s}: ends at {te:.2f}, {q:.2f} x the arm')
+            if c and b: dp = o.modifiers.get('fat'); q = (sum(c) / len(c) + (dp.strength if dp else 0.0) / F('elbow', F('arm', 0.74) + 0.04)) / (sum(b) / len(b));   # the shirt is made thicker after this ('fat')
+            out[s] = (te, max(1.0, min(1.6, q))); log(f'  short sleeve {o.name} {s}: ends at {te:.2f}, {q:.2f} x the arm')
     return out
 
 
