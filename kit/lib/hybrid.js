@@ -16,7 +16,7 @@ const isImg = (im) => im instanceof HTMLImageElement && /\/cliplib\/([^/]+)\/f(\
 const DOC = (id) => id.startsWith('dr_');
 function process(im, id, k, m, C, sprite) {
   const key = `${id}:${k}:${C.top}:${C.skin}:${sprite ? 1 : 0}`; if (BODY[key]) return BODY[key];
-  const w = im.naturalWidth, h = im.naturalHeight, cv = new OffscreenCanvas(w, h), g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(im, 0, 0);
+  const w = im.naturalWidth, h = im.naturalHeight, cv = new OffscreenCanvas(w, h), g = cv.getContext('2d', { willReadFrequently: true }); RAWO.call(g, im, 0, 0);
   const D = g.getImageData(0, 0, w, h), d = D.data, fr = m.frames[k], [cx, cy, r] = fr._head0 || fr.head, M = m.pxPerM, doc = DOC(id), hands = Object.entries(fr.hands || {}).filter((e) => e[1]);
   const sk = hex(C.skin), top = hex(C.top), pants = hex(C.pants || '#2A2E5A');
   // class: 0 empty, 1 dark (outline / hair), 2 skin, 3 shirt, 4 other
