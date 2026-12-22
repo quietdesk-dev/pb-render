@@ -121,7 +121,7 @@ export default function spec() {
     const EDGE = [[-0.031, 2035], [-0.012, 2018], [0.007, 2003.5], [0.02, 1995], [0.04, 1979], [0.058, 1964], [0.083, 1944], [0.099, 1933], [0.117, 1920], [0.144, 1899], [0.167, 1884], [0.192, 1866], [0.218, 1849], [0.25, 1825], [0.292, 1798]];
     const edge = (t) => { const u = 14 * 0.9 * ss(cl((t - c9) / (c10 - c9))), i = min(13, Math.floor(u)), q = u - i; return [0, 1].map((j) => lerp(EDGE[i][j], EDGE[i + 1][j], q)); };
     const desk10 = (g, t) => { const [a, b] = edge(t); g.moveTo(-400, -400); g.lineTo(2100, -400); g.lineTo(2100, a * 2100 + b + 2); g.lineTo(-400, -400 * a + b + 2); g.closePath(); };
-    X.shot(CO, c9, c10, { label: '10 orbit: a stabbing pain in class', so: OR.so, cam: hcam(h, c9, c10, 385, 560, 640), people: [],
+    X.shot(CO, c9, c10, { label: '10 orbit: a stabbing pain in class', so: OR.so, cam: hcam(h, c9, c10, 335, 560, 640), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, clip: desk10, face: (t) => { const k = ss((t - tS) / 0.15), q = wav(t - c9); return { ex: k > 0.3 ? (q > 0.4 ? 'pain' : 'scared') : 'focus', mouth: k > 0.3 ? 0.3 + 0.15 * q : 0.04, mouthO: k > 0.3 ? 1 : 0, yaw: 0.6, tilt: 0.05 * k * q }; } })]),
         (g, tl, v, t) => { const [x, y, r] = h.headAt(t); B.painPulse(g, x - 0.45 * r, y + 4.0 * r, 1.3 * r, t - c9, ss((t - tS) / 0.15)); }] }); }
   // ---------- V11 "The pain comes in waves" (car_p): curled in the passenger seat, pain pulses ----------
