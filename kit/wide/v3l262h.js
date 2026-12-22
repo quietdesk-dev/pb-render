@@ -90,9 +90,9 @@ export default function spec() {
   const FD = 'field_a', o5 = {}, p5 = standOn(X, FD, 'field', 'hero', 'pant262', o5, 1), z5 = X.headZ(p5, 470);
   X.whip(c4, { dx: -150 });
   // he runs at the clip's REAL speed (a new pose every 2 video frames): the path leaves the plate, the field goes on as mirrored copies of the same plate
-  { const mr = C.meta('g_run_side'), gp = C.floorAt(FD, 420, 1950)[2], a = [420, 1950], b = [420 + mr.mps * gp * (c5 - c4) * 0.92, 1950], h = C.person(FD, { id: 'me', path: [[c4, ...a], [c5, ...b]], flip: 'auto', shadowA: 0.7, acts: [[c4, 'g_run_side', {}]] }), SH = (t) => (b[0] - a[0]) * cl((t - c4) / (c5 - c4)) - 330 + 60 * cl((t - c4) / (c5 - c4)), H = (t) => { const q = h.headAt(t); return [q[0] - SH(t), q[1], q[2]]; }, z = 0.86;
+  { const mr = C.meta('g_run_side'), gp = C.floorAt(FD, 420, 1950)[2], a = [420, 1950], b = [420 + mr.mps * gp * (c5 - c4) * 0.92, 1950], h = C.person(FD, { id: 'me', path: [[c4, ...a], [c5, ...b]], flip: 'auto', shadowA: 0.7, acts: [[c4, 'g_run_side', {}]] }), SH = (t) => (b[0] - a[0]) * cl((t - c4) / (c5 - c4)) - 330 + 60 * cl((t - c4) / (c5 - c4)), MX = (t) => 725 + 50 * cl((t - c4) / (c5 - c4)) - h.groundAt(t)[0], H = (t) => { const q = h.headAt(t); return [q[0] + MX(t), q[1], q[2]]; }, z = 0.86;
     X.shot(FD, c4, c5, { label: '5 he sweats through soccer practice (he runs)', cam: X.KC(c4, [[c4, 800, 1500, z], [c5, 830, 1480, z * 1.1, (u) => u]]), so: { under: (g, tl, v, t) => { g.translate(-SH(t), 0); for (let n = -1; n < 7; n++) { g.save(); if (n % 2) { g.translate(1620 * (n + 1), 0); g.scale(-1, 1); } else g.translate(1620 * n, 0); layer(FD, 'back')(g, 0, { x0: 0, x1: 1620, y0: 0, y1: 2880, z: 1 }, 0); g.restore(); } g.translate(SH(t), 0); } }, people: [],
-      fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, face: (t) => ({ ex: 'tired', mouth: 0.4 + 0.15 * sin(t * 9), mouthO: 1, yaw: 1, neck: 0.55, eyeX: 3 }), neckW: 1.35, move: (t) => [-SH(t), 0] })]), (g, tl, v, t) => { const [x, y, r] = H(t); B.sweat(g, x, y - 0.3 * r, 2.1 * r, t, 1); }] }); }
+      fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, face: (t) => ({ ex: 'tired', mouth: 0.4 + 0.15 * sin(t * 9), mouthO: 1, yaw: 1, neck: 0.55, eyeX: 3 }), neckW: 1.35, move: (t) => [MX(t), 0] })]), (g, tl, v, t) => { const [x, y, r] = H(t); B.sweat(g, x, y - 0.3 * r, 2.1 * r, t, 1); }] }); }
   // ---------- V6 "He hardly ever pees," (bath_s): on the closed lid, bored, waiting ----------
   const BS = 'bath_s', o6 = { dangle: 1, swing: 0 }, q6 = seated(BS, 'loHip', 'hero', 'wait262', o6, -1), p6 = q6.p, z6 = X.headZ(p6, 400);
   X.whip(c5, { dx: -150 });
@@ -127,10 +127,10 @@ export default function spec() {
   // ---------- V11 "The pain comes in waves" (car_p): curled in the passenger seat, pain pulses ----------
   const CP = 'car_p', o11 = { seated: 1 }, q11 = sit(CP, carRider(X, CP, 'hero', -1, 'clutch262', o11)), p11 = q11.p, z11 = X.headZ(p11, 420);
   X.whip(c10, { dx: -150 });
-  { const pp = ppm(CP, 'pHip'), h = hyb(CP, 'me', 'g_clutch_chest_34', [p11.hx, p11.hy - 0.05 * pp], pp, c10, { flip: true, speed: 1.5 });
+  { const pp = ppm(CP, 'pHip'), h = hyb(CP, 'me', 'g_clutch_chest_34', [p11.hx, p11.hy - 0.02 * pp], pp, c10, { k: 0.86, flip: true, speed: 1.5 });
     X.shot(CP, c10, c11, { label: '11 the pain comes in waves (car)', cam: hcam(h, c10, c11, 318, 540, 640), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, move: par(c10, c11, PA * 0.6), face: (t) => { const q = wav(t - c10); return { ex: q > 0.45 ? 'pain' : 'scared', mouth: 0.2 + 0.25 * q, mouthO: q > 0.6 ? 1 : 0, yaw: 0.5, tilt: 0.1 * q }; } })], [layer(CP, 'dash', fgx(c10, c11, FA))]),
-        (g, tl, v, t) => { const [x, y] = h.headAt(t); B.painPulse(g, x + 0.05 * pp, y + 0.4 * pp, 0.16 * pp, t - c10); }] }); }
+        (g, tl, v, t) => { const [x, y] = h.headAt(t); B.painPulse(g, x + 0.05 * pp, y + 0.35 * pp, 0.14 * pp, t - c10); }] }); }
   // ---------- V12 "the whole ride to the ER." (car_d): mom drives fast, the car shakes ----------
   const CD = 'car_d', qD = sit(CD, carDriver(X, CD, 'mom', -1, { steer: 0.6, shake: 1, ex: 'determined' })), pD = qD.p, zD = X.headZ(pD, 410);
   { const CS = 'car_s', pp = ppm(CS, 'dHip'), h = hyb(CS, 'mom', 'm_drive_side', pt(CS, 'dHip'), pp, c11, { hip: true, speed: 1.4 }); X.whip(c11, { dx: -150 });
