@@ -18,7 +18,7 @@ def shift(a, dy, dx, fill):
     return o
 
 
-def labels(rgb, M, arms):
+def labels(rgb, M, arms, flat=False):
     a = rgb[..., 3] > 127; R = np.where(a, np.round(rgb[..., 0] / 20), 0).astype(np.int16); R[a & (R == 0)] = 10   # K14: 10 = something baked without a region (blanket, pillow, phone): kept as rendered
     z = np.where(a, rgb[..., 1].astype(np.int16), 999)
     cloth = (R >= 1) & (R <= 3); E = np.zeros(R.shape, bool); th = round(20 / MM)
@@ -33,7 +33,7 @@ def labels(rgb, M, arms):
         v = Wr - El; q = np.clip(((xx - El[0]) * v[0] + (yy - El[1]) * v[1]) / max(1.0, float(v @ v)), 0, 1.6); f = np.hypot(xx - El[0] - q * v[0], yy - El[1] - q * v[1]) < 0.065 * M; pit = (t <= 0.62) & ~f
         bl = np.asarray(Image.fromarray(((R == rid) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.009 * M))); a2 = (R == rid) & ~pit | (bl > 127) & pit   # the painted border is jagged at the armpit
         near = ((R == 1) | (R == rid) & ~a2) & (shift(a2, 0, 1, False) | shift(a2, 0, -1, False) | shift(a2, 1, 0, False) | shift(a2, -1, 0, False))
-        E |= near & ((t > 0.42) | f & step)
+        E |= near & ((t > 0.42) | f & (step | flat))
     hd = z[R == 6]; front = np.isin(R, (2, 3, 4, 5)) & (z < (np.median(hd) if len(hd) else 0) - 30 / MM)
     cast = np.isin(R, (2, 3, 4, 5)); zc = np.where(cast & (yy > arms['neck'][1] + 0.05 * M), z, 999); S = np.zeros(R.shape, bool); L = int(round(0.026 * M))
     ys, xs = np.nonzero(zc < 999)   # K14: only the part of the picture under the arms
@@ -53,7 +53,7 @@ def main():
     for k, f in enumerate(fs):
         r = np.asarray(Image.open(os.path.join(d, 'r_' + os.path.basename(f))).convert('RGBA')); r = r[cy - oy:cy - oy + m['h'], cx - ox:cx - ox + m['w']]
         ar = A['frames'][k]['arms']; sh = lambda q: [round(q[0] - cx, 1), round(q[1] - cy, 1)]
-        L, R, z = labels(r, M, {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}); Image.fromarray(L, 'L').save(f'{lib}/{nid}/r{k:04d}.png', optimize=True)
+        L, R, z = labels(r, M, {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}, A['action'].startswith('lie')); Image.fromarray(L, 'L').save(f'{lib}/{nid}/r{k:04d}.png', optimize=True)
         m['frames'][k]['arms'] = {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}; n = m['frames'][k]['arms']['neck']; nb.append(n)
         # the collar: where the neck's skin meets the shirt, unless an arm hides it
         # K14: along the neck's own direction, so it also works for a side view and for somebody lying down
