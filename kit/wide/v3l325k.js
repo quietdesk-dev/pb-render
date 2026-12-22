@@ -23,8 +23,8 @@
 // 20 24.15 fixes the tooth              | board       | inside the mouth: the hole is filled, the tooth gleams
 // 21 25.00 (tooth.)                     | clinic_b    | arms up, giant grin, a tooth sparkle, cheek flat again                              | g_arms_up_front
 // 22 25.66 On the way out               | hall_b      | waves bye in the hallway                                                            | f_wave_front
-// 23 26.41 the dentist hands him        | hosp_h      | at the door the dentist holds out a GIANT lollipop, he reaches                      | dr_hand_over_side + g_reach_34
-// 24 27.40 a lollipop.                  | street_w    | big: he holds a lollipop as big as his swollen cheek was, dead-flat look             | g_hold_up_front
+// 23 26.41 the dentist hands him        | hosp_h      | at the door the dentist holds out a GIANT lollipop, he reaches                      | dr_hand_over_side + g_hand_over_side
+// 24 27.40 a lollipop.                  | street_w    | big: the lollipop is as big as his cheek was, a dead-flat look, and BOING: the cheek is back | g_hold_up_front
 import { S0, ss, cl, lerp, glow, pt, ppm, layer, regPlate, CAST, INK, fitText } from '../lib/short.js';
 import { REAL_CAST } from '../lib/real.js';
 import { shade, grain, vig, rad, lin, rnd } from '../lib/boards.js';
@@ -34,10 +34,10 @@ import { useHybrid } from '../lib/hybrid.js';
 const ANG = ['bed_teen_a', 'living_a_day', 'street_c', 'kitchen_b', 'bath_m', 'yard_w', 'class_a', 'bed_teen_b', 'kitchen_e', 'car_s', 'car_p', 'er2_c', 'er2_w', 'clinic_c', 'clinic_b', 'hall_b', 'hosp_h', 'street_w'];
 const X = await S0('s325-ignored-a-toothache', ANG);
 const { sin, cos, max, min, PI, abs, atan2, exp } = Math;
-X.dur = 29.0;   // half a second more for the lollipop
+X.dur = 29.2;   // half a second more for the lollipop
 // clips with the new slim body (cliplib-k13, READY.txt); every other id = the old body
-const K13 = ['g_hold_face_front_k13', 'g_eat_34_k13', 'g_hands_head_front_k13', 'g_clutch_chest_34_k13', 'g_ride_34_cheek_k13', 'dr_hand_over_side_k13', 'g_hold_up_front_k13'], id = (n) => K13.includes(n + '_k13') ? n + '_k13' : n;   // (the workflow opens the clips NAMED here)
-const C = await useClips(X, ['g_hold_face_front', 'g_sit_up_bed_front', 'g_eat_34', 'g_walk_side', 'g_drink_34', 'g_hands_head_front', 'g_catch_34', 'g_sit_phone_34', 'g_lie_awake_34_p_bed_teen_b', 'g_clutch_chest_34', 'm_drive_side', 'g_ride_34_cheek', 'dr_doc_exam_34', 'g_sit_34', 'm_hold_up_front', 'dr_doc_treat_34_hi', 'g_arms_up_front', 'f_wave_front', 'dr_hand_over_side', 'g_reach_34', 'g_hold_up_front'].map(id));
+const K13 = ['g_hold_face_front_k13', 'g_eat_34_k13', 'g_hands_head_front_k13', 'g_clutch_chest_34_k13', 'g_ride_34_cheek_k13', 'dr_hand_over_side_k13', 'g_hold_up_front_k13'], OLD = { g_hand_over_side: 's_hand_over_side' }, id = (n) => K13.includes(n + '_k13') ? n + '_k13' : OLD[n] || n;   // (the workflow opens the clips NAMED here)
+const C = await useClips(X, ['g_hold_face_front', 'g_sit_up_bed_front', 'g_eat_34', 'g_walk_side', 'g_drink_34', 'g_hands_head_front', 'g_catch_34', 'g_sit_phone_34', 'g_lie_awake_34_p_bed_teen_b', 'g_clutch_chest_34', 'm_drive_side', 'g_ride_34_cheek', 'dr_doc_exam_34', 'g_sit_34', 'm_hold_up_front', 'dr_doc_treat_34_hi', 'g_arms_up_front', 'f_wave_front', 'dr_hand_over_side', 'g_hand_over_side', 'g_hold_up_front'].map(id));
 const BODY = 0.87, HQ = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 CAST.hero = { ...REAL_CAST.youR, hair: 'curly', hairCol: '#3B2416', brow: '#33200F', beard: null, kind: 'tee', top: '#FFC21F', pants: '#2C4A9A' };
 CAST.mom = { ...REAL_CAST.girlC, skin: CAST.hero.skin, hairCol: CAST.hero.hairCol, brow: '#33200F', kind: 'sweater', top: '#E84A8A', pants: '#4A3A6A' };
@@ -247,15 +247,15 @@ export default function spec() {
   { const A = 'hall_b', h = hyb(A, 'me', 'f_wave_front', [740, 1220], 840, c22, { speed: 1.6 });
     cut(c22); X.shot(A, c22, c23, { label: '22 on the way out (he waves bye)', cam: hcam(h, c22, c23, 350, 590, 700, 1.1), people: [], fore: C.fore([put(h, 'hero', (t) => ({ ex: 'grin', mouth: 0, yaw: 0.35, tilt: 0.07 * sin(t * 8), browUp: 0.9 }), { move: par(c22, c23, PA), under: (g, t, z, f) => grinB(g, z, f) })]) }); }
   // ---------- 23 "the dentist hands him" ----------
-  { const A = 'hosp_h', pp = 700, o2 = { flip: true, trim: [9, 26], loop: false, speed: 1.9, shadow: true }, d = hyb(A, 'dent', 'dr_hand_over_side', [420, 1200], pp, c23, { trim: [8, 25], loop: false, speed: 1.7, shadow: true }), dh = d.handAt(c23 + 0.75), hh = hyb(A, 'me', 'g_reach_34', [1100, 1310], pp, c23, o2).handAt(c23 + 0.75), h = hyb(A, 'me', 'g_reach_34', [1100 + dh[0] + 0.1 * pp - hh[0], 1310], pp, c23, o2);
+  { const A = 'hosp_h', pp = 700, o2 = { flip: true, trim: [10, 25], loop: false, speed: 1.7, shadow: true }, d = hyb(A, 'dent', 'dr_hand_over_side', [420, 1200], pp, c23, { trim: [8, 25], loop: false, speed: 1.7, shadow: true }), dh = d.handAt(c23 + 0.75), hh = hyb(A, 'me', 'g_hand_over_side', [1100, 1230], pp, c23, o2).handAt(c23 + 0.75), h = hyb(A, 'me', 'g_hand_over_side', [1100 + dh[0] + 0.03 * pp - hh[0], 1230], pp, c23, o2);
     cut(c23); X.shot(A, c23, c24, { label: '23 the dentist hands him a giant lollipop', cam: X.KC(c23, [[c23, 790, 1520, 0.92], [c24, 830, 1470, 1.02, (u) => 0.7 * u + 0.3 * ss(u)]]), people: [],
       fore: C.fore([put(h, 'hero', (t) => ({ ex: 'shocked', mouth: 0.12, yaw: 0.8, tilt: 0.04 * sin(t * 7), eyeX: 3, eyeY: 0.5, browUp: 0.6 })), put(d, 'dent', (t) => ({ ex: 'grin', mouth: 0, yaw: 0.9, tilt: 0.05 + 0.04 * sin(t * 9), browUp: 1, eyeX: 2.5 }), { k: 1.5, handBehind: true, under: (g, t, z, f) => grinB(g, z, f, 0.85) })], [(g, tl, v, t) => { const [x, y] = d.handAt(t); g.save(); g.translate(x, y); lolly(g, 0.0108 * d.pp, 11 * (0.7 + 0.3 * back((t - c23 + 0.05) / 0.3)), t, 0.1 + 0.06 * sin(t * 8)); g.restore(); }]) });
     X.key(c23 + 0.35, c24, 'lolly', (t) => { const [x, y] = d.handAt(t), q = d.pp; return [x - 0.13 * q, y - 0.48 * q, x + 0.16 * q, y]; }); }
   // ---------- 24 PUNCHLINE "a lollipop." ----------
-  { const A = 'street_w', h = hyb(A, 'me', 'g_hold_up_front', [900, 1330], 640, c24, { trim: [24, 47], speed: 0.9 }), tL = w(9, 'lollipop'), bl = (t) => (abs(t - tL - 0.95) < 0.07 ? 0 : 1);
-    cut(c24); X.shot(A, c24, END, { label: '24 PUNCHLINE: a lollipop as big as his cheek was', cam: hcam(h, c24, END, 420, 640, 690, 1.12), people: [],
-      fore: C.fore([put(h, 'hero', (t) => { const k = ss((t - tL - 0.62) / 0.12); return { ex: 'flat', mouth: 0.04, yaw: -0.3 + 0.35 * k, tilt: 0.05 * (1 - k), eyeX: k > 0.5 ? 0 : 3.4, eyeY: 0.5, blink: bl(t), browUp: k > 0.5 ? 0.9 : 0 }; }, { handOnly: true, move: par(c24, END, PA), under: (g, t, z) => { g.save(); g.translate(z.hand[0], z.hand[1]); lolly(g, 0.011 * z.M * (0.55 + 0.45 * back((t - c24 + 0.08) / 0.3)), 12.5, t, -0.16 + 0.05 * sin(t * 5)); g.restore(); } })]) });
-    X.key(c24 + 0.25, END, 'lolly', (t) => { const [x, y] = h.handAt(t), q = h.pp; return [x - 0.24 * q, y - 0.52 * q, x + 0.1 * q, y]; }); }
+  { const A = 'street_w', h = hyb(A, 'me', 'g_hold_up_front', [900, 1330], 640, c24, { trim: [24, 47], speed: 0.9 }), tL = w(9, 'lollipop'), tP = tL + 0.78, bl = (t) => (abs(t - tL - 0.62) < 0.06 ? 0 : 1);   // tP: candy, and the cheek is back
+    cut(c24); X.shot(A, c24, END, { label: '24 PUNCHLINE: a lollipop as big as his cheek was', cam: hcam(h, c24, END, 520, 690, 740, 1.08), people: [],
+      fore: C.fore([put(h, 'hero', (t) => { const k = ss((t - tL - 0.3) / 0.12), q = t > tP; return { ex: q ? 'shocked' : 'flat', mouth: 0, yaw: -0.3 + 0.4 * k, tilt: 0.05 * (1 - k) + (q ? 0.05 * sin((t - tP) * 30) * exp(-(t - tP) * 5) : 0), eyeX: k > 0.5 ? 0 : -3.4, eyeY: 0.5, blink: bl(t), browUp: q ? 1 : 0 }; }, { handOnly: true, swell: (t) => (t > tP ? back((t - tP) / 0.34) : 0), move: par(c24, END, PA), under: (g, t, z) => { g.save(); g.translate(z.hand[0], z.hand[1]); lolly(g, 0.011 * z.M * (0.55 + 0.45 * back((t - c24 + 0.08) / 0.3)), 12.5, t, -0.62 + 0.05 * sin(t * 5)); g.restore(); } })]) });
+    X.key(c24 + 0.25, END, 'lolly', (t) => { const [x, y] = h.handAt(t), q = h.pp; return [x - 0.4 * q, y - 0.46 * q, x + 0.1 * q, y]; }); }
 
   // ---------- plates, captions, sound ----------
   for (const a of ANG) if (a !== 'street_c' && a !== 'hosp_h') regPlate(a, () => {});
@@ -263,7 +263,7 @@ export default function spec() {
   regPlate('hosp_h', (g) => { g.save(); g.translate(610, 790); g.strokeStyle = INK; g.lineWidth = 11; g.fillStyle = 'rgba(0,30,40,0.3)'; rr(g, -222, -72, 460, 170, 22); g.fill(); g.fillStyle = '#FFFFFF'; rr(g, -230, -85, 460, 170, 22); g.fill(); g.stroke(); molar(g, -160, 0, 0.23, { lw: 26 }); fitText(g, 'DENTIST', 55, 2, 310, 96, { col: '#1F6FE0' }); g.restore(); });
   X.caps({ em: ['ignored', 'toothache', 'died', "here's", 'aches', 'skips', 'dentist', 'pills', 'days', 'swells', 'baseball', 'infection', 'jaw', 'neck', 'fever', 'hurts', 'swallow', 'rushes', 'er', 'doctor', 'bloodstream', 'drain', 'fixes', 'lollipop'], yAt: () => 1480 });
   X.sf(w(2, 'tooth') + 0.06, 'zap', -14); X.sf(c7 + 0.08, 'tick', -12); X.sf(c7 + 0.22, 'tick', -12); X.sf(c7 + 0.36, 'tick', -12); X.sf(w(3, 'swells') - 0.1, 'boing', -13); X.sf(w(3, 'baseball') - 0.03, 'stamp', -13); X.sf(w(5, 'swallow'), 'gulp', -13);
-  X.sf(c14 - 0.1, 'whoosh', -13); X.sf(w(7, 'bloodstream'), 'thump', -11); X.sf(w(8, 'drain'), 'pour', -15); X.sf(c20 + 0.46, 'ding', -14); X.sf(c24 + 0.05, 'pop', -11);
+  X.sf(c14 - 0.1, 'whoosh', -13); X.sf(w(7, 'bloodstream'), 'thump', -11); X.sf(w(8, 'drain'), 'pour', -15); X.sf(c20 + 0.46, 'ding', -14); X.sf(c24 + 0.05, 'pop', -11); X.sf(w(9, 'lollipop') + 0.78, 'boing', -11);
   X.S.sort((a, b) => a.t0 - b.t0);
   const F = X.done({ music: { t0: 0, t1: c24 }, beds: [[c2, c3, 'ward'], [c16, c17, 'ward']] }), fx0 = F.fx; F.fx = (t) => { const o = fx0(t); return { ...o, roll: (o.roll || 0) + 0.015 * sin(2 * PI * t / 4.6 + 0.6) }; };
   return F;
