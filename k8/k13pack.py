@@ -74,7 +74,7 @@ def hem(D, m, nb, M, A_side=False):
         lin = np.polyfit(u, v, 1)
         if abs(lin[0]) * 10 > 0.7: fit.append(None); continue   # bent far over: the edge is not across the picture
         ok = np.abs(r) < 0.05; c[2] += np.percentile(r[ok], 92); c[0] = min(0.004, max(-0.02, c[0])); r = v - np.polyval(c, u); c[2] += max(0.0, np.percentile(r[ok], 92)); dev.append(float(np.std(r[ok]))); fit.append(c)
-    med = 1000 * float(np.median(dev)) if dev else 0; use = med > float(os.environ.get('K13_HEM') or (5.5 if A_side else 3.2)); print(f'hem: edge uneven by {med:.1f} mm (rms), {"smoothed" if use else "left alone"}')
+    med = 1000 * float(np.median(dev)) if dev else 0; use = med > float(os.environ.get('K13_HEM') or (5.5 if A_side else 3.2)); use = use and (med < 9 or m['action'] in ('cough', 'shake_machine')); print(f'hem: edge uneven by {med:.1f} mm (rms), {"smoothed" if use else "left alone"}')
     if not use: return
     g = [0.5, 1.0, 0.5]; n = 0
     for k in range(N):
