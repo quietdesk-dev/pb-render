@@ -891,7 +891,7 @@ if PART.startswith('still:'):
     TIMES['face'] = round(K.render(os.path.join(K.OUT, f'{c["id"]}_face.png')), 2)
 else:
     X.base = c['base']; X.kind = c.get('kind', 'seat' if c['base'] in ('seat', 'lie', 'bedsit') else 'feet'); X.seat_h = c.get('seat_h', 0.41 if c.get('char') in ('s', 'sister') else 0.46)
-    X.want = math.radians(SP.ANG[c['angle']]); X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
+    X.want = math.radians(SP.ANG[c['angle']]) - K13.turn(c); X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
     X.lf = 0.0; X.loopblend = c['loop']; X.cam_x = 0.0; X.cam_follow = False; X.mps = None; X.pin_once = False; X.Stail = None
     names = [n for n in (c.get('mx'), c.get('tail')) if n]
     clips = {}

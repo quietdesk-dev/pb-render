@@ -17,8 +17,13 @@ MODE = ARGS.get('body', ''); ON = MODE == 'k13'; REG = MODE in ('k13', 'probe')
 ZN, ZR = 3.95, 1.02
 F = lambda k, d: float(ARGS.get(k, d))
 ss = lambda x: (lambda u: u * u * (3 - 2 * u))(max(0.0, min(1.0, x)))
-# per act: extra chest twist (deg toward the camera), degrees of forward lean taken away
-ACT = {'clutch_stomach': (F('twist', 14), F('unlean', 8)), 'eat': (F('twist_eat', 12), F('unlean_eat', 0)), 'sit': (12, 0)}
+# per act (3/4 view only): chest twist (deg toward the camera), degrees of forward lean taken away, degrees the whole body turns toward the camera.
+# Why: at 40 deg the neck sits in front of the shoulder line, so on screen the near half of the body is 3-4 times as wide as the far half.
+ACT = {'clutch_stomach': (F('twist', 16), F('unlean', 12), F('turn', 12)), 'eat': (F('twist', 20), F('unlean', 5), F('turn', 4))}
+DEF = (F('twist', 14), F('unlean', 0), F('turn', 6))
+
+
+def turn(c): return math.radians(ACT.get(c['act'], DEF)[2]) if ON and c['angle'] == '34' else 0.0
 
 
 def targets():
@@ -44,6 +49,7 @@ def slim(P):
         mw = o.matrix_world; mi = mw.inverted(); ri = rig.matrix_world; off = {}; r0 = []; r1 = []
         for s in 'LR':
             wa = weights(o, s, ARMG); S, E, W = (ri @ rs[f'upperarm01.{s}'][1], ri @ rs[f'lowerarm01.{s}'][1], ri @ rs[f'wrist.{s}'][1])
+            jobs = []
             for i, w in enumerate(wa):
                 if w < 0.02: continue
                 p = mw @ co[i]; best = None
@@ -54,8 +60,28 @@ def slim(P):
                 if t < 1: k = 1 + (k0 - 1) * ss((t + 0.12) / 0.34) if t < 0.5 else k0 + (ke - k0) * ss((t - 0.5) / 0.5)
                 else: k = ke + (kf - ke) * ss((t - 1) / 0.5) if t < 1.5 else kf + (1 - kf) * ss((t - 1.5) / 0.4)
                 k = 1 + (k - 1) * ss(w / 0.8)
-                off[i] = mi @ (q + (p - q) * k) - co[i]
+                jobs.append((i, p, q, t, k, w))
                 if 0.4 < t < 0.6 and w > 0.8: r0.append(r); r1.append(r * k)
+            # the sleeve's cross-section is a flat oval beside the bone (it shows its broad side on the near arm): make it a round tube around its own middle
+            NB = 40; cen = [V() for _ in range(NB + 1)]; rad = [0.0] * (NB + 1); cnt = [0.0] * (NB + 1); bins = lambda t: min(NB, int(t / 2 * NB + 0.5))
+            for i, p, q, t, k, w in jobs:
+                if w > 0.6: b = bins(t); cen[b] += p - q; cnt[b] += 1
+            def sm(a, zero):   # fill + smooth over the length (weights = vertex counts)
+                out = []
+                for b in range(NB + 1):
+                    tot = zero.copy() if hasattr(zero, 'copy') else 0.0; n = 0.0
+                    for d in range(-3, 4):
+                        if 0 <= b + d <= NB: g = 4 - abs(d); tot += a[b + d] * g; n += cnt[b + d] * g
+                    out.append(tot * (1 / n) if n else (zero.copy() if hasattr(zero, 'copy') else 0.0))
+                return out
+            cen = sm(cen, V())
+            for i, p, q, t, k, w in jobs:
+                if w > 0.6: b = bins(t); rad[b] += (p - q - cen[b]).length
+            rad = sm(rad, 0.0); rd = F('round', 0.85)
+            for i, p, q, t, k, w in jobs:
+                b = bins(t); c = cen[b]; v = p - q - c; l = v.length; g = rd * ss(w / 0.9) * ss((t - 0.12) / 0.25) * (1 - ss((t - 1.6) / 0.3))
+                if l > 1e-5 and rad[b] > 0: v = v * (1 + (rad[b] / l - 1) * g)
+                off[i] = mi @ (q + (c + v) * k) - co[i]
         if not off: continue
         blocks = [kb.data for kb in o.data.shape_keys.key_blocks] if o.data.shape_keys else [o.data.vertices]
         for d in blocks:
@@ -66,7 +92,7 @@ def slim(P):
 def pre(X, rotw):
     """Small pose corrections on top of the motion, before the act's own IK (so hands still reach their targets)."""
     if not ON: return
-    rig = X.rig; UP = V((0, 0, 1)); tw, un = ACT.get(X.c['act'], (F('twist_all', 0), 0))
+    rig = X.rig; UP = V((0, 0, 1)); tw, un, _ = ACT.get(X.c['act'], DEF)
     if X.c['angle'] != '34': tw = 0
     if tw:   # X.want turns the body to screen right (+z rotation); the chest turns back toward the camera
         for n, k in (('spine04', 0.3), ('spine03', 0.35), ('spine01', 0.35)): rotw(n, UP, -tw * k)
