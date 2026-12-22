@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s429_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl bought a jacket and set off every alarm in town. Here's why.",
+  "file": "audio/s429_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s429_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She puts it on, walks out, and the door starts screaming.",
+  "file": "audio/s429_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s429_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guard checks her receipt and lets her go.",
+  "file": "audio/s429_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s429_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she sets off the shoe store, the pharmacy and the library.",
+  "file": "audio/s429_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s429_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the supermarket, a guard dives over the apples and tackles her.",
+  "file": "audio/s429_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s429_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two cops empty her bag and find gum and a library card.",
+  "file": "audio/s429_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s429_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, her grandma cuts open the jacket with sewing scissors.",
+  "file": "audio/s429_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s429_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A security tag falls out, and it was still turned on.",
+  "file": "audio/s429_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s429_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next time she's at the library, the guard beeps at her himself.",
+  "file": "audio/s429_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s438_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl slept on a plane and woke up in the dark. Here's what happened.",
+  "file": "audio/s438_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s438_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She was up all night packing, so she's asleep before the plane takes off.",
+  "file": "audio/s438_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s438_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It lands, everybody gets off, and nobody looks under her blanket.",
+  "file": "audio/s438_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s438_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A truck pulls the plane to a dark corner of the airport.",
+  "file": "audio/s438_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s438_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wakes up freezing, and every seat's empty.",
+  "file": "audio/s438_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s438_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets the door open, but the ground's four floors down.",
+  "file": "audio/s438_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s438_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She waves a flashlight, but nobody waves back.",
+  "file": "audio/s438_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s438_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she eats ninety bags of pretzels.",
+  "file": "audio/s438_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s438_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, the pilot finds her asleep in his seat under forty little blankets.",
+  "file": "audio/s438_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
