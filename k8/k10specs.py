@@ -143,6 +143,7 @@ A('pull_walk', 'side', 's g', 'walk', mx='Walking', act='pull_walk', note='walk 
 A('duck_walk', 'side', 'g', 'walk', mx='Walking', act='duck_walk', note='walk cycle, mps; ducked low, right palm on top of the head')
 A('flying_elbow', 'side', 'g', 'stand', T=1.8, mx=BI, act='flying_elbow', wide=True, loop=False, ppm=800, cam_x=0.75, note='one-shot: off a ledge 0.60 m up at 0-0.2 s, flat in the air, right elbow first, lands 0.87-1.1 s (1.5 m ahead), rolls on his side; loopFrom = lies there')
 A('throw', '34', 'g', 'stand', T=2.6, mx=BI, act='throw', wide=True, note='g_throw_side seen from 3/4: the ball leaves hands.R at frame 15')
+A('roll_drop', 'side', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='roll_drop', wide=True, loop=False, ppm=900, cam_x=-0.1, note='one-shot: asleep on his back 0.55 m up (draw the bed), rolls toward the camera, drops 0.36-0.70 s, lies on his side; head on screen LEFT')
 # s_treadmill_side = the same frames as s_run_side (in place); the packer writes it as a copy
 
 
@@ -154,8 +155,8 @@ def wave(n):
     return [c for c, d in CLIPS.items() if d['wave'] == n]
 
 # costume variants (WEARABLES in CLIP-NEEDS.md): same id + _<wear>; the item is worn in the frames (do not draw it)
-for _id, _w in (('g_sit_34', 'sling neckbrace wristbrace boot'), ('g_sit_phone_34', 'sling legcast handbandage fingersplint'), ('g_sit_up_bed_front', 'sling'), ('s_sit_up_bed_front', 'sling'),
-                ('g_lie_awake_34', 'splint'), ('g_eat_34', 'cast'), ('g_hold_hand_34', 'cast bandage'), ('s_walk_side', 'cast_r backpack boot'), ('s_sit_34', 'backpack'), ('g_carry_side', 'backpacks2'),
+for _id, _w in (('g_sit_34', 'sling neckbrace wristbrace boot cast_r'), ('g_sit_phone_34', 'sling legcast handbandage fingersplint'), ('g_sit_up_bed_front', 'sling'), ('s_sit_up_bed_front', 'sling'),
+                ('g_lie_awake_34', 'splint'), ('g_eat_34', 'cast'), ('g_hold_hand_34', 'cast bandage cast_r'), ('s_walk_side', 'cast_r backpack boot'), ('s_sit_34', 'backpack'), ('g_carry_side', 'backpacks2'),
                 ('g_stand_34', 'clock bell'), ('g_crutches_side', 'boot'), ('s_hold_hand_34', 'cast_r'), ('s_stand_34', 'cast_r'), ('g_laptop_34', 'handbandage'), ('g_walk_side', 'fingersplint')):
     for _v in _w.split():
         _d = dict(CLIPS[_id]); _vn = _v.replace('_', ''); _d.update(id=f'{_id}_{_vn}', var=_vn, wear=_v, wave=3, note=(_d.get('note', '') + f' | wears: {_vn} (baked, do not draw)').strip(' |')); CLIPS[_d['id']] = _d

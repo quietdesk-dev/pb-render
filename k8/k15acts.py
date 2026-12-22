@@ -531,3 +531,27 @@ if K13.ON:
         u = X.u; T = X.Tp; rotw('neck01', X.Lf, 6); act([(-9, g_cam() - UP)], w_head=0.4, lid=1.0, worry=0.7, tilt=3); UPD(); r, f = cam_axes()
         for s, sx in (('R', -1), ('L', 1)):
             fd = (UP * 0.8 - r * sx * 0.45).normalized(); ik(s, palm_to_wrist(face_pt(sx * (0.070 + 0.008 * per(u, 1.8)), 0.005 + 0.008 * per(u, 1.8, 1.57), 0.16), fd, 0.085), 1.0, fd, f, pole=wb(f'upperarm01.{s}') + r * sx * 0.35 - UP * 0.35 - f * 0.15); fing(s, base=75, perf={1: -35}, live=1)
+
+
+# ---------------- s339: rolls out of bed (0.55 m up), head on screen left
+STILLBASE += ('roll_drop',); NOHANG += ('roll_drop',); ONEOFF['roll_drop'] = 1.0
+
+
+def pre_roll_drop(t, u):
+    h = hipsz(); g = min(t, 1.0); r = key(g, [(0.0, 0.0), (0.42, 62.0), (0.70, 100.0), (0.78, 88.0), (0.92, 94.0)]); z = 0.68 if g < 0.36 else max(0.17, 0.68 - 4.9 * (g - 0.36) ** 2) + 0.03 * pulse(g, 0.70, 0.84); out = 0.50 * ss(g / 0.55); hip = V((h.x, h.y, 0)) - X.Lf * out + UP * z
+    tilt_to(-90, hip); U, W = axes(-90); Rm3 = Matrix.Rotation(math.radians(r), 3, U)
+    if (Rm3 @ W).dot(X.Lf) > 0: r = -r; Rm3 = Matrix.Rotation(math.radians(r), 3, U)   # toward the camera
+    X.rig.matrix_world = Matrix.Translation(hip) @ Rm3.to_4x4() @ Matrix.Translation(-hip) @ X.rig.matrix_world; UPD(); W = Rm3 @ W; S = Rm3 @ X.Lf; X.side_ax = S; ld = ss((g - 0.62) / 0.24); fl = pulse(g, 0.34, 0.74); X.ax = (U, W, S, ld, fl)
+    for s, sx in (('L', 1), ('R', -1)):
+        hj = wb(f'upperleg01.{s}'); dn = -1 if (S * sx).z < 0 else 1; an = hj - U * lerp(0.80, 0.60 if dn > 0 else 0.68, ld) + W * lerp(0.03, 0.30 if dn > 0 else 0.10, ld) + W * 0.22 * fl * (1 if dn > 0 else 0.4); leg(s, an, W * 0.8 - U * 0.5, W * 0.6 - U * 0.6)
+
+
+PRE['roll_drop'] = pre_roll_drop
+
+
+def a_roll_drop():
+    t = X.t; U, W, S, ld, fl = X.ax; rotw('neck01', S, 6 * ld); rotw('spine03', S, 7 * ld + 0.6 * per(X.u, 1.2) * ld); UPD()
+    for s, sx in (('R', -1), ('L', 1)):
+        S0 = wb(f'upperarm01.{s}'); q0 = S0 - U * 0.40 + W * 0.16 - S * sx * 0.10; q1 = S0 + W * 0.42 + U * 0.10 + S * sx * 0.12; low = (S * sx).z < 0; q2 = S0 + W * (0.40 if low else 0.30) + U * (0.20 if low else -0.22); q2.z = max(0.05, q2.z if not low else 0.06); p = q0.lerp(q1, max(fl, ss((t - 0.3) / 0.2))).lerp(q2, ld); fd = (p - S0).normalized()
+        ik(s, palm_to_wrist(p, fd), 1.0, fd, (-S * sx * 0.8 - W * 0.2).lerp(-UP, ld).normalized(), pole=S0 + S * sx * 0.25 - U * 0.30 + W * 0.05); fing(s, base=8 - 14 * fl, live=1.5)
+    act_t([(-9, wb('head') + W * 1.2)], w_head=0.1, blinks=(), lid=1.0 - 0.9 * ss((t - 0.35) / 0.1) + 0.7 * ld, raise_=fl, worry=ld, tilt=0.5)
