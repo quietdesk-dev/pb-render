@@ -29,7 +29,7 @@ export default function spec() {
   const camBox = (Ps, t0, t1, o = {}) => { let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const P of Ps) for (const t of [t0, (t0 + t1) / 2, t1 - 0.02]) { const q = P.boxAt(t); a = min(a, q[0]); b = min(b, q[1]); c = max(c, q[2]); d = max(d, q[3]); }
     const z = min(o.zmax ?? 1.4, 1080 / ((c - a) * 1.12), 1920 / ((d - b) * (o.m ?? 1.3))), x = (a + c) / 2, y = (b + d) / 2; return X.KC(t0, [[t0, ...cc(x, y, z)], [t1, ...cc(x, y, z * 1.03)]]); };
   const oneShot = (t, id, o = {}) => { const m = C.meta(id), lf = m.loopFrom; return lf ? [[t, id, { ...o, trim: [0, lf - 1], loop: false }], [t + lf / m.fps, id, { ...o, trim: [lf, m.n - 1], loop: true }]] : [[t, id, o]]; };
-  const c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c6b = w(6, 'sausage') - 0.1, c7 = L0(7), c8 = L0(8), c9 = L0(9), tX = w(7, 'X-ray') - 0.15;
+  const c2 = L0(2), c3 = L0(3), c4 = L0(4), c5 = L0(5), c6 = L0(6), c6b = w(6, 'sausage') - 0.1, c7 = L0(7), c8 = L0(8), c9 = L0(9), tX = w(7, 'Xray') - 0.15;
   // 1 FRAME 0: the dog lunges, he grabs his hand
   const A = 'street_b', g1 = C.person(A, { id: 'hero', at: [760, 2330], acts: [[0, CL.G_hold_hand, { prop: { hand: 'R', r: 30, draw: grab('h1', 'G_hold_hand') } }]] }), d1 = C.person(A, { id: 'dog', at: [1180, 2440], acts: [[0, CL.D_lunge, { loop: true, prop: { hand: 'R', r: 30, draw: grab('c1', 'D_lunge') } }]] });
   X.shot(A, 0, c2, { label: '1 frame 0: his dog lunges on the leash, he grabs his hand', cam: camBox([g1, d1], 0, c2), people: [], fore: C.fore([g1, d1], [leash('h1', 'c1', 0.02)]) });
