@@ -77,12 +77,12 @@ def surfs(p, d, only=None):
     return best
 
 
-def ribbon(name, pts, w, hexc, bone):
+def ribbon(name, pts, w, hexc, bone, off=0.011):
     """flat strap through pts = [(point, outward normal)]"""
     bm = bmesh.new(); row = []; n = len(pts)
     for i, (p, nn) in enumerate(pts):
         t = (pts[min(n - 1, i + 1)][0] - pts[max(0, i - 1)][0]).normalized(); a = t.cross(nn).normalized()
-        row.append([bm.verts.new(p + a * w / 2 + nn * 0.011), bm.verts.new(p - a * w / 2 + nn * 0.011), bm.verts.new(p - a * w / 2 + nn * 0.001), bm.verts.new(p + a * w / 2 + nn * 0.001)])
+        row.append([bm.verts.new(p + a * w / 2 + nn * off), bm.verts.new(p - a * w / 2 + nn * off), bm.verts.new(p - a * w / 2 + nn * 0.001), bm.verts.new(p + a * w / 2 + nn * 0.001)])
     for r, q in zip(row, row[1:]):
         for j in range(4): bm.faces.new((r[j], r[(j + 1) % 4], q[(j + 1) % 4], q[j]))
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces); o = PP.mesh_from_bm(bm, name); PP.prim_mat(o, hexc)
@@ -129,7 +129,7 @@ def w_leg(s, col, band=None, t0=0.02):
         bmesh.ops.bisect_plane(bm, geom=vs + es + fs, plane_co=co, plane_no=no, dist=1e-6, clear_outer=True); bm.to_mesh(o.data); bm.free(); log(f'  trouser leg cut on {o.name}')
 
 
-WEAR['legcast'] = lambda: w_leg('R', '#EEF0F3')
+WEAR['legcast'] = lambda: w_leg('R', '#EEF0F3', t0=0.10)
 WEAR['boot'] = lambda: w_leg('R', '#3A3F48', '#9AA3B2', t0=0.32)
 
 
@@ -191,7 +191,7 @@ def w_pack(n=1):
         for k in range(1, 7):
             p = V((sh.x + sx * (0.088 + 0.045 * k / 6), 0, pts[-1][0].z - 0.026 * k)); h = surfs(p + f * 0.45, -f, [top_mesh()])
             if h is not None: pts2.append((h, f))
-        ribbon(f'wear.strap{sx}', pts + pts2, 0.042, '#7E2A1C' if n == 1 else '#22548C', 'cloth')
+        ribbon(f'wear.strap{sx}', pts + pts2, 0.042, '#7E2A1C' if n == 1 else '#22548C', 'cloth', off=0.026)
 
 
 WEAR['backpack'] = lambda: w_pack(1); WEAR['backpacks2'] = lambda: w_pack(2)
