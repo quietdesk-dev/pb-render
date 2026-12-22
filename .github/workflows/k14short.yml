@@ -1,0 +1,183 @@
+name: k14short
+run-name: k14short ${{ inputs.stub }} ${{ inputs.mode }} ${{ inputs.tag }}
+# K14 (2026-12-22): = short.yml + the encrypted K13-body clips (release k14-clips, one AES-256 package per clip; the session key is wrapped by the K8_MX_KEY secret).
+#   gh workflow run k14short.yml ... same inputs as short.yml (gh_run.sh k14short.yml works too)
+# U1 (2026-12-17): ONE job per Short = cheap gates on a stepped dry FIRST (stop before the encode on a FAIL), then render -> mix -> every gate ->
+# allframes sheets -> phone copy, in ONE artifact. Replaces render.yml + check.yml for the 100-Shorts run (those stay for old flows).
+# Run (from shorts2d, after cloud_sync.sh):
+#   bash kit/lib/gh_run.sh short.yml <download dir> -f spec=v3l206p -f stub=s206p-held-in-pee -f out_name="What If You Held In Your Pee All Night" [-f mode=gate|full|stills] [-f stills=1.0,2.5]
+# mode=gate: dry + cheap gates (+ stills if given), no render (~3 min). mode=full (default): gate, then render + all gates (~10 min). force=1 renders even if a cheap gate FAILs.
+# Artifact short-<spec>-<run id>: summary.txt (every gate line + VERDICT), gates/*.txt, dry.txt, stills/, allframes/, final_1fps.jpg, <title>.mp4, phone/<title>.mp4, sound.json, silent.frames.json.
+on:
+  workflow_dispatch:
+    inputs:
+      spec: { description: "spec in kit/wide without .js", required: true }
+      stub: { description: "v3/<stub> with audio/_take.wav + timeline.json", required: true }
+      out_name: { description: "the title (= mp4 name, no .mp4)", required: true }
+      mode: { description: "gate | full | stills", required: false, default: full }
+      stills: { description: "comma list of times for stills (optional)", required: false, default: "" }
+      step: { description: "dry frame step for the cheap gates", required: false, default: "2" }
+      force: { description: "1 = render even if a cheap gate FAILs (tests)", required: false, default: "0" }
+      plates: { description: "plate folder in plates/", required: false, default: lib }
+      mixer: { description: "mixer in kit/wide", required: false, default: v3lmix.py }
+      tag: { description: "unique id from gh_run.sh so parallel builders find their own run", required: false, default: "" }
+permissions:
+  contents: read
+  actions: read
+jobs:
+  short:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      SPEC: ${{ inputs.spec }}
+      STUB: ${{ inputs.stub }}
+      TITLE: ${{ inputs.out_name }}
+      MODE: ${{ inputs.mode }}
+      STILLS: ${{ inputs.stills }}
+      STEP: ${{ inputs.step }}
+      FORCE: ${{ inputs.force }}
+      PLATES: ${{ inputs.plates }}
+      MIXER: ${{ inputs.mixer }}
+      PB_BROWSER_CHANNEL: chromium
+      PB_PLATES_BASE: ${{ github.workspace }}/plates
+      PB_PLAYWRIGHT: ${{ github.workspace }}/node_modules/playwright/index.mjs
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+      - name: Check inputs
+        run: |
+          set -euo pipefail
+          for p in "kit/wide/$SPEC.js" "kit/wide/$MIXER" "v3/$STUB/audio/timeline.json" "plates/$PLATES"; do [ -e "$p" ] || { echo "::error::missing $p"; exit 1; }; done
+          case "$TITLE" in */*|*\\*) echo "::error::out_name may not contain slashes"; exit 1;; esac
+      - uses: actions/setup-node@v4
+        with: { node-version: "24" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Cache ffmpeg
+        id: ffcache
+        uses: actions/cache@v4
+        with: { path: ~/ffmpeg, key: ffmpeg-btbn-n9.0-linux64-gpl-v1 }
+      - name: Get ffmpeg
+        if: steps.ffcache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/ffmpeg
+          curl -sSL -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-linux64-gpl-9.1.tar.xz
+          tar -xJf /tmp/ff.tar.xz -C ~/ffmpeg --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+          rm /tmp/ff.tar.xz
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ hashFiles('package.json') }}-v1
+      - name: Tools (fonts, numpy, Playwright)
+        run: |
+          set -euo pipefail
+          echo "$HOME/ffmpeg" >> "$GITHUB_PATH"
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ttf-mscorefonts-installer fontconfig fonts-dejavu-core > /dev/null
+          sudo fc-cache -f > /dev/null
+          for f in "Arial Black" "Arial"; do m=$(fc-match "$f" --format '%{family}'); case "$m" in "$f"*) ;; *) echo "::error::font $f -> $m"; exit 1;; esac; done
+          pip install -q numpy==2.5.4 opencv-python-headless pillow scipy
+          npm install --no-audit --no-fund --silent
+          npx playwright install --with-deps chromium > /dev/null
+          mkdir -p ../tools && cp tools/*.py ../tools/
+          mkdir -p out/gates
+      - name: Clip library (K9, only when the spec imports kit/lib/clips.js)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          if grep -q "lib/clips.js" "kit/wide/$SPEC.js"; then
+            V=$(python -c "import json; print(json.load(open('kit/lib/cliplib.json'))['version'])")
+            gh release download "cliplib-$V" -R "${{ github.repository }}" -p "cliplib-$V.zip" -D /tmp/cl
+            mkdir -p cliplib && unzip -q -o "/tmp/cl/cliplib-$V.zip" -d cliplib && rm -rf /tmp/cl
+            echo "PB_CLIPLIB=$GITHUB_WORKSPACE/cliplib" >> "$GITHUB_ENV"; echo "clip library cliplib-$V: $(ls cliplib | wc -l) entries"
+          else echo "no clips in this spec"; fi
+      - name: K13-body clips (encrypted)
+        env: { GH_TOKEN: "${{ github.token }}", K8_MX_KEY: "${{ secrets.K8_MX_KEY }}" }
+        run: |
+          set -euo pipefail
+          if grep -q "_k13'" "kit/wide/$SPEC.js"; then
+            mkdir -p cliplib /tmp/k14; gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p key.k8
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in /tmp/k14/key.k8 -out "$RUNNER_TEMP/sk"
+            for c in $(grep -oE "[a-z]+_[a-z0-9_]+_k13'" "kit/wide/$SPEC.js" | tr -d "'" | sort -u); do
+              gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p "$c.tar.enc" || { echo "::error::clip $c is not in k14-clips yet"; exit 1; }
+              openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass file:"$RUNNER_TEMP/sk" -in "/tmp/k14/$c.tar.enc" | tar -x -C cliplib; rm -f "/tmp/k14/$c.tar.enc"
+            done
+            rm -f "$RUNNER_TEMP/sk"; echo "k13 clips: $(ls cliplib | grep -c _k13)"
+          fi
+      - name: Cheap gates (stepped dry + sound plan)
+        id: cheap
+        run: |
+          set +e; set -uo pipefail
+          F="node kit/wide/filmc.mjs --spec $SPEC --plates $PLATES --portrait 1 --v3 1 --ep p05 --stub $STUB"
+          $F --dry out/dry.json --step "$STEP" > out/dry.log 2>&1; cp out/dry.txt out/ 2>/dev/null || true
+          grep -qE '^\[pageerror\]|BOOT ERROR' out/dry.log && { echo "::error::page error in the dry"; tail -20 out/dry.log; exit 1; }
+          $F --sound out/sound.json > out/sound.log 2>&1
+          DF=out/dry.frames.json; : > out/summary.txt
+          python -X utf8 tools/same_view.py $DF > out/gates/same_view.txt 2>&1; head -1 out/gates/same_view.txt | sed 's/^/[dry] /' | tee -a out/summary.txt
+          python -X utf8 tools/clip_check.py $DF > out/gates/clip.txt 2>&1; head -1 out/gates/clip.txt | sed 's/^/[dry] /' | tee -a out/summary.txt
+          python -X utf8 tools/face_zone.py $DF > out/gates/face_zone.txt 2>&1; head -1 out/gates/face_zone.txt | sed 's/^/[dry] /' | tee -a out/summary.txt
+          python -X utf8 tools/framing_check.py $DF --quiet > out/gates/framing_dry.txt 2>&1; grep -m1 "^FRAMING" out/gates/framing_dry.txt | sed 's/^/[dry] /' | tee -a out/summary.txt
+          python -X utf8 tools/sound_lint.py out/sound.json > out/gates/sound.txt 2>&1; head -1 out/gates/sound.txt | tee -a out/summary.txt
+          grep -E "FAIL" out/dry.txt | grep -v "PASS" | grep -v "^DIAGRAMS" | head -15 | sed 's/^/[dry engine] /' | tee -a out/summary.txt || true
+          rm -f out/dry.json
+          if grep -E "^\[dry\] [A-Z ]+: (FAIL|SKIP)|^SOUND: FAIL|^\[dry engine\]" out/summary.txt > /dev/null; then echo "cheap=FAIL" >> "$GITHUB_OUTPUT"; echo "CHEAP GATES: FAIL" | tee -a out/summary.txt; else echo "cheap=PASS" >> "$GITHUB_OUTPUT"; echo "CHEAP GATES: PASS" | tee -a out/summary.txt; fi
+      - name: Stills
+        if: inputs.stills != ''
+        run: |
+          set -euo pipefail
+          node kit/wide/filmc.mjs --spec "$SPEC" --plates "$PLATES" --portrait 1 --v3 1 --ep p05 --stub "$STUB" --stills "$STILLS" --dir out/stills > out/stills.log 2>&1 || { tail -20 out/stills.log; exit 1; }
+          python - <<'EOF'
+          import glob
+          from PIL import Image
+          fs = sorted(glob.glob('out/stills/*.png'))
+          if fs:
+              ims = [Image.open(f).convert('RGB').resize((270, 480)) for f in fs]
+              cols = min(8, len(ims)); rows = (len(ims) + cols - 1) // cols
+              sh = Image.new('RGB', (270 * cols, 480 * rows), 'black')
+              for i, im in enumerate(ims): sh.paste(im, ((i % cols) * 270, (i // cols) * 480))
+              sh.save('out/stills_sheet.jpg', quality=85)
+          EOF
+      - name: Render + mix
+        id: render
+        if: inputs.mode == 'full' && (steps.cheap.outputs.cheap == 'PASS' || inputs.force == '1')
+        run: |
+          set -euo pipefail
+          T0=$(date +%s)
+          node kit/wide/filmc.mjs --spec "$SPEC" --plates "$PLATES" --portrait 1 --v3 1 --ep p05 --stub "$STUB" --ffthreads 2 --out out/silent.mp4 > out/render.log 2>&1 || { tail -30 out/render.log; exit 1; }
+          grep -qE '^\[pageerror\]|BOOT ERROR' out/render.log && { echo "::error::page error"; exit 1; }
+          echo "RENDER_SECONDS=$(( $(date +%s) - T0 ))" | tee -a out/render.log
+          python -X utf8 -I "kit/wide/$MIXER" "v3/$STUB" out/sound.json out/silent.mp4 "out/$TITLE.mp4" > out/mix.log 2>&1 || { cat out/mix.log; exit 1; }
+          tail -3 out/mix.log
+      - name: Gates on the render
+        if: steps.render.outcome == 'success'
+        run: |
+          set +e; set -uo pipefail
+          CK=out; MP4="out/$TITLE.mp4"; FJ=out/silent.frames.json
+          python -X utf8 kit/lib/finalcheck.py "$MP4" "$FJ" out/sound.json out/gates > out/gates/finalcheck.txt 2>&1
+          grep -E "MOTION|FRAME 0|FREEZE|LOUD|PICTURE PACE|FRAMING|COLOR" out/gates/finalcheck.txt | sort -u | tee -a out/summary.txt
+          python -X utf8 tools/view_pace.py "$MP4" --shots "$FJ" > out/gates/view_pace.txt 2>&1; grep -m1 "^VIEW PACE" out/gates/view_pace.txt | tee -a out/summary.txt || echo "VIEW PACE: FAIL (did not run)" | tee -a out/summary.txt
+          for T in same_view clip_check face_zone; do python -X utf8 tools/$T.py "$FJ" > out/gates/$T-render.txt 2>&1; head -1 out/gates/$T-render.txt | tee -a out/summary.txt; done
+          python -X utf8 tools/face_intrude.py "$MP4" --shots "$FJ" --spec "kit/wide/$SPEC.js" --crops out/gates > out/gates/face_intrude.txt 2>&1; grep -m1 "^FACE INTRUDE" out/gates/face_intrude.txt | sed 's/^FACE INTRUDE/FACE INTRUDE (colour, black heads only; info)/' | tee -a out/summary.txt || true
+          grep -E "FAIL" out/silent.checks.txt | grep -v "^DIAGRAMS" | head -20 | sed 's/^/[engine] /' | tee -a out/summary.txt || true
+          for G in "SUBJECT MOTION:" "FRAME 0:" "LOUDNESS:" "FRAMING:" "COLOR CHECK:" "VIEW PACE:" "SAME VIEW:" "CLIP:" "FACE ZONE:"; do grep -q "^$G" out/summary.txt || echo "${G%:}: FAIL (the checker did not run)" | tee -a out/summary.txt; done
+          python -X utf8 tools/allframes.py "$MP4" out/allframes > out/allframes.txt 2>&1 || true
+          cp out/gates/*1fps*.jpg out/gates/*10fps*.jpg out/ 2>/dev/null || true
+          BAD='^(SUBJECT MOTION|FRAME 0|LOUDNESS|FREEZE|VIEW PACE|SAME VIEW|CLIP|FACE ZONE|FRAMING|COLOR|SOUND)[^|]*FAIL|^\[engine\]'
+          if grep -v "^PICTURE PACE" out/summary.txt | grep -v "^\[dry" | grep -qE "$BAD"; then echo "VERDICT: NOT SHIPPABLE" | tee -a out/summary.txt; else echo "VERDICT: SHIPPABLE" | tee -a out/summary.txt; fi
+          mkdir -p out/phone
+          ffmpeg -v error -y -i "$MP4" -c:v libx264 -preset slow -crf 25 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "out/phone/$TITLE.mp4"
+          B=$(stat -c %s "out/phone/$TITLE.mp4"); echo "PHONE: $((B / 1048576)) MB -> $([ $B -lt 31457280 ] && echo PASS || echo FAIL)" | tee -a out/summary.txt
+          rm -f out/silent.mp4
+      - name: Summary
+        if: always()
+        run: |
+          { echo '### Short'; echo '```'; cat out/summary.txt 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: short-${{ inputs.spec }}-${{ github.run_id }}
+          path: out/
+          retention-days: 3

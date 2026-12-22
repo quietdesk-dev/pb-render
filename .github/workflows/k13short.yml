@@ -76,14 +76,19 @@ jobs:
             mkdir -p cliplib && unzip -q -o "/tmp/cl/cliplib-$V.zip" -d cliplib && rm -rf /tmp/cl
             echo "PB_CLIPLIB=$GITHUB_WORKSPACE/cliplib" >> "$GITHUB_ENV"; echo "clip library cliplib-$V: $(ls cliplib | wc -l) entries"
           else echo "no clips in this spec"; fi
-      - name: K13 clips (encrypted)
+      - name: K13-body clips (encrypted)
         env: { GH_TOKEN: "${{ github.token }}", K8_MX_KEY: "${{ secrets.K8_MX_KEY }}" }
         run: |
           set -euo pipefail
-          gh release download k13-test -R "${{ github.repository }}" -D /tmp/k13
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in /tmp/k13/key.k8 -out "$RUNNER_TEMP/sk"
-          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass file:"$RUNNER_TEMP/sk" -in /tmp/k13/clips.tar.enc | tar -x -C cliplib
-          rm -f "$RUNNER_TEMP/sk"; ls cliplib | grep -c k13
+          if grep -q "_k13'" "kit/wide/$SPEC.js"; then
+            mkdir -p cliplib /tmp/k14; gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p key.k8
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in /tmp/k14/key.k8 -out "$RUNNER_TEMP/sk"
+            for c in $(grep -oE "[a-z]+_[a-z0-9_]+_k13'" "kit/wide/$SPEC.js" | tr -d "'" | sort -u); do
+              gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p "$c.tar.enc" || { echo "::error::clip $c is not in k14-clips yet"; exit 1; }
+              openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass file:"$RUNNER_TEMP/sk" -in "/tmp/k14/$c.tar.enc" | tar -x -C cliplib; rm -f "/tmp/k14/$c.tar.enc"
+            done
+            rm -f "$RUNNER_TEMP/sk"; echo "k13 clips: $(ls cliplib | grep -c _k13)"
+          fi
       - name: Stills + moving test
         env: { RANGES: "${{ inputs.ranges }}" }
         run: |
