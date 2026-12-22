@@ -36,7 +36,7 @@ const X = await S0('s325-ignored-a-toothache', ANG);
 const { sin, cos, max, min, PI, abs, atan2, exp } = Math;
 X.dur = 29.2;   // half a second more for the lollipop
 // clips with the new slim body (cliplib-k13, READY.txt); every other id = the old body
-const K13 = ['g_hold_face_front_k13', 'g_eat_34_k13', 'g_hands_head_front_k13', 'g_clutch_chest_34_k13', 'g_ride_34_cheek_k13', 'dr_hand_over_side_k13', 'g_hold_up_front_k13'], OLD = { g_hand_over_side: 's_hand_over_side' }, id = (n) => K13.includes(n + '_k13') ? n + '_k13' : OLD[n] || n;   // (the workflow opens the clips NAMED here)
+const K13 = ['g_hold_face_front_k13', 'g_eat_34_k13', 'g_drink_34_k13', 'g_hands_head_front_k13', 'g_clutch_chest_34_k13', 'm_drive_side_k13', 'g_ride_34_cheek_k13', 'g_sit_34_k13', 'm_hold_up_front_k13', 'dr_hand_over_side_k13', 'g_hold_up_front_k13'], OLD = { g_hand_over_side: 's_hand_over_side' }, id = (n) => K13.includes(n + '_k13') ? n + '_k13' : OLD[n] || n;   // (the workflow opens the clips NAMED here)
 const C = await useClips(X, ['g_hold_face_front', 'g_sit_up_bed_front', 'g_eat_34', 'g_walk_side', 'g_drink_34', 'g_hands_head_front', 'g_catch_34', 'g_sit_phone_34', 'g_lie_awake_34_p_bed_teen_b', 'g_clutch_chest_34', 'm_drive_side', 'g_ride_34_cheek', 'dr_doc_exam_34', 'g_sit_34', 'm_hold_up_front', 'dr_doc_treat_34_hi', 'g_arms_up_front', 'f_wave_front', 'dr_hand_over_side', 'g_hand_over_side', 'g_hold_up_front'].map(id));
 const BODY = 0.87, HQ = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 CAST.hero = { ...REAL_CAST.youR, hair: 'curly', hairCol: '#3B2416', brow: '#33200F', beard: null, kind: 'tee', top: '#FFC21F', pants: '#2C4A9A' };
@@ -253,8 +253,8 @@ export default function spec() {
     X.key(c23 + 0.35, c24, 'lolly', (t) => { const [x, y] = d.handAt(t), q = d.pp; return [x - 0.13 * q, y - 0.48 * q, x + 0.16 * q, y]; }); }
   // ---------- 24 PUNCHLINE "a lollipop." ----------
   { const A = 'street_w', h = hyb(A, 'me', 'g_hold_up_front', [900, 1330], 640, c24, { trim: [24, 47], speed: 0.9 }), tL = w(9, 'lollipop'), tP = tL + 0.78, bl = (t) => (abs(t - tL - 0.62) < 0.06 ? 0 : 1);   // tP: candy, and the cheek is back
-    cut(c24); X.shot(A, c24, END, { label: '24 PUNCHLINE: a lollipop as big as his cheek was', cam: hcam(h, c24, END, 520, 690, 740, 1.08), people: [],
-      fore: C.fore([put(h, 'hero', (t) => { const k = ss((t - tL - 0.3) / 0.12), q = t > tP; return { ex: q ? 'shocked' : 'flat', mouth: 0, yaw: -0.3 + 0.4 * k, tilt: 0.05 * (1 - k) + (q ? 0.05 * sin((t - tP) * 30) * exp(-(t - tP) * 5) : 0), eyeX: k > 0.5 ? 0 : -3.4, eyeY: 0.5, blink: bl(t), browUp: q ? 1 : 0 }; }, { handOnly: true, swell: (t) => (t > tP ? back((t - tP) / 0.34) : 0), move: par(c24, END, PA), under: (g, t, z) => { g.save(); g.translate(z.hand[0], z.hand[1]); lolly(g, 0.011 * z.M * (0.55 + 0.45 * back((t - c24 + 0.08) / 0.3)), 12.5, t, -0.62 + 0.05 * sin(t * 5)); g.restore(); } })]) });
+    cut(c24); X.shot(A, c24, END, { label: '24 PUNCHLINE: a lollipop as big as his cheek was', cam: hcam(h, c24, END, 520, 745, 740, 1.08), people: [],
+      fore: C.fore([put(h, 'hero', (t) => { const k = ss((t - tL - 0.3) / 0.12), q = t > tP; return { ex: q ? 'shocked' : 'flat', mouth: 0, yaw: -0.3 + 0.4 * k, tilt: 0.05 * (1 - k) + (q ? 0.05 * sin((t - tP) * 30) * exp(-(t - tP) * 5) : 0), eyeX: k > 0.5 ? 0 : -3.4, eyeY: 0.5, blink: bl(t), browUp: q ? 1 : 0 }; }, { handOnly: true, swell: (t) => (t > tP ? back((t - tP) / 0.34) : 0), move: par(c24, END, PA), under: (g, t, z) => { g.save(); g.translate(z.hand[0], z.hand[1]); lolly(g, 0.011 * z.M * (0.55 + 0.45 * back((t - c24 + 0.08) / 0.3)), 12.5, t, -0.7 + 0.05 * sin(t * 5)); g.restore(); } })]) });
     X.key(c24 + 0.25, END, 'lolly', (t) => { const [x, y] = h.handAt(t), q = h.pp; return [x - 0.4 * q, y - 0.46 * q, x + 0.1 * q, y]; }); }
 
   // ---------- plates, captions, sound ----------
