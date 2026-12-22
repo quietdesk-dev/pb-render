@@ -1,11 +1,12 @@
 // kit/wide/v3l380k.js (K15 12-22, BUILDER A): s380 "What If You Microwaved a Hard-Boiled Egg". Look = K14 (old cartoon heads on the slim K13 bodies, old 2D rooms).
 // Creator on the old one: "the egg never really burst, it feels fake". THE BURST is the Short: shots 16-19 = the bite and the cracks, the bang from the front, the bang from the side
 // (it throws him over), then the wall, the painting and his face with the egg still on them, running down. Pieces = shell, white, yolk, steam (boom / splat).
-// SHOT TABLE: 1 living_c the egg bursts in his face (frame 0) | 2 kitchen_d the egg turns in the microwave | 3 bath_m egg all over him | 4 BOARD the pieces fly back into one egg | 5 bed_teen_b wakes up
-// 6 bed_teen_a holds his stomach | 7 kitchen_f from inside the empty fridge | 8 kitchen_e the last egg, a trophy | 9 kitchen_c from inside the microwave | 10 kitchen_a the button | 11 BOARD 2:00 runs down
-// 12 BOARD the egg cut open, water pockets in the yolk | 13 BOARD deep in the yolk | 14 BOARD one pocket passes BOILING 212 F | 15 living_w to the couch | 16 living_a the bite, cracks | 17 living_b BANG, front
-// 18 living_c BANG, side | 19 living_a it sticks | 20 bath_m lips | 21 kitchen2_b cheek | 22 bed_teen_a ear | 23 car_s mom drives | 24 car_v the sign | 25 car_p ice | 26 clinic_c cream | 27 clinic_b the burns
-// 28 BOARD 14 days | 29 kitchen_e_night his sister, a marker | 30 BOARD she draws a face | 31 BOARD every egg | 32 kitchen_c PUNCHLINE: he holds the egg that looks like him, the others stare
+// SHOT TABLE: 1 living_c the egg bursts in his face (frame 0) | 2 kitchen_d he watches the egg turn in the microwave | 3 bath_m egg all over him | 4 BOARD the pieces fly back into one egg | 5 bed_teen_b wakes up
+// 6 living_w holds his stomach | 7 kitchen_f from inside the empty fridge | 8 BOARD the last egg, a trophy | 9 kitchen_c from inside the microwave | 10 kitchen_d his finger pushes START | 11 kitchen_d he watches 2:00 run down
+// 12-14 BOARD one cut-open yolk, closer and closer: water pockets, past BOILING 212 F | 15 living_w to the couch | 15b living_a the plate lands | 16 living_a the bite | 16b the egg cracks, very close
+// 17 living_b BANG, front | 17b living_v BANG, from the couch: egg hits the TV | 18 living_c BANG, side: thrown over the armchair | 19 living_a it stays on the wall and the painting | 20 bath_m lips | 21 kitchen2_b cheek
+// 22 bed_teen_a ear | 23 car_s mom drives | 24 car_v the sign | 25 car_p ice | 26 clinic_c cream | 27 clinic_w the burns | 28 BOARD 14 days | 29 kitchen_e_night his sister, a marker | 30 kitchen_e_night she draws a face
+// 31 BOARD every egg | 32 kitchen_c PUNCHLINE: he holds the egg that looks like him, the others stare
 import { S0, ss, cl, lerp, glow, contact, pt, ppm, layer, regPlate, CAST, INK, fitText, PL } from '../lib/short.js';
 import { REAL_CAST, HAIRC } from '../lib/real.js';
 import { useClips } from '../lib/clips.js';
