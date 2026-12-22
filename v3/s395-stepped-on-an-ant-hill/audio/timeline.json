@@ -1,0 +1,657 @@
+{
+ "s395_001": {
+  "start": 0.0,
+  "end": 3.505,
+  "onsets": [],
+  "text": "This guy stepped on an ant hill and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "stepped",
+    0.551,
+    0.801
+   ],
+   [
+    "on",
+    0.826,
+    0.901
+   ],
+   [
+    "an",
+    0.926,
+    1.001
+   ],
+   [
+    "ant",
+    1.076,
+    1.276
+   ],
+   [
+    "hill",
+    1.326,
+    1.526
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "almost",
+    1.701,
+    2.0
+   ],
+   [
+    "died.",
+    2.076,
+    2.45
+   ],
+   [
+    "Here's",
+    2.701,
+    2.926
+   ],
+   [
+    "why.",
+    3.001,
+    3.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s395_002": {
+  "start": 3.505,
+  "end": 4.765,
+  "onsets": [],
+  "text": "He's playing catch barefoot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.576,
+    3.69
+   ],
+   [
+    "playing",
+    3.751,
+    4.001
+   ],
+   [
+    "catch",
+    4.051,
+    4.31
+   ],
+   [
+    "barefoot.",
+    4.376,
+    4.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s395_003": {
+  "start": 4.765,
+  "end": 8.795,
+  "onsets": [],
+  "text": "He backs up for a long throw and steps right into a fire ant mound.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    5.176,
+    5.251
+   ],
+   [
+    "backs",
+    5.301,
+    5.551
+   ],
+   [
+    "up",
+    5.626,
+    5.726
+   ],
+   [
+    "for",
+    5.776,
+    5.851
+   ],
+   [
+    "a",
+    5.851,
+    5.951
+   ],
+   [
+    "long",
+    5.951,
+    6.176
+   ],
+   [
+    "throw",
+    6.251,
+    6.551
+   ],
+   [
+    "and",
+    6.601,
+    6.676
+   ],
+   [
+    "steps",
+    6.726,
+    7.001
+   ],
+   [
+    "right",
+    7.076,
+    7.276
+   ],
+   [
+    "into",
+    7.301,
+    7.501
+   ],
+   [
+    "a",
+    7.501,
+    7.676
+   ],
+   [
+    "fire",
+    7.676,
+    7.951
+   ],
+   [
+    "ant",
+    8.051,
+    8.276
+   ],
+   [
+    "mound.",
+    8.326,
+    8.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s395_004": {
+  "start": 8.795,
+  "end": 12.115,
+  "onsets": [],
+  "text": "Hundreds of ants swarm his foot and sting him all at once.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hundreds",
+    9.151,
+    9.501
+   ],
+   [
+    "of",
+    9.526,
+    9.576
+   ],
+   [
+    "ants",
+    9.626,
+    9.826
+   ],
+   [
+    "swarm",
+    9.901,
+    10.176
+   ],
+   [
+    "his",
+    10.201,
+    10.326
+   ],
+   [
+    "foot",
+    10.401,
+    10.601
+   ],
+   [
+    "and",
+    10.651,
+    10.726
+   ],
+   [
+    "sting",
+    10.776,
+    10.976
+   ],
+   [
+    "him",
+    11.001,
+    11.101
+   ],
+   [
+    "all",
+    11.126,
+    11.276
+   ],
+   [
+    "at",
+    11.376,
+    11.451
+   ],
+   [
+    "once.",
+    11.451,
+    11.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s395_005": {
+  "start": 12.115,
+  "end": 16.285,
+  "onsets": [],
+  "text": "Inside, his skin breaks out in hives, and his throat starts to close.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside,",
+    12.301,
+    12.801
+   ],
+   [
+    "his",
+    12.851,
+    12.951
+   ],
+   [
+    "skin",
+    13.026,
+    13.351
+   ],
+   [
+    "breaks",
+    13.401,
+    13.626
+   ],
+   [
+    "out",
+    13.651,
+    13.776
+   ],
+   [
+    "in",
+    13.801,
+    13.876
+   ],
+   [
+    "hives,",
+    13.926,
+    14.351
+   ],
+   [
+    "and",
+    14.401,
+    14.476
+   ],
+   [
+    "his",
+    14.501,
+    14.626
+   ],
+   [
+    "throat",
+    14.701,
+    14.976
+   ],
+   [
+    "starts",
+    15.026,
+    15.34
+   ],
+   [
+    "to",
+    15.401,
+    15.476
+   ],
+   [
+    "close.",
+    15.526,
+    15.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s395_006": {
+  "start": 16.285,
+  "end": 21.275,
+  "onsets": [],
+  "text": "His body is way overreacting to the stings, and his mom calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.591,
+    16.716
+   ],
+   [
+    "body",
+    16.766,
+    17.116
+   ],
+   [
+    "is",
+    17.166,
+    17.266
+   ],
+   [
+    "way",
+    17.341,
+    17.566
+   ],
+   [
+    "overreacting",
+    17.616,
+    18.341
+   ],
+   [
+    "to",
+    18.391,
+    18.441
+   ],
+   [
+    "the",
+    18.466,
+    18.516
+   ],
+   [
+    "stings,",
+    18.591,
+    19.016
+   ],
+   [
+    "and",
+    19.091,
+    19.166
+   ],
+   [
+    "his",
+    19.191,
+    19.316
+   ],
+   [
+    "mom",
+    19.391,
+    19.741
+   ],
+   [
+    "calls",
+    19.791,
+    20.116
+   ],
+   [
+    "nine-one-one.",
+    20.191,
+    20.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s395_007": {
+  "start": 21.275,
+  "end": 23.995,
+  "onsets": [],
+  "text": "Paramedics give him a shot, and he can breathe again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Paramedics",
+    21.341,
+    21.93
+   ],
+   [
+    "give",
+    21.991,
+    22.116
+   ],
+   [
+    "him",
+    22.141,
+    22.241
+   ],
+   [
+    "a",
+    22.266,
+    22.316
+   ],
+   [
+    "shot,",
+    22.416,
+    22.716
+   ],
+   [
+    "and",
+    22.766,
+    22.841
+   ],
+   [
+    "he",
+    22.866,
+    22.941
+   ],
+   [
+    "can",
+    22.991,
+    23.141
+   ],
+   [
+    "breathe",
+    23.191,
+    23.466
+   ],
+   [
+    "again.",
+    23.516,
+    23.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s395_008": {
+  "start": 23.995,
+  "end": 27.595,
+  "onsets": [],
+  "text": "At the ER, doctors watch him until the swelling goes down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    24.241,
+    24.316
+   ],
+   [
+    "the",
+    24.341,
+    24.441
+   ],
+   [
+    "ER,",
+    24.516,
+    25.066
+   ],
+   [
+    "doctors",
+    25.166,
+    25.541
+   ],
+   [
+    "watch",
+    25.616,
+    25.891
+   ],
+   [
+    "him",
+    25.916,
+    26.066
+   ],
+   [
+    "until",
+    26.116,
+    26.291
+   ],
+   [
+    "the",
+    26.316,
+    26.366
+   ],
+   [
+    "swelling",
+    26.441,
+    26.841
+   ],
+   [
+    "goes",
+    26.891,
+    27.13
+   ],
+   [
+    "down.",
+    27.191,
+    27.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s395_009": {
+  "start": 27.595,
+  "end": 31.81,
+  "onsets": [],
+  "text": "The next day, his mom sticks a little golf flag in every ant hill.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.991,
+    28.041
+   ],
+   [
+    "next",
+    28.091,
+    28.32
+   ],
+   [
+    "day,",
+    28.391,
+    28.67
+   ],
+   [
+    "his",
+    28.791,
+    28.916
+   ],
+   [
+    "mom",
+    28.991,
+    29.341
+   ],
+   [
+    "sticks",
+    29.416,
+    29.666
+   ],
+   [
+    "a",
+    29.691,
+    29.716
+   ],
+   [
+    "little",
+    29.766,
+    29.966
+   ],
+   [
+    "golf",
+    30.016,
+    30.316
+   ],
+   [
+    "flag",
+    30.391,
+    30.741
+   ],
+   [
+    "in",
+    30.791,
+    30.866
+   ],
+   [
+    "every",
+    30.916,
+    31.166
+   ],
+   [
+    "ant",
+    31.216,
+    31.416
+   ],
+   [
+    "hill.",
+    31.466,
+    31.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
