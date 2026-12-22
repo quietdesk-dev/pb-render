@@ -38,7 +38,7 @@ const X = await S0('s362-played-vr', ANG);
 HTMLImageElement.prototype.decode = async () => {};   // many plates + clips: decode on draw (as in v3l262i)
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
 // ---------- the clips (new body = *_k13; swapped in as READY.txt lists them) ----------
-const K = { box34: 'g_box_34_k13', side: 'g_box_side_k13', big: 'g_punch_big_side_k13', front: 'g_box_front_k13', up: 'g_hold_up_front_k13', head: 'g_hands_head_front_k13', arms: 'g_arms_up_front', carry: 'g_carry_side', hold: 'g_hold_hand_34', sit: 'g_sit_34', doc: 'dr_doc_treat_34' };
+const K = { box34: 'g_box_34_k13', side: 'g_box_side_k13', big: 'g_punch_big_side_k13', front: 'g_box_front_k13', up: 'g_hold_up_front_k13', head: 'g_hands_head_front_k13', arms: 'g_arms_up_front_k13', carry: 'g_carry_side_k13', hold: 'g_hold_hand_34_k13', sit: 'g_sit_34_k13', doc: 'dr_doc_treat_34_k13' };
 const BIG = K.big.startsWith('g_punch') ? [[0, 7], [2, 10], 0.75, [11, 20]] : [[0, 11], [9, 20], 0.95, [17, 20]];
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 await loadRegions(C, IDS.filter((id) => C.meta(id).region));
@@ -192,7 +192,7 @@ export default function spec() {
   const HP = { me: () => 0.92, him: (t) => lerp(0.95, 0.3, ss((t - T[7]) / (T[10] - T[7]))) * (t > T[13] ? 0.6 : 1) };
   X.over.push((g, t) => { if ((t >= T[7] && t < T[10]) || (t >= T[13] && t < T[14])) hud(g, t, HP); });
   // ---------- 7 "In the game," : the ring, wide ----------
-  { const A = 'hall_b', t0 = T[7], t1 = T[8], a = { hz: 1560, L: 210, R: 1410, h: 560, s: 74 }, fa = () => ({ ex: 'angry', mouth: 0.25, yaw: 0.9, eyeX: 3 }), fb = () => ({ ex: 'angry', mouth: 0.1, yaw: 0.9, eyeX: 3 }), P = man(A, 'me', K.side, t0, { at: [330, 2230], k: 1.3, travel: true, speed: 1.2, shadow: true }), Q = man(A, 'rival', K.side, t0 - 0.4, { at: [1320, 2230], k: 1.44, travel: true, speed: 1, flip: true, shadow: true }); X.whip(t0, { zoom: 0.2 });
+  { const A = 'hall_b', t0 = T[7], t1 = T[8], a = { hz: 1560, L: 210, R: 1410, h: 560, s: 74 }, fa = () => ({ ex: 'angry', mouth: 0.25, yaw: 0.9, eyeX: 3 }), fb = () => ({ ex: 'angry', mouth: 0.1, yaw: 0.9, eyeX: 3 }), P = man(A, 'me', K.side, t0, { at: [250, 2230], k: 1.3, travel: true, speed: 1.2, shadow: true }), Q = man(A, 'rival', K.side, t0 - 0.4, { at: [1410, 2230], k: 1.44, travel: true, speed: 1, flip: true, shadow: true }); X.whip(t0, { zoom: 0.2 });
     X.shot(A, t0, t1, { label: '7 in the game: a boxing ring, a crowd, a champ', so: { under: U((g, t) => arena(g, t, a), t0) }, cam: cam(t0, t1, [810, 1590, 0.7], [810, 1720, 0.86]), people: [], fore: [...C.fore([wear(Q, CAST.rival, fb), wear(P, CAST.hero, fa)]), near(Q, '#2F6BFF'), near(P), F((g, t) => { for (let i = 0; i < 2; i++) { const y = 2700 - 230 * i; rope(g, [-60, y], [1680, y], 44, RC[i], 18 * sin(t * 8)); } })] }); }
   // ---------- 8 "a boxing" : through his eyes ----------
   { const A = 'class_a', t0 = T[8], t1 = T[9], h1 = t0 + 0.28, h2 = t0 + 0.66, a = { hz: 1500, L: 60, R: 1560, h: 700, s: 92 }, kick = (t) => max(t > h1 ? exp(-(t - h1) * 9) : 0, t > h2 ? exp(-(t - h2) * 9) : 0), sg = (t) => (t > h2 ? -1 : 1), fa = (t) => ({ ex: kick(t) > 0.2 ? 'shocked' : 'angry', mouth: 0.2 + 0.6 * kick(t), mouthO: 1, yaw: 0.5 * sg(t) * kick(t), tilt: 0.45 * sg(t) * kick(t) }), Q = bust(A, 'rival', K.front, t0, 810, 1200, 1500, { k: 0.8, trim: [8, 15], loop: false, speed: 0.55, mv: (t) => [70 * sg(t) * kick(t), 20 * kick(t)] });
