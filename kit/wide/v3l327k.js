@@ -29,7 +29,7 @@ const ANG = ['kitchen_w', 'er2_a', 'hall_b', 'kitchen_b', 'street_b', 'street_w'
 const X = await S0('s327-dry-scooped-pre-workout', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
-const K = { drink: 'g_drink_34', eat: 'g_eat_34', run: 'g_run_side', cough: 'g_cough_34', hface: 'g_hold_face_front', chest: 'g_clutch_chest_34', sit: 'g_sit_34', phone: 'f_phone_call_34', docx: 'dr_doc_explain_34', walk: 'g_walk_side', fwalk: 'f_walk_side', stand: 'g_stand_34', hand: 'f_hand_over_side', bed: 'g_clutch_stomach_34', hold: 'g_hold_hand_34' };
+const K = { drink: 'g_drink_34_k13', eat: 'g_eat_34_k13', run: 'g_run_side_k13', cough: 'g_clutch_chest_34_k13', hface: 'g_hold_face_front_k13', chest: 'g_clutch_chest_34_k13', sit: 'g_sit_34_k13', phone: 'g_hands_head_front_k13', docx: 'dr_doc_exam_34_k13', walk: 'g_walk_side_k13', fwalk: 'g_walk_side_k13', stand: 'g_hold_hand_34_k13', hand: 'g_hold_up_front_k13', bed: 'g_clutch_stomach_34_k13', hold: 'g_hold_hand_34_k13' };
 const SLIM = Object.values(K).every((n) => n.endsWith('_k13'));
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 let HOLD = null; if (SLIM) { await loadRegions(C, IDS.filter((id) => C.meta(id).region)); HOLD = (await import('../lib/hold.js')).HOLD; }
