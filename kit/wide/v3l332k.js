@@ -123,6 +123,7 @@ export default function spec() {
       g.save(); g.lineCap = 'round'; for (const [c, lw] of [[INK, 0.2 * W], ['#E8203A', 0.13 * W]]) { g.strokeStyle = c; g.lineWidth = lw; g.beginPath(); g.moveTo(nx - 0.5 * W, ny - 0.1 * W); g.quadraticCurveTo(nx, ny + 0.2 * W, nx + 0.5 * W, ny - 0.1 * W); g.stroke(); }
       g.translate(nx, ny + 0.14 * W); g.rotate(sw); el(g, 0, 0.3 * W, 0.19 * W, 0.19 * W, 0, '#FFD34A', 9); el(g, -0.05 * W, 0.24 * W, 0.06 * W, 0.05 * W, 0, 'rgba(255,255,255,0.7)', 0); g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.moveTo(-0.17 * W, 0.34 * W); g.lineTo(0.17 * W, 0.34 * W); g.stroke(); el(g, 0, 0.42 * W, 0.04 * W, 0.04 * W, 0, INK, 0); g.restore();
       const ph = ((t - t0) * 2.6) % 1; if (abs(sw) > 0.35) { g.save(); g.strokeStyle = INK; g.lineWidth = 9; g.lineCap = 'round'; for (const sd of [-1, 1]) { g.beginPath(); g.moveTo(nx + sd * 0.35 * W, ny + 0.3 * W); g.lineTo(nx + sd * 0.5 * W, ny + 0.24 * W); g.stroke(); } g.restore(); } })] }); }
+  for (const a of ANG) regPlate(a, () => {});
   X.caps({ em: ['scared', 'horribly', 'wrong', 'rug', 'arm', 'crack', 'broken', 'cast', 'backpack', 'bell', 'cat'], yAt: () => 1500 });
   X.S.sort((a, b) => a.t0 - b.t0);
   return X.done({ music: { t0: 0, t1: T[10] } });
