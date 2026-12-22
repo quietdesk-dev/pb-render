@@ -1,0 +1,612 @@
+{
+ "s401_001": {
+  "start": 0.0,
+  "end": 3.975,
+  "onsets": [],
+  "text": "This guy rode a rental scooter and woke up in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.551
+   ],
+   [
+    "rode",
+    0.601,
+    0.801
+   ],
+   [
+    "a",
+    0.801,
+    0.951
+   ],
+   [
+    "rental",
+    0.951,
+    1.251
+   ],
+   [
+    "scooter",
+    1.326,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "woke",
+    1.876,
+    2.076
+   ],
+   [
+    "up",
+    2.151,
+    2.251
+   ],
+   [
+    "in",
+    2.276,
+    2.376
+   ],
+   [
+    "the",
+    2.376,
+    2.426
+   ],
+   [
+    "ER.",
+    2.776,
+    3.026
+   ],
+   [
+    "Here's",
+    3.276,
+    3.526
+   ],
+   [
+    "why.",
+    3.601,
+    3.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s401_002": {
+  "start": 3.975,
+  "end": 6.765,
+  "onsets": [],
+  "text": "He rents a scooter on his phone and skips the helmet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.301,
+    4.376
+   ],
+   [
+    "rents",
+    4.426,
+    4.626
+   ],
+   [
+    "a",
+    4.651,
+    4.676
+   ],
+   [
+    "scooter",
+    4.751,
+    5.126
+   ],
+   [
+    "on",
+    5.151,
+    5.226
+   ],
+   [
+    "his",
+    5.251,
+    5.376
+   ],
+   [
+    "phone",
+    5.451,
+    5.776
+   ],
+   [
+    "and",
+    5.826,
+    5.901
+   ],
+   [
+    "skips",
+    5.976,
+    6.276
+   ],
+   [
+    "the",
+    6.326,
+    6.376
+   ],
+   [
+    "helmet.",
+    6.426,
+    6.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s401_003": {
+  "start": 6.765,
+  "end": 9.465,
+  "onsets": [],
+  "text": "He goes full speed down the bike lane.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.226,
+    7.301
+   ],
+   [
+    "goes",
+    7.351,
+    7.551
+   ],
+   [
+    "full",
+    7.626,
+    7.826
+   ],
+   [
+    "speed",
+    7.901,
+    8.276
+   ],
+   [
+    "down",
+    8.326,
+    8.476
+   ],
+   [
+    "the",
+    8.501,
+    8.551
+   ],
+   [
+    "bike",
+    8.601,
+    8.851
+   ],
+   [
+    "lane.",
+    8.901,
+    9.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s401_004": {
+  "start": 9.465,
+  "end": 11.995,
+  "onsets": [],
+  "text": "He looks down at his phone for just a second.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.526,
+    9.601
+   ],
+   [
+    "looks",
+    9.651,
+    9.84
+   ],
+   [
+    "down",
+    9.901,
+    10.126
+   ],
+   [
+    "at",
+    10.151,
+    10.201
+   ],
+   [
+    "his",
+    10.226,
+    10.351
+   ],
+   [
+    "phone",
+    10.426,
+    10.751
+   ],
+   [
+    "for",
+    10.801,
+    10.901
+   ],
+   [
+    "just",
+    10.951,
+    11.126
+   ],
+   [
+    "a",
+    11.151,
+    11.201
+   ],
+   [
+    "second.",
+    11.276,
+    11.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s401_005": {
+  "start": 11.995,
+  "end": 15.545,
+  "onsets": [],
+  "text": "The front wheel hits a pothole, and the scooter stops dead.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.151,
+    12.201
+   ],
+   [
+    "front",
+    12.276,
+    12.501
+   ],
+   [
+    "wheel",
+    12.551,
+    12.826
+   ],
+   [
+    "hits",
+    12.876,
+    13.051
+   ],
+   [
+    "a",
+    13.076,
+    13.101
+   ],
+   [
+    "pothole,",
+    13.151,
+    13.726
+   ],
+   [
+    "and",
+    13.776,
+    13.851
+   ],
+   [
+    "the",
+    13.876,
+    13.926
+   ],
+   [
+    "scooter",
+    13.976,
+    14.351
+   ],
+   [
+    "stops",
+    14.401,
+    14.76
+   ],
+   [
+    "dead.",
+    14.826,
+    15.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s401_006": {
+  "start": 15.545,
+  "end": 18.675,
+  "onsets": [],
+  "text": "He flies over the handlebars and lands on his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.845,
+    15.92
+   ],
+   [
+    "flies",
+    15.995,
+    16.345
+   ],
+   [
+    "over",
+    16.37,
+    16.52
+   ],
+   [
+    "the",
+    16.545,
+    16.595
+   ],
+   [
+    "handlebars",
+    16.645,
+    17.345
+   ],
+   [
+    "and",
+    17.395,
+    17.47
+   ],
+   [
+    "lands",
+    17.545,
+    17.87
+   ],
+   [
+    "on",
+    17.895,
+    17.97
+   ],
+   [
+    "his",
+    17.995,
+    18.12
+   ],
+   [
+    "face.",
+    18.195,
+    18.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s401_007": {
+  "start": 18.675,
+  "end": 21.795,
+  "onsets": [],
+  "text": "At the ER, he has a broken jaw and a concussion.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.945,
+    19.02
+   ],
+   [
+    "the",
+    19.045,
+    19.145
+   ],
+   [
+    "ER,",
+    19.22,
+    19.72
+   ],
+   [
+    "he",
+    19.795,
+    19.87
+   ],
+   [
+    "has",
+    19.895,
+    20.02
+   ],
+   [
+    "a",
+    20.045,
+    20.07
+   ],
+   [
+    "broken",
+    20.145,
+    20.545
+   ],
+   [
+    "jaw",
+    20.62,
+    20.995
+   ],
+   [
+    "and",
+    21.045,
+    21.12
+   ],
+   [
+    "a",
+    21.145,
+    21.17
+   ],
+   [
+    "concussion.",
+    21.22,
+    21.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s401_008": {
+  "start": 21.795,
+  "end": 23.925,
+  "onsets": [],
+  "text": "His jaw gets wired shut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    22.17,
+    22.32
+   ],
+   [
+    "jaw",
+    22.395,
+    22.72
+   ],
+   [
+    "gets",
+    22.77,
+    22.995
+   ],
+   [
+    "wired",
+    23.07,
+    23.495
+   ],
+   [
+    "shut.",
+    23.595,
+    23.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s401_009": {
+  "start": 23.925,
+  "end": 27.98,
+  "onsets": [],
+  "text": "For six weeks, his mom blends his pizza, and he drinks it through a straw.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    24.22,
+    24.32
+   ],
+   [
+    "six",
+    24.395,
+    24.62
+   ],
+   [
+    "weeks,",
+    24.67,
+    24.945
+   ],
+   [
+    "his",
+    24.995,
+    25.12
+   ],
+   [
+    "mom",
+    25.195,
+    25.545
+   ],
+   [
+    "blends",
+    25.595,
+    25.845
+   ],
+   [
+    "his",
+    25.87,
+    25.98
+   ],
+   [
+    "pizza,",
+    26.045,
+    26.445
+   ],
+   [
+    "and",
+    26.545,
+    26.62
+   ],
+   [
+    "he",
+    26.645,
+    26.72
+   ],
+   [
+    "drinks",
+    26.77,
+    27.045
+   ],
+   [
+    "it",
+    27.07,
+    27.145
+   ],
+   [
+    "through",
+    27.195,
+    27.37
+   ],
+   [
+    "a",
+    27.395,
+    27.42
+   ],
+   [
+    "straw.",
+    27.495,
+    27.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
