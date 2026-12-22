@@ -112,6 +112,18 @@ A('box', '34', 'g', 'stand', T=2.0, mx=BI, act='box', wide=True, note='on the sp
 A('box', 'front', 'g', 'stand', T=1.6, mx=BI, act='box_front', wide=True, note='guard, right straight at the camera, left straight')
 A('box', 'side', 'g', 'stand', T=1.6, mx=BI, act='box_side', wide=True, note='guard, steps 0.25 m per punch (root travel 0.5 m per loop), left then right straight')
 A('punch_big', 'side', 'g', 'stand', T=1.4, mx=BI, act='punch_big', wide=True, loop=False, note='one-shot: wind-up 0-0.45 s, steps 0.35 m and throws the huge right 0.5-0.67 s, holds it out')
+# K15 12-22: the K15 builders' new moves (k15acts.py). Nothing is baked in the hands.
+A('yanked', 'side', 'g', 'stand', T=1.95, mx=BI, act='yanked', wide=True, loop=False, ppm=800, cam_x=0.95, note='one-shot: stands with the right fist forward at belt height 0-0.2 s, ripped off his feet 0.25-0.5, flies flat, lands on the belly at 0.92 s, slides; loopFrom = lying tail, right arm stretched out. Travel baked in frames[].root (about 1.95 m)')
+A('walk_phone', 'side', 'g', 'walk', mx='Walking', act='walk_phone', note='walk cycle, mps, plays by distance; left hand holds a phone (not baked) in front of the chest, right fist at belt height in front')
+A('sit_blast', '34', 'g', 'seat', T=1.55, mx=SI, act='sit_blast', loop=False, wide=True, note='one-shot: right hand at the mouth 0-0.2 s, thrown back 0.2-0.45, both hands up beside the head; loopFrom = trembling tail')
+A('dry_scoop', '34', 'g', 'stand', T=2.4, mx=BI, act='dry_scoop', loop=False, note='one-shot: scoop (not baked, hands.R) at the mouth about 0.48-1.0 s, head tips back 0.6-1.0, down by 1.45; loopFrom = standing tail')
+A('drive', 'front', 'g s m', 'seat', T=2.0, mx=SI, act='drive_front', ppm=1200, note='driver seen through the windshield, both hands on a wheel (not baked) at 10 and 2, 0.34 m apart, small steering moves')
+A('yank', 'front', 'g s m', 'seat', T=1.5, mx=SI, act='yank_front', ppm=1200, loop=False, note='same start pose as drive_front; one-shot: 0.15-0.45 s the wheel goes 90 degrees to the DRIVER\'S left; loopFrom = holds it there')
+A('shake_machine', '34', 'g', 'stand', T=1.0, mx=BI, act='shake_machine', wide=True, note='grips something at 1.20 m, hands 0.50 m apart (hands.L/R), rocks it back and forth')
+A('faint', 'side', 's g', 'stand', T=2.3, mx=BI, act='faint', wide=True, loop=False, ppm=900, cam_x=-0.45, note='one-shot: knees buckle, tips backward, flat on the back at 0.92 s, arms out, limp, eyes closed; loopFrom = lying tail')
+C('g', 'cough', '34', 'stand', T=1.3, var='fist', mx=BI, act='cough_fist', wave=4, note='bent forward, two coughs a loop into the right fist, left hand on the knee')
+C('dr', 'doc_explain', '34', 'stand', T=3.2, var='screen', mx=BI, act='doc_screen', wave=4, wide=True, note='left arm points at a screen up ahead, right hand palm-up, talking')
+A('run', 'side', 'm t', 'walk', mx='Running', act='run', ppm=1000, note='run cycle, mps, plays by distance')
 # s_treadmill_side = the same frames as s_run_side (in place); the packer writes it as a copy
 
 
@@ -125,6 +137,6 @@ def wave(n):
 # costume variants (WEARABLES in CLIP-NEEDS.md): same id + _<wear>; the item is worn in the frames (do not draw it)
 for _id, _w in (('g_sit_34', 'sling neckbrace wristbrace boot'), ('g_sit_phone_34', 'sling legcast handbandage fingersplint'), ('g_sit_up_bed_front', 'sling'), ('s_sit_up_bed_front', 'sling'),
                 ('g_lie_awake_34', 'splint'), ('g_eat_34', 'cast'), ('g_hold_hand_34', 'cast bandage'), ('s_walk_side', 'cast_r backpack boot'), ('s_sit_34', 'backpack'), ('g_carry_side', 'backpacks2'),
-                ('g_stand_34', 'clock bell'), ('g_crutches_side', 'boot'), ('g_laptop_34', 'handbandage'), ('g_walk_side', 'fingersplint')):
+                ('g_stand_34', 'clock bell'), ('g_crutches_side', 'boot'), ('s_hold_hand_34', 'cast_r'), ('s_stand_34', 'cast_r'), ('g_laptop_34', 'handbandage'), ('g_walk_side', 'fingersplint')):
     for _v in _w.split():
         _d = dict(CLIPS[_id]); _vn = _v.replace('_', ''); _d.update(id=f'{_id}_{_vn}', var=_vn, wear=_v, wave=3, note=(_d.get('note', '') + f' | wears: {_vn} (baked, do not draw)').strip(' |')); CLIPS[_d['id']] = _d

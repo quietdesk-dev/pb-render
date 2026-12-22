@@ -580,6 +580,7 @@ def a_fall():
 
 
 exec(compile(open(os.path.join(HERE, 'k10acts2.py'), encoding='utf8').read(), 'k10acts2.py', 'exec'), globals())
+exec(compile(open(os.path.join(HERE, 'k15acts.py'), encoding='utf8').read(), 'k15acts.py', 'exec'), globals())
 exec(compile(open(os.path.join(HERE, 'k10wear.py'), encoding='utf8').read(), 'k10wear.py', 'exec'), globals())
 ACTS = {k[2:]: v for k, v in list(globals().items()) if k.startswith('a_')}
 
@@ -824,7 +825,7 @@ def solve_frame(t):
                 X.pin[s] = X.pin0[s] - X.F * 0.07 * hop + UP * lift
             X.ref_shift = -X.F * 0.08 * hop
             ez += lift - 0.02 * pulse(t, 0.4, 0.7)
-        pose_stand(X.S, X.u if t >= X.lf else (t - X.lf) % X.Tp, ez)
+        pose_stand(X.S, 0.0 if X.c['act'] in STILLBASE else X.u if t >= X.lf else (t - X.lf) % X.Tp, ez)
         if getattr(X, 'ref_shift', None) is not None:
             rig.matrix_world = Matrix.Translation(X.ref_shift) @ rig.matrix_world
             for s in 'LR': B.foot_ik(rig, s, X.pin[s], X.fyaw[s])
@@ -897,7 +898,7 @@ if PART.startswith('still:'):
 else:
     X.base = c['base']; X.kind = c.get('kind', 'seat' if c['base'] in ('seat', 'lie', 'bedsit') else 'feet'); X.seat_h = c.get('seat_h', 0.41 if c.get('char') in ('s', 'sister') else 0.46)
     X.want = math.radians(SP.ANG[c['angle']]) - K13.turn(c); X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
-    X.lf = 0.0; X.loopblend = c['loop']; X.cam_x = 0.0; X.cam_follow = False; X.mps = None; X.pin_once = False; X.Stail = None
+    X.lf = 0.0; X.loopblend = c['loop']; X.cam_x = c.get('cam_x', 0.0); X.cam_follow = False; X.mps = None; X.pin_once = False; X.Stail = None
     names = [n for n in (c.get('mx'), c.get('tail')) if n]
     clips = {}
     if names:
