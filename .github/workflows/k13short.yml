@@ -1,0 +1,103 @@
+name: k13short
+run-name: k13short ${{ inputs.stub }} ${{ inputs.tag }}
+# K13 (2026-12-22): STILLS + a short MOVING TEST of a spec that uses the encrypted K13 clips (never a full Short). = short.yml's setup, then the clip package of the release
+# "k13-test" (AES-256; its session key is wrapped by the K8_MX_KEY secret) is opened into cliplib/ next to the normal library. Frames of the ranges are drawn one by one (--stills) and joined.
+on:
+  workflow_dispatch:
+    inputs:
+      spec: { required: true, default: v3l262k13 }
+      stub: { required: true, default: s262-skipped-water-er }
+      stills: { required: false, default: "" }
+      ranges: { description: "movie: t0-t1,t0-t1 (seconds)", required: false, default: "" }
+      tag: { required: false, default: run }
+permissions:
+  contents: read
+jobs:
+  k13short:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      SPEC: ${{ inputs.spec }}
+      STUB: ${{ inputs.stub }}
+      STILLS: ${{ inputs.stills }}
+      PLATES: lib
+      PB_BROWSER_CHANNEL: chromium
+      PB_PLATES_BASE: ${{ github.workspace }}/plates
+      PB_PLAYWRIGHT: ${{ github.workspace }}/node_modules/playwright/index.mjs
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+      - name: Check inputs
+        run: |
+          set -euo pipefail
+          for p in "kit/wide/$SPEC.js" "v3/$STUB/audio/timeline.json" "plates/$PLATES"; do [ -e "$p" ] || { echo "::error::missing $p"; exit 1; }; done
+      - uses: actions/setup-node@v4
+        with: { node-version: "24" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Cache ffmpeg
+        id: ffcache
+        uses: actions/cache@v4
+        with: { path: ~/ffmpeg, key: ffmpeg-btbn-n9.0-linux64-gpl-v1 }
+      - name: Get ffmpeg
+        if: steps.ffcache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/ffmpeg
+          curl -sSL -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-linux64-gpl-9.1.tar.xz
+          tar -xJf /tmp/ff.tar.xz -C ~/ffmpeg --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+          rm /tmp/ff.tar.xz
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ hashFiles('package.json') }}-v1
+      - name: Tools (fonts, numpy, Playwright)
+        run: |
+          set -euo pipefail
+          echo "$HOME/ffmpeg" >> "$GITHUB_PATH"
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ttf-mscorefonts-installer fontconfig fonts-dejavu-core > /dev/null
+          sudo fc-cache -f > /dev/null
+          for f in "Arial Black" "Arial"; do m=$(fc-match "$f" --format '%{family}'); case "$m" in "$f"*) ;; *) echo "::error::font $f -> $m"; exit 1;; esac; done
+          pip install -q numpy==2.5.4 opencv-python-headless pillow scipy
+          npm install --no-audit --no-fund --silent
+          npx playwright install --with-deps chromium > /dev/null
+          mkdir -p ../tools && cp tools/*.py ../tools/
+          mkdir -p out/gates
+      - name: Clip library (K9, only when the spec imports kit/lib/clips.js)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          if grep -q "lib/clips.js" "kit/wide/$SPEC.js"; then
+            V=$(python -c "import json; print(json.load(open('kit/lib/cliplib.json'))['version'])")
+            gh release download "cliplib-$V" -R "${{ github.repository }}" -p "cliplib-$V.zip" -D /tmp/cl
+            mkdir -p cliplib && unzip -q -o "/tmp/cl/cliplib-$V.zip" -d cliplib && rm -rf /tmp/cl
+            echo "PB_CLIPLIB=$GITHUB_WORKSPACE/cliplib" >> "$GITHUB_ENV"; echo "clip library cliplib-$V: $(ls cliplib | wc -l) entries"
+          else echo "no clips in this spec"; fi
+      - name: K13 clips (encrypted)
+        env: { GH_TOKEN: "${{ github.token }}", K8_MX_KEY: "${{ secrets.K8_MX_KEY }}" }
+        run: |
+          set -euo pipefail
+          gh release download k13-test -R "${{ github.repository }}" -D /tmp/k13
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in /tmp/k13/key.k8 -out "$RUNNER_TEMP/sk"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass file:"$RUNNER_TEMP/sk" -in /tmp/k13/clips.tar.enc | tar -x -C cliplib
+          rm -f "$RUNNER_TEMP/sk"; ls cliplib | grep -c k13
+      - name: Stills + moving test
+        env: { RANGES: "${{ inputs.ranges }}" }
+        run: |
+          set -euo pipefail
+          run() { node kit/wide/filmc.mjs --spec "$SPEC" --plates "$PLATES" --portrait 1 --v3 1 --ep p05 --stub "$STUB" --stills "$1" --dir "$2" >> out/stills.log 2>&1 || { tail -20 out/stills.log; exit 1; }; if grep -E "pageerror|BOOT ERROR" out/stills.log; then exit 1; fi; }
+          if [ -n "$STILLS" ]; then run "$STILLS" out/stills; fi
+          if [ -n "$RANGES" ]; then
+            i=0; for r in ${RANGES//,/ }; do i=$((i+1)); L=$(python -c "import sys; a,b=map(float,sys.argv[1].split('-')); f0=round(a*30); f1=round(b*30); print(','.join(f'{(f+0.5)/30:.4f}' for f in range(f0,f1)))" "$r"); run "$L" "mv/s$i"; done
+            j=0; mkdir -p mvall; for f in mv/s*/*.png; do printf -v n "mvall/%05d.png" $j; mv "$f" "$n"; j=$((j+1)); done
+            ffmpeg -v error -y -framerate 30 -i mvall/%05d.png -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p -movflags +faststart out/moving.mp4; echo "frames $j"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: k13short-${{ inputs.spec }}-${{ github.run_id }}
+          path: out/
+          retention-days: 3

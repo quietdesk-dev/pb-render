@@ -1,0 +1,57 @@
+"""K13 local packer (laptop, no Blender): a decrypted k13.yml folder -> one clip in a separate small library (never the main cliplib).
+  python k13pack.py <folder with the PNGs + anchors> <clip id> <new id> [lib dir]
+Adds to the normal clip folder: r%04d.png = one byte per pixel: region id (1 torso, 2 right sleeve, 3 left sleeve, 4/5 hands, 6 head + neck, 7 legs, 8 shoes, 9 props)
++16 = an edge where something in front overlaps something behind (arm over chest, forearm over upper arm), +32 = in front of the head's depth, +64 = the hard shadow just under an arm;
+clip.json gets region: 1, frames[].arms (clavicle, shoulder, elbow, wrist per side + neck, clip px) and collar (collar point - head bone per frame, steady: neck bone + one offset)."""
+import sys, os, json, glob
+import numpy as np
+from PIL import Image
+KIT = 'C:/Users/ycbar/OneDrive/Documents/The Trial studio/shorts2d/kit/lib'
+ZR = 1.02; MM = ZR * 1000 / 255   # mm per depth level
+sys.path.insert(0, KIT); import cliplib
+
+
+def shift(a, dy, dx, fill):
+    o = np.full_like(a, fill); h, w = a.shape
+    o[max(0, dy):h + min(0, dy), max(0, dx):w + min(0, dx)] = a[max(0, -dy):h + min(0, -dy), max(0, -dx):w + min(0, -dx)]
+    return o
+
+
+def labels(rgb, M, arms):
+    a = rgb[..., 3] > 127; R = np.where(a, np.round(rgb[..., 0] / 20), 0).astype(np.int16); z = np.where(a, rgb[..., 1].astype(np.int16), 999)
+    cloth = (R >= 1) & (R <= 3); E = np.zeros(R.shape, bool); th = round(20 / MM)
+    for dy, dx in ((0, 1), (1, 0), (1, 1), (1, -1)):
+        j = cloth & (np.abs(shift(z, -dy, -dx, 999) - z) >= th) & shift(cloth.astype(np.int16), -dy, -dx, 0).astype(bool); E |= j
+    # the sleeve's edge on the chest also counts where the arm lies almost flat on it (small depth step): below the armpit every border sleeve / chest is a real edge
+    yy, xx = np.mgrid[0:R.shape[0], 0:R.shape[1]]
+    for sd, rid in (('R', 2), ('L', 3)):
+        _, Sh, El, Wr = [np.array(q, float) for q in arms[sd]]; u = El - Sh; t = ((xx - Sh[0]) * u[0] + (yy - Sh[1]) * u[1]) / max(1.0, float(u @ u)); a2 = R == rid
+        near = (R == 1) & (shift(a2, 0, 1, False) | shift(a2, 0, -1, False) | shift(a2, 1, 0, False) | shift(a2, -1, 0, False))
+        E |= near & (t > 0.52)
+    hd = z[R == 6]; front = np.isin(R, (2, 3, 4, 5)) & (z < (np.median(hd) if len(hd) else 0) - 30 / MM)
+    cast = np.isin(R, (2, 3, 4, 5)); zc = np.where(cast, z, 999); S = np.zeros(R.shape, bool); L = int(round(0.026 * M))
+    for s in range(1, L + 1):   # an arm or hand within L px above (a little to the left), at least 12 mm nearer to the camera
+        S |= (R == 1) & (shift(zc, s, int(round(0.25 * s)), 999) < z - 12 / MM)
+    return (R + 16 * E + 32 * front + 64 * S).astype(np.uint8), R, z
+
+
+def main():
+    d, cid, nid = sys.argv[1:4]; lib = sys.argv[4] if len(sys.argv) > 4 else 'C:/Users/ycbar/Videos/Powerbound/cliplib-k13'
+    os.makedirs(lib, exist_ok=True); cliplib.LIB = lib; cliplib.HERE = lib   # HERE: its cliplib.json goes here, never over kit/lib/cliplib.json
+    an = f'{d}/anchors_{cid}.json'; A = json.load(open(an)); A['id'] = nid; fs = sorted(f for f in glob.glob(f'{d}/{cid}_*.png') if f[-8:-4].isdigit()); assert len(fs) == len(A['frames']), (len(fs), len(A['frames']))
+    cliplib.cmd_add([nid, *fs, '--char', A['char'], '--action', A['action'], '--angle', A['angle'], '--anchors', an])
+    p = f'{lib}/{nid}/clip.json'; m = json.load(open(p)); ox, oy = A['offset']; cx, cy = m['crop']; M = m['pxPerM']; off = []; nb = []
+    for k, f in enumerate(fs):
+        r = np.asarray(Image.open(os.path.join(d, 'r_' + os.path.basename(f))).convert('RGBA')); r = r[cy - oy:cy - oy + m['h'], cx - ox:cx - ox + m['w']]
+        ar = A['frames'][k]['arms']; sh = lambda q: [round(q[0] - cx, 1), round(q[1] - cy, 1)]
+        L, R, z = labels(r, M, {s: [sh(q) for q in ar[s]] for s in 'LR'}); Image.fromarray(L, 'L').save(f'{lib}/{nid}/r{k:04d}.png', optimize=True)
+        m['frames'][k]['arms'] = {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}; n = m['frames'][k]['arms']['neck']; nb.append(n)
+        # the collar: where the neck's skin meets the shirt, unless an arm hides it
+        q = (R == 6) & (shift(R, -3, 0, 0) == 1); ys, xs = np.nonzero(q); ok = (np.abs(xs - n[0]) < 0.12 * M) & (np.abs(ys - n[1]) < 0.14 * M); xs, ys = xs[ok], ys[ok]
+        if len(xs) > 0.085 * M and xs.max() - xs.min() > 0.1 * M: off.append(((np.percentile(xs, 2) + np.percentile(xs, 98)) / 2 - n[0], np.percentile(ys, 97) - n[1]))
+    o = np.median(np.array(off), 0) if off else (0, 0.0); print(f'{nid}: collar seen in {len(off)}/{len(fs)} frames, offset {o}, spread {np.ptp(np.array(off), 0) if off else None}')
+    m['region'] = 1; m['collar'] = [[round(n[0] + o[0] - fr['head'][0], 1), round(n[1] + o[1] - fr['head'][1], 1)] for n, fr in zip(nb, m['frames'])]
+    json.dump(m, open(p, 'w'), indent=1); print('collar - head', m['collar'][0], m['collar'][len(fs) // 2])
+
+
+main()
