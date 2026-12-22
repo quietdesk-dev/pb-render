@@ -1,0 +1,652 @@
+{
+ "s369_001": {
+  "start": 0.0,
+  "end": 4.555,
+  "onsets": [],
+  "text": "This guy jumped to slap a doorway and landed in the ER. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "jumped",
+    0.576,
+    0.826
+   ],
+   [
+    "to",
+    0.851,
+    0.876
+   ],
+   [
+    "slap",
+    1.001,
+    1.251
+   ],
+   [
+    "a",
+    1.251,
+    1.401
+   ],
+   [
+    "doorway",
+    1.401,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "landed",
+    2.026,
+    2.426
+   ],
+   [
+    "in",
+    2.476,
+    2.576
+   ],
+   [
+    "the",
+    2.576,
+    2.626
+   ],
+   [
+    "ER.",
+    2.951,
+    3.201
+   ],
+   [
+    "Here's",
+    3.601,
+    3.826
+   ],
+   [
+    "what",
+    3.876,
+    4.001
+   ],
+   [
+    "happened.",
+    4.051,
+    4.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s369_002": {
+  "start": 4.555,
+  "end": 8.235,
+  "onsets": [],
+  "text": "Every time he walks under a doorway, he jumps and slaps the top.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    4.901,
+    5.151
+   ],
+   [
+    "time",
+    5.201,
+    5.451
+   ],
+   [
+    "he",
+    5.476,
+    5.551
+   ],
+   [
+    "walks",
+    5.601,
+    5.851
+   ],
+   [
+    "under",
+    5.876,
+    6.026
+   ],
+   [
+    "a",
+    6.051,
+    6.101
+   ],
+   [
+    "doorway,",
+    6.151,
+    6.576
+   ],
+   [
+    "he",
+    6.651,
+    6.751
+   ],
+   [
+    "jumps",
+    6.826,
+    7.176
+   ],
+   [
+    "and",
+    7.226,
+    7.301
+   ],
+   [
+    "slaps",
+    7.376,
+    7.726
+   ],
+   [
+    "the",
+    7.776,
+    7.826
+   ],
+   [
+    "top.",
+    7.876,
+    8.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s369_003": {
+  "start": 8.235,
+  "end": 10.975,
+  "onsets": [],
+  "text": "One day, he's running out of the kitchen with a snack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    8.676,
+    8.851
+   ],
+   [
+    "day,",
+    8.901,
+    9.076
+   ],
+   [
+    "he's",
+    9.151,
+    9.301
+   ],
+   [
+    "running",
+    9.376,
+    9.626
+   ],
+   [
+    "out",
+    9.676,
+    9.726
+   ],
+   [
+    "of",
+    9.776,
+    9.801
+   ],
+   [
+    "the",
+    9.826,
+    9.876
+   ],
+   [
+    "kitchen",
+    9.926,
+    10.301
+   ],
+   [
+    "with",
+    10.351,
+    10.451
+   ],
+   [
+    "a",
+    10.451,
+    10.601
+   ],
+   [
+    "snack.",
+    10.601,
+    10.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s369_004": {
+  "start": 10.975,
+  "end": 14.435,
+  "onsets": [],
+  "text": "He jumps higher than ever, but he's too far into the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.326,
+    11.401
+   ],
+   [
+    "jumps",
+    11.451,
+    11.776
+   ],
+   [
+    "higher",
+    11.826,
+    12.101
+   ],
+   [
+    "than",
+    12.151,
+    12.226
+   ],
+   [
+    "ever,",
+    12.276,
+    12.501
+   ],
+   [
+    "but",
+    12.576,
+    12.676
+   ],
+   [
+    "he's",
+    12.701,
+    12.85
+   ],
+   [
+    "too",
+    12.926,
+    13.101
+   ],
+   [
+    "far",
+    13.176,
+    13.426
+   ],
+   [
+    "into",
+    13.451,
+    13.601
+   ],
+   [
+    "the",
+    13.626,
+    13.676
+   ],
+   [
+    "door.",
+    13.726,
+    13.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s369_005": {
+  "start": 14.435,
+  "end": 17.645,
+  "onsets": [],
+  "text": "His forehead slams into the frame with a loud crack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.714,
+    14.839
+   ],
+   [
+    "forehead",
+    14.914,
+    15.289
+   ],
+   [
+    "slams",
+    15.364,
+    15.739
+   ],
+   [
+    "into",
+    15.764,
+    15.914
+   ],
+   [
+    "the",
+    15.939,
+    15.989
+   ],
+   [
+    "frame",
+    16.064,
+    16.389
+   ],
+   [
+    "with",
+    16.414,
+    16.514
+   ],
+   [
+    "a",
+    16.539,
+    16.589
+   ],
+   [
+    "loud",
+    16.664,
+    16.97
+   ],
+   [
+    "crack.",
+    17.064,
+    17.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s369_006": {
+  "start": 17.645,
+  "end": 20.165,
+  "onsets": [],
+  "text": "He drops, holding a deep cut on his forehead.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    17.714,
+    17.789
+   ],
+   [
+    "drops,",
+    17.839,
+    18.264
+   ],
+   [
+    "holding",
+    18.339,
+    18.664
+   ],
+   [
+    "a",
+    18.714,
+    18.764
+   ],
+   [
+    "deep",
+    18.839,
+    18.98
+   ],
+   [
+    "cut",
+    19.114,
+    19.289
+   ],
+   [
+    "on",
+    19.314,
+    19.389
+   ],
+   [
+    "his",
+    19.414,
+    19.539
+   ],
+   [
+    "forehead.",
+    19.589,
+    20.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s369_007": {
+  "start": 20.165,
+  "end": 23.195,
+  "onsets": [],
+  "text": "In the ER, he gets stitches and a concussion check.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    20.439,
+    20.539
+   ],
+   [
+    "the",
+    20.539,
+    20.589
+   ],
+   [
+    "ER,",
+    20.914,
+    21.139
+   ],
+   [
+    "he",
+    21.214,
+    21.289
+   ],
+   [
+    "gets",
+    21.339,
+    21.539
+   ],
+   [
+    "stitches",
+    21.589,
+    22.064
+   ],
+   [
+    "and",
+    22.114,
+    22.189
+   ],
+   [
+    "a",
+    22.189,
+    22.289
+   ],
+   [
+    "concussion",
+    22.289,
+    22.814
+   ],
+   [
+    "check.",
+    22.889,
+    23.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s369_008": {
+  "start": 23.195,
+  "end": 26.015,
+  "onsets": [],
+  "text": "For a week, he has to duck under every doorway.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    23.589,
+    23.739
+   ],
+   [
+    "a",
+    23.739,
+    23.839
+   ],
+   [
+    "week,",
+    23.839,
+    24.08
+   ],
+   [
+    "he",
+    24.239,
+    24.314
+   ],
+   [
+    "has",
+    24.339,
+    24.46
+   ],
+   [
+    "to",
+    24.514,
+    24.539
+   ],
+   [
+    "duck",
+    24.664,
+    24.889
+   ],
+   [
+    "under",
+    24.939,
+    25.039
+   ],
+   [
+    "every",
+    25.139,
+    25.389
+   ],
+   [
+    "doorway.",
+    25.439,
+    25.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s369_009": {
+  "start": 26.015,
+  "end": 29.68,
+  "onsets": [],
+  "text": "At school, his friends sign the bandage on his forehead, like a cast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.289,
+    26.389
+   ],
+   [
+    "school,",
+    26.439,
+    26.789
+   ],
+   [
+    "his",
+    26.839,
+    26.964
+   ],
+   [
+    "friends",
+    27.014,
+    27.289
+   ],
+   [
+    "sign",
+    27.364,
+    27.614
+   ],
+   [
+    "the",
+    27.639,
+    27.689
+   ],
+   [
+    "bandage",
+    27.739,
+    28.139
+   ],
+   [
+    "on",
+    28.164,
+    28.239
+   ],
+   [
+    "his",
+    28.264,
+    28.389
+   ],
+   [
+    "forehead,",
+    28.464,
+    28.889
+   ],
+   [
+    "like",
+    28.939,
+    29.064
+   ],
+   [
+    "a",
+    29.089,
+    29.114
+   ],
+   [
+    "cast.",
+    29.189,
+    29.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

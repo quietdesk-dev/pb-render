@@ -1,0 +1,687 @@
+{
+ "s374_001": {
+  "start": 0.0,
+  "end": 4.135,
+  "onsets": [],
+  "text": "This guy jumped on a trampoline and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "jumped",
+    0.601,
+    0.901
+   ],
+   [
+    "on",
+    0.976,
+    1.026
+   ],
+   [
+    "a",
+    1.026,
+    1.126
+   ],
+   [
+    "trampoline",
+    1.126,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "landed",
+    1.876,
+    2.276
+   ],
+   [
+    "in",
+    2.326,
+    2.426
+   ],
+   [
+    "the",
+    2.426,
+    2.476
+   ],
+   [
+    "ER.",
+    2.801,
+    3.051
+   ],
+   [
+    "Here's",
+    3.376,
+    3.626
+   ],
+   [
+    "why.",
+    3.701,
+    4.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s374_002": {
+  "start": 4.135,
+  "end": 7.475,
+  "onsets": [],
+  "text": "His sister drags him outside to jump on the trampoline with her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.451,
+    4.551
+   ],
+   [
+    "sister",
+    4.626,
+    4.876
+   ],
+   [
+    "drags",
+    4.951,
+    5.276
+   ],
+   [
+    "him",
+    5.301,
+    5.426
+   ],
+   [
+    "outside",
+    5.501,
+    6.001
+   ],
+   [
+    "to",
+    6.051,
+    6.076
+   ],
+   [
+    "jump",
+    6.201,
+    6.451
+   ],
+   [
+    "on",
+    6.501,
+    6.576
+   ],
+   [
+    "the",
+    6.576,
+    6.626
+   ],
+   [
+    "trampoline",
+    6.676,
+    7.176
+   ],
+   [
+    "with",
+    7.226,
+    7.326
+   ],
+   [
+    "her.",
+    7.351,
+    7.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s374_003": {
+  "start": 7.475,
+  "end": 11.225,
+  "onsets": [],
+  "text": "She lands right before he does, and the mat throws him way up high.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.901,
+    7.976
+   ],
+   [
+    "lands",
+    8.026,
+    8.376
+   ],
+   [
+    "right",
+    8.451,
+    8.62
+   ],
+   [
+    "before",
+    8.701,
+    8.951
+   ],
+   [
+    "he",
+    8.976,
+    9.051
+   ],
+   [
+    "does,",
+    9.101,
+    9.451
+   ],
+   [
+    "and",
+    9.526,
+    9.601
+   ],
+   [
+    "the",
+    9.626,
+    9.676
+   ],
+   [
+    "mat",
+    9.726,
+    9.976
+   ],
+   [
+    "throws",
+    10.051,
+    10.301
+   ],
+   [
+    "him",
+    10.326,
+    10.476
+   ],
+   [
+    "way",
+    10.526,
+    10.676
+   ],
+   [
+    "up",
+    10.701,
+    10.826
+   ],
+   [
+    "high.",
+    10.876,
+    11.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s374_004": {
+  "start": 11.225,
+  "end": 14.625,
+  "onsets": [],
+  "text": "He flies higher than he ever has, and he panics.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.626,
+    11.701
+   ],
+   [
+    "flies",
+    11.776,
+    12.151
+   ],
+   [
+    "higher",
+    12.226,
+    12.551
+   ],
+   [
+    "than",
+    12.601,
+    12.676
+   ],
+   [
+    "he",
+    12.701,
+    12.776
+   ],
+   [
+    "ever",
+    12.826,
+    13.026
+   ],
+   [
+    "has,",
+    13.076,
+    13.451
+   ],
+   [
+    "and",
+    13.501,
+    13.576
+   ],
+   [
+    "he",
+    13.601,
+    13.676
+   ],
+   [
+    "panics.",
+    13.726,
+    14.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s374_005": {
+  "start": 14.625,
+  "end": 18.605,
+  "onsets": [],
+  "text": "He comes down on the edge of the frame, and his leg bends the wrong way.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.902,
+    14.977
+   ],
+   [
+    "comes",
+    15.027,
+    15.252
+   ],
+   [
+    "down",
+    15.302,
+    15.577
+   ],
+   [
+    "on",
+    15.627,
+    15.677
+   ],
+   [
+    "the",
+    15.677,
+    15.702
+   ],
+   [
+    "edge",
+    15.802,
+    15.977
+   ],
+   [
+    "of",
+    16.002,
+    16.077
+   ],
+   [
+    "the",
+    16.077,
+    16.127
+   ],
+   [
+    "frame,",
+    16.202,
+    16.527
+   ],
+   [
+    "and",
+    16.577,
+    16.652
+   ],
+   [
+    "his",
+    16.677,
+    16.802
+   ],
+   [
+    "leg",
+    16.877,
+    17.152
+   ],
+   [
+    "bends",
+    17.227,
+    17.552
+   ],
+   [
+    "the",
+    17.602,
+    17.677
+   ],
+   [
+    "wrong",
+    17.727,
+    18.002
+   ],
+   [
+    "way.",
+    18.052,
+    18.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s374_006": {
+  "start": 18.605,
+  "end": 21.465,
+  "onsets": [],
+  "text": "His sister runs inside, screaming for their mom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.727,
+    18.827
+   ],
+   [
+    "sister",
+    18.902,
+    19.227
+   ],
+   [
+    "runs",
+    19.302,
+    19.552
+   ],
+   [
+    "inside,",
+    19.602,
+    20.127
+   ],
+   [
+    "screaming",
+    20.227,
+    20.652
+   ],
+   [
+    "for",
+    20.702,
+    20.802
+   ],
+   [
+    "their",
+    20.827,
+    20.977
+   ],
+   [
+    "mom.",
+    21.027,
+    21.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s374_007": {
+  "start": 21.465,
+  "end": 24.635,
+  "onsets": [],
+  "text": "At the ER, the X-ray shows his shin is snapped.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    21.802,
+    21.877
+   ],
+   [
+    "the",
+    21.902,
+    22.002
+   ],
+   [
+    "ER,",
+    22.077,
+    22.552
+   ],
+   [
+    "the",
+    22.602,
+    22.702
+   ],
+   [
+    "X-ray",
+    22.777,
+    23.227
+   ],
+   [
+    "shows",
+    23.302,
+    23.527
+   ],
+   [
+    "his",
+    23.552,
+    23.677
+   ],
+   [
+    "shin",
+    23.777,
+    24.002
+   ],
+   [
+    "is",
+    24.052,
+    24.102
+   ],
+   [
+    "snapped.",
+    24.177,
+    24.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s374_008": {
+  "start": 24.635,
+  "end": 27.965,
+  "onsets": [],
+  "text": "He spends the summer on the couch in a cast, watching her jump.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    25.002,
+    25.077
+   ],
+   [
+    "spends",
+    25.127,
+    25.402
+   ],
+   [
+    "the",
+    25.427,
+    25.477
+   ],
+   [
+    "summer",
+    25.552,
+    25.802
+   ],
+   [
+    "on",
+    25.877,
+    25.977
+   ],
+   [
+    "the",
+    25.977,
+    26.027
+   ],
+   [
+    "couch",
+    26.077,
+    26.377
+   ],
+   [
+    "in",
+    26.402,
+    26.452
+   ],
+   [
+    "a",
+    26.452,
+    26.577
+   ],
+   [
+    "cast,",
+    26.577,
+    27.0
+   ],
+   [
+    "watching",
+    27.152,
+    27.477
+   ],
+   [
+    "her",
+    27.502,
+    27.577
+   ],
+   [
+    "jump.",
+    27.627,
+    27.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s374_009": {
+  "start": 27.965,
+  "end": 31.68,
+  "onsets": [],
+  "text": "He only jumps on the trampoline tied to a rope now, like a kite.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    28.352,
+    28.427
+   ],
+   [
+    "only",
+    28.452,
+    28.677
+   ],
+   [
+    "jumps",
+    28.752,
+    29.052
+   ],
+   [
+    "on",
+    29.102,
+    29.202
+   ],
+   [
+    "the",
+    29.202,
+    29.252
+   ],
+   [
+    "trampoline",
+    29.302,
+    29.852
+   ],
+   [
+    "tied",
+    29.902,
+    30.202
+   ],
+   [
+    "to",
+    30.252,
+    30.277
+   ],
+   [
+    "a",
+    30.277,
+    30.477
+   ],
+   [
+    "rope",
+    30.477,
+    30.702
+   ],
+   [
+    "now,",
+    30.752,
+    31.027
+   ],
+   [
+    "like",
+    31.077,
+    31.202
+   ],
+   [
+    "a",
+    31.202,
+    31.352
+   ],
+   [
+    "kite.",
+    31.352,
+    31.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
