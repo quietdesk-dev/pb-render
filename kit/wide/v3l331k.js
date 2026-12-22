@@ -74,7 +74,7 @@ function man(ang, id, clip, t0, o) {
   P.handAt = (t, n = 'R') => P.toW(t, fr(t).hands[n]); P.elbowAt = (t, n = 'R') => { const a = fr(t).arms; return a ? P.toW(t, a[n][2]) : null; };
   P.hang = (t, n = 'R') => { const h = P.handAt(t, n), e = P.elbowAt(t, n) || [h[0] - 100 * fl, h[1] + 40]; return atan2(h[1] - e[1], h[0] - e[0]); };
   P.M = (t = t0) => B * P.groundAt(t)[2]; P.fl = fl; P.mv = mv; return P; }
-const wear = (P, c, face, o = {}) => HY.wrap(P, { C: c, k: HK, face, move: P.mv, ...o });
+const wear = (P, c, face, o = {}) => HY.wrap(P, { C: c, k: HK, face, move: P.mv, ...o, ...(o.under ? { under: (g, t, z) => o.under(g, t, z, face(t)) } : {}) });
 // a person from the waist up: the clip's head bone sits at plate (x, y); pp = px per metre there
 const bust = (ang, id, clip, t0, x, y, pp, o = {}) => { const m = C.meta(clip), f = m.frames[(o.trim || [0])[0]], og = f.org || m.origin, s = pp * (o.k ?? 1) * BODY / m.pxPerM, fl = o.flip ? -1 : 1; return man(ang, id, clip, t0, { ...o, at: [x - (f.head[0] - og[0]) * s * fl, y - (f.head[1] - og[1]) * s, pp] }); };
 const star = (g, x, y, s, a, c1 = '#FFE23A', c2 = '#FFFFFF') => { for (const [k, c, lw] of [[1, c1, s * 0.05], [0.58, c2, 0]]) { const P = []; for (let i = 0; i < 22; i++) { const q = i / 22 * 2 * PI + a, d = s * k * (i % 2 ? 0.52 : 0.85 + 0.25 * sin(i * 5.3)); P.push([x + d * cos(q), y + d * sin(q)]); } poly(g, P, c, lw); } };
