@@ -510,7 +510,7 @@ def a_lie_floor():
     u = X.u; T = X.Tp
     for s, sx in (('R', -1), ('L', 1)):
         p = X.lie_hand[s] + UP * 0.004 * per(u, 0.3); fd = X.lie_fd[s]
-        if s == 'R': sh = wb('upperarm01.R'); p = V((sh.x - 0.13, sh.y - 0.46, p.z - 0.025)); fd = V((-0.15, -1, 0)).normalized()   # far arm rests flat beside the body
+        if s == 'R': sh = wb('upperarm01.R'); p = V((sh.x - 0.13, sh.y - (0.34 if X.c.get('char') == 's' else 0.46), p.z - 0.025)); fd = V((-0.15, -1, 0)).normalized()   # far arm rests flat beside the body
         ik(s, palm_to_wrist(p, fd), 1.0, fd, -UP, pole=wb(f'upperarm01.{s}') + X.Lf * sx * 0.5 + X.axis * (0.1 if s == 'R' else -0.2)); fing(s, base=16, live=3)
     a, b = lie_gaze(); op = win(u, 0.45 * T, 0.85 * T, 0.3, 0.3)   # dazed: the eyes open for a moment, then shut again
     act([(-9, a), (0.45 * T, a.lerp(b, 0.6)), (0.85 * T, a)], w_head=0.4, lid=1.0 - 0.62 * op, worry=0.6, tilt=0.8)
