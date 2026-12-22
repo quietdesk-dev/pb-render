@@ -22,7 +22,7 @@ def shell(name, keys, s, off, hexc, test=None, objs=None, thr=0.5):
         for col in src.users_collection: col.objects.link(o)
         o.parent = src.parent; o.matrix_parent_inverse = src.matrix_parent_inverse.copy(); o.matrix_world = src.matrix_world.copy()
         for m in list(o.modifiers):
-            if m.type == 'MASK': o.modifiers.remove(m)
+            if m.type == 'MASK' and m.vertex_group != 'body': o.modifiers.remove(m)   # 'body' hides MakeHuman's helper shapes (the skirt)
         bm = bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table()
         bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.index not in keep], context='VERTS'); 
         if test is not None: bcut(bm, o.matrix_world, test.pt(test.lo), -test.d); bcut(bm, o.matrix_world, test.pt(test.hi), test.d)   # clean straight ends
@@ -62,7 +62,9 @@ def skin_like(o, src):
     ms = next(m for m in src.modifiers if m.type == 'ARMATURE'); m = o.modifiers.new('arm', 'ARMATURE'); m.object = X.rig; m.use_deform_preserve_volume = ms.use_deform_preserve_volume
 
 
-def top_mesh(): return next(o for o in X.P['meshes'] if any(k in o.name.lower() for k in ('sweater', 'shirt', 'top', 'tee', 'casualsuit')) and gsum(o, ('spine01',), None))
+def top_mesh():
+    c = [o for o in X.P['meshes'] if gsum(o, ('spine01',), None) and not any(k in o.name.lower() for k in ('casualsuit', 'pants', 'shoe', 'hair', 'eye', 'brow', 'lash', 'body', 'poly', 'teeth', 'tongue'))]
+    assert c, ('no top', [o.name for o in X.P['meshes']]); return max(c, key=lambda o: len(o.data.vertices))
 
 
 def surfs(p, d, only=None):
@@ -200,6 +202,7 @@ WEAR['sling'] = lambda: shell('sling', ('lowerarm', 'wrist'), 'L', 0.021, '#3E62
 
 
 def torso_axes():
+    if X.base != 'bedsit': return UP, X.F
     ut = (wb('neck01') - wb('spine04')).normalized(); f = (X.F - ut * X.F.dot(ut)).normalized(); return ut, f
 
 
