@@ -37,6 +37,6 @@ export const burnCream = (g) => { g.lineWidth = 0.6; g.strokeStyle = INK; g.fill
 export const faceEgg = (g) => { g.save(); g.scale(1.6, 1.6); g.lineWidth = 0.5; g.strokeStyle = INK; g.fillStyle = '#F8F2E6'; g.beginPath(); g.ellipse(0, -3.6, 2.5, 3.3, 0, 0, 7); g.fill(); g.stroke();
   g.fillStyle = INK; g.beginPath(); g.arc(-0.85, -4.3, 0.32, 0, 7); g.fill(); g.beginPath(); g.arc(0.85, -4.3, 0.32, 0, 7); g.fill(); g.lineWidth = 0.32; g.beginPath(); g.arc(0, -2.2, 0.8, 1.15 * PI, 1.85 * PI); g.stroke(); g.restore(); };
 export function burnMark(g, x, y, r, k) { if (k <= 0) return; g.save(); g.globalCompositeOperation = 'multiply'; for (const [dx, dy, s] of [[0.12, 0.42, 0.34], [0.45, 0.18, 0.3]]) { g.fillStyle = rad(g, x + dx * r, y + dy * r, 0, s * r, [[0, `rgba(255,80,80,${0.6 * k})`], [1, 'rgba(255,80,80,0)']]); g.beginPath(); g.arc(x + dx * r, y + dy * r, s * r, 0, 7); g.fill(); } g.restore(); }
-export function yolkSplat(g, x, y, r, k) { if (k <= 0 || k >= 1) return; g.save(); for (let i = 0; i < 18; i++) { const a = rnd(i) * 7, d = r * (0.3 + 1.6 * k * (0.5 + rnd(i + 9))), s = r * (0.06 + 0.07 * rnd(i + 3)) * (1 - 0.6 * k);
+export function yolkSplat(g, x, y, r, k) { if (k <= 0 || k >= 1) return; g.save(); for (let i = 0; i < 18; i++) { const a = rnd(i) * 7, d = r * (0.3 + 1.6 * k * (0.5 + rnd(i + 9))), s = r * (0.09 + 0.12 * rnd(i + 3)) * (1 - 0.6 * k);
     g.fillStyle = i % 3 ? '#FFD23A' : '#F8F2E6'; g.strokeStyle = INK; g.lineWidth = max(2, r * 0.02); g.beginPath(); g.arc(x + cos(a) * d, y + sin(a) * d, s, 0, 7); g.fill(); g.stroke(); }
-  g.fillStyle = `rgba(255,255,255,${0.35 * (1 - k)})`; g.beginPath(); g.arc(x, y, r * (0.4 + 1.2 * k), 0, 7); g.fill(); g.restore(); }
+  g.restore(); }

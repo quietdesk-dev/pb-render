@@ -6,7 +6,7 @@ import { fitText } from './short.js';
 const { sin, cos, max, min, PI } = Math;
 const rr = (g, x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
 
-export const medBox = (col, tag) => (g) => { g.lineWidth = 0.8; g.strokeStyle = INK; g.fillStyle = col; rr(g, -6, -17, 12, 18, 1.2); g.fill(); g.stroke();
+export const medBox = (col, tag) => (g) => { g.translate(-1, 5); g.scale(0.8, 0.8); g.lineWidth = 0.8; g.strokeStyle = INK; g.fillStyle = col; rr(g, -6, -17, 12, 18, 1.2); g.fill(); g.stroke();
   g.fillStyle = '#FFFFFF'; rr(g, -4.8, -15.6, 9.6, 5.4, 0.8); g.fill(); g.fillStyle = '#10182E'; g.font = `900 ${tag.length > 6 ? 1.5 : 2.2}px Arial`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(tag, 0, -12.9, 8.6);
   g.fillStyle = 'rgba(255,255,255,0.92)'; g.beginPath(); g.arc(0, -5.5, 2.6, 0, 7); g.fill(); g.fillStyle = col; g.fillRect(-0.7, -7.5, 1.4, 4); g.fillRect(-2, -6.2, 4, 1.4); };
 export const cup = (g) => { g.lineWidth = 0.7; g.strokeStyle = INK; g.fillStyle = '#F2F6FA'; g.beginPath(); g.moveTo(-3.4, -10); g.lineTo(3.4, -10); g.lineTo(2.8, 2); g.lineTo(-2.8, 2); g.closePath(); g.fill(); g.stroke(); g.fillStyle = 'rgba(90,170,240,0.55)'; g.fillRect(-3, -6, 6, 7.6); };
@@ -30,7 +30,7 @@ export function giantBowl(g, x, y, w, u) { g.save(); g.translate(x, y); const h 
   g.fillStyle = '#F2D27A'; for (let i = 0; i < 9; i++) { g.beginPath(); g.ellipse(-w * 0.35 + i * w * 0.085, (i % 3 - 1) * h * 0.05, w * 0.03, h * 0.03, 0, 0, 7); g.fill(); }   // noodles
   g.fillStyle = '#E8823A'; for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(-w * 0.28 + i * w * 0.11, ((i * 7) % 3 - 1) * h * 0.06, w * 0.014, 0, 7); g.fill(); }   // carrots
   g.strokeStyle = 'rgba(255,255,255,0.55)'; g.lineWidth = w * 0.012; g.lineCap = 'round'; for (let i = 0; i < 4; i++) { const sx = -w * 0.3 + i * w * 0.2, ph = u * 1.6 + i; g.beginPath(); for (let k = 0; k <= 12; k++) { const yy = -h * 0.1 - k * h * 0.07; g.lineTo(sx + sin(ph + k * 0.6) * w * 0.025, yy - ((u * 40) % 20)); } g.stroke(); }
-  g.strokeStyle = INK; g.lineWidth = max(6, w * 0.012); g.fillStyle = '#C8CCD4'; g.save(); g.translate(w * 0.32, -h * 0.05); g.rotate(-0.7); rr(g, -w * 0.025, -h * 1.3, w * 0.05, h * 1.3, w * 0.02); g.fill(); g.stroke(); g.restore();
+  g.strokeStyle = INK; g.lineWidth = max(6, w * 0.012); g.fillStyle = '#C8CCD4'; g.save(); g.translate(w * 0.3, -h * 0.05); g.rotate(0.6); rr(g, -w * 0.025, -h * 1.3, w * 0.05, h * 1.3, w * 0.02); g.fill(); g.stroke(); g.restore();
   g.restore(); }
 
 export function ivBag(g, x, y, s) { g.save(); g.translate(x, y); g.lineWidth = 6; g.strokeStyle = INK; g.fillStyle = 'rgba(220,240,255,0.85)'; rr(g, -s * 0.3, 0, s * 0.6, s * 0.8, s * 0.1); g.fill(); g.stroke(); g.fillStyle = 'rgba(120,190,240,0.5)'; rr(g, -s * 0.26, s * 0.3, s * 0.52, s * 0.46, s * 0.08); g.fill(); g.restore(); }
