@@ -134,10 +134,10 @@ def mat():
 def regions(path):
     if not REG: return
     sc = bpy.context.scene; vl = sc.view_layers[0]
-    old = (sc.use_nodes, sc.render.use_freestyle, sc.view_settings.view_transform, sc.cycles.samples, sc.cycles.pixel_filter_width, sc.render.dither_intensity, vl.material_override)
-    sc.use_nodes = False; sc.render.use_freestyle = False; sc.view_settings.view_transform = 'Raw'; sc.cycles.samples = 1; sc.cycles.pixel_filter_width = 0.01; sc.render.dither_intensity = 0; vl.material_override = mat()
+    old = (sc.use_nodes, sc.render.use_freestyle, sc.view_settings.view_transform, sc.cycles.samples, sc.cycles.filter_width, sc.render.dither_intensity, vl.material_override)
+    sc.use_nodes = False; sc.render.use_freestyle = False; sc.view_settings.view_transform = 'Raw'; sc.cycles.samples = 1; sc.cycles.filter_width = 0.01; sc.render.dither_intensity = 0; vl.material_override = mat()
     try: K.render(path)
-    finally: sc.use_nodes, sc.render.use_freestyle, sc.view_settings.view_transform, sc.cycles.samples, sc.cycles.pixel_filter_width, sc.render.dither_intensity, vl.material_override = old
+    finally: sc.use_nodes, sc.render.use_freestyle, sc.view_settings.view_transform, sc.cycles.samples, sc.cycles.filter_width, sc.render.dither_intensity, vl.material_override = old
 
 
 # ------------------------------------------------------------------ measurements on the posed cloth
