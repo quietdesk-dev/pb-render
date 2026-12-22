@@ -1,0 +1,662 @@
+{
+ "s393_001": {
+  "start": 0.0,
+  "end": 4.555,
+  "onsets": [],
+  "text": "This guy charged his e-bike overnight and almost lost his house. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "charged",
+    0.526,
+    0.926
+   ],
+   [
+    "his",
+    0.951,
+    1.076
+   ],
+   [
+    "e-bike",
+    1.126,
+    1.501
+   ],
+   [
+    "overnight",
+    1.551,
+    2.001
+   ],
+   [
+    "and",
+    2.051,
+    2.126
+   ],
+   [
+    "almost",
+    2.176,
+    2.551
+   ],
+   [
+    "lost",
+    2.601,
+    2.851
+   ],
+   [
+    "his",
+    2.876,
+    3.001
+   ],
+   [
+    "house.",
+    3.051,
+    3.42
+   ],
+   [
+    "Here's",
+    3.801,
+    4.051
+   ],
+   [
+    "why.",
+    4.126,
+    4.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s393_002": {
+  "start": 4.555,
+  "end": 7.585,
+  "onsets": [],
+  "text": "He buys a cheap battery for his e-bike online.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.826,
+    4.901
+   ],
+   [
+    "buys",
+    4.951,
+    5.251
+   ],
+   [
+    "a",
+    5.276,
+    5.301
+   ],
+   [
+    "cheap",
+    5.376,
+    5.58
+   ],
+   [
+    "battery",
+    5.701,
+    6.026
+   ],
+   [
+    "for",
+    6.076,
+    6.176
+   ],
+   [
+    "his",
+    6.201,
+    6.326
+   ],
+   [
+    "e-bike",
+    6.401,
+    6.776
+   ],
+   [
+    "online.",
+    6.826,
+    7.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s393_003": {
+  "start": 7.585,
+  "end": 10.125,
+  "onsets": [],
+  "text": "Every night, he charges it right next to his bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    7.626,
+    7.876
+   ],
+   [
+    "night,",
+    7.926,
+    8.126
+   ],
+   [
+    "he",
+    8.176,
+    8.251
+   ],
+   [
+    "charges",
+    8.301,
+    8.776
+   ],
+   [
+    "it",
+    8.826,
+    8.926
+   ],
+   [
+    "right",
+    8.976,
+    9.176
+   ],
+   [
+    "next",
+    9.226,
+    9.451
+   ],
+   [
+    "to",
+    9.476,
+    9.526
+   ],
+   [
+    "his",
+    9.551,
+    9.676
+   ],
+   [
+    "bed.",
+    9.726,
+    10.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s393_004": {
+  "start": 10.125,
+  "end": 13.065,
+  "onsets": [],
+  "text": "One night, the battery starts to hiss and pop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    10.476,
+    10.651
+   ],
+   [
+    "night,",
+    10.701,
+    10.88
+   ],
+   [
+    "the",
+    10.951,
+    11.001
+   ],
+   [
+    "battery",
+    11.051,
+    11.426
+   ],
+   [
+    "starts",
+    11.476,
+    11.801
+   ],
+   [
+    "to",
+    11.851,
+    11.926
+   ],
+   [
+    "hiss",
+    12.001,
+    12.251
+   ],
+   [
+    "and",
+    12.301,
+    12.376
+   ],
+   [
+    "pop.",
+    12.451,
+    12.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s393_005": {
+  "start": 13.065,
+  "end": 16.905,
+  "onsets": [],
+  "text": "Cheap batteries can overheat, and once they start, they burn like crazy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Cheap",
+    13.126,
+    13.32
+   ],
+   [
+    "batteries",
+    13.426,
+    13.8
+   ],
+   [
+    "can",
+    13.851,
+    13.926
+   ],
+   [
+    "overheat,",
+    13.951,
+    14.38
+   ],
+   [
+    "and",
+    14.551,
+    14.626
+   ],
+   [
+    "once",
+    14.676,
+    14.851
+   ],
+   [
+    "they",
+    14.876,
+    14.976
+   ],
+   [
+    "start,",
+    15.026,
+    15.3
+   ],
+   [
+    "they",
+    15.376,
+    15.476
+   ],
+   [
+    "burn",
+    15.551,
+    15.851
+   ],
+   [
+    "like",
+    15.901,
+    16.0
+   ],
+   [
+    "crazy.",
+    16.126,
+    16.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s393_006": {
+  "start": 16.905,
+  "end": 20.195,
+  "onsets": [],
+  "text": "The smoke alarm wakes him up, and his room is full of smoke.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.167,
+    17.242
+   ],
+   [
+    "smoke",
+    17.317,
+    17.617
+   ],
+   [
+    "alarm",
+    17.667,
+    18.067
+   ],
+   [
+    "wakes",
+    18.117,
+    18.317
+   ],
+   [
+    "him",
+    18.342,
+    18.442
+   ],
+   [
+    "up,",
+    18.467,
+    18.617
+   ],
+   [
+    "and",
+    18.667,
+    18.742
+   ],
+   [
+    "his",
+    18.767,
+    18.892
+   ],
+   [
+    "room",
+    18.967,
+    19.217
+   ],
+   [
+    "is",
+    19.242,
+    19.342
+   ],
+   [
+    "full",
+    19.417,
+    19.592
+   ],
+   [
+    "of",
+    19.617,
+    19.692
+   ],
+   [
+    "smoke.",
+    19.767,
+    20.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s393_007": {
+  "start": 20.195,
+  "end": 22.875,
+  "onsets": [],
+  "text": "He grabs his sister, and they run out of the house.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.542,
+    20.617
+   ],
+   [
+    "grabs",
+    20.667,
+    20.992
+   ],
+   [
+    "his",
+    21.017,
+    21.117
+   ],
+   [
+    "sister,",
+    21.192,
+    21.542
+   ],
+   [
+    "and",
+    21.617,
+    21.692
+   ],
+   [
+    "they",
+    21.717,
+    21.817
+   ],
+   [
+    "run",
+    21.892,
+    22.067
+   ],
+   [
+    "out",
+    22.142,
+    22.192
+   ],
+   [
+    "of",
+    22.242,
+    22.267
+   ],
+   [
+    "the",
+    22.292,
+    22.342
+   ],
+   [
+    "house.",
+    22.392,
+    22.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s393_008": {
+  "start": 22.875,
+  "end": 26.745,
+  "onsets": [],
+  "text": "Firefighters put it out, and his room is black, but everyone is safe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Firefighters",
+    23.267,
+    23.93
+   ],
+   [
+    "put",
+    23.992,
+    24.092
+   ],
+   [
+    "it",
+    24.117,
+    24.167
+   ],
+   [
+    "out,",
+    24.217,
+    24.417
+   ],
+   [
+    "and",
+    24.467,
+    24.542
+   ],
+   [
+    "his",
+    24.567,
+    24.692
+   ],
+   [
+    "room",
+    24.742,
+    24.917
+   ],
+   [
+    "is",
+    24.942,
+    25.042
+   ],
+   [
+    "black,",
+    25.117,
+    25.44
+   ],
+   [
+    "but",
+    25.492,
+    25.592
+   ],
+   [
+    "everyone",
+    25.667,
+    26.092
+   ],
+   [
+    "is",
+    26.142,
+    26.217
+   ],
+   [
+    "safe.",
+    26.292,
+    26.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s393_009": {
+  "start": 26.745,
+  "end": 31.46,
+  "onsets": [],
+  "text": "Every night, his bike charges in the backyard, under a bucket, like a trapped spider.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    27.142,
+    27.392
+   ],
+   [
+    "night,",
+    27.442,
+    27.692
+   ],
+   [
+    "his",
+    27.742,
+    27.867
+   ],
+   [
+    "bike",
+    27.942,
+    28.192
+   ],
+   [
+    "charges",
+    28.267,
+    28.717
+   ],
+   [
+    "in",
+    28.767,
+    28.867
+   ],
+   [
+    "the",
+    28.867,
+    28.917
+   ],
+   [
+    "backyard,",
+    28.967,
+    29.492
+   ],
+   [
+    "under",
+    29.567,
+    29.717
+   ],
+   [
+    "a",
+    29.717,
+    29.867
+   ],
+   [
+    "bucket,",
+    29.867,
+    30.267
+   ],
+   [
+    "like",
+    30.317,
+    30.442
+   ],
+   [
+    "a",
+    30.442,
+    30.542
+   ],
+   [
+    "trapped",
+    30.542,
+    30.817
+   ],
+   [
+    "spider.",
+    30.892,
+    31.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
