@@ -1,0 +1,682 @@
+{
+ "s333_001": {
+  "start": 0.0,
+  "end": 4.585,
+  "onsets": [],
+  "text": "This guy hung Christmas lights on the roof and almost died. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.21
+   ],
+   [
+    "guy",
+    0.301,
+    0.601
+   ],
+   [
+    "hung",
+    0.651,
+    0.851
+   ],
+   [
+    "Christmas",
+    0.926,
+    1.326
+   ],
+   [
+    "lights",
+    1.401,
+    1.676
+   ],
+   [
+    "on",
+    1.726,
+    1.826
+   ],
+   [
+    "the",
+    1.826,
+    1.901
+   ],
+   [
+    "roof",
+    1.976,
+    2.251
+   ],
+   [
+    "and",
+    2.301,
+    2.376
+   ],
+   [
+    "almost",
+    2.426,
+    2.78
+   ],
+   [
+    "died.",
+    2.876,
+    3.26
+   ],
+   [
+    "Here's",
+    3.601,
+    3.826
+   ],
+   [
+    "what",
+    3.876,
+    4.001
+   ],
+   [
+    "happened.",
+    4.051,
+    4.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s333_002": {
+  "start": 4.585,
+  "end": 7.825,
+  "onsets": [],
+  "text": "His mom wants their house to have the best lights on the street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.901,
+    5.051
+   ],
+   [
+    "mom",
+    5.126,
+    5.451
+   ],
+   [
+    "wants",
+    5.501,
+    5.701
+   ],
+   [
+    "their",
+    5.751,
+    5.901
+   ],
+   [
+    "house",
+    5.951,
+    6.2
+   ],
+   [
+    "to",
+    6.251,
+    6.276
+   ],
+   [
+    "have",
+    6.376,
+    6.551
+   ],
+   [
+    "the",
+    6.576,
+    6.651
+   ],
+   [
+    "best",
+    6.726,
+    6.976
+   ],
+   [
+    "lights",
+    7.026,
+    7.301
+   ],
+   [
+    "on",
+    7.351,
+    7.451
+   ],
+   [
+    "the",
+    7.451,
+    7.501
+   ],
+   [
+    "street.",
+    7.551,
+    7.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s333_003": {
+  "start": 7.825,
+  "end": 10.745,
+  "onsets": [],
+  "text": "He climbs the ladder alone, with nobody holding it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.176,
+    8.251
+   ],
+   [
+    "climbs",
+    8.301,
+    8.651
+   ],
+   [
+    "the",
+    8.701,
+    8.776
+   ],
+   [
+    "ladder",
+    8.826,
+    9.126
+   ],
+   [
+    "alone,",
+    9.176,
+    9.576
+   ],
+   [
+    "with",
+    9.626,
+    9.751
+   ],
+   [
+    "nobody",
+    9.826,
+    10.201
+   ],
+   [
+    "holding",
+    10.251,
+    10.626
+   ],
+   [
+    "it.",
+    10.676,
+    10.726
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s333_004": {
+  "start": 10.745,
+  "end": 15.345,
+  "onsets": [],
+  "text": "He leans way out to reach the last hook, and the ladder slides on the ice.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.201,
+    11.276
+   ],
+   [
+    "leans",
+    11.326,
+    11.601
+   ],
+   [
+    "way",
+    11.676,
+    11.851
+   ],
+   [
+    "out",
+    11.901,
+    12.076
+   ],
+   [
+    "to",
+    12.126,
+    12.151
+   ],
+   [
+    "reach",
+    12.251,
+    12.476
+   ],
+   [
+    "the",
+    12.526,
+    12.576
+   ],
+   [
+    "last",
+    12.626,
+    12.926
+   ],
+   [
+    "hook,",
+    12.976,
+    13.226
+   ],
+   [
+    "and",
+    13.301,
+    13.376
+   ],
+   [
+    "the",
+    13.401,
+    13.451
+   ],
+   [
+    "ladder",
+    13.501,
+    13.801
+   ],
+   [
+    "slides",
+    13.901,
+    14.326
+   ],
+   [
+    "on",
+    14.376,
+    14.476
+   ],
+   [
+    "the",
+    14.476,
+    14.526
+   ],
+   [
+    "ice.",
+    14.626,
+    14.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s333_005": {
+  "start": 15.345,
+  "end": 18.505,
+  "onsets": [],
+  "text": "He falls almost a whole story onto the frozen lawn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.628,
+    15.703
+   ],
+   [
+    "falls",
+    15.778,
+    16.028
+   ],
+   [
+    "almost",
+    16.078,
+    16.453
+   ],
+   [
+    "a",
+    16.503,
+    16.528
+   ],
+   [
+    "whole",
+    16.578,
+    16.828
+   ],
+   [
+    "story",
+    16.903,
+    17.303
+   ],
+   [
+    "onto",
+    17.353,
+    17.528
+   ],
+   [
+    "the",
+    17.553,
+    17.603
+   ],
+   [
+    "frozen",
+    17.678,
+    18.078
+   ],
+   [
+    "lawn.",
+    18.128,
+    18.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s333_006": {
+  "start": 18.505,
+  "end": 21.415,
+  "onsets": [],
+  "text": "His mom hears the crash and calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.853,
+    19.003
+   ],
+   [
+    "mom",
+    19.078,
+    19.403
+   ],
+   [
+    "hears",
+    19.453,
+    19.703
+   ],
+   [
+    "the",
+    19.728,
+    19.778
+   ],
+   [
+    "crash",
+    19.828,
+    20.178
+   ],
+   [
+    "and",
+    20.203,
+    20.278
+   ],
+   [
+    "calls",
+    20.328,
+    20.603
+   ],
+   [
+    "nine-one-one.",
+    20.678,
+    21.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s333_007": {
+  "start": 21.415,
+  "end": 25.715,
+  "onsets": [],
+  "text": "At the ER, X-rays show a broken heel and two cracked ribs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    21.753,
+    21.828
+   ],
+   [
+    "the",
+    21.853,
+    21.953
+   ],
+   [
+    "ER,",
+    22.003,
+    22.47
+   ],
+   [
+    "X-rays",
+    22.628,
+    23.153
+   ],
+   [
+    "show",
+    23.203,
+    23.378
+   ],
+   [
+    "a",
+    23.403,
+    23.428
+   ],
+   [
+    "broken",
+    23.478,
+    23.828
+   ],
+   [
+    "heel",
+    23.903,
+    24.228
+   ],
+   [
+    "and",
+    24.278,
+    24.353
+   ],
+   [
+    "two",
+    24.428,
+    24.603
+   ],
+   [
+    "cracked",
+    24.653,
+    24.953
+   ],
+   [
+    "ribs.",
+    25.003,
+    25.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s333_008": {
+  "start": 25.715,
+  "end": 28.815,
+  "onsets": [],
+  "text": "He spends a week in the hospital and months in a walking boot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    25.778,
+    25.853
+   ],
+   [
+    "spends",
+    25.903,
+    26.128
+   ],
+   [
+    "a",
+    26.128,
+    26.278
+   ],
+   [
+    "week",
+    26.278,
+    26.453
+   ],
+   [
+    "in",
+    26.478,
+    26.578
+   ],
+   [
+    "the",
+    26.578,
+    26.628
+   ],
+   [
+    "hospital",
+    26.678,
+    27.203
+   ],
+   [
+    "and",
+    27.253,
+    27.328
+   ],
+   [
+    "months",
+    27.403,
+    27.703
+   ],
+   [
+    "in",
+    27.753,
+    27.803
+   ],
+   [
+    "a",
+    27.803,
+    27.928
+   ],
+   [
+    "walking",
+    27.928,
+    28.253
+   ],
+   [
+    "boot.",
+    28.303,
+    28.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s333_009": {
+  "start": 28.815,
+  "end": 32.62,
+  "onsets": [],
+  "text": "When he gets home, his mom has wrapped the lights around the dog instead.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    28.953,
+    29.053
+   ],
+   [
+    "he",
+    29.078,
+    29.153
+   ],
+   [
+    "gets",
+    29.203,
+    29.403
+   ],
+   [
+    "home,",
+    29.453,
+    29.8
+   ],
+   [
+    "his",
+    29.953,
+    30.078
+   ],
+   [
+    "mom",
+    30.153,
+    30.478
+   ],
+   [
+    "has",
+    30.503,
+    30.628
+   ],
+   [
+    "wrapped",
+    30.678,
+    30.928
+   ],
+   [
+    "the",
+    30.953,
+    31.028
+   ],
+   [
+    "lights",
+    31.078,
+    31.353
+   ],
+   [
+    "around",
+    31.403,
+    31.628
+   ],
+   [
+    "the",
+    31.653,
+    31.703
+   ],
+   [
+    "dog",
+    31.753,
+    32.053
+   ],
+   [
+    "instead.",
+    32.078,
+    32.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
