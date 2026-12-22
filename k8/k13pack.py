@@ -1,6 +1,6 @@
 """K13 local packer (laptop, no Blender): a decrypted k13.yml folder -> one clip in a separate small library (never the main cliplib).
   python k13pack.py <folder with the PNGs + anchors> <clip id> <new id> [lib dir]
-Adds to the normal clip folder: r%04d.png = one byte per pixel: region id (1 torso, 2 right sleeve, 3 left sleeve, 4/5 hands, 6 head + neck, 7 legs, 8 shoes, 9 props)
+Adds to the normal clip folder: r%04d.png = one byte per pixel: region id (1 torso, 2 right sleeve, 3 left sleeve, 4/5 hands, 6 head + neck, 7 legs, 8 shoes, 9 props, 10 baked blanket / pillow / phone)
 +16 = an edge where something in front overlaps something behind (arm over chest, forearm over upper arm), +32 = in front of the head's depth, +64 = the hard shadow just under an arm;
 clip.json gets region: 1, frames[].arms (clavicle, shoulder, elbow, wrist per side + neck, clip px) and collar (collar point - head bone per frame, steady: neck bone + one offset)."""
 import sys, os, json, glob
@@ -18,7 +18,8 @@ def shift(a, dy, dx, fill):
 
 
 def labels(rgb, M, arms):
-    a = rgb[..., 3] > 127; R = np.where(a, np.round(rgb[..., 0] / 20), 0).astype(np.int16); z = np.where(a, rgb[..., 1].astype(np.int16), 999)
+    a = rgb[..., 3] > 127; R = np.where(a, np.round(rgb[..., 0] / 20), 0).astype(np.int16); R[a & (R == 0)] = 10   # K14: 10 = something baked without a region (blanket, pillow, phone): kept as rendered
+    z = np.where(a, rgb[..., 1].astype(np.int16), 999)
     cloth = (R >= 1) & (R <= 3); E = np.zeros(R.shape, bool); th = round(20 / MM)
     for dy, dx in ((0, 1), (1, 0), (1, 1), (1, -1)):
         j = cloth & (np.abs(shift(z, -dy, -dx, 999) - z) >= th) & shift(cloth.astype(np.int16), -dy, -dx, 0).astype(bool); E |= j
@@ -49,8 +50,11 @@ def main():
         L, R, z = labels(r, M, {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}); Image.fromarray(L, 'L').save(f'{lib}/{nid}/r{k:04d}.png', optimize=True)
         m['frames'][k]['arms'] = {'neck': sh(ar['neck']), **{s: [sh(q) for q in ar[s]] for s in 'LR'}}; n = m['frames'][k]['arms']['neck']; nb.append(n)
         # the collar: where the neck's skin meets the shirt, unless an arm hides it
-        q = (R == 6) & (shift(R, -3, 0, 0) == 1); ys, xs = np.nonzero(q); ok = (np.abs(xs - n[0]) < 0.12 * M) & (np.abs(ys - n[1]) < 0.14 * M); xs, ys = xs[ok], ys[ok]
-        if len(xs) > 0.085 * M and xs.max() - xs.min() > 0.1 * M: off.append(((np.percentile(xs, 2) + np.percentile(xs, 98)) / 2 - n[0], np.percentile(ys, 97) - n[1]))
+        # K14: along the neck's own direction, so it also works for a side view and for somebody lying down
+        hd = A['frames'][k]['head']; hx, hy = hd[0] - cx - n[0], hd[1] - cy - n[1]; hl = max(1.0, float(np.hypot(hx, hy))); ux, uy = hx / hl, hy / hl
+        if uy < -0.5: ux, uy = 0.0, -1.0
+        q = (R == 6) & (shift(R, int(round(3 * uy)), int(round(3 * ux)), 0) == 1); ys, xs = np.nonzero(q); du = (xs - n[0]) * ux + (ys - n[1]) * uy; dv = -(xs - n[0]) * uy + (ys - n[1]) * ux; ok = (np.abs(dv) < 0.12 * M) & (np.abs(du) < 0.14 * M); du, dv = du[ok], dv[ok]
+        if len(du) > 0.05 * M and np.ptp(dv) > 0.06 * M: a_, b_ = (np.percentile(dv, 2) + np.percentile(dv, 98)) / 2, np.percentile(du, 3); off.append((-a_ * uy + b_ * ux, a_ * ux + b_ * uy))
     o = np.median(np.array(off), 0) if off else (0, 0.0); print(f'{nid}: collar seen in {len(off)}/{len(fs)} frames, offset {o}, spread {np.ptp(np.array(off), 0) if off else None}')
     m['region'] = 1; m['collar'] = [[round(n[0] + o[0] - fr['head'][0], 1), round(n[1] + o[1] - fr['head'][1], 1)] for n, fr in zip(nb, m['frames'])]
     json.dump(m, open(p, 'w'), indent=1); print('collar - head', m['collar'][0], m['collar'][len(fs) // 2])
