@@ -124,6 +124,26 @@ A('faint', 'side', 's g', 'stand', T=2.3, mx=BI, act='faint', wide=True, loop=Fa
 C('g', 'cough', '34', 'stand', T=1.3, var='fist', mx=BI, act='cough_fist', wave=4, note='bent forward, two coughs a loop into the right fist, left hand on the knee')
 C('dr', 'doc_explain', '34', 'stand', T=3.2, var='screen', mx=BI, act='doc_screen', wave=4, wide=True, note='left arm points at a screen up ahead, right hand palm-up, talking')
 A('run', 'side', 'm t', 'walk', mx='Running', act='run', ppm=1000, note='run cycle, mps, plays by distance')
+# 12-22 afternoon: s333 s413 s388 s406 s355
+A('fall_air', '34', 'g', 'stand', T=0.6 + 8 / 15, mx=BI, act='fall_air', wide=True, loop=False, ppm=900, note='one-shot, in the air, on the spot: grabs at nothing 0-0.2 s, tips back 45 degrees; loopFrom = flailing arms + legs')
+A('climb', 'side', 'g', 'stand', T=1.2, mx=BI, act='climb', wide=True, note='climbs on the spot, 0.6 m a loop (move the ladder down 0.50 m/s); ladder 75 degrees, rungs 0.30 m apart, hands at hands.L/R')
+A('lean_reach', 'side', 'g', 'stand', T=1.8, mx=BI, act='lean_reach', wide=True, loop=False, note='one-shot: leans far out ahead, right arm stretched, left hand on a rail 0.40 m ahead + 1.08 m up, back foot lifts; loopFrom = trembling tail')
+A('dive', 'side', 'g', 'stand', T=20 / 15, mx=BI, act='dive', wide=True, loop=False, ppm=800, cam_x=0.95, note='one-shot: last step 0-0.2 s, head-first dive, travel baked in frames[].root (about 1.9 m); loopFrom = holds the dive pose, 35 degrees down')
+A('sink', 'front', 'g', 'stand', T=2.0, mx=BI, act='sink', wide=True, note='hangs in water: arms paddle, slow kicks, nothing under the feet')
+A('sit_fall', 'side', 'g', 'stand', T=17 / 15 + 1.0, mx=BI, act='sit_fall', wide=True, loop=False, note='one-shot: sits down, no chair, lands on the floor at 0.60 s, legs fly up; loopFrom = sits on the floor, right hand on the tailbone')
+A('pull_chair', 'side', 'g', 'stand', T=14 / 15 + 1.0, mx=BI, act='pull_chair', wide=True, loop=False, note='one-shot: both hands on a rail 0.88 m up, pulls it 0.50 m toward himself 0.34-0.64 s with one step back; loopFrom = holds')
+A('rake_hit', 'side', 'g', 'stand', T=16 / 15 + 1.0, mx=BI, act='rake_hit', wide=True, loop=False, note='one-shot: the right foot lands at 0.33 s and stays, smacked at 0.53 s, both hands on the forehead from 1.0 s; loopFrom = holds the forehead')
+A('rake', 'side', 'g', 'stand', T=1.6, mx=BI, act='rake', wide=True, note='rakes: one handle through hands.R (low) and hands.L (high), 0.45 m apart, its end about 1.3 m ahead on the ground')
+A('hold_throat', '34', 'g', 'stand', T=2.0, mx=BI, act='hold_throat', note='both hands round his own throat, one hard swallow a loop')
+A('air_flail', 'front', 'g', 'stand', T=1.2, mx=BI, act='air_flail', wide=True, note='in the air, upright: arms windmill, legs pedal; nothing under the feet')
+A('edge_fall', 'side', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='edge_fall', wide=True, loop=False, ppm=700, cam_x=0.45, note='one-shot: the right foot lands on an edge 0.90 m up at 0.25 s, buckles, he tips over it, on the ground at 0.72 s (0.9 m ahead); loopFrom = lies on his side holding the right shin')
+A('doorhit', 'side', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='doorhit', wide=True, loop=False, ppm=800, cam_x=0.6, note='one-shot: leaps 0.20 s, right arm up, the forehead stops at 0.45 s, on the back at 0.88 s; loopFrom = lies there, right hand on the forehead')
+A('doorhit', 'front', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='doorhit', wide=True, loop=False, ppm=800, note='the same motion, seen from the front (same frame numbers)')
+A('pull_walk', 'side', 's g', 'walk', mx='Walking', act='pull_walk', note='walk cycle, mps; leans forward, left arm stretched back (somebody wrist at hands.L)')
+A('duck_walk', 'side', 'g', 'walk', mx='Walking', act='duck_walk', note='walk cycle, mps; ducked low, right palm on top of the head')
+A('flying_elbow', 'side', 'g', 'stand', T=1.8, mx=BI, act='flying_elbow', wide=True, loop=False, ppm=800, cam_x=0.75, note='one-shot: off a ledge 0.60 m up at 0-0.2 s, flat in the air, right elbow first, lands 0.87-1.1 s (1.5 m ahead), rolls on his side; loopFrom = lies there')
+A('throw', '34', 'g', 'stand', T=2.6, mx=BI, act='throw', wide=True, note='g_throw_side seen from 3/4: the ball leaves hands.R at frame 15')
+A('roll_drop', 'side', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='roll_drop', wide=True, loop=False, ppm=900, cam_x=-0.1, note='one-shot: asleep on his back 0.55 m up (draw the bed), rolls toward the camera, drops 0.36-0.70 s, lies on his side; head on screen LEFT')
 # s_treadmill_side = the same frames as s_run_side (in place); the packer writes it as a copy
 
 
@@ -135,8 +155,8 @@ def wave(n):
     return [c for c, d in CLIPS.items() if d['wave'] == n]
 
 # costume variants (WEARABLES in CLIP-NEEDS.md): same id + _<wear>; the item is worn in the frames (do not draw it)
-for _id, _w in (('g_sit_34', 'sling neckbrace wristbrace boot'), ('g_sit_phone_34', 'sling legcast handbandage fingersplint'), ('g_sit_up_bed_front', 'sling'), ('s_sit_up_bed_front', 'sling'),
-                ('g_lie_awake_34', 'splint'), ('g_eat_34', 'cast'), ('g_hold_hand_34', 'cast bandage'), ('s_walk_side', 'cast_r backpack boot'), ('s_sit_34', 'backpack'), ('g_carry_side', 'backpacks2'),
+for _id, _w in (('g_sit_34', 'sling neckbrace wristbrace boot cast_r'), ('g_sit_phone_34', 'sling legcast handbandage fingersplint'), ('g_sit_up_bed_front', 'sling'), ('s_sit_up_bed_front', 'sling'),
+                ('g_lie_awake_34', 'splint'), ('g_eat_34', 'cast'), ('g_hold_hand_34', 'cast bandage cast_r'), ('s_walk_side', 'cast_r backpack boot'), ('s_sit_34', 'backpack'), ('g_carry_side', 'backpacks2'),
                 ('g_stand_34', 'clock bell'), ('g_crutches_side', 'boot'), ('s_hold_hand_34', 'cast_r'), ('s_stand_34', 'cast_r'), ('g_laptop_34', 'handbandage'), ('g_walk_side', 'fingersplint')):
     for _v in _w.split():
         _d = dict(CLIPS[_id]); _vn = _v.replace('_', ''); _d.update(id=f'{_id}_{_vn}', var=_vn, wear=_v, wave=3, note=(_d.get('note', '') + f' | wears: {_vn} (baked, do not draw)').strip(' |')); CLIPS[_d['id']] = _d
