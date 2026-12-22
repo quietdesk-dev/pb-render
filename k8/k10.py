@@ -510,8 +510,10 @@ def doc_treat(z):
     c = X.root_w + X.F * 0.5; c.z = z
     for s, sx, ph in (('R', -1, 0.0), ('L', 1, 2.2)):
         p = c + X.Lf * sx * (0.07 if s == 'R' else 0.09) + X.F * 0.02 * per(u, 0.6, ph) + UP * 0.018 * per(u, 0.6, ph + 1.57)
+        if K13.ON: p = c + X.Lf * sx * (0.12 if s == 'R' else 0.17) + (X.F * 0.02 + UP * 0.03 if s == 'R' else X.F * 0.05 - UP * 0.05) + X.F * 0.015 * per(u, 0.6, ph) + UP * 0.012 * per(u, 0.6, ph + 1.57)   # K15: a clear gap between the hands: the right one can hold a tool, the left one steadies
         fd = (X.F * 0.6 - X.Lf * sx * 0.6 - UP * 0.2).normalized(); pm = (-UP * 0.5 - X.Lf * sx * 0.5).normalized()
-        ik(s, palm_to_wrist(p, fd), 1.0, fd, pm); fing(s, base=28, live=3)
+        if K13.ON: fd = (X.F * 0.85 - X.Lf * sx * 0.3 - UP * 0.1).normalized()
+        ik(s, palm_to_wrist(p, fd), 1.0, fd, pm); fing(s, base=(48 if s == 'R' else 22) if K13.ON else 28, live=1.5 if K13.ON else 3)
     act([(-9, c), (0.6 * T, c + X.Lf * 0.05 + UP * 0.12), (0.8 * T, c)], w_head=0.85, blinks=(0.3 * T, 0.75 * T), tilt=1.0)
 
 
