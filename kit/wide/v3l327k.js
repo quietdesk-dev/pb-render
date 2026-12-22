@@ -25,7 +25,7 @@ import { REAL_CAST } from '../lib/real.js';
 import { useClips } from '../lib/clips.js';
 import { useHybrid } from '../lib/hybrid.js';
 import { loadRegions } from '../lib/hybridbody13.js';
-const ANG = ['kitchen_w', 'er2_a', 'hall_b', 'kitchen_b', 'street_b', 'street_w', 'living_b', 'living_a', 'living_c', 'er2_w', 'er2_c', 'hosp_h', 'living_b_day', 'living_a_day', 'living_c_day'];
+const ANG = ['street_a', 'kitchen_w', 'er2_a', 'hall_b', 'kitchen_b', 'street_b', 'street_w', 'living_b', 'living_a', 'living_c', 'er2_w', 'er2_c', 'hosp_h', 'living_b_day', 'living_a_day', 'living_c_day'];
 const X = await S0('s327-dry-scooped-pre-workout', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
@@ -116,7 +116,7 @@ export default function spec() {
   // ---------- 5 "so he swallows a scoop of powder" (kitchen_b): sitting at the table, the scoop on his lips ----------
   const tC5 = w(2, 'scoop') + 0.2;
   { const A = 'kitchen_b', t0 = T[5], t1 = T[6], pp = ppm(A, 'seatHip'), hp = pt(A, 'seatHip'), P = man(A, 'me', K.eat, t0 - 0.2, { at: [hp[0], hp[1], pp], k: 1, speed: 1.0, trim: [0, 30], loop: false, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: t > tC5 ? 'shocked' : 'angry', mouth: t > tC5 ? 0.6 : 0.1, mouthO: t > tC5 ? 1 : 0, yaw: 0.5 });
-    const hd = held(SCOOP, { up: (t) => ss((t - (t0 + 0.1)) / 0.3) * (1 - ss((t - (t1 - 0.4)) / 0.3)), tilt: -0.9 }); slide(5);
+    const hd = held(SCOOP, { up: (t) => ss((t - (t0 + 0.1)) / 0.3), tilt: -0.9 }); slide(5);
     X.shot(A, t0, t1, { label: '5 he swallows a dry scoop (kitchen, seated)', cam: hcam(P, t0, t1, 360, 540, 640, 1.1), people: [], fore: [...C.fore([wear(P, CAST.hero, fa, hd)], [layer(A, 'mid', fgx(t0, t1, FA))]), F((g, t) => { const m = mouthW(P, t); if (m) puff(g, m[0], m[1], t - tC5, 0.09 * P.M(t) * 1.0, 9, 18, -0.4); })] }); }
   // ---------- 6 "with no water." (kitchen_b close): a full glass of water, untouched, the tub beside it ----------
   { const A = 'kitchen_b', t0 = T[6], t1 = T[7], tb = pt(A, 'table'), pp = ppm(A, 'table'); slide(6);
@@ -127,7 +127,7 @@ export default function spec() {
   { const A = 'street_b', t0 = T[7], t1 = T[8], P = man(A, 'me', K.hface, t0, { at: [620, 2160], k: 1.1, speed: 1.2, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'scared', mouth: 0.5, mouthO: 1, yaw: 0.2, tilt: 0.05 * sin(t * 12) }); slide(7);
     X.shot(A, t0, t1, { label: '7 the powder hits his throat (street)', cam: hcam(P, t0, t1, 340, 520, 620, 1.12), people: [], fore: C.fore([wear(P, CAST.hero, fa, { under: (g, t, q) => { MP.me = [q.mouth, q.hand, q.M, 1]; } })]) }); }
   // ---------- 8 "and he starts coughing hard." (street_w): coughs, dust puffs ----------
-  { const A = 'street_w', t0 = T[8], t1 = T[9], P = man(A, 'me', K.cough, t0, { at: [1040, 1610], k: 1.0, speed: 1.3, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'scared', mouth: 0.5 + 0.4 * max(0, sin(t * 9)), mouthO: 1, yaw: 0.45, tilt: 0.08 * sin(t * 9) }); slide(8);
+  { const A = 'street_a', t0 = T[8], t1 = T[9], P = man(A, 'me', K.cough, t0, { at: [760, 2600], H: 1900, speed: 1.3, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'scared', mouth: 0.5 + 0.4 * max(0, sin(t * 9)), mouthO: 1, yaw: 0.45, tilt: 0.08 * sin(t * 9) }); slide(8);
     X.shot(A, t0, t1, { label: '8 he coughs hard (dust puffs)', cam: hcam(P, t0, t1, 360, 540, 640, 1.12), people: [], fore: [...C.fore([wear(P, CAST.hero, fa, { under: (g, t, q) => { MP.me = [q.mouth, q.hand, q.M, 1]; } })]), F((g, t) => { const m = mouthW(P, t); if (!m) return; for (let i = 0; i < 4; i++) puff(g, m[0], m[1], t - t0 - 0.2 - i * 0.55, 0.14 * P.M(t) * 0.55, 8 + i, 8, 0.4); })] }); }
   // ---------- 9 "Some of it slips into his lungs," [board] ----------
   { const t0 = T[9], t1 = T[10], lungs = (g, tl) => { const G = g.createRadialGradient(540, 900, 80, 540, 960, 1300); G.addColorStop(0, '#FF9A8C'); G.addColorStop(0.6, '#C2305A'); G.addColorStop(1, '#4A0F2E'); g.fillStyle = G; g.fillRect(-60, -60, 1200, 2040);
@@ -136,7 +136,7 @@ export default function spec() {
       const r = rng(11); for (let i = 0; i < 26; i++) { const e = cl((tl - 0.04 * i) / 0.9), a = r(), b = r(), x = lerp(-90 + 180 * a, s0(a) * 230 * (a > 0.5 ? 1 : -1), e), y = lerp(-640 - 200 * b, 40 + 200 * b, e * e); g.fillStyle = '#F2D9A0'; g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.arc(x, y, 10 + 8 * b, 0, 7); g.fill(); g.stroke(); } g.restore(); }, s0 = (a) => 0.6 + 0.5 * a;
     X.board(lungs, t0, t1, { label: '9 board: the powder slips into his lungs', bg: '#C2305A', cam: X.KC(t0, [[t0, 520, 950, 1.03], [t1, 560, 930, 1.13, (u) => u]], false) }); }
   // ---------- 10 "and his chest burns." (living_b): hand on the chest, a glow ----------
-  { const A = 'living_b', t0 = T[10], t1 = T[11], P = man(A, 'me', K.chest, t0, { at: [810, 2420], k: 1.0, speed: 1.2, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'pain', mouth: 0.3, mouthO: 1, yaw: 0.55, tilt: 0.05 * sin(t * 8) }); slide(10);
+  { const A = 'kitchen_w', t0 = T[10], t1 = T[11], P = man(A, 'me', K.chest, t0, { at: [560, 2060], k: 1.15, speed: 1.2, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'pain', mouth: 0.3, mouthO: 1, yaw: 0.55, tilt: 0.05 * sin(t * 8) }); slide(10);
     X.shot(A, t0, t1, { label: '10 his chest burns', cam: hcam(P, t0, t1, 360, 540, 640, 1.1), people: [], fore: [...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { const [x, y, r] = P.headAt(t), M = P.M(t), q = 0.5 + 0.5 * sin((t - t0) * 12); glow(g, x + 0.04 * M, y + 0.4 * M, 0.2 * M * (0.8 + 0.3 * q), 'rgba(255,120,30,1)', 0.7); })] }); }
   // ---------- 11 "Then his heart starts pounding like a drum." (living_a): on the couch, a big heart pounds out ----------
   { const A = 'living_a', t0 = T[11], t1 = T[12], pp = ppm(A, 'couchHip'), hp = pt(A, 'couchHip'), P = man(A, 'me', K.sit, t0, { at: [hp[0], hp[1], pp], k: 1, speed: 1.2, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'scared', mouth: 0.4, mouthO: 1, yaw: 0.5, tilt: 0.05 * sin(t * 10) }); slide(11);
@@ -153,8 +153,8 @@ export default function spec() {
   { const A = 'er2_c', t0 = T[14], t1 = T[15], Q = PL[A].meta.quads.monitor, P = bust(A, 'me', K.bed, t0, 780, 1560, 1728, { k: 0.95, flip: true, trim: [8, 47], speed: 1.3, clipBelow: 2150, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'scared', mouth: 0.25, mouthO: 1, yaw: 0.5, tilt: 0.05 * sin(t * 12) }), ml = monLine(Q, t0, 4.5, 0.3); slide(14);
     X.shot(A, t0, t1, { label: '14 the caffeine: the monitor goes wild', so: { under: (g, tl, v, t) => ml(g, t ?? t0 + tl) }, cam: hcam(P, t0, t1, 340, 560, 620, 1.1), people: [], fore: [...C.fore([wear(P, CAST.hero, fa)], [layer(A, 'blanket'), layer(A, 'rails', fgx(t0, t1, FA))])] }); }
   // ---------- 15 "and the cough hit him at once." (er2_a): close on him, the line jumps ----------
-  { const A = 'er2_a', t0 = T[15], t1 = T[16], P = bust(A, 'me', K.bed, t0 - 0.2, 760, 1950, 1464, { k: 1.05, flip: true, trim: [20, 47], speed: 1.5, clipBelow: 2400, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'shocked', mouth: 0.5 + 0.4 * max(0, sin(t * 10)), mouthO: 1, yaw: 0.55, tilt: 0.08 * sin(t * 10) }); slide(15);
-    X.shot(A, t0, t1, { label: '15 the cough hits him at once', cam: hcam(P, t0, t1, 400, 600, 600, 1.14), people: [], fore: [...C.fore([wear(P, CAST.hero, fa, { under: (g, t, q) => { MP.me = [q.mouth, q.hand, q.M, 1]; } })], [layer(A, 'blanket'), layer(A, 'rails', fgx(t0, t1, FA))]), F((g, t) => { const m = mouthW(P, t); if (m) puff(g, m[0], m[1], t - t0, 0.05 * P.M(t) * 1.2, 5, 8, 0.3); })] }); }
+  { const A = 'er2_w', t0 = T[15], t1 = T[16], pp = ppm(A, 'docFeet'), dp = pt(A, 'docFeet'), P = man(A, 'doc', K.docx, t0 - 0.4, { at: [dp[0] + 150, dp[1], pp], k: 0.82, speed: 1.2, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'calm', mouth: 0.15 + 0.25 * max(0, sin(t * 11)), yaw: 0.5, tilt: 0.03 * sin(t * 3) }); slide(15);
+    X.shot(A, t0, t1, { label: '15 the doctor: the cough hit him at once', cam: hcam(P, t0, t1, 300, 540, 700, 1.3), people: [], fore: C.fore([wear(P, CAST.doc, fa, { k: 1.5 })], [layer(A, 'mid')]) }); }
   // ---------- 16 "After a night of monitoring, he's fine." (hosp_h): two walk out ----------
   { const A = 'hosp_h', t0 = T[16], t1 = T[17], P = man(A, 'me', K.walk, t0, { at: [420, 2330], H: 1500, travel: true, speed: 1.0, shadow: true }), Q = man(A, 'room', K.fwalk, t0, { at: [160, 2300], H: 1500, travel: true, speed: 1.0, shadow: true }), fa = () => ({ ex: 'happy', mouth: 0.2, yaw: 0.95 }), fb = () => ({ ex: 'calm', mouth: 0.1, yaw: 0.95 }); slide(16);
     X.shot(A, t0, t1, { label: '16 after a night he walks out fine', cam: X.KC(t0, [[t0, 700, 1900, 0.78], [t1, 1000, 1900, 0.84]]), people: [], fore: C.fore([wear(Q, CAST.room, fb), wear(P, CAST.hero, fa)]) }); }
@@ -162,11 +162,11 @@ export default function spec() {
   { const A = 'living_b_day', t0 = T[17], t1 = T[18], P = man(A, 'me', K.stand, t0, { at: [1050, 2700], H: 1500, speed: 1.0, mv: par(t0, t1, PA) }), Q = man(A, 'room', K.fwalk, t0, { at: [100, 2700], H: 1500, travel: true, speed: 1.0, shadow: true }), fa = (t) => ({ ex: 'tired', mouth: 0.05, yaw: 0.5, tilt: 0.04 * sin(t * 3) }), fb = () => ({ ex: 'happy', mouth: 0.2, yaw: 0.95 }); slide(17);
     X.shot(A, t0, t1, { label: '17 the next morning (the roommate walks in)', cam: X.KC(t0, [[t0, 800, 2100, 0.8], [t1, 880, 2100, 0.88]]), people: [], fore: C.fore([wear(Q, CAST.room, fb), wear(P, CAST.hero, fa)]) }); }
   // ---------- 18 "his roommate hands him his pre-workout" (living_a_day): the sippy cup is held out ----------
-  { const A = 'living_a_day', t0 = T[18], t1 = T[19], P = man(A, 'room', K.hand, t0, { at: [420, 2700], H: 1500, speed: 1.0, mv: par(t0, t1, PA) }), Q = man(A, 'me', K.stand, t0, { at: [1060, 2700], H: 1500, speed: 1.0, flip: true, mv: par(t0, t1, PA) }), fa = () => ({ ex: 'happy', mouth: 0.25, yaw: 0.55 }), fb = () => ({ ex: 'flat', mouth: 0.05, yaw: -0.5 }); slide(18);
+  { const A = 'living_c_day', t0 = T[18], t1 = T[19], P = man(A, 'room', K.hand, t0, { at: [380, 2700], H: 1700, speed: 1.0, mv: par(t0, t1, PA) }), Q = man(A, 'me', K.stand, t0, { at: [1000, 2700], H: 1700, speed: 1.0, flip: true, mv: par(t0, t1, PA) }), fa = () => ({ ex: 'happy', mouth: 0.25, yaw: 0.55 }), fb = () => ({ ex: 'flat', mouth: 0.05, yaw: -0.5 }); slide(18);
     const hd = held(SIPPY, { id: 'room', up: () => 0 });
     X.shot(A, t0, t1, { label: '18 the roommate hands him his pre-workout in a sippy cup', cam: X.KC(t0, [[t0, 720, 2050, 0.86], [t1, 740, 2020, 0.94]]), people: [], fore: C.fore([wear(Q, CAST.hero, fb), wear(P, CAST.room, fa, hd)]) }); }
   // ---------- 19 "in a sippy cup." (living_c_day): him big, the cup on his lips ----------
-  { const A = 'living_c_day', t0 = T[19], t1 = END, P = man(A, 'me', K.drink, t0 - 0.2, { at: [810, 2650], H: 2000, speed: 1.0, trim: [4, 40], loop: false, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'flat', mouth: 0.05, yaw: 0.5, eyeX: 2 }); slide(19);
+  { const A = 'living_a_day', t0 = T[19], t1 = END, P = man(A, 'me', K.drink, t0 - 0.2, { at: [810, 2650], H: 2000, speed: 1.0, trim: [4, 40], loop: false, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'flat', mouth: 0.05, yaw: 0.5, eyeX: 2 }); slide(19);
     const hd = held(SIPPY, { up: (t) => ss((t - t0 - 0.1) / 0.4), tilt: -0.3 });
     X.shot(A, t0, t1, { label: '19 PUNCHLINE: he drinks his pre-workout from a sippy cup', cam: hcam(P, t0, t1, 400, 540, 650, 1.08), people: [], fore: C.fore([wear(P, CAST.hero, fa, hd)]) }); }
   for (const a of ANG) regPlate(a, () => {});
