@@ -69,7 +69,7 @@ const man = (ang, id, clip, t0, o) => {
 // a walker: v = clip metres per second (the frames run at the clip's own stride, so the feet stay planted), from x0 on the line y
 const walker = (A, id, clip, t0, x0, y, P, v, o = {}) => { const m = C.meta(clip), sg = o.flip ? -1 : 1; return man(A, id, clip, t0, { at: [x0, y, P], speed: v / (m.mps0 ?? m.mps), loop: true, shadow: true, ...o, mv: (t) => [sg * v * P * BODY * (t - t0), 0] }); };
 // happy faces really smile (no O mouth) and keep the pupils in the open part of the eye
-const smile = (face) => (t) => { const f = face(t); return /happy|grin/.test(f.ex) ? { ...f, mouthO: 0, eyeY: max(-2.4, min(3, f.eyeY ?? 0)), browUp: f.browUp ?? 0.4 } : f; };
+const smile = (face) => (t) => { const f = face(t); return /happy|grin/.test(f.ex) ? { ...f, mouthO: 0, mouth: f.open ?? 0.05, eyeY: max(-2.4, min(3, f.eyeY ?? 0)), browUp: f.browUp ?? 0.4 } : f; };
 const wear = (P, c, face, o = {}) => HY.wrap(P, { C: c, k: HK, face: smile(face), move: P.mv, ...o });
 // ---------- impact, dust, the hall ----------
 const star = (g, x, y, s, a, c1 = '#FFE23A', c2 = '#FFFFFF') => { for (const [k, c, lw] of [[1, c1, s * 0.05], [0.58, c2, 0]]) { const Q = []; for (let i = 0; i < 22; i++) { const q = i / 22 * 2 * PI + a, d = s * k * (i % 2 ? 0.52 : 0.85 + 0.25 * sin(i * 5.3)); Q.push([x + d * cos(q), y + d * sin(q)]); } poly(g, Q, c, lw); } };
