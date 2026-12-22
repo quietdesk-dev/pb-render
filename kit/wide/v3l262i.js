@@ -69,7 +69,7 @@ export default function spec() {
   // ---------- V2 "ended up in the ER." (er2_a): propped up in the ER bed, both hands at his side, waves of pain ----------
   const EA = 'er2_a', o2 = { seated: 1, bed: 1 }, p2 = propped(EA, 'hero', 'clutch262', o2, 1, 1.7), z2 = X.headZ(p2, 400); sit(EA, { p: p2, act: 'clutch262', o: o2 });
   X.whip(c1, { dx: -150 });
-  { const pp = ppm(EA, 'head'), h = hyb(EA, 'me', 'g_clutch_stomach_34', [p2.hx, p2.hy - 0.24 * pp], pp, c1, { flip: true, clipBelow: 2330, speed: 1.5, trim: [8, 47] });
+  { const pp = ppm(EA, 'head'), h = hyb(EA, 'me', 'g_clutch_stomach_34', [p2.hx, p2.hy - 0.24 * pp], pp, c1, { flip: true, clipBelow: lerp(p2.hy - 0.24 * pp, 2330, BODY), speed: 1.5, trim: [8, 47] });
     X.shot(EA, c1, c2, { label: '2 he ended up in the ER', cam: hcam(h, c1, c2, 360, 600, 600), people: [],
       fore: [...C.fore([HY.wrap(h, { C: CAST.hero, k: 1.55, move: par(c1, c2, PA), face: (t) => { const q = wav(t - c1); return { ex: q > 0.45 ? 'pain' : 'scared', mouth: 0.15 + 0.25 * q, mouthO: q > 0.6 ? 1 : 0, yaw: 0.55, tilt: 0.08 * q + 0.03 * sin(t * 9) }; } })], [layer(EA, 'blanket'), layer(EA, 'rails', fgx(c1, c2, FA))]),
         (g, tl, v, t) => { const [x, y] = h.headAt(t); B.painPulse(g, x + 0.06 * pp * BODY, y + 0.52 * pp * BODY, 0.16 * pp * BODY, t - c1); }] }); }
