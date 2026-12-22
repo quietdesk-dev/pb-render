@@ -83,7 +83,7 @@ def hem(D, m, nb, M, A_side=False):
         L = np.array(Image.open(P[k])); R = L & 15; nx, ny = nb[k]; X = np.arange(L.shape[1]); Y = np.round((np.polyval(c, (X - nx) / (0.1 * M))) * M + ny).astype(int); e = (R[:-1] == 1) & (R[1:] == 7); e[:max(0, int(ny + 0.25 * M))] = False
         xs = np.nonzero(e.any(0))[0]
         if not len(xs): continue
-        yy = np.arange(L.shape[0])[:, None]; pad = int(0.03 * M); t = (R == 7) & (yy <= Y[None]) & (yy > Y[None] - int(0.075 * M)); t[:, :max(0, xs.min() - pad)] = False; t[:, xs.max() + pad + 1:] = False   # all pants above the curve, the slivers beside the shirt too
+        yy = np.arange(L.shape[0])[:, None]; pad = int(0.03 * M); t = (R == 7) & (yy <= Y[None]) & (yy > Y[None] - int(0.24 * M)); t[:, :max(0, xs.min() - pad)] = False; t[:, xs.max() + pad + 1:] = False   # all pants above the curve, the slivers beside the shirt too
         L[t] = 1; n += int(t.sum())
         Image.fromarray(L, 'L').save(P[k], optimize=True)
     m['hem'] = 1; print(f'hem: {n // max(1, N)} px per frame became shirt')

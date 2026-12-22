@@ -885,7 +885,7 @@ for o in B.objs_of(rig):
     if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
 log(f'BUILD {time.time() - t0:.1f}s')
 X.props = []; X.wprops = []
-if c.get('wear') in WEAR: B.reset_pose(rig); B.meshes(True); WEAR[c['wear']](); X.props += X.wprops
+if c.get('wear') in WEAR: _b4 = set(bpy.data.objects); B.reset_pose(rig); B.meshes(True); WEAR[c['wear']](); X.props += X.wprops; K13.keep([o for o in bpy.data.objects if o not in _b4])
 
 if PART.startswith('still:'):
     B.reset_pose(rig); PP.neutral(P); UPD()
