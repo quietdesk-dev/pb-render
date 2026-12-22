@@ -1,0 +1,697 @@
+{
+ "s324_001": {
+  "start": 0.0,
+  "end": 4.045,
+  "onsets": [],
+  "text": "This guy chased the school bus and ended up in the ER. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "guy",
+    0.248,
+    0.498
+   ],
+   [
+    "chased",
+    0.548,
+    0.848
+   ],
+   [
+    "the",
+    0.873,
+    0.923
+   ],
+   [
+    "school",
+    0.973,
+    1.248
+   ],
+   [
+    "bus",
+    1.298,
+    1.573
+   ],
+   [
+    "and",
+    1.623,
+    1.698
+   ],
+   [
+    "ended",
+    1.748,
+    1.998
+   ],
+   [
+    "up",
+    2.073,
+    2.173
+   ],
+   [
+    "in",
+    2.198,
+    2.298
+   ],
+   [
+    "the",
+    2.298,
+    2.348
+   ],
+   [
+    "ER.",
+    2.648,
+    2.873
+   ],
+   [
+    "Here's",
+    3.173,
+    3.373
+   ],
+   [
+    "what",
+    3.423,
+    3.523
+   ],
+   [
+    "happened.",
+    3.573,
+    4.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_002": {
+  "start": 4.045,
+  "end": 7.525,
+  "onsets": [],
+  "text": "He sleeps through his alarm and wakes up with two minutes to spare.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.398,
+    4.473
+   ],
+   [
+    "sleeps",
+    4.548,
+    4.873
+   ],
+   [
+    "through",
+    4.923,
+    5.048
+   ],
+   [
+    "his",
+    5.073,
+    5.173
+   ],
+   [
+    "alarm",
+    5.223,
+    5.623
+   ],
+   [
+    "and",
+    5.673,
+    5.748
+   ],
+   [
+    "wakes",
+    5.798,
+    5.998
+   ],
+   [
+    "up",
+    6.023,
+    6.173
+   ],
+   [
+    "with",
+    6.198,
+    6.29
+   ],
+   [
+    "two",
+    6.398,
+    6.523
+   ],
+   [
+    "minutes",
+    6.573,
+    6.84
+   ],
+   [
+    "to",
+    6.898,
+    6.973
+   ],
+   [
+    "spare.",
+    7.023,
+    7.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_003": {
+  "start": 7.525,
+  "end": 10.335,
+  "onsets": [],
+  "text": "He grabs a toaster waffle and runs out the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.798,
+    7.873
+   ],
+   [
+    "grabs",
+    7.923,
+    8.248
+   ],
+   [
+    "a",
+    8.273,
+    8.298
+   ],
+   [
+    "toaster",
+    8.348,
+    8.748
+   ],
+   [
+    "waffle",
+    8.823,
+    9.248
+   ],
+   [
+    "and",
+    9.298,
+    9.373
+   ],
+   [
+    "runs",
+    9.423,
+    9.648
+   ],
+   [
+    "out",
+    9.673,
+    9.81
+   ],
+   [
+    "the",
+    9.873,
+    9.923
+   ],
+   [
+    "door.",
+    9.973,
+    10.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_004": {
+  "start": 10.335,
+  "end": 13.255,
+  "onsets": [],
+  "text": "The bus is already pulling away, so he sprints after it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.648,
+    10.698
+   ],
+   [
+    "bus",
+    10.748,
+    10.973
+   ],
+   [
+    "is",
+    11.023,
+    11.123
+   ],
+   [
+    "already",
+    11.198,
+    11.473
+   ],
+   [
+    "pulling",
+    11.523,
+    11.798
+   ],
+   [
+    "away,",
+    11.848,
+    12.173
+   ],
+   [
+    "so",
+    12.248,
+    12.348
+   ],
+   [
+    "he",
+    12.373,
+    12.448
+   ],
+   [
+    "sprints",
+    12.498,
+    12.773
+   ],
+   [
+    "after",
+    12.823,
+    13.123
+   ],
+   [
+    "it.",
+    13.173,
+    13.223
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_005": {
+  "start": 13.255,
+  "end": 16.925,
+  "onsets": [],
+  "text": "He waves his arms and runs full speed down the icy sidewalk.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.548,
+    13.623
+   ],
+   [
+    "waves",
+    13.673,
+    13.923
+   ],
+   [
+    "his",
+    13.948,
+    14.073
+   ],
+   [
+    "arms",
+    14.123,
+    14.448
+   ],
+   [
+    "and",
+    14.498,
+    14.573
+   ],
+   [
+    "runs",
+    14.623,
+    14.848
+   ],
+   [
+    "full",
+    14.923,
+    15.123
+   ],
+   [
+    "speed",
+    15.198,
+    15.573
+   ],
+   [
+    "down",
+    15.623,
+    15.773
+   ],
+   [
+    "the",
+    15.798,
+    15.873
+   ],
+   [
+    "icy",
+    15.923,
+    16.223
+   ],
+   [
+    "sidewalk.",
+    16.298,
+    16.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_006": {
+  "start": 16.925,
+  "end": 20.915,
+  "onsets": [],
+  "text": "His foot hits a patch of ice, and he flies forward, chin first.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.21,
+    17.36
+   ],
+   [
+    "foot",
+    17.435,
+    17.61
+   ],
+   [
+    "hits",
+    17.66,
+    17.835
+   ],
+   [
+    "a",
+    17.86,
+    17.885
+   ],
+   [
+    "patch",
+    17.935,
+    18.185
+   ],
+   [
+    "of",
+    18.21,
+    18.285
+   ],
+   [
+    "ice,",
+    18.36,
+    18.635
+   ],
+   [
+    "and",
+    18.685,
+    18.76
+   ],
+   [
+    "he",
+    18.785,
+    18.86
+   ],
+   [
+    "flies",
+    18.935,
+    19.31
+   ],
+   [
+    "forward,",
+    19.385,
+    19.78
+   ],
+   [
+    "chin",
+    19.86,
+    20.11
+   ],
+   [
+    "first.",
+    20.185,
+    20.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_007": {
+  "start": 20.915,
+  "end": 24.345,
+  "onsets": [],
+  "text": "His mom drives him to the ER, with a towel on his chin.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    20.985,
+    21.11
+   ],
+   [
+    "mom",
+    21.185,
+    21.51
+   ],
+   [
+    "drives",
+    21.56,
+    21.935
+   ],
+   [
+    "him",
+    21.96,
+    22.11
+   ],
+   [
+    "to",
+    22.16,
+    22.21
+   ],
+   [
+    "the",
+    22.235,
+    22.335
+   ],
+   [
+    "ER,",
+    22.41,
+    22.91
+   ],
+   [
+    "with",
+    22.96,
+    23.06
+   ],
+   [
+    "a",
+    23.085,
+    23.135
+   ],
+   [
+    "towel",
+    23.21,
+    23.56
+   ],
+   [
+    "on",
+    23.585,
+    23.66
+   ],
+   [
+    "his",
+    23.685,
+    23.81
+   ],
+   [
+    "chin.",
+    23.885,
+    24.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_008": {
+  "start": 24.345,
+  "end": 27.955,
+  "onsets": [],
+  "text": "He gets six stitches in his chin and a chipped front tooth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.685,
+    24.76
+   ],
+   [
+    "gets",
+    24.81,
+    25.01
+   ],
+   [
+    "six",
+    25.085,
+    25.26
+   ],
+   [
+    "stitches",
+    25.31,
+    25.71
+   ],
+   [
+    "in",
+    25.76,
+    25.81
+   ],
+   [
+    "his",
+    25.835,
+    25.95
+   ],
+   [
+    "chin",
+    26.035,
+    26.41
+   ],
+   [
+    "and",
+    26.46,
+    26.535
+   ],
+   [
+    "a",
+    26.56,
+    26.585
+   ],
+   [
+    "chipped",
+    26.66,
+    26.96
+   ],
+   [
+    "front",
+    27.01,
+    27.21
+   ],
+   [
+    "tooth.",
+    27.335,
+    27.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s324_009": {
+  "start": 27.955,
+  "end": 31.82,
+  "onsets": [],
+  "text": "On the way home, he finds his waffle still frozen to the sidewalk.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    28.16,
+    28.26
+   ],
+   [
+    "the",
+    28.26,
+    28.31
+   ],
+   [
+    "way",
+    28.36,
+    28.535
+   ],
+   [
+    "home,",
+    28.585,
+    28.96
+   ],
+   [
+    "he",
+    29.06,
+    29.135
+   ],
+   [
+    "finds",
+    29.185,
+    29.435
+   ],
+   [
+    "his",
+    29.46,
+    29.585
+   ],
+   [
+    "waffle",
+    29.66,
+    30.035
+   ],
+   [
+    "still",
+    30.11,
+    30.36
+   ],
+   [
+    "frozen",
+    30.46,
+    30.885
+   ],
+   [
+    "to",
+    30.935,
+    30.96
+   ],
+   [
+    "the",
+    31.01,
+    31.06
+   ],
+   [
+    "sidewalk.",
+    31.135,
+    31.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
