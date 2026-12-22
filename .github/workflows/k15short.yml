@@ -239,6 +239,7 @@ jobs:
           python -X utf8 tools/clip_check.py $DF > out/gates/clip.txt 2>&1; head -1 out/gates/clip.txt | sed 's/^/[dry] /' | tee -a out/summary.txt
           python -X utf8 tools/face_zone.py $DF > out/gates/face_zone.txt 2>&1; head -1 out/gates/face_zone.txt | sed 's/^/[dry] /' | tee -a out/summary.txt
           python -X utf8 tools/framing_check.py $DF --quiet > out/gates/framing_dry.txt 2>&1; grep -m1 "^FRAMING" out/gates/framing_dry.txt | sed 's/^/[dry] /' | tee -a out/summary.txt
+          python -X utf8 tools/hold_check.py $DF > out/gates/hold.txt 2>&1; head -1 out/gates/hold.txt | sed 's/^/[dry] /' | tee -a out/summary.txt   # K14 12-22: held things at the mouth / in the hand / fixed to the room
           python -X utf8 tools/sound_lint.py out/sound.json > out/gates/sound.txt 2>&1; head -1 out/gates/sound.txt | tee -a out/summary.txt
           grep -E "FAIL" out/dry.txt | grep -v "PASS" | grep -v "^DIAGRAMS" | head -15 | sed 's/^/[dry engine] /' | tee -a out/summary.txt || true
           rm -f out/dry.json
@@ -278,13 +279,13 @@ jobs:
           python -X utf8 kit/lib/finalcheck.py "$MP4" "$FJ" out/sound.json out/gates > out/gates/finalcheck.txt 2>&1
           grep -E "MOTION|FRAME 0|FREEZE|LOUD|PICTURE PACE|FRAMING|COLOR" out/gates/finalcheck.txt | sort -u | tee -a out/summary.txt
           python -X utf8 tools/view_pace.py "$MP4" --shots "$FJ" > out/gates/view_pace.txt 2>&1; grep -m1 "^VIEW PACE" out/gates/view_pace.txt | tee -a out/summary.txt || echo "VIEW PACE: FAIL (did not run)" | tee -a out/summary.txt
-          for T in same_view clip_check face_zone; do python -X utf8 tools/$T.py "$FJ" > out/gates/$T-render.txt 2>&1; head -1 out/gates/$T-render.txt | tee -a out/summary.txt; done
+          for T in same_view clip_check face_zone hold_check; do python -X utf8 tools/$T.py "$FJ" > out/gates/$T-render.txt 2>&1; head -1 out/gates/$T-render.txt | tee -a out/summary.txt; done
           python -X utf8 tools/face_intrude.py "$MP4" --shots "$FJ" --spec "kit/wide/$SPEC.js" --crops out/gates > out/gates/face_intrude.txt 2>&1; grep -m1 "^FACE INTRUDE" out/gates/face_intrude.txt | sed 's/^FACE INTRUDE/FACE INTRUDE (colour, black heads only; info)/' | tee -a out/summary.txt || true
           grep -E "FAIL" out/silent.checks.txt | grep -v "^DIAGRAMS" | head -20 | sed 's/^/[engine] /' | tee -a out/summary.txt || true
-          for G in "SUBJECT MOTION:" "FRAME 0:" "LOUDNESS:" "FRAMING:" "COLOR CHECK:" "VIEW PACE:" "SAME VIEW:" "CLIP:" "FACE ZONE:"; do grep -q "^$G" out/summary.txt || echo "${G%:}: FAIL (the checker did not run)" | tee -a out/summary.txt; done
+          for G in "SUBJECT MOTION:" "FRAME 0:" "LOUDNESS:" "FRAMING:" "COLOR CHECK:" "VIEW PACE:" "SAME VIEW:" "CLIP:" "FACE ZONE:" "HOLD:"; do grep -q "^$G" out/summary.txt || echo "${G%:}: FAIL (the checker did not run)" | tee -a out/summary.txt; done
           python -X utf8 tools/allframes.py "$MP4" out/allframes > out/allframes.txt 2>&1 || true
           cp out/gates/*1fps*.jpg out/gates/*10fps*.jpg out/ 2>/dev/null || true
-          BAD='^(SUBJECT MOTION|FRAME 0|LOUDNESS|FREEZE|VIEW PACE|SAME VIEW|CLIP|FACE ZONE|FRAMING|COLOR|SOUND)[^|]*FAIL|^\[engine\]'
+          BAD='^(SUBJECT MOTION|FRAME 0|LOUDNESS|FREEZE|VIEW PACE|SAME VIEW|CLIP|FACE ZONE|HOLD|FRAMING|COLOR|SOUND)[^|]*FAIL|^\[engine\]'
           if grep -v "^PICTURE PACE" out/summary.txt | grep -v "^\[dry" | grep -qE "$BAD"; then echo "VERDICT: NOT SHIPPABLE" | tee -a out/summary.txt; else echo "VERDICT: SHIPPABLE" | tee -a out/summary.txt; fi
           mkdir -p out/phone
           ffmpeg -v error -y -i "$MP4" -c:v libx264 -preset slow -crf 25 -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart "out/phone/$TITLE.mp4"
