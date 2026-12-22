@@ -1,0 +1,692 @@
+{
+ "s371_001": {
+  "start": 0.0,
+  "end": 3.905,
+  "onsets": [],
+  "text": "This guy lit the grill and instantly regretted it. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.301,
+    0.576
+   ],
+   [
+    "lit",
+    0.626,
+    0.73
+   ],
+   [
+    "the",
+    0.826,
+    0.876
+   ],
+   [
+    "grill",
+    0.951,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "instantly",
+    1.476,
+    1.926
+   ],
+   [
+    "regretted",
+    1.976,
+    2.401
+   ],
+   [
+    "it.",
+    2.451,
+    2.501
+   ],
+   [
+    "Here's",
+    2.901,
+    3.151
+   ],
+   [
+    "what",
+    3.201,
+    3.326
+   ],
+   [
+    "happened.",
+    3.376,
+    3.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s371_002": {
+  "start": 3.905,
+  "end": 7.615,
+  "onsets": [],
+  "text": "It's his first time running the cookout, and he carries out the burgers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.176,
+    4.276
+   ],
+   [
+    "his",
+    4.301,
+    4.426
+   ],
+   [
+    "first",
+    4.476,
+    4.726
+   ],
+   [
+    "time",
+    4.776,
+    5.051
+   ],
+   [
+    "running",
+    5.101,
+    5.326
+   ],
+   [
+    "the",
+    5.351,
+    5.401
+   ],
+   [
+    "cookout,",
+    5.451,
+    5.876
+   ],
+   [
+    "and",
+    5.926,
+    6.001
+   ],
+   [
+    "he",
+    6.026,
+    6.101
+   ],
+   [
+    "carries",
+    6.151,
+    6.476
+   ],
+   [
+    "out",
+    6.501,
+    6.61
+   ],
+   [
+    "the",
+    6.651,
+    6.701
+   ],
+   [
+    "burgers.",
+    6.751,
+    7.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s371_003": {
+  "start": 7.615,
+  "end": 11.085,
+  "onsets": [],
+  "text": "The coals won't catch, so he squirts lighter fluid right on them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.651,
+    7.726
+   ],
+   [
+    "coals",
+    7.801,
+    8.176
+   ],
+   [
+    "won't",
+    8.226,
+    8.43
+   ],
+   [
+    "catch,",
+    8.551,
+    8.901
+   ],
+   [
+    "so",
+    8.976,
+    9.076
+   ],
+   [
+    "he",
+    9.101,
+    9.176
+   ],
+   [
+    "squirts",
+    9.226,
+    9.626
+   ],
+   [
+    "lighter",
+    9.701,
+    9.976
+   ],
+   [
+    "fluid",
+    10.051,
+    10.401
+   ],
+   [
+    "right",
+    10.451,
+    10.651
+   ],
+   [
+    "on",
+    10.676,
+    10.826
+   ],
+   [
+    "them.",
+    10.876,
+    11.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s371_004": {
+  "start": 11.085,
+  "end": 14.775,
+  "onsets": [],
+  "text": "The fumes catch, and a fireball whooshes up into his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.426,
+    11.476
+   ],
+   [
+    "fumes",
+    11.551,
+    11.876
+   ],
+   [
+    "catch,",
+    11.951,
+    12.301
+   ],
+   [
+    "and",
+    12.351,
+    12.426
+   ],
+   [
+    "a",
+    12.451,
+    12.476
+   ],
+   [
+    "fireball",
+    12.551,
+    13.076
+   ],
+   [
+    "whooshes",
+    13.151,
+    13.476
+   ],
+   [
+    "up",
+    13.526,
+    13.651
+   ],
+   [
+    "into",
+    13.676,
+    13.826
+   ],
+   [
+    "his",
+    13.851,
+    13.976
+   ],
+   [
+    "face.",
+    14.026,
+    14.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s371_005": {
+  "start": 14.775,
+  "end": 17.835,
+  "onsets": [],
+  "text": "His eyebrows and the front of his hair are gone in a second.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    15.052,
+    15.177
+   ],
+   [
+    "eyebrows",
+    15.252,
+    15.827
+   ],
+   [
+    "and",
+    15.852,
+    15.927
+   ],
+   [
+    "the",
+    15.952,
+    16.002
+   ],
+   [
+    "front",
+    16.077,
+    16.252
+   ],
+   [
+    "of",
+    16.277,
+    16.327
+   ],
+   [
+    "his",
+    16.352,
+    16.477
+   ],
+   [
+    "hair",
+    16.527,
+    16.777
+   ],
+   [
+    "are",
+    16.827,
+    16.927
+   ],
+   [
+    "gone",
+    17.002,
+    17.252
+   ],
+   [
+    "in",
+    17.277,
+    17.327
+   ],
+   [
+    "a",
+    17.352,
+    17.402
+   ],
+   [
+    "second.",
+    17.477,
+    17.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s371_006": {
+  "start": 17.835,
+  "end": 22.455,
+  "onsets": [],
+  "text": "His mom rushes him to the kitchen sink and splashes cool water on his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.252,
+    18.402
+   ],
+   [
+    "mom",
+    18.477,
+    18.802
+   ],
+   [
+    "rushes",
+    18.877,
+    19.177
+   ],
+   [
+    "him",
+    19.202,
+    19.352
+   ],
+   [
+    "to",
+    19.402,
+    19.452
+   ],
+   [
+    "the",
+    19.477,
+    19.527
+   ],
+   [
+    "kitchen",
+    19.577,
+    19.902
+   ],
+   [
+    "sink",
+    19.977,
+    20.227
+   ],
+   [
+    "and",
+    20.277,
+    20.352
+   ],
+   [
+    "splashes",
+    20.402,
+    20.9
+   ],
+   [
+    "cool",
+    20.977,
+    21.252
+   ],
+   [
+    "water",
+    21.302,
+    21.577
+   ],
+   [
+    "on",
+    21.602,
+    21.677
+   ],
+   [
+    "his",
+    21.702,
+    21.827
+   ],
+   [
+    "face.",
+    21.877,
+    22.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s371_007": {
+  "start": 22.455,
+  "end": 26.365,
+  "onsets": [],
+  "text": "At the ER, the doctor says it is a mild burn, and it will heal.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    22.677,
+    22.752
+   ],
+   [
+    "the",
+    22.777,
+    22.877
+   ],
+   [
+    "ER,",
+    22.952,
+    23.477
+   ],
+   [
+    "the",
+    23.552,
+    23.602
+   ],
+   [
+    "doctor",
+    23.652,
+    24.002
+   ],
+   [
+    "says",
+    24.077,
+    24.277
+   ],
+   [
+    "it",
+    24.327,
+    24.377
+   ],
+   [
+    "is",
+    24.427,
+    24.502
+   ],
+   [
+    "a",
+    24.552,
+    24.602
+   ],
+   [
+    "mild",
+    24.677,
+    25.052
+   ],
+   [
+    "burn,",
+    25.127,
+    25.527
+   ],
+   [
+    "and",
+    25.627,
+    25.702
+   ],
+   [
+    "it",
+    25.727,
+    25.777
+   ],
+   [
+    "will",
+    25.827,
+    25.952
+   ],
+   [
+    "heal.",
+    26.027,
+    26.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s371_008": {
+  "start": 26.365,
+  "end": 28.865,
+  "onsets": [],
+  "text": "His eyebrows take months to grow back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    26.777,
+    26.927
+   ],
+   [
+    "eyebrows",
+    27.002,
+    27.527
+   ],
+   [
+    "take",
+    27.577,
+    27.752
+   ],
+   [
+    "months",
+    27.802,
+    28.07
+   ],
+   [
+    "to",
+    28.127,
+    28.177
+   ],
+   [
+    "grow",
+    28.227,
+    28.452
+   ],
+   [
+    "back.",
+    28.502,
+    28.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s371_009": {
+  "start": 28.865,
+  "end": 32.66,
+  "onsets": [],
+  "text": "On picture day, his mom draws his eyebrows back on with a marker.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    29.127,
+    29.252
+   ],
+   [
+    "picture",
+    29.302,
+    29.602
+   ],
+   [
+    "day,",
+    29.652,
+    29.88
+   ],
+   [
+    "his",
+    30.027,
+    30.152
+   ],
+   [
+    "mom",
+    30.227,
+    30.552
+   ],
+   [
+    "draws",
+    30.602,
+    30.877
+   ],
+   [
+    "his",
+    30.902,
+    31.027
+   ],
+   [
+    "eyebrows",
+    31.077,
+    31.54
+   ],
+   [
+    "back",
+    31.602,
+    31.827
+   ],
+   [
+    "on",
+    31.852,
+    32.027
+   ],
+   [
+    "with",
+    32.052,
+    32.127
+   ],
+   [
+    "a",
+    32.152,
+    32.177
+   ],
+   [
+    "marker.",
+    32.227,
+    32.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
