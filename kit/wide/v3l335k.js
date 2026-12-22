@@ -30,7 +30,7 @@ const ANG = ['living_a_party', 'er2_a', 'hall_b', 'living_c_party', 'living_b_pa
 const X = await S0('s335-breathed-helium', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
-const K = { drink: 's_drink_34', laugh: 's_laugh_34', walk: 's_walk_side', fall: 's_fall_side', lie: 's_lie_floor_34', sitbed: 's_sit_up_bed_front', hhead: 's_hold_head_34', awake: 's_lie_awake_34', flaugh: 'f_laugh_34', fphone: 'f_phone_call_34', fwalk: 'f_walk_side', fhold: 'f_hold_up_front', docx: 'dr_doc_explain_34', frun: 'f_run_side' };
+const K = { drink: 's_drink_34_k13', laugh: 'g_laugh_34_k13', walk: 's_walk_side_k13', fall: 's_lie_floor_34_k13', lie: 's_lie_floor_34_k13', sitbed: 's_sit_up_bed_front_k13', hhead: 's_hands_work_34_k13', awake: 's_lie_awake_34_k13', flaugh: 'g_laugh_34_k13', fphone: 'g_hands_head_front_k13', fwalk: 'g_walk_side_k13', fhold: 'g_hold_up_front_k13', docx: 'dr_doc_exam_34_k13', frun: 'g_run_side_k13' };
 const SLIM = Object.values(K).every((n) => n.endsWith('_k13'));
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 let HOLD = null; if (SLIM) { await loadRegions(C, IDS.filter((id) => C.meta(id).region)); HOLD = (await import('../lib/hold.js')).HOLD; }
