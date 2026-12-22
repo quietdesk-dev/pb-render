@@ -545,6 +545,19 @@ def pre_box(t, u):
 for _a in ('box', 'box_front', 'box_side', 'punch_big'): PRE[_a] = pre_box
 
 
+def fist(s, a1=78, a2=98, a3=62):   # K14: a closed fist: every finger rolls round ONE hinge axis (taken before the roll; fingers() asks for a new axis per joint, and past 180 degrees that one flips and the fist opens again)
+    _, palm = B.PP.hand_frame(X.rig, s); H = {}
+    for fi in range(1, 6): UPD(); H[fi] = X.rig.pose.bones[f'finger{fi}-1.{s}'].matrix.col[1].xyz.normalized().cross(palm).normalized()
+    y0 = X.rig.pose.bones[f'finger3-1.{s}'].matrix.col[1].xyz.normalized(); side = (X.rig.pose.bones[f'finger5-1.{s}'].head - X.rig.pose.bones[f'finger2-1.{s}'].head).normalized()
+    for fi in range(2, 6):
+        for j, d in ((1, a1), (2, a2), (3, a3)):
+            UPD(); y = X.rig.pose.bones[f'finger{fi}-{j}.{s}'].matrix.col[1].xyz.normalized(); c = math.degrees(math.atan2(y.dot(palm), y.dot(y0)))   # the bend it has now, counted from the straight finger
+            tot = {1: a1, 2: a1 + a2, 3: a1 + a2 + a3}[j]; c = c if c > -60 else c + 360; B.PP.rot(X.rig, f'finger{fi}-{j}.{s}', H[fi], tot - c)
+    for j, d in ((1, (palm * 0.75 + y0 * 0.55 + side * 0.3)), (2, (side * 0.9 + palm * 0.35 + y0 * 0.15)), (3, (side * 0.95 - y0 * 0.2 + palm * 0.1))):   # thumb across the front of the fingers
+        n = f'finger1-{j}.{s}'
+        if n in X.rig.pose.bones: B.PP.aim(X.rig, n, d=d.normalized())
+
+
 def a_box():
     t = X.t; l, r, tw, dz, _, lean = _bx(t); a = X.c['act']
     for n, k in (('spine05', 0.2), ('spine03', 0.35), ('spine01', 0.45)): rotw(n, UP, tw * k)
@@ -555,7 +568,7 @@ def a_box():
         x = S0 + X.F * 0.62 - X.Lf * sx * (0.10 if a != 'punch_big' else 0.05) + UP * (0.05 if a != 'punch_big' else 0.02)
         if s == 'R' and big > 0: g = g.lerp(hc - X.F * 0.02 - X.Lf * 0.17 - UP * 0.10, big)
         p = g.lerp(x, e); fd = (UP * 0.75 + X.F * 0.65 - X.Lf * sx * 0.1).normalized().lerp(X.F, ss(e * 1.4)).normalized(); pm = (-X.Lf * sx).lerp((-UP * 0.85 - X.Lf * sx * 0.3), ss(e * 1.2)).normalized()
-        ik(s, palm_to_wrist(p, fd, 0.06), 1.0, fd, pm, pole=S0 - UP * 0.5 + X.Lf * sx * (0.12 + 0.35 * e + 0.4 * (big if s == 'R' else 0)) - X.F * (0.05 + 0.5 * (big if s == 'R' else 0))); fing(s, base=92, perf={1: -32}, live=0.0)
+        ik(s, palm_to_wrist(p, fd, 0.06), 1.0, fd, pm, pole=S0 - UP * 0.5 + X.Lf * sx * (0.12 + 0.35 * e + 0.4 * (big if s == 'R' else 0)) - X.F * (0.05 + 0.5 * (big if s == 'R' else 0))); fist(s)
     act([(-9, g_face())], w_head=0.85, tilt=0.4, worry=0.0, raise_=0.0)
 
 
