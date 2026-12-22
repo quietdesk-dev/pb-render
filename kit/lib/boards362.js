@@ -54,3 +54,7 @@ export function kiddiePool(g, x, y, w, u) { g.save(); g.translate(x, y); const h
 export function kiddiePoolFront(g, x, y, w) { g.save(); g.translate(x, y); const h = w * 0.3; g.lineWidth = max(6, w * 0.014); g.strokeStyle = INK; g.fillStyle = '#2E7AE8';
   g.beginPath(); g.ellipse(0, 0, w / 2, h * 0.38, 0, 0, PI); g.lineTo(-w / 2, h * 0.35); g.ellipse(0, h * 0.35, w / 2, h * 0.38, 0, PI, 0, true); g.closePath(); g.fill(); g.stroke();
   g.fillStyle = '#FFD23A'; for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(-w * 0.4 + i * w * 0.16, h * 0.35, w * 0.03, 0, 7); g.fill(); } g.restore(); }
+
+// a moving box carried between both hands (cm, 0,0 = the front palm) + the bandaged hand with eight little stitches
+export const movingBox = (g) => { g.translate(6, -4); g.lineWidth = 0.9; g.strokeStyle = INK; g.fillStyle = '#C8925A'; g.fillRect(-22, -30, 44, 34); g.strokeRect(-22, -30, 44, 34); g.fillStyle = '#A87440'; g.fillRect(-22, -30, 44, 7); g.strokeRect(-22, -30, 44, 7); g.fillStyle = '#E8D8B0'; g.fillRect(-3, -30, 6, 16); };
+export const stitches = (g) => { g.save(); g.translate(0.5, -3.5); g.rotate(-0.15); g.lineWidth = 0.55; g.strokeStyle = INK; g.fillStyle = '#F6F6FA'; rr(g, -6.5, -4, 13, 8, 2.4); g.fill(); g.stroke(); g.strokeStyle = '#D8485A'; g.lineWidth = 0.5; g.beginPath(); g.moveTo(-5.2, 0); g.lineTo(5.2, 0); g.stroke(); g.strokeStyle = INK; g.lineWidth = 0.45; g.beginPath(); for (let i = 0; i < 8; i++) { const x = -4.6 + i * 1.31; g.moveTo(x, -1.6); g.lineTo(x, 1.6); } g.stroke(); g.restore(); };
