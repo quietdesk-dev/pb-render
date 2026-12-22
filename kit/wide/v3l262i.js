@@ -32,8 +32,8 @@ export default function spec() {
   const back = (u) => { const x = cl(u) - 1; return 1 + 2.4 * x * x * x + 1.4 * x * x; };   // pop in: overshoots, then settles
   const popAt = (t, at, len = 0.3) => t < at ? 0 : back((t - at) / len);
   // a hybrid person: the clip's head bone at plate (hx, hy) in the frame trim[0]; handAt / toW give world points
-  const hyb = (ang, id, clip, pos, pp, t0, o = {}) => { const m = C.meta(clip), tr = o.trim || [0, m.n - 1], f0 = m.frames[tr[0]], fl = o.flip ? -1 : 1, k = o.k ?? 1, S = k * pp / m.pxPerM, og0 = f0.org || m.origin;
-    const at = o.hip ? [pos[0], pos[1], pp] : [pos[0] - (f0.head[0] - og0[0]) * S * fl, pos[1] - (f0.head[1] - og0[1]) * S, pp], sp = o.speed ?? 1, lp = o.loop ?? m.loop, len = tr[1] - tr[0] + 1;
+  const hyb = (ang, id, clip, pos, pp, t0, o = {}) => { const m = C.meta(clip), tr = o.trim || [0, m.n - 1], f0 = m.frames[tr[0]], fl = o.flip ? -1 : 1, k = o.k ?? 1, S = k * pp / m.pxPerM, og0 = f0.org || m.origin, SB = S * BODY;   // K12: a seated body (hip) keeps its seat point; the others (legs hidden) keep the head where it was
+    const at = o.hip ? [pos[0], pos[1], pp] : [pos[0] - (f0.head[0] - og0[0]) * SB * fl, pos[1] - (f0.head[1] - og0[1]) * SB, pp], sp = o.speed ?? 1, lp = o.loop ?? m.loop, len = tr[1] - tr[0] + 1;
     const P = C.person(ang, { id, at, k, flip: !!o.flip, shadow: false, clipBelow: o.clipBelow, acts: [[t0, clip, { root: false, trim: tr, speed: sp, loop: lp, hold: o.hold || 0 }]] });
     const fr = (t) => { const g = max(0, Math.floor(max(0, t - t0 - (o.hold || 0)) * sp * m.fps + 1e-6)); return m.frames[tr[0] + (lp ? g % len : min(g, len - 1))]; };
     P.toW = (t, q) => { const og = fr(t).org || m.origin; return [at[0] + (q[0] - og[0]) * S * BODY * fl, at[1] + (q[1] - og[1]) * S * BODY]; }; P.handAt = (t, n = 'R') => P.toW(t, fr(t).hands[n]); P.S = S * BODY; P.pp = pp * k * BODY; return P; };
@@ -117,7 +117,7 @@ export default function spec() {
   const CO = 'class_orb', OR = X.orbit(CO, c9, c10, { yaw0: 0.15, u: (x) => 0.9 * ss(x) }), o10 = { seated: 1, at: w(5, 'stabbing') - c9 }, p10 = X.place(CO, desk(CO), 'hero', 'stab262', o10, 0.25, 1), z10 = X.headZ(p10, 450); sit(CO, { p: p10, act: 'stab262', o: o10 });
   X.whip(c9, { dx: -150 });
   { const tS = c9 + o10.at, S = X.jointAt(p10, 'stab262', 0.1, o10, 'S'), pp = ppm(CO, 'head'), m = C.meta('g_clutch_stomach_34'), f0 = m.frames[10], dy = (f0.org[1] - (f0.head[1] + 1.35 * f0.head[2])) / m.pxPerM * pp;
-    const h = C.person(CO, { id: 'me', k: 0.86, at: [S[0] - 0.04 * pp, S[1] + 0.86 * dy - 0.1 * pp, pp], shadow: false, acts: [[c9, 'g_clutch_stomach_34', { root: false, speed: 1.3 }]] });
+    const h = C.person(CO, { id: 'me', k: 0.86, at: [S[0] - 0.04 * pp, S[1] + 0.86 * BODY * dy - 0.1 * pp, pp], shadow: false, acts: [[c9, 'g_clutch_stomach_34', { root: false, speed: 1.3 }]] });
     // the desk's back edge (measured in each orbit frame): he is hidden exactly below it
     const EDGE = [[-0.031, 2035], [-0.012, 2018], [0.007, 2003.5], [0.02, 1995], [0.04, 1979], [0.058, 1964], [0.083, 1944], [0.099, 1933], [0.117, 1920], [0.144, 1899], [0.167, 1884], [0.192, 1866], [0.218, 1849], [0.25, 1825], [0.292, 1798]];
     const edge = (t) => { const u = 14 * 0.9 * ss(cl((t - c9) / (c10 - c9))), i = min(13, Math.floor(u)), q = u - i; return [0, 1].map((j) => lerp(EDGE[i][j], EDGE[i + 1][j], q)); };
