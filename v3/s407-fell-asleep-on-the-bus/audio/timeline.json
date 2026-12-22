@@ -1,0 +1,617 @@
+{
+ "s407_001": {
+  "start": 0.0,
+  "end": 4.155,
+  "onsets": [],
+  "text": "This guy fell asleep on the bus, and it ended badly. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "fell",
+    0.601,
+    0.776
+   ],
+   [
+    "asleep",
+    0.826,
+    1.176
+   ],
+   [
+    "on",
+    1.226,
+    1.326
+   ],
+   [
+    "the",
+    1.326,
+    1.401
+   ],
+   [
+    "bus,",
+    1.451,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "it",
+    1.851,
+    1.876
+   ],
+   [
+    "ended",
+    1.951,
+    2.251
+   ],
+   [
+    "badly.",
+    2.301,
+    2.76
+   ],
+   [
+    "Here's",
+    3.076,
+    3.326
+   ],
+   [
+    "what",
+    3.376,
+    3.476
+   ],
+   [
+    "happened.",
+    3.526,
+    3.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s407_002": {
+  "start": 4.155,
+  "end": 7.195,
+  "onsets": [],
+  "text": "After a long day, he drags himself onto the school bus.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    4.376,
+    4.601
+   ],
+   [
+    "a",
+    4.626,
+    4.676
+   ],
+   [
+    "long",
+    4.726,
+    5.001
+   ],
+   [
+    "day,",
+    5.051,
+    5.201
+   ],
+   [
+    "he",
+    5.251,
+    5.326
+   ],
+   [
+    "drags",
+    5.401,
+    5.726
+   ],
+   [
+    "himself",
+    5.751,
+    6.151
+   ],
+   [
+    "onto",
+    6.176,
+    6.376
+   ],
+   [
+    "the",
+    6.401,
+    6.451
+   ],
+   [
+    "school",
+    6.501,
+    6.776
+   ],
+   [
+    "bus.",
+    6.826,
+    7.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s407_003": {
+  "start": 7.195,
+  "end": 9.135,
+  "onsets": [],
+  "text": "He sleeps right through his stop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.576,
+    7.651
+   ],
+   [
+    "sleeps",
+    7.726,
+    8.051
+   ],
+   [
+    "right",
+    8.126,
+    8.351
+   ],
+   [
+    "through",
+    8.401,
+    8.576
+   ],
+   [
+    "his",
+    8.601,
+    8.701
+   ],
+   [
+    "stop.",
+    8.751,
+    9.135
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s407_004": {
+  "start": 9.135,
+  "end": 11.955,
+  "onsets": [],
+  "text": "The driver doesn't see him lying across the back seat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.451,
+    9.501
+   ],
+   [
+    "driver",
+    9.551,
+    9.901
+   ],
+   [
+    "doesn't",
+    9.951,
+    10.176
+   ],
+   [
+    "see",
+    10.251,
+    10.401
+   ],
+   [
+    "him",
+    10.426,
+    10.576
+   ],
+   [
+    "lying",
+    10.626,
+    10.901
+   ],
+   [
+    "across",
+    10.951,
+    11.251
+   ],
+   [
+    "the",
+    11.301,
+    11.351
+   ],
+   [
+    "back",
+    11.401,
+    11.626
+   ],
+   [
+    "seat.",
+    11.701,
+    11.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s407_005": {
+  "start": 11.955,
+  "end": 15.365,
+  "onsets": [],
+  "text": "He wakes up in the dark, alone, and the doors are locked.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.326,
+    12.401
+   ],
+   [
+    "wakes",
+    12.451,
+    12.651
+   ],
+   [
+    "up",
+    12.726,
+    12.801
+   ],
+   [
+    "in",
+    12.826,
+    12.926
+   ],
+   [
+    "the",
+    12.926,
+    13.001
+   ],
+   [
+    "dark,",
+    13.051,
+    13.376
+   ],
+   [
+    "alone,",
+    13.451,
+    13.876
+   ],
+   [
+    "and",
+    13.951,
+    14.026
+   ],
+   [
+    "the",
+    14.051,
+    14.101
+   ],
+   [
+    "doors",
+    14.151,
+    14.451
+   ],
+   [
+    "are",
+    14.501,
+    14.601
+   ],
+   [
+    "locked.",
+    14.651,
+    15.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s407_006": {
+  "start": 15.365,
+  "end": 18.675,
+  "onsets": [],
+  "text": "His phone is dead, so he waves his sweatshirt out the window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    15.674,
+    15.799
+   ],
+   [
+    "phone",
+    15.874,
+    16.149
+   ],
+   [
+    "is",
+    16.199,
+    16.324
+   ],
+   [
+    "dead,",
+    16.399,
+    16.699
+   ],
+   [
+    "so",
+    16.774,
+    16.874
+   ],
+   [
+    "he",
+    16.899,
+    16.974
+   ],
+   [
+    "waves",
+    17.049,
+    17.349
+   ],
+   [
+    "his",
+    17.374,
+    17.474
+   ],
+   [
+    "sweatshirt",
+    17.524,
+    17.949
+   ],
+   [
+    "out",
+    17.974,
+    18.07
+   ],
+   [
+    "the",
+    18.124,
+    18.174
+   ],
+   [
+    "window.",
+    18.224,
+    18.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s407_007": {
+  "start": 18.675,
+  "end": 21.335,
+  "onsets": [],
+  "text": "A security guard sees it and lets him out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    19.049,
+    19.099
+   ],
+   [
+    "security",
+    19.149,
+    19.624
+   ],
+   [
+    "guard",
+    19.674,
+    19.974
+   ],
+   [
+    "sees",
+    20.049,
+    20.299
+   ],
+   [
+    "it",
+    20.349,
+    20.449
+   ],
+   [
+    "and",
+    20.499,
+    20.574
+   ],
+   [
+    "lets",
+    20.624,
+    20.799
+   ],
+   [
+    "him",
+    20.824,
+    20.924
+   ],
+   [
+    "out.",
+    20.974,
+    21.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s407_008": {
+  "start": 21.335,
+  "end": 24.695,
+  "onsets": [],
+  "text": "Meanwhile, his mom has called every friend he has.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Meanwhile,",
+    21.674,
+    22.224
+   ],
+   [
+    "his",
+    22.299,
+    22.424
+   ],
+   [
+    "mom",
+    22.499,
+    22.824
+   ],
+   [
+    "has",
+    22.849,
+    22.97
+   ],
+   [
+    "called",
+    23.024,
+    23.299
+   ],
+   [
+    "every",
+    23.374,
+    23.624
+   ],
+   [
+    "friend",
+    23.699,
+    23.924
+   ],
+   [
+    "he",
+    23.949,
+    24.024
+   ],
+   [
+    "has.",
+    24.074,
+    24.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s407_009": {
+  "start": 24.695,
+  "end": 28.29,
+  "onsets": [],
+  "text": "Now he rides the bus with an alarm clock taped to his chest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    24.849,
+    25.124
+   ],
+   [
+    "he",
+    25.174,
+    25.249
+   ],
+   [
+    "rides",
+    25.299,
+    25.624
+   ],
+   [
+    "the",
+    25.674,
+    25.724
+   ],
+   [
+    "bus",
+    25.774,
+    26.024
+   ],
+   [
+    "with",
+    26.074,
+    26.174
+   ],
+   [
+    "an",
+    26.199,
+    26.249
+   ],
+   [
+    "alarm",
+    26.299,
+    26.699
+   ],
+   [
+    "clock",
+    26.774,
+    27.0
+   ],
+   [
+    "taped",
+    27.149,
+    27.424
+   ],
+   [
+    "to",
+    27.474,
+    27.549
+   ],
+   [
+    "his",
+    27.574,
+    27.699
+   ],
+   [
+    "chest.",
+    27.749,
+    28.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
