@@ -207,6 +207,7 @@ export default function spec() {
   // ---------- 19 ENDING : the hospital machine behind him (blue, a bag stuck, a paper sign) ----------
   { const t0 = T[97], t1 = END, z = -2.2, V = VM(H2, { p3: [0.6, 0, z], yaw: PI - 0.15, th: () => 0, pal: { front: '#2B6CC4', side: '#1F4F96', top: '#4B8BE0', back: '#163A70' }, paper: true }), fa = (t) => ({ ex: 'calm', mouth: 0, yaw: 0.2, tilt: 0.02, eyeX: 0 }), P = bust(H2, 'me', K.stand, t0, 540, 1100, 1500, { k: 1.0, speed: 0.9 });
     X.shot(H2, t0, t1, { label: '19 ending: a bag of chips, and the hospital machine says do not shake', cam: hcam(P, t0, t1, 320, 540, 840, 1.1), people: [], so: { under: U((g, t) => { V.shadow(g, t); V.draw(g, t, { stuck: true }); }, t0) }, fore: [...C.fore([wear(P, CAST.hero, fa)]), F((g, t) => { const h = P.handAt(t, 'R'); bag(g, h[0], h[1] - 20, 1.1, 0.04 * sin(t * 3)); })] }); }
+  for (const a of ANG) regPlate(a, () => {});
   X.caps({ em: ['vending', 'died', 'stuck', 'shakes', 'tip', 'crashes', 'pins', 'lift', 'broken', 'killed', 'warning', 'labels', 'chips'], yAt: () => 1500 });
   X.S.sort((a, b) => a.t0 - b.t0);
   return X.done({ music: { t0: 0, t1: T[97] } });
