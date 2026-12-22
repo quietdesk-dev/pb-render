@@ -116,3 +116,10 @@ def clip(cid):
 
 def wave(n):
     return [c for c, d in CLIPS.items() if d['wave'] == n]
+
+# costume variants (WEARABLES in CLIP-NEEDS.md): same id + _<wear>; the item is worn in the frames (do not draw it)
+for _id, _w in (('g_sit_34', 'sling neckbrace wristbrace boot'), ('g_sit_phone_34', 'sling legcast handbandage fingersplint'), ('g_sit_up_bed_front', 'sling'), ('s_sit_up_bed_front', 'sling'),
+                ('g_lie_awake_34', 'splint'), ('g_eat_34', 'cast'), ('g_hold_hand_34', 'cast bandage'), ('s_walk_side', 'cast_r backpack boot'), ('s_sit_34', 'backpack'), ('g_carry_side', 'backpacks2'),
+                ('g_stand_34', 'clock bell'), ('g_crutches_side', 'boot'), ('g_laptop_34', 'handbandage'), ('g_walk_side', 'fingersplint')):
+    for _v in _w.split():
+        _d = dict(CLIPS[_id]); _vn = _v.replace('_', ''); _d.update(id=f'{_id}_{_vn}', var=_vn, wear=_v, wave=3, note=(_d.get('note', '') + f' | wears: {_vn} (baked, do not draw)').strip(' |')); CLIPS[_d['id']] = _d

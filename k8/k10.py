@@ -570,6 +570,7 @@ def a_fall():
 
 
 exec(compile(open(os.path.join(HERE, 'k10acts2.py'), encoding='utf8').read(), 'k10acts2.py', 'exec'), globals())
+exec(compile(open(os.path.join(HERE, 'k10wear.py'), encoding='utf8').read(), 'k10wear.py', 'exec'), globals())
 ACTS = {k[2:]: v for k, v in list(globals().items()) if k.startswith('a_')}
 
 
@@ -822,6 +823,7 @@ def solve_frame(t):
     if X.base in ('lie', 'bedsit'): pass
     else: X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
     ACTS[X.c['act']]()
+    if X.c.get('wear') in WPOSE: WPOSE[X.c['wear']]()
 
 
 def anchors_of(i, prev_toe):
@@ -868,7 +870,8 @@ P = build_char(c['char']); X.P = P; X.rig = rig = P['rig']
 for o in B.objs_of(rig):
     if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
 log(f'BUILD {time.time() - t0:.1f}s')
-X.props = []
+X.props = []; X.wprops = []
+if c.get('wear') in WEAR: B.reset_pose(rig); B.meshes(True); WEAR[c['wear']](); X.props += X.wprops
 
 if PART.startswith('still:'):
     B.reset_pose(rig); PP.neutral(P); UPD()
@@ -990,6 +993,7 @@ else:
     if X.base == 'seat' and c['act'] != 'ride_bike': solve_frame(0.0); B.meshes(True); measure_thighs(); B.meshes(False)   # on the final leg pose
     if c['act'] in MAKE:
         solve_frame(0.0); UPD(); X.props += MAKE[c['act']](); log('props', [o.name for o in X.props])
+    if c.get('wear') in WLATE: solve_frame(0.0); B.meshes(True); UPD(); WLATE[c['wear']](); B.meshes(False)
     # pre-pass: framing (render border), anchors, foot slide
     frames = list(range(X.N)); ext = [1e9, 1e9, -1e9, -1e9]; A = []; prev = {}
     X.rf0 = None; toes_all = []
