@@ -32,14 +32,14 @@ const ANG = ['car_s', 'car_d', 'car_v', 'street_c', 'street_b', 'street_w', 'str
 const X = await S0('s334-drove-through-a-flooded-road', ANG);
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
 HTMLImageElement.prototype.decode = async () => {};
-const K = { drive: 'g_drive_side_k13', front: 'g_drive_front_k13', call: 'g_ride_34_cheek_k13', mom: 'g_phone_call_34_k13', wade: 'g_walk_side_k13', walk: 'g_walk_side_k13', pull: 'g_reach_34_k13', out: 'g_reach_34_k13', grab: 'g_catch_34_k13', arms: 'g_arms_up_front_k13', sit: 'g_sit_34_k13', stand: 'g_stand_34_k13', shock: 'g_shocked_front_k13', doc: 'dr_hold_up_front_k13', feet: 'g_sit_phone_34_k13' };
+const K = { drive: 'g_drive_side_k13', front: 'g_drive_front_k13', call: 'g_ride_34_cheek_k13', mom: 'm_phone_call_34_k13', wade: 'u_walk_side_k13', walk: 'g_walk_side_k13', pull: 'g_reach_34_k13', out: 'g_reach_34_k13', grab: 'g_catch_34_k13', arms: 'g_arms_up_front_k13', sit: 'g_sit_34_k13', stand: 'g_stand_34_k13', shock: 'g_shocked_front_k13', doc: 'dr_hold_up_front_k13', feet: 'g_sit_phone_34_k13' };
 const C = await useClips(X, [...new Set(Object.values(K))]), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY }), REG = (id) => !!C.meta(id).region;
 CAST.guy = { ...REAL_CAST.guyB, kind: 'tee', top: '#F2542D', pants: '#2F4C82', shoe: '#F4F4EE', sole: '#C3C9D0' };
 CAST.mom = { ...REAL_CAST.girlD, kind: 'sweater', top: '#7A5AC8', pants: '#34405A', age: 1 };
 CAST.ff1 = { ...REAL_CAST.guyC, kind: 'tee', top: '#D9A03A', pants: '#D9A03A' };
 CAST.ff2 = { ...REAL_CAST.guyA, kind: 'tee', top: '#D9A03A', pants: '#D9A03A' };
 CAST.doc = { ...REAL_CAST.docB };
-const SK = CAST.guy.skin, HK = 1.55;
+const PLATE = 'GO FISH', SK = CAST.guy.skin, HK = 1.55;
 // ---------- small helpers ----------
 const rng = (s) => () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
 const back = (u) => { const x = cl(u) - 1; return 1 + 2.4 * x * x * x + 1.4 * x * x; }, popAt = (t, at, len = 0.3) => (t < at ? 0 : back((t - at) / len)), out3 = (u) => 1 - Math.pow(1 - cl(u), 3), mod = (a, n) => ((a % n) + n) % n;
@@ -146,7 +146,7 @@ function carFront(g, o = {}) { const B = CARC, k = o.crush || 0, lw = 0.024, st 
   const z = k; rpoly(g, [[-0.94, -0.3, 0.1], [-0.96, -0.78, 0.12], [-0.8, -1.06, 0.1], [0.8, -1.06 + 0.1 * z, 0.1], [0.96, -0.78 + 0.14 * z, 0.12], [0.9, -0.3, 0.1]], 0.1, B.body, lw); poly(g, z ? [[-0.76, -1.02], [-0.3, -1.3], [-0.12, -1.06], [0.18, -1.22], [0.74, -0.92], [0.7, -0.84], [-0.84, -0.86]] : [[-0.78, -1.035], [0.78, -1.035], [0.86, -0.86], [-0.86, -0.86]], B.lite, z ? lw * 0.8 : 0); g.strokeStyle = 'rgba(6,14,70,0.7)'; g.lineWidth = lw * 0.7; g.beginPath(); g.moveTo(-0.3, -1.03); g.lineTo(-0.38, -0.82); g.moveTo(0.3, -1.03); g.lineTo(0.38, -0.82); g.stroke();
   rr(g, -0.46, -0.76 + 0.05 * z, 0.92, 0.22, 0.06, '#10122E', lw * 0.8); g.strokeStyle = '#8C94AE'; g.lineWidth = 0.02; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-0.42, -0.72 + i * 0.05 + 0.05 * z); g.lineTo(0.42, -0.72 + i * 0.05 + (z ? 0.09 * sin(i * 3) : 0) + 0.02 * z); g.stroke(); }
   for (const s of [-1, 1]) { const br = z && s > 0; rpoly(g, [[s * 0.52, -0.8], [s * 0.88, -0.76], [s * 0.88, -0.56], [s * 0.54, -0.56]], 0.06, br ? '#161726' : '#FFF3B8', lw * 0.8); if (br) { line(g, [[0.62, -0.74], [0.7, -0.64], [0.78, -0.7]], 0.012, '#DDF3FF'); } else el(g, s * 0.7, -0.68, 0.07, 0.07, 0, '#FFFFFF'); }
-  if (!o.noBumper) IN(g, -0.95, -0.42, 1, o.bump || 0, (q) => { rr(q, -0.03, -0.09, 1.96, 0.18, 0.07, B.trim, lw); rr(q, 0.72, -0.075, 0.46, 0.15, 0.02, '#FFFFFF', lw * 0.6); q.save(); q.scale(0.01, 0.01); fitText(q, o.plateTxt || 'NUTZ 4U', 95, 0.5, 40, 12, { col: '#1C3FB0' }); q.restore(); }); g.restore(); }
+  if (!o.noBumper) IN(g, -0.95, -0.42, 1, o.bump || 0, (q) => { rr(q, -0.03, -0.09, 1.96, 0.18, 0.07, B.trim, lw); rr(q, 0.72, -0.075, 0.46, 0.15, 0.02, '#FFFFFF', lw * 0.6); q.save(); q.scale(0.01, 0.01); fitText(q, o.plateTxt || PLATE, 95, 0.5, 40, 12, { col: '#1C3FB0' }); q.restore(); }); g.restore(); }
 // from above, nose UP
 function carTop(g, o = {}) { const B = CARC, lw = 0.026; g.fillStyle = 'rgba(6,8,40,0.35)'; g.beginPath(); g.roundRect(-0.8, -2.0, 1.9, 4.3, 0.4); g.fill(); for (const s of [-1, 1]) { IN(g, s * 0.86, -1.3, 1, o.steer || 0, (q) => rr(q, -0.1, -0.33, 0.2, 0.66, 0.06, '#17171F', lw)); rr(g, s * 0.86 - 0.1, 0.97, 0.2, 0.66, 0.06, '#17171F', lw); }
   rpoly(g, [[-0.82, 2.06, 0.25], [-0.9, 0.6, 0.3], [-0.88, -1.5, 0.3], [-0.62, -2.08, 0.35], [0.62, -2.08, 0.35], [0.88, -1.5, 0.3], [0.9, 0.6, 0.3], [0.82, 2.06, 0.25]], 0.3, B.body, lw); poly(g, [[-0.5, -1.95], [0.5, -1.95], [0.6, -0.95], [-0.6, -0.95]], B.lite); g.strokeStyle = 'rgba(6,14,70,0.7)'; g.lineWidth = lw * 0.7; g.beginPath(); g.moveTo(-0.42, -1.95); g.lineTo(-0.5, -0.95); g.moveTo(0.42, -1.95); g.lineTo(0.5, -0.95); g.stroke();
@@ -261,8 +261,9 @@ export default function spec() {
   const slide = (i, dx = -150) => X.whip(T[i], { dx }), scream = (t, o = {}) => ({ ex: 'scared', mouth: 0.75 + 0.15 * sin(t * 24), mouthO: 1, yaw: 0, browUp: 1, tilt: 0.04 * sin(t * 13), ...o });
   const none = () => C.fore([], []), GD = CAST.guy, fogS = { S: WET };
   const seat = (clip, t0, x, y, o = {}) => bust('car_v', 'me', clip, t0, x * 1000, y * 1000, o.pp || 1000, o);
-  const driver = (wh, W) => (t) => (z) => { z.save(); z.scale(0.001, 0.001); if (wh) wh.back(z, 0, VW, t); W.draw(z, 0, VW, t); z.restore(); };
-  const frontWheel = (o = {}) => HOLD.wheel({ hub: [330, -985], a: 170, b: 170, lean: 0, post: [330, -880], w: 34, lw: 11, R: PI - 0.5, L: 0.5, ppm: 1000, solid: {}, ...o });
+  const driver = (wh, W) => (t) => (z) => { z.save(); z.scale(0.001, 0.001); if (wh) wh.back(z, 0, VW, t); W.draw(z, 0, VW, t); if (wh && wh.fist) wh.fist(z, t); z.restore(); };
+  // through the windshield: the wheel sits where her own hands are (below the sill); the part of the rim we see carries her two fists
+  const frontWheel = (o = {}) => { const W = HOLD.wheel({ hub: [330, -880], a: 190, b: 190, lean: 0, post: [330, -780], w: 34, lw: 11, R: PI - 0.2, L: 0.2, ppm: 1000, solid: {}, ...o }), st = o.steer || (() => 0); return { ...W, fist: (g, t) => { for (const s of [-1, 1]) { const [x, y] = W.rim((s < 0 ? PI - 0.98 : 0.98) + st(t), t); fistP(g, x, y, s * 0.6 - st(t), 88, SK); } } }; };
   const sideWheel = (o = {}) => HOLD.wheel({ hub: [250, -1010], a: 150, b: 46, lean: 0.33, post: [560, -940], w: 28, lw: 9, ppm: 1000, ...o });
   const wearH = (P, c, f, wh, clip, o = {}) => wear(P, c, f, REG(clip) ? { hold: wh.hold, ...o } : o);
   // draw fn only above the water line y (the part under water is hidden by the brown water anyway)
@@ -340,7 +341,7 @@ export default function spec() {
     X.shot(A, t0, t1, { label: '14 he calls his mom, water at his chest', cam: hcam(P, t0, t1, 350, 540, 740, 1.12), people: [], so: { under: F((g, t) => backOut(g, { d: 40, ...fogS, extra: (q) => water(q, t, 1215, { a: 6, al: 0.95 }) })) }, fore: [...C.fore([wear(P, GD, (t) => ({ ex: 'scared', mouth: 0.3 + 0.5 * max(0, sin(t * 17)), yaw: 0.25, tilt: 0.05 * sin(t * 7), browUp: 1 }), { hold: callHold(-1) })], [F((g, t) => { const y = P.headAt(t0)[1] + lerp(330, 270, cl((t - t0) / (t1 - t0))); water(g, t, y, { a: 11, al: 0.93, flow: 200 }); IN(g, 330 + 90 * (t - t0), y + 40, 1.4, 0.5 + 0.1 * sin(t * 4), (q) => { for (let i = 0; i < 6; i++) rr(q, -44 + i * 16, -104 - 16 * (i % 3), 13, 90, 3, '#FFD24A', 4); rpoly(q, [[-60, -58], [60, -58], [46, 60], [-46, 60]], 8, '#D8263C', 6); }); })])] }); void phone; }
   // ---------- 15 "and she calls nine-one-one." ----------
   { const A = 'kitchen_e', t0 = T[15], t1 = T[16], P = bust(A, 'mom', K.mom, t0, 720, 1130, 1500, { k: 0.95, mv: par(t0, t1, PA) }); slide(15);
-    X.shot(A, t0, t1, { label: '15 mom calls 911', cam: hcam(P, t0, t1, 330, 480, 900, 1.13), people: [], fore: C.fore([wear(P, CAST.mom, (t) => ({ ex: 'scared', mouth: 0.25 + 0.45 * max(0, sin(t * 15)), yaw: 0.55, tilt: 0.05 * sin(t * 8), browUp: 1 }), { k: 1.5, ...(REG(K.mom) ? { hold: callHold(-1) } : {}) })]) });
+    X.shot(A, t0, t1, { label: '15 mom calls 911', cam: hcam(P, t0, t1, 330, 480, 900, 1.13), people: [], fore: C.fore([wear(P, CAST.mom, (t) => ({ ex: 'scared', mouth: 0.25 + 0.45 * max(0, sin(t * 15)), yaw: 0.55, tilt: 0.05 * sin(t * 8), browUp: 1 }), { k: 1.5, ...(REG(K.mom) ? { hold: callHold(-1, { x: 25, y: -4 }) } : {}) })]) });
     X.over.push((g, t) => { if (t < t0 || t >= t1) return; const k = popAt(t, w(6, 'nineoneone') - 0.3, 0.25); if (k > 0) card(g, 540, 330, k * 1.15, '911', 'calling' + '.'.repeat(1 + floor(t * 5) % 3), '#2FC463'); }); }
   // ---------- 16 "Firefighters wade out" ----------
   const walker = (id, clip, t0, x, y, pp, v, o = {}) => man('street_c', id, clip, t0, { at: [x, y, pp], k: 1, mv: (t) => [(o.flip ? -1 : 1) * (t - t0) * v * pp, 5 * sin(t * 6)], ...o });
