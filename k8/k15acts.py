@@ -186,9 +186,11 @@ ONEOFF.update({'fall_air': 0.6, 'lean_reach': 0.8, 'dive': 14 / 15, 'sit_fall': 
 def axes(ang):
     """The body's own up / forward after tilt_to(ang)."""
     a = math.radians(ang); return UP * math.cos(a) + X.F * math.sin(a), X.F * math.cos(a) - UP * math.sin(a)
-def leg(s, ank, knee, toe):
-    """Ankle at a world point, the knee toward `knee` (a direction from the hip joint), the toes along `toe`."""
-    Mi = X.rig.matrix_world.inverted(); h = wb(f'upperleg01.{s}'); PP.two_bone(X.rig, *PP.LEG[s], Mi @ ank, Mi @ (h + V(knee))); UPD(); PP.aim(X.rig, f'foot.{s}', d=(M3i() @ V(toe)).normalized())
+def leg(s, ank, knee, toe, raw=False):
+    """Ankle at a world point, the knee toward `knee` (a direction from the hip joint), the SOLE along `toe` (raw: the foot bone itself; it slants down from the ankle to the ball)."""
+    Mi = X.rig.matrix_world.inverted(); h = wb(f'upperleg01.{s}'); PP.two_bone(X.rig, *PP.LEG[s], Mi @ ank, Mi @ (h + V(knee))); UPD(); d = V(toe).normalized()
+    if not raw: r = PP.RS(X.rig)[f'foot.{s}']; r = r[2] - r[1]; d = Matrix.Rotation(math.atan2(-r.z, math.hypot(r.x, r.y)), 3, getattr(X, 'side_ax', None) or X.Lf) @ d
+    PP.aim(X.rig, f'foot.{s}', d=(M3i() @ d).normalized())
 
 
 # ---------------- s333: falls backwards off a ladder (in the air, on the spot)
@@ -410,7 +412,7 @@ def pre_edge_fall(t, u):
     h = hipsz(); z0 = h.z; H0 = V((h.x, h.y, 0)); a, roll = _edge(t); c = ss((t - 0.76) / 0.22); br = per(u, 1.2) * c
     z = RAIL + z0 - 0.06 + 0.42 * (1 - (t / 0.25) ** 2) if t < 0.25 else key(t, [(0.25, RAIL + z0 - 0.06), (0.42, RAIL + z0 - 0.28)]) if t < 0.42 else max(0.17, RAIL + z0 - 0.28 - 0.9 * (t - 0.42) - 9.0 * (t - 0.42) ** 2); x = key(t, [(0.0, -0.10), (0.25, 0.0), (0.42, 0.14)]) if t < 0.42 else 0.14 + 0.80 * ss((t - 0.40) / 0.36)
     hip = H0 + X.F * x + UP * (z + 0.03 * pulse(t, 0.74, 0.88)); tilt_to(a, hip); U, W = axes(a)
-    X.rig.matrix_world = Matrix.Translation(hip) @ Matrix.Rotation(math.radians(roll), 4, U) @ Matrix.Translation(-hip) @ X.rig.matrix_world; UPD(); Rm = Matrix.Rotation(math.radians(roll), 3, U); W = Rm @ W; S = Rm @ X.Lf; X.ax = (U, W, S, c, br)
+    X.rig.matrix_world = Matrix.Translation(hip) @ Matrix.Rotation(math.radians(roll), 4, U) @ Matrix.Translation(-hip) @ X.rig.matrix_world; UPD(); Rm = Matrix.Rotation(math.radians(roll), 3, U); W = Rm @ W; S = Rm @ X.Lf; X.ax = (U, W, S, c, br); X.side_ax = S
     rail = H0 + X.F * 0.05 - X.Lf * 0.09 + UP * (RAIL + 0.08); k = ss((t - 0.36) / 0.20)
     for s, sx in (('L', 1), ('R', -1)):
         hj = wb(f'upperleg01.{s}'); up_ = hj - U * 0.72 + W * (0.10 if s == 'L' else 0.02) + S * sx * 0.03; air = hj - U * 0.64 - W * (0.24 if s == 'L' else 0.10); curl = hj + W * (0.33 if s == 'R' else 0.20) - U * ((0.26 + 0.01 * br) if s == 'R' else 0.50) + S * sx * 0.02
@@ -467,6 +469,6 @@ def a_pull_walk():
 def a_duck_walk():
     """The walk cycle ducked low, the right palm flat on top of the head."""
     a = {s: (wb(f'foot.{s}'), wt(f'foot.{s}') - wb(f'foot.{s}')) for s in 'LR'}; slide(-0.17, -0.10); rotw('root', X.Lf, 26); UPD()
-    for s, sx in (('L', 1), ('R', -1)): leg(s, a[s][0], X.F * 0.9 - UP * 0.2 + X.Lf * sx * 0.12, a[s][1])
+    for s, sx in (('L', 1), ('R', -1)): leg(s, a[s][0], X.F * 0.9 - UP * 0.2 + X.Lf * sx * 0.12, a[s][1], raw=True)
     rotw('spine05', X.Lf, 8); rotw('spine03', X.Lf, 14); rotw('spine01', X.Lf, 6); rotw('neck01', X.Lf, -16); UPD(); act([(-9, g_face())], w_head=0.35, blinks=(0.4,), worry=0.5); UPD(); hc = hcw(); S0 = wb('upperarm01.R'); fd = (X.F * 0.55 + X.Lf * 0.60 + UP * 0.10).normalized()
     ik('R', palm_to_wrist(hc + UP * 0.165 - X.F * 0.01, fd), 1.0, fd, -UP, pole=S0 - X.Lf * 0.45 + X.F * 0.15 + UP * 0.10); fing('R', base=6, live=1); fing('L')
