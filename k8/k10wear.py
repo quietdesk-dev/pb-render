@@ -16,7 +16,7 @@ def shell(name, keys, s, off, hexc, test=None, objs=None, thr=0.5):
         if not gi: continue
         keep = set()
         for v in src.data.vertices:
-            if sum(g.weight for g in v.groups if g.group in gi) > thr and (test is None or test(src.matrix_world @ v.co)): keep.add(v.index)
+            if sum(g.weight for g in v.groups if g.group in gi) > thr: keep.add(v.index)
         if len(keep) < 12: continue
         o = src.copy(); o.data = src.data.copy(); o.name = f'wear.{name}.{src.name[:30]}'
         for col in src.users_collection: col.objects.link(o)
@@ -24,26 +24,51 @@ def shell(name, keys, s, off, hexc, test=None, objs=None, thr=0.5):
         for m in list(o.modifiers):
             if m.type == 'MASK': o.modifiers.remove(m)
         bm = bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table()
-        bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.index not in keep], context='VERTS'); nf = len(bm.faces); bm.to_mesh(o.data); bm.free()
+        bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.index not in keep], context='VERTS'); 
+        if test is not None: bcut(bm, o.matrix_world, test.pt(test.lo), -test.d); bcut(bm, o.matrix_world, test.pt(test.hi), test.d)   # clean straight ends
+        nf = len(bm.faces); bm.to_mesh(o.data); bm.free()
         dp = o.modifiers.new('wear', 'DISPLACE'); dp.strength = off; dp.mid_level = 0.0
         PP.prim_mat(o, hexc); out.append(o); log(f'  wear {name}: {src.name} {nf} faces')
     assert out, f'wear {name}: nothing under {keys}'
     return out
 
 
-def along(b0, b1, lo, hi, tail1=False):
-    """rest-pose test: the point's fraction along b0.head -> b1.head lies in [lo, hi]"""
-    a = PP.world_bone(X.rig, b0); b = PP.world_bone(X.rig, b1, tail1); d = b - a; L2 = d.length_squared
-    return lambda q: lo <= (q - a).dot(d) / L2 <= hi
+class along:
+    """the slice lo..hi of the way b0.head -> b1.head (rest pose)"""
+    def __init__(self, b0, b1, lo, hi):
+        a, b = PP.world_bone(X.rig, b0), PP.world_bone(X.rig, b1); self.a = a; self.d = b - a; self.lo, self.hi = lo, hi
+
+    def f(self, q): return (q - self.a).dot(self.d) / self.d.length_squared
+    def pt(self, t): return self.a + self.d * t
+
+
+def bcut(bm, M, co, no):
+    """cut the mesh at a world plane and drop the side `no` points to"""
+    Mi = M.inverted(); g = list(bm.verts) + list(bm.edges) + list(bm.faces)
+    if g: bmesh.ops.bisect_plane(bm, geom=g, plane_co=Mi @ co, plane_no=(M.to_3x3().transposed() @ V(no)).normalized(), dist=1e-6, clear_outer=True)
+
+
+def skin_like(o, src):
+    """let a strap bend with the clothes: weights of the nearest cloth vertex"""
+    from mathutils.kdtree import KDTree
+    kd = KDTree(len(src.data.vertices))
+    for v in src.data.vertices: kd.insert(src.matrix_world @ v.co, v.index)
+    kd.balance(); nm = {g.index: g.name for g in src.vertex_groups}; bones = {b.name for b in X.rig.data.bones}; mw = o.matrix_world.copy()
+    for v in o.data.vertices:
+        k = kd.find(mw @ v.co)[1]
+        for g in src.data.vertices[k].groups:
+            if nm[g.group] in bones and g.weight > 0.01: (o.vertex_groups.get(nm[g.group]) or o.vertex_groups.new(name=nm[g.group])).add([v.index], g.weight, 'REPLACE')
+    o.parent = X.rig; o.parent_type = 'OBJECT'; o.matrix_world = mw
+    ms = next(m for m in src.modifiers if m.type == 'ARMATURE'); m = o.modifiers.new('arm', 'ARMATURE'); m.object = X.rig; m.use_deform_preserve_volume = ms.use_deform_preserve_volume
 
 
 def top_mesh(): return next(o for o in X.P['meshes'] if any(k in o.name.lower() for k in ('sweater', 'shirt', 'top', 'tee', 'casualsuit')) and gsum(o, ('spine01',), None))
 
 
-def surfs(p, d):
+def surfs(p, d, only=None):
     """nearest hit on any clothes / body mesh, coming from outside along d"""
     best = None
-    for o in X.P['meshes'] + [X.P['body']]:
+    for o in only or X.P['meshes'] + [X.P['body']]:
         if o.hide_viewport or any(k in o.name.lower() for k in ('hair', 'eye', 'brow', 'lash')): continue
         h = PP.surf(o, p, d)
         if h is not None and (best is None or (h - p).dot(d) < (best - p).dot(d)): best = h
@@ -58,7 +83,10 @@ def ribbon(name, pts, w, hexc, bone):
         row.append([bm.verts.new(p + a * w / 2 + nn * 0.011), bm.verts.new(p - a * w / 2 + nn * 0.011), bm.verts.new(p - a * w / 2 + nn * 0.001), bm.verts.new(p + a * w / 2 + nn * 0.001)])
     for r, q in zip(row, row[1:]):
         for j in range(4): bm.faces.new((r[j], r[(j + 1) % 4], q[(j + 1) % 4], q[j]))
-    bmesh.ops.recalc_face_normals(bm, faces=bm.faces); o = PP.mesh_from_bm(bm, name); PP.prim_mat(o, hexc); PP.bone_parent(o, X.rig, bone); return o
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces); o = PP.mesh_from_bm(bm, name); PP.prim_mat(o, hexc)
+    if bone == 'cloth': skin_like(o, top_mesh())
+    else: PP.bone_parent(o, X.rig, bone)
+    return o
 
 
 ARM = ('lowerarm', 'wrist', 'metacarpal')
@@ -76,21 +104,31 @@ def w_splint():
 
 
 WEAR['splint'] = w_splint
-WEAR['wristbrace'] = lambda: (shell('wb', ARM, 'R', 0.009, '#33373F', test=along('lowerarm01.R', 'wrist.R', 0.62, 1.32)), shell('wbs', ARM, 'R', 0.013, '#8D96A5', test=along('lowerarm01.R', 'wrist.R', 0.78, 0.90)))
+WEAR['wristbrace'] = lambda: (shell('wb', ARM, 'R', 0.009, '#33373F', test=along('lowerarm01.R', 'wrist.R', 0.62, 1.30)), shell('wbs', ARM, 'R', 0.013, '#8D96A5', test=along('lowerarm01.R', 'wrist.R', 0.78, 0.90)))
 WEAR['handbandage'] = lambda: shell('hb', ('wrist', 'metacarpal'), 'R', 0.007, '#F1EFE8')
 WEAR['bandage'] = lambda: shell('fb', ('finger2', 'finger3'), 'L', 0.006, '#F1EFE8')
 WEAR['fingersplint'] = lambda: shell('fs', ('finger2',), 'R', 0.007, '#C9D2DE')
 
 
-def w_leg(s, col, band=None, t0=-0.02):
-    ts = along(f'lowerleg01.{s}', f'foot.{s}', t0, 1.6)
-    shell('leg', ('lowerleg', 'foot', 'toe'), s, 0.016, col, test=ts)
+def w_leg(s, col, band=None, t0=0.02):
+    """The trouser leg is cut off just inside the boot / cast, which is built on the leg itself (the wide trouser leg made a bell)."""
+    a, b = f'lowerleg01.{s}', f'foot.{s}'; ts = along(a, b, t0, 9.0); body = X.P['body']; sx = 1 if s == 'L' else -1
+    shoes = [o for o in X.P['meshes'] if 'shoe' in o.name.lower() or 'boot' in o.name.lower() or 'sneaker' in o.name.lower()]
+    shell('leg', ('lowerleg', 'upperleg02'), s, 0.024, col, test=along(a, b, t0, 1.02), objs=[body], thr=0.3)
+    shell('shoe', ('foot', 'toe', 'lowerleg'), s, 0.010, col, objs=shoes or None)
     if band:
-        for k, t in enumerate((0.42, 0.62, 0.82)): shell(f'legb{k}', ('lowerleg', 'foot'), s, 0.022, band, test=along(f'lowerleg01.{s}', f'foot.{s}', t - 0.035, t + 0.035))
+        for k, t in enumerate((0.45, 0.63, 0.81)): shell(f'legb{k}', ('lowerleg',), s, 0.030, band, test=along(a, b, t - 0.045, t + 0.045), objs=[body], thr=0.3)
+    for o in X.P['meshes']:
+        if not any(k in o.name.lower() for k in ('casualsuit', 'pants', 'jeans')): continue
+        gi = gsum(o, ('lowerleg', 'foot'), s); bm = bmesh.new(); bm.from_mesh(o.data); bm.verts.ensure_lookup_table()
+        side = {v.index for v in o.data.vertices if (o.matrix_world @ v.co).x * sx > 0 and any(g.group in gi and g.weight > 0.2 for g in v.groups)}
+        vs = [v for v in bm.verts if v.index in side]; es = [e for e in bm.edges if all(v.index in side for v in e.verts)]; fs = [f for f in bm.faces if all(v.index in side for v in f.verts)]
+        co = o.matrix_world.inverted() @ ts.pt(t0 + 0.05); no = (o.matrix_world.to_3x3().transposed() @ ts.d).normalized()
+        bmesh.ops.bisect_plane(bm, geom=vs + es + fs, plane_co=co, plane_no=no, dist=1e-6, clear_outer=True); bm.to_mesh(o.data); bm.free(); log(f'  trouser leg cut on {o.name}')
 
 
 WEAR['legcast'] = lambda: w_leg('R', '#EEF0F3')
-WEAR['boot'] = lambda: w_leg('R', '#3A3F48', '#9AA3B2', t0=0.30)
+WEAR['boot'] = lambda: w_leg('R', '#3A3F48', '#9AA3B2', t0=0.32)
 
 
 def w_neck(lo, hi, off, col, nm):
@@ -127,7 +165,7 @@ def w_clock():
         for k in range(9):
             q = (k / 8 - 0.5) * 0.30; p = a + V((q, 0, q * sg * 0.62)); h = surfs(p + f * 0.4, -f)
             if h is not None: pts.append((h, f))
-        X.wprops.append(ribbon(f'wear.tape{sg}', pts, 0.034, '#B9BFC9', 'spine01'))
+        X.wprops.append(ribbon(f'wear.tape{sg}', pts, 0.034, '#B9BFC9', 'cloth'))
 
 
 WEAR['clock'] = w_clock
@@ -144,38 +182,44 @@ def w_pack(n=1):
         pts = []; ctr = V((sx * 0.088 + sh.x, sh.y, sh.z - 0.045))
         for k in range(17):
             a = math.radians(150 - k * 195 / 16); dr = V((0, -math.cos(a) * -1, math.sin(a)))   # behind the shoulder, over it, down the chest
-            zc = ctr - UP * (0.0 if a > 0 else 0.0); h = surfs(zc + dr * 0.45, -dr)
+            zc = ctr - UP * (0.0 if a > 0 else 0.0); h = surfs(zc + dr * 0.45, -dr, [top_mesh()])
             if h is not None and (h - zc).length < 0.26: pts.append((h, dr))
         pts2 = []
         f = V((0, -1, 0))
         for k in range(1, 7):
-            p = V((sh.x + sx * (0.088 + 0.045 * k / 6), 0, pts[-1][0].z - 0.026 * k)); h = surfs(p + f * 0.45, -f)
+            p = V((sh.x + sx * (0.088 + 0.045 * k / 6), 0, pts[-1][0].z - 0.026 * k)); h = surfs(p + f * 0.45, -f, [top_mesh()])
             if h is not None: pts2.append((h, f))
-        ribbon(f'wear.strap{sx}', pts + pts2, 0.042, '#7E2A1C' if n == 1 else '#22548C', 'spine01')
+        ribbon(f'wear.strap{sx}', pts + pts2, 0.042, '#7E2A1C' if n == 1 else '#22548C', 'cloth')
 
 
 WEAR['backpack'] = lambda: w_pack(1); WEAR['backpacks2'] = lambda: w_pack(2)
 
 
 # ---- sling: the left forearm lies across the belly in a cloth trough, a strap runs to the neck
-WEAR['sling'] = lambda: shell('sling', ('lowerarm', 'wrist', 'metacarpal'), 'L', 0.021, '#3E62AE', thr=0.45)
+WEAR['sling'] = lambda: shell('sling', ('lowerarm', 'wrist'), 'L', 0.021, '#3E62AE', thr=0.45)
+
+
+def torso_axes():
+    ut = (wb('neck01') - wb('spine04')).normalized(); f = (X.F - ut * X.F.dot(ut)).normalized(); return ut, f
 
 
 def wp_sling():
-    ch = wb('spine03'); p = ch + X.F * (X.belly_fwd + 0.055) + UP * 0.045 - X.Lf * 0.045; fd = (-X.Lf * 0.93 + X.F * 0.10 + UP * 0.28).normalized()
-    ik('L', palm_to_wrist(p, fd), 1.0, fd, -X.F, pole=wb('upperarm01.L') + X.Lf * 0.22 - UP * 0.35 - X.F * 0.05); fing('L', base=16, live=1.5)
+    ut, f = torso_axes(); bed = X.base == 'bedsit'; ch = wb('spine03')
+    p = ch + f * (X.belly_fwd + (0.075 if bed else 0.055)) + ut * (0.10 if bed else 0.045) - X.Lf * 0.045; fd = (-X.Lf * 0.93 + f * 0.10 + ut * 0.28).normalized()
+    ik('L', palm_to_wrist(p, fd), 1.0, fd, -f, pole=wb('upperarm01.L') + X.Lf * 0.22 - ut * 0.35 - f * 0.05); fing('L', base=16, live=1.5)
 
 
 WPOSE['sling'] = wp_sling
 
 
 def wl_sling():
-    out = []; F = X.F; nk = wb('neck01')
-    for nm, a, b in (('a', wb('wrist.L') - X.Lf * 0.01, nk - X.Lf * 0.062 + UP * 0.02), ('b', wb('lowerarm01.L') + F * 0.03, nk + X.Lf * 0.062 + UP * 0.02)):
-        pts = []
-        for k in range(13):
-            q = a.lerp(b, 0.04 + 0.96 * k / 12); h = surfs(q + F * 0.45, -F); 
-            if h is not None: pts.append((h + F * 0.002, F))
+    out = []; ut, f = torso_axes(); nk = wb('neck01'); tp = [top_mesh()]
+    for nm, a, b in (('a', wb('wrist.L') - X.Lf * 0.01, nk - X.Lf * 0.066), ('b', wb('lowerarm01.L') + f * 0.03, nk + X.Lf * 0.066)):
+        fa = a.dot(f) + 0.03; pts = []
+        for k in range(15):
+            t = 0.03 + 0.95 * k / 14; q = a.lerp(b, t); h = surfs(q + f * 0.45, -f, tp)
+            if h is None: continue
+            d = max(h.dot(f), lerp(fa, nk.dot(f) + 0.05, min(1.0, t * 1.4)) if t < 0.7 else -9); pts.append((h + f * (d - h.dot(f) + 0.003), f))   # hangs free from the arm, then lies on the chest
         out.append(ribbon(f'wear.slstrap{nm}', pts, 0.036, '#3E62AE', 'spine01'))
     return out
 
