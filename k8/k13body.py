@@ -1,0 +1,167 @@
+# K13 (2026-12-22): the SLIM-ARM body, opt-in (k10.py -- body=k13 part=<clip id>; without body= nothing here runs and every clip renders as before).
+# What it changes, all as parameters (key=value after --):
+#   arm=0.74      sleeve / upper-arm radius (forearm eases back to 1 at the wrist, so cuff and hand still join)
+#   shdist=0.6    MakeHuman target measure-shoulder-dist-decr (narrower shoulder joints; rig and clothes refit)
+#   level=1       both shoulder joints at the same height under the neck, `drop` metres lower than the rest pose
+#   twist=14      degrees the chest turns from the 3/4 view toward the camera (hips and legs keep the clip's angle)
+#   polein=1      elbows close to the ribs (the IK pole's outward part is cut)
+# body=probe = the OLD body, but with the same region pass + arm measurements (for before / after numbers).
+# Region pass: r_<id>_####.png, 8 bit raw: R = region id * 20, G = depth ((z - ZN) / ZR). ids: 1 torso cloth, 2 right sleeve/arm, 3 left, 4 right hand, 5 left hand, 6 head/neck, 7 legs, 8 shoes, 9 props.
+import bpy, math, os
+from mathutils import Vector as V
+import people as PP
+import k8lib as K
+from k8lib import log, ARGS
+
+MODE = ARGS.get('body', ''); ON = MODE == 'k13'; REG = MODE in ('k13', 'probe')
+ZN, ZR = 3.95, 1.02
+F = lambda k, d: float(ARGS.get(k, d))
+ss = lambda x: (lambda u: u * u * (3 - 2 * u))(max(0.0, min(1.0, x)))
+# per act: extra chest twist (deg toward the camera), degrees of forward lean taken away
+ACT = {'clutch_stomach': (F('twist', 14), F('unlean', 8)), 'eat': (F('twist_eat', 12), F('unlean_eat', 0)), 'sit': (12, 0)}
+
+
+def targets():
+    return [('measure-shoulder-dist-decr', F('shdist', 0.6))] if ON and F('shdist', 0.6) > 0 else []
+
+
+ARMG = ('upperarm', 'lowerarm'); HANDG = ('wrist', 'finger', 'metacarpal')
+
+
+def weights(o, side, keys):
+    ix = {g.index for g in o.vertex_groups if g.name.endswith('.' + side) and any(k in g.name.lower() for k in keys)}
+    return [sum(g.weight for g in v.groups if g.group in ix) for v in o.data.vertices]
+
+
+def slim(P):
+    """Scale the arm cloth (and bare arms) toward the arm's bone line, in the rest shape: every shape key moves by the same offset, so targets and skinning stay as they are."""
+    if not ON: return
+    rig, body = P['rig'], P['body']; rs = PP.RS(rig); k0 = F('arm', 0.74); ke = F('elbow', k0 + 0.04); kf = F('fore', 0.86)
+    for o in [body] + [m for m in P['meshes'] if K.mpfb()['OS'].get_object_type(m) == 'Clothes']:
+        if any(k in o.name.lower() for k in ('shoe', 'boot', 'glasses')): continue
+        co = PP.rest_coords(o) if o == body else [v.co.copy() for v in o.data.vertices]
+        if len(co) != len(o.data.vertices): log('  slim: vertex count differs, skipped', o.name); continue
+        mw = o.matrix_world; mi = mw.inverted(); ri = rig.matrix_world; off = {}; r0 = []; r1 = []
+        for s in 'LR':
+            wa = weights(o, s, ARMG); S, E, W = (ri @ rs[f'upperarm01.{s}'][1], ri @ rs[f'lowerarm01.{s}'][1], ri @ rs[f'wrist.{s}'][1])
+            for i, w in enumerate(wa):
+                if w < 0.02: continue
+                p = mw @ co[i]; best = None
+                for a, b, base in ((S, E, 0.0), (E, W, 1.0)):
+                    d = b - a; t = max(0.0, min(1.0, (p - a).dot(d) / d.length_squared)); q = a + d * t; r = (p - q).length
+                    if best is None or r < best[0]: best = (r, base + t, q)
+                r, t, q = best
+                if t < 1: k = 1 + (k0 - 1) * ss((t + 0.12) / 0.34) if t < 0.5 else k0 + (ke - k0) * ss((t - 0.5) / 0.5)
+                else: k = ke + (kf - ke) * ss((t - 1) / 0.5) if t < 1.5 else kf + (1 - kf) * ss((t - 1.5) / 0.4)
+                k = 1 + (k - 1) * ss(w / 0.8)
+                off[i] = mi @ (q + (p - q) * k) - co[i]
+                if 0.4 < t < 0.6 and w > 0.8: r0.append(r); r1.append(r * k)
+        if not off: continue
+        blocks = [kb.data for kb in o.data.shape_keys.key_blocks] if o.data.shape_keys else [o.data.vertices]
+        for d in blocks:
+            for i, q in off.items(): d[i].co = d[i].co + q
+        log(f'  slim {o.name}: {len(off)} verts, mid upper arm radius {sum(r0) / max(1, len(r0)) * 100:.1f} -> {sum(r1) / max(1, len(r1)) * 100:.1f} cm')
+
+
+def pre(X, rotw):
+    """Small pose corrections on top of the motion, before the act's own IK (so hands still reach their targets)."""
+    if not ON: return
+    rig = X.rig; UP = V((0, 0, 1)); tw, un = ACT.get(X.c['act'], (F('twist_all', 0), 0))
+    if X.c['angle'] != '34': tw = 0
+    if tw:   # X.want turns the body to screen right (+z rotation); the chest turns back toward the camera
+        for n, k in (('spine04', 0.3), ('spine03', 0.35), ('spine01', 0.35)): rotw(n, UP, -tw * k)
+    if un:
+        for n, k in (('spine03', 0.6), ('spine01', 0.4)): rotw(n, X.Lf, -un * k)
+    if F('level', 1):
+        w = lambda n, tail=False: PP.world_bone(rig, n, tail); rs = PP.RS(rig); nz = rs['neck01'][1].z
+        up = (w('neck01') - w('spine01')).normalized(); L, R = w('upperarm01.L'), w('upperarm01.R'); ax = (L - R); ax.z = 0; ax.normalize(); fw = ax.cross(UP) * -1
+        for s, sx in (('L', 1), ('R', -1)):
+            want = w('neck01').z + (rs[f'upperarm01.{s}'][1].z - nz) - F('drop', 0.015); c, sh = w(f'clavicle.{s}'), w(f'upperarm01.{s}'); l = (sh - c); hl = math.hypot(l.x, l.y)
+            a = math.degrees(math.atan2(want - c.z, hl) - math.atan2(l.z, hl)); a = max(-16, min(16, a))
+            axis = V((l.x, l.y, 0)).normalized().cross(UP); rotw(f'clavicle.{s}', axis, a)
+            if getattr(X, 'k13log', 0) < 2: X.k13log = getattr(X, 'k13log', 0) + 1; log(f'  shoulder {s}: {sh.z:.3f} -> want {want:.3f}, clavicle {a:.1f} deg, now {w(f"upperarm01.{s}").z:.3f}')
+
+
+def pole(X, s, S0, p):
+    """Elbow in: keep the pole's back / down parts, cut what points away from the body."""
+    if not ON or not F('polein', 1): return p
+    sx = 1 if s == 'L' else -1; d = p - S0; o = d.dot(X.Lf) * sx
+    if o > 0: d -= X.Lf * sx * o * (1 - F('out', 0.15))
+    return S0 + d
+
+
+# ------------------------------------------------------------------ region pass
+def paint(P, extra=()):
+    """Face attribute 'rg' (region id) on every mesh of the person."""
+    if not REG: return
+    OS = K.mpfb()['OS']; body = P['body']
+    def put(o, ids):
+        at = o.data.attributes.get('rg') or o.data.attributes.new('rg', 'FLOAT', 'FACE'); at.data.foreach_set('value', [float(i) for i in ids])
+    for o in bpy.data.objects:
+        if o.type != 'MESH' or not len(o.data.polygons): continue
+        nm = o.name.lower(); n = len(o.data.polygons)
+        if o in extra or nm.startswith('prop'): put(o, [9] * n); continue
+        if o == body or (o in P['meshes'] and OS.get_object_type(o) == 'Clothes' and not any(k in nm for k in ('shoe', 'boot', 'glasses'))):
+            wr = {(s, t): weights(o, s, g) for s in 'LR' for t, g in (('a', ARMG), ('h', HANDG))}; ids = []
+            legs = any(k in nm for k in ('pants', 'casualsuit')) and o != body
+            for p in o.data.polygons:
+                m = lambda key: sum(wr[key][i] for i in p.vertices) / len(p.vertices)
+                if m(('R', 'h')) > 0.5: ids.append(4 if o == body else 2)
+                elif m(('L', 'h')) > 0.5: ids.append(5 if o == body else 3)
+                elif m(('R', 'a')) > 0.5: ids.append(2)
+                elif m(('L', 'a')) > 0.5: ids.append(3)
+                else: ids.append(6 if o == body else 7 if legs else 1)
+            put(o, ids)
+        elif 'shoe' in nm or 'boot' in nm or 'flats' in nm: put(o, [8] * n)
+        else: put(o, [6] * n)
+
+
+_M = {}
+
+
+def mat():
+    if 'm' in _M: return _M['m']
+    mt = bpy.data.materials.new('k13_region'); mt.use_nodes = True; nt = mt.node_tree; nt.nodes.clear(); N = nt.nodes.new; L = nt.links.new
+    at = N('ShaderNodeAttribute'); at.attribute_name = 'rg'; cd = N('ShaderNodeCameraData')
+    m1 = N('ShaderNodeMath'); m1.operation = 'MULTIPLY'; m1.inputs[1].default_value = 20 / 255; L(at.outputs['Fac'], m1.inputs[0])
+    m2 = N('ShaderNodeMath'); m2.operation = 'SUBTRACT'; m2.inputs[1].default_value = ZN; L(cd.outputs['View Z Depth'], m2.inputs[0])
+    m3 = N('ShaderNodeMath'); m3.operation = 'DIVIDE'; m3.inputs[1].default_value = ZR; m3.use_clamp = True; L(m2.outputs[0], m3.inputs[0])
+    cb = N('ShaderNodeCombineColor'); L(m1.outputs[0], cb.inputs[0]); L(m3.outputs[0], cb.inputs[1])
+    em = N('ShaderNodeEmission'); L(cb.outputs[0], em.inputs[0]); out = N('ShaderNodeOutputMaterial'); L(em.outputs[0], out.inputs[0])
+    _M['m'] = mt; return mt
+
+
+def regions(path):
+    if not REG: return
+    sc = bpy.context.scene; vl = sc.view_layers[0]
+    old = (sc.use_nodes, sc.render.use_freestyle, sc.view_settings.view_transform, sc.cycles.samples, sc.cycles.pixel_filter_width, sc.render.dither_intensity, vl.material_override)
+    sc.use_nodes = False; sc.render.use_freestyle = False; sc.view_settings.view_transform = 'Raw'; sc.cycles.samples = 1; sc.cycles.pixel_filter_width = 0.01; sc.render.dither_intensity = 0; vl.material_override = mat()
+    try: K.render(path)
+    finally: sc.use_nodes, sc.render.use_freestyle, sc.view_settings.view_transform, sc.cycles.samples, sc.cycles.pixel_filter_width, sc.render.dither_intensity, vl.material_override = old
+
+
+# ------------------------------------------------------------------ measurements on the posed cloth
+def arms(X, proj):
+    """Projected joints + the sleeve's real and on-screen thickness at the middle of each upper arm and forearm (posed, evaluated cloth)."""
+    P, rig = X.P, X.rig; out = {}; w = lambda n: PP.world_bone(rig, n)
+    out['neck'] = [round(v, 1) for v in proj(w('neck01'))]
+    for s in 'LR': out[s] = [[round(v, 1) for v in proj(w(n))] for n in (f'clavicle.{s}', f'upperarm01.{s}', f'lowerarm01.{s}', f'wrist.{s}')]
+    return out
+
+
+def thick(X, proj, tag):
+    P, rig = X.P, X.rig; w = lambda n: PP.world_bone(rig, n); dg = bpy.context.evaluated_depsgraph_get()
+    top = next((o for o in P['meshes'] if any(k in o.name.lower() for k in ('sweater', 't-shirt', 'suit_with'))), None)
+    if top is None: return
+    ev = top.evaluated_get(dg); me = ev.to_mesh(); co = [ev.matrix_world @ v.co for v in me.vertices]; g = {s: {q.index for q in top.vertex_groups if q.name.endswith('.' + s) and any(k in q.name.lower() for k in ARMG)} for s in 'LR'}
+    wt = {s: [sum(q.weight for q in v.groups if q.group in g[s]) for v in me.vertices] for s in 'LR'}; ev.to_mesh_clear(); r = []
+    for s in 'LR':
+        S, E, W = w(f'upperarm01.{s}'), w(f'lowerarm01.{s}'), w(f'wrist.{s}'); bend = 180 - math.degrees((S - E).angle(W - E))
+        for nm, a, b in (('upper', S, E), ('fore', E, W)):
+            d = b - a; pa, pb = V((*proj(a), 0)), V((*proj(b), 0)); u = (pb - pa).normalized(); n = V((-u.y, u.x, 0)); rad = []; scr = []
+            for p, wq in zip(co, wt[s]):
+                t = (p - a).dot(d) / d.length_squared
+                if wq < 0.7 or not 0.42 < t < 0.58: continue
+                rad.append((p - a - d * t).length); q = V((*proj(p), 0)); scr.append((q - pa).dot(n))
+            if rad: r.append(f'{s} {nm}: radius mean {100 * sum(rad) / len(rad):.1f} max {100 * max(rad):.1f} cm, on screen {max(scr) - min(scr):.0f} px, bone {(pb - pa).length:.0f} px, elbow bend {bend:.0f}')
+    log(f'THICK {tag} | ' + ' | '.join(r))

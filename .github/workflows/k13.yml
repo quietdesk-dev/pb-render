@@ -1,0 +1,127 @@
+name: k13
+run-name: k13 ${{ inputs.script }} ${{ inputs.tag }}
+# K13 (2026-12-22): = k8.yml, but the artifact holds ONLY an AES-256 encrypted tar (out.tar.enc) + its session key wrapped twice
+# (key.rsa for the laptop's private key, key.k8 for the K8_MX_KEY secret, so k13short.yml can open it). No frame or anchor file leaves the runner unencrypted.
+# K8 (2026-12-21): toon-3D people STILLS in Blender 4.5 (Cycles CPU, transparent PNG), MakeHuman/MPFB2 bodies (CC0 output).
+# K8b: Mixamo clips are stored ONLY encrypted (k8/mx/mx.tar.enc, AES-256 + PBKDF2). The key is the K8_MX_KEY secret, given only to
+# the decrypt step; clips are decrypted to $RUNNER_TEMP/mx (never out/, never cached) and deleted after Blender. Artifacts = rendered PNGs only.
+#   gh workflow run k8.yml -R yaruch-beep/pb-render -f script=k8/k8.py -f args="res=0.5" -f matrix='["hero","doctor"]' -f tag=t1
+# Each matrix entry = one job; the script gets part=<entry>. Artifact k8-<tag>-<n>-<run id>: out/ (PNGs, logs, timings).
+on:
+  workflow_dispatch:
+    inputs:
+      script: { description: "python file run inside Blender", required: true, default: k8/probe.py }
+      args: { description: "key=value args after --", required: false, default: "" }
+      matrix: { description: 'JSON list of parts, one job each', required: false, default: '["all"]' }
+      tag: { description: "artifact tag", required: false, default: run }
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.matrix) }}
+    env:
+      BL_VER: "4.5.16"
+      MPFB_VER: "2.0.18"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: k8
+      - name: Cache Blender
+        id: blcache
+        uses: actions/cache@v4
+        with:
+          path: ~/blender
+          key: blender-${{ env.BL_VER }}-linux-x64-v1
+      - name: Get Blender (blender.org)
+        if: steps.blcache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/blender
+          URL="https://download.blender.org/release/Blender4.5/blender-${BL_VER}-linux-x64.tar.xz"
+          if ! curl -sSfL -o /tmp/bl.tar.xz "$URL"; then
+            V=$(curl -sSL https://download.blender.org/release/Blender4.5/ | grep -o 'blender-4\.5\.[0-9]*-linux-x64\.tar\.xz' | sort -V | tail -1)
+            echo "fallback $V"; curl -sSfL -o /tmp/bl.tar.xz "https://download.blender.org/release/Blender4.5/$V"
+          fi
+          tar -xJf /tmp/bl.tar.xz -C ~/blender --strip-components=1
+          rm /tmp/bl.tar.xz
+      - name: Cache MakeHuman packs (CC0) + MPFB
+        id: mhcache
+        uses: actions/cache@v4
+        with:
+          path: ~/mh
+          key: mh-mpfb-${{ env.MPFB_VER }}-cc0packs-v1
+      - name: Get MPFB + CC0 asset packs
+        if: steps.mhcache.outputs.cache-hit != 'true'
+        run: |
+          set -uo pipefail
+          mkdir -p ~/mh/packs
+          curl -sSfL -o /tmp/mpfb.tgz "https://github.com/makehumancommunity/mpfb2/archive/refs/tags/v${MPFB_VER}.tar.gz"
+          mkdir -p /tmp/mpfbsrc && tar -xzf /tmp/mpfb.tgz -C /tmp/mpfbsrc --strip-components=1
+          (cd /tmp/mpfbsrc/src/mpfb && zip -qr ~/mh/mpfb.zip .)
+          for P in makehuman_system_assets shirts01 suits01 suits02 suits05 pants01 shoes01 glasses01 hair01; do
+            for H in files files2; do
+              curl -sSfL --retry 2 -o ~/mh/packs/${P}_cc0.zip "https://$H.makehumancommunity.org/asset_packs/$P/${P}_cc0.zip" && break
+            done
+            ls -la ~/mh/packs/${P}_cc0.zip || echo "::warning::pack $P missing"
+          done
+      - name: Libs + install MPFB
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6 xvfb > /dev/null
+          python3 -m pip install -q --break-system-packages pillow numpy || python3 -m pip install -q pillow numpy
+          ~/blender/blender -b --command extension install-file -r user_default -e ~/mh/mpfb.zip 2>&1 | tail -3
+          nproc; free -m
+      - name: Decrypt motion (K8_MX_KEY secret, only if the pack is present)
+        env:
+          K8_MX_KEY: ${{ secrets.K8_MX_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -f k8/mx/mx.tgz.enc ] && [ -n "${K8_MX_KEY}" ]; then
+            mkdir -p "$RUNNER_TEMP/mx"
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in k8/mx/mx.tgz.enc | tar -xz -C "$RUNNER_TEMP/mx"
+            echo "motion files: $(ls "$RUNNER_TEMP/mx" | wc -l)"
+          elif [ -f k8/mx/mx.tar.enc ] && [ -n "${K8_MX_KEY}" ]; then
+            mkdir -p "$RUNNER_TEMP/mx"
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in k8/mx/mx.tar.enc | tar -x -C "$RUNNER_TEMP/mx"
+            echo "motion files: $(ls "$RUNNER_TEMP/mx" | wc -l)"
+          else
+            echo "no motion pack"
+          fi
+      - name: Blender
+        run: |
+          set -euo pipefail
+          T0=$(date +%s); mkdir -p out
+          MX_DIR="$RUNNER_TEMP/mx" ~/blender/blender -b -noaudio -P "${{ inputs.script }}" -- ${{ inputs.args }} part=${{ matrix.part }} 2>&1 | grep -v -E '^(Fra:|Read |  Time: |  Saved:)' | tee out/bl.log
+          echo "BLENDER_SECONDS=$(( $(date +%s) - T0 ))" | tee -a out/bl.log
+          grep -q "K8_DONE" out/bl.log || { echo "::error::blender failed"; exit 1; }
+      - name: Remove decrypted motion
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/mx"; find out -type f ! -name '*.png' ! -name '*.txt' ! -name '*.log' ! -name '*.json' ! -name '*.jpg' -delete 2>/dev/null || true
+      - name: Post (optional k8/post.py)
+        if: always()
+        run: |
+          [ -f k8/post.py ] && python3 k8/post.py out ${{ matrix.part }} || true
+      - name: Encrypt the output
+        if: always()
+        env:
+          K8_MX_KEY: ${{ secrets.K8_MX_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p enc; umask 077; openssl rand -hex 32 > "$RUNNER_TEMP/sk"
+          tar -c -C out . | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass file:"$RUNNER_TEMP/sk" -out enc/out.tar.enc
+          openssl pkeyutl -encrypt -pubin -inkey k8/k13_pub.pem -pkeyopt rsa_padding_mode:oaep -in "$RUNNER_TEMP/sk" -out enc/key.rsa
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:K8_MX_KEY -in "$RUNNER_TEMP/sk" -out enc/key.k8
+          rm -f "$RUNNER_TEMP/sk"; ls -la enc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: k13-${{ inputs.tag }}-${{ strategy.job-index }}-${{ github.run_id }}
+          path: enc/
+          retention-days: 3
+          if-no-files-found: warn

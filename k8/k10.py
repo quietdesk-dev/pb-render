@@ -10,6 +10,7 @@ import k8lib as K
 import people as PP
 import k8b as B
 import k10specs as SP
+import k13body as K13   # K13: the slim-arm body, opt-in with body=k13 (nothing changes without it)
 from k8lib import log, ARGS
 
 B.LOOK = 'A'
@@ -199,6 +200,7 @@ def bake_pockets(P):
 
 def build_char(code):
     if not PART.startswith('still:') and SP.clip(PART)['act'] == 'laugh': PP.EXTRA_T[:] = [('mouth-angles-up', 1.0), ('mouth-scale-horiz-incr', 0.6)]
+    PP.EXTRA_T.extend(K13.targets())
     P = B.build('hero') if code == 'g' else B.build('doctor') if code == 'dr' else build_new(code)
     if code == 'dr': bake_pockets(P)
     if code == 'g':
@@ -206,6 +208,7 @@ def build_char(code):
     # heads are flat emission, so the smoothed face normals only made false ink lines (cheek / forehead): ink the real shape
     md = P['body'].modifiers.get('facenorm')
     if md: P['body'].modifiers.remove(md); log('  facenorm removed')
+    K13.slim(P); K13.paint(P)
     return P
 
 
@@ -234,6 +237,7 @@ def ik(s, tgt, w=1.0, fdir=None, palm=None, pole=None):
     rig = X.rig; Mi = rig.matrix_world.inverted(); sx = 1 if s == 'L' else -1
     S0 = wb(f'upperarm01.{s}')
     if pole is None: pole = S0 + X.Lf * sx * 0.35 - X.F * 0.3 - UP * 0.25
+    pole = K13.pole(X, s, S0, pole)
     elb = wb(f'lowerarm01.{s}')
     PP.two_bone(rig, *PP.ARM[s], PP.H(rig, f'wrist.{s}').lerp(Mi @ tgt, w), Mi @ elb.lerp(pole, w))
     if fdir is not None:
@@ -421,6 +425,7 @@ def a_clutch_stomach():
     bl = wb('spine04'); df = X.belly_fwd
     pr = bl + X.F * (df + 0.03) - X.Lf * 0.03 + UP * 0.03; fr = (X.Lf + X.F * 0.15 - UP * 0.25).normalized()
     pl = bl + X.F * (df + 0.025) + X.Lf * 0.07 - UP * 0.06; fl = (-X.Lf + X.F * 0.15 + UP * 0.1).normalized()
+    if K13.ON: pr += UP * -K13.F('hdn', 0.05) - X.Lf * K13.F('hside', 0.04); pl += UP * -0.01   # K13: the hand on his own side, a little lower = the elbow stays in
     ik('R', palm_to_wrist(pr, fr), 1.0, fr, -X.F); ik('L', palm_to_wrist(pl, fl), 1.0, fl, -X.F)
     fing('R', base=12, live=2); fing('L', base=16, live=2)
     act([(-9, g_down()), (0.5 * T, g_down() + X.F * 0.6 + UP * 0.4), (0.75 * T, g_down())], w_head=0.6, blinks=(0.3 * T, 0.9 * T), lid=0.35, worry=1.0)
@@ -822,6 +827,7 @@ def solve_frame(t):
     UPD()
     if X.base in ('lie', 'bedsit'): pass
     else: X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
+    if K13.ON: K13.pre(X, rotw)
     ACTS[X.c['act']]()
     if X.c.get('wear') in WPOSE: WPOSE[X.c['wear']]()
 
@@ -1018,6 +1024,7 @@ else:
             if i == 0 and not (-0.1 * X.W < x < 1.1 * X.W and -0.1 * X.H < y < 1.1 * X.H): far.add(nm_)
             ext = [min(ext[0], x), min(ext[1], y), max(ext[2], x), max(ext[3], y)]
         a, prev = anchors_of(i, prev if i else toes_all[1 % len(toes_all)]); A.append(a)
+        if K13.REG: a['arms'] = K13.arms(X, proj)
         if i == 0: org = a['org'] if X.kind == 'feet' else [round(v, 1) for v in proj(X.origin_w)]
     for o in X.props:
         for cc in o.bound_box:
@@ -1042,12 +1049,15 @@ else:
                 d = math.hypot(A[i]['feet'][s][0] - A[i - 1]['feet'][s][0], A[i]['feet'][s][1] - A[i - 1]['feet'][s][1]) / pp0; sl = max(sl, d)
     log(f'CLIP {c["id"]}: {X.N} frames, T {X.T:.2f}s, ppm {pp0:.0f}, border {x1 - x0}x{y1 - y0} at {x0},{y0} of {X.W}x{X.H}, loopFrom {meta["loopFrom"]}, max planted slide {sl * 100:.1f} cm')
     B.meshes(True)
+    if ARGS.get('only'): frames = [int(v) for v in ARGS['only'].split('_')]
     for i in frames[::int(ARGS.get('step', '1'))]:
         B.meshes(False); frame(i / FPS); B.meshes(True)
         for o in B.objs_of(rig):
             if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
         sc.frame_current = i
         TIMES[f'{i:04d}'] = round(K.render(os.path.join(K.OUT, f'{c["id"]}_{i:04d}.png')), 2)
+        if K13.REG: K13.regions(os.path.join(K.OUT, f'r_{c["id"]}_{i:04d}.png'))
+        if K13.REG and i % 12 == 0 or ARGS.get('only'): K13.thick(X, proj, f'{c["id"]} {i}')
 json.dump(TIMES, open(os.path.join(K.OUT, f'times_{c["id"]}.json'), 'w'), indent=0)
 v = list(TIMES.values()); log('TIMES n=%d mean=%.1fs' % (len(v), sum(v) / max(1, len(v))))
 K.done()
