@@ -34,12 +34,12 @@ const ANG = ['car_s', 'car_d', 'car_v', 'street_c', 'street_b', 'street_w', 'str
 const X = await S0('s330-swerved-for-a-squirrel', ANG);
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
 HTMLImageElement.prototype.decode = async () => {};
-const K = { drive: 's_drive_side_k13', front: 's_drive_front_k13', yank: 's_yank_front_k13', heads: 's_hands_head_front_k13', hold: 's_hold_hand_34_k13', sit: 's_sit_34_k13', stand: 's_stand_34_k13', up: 'm_hold_up_front_k13', phone: 'g_phone_call_34_k13', run: 't_run_side_k13', doc: 'dr_doc_treat_34', xray: 'dr_hold_up_front_k13' };
+const K = { drive: 's_drive_side_k13', front: 's_drive_front_k13', yank: 's_yank_front_k13', heads: 's_hands_head_front_k13', hold: 's_hold_hand_34_k13', sit: 's_sit_34_k13', stand: 's_stand_34_k13', up: 's_hold_up_front_k13', phone: 't_phone_call_34_k13', run: 't_run_side_k13', doc: 'dr_doc_treat_34', xray: 'dr_hold_up_front_k13' };
 const C = await useClips(X, [...new Set(Object.values(K))]), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY }), REG = (id) => !!C.meta(id).region;
 CAST.girl = { ...REAL_CAST.girlC, kind: 'tee', top: '#FF4D9D', pants: '#2F3A6A' };
 CAST.nbr = { ...REAL_CAST.oldA, hair: 'bald', top: '#2FA36B', pants: '#6A5A48' };
 CAST.doc = { ...REAL_CAST.docA };
-const SK = CAST.girl.skin, HK = 1.55;
+const PLATE = 'NUTZ 4U', SK = CAST.girl.skin, HK = 1.55;
 // ---------- small helpers ----------
 const rng = (s) => () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
 const back = (u) => { const x = cl(u) - 1; return 1 + 2.4 * x * x * x + 1.4 * x * x; }, popAt = (t, at, len = 0.3) => (t < at ? 0 : back((t - at) / len)), out3 = (u) => 1 - Math.pow(1 - cl(u), 3), mod = (a, n) => ((a % n) + n) % n;
@@ -146,7 +146,7 @@ function carFront(g, o = {}) { const B = CARC, k = o.crush || 0, lw = 0.024, st 
   const z = k; rpoly(g, [[-0.94, -0.3, 0.1], [-0.96, -0.78, 0.12], [-0.8, -1.06, 0.1], [0.8, -1.06 + 0.1 * z, 0.1], [0.96, -0.78 + 0.14 * z, 0.12], [0.9, -0.3, 0.1]], 0.1, B.body, lw); poly(g, z ? [[-0.76, -1.02], [-0.3, -1.3], [-0.12, -1.06], [0.18, -1.22], [0.74, -0.92], [0.7, -0.84], [-0.84, -0.86]] : [[-0.78, -1.035], [0.78, -1.035], [0.86, -0.86], [-0.86, -0.86]], B.lite, z ? lw * 0.8 : 0); g.strokeStyle = 'rgba(6,14,70,0.7)'; g.lineWidth = lw * 0.7; g.beginPath(); g.moveTo(-0.3, -1.03); g.lineTo(-0.38, -0.82); g.moveTo(0.3, -1.03); g.lineTo(0.38, -0.82); g.stroke();
   rr(g, -0.46, -0.76 + 0.05 * z, 0.92, 0.22, 0.06, '#10122E', lw * 0.8); g.strokeStyle = '#8C94AE'; g.lineWidth = 0.02; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-0.42, -0.72 + i * 0.05 + 0.05 * z); g.lineTo(0.42, -0.72 + i * 0.05 + (z ? 0.09 * sin(i * 3) : 0) + 0.02 * z); g.stroke(); }
   for (const s of [-1, 1]) { const br = z && s > 0; rpoly(g, [[s * 0.52, -0.8], [s * 0.88, -0.76], [s * 0.88, -0.56], [s * 0.54, -0.56]], 0.06, br ? '#161726' : '#FFF3B8', lw * 0.8); if (br) { line(g, [[0.62, -0.74], [0.7, -0.64], [0.78, -0.7]], 0.012, '#DDF3FF'); } else el(g, s * 0.7, -0.68, 0.07, 0.07, 0, '#FFFFFF'); }
-  if (!o.noBumper) IN(g, -0.95, -0.42, 1, o.bump || 0, (q) => { rr(q, -0.03, -0.09, 1.96, 0.18, 0.07, B.trim, lw); rr(q, 0.72, -0.075, 0.46, 0.15, 0.02, '#FFFFFF', lw * 0.6); q.save(); q.scale(0.01, 0.01); fitText(q, o.plateTxt || 'NUTZ 4U', 95, 0.5, 40, 12, { col: '#1C3FB0' }); q.restore(); }); g.restore(); }
+  if (!o.noBumper) IN(g, -0.95, -0.42, 1, o.bump || 0, (q) => { rr(q, -0.03, -0.09, 1.96, 0.18, 0.07, B.trim, lw); rr(q, 0.72, -0.075, 0.46, 0.15, 0.02, '#FFFFFF', lw * 0.6); q.save(); q.scale(0.01, 0.01); fitText(q, o.plateTxt || PLATE, 95, 0.5, 40, 12, { col: '#1C3FB0' }); q.restore(); }); g.restore(); }
 // from above, nose UP
 function carTop(g, o = {}) { const B = CARC, lw = 0.026; g.fillStyle = 'rgba(6,8,40,0.35)'; g.beginPath(); g.roundRect(-0.8, -2.0, 1.9, 4.3, 0.4); g.fill(); for (const s of [-1, 1]) { IN(g, s * 0.86, -1.3, 1, o.steer || 0, (q) => rr(q, -0.1, -0.33, 0.2, 0.66, 0.06, '#17171F', lw)); rr(g, s * 0.86 - 0.1, 0.97, 0.2, 0.66, 0.06, '#17171F', lw); }
   rpoly(g, [[-0.82, 2.06, 0.25], [-0.9, 0.6, 0.3], [-0.88, -1.5, 0.3], [-0.62, -2.08, 0.35], [0.62, -2.08, 0.35], [0.88, -1.5, 0.3], [0.9, 0.6, 0.3], [0.82, 2.06, 0.25]], 0.3, B.body, lw); poly(g, [[-0.5, -1.95], [0.5, -1.95], [0.6, -0.95], [-0.6, -0.95]], B.lite); g.strokeStyle = 'rgba(6,14,70,0.7)'; g.lineWidth = lw * 0.7; g.beginPath(); g.moveTo(-0.42, -1.95); g.lineTo(-0.5, -0.95); g.moveTo(0.42, -1.95); g.lineTo(0.5, -0.95); g.stroke();
@@ -234,8 +234,9 @@ export default function spec() {
   const none = () => C.fore([], []), GD = CAST.girl;
   // a clip driver inside a drawn car: car-local millimetres; head at (x, y) metres
   const seat = (clip, t0, x, y, o = {}) => bust('car_v', 'me', clip, t0, x * 1000, y * 1000, o.pp || 1000, o);
-  const driver = (wh, W) => (t) => (z) => { z.save(); z.scale(0.001, 0.001); wh.back(z, 0, VW, t); W.draw(z, 0, VW, t); z.restore(); };
-  const frontWheel = (o = {}) => HOLD.wheel({ hub: [330, -985], a: 170, b: 170, lean: 0, post: [330, -880], w: 34, lw: 11, R: PI - 0.5, L: 0.5, ppm: 1000, solid: {}, ...o });
+  const driver = (wh, W) => (t) => (z) => { z.save(); z.scale(0.001, 0.001); wh.back(z, 0, VW, t); W.draw(z, 0, VW, t); if (wh && wh.fist) wh.fist(z, t); z.restore(); };
+  // through the windshield: the wheel sits where her own hands are (below the sill); the part of the rim we see carries her two fists
+  const frontWheel = (o = {}) => { const W = HOLD.wheel({ hub: [330, -880], a: 190, b: 190, lean: 0, post: [330, -780], w: 34, lw: 11, R: PI - 0.2, L: 0.2, ppm: 1000, solid: {}, ...o }), st = o.steer || (() => 0); return { ...W, fist: (g, t) => { for (const s of [-1, 1]) { const [x, y] = W.rim((s < 0 ? PI - 0.98 : 0.98) + st(t), t); fistP(g, x, y, s * 0.6 - st(t), 88, SK); } } }; };
   const sideWheel = (o = {}) => HOLD.wheel({ hub: [250, -1010], a: 150, b: 46, lean: 0.33, post: [560, -940], w: 28, lw: 9, ppm: 1000, ...o });
   const wearH = (P, c, f, wh, clip, o = {}) => wear(P, c, f, REG(clip) ? { hold: wh.hold, ...o } : o);
   // ---------- 1 FRAME 0 : she swerves, a squirrel in front ----------
@@ -319,7 +320,7 @@ export default function spec() {
     X.shot(A, t0, t1, { label: '16 a neighbor runs out', cam: cam(t0, t1, [760, 1640, 0.74], [890, 1650, 0.84]), people: [], so: { under: F((g, t) => puffs(g, 1420, 1000, t, t0 - 2, { n: 7, s: 130, v: 260, life: 2, cols: ['#8A8EA2', '#6E7288', '#A6AABA'] })) }, fore: C.fore([wear(P, CAST.nbr, () => ({ ex: 'shocked', mouth: 0.6, mouthO: 1, yaw: 0.95, browUp: 1 }), { k: 1.5 })]) }); }
   // ---------- 17 "and calls nine-one-one." ----------
   { const A = 'street_b', t0 = T[17], t1 = T[18], P = bust(A, 'nbr', K.phone, t0, 700, 1210, 1500, { k: 0.95, mv: par(t0, t1, PA) }); slide(17);
-    X.shot(A, t0, t1, { label: '17 he calls 911', cam: hcam(P, t0, t1, 350, 500, 900, 1.12), people: [], so: { under: F((g, t) => puffs(g, 1350, 1500, t, t0 - 2, { n: 7, s: 150, v: 330, life: 2, cols: ['#8A8EA2', '#6E7288', '#A6AABA'] })) }, fore: C.fore([wear(P, CAST.nbr, (t) => ({ ex: 'scared', mouth: 0.25 + 0.4 * max(0, sin(t * 15)), yaw: 0.6, tilt: 0.05 * sin(t * 8), browUp: 1 }), { k: 1.5, ...(REG(K.phone) ? { hold: callHold(-1) } : {}) })]) });
+    X.shot(A, t0, t1, { label: '17 he calls 911', cam: hcam(P, t0, t1, 350, 500, 900, 1.12), people: [], so: { under: F((g, t) => puffs(g, 1350, 1500, t, t0 - 2, { n: 7, s: 150, v: 330, life: 2, cols: ['#8A8EA2', '#6E7288', '#A6AABA'] })) }, fore: C.fore([wear(P, CAST.nbr, (t) => ({ ex: 'scared', mouth: 0.25 + 0.4 * max(0, sin(t * 15)), yaw: 0.6, tilt: 0.05 * sin(t * 8), browUp: 1 }), { k: 1.5, ...(REG(K.phone) ? { hold: callHold(-1, { x: 25, y: -4 }) } : {}) })]) });
     X.over.push((g, t) => { if (t < t0 || t >= t1) return; const k = popAt(t, w(6, 'calls') - 0.05, 0.25); if (k > 0) card(g, 540, 330, k * 1.15, '911', 'calling' + '.'.repeat(1 + floor(t * 5) % 3), '#2FC463'); }); }
   // ---------- 18 "At the ER, the doctor says" ----------
   { const A = 'clinic_a', t0 = T[18], t1 = T[19], hp = pt(A, 'patHip'), pq = ppm(A, 'patHip'), P = man(A, 'me', K.sit, t0, { at: [hp[0] - 235, hp[1] + 60, pq], k: 0.86 }), m = C.meta(K.doc), hd = m.frames[0], [px, py] = P.handAt(t0 + 0.3, 'L'), s = pq * 0.8 * BODY / m.pxPerM, og = hd.org || m.origin, hh = [(hd.hands.L[0] + hd.hands.R[0]) / 2, (hd.hands.L[1] + hd.hands.R[1]) / 2], D = man(A, 'doc', K.doc, t0, { at: [px + 0.05 * P.M() + (hh[0] - og[0]) * s, py - 10 - (hh[1] - og[1]) * s, pq], k: 0.8, flip: true }); slide(18);
