@@ -136,6 +136,14 @@ def synth(name, sec=None):
         ph = 2 * np.pi * np.cumsum(f) / SR
         x = sum(np.sin(k * ph) / k for k in range(1, 9)) + 0.15 * lp(noise(n), 3)
         return x * np.minimum(1, t / 0.03) * np.exp(-np.maximum(0, t - 0.6) / 0.15)
+    if name == "shatter":   # K14 (VR): glass breaking: a sharp burst + falling tinkles
+        n = int(SR * 0.9); t = np.arange(n) / SR; x = 1.2 * (noise(n) - lp(noise(n), 4)) * env(n, 0.001, 0.05)
+        for d, f in zip(rng.uniform(0.03, 0.6, 26), rng.uniform(2500, 7500, 26)): q = np.maximum(t - d, 0); x = x + np.where(t >= d, 0.5 * np.sin(2 * np.pi * f * q) * np.exp(-q / 0.05), 0)
+        return x * np.exp(-t / 0.45)
+    if name == "splash":    # K14 (VR)
+        n = int(SR * 0.6); t = np.arange(n) / SR; return lp(noise(n), 6) * env(n, 0.01, 0.12) + 0.5 * lp(noise(n), 3) * (rng.random(n) < 0.3) * np.exp(-t / 0.25)
+    if name == "flatline":  # K14 (VR)
+        n = int(SR * 1.3); t = np.arange(n) / SR; return np.sin(2 * np.pi * 880 * t) * np.minimum(1, t / 0.01) * np.minimum(1, (1.3 - t) / 0.05)
     if name == "slurp":
         n = int(SR * 1.2); t = np.arange(n) / SR
         return lp(noise(n), 4) * (0.5 + 0.5 * np.sin(2 * np.pi * 6 * t)) * np.sin(np.pi * t / 1.2)
