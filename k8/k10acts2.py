@@ -32,7 +32,7 @@ def box(name, size, center, normal, long, hexc, bone=None, bev=0.006):
 
 
 # ---------------- standing
-def phone_c(): return hcw() - X.Lf * (X.face_half + 0.024) + X.F * 0.018 - UP * 0.055
+def phone_c(): return hcw() - X.Lf * (X.face_half + 0.024) + X.F * 0.022 - UP * 0.082
 
 
 def a_phone_call():

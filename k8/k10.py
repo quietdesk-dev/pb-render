@@ -134,6 +134,8 @@ def build_new(code):
     for o in P['meshes']:
         if any(k in o.name.lower() for k in P.get('fat', ())):
             dp = o.modifiers.new('fat', 'DISPLACE'); dp.strength = float(P.get('fat_amt', 0.006)); dp.mid_level = 0.0; top = o
+    for o in P['meshes']:
+        if 'wool_pants' in o.name.lower(): dp = o.modifiers.new('pantsfat', 'DISPLACE'); dp.strength = 0.010; dp.mid_level = 0.0   # the bent knee poked through
     unmask_arms(P)
     if top is not None and P.get('longer'): lengthen(P, top, P['longer'])
     if top is not None: tuck_in(P, top)
