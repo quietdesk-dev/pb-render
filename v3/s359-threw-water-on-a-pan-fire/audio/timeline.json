@@ -1,0 +1,672 @@
+{
+ "s359_001": {
+  "start": 0.0,
+  "end": 3.895,
+  "onsets": [],
+  "text": "This guy threw water on a pan fire and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "threw",
+    0.551,
+    0.751
+   ],
+   [
+    "water",
+    0.826,
+    1.101
+   ],
+   [
+    "on",
+    1.126,
+    1.201
+   ],
+   [
+    "a",
+    1.226,
+    1.251
+   ],
+   [
+    "pan",
+    1.301,
+    1.576
+   ],
+   [
+    "fire",
+    1.651,
+    1.976
+   ],
+   [
+    "and",
+    2.026,
+    2.101
+   ],
+   [
+    "almost",
+    2.151,
+    2.48
+   ],
+   [
+    "died.",
+    2.551,
+    2.93
+   ],
+   [
+    "Here's",
+    3.226,
+    3.476
+   ],
+   [
+    "why.",
+    3.551,
+    3.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s359_002": {
+  "start": 3.895,
+  "end": 7.595,
+  "onsets": [],
+  "text": "He's frying fries in a pan of oil, then wanders off to his phone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.251,
+    4.401
+   ],
+   [
+    "frying",
+    4.476,
+    4.851
+   ],
+   [
+    "fries",
+    4.926,
+    5.326
+   ],
+   [
+    "in",
+    5.351,
+    5.401
+   ],
+   [
+    "a",
+    5.426,
+    5.451
+   ],
+   [
+    "pan",
+    5.501,
+    5.701
+   ],
+   [
+    "of",
+    5.726,
+    5.801
+   ],
+   [
+    "oil,",
+    5.876,
+    6.151
+   ],
+   [
+    "then",
+    6.201,
+    6.326
+   ],
+   [
+    "wanders",
+    6.376,
+    6.726
+   ],
+   [
+    "off",
+    6.776,
+    6.951
+   ],
+   [
+    "to",
+    7.001,
+    7.051
+   ],
+   [
+    "his",
+    7.076,
+    7.201
+   ],
+   [
+    "phone.",
+    7.276,
+    7.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s359_003": {
+  "start": 7.595,
+  "end": 10.585,
+  "onsets": [],
+  "text": "The oil gets so hot, it bursts into flames.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.926,
+    8.026
+   ],
+   [
+    "oil",
+    8.101,
+    8.351
+   ],
+   [
+    "gets",
+    8.401,
+    8.601
+   ],
+   [
+    "so",
+    8.651,
+    8.826
+   ],
+   [
+    "hot,",
+    8.901,
+    9.18
+   ],
+   [
+    "it",
+    9.276,
+    9.351
+   ],
+   [
+    "bursts",
+    9.401,
+    9.701
+   ],
+   [
+    "into",
+    9.726,
+    9.901
+   ],
+   [
+    "flames.",
+    9.976,
+    10.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s359_004": {
+  "start": 10.585,
+  "end": 12.835,
+  "onsets": [],
+  "text": "He panics and throws a cup of water on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.926,
+    11.001
+   ],
+   [
+    "panics",
+    11.051,
+    11.426
+   ],
+   [
+    "and",
+    11.476,
+    11.551
+   ],
+   [
+    "throws",
+    11.626,
+    11.901
+   ],
+   [
+    "a",
+    11.926,
+    11.951
+   ],
+   [
+    "cup",
+    12.001,
+    12.151
+   ],
+   [
+    "of",
+    12.176,
+    12.251
+   ],
+   [
+    "water",
+    12.301,
+    12.551
+   ],
+   [
+    "on",
+    12.601,
+    12.726
+   ],
+   [
+    "it.",
+    12.776,
+    12.826
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s359_005": {
+  "start": 12.835,
+  "end": 17.265,
+  "onsets": [],
+  "text": "The water sinks under the oil, turns to steam, and blasts the burning oil up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.226,
+    13.301
+   ],
+   [
+    "water",
+    13.351,
+    13.576
+   ],
+   [
+    "sinks",
+    13.651,
+    13.901
+   ],
+   [
+    "under",
+    13.926,
+    14.051
+   ],
+   [
+    "the",
+    14.076,
+    14.176
+   ],
+   [
+    "oil,",
+    14.251,
+    14.56
+   ],
+   [
+    "turns",
+    14.651,
+    14.951
+   ],
+   [
+    "to",
+    15.001,
+    15.076
+   ],
+   [
+    "steam,",
+    15.151,
+    15.526
+   ],
+   [
+    "and",
+    15.576,
+    15.651
+   ],
+   [
+    "blasts",
+    15.701,
+    16.126
+   ],
+   [
+    "the",
+    16.176,
+    16.226
+   ],
+   [
+    "burning",
+    16.276,
+    16.626
+   ],
+   [
+    "oil",
+    16.676,
+    16.926
+   ],
+   [
+    "up.",
+    16.976,
+    17.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s359_006": {
+  "start": 17.265,
+  "end": 20.845,
+  "onsets": [],
+  "text": "A fireball shoots up, and he stumbles back, his arms burned.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    17.551,
+    17.601
+   ],
+   [
+    "fireball",
+    17.676,
+    18.201
+   ],
+   [
+    "shoots",
+    18.301,
+    18.551
+   ],
+   [
+    "up,",
+    18.601,
+    18.751
+   ],
+   [
+    "and",
+    18.801,
+    18.876
+   ],
+   [
+    "he",
+    18.901,
+    18.976
+   ],
+   [
+    "stumbles",
+    19.026,
+    19.44
+   ],
+   [
+    "back,",
+    19.501,
+    19.751
+   ],
+   [
+    "his",
+    19.801,
+    19.926
+   ],
+   [
+    "arms",
+    20.001,
+    20.326
+   ],
+   [
+    "burned.",
+    20.401,
+    20.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s359_007": {
+  "start": 20.845,
+  "end": 24.565,
+  "onsets": [],
+  "text": "His mom slams a lid on the pan, then calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    21.226,
+    21.376
+   ],
+   [
+    "mom",
+    21.451,
+    21.801
+   ],
+   [
+    "slams",
+    21.876,
+    22.251
+   ],
+   [
+    "a",
+    22.251,
+    22.401
+   ],
+   [
+    "lid",
+    22.401,
+    22.551
+   ],
+   [
+    "on",
+    22.601,
+    22.701
+   ],
+   [
+    "the",
+    22.701,
+    22.751
+   ],
+   [
+    "pan,",
+    22.801,
+    23.101
+   ],
+   [
+    "then",
+    23.151,
+    23.301
+   ],
+   [
+    "calls",
+    23.376,
+    23.701
+   ],
+   [
+    "nine-one-one.",
+    23.776,
+    24.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s359_008": {
+  "start": 24.565,
+  "end": 27.915,
+  "onsets": [],
+  "text": "In the ER, nurses cool and bandage his arms.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    24.926,
+    25.026
+   ],
+   [
+    "the",
+    25.026,
+    25.076
+   ],
+   [
+    "ER,",
+    25.401,
+    25.651
+   ],
+   [
+    "nurses",
+    25.851,
+    26.25
+   ],
+   [
+    "cool",
+    26.326,
+    26.676
+   ],
+   [
+    "and",
+    26.701,
+    26.776
+   ],
+   [
+    "bandage",
+    26.826,
+    27.201
+   ],
+   [
+    "his",
+    27.226,
+    27.351
+   ],
+   [
+    "arms.",
+    27.401,
+    27.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s359_009": {
+  "start": 27.915,
+  "end": 32.34,
+  "onsets": [],
+  "text": "That night, he makes fries in the microwave, and they come out like wet socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    28.251,
+    28.401
+   ],
+   [
+    "night,",
+    28.451,
+    28.64
+   ],
+   [
+    "he",
+    28.776,
+    28.851
+   ],
+   [
+    "makes",
+    28.901,
+    29.126
+   ],
+   [
+    "fries",
+    29.201,
+    29.601
+   ],
+   [
+    "in",
+    29.626,
+    29.701
+   ],
+   [
+    "the",
+    29.701,
+    29.751
+   ],
+   [
+    "microwave,",
+    29.801,
+    30.501
+   ],
+   [
+    "and",
+    30.551,
+    30.626
+   ],
+   [
+    "they",
+    30.651,
+    30.751
+   ],
+   [
+    "come",
+    30.801,
+    30.976
+   ],
+   [
+    "out",
+    31.001,
+    31.201
+   ],
+   [
+    "like",
+    31.251,
+    31.45
+   ],
+   [
+    "wet",
+    31.501,
+    31.676
+   ],
+   [
+    "socks.",
+    31.751,
+    32.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
