@@ -1,0 +1,657 @@
+{
+ "s384_001": {
+  "start": 0.0,
+  "end": 4.435,
+  "onsets": [],
+  "text": "This guy climbed in through a window and instantly regretted it. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.49
+   ],
+   [
+    "climbed",
+    0.551,
+    0.876
+   ],
+   [
+    "in",
+    0.926,
+    1.051
+   ],
+   [
+    "through",
+    1.101,
+    1.276
+   ],
+   [
+    "a",
+    1.326,
+    1.376
+   ],
+   [
+    "window",
+    1.451,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "instantly",
+    2.051,
+    2.526
+   ],
+   [
+    "regretted",
+    2.576,
+    3.001
+   ],
+   [
+    "it.",
+    3.051,
+    3.101
+   ],
+   [
+    "Here's",
+    3.426,
+    3.676
+   ],
+   [
+    "what",
+    3.726,
+    3.851
+   ],
+   [
+    "happened.",
+    3.901,
+    4.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s384_002": {
+  "start": 4.435,
+  "end": 7.835,
+  "onsets": [],
+  "text": "At the end of the school day, he realizes he forgot his house key.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.776,
+    4.826
+   ],
+   [
+    "the",
+    4.851,
+    4.876
+   ],
+   [
+    "end",
+    4.976,
+    5.126
+   ],
+   [
+    "of",
+    5.151,
+    5.226
+   ],
+   [
+    "the",
+    5.226,
+    5.276
+   ],
+   [
+    "school",
+    5.326,
+    5.601
+   ],
+   [
+    "day,",
+    5.651,
+    5.876
+   ],
+   [
+    "he",
+    5.951,
+    6.051
+   ],
+   [
+    "realizes",
+    6.101,
+    6.626
+   ],
+   [
+    "he",
+    6.651,
+    6.726
+   ],
+   [
+    "forgot",
+    6.776,
+    7.101
+   ],
+   [
+    "his",
+    7.126,
+    7.251
+   ],
+   [
+    "house",
+    7.301,
+    7.526
+   ],
+   [
+    "key.",
+    7.601,
+    7.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s384_003": {
+  "start": 7.835,
+  "end": 11.255,
+  "onsets": [],
+  "text": "His mom is at work, so he looks for another way in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    8.176,
+    8.326
+   ],
+   [
+    "mom",
+    8.401,
+    8.751
+   ],
+   [
+    "is",
+    8.801,
+    8.901
+   ],
+   [
+    "at",
+    8.951,
+    9.051
+   ],
+   [
+    "work,",
+    9.126,
+    9.426
+   ],
+   [
+    "so",
+    9.501,
+    9.601
+   ],
+   [
+    "he",
+    9.626,
+    9.701
+   ],
+   [
+    "looks",
+    9.751,
+    9.951
+   ],
+   [
+    "for",
+    10.001,
+    10.101
+   ],
+   [
+    "another",
+    10.151,
+    10.451
+   ],
+   [
+    "way",
+    10.501,
+    10.676
+   ],
+   [
+    "in.",
+    10.726,
+    10.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s384_004": {
+  "start": 11.255,
+  "end": 15.455,
+  "onsets": [],
+  "text": "The tiny bathroom window is open, so he climbs in, headfirst.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.426,
+    11.476
+   ],
+   [
+    "tiny",
+    11.551,
+    11.876
+   ],
+   [
+    "bathroom",
+    11.926,
+    12.376
+   ],
+   [
+    "window",
+    12.426,
+    12.801
+   ],
+   [
+    "is",
+    12.851,
+    12.951
+   ],
+   [
+    "open,",
+    13.001,
+    13.426
+   ],
+   [
+    "so",
+    13.501,
+    13.601
+   ],
+   [
+    "he",
+    13.626,
+    13.701
+   ],
+   [
+    "climbs",
+    13.751,
+    14.101
+   ],
+   [
+    "in,",
+    14.151,
+    14.351
+   ],
+   [
+    "headfirst.",
+    14.426,
+    15.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s384_005": {
+  "start": 15.455,
+  "end": 19.115,
+  "onsets": [],
+  "text": "Halfway through, his hips get stuck, with his legs kicking outside.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Halfway",
+    15.738,
+    16.088
+   ],
+   [
+    "through,",
+    16.163,
+    16.438
+   ],
+   [
+    "his",
+    16.488,
+    16.613
+   ],
+   [
+    "hips",
+    16.663,
+    16.88
+   ],
+   [
+    "get",
+    16.938,
+    17.088
+   ],
+   [
+    "stuck,",
+    17.163,
+    17.463
+   ],
+   [
+    "with",
+    17.513,
+    17.613
+   ],
+   [
+    "his",
+    17.638,
+    17.763
+   ],
+   [
+    "legs",
+    17.838,
+    18.16
+   ],
+   [
+    "kicking",
+    18.213,
+    18.463
+   ],
+   [
+    "outside.",
+    18.513,
+    19.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s384_006": {
+  "start": 19.115,
+  "end": 22.565,
+  "onsets": [],
+  "text": "A neighbor sees his legs hanging out and calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    19.488,
+    19.538
+   ],
+   [
+    "neighbor",
+    19.613,
+    19.963
+   ],
+   [
+    "sees",
+    20.038,
+    20.263
+   ],
+   [
+    "his",
+    20.288,
+    20.413
+   ],
+   [
+    "legs",
+    20.463,
+    20.763
+   ],
+   [
+    "hanging",
+    20.813,
+    21.113
+   ],
+   [
+    "out",
+    21.163,
+    21.363
+   ],
+   [
+    "and",
+    21.388,
+    21.463
+   ],
+   [
+    "calls",
+    21.513,
+    21.788
+   ],
+   [
+    "nine-one-one.",
+    21.863,
+    22.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s384_007": {
+  "start": 22.565,
+  "end": 26.015,
+  "onsets": [],
+  "text": "Firefighters pull the whole window frame out to free him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Firefighters",
+    22.988,
+    23.75
+   ],
+   [
+    "pull",
+    23.813,
+    24.013
+   ],
+   [
+    "the",
+    24.063,
+    24.113
+   ],
+   [
+    "whole",
+    24.163,
+    24.388
+   ],
+   [
+    "window",
+    24.438,
+    24.813
+   ],
+   [
+    "frame",
+    24.888,
+    25.138
+   ],
+   [
+    "out",
+    25.163,
+    25.3
+   ],
+   [
+    "to",
+    25.388,
+    25.463
+   ],
+   [
+    "free",
+    25.538,
+    25.738
+   ],
+   [
+    "him.",
+    25.788,
+    25.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s384_008": {
+  "start": 26.015,
+  "end": 29.415,
+  "onsets": [],
+  "text": "His mom pulls up to three fire trucks at her house.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    26.388,
+    26.538
+   ],
+   [
+    "mom",
+    26.613,
+    26.963
+   ],
+   [
+    "pulls",
+    27.013,
+    27.263
+   ],
+   [
+    "up",
+    27.288,
+    27.438
+   ],
+   [
+    "to",
+    27.488,
+    27.563
+   ],
+   [
+    "three",
+    27.638,
+    27.863
+   ],
+   [
+    "fire",
+    27.938,
+    28.238
+   ],
+   [
+    "trucks",
+    28.288,
+    28.563
+   ],
+   [
+    "at",
+    28.613,
+    28.663
+   ],
+   [
+    "her",
+    28.688,
+    28.763
+   ],
+   [
+    "house.",
+    28.813,
+    29.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s384_009": {
+  "start": 29.415,
+  "end": 32.46,
+  "onsets": [],
+  "text": "And the whole time, the neighbor's dog was licking his feet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    29.613,
+    29.688
+   ],
+   [
+    "the",
+    29.713,
+    29.763
+   ],
+   [
+    "whole",
+    29.813,
+    30.05
+   ],
+   [
+    "time,",
+    30.138,
+    30.53
+   ],
+   [
+    "the",
+    30.638,
+    30.688
+   ],
+   [
+    "neighbor's",
+    30.738,
+    31.113
+   ],
+   [
+    "dog",
+    31.188,
+    31.513
+   ],
+   [
+    "was",
+    31.563,
+    31.688
+   ],
+   [
+    "licking",
+    31.738,
+    31.963
+   ],
+   [
+    "his",
+    31.988,
+    32.113
+   ],
+   [
+    "feet.",
+    32.188,
+    32.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
