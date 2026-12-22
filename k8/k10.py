@@ -853,7 +853,7 @@ def anchors_of(i, prev_toe):
     feet = {}
     for s in 'LR':
         pt = toes[s]; pv = prev_toe.get(s, pt); mv = (pt - pv); mv.z = 0
-        pl = 1 if (pt.z - X.toe_floor < 0.02 and mv.length < 0.01) else 0
+        pl = 1 if (pt.z - X.toe_floor < 0.02 and mv.length < 0.01 and X.c.get('act') not in NOPLANT) else 0
         feet[s] = [round(v, 1) for v in proj(V((pt.x, pt.y, pt.z)))] + [pl]
     a['feet'] = feet
     pls = [toes[s] for s in 'LR' if feet[s][2]]

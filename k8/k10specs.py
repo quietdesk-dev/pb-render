@@ -135,6 +135,12 @@ A('pull_chair', 'side', 'g', 'stand', T=14 / 15 + 1.0, mx=BI, act='pull_chair', 
 A('rake_hit', 'side', 'g', 'stand', T=16 / 15 + 1.0, mx=BI, act='rake_hit', wide=True, loop=False, note='one-shot: the right foot lands at 0.33 s and stays, smacked at 0.53 s, both hands on the forehead from 1.0 s; loopFrom = holds the forehead')
 A('rake', 'side', 'g', 'stand', T=1.6, mx=BI, act='rake', wide=True, note='rakes: one handle through hands.R (low) and hands.L (high), 0.45 m apart, its end about 1.3 m ahead on the ground')
 A('hold_throat', '34', 'g', 'stand', T=2.0, mx=BI, act='hold_throat', note='both hands round his own throat, one hard swallow a loop')
+A('air_flail', 'front', 'g', 'stand', T=1.2, mx=BI, act='air_flail', wide=True, note='in the air, upright: arms windmill, legs pedal; nothing under the feet')
+A('edge_fall', 'side', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='edge_fall', wide=True, loop=False, ppm=700, cam_x=0.45, note='one-shot: the right foot lands on an edge 0.90 m up at 0.25 s, buckles, he tips over it, on the ground at 0.72 s (0.9 m ahead); loopFrom = lies on his side holding the right shin')
+A('doorhit', 'side', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='doorhit', wide=True, loop=False, ppm=800, cam_x=0.6, note='one-shot: leaps 0.20 s, right arm up, the forehead stops at 0.45 s, on the back at 0.88 s; loopFrom = lies there, right hand on the forehead')
+A('doorhit', 'front', 'g', 'stand', T=1.0 + 10 / 12, mx=BI, act='doorhit', wide=True, loop=False, ppm=800, note='the same motion, seen from the front (same frame numbers)')
+A('pull_walk', 'side', 's g', 'walk', mx='Walking', act='pull_walk', note='walk cycle, mps; leans forward, left arm stretched back (somebody wrist at hands.L)')
+A('duck_walk', 'side', 'g', 'walk', mx='Walking', act='duck_walk', note='walk cycle, mps; ducked low, right palm on top of the head')
 # s_treadmill_side = the same frames as s_run_side (in place); the packer writes it as a copy
 
 
