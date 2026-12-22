@@ -129,7 +129,7 @@ def a_talk():
 
 def a_hands_work():
     u = X.u; T = X.Tp; rotw('spine03', X.Lf, 7); rotw('spine01', X.Lf, 4)
-    c = X.root_w + X.F * 0.42; c.z = 0.98
+    c = X.root_w + X.F * 0.42; c.z = 0.90 if X.c['char'] == 's' else 0.98
     for s, sx, a in (('R', -1, 1.0), ('L', 1, 0.35)):
         p = c + X.Lf * sx * 0.075 + X.F * 0.03 * a * per(u, 1.3) + UP * (0.02 * a * per(u, 1.3, 1.57) + 0.02)
         fd = (X.F * 0.7 - X.Lf * sx * 0.5 - UP * 0.3).normalized(); ik(s, palm_to_wrist(p, fd), 1.0, fd, (-UP * 0.6 - X.Lf * sx * 0.5)); fing(s, base=34, live=4)
@@ -137,7 +137,7 @@ def a_hands_work():
 
 
 def a_cook():
-    u = X.u; T = X.Tp; rotw('spine03', X.Lf, 5); c = X.root_w + X.F * 0.46; c.z = 1.02
+    u = X.u; T = X.Tp; rotw('spine03', X.Lf, 5); c = X.root_w + X.F * 0.46; c.z = 0.93 if X.c['char'] == 's' else 1.02
     pr = c - X.Lf * 0.10 + X.F * 0.045 * per(u, 0.8) + X.Lf * 0.045 * per(u, 0.8, 1.57) + UP * 0.06; fr = (X.F * 0.8 + X.Lf * 0.3 - UP * 0.35).normalized()
     ik('R', palm_to_wrist(pr, fr), 1.0, fr, X.Lf - UP * 0.4); fing('R', base=48, perf={1: -15}, live=1.5)
     pl = c + X.Lf * 0.17 - X.F * 0.06; fl = (X.F * 0.9 - X.Lf * 0.2).normalized(); ik('L', palm_to_wrist(pl, fl), 1.0, fl, -X.Lf - UP * 0.5); fing('L', base=50, perf={1: -15}, live=1)
@@ -285,9 +285,9 @@ def a_splits():
 
 # ---------------- off the ground
 def pre_hang(t, u):
-    zb = 2.25; S = (wb('upperarm01.L') + wb('upperarm01.R')) / 2; slide(zb - 0.585 - S.z)
+    zb = 2.25; S = (wb('upperarm01.L') + wb('upperarm01.R')) / 2; slide(zb - 0.605 - S.z)
     for s, sg in (('L', 1), ('R', -1)): rotw(f'lowerleg01.{s}', X.Lf, 14 + 5 * per(u, 0.6, sg)); rotw(f'foot.{s}', X.Lf, 32)
-    c = V((X.root_w.x, X.root_w.y, zb)); X.rig.matrix_world = Matrix.Translation(c) @ Matrix.Rotation(math.radians(3.5 * per(u, 0.4)), 4, X.F) @ Matrix.Translation(-c) @ X.rig.matrix_world; UPD(); X.bar = c
+    c = V((X.root_w.x, X.root_w.y, zb)); X.rig.matrix_world = Matrix.Translation(c) @ Matrix.Rotation(math.radians(1.2 * per(u, 0.4)), 4, X.F) @ Matrix.Translation(-c) @ X.rig.matrix_world; UPD(); X.bar = c
 
 
 PRE['hang'] = pre_hang
