@@ -1,0 +1,632 @@
+{
+ "s564_001": {
+  "start": 0.0,
+  "end": 3.585,
+  "onsets": [],
+  "text": "This guy drank a slushy and dropped to the floor. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "drank",
+    0.551,
+    0.776
+   ],
+   [
+    "a",
+    0.801,
+    0.851
+   ],
+   [
+    "slushy",
+    0.926,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "dropped",
+    1.526,
+    1.851
+   ],
+   [
+    "to",
+    1.901,
+    1.951
+   ],
+   [
+    "the",
+    1.976,
+    2.026
+   ],
+   [
+    "floor.",
+    2.101,
+    2.46
+   ],
+   [
+    "Here's",
+    2.801,
+    3.051
+   ],
+   [
+    "why.",
+    3.126,
+    3.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s564_002": {
+  "start": 3.585,
+  "end": 6.255,
+  "onsets": [],
+  "text": "It's a hot day, and the slushy's as big as his head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.751,
+    3.876
+   ],
+   [
+    "a",
+    3.901,
+    3.951
+   ],
+   [
+    "hot",
+    4.001,
+    4.251
+   ],
+   [
+    "day,",
+    4.301,
+    4.576
+   ],
+   [
+    "and",
+    4.626,
+    4.701
+   ],
+   [
+    "the",
+    4.726,
+    4.776
+   ],
+   [
+    "slushy's",
+    4.851,
+    5.326
+   ],
+   [
+    "as",
+    5.376,
+    5.476
+   ],
+   [
+    "big",
+    5.526,
+    5.676
+   ],
+   [
+    "as",
+    5.701,
+    5.776
+   ],
+   [
+    "his",
+    5.801,
+    5.926
+   ],
+   [
+    "head.",
+    5.976,
+    6.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s564_003": {
+  "start": 6.255,
+  "end": 9.095,
+  "onsets": [],
+  "text": "He sucks the whole thing down in ten seconds.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.601,
+    6.701
+   ],
+   [
+    "sucks",
+    6.776,
+    7.026
+   ],
+   [
+    "the",
+    7.076,
+    7.126
+   ],
+   [
+    "whole",
+    7.176,
+    7.426
+   ],
+   [
+    "thing",
+    7.501,
+    7.701
+   ],
+   [
+    "down",
+    7.751,
+    8.026
+   ],
+   [
+    "in",
+    8.076,
+    8.176
+   ],
+   [
+    "ten",
+    8.251,
+    8.476
+   ],
+   [
+    "seconds.",
+    8.551,
+    8.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s564_004": {
+  "start": 9.095,
+  "end": 12.345,
+  "onsets": [],
+  "text": "The cold hits the roof of his mouth, and it hurts so bad.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.351,
+    9.426
+   ],
+   [
+    "cold",
+    9.501,
+    9.876
+   ],
+   [
+    "hits",
+    9.926,
+    10.151
+   ],
+   [
+    "the",
+    10.201,
+    10.276
+   ],
+   [
+    "roof",
+    10.351,
+    10.551
+   ],
+   [
+    "of",
+    10.576,
+    10.626
+   ],
+   [
+    "his",
+    10.651,
+    10.776
+   ],
+   [
+    "mouth,",
+    10.851,
+    11.176
+   ],
+   [
+    "and",
+    11.226,
+    11.301
+   ],
+   [
+    "it",
+    11.326,
+    11.376
+   ],
+   [
+    "hurts",
+    11.426,
+    11.676
+   ],
+   [
+    "so",
+    11.751,
+    11.926
+   ],
+   [
+    "bad.",
+    12.001,
+    12.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s564_005": {
+  "start": 12.345,
+  "end": 15.305,
+  "onsets": [],
+  "text": "His brain thinks the pain's in his forehead.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    12.676,
+    12.826
+   ],
+   [
+    "brain",
+    12.901,
+    13.301
+   ],
+   [
+    "thinks",
+    13.376,
+    13.601
+   ],
+   [
+    "the",
+    13.651,
+    13.701
+   ],
+   [
+    "pain's",
+    13.751,
+    14.176
+   ],
+   [
+    "in",
+    14.201,
+    14.251
+   ],
+   [
+    "his",
+    14.276,
+    14.401
+   ],
+   [
+    "forehead.",
+    14.476,
+    14.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s564_006": {
+  "start": 15.305,
+  "end": 18.805,
+  "onsets": [],
+  "text": "He grabs his head, grabs the candy rack, and they both go down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.589,
+    15.664
+   ],
+   [
+    "grabs",
+    15.714,
+    16.039
+   ],
+   [
+    "his",
+    16.064,
+    16.189
+   ],
+   [
+    "head,",
+    16.239,
+    16.464
+   ],
+   [
+    "grabs",
+    16.539,
+    16.889
+   ],
+   [
+    "the",
+    16.939,
+    16.989
+   ],
+   [
+    "candy",
+    17.039,
+    17.364
+   ],
+   [
+    "rack,",
+    17.414,
+    17.664
+   ],
+   [
+    "and",
+    17.714,
+    17.789
+   ],
+   [
+    "they",
+    17.814,
+    17.914
+   ],
+   [
+    "both",
+    17.964,
+    18.21
+   ],
+   [
+    "go",
+    18.264,
+    18.414
+   ],
+   [
+    "down.",
+    18.464,
+    18.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s564_007": {
+  "start": 18.805,
+  "end": 21.875,
+  "onsets": [],
+  "text": "The cashier thinks he's dying and calls for help.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.214,
+    19.264
+   ],
+   [
+    "cashier",
+    19.314,
+    19.764
+   ],
+   [
+    "thinks",
+    19.839,
+    20.039
+   ],
+   [
+    "he's",
+    20.064,
+    20.214
+   ],
+   [
+    "dying",
+    20.289,
+    20.689
+   ],
+   [
+    "and",
+    20.739,
+    20.814
+   ],
+   [
+    "calls",
+    20.864,
+    21.139
+   ],
+   [
+    "for",
+    21.189,
+    21.289
+   ],
+   [
+    "help.",
+    21.339,
+    21.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s564_008": {
+  "start": 21.875,
+  "end": 25.005,
+  "onsets": [],
+  "text": "When the ambulance gets there, he's fine, and he wants another.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    22.014,
+    22.114
+   ],
+   [
+    "the",
+    22.139,
+    22.214
+   ],
+   [
+    "ambulance",
+    22.289,
+    22.78
+   ],
+   [
+    "gets",
+    22.839,
+    23.064
+   ],
+   [
+    "there,",
+    23.114,
+    23.314
+   ],
+   [
+    "he's",
+    23.389,
+    23.539
+   ],
+   [
+    "fine,",
+    23.614,
+    24.014
+   ],
+   [
+    "and",
+    24.064,
+    24.139
+   ],
+   [
+    "he",
+    24.164,
+    24.239
+   ],
+   [
+    "wants",
+    24.289,
+    24.514
+   ],
+   [
+    "another.",
+    24.564,
+    24.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s564_009": {
+  "start": 25.005,
+  "end": 28.59,
+  "onsets": [],
+  "text": "A nice old lady puts a tiny winter hat on his forehead.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    25.364,
+    25.414
+   ],
+   [
+    "nice",
+    25.464,
+    25.789
+   ],
+   [
+    "old",
+    25.839,
+    26.064
+   ],
+   [
+    "lady",
+    26.114,
+    26.389
+   ],
+   [
+    "puts",
+    26.439,
+    26.614
+   ],
+   [
+    "a",
+    26.639,
+    26.689
+   ],
+   [
+    "tiny",
+    26.764,
+    27.164
+   ],
+   [
+    "winter",
+    27.214,
+    27.489
+   ],
+   [
+    "hat",
+    27.564,
+    27.739
+   ],
+   [
+    "on",
+    27.764,
+    27.839
+   ],
+   [
+    "his",
+    27.864,
+    27.989
+   ],
+   [
+    "forehead.",
+    28.064,
+    28.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
