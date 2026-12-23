@@ -1,0 +1,18 @@
+{
+ "stub": "s553-magnet-machine",
+ "mode": "plain",
+ "phonemes": 561,
+ "batches": [
+  [
+   263,
+   297
+  ]
+ ],
+ "take_s": 29.596,
+ "words": 106,
+ "words_per_s": 3.58,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.509,
+ "problems": []
+}

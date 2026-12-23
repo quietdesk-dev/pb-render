@@ -1,0 +1,667 @@
+{
+ "s553_001": {
+  "start": 0.0,
+  "end": 4.175,
+  "onsets": [],
+  "text": "This girl forgot to empty her pockets and wrecked a giant machine. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "forgot",
+    0.551,
+    0.826
+   ],
+   [
+    "to",
+    0.851,
+    0.926
+   ],
+   [
+    "empty",
+    0.976,
+    1.226
+   ],
+   [
+    "her",
+    1.251,
+    1.326
+   ],
+   [
+    "pockets",
+    1.376,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "wrecked",
+    2.026,
+    2.226
+   ],
+   [
+    "a",
+    2.251,
+    2.276
+   ],
+   [
+    "giant",
+    2.326,
+    2.676
+   ],
+   [
+    "machine.",
+    2.701,
+    3.17
+   ],
+   [
+    "Here's",
+    3.501,
+    3.751
+   ],
+   [
+    "why.",
+    3.826,
+    4.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s553_002": {
+  "start": 4.175,
+  "end": 6.605,
+  "onsets": [],
+  "text": "She hurt her knee, so she's getting a scan.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.551,
+    4.626
+   ],
+   [
+    "hurt",
+    4.676,
+    4.876
+   ],
+   [
+    "her",
+    4.901,
+    5.001
+   ],
+   [
+    "knee,",
+    5.076,
+    5.326
+   ],
+   [
+    "so",
+    5.401,
+    5.501
+   ],
+   [
+    "she's",
+    5.551,
+    5.676
+   ],
+   [
+    "getting",
+    5.726,
+    5.926
+   ],
+   [
+    "a",
+    5.951,
+    5.976
+   ],
+   [
+    "scan.",
+    6.051,
+    6.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s553_003": {
+  "start": 6.605,
+  "end": 10.505,
+  "onsets": [],
+  "text": "The machine's a giant magnet, and it pulls in anything made of iron.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.001,
+    7.051
+   ],
+   [
+    "machine's",
+    7.101,
+    7.526
+   ],
+   [
+    "a",
+    7.551,
+    7.576
+   ],
+   [
+    "giant",
+    7.626,
+    8.001
+   ],
+   [
+    "magnet,",
+    8.051,
+    8.476
+   ],
+   [
+    "and",
+    8.526,
+    8.601
+   ],
+   [
+    "it",
+    8.626,
+    8.676
+   ],
+   [
+    "pulls",
+    8.751,
+    9.051
+   ],
+   [
+    "in",
+    9.101,
+    9.176
+   ],
+   [
+    "anything",
+    9.251,
+    9.626
+   ],
+   [
+    "made",
+    9.676,
+    9.876
+   ],
+   [
+    "of",
+    9.901,
+    9.976
+   ],
+   [
+    "iron.",
+    10.051,
+    10.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s553_004": {
+  "start": 10.505,
+  "end": 14.285,
+  "onsets": [],
+  "text": "The nurse asks if her pockets are empty, and she says yes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.851,
+    10.901
+   ],
+   [
+    "nurse",
+    10.951,
+    11.251
+   ],
+   [
+    "asks",
+    11.326,
+    11.676
+   ],
+   [
+    "if",
+    11.726,
+    11.801
+   ],
+   [
+    "her",
+    11.826,
+    11.901
+   ],
+   [
+    "pockets",
+    11.951,
+    12.351
+   ],
+   [
+    "are",
+    12.401,
+    12.501
+   ],
+   [
+    "empty,",
+    12.576,
+    12.951
+   ],
+   [
+    "and",
+    13.026,
+    13.101
+   ],
+   [
+    "she",
+    13.151,
+    13.226
+   ],
+   [
+    "says",
+    13.301,
+    13.551
+   ],
+   [
+    "yes.",
+    13.601,
+    13.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s553_005": {
+  "start": 14.285,
+  "end": 17.465,
+  "onsets": [],
+  "text": "Her keys rip a hole in her pants and fly across the room.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    14.565,
+    14.665
+   ],
+   [
+    "keys",
+    14.74,
+    15.065
+   ],
+   [
+    "rip",
+    15.115,
+    15.24
+   ],
+   [
+    "a",
+    15.265,
+    15.315
+   ],
+   [
+    "hole",
+    15.365,
+    15.615
+   ],
+   [
+    "in",
+    15.64,
+    15.69
+   ],
+   [
+    "her",
+    15.715,
+    15.79
+   ],
+   [
+    "pants",
+    15.865,
+    16.19
+   ],
+   [
+    "and",
+    16.215,
+    16.29
+   ],
+   [
+    "fly",
+    16.365,
+    16.64
+   ],
+   [
+    "across",
+    16.69,
+    16.99
+   ],
+   [
+    "the",
+    17.04,
+    17.09
+   ],
+   [
+    "room.",
+    17.14,
+    17.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s553_006": {
+  "start": 17.465,
+  "end": 19.975,
+  "onsets": [],
+  "text": "Then a chair goes, and then a mop bucket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    17.84,
+    17.94
+   ],
+   [
+    "a",
+    17.965,
+    18.015
+   ],
+   [
+    "chair",
+    18.09,
+    18.365
+   ],
+   [
+    "goes,",
+    18.44,
+    18.84
+   ],
+   [
+    "and",
+    18.915,
+    18.99
+   ],
+   [
+    "then",
+    19.015,
+    19.115
+   ],
+   [
+    "a",
+    19.14,
+    19.19
+   ],
+   [
+    "mop",
+    19.24,
+    19.42
+   ],
+   [
+    "bucket.",
+    19.54,
+    19.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s553_007": {
+  "start": 19.975,
+  "end": 23.105,
+  "onsets": [],
+  "text": "Then the doctor goes, because he's wearing a big belt buckle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    20.265,
+    20.415
+   ],
+   [
+    "the",
+    20.44,
+    20.49
+   ],
+   [
+    "doctor",
+    20.54,
+    20.89
+   ],
+   [
+    "goes,",
+    20.965,
+    21.36
+   ],
+   [
+    "because",
+    21.415,
+    21.615
+   ],
+   [
+    "he's",
+    21.64,
+    21.79
+   ],
+   [
+    "wearing",
+    21.84,
+    22.115
+   ],
+   [
+    "a",
+    22.165,
+    22.215
+   ],
+   [
+    "big",
+    22.29,
+    22.465
+   ],
+   [
+    "belt",
+    22.54,
+    22.74
+   ],
+   [
+    "buckle.",
+    22.815,
+    23.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s553_008": {
+  "start": 23.105,
+  "end": 25.875,
+  "onsets": [],
+  "text": "It takes six people and a rope to pull him off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    23.465,
+    23.54
+   ],
+   [
+    "takes",
+    23.59,
+    23.815
+   ],
+   [
+    "six",
+    23.89,
+    24.08
+   ],
+   [
+    "people",
+    24.14,
+    24.49
+   ],
+   [
+    "and",
+    24.54,
+    24.615
+   ],
+   [
+    "a",
+    24.64,
+    24.69
+   ],
+   [
+    "rope",
+    24.74,
+    24.98
+   ],
+   [
+    "to",
+    25.04,
+    25.09
+   ],
+   [
+    "pull",
+    25.14,
+    25.29
+   ],
+   [
+    "him",
+    25.315,
+    25.415
+   ],
+   [
+    "off.",
+    25.465,
+    25.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s553_009": {
+  "start": 25.875,
+  "end": 29.36,
+  "onsets": [],
+  "text": "There's still a fork stuck on it, and the doctor hangs his coat there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    26.215,
+    26.365
+   ],
+   [
+    "still",
+    26.415,
+    26.64
+   ],
+   [
+    "a",
+    26.665,
+    26.715
+   ],
+   [
+    "fork",
+    26.79,
+    27.065
+   ],
+   [
+    "stuck",
+    27.115,
+    27.34
+   ],
+   [
+    "on",
+    27.365,
+    27.515
+   ],
+   [
+    "it,",
+    27.565,
+    27.665
+   ],
+   [
+    "and",
+    27.715,
+    27.79
+   ],
+   [
+    "the",
+    27.815,
+    27.865
+   ],
+   [
+    "doctor",
+    27.915,
+    28.215
+   ],
+   [
+    "hangs",
+    28.265,
+    28.54
+   ],
+   [
+    "his",
+    28.565,
+    28.69
+   ],
+   [
+    "coat",
+    28.74,
+    28.93
+   ],
+   [
+    "there.",
+    29.04,
+    29.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
