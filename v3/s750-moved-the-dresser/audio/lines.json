@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s750_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl moved her dresser and ended up in somebody else's house. Here's what happened.",
+  "file": "audio/s750_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s750_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind it, there's a tiny door, painted over.",
+  "file": "audio/s750_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s750_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her parents have lived there for twenty years, and they've never seen it.",
+  "file": "audio/s750_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s750_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She opens it with a butter knife, and cold air comes out.",
+  "file": "audio/s750_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s750_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a long, dark crawl space, full of old newspapers and one shoe.",
+  "file": "audio/s750_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s750_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She crawls past a spider, and past a second spider, toward a light.",
+  "file": "audio/s750_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s750_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's another little door at the end, so she pushes it.",
+  "file": "audio/s750_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s750_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She falls out of a bathroom cabinet.",
+  "file": "audio/s750_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s750_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's her neighbor's bathroom. He's brushing his teeth, and he just waves.",
+  "file": "audio/s750_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

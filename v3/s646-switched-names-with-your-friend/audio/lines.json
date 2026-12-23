@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s646_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy switched names with his friend and lost a tooth. Here's why.",
+  "file": "audio/s646_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s646_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a new teacher for the day, so he's Mike, and Mike's him.",
+  "file": "audio/s646_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s646_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At ten, the office calls Mike, because his grandpa's here.",
+  "file": "audio/s646_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s646_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandpa left his glasses at home, so he hugs the wrong kid.",
+  "file": "audio/s646_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s646_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the car, he waits for a good time to say something.",
+  "file": "audio/s646_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s646_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he's in a big white chair, and there's a bright light.",
+  "file": "audio/s646_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s646_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Mike's got a loose tooth, so they pull the first one that wiggles.",
+  "file": "audio/s646_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s646_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandpa buys him ice cream and calls him brave.",
+  "file": "audio/s646_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s646_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, the tooth fairy leaves the money at Mike's house.",
+  "file": "audio/s646_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

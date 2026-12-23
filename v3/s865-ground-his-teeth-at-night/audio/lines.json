@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s865_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slept all night and woke up with a broken tooth. Here's why.",
+  "file": "audio/s865_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s865_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's eating cereal, and something goes crunch. It isn't the cereal.",
+  "file": "audio/s865_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s865_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's half of his back tooth.",
+  "file": "audio/s865_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s865_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's finals week, and when he's stressed, he grinds his teeth in his sleep.",
+  "file": "audio/s865_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s865_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A sleeping jaw can push with two hundred and fifty pounds.",
+  "file": "audio/s865_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s865_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's a grown pig, standing on one tooth.",
+  "file": "audio/s865_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s865_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His brother has heard it for weeks. He thought it was a mouse.",
+  "file": "audio/s865_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s865_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dentist builds him a new tooth and gives him a plastic guard.",
+  "file": "audio/s865_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s865_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sleeps in a football helmet to be safe, and his brother sleeps in the garage.",
+  "file": "audio/s865_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

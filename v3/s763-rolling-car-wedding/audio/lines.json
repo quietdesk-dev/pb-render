@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s763_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy parked on a hill and crashed a wedding. Here's what happened.",
+  "file": "audio/s763_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s763_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He just wants one ice cream, so he hops out.",
+  "file": "audio/s763_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s763_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He forgot the parking brake, and his car is already leaving.",
+  "file": "audio/s763_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s763_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It passes an old man on a bike, and he rings his bell at it.",
+  "file": "audio/s763_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s763_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes through a car show, and a judge gives it an eight.",
+  "file": "audio/s763_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s763_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it goes down one more hill, and there's music.",
+  "file": "audio/s763_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s763_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It stops right between the bride and the groom.",
+  "file": "audio/s763_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s763_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy runs up, says congratulations, and hands them his ice cream.",
+  "file": "audio/s763_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s763_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They drive off in his car, and he throws rice.",
+  "file": "audio/s763_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

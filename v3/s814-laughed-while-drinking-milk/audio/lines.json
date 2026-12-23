@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s814_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl laughed at lunch and hosed down the principal. Here's why.",
+  "file": "audio/s814_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s814_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She takes a big sip of milk, and her friend starts doing the principal.",
+  "file": "audio/s814_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s814_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She knows she shouldn't laugh, so it's ten times funnier.",
+  "file": "audio/s814_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s814_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Your nose and your mouth meet in the back of your throat.",
+  "file": "audio/s814_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s814_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She laughs, her throat closes, and the milk takes the other way out.",
+  "file": "audio/s814_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s814_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes over the table and right into somebody's coffee.",
+  "file": "audio/s814_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s814_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friend stops talking, because he's standing right behind her.",
+  "file": "audio/s814_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s814_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She has to say sorry, and more comes out.",
+  "file": "audio/s814_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s814_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The kid across from her eats lunch under an umbrella now.",
+  "file": "audio/s814_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

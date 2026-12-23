@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s736_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy let his friend cut his hair and joined the army. Here's what happened.",
+  "file": "audio/s736_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s736_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend's watched two videos about it, so he's ready.",
+  "file": "audio/s736_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s736_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The plastic guard falls off, and there's a stripe down the middle.",
+  "file": "audio/s736_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s736_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So it all has to go.",
+  "file": "audio/s736_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s736_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes out to buy a hat, and he waits for the bus.",
+  "file": "audio/s736_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s736_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wrong bus stops, and a man yells, you're late, get in line!",
+  "file": "audio/s736_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s736_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's too scared to ask, so he gets in.",
+  "file": "audio/s736_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s736_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By lunch, he's crawling through mud and yelling, yes, sir.",
+  "file": "audio/s736_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s736_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he goes to get his hair checked, and his friend's the barber.",
+  "file": "audio/s736_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s552_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy built a snow fort, and only his dog could help. Here's what happened.",
+  "file": "audio/s552_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s552_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A snowplow leaves a mountain of snow next to his driveway.",
+  "file": "audio/s552_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s552_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He digs a tunnel, all the way to the middle.",
+  "file": "audio/s552_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s552_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the roof drops, and it's dark, and it's really quiet.",
+  "file": "audio/s552_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s552_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Snow from a plow is heavy, and he can't move one finger.",
+  "file": "audio/s552_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s552_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom's inside with the music on, and she can't hear him.",
+  "file": "audio/s552_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s552_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But his dog hears him, and she digs until she finds a boot.",
+  "file": "audio/s552_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s552_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The mailman grabs a shovel and pulls him out by the legs.",
+  "file": "audio/s552_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s552_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In April, the pile finally melts, and there's his other boot.",
+  "file": "audio/s552_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

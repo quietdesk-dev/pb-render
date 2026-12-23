@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s682_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl rode a merry-go-round and walked into a lake. Here's why.",
+  "file": "audio/s682_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s682_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friends spin her faster and faster, until she's just a blur.",
+  "file": "audio/s682_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s682_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It stops, she steps off, and the park keeps spinning.",
+  "file": "audio/s682_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s682_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's fluid inside your ears, and it keeps swirling after you stop.",
+  "file": "audio/s682_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s682_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So her brain thinks the ground's tilted, and she leans.",
+  "file": "audio/s682_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s682_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She walks sideways through a picnic and steps in the potato salad.",
+  "file": "audio/s682_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s682_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She waves at a swing, and the swing waves back.",
+  "file": "audio/s682_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s682_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she walks down the dock, and she runs out of dock.",
+  "file": "audio/s682_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s682_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ducks follow her out of the water, walking in the same crooked line.",
+  "file": "audio/s682_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

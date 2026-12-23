@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s679_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a can of soup and got buried. Here's why.",
+  "file": "audio/s679_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s679_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a giant pyramid of cans right by the front door.",
+  "file": "audio/s679_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s679_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants chicken noodle, and it's at the very bottom.",
+  "file": "audio/s679_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s679_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pulls it out really slowly, and nothing happens.",
+  "file": "audio/s679_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s679_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He smiles, stands up, and bumps the pyramid with his butt.",
+  "file": "audio/s679_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s679_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two thousand cans come down, and he's under all of them.",
+  "file": "audio/s679_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s679_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A can rolls out the door, down the hill, and into a parade.",
+  "file": "audio/s679_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s679_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters dig for an hour, and all they find is soup.",
+  "file": "audio/s679_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s679_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He comes out without a scratch, and his can doesn't have a dent.",
+  "file": "audio/s679_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

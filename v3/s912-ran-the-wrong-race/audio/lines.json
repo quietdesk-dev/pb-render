@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s912_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl ran a little race, and her mom called the police. Here's why.",
+  "file": "audio/s912_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s912_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's twelve, and she's late, so she jumps in with the first runners she sees.",
+  "file": "audio/s912_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s912_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the wrong race.",
+  "file": "audio/s912_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s912_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Hers is three miles, and this one's thirteen.",
+  "file": "audio/s912_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s912_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She runs and runs, and she keeps looking for the finish line.",
+  "file": "audio/s912_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s912_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom's at the other finish line, holding a sign, and nobody comes.",
+  "file": "audio/s912_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s912_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police look in the woods, in the bathrooms, and under the snack table.",
+  "file": "audio/s912_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s912_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two hours later, somebody tells mom to look over there.",
+  "file": "audio/s912_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s912_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She crosses the finish line and gets a medal, a banana, and grounded.",
+  "file": "audio/s912_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s777_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl headed a soccer ball and forgot what year it was. Here's why.",
+  "file": "audio/s777_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s777_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ball's coming fast, and it hits the side of her head.",
+  "file": "audio/s777_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s777_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes in, and she hugs the wrong team.",
+  "file": "audio/s777_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s777_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she sits down on the other team's bench.",
+  "file": "audio/s777_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s777_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She puts on their jacket, and she cheers for them.",
+  "file": "audio/s777_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s777_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brain bounced inside her skull, and that can mix up your memory.",
+  "file": "audio/s777_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s777_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The coach asks what year it is, and she says third grade.",
+  "file": "audio/s777_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s777_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says two weeks of rest.",
+  "file": "audio/s777_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s777_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her little brother says she promised him her bedroom, and she helps him move in.",
+  "file": "audio/s777_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

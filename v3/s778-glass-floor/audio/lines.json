@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s778_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy looked down on vacation and couldn't move for hours. Here's why.",
+  "file": "audio/s778_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s778_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes up the tallest tower in town, and he says he's not scared.",
+  "file": "audio/s778_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s778_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the top, there's a floor made of glass.",
+  "file": "audio/s778_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s778_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His eyes see nothing under him, so his body thinks he's falling.",
+  "file": "audio/s778_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s778_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His legs lock up like two boards.",
+  "file": "audio/s778_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s778_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lies down, and he grabs the closest thing, and it's a stranger's ankle.",
+  "file": "audio/s778_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s778_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The old man has a bus to catch, so he takes off the shoe.",
+  "file": "audio/s778_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s778_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Around sunset, a guard rolls him out on a luggage cart.",
+  "file": "audio/s778_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s778_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's safe on the ground, and he's crawling over every manhole cover.",
+  "file": "audio/s778_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

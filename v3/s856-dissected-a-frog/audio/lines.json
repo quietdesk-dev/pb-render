@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s856_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went to science class and got carried out. Here's why.",
+  "file": "audio/s856_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s856_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's frog day, and she says she's totally fine.",
+  "file": "audio/s856_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s856_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the teacher makes the first cut.",
+  "file": "audio/s856_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s856_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For some people, a sight like that makes the heart slow way down.",
+  "file": "audio/s856_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s856_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Less blood gets to the brain, so she tips over like a tree.",
+  "file": "audio/s856_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s856_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her hand hits the tray, and the frog flies.",
+  "file": "audio/s856_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s856_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It lands on a football player, and he faints too.",
+  "file": "audio/s856_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s856_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two teachers carry them out on a rolling chair.",
+  "file": "audio/s856_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s856_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wakes up in the nurse's office, and there's a frog under the other blanket.",
+  "file": "audio/s856_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

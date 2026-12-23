@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s785_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl picked up a baby and needed stitches. Here's why.",
+  "file": "audio/s785_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s785_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's babysitting, and she looks amazing. New dress, giant gold hoop earrings.",
+  "file": "audio/s785_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s785_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The baby looks at the left one and opens its hand.",
+  "file": "audio/s785_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s785_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Babies are born with a crazy grip, and if you pull, they hold tighter.",
+  "file": "audio/s785_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s785_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The baby grabs the earring, and she pulls.",
+  "file": "audio/s785_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s785_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She walks around the house with her head sideways, for twenty minutes.",
+  "file": "audio/s785_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s785_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She offers a spoon, a banana, and her car keys.",
+  "file": "audio/s785_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s785_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The baby sneezes, and its whole arm goes down.",
+  "file": "audio/s785_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s785_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Five stitches later, the baby's still holding the earring up like a trophy.",
+  "file": "audio/s785_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

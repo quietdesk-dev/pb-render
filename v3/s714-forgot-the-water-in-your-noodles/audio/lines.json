@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s714_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl made noodles and got the whole building out of bed. Here's why.",
+  "file": "audio/s714_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s714_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's two in the morning, she's starving, and her eyes are half closed.",
+  "file": "audio/s714_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s714_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She puts the cup in the microwave and gives it five minutes.",
+  "file": "audio/s714_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s714_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But she never put any water in it.",
+  "file": "audio/s714_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s714_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Dry noodles don't cook, they burn, and there's smoke in the hallway.",
+  "file": "audio/s714_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s714_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The alarm goes off, and three hundred people run outside.",
+  "file": "audio/s714_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s714_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody's got shampoo in his hair, and somebody brought a fish.",
+  "file": "audio/s714_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s714_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters go up five floors and come down with a tiny cup.",
+  "file": "audio/s714_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s714_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Out on the grass, everybody hands her a cup of water.",
+  "file": "audio/s714_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
