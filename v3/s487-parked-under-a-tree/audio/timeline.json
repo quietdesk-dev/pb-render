@@ -1,0 +1,662 @@
+{
+ "s487_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This guy parked under a tree, and his car caught fire. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.47
+   ],
+   [
+    "parked",
+    0.526,
+    0.801
+   ],
+   [
+    "under",
+    0.826,
+    0.976
+   ],
+   [
+    "a",
+    1.001,
+    1.026
+   ],
+   [
+    "tree,",
+    1.101,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "his",
+    1.526,
+    1.65
+   ],
+   [
+    "car",
+    1.701,
+    1.96
+   ],
+   [
+    "caught",
+    2.026,
+    2.276
+   ],
+   [
+    "fire.",
+    2.351,
+    2.75
+   ],
+   [
+    "Here's",
+    3.051,
+    3.301
+   ],
+   [
+    "why.",
+    3.376,
+    3.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s487_002": {
+  "start": 3.725,
+  "end": 6.835,
+  "onsets": [],
+  "text": "He leaves his car under a big walnut tree for a week.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.051,
+    4.126
+   ],
+   [
+    "leaves",
+    4.176,
+    4.401
+   ],
+   [
+    "his",
+    4.426,
+    4.55
+   ],
+   [
+    "car",
+    4.601,
+    4.901
+   ],
+   [
+    "under",
+    4.951,
+    5.051
+   ],
+   [
+    "a",
+    5.051,
+    5.226
+   ],
+   [
+    "big",
+    5.226,
+    5.426
+   ],
+   [
+    "walnut",
+    5.501,
+    5.951
+   ],
+   [
+    "tree",
+    6.026,
+    6.251
+   ],
+   [
+    "for",
+    6.301,
+    6.451
+   ],
+   [
+    "a",
+    6.451,
+    6.576
+   ],
+   [
+    "week.",
+    6.576,
+    6.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s487_003": {
+  "start": 6.835,
+  "end": 9.585,
+  "onsets": [],
+  "text": "A squirrel looks at the car and sees a closet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    7.201,
+    7.251
+   ],
+   [
+    "squirrel",
+    7.326,
+    7.676
+   ],
+   [
+    "looks",
+    7.726,
+    7.901
+   ],
+   [
+    "at",
+    7.926,
+    7.976
+   ],
+   [
+    "the",
+    8.001,
+    8.051
+   ],
+   [
+    "car",
+    8.126,
+    8.451
+   ],
+   [
+    "and",
+    8.476,
+    8.551
+   ],
+   [
+    "sees",
+    8.626,
+    8.801
+   ],
+   [
+    "a",
+    8.826,
+    8.851
+   ],
+   [
+    "closet.",
+    8.901,
+    9.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s487_004": {
+  "start": 9.585,
+  "end": 12.335,
+  "onsets": [],
+  "text": "All week, it carries walnuts in, one by one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    9.651,
+    9.826
+   ],
+   [
+    "week,",
+    9.876,
+    10.151
+   ],
+   [
+    "it",
+    10.226,
+    10.276
+   ],
+   [
+    "carries",
+    10.326,
+    10.651
+   ],
+   [
+    "walnuts",
+    10.726,
+    11.176
+   ],
+   [
+    "in,",
+    11.226,
+    11.451
+   ],
+   [
+    "one",
+    11.526,
+    11.701
+   ],
+   [
+    "by",
+    11.751,
+    11.951
+   ],
+   [
+    "one.",
+    12.001,
+    12.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s487_005": {
+  "start": 12.335,
+  "end": 16.565,
+  "onsets": [],
+  "text": "One squirrel once hid forty-two gallons of walnuts in a man's truck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    12.776,
+    12.951
+   ],
+   [
+    "squirrel",
+    13.001,
+    13.326
+   ],
+   [
+    "once",
+    13.376,
+    13.601
+   ],
+   [
+    "hid",
+    13.651,
+    13.826
+   ],
+   [
+    "forty-two",
+    13.926,
+    14.426
+   ],
+   [
+    "gallons",
+    14.476,
+    14.826
+   ],
+   [
+    "of",
+    14.851,
+    14.926
+   ],
+   [
+    "walnuts",
+    15.001,
+    15.451
+   ],
+   [
+    "in",
+    15.476,
+    15.526
+   ],
+   [
+    "a",
+    15.551,
+    15.576
+   ],
+   [
+    "man's",
+    15.626,
+    15.926
+   ],
+   [
+    "truck.",
+    16.001,
+    16.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s487_006": {
+  "start": 16.565,
+  "end": 19.915,
+  "onsets": [],
+  "text": "On the highway, the engine gets hot, and the nuts start to burn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    16.855,
+    16.955
+   ],
+   [
+    "the",
+    16.955,
+    17.005
+   ],
+   [
+    "highway,",
+    17.055,
+    17.43
+   ],
+   [
+    "the",
+    17.48,
+    17.505
+   ],
+   [
+    "engine",
+    17.63,
+    17.98
+   ],
+   [
+    "gets",
+    18.03,
+    18.255
+   ],
+   [
+    "hot,",
+    18.33,
+    18.63
+   ],
+   [
+    "and",
+    18.68,
+    18.755
+   ],
+   [
+    "the",
+    18.78,
+    18.83
+   ],
+   [
+    "nuts",
+    18.905,
+    19.13
+   ],
+   [
+    "start",
+    19.18,
+    19.39
+   ],
+   [
+    "to",
+    19.455,
+    19.48
+   ],
+   [
+    "burn.",
+    19.58,
+    19.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s487_007": {
+  "start": 19.915,
+  "end": 23.305,
+  "onsets": [],
+  "text": "He pulls over and jumps out, and it smells like Christmas.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.305,
+    20.38
+   ],
+   [
+    "pulls",
+    20.43,
+    20.705
+   ],
+   [
+    "over",
+    20.73,
+    20.98
+   ],
+   [
+    "and",
+    21.03,
+    21.105
+   ],
+   [
+    "jumps",
+    21.155,
+    21.48
+   ],
+   [
+    "out,",
+    21.53,
+    21.755
+   ],
+   [
+    "and",
+    21.805,
+    21.88
+   ],
+   [
+    "it",
+    21.905,
+    21.98
+   ],
+   [
+    "smells",
+    22.08,
+    22.48
+   ],
+   [
+    "like",
+    22.53,
+    22.65
+   ],
+   [
+    "Christmas.",
+    22.78,
+    23.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s487_008": {
+  "start": 23.305,
+  "end": 26.545,
+  "onsets": [],
+  "text": "The firefighters put it out, and one of them eats a walnut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.655,
+    23.705
+   ],
+   [
+    "firefighters",
+    23.78,
+    24.47
+   ],
+   [
+    "put",
+    24.53,
+    24.63
+   ],
+   [
+    "it",
+    24.655,
+    24.73
+   ],
+   [
+    "out,",
+    24.78,
+    24.98
+   ],
+   [
+    "and",
+    25.03,
+    25.105
+   ],
+   [
+    "one",
+    25.155,
+    25.255
+   ],
+   [
+    "of",
+    25.28,
+    25.33
+   ],
+   [
+    "them",
+    25.355,
+    25.53
+   ],
+   [
+    "eats",
+    25.58,
+    25.78
+   ],
+   [
+    "a",
+    25.83,
+    25.88
+   ],
+   [
+    "walnut.",
+    25.955,
+    26.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s487_009": {
+  "start": 26.545,
+  "end": 30.13,
+  "onsets": [],
+  "text": "The mechanic opens the hood, and the walnuts chase him down the street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.805,
+    26.855
+   ],
+   [
+    "mechanic",
+    26.905,
+    27.38
+   ],
+   [
+    "opens",
+    27.43,
+    27.805
+   ],
+   [
+    "the",
+    27.855,
+    27.905
+   ],
+   [
+    "hood,",
+    27.955,
+    28.18
+   ],
+   [
+    "and",
+    28.23,
+    28.305
+   ],
+   [
+    "the",
+    28.33,
+    28.38
+   ],
+   [
+    "walnuts",
+    28.455,
+    28.93
+   ],
+   [
+    "chase",
+    28.98,
+    29.23
+   ],
+   [
+    "him",
+    29.255,
+    29.405
+   ],
+   [
+    "down",
+    29.455,
+    29.63
+   ],
+   [
+    "the",
+    29.655,
+    29.705
+   ],
+   [
+    "street.",
+    29.755,
+    30.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
