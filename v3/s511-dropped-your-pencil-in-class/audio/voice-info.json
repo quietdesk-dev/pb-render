@@ -1,0 +1,18 @@
+{
+ "stub": "s511-dropped-your-pencil-in-class",
+ "mode": "plain",
+ "phonemes": 552,
+ "batches": [
+  [
+   282,
+   269
+  ]
+ ],
+ "take_s": 29.895,
+ "words": 102,
+ "words_per_s": 3.41,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.747,
+ "problems": []
+}

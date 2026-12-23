@@ -1,0 +1,647 @@
+{
+ "s511_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This guy picked up his pencil and needed the fire department. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "picked",
+    0.601,
+    0.801
+   ],
+   [
+    "up",
+    0.826,
+    0.926
+   ],
+   [
+    "his",
+    0.951,
+    1.06
+   ],
+   [
+    "pencil",
+    1.126,
+    1.526
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "needed",
+    1.701,
+    1.951
+   ],
+   [
+    "the",
+    1.976,
+    2.026
+   ],
+   [
+    "fire",
+    2.101,
+    2.401
+   ],
+   [
+    "department.",
+    2.451,
+    2.91
+   ],
+   [
+    "Here's",
+    3.351,
+    3.601
+   ],
+   [
+    "why.",
+    3.676,
+    4.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s511_002": {
+  "start": 4.075,
+  "end": 7.595,
+  "onsets": [],
+  "text": "It's right behind him, so he puts his head through the back of his chair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.401,
+    4.551
+   ],
+   [
+    "right",
+    4.601,
+    4.79
+   ],
+   [
+    "behind",
+    4.851,
+    5.276
+   ],
+   [
+    "him,",
+    5.301,
+    5.476
+   ],
+   [
+    "so",
+    5.551,
+    5.651
+   ],
+   [
+    "he",
+    5.676,
+    5.751
+   ],
+   [
+    "puts",
+    5.801,
+    5.976
+   ],
+   [
+    "his",
+    6.001,
+    6.126
+   ],
+   [
+    "head",
+    6.176,
+    6.376
+   ],
+   [
+    "through",
+    6.426,
+    6.551
+   ],
+   [
+    "the",
+    6.576,
+    6.626
+   ],
+   [
+    "back",
+    6.676,
+    6.876
+   ],
+   [
+    "of",
+    6.901,
+    6.951
+   ],
+   [
+    "his",
+    6.976,
+    7.101
+   ],
+   [
+    "chair.",
+    7.176,
+    7.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s511_003": {
+  "start": 7.595,
+  "end": 10.635,
+  "onsets": [],
+  "text": "He gets the pencil, but now his head won't come out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.976,
+    8.051
+   ],
+   [
+    "gets",
+    8.101,
+    8.326
+   ],
+   [
+    "the",
+    8.376,
+    8.426
+   ],
+   [
+    "pencil,",
+    8.476,
+    8.876
+   ],
+   [
+    "but",
+    8.951,
+    9.051
+   ],
+   [
+    "now",
+    9.101,
+    9.451
+   ],
+   [
+    "his",
+    9.501,
+    9.626
+   ],
+   [
+    "head",
+    9.676,
+    9.851
+   ],
+   [
+    "won't",
+    9.901,
+    10.151
+   ],
+   [
+    "come",
+    10.201,
+    10.326
+   ],
+   [
+    "out.",
+    10.376,
+    10.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s511_004": {
+  "start": 10.635,
+  "end": 14.925,
+  "onsets": [],
+  "text": "His ears folded flat going in, but they won't fold going back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    11.051,
+    11.201
+   ],
+   [
+    "ears",
+    11.276,
+    11.601
+   ],
+   [
+    "folded",
+    11.676,
+    12.051
+   ],
+   [
+    "flat",
+    12.126,
+    12.376
+   ],
+   [
+    "going",
+    12.426,
+    12.701
+   ],
+   [
+    "in,",
+    12.751,
+    12.951
+   ],
+   [
+    "but",
+    13.001,
+    13.101
+   ],
+   [
+    "they",
+    13.151,
+    13.276
+   ],
+   [
+    "won't",
+    13.326,
+    13.576
+   ],
+   [
+    "fold",
+    13.651,
+    13.876
+   ],
+   [
+    "going",
+    13.926,
+    14.201
+   ],
+   [
+    "back.",
+    14.251,
+    14.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s511_005": {
+  "start": 14.925,
+  "end": 17.415,
+  "onsets": [],
+  "text": "The teacher pulls, and his ears swell up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.205,
+    15.255
+   ],
+   [
+    "teacher",
+    15.305,
+    15.63
+   ],
+   [
+    "pulls,",
+    15.705,
+    16.08
+   ],
+   [
+    "and",
+    16.13,
+    16.205
+   ],
+   [
+    "his",
+    16.23,
+    16.355
+   ],
+   [
+    "ears",
+    16.43,
+    16.705
+   ],
+   [
+    "swell",
+    16.78,
+    17.055
+   ],
+   [
+    "up.",
+    17.105,
+    17.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s511_006": {
+  "start": 17.415,
+  "end": 20.775,
+  "onsets": [],
+  "text": "They try soap, butter, and a very long shoe horn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    17.655,
+    17.73
+   ],
+   [
+    "try",
+    17.78,
+    18.03
+   ],
+   [
+    "soap,",
+    18.13,
+    18.43
+   ],
+   [
+    "butter,",
+    18.53,
+    18.83
+   ],
+   [
+    "and",
+    18.905,
+    18.98
+   ],
+   [
+    "a",
+    19.005,
+    19.03
+   ],
+   [
+    "very",
+    19.08,
+    19.355
+   ],
+   [
+    "long",
+    19.43,
+    19.705
+   ],
+   [
+    "shoe",
+    19.78,
+    19.98
+   ],
+   [
+    "horn.",
+    20.03,
+    20.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s511_007": {
+  "start": 20.775,
+  "end": 23.295,
+  "onsets": [],
+  "text": "Two firefighters come in and measure his head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    20.83,
+    21.005
+   ],
+   [
+    "firefighters",
+    21.08,
+    21.78
+   ],
+   [
+    "come",
+    21.83,
+    22.005
+   ],
+   [
+    "in",
+    22.055,
+    22.13
+   ],
+   [
+    "and",
+    22.155,
+    22.23
+   ],
+   [
+    "measure",
+    22.28,
+    22.53
+   ],
+   [
+    "his",
+    22.555,
+    22.68
+   ],
+   [
+    "head.",
+    22.73,
+    22.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s511_008": {
+  "start": 23.295,
+  "end": 26.065,
+  "onsets": [],
+  "text": "They saw the chair in half, and the whole class takes notes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    23.33,
+    23.43
+   ],
+   [
+    "saw",
+    23.48,
+    23.63
+   ],
+   [
+    "the",
+    23.655,
+    23.705
+   ],
+   [
+    "chair",
+    23.755,
+    24.005
+   ],
+   [
+    "in",
+    24.055,
+    24.13
+   ],
+   [
+    "half,",
+    24.18,
+    24.48
+   ],
+   [
+    "and",
+    24.53,
+    24.605
+   ],
+   [
+    "the",
+    24.63,
+    24.68
+   ],
+   [
+    "whole",
+    24.73,
+    24.92
+   ],
+   [
+    "class",
+    24.98,
+    25.3
+   ],
+   [
+    "takes",
+    25.355,
+    25.58
+   ],
+   [
+    "notes.",
+    25.63,
+    25.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s511_009": {
+  "start": 26.065,
+  "end": 29.59,
+  "onsets": [],
+  "text": "In his yearbook photo, the chair's still on, and it's wearing a tie.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    26.405,
+    26.48
+   ],
+   [
+    "his",
+    26.505,
+    26.63
+   ],
+   [
+    "yearbook",
+    26.68,
+    27.005
+   ],
+   [
+    "photo,",
+    27.055,
+    27.43
+   ],
+   [
+    "the",
+    27.48,
+    27.53
+   ],
+   [
+    "chair's",
+    27.58,
+    27.88
+   ],
+   [
+    "still",
+    27.93,
+    28.155
+   ],
+   [
+    "on,",
+    28.205,
+    28.48
+   ],
+   [
+    "and",
+    28.555,
+    28.63
+   ],
+   [
+    "it's",
+    28.655,
+    28.755
+   ],
+   [
+    "wearing",
+    28.805,
+    29.055
+   ],
+   [
+    "a",
+    29.08,
+    29.105
+   ],
+   [
+    "tie.",
+    29.18,
+    29.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
