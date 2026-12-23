@@ -1,0 +1,632 @@
+{
+ "s475_001": {
+  "start": 0.0,
+  "end": 3.735,
+  "onsets": [],
+  "text": "This girl stubbed her toe and lost her babysitting job. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "stubbed",
+    0.501,
+    0.751
+   ],
+   [
+    "her",
+    0.776,
+    0.851
+   ],
+   [
+    "toe",
+    0.926,
+    1.226
+   ],
+   [
+    "and",
+    1.276,
+    1.351
+   ],
+   [
+    "lost",
+    1.401,
+    1.626
+   ],
+   [
+    "her",
+    1.651,
+    1.726
+   ],
+   [
+    "babysitting",
+    1.776,
+    2.301
+   ],
+   [
+    "job.",
+    2.351,
+    2.74
+   ],
+   [
+    "Here's",
+    2.976,
+    3.226
+   ],
+   [
+    "why.",
+    3.301,
+    3.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s475_002": {
+  "start": 3.735,
+  "end": 6.305,
+  "onsets": [],
+  "text": "The baby she's watching has never said a word.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.001,
+    4.051
+   ],
+   [
+    "baby",
+    4.101,
+    4.376
+   ],
+   [
+    "she's",
+    4.426,
+    4.576
+   ],
+   [
+    "watching",
+    4.651,
+    5.126
+   ],
+   [
+    "has",
+    5.176,
+    5.301
+   ],
+   [
+    "never",
+    5.351,
+    5.576
+   ],
+   [
+    "said",
+    5.651,
+    5.801
+   ],
+   [
+    "a",
+    5.826,
+    5.876
+   ],
+   [
+    "word.",
+    5.951,
+    6.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s475_003": {
+  "start": 6.305,
+  "end": 9.395,
+  "onsets": [],
+  "text": "She walks past the crib and kicks the table leg, hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.651,
+    6.726
+   ],
+   [
+    "walks",
+    6.776,
+    7.01
+   ],
+   [
+    "past",
+    7.076,
+    7.351
+   ],
+   [
+    "the",
+    7.376,
+    7.426
+   ],
+   [
+    "crib",
+    7.501,
+    7.776
+   ],
+   [
+    "and",
+    7.826,
+    7.901
+   ],
+   [
+    "kicks",
+    7.951,
+    8.176
+   ],
+   [
+    "the",
+    8.226,
+    8.276
+   ],
+   [
+    "table",
+    8.326,
+    8.651
+   ],
+   [
+    "leg,",
+    8.701,
+    8.976
+   ],
+   [
+    "hard.",
+    9.051,
+    9.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s475_004": {
+  "start": 9.395,
+  "end": 12.345,
+  "onsets": [],
+  "text": "She hops on one foot and yells a very bad word.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    9.826,
+    9.901
+   ],
+   [
+    "hops",
+    9.951,
+    10.201
+   ],
+   [
+    "on",
+    10.226,
+    10.351
+   ],
+   [
+    "one",
+    10.401,
+    10.576
+   ],
+   [
+    "foot",
+    10.676,
+    10.901
+   ],
+   [
+    "and",
+    10.951,
+    11.026
+   ],
+   [
+    "yells",
+    11.076,
+    11.351
+   ],
+   [
+    "a",
+    11.401,
+    11.426
+   ],
+   [
+    "very",
+    11.476,
+    11.701
+   ],
+   [
+    "bad",
+    11.751,
+    12.001
+   ],
+   [
+    "word.",
+    12.051,
+    12.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s475_005": {
+  "start": 12.345,
+  "end": 16.195,
+  "onsets": [],
+  "text": "The baby sits up, smiles, and says it back. Perfectly.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.676,
+    12.726
+   ],
+   [
+    "baby",
+    12.776,
+    13.051
+   ],
+   [
+    "sits",
+    13.126,
+    13.326
+   ],
+   [
+    "up,",
+    13.376,
+    13.576
+   ],
+   [
+    "smiles,",
+    13.676,
+    14.176
+   ],
+   [
+    "and",
+    14.226,
+    14.301
+   ],
+   [
+    "says",
+    14.376,
+    14.551
+   ],
+   [
+    "it",
+    14.576,
+    14.626
+   ],
+   [
+    "back.",
+    14.676,
+    14.87
+   ],
+   [
+    "Perfectly.",
+    15.564,
+    16.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s475_006": {
+  "start": 16.195,
+  "end": 19.465,
+  "onsets": [],
+  "text": "She spends three hours trying to teach it \"duck\" instead.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    16.314,
+    16.389
+   ],
+   [
+    "spends",
+    16.439,
+    16.739
+   ],
+   [
+    "three",
+    16.814,
+    17.039
+   ],
+   [
+    "hours",
+    17.089,
+    17.439
+   ],
+   [
+    "trying",
+    17.489,
+    17.714
+   ],
+   [
+    "to",
+    17.739,
+    17.789
+   ],
+   [
+    "teach",
+    17.839,
+    18.089
+   ],
+   [
+    "it",
+    18.114,
+    18.214
+   ],
+   [
+    "\"duck\"",
+    18.314,
+    18.564
+   ],
+   [
+    "instead.",
+    18.639,
+    19.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s475_007": {
+  "start": 19.465,
+  "end": 22.475,
+  "onsets": [],
+  "text": "At ten, the parents walk in, and the baby claps for them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.664,
+    19.764
+   ],
+   [
+    "ten,",
+    19.839,
+    20.164
+   ],
+   [
+    "the",
+    20.239,
+    20.289
+   ],
+   [
+    "parents",
+    20.339,
+    20.664
+   ],
+   [
+    "walk",
+    20.714,
+    20.964
+   ],
+   [
+    "in,",
+    21.014,
+    21.214
+   ],
+   [
+    "and",
+    21.264,
+    21.339
+   ],
+   [
+    "the",
+    21.364,
+    21.414
+   ],
+   [
+    "baby",
+    21.464,
+    21.739
+   ],
+   [
+    "claps",
+    21.814,
+    22.114
+   ],
+   [
+    "for",
+    22.164,
+    22.264
+   ],
+   [
+    "them.",
+    22.314,
+    22.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s475_008": {
+  "start": 22.475,
+  "end": 25.765,
+  "onsets": [],
+  "text": "Then it says its very first word, loud and clear.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    22.889,
+    23.014
+   ],
+   [
+    "it",
+    23.039,
+    23.114
+   ],
+   [
+    "says",
+    23.164,
+    23.364
+   ],
+   [
+    "its",
+    23.414,
+    23.514
+   ],
+   [
+    "very",
+    23.564,
+    23.789
+   ],
+   [
+    "first",
+    23.864,
+    24.139
+   ],
+   [
+    "word,",
+    24.189,
+    24.539
+   ],
+   [
+    "loud",
+    24.664,
+    25.064
+   ],
+   [
+    "and",
+    25.114,
+    25.189
+   ],
+   [
+    "clear.",
+    25.264,
+    25.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s475_009": {
+  "start": 25.765,
+  "end": 29.32,
+  "onsets": [],
+  "text": "At the baby's birthday party, it looks at the cake and says it again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.164,
+    26.239
+   ],
+   [
+    "the",
+    26.264,
+    26.314
+   ],
+   [
+    "baby's",
+    26.364,
+    26.714
+   ],
+   [
+    "birthday",
+    26.764,
+    27.139
+   ],
+   [
+    "party,",
+    27.189,
+    27.539
+   ],
+   [
+    "it",
+    27.614,
+    27.689
+   ],
+   [
+    "looks",
+    27.739,
+    27.914
+   ],
+   [
+    "at",
+    27.939,
+    27.989
+   ],
+   [
+    "the",
+    28.014,
+    28.064
+   ],
+   [
+    "cake",
+    28.114,
+    28.389
+   ],
+   [
+    "and",
+    28.439,
+    28.514
+   ],
+   [
+    "says",
+    28.589,
+    28.764
+   ],
+   [
+    "it",
+    28.789,
+    28.839
+   ],
+   [
+    "again.",
+    28.889,
+    29.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
