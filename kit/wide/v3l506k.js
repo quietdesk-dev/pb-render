@@ -90,7 +90,9 @@ const blinkT = (t, k = 0, p = 1.7) => (mod(t + k, p) < 0.09 ? 0 : 1), talk = (t,
 const pathLen = (P) => { let L = 0; for (let i = 1; i < P.length; i++) L += hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); return L; };
 // the picture helper: pic(n, plate, label, camera, under, over, { who, mid, whip })
 const makePic = (TT) => { const T = (n) => [TT[n], TT[n + 1]], cam = (t0, t1, a, b, e = (u) => 0.65 * u + 0.35 * ss(u)) => X.KC(t0, [[t0, ...a], [t1, ...b, e]], false), cc = (a, b, e) => (t0, t1) => cam(t0, t1, a, b, e), none = () => C.fore([], []);
-  const pic = (n, A, label, cm, under, over, o = {}) => { const [t0, t1] = T(n); X.shot(A, t0, t1, { label: `${n} ${label}`, cam: cm(t0, t1), people: [], so: { pov: true, under: F(under) }, fore: [...(o.mid ? [F(o.mid)] : []), ...(o.who ? C.fore(o.who) : none()), ...(over ? [F(over)] : [])] }); if (o.whip !== null) X.whip(t0, o.whip || { zoom: 0.18 }); };
+  // o.layers: a list of draw functions and { who: [...], cut: (t) => y (nothing below it: water) } in order, instead of who / mid / over
+  const build = (L) => L.flatMap((q) => (typeof q === 'function' ? [F(q)] : C.fore(q.who).map((fn) => (g, tl, v, t) => { g.save(); if (q.cut) { g.beginPath(); g.rect(-9000, -9000, 20000, 9000 + q.cut(t)); g.clip(); } fn(g, tl, v, t); g.restore(); })));
+  const pic = (n, A, label, cm, under, over, o = {}) => { const [t0, t1] = T(n); X.shot(A, t0, t1, { label: `${n} ${label}`, cam: cm(t0, t1), people: [], so: { pov: true, under: F(under) }, fore: o.layers ? [...none(), ...build(o.layers)] : [...(o.mid ? [F(o.mid)] : []), ...(o.who ? C.fore(o.who) : none()), ...(over ? [F(over)] : [])] }); if (o.whip !== null) X.whip(t0, o.whip || { zoom: 0.18 }); };
   return { T, cam, cc, pic }; };
 const FB = [[30, -40, 88, 27, -0.08], [33, -13, 101, 28, -0.01], [31, 14, 93, 27, 0.05], [24, 38, 70, 23, 0.13]];
 const hand = (g, o = {}) => { const sk = o.skin || SK, dk = mix(sk, '#2A0A18', 0.22), ln = mix(sk, '#1A0610', 0.55), f = o.f || [0, 0, 0, 0]; g.save(); g.lineJoin = 'round'; if (o.sleeve) { rr(g, -420, -46, 330, 94, 16, INK); rr(g, -420, -40, 324, 82, 12, o.sleeve); g.fillStyle = 'rgba(20,0,60,0.22)'; g.fillRect(-420, 12, 322, 30); rr(g, -112, -47, 26, 96, 9, o.sleeve, 6); }
@@ -230,6 +232,7 @@ export default function spec() {
   // ---------- 22 off his glove ----------
   { const [t0] = T(22), pull = (t) => ss((t - t0 - 0.35) / 0.4);
     pic(22, 'beach_c', 'close: two fingers pull one gold speck off the glove; Earth has a gold spot', cc([810, 1430, 0.8], [830, 1360, 0.98]), (g, t) => { space(g, t); earth(g, 1140, 860, 420, t); }, (g, t) => { const p = pull(t), G1 = '#F2F5FC'; g.save(); g.translate(520, 1960); g.scale(5.6, 5.6); g.rotate(-0.42); hand(g, { skin: G1, sleeve: '#D8DEEE', f: [0.1, 0.1, 0.12, 0.15] }); g.restore(); const x = lerp(690, 800, p), y = lerp(1700, 1330, p); g.save(); g.translate(x + 350, y - 330 + 14 * sin(t * 6)); g.scale(-4.6, 4.6); g.rotate(0.62); g.restore(); flake(g, x, y, 44, t * 1.5, 0, t * 0.4); glint(g, x, y, 170 + 60 * sin(t * 6), t * 0.4); twz(g, x, y, t); }); }
+  for (const a of ANG) regPlate(a, () => {});
   X.caps({ em: ['glitter', 'whole', 'town', "here's", 'wipes', 'face', 'hands', 'sticks', 'touch', 'next', 'person', 'bus', 'seat', 'driver', 'shakes', "pastor's", "everybody's", 'soup', 'bank', 'police', 'horse', 'weatherman', 'sparkling', 'jar', 'trash', 'garbage', 'sneezes', 'gold', 'news', 'astronaut', 'glove'], yAt: () => 1500 });
   X.S.sort((a, b) => a.t0 - b.t0);
   const Fm = X.done({ music: { t0: 0, t1: TT[20] }, beds: [] }), fx0 = Fm.fx; Fm.fx = (t) => { const o = fx0(t); return { ...o, roll: (o.roll || 0) + 0.008 * sin(2 * PI * t / 4.6 + 0.6) }; }; return Fm;
