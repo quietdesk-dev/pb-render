@@ -1,0 +1,647 @@
+{
+ "s464_001": {
+  "start": 0.0,
+  "end": 3.955,
+  "onsets": [],
+  "text": "This guy bit into a donut, and police surrounded his car. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.301,
+    0.551
+   ],
+   [
+    "bit",
+    0.601,
+    0.726
+   ],
+   [
+    "into",
+    0.751,
+    0.951
+   ],
+   [
+    "a",
+    1.001,
+    1.051
+   ],
+   [
+    "donut,",
+    1.126,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "police",
+    1.626,
+    1.901
+   ],
+   [
+    "surrounded",
+    1.951,
+    2.351
+   ],
+   [
+    "his",
+    2.376,
+    2.5
+   ],
+   [
+    "car.",
+    2.576,
+    2.92
+   ],
+   [
+    "Here's",
+    3.201,
+    3.451
+   ],
+   [
+    "why.",
+    3.526,
+    3.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s464_002": {
+  "start": 3.955,
+  "end": 6.945,
+  "onsets": [],
+  "text": "On the way to school, he buys a giant jelly donut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    4.301,
+    4.401
+   ],
+   [
+    "the",
+    4.401,
+    4.451
+   ],
+   [
+    "way",
+    4.501,
+    4.676
+   ],
+   [
+    "to",
+    4.726,
+    4.751
+   ],
+   [
+    "school,",
+    4.876,
+    5.276
+   ],
+   [
+    "he",
+    5.351,
+    5.426
+   ],
+   [
+    "buys",
+    5.476,
+    5.751
+   ],
+   [
+    "a",
+    5.751,
+    5.851
+   ],
+   [
+    "giant",
+    5.851,
+    6.201
+   ],
+   [
+    "jelly",
+    6.251,
+    6.551
+   ],
+   [
+    "donut.",
+    6.601,
+    6.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s464_003": {
+  "start": 6.945,
+  "end": 10.715,
+  "onsets": [],
+  "text": "At a red light, he takes a huge bite, and the other end explodes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    7.326,
+    7.351
+   ],
+   [
+    "a",
+    7.351,
+    7.501
+   ],
+   [
+    "red",
+    7.501,
+    7.676
+   ],
+   [
+    "light,",
+    7.726,
+    7.976
+   ],
+   [
+    "he",
+    8.026,
+    8.101
+   ],
+   [
+    "takes",
+    8.151,
+    8.376
+   ],
+   [
+    "a",
+    8.376,
+    8.501
+   ],
+   [
+    "huge",
+    8.501,
+    8.826
+   ],
+   [
+    "bite,",
+    8.901,
+    9.151
+   ],
+   [
+    "and",
+    9.201,
+    9.276
+   ],
+   [
+    "the",
+    9.301,
+    9.326
+   ],
+   [
+    "other",
+    9.401,
+    9.601
+   ],
+   [
+    "end",
+    9.676,
+    9.851
+   ],
+   [
+    "explodes.",
+    9.901,
+    10.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s464_004": {
+  "start": 10.715,
+  "end": 14.475,
+  "onsets": [],
+  "text": "Red jelly runs down his chin, his shirt and the window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Red",
+    11.151,
+    11.326
+   ],
+   [
+    "jelly",
+    11.376,
+    11.701
+   ],
+   [
+    "runs",
+    11.776,
+    12.04
+   ],
+   [
+    "down",
+    12.101,
+    12.276
+   ],
+   [
+    "his",
+    12.301,
+    12.426
+   ],
+   [
+    "chin,",
+    12.501,
+    12.876
+   ],
+   [
+    "his",
+    12.951,
+    13.076
+   ],
+   [
+    "shirt",
+    13.176,
+    13.426
+   ],
+   [
+    "and",
+    13.476,
+    13.551
+   ],
+   [
+    "the",
+    13.576,
+    13.626
+   ],
+   [
+    "window.",
+    13.676,
+    14.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s464_005": {
+  "start": 14.475,
+  "end": 17.475,
+  "onsets": [],
+  "text": "The lady in the next car looks over and screams.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    14.732,
+    14.807
+   ],
+   [
+    "lady",
+    14.857,
+    15.132
+   ],
+   [
+    "in",
+    15.157,
+    15.232
+   ],
+   [
+    "the",
+    15.232,
+    15.282
+   ],
+   [
+    "next",
+    15.332,
+    15.55
+   ],
+   [
+    "car",
+    15.607,
+    15.882
+   ],
+   [
+    "looks",
+    15.932,
+    16.132
+   ],
+   [
+    "over",
+    16.232,
+    16.432
+   ],
+   [
+    "and",
+    16.482,
+    16.557
+   ],
+   [
+    "screams.",
+    16.632,
+    17.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s464_006": {
+  "start": 17.475,
+  "end": 20.355,
+  "onsets": [],
+  "text": "She calls nine-one-one and says there's blood everywhere.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    17.582,
+    17.657
+   ],
+   [
+    "calls",
+    17.707,
+    17.982
+   ],
+   [
+    "nine-one-one",
+    18.057,
+    18.732
+   ],
+   [
+    "and",
+    18.782,
+    18.857
+   ],
+   [
+    "says",
+    18.932,
+    19.132
+   ],
+   [
+    "there's",
+    19.182,
+    19.357
+   ],
+   [
+    "blood",
+    19.432,
+    19.682
+   ],
+   [
+    "everywhere.",
+    19.732,
+    20.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s464_007": {
+  "start": 20.355,
+  "end": 23.965,
+  "onsets": [],
+  "text": "Four police cars box him in, and an ambulance jumps the curb.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Four",
+    20.682,
+    20.87
+   ],
+   [
+    "police",
+    20.932,
+    21.232
+   ],
+   [
+    "cars",
+    21.282,
+    21.607
+   ],
+   [
+    "box",
+    21.657,
+    21.932
+   ],
+   [
+    "him",
+    21.957,
+    22.057
+   ],
+   [
+    "in,",
+    22.107,
+    22.282
+   ],
+   [
+    "and",
+    22.332,
+    22.407
+   ],
+   [
+    "an",
+    22.432,
+    22.507
+   ],
+   [
+    "ambulance",
+    22.582,
+    23.08
+   ],
+   [
+    "jumps",
+    23.157,
+    23.457
+   ],
+   [
+    "the",
+    23.507,
+    23.557
+   ],
+   [
+    "curb.",
+    23.607,
+    23.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s464_008": {
+  "start": 23.965,
+  "end": 26.785,
+  "onsets": [],
+  "text": "He climbs out with his hands up, still chewing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.357,
+    24.432
+   ],
+   [
+    "climbs",
+    24.482,
+    24.807
+   ],
+   [
+    "out",
+    24.832,
+    24.982
+   ],
+   [
+    "with",
+    25.007,
+    25.082
+   ],
+   [
+    "his",
+    25.107,
+    25.207
+   ],
+   [
+    "hands",
+    25.257,
+    25.507
+   ],
+   [
+    "up,",
+    25.557,
+    25.757
+   ],
+   [
+    "still",
+    25.832,
+    26.05
+   ],
+   [
+    "chewing.",
+    26.132,
+    26.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s464_009": {
+  "start": 26.785,
+  "end": 30.62,
+  "onsets": [],
+  "text": "A cop wipes some off the window, tastes it, and writes the ticket anyway.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    27.007,
+    27.057
+   ],
+   [
+    "cop",
+    27.107,
+    27.382
+   ],
+   [
+    "wipes",
+    27.432,
+    27.682
+   ],
+   [
+    "some",
+    27.732,
+    27.832
+   ],
+   [
+    "off",
+    27.857,
+    28.007
+   ],
+   [
+    "the",
+    28.032,
+    28.082
+   ],
+   [
+    "window,",
+    28.132,
+    28.55
+   ],
+   [
+    "tastes",
+    28.657,
+    29.032
+   ],
+   [
+    "it,",
+    29.082,
+    29.157
+   ],
+   [
+    "and",
+    29.232,
+    29.307
+   ],
+   [
+    "writes",
+    29.357,
+    29.632
+   ],
+   [
+    "the",
+    29.682,
+    29.732
+   ],
+   [
+    "ticket",
+    29.782,
+    30.03
+   ],
+   [
+    "anyway.",
+    30.107,
+    30.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
