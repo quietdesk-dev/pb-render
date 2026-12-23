@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s919_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went shopping on Black Friday and got carried away. Here's why.",
+  "file": "audio/s919_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s919_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He only wants socks, and there are nine hundred people at the door.",
+  "file": "audio/s919_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s919_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doors open, and his feet aren't on the floor anymore.",
+  "file": "audio/s919_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s919_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When a crowd packs that tight, it can pick people up and move them.",
+  "file": "audio/s919_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s919_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes past the socks, and he waves at them.",
+  "file": "audio/s919_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s919_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes through the TVs, through the toys, and up the stairs.",
+  "file": "audio/s919_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s919_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The stockroom door swings open, and they drop him in there.",
+  "file": "audio/s919_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s919_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom puts up posters, and it's only been an hour.",
+  "file": "audio/s919_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s919_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He comes out the back door hugging a blender he's never touched.",
+  "file": "audio/s919_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

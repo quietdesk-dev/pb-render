@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s817_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hid during dodgeball and ended up in another city. Here's what happened.",
+  "file": "audio/s817_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s817_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody's throwing at him, so he crawls inside a rolled-up mat.",
+  "file": "audio/s817_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s817_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's dark, it's warm, and he falls asleep.",
+  "file": "audio/s817_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s817_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two movers pick up the mat and put it on a truck.",
+  "file": "audio/s817_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s817_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up, the floor's moving, and he can't get his arms out.",
+  "file": "audio/s817_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s817_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells, and the driver turns the radio up.",
+  "file": "audio/s817_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s817_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Five hours later, they roll out the mat in front of a big crowd.",
+  "file": "audio/s817_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s817_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the state finals in wrestling, and somebody blows a whistle.",
+  "file": "audio/s817_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s817_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The other guy trips over him, and he takes third place.",
+  "file": "audio/s817_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

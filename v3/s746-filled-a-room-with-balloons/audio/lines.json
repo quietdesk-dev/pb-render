@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s746_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl filled her friend's room with balloons and couldn't get out. Here's why.",
+  "file": "audio/s746_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s746_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a birthday surprise, and she wants it full to the ceiling.",
+  "file": "audio/s746_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s746_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She starts by the door, and she works her way to the back.",
+  "file": "audio/s746_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s746_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's the wrong way around.",
+  "file": "audio/s746_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s746_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The door opens in, and a thousand balloons are leaning on it.",
+  "file": "audio/s746_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s746_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They stick to her hair, her sweater, and her phone.",
+  "file": "audio/s746_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s746_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She can't pop them, because she took out everything sharp to be safe.",
+  "file": "audio/s746_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s746_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friend slides a pancake under the door for dinner.",
+  "file": "audio/s746_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s746_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the end, they just send in the cat.",
+  "file": "audio/s746_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

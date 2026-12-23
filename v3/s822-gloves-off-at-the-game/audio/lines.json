@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s822_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took his gloves off and almost lost his fingers. Here's why.",
+  "file": "audio/s822_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s822_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the coldest football game of the year, and he wants to film it.",
+  "file": "audio/s822_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s822_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His phone doesn't work with gloves, so he takes them off.",
+  "file": "audio/s822_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s822_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First his fingers hurt, and then they don't feel like anything.",
+  "file": "audio/s822_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s822_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's worse, because the skin's starting to freeze.",
+  "file": "audio/s822_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s822_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He claps, and it sounds like two pieces of wood.",
+  "file": "audio/s822_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s822_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After a frozen playoff game in Kansas City, some fans needed surgery on their fingers.",
+  "file": "audio/s822_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s822_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Doctors warm his hands up slowly, and they save all ten.",
+  "file": "audio/s822_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s822_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For two months, the only finger he can hold up is the foam one.",
+  "file": "audio/s822_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

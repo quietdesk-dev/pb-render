@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s904_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl put a dish in the sink, and it exploded. Here's why.",
+  "file": "audio/s904_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s904_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a glass pan, and it just came out of the oven.",
+  "file": "audio/s904_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s904_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's on dishes, so she turns on the cold water.",
+  "file": "audio/s904_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s904_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The outside of the glass shrinks, but the inside is still hot.",
+  "file": "audio/s904_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s904_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So it pulls itself apart, and it goes off like a bomb.",
+  "file": "audio/s904_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s904_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's fine, but the whole floor is glass, and nobody's wearing shoes.",
+  "file": "audio/s904_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s904_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad finds one boot, and he hops across to get another.",
+  "file": "audio/s904_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s904_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he carries everybody out on his back, even Grandma.",
+  "file": "audio/s904_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s904_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At Christmas, they find a piece of it in the toaster.",
+  "file": "audio/s904_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

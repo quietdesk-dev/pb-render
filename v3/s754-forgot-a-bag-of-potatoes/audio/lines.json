@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s754_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl forgot a bag of potatoes, and police broke in. Here's why.",
+  "file": "audio/s754_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s754_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's under the sink, and she's at her mom's for the summer.",
+  "file": "audio/s754_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s754_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Potatoes rot from the inside, and the smell's like nothing on earth.",
+  "file": "audio/s754_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s754_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By July, the lady next door sleeps with a clothespin on her nose.",
+  "file": "audio/s754_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s754_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By August, the whole hallway thinks somebody died in there.",
+  "file": "audio/s754_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s754_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two cops kick the door in, and one throws up in a plant.",
+  "file": "audio/s754_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s754_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They follow the smell, and something is touching the ceiling.",
+  "file": "audio/s754_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s754_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She comes home, and there's yellow tape on her door.",
+  "file": "audio/s754_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s754_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One potato is still in the window, waving.",
+  "file": "audio/s754_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
