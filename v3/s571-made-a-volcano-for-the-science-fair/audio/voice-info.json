@@ -1,0 +1,18 @@
+{
+ "stub": "s571-made-a-volcano-for-the-science-fair",
+ "mode": "plain",
+ "phonemes": 565,
+ "batches": [
+  [
+   305,
+   259
+  ]
+ ],
+ "take_s": 30.62,
+ "words": 101,
+ "words_per_s": 3.3,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.462,
+ "problems": []
+}

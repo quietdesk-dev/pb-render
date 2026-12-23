@@ -1,0 +1,642 @@
+{
+ "s571_001": {
+  "start": 0.0,
+  "end": 3.855,
+  "onsets": [],
+  "text": "This guy made a school project and shut down the gym. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "made",
+    0.551,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.751
+   ],
+   [
+    "school",
+    0.826,
+    1.09
+   ],
+   [
+    "project",
+    1.151,
+    1.676
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "shut",
+    1.851,
+    1.99
+   ],
+   [
+    "down",
+    2.101,
+    2.276
+   ],
+   [
+    "the",
+    2.301,
+    2.351
+   ],
+   [
+    "gym.",
+    2.401,
+    2.69
+   ],
+   [
+    "Here's",
+    3.051,
+    3.301
+   ],
+   [
+    "why.",
+    3.376,
+    3.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s571_002": {
+  "start": 3.855,
+  "end": 6.175,
+  "onsets": [],
+  "text": "Last year, he got a ribbon for trying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Last",
+    4.151,
+    4.401
+   ],
+   [
+    "year,",
+    4.451,
+    4.601
+   ],
+   [
+    "he",
+    4.651,
+    4.726
+   ],
+   [
+    "got",
+    4.776,
+    4.901
+   ],
+   [
+    "a",
+    4.926,
+    4.951
+   ],
+   [
+    "ribbon",
+    5.001,
+    5.276
+   ],
+   [
+    "for",
+    5.326,
+    5.426
+   ],
+   [
+    "trying.",
+    5.476,
+    5.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s571_003": {
+  "start": 6.175,
+  "end": 9.115,
+  "onsets": [],
+  "text": "So this year, his volcano's as big as a car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    6.276,
+    6.376
+   ],
+   [
+    "this",
+    6.426,
+    6.601
+   ],
+   [
+    "year,",
+    6.651,
+    6.851
+   ],
+   [
+    "his",
+    6.926,
+    7.051
+   ],
+   [
+    "volcano's",
+    7.101,
+    7.801
+   ],
+   [
+    "as",
+    7.851,
+    7.951
+   ],
+   [
+    "big",
+    8.026,
+    8.176
+   ],
+   [
+    "as",
+    8.201,
+    8.276
+   ],
+   [
+    "a",
+    8.301,
+    8.351
+   ],
+   [
+    "car.",
+    8.426,
+    8.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s571_004": {
+  "start": 9.115,
+  "end": 12.635,
+  "onsets": [],
+  "text": "Baking soda and vinegar make gas, and the gas pushes the foam out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Baking",
+    9.176,
+    9.501
+   ],
+   [
+    "soda",
+    9.601,
+    9.901
+   ],
+   [
+    "and",
+    9.951,
+    10.026
+   ],
+   [
+    "vinegar",
+    10.076,
+    10.401
+   ],
+   [
+    "make",
+    10.451,
+    10.57
+   ],
+   [
+    "gas,",
+    10.701,
+    11.076
+   ],
+   [
+    "and",
+    11.126,
+    11.201
+   ],
+   [
+    "the",
+    11.226,
+    11.276
+   ],
+   [
+    "gas",
+    11.326,
+    11.61
+   ],
+   [
+    "pushes",
+    11.701,
+    12.001
+   ],
+   [
+    "the",
+    12.051,
+    12.101
+   ],
+   [
+    "foam",
+    12.176,
+    12.426
+   ],
+   [
+    "out.",
+    12.476,
+    12.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s571_005": {
+  "start": 12.635,
+  "end": 16.305,
+  "onsets": [],
+  "text": "His recipe calls for a spoon, and he uses a wheelbarrow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    13.001,
+    13.151
+   ],
+   [
+    "recipe",
+    13.201,
+    13.64
+   ],
+   [
+    "calls",
+    13.701,
+    14.001
+   ],
+   [
+    "for",
+    14.051,
+    14.151
+   ],
+   [
+    "a",
+    14.151,
+    14.276
+   ],
+   [
+    "spoon,",
+    14.276,
+    14.676
+   ],
+   [
+    "and",
+    14.726,
+    14.801
+   ],
+   [
+    "he",
+    14.826,
+    14.901
+   ],
+   [
+    "uses",
+    14.951,
+    15.226
+   ],
+   [
+    "a",
+    15.226,
+    15.401
+   ],
+   [
+    "wheelbarrow.",
+    15.401,
+    15.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s571_006": {
+  "start": 16.305,
+  "end": 20.285,
+  "onsets": [],
+  "text": "The foam takes the potato clock, the ant farm, and two judges.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.57,
+    16.645
+   ],
+   [
+    "foam",
+    16.72,
+    17.045
+   ],
+   [
+    "takes",
+    17.095,
+    17.345
+   ],
+   [
+    "the",
+    17.37,
+    17.42
+   ],
+   [
+    "potato",
+    17.47,
+    17.94
+   ],
+   [
+    "clock,",
+    18.02,
+    18.395
+   ],
+   [
+    "the",
+    18.445,
+    18.545
+   ],
+   [
+    "ant",
+    18.595,
+    18.82
+   ],
+   [
+    "farm,",
+    18.895,
+    19.22
+   ],
+   [
+    "and",
+    19.27,
+    19.345
+   ],
+   [
+    "two",
+    19.42,
+    19.595
+   ],
+   [
+    "judges.",
+    19.645,
+    20.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s571_007": {
+  "start": 20.285,
+  "end": 23.105,
+  "onsets": [],
+  "text": "Kids climb the bleachers, and it climbs after them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Kids",
+    20.645,
+    20.895
+   ],
+   [
+    "climb",
+    20.945,
+    21.22
+   ],
+   [
+    "the",
+    21.245,
+    21.295
+   ],
+   [
+    "bleachers,",
+    21.345,
+    21.845
+   ],
+   [
+    "and",
+    21.895,
+    21.97
+   ],
+   [
+    "it",
+    21.995,
+    22.045
+   ],
+   [
+    "climbs",
+    22.12,
+    22.545
+   ],
+   [
+    "after",
+    22.595,
+    22.87
+   ],
+   [
+    "them.",
+    22.92,
+    23.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s571_008": {
+  "start": 23.105,
+  "end": 26.685,
+  "onsets": [],
+  "text": "When the doors open, it slides down the hall like a train.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    23.52,
+    23.62
+   ],
+   [
+    "the",
+    23.645,
+    23.695
+   ],
+   [
+    "doors",
+    23.745,
+    24.07
+   ],
+   [
+    "open,",
+    24.12,
+    24.53
+   ],
+   [
+    "it",
+    24.645,
+    24.745
+   ],
+   [
+    "slides",
+    24.82,
+    25.26
+   ],
+   [
+    "down",
+    25.32,
+    25.47
+   ],
+   [
+    "the",
+    25.495,
+    25.545
+   ],
+   [
+    "hall",
+    25.62,
+    25.895
+   ],
+   [
+    "like",
+    25.945,
+    26.095
+   ],
+   [
+    "a",
+    26.12,
+    26.145
+   ],
+   [
+    "train.",
+    26.22,
+    26.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s571_009": {
+  "start": 26.685,
+  "end": 30.33,
+  "onsets": [],
+  "text": "His blue ribbon's stuck to the gym ceiling, and he needs a ladder.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    27.095,
+    27.245
+   ],
+   [
+    "blue",
+    27.32,
+    27.52
+   ],
+   [
+    "ribbon's",
+    27.57,
+    27.92
+   ],
+   [
+    "stuck",
+    27.995,
+    28.22
+   ],
+   [
+    "to",
+    28.27,
+    28.32
+   ],
+   [
+    "the",
+    28.345,
+    28.395
+   ],
+   [
+    "gym",
+    28.47,
+    28.745
+   ],
+   [
+    "ceiling,",
+    28.845,
+    29.245
+   ],
+   [
+    "and",
+    29.295,
+    29.37
+   ],
+   [
+    "he",
+    29.395,
+    29.47
+   ],
+   [
+    "needs",
+    29.52,
+    29.745
+   ],
+   [
+    "a",
+    29.77,
+    29.82
+   ],
+   [
+    "ladder.",
+    29.87,
+    30.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
