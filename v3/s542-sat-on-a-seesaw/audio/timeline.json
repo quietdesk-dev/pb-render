@@ -1,0 +1,662 @@
+{
+ "s542_001": {
+  "start": 0.0,
+  "end": 3.915,
+  "onsets": [],
+  "text": "This guy sat on a seesaw and ended up on a roof. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "sat",
+    0.576,
+    0.776
+   ],
+   [
+    "on",
+    0.801,
+    0.876
+   ],
+   [
+    "a",
+    0.901,
+    0.926
+   ],
+   [
+    "seesaw",
+    1.001,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "ended",
+    1.626,
+    1.901
+   ],
+   [
+    "up",
+    1.926,
+    2.051
+   ],
+   [
+    "on",
+    2.076,
+    2.176
+   ],
+   [
+    "a",
+    2.201,
+    2.251
+   ],
+   [
+    "roof.",
+    2.326,
+    2.65
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "what",
+    3.326,
+    3.451
+   ],
+   [
+    "happened.",
+    3.501,
+    3.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s542_002": {
+  "start": 3.915,
+  "end": 7.015,
+  "onsets": [],
+  "text": "He's sitting on one end, and there's nobody for the other end.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.251,
+    4.351
+   ],
+   [
+    "sitting",
+    4.426,
+    4.626
+   ],
+   [
+    "on",
+    4.701,
+    4.801
+   ],
+   [
+    "one",
+    4.851,
+    5.026
+   ],
+   [
+    "end,",
+    5.076,
+    5.276
+   ],
+   [
+    "and",
+    5.326,
+    5.401
+   ],
+   [
+    "there's",
+    5.426,
+    5.601
+   ],
+   [
+    "nobody",
+    5.676,
+    6.126
+   ],
+   [
+    "for",
+    6.176,
+    6.226
+   ],
+   [
+    "the",
+    6.276,
+    6.326
+   ],
+   [
+    "other",
+    6.401,
+    6.576
+   ],
+   [
+    "end.",
+    6.651,
+    6.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s542_003": {
+  "start": 7.015,
+  "end": 10.555,
+  "onsets": [],
+  "text": "Then the whole football team walks by, and they all want a turn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.376,
+    7.526
+   ],
+   [
+    "the",
+    7.576,
+    7.626
+   ],
+   [
+    "whole",
+    7.676,
+    7.901
+   ],
+   [
+    "football",
+    7.976,
+    8.33
+   ],
+   [
+    "team",
+    8.401,
+    8.676
+   ],
+   [
+    "walks",
+    8.726,
+    8.96
+   ],
+   [
+    "by,",
+    9.026,
+    9.326
+   ],
+   [
+    "and",
+    9.376,
+    9.451
+   ],
+   [
+    "they",
+    9.476,
+    9.576
+   ],
+   [
+    "all",
+    9.651,
+    9.826
+   ],
+   [
+    "want",
+    9.876,
+    10.051
+   ],
+   [
+    "a",
+    10.076,
+    10.101
+   ],
+   [
+    "turn.",
+    10.176,
+    10.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s542_004": {
+  "start": 10.555,
+  "end": 14.495,
+  "onsets": [],
+  "text": "They run, they jump, and they land on the other end together.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    10.926,
+    11.076
+   ],
+   [
+    "run,",
+    11.151,
+    11.53
+   ],
+   [
+    "they",
+    11.651,
+    11.776
+   ],
+   [
+    "jump,",
+    11.851,
+    12.22
+   ],
+   [
+    "and",
+    12.351,
+    12.426
+   ],
+   [
+    "they",
+    12.451,
+    12.551
+   ],
+   [
+    "land",
+    12.601,
+    12.926
+   ],
+   [
+    "on",
+    12.976,
+    13.076
+   ],
+   [
+    "the",
+    13.076,
+    13.126
+   ],
+   [
+    "other",
+    13.226,
+    13.401
+   ],
+   [
+    "end",
+    13.476,
+    13.626
+   ],
+   [
+    "together.",
+    13.676,
+    14.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s542_005": {
+  "start": 14.495,
+  "end": 16.645,
+  "onsets": [],
+  "text": "He goes up like toast out of a toaster.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.774,
+    14.849
+   ],
+   [
+    "goes",
+    14.899,
+    15.124
+   ],
+   [
+    "up",
+    15.199,
+    15.299
+   ],
+   [
+    "like",
+    15.324,
+    15.43
+   ],
+   [
+    "toast",
+    15.549,
+    15.849
+   ],
+   [
+    "out",
+    15.899,
+    15.949
+   ],
+   [
+    "of",
+    15.999,
+    16.024
+   ],
+   [
+    "a",
+    16.024,
+    16.149
+   ],
+   [
+    "toaster.",
+    16.149,
+    16.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s542_006": {
+  "start": 16.645,
+  "end": 20.435,
+  "onsets": [],
+  "text": "He flies over the swings, over the fence, and over the principal's car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.974,
+    17.049
+   ],
+   [
+    "flies",
+    17.124,
+    17.499
+   ],
+   [
+    "over",
+    17.524,
+    17.674
+   ],
+   [
+    "the",
+    17.699,
+    17.774
+   ],
+   [
+    "swings,",
+    17.874,
+    18.274
+   ],
+   [
+    "over",
+    18.324,
+    18.499
+   ],
+   [
+    "the",
+    18.524,
+    18.574
+   ],
+   [
+    "fence,",
+    18.649,
+    18.949
+   ],
+   [
+    "and",
+    19.024,
+    19.099
+   ],
+   [
+    "over",
+    19.124,
+    19.299
+   ],
+   [
+    "the",
+    19.324,
+    19.374
+   ],
+   [
+    "principal's",
+    19.424,
+    19.899
+   ],
+   [
+    "car.",
+    19.974,
+    20.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s542_007": {
+  "start": 20.435,
+  "end": 23.655,
+  "onsets": [],
+  "text": "The principal watches him go by and writes down his name.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.774,
+    20.824
+   ],
+   [
+    "principal",
+    20.874,
+    21.299
+   ],
+   [
+    "watches",
+    21.349,
+    21.674
+   ],
+   [
+    "him",
+    21.699,
+    21.824
+   ],
+   [
+    "go",
+    21.874,
+    22.049
+   ],
+   [
+    "by",
+    22.099,
+    22.399
+   ],
+   [
+    "and",
+    22.449,
+    22.524
+   ],
+   [
+    "writes",
+    22.599,
+    22.87
+   ],
+   [
+    "down",
+    22.924,
+    23.099
+   ],
+   [
+    "his",
+    23.124,
+    23.249
+   ],
+   [
+    "name.",
+    23.299,
+    23.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s542_008": {
+  "start": 23.655,
+  "end": 26.705,
+  "onsets": [],
+  "text": "He lands on the roof of the school, still sitting down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.999,
+    24.074
+   ],
+   [
+    "lands",
+    24.124,
+    24.474
+   ],
+   [
+    "on",
+    24.524,
+    24.624
+   ],
+   [
+    "the",
+    24.624,
+    24.699
+   ],
+   [
+    "roof",
+    24.774,
+    24.974
+   ],
+   [
+    "of",
+    24.999,
+    25.099
+   ],
+   [
+    "the",
+    25.099,
+    25.149
+   ],
+   [
+    "school,",
+    25.224,
+    25.649
+   ],
+   [
+    "still",
+    25.724,
+    25.949
+   ],
+   [
+    "sitting",
+    26.024,
+    26.249
+   ],
+   [
+    "down.",
+    26.299,
+    26.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s542_009": {
+  "start": 26.705,
+  "end": 29.66,
+  "onsets": [],
+  "text": "There are already three kids up there, eating sandwiches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There",
+    27.049,
+    27.124
+   ],
+   [
+    "are",
+    27.149,
+    27.224
+   ],
+   [
+    "already",
+    27.274,
+    27.574
+   ],
+   [
+    "three",
+    27.649,
+    27.84
+   ],
+   [
+    "kids",
+    27.899,
+    28.124
+   ],
+   [
+    "up",
+    28.199,
+    28.299
+   ],
+   [
+    "there,",
+    28.349,
+    28.524
+   ],
+   [
+    "eating",
+    28.599,
+    28.849
+   ],
+   [
+    "sandwiches.",
+    28.924,
+    29.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

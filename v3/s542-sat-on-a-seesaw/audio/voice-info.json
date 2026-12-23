@@ -1,0 +1,18 @@
+{
+ "stub": "s542-sat-on-a-seesaw",
+ "mode": "plain",
+ "phonemes": 567,
+ "batches": [
+  [
+   268,
+   298
+  ]
+ ],
+ "take_s": 29.66,
+ "words": 105,
+ "words_per_s": 3.54,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.341,
+ "problems": []
+}
