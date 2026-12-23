@@ -1,0 +1,657 @@
+{
+ "s591_001": {
+  "start": 0.0,
+  "end": 3.975,
+  "onsets": [],
+  "text": "This guy drove a toy car and got pulled over. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.276,
+    0.551
+   ],
+   [
+    "drove",
+    0.601,
+    0.851
+   ],
+   [
+    "a",
+    0.876,
+    0.926
+   ],
+   [
+    "toy",
+    1.001,
+    1.25
+   ],
+   [
+    "car",
+    1.326,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "got",
+    1.851,
+    2.01
+   ],
+   [
+    "pulled",
+    2.101,
+    2.326
+   ],
+   [
+    "over.",
+    2.351,
+    2.67
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "what",
+    3.326,
+    3.451
+   ],
+   [
+    "happened.",
+    3.501,
+    3.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s591_002": {
+  "start": 3.975,
+  "end": 7.845,
+  "onsets": [],
+  "text": "It's the fastest one they sell, and he hasn't read the part about brakes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.351,
+    4.501
+   ],
+   [
+    "the",
+    4.526,
+    4.576
+   ],
+   [
+    "fastest",
+    4.651,
+    5.101
+   ],
+   [
+    "one",
+    5.151,
+    5.301
+   ],
+   [
+    "they",
+    5.351,
+    5.476
+   ],
+   [
+    "sell,",
+    5.576,
+    5.826
+   ],
+   [
+    "and",
+    5.876,
+    5.951
+   ],
+   [
+    "he",
+    5.976,
+    6.051
+   ],
+   [
+    "hasn't",
+    6.076,
+    6.326
+   ],
+   [
+    "read",
+    6.376,
+    6.551
+   ],
+   [
+    "the",
+    6.576,
+    6.626
+   ],
+   [
+    "part",
+    6.676,
+    6.876
+   ],
+   [
+    "about",
+    6.901,
+    7.101
+   ],
+   [
+    "brakes.",
+    7.151,
+    7.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s591_003": {
+  "start": 7.845,
+  "end": 10.525,
+  "onsets": [],
+  "text": "It jumps the curb and goes right out into traffic.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.951,
+    8.026
+   ],
+   [
+    "jumps",
+    8.076,
+    8.401
+   ],
+   [
+    "the",
+    8.451,
+    8.501
+   ],
+   [
+    "curb",
+    8.576,
+    8.926
+   ],
+   [
+    "and",
+    8.951,
+    9.026
+   ],
+   [
+    "goes",
+    9.076,
+    9.326
+   ],
+   [
+    "right",
+    9.401,
+    9.601
+   ],
+   [
+    "out",
+    9.651,
+    9.801
+   ],
+   [
+    "into",
+    9.826,
+    10.001
+   ],
+   [
+    "traffic.",
+    10.051,
+    10.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s591_004": {
+  "start": 10.525,
+  "end": 13.555,
+  "onsets": [],
+  "text": "He runs after it, but it only goes faster.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.876,
+    10.951
+   ],
+   [
+    "runs",
+    11.001,
+    11.301
+   ],
+   [
+    "after",
+    11.376,
+    11.676
+   ],
+   [
+    "it,",
+    11.726,
+    11.801
+   ],
+   [
+    "but",
+    11.851,
+    11.951
+   ],
+   [
+    "it",
+    11.976,
+    12.026
+   ],
+   [
+    "only",
+    12.076,
+    12.351
+   ],
+   [
+    "goes",
+    12.401,
+    12.601
+   ],
+   [
+    "faster.",
+    12.651,
+    13.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s591_005": {
+  "start": 13.555,
+  "end": 16.725,
+  "onsets": [],
+  "text": "A cop on a motorcycle turns on his lights and follows it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    13.836,
+    13.886
+   ],
+   [
+    "cop",
+    13.961,
+    14.211
+   ],
+   [
+    "on",
+    14.236,
+    14.311
+   ],
+   [
+    "a",
+    14.336,
+    14.386
+   ],
+   [
+    "motorcycle",
+    14.436,
+    15.05
+   ],
+   [
+    "turns",
+    15.136,
+    15.411
+   ],
+   [
+    "on",
+    15.436,
+    15.536
+   ],
+   [
+    "his",
+    15.561,
+    15.686
+   ],
+   [
+    "lights",
+    15.736,
+    16.011
+   ],
+   [
+    "and",
+    16.036,
+    16.111
+   ],
+   [
+    "follows",
+    16.186,
+    16.611
+   ],
+   [
+    "it.",
+    16.661,
+    16.711
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s591_006": {
+  "start": 16.725,
+  "end": 20.285,
+  "onsets": [],
+  "text": "It goes through the drive-in bank, and the bank gives it a lollipop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    17.161,
+    17.236
+   ],
+   [
+    "goes",
+    17.286,
+    17.536
+   ],
+   [
+    "through",
+    17.611,
+    17.786
+   ],
+   [
+    "the",
+    17.811,
+    17.861
+   ],
+   [
+    "drive-in",
+    17.911,
+    18.311
+   ],
+   [
+    "bank,",
+    18.361,
+    18.611
+   ],
+   [
+    "and",
+    18.661,
+    18.736
+   ],
+   [
+    "the",
+    18.761,
+    18.811
+   ],
+   [
+    "bank",
+    18.861,
+    19.08
+   ],
+   [
+    "gives",
+    19.186,
+    19.361
+   ],
+   [
+    "it",
+    19.386,
+    19.436
+   ],
+   [
+    "a",
+    19.486,
+    19.536
+   ],
+   [
+    "lollipop.",
+    19.586,
+    20.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s591_007": {
+  "start": 20.285,
+  "end": 23.625,
+  "onsets": [],
+  "text": "Then it stops at a drive-through, because the battery's dead.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    20.636,
+    20.761
+   ],
+   [
+    "it",
+    20.786,
+    20.861
+   ],
+   [
+    "stops",
+    20.911,
+    21.286
+   ],
+   [
+    "at",
+    21.336,
+    21.361
+   ],
+   [
+    "a",
+    21.361,
+    21.511
+   ],
+   [
+    "drive-through,",
+    21.511,
+    22.086
+   ],
+   [
+    "because",
+    22.136,
+    22.361
+   ],
+   [
+    "the",
+    22.386,
+    22.436
+   ],
+   [
+    "battery's",
+    22.486,
+    22.96
+   ],
+   [
+    "dead.",
+    23.036,
+    23.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s591_008": {
+  "start": 23.625,
+  "end": 26.285,
+  "onsets": [],
+  "text": "The cop kneels down and asks it for its license.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.761,
+    23.811
+   ],
+   [
+    "cop",
+    23.861,
+    24.136
+   ],
+   [
+    "kneels",
+    24.211,
+    24.486
+   ],
+   [
+    "down",
+    24.536,
+    24.836
+   ],
+   [
+    "and",
+    24.861,
+    24.936
+   ],
+   [
+    "asks",
+    25.011,
+    25.261
+   ],
+   [
+    "it",
+    25.311,
+    25.386
+   ],
+   [
+    "for",
+    25.436,
+    25.536
+   ],
+   [
+    "its",
+    25.561,
+    25.711
+   ],
+   [
+    "license.",
+    25.761,
+    26.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s591_009": {
+  "start": 26.285,
+  "end": 29.319,
+  "onsets": [],
+  "text": "They let him go, but they put a tiny boot on its wheel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    26.611,
+    26.686
+   ],
+   [
+    "let",
+    26.736,
+    26.836
+   ],
+   [
+    "him",
+    26.861,
+    26.986
+   ],
+   [
+    "go,",
+    27.036,
+    27.436
+   ],
+   [
+    "but",
+    27.511,
+    27.611
+   ],
+   [
+    "they",
+    27.636,
+    27.711
+   ],
+   [
+    "put",
+    27.761,
+    27.861
+   ],
+   [
+    "a",
+    27.886,
+    27.936
+   ],
+   [
+    "tiny",
+    28.011,
+    28.361
+   ],
+   [
+    "boot",
+    28.436,
+    28.636
+   ],
+   [
+    "on",
+    28.661,
+    28.761
+   ],
+   [
+    "its",
+    28.786,
+    28.93
+   ],
+   [
+    "wheel.",
+    28.986,
+    29.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
