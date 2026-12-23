@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s550_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy washed his dog and lost the whole living room. Here's why.",
+  "file": "audio/s550_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s550_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom's boss is coming for dinner, and the dog smells.",
+  "file": "audio/s550_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s550_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bath goes great. He just forgets to shut the bathroom door.",
+  "file": "audio/s550_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s550_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A wet dog can shake off most of its water in four seconds.",
+  "file": "audio/s550_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s550_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The first shake gets the hallway.",
+  "file": "audio/s550_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s550_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The second shake gets the white couch, the TV, and the curtains.",
+  "file": "audio/s550_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s550_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the dog runs in circles with shampoo on his head.",
+  "file": "audio/s550_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s550_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The boss walks in at the third shake.",
+  "file": "audio/s550_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s550_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog falls asleep in the only dry spot, on the boss's coat.",
+  "file": "audio/s550_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

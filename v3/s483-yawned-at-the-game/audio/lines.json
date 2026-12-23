@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s483_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy yawned and put a whole stadium to sleep. Here's why.",
+  "file": "audio/s483_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s483_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's in the front row, and he stayed up late last night.",
+  "file": "audio/s483_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s483_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The camera puts his yawn on the giant screen.",
+  "file": "audio/s483_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s483_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Yawns are contagious, so everybody who sees it yawns, too.",
+  "file": "audio/s483_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s483_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It hits the band, and the tuba yawns the loudest.",
+  "file": "audio/s483_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s483_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The quarterback yawns in the middle of a throw.",
+  "file": "audio/s483_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s483_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ball rolls into the end zone, and nobody chases it.",
+  "file": "audio/s483_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s483_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By halftime, both teams are asleep, and the ref's snoring into his whistle.",
+  "file": "audio/s483_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s483_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody puts a blanket on the mascot.",
+  "file": "audio/s483_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

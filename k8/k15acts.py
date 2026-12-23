@@ -369,7 +369,7 @@ PRE['rake'] = pre_rake
 
 def a_rake():
     p = X.rp; T = X.Tp; rotw('spine05', X.Lf, 4); rotw('spine03', X.Lf, 9 + 5 * p); rotw('spine01', X.Lf, 4); UPD(); G = X.root_w + X.F * (1.28 + 0.15 * p); G.z = 0.0; d = (X.F * 0.62 - UP * 0.785).normalized(); n = (X.F * 0.785 + UP * 0.62).normalized()
-    for s, sx, l in (('R', -1, 1.13), ('L', 1, 1.58)):
+    for s, sx, l in (('R', -1, 0.98), ('L', 1, 1.34)):
         ik(s, palm_to_wrist(G - d * l - X.Lf * 0.02, n, 0.07), 1.0, n, -X.Lf * sx, pole=wb(f'upperarm01.{s}') - UP * 0.45 + X.Lf * sx * 0.25 - X.F * 0.25); fing(s, base=88, perf={1: -40}, live=0.5)
     act([(-9, G)], w_head=0.45, blinks=(0.4 * T,), tilt=0.8)
 
@@ -471,4 +471,96 @@ def a_duck_walk():
     a = {s: (wb(f'foot.{s}'), wt(f'foot.{s}') - wb(f'foot.{s}')) for s in 'LR'}; slide(-0.17, -0.10); rotw('root', X.Lf, 26); UPD()
     for s, sx in (('L', 1), ('R', -1)): leg(s, a[s][0], X.F * 0.9 - UP * 0.2 + X.Lf * sx * 0.12, a[s][1], raw=True)
     rotw('spine05', X.Lf, 8); rotw('spine03', X.Lf, 14); rotw('spine01', X.Lf, 6); rotw('neck01', X.Lf, -16); UPD(); act([(-9, g_face())], w_head=0.35, blinks=(0.4,), worry=0.5); UPD(); hc = hcw(); S0 = wb('upperarm01.R'); fd = (X.F * 0.55 + X.Lf * 0.60 + UP * 0.10).normalized()
-    ik('R', palm_to_wrist(hc + UP * 0.165 - X.F * 0.01, fd), 1.0, fd, -UP, pole=S0 - X.Lf * 0.45 + X.F * 0.15 + UP * 0.10); fing('R', base=6, live=1); fing('L')
+    ik('R', palm_to_wrist(hc + UP * 0.215 - X.F * 0.01, fd), 1.0, fd, -UP, pole=S0 - X.Lf * 0.45 + X.F * 0.15 + UP * 0.10); fing('R', base=6, live=1); fing('L')
+
+
+# ---------------- s367: jumps off the couch arm, elbow first
+STILLBASE += ('flying_elbow',); NOHANG += ('flying_elbow',); ONEOFF['flying_elbow'] = 1.2
+
+
+def pre_flying_elbow(t, u):
+    h = hipsz(); z0 = h.z; g = min(t, 1.2); x = 0.34 * g / 0.2 if g < 0.2 else 0.34 + 1.42 * (g - 0.2) if g < 0.87 else 1.29 + 0.20 * (1 - (1 - min(1.0, (g - 0.87) / 0.3)) ** 2)
+    z = key(g, [(0.0, 0.60 + z0 - 0.22), (0.2, 0.60 + z0 + 0.02)]) if g < 0.2 else 0.60 + z0 + 0.02 + 1.1 * (g - 0.2) - 3.65 * (g - 0.2) ** 2 if g < 0.87 else key(g, [(0.87, 0.60), (1.10, 0.17)]); z = max(0.16, z)
+    a = key(g, [(0.0, 22.0), (0.30, 82.0), (0.70, 96.0), (0.87, 112.0), (1.12, 90.0)]); roll = -76 * ss((g - 0.92) / 0.26); hip = V((h.x, h.y, 0)) + X.F * x + UP * z
+    tilt_to(a, hip); U, W = axes(a); X.rig.matrix_world = Matrix.Translation(hip) @ Matrix.Rotation(math.radians(roll), 4, U) @ Matrix.Translation(-hip) @ X.rig.matrix_world; UPD(); Rm = Matrix.Rotation(math.radians(roll), 3, U); W = Rm @ W; S = Rm @ X.Lf; ld = ss((g - 0.95) / 0.22); X.side_ax = S; X.ax = (U, W, S, ld); k = ss((g - 0.14) / 0.2)
+    for s, sx in (('L', 1), ('R', -1)):
+        hj = wb(f'upperleg01.{s}'); g0 = V((h.x, h.y, 0)) + X.F * (0.14 if s == 'L' else -0.16) + UP * (0.60 + X.pin[s].z) + X.Lf * sx * 0.10; g0 = hj + (g0 - hj) * min(1.0, 0.83 / max(0.01, (g0 - hj).length)); air = hj - U * (0.76 if s == 'L' else 0.66) - W * (0.06 if s == 'L' else 0.24); dn = hj - U * (0.66 if s == 'L' else 0.52) + W * (0.10 if s == 'L' else 0.22)
+        leg(s, g0.lerp(air, k).lerp(dn, ld), (X.F * 0.9 - UP * 0.3).lerp(W * 0.7 - U * 0.5, k), (X.F - UP * 0.1).lerp(-U * 0.9 + W * 0.2, k))
+
+
+PRE['flying_elbow'] = pre_flying_elbow
+
+
+def a_flying_elbow():
+    t = min(X.t, 1.2); U, W, S, ld = X.ax; k = ss((t - 0.10) / 0.24); rotw('neck01', S, -14 * k * (1 - ld)); rotw('spine03', S, -6 * k * (1 - ld) + 8 * ld + 0.6 * per(X.u, 1.6) * ld); UPD()
+    for s, sx in (('R', -1), ('L', 1)):
+        S0 = wb(f'upperarm01.{s}'); q0 = S0 + (X.F * 0.24 + UP * 0.10 if s == 'R' else -X.F * 0.26 - UP * 0.28) + X.Lf * sx * 0.08
+        if s == 'R': q1 = S0 + W * 0.10 + U * 0.02 + S * 0.10; pl = S0 + W * 0.40 + U * 0.16; f1 = (S * 0.6 - W * 0.6 + U * 0.3).normalized(); q2 = S0 + W * 0.26 + U * 0.16 + S * 0.10; f2 = (U * 0.7 + W * 0.5).normalized()
+        else: q1 = S0 - U * 0.42 - W * 0.16 + S * 0.20; pl = S0 - W * 0.3 + S * 0.35; f1 = (-U * 0.8 + S * 0.3 - W * 0.2).normalized(); q2 = S0 + W * 0.34 - U * 0.16; f2 = (W * 0.7 - U * 0.4 - S * 0.4).normalized()
+        fd = X.F.lerp(f1, k).lerp(f2, ld).normalized(); pm = (-X.Lf * sx).lerp(W if s == 'L' else -S * sx, k); pm = pm.normalized() if pm.length > 0.05 else W; ik(s, palm_to_wrist(q0.lerp(q1, k).lerp(q2, ld), fd), 1.0, fd, pm, pole=pl.lerp(S0 + W * 0.2 - U * 0.4, ld))
+        if s == 'R' and ld < 0.5: fist('R')
+        else: fing(s, base=10, live=1.5)
+    act_t([(-9, g_face())], w_head=0.1, blinks=(), lid=0.9 * ld, worry=ld, raise_=0.5 * (1 - ld), tilt=0.5)
+
+
+# ================================================================ hands at the CARTOON head (much bigger than the 3D head: about 0.174 m to each side, 0.20 m up and down, same centre). Checked with heads on, 12-22.
+def face_pt(dx, dy, out=0.17):
+    """A point on the drawn face: dx = screen right, dy = up, out = toward the camera (m)."""
+    r, f = cam_axes(); return hcw() + r * dx + UP * dy - f * out
+
+
+if K13.ON:
+    def phone_c(): return face_pt(-0.180, -0.045, 0.10)
+    def _phone_ax(): r, f = cam_axes(); return (f * 0.92 + r * 0.39).normalized(), (UP * 0.95 - r * 0.22).normalized()
+    MAKE['phone_call'] = lambda: [box('prop.phone', (0.076, 0.155, 0.012), phone_c(), _phone_ax()[0], _phone_ax()[1], '#23262D', bone='head')]
+    def a_phone_call():   # as in k10acts2, but the phone and the hand sit at the drawn ear
+        u = X.u; T = X.Tp; ch = wb('spine01'); r, f = cam_axes()
+        g = win(u, 0.5, T - 0.7, 0.5, 0.5); p = ch + X.F * 0.32 + X.Lf * 0.16 - UP * 0.12 + UP * 0.03 * per(u, 0.9) + X.F * 0.02 * per(u, 0.6)
+        fl = (X.F * 0.8 + X.Lf * 0.3 + UP * 0.2).normalized(); ik('L', palm_to_wrist(p, fl), g, fl, (UP * 0.7 - X.Lf * 0.6)); fing('L', base=-2, live=5); talkjaw()
+        act([(-9, g_face()), (0.35 * T, g_left() - UP * 0.2), (0.7 * T, g_face())], w_head=0.6, blinks=(0.3 * T, 0.8 * T), raise_=0.35, tilt=2.5, nods=(0.15 * T, 0.6 * T)); UPD()
+        n, l = _phone_ax(); fd = (l * 0.95 + r * 0.25).normalized(); ik('R', palm_to_wrist(phone_c() - n * 0.024 - l * 0.035, fd), 1.0, fd, n, pole=wb('upperarm01.R') - UP * 0.35 - r * 0.30 - f * 0.10); fing('R', base=22, perf={1: 5}, live=1.2); X.phone_now = (phone_c(), n, l)
+    def a_hold_head():
+        u = X.u; T = X.Tp; r, f = cam_axes(); rotw('spine03', X.Lf, 6); rotw('spine01', X.F, 2.5 * per(u, 0.35)); fing('L')
+        act([(-9, g_down()), (0.5 * T, g_down() + X.F * 0.5), (0.8 * T, g_down())], w_head=0.35, blinks=(0.2 * T,), lid=0.6, worry=1.0, tilt=3.5); UPD()
+        fd = (r * 0.90 + UP * 0.30).normalized(); ik('R', palm_to_wrist(face_pt(0.015, 0.095, 0.16), fd), 1.0, fd, f, pole=wb('upperarm01.R') - r * 0.45 + UP * 0.12 - f * 0.15); fing('R', base=6, live=1.5)
+    def a_hands_head():
+        u = X.u; T = X.Tp; rotw('spine01', X.F, 2.5 * per(u, 0.7)); c = g_cam(); act([(-9, c), (0.3 * T, c + X.Lf * 2.2), (0.55 * T, c - X.Lf * 2.2), (0.8 * T, c)], w_head=0.45, blinks=(0.33 * T, 0.85 * T), raise_=0.9, worry=0.7, tilt=2.5); UPD(); r, f = cam_axes()
+        for s, sx in (('R', -1), ('L', 1)):
+            fd = (UP * 0.75 - r * sx * 0.62).normalized(); ik(s, palm_to_wrist(face_pt(sx * 0.150, 0.135, 0.07), fd), 1.0, fd, (-r * sx * 0.75 - UP * 0.6 + f * 0.2).normalized(), pole=wb(f'upperarm01.{s}') + r * sx * 0.6 + UP * 0.05); fing(s, base=6, live=2.5)
+    def a_rub_eyes():
+        u = X.u; T = X.Tp; rotw('neck01', X.Lf, 6); act([(-9, g_cam() - UP)], w_head=0.4, lid=1.0, worry=0.7, tilt=3); UPD(); r, f = cam_axes()
+        for s, sx in (('R', -1), ('L', 1)):
+            fd = (UP * 0.8 - r * sx * 0.45).normalized(); ik(s, palm_to_wrist(face_pt(sx * (0.070 + 0.008 * per(u, 1.8)), 0.005 + 0.008 * per(u, 1.8, 1.57), 0.16), fd, 0.085), 1.0, fd, f, pole=wb(f'upperarm01.{s}') + r * sx * 0.35 - UP * 0.35 - f * 0.15); fing(s, base=75, perf={1: -35}, live=1)
+
+
+# ---------------- s339: rolls out of bed (0.55 m up), head on screen left
+STILLBASE += ('roll_drop',); NOHANG += ('roll_drop',); ONEOFF['roll_drop'] = 1.0
+
+
+def pre_roll_drop(t, u):
+    h = hipsz(); g = min(t, 1.0); r = key(g, [(0.0, 0.0), (0.42, 62.0), (0.70, 100.0), (0.78, 88.0), (0.92, 94.0)]); z = 0.68 if g < 0.36 else max(0.17, 0.68 - 4.9 * (g - 0.36) ** 2) + 0.03 * pulse(g, 0.70, 0.84); out = 0.50 * ss(g / 0.55); hip = V((h.x, h.y, 0)) - X.Lf * out + UP * z
+    tilt_to(-90, hip); U, W = axes(-90); Rm3 = Matrix.Rotation(math.radians(r), 3, U)
+    if (Rm3 @ W).dot(X.Lf) > 0: r = -r; Rm3 = Matrix.Rotation(math.radians(r), 3, U)   # toward the camera
+    X.rig.matrix_world = Matrix.Translation(hip) @ Rm3.to_4x4() @ Matrix.Translation(-hip) @ X.rig.matrix_world; UPD(); W = Rm3 @ W; S = Rm3 @ X.Lf; X.side_ax = S; ld = ss((g - 0.62) / 0.24); fl = pulse(g, 0.34, 0.74); X.ax = (U, W, S, ld, fl)
+    for s, sx in (('L', 1), ('R', -1)):
+        hj = wb(f'upperleg01.{s}'); dn = -1 if (S * sx).z < 0 else 1; an = hj - U * lerp(0.80, 0.60 if dn > 0 else 0.68, ld) + W * lerp(0.03, 0.30 if dn > 0 else 0.10, ld) + W * 0.22 * fl * (1 if dn > 0 else 0.4); leg(s, an, W * 0.8 - U * 0.5, W * 0.6 - U * 0.6)
+
+
+PRE['roll_drop'] = pre_roll_drop
+
+
+def a_roll_drop():
+    t = X.t; U, W, S, ld, fl = X.ax; rotw('neck01', S, 6 * ld); rotw('spine03', S, 7 * ld + 0.6 * per(X.u, 1.2) * ld); UPD()
+    for s, sx in (('R', -1), ('L', 1)):
+        S0 = wb(f'upperarm01.{s}'); q0 = S0 - U * 0.40 + W * 0.16 - S * sx * 0.10; q1 = S0 + W * 0.42 + U * 0.10 + S * sx * 0.12; low = (S * sx).z < 0; q2 = S0 + W * (0.40 if low else 0.30) + U * (0.20 if low else -0.22); q2.z = max(0.05, q2.z if not low else 0.06); p = q0.lerp(q1, max(fl, ss((t - 0.3) / 0.2))).lerp(q2, ld); fd = (p - S0).normalized()
+        ik(s, palm_to_wrist(p, fd), 1.0, fd, (-S * sx * 0.8 - W * 0.2).lerp(-UP, ld).normalized(), pole=S0 + S * sx * 0.25 - U * 0.30 + W * 0.05); fing(s, base=8 - 14 * fl, live=1.5)
+    act_t([(-9, wb('head') + W * 1.2)], w_head=0.1, blinks=(), lid=1.0 - 0.9 * ss((t - 0.35) / 0.1) + 0.7 * ld, raise_=fl, worry=ld, tilt=0.5)
+
+
+if K13.ON:
+    def a_hold_leg():   # as in k10acts2, but on the LEFT knee: it sticks out on the screen (hands on the near knee read as hands in the lap), and less lean (the collar tore)
+        u = X.u; T = X.Tp; B.seated_settle(X.rig, 1.0, 0.0, None); rotw('spine05', X.Lf, 5); rotw('spine03', X.Lf, 8); rotw('spine01', X.Lf, 5 + 2 * per(u, 0.5)); rotw('spine03', UP, 8); UPD()
+        kn = wb('lowerleg01.L'); th = (kn - wb('upperleg01.L')).normalized(); r = 0.012 * per(u, 0.7)
+        fd = (X.F * 0.6 + X.Lf * 0.75 - UP * 0.25).normalized(); ik('R', palm_to_wrist(kn + UP * 0.082 - X.Lf * 0.030 - th * (0.075 - r), fd), 1.0, fd, -UP, pole=wb('upperarm01.R') - X.Lf * 0.25 - UP * 0.35 + X.F * 0.15); fing('R', base=14, live=2)
+        fl = (X.F * 0.75 - X.Lf * 0.35 - UP * 0.45).normalized(); ik('L', palm_to_wrist(kn + UP * 0.040 + X.Lf * 0.068 + th * (0.015 + r), fl), 1.0, fl, (-X.Lf * 0.75 - UP * 0.55), pole=wb('upperarm01.L') + X.Lf * 0.30 - UP * 0.35); fing('L', base=16, live=2)
+        act([(-9, kn), (0.45 * T, g_face()), (0.7 * T, kn)], w_head=0.45, blinks=(0.25 * T, 0.6 * T), worry=1.0, lid=0.25)

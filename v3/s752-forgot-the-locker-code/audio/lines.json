@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s752_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy forgot his gym code and ended up fighting a stranger. Here's why.",
+  "file": "audio/s752_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s752_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He spills a whole smoothie on himself, and he needs his clean clothes.",
+  "file": "audio/s752_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s752_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're in his locker, and he forgot the code.",
+  "file": "audio/s752_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s752_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lost and found has one thing in it, a karate suit.",
+  "file": "audio/s752_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s752_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next door, there's a karate tournament, and they're missing a fighter.",
+  "file": "audio/s752_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s752_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man with a clipboard sees the suit and pushes him onto the mat.",
+  "file": "audio/s752_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s752_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tries to explain, and somebody hits a gong.",
+  "file": "audio/s752_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s752_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs in circles until the other guy gets dizzy and falls.",
+  "file": "audio/s752_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s752_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes home in the karate suit, holding a second-place trophy.",
+  "file": "audio/s752_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

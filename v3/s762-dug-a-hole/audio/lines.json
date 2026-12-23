@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s762_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dug a hole and almost blew up his street. Here's why.",
+  "file": "audio/s762_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s762_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants to plant a tree for his mom.",
+  "file": "audio/s762_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s762_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two feet down, his shovel hits something hard, so he hits it harder.",
+  "file": "audio/s762_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s762_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a yellow pipe, and it starts to hiss.",
+  "file": "audio/s762_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s762_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the whole yard smells like rotten eggs.",
+  "file": "audio/s762_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s762_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That smell means gas, and one spark could blow up the house.",
+  "file": "audio/s762_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s762_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters knock on every door, and the whole street walks out in pajamas.",
+  "file": "audio/s762_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s762_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They all sleep in the school gym, on the wrestling mats.",
+  "file": "audio/s762_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s762_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, he makes pancakes for the whole street, and nobody says thank you.",
+  "file": "audio/s762_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

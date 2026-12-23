@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s587_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl met a camel and had to throw out her clothes. Here's why.",
+  "file": "audio/s587_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s587_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The camel at the zoo chews sideways, and she thinks that's hilarious.",
+  "file": "audio/s587_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s587_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she gets really close and does it back.",
+  "file": "audio/s587_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s587_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The camel's ears go down, and its cheeks fill up.",
+  "file": "audio/s587_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s587_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Camel spit is part spit and part stomach.",
+  "file": "audio/s587_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s587_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It hits her face, her hair, and both of her shoes.",
+  "file": "audio/s587_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s587_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A mom covers her baby's nose and crosses the street.",
+  "file": "audio/s587_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s587_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She throws her clothes away and walks to the gift shop in a trash bag.",
+  "file": "audio/s587_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s587_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The only thing left in her size is a camel costume.",
+  "file": "audio/s587_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s615_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went to sleep alone and woke up with a roommate. Here's what happened.",
+  "file": "audio/s615_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s615_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a hot night, so she leaves her window open.",
+  "file": "audio/s615_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s615_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At two, a raccoon climbs in and sniffs her face.",
+  "file": "audio/s615_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s615_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Raccoon paws are super sensitive, and they work almost like hands.",
+  "file": "audio/s615_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s615_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It opens her snack drawer, and her lunch box, and her lip gloss.",
+  "file": "audio/s615_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s615_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, it's sitting in her chair, wearing her hoodie.",
+  "file": "audio/s615_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s615_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She yells at it. It throws a pretzel at her.",
+  "file": "audio/s615_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s615_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad comes in with a broom, and it takes the broom.",
+  "file": "audio/s615_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s615_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It finally leaves through the front door with her backpack on.",
+  "file": "audio/s615_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

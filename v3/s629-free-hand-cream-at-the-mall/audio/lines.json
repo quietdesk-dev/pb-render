@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s629_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl tried some free hand cream and lost all her money. Here's why.",
+  "file": "audio/s629_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s629_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A guy at a mall stand asks for her hand, and she's polite.",
+  "file": "audio/s629_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s629_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her hand's so soft that she buys the cream.",
+  "file": "audio/s629_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s629_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he does half her hair, so she buys the hair iron too.",
+  "file": "audio/s629_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s629_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says no to the back massager, and it's already on her back.",
+  "file": "audio/s629_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s629_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She buys a case for a phone she doesn't have.",
+  "file": "audio/s629_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s629_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By closing time, she's got six bags and no bus money.",
+  "file": "audio/s629_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s629_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom says take it all back, so she goes.",
+  "file": "audio/s629_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s629_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, she's at the stand, holding somebody's hand.",
+  "file": "audio/s629_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

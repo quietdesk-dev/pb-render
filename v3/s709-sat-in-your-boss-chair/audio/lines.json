@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s709_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat in his boss's chair and sold the whole company. Here's why.",
+  "file": "audio/s709_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s709_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He empties the trash at night, and the boss is on vacation.",
+  "file": "audio/s709_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s709_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He only wants to spin around in it.",
+  "file": "audio/s709_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s709_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the door opens, and two men in suits walk in.",
+  "file": "audio/s709_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s709_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They say, sir, it's an honor, and he's too scared to say no.",
+  "file": "audio/s709_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s709_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They put a paper down, and he signs where they point.",
+  "file": "audio/s709_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s709_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, there's a new name on the building.",
+  "file": "audio/s709_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s709_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His boss calls from the beach, and he lets it ring.",
+  "file": "audio/s709_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s709_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets the big chair, and he still does the trash.",
+  "file": "audio/s709_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

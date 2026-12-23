@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s490_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl was falling asleep and heard an explosion. Here's what happened.",
+  "file": "audio/s490_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s490_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's so loud that she jumps out of bed and screams.",
+  "file": "audio/s490_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s490_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her whole family runs in. Nobody else heard a thing.",
+  "file": "audio/s490_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s490_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next night, boom, it happens again.",
+  "file": "audio/s490_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s490_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad climbs on the roof in his underwear with a shovel.",
+  "file": "audio/s490_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s490_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He finds one leaf.",
+  "file": "audio/s490_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s490_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bang's inside her head. A sleepy brain can make up a giant noise.",
+  "file": "audio/s490_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s490_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It has a real name, too. Exploding head syndrome. And it's harmless.",
+  "file": "audio/s490_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s490_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next week, a truck hits their mailbox, and she sleeps right through it.",
+  "file": "audio/s490_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

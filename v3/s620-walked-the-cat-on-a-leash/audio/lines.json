@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s620_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy walked his cat and had to be rescued. Here's why.",
+  "file": "audio/s620_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s620_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He buys a tiny leash, and the cat hates every step.",
+  "file": "audio/s620_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s620_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a dog barks, and the cat runs up a tree.",
+  "file": "audio/s620_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s620_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Cats climb up great. Backing down is the hard part.",
+  "file": "audio/s620_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s620_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he climbs up after him, branch by branch, all the way.",
+  "file": "audio/s620_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s620_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He reaches out, and the cat steps on his face and jumps down.",
+  "file": "audio/s620_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s620_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now the guy's at the top, and he can't get down, either.",
+  "file": "audio/s620_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s620_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes a fire truck to get him down, and the dog comes to watch.",
+  "file": "audio/s620_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s620_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cat's at home, watching him through the window.",
+  "file": "audio/s620_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
