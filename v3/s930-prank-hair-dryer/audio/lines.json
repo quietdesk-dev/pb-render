@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s930_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl dried her hair, and her family ran out screaming. Here's why.",
+  "file": "audio/s930_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s930_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother filled the hair dryer with baby powder.",
+  "file": "audio/s930_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s930_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She turns it on, and she's white from head to toe.",
+  "file": "audio/s930_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s930_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's in her eyes, so she can't see a thing.",
+  "file": "audio/s930_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s930_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dryer pops, and every light in the house goes out.",
+  "file": "audio/s930_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s930_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She walks down the stairs in her long white nightgown, with her arms out.",
+  "file": "audio/s930_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s930_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's moaning, because her mouth's full of powder.",
+  "file": "audio/s930_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s930_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom runs, her brother runs, and grandpa jumps out the window.",
+  "file": "audio/s930_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s930_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandpa comes back with a flashlight, a fishing net, and a lot of garlic.",
+  "file": "audio/s930_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

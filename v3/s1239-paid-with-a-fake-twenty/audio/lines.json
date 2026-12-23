@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1239_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy bought a soda and ended up in a police car. Here's why.",
+  "file": "audio/s1239_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1239_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's birthday money, and it's from his grandma.",
+  "file": "audio/s1239_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1239_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cashier draws a line on it with a special pen.",
+  "file": "audio/s1239_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1239_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On good money the line stays light, and on fake paper it turns black.",
+  "file": "audio/s1239_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1239_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It turns black, and the cashier's finger goes under the counter.",
+  "file": "audio/s1239_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1239_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Four cops come in, and he's still got the straw in his mouth.",
+  "file": "audio/s1239_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1239_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They look closer. In tiny letters, it says, for movies only.",
+  "file": "audio/s1239_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1239_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma bought them online. She thought it was a sale.",
+  "file": "audio/s1239_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1239_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She comes to get him out, with a whole purse of them.",
+  "file": "audio/s1239_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

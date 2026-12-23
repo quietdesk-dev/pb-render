@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s981_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl hugged her old teddy bear, and it hugged her back. Here's what happened.",
+  "file": "audio/s981_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s981_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hasn't seen him since she was six, and he's gotten fat.",
+  "file": "audio/s981_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s981_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tells him about school, and his stomach moves.",
+  "file": "audio/s981_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s981_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She thinks it's her, so she squeezes again.",
+  "file": "audio/s981_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s981_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he squeaks, and he's not that kind of bear.",
+  "file": "audio/s981_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s981_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Mice love soft stuffing, and they've got a hole behind his ear.",
+  "file": "audio/s981_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s981_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad looks in, and he counts eleven babies.",
+  "file": "audio/s981_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s981_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The mom comes out and stands in front of him with her arms open.",
+  "file": "audio/s981_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s981_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the mice keep the bear, and her dad cuts him a little front door.",
+  "file": "audio/s981_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

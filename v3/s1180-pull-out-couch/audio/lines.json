@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1180_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slept on a pull-out couch and couldn't get out. Here's what happened.",
+  "file": "audio/s1180_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1180_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's grandma's couch, and there's a bed folded up inside.",
+  "file": "audio/s1180_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1180_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's got forty springs, and they're all older than him.",
+  "file": "audio/s1180_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1180_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the middle of the night, he rolls over, and a spring lets go.",
+  "file": "audio/s1180_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1180_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bed snaps shut like a mouth.",
+  "file": "audio/s1180_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1180_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells, but he's yelling into a mattress.",
+  "file": "audio/s1180_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1180_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, the family comes in with cereal, and they sit down on him.",
+  "file": "audio/s1180_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1180_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The couch growls. The dog growls back.",
+  "file": "audio/s1180_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1180_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma says that couch has never been so comfortable, and she lies down, too.",
+  "file": "audio/s1180_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

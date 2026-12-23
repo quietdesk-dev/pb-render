@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1188_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl tried on her grandma's glasses and wrecked the whole party. Here's why.",
+  "file": "audio/s1188_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1188_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's grandma's birthday, and everybody wants a turn being funny.",
+  "file": "audio/s1188_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1188_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now the floor looks like it's right up at her nose.",
+  "file": "audio/s1188_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1188_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she takes a giant step over nothing.",
+  "file": "audio/s1188_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1188_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then there's a real step, and she misses that one.",
+  "file": "audio/s1188_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1188_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She grabs the tablecloth, and it all comes with her.",
+  "file": "audio/s1188_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1188_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cake goes up, and the ceiling fan's on.",
+  "file": "audio/s1188_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1188_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma's got no glasses, so she thinks it's snowing.",
+  "file": "audio/s1188_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1188_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she cuts up a pillow and gives everybody a slice.",
+  "file": "audio/s1188_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

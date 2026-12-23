@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1266_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a nap and woke up famous. Here's what happened.",
+  "file": "audio/s1266_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1266_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His phone's under him, and his elbow starts a live video.",
+  "file": "audio/s1266_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1266_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's just his face, and he says, no more soup.",
+  "file": "audio/s1266_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1266_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A guy at work sees it, and he sends it to everybody.",
+  "file": "audio/s1266_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1266_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By four, two million people want to know about the soup.",
+  "file": "audio/s1266_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1266_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He turns over, and it's the biggest thing on TV.",
+  "file": "audio/s1266_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1266_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a van outside, and a man's holding a microphone at the window.",
+  "file": "audio/s1266_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1266_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up, and he waves at his phone.",
+  "file": "audio/s1266_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1266_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wins an award for it, and he's asleep in his chair when they call him.",
+  "file": "audio/s1266_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

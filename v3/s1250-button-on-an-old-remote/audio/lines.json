@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1250_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy found an old remote and turned his street upside down. Here's why.",
+  "file": "audio/s1250_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1250_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's in a drawer, it's dusty, and it's got one gray button.",
+  "file": "audio/s1250_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1250_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He presses it. Nothing happens in the house.",
+  "file": "audio/s1250_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1250_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But outside, every garage on the street is going up.",
+  "file": "audio/s1250_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1250_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some old openers had no secret code, so the neighbor's remote worked, too.",
+  "file": "audio/s1250_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1250_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Bikes roll out. A dentist is in there, playing the drums.",
+  "file": "audio/s1250_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1250_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In one garage, there are eleven lawn mowers, and they've all got names on them.",
+  "file": "audio/s1250_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1250_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole street walks over, very slowly.",
+  "file": "audio/s1250_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1250_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By lunch, he's mowing everybody's lawn, and the guy's got his finger on the button.",
+  "file": "audio/s1250_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

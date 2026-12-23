@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1215_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy caught a spider, and his family slept outside. Here's why.",
+  "file": "audio/s1215_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1215_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's big, it's hairy, and he traps it under a glass.",
+  "file": "audio/s1215_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1215_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He'll deal with it tomorrow. He goes to sleep in the bathtub.",
+  "file": "audio/s1215_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1215_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But it's a mom, and wolf spider moms carry their babies on their backs.",
+  "file": "audio/s1215_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1215_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There can be more than a hundred.",
+  "file": "audio/s1215_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1215_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, his sister lifts the glass to see if it's alive.",
+  "file": "audio/s1215_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1215_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's like somebody spilled pepper, and the pepper runs.",
+  "file": "audio/s1215_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1215_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad throws in the car keys and closes the front door.",
+  "file": "audio/s1215_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1215_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They all sleep in the car, and there's a tiny spider on the mirror, waving.",
+  "file": "audio/s1215_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

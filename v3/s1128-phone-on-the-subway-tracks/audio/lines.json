@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1128_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dropped his phone and almost got flattened. Here's what happened.",
+  "file": "audio/s1128_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1128_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It slides out of his pocket, and he hears it land.",
+  "file": "audio/s1128_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1128_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's right there, so he jumps down.",
+  "file": "audio/s1128_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1128_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now the platform's as high as his chin, and there's nothing to hold on to.",
+  "file": "audio/s1128_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1128_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One of these rails has enough electricity to run the train.",
+  "file": "audio/s1128_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1128_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First he feels wind, and then he sees two lights.",
+  "file": "audio/s1128_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1128_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A huge man grabs him by the backpack and pulls him out like a kitten.",
+  "file": "audio/s1128_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1128_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His wrist's broken, and his mom is on her way.",
+  "file": "audio/s1128_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1128_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A rat goes by with the phone, and it's still playing his song.",
+  "file": "audio/s1128_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

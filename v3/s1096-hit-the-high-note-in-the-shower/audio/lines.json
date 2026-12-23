@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1096_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sang in the shower, and police broke the door down. Here's why.",
+  "file": "audio/s1096_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1096_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's only in there to scrub the tiles.",
+  "file": "audio/s1096_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1096_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Hard tiles throw the sound back, so he thinks he's amazing.",
+  "file": "audio/s1096_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1096_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next door, it sounds like somebody's losing a fight with a bear.",
+  "file": "audio/s1096_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1096_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes a huge breath, because here comes the high note.",
+  "file": "audio/s1096_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1096_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A light bulb goes, and then the mirror, and then the door.",
+  "file": "audio/s1096_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1096_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Four officers yell freeze, and he holds the note.",
+  "file": "audio/s1096_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1096_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They ask where the bear is.",
+  "file": "audio/s1096_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1096_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every Friday now, there's a note under his door, and it's a song request.",
+  "file": "audio/s1096_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

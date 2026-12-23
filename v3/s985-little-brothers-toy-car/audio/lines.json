@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s985_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat in a toy car and hit the highway. Here's what happened.",
+  "file": "audio/s985_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s985_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his little brother's, and it's made of plastic.",
+  "file": "audio/s985_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s985_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He squeezes in as a joke, with his knees by his ears.",
+  "file": "audio/s985_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s985_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driveway is steep, and this car has no brakes.",
+  "file": "audio/s985_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s985_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He passes the mailbox. He passes a bike. He passes a real car.",
+  "file": "audio/s985_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s985_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the road gets wide, and there are trucks.",
+  "file": "audio/s985_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s985_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A police car pulls up next to him, and the officer just stares.",
+  "file": "audio/s985_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s985_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't get out, so they tow him with the door closed.",
+  "file": "audio/s985_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s985_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The officer writes the ticket in crayon.",
+  "file": "audio/s985_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

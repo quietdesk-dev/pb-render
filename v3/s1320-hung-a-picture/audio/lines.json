@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1320_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hung up a picture and flooded the whole house. Here's why.",
+  "file": "audio/s1320_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1320_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a birthday present from his grandma, so it needs a good spot.",
+  "file": "audio/s1320_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1320_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He knocks on the wall, he nods, and he hits the nail.",
+  "file": "audio/s1320_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1320_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind that spot, there's one pipe. It's as thin as a broomstick.",
+  "file": "audio/s1320_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1320_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hits it right in the middle.",
+  "file": "audio/s1320_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1320_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pulls it out to see what's wrong, and that's a mistake.",
+  "file": "audio/s1320_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1320_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He plugs it with his thumb. His phone's in the kitchen.",
+  "file": "audio/s1320_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1320_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stands there for six hours, until his mom gets home from work.",
+  "file": "audio/s1320_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1320_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The picture is still hanging there, right over the hole. It's a boat.",
+  "file": "audio/s1320_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

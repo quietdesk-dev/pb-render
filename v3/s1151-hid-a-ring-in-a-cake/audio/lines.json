@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1151_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hid a ring in a cake, and it disappeared. Here's what happened.",
+  "file": "audio/s1151_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1151_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's going to ask his girlfriend to marry him, so he's got a violin player in the closet.",
+  "file": "audio/s1151_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1151_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But grandma takes the first slice, and she doesn't really chew.",
+  "file": "audio/s1151_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1151_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says it's a little crunchy.",
+  "file": "audio/s1151_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1151_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They cut up the cake, and all they find is cake.",
+  "file": "audio/s1151_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1151_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the X-ray lights up.",
+  "file": "audio/s1151_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1151_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Small smooth things usually come out on their own, so everybody waits.",
+  "file": "audio/s1151_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1151_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two days later, he gets down on one knee.",
+  "file": "audio/s1151_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1151_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says yes, and she asks him to wash it one more time.",
+  "file": "audio/s1151_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

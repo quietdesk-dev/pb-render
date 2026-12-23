@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1302_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went bowling and had to take the ball home. Here's why.",
+  "file": "audio/s1302_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1302_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All the big ones are gone, so he takes a kid's ball.",
+  "file": "audio/s1302_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1302_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His fingers go in, and they don't come out.",
+  "file": "audio/s1302_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1302_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And the more he pulls, the fatter they get.",
+  "file": "audio/s1302_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1302_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But it's his turn, so he throws it, and he goes with it.",
+  "file": "audio/s1302_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1302_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets nine pins, and the last one hits him on the head.",
+  "file": "audio/s1302_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1302_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the bus, the driver makes him pay for two.",
+  "file": "audio/s1302_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1302_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At dinner, the ball gets a plate.",
+  "file": "audio/s1302_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1302_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor gets it off, and that night, he can't sleep without it.",
+  "file": "audio/s1302_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

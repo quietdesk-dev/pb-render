@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1319_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stayed at a buffet and left in an ambulance. Here's why.",
+  "file": "audio/s1319_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1319_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's all you can eat till closing, so he brings a pillow.",
+  "file": "audio/s1319_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1319_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By noon, he's had breakfast twice and lunch three times.",
+  "file": "audio/s1319_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1319_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A stomach stretches as you eat, but there's a limit.",
+  "file": "audio/s1319_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1319_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cook comes out to see who's doing this, and he cries.",
+  "file": "audio/s1319_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1319_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he has one more shrimp.",
+  "file": "audio/s1319_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1319_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his stomach's so big that he can't take a full breath.",
+  "file": "audio/s1319_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1319_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, they put a tube down his nose and let some out.",
+  "file": "audio/s1319_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1319_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next time he walks up, the buffet turns off its lights and hides.",
+  "file": "audio/s1319_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

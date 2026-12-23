@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1050_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy tickled his sister and got knocked out cold. Here's why.",
+  "file": "audio/s1050_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1050_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's on the couch, watching a movie, with one bare foot out.",
+  "file": "audio/s1050_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1050_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's right there. He can't help it.",
+  "file": "audio/s1050_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1050_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her leg kicks before she even thinks about it.",
+  "file": "audio/s1050_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1050_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her heel hits him right on the chin.",
+  "file": "audio/s1050_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1050_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes down between the couch and the table without a sound.",
+  "file": "audio/s1050_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1050_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's still laughing. She says, get up, I know you're faking.",
+  "file": "audio/s1050_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1050_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog licks his face. Nothing. Then she stops laughing.",
+  "file": "audio/s1050_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1050_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up at the doctor's, and his grandma's there, wiggling her fingers at him.",
+  "file": "audio/s1050_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

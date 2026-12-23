@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1038_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stopped to read a text and trapped a whole office. Here's why.",
+  "file": "audio/s1038_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1038_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's from his girlfriend, and it says we need to talk.",
+  "file": "audio/s1038_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1038_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stops, and a revolving door is a bad place to stop.",
+  "file": "audio/s1038_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1038_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The door hits his backpack, and now it's jammed.",
+  "file": "audio/s1038_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1038_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a man behind him with a very hot soup.",
+  "file": "audio/s1038_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1038_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The boss is in there, too, so she does the morning meeting.",
+  "file": "audio/s1038_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1038_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He types, what about?",
+  "file": "audio/s1038_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1038_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters take out one piece of glass, and he doesn't move, because she's still typing.",
+  "file": "audio/s1038_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1038_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She writes, about what you want for your birthday.",
+  "file": "audio/s1038_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

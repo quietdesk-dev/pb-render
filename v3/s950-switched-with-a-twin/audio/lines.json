@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s950_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl traded places with her twin and ended up onstage. Here's what happened.",
+  "file": "audio/s950_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s950_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her twin's great at math, and there's a test, so they switch clothes.",
+  "file": "audio/s950_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s950_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It works. Her sister gets an A.",
+  "file": "audio/s950_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s950_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But her sister forgot to tell her about tonight.",
+  "file": "audio/s950_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s950_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The curtain opens. There are five hundred people, and she's holding a violin.",
+  "file": "audio/s950_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s950_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's never touched a violin in her life.",
+  "file": "audio/s950_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s950_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pulls the bow, and it sounds like a door in a haunted house.",
+  "file": "audio/s950_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s950_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A string snaps, the bow flies, and it lands in the tuba.",
+  "file": "audio/s950_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s950_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, she wins a trophy for best comedy.",
+  "file": "audio/s950_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

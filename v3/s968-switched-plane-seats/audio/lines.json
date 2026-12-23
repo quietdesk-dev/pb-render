@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s968_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy switched seats on a plane and left in handcuffs. Here's why.",
+  "file": "audio/s968_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s968_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man in a big hat asks him to trade, and he's sweating a lot.",
+  "file": "audio/s968_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s968_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a window seat, so he says yes.",
+  "file": "audio/s968_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s968_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police are looking for whoever's in seat nine A.",
+  "file": "audio/s968_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s968_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Guess who's in nine A.",
+  "file": "audio/s968_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s968_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They walk him past everybody, and he keeps saying he's only a dentist.",
+  "file": "audio/s968_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s968_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the station, they ask where the money is, and he gives them eleven dollars.",
+  "file": "audio/s968_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s968_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then somebody finds the man in the hat, stuck in the bathroom window.",
+  "file": "audio/s968_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s968_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They drive him home, and an officer hands him the peanuts he missed.",
+  "file": "audio/s968_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

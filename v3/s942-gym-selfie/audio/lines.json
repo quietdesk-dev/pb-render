@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s942_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a gym selfie and got a stranger fired. Here's why.",
+  "file": "audio/s942_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s942_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her arms look great, so she posts it.",
+  "file": "audio/s942_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s942_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By lunch, two million people see it, and nobody's looking at her arms.",
+  "file": "audio/s942_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s942_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're all zooming in on the mirror.",
+  "file": "audio/s942_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s942_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Way back in the corner, a trainer's hiding behind the bikes.",
+  "file": "audio/s942_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s942_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And he's eating a whole birthday cake with his hands.",
+  "file": "audio/s942_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s942_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He told everybody in that gym no sugar for a year.",
+  "file": "audio/s942_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s942_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's fired by dinner, and he still has a candle in his beard.",
+  "file": "audio/s942_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s942_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he works at a bakery, and he yells at the cakes to push harder.",
+  "file": "audio/s942_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

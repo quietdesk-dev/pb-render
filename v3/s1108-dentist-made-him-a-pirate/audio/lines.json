@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1108_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went to the dentist and came out a pirate. Here's why.",
+  "file": "audio/s1108_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1108_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's just there for a cleaning.",
+  "file": "audio/s1108_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1108_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dentist puts both hands in his mouth, and he starts asking questions.",
+  "file": "audio/s1108_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1108_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He asks if he likes gold, and the guy says uh huh.",
+  "file": "audio/s1108_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1108_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Four teeth, sir? Uh huh.",
+  "file": "audio/s1108_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1108_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Water shoots in his eye, so he gets a patch for that.",
+  "file": "audio/s1108_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1108_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lady at the desk also does earrings.",
+  "file": "audio/s1108_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1108_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His lips are so numb that when he says thank you, it's arrr.",
+  "file": "audio/s1108_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1108_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way home, a parrot lands on his shoulder.",
+  "file": "audio/s1108_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

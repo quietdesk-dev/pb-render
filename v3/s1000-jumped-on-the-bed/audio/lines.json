@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1000_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl jumped on her bed and landed in the kitchen. Here's why.",
+  "file": "audio/s1000_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1000_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's an old house, and a pipe's been dripping under her floor for years.",
+  "file": "audio/s1000_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1000_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wood down there is as soft as cake.",
+  "file": "audio/s1000_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1000_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She doesn't know that. She's trying to touch the ceiling.",
+  "file": "audio/s1000_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1000_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One jump, two jumps, and on the third one, she touches it.",
+  "file": "audio/s1000_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1000_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the floor cracks in a big circle around the bed.",
+  "file": "audio/s1000_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1000_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bed, the girl, and a lot of dust go straight down.",
+  "file": "audio/s1000_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1000_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They land on the breakfast table, and the milk doesn't even spill.",
+  "file": "audio/s1000_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1000_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad slides his cereal over to make room.",
+  "file": "audio/s1000_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

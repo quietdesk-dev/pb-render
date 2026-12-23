@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1229_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy signed a card and made his boss cry at work. Here's why.",
+  "file": "audio/s1229_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1229_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's going around the office, and he's on the phone, so he doesn't look.",
+  "file": "audio/s1229_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1229_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He thinks somebody's leaving, so he writes, finally, party at my place!",
+  "file": "audio/s1229_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1229_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's not. Her cat died.",
+  "file": "audio/s1229_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1229_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At three o'clock, she starts to read them out loud.",
+  "file": "audio/s1229_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1229_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody wrote a poem, and she has to stop for a minute.",
+  "file": "audio/s1229_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1229_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His is next, and he pulls the fire alarm.",
+  "file": "audio/s1229_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1229_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she reads it to the whole company in the parking lot.",
+  "file": "audio/s1229_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1229_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Saturday, she shows up at his place with chips and a new cat.",
+  "file": "audio/s1229_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s960_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl hid an egg, and the whole street got evacuated. Here's why.",
+  "file": "audio/s960_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s960_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's Easter, and she's proud of her hiding spot. Nobody finds it.",
+  "file": "audio/s960_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s960_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a real egg, and it's in the heating vent.",
+  "file": "audio/s960_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s960_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In November, her dad turns on the heat.",
+  "file": "audio/s960_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s960_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole house smells like something died.",
+  "file": "audio/s960_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s960_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Gas has no smell, so they add one. It smells like rotten eggs.",
+  "file": "audio/s960_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s960_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So her dad yells gas, everybody runs, and somebody calls.",
+  "file": "audio/s960_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s960_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Six trucks come, and they empty every house on the street.",
+  "file": "audio/s960_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s960_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A firefighter finds the egg. They give him a chocolate bunny, and he doesn't want it.",
+  "file": "audio/s960_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

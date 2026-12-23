@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1217_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hit the winning shot, and his own mom booed him. Here's why.",
+  "file": "audio/s1217_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1217_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At halftime, the teams switch sides, and he's in the bathroom.",
+  "file": "audio/s1217_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1217_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "With ten seconds left, he steals the ball.",
+  "file": "audio/s1217_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1217_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody's running after him, and he thinks it's because he's so fast.",
+  "file": "audio/s1217_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1217_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His coach is screaming, so he gives him a thumbs up.",
+  "file": "audio/s1217_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1217_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ball goes in, and it's perfect, and it's the wrong basket.",
+  "file": "audio/s1217_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1217_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The other team carries him outside and buys him a pizza.",
+  "file": "audio/s1217_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1217_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the best night of his life.",
+  "file": "audio/s1217_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1217_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, he eats breakfast in the garage, in his new jersey.",
+  "file": "audio/s1217_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

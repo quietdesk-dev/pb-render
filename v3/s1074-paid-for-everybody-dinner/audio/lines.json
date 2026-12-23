@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1074_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy paid for dinner, and all his friends disappeared. Here's why.",
+  "file": "audio/s1074_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1074_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are nine of them, and they all say, I'll pay you tomorrow.",
+  "file": "audio/s1074_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1074_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Tomorrow comes, and nobody's answering their phone.",
+  "file": "audio/s1074_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1074_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the gym, his friend sees him and hides behind a plant.",
+  "file": "audio/s1074_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1074_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Another one's got a mustache now, and he says his name is Carlos.",
+  "file": "audio/s1074_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1074_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A third one waves from a hot air balloon.",
+  "file": "audio/s1074_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1074_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gives up, and he goes to get a burger by himself.",
+  "file": "audio/s1074_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1074_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside, there's a table for nine, and the food's still hot.",
+  "file": "audio/s1074_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1074_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're all under it, and somebody whispers, tomorrow.",
+  "file": "audio/s1074_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

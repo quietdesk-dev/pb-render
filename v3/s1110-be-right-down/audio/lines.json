@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1110_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ignored his mom and lost his whole family. Here's why.",
+  "file": "audio/s1110_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1110_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's vacation morning, and his mom yells that they're leaving.",
+  "file": "audio/s1110_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1110_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, I'll be right down. He's in the middle of a game.",
+  "file": "audio/s1110_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1110_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Outside, there are two cars, and they both start up.",
+  "file": "audio/s1110_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1110_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom thinks he's in the second car. His dad thinks he's in the first.",
+  "file": "audio/s1110_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1110_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An hour later, he comes down, and the house is very quiet.",
+  "file": "audio/s1110_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1110_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're on an island now, and there's no signal.",
+  "file": "audio/s1110_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1110_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By day four, he's eating birthday candles.",
+  "file": "audio/s1110_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1110_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the vacation photo, a pineapple in a hat is standing where he should be.",
+  "file": "audio/s1110_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

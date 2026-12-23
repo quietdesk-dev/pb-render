@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s996_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy wore the school mascot suit and almost died. Here's why.",
+  "file": "audio/s996_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s996_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's ninety-five degrees out, and he's wearing a rug.",
+  "file": "audio/s996_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s996_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He does cartwheels for an hour, and no air gets in there.",
+  "file": "audio/s996_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s996_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His legs go soft, and the band thinks it's a new dance.",
+  "file": "audio/s996_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s996_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the cheerleaders do it too.",
+  "file": "audio/s996_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s996_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he drops, and he doesn't get up.",
+  "file": "audio/s996_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s996_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A nurse runs down, pulls off the head, and yells for ice.",
+  "file": "audio/s996_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s996_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They put him in the players' ice bath, feathers and all.",
+  "file": "audio/s996_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s996_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, the other team's bear is holding his hand.",
+  "file": "audio/s996_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

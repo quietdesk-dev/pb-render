@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1026_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl stepped in gum and got arrested. Here's why.",
+  "file": "audio/s1026_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1026_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a big piece, it's a hot day, and she's in a hurry.",
+  "file": "audio/s1026_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1026_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First it picks up a leaf, then a parking ticket.",
+  "file": "audio/s1026_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1026_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes in to look at rings, and she's got no money.",
+  "file": "audio/s1026_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1026_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A diamond earring's on the floor, and then it isn't.",
+  "file": "audio/s1026_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1026_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the door, everything rings.",
+  "file": "audio/s1026_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1026_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says she never touched anything, and she says it six times.",
+  "file": "audio/s1026_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1026_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They turn her shoe over, and it takes two people to read it.",
+  "file": "audio/s1026_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1026_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They find a leaf, a ticket, the diamond, and a very calm frog.",
+  "file": "audio/s1026_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

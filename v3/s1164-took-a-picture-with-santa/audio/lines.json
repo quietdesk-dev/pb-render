@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1164_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat on Santa, and every kid in the mall screamed. Here's why.",
+  "file": "audio/s1164_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1164_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friends think it's funny, so they wait in line behind the babies.",
+  "file": "audio/s1164_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1164_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's not a small guy, and that chair's from nineteen seventy.",
+  "file": "audio/s1164_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1164_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sits down, he smiles, and there's a crack.",
+  "file": "audio/s1164_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1164_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Santa goes down the steps, and he bounces on every one.",
+  "file": "audio/s1164_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1164_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The hat goes left, and the beard goes right.",
+  "file": "audio/s1164_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1164_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Under there, it's Mister Brown, and he teaches gym.",
+  "file": "audio/s1164_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1164_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A hundred kids scream, and a mom covers a baby's eyes.",
+  "file": "audio/s1164_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1164_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The new Santa's a security guard with cotton balls taped to his chin.",
+  "file": "audio/s1164_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

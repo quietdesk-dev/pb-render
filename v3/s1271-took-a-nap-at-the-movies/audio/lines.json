@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1271_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl napped at the movies and woke up in a war. Here's what happened.",
+  "file": "audio/s1271_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1271_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She came for a cartoon about a snail, and it ended an hour ago.",
+  "file": "audio/s1271_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1271_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody woke her up, and now it's a different movie.",
+  "file": "audio/s1271_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1271_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Bombs go off, the seats shake, and a man yells, they're here!",
+  "file": "audio/s1271_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1271_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she yells, get down, and she jumps on the guy in front.",
+  "file": "audio/s1271_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1271_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets down, and then the whole theater gets down.",
+  "file": "audio/s1271_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1271_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She crawls to the door with a kid under one arm.",
+  "file": "audio/s1271_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1271_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The popcorn guy puts his hands up.",
+  "file": "audio/s1271_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1271_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She saved forty people that day, and they meet every year in a diner.",
+  "file": "audio/s1271_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

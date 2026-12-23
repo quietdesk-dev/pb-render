@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1126_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy yawned in class and started a huge fight. Here's why.",
+  "file": "audio/s1126_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1126_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got braces, and there's a tiny rubber band on each side.",
+  "file": "audio/s1126_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1126_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's history, it's hot, and it's a really big yawn.",
+  "file": "audio/s1126_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1126_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It flies across the room and hits a kid in the ear.",
+  "file": "audio/s1126_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1126_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind him, there's a boy with a ruler, and he's smiling at a joke.",
+  "file": "audio/s1126_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1126_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So a book flies, then a globe, then a lunch.",
+  "file": "audio/s1126_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1126_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The class next door hears it, and they bring their own books.",
+  "file": "audio/s1126_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1126_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When it's quiet, everyone's under a desk, and he's asleep.",
+  "file": "audio/s1126_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1126_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They find the rubber band at graduation, and it's in the principal's mustache.",
+  "file": "audio/s1126_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

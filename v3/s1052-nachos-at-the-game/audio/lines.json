@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1052_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl ate nachos at a game and got kicked out forever. Here's what happened.",
+  "file": "audio/s1052_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1052_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's so close that her feet are on the court.",
+  "file": "audio/s1052_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1052_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her team scores, she jumps up, and the cheese keeps going.",
+  "file": "audio/s1052_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1052_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now there's a big yellow puddle, right under the basket.",
+  "file": "audio/s1052_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1052_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The star player runs in, and his feet go one way and he goes the other.",
+  "file": "audio/s1052_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1052_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He knocks over the referee, the bench, and a man dressed as a chicken.",
+  "file": "audio/s1052_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1052_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They stop the game, and everybody at home watches a mop.",
+  "file": "audio/s1052_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1052_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They ban her for life, and they keep the nachos.",
+  "file": "audio/s1052_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1052_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy with the mop gets his own basketball card.",
+  "file": "audio/s1052_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

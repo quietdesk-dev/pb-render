@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s926_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl dropped her phone, and the whole plane turned around. Here's why.",
+  "file": "audio/s926_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s926_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It slides down the gap, and she can almost touch it.",
+  "file": "audio/s926_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s926_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She thinks more room will help, so she leans her seat back.",
+  "file": "audio/s926_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s926_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's metal under there, and it closes like teeth.",
+  "file": "audio/s926_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s926_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A crushed phone battery can catch fire, and hers does.",
+  "file": "audio/s926_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s926_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The crew runs in with big gloves and a water bottle.",
+  "file": "audio/s926_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s926_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The captain says they're going back, and two hundred people look at row nine.",
+  "file": "audio/s926_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s926_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They land where they started, and her phone gets off first.",
+  "file": "audio/s926_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s926_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She flies home with her new phone on a string, floating over her like a balloon.",
+  "file": "audio/s926_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

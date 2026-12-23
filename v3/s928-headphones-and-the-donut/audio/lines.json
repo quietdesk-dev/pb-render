@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s928_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl sang with headphones on and almost died. Here's why.",
+  "file": "audio/s928_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s928_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's walking home, and it's her favorite song.",
+  "file": "audio/s928_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s928_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the top of the hill, a donut shop has a giant donut on its roof.",
+  "file": "audio/s928_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s928_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes out one screw too many.",
+  "file": "audio/s928_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s928_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Loud music covers up everything else, even a man screaming donut.",
+  "file": "audio/s928_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s928_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "People wave at her and scream, so she thinks they love it.",
+  "file": "audio/s928_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s928_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then her shoelace comes undone, so she steps into a doorway to tie it.",
+  "file": "audio/s928_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s928_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The donut goes by one inch behind her.",
+  "file": "audio/s928_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s928_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It rolls six blocks and parks itself in front of the police station.",
+  "file": "audio/s928_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

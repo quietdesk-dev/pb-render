@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1032_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went bowling and ended up in a stranger's wedding. Here's why.",
+  "file": "audio/s1032_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1032_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes home and forgets to give the bowling shoes back.",
+  "file": "audio/s1032_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1032_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Those shoes are made to slide, and it just rained.",
+  "file": "audio/s1032_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1032_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The street goes down, and so does he.",
+  "file": "audio/s1032_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1032_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A cop holds up his hand to stop him, and gets a high five.",
+  "file": "audio/s1032_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1032_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes through a hedge and comes out in a garden full of flowers.",
+  "file": "audio/s1032_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1032_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stops next to the groom, and somebody asks for the rings.",
+  "file": "audio/s1032_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1032_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says it's not him, and grandma starts to cry.",
+  "file": "audio/s1032_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1032_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he's in every photo, holding a flower, in red and blue shoes.",
+  "file": "audio/s1032_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

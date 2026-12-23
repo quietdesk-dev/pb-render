@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1210_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy raced his brother to the car and never made it. Here's what happened.",
+  "file": "audio/s1210_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1210_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They both yell front seat at the exact same time.",
+  "file": "audio/s1210_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1210_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So it's a race. Down the steps, over the hedge.",
+  "file": "audio/s1210_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1210_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's ahead by one step, and he looks back to laugh.",
+  "file": "audio/s1210_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1210_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The mailbox is right there. It doesn't move.",
+  "file": "audio/s1210_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1210_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His nose goes left, and the rest of him goes down.",
+  "file": "audio/s1210_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1210_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His brother trips over him and lands on his wrist.",
+  "file": "audio/s1210_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1210_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, they share one bag of ice, and they fight over it.",
+  "file": "audio/s1210_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1210_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way home, they're both in the back. The dog's in the front seat.",
+  "file": "audio/s1210_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

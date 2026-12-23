@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1276_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl fixed a nail, and her pants started smoking. Here's why.",
+  "file": "audio/s1276_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1276_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One drop falls, and it lands on her pajamas.",
+  "file": "audio/s1276_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1276_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nail glue and cotton don't like each other.",
+  "file": "audio/s1276_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1276_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They get so hot, so fast, that it can burn your skin.",
+  "file": "audio/s1276_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1276_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She looks at her knee, and it's making its own weather.",
+  "file": "audio/s1276_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1276_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she jumps in the tub, pajamas and all.",
+  "file": "audio/s1276_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1276_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother runs in with a fire extinguisher, and he really wants to use it.",
+  "file": "audio/s1276_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1276_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor puts a small bandage on her knee, and he asks about the foam.",
+  "file": "audio/s1276_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1276_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a round hole in those pants, and the cat's got his whole head through it.",
+  "file": "audio/s1276_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

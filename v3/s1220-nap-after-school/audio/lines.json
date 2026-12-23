@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1220_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a nap and broke into his own school. Here's why.",
+  "file": "audio/s1220_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1220_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He comes home, lies down for ten minutes, and sleeps for four hours.",
+  "file": "audio/s1220_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1220_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He opens his eyes, it's half dark, and the clock says seven.",
+  "file": "audio/s1220_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1220_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After a long nap, your brain can be in a fog for a while.",
+  "file": "audio/s1220_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1220_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he thinks it's morning, and he thinks he's late.",
+  "file": "audio/s1220_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1220_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs to school in two different shoes, eating a cold taco.",
+  "file": "audio/s1220_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1220_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doors are locked, so he climbs in through the gym window.",
+  "file": "audio/s1220_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1220_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The alarm's ringing. He thinks that's the bell.",
+  "file": "audio/s1220_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1220_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The janitor sighs, sits down at the teacher's desk, and marks him present.",
+  "file": "audio/s1220_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

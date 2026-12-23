@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s983_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a phone call and got trapped in the sidewalk. Here's why.",
+  "file": "audio/s983_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s983_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his mom, so he finds a quiet place to stand.",
+  "file": "audio/s983_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s983_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's soft there, and he likes it.",
+  "file": "audio/s983_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s983_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tells him about her knee, her neighbor, and her neighbor's knee.",
+  "file": "audio/s983_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s983_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Wet cement doesn't dry out, it turns into stone.",
+  "file": "audio/s983_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s983_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Three hours later, he says bye, and he tries to leave.",
+  "file": "audio/s983_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s983_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The workers come back from lunch, and they need a minute to laugh.",
+  "file": "audio/s983_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s983_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They cut around him, so he goes home on a truck, with the square.",
+  "file": "audio/s983_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s983_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom calls back, because she forgot the best part.",
+  "file": "audio/s983_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

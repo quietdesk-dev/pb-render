@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1262_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went snorkeling and got left in the ocean. Here's why.",
+  "file": "audio/s1262_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1262_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sees a turtle, and she follows it, because it's a really good turtle.",
+  "file": "audio/s1262_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1262_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the boat, they count everybody before they go home.",
+  "file": "audio/s1262_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1262_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But one guy gets up for chips, so they count him twice.",
+  "file": "audio/s1262_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1262_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The number's right, so the boat leaves.",
+  "file": "audio/s1262_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1262_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's really happened, because somebody counted wrong.",
+  "file": "audio/s1262_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1262_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She lies on her back for five hours and sings to the turtle.",
+  "file": "audio/s1262_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1262_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the dock, there's one pair of shoes that nobody takes.",
+  "file": "audio/s1262_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1262_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a new boat stops next to her, and the guide wants to see her ticket.",
+  "file": "audio/s1262_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

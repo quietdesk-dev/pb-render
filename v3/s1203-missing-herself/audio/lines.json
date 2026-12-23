@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1203_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl changed her shirt and started a giant police search. Here's why.",
+  "file": "audio/s1203_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1203_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's on a bus tour, and she spills soda on her red shirt.",
+  "file": "audio/s1203_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1203_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the next stop, she puts on a blue one and a ponytail.",
+  "file": "audio/s1203_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1203_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver counts, and he can't find the girl in red.",
+  "file": "audio/s1203_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1203_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He asks if anybody's seen her, and she says no, poor thing.",
+  "file": "audio/s1203_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1203_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now there are dogs, a boat, and two helicopters.",
+  "file": "audio/s1203_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1203_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She makes sandwiches for everybody, because she feels so bad.",
+  "file": "audio/s1203_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1203_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's three in the morning, and she's still in front, yelling her own name.",
+  "file": "audio/s1203_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1203_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody shows her the photo, and she says, wow, she's pretty.",
+  "file": "audio/s1203_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

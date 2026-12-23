@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1080_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ran up the stairs and couldn't talk for a week. Here's why.",
+  "file": "audio/s1080_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1080_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's late, he turns off the last light, and the stairs are behind him.",
+  "file": "audio/s1080_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1080_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "You know that feeling. Something is back there.",
+  "file": "audio/s1080_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1080_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he goes up on his hands and his feet, as fast as he can.",
+  "file": "audio/s1080_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1080_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's wearing socks, the wood's shiny, and one hand slips.",
+  "file": "audio/s1080_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1080_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His chin hits the step, and his teeth go right through his lip.",
+  "file": "audio/s1080_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1080_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The two lights come closer. It's the dog.",
+  "file": "audio/s1080_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1080_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets seven stitches, and he has to write everything down.",
+  "file": "audio/s1080_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1080_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, the dog looks at him and walks up on two legs.",
+  "file": "audio/s1080_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

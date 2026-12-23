@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1261_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl wore a long scarf and ended up in the ER. Here's why.",
+  "file": "audio/s1261_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1261_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma made it, and grandma doesn't know when to stop.",
+  "file": "audio/s1261_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1261_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the go-kart track, the end of it blows out behind her.",
+  "file": "audio/s1261_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1261_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The back wheel's spinning, and it catches the end.",
+  "file": "audio/s1261_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1261_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It winds up fast, and it's all coming from her neck.",
+  "file": "audio/s1261_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1261_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A worker hits the big red button, and everything stops.",
+  "file": "audio/s1261_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1261_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He cuts it with one snip, and she can breathe.",
+  "file": "audio/s1261_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1261_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She can't talk yet, so she gives him a thumbs-up.",
+  "file": "audio/s1261_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1261_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The scarf did one more lap without her, and it came in second.",
+  "file": "audio/s1261_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1011_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a vitamin, and her stomach started playing music. Here's why.",
+  "file": "audio/s1011_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1011_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's got a vitamin in one hand and an earbud in the other.",
+  "file": "audio/s1011_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1011_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friend's telling her about a breakup, so she isn't looking.",
+  "file": "audio/s1011_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1011_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she goes to put in her music, and it's a vitamin.",
+  "file": "audio/s1011_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1011_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The song starts anyway, and it's coming from her belly button.",
+  "file": "audio/s1011_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1011_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A woman actually did this, and the doctor told her to wait.",
+  "file": "audio/s1011_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1011_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So for three days, she's got her own soundtrack.",
+  "file": "audio/s1011_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1011_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the library, she coughs, and it skips to the next song.",
+  "file": "audio/s1011_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1011_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At dinner, her stomach rings, and it's grandma.",
+  "file": "audio/s1011_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

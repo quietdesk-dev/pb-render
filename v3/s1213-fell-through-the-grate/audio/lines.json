@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1213_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took out his keys and ended up under the street. Here's what happened.",
+  "file": "audio/s1213_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1213_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They slip out of his hand and go right through a grate.",
+  "file": "audio/s1213_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1213_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he gets gum and a string, and he pulls up a different key.",
+  "file": "audio/s1213_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1213_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He leans in a little more, and the grate's older than the street.",
+  "file": "audio/s1213_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1213_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's nine feet deep, and nobody looks down.",
+  "file": "audio/s1213_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1213_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells, and people throw in money and make a wish.",
+  "file": "audio/s1213_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1213_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By lunch, he's got eleven dollars and half a sandwich.",
+  "file": "audio/s1213_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1213_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A worker finds him at four, and he sends down a ladder.",
+  "file": "audio/s1213_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1213_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy asks for ten more minutes.",
+  "file": "audio/s1213_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

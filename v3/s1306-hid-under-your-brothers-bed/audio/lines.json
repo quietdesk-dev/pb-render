@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1306_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hid under a bed, but something was already there. Here's what happened.",
+  "file": "audio/s1306_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1306_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants to grab his brother's foot, and he's been planning it all week.",
+  "file": "audio/s1306_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1306_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's warm down there, and there's something furry on his arm.",
+  "file": "audio/s1306_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1306_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He thinks it's a slipper, so he moves it.",
+  "file": "audio/s1306_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1306_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a skunk, and it came in through the dog door.",
+  "file": "audio/s1306_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1306_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A skunk can hit you from twelve feet, and he's at four inches.",
+  "file": "audio/s1306_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1306_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They burn his clothes, and he sleeps in the yard for a week.",
+  "file": "audio/s1306_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1306_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They throw out the rug and grandma's chair.",
+  "file": "audio/s1306_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1306_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His brother slept through all of it, and the skunk's on his pillow.",
+  "file": "audio/s1306_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

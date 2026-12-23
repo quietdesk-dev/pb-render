@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1115_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl watered the plants and wrecked the living room. Here's why.",
+  "file": "audio/s1115_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1115_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her parents are away for a month, and she's in charge.",
+  "file": "audio/s1115_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1115_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She waters every plant twice a day, and they look amazing.",
+  "file": "audio/s1115_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1115_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But the pots don't have holes, and these plants aren't drinking.",
+  "file": "audio/s1115_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1115_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It runs over, into the piano, into the speakers, and under the floor.",
+  "file": "audio/s1115_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1115_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Wet wood gets bigger, and it's got nowhere to go but up.",
+  "file": "audio/s1115_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1115_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the third week, the couch slides downhill.",
+  "file": "audio/s1115_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1115_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom comes home and climbs over the floor to the plants.",
+  "file": "audio/s1115_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1115_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She knocks on a leaf. They're plastic. They've never looked better.",
+  "file": "audio/s1115_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

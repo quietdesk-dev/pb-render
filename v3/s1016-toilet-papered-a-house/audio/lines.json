@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1016_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy toilet papered a house and picked the worst possible house. Here's why.",
+  "file": "audio/s1016_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1016_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his first week in a new neighborhood, and every house looks the same.",
+  "file": "audio/s1016_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1016_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His new friend says, that one, and he points.",
+  "file": "audio/s1016_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1016_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He does the best work of his life.",
+  "file": "audio/s1016_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1016_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He does the car, the mailbox, and a sleeping dog.",
+  "file": "audio/s1016_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1016_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he goes home, and he can't find it.",
+  "file": "audio/s1016_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1016_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tries his key in one door after another, all night.",
+  "file": "audio/s1016_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1016_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At sunrise, one opens, and he's standing in toilet paper.",
+  "file": "audio/s1016_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1016_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His family used all the rolls in the house, so his dad walks out to the tree with a ladder.",
+  "file": "audio/s1016_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1004_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy bit into a pizza and couldn't eat for days. Here's why.",
+  "file": "audio/s1004_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1004_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom says, wait five minutes, and he hears, eat it now.",
+  "file": "audio/s1004_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1004_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The crust is cool, so he thinks it's all cool.",
+  "file": "audio/s1004_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1004_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cheese sticks to the roof of his mouth, and it stays there.",
+  "file": "audio/s1004_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1004_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't spit it out, and he can't swallow it.",
+  "file": "audio/s1004_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1004_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he drinks the water out of the flower vase.",
+  "file": "audio/s1004_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1004_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he puts his whole face in the freezer.",
+  "file": "audio/s1004_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1004_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, the skin comes off in one piece, and he shows everybody.",
+  "file": "audio/s1004_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1004_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His next slice gets its own little fan, like a movie star.",
+  "file": "audio/s1004_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

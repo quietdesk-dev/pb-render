@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1101_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl flew a kite, and then it flew her. Here's what happened.",
+  "file": "audio/s1101_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1101_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a giant kite from her grandpa's garage.",
+  "file": "audio/s1101_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1101_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The string hurts her hands, so she ties it around her waist.",
+  "file": "audio/s1101_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1101_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a gust comes, and the sand's not there anymore.",
+  "file": "audio/s1101_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1101_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother grabs her shoes, and he gets the shoes.",
+  "file": "audio/s1101_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1101_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A girl in Taiwan went up like this, and she came down fine.",
+  "file": "audio/s1101_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1101_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes over the hot dog stand and the lighthouse.",
+  "file": "audio/s1101_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1101_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A seagull flies next to her for a while, and it's very awkward.",
+  "file": "audio/s1101_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1101_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She lands in a tennis game, and the umpire says it's out.",
+  "file": "audio/s1101_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

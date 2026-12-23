@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1075_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy put on a pumpkin and disappeared for a day. Here's what happened.",
+  "file": "audio/s1075_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1075_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's carving a pumpkin, and he wants to scare his mom.",
+  "file": "audio/s1075_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1075_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he cuts out the bottom and pushes his head up inside.",
+  "file": "audio/s1075_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1075_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His chin and his ears fold flat going in. They don't fold coming out.",
+  "file": "audio/s1075_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1075_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He never cut any eyes, so he can't see a thing.",
+  "file": "audio/s1075_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1075_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks out the back door to get help, and he keeps going.",
+  "file": "audio/s1075_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1075_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night, he feels his way through miles of corn.",
+  "file": "audio/s1075_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1075_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By morning, he sits down in a field and gives up.",
+  "file": "audio/s1075_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1075_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A deer walks up and starts eating him free.",
+  "file": "audio/s1075_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

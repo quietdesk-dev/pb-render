@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1023_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl scratched an itch and ended up back in the hospital. Here's why.",
+  "file": "audio/s1023_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1023_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's under her cast, and it's the worst itch in the world.",
+  "file": "audio/s1023_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1023_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she slides in a ruler, and it feels amazing.",
+  "file": "audio/s1023_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1023_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the ruler's stuck, so she goes in after it with a fork.",
+  "file": "audio/s1023_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1023_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It scratches her skin, and it's warm and dark in there, and germs love that.",
+  "file": "audio/s1023_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1023_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By Friday, the dog won't sit next to her.",
+  "file": "audio/s1023_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1023_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor cuts it open with a tiny saw.",
+  "file": "audio/s1023_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1023_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes out a ruler, a fork, and a gummy worm.",
+  "file": "audio/s1023_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1023_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets medicine and a new cast, and he gives her the worm back.",
+  "file": "audio/s1023_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
