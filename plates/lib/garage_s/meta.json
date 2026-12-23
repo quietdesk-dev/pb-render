@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   0.85,
+   1.3
+  ],
+  "look": [
+   0,
+   0.65,
+   -2.25
+  ],
+  "fov": 52
+ },
+ "focus": 1.926784886799769,
+ "points": {
+  "standFeet": [
+   828.3,
+   2501.8,
+   0.9027
+  ],
+  "standChest": [
+   828.5,
+   1677.6,
+   0.9011
+  ],
+  "standHead": [
+   828.7,
+   1333,
+   0.9005
+  ],
+  "doorFeet": [
+   1093.5,
+   1948.2,
+   0.9467
+  ],
+  "doorChest": [
+   1095.9,
+   1494,
+   0.9463
+  ],
+  "doorHead": [
+   1097,
+   1306.1,
+   0.9461
+  ],
+  "car": [
+   498.3,
+   1489.6,
+   0.9587
+  ],
+  "floor": [
+   684.6,
+   2498.5,
+   0.9029
+  ]
+ },
+ "ppm": {
+  "standFeet": 1450.7,
+  "standChest": 1498.3,
+  "standHead": 1518.3,
+  "doorFeet": 795.1,
+  "doorChest": 809.2,
+  "doorHead": 815.1,
+  "car": 621,
+  "floor": 1446.7
+ },
+ "quads": {},
+ "notes": "GARAGE with the big door OPEN (day): a person inside (standFeet) or in the doorway (doorFeet), the red car in the driveway, houses + trees outside"
+}
