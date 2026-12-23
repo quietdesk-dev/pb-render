@@ -1,0 +1,657 @@
+{
+ "s414_001": {
+  "start": 0.0,
+  "end": 3.615,
+  "onsets": [],
+  "text": "This guy ate a sandwich and ended up in surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.526,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.776
+   ],
+   [
+    "sandwich",
+    0.851,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "ended",
+    1.526,
+    1.751
+   ],
+   [
+    "up",
+    1.776,
+    1.926
+   ],
+   [
+    "in",
+    1.951,
+    2.051
+   ],
+   [
+    "surgery.",
+    2.126,
+    2.63
+   ],
+   [
+    "Here's",
+    2.826,
+    3.076
+   ],
+   [
+    "why.",
+    3.151,
+    3.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s414_002": {
+  "start": 3.615,
+  "end": 7.905,
+  "onsets": [],
+  "text": "His giant club sandwich is held together with long wooden toothpicks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    3.951,
+    4.101
+   ],
+   [
+    "giant",
+    4.151,
+    4.49
+   ],
+   [
+    "club",
+    4.551,
+    4.776
+   ],
+   [
+    "sandwich",
+    4.851,
+    5.276
+   ],
+   [
+    "is",
+    5.326,
+    5.426
+   ],
+   [
+    "held",
+    5.476,
+    5.701
+   ],
+   [
+    "together",
+    5.751,
+    6.101
+   ],
+   [
+    "with",
+    6.151,
+    6.276
+   ],
+   [
+    "long",
+    6.351,
+    6.676
+   ],
+   [
+    "wooden",
+    6.726,
+    6.951
+   ],
+   [
+    "toothpicks.",
+    7.026,
+    7.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s414_003": {
+  "start": 7.905,
+  "end": 11.545,
+  "onsets": [],
+  "text": "He's laughing so hard with his friend, he doesn't notice one is gone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    7.976,
+    8.126
+   ],
+   [
+    "laughing",
+    8.176,
+    8.526
+   ],
+   [
+    "so",
+    8.601,
+    8.776
+   ],
+   [
+    "hard",
+    8.826,
+    9.101
+   ],
+   [
+    "with",
+    9.126,
+    9.201
+   ],
+   [
+    "his",
+    9.226,
+    9.351
+   ],
+   [
+    "friend,",
+    9.426,
+    9.776
+   ],
+   [
+    "he",
+    9.851,
+    9.926
+   ],
+   [
+    "doesn't",
+    9.976,
+    10.201
+   ],
+   [
+    "notice",
+    10.251,
+    10.55
+   ],
+   [
+    "one",
+    10.601,
+    10.726
+   ],
+   [
+    "is",
+    10.751,
+    10.851
+   ],
+   [
+    "gone.",
+    10.901,
+    11.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s414_004": {
+  "start": 11.545,
+  "end": 15.685,
+  "onsets": [],
+  "text": "Days later, a sharp pain stabs his belly, and it keeps getting worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Days",
+    11.726,
+    11.976
+   ],
+   [
+    "later,",
+    12.026,
+    12.376
+   ],
+   [
+    "a",
+    12.476,
+    12.526
+   ],
+   [
+    "sharp",
+    12.626,
+    12.85
+   ],
+   [
+    "pain",
+    12.976,
+    13.276
+   ],
+   [
+    "stabs",
+    13.326,
+    13.651
+   ],
+   [
+    "his",
+    13.676,
+    13.801
+   ],
+   [
+    "belly,",
+    13.851,
+    14.151
+   ],
+   [
+    "and",
+    14.226,
+    14.301
+   ],
+   [
+    "it",
+    14.326,
+    14.376
+   ],
+   [
+    "keeps",
+    14.426,
+    14.7
+   ],
+   [
+    "getting",
+    14.751,
+    14.976
+   ],
+   [
+    "worse.",
+    15.026,
+    15.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s414_005": {
+  "start": 15.685,
+  "end": 18.895,
+  "onsets": [],
+  "text": "He gets a fever, and his mom takes him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.969,
+    16.044
+   ],
+   [
+    "gets",
+    16.094,
+    16.294
+   ],
+   [
+    "a",
+    16.319,
+    16.344
+   ],
+   [
+    "fever,",
+    16.444,
+    16.794
+   ],
+   [
+    "and",
+    16.869,
+    16.944
+   ],
+   [
+    "his",
+    16.969,
+    17.094
+   ],
+   [
+    "mom",
+    17.169,
+    17.494
+   ],
+   [
+    "takes",
+    17.544,
+    17.794
+   ],
+   [
+    "him",
+    17.819,
+    17.969
+   ],
+   [
+    "to",
+    18.019,
+    18.069
+   ],
+   [
+    "the",
+    18.094,
+    18.194
+   ],
+   [
+    "ER.",
+    18.269,
+    18.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s414_006": {
+  "start": 18.895,
+  "end": 21.785,
+  "onsets": [],
+  "text": "A scan shows the toothpick poked a hole in his gut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    19.219,
+    19.269
+   ],
+   [
+    "scan",
+    19.344,
+    19.694
+   ],
+   [
+    "shows",
+    19.769,
+    20.019
+   ],
+   [
+    "the",
+    20.069,
+    20.144
+   ],
+   [
+    "toothpick",
+    20.219,
+    20.59
+   ],
+   [
+    "poked",
+    20.694,
+    20.944
+   ],
+   [
+    "a",
+    20.969,
+    20.994
+   ],
+   [
+    "hole",
+    21.044,
+    21.294
+   ],
+   [
+    "in",
+    21.319,
+    21.369
+   ],
+   [
+    "his",
+    21.394,
+    21.519
+   ],
+   [
+    "gut.",
+    21.594,
+    21.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s414_007": {
+  "start": 21.785,
+  "end": 24.175,
+  "onsets": [],
+  "text": "Surgeons take it out and patch the hole.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Surgeons",
+    22.269,
+    22.719
+   ],
+   [
+    "take",
+    22.769,
+    22.969
+   ],
+   [
+    "it",
+    22.994,
+    23.044
+   ],
+   [
+    "out",
+    23.094,
+    23.294
+   ],
+   [
+    "and",
+    23.319,
+    23.394
+   ],
+   [
+    "patch",
+    23.444,
+    23.719
+   ],
+   [
+    "the",
+    23.769,
+    23.819
+   ],
+   [
+    "hole.",
+    23.869,
+    24.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s414_008": {
+  "start": 24.175,
+  "end": 27.505,
+  "onsets": [],
+  "text": "He spends a week in the hospital on IV medicine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.544,
+    24.619
+   ],
+   [
+    "spends",
+    24.669,
+    24.894
+   ],
+   [
+    "a",
+    24.919,
+    24.969
+   ],
+   [
+    "week",
+    25.044,
+    25.269
+   ],
+   [
+    "in",
+    25.294,
+    25.444
+   ],
+   [
+    "the",
+    25.494,
+    26.019
+   ],
+   [
+    "hospital",
+    26.069,
+    26.219
+   ],
+   [
+    "on",
+    26.269,
+    26.594
+   ],
+   [
+    "IV",
+    26.669,
+    26.894
+   ],
+   [
+    "medicine.",
+    26.944,
+    27.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s414_009": {
+  "start": 27.505,
+  "end": 31.47,
+  "onsets": [],
+  "text": "On his way out, the surgeon hands him the toothpick in a tiny jar.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    27.844,
+    27.944
+   ],
+   [
+    "his",
+    27.994,
+    28.119
+   ],
+   [
+    "way",
+    28.169,
+    28.344
+   ],
+   [
+    "out,",
+    28.394,
+    28.58
+   ],
+   [
+    "the",
+    28.769,
+    28.844
+   ],
+   [
+    "surgeon",
+    28.919,
+    29.319
+   ],
+   [
+    "hands",
+    29.369,
+    29.594
+   ],
+   [
+    "him",
+    29.619,
+    29.719
+   ],
+   [
+    "the",
+    29.744,
+    29.794
+   ],
+   [
+    "toothpick",
+    29.869,
+    30.319
+   ],
+   [
+    "in",
+    30.369,
+    30.419
+   ],
+   [
+    "a",
+    30.444,
+    30.494
+   ],
+   [
+    "tiny",
+    30.569,
+    30.919
+   ],
+   [
+    "jar.",
+    30.969,
+    31.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
