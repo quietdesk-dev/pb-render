@@ -1,0 +1,18 @@
+{
+ "stub": "s441-covered-a-car-in-sticky-notes",
+ "mode": "plain",
+ "phonemes": 572,
+ "batches": [
+  [
+   301,
+   270
+  ]
+ ],
+ "take_s": 30.94,
+ "words": 103,
+ "words_per_s": 3.33,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 1.101,
+ "problems": []
+}

@@ -1,0 +1,652 @@
+{
+ "s441_001": {
+  "start": 0.0,
+  "end": 3.925,
+  "onsets": [],
+  "text": "This guy covered a car in sticky notes and closed a highway. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.47
+   ],
+   [
+    "covered",
+    0.526,
+    0.751
+   ],
+   [
+    "a",
+    0.776,
+    0.826
+   ],
+   [
+    "car",
+    0.901,
+    1.226
+   ],
+   [
+    "in",
+    1.276,
+    1.376
+   ],
+   [
+    "sticky",
+    1.426,
+    1.701
+   ],
+   [
+    "notes",
+    1.751,
+    2.026
+   ],
+   [
+    "and",
+    2.051,
+    2.126
+   ],
+   [
+    "closed",
+    2.176,
+    2.501
+   ],
+   [
+    "a",
+    2.526,
+    2.551
+   ],
+   [
+    "highway.",
+    2.601,
+    3.01
+   ],
+   [
+    "Here's",
+    3.276,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s441_002": {
+  "start": 3.925,
+  "end": 7.215,
+  "onsets": [],
+  "text": "It's his friend's birthday, so he writes it on nine hundred notes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.226,
+    4.326
+   ],
+   [
+    "his",
+    4.351,
+    4.476
+   ],
+   [
+    "friend's",
+    4.526,
+    4.801
+   ],
+   [
+    "birthday,",
+    4.851,
+    5.276
+   ],
+   [
+    "so",
+    5.351,
+    5.451
+   ],
+   [
+    "he",
+    5.476,
+    5.551
+   ],
+   [
+    "writes",
+    5.601,
+    5.851
+   ],
+   [
+    "it",
+    5.876,
+    5.926
+   ],
+   [
+    "on",
+    5.951,
+    6.101
+   ],
+   [
+    "nine",
+    6.176,
+    6.426
+   ],
+   [
+    "hundred",
+    6.476,
+    6.776
+   ],
+   [
+    "notes.",
+    6.826,
+    7.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s441_003": {
+  "start": 7.215,
+  "end": 11.275,
+  "onsets": [],
+  "text": "His friend is late for work, so he clears a small hole and drives off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.601,
+    7.726
+   ],
+   [
+    "friend",
+    7.776,
+    8.026
+   ],
+   [
+    "is",
+    8.051,
+    8.151
+   ],
+   [
+    "late",
+    8.201,
+    8.426
+   ],
+   [
+    "for",
+    8.476,
+    8.576
+   ],
+   [
+    "work,",
+    8.626,
+    8.851
+   ],
+   [
+    "so",
+    8.901,
+    9.001
+   ],
+   [
+    "he",
+    9.026,
+    9.101
+   ],
+   [
+    "clears",
+    9.176,
+    9.451
+   ],
+   [
+    "a",
+    9.476,
+    9.526
+   ],
+   [
+    "small",
+    9.601,
+    9.926
+   ],
+   [
+    "hole",
+    9.976,
+    10.276
+   ],
+   [
+    "and",
+    10.326,
+    10.401
+   ],
+   [
+    "drives",
+    10.451,
+    10.826
+   ],
+   [
+    "off.",
+    10.876,
+    11.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s441_004": {
+  "start": 11.275,
+  "end": 13.655,
+  "onsets": [],
+  "text": "In town, the notes hold on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    11.551,
+    11.651
+   ],
+   [
+    "town,",
+    11.726,
+    12.176
+   ],
+   [
+    "the",
+    12.276,
+    12.326
+   ],
+   [
+    "notes",
+    12.376,
+    12.651
+   ],
+   [
+    "hold",
+    12.701,
+    12.976
+   ],
+   [
+    "on.",
+    13.026,
+    13.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s441_005": {
+  "start": 13.655,
+  "end": 16.055,
+  "onsets": [],
+  "text": "On the highway, they all let go at once.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    13.726,
+    13.826
+   ],
+   [
+    "the",
+    13.826,
+    13.876
+   ],
+   [
+    "highway,",
+    13.926,
+    14.301
+   ],
+   [
+    "they",
+    14.351,
+    14.476
+   ],
+   [
+    "all",
+    14.551,
+    14.751
+   ],
+   [
+    "let",
+    14.801,
+    14.951
+   ],
+   [
+    "go",
+    15.001,
+    15.176
+   ],
+   [
+    "at",
+    15.276,
+    15.351
+   ],
+   [
+    "once.",
+    15.351,
+    15.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s441_006": {
+  "start": 16.055,
+  "end": 19.285,
+  "onsets": [],
+  "text": "Drivers behind him can't see a thing, just yellow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Drivers",
+    16.339,
+    16.78
+   ],
+   [
+    "behind",
+    16.839,
+    17.189
+   ],
+   [
+    "him",
+    17.214,
+    17.389
+   ],
+   [
+    "can't",
+    17.439,
+    17.664
+   ],
+   [
+    "see",
+    17.714,
+    17.839
+   ],
+   [
+    "a",
+    17.864,
+    17.889
+   ],
+   [
+    "thing,",
+    17.964,
+    18.214
+   ],
+   [
+    "just",
+    18.289,
+    18.514
+   ],
+   [
+    "yellow.",
+    18.589,
+    18.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s441_007": {
+  "start": 19.285,
+  "end": 22.575,
+  "onsets": [],
+  "text": "Cars stop all over the road with notes stuck to the glass.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Cars",
+    19.339,
+    19.689
+   ],
+   [
+    "stop",
+    19.739,
+    20.064
+   ],
+   [
+    "all",
+    20.139,
+    20.314
+   ],
+   [
+    "over",
+    20.339,
+    20.489
+   ],
+   [
+    "the",
+    20.514,
+    20.589
+   ],
+   [
+    "road",
+    20.639,
+    20.914
+   ],
+   [
+    "with",
+    20.939,
+    21.064
+   ],
+   [
+    "notes",
+    21.139,
+    21.389
+   ],
+   [
+    "stuck",
+    21.464,
+    21.63
+   ],
+   [
+    "to",
+    21.739,
+    21.789
+   ],
+   [
+    "the",
+    21.814,
+    21.864
+   ],
+   [
+    "glass.",
+    21.914,
+    22.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s441_008": {
+  "start": 22.575,
+  "end": 26.255,
+  "onsets": [],
+  "text": "Police close the highway, and forty drivers get out and start peeling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Police",
+    22.764,
+    23.064
+   ],
+   [
+    "close",
+    23.114,
+    23.339
+   ],
+   [
+    "the",
+    23.389,
+    23.439
+   ],
+   [
+    "highway,",
+    23.489,
+    23.914
+   ],
+   [
+    "and",
+    23.989,
+    24.089
+   ],
+   [
+    "forty",
+    24.164,
+    24.414
+   ],
+   [
+    "drivers",
+    24.464,
+    24.91
+   ],
+   [
+    "get",
+    24.964,
+    25.089
+   ],
+   [
+    "out",
+    25.139,
+    25.339
+   ],
+   [
+    "and",
+    25.364,
+    25.439
+   ],
+   [
+    "start",
+    25.489,
+    25.69
+   ],
+   [
+    "peeling.",
+    25.764,
+    26.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s441_009": {
+  "start": 26.255,
+  "end": 30.64,
+  "onsets": [],
+  "text": "Miles away, a cow has a note on its face that says happy birthday.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Miles",
+    26.664,
+    27.014
+   ],
+   [
+    "away,",
+    27.064,
+    27.48
+   ],
+   [
+    "a",
+    27.664,
+    27.714
+   ],
+   [
+    "cow",
+    27.789,
+    28.089
+   ],
+   [
+    "has",
+    28.139,
+    28.264
+   ],
+   [
+    "a",
+    28.289,
+    28.339
+   ],
+   [
+    "note",
+    28.414,
+    28.614
+   ],
+   [
+    "on",
+    28.639,
+    28.739
+   ],
+   [
+    "its",
+    28.764,
+    28.914
+   ],
+   [
+    "face",
+    28.989,
+    29.264
+   ],
+   [
+    "that",
+    29.314,
+    29.464
+   ],
+   [
+    "says",
+    29.514,
+    29.714
+   ],
+   [
+    "happy",
+    29.764,
+    30.039
+   ],
+   [
+    "birthday.",
+    30.089,
+    30.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
