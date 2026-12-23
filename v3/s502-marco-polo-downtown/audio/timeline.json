@@ -1,0 +1,667 @@
+{
+ "s502_001": {
+  "start": 0.0,
+  "end": 4.035,
+  "onsets": [],
+  "text": "This guy shut his eyes in the pool and ended up downtown. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "guy",
+    0.248,
+    0.523
+   ],
+   [
+    "shut",
+    0.598,
+    0.723
+   ],
+   [
+    "his",
+    0.748,
+    0.873
+   ],
+   [
+    "eyes",
+    0.948,
+    1.223
+   ],
+   [
+    "in",
+    1.248,
+    1.348
+   ],
+   [
+    "the",
+    1.348,
+    1.398
+   ],
+   [
+    "pool",
+    1.448,
+    1.723
+   ],
+   [
+    "and",
+    1.748,
+    1.823
+   ],
+   [
+    "ended",
+    1.873,
+    2.073
+   ],
+   [
+    "up",
+    2.123,
+    2.223
+   ],
+   [
+    "downtown.",
+    2.273,
+    2.84
+   ],
+   [
+    "Here's",
+    3.073,
+    3.298
+   ],
+   [
+    "what",
+    3.348,
+    3.473
+   ],
+   [
+    "happened.",
+    3.523,
+    3.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s502_002": {
+  "start": 4.035,
+  "end": 7.065,
+  "onsets": [],
+  "text": "He yells Marco, and his friends in the pool yell polo.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.298,
+    4.373
+   ],
+   [
+    "yells",
+    4.423,
+    4.673
+   ],
+   [
+    "Marco,",
+    4.723,
+    5.173
+   ],
+   [
+    "and",
+    5.223,
+    5.298
+   ],
+   [
+    "his",
+    5.323,
+    5.448
+   ],
+   [
+    "friends",
+    5.523,
+    5.848
+   ],
+   [
+    "in",
+    5.873,
+    5.973
+   ],
+   [
+    "the",
+    5.973,
+    6.023
+   ],
+   [
+    "pool",
+    6.098,
+    6.373
+   ],
+   [
+    "yell",
+    6.423,
+    6.59
+   ],
+   [
+    "polo.",
+    6.648,
+    7.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s502_003": {
+  "start": 7.065,
+  "end": 9.955,
+  "onsets": [],
+  "text": "Then his friends climb out and tiptoe across the yard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.423,
+    7.523
+   ],
+   [
+    "his",
+    7.548,
+    7.673
+   ],
+   [
+    "friends",
+    7.723,
+    7.998
+   ],
+   [
+    "climb",
+    8.048,
+    8.323
+   ],
+   [
+    "out",
+    8.348,
+    8.523
+   ],
+   [
+    "and",
+    8.548,
+    8.623
+   ],
+   [
+    "tiptoe",
+    8.673,
+    9.048
+   ],
+   [
+    "across",
+    9.098,
+    9.398
+   ],
+   [
+    "the",
+    9.448,
+    9.498
+   ],
+   [
+    "yard.",
+    9.548,
+    9.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s502_004": {
+  "start": 9.955,
+  "end": 12.835,
+  "onsets": [],
+  "text": "He yells Marco, and they yell polo from the street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.298,
+    10.373
+   ],
+   [
+    "yells",
+    10.423,
+    10.673
+   ],
+   [
+    "Marco,",
+    10.723,
+    11.198
+   ],
+   [
+    "and",
+    11.273,
+    11.348
+   ],
+   [
+    "they",
+    11.373,
+    11.473
+   ],
+   [
+    "yell",
+    11.523,
+    11.72
+   ],
+   [
+    "polo",
+    11.798,
+    12.198
+   ],
+   [
+    "from",
+    12.248,
+    12.398
+   ],
+   [
+    "the",
+    12.398,
+    12.448
+   ],
+   [
+    "street.",
+    12.498,
+    12.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s502_005": {
+  "start": 12.835,
+  "end": 17.435,
+  "onsets": [],
+  "text": "He follows them through a garden, a car wash, and somebody's birthday party.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.223,
+    13.298
+   ],
+   [
+    "follows",
+    13.373,
+    13.773
+   ],
+   [
+    "them",
+    13.798,
+    13.948
+   ],
+   [
+    "through",
+    13.998,
+    14.148
+   ],
+   [
+    "a",
+    14.173,
+    14.223
+   ],
+   [
+    "garden,",
+    14.298,
+    14.76
+   ],
+   [
+    "a",
+    14.873,
+    14.923
+   ],
+   [
+    "car",
+    14.998,
+    15.273
+   ],
+   [
+    "wash,",
+    15.323,
+    15.673
+   ],
+   [
+    "and",
+    15.748,
+    15.823
+   ],
+   [
+    "somebody's",
+    15.898,
+    16.37
+   ],
+   [
+    "birthday",
+    16.423,
+    16.798
+   ],
+   [
+    "party.",
+    16.848,
+    17.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s502_006": {
+  "start": 17.435,
+  "end": 20.235,
+  "onsets": [],
+  "text": "He's covered in soap, and he's having a great time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    17.718,
+    17.868
+   ],
+   [
+    "covered",
+    17.943,
+    18.243
+   ],
+   [
+    "in",
+    18.293,
+    18.393
+   ],
+   [
+    "soap,",
+    18.493,
+    18.793
+   ],
+   [
+    "and",
+    18.843,
+    18.918
+   ],
+   [
+    "he's",
+    18.943,
+    19.068
+   ],
+   [
+    "having",
+    19.118,
+    19.368
+   ],
+   [
+    "a",
+    19.418,
+    19.443
+   ],
+   [
+    "great",
+    19.493,
+    19.768
+   ],
+   [
+    "time.",
+    19.818,
+    20.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s502_007": {
+  "start": 20.235,
+  "end": 23.945,
+  "onsets": [],
+  "text": "He goes up three steps, grabs a pole, and feels the floor move.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.618,
+    20.693
+   ],
+   [
+    "goes",
+    20.743,
+    20.918
+   ],
+   [
+    "up",
+    20.943,
+    21.068
+   ],
+   [
+    "three",
+    21.143,
+    21.318
+   ],
+   [
+    "steps,",
+    21.393,
+    21.768
+   ],
+   [
+    "grabs",
+    21.843,
+    22.168
+   ],
+   [
+    "a",
+    22.193,
+    22.218
+   ],
+   [
+    "pole,",
+    22.293,
+    22.643
+   ],
+   [
+    "and",
+    22.693,
+    22.768
+   ],
+   [
+    "feels",
+    22.843,
+    23.093
+   ],
+   [
+    "the",
+    23.143,
+    23.193
+   ],
+   [
+    "floor",
+    23.268,
+    23.543
+   ],
+   [
+    "move.",
+    23.593,
+    23.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s502_008": {
+  "start": 23.945,
+  "end": 27.275,
+  "onsets": [],
+  "text": "He opens one eye, and he's on a city bus in his swimsuit.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.343,
+    24.418
+   ],
+   [
+    "opens",
+    24.468,
+    24.768
+   ],
+   [
+    "one",
+    24.818,
+    24.993
+   ],
+   [
+    "eye,",
+    25.043,
+    25.343
+   ],
+   [
+    "and",
+    25.418,
+    25.493
+   ],
+   [
+    "he's",
+    25.543,
+    25.693
+   ],
+   [
+    "on",
+    25.718,
+    25.818
+   ],
+   [
+    "a",
+    25.843,
+    25.893
+   ],
+   [
+    "city",
+    25.968,
+    26.143
+   ],
+   [
+    "bus",
+    26.218,
+    26.493
+   ],
+   [
+    "in",
+    26.543,
+    26.593
+   ],
+   [
+    "his",
+    26.618,
+    26.693
+   ],
+   [
+    "swimsuit.",
+    26.743,
+    27.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s502_009": {
+  "start": 27.275,
+  "end": 30.94,
+  "onsets": [],
+  "text": "Nobody says a word, and then the bus driver whispers, polo.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Nobody",
+    27.743,
+    28.118
+   ],
+   [
+    "says",
+    28.168,
+    28.343
+   ],
+   [
+    "a",
+    28.393,
+    28.443
+   ],
+   [
+    "word,",
+    28.518,
+    28.89
+   ],
+   [
+    "and",
+    28.968,
+    29.043
+   ],
+   [
+    "then",
+    29.068,
+    29.168
+   ],
+   [
+    "the",
+    29.193,
+    29.243
+   ],
+   [
+    "bus",
+    29.293,
+    29.468
+   ],
+   [
+    "driver",
+    29.518,
+    29.843
+   ],
+   [
+    "whispers,",
+    29.893,
+    30.34
+   ],
+   [
+    "polo.",
+    30.418,
+    30.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
