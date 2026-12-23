@@ -1,0 +1,18 @@
+{
+ "stub": "s572-weight-through-the-floor",
+ "mode": "plain",
+ "phonemes": 531,
+ "batches": [
+  [
+   266,
+   264
+  ]
+ ],
+ "take_s": 28.465,
+ "words": 99,
+ "words_per_s": 3.48,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.611,
+ "problems": []
+}

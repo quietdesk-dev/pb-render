@@ -1,0 +1,632 @@
+{
+ "s572_001": {
+  "start": 0.0,
+  "end": 4.155,
+  "onsets": [],
+  "text": "This guy dropped a weight at the gym and ruined a wedding. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "dropped",
+    0.576,
+    0.851
+   ],
+   [
+    "a",
+    0.876,
+    0.926
+   ],
+   [
+    "weight",
+    1.001,
+    1.201
+   ],
+   [
+    "at",
+    1.226,
+    1.276
+   ],
+   [
+    "the",
+    1.301,
+    1.351
+   ],
+   [
+    "gym",
+    1.426,
+    1.751
+   ],
+   [
+    "and",
+    1.801,
+    1.876
+   ],
+   [
+    "ruined",
+    1.951,
+    2.301
+   ],
+   [
+    "a",
+    2.351,
+    2.401
+   ],
+   [
+    "wedding.",
+    2.476,
+    2.8
+   ],
+   [
+    "Here's",
+    3.151,
+    3.401
+   ],
+   [
+    "what",
+    3.451,
+    3.576
+   ],
+   [
+    "happened.",
+    3.626,
+    4.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s572_002": {
+  "start": 4.155,
+  "end": 7.275,
+  "onsets": [],
+  "text": "His gym's upstairs, right on top of a party room.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.451,
+    4.601
+   ],
+   [
+    "gym's",
+    4.676,
+    5.026
+   ],
+   [
+    "upstairs,",
+    5.101,
+    5.701
+   ],
+   [
+    "right",
+    5.776,
+    5.976
+   ],
+   [
+    "on",
+    6.051,
+    6.151
+   ],
+   [
+    "top",
+    6.201,
+    6.451
+   ],
+   [
+    "of",
+    6.501,
+    6.526
+   ],
+   [
+    "a",
+    6.526,
+    6.626
+   ],
+   [
+    "party",
+    6.626,
+    6.976
+   ],
+   [
+    "room.",
+    7.026,
+    7.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s572_003": {
+  "start": 7.275,
+  "end": 11.355,
+  "onsets": [],
+  "text": "He lifts the heaviest weight of his life, and he yells so everyone looks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.626,
+    7.701
+   ],
+   [
+    "lifts",
+    7.751,
+    8.026
+   ],
+   [
+    "the",
+    8.076,
+    8.126
+   ],
+   [
+    "heaviest",
+    8.201,
+    8.626
+   ],
+   [
+    "weight",
+    8.676,
+    8.876
+   ],
+   [
+    "of",
+    8.901,
+    8.951
+   ],
+   [
+    "his",
+    8.976,
+    9.101
+   ],
+   [
+    "life,",
+    9.151,
+    9.476
+   ],
+   [
+    "and",
+    9.526,
+    9.601
+   ],
+   [
+    "he",
+    9.626,
+    9.701
+   ],
+   [
+    "yells",
+    9.776,
+    10.051
+   ],
+   [
+    "so",
+    10.101,
+    10.251
+   ],
+   [
+    "everyone",
+    10.301,
+    10.726
+   ],
+   [
+    "looks.",
+    10.776,
+    11.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s572_004": {
+  "start": 11.355,
+  "end": 14.135,
+  "onsets": [],
+  "text": "Then he drops it, just like the big guys do.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    11.576,
+    11.676
+   ],
+   [
+    "he",
+    11.701,
+    11.776
+   ],
+   [
+    "drops",
+    11.826,
+    12.226
+   ],
+   [
+    "it,",
+    12.276,
+    12.351
+   ],
+   [
+    "just",
+    12.426,
+    12.651
+   ],
+   [
+    "like",
+    12.676,
+    12.77
+   ],
+   [
+    "the",
+    12.826,
+    12.876
+   ],
+   [
+    "big",
+    12.926,
+    13.101
+   ],
+   [
+    "guys",
+    13.151,
+    13.49
+   ],
+   [
+    "do.",
+    13.551,
+    13.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s572_005": {
+  "start": 14.135,
+  "end": 15.775,
+  "onsets": [],
+  "text": "It goes through the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    14.419,
+    14.494
+   ],
+   [
+    "goes",
+    14.544,
+    14.819
+   ],
+   [
+    "through",
+    14.894,
+    15.094
+   ],
+   [
+    "the",
+    15.144,
+    15.194
+   ],
+   [
+    "floor.",
+    15.269,
+    15.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s572_006": {
+  "start": 15.775,
+  "end": 19.235,
+  "onsets": [],
+  "text": "Downstairs, a bride and groom are about to cut their cake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Downstairs,",
+    16.044,
+    16.769
+   ],
+   [
+    "a",
+    16.844,
+    16.894
+   ],
+   [
+    "bride",
+    16.969,
+    17.344
+   ],
+   [
+    "and",
+    17.369,
+    17.444
+   ],
+   [
+    "groom",
+    17.519,
+    17.894
+   ],
+   [
+    "are",
+    17.944,
+    18.019
+   ],
+   [
+    "about",
+    18.044,
+    18.25
+   ],
+   [
+    "to",
+    18.319,
+    18.394
+   ],
+   [
+    "cut",
+    18.444,
+    18.58
+   ],
+   [
+    "their",
+    18.694,
+    18.8
+   ],
+   [
+    "cake.",
+    18.894,
+    19.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s572_007": {
+  "start": 19.235,
+  "end": 22.475,
+  "onsets": [],
+  "text": "The ceiling opens, and the weight lands right in the middle of it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.619,
+    19.694
+   ],
+   [
+    "ceiling",
+    19.769,
+    20.119
+   ],
+   [
+    "opens,",
+    20.169,
+    20.619
+   ],
+   [
+    "and",
+    20.694,
+    20.769
+   ],
+   [
+    "the",
+    20.794,
+    20.844
+   ],
+   [
+    "weight",
+    20.919,
+    21.144
+   ],
+   [
+    "lands",
+    21.194,
+    21.519
+   ],
+   [
+    "right",
+    21.594,
+    21.819
+   ],
+   [
+    "in",
+    21.844,
+    21.944
+   ],
+   [
+    "the",
+    21.944,
+    21.994
+   ],
+   [
+    "middle",
+    22.044,
+    22.244
+   ],
+   [
+    "of",
+    22.294,
+    22.369
+   ],
+   [
+    "it.",
+    22.419,
+    22.469
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s572_008": {
+  "start": 22.475,
+  "end": 25.685,
+  "onsets": [],
+  "text": "He looks down through the hole and waves at two hundred people.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.894,
+    22.969
+   ],
+   [
+    "looks",
+    23.019,
+    23.219
+   ],
+   [
+    "down",
+    23.269,
+    23.569
+   ],
+   [
+    "through",
+    23.619,
+    23.744
+   ],
+   [
+    "the",
+    23.769,
+    23.819
+   ],
+   [
+    "hole",
+    23.869,
+    24.169
+   ],
+   [
+    "and",
+    24.219,
+    24.294
+   ],
+   [
+    "waves",
+    24.369,
+    24.669
+   ],
+   [
+    "at",
+    24.719,
+    24.794
+   ],
+   [
+    "two",
+    24.869,
+    25.019
+   ],
+   [
+    "hundred",
+    25.044,
+    25.29
+   ],
+   [
+    "people.",
+    25.344,
+    25.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s572_009": {
+  "start": 25.685,
+  "end": 28.164,
+  "onsets": [],
+  "text": "The bride and groom cut the cake around it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.019,
+    26.069
+   ],
+   [
+    "bride",
+    26.119,
+    26.469
+   ],
+   [
+    "and",
+    26.494,
+    26.569
+   ],
+   [
+    "groom",
+    26.619,
+    26.944
+   ],
+   [
+    "cut",
+    26.994,
+    27.11
+   ],
+   [
+    "the",
+    27.219,
+    27.269
+   ],
+   [
+    "cake",
+    27.319,
+    27.569
+   ],
+   [
+    "around",
+    27.619,
+    27.944
+   ],
+   [
+    "it.",
+    27.994,
+    28.044
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
