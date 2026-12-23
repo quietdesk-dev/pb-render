@@ -1,0 +1,662 @@
+{
+ "s459_001": {
+  "start": 0.0,
+  "end": 4.225,
+  "onsets": [],
+  "text": "This girl carried a mirror home and stopped traffic for miles. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "carried",
+    0.551,
+    0.801
+   ],
+   [
+    "a",
+    0.826,
+    0.876
+   ],
+   [
+    "mirror",
+    0.951,
+    1.201
+   ],
+   [
+    "home",
+    1.251,
+    1.551
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "stopped",
+    1.701,
+    1.951
+   ],
+   [
+    "traffic",
+    2.001,
+    2.326
+   ],
+   [
+    "for",
+    2.376,
+    2.476
+   ],
+   [
+    "miles.",
+    2.526,
+    3.0
+   ],
+   [
+    "Here's",
+    3.351,
+    3.576
+   ],
+   [
+    "what",
+    3.626,
+    3.726
+   ],
+   [
+    "happened.",
+    3.776,
+    4.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s459_002": {
+  "start": 4.225,
+  "end": 7.805,
+  "onsets": [],
+  "text": "The mirror's taller than she is, so the bus driver says no.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.576,
+    4.626
+   ],
+   [
+    "mirror's",
+    4.676,
+    5.0
+   ],
+   [
+    "taller",
+    5.076,
+    5.401
+   ],
+   [
+    "than",
+    5.451,
+    5.576
+   ],
+   [
+    "she",
+    5.651,
+    5.801
+   ],
+   [
+    "is,",
+    5.876,
+    6.051
+   ],
+   [
+    "so",
+    6.126,
+    6.226
+   ],
+   [
+    "the",
+    6.251,
+    6.301
+   ],
+   [
+    "bus",
+    6.376,
+    6.55
+   ],
+   [
+    "driver",
+    6.601,
+    6.926
+   ],
+   [
+    "says",
+    7.001,
+    7.226
+   ],
+   [
+    "no.",
+    7.276,
+    7.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s459_003": {
+  "start": 7.805,
+  "end": 11.585,
+  "onsets": [],
+  "text": "So she walks, and all anybody can see is a mirror with legs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.901,
+    8.001
+   ],
+   [
+    "she",
+    8.051,
+    8.151
+   ],
+   [
+    "walks,",
+    8.226,
+    8.601
+   ],
+   [
+    "and",
+    8.676,
+    8.751
+   ],
+   [
+    "all",
+    8.801,
+    9.0
+   ],
+   [
+    "anybody",
+    9.051,
+    9.501
+   ],
+   [
+    "can",
+    9.551,
+    9.701
+   ],
+   [
+    "see",
+    9.801,
+    10.026
+   ],
+   [
+    "is",
+    10.076,
+    10.151
+   ],
+   [
+    "a",
+    10.176,
+    10.226
+   ],
+   [
+    "mirror",
+    10.301,
+    10.601
+   ],
+   [
+    "with",
+    10.651,
+    10.776
+   ],
+   [
+    "legs.",
+    10.851,
+    11.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s459_004": {
+  "start": 11.585,
+  "end": 14.755,
+  "onsets": [],
+  "text": "A dog sees himself in it and barks for a whole block.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    11.616,
+    11.776
+   ],
+   [
+    "dog",
+    11.776,
+    12.101
+   ],
+   [
+    "sees",
+    12.176,
+    12.401
+   ],
+   [
+    "himself",
+    12.426,
+    12.826
+   ],
+   [
+    "in",
+    12.876,
+    12.926
+   ],
+   [
+    "it",
+    12.976,
+    13.051
+   ],
+   [
+    "and",
+    13.101,
+    13.176
+   ],
+   [
+    "barks",
+    13.251,
+    13.576
+   ],
+   [
+    "for",
+    13.626,
+    13.701
+   ],
+   [
+    "a",
+    13.701,
+    13.776
+   ],
+   [
+    "whole",
+    13.776,
+    13.951
+   ],
+   [
+    "block.",
+    14.001,
+    14.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s459_005": {
+  "start": 14.755,
+  "end": 18.065,
+  "onsets": [],
+  "text": "A man stops to fix his hair and walks right into a pole.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    15.034,
+    15.084
+   ],
+   [
+    "man",
+    15.134,
+    15.409
+   ],
+   [
+    "stops",
+    15.459,
+    15.78
+   ],
+   [
+    "to",
+    15.834,
+    15.909
+   ],
+   [
+    "fix",
+    15.959,
+    16.134
+   ],
+   [
+    "his",
+    16.159,
+    16.284
+   ],
+   [
+    "hair",
+    16.334,
+    16.584
+   ],
+   [
+    "and",
+    16.634,
+    16.709
+   ],
+   [
+    "walks",
+    16.759,
+    17.034
+   ],
+   [
+    "right",
+    17.109,
+    17.309
+   ],
+   [
+    "into",
+    17.334,
+    17.534
+   ],
+   [
+    "a",
+    17.584,
+    17.634
+   ],
+   [
+    "pole.",
+    17.709,
+    18.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s459_006": {
+  "start": 18.065,
+  "end": 21.665,
+  "onsets": [],
+  "text": "Then she turns a corner, and the sun bounces off the glass.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    18.459,
+    18.584
+   ],
+   [
+    "she",
+    18.634,
+    18.709
+   ],
+   [
+    "turns",
+    18.759,
+    19.034
+   ],
+   [
+    "a",
+    19.059,
+    19.109
+   ],
+   [
+    "corner,",
+    19.184,
+    19.584
+   ],
+   [
+    "and",
+    19.634,
+    19.709
+   ],
+   [
+    "the",
+    19.734,
+    19.784
+   ],
+   [
+    "sun",
+    19.859,
+    20.084
+   ],
+   [
+    "bounces",
+    20.134,
+    20.559
+   ],
+   [
+    "off",
+    20.609,
+    20.77
+   ],
+   [
+    "the",
+    20.809,
+    20.859
+   ],
+   [
+    "glass.",
+    20.909,
+    21.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s459_007": {
+  "start": 21.665,
+  "end": 24.345,
+  "onsets": [],
+  "text": "Every driver covers his eyes and hits the brakes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    21.734,
+    21.984
+   ],
+   [
+    "driver",
+    22.034,
+    22.4
+   ],
+   [
+    "covers",
+    22.459,
+    22.734
+   ],
+   [
+    "his",
+    22.759,
+    22.884
+   ],
+   [
+    "eyes",
+    22.959,
+    23.309
+   ],
+   [
+    "and",
+    23.334,
+    23.409
+   ],
+   [
+    "hits",
+    23.459,
+    23.659
+   ],
+   [
+    "the",
+    23.709,
+    23.759
+   ],
+   [
+    "brakes.",
+    23.809,
+    24.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s459_008": {
+  "start": 24.345,
+  "end": 27.505,
+  "onsets": [],
+  "text": "The line goes back for miles, and everybody's honking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.684,
+    24.759
+   ],
+   [
+    "line",
+    24.809,
+    25.134
+   ],
+   [
+    "goes",
+    25.184,
+    25.384
+   ],
+   [
+    "back",
+    25.434,
+    25.659
+   ],
+   [
+    "for",
+    25.709,
+    25.809
+   ],
+   [
+    "miles,",
+    25.859,
+    26.284
+   ],
+   [
+    "and",
+    26.334,
+    26.409
+   ],
+   [
+    "everybody's",
+    26.459,
+    27.009
+   ],
+   [
+    "honking.",
+    27.059,
+    27.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s459_009": {
+  "start": 27.505,
+  "end": 31.27,
+  "onsets": [],
+  "text": "A rooster follows her all the way home, yelling at himself.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    27.884,
+    27.934
+   ],
+   [
+    "rooster",
+    28.009,
+    28.384
+   ],
+   [
+    "follows",
+    28.459,
+    28.834
+   ],
+   [
+    "her",
+    28.859,
+    28.98
+   ],
+   [
+    "all",
+    29.059,
+    29.259
+   ],
+   [
+    "the",
+    29.284,
+    29.334
+   ],
+   [
+    "way",
+    29.384,
+    29.559
+   ],
+   [
+    "home,",
+    29.609,
+    29.99
+   ],
+   [
+    "yelling",
+    30.184,
+    30.509
+   ],
+   [
+    "at",
+    30.584,
+    30.634
+   ],
+   [
+    "himself.",
+    30.659,
+    31.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
