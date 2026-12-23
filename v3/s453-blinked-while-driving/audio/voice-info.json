@@ -1,0 +1,18 @@
+{
+ "stub": "s453-blinked-while-driving",
+ "mode": "plain",
+ "phonemes": 546,
+ "batches": [
+  [
+   260,
+   285
+  ]
+ ],
+ "take_s": 29.681,
+ "words": 103,
+ "words_per_s": 3.47,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.501,
+ "problems": []
+}

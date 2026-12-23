@@ -1,0 +1,652 @@
+{
+ "s444_001": {
+  "start": 0.0,
+  "end": 3.815,
+  "onsets": [],
+  "text": "This guy made a sandwich and got attacked at a job interview. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "made",
+    0.501,
+    0.626
+   ],
+   [
+    "a",
+    0.626,
+    0.751
+   ],
+   [
+    "sandwich",
+    0.751,
+    1.226
+   ],
+   [
+    "and",
+    1.251,
+    1.326
+   ],
+   [
+    "got",
+    1.376,
+    1.526
+   ],
+   [
+    "attacked",
+    1.551,
+    1.926
+   ],
+   [
+    "at",
+    1.951,
+    1.976
+   ],
+   [
+    "a",
+    1.976,
+    2.126
+   ],
+   [
+    "job",
+    2.126,
+    2.426
+   ],
+   [
+    "interview.",
+    2.451,
+    2.87
+   ],
+   [
+    "Here's",
+    3.176,
+    3.401
+   ],
+   [
+    "why.",
+    3.476,
+    3.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s444_002": {
+  "start": 3.815,
+  "end": 6.775,
+  "onsets": [],
+  "text": "It's the night before, he's in a hotel, and he's starving.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.151,
+    4.251
+   ],
+   [
+    "the",
+    4.276,
+    4.326
+   ],
+   [
+    "night",
+    4.376,
+    4.55
+   ],
+   [
+    "before,",
+    4.626,
+    5.001
+   ],
+   [
+    "he's",
+    5.076,
+    5.226
+   ],
+   [
+    "in",
+    5.276,
+    5.326
+   ],
+   [
+    "a",
+    5.351,
+    5.376
+   ],
+   [
+    "hotel,",
+    5.426,
+    5.951
+   ],
+   [
+    "and",
+    6.001,
+    6.076
+   ],
+   [
+    "he's",
+    6.101,
+    6.201
+   ],
+   [
+    "starving.",
+    6.251,
+    6.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s444_003": {
+  "start": 6.775,
+  "end": 11.145,
+  "onsets": [],
+  "text": "There's no stove, so he flattens a cheese sandwich with the clothes iron.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    7.101,
+    7.251
+   ],
+   [
+    "no",
+    7.301,
+    7.476
+   ],
+   [
+    "stove,",
+    7.551,
+    8.001
+   ],
+   [
+    "so",
+    8.076,
+    8.176
+   ],
+   [
+    "he",
+    8.201,
+    8.276
+   ],
+   [
+    "flattens",
+    8.351,
+    8.701
+   ],
+   [
+    "a",
+    8.701,
+    8.851
+   ],
+   [
+    "cheese",
+    8.851,
+    9.176
+   ],
+   [
+    "sandwich",
+    9.251,
+    9.72
+   ],
+   [
+    "with",
+    9.751,
+    9.876
+   ],
+   [
+    "the",
+    9.876,
+    9.926
+   ],
+   [
+    "clothes",
+    9.976,
+    10.351
+   ],
+   [
+    "iron.",
+    10.426,
+    10.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s444_004": {
+  "start": 11.145,
+  "end": 13.455,
+  "onsets": [],
+  "text": "It's the best grilled cheese he's ever had.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    11.201,
+    11.351
+   ],
+   [
+    "the",
+    11.376,
+    11.426
+   ],
+   [
+    "best",
+    11.476,
+    11.71
+   ],
+   [
+    "grilled",
+    11.801,
+    12.101
+   ],
+   [
+    "cheese",
+    12.176,
+    12.476
+   ],
+   [
+    "he's",
+    12.501,
+    12.626
+   ],
+   [
+    "ever",
+    12.651,
+    12.826
+   ],
+   [
+    "had.",
+    12.876,
+    13.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s444_005": {
+  "start": 13.455,
+  "end": 17.035,
+  "onsets": [],
+  "text": "In the morning, he irons his only shirt with the same iron.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    13.651,
+    13.751
+   ],
+   [
+    "the",
+    13.751,
+    13.801
+   ],
+   [
+    "morning,",
+    13.851,
+    14.251
+   ],
+   [
+    "he",
+    14.326,
+    14.426
+   ],
+   [
+    "irons",
+    14.501,
+    14.876
+   ],
+   [
+    "his",
+    14.901,
+    15.026
+   ],
+   [
+    "only",
+    15.076,
+    15.376
+   ],
+   [
+    "shirt",
+    15.476,
+    15.751
+   ],
+   [
+    "with",
+    15.776,
+    15.901
+   ],
+   [
+    "the",
+    15.901,
+    15.976
+   ],
+   [
+    "same",
+    16.051,
+    16.301
+   ],
+   [
+    "iron.",
+    16.376,
+    16.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s444_006": {
+  "start": 17.035,
+  "end": 20.675,
+  "onsets": [],
+  "text": "Old cheese melts out and glues itself all over the sleeves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Old",
+    17.299,
+    17.524
+   ],
+   [
+    "cheese",
+    17.574,
+    17.899
+   ],
+   [
+    "melts",
+    17.974,
+    18.249
+   ],
+   [
+    "out",
+    18.299,
+    18.499
+   ],
+   [
+    "and",
+    18.524,
+    18.599
+   ],
+   [
+    "glues",
+    18.674,
+    18.899
+   ],
+   [
+    "itself",
+    18.949,
+    19.324
+   ],
+   [
+    "all",
+    19.399,
+    19.599
+   ],
+   [
+    "over",
+    19.624,
+    19.774
+   ],
+   [
+    "the",
+    19.799,
+    19.849
+   ],
+   [
+    "sleeves.",
+    19.924,
+    20.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s444_007": {
+  "start": 20.675,
+  "end": 23.145,
+  "onsets": [],
+  "text": "He's already late, so he puts it on and runs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    20.824,
+    20.949
+   ],
+   [
+    "already",
+    20.999,
+    21.274
+   ],
+   [
+    "late,",
+    21.349,
+    21.624
+   ],
+   [
+    "so",
+    21.699,
+    21.799
+   ],
+   [
+    "he",
+    21.824,
+    21.899
+   ],
+   [
+    "puts",
+    21.949,
+    22.124
+   ],
+   [
+    "it",
+    22.149,
+    22.199
+   ],
+   [
+    "on",
+    22.249,
+    22.424
+   ],
+   [
+    "and",
+    22.449,
+    22.524
+   ],
+   [
+    "runs.",
+    22.599,
+    23.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s444_008": {
+  "start": 23.145,
+  "end": 26.515,
+  "onsets": [],
+  "text": "The boss shakes his hand, and then the boss's dog smells him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.449,
+    23.499
+   ],
+   [
+    "boss",
+    23.549,
+    23.824
+   ],
+   [
+    "shakes",
+    23.899,
+    24.124
+   ],
+   [
+    "his",
+    24.149,
+    24.274
+   ],
+   [
+    "hand,",
+    24.324,
+    24.674
+   ],
+   [
+    "and",
+    24.749,
+    24.824
+   ],
+   [
+    "then",
+    24.849,
+    24.949
+   ],
+   [
+    "the",
+    24.974,
+    25.024
+   ],
+   [
+    "boss's",
+    25.074,
+    25.474
+   ],
+   [
+    "dog",
+    25.549,
+    25.874
+   ],
+   [
+    "smells",
+    25.949,
+    26.324
+   ],
+   [
+    "him.",
+    26.349,
+    26.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s444_009": {
+  "start": 26.515,
+  "end": 30.31,
+  "onsets": [],
+  "text": "The boss keeps asking questions, and the dog keeps eating his shirt.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.924,
+    26.974
+   ],
+   [
+    "boss",
+    27.024,
+    27.274
+   ],
+   [
+    "keeps",
+    27.324,
+    27.549
+   ],
+   [
+    "asking",
+    27.624,
+    27.949
+   ],
+   [
+    "questions,",
+    27.999,
+    28.549
+   ],
+   [
+    "and",
+    28.599,
+    28.674
+   ],
+   [
+    "the",
+    28.699,
+    28.749
+   ],
+   [
+    "dog",
+    28.824,
+    29.14
+   ],
+   [
+    "keeps",
+    29.199,
+    29.474
+   ],
+   [
+    "eating",
+    29.524,
+    29.749
+   ],
+   [
+    "his",
+    29.774,
+    29.899
+   ],
+   [
+    "shirt.",
+    29.974,
+    30.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

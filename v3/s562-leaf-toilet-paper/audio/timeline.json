@@ -1,0 +1,657 @@
+{
+ "s562_001": {
+  "start": 0.0,
+  "end": 3.565,
+  "onsets": [],
+  "text": "This guy pooped in the woods and missed the rest of camp. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "pooped",
+    0.576,
+    0.826
+   ],
+   [
+    "in",
+    0.851,
+    0.951
+   ],
+   [
+    "the",
+    0.951,
+    1.026
+   ],
+   [
+    "woods",
+    1.101,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "missed",
+    1.626,
+    1.826
+   ],
+   [
+    "the",
+    1.851,
+    1.901
+   ],
+   [
+    "rest",
+    1.951,
+    2.151
+   ],
+   [
+    "of",
+    2.176,
+    2.251
+   ],
+   [
+    "camp.",
+    2.326,
+    2.55
+   ],
+   [
+    "Here's",
+    2.851,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s562_002": {
+  "start": 3.565,
+  "end": 6.375,
+  "onsets": [],
+  "text": "He really has to go, and there's no toilet paper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.876,
+    3.951
+   ],
+   [
+    "really",
+    4.001,
+    4.251
+   ],
+   [
+    "has",
+    4.301,
+    4.45
+   ],
+   [
+    "to",
+    4.501,
+    4.576
+   ],
+   [
+    "go,",
+    4.626,
+    4.926
+   ],
+   [
+    "and",
+    5.001,
+    5.076
+   ],
+   [
+    "there's",
+    5.101,
+    5.276
+   ],
+   [
+    "no",
+    5.326,
+    5.49
+   ],
+   [
+    "toilet",
+    5.576,
+    5.89
+   ],
+   [
+    "paper.",
+    5.976,
+    6.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s562_003": {
+  "start": 6.375,
+  "end": 9.565,
+  "onsets": [],
+  "text": "He finds some soft, shiny leaves, and he takes a lot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.726,
+    6.801
+   ],
+   [
+    "finds",
+    6.851,
+    7.126
+   ],
+   [
+    "some",
+    7.176,
+    7.326
+   ],
+   [
+    "soft,",
+    7.451,
+    7.826
+   ],
+   [
+    "shiny",
+    7.951,
+    8.276
+   ],
+   [
+    "leaves,",
+    8.326,
+    8.676
+   ],
+   [
+    "and",
+    8.726,
+    8.801
+   ],
+   [
+    "he",
+    8.826,
+    8.901
+   ],
+   [
+    "takes",
+    8.951,
+    9.176
+   ],
+   [
+    "a",
+    9.201,
+    9.251
+   ],
+   [
+    "lot.",
+    9.301,
+    9.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s562_004": {
+  "start": 9.565,
+  "end": 12.795,
+  "onsets": [],
+  "text": "The leaves grow in threes, and that's a bad sign.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.026,
+    10.101
+   ],
+   [
+    "leaves",
+    10.151,
+    10.476
+   ],
+   [
+    "grow",
+    10.526,
+    10.751
+   ],
+   [
+    "in",
+    10.801,
+    10.901
+   ],
+   [
+    "threes,",
+    10.976,
+    11.401
+   ],
+   [
+    "and",
+    11.451,
+    11.526
+   ],
+   [
+    "that's",
+    11.551,
+    11.726
+   ],
+   [
+    "a",
+    11.751,
+    11.776
+   ],
+   [
+    "bad",
+    11.826,
+    12.076
+   ],
+   [
+    "sign.",
+    12.151,
+    12.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s562_005": {
+  "start": 12.795,
+  "end": 15.815,
+  "onsets": [],
+  "text": "It's poison ivy, and the oil on it gives you blisters.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    12.851,
+    12.98
+   ],
+   [
+    "poison",
+    13.076,
+    13.526
+   ],
+   [
+    "ivy,",
+    13.601,
+    13.976
+   ],
+   [
+    "and",
+    14.051,
+    14.126
+   ],
+   [
+    "the",
+    14.151,
+    14.226
+   ],
+   [
+    "oil",
+    14.301,
+    14.576
+   ],
+   [
+    "on",
+    14.601,
+    14.701
+   ],
+   [
+    "it",
+    14.751,
+    14.826
+   ],
+   [
+    "gives",
+    14.876,
+    15.051
+   ],
+   [
+    "you",
+    15.101,
+    15.176
+   ],
+   [
+    "blisters.",
+    15.226,
+    15.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s562_006": {
+  "start": 15.815,
+  "end": 19.225,
+  "onsets": [],
+  "text": "Two days later, he walks like a cowboy who lost his horse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    16.101,
+    16.251
+   ],
+   [
+    "days",
+    16.276,
+    16.501
+   ],
+   [
+    "later,",
+    16.551,
+    16.826
+   ],
+   [
+    "he",
+    16.901,
+    17.001
+   ],
+   [
+    "walks",
+    17.076,
+    17.401
+   ],
+   [
+    "like",
+    17.426,
+    17.551
+   ],
+   [
+    "a",
+    17.576,
+    17.626
+   ],
+   [
+    "cowboy",
+    17.701,
+    18.151
+   ],
+   [
+    "who",
+    18.201,
+    18.301
+   ],
+   [
+    "lost",
+    18.351,
+    18.601
+   ],
+   [
+    "his",
+    18.626,
+    18.751
+   ],
+   [
+    "horse.",
+    18.801,
+    19.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s562_007": {
+  "start": 19.225,
+  "end": 22.285,
+  "onsets": [],
+  "text": "He can't sit by the fire, and he can't sit in the canoe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.576,
+    19.651
+   ],
+   [
+    "can't",
+    19.701,
+    19.951
+   ],
+   [
+    "sit",
+    20.026,
+    20.15
+   ],
+   [
+    "by",
+    20.226,
+    20.351
+   ],
+   [
+    "the",
+    20.376,
+    20.426
+   ],
+   [
+    "fire,",
+    20.501,
+    20.851
+   ],
+   [
+    "and",
+    20.901,
+    20.976
+   ],
+   [
+    "he",
+    21.001,
+    21.076
+   ],
+   [
+    "can't",
+    21.126,
+    21.401
+   ],
+   [
+    "sit",
+    21.476,
+    21.651
+   ],
+   [
+    "in",
+    21.676,
+    21.776
+   ],
+   [
+    "the",
+    21.776,
+    21.826
+   ],
+   [
+    "canoe.",
+    21.876,
+    22.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s562_008": {
+  "start": 22.285,
+  "end": 26.065,
+  "onsets": [],
+  "text": "The camp nurse looks, closes the curtain, and calls another nurse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.676,
+    22.751
+   ],
+   [
+    "camp",
+    22.826,
+    23.101
+   ],
+   [
+    "nurse",
+    23.151,
+    23.401
+   ],
+   [
+    "looks,",
+    23.476,
+    23.8
+   ],
+   [
+    "closes",
+    23.876,
+    24.276
+   ],
+   [
+    "the",
+    24.326,
+    24.376
+   ],
+   [
+    "curtain,",
+    24.426,
+    24.751
+   ],
+   [
+    "and",
+    24.801,
+    24.876
+   ],
+   [
+    "calls",
+    24.951,
+    25.226
+   ],
+   [
+    "another",
+    25.276,
+    25.551
+   ],
+   [
+    "nurse.",
+    25.601,
+    25.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s562_009": {
+  "start": 26.065,
+  "end": 29.41,
+  "onsets": [],
+  "text": "He goes home standing up in a pickup, holding a plant book.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    26.376,
+    26.451
+   ],
+   [
+    "goes",
+    26.501,
+    26.701
+   ],
+   [
+    "home",
+    26.751,
+    27.026
+   ],
+   [
+    "standing",
+    27.076,
+    27.476
+   ],
+   [
+    "up",
+    27.501,
+    27.626
+   ],
+   [
+    "in",
+    27.651,
+    27.701
+   ],
+   [
+    "a",
+    27.726,
+    27.751
+   ],
+   [
+    "pickup,",
+    27.801,
+    28.21
+   ],
+   [
+    "holding",
+    28.326,
+    28.651
+   ],
+   [
+    "a",
+    28.676,
+    28.701
+   ],
+   [
+    "plant",
+    28.751,
+    28.98
+   ],
+   [
+    "book.",
+    29.051,
+    29.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

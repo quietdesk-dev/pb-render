@@ -1,0 +1,652 @@
+{
+ "s453_001": {
+  "start": 0.0,
+  "end": 3.815,
+  "onsets": [],
+  "text": "This guy blinked and woke up in a stranger's living room. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "blinked",
+    0.576,
+    0.876
+   ],
+   [
+    "and",
+    0.926,
+    1.001
+   ],
+   [
+    "woke",
+    1.051,
+    1.251
+   ],
+   [
+    "up",
+    1.276,
+    1.426
+   ],
+   [
+    "in",
+    1.451,
+    1.501
+   ],
+   [
+    "a",
+    1.526,
+    1.551
+   ],
+   [
+    "stranger's",
+    1.626,
+    2.226
+   ],
+   [
+    "living",
+    2.276,
+    2.526
+   ],
+   [
+    "room.",
+    2.576,
+    2.82
+   ],
+   [
+    "Here's",
+    3.126,
+    3.376
+   ],
+   [
+    "why.",
+    3.451,
+    3.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s453_002": {
+  "start": 3.815,
+  "end": 6.645,
+  "onsets": [],
+  "text": "It's two in the morning, and he's been driving all day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.126,
+    4.27
+   ],
+   [
+    "two",
+    4.351,
+    4.501
+   ],
+   [
+    "in",
+    4.526,
+    4.626
+   ],
+   [
+    "the",
+    4.626,
+    4.676
+   ],
+   [
+    "morning,",
+    4.726,
+    5.076
+   ],
+   [
+    "and",
+    5.126,
+    5.201
+   ],
+   [
+    "he's",
+    5.226,
+    5.376
+   ],
+   [
+    "been",
+    5.426,
+    5.576
+   ],
+   [
+    "driving",
+    5.651,
+    6.076
+   ],
+   [
+    "all",
+    6.126,
+    6.326
+   ],
+   [
+    "day.",
+    6.376,
+    6.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s453_003": {
+  "start": 6.645,
+  "end": 11.485,
+  "onsets": [],
+  "text": "A tired brain can fall asleep for a few seconds, eyes still open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    7.041,
+    7.201
+   ],
+   [
+    "tired",
+    7.201,
+    7.601
+   ],
+   [
+    "brain",
+    7.676,
+    8.001
+   ],
+   [
+    "can",
+    8.051,
+    8.176
+   ],
+   [
+    "fall",
+    8.251,
+    8.426
+   ],
+   [
+    "asleep",
+    8.451,
+    8.826
+   ],
+   [
+    "for",
+    8.876,
+    8.976
+   ],
+   [
+    "a",
+    8.976,
+    9.076
+   ],
+   [
+    "few",
+    9.076,
+    9.226
+   ],
+   [
+    "seconds,",
+    9.301,
+    9.72
+   ],
+   [
+    "eyes",
+    9.976,
+    10.301
+   ],
+   [
+    "still",
+    10.376,
+    10.601
+   ],
+   [
+    "open.",
+    10.651,
+    11.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s453_004": {
+  "start": 11.485,
+  "end": 14.555,
+  "onsets": [],
+  "text": "On the highway, two seconds is half a football field.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    11.576,
+    11.676
+   ],
+   [
+    "the",
+    11.676,
+    11.726
+   ],
+   [
+    "highway,",
+    11.776,
+    12.201
+   ],
+   [
+    "two",
+    12.276,
+    12.426
+   ],
+   [
+    "seconds",
+    12.501,
+    12.826
+   ],
+   [
+    "is",
+    12.876,
+    12.976
+   ],
+   [
+    "half",
+    13.026,
+    13.201
+   ],
+   [
+    "a",
+    13.201,
+    13.326
+   ],
+   [
+    "football",
+    13.326,
+    13.701
+   ],
+   [
+    "field.",
+    13.776,
+    14.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s453_005": {
+  "start": 14.555,
+  "end": 17.935,
+  "onsets": [],
+  "text": "His car takes out a fence, a birdbath, and a trampoline.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.838,
+    14.96
+   ],
+   [
+    "car",
+    15.013,
+    15.28
+   ],
+   [
+    "takes",
+    15.338,
+    15.563
+   ],
+   [
+    "out",
+    15.588,
+    15.713
+   ],
+   [
+    "a",
+    15.738,
+    15.763
+   ],
+   [
+    "fence,",
+    15.838,
+    16.138
+   ],
+   [
+    "a",
+    16.213,
+    16.263
+   ],
+   [
+    "birdbath,",
+    16.338,
+    16.838
+   ],
+   [
+    "and",
+    16.888,
+    16.963
+   ],
+   [
+    "a",
+    16.988,
+    17.013
+   ],
+   [
+    "trampoline.",
+    17.063,
+    17.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s453_006": {
+  "start": 17.935,
+  "end": 20.095,
+  "onsets": [],
+  "text": "Then it goes through the wall of a house.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    17.963,
+    18.088
+   ],
+   [
+    "it",
+    18.113,
+    18.163
+   ],
+   [
+    "goes",
+    18.213,
+    18.513
+   ],
+   [
+    "through",
+    18.588,
+    18.788
+   ],
+   [
+    "the",
+    18.838,
+    18.913
+   ],
+   [
+    "wall",
+    18.988,
+    19.263
+   ],
+   [
+    "of",
+    19.313,
+    19.363
+   ],
+   [
+    "a",
+    19.363,
+    19.463
+   ],
+   [
+    "house.",
+    19.463,
+    19.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s453_007": {
+  "start": 20.095,
+  "end": 22.985,
+  "onsets": [],
+  "text": "The airbag wakes him up, and he's parked in front of a TV.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.288,
+    20.338
+   ],
+   [
+    "airbag",
+    20.438,
+    20.838
+   ],
+   [
+    "wakes",
+    20.888,
+    21.088
+   ],
+   [
+    "him",
+    21.113,
+    21.213
+   ],
+   [
+    "up,",
+    21.238,
+    21.388
+   ],
+   [
+    "and",
+    21.438,
+    21.513
+   ],
+   [
+    "he's",
+    21.538,
+    21.66
+   ],
+   [
+    "parked",
+    21.738,
+    22.038
+   ],
+   [
+    "in",
+    22.063,
+    22.113
+   ],
+   [
+    "front",
+    22.163,
+    22.313
+   ],
+   [
+    "of",
+    22.363,
+    22.388
+   ],
+   [
+    "a",
+    22.388,
+    22.513
+   ],
+   [
+    "TV.",
+    22.513,
+    22.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s453_008": {
+  "start": 22.985,
+  "end": 26.065,
+  "onsets": [],
+  "text": "His nose is bleeding, and there's a lamp on his hood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    23.363,
+    23.513
+   ],
+   [
+    "nose",
+    23.563,
+    23.888
+   ],
+   [
+    "is",
+    23.938,
+    24.038
+   ],
+   [
+    "bleeding,",
+    24.113,
+    24.538
+   ],
+   [
+    "and",
+    24.588,
+    24.663
+   ],
+   [
+    "there's",
+    24.688,
+    24.838
+   ],
+   [
+    "a",
+    24.888,
+    24.938
+   ],
+   [
+    "lamp",
+    25.013,
+    25.263
+   ],
+   [
+    "on",
+    25.288,
+    25.388
+   ],
+   [
+    "his",
+    25.413,
+    25.538
+   ],
+   [
+    "hood.",
+    25.588,
+    25.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s453_009": {
+  "start": 26.065,
+  "end": 29.4,
+  "onsets": [],
+  "text": "The family's still on the couch, waving at him to move over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.238,
+    26.288
+   ],
+   [
+    "family's",
+    26.363,
+    26.813
+   ],
+   [
+    "still",
+    26.888,
+    27.113
+   ],
+   [
+    "on",
+    27.188,
+    27.288
+   ],
+   [
+    "the",
+    27.288,
+    27.363
+   ],
+   [
+    "couch,",
+    27.438,
+    27.83
+   ],
+   [
+    "waving",
+    27.963,
+    28.263
+   ],
+   [
+    "at",
+    28.313,
+    28.363
+   ],
+   [
+    "him",
+    28.388,
+    28.563
+   ],
+   [
+    "to",
+    28.613,
+    28.638
+   ],
+   [
+    "move",
+    28.738,
+    28.938
+   ],
+   [
+    "over.",
+    28.963,
+    29.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
