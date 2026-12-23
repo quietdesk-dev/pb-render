@@ -1,0 +1,642 @@
+{
+ "s544_001": {
+  "start": 0.0,
+  "end": 4.015,
+  "onsets": [],
+  "text": "This guy took a sip of milk and cleared the whole bus. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "took",
+    0.576,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.776
+   ],
+   [
+    "sip",
+    0.851,
+    0.976
+   ],
+   [
+    "of",
+    1.001,
+    1.076
+   ],
+   [
+    "milk",
+    1.151,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "cleared",
+    1.601,
+    1.851
+   ],
+   [
+    "the",
+    1.876,
+    1.926
+   ],
+   [
+    "whole",
+    1.976,
+    2.226
+   ],
+   [
+    "bus.",
+    2.276,
+    2.66
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "what",
+    3.326,
+    3.451
+   ],
+   [
+    "happened.",
+    3.501,
+    3.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s544_002": {
+  "start": 4.015,
+  "end": 6.765,
+  "onsets": [],
+  "text": "He's thirsty, and there's a milk carton in his bag.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.276,
+    4.451
+   ],
+   [
+    "thirsty,",
+    4.526,
+    5.001
+   ],
+   [
+    "and",
+    5.076,
+    5.151
+   ],
+   [
+    "there's",
+    5.176,
+    5.326
+   ],
+   [
+    "a",
+    5.376,
+    5.426
+   ],
+   [
+    "milk",
+    5.501,
+    5.66
+   ],
+   [
+    "carton",
+    5.826,
+    6.151
+   ],
+   [
+    "in",
+    6.176,
+    6.226
+   ],
+   [
+    "his",
+    6.251,
+    6.376
+   ],
+   [
+    "bag.",
+    6.426,
+    6.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s544_003": {
+  "start": 6.765,
+  "end": 10.065,
+  "onsets": [],
+  "text": "It's been in there since last week, under his gym shoes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    7.076,
+    7.176
+   ],
+   [
+    "been",
+    7.226,
+    7.326
+   ],
+   [
+    "in",
+    7.351,
+    7.401
+   ],
+   [
+    "there",
+    7.426,
+    7.551
+   ],
+   [
+    "since",
+    7.601,
+    7.776
+   ],
+   [
+    "last",
+    7.826,
+    8.151
+   ],
+   [
+    "week,",
+    8.226,
+    8.426
+   ],
+   [
+    "under",
+    8.476,
+    8.676
+   ],
+   [
+    "his",
+    8.726,
+    8.851
+   ],
+   [
+    "gym",
+    8.926,
+    9.201
+   ],
+   [
+    "shoes.",
+    9.301,
+    9.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s544_004": {
+  "start": 10.065,
+  "end": 13.515,
+  "onsets": [],
+  "text": "Germs made acid in it, so the milk turned into lumps.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    10.151,
+    10.576
+   ],
+   [
+    "made",
+    10.626,
+    10.826
+   ],
+   [
+    "acid",
+    10.901,
+    11.226
+   ],
+   [
+    "in",
+    11.276,
+    11.351
+   ],
+   [
+    "it,",
+    11.401,
+    11.501
+   ],
+   [
+    "so",
+    11.576,
+    11.676
+   ],
+   [
+    "the",
+    11.701,
+    11.776
+   ],
+   [
+    "milk",
+    11.851,
+    12.05
+   ],
+   [
+    "turned",
+    12.151,
+    12.426
+   ],
+   [
+    "into",
+    12.451,
+    12.626
+   ],
+   [
+    "lumps.",
+    12.701,
+    13.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s544_005": {
+  "start": 13.515,
+  "end": 16.395,
+  "onsets": [],
+  "text": "He takes a giant gulp, and something chews back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.793,
+    13.868
+   ],
+   [
+    "takes",
+    13.918,
+    14.143
+   ],
+   [
+    "a",
+    14.168,
+    14.193
+   ],
+   [
+    "giant",
+    14.268,
+    14.668
+   ],
+   [
+    "gulp,",
+    14.743,
+    15.018
+   ],
+   [
+    "and",
+    15.068,
+    15.143
+   ],
+   [
+    "something",
+    15.193,
+    15.518
+   ],
+   [
+    "chews",
+    15.568,
+    15.843
+   ],
+   [
+    "back.",
+    15.893,
+    16.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s544_006": {
+  "start": 16.395,
+  "end": 19.325,
+  "onsets": [],
+  "text": "Then the bus hits a bump, and the first three rows get it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    16.618,
+    16.793
+   ],
+   [
+    "the",
+    16.843,
+    16.893
+   ],
+   [
+    "bus",
+    16.943,
+    17.143
+   ],
+   [
+    "hits",
+    17.193,
+    17.393
+   ],
+   [
+    "a",
+    17.418,
+    17.468
+   ],
+   [
+    "bump,",
+    17.543,
+    17.793
+   ],
+   [
+    "and",
+    17.843,
+    17.918
+   ],
+   [
+    "the",
+    17.943,
+    17.993
+   ],
+   [
+    "first",
+    18.068,
+    18.318
+   ],
+   [
+    "three",
+    18.393,
+    18.618
+   ],
+   [
+    "rows",
+    18.668,
+    18.993
+   ],
+   [
+    "get",
+    19.068,
+    19.218
+   ],
+   [
+    "it.",
+    19.268,
+    19.318
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s544_007": {
+  "start": 19.325,
+  "end": 22.565,
+  "onsets": [],
+  "text": "A kid throws up, then the kid next to him, then all of them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    19.743,
+    19.793
+   ],
+   [
+    "kid",
+    19.868,
+    20.093
+   ],
+   [
+    "throws",
+    20.168,
+    20.468
+   ],
+   [
+    "up,",
+    20.518,
+    20.718
+   ],
+   [
+    "then",
+    20.793,
+    20.918
+   ],
+   [
+    "the",
+    20.943,
+    20.993
+   ],
+   [
+    "kid",
+    21.068,
+    21.268
+   ],
+   [
+    "next",
+    21.318,
+    21.543
+   ],
+   [
+    "to",
+    21.568,
+    21.618
+   ],
+   [
+    "him,",
+    21.668,
+    21.818
+   ],
+   [
+    "then",
+    21.868,
+    21.993
+   ],
+   [
+    "all",
+    22.068,
+    22.243
+   ],
+   [
+    "of",
+    22.268,
+    22.318
+   ],
+   [
+    "them.",
+    22.368,
+    22.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s544_008": {
+  "start": 22.565,
+  "end": 25.035,
+  "onsets": [],
+  "text": "Then it stops, and the whole bus gets out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    22.943,
+    23.043
+   ],
+   [
+    "it",
+    23.093,
+    23.193
+   ],
+   [
+    "stops,",
+    23.268,
+    23.718
+   ],
+   [
+    "and",
+    23.768,
+    23.843
+   ],
+   [
+    "the",
+    23.868,
+    23.918
+   ],
+   [
+    "whole",
+    23.968,
+    24.218
+   ],
+   [
+    "bus",
+    24.293,
+    24.493
+   ],
+   [
+    "gets",
+    24.543,
+    24.768
+   ],
+   [
+    "out.",
+    24.818,
+    25.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s544_009": {
+  "start": 25.035,
+  "end": 27.78,
+  "onsets": [],
+  "text": "The driver finishes the route in a swim mask.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.443,
+    25.493
+   ],
+   [
+    "driver",
+    25.543,
+    25.868
+   ],
+   [
+    "finishes",
+    25.943,
+    26.293
+   ],
+   [
+    "the",
+    26.343,
+    26.418
+   ],
+   [
+    "route",
+    26.493,
+    26.768
+   ],
+   [
+    "in",
+    26.818,
+    26.868
+   ],
+   [
+    "a",
+    26.893,
+    26.943
+   ],
+   [
+    "swim",
+    27.018,
+    27.268
+   ],
+   [
+    "mask.",
+    27.318,
+    27.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

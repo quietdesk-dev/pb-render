@@ -1,0 +1,18 @@
+{
+ "stub": "s544-milk-from-your-backpack",
+ "mode": "plain",
+ "phonemes": 525,
+ "batches": [
+  [
+   247,
+   277
+  ]
+ ],
+ "take_s": 28.06,
+ "words": 101,
+ "words_per_s": 3.6,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.619,
+ "problems": []
+}
