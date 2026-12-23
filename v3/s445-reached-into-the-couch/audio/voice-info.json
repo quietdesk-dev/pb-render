@@ -1,0 +1,18 @@
+{
+ "stub": "s445-reached-into-the-couch",
+ "mode": "plain",
+ "phonemes": 567,
+ "batches": [
+  [
+   277,
+   289
+  ]
+ ],
+ "take_s": 30.215,
+ "words": 99,
+ "words_per_s": 3.28,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.51,
+ "problems": []
+}
