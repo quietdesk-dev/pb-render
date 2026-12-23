@@ -1,0 +1,662 @@
+{
+ "s506_001": {
+  "start": 0.0,
+  "end": 3.865,
+  "onsets": [],
+  "text": "This girl opened some glitter, and the whole town got it. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.22
+   ],
+   [
+    "girl",
+    0.273,
+    0.523
+   ],
+   [
+    "opened",
+    0.573,
+    0.898
+   ],
+   [
+    "some",
+    0.948,
+    1.098
+   ],
+   [
+    "glitter,",
+    1.173,
+    1.473
+   ],
+   [
+    "and",
+    1.523,
+    1.598
+   ],
+   [
+    "the",
+    1.623,
+    1.673
+   ],
+   [
+    "whole",
+    1.723,
+    1.97
+   ],
+   [
+    "town",
+    2.048,
+    2.348
+   ],
+   [
+    "got",
+    2.398,
+    2.648
+   ],
+   [
+    "it.",
+    2.698,
+    2.748
+   ],
+   [
+    "Here's",
+    2.998,
+    3.223
+   ],
+   [
+    "what",
+    3.273,
+    3.398
+   ],
+   [
+    "happened.",
+    3.448,
+    3.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s506_002": {
+  "start": 3.865,
+  "end": 6.785,
+  "onsets": [],
+  "text": "She wipes it off her face, so it's on her hands.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.273,
+    4.348
+   ],
+   [
+    "wipes",
+    4.398,
+    4.648
+   ],
+   [
+    "it",
+    4.673,
+    4.723
+   ],
+   [
+    "off",
+    4.773,
+    4.923
+   ],
+   [
+    "her",
+    4.948,
+    5.048
+   ],
+   [
+    "face,",
+    5.148,
+    5.448
+   ],
+   [
+    "so",
+    5.523,
+    5.623
+   ],
+   [
+    "it's",
+    5.648,
+    5.748
+   ],
+   [
+    "on",
+    5.773,
+    5.873
+   ],
+   [
+    "her",
+    5.898,
+    5.973
+   ],
+   [
+    "hands.",
+    6.023,
+    6.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s506_003": {
+  "start": 6.785,
+  "end": 10.205,
+  "onsets": [],
+  "text": "Glitter sticks to whatever you touch, then it moves to the next person.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Glitter",
+    6.948,
+    7.198
+   ],
+   [
+    "sticks",
+    7.273,
+    7.54
+   ],
+   [
+    "to",
+    7.598,
+    7.673
+   ],
+   [
+    "whatever",
+    7.723,
+    8.073
+   ],
+   [
+    "you",
+    8.123,
+    8.198
+   ],
+   [
+    "touch,",
+    8.273,
+    8.598
+   ],
+   [
+    "then",
+    8.648,
+    8.748
+   ],
+   [
+    "it",
+    8.773,
+    8.848
+   ],
+   [
+    "moves",
+    8.898,
+    9.223
+   ],
+   [
+    "to",
+    9.273,
+    9.323
+   ],
+   [
+    "the",
+    9.348,
+    9.398
+   ],
+   [
+    "next",
+    9.448,
+    9.66
+   ],
+   [
+    "person.",
+    9.748,
+    10.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s506_004": {
+  "start": 10.205,
+  "end": 13.125,
+  "onsets": [],
+  "text": "It's on the bus seat, so it's on the bus driver.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    10.573,
+    10.673
+   ],
+   [
+    "on",
+    10.723,
+    10.823
+   ],
+   [
+    "the",
+    10.823,
+    10.873
+   ],
+   [
+    "bus",
+    10.923,
+    11.123
+   ],
+   [
+    "seat,",
+    11.198,
+    11.448
+   ],
+   [
+    "so",
+    11.523,
+    11.623
+   ],
+   [
+    "it's",
+    11.648,
+    11.773
+   ],
+   [
+    "on",
+    11.823,
+    11.923
+   ],
+   [
+    "the",
+    11.923,
+    11.973
+   ],
+   [
+    "bus",
+    12.023,
+    12.21
+   ],
+   [
+    "driver.",
+    12.273,
+    12.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s506_005": {
+  "start": 13.125,
+  "end": 16.695,
+  "onsets": [],
+  "text": "He shakes the pastor's hand, and the pastor shakes everybody's.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.388,
+    13.463
+   ],
+   [
+    "shakes",
+    13.538,
+    13.788
+   ],
+   [
+    "the",
+    13.813,
+    13.863
+   ],
+   [
+    "pastor's",
+    13.913,
+    14.338
+   ],
+   [
+    "hand,",
+    14.388,
+    14.713
+   ],
+   [
+    "and",
+    14.763,
+    14.838
+   ],
+   [
+    "the",
+    14.863,
+    14.913
+   ],
+   [
+    "pastor",
+    14.963,
+    15.288
+   ],
+   [
+    "shakes",
+    15.363,
+    15.663
+   ],
+   [
+    "everybody's.",
+    15.713,
+    16.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s506_006": {
+  "start": 16.695,
+  "end": 19.505,
+  "onsets": [],
+  "text": "By dinner, it's in the soup, the bank, and the police horse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    16.738,
+    16.863
+   ],
+   [
+    "dinner,",
+    16.913,
+    17.213
+   ],
+   [
+    "it's",
+    17.313,
+    17.438
+   ],
+   [
+    "in",
+    17.488,
+    17.588
+   ],
+   [
+    "the",
+    17.588,
+    17.663
+   ],
+   [
+    "soup,",
+    17.763,
+    17.95
+   ],
+   [
+    "the",
+    18.088,
+    18.138
+   ],
+   [
+    "bank,",
+    18.188,
+    18.438
+   ],
+   [
+    "and",
+    18.488,
+    18.563
+   ],
+   [
+    "the",
+    18.588,
+    18.638
+   ],
+   [
+    "police",
+    18.688,
+    18.988
+   ],
+   [
+    "horse.",
+    19.038,
+    19.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s506_007": {
+  "start": 19.505,
+  "end": 22.095,
+  "onsets": [],
+  "text": "The weatherman comes on, and he's sparkling too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.813,
+    19.863
+   ],
+   [
+    "weatherman",
+    19.913,
+    20.338
+   ],
+   [
+    "comes",
+    20.388,
+    20.663
+   ],
+   [
+    "on,",
+    20.713,
+    20.938
+   ],
+   [
+    "and",
+    20.988,
+    21.063
+   ],
+   [
+    "he's",
+    21.088,
+    21.188
+   ],
+   [
+    "sparkling",
+    21.238,
+    21.713
+   ],
+   [
+    "too.",
+    21.788,
+    22.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s506_008": {
+  "start": 22.095,
+  "end": 25.975,
+  "onsets": [],
+  "text": "She throws the jar in the trash, and the garbage truck sneezes gold.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    22.463,
+    22.538
+   ],
+   [
+    "throws",
+    22.588,
+    22.888
+   ],
+   [
+    "the",
+    22.938,
+    22.988
+   ],
+   [
+    "jar",
+    23.038,
+    23.388
+   ],
+   [
+    "in",
+    23.413,
+    23.488
+   ],
+   [
+    "the",
+    23.488,
+    23.538
+   ],
+   [
+    "trash,",
+    23.588,
+    23.988
+   ],
+   [
+    "and",
+    24.038,
+    24.113
+   ],
+   [
+    "the",
+    24.138,
+    24.188
+   ],
+   [
+    "garbage",
+    24.238,
+    24.66
+   ],
+   [
+    "truck",
+    24.713,
+    24.938
+   ],
+   [
+    "sneezes",
+    25.013,
+    25.438
+   ],
+   [
+    "gold.",
+    25.488,
+    25.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s506_009": {
+  "start": 25.975,
+  "end": 29.18,
+  "onsets": [],
+  "text": "On the news, an astronaut picks a piece of it off his glove.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    26.313,
+    26.413
+   ],
+   [
+    "the",
+    26.413,
+    26.463
+   ],
+   [
+    "news,",
+    26.538,
+    26.913
+   ],
+   [
+    "an",
+    26.988,
+    27.038
+   ],
+   [
+    "astronaut",
+    27.113,
+    27.61
+   ],
+   [
+    "picks",
+    27.713,
+    27.888
+   ],
+   [
+    "a",
+    27.888,
+    27.988
+   ],
+   [
+    "piece",
+    27.988,
+    28.213
+   ],
+   [
+    "of",
+    28.238,
+    28.288
+   ],
+   [
+    "it",
+    28.338,
+    28.363
+   ],
+   [
+    "off",
+    28.438,
+    28.588
+   ],
+   [
+    "his",
+    28.613,
+    28.73
+   ],
+   [
+    "glove.",
+    28.788,
+    29.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
