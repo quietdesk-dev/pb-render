@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s731_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy blew a whistle in gym class, and it wouldn't stop. Here's why.",
+  "file": "audio/s731_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s731_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend makes a face at him, and he laughs.",
+  "file": "audio/s731_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s731_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He breathes in at the wrong second, and it's gone.",
+  "file": "audio/s731_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s731_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It didn't go to his stomach, it went to his lung.",
+  "file": "audio/s731_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s731_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So now, every time he breathes, he whistles.",
+  "file": "audio/s731_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s731_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dog comes, then sits, then rolls over.",
+  "file": "audio/s731_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s731_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This happened to a boy in India, and doctors pulled it out with a thin tube.",
+  "file": "audio/s731_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s731_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It could've closed his airway, so he's very lucky.",
+  "file": "audio/s731_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s731_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On his way home, he sneezes, and a whole soccer game stops.",
+  "file": "audio/s731_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

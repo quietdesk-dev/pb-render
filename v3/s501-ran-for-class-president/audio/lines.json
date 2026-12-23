@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s501_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ran for class president and lost to a goat. Here's what happened.",
+  "file": "audio/s501_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s501_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The goat belongs to the farm club, and it eats paper.",
+  "file": "audio/s501_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s501_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It walks down the hall and eats every one of his posters.",
+  "file": "audio/s501_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s501_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it gets on stage and eats his speech, one page at a time.",
+  "file": "audio/s501_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s501_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole gym cheers, because now they get to leave early.",
+  "file": "audio/s501_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s501_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On voting day, somebody writes goat on the ballot.",
+  "file": "audio/s501_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s501_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets nine votes, and the goat gets four hundred.",
+  "file": "audio/s501_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s501_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He even voted for the goat, because it had a good plan.",
+  "file": "audio/s501_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s501_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On its first day, the goat eats the school rules.",
+  "file": "audio/s501_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

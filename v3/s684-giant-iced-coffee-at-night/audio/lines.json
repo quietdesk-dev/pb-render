@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s684_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl drank an iced coffee, and the neighbors called the police. Here's why.",
+  "file": "audio/s684_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s684_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's eight at night, and she gets the biggest cup they've got.",
+  "file": "audio/s684_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s684_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Your brain has a signal that says go to sleep, and caffeine blocks it.",
+  "file": "audio/s684_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s684_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, she's in bed, and her eyes won't close.",
+  "file": "audio/s684_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s684_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At one, she cleans her room, then the attic, then her brother.",
+  "file": "audio/s684_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s684_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At three, she mows the lawn, and then everybody else's lawn.",
+  "file": "audio/s684_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s684_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cops ask what she's doing, and she answers for forty minutes.",
+  "file": "audio/s684_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s684_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They tell her to go to bed, so she asks for their keys.",
+  "file": "audio/s684_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s684_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By sunrise, the police car's washed and waxed.",
+  "file": "audio/s684_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

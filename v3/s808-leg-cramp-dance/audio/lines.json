@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s808_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl got a leg cramp and won the whole show. Here's what happened.",
+  "file": "audio/s808_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s808_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the school talent show, and she forgets her whole dance.",
+  "file": "audio/s808_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s808_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The music starts, and she just stands there.",
+  "file": "audio/s808_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s808_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then her leg muscle squeezes into a ball, and it won't let go.",
+  "file": "audio/s808_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s808_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She screams, and she hops across the stage on one foot.",
+  "file": "audio/s808_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s808_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She grabs the curtain, and she takes it with her.",
+  "file": "audio/s808_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s808_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She kicks out her leg, and it lets go right on the last note.",
+  "file": "audio/s808_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s808_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One judge is crying, and he says it's about freedom.",
+  "file": "audio/s808_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s808_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Monday, the whole dance team is hopping on one leg and screaming.",
+  "file": "audio/s808_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

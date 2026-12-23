@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s556_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy shook the principal's hand and ruined graduation. Here's why.",
+  "file": "audio/s556_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s556_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A minute before, his tassel fell off, so he fixed it with super glue.",
+  "file": "audio/s556_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s556_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That glue grabs skin fast, and it's still wet on his fingers.",
+  "file": "audio/s556_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s556_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The principal smiles, lets go, and nothing happens.",
+  "file": "audio/s556_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s556_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are two hundred names to go, so they just keep going.",
+  "file": "audio/s556_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s556_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every kid has to shake two hands and go around him.",
+  "file": "audio/s556_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s556_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The principal goes to the bathroom, and so does he.",
+  "file": "audio/s556_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s556_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the clinic, a nurse gets them apart with warm soapy water.",
+  "file": "audio/s556_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s556_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In every graduation photo that year, he's in the middle.",
+  "file": "audio/s556_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s909_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy pressed a button on a toy and emptied the store. Here's why.",
+  "file": "audio/s909_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s909_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It says, press me, so he presses it.",
+  "file": "audio/s909_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s909_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The monkey starts to sing, and it wakes up the monkey next to it.",
+  "file": "audio/s909_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s909_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Those monkeys turn on when they hear a noise, and there are two hundred of them.",
+  "file": "audio/s909_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s909_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Babies are crying, a dad throws his wallet at it, and people leave.",
+  "file": "audio/s909_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s909_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts his coat on them, and now it's muffled and creepy.",
+  "file": "audio/s909_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s909_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The batteries are screwed in, and the screwdriver is in aisle nine.",
+  "file": "audio/s909_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s909_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The manager makes him buy all two hundred.",
+  "file": "audio/s909_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s909_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At three in the morning, the trash can starts singing.",
+  "file": "audio/s909_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

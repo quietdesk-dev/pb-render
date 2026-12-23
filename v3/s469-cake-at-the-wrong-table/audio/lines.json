@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s469_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl ate some cake and got engaged by accident. Here's what happened.",
+  "file": "audio/s469_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s469_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's out for her mom's birthday at the fanciest place in town.",
+  "file": "audio/s469_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s469_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the kitchen, the waiter mixes up two slices of cake.",
+  "file": "audio/s469_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s469_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She bites hers, hits something hard, and pulls out a diamond ring.",
+  "file": "audio/s469_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s469_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She holds it up, and three violins start playing.",
+  "file": "audio/s469_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s469_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A guy runs over, drops to one knee, and squeezes his eyes shut.",
+  "file": "audio/s469_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s469_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole room is staring at her, so she panics and says yes.",
+  "file": "audio/s469_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s469_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody cheers, he opens his eyes, and they both scream.",
+  "file": "audio/s469_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s469_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His real girlfriend's two tables over, still waiting for her cake.",
+  "file": "audio/s469_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

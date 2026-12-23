@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s874_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a fish taco, and his heart went crazy. Here's why.",
+  "file": "audio/s874_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s874_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a hot day, and the taco guy left his fish out in the sun.",
+  "file": "audio/s874_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s874_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When some fish gets warm, germs in it make histamine.",
+  "file": "audio/s874_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s874_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's the stuff that makes you itch, and cooking doesn't kill it.",
+  "file": "audio/s874_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s874_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten minutes later, he's so red that a car stops for him.",
+  "file": "audio/s874_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s874_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His heart's pounding, his head's pounding, and his lips are huge.",
+  "file": "audio/s874_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s874_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, they give him allergy medicine.",
+  "file": "audio/s874_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s874_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By dinner, the red's going down, from his forehead to his chin.",
+  "file": "audio/s874_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s874_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the corner, the car's still there, waiting for him to turn green.",
+  "file": "audio/s874_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

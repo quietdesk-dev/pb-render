@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s734_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl chopped an onion, and her whole family flew in. Here's why.",
+  "file": "audio/s734_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s734_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When you cut an onion, it lets out a gas that stings your eyes.",
+  "file": "audio/s734_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s734_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Right then, her grandma calls on video.",
+  "file": "audio/s734_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s734_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says she's fine, and she wipes her eyes with oniony hands.",
+  "file": "audio/s734_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s734_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma hangs up and starts calling everybody.",
+  "file": "audio/s734_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s734_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her uncle's on a plane, and he doesn't even know why.",
+  "file": "audio/s734_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s734_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, there are fourteen people on her porch.",
+  "file": "audio/s734_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s734_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They all want to know who did this to her, so she points at the onion.",
+  "file": "audio/s734_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s734_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By dinner, they're all chopping onions, and they're all crying.",
+  "file": "audio/s734_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

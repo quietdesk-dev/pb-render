@@ -72,7 +72,7 @@ jobs:
           set -euo pipefail
           if grep -q "lib/clips.js" "kit/wide/$SPEC.js"; then
             V=$(python -c "import json; print(json.load(open('kit/lib/cliplib.json'))['version'])")
-            gh release download "cliplib-$V" -R "${{ github.repository }}" -p "cliplib-$V.zip" -D /tmp/cl
+            mkdir -p /tmp/cl; curl -fsSL --retry 6 --retry-all-errors --retry-delay 5 -o "/tmp/cl/cliplib-$V.zip" "https://github.com/$GITHUB_REPOSITORY/releases/download/cliplib-$V/cliplib-$V.zip"
             mkdir -p cliplib && unzip -q -o "/tmp/cl/cliplib-$V.zip" -d cliplib && rm -rf /tmp/cl
             echo "PB_CLIPLIB=$GITHUB_WORKSPACE/cliplib" >> "$GITHUB_ENV"; echo "clip library cliplib-$V: $(ls cliplib | wc -l) entries"
           else echo "no clips in this spec"; fi
@@ -81,10 +81,10 @@ jobs:
         run: |
           set -euo pipefail
           if grep -q "_k13'" "kit/wide/$SPEC.js"; then
-            mkdir -p cliplib /tmp/k14; gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p key.k8
+            mkdir -p cliplib /tmp/k14; U="https://github.com/$GITHUB_REPOSITORY/releases/download"; curl -fsSL --retry 6 --retry-all-errors --retry-delay 5 -o /tmp/k14/key.k8 "$U/k14-clips/key.k8"
             openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in /tmp/k14/key.k8 -out "$RUNNER_TEMP/sk"
             for c in $(grep -oE "[a-z]+_[a-z0-9_]+_k13'" "kit/wide/$SPEC.js" | tr -d "'" | sort -u); do
-              gh release download k15-clips -R "${{ github.repository }}" -D /tmp/k14 -p "$c.tar.enc" 2>/dev/null || gh release download k14-clips -R "${{ github.repository }}" -D /tmp/k14 -p "$c.tar.enc" || { echo "::error::clip $c is not in k15-clips or k14-clips yet"; exit 1; }
+              curl -fsSL --retry 5 --retry-delay 5 -o "/tmp/k14/$c.tar.enc" "$U/k15-clips/$c.tar.enc" 2>/dev/null || curl -fsSL --retry 5 --retry-delay 5 -o "/tmp/k14/$c.tar.enc" "$U/k14-clips/$c.tar.enc" || { echo "::error::clip $c is not in k15-clips or k14-clips yet"; exit 1; }
               openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass file:"$RUNNER_TEMP/sk" -in "/tmp/k14/$c.tar.enc" | tar -x -C cliplib; rm -f "/tmp/k14/$c.tar.enc"
             done
             rm -f "$RUNNER_TEMP/sk"; echo "k13 clips: $(ls cliplib | grep -c _k13)"

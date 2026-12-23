@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s765_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy read a bedtime story and woke up at a party. Here's what happened.",
+  "file": "audio/s765_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s765_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's babysitting a five-year-old who isn't tired at all.",
+  "file": "audio/s765_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s765_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He reads page one, page two, and on page three, he's asleep.",
+  "file": "audio/s765_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s765_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The kid tucks him in and takes the tablet off the shelf.",
+  "file": "audio/s765_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s765_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He calls everybody from kindergarten.",
+  "file": "audio/s765_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s765_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An hour later, there are thirty kids in pajamas and a chocolate fountain in the sink.",
+  "file": "audio/s765_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s765_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody brought a pony.",
+  "file": "audio/s765_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s765_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy wakes up and walks out, and a kid stops him at the door.",
+  "file": "audio/s765_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s765_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The kid has a clipboard, and he asks if he's on the list.",
+  "file": "audio/s765_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

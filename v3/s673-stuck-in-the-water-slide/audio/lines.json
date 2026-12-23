@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s673_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went down a water slide and disappeared. Here's what happened.",
+  "file": "audio/s673_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s673_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A worker unplugs the water pump to charge his phone.",
+  "file": "audio/s673_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s673_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The slide goes dry, and his back squeaks to a stop.",
+  "file": "audio/s673_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s673_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's dark, so he yells hello, and somebody says hello back.",
+  "file": "audio/s673_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s673_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the next guy, and he's got a foot in his ear.",
+  "file": "audio/s673_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s673_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the top, the lifeguard sends one more every thirty seconds.",
+  "file": "audio/s673_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s673_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By lunch, there are fourteen of them in there, and they've got a song.",
+  "file": "audio/s673_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s673_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the worker's phone is full, so he plugs the pump back in.",
+  "file": "audio/s673_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s673_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They all land in the pool at the same time, still singing.",
+  "file": "audio/s673_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

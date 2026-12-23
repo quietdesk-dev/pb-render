@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s661_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl wore flowers to prom, and everybody ran. Here's why.",
+  "file": "audio/s661_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s661_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They take the photos outside, and it's a warm evening.",
+  "file": "audio/s661_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s661_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Up the street, a whole swarm of bees is looking for a new home.",
+  "file": "audio/s661_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s661_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They need somewhere to rest, and her hair smells great.",
+  "file": "audio/s661_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s661_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the time she walks in, there are four thousand of them.",
+  "file": "audio/s661_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s661_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The gym's empty in ten seconds, except for the band.",
+  "file": "audio/s661_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s661_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A resting swarm has no home to guard, so it's usually calm.",
+  "file": "audio/s661_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s661_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A beekeeper dances her very slowly out to his truck.",
+  "file": "audio/s661_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s661_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wins prom queen, and so does the bee on top of her head.",
+  "file": "audio/s661_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s557_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy put his boat in the lake and lost his truck. Here's what happened.",
+  "file": "audio/s557_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s557_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He backs his trailer into the water, and the boat won't slide off.",
+  "file": "audio/s557_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s557_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he jumps out, and he pushes.",
+  "file": "audio/s557_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s557_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He forgets one thing, the parking brake.",
+  "file": "audio/s557_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s557_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The boat slides in, then the trailer does, and then the truck.",
+  "file": "audio/s557_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s557_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs the bumper, and it pulls him in too.",
+  "file": "audio/s557_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s557_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The radio plays one more song, and then it's just bubbles.",
+  "file": "audio/s557_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s557_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A little boy asks if he can do it again.",
+  "file": "audio/s557_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s557_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The boat floats there just fine, tied to a truck nobody can see.",
+  "file": "audio/s557_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

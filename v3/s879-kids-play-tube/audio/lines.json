@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s879_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got in a play tube and couldn't get out. Here's why.",
+  "file": "audio/s879_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s879_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His little cousin loses a shoe in there, and he says, I got it.",
+  "file": "audio/s879_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s879_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes in on his belly, and he finds the shoe.",
+  "file": "audio/s879_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s879_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the tube turns left, and his shoulders don't.",
+  "file": "audio/s879_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s879_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His cousin gets bored and goes down the slide.",
+  "file": "audio/s879_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s879_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Kids are backing up behind him, and they start to honk.",
+  "file": "audio/s879_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s879_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They send his cousin in with a rope, and she comes back with his phone.",
+  "file": "audio/s879_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s879_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So firefighters take the tube apart and carry a piece of it out.",
+  "file": "audio/s879_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s879_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A toddler crawls by and leaves him a chicken nugget.",
+  "file": "audio/s879_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

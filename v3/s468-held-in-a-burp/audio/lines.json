@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s468_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy held in a burp and left in an ambulance. Here's why.",
+  "file": "audio/s468_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s468_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's meeting his girlfriend's parents, and he chugs two sodas.",
+  "file": "audio/s468_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s468_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad's telling a sad story when a giant burp comes up.",
+  "file": "audio/s468_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s468_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He holds it in, and it hurts like a heart attack.",
+  "file": "audio/s468_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s468_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs his chest and takes the whole tablecloth down with him.",
+  "file": "audio/s468_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s468_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the ambulance, they hook him up, and his heart looks perfect.",
+  "file": "audio/s468_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s468_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the ambulance hits a speed bump.",
+  "file": "audio/s468_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s468_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The burp's so loud that other cars pull over.",
+  "file": "audio/s468_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s468_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver rolls down his window and sticks his whole head out.",
+  "file": "audio/s468_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

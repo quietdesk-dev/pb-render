@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s681_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a selfie, and the museum had to close. Here's why.",
+  "file": "audio/s681_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s681_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The light's better from the side, so she leans on its arm.",
+  "file": "audio/s681_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s681_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a crack, and she checks her phone.",
+  "file": "audio/s681_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s681_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her phone's fine, but she's holding hands with an arm.",
+  "file": "audio/s681_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s681_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That arm's been up there for two hundred years.",
+  "file": "audio/s681_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s681_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The alarm goes off, and the gates come down.",
+  "file": "audio/s681_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s681_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tries to put it back with gum.",
+  "file": "audio/s681_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s681_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It'll take a year to fix, and somebody has to pay.",
+  "file": "audio/s681_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s681_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So all year, she stands there painted white, holding up one arm.",
+  "file": "audio/s681_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

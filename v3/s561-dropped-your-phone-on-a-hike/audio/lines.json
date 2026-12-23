@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s561_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl dropped her phone and spent the whole day upside down. Here's what happened.",
+  "file": "audio/s561_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s561_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It slides down between two giant rocks.",
+  "file": "audio/s561_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s561_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She lies down, reaches in, and slips in headfirst.",
+  "file": "audio/s561_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s561_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Only her feet stick out, and her phone's one inch from her hand.",
+  "file": "audio/s561_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s561_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Something like this really happened, and it took rescuers hours.",
+  "file": "audio/s561_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s561_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten people move the rocks one at a time.",
+  "file": "audio/s561_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s561_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friend feeds her crackers on a very long stick.",
+  "file": "audio/s561_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s561_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At sunset, they pull her out like a carrot, with a very red face.",
+  "file": "audio/s561_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s561_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her phone's still down there, and a lizard's answered two calls.",
+  "file": "audio/s561_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

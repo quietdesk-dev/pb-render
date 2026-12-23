@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s583_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl stopped for a photo and got trapped until morning. Here's why.",
+  "file": "audio/s583_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s583_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sees a bison by the road, and it looks like a big sleepy rug.",
+  "file": "audio/s583_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s583_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She walks up close and turns around for the picture.",
+  "file": "audio/s583_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s583_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A bison can run three times faster than she can.",
+  "file": "audio/s583_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s583_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It charges, and she goes up the side of her car like a squirrel.",
+  "file": "audio/s583_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s583_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his whole family comes to look at her.",
+  "file": "audio/s583_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s583_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They don't leave, they lie down.",
+  "file": "audio/s583_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s583_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She has half a granola bar and a jacket.",
+  "file": "audio/s583_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s583_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night long, the big one sleeps with his chin on her hood and drools.",
+  "file": "audio/s583_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

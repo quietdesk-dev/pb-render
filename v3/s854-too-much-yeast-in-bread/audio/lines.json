@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s854_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl made bread and got chased out of her own kitchen. Here's why.",
+  "file": "audio/s854_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s854_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The recipe wants a spoon of yeast, and that looks really small.",
+  "file": "audio/s854_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s854_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she dumps in the whole bag and takes a nap.",
+  "file": "audio/s854_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s854_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Yeast is alive, and it eats sugar and burps out gas.",
+  "file": "audio/s854_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s854_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The gas can't get out, so the dough just keeps growing.",
+  "file": "audio/s854_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s854_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It pushes the towel off, then it goes down the hall.",
+  "file": "audio/s854_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s854_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wakes up, and there's something warm on her feet.",
+  "file": "audio/s854_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s854_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She fights it with a rolling pin, and it keeps the rolling pin.",
+  "file": "audio/s854_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s854_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By midnight, the dough's sitting in her chair.",
+  "file": "audio/s854_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

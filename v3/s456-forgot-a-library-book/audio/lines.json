@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s456_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl forgot about a library book and got arrested. Here's why.",
+  "file": "audio/s456_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s456_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's halfway through a mystery when her family moves, and she packs it.",
+  "file": "audio/s456_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s456_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The library sends letters, but they all go to her old house.",
+  "file": "audio/s456_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s456_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She never hears about the fine or the court date.",
+  "file": "audio/s456_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s456_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Miss court, and a judge can send the police.",
+  "file": "audio/s456_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s456_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A year later, two officers ring her doorbell, and she's in pajamas.",
+  "file": "audio/s456_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s456_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom finds the book in a box and runs it out to her.",
+  "file": "audio/s456_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s456_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police take her fingerprints, and the wait is long.",
+  "file": "audio/s456_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s456_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She finishes the last chapter in her cell, and the officer asks who did it.",
+  "file": "audio/s456_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

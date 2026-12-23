@@ -369,7 +369,7 @@ PRE['rake'] = pre_rake
 
 def a_rake():
     p = X.rp; T = X.Tp; rotw('spine05', X.Lf, 4); rotw('spine03', X.Lf, 9 + 5 * p); rotw('spine01', X.Lf, 4); UPD(); G = X.root_w + X.F * (1.28 + 0.15 * p); G.z = 0.0; d = (X.F * 0.62 - UP * 0.785).normalized(); n = (X.F * 0.785 + UP * 0.62).normalized()
-    for s, sx, l in (('R', -1, 1.13), ('L', 1, 1.58)):
+    for s, sx, l in (('R', -1, 0.98), ('L', 1, 1.34)):
         ik(s, palm_to_wrist(G - d * l - X.Lf * 0.02, n, 0.07), 1.0, n, -X.Lf * sx, pole=wb(f'upperarm01.{s}') - UP * 0.45 + X.Lf * sx * 0.25 - X.F * 0.25); fing(s, base=88, perf={1: -40}, live=0.5)
     act([(-9, G)], w_head=0.45, blinks=(0.4 * T,), tilt=0.8)
 
@@ -555,3 +555,12 @@ def a_roll_drop():
         S0 = wb(f'upperarm01.{s}'); q0 = S0 - U * 0.40 + W * 0.16 - S * sx * 0.10; q1 = S0 + W * 0.42 + U * 0.10 + S * sx * 0.12; low = (S * sx).z < 0; q2 = S0 + W * (0.40 if low else 0.30) + U * (0.20 if low else -0.22); q2.z = max(0.05, q2.z if not low else 0.06); p = q0.lerp(q1, max(fl, ss((t - 0.3) / 0.2))).lerp(q2, ld); fd = (p - S0).normalized()
         ik(s, palm_to_wrist(p, fd), 1.0, fd, (-S * sx * 0.8 - W * 0.2).lerp(-UP, ld).normalized(), pole=S0 + S * sx * 0.25 - U * 0.30 + W * 0.05); fing(s, base=8 - 14 * fl, live=1.5)
     act_t([(-9, wb('head') + W * 1.2)], w_head=0.1, blinks=(), lid=1.0 - 0.9 * ss((t - 0.35) / 0.1) + 0.7 * ld, raise_=fl, worry=ld, tilt=0.5)
+
+
+if K13.ON:
+    def a_hold_leg():   # as in k10acts2, but on the LEFT knee: it sticks out on the screen (hands on the near knee read as hands in the lap), and less lean (the collar tore)
+        u = X.u; T = X.Tp; B.seated_settle(X.rig, 1.0, 0.0, None); rotw('spine05', X.Lf, 5); rotw('spine03', X.Lf, 8); rotw('spine01', X.Lf, 5 + 2 * per(u, 0.5)); rotw('spine03', UP, 8); UPD()
+        kn = wb('lowerleg01.L'); th = (kn - wb('upperleg01.L')).normalized(); r = 0.012 * per(u, 0.7)
+        fd = (X.F * 0.6 + X.Lf * 0.75 - UP * 0.25).normalized(); ik('R', palm_to_wrist(kn + UP * 0.082 - X.Lf * 0.030 - th * (0.075 - r), fd), 1.0, fd, -UP, pole=wb('upperarm01.R') - X.Lf * 0.25 - UP * 0.35 + X.F * 0.15); fing('R', base=14, live=2)
+        fl = (X.F * 0.75 - X.Lf * 0.35 - UP * 0.45).normalized(); ik('L', palm_to_wrist(kn + UP * 0.040 + X.Lf * 0.068 + th * (0.015 + r), fl), 1.0, fl, (-X.Lf * 0.75 - UP * 0.55), pole=wb('upperarm01.L') + X.Lf * 0.30 - UP * 0.35); fing('L', base=16, live=2)
+        act([(-9, kn), (0.45 * T, g_face()), (0.7 * T, kn)], w_head=0.45, blinks=(0.25 * T, 0.6 * T), worry=1.0, lid=0.25)

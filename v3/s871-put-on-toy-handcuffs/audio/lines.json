@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s871_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy put on toy handcuffs and got arrested for real. Here's what happened.",
+  "file": "audio/s871_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s871_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They come with a tiny key, and his dog likes tiny things.",
+  "file": "audio/s871_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s871_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He looks at the dog, and the dog burps.",
+  "file": "audio/s871_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s871_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he goes to the police station, because they know about handcuffs.",
+  "file": "audio/s871_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s871_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An officer's eating lunch on the steps, and he sees a guy in handcuffs running.",
+  "file": "audio/s871_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s871_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells, he's getting away!",
+  "file": "audio/s871_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s871_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nine officers jump on him, and he says, I was coming in.",
+  "file": "audio/s871_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s871_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They take off the toy ones, and they put on a nicer pair.",
+  "file": "audio/s871_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s871_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, his dog lifts a leg to scratch, and it unlocks the couch.",
+  "file": "audio/s871_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

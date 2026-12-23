@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s789_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy was polite to a waiter and lost his whole dinner. Here's why.",
+  "file": "audio/s789_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s789_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He orders the biggest steak they've got, and he's been waiting all week.",
+  "file": "audio/s789_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s789_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The waiter puts it down and says, enjoy your meal.",
+  "file": "audio/s789_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s789_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And the guy says, you too.",
+  "file": "audio/s789_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s789_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The waiter thinks about it, and he sits down.",
+  "file": "audio/s789_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s789_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He eats the steak, and nobody says anything.",
+  "file": "audio/s789_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s789_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he orders dessert, and he talks about his divorce.",
+  "file": "audio/s789_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s789_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He cries on the guy's shoulder, and he leaves himself a nice tip.",
+  "file": "audio/s789_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s789_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next night, the waiter brings his mother.",
+  "file": "audio/s789_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

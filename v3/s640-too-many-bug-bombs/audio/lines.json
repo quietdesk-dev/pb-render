@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s640_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sprayed for bugs and blew the doors off his house. Here's why.",
+  "file": "audio/s640_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s640_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sees one roach in the kitchen. One.",
+  "file": "audio/s640_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s640_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The label says to use one can, so he uses all twelve.",
+  "file": "audio/s640_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s640_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He shuts every window and goes outside to wait.",
+  "file": "audio/s640_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s640_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The fog from those cans can catch fire.",
+  "file": "audio/s640_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s640_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And on the stove, there's a tiny flame that never goes out.",
+  "file": "audio/s640_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s640_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Boom. The front door lands in the yard, and the windows land across the street.",
+  "file": "audio/s640_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s640_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's standing by his car with his hair blown back. He's fine.",
+  "file": "audio/s640_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s640_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The roach walks out through the hole where the front door used to be.",
+  "file": "audio/s640_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
