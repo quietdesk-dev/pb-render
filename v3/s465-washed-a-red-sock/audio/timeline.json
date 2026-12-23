@@ -1,0 +1,662 @@
+{
+ "s465_001": {
+  "start": 0.0,
+  "end": 3.925,
+  "onsets": [],
+  "text": "This guy washed his socks, and his whole team hated him. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "washed",
+    0.576,
+    0.876
+   ],
+   [
+    "his",
+    0.901,
+    1.026
+   ],
+   [
+    "socks,",
+    1.101,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "his",
+    1.601,
+    1.676
+   ],
+   [
+    "whole",
+    1.726,
+    1.96
+   ],
+   [
+    "team",
+    2.051,
+    2.326
+   ],
+   [
+    "hated",
+    2.376,
+    2.676
+   ],
+   [
+    "him.",
+    2.701,
+    2.86
+   ],
+   [
+    "Here's",
+    3.201,
+    3.451
+   ],
+   [
+    "why.",
+    3.526,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s465_002": {
+  "start": 3.925,
+  "end": 7.195,
+  "onsets": [],
+  "text": "It's his turn to wash the team's uniforms, and they're all white.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.276,
+    4.376
+   ],
+   [
+    "his",
+    4.401,
+    4.526
+   ],
+   [
+    "turn",
+    4.601,
+    4.851
+   ],
+   [
+    "to",
+    4.901,
+    4.976
+   ],
+   [
+    "wash",
+    5.026,
+    5.276
+   ],
+   [
+    "the",
+    5.326,
+    5.376
+   ],
+   [
+    "team's",
+    5.451,
+    5.751
+   ],
+   [
+    "uniforms,",
+    5.801,
+    6.376
+   ],
+   [
+    "and",
+    6.426,
+    6.501
+   ],
+   [
+    "they're",
+    6.526,
+    6.676
+   ],
+   [
+    "all",
+    6.726,
+    6.901
+   ],
+   [
+    "white.",
+    6.976,
+    7.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s465_003": {
+  "start": 7.195,
+  "end": 10.415,
+  "onsets": [],
+  "text": "To save time, he throws in his own red socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "To",
+    7.651,
+    7.726
+   ],
+   [
+    "save",
+    7.776,
+    8.01
+   ],
+   [
+    "time,",
+    8.101,
+    8.451
+   ],
+   [
+    "he",
+    8.526,
+    8.626
+   ],
+   [
+    "throws",
+    8.701,
+    9.051
+   ],
+   [
+    "in",
+    9.076,
+    9.126
+   ],
+   [
+    "his",
+    9.151,
+    9.276
+   ],
+   [
+    "own",
+    9.326,
+    9.551
+   ],
+   [
+    "red",
+    9.601,
+    9.776
+   ],
+   [
+    "socks.",
+    9.851,
+    10.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s465_004": {
+  "start": 10.415,
+  "end": 14.215,
+  "onsets": [],
+  "text": "One red sock can leak enough dye to ruin the whole load.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    10.776,
+    10.976
+   ],
+   [
+    "red",
+    11.026,
+    11.201
+   ],
+   [
+    "sock",
+    11.276,
+    11.49
+   ],
+   [
+    "can",
+    11.601,
+    11.701
+   ],
+   [
+    "leak",
+    11.751,
+    11.901
+   ],
+   [
+    "enough",
+    11.926,
+    12.16
+   ],
+   [
+    "dye",
+    12.251,
+    12.551
+   ],
+   [
+    "to",
+    12.601,
+    12.676
+   ],
+   [
+    "ruin",
+    12.751,
+    13.001
+   ],
+   [
+    "the",
+    13.026,
+    13.076
+   ],
+   [
+    "whole",
+    13.126,
+    13.376
+   ],
+   [
+    "load.",
+    13.426,
+    13.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s465_005": {
+  "start": 14.215,
+  "end": 18.025,
+  "onsets": [],
+  "text": "An hour before the big game, he opens the washer, and everything's pink.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    14.501,
+    14.601
+   ],
+   [
+    "hour",
+    14.676,
+    14.951
+   ],
+   [
+    "before",
+    15.001,
+    15.226
+   ],
+   [
+    "the",
+    15.251,
+    15.301
+   ],
+   [
+    "big",
+    15.351,
+    15.526
+   ],
+   [
+    "game,",
+    15.576,
+    15.826
+   ],
+   [
+    "he",
+    15.876,
+    15.976
+   ],
+   [
+    "opens",
+    16.026,
+    16.401
+   ],
+   [
+    "the",
+    16.451,
+    16.501
+   ],
+   [
+    "washer,",
+    16.551,
+    16.951
+   ],
+   [
+    "and",
+    17.026,
+    17.101
+   ],
+   [
+    "everything's",
+    17.151,
+    17.64
+   ],
+   [
+    "pink.",
+    17.726,
+    18.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s465_006": {
+  "start": 18.025,
+  "end": 21.615,
+  "onsets": [],
+  "text": "His team puts the pink shirts on, and nobody talks to him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.426,
+    18.576
+   ],
+   [
+    "team",
+    18.651,
+    18.951
+   ],
+   [
+    "puts",
+    19.001,
+    19.201
+   ],
+   [
+    "the",
+    19.226,
+    19.276
+   ],
+   [
+    "pink",
+    19.326,
+    19.576
+   ],
+   [
+    "shirts",
+    19.651,
+    19.926
+   ],
+   [
+    "on,",
+    19.976,
+    20.226
+   ],
+   [
+    "and",
+    20.301,
+    20.376
+   ],
+   [
+    "nobody",
+    20.426,
+    20.8
+   ],
+   [
+    "talks",
+    20.851,
+    21.151
+   ],
+   [
+    "to",
+    21.201,
+    21.276
+   ],
+   [
+    "him.",
+    21.326,
+    21.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s465_007": {
+  "start": 21.615,
+  "end": 24.275,
+  "onsets": [],
+  "text": "On the field, the other team falls over laughing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    22.001,
+    22.101
+   ],
+   [
+    "the",
+    22.101,
+    22.151
+   ],
+   [
+    "field,",
+    22.251,
+    22.576
+   ],
+   [
+    "the",
+    22.626,
+    22.651
+   ],
+   [
+    "other",
+    22.751,
+    22.95
+   ],
+   [
+    "team",
+    23.001,
+    23.251
+   ],
+   [
+    "falls",
+    23.326,
+    23.576
+   ],
+   [
+    "over",
+    23.626,
+    23.801
+   ],
+   [
+    "laughing.",
+    23.851,
+    24.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s465_008": {
+  "start": 24.275,
+  "end": 28.115,
+  "onsets": [],
+  "text": "They laugh so hard they can't run, and pink wins nine to nothing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    24.576,
+    24.676
+   ],
+   [
+    "laugh",
+    24.726,
+    24.976
+   ],
+   [
+    "so",
+    25.051,
+    25.226
+   ],
+   [
+    "hard",
+    25.276,
+    25.551
+   ],
+   [
+    "they",
+    25.576,
+    25.676
+   ],
+   [
+    "can't",
+    25.726,
+    26.001
+   ],
+   [
+    "run,",
+    26.051,
+    26.351
+   ],
+   [
+    "and",
+    26.426,
+    26.501
+   ],
+   [
+    "pink",
+    26.551,
+    26.801
+   ],
+   [
+    "wins",
+    26.851,
+    27.126
+   ],
+   [
+    "nine",
+    27.201,
+    27.501
+   ],
+   [
+    "to",
+    27.551,
+    27.626
+   ],
+   [
+    "nothing.",
+    27.676,
+    28.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s465_009": {
+  "start": 28.115,
+  "end": 31.14,
+  "onsets": [],
+  "text": "The next week, the other team shows up in pink, too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.476,
+    28.526
+   ],
+   [
+    "next",
+    28.576,
+    28.851
+   ],
+   [
+    "week,",
+    28.901,
+    29.11
+   ],
+   [
+    "the",
+    29.176,
+    29.251
+   ],
+   [
+    "other",
+    29.301,
+    29.5
+   ],
+   [
+    "team",
+    29.551,
+    29.801
+   ],
+   [
+    "shows",
+    29.876,
+    30.076
+   ],
+   [
+    "up",
+    30.101,
+    30.226
+   ],
+   [
+    "in",
+    30.251,
+    30.351
+   ],
+   [
+    "pink,",
+    30.401,
+    30.59
+   ],
+   [
+    "too.",
+    30.751,
+    31.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
