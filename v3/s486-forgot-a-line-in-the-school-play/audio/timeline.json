@@ -1,0 +1,647 @@
+{
+ "s486_001": {
+  "start": 0.0,
+  "end": 3.475,
+  "onsets": [],
+  "text": "This girl forgot a line, and nobody could go home. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "forgot",
+    0.501,
+    0.801
+   ],
+   [
+    "a",
+    0.826,
+    0.851
+   ],
+   [
+    "line,",
+    0.901,
+    1.201
+   ],
+   [
+    "and",
+    1.251,
+    1.326
+   ],
+   [
+    "nobody",
+    1.376,
+    1.801
+   ],
+   [
+    "could",
+    1.851,
+    1.926
+   ],
+   [
+    "go",
+    1.976,
+    2.151
+   ],
+   [
+    "home.",
+    2.201,
+    2.52
+   ],
+   [
+    "Here's",
+    2.776,
+    3.026
+   ],
+   [
+    "why.",
+    3.101,
+    3.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s486_002": {
+  "start": 3.475,
+  "end": 7.165,
+  "onsets": [],
+  "text": "Her line ends the scene, and without it, the scene can't stop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    3.826,
+    3.926
+   ],
+   [
+    "line",
+    3.976,
+    4.326
+   ],
+   [
+    "ends",
+    4.401,
+    4.651
+   ],
+   [
+    "the",
+    4.701,
+    4.776
+   ],
+   [
+    "scene,",
+    4.851,
+    5.176
+   ],
+   [
+    "and",
+    5.251,
+    5.326
+   ],
+   [
+    "without",
+    5.351,
+    5.676
+   ],
+   [
+    "it,",
+    5.726,
+    5.801
+   ],
+   [
+    "the",
+    5.851,
+    5.926
+   ],
+   [
+    "scene",
+    6.001,
+    6.251
+   ],
+   [
+    "can't",
+    6.301,
+    6.576
+   ],
+   [
+    "stop.",
+    6.651,
+    7.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s486_003": {
+  "start": 7.165,
+  "end": 9.795,
+  "onsets": [],
+  "text": "So the other actor goes back and starts it over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.476,
+    7.576
+   ],
+   [
+    "the",
+    7.601,
+    7.676
+   ],
+   [
+    "other",
+    7.726,
+    7.95
+   ],
+   [
+    "actor",
+    8.026,
+    8.326
+   ],
+   [
+    "goes",
+    8.376,
+    8.576
+   ],
+   [
+    "back",
+    8.626,
+    8.901
+   ],
+   [
+    "and",
+    8.926,
+    9.001
+   ],
+   [
+    "starts",
+    9.051,
+    9.351
+   ],
+   [
+    "it",
+    9.376,
+    9.426
+   ],
+   [
+    "over.",
+    9.451,
+    9.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s486_004": {
+  "start": 9.795,
+  "end": 13.685,
+  "onsets": [],
+  "text": "They do the sword fight again, and the cardboard moon goes up again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    10.101,
+    10.201
+   ],
+   [
+    "do",
+    10.251,
+    10.351
+   ],
+   [
+    "the",
+    10.376,
+    10.426
+   ],
+   [
+    "sword",
+    10.501,
+    10.826
+   ],
+   [
+    "fight",
+    10.901,
+    11.126
+   ],
+   [
+    "again,",
+    11.176,
+    11.476
+   ],
+   [
+    "and",
+    11.526,
+    11.601
+   ],
+   [
+    "the",
+    11.626,
+    11.676
+   ],
+   [
+    "cardboard",
+    11.726,
+    12.276
+   ],
+   [
+    "moon",
+    12.326,
+    12.576
+   ],
+   [
+    "goes",
+    12.626,
+    12.801
+   ],
+   [
+    "up",
+    12.826,
+    12.951
+   ],
+   [
+    "again.",
+    12.976,
+    13.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s486_005": {
+  "start": 13.685,
+  "end": 16.985,
+  "onsets": [],
+  "text": "By the fourth time, her mom's saying the words along with them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    13.921,
+    14.046
+   ],
+   [
+    "the",
+    14.071,
+    14.121
+   ],
+   [
+    "fourth",
+    14.196,
+    14.41
+   ],
+   [
+    "time,",
+    14.471,
+    14.771
+   ],
+   [
+    "her",
+    14.821,
+    14.921
+   ],
+   [
+    "mom's",
+    14.996,
+    15.371
+   ],
+   [
+    "saying",
+    15.446,
+    15.721
+   ],
+   [
+    "the",
+    15.746,
+    15.796
+   ],
+   [
+    "words",
+    15.846,
+    16.096
+   ],
+   [
+    "along",
+    16.146,
+    16.496
+   ],
+   [
+    "with",
+    16.521,
+    16.646
+   ],
+   [
+    "them.",
+    16.696,
+    16.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s486_006": {
+  "start": 16.985,
+  "end": 20.105,
+  "onsets": [],
+  "text": "In the hall, the pizza man's still waiting to get paid.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    17.296,
+    17.396
+   ],
+   [
+    "the",
+    17.396,
+    17.446
+   ],
+   [
+    "hall,",
+    17.521,
+    17.796
+   ],
+   [
+    "the",
+    17.846,
+    17.896
+   ],
+   [
+    "pizza",
+    17.946,
+    18.271
+   ],
+   [
+    "man's",
+    18.321,
+    18.646
+   ],
+   [
+    "still",
+    18.696,
+    18.921
+   ],
+   [
+    "waiting",
+    18.971,
+    19.271
+   ],
+   [
+    "to",
+    19.321,
+    19.346
+   ],
+   [
+    "get",
+    19.421,
+    19.52
+   ],
+   [
+    "paid.",
+    19.621,
+    20.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s486_007": {
+  "start": 20.105,
+  "end": 22.265,
+  "onsets": [],
+  "text": "At ten, the horse lies down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.446,
+    20.546
+   ],
+   [
+    "ten,",
+    20.621,
+    20.996
+   ],
+   [
+    "the",
+    21.096,
+    21.146
+   ],
+   [
+    "horse",
+    21.196,
+    21.496
+   ],
+   [
+    "lies",
+    21.546,
+    21.86
+   ],
+   [
+    "down.",
+    21.921,
+    22.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s486_008": {
+  "start": 22.265,
+  "end": 26.055,
+  "onsets": [],
+  "text": "Little kids are asleep on the coats, and nobody's allowed to clap yet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Little",
+    22.671,
+    22.86
+   ],
+   [
+    "kids",
+    22.946,
+    23.221
+   ],
+   [
+    "are",
+    23.271,
+    23.346
+   ],
+   [
+    "asleep",
+    23.396,
+    23.821
+   ],
+   [
+    "on",
+    23.871,
+    23.971
+   ],
+   [
+    "the",
+    23.971,
+    24.046
+   ],
+   [
+    "coats,",
+    24.121,
+    24.446
+   ],
+   [
+    "and",
+    24.496,
+    24.571
+   ],
+   [
+    "nobody's",
+    24.621,
+    25.121
+   ],
+   [
+    "allowed",
+    25.171,
+    25.446
+   ],
+   [
+    "to",
+    25.471,
+    25.496
+   ],
+   [
+    "clap",
+    25.596,
+    25.846
+   ],
+   [
+    "yet.",
+    25.896,
+    26.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s486_009": {
+  "start": 26.055,
+  "end": 30.449,
+  "onsets": [],
+  "text": "At midnight, the janitor walks on, says her line, and gets thrown flowers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.521,
+    26.596
+   ],
+   [
+    "midnight,",
+    26.646,
+    27.02
+   ],
+   [
+    "the",
+    27.096,
+    27.146
+   ],
+   [
+    "janitor",
+    27.196,
+    27.621
+   ],
+   [
+    "walks",
+    27.671,
+    27.921
+   ],
+   [
+    "on,",
+    27.971,
+    28.27
+   ],
+   [
+    "says",
+    28.371,
+    28.546
+   ],
+   [
+    "her",
+    28.571,
+    28.671
+   ],
+   [
+    "line,",
+    28.721,
+    29.021
+   ],
+   [
+    "and",
+    29.071,
+    29.146
+   ],
+   [
+    "gets",
+    29.196,
+    29.421
+   ],
+   [
+    "thrown",
+    29.496,
+    29.796
+   ],
+   [
+    "flowers.",
+    29.871,
+    30.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
