@@ -1,0 +1,18 @@
+{
+ "stub": "s516-rolled-yourself-in-bubble-wrap",
+ "mode": "plain",
+ "phonemes": 556,
+ "batches": [
+  [
+   266,
+   289
+  ]
+ ],
+ "take_s": 30.855,
+ "words": 102,
+ "words_per_s": 3.31,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.45,
+ "problems": []
+}
