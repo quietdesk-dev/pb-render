@@ -30,7 +30,7 @@ import { S0, ss, cl, lerp, glow, contact, pt, ppm, layer, regPlate, CAST, INK, f
 import { REAL_CAST, SKIN } from '../lib/real.js';
 import { useClips } from '../lib/clips.js';
 import { useHybrid } from '../lib/hybrid.js';
-import { HOLD, reach } from '../lib/hold.js';
+import { HOLD } from '../lib/hold.js';
 import { loadRegions } from '../lib/hybridbody13.js';
 const ANG = ['kitchen_a', 'kitchen_b', 'kitchen_c', 'kitchen_g', 'living_a', 'living_b', 'bed_teen_a', 'bed_teen_b_dark', 'bath_m', 'bath_t', 'car_s', 'car_v', 'clinic_c', 'er2_c', 'street_a', 'street_c', 'yard_b', 'yard_a', 'class_a', 'class_b', 'field_a', 'beach_a', 'beach_c', 'hall_b'];
 const X = await S0('s340-put-butter-on-a-burn', ANG);
@@ -68,7 +68,7 @@ function man(ang, id, clip, t0, o) {
   P.toW = (t, q) => { const f = fr(t), og = f.org || m.origin, [gx, gy, gp] = P.groundAt(t), s = B * gp / m.pxPerM, [mx, my] = mv(t); return [gx + (q[0] - og[0]) * s * fl + mx, gy + (q[1] - og[1]) * s + my]; };
   P.handAt = (t, n = 'R') => P.toW(t, fr(t).hands[n]); P.elbowAt = (t, n = 'R') => { const a = fr(t).arms; return a ? P.toW(t, a[n][2]) : null; };
   P.hang = (t, n = 'R') => { const h = P.handAt(t, n), e = P.elbowAt(t, n) || [h[0] - 100 * fl, h[1] + 40]; return atan2(h[1] - e[1], h[0] - e[0]); };
-  P.M = (t = t0) => B * P.groundAt(t)[2]; P.fl = fl; P.mv = mv; return P; }
+  P.M = (t = t0) => B * P.groundAt(t)[2]; P.fl = fl; P.mv = mv; P.fr = fr; return P; }
 const wear = (P, c, face, o = {}) => HY.wrap(P, { C: c, k: HK, face, move: P.mv, ...o });
 // a person from the waist up: the clip's head bone sits at plate (x, y); pp = px per metre there
 const bust = (ang, id, clip, t0, x, y, pp, o = {}) => { const m = C.meta(clip), f = m.frames[(o.trim || [0])[0]], og = f.org || m.origin, s = pp * (o.k ?? 1) * BODY / m.pxPerM, fl = o.flip ? -1 : 1; return man(ang, id, clip, t0, { ...o, at: [x - (f.head[0] - og[0]) * s * fl, y - (f.head[1] - og[1]) * s, pp] }); };
@@ -117,7 +117,8 @@ const palm = (g, o = {}) => { const sw = o.sw || 0, br = o.burn || 0, sk = mix(o
   g.restore(); };
 const hnd = (g, x, y, a, s, o) => { g.save(); g.translate(x, y); g.rotate(a); g.scale(s, s); palm(g, o); g.restore(); };
 // both clip hands go to plate points (the arms bend along); T = { R: (t) => [x, y], L: ... }
-const handsTo = (T) => ({ type: 'move', sides: Object.keys(T), solve: (c) => { const q = c.m.frames[c.k], arms = {}; for (const n of Object.keys(T)) arms[n] = reach(q.arms[n], q.hands[n], c.fromPlate(T[n](c.t)), c.M, 0); return { arms, mid: () => {} }; } });
+const bare = (n) => ({ name: n, tip: [0, 0], gripAt: [0, 0], draw: () => {} });
+const handsTo = (T) => { const hs = Object.entries(T).map(([n, f]) => HOLD.grip({ prop: bare('hand ' + n), hand: n, tipOn: f })); return { type: 'grip', sides: Object.keys(T), solve: (c) => { const z = hs.map((h) => h.solve(c)); return { arms: Object.assign({}, ...z.map((q) => q.arms)), mid: (g) => z.forEach((q) => q.mid(g)) }; } }; };
 const throb = (g, x, y, r, t, n = 3, col = '#FF3A2E') => { g.save(); g.lineCap = 'round'; for (let i = 0; i < n; i++) { const u = (t * 1.5 + i / n) % 1; g.globalAlpha = (1 - u) * 0.9; g.strokeStyle = col; g.lineWidth = 12 * (1 - u) + 4; for (const s of [0, PI / 2, PI, PI * 1.5]) { g.beginPath(); g.arc(x, y, r * (0.9 + 0.7 * u), s + 0.35, s + 1.2); g.stroke(); } } g.restore(); };
 
 // ---------- props of this Short ----------
@@ -139,8 +140,8 @@ export default function spec() {
   { const A = 'kitchen_c', t0 = 0, t1 = T[2], fa = (t) => ({ ex: 'pain', mouth: 0.35 + 0.15 * sin(t * 13), yaw: 0.5, tilt: 0.1 + 0.05 * sin(t * 8), eyeY: 3, eyeX: 2 }), P = bust(A, 'me', K.hold, t0, 640, 1010, 1500, { k: 0.98 }), M = P.M(), R = [860, 1500], rub = (t) => [R[0] + 70 * sin(t * 11), R[1] - 20 + 30 * cos(t * 11)], Lh = (t) => { const [x, y] = rub(t); return [x + 165, y + 20]; };
     X.shot(A, t0, t1, { label: '1 she rubs butter on a burn (frame 0)', cam: cam(t0, t1, [790, 1290, 0.88], [820, 1330, 1.0]), people: [], fore: [...C.fore([wear(P, CAST.hero, fa, { hold: handsTo({ R: () => [R[0] - 40, R[1] + 90], L: Lh }) })]), F((g, t) => { hnd(g, R[0], R[1], -0.95, 0.0021 * M, { fl: 1, burn: 1, butter: 0.35 + 0.5 * cl(t / 1.5), t }); const [x, y] = rub(t); but(g, x, y, -0.15 + 0.12 * sin(t * 11), 0.022 * M); fing(g, x + 0.085 * M, y + 0.01 * M, -0.15, 0.13 * M, 0.034 * M, SK); })] }); }
   // ---------- 2 "Here's what happened." ----------
-  { const A = 'field_a', t0 = T[2], t1 = T[3]; zoom(2);
-    X.shot(A, t0, t1, { label: '2 here is what happened: the butter melts on the burned hand', so: { pov: true, under: U(rays('#FF9A3C', '#D2246A'), t0) }, cam: cam(t0, t1, [810, 1400, 0.8], [810, 1370, 0.94]), people: [], fore: [F((g, t) => { const u = cl((t - t0) / (t1 - t0)), d = cl((t - t0) / 0.28), y = lerp(500, 1395, d * d); hnd(g, 810, 1420, UP, 4.6, { fl: 1, burn: 1, butter: d >= 1 ? 0.4 + 0.75 * u : 0, t, arm: 420 }); g.save(); g.translate(810, y); g.rotate(-0.12); const q = t > t0 + 0.28 ? 0.12 * exp(-(t - t0 - 0.28) * 9) * cos((t - t0 - 0.28) * 30) : 0; g.scale(1 + q, 1 - q); butterS2(g, 1 - 0.35 * u); g.restore(); steam(g, 640, 1300, 260, t, 0.9, 2); steam(g, 990, 1280, 260, t + 0.4, 0.9, 2); })] }); }
+  { const A = 'field_a', t0 = T[2], t1 = T[3], HX = 830, HY2 = 1500, fa = (t) => ({ ex: 'worried', mouth: 0.3 + 0.1 * sin(t * 9), mouthO: 1, yaw: 0.05, tilt: 0.05 * sin(t * 7), eyeX: 1, eyeY: 6, browUp: 0.8 }), P = bust(A, 'me', K.up, t0, 810, 800, 1500, { k: 0.9 }); zoom(2);
+    X.shot(A, t0, t1, { label: '2 here is what happened: the butter melts on her burned hand', so: { under: U(rays('#FF9A3C', '#D2246A'), t0) }, cam: cam(t0, t1, [810, 1290, 0.8], [810, 1300, 0.92]), people: [], fore: [...C.fore([wear(P, CAST.hero, fa, { hold: handsTo({ R: () => [HX, HY2 + 60] }) })]), F((g, t) => { const u = cl((t - t0) / (t1 - t0)), d = cl((t - t0) / 0.28), y = lerp(700, HY2 - 20, d * d); hnd(g, HX, HY2, UP, 3.3, { fl: 1, burn: 1, butter: d >= 1 ? 0.4 + 0.75 * u : 0, t, arm: 520, sleeve: CAST.hero.top }); g.save(); g.translate(HX, y); g.rotate(-0.12); const q = t > t0 + 0.28 ? 0.12 * exp(-(t - t0 - 0.28) * 9) * cos((t - t0 - 0.28) * 30) : 0; g.scale(0.72 * (1 + q), 0.72 * (1 - q)); butterS2(g, 1 - 0.35 * u); g.restore(); steam(g, HX - 270, 1330, 200, t, 0.9, 1); steam(g, HX + 260, 1310, 200, t + 0.4, 0.9, 1); })] }); }
   function butterS2(g, h) { g.save(); g.scale(30, 30 * h); butterS(g, 13, 6); g.restore(); }
   // ---------- 3 "She grabs" (kitchen_g) : she reaches for the pan ----------
   { const A = 'kitchen_g', t0 = T[3], t1 = T[4], fa = (t) => ({ ex: 'curious', mouth: 0.05, yaw: 0.65, tilt: 0.06 + 0.03 * sin(t * 7), eyeY: 3, eyeX: 3 }), P = bust(A, 'me', K.reach, t0 - 0.4, 520, 1080, 1500, { k: 0.82, trim: [4, 24], loop: false, speed: 1.6 }), M = P.M(), Q = pan(1230, 1640, 250, { hs: -1 }), yf = Q.y + 105 + 0.835 * M;
