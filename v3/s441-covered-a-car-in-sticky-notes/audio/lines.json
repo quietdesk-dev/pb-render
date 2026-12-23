@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s441_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy covered a car in sticky notes and closed a highway. Here's why.",
+  "file": "audio/s441_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s441_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his friend's birthday, so he writes it on nine hundred notes.",
+  "file": "audio/s441_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s441_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend is late for work, so he clears a small hole and drives off.",
+  "file": "audio/s441_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s441_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In town, the notes hold on.",
+  "file": "audio/s441_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s441_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the highway, they all let go at once.",
+  "file": "audio/s441_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s441_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Drivers behind him can't see a thing, just yellow.",
+  "file": "audio/s441_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s441_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Cars stop all over the road with notes stuck to the glass.",
+  "file": "audio/s441_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s441_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Police close the highway, and forty drivers get out and start peeling.",
+  "file": "audio/s441_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s441_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Miles away, a cow has a note on its face that says happy birthday.",
+  "file": "audio/s441_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

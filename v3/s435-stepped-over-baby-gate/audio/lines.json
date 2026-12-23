@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s435_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stepped over a baby gate and left on crutches. Here's what happened.",
+  "file": "audio/s435_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s435_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his baby sister's gate, and he can never get it open.",
+  "file": "audio/s435_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s435_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His arms are full of laundry, so he swings one leg over.",
+  "file": "audio/s435_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s435_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His foot catches, and the whole gate pops off the wall.",
+  "file": "audio/s435_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s435_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He rides it down the stairs like a sled. Underwear flies everywhere.",
+  "file": "audio/s435_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s435_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the bottom, his ankle blows up like a grapefruit.",
+  "file": "audio/s435_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s435_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a bad sprain, so the doctor gives him crutches.",
+  "file": "audio/s435_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s435_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back home, his dad puts up a stronger gate.",
+  "file": "audio/s435_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s435_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The baby walks up, opens the new gate, and closes it behind her.",
+  "file": "audio/s435_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

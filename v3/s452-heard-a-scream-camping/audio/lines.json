@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s452_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went camping and ended up surrounded by police. Here's why.",
+  "file": "audio/s452_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s452_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At two in the morning, something in the woods starts screaming.",
+  "file": "audio/s452_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s452_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It sounds exactly like a woman who needs help.",
+  "file": "audio/s452_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s452_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hides in the bottom of her sleeping bag and calls nine-one-one.",
+  "file": "audio/s452_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s452_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten minutes later, there are police cars, dogs, and a helicopter.",
+  "file": "audio/s452_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s452_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They look behind every tree, and then it screams again, right behind them.",
+  "file": "audio/s452_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s452_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody turns around with their flashlights, and it's a fox.",
+  "file": "audio/s452_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s452_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's how a fox tells other foxes that she's single.",
+  "file": "audio/s452_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s452_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At sunrise, the fox is still sitting on a police car, screaming at everybody.",
+  "file": "audio/s452_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
