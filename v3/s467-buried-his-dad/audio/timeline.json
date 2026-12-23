@@ -1,0 +1,672 @@
+{
+ "s467_001": {
+  "start": 0.0,
+  "end": 3.605,
+  "onsets": [],
+  "text": "This guy buried his dad at the beach and lost him. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "buried",
+    0.576,
+    0.876
+   ],
+   [
+    "his",
+    0.901,
+    1.026
+   ],
+   [
+    "dad",
+    1.101,
+    1.326
+   ],
+   [
+    "at",
+    1.351,
+    1.401
+   ],
+   [
+    "the",
+    1.426,
+    1.476
+   ],
+   [
+    "beach",
+    1.526,
+    1.801
+   ],
+   [
+    "and",
+    1.826,
+    1.901
+   ],
+   [
+    "lost",
+    1.951,
+    2.251
+   ],
+   [
+    "him.",
+    2.276,
+    2.41
+   ],
+   [
+    "Here's",
+    2.676,
+    2.901
+   ],
+   [
+    "what",
+    2.951,
+    3.076
+   ],
+   [
+    "happened.",
+    3.126,
+    3.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s467_002": {
+  "start": 3.605,
+  "end": 6.675,
+  "onsets": [],
+  "text": "His dad falls asleep, so he buries him up to the neck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    3.926,
+    4.076
+   ],
+   [
+    "dad",
+    4.151,
+    4.451
+   ],
+   [
+    "falls",
+    4.526,
+    4.751
+   ],
+   [
+    "asleep,",
+    4.801,
+    5.226
+   ],
+   [
+    "so",
+    5.301,
+    5.401
+   ],
+   [
+    "he",
+    5.426,
+    5.501
+   ],
+   [
+    "buries",
+    5.551,
+    5.901
+   ],
+   [
+    "him",
+    5.926,
+    6.026
+   ],
+   [
+    "up",
+    6.051,
+    6.201
+   ],
+   [
+    "to",
+    6.251,
+    6.301
+   ],
+   [
+    "the",
+    6.326,
+    6.376
+   ],
+   [
+    "neck.",
+    6.426,
+    6.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s467_003": {
+  "start": 6.675,
+  "end": 10.625,
+  "onsets": [],
+  "text": "He puts a straw hat over his dad's face and goes for ice cream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.051,
+    7.126
+   ],
+   [
+    "puts",
+    7.176,
+    7.351
+   ],
+   [
+    "a",
+    7.376,
+    7.401
+   ],
+   [
+    "straw",
+    7.451,
+    7.751
+   ],
+   [
+    "hat",
+    7.801,
+    8.001
+   ],
+   [
+    "over",
+    8.026,
+    8.176
+   ],
+   [
+    "his",
+    8.201,
+    8.326
+   ],
+   [
+    "dad's",
+    8.401,
+    8.726
+   ],
+   [
+    "face",
+    8.801,
+    9.076
+   ],
+   [
+    "and",
+    9.126,
+    9.201
+   ],
+   [
+    "goes",
+    9.251,
+    9.526
+   ],
+   [
+    "for",
+    9.576,
+    9.676
+   ],
+   [
+    "ice",
+    9.726,
+    9.95
+   ],
+   [
+    "cream.",
+    10.001,
+    10.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s467_004": {
+  "start": 10.625,
+  "end": 13.135,
+  "onsets": [],
+  "text": "When he gets back, there are nine straw hats.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    10.751,
+    10.851
+   ],
+   [
+    "he",
+    10.876,
+    10.951
+   ],
+   [
+    "gets",
+    11.001,
+    11.21
+   ],
+   [
+    "back,",
+    11.276,
+    11.57
+   ],
+   [
+    "there",
+    11.651,
+    11.751
+   ],
+   [
+    "are",
+    11.776,
+    11.876
+   ],
+   [
+    "nine",
+    11.951,
+    12.276
+   ],
+   [
+    "straw",
+    12.326,
+    12.601
+   ],
+   [
+    "hats.",
+    12.651,
+    13.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s467_005": {
+  "start": 13.135,
+  "end": 15.835,
+  "onsets": [],
+  "text": "Every kid on the beach had the same idea.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    13.426,
+    13.67
+   ],
+   [
+    "kid",
+    13.751,
+    13.926
+   ],
+   [
+    "on",
+    13.976,
+    14.076
+   ],
+   [
+    "the",
+    14.076,
+    14.126
+   ],
+   [
+    "beach",
+    14.176,
+    14.451
+   ],
+   [
+    "had",
+    14.501,
+    14.626
+   ],
+   [
+    "the",
+    14.651,
+    14.701
+   ],
+   [
+    "same",
+    14.776,
+    15.026
+   ],
+   [
+    "idea.",
+    15.076,
+    15.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s467_006": {
+  "start": 15.835,
+  "end": 19.855,
+  "onsets": [],
+  "text": "He lifts the first hat, and an angry grandma throws sand at him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.122,
+    16.197
+   ],
+   [
+    "lifts",
+    16.247,
+    16.522
+   ],
+   [
+    "the",
+    16.572,
+    16.647
+   ],
+   [
+    "first",
+    16.722,
+    16.972
+   ],
+   [
+    "hat,",
+    17.022,
+    17.222
+   ],
+   [
+    "and",
+    17.272,
+    17.347
+   ],
+   [
+    "an",
+    17.372,
+    17.447
+   ],
+   [
+    "angry",
+    17.522,
+    17.847
+   ],
+   [
+    "grandma",
+    17.897,
+    18.422
+   ],
+   [
+    "throws",
+    18.497,
+    18.847
+   ],
+   [
+    "sand",
+    18.922,
+    19.197
+   ],
+   [
+    "at",
+    19.247,
+    19.297
+   ],
+   [
+    "him.",
+    19.322,
+    19.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s467_007": {
+  "start": 19.855,
+  "end": 21.785,
+  "onsets": [],
+  "text": "Under the second hat, there's just another hat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Under",
+    19.897,
+    20.072
+   ],
+   [
+    "the",
+    20.097,
+    20.147
+   ],
+   [
+    "second",
+    20.222,
+    20.497
+   ],
+   [
+    "hat,",
+    20.547,
+    20.73
+   ],
+   [
+    "there's",
+    20.822,
+    20.99
+   ],
+   [
+    "just",
+    21.047,
+    21.222
+   ],
+   [
+    "another",
+    21.247,
+    21.547
+   ],
+   [
+    "hat.",
+    21.597,
+    21.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s467_008": {
+  "start": 21.785,
+  "end": 25.835,
+  "onsets": [],
+  "text": "He even checks the snack bar, and the ice cream runs down his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.222,
+    22.297
+   ],
+   [
+    "even",
+    22.322,
+    22.547
+   ],
+   [
+    "checks",
+    22.597,
+    22.872
+   ],
+   [
+    "the",
+    22.922,
+    22.972
+   ],
+   [
+    "snack",
+    23.047,
+    23.33
+   ],
+   [
+    "bar,",
+    23.397,
+    23.697
+   ],
+   [
+    "and",
+    23.747,
+    23.822
+   ],
+   [
+    "the",
+    23.847,
+    23.922
+   ],
+   [
+    "ice",
+    23.997,
+    24.222
+   ],
+   [
+    "cream",
+    24.297,
+    24.622
+   ],
+   [
+    "runs",
+    24.672,
+    24.997
+   ],
+   [
+    "down",
+    25.047,
+    25.222
+   ],
+   [
+    "his",
+    25.247,
+    25.372
+   ],
+   [
+    "arm.",
+    25.422,
+    25.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s467_009": {
+  "start": 25.835,
+  "end": 30.02,
+  "onsets": [],
+  "text": "At sunset, a seagull's sitting on the last hat, and the hat is snoring.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.197,
+    26.297
+   ],
+   [
+    "sunset,",
+    26.372,
+    26.81
+   ],
+   [
+    "a",
+    27.112,
+    27.272
+   ],
+   [
+    "seagull's",
+    27.272,
+    27.697
+   ],
+   [
+    "sitting",
+    27.772,
+    27.997
+   ],
+   [
+    "on",
+    28.047,
+    28.147
+   ],
+   [
+    "the",
+    28.147,
+    28.197
+   ],
+   [
+    "last",
+    28.247,
+    28.547
+   ],
+   [
+    "hat,",
+    28.597,
+    28.797
+   ],
+   [
+    "and",
+    28.847,
+    28.922
+   ],
+   [
+    "the",
+    28.947,
+    28.997
+   ],
+   [
+    "hat",
+    29.047,
+    29.247
+   ],
+   [
+    "is",
+    29.297,
+    29.347
+   ],
+   [
+    "snoring.",
+    29.422,
+    29.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
