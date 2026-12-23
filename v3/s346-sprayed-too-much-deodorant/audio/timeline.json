@@ -1,0 +1,682 @@
+{
+ "s346_001": {
+  "start": 0.0,
+  "end": 3.705,
+  "onsets": [],
+  "text": "This guy sprayed too much deodorant and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.451
+   ],
+   [
+    "sprayed",
+    0.501,
+    0.82
+   ],
+   [
+    "too",
+    0.901,
+    1.001
+   ],
+   [
+    "much",
+    1.026,
+    1.21
+   ],
+   [
+    "deodorant",
+    1.276,
+    1.851
+   ],
+   [
+    "and",
+    1.876,
+    1.951
+   ],
+   [
+    "almost",
+    1.976,
+    2.33
+   ],
+   [
+    "died.",
+    2.401,
+    2.78
+   ],
+   [
+    "Here's",
+    2.976,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s346_002": {
+  "start": 3.705,
+  "end": 7.005,
+  "onsets": [],
+  "text": "Before school, he shuts himself in the tiny bathroom to get ready.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Before",
+    4.001,
+    4.201
+   ],
+   [
+    "school,",
+    4.251,
+    4.501
+   ],
+   [
+    "he",
+    4.551,
+    4.626
+   ],
+   [
+    "shuts",
+    4.701,
+    4.926
+   ],
+   [
+    "himself",
+    4.951,
+    5.351
+   ],
+   [
+    "in",
+    5.376,
+    5.451
+   ],
+   [
+    "the",
+    5.451,
+    5.501
+   ],
+   [
+    "tiny",
+    5.551,
+    5.876
+   ],
+   [
+    "bathroom",
+    5.926,
+    6.376
+   ],
+   [
+    "to",
+    6.426,
+    6.451
+   ],
+   [
+    "get",
+    6.526,
+    6.651
+   ],
+   [
+    "ready.",
+    6.701,
+    6.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s346_003": {
+  "start": 7.005,
+  "end": 10.425,
+  "onsets": [],
+  "text": "He sprays his pits, his shirt, his hair, and then the whole room.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.326,
+    7.401
+   ],
+   [
+    "sprays",
+    7.451,
+    7.826
+   ],
+   [
+    "his",
+    7.851,
+    7.97
+   ],
+   [
+    "pits,",
+    8.051,
+    8.326
+   ],
+   [
+    "his",
+    8.376,
+    8.501
+   ],
+   [
+    "shirt,",
+    8.576,
+    8.826
+   ],
+   [
+    "his",
+    8.876,
+    9.001
+   ],
+   [
+    "hair,",
+    9.051,
+    9.301
+   ],
+   [
+    "and",
+    9.376,
+    9.451
+   ],
+   [
+    "then",
+    9.476,
+    9.576
+   ],
+   [
+    "the",
+    9.601,
+    9.651
+   ],
+   [
+    "whole",
+    9.701,
+    9.951
+   ],
+   [
+    "room.",
+    10.001,
+    10.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s346_004": {
+  "start": 10.425,
+  "end": 13.405,
+  "onsets": [],
+  "text": "With the door shut, a thick cloud fills the air.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "With",
+    10.801,
+    10.926
+   ],
+   [
+    "the",
+    10.926,
+    10.976
+   ],
+   [
+    "door",
+    11.026,
+    11.276
+   ],
+   [
+    "shut,",
+    11.376,
+    11.58
+   ],
+   [
+    "a",
+    11.716,
+    11.876
+   ],
+   [
+    "thick",
+    11.876,
+    11.97
+   ],
+   [
+    "cloud",
+    12.126,
+    12.501
+   ],
+   [
+    "fills",
+    12.576,
+    12.851
+   ],
+   [
+    "the",
+    12.901,
+    12.951
+   ],
+   [
+    "air.",
+    13.051,
+    13.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s346_005": {
+  "start": 13.405,
+  "end": 16.645,
+  "onsets": [],
+  "text": "He breathes it in, gets dizzy, and his heart starts skipping.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.651,
+    13.726
+   ],
+   [
+    "breathes",
+    13.776,
+    14.051
+   ],
+   [
+    "it",
+    14.076,
+    14.126
+   ],
+   [
+    "in,",
+    14.176,
+    14.376
+   ],
+   [
+    "gets",
+    14.451,
+    14.66
+   ],
+   [
+    "dizzy,",
+    14.726,
+    15.026
+   ],
+   [
+    "and",
+    15.076,
+    15.151
+   ],
+   [
+    "his",
+    15.176,
+    15.276
+   ],
+   [
+    "heart",
+    15.326,
+    15.576
+   ],
+   [
+    "starts",
+    15.626,
+    15.901
+   ],
+   [
+    "skipping.",
+    15.951,
+    16.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s346_006": {
+  "start": 16.645,
+  "end": 20.795,
+  "onsets": [],
+  "text": "That much spray can throw off the heart's beat. It's rare, but it happens.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    16.911,
+    17.061
+   ],
+   [
+    "much",
+    17.111,
+    17.311
+   ],
+   [
+    "spray",
+    17.361,
+    17.68
+   ],
+   [
+    "can",
+    17.736,
+    17.861
+   ],
+   [
+    "throw",
+    17.936,
+    18.161
+   ],
+   [
+    "off",
+    18.211,
+    18.386
+   ],
+   [
+    "the",
+    18.411,
+    18.461
+   ],
+   [
+    "heart's",
+    18.511,
+    18.8
+   ],
+   [
+    "beat.",
+    18.886,
+    19.04
+   ],
+   [
+    "It's",
+    19.461,
+    19.611
+   ],
+   [
+    "rare,",
+    19.686,
+    20.011
+   ],
+   [
+    "but",
+    20.061,
+    20.161
+   ],
+   [
+    "it",
+    20.186,
+    20.236
+   ],
+   [
+    "happens.",
+    20.286,
+    20.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s346_007": {
+  "start": 20.795,
+  "end": 23.805,
+  "onsets": [],
+  "text": "He drops to the floor, and his mom hears the thump.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    21.161,
+    21.236
+   ],
+   [
+    "drops",
+    21.286,
+    21.611
+   ],
+   [
+    "to",
+    21.661,
+    21.711
+   ],
+   [
+    "the",
+    21.736,
+    21.786
+   ],
+   [
+    "floor,",
+    21.861,
+    22.236
+   ],
+   [
+    "and",
+    22.286,
+    22.361
+   ],
+   [
+    "his",
+    22.386,
+    22.511
+   ],
+   [
+    "mom",
+    22.586,
+    22.911
+   ],
+   [
+    "hears",
+    22.961,
+    23.211
+   ],
+   [
+    "the",
+    23.261,
+    23.336
+   ],
+   [
+    "thump.",
+    23.411,
+    23.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s346_008": {
+  "start": 23.805,
+  "end": 27.435,
+  "onsets": [],
+  "text": "She gets him outside, and in the ER, his heart settles down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    24.136,
+    24.211
+   ],
+   [
+    "gets",
+    24.261,
+    24.461
+   ],
+   [
+    "him",
+    24.486,
+    24.586
+   ],
+   [
+    "outside,",
+    24.636,
+    25.211
+   ],
+   [
+    "and",
+    25.286,
+    25.361
+   ],
+   [
+    "in",
+    25.386,
+    25.461
+   ],
+   [
+    "the",
+    25.461,
+    25.511
+   ],
+   [
+    "ER,",
+    25.836,
+    26.086
+   ],
+   [
+    "his",
+    26.186,
+    26.311
+   ],
+   [
+    "heart",
+    26.361,
+    26.611
+   ],
+   [
+    "settles",
+    26.686,
+    27.0
+   ],
+   [
+    "down.",
+    27.061,
+    27.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s346_009": {
+  "start": 27.435,
+  "end": 32.27,
+  "onsets": [],
+  "text": "Now his mom sprays his deodorant from across the backyard, like she's watering a plant.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    27.886,
+    28.136
+   ],
+   [
+    "his",
+    28.186,
+    28.311
+   ],
+   [
+    "mom",
+    28.361,
+    28.686
+   ],
+   [
+    "sprays",
+    28.761,
+    29.136
+   ],
+   [
+    "his",
+    29.161,
+    29.286
+   ],
+   [
+    "deodorant",
+    29.336,
+    29.811
+   ],
+   [
+    "from",
+    29.861,
+    29.961
+   ],
+   [
+    "across",
+    29.986,
+    30.286
+   ],
+   [
+    "the",
+    30.336,
+    30.386
+   ],
+   [
+    "backyard,",
+    30.436,
+    30.961
+   ],
+   [
+    "like",
+    31.011,
+    31.136
+   ],
+   [
+    "she's",
+    31.186,
+    31.336
+   ],
+   [
+    "watering",
+    31.411,
+    31.786
+   ],
+   [
+    "a",
+    31.811,
+    31.836
+   ],
+   [
+    "plant.",
+    31.886,
+    32.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
