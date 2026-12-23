@@ -1,0 +1,657 @@
+{
+ "s584_001": {
+  "start": 0.0,
+  "end": 3.785,
+  "onsets": [],
+  "text": "This guy grabbed the last pickle and had to be cut free. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "grabbed",
+    0.551,
+    0.851
+   ],
+   [
+    "the",
+    0.876,
+    0.926
+   ],
+   [
+    "last",
+    0.976,
+    1.23
+   ],
+   [
+    "pickle",
+    1.301,
+    1.601
+   ],
+   [
+    "and",
+    1.651,
+    1.726
+   ],
+   [
+    "had",
+    1.776,
+    1.926
+   ],
+   [
+    "to",
+    1.926,
+    1.951
+   ],
+   [
+    "be",
+    2.001,
+    2.076
+   ],
+   [
+    "cut",
+    2.126,
+    2.326
+   ],
+   [
+    "free.",
+    2.401,
+    2.73
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s584_002": {
+  "start": 3.785,
+  "end": 6.635,
+  "onsets": [],
+  "text": "There's a single pickle left, way down at the bottom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    4.051,
+    4.201
+   ],
+   [
+    "a",
+    4.251,
+    4.301
+   ],
+   [
+    "single",
+    4.376,
+    4.69
+   ],
+   [
+    "pickle",
+    4.751,
+    5.001
+   ],
+   [
+    "left,",
+    5.051,
+    5.401
+   ],
+   [
+    "way",
+    5.476,
+    5.676
+   ],
+   [
+    "down",
+    5.726,
+    5.976
+   ],
+   [
+    "at",
+    6.001,
+    6.051
+   ],
+   [
+    "the",
+    6.076,
+    6.126
+   ],
+   [
+    "bottom.",
+    6.176,
+    6.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s584_003": {
+  "start": 6.635,
+  "end": 9.625,
+  "onsets": [],
+  "text": "His hand goes in flat, but it can't come out as a fist.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    6.951,
+    7.076
+   ],
+   [
+    "hand",
+    7.126,
+    7.376
+   ],
+   [
+    "goes",
+    7.426,
+    7.676
+   ],
+   [
+    "in",
+    7.726,
+    7.826
+   ],
+   [
+    "flat,",
+    7.901,
+    8.176
+   ],
+   [
+    "but",
+    8.226,
+    8.326
+   ],
+   [
+    "it",
+    8.351,
+    8.401
+   ],
+   [
+    "can't",
+    8.451,
+    8.64
+   ],
+   [
+    "come",
+    8.701,
+    8.826
+   ],
+   [
+    "out",
+    8.851,
+    9.001
+   ],
+   [
+    "as",
+    9.026,
+    9.101
+   ],
+   [
+    "a",
+    9.126,
+    9.176
+   ],
+   [
+    "fist.",
+    9.276,
+    9.625
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s584_004": {
+  "start": 9.625,
+  "end": 11.715,
+  "onsets": [],
+  "text": "And he's not letting go of that pickle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    9.951,
+    10.026
+   ],
+   [
+    "he's",
+    10.051,
+    10.176
+   ],
+   [
+    "not",
+    10.226,
+    10.426
+   ],
+   [
+    "letting",
+    10.476,
+    10.726
+   ],
+   [
+    "go",
+    10.776,
+    10.951
+   ],
+   [
+    "of",
+    10.976,
+    11.026
+   ],
+   [
+    "that",
+    11.076,
+    11.2
+   ],
+   [
+    "pickle.",
+    11.276,
+    11.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s584_005": {
+  "start": 11.715,
+  "end": 15.285,
+  "onsets": [],
+  "text": "His dad pulls the jar, and they both go off the porch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    11.976,
+    12.126
+   ],
+   [
+    "dad",
+    12.201,
+    12.49
+   ],
+   [
+    "pulls",
+    12.576,
+    12.876
+   ],
+   [
+    "the",
+    12.926,
+    12.976
+   ],
+   [
+    "jar,",
+    13.026,
+    13.401
+   ],
+   [
+    "and",
+    13.451,
+    13.526
+   ],
+   [
+    "they",
+    13.551,
+    13.651
+   ],
+   [
+    "both",
+    13.701,
+    13.926
+   ],
+   [
+    "go",
+    13.976,
+    14.151
+   ],
+   [
+    "off",
+    14.201,
+    14.351
+   ],
+   [
+    "the",
+    14.376,
+    14.426
+   ],
+   [
+    "porch.",
+    14.476,
+    14.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s584_006": {
+  "start": 15.285,
+  "end": 18.905,
+  "onsets": [],
+  "text": "Now his hand's all swollen, so even a flat hand won't fit.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    15.571,
+    15.796
+   ],
+   [
+    "his",
+    15.846,
+    15.971
+   ],
+   [
+    "hand's",
+    16.021,
+    16.271
+   ],
+   [
+    "all",
+    16.321,
+    16.496
+   ],
+   [
+    "swollen,",
+    16.596,
+    17.046
+   ],
+   [
+    "so",
+    17.121,
+    17.246
+   ],
+   [
+    "even",
+    17.296,
+    17.521
+   ],
+   [
+    "a",
+    17.546,
+    17.596
+   ],
+   [
+    "flat",
+    17.671,
+    17.946
+   ],
+   [
+    "hand",
+    17.996,
+    18.321
+   ],
+   [
+    "won't",
+    18.371,
+    18.621
+   ],
+   [
+    "fit.",
+    18.721,
+    18.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s584_007": {
+  "start": 18.905,
+  "end": 22.585,
+  "onsets": [],
+  "text": "So he goes to school like that, and he eats lunch with his left.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    19.396,
+    19.496
+   ],
+   [
+    "he",
+    19.521,
+    19.596
+   ],
+   [
+    "goes",
+    19.646,
+    19.89
+   ],
+   [
+    "to",
+    19.946,
+    20.021
+   ],
+   [
+    "school",
+    20.096,
+    20.446
+   ],
+   [
+    "like",
+    20.496,
+    20.61
+   ],
+   [
+    "that,",
+    20.721,
+    20.921
+   ],
+   [
+    "and",
+    20.971,
+    21.046
+   ],
+   [
+    "he",
+    21.071,
+    21.146
+   ],
+   [
+    "eats",
+    21.196,
+    21.421
+   ],
+   [
+    "lunch",
+    21.496,
+    21.76
+   ],
+   [
+    "with",
+    21.796,
+    21.896
+   ],
+   [
+    "his",
+    21.921,
+    22.046
+   ],
+   [
+    "left.",
+    22.121,
+    22.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s584_008": {
+  "start": 22.585,
+  "end": 25.805,
+  "onsets": [],
+  "text": "The shop teacher finds a tiny saw and cuts him out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.921,
+    22.996
+   ],
+   [
+    "shop",
+    23.071,
+    23.28
+   ],
+   [
+    "teacher",
+    23.396,
+    23.746
+   ],
+   [
+    "finds",
+    23.821,
+    24.071
+   ],
+   [
+    "a",
+    24.096,
+    24.121
+   ],
+   [
+    "tiny",
+    24.196,
+    24.571
+   ],
+   [
+    "saw",
+    24.671,
+    24.971
+   ],
+   [
+    "and",
+    25.021,
+    25.096
+   ],
+   [
+    "cuts",
+    25.146,
+    25.371
+   ],
+   [
+    "him",
+    25.396,
+    25.496
+   ],
+   [
+    "out.",
+    25.546,
+    25.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s584_009": {
+  "start": 25.805,
+  "end": 28.52,
+  "onsets": [],
+  "text": "He eats the pickle, and the saw guy wants half.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    26.196,
+    26.271
+   ],
+   [
+    "eats",
+    26.321,
+    26.546
+   ],
+   [
+    "the",
+    26.596,
+    26.646
+   ],
+   [
+    "pickle,",
+    26.696,
+    27.046
+   ],
+   [
+    "and",
+    27.121,
+    27.196
+   ],
+   [
+    "the",
+    27.221,
+    27.271
+   ],
+   [
+    "saw",
+    27.346,
+    27.571
+   ],
+   [
+    "guy",
+    27.621,
+    27.846
+   ],
+   [
+    "wants",
+    27.896,
+    28.121
+   ],
+   [
+    "half.",
+    28.171,
+    28.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
