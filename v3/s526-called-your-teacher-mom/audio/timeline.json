@@ -1,0 +1,672 @@
+{
+ "s526_001": {
+  "start": 0.0,
+  "end": 4.225,
+  "onsets": [],
+  "text": "This guy called his teacher mom, and the whole school heard it. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.52
+   ],
+   [
+    "called",
+    0.576,
+    0.801
+   ],
+   [
+    "his",
+    0.826,
+    0.95
+   ],
+   [
+    "teacher",
+    1.001,
+    1.326
+   ],
+   [
+    "mom,",
+    1.376,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "the",
+    1.826,
+    1.876
+   ],
+   [
+    "whole",
+    1.926,
+    2.151
+   ],
+   [
+    "school",
+    2.226,
+    2.551
+   ],
+   [
+    "heard",
+    2.601,
+    2.801
+   ],
+   [
+    "it.",
+    2.851,
+    2.901
+   ],
+   [
+    "Here's",
+    3.326,
+    3.551
+   ],
+   [
+    "what",
+    3.601,
+    3.726
+   ],
+   [
+    "happened.",
+    3.776,
+    4.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s526_002": {
+  "start": 4.225,
+  "end": 7.625,
+  "onsets": [],
+  "text": "He raises his hand and says, Mom, can I go to the bathroom?",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.576,
+    4.651
+   ],
+   [
+    "raises",
+    4.701,
+    5.051
+   ],
+   [
+    "his",
+    5.076,
+    5.201
+   ],
+   [
+    "hand",
+    5.251,
+    5.576
+   ],
+   [
+    "and",
+    5.601,
+    5.676
+   ],
+   [
+    "says,",
+    5.751,
+    6.026
+   ],
+   [
+    "Mom,",
+    6.101,
+    6.426
+   ],
+   [
+    "can",
+    6.501,
+    6.601
+   ],
+   [
+    "I",
+    6.651,
+    6.751
+   ],
+   [
+    "go",
+    6.801,
+    6.926
+   ],
+   [
+    "to",
+    6.951,
+    7.001
+   ],
+   [
+    "the",
+    7.026,
+    7.076
+   ],
+   [
+    "bathroom?",
+    7.126,
+    7.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s526_003": {
+  "start": 7.625,
+  "end": 11.645,
+  "onsets": [],
+  "text": "It happens because your brain keeps the names of your people in one drawer.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    8.026,
+    8.101
+   ],
+   [
+    "happens",
+    8.151,
+    8.57
+   ],
+   [
+    "because",
+    8.626,
+    8.876
+   ],
+   [
+    "your",
+    8.926,
+    9.026
+   ],
+   [
+    "brain",
+    9.101,
+    9.451
+   ],
+   [
+    "keeps",
+    9.501,
+    9.776
+   ],
+   [
+    "the",
+    9.826,
+    9.876
+   ],
+   [
+    "names",
+    9.926,
+    10.201
+   ],
+   [
+    "of",
+    10.226,
+    10.276
+   ],
+   [
+    "your",
+    10.301,
+    10.401
+   ],
+   [
+    "people",
+    10.451,
+    10.776
+   ],
+   [
+    "in",
+    10.826,
+    10.926
+   ],
+   [
+    "one",
+    10.976,
+    11.151
+   ],
+   [
+    "drawer.",
+    11.201,
+    11.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s526_004": {
+  "start": 11.645,
+  "end": 15.075,
+  "onsets": [],
+  "text": "But this time, the school speaker's button is stuck on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    11.951,
+    12.051
+   ],
+   [
+    "this",
+    12.101,
+    12.276
+   ],
+   [
+    "time,",
+    12.326,
+    12.701
+   ],
+   [
+    "the",
+    12.751,
+    12.801
+   ],
+   [
+    "school",
+    12.851,
+    13.126
+   ],
+   [
+    "speaker's",
+    13.176,
+    13.601
+   ],
+   [
+    "button",
+    13.676,
+    14.001
+   ],
+   [
+    "is",
+    14.051,
+    14.101
+   ],
+   [
+    "stuck",
+    14.151,
+    14.401
+   ],
+   [
+    "on.",
+    14.451,
+    14.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s526_005": {
+  "start": 15.075,
+  "end": 18.225,
+  "onsets": [],
+  "text": "So it goes out to the gym, the cafeteria, and the buses.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    15.375,
+    15.475
+   ],
+   [
+    "it",
+    15.5,
+    15.55
+   ],
+   [
+    "goes",
+    15.6,
+    15.8
+   ],
+   [
+    "out",
+    15.85,
+    16.0
+   ],
+   [
+    "to",
+    16.05,
+    16.1
+   ],
+   [
+    "the",
+    16.15,
+    16.225
+   ],
+   [
+    "gym,",
+    16.3,
+    16.65
+   ],
+   [
+    "the",
+    16.7,
+    16.75
+   ],
+   [
+    "cafeteria,",
+    16.8,
+    17.475
+   ],
+   [
+    "and",
+    17.55,
+    17.625
+   ],
+   [
+    "the",
+    17.65,
+    17.7
+   ],
+   [
+    "buses.",
+    17.75,
+    18.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s526_006": {
+  "start": 18.225,
+  "end": 21.305,
+  "onsets": [],
+  "text": "He can hear the laughing come down the hall like a wave.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    18.55,
+    18.625
+   ],
+   [
+    "can",
+    18.65,
+    18.725
+   ],
+   [
+    "hear",
+    18.775,
+    18.95
+   ],
+   [
+    "the",
+    19.0,
+    19.075
+   ],
+   [
+    "laughing",
+    19.125,
+    19.525
+   ],
+   [
+    "come",
+    19.575,
+    19.775
+   ],
+   [
+    "down",
+    19.825,
+    20.0
+   ],
+   [
+    "the",
+    20.025,
+    20.075
+   ],
+   [
+    "hall",
+    20.15,
+    20.425
+   ],
+   [
+    "like",
+    20.475,
+    20.625
+   ],
+   [
+    "a",
+    20.65,
+    20.7
+   ],
+   [
+    "wave.",
+    20.775,
+    21.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s526_007": {
+  "start": 21.305,
+  "end": 24.895,
+  "onsets": [],
+  "text": "His actual mom works in the front office, and she heard it too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    21.6,
+    21.725
+   ],
+   [
+    "actual",
+    21.8,
+    22.175
+   ],
+   [
+    "mom",
+    22.225,
+    22.55
+   ],
+   [
+    "works",
+    22.6,
+    22.875
+   ],
+   [
+    "in",
+    22.9,
+    22.975
+   ],
+   [
+    "the",
+    22.975,
+    23.025
+   ],
+   [
+    "front",
+    23.075,
+    23.25
+   ],
+   [
+    "office,",
+    23.3,
+    23.675
+   ],
+   [
+    "and",
+    23.725,
+    23.8
+   ],
+   [
+    "she",
+    23.85,
+    23.925
+   ],
+   [
+    "heard",
+    23.975,
+    24.125
+   ],
+   [
+    "it",
+    24.15,
+    24.25
+   ],
+   [
+    "too.",
+    24.325,
+    24.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s526_008": {
+  "start": 24.895,
+  "end": 27.235,
+  "onsets": [],
+  "text": "She walks into his class and folds her arms.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    25.0,
+    25.075
+   ],
+   [
+    "walks",
+    25.125,
+    25.35
+   ],
+   [
+    "into",
+    25.375,
+    25.525
+   ],
+   [
+    "his",
+    25.55,
+    25.675
+   ],
+   [
+    "class",
+    25.725,
+    26.075
+   ],
+   [
+    "and",
+    26.125,
+    26.2
+   ],
+   [
+    "folds",
+    26.275,
+    26.55
+   ],
+   [
+    "her",
+    26.575,
+    26.675
+   ],
+   [
+    "arms.",
+    26.725,
+    27.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s526_009": {
+  "start": 27.235,
+  "end": 30.39,
+  "onsets": [],
+  "text": "On Mother's Day, that teacher gets four hundred cards.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    27.55,
+    27.675
+   ],
+   [
+    "Mother's",
+    27.725,
+    28.05
+   ],
+   [
+    "Day,",
+    28.1,
+    28.325
+   ],
+   [
+    "that",
+    28.4,
+    28.5
+   ],
+   [
+    "teacher",
+    28.575,
+    28.9
+   ],
+   [
+    "gets",
+    28.95,
+    29.175
+   ],
+   [
+    "four",
+    29.25,
+    29.425
+   ],
+   [
+    "hundred",
+    29.45,
+    29.75
+   ],
+   [
+    "cards.",
+    29.8,
+    30.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
