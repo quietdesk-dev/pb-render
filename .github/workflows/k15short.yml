@@ -300,4 +300,4 @@ jobs:
         with:
           name: short-${{ inputs.spec }}-${{ github.run_id }}
           path: out/
-          retention-days: 3
+          retention-days: 30
