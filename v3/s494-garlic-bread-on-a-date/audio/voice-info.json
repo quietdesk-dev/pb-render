@@ -1,0 +1,18 @@
+{
+ "stub": "s494-garlic-bread-on-a-date",
+ "mode": "plain",
+ "phonemes": 554,
+ "batches": [
+  [
+   289,
+   264
+  ]
+ ],
+ "take_s": 29.191,
+ "words": 106,
+ "words_per_s": 3.63,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.264,
+ "problems": []
+}

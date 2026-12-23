@@ -1,0 +1,667 @@
+{
+ "s494_001": {
+  "start": 0.0,
+  "end": 3.515,
+  "onsets": [],
+  "text": "This guy ate garlic bread and got dumped. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.301,
+    0.6
+   ],
+   [
+    "ate",
+    0.651,
+    0.851
+   ],
+   [
+    "garlic",
+    0.901,
+    1.301
+   ],
+   [
+    "bread",
+    1.376,
+    1.701
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "got",
+    1.851,
+    2.051
+   ],
+   [
+    "dumped.",
+    2.126,
+    2.44
+   ],
+   [
+    "Here's",
+    2.701,
+    2.951
+   ],
+   [
+    "why.",
+    3.026,
+    3.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s494_002": {
+  "start": 3.515,
+  "end": 5.765,
+  "onsets": [],
+  "text": "Before the movie, he eats the whole basket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Before",
+    3.701,
+    3.951
+   ],
+   [
+    "the",
+    3.976,
+    4.026
+   ],
+   [
+    "movie,",
+    4.076,
+    4.376
+   ],
+   [
+    "he",
+    4.426,
+    4.526
+   ],
+   [
+    "eats",
+    4.576,
+    4.801
+   ],
+   [
+    "the",
+    4.851,
+    4.901
+   ],
+   [
+    "whole",
+    4.951,
+    5.126
+   ],
+   [
+    "basket.",
+    5.176,
+    5.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s494_003": {
+  "start": 5.765,
+  "end": 8.835,
+  "onsets": [],
+  "text": "He brushes twice and chews a full pack of gum.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.026,
+    6.101
+   ],
+   [
+    "brushes",
+    6.151,
+    6.526
+   ],
+   [
+    "twice",
+    6.601,
+    7.001
+   ],
+   [
+    "and",
+    7.051,
+    7.126
+   ],
+   [
+    "chews",
+    7.176,
+    7.426
+   ],
+   [
+    "a",
+    7.451,
+    7.476
+   ],
+   [
+    "full",
+    7.551,
+    7.72
+   ],
+   [
+    "pack",
+    7.776,
+    8.001
+   ],
+   [
+    "of",
+    8.026,
+    8.101
+   ],
+   [
+    "gum.",
+    8.176,
+    8.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s494_004": {
+  "start": 8.835,
+  "end": 11.855,
+  "onsets": [],
+  "text": "But garlic gets in your blood, and it comes out of your lungs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    8.876,
+    8.976
+   ],
+   [
+    "garlic",
+    9.026,
+    9.37
+   ],
+   [
+    "gets",
+    9.476,
+    9.676
+   ],
+   [
+    "in",
+    9.701,
+    9.751
+   ],
+   [
+    "your",
+    9.776,
+    9.876
+   ],
+   [
+    "blood,",
+    9.951,
+    10.251
+   ],
+   [
+    "and",
+    10.301,
+    10.376
+   ],
+   [
+    "it",
+    10.401,
+    10.451
+   ],
+   [
+    "comes",
+    10.501,
+    10.776
+   ],
+   [
+    "out",
+    10.851,
+    10.901
+   ],
+   [
+    "of",
+    10.951,
+    10.976
+   ],
+   [
+    "your",
+    11.001,
+    11.101
+   ],
+   [
+    "lungs.",
+    11.151,
+    11.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s494_005": {
+  "start": 11.855,
+  "end": 15.305,
+  "onsets": [],
+  "text": "So every time he breathes out, he smells like a pizza oven.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    11.951,
+    12.051
+   ],
+   [
+    "every",
+    12.101,
+    12.351
+   ],
+   [
+    "time",
+    12.401,
+    12.651
+   ],
+   [
+    "he",
+    12.676,
+    12.751
+   ],
+   [
+    "breathes",
+    12.801,
+    13.076
+   ],
+   [
+    "out,",
+    13.126,
+    13.35
+   ],
+   [
+    "he",
+    13.401,
+    13.501
+   ],
+   [
+    "smells",
+    13.601,
+    14.001
+   ],
+   [
+    "like",
+    14.026,
+    14.151
+   ],
+   [
+    "a",
+    14.176,
+    14.201
+   ],
+   [
+    "pizza",
+    14.251,
+    14.576
+   ],
+   [
+    "oven.",
+    14.626,
+    14.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s494_006": {
+  "start": 15.305,
+  "end": 18.575,
+  "onsets": [],
+  "text": "His date moves over a seat, then a row, then to the wall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    15.589,
+    15.739
+   ],
+   [
+    "date",
+    15.789,
+    16.014
+   ],
+   [
+    "moves",
+    16.064,
+    16.314
+   ],
+   [
+    "over",
+    16.339,
+    16.514
+   ],
+   [
+    "a",
+    16.539,
+    16.589
+   ],
+   [
+    "seat,",
+    16.689,
+    16.88
+   ],
+   [
+    "then",
+    16.964,
+    17.064
+   ],
+   [
+    "a",
+    17.114,
+    17.164
+   ],
+   [
+    "row,",
+    17.239,
+    17.589
+   ],
+   [
+    "then",
+    17.664,
+    17.839
+   ],
+   [
+    "to",
+    17.889,
+    17.939
+   ],
+   [
+    "the",
+    17.989,
+    18.064
+   ],
+   [
+    "wall.",
+    18.139,
+    18.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s494_007": {
+  "start": 18.575,
+  "end": 21.585,
+  "onsets": [],
+  "text": "When the lights come on, she's gone, and he's got a text.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    18.939,
+    19.039
+   ],
+   [
+    "the",
+    19.064,
+    19.114
+   ],
+   [
+    "lights",
+    19.164,
+    19.43
+   ],
+   [
+    "come",
+    19.489,
+    19.664
+   ],
+   [
+    "on,",
+    19.714,
+    19.964
+   ],
+   [
+    "she's",
+    20.039,
+    20.189
+   ],
+   [
+    "gone,",
+    20.264,
+    20.589
+   ],
+   [
+    "and",
+    20.639,
+    20.714
+   ],
+   [
+    "he's",
+    20.739,
+    20.864
+   ],
+   [
+    "got",
+    20.914,
+    21.064
+   ],
+   [
+    "a",
+    21.089,
+    21.114
+   ],
+   [
+    "text.",
+    21.189,
+    21.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s494_008": {
+  "start": 21.585,
+  "end": 24.785,
+  "onsets": [],
+  "text": "It says she had fun, but please don't breathe near her again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    21.914,
+    21.989
+   ],
+   [
+    "says",
+    22.039,
+    22.214
+   ],
+   [
+    "she",
+    22.264,
+    22.339
+   ],
+   [
+    "had",
+    22.389,
+    22.539
+   ],
+   [
+    "fun,",
+    22.614,
+    22.889
+   ],
+   [
+    "but",
+    22.964,
+    23.064
+   ],
+   [
+    "please",
+    23.139,
+    23.41
+   ],
+   [
+    "don't",
+    23.464,
+    23.614
+   ],
+   [
+    "breathe",
+    23.664,
+    23.939
+   ],
+   [
+    "near",
+    23.989,
+    24.164
+   ],
+   [
+    "her",
+    24.189,
+    24.289
+   ],
+   [
+    "again.",
+    24.339,
+    24.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s494_009": {
+  "start": 24.785,
+  "end": 29.07,
+  "onsets": [],
+  "text": "On the walk home, he passes a kid in a vampire cape, and the kid runs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    25.164,
+    25.264
+   ],
+   [
+    "the",
+    25.264,
+    25.314
+   ],
+   [
+    "walk",
+    25.364,
+    25.614
+   ],
+   [
+    "home,",
+    25.664,
+    25.989
+   ],
+   [
+    "he",
+    26.064,
+    26.139
+   ],
+   [
+    "passes",
+    26.189,
+    26.539
+   ],
+   [
+    "a",
+    26.539,
+    26.714
+   ],
+   [
+    "kid",
+    26.714,
+    26.964
+   ],
+   [
+    "in",
+    26.989,
+    27.039
+   ],
+   [
+    "a",
+    27.039,
+    27.139
+   ],
+   [
+    "vampire",
+    27.139,
+    27.65
+   ],
+   [
+    "cape,",
+    27.714,
+    28.01
+   ],
+   [
+    "and",
+    28.089,
+    28.164
+   ],
+   [
+    "the",
+    28.189,
+    28.239
+   ],
+   [
+    "kid",
+    28.289,
+    28.489
+   ],
+   [
+    "runs.",
+    28.539,
+    28.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
