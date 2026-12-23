@@ -1,0 +1,622 @@
+{
+ "s423_001": {
+  "start": 0.0,
+  "end": 3.735,
+  "onsets": [],
+  "text": "This guy pet a stray dog and ended up at the doctor. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "pet",
+    0.576,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.751
+   ],
+   [
+    "stray",
+    0.826,
+    1.151
+   ],
+   [
+    "dog",
+    1.201,
+    1.551
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "ended",
+    1.701,
+    1.951
+   ],
+   [
+    "up",
+    1.976,
+    2.101
+   ],
+   [
+    "at",
+    2.126,
+    2.176
+   ],
+   [
+    "the",
+    2.201,
+    2.251
+   ],
+   [
+    "doctor.",
+    2.301,
+    2.73
+   ],
+   [
+    "Here's",
+    2.976,
+    3.226
+   ],
+   [
+    "why.",
+    3.301,
+    3.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s423_002": {
+  "start": 3.735,
+  "end": 7.705,
+  "onsets": [],
+  "text": "On the way home, a skinny dog wanders up, wagging its tail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    4.101,
+    4.201
+   ],
+   [
+    "the",
+    4.201,
+    4.251
+   ],
+   [
+    "way",
+    4.301,
+    4.476
+   ],
+   [
+    "home,",
+    4.526,
+    4.851
+   ],
+   [
+    "a",
+    4.851,
+    5.051
+   ],
+   [
+    "skinny",
+    5.051,
+    5.401
+   ],
+   [
+    "dog",
+    5.476,
+    5.801
+   ],
+   [
+    "wanders",
+    5.851,
+    6.201
+   ],
+   [
+    "up,",
+    6.251,
+    6.451
+   ],
+   [
+    "wagging",
+    6.526,
+    6.826
+   ],
+   [
+    "its",
+    6.851,
+    7.0
+   ],
+   [
+    "tail.",
+    7.051,
+    7.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s423_003": {
+  "start": 7.705,
+  "end": 9.995,
+  "onsets": [],
+  "text": "He kneels down and reaches out to pet it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.776,
+    7.851
+   ],
+   [
+    "kneels",
+    7.901,
+    8.176
+   ],
+   [
+    "down",
+    8.226,
+    8.526
+   ],
+   [
+    "and",
+    8.551,
+    8.626
+   ],
+   [
+    "reaches",
+    8.676,
+    9.001
+   ],
+   [
+    "out",
+    9.051,
+    9.226
+   ],
+   [
+    "to",
+    9.276,
+    9.326
+   ],
+   [
+    "pet",
+    9.376,
+    9.551
+   ],
+   [
+    "it.",
+    9.601,
+    9.926
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s423_004": {
+  "start": 9.995,
+  "end": 12.415,
+  "onsets": [],
+  "text": "The dog gets scared and bites his hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.051,
+    10.101
+   ],
+   [
+    "dog",
+    10.151,
+    10.426
+   ],
+   [
+    "gets",
+    10.476,
+    10.676
+   ],
+   [
+    "scared",
+    10.751,
+    11.176
+   ],
+   [
+    "and",
+    11.201,
+    11.276
+   ],
+   [
+    "bites",
+    11.326,
+    11.576
+   ],
+   [
+    "his",
+    11.601,
+    11.726
+   ],
+   [
+    "hand.",
+    11.776,
+    12.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s423_005": {
+  "start": 12.415,
+  "end": 14.905,
+  "onsets": [],
+  "text": "Then it runs off, and nobody can find it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    12.451,
+    12.576
+   ],
+   [
+    "it",
+    12.601,
+    12.651
+   ],
+   [
+    "runs",
+    12.701,
+    12.951
+   ],
+   [
+    "off,",
+    13.001,
+    13.251
+   ],
+   [
+    "and",
+    13.301,
+    13.376
+   ],
+   [
+    "nobody",
+    13.426,
+    13.8
+   ],
+   [
+    "can",
+    13.851,
+    13.976
+   ],
+   [
+    "find",
+    14.051,
+    14.326
+   ],
+   [
+    "it.",
+    14.376,
+    14.426
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s423_006": {
+  "start": 14.905,
+  "end": 17.975,
+  "onsets": [],
+  "text": "Without the dog, doctors can't know if it had rabies.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Without",
+    15.158,
+    15.408
+   ],
+   [
+    "the",
+    15.433,
+    15.483
+   ],
+   [
+    "dog,",
+    15.558,
+    15.933
+   ],
+   [
+    "doctors",
+    16.008,
+    16.48
+   ],
+   [
+    "can't",
+    16.533,
+    16.758
+   ],
+   [
+    "know",
+    16.808,
+    17.033
+   ],
+   [
+    "if",
+    17.083,
+    17.158
+   ],
+   [
+    "it",
+    17.183,
+    17.233
+   ],
+   [
+    "had",
+    17.283,
+    17.433
+   ],
+   [
+    "rabies.",
+    17.483,
+    17.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s423_007": {
+  "start": 17.975,
+  "end": 22.655,
+  "onsets": [],
+  "text": "Rabies is almost always deadly once you feel sick, so they take no chances.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Rabies",
+    18.408,
+    18.758
+   ],
+   [
+    "is",
+    18.808,
+    18.908
+   ],
+   [
+    "almost",
+    18.958,
+    19.308
+   ],
+   [
+    "always",
+    19.358,
+    19.733
+   ],
+   [
+    "deadly",
+    19.808,
+    20.158
+   ],
+   [
+    "once",
+    20.208,
+    20.408
+   ],
+   [
+    "you",
+    20.458,
+    20.533
+   ],
+   [
+    "feel",
+    20.608,
+    20.808
+   ],
+   [
+    "sick,",
+    20.908,
+    21.16
+   ],
+   [
+    "so",
+    21.308,
+    21.408
+   ],
+   [
+    "they",
+    21.433,
+    21.533
+   ],
+   [
+    "take",
+    21.583,
+    21.833
+   ],
+   [
+    "no",
+    21.883,
+    22.058
+   ],
+   [
+    "chances.",
+    22.108,
+    22.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s423_008": {
+  "start": 22.655,
+  "end": 26.045,
+  "onsets": [],
+  "text": "He gets a series of shots in his arm, over two weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.058,
+    23.133
+   ],
+   [
+    "gets",
+    23.183,
+    23.383
+   ],
+   [
+    "a",
+    23.408,
+    23.458
+   ],
+   [
+    "series",
+    23.533,
+    23.883
+   ],
+   [
+    "of",
+    23.908,
+    23.983
+   ],
+   [
+    "shots",
+    24.058,
+    24.358
+   ],
+   [
+    "in",
+    24.383,
+    24.433
+   ],
+   [
+    "his",
+    24.458,
+    24.583
+   ],
+   [
+    "arm,",
+    24.633,
+    24.908
+   ],
+   [
+    "over",
+    24.958,
+    25.158
+   ],
+   [
+    "two",
+    25.233,
+    25.408
+   ],
+   [
+    "weeks.",
+    25.458,
+    25.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s423_009": {
+  "start": 26.045,
+  "end": 28.76,
+  "onsets": [],
+  "text": "Now he only pets dogs with a back scratcher.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.208,
+    26.458
+   ],
+   [
+    "he",
+    26.508,
+    26.583
+   ],
+   [
+    "only",
+    26.633,
+    26.858
+   ],
+   [
+    "pets",
+    26.933,
+    27.183
+   ],
+   [
+    "dogs",
+    27.258,
+    27.658
+   ],
+   [
+    "with",
+    27.683,
+    27.758
+   ],
+   [
+    "a",
+    27.783,
+    27.808
+   ],
+   [
+    "back",
+    27.858,
+    28.083
+   ],
+   [
+    "scratcher.",
+    28.133,
+    28.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
