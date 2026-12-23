@@ -1,0 +1,617 @@
+{
+ "s590_001": {
+  "start": 0.0,
+  "end": 4.545,
+  "onsets": [],
+  "text": "This guy babysat his cousins, and nobody saw him until midnight. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "babysat",
+    0.551,
+    1.026
+   ],
+   [
+    "his",
+    1.051,
+    1.17
+   ],
+   [
+    "cousins,",
+    1.226,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "nobody",
+    1.851,
+    2.251
+   ],
+   [
+    "saw",
+    2.326,
+    2.526
+   ],
+   [
+    "him",
+    2.551,
+    2.676
+   ],
+   [
+    "until",
+    2.701,
+    2.951
+   ],
+   [
+    "midnight.",
+    3.001,
+    3.36
+   ],
+   [
+    "Here's",
+    3.851,
+    4.101
+   ],
+   [
+    "why.",
+    4.176,
+    4.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s590_002": {
+  "start": 4.545,
+  "end": 7.455,
+  "onsets": [],
+  "text": "They're six and eight, and they want to play cowboys.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They're",
+    4.851,
+    5.001
+   ],
+   [
+    "six",
+    5.101,
+    5.351
+   ],
+   [
+    "and",
+    5.401,
+    5.501
+   ],
+   [
+    "eight,",
+    5.576,
+    5.801
+   ],
+   [
+    "and",
+    5.851,
+    5.926
+   ],
+   [
+    "they",
+    5.951,
+    6.026
+   ],
+   [
+    "want",
+    6.076,
+    6.226
+   ],
+   [
+    "to",
+    6.251,
+    6.301
+   ],
+   [
+    "play",
+    6.351,
+    6.57
+   ],
+   [
+    "cowboys.",
+    6.626,
+    7.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s590_003": {
+  "start": 7.455,
+  "end": 10.215,
+  "onsets": [],
+  "text": "He sits in a chair and says, sure, tie me up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.526,
+    7.601
+   ],
+   [
+    "sits",
+    7.676,
+    7.876
+   ],
+   [
+    "in",
+    7.901,
+    7.951
+   ],
+   [
+    "a",
+    7.976,
+    8.001
+   ],
+   [
+    "chair",
+    8.076,
+    8.426
+   ],
+   [
+    "and",
+    8.476,
+    8.551
+   ],
+   [
+    "says,",
+    8.626,
+    8.901
+   ],
+   [
+    "sure,",
+    9.001,
+    9.25
+   ],
+   [
+    "tie",
+    9.326,
+    9.551
+   ],
+   [
+    "me",
+    9.576,
+    9.676
+   ],
+   [
+    "up.",
+    9.726,
+    9.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s590_004": {
+  "start": 10.215,
+  "end": 13.645,
+  "onsets": [],
+  "text": "Their dad's a sailor. They know every knot there is.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Their",
+    10.251,
+    10.401
+   ],
+   [
+    "dad's",
+    10.476,
+    10.801
+   ],
+   [
+    "a",
+    10.801,
+    10.976
+   ],
+   [
+    "sailor.",
+    10.976,
+    11.41
+   ],
+   [
+    "They",
+    11.751,
+    11.826
+   ],
+   [
+    "know",
+    11.876,
+    12.051
+   ],
+   [
+    "every",
+    12.101,
+    12.351
+   ],
+   [
+    "knot",
+    12.401,
+    12.59
+   ],
+   [
+    "there",
+    12.701,
+    12.876
+   ],
+   [
+    "is.",
+    12.976,
+    13.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s590_005": {
+  "start": 13.645,
+  "end": 16.645,
+  "onsets": [],
+  "text": "They roll him into the closet, wrapped in jump ropes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    13.882,
+    14.032
+   ],
+   [
+    "roll",
+    14.107,
+    14.357
+   ],
+   [
+    "him",
+    14.382,
+    14.507
+   ],
+   [
+    "into",
+    14.532,
+    14.682
+   ],
+   [
+    "the",
+    14.707,
+    14.757
+   ],
+   [
+    "closet,",
+    14.807,
+    15.257
+   ],
+   [
+    "wrapped",
+    15.357,
+    15.632
+   ],
+   [
+    "in",
+    15.682,
+    15.782
+   ],
+   [
+    "jump",
+    15.832,
+    16.107
+   ],
+   [
+    "ropes.",
+    16.157,
+    16.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s590_006": {
+  "start": 16.645,
+  "end": 19.865,
+  "onsets": [],
+  "text": "Then they hold his phone up to his face, and it unlocks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    16.932,
+    17.032
+   ],
+   [
+    "they",
+    17.057,
+    17.132
+   ],
+   [
+    "hold",
+    17.182,
+    17.432
+   ],
+   [
+    "his",
+    17.457,
+    17.582
+   ],
+   [
+    "phone",
+    17.657,
+    17.857
+   ],
+   [
+    "up",
+    17.882,
+    17.982
+   ],
+   [
+    "to",
+    18.032,
+    18.082
+   ],
+   [
+    "his",
+    18.107,
+    18.232
+   ],
+   [
+    "face,",
+    18.307,
+    18.607
+   ],
+   [
+    "and",
+    18.682,
+    18.757
+   ],
+   [
+    "it",
+    18.782,
+    18.832
+   ],
+   [
+    "unlocks.",
+    18.907,
+    19.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s590_007": {
+  "start": 19.865,
+  "end": 22.135,
+  "onsets": [],
+  "text": "They order nine pizzas and a trampoline.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    19.907,
+    20.057
+   ],
+   [
+    "order",
+    20.107,
+    20.332
+   ],
+   [
+    "nine",
+    20.407,
+    20.732
+   ],
+   [
+    "pizzas",
+    20.807,
+    21.282
+   ],
+   [
+    "and",
+    21.332,
+    21.407
+   ],
+   [
+    "a",
+    21.432,
+    21.457
+   ],
+   [
+    "trampoline.",
+    21.507,
+    22.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s590_008": {
+  "start": 22.135,
+  "end": 25.545,
+  "onsets": [],
+  "text": "At midnight, his aunt opens the closet to hang up her coat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    22.482,
+    22.557
+   ],
+   [
+    "midnight,",
+    22.607,
+    23.02
+   ],
+   [
+    "his",
+    23.132,
+    23.257
+   ],
+   [
+    "aunt",
+    23.332,
+    23.51
+   ],
+   [
+    "opens",
+    23.582,
+    23.957
+   ],
+   [
+    "the",
+    23.982,
+    24.032
+   ],
+   [
+    "closet",
+    24.082,
+    24.482
+   ],
+   [
+    "to",
+    24.532,
+    24.607
+   ],
+   [
+    "hang",
+    24.657,
+    24.832
+   ],
+   [
+    "up",
+    24.857,
+    24.957
+   ],
+   [
+    "her",
+    24.982,
+    25.057
+   ],
+   [
+    "coat.",
+    25.132,
+    25.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s590_009": {
+  "start": 25.545,
+  "end": 28.85,
+  "onsets": [],
+  "text": "The kids are in there, too, reading him a bedtime story.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.882,
+    25.957
+   ],
+   [
+    "kids",
+    26.032,
+    26.307
+   ],
+   [
+    "are",
+    26.357,
+    26.457
+   ],
+   [
+    "in",
+    26.507,
+    26.607
+   ],
+   [
+    "there,",
+    26.657,
+    26.83
+   ],
+   [
+    "too,",
+    26.932,
+    27.207
+   ],
+   [
+    "reading",
+    27.282,
+    27.532
+   ],
+   [
+    "him",
+    27.557,
+    27.682
+   ],
+   [
+    "a",
+    27.707,
+    27.757
+   ],
+   [
+    "bedtime",
+    27.807,
+    28.282
+   ],
+   [
+    "story.",
+    28.332,
+    28.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
