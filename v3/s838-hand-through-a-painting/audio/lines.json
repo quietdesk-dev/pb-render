@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s838_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy tripped in a museum and ruined something priceless. Here's what happened.",
+  "file": "audio/s838_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s838_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's walking around with a soda, looking at his phone.",
+  "file": "audio/s838_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s838_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a little rope, and it's for people like him.",
+  "file": "audio/s838_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s838_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He trips, so he puts out his hand to catch himself.",
+  "file": "audio/s838_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s838_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His hand goes in under her chin and comes out behind her head.",
+  "file": "audio/s838_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s838_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's four hundred years old, and it's worth more than his town.",
+  "file": "audio/s838_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s838_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says sorry to the guard, the boss, and the queen.",
+  "file": "audio/s838_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s838_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They can't fix it, so they hang it back up.",
+  "file": "audio/s838_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s838_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A guide says the hand is the best part, and people line up for it.",
+  "file": "audio/s838_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

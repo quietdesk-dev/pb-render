@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s813_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got out of the van and lost his whole family. Here's what happened.",
+  "file": "audio/s813_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s813_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's four in the morning, and everybody else is asleep in the back.",
+  "file": "audio/s813_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s813_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad stops for gas, so he runs in to buy chips.",
+  "file": "audio/s813_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s813_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad looks at a pile of blankets and says everybody's here.",
+  "file": "audio/s813_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s813_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His phone is in the van, and it's playing his mom's favorite song.",
+  "file": "audio/s813_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s813_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets a ride from a truck full of chickens.",
+  "file": "audio/s813_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s813_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver knows a shortcut.",
+  "file": "audio/s813_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s813_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hotel, his dad counts heads, and he counts again.",
+  "file": "audio/s813_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s813_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind them, he's in the pool, with a chicken on every deck chair.",
+  "file": "audio/s813_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
