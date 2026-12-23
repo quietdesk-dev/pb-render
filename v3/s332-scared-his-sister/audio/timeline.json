@@ -1,7 +1,7 @@
 {
  "s332_001": {
   "start": 0.0,
-  "end": 3.645,
+  "end": 3.655,
   "onsets": [],
   "text": "This guy scared his sister, and it went horribly wrong. Here's why.",
   "tone": 1,
@@ -75,7 +75,7 @@
   "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
  },
  "s332_002": {
-  "start": 3.645,
+  "start": 3.655,
   "end": 5.975,
   "onsets": [],
   "text": "He's bored, so he waits behind the hallway door.",
@@ -291,7 +291,7 @@
  },
  "s332_005": {
   "start": 13.085,
-  "end": 16.055,
+  "end": 16.085,
   "onsets": [],
   "text": "Crack! A sharp pain shoots up her arm.",
   "tone": 1,
@@ -304,7 +304,7 @@
    [
     "Crack!",
     13.151,
-    13.49
+    13.5
    ],
    [
     "A",
@@ -339,14 +339,14 @@
    [
     "arm.",
     15.702,
-    16.052
+    16.05
    ]
   ],
   "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
  },
  "s332_006": {
-  "start": 16.055,
-  "end": 17.885,
+  "start": 16.085,
+  "end": 17.935,
   "onsets": [],
   "text": "He freezes, then calls their mom.",
   "tone": 1,
@@ -358,40 +358,40 @@
   "words": [
    [
     "He",
-    16.127,
-    16.202
+    16.177,
+    16.252
    ],
    [
     "freezes,",
-    16.277,
-    16.752
+    16.327,
+    16.802
    ],
    [
     "then",
-    16.802,
-    16.952
+    16.852,
+    17.002
    ],
    [
     "calls",
-    17.027,
-    17.302
+    17.077,
+    17.352
    ],
    [
     "their",
-    17.352,
-    17.477
+    17.402,
+    17.527
    ],
    [
     "mom.",
-    17.527,
-    17.87
+    17.577,
+    17.92
    ]
   ],
   "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
  },
  "s332_007": {
-  "start": 17.885,
-  "end": 20.895,
+  "start": 17.935,
+  "end": 20.925,
   "onsets": [],
   "text": "At the ER, the X-ray shows a broken arm.",
   "tone": 1,
@@ -403,55 +403,55 @@
   "words": [
    [
     "At",
-    18.327,
-    18.402
+    18.352,
+    18.427
    ],
    [
     "the",
-    18.427,
-    18.527
+    18.452,
+    18.552
    ],
    [
     "ER,",
-    18.602,
-    19.077
+    18.627,
+    19.102
    ],
    [
     "the",
-    19.127,
-    19.227
+    19.152,
+    19.252
    ],
    [
     "X-ray",
-    19.302,
-    19.777
+    19.327,
+    19.802
    ],
    [
     "shows",
-    19.852,
-    20.052
+    19.877,
+    20.077
    ],
    [
     "a",
-    20.077,
-    20.102
+    20.102,
+    20.127
    ],
    [
     "broken",
-    20.152,
-    20.527
+    20.177,
+    20.552
    ],
    [
     "arm.",
-    20.577,
-    20.89
+    20.602,
+    20.92
    ]
   ],
   "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
  },
  "s332_008": {
-  "start": 20.895,
-  "end": 24.195,
+  "start": 20.925,
+  "end": 24.335,
   "onsets": [],
   "text": "She gets a bright cast, and he carries her backpack for a month.",
   "tone": 1,
@@ -463,77 +463,77 @@
   "words": [
    [
     "She",
-    21.277,
-    21.352
+    21.302,
+    21.377
    ],
    [
     "gets",
-    21.402,
-    21.577
+    21.427,
+    21.627
    ],
    [
     "a",
-    21.577,
-    21.677
+    21.627,
+    21.727
    ],
    [
     "bright",
-    21.677,
-    21.91
+    21.727,
+    21.96
    ],
    [
     "cast,",
-    22.027,
-    22.352
-   ],
-   [
-    "and",
-    22.402,
+    22.077,
     22.477
    ],
    [
+    "and",
+    22.527,
+    22.602
+   ],
+   [
     "he",
-    22.502,
-    22.577
+    22.627,
+    22.702
    ],
    [
     "carries",
-    22.627,
-    22.952
+    22.752,
+    23.077
    ],
    [
     "her",
-    22.977,
-    23.052
+    23.102,
+    23.177
    ],
    [
     "backpack",
-    23.102,
-    23.552
+    23.227,
+    23.677
    ],
    [
     "for",
-    23.602,
-    23.702
+    23.727,
+    23.827
    ],
    [
     "a",
-    23.702,
-    23.802
+    23.827,
+    23.927
    ],
    [
     "month.",
-    23.802,
-    24.07
+    23.927,
+    24.21
    ]
   ],
   "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
  },
  "s332_009": {
-  "start": 24.195,
-  "end": 28.54,
+  "start": 24.335,
+  "end": 27.8,
   "onsets": [],
-  "text": "A week later, she jumps out of the closet and yells boo. He screams louder.",
+  "text": "Now their mom makes him wear a bell around his neck, like a cat.",
   "tone": 1,
   "pause_before": 0,
   "visual": "",
@@ -542,79 +542,74 @@
   "take": true,
   "words": [
    [
-    "A",
-    24.492,
-    24.652
+    "Now",
+    24.702,
+    24.927
    ],
    [
-    "week",
-    24.652,
-    24.852
+    "their",
+    24.977,
+    25.102
    ],
    [
-    "later,",
-    24.902,
-    25.177
+    "mom",
+    25.152,
+    25.427
    ],
    [
-    "she",
-    25.252,
-    25.327
+    "makes",
+    25.477,
+    25.677
    ],
    [
-    "jumps",
-    25.377,
-    25.652
-   ],
-   [
-    "out",
+    "him",
     25.702,
-    25.752
+    25.852
    ],
    [
-    "of",
-    25.802,
-    25.827
+    "wear",
+    25.902,
+    26.052
    ],
    [
-    "the",
-    25.852,
-    25.902
+    "a",
+    26.077,
+    26.127
    ],
    [
-    "closet",
-    25.952,
-    26.377
+    "bell",
+    26.202,
+    26.427
    ],
    [
-    "and",
-    26.427,
-    26.502
+    "around",
+    26.477,
+    26.702
    ],
    [
-    "yells",
-    26.552,
+    "his",
+    26.727,
     26.852
    ],
    [
-    "boo.",
+    "neck,",
     26.927,
-    27.21
+    27.177
    ],
    [
-    "He",
+    "like",
+    27.227,
+    27.377
+   ],
+   [
+    "a",
+    27.402,
+    27.427
+   ],
+   [
+    "cat.",
     27.502,
-    27.577
-   ],
-   [
-    "screams",
-    27.627,
-    28.027
-   ],
-   [
-    "louder.",
-    28.077,
-    28.42
+    27.68
    ]
   ],
   "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
