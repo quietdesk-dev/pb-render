@@ -1,0 +1,18 @@
+{
+ "stub": "s482-hid-in-a-leaf-pile",
+ "mode": "plain",
+ "phonemes": 549,
+ "batches": [
+  [
+   292,
+   256
+  ]
+ ],
+ "take_s": 28.593,
+ "words": 106,
+ "words_per_s": 3.71,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.68,
+ "problems": []
+}
