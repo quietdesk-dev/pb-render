@@ -1,0 +1,652 @@
+{
+ "s525_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This girl got a humidifier, and something grew in her room. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "got",
+    0.526,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.726
+   ],
+   [
+    "humidifier,",
+    0.776,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "something",
+    1.626,
+    1.926
+   ],
+   [
+    "grew",
+    2.001,
+    2.201
+   ],
+   [
+    "in",
+    2.226,
+    2.276
+   ],
+   [
+    "her",
+    2.301,
+    2.401
+   ],
+   [
+    "room.",
+    2.476,
+    2.82
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s525_002": {
+  "start": 3.725,
+  "end": 7.235,
+  "onsets": [],
+  "text": "Her skin's dry, so she runs it day and night with the door shut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    4.101,
+    4.176
+   ],
+   [
+    "skin's",
+    4.251,
+    4.626
+   ],
+   [
+    "dry,",
+    4.701,
+    5.076
+   ],
+   [
+    "so",
+    5.151,
+    5.251
+   ],
+   [
+    "she",
+    5.301,
+    5.376
+   ],
+   [
+    "runs",
+    5.426,
+    5.626
+   ],
+   [
+    "it",
+    5.651,
+    5.751
+   ],
+   [
+    "day",
+    5.826,
+    6.051
+   ],
+   [
+    "and",
+    6.076,
+    6.151
+   ],
+   [
+    "night",
+    6.201,
+    6.426
+   ],
+   [
+    "with",
+    6.476,
+    6.601
+   ],
+   [
+    "the",
+    6.601,
+    6.651
+   ],
+   [
+    "door",
+    6.701,
+    6.951
+   ],
+   [
+    "shut.",
+    7.051,
+    7.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s525_003": {
+  "start": 7.235,
+  "end": 10.575,
+  "onsets": [],
+  "text": "It looks great. It's like sleeping inside a cloud.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.626,
+    7.701
+   ],
+   [
+    "looks",
+    7.751,
+    7.95
+   ],
+   [
+    "great.",
+    8.026,
+    8.26
+   ],
+   [
+    "It's",
+    8.751,
+    8.876
+   ],
+   [
+    "like",
+    8.901,
+    9.076
+   ],
+   [
+    "sleeping",
+    9.151,
+    9.526
+   ],
+   [
+    "inside",
+    9.576,
+    9.926
+   ],
+   [
+    "a",
+    9.951,
+    9.976
+   ],
+   [
+    "cloud.",
+    10.026,
+    10.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s525_004": {
+  "start": 10.575,
+  "end": 13.945,
+  "onsets": [],
+  "text": "After a week, her posters curl up and fall off the wall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    10.826,
+    11.051
+   ],
+   [
+    "a",
+    11.076,
+    11.101
+   ],
+   [
+    "week,",
+    11.151,
+    11.351
+   ],
+   [
+    "her",
+    11.401,
+    11.476
+   ],
+   [
+    "posters",
+    11.526,
+    11.976
+   ],
+   [
+    "curl",
+    12.051,
+    12.301
+   ],
+   [
+    "up",
+    12.326,
+    12.451
+   ],
+   [
+    "and",
+    12.476,
+    12.551
+   ],
+   [
+    "fall",
+    12.626,
+    12.851
+   ],
+   [
+    "off",
+    12.901,
+    13.05
+   ],
+   [
+    "the",
+    13.101,
+    13.151
+   ],
+   [
+    "wall.",
+    13.201,
+    13.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s525_005": {
+  "start": 13.945,
+  "end": 17.285,
+  "onsets": [],
+  "text": "The carpet feels wet, and there's a green spot behind the bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    14.22,
+    14.27
+   ],
+   [
+    "carpet",
+    14.32,
+    14.67
+   ],
+   [
+    "feels",
+    14.72,
+    14.97
+   ],
+   [
+    "wet,",
+    15.045,
+    15.22
+   ],
+   [
+    "and",
+    15.345,
+    15.42
+   ],
+   [
+    "there's",
+    15.445,
+    15.595
+   ],
+   [
+    "a",
+    15.62,
+    15.67
+   ],
+   [
+    "green",
+    15.745,
+    16.045
+   ],
+   [
+    "spot",
+    16.12,
+    16.42
+   ],
+   [
+    "behind",
+    16.495,
+    16.745
+   ],
+   [
+    "the",
+    16.77,
+    16.82
+   ],
+   [
+    "bed.",
+    16.87,
+    17.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s525_006": {
+  "start": 17.285,
+  "end": 20.765,
+  "onsets": [],
+  "text": "Damp things can start growing mold in just a day or two.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Damp",
+    17.645,
+    17.92
+   ],
+   [
+    "things",
+    17.995,
+    18.27
+   ],
+   [
+    "can",
+    18.32,
+    18.395
+   ],
+   [
+    "start",
+    18.445,
+    18.695
+   ],
+   [
+    "growing",
+    18.745,
+    19.07
+   ],
+   [
+    "mold",
+    19.12,
+    19.42
+   ],
+   [
+    "in",
+    19.47,
+    19.545
+   ],
+   [
+    "just",
+    19.595,
+    19.795
+   ],
+   [
+    "a",
+    19.82,
+    19.845
+   ],
+   [
+    "day",
+    19.895,
+    20.045
+   ],
+   [
+    "or",
+    20.07,
+    20.17
+   ],
+   [
+    "two.",
+    20.245,
+    20.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s525_007": {
+  "start": 20.765,
+  "end": 23.605,
+  "onsets": [],
+  "text": "Then the wallpaper slides down like a wet noodle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    20.795,
+    20.92
+   ],
+   [
+    "the",
+    20.945,
+    20.995
+   ],
+   [
+    "wallpaper",
+    21.045,
+    21.595
+   ],
+   [
+    "slides",
+    21.67,
+    22.12
+   ],
+   [
+    "down",
+    22.17,
+    22.495
+   ],
+   [
+    "like",
+    22.545,
+    22.67
+   ],
+   [
+    "a",
+    22.695,
+    22.745
+   ],
+   [
+    "wet",
+    22.795,
+    22.97
+   ],
+   [
+    "noodle.",
+    23.02,
+    23.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s525_008": {
+  "start": 23.605,
+  "end": 26.505,
+  "onsets": [],
+  "text": "One morning, she steps out of bed and squishes a mushroom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    23.795,
+    23.97
+   ],
+   [
+    "morning,",
+    24.02,
+    24.395
+   ],
+   [
+    "she",
+    24.495,
+    24.57
+   ],
+   [
+    "steps",
+    24.62,
+    24.87
+   ],
+   [
+    "out",
+    24.945,
+    24.995
+   ],
+   [
+    "of",
+    25.045,
+    25.095
+   ],
+   [
+    "bed",
+    25.17,
+    25.42
+   ],
+   [
+    "and",
+    25.445,
+    25.52
+   ],
+   [
+    "squishes",
+    25.57,
+    25.97
+   ],
+   [
+    "a",
+    25.97,
+    26.07
+   ],
+   [
+    "mushroom.",
+    26.07,
+    26.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s525_009": {
+  "start": 26.505,
+  "end": 29.64,
+  "onsets": [],
+  "text": "Her brother picks one and asks if it goes on pizza.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    26.895,
+    26.97
+   ],
+   [
+    "brother",
+    27.02,
+    27.22
+   ],
+   [
+    "picks",
+    27.27,
+    27.495
+   ],
+   [
+    "one",
+    27.57,
+    27.795
+   ],
+   [
+    "and",
+    27.845,
+    27.92
+   ],
+   [
+    "asks",
+    27.995,
+    28.37
+   ],
+   [
+    "if",
+    28.42,
+    28.495
+   ],
+   [
+    "it",
+    28.52,
+    28.57
+   ],
+   [
+    "goes",
+    28.62,
+    28.87
+   ],
+   [
+    "on",
+    28.92,
+    29.07
+   ],
+   [
+    "pizza.",
+    29.12,
+    29.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

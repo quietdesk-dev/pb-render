@@ -1,0 +1,642 @@
+{
+ "s517_001": {
+  "start": 0.0,
+  "end": 3.475,
+  "onsets": [],
+  "text": "This girl went to a funeral, and the body got up. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "went",
+    0.551,
+    0.651
+   ],
+   [
+    "to",
+    0.701,
+    0.751
+   ],
+   [
+    "a",
+    0.801,
+    0.851
+   ],
+   [
+    "funeral,",
+    0.926,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "the",
+    1.501,
+    1.551
+   ],
+   [
+    "body",
+    1.601,
+    1.926
+   ],
+   [
+    "got",
+    1.976,
+    2.201
+   ],
+   [
+    "up.",
+    2.226,
+    2.43
+   ],
+   [
+    "Here's",
+    2.751,
+    3.001
+   ],
+   [
+    "why.",
+    3.076,
+    3.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s517_002": {
+  "start": 3.475,
+  "end": 6.275,
+  "onsets": [],
+  "text": "She finds a possum by the road, and it isn't moving.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.801,
+    3.876
+   ],
+   [
+    "finds",
+    3.926,
+    4.176
+   ],
+   [
+    "a",
+    4.201,
+    4.226
+   ],
+   [
+    "possum",
+    4.301,
+    4.726
+   ],
+   [
+    "by",
+    4.776,
+    4.901
+   ],
+   [
+    "the",
+    4.926,
+    5.001
+   ],
+   [
+    "road,",
+    5.076,
+    5.401
+   ],
+   [
+    "and",
+    5.451,
+    5.526
+   ],
+   [
+    "it",
+    5.551,
+    5.601
+   ],
+   [
+    "isn't",
+    5.626,
+    5.826
+   ],
+   [
+    "moving.",
+    5.876,
+    6.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s517_003": {
+  "start": 6.275,
+  "end": 9.035,
+  "onsets": [],
+  "text": "Its tongue's hanging out, and it smells terrible.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Its",
+    6.626,
+    6.776
+   ],
+   [
+    "tongue's",
+    6.851,
+    7.201
+   ],
+   [
+    "hanging",
+    7.251,
+    7.551
+   ],
+   [
+    "out,",
+    7.601,
+    7.801
+   ],
+   [
+    "and",
+    7.851,
+    7.926
+   ],
+   [
+    "it",
+    7.951,
+    8.026
+   ],
+   [
+    "smells",
+    8.101,
+    8.5
+   ],
+   [
+    "terrible.",
+    8.576,
+    8.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s517_004": {
+  "start": 9.035,
+  "end": 13.005,
+  "onsets": [],
+  "text": "She puts it in a shoebox with flowers, and the whole street comes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    9.426,
+    9.501
+   ],
+   [
+    "puts",
+    9.551,
+    9.751
+   ],
+   [
+    "it",
+    9.801,
+    9.851
+   ],
+   [
+    "in",
+    9.876,
+    9.926
+   ],
+   [
+    "a",
+    9.951,
+    10.001
+   ],
+   [
+    "shoebox",
+    10.101,
+    10.576
+   ],
+   [
+    "with",
+    10.601,
+    10.726
+   ],
+   [
+    "flowers,",
+    10.801,
+    11.301
+   ],
+   [
+    "and",
+    11.351,
+    11.426
+   ],
+   [
+    "the",
+    11.451,
+    11.501
+   ],
+   [
+    "whole",
+    11.551,
+    11.751
+   ],
+   [
+    "street",
+    11.801,
+    12.03
+   ],
+   [
+    "comes.",
+    12.151,
+    12.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s517_005": {
+  "start": 13.005,
+  "end": 16.895,
+  "onsets": [],
+  "text": "Her brother plays a sad song on his trumpet, and the mailman cries.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    13.281,
+    13.356
+   ],
+   [
+    "brother",
+    13.406,
+    13.631
+   ],
+   [
+    "plays",
+    13.681,
+    13.931
+   ],
+   [
+    "a",
+    13.956,
+    14.006
+   ],
+   [
+    "sad",
+    14.081,
+    14.356
+   ],
+   [
+    "song",
+    14.431,
+    14.681
+   ],
+   [
+    "on",
+    14.706,
+    14.781
+   ],
+   [
+    "his",
+    14.806,
+    14.906
+   ],
+   [
+    "trumpet,",
+    14.956,
+    15.356
+   ],
+   [
+    "and",
+    15.406,
+    15.481
+   ],
+   [
+    "the",
+    15.506,
+    15.556
+   ],
+   [
+    "mailman",
+    15.606,
+    15.981
+   ],
+   [
+    "cries.",
+    16.056,
+    16.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s517_006": {
+  "start": 16.895,
+  "end": 19.875,
+  "onsets": [],
+  "text": "Then she looks out the window, and the lid opens by itself.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    16.931,
+    17.106
+   ],
+   [
+    "she",
+    17.156,
+    17.231
+   ],
+   [
+    "looks",
+    17.281,
+    17.456
+   ],
+   [
+    "out",
+    17.481,
+    17.58
+   ],
+   [
+    "the",
+    17.631,
+    17.681
+   ],
+   [
+    "window,",
+    17.731,
+    18.131
+   ],
+   [
+    "and",
+    18.181,
+    18.256
+   ],
+   [
+    "the",
+    18.281,
+    18.356
+   ],
+   [
+    "lid",
+    18.431,
+    18.606
+   ],
+   [
+    "opens",
+    18.656,
+    19.031
+   ],
+   [
+    "by",
+    19.081,
+    19.256
+   ],
+   [
+    "itself.",
+    19.306,
+    19.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s517_007": {
+  "start": 19.875,
+  "end": 23.205,
+  "onsets": [],
+  "text": "Scared possums pass out, and they can look dead for hours.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Scared",
+    20.181,
+    20.52
+   ],
+   [
+    "possums",
+    20.581,
+    21.02
+   ],
+   [
+    "pass",
+    21.106,
+    21.381
+   ],
+   [
+    "out,",
+    21.431,
+    21.631
+   ],
+   [
+    "and",
+    21.681,
+    21.756
+   ],
+   [
+    "they",
+    21.781,
+    21.856
+   ],
+   [
+    "can",
+    21.906,
+    22.006
+   ],
+   [
+    "look",
+    22.056,
+    22.14
+   ],
+   [
+    "dead",
+    22.281,
+    22.481
+   ],
+   [
+    "for",
+    22.531,
+    22.65
+   ],
+   [
+    "hours.",
+    22.731,
+    23.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s517_008": {
+  "start": 23.205,
+  "end": 26.975,
+  "onsets": [],
+  "text": "The mailman faints, and now there's a real body on the grass.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.556,
+    23.606
+   ],
+   [
+    "mailman",
+    23.656,
+    24.031
+   ],
+   [
+    "faints,",
+    24.131,
+    24.506
+   ],
+   [
+    "and",
+    24.581,
+    24.656
+   ],
+   [
+    "now",
+    24.706,
+    24.981
+   ],
+   [
+    "there's",
+    25.031,
+    25.181
+   ],
+   [
+    "a",
+    25.181,
+    25.381
+   ],
+   [
+    "real",
+    25.381,
+    25.656
+   ],
+   [
+    "body",
+    25.706,
+    26.031
+   ],
+   [
+    "on",
+    26.081,
+    26.181
+   ],
+   [
+    "the",
+    26.181,
+    26.231
+   ],
+   [
+    "grass.",
+    26.281,
+    26.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s517_009": {
+  "start": 26.975,
+  "end": 29.52,
+  "onsets": [],
+  "text": "The possum eats the flowers and walks away.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.131,
+    27.181
+   ],
+   [
+    "possum",
+    27.231,
+    27.656
+   ],
+   [
+    "eats",
+    27.706,
+    27.931
+   ],
+   [
+    "the",
+    27.981,
+    28.031
+   ],
+   [
+    "flowers",
+    28.106,
+    28.581
+   ],
+   [
+    "and",
+    28.631,
+    28.706
+   ],
+   [
+    "walks",
+    28.756,
+    29.006
+   ],
+   [
+    "away.",
+    29.056,
+    29.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

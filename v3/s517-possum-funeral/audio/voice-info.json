@@ -1,0 +1,18 @@
+{
+ "stub": "s517-possum-funeral",
+ "mode": "plain",
+ "phonemes": 549,
+ "batches": [
+  [
+   242,
+   306
+  ]
+ ],
+ "take_s": 29.724,
+ "words": 101,
+ "words_per_s": 3.4,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.59,
+ "problems": []
+}
