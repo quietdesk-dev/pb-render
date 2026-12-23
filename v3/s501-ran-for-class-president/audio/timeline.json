@@ -1,0 +1,652 @@
+{
+ "s501_001": {
+  "start": 0.0,
+  "end": 4.365,
+  "onsets": [],
+  "text": "This guy ran for class president and lost to a goat. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.551
+   ],
+   [
+    "ran",
+    0.601,
+    0.851
+   ],
+   [
+    "for",
+    0.901,
+    1.001
+   ],
+   [
+    "class",
+    1.051,
+    1.3
+   ],
+   [
+    "president",
+    1.351,
+    1.801
+   ],
+   [
+    "and",
+    1.851,
+    1.926
+   ],
+   [
+    "lost",
+    1.976,
+    2.251
+   ],
+   [
+    "to",
+    2.301,
+    2.376
+   ],
+   [
+    "a",
+    2.426,
+    2.476
+   ],
+   [
+    "goat.",
+    2.551,
+    2.81
+   ],
+   [
+    "Here's",
+    3.151,
+    3.401
+   ],
+   [
+    "what",
+    3.451,
+    3.576
+   ],
+   [
+    "happened.",
+    3.626,
+    4.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s501_002": {
+  "start": 4.365,
+  "end": 7.335,
+  "onsets": [],
+  "text": "The goat belongs to the farm club, and it eats paper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.551,
+    4.626
+   ],
+   [
+    "goat",
+    4.676,
+    4.901
+   ],
+   [
+    "belongs",
+    4.951,
+    5.376
+   ],
+   [
+    "to",
+    5.426,
+    5.476
+   ],
+   [
+    "the",
+    5.501,
+    5.551
+   ],
+   [
+    "farm",
+    5.626,
+    5.951
+   ],
+   [
+    "club,",
+    6.001,
+    6.276
+   ],
+   [
+    "and",
+    6.326,
+    6.401
+   ],
+   [
+    "it",
+    6.451,
+    6.576
+   ],
+   [
+    "eats",
+    6.626,
+    6.84
+   ],
+   [
+    "paper.",
+    6.901,
+    7.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s501_003": {
+  "start": 7.335,
+  "end": 10.765,
+  "onsets": [],
+  "text": "It walks down the hall and eats every one of his posters.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.701,
+    7.776
+   ],
+   [
+    "walks",
+    7.826,
+    8.1
+   ],
+   [
+    "down",
+    8.151,
+    8.301
+   ],
+   [
+    "the",
+    8.326,
+    8.376
+   ],
+   [
+    "hall",
+    8.426,
+    8.701
+   ],
+   [
+    "and",
+    8.726,
+    8.801
+   ],
+   [
+    "eats",
+    8.851,
+    9.076
+   ],
+   [
+    "every",
+    9.151,
+    9.401
+   ],
+   [
+    "one",
+    9.451,
+    9.551
+   ],
+   [
+    "of",
+    9.576,
+    9.626
+   ],
+   [
+    "his",
+    9.651,
+    9.76
+   ],
+   [
+    "posters.",
+    9.826,
+    10.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s501_004": {
+  "start": 10.765,
+  "end": 14.585,
+  "onsets": [],
+  "text": "Then it gets on stage and eats his speech, one page at a time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    10.801,
+    10.926
+   ],
+   [
+    "it",
+    10.951,
+    11.001
+   ],
+   [
+    "gets",
+    11.051,
+    11.251
+   ],
+   [
+    "on",
+    11.326,
+    11.426
+   ],
+   [
+    "stage",
+    11.501,
+    11.951
+   ],
+   [
+    "and",
+    11.976,
+    12.051
+   ],
+   [
+    "eats",
+    12.101,
+    12.301
+   ],
+   [
+    "his",
+    12.326,
+    12.426
+   ],
+   [
+    "speech,",
+    12.476,
+    12.88
+   ],
+   [
+    "one",
+    13.101,
+    13.276
+   ],
+   [
+    "page",
+    13.351,
+    13.676
+   ],
+   [
+    "at",
+    13.726,
+    13.751
+   ],
+   [
+    "a",
+    13.751,
+    13.901
+   ],
+   [
+    "time.",
+    13.901,
+    14.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s501_005": {
+  "start": 14.585,
+  "end": 17.725,
+  "onsets": [],
+  "text": "The whole gym cheers, because now they get to leave early.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    14.842,
+    14.892
+   ],
+   [
+    "whole",
+    14.942,
+    15.192
+   ],
+   [
+    "gym",
+    15.267,
+    15.567
+   ],
+   [
+    "cheers,",
+    15.642,
+    16.067
+   ],
+   [
+    "because",
+    16.117,
+    16.342
+   ],
+   [
+    "now",
+    16.392,
+    16.642
+   ],
+   [
+    "they",
+    16.692,
+    16.767
+   ],
+   [
+    "get",
+    16.817,
+    16.942
+   ],
+   [
+    "to",
+    16.992,
+    17.042
+   ],
+   [
+    "leave",
+    17.092,
+    17.317
+   ],
+   [
+    "early.",
+    17.367,
+    17.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s501_006": {
+  "start": 17.725,
+  "end": 20.555,
+  "onsets": [],
+  "text": "On voting day, somebody writes goat on the ballot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    18.142,
+    18.217
+   ],
+   [
+    "voting",
+    18.267,
+    18.592
+   ],
+   [
+    "day,",
+    18.642,
+    18.867
+   ],
+   [
+    "somebody",
+    18.992,
+    19.367
+   ],
+   [
+    "writes",
+    19.417,
+    19.69
+   ],
+   [
+    "goat",
+    19.767,
+    19.992
+   ],
+   [
+    "on",
+    20.042,
+    20.142
+   ],
+   [
+    "the",
+    20.142,
+    20.192
+   ],
+   [
+    "ballot.",
+    20.242,
+    20.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s501_007": {
+  "start": 20.555,
+  "end": 23.545,
+  "onsets": [],
+  "text": "He gets nine votes, and the goat gets four hundred.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.992,
+    21.067
+   ],
+   [
+    "gets",
+    21.117,
+    21.342
+   ],
+   [
+    "nine",
+    21.417,
+    21.692
+   ],
+   [
+    "votes,",
+    21.742,
+    22.042
+   ],
+   [
+    "and",
+    22.092,
+    22.167
+   ],
+   [
+    "the",
+    22.192,
+    22.242
+   ],
+   [
+    "goat",
+    22.317,
+    22.567
+   ],
+   [
+    "gets",
+    22.617,
+    22.842
+   ],
+   [
+    "four",
+    22.917,
+    23.117
+   ],
+   [
+    "hundred.",
+    23.167,
+    23.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s501_008": {
+  "start": 23.545,
+  "end": 26.375,
+  "onsets": [],
+  "text": "He even voted for the goat, because it had a good plan.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.842,
+    23.917
+   ],
+   [
+    "even",
+    23.942,
+    24.167
+   ],
+   [
+    "voted",
+    24.242,
+    24.542
+   ],
+   [
+    "for",
+    24.592,
+    24.642
+   ],
+   [
+    "the",
+    24.692,
+    24.767
+   ],
+   [
+    "goat,",
+    24.817,
+    25.02
+   ],
+   [
+    "because",
+    25.092,
+    25.292
+   ],
+   [
+    "it",
+    25.317,
+    25.367
+   ],
+   [
+    "had",
+    25.417,
+    25.542
+   ],
+   [
+    "a",
+    25.542,
+    25.642
+   ],
+   [
+    "good",
+    25.642,
+    25.8
+   ],
+   [
+    "plan.",
+    25.892,
+    26.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s501_009": {
+  "start": 26.375,
+  "end": 29.25,
+  "onsets": [],
+  "text": "On its first day, the goat eats the school rules.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    26.717,
+    26.817
+   ],
+   [
+    "its",
+    26.842,
+    26.992
+   ],
+   [
+    "first",
+    27.042,
+    27.28
+   ],
+   [
+    "day,",
+    27.342,
+    27.542
+   ],
+   [
+    "the",
+    27.617,
+    27.667
+   ],
+   [
+    "goat",
+    27.717,
+    27.92
+   ],
+   [
+    "eats",
+    28.017,
+    28.242
+   ],
+   [
+    "the",
+    28.292,
+    28.342
+   ],
+   [
+    "school",
+    28.392,
+    28.667
+   ],
+   [
+    "rules.",
+    28.717,
+    29.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
