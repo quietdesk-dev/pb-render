@@ -1,0 +1,18 @@
+{
+ "stub": "s578-hiccups-at-a-wedding",
+ "mode": "plain",
+ "phonemes": 526,
+ "batches": [
+  [
+   295,
+   230
+  ]
+ ],
+ "take_s": 28.039,
+ "words": 100,
+ "words_per_s": 3.57,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.872,
+ "problems": []
+}

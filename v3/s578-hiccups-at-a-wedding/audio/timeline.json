@@ -1,0 +1,637 @@
+{
+ "s578_001": {
+  "start": 0.0,
+  "end": 3.805,
+  "onsets": [],
+  "text": "This guy got the hiccups, and his brother lost a tooth. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "got",
+    0.526,
+    0.701
+   ],
+   [
+    "the",
+    0.726,
+    0.776
+   ],
+   [
+    "hiccups,",
+    0.826,
+    1.226
+   ],
+   [
+    "and",
+    1.276,
+    1.351
+   ],
+   [
+    "his",
+    1.376,
+    1.476
+   ],
+   [
+    "brother",
+    1.526,
+    1.801
+   ],
+   [
+    "lost",
+    1.851,
+    2.076
+   ],
+   [
+    "a",
+    2.101,
+    2.151
+   ],
+   [
+    "tooth.",
+    2.226,
+    2.56
+   ],
+   [
+    "Here's",
+    2.801,
+    3.051
+   ],
+   [
+    "what",
+    3.101,
+    3.226
+   ],
+   [
+    "happened.",
+    3.276,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s578_002": {
+  "start": 3.805,
+  "end": 6.585,
+  "onsets": [],
+  "text": "He's got one job, and it's holding the rings.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.051,
+    4.176
+   ],
+   [
+    "got",
+    4.226,
+    4.426
+   ],
+   [
+    "one",
+    4.476,
+    4.651
+   ],
+   [
+    "job,",
+    4.701,
+    5.176
+   ],
+   [
+    "and",
+    5.226,
+    5.301
+   ],
+   [
+    "it's",
+    5.326,
+    5.401
+   ],
+   [
+    "holding",
+    5.451,
+    5.776
+   ],
+   [
+    "the",
+    5.801,
+    5.851
+   ],
+   [
+    "rings.",
+    5.901,
+    6.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s578_003": {
+  "start": 6.585,
+  "end": 9.065,
+  "onsets": [],
+  "text": "He holds his breath, and he turns the color of a plum.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.651,
+    6.726
+   ],
+   [
+    "holds",
+    6.776,
+    7.076
+   ],
+   [
+    "his",
+    7.101,
+    7.226
+   ],
+   [
+    "breath,",
+    7.301,
+    7.601
+   ],
+   [
+    "and",
+    7.651,
+    7.726
+   ],
+   [
+    "he",
+    7.751,
+    7.826
+   ],
+   [
+    "turns",
+    7.876,
+    8.176
+   ],
+   [
+    "the",
+    8.201,
+    8.251
+   ],
+   [
+    "color",
+    8.301,
+    8.551
+   ],
+   [
+    "of",
+    8.626,
+    8.651
+   ],
+   [
+    "a",
+    8.651,
+    8.776
+   ],
+   [
+    "plum.",
+    8.776,
+    9.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s578_004": {
+  "start": 9.065,
+  "end": 11.685,
+  "onsets": [],
+  "text": "The whole yard goes quiet, and he hiccups.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.451,
+    9.501
+   ],
+   [
+    "whole",
+    9.551,
+    9.776
+   ],
+   [
+    "yard",
+    9.826,
+    10.101
+   ],
+   [
+    "goes",
+    10.151,
+    10.351
+   ],
+   [
+    "quiet,",
+    10.426,
+    10.826
+   ],
+   [
+    "and",
+    10.876,
+    10.951
+   ],
+   [
+    "he",
+    10.976,
+    11.051
+   ],
+   [
+    "hiccups.",
+    11.101,
+    11.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s578_005": {
+  "start": 11.685,
+  "end": 15.545,
+  "onsets": [],
+  "text": "The rings fly off the pillow and bounce off a bald man's head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.976,
+    12.051
+   ],
+   [
+    "rings",
+    12.101,
+    12.376
+   ],
+   [
+    "fly",
+    12.451,
+    12.701
+   ],
+   [
+    "off",
+    12.726,
+    12.876
+   ],
+   [
+    "the",
+    12.901,
+    12.951
+   ],
+   [
+    "pillow",
+    13.001,
+    13.351
+   ],
+   [
+    "and",
+    13.401,
+    13.476
+   ],
+   [
+    "bounce",
+    13.526,
+    13.826
+   ],
+   [
+    "off",
+    13.876,
+    14.051
+   ],
+   [
+    "a",
+    14.076,
+    14.126
+   ],
+   [
+    "bald",
+    14.201,
+    14.526
+   ],
+   [
+    "man's",
+    14.576,
+    14.876
+   ],
+   [
+    "head.",
+    14.926,
+    15.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s578_006": {
+  "start": 15.545,
+  "end": 18.395,
+  "onsets": [],
+  "text": "They land in the cake, and it's four feet tall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    15.845,
+    15.995
+   ],
+   [
+    "land",
+    16.045,
+    16.295
+   ],
+   [
+    "in",
+    16.32,
+    16.42
+   ],
+   [
+    "the",
+    16.42,
+    16.47
+   ],
+   [
+    "cake,",
+    16.545,
+    16.845
+   ],
+   [
+    "and",
+    16.895,
+    16.97
+   ],
+   [
+    "it's",
+    16.995,
+    17.12
+   ],
+   [
+    "four",
+    17.195,
+    17.445
+   ],
+   [
+    "feet",
+    17.52,
+    17.66
+   ],
+   [
+    "tall.",
+    17.795,
+    18.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s578_007": {
+  "start": 18.395,
+  "end": 21.385,
+  "onsets": [],
+  "text": "So everybody at the wedding has to eat until they find them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    18.495,
+    18.62
+   ],
+   [
+    "everybody",
+    18.695,
+    19.245
+   ],
+   [
+    "at",
+    19.295,
+    19.345
+   ],
+   [
+    "the",
+    19.37,
+    19.445
+   ],
+   [
+    "wedding",
+    19.52,
+    19.82
+   ],
+   [
+    "has",
+    19.87,
+    20.01
+   ],
+   [
+    "to",
+    20.07,
+    20.145
+   ],
+   [
+    "eat",
+    20.22,
+    20.42
+   ],
+   [
+    "until",
+    20.47,
+    20.67
+   ],
+   [
+    "they",
+    20.695,
+    20.795
+   ],
+   [
+    "find",
+    20.87,
+    21.145
+   ],
+   [
+    "them.",
+    21.17,
+    21.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s578_008": {
+  "start": 21.385,
+  "end": 24.035,
+  "onsets": [],
+  "text": "The bride finds hers in slice number nine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.795,
+    21.845
+   ],
+   [
+    "bride",
+    21.895,
+    22.22
+   ],
+   [
+    "finds",
+    22.295,
+    22.62
+   ],
+   [
+    "hers",
+    22.645,
+    22.82
+   ],
+   [
+    "in",
+    22.87,
+    22.97
+   ],
+   [
+    "slice",
+    23.045,
+    23.345
+   ],
+   [
+    "number",
+    23.395,
+    23.62
+   ],
+   [
+    "nine.",
+    23.67,
+    24.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s578_009": {
+  "start": 24.035,
+  "end": 27.75,
+  "onsets": [],
+  "text": "The groom bites down on his, and spits out a ring and a tooth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.42,
+    24.47
+   ],
+   [
+    "groom",
+    24.52,
+    24.795
+   ],
+   [
+    "bites",
+    24.845,
+    25.12
+   ],
+   [
+    "down",
+    25.17,
+    25.42
+   ],
+   [
+    "on",
+    25.445,
+    25.595
+   ],
+   [
+    "his,",
+    25.645,
+    25.92
+   ],
+   [
+    "and",
+    25.97,
+    26.045
+   ],
+   [
+    "spits",
+    26.12,
+    26.395
+   ],
+   [
+    "out",
+    26.42,
+    26.545
+   ],
+   [
+    "a",
+    26.57,
+    26.62
+   ],
+   [
+    "ring",
+    26.695,
+    26.995
+   ],
+   [
+    "and",
+    27.045,
+    27.12
+   ],
+   [
+    "a",
+    27.145,
+    27.195
+   ],
+   [
+    "tooth.",
+    27.27,
+    27.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
