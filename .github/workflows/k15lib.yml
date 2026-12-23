@@ -2,7 +2,7 @@ name: k15lib
 run-name: k15lib ${{ inputs.tag }}
 # K15 (2026-12-22): = k13.yml, but the whole clip is finished in the cloud: Blender -> pack (crop, region maps, collar) -> checks -> painted check sheets -> AES-256 package on the release
 # k15-clips (one <clip>_k13.tar.enc per clip, session key wrapped by the K8_MX_KEY secret, never in the open). The PC only downloads finished packages + small sheets (encrypted artifact).
-#   gh workflow run k15lib.yml -R yaruch-beep/pb-render -f matrix='["g_laugh_34"]' -f tag=w1        (a test: -f args="body=k13 only=0_10_20" = those frames only, sheets, no release)
+#   gh workflow run k15lib.yml -R quietdesk-dev/pb-render -f matrix='["g_laugh_34"]' -f tag=w1        (a test: -f args="body=k13 only=0_10_20" = those frames only, sheets, no release)
 on:
   workflow_dispatch:
     inputs:
