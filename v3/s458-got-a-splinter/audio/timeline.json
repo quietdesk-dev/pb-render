@@ -1,0 +1,647 @@
+{
+ "s458_001": {
+  "start": 0.0,
+  "end": 3.775,
+  "onsets": [],
+  "text": "This girl got a splinter, and her family hit the floor. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "got",
+    0.526,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.726
+   ],
+   [
+    "splinter,",
+    0.776,
+    1.176
+   ],
+   [
+    "and",
+    1.226,
+    1.301
+   ],
+   [
+    "her",
+    1.326,
+    1.401
+   ],
+   [
+    "family",
+    1.476,
+    1.851
+   ],
+   [
+    "hit",
+    1.901,
+    2.0
+   ],
+   [
+    "the",
+    2.101,
+    2.151
+   ],
+   [
+    "floor.",
+    2.226,
+    2.59
+   ],
+   [
+    "Here's",
+    2.876,
+    3.101
+   ],
+   [
+    "what",
+    3.151,
+    3.276
+   ],
+   [
+    "happened.",
+    3.326,
+    3.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s458_002": {
+  "start": 3.775,
+  "end": 7.135,
+  "onsets": [],
+  "text": "A tiny piece of wood from the porch goes in her finger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    4.116,
+    4.276
+   ],
+   [
+    "tiny",
+    4.276,
+    4.626
+   ],
+   [
+    "piece",
+    4.701,
+    4.926
+   ],
+   [
+    "of",
+    4.951,
+    5.026
+   ],
+   [
+    "wood",
+    5.101,
+    5.301
+   ],
+   [
+    "from",
+    5.351,
+    5.501
+   ],
+   [
+    "the",
+    5.501,
+    5.551
+   ],
+   [
+    "porch",
+    5.601,
+    5.94
+   ],
+   [
+    "goes",
+    6.001,
+    6.251
+   ],
+   [
+    "in",
+    6.301,
+    6.351
+   ],
+   [
+    "her",
+    6.376,
+    6.451
+   ],
+   [
+    "finger.",
+    6.526,
+    6.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s458_003": {
+  "start": 7.135,
+  "end": 9.615,
+  "onsets": [],
+  "text": "Her mom comes back with a whole toolbox.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    7.201,
+    7.301
+   ],
+   [
+    "mom",
+    7.351,
+    7.676
+   ],
+   [
+    "comes",
+    7.726,
+    7.951
+   ],
+   [
+    "back",
+    8.001,
+    8.226
+   ],
+   [
+    "with",
+    8.251,
+    8.326
+   ],
+   [
+    "a",
+    8.351,
+    8.376
+   ],
+   [
+    "whole",
+    8.426,
+    8.66
+   ],
+   [
+    "toolbox.",
+    8.751,
+    9.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s458_004": {
+  "start": 9.615,
+  "end": 11.985,
+  "onsets": [],
+  "text": "Her mom pokes it, and a drop of blood comes out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    9.676,
+    9.751
+   ],
+   [
+    "mom",
+    9.801,
+    10.076
+   ],
+   [
+    "pokes",
+    10.126,
+    10.426
+   ],
+   [
+    "it,",
+    10.476,
+    10.551
+   ],
+   [
+    "and",
+    10.601,
+    10.676
+   ],
+   [
+    "a",
+    10.701,
+    10.726
+   ],
+   [
+    "drop",
+    10.776,
+    11.076
+   ],
+   [
+    "of",
+    11.101,
+    11.176
+   ],
+   [
+    "blood",
+    11.251,
+    11.47
+   ],
+   [
+    "comes",
+    11.526,
+    11.751
+   ],
+   [
+    "out.",
+    11.801,
+    11.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s458_005": {
+  "start": 11.985,
+  "end": 15.605,
+  "onsets": [],
+  "text": "Some people faint when they see blood, and her mom's one of them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Some",
+    12.451,
+    12.626
+   ],
+   [
+    "people",
+    12.676,
+    12.976
+   ],
+   [
+    "faint",
+    13.051,
+    13.301
+   ],
+   [
+    "when",
+    13.326,
+    13.401
+   ],
+   [
+    "they",
+    13.426,
+    13.526
+   ],
+   [
+    "see",
+    13.601,
+    13.801
+   ],
+   [
+    "blood,",
+    13.876,
+    14.201
+   ],
+   [
+    "and",
+    14.251,
+    14.326
+   ],
+   [
+    "her",
+    14.351,
+    14.426
+   ],
+   [
+    "mom's",
+    14.476,
+    14.851
+   ],
+   [
+    "one",
+    14.901,
+    15.001
+   ],
+   [
+    "of",
+    15.026,
+    15.101
+   ],
+   [
+    "them.",
+    15.126,
+    15.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s458_006": {
+  "start": 15.605,
+  "end": 19.555,
+  "onsets": [],
+  "text": "Her mom falls on her brother, who's carrying a giant pot of spaghetti.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.887,
+    15.987
+   ],
+   [
+    "mom",
+    16.062,
+    16.412
+   ],
+   [
+    "falls",
+    16.487,
+    16.787
+   ],
+   [
+    "on",
+    16.812,
+    16.912
+   ],
+   [
+    "her",
+    16.937,
+    17.012
+   ],
+   [
+    "brother,",
+    17.062,
+    17.362
+   ],
+   [
+    "who's",
+    17.412,
+    17.587
+   ],
+   [
+    "carrying",
+    17.662,
+    18.037
+   ],
+   [
+    "a",
+    18.087,
+    18.137
+   ],
+   [
+    "giant",
+    18.212,
+    18.57
+   ],
+   [
+    "pot",
+    18.637,
+    18.887
+   ],
+   [
+    "of",
+    18.912,
+    18.962
+   ],
+   [
+    "spaghetti.",
+    19.012,
+    19.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s458_007": {
+  "start": 19.555,
+  "end": 22.535,
+  "onsets": [],
+  "text": "The pot lands on his head, and he walks over the couch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.987,
+    20.037
+   ],
+   [
+    "pot",
+    20.112,
+    20.387
+   ],
+   [
+    "lands",
+    20.437,
+    20.712
+   ],
+   [
+    "on",
+    20.737,
+    20.837
+   ],
+   [
+    "his",
+    20.862,
+    20.987
+   ],
+   [
+    "head,",
+    21.037,
+    21.262
+   ],
+   [
+    "and",
+    21.312,
+    21.387
+   ],
+   [
+    "he",
+    21.412,
+    21.487
+   ],
+   [
+    "walks",
+    21.562,
+    21.812
+   ],
+   [
+    "over",
+    21.837,
+    21.962
+   ],
+   [
+    "the",
+    21.987,
+    22.037
+   ],
+   [
+    "couch.",
+    22.112,
+    22.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s458_008": {
+  "start": 22.535,
+  "end": 24.525,
+  "onsets": [],
+  "text": "The girl still has the splinter.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.887,
+    22.937
+   ],
+   [
+    "girl",
+    22.987,
+    23.237
+   ],
+   [
+    "still",
+    23.287,
+    23.512
+   ],
+   [
+    "has",
+    23.562,
+    23.762
+   ],
+   [
+    "the",
+    23.812,
+    23.862
+   ],
+   [
+    "splinter.",
+    23.912,
+    24.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s458_009": {
+  "start": 24.525,
+  "end": 28.06,
+  "onsets": [],
+  "text": "The dog licks the sauce off her finger, and the splinter comes out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.787,
+    24.862
+   ],
+   [
+    "dog",
+    24.912,
+    25.262
+   ],
+   [
+    "licks",
+    25.337,
+    25.537
+   ],
+   [
+    "the",
+    25.587,
+    25.662
+   ],
+   [
+    "sauce",
+    25.737,
+    26.037
+   ],
+   [
+    "off",
+    26.087,
+    26.237
+   ],
+   [
+    "her",
+    26.262,
+    26.337
+   ],
+   [
+    "finger,",
+    26.412,
+    26.762
+   ],
+   [
+    "and",
+    26.837,
+    26.912
+   ],
+   [
+    "the",
+    26.937,
+    26.987
+   ],
+   [
+    "splinter",
+    27.037,
+    27.387
+   ],
+   [
+    "comes",
+    27.437,
+    27.712
+   ],
+   [
+    "out.",
+    27.762,
+    27.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
