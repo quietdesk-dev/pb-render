@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s596_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy called a help line and missed his whole summer. Here's what happened.",
+  "file": "audio/s596_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s596_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A voice tells him he's number nine thousand in line.",
+  "file": "audio/s596_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s596_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's already waited an hour, so he won't hang up.",
+  "file": "audio/s596_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s596_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he takes the call to the beach, and the same little song plays.",
+  "file": "audio/s596_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s596_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes it to the barbecue, the shower, and his cousin's wedding.",
+  "file": "audio/s596_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s596_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In August, he's number two, and he puts on a clean shirt.",
+  "file": "audio/s596_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s596_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a person picks up and says, hello, how can I help you?",
+  "file": "audio/s596_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s596_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He opens his mouth, and his battery dies.",
+  "file": "audio/s596_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s596_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At his wedding, the band plays the hold music, and he starts to cry.",
+  "file": "audio/s596_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

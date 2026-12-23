@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s536_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl held up a concert sign and lost her house. Here's why.",
+  "file": "audio/s536_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s536_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She made it out of an old for sale sign from the neighbor's trash.",
+  "file": "audio/s536_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s536_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the clean side, she writes, sing to me, and her address.",
+  "file": "audio/s536_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s536_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the lights come on, and she's holding it backward.",
+  "file": "audio/s536_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s536_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The singer reads it, points at her, and yells, sold!",
+  "file": "audio/s536_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s536_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She screams, because she thinks he likes her sign.",
+  "file": "audio/s536_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s536_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Monday, a man in a suit gives her mom a big check.",
+  "file": "audio/s536_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s536_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By noon, they're living in a tent across the street.",
+  "file": "audio/s536_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s536_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The singer has her room now, and he loves the bunk bed.",
+  "file": "audio/s536_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

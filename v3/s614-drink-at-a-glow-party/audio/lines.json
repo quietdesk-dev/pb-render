@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s614_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy spilled his drink and started glowing. Here's why.",
+  "file": "audio/s614_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s614_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the school dance, and they've got those purple lights on.",
+  "file": "audio/s614_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s614_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs a tonic water, somebody bumps him, and it goes everywhere.",
+  "file": "audio/s614_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s614_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Something in tonic water glows blue under those lights.",
+  "file": "audio/s614_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s614_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So his shirt, his face and his tongue all light up.",
+  "file": "audio/s614_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s614_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He asks a girl to dance, and all she sees is a glowing mouth.",
+  "file": "audio/s614_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s614_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She screams ghost, and the whole gym's empty in ten seconds.",
+  "file": "audio/s614_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s614_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His blue footprints go all the way to the snack table.",
+  "file": "audio/s614_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s614_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's dancing alone now, and the DJ's hiding under the table.",
+  "file": "audio/s614_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

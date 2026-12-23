@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s544_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a sip of milk and cleared the whole bus. Here's what happened.",
+  "file": "audio/s544_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s544_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's thirsty, and there's a milk carton in his bag.",
+  "file": "audio/s544_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s544_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's been in there since last week, under his gym shoes.",
+  "file": "audio/s544_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s544_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs made acid in it, so the milk turned into lumps.",
+  "file": "audio/s544_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s544_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes a giant gulp, and something chews back.",
+  "file": "audio/s544_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s544_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the bus hits a bump, and the first three rows get it.",
+  "file": "audio/s544_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s544_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A kid throws up, then the kid next to him, then all of them.",
+  "file": "audio/s544_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s544_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it stops, and the whole bus gets out.",
+  "file": "audio/s544_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s544_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver finishes the route in a swim mask.",
+  "file": "audio/s544_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s598_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl tried on a helmet and wore it to the ER. Here's why.",
+  "file": "audio/s598_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s598_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The museum has a real knight helmet that you can try on.",
+  "file": "audio/s598_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s598_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It slides on easy, but her ears fold up when she pulls.",
+  "file": "audio/s598_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s598_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother pulls, a guard pulls, and even a nun pulls.",
+  "file": "audio/s598_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s598_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They try butter from the cafe, and now she's a shiny knight.",
+  "file": "audio/s598_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s598_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The visor falls shut, and she walks into a glass case.",
+  "file": "audio/s598_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s598_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's no taxi that wants her, so she takes the bus.",
+  "file": "audio/s598_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s598_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the bus, a little boy stares at her.",
+  "file": "audio/s598_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s598_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he gets down on one knee and hands her a stick.",
+  "file": "audio/s598_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

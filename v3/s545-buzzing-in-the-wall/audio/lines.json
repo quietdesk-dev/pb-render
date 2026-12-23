@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s545_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl heard a noise in her wall and moved out. Here's why.",
+  "file": "audio/s545_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s545_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a soft humming, right behind her pillow.",
+  "file": "audio/s545_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s545_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad says it's the pipes.",
+  "file": "audio/s545_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s545_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A month later, a brown stain runs down the paint.",
+  "file": "audio/s545_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s545_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She touches it, and it's sticky. She licks her finger. It's honey.",
+  "file": "audio/s545_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s545_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In one real house, there were a hundred and twenty thousand bees in the ceiling.",
+  "file": "audio/s545_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s545_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The beekeeper knocks on the wall, and the wall buzzes back.",
+  "file": "audio/s545_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s545_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He opens it up, and even he takes a step back.",
+  "file": "audio/s545_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s545_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She eats breakfast on the lawn. The honey's really good on toast.",
+  "file": "audio/s545_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

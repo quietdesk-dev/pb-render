@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s766_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy rented a tux and got engaged by accident. Here's what happened.",
+  "file": "audio/s766_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s766_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's for prom, and there's something small in the pocket.",
+  "file": "audio/s766_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s766_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The last guy who wore it had big plans, and he forgot them in there.",
+  "file": "audio/s766_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s766_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the dance floor, he spins around, and a ring flies out.",
+  "file": "audio/s766_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s766_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he gets down on one knee to pick it up.",
+  "file": "audio/s766_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s766_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The music stops.",
+  "file": "audio/s766_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s766_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad's a chaperone, and he's already crying.",
+  "file": "audio/s766_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s766_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says, we met on Tuesday, but okay.",
+  "file": "audio/s766_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s766_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the ring's owner runs in, and there are two guys down on one knee.",
+  "file": "audio/s766_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

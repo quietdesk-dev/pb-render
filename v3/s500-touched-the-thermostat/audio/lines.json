@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s500_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy touched the thermostat and got kicked out of the house. Here's why.",
+  "file": "audio/s500_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s500_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In his house, only dad touches the thermostat.",
+  "file": "audio/s500_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s500_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But dad's at work, and he's cold, so he turns it up to ninety.",
+  "file": "audio/s500_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s500_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he gets under a blanket and falls asleep.",
+  "file": "audio/s500_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s500_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The candles bend over, and the chocolate bunny turns into a puddle.",
+  "file": "audio/s500_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s500_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Across town, his dad stops in the middle of a meeting.",
+  "file": "audio/s500_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s500_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sniffs the air. Somebody touched it.",
+  "file": "audio/s500_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s500_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drives home, and the guy spends the night on the porch.",
+  "file": "audio/s500_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s500_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a padlock on the thermostat, and the dog sleeps under it on guard.",
+  "file": "audio/s500_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s603_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took the hotel stairs and couldn't get back in. Here's what happened.",
+  "file": "audio/s603_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s603_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's coming from the pool, and the elevator's taking forever.",
+  "file": "audio/s603_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s603_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he takes the stairs, and the door locks behind him.",
+  "file": "audio/s603_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s603_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every floor has a door, and every door's locked.",
+  "file": "audio/s603_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s603_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes all the way down, past the kitchen and the garbage cans.",
+  "file": "audio/s603_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s603_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the very bottom, there's one last door, and it opens.",
+  "file": "audio/s603_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s603_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a movie premiere, and a hundred cameras flash.",
+  "file": "audio/s603_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s603_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody screams, because they think he's somebody.",
+  "file": "audio/s603_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s603_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A lady with a microphone asks him who made his robe.",
+  "file": "audio/s603_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

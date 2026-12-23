@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s733_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a towel from her hotel and couldn't get away. Here's why.",
+  "file": "audio/s733_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s733_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the softest towel in the world, and they've got a thousand.",
+  "file": "audio/s733_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s733_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the bus stop, there's the hotel manager, smiling.",
+  "file": "audio/s733_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s733_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some hotels sew a tiny tracking chip into their towels.",
+  "file": "audio/s733_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s733_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She takes a taxi, and he's at the next light on a bicycle.",
+  "file": "audio/s733_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s733_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets on her plane, and he brings her the peanuts.",
+  "file": "audio/s733_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s733_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, she throws the towel out of her window.",
+  "file": "audio/s733_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s733_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It doesn't hit the ground.",
+  "file": "audio/s733_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s733_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When she goes downstairs, he's in her kitchen, folding it into a swan.",
+  "file": "audio/s733_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

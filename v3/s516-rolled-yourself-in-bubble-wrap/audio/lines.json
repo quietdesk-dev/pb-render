@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s516_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy played with bubble wrap and got shipped away. Here's what happened.",
+  "file": "audio/s516_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s516_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a giant roll at his mom's office, so he rolls himself up.",
+  "file": "audio/s516_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s516_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he can't move his arms or bend his knees.",
+  "file": "audio/s516_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s516_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hops one time too many and falls into an open box.",
+  "file": "audio/s516_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s516_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man with headphones on tapes it shut.",
+  "file": "audio/s516_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s516_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes down a slide, onto a truck, and up into a plane.",
+  "file": "audio/s516_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s516_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every time he yells, all anybody hears is a pop.",
+  "file": "audio/s516_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s516_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, his mom gets a message, your package has shipped.",
+  "file": "audio/s516_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s516_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On a stranger's porch, a kid shakes him to guess what's inside.",
+  "file": "audio/s516_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

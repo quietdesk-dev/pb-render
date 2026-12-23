@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s554_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy made instant noodles and ended up in the ER. Here's what happened.",
+  "file": "audio/s554_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s554_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pours boiling water in a tall foam cup.",
+  "file": "audio/s554_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s554_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Those cups are tall and skinny, so they fall over easily.",
+  "file": "audio/s554_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s554_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sets it on the couch, and his dog jumps up.",
+  "file": "audio/s554_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s554_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Boiling soup goes all over his legs.",
+  "file": "audio/s554_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s554_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The noodles are the worst part. They stick to him and stay hot.",
+  "file": "audio/s554_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s554_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom runs cool water on his legs and drives him in.",
+  "file": "audio/s554_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s554_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says he's her third noodle cup this week.",
+  "file": "audio/s554_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s554_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he eats his noodles in an empty bathtub.",
+  "file": "audio/s554_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

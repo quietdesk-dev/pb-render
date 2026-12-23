@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s812_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl hit a golf ball, and something threw it back. Here's what happened.",
+  "file": "audio/s812_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s812_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hits her ball into the tunnel, and it comes right back out.",
+  "file": "audio/s812_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s812_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hits it again, and it comes back faster.",
+  "file": "audio/s812_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s812_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The third time, two balls come out.",
+  "file": "audio/s812_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s812_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She looks inside, and two eyes are looking at her.",
+  "file": "audio/s812_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s812_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a raccoon, and it's sitting on a mountain of golf balls.",
+  "file": "audio/s812_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s812_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Raccoons use both front paws together, almost like two hands.",
+  "file": "audio/s812_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s812_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It rolls one more ball, and it goes right in the hole.",
+  "file": "audio/s812_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s812_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The raccoon finishes the course two shots ahead of her.",
+  "file": "audio/s812_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

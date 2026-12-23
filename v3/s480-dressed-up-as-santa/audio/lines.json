@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s480_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy played Santa, and they took the house apart. Here's why.",
+  "file": "audio/s480_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s480_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His little cousins want to see Santa come out of the fireplace.",
+  "file": "audio/s480_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s480_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he puts on the suit and climbs into the chimney.",
+  "file": "audio/s480_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s480_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's wide at the top, and halfway down, it gets narrow.",
+  "file": "audio/s480_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s480_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stops. His arms are stuck over his head.",
+  "file": "audio/s480_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s480_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Downstairs, two black boots kick around above the fireplace.",
+  "file": "audio/s480_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s480_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The kids cheer, and then they try pulling on his feet.",
+  "file": "audio/s480_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s480_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A crew breaks through the living room wall, one brick at a time.",
+  "file": "audio/s480_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s480_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next year, the kids leave out milk, cookies, and a plunger.",
+  "file": "audio/s480_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

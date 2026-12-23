@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s560_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy called his mom by her first name and lost everything. Here's what happened.",
+  "file": "audio/s560_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s560_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, thanks, Linda. The whole kitchen goes quiet.",
+  "file": "audio/s560_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s560_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She doesn't yell. She smiles, and that's worse.",
+  "file": "audio/s560_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s560_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At dinner, there's a bill next to his plate.",
+  "file": "audio/s560_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s560_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His clean laundry comes back in a plastic bag with a price tag.",
+  "file": "audio/s560_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s560_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His key doesn't work, and a sign says checkout's at eleven.",
+  "file": "audio/s560_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s560_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets on his knees and begs her.",
+  "file": "audio/s560_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s560_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says she'll have to ask her manager.",
+  "file": "audio/s560_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s560_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On his birthday, she gives him a firm handshake.",
+  "file": "audio/s560_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

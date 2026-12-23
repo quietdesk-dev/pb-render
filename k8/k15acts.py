@@ -369,7 +369,7 @@ PRE['rake'] = pre_rake
 
 def a_rake():
     p = X.rp; T = X.Tp; rotw('spine05', X.Lf, 4); rotw('spine03', X.Lf, 9 + 5 * p); rotw('spine01', X.Lf, 4); UPD(); G = X.root_w + X.F * (1.28 + 0.15 * p); G.z = 0.0; d = (X.F * 0.62 - UP * 0.785).normalized(); n = (X.F * 0.785 + UP * 0.62).normalized()
-    for s, sx, l in (('R', -1, 1.13), ('L', 1, 1.58)):
+    for s, sx, l in (('R', -1, 0.98), ('L', 1, 1.34)):
         ik(s, palm_to_wrist(G - d * l - X.Lf * 0.02, n, 0.07), 1.0, n, -X.Lf * sx, pole=wb(f'upperarm01.{s}') - UP * 0.45 + X.Lf * sx * 0.25 - X.F * 0.25); fing(s, base=88, perf={1: -40}, live=0.5)
     act([(-9, G)], w_head=0.45, blinks=(0.4 * T,), tilt=0.8)
 

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s477_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dropped some chips on a hike and started a parade. Here's what happened.",
+  "file": "audio/s477_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s477_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's scared of getting lost, so he drops a chip every few steps.",
+  "file": "audio/s477_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s477_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A raccoon eats the first one and follows him.",
+  "file": "audio/s477_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s477_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then its brother shows up, and then the whole family.",
+  "file": "audio/s477_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s477_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks faster, and they all walk faster.",
+  "file": "audio/s477_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s477_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When animals get people food, they stop being shy.",
+  "file": "audio/s477_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s477_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs, he drops the whole bag, and they still don't stop.",
+  "file": "audio/s477_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s477_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now they're passing the bag around like it's movie night.",
+  "file": "audio/s477_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s477_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the end of the line, there's a park ranger, eating a chip.",
+  "file": "audio/s477_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
