@@ -1,0 +1,18 @@
+{
+ "stub": "s507-sandcastle-tower",
+ "mode": "plain",
+ "phonemes": 605,
+ "batches": [
+  [
+   285,
+   319
+  ]
+ ],
+ "take_s": 32.263,
+ "words": 107,
+ "words_per_s": 3.32,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.35,
+ "problems": []
+}

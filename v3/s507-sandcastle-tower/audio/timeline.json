@@ -1,0 +1,672 @@
+{
+ "s507_001": {
+  "start": 0.0,
+  "end": 4.275,
+  "onsets": [],
+  "text": "This girl built a sandcastle, and the whole beach got evacuated. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "built",
+    0.526,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.751
+   ],
+   [
+    "sandcastle,",
+    0.826,
+    1.426
+   ],
+   [
+    "and",
+    1.476,
+    1.551
+   ],
+   [
+    "the",
+    1.576,
+    1.626
+   ],
+   [
+    "whole",
+    1.676,
+    1.926
+   ],
+   [
+    "beach",
+    2.001,
+    2.27
+   ],
+   [
+    "got",
+    2.326,
+    2.476
+   ],
+   [
+    "evacuated.",
+    2.526,
+    3.18
+   ],
+   [
+    "Here's",
+    3.526,
+    3.801
+   ],
+   [
+    "why.",
+    3.876,
+    4.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s507_002": {
+  "start": 4.275,
+  "end": 7.585,
+  "onsets": [],
+  "text": "Her sandcastle's almost done, and it needs a tall tower.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    4.626,
+    4.701
+   ],
+   [
+    "sandcastle's",
+    4.776,
+    5.401
+   ],
+   [
+    "almost",
+    5.451,
+    5.801
+   ],
+   [
+    "done,",
+    5.876,
+    6.176
+   ],
+   [
+    "and",
+    6.251,
+    6.326
+   ],
+   [
+    "it",
+    6.351,
+    6.401
+   ],
+   [
+    "needs",
+    6.451,
+    6.676
+   ],
+   [
+    "a",
+    6.701,
+    6.751
+   ],
+   [
+    "tall",
+    6.826,
+    7.09
+   ],
+   [
+    "tower.",
+    7.176,
+    7.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s507_003": {
+  "start": 7.585,
+  "end": 11.265,
+  "onsets": [],
+  "text": "She digs up a rusty metal tube and sticks it right on top.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    8.051,
+    8.126
+   ],
+   [
+    "digs",
+    8.201,
+    8.401
+   ],
+   [
+    "up",
+    8.426,
+    8.576
+   ],
+   [
+    "a",
+    8.626,
+    8.676
+   ],
+   [
+    "rusty",
+    8.751,
+    9.076
+   ],
+   [
+    "metal",
+    9.126,
+    9.36
+   ],
+   [
+    "tube",
+    9.451,
+    9.751
+   ],
+   [
+    "and",
+    9.776,
+    9.851
+   ],
+   [
+    "sticks",
+    9.901,
+    10.151
+   ],
+   [
+    "it",
+    10.201,
+    10.301
+   ],
+   [
+    "right",
+    10.376,
+    10.576
+   ],
+   [
+    "on",
+    10.601,
+    10.751
+   ],
+   [
+    "top.",
+    10.801,
+    11.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s507_004": {
+  "start": 11.265,
+  "end": 15.245,
+  "onsets": [],
+  "text": "An old man walks by, looks at the tower, and drops his ice cream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    11.576,
+    11.626
+   ],
+   [
+    "old",
+    11.676,
+    11.901
+   ],
+   [
+    "man",
+    11.951,
+    12.176
+   ],
+   [
+    "walks",
+    12.226,
+    12.49
+   ],
+   [
+    "by,",
+    12.551,
+    12.826
+   ],
+   [
+    "looks",
+    12.926,
+    13.101
+   ],
+   [
+    "at",
+    13.126,
+    13.176
+   ],
+   [
+    "the",
+    13.201,
+    13.251
+   ],
+   [
+    "tower,",
+    13.326,
+    13.676
+   ],
+   [
+    "and",
+    13.726,
+    13.801
+   ],
+   [
+    "drops",
+    13.851,
+    14.151
+   ],
+   [
+    "his",
+    14.176,
+    14.276
+   ],
+   [
+    "ice",
+    14.326,
+    14.526
+   ],
+   [
+    "cream.",
+    14.576,
+    14.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s507_005": {
+  "start": 15.245,
+  "end": 18.435,
+  "onsets": [],
+  "text": "He was in the army, and he knows a bomb when he sees one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.5,
+    15.575
+   ],
+   [
+    "was",
+    15.6,
+    15.7
+   ],
+   [
+    "in",
+    15.75,
+    15.85
+   ],
+   [
+    "the",
+    15.85,
+    15.9
+   ],
+   [
+    "army,",
+    16.025,
+    16.375
+   ],
+   [
+    "and",
+    16.425,
+    16.5
+   ],
+   [
+    "he",
+    16.525,
+    16.6
+   ],
+   [
+    "knows",
+    16.65,
+    16.85
+   ],
+   [
+    "a",
+    16.85,
+    17.0
+   ],
+   [
+    "bomb",
+    17.0,
+    17.325
+   ],
+   [
+    "when",
+    17.35,
+    17.425
+   ],
+   [
+    "he",
+    17.45,
+    17.525
+   ],
+   [
+    "sees",
+    17.6,
+    17.85
+   ],
+   [
+    "one.",
+    17.9,
+    18.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s507_006": {
+  "start": 18.435,
+  "end": 20.965,
+  "onsets": [],
+  "text": "Old bombs still show up on American beaches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Old",
+    18.525,
+    18.75
+   ],
+   [
+    "bombs",
+    18.8,
+    19.175
+   ],
+   [
+    "still",
+    19.225,
+    19.45
+   ],
+   [
+    "show",
+    19.525,
+    19.7
+   ],
+   [
+    "up",
+    19.725,
+    19.85
+   ],
+   [
+    "on",
+    19.875,
+    19.975
+   ],
+   [
+    "American",
+    20.0,
+    20.45
+   ],
+   [
+    "beaches.",
+    20.5,
+    20.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s507_007": {
+  "start": 20.965,
+  "end": 24.595,
+  "onsets": [],
+  "text": "Police move everyone back, as far as three football fields.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Police",
+    21.35,
+    21.7
+   ],
+   [
+    "move",
+    21.775,
+    22.0
+   ],
+   [
+    "everyone",
+    22.05,
+    22.475
+   ],
+   [
+    "back,",
+    22.525,
+    22.825
+   ],
+   [
+    "as",
+    22.875,
+    22.975
+   ],
+   [
+    "far",
+    23.05,
+    23.225
+   ],
+   [
+    "as",
+    23.25,
+    23.35
+   ],
+   [
+    "three",
+    23.425,
+    23.65
+   ],
+   [
+    "football",
+    23.725,
+    24.075
+   ],
+   [
+    "fields.",
+    24.15,
+    24.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s507_008": {
+  "start": 24.595,
+  "end": 28.205,
+  "onsets": [],
+  "text": "A man in a giant green suit walks up to it, really slowly.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    25.0,
+    25.05
+   ],
+   [
+    "man",
+    25.1,
+    25.375
+   ],
+   [
+    "in",
+    25.4,
+    25.45
+   ],
+   [
+    "a",
+    25.475,
+    25.5
+   ],
+   [
+    "giant",
+    25.55,
+    25.925
+   ],
+   [
+    "green",
+    25.975,
+    26.25
+   ],
+   [
+    "suit",
+    26.325,
+    26.575
+   ],
+   [
+    "walks",
+    26.625,
+    26.85
+   ],
+   [
+    "up",
+    26.875,
+    27.025
+   ],
+   [
+    "to",
+    27.075,
+    27.175
+   ],
+   [
+    "it,",
+    27.225,
+    27.325
+   ],
+   [
+    "really",
+    27.4,
+    27.65
+   ],
+   [
+    "slowly.",
+    27.725,
+    28.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s507_009": {
+  "start": 28.205,
+  "end": 32.15,
+  "onsets": [],
+  "text": "They blow it up, the smoke clears, and the sandcastle's still standing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    28.575,
+    28.675
+   ],
+   [
+    "blow",
+    28.725,
+    28.925
+   ],
+   [
+    "it",
+    28.95,
+    29.0
+   ],
+   [
+    "up,",
+    29.05,
+    29.17
+   ],
+   [
+    "the",
+    29.35,
+    29.425
+   ],
+   [
+    "smoke",
+    29.5,
+    29.75
+   ],
+   [
+    "clears,",
+    29.9,
+    30.35
+   ],
+   [
+    "and",
+    30.425,
+    30.5
+   ],
+   [
+    "the",
+    30.525,
+    30.575
+   ],
+   [
+    "sandcastle's",
+    30.65,
+    31.25
+   ],
+   [
+    "still",
+    31.3,
+    31.525
+   ],
+   [
+    "standing.",
+    31.575,
+    32.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

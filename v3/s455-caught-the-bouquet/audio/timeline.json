@@ -1,0 +1,647 @@
+{
+ "s455_001": {
+  "start": 0.0,
+  "end": 4.055,
+  "onsets": [],
+  "text": "This girl caught the flowers at a wedding and got flattened. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.44
+   ],
+   [
+    "caught",
+    0.501,
+    0.64
+   ],
+   [
+    "the",
+    0.701,
+    0.751
+   ],
+   [
+    "flowers",
+    0.826,
+    1.251
+   ],
+   [
+    "at",
+    1.301,
+    1.326
+   ],
+   [
+    "a",
+    1.326,
+    1.476
+   ],
+   [
+    "wedding",
+    1.476,
+    1.801
+   ],
+   [
+    "and",
+    1.851,
+    1.926
+   ],
+   [
+    "got",
+    1.976,
+    2.176
+   ],
+   [
+    "flattened.",
+    2.251,
+    2.71
+   ],
+   [
+    "Here's",
+    3.051,
+    3.276
+   ],
+   [
+    "what",
+    3.326,
+    3.451
+   ],
+   [
+    "happened.",
+    3.501,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s455_002": {
+  "start": 4.055,
+  "end": 7.215,
+  "onsets": [],
+  "text": "She isn't even trying. She's at her table, eating bread.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.176,
+    4.251
+   ],
+   [
+    "isn't",
+    4.276,
+    4.426
+   ],
+   [
+    "even",
+    4.451,
+    4.676
+   ],
+   [
+    "trying.",
+    4.726,
+    5.19
+   ],
+   [
+    "She's",
+    5.551,
+    5.676
+   ],
+   [
+    "at",
+    5.726,
+    5.776
+   ],
+   [
+    "her",
+    5.801,
+    5.876
+   ],
+   [
+    "table,",
+    5.951,
+    6.32
+   ],
+   [
+    "eating",
+    6.426,
+    6.676
+   ],
+   [
+    "bread.",
+    6.751,
+    7.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s455_003": {
+  "start": 7.215,
+  "end": 10.715,
+  "onsets": [],
+  "text": "The bride turns around and throws the flowers way too hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.576,
+    7.626
+   ],
+   [
+    "bride",
+    7.676,
+    8.001
+   ],
+   [
+    "turns",
+    8.051,
+    8.326
+   ],
+   [
+    "around",
+    8.376,
+    8.726
+   ],
+   [
+    "and",
+    8.751,
+    8.826
+   ],
+   [
+    "throws",
+    8.901,
+    9.226
+   ],
+   [
+    "the",
+    9.276,
+    9.326
+   ],
+   [
+    "flowers",
+    9.401,
+    9.851
+   ],
+   [
+    "way",
+    9.901,
+    10.076
+   ],
+   [
+    "too",
+    10.151,
+    10.326
+   ],
+   [
+    "hard.",
+    10.376,
+    10.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s455_004": {
+  "start": 10.715,
+  "end": 14.235,
+  "onsets": [],
+  "text": "They fly over all the other women and land on her plate.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    11.001,
+    11.101
+   ],
+   [
+    "fly",
+    11.176,
+    11.501
+   ],
+   [
+    "over",
+    11.526,
+    11.726
+   ],
+   [
+    "all",
+    11.801,
+    12.001
+   ],
+   [
+    "the",
+    12.026,
+    12.126
+   ],
+   [
+    "other",
+    12.176,
+    12.376
+   ],
+   [
+    "women",
+    12.426,
+    12.701
+   ],
+   [
+    "and",
+    12.751,
+    12.826
+   ],
+   [
+    "land",
+    12.876,
+    13.201
+   ],
+   [
+    "on",
+    13.226,
+    13.301
+   ],
+   [
+    "her",
+    13.326,
+    13.401
+   ],
+   [
+    "plate.",
+    13.476,
+    13.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s455_005": {
+  "start": 14.235,
+  "end": 17.185,
+  "onsets": [],
+  "text": "Thirty women in high heels turn around and look at her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Thirty",
+    14.59,
+    14.84
+   ],
+   [
+    "women",
+    14.89,
+    15.14
+   ],
+   [
+    "in",
+    15.19,
+    15.265
+   ],
+   [
+    "high",
+    15.315,
+    15.565
+   ],
+   [
+    "heels",
+    15.615,
+    15.965
+   ],
+   [
+    "turn",
+    16.04,
+    16.265
+   ],
+   [
+    "around",
+    16.315,
+    16.64
+   ],
+   [
+    "and",
+    16.665,
+    16.74
+   ],
+   [
+    "look",
+    16.79,
+    16.94
+   ],
+   [
+    "at",
+    16.99,
+    17.04
+   ],
+   [
+    "her.",
+    17.065,
+    17.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s455_006": {
+  "start": 17.185,
+  "end": 19.965,
+  "onsets": [],
+  "text": "They all run at once, and the table goes over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    17.54,
+    17.665
+   ],
+   [
+    "all",
+    17.715,
+    17.915
+   ],
+   [
+    "run",
+    17.965,
+    18.115
+   ],
+   [
+    "at",
+    18.215,
+    18.29
+   ],
+   [
+    "once,",
+    18.29,
+    18.59
+   ],
+   [
+    "and",
+    18.64,
+    18.715
+   ],
+   [
+    "the",
+    18.74,
+    18.79
+   ],
+   [
+    "table",
+    18.84,
+    19.19
+   ],
+   [
+    "goes",
+    19.24,
+    19.49
+   ],
+   [
+    "over.",
+    19.54,
+    19.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s455_007": {
+  "start": 19.965,
+  "end": 22.705,
+  "onsets": [],
+  "text": "She's at the bottom, still holding her bread.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    20.24,
+    20.365
+   ],
+   [
+    "at",
+    20.415,
+    20.465
+   ],
+   [
+    "the",
+    20.49,
+    20.54
+   ],
+   [
+    "bottom,",
+    20.59,
+    21.04
+   ],
+   [
+    "still",
+    21.14,
+    21.365
+   ],
+   [
+    "holding",
+    21.415,
+    21.765
+   ],
+   [
+    "her",
+    21.79,
+    21.89
+   ],
+   [
+    "bread.",
+    21.965,
+    22.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s455_008": {
+  "start": 22.705,
+  "end": 25.605,
+  "onsets": [],
+  "text": "Two waiters pull her out with a black eye and one shoe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    22.765,
+    22.94
+   ],
+   [
+    "waiters",
+    22.99,
+    23.35
+   ],
+   [
+    "pull",
+    23.415,
+    23.615
+   ],
+   [
+    "her",
+    23.64,
+    23.74
+   ],
+   [
+    "out",
+    23.79,
+    23.965
+   ],
+   [
+    "with",
+    23.99,
+    24.065
+   ],
+   [
+    "a",
+    24.09,
+    24.115
+   ],
+   [
+    "black",
+    24.165,
+    24.415
+   ],
+   [
+    "eye",
+    24.49,
+    24.79
+   ],
+   [
+    "and",
+    24.84,
+    24.915
+   ],
+   [
+    "one",
+    24.965,
+    25.14
+   ],
+   [
+    "shoe.",
+    25.24,
+    25.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s455_009": {
+  "start": 25.605,
+  "end": 29.52,
+  "onsets": [],
+  "text": "The groom's grandma crawls out of the pile with the flowers in her teeth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.99,
+    26.04
+   ],
+   [
+    "groom's",
+    26.09,
+    26.39
+   ],
+   [
+    "grandma",
+    26.44,
+    26.93
+   ],
+   [
+    "crawls",
+    27.015,
+    27.29
+   ],
+   [
+    "out",
+    27.34,
+    27.39
+   ],
+   [
+    "of",
+    27.44,
+    27.465
+   ],
+   [
+    "the",
+    27.49,
+    27.54
+   ],
+   [
+    "pile",
+    27.615,
+    27.99
+   ],
+   [
+    "with",
+    28.04,
+    28.165
+   ],
+   [
+    "the",
+    28.165,
+    28.215
+   ],
+   [
+    "flowers",
+    28.29,
+    28.765
+   ],
+   [
+    "in",
+    28.815,
+    28.865
+   ],
+   [
+    "her",
+    28.89,
+    28.99
+   ],
+   [
+    "teeth.",
+    29.065,
+    29.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
