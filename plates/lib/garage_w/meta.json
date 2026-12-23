@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.375,
+   0.925,
+   2.2
+  ],
+  "look": [
+   0.025,
+   0.625,
+   -1.5
+  ],
+  "fov": 54
+ },
+ "focus": 2.432334269791059,
+ "points": {
+  "standFeet": [
+   840.7,
+   2271.6,
+   0.9196
+  ],
+  "standChest": [
+   841.3,
+   1620.5,
+   0.918
+  ],
+  "standHead": [
+   841.6,
+   1347.2,
+   0.9174
+  ],
+  "backFeet": [
+   1020.7,
+   1859.3,
+   0.951
+  ],
+  "backChest": [
+   1023.2,
+   1459.7,
+   0.9504
+  ],
+  "backHead": [
+   1024.2,
+   1293.7,
+   0.9502
+  ],
+  "carHood": [
+   -348.3,
+   1685.6,
+   0.9261
+  ],
+  "bench": [
+   1076.1,
+   1490.8,
+   0.9576
+  ],
+  "clock": [
+   1080.1,
+   965.7,
+   0.9585
+  ],
+  "clockR": [
+   1133.6,
+   965.2,
+   0.9585
+  ],
+  "floor": [
+   812.3,
+   2270.6,
+   0.9196
+  ]
+ },
+ "ppm": {
+  "standFeet": 1148.5,
+  "standChest": 1193.5,
+  "standHead": 1212.7,
+  "backFeet": 701,
+  "backChest": 717.5,
+  "backHead": 724.4,
+  "carHood": 1071.2,
+  "bench": 612.1,
+  "clock": 607.6,
+  "clockR": 608.7,
+  "floor": 1147.5
+ },
+ "quads": {},
+ "notes": "GARAGE wide: a person beside the red car (standFeet), workbench + tool wall + shelves behind, tires + boxes right"
+}

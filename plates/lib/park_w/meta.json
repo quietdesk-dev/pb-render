@@ -1,0 +1,88 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.25,
+   0.925,
+   2.3
+  ],
+  "look": [
+   -0.025,
+   0.725,
+   -2.25
+  ],
+  "fov": 54
+ },
+ "focus": 2.4840742742518787,
+ "points": {
+  "standFeet": [
+   700.5,
+   2342.7,
+   0.9219
+  ],
+  "standChest": [
+   699.4,
+   1708.4,
+   0.9211
+  ],
+  "standHead": [
+   699,
+   1445.4,
+   0.9208
+  ],
+  "backFeet": [
+   862.4,
+   2035,
+   0.9454
+  ],
+  "backChest": [
+   862.7,
+   1589.9,
+   0.9451
+  ],
+  "backHead": [
+   862.9,
+   1406.3,
+   0.9449
+  ],
+  "benchHip": [
+   170.9,
+   1781.2,
+   0.9524
+  ],
+  "benchHead": [
+   167.8,
+   1476.4,
+   0.9521
+  ],
+  "lake": [
+   868.2,
+   1728.9,
+   0.9688
+  ],
+  "floor": [
+   700.5,
+   2342.7,
+   0.9219
+  ]
+ },
+ "ppm": {
+  "standFeet": 1111.4,
+  "standChest": 1134,
+  "standHead": 1143.3,
+  "backFeet": 778,
+  "backChest": 788.9,
+  "backHead": 793.5,
+  "benchHip": 681.4,
+  "benchHead": 688,
+  "lake": 446.6,
+  "floor": 1111.4
+ },
+ "quads": {},
+ "notes": "PARK wide: a person on the path (standFeet), flowers, a bench (benchHip) + lamp, the lake with ducks and trees behind"
+}

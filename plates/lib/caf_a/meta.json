@@ -1,0 +1,113 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "table"
+ ],
+ "cam": {
+  "pos": [
+   0.06,
+   0.75,
+   1.225
+  ],
+  "look": [
+   0,
+   0.58,
+   -1
+  ],
+  "fov": 46
+ },
+ "focus": 1.558396611905968,
+ "points": {
+  "seatHip": [
+   771.5,
+   2251.1,
+   0.8746
+  ],
+  "seatHead": [
+   770.6,
+   1290.3,
+   0.8718
+  ],
+  "seatRHip": [
+   1436.1,
+   2256.7,
+   0.8739
+  ],
+  "seatRHead": [
+   1449.9,
+   1290.9,
+   0.8711
+  ],
+  "seatLHip": [
+   113.8,
+   2245.5,
+   0.8752
+  ],
+  "seatLHead": [
+   98.5,
+   1289.7,
+   0.8725
+  ],
+  "tableTop": [
+   736.9,
+   2187.3,
+   0.8405
+  ],
+  "tray": [
+   745.5,
+   2083.7,
+   0.8487
+  ],
+  "counter": [
+   702.7,
+   1455.7,
+   0.9447
+  ],
+  "menu": [
+   733.8,
+   615.6,
+   0.9529
+  ],
+  "clock": [
+   1563.4,
+   673,
+   0.9526
+  ],
+  "clockR": [
+   1657.2,
+   672.6,
+   0.9526
+  ],
+  "door": [
+   1953.7,
+   1341.3,
+   0.9532
+  ],
+  "floor": [
+   777.3,
+   2701.2,
+   0.8812
+  ]
+ },
+ "ppm": {
+  "seatHip": 2194.2,
+  "seatHead": 2294.5,
+  "seatRHip": 2206.2,
+  "seatRHead": 2307.7,
+  "seatLHip": 2182.8,
+  "seatLHead": 2282,
+  "tableTop": 2831.2,
+  "tray": 2682.1,
+  "counter": 962.1,
+  "menu": 832.7,
+  "clock": 837.3,
+  "clockR": 837.9,
+  "door": 814.2,
+  "floor": 2051.2
+ },
+ "quads": {},
+ "notes": "cafeteria WAIST-UP: seated behind his own lunch table (seatHip, layer table with 2 trays drawn over him), friends at seatL / seatR; serving line + MENU behind"
+}
