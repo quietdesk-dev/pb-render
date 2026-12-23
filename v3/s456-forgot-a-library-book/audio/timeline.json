@@ -1,0 +1,672 @@
+{
+ "s456_001": {
+  "start": 0.0,
+  "end": 3.745,
+  "onsets": [],
+  "text": "This girl forgot about a library book and got arrested. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "forgot",
+    0.526,
+    0.826
+   ],
+   [
+    "about",
+    0.851,
+    1.026
+   ],
+   [
+    "a",
+    1.051,
+    1.101
+   ],
+   [
+    "library",
+    1.151,
+    1.651
+   ],
+   [
+    "book",
+    1.701,
+    1.876
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "got",
+    2.026,
+    2.176
+   ],
+   [
+    "arrested.",
+    2.226,
+    2.7
+   ],
+   [
+    "Here's",
+    3.051,
+    3.301
+   ],
+   [
+    "why.",
+    3.376,
+    3.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s456_002": {
+  "start": 3.745,
+  "end": 7.105,
+  "onsets": [],
+  "text": "She's halfway through a mystery when her family moves, and she packs it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.026,
+    4.151
+   ],
+   [
+    "halfway",
+    4.201,
+    4.551
+   ],
+   [
+    "through",
+    4.601,
+    4.776
+   ],
+   [
+    "a",
+    4.801,
+    4.851
+   ],
+   [
+    "mystery",
+    4.901,
+    5.276
+   ],
+   [
+    "when",
+    5.301,
+    5.376
+   ],
+   [
+    "her",
+    5.401,
+    5.476
+   ],
+   [
+    "family",
+    5.551,
+    5.901
+   ],
+   [
+    "moves,",
+    5.976,
+    6.351
+   ],
+   [
+    "and",
+    6.401,
+    6.476
+   ],
+   [
+    "she",
+    6.526,
+    6.601
+   ],
+   [
+    "packs",
+    6.651,
+    6.951
+   ],
+   [
+    "it.",
+    7.001,
+    7.051
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s456_003": {
+  "start": 7.105,
+  "end": 10.875,
+  "onsets": [],
+  "text": "The library sends letters, but they all go to her old house.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.526,
+    7.601
+   ],
+   [
+    "library",
+    7.651,
+    8.151
+   ],
+   [
+    "sends",
+    8.226,
+    8.501
+   ],
+   [
+    "letters,",
+    8.551,
+    8.851
+   ],
+   [
+    "but",
+    8.901,
+    9.001
+   ],
+   [
+    "they",
+    9.026,
+    9.151
+   ],
+   [
+    "all",
+    9.226,
+    9.401
+   ],
+   [
+    "go",
+    9.451,
+    9.651
+   ],
+   [
+    "to",
+    9.701,
+    9.776
+   ],
+   [
+    "her",
+    9.826,
+    9.926
+   ],
+   [
+    "old",
+    9.976,
+    10.176
+   ],
+   [
+    "house.",
+    10.226,
+    10.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s456_004": {
+  "start": 10.875,
+  "end": 13.385,
+  "onsets": [],
+  "text": "She never hears about the fine or the court date.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    10.976,
+    11.051
+   ],
+   [
+    "never",
+    11.101,
+    11.326
+   ],
+   [
+    "hears",
+    11.376,
+    11.601
+   ],
+   [
+    "about",
+    11.626,
+    11.8
+   ],
+   [
+    "the",
+    11.851,
+    11.926
+   ],
+   [
+    "fine",
+    12.026,
+    12.426
+   ],
+   [
+    "or",
+    12.476,
+    12.601
+   ],
+   [
+    "the",
+    12.626,
+    12.676
+   ],
+   [
+    "court",
+    12.726,
+    12.93
+   ],
+   [
+    "date.",
+    13.051,
+    13.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s456_005": {
+  "start": 13.385,
+  "end": 16.265,
+  "onsets": [],
+  "text": "Miss court, and a judge can send the police.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Miss",
+    13.651,
+    13.801
+   ],
+   [
+    "court,",
+    13.876,
+    14.15
+   ],
+   [
+    "and",
+    14.401,
+    14.476
+   ],
+   [
+    "a",
+    14.501,
+    14.526
+   ],
+   [
+    "judge",
+    14.601,
+    14.94
+   ],
+   [
+    "can",
+    15.001,
+    15.126
+   ],
+   [
+    "send",
+    15.201,
+    15.401
+   ],
+   [
+    "the",
+    15.426,
+    15.476
+   ],
+   [
+    "police.",
+    15.526,
+    16.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s456_006": {
+  "start": 16.265,
+  "end": 20.275,
+  "onsets": [],
+  "text": "A year later, two officers ring her doorbell, and she's in pajamas.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    16.552,
+    16.602
+   ],
+   [
+    "year",
+    16.652,
+    16.802
+   ],
+   [
+    "later,",
+    16.852,
+    17.177
+   ],
+   [
+    "two",
+    17.277,
+    17.452
+   ],
+   [
+    "officers",
+    17.527,
+    18.052
+   ],
+   [
+    "ring",
+    18.127,
+    18.302
+   ],
+   [
+    "her",
+    18.352,
+    18.452
+   ],
+   [
+    "doorbell,",
+    18.527,
+    18.977
+   ],
+   [
+    "and",
+    19.027,
+    19.102
+   ],
+   [
+    "she's",
+    19.177,
+    19.377
+   ],
+   [
+    "in",
+    19.427,
+    19.502
+   ],
+   [
+    "pajamas.",
+    19.552,
+    20.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s456_007": {
+  "start": 20.275,
+  "end": 23.535,
+  "onsets": [],
+  "text": "Her mom finds the book in a box and runs it out to her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    20.677,
+    20.777
+   ],
+   [
+    "mom",
+    20.852,
+    21.202
+   ],
+   [
+    "finds",
+    21.277,
+    21.577
+   ],
+   [
+    "the",
+    21.602,
+    21.652
+   ],
+   [
+    "book",
+    21.702,
+    21.877
+   ],
+   [
+    "in",
+    21.902,
+    21.952
+   ],
+   [
+    "a",
+    21.977,
+    22.002
+   ],
+   [
+    "box",
+    22.077,
+    22.452
+   ],
+   [
+    "and",
+    22.502,
+    22.577
+   ],
+   [
+    "runs",
+    22.627,
+    22.827
+   ],
+   [
+    "it",
+    22.852,
+    22.902
+   ],
+   [
+    "out",
+    22.952,
+    23.127
+   ],
+   [
+    "to",
+    23.177,
+    23.252
+   ],
+   [
+    "her.",
+    23.302,
+    23.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s456_008": {
+  "start": 23.535,
+  "end": 26.695,
+  "onsets": [],
+  "text": "The police take her fingerprints, and the wait is long.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.852,
+    23.902
+   ],
+   [
+    "police",
+    23.952,
+    24.25
+   ],
+   [
+    "take",
+    24.302,
+    24.477
+   ],
+   [
+    "her",
+    24.502,
+    24.602
+   ],
+   [
+    "fingerprints,",
+    24.677,
+    25.252
+   ],
+   [
+    "and",
+    25.327,
+    25.402
+   ],
+   [
+    "the",
+    25.427,
+    25.502
+   ],
+   [
+    "wait",
+    25.577,
+    25.802
+   ],
+   [
+    "is",
+    25.852,
+    25.952
+   ],
+   [
+    "long.",
+    26.027,
+    26.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s456_009": {
+  "start": 26.695,
+  "end": 30.919,
+  "onsets": [],
+  "text": "She finishes the last chapter in her cell, and the officer asks who did it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    26.852,
+    26.927
+   ],
+   [
+    "finishes",
+    26.977,
+    27.327
+   ],
+   [
+    "the",
+    27.377,
+    27.452
+   ],
+   [
+    "last",
+    27.502,
+    27.802
+   ],
+   [
+    "chapter",
+    27.852,
+    28.252
+   ],
+   [
+    "in",
+    28.302,
+    28.352
+   ],
+   [
+    "her",
+    28.377,
+    28.477
+   ],
+   [
+    "cell,",
+    28.577,
+    28.902
+   ],
+   [
+    "and",
+    28.952,
+    29.027
+   ],
+   [
+    "the",
+    29.052,
+    29.127
+   ],
+   [
+    "officer",
+    29.202,
+    29.652
+   ],
+   [
+    "asks",
+    29.727,
+    30.027
+   ],
+   [
+    "who",
+    30.052,
+    30.152
+   ],
+   [
+    "did",
+    30.202,
+    30.352
+   ],
+   [
+    "it.",
+    30.402,
+    30.919
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
