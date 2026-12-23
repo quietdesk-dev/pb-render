@@ -1,0 +1,642 @@
+{
+ "s432_001": {
+  "start": 0.0,
+  "end": 3.815,
+  "onsets": [],
+  "text": "This guy wrote his name in the snow and got arrested. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "wrote",
+    0.576,
+    0.776
+   ],
+   [
+    "his",
+    0.801,
+    0.926
+   ],
+   [
+    "name",
+    0.976,
+    1.201
+   ],
+   [
+    "in",
+    1.226,
+    1.301
+   ],
+   [
+    "the",
+    1.301,
+    1.376
+   ],
+   [
+    "snow",
+    1.451,
+    1.801
+   ],
+   [
+    "and",
+    1.851,
+    1.926
+   ],
+   [
+    "got",
+    1.976,
+    2.126
+   ],
+   [
+    "arrested.",
+    2.176,
+    2.65
+   ],
+   [
+    "Here's",
+    3.051,
+    3.301
+   ],
+   [
+    "why.",
+    3.376,
+    3.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s432_002": {
+  "start": 3.815,
+  "end": 6.495,
+  "onsets": [],
+  "text": "He's walking home at night, and he really has to pee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.051,
+    4.201
+   ],
+   [
+    "walking",
+    4.251,
+    4.576
+   ],
+   [
+    "home",
+    4.626,
+    4.851
+   ],
+   [
+    "at",
+    4.876,
+    4.951
+   ],
+   [
+    "night,",
+    5.001,
+    5.201
+   ],
+   [
+    "and",
+    5.251,
+    5.326
+   ],
+   [
+    "he",
+    5.351,
+    5.451
+   ],
+   [
+    "really",
+    5.526,
+    5.776
+   ],
+   [
+    "has",
+    5.826,
+    5.99
+   ],
+   [
+    "to",
+    6.051,
+    6.126
+   ],
+   [
+    "pee.",
+    6.201,
+    6.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s432_003": {
+  "start": 6.495,
+  "end": 10.465,
+  "onsets": [],
+  "text": "There's no bathroom, just a big clean lawn covered in snow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    6.901,
+    7.076
+   ],
+   [
+    "no",
+    7.126,
+    7.301
+   ],
+   [
+    "bathroom,",
+    7.376,
+    7.926
+   ],
+   [
+    "just",
+    7.976,
+    8.176
+   ],
+   [
+    "a",
+    8.201,
+    8.251
+   ],
+   [
+    "big",
+    8.326,
+    8.48
+   ],
+   [
+    "clean",
+    8.576,
+    8.876
+   ],
+   [
+    "lawn",
+    8.951,
+    9.301
+   ],
+   [
+    "covered",
+    9.351,
+    9.626
+   ],
+   [
+    "in",
+    9.651,
+    9.751
+   ],
+   [
+    "snow.",
+    9.826,
+    10.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s432_004": {
+  "start": 10.465,
+  "end": 12.915,
+  "onsets": [],
+  "text": "So he goes right there, and he signs his full name.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    10.551,
+    10.651
+   ],
+   [
+    "he",
+    10.676,
+    10.751
+   ],
+   [
+    "goes",
+    10.801,
+    11.051
+   ],
+   [
+    "right",
+    11.101,
+    11.27
+   ],
+   [
+    "there,",
+    11.376,
+    11.576
+   ],
+   [
+    "and",
+    11.626,
+    11.701
+   ],
+   [
+    "he",
+    11.726,
+    11.801
+   ],
+   [
+    "signs",
+    11.876,
+    12.201
+   ],
+   [
+    "his",
+    12.226,
+    12.351
+   ],
+   [
+    "full",
+    12.401,
+    12.576
+   ],
+   [
+    "name.",
+    12.626,
+    12.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s432_005": {
+  "start": 12.915,
+  "end": 14.835,
+  "onsets": [],
+  "text": "He even dots the i.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.226,
+    13.301
+   ],
+   [
+    "even",
+    13.326,
+    13.551
+   ],
+   [
+    "dots",
+    13.601,
+    13.926
+   ],
+   [
+    "the",
+    13.976,
+    14.076
+   ],
+   [
+    "i.",
+    14.151,
+    14.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s432_006": {
+  "start": 14.835,
+  "end": 17.875,
+  "onsets": [],
+  "text": "In the morning, the man who lives there looks out with his coffee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    15.123,
+    15.223
+   ],
+   [
+    "the",
+    15.223,
+    15.273
+   ],
+   [
+    "morning,",
+    15.323,
+    15.648
+   ],
+   [
+    "the",
+    15.698,
+    15.748
+   ],
+   [
+    "man",
+    15.798,
+    15.998
+   ],
+   [
+    "who",
+    16.023,
+    16.123
+   ],
+   [
+    "lives",
+    16.173,
+    16.398
+   ],
+   [
+    "there",
+    16.448,
+    16.598
+   ],
+   [
+    "looks",
+    16.648,
+    16.873
+   ],
+   [
+    "out",
+    16.923,
+    17.098
+   ],
+   [
+    "with",
+    17.123,
+    17.198
+   ],
+   [
+    "his",
+    17.223,
+    17.348
+   ],
+   [
+    "coffee.",
+    17.423,
+    17.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s432_007": {
+  "start": 17.875,
+  "end": 21.195,
+  "onsets": [],
+  "text": "That man is the chief of police, and he can read.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    18.198,
+    18.373
+   ],
+   [
+    "man",
+    18.423,
+    18.723
+   ],
+   [
+    "is",
+    18.773,
+    18.873
+   ],
+   [
+    "the",
+    18.923,
+    18.973
+   ],
+   [
+    "chief",
+    19.048,
+    19.298
+   ],
+   [
+    "of",
+    19.323,
+    19.398
+   ],
+   [
+    "police,",
+    19.448,
+    19.898
+   ],
+   [
+    "and",
+    19.973,
+    20.048
+   ],
+   [
+    "he",
+    20.073,
+    20.148
+   ],
+   [
+    "can",
+    20.198,
+    20.348
+   ],
+   [
+    "read.",
+    20.398,
+    20.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s432_008": {
+  "start": 21.195,
+  "end": 24.535,
+  "onsets": [],
+  "text": "Two officers walk the guy out of math class in handcuffs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    21.248,
+    21.423
+   ],
+   [
+    "officers",
+    21.498,
+    22.048
+   ],
+   [
+    "walk",
+    22.098,
+    22.28
+   ],
+   [
+    "the",
+    22.348,
+    22.398
+   ],
+   [
+    "guy",
+    22.448,
+    22.748
+   ],
+   [
+    "out",
+    22.798,
+    22.848
+   ],
+   [
+    "of",
+    22.898,
+    22.948
+   ],
+   [
+    "math",
+    23.023,
+    23.273
+   ],
+   [
+    "class",
+    23.323,
+    23.598
+   ],
+   [
+    "in",
+    23.648,
+    23.698
+   ],
+   [
+    "handcuffs.",
+    23.748,
+    24.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s432_009": {
+  "start": 24.535,
+  "end": 29.28,
+  "onsets": [],
+  "text": "In spring, the pee works like plant food, and his name grows back, bright green.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    24.773,
+    24.873
+   ],
+   [
+    "spring,",
+    24.948,
+    25.38
+   ],
+   [
+    "the",
+    25.573,
+    25.623
+   ],
+   [
+    "pee",
+    25.698,
+    25.923
+   ],
+   [
+    "works",
+    25.973,
+    26.248
+   ],
+   [
+    "like",
+    26.298,
+    26.41
+   ],
+   [
+    "plant",
+    26.523,
+    26.823
+   ],
+   [
+    "food,",
+    26.898,
+    27.173
+   ],
+   [
+    "and",
+    27.223,
+    27.298
+   ],
+   [
+    "his",
+    27.323,
+    27.448
+   ],
+   [
+    "name",
+    27.498,
+    27.723
+   ],
+   [
+    "grows",
+    27.773,
+    28.04
+   ],
+   [
+    "back,",
+    28.098,
+    28.37
+   ],
+   [
+    "bright",
+    28.448,
+    28.723
+   ],
+   [
+    "green.",
+    28.798,
+    29.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

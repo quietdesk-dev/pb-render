@@ -1,0 +1,18 @@
+{
+ "stub": "s432-wrote-his-name-in-the-snow",
+ "mode": "plain",
+ "phonemes": 535,
+ "batches": [
+  [
+   270,
+   264
+  ]
+ ],
+ "take_s": 29.575,
+ "words": 101,
+ "words_per_s": 3.42,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.664,
+ "problems": []
+}
