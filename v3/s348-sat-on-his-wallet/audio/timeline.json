@@ -1,0 +1,717 @@
+{
+ "s348_001": {
+  "start": 0.0,
+  "end": 3.675,
+  "onsets": [],
+  "text": "This guy sat on his wallet, and his body paid for it. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "sat",
+    0.601,
+    0.801
+   ],
+   [
+    "on",
+    0.826,
+    0.901
+   ],
+   [
+    "his",
+    0.926,
+    1.051
+   ],
+   [
+    "wallet,",
+    1.126,
+    1.426
+   ],
+   [
+    "and",
+    1.476,
+    1.551
+   ],
+   [
+    "his",
+    1.576,
+    1.676
+   ],
+   [
+    "body",
+    1.726,
+    2.0
+   ],
+   [
+    "paid",
+    2.051,
+    2.326
+   ],
+   [
+    "for",
+    2.376,
+    2.526
+   ],
+   [
+    "it.",
+    2.576,
+    2.626
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s348_002": {
+  "start": 3.675,
+  "end": 7.895,
+  "onsets": [],
+  "text": "He keeps a fat wallet in his back pocket, stuffed with cards and receipts.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.951,
+    4.026
+   ],
+   [
+    "keeps",
+    4.076,
+    4.251
+   ],
+   [
+    "a",
+    4.276,
+    4.326
+   ],
+   [
+    "fat",
+    4.401,
+    4.626
+   ],
+   [
+    "wallet",
+    4.701,
+    5.001
+   ],
+   [
+    "in",
+    5.026,
+    5.076
+   ],
+   [
+    "his",
+    5.101,
+    5.226
+   ],
+   [
+    "back",
+    5.276,
+    5.44
+   ],
+   [
+    "pocket,",
+    5.551,
+    5.91
+   ],
+   [
+    "stuffed",
+    6.151,
+    6.451
+   ],
+   [
+    "with",
+    6.476,
+    6.6
+   ],
+   [
+    "cards",
+    6.676,
+    7.101
+   ],
+   [
+    "and",
+    7.126,
+    7.201
+   ],
+   [
+    "receipts.",
+    7.251,
+    7.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s348_003": {
+  "start": 7.895,
+  "end": 11.545,
+  "onsets": [],
+  "text": "All day he sits on it, in class, in the car, and gaming at night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    8.276,
+    8.501
+   ],
+   [
+    "day",
+    8.551,
+    8.726
+   ],
+   [
+    "he",
+    8.776,
+    8.851
+   ],
+   [
+    "sits",
+    8.926,
+    9.126
+   ],
+   [
+    "on",
+    9.176,
+    9.326
+   ],
+   [
+    "it,",
+    9.376,
+    9.451
+   ],
+   [
+    "in",
+    9.501,
+    9.601
+   ],
+   [
+    "class,",
+    9.651,
+    10.001
+   ],
+   [
+    "in",
+    10.051,
+    10.151
+   ],
+   [
+    "the",
+    10.151,
+    10.201
+   ],
+   [
+    "car,",
+    10.276,
+    10.626
+   ],
+   [
+    "and",
+    10.701,
+    10.776
+   ],
+   [
+    "gaming",
+    10.851,
+    11.176
+   ],
+   [
+    "at",
+    11.226,
+    11.301
+   ],
+   [
+    "night.",
+    11.351,
+    11.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s348_004": {
+  "start": 11.545,
+  "end": 15.395,
+  "onsets": [],
+  "text": "It presses on the big nerve that runs down the back of his leg.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    11.976,
+    12.051
+   ],
+   [
+    "presses",
+    12.101,
+    12.476
+   ],
+   [
+    "on",
+    12.526,
+    12.626
+   ],
+   [
+    "the",
+    12.626,
+    12.676
+   ],
+   [
+    "big",
+    12.751,
+    12.926
+   ],
+   [
+    "nerve",
+    12.976,
+    13.301
+   ],
+   [
+    "that",
+    13.351,
+    13.501
+   ],
+   [
+    "runs",
+    13.576,
+    13.9
+   ],
+   [
+    "down",
+    13.951,
+    14.126
+   ],
+   [
+    "the",
+    14.151,
+    14.201
+   ],
+   [
+    "back",
+    14.251,
+    14.451
+   ],
+   [
+    "of",
+    14.476,
+    14.526
+   ],
+   [
+    "his",
+    14.551,
+    14.676
+   ],
+   [
+    "leg.",
+    14.726,
+    14.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s348_005": {
+  "start": 15.395,
+  "end": 18.945,
+  "onsets": [],
+  "text": "First his butt aches, then a burning tingle runs down to his foot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "First",
+    15.695,
+    15.945
+   ],
+   [
+    "his",
+    15.97,
+    16.095
+   ],
+   [
+    "butt",
+    16.145,
+    16.295
+   ],
+   [
+    "aches,",
+    16.345,
+    16.67
+   ],
+   [
+    "then",
+    16.72,
+    16.82
+   ],
+   [
+    "a",
+    16.845,
+    16.895
+   ],
+   [
+    "burning",
+    16.97,
+    17.32
+   ],
+   [
+    "tingle",
+    17.37,
+    17.72
+   ],
+   [
+    "runs",
+    17.77,
+    18.02
+   ],
+   [
+    "down",
+    18.07,
+    18.295
+   ],
+   [
+    "to",
+    18.345,
+    18.395
+   ],
+   [
+    "his",
+    18.42,
+    18.545
+   ],
+   [
+    "foot.",
+    18.62,
+    18.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s348_006": {
+  "start": 18.945,
+  "end": 21.895,
+  "onsets": [],
+  "text": "One morning, his leg gives out as he gets out of bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    19.345,
+    19.52
+   ],
+   [
+    "morning,",
+    19.57,
+    19.92
+   ],
+   [
+    "his",
+    19.97,
+    20.095
+   ],
+   [
+    "leg",
+    20.17,
+    20.345
+   ],
+   [
+    "gives",
+    20.395,
+    20.595
+   ],
+   [
+    "out",
+    20.645,
+    20.845
+   ],
+   [
+    "as",
+    20.895,
+    20.97
+   ],
+   [
+    "he",
+    20.995,
+    21.07
+   ],
+   [
+    "gets",
+    21.12,
+    21.32
+   ],
+   [
+    "out",
+    21.37,
+    21.42
+   ],
+   [
+    "of",
+    21.47,
+    21.52
+   ],
+   [
+    "bed.",
+    21.57,
+    21.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s348_007": {
+  "start": 21.895,
+  "end": 24.785,
+  "onsets": [],
+  "text": "The doctor finds the cause right in his back pocket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.295,
+    22.345
+   ],
+   [
+    "doctor",
+    22.395,
+    22.695
+   ],
+   [
+    "finds",
+    22.77,
+    23.07
+   ],
+   [
+    "the",
+    23.095,
+    23.145
+   ],
+   [
+    "cause",
+    23.22,
+    23.57
+   ],
+   [
+    "right",
+    23.645,
+    23.87
+   ],
+   [
+    "in",
+    23.895,
+    23.945
+   ],
+   [
+    "his",
+    23.97,
+    24.095
+   ],
+   [
+    "back",
+    24.145,
+    24.31
+   ],
+   [
+    "pocket.",
+    24.42,
+    24.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s348_008": {
+  "start": 24.785,
+  "end": 28.315,
+  "onsets": [],
+  "text": "A thin wallet in his front pocket, and the pain fades.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    25.195,
+    25.245
+   ],
+   [
+    "thin",
+    25.345,
+    25.57
+   ],
+   [
+    "wallet",
+    25.645,
+    25.97
+   ],
+   [
+    "in",
+    25.995,
+    26.045
+   ],
+   [
+    "his",
+    26.07,
+    26.195
+   ],
+   [
+    "front",
+    26.245,
+    26.43
+   ],
+   [
+    "pocket,",
+    26.495,
+    26.87
+   ],
+   [
+    "and",
+    26.92,
+    26.995
+   ],
+   [
+    "the",
+    27.02,
+    27.07
+   ],
+   [
+    "pain",
+    27.12,
+    27.445
+   ],
+   [
+    "fades.",
+    27.52,
+    28.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s348_009": {
+  "start": 28.315,
+  "end": 31.601,
+  "onsets": [],
+  "text": "The doctor hangs his old wallet on the office wall, like a fish.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.445,
+    28.495
+   ],
+   [
+    "doctor",
+    28.545,
+    28.845
+   ],
+   [
+    "hangs",
+    28.895,
+    29.17
+   ],
+   [
+    "his",
+    29.195,
+    29.32
+   ],
+   [
+    "old",
+    29.37,
+    29.595
+   ],
+   [
+    "wallet",
+    29.645,
+    29.945
+   ],
+   [
+    "on",
+    29.995,
+    30.07
+   ],
+   [
+    "the",
+    30.07,
+    30.12
+   ],
+   [
+    "office",
+    30.245,
+    30.545
+   ],
+   [
+    "wall,",
+    30.62,
+    30.92
+   ],
+   [
+    "like",
+    30.97,
+    31.095
+   ],
+   [
+    "a",
+    31.095,
+    31.22
+   ],
+   [
+    "fish.",
+    31.22,
+    31.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
