@@ -1,0 +1,637 @@
+{
+ "s587_001": {
+  "start": 0.0,
+  "end": 3.495,
+  "onsets": [],
+  "text": "This girl met a camel and had to throw out her clothes. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "girl",
+    0.273,
+    0.498
+   ],
+   [
+    "met",
+    0.548,
+    0.648
+   ],
+   [
+    "a",
+    0.648,
+    0.773
+   ],
+   [
+    "camel",
+    0.773,
+    1.148
+   ],
+   [
+    "and",
+    1.198,
+    1.273
+   ],
+   [
+    "had",
+    1.298,
+    1.448
+   ],
+   [
+    "to",
+    1.448,
+    1.473
+   ],
+   [
+    "throw",
+    1.598,
+    1.823
+   ],
+   [
+    "out",
+    1.848,
+    1.973
+   ],
+   [
+    "her",
+    1.998,
+    2.073
+   ],
+   [
+    "clothes.",
+    2.123,
+    2.66
+   ],
+   [
+    "Here's",
+    2.798,
+    3.048
+   ],
+   [
+    "why.",
+    3.123,
+    3.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s587_002": {
+  "start": 3.495,
+  "end": 7.215,
+  "onsets": [],
+  "text": "The camel at the zoo chews sideways, and she thinks that's hilarious.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    3.848,
+    3.923
+   ],
+   [
+    "camel",
+    3.998,
+    4.348
+   ],
+   [
+    "at",
+    4.398,
+    4.448
+   ],
+   [
+    "the",
+    4.473,
+    4.548
+   ],
+   [
+    "zoo",
+    4.623,
+    4.873
+   ],
+   [
+    "chews",
+    4.923,
+    5.173
+   ],
+   [
+    "sideways,",
+    5.248,
+    5.773
+   ],
+   [
+    "and",
+    5.823,
+    5.898
+   ],
+   [
+    "she",
+    5.948,
+    6.023
+   ],
+   [
+    "thinks",
+    6.073,
+    6.298
+   ],
+   [
+    "that's",
+    6.348,
+    6.548
+   ],
+   [
+    "hilarious.",
+    6.573,
+    7.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s587_003": {
+  "start": 7.215,
+  "end": 9.685,
+  "onsets": [],
+  "text": "So she gets really close and does it back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.598,
+    7.698
+   ],
+   [
+    "she",
+    7.748,
+    7.823
+   ],
+   [
+    "gets",
+    7.873,
+    8.098
+   ],
+   [
+    "really",
+    8.173,
+    8.448
+   ],
+   [
+    "close",
+    8.523,
+    8.848
+   ],
+   [
+    "and",
+    8.898,
+    8.973
+   ],
+   [
+    "does",
+    9.023,
+    9.173
+   ],
+   [
+    "it",
+    9.198,
+    9.248
+   ],
+   [
+    "back.",
+    9.298,
+    9.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s587_004": {
+  "start": 9.685,
+  "end": 12.575,
+  "onsets": [],
+  "text": "The camel's ears go down, and its cheeks fill up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.948,
+    10.023
+   ],
+   [
+    "camel's",
+    10.098,
+    10.473
+   ],
+   [
+    "ears",
+    10.523,
+    10.748
+   ],
+   [
+    "go",
+    10.798,
+    10.948
+   ],
+   [
+    "down,",
+    10.998,
+    11.348
+   ],
+   [
+    "and",
+    11.398,
+    11.473
+   ],
+   [
+    "its",
+    11.498,
+    11.623
+   ],
+   [
+    "cheeks",
+    11.698,
+    11.998
+   ],
+   [
+    "fill",
+    12.073,
+    12.248
+   ],
+   [
+    "up.",
+    12.273,
+    12.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s587_005": {
+  "start": 12.575,
+  "end": 15.585,
+  "onsets": [],
+  "text": "Camel spit is part spit and part stomach.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Camel",
+    12.848,
+    13.173
+   ],
+   [
+    "spit",
+    13.223,
+    13.498
+   ],
+   [
+    "is",
+    13.548,
+    13.648
+   ],
+   [
+    "part",
+    13.723,
+    13.998
+   ],
+   [
+    "spit",
+    14.048,
+    14.323
+   ],
+   [
+    "and",
+    14.373,
+    14.448
+   ],
+   [
+    "part",
+    14.498,
+    14.773
+   ],
+   [
+    "stomach.",
+    14.823,
+    15.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s587_006": {
+  "start": 15.585,
+  "end": 18.485,
+  "onsets": [],
+  "text": "It hits her face, her hair, and both of her shoes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    15.848,
+    15.923
+   ],
+   [
+    "hits",
+    15.973,
+    16.148
+   ],
+   [
+    "her",
+    16.173,
+    16.273
+   ],
+   [
+    "face,",
+    16.373,
+    16.673
+   ],
+   [
+    "her",
+    16.723,
+    16.823
+   ],
+   [
+    "hair,",
+    16.898,
+    17.198
+   ],
+   [
+    "and",
+    17.248,
+    17.323
+   ],
+   [
+    "both",
+    17.373,
+    17.623
+   ],
+   [
+    "of",
+    17.648,
+    17.698
+   ],
+   [
+    "her",
+    17.723,
+    17.823
+   ],
+   [
+    "shoes.",
+    17.923,
+    18.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s587_007": {
+  "start": 18.485,
+  "end": 21.585,
+  "onsets": [],
+  "text": "A mom covers her baby's nose and crosses the street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    18.773,
+    18.823
+   ],
+   [
+    "mom",
+    18.898,
+    19.248
+   ],
+   [
+    "covers",
+    19.298,
+    19.548
+   ],
+   [
+    "her",
+    19.573,
+    19.648
+   ],
+   [
+    "baby's",
+    19.698,
+    20.073
+   ],
+   [
+    "nose",
+    20.148,
+    20.523
+   ],
+   [
+    "and",
+    20.573,
+    20.648
+   ],
+   [
+    "crosses",
+    20.698,
+    21.098
+   ],
+   [
+    "the",
+    21.148,
+    21.198
+   ],
+   [
+    "street.",
+    21.248,
+    21.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s587_008": {
+  "start": 21.585,
+  "end": 25.525,
+  "onsets": [],
+  "text": "She throws her clothes away and walks to the gift shop in a trash bag.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    22.023,
+    22.098
+   ],
+   [
+    "throws",
+    22.148,
+    22.398
+   ],
+   [
+    "her",
+    22.423,
+    22.498
+   ],
+   [
+    "clothes",
+    22.573,
+    22.923
+   ],
+   [
+    "away",
+    22.973,
+    23.323
+   ],
+   [
+    "and",
+    23.373,
+    23.448
+   ],
+   [
+    "walks",
+    23.498,
+    23.773
+   ],
+   [
+    "to",
+    23.823,
+    23.873
+   ],
+   [
+    "the",
+    23.898,
+    23.973
+   ],
+   [
+    "gift",
+    24.048,
+    24.273
+   ],
+   [
+    "shop",
+    24.348,
+    24.623
+   ],
+   [
+    "in",
+    24.648,
+    24.698
+   ],
+   [
+    "a",
+    24.723,
+    24.748
+   ],
+   [
+    "trash",
+    24.798,
+    25.13
+   ],
+   [
+    "bag.",
+    25.198,
+    25.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s587_009": {
+  "start": 25.525,
+  "end": 28.82,
+  "onsets": [],
+  "text": "The only thing left in her size is a camel costume.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.898,
+    25.998
+   ],
+   [
+    "only",
+    26.048,
+    26.348
+   ],
+   [
+    "thing",
+    26.423,
+    26.598
+   ],
+   [
+    "left",
+    26.673,
+    26.873
+   ],
+   [
+    "in",
+    26.898,
+    26.948
+   ],
+   [
+    "her",
+    26.973,
+    27.073
+   ],
+   [
+    "size",
+    27.148,
+    27.548
+   ],
+   [
+    "is",
+    27.598,
+    27.673
+   ],
+   [
+    "a",
+    27.698,
+    27.748
+   ],
+   [
+    "camel",
+    27.823,
+    28.13
+   ],
+   [
+    "costume.",
+    28.198,
+    28.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

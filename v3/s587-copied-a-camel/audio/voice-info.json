@@ -1,0 +1,18 @@
+{
+ "stub": "s587-copied-a-camel",
+ "mode": "plain",
+ "phonemes": 531,
+ "batches": [
+  [
+   289,
+   241
+  ]
+ ],
+ "take_s": 29.148,
+ "words": 100,
+ "words_per_s": 3.43,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.815,
+ "problems": []
+}
