@@ -1,0 +1,612 @@
+{
+ "s610_001": {
+  "start": 0.0,
+  "end": 4.165,
+  "onsets": [],
+  "text": "This guy looked for clean socks and left in an ambulance. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.548
+   ],
+   [
+    "looked",
+    0.598,
+    0.773
+   ],
+   [
+    "for",
+    0.823,
+    0.923
+   ],
+   [
+    "clean",
+    0.998,
+    1.273
+   ],
+   [
+    "socks",
+    1.373,
+    1.748
+   ],
+   [
+    "and",
+    1.798,
+    1.873
+   ],
+   [
+    "left",
+    1.923,
+    2.148
+   ],
+   [
+    "in",
+    2.173,
+    2.223
+   ],
+   [
+    "an",
+    2.248,
+    2.298
+   ],
+   [
+    "ambulance.",
+    2.348,
+    2.92
+   ],
+   [
+    "Here's",
+    3.273,
+    3.523
+   ],
+   [
+    "why.",
+    3.598,
+    3.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s610_002": {
+  "start": 4.165,
+  "end": 6.625,
+  "onsets": [],
+  "text": "He's late, and he can't find two that match.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.248,
+    4.398
+   ],
+   [
+    "late,",
+    4.473,
+    4.723
+   ],
+   [
+    "and",
+    4.773,
+    4.848
+   ],
+   [
+    "he",
+    4.873,
+    4.948
+   ],
+   [
+    "can't",
+    4.998,
+    5.223
+   ],
+   [
+    "find",
+    5.273,
+    5.498
+   ],
+   [
+    "two",
+    5.573,
+    5.723
+   ],
+   [
+    "that",
+    5.773,
+    5.948
+   ],
+   [
+    "match.",
+    5.998,
+    6.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s610_003": {
+  "start": 6.625,
+  "end": 9.775,
+  "onsets": [],
+  "text": "So he pulls out the top drawer, then the next, then all six.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    6.723,
+    6.823
+   ],
+   [
+    "he",
+    6.848,
+    6.923
+   ],
+   [
+    "pulls",
+    6.973,
+    7.198
+   ],
+   [
+    "out",
+    7.223,
+    7.348
+   ],
+   [
+    "the",
+    7.373,
+    7.423
+   ],
+   [
+    "top",
+    7.473,
+    7.748
+   ],
+   [
+    "drawer,",
+    7.823,
+    8.148
+   ],
+   [
+    "then",
+    8.198,
+    8.323
+   ],
+   [
+    "the",
+    8.348,
+    8.398
+   ],
+   [
+    "next,",
+    8.448,
+    8.76
+   ],
+   [
+    "then",
+    8.823,
+    8.973
+   ],
+   [
+    "all",
+    9.023,
+    9.198
+   ],
+   [
+    "six.",
+    9.298,
+    9.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s610_004": {
+  "start": 9.775,
+  "end": 12.145,
+  "onsets": [],
+  "text": "Now all the weight's in the front.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    10.123,
+    10.398
+   ],
+   [
+    "all",
+    10.473,
+    10.673
+   ],
+   [
+    "the",
+    10.723,
+    10.798
+   ],
+   [
+    "weight's",
+    10.873,
+    11.148
+   ],
+   [
+    "in",
+    11.173,
+    11.273
+   ],
+   [
+    "the",
+    11.273,
+    11.323
+   ],
+   [
+    "front.",
+    11.398,
+    11.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s610_005": {
+  "start": 12.145,
+  "end": 15.225,
+  "onsets": [],
+  "text": "The dresser tips, and the TV on top of it comes, too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.431,
+    12.481
+   ],
+   [
+    "dresser",
+    12.531,
+    12.85
+   ],
+   [
+    "tips,",
+    12.931,
+    13.256
+   ],
+   [
+    "and",
+    13.306,
+    13.381
+   ],
+   [
+    "the",
+    13.406,
+    13.456
+   ],
+   [
+    "TV",
+    13.531,
+    13.906
+   ],
+   [
+    "on",
+    13.931,
+    14.006
+   ],
+   [
+    "top",
+    14.056,
+    14.281
+   ],
+   [
+    "of",
+    14.306,
+    14.356
+   ],
+   [
+    "it",
+    14.381,
+    14.481
+   ],
+   [
+    "comes,",
+    14.531,
+    14.806
+   ],
+   [
+    "too.",
+    14.906,
+    15.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s610_006": {
+  "start": 15.225,
+  "end": 18.015,
+  "onsets": [],
+  "text": "It lands on him, and only one hand's sticking out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    15.606,
+    15.681
+   ],
+   [
+    "lands",
+    15.731,
+    16.031
+   ],
+   [
+    "on",
+    16.081,
+    16.231
+   ],
+   [
+    "him,",
+    16.281,
+    16.431
+   ],
+   [
+    "and",
+    16.481,
+    16.556
+   ],
+   [
+    "only",
+    16.606,
+    16.881
+   ],
+   [
+    "one",
+    16.931,
+    17.106
+   ],
+   [
+    "hand's",
+    17.156,
+    17.431
+   ],
+   [
+    "sticking",
+    17.481,
+    17.781
+   ],
+   [
+    "out.",
+    17.831,
+    17.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s610_007": {
+  "start": 18.015,
+  "end": 19.255,
+  "onsets": [],
+  "text": "There's a sock in it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    18.431,
+    18.581
+   ],
+   [
+    "a",
+    18.606,
+    18.656
+   ],
+   [
+    "sock",
+    18.731,
+    19.006
+   ],
+   [
+    "in",
+    19.031,
+    19.106
+   ],
+   [
+    "it.",
+    19.156,
+    19.206
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s610_008": {
+  "start": 19.255,
+  "end": 22.615,
+  "onsets": [],
+  "text": "He has a broken collarbone. The other sock's on his foot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.581,
+    19.656
+   ],
+   [
+    "has",
+    19.681,
+    19.806
+   ],
+   [
+    "a",
+    19.831,
+    19.856
+   ],
+   [
+    "broken",
+    19.906,
+    20.281
+   ],
+   [
+    "collarbone.",
+    20.356,
+    21.04
+   ],
+   [
+    "The",
+    21.231,
+    21.331
+   ],
+   [
+    "other",
+    21.381,
+    21.556
+   ],
+   [
+    "sock's",
+    21.631,
+    21.931
+   ],
+   [
+    "on",
+    21.956,
+    22.056
+   ],
+   [
+    "his",
+    22.081,
+    22.206
+   ],
+   [
+    "foot.",
+    22.281,
+    22.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s610_009": {
+  "start": 22.615,
+  "end": 26.71,
+  "onsets": [],
+  "text": "His mom screws the dresser to the wall, then the lamp, then the dog's bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    22.931,
+    23.081
+   ],
+   [
+    "mom",
+    23.131,
+    23.431
+   ],
+   [
+    "screws",
+    23.506,
+    23.856
+   ],
+   [
+    "the",
+    23.906,
+    23.956
+   ],
+   [
+    "dresser",
+    24.006,
+    24.306
+   ],
+   [
+    "to",
+    24.356,
+    24.406
+   ],
+   [
+    "the",
+    24.456,
+    24.531
+   ],
+   [
+    "wall,",
+    24.606,
+    24.931
+   ],
+   [
+    "then",
+    24.981,
+    25.106
+   ],
+   [
+    "the",
+    25.131,
+    25.206
+   ],
+   [
+    "lamp,",
+    25.256,
+    25.556
+   ],
+   [
+    "then",
+    25.631,
+    25.756
+   ],
+   [
+    "the",
+    25.781,
+    25.831
+   ],
+   [
+    "dog's",
+    25.881,
+    26.24
+   ],
+   [
+    "bed.",
+    26.306,
+    26.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
