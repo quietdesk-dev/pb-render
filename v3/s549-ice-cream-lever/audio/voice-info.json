@@ -1,0 +1,18 @@
+{
+ "stub": "s549-ice-cream-lever",
+ "mode": "plain",
+ "phonemes": 545,
+ "batches": [
+  [
+   256,
+   288
+  ]
+ ],
+ "take_s": 29.447,
+ "words": 102,
+ "words_per_s": 3.46,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.762,
+ "problems": []
+}
