@@ -1,0 +1,622 @@
+{
+ "s530_001": {
+  "start": 0.0,
+  "end": 4.195,
+  "onsets": [],
+  "text": "This guy used his friend's bathroom and left through the window. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "used",
+    0.551,
+    0.776
+   ],
+   [
+    "his",
+    0.801,
+    0.926
+   ],
+   [
+    "friend's",
+    0.976,
+    1.251
+   ],
+   [
+    "bathroom",
+    1.301,
+    1.801
+   ],
+   [
+    "and",
+    1.826,
+    1.901
+   ],
+   [
+    "left",
+    1.951,
+    2.176
+   ],
+   [
+    "through",
+    2.226,
+    2.401
+   ],
+   [
+    "the",
+    2.451,
+    2.526
+   ],
+   [
+    "window.",
+    2.576,
+    3.03
+   ],
+   [
+    "Here's",
+    3.351,
+    3.601
+   ],
+   [
+    "why.",
+    3.676,
+    4.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s530_002": {
+  "start": 4.195,
+  "end": 7.395,
+  "onsets": [],
+  "text": "It's his friend's birthday. He flushes, and the water comes up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.251,
+    4.351
+   ],
+   [
+    "his",
+    4.376,
+    4.501
+   ],
+   [
+    "friend's",
+    4.551,
+    4.851
+   ],
+   [
+    "birthday.",
+    4.901,
+    5.36
+   ],
+   [
+    "He",
+    5.651,
+    5.726
+   ],
+   [
+    "flushes,",
+    5.801,
+    6.226
+   ],
+   [
+    "and",
+    6.276,
+    6.351
+   ],
+   [
+    "the",
+    6.376,
+    6.426
+   ],
+   [
+    "water",
+    6.501,
+    6.72
+   ],
+   [
+    "comes",
+    6.776,
+    7.026
+   ],
+   [
+    "up.",
+    7.076,
+    7.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s530_003": {
+  "start": 7.395,
+  "end": 9.525,
+  "onsets": [],
+  "text": "He looks for a plunger. There isn't one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.476,
+    7.551
+   ],
+   [
+    "looks",
+    7.601,
+    7.801
+   ],
+   [
+    "for",
+    7.851,
+    7.976
+   ],
+   [
+    "a",
+    7.976,
+    8.076
+   ],
+   [
+    "plunger.",
+    8.076,
+    8.51
+   ],
+   [
+    "There",
+    8.901,
+    9.001
+   ],
+   [
+    "isn't",
+    9.026,
+    9.226
+   ],
+   [
+    "one.",
+    9.276,
+    9.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s530_004": {
+  "start": 9.525,
+  "end": 12.415,
+  "onsets": [],
+  "text": "So he flushes again, and that makes it much worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    9.901,
+    10.001
+   ],
+   [
+    "he",
+    10.026,
+    10.101
+   ],
+   [
+    "flushes",
+    10.176,
+    10.551
+   ],
+   [
+    "again,",
+    10.601,
+    10.901
+   ],
+   [
+    "and",
+    10.951,
+    11.026
+   ],
+   [
+    "that",
+    11.076,
+    11.251
+   ],
+   [
+    "makes",
+    11.301,
+    11.501
+   ],
+   [
+    "it",
+    11.526,
+    11.576
+   ],
+   [
+    "much",
+    11.626,
+    11.82
+   ],
+   [
+    "worse.",
+    11.901,
+    12.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s530_005": {
+  "start": 12.415,
+  "end": 15.435,
+  "onsets": [],
+  "text": "He builds a wall out of every towel they own.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.676,
+    12.751
+   ],
+   [
+    "builds",
+    12.801,
+    13.051
+   ],
+   [
+    "a",
+    13.051,
+    13.201
+   ],
+   [
+    "wall",
+    13.201,
+    13.526
+   ],
+   [
+    "out",
+    13.576,
+    13.626
+   ],
+   [
+    "of",
+    13.701,
+    13.751
+   ],
+   [
+    "every",
+    13.826,
+    14.076
+   ],
+   [
+    "towel",
+    14.151,
+    14.476
+   ],
+   [
+    "they",
+    14.526,
+    14.651
+   ],
+   [
+    "own.",
+    14.701,
+    15.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s530_006": {
+  "start": 15.435,
+  "end": 18.345,
+  "onsets": [],
+  "text": "Downstairs, it starts dripping on the birthday cake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Downstairs,",
+    15.699,
+    16.374
+   ],
+   [
+    "it",
+    16.449,
+    16.524
+   ],
+   [
+    "starts",
+    16.574,
+    16.899
+   ],
+   [
+    "dripping",
+    16.974,
+    17.324
+   ],
+   [
+    "on",
+    17.374,
+    17.474
+   ],
+   [
+    "the",
+    17.474,
+    17.524
+   ],
+   [
+    "birthday",
+    17.574,
+    17.97
+   ],
+   [
+    "cake.",
+    18.024,
+    18.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s530_007": {
+  "start": 18.345,
+  "end": 21.215,
+  "onsets": [],
+  "text": "The whole family comes up and knocks on the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.724,
+    18.774
+   ],
+   [
+    "whole",
+    18.824,
+    19.049
+   ],
+   [
+    "family",
+    19.124,
+    19.49
+   ],
+   [
+    "comes",
+    19.549,
+    19.799
+   ],
+   [
+    "up",
+    19.924,
+    20.024
+   ],
+   [
+    "and",
+    20.074,
+    20.149
+   ],
+   [
+    "knocks",
+    20.224,
+    20.574
+   ],
+   [
+    "on",
+    20.624,
+    20.724
+   ],
+   [
+    "the",
+    20.724,
+    20.799
+   ],
+   [
+    "door.",
+    20.874,
+    21.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s530_008": {
+  "start": 21.215,
+  "end": 24.985,
+  "onsets": [],
+  "text": "He climbs out the window and falls into the bushes in front of grandma.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    21.574,
+    21.649
+   ],
+   [
+    "climbs",
+    21.699,
+    22.024
+   ],
+   [
+    "out",
+    22.049,
+    22.174
+   ],
+   [
+    "the",
+    22.199,
+    22.249
+   ],
+   [
+    "window",
+    22.299,
+    22.674
+   ],
+   [
+    "and",
+    22.724,
+    22.799
+   ],
+   [
+    "falls",
+    22.874,
+    23.199
+   ],
+   [
+    "into",
+    23.224,
+    23.374
+   ],
+   [
+    "the",
+    23.399,
+    23.474
+   ],
+   [
+    "bushes",
+    23.549,
+    23.899
+   ],
+   [
+    "in",
+    23.949,
+    24.049
+   ],
+   [
+    "front",
+    24.099,
+    24.249
+   ],
+   [
+    "of",
+    24.274,
+    24.324
+   ],
+   [
+    "grandma.",
+    24.374,
+    24.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s530_009": {
+  "start": 24.985,
+  "end": 28.721,
+  "onsets": [],
+  "text": "On Monday, there's a plunger in his locker with a bow on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    25.299,
+    25.424
+   ],
+   [
+    "Monday,",
+    25.474,
+    25.88
+   ],
+   [
+    "there's",
+    26.049,
+    26.199
+   ],
+   [
+    "a",
+    26.224,
+    26.274
+   ],
+   [
+    "plunger",
+    26.349,
+    26.799
+   ],
+   [
+    "in",
+    26.824,
+    26.874
+   ],
+   [
+    "his",
+    26.899,
+    27.024
+   ],
+   [
+    "locker",
+    27.074,
+    27.449
+   ],
+   [
+    "with",
+    27.499,
+    27.599
+   ],
+   [
+    "a",
+    27.624,
+    27.649
+   ],
+   [
+    "bow",
+    27.724,
+    27.949
+   ],
+   [
+    "on",
+    27.999,
+    28.149
+   ],
+   [
+    "it.",
+    28.199,
+    28.721
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
