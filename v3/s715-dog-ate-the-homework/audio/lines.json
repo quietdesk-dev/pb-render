@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s715_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy told the truth and proved it with an X-ray. Here's why.",
+  "file": "audio/s715_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s715_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up, and his dog's eating his math homework.",
+  "file": "audio/s715_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s715_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Not some of it. All of it, and the wire from the notebook.",
+  "file": "audio/s715_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s715_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tells his teacher. The whole class laughs for a full minute.",
+  "file": "audio/s715_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s715_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gives him detention, because that's the oldest lie in school.",
+  "file": "audio/s715_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s715_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, the dog's belly hurts, so they go to the vet.",
+  "file": "audio/s715_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s715_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the X-ray, there's the wire, all curled up in there.",
+  "file": "audio/s715_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s715_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The vet gets it out, and the dog's fine.",
+  "file": "audio/s715_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s715_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher grades the X-ray. It's a C.",
+  "file": "audio/s715_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

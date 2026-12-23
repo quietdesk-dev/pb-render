@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s795_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy yelled at his speaker and couldn't leave his house. Here's why.",
+  "file": "audio/s795_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s795_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everything in his house runs on that speaker, even the front door.",
+  "file": "audio/s795_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s795_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's tired, so he yells good night at it.",
+  "file": "audio/s795_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s795_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lights go off, the shades come down, and every door locks.",
+  "file": "audio/s795_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s795_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But he forgot the trash, so he yells, open the door.",
+  "file": "audio/s795_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s795_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His voice is gone from yelling, and now it doesn't know him.",
+  "file": "audio/s795_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s795_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tries a high voice, a low voice, and his mom's voice.",
+  "file": "audio/s795_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s795_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The sprinklers turn on, the blender turns on, and opera starts.",
+  "file": "audio/s795_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s795_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His little brother walks up, says please, and the door opens.",
+  "file": "audio/s795_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

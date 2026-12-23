@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s910_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy forgot to water a plant and almost lost everything. Here's why.",
+  "file": "audio/s910_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s910_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a big one. It's the Christmas tree.",
+  "file": "audio/s910_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s910_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After three weeks, a needle falls off every time somebody breathes.",
+  "file": "audio/s910_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s910_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A dry tree can burn up in about a minute.",
+  "file": "audio/s910_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s910_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Christmas morning, one old light goes pop.",
+  "file": "audio/s910_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s910_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The first branch catches, and then the whole tree's a torch.",
+  "file": "audio/s910_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s910_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They run out in their socks, and his mom's holding the ham.",
+  "file": "audio/s910_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s910_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The firefighters save the house, but the living room's black.",
+  "file": "audio/s910_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s910_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next year, the presents are under a cactus in a bucket of water.",
+  "file": "audio/s910_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

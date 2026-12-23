@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s830_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy left out some cash, and his dog ate a car. Here's what happened.",
+  "file": "audio/s830_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s830_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He saved a thousand dollars for his very first car.",
+  "file": "audio/s830_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s830_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts it on the bed and goes to brush his teeth.",
+  "file": "audio/s830_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s830_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he comes back, the dog's chewing, and there's one bill left.",
+  "file": "audio/s830_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s830_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The vet says all they can do is wait.",
+  "file": "audio/s830_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s830_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he follows the dog around with rubber gloves and a hose.",
+  "file": "audio/s830_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s830_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "If more than half a bill is left, you can trade it in.",
+  "file": "audio/s830_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s830_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes him a week and a lot of tape.",
+  "file": "audio/s830_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s830_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the bank, the lady counts it with a clothespin on her nose.",
+  "file": "audio/s830_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
