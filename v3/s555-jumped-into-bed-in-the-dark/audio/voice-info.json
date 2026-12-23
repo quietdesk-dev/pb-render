@@ -1,0 +1,18 @@
+{
+ "stub": "s555-jumped-into-bed-in-the-dark",
+ "mode": "plain",
+ "phonemes": 545,
+ "batches": [
+  [
+   287,
+   257
+  ]
+ ],
+ "take_s": 29.404,
+ "words": 100,
+ "words_per_s": 3.4,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.617,
+ "problems": []
+}
