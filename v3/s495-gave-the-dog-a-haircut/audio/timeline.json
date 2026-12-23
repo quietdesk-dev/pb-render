@@ -1,0 +1,657 @@
+{
+ "s495_001": {
+  "start": 0.0,
+  "end": 4.325,
+  "onsets": [],
+  "text": "This girl cut her dog's hair, and her mom called animal control. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.47
+   ],
+   [
+    "cut",
+    0.526,
+    0.651
+   ],
+   [
+    "her",
+    0.676,
+    0.751
+   ],
+   [
+    "dog's",
+    0.801,
+    1.126
+   ],
+   [
+    "hair,",
+    1.176,
+    1.426
+   ],
+   [
+    "and",
+    1.476,
+    1.551
+   ],
+   [
+    "her",
+    1.576,
+    1.676
+   ],
+   [
+    "mom",
+    1.726,
+    2.001
+   ],
+   [
+    "called",
+    2.051,
+    2.326
+   ],
+   [
+    "animal",
+    2.401,
+    2.76
+   ],
+   [
+    "control.",
+    2.826,
+    3.33
+   ],
+   [
+    "Here's",
+    3.626,
+    3.876
+   ],
+   [
+    "why.",
+    3.951,
+    4.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s495_002": {
+  "start": 4.325,
+  "end": 7.925,
+  "onsets": [],
+  "text": "Her dog's so fluffy that he can't see, so she gets the clippers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    4.701,
+    4.776
+   ],
+   [
+    "dog's",
+    4.826,
+    5.126
+   ],
+   [
+    "so",
+    5.201,
+    5.376
+   ],
+   [
+    "fluffy",
+    5.476,
+    5.801
+   ],
+   [
+    "that",
+    5.851,
+    5.926
+   ],
+   [
+    "he",
+    5.951,
+    6.026
+   ],
+   [
+    "can't",
+    6.076,
+    6.351
+   ],
+   [
+    "see,",
+    6.426,
+    6.676
+   ],
+   [
+    "so",
+    6.751,
+    6.851
+   ],
+   [
+    "she",
+    6.901,
+    6.976
+   ],
+   [
+    "gets",
+    7.026,
+    7.251
+   ],
+   [
+    "the",
+    7.276,
+    7.326
+   ],
+   [
+    "clippers.",
+    7.376,
+    7.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s495_003": {
+  "start": 7.925,
+  "end": 11.165,
+  "onsets": [],
+  "text": "They slip, and now there's a bald stripe down his back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    8.276,
+    8.376
+   ],
+   [
+    "slip,",
+    8.476,
+    8.78
+   ],
+   [
+    "and",
+    8.976,
+    9.051
+   ],
+   [
+    "now",
+    9.101,
+    9.351
+   ],
+   [
+    "there's",
+    9.401,
+    9.551
+   ],
+   [
+    "a",
+    9.601,
+    9.651
+   ],
+   [
+    "bald",
+    9.726,
+    10.051
+   ],
+   [
+    "stripe",
+    10.126,
+    10.45
+   ],
+   [
+    "down",
+    10.501,
+    10.676
+   ],
+   [
+    "his",
+    10.701,
+    10.82
+   ],
+   [
+    "back.",
+    10.876,
+    11.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s495_004": {
+  "start": 11.165,
+  "end": 14.835,
+  "onsets": [],
+  "text": "She evens it out on the left, then on the right, then everywhere.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    11.576,
+    11.651
+   ],
+   [
+    "evens",
+    11.701,
+    12.001
+   ],
+   [
+    "it",
+    12.026,
+    12.051
+   ],
+   [
+    "out",
+    12.126,
+    12.276
+   ],
+   [
+    "on",
+    12.326,
+    12.426
+   ],
+   [
+    "the",
+    12.426,
+    12.501
+   ],
+   [
+    "left,",
+    12.551,
+    12.82
+   ],
+   [
+    "then",
+    12.901,
+    13.026
+   ],
+   [
+    "on",
+    13.101,
+    13.201
+   ],
+   [
+    "the",
+    13.201,
+    13.276
+   ],
+   [
+    "right,",
+    13.326,
+    13.601
+   ],
+   [
+    "then",
+    13.651,
+    13.826
+   ],
+   [
+    "everywhere.",
+    13.901,
+    14.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s495_005": {
+  "start": 14.835,
+  "end": 18.285,
+  "onsets": [],
+  "text": "An hour later, a skinny pink animal walks into the kitchen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    15.119,
+    15.194
+   ],
+   [
+    "hour",
+    15.244,
+    15.494
+   ],
+   [
+    "later,",
+    15.544,
+    15.869
+   ],
+   [
+    "a",
+    15.944,
+    15.994
+   ],
+   [
+    "skinny",
+    16.094,
+    16.469
+   ],
+   [
+    "pink",
+    16.544,
+    16.79
+   ],
+   [
+    "animal",
+    16.869,
+    17.244
+   ],
+   [
+    "walks",
+    17.294,
+    17.519
+   ],
+   [
+    "into",
+    17.544,
+    17.694
+   ],
+   [
+    "the",
+    17.719,
+    17.769
+   ],
+   [
+    "kitchen.",
+    17.819,
+    18.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s495_006": {
+  "start": 18.285,
+  "end": 22.025,
+  "onsets": [],
+  "text": "Her mom screams and climbs on the counter with the phone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    18.744,
+    18.844
+   ],
+   [
+    "mom",
+    18.894,
+    19.244
+   ],
+   [
+    "screams",
+    19.319,
+    19.844
+   ],
+   [
+    "and",
+    19.894,
+    19.969
+   ],
+   [
+    "climbs",
+    20.044,
+    20.419
+   ],
+   [
+    "on",
+    20.469,
+    20.569
+   ],
+   [
+    "the",
+    20.569,
+    20.619
+   ],
+   [
+    "counter",
+    20.694,
+    21.069
+   ],
+   [
+    "with",
+    21.119,
+    21.244
+   ],
+   [
+    "the",
+    21.244,
+    21.294
+   ],
+   [
+    "phone.",
+    21.369,
+    21.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s495_007": {
+  "start": 22.025,
+  "end": 24.385,
+  "onsets": [],
+  "text": "Her dad traps it under a laundry basket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    22.094,
+    22.194
+   ],
+   [
+    "dad",
+    22.269,
+    22.569
+   ],
+   [
+    "traps",
+    22.644,
+    22.944
+   ],
+   [
+    "it",
+    22.994,
+    23.044
+   ],
+   [
+    "under",
+    23.069,
+    23.294
+   ],
+   [
+    "a",
+    23.344,
+    23.394
+   ],
+   [
+    "laundry",
+    23.469,
+    23.869
+   ],
+   [
+    "basket.",
+    23.919,
+    24.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s495_008": {
+  "start": 24.385,
+  "end": 27.475,
+  "onsets": [],
+  "text": "She tells them it's the dog, and nobody believes her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    24.794,
+    24.869
+   ],
+   [
+    "tells",
+    24.919,
+    25.169
+   ],
+   [
+    "them",
+    25.194,
+    25.294
+   ],
+   [
+    "it's",
+    25.319,
+    25.444
+   ],
+   [
+    "the",
+    25.494,
+    25.544
+   ],
+   [
+    "dog,",
+    25.619,
+    26.019
+   ],
+   [
+    "and",
+    26.094,
+    26.169
+   ],
+   [
+    "nobody",
+    26.219,
+    26.594
+   ],
+   [
+    "believes",
+    26.644,
+    27.019
+   ],
+   [
+    "her.",
+    27.044,
+    27.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s495_009": {
+  "start": 27.475,
+  "end": 31.23,
+  "onsets": [],
+  "text": "Her dad puts up lost dog posters, and the dog holds the tape.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    27.544,
+    27.619
+   ],
+   [
+    "dad",
+    27.669,
+    27.94
+   ],
+   [
+    "puts",
+    27.994,
+    28.169
+   ],
+   [
+    "up",
+    28.194,
+    28.344
+   ],
+   [
+    "lost",
+    28.394,
+    28.65
+   ],
+   [
+    "dog",
+    28.744,
+    29.01
+   ],
+   [
+    "posters,",
+    29.069,
+    29.644
+   ],
+   [
+    "and",
+    29.719,
+    29.794
+   ],
+   [
+    "the",
+    29.819,
+    29.869
+   ],
+   [
+    "dog",
+    29.919,
+    30.244
+   ],
+   [
+    "holds",
+    30.294,
+    30.619
+   ],
+   [
+    "the",
+    30.669,
+    30.719
+   ],
+   [
+    "tape.",
+    30.794,
+    31.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
