@@ -1,0 +1,677 @@
+{
+ "s350_001": {
+  "start": 0.0,
+  "end": 3.565,
+  "onsets": [],
+  "text": "This girl got her hair washed and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "got",
+    0.526,
+    0.676
+   ],
+   [
+    "her",
+    0.701,
+    0.776
+   ],
+   [
+    "hair",
+    0.826,
+    1.051
+   ],
+   [
+    "washed",
+    1.126,
+    1.526
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "almost",
+    1.676,
+    2.03
+   ],
+   [
+    "died.",
+    2.101,
+    2.48
+   ],
+   [
+    "Here's",
+    2.801,
+    3.051
+   ],
+   [
+    "why.",
+    3.126,
+    3.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s350_002": {
+  "start": 3.565,
+  "end": 6.625,
+  "onsets": [],
+  "text": "Before prom, she goes to a salon to get her hair done.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Before",
+    3.826,
+    4.09
+   ],
+   [
+    "prom,",
+    4.176,
+    4.576
+   ],
+   [
+    "she",
+    4.651,
+    4.726
+   ],
+   [
+    "goes",
+    4.776,
+    5.02
+   ],
+   [
+    "to",
+    5.076,
+    5.151
+   ],
+   [
+    "a",
+    5.201,
+    5.251
+   ],
+   [
+    "salon",
+    5.326,
+    5.751
+   ],
+   [
+    "to",
+    5.801,
+    5.851
+   ],
+   [
+    "get",
+    5.901,
+    6.001
+   ],
+   [
+    "her",
+    6.026,
+    6.101
+   ],
+   [
+    "hair",
+    6.151,
+    6.326
+   ],
+   [
+    "done.",
+    6.376,
+    6.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s350_003": {
+  "start": 6.625,
+  "end": 10.435,
+  "onsets": [],
+  "text": "She leans back over the sink, her neck bent hard over the edge.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.051,
+    7.126
+   ],
+   [
+    "leans",
+    7.176,
+    7.451
+   ],
+   [
+    "back",
+    7.501,
+    7.701
+   ],
+   [
+    "over",
+    7.726,
+    7.901
+   ],
+   [
+    "the",
+    7.951,
+    8.026
+   ],
+   [
+    "sink,",
+    8.126,
+    8.401
+   ],
+   [
+    "her",
+    8.476,
+    8.576
+   ],
+   [
+    "neck",
+    8.651,
+    8.84
+   ],
+   [
+    "bent",
+    8.926,
+    9.126
+   ],
+   [
+    "hard",
+    9.201,
+    9.476
+   ],
+   [
+    "over",
+    9.501,
+    9.626
+   ],
+   [
+    "the",
+    9.651,
+    9.751
+   ],
+   [
+    "edge.",
+    9.801,
+    10.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s350_004": {
+  "start": 10.435,
+  "end": 14.435,
+  "onsets": [],
+  "text": "Her mom waits in the car while the stylist scrubs for twenty minutes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    10.501,
+    10.601
+   ],
+   [
+    "mom",
+    10.676,
+    11.026
+   ],
+   [
+    "waits",
+    11.076,
+    11.351
+   ],
+   [
+    "in",
+    11.376,
+    11.476
+   ],
+   [
+    "the",
+    11.476,
+    11.526
+   ],
+   [
+    "car",
+    11.601,
+    11.926
+   ],
+   [
+    "while",
+    11.951,
+    12.076
+   ],
+   [
+    "the",
+    12.101,
+    12.151
+   ],
+   [
+    "stylist",
+    12.226,
+    12.701
+   ],
+   [
+    "scrubs",
+    12.776,
+    13.151
+   ],
+   [
+    "for",
+    13.201,
+    13.301
+   ],
+   [
+    "twenty",
+    13.351,
+    13.601
+   ],
+   [
+    "minutes.",
+    13.651,
+    14.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s350_005": {
+  "start": 14.435,
+  "end": 18.575,
+  "onsets": [],
+  "text": "That sharp bend can tear a tiny artery in the neck. It's very rare.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    14.689,
+    14.864
+   ],
+   [
+    "sharp",
+    14.939,
+    15.239
+   ],
+   [
+    "bend",
+    15.289,
+    15.539
+   ],
+   [
+    "can",
+    15.589,
+    15.689
+   ],
+   [
+    "tear",
+    15.739,
+    15.964
+   ],
+   [
+    "a",
+    15.964,
+    16.114
+   ],
+   [
+    "tiny",
+    16.114,
+    16.514
+   ],
+   [
+    "artery",
+    16.589,
+    16.964
+   ],
+   [
+    "in",
+    16.989,
+    17.089
+   ],
+   [
+    "the",
+    17.089,
+    17.139
+   ],
+   [
+    "neck.",
+    17.189,
+    17.43
+   ],
+   [
+    "It's",
+    17.689,
+    17.789
+   ],
+   [
+    "very",
+    17.839,
+    18.089
+   ],
+   [
+    "rare.",
+    18.164,
+    18.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s350_006": {
+  "start": 18.575,
+  "end": 21.115,
+  "onsets": [],
+  "text": "That night, she's dizzy, and one hand feels weak.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    18.814,
+    18.964
+   ],
+   [
+    "night,",
+    19.014,
+    19.264
+   ],
+   [
+    "she's",
+    19.339,
+    19.489
+   ],
+   [
+    "dizzy,",
+    19.564,
+    19.864
+   ],
+   [
+    "and",
+    19.939,
+    20.014
+   ],
+   [
+    "one",
+    20.064,
+    20.239
+   ],
+   [
+    "hand",
+    20.289,
+    20.514
+   ],
+   [
+    "feels",
+    20.564,
+    20.789
+   ],
+   [
+    "weak.",
+    20.864,
+    21.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s350_007": {
+  "start": 21.115,
+  "end": 24.825,
+  "onsets": [],
+  "text": "Her mom rushes her to the ER, and a scan finds the tear.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    21.489,
+    21.589
+   ],
+   [
+    "mom",
+    21.639,
+    21.964
+   ],
+   [
+    "rushes",
+    22.014,
+    22.314
+   ],
+   [
+    "her",
+    22.339,
+    22.414
+   ],
+   [
+    "to",
+    22.464,
+    22.514
+   ],
+   [
+    "the",
+    22.539,
+    22.639
+   ],
+   [
+    "ER,",
+    22.714,
+    23.214
+   ],
+   [
+    "and",
+    23.264,
+    23.339
+   ],
+   [
+    "a",
+    23.364,
+    23.389
+   ],
+   [
+    "scan",
+    23.464,
+    23.839
+   ],
+   [
+    "finds",
+    23.914,
+    24.239
+   ],
+   [
+    "the",
+    24.289,
+    24.339
+   ],
+   [
+    "tear.",
+    24.414,
+    24.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s350_008": {
+  "start": 24.825,
+  "end": 27.845,
+  "onsets": [],
+  "text": "Medicine lets it heal, and she still makes it to prom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Medicine",
+    25.239,
+    25.664
+   ],
+   [
+    "lets",
+    25.714,
+    25.914
+   ],
+   [
+    "it",
+    25.939,
+    25.989
+   ],
+   [
+    "heal,",
+    26.064,
+    26.389
+   ],
+   [
+    "and",
+    26.439,
+    26.514
+   ],
+   [
+    "she",
+    26.564,
+    26.639
+   ],
+   [
+    "still",
+    26.689,
+    26.914
+   ],
+   [
+    "makes",
+    26.964,
+    27.164
+   ],
+   [
+    "it",
+    27.189,
+    27.239
+   ],
+   [
+    "to",
+    27.289,
+    27.364
+   ],
+   [
+    "prom.",
+    27.414,
+    27.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s350_009": {
+  "start": 27.845,
+  "end": 31.32,
+  "onsets": [],
+  "text": "Her prom date shows up with a neck pillow instead of flowers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    28.189,
+    28.264
+   ],
+   [
+    "prom",
+    28.314,
+    28.614
+   ],
+   [
+    "date",
+    28.664,
+    28.889
+   ],
+   [
+    "shows",
+    28.964,
+    29.189
+   ],
+   [
+    "up",
+    29.214,
+    29.364
+   ],
+   [
+    "with",
+    29.389,
+    29.489
+   ],
+   [
+    "a",
+    29.514,
+    29.564
+   ],
+   [
+    "neck",
+    29.614,
+    29.72
+   ],
+   [
+    "pillow",
+    29.839,
+    30.189
+   ],
+   [
+    "instead",
+    30.239,
+    30.514
+   ],
+   [
+    "of",
+    30.539,
+    30.589
+   ],
+   [
+    "flowers.",
+    30.664,
+    31.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

@@ -1,0 +1,707 @@
+{
+ "s352_001": {
+  "start": 0.0,
+  "end": 3.645,
+  "onsets": [],
+  "text": "This guy kept his laptop on his lap and regretted it. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.47
+   ],
+   [
+    "kept",
+    0.526,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.876
+   ],
+   [
+    "laptop",
+    0.926,
+    1.376
+   ],
+   [
+    "on",
+    1.401,
+    1.476
+   ],
+   [
+    "his",
+    1.501,
+    1.626
+   ],
+   [
+    "lap",
+    1.676,
+    1.951
+   ],
+   [
+    "and",
+    1.976,
+    2.051
+   ],
+   [
+    "regretted",
+    2.101,
+    2.526
+   ],
+   [
+    "it.",
+    2.576,
+    2.626
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s352_002": {
+  "start": 3.645,
+  "end": 7.485,
+  "onsets": [],
+  "text": "He games on his laptop for hours, right on top of his legs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.926,
+    4.001
+   ],
+   [
+    "games",
+    4.051,
+    4.301
+   ],
+   [
+    "on",
+    4.326,
+    4.401
+   ],
+   [
+    "his",
+    4.426,
+    4.551
+   ],
+   [
+    "laptop",
+    4.601,
+    5.076
+   ],
+   [
+    "for",
+    5.126,
+    5.25
+   ],
+   [
+    "hours,",
+    5.326,
+    5.751
+   ],
+   [
+    "right",
+    5.826,
+    6.026
+   ],
+   [
+    "on",
+    6.051,
+    6.201
+   ],
+   [
+    "top",
+    6.251,
+    6.476
+   ],
+   [
+    "of",
+    6.501,
+    6.551
+   ],
+   [
+    "his",
+    6.576,
+    6.701
+   ],
+   [
+    "legs.",
+    6.751,
+    7.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s352_003": {
+  "start": 7.485,
+  "end": 11.115,
+  "onsets": [],
+  "text": "The bottom gets hot, but it feels kind of cozy, so he keeps going.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.526,
+    7.576
+   ],
+   [
+    "bottom",
+    7.626,
+    8.001
+   ],
+   [
+    "gets",
+    8.051,
+    8.276
+   ],
+   [
+    "hot,",
+    8.326,
+    8.576
+   ],
+   [
+    "but",
+    8.626,
+    8.726
+   ],
+   [
+    "it",
+    8.751,
+    8.801
+   ],
+   [
+    "feels",
+    8.876,
+    9.126
+   ],
+   [
+    "kind",
+    9.176,
+    9.376
+   ],
+   [
+    "of",
+    9.401,
+    9.476
+   ],
+   [
+    "cozy,",
+    9.551,
+    10.026
+   ],
+   [
+    "so",
+    10.101,
+    10.201
+   ],
+   [
+    "he",
+    10.226,
+    10.301
+   ],
+   [
+    "keeps",
+    10.351,
+    10.62
+   ],
+   [
+    "going.",
+    10.676,
+    11.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s352_004": {
+  "start": 11.115,
+  "end": 14.705,
+  "onsets": [],
+  "text": "Day after day, that low heat sits on the same spot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Day",
+    11.501,
+    11.651
+   ],
+   [
+    "after",
+    11.676,
+    11.926
+   ],
+   [
+    "day,",
+    11.976,
+    12.226
+   ],
+   [
+    "that",
+    12.301,
+    12.451
+   ],
+   [
+    "low",
+    12.526,
+    12.751
+   ],
+   [
+    "heat",
+    12.826,
+    13.051
+   ],
+   [
+    "sits",
+    13.126,
+    13.326
+   ],
+   [
+    "on",
+    13.376,
+    13.476
+   ],
+   [
+    "the",
+    13.476,
+    13.526
+   ],
+   [
+    "same",
+    13.601,
+    13.851
+   ],
+   [
+    "spot.",
+    13.926,
+    14.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s352_005": {
+  "start": 14.705,
+  "end": 18.135,
+  "onsets": [],
+  "text": "Slowly, it cooks his skin, and a red net pattern shows up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Slowly,",
+    15.038,
+    15.438
+   ],
+   [
+    "it",
+    15.513,
+    15.588
+   ],
+   [
+    "cooks",
+    15.638,
+    15.838
+   ],
+   [
+    "his",
+    15.863,
+    15.963
+   ],
+   [
+    "skin,",
+    16.038,
+    16.413
+   ],
+   [
+    "and",
+    16.463,
+    16.538
+   ],
+   [
+    "a",
+    16.563,
+    16.613
+   ],
+   [
+    "red",
+    16.688,
+    16.888
+   ],
+   [
+    "net",
+    16.938,
+    17.06
+   ],
+   [
+    "pattern",
+    17.163,
+    17.513
+   ],
+   [
+    "shows",
+    17.588,
+    17.863
+   ],
+   [
+    "up.",
+    17.913,
+    18.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s352_006": {
+  "start": 18.135,
+  "end": 20.865,
+  "onsets": [],
+  "text": "His mom sees it and drives him to the doctor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.488,
+    18.638
+   ],
+   [
+    "mom",
+    18.688,
+    18.963
+   ],
+   [
+    "sees",
+    19.063,
+    19.313
+   ],
+   [
+    "it",
+    19.363,
+    19.438
+   ],
+   [
+    "and",
+    19.488,
+    19.563
+   ],
+   [
+    "drives",
+    19.613,
+    19.963
+   ],
+   [
+    "him",
+    19.988,
+    20.088
+   ],
+   [
+    "to",
+    20.138,
+    20.188
+   ],
+   [
+    "the",
+    20.213,
+    20.263
+   ],
+   [
+    "doctor.",
+    20.313,
+    20.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s352_007": {
+  "start": 20.865,
+  "end": 24.385,
+  "onsets": [],
+  "text": "The doctor calls it toasted skin, and it can take months to fade.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.163,
+    21.213
+   ],
+   [
+    "doctor",
+    21.263,
+    21.588
+   ],
+   [
+    "calls",
+    21.638,
+    21.888
+   ],
+   [
+    "it",
+    21.913,
+    21.963
+   ],
+   [
+    "toasted",
+    22.013,
+    22.413
+   ],
+   [
+    "skin,",
+    22.488,
+    22.888
+   ],
+   [
+    "and",
+    22.963,
+    23.038
+   ],
+   [
+    "it",
+    23.063,
+    23.113
+   ],
+   [
+    "can",
+    23.138,
+    23.213
+   ],
+   [
+    "take",
+    23.263,
+    23.438
+   ],
+   [
+    "months",
+    23.513,
+    23.78
+   ],
+   [
+    "to",
+    23.838,
+    23.913
+   ],
+   [
+    "fade.",
+    23.988,
+    24.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s352_008": {
+  "start": 24.385,
+  "end": 28.775,
+  "onsets": [],
+  "text": "With a cream and no more laptop on his lap, it slowly goes away.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "With",
+    24.763,
+    24.863
+   ],
+   [
+    "a",
+    24.863,
+    25.013
+   ],
+   [
+    "cream",
+    25.013,
+    25.463
+   ],
+   [
+    "and",
+    25.513,
+    25.588
+   ],
+   [
+    "no",
+    25.638,
+    25.838
+   ],
+   [
+    "more",
+    25.838,
+    26.038
+   ],
+   [
+    "laptop",
+    26.088,
+    26.538
+   ],
+   [
+    "on",
+    26.588,
+    26.638
+   ],
+   [
+    "his",
+    26.663,
+    26.788
+   ],
+   [
+    "lap,",
+    26.838,
+    27.12
+   ],
+   [
+    "it",
+    27.213,
+    27.313
+   ],
+   [
+    "slowly",
+    27.388,
+    27.738
+   ],
+   [
+    "goes",
+    27.788,
+    28.013
+   ],
+   [
+    "away.",
+    28.063,
+    28.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s352_009": {
+  "start": 28.775,
+  "end": 32.327,
+  "onsets": [],
+  "text": "Now his laptop sits on a cookie sheet, like it's going in the oven.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    28.938,
+    29.163
+   ],
+   [
+    "his",
+    29.213,
+    29.338
+   ],
+   [
+    "laptop",
+    29.388,
+    29.888
+   ],
+   [
+    "sits",
+    29.963,
+    30.163
+   ],
+   [
+    "on",
+    30.213,
+    30.263
+   ],
+   [
+    "a",
+    30.263,
+    30.413
+   ],
+   [
+    "cookie",
+    30.413,
+    30.688
+   ],
+   [
+    "sheet,",
+    30.788,
+    31.063
+   ],
+   [
+    "like",
+    31.113,
+    31.263
+   ],
+   [
+    "it's",
+    31.288,
+    31.388
+   ],
+   [
+    "going",
+    31.438,
+    31.713
+   ],
+   [
+    "in",
+    31.738,
+    31.813
+   ],
+   [
+    "the",
+    31.813,
+    31.863
+   ],
+   [
+    "oven.",
+    31.963,
+    32.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

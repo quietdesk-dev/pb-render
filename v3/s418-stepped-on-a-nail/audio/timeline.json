@@ -1,0 +1,692 @@
+{
+ "s418_001": {
+  "start": 0.0,
+  "end": 3.645,
+  "onsets": [],
+  "text": "This girl stepped on a nail and ended up in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "stepped",
+    0.526,
+    0.776
+   ],
+   [
+    "on",
+    0.826,
+    0.876
+   ],
+   [
+    "a",
+    0.876,
+    1.001
+   ],
+   [
+    "nail",
+    1.001,
+    1.326
+   ],
+   [
+    "and",
+    1.376,
+    1.451
+   ],
+   [
+    "ended",
+    1.501,
+    1.751
+   ],
+   [
+    "up",
+    1.826,
+    1.901
+   ],
+   [
+    "in",
+    1.926,
+    2.001
+   ],
+   [
+    "the",
+    2.001,
+    2.051
+   ],
+   [
+    "hospital.",
+    2.101,
+    2.6
+   ],
+   [
+    "Here's",
+    2.926,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s418_002": {
+  "start": 3.645,
+  "end": 6.875,
+  "onsets": [],
+  "text": "She's running barefoot in the backyard and steps on an old board.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    3.951,
+    4.101
+   ],
+   [
+    "running",
+    4.151,
+    4.401
+   ],
+   [
+    "barefoot",
+    4.476,
+    4.826
+   ],
+   [
+    "in",
+    4.851,
+    4.951
+   ],
+   [
+    "the",
+    4.951,
+    5.001
+   ],
+   [
+    "backyard",
+    5.051,
+    5.576
+   ],
+   [
+    "and",
+    5.601,
+    5.676
+   ],
+   [
+    "steps",
+    5.751,
+    6.026
+   ],
+   [
+    "on",
+    6.076,
+    6.126
+   ],
+   [
+    "an",
+    6.176,
+    6.201
+   ],
+   [
+    "old",
+    6.251,
+    6.476
+   ],
+   [
+    "board.",
+    6.526,
+    6.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s418_003": {
+  "start": 6.875,
+  "end": 9.265,
+  "onsets": [],
+  "text": "A rusty nail goes deep into her foot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    7.251,
+    7.301
+   ],
+   [
+    "rusty",
+    7.376,
+    7.726
+   ],
+   [
+    "nail",
+    7.776,
+    8.101
+   ],
+   [
+    "goes",
+    8.151,
+    8.376
+   ],
+   [
+    "deep",
+    8.451,
+    8.651
+   ],
+   [
+    "into",
+    8.676,
+    8.851
+   ],
+   [
+    "her",
+    8.876,
+    8.976
+   ],
+   [
+    "foot.",
+    9.076,
+    9.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s418_004": {
+  "start": 9.265,
+  "end": 12.335,
+  "onsets": [],
+  "text": "She pulls it out, puts on a bandage, and tells no one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    9.701,
+    9.776
+   ],
+   [
+    "pulls",
+    9.826,
+    10.051
+   ],
+   [
+    "it",
+    10.076,
+    10.101
+   ],
+   [
+    "out,",
+    10.176,
+    10.35
+   ],
+   [
+    "puts",
+    10.476,
+    10.651
+   ],
+   [
+    "on",
+    10.701,
+    10.751
+   ],
+   [
+    "a",
+    10.751,
+    10.851
+   ],
+   [
+    "bandage,",
+    10.851,
+    11.276
+   ],
+   [
+    "and",
+    11.326,
+    11.401
+   ],
+   [
+    "tells",
+    11.451,
+    11.751
+   ],
+   [
+    "no",
+    11.801,
+    12.001
+   ],
+   [
+    "one.",
+    12.001,
+    12.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s418_005": {
+  "start": 12.335,
+  "end": 16.565,
+  "onsets": [],
+  "text": "A week later, her jaw feels tight, like she's been chewing gum all day.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    12.701,
+    12.751
+   ],
+   [
+    "week",
+    12.801,
+    13.001
+   ],
+   [
+    "later,",
+    13.051,
+    13.376
+   ],
+   [
+    "her",
+    13.451,
+    13.526
+   ],
+   [
+    "jaw",
+    13.576,
+    13.826
+   ],
+   [
+    "feels",
+    13.876,
+    14.126
+   ],
+   [
+    "tight,",
+    14.201,
+    14.501
+   ],
+   [
+    "like",
+    14.551,
+    14.676
+   ],
+   [
+    "she's",
+    14.726,
+    14.92
+   ],
+   [
+    "been",
+    14.976,
+    15.101
+   ],
+   [
+    "chewing",
+    15.151,
+    15.451
+   ],
+   [
+    "gum",
+    15.501,
+    15.726
+   ],
+   [
+    "all",
+    15.776,
+    15.976
+   ],
+   [
+    "day.",
+    16.026,
+    16.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s418_006": {
+  "start": 16.565,
+  "end": 19.745,
+  "onsets": [],
+  "text": "Then it locks shut, and her mom rushes her to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    16.826,
+    16.926
+   ],
+   [
+    "it",
+    16.951,
+    17.026
+   ],
+   [
+    "locks",
+    17.076,
+    17.376
+   ],
+   [
+    "shut,",
+    17.476,
+    17.68
+   ],
+   [
+    "and",
+    17.801,
+    17.876
+   ],
+   [
+    "her",
+    17.901,
+    18.001
+   ],
+   [
+    "mom",
+    18.076,
+    18.426
+   ],
+   [
+    "rushes",
+    18.501,
+    18.801
+   ],
+   [
+    "her",
+    18.826,
+    18.901
+   ],
+   [
+    "to",
+    18.951,
+    19.001
+   ],
+   [
+    "the",
+    19.026,
+    19.126
+   ],
+   [
+    "ER.",
+    19.201,
+    19.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s418_007": {
+  "start": 19.745,
+  "end": 23.915,
+  "onsets": [],
+  "text": "Germs from the dirt caused tetanus, and she was behind on her shots.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    20.151,
+    20.526
+   ],
+   [
+    "from",
+    20.576,
+    20.726
+   ],
+   [
+    "the",
+    20.726,
+    20.801
+   ],
+   [
+    "dirt",
+    20.876,
+    21.05
+   ],
+   [
+    "caused",
+    21.151,
+    21.44
+   ],
+   [
+    "tetanus,",
+    21.551,
+    22.03
+   ],
+   [
+    "and",
+    22.251,
+    22.326
+   ],
+   [
+    "she",
+    22.376,
+    22.451
+   ],
+   [
+    "was",
+    22.476,
+    22.576
+   ],
+   [
+    "behind",
+    22.626,
+    23.076
+   ],
+   [
+    "on",
+    23.126,
+    23.176
+   ],
+   [
+    "her",
+    23.201,
+    23.276
+   ],
+   [
+    "shots.",
+    23.351,
+    23.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s418_008": {
+  "start": 23.915,
+  "end": 27.515,
+  "onsets": [],
+  "text": "She spends weeks in the hospital before her muscles let go.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    24.276,
+    24.351
+   ],
+   [
+    "spends",
+    24.401,
+    24.701
+   ],
+   [
+    "weeks",
+    24.776,
+    25.051
+   ],
+   [
+    "in",
+    25.076,
+    25.176
+   ],
+   [
+    "the",
+    25.176,
+    25.226
+   ],
+   [
+    "hospital",
+    25.276,
+    25.801
+   ],
+   [
+    "before",
+    25.851,
+    26.101
+   ],
+   [
+    "her",
+    26.126,
+    26.201
+   ],
+   [
+    "muscles",
+    26.251,
+    26.601
+   ],
+   [
+    "let",
+    26.651,
+    26.826
+   ],
+   [
+    "go.",
+    26.876,
+    27.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s418_009": {
+  "start": 27.515,
+  "end": 31.94,
+  "onsets": [],
+  "text": "Now her brother sweeps the backyard with a giant magnet, like he's looking for treasure.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    27.676,
+    27.951
+   ],
+   [
+    "her",
+    28.001,
+    28.076
+   ],
+   [
+    "brother",
+    28.126,
+    28.376
+   ],
+   [
+    "sweeps",
+    28.451,
+    28.75
+   ],
+   [
+    "the",
+    28.776,
+    28.826
+   ],
+   [
+    "backyard",
+    28.876,
+    29.376
+   ],
+   [
+    "with",
+    29.426,
+    29.526
+   ],
+   [
+    "a",
+    29.551,
+    29.576
+   ],
+   [
+    "giant",
+    29.651,
+    30.051
+   ],
+   [
+    "magnet,",
+    30.101,
+    30.51
+   ],
+   [
+    "like",
+    30.651,
+    30.826
+   ],
+   [
+    "he's",
+    30.851,
+    31.001
+   ],
+   [
+    "looking",
+    31.051,
+    31.301
+   ],
+   [
+    "for",
+    31.351,
+    31.451
+   ],
+   [
+    "treasure.",
+    31.501,
+    31.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
