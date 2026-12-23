@@ -1,0 +1,18 @@
+{
+ "stub": "s552-snow-fort-tunnel",
+ "mode": "plain",
+ "phonemes": 575,
+ "batches": [
+  [
+   317,
+   257
+  ]
+ ],
+ "take_s": 30.492,
+ "words": 107,
+ "words_per_s": 3.51,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.419,
+ "problems": []
+}

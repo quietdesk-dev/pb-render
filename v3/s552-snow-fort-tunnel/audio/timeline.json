@@ -1,0 +1,672 @@
+{
+ "s552_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This guy built a snow fort, and only his dog could help. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "built",
+    0.526,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.776
+   ],
+   [
+    "snow",
+    0.851,
+    1.126
+   ],
+   [
+    "fort,",
+    1.201,
+    1.501
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "only",
+    1.676,
+    1.951
+   ],
+   [
+    "his",
+    1.976,
+    2.101
+   ],
+   [
+    "dog",
+    2.176,
+    2.451
+   ],
+   [
+    "could",
+    2.501,
+    2.576
+   ],
+   [
+    "help.",
+    2.626,
+    2.88
+   ],
+   [
+    "Here's",
+    3.176,
+    3.401
+   ],
+   [
+    "what",
+    3.451,
+    3.576
+   ],
+   [
+    "happened.",
+    3.626,
+    4.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s552_002": {
+  "start": 4.075,
+  "end": 7.735,
+  "onsets": [],
+  "text": "A snowplow leaves a mountain of snow next to his driveway.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    4.451,
+    4.501
+   ],
+   [
+    "snowplow",
+    4.576,
+    5.126
+   ],
+   [
+    "leaves",
+    5.176,
+    5.401
+   ],
+   [
+    "a",
+    5.426,
+    5.476
+   ],
+   [
+    "mountain",
+    5.551,
+    5.876
+   ],
+   [
+    "of",
+    5.901,
+    5.976
+   ],
+   [
+    "snow",
+    6.051,
+    6.376
+   ],
+   [
+    "next",
+    6.426,
+    6.651
+   ],
+   [
+    "to",
+    6.676,
+    6.726
+   ],
+   [
+    "his",
+    6.751,
+    6.87
+   ],
+   [
+    "driveway.",
+    6.926,
+    7.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s552_003": {
+  "start": 7.735,
+  "end": 9.865,
+  "onsets": [],
+  "text": "He digs a tunnel, all the way to the middle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.801,
+    7.876
+   ],
+   [
+    "digs",
+    7.951,
+    8.151
+   ],
+   [
+    "a",
+    8.176,
+    8.226
+   ],
+   [
+    "tunnel,",
+    8.301,
+    8.626
+   ],
+   [
+    "all",
+    8.726,
+    8.901
+   ],
+   [
+    "the",
+    8.926,
+    9.001
+   ],
+   [
+    "way",
+    9.051,
+    9.251
+   ],
+   [
+    "to",
+    9.301,
+    9.351
+   ],
+   [
+    "the",
+    9.376,
+    9.426
+   ],
+   [
+    "middle.",
+    9.476,
+    9.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s552_004": {
+  "start": 9.865,
+  "end": 13.015,
+  "onsets": [],
+  "text": "Then the roof drops, and it's dark, and it's really quiet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    10.151,
+    10.301
+   ],
+   [
+    "the",
+    10.326,
+    10.376
+   ],
+   [
+    "roof",
+    10.426,
+    10.62
+   ],
+   [
+    "drops,",
+    10.701,
+    11.101
+   ],
+   [
+    "and",
+    11.151,
+    11.226
+   ],
+   [
+    "it's",
+    11.251,
+    11.401
+   ],
+   [
+    "dark,",
+    11.476,
+    11.826
+   ],
+   [
+    "and",
+    11.901,
+    11.976
+   ],
+   [
+    "it's",
+    12.001,
+    12.126
+   ],
+   [
+    "really",
+    12.176,
+    12.42
+   ],
+   [
+    "quiet.",
+    12.501,
+    12.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s552_005": {
+  "start": 13.015,
+  "end": 16.505,
+  "onsets": [],
+  "text": "Snow from a plow is heavy, and he can't move one finger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Snow",
+    13.401,
+    13.676
+   ],
+   [
+    "from",
+    13.726,
+    13.826
+   ],
+   [
+    "a",
+    13.851,
+    13.876
+   ],
+   [
+    "plow",
+    13.951,
+    14.301
+   ],
+   [
+    "is",
+    14.351,
+    14.451
+   ],
+   [
+    "heavy,",
+    14.501,
+    14.801
+   ],
+   [
+    "and",
+    14.851,
+    14.926
+   ],
+   [
+    "he",
+    14.951,
+    15.026
+   ],
+   [
+    "can't",
+    15.076,
+    15.301
+   ],
+   [
+    "move",
+    15.351,
+    15.576
+   ],
+   [
+    "one",
+    15.626,
+    15.801
+   ],
+   [
+    "finger.",
+    15.876,
+    16.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s552_006": {
+  "start": 16.505,
+  "end": 19.935,
+  "onsets": [],
+  "text": "His mom's inside with the music on, and she can't hear him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.805,
+    16.93
+   ],
+   [
+    "mom's",
+    17.005,
+    17.43
+   ],
+   [
+    "inside",
+    17.48,
+    18.005
+   ],
+   [
+    "with",
+    18.03,
+    18.155
+   ],
+   [
+    "the",
+    18.155,
+    18.205
+   ],
+   [
+    "music",
+    18.255,
+    18.605
+   ],
+   [
+    "on,",
+    18.655,
+    18.88
+   ],
+   [
+    "and",
+    18.93,
+    19.005
+   ],
+   [
+    "she",
+    19.055,
+    19.13
+   ],
+   [
+    "can't",
+    19.18,
+    19.405
+   ],
+   [
+    "hear",
+    19.455,
+    19.655
+   ],
+   [
+    "him.",
+    19.705,
+    19.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s552_007": {
+  "start": 19.935,
+  "end": 23.285,
+  "onsets": [],
+  "text": "But his dog hears him, and she digs until she finds a boot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    20.305,
+    20.405
+   ],
+   [
+    "his",
+    20.43,
+    20.555
+   ],
+   [
+    "dog",
+    20.63,
+    20.955
+   ],
+   [
+    "hears",
+    21.005,
+    21.28
+   ],
+   [
+    "him,",
+    21.33,
+    21.505
+   ],
+   [
+    "and",
+    21.58,
+    21.655
+   ],
+   [
+    "she",
+    21.705,
+    21.805
+   ],
+   [
+    "digs",
+    21.88,
+    22.23
+   ],
+   [
+    "until",
+    22.255,
+    22.455
+   ],
+   [
+    "she",
+    22.505,
+    22.58
+   ],
+   [
+    "finds",
+    22.63,
+    22.88
+   ],
+   [
+    "a",
+    22.905,
+    22.93
+   ],
+   [
+    "boot.",
+    23.005,
+    23.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s552_008": {
+  "start": 23.285,
+  "end": 26.615,
+  "onsets": [],
+  "text": "The mailman grabs a shovel and pulls him out by the legs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.705,
+    23.78
+   ],
+   [
+    "mailman",
+    23.83,
+    24.205
+   ],
+   [
+    "grabs",
+    24.255,
+    24.58
+   ],
+   [
+    "a",
+    24.605,
+    24.655
+   ],
+   [
+    "shovel",
+    24.755,
+    25.055
+   ],
+   [
+    "and",
+    25.105,
+    25.18
+   ],
+   [
+    "pulls",
+    25.23,
+    25.455
+   ],
+   [
+    "him",
+    25.48,
+    25.58
+   ],
+   [
+    "out",
+    25.605,
+    25.75
+   ],
+   [
+    "by",
+    25.83,
+    25.955
+   ],
+   [
+    "the",
+    25.98,
+    26.055
+   ],
+   [
+    "legs.",
+    26.105,
+    26.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s552_009": {
+  "start": 26.615,
+  "end": 30.13,
+  "onsets": [],
+  "text": "In April, the pile finally melts, and there's his other boot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    26.93,
+    27.03
+   ],
+   [
+    "April,",
+    27.08,
+    27.5
+   ],
+   [
+    "the",
+    27.655,
+    27.705
+   ],
+   [
+    "pile",
+    27.78,
+    28.155
+   ],
+   [
+    "finally",
+    28.23,
+    28.63
+   ],
+   [
+    "melts,",
+    28.705,
+    29.03
+   ],
+   [
+    "and",
+    29.105,
+    29.18
+   ],
+   [
+    "there's",
+    29.205,
+    29.405
+   ],
+   [
+    "his",
+    29.43,
+    29.555
+   ],
+   [
+    "other",
+    29.605,
+    29.805
+   ],
+   [
+    "boot.",
+    29.855,
+    30.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
