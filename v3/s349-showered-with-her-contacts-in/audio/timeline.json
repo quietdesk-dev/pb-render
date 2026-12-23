@@ -1,0 +1,637 @@
+{
+ "s349_001": {
+  "start": 0.0,
+  "end": 4.365,
+  "onsets": [],
+  "text": "This girl showered with her contacts in and almost went blind. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "showered",
+    0.601,
+    0.951
+   ],
+   [
+    "with",
+    0.976,
+    1.076
+   ],
+   [
+    "her",
+    1.101,
+    1.176
+   ],
+   [
+    "contacts",
+    1.226,
+    1.851
+   ],
+   [
+    "in",
+    1.901,
+    1.976
+   ],
+   [
+    "and",
+    2.001,
+    2.076
+   ],
+   [
+    "almost",
+    2.126,
+    2.5
+   ],
+   [
+    "went",
+    2.551,
+    2.701
+   ],
+   [
+    "blind.",
+    2.751,
+    3.23
+   ],
+   [
+    "Here's",
+    3.601,
+    3.851
+   ],
+   [
+    "why.",
+    3.926,
+    4.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s349_002": {
+  "start": 4.365,
+  "end": 7.765,
+  "onsets": [],
+  "text": "Every morning, she jumps in the shower with her contacts still in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    4.676,
+    4.926
+   ],
+   [
+    "morning,",
+    4.976,
+    5.326
+   ],
+   [
+    "she",
+    5.401,
+    5.476
+   ],
+   [
+    "jumps",
+    5.551,
+    5.851
+   ],
+   [
+    "in",
+    5.876,
+    5.976
+   ],
+   [
+    "the",
+    5.976,
+    6.051
+   ],
+   [
+    "shower",
+    6.126,
+    6.451
+   ],
+   [
+    "with",
+    6.476,
+    6.551
+   ],
+   [
+    "her",
+    6.576,
+    6.651
+   ],
+   [
+    "contacts",
+    6.701,
+    7.226
+   ],
+   [
+    "still",
+    7.276,
+    7.501
+   ],
+   [
+    "in.",
+    7.551,
+    7.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s349_003": {
+  "start": 7.765,
+  "end": 11.095,
+  "onsets": [],
+  "text": "Sometimes she even rinses her lens case with tap water.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Sometimes",
+    8.176,
+    8.676
+   ],
+   [
+    "she",
+    8.726,
+    8.801
+   ],
+   [
+    "even",
+    8.851,
+    9.126
+   ],
+   [
+    "rinses",
+    9.176,
+    9.476
+   ],
+   [
+    "her",
+    9.501,
+    9.601
+   ],
+   [
+    "lens",
+    9.651,
+    9.95
+   ],
+   [
+    "case",
+    10.001,
+    10.251
+   ],
+   [
+    "with",
+    10.301,
+    10.4
+   ],
+   [
+    "tap",
+    10.501,
+    10.726
+   ],
+   [
+    "water.",
+    10.776,
+    11.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s349_004": {
+  "start": 11.095,
+  "end": 14.815,
+  "onsets": [],
+  "text": "A tiny germ in the water gets trapped under one lens.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    11.466,
+    11.626
+   ],
+   [
+    "tiny",
+    11.626,
+    11.976
+   ],
+   [
+    "germ",
+    12.051,
+    12.426
+   ],
+   [
+    "in",
+    12.451,
+    12.551
+   ],
+   [
+    "the",
+    12.551,
+    12.601
+   ],
+   [
+    "water",
+    12.651,
+    12.926
+   ],
+   [
+    "gets",
+    12.976,
+    13.2
+   ],
+   [
+    "trapped",
+    13.251,
+    13.526
+   ],
+   [
+    "under",
+    13.576,
+    13.751
+   ],
+   [
+    "one",
+    13.801,
+    13.976
+   ],
+   [
+    "lens.",
+    14.026,
+    14.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s349_005": {
+  "start": 14.815,
+  "end": 17.975,
+  "onsets": [],
+  "text": "Days later, her eye turns red, and it hurts to look at light.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Days",
+    15.08,
+    15.33
+   ],
+   [
+    "later,",
+    15.38,
+    15.63
+   ],
+   [
+    "her",
+    15.68,
+    15.805
+   ],
+   [
+    "eye",
+    15.88,
+    16.1
+   ],
+   [
+    "turns",
+    16.155,
+    16.48
+   ],
+   [
+    "red,",
+    16.53,
+    16.78
+   ],
+   [
+    "and",
+    16.83,
+    16.905
+   ],
+   [
+    "it",
+    16.93,
+    16.98
+   ],
+   [
+    "hurts",
+    17.03,
+    17.3
+   ],
+   [
+    "to",
+    17.355,
+    17.43
+   ],
+   [
+    "look",
+    17.48,
+    17.605
+   ],
+   [
+    "at",
+    17.63,
+    17.73
+   ],
+   [
+    "light.",
+    17.78,
+    17.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s349_006": {
+  "start": 17.975,
+  "end": 22.635,
+  "onsets": [],
+  "text": "The germ is eating into the clear front of her eye. It's rare, but it happens.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.38,
+    18.43
+   ],
+   [
+    "germ",
+    18.505,
+    18.88
+   ],
+   [
+    "is",
+    18.93,
+    19.03
+   ],
+   [
+    "eating",
+    19.105,
+    19.355
+   ],
+   [
+    "into",
+    19.38,
+    19.53
+   ],
+   [
+    "the",
+    19.555,
+    19.605
+   ],
+   [
+    "clear",
+    19.655,
+    19.88
+   ],
+   [
+    "front",
+    19.955,
+    20.155
+   ],
+   [
+    "of",
+    20.18,
+    20.23
+   ],
+   [
+    "her",
+    20.255,
+    20.38
+   ],
+   [
+    "eye.",
+    20.455,
+    20.74
+   ],
+   [
+    "It's",
+    21.055,
+    21.205
+   ],
+   [
+    "rare,",
+    21.28,
+    21.605
+   ],
+   [
+    "but",
+    21.655,
+    21.755
+   ],
+   [
+    "it",
+    21.78,
+    21.83
+   ],
+   [
+    "happens.",
+    21.88,
+    22.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s349_007": {
+  "start": 22.635,
+  "end": 24.815,
+  "onsets": [],
+  "text": "Her mom rushes her to an eye doctor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    22.705,
+    22.805
+   ],
+   [
+    "mom",
+    22.88,
+    23.23
+   ],
+   [
+    "rushes",
+    23.305,
+    23.605
+   ],
+   [
+    "her",
+    23.63,
+    23.705
+   ],
+   [
+    "to",
+    23.755,
+    23.855
+   ],
+   [
+    "an",
+    23.905,
+    23.98
+   ],
+   [
+    "eye",
+    24.055,
+    24.23
+   ],
+   [
+    "doctor.",
+    24.28,
+    24.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s349_008": {
+  "start": 24.815,
+  "end": 27.875,
+  "onsets": [],
+  "text": "Months of eye drops, and her eye slowly clears.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Months",
+    25.105,
+    25.33
+   ],
+   [
+    "of",
+    25.355,
+    25.405
+   ],
+   [
+    "eye",
+    25.455,
+    25.68
+   ],
+   [
+    "drops,",
+    25.755,
+    26.155
+   ],
+   [
+    "and",
+    26.205,
+    26.28
+   ],
+   [
+    "her",
+    26.305,
+    26.42
+   ],
+   [
+    "eye",
+    26.505,
+    26.73
+   ],
+   [
+    "slowly",
+    26.805,
+    27.15
+   ],
+   [
+    "clears.",
+    27.23,
+    27.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s349_009": {
+  "start": 27.875,
+  "end": 30.67,
+  "onsets": [],
+  "text": "Now she takes her showers wearing swim goggles.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    28.08,
+    28.33
+   ],
+   [
+    "she",
+    28.38,
+    28.455
+   ],
+   [
+    "takes",
+    28.505,
+    28.68
+   ],
+   [
+    "her",
+    28.705,
+    28.805
+   ],
+   [
+    "showers",
+    28.905,
+    29.305
+   ],
+   [
+    "wearing",
+    29.355,
+    29.655
+   ],
+   [
+    "swim",
+    29.73,
+    29.98
+   ],
+   [
+    "goggles.",
+    30.03,
+    30.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
