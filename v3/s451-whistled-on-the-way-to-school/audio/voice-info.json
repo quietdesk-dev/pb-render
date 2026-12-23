@@ -1,0 +1,18 @@
+{
+ "stub": "s451-whistled-on-the-way-to-school",
+ "mode": "plain",
+ "phonemes": 561,
+ "batches": [
+  [
+   286,
+   274
+  ]
+ ],
+ "take_s": 30.428,
+ "words": 103,
+ "words_per_s": 3.39,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.494,
+ "problems": []
+}

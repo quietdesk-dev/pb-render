@@ -1,0 +1,652 @@
+{
+ "s451_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This guy whistled a song, and something started following him. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.551
+   ],
+   [
+    "whistled",
+    0.601,
+    0.876
+   ],
+   [
+    "a",
+    0.901,
+    0.951
+   ],
+   [
+    "song,",
+    1.026,
+    1.301
+   ],
+   [
+    "and",
+    1.351,
+    1.426
+   ],
+   [
+    "something",
+    1.476,
+    1.776
+   ],
+   [
+    "started",
+    1.826,
+    2.176
+   ],
+   [
+    "following",
+    2.251,
+    2.701
+   ],
+   [
+    "him.",
+    2.726,
+    2.9
+   ],
+   [
+    "Here's",
+    3.201,
+    3.426
+   ],
+   [
+    "what",
+    3.476,
+    3.601
+   ],
+   [
+    "happened.",
+    3.651,
+    4.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s451_002": {
+  "start": 4.075,
+  "end": 7.735,
+  "onsets": [],
+  "text": "He's walking to school, whistling the same song over and over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.376,
+    4.501
+   ],
+   [
+    "walking",
+    4.551,
+    4.826
+   ],
+   [
+    "to",
+    4.876,
+    4.951
+   ],
+   [
+    "school,",
+    5.026,
+    5.451
+   ],
+   [
+    "whistling",
+    5.526,
+    5.851
+   ],
+   [
+    "the",
+    5.876,
+    5.926
+   ],
+   [
+    "same",
+    6.001,
+    6.251
+   ],
+   [
+    "song",
+    6.326,
+    6.626
+   ],
+   [
+    "over",
+    6.676,
+    6.926
+   ],
+   [
+    "and",
+    6.976,
+    7.051
+   ],
+   [
+    "over.",
+    7.076,
+    7.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s451_003": {
+  "start": 7.735,
+  "end": 10.565,
+  "onsets": [],
+  "text": "Dogs hear high sounds much better than we do.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Dogs",
+    7.776,
+    8.151
+   ],
+   [
+    "hear",
+    8.201,
+    8.376
+   ],
+   [
+    "high",
+    8.451,
+    8.701
+   ],
+   [
+    "sounds",
+    8.776,
+    9.151
+   ],
+   [
+    "much",
+    9.201,
+    9.41
+   ],
+   [
+    "better",
+    9.476,
+    9.676
+   ],
+   [
+    "than",
+    9.726,
+    9.826
+   ],
+   [
+    "we",
+    9.876,
+    10.001
+   ],
+   [
+    "do.",
+    10.051,
+    10.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s451_004": {
+  "start": 10.565,
+  "end": 13.635,
+  "onsets": [],
+  "text": "One dog jumps a fence and walks right behind him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    10.726,
+    10.901
+   ],
+   [
+    "dog",
+    10.951,
+    11.276
+   ],
+   [
+    "jumps",
+    11.326,
+    11.601
+   ],
+   [
+    "a",
+    11.626,
+    11.651
+   ],
+   [
+    "fence",
+    11.726,
+    12.026
+   ],
+   [
+    "and",
+    12.051,
+    12.126
+   ],
+   [
+    "walks",
+    12.176,
+    12.451
+   ],
+   [
+    "right",
+    12.526,
+    12.7
+   ],
+   [
+    "behind",
+    12.776,
+    13.176
+   ],
+   [
+    "him.",
+    13.201,
+    13.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s451_005": {
+  "start": 13.635,
+  "end": 15.455,
+  "onsets": [],
+  "text": "By the corner, there are six.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    13.676,
+    13.801
+   ],
+   [
+    "the",
+    13.826,
+    13.876
+   ],
+   [
+    "corner,",
+    13.926,
+    14.351
+   ],
+   [
+    "there",
+    14.451,
+    14.576
+   ],
+   [
+    "are",
+    14.626,
+    14.726
+   ],
+   [
+    "six.",
+    14.826,
+    15.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s451_006": {
+  "start": 15.455,
+  "end": 18.725,
+  "onsets": [],
+  "text": "He runs, so they think it's a game, and now they run too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.759,
+    15.834
+   ],
+   [
+    "runs,",
+    15.884,
+    16.259
+   ],
+   [
+    "so",
+    16.334,
+    16.434
+   ],
+   [
+    "they",
+    16.459,
+    16.559
+   ],
+   [
+    "think",
+    16.634,
+    16.784
+   ],
+   [
+    "it's",
+    16.809,
+    16.909
+   ],
+   [
+    "a",
+    16.934,
+    16.984
+   ],
+   [
+    "game,",
+    17.059,
+    17.409
+   ],
+   [
+    "and",
+    17.484,
+    17.559
+   ],
+   [
+    "now",
+    17.609,
+    17.859
+   ],
+   [
+    "they",
+    17.909,
+    18.009
+   ],
+   [
+    "run",
+    18.059,
+    18.259
+   ],
+   [
+    "too.",
+    18.334,
+    18.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s451_007": {
+  "start": 18.725,
+  "end": 22.725,
+  "onsets": [],
+  "text": "A dog walker comes around the corner, and her five dogs take off with her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    19.084,
+    19.134
+   ],
+   [
+    "dog",
+    19.209,
+    19.534
+   ],
+   [
+    "walker",
+    19.584,
+    19.92
+   ],
+   [
+    "comes",
+    19.984,
+    20.209
+   ],
+   [
+    "around",
+    20.259,
+    20.484
+   ],
+   [
+    "the",
+    20.509,
+    20.559
+   ],
+   [
+    "corner,",
+    20.609,
+    20.959
+   ],
+   [
+    "and",
+    21.009,
+    21.084
+   ],
+   [
+    "her",
+    21.109,
+    21.184
+   ],
+   [
+    "five",
+    21.259,
+    21.584
+   ],
+   [
+    "dogs",
+    21.659,
+    22.034
+   ],
+   [
+    "take",
+    22.084,
+    22.234
+   ],
+   [
+    "off",
+    22.284,
+    22.459
+   ],
+   [
+    "with",
+    22.484,
+    22.584
+   ],
+   [
+    "her.",
+    22.609,
+    22.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s451_008": {
+  "start": 22.725,
+  "end": 25.895,
+  "onsets": [],
+  "text": "He dives into class right as the bell rings.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.134,
+    23.209
+   ],
+   [
+    "dives",
+    23.284,
+    23.659
+   ],
+   [
+    "into",
+    23.684,
+    23.84
+   ],
+   [
+    "class",
+    23.909,
+    24.259
+   ],
+   [
+    "right",
+    24.334,
+    24.584
+   ],
+   [
+    "as",
+    24.634,
+    24.734
+   ],
+   [
+    "the",
+    24.784,
+    24.834
+   ],
+   [
+    "bell",
+    24.884,
+    25.109
+   ],
+   [
+    "rings.",
+    25.159,
+    25.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s451_009": {
+  "start": 25.895,
+  "end": 30.18,
+  "onsets": [],
+  "text": "When he looks up, eleven dogs are in the front row, and one has its paw up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    26.059,
+    26.159
+   ],
+   [
+    "he",
+    26.184,
+    26.259
+   ],
+   [
+    "looks",
+    26.309,
+    26.509
+   ],
+   [
+    "up,",
+    26.559,
+    26.79
+   ],
+   [
+    "eleven",
+    26.984,
+    27.359
+   ],
+   [
+    "dogs",
+    27.409,
+    27.784
+   ],
+   [
+    "are",
+    27.834,
+    27.909
+   ],
+   [
+    "in",
+    27.934,
+    28.034
+   ],
+   [
+    "the",
+    28.034,
+    28.084
+   ],
+   [
+    "front",
+    28.159,
+    28.409
+   ],
+   [
+    "row,",
+    28.484,
+    28.809
+   ],
+   [
+    "and",
+    28.884,
+    28.959
+   ],
+   [
+    "one",
+    29.009,
+    29.184
+   ],
+   [
+    "has",
+    29.234,
+    29.359
+   ],
+   [
+    "its",
+    29.384,
+    29.52
+   ],
+   [
+    "paw",
+    29.609,
+    29.809
+   ],
+   [
+    "up.",
+    29.859,
+    30.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
