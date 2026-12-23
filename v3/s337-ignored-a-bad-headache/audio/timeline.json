@@ -1,0 +1,612 @@
+{
+ "s337_001": {
+  "start": 0.0,
+  "end": 3.265,
+  "onsets": [],
+  "text": "This girl ignored a headache and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "ignored",
+    0.551,
+    0.901
+   ],
+   [
+    "a",
+    0.926,
+    0.951
+   ],
+   [
+    "headache",
+    1.001,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "almost",
+    1.551,
+    1.88
+   ],
+   [
+    "died.",
+    1.951,
+    2.33
+   ],
+   [
+    "Here's",
+    2.576,
+    2.826
+   ],
+   [
+    "why.",
+    2.901,
+    3.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s337_002": {
+  "start": 3.265,
+  "end": 5.785,
+  "onsets": [],
+  "text": "She blames finals week and keeps studying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.576,
+    3.651
+   ],
+   [
+    "blames",
+    3.701,
+    4.026
+   ],
+   [
+    "finals",
+    4.101,
+    4.526
+   ],
+   [
+    "week",
+    4.601,
+    4.826
+   ],
+   [
+    "and",
+    4.851,
+    4.926
+   ],
+   [
+    "keeps",
+    4.976,
+    5.201
+   ],
+   [
+    "studying.",
+    5.251,
+    5.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s337_003": {
+  "start": 5.785,
+  "end": 9.395,
+  "onsets": [],
+  "text": "By the next day, her neck is stiff, and light hurts her eyes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    6.151,
+    6.251
+   ],
+   [
+    "the",
+    6.276,
+    6.326
+   ],
+   [
+    "next",
+    6.376,
+    6.61
+   ],
+   [
+    "day,",
+    6.676,
+    6.876
+   ],
+   [
+    "her",
+    6.926,
+    7.026
+   ],
+   [
+    "neck",
+    7.076,
+    7.251
+   ],
+   [
+    "is",
+    7.301,
+    7.376
+   ],
+   [
+    "stiff,",
+    7.451,
+    7.776
+   ],
+   [
+    "and",
+    7.851,
+    7.926
+   ],
+   [
+    "light",
+    7.976,
+    8.201
+   ],
+   [
+    "hurts",
+    8.251,
+    8.501
+   ],
+   [
+    "her",
+    8.526,
+    8.626
+   ],
+   [
+    "eyes.",
+    8.676,
+    9.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s337_004": {
+  "start": 9.395,
+  "end": 11.885,
+  "onsets": [],
+  "text": "Germs are swelling the covering around her brain.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    9.476,
+    9.926
+   ],
+   [
+    "are",
+    9.951,
+    10.051
+   ],
+   [
+    "swelling",
+    10.151,
+    10.526
+   ],
+   [
+    "the",
+    10.551,
+    10.601
+   ],
+   [
+    "covering",
+    10.651,
+    11.001
+   ],
+   [
+    "around",
+    11.051,
+    11.276
+   ],
+   [
+    "her",
+    11.301,
+    11.376
+   ],
+   [
+    "brain.",
+    11.426,
+    11.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s337_005": {
+  "start": 11.885,
+  "end": 15.225,
+  "onsets": [],
+  "text": "Now she has a fever, and she can barely get off the couch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    12.201,
+    12.451
+   ],
+   [
+    "she",
+    12.501,
+    12.576
+   ],
+   [
+    "has",
+    12.601,
+    12.701
+   ],
+   [
+    "a",
+    12.726,
+    12.751
+   ],
+   [
+    "fever,",
+    12.826,
+    13.201
+   ],
+   [
+    "and",
+    13.276,
+    13.351
+   ],
+   [
+    "she",
+    13.401,
+    13.476
+   ],
+   [
+    "can",
+    13.526,
+    13.651
+   ],
+   [
+    "barely",
+    13.701,
+    14.001
+   ],
+   [
+    "get",
+    14.051,
+    14.151
+   ],
+   [
+    "off",
+    14.176,
+    14.351
+   ],
+   [
+    "the",
+    14.376,
+    14.426
+   ],
+   [
+    "couch.",
+    14.476,
+    14.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s337_006": {
+  "start": 15.225,
+  "end": 17.575,
+  "onsets": [],
+  "text": "Her mom drives her to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.503,
+    15.603
+   ],
+   [
+    "mom",
+    15.678,
+    16.028
+   ],
+   [
+    "drives",
+    16.103,
+    16.478
+   ],
+   [
+    "her",
+    16.503,
+    16.578
+   ],
+   [
+    "to",
+    16.628,
+    16.678
+   ],
+   [
+    "the",
+    16.703,
+    16.803
+   ],
+   [
+    "ER.",
+    16.878,
+    17.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s337_007": {
+  "start": 17.575,
+  "end": 22.325,
+  "onsets": [],
+  "text": "The doctor says it's meningitis. It's rare, but it can get worse in hours.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.703,
+    17.753
+   ],
+   [
+    "doctor",
+    17.803,
+    18.203
+   ],
+   [
+    "says",
+    18.278,
+    18.528
+   ],
+   [
+    "it's",
+    18.578,
+    18.728
+   ],
+   [
+    "meningitis.",
+    18.803,
+    19.59
+   ],
+   [
+    "It's",
+    19.903,
+    20.053
+   ],
+   [
+    "rare,",
+    20.128,
+    20.453
+   ],
+   [
+    "but",
+    20.528,
+    20.628
+   ],
+   [
+    "it",
+    20.653,
+    20.703
+   ],
+   [
+    "can",
+    20.753,
+    20.853
+   ],
+   [
+    "get",
+    20.903,
+    21.053
+   ],
+   [
+    "worse",
+    21.103,
+    21.328
+   ],
+   [
+    "in",
+    21.378,
+    21.478
+   ],
+   [
+    "hours.",
+    21.553,
+    22.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s337_008": {
+  "start": 22.325,
+  "end": 25.315,
+  "onsets": [],
+  "text": "She gets strong medicine right away, and she recovers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    22.428,
+    22.503
+   ],
+   [
+    "gets",
+    22.553,
+    22.753
+   ],
+   [
+    "strong",
+    22.803,
+    23.178
+   ],
+   [
+    "medicine",
+    23.228,
+    23.653
+   ],
+   [
+    "right",
+    23.728,
+    23.928
+   ],
+   [
+    "away,",
+    23.978,
+    24.328
+   ],
+   [
+    "and",
+    24.378,
+    24.453
+   ],
+   [
+    "she",
+    24.503,
+    24.578
+   ],
+   [
+    "recovers.",
+    24.628,
+    25.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s337_009": {
+  "start": 25.315,
+  "end": 29.01,
+  "onsets": [],
+  "text": "Her teacher brings the final to the hospital, and she takes it in bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    25.628,
+    25.703
+   ],
+   [
+    "teacher",
+    25.778,
+    26.128
+   ],
+   [
+    "brings",
+    26.178,
+    26.478
+   ],
+   [
+    "the",
+    26.528,
+    26.578
+   ],
+   [
+    "final",
+    26.653,
+    27.028
+   ],
+   [
+    "to",
+    27.078,
+    27.128
+   ],
+   [
+    "the",
+    27.153,
+    27.203
+   ],
+   [
+    "hospital,",
+    27.253,
+    27.778
+   ],
+   [
+    "and",
+    27.828,
+    27.903
+   ],
+   [
+    "she",
+    27.953,
+    28.028
+   ],
+   [
+    "takes",
+    28.078,
+    28.328
+   ],
+   [
+    "it",
+    28.353,
+    28.403
+   ],
+   [
+    "in",
+    28.453,
+    28.553
+   ],
+   [
+    "bed.",
+    28.603,
+    28.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
