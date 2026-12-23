@@ -1,0 +1,667 @@
+{
+ "s582_001": {
+  "start": 0.0,
+  "end": 3.635,
+  "onsets": [],
+  "text": "This guy napped at a baseball game and woke up in it. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "napped",
+    0.526,
+    0.751
+   ],
+   [
+    "at",
+    0.776,
+    0.801
+   ],
+   [
+    "a",
+    0.801,
+    0.901
+   ],
+   [
+    "baseball",
+    0.901,
+    1.376
+   ],
+   [
+    "game",
+    1.426,
+    1.676
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "woke",
+    1.826,
+    2.026
+   ],
+   [
+    "up",
+    2.051,
+    2.201
+   ],
+   [
+    "in",
+    2.226,
+    2.276
+   ],
+   [
+    "it.",
+    2.326,
+    2.376
+   ],
+   [
+    "Here's",
+    2.676,
+    2.901
+   ],
+   [
+    "what",
+    2.951,
+    3.076
+   ],
+   [
+    "happened.",
+    3.126,
+    3.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s582_002": {
+  "start": 3.635,
+  "end": 6.995,
+  "onsets": [],
+  "text": "It starts to rain, the game stops, and he's really tired.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    3.926,
+    4.001
+   ],
+   [
+    "starts",
+    4.051,
+    4.376
+   ],
+   [
+    "to",
+    4.426,
+    4.501
+   ],
+   [
+    "rain,",
+    4.551,
+    4.926
+   ],
+   [
+    "the",
+    5.001,
+    5.051
+   ],
+   [
+    "game",
+    5.101,
+    5.326
+   ],
+   [
+    "stops,",
+    5.401,
+    5.776
+   ],
+   [
+    "and",
+    5.826,
+    5.901
+   ],
+   [
+    "he's",
+    5.926,
+    6.076
+   ],
+   [
+    "really",
+    6.151,
+    6.426
+   ],
+   [
+    "tired.",
+    6.501,
+    6.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s582_003": {
+  "start": 6.995,
+  "end": 10.845,
+  "onsets": [],
+  "text": "He finds a nice dry tunnel down by the field and lies down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.376,
+    7.451
+   ],
+   [
+    "finds",
+    7.501,
+    7.751
+   ],
+   [
+    "a",
+    7.776,
+    7.826
+   ],
+   [
+    "nice",
+    7.901,
+    8.22
+   ],
+   [
+    "dry",
+    8.301,
+    8.62
+   ],
+   [
+    "tunnel",
+    8.701,
+    9.001
+   ],
+   [
+    "down",
+    9.051,
+    9.301
+   ],
+   [
+    "by",
+    9.351,
+    9.476
+   ],
+   [
+    "the",
+    9.501,
+    9.551
+   ],
+   [
+    "field",
+    9.626,
+    9.951
+   ],
+   [
+    "and",
+    9.976,
+    10.051
+   ],
+   [
+    "lies",
+    10.101,
+    10.44
+   ],
+   [
+    "down.",
+    10.501,
+    10.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s582_004": {
+  "start": 10.845,
+  "end": 14.015,
+  "onsets": [],
+  "text": "It's the giant tube they roll the rain cover on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    11.176,
+    11.301
+   ],
+   [
+    "the",
+    11.326,
+    11.376
+   ],
+   [
+    "giant",
+    11.426,
+    11.76
+   ],
+   [
+    "tube",
+    11.851,
+    12.101
+   ],
+   [
+    "they",
+    12.151,
+    12.276
+   ],
+   [
+    "roll",
+    12.351,
+    12.601
+   ],
+   [
+    "the",
+    12.651,
+    12.726
+   ],
+   [
+    "rain",
+    12.776,
+    13.076
+   ],
+   [
+    "cover",
+    13.126,
+    13.401
+   ],
+   [
+    "on.",
+    13.451,
+    13.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s582_005": {
+  "start": 14.015,
+  "end": 17.355,
+  "onsets": [],
+  "text": "Ten workers run out and roll it across the whole field.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Ten",
+    14.176,
+    14.376
+   ],
+   [
+    "workers",
+    14.426,
+    14.801
+   ],
+   [
+    "run",
+    14.876,
+    15.051
+   ],
+   [
+    "out",
+    15.101,
+    15.326
+   ],
+   [
+    "and",
+    15.376,
+    15.451
+   ],
+   [
+    "roll",
+    15.526,
+    15.801
+   ],
+   [
+    "it",
+    15.851,
+    15.951
+   ],
+   [
+    "across",
+    16.001,
+    16.301
+   ],
+   [
+    "the",
+    16.351,
+    16.401
+   ],
+   [
+    "whole",
+    16.451,
+    16.676
+   ],
+   [
+    "field.",
+    16.751,
+    17.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s582_006": {
+  "start": 17.355,
+  "end": 20.295,
+  "onsets": [],
+  "text": "Inside, he goes around, and around, and around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside,",
+    17.644,
+    18.119
+   ],
+   [
+    "he",
+    18.169,
+    18.244
+   ],
+   [
+    "goes",
+    18.294,
+    18.544
+   ],
+   [
+    "around,",
+    18.594,
+    19.019
+   ],
+   [
+    "and",
+    19.069,
+    19.144
+   ],
+   [
+    "around,",
+    19.194,
+    19.644
+   ],
+   [
+    "and",
+    19.694,
+    19.769
+   ],
+   [
+    "around.",
+    19.819,
+    20.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s582_007": {
+  "start": 20.295,
+  "end": 25.155,
+  "onsets": [],
+  "text": "At home, his mom sees two feet go by on TV, and she knows those socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.719,
+    20.794
+   ],
+   [
+    "home,",
+    20.844,
+    21.219
+   ],
+   [
+    "his",
+    21.294,
+    21.419
+   ],
+   [
+    "mom",
+    21.494,
+    21.819
+   ],
+   [
+    "sees",
+    21.894,
+    22.11
+   ],
+   [
+    "two",
+    22.194,
+    22.369
+   ],
+   [
+    "feet",
+    22.444,
+    22.59
+   ],
+   [
+    "go",
+    22.644,
+    22.769
+   ],
+   [
+    "by",
+    22.819,
+    23.019
+   ],
+   [
+    "on",
+    23.044,
+    23.194
+   ],
+   [
+    "TV,",
+    23.269,
+    23.719
+   ],
+   [
+    "and",
+    23.769,
+    23.844
+   ],
+   [
+    "she",
+    23.894,
+    23.969
+   ],
+   [
+    "knows",
+    24.019,
+    24.269
+   ],
+   [
+    "those",
+    24.319,
+    24.494
+   ],
+   [
+    "socks.",
+    24.569,
+    25.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s582_008": {
+  "start": 25.155,
+  "end": 28.295,
+  "onsets": [],
+  "text": "The tube stops, and he falls out on second base.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.519,
+    25.569
+   ],
+   [
+    "tube",
+    25.644,
+    25.894
+   ],
+   [
+    "stops,",
+    25.944,
+    26.344
+   ],
+   [
+    "and",
+    26.394,
+    26.469
+   ],
+   [
+    "he",
+    26.494,
+    26.569
+   ],
+   [
+    "falls",
+    26.644,
+    26.869
+   ],
+   [
+    "out",
+    26.919,
+    27.094
+   ],
+   [
+    "on",
+    27.119,
+    27.269
+   ],
+   [
+    "second",
+    27.344,
+    27.619
+   ],
+   [
+    "base.",
+    27.669,
+    27.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s582_009": {
+  "start": 28.295,
+  "end": 31.61,
+  "onsets": [],
+  "text": "The umpire looks at him, spreads his arms, and calls him safe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.319,
+    28.419
+   ],
+   [
+    "umpire",
+    28.469,
+    28.919
+   ],
+   [
+    "looks",
+    28.969,
+    29.144
+   ],
+   [
+    "at",
+    29.194,
+    29.244
+   ],
+   [
+    "him,",
+    29.269,
+    29.48
+   ],
+   [
+    "spreads",
+    29.594,
+    29.919
+   ],
+   [
+    "his",
+    29.944,
+    30.069
+   ],
+   [
+    "arms,",
+    30.144,
+    30.494
+   ],
+   [
+    "and",
+    30.544,
+    30.619
+   ],
+   [
+    "calls",
+    30.669,
+    30.919
+   ],
+   [
+    "him",
+    30.944,
+    31.069
+   ],
+   [
+    "safe.",
+    31.144,
+    31.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

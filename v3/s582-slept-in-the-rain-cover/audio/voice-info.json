@@ -1,0 +1,18 @@
+{
+ "stub": "s582-slept-in-the-rain-cover",
+ "mode": "plain",
+ "phonemes": 588,
+ "batches": [
+  [
+   322,
+   265
+  ]
+ ],
+ "take_s": 31.879,
+ "words": 106,
+ "words_per_s": 3.33,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.405,
+ "problems": []
+}
