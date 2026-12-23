@@ -1,0 +1,83 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "bench"
+ ],
+ "cam": {
+  "pos": [
+   0.075,
+   0.775,
+   1.25
+  ],
+  "look": [
+   0,
+   0.66,
+   -1
+  ],
+  "fov": 47
+ },
+ "focus": 1.6066269013059629,
+ "points": {
+  "standFeet": [
+   767.2,
+   2829.3,
+   0.8791
+  ],
+  "standChest": [
+   766.4,
+   1680.3,
+   0.8769
+  ],
+  "standHead": [
+   766.1,
+   1198.6,
+   0.876
+  ],
+  "benchTop": [
+   722.8,
+   2069.9,
+   0.8424
+  ],
+  "toolbox": [
+   -143.3,
+   1861.7,
+   0.842
+  ],
+  "vise": [
+   1690.6,
+   1880,
+   0.8371
+  ],
+  "clock": [
+   878.5,
+   786.1,
+   0.9487
+  ],
+  "clockR": [
+   955.7,
+   785.8,
+   0.9486
+  ],
+  "floor": [
+   766.2,
+   2838.8,
+   0.8784
+  ]
+ },
+ "ppm": {
+  "standFeet": 2025.4,
+  "standChest": 2100.6,
+  "standHead": 2132.5,
+  "benchTop": 2696.4,
+  "toolbox": 2712.3,
+  "vise": 2799.1,
+  "clock": 875.8,
+  "clockR": 876.5,
+  "floor": 2037.8
+ },
+ "quads": {},
+ "notes": "GARAGE workbench: the hero standing behind the bench (standFeet, layer bench hides the legs: toolbox, vise, hammer), the tool wall + shelves behind"
+}

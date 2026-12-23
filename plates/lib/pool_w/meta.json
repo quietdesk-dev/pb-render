@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   0.975,
+   2.1
+  ],
+  "look": [
+   0,
+   0.5,
+   -2
+  ],
+  "fov": 54
+ },
+ "focus": 2.3881216468178503,
+ "points": {
+  "standFeet": [
+   716.5,
+   2221.2,
+   0.9205
+  ],
+  "standChest": [
+   713.9,
+   1580,
+   0.9183
+  ],
+  "standHead": [
+   712.9,
+   1307.8,
+   0.9174
+  ],
+  "edgeFeet": [
+   632.3,
+   2128.6,
+   0.9272
+  ],
+  "edgeChest": [
+   627.9,
+   1540,
+   0.9253
+  ],
+  "edgeHead": [
+   626,
+   1290.9,
+   0.9246
+  ],
+  "boardFeet": [
+   1245.8,
+   1408.9,
+   0.9691
+  ],
+  "boardChest": [
+   1250.4,
+   1153.4,
+   0.9688
+  ],
+  "boardHead": [
+   1252.3,
+   1047.5,
+   0.9687
+  ],
+  "water": [
+   810,
+   1827.8,
+   0.9528
+  ],
+  "floor": [
+   716.5,
+   2221.2,
+   0.9205
+  ]
+ },
+ "ppm": {
+  "standFeet": 1138,
+  "standChest": 1202.2,
+  "standHead": 1230,
+  "edgeFeet": 1042.8,
+  "edgeChest": 1096.4,
+  "edgeHead": 1119.5,
+  "boardFeet": 447.8,
+  "boardChest": 457.3,
+  "boardHead": 461.3,
+  "water": 676.5,
+  "floor": 1138
+ },
+ "quads": {},
+ "notes": "SWIMMING POOL wide (day): a person on the deck (standFeet; edgeFeet = right at the edge), lane ropes, floats, diving board (boardFeet, 0.62 m up), umbrellas"
+}

@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.275,
+   0.875,
+   1.55
+  ],
+  "look": [
+   -0.025,
+   0.61,
+   -0.9
+  ],
+  "fov": 54
+ },
+ "focus": 1.9884038825148174,
+ "points": {
+  "standFeet": [
+   708.6,
+   2303.6,
+   0.9065
+  ],
+  "standChest": [
+   705.6,
+   1548.6,
+   0.9038
+  ],
+  "standHead": [
+   704.3,
+   1226.9,
+   0.9026
+  ],
+  "washerDoor": [
+   318.3,
+   1896.4,
+   0.92
+  ],
+  "dryerDoor": [
+   757.1,
+   1911.1,
+   0.9184
+  ],
+  "basket": [
+   1488.9,
+   2131.9,
+   0.9038
+  ],
+  "shelf": [
+   600,
+   1136.6,
+   0.9257
+  ],
+  "floor": [
+   769.8,
+   2320.6,
+   0.9052
+  ]
+ },
+ "ppm": {
+  "standFeet": 1342.5,
+  "standChest": 1425.6,
+  "standHead": 1461.7,
+  "washerDoor": 1159.9,
+  "dryerDoor": 1182.5,
+  "basket": 1393.9,
+  "shelf": 1105.1,
+  "floor": 1362.2
+ },
+ "quads": {},
+ "notes": "LAUNDRY ROOM wide: a person in front of the washer + dryer (standFeet), clothes on the line, a full basket on the floor, ironing board left"
+}

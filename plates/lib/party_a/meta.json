@@ -1,0 +1,58 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.15,
+   0.875,
+   -0.95
+  ],
+  "look": [
+   -0.01,
+   0.86,
+   -2.8
+  ],
+  "fov": 50
+ },
+ "focus": 1.6072103160445428,
+ "points": {
+  "stageFeet": [
+   796.5,
+   2567.3,
+   0.88
+  ],
+  "stageChest": [
+   796.5,
+   1498.9,
+   0.8797
+  ],
+  "stageHead": [
+   796.4,
+   1060.6,
+   0.8795
+  ],
+  "mic": [
+   -70,
+   1172.9,
+   0.8749
+  ],
+  "floor": [
+   676.6,
+   3733.2,
+   0.8288
+  ]
+ },
+ "ppm": {
+  "stageFeet": 1861.9,
+  "stageChest": 1872.3,
+  "stageHead": 1876.7,
+  "mic": 1948.5,
+  "floor": 2651.6
+ },
+ "quads": {},
+ "notes": "PARTY HALL on the stage: a person standing under the balloon arch (stageFeet, 0.51 m up: use the point, not the floor), a mic stand at the left"
+}
