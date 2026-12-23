@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.125,
+   0.875,
+   2.1
+  ],
+  "look": [
+   -0.125,
+   0.775,
+   -2.5
+  ],
+  "fov": 52
+ },
+ "focus": 2.319752141932409,
+ "points": {
+  "standFeet": [
+   844.5,
+   2466,
+   0.916
+  ],
+  "standChest": [
+   844.7,
+   1751.6,
+   0.9156
+  ],
+  "standHead": [
+   844.7,
+   1457.5,
+   0.9154
+  ],
+  "backFeet": [
+   919,
+   1967.8,
+   0.9546
+  ],
+  "backChest": [
+   919.3,
+   1579.4,
+   0.9544
+  ],
+  "backHead": [
+   919.4,
+   1420.1,
+   0.9544
+  ],
+  "car": [
+   45.5,
+   1623.3,
+   0.9557
+  ],
+  "floor": [
+   813.4,
+   2465.4,
+   0.9161
+  ]
+ },
+ "ppm": {
+  "standFeet": 1247.3,
+  "standChest": 1260.5,
+  "standHead": 1266.1,
+  "backFeet": 676.9,
+  "backChest": 680.7,
+  "backHead": 682.4,
+  "car": 661.7,
+  "floor": 1246.6
+ },
+ "quads": {},
+ "notes": "SNOWY STREET (day): a person on the cleared sidewalk (standFeet) between snow banks, parked snowy cars at the left, fence + houses at the right"
+}

@@ -1,6 +1,6 @@
 # Cloud render (GitHub Actions, free): Powerbound Shorts
 
-- **Repo:** `yaruch-beep/pb-render`, **PRIVATE** (never make it public).
+- **Repo:** `quietdesk-dev/pb-render`, **PRIVATE** (never make it public).
 - **Local copy:** `C:\Users\ycbar\Videos\Powerbound\cloud-repo\` (outside OneDrive). It is NOT this folder: copy files there, then push.
 - **What it does:** it runs `filmc.mjs` (silent render), then `--sound` and the mixer, on a free Ubuntu runner. The mp4 comes back as an artifact that is kept 3 days.
 - **Workflow:** `.github/workflows/render.yml`. Its inputs are `spec`, `stub`, `plates`, `out_name`, plus `mixer` (default `v3cmix.py`) and `ep` (default `p05`).
@@ -18,15 +18,15 @@
    - Never copy keys, `.env`, `api-spend.json` or mp4s.
 2. **Push:** `cd C:\Users\ycbar\Videos\Powerbound\cloud-repo` → `git add -A` → `git commit -m "<stub>"` → `git push`.
 3. **Render (one command):**
-   `gh workflow run render.yml -R yaruch-beep/pb-render -f spec=<spec> -f stub=<stub> -f plates=<plate set> -f out_name="<Title of the Short>"`
+   `gh workflow run render.yml -R quietdesk-dev/pb-render -f spec=<spec> -f stub=<stub> -f plates=<plate set> -f out_name="<Title of the Short>"`
 4. **Watch:**
-   - get the run id: `gh run list -R yaruch-beep/pb-render --limit 1 --json databaseId --jq ".[0].databaseId"`;
-   - then `gh run watch <id> -R yaruch-beep/pb-render --exit-status`. A bare `gh run watch` prompts.
-5. **Download:** `gh run download <id> -R yaruch-beep/pb-render -D "C:\Users\ycbar\Videos\Powerbound\shorts-v3\<folder>"`.
+   - get the run id: `gh run list -R quietdesk-dev/pb-render --limit 1 --json databaseId --jq ".[0].databaseId"`;
+   - then `gh run watch <id> -R quietdesk-dev/pb-render --exit-status`. A bare `gh run watch` prompts.
+5. **Download:** `gh run download <id> -R quietdesk-dev/pb-render -D "C:\Users\ycbar\Videos\Powerbound\shorts-v3\<folder>"`.
    - The download holds `<out_name>.mp4`, `silent.checks.txt` (the engine checks), `silent.frames.json`, `render.log`, `mix.log`, `probe.txt` and `loudness.txt`.
 6. **Free the storage (500 MB cap):**
-   - list the artifacts: `gh api repos/yaruch-beep/pb-render/actions/artifacts --jq ".artifacts[] | [.id,.name] | @tsv"`;
-   - delete one: `gh api -X DELETE repos/yaruch-beep/pb-render/actions/artifacts/<id>`.
+   - list the artifacts: `gh api repos/quietdesk-dev/pb-render/actions/artifacts --jq ".artifacts[] | [.id,.name] | @tsv"`;
+   - delete one: `gh api -X DELETE repos/quietdesk-dev/pb-render/actions/artifacts/<id>`.
    - No leading slash on `gh api` paths in Git Bash.
 
 - **Several Shorts at once:** run step 3 once per Short. Each run is its own job.

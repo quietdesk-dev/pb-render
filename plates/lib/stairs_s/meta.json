@@ -1,0 +1,106 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0,
+   0.875,
+   1.8
+  ],
+  "look": [
+   0,
+   0.75,
+   -0.6
+  ],
+  "fov": 52
+ },
+ "focus": 2.310979229677324,
+ "points": {
+  "standFeet": [
+   192.6,
+   2728.9,
+   0.8888
+  ],
+  "standChest": [
+   182.1,
+   1789.2,
+   0.8869
+  ],
+  "standHead": [
+   177.7,
+   1396,
+   0.8862
+  ],
+  "lowFeet": [
+   435.8,
+   2035.6,
+   0.9145
+  ],
+  "lowChest": [
+   430.9,
+   1305.5,
+   0.9133
+  ],
+  "lowHead": [
+   428.9,
+   1001.6,
+   0.9129
+  ],
+  "midFeet": [
+   969.6,
+   1676.1,
+   0.9139
+  ],
+  "midChest": [
+   971.7,
+   936.6,
+   0.9128
+  ],
+  "midHead": [
+   972.5,
+   628.7,
+   0.9123
+  ],
+  "highFeet": [
+   1510.2,
+   1312,
+   0.9133
+  ],
+  "highChest": [
+   1519.5,
+   562.8,
+   0.9122
+  ],
+  "highHead": [
+   1523.3,
+   250.9,
+   0.9117
+  ],
+  "floor": [
+   810,
+   2728.9,
+   0.8888
+  ]
+ },
+ "ppm": {
+  "standFeet": 1655,
+  "standChest": 1712.4,
+  "standHead": 1736.9,
+  "lowFeet": 1282.1,
+  "lowChest": 1316,
+  "lowHead": 1330.3,
+  "midFeet": 1298.7,
+  "midChest": 1333.5,
+  "midHead": 1348,
+  "highFeet": 1315.9,
+  "highChest": 1351.2,
+  "highHead": 1366.1,
+  "floor": 1654.9
+ },
+ "quads": {},
+ "notes": "STAIRS from the SIDE (go up to the right): slipping, falling, jumping in profile; lowFeet / midFeet / highFeet = on step 3 / 6 / 9 (0.57 / 1.14 / 1.71 m up), standFeet = floor in front"
+}

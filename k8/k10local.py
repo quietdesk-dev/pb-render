@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw
 
 ROOT = 'C:/Users/ycbar/Videos/Powerbound/shorts-v3/K10'
 CLIPLIB = 'C:/Users/ycbar/OneDrive/Documents/The Trial studio/shorts2d/kit/lib/cliplib.py'
-REPO = 'yaruch-beep/pb-render'
+REPO = 'quietdesk-dev/pb-render'
 
 
 def sh(cmd, **kw):

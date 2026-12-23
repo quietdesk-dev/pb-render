@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.075,
+   0.725,
+   1.15
+  ],
+  "look": [
+   0,
+   0.6,
+   -1.2
+  ],
+  "fov": 48
+ },
+ "focus": 1.7106285394556,
+ "points": {
+  "seatHip": [
+   789.1,
+   2147,
+   0.8837
+  ],
+  "seatHead": [
+   788.8,
+   1296.8,
+   0.882
+  ],
+  "seatLHip": [
+   347.8,
+   2143.2,
+   0.8842
+  ],
+  "seatLHead": [
+   341.3,
+   1296.7,
+   0.8825
+  ],
+  "seatRHip": [
+   1243.8,
+   2150.9,
+   0.8831
+  ],
+  "seatRHead": [
+   1250,
+   1296.9,
+   0.8815
+  ],
+  "standFeet": [
+   721.9,
+   3090.5,
+   0.8451
+  ],
+  "standChest": [
+   719.8,
+   1654.3,
+   0.8414
+  ],
+  "standHead": [
+   718.9,
+   1047,
+   0.8398
+  ],
+  "elevator": [
+   1268.7,
+   1423.8,
+   0.9454
+  ],
+  "floor": [
+   721.9,
+   3090.5,
+   0.8451
+  ]
+ },
+ "ppm": {
+  "seatHip": 1922.5,
+  "seatHead": 1978.2,
+  "seatLHip": 1914.1,
+  "seatLHead": 1969.3,
+  "seatRHip": 1931.4,
+  "seatRHead": 1987.5,
+  "standFeet": 2543.4,
+  "standChest": 2671.2,
+  "standHead": 2726.1,
+  "elevator": 900.8,
+  "floor": 2543.4
+ },
+ "quads": {},
+ "notes": "HOTEL LOBBY: sitting on the red sofa (seatHip, two people seatLHip + seatRHip; legs in view) under the chandelier, the gold elevator + a painting behind"
+}

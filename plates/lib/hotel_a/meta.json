@@ -1,0 +1,89 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "counter"
+ ],
+ "cam": {
+  "pos": [
+   0.05,
+   0.8,
+   1.25
+  ],
+  "look": [
+   -0.015,
+   0.71,
+   -1
+  ],
+  "fov": 47
+ },
+ "focus": 1.6039014932345443,
+ "points": {
+  "standFeet": [
+   751.6,
+   2932.1,
+   0.8778
+  ],
+  "standChest": [
+   750.8,
+   1771,
+   0.8761
+  ],
+  "standHead": [
+   750.5,
+   1286.9,
+   0.8754
+  ],
+  "rightFeet": [
+   1406.6,
+   2916.7,
+   0.879
+  ],
+  "rightChest": [
+   1415,
+   1766.6,
+   0.8773
+  ],
+  "rightHead": [
+   1418.5,
+   1287.1,
+   0.8766
+  ],
+  "bell": [
+   1293.8,
+   1904.9,
+   0.8327
+  ],
+  "counterTop": [
+   773.5,
+   1978.3,
+   0.8417
+  ],
+  "keys": [
+   816.2,
+   1217.9,
+   0.9463
+  ],
+  "floor": [
+   802.3,
+   2932.8,
+   0.8778
+  ]
+ },
+ "ppm": {
+  "standFeet": 2040.8,
+  "standChest": 2100.3,
+  "standHead": 2125.4,
+  "rightFeet": 2021.5,
+  "rightChest": 2079.9,
+  "rightHead": 2104.4,
+  "bell": 2853.6,
+  "counterTop": 2694.4,
+  "keys": 908,
+  "floor": 2041.7
+ },
+ "quads": {},
+ "notes": "HOTEL FRONT DESK: the clerk standing behind the desk (standFeet, layer counter hides the legs), bell + guest book + screen, key wall + HOTEL sign behind"
+}

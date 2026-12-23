@@ -1,0 +1,88 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.25,
+   0.95,
+   2.45
+  ],
+  "look": [
+   -0.025,
+   0.875,
+   -2
+  ],
+  "fov": 54
+ },
+ "focus": 2.5860201081971503,
+ "points": {
+  "standFeet": [
+   714.1,
+   2415,
+   0.9242
+  ],
+  "standChest": [
+   713.7,
+   1797.6,
+   0.9239
+  ],
+  "standHead": [
+   713.6,
+   1543.9,
+   0.9238
+  ],
+  "backFeet": [
+   810.2,
+   2051.7,
+   0.9513
+  ],
+  "backChest": [
+   810.2,
+   1653.3,
+   0.9512
+  ],
+  "backHead": [
+   810.2,
+   1489.9,
+   0.9511
+  ],
+  "snowmanHead": [
+   249.6,
+   1565.5,
+   0.9471
+  ],
+  "door": [
+   860.5,
+   1590.4,
+   0.9654
+  ],
+  "mailbox": [
+   1711.5,
+   1937,
+   0.8976
+  ],
+  "floor": [
+   714.1,
+   2415,
+   0.9242
+  ]
+ },
+ "ppm": {
+  "standFeet": 1076.7,
+  "standChest": 1084.7,
+  "standHead": 1088,
+  "backFeet": 694.1,
+  "backChest": 697.4,
+  "backHead": 698.7,
+  "snowmanHead": 755,
+  "door": 495.8,
+  "mailbox": 1460.1,
+  "floor": 1076.7
+ },
+ "quads": {},
+ "notes": "SNOWY FRONT YARD wide (day): a person on the cleared path (standFeet), snowman, picket fence, snowy pines + the house behind"
+}

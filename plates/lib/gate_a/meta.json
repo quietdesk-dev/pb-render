@@ -1,0 +1,100 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.05,
+   0.725,
+   1.15
+  ],
+  "look": [
+   0,
+   0.61,
+   -1.1
+  ],
+  "fov": 47
+ },
+ "focus": 1.6600075301034027,
+ "points": {
+  "seatHip": [
+   783,
+   2218.1,
+   0.8801
+  ],
+  "seatHead": [
+   782.6,
+   1321.3,
+   0.8784
+  ],
+  "seatLHip": [
+   188.1,
+   2214.3,
+   0.8806
+  ],
+  "seatLHead": [
+   179.5,
+   1321.1,
+   0.8789
+  ],
+  "seatRHip": [
+   1382.7,
+   2221.9,
+   0.8796
+  ],
+  "seatRHead": [
+   1390.7,
+   1321.5,
+   0.8779
+  ],
+  "standFeet": [
+   572.1,
+   3067.9,
+   0.8509
+  ],
+  "standChest": [
+   566.8,
+   1650.9,
+   0.8475
+  ],
+  "standHead": [
+   564.5,
+   1053.4,
+   0.8461
+  ],
+  "suitcase": [
+   1725.9,
+   2251.5,
+   0.8506
+  ],
+  "window": [
+   842.8,
+   1209.2,
+   0.9509
+  ],
+  "floor": [
+   762.2,
+   3005.4,
+   0.8561
+  ]
+ },
+ "ppm": {
+  "seatHip": 2027.5,
+  "seatHead": 2085.5,
+  "seatLHip": 2019.3,
+  "seatLHead": 2076.9,
+  "seatRHip": 2035.8,
+  "seatRHead": 2094.4,
+  "standFeet": 2505.8,
+  "standChest": 2621.8,
+  "standHead": 2671.7,
+  "suitcase": 2542.9,
+  "window": 831.9,
+  "floor": 2417.7
+ },
+ "quads": {},
+ "notes": "AIRPORT GATE seats: waiting on the red chairs (seatHip, neighbors seatLHip / seatRHip, legs in view), a yellow suitcase, the plane outside the window"
+}
