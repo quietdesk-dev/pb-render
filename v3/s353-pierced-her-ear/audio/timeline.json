@@ -1,0 +1,677 @@
+{
+ "s353_001": {
+  "start": 0.0,
+  "end": 3.245,
+  "onsets": [],
+  "text": "This girl pierced her ear and almost lost it. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "girl",
+    0.248,
+    0.44
+   ],
+   [
+    "pierced",
+    0.523,
+    0.798
+   ],
+   [
+    "her",
+    0.823,
+    0.94
+   ],
+   [
+    "ear",
+    1.023,
+    1.248
+   ],
+   [
+    "and",
+    1.298,
+    1.373
+   ],
+   [
+    "almost",
+    1.423,
+    1.798
+   ],
+   [
+    "lost",
+    1.848,
+    2.173
+   ],
+   [
+    "it.",
+    2.223,
+    2.273
+   ],
+   [
+    "Here's",
+    2.548,
+    2.798
+   ],
+   [
+    "why.",
+    2.873,
+    3.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s353_002": {
+  "start": 3.245,
+  "end": 6.685,
+  "onsets": [],
+  "text": "She wants a new piercing high on her ear, so she does it herself.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.598,
+    3.673
+   ],
+   [
+    "wants",
+    3.723,
+    3.898
+   ],
+   [
+    "a",
+    3.923,
+    3.948
+   ],
+   [
+    "new",
+    3.998,
+    4.17
+   ],
+   [
+    "piercing",
+    4.248,
+    4.648
+   ],
+   [
+    "high",
+    4.698,
+    4.898
+   ],
+   [
+    "on",
+    4.923,
+    4.998
+   ],
+   [
+    "her",
+    5.023,
+    5.14
+   ],
+   [
+    "ear,",
+    5.223,
+    5.448
+   ],
+   [
+    "so",
+    5.523,
+    5.623
+   ],
+   [
+    "she",
+    5.673,
+    5.748
+   ],
+   [
+    "does",
+    5.798,
+    5.948
+   ],
+   [
+    "it",
+    5.998,
+    6.048
+   ],
+   [
+    "herself.",
+    6.098,
+    6.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s353_003": {
+  "start": 6.685,
+  "end": 9.825,
+  "onsets": [],
+  "text": "She pushes a sewing needle through the hard part of her ear.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.048,
+    7.123
+   ],
+   [
+    "pushes",
+    7.173,
+    7.423
+   ],
+   [
+    "a",
+    7.473,
+    7.523
+   ],
+   [
+    "sewing",
+    7.598,
+    7.923
+   ],
+   [
+    "needle",
+    7.973,
+    8.273
+   ],
+   [
+    "through",
+    8.323,
+    8.448
+   ],
+   [
+    "the",
+    8.473,
+    8.523
+   ],
+   [
+    "hard",
+    8.598,
+    8.86
+   ],
+   [
+    "part",
+    8.923,
+    9.123
+   ],
+   [
+    "of",
+    9.148,
+    9.198
+   ],
+   [
+    "her",
+    9.223,
+    9.34
+   ],
+   [
+    "ear.",
+    9.423,
+    9.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s353_004": {
+  "start": 9.825,
+  "end": 13.015,
+  "onsets": [],
+  "text": "A few days later, her ear is hot, red, and puffy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    10.098,
+    10.123
+   ],
+   [
+    "few",
+    10.173,
+    10.298
+   ],
+   [
+    "days",
+    10.323,
+    10.548
+   ],
+   [
+    "later,",
+    10.598,
+    10.898
+   ],
+   [
+    "her",
+    10.973,
+    11.11
+   ],
+   [
+    "ear",
+    11.198,
+    11.398
+   ],
+   [
+    "is",
+    11.448,
+    11.548
+   ],
+   [
+    "hot,",
+    11.623,
+    12.023
+   ],
+   [
+    "red,",
+    12.148,
+    12.448
+   ],
+   [
+    "and",
+    12.523,
+    12.598
+   ],
+   [
+    "puffy.",
+    12.648,
+    13.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s353_005": {
+  "start": 13.015,
+  "end": 16.455,
+  "onsets": [],
+  "text": "Germs got into the stiff part that gives her ear its shape.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    13.473,
+    13.823
+   ],
+   [
+    "got",
+    13.873,
+    14.023
+   ],
+   [
+    "into",
+    14.048,
+    14.173
+   ],
+   [
+    "the",
+    14.198,
+    14.248
+   ],
+   [
+    "stiff",
+    14.323,
+    14.52
+   ],
+   [
+    "part",
+    14.598,
+    14.82
+   ],
+   [
+    "that",
+    14.898,
+    14.973
+   ],
+   [
+    "gives",
+    15.023,
+    15.223
+   ],
+   [
+    "her",
+    15.248,
+    15.36
+   ],
+   [
+    "ear",
+    15.448,
+    15.648
+   ],
+   [
+    "its",
+    15.698,
+    15.823
+   ],
+   [
+    "shape.",
+    15.898,
+    16.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s353_006": {
+  "start": 16.455,
+  "end": 20.225,
+  "onsets": [],
+  "text": "Her mom sees it and gasps. It looks twice its size.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    16.741,
+    16.841
+   ],
+   [
+    "mom",
+    16.891,
+    17.241
+   ],
+   [
+    "sees",
+    17.341,
+    17.591
+   ],
+   [
+    "it",
+    17.641,
+    17.716
+   ],
+   [
+    "and",
+    17.766,
+    17.841
+   ],
+   [
+    "gasps.",
+    17.916,
+    18.43
+   ],
+   [
+    "It",
+    18.766,
+    18.841
+   ],
+   [
+    "looks",
+    18.891,
+    19.09
+   ],
+   [
+    "twice",
+    19.166,
+    19.441
+   ],
+   [
+    "its",
+    19.491,
+    19.616
+   ],
+   [
+    "size.",
+    19.691,
+    20.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s353_007": {
+  "start": 20.225,
+  "end": 24.175,
+  "onsets": [],
+  "text": "In the ER, the doctor says it could have left her ear lumpy forever.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    20.591,
+    20.691
+   ],
+   [
+    "the",
+    20.691,
+    20.741
+   ],
+   [
+    "ER,",
+    21.091,
+    21.316
+   ],
+   [
+    "the",
+    21.416,
+    21.466
+   ],
+   [
+    "doctor",
+    21.516,
+    21.891
+   ],
+   [
+    "says",
+    21.966,
+    22.166
+   ],
+   [
+    "it",
+    22.191,
+    22.241
+   ],
+   [
+    "could",
+    22.291,
+    22.391
+   ],
+   [
+    "have",
+    22.441,
+    22.491
+   ],
+   [
+    "left",
+    22.541,
+    22.741
+   ],
+   [
+    "her",
+    22.766,
+    22.841
+   ],
+   [
+    "ear",
+    22.966,
+    23.166
+   ],
+   [
+    "lumpy",
+    23.216,
+    23.491
+   ],
+   [
+    "forever.",
+    23.541,
+    23.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s353_008": {
+  "start": 24.175,
+  "end": 27.075,
+  "onsets": [],
+  "text": "Strong medicine kicks in, and her ear keeps its shape.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Strong",
+    24.291,
+    24.666
+   ],
+   [
+    "medicine",
+    24.716,
+    25.141
+   ],
+   [
+    "kicks",
+    25.216,
+    25.491
+   ],
+   [
+    "in,",
+    25.541,
+    25.741
+   ],
+   [
+    "and",
+    25.791,
+    25.866
+   ],
+   [
+    "her",
+    25.891,
+    26.01
+   ],
+   [
+    "ear",
+    26.091,
+    26.28
+   ],
+   [
+    "keeps",
+    26.341,
+    26.541
+   ],
+   [
+    "its",
+    26.591,
+    26.716
+   ],
+   [
+    "shape.",
+    26.791,
+    27.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s353_009": {
+  "start": 27.075,
+  "end": 31.45,
+  "onsets": [],
+  "text": "For her birthday, her mom buys her a giant box of clip-on earrings.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    27.466,
+    27.566
+   ],
+   [
+    "her",
+    27.591,
+    27.691
+   ],
+   [
+    "birthday,",
+    27.741,
+    28.191
+   ],
+   [
+    "her",
+    28.266,
+    28.366
+   ],
+   [
+    "mom",
+    28.416,
+    28.716
+   ],
+   [
+    "buys",
+    28.766,
+    29.091
+   ],
+   [
+    "her",
+    29.116,
+    29.216
+   ],
+   [
+    "a",
+    29.266,
+    29.316
+   ],
+   [
+    "giant",
+    29.391,
+    29.791
+   ],
+   [
+    "box",
+    29.866,
+    30.216
+   ],
+   [
+    "of",
+    30.241,
+    30.316
+   ],
+   [
+    "clip-on",
+    30.366,
+    30.741
+   ],
+   [
+    "earrings.",
+    30.816,
+    31.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
