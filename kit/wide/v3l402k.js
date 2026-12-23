@@ -51,7 +51,7 @@ function man(ang, id, clip, t0, o) {
   P.handAt = (t, n = 'R') => P.toW(t, fr(t).hands[n]); P.elbowAt = (t, n = 'R') => { const a = fr(t).arms; return a ? P.toW(t, a[n][2]) : null; };
   P.hang = (t, n = 'R') => { const h = P.handAt(t, n), e = P.elbowAt(t, n) || [h[0] - 100 * fl, h[1] + 40]; return atan2(h[1] - e[1], h[0] - e[0]); };
   P.M = (t = t0) => B * P.groundAt(t)[2]; P.fl = fl; P.mv = mv; return P; }
-const wear = (P, c, face, o = {}) => HY.wrap(P, { C: c, k: HK, face, move: P.mv, ...o });
+const wear = (P, c, face, o = {}) => { const { under: u0, over: v0, ...r } = o, F2 = u0 || v0 ? { under: (g, t, q) => { q.C = c; if (u0) u0(g, t, q); if (v0) v0(g, t, q); } } : {}; return HY.wrap(P, { C: c, k: HK, face, move: P.mv, ...r, ...F2 }); };
 const bust = (ang, id, clip, t0, x, y, pp, o = {}) => { const m = C.meta(clip), f = m.frames[(o.trim || [0])[0]], og = f.org || m.origin, s = pp * (o.k ?? 1) * BODY / m.pxPerM, fl = o.flip ? -1 : 1; return man(ang, id, clip, t0, { ...o, at: [x - (f.head[0] - og[0]) * s * fl, y - (f.head[1] - og[1]) * s, pp] }); };
 const sweat = (g, x, y, r, t, n = 7, col = '#A8E8FF') => { for (let i = 0; i < n; i++) { const u = (t * 1.7 + i * 0.37) % 1, a = -PI / 2 + (i / (n - 1) - 0.5) * 3.4, d = r * (0.75 + 0.8 * u); g.save(); g.globalAlpha *= 1 - u; g.translate(x + d * cos(a), y + d * sin(a) + 0.35 * r * u * u); g.rotate(a + PI / 2); g.beginPath(); g.moveTo(0, -r * 0.13); g.quadraticCurveTo(r * 0.09, r * 0.03, 0, r * 0.07); g.quadraticCurveTo(-r * 0.09, r * 0.03, 0, -r * 0.13); g.fillStyle = col; g.fill(); g.lineWidth = r * 0.02; g.strokeStyle = INK; g.stroke(); g.restore(); } };
 const lin = (u) => u;
