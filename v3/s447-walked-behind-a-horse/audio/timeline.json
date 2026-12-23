@@ -1,0 +1,657 @@
+{
+ "s447_001": {
+  "start": 0.0,
+  "end": 3.985,
+  "onsets": [],
+  "text": "This guy walked behind a horse and woke up somewhere else. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.21
+   ],
+   [
+    "guy",
+    0.301,
+    0.601
+   ],
+   [
+    "walked",
+    0.651,
+    0.89
+   ],
+   [
+    "behind",
+    0.951,
+    1.201
+   ],
+   [
+    "a",
+    1.226,
+    1.251
+   ],
+   [
+    "horse",
+    1.301,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "woke",
+    1.801,
+    2.001
+   ],
+   [
+    "up",
+    2.026,
+    2.176
+   ],
+   [
+    "somewhere",
+    2.226,
+    2.476
+   ],
+   [
+    "else.",
+    2.526,
+    2.84
+   ],
+   [
+    "Here's",
+    3.151,
+    3.401
+   ],
+   [
+    "why.",
+    3.476,
+    3.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s447_002": {
+  "start": 3.985,
+  "end": 5.765,
+  "onsets": [],
+  "text": "He's visiting his uncle's farm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.051,
+    4.201
+   ],
+   [
+    "visiting",
+    4.276,
+    4.676
+   ],
+   [
+    "his",
+    4.701,
+    4.826
+   ],
+   [
+    "uncle's",
+    4.876,
+    5.201
+   ],
+   [
+    "farm.",
+    5.276,
+    5.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s447_003": {
+  "start": 5.765,
+  "end": 8.785,
+  "onsets": [],
+  "text": "A big horse is eating lunch, and he wants a picture with it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    6.026,
+    6.076
+   ],
+   [
+    "big",
+    6.151,
+    6.326
+   ],
+   [
+    "horse",
+    6.376,
+    6.701
+   ],
+   [
+    "is",
+    6.751,
+    6.851
+   ],
+   [
+    "eating",
+    6.926,
+    7.201
+   ],
+   [
+    "lunch,",
+    7.276,
+    7.551
+   ],
+   [
+    "and",
+    7.601,
+    7.676
+   ],
+   [
+    "he",
+    7.701,
+    7.776
+   ],
+   [
+    "wants",
+    7.826,
+    8.026
+   ],
+   [
+    "a",
+    8.051,
+    8.076
+   ],
+   [
+    "picture",
+    8.126,
+    8.476
+   ],
+   [
+    "with",
+    8.526,
+    8.676
+   ],
+   [
+    "it.",
+    8.726,
+    8.776
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s447_004": {
+  "start": 8.785,
+  "end": 11.515,
+  "onsets": [],
+  "text": "But a horse can't see what's right behind it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    9.251,
+    9.351
+   ],
+   [
+    "a",
+    9.376,
+    9.401
+   ],
+   [
+    "horse",
+    9.476,
+    9.801
+   ],
+   [
+    "can't",
+    9.876,
+    10.151
+   ],
+   [
+    "see",
+    10.226,
+    10.426
+   ],
+   [
+    "what's",
+    10.476,
+    10.676
+   ],
+   [
+    "right",
+    10.726,
+    10.91
+   ],
+   [
+    "behind",
+    10.976,
+    11.401
+   ],
+   [
+    "it.",
+    11.451,
+    11.501
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s447_005": {
+  "start": 11.515,
+  "end": 14.365,
+  "onsets": [],
+  "text": "He sneaks up back there and slaps its butt.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.826,
+    11.901
+   ],
+   [
+    "sneaks",
+    11.976,
+    12.276
+   ],
+   [
+    "up",
+    12.301,
+    12.451
+   ],
+   [
+    "back",
+    12.501,
+    12.71
+   ],
+   [
+    "there",
+    12.776,
+    12.951
+   ],
+   [
+    "and",
+    13.001,
+    13.076
+   ],
+   [
+    "slaps",
+    13.151,
+    13.501
+   ],
+   [
+    "its",
+    13.526,
+    13.65
+   ],
+   [
+    "butt.",
+    13.726,
+    13.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s447_006": {
+  "start": 14.365,
+  "end": 17.845,
+  "onsets": [],
+  "text": "Two back feet shoot out, and he flies right through the barn door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    14.65,
+    14.8
+   ],
+   [
+    "back",
+    14.85,
+    15.075
+   ],
+   [
+    "feet",
+    15.125,
+    15.35
+   ],
+   [
+    "shoot",
+    15.425,
+    15.625
+   ],
+   [
+    "out,",
+    15.675,
+    15.875
+   ],
+   [
+    "and",
+    15.925,
+    16.0
+   ],
+   [
+    "he",
+    16.025,
+    16.1
+   ],
+   [
+    "flies",
+    16.175,
+    16.575
+   ],
+   [
+    "right",
+    16.65,
+    16.875
+   ],
+   [
+    "through",
+    16.925,
+    17.05
+   ],
+   [
+    "the",
+    17.075,
+    17.125
+   ],
+   [
+    "barn",
+    17.175,
+    17.475
+   ],
+   [
+    "door.",
+    17.525,
+    17.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s447_007": {
+  "start": 17.845,
+  "end": 20.735,
+  "onsets": [],
+  "text": "He wakes up in a pile of hay with a bucket on his head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    18.2,
+    18.275
+   ],
+   [
+    "wakes",
+    18.325,
+    18.525
+   ],
+   [
+    "up",
+    18.55,
+    18.675
+   ],
+   [
+    "in",
+    18.7,
+    18.75
+   ],
+   [
+    "a",
+    18.775,
+    18.8
+   ],
+   [
+    "pile",
+    18.875,
+    19.125
+   ],
+   [
+    "of",
+    19.15,
+    19.2
+   ],
+   [
+    "hay",
+    19.25,
+    19.475
+   ],
+   [
+    "with",
+    19.525,
+    19.625
+   ],
+   [
+    "a",
+    19.65,
+    19.7
+   ],
+   [
+    "bucket",
+    19.775,
+    20.025
+   ],
+   [
+    "on",
+    20.05,
+    20.15
+   ],
+   [
+    "his",
+    20.175,
+    20.3
+   ],
+   [
+    "head.",
+    20.35,
+    20.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s447_008": {
+  "start": 20.735,
+  "end": 25.165,
+  "onsets": [],
+  "text": "The X-ray shows two broken ribs, and the bruise is shaped like a horseshoe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.075,
+    21.175
+   ],
+   [
+    "X-ray",
+    21.25,
+    21.725
+   ],
+   [
+    "shows",
+    21.8,
+    22.04
+   ],
+   [
+    "two",
+    22.125,
+    22.325
+   ],
+   [
+    "broken",
+    22.4,
+    22.775
+   ],
+   [
+    "ribs,",
+    22.825,
+    23.2
+   ],
+   [
+    "and",
+    23.25,
+    23.325
+   ],
+   [
+    "the",
+    23.35,
+    23.4
+   ],
+   [
+    "bruise",
+    23.475,
+    23.825
+   ],
+   [
+    "is",
+    23.875,
+    23.975
+   ],
+   [
+    "shaped",
+    24.075,
+    24.375
+   ],
+   [
+    "like",
+    24.4,
+    24.525
+   ],
+   [
+    "a",
+    24.55,
+    24.575
+   ],
+   [
+    "horseshoe.",
+    24.625,
+    25.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s447_009": {
+  "start": 25.165,
+  "end": 28.86,
+  "onsets": [],
+  "text": "His uncle hangs a picture of the bruise over the barn for good luck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    25.6,
+    25.7
+   ],
+   [
+    "uncle",
+    25.75,
+    26.05
+   ],
+   [
+    "hangs",
+    26.1,
+    26.4
+   ],
+   [
+    "a",
+    26.4,
+    26.5
+   ],
+   [
+    "picture",
+    26.5,
+    26.825
+   ],
+   [
+    "of",
+    26.875,
+    26.95
+   ],
+   [
+    "the",
+    26.95,
+    27.0
+   ],
+   [
+    "bruise",
+    27.075,
+    27.4
+   ],
+   [
+    "over",
+    27.45,
+    27.575
+   ],
+   [
+    "the",
+    27.6,
+    27.65
+   ],
+   [
+    "barn",
+    27.7,
+    28.025
+   ],
+   [
+    "for",
+    28.075,
+    28.2
+   ],
+   [
+    "good",
+    28.25,
+    28.425
+   ],
+   [
+    "luck.",
+    28.475,
+    28.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
