@@ -230,7 +230,7 @@ export default function spec() {
     const P = walker(A, 'me', K.walk, t0, { x: 480, y: 2620, pp: 1300, speed: 0.34 }), fa = (t) => ({ ex: 'happy', mouth: 0.15 + 0.35 * abs(sin(t * 12)), yaw: 0.8, tilt: -0.04 + 0.04 * sin(t * 6), browUp: 1 });
     return [phB(P), wear(P, CAST.hero, fa), (g, t) => { const h = HD(P, t); quack(g, h[0] + 400, h[1] + 330, 1.0, 1 + 0.1 * sin(t * 18), 0.08, -1); }]; }, lin);
   // ---------- 11 "so nine ducklings get in line behind him" ----------
-  pic(11, 'nine ducklings march behind him, counted one by one', H, [600, 1560, 0.7], [1560, 1560, 0.667], (g, t) => town(g, t, { dx: -330 }), (A, t0) => {
+  pic(11, 'nine ducklings march behind him, counted one by one', H, [660, 1560, 0.7], [1740, 1560, 0.667], (g, t) => town(g, t, { dx: -330 }), (A, t0) => {
     const P = walker(A, 'me', K.walk, t0, { x: 960, y: 2520, pp: 1180, speed: 0.22 }), fa = (t) => (t < t0 + 1.5 ? { ex: 'happy', mouth: 0.1, yaw: 0.8, tilt: 0.04 * sin(t * 6), browUp: 0.8 } : { ex: 'worried', mouth: 0.12, yaw: 0.3, eyeX: -6, tilt: 0.05, browUp: 1 });
     return [phB(P), wear(P, CAST.hero, fa), (g, t) => { const x = 700 + P.v * (t - t0); for (let i = 0; i < 9; i++) { const X0 = x - 126 * i, k = popAt(t, t0 + 0.15 + 0.17 * i, 0.22); duckS(g, X0, 2560, 1.3, t, { i, up: 0.35, v: 9, open: 0.4 + 0.4 * sin(t * 12 + i) }); if (k) IN(g, X0 + 10, 2150 - 22 * abs(sin(t * 8 + i)), k, 0, (g) => { el(g, 0, 0, 48, 48, 0, i === 8 ? '#E8283A' : '#FFFFFF', 9); fitText(g, `${i + 1}`, 0, 3, 56, 62, { col: i === 8 ? '#FFFFFF' : '#23294E' }); }); } }]; }, lin);
   // ---------- 12 "They follow him onto the bus" ----------
@@ -265,7 +265,7 @@ export default function spec() {
   // ---------- 19 "nine big ducks walk" ----------
   pic(19, 'nine big white ducks with little caps march across the stage', H, [640, 1620, 0.68], [900, 1600, 0.667], (g, t) => stage(g, t, { dx: -120, yf: 2060 }), (A, t0) => [(g, t) => { for (let i = 0; i < 9; i++) duckS(g, 1230 + 170 * (t - t0) - 156 * i, 2300, 2.0, t, { i, big: 1, v: 8, open: 0.4 + 0.4 * sin(t * 11 + i * 2), top: mort }); }, (g, t) => audB(g, t, 2600, 0.9, 7, { sd: 3 })], lin);
   // ---------- 20 PUNCHLINE ----------
-  pic(20, 'PUNCHLINE: he crosses the stage, nine big ducks in line behind him: congrats, mom', Z, [960, 1480, 0.84], [830, 1540, 0.667], (g, t) => { stage(g, t, { yf: 2060, spot: 1180 }); banner(g, 600, 640, 'CONGRATS, MOM!'); }, (A, t0) => {
+  pic(20, 'PUNCHLINE: he crosses the stage, nine big ducks in line behind him: congrats, mom', Z, [960, 1480, 0.84], [900, 1540, 0.667], (g, t) => { stage(g, t, { yf: 2060, spot: 1180 }); banner(g, 600, 640, 'CONGRATS, MOM!'); }, (A, t0) => {
     const P = walker(A, 'me', K.walk, t0, { x: 890, y: 2440, pp: 1130, speed: 0.17 }), fa = (t) => ({ ex: t < t0 + 0.55 ? 'grin' : 'flat', mouth: 0, yaw: t < t0 + 0.55 ? 0.8 : 0.15, tilt: 0.03 * sin(t * 6), browUp: t < t0 + 0.55 ? 1 : 0.3, eyeX: t < t0 + 0.55 ? 0 : -5 });
     return [(g, t) => { for (let i = 0; i < 9; i++) duckS(g, 690 + P.v * (t - t0) - 142 * i, 2400, 1.85, t, { i, big: 1, v: 7, open: 0.4 + 0.4 * sin(t * 11 + i * 2), top: mort }); }, wear(P, CAST.grad, fa, { hold: ARMS(P, { R: NAT, L: NAT }, { mid: (g, c, a) => { gownM(g, c, { w: 0.11, b: 0.24, vx: 0.05 }); inHand(g, c, a.R, dipl, 1.2); } }), under: capG }), (g, t) => audB(g, t, 2690, 0.95, 7)]; });
   for (const a of ANG) regPlate(a, () => {});
