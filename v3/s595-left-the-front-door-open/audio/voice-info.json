@@ -1,0 +1,18 @@
+{
+ "stub": "s595-left-the-front-door-open",
+ "mode": "plain",
+ "phonemes": 541,
+ "batches": [
+  [
+   279,
+   261
+  ]
+ ],
+ "take_s": 29.895,
+ "words": 95,
+ "words_per_s": 3.18,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.52,
+ "problems": []
+}
