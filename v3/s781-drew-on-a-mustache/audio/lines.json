@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s781_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl drew on a mustache and got arrested. Here's why.",
+  "file": "audio/s781_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s781_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's for a silly photo, and she grabs the first marker she sees.",
+  "file": "audio/s781_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s781_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she washes her face, and the mustache stays.",
+  "file": "audio/s781_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s781_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a permanent marker, and on skin, that lasts two or three days.",
+  "file": "audio/s781_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s781_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She has to buy milk, so she puts up her hood and goes.",
+  "file": "audio/s781_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s781_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the store, a lady looks at her, then at the wall.",
+  "file": "audio/s781_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s781_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a wanted poster for a bank robber, and he's got the same mustache.",
+  "file": "audio/s781_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s781_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Four police cars come, and the milk gets handcuffs too.",
+  "file": "audio/s781_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s781_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Friday, they catch the actual robber, and he's dressed like her.",
+  "file": "audio/s781_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

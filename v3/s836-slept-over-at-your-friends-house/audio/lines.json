@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s836_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl slept at her friend's house and woke up somewhere else. Here's what happened.",
+  "file": "audio/s836_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s836_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At one, she sits up, still asleep.",
+  "file": "audio/s836_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s836_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Sleepwalkers can open doors, and they don't remember any of it.",
+  "file": "audio/s836_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s836_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes out the back door and across the wet grass.",
+  "file": "audio/s836_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s836_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The house next door has the same door and the same stairs.",
+  "file": "audio/s836_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s836_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She finds a warm bed on the floor, and she curls up.",
+  "file": "audio/s836_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s836_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, a man in a robe fills her bowl.",
+  "file": "audio/s836_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s836_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says good morning, and he says it back, because he's polite.",
+  "file": "audio/s836_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s836_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back at the sleepover, his dog's in her sleeping bag, and they're braiding its ears.",
+  "file": "audio/s836_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

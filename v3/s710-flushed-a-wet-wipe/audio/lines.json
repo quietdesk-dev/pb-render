@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s710_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy flushed a wet wipe and destroyed his whole street. Here's why.",
+  "file": "audio/s710_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s710_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The box says it's fine, so he flushes one every day.",
+  "file": "audio/s710_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s710_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Toilet paper falls apart in water. A wipe doesn't.",
+  "file": "audio/s710_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s710_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Down in the sewer, his wipe meets a big lump of cooking grease.",
+  "file": "audio/s710_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s710_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They stick together, and then they grab more wipes.",
+  "file": "audio/s710_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s710_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In London, one of those lumps was longer than two football fields.",
+  "file": "audio/s710_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s710_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His gets so big that nothing can go past it.",
+  "file": "audio/s710_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s710_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every toilet on the street starts to rise at the same time.",
+  "file": "audio/s710_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s710_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They put the lump in a museum, and his wipe gets its own little sign.",
+  "file": "audio/s710_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
