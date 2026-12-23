@@ -1,0 +1,652 @@
+{
+ "s615_001": {
+  "start": 0.0,
+  "end": 3.885,
+  "onsets": [],
+  "text": "This girl went to sleep alone and woke up with a roommate. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "went",
+    0.526,
+    0.626
+   ],
+   [
+    "to",
+    0.651,
+    0.701
+   ],
+   [
+    "sleep",
+    0.776,
+    1.026
+   ],
+   [
+    "alone",
+    1.076,
+    1.476
+   ],
+   [
+    "and",
+    1.526,
+    1.601
+   ],
+   [
+    "woke",
+    1.651,
+    1.851
+   ],
+   [
+    "up",
+    1.876,
+    2.026
+   ],
+   [
+    "with",
+    2.051,
+    2.151
+   ],
+   [
+    "a",
+    2.176,
+    2.226
+   ],
+   [
+    "roommate.",
+    2.301,
+    2.68
+   ],
+   [
+    "Here's",
+    3.001,
+    3.226
+   ],
+   [
+    "what",
+    3.276,
+    3.401
+   ],
+   [
+    "happened.",
+    3.451,
+    3.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s615_002": {
+  "start": 3.885,
+  "end": 6.445,
+  "onsets": [],
+  "text": "It's a hot night, so she leaves her window open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.176,
+    4.276
+   ],
+   [
+    "a",
+    4.301,
+    4.326
+   ],
+   [
+    "hot",
+    4.376,
+    4.626
+   ],
+   [
+    "night,",
+    4.676,
+    4.926
+   ],
+   [
+    "so",
+    5.001,
+    5.101
+   ],
+   [
+    "she",
+    5.151,
+    5.226
+   ],
+   [
+    "leaves",
+    5.276,
+    5.526
+   ],
+   [
+    "her",
+    5.551,
+    5.626
+   ],
+   [
+    "window",
+    5.676,
+    6.001
+   ],
+   [
+    "open.",
+    6.051,
+    6.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s615_003": {
+  "start": 6.445,
+  "end": 9.965,
+  "onsets": [],
+  "text": "At two, a raccoon climbs in and sniffs her face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    6.826,
+    6.926
+   ],
+   [
+    "two,",
+    7.001,
+    7.38
+   ],
+   [
+    "a",
+    7.551,
+    7.601
+   ],
+   [
+    "raccoon",
+    7.651,
+    8.151
+   ],
+   [
+    "climbs",
+    8.226,
+    8.626
+   ],
+   [
+    "in",
+    8.701,
+    8.826
+   ],
+   [
+    "and",
+    8.851,
+    8.926
+   ],
+   [
+    "sniffs",
+    9.001,
+    9.276
+   ],
+   [
+    "her",
+    9.301,
+    9.376
+   ],
+   [
+    "face.",
+    9.451,
+    9.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s615_004": {
+  "start": 9.965,
+  "end": 14.325,
+  "onsets": [],
+  "text": "Raccoon paws are super sensitive, and they work almost like hands.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Raccoon",
+    10.401,
+    10.826
+   ],
+   [
+    "paws",
+    10.901,
+    11.251
+   ],
+   [
+    "are",
+    11.301,
+    11.401
+   ],
+   [
+    "super",
+    11.476,
+    11.751
+   ],
+   [
+    "sensitive,",
+    11.826,
+    12.326
+   ],
+   [
+    "and",
+    12.376,
+    12.451
+   ],
+   [
+    "they",
+    12.476,
+    12.576
+   ],
+   [
+    "work",
+    12.626,
+    12.826
+   ],
+   [
+    "almost",
+    12.876,
+    13.226
+   ],
+   [
+    "like",
+    13.276,
+    13.426
+   ],
+   [
+    "hands.",
+    13.476,
+    13.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s615_005": {
+  "start": 14.325,
+  "end": 18.195,
+  "onsets": [],
+  "text": "It opens her snack drawer, and her lunch box, and her lip gloss.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    14.607,
+    14.682
+   ],
+   [
+    "opens",
+    14.732,
+    15.082
+   ],
+   [
+    "her",
+    15.107,
+    15.207
+   ],
+   [
+    "snack",
+    15.282,
+    15.582
+   ],
+   [
+    "drawer,",
+    15.657,
+    16.032
+   ],
+   [
+    "and",
+    16.082,
+    16.157
+   ],
+   [
+    "her",
+    16.182,
+    16.282
+   ],
+   [
+    "lunch",
+    16.332,
+    16.57
+   ],
+   [
+    "box,",
+    16.657,
+    17.032
+   ],
+   [
+    "and",
+    17.082,
+    17.157
+   ],
+   [
+    "her",
+    17.182,
+    17.257
+   ],
+   [
+    "lip",
+    17.307,
+    17.47
+   ],
+   [
+    "gloss.",
+    17.532,
+    17.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s615_006": {
+  "start": 18.195,
+  "end": 20.835,
+  "onsets": [],
+  "text": "In the morning, it's sitting in her chair, wearing her hoodie.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    18.407,
+    18.507
+   ],
+   [
+    "the",
+    18.507,
+    18.557
+   ],
+   [
+    "morning,",
+    18.607,
+    18.957
+   ],
+   [
+    "it's",
+    19.032,
+    19.157
+   ],
+   [
+    "sitting",
+    19.232,
+    19.432
+   ],
+   [
+    "in",
+    19.457,
+    19.507
+   ],
+   [
+    "her",
+    19.532,
+    19.607
+   ],
+   [
+    "chair,",
+    19.682,
+    20.007
+   ],
+   [
+    "wearing",
+    20.082,
+    20.357
+   ],
+   [
+    "her",
+    20.382,
+    20.457
+   ],
+   [
+    "hoodie.",
+    20.507,
+    20.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s615_007": {
+  "start": 20.835,
+  "end": 23.765,
+  "onsets": [],
+  "text": "She yells at it. It throws a pretzel at her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    21.257,
+    21.332
+   ],
+   [
+    "yells",
+    21.382,
+    21.682
+   ],
+   [
+    "at",
+    21.832,
+    21.882
+   ],
+   [
+    "it.",
+    21.957,
+    22.007
+   ],
+   [
+    "It",
+    22.307,
+    22.382
+   ],
+   [
+    "throws",
+    22.457,
+    22.707
+   ],
+   [
+    "a",
+    22.707,
+    22.807
+   ],
+   [
+    "pretzel",
+    22.807,
+    23.207
+   ],
+   [
+    "at",
+    23.282,
+    23.357
+   ],
+   [
+    "her.",
+    23.382,
+    23.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s615_008": {
+  "start": 23.765,
+  "end": 26.385,
+  "onsets": [],
+  "text": "Her dad comes in with a broom, and it takes the broom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    23.832,
+    23.932
+   ],
+   [
+    "dad",
+    24.007,
+    24.3
+   ],
+   [
+    "comes",
+    24.357,
+    24.632
+   ],
+   [
+    "in",
+    24.682,
+    24.757
+   ],
+   [
+    "with",
+    24.782,
+    24.882
+   ],
+   [
+    "a",
+    24.907,
+    24.932
+   ],
+   [
+    "broom,",
+    25.007,
+    25.357
+   ],
+   [
+    "and",
+    25.407,
+    25.482
+   ],
+   [
+    "it",
+    25.507,
+    25.557
+   ],
+   [
+    "takes",
+    25.607,
+    25.857
+   ],
+   [
+    "the",
+    25.907,
+    25.957
+   ],
+   [
+    "broom.",
+    26.007,
+    26.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s615_009": {
+  "start": 26.385,
+  "end": 29.58,
+  "onsets": [],
+  "text": "It finally leaves through the front door with her backpack on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    26.757,
+    26.857
+   ],
+   [
+    "finally",
+    26.932,
+    27.332
+   ],
+   [
+    "leaves",
+    27.382,
+    27.707
+   ],
+   [
+    "through",
+    27.757,
+    27.882
+   ],
+   [
+    "the",
+    27.907,
+    27.957
+   ],
+   [
+    "front",
+    28.032,
+    28.232
+   ],
+   [
+    "door",
+    28.282,
+    28.532
+   ],
+   [
+    "with",
+    28.557,
+    28.632
+   ],
+   [
+    "her",
+    28.657,
+    28.732
+   ],
+   [
+    "backpack",
+    28.782,
+    29.207
+   ],
+   [
+    "on.",
+    29.257,
+    29.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
