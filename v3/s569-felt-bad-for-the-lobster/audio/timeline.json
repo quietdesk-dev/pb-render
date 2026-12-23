@@ -1,0 +1,637 @@
+{
+ "s569_001": {
+  "start": 0.0,
+  "end": 3.625,
+  "onsets": [],
+  "text": "This girl ordered a lobster and flooded the restaurant. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "ordered",
+    0.551,
+    0.801
+   ],
+   [
+    "a",
+    0.826,
+    0.876
+   ],
+   [
+    "lobster",
+    0.926,
+    1.426
+   ],
+   [
+    "and",
+    1.476,
+    1.551
+   ],
+   [
+    "flooded",
+    1.626,
+    1.926
+   ],
+   [
+    "the",
+    1.951,
+    2.001
+   ],
+   [
+    "restaurant.",
+    2.051,
+    2.52
+   ],
+   [
+    "Here's",
+    2.926,
+    3.176
+   ],
+   [
+    "why.",
+    3.251,
+    3.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s569_002": {
+  "start": 3.625,
+  "end": 6.075,
+  "onsets": [],
+  "text": "Here, you pick your own lobster out of a tank.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Here,",
+    3.951,
+    4.201
+   ],
+   [
+    "you",
+    4.276,
+    4.351
+   ],
+   [
+    "pick",
+    4.401,
+    4.526
+   ],
+   [
+    "your",
+    4.551,
+    4.626
+   ],
+   [
+    "own",
+    4.676,
+    4.876
+   ],
+   [
+    "lobster",
+    4.926,
+    5.301
+   ],
+   [
+    "out",
+    5.376,
+    5.426
+   ],
+   [
+    "of",
+    5.476,
+    5.501
+   ],
+   [
+    "a",
+    5.501,
+    5.651
+   ],
+   [
+    "tank.",
+    5.651,
+    5.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s569_003": {
+  "start": 6.075,
+  "end": 8.555,
+  "onsets": [],
+  "text": "She picks one, and it puts a claw on the glass.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.176,
+    6.251
+   ],
+   [
+    "picks",
+    6.301,
+    6.526
+   ],
+   [
+    "one,",
+    6.576,
+    6.826
+   ],
+   [
+    "and",
+    6.876,
+    6.951
+   ],
+   [
+    "it",
+    6.976,
+    7.026
+   ],
+   [
+    "puts",
+    7.076,
+    7.251
+   ],
+   [
+    "a",
+    7.251,
+    7.401
+   ],
+   [
+    "claw",
+    7.401,
+    7.751
+   ],
+   [
+    "on",
+    7.801,
+    7.901
+   ],
+   [
+    "the",
+    7.901,
+    7.951
+   ],
+   [
+    "glass.",
+    8.001,
+    8.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s569_004": {
+  "start": 8.555,
+  "end": 10.985,
+  "onsets": [],
+  "text": "She can't do it, so she pulls it out to save it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    8.876,
+    8.951
+   ],
+   [
+    "can't",
+    9.001,
+    9.251
+   ],
+   [
+    "do",
+    9.326,
+    9.476
+   ],
+   [
+    "it,",
+    9.526,
+    9.601
+   ],
+   [
+    "so",
+    9.676,
+    9.776
+   ],
+   [
+    "she",
+    9.826,
+    9.901
+   ],
+   [
+    "pulls",
+    9.951,
+    10.176
+   ],
+   [
+    "it",
+    10.201,
+    10.251
+   ],
+   [
+    "out",
+    10.276,
+    10.41
+   ],
+   [
+    "to",
+    10.476,
+    10.551
+   ],
+   [
+    "save",
+    10.626,
+    10.876
+   ],
+   [
+    "it.",
+    10.926,
+    10.976
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s569_005": {
+  "start": 10.985,
+  "end": 14.515,
+  "onsets": [],
+  "text": "The lobster grabs the waiter's tie and won't let go.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.401,
+    11.476
+   ],
+   [
+    "lobster",
+    11.526,
+    11.901
+   ],
+   [
+    "grabs",
+    11.951,
+    12.301
+   ],
+   [
+    "the",
+    12.351,
+    12.401
+   ],
+   [
+    "waiter's",
+    12.451,
+    12.826
+   ],
+   [
+    "tie",
+    12.901,
+    13.201
+   ],
+   [
+    "and",
+    13.251,
+    13.326
+   ],
+   [
+    "won't",
+    13.376,
+    13.551
+   ],
+   [
+    "let",
+    13.601,
+    13.726
+   ],
+   [
+    "go.",
+    13.776,
+    14.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s569_006": {
+  "start": 14.515,
+  "end": 17.715,
+  "onsets": [],
+  "text": "He falls into the tank, and thirty lobsters hit the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.796,
+    14.871
+   ],
+   [
+    "falls",
+    14.946,
+    15.246
+   ],
+   [
+    "into",
+    15.271,
+    15.421
+   ],
+   [
+    "the",
+    15.446,
+    15.496
+   ],
+   [
+    "tank,",
+    15.571,
+    15.846
+   ],
+   [
+    "and",
+    15.896,
+    15.971
+   ],
+   [
+    "thirty",
+    16.046,
+    16.321
+   ],
+   [
+    "lobsters",
+    16.371,
+    16.871
+   ],
+   [
+    "hit",
+    16.921,
+    17.02
+   ],
+   [
+    "the",
+    17.121,
+    17.171
+   ],
+   [
+    "floor.",
+    17.246,
+    17.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s569_007": {
+  "start": 17.715,
+  "end": 21.315,
+  "onsets": [],
+  "text": "People climb up on the chairs, and nobody wants to put a foot down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "People",
+    17.996,
+    18.31
+   ],
+   [
+    "climb",
+    18.371,
+    18.646
+   ],
+   [
+    "up",
+    18.721,
+    18.821
+   ],
+   [
+    "on",
+    18.871,
+    18.971
+   ],
+   [
+    "the",
+    18.971,
+    19.021
+   ],
+   [
+    "chairs,",
+    19.071,
+    19.496
+   ],
+   [
+    "and",
+    19.546,
+    19.621
+   ],
+   [
+    "nobody",
+    19.696,
+    20.121
+   ],
+   [
+    "wants",
+    20.171,
+    20.371
+   ],
+   [
+    "to",
+    20.421,
+    20.446
+   ],
+   [
+    "put",
+    20.521,
+    20.621
+   ],
+   [
+    "a",
+    20.621,
+    20.746
+   ],
+   [
+    "foot",
+    20.746,
+    20.921
+   ],
+   [
+    "down.",
+    20.971,
+    21.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s569_008": {
+  "start": 21.315,
+  "end": 24.465,
+  "onsets": [],
+  "text": "The manager carries her out, and she's still holding two.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.721,
+    21.771
+   ],
+   [
+    "manager",
+    21.821,
+    22.246
+   ],
+   [
+    "carries",
+    22.321,
+    22.646
+   ],
+   [
+    "her",
+    22.671,
+    22.796
+   ],
+   [
+    "out,",
+    22.846,
+    23.046
+   ],
+   [
+    "and",
+    23.096,
+    23.171
+   ],
+   [
+    "she's",
+    23.221,
+    23.321
+   ],
+   [
+    "still",
+    23.371,
+    23.596
+   ],
+   [
+    "holding",
+    23.646,
+    23.996
+   ],
+   [
+    "two.",
+    24.071,
+    24.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s569_009": {
+  "start": 24.465,
+  "end": 27.28,
+  "onsets": [],
+  "text": "One lobster makes it all the way to the bus stop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    24.821,
+    24.996
+   ],
+   [
+    "lobster",
+    25.046,
+    25.471
+   ],
+   [
+    "makes",
+    25.521,
+    25.721
+   ],
+   [
+    "it",
+    25.746,
+    25.821
+   ],
+   [
+    "all",
+    25.896,
+    26.096
+   ],
+   [
+    "the",
+    26.146,
+    26.221
+   ],
+   [
+    "way",
+    26.271,
+    26.496
+   ],
+   [
+    "to",
+    26.546,
+    26.596
+   ],
+   [
+    "the",
+    26.621,
+    26.671
+   ],
+   [
+    "bus",
+    26.721,
+    26.871
+   ],
+   [
+    "stop.",
+    26.921,
+    27.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
