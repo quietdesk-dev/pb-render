@@ -1,0 +1,667 @@
+{
+ "s528_001": {
+  "start": 0.0,
+  "end": 4.585,
+  "onsets": [],
+  "text": "This girl used an airplane bathroom and didn't come out until landing. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "used",
+    0.576,
+    0.826
+   ],
+   [
+    "an",
+    0.851,
+    0.926
+   ],
+   [
+    "airplane",
+    1.001,
+    1.451
+   ],
+   [
+    "bathroom",
+    1.501,
+    2.001
+   ],
+   [
+    "and",
+    2.051,
+    2.126
+   ],
+   [
+    "didn't",
+    2.176,
+    2.4
+   ],
+   [
+    "come",
+    2.451,
+    2.601
+   ],
+   [
+    "out",
+    2.626,
+    2.776
+   ],
+   [
+    "until",
+    2.801,
+    3.051
+   ],
+   [
+    "landing.",
+    3.101,
+    3.54
+   ],
+   [
+    "Here's",
+    3.826,
+    4.076
+   ],
+   [
+    "why.",
+    4.151,
+    4.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s528_002": {
+  "start": 4.585,
+  "end": 7.605,
+  "onsets": [],
+  "text": "The door folds in the middle, and it folds the wrong way.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.851,
+    4.901
+   ],
+   [
+    "door",
+    4.951,
+    5.201
+   ],
+   [
+    "folds",
+    5.276,
+    5.601
+   ],
+   [
+    "in",
+    5.626,
+    5.726
+   ],
+   [
+    "the",
+    5.726,
+    5.776
+   ],
+   [
+    "middle,",
+    5.826,
+    6.101
+   ],
+   [
+    "and",
+    6.151,
+    6.226
+   ],
+   [
+    "it",
+    6.251,
+    6.326
+   ],
+   [
+    "folds",
+    6.426,
+    6.776
+   ],
+   [
+    "the",
+    6.826,
+    6.901
+   ],
+   [
+    "wrong",
+    6.951,
+    7.226
+   ],
+   [
+    "way.",
+    7.276,
+    7.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s528_003": {
+  "start": 7.605,
+  "end": 10.545,
+  "onsets": [],
+  "text": "She pushes, the crew pulls, and the handle comes off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.901,
+    7.976
+   ],
+   [
+    "pushes,",
+    8.026,
+    8.451
+   ],
+   [
+    "the",
+    8.526,
+    8.576
+   ],
+   [
+    "crew",
+    8.626,
+    8.82
+   ],
+   [
+    "pulls,",
+    8.901,
+    9.301
+   ],
+   [
+    "and",
+    9.351,
+    9.426
+   ],
+   [
+    "the",
+    9.451,
+    9.501
+   ],
+   [
+    "handle",
+    9.551,
+    9.89
+   ],
+   [
+    "comes",
+    9.951,
+    10.226
+   ],
+   [
+    "off.",
+    10.276,
+    10.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s528_004": {
+  "start": 10.545,
+  "end": 12.205,
+  "onsets": [],
+  "text": "There are four hours left.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There",
+    10.926,
+    11.026
+   ],
+   [
+    "are",
+    11.051,
+    11.126
+   ],
+   [
+    "four",
+    11.201,
+    11.426
+   ],
+   [
+    "hours",
+    11.476,
+    11.801
+   ],
+   [
+    "left.",
+    11.851,
+    12.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s528_005": {
+  "start": 12.205,
+  "end": 15.625,
+  "onsets": [],
+  "text": "They pass her notes under the door, so she passes notes back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    12.526,
+    12.601
+   ],
+   [
+    "pass",
+    12.651,
+    12.851
+   ],
+   [
+    "her",
+    12.876,
+    12.951
+   ],
+   [
+    "notes",
+    13.001,
+    13.251
+   ],
+   [
+    "under",
+    13.276,
+    13.426
+   ],
+   [
+    "the",
+    13.451,
+    13.501
+   ],
+   [
+    "door,",
+    13.551,
+    13.801
+   ],
+   [
+    "so",
+    13.876,
+    13.976
+   ],
+   [
+    "she",
+    14.026,
+    14.101
+   ],
+   [
+    "passes",
+    14.151,
+    14.576
+   ],
+   [
+    "notes",
+    14.626,
+    14.88
+   ],
+   [
+    "back.",
+    14.951,
+    15.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s528_006": {
+  "start": 15.625,
+  "end": 19.245,
+  "onsets": [],
+  "text": "The last note says to sit down and hold on, because they're landing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.909,
+    15.984
+   ],
+   [
+    "last",
+    16.034,
+    16.309
+   ],
+   [
+    "note",
+    16.359,
+    16.584
+   ],
+   [
+    "says",
+    16.634,
+    16.8
+   ],
+   [
+    "to",
+    16.859,
+    16.934
+   ],
+   [
+    "sit",
+    17.009,
+    17.12
+   ],
+   [
+    "down",
+    17.234,
+    17.534
+   ],
+   [
+    "and",
+    17.559,
+    17.634
+   ],
+   [
+    "hold",
+    17.684,
+    17.959
+   ],
+   [
+    "on,",
+    18.009,
+    18.234
+   ],
+   [
+    "because",
+    18.284,
+    18.534
+   ],
+   [
+    "they're",
+    18.584,
+    18.734
+   ],
+   [
+    "landing.",
+    18.784,
+    19.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s528_007": {
+  "start": 19.245,
+  "end": 23.145,
+  "onsets": [],
+  "text": "When they land, a man with a drill takes the whole door off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    19.659,
+    19.759
+   ],
+   [
+    "they",
+    19.784,
+    19.909
+   ],
+   [
+    "land,",
+    19.984,
+    20.38
+   ],
+   [
+    "a",
+    20.559,
+    20.609
+   ],
+   [
+    "man",
+    20.684,
+    20.959
+   ],
+   [
+    "with",
+    21.009,
+    21.109
+   ],
+   [
+    "a",
+    21.134,
+    21.184
+   ],
+   [
+    "drill",
+    21.259,
+    21.62
+   ],
+   [
+    "takes",
+    21.684,
+    21.959
+   ],
+   [
+    "the",
+    22.009,
+    22.059
+   ],
+   [
+    "whole",
+    22.109,
+    22.334
+   ],
+   [
+    "door",
+    22.384,
+    22.609
+   ],
+   [
+    "off.",
+    22.659,
+    22.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s528_008": {
+  "start": 23.145,
+  "end": 26.895,
+  "onsets": [],
+  "text": "At the gate, she walks out with the toilet paper stuck to her shoe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    23.359,
+    23.434
+   ],
+   [
+    "the",
+    23.459,
+    23.509
+   ],
+   [
+    "gate,",
+    23.559,
+    23.77
+   ],
+   [
+    "she",
+    24.009,
+    24.084
+   ],
+   [
+    "walks",
+    24.134,
+    24.384
+   ],
+   [
+    "out",
+    24.434,
+    24.634
+   ],
+   [
+    "with",
+    24.659,
+    24.784
+   ],
+   [
+    "the",
+    24.784,
+    24.859
+   ],
+   [
+    "toilet",
+    24.934,
+    25.26
+   ],
+   [
+    "paper",
+    25.334,
+    25.609
+   ],
+   [
+    "stuck",
+    25.684,
+    25.85
+   ],
+   [
+    "to",
+    25.959,
+    25.984
+   ],
+   [
+    "her",
+    26.084,
+    26.184
+   ],
+   [
+    "shoe.",
+    26.284,
+    26.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s528_009": {
+  "start": 26.895,
+  "end": 30.8,
+  "onsets": [],
+  "text": "Behind her, two hundred people are standing in line with their legs crossed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Behind",
+    27.034,
+    27.434
+   ],
+   [
+    "her,",
+    27.459,
+    27.609
+   ],
+   [
+    "two",
+    27.709,
+    27.859
+   ],
+   [
+    "hundred",
+    27.909,
+    28.134
+   ],
+   [
+    "people",
+    28.184,
+    28.484
+   ],
+   [
+    "are",
+    28.509,
+    28.584
+   ],
+   [
+    "standing",
+    28.634,
+    29.034
+   ],
+   [
+    "in",
+    29.084,
+    29.159
+   ],
+   [
+    "line",
+    29.209,
+    29.534
+   ],
+   [
+    "with",
+    29.584,
+    29.684
+   ],
+   [
+    "their",
+    29.734,
+    29.859
+   ],
+   [
+    "legs",
+    29.909,
+    30.18
+   ],
+   [
+    "crossed.",
+    30.234,
+    30.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
