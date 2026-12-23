@@ -1,0 +1,592 @@
+{
+ "s513_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This guy sat on a kiddie ride, and the fire department came. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "sat",
+    0.601,
+    0.801
+   ],
+   [
+    "on",
+    0.826,
+    0.901
+   ],
+   [
+    "a",
+    0.926,
+    0.951
+   ],
+   [
+    "kiddie",
+    1.001,
+    1.226
+   ],
+   [
+    "ride,",
+    1.276,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "the",
+    1.776,
+    1.826
+   ],
+   [
+    "fire",
+    1.901,
+    2.201
+   ],
+   [
+    "department",
+    2.251,
+    2.67
+   ],
+   [
+    "came.",
+    2.726,
+    3.02
+   ],
+   [
+    "Here's",
+    3.376,
+    3.626
+   ],
+   [
+    "why.",
+    3.701,
+    4.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s513_002": {
+  "start": 4.075,
+  "end": 7.415,
+  "onsets": [],
+  "text": "It's just for a funny photo, so his friend puts in a quarter.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.376,
+    4.476
+   ],
+   [
+    "just",
+    4.501,
+    4.751
+   ],
+   [
+    "for",
+    4.801,
+    4.951
+   ],
+   [
+    "a",
+    4.951,
+    5.076
+   ],
+   [
+    "funny",
+    5.076,
+    5.351
+   ],
+   [
+    "photo,",
+    5.426,
+    5.826
+   ],
+   [
+    "so",
+    5.901,
+    6.001
+   ],
+   [
+    "his",
+    6.026,
+    6.151
+   ],
+   [
+    "friend",
+    6.226,
+    6.52
+   ],
+   [
+    "puts",
+    6.576,
+    6.776
+   ],
+   [
+    "in",
+    6.801,
+    6.851
+   ],
+   [
+    "a",
+    6.851,
+    6.951
+   ],
+   [
+    "quarter.",
+    6.951,
+    7.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s513_003": {
+  "start": 7.415,
+  "end": 11.155,
+  "onsets": [],
+  "text": "The rocket starts bouncing, and his knees slip under the wheel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.851,
+    7.926
+   ],
+   [
+    "rocket",
+    7.976,
+    8.376
+   ],
+   [
+    "starts",
+    8.426,
+    8.751
+   ],
+   [
+    "bouncing,",
+    8.801,
+    9.226
+   ],
+   [
+    "and",
+    9.276,
+    9.351
+   ],
+   [
+    "his",
+    9.376,
+    9.501
+   ],
+   [
+    "knees",
+    9.576,
+    9.901
+   ],
+   [
+    "slip",
+    9.976,
+    10.201
+   ],
+   [
+    "under",
+    10.226,
+    10.376
+   ],
+   [
+    "the",
+    10.401,
+    10.476
+   ],
+   [
+    "wheel.",
+    10.551,
+    10.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s513_004": {
+  "start": 11.155,
+  "end": 13.345,
+  "onsets": [],
+  "text": "Every bounce pushes him in deeper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    11.226,
+    11.476
+   ],
+   [
+    "bounce",
+    11.551,
+    11.87
+   ],
+   [
+    "pushes",
+    11.926,
+    12.201
+   ],
+   [
+    "him",
+    12.226,
+    12.351
+   ],
+   [
+    "in",
+    12.401,
+    12.501
+   ],
+   [
+    "deeper.",
+    12.551,
+    12.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s513_005": {
+  "start": 13.345,
+  "end": 16.625,
+  "onsets": [],
+  "text": "His friend pulls, the rocket sings, and nobody moves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    13.622,
+    13.747
+   ],
+   [
+    "friend",
+    13.797,
+    14.047
+   ],
+   [
+    "pulls,",
+    14.122,
+    14.522
+   ],
+   [
+    "the",
+    14.572,
+    14.622
+   ],
+   [
+    "rocket",
+    14.672,
+    15.047
+   ],
+   [
+    "sings,",
+    15.122,
+    15.447
+   ],
+   [
+    "and",
+    15.497,
+    15.572
+   ],
+   [
+    "nobody",
+    15.622,
+    16.047
+   ],
+   [
+    "moves.",
+    16.097,
+    16.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s513_006": {
+  "start": 16.625,
+  "end": 20.065,
+  "onsets": [],
+  "text": "Behind them, eleven little kids are waiting, and three are crying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Behind",
+    16.922,
+    17.322
+   ],
+   [
+    "them,",
+    17.347,
+    17.522
+   ],
+   [
+    "eleven",
+    17.597,
+    17.947
+   ],
+   [
+    "little",
+    17.972,
+    18.14
+   ],
+   [
+    "kids",
+    18.222,
+    18.497
+   ],
+   [
+    "are",
+    18.522,
+    18.622
+   ],
+   [
+    "waiting,",
+    18.697,
+    19.022
+   ],
+   [
+    "and",
+    19.072,
+    19.147
+   ],
+   [
+    "three",
+    19.222,
+    19.397
+   ],
+   [
+    "are",
+    19.422,
+    19.522
+   ],
+   [
+    "crying.",
+    19.597,
+    20.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s513_007": {
+  "start": 20.065,
+  "end": 24.095,
+  "onsets": [],
+  "text": "The firefighters try soap, then butter, then a really big shoehorn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.447,
+    20.497
+   ],
+   [
+    "firefighters",
+    20.572,
+    21.297
+   ],
+   [
+    "try",
+    21.347,
+    21.572
+   ],
+   [
+    "soap,",
+    21.647,
+    21.85
+   ],
+   [
+    "then",
+    21.997,
+    22.147
+   ],
+   [
+    "butter,",
+    22.222,
+    22.647
+   ],
+   [
+    "then",
+    22.747,
+    22.847
+   ],
+   [
+    "a",
+    22.897,
+    22.947
+   ],
+   [
+    "really",
+    23.022,
+    23.297
+   ],
+   [
+    "big",
+    23.347,
+    23.522
+   ],
+   [
+    "shoehorn.",
+    23.597,
+    24.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s513_008": {
+  "start": 24.095,
+  "end": 27.285,
+  "onsets": [],
+  "text": "Nothing works, and now the rocket smells like toast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Nothing",
+    24.497,
+    24.822
+   ],
+   [
+    "works,",
+    24.872,
+    25.172
+   ],
+   [
+    "and",
+    25.222,
+    25.297
+   ],
+   [
+    "now",
+    25.322,
+    25.497
+   ],
+   [
+    "the",
+    25.522,
+    25.572
+   ],
+   [
+    "rocket",
+    25.622,
+    26.022
+   ],
+   [
+    "smells",
+    26.097,
+    26.497
+   ],
+   [
+    "like",
+    26.547,
+    26.67
+   ],
+   [
+    "toast.",
+    26.797,
+    27.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s513_009": {
+  "start": 27.285,
+  "end": 29.71,
+  "onsets": [],
+  "text": "So the firefighter puts in another quarter.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    27.572,
+    27.672
+   ],
+   [
+    "the",
+    27.697,
+    27.747
+   ],
+   [
+    "firefighter",
+    27.822,
+    28.52
+   ],
+   [
+    "puts",
+    28.572,
+    28.797
+   ],
+   [
+    "in",
+    28.822,
+    28.872
+   ],
+   [
+    "another",
+    28.897,
+    29.16
+   ],
+   [
+    "quarter.",
+    29.222,
+    29.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
