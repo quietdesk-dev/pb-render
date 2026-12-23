@@ -1,0 +1,627 @@
+{
+ "s381_001": {
+  "start": 0.0,
+  "end": 3.475,
+  "onsets": [],
+  "text": "This guy tried the splits and ended up at the doctor. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "tried",
+    0.526,
+    0.801
+   ],
+   [
+    "the",
+    0.826,
+    0.876
+   ],
+   [
+    "splits",
+    0.926,
+    1.276
+   ],
+   [
+    "and",
+    1.301,
+    1.376
+   ],
+   [
+    "ended",
+    1.426,
+    1.676
+   ],
+   [
+    "up",
+    1.701,
+    1.826
+   ],
+   [
+    "at",
+    1.851,
+    1.901
+   ],
+   [
+    "the",
+    1.926,
+    1.976
+   ],
+   [
+    "doctor.",
+    2.026,
+    2.48
+   ],
+   [
+    "Here's",
+    2.676,
+    2.926
+   ],
+   [
+    "why.",
+    3.001,
+    3.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s381_002": {
+  "start": 3.475,
+  "end": 6.425,
+  "onsets": [],
+  "text": "His sister drops into the splits and laughs that he can't.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    3.776,
+    3.876
+   ],
+   [
+    "sister",
+    3.951,
+    4.226
+   ],
+   [
+    "drops",
+    4.301,
+    4.601
+   ],
+   [
+    "into",
+    4.626,
+    4.776
+   ],
+   [
+    "the",
+    4.801,
+    4.851
+   ],
+   [
+    "splits",
+    4.926,
+    5.276
+   ],
+   [
+    "and",
+    5.326,
+    5.401
+   ],
+   [
+    "laughs",
+    5.476,
+    5.826
+   ],
+   [
+    "that",
+    5.851,
+    5.926
+   ],
+   [
+    "he",
+    5.951,
+    6.026
+   ],
+   [
+    "can't.",
+    6.101,
+    6.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s381_003": {
+  "start": 6.425,
+  "end": 8.505,
+  "onsets": [],
+  "text": "So he tries it, with no warm-up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    6.701,
+    6.801
+   ],
+   [
+    "he",
+    6.826,
+    6.901
+   ],
+   [
+    "tries",
+    6.951,
+    7.301
+   ],
+   [
+    "it,",
+    7.351,
+    7.426
+   ],
+   [
+    "with",
+    7.476,
+    7.601
+   ],
+   [
+    "no",
+    7.651,
+    7.826
+   ],
+   [
+    "warm-up.",
+    7.901,
+    8.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s381_004": {
+  "start": 8.505,
+  "end": 11.295,
+  "onsets": [],
+  "text": "He forces his legs apart, lower and lower.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.776,
+    8.851
+   ],
+   [
+    "forces",
+    8.926,
+    9.226
+   ],
+   [
+    "his",
+    9.251,
+    9.376
+   ],
+   [
+    "legs",
+    9.451,
+    9.726
+   ],
+   [
+    "apart,",
+    9.776,
+    10.251
+   ],
+   [
+    "lower",
+    10.376,
+    10.776
+   ],
+   [
+    "and",
+    10.826,
+    10.901
+   ],
+   [
+    "lower.",
+    10.951,
+    11.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s381_005": {
+  "start": 11.295,
+  "end": 15.115,
+  "onsets": [],
+  "text": "Then a loud pop, and a pain shoots up the back of his thigh.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    11.701,
+    11.801
+   ],
+   [
+    "a",
+    11.851,
+    11.901
+   ],
+   [
+    "loud",
+    11.951,
+    12.29
+   ],
+   [
+    "pop,",
+    12.376,
+    12.676
+   ],
+   [
+    "and",
+    12.726,
+    12.801
+   ],
+   [
+    "a",
+    12.826,
+    12.851
+   ],
+   [
+    "pain",
+    12.926,
+    13.276
+   ],
+   [
+    "shoots",
+    13.376,
+    13.626
+   ],
+   [
+    "up",
+    13.651,
+    13.751
+   ],
+   [
+    "the",
+    13.776,
+    13.826
+   ],
+   [
+    "back",
+    13.876,
+    14.076
+   ],
+   [
+    "of",
+    14.101,
+    14.151
+   ],
+   [
+    "his",
+    14.176,
+    14.301
+   ],
+   [
+    "thigh.",
+    14.351,
+    14.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s381_006": {
+  "start": 15.115,
+  "end": 18.355,
+  "onsets": [],
+  "text": "The next day, a giant bruise covers the back of his leg.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.397,
+    15.447
+   ],
+   [
+    "next",
+    15.497,
+    15.73
+   ],
+   [
+    "day,",
+    15.797,
+    16.047
+   ],
+   [
+    "a",
+    16.122,
+    16.172
+   ],
+   [
+    "giant",
+    16.247,
+    16.647
+   ],
+   [
+    "bruise",
+    16.722,
+    17.122
+   ],
+   [
+    "covers",
+    17.172,
+    17.44
+   ],
+   [
+    "the",
+    17.472,
+    17.522
+   ],
+   [
+    "back",
+    17.572,
+    17.772
+   ],
+   [
+    "of",
+    17.797,
+    17.847
+   ],
+   [
+    "his",
+    17.872,
+    17.997
+   ],
+   [
+    "leg.",
+    18.047,
+    18.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s381_007": {
+  "start": 18.355,
+  "end": 21.895,
+  "onsets": [],
+  "text": "The doctor says he tore the big muscle on the back of his thigh.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.772,
+    18.822
+   ],
+   [
+    "doctor",
+    18.872,
+    19.247
+   ],
+   [
+    "says",
+    19.322,
+    19.547
+   ],
+   [
+    "he",
+    19.572,
+    19.672
+   ],
+   [
+    "tore",
+    19.747,
+    20.022
+   ],
+   [
+    "the",
+    20.072,
+    20.147
+   ],
+   [
+    "big",
+    20.222,
+    20.397
+   ],
+   [
+    "muscle",
+    20.447,
+    20.797
+   ],
+   [
+    "on",
+    20.847,
+    20.947
+   ],
+   [
+    "the",
+    20.947,
+    20.997
+   ],
+   [
+    "back",
+    21.047,
+    21.247
+   ],
+   [
+    "of",
+    21.272,
+    21.322
+   ],
+   [
+    "his",
+    21.347,
+    21.472
+   ],
+   [
+    "thigh.",
+    21.547,
+    21.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s381_008": {
+  "start": 21.895,
+  "end": 23.685,
+  "onsets": [],
+  "text": "He's on crutches for a month.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    22.222,
+    22.347
+   ],
+   [
+    "on",
+    22.447,
+    22.547
+   ],
+   [
+    "crutches",
+    22.622,
+    22.997
+   ],
+   [
+    "for",
+    23.047,
+    23.172
+   ],
+   [
+    "a",
+    23.172,
+    23.272
+   ],
+   [
+    "month.",
+    23.272,
+    23.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s381_009": {
+  "start": 23.685,
+  "end": 27.43,
+  "onsets": [],
+  "text": "His mom sews a lightning bolt patch over the rip in his jeans.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    23.947,
+    24.097
+   ],
+   [
+    "mom",
+    24.172,
+    24.522
+   ],
+   [
+    "sews",
+    24.597,
+    24.847
+   ],
+   [
+    "a",
+    24.897,
+    24.947
+   ],
+   [
+    "lightning",
+    25.022,
+    25.397
+   ],
+   [
+    "bolt",
+    25.447,
+    25.65
+   ],
+   [
+    "patch",
+    25.797,
+    26.047
+   ],
+   [
+    "over",
+    26.072,
+    26.197
+   ],
+   [
+    "the",
+    26.222,
+    26.297
+   ],
+   [
+    "rip",
+    26.347,
+    26.522
+   ],
+   [
+    "in",
+    26.547,
+    26.597
+   ],
+   [
+    "his",
+    26.622,
+    26.74
+   ],
+   [
+    "jeans.",
+    26.797,
+    27.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
