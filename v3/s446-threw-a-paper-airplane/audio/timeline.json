@@ -1,0 +1,667 @@
+{
+ "s446_001": {
+  "start": 0.0,
+  "end": 4.655,
+  "onsets": [],
+  "text": "This guy threw a paper airplane, and it told everyone his secret. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "threw",
+    0.551,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.751
+   ],
+   [
+    "paper",
+    0.801,
+    1.151
+   ],
+   [
+    "airplane,",
+    1.201,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "it",
+    1.826,
+    1.876
+   ],
+   [
+    "told",
+    1.926,
+    2.176
+   ],
+   [
+    "everyone",
+    2.226,
+    2.626
+   ],
+   [
+    "his",
+    2.676,
+    2.776
+   ],
+   [
+    "secret.",
+    2.851,
+    3.19
+   ],
+   [
+    "Here's",
+    3.651,
+    3.901
+   ],
+   [
+    "what",
+    3.951,
+    4.076
+   ],
+   [
+    "happened.",
+    4.126,
+    4.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s446_002": {
+  "start": 4.655,
+  "end": 8.425,
+  "onsets": [],
+  "text": "He fails his math test and folds it up so nobody sees.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.951,
+    5.026
+   ],
+   [
+    "fails",
+    5.101,
+    5.351
+   ],
+   [
+    "his",
+    5.376,
+    5.501
+   ],
+   [
+    "math",
+    5.576,
+    5.83
+   ],
+   [
+    "test",
+    5.901,
+    6.176
+   ],
+   [
+    "and",
+    6.226,
+    6.301
+   ],
+   [
+    "folds",
+    6.376,
+    6.651
+   ],
+   [
+    "it",
+    6.676,
+    6.726
+   ],
+   [
+    "up",
+    6.751,
+    6.901
+   ],
+   [
+    "so",
+    6.951,
+    7.101
+   ],
+   [
+    "nobody",
+    7.176,
+    7.601
+   ],
+   [
+    "sees.",
+    7.701,
+    8.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s446_003": {
+  "start": 8.425,
+  "end": 11.165,
+  "onsets": [],
+  "text": "It makes a great airplane, so he throws it out the window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    8.526,
+    8.601
+   ],
+   [
+    "makes",
+    8.626,
+    8.826
+   ],
+   [
+    "a",
+    8.851,
+    8.876
+   ],
+   [
+    "great",
+    8.926,
+    9.17
+   ],
+   [
+    "airplane,",
+    9.251,
+    9.776
+   ],
+   [
+    "so",
+    9.851,
+    9.951
+   ],
+   [
+    "he",
+    9.976,
+    10.051
+   ],
+   [
+    "throws",
+    10.126,
+    10.401
+   ],
+   [
+    "it",
+    10.426,
+    10.476
+   ],
+   [
+    "out",
+    10.501,
+    10.61
+   ],
+   [
+    "the",
+    10.651,
+    10.701
+   ],
+   [
+    "window.",
+    10.751,
+    11.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s446_004": {
+  "start": 11.165,
+  "end": 15.005,
+  "onsets": [],
+  "text": "Warm air rises off the parking lot and lifts it higher.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Warm",
+    11.676,
+    11.951
+   ],
+   [
+    "air",
+    12.026,
+    12.251
+   ],
+   [
+    "rises",
+    12.326,
+    12.776
+   ],
+   [
+    "off",
+    12.826,
+    12.97
+   ],
+   [
+    "the",
+    13.001,
+    13.051
+   ],
+   [
+    "parking",
+    13.101,
+    13.451
+   ],
+   [
+    "lot",
+    13.501,
+    13.726
+   ],
+   [
+    "and",
+    13.776,
+    13.851
+   ],
+   [
+    "lifts",
+    13.901,
+    14.126
+   ],
+   [
+    "it",
+    14.151,
+    14.201
+   ],
+   [
+    "higher.",
+    14.251,
+    14.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s446_005": {
+  "start": 15.005,
+  "end": 18.335,
+  "onsets": [],
+  "text": "It sails past every classroom with his name on the wing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    15.29,
+    15.39
+   ],
+   [
+    "sails",
+    15.465,
+    15.78
+   ],
+   [
+    "past",
+    15.84,
+    16.14
+   ],
+   [
+    "every",
+    16.19,
+    16.44
+   ],
+   [
+    "classroom",
+    16.49,
+    17.015
+   ],
+   [
+    "with",
+    17.065,
+    17.165
+   ],
+   [
+    "his",
+    17.19,
+    17.315
+   ],
+   [
+    "name",
+    17.365,
+    17.64
+   ],
+   [
+    "on",
+    17.69,
+    17.79
+   ],
+   [
+    "the",
+    17.79,
+    17.865
+   ],
+   [
+    "wing.",
+    17.94,
+    18.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s446_006": {
+  "start": 18.335,
+  "end": 21.655,
+  "onsets": [],
+  "text": "It flies in the principal's window and lands in the coffee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    18.715,
+    18.815
+   ],
+   [
+    "flies",
+    18.89,
+    19.34
+   ],
+   [
+    "in",
+    19.365,
+    19.465
+   ],
+   [
+    "the",
+    19.465,
+    19.515
+   ],
+   [
+    "principal's",
+    19.565,
+    20.04
+   ],
+   [
+    "window",
+    20.115,
+    20.515
+   ],
+   [
+    "and",
+    20.565,
+    20.64
+   ],
+   [
+    "lands",
+    20.69,
+    21.04
+   ],
+   [
+    "in",
+    21.065,
+    21.165
+   ],
+   [
+    "the",
+    21.165,
+    21.215
+   ],
+   [
+    "coffee.",
+    21.265,
+    21.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s446_007": {
+  "start": 21.655,
+  "end": 25.545,
+  "onsets": [],
+  "text": "The microphone's on, so the principal reads it to the whole school.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.04,
+    22.09
+   ],
+   [
+    "microphone's",
+    22.14,
+    22.765
+   ],
+   [
+    "on,",
+    22.815,
+    23.065
+   ],
+   [
+    "so",
+    23.14,
+    23.24
+   ],
+   [
+    "the",
+    23.265,
+    23.315
+   ],
+   [
+    "principal",
+    23.365,
+    23.79
+   ],
+   [
+    "reads",
+    23.865,
+    24.115
+   ],
+   [
+    "it",
+    24.14,
+    24.215
+   ],
+   [
+    "to",
+    24.265,
+    24.315
+   ],
+   [
+    "the",
+    24.34,
+    24.39
+   ],
+   [
+    "whole",
+    24.44,
+    24.665
+   ],
+   [
+    "school.",
+    24.74,
+    25.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s446_008": {
+  "start": 25.545,
+  "end": 28.125,
+  "onsets": [],
+  "text": "Every classroom hears it: three out of a hundred.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    25.615,
+    25.865
+   ],
+   [
+    "classroom",
+    25.915,
+    26.44
+   ],
+   [
+    "hears",
+    26.49,
+    26.74
+   ],
+   [
+    "it:",
+    26.79,
+    26.84
+   ],
+   [
+    "three",
+    27.115,
+    27.34
+   ],
+   [
+    "out",
+    27.39,
+    27.44
+   ],
+   [
+    "of",
+    27.49,
+    27.515
+   ],
+   [
+    "a",
+    27.515,
+    27.615
+   ],
+   [
+    "hundred.",
+    27.615,
+    28.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s446_009": {
+  "start": 28.125,
+  "end": 32.11,
+  "onsets": [],
+  "text": "An hour later, a plane made from a detention slip flies back in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    28.515,
+    28.59
+   ],
+   [
+    "hour",
+    28.64,
+    28.89
+   ],
+   [
+    "later,",
+    28.94,
+    29.29
+   ],
+   [
+    "a",
+    29.39,
+    29.44
+   ],
+   [
+    "plane",
+    29.515,
+    29.84
+   ],
+   [
+    "made",
+    29.89,
+    30.09
+   ],
+   [
+    "from",
+    30.14,
+    30.24
+   ],
+   [
+    "a",
+    30.265,
+    30.29
+   ],
+   [
+    "detention",
+    30.34,
+    30.815
+   ],
+   [
+    "slip",
+    30.89,
+    31.115
+   ],
+   [
+    "flies",
+    31.19,
+    31.53
+   ],
+   [
+    "back",
+    31.59,
+    31.815
+   ],
+   [
+    "in.",
+    31.84,
+    31.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
