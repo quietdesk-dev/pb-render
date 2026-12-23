@@ -1,0 +1,637 @@
+{
+ "s537_001": {
+  "start": 0.0,
+  "end": 4.855,
+  "onsets": [],
+  "text": "This girl hit a pinata, and the whole party ended up underwater. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "hit",
+    0.551,
+    0.651
+   ],
+   [
+    "a",
+    0.676,
+    0.701
+   ],
+   [
+    "pinata,",
+    0.751,
+    1.251
+   ],
+   [
+    "and",
+    1.301,
+    1.376
+   ],
+   [
+    "the",
+    1.401,
+    1.451
+   ],
+   [
+    "whole",
+    1.501,
+    1.74
+   ],
+   [
+    "party",
+    1.826,
+    2.226
+   ],
+   [
+    "ended",
+    2.276,
+    2.501
+   ],
+   [
+    "up",
+    2.526,
+    2.676
+   ],
+   [
+    "underwater.",
+    2.726,
+    3.3
+   ],
+   [
+    "Here's",
+    3.626,
+    3.876
+   ],
+   [
+    "what",
+    3.926,
+    4.051
+   ],
+   [
+    "happened.",
+    4.101,
+    4.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s537_002": {
+  "start": 4.855,
+  "end": 7.665,
+  "onsets": [],
+  "text": "Her friends put a blindfold on her and spin her around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    4.951,
+    5.026
+   ],
+   [
+    "friends",
+    5.101,
+    5.39
+   ],
+   [
+    "put",
+    5.451,
+    5.551
+   ],
+   [
+    "a",
+    5.576,
+    5.601
+   ],
+   [
+    "blindfold",
+    5.651,
+    6.276
+   ],
+   [
+    "on",
+    6.301,
+    6.426
+   ],
+   [
+    "her",
+    6.451,
+    6.576
+   ],
+   [
+    "and",
+    6.626,
+    6.701
+   ],
+   [
+    "spin",
+    6.776,
+    7.051
+   ],
+   [
+    "her",
+    7.076,
+    7.176
+   ],
+   [
+    "around.",
+    7.226,
+    7.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s537_003": {
+  "start": 7.665,
+  "end": 10.295,
+  "onsets": [],
+  "text": "The pinata's on the left, and she walks to the right.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    8.026,
+    8.076
+   ],
+   [
+    "pinata's",
+    8.126,
+    8.651
+   ],
+   [
+    "on",
+    8.726,
+    8.826
+   ],
+   [
+    "the",
+    8.826,
+    8.901
+   ],
+   [
+    "left,",
+    8.951,
+    9.251
+   ],
+   [
+    "and",
+    9.301,
+    9.376
+   ],
+   [
+    "she",
+    9.426,
+    9.526
+   ],
+   [
+    "walks",
+    9.576,
+    9.826
+   ],
+   [
+    "to",
+    9.876,
+    9.901
+   ],
+   [
+    "the",
+    9.951,
+    10.026
+   ],
+   [
+    "right.",
+    10.076,
+    10.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s537_004": {
+  "start": 10.295,
+  "end": 13.895,
+  "onsets": [],
+  "text": "She finds something round in a tree, and she hits it hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    10.751,
+    10.826
+   ],
+   [
+    "finds",
+    10.876,
+    11.151
+   ],
+   [
+    "something",
+    11.201,
+    11.501
+   ],
+   [
+    "round",
+    11.576,
+    11.926
+   ],
+   [
+    "in",
+    11.951,
+    12.001
+   ],
+   [
+    "a",
+    12.026,
+    12.051
+   ],
+   [
+    "tree,",
+    12.126,
+    12.501
+   ],
+   [
+    "and",
+    12.576,
+    12.651
+   ],
+   [
+    "she",
+    12.701,
+    12.776
+   ],
+   [
+    "hits",
+    12.826,
+    13.001
+   ],
+   [
+    "it",
+    13.026,
+    13.076
+   ],
+   [
+    "hard.",
+    13.126,
+    13.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s537_005": {
+  "start": 13.895,
+  "end": 15.435,
+  "onsets": [],
+  "text": "There's no candy in it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    14.156,
+    14.331
+   ],
+   [
+    "no",
+    14.381,
+    14.54
+   ],
+   [
+    "candy",
+    14.631,
+    14.981
+   ],
+   [
+    "in",
+    15.031,
+    15.081
+   ],
+   [
+    "it.",
+    15.131,
+    15.431
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s537_006": {
+  "start": 15.435,
+  "end": 17.725,
+  "onsets": [],
+  "text": "Hit a hornet nest, and the hornets come out to fight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hit",
+    15.531,
+    15.631
+   ],
+   [
+    "a",
+    15.656,
+    15.681
+   ],
+   [
+    "hornet",
+    15.731,
+    16.056
+   ],
+   [
+    "nest,",
+    16.106,
+    16.356
+   ],
+   [
+    "and",
+    16.406,
+    16.481
+   ],
+   [
+    "the",
+    16.506,
+    16.556
+   ],
+   [
+    "hornets",
+    16.606,
+    16.95
+   ],
+   [
+    "come",
+    17.006,
+    17.131
+   ],
+   [
+    "out",
+    17.156,
+    17.26
+   ],
+   [
+    "to",
+    17.331,
+    17.406
+   ],
+   [
+    "fight.",
+    17.481,
+    17.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s537_007": {
+  "start": 17.725,
+  "end": 21.015,
+  "onsets": [],
+  "text": "Ten kids, two dads, and a clown jump in the pool.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Ten",
+    18.106,
+    18.306
+   ],
+   [
+    "kids,",
+    18.381,
+    18.75
+   ],
+   [
+    "two",
+    18.856,
+    19.056
+   ],
+   [
+    "dads,",
+    19.106,
+    19.481
+   ],
+   [
+    "and",
+    19.531,
+    19.606
+   ],
+   [
+    "a",
+    19.606,
+    19.756
+   ],
+   [
+    "clown",
+    19.756,
+    20.181
+   ],
+   [
+    "jump",
+    20.231,
+    20.481
+   ],
+   [
+    "in",
+    20.506,
+    20.606
+   ],
+   [
+    "the",
+    20.606,
+    20.656
+   ],
+   [
+    "pool.",
+    20.706,
+    21.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s537_008": {
+  "start": 21.015,
+  "end": 24.385,
+  "onsets": [],
+  "text": "The hornets don't leave, and they fly circles over the water.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.456,
+    21.506
+   ],
+   [
+    "hornets",
+    21.556,
+    21.9
+   ],
+   [
+    "don't",
+    21.956,
+    22.106
+   ],
+   [
+    "leave,",
+    22.156,
+    22.456
+   ],
+   [
+    "and",
+    22.506,
+    22.581
+   ],
+   [
+    "they",
+    22.606,
+    22.706
+   ],
+   [
+    "fly",
+    22.781,
+    23.031
+   ],
+   [
+    "circles",
+    23.106,
+    23.456
+   ],
+   [
+    "over",
+    23.481,
+    23.606
+   ],
+   [
+    "the",
+    23.631,
+    23.681
+   ],
+   [
+    "water.",
+    23.731,
+    24.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s537_009": {
+  "start": 24.385,
+  "end": 28.33,
+  "onsets": [],
+  "text": "Everybody breathes through party straws, and a hornet lands on the longest one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everybody",
+    24.456,
+    24.981
+   ],
+   [
+    "breathes",
+    25.056,
+    25.406
+   ],
+   [
+    "through",
+    25.456,
+    25.606
+   ],
+   [
+    "party",
+    25.681,
+    26.031
+   ],
+   [
+    "straws,",
+    26.081,
+    26.531
+   ],
+   [
+    "and",
+    26.581,
+    26.656
+   ],
+   [
+    "a",
+    26.656,
+    26.756
+   ],
+   [
+    "hornet",
+    26.756,
+    27.056
+   ],
+   [
+    "lands",
+    27.106,
+    27.381
+   ],
+   [
+    "on",
+    27.431,
+    27.531
+   ],
+   [
+    "the",
+    27.531,
+    27.581
+   ],
+   [
+    "longest",
+    27.631,
+    28.03
+   ],
+   [
+    "one.",
+    28.056,
+    28.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
