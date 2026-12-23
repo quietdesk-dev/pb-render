@@ -1,0 +1,642 @@
+{
+ "s416_001": {
+  "start": 0.0,
+  "end": 4.175,
+  "onsets": [],
+  "text": "This girl mixed cleaning sprays and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "mixed",
+    0.551,
+    0.78
+   ],
+   [
+    "cleaning",
+    0.851,
+    1.176
+   ],
+   [
+    "sprays",
+    1.226,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "landed",
+    1.876,
+    2.276
+   ],
+   [
+    "in",
+    2.326,
+    2.426
+   ],
+   [
+    "the",
+    2.426,
+    2.476
+   ],
+   [
+    "ER.",
+    2.776,
+    3.026
+   ],
+   [
+    "Here's",
+    3.376,
+    3.626
+   ],
+   [
+    "why.",
+    3.701,
+    4.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s416_002": {
+  "start": 4.175,
+  "end": 7.735,
+  "onsets": [],
+  "text": "Her mom asks her to clean the bathroom, and she wants it done fast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    4.451,
+    4.551
+   ],
+   [
+    "mom",
+    4.601,
+    4.926
+   ],
+   [
+    "asks",
+    5.001,
+    5.276
+   ],
+   [
+    "her",
+    5.301,
+    5.376
+   ],
+   [
+    "to",
+    5.401,
+    5.476
+   ],
+   [
+    "clean",
+    5.526,
+    5.751
+   ],
+   [
+    "the",
+    5.776,
+    5.826
+   ],
+   [
+    "bathroom,",
+    5.876,
+    6.376
+   ],
+   [
+    "and",
+    6.426,
+    6.501
+   ],
+   [
+    "she",
+    6.551,
+    6.626
+   ],
+   [
+    "wants",
+    6.676,
+    6.901
+   ],
+   [
+    "it",
+    6.926,
+    6.976
+   ],
+   [
+    "done",
+    7.026,
+    7.201
+   ],
+   [
+    "fast.",
+    7.276,
+    7.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s416_003": {
+  "start": 7.735,
+  "end": 11.745,
+  "onsets": [],
+  "text": "She pours bleach in the toilet, then adds another cleaner to make it stronger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    8.126,
+    8.201
+   ],
+   [
+    "pours",
+    8.251,
+    8.576
+   ],
+   [
+    "bleach",
+    8.651,
+    8.951
+   ],
+   [
+    "in",
+    8.976,
+    9.076
+   ],
+   [
+    "the",
+    9.076,
+    9.126
+   ],
+   [
+    "toilet,",
+    9.201,
+    9.601
+   ],
+   [
+    "then",
+    9.676,
+    9.826
+   ],
+   [
+    "adds",
+    9.901,
+    10.126
+   ],
+   [
+    "another",
+    10.176,
+    10.45
+   ],
+   [
+    "cleaner",
+    10.526,
+    10.851
+   ],
+   [
+    "to",
+    10.901,
+    10.926
+   ],
+   [
+    "make",
+    10.976,
+    11.126
+   ],
+   [
+    "it",
+    11.151,
+    11.201
+   ],
+   [
+    "stronger.",
+    11.251,
+    11.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s416_004": {
+  "start": 11.745,
+  "end": 14.405,
+  "onsets": [],
+  "text": "The two mix and make a poison gas.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.101,
+    12.151
+   ],
+   [
+    "two",
+    12.226,
+    12.426
+   ],
+   [
+    "mix",
+    12.501,
+    12.776
+   ],
+   [
+    "and",
+    12.826,
+    12.901
+   ],
+   [
+    "make",
+    12.926,
+    13.076
+   ],
+   [
+    "a",
+    13.101,
+    13.126
+   ],
+   [
+    "poison",
+    13.201,
+    13.626
+   ],
+   [
+    "gas.",
+    13.676,
+    14.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s416_005": {
+  "start": 14.405,
+  "end": 17.905,
+  "onsets": [],
+  "text": "Her eyes burn, she starts coughing, and her chest gets tight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    14.689,
+    14.81
+   ],
+   [
+    "eyes",
+    14.889,
+    15.189
+   ],
+   [
+    "burn,",
+    15.264,
+    15.614
+   ],
+   [
+    "she",
+    15.689,
+    15.764
+   ],
+   [
+    "starts",
+    15.814,
+    16.11
+   ],
+   [
+    "coughing,",
+    16.164,
+    16.589
+   ],
+   [
+    "and",
+    16.639,
+    16.714
+   ],
+   [
+    "her",
+    16.739,
+    16.814
+   ],
+   [
+    "chest",
+    16.889,
+    17.25
+   ],
+   [
+    "gets",
+    17.314,
+    17.539
+   ],
+   [
+    "tight.",
+    17.614,
+    17.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s416_006": {
+  "start": 17.905,
+  "end": 20.955,
+  "onsets": [],
+  "text": "She stumbles out of the bathroom and opens every window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    18.364,
+    18.439
+   ],
+   [
+    "stumbles",
+    18.489,
+    18.864
+   ],
+   [
+    "out",
+    18.939,
+    18.989
+   ],
+   [
+    "of",
+    19.039,
+    19.064
+   ],
+   [
+    "the",
+    19.089,
+    19.139
+   ],
+   [
+    "bathroom",
+    19.189,
+    19.664
+   ],
+   [
+    "and",
+    19.689,
+    19.764
+   ],
+   [
+    "opens",
+    19.814,
+    20.164
+   ],
+   [
+    "every",
+    20.239,
+    20.489
+   ],
+   [
+    "window.",
+    20.539,
+    20.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s416_007": {
+  "start": 20.955,
+  "end": 24.725,
+  "onsets": [],
+  "text": "Her mom calls nine-one-one, and paramedics give her oxygen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    21.314,
+    21.414
+   ],
+   [
+    "mom",
+    21.464,
+    21.814
+   ],
+   [
+    "calls",
+    21.889,
+    22.189
+   ],
+   [
+    "nine-one-one,",
+    22.264,
+    22.914
+   ],
+   [
+    "and",
+    22.989,
+    23.064
+   ],
+   [
+    "paramedics",
+    23.114,
+    23.71
+   ],
+   [
+    "give",
+    23.764,
+    23.914
+   ],
+   [
+    "her",
+    23.939,
+    24.064
+   ],
+   [
+    "oxygen.",
+    24.114,
+    24.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s416_008": {
+  "start": 24.725,
+  "end": 28.615,
+  "onsets": [],
+  "text": "At the ER, doctors watch her lungs until she can breathe normally.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    25.089,
+    25.164
+   ],
+   [
+    "the",
+    25.189,
+    25.289
+   ],
+   [
+    "ER,",
+    25.364,
+    25.92
+   ],
+   [
+    "doctors",
+    26.064,
+    26.439
+   ],
+   [
+    "watch",
+    26.514,
+    26.764
+   ],
+   [
+    "her",
+    26.789,
+    26.864
+   ],
+   [
+    "lungs",
+    26.914,
+    27.264
+   ],
+   [
+    "until",
+    27.289,
+    27.489
+   ],
+   [
+    "she",
+    27.539,
+    27.614
+   ],
+   [
+    "can",
+    27.664,
+    27.789
+   ],
+   [
+    "breathe",
+    27.839,
+    28.114
+   ],
+   [
+    "normally.",
+    28.164,
+    28.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s416_009": {
+  "start": 28.615,
+  "end": 31.87,
+  "onsets": [],
+  "text": "Now the only thing she's allowed to clean is the dog.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    29.039,
+    29.289
+   ],
+   [
+    "the",
+    29.339,
+    29.414
+   ],
+   [
+    "only",
+    29.464,
+    29.764
+   ],
+   [
+    "thing",
+    29.839,
+    30.014
+   ],
+   [
+    "she's",
+    30.064,
+    30.189
+   ],
+   [
+    "allowed",
+    30.239,
+    30.514
+   ],
+   [
+    "to",
+    30.539,
+    30.614
+   ],
+   [
+    "clean",
+    30.689,
+    31.064
+   ],
+   [
+    "is",
+    31.114,
+    31.214
+   ],
+   [
+    "the",
+    31.264,
+    31.314
+   ],
+   [
+    "dog.",
+    31.364,
+    31.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
