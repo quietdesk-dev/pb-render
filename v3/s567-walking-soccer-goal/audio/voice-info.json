@@ -1,0 +1,18 @@
+{
+ "stub": "s567-walking-soccer-goal",
+ "mode": "plain",
+ "phonemes": 564,
+ "batches": [
+  [
+   308,
+   255
+  ]
+ ],
+ "take_s": 30.727,
+ "words": 105,
+ "words_per_s": 3.42,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.595,
+ "problems": []
+}

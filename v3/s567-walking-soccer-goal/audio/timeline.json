@@ -1,0 +1,662 @@
+{
+ "s567_001": {
+  "start": 0.0,
+  "end": 4.855,
+  "onsets": [],
+  "text": "This guy left his soccer goal outside, and something dragged it away. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "left",
+    0.526,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.851
+   ],
+   [
+    "soccer",
+    0.926,
+    1.251
+   ],
+   [
+    "goal",
+    1.301,
+    1.526
+   ],
+   [
+    "outside,",
+    1.601,
+    2.101
+   ],
+   [
+    "and",
+    2.151,
+    2.226
+   ],
+   [
+    "something",
+    2.276,
+    2.576
+   ],
+   [
+    "dragged",
+    2.626,
+    2.951
+   ],
+   [
+    "it",
+    2.976,
+    3.026
+   ],
+   [
+    "away.",
+    3.076,
+    3.45
+   ],
+   [
+    "Here's",
+    3.851,
+    4.101
+   ],
+   [
+    "what",
+    4.151,
+    4.276
+   ],
+   [
+    "happened.",
+    4.326,
+    4.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s567_002": {
+  "start": 4.855,
+  "end": 8.225,
+  "onsets": [],
+  "text": "At two in the morning, something white floats past his window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    5.176,
+    5.251
+   ],
+   [
+    "two",
+    5.326,
+    5.476
+   ],
+   [
+    "in",
+    5.501,
+    5.576
+   ],
+   [
+    "the",
+    5.576,
+    5.626
+   ],
+   [
+    "morning,",
+    5.676,
+    6.001
+   ],
+   [
+    "something",
+    6.076,
+    6.401
+   ],
+   [
+    "white",
+    6.476,
+    6.701
+   ],
+   [
+    "floats",
+    6.776,
+    7.08
+   ],
+   [
+    "past",
+    7.151,
+    7.426
+   ],
+   [
+    "his",
+    7.451,
+    7.576
+   ],
+   [
+    "window.",
+    7.626,
+    8.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s567_003": {
+  "start": 8.225,
+  "end": 9.975,
+  "onsets": [],
+  "text": "It's his soccer goal, and it's leaving.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    8.301,
+    8.401
+   ],
+   [
+    "his",
+    8.426,
+    8.526
+   ],
+   [
+    "soccer",
+    8.601,
+    8.951
+   ],
+   [
+    "goal,",
+    9.001,
+    9.251
+   ],
+   [
+    "and",
+    9.301,
+    9.376
+   ],
+   [
+    "it's",
+    9.401,
+    9.551
+   ],
+   [
+    "leaving.",
+    9.601,
+    9.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s567_004": {
+  "start": 9.975,
+  "end": 13.005,
+  "onsets": [],
+  "text": "He runs after it in his underwear and one slipper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.376,
+    10.451
+   ],
+   [
+    "runs",
+    10.501,
+    10.801
+   ],
+   [
+    "after",
+    10.851,
+    11.151
+   ],
+   [
+    "it",
+    11.201,
+    11.276
+   ],
+   [
+    "in",
+    11.326,
+    11.376
+   ],
+   [
+    "his",
+    11.401,
+    11.526
+   ],
+   [
+    "underwear",
+    11.576,
+    12.101
+   ],
+   [
+    "and",
+    12.151,
+    12.226
+   ],
+   [
+    "one",
+    12.276,
+    12.451
+   ],
+   [
+    "slipper.",
+    12.526,
+    12.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s567_005": {
+  "start": 13.005,
+  "end": 16.775,
+  "onsets": [],
+  "text": "Under the net, there's a very big deer with very big antlers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Under",
+    13.326,
+    13.576
+   ],
+   [
+    "the",
+    13.626,
+    13.676
+   ],
+   [
+    "net,",
+    13.726,
+    13.91
+   ],
+   [
+    "there's",
+    14.101,
+    14.251
+   ],
+   [
+    "a",
+    14.276,
+    14.301
+   ],
+   [
+    "very",
+    14.376,
+    14.626
+   ],
+   [
+    "big",
+    14.701,
+    14.876
+   ],
+   [
+    "deer",
+    14.951,
+    15.176
+   ],
+   [
+    "with",
+    15.226,
+    15.351
+   ],
+   [
+    "very",
+    15.426,
+    15.676
+   ],
+   [
+    "big",
+    15.726,
+    15.901
+   ],
+   [
+    "antlers.",
+    15.976,
+    16.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s567_006": {
+  "start": 16.775,
+  "end": 19.675,
+  "onsets": [],
+  "text": "Deer get stuck in soccer nets all over the country.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Deer",
+    17.064,
+    17.239
+   ],
+   [
+    "get",
+    17.289,
+    17.439
+   ],
+   [
+    "stuck",
+    17.514,
+    17.764
+   ],
+   [
+    "in",
+    17.814,
+    17.914
+   ],
+   [
+    "soccer",
+    17.989,
+    18.339
+   ],
+   [
+    "nets",
+    18.389,
+    18.639
+   ],
+   [
+    "all",
+    18.714,
+    18.914
+   ],
+   [
+    "over",
+    18.939,
+    19.089
+   ],
+   [
+    "the",
+    19.114,
+    19.164
+   ],
+   [
+    "country.",
+    19.214,
+    19.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s567_007": {
+  "start": 19.675,
+  "end": 23.135,
+  "onsets": [],
+  "text": "A wildlife officer puts it to sleep and cuts it loose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    20.064,
+    20.114
+   ],
+   [
+    "wildlife",
+    20.189,
+    20.839
+   ],
+   [
+    "officer",
+    20.889,
+    21.389
+   ],
+   [
+    "puts",
+    21.439,
+    21.614
+   ],
+   [
+    "it",
+    21.639,
+    21.689
+   ],
+   [
+    "to",
+    21.739,
+    21.814
+   ],
+   [
+    "sleep",
+    21.889,
+    22.214
+   ],
+   [
+    "and",
+    22.264,
+    22.339
+   ],
+   [
+    "cuts",
+    22.389,
+    22.614
+   ],
+   [
+    "it",
+    22.664,
+    22.764
+   ],
+   [
+    "loose.",
+    22.814,
+    23.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s567_008": {
+  "start": 23.135,
+  "end": 26.225,
+  "onsets": [],
+  "text": "She can't get all of it off, and then the deer wakes up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.564,
+    23.639
+   ],
+   [
+    "can't",
+    23.689,
+    23.864
+   ],
+   [
+    "get",
+    23.914,
+    24.014
+   ],
+   [
+    "all",
+    24.064,
+    24.214
+   ],
+   [
+    "of",
+    24.239,
+    24.289
+   ],
+   [
+    "it",
+    24.314,
+    24.364
+   ],
+   [
+    "off,",
+    24.414,
+    24.714
+   ],
+   [
+    "and",
+    24.789,
+    24.864
+   ],
+   [
+    "then",
+    24.889,
+    25.014
+   ],
+   [
+    "the",
+    25.039,
+    25.114
+   ],
+   [
+    "deer",
+    25.189,
+    25.414
+   ],
+   [
+    "wakes",
+    25.464,
+    25.689
+   ],
+   [
+    "up.",
+    25.739,
+    25.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s567_009": {
+  "start": 26.225,
+  "end": 30.41,
+  "onsets": [],
+  "text": "In the morning, it crosses the road with white net on its antlers, like a bride.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    26.389,
+    26.489
+   ],
+   [
+    "the",
+    26.489,
+    26.539
+   ],
+   [
+    "morning,",
+    26.589,
+    26.989
+   ],
+   [
+    "it",
+    27.064,
+    27.114
+   ],
+   [
+    "crosses",
+    27.164,
+    27.564
+   ],
+   [
+    "the",
+    27.614,
+    27.689
+   ],
+   [
+    "road",
+    27.764,
+    28.089
+   ],
+   [
+    "with",
+    28.114,
+    28.239
+   ],
+   [
+    "white",
+    28.314,
+    28.539
+   ],
+   [
+    "net",
+    28.589,
+    28.789
+   ],
+   [
+    "on",
+    28.864,
+    28.914
+   ],
+   [
+    "its",
+    28.939,
+    29.05
+   ],
+   [
+    "antlers,",
+    29.139,
+    29.589
+   ],
+   [
+    "like",
+    29.639,
+    29.764
+   ],
+   [
+    "a",
+    29.764,
+    29.864
+   ],
+   [
+    "bride.",
+    29.864,
+    30.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
