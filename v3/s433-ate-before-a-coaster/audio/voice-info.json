@@ -1,0 +1,18 @@
+{
+ "stub": "s433-ate-before-a-coaster",
+ "mode": "plain",
+ "phonemes": 581,
+ "batches": [
+  [
+   261,
+   319
+  ]
+ ],
+ "take_s": 31.708,
+ "words": 104,
+ "words_per_s": 3.28,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.77,
+ "problems": []
+}

@@ -1,0 +1,657 @@
+{
+ "s433_001": {
+  "start": 0.0,
+  "end": 4.625,
+  "onsets": [],
+  "text": "This guy ate before a roller coaster and hit everybody behind him. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.526,
+    0.69
+   ],
+   [
+    "before",
+    0.776,
+    1.026
+   ],
+   [
+    "a",
+    1.076,
+    1.126
+   ],
+   [
+    "roller",
+    1.176,
+    1.5
+   ],
+   [
+    "coaster",
+    1.551,
+    2.001
+   ],
+   [
+    "and",
+    2.051,
+    2.126
+   ],
+   [
+    "hit",
+    2.176,
+    2.33
+   ],
+   [
+    "everybody",
+    2.401,
+    2.926
+   ],
+   [
+    "behind",
+    2.976,
+    3.376
+   ],
+   [
+    "him.",
+    3.401,
+    3.56
+   ],
+   [
+    "Here's",
+    3.851,
+    4.101
+   ],
+   [
+    "why.",
+    4.176,
+    4.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s433_002": {
+  "start": 4.625,
+  "end": 7.545,
+  "onsets": [],
+  "text": "He eats three chili dogs and gets in the front car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.901,
+    4.976
+   ],
+   [
+    "eats",
+    5.026,
+    5.251
+   ],
+   [
+    "three",
+    5.326,
+    5.551
+   ],
+   [
+    "chili",
+    5.626,
+    5.926
+   ],
+   [
+    "dogs",
+    6.001,
+    6.426
+   ],
+   [
+    "and",
+    6.451,
+    6.526
+   ],
+   [
+    "gets",
+    6.576,
+    6.776
+   ],
+   [
+    "in",
+    6.801,
+    6.876
+   ],
+   [
+    "the",
+    6.876,
+    6.926
+   ],
+   [
+    "front",
+    6.976,
+    7.15
+   ],
+   [
+    "car.",
+    7.201,
+    7.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s433_003": {
+  "start": 7.545,
+  "end": 11.915,
+  "onsets": [],
+  "text": "The track twists until his eyes and inner ears disagree, and he feels sick.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.901,
+    7.951
+   ],
+   [
+    "track",
+    8.001,
+    8.19
+   ],
+   [
+    "twists",
+    8.326,
+    8.726
+   ],
+   [
+    "until",
+    8.776,
+    8.976
+   ],
+   [
+    "his",
+    9.001,
+    9.126
+   ],
+   [
+    "eyes",
+    9.201,
+    9.576
+   ],
+   [
+    "and",
+    9.626,
+    9.701
+   ],
+   [
+    "inner",
+    9.751,
+    9.95
+   ],
+   [
+    "ears",
+    10.026,
+    10.29
+   ],
+   [
+    "disagree,",
+    10.351,
+    10.926
+   ],
+   [
+    "and",
+    10.976,
+    11.051
+   ],
+   [
+    "he",
+    11.076,
+    11.151
+   ],
+   [
+    "feels",
+    11.201,
+    11.451
+   ],
+   [
+    "sick.",
+    11.551,
+    11.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s433_004": {
+  "start": 11.915,
+  "end": 14.515,
+  "onsets": [],
+  "text": "His face goes white, then green.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    12.251,
+    12.376
+   ],
+   [
+    "face",
+    12.426,
+    12.651
+   ],
+   [
+    "goes",
+    12.701,
+    12.926
+   ],
+   [
+    "white,",
+    13.026,
+    13.25
+   ],
+   [
+    "then",
+    13.426,
+    13.601
+   ],
+   [
+    "green.",
+    13.676,
+    14.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s433_005": {
+  "start": 14.515,
+  "end": 18.365,
+  "onsets": [],
+  "text": "Upside down at the top of the loop, all three chili dogs come back out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Upside",
+    14.778,
+    15.203
+   ],
+   [
+    "down",
+    15.253,
+    15.503
+   ],
+   [
+    "at",
+    15.528,
+    15.578
+   ],
+   [
+    "the",
+    15.603,
+    15.653
+   ],
+   [
+    "top",
+    15.703,
+    15.928
+   ],
+   [
+    "of",
+    15.953,
+    16.028
+   ],
+   [
+    "the",
+    16.028,
+    16.078
+   ],
+   [
+    "loop,",
+    16.128,
+    16.35
+   ],
+   [
+    "all",
+    16.428,
+    16.628
+   ],
+   [
+    "three",
+    16.703,
+    16.928
+   ],
+   [
+    "chili",
+    16.978,
+    17.253
+   ],
+   [
+    "dogs",
+    17.303,
+    17.653
+   ],
+   [
+    "come",
+    17.703,
+    17.828
+   ],
+   [
+    "back",
+    17.878,
+    18.103
+   ],
+   [
+    "out.",
+    18.153,
+    18.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s433_006": {
+  "start": 18.365,
+  "end": 21.595,
+  "onsets": [],
+  "text": "The chili falls, and the train comes around the loop, under it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.828,
+    18.878
+   ],
+   [
+    "chili",
+    18.928,
+    19.253
+   ],
+   [
+    "falls,",
+    19.328,
+    19.753
+   ],
+   [
+    "and",
+    19.803,
+    19.878
+   ],
+   [
+    "the",
+    19.903,
+    19.953
+   ],
+   [
+    "train",
+    20.028,
+    20.328
+   ],
+   [
+    "comes",
+    20.378,
+    20.603
+   ],
+   [
+    "around",
+    20.653,
+    20.878
+   ],
+   [
+    "the",
+    20.903,
+    20.953
+   ],
+   [
+    "loop,",
+    21.003,
+    21.203
+   ],
+   [
+    "under",
+    21.253,
+    21.478
+   ],
+   [
+    "it.",
+    21.528,
+    21.578
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s433_007": {
+  "start": 21.595,
+  "end": 24.015,
+  "onsets": [],
+  "text": "It rains chili on every row.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    21.978,
+    22.053
+   ],
+   [
+    "rains",
+    22.103,
+    22.453
+   ],
+   [
+    "chili",
+    22.528,
+    22.878
+   ],
+   [
+    "on",
+    22.928,
+    23.053
+   ],
+   [
+    "every",
+    23.103,
+    23.353
+   ],
+   [
+    "row.",
+    23.403,
+    23.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s433_008": {
+  "start": 24.015,
+  "end": 27.765,
+  "onsets": [],
+  "text": "After the ride, a worker lines them up and turns on the hose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    24.178,
+    24.428
+   ],
+   [
+    "the",
+    24.478,
+    24.528
+   ],
+   [
+    "ride,",
+    24.578,
+    24.94
+   ],
+   [
+    "a",
+    25.028,
+    25.253
+   ],
+   [
+    "worker",
+    25.253,
+    25.603
+   ],
+   [
+    "lines",
+    25.653,
+    25.978
+   ],
+   [
+    "them",
+    26.003,
+    26.103
+   ],
+   [
+    "up",
+    26.178,
+    26.278
+   ],
+   [
+    "and",
+    26.303,
+    26.378
+   ],
+   [
+    "turns",
+    26.428,
+    26.778
+   ],
+   [
+    "on",
+    26.828,
+    26.928
+   ],
+   [
+    "the",
+    26.928,
+    26.978
+   ],
+   [
+    "hose.",
+    27.028,
+    27.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s433_009": {
+  "start": 27.765,
+  "end": 31.47,
+  "onsets": [],
+  "text": "In the ride photo, twenty people are screaming, and one has an umbrella.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    27.928,
+    28.028
+   ],
+   [
+    "the",
+    28.028,
+    28.078
+   ],
+   [
+    "ride",
+    28.128,
+    28.403
+   ],
+   [
+    "photo,",
+    28.478,
+    28.9
+   ],
+   [
+    "twenty",
+    28.978,
+    29.228
+   ],
+   [
+    "people",
+    29.278,
+    29.553
+   ],
+   [
+    "are",
+    29.578,
+    29.653
+   ],
+   [
+    "screaming,",
+    29.728,
+    30.228
+   ],
+   [
+    "and",
+    30.303,
+    30.378
+   ],
+   [
+    "one",
+    30.428,
+    30.628
+   ],
+   [
+    "has",
+    30.678,
+    30.803
+   ],
+   [
+    "an",
+    30.853,
+    30.878
+   ],
+   [
+    "umbrella.",
+    30.928,
+    31.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
