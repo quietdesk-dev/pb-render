@@ -1,0 +1,647 @@
+{
+ "s497_001": {
+  "start": 0.0,
+  "end": 3.925,
+  "onsets": [],
+  "text": "This girl left snacks in her car and lost the whole car. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "left",
+    0.526,
+    0.726
+   ],
+   [
+    "snacks",
+    0.801,
+    1.151
+   ],
+   [
+    "in",
+    1.176,
+    1.226
+   ],
+   [
+    "her",
+    1.251,
+    1.326
+   ],
+   [
+    "car",
+    1.401,
+    1.726
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "lost",
+    1.876,
+    2.101
+   ],
+   [
+    "the",
+    2.126,
+    2.176
+   ],
+   [
+    "whole",
+    2.226,
+    2.42
+   ],
+   [
+    "car.",
+    2.501,
+    2.84
+   ],
+   [
+    "Here's",
+    3.076,
+    3.276
+   ],
+   [
+    "what",
+    3.326,
+    3.426
+   ],
+   [
+    "happened.",
+    3.476,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s497_002": {
+  "start": 3.925,
+  "end": 7.485,
+  "onsets": [],
+  "text": "She goes to sleep in her tent, with gummy bears still in the car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.301,
+    4.376
+   ],
+   [
+    "goes",
+    4.426,
+    4.626
+   ],
+   [
+    "to",
+    4.676,
+    4.701
+   ],
+   [
+    "sleep",
+    4.826,
+    5.076
+   ],
+   [
+    "in",
+    5.101,
+    5.151
+   ],
+   [
+    "her",
+    5.176,
+    5.276
+   ],
+   [
+    "tent,",
+    5.351,
+    5.601
+   ],
+   [
+    "with",
+    5.651,
+    5.776
+   ],
+   [
+    "gummy",
+    5.851,
+    6.151
+   ],
+   [
+    "bears",
+    6.226,
+    6.551
+   ],
+   [
+    "still",
+    6.626,
+    6.851
+   ],
+   [
+    "in",
+    6.876,
+    6.976
+   ],
+   [
+    "the",
+    6.976,
+    7.026
+   ],
+   [
+    "car.",
+    7.101,
+    7.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s497_003": {
+  "start": 7.485,
+  "end": 9.385,
+  "onsets": [],
+  "text": "A real bear smells them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    7.826,
+    7.876
+   ],
+   [
+    "real",
+    7.951,
+    8.226
+   ],
+   [
+    "bear",
+    8.276,
+    8.576
+   ],
+   [
+    "smells",
+    8.676,
+    9.051
+   ],
+   [
+    "them.",
+    9.101,
+    9.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s497_004": {
+  "start": 9.385,
+  "end": 12.675,
+  "onsets": [],
+  "text": "Bears can open car doors, and she didn't lock hers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Bears",
+    9.676,
+    10.0
+   ],
+   [
+    "can",
+    10.051,
+    10.151
+   ],
+   [
+    "open",
+    10.201,
+    10.526
+   ],
+   [
+    "car",
+    10.576,
+    10.851
+   ],
+   [
+    "doors,",
+    10.901,
+    11.226
+   ],
+   [
+    "and",
+    11.276,
+    11.351
+   ],
+   [
+    "she",
+    11.401,
+    11.476
+   ],
+   [
+    "didn't",
+    11.526,
+    11.701
+   ],
+   [
+    "lock",
+    11.751,
+    12.001
+   ],
+   [
+    "hers.",
+    12.051,
+    12.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s497_005": {
+  "start": 12.675,
+  "end": 15.685,
+  "onsets": [],
+  "text": "It climbs in, and the door swings shut behind it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    12.776,
+    12.851
+   ],
+   [
+    "climbs",
+    12.901,
+    13.301
+   ],
+   [
+    "in,",
+    13.351,
+    13.551
+   ],
+   [
+    "and",
+    13.601,
+    13.676
+   ],
+   [
+    "the",
+    13.701,
+    13.751
+   ],
+   [
+    "door",
+    13.801,
+    14.051
+   ],
+   [
+    "swings",
+    14.126,
+    14.476
+   ],
+   [
+    "shut",
+    14.551,
+    14.7
+   ],
+   [
+    "behind",
+    14.801,
+    15.226
+   ],
+   [
+    "it.",
+    15.276,
+    15.326
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s497_006": {
+  "start": 15.685,
+  "end": 19.285,
+  "onsets": [],
+  "text": "It eats the gummies, then it rips out the seats and the steering wheel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    15.955,
+    16.055
+   ],
+   [
+    "eats",
+    16.105,
+    16.33
+   ],
+   [
+    "the",
+    16.38,
+    16.43
+   ],
+   [
+    "gummies,",
+    16.48,
+    16.855
+   ],
+   [
+    "then",
+    16.93,
+    17.03
+   ],
+   [
+    "it",
+    17.055,
+    17.105
+   ],
+   [
+    "rips",
+    17.155,
+    17.33
+   ],
+   [
+    "out",
+    17.355,
+    17.48
+   ],
+   [
+    "the",
+    17.505,
+    17.58
+   ],
+   [
+    "seats",
+    17.68,
+    18.005
+   ],
+   [
+    "and",
+    18.055,
+    18.13
+   ],
+   [
+    "the",
+    18.155,
+    18.205
+   ],
+   [
+    "steering",
+    18.255,
+    18.63
+   ],
+   [
+    "wheel.",
+    18.68,
+    18.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s497_007": {
+  "start": 19.285,
+  "end": 23.355,
+  "onsets": [],
+  "text": "All night, the horn honks, and the whole camp stands outside in pajamas.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    19.355,
+    19.555
+   ],
+   [
+    "night,",
+    19.605,
+    19.79
+   ],
+   [
+    "the",
+    19.88,
+    19.93
+   ],
+   [
+    "horn",
+    19.98,
+    20.28
+   ],
+   [
+    "honks,",
+    20.355,
+    20.655
+   ],
+   [
+    "and",
+    20.705,
+    20.78
+   ],
+   [
+    "the",
+    20.805,
+    20.855
+   ],
+   [
+    "whole",
+    20.905,
+    21.11
+   ],
+   [
+    "camp",
+    21.205,
+    21.48
+   ],
+   [
+    "stands",
+    21.53,
+    21.83
+   ],
+   [
+    "outside",
+    21.905,
+    22.405
+   ],
+   [
+    "in",
+    22.43,
+    22.48
+   ],
+   [
+    "pajamas.",
+    22.53,
+    23.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s497_008": {
+  "start": 23.355,
+  "end": 27.315,
+  "onsets": [],
+  "text": "In the morning, a ranger pulls the door open with a long rope.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    23.705,
+    23.805
+   ],
+   [
+    "the",
+    23.805,
+    23.855
+   ],
+   [
+    "morning,",
+    23.905,
+    24.33
+   ],
+   [
+    "a",
+    24.355,
+    24.58
+   ],
+   [
+    "ranger",
+    24.58,
+    25.055
+   ],
+   [
+    "pulls",
+    25.13,
+    25.405
+   ],
+   [
+    "the",
+    25.455,
+    25.505
+   ],
+   [
+    "door",
+    25.555,
+    25.805
+   ],
+   [
+    "open",
+    25.855,
+    26.18
+   ],
+   [
+    "with",
+    26.23,
+    26.33
+   ],
+   [
+    "a",
+    26.33,
+    26.505
+   ],
+   [
+    "long",
+    26.505,
+    26.78
+   ],
+   [
+    "rope.",
+    26.855,
+    27.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s497_009": {
+  "start": 27.315,
+  "end": 29.51,
+  "onsets": [],
+  "text": "The bear honks twice on its way out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.58,
+    27.63
+   ],
+   [
+    "bear",
+    27.68,
+    27.93
+   ],
+   [
+    "honks",
+    27.98,
+    28.28
+   ],
+   [
+    "twice",
+    28.355,
+    28.68
+   ],
+   [
+    "on",
+    28.73,
+    28.83
+   ],
+   [
+    "its",
+    28.855,
+    28.955
+   ],
+   [
+    "way",
+    29.005,
+    29.18
+   ],
+   [
+    "out.",
+    29.23,
+    29.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
