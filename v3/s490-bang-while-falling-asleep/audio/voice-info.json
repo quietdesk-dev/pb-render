@@ -1,0 +1,18 @@
+{
+ "stub": "s490-bang-while-falling-asleep",
+ "mode": "plain",
+ "phonemes": 545,
+ "batches": [
+  [
+   290,
+   254
+  ]
+ ],
+ "take_s": 30.001,
+ "words": 96,
+ "words_per_s": 3.2,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.281,
+ "problems": []
+}
