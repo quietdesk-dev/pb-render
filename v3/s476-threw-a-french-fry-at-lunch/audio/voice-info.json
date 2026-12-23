@@ -1,0 +1,18 @@
+{
+ "stub": "s476-threw-a-french-fry-at-lunch",
+ "mode": "plain",
+ "phonemes": 564,
+ "batches": [
+  [
+   259,
+   304
+  ]
+ ],
+ "take_s": 30.513,
+ "words": 99,
+ "words_per_s": 3.24,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.338,
+ "problems": []
+}

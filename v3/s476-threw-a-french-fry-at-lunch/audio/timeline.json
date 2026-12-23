@@ -1,0 +1,632 @@
+{
+ "s476_001": {
+  "start": 0.0,
+  "end": 3.855,
+  "onsets": [],
+  "text": "This guy threw a French fry and started a war. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "threw",
+    0.576,
+    0.726
+   ],
+   [
+    "a",
+    0.751,
+    0.776
+   ],
+   [
+    "French",
+    0.851,
+    1.151
+   ],
+   [
+    "fry",
+    1.226,
+    1.576
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "started",
+    1.751,
+    2.051
+   ],
+   [
+    "a",
+    2.076,
+    2.126
+   ],
+   [
+    "war.",
+    2.201,
+    2.53
+   ],
+   [
+    "Here's",
+    2.926,
+    3.176
+   ],
+   [
+    "what",
+    3.226,
+    3.351
+   ],
+   [
+    "happened.",
+    3.401,
+    3.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s476_002": {
+  "start": 3.855,
+  "end": 7.185,
+  "onsets": [],
+  "text": "His friend's holding his mouth open, and it's an easy shot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.176,
+    4.301
+   ],
+   [
+    "friend's",
+    4.376,
+    4.676
+   ],
+   [
+    "holding",
+    4.726,
+    5.051
+   ],
+   [
+    "his",
+    5.076,
+    5.201
+   ],
+   [
+    "mouth",
+    5.251,
+    5.501
+   ],
+   [
+    "open,",
+    5.551,
+    5.926
+   ],
+   [
+    "and",
+    6.001,
+    6.076
+   ],
+   [
+    "it's",
+    6.101,
+    6.251
+   ],
+   [
+    "an",
+    6.301,
+    6.4
+   ],
+   [
+    "easy",
+    6.501,
+    6.801
+   ],
+   [
+    "shot.",
+    6.901,
+    7.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s476_003": {
+  "start": 7.185,
+  "end": 10.305,
+  "onsets": [],
+  "text": "He misses, and the fry lands in the quarterback's milk.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.601,
+    7.676
+   ],
+   [
+    "misses,",
+    7.726,
+    8.151
+   ],
+   [
+    "and",
+    8.226,
+    8.301
+   ],
+   [
+    "the",
+    8.326,
+    8.376
+   ],
+   [
+    "fry",
+    8.451,
+    8.776
+   ],
+   [
+    "lands",
+    8.826,
+    9.176
+   ],
+   [
+    "in",
+    9.201,
+    9.276
+   ],
+   [
+    "the",
+    9.276,
+    9.326
+   ],
+   [
+    "quarterback's",
+    9.376,
+    9.951
+   ],
+   [
+    "milk.",
+    10.026,
+    10.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s476_004": {
+  "start": 10.305,
+  "end": 14.155,
+  "onsets": [],
+  "text": "The quarterback throws back a carrot, and it hits the wrong girl.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.751,
+    10.801
+   ],
+   [
+    "quarterback",
+    10.851,
+    11.401
+   ],
+   [
+    "throws",
+    11.476,
+    11.751
+   ],
+   [
+    "back",
+    11.801,
+    12.001
+   ],
+   [
+    "a",
+    12.026,
+    12.076
+   ],
+   [
+    "carrot,",
+    12.151,
+    12.476
+   ],
+   [
+    "and",
+    12.526,
+    12.601
+   ],
+   [
+    "it",
+    12.626,
+    12.676
+   ],
+   [
+    "hits",
+    12.726,
+    12.951
+   ],
+   [
+    "the",
+    13.001,
+    13.076
+   ],
+   [
+    "wrong",
+    13.126,
+    13.401
+   ],
+   [
+    "girl.",
+    13.451,
+    13.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s476_005": {
+  "start": 14.155,
+  "end": 16.975,
+  "onsets": [],
+  "text": "She doesn't look for a carrot, she throws the whole tray.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    14.458,
+    14.533
+   ],
+   [
+    "doesn't",
+    14.558,
+    14.808
+   ],
+   [
+    "look",
+    14.858,
+    15.008
+   ],
+   [
+    "for",
+    15.058,
+    15.133
+   ],
+   [
+    "a",
+    15.133,
+    15.233
+   ],
+   [
+    "carrot,",
+    15.233,
+    15.583
+   ],
+   [
+    "she",
+    15.658,
+    15.733
+   ],
+   [
+    "throws",
+    15.808,
+    16.108
+   ],
+   [
+    "the",
+    16.158,
+    16.208
+   ],
+   [
+    "whole",
+    16.258,
+    16.5
+   ],
+   [
+    "tray.",
+    16.583,
+    16.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s476_006": {
+  "start": 16.975,
+  "end": 20.845,
+  "onsets": [],
+  "text": "Then three hundred kids stand up, and there's spaghetti on the lights.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    17.358,
+    17.508
+   ],
+   [
+    "three",
+    17.583,
+    17.758
+   ],
+   [
+    "hundred",
+    17.808,
+    18.09
+   ],
+   [
+    "kids",
+    18.183,
+    18.458
+   ],
+   [
+    "stand",
+    18.508,
+    18.833
+   ],
+   [
+    "up,",
+    18.858,
+    19.008
+   ],
+   [
+    "and",
+    19.058,
+    19.133
+   ],
+   [
+    "there's",
+    19.158,
+    19.308
+   ],
+   [
+    "spaghetti",
+    19.358,
+    19.883
+   ],
+   [
+    "on",
+    19.933,
+    20.033
+   ],
+   [
+    "the",
+    20.033,
+    20.108
+   ],
+   [
+    "lights.",
+    20.158,
+    20.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s476_007": {
+  "start": 20.845,
+  "end": 22.655,
+  "onsets": [],
+  "text": "The lunch lady locks her window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.983,
+    21.058
+   ],
+   [
+    "lunch",
+    21.108,
+    21.408
+   ],
+   [
+    "lady",
+    21.483,
+    21.808
+   ],
+   [
+    "locks",
+    21.858,
+    22.108
+   ],
+   [
+    "her",
+    22.133,
+    22.208
+   ],
+   [
+    "window.",
+    22.258,
+    22.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s476_008": {
+  "start": 22.655,
+  "end": 26.485,
+  "onsets": [],
+  "text": "The principal opens the door and gets a pudding right in the face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.933,
+    22.983
+   ],
+   [
+    "principal",
+    23.033,
+    23.458
+   ],
+   [
+    "opens",
+    23.508,
+    23.883
+   ],
+   [
+    "the",
+    23.933,
+    24.008
+   ],
+   [
+    "door",
+    24.083,
+    24.383
+   ],
+   [
+    "and",
+    24.433,
+    24.508
+   ],
+   [
+    "gets",
+    24.558,
+    24.758
+   ],
+   [
+    "a",
+    24.758,
+    24.908
+   ],
+   [
+    "pudding",
+    24.908,
+    25.233
+   ],
+   [
+    "right",
+    25.308,
+    25.508
+   ],
+   [
+    "in",
+    25.533,
+    25.633
+   ],
+   [
+    "the",
+    25.633,
+    25.708
+   ],
+   [
+    "face.",
+    25.783,
+    26.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s476_009": {
+  "start": 26.485,
+  "end": 30.26,
+  "onsets": [],
+  "text": "On Saturday, three hundred kids in raincoats are mopping the ceiling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    26.633,
+    26.783
+   ],
+   [
+    "Saturday,",
+    26.858,
+    27.38
+   ],
+   [
+    "three",
+    27.533,
+    27.708
+   ],
+   [
+    "hundred",
+    27.758,
+    28.04
+   ],
+   [
+    "kids",
+    28.133,
+    28.408
+   ],
+   [
+    "in",
+    28.458,
+    28.558
+   ],
+   [
+    "raincoats",
+    28.608,
+    29.158
+   ],
+   [
+    "are",
+    29.208,
+    29.283
+   ],
+   [
+    "mopping",
+    29.333,
+    29.633
+   ],
+   [
+    "the",
+    29.658,
+    29.708
+   ],
+   [
+    "ceiling.",
+    29.783,
+    30.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
