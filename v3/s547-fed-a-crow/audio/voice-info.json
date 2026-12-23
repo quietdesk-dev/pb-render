@@ -1,0 +1,18 @@
+{
+ "stub": "s547-fed-a-crow",
+ "mode": "plain",
+ "phonemes": 583,
+ "batches": [
+  [
+   314,
+   268
+  ]
+ ],
+ "take_s": 29.98,
+ "words": 106,
+ "words_per_s": 3.54,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.645,
+ "problems": []
+}
