@@ -1,0 +1,662 @@
+{
+ "s461_001": {
+  "start": 0.0,
+  "end": 3.825,
+  "onsets": [],
+  "text": "This guy sold his old phone and lost his girlfriend. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "sold",
+    0.576,
+    0.826
+   ],
+   [
+    "his",
+    0.851,
+    0.976
+   ],
+   [
+    "old",
+    1.026,
+    1.251
+   ],
+   [
+    "phone",
+    1.326,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "lost",
+    1.851,
+    2.101
+   ],
+   [
+    "his",
+    2.126,
+    2.251
+   ],
+   [
+    "girlfriend.",
+    2.301,
+    2.83
+   ],
+   [
+    "Here's",
+    3.126,
+    3.376
+   ],
+   [
+    "why.",
+    3.451,
+    3.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s461_002": {
+  "start": 3.825,
+  "end": 6.835,
+  "onsets": [],
+  "text": "He sells it to a sweet old lady from down the street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.176,
+    4.251
+   ],
+   [
+    "sells",
+    4.326,
+    4.601
+   ],
+   [
+    "it",
+    4.651,
+    4.701
+   ],
+   [
+    "to",
+    4.751,
+    4.851
+   ],
+   [
+    "a",
+    4.901,
+    4.951
+   ],
+   [
+    "sweet",
+    5.051,
+    5.35
+   ],
+   [
+    "old",
+    5.401,
+    5.626
+   ],
+   [
+    "lady",
+    5.676,
+    5.976
+   ],
+   [
+    "from",
+    6.026,
+    6.151
+   ],
+   [
+    "down",
+    6.201,
+    6.376
+   ],
+   [
+    "the",
+    6.401,
+    6.451
+   ],
+   [
+    "street.",
+    6.501,
+    6.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s461_003": {
+  "start": 6.835,
+  "end": 10.015,
+  "onsets": [],
+  "text": "He forgets to sign out, so it still gets his messages.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.226,
+    7.301
+   ],
+   [
+    "forgets",
+    7.351,
+    7.67
+   ],
+   [
+    "to",
+    7.726,
+    7.801
+   ],
+   [
+    "sign",
+    7.876,
+    8.126
+   ],
+   [
+    "out,",
+    8.176,
+    8.351
+   ],
+   [
+    "so",
+    8.426,
+    8.526
+   ],
+   [
+    "it",
+    8.551,
+    8.601
+   ],
+   [
+    "still",
+    8.651,
+    8.876
+   ],
+   [
+    "gets",
+    8.926,
+    9.126
+   ],
+   [
+    "his",
+    9.151,
+    9.276
+   ],
+   [
+    "messages.",
+    9.326,
+    9.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s461_004": {
+  "start": 10.015,
+  "end": 12.615,
+  "onsets": [],
+  "text": "His girlfriend texts, how was your day?",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    10.351,
+    10.501
+   ],
+   [
+    "girlfriend",
+    10.551,
+    10.976
+   ],
+   [
+    "texts,",
+    11.051,
+    11.451
+   ],
+   [
+    "how",
+    11.526,
+    11.701
+   ],
+   [
+    "was",
+    11.751,
+    11.876
+   ],
+   [
+    "your",
+    11.926,
+    12.026
+   ],
+   [
+    "day?",
+    12.076,
+    12.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s461_005": {
+  "start": 12.615,
+  "end": 16.155,
+  "onsets": [],
+  "text": "The old lady thinks that's so sweet, and she writes back a whole page.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.651,
+    12.751
+   ],
+   [
+    "old",
+    12.801,
+    13.001
+   ],
+   [
+    "lady",
+    13.051,
+    13.326
+   ],
+   [
+    "thinks",
+    13.376,
+    13.601
+   ],
+   [
+    "that's",
+    13.651,
+    13.826
+   ],
+   [
+    "so",
+    13.876,
+    14.026
+   ],
+   [
+    "sweet,",
+    14.126,
+    14.426
+   ],
+   [
+    "and",
+    14.476,
+    14.551
+   ],
+   [
+    "she",
+    14.601,
+    14.676
+   ],
+   [
+    "writes",
+    14.726,
+    14.98
+   ],
+   [
+    "back",
+    15.051,
+    15.251
+   ],
+   [
+    "a",
+    15.276,
+    15.301
+   ],
+   [
+    "whole",
+    15.351,
+    15.57
+   ],
+   [
+    "page.",
+    15.651,
+    16.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s461_006": {
+  "start": 16.155,
+  "end": 19.995,
+  "onsets": [],
+  "text": "She asks good questions, sends recipes, and always says good night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    16.467,
+    16.567
+   ],
+   [
+    "asks",
+    16.617,
+    16.88
+   ],
+   [
+    "good",
+    16.942,
+    17.08
+   ],
+   [
+    "questions,",
+    17.142,
+    17.667
+   ],
+   [
+    "sends",
+    17.742,
+    17.992
+   ],
+   [
+    "recipes,",
+    18.042,
+    18.592
+   ],
+   [
+    "and",
+    18.642,
+    18.717
+   ],
+   [
+    "always",
+    18.767,
+    19.117
+   ],
+   [
+    "says",
+    19.192,
+    19.442
+   ],
+   [
+    "good",
+    19.492,
+    19.667
+   ],
+   [
+    "night.",
+    19.717,
+    19.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s461_007": {
+  "start": 19.995,
+  "end": 23.245,
+  "onsets": [],
+  "text": "Then he texts her from his new phone, and all it says is hey.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    20.392,
+    20.492
+   ],
+   [
+    "he",
+    20.517,
+    20.592
+   ],
+   [
+    "texts",
+    20.667,
+    20.942
+   ],
+   [
+    "her",
+    20.967,
+    21.042
+   ],
+   [
+    "from",
+    21.092,
+    21.192
+   ],
+   [
+    "his",
+    21.217,
+    21.342
+   ],
+   [
+    "new",
+    21.392,
+    21.517
+   ],
+   [
+    "phone,",
+    21.617,
+    21.967
+   ],
+   [
+    "and",
+    22.017,
+    22.092
+   ],
+   [
+    "all",
+    22.142,
+    22.292
+   ],
+   [
+    "it",
+    22.317,
+    22.417
+   ],
+   [
+    "says",
+    22.492,
+    22.742
+   ],
+   [
+    "is",
+    22.792,
+    22.892
+   ],
+   [
+    "hey.",
+    22.942,
+    23.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s461_008": {
+  "start": 23.245,
+  "end": 25.895,
+  "onsets": [],
+  "text": "She looks at both and picks the old lady.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.617,
+    23.692
+   ],
+   [
+    "looks",
+    23.742,
+    23.917
+   ],
+   [
+    "at",
+    23.967,
+    24.042
+   ],
+   [
+    "both",
+    24.092,
+    24.37
+   ],
+   [
+    "and",
+    24.492,
+    24.592
+   ],
+   [
+    "picks",
+    24.667,
+    24.917
+   ],
+   [
+    "the",
+    24.967,
+    25.042
+   ],
+   [
+    "old",
+    25.092,
+    25.292
+   ],
+   [
+    "lady.",
+    25.342,
+    25.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s461_009": {
+  "start": 25.895,
+  "end": 30.78,
+  "onsets": [],
+  "text": "On Friday nights, his girlfriend and the old lady lift weights in matching pink sweatsuits.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    26.092,
+    26.217
+   ],
+   [
+    "Friday",
+    26.292,
+    26.667
+   ],
+   [
+    "nights,",
+    26.717,
+    27.067
+   ],
+   [
+    "his",
+    27.117,
+    27.242
+   ],
+   [
+    "girlfriend",
+    27.292,
+    27.767
+   ],
+   [
+    "and",
+    27.792,
+    27.867
+   ],
+   [
+    "the",
+    27.892,
+    27.967
+   ],
+   [
+    "old",
+    28.017,
+    28.217
+   ],
+   [
+    "lady",
+    28.267,
+    28.492
+   ],
+   [
+    "lift",
+    28.567,
+    28.792
+   ],
+   [
+    "weights",
+    28.867,
+    29.167
+   ],
+   [
+    "in",
+    29.217,
+    29.317
+   ],
+   [
+    "matching",
+    29.367,
+    29.742
+   ],
+   [
+    "pink",
+    29.792,
+    30.042
+   ],
+   [
+    "sweatsuits.",
+    30.092,
+    30.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

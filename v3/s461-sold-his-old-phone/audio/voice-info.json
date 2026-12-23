@@ -1,0 +1,18 @@
+{
+ "stub": "s461-sold-his-old-phone",
+ "mode": "plain",
+ "phonemes": 600,
+ "batches": [
+  [
+   312,
+   287
+  ]
+ ],
+ "take_s": 30.961,
+ "words": 105,
+ "words_per_s": 3.39,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.355,
+ "problems": []
+}
