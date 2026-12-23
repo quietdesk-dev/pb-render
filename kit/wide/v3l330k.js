@@ -236,7 +236,7 @@ export default function spec() {
   const seat = (clip, t0, x, y, o = {}) => bust('car_v', 'me', clip, t0, x * 1000, y * 1000, o.pp || 1000, o);
   const driver = (wh, W) => (t) => (z) => { z.save(); z.scale(0.001, 0.001); wh.back(z, 0, VW, t); W.draw(z, 0, VW, t); if (wh && wh.fist) wh.fist(z, t); z.restore(); };
   // through the windshield: the wheel sits where her own hands are (below the sill); the part of the rim we see carries her two fists
-  const frontWheel = (o = {}) => { const q = (o.pp || 1120) * BODY, W = HOLD.wheel({ hub: [330 - 0.0135 * q, -1280 + 0.300 * q], a: 0.17 * q, b: 0.17 * q, lean: 0, post: [330, -780], w: 34, lw: 11, R: PI + 0.08, L: -0.08, ppm: 1000, solid: {} }), st = o.steer || (() => 0); return { ...W, fist: (g, t) => { for (const s of [-1, 1]) { const [x, y] = W.rim((s < 0 ? PI - 0.9 : 0.9) + st(t), t); fistP(g, x, y, s * 0.6 - st(t), 88, SK); } } }; };
+  const frontWheel = (o = {}) => { const q = (o.pp || 1120) * BODY, W = HOLD.wheel({ hub: [330 - 0.0135 * q, -1280 + 0.316 * q], a: 0.19 * q, b: 0.19 * q, lean: 0, post: [330, -780], w: 34, lw: 11, R: PI + 0.4, L: -0.4, ppm: 1000, solid: {} }), st = o.steer || (() => 0); return { ...W, fist: (g, t) => { for (const s of [-1, 1]) { const [x, y] = W.rim((s < 0 ? PI - 0.9 : 0.9) + st(t), t); fistP(g, x, y, s * 0.6 - st(t), 88, SK); } } }; };
   // the wheel of the car seen from outside: its rim goes through the driver's own hands (x, y, pp = his seat)
   const sideWheel = (x, y, pp, o = {}) => { const q = pp * BODY, hx = x * 1000 + 0.324 * q, hy = y * 1000 + 0.250 * q; return HOLD.wheel({ hub: [hx - 40, hy + 113], a: 150, b: 46, lean: 0.33, post: [hx + 260, hy + 190], w: 28, lw: 9, ppm: 1000, ...o }); };
   const wearH = (P, c, f, wh, clip, o = {}) => wear(P, c, f, REG(clip) ? { hold: wh.hold, ...o } : o);
@@ -271,7 +271,7 @@ export default function spec() {
       cam: cam(t0, t1, [860, 1500, 0.78], [800, 1480, 0.92]), people: [], fore: [...none()] }); }
   // ---------- 7 "She panics" (car_d) ----------
   const dHead = pt('car_d', 'dHead'), dP = ppm('car_d', 'dHead'), hubD = pt('car_d', 'hub');
-  const dWheel = (o) => HOLD.wheel({ hub: [hubD[0] - 14, hubD[1] + 20], a: 305, b: 305, lean: 0, post: [hubD[0], hubD[1] + 200], w: 58, lw: 9, R: PI - 0.51, L: 0.51, ppm: ppm('car_d', 'hub'), solid: {}, ...o });
+  const dWheel = (o) => HOLD.wheel({ hub: [hubD[0] - 14, hubD[1] + 20], a: 305, b: 305, lean: 0, post: [hubD[0], hubD[1] + 200], w: 58, lw: 9, R: PI - 0.45, L: 0.45, ppm: ppm('car_d', 'hub'), solid: {}, ...o });
   // the dash layer without its own little wheel (ours is the one she holds)
   const dashCut = F((g) => { const im = PL.car_d.img.dash; if (im) { const s = im.height / 2880, W0 = im.width; for (const [a, b] of [[2078, 2880], [500, 1140]]) g.drawImage(im, 0, a * s, W0, (b - a) * s, 0, a, 1620, b - a); } });
   const face = (t0, clip, o = {}) => bust('car_d', 'me', clip, t0, dHead[0], dHead[1] + 40, dP * 0.82, o);
