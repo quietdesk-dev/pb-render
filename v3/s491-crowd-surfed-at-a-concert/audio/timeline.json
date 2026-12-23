@@ -1,0 +1,647 @@
+{
+ "s491_001": {
+  "start": 0.0,
+  "end": 4.255,
+  "onsets": [],
+  "text": "This girl crowd-surfed at a concert and never came down. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.49
+   ],
+   [
+    "crowd-surfed",
+    0.576,
+    1.201
+   ],
+   [
+    "at",
+    1.226,
+    1.251
+   ],
+   [
+    "a",
+    1.251,
+    1.376
+   ],
+   [
+    "concert",
+    1.376,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "never",
+    2.026,
+    2.25
+   ],
+   [
+    "came",
+    2.301,
+    2.551
+   ],
+   [
+    "down.",
+    2.601,
+    2.93
+   ],
+   [
+    "Here's",
+    3.251,
+    3.476
+   ],
+   [
+    "what",
+    3.526,
+    3.651
+   ],
+   [
+    "happened.",
+    3.701,
+    4.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s491_002": {
+  "start": 4.255,
+  "end": 7.695,
+  "onsets": [],
+  "text": "Everybody passes her back, all the way to the last row.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everybody",
+    4.551,
+    5.051
+   ],
+   [
+    "passes",
+    5.126,
+    5.501
+   ],
+   [
+    "her",
+    5.526,
+    5.601
+   ],
+   [
+    "back,",
+    5.651,
+    5.926
+   ],
+   [
+    "all",
+    6.001,
+    6.151
+   ],
+   [
+    "the",
+    6.176,
+    6.226
+   ],
+   [
+    "way",
+    6.276,
+    6.451
+   ],
+   [
+    "to",
+    6.501,
+    6.551
+   ],
+   [
+    "the",
+    6.576,
+    6.651
+   ],
+   [
+    "last",
+    6.701,
+    7.026
+   ],
+   [
+    "row.",
+    7.076,
+    7.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s491_003": {
+  "start": 7.695,
+  "end": 11.515,
+  "onsets": [],
+  "text": "But outside, people are waiting for a bus, so they pass her along, too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    7.726,
+    7.826
+   ],
+   [
+    "outside,",
+    7.876,
+    8.376
+   ],
+   [
+    "people",
+    8.451,
+    8.751
+   ],
+   [
+    "are",
+    8.776,
+    8.876
+   ],
+   [
+    "waiting",
+    8.926,
+    9.251
+   ],
+   [
+    "for",
+    9.301,
+    9.451
+   ],
+   [
+    "a",
+    9.451,
+    9.576
+   ],
+   [
+    "bus,",
+    9.576,
+    9.876
+   ],
+   [
+    "so",
+    9.951,
+    10.051
+   ],
+   [
+    "they",
+    10.076,
+    10.176
+   ],
+   [
+    "pass",
+    10.251,
+    10.476
+   ],
+   [
+    "her",
+    10.501,
+    10.576
+   ],
+   [
+    "along,",
+    10.651,
+    11.001
+   ],
+   [
+    "too.",
+    11.101,
+    11.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s491_004": {
+  "start": 11.515,
+  "end": 15.565,
+  "onsets": [],
+  "text": "Nobody asks any questions, they just see hands and put theirs up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Nobody",
+    11.901,
+    12.276
+   ],
+   [
+    "asks",
+    12.351,
+    12.626
+   ],
+   [
+    "any",
+    12.651,
+    12.8
+   ],
+   [
+    "questions,",
+    12.851,
+    13.426
+   ],
+   [
+    "they",
+    13.501,
+    13.576
+   ],
+   [
+    "just",
+    13.601,
+    13.776
+   ],
+   [
+    "see",
+    13.851,
+    14.026
+   ],
+   [
+    "hands",
+    14.076,
+    14.376
+   ],
+   [
+    "and",
+    14.401,
+    14.476
+   ],
+   [
+    "put",
+    14.526,
+    14.64
+   ],
+   [
+    "theirs",
+    14.726,
+    14.976
+   ],
+   [
+    "up.",
+    15.026,
+    15.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s491_005": {
+  "start": 15.565,
+  "end": 18.555,
+  "onsets": [],
+  "text": "They pass her over the bridge and through a hotel lobby.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    15.82,
+    15.895
+   ],
+   [
+    "pass",
+    15.945,
+    16.17
+   ],
+   [
+    "her",
+    16.195,
+    16.295
+   ],
+   [
+    "over",
+    16.32,
+    16.495
+   ],
+   [
+    "the",
+    16.52,
+    16.57
+   ],
+   [
+    "bridge",
+    16.645,
+    17.02
+   ],
+   [
+    "and",
+    17.07,
+    17.145
+   ],
+   [
+    "through",
+    17.22,
+    17.42
+   ],
+   [
+    "a",
+    17.47,
+    17.52
+   ],
+   [
+    "hotel",
+    17.57,
+    18.02
+   ],
+   [
+    "lobby.",
+    18.07,
+    18.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s491_006": {
+  "start": 18.555,
+  "end": 21.635,
+  "onsets": [],
+  "text": "At the drive-through, somebody hands her some fries.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.845,
+    18.92
+   ],
+   [
+    "the",
+    18.945,
+    18.995
+   ],
+   [
+    "drive-through,",
+    19.045,
+    19.695
+   ],
+   [
+    "somebody",
+    19.82,
+    20.195
+   ],
+   [
+    "hands",
+    20.245,
+    20.47
+   ],
+   [
+    "her",
+    20.495,
+    20.57
+   ],
+   [
+    "some",
+    20.62,
+    20.77
+   ],
+   [
+    "fries.",
+    20.845,
+    21.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s491_007": {
+  "start": 21.635,
+  "end": 24.415,
+  "onsets": [],
+  "text": "She asks to get down, and they think she means downtown.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    21.745,
+    21.82
+   ],
+   [
+    "asks",
+    21.87,
+    22.13
+   ],
+   [
+    "to",
+    22.195,
+    22.245
+   ],
+   [
+    "get",
+    22.295,
+    22.4
+   ],
+   [
+    "down,",
+    22.495,
+    22.82
+   ],
+   [
+    "and",
+    22.87,
+    22.945
+   ],
+   [
+    "they",
+    22.97,
+    23.07
+   ],
+   [
+    "think",
+    23.145,
+    23.295
+   ],
+   [
+    "she",
+    23.345,
+    23.42
+   ],
+   [
+    "means",
+    23.47,
+    23.72
+   ],
+   [
+    "downtown.",
+    23.77,
+    24.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s491_008": {
+  "start": 24.415,
+  "end": 27.205,
+  "onsets": [],
+  "text": "Around four in the morning, she falls asleep up there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Around",
+    24.82,
+    25.045
+   ],
+   [
+    "four",
+    25.12,
+    25.345
+   ],
+   [
+    "in",
+    25.37,
+    25.445
+   ],
+   [
+    "the",
+    25.445,
+    25.495
+   ],
+   [
+    "morning,",
+    25.545,
+    25.87
+   ],
+   [
+    "she",
+    25.945,
+    26.02
+   ],
+   [
+    "falls",
+    26.095,
+    26.32
+   ],
+   [
+    "asleep",
+    26.345,
+    26.67
+   ],
+   [
+    "up",
+    26.745,
+    26.845
+   ],
+   [
+    "there.",
+    26.895,
+    27.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s491_009": {
+  "start": 27.205,
+  "end": 30.97,
+  "onsets": [],
+  "text": "By sunrise, a line of joggers is handing her to a mailman.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    27.52,
+    27.67
+   ],
+   [
+    "sunrise,",
+    27.745,
+    28.35
+   ],
+   [
+    "a",
+    28.52,
+    28.57
+   ],
+   [
+    "line",
+    28.645,
+    28.92
+   ],
+   [
+    "of",
+    28.945,
+    28.995
+   ],
+   [
+    "joggers",
+    29.045,
+    29.52
+   ],
+   [
+    "is",
+    29.57,
+    29.67
+   ],
+   [
+    "handing",
+    29.72,
+    30.045
+   ],
+   [
+    "her",
+    30.07,
+    30.145
+   ],
+   [
+    "to",
+    30.195,
+    30.295
+   ],
+   [
+    "a",
+    30.345,
+    30.395
+   ],
+   [
+    "mailman.",
+    30.445,
+    30.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
