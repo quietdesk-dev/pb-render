@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s670_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy gave out a valentine and got carried out of school. Here's what happened.",
+  "file": "audio/s670_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s670_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's for the quiet girl in locker nine.",
+  "file": "audio/s670_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s670_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His hands are shaking, so he puts it in locker six.",
+  "file": "audio/s670_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s670_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Locker six belongs to the captain of the wrestling team.",
+  "file": "audio/s670_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s670_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She reads it in front of everybody, and she says yes.",
+  "file": "audio/s670_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s670_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's too scared to explain. He says, great.",
+  "file": "audio/s670_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s670_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She throws him over her shoulder and walks out the front door.",
+  "file": "audio/s670_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s670_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At dinner, her whole family arm wrestles him, and he loses to her grandma.",
+  "file": "audio/s670_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s670_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On their first date, she pays, and she carries him back to the car.",
+  "file": "audio/s670_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

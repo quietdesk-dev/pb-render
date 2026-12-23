@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s650_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl came home early and called police on her family. Here's why.",
+  "file": "audio/s650_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s650_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's her birthday, and nobody said a word about it.",
+  "file": "audio/s650_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s650_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She opens the door. The house is dark, and somebody's whispering.",
+  "file": "audio/s650_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s650_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she sees a man with a big knife.",
+  "file": "audio/s650_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s650_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She backs out, hides behind the trash cans, and calls for help.",
+  "file": "audio/s650_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s650_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's her dad, and the knife's for the cake.",
+  "file": "audio/s650_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s650_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Forty people are in there, holding their breath, for twenty minutes.",
+  "file": "audio/s650_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s650_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police kick the door in with their flashlights on.",
+  "file": "audio/s650_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s650_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody jumps up and yells surprise, and one officer faints into the cake.",
+  "file": "audio/s650_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
