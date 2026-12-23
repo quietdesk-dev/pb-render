@@ -66,10 +66,10 @@ const hold = { mouthWorld: {} };
 // ---------- props (units = cm, see hold.js PROPS) ----------
 const dimc = (hex, k) => { const n = parseInt(hex.slice(1), 16); return `rgb(${[n >> 16, (n >> 8) & 255, n & 255].map((v) => max(0, min(255, Math.round(v * k)))).join(',')})`; };
 const SCOOP = { name: 'scoop', mouth: [-1.4, -10.8], grip: [0, 3.4], tilt: -0.9, low: -0.2, hull: null, draw: (g, t, { u }) => {
-  g.lineJoin = g.lineCap = 'round'; g.lineWidth = 0.7; g.strokeStyle = INK; g.fillStyle = '#D7263D'; g.beginPath(); g.roundRect(-1, -6.5, 2, 13, 0.9); g.fill(); g.stroke();
-  g.beginPath(); g.moveTo(-3.6, -9.4); g.lineTo(-2.9, -5.6); g.quadraticCurveTo(0, -3.6, 2.9, -5.6); g.lineTo(3.6, -9.4); g.closePath(); g.fillStyle = '#D7263D'; g.fill(); g.stroke();
-  g.fillStyle = '#F2C48A'; g.beginPath(); g.moveTo(-3.5, -9.4); g.bezierCurveTo(-3, -13.6, 3, -13.6, 3.5, -9.4); g.quadraticCurveTo(0, -8, -3.5, -9.4); g.closePath(); g.fill(); g.stroke();
-  g.fillStyle = '#FBE3BC'; g.beginPath(); g.ellipse(-0.8, -11.2, 1.3, 0.7, 0, 0, 7); g.fill(); } };
+  g.lineJoin = g.lineCap = 'round'; g.lineWidth = 0.55; g.strokeStyle = INK; g.fillStyle = '#2F6BFF'; g.beginPath(); g.roundRect(-0.9, -6, 1.8, 12, 0.8); g.fill(); g.stroke();
+  g.beginPath(); g.moveTo(-4.6, -9.6); g.lineTo(-3.8, -5); g.quadraticCurveTo(0, -3.4, 3.8, -5); g.lineTo(4.6, -9.6); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#FFF1CE'; g.beginPath(); g.moveTo(-4.5, -9.6); g.bezierCurveTo(-4, -15.2, 4, -15.2, 4.5, -9.6); g.quadraticCurveTo(0, -8.2, -4.5, -9.6); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#E2BD77'; for (const [x, y] of [[-2, -11], [0.4, -12.4], [2.2, -10.6], [0, -10]]) { g.beginPath(); g.arc(x, y, 0.45, 0, 7); g.fill(); } } };
 const SIPPY = { name: 'sippyCup', mouth: [-0.4, -11.2], grip: [0, 0.8], tilt: -0.18, low: 0, hull: [[-3.4, -8.5], [-3.6, 6.5], [3.6, 6.5], [3.4, -8.5]], draw: (g, t, { u }) => {
   g.lineJoin = g.lineCap = 'round'; g.lineWidth = 0.7; g.strokeStyle = INK;
   for (const s of [-1, 1]) { g.lineWidth = 1.9; g.beginPath(); g.moveTo(s * 3.5, -3.4); g.bezierCurveTo(s * 8.2, -4.2, s * 8.2, 3.8, s * 3.6, 3.2); g.stroke(); g.strokeStyle = '#FF5FA2'; g.lineWidth = 1.0; g.stroke(); g.strokeStyle = INK; }
@@ -101,7 +101,7 @@ const gym = (kind, F0, H) => F((g) => { const u = H / 1000, hz = F0 - 0.14 * H; 
   else { for (let i = -3; i < 5; i++) rr(g, i * 520 * u, hz - 860 * u, 490 * u, 720 * u, 20 * u, 'rgba(200,232,255,0.55)', 9 * u);
     for (const [x0] of [[-520], [760], [1900]]) { rr(g, x0 * u, hz - 330 * u, 460 * u, 24 * u, 8 * u, '#20222C', 6 * u); rr(g, (x0 + 20) * u, hz - 330 * u, 24 * u, 330 * u, 6 * u, '#20222C'); rr(g, (x0 + 416) * u, hz - 330 * u, 24 * u, 330 * u, 6 * u, '#20222C'); for (let k = 0; k < 3; k++) { const x = (x0 + 40 + 140 * k) * u, y = hz - 380 * u; rr(g, x + 20 * u, y + 18 * u, 80 * u, 22 * u, 8 * u, '#AEB4C2', 5 * u); for (const d of [0, 96]) rr(g, x + d * u, y - 16 * u, 34 * u, 90 * u, 10 * u, '#20222C', 5 * u); } }
     for (const x0 of [230, 1420]) { rr(g, x0 * u, hz - 40 * u, 430 * u, 70 * u, 30 * u, '#20222C', 7 * u); rr(g, (x0 + 380) * u, hz - 430 * u, 34 * u, 400 * u, 10 * u, '#8C93A6', 6 * u); rr(g, (x0 + 320) * u, hz - 480 * u, 160 * u, 80 * u, 18 * u, '#27B5C8', 7 * u); } }
-  for (const x0 of [-60, 1180]) { rr(g, x0 * u, hz - 1130 * u, 330 * u, 160 * u, 30 * u, '#FFE23A', 10 * u); fitText(g, 'GYM', (x0 + 165) * u, hz - 1050 * u, 280 * u, 120 * u, { col: INK }); }
+  rr(g, 800, hz - 1055 * u, 330, 170, 30, '#FFE23A', 11); fitText(g, 'GYM', 965, hz - 1055 * u + 85, 270, 120, { col: INK });
   g.restore(); });
 const banner = (g, x, y, k, txt, col = '#E8203A') => { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); rr(g, -300, -75, 600, 150, 46, col, 11); fitText(g, txt, 0, 0, 540, 90, { col: '#FFFFFF' }); g.restore(); };
 const bag = (P) => F((g, t) => { const [x, y] = P.handAt(t, 'R'), M = P.M(t); g.save(); g.translate(x, y + 0.02 * M); rr(g, -0.17 * M, 0.02 * M, 0.34 * M, 0.2 * M, 0.04 * M, '#27B5C8', 0.014 * M); rr(g, -0.1 * M, -0.01 * M, 0.2 * M, 0.04 * M, 0.02 * M, '#1B8795', 0.01 * M); g.restore(); });
@@ -112,7 +112,7 @@ export default function spec() {
   // ---------- 1 FRAME 0 (kitchen_w): the dry scoop goes into his mouth, a powder cloud bursts out ----------
   const tCl = 0.85;
   { const A = 'kitchen_w', t0 = 0, t1 = T[2], P = man(A, 'me', K.drink, t0 - 1.0, { at: [560, 2500], H: 1900, speed: 1.0, trim: [4, 40], loop: false, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: t > tCl ? 'shocked' : 'happy', mouth: 0.9, mouthO: 1, yaw: 0.5, tilt: 0.04 * sin(t * 6) });
-    const hd = held(SCOOP, { up: (t) => 1 - ss((t - 1.35) / 0.35), tilt: -0.9, lip: [0, 2] });
+    const hd = held(SCOOP, { up: (t) => 1 - ss((t - 1.35) / 0.35), tilt: -0.9, lip: [0, 2], size: 1.45 });
     X.shot(A, t0, t1, { label: '1 he tips the dry scoop into his mouth (frame 0)', cam: hcam(P, t0, t1, 360, 540, 640, 1.12), people: [], fore: [gym('lockers', 2500, 1900), ...C.fore([wear(P, CAST.hero, fa, hd)]), F((g, t) => { const m = mouthW(P, t); if (m) puff(g, m[0], m[1], t - tCl, 0.9 * P.M(t) * 0.2, 4, 26, -0.3); })] }); }
   // ---------- 2 "and landed in the ER." (er2_a): propped in the ER bed, powder still puffs out ----------
   { const A = 'er2_a', t0 = T[2], t1 = T[3], P = bust(A, 'me', K.bed, t0, 700, 1900, 1464, { k: 0.95, flip: true, trim: [8, 47], speed: 1.2, clipBelow: 2330, mv: par(t0, t1, PA) }); slide(2);
@@ -121,16 +121,16 @@ export default function spec() {
   // ---------- 3 "Here's why." [board]: the tub, scoop pops, dust ----------
   { const t0 = T[3], t1 = T[4], tub = (g, tl) => { const G = g.createRadialGradient(540, 900, 80, 540, 960, 1300); G.addColorStop(0, '#9B6BFF'); G.addColorStop(0.6, '#5B2FD8'); G.addColorStop(1, '#25106E'); g.fillStyle = G; g.fillRect(-60, -60, 1200, 2040);
       g.save(); g.translate(540, 1100 + 14 * sin(tl * 5)); g.rotate(-0.04); const bw = 560, bh = 760; rr(g, -bw / 2, -bh / 2, bw, bh, 50, '#FFFFFF', 12); rr(g, -bw / 2 + 12, -bh / 2 + 150, bw - 24, bh - 300, 0, '#FF3B6B'); rr(g, -bw / 2 - 14, -bh / 2 - 70, bw + 28, 130, 40, '#2B2B3A', 12); fitText(g, 'PRE-', 0, -60, 420, 150, { col: '#FFFFFF', stroke: [INK, 10] }); fitText(g, 'WORKOUT', 0, 60, 480, 130, { col: '#FFE23A', stroke: [INK, 10] }); fitText(g, 'EXTREME ENERGY', 0, 230, 460, 70, { col: '#FFFFFF' }); g.restore();
-      const k = popAt(tl, 0.12, 0.3); g.save(); g.translate(790, 700 - 20 * sin(tl * 7)); g.rotate(0.5); g.scale(k * 2.6, k * 2.6); SCOOP.draw(g, 0, { u: 0 }); g.restore(); puff(g, 700, 640, tl - 0.15, 160, 3, 18, -1.2); };
+      const k = popAt(tl, 0.12, 0.3); g.save(); g.translate(790, 700 - 20 * sin(tl * 7)); g.rotate(0.5); g.scale(k * 15, k * 15); SCOOP.draw(g, 0, { u: 0 }); g.restore(); puff(g, 700, 640, tl - 0.15, 160, 3, 18, -1.2); };
     X.board(tub, t0, t1, { label: "3 here's why: the pre-workout tub", bg: '#5B2FD8', cam: X.KC(t0, [[t0, 520, 960, 1.05], [t1, 560, 940, 1.14, (u) => u]], false) }); }
   // ---------- 4 "He's late for the gym," (street_a): he runs to the gym door with his bag ----------
-  { const A = 'street_a', t0 = T[4], t1 = T[5], P = man(A, 'me', K.run, t0, { at: [160, 2500], H: 1300, travel: true, speed: 0.6, shadow: true }), fa = () => ({ ex: 'angry', mouth: 0.3, mouthO: 1, yaw: 0.95, eyeX: 3 }); slide(4);
+  { const A = 'street_a', t0 = T[4], t1 = T[5], P = man(A, 'me', K.run, t0, { at: [160, 2500], H: 1300, travel: true, speed: 0.4, shadow: true }), fa = () => ({ ex: 'angry', mouth: 0.3, mouthO: 1, yaw: 0.95, eyeX: 3 }); slide(4);
     const door = F((g) => { rr(g, 900, 900, 620, 1500, 24, '#2F3548', 12); rr(g, 960, 1230, 500, 1170, 16, '#8FD4FF', 10); rr(g, 1190, 1230, 40, 1170, 4, '#2F3548'); rr(g, 880, 950, 660, 230, 34, '#FFE23A', 12); fitText(g, 'GYM', 1210, 1065, 560, 190, { col: INK }); });
     X.shot(A, t0, t1, { label: '4 late for the gym: he runs to the gym door', cam: X.KC(t0, [[t0, 720, 1800, 0.82], [t1, 900, 1800, 0.9]]), people: [], fore: [door, ...C.fore([wear(P, CAST.hero, fa)]), bag(P), F((g, t) => banner(g, 620, 850, popAt(t, t0 + 0.2, 0.3), 'LATE!'))] }); }
   // ---------- 5 "so he swallows a scoop of powder" (kitchen_b): sitting at the table, the scoop on his lips ----------
   const tC5 = w(2, 'scoop') + 0.2;
   { const A = 'living_a', t0 = T[5], t1 = T[6], P = man(A, 'me', K.drink, t0 - 1.0, { at: [560, 2500], H: 1900, speed: 1.0, trim: [4, 40], loop: false, flip: true, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: t > tC5 ? 'shocked' : 'angry', mouth: 0.9, mouthO: 1, yaw: -0.5 });
-    const hd = held(SCOOP, { up: () => 1, tilt: -0.9, lip: [0, 2] }); slide(5);
+    const hd = held(SCOOP, { up: () => 1, tilt: -0.9, lip: [0, 2], size: 1.45 }); slide(5);
     X.shot(A, t0, t1, { label: '5 he swallows a dry scoop (gym lockers)', cam: hcam(P, t0, t1, 420, 540, 700, 1.12), people: [], fore: [gym('lockers', 2500, 1900), ...C.fore([wear(P, CAST.hero, fa, hd)]), F((g, t) => { const m = mouthW(P, t); if (m) puff(g, m[0], m[1], t - tC5, 0.08 * P.M(t), 9, 18, -2.7); })] }); }
   // ---------- 6 "with no water." [board]: a dry faucet with a cobweb over an empty glass ----------
   { const t0 = T[6], t1 = T[7], dry = (g, tl) => { g.fillStyle = '#7FC7D9'; g.fillRect(-60, -60, 1200, 2040); g.strokeStyle = '#A9DCE8'; g.lineWidth = 8; for (let y = 0; y < 1400; y += 150) { g.beginPath(); g.moveTo(-60, y); g.lineTo(1140, y); g.stroke(); } for (let x = 0; x < 1100; x += 150) { g.beginPath(); g.moveTo(x, -60); g.lineTo(x, 1340); g.stroke(); }
@@ -164,10 +164,10 @@ export default function spec() {
       for (let i = 0; i < 3; i++) { const e = ((tl * 3.2 + i / 3) % 1); g.save(); g.globalAlpha = 1 - e; g.translate(540, 1000); g.scale(1 + 0.55 * e, 1 + 0.55 * e); hpath(g); g.lineWidth = 14; g.strokeStyle = '#FFE23A'; g.stroke(); g.restore(); }
       g.save(); g.translate(540, 1000); g.scale(1 + 0.13 * hit, 1 + 0.13 * hit); g.translate(0, 60); hpath(g); g.fillStyle = '#8E0F2A'; g.fill(); g.lineWidth = 18; g.strokeStyle = INK; g.stroke(); g.translate(0, -60); hpath(g); g.fillStyle = '#FF2D55'; g.fill(); g.stroke(); el(g, -200, -170, 70, 38, -0.6, 'rgba(255,255,255,0.65)'); g.restore();
       for (const s of [-1, 1]) { const down = s === side ? hit : 0; g.save(); g.translate(540 + s * 470, 420); g.rotate(s * (0.95 - 0.35 * down)); g.translate(0, 60 * down); rr(g, -24, -60, 48, 430, 22, '#E2B36B', 10); el(g, 0, 400, 56, 62, 0, '#F4D9A6', 10); g.restore(); }
-      if (hit > 0.3) fitText(g, side > 0 ? 'BOOM' : 'BOOM!', 540 + side * 230, 1560, 380, 150, { col: '#FFE23A', stroke: [INK, 12] }); };
+      if (hit > 0.3) fitText(g, side > 0 ? 'BOOM' : 'BOOM!', 540 + side * 230, 300, 380, 150, { col: '#FFE23A', stroke: [INK, 12] }); };
     X.board(drum, t0, t1, { label: '11 his heart pounds like a drum', bg: '#FF7A1F', cam: X.KC(t0, [[t0, 540, 970, 1.0], [t1, 550, 990, 1.12, (u) => u]], false) }); }
   // ---------- 12 "His roommate calls nine-one-one." (the gym floor): phone at the ear, he lies on the floor ----------
-  { const A = 'kitchen_b', t0 = T[12], t1 = T[13], L = man(A, 'me', K.lie, t0, { at: [180, 2720], H: 1400, speed: 1.0 }), P = man(A, 'room', K.pcall, t0, { at: [760, 2600], H: 1750, speed: 1.0, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'scared', mouth: 0.3 + 0.4 * max(0, sin(t * 12)), mouthO: 1, yaw: 0.45, browUp: 1 }), fl = () => ({ ex: 'pain', mouth: 0.3, mouthO: 1, yaw: 0.3 }); slide(12);
+  { const A = 'kitchen_b', t0 = T[12], t1 = T[13], L = man(A, 'me', K.lie, t0, { at: [380, 2730], H: 1300, speed: 1.0 }), P = man(A, 'room', K.pcall, t0, { at: [760, 2600], H: 1750, speed: 1.0, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'scared', mouth: 0.3 + 0.4 * max(0, sin(t * 12)), mouthO: 1, yaw: 0.45, browUp: 1 }), fl = () => ({ ex: 'pain', mouth: 0.3, mouthO: 1, yaw: 0.3 }); slide(12);
     X.shot(A, t0, t1, { label: '12 his roommate calls 911, he is on the floor', cam: X.KC(t0, [[t0, 520, 1720, 0.8], [t1, 560, 1720, 0.9]]), people: [], fore: [gym('floor', 2600, 1900), ...C.fore([wear(P, CAST.room, fa), wear(L, CAST.hero, fl)]), F((g, t) => { banner(g, 560, 720, popAt(t, t0 + 0.15, 0.3), 'CALLING 911'); })] }); }
   // ---------- 13 "In the ER, the doctor says" (er2_w): the doctor explains ----------
   { const A = 'er2_w', t0 = T[13], t1 = T[14], pp = ppm(A, 'docFeet'), dp = pt(A, 'docFeet'), P = man(A, 'doc', K.docx, t0, { at: [dp[0] + 150, dp[1], pp], k: 0.82, speed: 1.0, mv: par(t0, t1, PA) }), fa = (t) => ({ ex: 'calm', mouth: 0.15 + 0.25 * max(0, sin(t * 11)), yaw: 0.5, tilt: 0.03 * sin(t * 3) }); slide(13);
@@ -181,14 +181,14 @@ export default function spec() {
       g.save(); g.translate(x1, y); g.rotate(1.3); g.scale(24, 24); SCOOP.draw(g, 0, { u: 0 }); g.restore();
       g.save(); g.translate(x2, y); for (const [ox, oy, R] of [[0, 0, 120], [95, -60, 90], [110, 70, 80], [-70, -75, 75], [-80, 65, 70]]) el(g, ox, oy, R, R, 0, '#E8F6FF', 10); for (const [ox, oy, R] of [[0, 0, 110], [95, -60, 80], [110, 70, 70], [-70, -75, 65], [-80, 65, 60]]) el(g, ox, oy, R, R, 0, '#E8F6FF'); for (let i = -1; i <= 1; i++) { g.strokeStyle = INK; g.lineWidth = 12; g.lineCap = 'round'; g.beginPath(); g.moveTo(190, i * 90); g.lineTo(330, i * 120); g.stroke(); } g.restore();
       fitText(g, 'CAFFEINE', 270, 440, 460, 120, { col: '#FFB35C', stroke: [INK, 12] }); fitText(g, 'COUGH', 820, 440, 400, 120, { col: '#BFE4FF', stroke: [INK, 12] });
-      if (hit) fitText(g, 'AT ONCE!', 540, 1330, 700, 170, { col: '#FF4B5C', stroke: [INK, 14] }); };
+    };
     X.board(both, t0, t1, { label: '14 the caffeine and the cough hit his heart at once', bg: '#10233F', cam: X.KC(t0, [[t0, 540, 940, 1.0], [t1, 540, 930, 1.12, (u) => u]], false) }); }
   // ---------- 16 "After a night of monitoring, he's fine." (hosp_h): two walk out ----------
   { const A = 'hosp_h', t0 = T[16], t1 = T[17], P = man(A, 'me', K.walk, t0, { at: [300, 2330], H: 1500, travel: true, speed: 0.5, shadow: true }), Q = man(A, 'room', K.fwalk, t0, { at: [60, 2300], H: 1500, travel: true, speed: 0.5, shadow: true }), fa = () => ({ ex: 'happy', mouth: 0.2, yaw: 0.95 }), fb = () => ({ ex: 'calm', mouth: 0.1, yaw: 0.95 }); slide(16);
     X.shot(A, t0, t1, { label: '16 after a night he walks out fine', cam: X.KC(t0, [[t0, 700, 1900, 0.78], [t1, 1000, 1900, 0.84]]), people: [], fore: C.fore([wear(Q, CAST.room, fb), wear(P, CAST.hero, fa)]) }); }
   // ---------- 17 "The next morning," (living_b_day): hero stands, roommate walks in ----------
-  { const A = 'kitchen_b', t0 = T[17], t1 = T[18], P = man(A, 'me', K.stand, t0, { at: [860, 2700], H: 1500, speed: 1.0, mv: par(t0, t1, PA) }), Q = man(A, 'room', K.fwalk, t0, { at: [100, 2700], H: 1500, travel: true, speed: 1.0, shadow: true }), fa = (t) => ({ ex: 'tired', mouth: 0.05, yaw: 0.5, tilt: 0.04 * sin(t * 3) }), fb = () => ({ ex: 'happy', mouth: 0.2, yaw: 0.95 }); slide(17);
-    X.shot(A, t0, t1, { label: '17 the next morning (the roommate walks in)', cam: X.KC(t0, [[t0, 800, 2100, 0.8], [t1, 880, 2100, 0.88]]), people: [], fore: C.fore([wear(Q, CAST.room, fb), wear(P, CAST.hero, fa)]) }); }
+  { const A = 'kitchen_b', t0 = T[17], t1 = T[18], P = man(A, 'me', K.stand, t0, { at: [1080, 2700], H: 1500, speed: 1.0, mv: par(t0, t1, PA) }), Q = man(A, 'room', K.fwalk, t0, { at: [200, 2700], H: 1500, travel: true, speed: 0.5, shadow: true }), fa = (t) => ({ ex: 'tired', mouth: 0.05, yaw: 0.5, tilt: 0.04 * sin(t * 3) }), fb = () => ({ ex: 'happy', mouth: 0.2, yaw: 0.95 }); slide(17);
+    X.shot(A, t0, t1, { label: '17 the next morning (the roommate walks in)', cam: X.KC(t0, [[t0, 720, 2050, 0.82], [t1, 780, 2050, 0.9]]), people: [], fore: C.fore([wear(Q, CAST.room, fb), wear(P, CAST.hero, fa)]) }); }
   // ---------- 18 "his roommate hands him his pre-workout" (kitchen_w): the cup goes from hand to hand, both hands on it ----------
   { const A = 'kitchen_w', t0 = T[18], t1 = T[19], tm = t0 + 0.7, at = [300, 2600], P = man(A, 'room', K.give, tm - 1.1, { at, H: 1650, speed: 1.0, loop: false, hold: 0 }), q0 = man(A, 'me', K.reach, tm - 1.0, { at: [900, 2600], H: 1600, speed: 1.0, flip: true, loop: false });
     const a = P.handAt(tm, 'R'), b = q0.handAt(tm, 'R'), Q = man(A, 'me', K.reach, tm - 1.0, { at: [900 + a[0] - b[0] + 26, 2600 + 0], H: 1600, speed: 1.0, flip: true, loop: false }), fa = () => ({ ex: 'happy', mouth: 0.25, yaw: 0.55 }), fb = () => ({ ex: 'flat', mouth: 0.05, yaw: -0.5 }); slide(18);
