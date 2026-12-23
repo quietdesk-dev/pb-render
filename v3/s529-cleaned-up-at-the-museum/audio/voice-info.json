@@ -1,0 +1,18 @@
+{
+ "stub": "s529-cleaned-up-at-the-museum",
+ "mode": "plain",
+ "phonemes": 541,
+ "batches": [
+  [
+   255,
+   285
+  ]
+ ],
+ "take_s": 28.615,
+ "words": 100,
+ "words_per_s": 3.49,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.673,
+ "problems": []
+}
