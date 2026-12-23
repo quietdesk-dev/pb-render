@@ -1,0 +1,672 @@
+{
+ "s415_001": {
+  "start": 0.0,
+  "end": 4.025,
+  "onsets": [],
+  "text": "This guy drank from a bottle in the garage and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "drank",
+    0.551,
+    0.776
+   ],
+   [
+    "from",
+    0.826,
+    0.926
+   ],
+   [
+    "a",
+    0.926,
+    1.026
+   ],
+   [
+    "bottle",
+    1.026,
+    1.376
+   ],
+   [
+    "in",
+    1.401,
+    1.501
+   ],
+   [
+    "the",
+    1.501,
+    1.551
+   ],
+   [
+    "garage",
+    1.601,
+    2.076
+   ],
+   [
+    "and",
+    2.126,
+    2.201
+   ],
+   [
+    "almost",
+    2.226,
+    2.53
+   ],
+   [
+    "died.",
+    2.626,
+    3.01
+   ],
+   [
+    "Here's",
+    3.301,
+    3.551
+   ],
+   [
+    "why.",
+    3.626,
+    3.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s415_002": {
+  "start": 4.025,
+  "end": 6.985,
+  "onsets": [],
+  "text": "He's shooting hoops out front, and he's dying of thirst.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.351,
+    4.451
+   ],
+   [
+    "shooting",
+    4.526,
+    4.876
+   ],
+   [
+    "hoops",
+    4.926,
+    5.151
+   ],
+   [
+    "out",
+    5.201,
+    5.401
+   ],
+   [
+    "front,",
+    5.476,
+    5.751
+   ],
+   [
+    "and",
+    5.801,
+    5.876
+   ],
+   [
+    "he's",
+    5.901,
+    6.051
+   ],
+   [
+    "dying",
+    6.126,
+    6.426
+   ],
+   [
+    "of",
+    6.451,
+    6.526
+   ],
+   [
+    "thirst.",
+    6.601,
+    6.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s415_003": {
+  "start": 6.985,
+  "end": 10.765,
+  "onsets": [],
+  "text": "He grabs an old sports drink bottle off the garage shelf and chugs it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.351,
+    7.426
+   ],
+   [
+    "grabs",
+    7.476,
+    7.801
+   ],
+   [
+    "an",
+    7.826,
+    7.876
+   ],
+   [
+    "old",
+    7.926,
+    8.126
+   ],
+   [
+    "sports",
+    8.176,
+    8.52
+   ],
+   [
+    "drink",
+    8.576,
+    8.77
+   ],
+   [
+    "bottle",
+    8.851,
+    9.176
+   ],
+   [
+    "off",
+    9.226,
+    9.376
+   ],
+   [
+    "the",
+    9.401,
+    9.451
+   ],
+   [
+    "garage",
+    9.501,
+    9.901
+   ],
+   [
+    "shelf",
+    9.976,
+    10.226
+   ],
+   [
+    "and",
+    10.251,
+    10.326
+   ],
+   [
+    "chugs",
+    10.376,
+    10.651
+   ],
+   [
+    "it.",
+    10.701,
+    10.751
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s415_004": {
+  "start": 10.765,
+  "end": 15.175,
+  "onsets": [],
+  "text": "It's not a drink. Someone poured antifreeze into the old bottle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    11.176,
+    11.326
+   ],
+   [
+    "not",
+    11.376,
+    11.551
+   ],
+   [
+    "a",
+    11.551,
+    11.701
+   ],
+   [
+    "drink.",
+    11.701,
+    11.97
+   ],
+   [
+    "Someone",
+    12.476,
+    12.801
+   ],
+   [
+    "poured",
+    12.876,
+    13.201
+   ],
+   [
+    "antifreeze",
+    13.276,
+    13.826
+   ],
+   [
+    "into",
+    13.851,
+    14.001
+   ],
+   [
+    "the",
+    14.026,
+    14.051
+   ],
+   [
+    "old",
+    14.151,
+    14.351
+   ],
+   [
+    "bottle.",
+    14.401,
+    14.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s415_005": {
+  "start": 15.175,
+  "end": 18.665,
+  "onsets": [],
+  "text": "Antifreeze is poison, and it can shut down your kidneys.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Antifreeze",
+    15.461,
+    16.036
+   ],
+   [
+    "is",
+    16.086,
+    16.186
+   ],
+   [
+    "poison,",
+    16.261,
+    16.761
+   ],
+   [
+    "and",
+    16.811,
+    16.886
+   ],
+   [
+    "it",
+    16.911,
+    16.961
+   ],
+   [
+    "can",
+    17.011,
+    17.111
+   ],
+   [
+    "shut",
+    17.211,
+    17.36
+   ],
+   [
+    "down",
+    17.461,
+    17.686
+   ],
+   [
+    "your",
+    17.711,
+    17.811
+   ],
+   [
+    "kidneys.",
+    17.861,
+    18.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s415_006": {
+  "start": 18.665,
+  "end": 22.365,
+  "onsets": [],
+  "text": "His mom calls poison control, then rushes him to the ER.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.736,
+    18.861
+   ],
+   [
+    "mom",
+    18.911,
+    19.186
+   ],
+   [
+    "calls",
+    19.236,
+    19.49
+   ],
+   [
+    "poison",
+    19.561,
+    19.936
+   ],
+   [
+    "control,",
+    19.986,
+    20.461
+   ],
+   [
+    "then",
+    20.511,
+    20.661
+   ],
+   [
+    "rushes",
+    20.711,
+    21.011
+   ],
+   [
+    "him",
+    21.036,
+    21.186
+   ],
+   [
+    "to",
+    21.236,
+    21.286
+   ],
+   [
+    "the",
+    21.311,
+    21.411
+   ],
+   [
+    "ER.",
+    21.486,
+    21.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s415_007": {
+  "start": 22.365,
+  "end": 25.795,
+  "onsets": [],
+  "text": "Doctors give him an antidote through an IV, just in time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Doctors",
+    22.411,
+    22.86
+   ],
+   [
+    "give",
+    22.911,
+    23.011
+   ],
+   [
+    "him",
+    23.036,
+    23.136
+   ],
+   [
+    "an",
+    23.186,
+    23.236
+   ],
+   [
+    "antidote",
+    23.311,
+    23.811
+   ],
+   [
+    "through",
+    23.861,
+    24.036
+   ],
+   [
+    "an",
+    24.061,
+    24.111
+   ],
+   [
+    "IV,",
+    24.161,
+    24.861
+   ],
+   [
+    "just",
+    24.936,
+    25.161
+   ],
+   [
+    "in",
+    25.211,
+    25.311
+   ],
+   [
+    "time.",
+    25.361,
+    25.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s415_008": {
+  "start": 25.795,
+  "end": 29.025,
+  "onsets": [],
+  "text": "After a few days in the hospital, his kidneys are okay.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    26.161,
+    26.361
+   ],
+   [
+    "a",
+    26.361,
+    26.486
+   ],
+   [
+    "few",
+    26.486,
+    26.636
+   ],
+   [
+    "days",
+    26.686,
+    26.936
+   ],
+   [
+    "in",
+    26.961,
+    27.036
+   ],
+   [
+    "the",
+    27.036,
+    27.086
+   ],
+   [
+    "hospital,",
+    27.136,
+    27.636
+   ],
+   [
+    "his",
+    27.686,
+    27.81
+   ],
+   [
+    "kidneys",
+    27.861,
+    28.286
+   ],
+   [
+    "are",
+    28.336,
+    28.411
+   ],
+   [
+    "okay.",
+    28.461,
+    28.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s415_009": {
+  "start": 29.025,
+  "end": 33.29,
+  "onsets": [],
+  "text": "Now every bottle in the garage has a skull drawn on it, even the ketchup.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    29.386,
+    29.61
+   ],
+   [
+    "every",
+    29.711,
+    29.961
+   ],
+   [
+    "bottle",
+    30.011,
+    30.361
+   ],
+   [
+    "in",
+    30.386,
+    30.461
+   ],
+   [
+    "the",
+    30.461,
+    30.511
+   ],
+   [
+    "garage",
+    30.561,
+    31.036
+   ],
+   [
+    "has",
+    31.086,
+    31.186
+   ],
+   [
+    "a",
+    31.186,
+    31.311
+   ],
+   [
+    "skull",
+    31.311,
+    31.636
+   ],
+   [
+    "drawn",
+    31.711,
+    31.986
+   ],
+   [
+    "on",
+    32.036,
+    32.186
+   ],
+   [
+    "it,",
+    32.236,
+    32.336
+   ],
+   [
+    "even",
+    32.436,
+    32.686
+   ],
+   [
+    "the",
+    32.711,
+    32.761
+   ],
+   [
+    "ketchup.",
+    32.811,
+    33.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
