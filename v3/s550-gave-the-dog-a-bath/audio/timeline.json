@@ -1,0 +1,632 @@
+{
+ "s550_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This guy washed his dog and lost the whole living room. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "washed",
+    0.551,
+    0.826
+   ],
+   [
+    "his",
+    0.851,
+    0.976
+   ],
+   [
+    "dog",
+    1.051,
+    1.376
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "lost",
+    1.526,
+    1.751
+   ],
+   [
+    "the",
+    1.776,
+    1.826
+   ],
+   [
+    "whole",
+    1.876,
+    2.126
+   ],
+   [
+    "living",
+    2.176,
+    2.451
+   ],
+   [
+    "room.",
+    2.501,
+    2.78
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s550_002": {
+  "start": 3.725,
+  "end": 7.315,
+  "onsets": [],
+  "text": "His mom's boss is coming for dinner, and the dog smells.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.051,
+    4.201
+   ],
+   [
+    "mom's",
+    4.276,
+    4.626
+   ],
+   [
+    "boss",
+    4.701,
+    5.001
+   ],
+   [
+    "is",
+    5.051,
+    5.151
+   ],
+   [
+    "coming",
+    5.201,
+    5.501
+   ],
+   [
+    "for",
+    5.551,
+    5.676
+   ],
+   [
+    "dinner,",
+    5.751,
+    6.026
+   ],
+   [
+    "and",
+    6.101,
+    6.176
+   ],
+   [
+    "the",
+    6.201,
+    6.251
+   ],
+   [
+    "dog",
+    6.301,
+    6.626
+   ],
+   [
+    "smells.",
+    6.701,
+    7.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s550_003": {
+  "start": 7.315,
+  "end": 10.975,
+  "onsets": [],
+  "text": "The bath goes great. He just forgets to shut the bathroom door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.651,
+    7.701
+   ],
+   [
+    "bath",
+    7.751,
+    8.026
+   ],
+   [
+    "goes",
+    8.076,
+    8.301
+   ],
+   [
+    "great.",
+    8.376,
+    8.61
+   ],
+   [
+    "He",
+    8.976,
+    9.051
+   ],
+   [
+    "just",
+    9.076,
+    9.251
+   ],
+   [
+    "forgets",
+    9.301,
+    9.676
+   ],
+   [
+    "to",
+    9.726,
+    9.801
+   ],
+   [
+    "shut",
+    9.876,
+    9.99
+   ],
+   [
+    "the",
+    10.101,
+    10.151
+   ],
+   [
+    "bathroom",
+    10.201,
+    10.651
+   ],
+   [
+    "door.",
+    10.701,
+    10.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s550_004": {
+  "start": 10.975,
+  "end": 14.795,
+  "onsets": [],
+  "text": "A wet dog can shake off most of its water in four seconds.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    11.301,
+    11.351
+   ],
+   [
+    "wet",
+    11.401,
+    11.576
+   ],
+   [
+    "dog",
+    11.651,
+    11.96
+   ],
+   [
+    "can",
+    12.026,
+    12.126
+   ],
+   [
+    "shake",
+    12.201,
+    12.401
+   ],
+   [
+    "off",
+    12.426,
+    12.601
+   ],
+   [
+    "most",
+    12.651,
+    12.901
+   ],
+   [
+    "of",
+    12.926,
+    12.976
+   ],
+   [
+    "its",
+    13.001,
+    13.126
+   ],
+   [
+    "water",
+    13.201,
+    13.476
+   ],
+   [
+    "in",
+    13.526,
+    13.626
+   ],
+   [
+    "four",
+    13.701,
+    13.901
+   ],
+   [
+    "seconds.",
+    13.976,
+    14.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s550_005": {
+  "start": 14.795,
+  "end": 16.705,
+  "onsets": [],
+  "text": "The first shake gets the hallway.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.073,
+    15.123
+   ],
+   [
+    "first",
+    15.198,
+    15.423
+   ],
+   [
+    "shake",
+    15.473,
+    15.65
+   ],
+   [
+    "gets",
+    15.748,
+    15.973
+   ],
+   [
+    "the",
+    16.023,
+    16.073
+   ],
+   [
+    "hallway.",
+    16.123,
+    16.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s550_006": {
+  "start": 16.705,
+  "end": 20.365,
+  "onsets": [],
+  "text": "The second shake gets the white couch, the TV, and the curtains.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.948,
+    16.998
+   ],
+   [
+    "second",
+    17.073,
+    17.348
+   ],
+   [
+    "shake",
+    17.398,
+    17.58
+   ],
+   [
+    "gets",
+    17.673,
+    17.898
+   ],
+   [
+    "the",
+    17.948,
+    18.023
+   ],
+   [
+    "white",
+    18.073,
+    18.25
+   ],
+   [
+    "couch,",
+    18.373,
+    18.748
+   ],
+   [
+    "the",
+    18.798,
+    18.873
+   ],
+   [
+    "TV,",
+    18.948,
+    19.473
+   ],
+   [
+    "and",
+    19.548,
+    19.623
+   ],
+   [
+    "the",
+    19.648,
+    19.698
+   ],
+   [
+    "curtains.",
+    19.748,
+    20.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s550_007": {
+  "start": 20.365,
+  "end": 23.605,
+  "onsets": [],
+  "text": "Then the dog runs in circles with shampoo on his head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    20.698,
+    20.848
+   ],
+   [
+    "the",
+    20.873,
+    20.923
+   ],
+   [
+    "dog",
+    20.973,
+    21.298
+   ],
+   [
+    "runs",
+    21.348,
+    21.673
+   ],
+   [
+    "in",
+    21.723,
+    21.823
+   ],
+   [
+    "circles",
+    21.898,
+    22.348
+   ],
+   [
+    "with",
+    22.398,
+    22.523
+   ],
+   [
+    "shampoo",
+    22.598,
+    22.998
+   ],
+   [
+    "on",
+    23.023,
+    23.123
+   ],
+   [
+    "his",
+    23.148,
+    23.273
+   ],
+   [
+    "head.",
+    23.323,
+    23.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s550_008": {
+  "start": 23.605,
+  "end": 25.685,
+  "onsets": [],
+  "text": "The boss walks in at the third shake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.923,
+    23.973
+   ],
+   [
+    "boss",
+    24.023,
+    24.323
+   ],
+   [
+    "walks",
+    24.398,
+    24.648
+   ],
+   [
+    "in",
+    24.698,
+    24.773
+   ],
+   [
+    "at",
+    24.798,
+    24.848
+   ],
+   [
+    "the",
+    24.873,
+    24.948
+   ],
+   [
+    "third",
+    25.023,
+    25.248
+   ],
+   [
+    "shake.",
+    25.323,
+    25.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s550_009": {
+  "start": 25.685,
+  "end": 29.83,
+  "onsets": [],
+  "text": "The dog falls asleep in the only dry spot, on the boss's coat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.998,
+    26.048
+   ],
+   [
+    "dog",
+    26.098,
+    26.398
+   ],
+   [
+    "falls",
+    26.473,
+    26.723
+   ],
+   [
+    "asleep",
+    26.773,
+    27.173
+   ],
+   [
+    "in",
+    27.223,
+    27.323
+   ],
+   [
+    "the",
+    27.323,
+    27.373
+   ],
+   [
+    "only",
+    27.498,
+    27.798
+   ],
+   [
+    "dry",
+    27.873,
+    28.148
+   ],
+   [
+    "spot,",
+    28.223,
+    28.58
+   ],
+   [
+    "on",
+    28.773,
+    28.873
+   ],
+   [
+    "the",
+    28.873,
+    28.948
+   ],
+   [
+    "boss's",
+    28.998,
+    29.398
+   ],
+   [
+    "coat.",
+    29.473,
+    29.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
