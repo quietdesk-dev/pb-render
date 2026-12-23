@@ -1,0 +1,612 @@
+{
+ "s603_001": {
+  "start": 0.0,
+  "end": 4.105,
+  "onsets": [],
+  "text": "This guy took the hotel stairs and couldn't get back in. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.52
+   ],
+   [
+    "took",
+    0.576,
+    0.67
+   ],
+   [
+    "the",
+    0.751,
+    0.801
+   ],
+   [
+    "hotel",
+    0.851,
+    1.251
+   ],
+   [
+    "stairs",
+    1.326,
+    1.776
+   ],
+   [
+    "and",
+    1.801,
+    1.876
+   ],
+   [
+    "couldn't",
+    1.926,
+    2.101
+   ],
+   [
+    "get",
+    2.151,
+    2.26
+   ],
+   [
+    "back",
+    2.326,
+    2.576
+   ],
+   [
+    "in.",
+    2.626,
+    2.84
+   ],
+   [
+    "Here's",
+    3.176,
+    3.426
+   ],
+   [
+    "what",
+    3.476,
+    3.601
+   ],
+   [
+    "happened.",
+    3.651,
+    4.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s603_002": {
+  "start": 4.105,
+  "end": 7.295,
+  "onsets": [],
+  "text": "He's coming from the pool, and the elevator's taking forever.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.401,
+    4.55
+   ],
+   [
+    "coming",
+    4.601,
+    4.876
+   ],
+   [
+    "from",
+    4.926,
+    5.076
+   ],
+   [
+    "the",
+    5.076,
+    5.126
+   ],
+   [
+    "pool,",
+    5.201,
+    5.551
+   ],
+   [
+    "and",
+    5.601,
+    5.676
+   ],
+   [
+    "the",
+    5.701,
+    5.726
+   ],
+   [
+    "elevator's",
+    5.826,
+    6.37
+   ],
+   [
+    "taking",
+    6.426,
+    6.726
+   ],
+   [
+    "forever.",
+    6.776,
+    7.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s603_003": {
+  "start": 7.295,
+  "end": 10.535,
+  "onsets": [],
+  "text": "So he takes the stairs, and the door locks behind him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.576,
+    7.676
+   ],
+   [
+    "he",
+    7.701,
+    7.776
+   ],
+   [
+    "takes",
+    7.826,
+    8.076
+   ],
+   [
+    "the",
+    8.126,
+    8.176
+   ],
+   [
+    "stairs,",
+    8.226,
+    8.676
+   ],
+   [
+    "and",
+    8.726,
+    8.801
+   ],
+   [
+    "the",
+    8.826,
+    8.876
+   ],
+   [
+    "door",
+    8.951,
+    9.201
+   ],
+   [
+    "locks",
+    9.251,
+    9.52
+   ],
+   [
+    "behind",
+    9.576,
+    10.001
+   ],
+   [
+    "him.",
+    10.026,
+    10.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s603_004": {
+  "start": 10.535,
+  "end": 13.645,
+  "onsets": [],
+  "text": "Every floor has a door, and every door's locked.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    10.601,
+    10.851
+   ],
+   [
+    "floor",
+    10.951,
+    11.251
+   ],
+   [
+    "has",
+    11.301,
+    11.426
+   ],
+   [
+    "a",
+    11.476,
+    11.526
+   ],
+   [
+    "door,",
+    11.601,
+    11.951
+   ],
+   [
+    "and",
+    12.026,
+    12.101
+   ],
+   [
+    "every",
+    12.151,
+    12.401
+   ],
+   [
+    "door's",
+    12.451,
+    12.751
+   ],
+   [
+    "locked.",
+    12.826,
+    13.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s603_005": {
+  "start": 13.645,
+  "end": 17.285,
+  "onsets": [],
+  "text": "He goes all the way down, past the kitchen and the garbage cans.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.921,
+    13.996
+   ],
+   [
+    "goes",
+    14.046,
+    14.296
+   ],
+   [
+    "all",
+    14.371,
+    14.571
+   ],
+   [
+    "the",
+    14.596,
+    14.646
+   ],
+   [
+    "way",
+    14.696,
+    14.871
+   ],
+   [
+    "down,",
+    14.921,
+    15.271
+   ],
+   [
+    "past",
+    15.346,
+    15.621
+   ],
+   [
+    "the",
+    15.646,
+    15.696
+   ],
+   [
+    "kitchen",
+    15.746,
+    16.146
+   ],
+   [
+    "and",
+    16.196,
+    16.271
+   ],
+   [
+    "the",
+    16.296,
+    16.346
+   ],
+   [
+    "garbage",
+    16.396,
+    16.81
+   ],
+   [
+    "cans.",
+    16.871,
+    17.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s603_006": {
+  "start": 17.285,
+  "end": 20.665,
+  "onsets": [],
+  "text": "At the very bottom, there's one last door, and it opens.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    17.696,
+    17.771
+   ],
+   [
+    "the",
+    17.796,
+    17.846
+   ],
+   [
+    "very",
+    17.896,
+    18.121
+   ],
+   [
+    "bottom,",
+    18.171,
+    18.596
+   ],
+   [
+    "there's",
+    18.671,
+    18.846
+   ],
+   [
+    "one",
+    18.896,
+    19.071
+   ],
+   [
+    "last",
+    19.121,
+    19.38
+   ],
+   [
+    "door,",
+    19.446,
+    19.746
+   ],
+   [
+    "and",
+    19.821,
+    19.896
+   ],
+   [
+    "it",
+    19.921,
+    20.021
+   ],
+   [
+    "opens.",
+    20.071,
+    20.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s603_007": {
+  "start": 20.665,
+  "end": 23.775,
+  "onsets": [],
+  "text": "It's a movie premiere, and a hundred cameras flash.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    20.921,
+    21.046
+   ],
+   [
+    "a",
+    21.071,
+    21.121
+   ],
+   [
+    "movie",
+    21.196,
+    21.471
+   ],
+   [
+    "premiere,",
+    21.521,
+    21.921
+   ],
+   [
+    "and",
+    21.996,
+    22.071
+   ],
+   [
+    "a",
+    22.096,
+    22.121
+   ],
+   [
+    "hundred",
+    22.171,
+    22.521
+   ],
+   [
+    "cameras",
+    22.571,
+    22.946
+   ],
+   [
+    "flash.",
+    23.021,
+    23.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s603_008": {
+  "start": 23.775,
+  "end": 26.435,
+  "onsets": [],
+  "text": "Everybody screams, because they think he's somebody.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everybody",
+    23.846,
+    24.371
+   ],
+   [
+    "screams,",
+    24.446,
+    24.92
+   ],
+   [
+    "because",
+    24.971,
+    25.196
+   ],
+   [
+    "they",
+    25.246,
+    25.371
+   ],
+   [
+    "think",
+    25.446,
+    25.596
+   ],
+   [
+    "he's",
+    25.621,
+    25.746
+   ],
+   [
+    "somebody.",
+    25.821,
+    26.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s603_009": {
+  "start": 26.435,
+  "end": 29.6,
+  "onsets": [],
+  "text": "A lady with a microphone asks him who made his robe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    26.796,
+    26.846
+   ],
+   [
+    "lady",
+    26.896,
+    27.171
+   ],
+   [
+    "with",
+    27.221,
+    27.321
+   ],
+   [
+    "a",
+    27.346,
+    27.396
+   ],
+   [
+    "microphone",
+    27.446,
+    28.021
+   ],
+   [
+    "asks",
+    28.096,
+    28.346
+   ],
+   [
+    "him",
+    28.371,
+    28.546
+   ],
+   [
+    "who",
+    28.571,
+    28.671
+   ],
+   [
+    "made",
+    28.721,
+    28.896
+   ],
+   [
+    "his",
+    28.921,
+    29.046
+   ],
+   [
+    "robe.",
+    29.121,
+    29.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

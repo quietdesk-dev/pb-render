@@ -1,0 +1,662 @@
+{
+ "s616_001": {
+  "start": 0.0,
+  "end": 4.535,
+  "onsets": [],
+  "text": "This guy brought his snake to school, and everybody went home early. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "brought",
+    0.526,
+    0.701
+   ],
+   [
+    "his",
+    0.726,
+    0.801
+   ],
+   [
+    "snake",
+    0.851,
+    1.126
+   ],
+   [
+    "to",
+    1.176,
+    1.251
+   ],
+   [
+    "school,",
+    1.326,
+    1.726
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "everybody",
+    1.901,
+    2.376
+   ],
+   [
+    "went",
+    2.426,
+    2.551
+   ],
+   [
+    "home",
+    2.601,
+    2.876
+   ],
+   [
+    "early.",
+    2.926,
+    3.28
+   ],
+   [
+    "Here's",
+    3.601,
+    3.851
+   ],
+   [
+    "what",
+    3.901,
+    4.001
+   ],
+   [
+    "happened.",
+    4.051,
+    4.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s616_002": {
+  "start": 4.535,
+  "end": 7.535,
+  "onsets": [],
+  "text": "He shows it to everybody, then he forgets to clip the lid.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.826,
+    4.901
+   ],
+   [
+    "shows",
+    4.976,
+    5.226
+   ],
+   [
+    "it",
+    5.251,
+    5.301
+   ],
+   [
+    "to",
+    5.351,
+    5.426
+   ],
+   [
+    "everybody,",
+    5.476,
+    6.051
+   ],
+   [
+    "then",
+    6.101,
+    6.201
+   ],
+   [
+    "he",
+    6.226,
+    6.301
+   ],
+   [
+    "forgets",
+    6.351,
+    6.7
+   ],
+   [
+    "to",
+    6.751,
+    6.826
+   ],
+   [
+    "clip",
+    6.876,
+    7.02
+   ],
+   [
+    "the",
+    7.126,
+    7.201
+   ],
+   [
+    "lid.",
+    7.251,
+    7.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s616_003": {
+  "start": 7.535,
+  "end": 9.525,
+  "onsets": [],
+  "text": "After math, the tank's empty.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    7.851,
+    8.101
+   ],
+   [
+    "math,",
+    8.176,
+    8.51
+   ],
+   [
+    "the",
+    8.601,
+    8.651
+   ],
+   [
+    "tank's",
+    8.701,
+    9.02
+   ],
+   [
+    "empty.",
+    9.101,
+    9.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s616_004": {
+  "start": 9.525,
+  "end": 12.955,
+  "onsets": [],
+  "text": "The school goes quiet, then all the doors open at once.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.876,
+    9.926
+   ],
+   [
+    "school",
+    9.976,
+    10.276
+   ],
+   [
+    "goes",
+    10.326,
+    10.526
+   ],
+   [
+    "quiet,",
+    10.601,
+    11.026
+   ],
+   [
+    "then",
+    11.076,
+    11.201
+   ],
+   [
+    "all",
+    11.276,
+    11.501
+   ],
+   [
+    "the",
+    11.526,
+    11.576
+   ],
+   [
+    "doors",
+    11.626,
+    11.926
+   ],
+   [
+    "open",
+    11.976,
+    12.251
+   ],
+   [
+    "at",
+    12.351,
+    12.426
+   ],
+   [
+    "once.",
+    12.426,
+    12.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s616_005": {
+  "start": 12.955,
+  "end": 17.565,
+  "onsets": [],
+  "text": "Teachers check the lockers with broom handles, and they find a lot of old sandwiches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Teachers",
+    13.251,
+    13.676
+   ],
+   [
+    "check",
+    13.726,
+    13.88
+   ],
+   [
+    "the",
+    14.001,
+    14.051
+   ],
+   [
+    "lockers",
+    14.101,
+    14.526
+   ],
+   [
+    "with",
+    14.576,
+    14.701
+   ],
+   [
+    "broom",
+    14.776,
+    15.026
+   ],
+   [
+    "handles,",
+    15.076,
+    15.526
+   ],
+   [
+    "and",
+    15.576,
+    15.651
+   ],
+   [
+    "they",
+    15.676,
+    15.776
+   ],
+   [
+    "find",
+    15.826,
+    16.051
+   ],
+   [
+    "a",
+    16.076,
+    16.101
+   ],
+   [
+    "lot",
+    16.151,
+    16.326
+   ],
+   [
+    "of",
+    16.351,
+    16.401
+   ],
+   [
+    "old",
+    16.451,
+    16.701
+   ],
+   [
+    "sandwiches.",
+    16.776,
+    17.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s616_006": {
+  "start": 17.565,
+  "end": 21.175,
+  "onsets": [],
+  "text": "Snakes can't warm themselves up, so they go find something warm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Snakes",
+    17.896,
+    18.27
+   ],
+   [
+    "can't",
+    18.321,
+    18.571
+   ],
+   [
+    "warm",
+    18.621,
+    18.846
+   ],
+   [
+    "themselves",
+    18.896,
+    19.321
+   ],
+   [
+    "up,",
+    19.371,
+    19.546
+   ],
+   [
+    "so",
+    19.621,
+    19.721
+   ],
+   [
+    "they",
+    19.746,
+    19.846
+   ],
+   [
+    "go",
+    19.896,
+    20.071
+   ],
+   [
+    "find",
+    20.146,
+    20.371
+   ],
+   [
+    "something",
+    20.421,
+    20.721
+   ],
+   [
+    "warm.",
+    20.796,
+    21.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s616_007": {
+  "start": 21.175,
+  "end": 24.885,
+  "onsets": [],
+  "text": "The principal's back hurts, so he's got a heated cushion on his chair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.546,
+    21.596
+   ],
+   [
+    "principal's",
+    21.646,
+    22.121
+   ],
+   [
+    "back",
+    22.171,
+    22.396
+   ],
+   [
+    "hurts,",
+    22.446,
+    22.746
+   ],
+   [
+    "so",
+    22.821,
+    22.921
+   ],
+   [
+    "he's",
+    22.946,
+    23.046
+   ],
+   [
+    "got",
+    23.096,
+    23.246
+   ],
+   [
+    "a",
+    23.271,
+    23.296
+   ],
+   [
+    "heated",
+    23.371,
+    23.63
+   ],
+   [
+    "cushion",
+    23.721,
+    24.046
+   ],
+   [
+    "on",
+    24.071,
+    24.171
+   ],
+   [
+    "his",
+    24.196,
+    24.32
+   ],
+   [
+    "chair.",
+    24.396,
+    24.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s616_008": {
+  "start": 24.885,
+  "end": 27.205,
+  "onsets": [],
+  "text": "He sits down, and the cushion moves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    25.196,
+    25.271
+   ],
+   [
+    "sits",
+    25.346,
+    25.56
+   ],
+   [
+    "down,",
+    25.621,
+    26.021
+   ],
+   [
+    "and",
+    26.071,
+    26.146
+   ],
+   [
+    "the",
+    26.171,
+    26.221
+   ],
+   [
+    "cushion",
+    26.271,
+    26.621
+   ],
+   [
+    "moves.",
+    26.671,
+    27.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s616_009": {
+  "start": 27.205,
+  "end": 31.5,
+  "onsets": [],
+  "text": "The snake gets its own yearbook photo, and it's the only one with its tongue out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.521,
+    27.596
+   ],
+   [
+    "snake",
+    27.671,
+    27.93
+   ],
+   [
+    "gets",
+    28.046,
+    28.246
+   ],
+   [
+    "its",
+    28.271,
+    28.371
+   ],
+   [
+    "own",
+    28.421,
+    28.671
+   ],
+   [
+    "yearbook",
+    28.746,
+    29.071
+   ],
+   [
+    "photo,",
+    29.121,
+    29.546
+   ],
+   [
+    "and",
+    29.621,
+    29.696
+   ],
+   [
+    "it's",
+    29.721,
+    29.821
+   ],
+   [
+    "the",
+    29.871,
+    29.946
+   ],
+   [
+    "only",
+    30.021,
+    30.346
+   ],
+   [
+    "one",
+    30.396,
+    30.571
+   ],
+   [
+    "with",
+    30.621,
+    30.721
+   ],
+   [
+    "its",
+    30.746,
+    30.89
+   ],
+   [
+    "tongue",
+    30.946,
+    31.146
+   ],
+   [
+    "out.",
+    31.196,
+    31.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
