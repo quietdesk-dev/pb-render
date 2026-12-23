@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s572_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dropped a weight at the gym and ruined a wedding. Here's what happened.",
+  "file": "audio/s572_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s572_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His gym's upstairs, right on top of a party room.",
+  "file": "audio/s572_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s572_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lifts the heaviest weight of his life, and he yells so everyone looks.",
+  "file": "audio/s572_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s572_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he drops it, just like the big guys do.",
+  "file": "audio/s572_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s572_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes through the floor.",
+  "file": "audio/s572_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s572_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Downstairs, a bride and groom are about to cut their cake.",
+  "file": "audio/s572_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s572_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ceiling opens, and the weight lands right in the middle of it.",
+  "file": "audio/s572_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s572_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He looks down through the hole and waves at two hundred people.",
+  "file": "audio/s572_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s572_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bride and groom cut the cake around it.",
+  "file": "audio/s572_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

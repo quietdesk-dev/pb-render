@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s889_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got too much change and stopped a robbery. Here's why.",
+  "file": "audio/s889_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s889_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He buys gum with a five, and he gets a fifty back.",
+  "file": "audio/s889_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s889_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's honest, so he walks back in.",
+  "file": "audio/s889_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s889_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cashier is sweating, and his name tag says Brenda.",
+  "file": "audio/s889_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s889_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a noise behind the counter, and it sounds like somebody kicking.",
+  "file": "audio/s889_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s889_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's Brenda. She's on the floor with tape on her mouth.",
+  "file": "audio/s889_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s889_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he holds out the fifty, and the robber can't help it, he reaches.",
+  "file": "audio/s889_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s889_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An old lady takes his arm, and then six people sit on him.",
+  "file": "audio/s889_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s889_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way to the police car, the robber tells him to have a nice day.",
+  "file": "audio/s889_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

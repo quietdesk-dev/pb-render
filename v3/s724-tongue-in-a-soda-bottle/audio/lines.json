@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s724_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl licked a soda bottle and got rushed to the ER. Here's why.",
+  "file": "audio/s724_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s724_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a last drop at the bottom, and she wants it.",
+  "file": "audio/s724_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s724_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she sticks her tongue in the bottle and sucks.",
+  "file": "audio/s724_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s724_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That pulls the air out, so now it's holding on to her.",
+  "file": "audio/s724_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s724_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her tongue swells up inside, and it turns purple.",
+  "file": "audio/s724_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s724_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom pulls, and only her head moves.",
+  "file": "audio/s724_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s724_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She calls nine-one-one herself, and they can't understand a word.",
+  "file": "audio/s724_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s724_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor slides a tiny tube in, blows in some air, and pop.",
+  "file": "audio/s724_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s724_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All week, she drinks her water from a bowl, right next to the dog.",
+  "file": "audio/s724_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

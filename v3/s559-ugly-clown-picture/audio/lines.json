@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s559_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl bought an ugly picture and woke up to the FBI. Here's why.",
+  "file": "audio/s559_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s559_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a sad clown at a yard sale, and it's four dollars.",
+  "file": "audio/s559_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s559_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hangs it over her bed and posts a picture of it.",
+  "file": "audio/s559_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s559_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, a piece of the clown's nose falls on her pillow.",
+  "file": "audio/s559_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s559_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And there's another painting under it.",
+  "file": "audio/s559_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s559_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody stole it from a museum and painted a clown on top to hide it.",
+  "file": "audio/s559_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s559_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An agent saw her post, and now they're in the hallway with white gloves.",
+  "file": "audio/s559_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s559_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They wrap up the painting like it's a baby.",
+  "file": "audio/s559_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s559_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The museum keeps the painting, and she gets to keep the nose.",
+  "file": "audio/s559_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

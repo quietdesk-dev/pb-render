@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s427_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl picked up a stick and needed an ambulance. Here's why.",
+  "file": "audio/s427_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s427_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom asks her to clean up the yard.",
+  "file": "audio/s427_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s427_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She grabs a pile of leaves and a thick brown stick.",
+  "file": "audio/s427_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s427_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The stick bends, and then it bites her.",
+  "file": "audio/s427_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s427_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a copperhead, a snake that looks like dead leaves.",
+  "file": "audio/s427_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s427_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her hand puffs up like a rubber glove, and then her arm does too.",
+  "file": "audio/s427_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s427_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom calls nine-one-one, and an ambulance flies over.",
+  "file": "audio/s427_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s427_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The hospital gives her medicine that fights the venom, and the swelling stops.",
+  "file": "audio/s427_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s427_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, her dog brings her a stick, and she's on top of the fridge.",
+  "file": "audio/s427_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

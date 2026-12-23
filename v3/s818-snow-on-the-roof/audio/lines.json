@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s818_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy didn't clean off his car and buried a cop. Here's what happened.",
+  "file": "audio/s818_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s818_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a foot of snow on his car, and he's late.",
+  "file": "audio/s818_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s818_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he wipes one little hole in the windshield, and he drives.",
+  "file": "audio/s818_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s818_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The heater warms up the roof, and the snow on it gets loose.",
+  "file": "audio/s818_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s818_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A police officer pulls him over, and he parks right behind him.",
+  "file": "audio/s818_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s818_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy hits the gas by mistake, and the car jumps.",
+  "file": "audio/s818_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s818_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All of the snow slides off, in one piece, backward.",
+  "file": "audio/s818_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s818_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's very quiet for a minute.",
+  "file": "audio/s818_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s818_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An arm comes out of the snow and hands him a ticket.",
+  "file": "audio/s818_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

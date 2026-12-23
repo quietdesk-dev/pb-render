@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s565_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl left out cookies for Santa, and a stranger came. Here's what happened.",
+  "file": "audio/s565_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s565_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, she hears somebody chewing by the tree.",
+  "file": "audio/s565_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s565_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She peeks around the corner and sees a big man with a sack.",
+  "file": "audio/s565_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s565_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tells her brother that he's real.",
+  "file": "audio/s565_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s565_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But the sack's full, and he's putting their TV in it.",
+  "file": "audio/s565_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s565_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He eats one cookie, then ten, then he builds their new bike.",
+  "file": "audio/s565_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s565_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he falls asleep on the couch, and grandma sits on him.",
+  "file": "audio/s565_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s565_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's still snoring when the police come.",
+  "file": "audio/s565_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s565_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Before he leaves, their dad asks how he got the wheels on.",
+  "file": "audio/s565_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s517_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went to a funeral, and the body got up. Here's why.",
+  "file": "audio/s517_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s517_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She finds a possum by the road, and it isn't moving.",
+  "file": "audio/s517_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s517_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Its tongue's hanging out, and it smells terrible.",
+  "file": "audio/s517_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s517_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She puts it in a shoebox with flowers, and the whole street comes.",
+  "file": "audio/s517_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s517_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother plays a sad song on his trumpet, and the mailman cries.",
+  "file": "audio/s517_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s517_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she looks out the window, and the lid opens by itself.",
+  "file": "audio/s517_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s517_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Scared possums pass out, and they can look dead for hours.",
+  "file": "audio/s517_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s517_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The mailman faints, and now there's a real body on the grass.",
+  "file": "audio/s517_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s517_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The possum eats the flowers and walks away.",
+  "file": "audio/s517_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

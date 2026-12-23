@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s526_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy called his teacher mom, and the whole school heard it. Here's what happened.",
+  "file": "audio/s526_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s526_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He raises his hand and says, Mom, can I go to the bathroom?",
+  "file": "audio/s526_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s526_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It happens because your brain keeps the names of your people in one drawer.",
+  "file": "audio/s526_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s526_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But this time, the school speaker's button is stuck on.",
+  "file": "audio/s526_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s526_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So it goes out to the gym, the cafeteria, and the buses.",
+  "file": "audio/s526_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s526_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can hear the laughing come down the hall like a wave.",
+  "file": "audio/s526_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s526_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His actual mom works in the front office, and she heard it too.",
+  "file": "audio/s526_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s526_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She walks into his class and folds her arms.",
+  "file": "audio/s526_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s526_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Mother's Day, that teacher gets four hundred cards.",
+  "file": "audio/s526_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

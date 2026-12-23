@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s485_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a sip of water, and something bit him. Here's what happened.",
+  "file": "audio/s485_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s485_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's two in the morning, and his mouth's dry.",
+  "file": "audio/s485_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s485_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's sharing a room with grandpa, and there's a glass by the bed.",
+  "file": "audio/s485_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s485_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes a big gulp in the dark, and something bites his lip.",
+  "file": "audio/s485_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s485_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He turns on the lamp. It's grandpa's false teeth.",
+  "file": "audio/s485_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s485_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He screams and throws the glass, and the teeth fly across the room.",
+  "file": "audio/s485_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s485_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog catches them and runs.",
+  "file": "audio/s485_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s485_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole family chases the dog down the stairs in their pajamas.",
+  "file": "audio/s485_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s485_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog stops at the door and smiles with grandpa's teeth.",
+  "file": "audio/s485_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

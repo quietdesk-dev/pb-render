@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s921_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat on the school bus and left in an ambulance. Here's why.",
+  "file": "audio/s921_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s921_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the best seat, because the driver can't see you.",
+  "file": "audio/s921_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s921_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then there's a speed bump, and the driver's late.",
+  "file": "audio/s921_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s921_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The front row goes up an inch, and somebody burps.",
+  "file": "audio/s921_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s921_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The back sits behind the wheels, so it kicks like a horse.",
+  "file": "audio/s921_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s921_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes straight up and meets the roof.",
+  "file": "audio/s921_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s921_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, his neck's not broken, just very angry.",
+  "file": "audio/s921_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s921_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wears a big white collar for two weeks and turns like a robot.",
+  "file": "audio/s921_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s921_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a dent in that roof shaped like his head, and first graders try it on.",
+  "file": "audio/s921_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

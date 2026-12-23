@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s845_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy did the laundry, and a whole wedding turned blue. Here's why.",
+  "file": "audio/s845_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s845_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his brother's big day, so he washes all the white shirts.",
+  "file": "audio/s845_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s845_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His own shirt goes in, too, with a pen in the pocket.",
+  "file": "audio/s845_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s845_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the dryer, the pen gets hot, and it pops.",
+  "file": "audio/s845_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s845_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ink spins around with eight shirts for forty minutes.",
+  "file": "audio/s845_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s845_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He opens the door, and everything has blue dots.",
+  "file": "audio/s845_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s845_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wedding starts in an hour, so everybody puts them on anyway.",
+  "file": "audio/s845_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s845_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The groom's blue, his dad's blue, and so are all the uncles.",
+  "file": "audio/s845_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s845_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bride looks at them, takes a blue pen, and draws dots on her dress.",
+  "file": "audio/s845_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s784_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl drank orange juice and ruined her sister's wedding. Here's why.",
+  "file": "audio/s784_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s784_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An hour before the wedding, she brushes her teeth.",
+  "file": "audio/s784_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s784_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she grabs a big glass of orange juice off a tray.",
+  "file": "audio/s784_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s784_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Toothpaste has soap in it, and it blocks the sweet taste.",
+  "file": "audio/s784_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s784_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So all she tastes is sour and bitter, and it's horrible.",
+  "file": "audio/s784_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s784_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Right then, her sister walks in and says, how do I look?",
+  "file": "audio/s784_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s784_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's no way to swallow it, so it goes on the dress.",
+  "file": "audio/s784_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s784_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They try soap, then salt, then they turn the dress around.",
+  "file": "audio/s784_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s784_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Down the aisle, the dog licks the back of the dress the whole way.",
+  "file": "audio/s784_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

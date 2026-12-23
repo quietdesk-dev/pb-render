@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s518_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl looked up for a second and lost the championship. Here's why.",
+  "file": "audio/s518_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s518_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's the goalie, and she hasn't let in one goal all year.",
+  "file": "audio/s518_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s518_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the last kick of the final game.",
+  "file": "audio/s518_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s518_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The clouds move, and the sun hits her right in the eyes.",
+  "file": "audio/s518_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s518_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For some people, bright light sets off a sneeze.",
+  "file": "audio/s518_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s518_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her nose goes up, her eyes shut, and her arms go stiff.",
+  "file": "audio/s518_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s518_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ball rolls past her so slowly that a snail could catch it.",
+  "file": "audio/s518_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s518_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the bus home, nobody says bless you.",
+  "file": "audio/s518_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s518_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The other team hangs up a giant photo of her in the middle of the sneeze.",
+  "file": "audio/s518_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s791_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy grabbed the wrong backpack, and the police showed up. Here's why.",
+  "file": "audio/s791_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s791_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every kid in his school has the same black one.",
+  "file": "audio/s791_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s791_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the store, he's hungry, so he looks for his four dollars.",
+  "file": "audio/s791_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s791_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He turns it over, and nine thousand dollars falls out.",
+  "file": "audio/s791_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s791_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says it isn't his, and that doesn't help.",
+  "file": "audio/s791_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s791_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the school band's trip money, and they're already on the bus.",
+  "file": "audio/s791_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s791_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he runs back to school with three police cars behind him.",
+  "file": "audio/s791_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s791_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He throws the bag in the bus window just in time.",
+  "file": "audio/s791_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s791_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the big show, the drummer plays with a ruler and a banana.",
+  "file": "audio/s791_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s747_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl kicked a little rock and got trapped on a mountain. Here's what happened.",
+  "file": "audio/s747_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s747_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's sitting on top of a mountain with a sandwich.",
+  "file": "audio/s747_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s747_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She kicks a rock the size of a potato.",
+  "file": "audio/s747_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s747_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The potato hits a rock the size of a microwave.",
+  "file": "audio/s747_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s747_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The microwave hits one the size of a car.",
+  "file": "audio/s747_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s747_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole side of the mountain starts to move.",
+  "file": "audio/s747_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s747_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Three goats watch it go by, and they look at her.",
+  "file": "audio/s747_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s747_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When the dust clears, the road's gone, and a helicopter has to come get her.",
+  "file": "audio/s747_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s747_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The last rock rolls into town and stops at the red light.",
+  "file": "audio/s747_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

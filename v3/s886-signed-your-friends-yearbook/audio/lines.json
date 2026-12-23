@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s886_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy signed a yearbook and had to run the whole town. Here's what happened.",
+  "file": "audio/s886_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s886_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the last day of school, and he signs everything people hand him.",
+  "file": "audio/s886_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s886_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Have a great summer, stay cool, have a great summer.",
+  "file": "audio/s886_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s886_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One of them is a clipboard, and it's from city hall.",
+  "file": "audio/s886_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s886_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a list of people who want to be mayor, and it's still empty.",
+  "file": "audio/s886_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s886_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody else signs up, so he wins, one to nothing.",
+  "file": "audio/s886_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s886_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First, he lowers the price of nachos.",
+  "file": "audio/s886_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s886_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a flood, two snowstorms, and a very angry lady about a tree.",
+  "file": "audio/s886_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s886_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "City hall shuts at two every day, because the mayor has gym.",
+  "file": "audio/s886_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

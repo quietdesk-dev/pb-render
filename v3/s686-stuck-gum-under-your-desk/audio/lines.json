@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s686_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hid gum under a desk and got trapped by it. Here's what happened.",
+  "file": "audio/s686_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s686_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He does it every day, and he scratches his name next to it.",
+  "file": "audio/s686_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s686_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grows up, and he gets a job as a teacher.",
+  "file": "audio/s686_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s686_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Same school, same room, same desks.",
+  "file": "audio/s686_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s686_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On his first day, his pen rolls under a desk, so he crawls after it.",
+  "file": "audio/s686_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s686_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hot in there, and the gum's soft.",
+  "file": "audio/s686_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s686_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tries to stand up, and the desk comes with him.",
+  "file": "audio/s686_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s686_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The janitor comes with scissors, and the kids get their phones out.",
+  "file": "audio/s686_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s686_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He writes himself a detention slip, and his mom has to sign it.",
+  "file": "audio/s686_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

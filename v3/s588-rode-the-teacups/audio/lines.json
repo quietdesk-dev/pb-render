@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s588_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy rode the teacups and got arrested. Here's why.",
+  "file": "audio/s588_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s588_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs the wheel and spins his cup as fast as it goes.",
+  "file": "audio/s588_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s588_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ride stops, but the fluid in his ears is still going around.",
+  "file": "audio/s588_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s588_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants to go left to the bathroom, and his legs go right.",
+  "file": "audio/s588_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s588_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes through a fence, a birthday party, and a marching band.",
+  "file": "audio/s588_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s588_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He salutes a trash can and says sorry to a tree.",
+  "file": "audio/s588_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s588_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Security thinks he's up to something, so they put him in cuffs.",
+  "file": "audio/s588_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s588_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They tell him to get in the police car.",
+  "file": "audio/s588_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s588_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He climbs into a popcorn cart and puts his seat belt on.",
+  "file": "audio/s588_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

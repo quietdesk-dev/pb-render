@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s654_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy fell asleep with candy and woke up covered. Here's what happened.",
+  "file": "audio/s654_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s654_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's eating gummy worms in bed, and he falls asleep.",
+  "file": "audio/s654_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s654_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Around midnight, an ant finds the worm on his pillow.",
+  "file": "audio/s654_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s654_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When an ant finds food, it leaves a smell all the way home.",
+  "file": "audio/s654_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s654_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the whole colony gets in line, and he's the road.",
+  "file": "audio/s654_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s654_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He dreams somebody's tickling him, and he giggles for an hour.",
+  "file": "audio/s654_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s654_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he opens his mouth to yawn, and he's awake.",
+  "file": "audio/s654_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s654_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps in the bath, and the ants just wait on the edge.",
+  "file": "audio/s654_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s654_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he comes back, the last ants in line are carrying his sock.",
+  "file": "audio/s654_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

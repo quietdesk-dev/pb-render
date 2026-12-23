@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s788_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went to his girlfriend's house, and his face disappeared. Here's why.",
+  "file": "audio/s788_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s788_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's got six cats, and he's allergic, and he doesn't want to be rude.",
+  "file": "audio/s788_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s788_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says they're beautiful, and then he sneezes on her mom.",
+  "file": "audio/s788_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s788_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the salad, his eyes are two little lines.",
+  "file": "audio/s788_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s788_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By dessert, nobody can find his nose.",
+  "file": "audio/s788_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s788_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets up to say goodbye, and he shakes hands with a lamp.",
+  "file": "audio/s788_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s788_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad drives him to the ER, and he thanks the wrong seat belt.",
+  "file": "audio/s788_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s788_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They give him a shot, and an hour later, his face comes back.",
+  "file": "audio/s788_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s788_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a cat in the pocket of his coat.",
+  "file": "audio/s788_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s792_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl dropped her phone at the zoo, and the police came. Here's why.",
+  "file": "audio/s792_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s792_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It falls right through the fence, and a monkey picks it up.",
+  "file": "audio/s792_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s792_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The monkey licks it, sits on it, and starts pushing buttons.",
+  "file": "audio/s792_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s792_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It calls nine-one-one, and then it hangs up.",
+  "file": "audio/s792_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s792_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police call back, and all they hear is screaming.",
+  "file": "audio/s792_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s792_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Six officers run into the zoo, and they look behind every bush.",
+  "file": "audio/s792_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s792_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The monkey sees them and hands the phone to its mom.",
+  "file": "audio/s792_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s792_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A zookeeper trades it for a banana.",
+  "file": "audio/s792_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s792_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets her phone back, with forty pictures of the inside of a monkey's nose.",
+  "file": "audio/s792_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

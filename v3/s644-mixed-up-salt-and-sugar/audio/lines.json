@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s644_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy baked cookies, and his whole class ran for water. Here's why.",
+  "file": "audio/s644_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s644_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are two white jars in his kitchen, and there's no label on them.",
+  "file": "audio/s644_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s644_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The recipe says two cups of sugar, so he grabs the one on the left.",
+  "file": "audio/s644_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s644_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's salt.",
+  "file": "audio/s644_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s644_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He doesn't try one. He says he's saving them all for his friends.",
+  "file": "audio/s644_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s644_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody takes a bite at the exact same second.",
+  "file": "audio/s644_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s644_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher drinks the water out of the flower vase.",
+  "file": "audio/s644_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s644_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a single water fountain, and the line goes around the school.",
+  "file": "audio/s644_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s644_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher grades his next test with a gallon of water on her desk.",
+  "file": "audio/s644_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

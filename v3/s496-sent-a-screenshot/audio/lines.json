@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s496_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a screenshot and almost lost her best friend. Here's what happened.",
+  "file": "audio/s496_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s496_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a chat where she calls her best friend's haircut a wet mop.",
+  "file": "audio/s496_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s496_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She means to send it to her cousin, but she sends it to her best friend.",
+  "file": "audio/s496_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s496_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friend's asleep, so there's still time.",
+  "file": "audio/s496_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s496_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, she runs four blocks in her slippers.",
+  "file": "audio/s496_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s496_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She climbs up the drainpipe and squeezes in the window.",
+  "file": "audio/s496_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s496_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets stuck halfway, with her head in and her legs out.",
+  "file": "audio/s496_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s496_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She reaches for the phone, and the flash goes off.",
+  "file": "audio/s496_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s496_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now that photo's on her friend's birthday cake, upside down in the window.",
+  "file": "audio/s496_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

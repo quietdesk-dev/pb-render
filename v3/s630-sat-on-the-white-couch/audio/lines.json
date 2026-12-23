@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s630_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl sat on a white couch and lost her whole family. Here's why.",
+  "file": "audio/s630_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s630_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma kept plastic on that couch for thirty years.",
+  "file": "audio/s630_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s630_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Today, she takes it off slowly, with both hands.",
+  "file": "audio/s630_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s630_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl's wearing brand new dark jeans, and she sits down first.",
+  "file": "audio/s630_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s630_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her jeans are so new that the blue's still coming off.",
+  "file": "audio/s630_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s630_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She stands up, and there are two perfect blue circles.",
+  "file": "audio/s630_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s630_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She flips the cushion over fast and drops her chocolate on it.",
+  "file": "audio/s630_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s630_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma points at the door. The whole family points at the door.",
+  "file": "audio/s630_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s630_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By Christmas, there's a rope around the couch and a sign with her face on it.",
+  "file": "audio/s630_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
