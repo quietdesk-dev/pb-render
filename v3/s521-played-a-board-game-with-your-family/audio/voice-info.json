@@ -1,0 +1,18 @@
+{
+ "stub": "s521-played-a-board-game-with-your-family",
+ "mode": "plain",
+ "phonemes": 577,
+ "batches": [
+  [
+   288,
+   288
+  ]
+ ],
+ "take_s": 30.897,
+ "words": 97,
+ "words_per_s": 3.14,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.345,
+ "problems": []
+}
