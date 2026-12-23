@@ -1,0 +1,672 @@
+{
+ "s546_001": {
+  "start": 0.0,
+  "end": 4.745,
+  "onsets": [],
+  "text": "This guy fell asleep at camp and woke up surrounded by fish. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "fell",
+    0.601,
+    0.776
+   ],
+   [
+    "asleep",
+    0.826,
+    1.151
+   ],
+   [
+    "at",
+    1.176,
+    1.276
+   ],
+   [
+    "camp",
+    1.351,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "woke",
+    1.801,
+    2.001
+   ],
+   [
+    "up",
+    2.026,
+    2.176
+   ],
+   [
+    "surrounded",
+    2.226,
+    2.701
+   ],
+   [
+    "by",
+    2.751,
+    2.901
+   ],
+   [
+    "fish.",
+    2.976,
+    3.32
+   ],
+   [
+    "Here's",
+    3.726,
+    3.976
+   ],
+   [
+    "what",
+    4.026,
+    4.151
+   ],
+   [
+    "happened.",
+    4.201,
+    4.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s546_002": {
+  "start": 4.745,
+  "end": 7.375,
+  "onsets": [],
+  "text": "He falls asleep first, and he sleeps like a rock.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.976,
+    5.051
+   ],
+   [
+    "falls",
+    5.101,
+    5.326
+   ],
+   [
+    "asleep",
+    5.351,
+    5.701
+   ],
+   [
+    "first,",
+    5.776,
+    6.101
+   ],
+   [
+    "and",
+    6.151,
+    6.226
+   ],
+   [
+    "he",
+    6.251,
+    6.326
+   ],
+   [
+    "sleeps",
+    6.401,
+    6.726
+   ],
+   [
+    "like",
+    6.751,
+    6.876
+   ],
+   [
+    "a",
+    6.901,
+    6.951
+   ],
+   [
+    "rock.",
+    7.026,
+    7.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s546_003": {
+  "start": 7.375,
+  "end": 10.705,
+  "onsets": [],
+  "text": "So his friends pick up the whole mattress and carry it to the lake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.751,
+    7.851
+   ],
+   [
+    "his",
+    7.876,
+    8.001
+   ],
+   [
+    "friends",
+    8.076,
+    8.39
+   ],
+   [
+    "pick",
+    8.451,
+    8.576
+   ],
+   [
+    "up",
+    8.601,
+    8.751
+   ],
+   [
+    "the",
+    8.776,
+    8.826
+   ],
+   [
+    "whole",
+    8.876,
+    9.101
+   ],
+   [
+    "mattress",
+    9.151,
+    9.626
+   ],
+   [
+    "and",
+    9.676,
+    9.751
+   ],
+   [
+    "carry",
+    9.826,
+    10.076
+   ],
+   [
+    "it",
+    10.101,
+    10.176
+   ],
+   [
+    "to",
+    10.226,
+    10.276
+   ],
+   [
+    "the",
+    10.326,
+    10.376
+   ],
+   [
+    "lake.",
+    10.426,
+    10.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s546_004": {
+  "start": 10.705,
+  "end": 14.585,
+  "onsets": [],
+  "text": "They leave it floating by the shore and wait for him to roll over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    11.076,
+    11.226
+   ],
+   [
+    "leave",
+    11.276,
+    11.451
+   ],
+   [
+    "it",
+    11.476,
+    11.576
+   ],
+   [
+    "floating",
+    11.651,
+    11.951
+   ],
+   [
+    "by",
+    12.001,
+    12.126
+   ],
+   [
+    "the",
+    12.151,
+    12.226
+   ],
+   [
+    "shore",
+    12.326,
+    12.651
+   ],
+   [
+    "and",
+    12.701,
+    12.776
+   ],
+   [
+    "wait",
+    12.826,
+    13.051
+   ],
+   [
+    "for",
+    13.101,
+    13.201
+   ],
+   [
+    "him",
+    13.251,
+    13.426
+   ],
+   [
+    "to",
+    13.476,
+    13.551
+   ],
+   [
+    "roll",
+    13.601,
+    13.826
+   ],
+   [
+    "over.",
+    13.851,
+    14.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s546_005": {
+  "start": 14.585,
+  "end": 17.125,
+  "onsets": [],
+  "text": "They wait so long that they fall asleep.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    14.842,
+    14.967
+   ],
+   [
+    "wait",
+    15.017,
+    15.242
+   ],
+   [
+    "so",
+    15.317,
+    15.517
+   ],
+   [
+    "long",
+    15.592,
+    15.917
+   ],
+   [
+    "that",
+    15.967,
+    16.042
+   ],
+   [
+    "they",
+    16.092,
+    16.217
+   ],
+   [
+    "fall",
+    16.292,
+    16.517
+   ],
+   [
+    "asleep.",
+    16.567,
+    17.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s546_006": {
+  "start": 17.125,
+  "end": 19.825,
+  "onsets": [],
+  "text": "Then the wind comes up and takes him out to the middle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    17.392,
+    17.542
+   ],
+   [
+    "the",
+    17.592,
+    17.667
+   ],
+   [
+    "wind",
+    17.742,
+    18.01
+   ],
+   [
+    "comes",
+    18.067,
+    18.317
+   ],
+   [
+    "up",
+    18.367,
+    18.542
+   ],
+   [
+    "and",
+    18.567,
+    18.642
+   ],
+   [
+    "takes",
+    18.692,
+    18.917
+   ],
+   [
+    "him",
+    18.942,
+    19.042
+   ],
+   [
+    "out",
+    19.067,
+    19.242
+   ],
+   [
+    "to",
+    19.292,
+    19.342
+   ],
+   [
+    "the",
+    19.367,
+    19.417
+   ],
+   [
+    "middle.",
+    19.467,
+    19.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s546_007": {
+  "start": 19.825,
+  "end": 22.785,
+  "onsets": [],
+  "text": "At sunrise, he turns over, and there's nothing there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.167,
+    20.267
+   ],
+   [
+    "sunrise,",
+    20.342,
+    20.892
+   ],
+   [
+    "he",
+    20.942,
+    21.017
+   ],
+   [
+    "turns",
+    21.067,
+    21.367
+   ],
+   [
+    "over,",
+    21.417,
+    21.717
+   ],
+   [
+    "and",
+    21.792,
+    21.867
+   ],
+   [
+    "there's",
+    21.892,
+    22.067
+   ],
+   [
+    "nothing",
+    22.142,
+    22.467
+   ],
+   [
+    "there.",
+    22.517,
+    22.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s546_008": {
+  "start": 22.785,
+  "end": 26.215,
+  "onsets": [],
+  "text": "He comes up with a fish in his pajamas and climbs back on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.117,
+    23.192
+   ],
+   [
+    "comes",
+    23.242,
+    23.442
+   ],
+   [
+    "up",
+    23.467,
+    23.592
+   ],
+   [
+    "with",
+    23.617,
+    23.717
+   ],
+   [
+    "a",
+    23.742,
+    23.792
+   ],
+   [
+    "fish",
+    23.892,
+    24.142
+   ],
+   [
+    "in",
+    24.167,
+    24.217
+   ],
+   [
+    "his",
+    24.242,
+    24.35
+   ],
+   [
+    "pajamas",
+    24.417,
+    25.067
+   ],
+   [
+    "and",
+    25.117,
+    25.192
+   ],
+   [
+    "climbs",
+    25.242,
+    25.58
+   ],
+   [
+    "back",
+    25.642,
+    25.867
+   ],
+   [
+    "on.",
+    25.917,
+    26.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s546_009": {
+  "start": 26.215,
+  "end": 29.32,
+  "onsets": [],
+  "text": "Now there's a duck on his stomach, and she's laid an egg.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.617,
+    26.892
+   ],
+   [
+    "there's",
+    26.942,
+    27.092
+   ],
+   [
+    "a",
+    27.142,
+    27.192
+   ],
+   [
+    "duck",
+    27.267,
+    27.517
+   ],
+   [
+    "on",
+    27.542,
+    27.617
+   ],
+   [
+    "his",
+    27.642,
+    27.717
+   ],
+   [
+    "stomach,",
+    27.767,
+    28.167
+   ],
+   [
+    "and",
+    28.242,
+    28.317
+   ],
+   [
+    "she's",
+    28.367,
+    28.517
+   ],
+   [
+    "laid",
+    28.567,
+    28.767
+   ],
+   [
+    "an",
+    28.792,
+    28.867
+   ],
+   [
+    "egg.",
+    28.942,
+    29.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

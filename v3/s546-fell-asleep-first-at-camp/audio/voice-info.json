@@ -1,0 +1,18 @@
+{
+ "stub": "s546-fell-asleep-first-at-camp",
+ "mode": "plain",
+ "phonemes": 559,
+ "batches": [
+  [
+   282,
+   276
+  ]
+ ],
+ "take_s": 29.617,
+ "words": 107,
+ "words_per_s": 3.61,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.554,
+ "problems": []
+}
