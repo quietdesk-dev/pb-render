@@ -1,0 +1,627 @@
+{
+ "s468_001": {
+  "start": 0.0,
+  "end": 3.585,
+  "onsets": [],
+  "text": "This guy held in a burp and left in an ambulance. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.301,
+    0.576
+   ],
+   [
+    "held",
+    0.626,
+    0.851
+   ],
+   [
+    "in",
+    0.876,
+    0.926
+   ],
+   [
+    "a",
+    0.951,
+    1.001
+   ],
+   [
+    "burp",
+    1.076,
+    1.376
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "left",
+    1.526,
+    1.726
+   ],
+   [
+    "in",
+    1.751,
+    1.801
+   ],
+   [
+    "an",
+    1.826,
+    1.876
+   ],
+   [
+    "ambulance.",
+    1.926,
+    2.53
+   ],
+   [
+    "Here's",
+    2.801,
+    3.051
+   ],
+   [
+    "why.",
+    3.126,
+    3.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s468_002": {
+  "start": 3.585,
+  "end": 7.115,
+  "onsets": [],
+  "text": "He's meeting his girlfriend's parents, and he chugs two sodas.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.851,
+    4.001
+   ],
+   [
+    "meeting",
+    4.076,
+    4.351
+   ],
+   [
+    "his",
+    4.376,
+    4.501
+   ],
+   [
+    "girlfriend's",
+    4.551,
+    5.01
+   ],
+   [
+    "parents,",
+    5.101,
+    5.476
+   ],
+   [
+    "and",
+    5.526,
+    5.601
+   ],
+   [
+    "he",
+    5.626,
+    5.701
+   ],
+   [
+    "chugs",
+    5.751,
+    6.07
+   ],
+   [
+    "two",
+    6.151,
+    6.326
+   ],
+   [
+    "sodas.",
+    6.401,
+    6.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s468_003": {
+  "start": 7.115,
+  "end": 10.455,
+  "onsets": [],
+  "text": "Her dad's telling a sad story when a giant burp comes up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    7.176,
+    7.276
+   ],
+   [
+    "dad's",
+    7.351,
+    7.7
+   ],
+   [
+    "telling",
+    7.776,
+    8.076
+   ],
+   [
+    "a",
+    8.126,
+    8.176
+   ],
+   [
+    "sad",
+    8.251,
+    8.551
+   ],
+   [
+    "story",
+    8.601,
+    9.001
+   ],
+   [
+    "when",
+    9.051,
+    9.126
+   ],
+   [
+    "a",
+    9.151,
+    9.176
+   ],
+   [
+    "giant",
+    9.226,
+    9.601
+   ],
+   [
+    "burp",
+    9.651,
+    9.87
+   ],
+   [
+    "comes",
+    9.926,
+    10.151
+   ],
+   [
+    "up.",
+    10.201,
+    10.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s468_004": {
+  "start": 10.455,
+  "end": 13.475,
+  "onsets": [],
+  "text": "He holds it in, and it hurts like a heart attack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.776,
+    10.851
+   ],
+   [
+    "holds",
+    10.901,
+    11.201
+   ],
+   [
+    "it",
+    11.226,
+    11.276
+   ],
+   [
+    "in,",
+    11.326,
+    11.551
+   ],
+   [
+    "and",
+    11.626,
+    11.701
+   ],
+   [
+    "it",
+    11.726,
+    11.776
+   ],
+   [
+    "hurts",
+    11.851,
+    12.126
+   ],
+   [
+    "like",
+    12.151,
+    12.276
+   ],
+   [
+    "a",
+    12.301,
+    12.326
+   ],
+   [
+    "heart",
+    12.376,
+    12.551
+   ],
+   [
+    "attack.",
+    12.601,
+    12.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s468_005": {
+  "start": 13.475,
+  "end": 17.005,
+  "onsets": [],
+  "text": "He grabs his chest and takes the whole tablecloth down with him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.75,
+    13.825
+   ],
+   [
+    "grabs",
+    13.875,
+    14.2
+   ],
+   [
+    "his",
+    14.225,
+    14.35
+   ],
+   [
+    "chest",
+    14.4,
+    14.75
+   ],
+   [
+    "and",
+    14.775,
+    14.85
+   ],
+   [
+    "takes",
+    14.9,
+    15.15
+   ],
+   [
+    "the",
+    15.2,
+    15.25
+   ],
+   [
+    "whole",
+    15.3,
+    15.54
+   ],
+   [
+    "tablecloth",
+    15.625,
+    16.28
+   ],
+   [
+    "down",
+    16.35,
+    16.625
+   ],
+   [
+    "with",
+    16.65,
+    16.75
+   ],
+   [
+    "him.",
+    16.775,
+    16.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s468_006": {
+  "start": 17.005,
+  "end": 20.475,
+  "onsets": [],
+  "text": "In the ambulance, they hook him up, and his heart looks perfect.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    17.375,
+    17.475
+   ],
+   [
+    "the",
+    17.475,
+    17.525
+   ],
+   [
+    "ambulance,",
+    17.65,
+    18.175
+   ],
+   [
+    "they",
+    18.225,
+    18.325
+   ],
+   [
+    "hook",
+    18.375,
+    18.525
+   ],
+   [
+    "him",
+    18.55,
+    18.675
+   ],
+   [
+    "up,",
+    18.725,
+    18.925
+   ],
+   [
+    "and",
+    18.975,
+    19.05
+   ],
+   [
+    "his",
+    19.075,
+    19.2
+   ],
+   [
+    "heart",
+    19.25,
+    19.525
+   ],
+   [
+    "looks",
+    19.575,
+    19.76
+   ],
+   [
+    "perfect.",
+    19.85,
+    20.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s468_007": {
+  "start": 20.475,
+  "end": 22.765,
+  "onsets": [],
+  "text": "Then the ambulance hits a speed bump.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    20.8,
+    20.95
+   ],
+   [
+    "the",
+    20.975,
+    21.05
+   ],
+   [
+    "ambulance",
+    21.125,
+    21.625
+   ],
+   [
+    "hits",
+    21.675,
+    21.9
+   ],
+   [
+    "a",
+    21.925,
+    21.95
+   ],
+   [
+    "speed",
+    22.025,
+    22.375
+   ],
+   [
+    "bump.",
+    22.425,
+    22.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s468_008": {
+  "start": 22.765,
+  "end": 25.535,
+  "onsets": [],
+  "text": "The burp's so loud that other cars pull over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.05,
+    23.1
+   ],
+   [
+    "burp's",
+    23.15,
+    23.4
+   ],
+   [
+    "so",
+    23.475,
+    23.65
+   ],
+   [
+    "loud",
+    23.725,
+    24.1
+   ],
+   [
+    "that",
+    24.15,
+    24.225
+   ],
+   [
+    "other",
+    24.275,
+    24.47
+   ],
+   [
+    "cars",
+    24.525,
+    24.84
+   ],
+   [
+    "pull",
+    24.9,
+    25.1
+   ],
+   [
+    "over.",
+    25.125,
+    25.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s468_009": {
+  "start": 25.535,
+  "end": 28.85,
+  "onsets": [],
+  "text": "The driver rolls down his window and sticks his whole head out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.8,
+    25.85
+   ],
+   [
+    "driver",
+    25.9,
+    26.275
+   ],
+   [
+    "rolls",
+    26.35,
+    26.65
+   ],
+   [
+    "down",
+    26.7,
+    26.875
+   ],
+   [
+    "his",
+    26.9,
+    27.025
+   ],
+   [
+    "window",
+    27.075,
+    27.45
+   ],
+   [
+    "and",
+    27.5,
+    27.575
+   ],
+   [
+    "sticks",
+    27.625,
+    27.85
+   ],
+   [
+    "his",
+    27.875,
+    28.0
+   ],
+   [
+    "whole",
+    28.05,
+    28.3
+   ],
+   [
+    "head",
+    28.35,
+    28.5
+   ],
+   [
+    "out.",
+    28.55,
+    28.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
