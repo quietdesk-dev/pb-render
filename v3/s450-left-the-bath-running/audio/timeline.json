@@ -1,0 +1,657 @@
+{
+ "s450_001": {
+  "start": 0.0,
+  "end": 4.305,
+  "onsets": [],
+  "text": "This guy ran a bath and ended up in his neighbor's apartment. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ran",
+    0.576,
+    0.776
+   ],
+   [
+    "a",
+    0.801,
+    0.851
+   ],
+   [
+    "bath",
+    0.926,
+    1.251
+   ],
+   [
+    "and",
+    1.276,
+    1.351
+   ],
+   [
+    "ended",
+    1.401,
+    1.651
+   ],
+   [
+    "up",
+    1.676,
+    1.826
+   ],
+   [
+    "in",
+    1.851,
+    1.901
+   ],
+   [
+    "his",
+    1.926,
+    2.051
+   ],
+   [
+    "neighbor's",
+    2.101,
+    2.476
+   ],
+   [
+    "apartment.",
+    2.526,
+    2.99
+   ],
+   [
+    "Here's",
+    3.326,
+    3.551
+   ],
+   [
+    "what",
+    3.601,
+    3.726
+   ],
+   [
+    "happened.",
+    3.776,
+    4.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s450_002": {
+  "start": 4.305,
+  "end": 7.505,
+  "onsets": [],
+  "text": "He turns on the water, and his phone rings in the kitchen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.601,
+    4.676
+   ],
+   [
+    "turns",
+    4.751,
+    5.126
+   ],
+   [
+    "on",
+    5.201,
+    5.301
+   ],
+   [
+    "the",
+    5.301,
+    5.376
+   ],
+   [
+    "water,",
+    5.451,
+    5.751
+   ],
+   [
+    "and",
+    5.801,
+    5.876
+   ],
+   [
+    "his",
+    5.901,
+    6.051
+   ],
+   [
+    "phone",
+    6.126,
+    6.476
+   ],
+   [
+    "rings",
+    6.551,
+    6.826
+   ],
+   [
+    "in",
+    6.851,
+    6.951
+   ],
+   [
+    "the",
+    6.951,
+    7.001
+   ],
+   [
+    "kitchen.",
+    7.051,
+    7.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s450_003": {
+  "start": 7.505,
+  "end": 10.175,
+  "onsets": [],
+  "text": "It's his best friend, and they talk for an hour.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    7.876,
+    7.976
+   ],
+   [
+    "his",
+    8.001,
+    8.126
+   ],
+   [
+    "best",
+    8.201,
+    8.451
+   ],
+   [
+    "friend,",
+    8.526,
+    8.876
+   ],
+   [
+    "and",
+    8.926,
+    9.001
+   ],
+   [
+    "they",
+    9.026,
+    9.15
+   ],
+   [
+    "talk",
+    9.226,
+    9.501
+   ],
+   [
+    "for",
+    9.551,
+    9.651
+   ],
+   [
+    "an",
+    9.701,
+    9.751
+   ],
+   [
+    "hour.",
+    9.826,
+    10.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s450_004": {
+  "start": 10.175,
+  "end": 13.395,
+  "onsets": [],
+  "text": "The tub runs over, and water soaks into the old floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.526,
+    10.576
+   ],
+   [
+    "tub",
+    10.651,
+    10.876
+   ],
+   [
+    "runs",
+    10.926,
+    11.176
+   ],
+   [
+    "over,",
+    11.226,
+    11.501
+   ],
+   [
+    "and",
+    11.576,
+    11.651
+   ],
+   [
+    "water",
+    11.726,
+    12.026
+   ],
+   [
+    "soaks",
+    12.126,
+    12.451
+   ],
+   [
+    "into",
+    12.476,
+    12.626
+   ],
+   [
+    "the",
+    12.651,
+    12.726
+   ],
+   [
+    "old",
+    12.776,
+    13.001
+   ],
+   [
+    "floor.",
+    13.076,
+    13.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s450_005": {
+  "start": 13.395,
+  "end": 16.585,
+  "onsets": [],
+  "text": "A tub that full can weigh over three hundred pounds.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    13.751,
+    13.801
+   ],
+   [
+    "tub",
+    13.851,
+    14.051
+   ],
+   [
+    "that",
+    14.101,
+    14.251
+   ],
+   [
+    "full",
+    14.326,
+    14.576
+   ],
+   [
+    "can",
+    14.626,
+    14.776
+   ],
+   [
+    "weigh",
+    14.826,
+    15.026
+   ],
+   [
+    "over",
+    15.051,
+    15.251
+   ],
+   [
+    "three",
+    15.351,
+    15.526
+   ],
+   [
+    "hundred",
+    15.576,
+    15.84
+   ],
+   [
+    "pounds.",
+    15.901,
+    16.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s450_006": {
+  "start": 16.585,
+  "end": 19.195,
+  "onsets": [],
+  "text": "He runs back and climbs in to pull the plug.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.869,
+    16.944
+   ],
+   [
+    "runs",
+    16.994,
+    17.244
+   ],
+   [
+    "back",
+    17.294,
+    17.569
+   ],
+   [
+    "and",
+    17.594,
+    17.669
+   ],
+   [
+    "climbs",
+    17.719,
+    18.094
+   ],
+   [
+    "in",
+    18.169,
+    18.294
+   ],
+   [
+    "to",
+    18.344,
+    18.394
+   ],
+   [
+    "pull",
+    18.444,
+    18.644
+   ],
+   [
+    "the",
+    18.669,
+    18.719
+   ],
+   [
+    "plug.",
+    18.794,
+    19.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s450_007": {
+  "start": 19.195,
+  "end": 22.485,
+  "onsets": [],
+  "text": "The floor cracks, and he drops straight down, tub and all.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.494,
+    19.544
+   ],
+   [
+    "floor",
+    19.619,
+    19.9
+   ],
+   [
+    "cracks,",
+    19.994,
+    20.369
+   ],
+   [
+    "and",
+    20.419,
+    20.494
+   ],
+   [
+    "he",
+    20.519,
+    20.594
+   ],
+   [
+    "drops",
+    20.644,
+    20.944
+   ],
+   [
+    "straight",
+    21.019,
+    21.344
+   ],
+   [
+    "down,",
+    21.394,
+    21.744
+   ],
+   [
+    "tub",
+    21.819,
+    22.069
+   ],
+   [
+    "and",
+    22.119,
+    22.194
+   ],
+   [
+    "all.",
+    22.244,
+    22.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s450_008": {
+  "start": 22.485,
+  "end": 26.855,
+  "onsets": [],
+  "text": "The tub lands on the couch downstairs. His neighbor's playing a video game.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.894,
+    22.944
+   ],
+   [
+    "tub",
+    23.019,
+    23.219
+   ],
+   [
+    "lands",
+    23.269,
+    23.544
+   ],
+   [
+    "on",
+    23.619,
+    23.719
+   ],
+   [
+    "the",
+    23.719,
+    23.769
+   ],
+   [
+    "couch",
+    23.819,
+    24.11
+   ],
+   [
+    "downstairs.",
+    24.169,
+    24.91
+   ],
+   [
+    "His",
+    25.169,
+    25.294
+   ],
+   [
+    "neighbor's",
+    25.344,
+    25.73
+   ],
+   [
+    "playing",
+    25.794,
+    26.069
+   ],
+   [
+    "a",
+    26.069,
+    26.169
+   ],
+   [
+    "video",
+    26.169,
+    26.444
+   ],
+   [
+    "game.",
+    26.494,
+    26.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s450_009": {
+  "start": 26.855,
+  "end": 30.07,
+  "onsets": [],
+  "text": "The neighbor hands him the other controller, and they finish the game.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.144,
+    27.194
+   ],
+   [
+    "neighbor",
+    27.244,
+    27.519
+   ],
+   [
+    "hands",
+    27.569,
+    27.819
+   ],
+   [
+    "him",
+    27.844,
+    27.969
+   ],
+   [
+    "the",
+    27.994,
+    28.069
+   ],
+   [
+    "other",
+    28.119,
+    28.29
+   ],
+   [
+    "controller,",
+    28.344,
+    28.919
+   ],
+   [
+    "and",
+    28.994,
+    29.069
+   ],
+   [
+    "they",
+    29.094,
+    29.194
+   ],
+   [
+    "finish",
+    29.269,
+    29.494
+   ],
+   [
+    "the",
+    29.544,
+    29.594
+   ],
+   [
+    "game.",
+    29.644,
+    29.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

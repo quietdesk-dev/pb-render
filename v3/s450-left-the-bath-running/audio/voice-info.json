@@ -1,0 +1,18 @@
+{
+ "stub": "s450-left-the-bath-running",
+ "mode": "plain",
+ "phonemes": 560,
+ "batches": [
+  [
+   305,
+   254
+  ]
+ ],
+ "take_s": 30.385,
+ "words": 104,
+ "words_per_s": 3.42,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.572,
+ "problems": []
+}
