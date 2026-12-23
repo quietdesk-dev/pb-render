@@ -1,0 +1,657 @@
+{
+ "s570_001": {
+  "start": 0.0,
+  "end": 3.865,
+  "onsets": [],
+  "text": "This guy changed a light bulb and couldn't put on a shoe. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "changed",
+    0.551,
+    0.901
+   ],
+   [
+    "a",
+    0.926,
+    0.976
+   ],
+   [
+    "light",
+    1.026,
+    1.251
+   ],
+   [
+    "bulb",
+    1.301,
+    1.551
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "couldn't",
+    1.701,
+    1.876
+   ],
+   [
+    "put",
+    1.926,
+    2.026
+   ],
+   [
+    "on",
+    2.051,
+    2.151
+   ],
+   [
+    "a",
+    2.176,
+    2.226
+   ],
+   [
+    "shoe.",
+    2.326,
+    2.63
+   ],
+   [
+    "Here's",
+    2.851,
+    3.101
+   ],
+   [
+    "what",
+    3.151,
+    3.276
+   ],
+   [
+    "happened.",
+    3.326,
+    3.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s570_002": {
+  "start": 3.865,
+  "end": 7.525,
+  "onsets": [],
+  "text": "He can't find the ladder, so he stands on the toilet in wet socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.176,
+    4.251
+   ],
+   [
+    "can't",
+    4.301,
+    4.476
+   ],
+   [
+    "find",
+    4.526,
+    4.751
+   ],
+   [
+    "the",
+    4.776,
+    4.826
+   ],
+   [
+    "ladder,",
+    4.876,
+    5.201
+   ],
+   [
+    "so",
+    5.276,
+    5.376
+   ],
+   [
+    "he",
+    5.401,
+    5.476
+   ],
+   [
+    "stands",
+    5.526,
+    5.851
+   ],
+   [
+    "on",
+    5.901,
+    6.001
+   ],
+   [
+    "the",
+    6.001,
+    6.051
+   ],
+   [
+    "toilet",
+    6.126,
+    6.501
+   ],
+   [
+    "in",
+    6.551,
+    6.651
+   ],
+   [
+    "wet",
+    6.701,
+    6.876
+   ],
+   [
+    "socks.",
+    6.951,
+    7.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s570_003": {
+  "start": 7.525,
+  "end": 10.665,
+  "onsets": [],
+  "text": "He reaches up, he slips, and one foot goes down the toilet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.826,
+    7.901
+   ],
+   [
+    "reaches",
+    7.951,
+    8.301
+   ],
+   [
+    "up,",
+    8.351,
+    8.501
+   ],
+   [
+    "he",
+    8.551,
+    8.626
+   ],
+   [
+    "slips,",
+    8.701,
+    9.076
+   ],
+   [
+    "and",
+    9.151,
+    9.226
+   ],
+   [
+    "one",
+    9.276,
+    9.451
+   ],
+   [
+    "foot",
+    9.526,
+    9.701
+   ],
+   [
+    "goes",
+    9.751,
+    9.951
+   ],
+   [
+    "down",
+    10.001,
+    10.176
+   ],
+   [
+    "the",
+    10.201,
+    10.251
+   ],
+   [
+    "toilet.",
+    10.301,
+    10.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s570_004": {
+  "start": 10.665,
+  "end": 13.385,
+  "onsets": [],
+  "text": "It goes around the bend, and it stays there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    11.026,
+    11.101
+   ],
+   [
+    "goes",
+    11.151,
+    11.401
+   ],
+   [
+    "around",
+    11.451,
+    11.676
+   ],
+   [
+    "the",
+    11.701,
+    11.751
+   ],
+   [
+    "bend,",
+    11.801,
+    12.101
+   ],
+   [
+    "and",
+    12.151,
+    12.226
+   ],
+   [
+    "it",
+    12.251,
+    12.301
+   ],
+   [
+    "stays",
+    12.351,
+    12.701
+   ],
+   [
+    "there.",
+    12.751,
+    12.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s570_005": {
+  "start": 13.385,
+  "end": 16.635,
+  "onsets": [],
+  "text": "He pulls, his mom pulls, and the neighbor pulls his mom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.669,
+    13.744
+   ],
+   [
+    "pulls,",
+    13.819,
+    14.194
+   ],
+   [
+    "his",
+    14.244,
+    14.369
+   ],
+   [
+    "mom",
+    14.444,
+    14.719
+   ],
+   [
+    "pulls,",
+    14.794,
+    15.194
+   ],
+   [
+    "and",
+    15.244,
+    15.319
+   ],
+   [
+    "the",
+    15.344,
+    15.394
+   ],
+   [
+    "neighbor",
+    15.444,
+    15.744
+   ],
+   [
+    "pulls",
+    15.819,
+    16.069
+   ],
+   [
+    "his",
+    16.094,
+    16.219
+   ],
+   [
+    "mom.",
+    16.294,
+    16.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s570_006": {
+  "start": 16.635,
+  "end": 19.845,
+  "onsets": [],
+  "text": "His foot swells up, and now it really won't move.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.044,
+    17.169
+   ],
+   [
+    "foot",
+    17.244,
+    17.419
+   ],
+   [
+    "swells",
+    17.494,
+    17.819
+   ],
+   [
+    "up,",
+    17.869,
+    18.069
+   ],
+   [
+    "and",
+    18.144,
+    18.219
+   ],
+   [
+    "now",
+    18.269,
+    18.544
+   ],
+   [
+    "it",
+    18.594,
+    18.694
+   ],
+   [
+    "really",
+    18.769,
+    19.044
+   ],
+   [
+    "won't",
+    19.094,
+    19.319
+   ],
+   [
+    "move.",
+    19.369,
+    19.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s570_007": {
+  "start": 19.845,
+  "end": 23.435,
+  "onsets": [],
+  "text": "The plumber scratches his head and takes the whole toilet off the floor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.219,
+    20.269
+   ],
+   [
+    "plumber",
+    20.319,
+    20.619
+   ],
+   [
+    "scratches",
+    20.694,
+    21.119
+   ],
+   [
+    "his",
+    21.144,
+    21.269
+   ],
+   [
+    "head",
+    21.319,
+    21.494
+   ],
+   [
+    "and",
+    21.519,
+    21.594
+   ],
+   [
+    "takes",
+    21.644,
+    21.894
+   ],
+   [
+    "the",
+    21.944,
+    21.994
+   ],
+   [
+    "whole",
+    22.044,
+    22.28
+   ],
+   [
+    "toilet",
+    22.369,
+    22.744
+   ],
+   [
+    "off",
+    22.794,
+    22.944
+   ],
+   [
+    "the",
+    22.969,
+    23.019
+   ],
+   [
+    "floor.",
+    23.094,
+    23.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s570_008": {
+  "start": 23.435,
+  "end": 25.525,
+  "onsets": [],
+  "text": "They carry him out to the car with it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    23.719,
+    23.819
+   ],
+   [
+    "carry",
+    23.869,
+    24.094
+   ],
+   [
+    "him",
+    24.119,
+    24.219
+   ],
+   [
+    "out",
+    24.244,
+    24.369
+   ],
+   [
+    "to",
+    24.419,
+    24.469
+   ],
+   [
+    "the",
+    24.494,
+    24.544
+   ],
+   [
+    "car",
+    24.594,
+    24.869
+   ],
+   [
+    "with",
+    24.919,
+    25.019
+   ],
+   [
+    "it.",
+    25.069,
+    25.119
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s570_009": {
+  "start": 25.525,
+  "end": 28.7,
+  "onsets": [],
+  "text": "In the waiting room, he reads a magazine, and nobody asks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    25.594,
+    25.694
+   ],
+   [
+    "the",
+    25.694,
+    25.744
+   ],
+   [
+    "waiting",
+    25.794,
+    26.119
+   ],
+   [
+    "room,",
+    26.169,
+    26.419
+   ],
+   [
+    "he",
+    26.469,
+    26.544
+   ],
+   [
+    "reads",
+    26.594,
+    26.844
+   ],
+   [
+    "a",
+    26.844,
+    26.944
+   ],
+   [
+    "magazine,",
+    26.944,
+    27.569
+   ],
+   [
+    "and",
+    27.619,
+    27.694
+   ],
+   [
+    "nobody",
+    27.744,
+    28.144
+   ],
+   [
+    "asks.",
+    28.219,
+    28.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
