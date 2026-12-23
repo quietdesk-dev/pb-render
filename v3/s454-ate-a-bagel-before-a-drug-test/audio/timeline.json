@@ -1,0 +1,647 @@
+{
+ "s454_001": {
+  "start": 0.0,
+  "end": 3.185,
+  "onsets": [],
+  "text": "This guy ate a bagel and lost his job. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.526,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.751
+   ],
+   [
+    "bagel",
+    0.801,
+    1.176
+   ],
+   [
+    "and",
+    1.226,
+    1.301
+   ],
+   [
+    "lost",
+    1.351,
+    1.576
+   ],
+   [
+    "his",
+    1.601,
+    1.726
+   ],
+   [
+    "job.",
+    1.776,
+    2.19
+   ],
+   [
+    "Here's",
+    2.426,
+    2.676
+   ],
+   [
+    "why.",
+    2.751,
+    3.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s454_002": {
+  "start": 3.185,
+  "end": 6.455,
+  "onsets": [],
+  "text": "On the way to his new job, he eats a poppy seed bagel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    3.476,
+    3.576
+   ],
+   [
+    "the",
+    3.576,
+    3.626
+   ],
+   [
+    "way",
+    3.676,
+    3.851
+   ],
+   [
+    "to",
+    3.901,
+    3.926
+   ],
+   [
+    "his",
+    3.976,
+    4.101
+   ],
+   [
+    "new",
+    4.151,
+    4.251
+   ],
+   [
+    "job,",
+    4.301,
+    4.676
+   ],
+   [
+    "he",
+    4.726,
+    4.801
+   ],
+   [
+    "eats",
+    4.851,
+    5.051
+   ],
+   [
+    "a",
+    5.051,
+    5.176
+   ],
+   [
+    "poppy",
+    5.176,
+    5.526
+   ],
+   [
+    "seed",
+    5.601,
+    5.851
+   ],
+   [
+    "bagel.",
+    5.901,
+    6.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s454_003": {
+  "start": 6.455,
+  "end": 9.045,
+  "onsets": [],
+  "text": "First, the boss hands him a cup for a drug test.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "First,",
+    6.601,
+    6.84
+   ],
+   [
+    "the",
+    6.901,
+    6.951
+   ],
+   [
+    "boss",
+    7.001,
+    7.276
+   ],
+   [
+    "hands",
+    7.326,
+    7.551
+   ],
+   [
+    "him",
+    7.576,
+    7.676
+   ],
+   [
+    "a",
+    7.676,
+    7.826
+   ],
+   [
+    "cup",
+    7.826,
+    8.051
+   ],
+   [
+    "for",
+    8.101,
+    8.251
+   ],
+   [
+    "a",
+    8.251,
+    8.351
+   ],
+   [
+    "drug",
+    8.351,
+    8.56
+   ],
+   [
+    "test.",
+    8.651,
+    8.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s454_004": {
+  "start": 9.045,
+  "end": 12.965,
+  "onsets": [],
+  "text": "Some strong drugs come from the same plant as poppy seeds.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Some",
+    9.426,
+    9.576
+   ],
+   [
+    "strong",
+    9.626,
+    9.976
+   ],
+   [
+    "drugs",
+    10.051,
+    10.401
+   ],
+   [
+    "come",
+    10.451,
+    10.626
+   ],
+   [
+    "from",
+    10.676,
+    10.801
+   ],
+   [
+    "the",
+    10.801,
+    10.876
+   ],
+   [
+    "same",
+    10.951,
+    11.201
+   ],
+   [
+    "plant",
+    11.276,
+    11.576
+   ],
+   [
+    "as",
+    11.626,
+    11.726
+   ],
+   [
+    "poppy",
+    11.776,
+    12.101
+   ],
+   [
+    "seeds.",
+    12.176,
+    12.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s454_005": {
+  "start": 12.965,
+  "end": 15.945,
+  "onsets": [],
+  "text": "Tiny bits stay on the seeds, and the test finds them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Tiny",
+    13.026,
+    13.351
+   ],
+   [
+    "bits",
+    13.401,
+    13.601
+   ],
+   [
+    "stay",
+    13.651,
+    13.876
+   ],
+   [
+    "on",
+    13.926,
+    14.026
+   ],
+   [
+    "the",
+    14.026,
+    14.101
+   ],
+   [
+    "seeds,",
+    14.176,
+    14.576
+   ],
+   [
+    "and",
+    14.626,
+    14.701
+   ],
+   [
+    "the",
+    14.726,
+    14.776
+   ],
+   [
+    "test",
+    14.851,
+    15.126
+   ],
+   [
+    "finds",
+    15.176,
+    15.476
+   ],
+   [
+    "them.",
+    15.501,
+    15.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s454_006": {
+  "start": 15.945,
+  "end": 18.625,
+  "onsets": [],
+  "text": "Two guards roll him out to the street in his chair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    16.229,
+    16.404
+   ],
+   [
+    "guards",
+    16.454,
+    16.829
+   ],
+   [
+    "roll",
+    16.904,
+    17.129
+   ],
+   [
+    "him",
+    17.154,
+    17.254
+   ],
+   [
+    "out",
+    17.279,
+    17.454
+   ],
+   [
+    "to",
+    17.504,
+    17.554
+   ],
+   [
+    "the",
+    17.579,
+    17.629
+   ],
+   [
+    "street",
+    17.679,
+    17.954
+   ],
+   [
+    "in",
+    17.979,
+    18.029
+   ],
+   [
+    "his",
+    18.054,
+    18.179
+   ],
+   [
+    "chair.",
+    18.254,
+    18.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s454_007": {
+  "start": 18.625,
+  "end": 21.865,
+  "onsets": [],
+  "text": "He swears it was the bagel, and nobody believes him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.004,
+    19.104
+   ],
+   [
+    "swears",
+    19.179,
+    19.579
+   ],
+   [
+    "it",
+    19.629,
+    19.729
+   ],
+   [
+    "was",
+    19.779,
+    19.929
+   ],
+   [
+    "the",
+    19.929,
+    20.004
+   ],
+   [
+    "bagel,",
+    20.079,
+    20.479
+   ],
+   [
+    "and",
+    20.554,
+    20.629
+   ],
+   [
+    "nobody",
+    20.704,
+    21.104
+   ],
+   [
+    "believes",
+    21.154,
+    21.529
+   ],
+   [
+    "him.",
+    21.579,
+    21.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s454_008": {
+  "start": 21.865,
+  "end": 24.755,
+  "onsets": [],
+  "text": "A week later, he takes the test again and passes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    22.204,
+    22.254
+   ],
+   [
+    "week",
+    22.304,
+    22.504
+   ],
+   [
+    "later,",
+    22.554,
+    22.879
+   ],
+   [
+    "he",
+    22.954,
+    23.029
+   ],
+   [
+    "takes",
+    23.079,
+    23.329
+   ],
+   [
+    "the",
+    23.379,
+    23.429
+   ],
+   [
+    "test",
+    23.504,
+    23.754
+   ],
+   [
+    "again",
+    23.804,
+    24.079
+   ],
+   [
+    "and",
+    24.129,
+    24.204
+   ],
+   [
+    "passes.",
+    24.254,
+    24.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s454_009": {
+  "start": 24.755,
+  "end": 29.13,
+  "onsets": [],
+  "text": "On his first day back, the boss slowly slides the bagels away from him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    25.179,
+    25.279
+   ],
+   [
+    "his",
+    25.304,
+    25.429
+   ],
+   [
+    "first",
+    25.479,
+    25.71
+   ],
+   [
+    "day",
+    25.779,
+    25.954
+   ],
+   [
+    "back,",
+    26.004,
+    26.31
+   ],
+   [
+    "the",
+    26.404,
+    26.454
+   ],
+   [
+    "boss",
+    26.504,
+    26.779
+   ],
+   [
+    "slowly",
+    26.879,
+    27.304
+   ],
+   [
+    "slides",
+    27.404,
+    27.85
+   ],
+   [
+    "the",
+    27.904,
+    27.954
+   ],
+   [
+    "bagels",
+    28.004,
+    28.354
+   ],
+   [
+    "away",
+    28.404,
+    28.654
+   ],
+   [
+    "from",
+    28.704,
+    28.829
+   ],
+   [
+    "him.",
+    28.854,
+    29.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
