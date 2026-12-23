@@ -1,0 +1,18 @@
+{
+ "stub": "s483-yawned-at-the-game",
+ "mode": "plain",
+ "phonemes": 529,
+ "batches": [
+  [
+   244,
+   284
+  ]
+ ],
+ "take_s": 28.679,
+ "words": 93,
+ "words_per_s": 3.24,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.801,
+ "problems": []
+}

@@ -1,0 +1,602 @@
+{
+ "s483_001": {
+  "start": 0.0,
+  "end": 3.585,
+  "onsets": [],
+  "text": "This guy yawned and put a whole stadium to sleep. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "yawned",
+    0.576,
+    0.926
+   ],
+   [
+    "and",
+    0.951,
+    1.026
+   ],
+   [
+    "put",
+    1.076,
+    1.176
+   ],
+   [
+    "a",
+    1.201,
+    1.226
+   ],
+   [
+    "whole",
+    1.276,
+    1.501
+   ],
+   [
+    "stadium",
+    1.576,
+    2.051
+   ],
+   [
+    "to",
+    2.101,
+    2.176
+   ],
+   [
+    "sleep.",
+    2.251,
+    2.57
+   ],
+   [
+    "Here's",
+    2.901,
+    3.151
+   ],
+   [
+    "why.",
+    3.226,
+    3.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s483_002": {
+  "start": 3.585,
+  "end": 6.295,
+  "onsets": [],
+  "text": "He's in the front row, and he stayed up late last night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.851,
+    3.976
+   ],
+   [
+    "in",
+    4.001,
+    4.101
+   ],
+   [
+    "the",
+    4.101,
+    4.151
+   ],
+   [
+    "front",
+    4.226,
+    4.476
+   ],
+   [
+    "row,",
+    4.526,
+    4.826
+   ],
+   [
+    "and",
+    4.876,
+    4.951
+   ],
+   [
+    "he",
+    4.976,
+    5.051
+   ],
+   [
+    "stayed",
+    5.101,
+    5.351
+   ],
+   [
+    "up",
+    5.426,
+    5.526
+   ],
+   [
+    "late",
+    5.576,
+    5.776
+   ],
+   [
+    "last",
+    5.826,
+    6.051
+   ],
+   [
+    "night.",
+    6.101,
+    6.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s483_003": {
+  "start": 6.295,
+  "end": 9.075,
+  "onsets": [],
+  "text": "The camera puts his yawn on the giant screen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    6.751,
+    6.826
+   ],
+   [
+    "camera",
+    6.901,
+    7.22
+   ],
+   [
+    "puts",
+    7.276,
+    7.451
+   ],
+   [
+    "his",
+    7.476,
+    7.601
+   ],
+   [
+    "yawn",
+    7.676,
+    8.001
+   ],
+   [
+    "on",
+    8.051,
+    8.151
+   ],
+   [
+    "the",
+    8.151,
+    8.201
+   ],
+   [
+    "giant",
+    8.251,
+    8.601
+   ],
+   [
+    "screen.",
+    8.651,
+    9.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s483_004": {
+  "start": 9.075,
+  "end": 13.405,
+  "onsets": [],
+  "text": "Yawns are contagious, so everybody who sees it yawns, too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Yawns",
+    9.501,
+    9.926
+   ],
+   [
+    "are",
+    9.976,
+    10.051
+   ],
+   [
+    "contagious,",
+    10.101,
+    10.751
+   ],
+   [
+    "so",
+    10.826,
+    10.951
+   ],
+   [
+    "everybody",
+    11.001,
+    11.526
+   ],
+   [
+    "who",
+    11.551,
+    11.651
+   ],
+   [
+    "sees",
+    11.726,
+    11.951
+   ],
+   [
+    "it",
+    12.001,
+    12.101
+   ],
+   [
+    "yawns,",
+    12.176,
+    12.576
+   ],
+   [
+    "too.",
+    12.676,
+    12.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s483_005": {
+  "start": 13.405,
+  "end": 16.555,
+  "onsets": [],
+  "text": "It hits the band, and the tuba yawns the loudest.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    13.694,
+    13.769
+   ],
+   [
+    "hits",
+    13.819,
+    14.044
+   ],
+   [
+    "the",
+    14.094,
+    14.144
+   ],
+   [
+    "band,",
+    14.194,
+    14.544
+   ],
+   [
+    "and",
+    14.594,
+    14.669
+   ],
+   [
+    "the",
+    14.694,
+    14.744
+   ],
+   [
+    "tuba",
+    14.819,
+    15.169
+   ],
+   [
+    "yawns",
+    15.244,
+    15.594
+   ],
+   [
+    "the",
+    15.644,
+    15.719
+   ],
+   [
+    "loudest.",
+    15.769,
+    16.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s483_006": {
+  "start": 16.555,
+  "end": 18.855,
+  "onsets": [],
+  "text": "The quarterback yawns in the middle of a throw.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.694,
+    16.744
+   ],
+   [
+    "quarterback",
+    16.794,
+    17.344
+   ],
+   [
+    "yawns",
+    17.419,
+    17.844
+   ],
+   [
+    "in",
+    17.894,
+    17.994
+   ],
+   [
+    "the",
+    17.994,
+    18.044
+   ],
+   [
+    "middle",
+    18.094,
+    18.269
+   ],
+   [
+    "of",
+    18.319,
+    18.344
+   ],
+   [
+    "a",
+    18.344,
+    18.469
+   ],
+   [
+    "throw.",
+    18.469,
+    18.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s483_007": {
+  "start": 18.855,
+  "end": 22.055,
+  "onsets": [],
+  "text": "The ball rolls into the end zone, and nobody chases it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.219,
+    19.294
+   ],
+   [
+    "ball",
+    19.344,
+    19.644
+   ],
+   [
+    "rolls",
+    19.694,
+    20.019
+   ],
+   [
+    "into",
+    20.044,
+    20.194
+   ],
+   [
+    "the",
+    20.219,
+    20.319
+   ],
+   [
+    "end",
+    20.394,
+    20.569
+   ],
+   [
+    "zone,",
+    20.619,
+    20.919
+   ],
+   [
+    "and",
+    20.969,
+    21.044
+   ],
+   [
+    "nobody",
+    21.094,
+    21.469
+   ],
+   [
+    "chases",
+    21.519,
+    21.944
+   ],
+   [
+    "it.",
+    21.994,
+    22.044
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s483_008": {
+  "start": 22.055,
+  "end": 26.335,
+  "onsets": [],
+  "text": "By halftime, both teams are asleep, and the ref's snoring into his whistle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    22.469,
+    22.619
+   ],
+   [
+    "halftime,",
+    22.669,
+    23.169
+   ],
+   [
+    "both",
+    23.269,
+    23.5
+   ],
+   [
+    "teams",
+    23.594,
+    23.894
+   ],
+   [
+    "are",
+    23.944,
+    24.019
+   ],
+   [
+    "asleep,",
+    24.069,
+    24.519
+   ],
+   [
+    "and",
+    24.569,
+    24.644
+   ],
+   [
+    "the",
+    24.669,
+    24.719
+   ],
+   [
+    "ref's",
+    24.769,
+    25.019
+   ],
+   [
+    "snoring",
+    25.119,
+    25.569
+   ],
+   [
+    "into",
+    25.594,
+    25.794
+   ],
+   [
+    "his",
+    25.819,
+    25.944
+   ],
+   [
+    "whistle.",
+    25.994,
+    26.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s483_009": {
+  "start": 26.335,
+  "end": 28.679,
+  "onsets": [],
+  "text": "Somebody puts a blanket on the mascot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Somebody",
+    26.744,
+    27.144
+   ],
+   [
+    "puts",
+    27.194,
+    27.369
+   ],
+   [
+    "a",
+    27.369,
+    27.469
+   ],
+   [
+    "blanket",
+    27.469,
+    27.869
+   ],
+   [
+    "on",
+    27.919,
+    28.019
+   ],
+   [
+    "the",
+    28.019,
+    28.069
+   ],
+   [
+    "mascot.",
+    28.119,
+    28.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
