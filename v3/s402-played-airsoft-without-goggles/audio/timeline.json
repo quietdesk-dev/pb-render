@@ -1,0 +1,607 @@
+{
+ "s402_001": {
+  "start": 0.0,
+  "end": 4.445,
+  "onsets": [],
+  "text": "This guy played airsoft without goggles and almost lost an eye. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.498
+   ],
+   [
+    "played",
+    0.548,
+    0.823
+   ],
+   [
+    "airsoft",
+    0.873,
+    1.373
+   ],
+   [
+    "without",
+    1.398,
+    1.698
+   ],
+   [
+    "goggles",
+    1.748,
+    2.223
+   ],
+   [
+    "and",
+    2.248,
+    2.323
+   ],
+   [
+    "almost",
+    2.373,
+    2.748
+   ],
+   [
+    "lost",
+    2.798,
+    3.073
+   ],
+   [
+    "an",
+    3.098,
+    3.148
+   ],
+   [
+    "eye.",
+    3.198,
+    3.49
+   ],
+   [
+    "Here's",
+    3.748,
+    3.998
+   ],
+   [
+    "why.",
+    4.073,
+    4.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s402_002": {
+  "start": 4.445,
+  "end": 7.655,
+  "onsets": [],
+  "text": "His friends show up for an airsoft battle in the backyard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.798,
+    4.923
+   ],
+   [
+    "friends",
+    4.973,
+    5.223
+   ],
+   [
+    "show",
+    5.298,
+    5.473
+   ],
+   [
+    "up",
+    5.548,
+    5.648
+   ],
+   [
+    "for",
+    5.698,
+    5.773
+   ],
+   [
+    "an",
+    5.798,
+    5.848
+   ],
+   [
+    "airsoft",
+    5.898,
+    6.348
+   ],
+   [
+    "battle",
+    6.398,
+    6.723
+   ],
+   [
+    "in",
+    6.748,
+    6.823
+   ],
+   [
+    "the",
+    6.823,
+    6.873
+   ],
+   [
+    "backyard.",
+    6.923,
+    7.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s402_003": {
+  "start": 7.655,
+  "end": 9.855,
+  "onsets": [],
+  "text": "His goggles fog, so he pushes them up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.723,
+    7.848
+   ],
+   [
+    "goggles",
+    7.898,
+    8.323
+   ],
+   [
+    "fog,",
+    8.398,
+    8.798
+   ],
+   [
+    "so",
+    8.873,
+    8.973
+   ],
+   [
+    "he",
+    8.998,
+    9.073
+   ],
+   [
+    "pushes",
+    9.123,
+    9.473
+   ],
+   [
+    "them",
+    9.498,
+    9.623
+   ],
+   [
+    "up.",
+    9.648,
+    9.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s402_004": {
+  "start": 9.855,
+  "end": 11.635,
+  "onsets": [],
+  "text": "He pops up to take a shot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.198,
+    10.273
+   ],
+   [
+    "pops",
+    10.323,
+    10.573
+   ],
+   [
+    "up",
+    10.598,
+    10.748
+   ],
+   [
+    "to",
+    10.798,
+    10.848
+   ],
+   [
+    "take",
+    10.898,
+    11.048
+   ],
+   [
+    "a",
+    11.073,
+    11.123
+   ],
+   [
+    "shot.",
+    11.198,
+    11.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s402_005": {
+  "start": 11.635,
+  "end": 14.495,
+  "onsets": [],
+  "text": "A plastic pellet hits him right in the eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    11.963,
+    12.123
+   ],
+   [
+    "plastic",
+    12.123,
+    12.48
+   ],
+   [
+    "pellet",
+    12.573,
+    12.873
+   ],
+   [
+    "hits",
+    12.923,
+    13.098
+   ],
+   [
+    "him",
+    13.123,
+    13.273
+   ],
+   [
+    "right",
+    13.348,
+    13.523
+   ],
+   [
+    "in",
+    13.548,
+    13.648
+   ],
+   [
+    "the",
+    13.648,
+    13.698
+   ],
+   [
+    "eye.",
+    13.798,
+    14.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s402_006": {
+  "start": 14.495,
+  "end": 17.345,
+  "onsets": [],
+  "text": "His eye fills with blood, and he can't see out of it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.778,
+    14.903
+   ],
+   [
+    "eye",
+    14.978,
+    15.203
+   ],
+   [
+    "fills",
+    15.303,
+    15.578
+   ],
+   [
+    "with",
+    15.603,
+    15.71
+   ],
+   [
+    "blood,",
+    15.803,
+    16.103
+   ],
+   [
+    "and",
+    16.153,
+    16.228
+   ],
+   [
+    "he",
+    16.253,
+    16.328
+   ],
+   [
+    "can't",
+    16.378,
+    16.628
+   ],
+   [
+    "see",
+    16.703,
+    16.878
+   ],
+   [
+    "out",
+    16.978,
+    17.078
+   ],
+   [
+    "of",
+    17.178,
+    17.203
+   ],
+   [
+    "it.",
+    17.253,
+    17.303
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s402_007": {
+  "start": 17.345,
+  "end": 20.965,
+  "onsets": [],
+  "text": "The eye doctor says the pellet bruised the inside of his eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.703,
+    17.803
+   ],
+   [
+    "eye",
+    17.878,
+    18.078
+   ],
+   [
+    "doctor",
+    18.128,
+    18.453
+   ],
+   [
+    "says",
+    18.528,
+    18.728
+   ],
+   [
+    "the",
+    18.778,
+    18.828
+   ],
+   [
+    "pellet",
+    18.878,
+    19.178
+   ],
+   [
+    "bruised",
+    19.253,
+    19.63
+   ],
+   [
+    "the",
+    19.678,
+    19.778
+   ],
+   [
+    "inside",
+    19.853,
+    20.303
+   ],
+   [
+    "of",
+    20.328,
+    20.378
+   ],
+   [
+    "his",
+    20.403,
+    20.528
+   ],
+   [
+    "eye.",
+    20.578,
+    20.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s402_008": {
+  "start": 20.965,
+  "end": 24.285,
+  "onsets": [],
+  "text": "After weeks of rest and eye drops, his sight comes back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    21.328,
+    21.578
+   ],
+   [
+    "weeks",
+    21.628,
+    21.878
+   ],
+   [
+    "of",
+    21.903,
+    21.978
+   ],
+   [
+    "rest",
+    22.053,
+    22.378
+   ],
+   [
+    "and",
+    22.428,
+    22.503
+   ],
+   [
+    "eye",
+    22.578,
+    22.778
+   ],
+   [
+    "drops,",
+    22.828,
+    23.203
+   ],
+   [
+    "his",
+    23.253,
+    23.353
+   ],
+   [
+    "sight",
+    23.428,
+    23.63
+   ],
+   [
+    "comes",
+    23.728,
+    23.94
+   ],
+   [
+    "back.",
+    24.003,
+    24.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s402_009": {
+  "start": 24.285,
+  "end": 28.0,
+  "onsets": [],
+  "text": "He plays airsoft wearing a laundry basket over his head now.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.653,
+    24.728
+   ],
+   [
+    "plays",
+    24.778,
+    25.028
+   ],
+   [
+    "airsoft",
+    25.103,
+    25.603
+   ],
+   [
+    "wearing",
+    25.653,
+    25.903
+   ],
+   [
+    "a",
+    25.953,
+    26.003
+   ],
+   [
+    "laundry",
+    26.078,
+    26.503
+   ],
+   [
+    "basket",
+    26.553,
+    27.003
+   ],
+   [
+    "over",
+    27.028,
+    27.203
+   ],
+   [
+    "his",
+    27.228,
+    27.353
+   ],
+   [
+    "head",
+    27.403,
+    27.578
+   ],
+   [
+    "now.",
+    27.628,
+    27.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
