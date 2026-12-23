@@ -1,0 +1,652 @@
+{
+ "s586_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This girl took the class hamster home, and it wasn't alone. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.46
+   ],
+   [
+    "took",
+    0.526,
+    0.676
+   ],
+   [
+    "the",
+    0.701,
+    0.751
+   ],
+   [
+    "class",
+    0.801,
+    1.076
+   ],
+   [
+    "hamster",
+    1.126,
+    1.501
+   ],
+   [
+    "home,",
+    1.551,
+    1.876
+   ],
+   [
+    "and",
+    1.926,
+    2.001
+   ],
+   [
+    "it",
+    2.026,
+    2.076
+   ],
+   [
+    "wasn't",
+    2.126,
+    2.351
+   ],
+   [
+    "alone.",
+    2.401,
+    2.83
+   ],
+   [
+    "Here's",
+    3.176,
+    3.401
+   ],
+   [
+    "what",
+    3.451,
+    3.576
+   ],
+   [
+    "happened.",
+    3.626,
+    4.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s586_002": {
+  "start": 4.075,
+  "end": 7.195,
+  "onsets": [],
+  "text": "The pet store said it's a boy, so they named him Frank.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.426,
+    4.476
+   ],
+   [
+    "pet",
+    4.526,
+    4.726
+   ],
+   [
+    "store",
+    4.776,
+    5.076
+   ],
+   [
+    "said",
+    5.126,
+    5.251
+   ],
+   [
+    "it's",
+    5.276,
+    5.351
+   ],
+   [
+    "a",
+    5.376,
+    5.401
+   ],
+   [
+    "boy,",
+    5.476,
+    5.826
+   ],
+   [
+    "so",
+    5.901,
+    6.001
+   ],
+   [
+    "they",
+    6.026,
+    6.101
+   ],
+   [
+    "named",
+    6.151,
+    6.376
+   ],
+   [
+    "him",
+    6.401,
+    6.551
+   ],
+   [
+    "Frank.",
+    6.626,
+    6.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s586_003": {
+  "start": 7.195,
+  "end": 10.265,
+  "onsets": [],
+  "text": "Frank's fat, grumpy, and he keeps stealing her socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Frank's",
+    7.301,
+    7.601
+   ],
+   [
+    "fat,",
+    7.676,
+    7.976
+   ],
+   [
+    "grumpy,",
+    8.101,
+    8.501
+   ],
+   [
+    "and",
+    8.576,
+    8.651
+   ],
+   [
+    "he",
+    8.676,
+    8.751
+   ],
+   [
+    "keeps",
+    8.801,
+    9.051
+   ],
+   [
+    "stealing",
+    9.126,
+    9.501
+   ],
+   [
+    "her",
+    9.526,
+    9.626
+   ],
+   [
+    "socks.",
+    9.701,
+    10.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s586_004": {
+  "start": 10.265,
+  "end": 14.135,
+  "onsets": [],
+  "text": "On Saturday night, he moves into the sock drawer and won't come out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    10.601,
+    10.726
+   ],
+   [
+    "Saturday",
+    10.801,
+    11.226
+   ],
+   [
+    "night,",
+    11.276,
+    11.476
+   ],
+   [
+    "he",
+    11.526,
+    11.601
+   ],
+   [
+    "moves",
+    11.651,
+    11.901
+   ],
+   [
+    "into",
+    11.926,
+    12.076
+   ],
+   [
+    "the",
+    12.101,
+    12.176
+   ],
+   [
+    "sock",
+    12.251,
+    12.526
+   ],
+   [
+    "drawer",
+    12.601,
+    12.901
+   ],
+   [
+    "and",
+    12.951,
+    13.026
+   ],
+   [
+    "won't",
+    13.076,
+    13.24
+   ],
+   [
+    "come",
+    13.301,
+    13.426
+   ],
+   [
+    "out.",
+    13.476,
+    13.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s586_005": {
+  "start": 14.135,
+  "end": 18.875,
+  "onsets": [],
+  "text": "A hamster's pregnant for only about sixteen days, and Frank's on day sixteen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    14.415,
+    14.465
+   ],
+   [
+    "hamster's",
+    14.515,
+    14.96
+   ],
+   [
+    "pregnant",
+    15.04,
+    15.415
+   ],
+   [
+    "for",
+    15.465,
+    15.565
+   ],
+   [
+    "only",
+    15.615,
+    15.865
+   ],
+   [
+    "about",
+    15.915,
+    16.19
+   ],
+   [
+    "sixteen",
+    16.265,
+    16.665
+   ],
+   [
+    "days,",
+    16.715,
+    17.015
+   ],
+   [
+    "and",
+    17.065,
+    17.14
+   ],
+   [
+    "Frank's",
+    17.215,
+    17.54
+   ],
+   [
+    "on",
+    17.565,
+    17.69
+   ],
+   [
+    "day",
+    17.74,
+    17.915
+   ],
+   [
+    "sixteen.",
+    17.99,
+    18.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s586_006": {
+  "start": 18.875,
+  "end": 21.655,
+  "onsets": [],
+  "text": "By breakfast, there are eight pink babies in there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    18.915,
+    19.04
+   ],
+   [
+    "breakfast,",
+    19.09,
+    19.59
+   ],
+   [
+    "there",
+    19.665,
+    19.79
+   ],
+   [
+    "are",
+    19.84,
+    19.94
+   ],
+   [
+    "eight",
+    20.015,
+    20.16
+   ],
+   [
+    "pink",
+    20.29,
+    20.54
+   ],
+   [
+    "babies",
+    20.59,
+    20.99
+   ],
+   [
+    "in",
+    21.04,
+    21.115
+   ],
+   [
+    "there.",
+    21.165,
+    21.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s586_007": {
+  "start": 21.655,
+  "end": 24.765,
+  "onsets": [],
+  "text": "She writes on Frank's cage, and now it says Francine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    21.765,
+    21.84
+   ],
+   [
+    "writes",
+    21.89,
+    22.14
+   ],
+   [
+    "on",
+    22.165,
+    22.315
+   ],
+   [
+    "Frank's",
+    22.39,
+    22.69
+   ],
+   [
+    "cage,",
+    22.765,
+    23.19
+   ],
+   [
+    "and",
+    23.24,
+    23.315
+   ],
+   [
+    "now",
+    23.365,
+    23.565
+   ],
+   [
+    "it",
+    23.59,
+    23.64
+   ],
+   [
+    "says",
+    23.69,
+    23.865
+   ],
+   [
+    "Francine.",
+    23.915,
+    24.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s586_008": {
+  "start": 24.765,
+  "end": 28.035,
+  "onsets": [],
+  "text": "She has to tell the teacher that the class pet had a class.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    24.865,
+    24.94
+   ],
+   [
+    "has",
+    24.965,
+    25.115
+   ],
+   [
+    "to",
+    25.165,
+    25.19
+   ],
+   [
+    "tell",
+    25.265,
+    25.465
+   ],
+   [
+    "the",
+    25.515,
+    25.59
+   ],
+   [
+    "teacher",
+    25.665,
+    26.09
+   ],
+   [
+    "that",
+    26.14,
+    26.29
+   ],
+   [
+    "the",
+    26.29,
+    26.365
+   ],
+   [
+    "class",
+    26.44,
+    26.78
+   ],
+   [
+    "pet",
+    26.865,
+    27.065
+   ],
+   [
+    "had",
+    27.115,
+    27.215
+   ],
+   [
+    "a",
+    27.215,
+    27.315
+   ],
+   [
+    "class.",
+    27.315,
+    27.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s586_009": {
+  "start": 28.035,
+  "end": 31.24,
+  "onsets": [],
+  "text": "At the next school picture, every kid's holding a hamster.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    28.215,
+    28.29
+   ],
+   [
+    "the",
+    28.315,
+    28.365
+   ],
+   [
+    "next",
+    28.415,
+    28.64
+   ],
+   [
+    "school",
+    28.665,
+    28.88
+   ],
+   [
+    "picture,",
+    28.94,
+    29.34
+   ],
+   [
+    "every",
+    29.54,
+    29.79
+   ],
+   [
+    "kid's",
+    29.865,
+    30.165
+   ],
+   [
+    "holding",
+    30.215,
+    30.54
+   ],
+   [
+    "a",
+    30.565,
+    30.59
+   ],
+   [
+    "hamster.",
+    30.64,
+    31.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
