@@ -1,0 +1,632 @@
+{
+ "s540_001": {
+  "start": 0.0,
+  "end": 4.025,
+  "onsets": [],
+  "text": "This guy tasted some frosting and couldn't move for an hour. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "tasted",
+    0.551,
+    0.951
+   ],
+   [
+    "some",
+    1.001,
+    1.151
+   ],
+   [
+    "frosting",
+    1.226,
+    1.726
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "couldn't",
+    1.901,
+    2.076
+   ],
+   [
+    "move",
+    2.126,
+    2.351
+   ],
+   [
+    "for",
+    2.401,
+    2.551
+   ],
+   [
+    "an",
+    2.576,
+    2.626
+   ],
+   [
+    "hour.",
+    2.701,
+    3.03
+   ],
+   [
+    "Here's",
+    3.326,
+    3.576
+   ],
+   [
+    "why.",
+    3.651,
+    3.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s540_002": {
+  "start": 4.025,
+  "end": 6.775,
+  "onsets": [],
+  "text": "He's at a wedding, and the cake's five floors high.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.301,
+    4.426
+   ],
+   [
+    "at",
+    4.476,
+    4.501
+   ],
+   [
+    "a",
+    4.501,
+    4.676
+   ],
+   [
+    "wedding,",
+    4.676,
+    5.001
+   ],
+   [
+    "and",
+    5.051,
+    5.126
+   ],
+   [
+    "the",
+    5.151,
+    5.201
+   ],
+   [
+    "cake's",
+    5.276,
+    5.576
+   ],
+   [
+    "five",
+    5.651,
+    5.976
+   ],
+   [
+    "floors",
+    6.051,
+    6.376
+   ],
+   [
+    "high.",
+    6.426,
+    6.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s540_003": {
+  "start": 6.775,
+  "end": 9.755,
+  "onsets": [],
+  "text": "Nobody's looking, so he takes one scoop from the back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Nobody's",
+    7.126,
+    7.576
+   ],
+   [
+    "looking,",
+    7.626,
+    7.951
+   ],
+   [
+    "so",
+    8.026,
+    8.126
+   ],
+   [
+    "he",
+    8.151,
+    8.226
+   ],
+   [
+    "takes",
+    8.276,
+    8.551
+   ],
+   [
+    "one",
+    8.626,
+    8.801
+   ],
+   [
+    "scoop",
+    8.876,
+    9.126
+   ],
+   [
+    "from",
+    9.176,
+    9.326
+   ],
+   [
+    "the",
+    9.326,
+    9.376
+   ],
+   [
+    "back.",
+    9.426,
+    9.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s540_004": {
+  "start": 9.755,
+  "end": 12.165,
+  "onsets": [],
+  "text": "That scoop was holding up the whole thing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    10.151,
+    10.326
+   ],
+   [
+    "scoop",
+    10.376,
+    10.701
+   ],
+   [
+    "was",
+    10.726,
+    10.826
+   ],
+   [
+    "holding",
+    10.876,
+    11.201
+   ],
+   [
+    "up",
+    11.226,
+    11.376
+   ],
+   [
+    "the",
+    11.401,
+    11.451
+   ],
+   [
+    "whole",
+    11.501,
+    11.701
+   ],
+   [
+    "thing.",
+    11.776,
+    12.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s540_005": {
+  "start": 12.165,
+  "end": 15.545,
+  "onsets": [],
+  "text": "The cake starts to lean, so he catches it with his back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.501,
+    12.576
+   ],
+   [
+    "cake",
+    12.626,
+    12.901
+   ],
+   [
+    "starts",
+    12.951,
+    13.276
+   ],
+   [
+    "to",
+    13.326,
+    13.401
+   ],
+   [
+    "lean,",
+    13.451,
+    13.751
+   ],
+   [
+    "so",
+    13.826,
+    13.926
+   ],
+   [
+    "he",
+    13.951,
+    14.026
+   ],
+   [
+    "catches",
+    14.076,
+    14.426
+   ],
+   [
+    "it",
+    14.476,
+    14.551
+   ],
+   [
+    "with",
+    14.576,
+    14.676
+   ],
+   [
+    "his",
+    14.701,
+    14.826
+   ],
+   [
+    "back.",
+    14.876,
+    15.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s540_006": {
+  "start": 15.545,
+  "end": 19.035,
+  "onsets": [],
+  "text": "Then the bride's dad stands up and gives a very long speech.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    15.823,
+    15.923
+   ],
+   [
+    "the",
+    15.948,
+    15.998
+   ],
+   [
+    "bride's",
+    16.048,
+    16.398
+   ],
+   [
+    "dad",
+    16.473,
+    16.773
+   ],
+   [
+    "stands",
+    16.823,
+    17.123
+   ],
+   [
+    "up",
+    17.148,
+    17.323
+   ],
+   [
+    "and",
+    17.348,
+    17.423
+   ],
+   [
+    "gives",
+    17.473,
+    17.648
+   ],
+   [
+    "a",
+    17.673,
+    17.723
+   ],
+   [
+    "very",
+    17.798,
+    18.073
+   ],
+   [
+    "long",
+    18.148,
+    18.423
+   ],
+   [
+    "speech.",
+    18.498,
+    18.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s540_007": {
+  "start": 19.035,
+  "end": 22.745,
+  "onsets": [],
+  "text": "The guy smiles and sweats, and frosting runs down his neck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.348,
+    19.398
+   ],
+   [
+    "guy",
+    19.448,
+    19.723
+   ],
+   [
+    "smiles",
+    19.823,
+    20.373
+   ],
+   [
+    "and",
+    20.423,
+    20.498
+   ],
+   [
+    "sweats,",
+    20.598,
+    20.948
+   ],
+   [
+    "and",
+    20.998,
+    21.073
+   ],
+   [
+    "frosting",
+    21.148,
+    21.648
+   ],
+   [
+    "runs",
+    21.723,
+    22.04
+   ],
+   [
+    "down",
+    22.098,
+    22.273
+   ],
+   [
+    "his",
+    22.298,
+    22.423
+   ],
+   [
+    "neck.",
+    22.473,
+    22.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s540_008": {
+  "start": 22.745,
+  "end": 26.315,
+  "onsets": [],
+  "text": "Then the band starts, and everybody jumps, and the floor shakes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    23.148,
+    23.298
+   ],
+   [
+    "the",
+    23.323,
+    23.373
+   ],
+   [
+    "band",
+    23.423,
+    23.673
+   ],
+   [
+    "starts,",
+    23.723,
+    24.098
+   ],
+   [
+    "and",
+    24.148,
+    24.223
+   ],
+   [
+    "everybody",
+    24.273,
+    24.773
+   ],
+   [
+    "jumps,",
+    24.848,
+    25.223
+   ],
+   [
+    "and",
+    25.273,
+    25.348
+   ],
+   [
+    "the",
+    25.373,
+    25.423
+   ],
+   [
+    "floor",
+    25.498,
+    25.798
+   ],
+   [
+    "shakes.",
+    25.898,
+    26.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s540_009": {
+  "start": 26.315,
+  "end": 29.58,
+  "onsets": [],
+  "text": "The bride and groom cut the first piece right off his back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.723,
+    26.773
+   ],
+   [
+    "bride",
+    26.823,
+    27.173
+   ],
+   [
+    "and",
+    27.198,
+    27.273
+   ],
+   [
+    "groom",
+    27.348,
+    27.698
+   ],
+   [
+    "cut",
+    27.748,
+    27.898
+   ],
+   [
+    "the",
+    27.923,
+    27.973
+   ],
+   [
+    "first",
+    28.048,
+    28.27
+   ],
+   [
+    "piece",
+    28.348,
+    28.623
+   ],
+   [
+    "right",
+    28.698,
+    28.898
+   ],
+   [
+    "off",
+    28.923,
+    29.073
+   ],
+   [
+    "his",
+    29.098,
+    29.22
+   ],
+   [
+    "back.",
+    29.273,
+    29.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
