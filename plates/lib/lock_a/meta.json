@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.06,
+   0.75,
+   1.275
+  ],
+  "look": [
+   0,
+   0.66,
+   -0.65
+  ],
+  "fov": 46
+ },
+ "focus": 1.583264033571154,
+ "points": {
+  "standFeet": [
+   787,
+   2864.1,
+   0.8761
+  ],
+  "standChest": [
+   786.6,
+   1657,
+   0.874
+  ],
+  "standHead": [
+   786.5,
+   1151.8,
+   0.8731
+  ],
+  "rightFeet": [
+   1414.8,
+   2848.9,
+   0.8773
+  ],
+  "rightChest": [
+   1425,
+   1653.3,
+   0.8752
+  ],
+  "rightHead": [
+   1429.3,
+   1153.1,
+   0.8744
+  ],
+  "lockerDoor": [
+   809.2,
+   1723.6,
+   0.8962
+  ],
+  "floor": [
+   787,
+   2864.1,
+   0.8761
+  ]
+ },
+ "ppm": {
+  "standFeet": 2125.9,
+  "standChest": 2199.8,
+  "standHead": 2231.1,
+  "rightFeet": 2105.5,
+  "rightChest": 2177.8,
+  "rightHead": 2208.5,
+  "lockerDoor": 1801.4,
+  "floor": 2125.9
+ },
+ "quads": {},
+ "notes": "SCHOOL LOCKERS front: a person right in front of the lockers (standFeet), a pin board over them"
+}

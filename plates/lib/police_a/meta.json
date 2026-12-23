@@ -1,0 +1,89 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "counter"
+ ],
+ "cam": {
+  "pos": [
+   0.06,
+   0.8,
+   1.25
+  ],
+  "look": [
+   0,
+   0.73,
+   -1
+  ],
+  "fov": 48
+ },
+ "focus": 1.604244370412438,
+ "points": {
+  "standFeet": [
+   726.9,
+   2921.9,
+   0.8781
+  ],
+  "standChest": [
+   725.9,
+   1789.4,
+   0.8768
+  ],
+  "standHead": [
+   725.6,
+   1319.3,
+   0.8762
+  ],
+  "frontFeet": [
+   -34.5,
+   4196.5,
+   0.7796
+  ],
+  "frontChest": [
+   -51.5,
+   2159.1,
+   0.7752
+  ],
+  "frontHead": [
+   -58.6,
+   1302.7,
+   0.7733
+  ],
+  "counterTop": [
+   741.5,
+   1969.5,
+   0.8414
+  ],
+  "phone": [
+   -505.5,
+   1849.1,
+   0.8429
+  ],
+  "clock": [
+   310,
+   992.9,
+   0.9433
+  ],
+  "floor": [
+   775.5,
+   2932.3,
+   0.8773
+  ]
+ },
+ "ppm": {
+  "standFeet": 1985.8,
+  "standChest": 2030.4,
+  "standHead": 2049,
+  "frontFeet": 3596.8,
+  "frontChest": 3745.7,
+  "frontHead": 3809.3,
+  "counterTop": 2621,
+  "phone": 2599.7,
+  "clock": 935.2,
+  "floor": 1998.9
+ },
+ "quads": {},
+ "notes": "POLICE STATION desk: the officer standing behind the front desk (standFeet, layer counter hides the legs), the big badge + POLICE sign behind"
+}

@@ -1,0 +1,112 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.075,
+   0.775,
+   0.3
+  ],
+  "look": [
+   0,
+   0.65,
+   -2
+  ],
+  "fov": 48
+ },
+ "focus": 1.8100414359897954,
+ "points": {
+  "seatHip": [
+   780.4,
+   2200,
+   0.8903
+  ],
+  "seatHead": [
+   780,
+   1399.8,
+   0.8888
+  ],
+  "seatLHip": [
+   161.9,
+   2194.2,
+   0.891
+  ],
+  "seatLHead": [
+   153.2,
+   1399,
+   0.8895
+  ],
+  "seatRHip": [
+   1406.7,
+   2205.9,
+   0.8896
+  ],
+  "seatRHead": [
+   1414.9,
+   1400.7,
+   0.8881
+  ],
+  "row2Hip": [
+   542.2,
+   1749.1,
+   0.9083
+  ],
+  "row2Head": [
+   539.2,
+   1075.7,
+   0.9072
+  ],
+  "row2bHip": [
+   1139.6,
+   1752,
+   0.9077
+  ],
+  "row2bHead": [
+   1143.4,
+   1074.6,
+   0.9067
+  ],
+  "standFeet": [
+   744.2,
+   3005.5,
+   0.8616
+  ],
+  "standChest": [
+   742.7,
+   1723.6,
+   0.8586
+  ],
+  "standHead": [
+   742.1,
+   1183.2,
+   0.8573
+  ],
+  "floor": [
+   744.2,
+   3005.5,
+   0.8616
+  ]
+ },
+ "ppm": {
+  "seatHip": 1808.3,
+  "seatHead": 1858.7,
+  "seatLHip": 1797,
+  "seatLHead": 1846.8,
+  "seatRHip": 1820,
+  "seatRHead": 1871.1,
+  "row2Hip": 1517.4,
+  "row2Head": 1552.6,
+  "row2bHip": 1526.7,
+  "row2bHead": 1562.4,
+  "standFeet": 2266.5,
+  "standChest": 2369.9,
+  "standHead": 2414.2,
+  "floor": 2266.5
+ },
+ "quads": {},
+ "notes": "school GYM bleachers from the front: people sitting on row 1 (seatHip, legs in view) and row 2 (row2Hip); standFeet = standing in front of them"
+}

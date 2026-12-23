@@ -1,0 +1,136 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   1,
+   2.35
+  ],
+  "look": [
+   -0.025,
+   0.5,
+   -1.3
+  ],
+  "fov": 54
+ },
+ "focus": 2.5889186931999237,
+ "points": {
+  "standFeet": [
+   764.8,
+   2122.2,
+   0.9255
+  ],
+  "standChest": [
+   763.4,
+   1521.4,
+   0.9232
+  ],
+  "standHead": [
+   762.8,
+   1265.3,
+   0.9222
+  ],
+  "backFeet": [
+   809.8,
+   1740,
+   0.9523
+  ],
+  "backChest": [
+   809.8,
+   1350.9,
+   0.9513
+  ],
+  "backHead": [
+   809.8,
+   1187.5,
+   0.951
+  ],
+  "tblLHip": [
+   193.5,
+   1938.7,
+   0.9176
+  ],
+  "tblLHead": [
+   177.6,
+   1416.8,
+   0.9155
+  ],
+  "tblRHip": [
+   1302.3,
+   1960.2,
+   0.9156
+  ],
+  "tblRHead": [
+   1315.3,
+   1425.9,
+   0.9134
+  ],
+  "tableL": [
+   -202,
+   1784.4,
+   0.9177
+  ],
+  "tableR": [
+   1723.6,
+   1815.5,
+   0.9142
+  ],
+  "counter": [
+   774.1,
+   1378.4,
+   0.9582
+  ],
+  "menu": [
+   800.9,
+   811.4,
+   0.9627
+  ],
+  "clock": [
+   1352.1,
+   849.6,
+   0.9622
+  ],
+  "clockR": [
+   1414.7,
+   849.3,
+   0.9622
+  ],
+  "door": [
+   1608.1,
+   1294.4,
+   0.9629
+  ],
+  "floor": [
+   780,
+   2048.5,
+   0.9306
+  ]
+ },
+ "ppm": {
+  "standFeet": 1068.6,
+  "standChest": 1135.6,
+  "standHead": 1164.8,
+  "backFeet": 686.4,
+  "backChest": 713.3,
+  "backHead": 724.7,
+  "tblLHip": 1198.3,
+  "tblLHead": 1263,
+  "tblRHip": 1227.6,
+  "tblRHead": 1295.8,
+  "tableL": 1206.8,
+  "tableR": 1259.1,
+  "counter": 609.6,
+  "menu": 558.6,
+  "clock": 564.1,
+  "clockR": 564.8,
+  "door": 543.3,
+  "floor": 994.9
+ },
+ "quads": {},
+ "notes": "cafeteria WIDE down the aisle between the long tables: one person standing in the aisle (standFeet) or walking to the serving line (backFeet); sit people on the aisle stools (tblLHip, tblRHip); serving line + MENU behind"
+}

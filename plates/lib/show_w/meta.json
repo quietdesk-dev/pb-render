@@ -1,0 +1,95 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "seats"
+ ],
+ "cam": {
+  "pos": [
+   0.15,
+   1.05,
+   1
+  ],
+  "look": [
+   0,
+   1,
+   -3.5
+  ],
+  "fov": 54
+ },
+ "focus": 3.9057649698874606,
+ "points": {
+  "stageFeet": [
+   798.3,
+   1821,
+   0.9505
+  ],
+  "stageChest": [
+   798.2,
+   1415.7,
+   0.9504
+  ],
+  "stageHead": [
+   798.2,
+   1249.6,
+   0.9504
+  ],
+  "stageLFeet": [
+   412.6,
+   1819.2,
+   0.9507
+  ],
+  "stageLChest": [
+   411.9,
+   1415.6,
+   0.9507
+  ],
+  "stageLHead": [
+   411.7,
+   1250.4,
+   0.9506
+  ],
+  "standFeet": [
+   753.1,
+   2462.9,
+   0.9293
+  ],
+  "standChest": [
+   753,
+   1886.6,
+   0.9292
+  ],
+  "standHead": [
+   753,
+   1650.4,
+   0.9291
+  ],
+  "rowBack": [
+   712,
+   2022.8,
+   0.9098
+  ],
+  "floor": [
+   753.1,
+   2462.9,
+   0.9293
+  ]
+ },
+ "ppm": {
+  "stageFeet": 705.8,
+  "stageChest": 708.1,
+  "stageHead": 709,
+  "stageLFeet": 702.6,
+  "stageLChest": 704.8,
+  "stageLHead": 705.8,
+  "standFeet": 1003.9,
+  "standChest": 1008.4,
+  "standHead": 1010.4,
+  "rowBack": 1282.9,
+  "floor": 1003.9
+ },
+ "quads": {},
+ "notes": "STAGE wide from the seats: a person ON the stage in the spotlight (stageFeet, 0.93 m up: use the point), red curtain, blue seat backs in front (layer seats); standFeet = the floor before the stage"
+}

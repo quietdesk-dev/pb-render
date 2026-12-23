@@ -1,0 +1,124 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.03,
+   0.81,
+   1.65
+  ],
+  "look": [
+   0,
+   0.56,
+   -1.5
+  ],
+  "fov": 54
+ },
+ "focus": 1.8124568960391856,
+ "points": {
+  "standFeet": [
+   790.5,
+   2451.2,
+   0.8928
+  ],
+  "standChest": [
+   790,
+   1583.2,
+   0.8901
+  ],
+  "standHead": [
+   789.8,
+   1215.7,
+   0.8889
+  ],
+  "backFeet": [
+   811.6,
+   1890.4,
+   0.9416
+  ],
+  "backChest": [
+   811.6,
+   1414.1,
+   0.9408
+  ],
+  "backHead": [
+   811.6,
+   1215.7,
+   0.9405
+  ],
+  "aisleLHip": [
+   316.9,
+   2111.3,
+   0.8855
+  ],
+  "aisleLHead": [
+   306.6,
+   1381.9,
+   0.8831
+  ],
+  "aisleRHip": [
+   1259.7,
+   2114.1,
+   0.8851
+  ],
+  "aisleRHead": [
+   1269.1,
+   1382.5,
+   0.8827
+  ],
+  "row2LHip": [
+   419.6,
+   1934.3,
+   0.9082
+  ],
+  "row2LHead": [
+   413.1,
+   1348.6,
+   0.9067
+  ],
+  "row2RHip": [
+   1176,
+   1936.2,
+   0.908
+  ],
+  "row2RHead": [
+   1182.1,
+   1348.9,
+   0.9064
+  ],
+  "bin": [
+   1471,
+   890.3,
+   0.8936
+  ],
+  "floor": [
+   790.5,
+   2451.2,
+   0.8928
+  ]
+ },
+ "ppm": {
+  "standFeet": 1538.2,
+  "standChest": 1618.2,
+  "standHead": 1652.6,
+  "backFeet": 836.7,
+  "backChest": 859.8,
+  "backHead": 869.5,
+  "aisleLHip": 1663.4,
+  "aisleLHead": 1735.2,
+  "aisleRHip": 1668.6,
+  "aisleRHead": 1741,
+  "row2LHip": 1328.9,
+  "row2LHead": 1374.6,
+  "row2RHip": 1332.4,
+  "row2RHead": 1378.2,
+  "bin": 1595.1,
+  "floor": 1538.2
+ },
+ "quads": {},
+ "notes": "AIRPLANE wide down the aisle: a person or the attendant standing in the aisle (standFeet), passengers facing us in the aisle seats (aisleLHip / aisleRHip, row2...), bins, windows, EXIT at the end"
+}
