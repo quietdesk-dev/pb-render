@@ -1,0 +1,667 @@
+{
+ "s568_001": {
+  "start": 0.0,
+  "end": 3.845,
+  "onsets": [],
+  "text": "This girl sat down at the movies and wore the chair home. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "sat",
+    0.576,
+    0.77
+   ],
+   [
+    "down",
+    0.851,
+    1.076
+   ],
+   [
+    "at",
+    1.101,
+    1.151
+   ],
+   [
+    "the",
+    1.176,
+    1.226
+   ],
+   [
+    "movies",
+    1.301,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "wore",
+    1.851,
+    2.051
+   ],
+   [
+    "the",
+    2.076,
+    2.126
+   ],
+   [
+    "chair",
+    2.201,
+    2.451
+   ],
+   [
+    "home.",
+    2.501,
+    2.82
+   ],
+   [
+    "Here's",
+    3.151,
+    3.401
+   ],
+   [
+    "why.",
+    3.476,
+    3.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s568_002": {
+  "start": 3.845,
+  "end": 7.055,
+  "onsets": [],
+  "text": "It's one of those big chairs that lean back when you push a button.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.176,
+    4.276
+   ],
+   [
+    "one",
+    4.326,
+    4.426
+   ],
+   [
+    "of",
+    4.451,
+    4.501
+   ],
+   [
+    "those",
+    4.526,
+    4.726
+   ],
+   [
+    "big",
+    4.801,
+    4.976
+   ],
+   [
+    "chairs",
+    5.051,
+    5.401
+   ],
+   [
+    "that",
+    5.451,
+    5.576
+   ],
+   [
+    "lean",
+    5.626,
+    5.826
+   ],
+   [
+    "back",
+    5.876,
+    6.126
+   ],
+   [
+    "when",
+    6.151,
+    6.226
+   ],
+   [
+    "you",
+    6.251,
+    6.326
+   ],
+   [
+    "push",
+    6.376,
+    6.576
+   ],
+   [
+    "a",
+    6.601,
+    6.626
+   ],
+   [
+    "button.",
+    6.676,
+    7.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s568_003": {
+  "start": 7.055,
+  "end": 10.755,
+  "onsets": [],
+  "text": "She drops a candy down the side and sticks her arm in after it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.476,
+    7.551
+   ],
+   [
+    "drops",
+    7.601,
+    7.876
+   ],
+   [
+    "a",
+    7.901,
+    7.926
+   ],
+   [
+    "candy",
+    7.976,
+    8.301
+   ],
+   [
+    "down",
+    8.351,
+    8.501
+   ],
+   [
+    "the",
+    8.526,
+    8.576
+   ],
+   [
+    "side",
+    8.651,
+    8.976
+   ],
+   [
+    "and",
+    9.001,
+    9.076
+   ],
+   [
+    "sticks",
+    9.126,
+    9.351
+   ],
+   [
+    "her",
+    9.376,
+    9.5
+   ],
+   [
+    "arm",
+    9.576,
+    9.826
+   ],
+   [
+    "in",
+    9.876,
+    9.951
+   ],
+   [
+    "after",
+    10.001,
+    10.301
+   ],
+   [
+    "it.",
+    10.351,
+    10.701
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s568_004": {
+  "start": 10.755,
+  "end": 14.085,
+  "onsets": [],
+  "text": "Her elbow hits the button, and the chair starts to close.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    10.826,
+    10.951
+   ],
+   [
+    "elbow",
+    11.001,
+    11.351
+   ],
+   [
+    "hits",
+    11.401,
+    11.626
+   ],
+   [
+    "the",
+    11.676,
+    11.726
+   ],
+   [
+    "button,",
+    11.776,
+    12.101
+   ],
+   [
+    "and",
+    12.176,
+    12.251
+   ],
+   [
+    "the",
+    12.276,
+    12.326
+   ],
+   [
+    "chair",
+    12.401,
+    12.676
+   ],
+   [
+    "starts",
+    12.726,
+    13.02
+   ],
+   [
+    "to",
+    13.076,
+    13.151
+   ],
+   [
+    "close.",
+    13.201,
+    13.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s568_005": {
+  "start": 14.085,
+  "end": 16.685,
+  "onsets": [],
+  "text": "It eats her sleeve, her backpack, and half her hair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    14.376,
+    14.451
+   ],
+   [
+    "eats",
+    14.501,
+    14.701
+   ],
+   [
+    "her",
+    14.726,
+    14.801
+   ],
+   [
+    "sleeve,",
+    14.901,
+    15.301
+   ],
+   [
+    "her",
+    15.351,
+    15.451
+   ],
+   [
+    "backpack,",
+    15.501,
+    15.951
+   ],
+   [
+    "and",
+    16.001,
+    16.076
+   ],
+   [
+    "half",
+    16.126,
+    16.301
+   ],
+   [
+    "her",
+    16.326,
+    16.401
+   ],
+   [
+    "hair.",
+    16.451,
+    16.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s568_006": {
+  "start": 16.685,
+  "end": 19.485,
+  "onsets": [],
+  "text": "Three workers pull, and the chair won't let go.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Three",
+    17.076,
+    17.276
+   ],
+   [
+    "workers",
+    17.326,
+    17.69
+   ],
+   [
+    "pull,",
+    17.776,
+    18.101
+   ],
+   [
+    "and",
+    18.176,
+    18.251
+   ],
+   [
+    "the",
+    18.276,
+    18.326
+   ],
+   [
+    "chair",
+    18.401,
+    18.651
+   ],
+   [
+    "won't",
+    18.701,
+    18.901
+   ],
+   [
+    "let",
+    18.951,
+    19.126
+   ],
+   [
+    "go.",
+    19.176,
+    19.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s568_007": {
+  "start": 19.485,
+  "end": 23.005,
+  "onsets": [],
+  "text": "So a firefighter unscrews it from the floor and says good luck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    19.876,
+    19.976
+   ],
+   [
+    "a",
+    19.976,
+    20.126
+   ],
+   [
+    "firefighter",
+    20.126,
+    20.751
+   ],
+   [
+    "unscrews",
+    20.876,
+    21.326
+   ],
+   [
+    "it",
+    21.351,
+    21.401
+   ],
+   [
+    "from",
+    21.451,
+    21.601
+   ],
+   [
+    "the",
+    21.601,
+    21.651
+   ],
+   [
+    "floor",
+    21.726,
+    22.026
+   ],
+   [
+    "and",
+    22.076,
+    22.151
+   ],
+   [
+    "says",
+    22.226,
+    22.476
+   ],
+   [
+    "good",
+    22.526,
+    22.701
+   ],
+   [
+    "luck.",
+    22.751,
+    22.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s568_008": {
+  "start": 23.005,
+  "end": 25.765,
+  "onsets": [],
+  "text": "She rides the bus home, and nobody asks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.401,
+    23.476
+   ],
+   [
+    "rides",
+    23.526,
+    23.851
+   ],
+   [
+    "the",
+    23.901,
+    23.951
+   ],
+   [
+    "bus",
+    24.001,
+    24.176
+   ],
+   [
+    "home,",
+    24.226,
+    24.551
+   ],
+   [
+    "and",
+    24.626,
+    24.701
+   ],
+   [
+    "nobody",
+    24.751,
+    25.176
+   ],
+   [
+    "asks.",
+    25.251,
+    25.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s568_009": {
+  "start": 25.765,
+  "end": 29.33,
+  "onsets": [],
+  "text": "Then she leans back, and the footrest comes up under an old man's feet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    26.101,
+    26.276
+   ],
+   [
+    "she",
+    26.326,
+    26.401
+   ],
+   [
+    "leans",
+    26.451,
+    26.701
+   ],
+   [
+    "back,",
+    26.751,
+    27.026
+   ],
+   [
+    "and",
+    27.076,
+    27.151
+   ],
+   [
+    "the",
+    27.176,
+    27.226
+   ],
+   [
+    "footrest",
+    27.301,
+    27.7
+   ],
+   [
+    "comes",
+    27.751,
+    27.951
+   ],
+   [
+    "up",
+    27.976,
+    28.101
+   ],
+   [
+    "under",
+    28.126,
+    28.301
+   ],
+   [
+    "an",
+    28.326,
+    28.376
+   ],
+   [
+    "old",
+    28.426,
+    28.651
+   ],
+   [
+    "man's",
+    28.701,
+    28.976
+   ],
+   [
+    "feet.",
+    29.051,
+    29.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
