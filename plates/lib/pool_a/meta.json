@@ -1,0 +1,83 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "water"
+ ],
+ "cam": {
+  "pos": [
+   0.075,
+   0.475,
+   1.6
+  ],
+  "look": [
+   0,
+   0.36,
+   -1.2
+  ],
+  "fov": 47
+ },
+ "focus": 1.5568397476940266,
+ "points": {
+  "standFeet": [
+   737.7,
+   3286.2,
+   0.8725
+  ],
+  "standChest": [
+   736.6,
+   2078.9,
+   0.8705
+  ],
+  "standHead": [
+   736.1,
+   1574.8,
+   0.8697
+  ],
+  "rightFeet": [
+   1568.4,
+   3237.6,
+   0.8756
+  ],
+  "rightChest": [
+   1579.8,
+   2059.6,
+   0.8737
+  ],
+  "rightHead": [
+   1584.5,
+   1568,
+   0.8729
+  ],
+  "surface": [
+   734.3,
+   2511.9,
+   0.8691
+  ],
+  "float": [
+   1597.1,
+   1847.9,
+   0.9379
+  ],
+  "floor": [
+   734.3,
+   2511.9,
+   0.8691
+  ]
+ },
+ "ppm": {
+  "standFeet": 2123.7,
+  "standChest": 2190.1,
+  "standHead": 2218.2,
+  "rightFeet": 2071.6,
+  "rightChest": 2134.8,
+  "rightHead": 2161.5,
+  "surface": 2203.2,
+  "float": 1042.3,
+  "floor": 2203.2
+ },
+ "quads": {},
+ "notes": "IN the POOL: a person standing chest-deep (standFeet = the pool floor, 0.92 m down; layer water covers the legs), lane ropes + umbrellas behind"
+}
