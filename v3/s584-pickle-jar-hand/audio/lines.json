@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s584_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy grabbed the last pickle and had to be cut free. Here's why.",
+  "file": "audio/s584_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s584_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a single pickle left, way down at the bottom.",
+  "file": "audio/s584_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s584_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His hand goes in flat, but it can't come out as a fist.",
+  "file": "audio/s584_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s584_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And he's not letting go of that pickle.",
+  "file": "audio/s584_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s584_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad pulls the jar, and they both go off the porch.",
+  "file": "audio/s584_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s584_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his hand's all swollen, so even a flat hand won't fit.",
+  "file": "audio/s584_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s584_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he goes to school like that, and he eats lunch with his left.",
+  "file": "audio/s584_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s584_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The shop teacher finds a tiny saw and cuts him out.",
+  "file": "audio/s584_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s584_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He eats the pickle, and the saw guy wants half.",
+  "file": "audio/s584_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

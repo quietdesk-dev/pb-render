@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s622_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy turned on a flashlight, and the whole camp saw everything. Here's what happened.",
+  "file": "audio/s622_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s622_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a dance at camp tonight, and he wants to ask a girl.",
+  "file": "audio/s622_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s622_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he turns on his flashlight, zips up his tent, and practices.",
+  "file": "audio/s622_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s622_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "With a light behind you, a tent wall works like a movie screen.",
+  "file": "audio/s622_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s622_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He bows, he spins, and he trips over his own shoes.",
+  "file": "audio/s622_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s622_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he hugs his pillow and gives it a really long kiss.",
+  "file": "audio/s622_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s622_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Outside, everybody forgets about their marshmallows.",
+  "file": "audio/s622_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s622_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He unzips the tent to get some air.",
+  "file": "audio/s622_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s622_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole camp's sitting there with popcorn, and she's in the front row.",
+  "file": "audio/s622_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s683_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl peeled her sunburn, and they locked down the whole school. Here's why.",
+  "file": "audio/s683_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s683_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She was at the beach on Saturday, and she forgot her arms.",
+  "file": "audio/s683_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s683_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Your body throws out burned skin, so by Wednesday, it's coming off.",
+  "file": "audio/s683_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s683_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets one piece that's as long as her arm.",
+  "file": "audio/s683_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s683_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bell rings, so she leaves it by the sink.",
+  "file": "audio/s683_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s683_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A teacher walks in, and she knows a snakeskin when she sees one.",
+  "file": "audio/s683_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s683_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They lock every door, and nobody's feet touch the floor.",
+  "file": "audio/s683_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s683_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A snake expert comes with a long hook and a pillowcase.",
+  "file": "audio/s683_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s683_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He picks it up, smells it, and says coconut.",
+  "file": "audio/s683_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

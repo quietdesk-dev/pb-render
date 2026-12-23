@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s669_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stood up from dinner, and the table came with him. Here's why.",
+  "file": "audio/s669_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s669_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's at a really fancy place, and his shirt keeps coming out.",
+  "file": "audio/s669_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s669_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he reaches under the table and tucks it in deep.",
+  "file": "audio/s669_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s669_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some of that's his shirt, and some of that's the tablecloth.",
+  "file": "audio/s669_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s669_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he gets up and goes to the bathroom.",
+  "file": "audio/s669_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s669_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The soup comes with him, then the bread, then somebody's birthday cake.",
+  "file": "audio/s669_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s669_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hears a crash, turns around, and tells everybody to be careful.",
+  "file": "audio/s669_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s669_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His date says it's fine, and she's already got her coat on.",
+  "file": "audio/s669_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s669_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The waiter follows him out to the parking lot, still holding the candle.",
+  "file": "audio/s669_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

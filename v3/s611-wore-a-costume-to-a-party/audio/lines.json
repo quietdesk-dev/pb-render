@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s611_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl wore a costume to a party and got trapped there. Here's what happened.",
+  "file": "audio/s611_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s611_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her cousin's invitation says dress up, so she comes as a lobster.",
+  "file": "audio/s611_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s611_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's her great-aunt's ninetieth birthday, with violins and tiny spoons.",
+  "file": "audio/s611_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s611_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She turns around, but the tail jams in the doorway.",
+  "file": "audio/s611_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s611_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Three waiters push, and the wall starts to crack.",
+  "file": "audio/s611_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s611_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So they sit her at the table, next to the melted butter.",
+  "file": "audio/s611_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s611_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cook comes out, looks at her, and crosses lobster off the menu.",
+  "file": "audio/s611_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s611_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then her great-aunt gets up and asks her to dance.",
+  "file": "audio/s611_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s611_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the family photo, everyone's in black, except for the lobster.",
+  "file": "audio/s611_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

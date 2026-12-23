@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s618_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got in the wrong taxi and robbed a bank. Here's what happened.",
+  "file": "audio/s618_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s618_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's late, and there's a car waiting right outside the bank.",
+  "file": "audio/s618_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s618_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps in and yells, go, go, go!",
+  "file": "audio/s618_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s618_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver's waiting for a bank robber, so he goes.",
+  "file": "audio/s618_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s618_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The robber runs out and stands there with his bags.",
+  "file": "audio/s618_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s618_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Five police cars come up behind them, and the guy looks at his phone.",
+  "file": "audio/s618_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s618_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He asks if they can stop for coffee.",
+  "file": "audio/s618_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s618_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They drive into a fountain, and he still gives him a tip.",
+  "file": "audio/s618_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s618_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In court, the judge asks him how many stars he gives the ride.",
+  "file": "audio/s618_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

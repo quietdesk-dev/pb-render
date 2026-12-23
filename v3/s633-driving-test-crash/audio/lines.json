@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s633_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took her driving test and closed the whole building. Here's what happened.",
+  "file": "audio/s633_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s633_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She stops at every sign, and she even waves at a squirrel.",
+  "file": "audio/s633_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s633_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tester writes down a perfect score.",
+  "file": "audio/s633_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s633_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All she has to do now is park in front of the office.",
+  "file": "audio/s633_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s633_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her foot's shaking, and it comes down on the wrong pedal.",
+  "file": "audio/s633_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s633_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go through the window, the front desk, and a very big plant.",
+  "file": "audio/s633_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s633_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's quiet, and the tester's still writing.",
+  "file": "audio/s633_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s633_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes away two points, because she forgot to signal.",
+  "file": "audio/s633_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s633_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man steps over her bumper and asks if window four is open.",
+  "file": "audio/s633_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

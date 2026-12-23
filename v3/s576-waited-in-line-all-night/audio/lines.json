@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s576_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy waited in line all night for the wrong thing. Here's what happened.",
+  "file": "audio/s576_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s576_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A new game console comes out in the morning, and he wants to be early.",
+  "file": "audio/s576_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s576_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's dark, there's a line, and everybody's got a blanket.",
+  "file": "audio/s576_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s576_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he gets in, and he doesn't ask.",
+  "file": "audio/s576_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s576_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An old farmer shares his soup and asks if he has a big yard.",
+  "file": "audio/s576_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s576_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At sunrise, he sees the game store, and it's across the street.",
+  "file": "audio/s576_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s576_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But he's next, and forty people are clapping for him.",
+  "file": "audio/s576_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s576_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man hands him a baby goat and says congratulations.",
+  "file": "audio/s576_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s576_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, he's holding a controller, and the goat's holding the other one.",
+  "file": "audio/s576_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

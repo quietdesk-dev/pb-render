@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s594_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a pineapple, and it ate him back. Here's why.",
+  "file": "audio/s594_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s594_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's watching a movie, and he eats the whole thing with a spoon.",
+  "file": "audio/s594_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s594_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Halfway through, his tongue starts to burn, but it tastes so good.",
+  "file": "audio/s594_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s594_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Pineapple has something in it that breaks down meat.",
+  "file": "audio/s594_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s594_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And a tongue is meat.",
+  "file": "audio/s594_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s594_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the end, his lips are stinging, and there's blood on the spoon.",
+  "file": "audio/s594_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s594_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He texts his mom, because he can't say any words with an S.",
+  "file": "audio/s594_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s594_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A few days later, his tongue's good as new.",
+  "file": "audio/s594_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s594_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the store, he crawls past the pineapples so they can't see him.",
+  "file": "audio/s594_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

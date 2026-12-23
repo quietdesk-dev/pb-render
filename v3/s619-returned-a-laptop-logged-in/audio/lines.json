@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s619_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl returned a laptop, and the whole mall saw her dance. Here's why.",
+  "file": "audio/s619_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s619_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The laptop's too slow, so she takes it back.",
+  "file": "audio/s619_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s619_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But she never signed out, and they put it on display.",
+  "file": "audio/s619_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s619_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hooked up to every TV, and it starts playing her videos.",
+  "file": "audio/s619_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s619_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There she is in a bedsheet cape, singing into a hairbrush.",
+  "file": "audio/s619_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s619_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A crowd shows up, and a grandpa does the whole dance.",
+  "file": "audio/s619_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s619_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she walks in for a charger, and everybody turns around.",
+  "file": "audio/s619_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s619_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They won't move until she does the big finish.",
+  "file": "audio/s619_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s619_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man buys the biggest TV and asks if she comes with it.",
+  "file": "audio/s619_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

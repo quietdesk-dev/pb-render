@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s505_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy put up Halloween decorations, and nobody would save him. Here's why.",
+  "file": "audio/s505_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s505_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's on the roof, hanging up a giant spider.",
+  "file": "audio/s505_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s505_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His foot slips, the ladder falls, and his belt catches on the gutter.",
+  "file": "audio/s505_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s505_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's hanging there, kicking and yelling for help.",
+  "file": "audio/s505_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s505_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A family walks by, stops, and claps.",
+  "file": "audio/s505_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s505_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody says he looks so real, and they all take pictures.",
+  "file": "audio/s505_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s505_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some Halloween displays look so real that people call the police.",
+  "file": "audio/s505_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s505_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After dark, the kids come by, and they throw candy at him.",
+  "file": "audio/s505_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s505_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, he wins first place for best decorations.",
+  "file": "audio/s505_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
