@@ -1,0 +1,18 @@
+{
+ "stub": "s514-chocolate-in-your-back-pocket",
+ "mode": "plain",
+ "phonemes": 562,
+ "batches": [
+  [
+   279,
+   282
+  ]
+ ],
+ "take_s": 29.212,
+ "words": 102,
+ "words_per_s": 3.49,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.635,
+ "problems": []
+}
