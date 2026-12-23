@@ -1,0 +1,637 @@
+{
+ "s600_001": {
+  "start": 0.0,
+  "end": 4.325,
+  "onsets": [],
+  "text": "This girl borrowed her sister's shirt and spent every dollar she had. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "borrowed",
+    0.551,
+    0.951
+   ],
+   [
+    "her",
+    0.976,
+    1.051
+   ],
+   [
+    "sister's",
+    1.126,
+    1.476
+   ],
+   [
+    "shirt",
+    1.576,
+    1.826
+   ],
+   [
+    "and",
+    1.851,
+    1.926
+   ],
+   [
+    "spent",
+    1.976,
+    2.151
+   ],
+   [
+    "every",
+    2.201,
+    2.451
+   ],
+   [
+    "dollar",
+    2.501,
+    2.801
+   ],
+   [
+    "she",
+    2.851,
+    2.951
+   ],
+   [
+    "had.",
+    3.001,
+    3.28
+   ],
+   [
+    "Here's",
+    3.626,
+    3.876
+   ],
+   [
+    "why.",
+    3.951,
+    4.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s600_002": {
+  "start": 4.325,
+  "end": 7.685,
+  "onsets": [],
+  "text": "She didn't ask, and it's her sister's favorite shirt in the world.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.676,
+    4.751
+   ],
+   [
+    "didn't",
+    4.776,
+    4.951
+   ],
+   [
+    "ask,",
+    5.026,
+    5.351
+   ],
+   [
+    "and",
+    5.426,
+    5.501
+   ],
+   [
+    "it's",
+    5.526,
+    5.626
+   ],
+   [
+    "her",
+    5.651,
+    5.751
+   ],
+   [
+    "sister's",
+    5.826,
+    6.251
+   ],
+   [
+    "favorite",
+    6.326,
+    6.726
+   ],
+   [
+    "shirt",
+    6.801,
+    7.026
+   ],
+   [
+    "in",
+    7.051,
+    7.151
+   ],
+   [
+    "the",
+    7.151,
+    7.201
+   ],
+   [
+    "world.",
+    7.251,
+    7.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s600_003": {
+  "start": 7.685,
+  "end": 10.905,
+  "onsets": [],
+  "text": "At lunch, one meatball rolls all the way down the front.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    8.051,
+    8.151
+   ],
+   [
+    "lunch,",
+    8.201,
+    8.52
+   ],
+   [
+    "one",
+    8.701,
+    8.876
+   ],
+   [
+    "meatball",
+    8.926,
+    9.351
+   ],
+   [
+    "rolls",
+    9.401,
+    9.701
+   ],
+   [
+    "all",
+    9.776,
+    9.976
+   ],
+   [
+    "the",
+    10.001,
+    10.051
+   ],
+   [
+    "way",
+    10.101,
+    10.276
+   ],
+   [
+    "down",
+    10.326,
+    10.476
+   ],
+   [
+    "the",
+    10.501,
+    10.551
+   ],
+   [
+    "front.",
+    10.626,
+    10.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s600_004": {
+  "start": 10.905,
+  "end": 13.475,
+  "onsets": [],
+  "text": "She rubs it, and the stain gets bigger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    11.276,
+    11.351
+   ],
+   [
+    "rubs",
+    11.401,
+    11.651
+   ],
+   [
+    "it,",
+    11.701,
+    11.776
+   ],
+   [
+    "and",
+    11.826,
+    11.901
+   ],
+   [
+    "the",
+    11.926,
+    11.976
+   ],
+   [
+    "stain",
+    12.051,
+    12.401
+   ],
+   [
+    "gets",
+    12.451,
+    12.66
+   ],
+   [
+    "bigger.",
+    12.726,
+    13.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s600_005": {
+  "start": 13.475,
+  "end": 16.415,
+  "onsets": [],
+  "text": "She irons it dry, and the picture on it melts.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    13.8,
+    13.925
+   ],
+   [
+    "irons",
+    14.0,
+    14.35
+   ],
+   [
+    "it",
+    14.4,
+    14.475
+   ],
+   [
+    "dry,",
+    14.55,
+    14.95
+   ],
+   [
+    "and",
+    15.0,
+    15.075
+   ],
+   [
+    "the",
+    15.1,
+    15.15
+   ],
+   [
+    "picture",
+    15.225,
+    15.6
+   ],
+   [
+    "on",
+    15.625,
+    15.725
+   ],
+   [
+    "it",
+    15.75,
+    15.85
+   ],
+   [
+    "melts.",
+    15.925,
+    16.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s600_006": {
+  "start": 16.415,
+  "end": 18.915,
+  "onsets": [],
+  "text": "She spends all her money on a brand new one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    16.75,
+    16.825
+   ],
+   [
+    "spends",
+    16.875,
+    17.175
+   ],
+   [
+    "all",
+    17.25,
+    17.45
+   ],
+   [
+    "her",
+    17.475,
+    17.575
+   ],
+   [
+    "money",
+    17.625,
+    17.875
+   ],
+   [
+    "on",
+    17.9,
+    17.975
+   ],
+   [
+    "a",
+    18.0,
+    18.025
+   ],
+   [
+    "brand",
+    18.1,
+    18.425
+   ],
+   [
+    "new",
+    18.475,
+    18.625
+   ],
+   [
+    "one.",
+    18.675,
+    18.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s600_007": {
+  "start": 18.915,
+  "end": 22.215,
+  "onsets": [],
+  "text": "Then she hides the old shirt at the bottom of her dad's drawer.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    19.25,
+    19.4
+   ],
+   [
+    "she",
+    19.45,
+    19.525
+   ],
+   [
+    "hides",
+    19.575,
+    19.85
+   ],
+   [
+    "the",
+    19.875,
+    19.95
+   ],
+   [
+    "old",
+    20.0,
+    20.225
+   ],
+   [
+    "shirt",
+    20.3,
+    20.525
+   ],
+   [
+    "at",
+    20.55,
+    20.6
+   ],
+   [
+    "the",
+    20.625,
+    20.675
+   ],
+   [
+    "bottom",
+    20.725,
+    21.05
+   ],
+   [
+    "of",
+    21.075,
+    21.125
+   ],
+   [
+    "her",
+    21.15,
+    21.25
+   ],
+   [
+    "dad's",
+    21.325,
+    21.675
+   ],
+   [
+    "drawer.",
+    21.75,
+    22.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s600_008": {
+  "start": 22.215,
+  "end": 25.125,
+  "onsets": [],
+  "text": "It almost works. Her sister hugs the new shirt.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    22.35,
+    22.4
+   ],
+   [
+    "almost",
+    22.425,
+    22.775
+   ],
+   [
+    "works.",
+    22.85,
+    23.24
+   ],
+   [
+    "Her",
+    23.625,
+    23.7
+   ],
+   [
+    "sister",
+    23.775,
+    24.125
+   ],
+   [
+    "hugs",
+    24.2,
+    24.5
+   ],
+   [
+    "the",
+    24.55,
+    24.6
+   ],
+   [
+    "new",
+    24.65,
+    24.8
+   ],
+   [
+    "shirt.",
+    24.875,
+    25.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s600_009": {
+  "start": 25.125,
+  "end": 28.74,
+  "onsets": [],
+  "text": "Then their dad comes to dinner in the old one, meatball and all.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    25.525,
+    25.675
+   ],
+   [
+    "their",
+    25.725,
+    25.85
+   ],
+   [
+    "dad",
+    25.925,
+    26.21
+   ],
+   [
+    "comes",
+    26.275,
+    26.5
+   ],
+   [
+    "to",
+    26.55,
+    26.575
+   ],
+   [
+    "dinner",
+    26.675,
+    26.875
+   ],
+   [
+    "in",
+    26.975,
+    27.075
+   ],
+   [
+    "the",
+    27.075,
+    27.125
+   ],
+   [
+    "old",
+    27.225,
+    27.45
+   ],
+   [
+    "one,",
+    27.5,
+    27.675
+   ],
+   [
+    "meatball",
+    27.75,
+    28.225
+   ],
+   [
+    "and",
+    28.275,
+    28.35
+   ],
+   [
+    "all.",
+    28.4,
+    28.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
