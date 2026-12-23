@@ -1,0 +1,672 @@
+{
+ "s443_001": {
+  "start": 0.0,
+  "end": 3.755,
+  "onsets": [],
+  "text": "This girl brushed her hair and knocked out her principal. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "girl",
+    0.248,
+    0.473
+   ],
+   [
+    "brushed",
+    0.523,
+    0.773
+   ],
+   [
+    "her",
+    0.798,
+    0.873
+   ],
+   [
+    "hair",
+    0.923,
+    1.173
+   ],
+   [
+    "and",
+    1.223,
+    1.298
+   ],
+   [
+    "knocked",
+    1.348,
+    1.623
+   ],
+   [
+    "out",
+    1.648,
+    1.773
+   ],
+   [
+    "her",
+    1.798,
+    1.873
+   ],
+   [
+    "principal.",
+    1.923,
+    2.38
+   ],
+   [
+    "Here's",
+    2.723,
+    2.973
+   ],
+   [
+    "why.",
+    3.048,
+    3.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s443_002": {
+  "start": 3.755,
+  "end": 6.665,
+  "onsets": [],
+  "text": "Graduation's in an hour, and she wants curls.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Graduation's",
+    3.823,
+    4.648
+   ],
+   [
+    "in",
+    4.698,
+    4.748
+   ],
+   [
+    "an",
+    4.773,
+    4.848
+   ],
+   [
+    "hour,",
+    4.923,
+    5.248
+   ],
+   [
+    "and",
+    5.298,
+    5.373
+   ],
+   [
+    "she",
+    5.423,
+    5.498
+   ],
+   [
+    "wants",
+    5.548,
+    5.798
+   ],
+   [
+    "curls.",
+    5.873,
+    6.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s443_003": {
+  "start": 6.665,
+  "end": 9.605,
+  "onsets": [],
+  "text": "She rolls her brush all the way up, and it won't roll back out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.773,
+    6.848
+   ],
+   [
+    "rolls",
+    6.898,
+    7.173
+   ],
+   [
+    "her",
+    7.198,
+    7.273
+   ],
+   [
+    "brush",
+    7.323,
+    7.62
+   ],
+   [
+    "all",
+    7.673,
+    7.823
+   ],
+   [
+    "the",
+    7.848,
+    7.898
+   ],
+   [
+    "way",
+    7.948,
+    8.123
+   ],
+   [
+    "up,",
+    8.173,
+    8.323
+   ],
+   [
+    "and",
+    8.373,
+    8.448
+   ],
+   [
+    "it",
+    8.473,
+    8.523
+   ],
+   [
+    "won't",
+    8.573,
+    8.798
+   ],
+   [
+    "roll",
+    8.848,
+    9.073
+   ],
+   [
+    "back",
+    9.123,
+    9.348
+   ],
+   [
+    "out.",
+    9.398,
+    9.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s443_004": {
+  "start": 9.605,
+  "end": 12.615,
+  "onsets": [],
+  "text": "Her mom pulls the brush, and her brother pulls her mom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    10.023,
+    10.123
+   ],
+   [
+    "mom",
+    10.198,
+    10.548
+   ],
+   [
+    "pulls",
+    10.598,
+    10.873
+   ],
+   [
+    "the",
+    10.923,
+    10.973
+   ],
+   [
+    "brush,",
+    11.048,
+    11.348
+   ],
+   [
+    "and",
+    11.398,
+    11.473
+   ],
+   [
+    "her",
+    11.498,
+    11.573
+   ],
+   [
+    "brother",
+    11.623,
+    11.848
+   ],
+   [
+    "pulls",
+    11.898,
+    12.123
+   ],
+   [
+    "her",
+    12.148,
+    12.223
+   ],
+   [
+    "mom.",
+    12.273,
+    12.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s443_005": {
+  "start": 12.615,
+  "end": 16.375,
+  "onsets": [],
+  "text": "They try peanut butter, and now the dog won't leave her alone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    13.023,
+    13.098
+   ],
+   [
+    "try",
+    13.148,
+    13.398
+   ],
+   [
+    "peanut",
+    13.473,
+    13.823
+   ],
+   [
+    "butter,",
+    13.873,
+    14.148
+   ],
+   [
+    "and",
+    14.223,
+    14.298
+   ],
+   [
+    "now",
+    14.348,
+    14.598
+   ],
+   [
+    "the",
+    14.648,
+    14.723
+   ],
+   [
+    "dog",
+    14.798,
+    15.098
+   ],
+   [
+    "won't",
+    15.148,
+    15.323
+   ],
+   [
+    "leave",
+    15.373,
+    15.573
+   ],
+   [
+    "her",
+    15.598,
+    15.698
+   ],
+   [
+    "alone.",
+    15.748,
+    16.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s443_006": {
+  "start": 16.375,
+  "end": 18.765,
+  "onsets": [],
+  "text": "So she pushes her cap down on top of it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    16.677,
+    16.777
+   ],
+   [
+    "she",
+    16.827,
+    16.902
+   ],
+   [
+    "pushes",
+    16.952,
+    17.277
+   ],
+   [
+    "her",
+    17.302,
+    17.402
+   ],
+   [
+    "cap",
+    17.477,
+    17.7
+   ],
+   [
+    "down",
+    17.752,
+    18.002
+   ],
+   [
+    "on",
+    18.027,
+    18.127
+   ],
+   [
+    "top",
+    18.177,
+    18.402
+   ],
+   [
+    "of",
+    18.427,
+    18.502
+   ],
+   [
+    "it.",
+    18.552,
+    18.602
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s443_007": {
+  "start": 18.765,
+  "end": 21.945,
+  "onsets": [],
+  "text": "In the car, the handle hits the window at every turn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    19.102,
+    19.202
+   ],
+   [
+    "the",
+    19.202,
+    19.277
+   ],
+   [
+    "car,",
+    19.352,
+    19.702
+   ],
+   [
+    "the",
+    19.777,
+    19.827
+   ],
+   [
+    "handle",
+    19.877,
+    20.227
+   ],
+   [
+    "hits",
+    20.277,
+    20.502
+   ],
+   [
+    "the",
+    20.552,
+    20.627
+   ],
+   [
+    "window",
+    20.677,
+    21.077
+   ],
+   [
+    "at",
+    21.127,
+    21.152
+   ],
+   [
+    "every",
+    21.227,
+    21.477
+   ],
+   [
+    "turn.",
+    21.552,
+    21.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s443_008": {
+  "start": 21.945,
+  "end": 26.425,
+  "onsets": [],
+  "text": "On stage, the principal hugs her, and the handle gets him right in the eye.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    22.352,
+    22.452
+   ],
+   [
+    "stage,",
+    22.527,
+    23.0
+   ],
+   [
+    "the",
+    23.052,
+    23.102
+   ],
+   [
+    "principal",
+    23.152,
+    23.577
+   ],
+   [
+    "hugs",
+    23.627,
+    23.902
+   ],
+   [
+    "her,",
+    23.927,
+    24.077
+   ],
+   [
+    "and",
+    24.177,
+    24.252
+   ],
+   [
+    "the",
+    24.277,
+    24.327
+   ],
+   [
+    "handle",
+    24.377,
+    24.727
+   ],
+   [
+    "gets",
+    24.777,
+    24.977
+   ],
+   [
+    "him",
+    25.002,
+    25.152
+   ],
+   [
+    "right",
+    25.227,
+    25.427
+   ],
+   [
+    "in",
+    25.452,
+    25.552
+   ],
+   [
+    "the",
+    25.552,
+    25.602
+   ],
+   [
+    "eye.",
+    25.702,
+    26.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s443_009": {
+  "start": 26.425,
+  "end": 30.047,
+  "onsets": [],
+  "text": "Everyone throws their caps, and hers flies off with the brush still in it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everyone",
+    26.477,
+    26.927
+   ],
+   [
+    "throws",
+    27.002,
+    27.302
+   ],
+   [
+    "their",
+    27.352,
+    27.46
+   ],
+   [
+    "caps,",
+    27.552,
+    27.927
+   ],
+   [
+    "and",
+    27.977,
+    28.052
+   ],
+   [
+    "hers",
+    28.077,
+    28.227
+   ],
+   [
+    "flies",
+    28.302,
+    28.702
+   ],
+   [
+    "off",
+    28.752,
+    28.927
+   ],
+   [
+    "with",
+    28.952,
+    29.077
+   ],
+   [
+    "the",
+    29.077,
+    29.127
+   ],
+   [
+    "brush",
+    29.177,
+    29.402
+   ],
+   [
+    "still",
+    29.477,
+    29.702
+   ],
+   [
+    "in",
+    29.752,
+    29.827
+   ],
+   [
+    "it.",
+    29.877,
+    29.927
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
