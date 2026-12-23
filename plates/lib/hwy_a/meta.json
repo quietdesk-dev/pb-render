@@ -1,0 +1,64 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.05,
+   0.75,
+   1.25
+  ],
+  "look": [
+   -0.2,
+   0.65,
+   -1.8
+  ],
+  "fov": 48
+ },
+ "focus": 1.5700318468107581,
+ "points": {
+  "standFeet": [
+   728.7,
+   2798.6,
+   0.8797
+  ],
+  "standChest": [
+   727.8,
+   1679.9,
+   0.8783
+  ],
+  "standHead": [
+   727.4,
+   1215.3,
+   0.8778
+  ],
+  "hood": [
+   672.7,
+   1756.4,
+   0.9104
+  ],
+  "cone": [
+   1572.4,
+   2292.6,
+   0.8819
+  ],
+  "floor": [
+   723.4,
+   2820.9,
+   0.8779
+  ]
+ },
+ "ppm": {
+  "standFeet": 1962.2,
+  "standChest": 2007.9,
+  "standHead": 2027,
+  "hood": 1470.9,
+  "cone": 1935.5,
+  "floor": 1992.2
+ },
+ "quads": {},
+ "notes": "HIGHWAY breakdown: a person on the shoulder in front of the stopped red car (standFeet, the hood behind them), an orange cone, traffic left"
+}
