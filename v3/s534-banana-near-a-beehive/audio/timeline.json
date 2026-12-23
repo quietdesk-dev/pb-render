@@ -1,0 +1,642 @@
+{
+ "s534_001": {
+  "start": 0.0,
+  "end": 3.925,
+  "onsets": [],
+  "text": "This guy ate a banana and got chased into a pond. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.22
+   ],
+   [
+    "guy",
+    0.276,
+    0.526
+   ],
+   [
+    "ate",
+    0.576,
+    0.751
+   ],
+   [
+    "a",
+    0.776,
+    0.801
+   ],
+   [
+    "banana",
+    0.851,
+    1.326
+   ],
+   [
+    "and",
+    1.376,
+    1.451
+   ],
+   [
+    "got",
+    1.501,
+    1.701
+   ],
+   [
+    "chased",
+    1.776,
+    2.076
+   ],
+   [
+    "into",
+    2.101,
+    2.301
+   ],
+   [
+    "a",
+    2.351,
+    2.376
+   ],
+   [
+    "pond.",
+    2.451,
+    2.85
+   ],
+   [
+    "Here's",
+    3.226,
+    3.476
+   ],
+   [
+    "why.",
+    3.551,
+    3.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s534_002": {
+  "start": 3.925,
+  "end": 6.855,
+  "onsets": [],
+  "text": "He's picking apples with his girlfriend, and he takes a break.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.251,
+    4.39
+   ],
+   [
+    "picking",
+    4.451,
+    4.726
+   ],
+   [
+    "apples",
+    4.801,
+    5.126
+   ],
+   [
+    "with",
+    5.151,
+    5.251
+   ],
+   [
+    "his",
+    5.276,
+    5.401
+   ],
+   [
+    "girlfriend,",
+    5.451,
+    5.951
+   ],
+   [
+    "and",
+    6.001,
+    6.076
+   ],
+   [
+    "he",
+    6.101,
+    6.176
+   ],
+   [
+    "takes",
+    6.226,
+    6.451
+   ],
+   [
+    "a",
+    6.476,
+    6.501
+   ],
+   [
+    "break.",
+    6.551,
+    6.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s534_003": {
+  "start": 6.855,
+  "end": 10.075,
+  "onsets": [],
+  "text": "He doesn't see that the boxes behind him are beehives.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.276,
+    7.351
+   ],
+   [
+    "doesn't",
+    7.376,
+    7.626
+   ],
+   [
+    "see",
+    7.701,
+    7.901
+   ],
+   [
+    "that",
+    7.951,
+    8.101
+   ],
+   [
+    "the",
+    8.101,
+    8.151
+   ],
+   [
+    "boxes",
+    8.201,
+    8.626
+   ],
+   [
+    "behind",
+    8.676,
+    9.026
+   ],
+   [
+    "him",
+    9.051,
+    9.201
+   ],
+   [
+    "are",
+    9.251,
+    9.351
+   ],
+   [
+    "beehives.",
+    9.401,
+    9.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s534_004": {
+  "start": 10.075,
+  "end": 14.085,
+  "onsets": [],
+  "text": "When a bee stings, it makes a smell that tells the others to attack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    10.376,
+    10.476
+   ],
+   [
+    "a",
+    10.501,
+    10.526
+   ],
+   [
+    "bee",
+    10.576,
+    10.726
+   ],
+   [
+    "stings,",
+    10.801,
+    11.251
+   ],
+   [
+    "it",
+    11.326,
+    11.376
+   ],
+   [
+    "makes",
+    11.426,
+    11.626
+   ],
+   [
+    "a",
+    11.651,
+    11.701
+   ],
+   [
+    "smell",
+    11.801,
+    12.126
+   ],
+   [
+    "that",
+    12.176,
+    12.276
+   ],
+   [
+    "tells",
+    12.326,
+    12.601
+   ],
+   [
+    "the",
+    12.626,
+    12.726
+   ],
+   [
+    "others",
+    12.776,
+    13.07
+   ],
+   [
+    "to",
+    13.126,
+    13.226
+   ],
+   [
+    "attack.",
+    13.276,
+    13.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s534_005": {
+  "start": 14.085,
+  "end": 17.955,
+  "onsets": [],
+  "text": "Bananas have that same smell, so he smells like an alarm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Bananas",
+    14.351,
+    14.826
+   ],
+   [
+    "have",
+    14.876,
+    15.051
+   ],
+   [
+    "that",
+    15.101,
+    15.276
+   ],
+   [
+    "same",
+    15.351,
+    15.601
+   ],
+   [
+    "smell,",
+    15.701,
+    16.026
+   ],
+   [
+    "so",
+    16.101,
+    16.201
+   ],
+   [
+    "he",
+    16.226,
+    16.301
+   ],
+   [
+    "smells",
+    16.401,
+    16.826
+   ],
+   [
+    "like",
+    16.876,
+    17.026
+   ],
+   [
+    "an",
+    17.051,
+    17.101
+   ],
+   [
+    "alarm.",
+    17.151,
+    17.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s534_006": {
+  "start": 17.955,
+  "end": 20.145,
+  "onsets": [],
+  "text": "He runs, and he takes the banana with him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    18.026,
+    18.126
+   ],
+   [
+    "runs,",
+    18.201,
+    18.626
+   ],
+   [
+    "and",
+    18.676,
+    18.751
+   ],
+   [
+    "he",
+    18.776,
+    18.851
+   ],
+   [
+    "takes",
+    18.901,
+    19.15
+   ],
+   [
+    "the",
+    19.176,
+    19.226
+   ],
+   [
+    "banana",
+    19.276,
+    19.676
+   ],
+   [
+    "with",
+    19.726,
+    19.826
+   ],
+   [
+    "him.",
+    19.851,
+    20.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s534_007": {
+  "start": 20.145,
+  "end": 22.365,
+  "onsets": [],
+  "text": "He jumps in the pond, still holding it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.451,
+    20.526
+   ],
+   [
+    "jumps",
+    20.576,
+    20.901
+   ],
+   [
+    "in",
+    20.926,
+    21.026
+   ],
+   [
+    "the",
+    21.026,
+    21.076
+   ],
+   [
+    "pond,",
+    21.126,
+    21.526
+   ],
+   [
+    "still",
+    21.601,
+    21.826
+   ],
+   [
+    "holding",
+    21.876,
+    22.251
+   ],
+   [
+    "it.",
+    22.301,
+    22.351
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s534_008": {
+  "start": 22.365,
+  "end": 25.465,
+  "onsets": [],
+  "text": "She yells to drop the banana, and he finally does.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    22.801,
+    22.876
+   ],
+   [
+    "yells",
+    22.926,
+    23.21
+   ],
+   [
+    "to",
+    23.276,
+    23.351
+   ],
+   [
+    "drop",
+    23.401,
+    23.59
+   ],
+   [
+    "the",
+    23.676,
+    23.726
+   ],
+   [
+    "banana,",
+    23.776,
+    24.226
+   ],
+   [
+    "and",
+    24.276,
+    24.351
+   ],
+   [
+    "he",
+    24.376,
+    24.451
+   ],
+   [
+    "finally",
+    24.526,
+    24.951
+   ],
+   [
+    "does.",
+    25.001,
+    25.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s534_009": {
+  "start": 25.465,
+  "end": 29.276,
+  "onsets": [],
+  "text": "He stays under with a straw, and a frog keeps trying to sit on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    25.776,
+    25.851
+   ],
+   [
+    "stays",
+    25.901,
+    26.176
+   ],
+   [
+    "under",
+    26.201,
+    26.401
+   ],
+   [
+    "with",
+    26.426,
+    26.526
+   ],
+   [
+    "a",
+    26.551,
+    26.576
+   ],
+   [
+    "straw,",
+    26.651,
+    27.051
+   ],
+   [
+    "and",
+    27.101,
+    27.176
+   ],
+   [
+    "a",
+    27.201,
+    27.226
+   ],
+   [
+    "frog",
+    27.301,
+    27.66
+   ],
+   [
+    "keeps",
+    27.726,
+    27.976
+   ],
+   [
+    "trying",
+    28.026,
+    28.251
+   ],
+   [
+    "to",
+    28.276,
+    28.351
+   ],
+   [
+    "sit",
+    28.426,
+    28.551
+   ],
+   [
+    "on",
+    28.576,
+    28.726
+   ],
+   [
+    "it.",
+    28.776,
+    29.276
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
