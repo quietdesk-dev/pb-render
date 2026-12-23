@@ -1,0 +1,657 @@
+{
+ "s469_001": {
+  "start": 0.0,
+  "end": 4.105,
+  "onsets": [],
+  "text": "This girl ate some cake and got engaged by accident. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "ate",
+    0.551,
+    0.726
+   ],
+   [
+    "some",
+    0.776,
+    0.926
+   ],
+   [
+    "cake",
+    1.001,
+    1.301
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "got",
+    1.451,
+    1.601
+   ],
+   [
+    "engaged",
+    1.626,
+    2.12
+   ],
+   [
+    "by",
+    2.176,
+    2.326
+   ],
+   [
+    "accident.",
+    2.401,
+    2.81
+   ],
+   [
+    "Here's",
+    3.151,
+    3.376
+   ],
+   [
+    "what",
+    3.426,
+    3.551
+   ],
+   [
+    "happened.",
+    3.601,
+    4.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s469_002": {
+  "start": 4.105,
+  "end": 7.745,
+  "onsets": [],
+  "text": "She's out for her mom's birthday at the fanciest place in town.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.426,
+    4.551
+   ],
+   [
+    "out",
+    4.576,
+    4.751
+   ],
+   [
+    "for",
+    4.801,
+    4.901
+   ],
+   [
+    "her",
+    4.926,
+    5.026
+   ],
+   [
+    "mom's",
+    5.101,
+    5.426
+   ],
+   [
+    "birthday",
+    5.476,
+    5.951
+   ],
+   [
+    "at",
+    6.001,
+    6.051
+   ],
+   [
+    "the",
+    6.076,
+    6.126
+   ],
+   [
+    "fanciest",
+    6.201,
+    6.7
+   ],
+   [
+    "place",
+    6.776,
+    7.051
+   ],
+   [
+    "in",
+    7.101,
+    7.201
+   ],
+   [
+    "town.",
+    7.251,
+    7.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s469_003": {
+  "start": 7.745,
+  "end": 11.035,
+  "onsets": [],
+  "text": "In the kitchen, the waiter mixes up two slices of cake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    8.101,
+    8.201
+   ],
+   [
+    "the",
+    8.201,
+    8.251
+   ],
+   [
+    "kitchen,",
+    8.301,
+    8.8
+   ],
+   [
+    "the",
+    8.901,
+    8.976
+   ],
+   [
+    "waiter",
+    9.026,
+    9.326
+   ],
+   [
+    "mixes",
+    9.376,
+    9.651
+   ],
+   [
+    "up",
+    9.726,
+    9.826
+   ],
+   [
+    "two",
+    9.901,
+    10.076
+   ],
+   [
+    "slices",
+    10.151,
+    10.601
+   ],
+   [
+    "of",
+    10.626,
+    10.701
+   ],
+   [
+    "cake.",
+    10.751,
+    11.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s469_004": {
+  "start": 11.035,
+  "end": 15.285,
+  "onsets": [],
+  "text": "She bites hers, hits something hard, and pulls out a diamond ring.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    11.451,
+    11.526
+   ],
+   [
+    "bites",
+    11.576,
+    11.851
+   ],
+   [
+    "hers,",
+    11.901,
+    12.32
+   ],
+   [
+    "hits",
+    12.426,
+    12.601
+   ],
+   [
+    "something",
+    12.651,
+    12.926
+   ],
+   [
+    "hard,",
+    12.976,
+    13.301
+   ],
+   [
+    "and",
+    13.351,
+    13.426
+   ],
+   [
+    "pulls",
+    13.476,
+    13.726
+   ],
+   [
+    "out",
+    13.751,
+    13.876
+   ],
+   [
+    "a",
+    13.901,
+    13.951
+   ],
+   [
+    "diamond",
+    14.026,
+    14.501
+   ],
+   [
+    "ring.",
+    14.576,
+    14.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s469_005": {
+  "start": 15.285,
+  "end": 18.135,
+  "onsets": [],
+  "text": "She holds it up, and three violins start playing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    15.592,
+    15.692
+   ],
+   [
+    "holds",
+    15.742,
+    16.017
+   ],
+   [
+    "it",
+    16.042,
+    16.092
+   ],
+   [
+    "up,",
+    16.142,
+    16.292
+   ],
+   [
+    "and",
+    16.342,
+    16.417
+   ],
+   [
+    "three",
+    16.492,
+    16.667
+   ],
+   [
+    "violins",
+    16.717,
+    17.217
+   ],
+   [
+    "start",
+    17.267,
+    17.46
+   ],
+   [
+    "playing.",
+    17.542,
+    17.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s469_006": {
+  "start": 18.135,
+  "end": 21.775,
+  "onsets": [],
+  "text": "A guy runs over, drops to one knee, and squeezes his eyes shut.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    18.342,
+    18.392
+   ],
+   [
+    "guy",
+    18.442,
+    18.717
+   ],
+   [
+    "runs",
+    18.767,
+    18.967
+   ],
+   [
+    "over,",
+    19.017,
+    19.292
+   ],
+   [
+    "drops",
+    19.367,
+    19.692
+   ],
+   [
+    "to",
+    19.742,
+    19.817
+   ],
+   [
+    "one",
+    19.867,
+    20.042
+   ],
+   [
+    "knee,",
+    20.092,
+    20.292
+   ],
+   [
+    "and",
+    20.342,
+    20.417
+   ],
+   [
+    "squeezes",
+    20.492,
+    20.917
+   ],
+   [
+    "his",
+    20.942,
+    21.067
+   ],
+   [
+    "eyes",
+    21.142,
+    21.442
+   ],
+   [
+    "shut.",
+    21.542,
+    21.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s469_007": {
+  "start": 21.775,
+  "end": 25.345,
+  "onsets": [],
+  "text": "The whole room is staring at her, so she panics and says yes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.217,
+    22.267
+   ],
+   [
+    "whole",
+    22.317,
+    22.542
+   ],
+   [
+    "room",
+    22.592,
+    22.792
+   ],
+   [
+    "is",
+    22.817,
+    22.867
+   ],
+   [
+    "staring",
+    22.942,
+    23.317
+   ],
+   [
+    "at",
+    23.367,
+    23.417
+   ],
+   [
+    "her,",
+    23.442,
+    23.542
+   ],
+   [
+    "so",
+    23.617,
+    23.717
+   ],
+   [
+    "she",
+    23.767,
+    23.842
+   ],
+   [
+    "panics",
+    23.892,
+    24.267
+   ],
+   [
+    "and",
+    24.292,
+    24.367
+   ],
+   [
+    "says",
+    24.442,
+    24.667
+   ],
+   [
+    "yes.",
+    24.717,
+    25.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s469_008": {
+  "start": 25.345,
+  "end": 28.645,
+  "onsets": [],
+  "text": "Everybody cheers, he opens his eyes, and they both scream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everybody",
+    25.392,
+    25.892
+   ],
+   [
+    "cheers,",
+    25.967,
+    26.417
+   ],
+   [
+    "he",
+    26.492,
+    26.567
+   ],
+   [
+    "opens",
+    26.617,
+    26.942
+   ],
+   [
+    "his",
+    26.967,
+    27.092
+   ],
+   [
+    "eyes,",
+    27.167,
+    27.517
+   ],
+   [
+    "and",
+    27.567,
+    27.642
+   ],
+   [
+    "they",
+    27.667,
+    27.767
+   ],
+   [
+    "both",
+    27.842,
+    28.092
+   ],
+   [
+    "scream.",
+    28.167,
+    28.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s469_009": {
+  "start": 28.645,
+  "end": 32.412,
+  "onsets": [],
+  "text": "His real girlfriend's two tables over, still waiting for her cake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    29.042,
+    29.192
+   ],
+   [
+    "real",
+    29.267,
+    29.492
+   ],
+   [
+    "girlfriend's",
+    29.542,
+    30.04
+   ],
+   [
+    "two",
+    30.117,
+    30.29
+   ],
+   [
+    "tables",
+    30.342,
+    30.717
+   ],
+   [
+    "over,",
+    30.767,
+    31.067
+   ],
+   [
+    "still",
+    31.142,
+    31.367
+   ],
+   [
+    "waiting",
+    31.417,
+    31.742
+   ],
+   [
+    "for",
+    31.792,
+    31.892
+   ],
+   [
+    "her",
+    31.917,
+    31.992
+   ],
+   [
+    "cake.",
+    32.042,
+    32.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
