@@ -1,0 +1,18 @@
+{
+ "stub": "s557-boat-in-truck-out",
+ "mode": "plain",
+ "phonemes": 523,
+ "batches": [
+  [
+   290,
+   232
+  ]
+ ],
+ "take_s": 27.74,
+ "words": 98,
+ "words_per_s": 3.53,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 1.02,
+ "problems": []
+}

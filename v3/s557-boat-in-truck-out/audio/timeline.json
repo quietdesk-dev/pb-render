@@ -1,0 +1,627 @@
+{
+ "s557_001": {
+  "start": 0.0,
+  "end": 3.525,
+  "onsets": [],
+  "text": "This guy put his boat in the lake and lost his truck. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "put",
+    0.551,
+    0.651
+   ],
+   [
+    "his",
+    0.676,
+    0.801
+   ],
+   [
+    "boat",
+    0.851,
+    1.051
+   ],
+   [
+    "in",
+    1.076,
+    1.176
+   ],
+   [
+    "the",
+    1.176,
+    1.226
+   ],
+   [
+    "lake",
+    1.276,
+    1.501
+   ],
+   [
+    "and",
+    1.526,
+    1.601
+   ],
+   [
+    "lost",
+    1.651,
+    1.876
+   ],
+   [
+    "his",
+    1.901,
+    2.026
+   ],
+   [
+    "truck.",
+    2.101,
+    2.39
+   ],
+   [
+    "Here's",
+    2.601,
+    2.826
+   ],
+   [
+    "what",
+    2.876,
+    3.001
+   ],
+   [
+    "happened.",
+    3.051,
+    3.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s557_002": {
+  "start": 3.525,
+  "end": 6.945,
+  "onsets": [],
+  "text": "He backs his trailer into the water, and the boat won't slide off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.876,
+    3.951
+   ],
+   [
+    "backs",
+    4.001,
+    4.251
+   ],
+   [
+    "his",
+    4.276,
+    4.4
+   ],
+   [
+    "trailer",
+    4.476,
+    4.826
+   ],
+   [
+    "into",
+    4.851,
+    5.001
+   ],
+   [
+    "the",
+    5.026,
+    5.101
+   ],
+   [
+    "water,",
+    5.176,
+    5.476
+   ],
+   [
+    "and",
+    5.526,
+    5.601
+   ],
+   [
+    "the",
+    5.626,
+    5.676
+   ],
+   [
+    "boat",
+    5.751,
+    5.976
+   ],
+   [
+    "won't",
+    6.026,
+    6.226
+   ],
+   [
+    "slide",
+    6.301,
+    6.626
+   ],
+   [
+    "off.",
+    6.676,
+    6.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s557_003": {
+  "start": 6.945,
+  "end": 9.015,
+  "onsets": [],
+  "text": "So he jumps out, and he pushes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.326,
+    7.426
+   ],
+   [
+    "he",
+    7.451,
+    7.526
+   ],
+   [
+    "jumps",
+    7.576,
+    7.901
+   ],
+   [
+    "out,",
+    7.951,
+    8.176
+   ],
+   [
+    "and",
+    8.226,
+    8.301
+   ],
+   [
+    "he",
+    8.326,
+    8.401
+   ],
+   [
+    "pushes.",
+    8.451,
+    8.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s557_004": {
+  "start": 9.015,
+  "end": 11.185,
+  "onsets": [],
+  "text": "He forgets one thing, the parking brake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.276,
+    9.351
+   ],
+   [
+    "forgets",
+    9.401,
+    9.776
+   ],
+   [
+    "one",
+    9.826,
+    10.001
+   ],
+   [
+    "thing,",
+    10.076,
+    10.301
+   ],
+   [
+    "the",
+    10.351,
+    10.401
+   ],
+   [
+    "parking",
+    10.451,
+    10.826
+   ],
+   [
+    "brake.",
+    10.876,
+    11.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s557_005": {
+  "start": 11.185,
+  "end": 14.855,
+  "onsets": [],
+  "text": "The boat slides in, then the trailer does, and then the truck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.551,
+    11.601
+   ],
+   [
+    "boat",
+    11.651,
+    11.876
+   ],
+   [
+    "slides",
+    11.951,
+    12.401
+   ],
+   [
+    "in,",
+    12.451,
+    12.676
+   ],
+   [
+    "then",
+    12.751,
+    12.851
+   ],
+   [
+    "the",
+    12.876,
+    12.926
+   ],
+   [
+    "trailer",
+    13.001,
+    13.351
+   ],
+   [
+    "does,",
+    13.401,
+    13.726
+   ],
+   [
+    "and",
+    13.801,
+    13.876
+   ],
+   [
+    "then",
+    13.901,
+    14.001
+   ],
+   [
+    "the",
+    14.026,
+    14.076
+   ],
+   [
+    "truck.",
+    14.151,
+    14.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s557_006": {
+  "start": 14.855,
+  "end": 17.255,
+  "onsets": [],
+  "text": "He grabs the bumper, and it pulls him in too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.141,
+    15.216
+   ],
+   [
+    "grabs",
+    15.266,
+    15.616
+   ],
+   [
+    "the",
+    15.666,
+    15.716
+   ],
+   [
+    "bumper,",
+    15.766,
+    16.091
+   ],
+   [
+    "and",
+    16.141,
+    16.216
+   ],
+   [
+    "it",
+    16.241,
+    16.291
+   ],
+   [
+    "pulls",
+    16.341,
+    16.591
+   ],
+   [
+    "him",
+    16.616,
+    16.741
+   ],
+   [
+    "in",
+    16.791,
+    16.916
+   ],
+   [
+    "too.",
+    16.991,
+    17.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s557_007": {
+  "start": 17.255,
+  "end": 20.825,
+  "onsets": [],
+  "text": "The radio plays one more song, and then it's just bubbles.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.616,
+    17.691
+   ],
+   [
+    "radio",
+    17.741,
+    18.16
+   ],
+   [
+    "plays",
+    18.216,
+    18.491
+   ],
+   [
+    "one",
+    18.541,
+    18.716
+   ],
+   [
+    "more",
+    18.766,
+    18.966
+   ],
+   [
+    "song,",
+    19.066,
+    19.391
+   ],
+   [
+    "and",
+    19.466,
+    19.541
+   ],
+   [
+    "then",
+    19.566,
+    19.691
+   ],
+   [
+    "it's",
+    19.741,
+    19.89
+   ],
+   [
+    "just",
+    19.941,
+    20.166
+   ],
+   [
+    "bubbles.",
+    20.241,
+    20.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s557_008": {
+  "start": 20.825,
+  "end": 23.255,
+  "onsets": [],
+  "text": "A little boy asks if he can do it again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.041,
+    21.066
+   ],
+   [
+    "little",
+    21.116,
+    21.291
+   ],
+   [
+    "boy",
+    21.366,
+    21.666
+   ],
+   [
+    "asks",
+    21.741,
+    22.116
+   ],
+   [
+    "if",
+    22.166,
+    22.241
+   ],
+   [
+    "he",
+    22.266,
+    22.341
+   ],
+   [
+    "can",
+    22.391,
+    22.491
+   ],
+   [
+    "do",
+    22.541,
+    22.641
+   ],
+   [
+    "it",
+    22.691,
+    22.791
+   ],
+   [
+    "again.",
+    22.841,
+    23.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s557_009": {
+  "start": 23.255,
+  "end": 27.43,
+  "onsets": [],
+  "text": "The boat floats there just fine, tied to a truck nobody can see.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.566,
+    23.616
+   ],
+   [
+    "boat",
+    23.666,
+    23.891
+   ],
+   [
+    "floats",
+    23.966,
+    24.291
+   ],
+   [
+    "there",
+    24.341,
+    24.491
+   ],
+   [
+    "just",
+    24.541,
+    24.766
+   ],
+   [
+    "fine,",
+    24.841,
+    25.291
+   ],
+   [
+    "tied",
+    25.391,
+    25.691
+   ],
+   [
+    "to",
+    25.741,
+    25.841
+   ],
+   [
+    "a",
+    25.891,
+    25.941
+   ],
+   [
+    "truck",
+    26.016,
+    26.241
+   ],
+   [
+    "nobody",
+    26.316,
+    26.766
+   ],
+   [
+    "can",
+    26.816,
+    26.966
+   ],
+   [
+    "see.",
+    27.041,
+    27.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
