@@ -1,0 +1,70 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.125,
+   0.85,
+   1.9
+  ],
+  "look": [
+   0,
+   0.625,
+   -2.25
+  ],
+  "fov": 54
+ },
+ "focus": 2.068967133620058,
+ "points": {
+  "standFeet": [
+   724.7,
+   2434.7,
+   0.905
+  ],
+  "standChest": [
+   723.5,
+   1663.8,
+   0.9035
+  ],
+  "standHead": [
+   722.9,
+   1342,
+   0.9029
+  ],
+  "backFeet": [
+   858.4,
+   1897.4,
+   0.9496
+  ],
+  "backChest": [
+   858.8,
+   1486,
+   0.9492
+  ],
+  "backHead": [
+   858.9,
+   1315.9,
+   0.9491
+  ],
+  "floor": [
+   724.7,
+   2434.7,
+   0.905
+  ]
+ },
+ "ppm": {
+  "standFeet": 1355.8,
+  "standChest": 1397.5,
+  "standHead": 1415.1,
+  "backFeet": 719.8,
+  "backChest": 731.5,
+  "backHead": 736.3,
+  "floor": 1355.8
+ },
+ "quads": {},
+ "notes": "SCHOOL HALLWAY wide: a person between the rows of blue lockers (standFeet), classroom doors, GO TEAM banner, EXIT doors with daylight at the end"
+}
