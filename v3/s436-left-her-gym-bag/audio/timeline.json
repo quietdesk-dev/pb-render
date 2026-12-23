@@ -1,0 +1,652 @@
+{
+ "s436_001": {
+  "start": 0.0,
+  "end": 4.415,
+  "onsets": [],
+  "text": "This girl left her gym bag at school, and everyone got evacuated. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "left",
+    0.526,
+    0.726
+   ],
+   [
+    "her",
+    0.751,
+    0.826
+   ],
+   [
+    "gym",
+    0.901,
+    1.126
+   ],
+   [
+    "bag",
+    1.176,
+    1.401
+   ],
+   [
+    "at",
+    1.426,
+    1.476
+   ],
+   [
+    "school,",
+    1.526,
+    1.901
+   ],
+   [
+    "and",
+    1.951,
+    2.026
+   ],
+   [
+    "everyone",
+    2.076,
+    2.476
+   ],
+   [
+    "got",
+    2.526,
+    2.676
+   ],
+   [
+    "evacuated.",
+    2.726,
+    3.33
+   ],
+   [
+    "Here's",
+    3.651,
+    3.901
+   ],
+   [
+    "why.",
+    3.976,
+    4.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s436_002": {
+  "start": 4.415,
+  "end": 7.955,
+  "onsets": [],
+  "text": "After practice, she leaves a wet towel in it and shuts her locker.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    4.726,
+    4.976
+   ],
+   [
+    "practice,",
+    5.026,
+    5.526
+   ],
+   [
+    "she",
+    5.601,
+    5.676
+   ],
+   [
+    "leaves",
+    5.726,
+    5.951
+   ],
+   [
+    "a",
+    5.976,
+    6.026
+   ],
+   [
+    "wet",
+    6.076,
+    6.2
+   ],
+   [
+    "towel",
+    6.326,
+    6.701
+   ],
+   [
+    "in",
+    6.751,
+    6.801
+   ],
+   [
+    "it",
+    6.851,
+    6.926
+   ],
+   [
+    "and",
+    6.976,
+    7.051
+   ],
+   [
+    "shuts",
+    7.126,
+    7.351
+   ],
+   [
+    "her",
+    7.376,
+    7.451
+   ],
+   [
+    "locker.",
+    7.501,
+    7.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s436_003": {
+  "start": 7.955,
+  "end": 10.635,
+  "onsets": [],
+  "text": "Then summer break starts, and she forgets it's there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    8.376,
+    8.551
+   ],
+   [
+    "summer",
+    8.626,
+    8.826
+   ],
+   [
+    "break",
+    8.876,
+    9.101
+   ],
+   [
+    "starts,",
+    9.151,
+    9.526
+   ],
+   [
+    "and",
+    9.576,
+    9.651
+   ],
+   [
+    "she",
+    9.701,
+    9.776
+   ],
+   [
+    "forgets",
+    9.826,
+    10.176
+   ],
+   [
+    "it's",
+    10.201,
+    10.351
+   ],
+   [
+    "there.",
+    10.401,
+    10.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s436_004": {
+  "start": 10.635,
+  "end": 14.605,
+  "onsets": [],
+  "text": "Fresh sweat doesn't smell, but germs eat it, and that's what stinks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Fresh",
+    11.051,
+    11.276
+   ],
+   [
+    "sweat",
+    11.351,
+    11.601
+   ],
+   [
+    "doesn't",
+    11.651,
+    11.876
+   ],
+   [
+    "smell,",
+    11.951,
+    12.276
+   ],
+   [
+    "but",
+    12.326,
+    12.426
+   ],
+   [
+    "germs",
+    12.476,
+    12.85
+   ],
+   [
+    "eat",
+    12.926,
+    13.076
+   ],
+   [
+    "it,",
+    13.126,
+    13.201
+   ],
+   [
+    "and",
+    13.251,
+    13.326
+   ],
+   [
+    "that's",
+    13.376,
+    13.6
+   ],
+   [
+    "what",
+    13.651,
+    13.801
+   ],
+   [
+    "stinks.",
+    13.851,
+    14.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s436_005": {
+  "start": 14.605,
+  "end": 17.035,
+  "onsets": [],
+  "text": "All summer, that locker cooks in the heat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    14.867,
+    15.067
+   ],
+   [
+    "summer,",
+    15.142,
+    15.417
+   ],
+   [
+    "that",
+    15.492,
+    15.617
+   ],
+   [
+    "locker",
+    15.667,
+    16.01
+   ],
+   [
+    "cooks",
+    16.092,
+    16.342
+   ],
+   [
+    "in",
+    16.367,
+    16.467
+   ],
+   [
+    "the",
+    16.467,
+    16.517
+   ],
+   [
+    "heat.",
+    16.567,
+    16.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s436_006": {
+  "start": 17.035,
+  "end": 20.005,
+  "onsets": [],
+  "text": "On the first day back, the smell crawls out of the vents.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    17.292,
+    17.367
+   ],
+   [
+    "the",
+    17.367,
+    17.417
+   ],
+   [
+    "first",
+    17.492,
+    17.72
+   ],
+   [
+    "day",
+    17.792,
+    17.967
+   ],
+   [
+    "back,",
+    18.017,
+    18.28
+   ],
+   [
+    "the",
+    18.342,
+    18.417
+   ],
+   [
+    "smell",
+    18.492,
+    18.817
+   ],
+   [
+    "crawls",
+    18.892,
+    19.217
+   ],
+   [
+    "out",
+    19.267,
+    19.317
+   ],
+   [
+    "of",
+    19.367,
+    19.392
+   ],
+   [
+    "the",
+    19.417,
+    19.467
+   ],
+   [
+    "vents.",
+    19.517,
+    19.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s436_007": {
+  "start": 20.005,
+  "end": 23.635,
+  "onsets": [],
+  "text": "A teacher yells gas leak, and the whole school runs outside.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    20.267,
+    20.317
+   ],
+   [
+    "teacher",
+    20.392,
+    20.767
+   ],
+   [
+    "yells",
+    20.842,
+    21.142
+   ],
+   [
+    "gas",
+    21.217,
+    21.517
+   ],
+   [
+    "leak,",
+    21.592,
+    21.817
+   ],
+   [
+    "and",
+    21.867,
+    21.942
+   ],
+   [
+    "the",
+    21.967,
+    22.017
+   ],
+   [
+    "whole",
+    22.067,
+    22.292
+   ],
+   [
+    "school",
+    22.367,
+    22.717
+   ],
+   [
+    "runs",
+    22.767,
+    22.992
+   ],
+   [
+    "outside.",
+    23.067,
+    23.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s436_008": {
+  "start": 23.635,
+  "end": 27.175,
+  "onsets": [],
+  "text": "Men in yellow suits open the locker with a very long pole.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Men",
+    24.042,
+    24.192
+   ],
+   [
+    "in",
+    24.217,
+    24.292
+   ],
+   [
+    "yellow",
+    24.342,
+    24.617
+   ],
+   [
+    "suits",
+    24.692,
+    24.967
+   ],
+   [
+    "open",
+    25.017,
+    25.292
+   ],
+   [
+    "the",
+    25.317,
+    25.367
+   ],
+   [
+    "locker",
+    25.417,
+    25.817
+   ],
+   [
+    "with",
+    25.867,
+    25.967
+   ],
+   [
+    "a",
+    25.992,
+    26.042
+   ],
+   [
+    "very",
+    26.117,
+    26.392
+   ],
+   [
+    "long",
+    26.467,
+    26.742
+   ],
+   [
+    "pole.",
+    26.817,
+    27.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s436_009": {
+  "start": 27.175,
+  "end": 30.78,
+  "onsets": [],
+  "text": "They bury the bag behind the football field, and nothing grows there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    27.542,
+    27.642
+   ],
+   [
+    "bury",
+    27.692,
+    27.917
+   ],
+   [
+    "the",
+    27.967,
+    28.017
+   ],
+   [
+    "bag",
+    28.067,
+    28.367
+   ],
+   [
+    "behind",
+    28.417,
+    28.667
+   ],
+   [
+    "the",
+    28.692,
+    28.742
+   ],
+   [
+    "football",
+    28.817,
+    29.192
+   ],
+   [
+    "field,",
+    29.267,
+    29.592
+   ],
+   [
+    "and",
+    29.642,
+    29.717
+   ],
+   [
+    "nothing",
+    29.767,
+    30.067
+   ],
+   [
+    "grows",
+    30.117,
+    30.417
+   ],
+   [
+    "there.",
+    30.467,
+    30.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
