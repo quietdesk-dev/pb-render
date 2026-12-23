@@ -1,0 +1,100 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.06,
+   0.875,
+   1.85
+  ],
+  "look": [
+   -0.01,
+   0.575,
+   -2
+  ],
+  "fov": 52
+ },
+ "focus": 2.0692329496699977,
+ "points": {
+  "standFeet": [
+   746.1,
+   2408.1,
+   0.9079
+  ],
+  "standChest": [
+   744.8,
+   1629.4,
+   0.906
+  ],
+  "standHead": [
+   744.2,
+   1301.6,
+   0.9051
+  ],
+  "backFeet": [
+   691.1,
+   1927.7,
+   0.945
+  ],
+  "backChest": [
+   689.6,
+   1459.1,
+   0.9443
+  ],
+  "backHead": [
+   689,
+   1264.2,
+   0.944
+  ],
+  "shelfL": [
+   166.7,
+   1686.2,
+   0.9146
+  ],
+  "shelfR": [
+   1411.9,
+   1689.9,
+   0.914
+  ],
+  "cart": [
+   984.1,
+   1553,
+   0.9459
+  ],
+  "fridge": [
+   829.9,
+   1364.9,
+   0.9623
+  ],
+  "sign": [
+   807.2,
+   794.1,
+   0.9358
+  ],
+  "floor": [
+   780.2,
+   2408.3,
+   0.9079
+  ]
+ },
+ "ppm": {
+  "standFeet": 1375.7,
+  "standChest": 1435.3,
+  "standHead": 1460.9,
+  "backFeet": 822.5,
+  "backChest": 843.4,
+  "backHead": 852.2,
+  "shelfL": 1297.5,
+  "shelfR": 1307.8,
+  "cart": 817.2,
+  "fridge": 569.6,
+  "sign": 991.4,
+  "floor": 1375.9
+ },
+ "quads": {},
+ "notes": "store AISLE wide: a person standing or walking between the full shelves (standFeet), a shopping cart further back, glowing drink fridges at the end"
+}

@@ -1,0 +1,100 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.375,
+   0.775,
+   -0.25
+  ],
+  "look": [
+   -0.125,
+   0.66,
+   -2.5
+  ],
+  "fov": 46
+ },
+ "focus": 1.821743670223668,
+ "points": {
+  "standFeet": [
+   688.6,
+   2718.7,
+   0.8904
+  ],
+  "standChest": [
+   686.6,
+   1650.4,
+   0.8886
+  ],
+  "standHead": [
+   685.8,
+   1203.9,
+   0.8879
+  ],
+  "nextFeet": [
+   1647.1,
+   2767.8,
+   0.8866
+  ],
+  "nextChest": [
+   1660.9,
+   1663.5,
+   0.8848
+  ],
+  "nextHead": [
+   1666.7,
+   1201.5,
+   0.884
+  ],
+  "counter": [
+   721.3,
+   1762.2,
+   0.9085
+  ],
+  "menu": [
+   924.6,
+   454.8,
+   0.9292
+  ],
+  "clock": [
+   2245.2,
+   482.9,
+   0.9231
+  ],
+  "clockR": [
+   2407.9,
+   475.2,
+   0.9223
+  ],
+  "door": [
+   2938.1,
+   1573.5,
+   0.9212
+  ],
+  "floor": [
+   -3441.9,
+   11162.8,
+   0.2487
+  ]
+ },
+ "ppm": {
+  "standFeet": 1880.2,
+  "standChest": 1941.8,
+  "standHead": 1967.9,
+  "nextFeet": 1944.6,
+  "nextChest": 2010.5,
+  "nextHead": 2038.4,
+  "counter": 1585.3,
+  "menu": 1245.3,
+  "clock": 1354.6,
+  "clockR": 1368.3,
+  "door": 1367.2,
+  "floor": 13461.3
+ },
+ "quads": {},
+ "notes": "cafeteria SERVING LINE: a person standing at the food counter (standFeet, a 2nd at nextFeet), food pans + glass guard + heat lamps + MENU behind"
+}

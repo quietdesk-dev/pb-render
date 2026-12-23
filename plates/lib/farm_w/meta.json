@@ -1,0 +1,82 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   0.95,
+   2.3
+  ],
+  "look": [
+   0.025,
+   0.9,
+   -2.5
+  ],
+  "fov": 54
+ },
+ "focus": 2.53229145242012,
+ "points": {
+  "standFeet": [
+   687.8,
+   2478,
+   0.9209
+  ],
+  "standChest": [
+   687.5,
+   1832.9,
+   0.9207
+  ],
+  "standHead": [
+   687.4,
+   1568.4,
+   0.9206
+  ],
+  "backFeet": [
+   790.2,
+   1992.5,
+   0.957
+  ],
+  "backChest": [
+   790.2,
+   1640.6,
+   0.957
+  ],
+  "backHead": [
+   790.2,
+   1496.5,
+   0.957
+  ],
+  "hay": [
+   -108.5,
+   1763.9,
+   0.9448
+  ],
+  "barnDoor": [
+   913,
+   1516.6,
+   0.9754
+  ],
+  "floor": [
+   687.8,
+   2478,
+   0.9209
+  ]
+ },
+ "ppm": {
+  "standFeet": 1123.8,
+  "standChest": 1129.2,
+  "standHead": 1131.4,
+  "backFeet": 612.6,
+  "backChest": 614.2,
+  "backHead": 614.9,
+  "hay": 786.4,
+  "barnDoor": 353.7,
+  "floor": 1123.8
+ },
+ "quads": {},
+ "notes": "FARM YARD wide (day): a person on the dirt road (standFeet), the red barn + silo, wooden fences, hay bales, water trough"
+}

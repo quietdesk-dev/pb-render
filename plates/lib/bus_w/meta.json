@@ -1,0 +1,124 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.025,
+   0.8,
+   1.75
+  ],
+  "look": [
+   0,
+   0.54,
+   -1.5
+  ],
+  "fov": 52
+ },
+ "focus": 1.9106608804285492,
+ "points": {
+  "standFeet": [
+   793.3,
+   2445.7,
+   0.8956
+  ],
+  "standChest": [
+   792.9,
+   1561.7,
+   0.893
+  ],
+  "standHead": [
+   792.8,
+   1187.7,
+   0.8919
+  ],
+  "backFeet": [
+   810.7,
+   1900.1,
+   0.9416
+  ],
+  "backChest": [
+   810.7,
+   1402.3,
+   0.9408
+  ],
+  "backHead": [
+   810.7,
+   1194.9,
+   0.9405
+  ],
+  "aisleLHip": [
+   260,
+   2102.3,
+   0.888
+  ],
+  "aisleLHead": [
+   248.7,
+   1356.6,
+   0.8857
+  ],
+  "aisleRHip": [
+   1322.9,
+   2104.8,
+   0.8877
+  ],
+  "aisleRHead": [
+   1333.5,
+   1357.1,
+   0.8854
+  ],
+  "row2LHip": [
+   383.3,
+   1908.9,
+   0.9122
+  ],
+  "row2LHead": [
+   376.5,
+   1323.2,
+   0.9108
+  ],
+  "row2RHip": [
+   1217.1,
+   1910.4,
+   0.912
+  ],
+  "row2RHead": [
+   1223.7,
+   1323.5,
+   0.9106
+  ],
+  "pole": [
+   503.5,
+   1361.1,
+   0.8942
+  ],
+  "floor": [
+   793.3,
+   2445.7,
+   0.8956
+  ]
+ },
+ "ppm": {
+  "standFeet": 1565.9,
+  "standChest": 1645.7,
+  "standHead": 1680,
+  "backFeet": 874.5,
+  "backChest": 898.8,
+  "backHead": 909,
+  "aisleLHip": 1700,
+  "aisleLHead": 1772.3,
+  "aisleRHip": 1704.8,
+  "aisleRHead": 1777.6,
+  "row2LHip": 1327.7,
+  "row2LHead": 1371.4,
+  "row2RHip": 1330.6,
+  "row2RHead": 1374.6,
+  "pole": 1635.2,
+  "floor": 1565.9
+ },
+ "quads": {},
+ "notes": "BUS inside (school or city): a person standing in the aisle (standFeet) holding a pole, riders facing us on the green seats (aisleLHip, aisleRHip, row2...), windows, back door with EXIT"
+}

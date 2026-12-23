@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.175,
+   0.95,
+   1.6
+  ],
+  "look": [
+   -0.025,
+   0.675,
+   -2.25
+  ],
+  "fov": 50
+ },
+ "focus": 2.1220567852911008,
+ "points": {
+  "standFeet": [
+   721.6,
+   2341.6,
+   0.9098
+  ],
+  "standChest": [
+   719.9,
+   1541.2,
+   0.9081
+  ],
+  "standHead": [
+   719.2,
+   1205.3,
+   0.9074
+  ],
+  "endFeet": [
+   831.5,
+   1846.6,
+   0.9498
+  ],
+  "endChest": [
+   831.8,
+   1397.9,
+   0.9492
+  ],
+  "endHead": [
+   831.9,
+   1211.8,
+   0.949
+  ],
+  "water": [
+   177.9,
+   1900.7,
+   0.9528
+  ],
+  "floor": [
+   721.6,
+   2341.6,
+   0.9098
+  ]
+ },
+ "ppm": {
+  "standFeet": 1411.7,
+  "standChest": 1466.4,
+  "standHead": 1489.7,
+  "endFeet": 786.5,
+  "endChest": 803.2,
+  "endHead": 810.2,
+  "water": 737.2,
+  "floor": 1411.7
+ },
+ "quads": {},
+ "notes": "LAKE DOCK: a person on the wooden dock (standFeet; the boards are 0.3 m up: use the point), water both sides, a red rowboat; endFeet = the end of the dock"
+}
