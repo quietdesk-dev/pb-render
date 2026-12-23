@@ -1,0 +1,632 @@
+{
+ "s509_001": {
+  "start": 0.0,
+  "end": 4.225,
+  "onsets": [],
+  "text": "This girl opened a menu and set the restaurant on fire. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "opened",
+    0.551,
+    0.826
+   ],
+   [
+    "a",
+    0.851,
+    0.876
+   ],
+   [
+    "menu",
+    0.926,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "set",
+    1.476,
+    1.6
+   ],
+   [
+    "the",
+    1.701,
+    1.751
+   ],
+   [
+    "restaurant",
+    1.801,
+    2.276
+   ],
+   [
+    "on",
+    2.301,
+    2.451
+   ],
+   [
+    "fire.",
+    2.526,
+    2.92
+   ],
+   [
+    "Here's",
+    3.276,
+    3.526
+   ],
+   [
+    "what",
+    3.576,
+    3.701
+   ],
+   [
+    "happened.",
+    3.751,
+    4.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s509_002": {
+  "start": 4.225,
+  "end": 7.375,
+  "onsets": [],
+  "text": "The place is so fancy that nobody can see anything.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.551,
+    4.601
+   ],
+   [
+    "place",
+    4.651,
+    4.926
+   ],
+   [
+    "is",
+    4.976,
+    5.051
+   ],
+   [
+    "so",
+    5.126,
+    5.301
+   ],
+   [
+    "fancy",
+    5.401,
+    5.801
+   ],
+   [
+    "that",
+    5.851,
+    6.001
+   ],
+   [
+    "nobody",
+    6.076,
+    6.501
+   ],
+   [
+    "can",
+    6.551,
+    6.676
+   ],
+   [
+    "see",
+    6.751,
+    6.926
+   ],
+   [
+    "anything.",
+    6.976,
+    7.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s509_003": {
+  "start": 7.375,
+  "end": 10.035,
+  "onsets": [],
+  "text": "So she holds the menu over the candle to read it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.751,
+    7.851
+   ],
+   [
+    "she",
+    7.901,
+    7.976
+   ],
+   [
+    "holds",
+    8.026,
+    8.351
+   ],
+   [
+    "the",
+    8.401,
+    8.451
+   ],
+   [
+    "menu",
+    8.501,
+    8.851
+   ],
+   [
+    "over",
+    8.876,
+    9.026
+   ],
+   [
+    "the",
+    9.051,
+    9.101
+   ],
+   [
+    "candle",
+    9.176,
+    9.551
+   ],
+   [
+    "to",
+    9.601,
+    9.676
+   ],
+   [
+    "read",
+    9.726,
+    9.926
+   ],
+   [
+    "it.",
+    9.976,
+    10.026
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s509_004": {
+  "start": 10.035,
+  "end": 13.365,
+  "onsets": [],
+  "text": "She's reading about the fish when the fish starts smoking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    10.476,
+    10.626
+   ],
+   [
+    "reading",
+    10.701,
+    10.951
+   ],
+   [
+    "about",
+    10.976,
+    11.151
+   ],
+   [
+    "the",
+    11.176,
+    11.251
+   ],
+   [
+    "fish",
+    11.351,
+    11.626
+   ],
+   [
+    "when",
+    11.676,
+    11.751
+   ],
+   [
+    "the",
+    11.776,
+    11.826
+   ],
+   [
+    "fish",
+    11.901,
+    12.076
+   ],
+   [
+    "starts",
+    12.126,
+    12.401
+   ],
+   [
+    "smoking.",
+    12.451,
+    12.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s509_005": {
+  "start": 13.365,
+  "end": 16.125,
+  "onsets": [],
+  "text": "She screams and throws it into the bread basket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    13.672,
+    13.772
+   ],
+   [
+    "screams",
+    13.847,
+    14.347
+   ],
+   [
+    "and",
+    14.397,
+    14.472
+   ],
+   [
+    "throws",
+    14.547,
+    14.872
+   ],
+   [
+    "it",
+    14.922,
+    14.972
+   ],
+   [
+    "into",
+    14.997,
+    15.147
+   ],
+   [
+    "the",
+    15.172,
+    15.222
+   ],
+   [
+    "bread",
+    15.272,
+    15.497
+   ],
+   [
+    "basket.",
+    15.547,
+    15.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s509_006": {
+  "start": 16.125,
+  "end": 19.255,
+  "onsets": [],
+  "text": "Now the bread's on fire, and so is the tablecloth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    16.447,
+    16.672
+   ],
+   [
+    "the",
+    16.722,
+    16.772
+   ],
+   [
+    "bread's",
+    16.822,
+    17.097
+   ],
+   [
+    "on",
+    17.122,
+    17.272
+   ],
+   [
+    "fire,",
+    17.347,
+    17.697
+   ],
+   [
+    "and",
+    17.772,
+    17.847
+   ],
+   [
+    "so",
+    17.922,
+    18.172
+   ],
+   [
+    "is",
+    18.222,
+    18.322
+   ],
+   [
+    "the",
+    18.372,
+    18.422
+   ],
+   [
+    "tablecloth.",
+    18.497,
+    19.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s509_007": {
+  "start": 19.255,
+  "end": 21.935,
+  "onsets": [],
+  "text": "A waiter dumps a whole pot of soup on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    19.647,
+    19.697
+   ],
+   [
+    "waiter",
+    19.772,
+    20.097
+   ],
+   [
+    "dumps",
+    20.172,
+    20.422
+   ],
+   [
+    "a",
+    20.472,
+    20.522
+   ],
+   [
+    "whole",
+    20.572,
+    20.81
+   ],
+   [
+    "pot",
+    20.872,
+    21.072
+   ],
+   [
+    "of",
+    21.097,
+    21.172
+   ],
+   [
+    "soup",
+    21.247,
+    21.472
+   ],
+   [
+    "on",
+    21.497,
+    21.622
+   ],
+   [
+    "it.",
+    21.672,
+    21.722
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s509_008": {
+  "start": 21.935,
+  "end": 24.705,
+  "onsets": [],
+  "text": "The fire's out, and there's a noodle on everybody.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.997,
+    22.047
+   ],
+   [
+    "fire's",
+    22.122,
+    22.497
+   ],
+   [
+    "out,",
+    22.547,
+    22.73
+   ],
+   [
+    "and",
+    22.972,
+    23.047
+   ],
+   [
+    "there's",
+    23.072,
+    23.222
+   ],
+   [
+    "a",
+    23.272,
+    23.322
+   ],
+   [
+    "noodle",
+    23.422,
+    23.772
+   ],
+   [
+    "on",
+    23.822,
+    23.947
+   ],
+   [
+    "everybody.",
+    24.022,
+    24.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s509_009": {
+  "start": 24.705,
+  "end": 28.87,
+  "onsets": [],
+  "text": "The next time she comes in, they seat her in the fish tank room, with goggles.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.097,
+    25.147
+   ],
+   [
+    "next",
+    25.197,
+    25.422
+   ],
+   [
+    "time",
+    25.472,
+    25.672
+   ],
+   [
+    "she",
+    25.722,
+    25.797
+   ],
+   [
+    "comes",
+    25.847,
+    26.122
+   ],
+   [
+    "in,",
+    26.172,
+    26.347
+   ],
+   [
+    "they",
+    26.397,
+    26.497
+   ],
+   [
+    "seat",
+    26.597,
+    26.797
+   ],
+   [
+    "her",
+    26.822,
+    26.897
+   ],
+   [
+    "in",
+    26.947,
+    27.022
+   ],
+   [
+    "the",
+    27.022,
+    27.072
+   ],
+   [
+    "fish",
+    27.147,
+    27.38
+   ],
+   [
+    "tank",
+    27.447,
+    27.697
+   ],
+   [
+    "room,",
+    27.747,
+    27.997
+   ],
+   [
+    "with",
+    28.047,
+    28.16
+   ],
+   [
+    "goggles.",
+    28.222,
+    28.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
