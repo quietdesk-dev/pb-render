@@ -1,0 +1,18 @@
+{
+ "stub": "s554-noodles-on-the-couch",
+ "mode": "plain",
+ "phonemes": 528,
+ "batches": [
+  [
+   247,
+   280
+  ]
+ ],
+ "take_s": 29.319,
+ "words": 96,
+ "words_per_s": 3.27,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.634,
+ "problems": []
+}
