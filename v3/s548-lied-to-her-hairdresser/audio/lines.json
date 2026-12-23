@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s548_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl lied to her hairdresser, and it spread to her family. Here's why.",
+  "file": "audio/s548_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s548_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the worst haircut she's ever had, and she says she loves it.",
+  "file": "audio/s548_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s548_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The hairdresser's so happy that she starts crying.",
+  "file": "audio/s548_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s548_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says it's free forever, every Friday.",
+  "file": "audio/s548_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s548_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now there's a photo of the girl in the window, as tall as a door.",
+  "file": "audio/s548_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s548_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "If she skips a Friday, the hairdresser comes to her house.",
+  "file": "audio/s548_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s548_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At school, somebody asks if she lost a bet.",
+  "file": "audio/s548_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s548_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She practices telling the truth in the mirror all week.",
+  "file": "audio/s548_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s548_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then her mom and her brother walk in, smiling, with the same mushroom.",
+  "file": "audio/s548_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

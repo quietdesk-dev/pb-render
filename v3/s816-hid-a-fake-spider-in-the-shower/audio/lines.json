@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s816_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hid a fake spider and lost the whole bathroom. Here's why.",
+  "file": "audio/s816_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s816_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It costs a dollar, and it's for his sister.",
+  "file": "audio/s816_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s816_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But his mom gets there first.",
+  "file": "audio/s816_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s816_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She grabs the curtain, and the pole takes the pipe down with it.",
+  "file": "audio/s816_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s816_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Water hits the ceiling, then the floor gets soft.",
+  "file": "audio/s816_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s816_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the kitchen, his dad looks up at a wet spot.",
+  "file": "audio/s816_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s816_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wet spot gets bigger, and he moves his coffee.",
+  "file": "audio/s816_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s816_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tub comes through the ceiling and lands on the table.",
+  "file": "audio/s816_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s816_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The spider's still on the curtain, and his mom's still screaming at it.",
+  "file": "audio/s816_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

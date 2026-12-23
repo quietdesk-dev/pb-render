@@ -510,8 +510,10 @@ def doc_treat(z):
     c = X.root_w + X.F * 0.5; c.z = z
     for s, sx, ph in (('R', -1, 0.0), ('L', 1, 2.2)):
         p = c + X.Lf * sx * (0.07 if s == 'R' else 0.09) + X.F * 0.02 * per(u, 0.6, ph) + UP * 0.018 * per(u, 0.6, ph + 1.57)
+        if K13.ON: p = c + X.Lf * sx * (0.12 if s == 'R' else 0.17) + (X.F * 0.02 + UP * 0.03 if s == 'R' else X.F * 0.05 - UP * 0.05) + X.F * 0.015 * per(u, 0.6, ph) + UP * 0.012 * per(u, 0.6, ph + 1.57)   # K15: a clear gap between the hands: the right one can hold a tool, the left one steadies
         fd = (X.F * 0.6 - X.Lf * sx * 0.6 - UP * 0.2).normalized(); pm = (-UP * 0.5 - X.Lf * sx * 0.5).normalized()
-        ik(s, palm_to_wrist(p, fd), 1.0, fd, pm); fing(s, base=28, live=3)
+        if K13.ON: fd = (X.F * 0.85 - X.Lf * sx * 0.3 - UP * 0.1).normalized()
+        ik(s, palm_to_wrist(p, fd), 1.0, fd, pm); fing(s, base=(48 if s == 'R' else 22) if K13.ON else 28, live=1.5 if K13.ON else 3)
     act([(-9, c), (0.6 * T, c + X.Lf * 0.05 + UP * 0.12), (0.8 * T, c)], w_head=0.85, blinks=(0.3 * T, 0.75 * T), tilt=1.0)
 
 
@@ -580,6 +582,7 @@ def a_fall():
 
 
 exec(compile(open(os.path.join(HERE, 'k10acts2.py'), encoding='utf8').read(), 'k10acts2.py', 'exec'), globals())
+exec(compile(open(os.path.join(HERE, 'k15acts.py'), encoding='utf8').read(), 'k15acts.py', 'exec'), globals())
 exec(compile(open(os.path.join(HERE, 'k10wear.py'), encoding='utf8').read(), 'k10wear.py', 'exec'), globals())
 ACTS = {k[2:]: v for k, v in list(globals().items()) if k.startswith('a_')}
 
@@ -824,7 +827,7 @@ def solve_frame(t):
                 X.pin[s] = X.pin0[s] - X.F * 0.07 * hop + UP * lift
             X.ref_shift = -X.F * 0.08 * hop
             ez += lift - 0.02 * pulse(t, 0.4, 0.7)
-        pose_stand(X.S, X.u if t >= X.lf else (t - X.lf) % X.Tp, ez)
+        pose_stand(X.S, 0.0 if X.c['act'] in STILLBASE else X.u if t >= X.lf else (t - X.lf) % X.Tp, ez)
         if getattr(X, 'ref_shift', None) is not None:
             rig.matrix_world = Matrix.Translation(X.ref_shift) @ rig.matrix_world
             for s in 'LR': B.foot_ik(rig, s, X.pin[s], X.fyaw[s])
@@ -833,6 +836,8 @@ def solve_frame(t):
     if X.base in ('lie', 'bedsit'): pass
     else: X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
     if K13.ON: K13.pre(X, rotw)
+    if K13.ON and K13.F('hang', 1) and X.c.get('base') == 'stand' and X.c['act'] not in NOHANG: hang_arms()
+    if K13.ON and K13.F('hang', 1) and X.c.get('action') == 'stand_up' and t > X.Tm - 0.9: hang_arms(ss((t - X.Tm + 0.9) / 0.9))   # the arms sink to the sides while he straightens up
     ACTS[X.c['act']]()
     if X.c.get('wear') in WPOSE: WPOSE[X.c['wear']]()
 
@@ -848,7 +853,7 @@ def anchors_of(i, prev_toe):
     feet = {}
     for s in 'LR':
         pt = toes[s]; pv = prev_toe.get(s, pt); mv = (pt - pv); mv.z = 0
-        pl = 1 if (pt.z - X.toe_floor < 0.02 and mv.length < 0.01) else 0
+        pl = 1 if (pt.z - X.toe_floor < 0.02 and mv.length < 0.01 and X.c.get('act') not in NOPLANT) else 0
         feet[s] = [round(v, 1) for v in proj(V((pt.x, pt.y, pt.z)))] + [pl]
     a['feet'] = feet
     pls = [toes[s] for s in 'LR' if feet[s][2]]
@@ -882,7 +887,7 @@ for o in B.objs_of(rig):
     if o.type == 'MESH' and o.name.endswith('.faceball'): o.hide_render = True
 log(f'BUILD {time.time() - t0:.1f}s')
 X.props = []; X.wprops = []
-if c.get('wear') in WEAR: B.reset_pose(rig); B.meshes(True); WEAR[c['wear']](); X.props += X.wprops
+if c.get('wear') in WEAR: _b4 = set(bpy.data.objects); B.reset_pose(rig); B.meshes(True); WEAR[c['wear']](); X.props += X.wprops; K13.keep([o for o in bpy.data.objects if o not in _b4])
 
 if PART.startswith('still:'):
     B.reset_pose(rig); PP.neutral(P); UPD()
@@ -897,7 +902,7 @@ if PART.startswith('still:'):
 else:
     X.base = c['base']; X.kind = c.get('kind', 'seat' if c['base'] in ('seat', 'lie', 'bedsit') else 'feet'); X.seat_h = c.get('seat_h', 0.41 if c.get('char') in ('s', 'sister') else 0.46)
     X.want = math.radians(SP.ANG[c['angle']]) - K13.turn(c); X.F = V((math.sin(X.want), -math.cos(X.want), 0)); X.Lf = V((math.cos(X.want), math.sin(X.want), 0))
-    X.lf = 0.0; X.loopblend = c['loop']; X.cam_x = 0.0; X.cam_follow = False; X.mps = None; X.pin_once = False; X.Stail = None
+    X.lf = 0.0; X.loopblend = c['loop']; X.cam_x = c.get('cam_x', 0.0); X.cam_follow = False; X.mps = None; X.pin_once = False; X.Stail = None
     names = [n for n in (c.get('mx'), c.get('tail')) if n]
     clips = {}
     if names:
@@ -1004,7 +1009,7 @@ else:
     if X.base == 'seat' and c['act'] != 'ride_bike': solve_frame(0.0); B.meshes(True); measure_thighs(); B.meshes(False)   # on the final leg pose
     if c['act'] in MAKE:
         solve_frame(0.0); UPD(); X.props += MAKE[c['act']](); log('props', [o.name for o in X.props])
-    if c.get('wear') in WLATE: solve_frame(0.0); B.meshes(True); UPD(); WLATE[c['wear']](); B.meshes(False)
+    if c.get('wear') in WLATE: _b4 = set(bpy.data.objects); solve_frame(0.0); B.meshes(True); UPD(); WLATE[c['wear']](); K13.keep([o for o in bpy.data.objects if o not in _b4]); B.meshes(False)
     # pre-pass: framing (render border), anchors, foot slide
     frames = list(range(X.N)); ext = [1e9, 1e9, -1e9, -1e9]; A = []; prev = {}
     X.rf0 = None; toes_all = []

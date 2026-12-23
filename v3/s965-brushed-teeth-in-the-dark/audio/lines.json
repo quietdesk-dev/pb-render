@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s965_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy brushed his teeth and couldn't say his own name. Here's why.",
+  "file": "audio/s965_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s965_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He doesn't want to wake anybody, so he brushes in the dark.",
+  "file": "audio/s965_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s965_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs the wrong tube. It's his grandma's numbing cream.",
+  "file": "audio/s965_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s965_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It tastes funny. Then it tastes like nothing.",
+  "file": "audio/s965_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s965_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His tongue goes to sleep, and so do both of his lips.",
+  "file": "audio/s965_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s965_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Today he's giving a speech in front of the whole school.",
+  "file": "audio/s965_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s965_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He opens his mouth, and it's just one long vowel.",
+  "file": "audio/s965_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s965_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His teacher thinks it's a whale song, and she starts to cry.",
+  "file": "audio/s965_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s965_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drools on the microphone, and the whole front row opens umbrellas.",
+  "file": "audio/s965_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

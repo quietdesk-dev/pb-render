@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s992_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl played soccer in the fog and got left behind. Here's what happened.",
+  "file": "audio/s992_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s992_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's the goalie, and the fog's so thick, she can't see her own team.",
+  "file": "audio/s992_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s992_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The referee stops the game, and everybody goes home.",
+  "file": "audio/s992_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s992_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But she doesn't hear it, so she keeps guarding the net.",
+  "file": "audio/s992_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s992_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She thinks her team's winning, because nobody's shooting.",
+  "file": "audio/s992_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s992_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It really happened in London, and that goalie stood there for fifteen minutes.",
+  "file": "audio/s992_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s992_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, her mom has dinner ready, and there's one empty chair.",
+  "file": "audio/s992_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s992_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody's coming, so she gets low and gets ready.",
+  "file": "audio/s992_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s992_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's just a guy walking to work, and he kicks it right past her.",
+  "file": "audio/s992_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

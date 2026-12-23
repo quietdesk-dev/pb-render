@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1054_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a mint, and it blew up in his face. Here's why.",
+  "file": "audio/s1054_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1054_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got six chewy mints in his mouth, because he had onions.",
+  "file": "audio/s1054_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1054_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A girl says hi, and he's so nervous that he grabs his soda.",
+  "file": "audio/s1054_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1054_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Those mints are covered in tiny holes you can't see.",
+  "file": "audio/s1054_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1054_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The gas in the soda jumps into every hole at once.",
+  "file": "audio/s1054_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1054_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His cheeks blow up like a frog, and then there's no room.",
+  "file": "audio/s1054_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1054_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It comes out of his mouth, and it comes out of his nose.",
+  "file": "audio/s1054_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1054_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he opens his eyes, she's still there, and she's dripping.",
+  "file": "audio/s1054_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1054_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The art class builds a school fountain shaped like his head.",
+  "file": "audio/s1054_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

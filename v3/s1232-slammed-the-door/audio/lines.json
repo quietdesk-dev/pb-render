@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1232_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slammed his front door and disappeared. Here's what happened.",
+  "file": "audio/s1232_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1232_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's mad at his brother, so he goes for a walk.",
+  "file": "audio/s1232_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1232_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's been snowing for four days, and the roof's really full.",
+  "file": "audio/s1232_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1232_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He slams the door, and the whole roof lets go.",
+  "file": "audio/s1232_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1232_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It really happens, and one guy was under there for three hours.",
+  "file": "audio/s1232_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1232_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All you can see is one hand.",
+  "file": "audio/s1232_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1232_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The mailman comes by and puts the mail in it.",
+  "file": "audio/s1232_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1232_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His brother comes out to get the mail, and the hand won't let go.",
+  "file": "audio/s1232_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1232_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he digs, and under there, his brother's still mad.",
+  "file": "audio/s1232_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

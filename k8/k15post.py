@@ -11,7 +11,7 @@ if not fs or not os.path.exists(an): print('NO FRAMES', cid); sys.exit(1)
 A = json.load(open(an)); full = len(fs) == len(A['frames']); notes = []; ix = [int(f[-8:-4]) for f in fs]; src = out
 if not full:
     src = lib + '_src'; os.makedirs(src, exist_ok=True); B = dict(A); B['frames'] = [A['frames'][i] for i in ix]; json.dump(B, open(f'{src}/anchors_{cid}.json', 'w'))
-    for f in fs: shutil.copy(f, src); shutil.copy(os.path.join(out, 'r_' + os.path.basename(f)), src)
+    for f in fs: shutil.copy(f, src); os.path.exists(os.path.join(out, 'r_' + os.path.basename(f))) and shutil.copy(os.path.join(out, 'r_' + os.path.basename(f)), src)
 r = subprocess.run([sys.executable, os.path.join(HERE, 'k13pack.py'), src, cid, nid, lib], capture_output=True, text=True, env={**os.environ, 'K13_KIT': KIT, 'K13_JOBS': '4'}); print(r.stdout[-900:], r.stderr[-1500:])
 if r.returncode: print('PACKFAIL', cid); sys.exit(2)
 m = json.load(open(f'{lib}/{nid}/clip.json')); n = m['n']; M = m['pxPerM']; W = lib + '_raw'; os.makedirs(W, exist_ok=True); json.dump(m, open(f'{W}/{cid}.json', 'w')); shutil.copy(f'{W}/{cid}.json', f'{out}/clip_{cid}.json')
@@ -29,36 +29,18 @@ for i in range(1, len(A['frames'])):
         a0, a1 = A['frames'][i - 1]['feet'][q], A['frames'][i]['feet'][q]
         if a0[2] and a1[2]: sl = max(sl, math.hypot(a1[0] - a0[0], a1[1] - a0[1]) / A['pxPerM'])
 if A['kind'] == 'feet' and sl > 0.035: notes.append(f'SLIDE {sl * 100:.1f}cm')
-for q in 'LR':   # elbow: how far it stands out sideways from the shoulder (m), widest frame
+for q in ('LR' if A['char'] != 'dog' else ''):   # elbow: how far it stands out sideways from the shoulder (m), widest frame
     o = max(abs(fr['arms'][q][2][0] - fr['arms'][q][1][0]) / M for fr in m['frames']); notes.append(f'elbow{q} {o * 100:.0f}cm')
 print(f'CHECK {cid}: {len(fs)}/{len(A["frames"])} fr {m["w"]}x{m["h"]} | ' + '; '.join(notes))
-# paint
-pick = sorted({round(i * (n - 1) / min(23, max(1, n - 1))) for i in range(min(24, n))}); bigk = sorted({pick[round(q * (len(pick) - 1))] for q in (0.0, 0.34, 0.67, 1.0)}); C = {}
-for k in pick:
-    a = np.asarray(Image.open(f'{lib}/{nid}/f{k:04d}.png').convert('RGBA')); g = np.asarray(Image.open(f'{lib}/{nid}/r{k:04d}.png').convert('L')); open(f'{W}/{cid}_{k}.a', 'wb').write(a.tobytes()); open(f'{W}/{cid}_{k}.r', 'wb').write(g.tobytes())
-jobs = [f'{cid}:{k}' for k in pick]; ps = [subprocess.Popen(['node', os.path.join(HERE, 'k15paint.mjs'), KIT, W, *jobs[i::4]]) for i in range(4) if jobs[i::4]]; [p.wait() for p in ps]
-def img(k):
-    f = f'{W}/{cid}_{k}.o'
-    if not os.path.exists(f): return Image.new('RGB', (m['w'], m['h']), 'red')
-    I = Image.fromarray(np.frombuffer(open(f, 'rb').read(), np.uint8).reshape(m['h'], m['w'], 4), 'RGBA'); b = Image.new('RGB', I.size, (196, 214, 160)); b.paste(I, (0, 0), I); return b
-def sheet(T, width, path, q=86):
-    rows = [[]]; x = 0
-    for t in T:
-        if x + t.width > width and rows[-1]: rows.append([]); x = 0
-        rows[-1].append(t); x += t.width + 6
-    H = [max(t.height for t in r) for r in rows]; S = Image.new('RGB', (max(sum(t.width + 6 for t in r) for r in rows), sum(H) + 6 * len(rows)), 'white'); y = 0
-    for r, h in zip(rows, H):
-        x = 0
-        for t in r: S.paste(t, (x, y)); x += t.width + 6
-        y += h + 6
-    S.save(path, quality=q)
-T = []
-for k in pick:
-    b = img(k); s = min(300 / b.height, 330 / b.width); b = b.resize((max(1, int(b.width * s)), max(1, int(b.height * s))), Image.LANCZOS); ImageDraw.Draw(b).text((3, 3), f'{cid} {ix[k]}', fill='black'); T.append(b)
-sheet(T, 1900, f'{out}/sheet_{cid}.jpg')
-T = []
-for k in bigk:
-    b = img(k); s = min(1.0, 900 / b.height, 900 / b.width); b = b.resize((int(b.width * s), int(b.height * s)), Image.LANCZOS); ImageDraw.Draw(b).text((3, 3), f'{cid} {ix[k]}', fill='black'); T.append(b)
-sheet(T, 1900, f'{out}/big_{cid}.jpg', 90)
+if A['char'] == 'dog':
+    T = [Image.open(f'{lib}/{nid}/f{k:04d}.png').convert('RGBA') for k in range(n)]; bg = lambda im, s: (lambda q: (q.paste(im, (0, 0), im), q.resize((int(im.width * s), int(im.height * s))))[1])(Image.new('RGB', im.size, '#C5D6A0'))
+    for nm, ks, s in (('sheet', list(range(0, n, max(1, n // 24)))[:24], 0.3), ('big', [0, n // 3, 2 * n // 3, n - 1], 0.8)):
+        t = [bg(T[k], s) for k in ks]; c = 8 if nm == 'sheet' else 4; S = Image.new('RGB', (c * (t[0].width + 4), -(-len(t) // c) * (t[0].height + 4)), 'white'); [S.paste(x, (i % c * (x.width + 4), i // c * (x.height + 4))) for i, x in enumerate(t)]; S.save(f'{out}/{nm}_{cid}.jpg', quality=88)
+    for f in glob.glob(f'{out}/*.png'): os.remove(f)
+    if full: open(f'{lib}/RELEASE', 'w').write(nid)
+    sys.exit(0)
+# paint (k15sheets.py)
+r = subprocess.run([sys.executable, os.path.join(HERE, 'k15sheets.py'), f'{lib}/{nid}', cid, out, ','.join(map(str, ix))])
 for f in glob.glob(f'{out}/*.png'): os.remove(f)
-if full: open(f'{lib}/RELEASE', 'w').write(nid)
+if full and not r.returncode: open(f'{lib}/RELEASE', 'w').write(nid)
+if r.returncode: print('::error::PAINTFAIL', cid); sys.exit(3)

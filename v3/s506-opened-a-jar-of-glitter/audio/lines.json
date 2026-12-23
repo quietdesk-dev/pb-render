@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s506_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl opened some glitter, and the whole town got it. Here's what happened.",
+  "file": "audio/s506_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s506_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wipes it off her face, so it's on her hands.",
+  "file": "audio/s506_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s506_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Glitter sticks to whatever you touch, then it moves to the next person.",
+  "file": "audio/s506_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s506_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's on the bus seat, so it's on the bus driver.",
+  "file": "audio/s506_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s506_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He shakes the pastor's hand, and the pastor shakes everybody's.",
+  "file": "audio/s506_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s506_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By dinner, it's in the soup, the bank, and the police horse.",
+  "file": "audio/s506_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s506_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The weatherman comes on, and he's sparkling too.",
+  "file": "audio/s506_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s506_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She throws the jar in the trash, and the garbage truck sneezes gold.",
+  "file": "audio/s506_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s506_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the news, an astronaut picks a piece of it off his glove.",
+  "file": "audio/s506_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1248_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy drove through a safari park and lost half his car. Here's why.",
+  "file": "audio/s1248_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1248_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His sister wants to film the monkeys, so he stops.",
+  "file": "audio/s1248_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1248_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a sign that says don't stop, but a monkey's sitting on it.",
+  "file": "audio/s1248_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1248_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The first one takes a wiper, and it's very polite about it.",
+  "file": "audio/s1248_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1248_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "To a monkey, a car is a big toy with handles.",
+  "file": "audio/s1248_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1248_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He honks to scare them, and that brings the rest of the family.",
+  "file": "audio/s1248_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1248_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Mirrors, antenna, bumper, it all goes up a tree.",
+  "file": "audio/s1248_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1248_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the gate, a man asks if he had a nice time.",
+  "file": "audio/s1248_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1248_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind him, a monkey honks at him with his own horn.",
+  "file": "audio/s1248_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

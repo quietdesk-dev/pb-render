@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s520_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl faked a stomachache and ended up in surgery. Here's why.",
+  "file": "audio/s520_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s520_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a big test, so she grabs her stomach and moans.",
+  "file": "audio/s520_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s520_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom knows she's faking, so she takes her to the doctor.",
+  "file": "audio/s520_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s520_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor presses on the left side. The girl moans, a little late.",
+  "file": "audio/s520_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s520_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He presses on the lower right side, and she jumps off the table.",
+  "file": "audio/s520_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s520_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody's more surprised than she is.",
+  "file": "audio/s520_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s520_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her appendix really is swollen, and it has to come out today.",
+  "file": "audio/s520_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s520_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wakes up without an appendix, and her mom says sorry.",
+  "file": "audio/s520_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s520_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Monday, her brother grabs his stomach, and their mom hands him his shoes.",
+  "file": "audio/s520_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

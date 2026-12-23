@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1168_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy peed in a cup and got shocking news. Here's what happened.",
+  "file": "audio/s1168_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1168_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a checkup for the soccer team, and it takes two minutes.",
+  "file": "audio/s1168_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1168_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hot in the lab, and the stickers fall off two cups.",
+  "file": "audio/s1168_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1168_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody puts them back on, and somebody's wrong.",
+  "file": "audio/s1168_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1168_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says congratulations, it's twins.",
+  "file": "audio/s1168_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1168_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He calls his mom, and she's screaming, and he can't tell which kind.",
+  "file": "audio/s1168_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1168_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By dinner, he's got tiny shoes, and he's really hungry for pickles.",
+  "file": "audio/s1168_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1168_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the phone rings, and the doctor says sorry nine times.",
+  "file": "audio/s1168_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1168_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Across town, a lady with a huge belly hears that it's just gas.",
+  "file": "audio/s1168_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

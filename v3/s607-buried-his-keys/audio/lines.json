@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s607_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hid his keys on the beach and got stranded. Here's what happened.",
+  "file": "audio/s607_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s607_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants to swim, so he buries his keys under his towel.",
+  "file": "audio/s607_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s607_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a perfect plan, until the wind takes the towel.",
+  "file": "audio/s607_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s607_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now it's just sand, and it all looks the same.",
+  "file": "audio/s607_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s607_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He digs, then a family digs, then a guy with a metal detector digs.",
+  "file": "audio/s607_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s607_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They find eleven bottle caps, a fork, and somebody's teeth.",
+  "file": "audio/s607_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s607_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't drive home, so he sleeps in the lifeguard chair.",
+  "file": "audio/s607_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s607_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, he has two parking tickets.",
+  "file": "audio/s607_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s607_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A seagull flies over with something shiny in its mouth, and his car beeps.",
+  "file": "audio/s607_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

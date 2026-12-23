@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s510_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy talked in his sleep and got grounded for a year. Here's why.",
+  "file": "audio/s510_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s510_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's midnight, and his mom hears him mumbling through the door.",
+  "file": "audio/s510_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s510_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She leans in and whispers, who broke my vase?",
+  "file": "audio/s510_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s510_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, I did. With a football. He's sound asleep.",
+  "file": "audio/s510_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s510_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she asks about the dent in the car, and gets out a notebook.",
+  "file": "audio/s510_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s510_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next night, his dad brings a chair and a flashlight.",
+  "file": "audio/s510_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s510_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tells them about the fake report card and the hole behind the poster.",
+  "file": "audio/s510_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s510_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, he doesn't remember a thing, and he's grounded.",
+  "file": "audio/s510_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s510_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By Friday, the whole family's sitting around his bed with popcorn.",
+  "file": "audio/s510_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

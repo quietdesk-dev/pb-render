@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s819_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ordered a sandwich and turned off the whole town. Here's why.",
+  "file": "audio/s819_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s819_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's too lazy to walk to the sandwich place, so he orders a drone.",
+  "file": "audio/s819_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s819_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He waits outside with a plate, and here it comes.",
+  "file": "audio/s819_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s819_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wind pushes it, and it sits down on a power line.",
+  "file": "audio/s819_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s819_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every traffic light in town goes dark.",
+  "file": "audio/s819_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s819_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ballpark, the pitcher throws, and then nobody can see the ball.",
+  "file": "audio/s819_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s819_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the dentist, the drill stops halfway.",
+  "file": "audio/s819_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s819_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes the power guys an hour to get it down.",
+  "file": "audio/s819_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s819_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he finally gets his sandwich, it's perfectly toasted.",
+  "file": "audio/s819_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

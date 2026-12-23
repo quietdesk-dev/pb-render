@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s755_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy fell asleep at a party and almost got sliced. Here's why.",
+  "file": "audio/s755_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s755_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his grandpa's birthday, and he falls asleep next to the cake table.",
+  "file": "audio/s755_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s755_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His little cousins find the frosting.",
+  "file": "audio/s755_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s755_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They cover him from head to toe, and they stick candles on top.",
+  "file": "audio/s755_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s755_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody turns off the lights, and everybody starts to sing.",
+  "file": "audio/s755_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s755_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandpa can't find his glasses, so he walks up to the white thing.",
+  "file": "audio/s755_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s755_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He picks up the cake knife and asks who wants a corner piece.",
+  "file": "audio/s755_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s755_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy sits up and screams. So does everybody else.",
+  "file": "audio/s755_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s755_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandpa blows him out and asks who ordered the talking cake.",
+  "file": "audio/s755_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

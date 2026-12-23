@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s685_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy told his sister a tiny lie and closed her school. Here's what happened.",
+  "file": "audio/s685_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s685_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She won't leave his room, so he tells her something scary.",
+  "file": "audio/s685_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s685_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says the floor at her school turns to lava at noon.",
+  "file": "audio/s685_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s685_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's six. She tells everybody.",
+  "file": "audio/s685_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s685_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At noon, her whole class is standing on the tables.",
+  "file": "audio/s685_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s685_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next class hears them screaming, so they climb up, too.",
+  "file": "audio/s685_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s685_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lunch lady is on the counter, and the gym teacher is up on the ropes.",
+  "file": "audio/s685_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s685_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody will touch the floor, so parents have to carry them out the windows.",
+  "file": "audio/s685_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s685_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, the principal reads the news standing on her desk.",
+  "file": "audio/s685_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

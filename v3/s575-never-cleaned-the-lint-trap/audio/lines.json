@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s575_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dried his jeans and almost lost his house. Here's why.",
+  "file": "audio/s575_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s575_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a little screen in the dryer, and he's never cleaned it.",
+  "file": "audio/s575_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s575_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It catches lint, and lint burns really easily.",
+  "file": "audio/s575_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s575_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A year of it is packed in there, thick as a pillow.",
+  "file": "audio/s575_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s575_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The hot air can't get out, so the dryer gets hotter and hotter.",
+  "file": "audio/s575_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s575_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He smells toast. He isn't making toast.",
+  "file": "audio/s575_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s575_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Flames shoot out the back, and the whole family runs outside.",
+  "file": "audio/s575_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s575_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The firefighters soak the room and every piece of clothing he owns.",
+  "file": "audio/s575_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s575_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes to school in a firefighter's pants, holding them up with both hands.",
+  "file": "audio/s575_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s980_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl wore cat eyes on Halloween and almost lost her own. Here's why.",
+  "file": "audio/s980_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s980_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're costume contacts from a party store, and they look amazing.",
+  "file": "audio/s980_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s980_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody checked if they fit, and they don't.",
+  "file": "audio/s980_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s980_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They scratch her eyes a little every time she blinks.",
+  "file": "audio/s980_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s980_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs love a scratch. By midnight, every light hurts.",
+  "file": "audio/s980_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s980_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, one eye won't open at all.",
+  "file": "audio/s980_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s980_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor puts drops in it every hour, all day and all night.",
+  "file": "audio/s980_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s980_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's close, but after two weeks, she can see again.",
+  "file": "audio/s980_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s980_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, her cat looks into her eyes for a full minute and backs away.",
+  "file": "audio/s980_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

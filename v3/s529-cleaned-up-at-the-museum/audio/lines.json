@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s529_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl cleaned up at work and threw away a fortune. Here's why.",
+  "file": "audio/s529_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s529_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She cleans a museum at night, and there's trash everywhere.",
+  "file": "audio/s529_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s529_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody had a party, she thinks, and she bags it all.",
+  "file": "audio/s529_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s529_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She even wipes the little sign that says it took three years.",
+  "file": "audio/s529_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s529_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, the artist falls on his knees.",
+  "file": "audio/s529_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s529_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's back in the dumpster by breakfast, looking for art.",
+  "file": "audio/s529_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s529_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She finds a newspaper and a cookie, but it's the wrong cookie.",
+  "file": "audio/s529_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s529_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gives up and goes back to finish the floors.",
+  "file": "audio/s529_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s529_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She leans her mop on the wall, and people take pictures of it.",
+  "file": "audio/s529_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

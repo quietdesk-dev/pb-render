@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1044_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a watermelon and got driven to another state. Here's what happened.",
+  "file": "audio/s1044_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1044_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hot, there's a whole watermelon, and there's a spoon.",
+  "file": "audio/s1044_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1044_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Watermelon is almost all water.",
+  "file": "audio/s1044_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1044_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An hour later, they're in a traffic jam, and nothing's moving.",
+  "file": "audio/s1044_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1044_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he looks at the truck in front of them.",
+  "file": "audio/s1044_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1044_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He climbs up, he picks one, and he locks the door.",
+  "file": "audio/s1044_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1044_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the traffic starts to move.",
+  "file": "audio/s1044_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1044_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend honks for sixty miles, and the driver honks back.",
+  "file": "audio/s1044_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1044_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At every red light, he opens the little door and waves.",
+  "file": "audio/s1044_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1093_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slid over on a bench and needed a surgeon. Here's why.",
+  "file": "audio/s1093_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1093_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's at a baseball game, and the bench is older than his grandpa.",
+  "file": "audio/s1093_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1093_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A girl asks if that seat's taken.",
+  "file": "audio/s1093_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1093_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says no, and he slides over in one big, fast move.",
+  "file": "audio/s1093_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1093_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stands up and screams so loud that the pitcher drops the ball.",
+  "file": "audio/s1093_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1093_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl drives him, and he rides standing up through the sunroof.",
+  "file": "audio/s1093_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1093_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The surgeon works for two hours, and he runs out of bowls.",
+  "file": "audio/s1093_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1093_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl's still there, so he asks her out, lying down.",
+  "file": "audio/s1093_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1093_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The surgeon gives him his wood back, and he builds her a birdhouse.",
+  "file": "audio/s1093_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s949_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl signed for a package, and it called her Mom. Here's why.",
+  "file": "audio/s949_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s949_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The neighbor's on vacation, so she signs for his box, and it's peeping.",
+  "file": "audio/s949_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s949_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Baby chicks can go in the mail, because they don't need food for a few days.",
+  "file": "audio/s949_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s949_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She opens it, and a hundred of them look up at her.",
+  "file": "audio/s949_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s949_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They think she's their mom.",
+  "file": "audio/s949_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s949_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes to the bathroom, and they wait outside and scream.",
+  "file": "audio/s949_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s949_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They sleep on her neck, and somebody's always hungry.",
+  "file": "audio/s949_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s949_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The neighbor comes home and takes his box, and it's really quiet.",
+  "file": "audio/s949_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s949_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the spring, she finds an egg in her slipper.",
+  "file": "audio/s949_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

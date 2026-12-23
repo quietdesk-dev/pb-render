@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1305_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl sent a text, and Thanksgiving went silent. Here's why.",
+  "file": "audio/s1305_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1305_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her aunt's so proud of her pie. She's been baking since Tuesday.",
+  "file": "audio/s1305_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1305_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl takes one bite, and it tastes like a candle.",
+  "file": "audio/s1305_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1305_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Under the table, she texts that to her best friend.",
+  "file": "audio/s1305_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1305_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But the top chat isn't her best friend. It's the whole family.",
+  "file": "audio/s1305_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1305_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next to her, a phone buzzes. Then another one. Then all of them.",
+  "file": "audio/s1305_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1305_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandpa needs his glasses, so he reads it out loud, very slowly.",
+  "file": "audio/s1305_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1305_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody breathes. Then her aunt takes a bite, and she stops chewing.",
+  "file": "audio/s1305_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1305_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next year, her aunt puts a wick in it and lights it.",
+  "file": "audio/s1305_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

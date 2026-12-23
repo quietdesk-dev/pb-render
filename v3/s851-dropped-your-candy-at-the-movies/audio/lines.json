@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s851_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dropped his candy at the movies and touched something alive. Here's what happened.",
+  "file": "audio/s851_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s851_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his last piece, so he reaches under the seat for it.",
+  "file": "audio/s851_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s851_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He finds gum, a straw, and somebody's sock.",
+  "file": "audio/s851_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s851_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he finds something warm, and it holds his finger.",
+  "file": "audio/s851_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s851_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He screams at the same time as the lady in the movie.",
+  "file": "audio/s851_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s851_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lights come on, and it's a ferret.",
+  "file": "audio/s851_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s851_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It got away from somebody's coat last year, and it stayed.",
+  "file": "audio/s851_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s851_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's fat, it's happy, and it's seen every movie twice.",
+  "file": "audio/s851_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s851_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So they give it a job, and it tears the tickets.",
+  "file": "audio/s851_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

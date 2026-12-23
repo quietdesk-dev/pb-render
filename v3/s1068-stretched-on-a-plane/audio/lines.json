@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1068_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stretched on a plane and had to deliver a baby. Here's why.",
+  "file": "audio/s1068_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1068_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a long flight, he's in the middle seat, and his back hurts.",
+  "file": "audio/s1068_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1068_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A voice asks if there's a doctor on the plane.",
+  "file": "audio/s1068_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1068_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Right then, he puts both arms up and yawns.",
+  "file": "audio/s1068_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1068_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They pull him to the front, and he says he sells carpets.",
+  "file": "audio/s1068_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1068_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody's listening, because the baby's coming.",
+  "file": "audio/s1068_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1068_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a grandma who's had seven, and she tells him what to do.",
+  "file": "audio/s1068_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1068_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Twenty minutes later, there's a baby, and it's fine, and he faints.",
+  "file": "audio/s1068_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1068_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They name the baby Carpet.",
+  "file": "audio/s1068_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s934_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl drank a soda, and her neck started croaking. Here's why.",
+  "file": "audio/s934_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s934_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's never burped in her life, and she thinks she's just polite.",
+  "file": "audio/s934_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s934_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But some people have a muscle in the throat that won't let air back up.",
+  "file": "audio/s934_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s934_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the gas is stuck, and it gurgles.",
+  "file": "audio/s934_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s934_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the middle of a test, she sounds like a pond.",
+  "file": "audio/s934_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s934_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her stomach's so round that a lady gives her a seat on the bus.",
+  "file": "audio/s934_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s934_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A doctor gives that muscle a shot, and it finally relaxes.",
+  "file": "audio/s934_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s934_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, she's in the car, and something's coming up.",
+  "file": "audio/s934_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s934_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her first burp sets off a car alarm.",
+  "file": "audio/s934_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

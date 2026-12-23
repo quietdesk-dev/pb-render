@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1118_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl got out of a taxi and couldn't stop running. Here's why.",
+  "file": "audio/s1118_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1118_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She closes the door, says thank you, and turns to walk away.",
+  "file": "audio/s1118_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1118_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver's got his music all the way up.",
+  "file": "audio/s1118_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1118_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a double knot, so she runs.",
+  "file": "audio/s1118_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1118_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's traffic, so it's a nice, slow run for two miles.",
+  "file": "audio/s1118_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1118_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They turn a corner, and now there are four thousand people running with her.",
+  "file": "audio/s1118_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1118_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody hands her a cup of water, and she drinks it.",
+  "file": "audio/s1118_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1118_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The taxi stops at a red light, and it's the finish line.",
+  "file": "audio/s1118_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1118_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets a medal, and she's got to get back in the taxi, because her bag's in there.",
+  "file": "audio/s1118_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

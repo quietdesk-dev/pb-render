@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1274_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy wore sunglasses to the mall and left in a helicopter. Here's why.",
+  "file": "audio/s1274_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1274_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A bee stung him right next to the eye, so it looks like a plum.",
+  "file": "audio/s1274_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1274_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts on dark glasses, and he brings his cousins. They're big.",
+  "file": "audio/s1274_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1274_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody at the pretzel stand says, is that him?",
+  "file": "audio/s1274_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1274_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She doesn't say who, so everybody picks somebody.",
+  "file": "audio/s1274_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1274_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A girl screams, he screams, and now it's really him.",
+  "file": "audio/s1274_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1274_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They run up the stairs, and four hundred people are behind them.",
+  "file": "audio/s1274_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1274_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Security gets him to the roof, and the news lets him borrow a helicopter.",
+  "file": "audio/s1274_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1274_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The pretzel he didn't finish sells for nine hundred dollars.",
+  "file": "audio/s1274_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

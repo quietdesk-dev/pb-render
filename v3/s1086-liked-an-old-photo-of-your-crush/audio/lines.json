@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1086_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl scrolled too far and had to bury her phone. Here's what happened.",
+  "file": "audio/s1086_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1086_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a boy from math, and she's looking at his photos.",
+  "file": "audio/s1086_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1086_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So it's one year back, then two, then six.",
+  "file": "audio/s1086_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1086_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her thumb slips, and there's a big red heart.",
+  "file": "audio/s1086_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1086_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's him in fifth grade, dressed as a carrot.",
+  "file": "audio/s1086_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1086_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She takes it back, turns off her phone, and gets a shovel.",
+  "file": "audio/s1086_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1086_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She puts a rock on it, and then the ground buzzes.",
+  "file": "audio/s1086_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1086_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She digs it up, and it's from him.",
+  "file": "audio/s1086_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1086_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He liked her photo from second grade, and she's a potato.",
+  "file": "audio/s1086_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1065_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl slept in curlers and got stuck to her sister. Here's what happened.",
+  "file": "audio/s1065_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1065_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're at grandma's, and they have to share one small bed.",
+  "file": "audio/s1065_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1065_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The curlers are covered in tiny hooks, and hooks love hair.",
+  "file": "audio/s1065_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1065_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night, her sister rolls over. And over. And over.",
+  "file": "audio/s1065_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1065_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, one of them sits up, and they both scream.",
+  "file": "audio/s1065_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1065_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They pull, and it only rolls up tighter.",
+  "file": "audio/s1065_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1065_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They brush their teeth together. They go down the stairs sideways.",
+  "file": "audio/s1065_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1065_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The hairdresser works for two hours, with oil and a fork.",
+  "file": "audio/s1065_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1065_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The hairdresser only charges them for one haircut.",
+  "file": "audio/s1065_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

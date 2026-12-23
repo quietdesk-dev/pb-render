@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1105_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl dropped some gum and almost lost her best friend. Here's why.",
+  "file": "audio/s1105_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1105_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It falls out of her bag, and he eats the whole pack.",
+  "file": "audio/s1105_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1105_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some gum has a sweetener in it that's fine for people.",
+  "file": "audio/s1105_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1105_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In a dog, it can make the blood sugar crash in minutes.",
+  "file": "audio/s1105_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1105_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks into the kitchen like the floor's made of ice.",
+  "file": "audio/s1105_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1105_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She reads the pack, picks him up, and runs.",
+  "file": "audio/s1105_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1105_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The animal hospital keeps him all night and gives him sugar.",
+  "file": "audio/s1105_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1105_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sleeps on the floor next to his cage.",
+  "file": "audio/s1105_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1105_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He comes home fine, with a wrapper stuck to his butt.",
+  "file": "audio/s1105_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

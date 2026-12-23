@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s863_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl locked her keys in the car and got arrested. Here's why.",
+  "file": "audio/s863_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s863_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her keys are on the seat, and her phone's next to them.",
+  "file": "audio/s863_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s863_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A nice man shows up with a coat hanger.",
+  "file": "audio/s863_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s863_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes an hour, and he calls her sweetheart, and he cuts his thumb.",
+  "file": "audio/s863_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s863_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The door pops open, and they hug.",
+  "file": "audio/s863_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s863_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets in, and there's a baby seat, and she doesn't have a baby.",
+  "file": "audio/s863_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s863_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her car's the blue one, one row over.",
+  "file": "audio/s863_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s863_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A police officer puts her in cuffs, and the owner runs up.",
+  "file": "audio/s863_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s863_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lady hugs everybody, because her keys are locked in there, too.",
+  "file": "audio/s863_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

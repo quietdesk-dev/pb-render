@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1145_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy tried on his dog's collar and couldn't stop screaming. Here's why.",
+  "file": "audio/s1145_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1145_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's black, it's leather, and he thinks it'd look cool on him.",
+  "file": "audio/s1145_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1145_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It clicks shut. There's a little box on the front.",
+  "file": "audio/s1145_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1145_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's for barking. When it feels your throat move, it gives you a tiny zap.",
+  "file": "audio/s1145_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1145_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, nice. It zaps him.",
+  "file": "audio/s1145_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1145_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says ow, and it zaps him for that, too.",
+  "file": "audio/s1145_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1145_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells at it. That's a big mistake.",
+  "file": "audio/s1145_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1145_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His family is laughing so hard that nobody can work the buckle.",
+  "file": "audio/s1145_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1145_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog sits down in front of him, looks at the collar, and barks.",
+  "file": "audio/s1145_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

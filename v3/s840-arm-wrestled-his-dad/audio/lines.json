@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s840_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy arm wrestled his dad and lost the kitchen. Here's why.",
+  "file": "audio/s840_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s840_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad's never lost. Not once, not to anybody.",
+  "file": "audio/s840_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s840_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They sit down at the kitchen table, and grandma says go.",
+  "file": "audio/s840_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s840_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody moves. Their faces turn red, then purple.",
+  "file": "audio/s840_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s840_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The table makes a noise, and one leg snaps.",
+  "file": "audio/s840_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s840_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They fall sideways into the shelf, and every plate comes down.",
+  "file": "audio/s840_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s840_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The shelf hits the fridge, and the fridge lands on the sink.",
+  "file": "audio/s840_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s840_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Water's shooting at the ceiling, and they still won't let go.",
+  "file": "audio/s840_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s840_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're lying in the middle of it, holding hands, and grandma asks who won.",
+  "file": "audio/s840_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

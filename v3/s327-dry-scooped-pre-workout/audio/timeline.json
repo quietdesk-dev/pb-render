@@ -1,0 +1,612 @@
+{
+ "s327_001": {
+  "start": 0.0,
+  "end": 4.375,
+  "onsets": [],
+  "text": "This guy dry-scooped his pre-workout and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "dry-scooped",
+    0.576,
+    1.151
+   ],
+   [
+    "his",
+    1.176,
+    1.28
+   ],
+   [
+    "pre-workout",
+    1.351,
+    2.026
+   ],
+   [
+    "and",
+    2.076,
+    2.151
+   ],
+   [
+    "landed",
+    2.201,
+    2.601
+   ],
+   [
+    "in",
+    2.651,
+    2.751
+   ],
+   [
+    "the",
+    2.751,
+    2.801
+   ],
+   [
+    "ER.",
+    3.076,
+    3.326
+   ],
+   [
+    "Here's",
+    3.701,
+    3.926
+   ],
+   [
+    "why.",
+    4.001,
+    4.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s327_002": {
+  "start": 4.375,
+  "end": 8.295,
+  "onsets": [],
+  "text": "He's late for the gym, so he swallows a scoop of powder with no water.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.701,
+    4.851
+   ],
+   [
+    "late",
+    4.901,
+    5.126
+   ],
+   [
+    "for",
+    5.176,
+    5.226
+   ],
+   [
+    "the",
+    5.276,
+    5.351
+   ],
+   [
+    "gym,",
+    5.426,
+    5.751
+   ],
+   [
+    "so",
+    5.826,
+    5.926
+   ],
+   [
+    "he",
+    5.951,
+    6.026
+   ],
+   [
+    "swallows",
+    6.101,
+    6.526
+   ],
+   [
+    "a",
+    6.526,
+    6.676
+   ],
+   [
+    "scoop",
+    6.676,
+    6.951
+   ],
+   [
+    "of",
+    6.976,
+    7.051
+   ],
+   [
+    "powder",
+    7.126,
+    7.476
+   ],
+   [
+    "with",
+    7.526,
+    7.651
+   ],
+   [
+    "no",
+    7.701,
+    7.876
+   ],
+   [
+    "water.",
+    7.951,
+    8.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s327_003": {
+  "start": 8.295,
+  "end": 11.285,
+  "onsets": [],
+  "text": "The powder hits his throat, and he starts coughing hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    8.726,
+    8.776
+   ],
+   [
+    "powder",
+    8.826,
+    9.151
+   ],
+   [
+    "hits",
+    9.201,
+    9.376
+   ],
+   [
+    "his",
+    9.401,
+    9.526
+   ],
+   [
+    "throat,",
+    9.601,
+    9.876
+   ],
+   [
+    "and",
+    9.926,
+    10.001
+   ],
+   [
+    "he",
+    10.026,
+    10.101
+   ],
+   [
+    "starts",
+    10.151,
+    10.47
+   ],
+   [
+    "coughing",
+    10.526,
+    10.901
+   ],
+   [
+    "hard.",
+    10.951,
+    11.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s327_004": {
+  "start": 11.285,
+  "end": 14.625,
+  "onsets": [],
+  "text": "Some of it slips into his lungs, and his chest burns.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Some",
+    11.651,
+    11.751
+   ],
+   [
+    "of",
+    11.776,
+    11.826
+   ],
+   [
+    "it",
+    11.851,
+    11.951
+   ],
+   [
+    "slips",
+    12.026,
+    12.251
+   ],
+   [
+    "into",
+    12.276,
+    12.426
+   ],
+   [
+    "his",
+    12.451,
+    12.576
+   ],
+   [
+    "lungs,",
+    12.651,
+    13.076
+   ],
+   [
+    "and",
+    13.126,
+    13.201
+   ],
+   [
+    "his",
+    13.226,
+    13.35
+   ],
+   [
+    "chest",
+    13.426,
+    13.726
+   ],
+   [
+    "burns.",
+    13.801,
+    14.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s327_005": {
+  "start": 14.625,
+  "end": 17.125,
+  "onsets": [],
+  "text": "Then his heart starts pounding like a drum.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    14.885,
+    15.01
+   ],
+   [
+    "his",
+    15.06,
+    15.185
+   ],
+   [
+    "heart",
+    15.235,
+    15.51
+   ],
+   [
+    "starts",
+    15.56,
+    15.87
+   ],
+   [
+    "pounding",
+    15.96,
+    16.385
+   ],
+   [
+    "like",
+    16.435,
+    16.585
+   ],
+   [
+    "a",
+    16.61,
+    16.66
+   ],
+   [
+    "drum.",
+    16.735,
+    17.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s327_006": {
+  "start": 17.125,
+  "end": 19.585,
+  "onsets": [],
+  "text": "His roommate calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.435,
+    17.585
+   ],
+   [
+    "roommate",
+    17.66,
+    17.96
+   ],
+   [
+    "calls",
+    18.085,
+    18.46
+   ],
+   [
+    "nine-one-one.",
+    18.535,
+    19.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s327_007": {
+  "start": 19.585,
+  "end": 23.385,
+  "onsets": [],
+  "text": "In the ER, the doctor says the caffeine and the cough hit him at once.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    19.66,
+    19.76
+   ],
+   [
+    "the",
+    19.76,
+    19.81
+   ],
+   [
+    "ER,",
+    20.16,
+    20.385
+   ],
+   [
+    "the",
+    20.485,
+    20.535
+   ],
+   [
+    "doctor",
+    20.585,
+    20.96
+   ],
+   [
+    "says",
+    21.035,
+    21.235
+   ],
+   [
+    "the",
+    21.285,
+    21.335
+   ],
+   [
+    "caffeine",
+    21.385,
+    21.935
+   ],
+   [
+    "and",
+    21.985,
+    22.06
+   ],
+   [
+    "the",
+    22.085,
+    22.135
+   ],
+   [
+    "cough",
+    22.21,
+    22.485
+   ],
+   [
+    "hit",
+    22.535,
+    22.66
+   ],
+   [
+    "him",
+    22.685,
+    22.81
+   ],
+   [
+    "at",
+    22.91,
+    22.985
+   ],
+   [
+    "once.",
+    22.985,
+    23.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s327_008": {
+  "start": 23.385,
+  "end": 25.945,
+  "onsets": [],
+  "text": "After a night of monitoring, he's fine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    23.76,
+    23.985
+   ],
+   [
+    "a",
+    24.01,
+    24.035
+   ],
+   [
+    "night",
+    24.085,
+    24.285
+   ],
+   [
+    "of",
+    24.31,
+    24.385
+   ],
+   [
+    "monitoring,",
+    24.435,
+    25.01
+   ],
+   [
+    "he's",
+    25.085,
+    25.235
+   ],
+   [
+    "fine.",
+    25.31,
+    25.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s327_009": {
+  "start": 25.945,
+  "end": 29.71,
+  "onsets": [],
+  "text": "The next morning, his roommate hands him his pre-workout in a sippy cup.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.16,
+    26.21
+   ],
+   [
+    "next",
+    26.26,
+    26.535
+   ],
+   [
+    "morning,",
+    26.585,
+    26.985
+   ],
+   [
+    "his",
+    27.035,
+    27.16
+   ],
+   [
+    "roommate",
+    27.235,
+    27.585
+   ],
+   [
+    "hands",
+    27.635,
+    27.86
+   ],
+   [
+    "him",
+    27.885,
+    27.985
+   ],
+   [
+    "his",
+    28.01,
+    28.12
+   ],
+   [
+    "pre-workout",
+    28.21,
+    28.91
+   ],
+   [
+    "in",
+    28.96,
+    29.01
+   ],
+   [
+    "a",
+    29.035,
+    29.085
+   ],
+   [
+    "sippy",
+    29.16,
+    29.38
+   ],
+   [
+    "cup.",
+    29.435,
+    29.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

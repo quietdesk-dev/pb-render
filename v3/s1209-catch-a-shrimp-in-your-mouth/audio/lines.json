@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1209_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy opened his mouth at dinner and left on a stretcher. Here's why.",
+  "file": "audio/s1209_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1209_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The chef cooks on your table, and he throws the food.",
+  "file": "audio/s1209_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1209_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His date catches hers on the first try, and people love it.",
+  "file": "audio/s1209_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1209_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now it's his turn, so he leans back for a better angle.",
+  "file": "audio/s1209_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1209_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The shrimp goes high, and his head goes back, and back, and back.",
+  "file": "audio/s1209_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1209_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs the tablecloth, and it comes with him.",
+  "file": "audio/s1209_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1209_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's on the floor, his neck's hurt, and he's covered in rice.",
+  "file": "audio/s1209_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1209_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor puts a big white collar on him.",
+  "file": "audio/s1209_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1209_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go back, and the chef flips a shrimp right into the collar.",
+  "file": "audio/s1209_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

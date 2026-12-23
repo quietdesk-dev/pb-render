@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1018_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy left his phone in a taxi and got replaced. Here's what happened.",
+  "file": "audio/s1018_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1018_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom calls it, and the taxi driver picks up.",
+  "file": "audio/s1018_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1018_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got a nice voice, so she tells him to come by for dinner.",
+  "file": "audio/s1018_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1018_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy's still downtown, looking under every bench.",
+  "file": "audio/s1018_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1018_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver does the dishes, and he fixes the sink.",
+  "file": "audio/s1018_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1018_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He laughs at all of his dad's jokes, and there are a lot.",
+  "file": "audio/s1018_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1018_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Four hours later, the guy walks home with no phone and one wet sock.",
+  "file": "audio/s1018_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1018_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a new photo on the fridge, and he isn't in it.",
+  "file": "audio/s1018_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1018_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He opens his bedroom door, and the driver's asleep in his pajamas.",
+  "file": "audio/s1018_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

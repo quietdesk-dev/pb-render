@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s929_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy fell asleep at dinner and woke up famous. Here's what happened.",
+  "file": "audio/s929_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s929_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He was up two nights in a row, playing a game.",
+  "file": "audio/s929_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s929_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His family goes out for dinner, and he orders mashed potatoes.",
+  "file": "audio/s929_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s929_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His face goes down really slowly, and it lands soft.",
+  "file": "audio/s929_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s929_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom lets him sleep, and his brother puts a pea on each ear.",
+  "file": "audio/s929_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s929_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A lady takes a picture, and by dessert there's a line at the door.",
+  "file": "audio/s929_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s929_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The news calls it art, and somebody pays to stand next to him.",
+  "file": "audio/s929_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s929_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he snores, and gravy goes everywhere.",
+  "file": "audio/s929_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s929_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A museum buys the mashed potatoes, with his face still in them.",
+  "file": "audio/s929_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

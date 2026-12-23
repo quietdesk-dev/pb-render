@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1097_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy parked at a farm and didn't drive home alone. Here's what happened.",
+  "file": "audio/s1097_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1097_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He only wants to buy some eggs.",
+  "file": "audio/s1097_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1097_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But goats love to climb, and his car's the best hill they've ever seen.",
+  "file": "audio/s1097_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1097_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's one on the hood, and there are three on the roof.",
+  "file": "audio/s1097_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1097_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The roof bends down, and the radio turns on.",
+  "file": "audio/s1097_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1097_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells, he claps, and they look at him like he's the problem.",
+  "file": "audio/s1097_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1097_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he starts the car, and all of them jump off but one.",
+  "file": "audio/s1097_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1097_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drives home really slowly, because it's sleeping.",
+  "file": "audio/s1097_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1097_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the drive-through, he gets a burger and two salads.",
+  "file": "audio/s1097_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

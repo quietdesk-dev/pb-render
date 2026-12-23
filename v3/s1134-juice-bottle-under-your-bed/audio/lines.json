@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1134_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy forgot some juice, and it almost took his head off. Here's why.",
+  "file": "audio/s1134_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1134_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a metal bottle, it's half full, and it rolls under his bed.",
+  "file": "audio/s1134_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1134_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's yeast in the air, and it loves sugar.",
+  "file": "audio/s1134_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1134_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It eats the juice and makes gas, and the cap's on tight.",
+  "file": "audio/s1134_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1134_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It does that for two months.",
+  "file": "audio/s1134_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1134_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One night at three, he rolls over to get a drink of water.",
+  "file": "audio/s1134_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1134_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cap goes through the mattress, the pillow, and the roof.",
+  "file": "audio/s1134_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1134_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad runs in with a bat, and there's juice on the ceiling.",
+  "file": "audio/s1134_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1134_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They find the cap in the neighbor's birdbath, with a bird sitting on it.",
+  "file": "audio/s1134_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

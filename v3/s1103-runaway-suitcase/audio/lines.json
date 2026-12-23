@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1103_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl let go of her suitcase and flattened a team. Here's what happened.",
+  "file": "audio/s1103_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1103_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's eighty pounds, because she couldn't pick a pair of shoes.",
+  "file": "audio/s1103_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1103_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the top of the escalator, she lets go to fix her hair.",
+  "file": "audio/s1103_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1103_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Halfway down, there's a volleyball team in matching jackets.",
+  "file": "audio/s1103_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1103_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes the first one, and she takes the second one.",
+  "file": "audio/s1103_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1103_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the bottom, the coach is lying there with a whistle in her mouth.",
+  "file": "audio/s1103_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1103_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The suitcase doesn't stop, and it goes through the doors.",
+  "file": "audio/s1103_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1103_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It rolls across the street, and a taxi driver opens his trunk.",
+  "file": "audio/s1103_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1103_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She runs out, and her suitcase is already on its way downtown.",
+  "file": "audio/s1103_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

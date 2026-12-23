@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1226_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy wore new shoes shopping and destroyed the store. Here's why.",
+  "file": "audio/s1226_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1226_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom needs one onion, and he says he'll be fast.",
+  "file": "audio/s1226_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1226_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The floor's shiny, it goes down a little, and there are no brakes.",
+  "file": "audio/s1226_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1226_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs a cart, but it's got more wheels than he does.",
+  "file": "audio/s1226_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1226_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go through the soup, and it takes nine hundred cans with it.",
+  "file": "audio/s1226_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1226_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A lady loses her hat, and a man loses his fish.",
+  "file": "audio/s1226_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1226_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He comes out through the bakery, wearing a wedding cake.",
+  "file": "audio/s1226_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1226_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes back in, because he forgot the onion.",
+  "file": "audio/s1226_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1226_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a stoplight in the cereal aisle now, and grandmas are waiting for green.",
+  "file": "audio/s1226_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

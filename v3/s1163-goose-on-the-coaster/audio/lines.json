@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1163_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat in the front row and came back bleeding. Here's why.",
+  "file": "audio/s1163_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1163_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's nobody in the front row, and he thinks he's lucky.",
+  "file": "audio/s1163_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1163_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ride goes up, and it's a beautiful, clear day.",
+  "file": "audio/s1163_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1163_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the top, a goose is coming the other way.",
+  "file": "audio/s1163_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1163_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's going seventy, and the goose has already picked a lane.",
+  "file": "audio/s1163_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1163_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They meet, nose to beak.",
+  "file": "audio/s1163_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1163_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His nose is broken, and there are feathers in his teeth.",
+  "file": "audio/s1163_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1163_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The goose is fine, and it wants to talk to somebody.",
+  "file": "audio/s1163_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1163_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An hour later, the goose is back, and it's first in line.",
+  "file": "audio/s1163_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

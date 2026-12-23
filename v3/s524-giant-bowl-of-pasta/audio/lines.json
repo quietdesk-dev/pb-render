@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s524_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a big plate of pasta and woke up paralyzed. Here's why.",
+  "file": "audio/s524_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s524_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His grandma keeps filling his plate, and he keeps saying yes.",
+  "file": "audio/s524_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s524_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, he tries to get up, and his legs won't move.",
+  "file": "audio/s524_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s524_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He reaches for his phone, and his arms won't go either.",
+  "file": "audio/s524_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s524_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad carries him out like a rolled up rug.",
+  "file": "audio/s524_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s524_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got a rare condition, and too many carbs can set it off.",
+  "file": "audio/s524_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s524_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The potassium leaves his blood, and his muscles switch off.",
+  "file": "audio/s524_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s524_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They give him potassium, and hours later, he wiggles a toe.",
+  "file": "audio/s524_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s524_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His grandma tells the whole hospital it wasn't her sauce.",
+  "file": "audio/s524_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

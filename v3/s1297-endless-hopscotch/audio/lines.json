@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1297_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl started playing hopscotch and never made it to dinner. Here's why.",
+  "file": "audio/s1297_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1297_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's chalk on the ground in the park, and she jumps on number one.",
+  "file": "audio/s1297_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1297_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a hundred, she's out of the park, and the squares don't stop.",
+  "file": "audio/s1297_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1297_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go over the bridge, through a store, and past the police station.",
+  "file": "audio/s1297_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1297_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She can't stop, because if you stop, you lose.",
+  "file": "audio/s1297_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1297_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom calls about dinner, and she talks and hops.",
+  "file": "audio/s1297_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1297_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The squares go onto a boat, so she goes too.",
+  "file": "audio/s1297_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1297_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's dark now, and she's on number nine thousand.",
+  "file": "audio/s1297_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1297_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the last square, there's a tired little boy, and he's still drawing.",
+  "file": "audio/s1297_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s653_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl fake cried to a cop, and it went too far. Here's what happened.",
+  "file": "audio/s653_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s653_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's going way too fast, and a cop pulls her over.",
+  "file": "audio/s653_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s653_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She thinks about a puppy in the rain, and she squeezes out one tear.",
+  "file": "audio/s653_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s653_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cop sees it, and his chin starts shaking.",
+  "file": "audio/s653_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s653_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His girlfriend left him this morning, and she took the blender.",
+  "file": "audio/s653_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s653_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pats his back, and another police car pulls up.",
+  "file": "audio/s653_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s653_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That cop hears the story, and now he's crying, too.",
+  "file": "audio/s653_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s653_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gives them her tissues, her sandwich, and her afternoon.",
+  "file": "audio/s653_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s653_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sits on her hood and shows her pictures of his cat, all four hundred of them.",
+  "file": "audio/s653_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

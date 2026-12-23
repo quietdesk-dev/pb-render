@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1040_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy walked his dog and got kicked out of his building. Here's why.",
+  "file": "audio/s1040_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1040_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dog goes right by the front door, and he's got no bags.",
+  "file": "audio/s1040_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1040_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He looks left, he looks right, and he walks away.",
+  "file": "audio/s1040_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1040_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An hour later, a man in a suit picks it up.",
+  "file": "audio/s1040_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1040_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some buildings keep every dog's DNA on file, and a lab checks the mess.",
+  "file": "audio/s1040_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1040_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, there's a letter on the wall in the lobby.",
+  "file": "audio/s1040_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1040_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a perfect match, and it's his third one.",
+  "file": "audio/s1040_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1040_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's out on the sidewalk with his couch and his dog.",
+  "file": "audio/s1040_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1040_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog poses for a picture next to his own wanted poster.",
+  "file": "audio/s1040_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s966_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy danced at a concert and needed brain surgery. Here's why.",
+  "file": "audio/s966_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s966_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's two hours of the fastest music on earth.",
+  "file": "audio/s966_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s966_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His head goes up and down, and his brain's a little late.",
+  "file": "audio/s966_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s966_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In there, a tiny blood vessel tears, and it leaks.",
+  "file": "audio/s966_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s966_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets a headache, and he's sure it's from the music.",
+  "file": "audio/s966_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s966_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's worse every day, for two weeks.",
+  "file": "audio/s966_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s966_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a scan shows it, so they drill a small hole and drain it.",
+  "file": "audio/s966_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s966_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's fine, and he's got a headband of bandages and a ticket for Friday.",
+  "file": "audio/s966_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s966_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At that show, he moves one finger, and that's his whole dance.",
+  "file": "audio/s966_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

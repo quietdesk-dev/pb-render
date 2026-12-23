@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s943_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl laughed at the dentist, and the whole waiting room ran. Here's why.",
+  "file": "audio/s943_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s943_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's getting a filling, and she's really scared of the drill.",
+  "file": "audio/s943_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s943_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dentist gives her some gas, and it makes her feel great.",
+  "file": "audio/s943_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s943_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says open wide, and that's the funniest thing she's ever heard.",
+  "file": "audio/s943_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s943_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her laugh is really high, and the walls are really thin.",
+  "file": "audio/s943_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s943_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the other side, it sounds like somebody's losing a leg.",
+  "file": "audio/s943_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s943_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the drill starts, and she screams, do the other one!",
+  "file": "audio/s943_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s943_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man with a toothache pulls it out himself.",
+  "file": "audio/s943_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s943_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When she comes out, there's nobody there, and one chair is still spinning.",
+  "file": "audio/s943_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

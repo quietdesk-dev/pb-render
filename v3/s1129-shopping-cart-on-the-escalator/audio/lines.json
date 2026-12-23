@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1129_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a cart upstairs and flattened the food court. Here's what happened.",
+  "file": "audio/s1129_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1129_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a line at the elevator, and he's got ice cream in there.",
+  "file": "audio/s1129_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1129_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he puts the cart on the escalator, and it's fine.",
+  "file": "audio/s1129_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1129_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Halfway up, he lets go to scratch his nose.",
+  "file": "audio/s1129_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1129_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The watermelons go first, and there are six of them.",
+  "file": "audio/s1129_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1129_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it's soup cans, then the cart, then him.",
+  "file": "audio/s1129_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1129_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Trays go flying, and a pretzel stand starts to roll.",
+  "file": "audio/s1129_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1129_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It stops at the fountain, and now the fountain's full of pretzels.",
+  "file": "audio/s1129_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1129_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The last watermelon rolls off the escalator without a scratch, and it keeps going.",
+  "file": "audio/s1129_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

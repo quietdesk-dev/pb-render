@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s740_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy mixed up his presents and got dumped on Christmas. Here's why.",
+  "file": "audio/s740_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s740_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wraps everything at two in the morning, all in the same paper.",
+  "file": "audio/s740_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s740_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he sticks the tags on with his eyes half closed.",
+  "file": "audio/s740_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s740_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Christmas Eve, his girlfriend opens hers in front of her parents.",
+  "file": "audio/s740_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s740_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a nose hair trimmer. The card says, you really need this.",
+  "file": "audio/s740_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s740_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom leans over to check.",
+  "file": "audio/s740_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s740_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs home to switch it, but his dad already opened his.",
+  "file": "audio/s740_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s740_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a gold necklace, and the card says, you're the love of my life.",
+  "file": "audio/s740_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s740_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad wears it to work every day.",
+  "file": "audio/s740_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

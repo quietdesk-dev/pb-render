@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1214_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ordered a pizza and shut down his whole street. Here's why.",
+  "file": "audio/s1214_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1214_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He taps the button, and it freezes, so he taps it again.",
+  "file": "audio/s1214_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1214_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He taps it for a minute, and then he brushes his teeth.",
+  "file": "audio/s1214_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1214_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But it was working. It was just slow.",
+  "file": "audio/s1214_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1214_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bell rings, and there's pizza, and he's so happy.",
+  "file": "audio/s1214_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1214_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it rings again, and it rings forty-nine more times.",
+  "file": "audio/s1214_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1214_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a dead end, so nobody can turn around, not even the bus.",
+  "file": "audio/s1214_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1214_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now they're passing pizzas over the cars, and the bus is a party.",
+  "file": "audio/s1214_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1214_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The last driver climbs over the cars with the sauce he forgot.",
+  "file": "audio/s1214_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

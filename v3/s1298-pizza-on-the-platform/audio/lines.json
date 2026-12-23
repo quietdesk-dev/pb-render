@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1298_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dropped his pizza in the subway and got chased upstairs. Here's why.",
+  "file": "audio/s1298_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1298_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's midnight, and he's got a whole pizza for himself.",
+  "file": "audio/s1298_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1298_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the platform, one slice slides out and lands on the floor.",
+  "file": "audio/s1298_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1298_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Rats use their noses to find food, so the dark's no problem.",
+  "file": "audio/s1298_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1298_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One comes out and sniffs it, and it's pretty cute.",
+  "file": "audio/s1298_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1298_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he picks up his slice, and the wall starts to move.",
+  "file": "audio/s1298_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1298_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He climbs the ticket machine, and he throws them the crust.",
+  "file": "audio/s1298_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1298_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They don't want the crust, so he runs, trips, and drops the box.",
+  "file": "audio/s1298_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1298_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Down on the tracks, nine rats sit around the box like it's Friday.",
+  "file": "audio/s1298_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

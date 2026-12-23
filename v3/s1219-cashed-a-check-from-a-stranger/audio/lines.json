@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1219_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy cashed a check and lost everything he had. Here's why.",
+  "file": "audio/s1219_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1219_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's an online job, and all he has to do is buy gift cards.",
+  "file": "audio/s1219_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1219_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They send him a check for three thousand dollars.",
+  "file": "audio/s1219_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1219_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts it in the bank, and the money shows up the next day.",
+  "file": "audio/s1219_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1219_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he buys the cards, and he sends them the codes.",
+  "file": "audio/s1219_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1219_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But a bank can take weeks to find out that a check is fake.",
+  "file": "audio/s1219_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1219_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the bank takes it all back, from him.",
+  "file": "audio/s1219_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1219_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sells his TV, his bike, and his bed.",
+  "file": "audio/s1219_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1219_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, the scammer asks him to leave a nice review.",
+  "file": "audio/s1219_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

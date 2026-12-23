@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s712_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a seashell home, and something got in her bed. Here's what happened.",
+  "file": "audio/s712_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s712_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the prettiest shell on the beach, so she puts it by her bed.",
+  "file": "audio/s712_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s712_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, something scratches in the dark.",
+  "file": "audio/s712_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s712_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She turns on the light, and the shell's gone.",
+  "file": "audio/s712_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s712_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then something with a lot of tiny legs walks across her neck.",
+  "file": "audio/s712_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s712_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Hermit crabs live in old shells, and they go out at night.",
+  "file": "audio/s712_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s712_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom swings a slipper, and she hits the lamp, the clock, and dad.",
+  "file": "audio/s712_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s712_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The crab runs under the door, shell and all.",
+  "file": "audio/s712_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s712_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, the crab's driving her brother's toy truck.",
+  "file": "audio/s712_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

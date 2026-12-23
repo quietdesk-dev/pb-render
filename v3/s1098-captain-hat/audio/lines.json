@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1098_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy bought a hat and ended up running a ship. Here's why.",
+  "file": "audio/s1098_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1098_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hot on the island, and it's the only hat that fits.",
+  "file": "audio/s1098_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1098_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got a white shirt on, too.",
+  "file": "audio/s1098_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1098_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody asks him if they should turn left, and he says sure.",
+  "file": "audio/s1098_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1098_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole ship turns left.",
+  "file": "audio/s1098_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1098_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a couple grabs him, because everybody's waiting.",
+  "file": "audio/s1098_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1098_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says a few nice words, they kiss, and now they're married.",
+  "file": "audio/s1098_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1098_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They come up to an island, and it isn't on the list.",
+  "file": "audio/s1098_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1098_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At dinner, a waiter tells the captain to take off his costume.",
+  "file": "audio/s1098_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

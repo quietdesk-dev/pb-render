@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1277_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy did a squat at the gym, and everybody ran. Here's why.",
+  "file": "audio/s1277_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1277_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He has a bean burrito for lunch, and then he has another one.",
+  "file": "audio/s1277_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1277_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his heaviest bar ever, so people stop to watch.",
+  "file": "audio/s1277_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1277_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes down, and he holds his breath, and he pushes.",
+  "file": "audio/s1277_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1277_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Right then, the song ends, and it's really quiet.",
+  "file": "audio/s1277_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1277_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It sounds like somebody's moving a couch.",
+  "file": "audio/s1277_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1277_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "People put down their weights and leave without their bags.",
+  "file": "audio/s1277_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1277_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He does nine more, because he paid for the month.",
+  "file": "audio/s1277_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1277_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Only the guy on the treadmill's still there, running as fast as he can.",
+  "file": "audio/s1277_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

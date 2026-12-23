@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1036_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy skipped a question and got sent to the wrong school. Here's why.",
+  "file": "audio/s1036_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1036_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Number four's hard, so he leaves it for later.",
+  "file": "audio/s1036_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1036_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He forgets, so now every answer's one row off.",
+  "file": "audio/s1036_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1036_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's done first, and he's very sure about it.",
+  "file": "audio/s1036_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1036_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A machine reads it, and it decides that he's six.",
+  "file": "audio/s1036_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1036_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The letter says he starts first grade at eight.",
+  "file": "audio/s1036_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1036_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says it's a mistake, and the teacher says, use your inside voice.",
+  "file": "audio/s1036_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1036_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But nap time's at one, and there are crackers.",
+  "file": "audio/s1036_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1036_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For show and tell, he brings his driver's license, and nobody ever beats that.",
+  "file": "audio/s1036_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

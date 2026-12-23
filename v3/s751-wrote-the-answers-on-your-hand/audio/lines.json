@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s751_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy wrote on his hand, and his face told on him. Here's why.",
+  "file": "audio/s751_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s751_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's for a test, twenty answers, all the way down to his wrist.",
+  "file": "audio/s751_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s751_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the test starts, and his hands get sweaty.",
+  "file": "audio/s751_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s751_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Number six is hard, so he puts his head in his hand.",
+  "file": "audio/s751_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s751_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he looks up, the whole class is staring at him.",
+  "file": "audio/s751_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s751_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ink's on his forehead now, all twenty answers.",
+  "file": "audio/s751_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s751_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher comes over, and he reads it like a menu.",
+  "file": "audio/s751_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s751_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets a zero, and number six is wrong too.",
+  "file": "audio/s751_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s751_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl across from him has a mirror, and she gets an A.",
+  "file": "audio/s751_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1056_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went for a swim and scared the whole pool. Here's why.",
+  "file": "audio/s1056_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1056_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's an old pool, and there's a lot of copper in the water.",
+  "file": "audio/s1056_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1056_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Copper sticks to light hair, and it turns green.",
+  "file": "audio/s1056_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1056_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's a good swimmer, so she stays in for three hours.",
+  "file": "audio/s1056_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1056_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she comes up slowly, with her hair over her face.",
+  "file": "audio/s1056_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1056_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A little kid points and yells, swamp monster!",
+  "file": "audio/s1056_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1056_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lifeguard blows his whistle, and then he runs too.",
+  "file": "audio/s1056_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1056_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, her mom tries ketchup, and now she's green and red.",
+  "file": "audio/s1056_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1056_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the lake, a frog climbs on her head, and he looks like he's home.",
+  "file": "audio/s1056_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

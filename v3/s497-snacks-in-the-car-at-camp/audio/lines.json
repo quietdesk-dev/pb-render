@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s497_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl left snacks in her car and lost the whole car. Here's what happened.",
+  "file": "audio/s497_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s497_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes to sleep in her tent, with gummy bears still in the car.",
+  "file": "audio/s497_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s497_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A real bear smells them.",
+  "file": "audio/s497_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s497_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Bears can open car doors, and she didn't lock hers.",
+  "file": "audio/s497_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s497_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It climbs in, and the door swings shut behind it.",
+  "file": "audio/s497_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s497_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It eats the gummies, then it rips out the seats and the steering wheel.",
+  "file": "audio/s497_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s497_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night, the horn honks, and the whole camp stands outside in pajamas.",
+  "file": "audio/s497_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s497_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, a ranger pulls the door open with a long rope.",
+  "file": "audio/s497_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s497_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bear honks twice on its way out.",
+  "file": "audio/s497_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

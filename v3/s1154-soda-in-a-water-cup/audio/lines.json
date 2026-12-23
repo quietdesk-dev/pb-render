@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1154_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a free water cup, and the soda machine exploded. Here's why.",
+  "file": "audio/s1154_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1154_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Water's free, so he asks for a water cup, and he winks.",
+  "file": "audio/s1154_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1154_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He fills it with orange soda, because he's a genius.",
+  "file": "audio/s1154_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1154_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The manager walks over and says, how's the water?",
+  "file": "audio/s1154_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1154_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he drinks it all in one gulp and says, it's great.",
+  "file": "audio/s1154_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1154_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he burps, and even the burp is orange.",
+  "file": "audio/s1154_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1154_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He turns to leave, and he slips on his own ice cube.",
+  "file": "audio/s1154_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1154_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs the machine, and the whole thing comes off the wall.",
+  "file": "audio/s1154_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1154_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The manager gives him a mop, a straw, and a cup of water.",
+  "file": "audio/s1154_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

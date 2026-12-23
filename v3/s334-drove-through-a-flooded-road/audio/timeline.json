@@ -1,0 +1,627 @@
+{
+ "s334_001": {
+  "start": 0.0,
+  "end": 3.885,
+  "onsets": [],
+  "text": "This guy drove through a flooded road and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "drove",
+    0.526,
+    0.826
+   ],
+   [
+    "through",
+    0.876,
+    1.051
+   ],
+   [
+    "a",
+    1.101,
+    1.151
+   ],
+   [
+    "flooded",
+    1.226,
+    1.551
+   ],
+   [
+    "road",
+    1.601,
+    1.951
+   ],
+   [
+    "and",
+    1.976,
+    2.051
+   ],
+   [
+    "almost",
+    2.101,
+    2.43
+   ],
+   [
+    "died.",
+    2.526,
+    2.9
+   ],
+   [
+    "Here's",
+    3.126,
+    3.376
+   ],
+   [
+    "why.",
+    3.451,
+    3.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s334_002": {
+  "start": 3.885,
+  "end": 7.175,
+  "onsets": [],
+  "text": "After a big storm, the road to his house is covered in water.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    4.251,
+    4.476
+   ],
+   [
+    "a",
+    4.501,
+    4.526
+   ],
+   [
+    "big",
+    4.576,
+    4.751
+   ],
+   [
+    "storm,",
+    4.801,
+    5.151
+   ],
+   [
+    "the",
+    5.201,
+    5.276
+   ],
+   [
+    "road",
+    5.326,
+    5.551
+   ],
+   [
+    "to",
+    5.601,
+    5.651
+   ],
+   [
+    "his",
+    5.676,
+    5.801
+   ],
+   [
+    "house",
+    5.851,
+    6.101
+   ],
+   [
+    "is",
+    6.151,
+    6.251
+   ],
+   [
+    "covered",
+    6.326,
+    6.626
+   ],
+   [
+    "in",
+    6.676,
+    6.776
+   ],
+   [
+    "water.",
+    6.851,
+    7.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s334_003": {
+  "start": 7.175,
+  "end": 9.775,
+  "onsets": [],
+  "text": "It looks shallow, so he just drives right in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.501,
+    7.576
+   ],
+   [
+    "looks",
+    7.626,
+    7.801
+   ],
+   [
+    "shallow,",
+    7.901,
+    8.301
+   ],
+   [
+    "so",
+    8.351,
+    8.451
+   ],
+   [
+    "he",
+    8.476,
+    8.551
+   ],
+   [
+    "just",
+    8.576,
+    8.75
+   ],
+   [
+    "drives",
+    8.826,
+    9.251
+   ],
+   [
+    "right",
+    9.301,
+    9.501
+   ],
+   [
+    "in.",
+    9.526,
+    9.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s334_004": {
+  "start": 9.775,
+  "end": 12.265,
+  "onsets": [],
+  "text": "Halfway across, his car starts to float.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Halfway",
+    10.176,
+    10.501
+   ],
+   [
+    "across,",
+    10.551,
+    10.976
+   ],
+   [
+    "his",
+    11.026,
+    11.15
+   ],
+   [
+    "car",
+    11.201,
+    11.476
+   ],
+   [
+    "starts",
+    11.526,
+    11.82
+   ],
+   [
+    "to",
+    11.876,
+    11.951
+   ],
+   [
+    "float.",
+    12.026,
+    12.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s334_005": {
+  "start": 12.265,
+  "end": 15.735,
+  "onsets": [],
+  "text": "The engine dies, and water seeps in around his feet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.651,
+    12.751
+   ],
+   [
+    "engine",
+    12.801,
+    13.151
+   ],
+   [
+    "dies,",
+    13.201,
+    13.626
+   ],
+   [
+    "and",
+    13.701,
+    13.776
+   ],
+   [
+    "water",
+    13.851,
+    14.126
+   ],
+   [
+    "seeps",
+    14.201,
+    14.476
+   ],
+   [
+    "in",
+    14.526,
+    14.601
+   ],
+   [
+    "around",
+    14.651,
+    14.876
+   ],
+   [
+    "his",
+    14.901,
+    15.026
+   ],
+   [
+    "feet.",
+    15.101,
+    15.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s334_006": {
+  "start": 15.735,
+  "end": 18.445,
+  "onsets": [],
+  "text": "He calls his mom, and she calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.015,
+    16.09
+   ],
+   [
+    "calls",
+    16.14,
+    16.39
+   ],
+   [
+    "his",
+    16.415,
+    16.54
+   ],
+   [
+    "mom,",
+    16.615,
+    16.94
+   ],
+   [
+    "and",
+    16.99,
+    17.065
+   ],
+   [
+    "she",
+    17.115,
+    17.19
+   ],
+   [
+    "calls",
+    17.24,
+    17.59
+   ],
+   [
+    "nine-one-one.",
+    17.665,
+    18.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s334_007": {
+  "start": 18.445,
+  "end": 21.605,
+  "onsets": [],
+  "text": "Firefighters wade out and pull him to dry ground.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Firefighters",
+    18.79,
+    19.54
+   ],
+   [
+    "wade",
+    19.615,
+    19.815
+   ],
+   [
+    "out",
+    19.865,
+    20.065
+   ],
+   [
+    "and",
+    20.09,
+    20.165
+   ],
+   [
+    "pull",
+    20.215,
+    20.415
+   ],
+   [
+    "him",
+    20.44,
+    20.59
+   ],
+   [
+    "to",
+    20.64,
+    20.715
+   ],
+   [
+    "dry",
+    20.765,
+    21.04
+   ],
+   [
+    "ground.",
+    21.09,
+    21.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s334_008": {
+  "start": 21.605,
+  "end": 25.665,
+  "onsets": [],
+  "text": "At the ER, the doctor says twelve inches of water can float a car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    21.94,
+    22.015
+   ],
+   [
+    "the",
+    22.04,
+    22.14
+   ],
+   [
+    "ER,",
+    22.19,
+    22.74
+   ],
+   [
+    "the",
+    22.815,
+    22.865
+   ],
+   [
+    "doctor",
+    22.915,
+    23.265
+   ],
+   [
+    "says",
+    23.315,
+    23.515
+   ],
+   [
+    "twelve",
+    23.59,
+    23.865
+   ],
+   [
+    "inches",
+    23.915,
+    24.215
+   ],
+   [
+    "of",
+    24.24,
+    24.315
+   ],
+   [
+    "water",
+    24.39,
+    24.69
+   ],
+   [
+    "can",
+    24.74,
+    24.89
+   ],
+   [
+    "float",
+    24.965,
+    25.19
+   ],
+   [
+    "a",
+    25.215,
+    25.24
+   ],
+   [
+    "car.",
+    25.315,
+    25.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s334_009": {
+  "start": 25.665,
+  "end": 30.16,
+  "onsets": [],
+  "text": "When the tow truck pulls his car out, a fish is flopping on the driver's seat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    26.09,
+    26.19
+   ],
+   [
+    "the",
+    26.215,
+    26.265
+   ],
+   [
+    "tow",
+    26.315,
+    26.59
+   ],
+   [
+    "truck",
+    26.665,
+    26.82
+   ],
+   [
+    "pulls",
+    26.94,
+    27.165
+   ],
+   [
+    "his",
+    27.19,
+    27.31
+   ],
+   [
+    "car",
+    27.365,
+    27.64
+   ],
+   [
+    "out,",
+    27.69,
+    27.87
+   ],
+   [
+    "a",
+    28.105,
+    28.265
+   ],
+   [
+    "fish",
+    28.265,
+    28.49
+   ],
+   [
+    "is",
+    28.54,
+    28.64
+   ],
+   [
+    "flopping",
+    28.715,
+    29.14
+   ],
+   [
+    "on",
+    29.215,
+    29.315
+   ],
+   [
+    "the",
+    29.315,
+    29.365
+   ],
+   [
+    "driver's",
+    29.415,
+    29.79
+   ],
+   [
+    "seat.",
+    29.865,
+    30.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

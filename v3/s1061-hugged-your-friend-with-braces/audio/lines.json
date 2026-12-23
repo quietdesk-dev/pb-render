@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1061_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl hugged her friend and couldn't let go. Here's why.",
+  "file": "audio/s1061_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1061_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They haven't seen each other since lunch.",
+  "file": "audio/s1061_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1061_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's got new braces, and her friend's in a knit sweater.",
+  "file": "audio/s1061_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1061_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She steps back, and a whole row comes out with her.",
+  "file": "audio/s1061_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1061_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tries to say something, and that makes it worse.",
+  "file": "audio/s1061_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1061_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So they go to math together, very close.",
+  "file": "audio/s1061_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1061_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friend's got a crush, and he picks this moment to say hi.",
+  "file": "audio/s1061_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1061_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At gym, there's a rope, and only one of them wants to climb.",
+  "file": "audio/s1061_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1061_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the last bell, her friend's sweater is a scarf, and the rest is in her teeth.",
+  "file": "audio/s1061_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

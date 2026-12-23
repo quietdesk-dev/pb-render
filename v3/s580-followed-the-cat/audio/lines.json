@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s580_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl followed her cat and found his other family. Here's what happened.",
+  "file": "audio/s580_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s580_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cat's on a diet, and he keeps getting fatter.",
+  "file": "audio/s580_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s580_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At night, he leaves through the window, so she follows him with a flashlight.",
+  "file": "audio/s580_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s580_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two houses down, a lady feeds him shrimp and calls him Tiger.",
+  "file": "audio/s580_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s580_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next door, a man rubs his belly and calls him Captain.",
+  "file": "audio/s580_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s580_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the third house, he has his own bed and TV.",
+  "file": "audio/s580_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s580_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Soon four owners are yelling on the sidewalk.",
+  "file": "audio/s580_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s580_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cat sits in the middle and washes his foot.",
+  "file": "audio/s580_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s580_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the last house, there's an oil painting of him wearing a tie.",
+  "file": "audio/s580_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

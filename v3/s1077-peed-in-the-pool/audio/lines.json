@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1077_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy peed in the pool, and his whole team knew it. Here's why.",
+  "file": "audio/s1077_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1077_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He does it every day, because he thinks nobody can tell.",
+  "file": "audio/s1077_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1077_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But pee mixes with chlorine, and that makes the stuff that burns your eyes.",
+  "file": "audio/s1077_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1077_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By Friday, the whole team has red eyes, and somebody walks into a door.",
+  "file": "audio/s1077_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1077_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the coach lines them up and looks at everybody.",
+  "file": "audio/s1077_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1077_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Only one guy looks great.",
+  "file": "audio/s1077_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1077_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He never puts his face in, because he knows what's in there.",
+  "file": "audio/s1077_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1077_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tells his mom that practice is over for the year.",
+  "file": "audio/s1077_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1077_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, there's a toilet next to the diving board, with his name on it.",
+  "file": "audio/s1077_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

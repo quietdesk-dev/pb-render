@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1321_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl put on lip gloss and lost control of her mouth. Here's why.",
+  "file": "audio/s1321_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1321_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's running for class president, and her speech is in five minutes.",
+  "file": "audio/s1321_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1321_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's plumping gloss, and it's got pepper in it.",
+  "file": "audio/s1321_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1321_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That bothers your skin, so your lips swell, and she used half the tube.",
+  "file": "audio/s1321_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1321_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets to the microphone, and she says, mah fewwow thtudenth.",
+  "file": "audio/s1321_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1321_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody gets it, so a kid in the front row stands up.",
+  "file": "audio/s1321_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1321_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, she says no more homework, and pizza every day.",
+  "file": "audio/s1321_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1321_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She shakes her head, and he says, twice a day.",
+  "file": "audio/s1321_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1321_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wins, and her mouth's been fine for a year, but he still translates.",
+  "file": "audio/s1321_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

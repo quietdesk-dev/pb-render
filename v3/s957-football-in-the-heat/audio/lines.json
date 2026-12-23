@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s957_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went to football practice and left in an ambulance. Here's why.",
+  "file": "audio/s957_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s957_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a hundred degrees out, and he's wearing a helmet and full pads.",
+  "file": "audio/s957_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s957_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The coach asks if he's okay, and he says he's fine.",
+  "file": "audio/s957_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s957_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he runs the wrong way and hugs the goalpost.",
+  "file": "audio/s957_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s957_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's so hot that his brain isn't working right anymore.",
+  "file": "audio/s957_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s957_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He falls down, and the team puts him in a tub full of ice.",
+  "file": "audio/s957_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s957_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "You cool him down first, and then you drive him.",
+  "file": "audio/s957_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s957_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's okay, and he asks if the goalpost got home safe.",
+  "file": "audio/s957_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s957_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Back on the field, the lunch lady's asking for her ice back.",
+  "file": "audio/s957_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

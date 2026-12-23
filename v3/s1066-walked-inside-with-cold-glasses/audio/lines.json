@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1066_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy came in from the cold and almost drowned. Here's why.",
+  "file": "audio/s1066_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1066_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's ten degrees out, and he's late to pick up his sister.",
+  "file": "audio/s1066_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1066_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He opens the door, and the air's warm and wet.",
+  "file": "audio/s1066_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1066_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Wet air hits cold glass, and it turns to fog in a second.",
+  "file": "audio/s1066_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1066_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't see a thing, but he looks cool, so he keeps walking.",
+  "file": "audio/s1066_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1066_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a swim school.",
+  "file": "audio/s1066_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1066_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His coat fills up, his boots fill up, and down he goes.",
+  "file": "audio/s1066_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1066_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His sister's nine, and she pulls him out by the hood.",
+  "file": "audio/s1066_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1066_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hands him a certificate for beginners, and his glasses are still white.",
+  "file": "audio/s1066_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1194_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat down at the mall, and the chair kept him. Here's why.",
+  "file": "audio/s1194_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1194_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a dollar for ten minutes, and his feet hurt.",
+  "file": "audio/s1194_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1194_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It grabs his legs, it grabs his arms, and it feels amazing.",
+  "file": "audio/s1194_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1194_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the lights blink, and it stops, and it doesn't let go.",
+  "file": "audio/s1194_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1194_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The plug's right there, and he can almost reach it with his nose.",
+  "file": "audio/s1194_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1194_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A lady sits down next to him and tells him about her sister.",
+  "file": "audio/s1194_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1194_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then there's a line, and he's giving pretty good advice.",
+  "file": "audio/s1194_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1194_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At nine, they turn off the lights, and nobody checks the chairs.",
+  "file": "audio/s1194_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1194_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, it wakes up and asks for another dollar.",
+  "file": "audio/s1194_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s636_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hid in his locker and got trapped in the dark. Here's what happened.",
+  "file": "audio/s636_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s636_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants to jump out and scare his friend.",
+  "file": "audio/s636_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s636_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The door clicks shut, and there's no handle on the inside.",
+  "file": "audio/s636_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s636_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend's at home with a fever, so nobody's coming.",
+  "file": "audio/s636_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s636_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells, but the bell rings, and then the hall's empty.",
+  "file": "audio/s636_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s636_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Next door, he can hear his teacher mark him absent.",
+  "file": "audio/s636_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s636_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He eats an old sandwich in there, and it's from October.",
+  "file": "audio/s636_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s636_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At nine at night, the janitor hears somebody singing in the wall.",
+  "file": "audio/s636_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s636_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, his friends screw a tiny doorbell onto the door.",
+  "file": "audio/s636_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

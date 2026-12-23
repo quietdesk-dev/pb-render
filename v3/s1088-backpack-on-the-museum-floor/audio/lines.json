@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1088_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl put her backpack down and got famous. Here's why.",
+  "file": "audio/s1088_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1088_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her shoe's untied, and there's a nice empty corner.",
+  "file": "audio/s1088_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1088_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man in a scarf looks at her bag for a very long time.",
+  "file": "audio/s1088_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1088_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He whispers, it's about loneliness, and he starts to cry.",
+  "file": "audio/s1088_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1088_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now there are fifty people, and she can't get back to it.",
+  "file": "audio/s1088_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1088_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says it's hers, and they ask her what it means.",
+  "file": "audio/s1088_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1088_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says it's got my lunch in it, and somebody writes that down.",
+  "file": "audio/s1088_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1088_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, it's in the paper, and there's a number on it.",
+  "file": "audio/s1088_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1088_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody pays nine thousand dollars for the bag, and they frame the sandwich.",
+  "file": "audio/s1088_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

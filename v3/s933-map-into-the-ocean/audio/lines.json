@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s933_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy followed his map and ended up in the ocean. Here's why.",
+  "file": "audio/s933_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s933_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's going to an island, and his phone says turn left.",
+  "file": "audio/s933_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s933_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a road, it's wet, and there's a crab on it.",
+  "file": "audio/s933_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s933_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When the tide's out, it's a road, and when it comes back, it's the sea.",
+  "file": "audio/s933_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s933_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Halfway there, there's water on his shoes.",
+  "file": "audio/s933_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s933_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he climbs out the window with his phone and his chips.",
+  "file": "audio/s933_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s933_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Four hours later, he's got no chips, and the seagulls know his name.",
+  "file": "audio/s933_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s933_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A fishing boat picks him up, and the fisherman's done this nine times this week.",
+  "file": "audio/s933_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s933_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "From under the water, his phone says he has arrived.",
+  "file": "audio/s933_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

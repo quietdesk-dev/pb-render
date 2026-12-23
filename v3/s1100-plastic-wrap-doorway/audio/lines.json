@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1100_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy pranked his sister and ended up at the dentist. Here's what happened.",
+  "file": "audio/s1100_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1100_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the first of April, and he's got a plan for his sister.",
+  "file": "audio/s1100_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1100_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stretches it over the bathroom door, right at face height.",
+  "file": "audio/s1100_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1100_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But his sister is sleeping at a friend's house.",
+  "file": "audio/s1100_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1100_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At three in the morning, he wakes up in a hurry.",
+  "file": "audio/s1100_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1100_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs down the dark hall. He's forgotten all about it.",
+  "file": "audio/s1100_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1100_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His face stretches the plastic, and it throws him right back.",
+  "file": "audio/s1100_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1100_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way down, his front tooth meets the doorknob.",
+  "file": "audio/s1100_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1100_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad cuts the plastic out and hangs it over the couch, face and all.",
+  "file": "audio/s1100_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

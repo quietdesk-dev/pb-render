@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s796_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl paused a movie and saw herself in it. Here's what happened.",
+  "file": "audio/s796_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s796_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's an old detective movie, and she just wants more chips.",
+  "file": "audio/s796_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s796_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind the detective, there's a window, and a little kid's eating cereal in it.",
+  "file": "audio/s796_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s796_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's her window, her cereal, and her dinosaur pajamas.",
+  "file": "audio/s796_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s796_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They filmed it on her street when she was six.",
+  "file": "audio/s796_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s796_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She watched the whole crime, and she never told anybody.",
+  "file": "audio/s796_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s796_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She posts it, and by Monday, there are fans on the lawn.",
+  "file": "audio/s796_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s796_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They only want to know one thing, who did it?",
+  "file": "audio/s796_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s796_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the next movie, she's in the same window, with a bigger bowl.",
+  "file": "audio/s796_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

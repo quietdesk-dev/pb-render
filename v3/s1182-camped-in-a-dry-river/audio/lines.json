@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1182_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slept in his tent and almost drowned in the desert. Here's why.",
+  "file": "audio/s1182_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1182_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He finds a flat place with soft sand, and it's perfect.",
+  "file": "audio/s1182_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1182_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's no rain, and he can see every star.",
+  "file": "audio/s1182_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1182_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But far away, behind the mountains, it's raining really hard.",
+  "file": "audio/s1182_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1182_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And that soft sand isn't a path, it's a river that's sleeping.",
+  "file": "audio/s1182_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1182_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, he hears a train, but there's no train.",
+  "file": "audio/s1182_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1182_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tent goes, he grabs his air mattress, and he rides it for six miles.",
+  "file": "audio/s1182_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1182_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A helicopter pulls him out of a tree.",
+  "file": "audio/s1182_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1182_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, he asks for a room on the top floor.",
+  "file": "audio/s1182_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

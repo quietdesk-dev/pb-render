@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s977_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took off his sweaty hat, and something followed him home. Here's why.",
+  "file": "audio/s977_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s977_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's hot, so he hangs his hat on a branch and takes a nap.",
+  "file": "audio/s977_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s977_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he wakes up, a mountain goat's sucking on it like candy.",
+  "file": "audio/s977_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s977_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They love salt, and sweat's full of it.",
+  "file": "audio/s977_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s977_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It finishes the hat, and then it starts on his arm.",
+  "file": "audio/s977_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s977_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he runs, and now he's even more sweaty.",
+  "file": "audio/s977_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s977_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now there are six of them, right behind him.",
+  "file": "audio/s977_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s977_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps in his car, and they lick the windows until he can't see.",
+  "file": "audio/s977_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s977_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, there's one in his kitchen, eating the potato chips.",
+  "file": "audio/s977_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

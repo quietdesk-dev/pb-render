@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1138_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy grabbed a free breakfast and ended up on a stage. Here's what happened.",
+  "file": "audio/s1138_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1138_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He isn't staying at this hotel, but he can smell the waffles.",
+  "file": "audio/s1138_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1138_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "You need a name tag, so he takes one off the table.",
+  "file": "audio/s1138_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1138_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes a plate, and a lady says, there you are, doctor.",
+  "file": "audio/s1138_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1138_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a dentist meeting, and he's the first speaker.",
+  "file": "audio/s1138_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1138_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He looks at his waffle, and he says, sugar.",
+  "file": "audio/s1138_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1138_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They gasp, so he keeps going for an hour.",
+  "file": "audio/s1138_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1138_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A tall man in the back can't find his name tag.",
+  "file": "audio/s1138_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1138_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the end, three hundred dentists stand up and floss for him.",
+  "file": "audio/s1138_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

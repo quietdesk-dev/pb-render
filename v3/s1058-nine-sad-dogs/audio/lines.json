@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1058_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy cried at a commercial and lost his whole house. Here's what happened.",
+  "file": "audio/s1058_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1058_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a dog in the rain, there's a piano, and he can't take it.",
+  "file": "audio/s1058_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1058_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he drives to the shelter to get that dog.",
+  "file": "audio/s1058_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1058_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog next to it looks sad, too.",
+  "file": "audio/s1058_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1058_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And that dog has a brother.",
+  "file": "audio/s1058_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1058_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By midnight, they've got the couch, the bed, and the bath.",
+  "file": "audio/s1058_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1058_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got one chair, and there's a meeting about it.",
+  "file": "audio/s1058_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1058_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sleeps in the yard, in the doghouse, and it's not bad.",
+  "file": "audio/s1058_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1058_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The commercial comes on again, and nine dogs turn and look at him.",
+  "file": "audio/s1058_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

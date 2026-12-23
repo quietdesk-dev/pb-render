@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1183_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy told an airport joke and spent the night in jail. Here's why.",
+  "file": "audio/s1183_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1183_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His grandma packs him her meatballs for the flight.",
+  "file": "audio/s1183_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1183_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guard asks what's in there, and he says, the bomb.",
+  "file": "audio/s1183_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1183_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At an airport, they have to believe you, every time.",
+  "file": "audio/s1183_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1183_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In one minute, there's nobody left in the building.",
+  "file": "audio/s1183_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1183_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma's at home, and her meatballs are on TV.",
+  "file": "audio/s1183_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1183_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They send in a dog, and the dog doesn't come back.",
+  "file": "audio/s1183_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1183_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So they send in another man, and he's gone, too.",
+  "file": "audio/s1183_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1183_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're both on the floor with sauce on their faces.",
+  "file": "audio/s1183_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

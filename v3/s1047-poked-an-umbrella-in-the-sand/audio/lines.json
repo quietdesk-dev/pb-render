@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1047_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy put up a beach umbrella and ended up in surgery. Here's why.",
+  "file": "audio/s1047_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1047_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pokes it in the sand a little, and he lies down.",
+  "file": "audio/s1047_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1047_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a big wind gets under it, and it pulls out.",
+  "file": "audio/s1047_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1047_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It rolls down the beach on its point, and people dive out of the way.",
+  "file": "audio/s1047_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1047_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs after it, and he almost has it.",
+  "file": "audio/s1047_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1047_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the wind turns around, and so does the umbrella.",
+  "file": "audio/s1047_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1047_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It stabs him in the leg and keeps going.",
+  "file": "audio/s1047_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1047_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every year, umbrellas send hundreds of people to the hospital.",
+  "file": "audio/s1047_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1047_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, a cruise ship goes by with the umbrella on top.",
+  "file": "audio/s1047_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

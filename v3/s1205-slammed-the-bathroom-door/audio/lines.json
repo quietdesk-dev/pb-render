@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1205_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl slammed a door and missed her own birthday party. Here's why.",
+  "file": "audio/s1205_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1205_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother eats the first piece of cake, so she slams the door.",
+  "file": "audio/s1205_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1205_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The house is old, and something small breaks inside the lock.",
+  "file": "audio/s1205_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1205_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She turns the knob. It just goes around and around.",
+  "file": "audio/s1205_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1205_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She bangs on the door, and downstairs, they think it's the drums.",
+  "file": "audio/s1205_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1205_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hears them sing her song.",
+  "file": "audio/s1205_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1205_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody's standing behind the cake. They think she's shy.",
+  "file": "audio/s1205_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1205_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two hours later, her dad comes up with a crowbar and party hats.",
+  "file": "audio/s1205_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1205_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She lies down and blows out the candles through the crack under the door.",
+  "file": "audio/s1205_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

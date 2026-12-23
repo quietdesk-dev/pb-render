@@ -40,10 +40,38 @@ def weights(o, side, keys):
     return [sum(g.weight for g in v.groups if g.group in ix) for v in o.data.vertices]
 
 
+def ledge(P):
+    """K15: a short sleeve is wider than the bare arm that comes out of it: on the flat body (both are painted as one long sleeve) that is a notch above the elbow. Returns {side: (where the sleeve ends, cloth / arm radius)}."""
+    rig, body = P['rig'], P['body']; rs = PP.RS(rig); out = {}
+    def rad(o, s):
+        co = PP.rest_coords(o) if o == body else [v.co.copy() for v in o.data.vertices]
+        if len(co) != len(o.data.vertices): return []
+        mw, ri = o.matrix_world, rig.matrix_world; S, E, W = (ri @ rs[f'{n}.{s}'][1] for n in ('upperarm01', 'lowerarm01', 'wrist')); r = []
+        for i, w in enumerate(weights(o, s, ARMG)):
+            if w < 0.6: continue
+            p = mw @ co[i]; b = None
+            for a, e, base in ((S, E, 0.0), (E, W, 1.0)):
+                d = e - a; t = max(0.0, min(1.0, (p - a).dot(d) / d.length_squared)); l = (p - a - d * t).length
+                if b is None or l < b[1]: b = (base + t, l)
+            r.append(b)
+        return r
+    for o in P['meshes']:
+        if K.mpfb()['OS'].get_object_type(o) != 'Clothes' or any(k in o.name.lower() for k in ('shoe', 'boot', 'glasses', 'pants', 'casualsuit')): continue
+        for s in 'LR':
+            r = rad(o, s)
+            if len(r) < 20: continue
+            te = sorted(t for t, _ in r)[int(len(r) * 0.98)]
+            if te > 1.3 or te < 0.2: continue
+            c = [l for t, l in r if t > te - 0.12]; b = [l for t, l in rad(body, s) if te - 0.12 < t < te + 0.08]
+            if c and b: dp = o.modifiers.get('fat'); q = (sum(c) / len(c) + (dp.strength if dp else 0.0) / F('elbow', F('arm', 0.74) + 0.04)) / (sum(b) / len(b));   # the shirt is made thicker after this ('fat')
+            out[s] = (te, max(1.0, min(1.6, q))); log(f'  short sleeve {o.name} {s}: ends at {te:.2f}, {q:.2f} x the arm')
+    return out
+
+
 def slim(P):
     """Scale the arm cloth (and bare arms) toward the arm's bone line, in the rest shape: every shape key moves by the same offset, so targets and skinning stay as they are."""
     if not ON: return
-    rig, body = P['rig'], P['body']; rs = PP.RS(rig); k0 = F('arm', 0.74); ke = F('elbow', k0 + 0.04); kf = F('fore', 0.86)
+    rig, body = P['rig'], P['body']; rs = PP.RS(rig); k0 = F('arm', 0.74); ke = F('elbow', k0 + 0.04); kf = F('fore', 0.86); LG = ledge(P) if F('ledge', 1) else {}
     for o in [body] + [m for m in P['meshes'] if K.mpfb()['OS'].get_object_type(m) == 'Clothes']:
         if any(k in o.name.lower() for k in ('shoe', 'boot', 'glasses')): continue
         co = PP.rest_coords(o) if o == body else [v.co.copy() for v in o.data.vertices]
@@ -61,6 +89,7 @@ def slim(P):
                 r, t, q = best
                 if t < 1: k = 1 + (k0 - 1) * ss((t + F('cap', CAP)) / 0.34) if t < 0.5 else k0 + (ke - k0) * ss((t - 0.5) / 0.5)
                 else: k = ke + (kf - ke) * ss((t - 1) / 0.5) if t < 1.5 else kf + (1 - kf) * ss((t - 1.5) / 0.4)
+                if o == body and s in LG and t > LG[s][0] - 0.12: k *= 1 + (LG[s][1] - 1) * (1 - ss((t - LG[s][0]) / 0.65))   # K15: the bare arm leaves the short sleeve at the sleeve's own width
                 k = 1 + (k - 1) * ss(w / 0.8)
                 jobs.append((i, p, q, t, k, w))
                 if 0.4 < t < 0.6 and w > 0.8: r0.append(r); r1.append(r * k)
@@ -100,7 +129,7 @@ def pre(X, rotw):
         for n, k in (('spine04', 0.3), ('spine03', 0.35), ('spine01', 0.35)): rotw(n, UP, -tw * k)
     if un:
         for n, k in (('spine03', 0.6), ('spine01', 0.4)): rotw(n, X.Lf, -un * k)
-    if F('level', 1):
+    if F('level', 1) and X.c['act'] not in ('yanked', 'faint', 'fall_air', 'dive', 'sink', 'sit_fall', 'air_flail', 'edge_fall', 'doorhit', 'flying_elbow', 'roll_drop'):   # K15: a body in the air / on the floor has no level shoulders
         w = lambda n, tail=False: PP.world_bone(rig, n, tail); rs = PP.RS(rig); nz = rs['neck01'][1].z
         up = (w('neck01') - w('spine01')).normalized(); L, R = w('upperarm01.L'), w('upperarm01.R'); ax = (L - R); ax.z = 0; ax.normalize(); fw = ax.cross(UP) * -1
         for s, sx in (('L', 1), ('R', -1)):
@@ -114,7 +143,7 @@ def pole(X, s, S0, p):
     """Elbow in: keep the pole's back / down parts, cut what points away from the body."""
     if not ON or not F('polein', 1): return p
     sx = 1 if s == 'L' else -1; d = p - S0; o = d.dot(X.Lf) * sx
-    k = F('out', {'eat': 0.15, 'clutch_chest': 1.0, 'clutch_stomach': 0.8, 'box': 1.0, 'box_front': 1.0, 'box_side': 1.0, 'punch_big': 1.0}.get(X.c['act'], 0.3)) if s == 'R' or X.c['angle'] != '34' else F('outfar', 1.0)   # 3/4 view: the far arm keeps its elbow out, else it disappears behind the chest
+    k = F('out', {'eat': 0.15, 'clutch_chest': 1.0, 'clutch_stomach': 0.8, 'box': 1.0, 'box_front': 1.0, 'box_side': 1.0, 'punch_big': 1.0, 'yanked': 1.0, 'faint': 1.0, 'fall_air': 1.0, 'dive': 1.0, 'sink': 1.0, 'sit_fall': 1.0, 'air_flail': 1.0, 'flying_elbow': 1.0, 'roll_drop': 1.0, 'edge_fall': 1.0, 'doorhit': 1.0, 'duck_walk': 1.0, 'rake_hit': 0.8, 'climb': 0.8, 'sit_blast': 1.0, 'shake_machine': 0.6, 'drive_front': 0.8, 'yank_front': 0.8}.get(X.c['act'], 0.3)) if s == 'R' or X.c['angle'] != '34' else F('outfar', 1.0)   # 3/4 view: the far arm keeps its elbow out, else it disappears behind the chest
     if o > 0: d -= X.Lf * sx * o * (1 - k)
     return S0 + d
 
@@ -151,6 +180,14 @@ def paint(P, extra=()):
             put(o, ids)
         elif 'shoe' in nm or 'boot' in nm or 'flats' in nm: put(o, [8] * n)
         else: put(o, [6] * n)
+
+
+def keep(objs):
+    """K15: things worn on top (cast, brace, sling, backpack, boot) keep their own rendered colors: region 8, like the shoes (a copy of the sleeve would be painted as sleeve)."""
+    if not REG: return
+    for o in objs:
+        if o.type != 'MESH' or not len(o.data.polygons): continue
+        at = o.data.attributes.get('rg') or o.data.attributes.new('rg', 'FLOAT', 'FACE'); at.data.foreach_set('value', [8.0] * len(o.data.polygons))
 
 
 _M = {}

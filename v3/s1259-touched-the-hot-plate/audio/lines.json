@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1259_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy touched his plate and set a lady's hair on fire. Here's why.",
+  "file": "audio/s1259_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1259_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The waiter puts it down and says, don't touch that, it's hot.",
+  "file": "audio/s1259_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1259_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he touches it. Everybody does.",
+  "file": "audio/s1259_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1259_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Thick iron holds heat for a really long time.",
+  "file": "audio/s1259_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1259_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells, his arm goes up, and the plate goes with it.",
+  "file": "audio/s1259_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1259_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An onion lands behind him, on the tallest hair in the room.",
+  "file": "audio/s1259_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1259_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She smells something, and she thinks it's her candles.",
+  "file": "audio/s1259_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1259_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A waiter puts her out with lemonade, and it's a wig, so she takes it off.",
+  "file": "audio/s1259_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1259_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next time he comes in, he has to eat with oven mitts on.",
+  "file": "audio/s1259_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s448_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy walked under a ladder and turned into a statue. Here's why.",
+  "file": "audio/s448_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s448_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man on the ladder drops a whole bucket of silver paint.",
+  "file": "audio/s448_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s448_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy can't see, so he stands there with his arms out.",
+  "file": "audio/s448_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s448_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A family thinks he's a street performer and leaves a dollar.",
+  "file": "audio/s448_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s448_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells for help, and people give him more money.",
+  "file": "audio/s448_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s448_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A tour bus stops to take pictures.",
+  "file": "audio/s448_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s448_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, his dinner's cold, and his mom keeps calling.",
+  "file": "audio/s448_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s448_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By sunset, the paint's so dry he can't bend his knees.",
+  "file": "audio/s448_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s448_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A pigeon lands on his head, and he makes another five dollars.",
+  "file": "audio/s448_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

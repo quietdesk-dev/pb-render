@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1233_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl rode an escalator and took the whole store with her. Here's why.",
+  "file": "audio/s1233_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1233_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's got her music in, and her backpack has a loose strap.",
+  "file": "audio/s1233_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1233_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The strap catches on a rack of coats.",
+  "file": "audio/s1233_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1233_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The racks are all chained together, so nobody can steal one.",
+  "file": "audio/s1233_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1233_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So when she goes up, they all go up.",
+  "file": "audio/s1233_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1233_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One of them had a man looking through it, and now he's in it.",
+  "file": "audio/s1233_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1233_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guard sees it on his screen, and he puts down his sandwich.",
+  "file": "audio/s1233_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1233_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the top, she turns around, and the whole first floor is behind her.",
+  "file": "audio/s1233_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1233_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A mannequin gets off the escalator and stays standing.",
+  "file": "audio/s1233_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

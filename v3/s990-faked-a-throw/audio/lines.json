@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s990_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy tricked his dog and lost every left shoe he owned. Here's why.",
+  "file": "audio/s990_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s990_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He throws the ball. The dog runs. The ball's still in his hand.",
+  "file": "audio/s990_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s990_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He does it ten times, and he laughs every time.",
+  "file": "audio/s990_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s990_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Scientists tested this. Dogs stop trusting a person who tricks them.",
+  "file": "audio/s990_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s990_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, his left sneaker is gone. Then his left boot.",
+  "file": "audio/s990_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s990_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his sandwich, but only the left half.",
+  "file": "audio/s990_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s990_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes to class in one shoe and one swim fin.",
+  "file": "audio/s990_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s990_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the yard, he finds a hole with twelve left shoes in it.",
+  "file": "audio/s990_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s990_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog brings him a shoe, waits until he reaches, and runs.",
+  "file": "audio/s990_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s984_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy forgot a banana and lost his whole house. Here's why.",
+  "file": "audio/s984_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s984_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's going to the beach, and there's a single banana on the counter.",
+  "file": "audio/s984_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s984_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A fruit fly finds it, and she lays hundreds of eggs.",
+  "file": "audio/s984_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s984_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In about a week, those are grown up, and they've got eggs too.",
+  "file": "audio/s984_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s984_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's at the beach, telling everybody how relaxed he is.",
+  "file": "audio/s984_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s984_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two weeks later, he opens the door, and the door hums.",
+  "file": "audio/s984_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s984_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He opens his mouth to yell, and that's a mistake.",
+  "file": "audio/s984_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s984_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sleeps in his car, and a few of them sleep there too.",
+  "file": "audio/s984_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s984_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At school, they hang over his head in a perfect circle.",
+  "file": "audio/s984_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

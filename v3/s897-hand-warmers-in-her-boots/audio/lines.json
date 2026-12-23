@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s897_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl tried to warm up her feet and couldn't walk. Here's why.",
+  "file": "audio/s897_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s897_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a night football game, and her toes are frozen.",
+  "file": "audio/s897_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s897_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She puts a hand warmer in each boot, right under her foot.",
+  "file": "audio/s897_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s897_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It feels like nothing, so she puts in two more.",
+  "file": "audio/s897_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s897_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Cold feet go numb, and numb feet can't tell you something's too hot.",
+  "file": "audio/s897_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s897_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So they get hotter for three hours, and she keeps cheering.",
+  "file": "audio/s897_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s897_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, her sock comes off, and so does some skin.",
+  "file": "audio/s897_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s897_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor wraps both feet, up to the ankles.",
+  "file": "audio/s897_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s897_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, her boots are still warm, and two pigeons are sleeping in them.",
+  "file": "audio/s897_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
