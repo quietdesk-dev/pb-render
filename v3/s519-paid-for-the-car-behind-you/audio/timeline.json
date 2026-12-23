@@ -1,0 +1,652 @@
+{
+ "s519_001": {
+  "start": 0.0,
+  "end": 4.215,
+  "onsets": [],
+  "text": "This girl bought a stranger's coffee and blocked the whole town. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "bought",
+    0.551,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.751
+   ],
+   [
+    "stranger's",
+    0.826,
+    1.376
+   ],
+   [
+    "coffee",
+    1.451,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "blocked",
+    2.026,
+    2.326
+   ],
+   [
+    "the",
+    2.351,
+    2.401
+   ],
+   [
+    "whole",
+    2.451,
+    2.651
+   ],
+   [
+    "town.",
+    2.701,
+    3.08
+   ],
+   [
+    "Here's",
+    3.426,
+    3.676
+   ],
+   [
+    "why.",
+    3.751,
+    4.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s519_002": {
+  "start": 4.215,
+  "end": 7.655,
+  "onsets": [],
+  "text": "She's in the drive-thru, and she pays for the car behind her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.501,
+    4.676
+   ],
+   [
+    "in",
+    4.726,
+    4.826
+   ],
+   [
+    "the",
+    4.826,
+    4.876
+   ],
+   [
+    "drive-thru,",
+    4.951,
+    5.551
+   ],
+   [
+    "and",
+    5.601,
+    5.676
+   ],
+   [
+    "she",
+    5.726,
+    5.801
+   ],
+   [
+    "pays",
+    5.876,
+    6.176
+   ],
+   [
+    "for",
+    6.226,
+    6.276
+   ],
+   [
+    "the",
+    6.326,
+    6.376
+   ],
+   [
+    "car",
+    6.426,
+    6.701
+   ],
+   [
+    "behind",
+    6.751,
+    7.176
+   ],
+   [
+    "her.",
+    7.201,
+    7.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s519_003": {
+  "start": 7.655,
+  "end": 9.925,
+  "onsets": [],
+  "text": "He smiles, so he pays for the next car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.726,
+    7.801
+   ],
+   [
+    "smiles,",
+    7.876,
+    8.451
+   ],
+   [
+    "so",
+    8.526,
+    8.626
+   ],
+   [
+    "he",
+    8.651,
+    8.726
+   ],
+   [
+    "pays",
+    8.776,
+    9.076
+   ],
+   [
+    "for",
+    9.126,
+    9.176
+   ],
+   [
+    "the",
+    9.226,
+    9.276
+   ],
+   [
+    "next",
+    9.326,
+    9.56
+   ],
+   [
+    "car.",
+    9.626,
+    9.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s519_004": {
+  "start": 9.925,
+  "end": 13.835,
+  "onsets": [],
+  "text": "It keeps going, because nobody wants to be the person who stops it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    10.251,
+    10.326
+   ],
+   [
+    "keeps",
+    10.376,
+    10.62
+   ],
+   [
+    "going,",
+    10.676,
+    10.976
+   ],
+   [
+    "because",
+    11.026,
+    11.251
+   ],
+   [
+    "nobody",
+    11.326,
+    11.701
+   ],
+   [
+    "wants",
+    11.751,
+    11.976
+   ],
+   [
+    "to",
+    12.026,
+    12.051
+   ],
+   [
+    "be",
+    12.101,
+    12.201
+   ],
+   [
+    "the",
+    12.251,
+    12.301
+   ],
+   [
+    "person",
+    12.351,
+    12.701
+   ],
+   [
+    "who",
+    12.726,
+    12.826
+   ],
+   [
+    "stops",
+    12.876,
+    13.276
+   ],
+   [
+    "it.",
+    13.326,
+    13.376
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s519_005": {
+  "start": 13.835,
+  "end": 16.725,
+  "onsets": [],
+  "text": "People hear about it and drive over to get in line.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "People",
+    14.092,
+    14.417
+   ],
+   [
+    "hear",
+    14.467,
+    14.617
+   ],
+   [
+    "about",
+    14.642,
+    14.917
+   ],
+   [
+    "it",
+    14.967,
+    15.042
+   ],
+   [
+    "and",
+    15.092,
+    15.167
+   ],
+   [
+    "drive",
+    15.217,
+    15.542
+   ],
+   [
+    "over",
+    15.567,
+    15.817
+   ],
+   [
+    "to",
+    15.867,
+    15.917
+   ],
+   [
+    "get",
+    15.967,
+    16.092
+   ],
+   [
+    "in",
+    16.117,
+    16.217
+   ],
+   [
+    "line.",
+    16.267,
+    16.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s519_006": {
+  "start": 16.725,
+  "end": 20.035,
+  "onsets": [],
+  "text": "By lunch, the line goes past the school, and there's a bus in it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    16.992,
+    17.142
+   ],
+   [
+    "lunch,",
+    17.192,
+    17.467
+   ],
+   [
+    "the",
+    17.542,
+    17.617
+   ],
+   [
+    "line",
+    17.667,
+    17.992
+   ],
+   [
+    "goes",
+    18.042,
+    18.26
+   ],
+   [
+    "past",
+    18.342,
+    18.617
+   ],
+   [
+    "the",
+    18.642,
+    18.692
+   ],
+   [
+    "school,",
+    18.742,
+    19.092
+   ],
+   [
+    "and",
+    19.142,
+    19.217
+   ],
+   [
+    "there's",
+    19.242,
+    19.392
+   ],
+   [
+    "a",
+    19.417,
+    19.467
+   ],
+   [
+    "bus",
+    19.542,
+    19.767
+   ],
+   [
+    "in",
+    19.817,
+    19.892
+   ],
+   [
+    "it.",
+    19.942,
+    19.992
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s519_007": {
+  "start": 20.035,
+  "end": 22.915,
+  "onsets": [],
+  "text": "A fire truck pulls up and pays for the next car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    20.432,
+    20.592
+   ],
+   [
+    "fire",
+    20.592,
+    20.892
+   ],
+   [
+    "truck",
+    20.942,
+    21.1
+   ],
+   [
+    "pulls",
+    21.217,
+    21.417
+   ],
+   [
+    "up",
+    21.492,
+    21.567
+   ],
+   [
+    "and",
+    21.592,
+    21.667
+   ],
+   [
+    "pays",
+    21.717,
+    22.067
+   ],
+   [
+    "for",
+    22.117,
+    22.167
+   ],
+   [
+    "the",
+    22.217,
+    22.267
+   ],
+   [
+    "next",
+    22.317,
+    22.55
+   ],
+   [
+    "car.",
+    22.617,
+    22.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s519_008": {
+  "start": 22.915,
+  "end": 25.995,
+  "onsets": [],
+  "text": "The news shows up, and hundreds of people have coffee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.267,
+    23.317
+   ],
+   [
+    "news",
+    23.367,
+    23.642
+   ],
+   [
+    "shows",
+    23.717,
+    23.992
+   ],
+   [
+    "up,",
+    24.042,
+    24.267
+   ],
+   [
+    "and",
+    24.342,
+    24.417
+   ],
+   [
+    "hundreds",
+    24.467,
+    24.842
+   ],
+   [
+    "of",
+    24.867,
+    24.917
+   ],
+   [
+    "people",
+    24.967,
+    25.267
+   ],
+   [
+    "have",
+    25.317,
+    25.45
+   ],
+   [
+    "coffee.",
+    25.542,
+    25.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s519_009": {
+  "start": 25.995,
+  "end": 29.65,
+  "onsets": [],
+  "text": "It finally ends with a guy who only wanted directions.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    26.392,
+    26.492
+   ],
+   [
+    "finally",
+    26.567,
+    27.017
+   ],
+   [
+    "ends",
+    27.092,
+    27.392
+   ],
+   [
+    "with",
+    27.442,
+    27.542
+   ],
+   [
+    "a",
+    27.567,
+    27.617
+   ],
+   [
+    "guy",
+    27.692,
+    28.017
+   ],
+   [
+    "who",
+    28.067,
+    28.192
+   ],
+   [
+    "only",
+    28.242,
+    28.542
+   ],
+   [
+    "wanted",
+    28.592,
+    28.842
+   ],
+   [
+    "directions.",
+    28.892,
+    29.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
