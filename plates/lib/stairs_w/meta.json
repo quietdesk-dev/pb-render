@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.175,
+   0.875,
+   1.5
+  ],
+  "look": [
+   0,
+   0.85,
+   -2
+  ],
+  "fov": 56
+ },
+ "focus": 2.313276896525792,
+ "points": {
+  "standFeet": [
+   703.2,
+   2628.2,
+   0.8985
+  ],
+  "standChest": [
+   703,
+   1835.6,
+   0.8983
+  ],
+  "standHead": [
+   702.9,
+   1510.6,
+   0.8982
+  ],
+  "midFeet": [
+   804,
+   1666.8,
+   0.9408
+  ],
+  "midChest": [
+   803.9,
+   1202.6,
+   0.9407
+  ],
+  "midHead": [
+   803.9,
+   1012.5,
+   0.9407
+  ],
+  "topFeet": [
+   842.3,
+   1208.7,
+   0.9569
+  ],
+  "topChest": [
+   842.4,
+   869.7,
+   0.9569
+  ],
+  "topHead": [
+   842.4,
+   731,
+   0.9569
+  ],
+  "railL": [
+   489.5,
+   1485.7,
+   0.9363
+  ],
+  "floor": [
+   703.2,
+   2628.2,
+   0.8985
+  ]
+ },
+ "ppm": {
+  "standFeet": 1380.7,
+  "standChest": 1386.5,
+  "standHead": 1388.8,
+  "midFeet": 808.1,
+  "midChest": 810.1,
+  "midHead": 810.8,
+  "topFeet": 589.9,
+  "topChest": 591,
+  "topHead": 591.4,
+  "railL": 869.1,
+  "floor": 1380.7
+ },
+ "quads": {},
+ "notes": "HOUSE / HOTEL STAIRS from the bottom: a person at the foot of the stairs (standFeet), on step 6 (midFeet, 1.14 m up) or at the top (topFeet, 2.47 m up)"
+}

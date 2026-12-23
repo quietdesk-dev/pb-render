@@ -1,0 +1,107 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "desk"
+ ],
+ "cam": {
+  "pos": [
+   0.05,
+   0.75,
+   1.225
+  ],
+  "look": [
+   0,
+   0.59,
+   -1
+  ],
+  "fov": 46
+ },
+ "focus": 1.5829166118276732,
+ "points": {
+  "seatHip": [
+   779.2,
+   2254,
+   0.876
+  ],
+  "seatHead": [
+   778.6,
+   1304.1,
+   0.8734
+  ],
+  "standFeet": [
+   781.1,
+   2741.7,
+   0.8792
+  ],
+  "standChest": [
+   780.4,
+   1566,
+   0.8761
+  ],
+  "standHead": [
+   780.1,
+   1068,
+   0.8748
+  ],
+  "deskTop": [
+   748.9,
+   2163.5,
+   0.8401
+  ],
+  "keyboard": [
+   759.1,
+   2067.2,
+   0.8519
+  ],
+  "mug": [
+   143.5,
+   2082.3,
+   0.8323
+  ],
+  "monitor": [
+   1617.6,
+   1760.6,
+   0.8344
+  ],
+  "floor": [
+   779.5,
+   2765.5,
+   0.8773
+  ],
+  "clock": [
+   843.7,
+   782.5,
+   0.9492
+  ],
+  "clockR": [
+   930.6,
+   782.3,
+   0.9492
+  ],
+  "window": [
+   1542.2,
+   1044.8,
+   0.9496
+  ]
+ },
+ "ppm": {
+  "seatHip": 2165.2,
+  "seatHead": 2257,
+  "standFeet": 2084.2,
+  "standChest": 2195,
+  "standHead": 2242.8,
+  "deskTop": 2832.2,
+  "keyboard": 2617.8,
+  "mug": 2985.5,
+  "monitor": 2965.5,
+  "floor": 2116.6,
+  "clock": 894.8,
+  "clockR": 895.4,
+  "window": 883.5
+ },
+ "quads": {},
+ "notes": "OFFICE desk front: the hero sitting (seatHip) or standing (standFeet) behind his desk (layer desk: monitor back, keyboard, mug), cubicles + city windows behind"
+}

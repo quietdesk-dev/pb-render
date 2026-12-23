@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   -0.36,
+   0.71,
+   0.875
+  ],
+  "look": [
+   -0.51,
+   0.51,
+   -0.7
+  ],
+  "fov": 46
+ },
+ "focus": 1.347386358844411,
+ "points": {
+  "seatHip": [
+   669.7,
+   2116.3,
+   0.8567
+  ],
+  "seatHead": [
+   663.7,
+   1011.2,
+   0.8507
+  ],
+  "seatWinHip": [
+   64,
+   2097.6,
+   0.8592
+  ],
+  "seatWinHead": [
+   33,
+   1011.2,
+   0.8533
+  ],
+  "seatAisleHip": [
+   1296.6,
+   2135.7,
+   0.8542
+  ],
+  "seatAisleHead": [
+   1317.5,
+   1011.2,
+   0.8479
+  ],
+  "window": [
+   -363.4,
+   1259.3,
+   0.8552
+  ],
+  "floor": [
+   612,
+   3523.4,
+   0.7934
+  ]
+ },
+ "ppm": {
+  "seatHip": 2589.6,
+  "seatHead": 2824.9,
+  "seatWinHip": 2544.3,
+  "seatWinHead": 2771.1,
+  "seatAisleHip": 2638.1,
+  "seatAisleHead": 2882.5,
+  "window": 2707.5,
+  "floor": 3691.5
+ },
+ "quads": {},
+ "notes": "AIRPLANE seats from the front: the hero in the middle seat (seatHip), neighbors at the window + aisle (seatWinHip, seatAisleHip), legs in view, rows + windows behind"
+}

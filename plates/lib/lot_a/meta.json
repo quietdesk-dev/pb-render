@@ -1,0 +1,64 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.225,
+   0.75,
+   1.35
+  ],
+  "look": [
+   0.1,
+   0.6,
+   -1.5
+  ],
+  "fov": 47
+ },
+ "focus": 1.608765054319617,
+ "points": {
+  "standFeet": [
+   852.3,
+   2761.7,
+   0.8801
+  ],
+  "standChest": [
+   853.1,
+   1621.4,
+   0.8779
+  ],
+  "standHead": [
+   853.4,
+   1143.1,
+   0.8769
+  ],
+  "carHood": [
+   -216.8,
+   1681.7,
+   0.9092
+  ],
+  "carHood2": [
+   2313.5,
+   1659.4,
+   0.9141
+  ],
+  "floor": [
+   800.3,
+   2783.5,
+   0.8783
+  ]
+ },
+ "ppm": {
+  "standFeet": 2010.7,
+  "standChest": 2087.1,
+  "standHead": 2119.5,
+  "carHood": 1539.1,
+  "carHood2": 1455.5,
+  "floor": 2040.3
+ },
+ "quads": {},
+ "notes": "PARKING LOT closer: a person in front of two parked cars (standFeet; red car left, blue right), the store behind"
+}
