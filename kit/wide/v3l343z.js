@@ -158,6 +158,8 @@ const toesCast = (g, t, x, y, s, bx, by, sk) => { const w = 0.03 * sin(t * 2.6);
 const chairB = (g, x, y, M) => { g.save(); g.translate(x, y); rr(g, -0.24 * M, -0.52 * M, 0.13 * M, 0.62 * M, 16, '#2447A0', 9); line(g, [[-0.2 * M, -0.5 * M], [-0.42 * M, -0.56 * M]], INK, 0.055 * M); line(g, [[-0.2 * M, -0.5 * M], [-0.42 * M, -0.56 * M]], '#8FA0C8', 0.032 * M); g.restore(); };
 const chairF = (g, x, y, M, sp) => { g.save(); g.translate(x, y); rr(g, -0.24 * M, 0.02 * M, 0.44 * M, 0.08 * M, 12, '#2447A0', 8); const cx = -0.06 * M, cy = 0.28 * M, r = 0.32 * M; ring(g, cx, cy, r, 0.06 * M, INK); ring(g, cx, cy, r, 0.034 * M, '#59657F'); for (let i = 0; i < 6; i++) { const a = sp + i * PI / 3; line(g, [[cx, cy], [cx + 0.94 * r * cos(a), cy + 0.94 * r * sin(a)]], '#8FA0C8', 6); } el(g, cx, cy, 0.05 * M, 0.05 * M, 0, '#C9D3E8', 7); ring(g, 0.27 * M, 0.52 * M, 0.075 * M, 0.04 * M, INK); g.restore(); };
 const camU = (t0, t1, a, b, e = (u) => 0.65 * u + 0.35 * ss(u)) => X.KC(t0, [[t0, ...a], [t1, ...b, e]], false);
+// a man who runs on the spot in the frame while the world slides by (X.shot keeps the camera inside the plate)
+const roll = (g, d, fn) => { g.save(); g.translate(-d, 0); fn(); g.restore(); };
 
 export default function spec() {
   const { w } = X, END = X.dur;
