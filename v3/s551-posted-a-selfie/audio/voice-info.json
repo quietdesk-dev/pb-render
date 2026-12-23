@@ -1,0 +1,18 @@
+{
+ "stub": "s551-posted-a-selfie",
+ "mode": "plain",
+ "phonemes": 573,
+ "batches": [
+  [
+   291,
+   281
+  ]
+ ],
+ "take_s": 30.407,
+ "words": 98,
+ "words_per_s": 3.22,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.466,
+ "problems": []
+}
