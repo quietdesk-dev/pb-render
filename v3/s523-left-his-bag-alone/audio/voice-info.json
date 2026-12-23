@@ -1,0 +1,18 @@
+{
+ "stub": "s523-left-his-bag-alone",
+ "mode": "b300",
+ "phonemes": 497,
+ "batches": [
+  [
+   235,
+   261
+  ]
+ ],
+ "take_s": 27.143,
+ "words": 91,
+ "words_per_s": 3.35,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.52,
+ "problems": []
+}

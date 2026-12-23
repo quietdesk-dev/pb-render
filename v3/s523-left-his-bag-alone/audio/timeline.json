@@ -1,0 +1,592 @@
+{
+ "s523_001": {
+  "start": 0.0,
+  "end": 3.955,
+  "onsets": [],
+  "text": "This guy went to pee at the airport and lost everything. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "went",
+    0.551,
+    0.651
+   ],
+   [
+    "to",
+    0.676,
+    0.726
+   ],
+   [
+    "pee",
+    0.776,
+    0.951
+   ],
+   [
+    "at",
+    1.001,
+    1.051
+   ],
+   [
+    "the",
+    1.076,
+    1.176
+   ],
+   [
+    "airport",
+    1.226,
+    1.651
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "lost",
+    1.801,
+    2.101
+   ],
+   [
+    "everything.",
+    2.151,
+    2.68
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s523_002": {
+  "start": 3.955,
+  "end": 7.085,
+  "onsets": [],
+  "text": "His suitcase is heavy, so he leaves it next to a bench.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.026,
+    4.126
+   ],
+   [
+    "suitcase",
+    4.201,
+    4.676
+   ],
+   [
+    "is",
+    4.726,
+    4.826
+   ],
+   [
+    "heavy,",
+    4.901,
+    5.201
+   ],
+   [
+    "so",
+    5.276,
+    5.376
+   ],
+   [
+    "he",
+    5.401,
+    5.476
+   ],
+   [
+    "leaves",
+    5.526,
+    5.776
+   ],
+   [
+    "it",
+    5.801,
+    5.876
+   ],
+   [
+    "next",
+    5.926,
+    6.151
+   ],
+   [
+    "to",
+    6.176,
+    6.226
+   ],
+   [
+    "a",
+    6.276,
+    6.326
+   ],
+   [
+    "bench.",
+    6.376,
+    6.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s523_003": {
+  "start": 7.085,
+  "end": 9.725,
+  "onsets": [],
+  "text": "A guard sees a bag with nobody around it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    7.151,
+    7.201
+   ],
+   [
+    "guard",
+    7.276,
+    7.651
+   ],
+   [
+    "sees",
+    7.726,
+    7.926
+   ],
+   [
+    "a",
+    7.951,
+    7.976
+   ],
+   [
+    "bag",
+    8.026,
+    8.326
+   ],
+   [
+    "with",
+    8.351,
+    8.476
+   ],
+   [
+    "nobody",
+    8.526,
+    8.951
+   ],
+   [
+    "around",
+    9.001,
+    9.301
+   ],
+   [
+    "it.",
+    9.351,
+    9.401
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s523_004": {
+  "start": 9.725,
+  "end": 12.465,
+  "onsets": [],
+  "text": "Two hundred people get pushed back behind a rope.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    9.776,
+    9.926
+   ],
+   [
+    "hundred",
+    9.951,
+    10.176
+   ],
+   [
+    "people",
+    10.226,
+    10.551
+   ],
+   [
+    "get",
+    10.601,
+    10.71
+   ],
+   [
+    "pushed",
+    10.801,
+    11.04
+   ],
+   [
+    "back",
+    11.101,
+    11.27
+   ],
+   [
+    "behind",
+    11.376,
+    11.626
+   ],
+   [
+    "a",
+    11.651,
+    11.676
+   ],
+   [
+    "rope.",
+    11.726,
+    12.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s523_005": {
+  "start": 12.465,
+  "end": 15.015,
+  "onsets": [],
+  "text": "A little robot rolls up and looks at the bag.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    12.734,
+    12.784
+   ],
+   [
+    "little",
+    12.834,
+    13.034
+   ],
+   [
+    "robot",
+    13.109,
+    13.559
+   ],
+   [
+    "rolls",
+    13.609,
+    13.934
+   ],
+   [
+    "up",
+    13.984,
+    14.134
+   ],
+   [
+    "and",
+    14.159,
+    14.234
+   ],
+   [
+    "looks",
+    14.284,
+    14.459
+   ],
+   [
+    "at",
+    14.484,
+    14.534
+   ],
+   [
+    "the",
+    14.559,
+    14.609
+   ],
+   [
+    "bag.",
+    14.659,
+    15.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s523_006": {
+  "start": 15.015,
+  "end": 18.915,
+  "onsets": [],
+  "text": "The police can blow up a bag nobody claims, and that's what they do.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.359,
+    15.409
+   ],
+   [
+    "police",
+    15.459,
+    15.834
+   ],
+   [
+    "can",
+    15.884,
+    16.009
+   ],
+   [
+    "blow",
+    16.084,
+    16.309
+   ],
+   [
+    "up",
+    16.334,
+    16.459
+   ],
+   [
+    "a",
+    16.484,
+    16.534
+   ],
+   [
+    "bag",
+    16.609,
+    16.909
+   ],
+   [
+    "nobody",
+    16.984,
+    17.39
+   ],
+   [
+    "claims,",
+    17.459,
+    17.834
+   ],
+   [
+    "and",
+    17.884,
+    17.959
+   ],
+   [
+    "that's",
+    18.009,
+    18.234
+   ],
+   [
+    "what",
+    18.284,
+    18.37
+   ],
+   [
+    "they",
+    18.459,
+    18.584
+   ],
+   [
+    "do.",
+    18.659,
+    18.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s523_007": {
+  "start": 18.915,
+  "end": 22.675,
+  "onsets": [],
+  "text": "He comes out of the bathroom drying his hands, right on the boom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.284,
+    19.359
+   ],
+   [
+    "comes",
+    19.409,
+    19.609
+   ],
+   [
+    "out",
+    19.659,
+    19.709
+   ],
+   [
+    "of",
+    19.759,
+    19.784
+   ],
+   [
+    "the",
+    19.809,
+    19.859
+   ],
+   [
+    "bathroom",
+    19.909,
+    20.409
+   ],
+   [
+    "drying",
+    20.459,
+    20.809
+   ],
+   [
+    "his",
+    20.834,
+    20.959
+   ],
+   [
+    "hands,",
+    21.009,
+    21.409
+   ],
+   [
+    "right",
+    21.534,
+    21.759
+   ],
+   [
+    "on",
+    21.834,
+    21.934
+   ],
+   [
+    "the",
+    21.934,
+    21.984
+   ],
+   [
+    "boom.",
+    22.034,
+    22.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s523_008": {
+  "start": 22.675,
+  "end": 23.995,
+  "onsets": [],
+  "text": "It's snowing socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    22.734,
+    22.834
+   ],
+   [
+    "snowing",
+    22.909,
+    23.309
+   ],
+   [
+    "socks.",
+    23.384,
+    23.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s523_009": {
+  "start": 23.995,
+  "end": 26.84,
+  "onsets": [],
+  "text": "His underwear's still hanging on the airport clock.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    24.234,
+    24.384
+   ],
+   [
+    "underwear's",
+    24.434,
+    24.934
+   ],
+   [
+    "still",
+    24.984,
+    25.209
+   ],
+   [
+    "hanging",
+    25.284,
+    25.634
+   ],
+   [
+    "on",
+    25.709,
+    25.809
+   ],
+   [
+    "the",
+    25.809,
+    25.859
+   ],
+   [
+    "airport",
+    25.959,
+    26.28
+   ],
+   [
+    "clock.",
+    26.384,
+    26.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
