@@ -1,0 +1,657 @@
+{
+ "s543_001": {
+  "start": 0.0,
+  "end": 4.305,
+  "onsets": [],
+  "text": "This guy was nice at a stop sign and froze the city. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "was",
+    0.576,
+    0.701
+   ],
+   [
+    "nice",
+    0.776,
+    1.101
+   ],
+   [
+    "at",
+    1.151,
+    1.176
+   ],
+   [
+    "a",
+    1.176,
+    1.351
+   ],
+   [
+    "stop",
+    1.351,
+    1.676
+   ],
+   [
+    "sign",
+    1.751,
+    2.101
+   ],
+   [
+    "and",
+    2.151,
+    2.226
+   ],
+   [
+    "froze",
+    2.301,
+    2.6
+   ],
+   [
+    "the",
+    2.651,
+    2.701
+   ],
+   [
+    "city.",
+    2.776,
+    3.08
+   ],
+   [
+    "Here's",
+    3.476,
+    3.726
+   ],
+   [
+    "why.",
+    3.801,
+    4.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s543_002": {
+  "start": 4.305,
+  "end": 7.545,
+  "onsets": [],
+  "text": "Four cars pull up to a four-way stop at the same second.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Four",
+    4.626,
+    4.81
+   ],
+   [
+    "cars",
+    4.901,
+    5.29
+   ],
+   [
+    "pull",
+    5.351,
+    5.526
+   ],
+   [
+    "up",
+    5.551,
+    5.67
+   ],
+   [
+    "to",
+    5.726,
+    5.776
+   ],
+   [
+    "a",
+    5.801,
+    5.851
+   ],
+   [
+    "four-way",
+    5.926,
+    6.276
+   ],
+   [
+    "stop",
+    6.351,
+    6.651
+   ],
+   [
+    "at",
+    6.676,
+    6.726
+   ],
+   [
+    "the",
+    6.751,
+    6.801
+   ],
+   [
+    "same",
+    6.876,
+    7.126
+   ],
+   [
+    "second.",
+    7.201,
+    7.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s543_003": {
+  "start": 7.545,
+  "end": 10.385,
+  "onsets": [],
+  "text": "He waves at the lady across from him to go first.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.901,
+    7.976
+   ],
+   [
+    "waves",
+    8.026,
+    8.326
+   ],
+   [
+    "at",
+    8.351,
+    8.401
+   ],
+   [
+    "the",
+    8.426,
+    8.476
+   ],
+   [
+    "lady",
+    8.526,
+    8.776
+   ],
+   [
+    "across",
+    8.826,
+    9.176
+   ],
+   [
+    "from",
+    9.226,
+    9.351
+   ],
+   [
+    "him",
+    9.401,
+    9.576
+   ],
+   [
+    "to",
+    9.626,
+    9.676
+   ],
+   [
+    "go",
+    9.726,
+    9.876
+   ],
+   [
+    "first.",
+    9.951,
+    10.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s543_004": {
+  "start": 10.385,
+  "end": 13.985,
+  "onsets": [],
+  "text": "She waves at the old man, and the old man waves at him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    10.826,
+    10.901
+   ],
+   [
+    "waves",
+    10.951,
+    11.251
+   ],
+   [
+    "at",
+    11.276,
+    11.326
+   ],
+   [
+    "the",
+    11.351,
+    11.426
+   ],
+   [
+    "old",
+    11.476,
+    11.701
+   ],
+   [
+    "man,",
+    11.751,
+    12.026
+   ],
+   [
+    "and",
+    12.076,
+    12.151
+   ],
+   [
+    "the",
+    12.176,
+    12.251
+   ],
+   [
+    "old",
+    12.301,
+    12.526
+   ],
+   [
+    "man",
+    12.576,
+    12.826
+   ],
+   [
+    "waves",
+    12.876,
+    13.176
+   ],
+   [
+    "at",
+    13.251,
+    13.326
+   ],
+   [
+    "him.",
+    13.351,
+    13.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s543_005": {
+  "start": 13.985,
+  "end": 16.995,
+  "onsets": [],
+  "text": "They all go, they all stop, and they all wave again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    14.241,
+    14.391
+   ],
+   [
+    "all",
+    14.441,
+    14.616
+   ],
+   [
+    "go,",
+    14.666,
+    14.941
+   ],
+   [
+    "they",
+    14.991,
+    15.116
+   ],
+   [
+    "all",
+    15.166,
+    15.341
+   ],
+   [
+    "stop,",
+    15.416,
+    15.766
+   ],
+   [
+    "and",
+    15.816,
+    15.891
+   ],
+   [
+    "they",
+    15.916,
+    16.016
+   ],
+   [
+    "all",
+    16.091,
+    16.266
+   ],
+   [
+    "wave",
+    16.316,
+    16.516
+   ],
+   [
+    "again.",
+    16.541,
+    16.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s543_006": {
+  "start": 16.995,
+  "end": 19.935,
+  "onsets": [],
+  "text": "Behind them, cars are backed up for nine miles.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Behind",
+    17.266,
+    17.666
+   ],
+   [
+    "them,",
+    17.691,
+    17.866
+   ],
+   [
+    "cars",
+    17.966,
+    18.341
+   ],
+   [
+    "are",
+    18.366,
+    18.441
+   ],
+   [
+    "backed",
+    18.491,
+    18.741
+   ],
+   [
+    "up",
+    18.766,
+    18.916
+   ],
+   [
+    "for",
+    18.966,
+    19.066
+   ],
+   [
+    "nine",
+    19.116,
+    19.391
+   ],
+   [
+    "miles.",
+    19.441,
+    19.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s543_007": {
+  "start": 19.935,
+  "end": 23.025,
+  "onsets": [],
+  "text": "A police officer walks into the middle, and he waves, too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    20.316,
+    20.341
+   ],
+   [
+    "police",
+    20.391,
+    20.691
+   ],
+   [
+    "officer",
+    20.741,
+    21.141
+   ],
+   [
+    "walks",
+    21.191,
+    21.416
+   ],
+   [
+    "into",
+    21.441,
+    21.591
+   ],
+   [
+    "the",
+    21.616,
+    21.666
+   ],
+   [
+    "middle,",
+    21.716,
+    21.941
+   ],
+   [
+    "and",
+    21.991,
+    22.066
+   ],
+   [
+    "he",
+    22.091,
+    22.166
+   ],
+   [
+    "waves,",
+    22.241,
+    22.616
+   ],
+   [
+    "too.",
+    22.716,
+    22.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s543_008": {
+  "start": 23.025,
+  "end": 25.795,
+  "onsets": [],
+  "text": "It gets dark, and nobody wants to be rude.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    23.391,
+    23.466
+   ],
+   [
+    "gets",
+    23.516,
+    23.74
+   ],
+   [
+    "dark,",
+    23.816,
+    24.141
+   ],
+   [
+    "and",
+    24.216,
+    24.291
+   ],
+   [
+    "nobody",
+    24.341,
+    24.716
+   ],
+   [
+    "wants",
+    24.766,
+    24.991
+   ],
+   [
+    "to",
+    25.041,
+    25.066
+   ],
+   [
+    "be",
+    25.116,
+    25.216
+   ],
+   [
+    "rude.",
+    25.291,
+    25.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s543_009": {
+  "start": 25.795,
+  "end": 29.59,
+  "onsets": [],
+  "text": "At midnight, all four drivers are eating dinner in the middle of the street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.066,
+    26.166
+   ],
+   [
+    "midnight,",
+    26.216,
+    26.63
+   ],
+   [
+    "all",
+    26.791,
+    26.991
+   ],
+   [
+    "four",
+    27.066,
+    27.266
+   ],
+   [
+    "drivers",
+    27.316,
+    27.766
+   ],
+   [
+    "are",
+    27.816,
+    27.916
+   ],
+   [
+    "eating",
+    27.966,
+    28.216
+   ],
+   [
+    "dinner",
+    28.291,
+    28.516
+   ],
+   [
+    "in",
+    28.616,
+    28.716
+   ],
+   [
+    "the",
+    28.716,
+    28.766
+   ],
+   [
+    "middle",
+    28.816,
+    29.016
+   ],
+   [
+    "of",
+    29.041,
+    29.141
+   ],
+   [
+    "the",
+    29.141,
+    29.191
+   ],
+   [
+    "street.",
+    29.241,
+    29.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
