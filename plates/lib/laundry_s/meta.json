@@ -1,0 +1,70 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.675,
+   0.65,
+   0.45
+  ],
+  "look": [
+   -0.275,
+   0.425,
+   -1.05
+  ],
+  "fov": 48
+ },
+ "focus": 1.6048753845704034,
+ "points": {
+  "standFeet": [
+   793.3,
+   2752.1,
+   0.8378
+  ],
+  "standChest": [
+   792.3,
+   1241.2,
+   0.8277
+  ],
+  "standHead": [
+   791.8,
+   568,
+   0.8232
+  ],
+  "washerDoor": [
+   287,
+   1869.7,
+   0.8833
+  ],
+  "dryerDoor": [
+   924.6,
+   1985.5,
+   0.8672
+  ],
+  "topBasket": [
+   452.2,
+   1030.1,
+   0.8903
+  ],
+  "floor": [
+   647.9,
+   2744.3,
+   0.8386
+  ]
+ },
+ "ppm": {
+  "standFeet": 2754.7,
+  "standChest": 3131.4,
+  "standHead": 3308,
+  "washerDoor": 1993.4,
+  "dryerDoor": 2282.4,
+  "topBasket": 1927.4,
+  "floor": 2741.8
+ },
+ "quads": {},
+ "notes": "LAUNDRY ROOM 3/4 from the right: the round washer doors in view (washerDoor, dryerDoor) for loading, looking in, something stuck inside"
+}
