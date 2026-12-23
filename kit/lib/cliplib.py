@@ -8,7 +8,7 @@ Library root (NOT OneDrive): C:/Users/ycbar/Videos/Powerbound/cliplib  (override
                                  [--anchors anchors.json] [--origin x,y] [--hold 1]      (frames in order; full-frame px anchors)
   python kit/lib/cliplib.py ls                 list the index
   python kit/lib/cliplib.py zip                -> <lib>/../cliplib-<version>.zip (what the cloud downloads)
-  python kit/lib/cliplib.py release            zip + upload to the pb-render release 'cliplib-<version>' (gh active account must be yaruch-beep)
+  python kit/lib/cliplib.py release            zip + upload to the pb-render release 'cliplib-<version>' (gh active account must be quietdesk-dev)
   python kit/lib/cliplib.py bump <version>     set the library version (also writes kit/lib/cliplib.json, which the cloud reads)
 
 anchors.json (optional, from the renderer, FULL-FRAME px; anything missing is found from the alpha):
@@ -23,7 +23,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LIB = os.environ.get('PB_CLIPLIB', 'C:/Users/ycbar/Videos/Powerbound/cliplib')
-REPO = 'yaruch-beep/pb-render'
+REPO = 'quietdesk-dev/pb-render'
 
 
 def arg(a, k, d=None):
@@ -106,8 +106,8 @@ def cmd_zip(a):
 
 
 def cmd_release(a):
-    st = subprocess.run(['gh', 'auth', 'status', '--active'], capture_output=True, text=True)
-    if 'yaruch-beep' not in (st.stdout + st.stderr): raise SystemExit('gh active account is not yaruch-beep: stop (do not switch it)')
+    st = subprocess.run(['gh', 'api', 'user', '--jq', '.login'], capture_output=True, text=True)   # gh auth status can still show a renamed account's old name
+    if st.stdout.strip() != 'quietdesk-dev': raise SystemExit('gh active account is not quietdesk-dev: stop (do not switch it)')
     z, v = cmd_zip(a); tag = f'cliplib-{v}'
     if subprocess.run(['gh', 'release', 'view', tag, '-R', REPO], capture_output=True).returncode != 0:
         subprocess.run(['gh', 'release', 'create', tag, '-R', REPO, '--title', tag, '--notes', 'K9 clip library (rendered PNG frames of our own characters only).'], check=True)
