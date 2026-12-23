@@ -1,0 +1,597 @@
+{
+ "s341_001": {
+  "start": 0.0,
+  "end": 3.665,
+  "onsets": [],
+  "text": "This guy ignored a cough and landed in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ignored",
+    0.576,
+    0.926
+   ],
+   [
+    "a",
+    0.926,
+    1.076
+   ],
+   [
+    "cough",
+    1.076,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "landed",
+    1.551,
+    1.926
+   ],
+   [
+    "in",
+    1.951,
+    2.026
+   ],
+   [
+    "the",
+    2.026,
+    2.076
+   ],
+   [
+    "hospital.",
+    2.126,
+    2.63
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s341_002": {
+  "start": 3.665,
+  "end": 6.495,
+  "onsets": [],
+  "text": "He catches a cold, but the cough never leaves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.901,
+    3.976
+   ],
+   [
+    "catches",
+    4.026,
+    4.376
+   ],
+   [
+    "a",
+    4.401,
+    4.451
+   ],
+   [
+    "cold,",
+    4.526,
+    4.901
+   ],
+   [
+    "but",
+    4.951,
+    5.051
+   ],
+   [
+    "the",
+    5.076,
+    5.126
+   ],
+   [
+    "cough",
+    5.201,
+    5.476
+   ],
+   [
+    "never",
+    5.526,
+    5.751
+   ],
+   [
+    "leaves.",
+    5.801,
+    6.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s341_003": {
+  "start": 6.495,
+  "end": 9.665,
+  "onsets": [],
+  "text": "Weeks go by, and he tells everyone it's just allergies.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Weeks",
+    6.601,
+    6.85
+   ],
+   [
+    "go",
+    6.901,
+    7.051
+   ],
+   [
+    "by,",
+    7.101,
+    7.401
+   ],
+   [
+    "and",
+    7.451,
+    7.526
+   ],
+   [
+    "he",
+    7.551,
+    7.626
+   ],
+   [
+    "tells",
+    7.676,
+    7.951
+   ],
+   [
+    "everyone",
+    8.026,
+    8.376
+   ],
+   [
+    "it's",
+    8.401,
+    8.476
+   ],
+   [
+    "just",
+    8.501,
+    8.701
+   ],
+   [
+    "allergies.",
+    8.776,
+    9.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s341_004": {
+  "start": 9.665,
+  "end": 12.105,
+  "onsets": [],
+  "text": "Then a fever hits, and every deep breath hurts.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    9.701,
+    9.801
+   ],
+   [
+    "a",
+    9.826,
+    9.876
+   ],
+   [
+    "fever",
+    9.976,
+    10.251
+   ],
+   [
+    "hits,",
+    10.301,
+    10.576
+   ],
+   [
+    "and",
+    10.626,
+    10.701
+   ],
+   [
+    "every",
+    10.751,
+    11.001
+   ],
+   [
+    "deep",
+    11.076,
+    11.22
+   ],
+   [
+    "breath",
+    11.326,
+    11.551
+   ],
+   [
+    "hurts.",
+    11.601,
+    11.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s341_005": {
+  "start": 12.105,
+  "end": 15.775,
+  "onsets": [],
+  "text": "An infection is filling the tiny air sacs in his lungs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    12.376,
+    12.426
+   ],
+   [
+    "infection",
+    12.476,
+    13.026
+   ],
+   [
+    "is",
+    13.076,
+    13.176
+   ],
+   [
+    "filling",
+    13.251,
+    13.526
+   ],
+   [
+    "the",
+    13.551,
+    13.601
+   ],
+   [
+    "tiny",
+    13.676,
+    14.07
+   ],
+   [
+    "air",
+    14.151,
+    14.351
+   ],
+   [
+    "sacs",
+    14.451,
+    14.751
+   ],
+   [
+    "in",
+    14.776,
+    14.826
+   ],
+   [
+    "his",
+    14.851,
+    14.976
+   ],
+   [
+    "lungs.",
+    15.026,
+    15.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s341_006": {
+  "start": 15.775,
+  "end": 17.815,
+  "onsets": [],
+  "text": "His mom takes him to the clinic.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.079,
+    16.229
+   ],
+   [
+    "mom",
+    16.304,
+    16.654
+   ],
+   [
+    "takes",
+    16.704,
+    16.954
+   ],
+   [
+    "him",
+    16.979,
+    17.104
+   ],
+   [
+    "to",
+    17.154,
+    17.204
+   ],
+   [
+    "the",
+    17.229,
+    17.279
+   ],
+   [
+    "clinic.",
+    17.329,
+    17.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s341_007": {
+  "start": 17.815,
+  "end": 21.725,
+  "onsets": [],
+  "text": "An X-ray shows pneumonia, and he goes straight to the hospital.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    18.079,
+    18.179
+   ],
+   [
+    "X-ray",
+    18.254,
+    18.754
+   ],
+   [
+    "shows",
+    18.829,
+    19.104
+   ],
+   [
+    "pneumonia,",
+    19.154,
+    19.704
+   ],
+   [
+    "and",
+    19.779,
+    19.854
+   ],
+   [
+    "he",
+    19.879,
+    19.954
+   ],
+   [
+    "goes",
+    20.004,
+    20.229
+   ],
+   [
+    "straight",
+    20.329,
+    20.679
+   ],
+   [
+    "to",
+    20.729,
+    20.779
+   ],
+   [
+    "the",
+    20.804,
+    20.854
+   ],
+   [
+    "hospital.",
+    20.904,
+    21.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s341_008": {
+  "start": 21.725,
+  "end": 24.295,
+  "onsets": [],
+  "text": "After a few days of treatment, he can breathe again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    21.879,
+    22.104
+   ],
+   [
+    "a",
+    22.129,
+    22.154
+   ],
+   [
+    "few",
+    22.204,
+    22.354
+   ],
+   [
+    "days",
+    22.404,
+    22.679
+   ],
+   [
+    "of",
+    22.704,
+    22.779
+   ],
+   [
+    "treatment,",
+    22.829,
+    23.23
+   ],
+   [
+    "he",
+    23.329,
+    23.404
+   ],
+   [
+    "can",
+    23.454,
+    23.604
+   ],
+   [
+    "breathe",
+    23.654,
+    23.904
+   ],
+   [
+    "again.",
+    23.954,
+    24.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s341_009": {
+  "start": 24.295,
+  "end": 28.63,
+  "onsets": [],
+  "text": "His mom hangs his lung X-ray on the fridge, like a kid's drawing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    24.679,
+    24.829
+   ],
+   [
+    "mom",
+    24.904,
+    25.229
+   ],
+   [
+    "hangs",
+    25.304,
+    25.579
+   ],
+   [
+    "his",
+    25.604,
+    25.729
+   ],
+   [
+    "lung",
+    25.804,
+    26.079
+   ],
+   [
+    "X-ray",
+    26.154,
+    26.629
+   ],
+   [
+    "on",
+    26.679,
+    26.779
+   ],
+   [
+    "the",
+    26.779,
+    26.829
+   ],
+   [
+    "fridge,",
+    26.904,
+    27.279
+   ],
+   [
+    "like",
+    27.354,
+    27.504
+   ],
+   [
+    "a",
+    27.504,
+    27.654
+   ],
+   [
+    "kid's",
+    27.654,
+    27.979
+   ],
+   [
+    "drawing.",
+    28.054,
+    28.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
