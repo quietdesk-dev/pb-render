@@ -1,0 +1,587 @@
+{
+ "s560_001": {
+  "start": 0.0,
+  "end": 4.575,
+  "onsets": [],
+  "text": "This guy called his mom by her first name and lost everything. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.22
+   ],
+   [
+    "guy",
+    0.273,
+    0.548
+   ],
+   [
+    "called",
+    0.598,
+    0.848
+   ],
+   [
+    "his",
+    0.873,
+    0.998
+   ],
+   [
+    "mom",
+    1.048,
+    1.373
+   ],
+   [
+    "by",
+    1.423,
+    1.548
+   ],
+   [
+    "her",
+    1.573,
+    1.673
+   ],
+   [
+    "first",
+    1.748,
+    1.998
+   ],
+   [
+    "name",
+    2.048,
+    2.298
+   ],
+   [
+    "and",
+    2.323,
+    2.398
+   ],
+   [
+    "lost",
+    2.448,
+    2.773
+   ],
+   [
+    "everything.",
+    2.823,
+    3.3
+   ],
+   [
+    "Here's",
+    3.648,
+    3.848
+   ],
+   [
+    "what",
+    3.898,
+    3.998
+   ],
+   [
+    "happened.",
+    4.048,
+    4.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s560_002": {
+  "start": 4.575,
+  "end": 7.845,
+  "onsets": [],
+  "text": "He says, thanks, Linda. The whole kitchen goes quiet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.823,
+    4.898
+   ],
+   [
+    "says,",
+    4.973,
+    5.248
+   ],
+   [
+    "thanks,",
+    5.323,
+    5.623
+   ],
+   [
+    "Linda.",
+    5.698,
+    6.05
+   ],
+   [
+    "The",
+    6.348,
+    6.398
+   ],
+   [
+    "whole",
+    6.448,
+    6.61
+   ],
+   [
+    "kitchen",
+    6.698,
+    7.023
+   ],
+   [
+    "goes",
+    7.073,
+    7.273
+   ],
+   [
+    "quiet.",
+    7.348,
+    7.773
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s560_003": {
+  "start": 7.845,
+  "end": 10.465,
+  "onsets": [],
+  "text": "She doesn't yell. She smiles, and that's worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.848,
+    7.923
+   ],
+   [
+    "doesn't",
+    7.948,
+    8.173
+   ],
+   [
+    "yell.",
+    8.223,
+    8.54
+   ],
+   [
+    "She",
+    8.873,
+    8.973
+   ],
+   [
+    "smiles,",
+    9.048,
+    9.573
+   ],
+   [
+    "and",
+    9.623,
+    9.698
+   ],
+   [
+    "that's",
+    9.723,
+    9.94
+   ],
+   [
+    "worse.",
+    9.998,
+    10.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s560_004": {
+  "start": 10.465,
+  "end": 13.065,
+  "onsets": [],
+  "text": "At dinner, there's a bill next to his plate.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    10.773,
+    10.848
+   ],
+   [
+    "dinner,",
+    10.898,
+    11.148
+   ],
+   [
+    "there's",
+    11.223,
+    11.373
+   ],
+   [
+    "a",
+    11.398,
+    11.448
+   ],
+   [
+    "bill",
+    11.523,
+    11.723
+   ],
+   [
+    "next",
+    11.773,
+    11.998
+   ],
+   [
+    "to",
+    12.023,
+    12.073
+   ],
+   [
+    "his",
+    12.098,
+    12.21
+   ],
+   [
+    "plate.",
+    12.298,
+    12.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s560_005": {
+  "start": 13.065,
+  "end": 16.845,
+  "onsets": [],
+  "text": "His clean laundry comes back in a plastic bag with a price tag.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    13.349,
+    13.474
+   ],
+   [
+    "clean",
+    13.549,
+    13.849
+   ],
+   [
+    "laundry",
+    13.899,
+    14.324
+   ],
+   [
+    "comes",
+    14.374,
+    14.624
+   ],
+   [
+    "back",
+    14.674,
+    14.924
+   ],
+   [
+    "in",
+    14.949,
+    14.999
+   ],
+   [
+    "a",
+    15.024,
+    15.049
+   ],
+   [
+    "plastic",
+    15.099,
+    15.524
+   ],
+   [
+    "bag",
+    15.599,
+    15.924
+   ],
+   [
+    "with",
+    15.949,
+    16.049
+   ],
+   [
+    "a",
+    16.074,
+    16.099
+   ],
+   [
+    "price",
+    16.149,
+    16.449
+   ],
+   [
+    "tag.",
+    16.499,
+    16.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s560_006": {
+  "start": 16.845,
+  "end": 20.325,
+  "onsets": [],
+  "text": "His key doesn't work, and a sign says checkout's at eleven.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.249,
+    17.399
+   ],
+   [
+    "key",
+    17.474,
+    17.674
+   ],
+   [
+    "doesn't",
+    17.724,
+    17.974
+   ],
+   [
+    "work,",
+    18.024,
+    18.299
+   ],
+   [
+    "and",
+    18.349,
+    18.424
+   ],
+   [
+    "a",
+    18.449,
+    18.474
+   ],
+   [
+    "sign",
+    18.549,
+    18.874
+   ],
+   [
+    "says",
+    18.924,
+    19.124
+   ],
+   [
+    "checkout's",
+    19.199,
+    19.724
+   ],
+   [
+    "at",
+    19.774,
+    19.824
+   ],
+   [
+    "eleven.",
+    19.874,
+    20.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s560_007": {
+  "start": 20.325,
+  "end": 22.565,
+  "onsets": [],
+  "text": "He gets on his knees and begs her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.699,
+    20.774
+   ],
+   [
+    "gets",
+    20.824,
+    21.024
+   ],
+   [
+    "on",
+    21.049,
+    21.149
+   ],
+   [
+    "his",
+    21.174,
+    21.299
+   ],
+   [
+    "knees",
+    21.374,
+    21.699
+   ],
+   [
+    "and",
+    21.749,
+    21.824
+   ],
+   [
+    "begs",
+    21.874,
+    22.199
+   ],
+   [
+    "her.",
+    22.224,
+    22.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s560_008": {
+  "start": 22.565,
+  "end": 24.525,
+  "onsets": [],
+  "text": "She says she'll have to ask her manager.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    22.674,
+    22.749
+   ],
+   [
+    "says",
+    22.799,
+    23.024
+   ],
+   [
+    "she'll",
+    23.074,
+    23.174
+   ],
+   [
+    "have",
+    23.224,
+    23.36
+   ],
+   [
+    "to",
+    23.424,
+    23.499
+   ],
+   [
+    "ask",
+    23.574,
+    23.774
+   ],
+   [
+    "her",
+    23.799,
+    23.874
+   ],
+   [
+    "manager.",
+    23.924,
+    24.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s560_009": {
+  "start": 24.525,
+  "end": 27.18,
+  "onsets": [],
+  "text": "On his birthday, she gives him a firm handshake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    24.849,
+    24.949
+   ],
+   [
+    "his",
+    24.974,
+    25.099
+   ],
+   [
+    "birthday,",
+    25.149,
+    25.574
+   ],
+   [
+    "she",
+    25.649,
+    25.724
+   ],
+   [
+    "gives",
+    25.774,
+    25.974
+   ],
+   [
+    "him",
+    25.999,
+    26.099
+   ],
+   [
+    "a",
+    26.124,
+    26.174
+   ],
+   [
+    "firm",
+    26.274,
+    26.574
+   ],
+   [
+    "handshake.",
+    26.624,
+    27.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
