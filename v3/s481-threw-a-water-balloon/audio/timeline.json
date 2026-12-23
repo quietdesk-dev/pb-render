@@ -1,0 +1,642 @@
+{
+ "s481_001": {
+  "start": 0.0,
+  "end": 3.935,
+  "onsets": [],
+  "text": "This guy threw a water balloon and hit the wrong car. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "threw",
+    0.576,
+    0.751
+   ],
+   [
+    "a",
+    0.801,
+    0.851
+   ],
+   [
+    "water",
+    0.926,
+    1.176
+   ],
+   [
+    "balloon",
+    1.226,
+    1.601
+   ],
+   [
+    "and",
+    1.651,
+    1.726
+   ],
+   [
+    "hit",
+    1.776,
+    1.87
+   ],
+   [
+    "the",
+    1.976,
+    2.026
+   ],
+   [
+    "wrong",
+    2.076,
+    2.326
+   ],
+   [
+    "car.",
+    2.376,
+    2.7
+   ],
+   [
+    "Here's",
+    3.101,
+    3.326
+   ],
+   [
+    "what",
+    3.376,
+    3.501
+   ],
+   [
+    "happened.",
+    3.551,
+    3.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s481_002": {
+  "start": 3.935,
+  "end": 6.765,
+  "onsets": [],
+  "text": "He's aiming at his friend, but his friend ducks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.176,
+    4.326
+   ],
+   [
+    "aiming",
+    4.401,
+    4.676
+   ],
+   [
+    "at",
+    4.726,
+    4.776
+   ],
+   [
+    "his",
+    4.801,
+    4.926
+   ],
+   [
+    "friend,",
+    5.001,
+    5.351
+   ],
+   [
+    "but",
+    5.401,
+    5.501
+   ],
+   [
+    "his",
+    5.526,
+    5.651
+   ],
+   [
+    "friend",
+    5.726,
+    6.001
+   ],
+   [
+    "ducks.",
+    6.076,
+    6.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s481_003": {
+  "start": 6.765,
+  "end": 9.665,
+  "onsets": [],
+  "text": "The balloon goes over the fence and into the town parade.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    6.951,
+    7.001
+   ],
+   [
+    "balloon",
+    7.051,
+    7.426
+   ],
+   [
+    "goes",
+    7.476,
+    7.726
+   ],
+   [
+    "over",
+    7.751,
+    7.901
+   ],
+   [
+    "the",
+    7.926,
+    8.001
+   ],
+   [
+    "fence",
+    8.076,
+    8.376
+   ],
+   [
+    "and",
+    8.426,
+    8.501
+   ],
+   [
+    "into",
+    8.526,
+    8.676
+   ],
+   [
+    "the",
+    8.701,
+    8.751
+   ],
+   [
+    "town",
+    8.801,
+    9.101
+   ],
+   [
+    "parade.",
+    9.151,
+    9.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s481_004": {
+  "start": 9.665,
+  "end": 13.115,
+  "onsets": [],
+  "text": "It lands in an open car, right in the mayor's lap.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    10.001,
+    10.076
+   ],
+   [
+    "lands",
+    10.126,
+    10.501
+   ],
+   [
+    "in",
+    10.551,
+    10.601
+   ],
+   [
+    "an",
+    10.651,
+    10.701
+   ],
+   [
+    "open",
+    10.776,
+    11.126
+   ],
+   [
+    "car,",
+    11.201,
+    11.601
+   ],
+   [
+    "right",
+    11.726,
+    11.926
+   ],
+   [
+    "in",
+    11.951,
+    12.051
+   ],
+   [
+    "the",
+    12.051,
+    12.101
+   ],
+   [
+    "mayor's",
+    12.151,
+    12.501
+   ],
+   [
+    "lap.",
+    12.576,
+    12.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s481_005": {
+  "start": 13.115,
+  "end": 15.755,
+  "onsets": [],
+  "text": "She's in the middle of waving, and she doesn't stop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    13.226,
+    13.351
+   ],
+   [
+    "in",
+    13.401,
+    13.501
+   ],
+   [
+    "the",
+    13.501,
+    13.551
+   ],
+   [
+    "middle",
+    13.601,
+    13.801
+   ],
+   [
+    "of",
+    13.826,
+    13.901
+   ],
+   [
+    "waving,",
+    13.976,
+    14.401
+   ],
+   [
+    "and",
+    14.451,
+    14.526
+   ],
+   [
+    "she",
+    14.576,
+    14.651
+   ],
+   [
+    "doesn't",
+    14.701,
+    14.951
+   ],
+   [
+    "stop.",
+    15.001,
+    15.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s481_006": {
+  "start": 15.755,
+  "end": 19.105,
+  "onsets": [],
+  "text": "Two police officers follow the wet string back to his yard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    16.037,
+    16.187
+   ],
+   [
+    "police",
+    16.237,
+    16.512
+   ],
+   [
+    "officers",
+    16.562,
+    17.062
+   ],
+   [
+    "follow",
+    17.137,
+    17.462
+   ],
+   [
+    "the",
+    17.512,
+    17.587
+   ],
+   [
+    "wet",
+    17.637,
+    17.812
+   ],
+   [
+    "string",
+    17.862,
+    18.137
+   ],
+   [
+    "back",
+    18.187,
+    18.412
+   ],
+   [
+    "to",
+    18.462,
+    18.512
+   ],
+   [
+    "his",
+    18.537,
+    18.662
+   ],
+   [
+    "yard.",
+    18.712,
+    19.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s481_007": {
+  "start": 19.105,
+  "end": 22.085,
+  "onsets": [],
+  "text": "He says sorry, and the mayor says she'll think about it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.487,
+    19.562
+   ],
+   [
+    "says",
+    19.637,
+    19.862
+   ],
+   [
+    "sorry,",
+    19.937,
+    20.337
+   ],
+   [
+    "and",
+    20.412,
+    20.487
+   ],
+   [
+    "the",
+    20.512,
+    20.562
+   ],
+   [
+    "mayor",
+    20.612,
+    20.862
+   ],
+   [
+    "says",
+    20.937,
+    21.162
+   ],
+   [
+    "she'll",
+    21.212,
+    21.337
+   ],
+   [
+    "think",
+    21.387,
+    21.537
+   ],
+   [
+    "about",
+    21.562,
+    21.837
+   ],
+   [
+    "it.",
+    21.887,
+    21.937
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s481_008": {
+  "start": 22.085,
+  "end": 25.245,
+  "onsets": [],
+  "text": "That night, he sleeps great, because he thinks it's over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    22.412,
+    22.562
+   ],
+   [
+    "night,",
+    22.612,
+    22.837
+   ],
+   [
+    "he",
+    22.887,
+    22.962
+   ],
+   [
+    "sleeps",
+    23.037,
+    23.33
+   ],
+   [
+    "great,",
+    23.412,
+    23.67
+   ],
+   [
+    "because",
+    23.787,
+    23.987
+   ],
+   [
+    "he",
+    24.012,
+    24.087
+   ],
+   [
+    "thinks",
+    24.137,
+    24.337
+   ],
+   [
+    "it's",
+    24.362,
+    24.487
+   ],
+   [
+    "over.",
+    24.512,
+    24.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s481_009": {
+  "start": 25.245,
+  "end": 29.18,
+  "onsets": [],
+  "text": "In the morning, there's a fire truck outside, and the mayor's holding the hose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    25.312,
+    25.412
+   ],
+   [
+    "the",
+    25.412,
+    25.462
+   ],
+   [
+    "morning,",
+    25.512,
+    25.937
+   ],
+   [
+    "there's",
+    26.012,
+    26.162
+   ],
+   [
+    "a",
+    26.162,
+    26.312
+   ],
+   [
+    "fire",
+    26.312,
+    26.61
+   ],
+   [
+    "truck",
+    26.662,
+    26.887
+   ],
+   [
+    "outside,",
+    26.937,
+    27.487
+   ],
+   [
+    "and",
+    27.537,
+    27.612
+   ],
+   [
+    "the",
+    27.637,
+    27.687
+   ],
+   [
+    "mayor's",
+    27.737,
+    28.087
+   ],
+   [
+    "holding",
+    28.137,
+    28.487
+   ],
+   [
+    "the",
+    28.512,
+    28.562
+   ],
+   [
+    "hose.",
+    28.612,
+    29.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

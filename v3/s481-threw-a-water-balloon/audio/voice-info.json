@@ -1,0 +1,18 @@
+{
+ "stub": "s481-threw-a-water-balloon",
+ "mode": "plain",
+ "phonemes": 549,
+ "batches": [
+  [
+   290,
+   258
+  ]
+ ],
+ "take_s": 29.489,
+ "words": 101,
+ "words_per_s": 3.42,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.288,
+ "problems": []
+}
