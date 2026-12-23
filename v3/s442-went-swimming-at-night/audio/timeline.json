@@ -1,0 +1,657 @@
+{
+ "s442_001": {
+  "start": 0.0,
+  "end": 3.655,
+  "onsets": [],
+  "text": "This girl went swimming at night, and she wasn't alone. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "went",
+    0.526,
+    0.651
+   ],
+   [
+    "swimming",
+    0.726,
+    1.051
+   ],
+   [
+    "at",
+    1.101,
+    1.176
+   ],
+   [
+    "night,",
+    1.226,
+    1.426
+   ],
+   [
+    "and",
+    1.476,
+    1.551
+   ],
+   [
+    "she",
+    1.601,
+    1.676
+   ],
+   [
+    "wasn't",
+    1.726,
+    1.926
+   ],
+   [
+    "alone.",
+    1.976,
+    2.4
+   ],
+   [
+    "Here's",
+    2.776,
+    3.001
+   ],
+   [
+    "what",
+    3.051,
+    3.176
+   ],
+   [
+    "happened.",
+    3.226,
+    3.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s442_002": {
+  "start": 3.655,
+  "end": 6.305,
+  "onsets": [],
+  "text": "It's a hot night in Florida, and she can't sleep.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.926,
+    4.026
+   ],
+   [
+    "a",
+    4.051,
+    4.076
+   ],
+   [
+    "hot",
+    4.126,
+    4.376
+   ],
+   [
+    "night",
+    4.426,
+    4.651
+   ],
+   [
+    "in",
+    4.701,
+    4.801
+   ],
+   [
+    "Florida,",
+    4.876,
+    5.301
+   ],
+   [
+    "and",
+    5.376,
+    5.451
+   ],
+   [
+    "she",
+    5.501,
+    5.576
+   ],
+   [
+    "can't",
+    5.626,
+    5.851
+   ],
+   [
+    "sleep.",
+    5.926,
+    6.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s442_003": {
+  "start": 6.305,
+  "end": 8.965,
+  "onsets": [],
+  "text": "She sneaks past her mom's room with a towel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.676,
+    6.751
+   ],
+   [
+    "sneaks",
+    6.826,
+    7.14
+   ],
+   [
+    "past",
+    7.201,
+    7.476
+   ],
+   [
+    "her",
+    7.501,
+    7.576
+   ],
+   [
+    "mom's",
+    7.626,
+    7.951
+   ],
+   [
+    "room",
+    8.001,
+    8.201
+   ],
+   [
+    "with",
+    8.226,
+    8.301
+   ],
+   [
+    "a",
+    8.326,
+    8.351
+   ],
+   [
+    "towel.",
+    8.426,
+    8.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s442_004": {
+  "start": 8.965,
+  "end": 13.845,
+  "onsets": [],
+  "text": "In the dark pool, her foot bumps something long, so she figures it's her brother's pool toy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    9.301,
+    9.401
+   ],
+   [
+    "the",
+    9.401,
+    9.451
+   ],
+   [
+    "dark",
+    9.501,
+    9.76
+   ],
+   [
+    "pool,",
+    9.851,
+    10.151
+   ],
+   [
+    "her",
+    10.201,
+    10.301
+   ],
+   [
+    "foot",
+    10.376,
+    10.551
+   ],
+   [
+    "bumps",
+    10.601,
+    10.851
+   ],
+   [
+    "something",
+    10.901,
+    11.176
+   ],
+   [
+    "long,",
+    11.226,
+    11.551
+   ],
+   [
+    "so",
+    11.626,
+    11.726
+   ],
+   [
+    "she",
+    11.776,
+    11.851
+   ],
+   [
+    "figures",
+    11.926,
+    12.251
+   ],
+   [
+    "it's",
+    12.276,
+    12.351
+   ],
+   [
+    "her",
+    12.376,
+    12.451
+   ],
+   [
+    "brother's",
+    12.501,
+    12.86
+   ],
+   [
+    "pool",
+    12.951,
+    13.22
+   ],
+   [
+    "toy.",
+    13.301,
+    13.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s442_005": {
+  "start": 13.845,
+  "end": 15.415,
+  "onsets": [],
+  "text": "She climbs on top of it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    13.951,
+    14.026
+   ],
+   [
+    "climbs",
+    14.076,
+    14.401
+   ],
+   [
+    "on",
+    14.426,
+    14.526
+   ],
+   [
+    "top",
+    14.576,
+    14.826
+   ],
+   [
+    "of",
+    14.851,
+    14.926
+   ],
+   [
+    "it.",
+    14.976,
+    15.026
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s442_006": {
+  "start": 15.415,
+  "end": 17.785,
+  "onsets": [],
+  "text": "Then the pool toy starts swimming.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    15.678,
+    15.853
+   ],
+   [
+    "the",
+    15.903,
+    15.953
+   ],
+   [
+    "pool",
+    16.028,
+    16.29
+   ],
+   [
+    "toy",
+    16.378,
+    16.653
+   ],
+   [
+    "starts",
+    16.703,
+    17.003
+   ],
+   [
+    "swimming.",
+    17.078,
+    17.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s442_007": {
+  "start": 17.785,
+  "end": 21.375,
+  "onsets": [],
+  "text": "Her mom turns on the lights and sees her daughter riding an alligator.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    17.903,
+    18.003
+   ],
+   [
+    "mom",
+    18.053,
+    18.403
+   ],
+   [
+    "turns",
+    18.478,
+    18.803
+   ],
+   [
+    "on",
+    18.878,
+    18.978
+   ],
+   [
+    "the",
+    18.978,
+    19.053
+   ],
+   [
+    "lights",
+    19.103,
+    19.403
+   ],
+   [
+    "and",
+    19.453,
+    19.528
+   ],
+   [
+    "sees",
+    19.603,
+    19.828
+   ],
+   [
+    "her",
+    19.853,
+    19.928
+   ],
+   [
+    "daughter",
+    19.978,
+    20.228
+   ],
+   [
+    "riding",
+    20.303,
+    20.653
+   ],
+   [
+    "an",
+    20.703,
+    20.753
+   ],
+   [
+    "alligator.",
+    20.828,
+    21.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s442_008": {
+  "start": 21.375,
+  "end": 25.345,
+  "onsets": [],
+  "text": "The girl's up the patio umbrella before her mom can even scream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.778,
+    21.828
+   ],
+   [
+    "girl's",
+    21.878,
+    22.153
+   ],
+   [
+    "up",
+    22.178,
+    22.303
+   ],
+   [
+    "the",
+    22.328,
+    22.378
+   ],
+   [
+    "patio",
+    22.453,
+    22.928
+   ],
+   [
+    "umbrella",
+    23.003,
+    23.478
+   ],
+   [
+    "before",
+    23.528,
+    23.778
+   ],
+   [
+    "her",
+    23.803,
+    23.903
+   ],
+   [
+    "mom",
+    23.978,
+    24.328
+   ],
+   [
+    "can",
+    24.378,
+    24.503
+   ],
+   [
+    "even",
+    24.553,
+    24.828
+   ],
+   [
+    "scream.",
+    24.903,
+    25.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s442_009": {
+  "start": 25.345,
+  "end": 29.82,
+  "onsets": [],
+  "text": "It takes four men to drag the gator out, and it won't let go of the pool noodle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    25.778,
+    25.853
+   ],
+   [
+    "takes",
+    25.903,
+    26.153
+   ],
+   [
+    "four",
+    26.228,
+    26.478
+   ],
+   [
+    "men",
+    26.528,
+    26.728
+   ],
+   [
+    "to",
+    26.778,
+    26.803
+   ],
+   [
+    "drag",
+    26.903,
+    27.203
+   ],
+   [
+    "the",
+    27.228,
+    27.278
+   ],
+   [
+    "gator",
+    27.328,
+    27.603
+   ],
+   [
+    "out,",
+    27.678,
+    27.86
+   ],
+   [
+    "and",
+    28.003,
+    28.078
+   ],
+   [
+    "it",
+    28.103,
+    28.153
+   ],
+   [
+    "won't",
+    28.203,
+    28.428
+   ],
+   [
+    "let",
+    28.478,
+    28.58
+   ],
+   [
+    "go",
+    28.678,
+    28.853
+   ],
+   [
+    "of",
+    28.878,
+    28.953
+   ],
+   [
+    "the",
+    28.953,
+    29.003
+   ],
+   [
+    "pool",
+    29.078,
+    29.353
+   ],
+   [
+    "noodle.",
+    29.403,
+    29.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

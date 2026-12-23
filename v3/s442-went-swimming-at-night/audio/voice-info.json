@@ -1,0 +1,18 @@
+{
+ "stub": "s442-went-swimming-at-night",
+ "mode": "plain",
+ "phonemes": 573,
+ "batches": [
+  [
+   300,
+   272
+  ]
+ ],
+ "take_s": 30.129,
+ "words": 104,
+ "words_per_s": 3.45,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.599,
+ "problems": []
+}
