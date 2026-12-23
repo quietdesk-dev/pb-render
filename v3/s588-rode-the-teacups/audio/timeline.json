@@ -1,0 +1,662 @@
+{
+ "s588_001": {
+  "start": 0.0,
+  "end": 3.345,
+  "onsets": [],
+  "text": "This guy rode the teacups and got arrested. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.21
+   ],
+   [
+    "guy",
+    0.301,
+    0.601
+   ],
+   [
+    "rode",
+    0.651,
+    0.851
+   ],
+   [
+    "the",
+    0.876,
+    0.926
+   ],
+   [
+    "teacups",
+    1.001,
+    1.476
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "got",
+    1.626,
+    1.776
+   ],
+   [
+    "arrested.",
+    1.826,
+    2.3
+   ],
+   [
+    "Here's",
+    2.651,
+    2.901
+   ],
+   [
+    "why.",
+    2.976,
+    3.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s588_002": {
+  "start": 3.345,
+  "end": 6.955,
+  "onsets": [],
+  "text": "He grabs the wheel and spins his cup as fast as it goes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.651,
+    3.726
+   ],
+   [
+    "grabs",
+    3.776,
+    4.151
+   ],
+   [
+    "the",
+    4.201,
+    4.276
+   ],
+   [
+    "wheel",
+    4.351,
+    4.651
+   ],
+   [
+    "and",
+    4.701,
+    4.776
+   ],
+   [
+    "spins",
+    4.851,
+    5.176
+   ],
+   [
+    "his",
+    5.201,
+    5.326
+   ],
+   [
+    "cup",
+    5.401,
+    5.626
+   ],
+   [
+    "as",
+    5.676,
+    5.776
+   ],
+   [
+    "fast",
+    5.851,
+    6.126
+   ],
+   [
+    "as",
+    6.151,
+    6.226
+   ],
+   [
+    "it",
+    6.276,
+    6.351
+   ],
+   [
+    "goes.",
+    6.401,
+    6.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s588_003": {
+  "start": 6.955,
+  "end": 10.685,
+  "onsets": [],
+  "text": "The ride stops, but the fluid in his ears is still going around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.326,
+    7.401
+   ],
+   [
+    "ride",
+    7.451,
+    7.776
+   ],
+   [
+    "stops,",
+    7.826,
+    8.251
+   ],
+   [
+    "but",
+    8.301,
+    8.401
+   ],
+   [
+    "the",
+    8.426,
+    8.476
+   ],
+   [
+    "fluid",
+    8.576,
+    8.901
+   ],
+   [
+    "in",
+    8.926,
+    8.976
+   ],
+   [
+    "his",
+    9.001,
+    9.126
+   ],
+   [
+    "ears",
+    9.201,
+    9.526
+   ],
+   [
+    "is",
+    9.576,
+    9.626
+   ],
+   [
+    "still",
+    9.676,
+    9.901
+   ],
+   [
+    "going",
+    9.951,
+    10.201
+   ],
+   [
+    "around.",
+    10.251,
+    10.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s588_004": {
+  "start": 10.685,
+  "end": 14.195,
+  "onsets": [],
+  "text": "He wants to go left to the bathroom, and his legs go right.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.051,
+    11.126
+   ],
+   [
+    "wants",
+    11.176,
+    11.351
+   ],
+   [
+    "to",
+    11.401,
+    11.451
+   ],
+   [
+    "go",
+    11.501,
+    11.651
+   ],
+   [
+    "left",
+    11.701,
+    11.901
+   ],
+   [
+    "to",
+    11.951,
+    12.001
+   ],
+   [
+    "the",
+    12.026,
+    12.076
+   ],
+   [
+    "bathroom,",
+    12.126,
+    12.626
+   ],
+   [
+    "and",
+    12.676,
+    12.751
+   ],
+   [
+    "his",
+    12.776,
+    12.901
+   ],
+   [
+    "legs",
+    12.976,
+    13.25
+   ],
+   [
+    "go",
+    13.301,
+    13.451
+   ],
+   [
+    "right.",
+    13.501,
+    13.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s588_005": {
+  "start": 14.195,
+  "end": 17.595,
+  "onsets": [],
+  "text": "He goes through a fence, a birthday party, and a marching band.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.454,
+    14.529
+   ],
+   [
+    "goes",
+    14.579,
+    14.829
+   ],
+   [
+    "through",
+    14.879,
+    15.054
+   ],
+   [
+    "a",
+    15.104,
+    15.154
+   ],
+   [
+    "fence,",
+    15.254,
+    15.629
+   ],
+   [
+    "a",
+    15.729,
+    15.779
+   ],
+   [
+    "birthday",
+    15.854,
+    16.229
+   ],
+   [
+    "party,",
+    16.279,
+    16.629
+   ],
+   [
+    "and",
+    16.679,
+    16.754
+   ],
+   [
+    "a",
+    16.779,
+    16.804
+   ],
+   [
+    "marching",
+    16.854,
+    17.229
+   ],
+   [
+    "band.",
+    17.279,
+    17.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s588_006": {
+  "start": 17.595,
+  "end": 20.915,
+  "onsets": [],
+  "text": "He salutes a trash can and says sorry to a tree.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    17.954,
+    18.029
+   ],
+   [
+    "salutes",
+    18.079,
+    18.429
+   ],
+   [
+    "a",
+    18.454,
+    18.479
+   ],
+   [
+    "trash",
+    18.554,
+    18.92
+   ],
+   [
+    "can",
+    19.004,
+    19.279
+   ],
+   [
+    "and",
+    19.329,
+    19.404
+   ],
+   [
+    "says",
+    19.479,
+    19.729
+   ],
+   [
+    "sorry",
+    19.804,
+    20.154
+   ],
+   [
+    "to",
+    20.204,
+    20.304
+   ],
+   [
+    "a",
+    20.354,
+    20.404
+   ],
+   [
+    "tree.",
+    20.479,
+    20.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s588_007": {
+  "start": 20.915,
+  "end": 24.205,
+  "onsets": [],
+  "text": "Security thinks he's up to something, so they put him in cuffs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Security",
+    21.279,
+    21.704
+   ],
+   [
+    "thinks",
+    21.779,
+    21.979
+   ],
+   [
+    "he's",
+    22.004,
+    22.129
+   ],
+   [
+    "up",
+    22.154,
+    22.304
+   ],
+   [
+    "to",
+    22.354,
+    22.429
+   ],
+   [
+    "something,",
+    22.479,
+    22.879
+   ],
+   [
+    "so",
+    22.954,
+    23.054
+   ],
+   [
+    "they",
+    23.079,
+    23.179
+   ],
+   [
+    "put",
+    23.229,
+    23.379
+   ],
+   [
+    "him",
+    23.404,
+    23.504
+   ],
+   [
+    "in",
+    23.529,
+    23.629
+   ],
+   [
+    "cuffs.",
+    23.704,
+    24.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s588_008": {
+  "start": 24.205,
+  "end": 26.175,
+  "onsets": [],
+  "text": "They tell him to get in the police car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    24.454,
+    24.554
+   ],
+   [
+    "tell",
+    24.604,
+    24.779
+   ],
+   [
+    "him",
+    24.804,
+    24.904
+   ],
+   [
+    "to",
+    24.954,
+    24.979
+   ],
+   [
+    "get",
+    25.079,
+    25.204
+   ],
+   [
+    "in",
+    25.229,
+    25.329
+   ],
+   [
+    "the",
+    25.329,
+    25.379
+   ],
+   [
+    "police",
+    25.429,
+    25.729
+   ],
+   [
+    "car.",
+    25.779,
+    26.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s588_009": {
+  "start": 26.175,
+  "end": 29.6,
+  "onsets": [],
+  "text": "He climbs into a popcorn cart and puts his seat belt on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    26.404,
+    26.479
+   ],
+   [
+    "climbs",
+    26.529,
+    26.879
+   ],
+   [
+    "into",
+    26.904,
+    27.104
+   ],
+   [
+    "a",
+    27.154,
+    27.179
+   ],
+   [
+    "popcorn",
+    27.229,
+    27.804
+   ],
+   [
+    "cart",
+    27.854,
+    28.179
+   ],
+   [
+    "and",
+    28.229,
+    28.304
+   ],
+   [
+    "puts",
+    28.354,
+    28.529
+   ],
+   [
+    "his",
+    28.554,
+    28.629
+   ],
+   [
+    "seat",
+    28.704,
+    28.929
+   ],
+   [
+    "belt",
+    28.979,
+    29.229
+   ],
+   [
+    "on.",
+    29.279,
+    29.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

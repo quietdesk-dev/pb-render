@@ -1,0 +1,18 @@
+{
+ "stub": "s588-rode-the-teacups",
+ "mode": "plain",
+ "phonemes": 555,
+ "batches": [
+  [
+   257,
+   297
+  ]
+ ],
+ "take_s": 29.788,
+ "words": 105,
+ "words_per_s": 3.52,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.36,
+ "problems": []
+}
