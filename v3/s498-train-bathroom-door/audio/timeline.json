@@ -1,0 +1,662 @@
+{
+ "s498_001": {
+  "start": 0.0,
+  "end": 3.925,
+  "onsets": [],
+  "text": "This guy used a train bathroom and met the entire train. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "used",
+    0.551,
+    0.751
+   ],
+   [
+    "a",
+    0.776,
+    0.801
+   ],
+   [
+    "train",
+    0.851,
+    1.126
+   ],
+   [
+    "bathroom",
+    1.176,
+    1.651
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "met",
+    1.826,
+    1.93
+   ],
+   [
+    "the",
+    2.001,
+    2.076
+   ],
+   [
+    "entire",
+    2.126,
+    2.55
+   ],
+   [
+    "train.",
+    2.626,
+    3.01
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s498_002": {
+  "start": 3.925,
+  "end": 6.855,
+  "onsets": [],
+  "text": "He's got a big interview, so he goes in to fix his tie.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.276,
+    4.376
+   ],
+   [
+    "got",
+    4.401,
+    4.526
+   ],
+   [
+    "a",
+    4.551,
+    4.576
+   ],
+   [
+    "big",
+    4.651,
+    4.826
+   ],
+   [
+    "interview,",
+    4.876,
+    5.251
+   ],
+   [
+    "so",
+    5.326,
+    5.426
+   ],
+   [
+    "he",
+    5.451,
+    5.526
+   ],
+   [
+    "goes",
+    5.576,
+    5.826
+   ],
+   [
+    "in",
+    5.876,
+    5.976
+   ],
+   [
+    "to",
+    6.001,
+    6.076
+   ],
+   [
+    "fix",
+    6.126,
+    6.301
+   ],
+   [
+    "his",
+    6.326,
+    6.44
+   ],
+   [
+    "tie.",
+    6.501,
+    6.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s498_003": {
+  "start": 6.855,
+  "end": 9.485,
+  "onsets": [],
+  "text": "He presses close, and he forgets to press lock.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.176,
+    7.251
+   ],
+   [
+    "presses",
+    7.301,
+    7.626
+   ],
+   [
+    "close,",
+    7.701,
+    8.026
+   ],
+   [
+    "and",
+    8.076,
+    8.151
+   ],
+   [
+    "he",
+    8.176,
+    8.251
+   ],
+   [
+    "forgets",
+    8.301,
+    8.67
+   ],
+   [
+    "to",
+    8.726,
+    8.776
+   ],
+   [
+    "press",
+    8.826,
+    9.051
+   ],
+   [
+    "lock.",
+    9.126,
+    9.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s498_004": {
+  "start": 9.485,
+  "end": 12.305,
+  "onsets": [],
+  "text": "He sings to calm down, and he's got moves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.851,
+    9.926
+   ],
+   [
+    "sings",
+    10.001,
+    10.27
+   ],
+   [
+    "to",
+    10.326,
+    10.401
+   ],
+   [
+    "calm",
+    10.451,
+    10.726
+   ],
+   [
+    "down,",
+    10.776,
+    11.076
+   ],
+   [
+    "and",
+    11.126,
+    11.201
+   ],
+   [
+    "he's",
+    11.226,
+    11.326
+   ],
+   [
+    "got",
+    11.376,
+    11.576
+   ],
+   [
+    "moves.",
+    11.626,
+    12.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s498_005": {
+  "start": 12.305,
+  "end": 16.845,
+  "onsets": [],
+  "text": "Outside, a lady presses open, and the door slides away very slowly.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Outside,",
+    12.526,
+    13.076
+   ],
+   [
+    "a",
+    13.151,
+    13.201
+   ],
+   [
+    "lady",
+    13.276,
+    13.551
+   ],
+   [
+    "presses",
+    13.601,
+    13.951
+   ],
+   [
+    "open,",
+    14.001,
+    14.401
+   ],
+   [
+    "and",
+    14.476,
+    14.551
+   ],
+   [
+    "the",
+    14.576,
+    14.626
+   ],
+   [
+    "door",
+    14.676,
+    14.926
+   ],
+   [
+    "slides",
+    15.001,
+    15.376
+   ],
+   [
+    "away",
+    15.426,
+    15.676
+   ],
+   [
+    "very",
+    15.726,
+    15.951
+   ],
+   [
+    "slowly.",
+    16.026,
+    16.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s498_006": {
+  "start": 16.845,
+  "end": 19.795,
+  "onsets": [],
+  "text": "He's got his eyes closed, so he does the whole song.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    17.125,
+    17.25
+   ],
+   [
+    "got",
+    17.3,
+    17.45
+   ],
+   [
+    "his",
+    17.475,
+    17.6
+   ],
+   [
+    "eyes",
+    17.675,
+    17.975
+   ],
+   [
+    "closed,",
+    18.05,
+    18.475
+   ],
+   [
+    "so",
+    18.525,
+    18.625
+   ],
+   [
+    "he",
+    18.65,
+    18.725
+   ],
+   [
+    "does",
+    18.775,
+    18.95
+   ],
+   [
+    "the",
+    18.975,
+    19.025
+   ],
+   [
+    "whole",
+    19.075,
+    19.325
+   ],
+   [
+    "song.",
+    19.425,
+    19.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s498_007": {
+  "start": 19.795,
+  "end": 23.595,
+  "onsets": [],
+  "text": "He opens his eyes, and he grabs for the button, and it's the wrong one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.15,
+    20.225
+   ],
+   [
+    "opens",
+    20.275,
+    20.625
+   ],
+   [
+    "his",
+    20.65,
+    20.775
+   ],
+   [
+    "eyes,",
+    20.85,
+    21.225
+   ],
+   [
+    "and",
+    21.275,
+    21.35
+   ],
+   [
+    "he",
+    21.375,
+    21.45
+   ],
+   [
+    "grabs",
+    21.525,
+    21.925
+   ],
+   [
+    "for",
+    21.975,
+    22.025
+   ],
+   [
+    "the",
+    22.075,
+    22.15
+   ],
+   [
+    "button,",
+    22.2,
+    22.525
+   ],
+   [
+    "and",
+    22.6,
+    22.675
+   ],
+   [
+    "it's",
+    22.7,
+    22.85
+   ],
+   [
+    "the",
+    22.9,
+    22.975
+   ],
+   [
+    "wrong",
+    23.025,
+    23.3
+   ],
+   [
+    "one.",
+    23.35,
+    23.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s498_008": {
+  "start": 23.595,
+  "end": 27.765,
+  "onsets": [],
+  "text": "A voice comes on and asks the whole train if he needs help in there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    24.0,
+    24.05
+   ],
+   [
+    "voice",
+    24.125,
+    24.45
+   ],
+   [
+    "comes",
+    24.5,
+    24.775
+   ],
+   [
+    "on",
+    24.825,
+    25.075
+   ],
+   [
+    "and",
+    25.125,
+    25.2
+   ],
+   [
+    "asks",
+    25.275,
+    25.6
+   ],
+   [
+    "the",
+    25.65,
+    25.7
+   ],
+   [
+    "whole",
+    25.75,
+    25.99
+   ],
+   [
+    "train",
+    26.075,
+    26.475
+   ],
+   [
+    "if",
+    26.525,
+    26.6
+   ],
+   [
+    "he",
+    26.625,
+    26.7
+   ],
+   [
+    "needs",
+    26.75,
+    26.95
+   ],
+   [
+    "help",
+    27.0,
+    27.25
+   ],
+   [
+    "in",
+    27.3,
+    27.4
+   ],
+   [
+    "there.",
+    27.45,
+    27.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s498_009": {
+  "start": 27.765,
+  "end": 30.23,
+  "onsets": [],
+  "text": "The conductor walks up and checks his ticket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.075,
+    28.125
+   ],
+   [
+    "conductor",
+    28.175,
+    28.65
+   ],
+   [
+    "walks",
+    28.725,
+    29.0
+   ],
+   [
+    "up",
+    29.05,
+    29.225
+   ],
+   [
+    "and",
+    29.25,
+    29.325
+   ],
+   [
+    "checks",
+    29.375,
+    29.625
+   ],
+   [
+    "his",
+    29.65,
+    29.77
+   ],
+   [
+    "ticket.",
+    29.825,
+    30.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
