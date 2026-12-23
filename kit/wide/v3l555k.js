@@ -7,7 +7,7 @@ import { useClips } from '../lib/clips.js';
 import { useHybrid } from '../lib/hybrid.js';
 import { HOLD } from '../lib/hold.js';
 import { loadRegions } from '../lib/hybridbody13.js';
-const ANG = ['bed_teen_s_dark', 'bed_teen_a_dark', 'bed_teen_b_dark', 'bed_teen_s', 'bed_teen_a', 'bed_kid_s', 'bed_adult_s', 'bed_door', 'er_adult_a', 'living_w', 'living_c', 'clinic_b', 'sea_c'];
+const ANG = ['bed_teen_b', 'bed_teen_s_dark', 'bed_teen_a_dark', 'bed_teen_b_dark', 'bed_teen_s', 'bed_teen_a', 'bed_kid_s', 'bed_adult_s', 'bed_door', 'er_adult_a', 'living_w', 'living_c', 'clinic_b', 'sea_c'];
 const X = await S0('s555-jumped-into-bed-in-the-dark', ANG); X.dur = 29.7;
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
@@ -250,7 +250,7 @@ const sweatF = (n = 3) => (g, t, y) => { for (let i = 0; i < n; i++) { const u =
 const mix2 = (...fs) => headFx(fs[0], (g, t, y) => fs.slice(1).forEach((f) => f(g, t, y)));
 // ---------- the lit rooms (creator 12-23): the plate is the background, its cut layers go over the people ----------
 const ly = (A, n) => ({ __ly: layer(A, n) });
-const picL = (A, t0, t1, label, cm, under, L = [], pov = false) => X.shot(A, t0, t1, { label, cam: cm, people: [], so: { ...(pov ? { pov: true } : {}), ...(under ? { under: U((g, t) => under(g, t), t0) } : {}) }, fore: L.flatMap((q) => (typeof q === 'function' ? [F(q)] : q.__ly ? [q.__ly] : C.fore([q]))) });
+const picL = (A, t0, t1, label, cm, under, L = [], pov = false) => X.shot(A, t0, t1, { label, cam: cm, people: [], so: { ...(pov ? { pov: true } : {}), ...(under ? { under: under.__ly ? under.__ly : U((g, t) => under(g, t), t0) } : {}) }, fore: L.flatMap((q) => (typeof q === 'function' ? [F(q)] : q.__ly ? [q.__ly] : C.fore([q]))) });
 const dusk = (a = 0.35, c = '14,10,70') => (g) => { g.fillStyle = `rgba(${c},${a})`; g.fillRect(-100, -100, 1820, 3080); };
 const plateP2 = (A, id, clip, t0, o = {}) => { const P = C.person(A, { id, shadow: false, blend: 0, acts: [[t0, clip, { speed: 1, ...o }]] }); P.mv = () => [0, 0]; return P; };   // a clip made for this very plate
 // ---------- s555 ----------
@@ -305,8 +305,8 @@ export default function spec() {
   { const A = 'bed_teen_s_dark', t0 = T.b3, t1 = T.m3, up = (t) => ss((t - t0 - 0.12) / 0.45); zip(t0, 0.2);
     picL(A, t0, t1, '3b a paw comes out from under the bed', cam(t0, t1, [760, 1980, 1.08], [790, 1990, 1.18]), null, [(g, t) => { rr(g, -100, 1880, 1590, 300, 10, '#0A0620', 12); for (const q of [-1, 1]) { halo(g, 520 + q * 120, 2030, 300, '#FFF36A', 0.5); el(g, 520 + q * 120, 2030, 86, 76 * blk(t, 0), q * 0.1, '#FFF36A', 12); el(g, 520 + q * 120 + 34, 2036, 22, 46, 0, INK); } const k = up(t), x = lerp(960, 1050, k) + 50 * sin(t * 8) * k, y = lerp(2080, 2470, k); shade(g, x + 20, y + 80, 150, 26); lineW(g, [[930, 2080], [lerp(930, 1000, k), lerp(2100, 2250, k)], [x, y]], 120, '#8A4BE0', 17); el(g, x, y, 104, 86, 0, '#8A4BE0', 13); for (const q of [-66, 0, 66]) { el(g, x + q, y + 66, 36, 42, 0, '#8A4BE0', 11); poly(g, [[x + q - 16, y + 92], [x + q + 16, y + 92], [x + q, y + 150]], '#FFFFFF', 8); } g.fillStyle = '#0A0620'; g.fillRect(840, 1888, 200, 190); }], true); }
   // ---------- 3c "can grab him." ----------
-  { const A = 'bed_teen_b_dark', t0 = T.m3, t1 = T[4], P = plateP2(A, 'me', K.awake, t0), [hx, hy] = P.headAt(t0 + 0.05), f = (t) => ({ ex: 'proud', mouth: 0, yaw: 0.3, tilt: 0.05 * sin(t * 3), blink: wink(t, 1), browUp: 1, eyeX: 3, eyeY: 1 }); zip(t0, 0.2);
-    picL(A, t0, t1, '3c he is safe in bed, the paw grabs only air', cam(t0, t1, [hx + 260, hy + 260, 0.84], [hx + 240, hy + 230, 0.96]), (g) => moon(g, 500, 1200, 1000, 0.3), [wear(P, CAST.hero, f, { neckOver: true, under: mix2(f, smS(0.6)) }), ly(A, 'blanket'), (g, t) => { const s = sin((t - t0) * 9); g.save(); clipRect(g, -60, 1300, 1000, 1600); paw(g, 330 + 90 * s, 2010 - 50 * abs(s), 0.85, 0.3 * s); g.restore(); }]); }
+  { const A = 'bed_teen_b', t0 = T.m3, t1 = T[4], P = plateP2(A, 'me', K.awake, t0), [hx, hy] = P.headAt(t0 + 0.05), f = (t) => ({ ex: 'proud', mouth: 0, yaw: 0.3, tilt: 0.05 * sin(t * 3), blink: wink(t, 1), browUp: 1, eyeX: 3, eyeY: 1 }); zip(t0, 0.2);
+    picL(A, t0, t1, '3c he is safe in bed, the paw grabs only air', cam(t0, t1, [hx + 260, hy + 260, 0.84], [hx + 240, hy + 230, 0.96]), ly('bed_teen_b_dark', 'back'), [(g) => moon(g, 500, 1200, 1000, 0.3), wear(P, CAST.hero, f, { neckOver: true, under: mix2(f, smS(0.6)) }), ly('bed_teen_b_dark', 'blanket'), (g, t) => { const s = sin((t - t0) * 9); g.save(); clipRect(g, -60, 1300, 1000, 1600); paw(g, 330 + 90 * s, 2010 - 50 * abs(s), 0.85, 0.3 * s); g.restore(); }]); }
   // ---------- 4a "He's done it since he was five," : the same jump at 5, 10, 15 ----------
   { const u3 = (T.b4 - T[4]) / 3; [['bed_kid_s', 'AGE 5', 520, 2.2], ['bed_adult_s', 'AGE 10', 660, 1.85], ['bed_teen_s', 'AGE 15', 800, 1.6]].forEach(([A, s, pp, k], i) => { const t0 = T[4] + i * u3, t1 = i === 2 ? T.b4 : t0 + u3, P = fly9(A, 'me', t0, 520 + 20 * i, 1260 - 30 * i, pp, { mv: (t) => [-60 * (t - t0), 16 * sin((t - T[4]) * 6)] }), f = (t) => ({ ex: 'happy', mouth: 0, yaw: 0.6, tilt: -0.1, blink: 1, browUp: 1, eyeX: 4 }); if (!i) slide(t0);
       picL(A, t0, t1, `4a${i + 1} ${s}: always the same jump`, cam(t0, t1, [800, 1340, 0.8], [780, 1340, 0.84]), (g) => shade(g, 720, 1600, 200 + 110 * i, 34, 0.35), [wear(P, CAST.hero, f, { k, under: mix2(f, smS(0.8)) }), (g, t) => tag3(g, s, 800, 640, popAt(t, t0 - 0.02, 0.16))]); }); }
