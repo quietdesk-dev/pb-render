@@ -1,0 +1,18 @@
+{
+ "stub": "s531-changed-your-ringtone",
+ "mode": "plain",
+ "phonemes": 555,
+ "batches": [
+  [
+   312,
+   242
+  ]
+ ],
+ "take_s": 29.575,
+ "words": 96,
+ "words_per_s": 3.25,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.36,
+ "problems": []
+}

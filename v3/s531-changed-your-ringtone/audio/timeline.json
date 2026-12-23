@@ -1,0 +1,617 @@
+{
+ "s531_001": {
+  "start": 0.0,
+  "end": 3.495,
+  "onsets": [],
+  "text": "This guy changed his ringtone and became a mom. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "changed",
+    0.526,
+    0.851
+   ],
+   [
+    "his",
+    0.876,
+    1.001
+   ],
+   [
+    "ringtone",
+    1.051,
+    1.476
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "became",
+    1.601,
+    1.926
+   ],
+   [
+    "a",
+    1.951,
+    2.001
+   ],
+   [
+    "mom.",
+    2.076,
+    2.45
+   ],
+   [
+    "Here's",
+    2.776,
+    3.076
+   ],
+   [
+    "why.",
+    3.151,
+    3.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s531_002": {
+  "start": 3.495,
+  "end": 6.315,
+  "onsets": [],
+  "text": "He picks a duck, because it makes his friends laugh.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.776,
+    3.851
+   ],
+   [
+    "picks",
+    3.901,
+    4.126
+   ],
+   [
+    "a",
+    4.151,
+    4.201
+   ],
+   [
+    "duck,",
+    4.276,
+    4.526
+   ],
+   [
+    "because",
+    4.601,
+    4.801
+   ],
+   [
+    "it",
+    4.826,
+    4.876
+   ],
+   [
+    "makes",
+    4.926,
+    5.126
+   ],
+   [
+    "his",
+    5.151,
+    5.276
+   ],
+   [
+    "friends",
+    5.326,
+    5.626
+   ],
+   [
+    "laugh.",
+    5.676,
+    6.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s531_003": {
+  "start": 6.315,
+  "end": 9.715,
+  "onsets": [],
+  "text": "Then his phone rings by a pond, right when some eggs are hatching.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    6.351,
+    6.451
+   ],
+   [
+    "his",
+    6.476,
+    6.601
+   ],
+   [
+    "phone",
+    6.676,
+    6.976
+   ],
+   [
+    "rings",
+    7.051,
+    7.32
+   ],
+   [
+    "by",
+    7.376,
+    7.501
+   ],
+   [
+    "a",
+    7.526,
+    7.551
+   ],
+   [
+    "pond,",
+    7.601,
+    7.96
+   ],
+   [
+    "right",
+    8.126,
+    8.351
+   ],
+   [
+    "when",
+    8.376,
+    8.476
+   ],
+   [
+    "some",
+    8.551,
+    8.751
+   ],
+   [
+    "eggs",
+    8.826,
+    9.051
+   ],
+   [
+    "are",
+    9.076,
+    9.151
+   ],
+   [
+    "hatching.",
+    9.201,
+    9.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s531_004": {
+  "start": 9.715,
+  "end": 12.695,
+  "onsets": [],
+  "text": "New ducklings follow the first moving thing they see.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "New",
+    10.151,
+    10.276
+   ],
+   [
+    "ducklings",
+    10.326,
+    10.776
+   ],
+   [
+    "follow",
+    10.826,
+    11.101
+   ],
+   [
+    "the",
+    11.126,
+    11.201
+   ],
+   [
+    "first",
+    11.276,
+    11.551
+   ],
+   [
+    "moving",
+    11.601,
+    11.901
+   ],
+   [
+    "thing",
+    11.976,
+    12.151
+   ],
+   [
+    "they",
+    12.201,
+    12.326
+   ],
+   [
+    "see.",
+    12.401,
+    12.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s531_005": {
+  "start": 12.695,
+  "end": 16.605,
+  "onsets": [],
+  "text": "He walks off quacking, so nine ducklings get in line behind him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.051,
+    13.126
+   ],
+   [
+    "walks",
+    13.176,
+    13.401
+   ],
+   [
+    "off",
+    13.426,
+    13.59
+   ],
+   [
+    "quacking,",
+    13.651,
+    14.151
+   ],
+   [
+    "so",
+    14.226,
+    14.351
+   ],
+   [
+    "nine",
+    14.426,
+    14.726
+   ],
+   [
+    "ducklings",
+    14.776,
+    15.201
+   ],
+   [
+    "get",
+    15.251,
+    15.351
+   ],
+   [
+    "in",
+    15.376,
+    15.426
+   ],
+   [
+    "line",
+    15.476,
+    15.726
+   ],
+   [
+    "behind",
+    15.776,
+    16.151
+   ],
+   [
+    "him.",
+    16.176,
+    16.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s531_006": {
+  "start": 16.605,
+  "end": 19.565,
+  "onsets": [],
+  "text": "They follow him onto the bus, and he pays for all ten.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    16.89,
+    16.99
+   ],
+   [
+    "follow",
+    17.065,
+    17.39
+   ],
+   [
+    "him",
+    17.415,
+    17.515
+   ],
+   [
+    "onto",
+    17.54,
+    17.74
+   ],
+   [
+    "the",
+    17.765,
+    17.84
+   ],
+   [
+    "bus,",
+    17.915,
+    18.19
+   ],
+   [
+    "and",
+    18.24,
+    18.315
+   ],
+   [
+    "he",
+    18.34,
+    18.415
+   ],
+   [
+    "pays",
+    18.49,
+    18.79
+   ],
+   [
+    "for",
+    18.84,
+    18.94
+   ],
+   [
+    "all",
+    18.99,
+    19.15
+   ],
+   [
+    "ten.",
+    19.24,
+    19.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s531_007": {
+  "start": 19.565,
+  "end": 22.055,
+  "onsets": [],
+  "text": "He takes a shower, and they think that's great.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.94,
+    20.015
+   ],
+   [
+    "takes",
+    20.065,
+    20.29
+   ],
+   [
+    "a",
+    20.315,
+    20.365
+   ],
+   [
+    "shower,",
+    20.465,
+    20.89
+   ],
+   [
+    "and",
+    20.965,
+    21.04
+   ],
+   [
+    "they",
+    21.065,
+    21.165
+   ],
+   [
+    "think",
+    21.24,
+    21.4
+   ],
+   [
+    "that's",
+    21.465,
+    21.68
+   ],
+   [
+    "great.",
+    21.765,
+    21.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s531_008": {
+  "start": 22.055,
+  "end": 25.105,
+  "onsets": [],
+  "text": "At night, they won't sleep until somebody calls him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    22.465,
+    22.565
+   ],
+   [
+    "night,",
+    22.615,
+    22.85
+   ],
+   [
+    "they",
+    22.99,
+    23.065
+   ],
+   [
+    "won't",
+    23.115,
+    23.365
+   ],
+   [
+    "sleep",
+    23.465,
+    23.765
+   ],
+   [
+    "until",
+    23.79,
+    24.015
+   ],
+   [
+    "somebody",
+    24.09,
+    24.46
+   ],
+   [
+    "calls",
+    24.515,
+    24.765
+   ],
+   [
+    "him.",
+    24.79,
+    24.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s531_009": {
+  "start": 25.105,
+  "end": 29.28,
+  "onsets": [],
+  "text": "At graduation, nine big ducks walk across the stage behind him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    25.515,
+    25.59
+   ],
+   [
+    "graduation,",
+    25.64,
+    26.415
+   ],
+   [
+    "nine",
+    26.54,
+    26.865
+   ],
+   [
+    "big",
+    26.915,
+    27.09
+   ],
+   [
+    "ducks",
+    27.165,
+    27.465
+   ],
+   [
+    "walk",
+    27.515,
+    27.69
+   ],
+   [
+    "across",
+    27.715,
+    28.015
+   ],
+   [
+    "the",
+    28.065,
+    28.115
+   ],
+   [
+    "stage",
+    28.165,
+    28.515
+   ],
+   [
+    "behind",
+    28.565,
+    28.94
+   ],
+   [
+    "him.",
+    28.965,
+    29.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
