@@ -1,0 +1,70 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.125,
+   1.075,
+   -1.35
+  ],
+  "look": [
+   0,
+   1.1,
+   -3.8
+  ],
+  "fov": 50
+ },
+ "focus": 1.6549169163435367,
+ "points": {
+  "stageFeet": [
+   733.6,
+   2614.6,
+   0.879
+  ],
+  "stageChest": [
+   733.9,
+   1536.8,
+   0.8794
+  ],
+  "stageHead": [
+   734,
+   1098.5,
+   0.8796
+  ],
+  "stageRFeet": [
+   1475.1,
+   2594.5,
+   0.8811
+  ],
+  "stageRChest": [
+   1472.7,
+   1535.7,
+   0.8816
+  ],
+  "stageRHead": [
+   1471.8,
+   1105.1,
+   0.8817
+  ],
+  "floor": [
+   102.5,
+   8935.1,
+   0.5507
+  ]
+ },
+ "ppm": {
+  "stageFeet": 1869.5,
+  "stageChest": 1856.3,
+  "stageHead": 1851,
+  "stageRFeet": 1836.7,
+  "stageRChest": 1824,
+  "stageRHead": 1818.8,
+  "floor": 6954.6
+ },
+ "quads": {},
+ "notes": "STAGE closer: a performer on the boards (stageFeet, 0.93 m up: use the point), the red curtain behind, a round spotlight on the floor"
+}

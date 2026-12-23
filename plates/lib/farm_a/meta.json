@@ -1,0 +1,64 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.1,
+   0.75,
+   0.6
+  ],
+  "look": [
+   0,
+   0.775,
+   -2.5
+  ],
+  "fov": 48
+ },
+ "focus": 1.7058722109231983,
+ "points": {
+  "standFeet": [
+   718.2,
+   2939.6,
+   0.8789
+  ],
+  "standChest": [
+   718.4,
+   1808.9,
+   0.8792
+  ],
+  "standHead": [
+   718.5,
+   1348.7,
+   0.8794
+  ],
+  "barnDoor": [
+   811.7,
+   1568.7,
+   0.9369
+  ],
+  "bucket": [
+   1833,
+   2344.2,
+   0.9017
+  ],
+  "floor": [
+   718.2,
+   2939.6,
+   0.8789
+  ]
+ },
+ "ppm": {
+  "standFeet": 1962.3,
+  "standChest": 1951.3,
+  "standHead": 1946.9,
+  "barnDoor": 1024.2,
+  "bucket": 1593.7,
+  "floor": 1962.3
+ },
+ "quads": {},
+ "notes": "FARM closer: a person right in front of the red barn doors (standFeet), hay bales left, bucket + pitchfork right"
+}

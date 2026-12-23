@@ -1,0 +1,89 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "counter"
+ ],
+ "cam": {
+  "pos": [
+   0.1,
+   0.8,
+   1.25
+  ],
+  "look": [
+   0.04,
+   0.71,
+   -1
+  ],
+  "fov": 46
+ },
+ "focus": 1.606237840420901,
+ "points": {
+  "standFeet": [
+   742.8,
+   2968.5,
+   0.8778
+  ],
+  "standChest": [
+   741.9,
+   1779.1,
+   0.8761
+  ],
+  "standHead": [
+   741.5,
+   1283.1,
+   0.8754
+  ],
+  "leftFeet": [
+   145.8,
+   2911.5,
+   0.882
+  ],
+  "leftChest": [
+   136.7,
+   1762.6,
+   0.8804
+  ],
+  "leftHead": [
+   132.9,
+   1283.9,
+   0.8797
+  ],
+  "counterTop": [
+   765.2,
+   2031.5,
+   0.8417
+  ],
+  "scanner": [
+   -145.3,
+   1931.7,
+   0.8361
+  ],
+  "door": [
+   272,
+   1590,
+   0.9331
+  ],
+  "floor": [
+   690.9,
+   2967.8,
+   0.8779
+  ]
+ },
+ "ppm": {
+  "standFeet": 2090.6,
+  "standChest": 2151.6,
+  "standHead": 2177.2,
+  "leftFeet": 2018.8,
+  "leftChest": 2075.5,
+  "leftHead": 2099.3,
+  "counterTop": 2757.5,
+  "scanner": 2861.9,
+  "door": 1154.3,
+  "floor": 2089.8
+ },
+ "quads": {},
+ "notes": "AIRPORT GATE desk: the agent standing behind the counter (standFeet, layer counter hides the legs), scanner + screen, the BOARDING door + the plane behind"
+}

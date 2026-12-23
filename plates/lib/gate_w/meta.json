@@ -1,0 +1,112 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.15,
+   0.95,
+   2.2
+  ],
+  "look": [
+   0,
+   0.75,
+   -2
+  ],
+  "fov": 54
+ },
+ "focus": 2.380651171423483,
+ "points": {
+  "standFeet": [
+   735.8,
+   2404.3,
+   0.9186
+  ],
+  "standChest": [
+   734.9,
+   1744.1,
+   0.9177
+  ],
+  "standHead": [
+   734.6,
+   1470,
+   0.9173
+  ],
+  "backFeet": [
+   836.3,
+   2005.1,
+   0.9483
+  ],
+  "backChest": [
+   836.4,
+   1583.6,
+   0.948
+  ],
+  "backHead": [
+   836.5,
+   1409.7,
+   0.9478
+  ],
+  "seatLHip": [
+   232.3,
+   1938.4,
+   0.9365
+  ],
+  "seatLHead": [
+   228.3,
+   1533.1,
+   0.936
+  ],
+  "seatRHip": [
+   1359.1,
+   1947.4,
+   0.9356
+  ],
+  "seatRHead": [
+   1362.9,
+   1536.4,
+   0.9351
+  ],
+  "window": [
+   827.8,
+   1388.7,
+   0.9612
+  ],
+  "plane": [
+   989.4,
+   1443.1,
+   0.9726
+  ],
+  "sign": [
+   1304.9,
+   833.6,
+   0.9448
+  ],
+  "floor": [
+   735.8,
+   2404.3,
+   0.9186
+  ]
+ },
+ "ppm": {
+  "standFeet": 1157.8,
+  "standChest": 1184.3,
+  "standHead": 1195.4,
+  "backFeet": 736.9,
+  "backChest": 747.5,
+  "backHead": 752,
+  "seatLHip": 908.3,
+  "seatLHead": 920.9,
+  "seatRHip": 921.3,
+  "seatRHead": 934.4,
+  "window": 558.9,
+  "plane": 394.8,
+  "sign": 803.4,
+  "floor": 1157.8
+ },
+ "quads": {},
+ "notes": "AIRPORT GATE wide: a person standing between the seat rows (standFeet), GATE 5 sign + departures board, the big windows with a plane outside"
+}

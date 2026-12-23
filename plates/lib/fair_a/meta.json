@@ -1,0 +1,89 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "counter"
+ ],
+ "cam": {
+  "pos": [
+   0.06,
+   0.825,
+   1.75
+  ],
+  "look": [
+   0,
+   0.81,
+   -0.75
+  ],
+  "fov": 50
+ },
+ "focus": 2.004800488826756,
+ "points": {
+  "standFeet": [
+   793.8,
+   2660.8,
+   0.9031
+  ],
+  "standChest": [
+   793.8,
+   1797.7,
+   0.9029
+  ],
+  "standHead": [
+   793.7,
+   1444.1,
+   0.9029
+  ],
+  "frontFeet": [
+   736.3,
+   3449.9,
+   0.8411
+  ],
+  "frontChest": [
+   736.1,
+   2037.8,
+   0.8407
+  ],
+  "frontHead": [
+   736,
+   1458.5,
+   0.8405
+  ],
+  "counterTop": [
+   776.8,
+   1984.5,
+   0.8846
+  ],
+  "cups": [
+   349.3,
+   1822.4,
+   0.885
+  ],
+  "prizes": [
+   806.9,
+   1228.5,
+   0.917
+  ],
+  "floor": [
+   736.3,
+   3449.9,
+   0.8411
+  ]
+ },
+ "ppm": {
+  "standFeet": 1503,
+  "standChest": 1508.1,
+  "standHead": 1510.1,
+  "frontFeet": 2460.8,
+  "frontChest": 2474.3,
+  "frontHead": 2480,
+  "counterTop": 1791.6,
+  "cups": 1786.7,
+  "prizes": 1290.6,
+  "floor": 2460.8
+ },
+ "quads": {},
+ "notes": "FAIR game booth: the booth worker standing behind the counter (standFeet, layer counter hides the legs) or the player in front (frontFeet, draw him AFTER the layer), WIN A PRIZE sign, teddy bears"
+}

@@ -1,0 +1,65 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "tray"
+ ],
+ "cam": {
+  "pos": [
+   0.7,
+   0.65,
+   -0.35
+  ],
+  "look": [
+   -0.9,
+   0.52,
+   -0.38
+  ],
+  "fov": 46
+ },
+ "focus": 1.4320003491619684,
+ "points": {
+  "seatHip": [
+   1074.2,
+   2077.2,
+   0.8628
+  ],
+  "seatHead": [
+   1081,
+   1020.4,
+   0.8593
+  ],
+  "tray": [
+   558.8,
+   1814,
+   0.8616
+  ],
+  "seatBack": [
+   355.6,
+   1580.6,
+   0.8606
+  ],
+  "window": [
+   970.5,
+   1246.2,
+   0.8802
+  ],
+  "floor": [
+   884.7,
+   2935.1,
+   0.8403
+  ]
+ },
+ "ppm": {
+  "seatHip": 2424.7,
+  "seatHead": 2554.8,
+  "tray": 2464.2,
+  "seatBack": 2496,
+  "window": 2145.1,
+  "floor": 2790.2
+ },
+ "quads": {},
+ "notes": "AIRPLANE from the side: the hero in the window seat in profile facing LEFT (seatHip), the open tray table + the seat in front (layer tray), the oval window behind him"
+}

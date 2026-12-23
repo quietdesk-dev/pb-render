@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.05,
+   0.7,
+   1.1
+  ],
+  "look": [
+   0,
+   0.6,
+   -1.5
+  ],
+  "fov": 47
+ },
+ "focus": 1.6575584454250778,
+ "points": {
+  "seatHip": [
+   773.1,
+   2212.8,
+   0.8797
+  ],
+  "seatHead": [
+   772.7,
+   1312.6,
+   0.8784
+  ],
+  "seatLHip": [
+   324.7,
+   2210.5,
+   0.88
+  ],
+  "seatLHead": [
+   319.6,
+   1312.6,
+   0.8787
+  ],
+  "seatRHip": [
+   1223.9,
+   2215.2,
+   0.8793
+  ],
+  "seatRHead": [
+   1228.2,
+   1312.6,
+   0.8781
+  ],
+  "standFeet": [
+   747.6,
+   3061.4,
+   0.8496
+  ],
+  "standChest": [
+   746.5,
+   1630.2,
+   0.8471
+  ],
+  "standHead": [
+   746.1,
+   1031.2,
+   0.846
+  ],
+  "lake": [
+   841.1,
+   1765.5,
+   0.9614
+  ],
+  "floor": [
+   747.6,
+   3061.4,
+   0.8496
+  ]
+ },
+ "ppm": {
+  "seatHip": 2026.5,
+  "seatHead": 2070,
+  "seatLHip": 2021.2,
+  "seatLHead": 2064.4,
+  "seatRHip": 2031.9,
+  "seatRHead": 2075.6,
+  "standFeet": 2520.6,
+  "standChest": 2607.9,
+  "standHead": 2644.9,
+  "lake": 648.4,
+  "floor": 2520.6
+ },
+ "quads": {},
+ "notes": "PARK bench from the front: sitting on the bench (seatHip, or seatLHip + seatRHip for two; legs in view), the lake + ducks + trees behind"
+}

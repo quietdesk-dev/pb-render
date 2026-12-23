@@ -1,0 +1,82 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   0.9,
+   1.95
+  ],
+  "look": [
+   0,
+   0.7,
+   -1.5
+  ],
+  "fov": 54
+ },
+ "focus": 2.2787057730211684,
+ "points": {
+  "standFeet": [
+   730.2,
+   2357.9,
+   0.9155
+  ],
+  "standChest": [
+   729,
+   1672.6,
+   0.9143
+  ],
+  "standHead": [
+   728.5,
+   1386.8,
+   0.9138
+  ],
+  "leftFeet": [
+   299,
+   2284.1,
+   0.9213
+  ],
+  "leftChest": [
+   292.2,
+   1645.2,
+   0.9202
+  ],
+  "leftHead": [
+   289.3,
+   1379.1,
+   0.9198
+  ],
+  "counterTop": [
+   800,
+   1575.1,
+   0.9392
+  ],
+  "cell": [
+   1527.5,
+   1490.9,
+   0.9499
+  ],
+  "floor": [
+   730.2,
+   2357.9,
+   0.9155
+  ]
+ },
+ "ppm": {
+  "standFeet": 1204.6,
+  "standChest": 1239.9,
+  "standHead": 1254.6,
+  "leftFeet": 1122.3,
+  "leftChest": 1152.8,
+  "leftHead": 1165.6,
+  "counterTop": 875.8,
+  "cell": 722.5,
+  "floor": 1204.6
+ },
+ "quads": {},
+ "notes": "POLICE STATION wide: a person in front of the desk (standFeet), badge + POLICE sign, a barred cell at the right"
+}
