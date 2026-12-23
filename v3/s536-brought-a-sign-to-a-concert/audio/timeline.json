@@ -1,0 +1,652 @@
+{
+ "s536_001": {
+  "start": 0.0,
+  "end": 3.535,
+  "onsets": [],
+  "text": "This girl held up a concert sign and lost her house. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "held",
+    0.551,
+    0.751
+   ],
+   [
+    "up",
+    0.776,
+    0.876
+   ],
+   [
+    "a",
+    0.901,
+    0.926
+   ],
+   [
+    "concert",
+    0.976,
+    1.376
+   ],
+   [
+    "sign",
+    1.451,
+    1.751
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "lost",
+    1.901,
+    2.126
+   ],
+   [
+    "her",
+    2.151,
+    2.226
+   ],
+   [
+    "house.",
+    2.276,
+    2.62
+   ],
+   [
+    "Here's",
+    2.901,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s536_002": {
+  "start": 3.535,
+  "end": 7.115,
+  "onsets": [],
+  "text": "She made it out of an old for sale sign from the neighbor's trash.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.901,
+    3.976
+   ],
+   [
+    "made",
+    4.026,
+    4.201
+   ],
+   [
+    "it",
+    4.226,
+    4.251
+   ],
+   [
+    "out",
+    4.351,
+    4.401
+   ],
+   [
+    "of",
+    4.451,
+    4.476
+   ],
+   [
+    "an",
+    4.526,
+    4.576
+   ],
+   [
+    "old",
+    4.651,
+    4.926
+   ],
+   [
+    "for",
+    4.976,
+    5.076
+   ],
+   [
+    "sale",
+    5.151,
+    5.426
+   ],
+   [
+    "sign",
+    5.501,
+    5.826
+   ],
+   [
+    "from",
+    5.876,
+    6.026
+   ],
+   [
+    "the",
+    6.026,
+    6.076
+   ],
+   [
+    "neighbor's",
+    6.126,
+    6.5
+   ],
+   [
+    "trash.",
+    6.576,
+    6.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s536_003": {
+  "start": 7.115,
+  "end": 10.415,
+  "onsets": [],
+  "text": "On the clean side, she writes, sing to me, and her address.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    7.401,
+    7.501
+   ],
+   [
+    "the",
+    7.501,
+    7.551
+   ],
+   [
+    "clean",
+    7.601,
+    7.876
+   ],
+   [
+    "side,",
+    7.951,
+    8.276
+   ],
+   [
+    "she",
+    8.351,
+    8.426
+   ],
+   [
+    "writes,",
+    8.476,
+    8.83
+   ],
+   [
+    "sing",
+    8.976,
+    9.176
+   ],
+   [
+    "to",
+    9.226,
+    9.251
+   ],
+   [
+    "me,",
+    9.351,
+    9.526
+   ],
+   [
+    "and",
+    9.601,
+    9.676
+   ],
+   [
+    "her",
+    9.701,
+    9.776
+   ],
+   [
+    "address.",
+    9.851,
+    10.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s536_004": {
+  "start": 10.415,
+  "end": 13.595,
+  "onsets": [],
+  "text": "Then the lights come on, and she's holding it backward.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    10.776,
+    10.926
+   ],
+   [
+    "the",
+    10.976,
+    11.026
+   ],
+   [
+    "lights",
+    11.076,
+    11.35
+   ],
+   [
+    "come",
+    11.401,
+    11.576
+   ],
+   [
+    "on,",
+    11.626,
+    11.851
+   ],
+   [
+    "and",
+    11.901,
+    11.976
+   ],
+   [
+    "she's",
+    12.026,
+    12.176
+   ],
+   [
+    "holding",
+    12.226,
+    12.551
+   ],
+   [
+    "it",
+    12.601,
+    12.676
+   ],
+   [
+    "backward.",
+    12.726,
+    13.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s536_005": {
+  "start": 13.595,
+  "end": 16.735,
+  "onsets": [],
+  "text": "The singer reads it, points at her, and yells, sold!",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.861,
+    13.936
+   ],
+   [
+    "singer",
+    14.011,
+    14.286
+   ],
+   [
+    "reads",
+    14.336,
+    14.586
+   ],
+   [
+    "it,",
+    14.636,
+    14.736
+   ],
+   [
+    "points",
+    14.811,
+    15.161
+   ],
+   [
+    "at",
+    15.236,
+    15.311
+   ],
+   [
+    "her,",
+    15.336,
+    15.461
+   ],
+   [
+    "and",
+    15.536,
+    15.611
+   ],
+   [
+    "yells,",
+    15.686,
+    16.061
+   ],
+   [
+    "sold!",
+    16.161,
+    16.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s536_006": {
+  "start": 16.735,
+  "end": 18.955,
+  "onsets": [],
+  "text": "She screams, because she thinks he likes her sign.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    16.861,
+    16.936
+   ],
+   [
+    "screams,",
+    17.011,
+    17.486
+   ],
+   [
+    "because",
+    17.536,
+    17.711
+   ],
+   [
+    "she",
+    17.761,
+    17.836
+   ],
+   [
+    "thinks",
+    17.886,
+    18.036
+   ],
+   [
+    "he",
+    18.061,
+    18.136
+   ],
+   [
+    "likes",
+    18.186,
+    18.411
+   ],
+   [
+    "her",
+    18.436,
+    18.511
+   ],
+   [
+    "sign.",
+    18.586,
+    18.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s536_007": {
+  "start": 18.955,
+  "end": 22.375,
+  "onsets": [],
+  "text": "On Monday, a man in a suit gives her mom a big check.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    19.361,
+    19.486
+   ],
+   [
+    "Monday,",
+    19.536,
+    19.861
+   ],
+   [
+    "a",
+    19.936,
+    19.986
+   ],
+   [
+    "man",
+    20.061,
+    20.286
+   ],
+   [
+    "in",
+    20.311,
+    20.361
+   ],
+   [
+    "a",
+    20.386,
+    20.436
+   ],
+   [
+    "suit",
+    20.536,
+    20.73
+   ],
+   [
+    "gives",
+    20.836,
+    21.011
+   ],
+   [
+    "her",
+    21.036,
+    21.136
+   ],
+   [
+    "mom",
+    21.211,
+    21.536
+   ],
+   [
+    "a",
+    21.586,
+    21.636
+   ],
+   [
+    "big",
+    21.686,
+    21.861
+   ],
+   [
+    "check.",
+    21.936,
+    22.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s536_008": {
+  "start": 22.375,
+  "end": 25.065,
+  "onsets": [],
+  "text": "By noon, they're living in a tent across the street.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    22.636,
+    22.786
+   ],
+   [
+    "noon,",
+    22.836,
+    23.161
+   ],
+   [
+    "they're",
+    23.236,
+    23.386
+   ],
+   [
+    "living",
+    23.436,
+    23.711
+   ],
+   [
+    "in",
+    23.736,
+    23.786
+   ],
+   [
+    "a",
+    23.811,
+    23.861
+   ],
+   [
+    "tent",
+    23.936,
+    24.161
+   ],
+   [
+    "across",
+    24.186,
+    24.486
+   ],
+   [
+    "the",
+    24.536,
+    24.586
+   ],
+   [
+    "street.",
+    24.636,
+    24.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s536_009": {
+  "start": 25.065,
+  "end": 28.14,
+  "onsets": [],
+  "text": "The singer has her room now, and he loves the bunk bed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.361,
+    25.436
+   ],
+   [
+    "singer",
+    25.511,
+    25.761
+   ],
+   [
+    "has",
+    25.811,
+    25.936
+   ],
+   [
+    "her",
+    25.961,
+    26.061
+   ],
+   [
+    "room",
+    26.136,
+    26.361
+   ],
+   [
+    "now,",
+    26.411,
+    26.686
+   ],
+   [
+    "and",
+    26.736,
+    26.811
+   ],
+   [
+    "he",
+    26.836,
+    26.936
+   ],
+   [
+    "loves",
+    27.011,
+    27.31
+   ],
+   [
+    "the",
+    27.361,
+    27.411
+   ],
+   [
+    "bunk",
+    27.461,
+    27.66
+   ],
+   [
+    "bed.",
+    27.736,
+    28.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

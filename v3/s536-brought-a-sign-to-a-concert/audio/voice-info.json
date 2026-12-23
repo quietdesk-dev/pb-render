@@ -1,0 +1,18 @@
+{
+ "stub": "s536-brought-a-sign-to-a-concert",
+ "mode": "plain",
+ "phonemes": 536,
+ "batches": [
+  [
+   254,
+   281
+  ]
+ ],
+ "take_s": 28.465,
+ "words": 103,
+ "words_per_s": 3.62,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.769,
+ "problems": []
+}
