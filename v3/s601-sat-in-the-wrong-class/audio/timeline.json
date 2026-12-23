@@ -1,0 +1,672 @@
+{
+ "s601_001": {
+  "start": 0.0,
+  "end": 3.835,
+  "onsets": [],
+  "text": "This guy sat in the wrong class and lost his own name. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "sat",
+    0.576,
+    0.776
+   ],
+   [
+    "in",
+    0.801,
+    0.876
+   ],
+   [
+    "the",
+    0.876,
+    0.926
+   ],
+   [
+    "wrong",
+    0.976,
+    1.251
+   ],
+   [
+    "class",
+    1.301,
+    1.651
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "lost",
+    1.801,
+    2.026
+   ],
+   [
+    "his",
+    2.051,
+    2.151
+   ],
+   [
+    "own",
+    2.201,
+    2.376
+   ],
+   [
+    "name.",
+    2.426,
+    2.71
+   ],
+   [
+    "Here's",
+    2.951,
+    3.151
+   ],
+   [
+    "what",
+    3.201,
+    3.326
+   ],
+   [
+    "happened.",
+    3.376,
+    3.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s601_002": {
+  "start": 3.835,
+  "end": 6.785,
+  "onsets": [],
+  "text": "The teacher calls out Kevin, and nobody answers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.126,
+    4.176
+   ],
+   [
+    "teacher",
+    4.226,
+    4.55
+   ],
+   [
+    "calls",
+    4.601,
+    4.851
+   ],
+   [
+    "out",
+    4.876,
+    5.01
+   ],
+   [
+    "Kevin,",
+    5.126,
+    5.426
+   ],
+   [
+    "and",
+    5.501,
+    5.576
+   ],
+   [
+    "nobody",
+    5.626,
+    6.001
+   ],
+   [
+    "answers.",
+    6.076,
+    6.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s601_003": {
+  "start": 6.785,
+  "end": 9.335,
+  "onsets": [],
+  "text": "He's too embarrassed to walk out, so he says, here.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    6.851,
+    7.0
+   ],
+   [
+    "too",
+    7.076,
+    7.226
+   ],
+   [
+    "embarrassed",
+    7.276,
+    7.726
+   ],
+   [
+    "to",
+    7.751,
+    7.826
+   ],
+   [
+    "walk",
+    7.876,
+    8.076
+   ],
+   [
+    "out,",
+    8.126,
+    8.326
+   ],
+   [
+    "so",
+    8.401,
+    8.501
+   ],
+   [
+    "he",
+    8.526,
+    8.601
+   ],
+   [
+    "says,",
+    8.676,
+    8.926
+   ],
+   [
+    "here.",
+    9.001,
+    9.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s601_004": {
+  "start": 9.335,
+  "end": 13.115,
+  "onsets": [],
+  "text": "Now he has Kevin's homework, Kevin's locker, and Kevin's lunch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    9.776,
+    10.001
+   ],
+   [
+    "he",
+    10.051,
+    10.126
+   ],
+   [
+    "has",
+    10.151,
+    10.3
+   ],
+   [
+    "Kevin's",
+    10.351,
+    10.701
+   ],
+   [
+    "homework,",
+    10.751,
+    11.16
+   ],
+   [
+    "Kevin's",
+    11.301,
+    11.651
+   ],
+   [
+    "locker,",
+    11.701,
+    12.101
+   ],
+   [
+    "and",
+    12.176,
+    12.251
+   ],
+   [
+    "Kevin's",
+    12.301,
+    12.651
+   ],
+   [
+    "lunch.",
+    12.726,
+    13.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s601_005": {
+  "start": 13.115,
+  "end": 17.415,
+  "onsets": [],
+  "text": "Kevin's on the wrestling team, so on Friday, he gets thrown around the gym.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Kevin's",
+    13.451,
+    13.826
+   ],
+   [
+    "on",
+    13.901,
+    14.001
+   ],
+   [
+    "the",
+    14.001,
+    14.051
+   ],
+   [
+    "wrestling",
+    14.101,
+    14.476
+   ],
+   [
+    "team,",
+    14.526,
+    14.851
+   ],
+   [
+    "so",
+    14.926,
+    15.026
+   ],
+   [
+    "on",
+    15.101,
+    15.201
+   ],
+   [
+    "Friday,",
+    15.276,
+    15.676
+   ],
+   [
+    "he",
+    15.751,
+    15.826
+   ],
+   [
+    "gets",
+    15.876,
+    16.101
+   ],
+   [
+    "thrown",
+    16.151,
+    16.401
+   ],
+   [
+    "around",
+    16.451,
+    16.726
+   ],
+   [
+    "the",
+    16.751,
+    16.801
+   ],
+   [
+    "gym.",
+    16.851,
+    17.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s601_006": {
+  "start": 17.415,
+  "end": 20.935,
+  "onsets": [],
+  "text": "He's not very good, but Kevin's grandma comes to every match.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    17.701,
+    17.826
+   ],
+   [
+    "not",
+    17.876,
+    18.026
+   ],
+   [
+    "very",
+    18.076,
+    18.301
+   ],
+   [
+    "good,",
+    18.376,
+    18.601
+   ],
+   [
+    "but",
+    18.651,
+    18.751
+   ],
+   [
+    "Kevin's",
+    18.826,
+    19.176
+   ],
+   [
+    "grandma",
+    19.226,
+    19.69
+   ],
+   [
+    "comes",
+    19.751,
+    20.0
+   ],
+   [
+    "to",
+    20.051,
+    20.126
+   ],
+   [
+    "every",
+    20.176,
+    20.426
+   ],
+   [
+    "match.",
+    20.476,
+    20.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s601_007": {
+  "start": 20.935,
+  "end": 24.805,
+  "onsets": [],
+  "text": "In May, Kevin wins student of the year, and he cries on stage.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    21.251,
+    21.326
+   ],
+   [
+    "May,",
+    21.376,
+    21.69
+   ],
+   [
+    "Kevin",
+    21.801,
+    22.101
+   ],
+   [
+    "wins",
+    22.176,
+    22.401
+   ],
+   [
+    "student",
+    22.451,
+    22.776
+   ],
+   [
+    "of",
+    22.801,
+    22.901
+   ],
+   [
+    "the",
+    22.901,
+    22.976
+   ],
+   [
+    "year,",
+    23.051,
+    23.326
+   ],
+   [
+    "and",
+    23.376,
+    23.451
+   ],
+   [
+    "he",
+    23.476,
+    23.551
+   ],
+   [
+    "cries",
+    23.626,
+    24.026
+   ],
+   [
+    "on",
+    24.101,
+    24.201
+   ],
+   [
+    "stage.",
+    24.276,
+    24.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s601_008": {
+  "start": 24.805,
+  "end": 28.465,
+  "onsets": [],
+  "text": "Then a tan guy with a suitcase walks in and says he's Kevin.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    25.201,
+    25.301
+   ],
+   [
+    "a",
+    25.326,
+    25.376
+   ],
+   [
+    "tan",
+    25.451,
+    25.751
+   ],
+   [
+    "guy",
+    25.826,
+    26.126
+   ],
+   [
+    "with",
+    26.176,
+    26.276
+   ],
+   [
+    "a",
+    26.301,
+    26.351
+   ],
+   [
+    "suitcase",
+    26.426,
+    26.926
+   ],
+   [
+    "walks",
+    27.001,
+    27.251
+   ],
+   [
+    "in",
+    27.326,
+    27.426
+   ],
+   [
+    "and",
+    27.451,
+    27.526
+   ],
+   [
+    "says",
+    27.601,
+    27.776
+   ],
+   [
+    "he's",
+    27.801,
+    27.95
+   ],
+   [
+    "Kevin.",
+    28.001,
+    28.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s601_009": {
+  "start": 28.465,
+  "end": 31.68,
+  "onsets": [],
+  "text": "The teacher shakes his head and puts him down as the new kid.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.801,
+    28.851
+   ],
+   [
+    "teacher",
+    28.901,
+    29.226
+   ],
+   [
+    "shakes",
+    29.301,
+    29.526
+   ],
+   [
+    "his",
+    29.551,
+    29.676
+   ],
+   [
+    "head",
+    29.726,
+    29.951
+   ],
+   [
+    "and",
+    29.976,
+    30.051
+   ],
+   [
+    "puts",
+    30.101,
+    30.251
+   ],
+   [
+    "him",
+    30.276,
+    30.401
+   ],
+   [
+    "down",
+    30.451,
+    30.751
+   ],
+   [
+    "as",
+    30.801,
+    30.901
+   ],
+   [
+    "the",
+    30.951,
+    31.001
+   ],
+   [
+    "new",
+    31.051,
+    31.19
+   ],
+   [
+    "kid.",
+    31.276,
+    31.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

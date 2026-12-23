@@ -23,7 +23,7 @@ const SM = {}; const smooth = (id, m) => { if (SM[id]) return SM[id]; const a = 
   const b = a.map((_, i) => [0, 1].map((j) => med([-3, -2, -1, 0, 1, 2, 3].map((q) => at(i + q)[j])))), bt = (i) => m.loop ? b[((i % n) + n) % n] : b[max(0, min(n - 1, i))], W = [1, 3, 5, 6, 5, 3, 1];
   return (SM[id] = b.map((_, i) => [0, 1].map((j) => W.reduce((t, w, q) => t + w * bt(i + q - 3)[j], 0) / 24 * (front && j === 0 ? 0 : 1)))); };
 function process(im, id, k, m, C, sprite) {
-  const key = `${id}:${k}:${C._handOnly ? 1 : 0}:${C.top}:${C.skin}:${sprite ? 1 : 0}${C._flat ? ':flat' + C._nw : ''}${C._hold ? ':' + C._hold.key + ':' + C._hold.sides : ''}`; if (BODY[key]) return BODY[key];
+  const key = `${id}:${k}:${C._handOnly ? 1 : 0}:${C.top}:${C.skin}:${sprite ? 1 : 0}${C.dress ? ':' + C.dress.id : ''}${C._flat ? ':flat' + C._nw : ''}${C._hold ? ':' + C._hold.key + ':' + C._hold.sides : ''}`; if (BODY[key]) return BODY[key];
   if (m.region && C._flat) { const ks = Object.keys(BODY); if (ks.length > 14) delete BODY[ks[0]]; return (BODY[key] = body13(im, id, k, m, C, sprite, RAWO)); }
   const w = im.naturalWidth, h = im.naturalHeight, cv = new OffscreenCanvas(w, h), g = cv.getContext('2d', { willReadFrequently: true }); RAWO.call(g, im, 0, 0);
   const D = g.getImageData(0, 0, w, h), d = D.data, fr = m.frames[k], [cx, cy, r] = fr._head0 || fr.head, M = m.pxPerM, doc = DOC(id), ff = FF(id), hands = Object.entries(fr.hands || {}).filter((e) => e[1]);
