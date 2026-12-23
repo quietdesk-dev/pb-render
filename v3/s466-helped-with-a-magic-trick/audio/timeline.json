@@ -1,0 +1,662 @@
+{
+ "s466_001": {
+  "start": 0.0,
+  "end": 4.315,
+  "onsets": [],
+  "text": "This girl helped with a magic trick and really disappeared. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "helped",
+    0.551,
+    0.826
+   ],
+   [
+    "with",
+    0.851,
+    0.951
+   ],
+   [
+    "a",
+    0.976,
+    1.026
+   ],
+   [
+    "magic",
+    1.101,
+    1.501
+   ],
+   [
+    "trick",
+    1.576,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "really",
+    2.051,
+    2.326
+   ],
+   [
+    "disappeared.",
+    2.376,
+    2.98
+   ],
+   [
+    "Here's",
+    3.326,
+    3.551
+   ],
+   [
+    "what",
+    3.601,
+    3.726
+   ],
+   [
+    "happened.",
+    3.776,
+    4.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s466_002": {
+  "start": 4.315,
+  "end": 7.835,
+  "onsets": [],
+  "text": "At the school show, the magician asks for someone from the crowd.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.651,
+    4.726
+   ],
+   [
+    "the",
+    4.751,
+    4.801
+   ],
+   [
+    "school",
+    4.851,
+    5.126
+   ],
+   [
+    "show,",
+    5.226,
+    5.526
+   ],
+   [
+    "the",
+    5.576,
+    5.626
+   ],
+   [
+    "magician",
+    5.676,
+    6.201
+   ],
+   [
+    "asks",
+    6.276,
+    6.601
+   ],
+   [
+    "for",
+    6.651,
+    6.751
+   ],
+   [
+    "someone",
+    6.826,
+    7.101
+   ],
+   [
+    "from",
+    7.151,
+    7.301
+   ],
+   [
+    "the",
+    7.301,
+    7.351
+   ],
+   [
+    "crowd.",
+    7.401,
+    7.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s466_003": {
+  "start": 7.835,
+  "end": 10.345,
+  "onsets": [],
+  "text": "She climbs in his box, and he shuts the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    8.226,
+    8.301
+   ],
+   [
+    "climbs",
+    8.351,
+    8.701
+   ],
+   [
+    "in",
+    8.726,
+    8.776
+   ],
+   [
+    "his",
+    8.801,
+    8.926
+   ],
+   [
+    "box,",
+    9.001,
+    9.351
+   ],
+   [
+    "and",
+    9.401,
+    9.476
+   ],
+   [
+    "he",
+    9.501,
+    9.576
+   ],
+   [
+    "shuts",
+    9.651,
+    9.901
+   ],
+   [
+    "the",
+    9.951,
+    10.001
+   ],
+   [
+    "door.",
+    10.051,
+    10.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s466_004": {
+  "start": 10.345,
+  "end": 14.175,
+  "onsets": [],
+  "text": "There's a trapdoor in the floor, so she drops into the room below.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    10.726,
+    10.876
+   ],
+   [
+    "a",
+    10.876,
+    11.001
+   ],
+   [
+    "trapdoor",
+    11.001,
+    11.526
+   ],
+   [
+    "in",
+    11.551,
+    11.626
+   ],
+   [
+    "the",
+    11.626,
+    11.676
+   ],
+   [
+    "floor,",
+    11.751,
+    12.051
+   ],
+   [
+    "so",
+    12.126,
+    12.226
+   ],
+   [
+    "she",
+    12.276,
+    12.351
+   ],
+   [
+    "drops",
+    12.401,
+    12.751
+   ],
+   [
+    "into",
+    12.776,
+    12.926
+   ],
+   [
+    "the",
+    12.951,
+    13.001
+   ],
+   [
+    "room",
+    13.051,
+    13.251
+   ],
+   [
+    "below.",
+    13.301,
+    13.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s466_005": {
+  "start": 14.175,
+  "end": 17.925,
+  "onsets": [],
+  "text": "She's supposed to come right back up, but the door down there is stuck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    14.479,
+    14.579
+   ],
+   [
+    "supposed",
+    14.629,
+    15.004
+   ],
+   [
+    "to",
+    15.029,
+    15.079
+   ],
+   [
+    "come",
+    15.129,
+    15.304
+   ],
+   [
+    "right",
+    15.354,
+    15.529
+   ],
+   [
+    "back",
+    15.579,
+    15.804
+   ],
+   [
+    "up,",
+    15.829,
+    15.94
+   ],
+   [
+    "but",
+    16.029,
+    16.129
+   ],
+   [
+    "the",
+    16.154,
+    16.229
+   ],
+   [
+    "door",
+    16.304,
+    16.554
+   ],
+   [
+    "down",
+    16.604,
+    16.854
+   ],
+   [
+    "there",
+    16.904,
+    17.079
+   ],
+   [
+    "is",
+    17.129,
+    17.204
+   ],
+   [
+    "stuck.",
+    17.279,
+    17.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s466_006": {
+  "start": 17.925,
+  "end": 22.005,
+  "onsets": [],
+  "text": "The magician says the magic word, opens the box, and it's still empty.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.079,
+    18.129
+   ],
+   [
+    "magician",
+    18.179,
+    18.679
+   ],
+   [
+    "says",
+    18.754,
+    18.954
+   ],
+   [
+    "the",
+    19.004,
+    19.079
+   ],
+   [
+    "magic",
+    19.154,
+    19.529
+   ],
+   [
+    "word,",
+    19.579,
+    19.904
+   ],
+   [
+    "opens",
+    19.979,
+    20.354
+   ],
+   [
+    "the",
+    20.404,
+    20.479
+   ],
+   [
+    "box,",
+    20.554,
+    20.954
+   ],
+   [
+    "and",
+    21.029,
+    21.104
+   ],
+   [
+    "it's",
+    21.129,
+    21.229
+   ],
+   [
+    "still",
+    21.279,
+    21.5
+   ],
+   [
+    "empty.",
+    21.579,
+    21.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s466_007": {
+  "start": 22.005,
+  "end": 25.195,
+  "onsets": [],
+  "text": "He tries it four more times, and people stop clapping.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.354,
+    22.429
+   ],
+   [
+    "tries",
+    22.479,
+    22.754
+   ],
+   [
+    "it",
+    22.779,
+    22.879
+   ],
+   [
+    "four",
+    22.954,
+    23.179
+   ],
+   [
+    "more",
+    23.229,
+    23.42
+   ],
+   [
+    "times,",
+    23.479,
+    23.904
+   ],
+   [
+    "and",
+    23.954,
+    24.029
+   ],
+   [
+    "people",
+    24.079,
+    24.404
+   ],
+   [
+    "stop",
+    24.454,
+    24.72
+   ],
+   [
+    "clapping.",
+    24.779,
+    25.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s466_008": {
+  "start": 25.195,
+  "end": 27.905,
+  "onsets": [],
+  "text": "They search the curtains, the piano, and his hat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    25.529,
+    25.629
+   ],
+   [
+    "search",
+    25.704,
+    25.954
+   ],
+   [
+    "the",
+    26.004,
+    26.054
+   ],
+   [
+    "curtains,",
+    26.104,
+    26.629
+   ],
+   [
+    "the",
+    26.704,
+    26.754
+   ],
+   [
+    "piano,",
+    26.804,
+    27.304
+   ],
+   [
+    "and",
+    27.354,
+    27.429
+   ],
+   [
+    "his",
+    27.454,
+    27.579
+   ],
+   [
+    "hat.",
+    27.629,
+    27.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s466_009": {
+  "start": 27.905,
+  "end": 30.84,
+  "onsets": [],
+  "text": "When they find her, she's losing at cards to the rabbit.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    28.279,
+    28.379
+   ],
+   [
+    "they",
+    28.404,
+    28.504
+   ],
+   [
+    "find",
+    28.579,
+    28.879
+   ],
+   [
+    "her,",
+    28.904,
+    29.029
+   ],
+   [
+    "she's",
+    29.104,
+    29.254
+   ],
+   [
+    "losing",
+    29.329,
+    29.654
+   ],
+   [
+    "at",
+    29.704,
+    29.754
+   ],
+   [
+    "cards",
+    29.804,
+    30.179
+   ],
+   [
+    "to",
+    30.229,
+    30.279
+   ],
+   [
+    "the",
+    30.304,
+    30.354
+   ],
+   [
+    "rabbit.",
+    30.404,
+    30.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
