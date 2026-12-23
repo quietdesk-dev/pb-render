@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1192_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy listened to his coach and got chased by the police. Here's why.",
+  "file": "audio/s1192_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1192_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his first game, and he doesn't know the rules.",
+  "file": "audio/s1192_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1192_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's standing on first, and the coach yells, steal second.",
+  "file": "audio/s1192_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1192_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he pulls it out of the ground and runs.",
+  "file": "audio/s1192_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1192_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes out of the park and gets on a bus.",
+  "file": "audio/s1192_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1192_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bus driver asks what that is, and he says it's second.",
+  "file": "audio/s1192_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1192_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Both teams are running behind the bus, and so is a cop.",
+  "file": "audio/s1192_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1192_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They stop the bus, and the coach yells that he's safe.",
+  "file": "audio/s1192_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1192_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the next game, second base is locked up with a bike chain.",
+  "file": "audio/s1192_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

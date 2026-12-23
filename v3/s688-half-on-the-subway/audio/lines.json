@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s688_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ran for the subway, and half of him got in. Here's what happened.",
+  "file": "audio/s688_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s688_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's late for a date, and the doors are closing.",
+  "file": "audio/s688_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s688_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps, and he makes it, but his backpack doesn't.",
+  "file": "audio/s688_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s688_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The train starts, and he can't move one inch.",
+  "file": "audio/s688_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s688_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's fine, because the doors open at the next stop, on the other side.",
+  "file": "audio/s688_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s688_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They open on the wrong side for seven stops.",
+  "file": "audio/s688_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s688_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His date gets on at stop five.",
+  "file": "audio/s688_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s688_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They have dinner like that, and she holds his soda.",
+  "file": "audio/s688_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s688_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the last stop, a seagull is sitting on his backpack, finishing his lunch.",
+  "file": "audio/s688_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

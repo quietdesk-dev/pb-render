@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1143_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy napped in his car and woke up in the air. Here's what happened.",
+  "file": "audio/s1143_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1143_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's early for work, so he lies down in the back under his coat.",
+  "file": "audio/s1143_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1143_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's in a bad parking spot, and a tow truck doesn't look under coats.",
+  "file": "audio/s1143_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1143_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The yard's got two rows, one to keep and one to crush.",
+  "file": "audio/s1143_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1143_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver isn't good with arrows.",
+  "file": "audio/s1143_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1143_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A magnet comes down, and the whole car goes up.",
+  "file": "audio/s1143_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1143_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He honks, he screams, and the crane man takes off his headphones.",
+  "file": "audio/s1143_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1143_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They let him out, and then the car goes in by mistake.",
+  "file": "audio/s1143_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1143_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes the bus to work with his car on his lap.",
+  "file": "audio/s1143_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

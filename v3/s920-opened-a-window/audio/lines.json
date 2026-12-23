@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s920_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy opened a window and destroyed his dad's car. Here's why.",
+  "file": "audio/s920_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s920_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a hundred degrees, and the air conditioner is sitting in his window.",
+  "file": "audio/s920_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s920_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's too loud, so he wants some fresh air instead.",
+  "file": "audio/s920_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s920_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pushes the window up.",
+  "file": "audio/s920_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s920_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That window was the only thing holding it.",
+  "file": "audio/s920_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s920_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's three floors down, and his dad just washed the car.",
+  "file": "audio/s920_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s920_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad's standing there with the sponge when it goes through the roof.",
+  "file": "audio/s920_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s920_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody says anything for a while. The sponge drips.",
+  "file": "audio/s920_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s920_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad drives to work with the air conditioner sticking out of the roof.",
+  "file": "audio/s920_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

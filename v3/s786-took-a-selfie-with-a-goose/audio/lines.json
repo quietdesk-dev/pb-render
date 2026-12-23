@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s786_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a goose selfie and ran for his life. Here's what happened.",
+  "file": "audio/s786_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s786_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The goose doesn't move, so he goes closer.",
+  "file": "audio/s786_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s786_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's sitting on six eggs, and he's standing on her grass.",
+  "file": "audio/s786_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s786_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Geese guard their nests, so she hisses, and he laughs.",
+  "file": "audio/s786_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s786_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she opens her wings, and she's as wide as a couch.",
+  "file": "audio/s786_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s786_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She chases him around the pond, up a slide, and over a picnic.",
+  "file": "audio/s786_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s786_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He throws his phone at her, and she steps on it.",
+  "file": "audio/s786_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s786_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps in a trash can and shuts the lid.",
+  "file": "audio/s786_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s786_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The last photo on his phone is the goose, up close, eyes shut.",
+  "file": "audio/s786_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s953_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy talked too loud at the movies and got chased home. Here's why.",
+  "file": "audio/s953_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s953_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's walking out of a superhero movie with his friend, and he loves it.",
+  "file": "audio/s953_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s953_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, I can't believe the bad guy was his mom.",
+  "file": "audio/s953_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s953_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lobby's full of people waiting for the next show.",
+  "file": "audio/s953_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s953_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody drops a soda, and it's the only sound.",
+  "file": "audio/s953_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s953_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then they all put down their popcorn.",
+  "file": "audio/s953_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s953_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes over a fence, through a yard, and into the bushes.",
+  "file": "audio/s953_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s953_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes him three hours to go four blocks, but he gets home.",
+  "file": "audio/s953_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s953_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His grandma's on the couch in a cape, and she's got tickets for tomorrow.",
+  "file": "audio/s953_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

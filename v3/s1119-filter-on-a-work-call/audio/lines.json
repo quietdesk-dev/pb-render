@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1119_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl joined a meeting, and nobody saw a person. Here's why.",
+  "file": "audio/s1119_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1119_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her little cousin had the laptop last, and he found the filters.",
+  "file": "audio/s1119_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1119_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the most serious meeting of the year, and she's got the sad news.",
+  "file": "audio/s1119_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1119_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She turns on the camera, and there's a potato with her eyes.",
+  "file": "audio/s1119_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1119_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She clicks everything, and now it has a hat.",
+  "file": "audio/s1119_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1119_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her boss says, please go on, so she does.",
+  "file": "audio/s1119_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1119_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The potato says, we lost a lot of money, and it starts to cry.",
+  "file": "audio/s1119_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1119_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody laughs, until somebody's dog walks by and barks at it.",
+  "file": "audio/s1119_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1119_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the next meeting, her boss is a carrot.",
+  "file": "audio/s1119_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1121_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl got a fake tattoo, and it came alive. Here's why.",
+  "file": "audio/s1121_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1121_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The man says it washes off in a week, and he's gone by lunch.",
+  "file": "audio/s1121_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1121_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's called black henna, and it can have hair dye in it.",
+  "file": "audio/s1121_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1121_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That can hurt your skin, and three days later, it itches.",
+  "file": "audio/s1121_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1121_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The black comes off, but the dolphin gets bigger.",
+  "file": "audio/s1121_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1121_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's got a nose now, and you can feel its tail.",
+  "file": "audio/s1121_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1121_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor gives her cream and covers it up.",
+  "file": "audio/s1121_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1121_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes down, but there's still a pale dolphin there.",
+  "file": "audio/s1121_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1121_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When she bends her elbow, it swims, and a kid throws it a fish.",
+  "file": "audio/s1121_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s660_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy filmed himself sleeping and ran out of the house. Here's why.",
+  "file": "audio/s660_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s660_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every morning, his chair's in a different spot.",
+  "file": "audio/s660_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s660_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lives alone, so he sets up his phone and goes to sleep.",
+  "file": "audio/s660_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s660_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At three in the morning, somebody on the video stands up.",
+  "file": "audio/s660_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s660_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's him. His eyes are open.",
+  "file": "audio/s660_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s660_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He folds the blanket, turns the chair, and stares at the bed.",
+  "file": "audio/s660_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s660_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Sleepwalkers can do that, and in the morning they almost never remember it.",
+  "file": "audio/s660_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s660_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs outside. The next night, he ties a bell to his foot.",
+  "file": "audio/s660_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s660_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the new video, he takes the bell off and winks at the camera.",
+  "file": "audio/s660_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

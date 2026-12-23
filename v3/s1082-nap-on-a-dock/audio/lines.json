@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1082_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a nap on a dock and couldn't get up. Here's why.",
+  "file": "audio/s1082_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1082_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wood's warm, the sun's out, and she closes her eyes.",
+  "file": "audio/s1082_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1082_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Something wet lies down next to her, and she thinks it's her friend.",
+  "file": "audio/s1082_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1082_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then something lies down on her legs.",
+  "file": "audio/s1082_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1082_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She opens one eye, and there are twenty sea lions.",
+  "file": "audio/s1082_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1082_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They love docks, because it's warm and flat, and no shark can get them there.",
+  "file": "audio/s1082_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1082_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friends come to help, and all twenty bark at them.",
+  "file": "audio/s1082_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1082_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she waits, and one puts its head on her like a pillow.",
+  "file": "audio/s1082_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1082_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When the tourists come, she's still in the pile, catching a fish.",
+  "file": "audio/s1082_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

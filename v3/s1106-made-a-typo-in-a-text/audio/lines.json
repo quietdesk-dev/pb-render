@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1106_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy made a typo and had to hide a horse. Here's why.",
+  "file": "audio/s1106_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1106_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants a beach house for the weekend, but he types horse.",
+  "file": "audio/s1106_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1106_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The man says, sure, do you want the big one?",
+  "file": "audio/s1106_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1106_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says yes, because there are six of them.",
+  "file": "audio/s1106_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1106_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An hour later, a trailer backs up to his door.",
+  "file": "audio/s1106_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1106_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom's home in ten minutes.",
+  "file": "audio/s1106_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1106_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sits down, and she asks when they got the big lamp.",
+  "file": "audio/s1106_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1106_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the lamp sneezes on her.",
+  "file": "audio/s1106_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1106_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friends come for the beach weekend, and the horse has the big bedroom.",
+  "file": "audio/s1106_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

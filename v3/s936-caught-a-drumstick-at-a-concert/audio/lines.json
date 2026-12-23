@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s936_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy caught a drumstick and had to finish the whole concert. Here's what happened.",
+  "file": "audio/s936_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s936_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The drummer throws it as hard as he can, and he goes with it.",
+  "file": "audio/s936_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s936_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He rolls off the back of the stage and into the snack stand.",
+  "file": "audio/s936_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s936_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The band turns around, and there's nobody at the drums.",
+  "file": "audio/s936_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s936_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The singer sees a guy with a drumstick, and that's good enough.",
+  "file": "audio/s936_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s936_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's never played anything but a spoon.",
+  "file": "audio/s936_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s936_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hits everything once, very hard, and forty thousand people go quiet.",
+  "file": "audio/s936_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s936_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he does it again, and they all start to jump.",
+  "file": "audio/s936_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s936_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The drummer's in his seat now, and he's finishing his nachos.",
+  "file": "audio/s936_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

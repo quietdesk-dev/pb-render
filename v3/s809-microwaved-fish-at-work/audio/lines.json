@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s809_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy microwaved some fish, and his whole building ran outside. Here's why.",
+  "file": "audio/s809_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s809_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's last night's salmon, and he gives it three minutes.",
+  "file": "audio/s809_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s809_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At minute one, somebody asks who died.",
+  "file": "audio/s809_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s809_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The microwave is right under the vent, and the vent goes to every floor.",
+  "file": "audio/s809_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s809_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the top floor, the boss is about to sign the biggest deal ever.",
+  "file": "audio/s809_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s809_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The client smells it, puts his pen down, and leaves.",
+  "file": "audio/s809_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s809_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then somebody pulls the fire alarm, just to get some air.",
+  "file": "audio/s809_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s809_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's the last one out, and he's still chewing.",
+  "file": "audio/s809_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s809_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His new office is in the parking lot, with a lamp and a plant.",
+  "file": "audio/s809_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

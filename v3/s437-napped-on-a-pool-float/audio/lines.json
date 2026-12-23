@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s437_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl napped on a pool float and woke up lost. Here's why.",
+  "file": "audio/s437_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s437_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She brings a giant pink flamingo to the beach.",
+  "file": "audio/s437_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s437_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The water's only up to her ankles, so she closes her eyes.",
+  "file": "audio/s437_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s437_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But the wind blows away from the beach, and the flamingo works like a sail.",
+  "file": "audio/s437_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s437_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two hours later, she wakes up, and there's no beach.",
+  "file": "audio/s437_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s437_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She yells, she waves, and she paddles with her flip-flops.",
+  "file": "audio/s437_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s437_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A seagull lands on the flamingo's head and stares at her.",
+  "file": "audio/s437_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s437_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At sunset, a fishing boat spots something pink and pulls her in.",
+  "file": "audio/s437_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s437_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The captain hangs the flamingo on his wall, next to his biggest fish.",
+  "file": "audio/s437_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

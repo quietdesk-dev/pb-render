@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1042_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl hit a home run and flooded her own living room. Here's what happened.",
+  "file": "audio/s1042_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1042_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's missed every ball since she was six.",
+  "file": "audio/s1042_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1042_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This one's perfect, and it goes right at the house.",
+  "file": "audio/s1042_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1042_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes through the window, and then it goes through the fish tank.",
+  "file": "audio/s1042_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1042_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Out comes the water, the little rocks, and a plastic castle.",
+  "file": "audio/s1042_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1042_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad's asleep on the rug, and he wakes up swimming.",
+  "file": "audio/s1042_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1042_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She runs around with a cup, and she catches the goldfish.",
+  "file": "audio/s1042_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1042_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It has no tank now, so it sleeps in the coffee pot.",
+  "file": "audio/s1042_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1042_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, dad's holding the pot, and the goldfish is looking at him.",
+  "file": "audio/s1042_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

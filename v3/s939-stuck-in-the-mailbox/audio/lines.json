@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s939_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy mailed a letter and got stuck outside all night. Here's why.",
+  "file": "audio/s939_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s939_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a love letter, and it's eleven pages.",
+  "file": "audio/s939_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s939_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drops it in, and one second later, he wants it back.",
+  "file": "audio/s939_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s939_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he puts his arm in, all the way up to the shoulder.",
+  "file": "audio/s939_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s939_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets the letter, but his fist won't fit back out.",
+  "file": "audio/s939_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s939_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He could let go of it, and he won't.",
+  "file": "audio/s939_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s939_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It starts to rain, and then his crush walks by with her umbrella.",
+  "file": "audio/s939_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s939_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sits down next to him, and she asks who it's for.",
+  "file": "audio/s939_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s939_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, the mailman opens it up and fixes his spelling.",
+  "file": "audio/s939_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

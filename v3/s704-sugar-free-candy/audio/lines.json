@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s704_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl ate sugar-free candy and destroyed the school play. Here's why.",
+  "file": "audio/s704_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s704_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's playing a tree, and she's got nothing to do until the end.",
+  "file": "audio/s704_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s704_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's sugar-free, so she thinks she can eat the whole bag.",
+  "file": "audio/s704_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s704_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But the fake sugar can't get out of your gut, and it pulls water in.",
+  "file": "audio/s704_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s704_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The prince starts to sing, and her stomach sings louder.",
+  "file": "audio/s704_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s704_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her costume has forty buttons, and they're all in the back.",
+  "file": "audio/s704_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s704_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she runs right through the castle, and it falls on the king.",
+  "file": "audio/s704_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s704_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole school watches a tree run down the hall.",
+  "file": "audio/s704_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s704_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the end, the costume takes a bow without her.",
+  "file": "audio/s704_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

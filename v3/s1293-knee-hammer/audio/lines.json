@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1293_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went for a checkup and knocked out his doctor. Here's why.",
+  "file": "audio/s1293_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1293_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got a game at four, so he's already got his cleats on.",
+  "file": "audio/s1293_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1293_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor sits on a stool with wheels and takes out a tiny hammer.",
+  "file": "audio/s1293_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1293_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When it taps your knee, your leg kicks before your brain knows.",
+  "file": "audio/s1293_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1293_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His brain finds out when everybody else does.",
+  "file": "audio/s1293_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1293_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor rolls out the door and down the hall.",
+  "file": "audio/s1293_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1293_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hits the candy machine, and he's out, and so is a candy bar.",
+  "file": "audio/s1293_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1293_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next patient walks in, looks at the floor, and walks back out.",
+  "file": "audio/s1293_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1293_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor wakes up and writes down, knees, very good.",
+  "file": "audio/s1293_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

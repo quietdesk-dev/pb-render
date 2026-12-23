@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1313_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy used a gas station bathroom and got hunted down. Here's why.",
+  "file": "audio/s1313_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1313_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The key's tied to a giant hubcap, so nobody can walk off with it.",
+  "file": "audio/s1313_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1313_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He uses the bathroom, he washes his hands, and he walks off with it.",
+  "file": "audio/s1313_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1313_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the only key they've got.",
+  "file": "audio/s1313_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1313_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A mile later, there's a truck behind him, honking and flashing.",
+  "file": "audio/s1313_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1313_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He thinks the man's crazy, so he goes faster.",
+  "file": "audio/s1313_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1313_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go through two towns and somebody's garden.",
+  "file": "audio/s1313_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1313_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he runs out of gas, and the man runs out of his truck.",
+  "file": "audio/s1313_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1313_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind the gas station, nine people are hopping in a line.",
+  "file": "audio/s1313_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

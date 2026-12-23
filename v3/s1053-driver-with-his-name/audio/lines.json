@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1053_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took a free ride and ended up fighting. Here's why.",
+  "file": "audio/s1053_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1053_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the airport, a man's holding a sign, and it says Johnson.",
+  "file": "audio/s1053_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1053_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His name is Johnson, and there are two million of them.",
+  "file": "audio/s1053_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1053_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a very nice car, and there's a banana in it.",
+  "file": "audio/s1053_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1053_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They give him a robe, and he thinks it's a spa.",
+  "file": "audio/s1053_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1053_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody ties gloves on his hands and pushes him through a curtain.",
+  "file": "audio/s1053_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1053_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A bell rings, and a man the size of a fridge walks over.",
+  "file": "audio/s1053_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1053_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He asks for a foot rub, and the giant throws him into row six.",
+  "file": "audio/s1053_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1053_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The other Johnson's at the spa, crying, because it's so nice.",
+  "file": "audio/s1053_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

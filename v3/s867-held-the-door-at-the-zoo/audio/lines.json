@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s867_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl held a door open at the zoo, and everybody left. Here's what happened.",
+  "file": "audio/s867_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s867_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's polite, and she hears somebody walking behind her.",
+  "file": "audio/s867_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s867_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She holds the door without looking.",
+  "file": "audio/s867_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s867_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a penguin.",
+  "file": "audio/s867_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s867_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it's another one, and then it's sixty of them.",
+  "file": "audio/s867_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s867_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go past the ticket booth, out the gate, and down Main Street.",
+  "file": "audio/s867_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s867_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They wait at the red light, and they cross on green.",
+  "file": "audio/s867_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s867_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They find fifty-nine of them looking in the window of a suit store.",
+  "file": "audio/s867_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s867_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They find the last one at the grocery store, in the frozen fish.",
+  "file": "audio/s867_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

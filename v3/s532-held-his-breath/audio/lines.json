@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s532_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy held his breath underwater and didn't come back up. Here's why.",
+  "file": "audio/s532_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s532_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants to swim the whole pool underwater, there and back.",
+  "file": "audio/s532_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s532_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First he breathes in and out, really fast, over and over.",
+  "file": "audio/s532_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s532_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his body can't warn him when he's out of air.",
+  "file": "audio/s532_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s532_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he feels great, right until everything goes black.",
+  "file": "audio/s532_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s532_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friends see him on the bottom, and they think he's playing.",
+  "file": "audio/s532_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s532_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lifeguard doesn't, and she's in the water before her hat lands.",
+  "file": "audio/s532_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s532_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He coughs, he opens his eyes, and he asks if he won.",
+  "file": "audio/s532_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s532_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, his mom sits next to the bathtub, wearing a whistle.",
+  "file": "audio/s532_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

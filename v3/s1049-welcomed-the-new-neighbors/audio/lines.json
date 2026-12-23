@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1049_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl baked cookies for her new neighbors and got arrested. Here's why.",
+  "file": "audio/s1049_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1049_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a truck outside, and two guys are carrying a TV.",
+  "file": "audio/s1049_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1049_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She thinks, new neighbors, so she makes chocolate chip.",
+  "file": "audio/s1049_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1049_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're out of breath, and they're really happy to see cookies.",
+  "file": "audio/s1049_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1049_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The couch is heavy, so she takes one end.",
+  "file": "audio/s1049_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1049_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She even goes back for the lamp, because they forgot it.",
+  "file": "audio/s1049_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1049_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a car pulls up, and it's the people who live there.",
+  "file": "audio/s1049_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1049_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cops ask who's in charge, and both guys point at her.",
+  "file": "audio/s1049_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1049_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the trial, the burglars ask her for the recipe.",
+  "file": "audio/s1049_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

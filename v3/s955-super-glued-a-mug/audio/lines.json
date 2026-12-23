@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s955_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy fixed a mug and wore it for a week. Here's why.",
+  "file": "audio/s955_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s955_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his mom's favorite, so he puts super glue on the handle.",
+  "file": "audio/s955_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s955_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He holds it tight and counts to sixty.",
+  "file": "audio/s955_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s955_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Super glue sets when it touches water, and skin's always a little wet.",
+  "file": "audio/s955_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s955_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The mug's fixed. It's also part of his hand.",
+  "file": "audio/s955_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s955_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Don't pull, says the label, so he doesn't.",
+  "file": "audio/s955_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s955_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sleeps with it. He takes a test with it. He plays goalie with it.",
+  "file": "audio/s955_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s955_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Warm soapy water lets it go, very slowly, one finger at a time.",
+  "file": "audio/s955_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s955_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the school dance, his date holds the mug.",
+  "file": "audio/s955_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

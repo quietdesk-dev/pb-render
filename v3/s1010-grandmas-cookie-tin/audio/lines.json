@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1010_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy reached for a cookie and needed stitches. Here's why.",
+  "file": "audio/s1010_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1010_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's at his grandma's, and there's a round blue cookie tin on the shelf.",
+  "file": "audio/s1010_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1010_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's smelled cookies all day, so he sticks his whole hand in.",
+  "file": "audio/s1010_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1010_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are no cookies in there. There never were.",
+  "file": "audio/s1010_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1010_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's needles, pins, and a giant pair of scissors.",
+  "file": "audio/s1010_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1010_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells, the tin flies, and two hundred pins land on the floor.",
+  "file": "audio/s1010_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1010_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's not wearing shoes.",
+  "file": "audio/s1010_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1010_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets six stitches in his hand and a bandage on each foot.",
+  "file": "audio/s1010_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1010_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma keeps her cookies in the sewing box.",
+  "file": "audio/s1010_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

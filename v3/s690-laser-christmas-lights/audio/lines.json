@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s690_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy plugged in his Christmas lights, and the airport called. Here's why.",
+  "file": "audio/s690_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s690_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He buys a laser that puts green dots all over the house.",
+  "file": "audio/s690_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s690_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It looks amazing. He goes to bed.",
+  "file": "audio/s690_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s690_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At two, the wind tips it over, and it points at the sky.",
+  "file": "audio/s690_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s690_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A beam like that can reach a plane and light up the cockpit.",
+  "file": "audio/s690_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s690_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A pilot blinks, grabs his radio, and asks who's down there.",
+  "file": "audio/s690_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s690_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy's phone rings, and a calm man says, look outside.",
+  "file": "audio/s690_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s690_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a helicopter over his yard, covered in green dots.",
+  "file": "audio/s690_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s690_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Christmas Eve, the pilot's at his door with a fruitcake and dark sunglasses.",
+  "file": "audio/s690_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

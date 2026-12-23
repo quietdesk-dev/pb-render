@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1243_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy chewed gum on a roller coaster and almost died. Here's why.",
+  "file": "audio/s1243_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1243_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's scared, so he chews really slowly to look cool.",
+  "file": "audio/s1243_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1243_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the top of the hill, he takes a big breath to scream.",
+  "file": "audio/s1243_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1243_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The gum goes in, too, and it shuts the pipe to his lungs.",
+  "file": "audio/s1243_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1243_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't make a sound, and nobody can tell, because everybody's screaming.",
+  "file": "audio/s1243_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1243_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend takes a picture, because it's a great face.",
+  "file": "audio/s1243_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1243_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the bottom, a huge man sees that he's turning blue.",
+  "file": "audio/s1243_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1243_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs him from behind, squeezes hard, and the gum flies.",
+  "file": "audio/s1243_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1243_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor says he's fine, and the man's got gum in his beard.",
+  "file": "audio/s1243_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

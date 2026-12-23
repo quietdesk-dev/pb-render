@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s853_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat on an escalator and took the fastest way down. Here's what happened.",
+  "file": "audio/s853_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s853_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's on the top floor of the mall, and walking is boring.",
+  "file": "audio/s853_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s853_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he hops up on the rubber rail, and it's really slippery.",
+  "file": "audio/s853_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s853_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes faster and faster, and there's a turn at the bottom.",
+  "file": "audio/s853_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s853_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He doesn't turn.",
+  "file": "audio/s853_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s853_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's December, so there's a giant tree in the middle of the mall.",
+  "file": "audio/s853_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s853_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hits the star, and then he hits every branch on the way down.",
+  "file": "audio/s853_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s853_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He cracks his tailbone, and he lands on something soft.",
+  "file": "audio/s853_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s853_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's Santa's lap, and Santa asks him what he wants for Christmas.",
+  "file": "audio/s853_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

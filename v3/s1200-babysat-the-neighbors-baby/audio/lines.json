@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1200_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl babysat for the neighbors and lost the baby. Here's what happened.",
+  "file": "audio/s1200_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1200_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She turns around to warm up the bottle. It takes thirty seconds.",
+  "file": "audio/s1200_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1200_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When she turns back, there's no baby.",
+  "file": "audio/s1200_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1200_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She looks under the beds, in the tub, and in the oven.",
+  "file": "audio/s1200_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1200_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She calls his name. He's seven months old, so that doesn't help.",
+  "file": "audio/s1200_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1200_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She calls her mom, and her mom brings the whole street.",
+  "file": "audio/s1200_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1200_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she stops. The big dog hasn't moved from his bed all night.",
+  "file": "audio/s1200_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1200_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind him, there's one tiny foot.",
+  "file": "audio/s1200_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1200_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog won't give the baby back until somebody brings him ham.",
+  "file": "audio/s1200_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

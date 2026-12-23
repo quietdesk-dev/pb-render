@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s976_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy bought white shoes and had to be rescued by helicopter. Here's what happened.",
+  "file": "audio/s976_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s976_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's walking home, and there's a puddle, so he goes around it.",
+  "file": "audio/s976_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s976_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind the puddle there's mud, so he goes around that too.",
+  "file": "audio/s976_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s976_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it's a fence, a field, and a very long log.",
+  "file": "audio/s976_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s976_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He looks up, and he's in the middle of a swamp.",
+  "file": "audio/s976_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s976_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's getting dark, and he won't put a foot down.",
+  "file": "audio/s976_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s976_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The helicopter finds him, and the wind rolls the log.",
+  "file": "audio/s976_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s976_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The rescue guy pulls, and up come two perfect white shoes.",
+  "file": "audio/s976_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s976_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then up comes the rest of him, upside down, and he asks if they're okay.",
+  "file": "audio/s976_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

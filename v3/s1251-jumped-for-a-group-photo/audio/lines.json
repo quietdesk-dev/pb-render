@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1251_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl jumped for a photo and sent everyone to the ER. Here's why.",
+  "file": "audio/s1251_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1251_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's her birthday, and grandpa built the deck forty years ago.",
+  "file": "audio/s1251_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1251_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says, everybody jump, and grandma gives her cane to the dog.",
+  "file": "audio/s1251_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1251_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They all go up, and it's a great picture.",
+  "file": "audio/s1251_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1251_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then fourteen people come down on the same board.",
+  "file": "audio/s1251_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1251_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The deck goes with them, all the way to the grass.",
+  "file": "audio/s1251_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1251_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It happens to old decks, because nobody looks under them.",
+  "file": "audio/s1251_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1251_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, there's no room, so they sing happy birthday in the hall.",
+  "file": "audio/s1251_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1251_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor takes the new group photo, and everybody holds up a cast.",
+  "file": "audio/s1251_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

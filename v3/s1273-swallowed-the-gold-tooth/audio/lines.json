@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1273_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hiccuped at the dentist and swallowed something expensive. Here's what happened.",
+  "file": "audio/s1273_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1273_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's had a lot of soda today, and he can't stop hiccuping.",
+  "file": "audio/s1273_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1273_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's getting a gold tooth, and it cost more than his car.",
+  "file": "audio/s1273_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1273_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dentist holds it right over his mouth, and he holds his breath.",
+  "file": "audio/s1273_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1273_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Hic, and it's gone.",
+  "file": "audio/s1273_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1273_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the X-ray, it's shining right in the middle of him.",
+  "file": "audio/s1273_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1273_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It'll come out by itself in a few days, so he waits.",
+  "file": "audio/s1273_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1273_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom wants to know where the spaghetti strainer went.",
+  "file": "audio/s1273_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1273_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dentist boils the tooth, polishes it, and puts it right in.",
+  "file": "audio/s1273_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

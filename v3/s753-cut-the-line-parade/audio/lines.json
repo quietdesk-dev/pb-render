@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s753_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl cut the line and ended up in a parade. Here's what happened.",
+  "file": "audio/s753_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s753_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The line for the roller coaster is two hours long.",
+  "file": "audio/s753_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s753_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sees a door with no sign, and she takes it.",
+  "file": "audio/s753_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s753_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Inside, a lady with a headset yells that she's late.",
+  "file": "audio/s753_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s753_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She zips the girl into a giant duck and pushes her out the door.",
+  "file": "audio/s753_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s753_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The music starts, and she's on top of a truck.",
+  "file": "audio/s753_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s753_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She doesn't know the dance, so she makes one up.",
+  "file": "audio/s753_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s753_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's so bad that kids cry, and then they beg her for more.",
+  "file": "audio/s753_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s753_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a line to take a picture with her, and it's two hours long.",
+  "file": "audio/s753_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

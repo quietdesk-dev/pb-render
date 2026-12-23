@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1157_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl wore a necklace swimming and almost lost her arm. Here's why.",
+  "file": "audio/s1157_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1157_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's new, it's silver, and she won't take it off.",
+  "file": "audio/s1157_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1157_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Under water, it flashes in the sun, just like a fish.",
+  "file": "audio/s1157_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1157_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a shark down there, looking for lunch.",
+  "file": "audio/s1157_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1157_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It bites her arm, and it lets go, because she isn't a fish.",
+  "file": "audio/s1157_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1157_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two surfers pull her out and tie her arm with a surfboard rope.",
+  "file": "audio/s1157_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1157_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes two hundred stitches, but she keeps the arm.",
+  "file": "audio/s1157_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1157_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tells everybody that she misses the necklace more.",
+  "file": "audio/s1157_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1157_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A year later, a fisherman pulls up a shark, and it looks fantastic.",
+  "file": "audio/s1157_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

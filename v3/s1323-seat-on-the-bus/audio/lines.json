@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1323_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy gave up his seat and got left on a bridge. Here's why.",
+  "file": "audio/s1323_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1323_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A lady with a big belly gets on, so he jumps up.",
+  "file": "audio/s1323_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1323_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants everybody to see how nice he is, so he says it loud.",
+  "file": "audio/s1323_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1323_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, sit down, when's the baby coming?",
+  "file": "audio/s1323_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1323_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She had a big lunch.",
+  "file": "audio/s1323_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1323_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody on that bus breathes.",
+  "file": "audio/s1323_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1323_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His backpack goes from hand to hand, all the way up to the door.",
+  "file": "audio/s1323_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1323_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver stops on the bridge, opens the door, and doesn't say a word.",
+  "file": "audio/s1323_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1323_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An hour later, the next bus comes, and her sister's driving it.",
+  "file": "audio/s1323_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

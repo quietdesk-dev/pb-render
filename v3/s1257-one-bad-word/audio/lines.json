@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1257_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy said a bad word and got banned from the zoo. Here's why.",
+  "file": "audio/s1257_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1257_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drops his ice cream on his new shoe, right by the parrots.",
+  "file": "audio/s1257_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1257_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says one word, and one parrot says it back.",
+  "file": "audio/s1257_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1257_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Another one laughs, so it says it again, louder.",
+  "file": "audio/s1257_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1257_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In England, a zoo really had to split up five parrots for that.",
+  "file": "audio/s1257_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1257_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By Friday, they all say it, and there's a school bus outside.",
+  "file": "audio/s1257_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1257_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, somebody's little brother says it at dinner.",
+  "file": "audio/s1257_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1257_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They ban him for life, and the parrot says goodbye with that word.",
+  "file": "audio/s1257_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1257_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Later, a grandma says hello, the parrot says it, and she says it back.",
+  "file": "audio/s1257_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

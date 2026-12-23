@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s958_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went through a car wash and barely got out. Here's what happened.",
+  "file": "audio/s958_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s958_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's prom night, and she wants a clean car.",
+  "file": "audio/s958_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s958_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her window won't close, so she figures she'll hold it.",
+  "file": "audio/s958_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s958_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A belt grabs the wheel, and there's no way back.",
+  "file": "audio/s958_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s958_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The soap comes in first, and it's got good aim.",
+  "file": "audio/s958_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s958_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the big brush comes in, and it wants her hair.",
+  "file": "audio/s958_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s958_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the wax, then the hot wind, and then it's quiet.",
+  "file": "audio/s958_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s958_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She rolls out at the other end, and her hair's a perfect ball.",
+  "file": "audio/s958_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s958_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At prom, somebody spills punch on her, and it rolls right off.",
+  "file": "audio/s958_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

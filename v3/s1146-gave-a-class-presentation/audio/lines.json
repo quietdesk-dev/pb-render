@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1146_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stood up in class and forgot his own name. Here's why.",
+  "file": "audio/s1146_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1146_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He practiced all night, and he even made his dog clap.",
+  "file": "audio/s1146_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1146_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then thirty people look at him, and his heart goes off like a drum.",
+  "file": "audio/s1146_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1146_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Stress can lock the door to stuff you know.",
+  "file": "audio/s1146_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1146_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher says, just start with your name.",
+  "file": "audio/s1146_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1146_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He looks at the ceiling, the floor, and a boy named Kevin.",
+  "file": "audio/s1146_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1146_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sees some writing on his desk, so he reads that.",
+  "file": "audio/s1146_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1146_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, hi, I'm Turkey and Cheese.",
+  "file": "audio/s1146_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1146_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's on his locker, it's on his jersey, and his own grandma calls him Turkey.",
+  "file": "audio/s1146_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

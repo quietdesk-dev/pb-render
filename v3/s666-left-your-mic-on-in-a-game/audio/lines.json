@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s666_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy left his mic on, and nobody's scared of him anymore. Here's what happened.",
+  "file": "audio/s666_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s666_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Online, he's got a deep voice and zero mercy.",
+  "file": "audio/s666_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s666_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At ten, he says good fight, losers, and puts down the headset.",
+  "file": "audio/s666_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s666_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He forgets the button.",
+  "file": "audio/s666_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s666_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he puts on his soft voice and picks up his stuffed rabbit.",
+  "file": "audio/s666_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s666_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Eleven tough guys hear the whole bedtime song, all four verses.",
+  "file": "audio/s666_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s666_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody says a word, then somebody starts to cry.",
+  "file": "audio/s666_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s666_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One of them asks if the rabbit's okay.",
+  "file": "audio/s666_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s666_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Before every game, the whole team says good night to Mister Buttons.",
+  "file": "audio/s666_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

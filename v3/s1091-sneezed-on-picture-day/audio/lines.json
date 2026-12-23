@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1091_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sneezed on picture day, and it ended up everywhere. Here's what happened.",
+  "file": "audio/s1091_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1091_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got a new shirt, and his grandma cut his hair.",
+  "file": "audio/s1091_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1091_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy with the camera says, look at my duck.",
+  "file": "audio/s1091_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1091_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a dusty duck, and he sneezes just as it flashes.",
+  "file": "audio/s1091_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1091_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's only one try, because there are nine hundred kids.",
+  "file": "audio/s1091_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1091_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So that's his photo, and his friend posts it.",
+  "file": "audio/s1091_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1091_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By summer, his face is on a truck that sells tissues.",
+  "file": "audio/s1091_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1091_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he gets his license, the lady asks him to do the face.",
+  "file": "audio/s1091_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1091_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His grandma's got it on a blanket, and she sleeps right under his nose.",
+  "file": "audio/s1091_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

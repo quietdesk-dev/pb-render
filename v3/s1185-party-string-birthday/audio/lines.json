@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1185_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy leaned over his birthday cake and caught fire. Here's why.",
+  "file": "audio/s1185_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1185_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's leaning in to make a wish, and his friends all have spray cans.",
+  "file": "audio/s1185_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1185_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Three, two, one, and there's pink string all over him.",
+  "file": "audio/s1185_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1185_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That stuff can burn. It has burned other birthday kids, too.",
+  "file": "audio/s1185_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1185_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One string hangs down and touches a candle.",
+  "file": "audio/s1185_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1185_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For one second, he's the biggest candle in the room.",
+  "file": "audio/s1185_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1185_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad empties the ice bucket over his head.",
+  "file": "audio/s1185_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1185_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's okay. His eyebrows aren't.",
+  "file": "audio/s1185_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1185_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next year, his cake has flashlights on it. He blows until they go off.",
+  "file": "audio/s1185_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

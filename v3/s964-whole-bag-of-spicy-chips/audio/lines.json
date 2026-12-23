@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s964_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate spicy chips and thought he was dying. Here's why.",
+  "file": "audio/s964_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s964_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's midnight, it's the family size, and he's the only one home.",
+  "file": "audio/s964_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s964_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mouth's on fire, so he eats faster.",
+  "file": "audio/s964_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s964_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, he goes to the bathroom, and it's red.",
+  "file": "audio/s964_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s964_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom drives him in with her hair in curlers.",
+  "file": "audio/s964_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s964_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor asks what he ate, and he says, nothing.",
+  "file": "audio/s964_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s964_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Red food dye can go all the way through you, and it looks like blood.",
+  "file": "audio/s964_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s964_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he's not dying, and his mom's not talking to him.",
+  "file": "audio/s964_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s964_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor writes it all down, and then she asks if he's got any left.",
+  "file": "audio/s964_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

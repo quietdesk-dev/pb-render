@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s894_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl bit into a cupcake, and the whole street ran inside. Here's why.",
+  "file": "audio/s894_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s894_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a box on the table, and there's a pink cupcake in it.",
+  "file": "audio/s894_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s894_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's for her sister, so she has to eat it fast.",
+  "file": "audio/s894_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s894_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's soap.",
+  "file": "audio/s894_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s894_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She drinks water to get the taste out, and that makes it worse.",
+  "file": "audio/s894_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s894_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now she can't see, she can't talk, and she's foaming like a volcano.",
+  "file": "audio/s894_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s894_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She runs outside for help, and a jogger climbs a tree.",
+  "file": "audio/s894_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s894_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her sister comes home, looks at her, and asks for her present.",
+  "file": "audio/s894_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s894_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night, every time she hiccups, a bubble comes out.",
+  "file": "audio/s894_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

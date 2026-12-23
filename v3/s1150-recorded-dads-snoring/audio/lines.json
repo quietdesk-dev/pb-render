@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1150_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl recorded her dad snoring and couldn't leave the cabin. Here's why.",
+  "file": "audio/s1150_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1150_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad snores so loud that the cups move.",
+  "file": "audio/s1150_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1150_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She plays it on a big speaker on the porch, as loud as it goes.",
+  "file": "audio/s1150_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1150_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "To a bull moose, a low grunt like that means there's another bull here.",
+  "file": "audio/s1150_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1150_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Hunters really do call them that way.",
+  "file": "audio/s1150_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1150_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One comes out of the trees, and he's as big as a van.",
+  "file": "audio/s1150_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1150_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks up to the porch and waits for the other guy.",
+  "file": "audio/s1150_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1150_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They eat crackers for dinner. Nobody's allowed to sleep.",
+  "file": "audio/s1150_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1150_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, the moose is snoring on the porch, and her dad answers him.",
+  "file": "audio/s1150_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

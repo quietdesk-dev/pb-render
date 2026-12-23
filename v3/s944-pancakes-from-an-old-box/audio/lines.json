@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s944_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate pancakes and almost died. Here's why.",
+  "file": "audio/s944_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s944_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's Sunday, and there's a box of mix at the back of the cabinet.",
+  "file": "audio/s944_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s944_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's older than his little brother, but it smells okay.",
+  "file": "audio/s944_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s944_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's something living in it. They're mites, and they're too small to see.",
+  "file": "audio/s944_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s944_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Cooking kills them, but if you're allergic, that doesn't matter.",
+  "file": "audio/s944_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s944_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten minutes later, his lips are huge, and his throat's closing.",
+  "file": "audio/s944_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s944_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom calls nine-one-one, and they give him a shot in the leg.",
+  "file": "audio/s944_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s944_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can breathe again, and the first thing he says is, who made those?",
+  "file": "audio/s944_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s944_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his dad serves pancakes with a birth certificate.",
+  "file": "audio/s944_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

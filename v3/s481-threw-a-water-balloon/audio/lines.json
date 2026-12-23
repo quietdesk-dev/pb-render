@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s481_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy threw a water balloon and hit the wrong car. Here's what happened.",
+  "file": "audio/s481_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s481_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's aiming at his friend, but his friend ducks.",
+  "file": "audio/s481_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s481_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The balloon goes over the fence and into the town parade.",
+  "file": "audio/s481_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s481_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It lands in an open car, right in the mayor's lap.",
+  "file": "audio/s481_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s481_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's in the middle of waving, and she doesn't stop.",
+  "file": "audio/s481_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s481_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two police officers follow the wet string back to his yard.",
+  "file": "audio/s481_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s481_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says sorry, and the mayor says she'll think about it.",
+  "file": "audio/s481_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s481_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, he sleeps great, because he thinks it's over.",
+  "file": "audio/s481_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s481_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, there's a fire truck outside, and the mayor's holding the hose.",
+  "file": "audio/s481_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

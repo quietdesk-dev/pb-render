@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1301_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl started a new show, and her family reported her missing. Here's why.",
+  "file": "audio/s1301_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1301_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says, just one, and then the next one starts by itself.",
+  "file": "audio/s1301_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1301_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's no window down there, and her phone's dead.",
+  "file": "audio/s1301_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1301_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Upstairs, it's Tuesday, and then it's Friday.",
+  "file": "audio/s1301_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1301_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are posters on every tree, and they used the bad photo.",
+  "file": "audio/s1301_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1301_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police bring a dog, and he goes right to the cheese puffs.",
+  "file": "audio/s1301_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1301_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They kick in the door, and she says, shh.",
+  "file": "audio/s1301_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1301_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the officer sits down, just until this part's over.",
+  "file": "audio/s1301_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1301_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now there are posters of him too, and the dog's holding the remote.",
+  "file": "audio/s1301_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

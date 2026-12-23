@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1176_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl whispered a secret, and the whole stadium heard it. Here's what happened.",
+  "file": "audio/s1176_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1176_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind her, there's a table, and somebody left a microphone on it.",
+  "file": "audio/s1176_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1176_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says his full name, and it comes out of the sky.",
+  "file": "audio/s1176_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1176_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she says what they'd name their kids.",
+  "file": "audio/s1176_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1176_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The players stop, and they're all leaning on their bats.",
+  "file": "audio/s1176_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1176_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She thinks it's quiet, so she whispers louder.",
+  "file": "audio/s1176_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1176_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, his grandma hears it on the radio.",
+  "file": "audio/s1176_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1176_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ten feet away, a guy drops a whole tray of hot dogs.",
+  "file": "audio/s1176_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1176_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At their wedding, she whispers, I do, and a stadium yells back, we know.",
+  "file": "audio/s1176_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

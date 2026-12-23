@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1147_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat in a baby swing and needed a fire truck. Here's why.",
+  "file": "audio/s1147_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1147_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friends say he won't fit, and he fits.",
+  "file": "audio/s1147_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1147_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But his legs are fatter on the way out.",
+  "file": "audio/s1147_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1147_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friends push him for an hour, because it's really funny.",
+  "file": "audio/s1147_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1147_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it's dinner time, so they go home.",
+  "file": "audio/s1147_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1147_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters really get this call, again and again.",
+  "file": "audio/s1147_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1147_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They try to pull him out, but the swing comes with him.",
+  "file": "audio/s1147_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1147_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So they cut the chains, and a mom with a baby keeps looking at her watch.",
+  "file": "audio/s1147_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1147_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks home in it, like a big rubber diaper.",
+  "file": "audio/s1147_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

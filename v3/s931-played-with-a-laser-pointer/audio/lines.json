@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s931_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl played with a little light and lost her living room. Here's why.",
+  "file": "audio/s931_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s931_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her cat's asleep, and he weighs twenty pounds.",
+  "file": "audio/s931_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s931_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Cats are hunters, and a small fast dot looks like dinner.",
+  "file": "audio/s931_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s931_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She moves it up the curtain, so he goes up the curtain.",
+  "file": "audio/s931_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s931_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Down comes the curtain, then the shelf, then grandpa's fish tank.",
+  "file": "audio/s931_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s931_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She laughs so hard that her hand shakes, and that makes the dot faster.",
+  "file": "audio/s931_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s931_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It lands on the ceiling fan.",
+  "file": "audio/s931_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s931_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom opens the door, and the cat goes by at eye level.",
+  "file": "audio/s931_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s931_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he finds the red light on the smoke alarm, and he's been up there since Tuesday.",
+  "file": "audio/s931_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

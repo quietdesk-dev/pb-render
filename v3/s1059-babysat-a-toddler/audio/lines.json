@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1059_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl babysat a toddler and got trapped outside in a storm. Here's why.",
+  "file": "audio/s1059_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1059_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His ball's in the yard, so she steps out to get it.",
+  "file": "audio/s1059_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1059_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Click.",
+  "file": "audio/s1059_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1059_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her phone's inside, her shoes are inside, and he's inside.",
+  "file": "audio/s1059_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1059_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She says, open the door, and he shows her a cookie.",
+  "file": "audio/s1059_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1059_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he shows her the ice cream, then the marshmallows, then the cat.",
+  "file": "audio/s1059_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1059_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It starts to pour, and firefighters try to talk to him.",
+  "file": "audio/s1059_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1059_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He listens to all of it, and he closes the curtain.",
+  "file": "audio/s1059_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1059_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When his parents pull in, he's at the window, waving a chicken leg.",
+  "file": "audio/s1059_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

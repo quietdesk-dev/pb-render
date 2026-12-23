@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1083_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy followed his friend's car and drove straight to the police. Here's why.",
+  "file": "audio/s1083_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1083_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend knows the way, so he stays behind him.",
+  "file": "audio/s1083_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1083_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a red light, there are three gray cars, and he picks one.",
+  "file": "audio/s1083_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1083_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The gray car turns, so he turns, and it turns again.",
+  "file": "audio/s1083_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1083_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it starts going really fast, and he thinks it's a game.",
+  "file": "audio/s1083_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1083_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He flashes his lights, and he honks to the beat of the song.",
+  "file": "audio/s1083_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1083_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go down a dirt road and into a parking lot.",
+  "file": "audio/s1083_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1083_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a police station, and nobody's laughing.",
+  "file": "audio/s1083_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1083_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The man from the gray car is behind a plant, pointing at him.",
+  "file": "audio/s1083_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

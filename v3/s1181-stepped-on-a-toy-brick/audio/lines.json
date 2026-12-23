@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1181_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stepped on a toy and took out the whole house. Here's why.",
+  "file": "audio/s1181_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1181_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a plastic brick, and it's as big as a grape.",
+  "file": "audio/s1181_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1181_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It can hold nine hundred pounds, so it doesn't bend, he does.",
+  "file": "audio/s1181_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1181_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hops and hugs the first thing he hits. It's a lamp.",
+  "file": "audio/s1181_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1181_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cord takes the shelf, and the shelf takes the mirror.",
+  "file": "audio/s1181_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1181_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his foot finds the laundry basket, right at the top of the stairs.",
+  "file": "audio/s1181_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1181_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom opens the back door just in time.",
+  "file": "audio/s1181_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1181_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stops in the neighbor's pool, still holding the lamp.",
+  "file": "audio/s1181_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1181_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The only thing in the house still standing is his brother's little brick tower.",
+  "file": "audio/s1181_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

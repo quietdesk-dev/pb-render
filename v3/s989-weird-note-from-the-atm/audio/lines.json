@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s989_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took out money, and the machine begged for help. Here's why.",
+  "file": "audio/s989_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s989_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets her twenty, and then the slot gives her another paper.",
+  "file": "audio/s989_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s989_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It says, please help, I'm stuck in here. It's in pen.",
+  "file": "audio/s989_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s989_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She laughs, she looks for a camera, and then the machine knocks.",
+  "file": "audio/s989_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s989_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a room behind it, and a repair guy's locked in there.",
+  "file": "audio/s989_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s989_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His phone's in his truck, so he's been writing notes for hours.",
+  "file": "audio/s989_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s989_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nine people got one before her, and they all thought it was a joke.",
+  "file": "audio/s989_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s989_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police kick the door in, and he hugs the first one.",
+  "file": "audio/s989_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s989_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next guy's receipt says, what's for lunch?",
+  "file": "audio/s989_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

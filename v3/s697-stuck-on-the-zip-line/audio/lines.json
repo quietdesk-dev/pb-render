@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s697_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl rode a zip line and got stuck in the sky. Here's why.",
+  "file": "audio/s697_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s697_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's the smallest kid at camp, and she goes first.",
+  "file": "audio/s697_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s697_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wind's blowing right in her face.",
+  "file": "audio/s697_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s697_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes slower, and slower, and then she stops over the river.",
+  "file": "audio/s697_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s697_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Small riders and a strong wind can leave you hanging in the middle.",
+  "file": "audio/s697_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s697_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The camp counselor can't reach her with his longest stick.",
+  "file": "audio/s697_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s697_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells no, and the next kid hears go.",
+  "file": "audio/s697_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s697_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the next one goes, and the next one.",
+  "file": "audio/s697_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s697_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By lunch, there are nine of them up there, like birds on a wire.",
+  "file": "audio/s697_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

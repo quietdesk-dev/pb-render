@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s511_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy picked up his pencil and needed the fire department. Here's why.",
+  "file": "audio/s511_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s511_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's right behind him, so he puts his head through the back of his chair.",
+  "file": "audio/s511_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s511_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets the pencil, but now his head won't come out.",
+  "file": "audio/s511_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s511_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His ears folded flat going in, but they won't fold going back.",
+  "file": "audio/s511_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s511_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher pulls, and his ears swell up.",
+  "file": "audio/s511_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s511_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They try soap, butter, and a very long shoe horn.",
+  "file": "audio/s511_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s511_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two firefighters come in and measure his head.",
+  "file": "audio/s511_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s511_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They saw the chair in half, and the whole class takes notes.",
+  "file": "audio/s511_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s511_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In his yearbook photo, the chair's still on, and it's wearing a tie.",
+  "file": "audio/s511_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

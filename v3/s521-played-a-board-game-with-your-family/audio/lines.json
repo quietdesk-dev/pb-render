@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s521_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl played a board game, and somebody called the police. Here's why.",
+  "file": "audio/s521_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s521_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hour five, and everybody's stopped being nice.",
+  "file": "audio/s521_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s521_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The neighbor's window is open, so she can hear all of it.",
+  "file": "audio/s521_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s521_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Dad yells, you robbed my bank!",
+  "file": "audio/s521_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s521_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then grandma yells, good, I'll burn down your hotel too!",
+  "file": "audio/s521_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s521_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lady next door calls nine-one-one and hides under her bed.",
+  "file": "audio/s521_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s521_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Three police officers come through the back door.",
+  "file": "audio/s521_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s521_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody points at grandma, and grandma hides the dice in her sweater.",
+  "file": "audio/s521_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s521_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At three in the morning, a cop owns all the hotels, and he won't let anyone leave.",
+  "file": "audio/s521_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

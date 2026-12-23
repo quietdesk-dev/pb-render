@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1037_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy helped a turtle cross the road and paid for it. Here's what happened.",
+  "file": "audio/s1037_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1037_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's sitting in the middle of the road, so he stops.",
+  "file": "audio/s1037_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1037_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He picks it up by the sides, like a big sandwich.",
+  "file": "audio/s1037_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1037_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But it's a snapping turtle, and its neck's long enough to reach around.",
+  "file": "audio/s1037_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1037_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It bites his glove, with his finger in it.",
+  "file": "audio/s1037_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1037_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says please, and it bites harder.",
+  "file": "audio/s1037_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1037_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he walks into the clinic wearing it, and everybody moves over.",
+  "file": "audio/s1037_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1037_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two hours later, it yawns, and he's free.",
+  "file": "audio/s1037_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1037_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drives it back, and it walks right back to the side it came from.",
+  "file": "audio/s1037_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

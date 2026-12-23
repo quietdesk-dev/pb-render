@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1198_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy blew up a pool float and got trapped. Here's why.",
+  "file": "audio/s1198_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1198_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's raining, so he does it inside his car.",
+  "file": "audio/s1198_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1198_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He uses the air hose at the gas station, and it's made for trucks.",
+  "file": "audio/s1198_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1198_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It gets a neck, and then it gets a head.",
+  "file": "audio/s1198_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1198_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lets go of the button, but the button doesn't let go.",
+  "file": "audio/s1198_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1198_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now the flamingo's driving.",
+  "file": "audio/s1198_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1198_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The horn's stuck on, and he can't reach his phone, so he sings for help.",
+  "file": "audio/s1198_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1198_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A firefighter looks in and asks which one of them is in trouble.",
+  "file": "audio/s1198_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1198_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police write the ticket to the flamingo.",
+  "file": "audio/s1198_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

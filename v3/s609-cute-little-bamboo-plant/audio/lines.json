@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s609_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl bought a little plant and lost her living room. Here's why.",
+  "file": "audio/s609_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s609_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a tiny bamboo, it's cute, and it's five dollars.",
+  "file": "audio/s609_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s609_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sticks it in the ground next to the house and forgets about it.",
+  "file": "audio/s609_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s609_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some bamboo can grow three feet in a single day.",
+  "file": "audio/s609_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s609_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And it doesn't only go up. It runs under the ground.",
+  "file": "audio/s609_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s609_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First, it comes up in the neighbor's garden, right through his chair.",
+  "file": "audio/s609_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s609_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she's watching TV, and the floor goes crack.",
+  "file": "audio/s609_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s609_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the weekend, she needs a big knife to find the bathroom.",
+  "file": "audio/s609_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s609_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The couch is up by the ceiling now, and the cat won't come down.",
+  "file": "audio/s609_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

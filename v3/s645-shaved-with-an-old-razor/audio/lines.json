@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s645_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl shaved with an old razor and almost lost her leg. Here's why.",
+  "file": "audio/s645_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s645_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That razor's been sitting in her wet shower since last summer.",
+  "file": "audio/s645_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s645_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's rusty, but she's late, so she does it fast.",
+  "file": "audio/s645_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s645_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It leaves one tiny cut on her shin. She doesn't even notice.",
+  "file": "audio/s645_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s645_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, the cut's hot, and her leg's red to the knee.",
+  "file": "audio/s645_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s645_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Germs got in, and now they're climbing.",
+  "file": "audio/s645_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s645_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor draws a line on her leg, and the red walks past it.",
+  "file": "audio/s645_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s645_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Three days of strong medicine, and it finally stops.",
+  "file": "audio/s645_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s645_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On her way out, a man with a giant beard gives her a nod.",
+  "file": "audio/s645_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

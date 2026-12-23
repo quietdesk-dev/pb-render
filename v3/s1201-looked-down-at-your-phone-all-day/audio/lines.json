@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1201_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy looked at his phone and couldn't look back up. Here's why.",
+  "file": "audio/s1201_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1201_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's one video, then it's nine hours.",
+  "file": "audio/s1201_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1201_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When you look down like that, your neck holds up to sixty pounds.",
+  "file": "audio/s1201_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1201_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom calls him for dinner, and he hears a click.",
+  "file": "audio/s1201_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1201_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His neck's locked, so all he sees is shoes.",
+  "file": "audio/s1201_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1201_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At school, he says hi to the wrong girl, and she's got the same sneakers.",
+  "file": "audio/s1201_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1201_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor lies on the floor to talk to him.",
+  "file": "audio/s1201_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1201_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes four days and a hot towel.",
+  "file": "audio/s1201_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1201_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He finds eleven dollars in change that week, and a lady hires him to look for her earring.",
+  "file": "audio/s1201_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

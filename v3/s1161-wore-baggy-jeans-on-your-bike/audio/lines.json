@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1161_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy wore baggy jeans and couldn't get off his bike. Here's what happened.",
+  "file": "audio/s1161_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1161_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His pants are so big, there's room for a friend.",
+  "file": "audio/s1161_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1161_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The chain takes a bite, and it doesn't stop chewing.",
+  "file": "audio/s1161_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1161_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his foot's tied to the pedal, so if he stops, he falls.",
+  "file": "audio/s1161_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1161_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes through a yard sale, and he leaves with a lampshade.",
+  "file": "audio/s1161_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1161_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it's the store, and somebody puts eggs in his basket.",
+  "file": "audio/s1161_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1161_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It gets dark, and he eats one.",
+  "file": "audio/s1161_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1161_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By morning, there are guys in tight shorts all around him.",
+  "file": "audio/s1161_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1161_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He breaks a ribbon with his chest, and they hand him a trophy that he can't stop to take.",
+  "file": "audio/s1161_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

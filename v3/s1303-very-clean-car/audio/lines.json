@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1303_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got his car washed and couldn't find it after. Here's why.",
+  "file": "audio/s1303_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1303_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some kids are washing cars for a school trip, and they're adorable.",
+  "file": "audio/s1303_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1303_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They forgot the sponges, so they brought what their moms use on pots.",
+  "file": "audio/s1303_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1303_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's steel, and it takes off everything.",
+  "file": "audio/s1303_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1303_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First it takes the dirt, and then it takes the car.",
+  "file": "audio/s1303_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1303_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's across the street with a muffin, feeling like a really good person.",
+  "file": "audio/s1303_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1303_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He comes back for a red car, and there isn't one.",
+  "file": "audio/s1303_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1303_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The kids are so proud, and he gives them twenty more dollars.",
+  "file": "audio/s1303_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1303_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the way home, everybody behind him puts on sunglasses.",
+  "file": "audio/s1303_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s637_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy did a cannonball, and his grandma lost her hair. Here's why.",
+  "file": "audio/s637_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s637_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a family party, and everybody's watching, so he takes a long run.",
+  "file": "audio/s637_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s637_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wave goes over the snack table and over his grandma.",
+  "file": "audio/s637_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s637_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When the water comes down, her hair's gone.",
+  "file": "audio/s637_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s637_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody knew it was a wig.",
+  "file": "audio/s637_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s637_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Something furry floats in the pool, and his aunt screams that it's a rat.",
+  "file": "audio/s637_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s637_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His uncle hits it with a broom, and the dog steals it.",
+  "file": "audio/s637_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s637_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma puts on a cowboy hat and doesn't look at him.",
+  "file": "audio/s637_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s637_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, the wig's asleep in the dog bed, and the dog's guarding it.",
+  "file": "audio/s637_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

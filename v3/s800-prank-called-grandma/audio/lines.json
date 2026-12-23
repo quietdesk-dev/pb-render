@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s800_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl prank called her grandma, and an army showed up. Here's what happened.",
+  "file": "audio/s800_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s800_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She makes her voice really deep and says, I've got your granddaughter.",
+  "file": "audio/s800_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s800_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma doesn't say a word. She hangs up.",
+  "file": "audio/s800_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s800_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl laughs so hard that she falls off her bed.",
+  "file": "audio/s800_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s800_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Twenty minutes later, six cars stop in front of the house.",
+  "file": "audio/s800_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s800_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's grandma's bingo team, and they brought their canes.",
+  "file": "audio/s800_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s800_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind them, there's her uncle with a leaf blower, and her math teacher.",
+  "file": "audio/s800_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s800_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They check every closet, and they find the girl under her bed.",
+  "file": "audio/s800_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s800_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandma's at the door with a baseball bat in one hand and a casserole in the other.",
+  "file": "audio/s800_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

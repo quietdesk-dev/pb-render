@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1090_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl fixed her eyebrows and got sent to the principal. Here's why.",
+  "file": "audio/s1090_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1090_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The left one's a tiny bit higher, so she plucks the right one.",
+  "file": "audio/s1090_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1090_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now the right one's higher, so she plucks the left one.",
+  "file": "audio/s1090_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1090_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Twenty minutes later, she doesn't have any.",
+  "file": "audio/s1090_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1090_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she draws them on with a black marker, and they look perfect.",
+  "file": "audio/s1090_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1090_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Third period is gym, and it's hot in there.",
+  "file": "audio/s1090_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1090_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The sweat pulls them down in the middle, and now she looks furious.",
+  "file": "audio/s1090_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1090_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her coach says something nice, and she glares at him.",
+  "file": "audio/s1090_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1090_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The principal yells at her, and by then, one eyebrow is a mustache.",
+  "file": "audio/s1090_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

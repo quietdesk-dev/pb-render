@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1308_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy stared at his friend and shut down the school. Here's why.",
+  "file": "audio/s1308_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1308_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's one french fry left, and they both want it.",
+  "file": "audio/s1308_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1308_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So whoever blinks first has to give it up.",
+  "file": "audio/s1308_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1308_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When you don't blink, your eyes dry out, and then they make tears.",
+  "file": "audio/s1308_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1308_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now they're both crying, and it looks like a really bad breakup.",
+  "file": "audio/s1308_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1308_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The math teacher stops her class so she can go see.",
+  "file": "audio/s1308_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1308_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The principal comes to break it up, and he brings a chair.",
+  "file": "audio/s1308_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1308_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At three o'clock, they both sneeze.",
+  "file": "audio/s1308_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1308_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the fry goes to the class goldfish, because it never blinked.",
+  "file": "audio/s1308_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
