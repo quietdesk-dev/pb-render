@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1177_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went running, and a piece of him fell off. Here's why.",
+  "file": "audio/s1177_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1177_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His old shoes are too small, but the new ones cost too much.",
+  "file": "audio/s1177_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1177_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The road goes downhill for an hour.",
+  "file": "audio/s1177_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1177_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And with every step, his toes hit the front, like a hammer.",
+  "file": "audio/s1177_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1177_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, the nail on his big toe's black.",
+  "file": "audio/s1177_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1177_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's blood under it, and it's pushing the nail up.",
+  "file": "audio/s1177_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1177_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A week later, he takes off his sock, and out it comes.",
+  "file": "audio/s1177_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1177_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It rolls under the couch, and his mom thinks it's a potato chip.",
+  "file": "audio/s1177_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1177_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Until it grows back, his little sister paints the toe, right where the nail was.",
+  "file": "audio/s1177_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

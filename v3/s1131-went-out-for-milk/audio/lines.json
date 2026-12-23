@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1131_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went out for milk and ended up in a movie. Here's what happened.",
+  "file": "audio/s1131_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1131_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts his headphones in, and he doesn't see the signs.",
+  "file": "audio/s1131_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1131_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're filming a car chase, and they've only got one shot.",
+  "file": "audio/s1131_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1131_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A car goes up a ramp and turns over in the air, right over his head.",
+  "file": "audio/s1131_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1131_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the bank blows up, and he takes a sip.",
+  "file": "audio/s1131_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1131_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It cost nine million dollars, and he's in the middle of it.",
+  "file": "audio/s1131_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1131_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They can't do it again, so they change the movie.",
+  "file": "audio/s1131_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1131_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the end, the milk guy saves the world.",
+  "file": "audio/s1131_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1131_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wins best actor, and he asks if anybody's got cereal.",
+  "file": "audio/s1131_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

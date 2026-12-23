@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s720_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl left out candy and came home to an empty yard. Here's what happened.",
+  "file": "audio/s720_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s720_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's going to a party, so she leaves a bowl on the porch.",
+  "file": "audio/s720_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s720_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The sign says, please take one.",
+  "file": "audio/s720_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s720_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doorbell camera sees everything. The first kid takes one.",
+  "file": "audio/s720_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s720_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next kid takes ten. Then a dad takes the bowl.",
+  "file": "audio/s720_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s720_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After that, somebody takes the table, and both chairs.",
+  "file": "audio/s720_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s720_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The pumpkins go. The mat goes. The front door wreath goes.",
+  "file": "audio/s720_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s720_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At eleven, her plastic skeleton leaves on the back of a scooter.",
+  "file": "audio/s720_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s720_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, a raccoon reads the sign, takes nothing, and leaves a peanut.",
+  "file": "audio/s720_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

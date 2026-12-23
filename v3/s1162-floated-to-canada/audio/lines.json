@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1162_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went ice fishing and floated away to another country. Here's what happened.",
+  "file": "audio/s1162_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1162_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's early, Lake Erie's frozen, and he's catching nothing.",
+  "file": "audio/s1162_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1162_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wind turns around, and behind him, the ice cracks.",
+  "file": "audio/s1162_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1162_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he's on an island, and the island's leaving.",
+  "file": "audio/s1162_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1162_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It happens there a lot, and one time, they had to save forty-six people.",
+  "file": "audio/s1162_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1162_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He floats all day, and he still doesn't catch anything.",
+  "file": "audio/s1162_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1162_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At night, he sees lights, and they're Canadian.",
+  "file": "audio/s1162_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1162_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A Canadian cop walks out and gives him hot chocolate and a parking ticket.",
+  "file": "audio/s1162_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1162_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But he won't leave, because he's finally got one.",
+  "file": "audio/s1162_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

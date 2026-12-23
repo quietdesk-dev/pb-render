@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1078_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl rode a roller coaster and hung upside down until dark. Here's why.",
+  "file": "audio/s1078_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1078_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She waits an extra hour to get the front seat.",
+  "file": "audio/s1078_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1078_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go up, they go down, and into the loop.",
+  "file": "audio/s1078_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1078_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the very top, something clicks, and the whole ride stops.",
+  "file": "audio/s1078_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1078_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "First her phone goes, then her keys, and then her left shoe.",
+  "file": "audio/s1078_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1078_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom's down there with a towel, trying to catch her stuff.",
+  "file": "audio/s1078_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1078_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At nine o'clock, a firefighter comes up on a very long ladder.",
+  "file": "audio/s1078_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1078_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets her down, and she keeps falling up the stairs.",
+  "file": "audio/s1078_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1078_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A little boy's been under her all day, and he's got nine dollars in quarters.",
+  "file": "audio/s1078_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s667_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl yelled hello on a hike, and the mountain said help. Here's what happened.",
+  "file": "audio/s667_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s667_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's on a mountain, so she yells hello and waits for the echo.",
+  "file": "audio/s667_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s667_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The echo says help.",
+  "file": "audio/s667_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s667_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tries it again, louder, and the echo says please.",
+  "file": "audio/s667_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s667_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "An echo can't change your words, because it's only your own voice coming back.",
+  "file": "audio/s667_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s667_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She crawls to the edge, and there's a man stuck in a crack.",
+  "file": "audio/s667_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s667_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's been yelling since yesterday, and everybody who walked by just yelled back.",
+  "file": "audio/s667_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s667_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A rescue team pulls him up on a rope.",
+  "file": "audio/s667_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s667_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All the way down, he says everything twice, just in case.",
+  "file": "audio/s667_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

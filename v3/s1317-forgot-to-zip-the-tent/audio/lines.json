@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1317_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl left her tent open, and her friends didn't know her. Here's why.",
+  "file": "audio/s1317_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1317_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hot, so she leaves the door open, with the light on.",
+  "file": "audio/s1317_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1317_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every mosquito at the lake hears about it.",
+  "file": "audio/s1317_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1317_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, she can't open her eyes.",
+  "file": "audio/s1317_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1317_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friends scream, and one of them hits her with a pillow.",
+  "file": "audio/s1317_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1317_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Some people are allergic to mosquito spit, and it blows them up.",
+  "file": "audio/s1317_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1317_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The nurse asks for her card, and the picture's a different girl.",
+  "file": "audio/s1317_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1317_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She takes some pills, and in three days, her face comes back.",
+  "file": "audio/s1317_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1317_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "And the mosquito that did it is so full, it has to walk home.",
+  "file": "audio/s1317_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

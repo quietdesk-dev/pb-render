@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1245_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy danced at a wedding and left on a stretcher. Here's what happened.",
+  "file": "audio/s1245_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1245_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His cousin is getting married, and his song comes on.",
+  "file": "audio/s1245_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1245_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody makes a circle, so now he has to do something big.",
+  "file": "audio/s1245_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1245_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He was great at the worm in sixth grade.",
+  "file": "audio/s1245_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1245_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For the worm, your hands have to land before your face does.",
+  "file": "audio/s1245_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1245_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He dives. His hands are late.",
+  "file": "audio/s1245_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1245_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His jaw goes crack, and he lies there, shaking.",
+  "file": "audio/s1245_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1245_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The circle thinks that's the dance, and they all lie down and shake.",
+  "file": "audio/s1245_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1245_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He drinks the wedding cake through a straw, in the ambulance.",
+  "file": "audio/s1245_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s444_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy made a sandwich and got attacked at a job interview. Here's why.",
+  "file": "audio/s444_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s444_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the night before, he's in a hotel, and he's starving.",
+  "file": "audio/s444_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s444_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's no stove, so he flattens a cheese sandwich with the clothes iron.",
+  "file": "audio/s444_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s444_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the best grilled cheese he's ever had.",
+  "file": "audio/s444_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s444_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, he irons his only shirt with the same iron.",
+  "file": "audio/s444_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s444_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Old cheese melts out and glues itself all over the sleeves.",
+  "file": "audio/s444_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s444_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's already late, so he puts it on and runs.",
+  "file": "audio/s444_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s444_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The boss shakes his hand, and then the boss's dog smells him.",
+  "file": "audio/s444_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s444_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The boss keeps asking questions, and the dog keeps eating his shirt.",
+  "file": "audio/s444_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

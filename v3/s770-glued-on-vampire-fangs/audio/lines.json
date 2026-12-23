@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s770_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl wore vampire teeth and couldn't take them off. Here's why.",
+  "file": "audio/s770_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s770_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The glue in the box is weak, and her fangs keep falling in the punch.",
+  "file": "audio/s770_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s770_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she uses nail glue. It works great.",
+  "file": "audio/s770_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s770_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, she's still a vampire.",
+  "file": "audio/s770_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s770_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nail glue's made to hold, and dentists say it doesn't come off teeth.",
+  "file": "audio/s770_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s770_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tries toothpaste, warm water, and a shoelace on the door.",
+  "file": "audio/s770_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s770_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's picture day, and she bites her own lip in every photo.",
+  "file": "audio/s770_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s770_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So her mom drives her to the dentist with a blanket over her head.",
+  "file": "audio/s770_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s770_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dentist walks in with garlic around his neck.",
+  "file": "audio/s770_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

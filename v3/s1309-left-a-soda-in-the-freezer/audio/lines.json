@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1309_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy put a soda in the freezer and destroyed the kitchen. Here's why.",
+  "file": "audio/s1309_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1309_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants it cold in ten minutes, and he puts in twelve.",
+  "file": "audio/s1309_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1309_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his friend calls, and he sleeps at his friend's house.",
+  "file": "audio/s1309_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1309_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Most things shrink in the cold, but water gets bigger.",
+  "file": "audio/s1309_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1309_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The can doesn't get bigger, so the can loses.",
+  "file": "audio/s1309_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1309_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night, it goes pop, pop, pop, and his mom thinks it's mice.",
+  "file": "audio/s1309_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1309_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, he pulls the door, and it won't open.",
+  "file": "audio/s1309_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1309_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it opens, and it all comes out at once.",
+  "file": "audio/s1309_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1309_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog licks the freezer door, and then he's stuck to it.",
+  "file": "audio/s1309_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

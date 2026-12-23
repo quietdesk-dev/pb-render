@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1174_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy picked up some money, and the police came for it. Here's why.",
+  "file": "audio/s1174_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1174_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's an armored truck in front of him, and its back door's open.",
+  "file": "audio/s1174_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1174_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it's a hundred bills, and then it's snowing money.",
+  "file": "audio/s1174_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1174_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody stops, and a grandma's out there with a baby bath.",
+  "file": "audio/s1174_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1174_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He fills his pockets, then his socks, then his shirt.",
+  "file": "audio/s1174_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1174_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't bend anymore, so he drives home standing up.",
+  "file": "audio/s1174_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1174_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But there's a camera on that road, and it reads license plates.",
+  "file": "audio/s1174_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1174_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, they ring the bell, and he crunches when he walks.",
+  "file": "audio/s1174_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1174_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "For weeks, people drive down that road with their windows open.",
+  "file": "audio/s1174_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

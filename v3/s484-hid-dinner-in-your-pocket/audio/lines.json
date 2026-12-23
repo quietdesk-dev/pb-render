@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s484_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy pocketed his dinner and got dragged through the house. Here's why.",
+  "file": "audio/s484_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s484_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's meeting his girlfriend's parents, and it's meatloaf night.",
+  "file": "audio/s484_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s484_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It tastes like a wet shoe, but they're all watching him chew.",
+  "file": "audio/s484_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s484_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So when they look away, he slides the whole slice in his pocket.",
+  "file": "audio/s484_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s484_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Hot gravy starts running down his leg and into his sock.",
+  "file": "audio/s484_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s484_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Their dog smells it, bites his pocket, and pulls him off the chair.",
+  "file": "audio/s484_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s484_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go around the table twice, then the pocket rips open.",
+  "file": "audio/s484_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s484_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It lands right at her mom's feet, and nobody says a word.",
+  "file": "audio/s484_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s484_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom packs him the leftovers, right into his other pocket.",
+  "file": "audio/s484_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

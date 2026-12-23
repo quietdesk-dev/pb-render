@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s937_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy dropped an anchor and turned off the internet. Here's why.",
+  "file": "audio/s937_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s937_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He parks his boat next to a little island and eats his lunch.",
+  "file": "audio/s937_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s937_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he wants to go home, the anchor's stuck.",
+  "file": "audio/s937_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s937_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he puts the boat in full speed and pulls.",
+  "file": "audio/s937_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s937_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the bottom, the anchor's hooked on a long black cable, and it snaps.",
+  "file": "audio/s937_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s937_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's the island's only internet, and now every phone goes dead.",
+  "file": "audio/s937_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s937_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In town, two people are already lost, and they're both on the same street.",
+  "file": "audio/s937_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s937_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The ship that fixes it comes in three weeks.",
+  "file": "audio/s937_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s937_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, a guy on the beach teaches a pigeon to carry a text.",
+  "file": "audio/s937_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s578_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got the hiccups, and his brother lost a tooth. Here's what happened.",
+  "file": "audio/s578_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s578_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got one job, and it's holding the rings.",
+  "file": "audio/s578_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s578_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He holds his breath, and he turns the color of a plum.",
+  "file": "audio/s578_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s578_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole yard goes quiet, and he hiccups.",
+  "file": "audio/s578_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s578_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The rings fly off the pillow and bounce off a bald man's head.",
+  "file": "audio/s578_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s578_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They land in the cake, and it's four feet tall.",
+  "file": "audio/s578_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s578_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So everybody at the wedding has to eat until they find them.",
+  "file": "audio/s578_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s578_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bride finds hers in slice number nine.",
+  "file": "audio/s578_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s578_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The groom bites down on his, and spits out a ring and a tooth.",
+  "file": "audio/s578_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

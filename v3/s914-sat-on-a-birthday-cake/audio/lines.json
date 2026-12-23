@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s914_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl got in a car and destroyed a birthday party. Here's what happened.",
+  "file": "audio/s914_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s914_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's raining so hard that she runs and jumps in the front seat.",
+  "file": "audio/s914_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s914_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a squish.",
+  "file": "audio/s914_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s914_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's warm, it's soft, and it's her cousin's birthday cake.",
+  "file": "audio/s914_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s914_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The party starts in five minutes, and the store's closed.",
+  "file": "audio/s914_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s914_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So they scrape what they can into a bowl.",
+  "file": "audio/s914_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s914_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It looks like soup, and you can still see a pocket in it.",
+  "file": "audio/s914_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s914_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she walks into the party backward.",
+  "file": "audio/s914_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s914_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They put the candles in her back pockets and sing anyway.",
+  "file": "audio/s914_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1300_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy cleaned his room and lost everything he owned. Here's what happened.",
+  "file": "audio/s1300_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1300_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom's coming up in five minutes, and there's stuff everywhere.",
+  "file": "audio/s1300_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1300_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he gets his dad's leaf blower and opens the window.",
+  "file": "audio/s1300_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1300_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That thing moves wet leaves. Socks are easy.",
+  "file": "audio/s1300_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1300_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The papers go. The socks go. Then the posters go, and the money.",
+  "file": "audio/s1300_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1300_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It all flies out the window and down the street.",
+  "file": "audio/s1300_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1300_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He turns it off, and there's only dust left.",
+  "file": "audio/s1300_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1300_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom opens the door and says it's never looked this good.",
+  "file": "audio/s1300_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1300_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His homework gets to school before he does.",
+  "file": "audio/s1300_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

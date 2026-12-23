@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1221_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy used a computer for homework, and everyone failed. Here's why.",
+  "file": "audio/s1221_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1221_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got to write about his dog, and he doesn't even have a dog.",
+  "file": "audio/s1221_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1221_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a beautiful story, about a three-legged dog named Biscuit.",
+  "file": "audio/s1221_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1221_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He reads it out loud, and the teacher cries.",
+  "file": "audio/s1221_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1221_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the next kid gets up, and his dog's named Biscuit.",
+  "file": "audio/s1221_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1221_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are twenty-four Biscuits, and they've got seventy-two legs.",
+  "file": "audio/s1221_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1221_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So everybody gets a zero, and the computer gets an A.",
+  "file": "audio/s1221_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1221_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It gets to go on the field trip, and they have to stay.",
+  "file": "audio/s1221_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1221_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It sends a photo from the zoo, and it's petting Biscuit.",
+  "file": "audio/s1221_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1175_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl borrowed a screwdriver, and her family had a funeral. Here's why.",
+  "file": "audio/s1175_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1175_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's yellow, it's old, and he loves it.",
+  "file": "audio/s1175_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1175_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She uses it for one minute, puts it down, and walks away.",
+  "file": "audio/s1175_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1175_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, the hook on the wall's empty.",
+  "file": "audio/s1175_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1175_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He empties the garage. He empties the car. He empties the neighbor's garage.",
+  "file": "audio/s1175_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1175_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts up posters. Last seen on Tuesday.",
+  "file": "audio/s1175_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1175_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She buys the same one, and he holds it with his eyes closed.",
+  "file": "audio/s1175_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1175_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So there's a small funeral in the backyard, and the neighbor holds him up.",
+  "file": "audio/s1175_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1175_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She rides home from it on her bike, and something yellow is rattling in the wheel.",
+  "file": "audio/s1175_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

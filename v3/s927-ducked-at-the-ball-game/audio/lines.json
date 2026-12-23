@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s927_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ducked at a baseball game and got dumped on TV. Here's why.",
+  "file": "audio/s927_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s927_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody hits a foul ball right at their seats.",
+  "file": "audio/s927_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s927_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's a brave guy, so he gets behind his girlfriend.",
+  "file": "audio/s927_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s927_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It lands in her giant soda, and the soda lands on her.",
+  "file": "audio/s927_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s927_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then they show it on the big screen, really slow.",
+  "file": "audio/s927_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s927_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At home, his own mom covers her eyes.",
+  "file": "audio/s927_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s927_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They show it five more times, so she dumps him, right on the screen.",
+  "file": "audio/s927_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s927_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gives him the wet ball and takes the bus.",
+  "file": "audio/s927_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s927_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next week, she's on the big screen again, with the hot dog guy.",
+  "file": "audio/s927_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

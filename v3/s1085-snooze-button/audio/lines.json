@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1085_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl hit snooze and missed her own graduation. Here's why.",
+  "file": "audio/s1085_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1085_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The alarm rings at seven. She says, five more minutes.",
+  "file": "audio/s1085_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1085_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She falls back asleep, and she has a beautiful dream.",
+  "file": "audio/s1085_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1085_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the dream, she gets up, she brushes her hair, and she gets dressed.",
+  "file": "audio/s1085_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1085_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They call her name, and she shakes the principal's hand.",
+  "file": "audio/s1085_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1085_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she wakes up, and it's two in the afternoon.",
+  "file": "audio/s1085_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1085_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her phone's got thirty missed calls. Her real gown's still in the bag.",
+  "file": "audio/s1085_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1085_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She runs all the way there in the gown and her slippers.",
+  "file": "audio/s1085_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1085_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The janitor stops stacking chairs, clears his throat, and hands her the diploma.",
+  "file": "audio/s1085_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

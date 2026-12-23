@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1240_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl opened an old box, and something looked back at her. Here's what happened.",
+  "file": "audio/s1240_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1240_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When her dad was seven, his tortoise walked off and never came back.",
+  "file": "audio/s1240_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1240_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That was thirty years ago, and he still talks about him at dinner.",
+  "file": "audio/s1240_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1240_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now something in this box is chewing.",
+  "file": "audio/s1240_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1240_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Tortoises can go a very long time without food.",
+  "file": "audio/s1240_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1240_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A family in Brazil found theirs in a storage room after thirty years.",
+  "file": "audio/s1240_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1240_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad comes up, sees him, and drops the lamp.",
+  "file": "audio/s1240_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1240_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's crying so hard that the tortoise pulls his head in.",
+  "file": "audio/s1240_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1240_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tortoise walks to the kitchen, very slowly, to where his bowl used to be.",
+  "file": "audio/s1240_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

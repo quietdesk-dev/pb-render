@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1318_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy danced alone in an elevator, and he wasn't alone. Here's why.",
+  "file": "audio/s1318_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1318_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's thirty floors to his office, and he loves this song.",
+  "file": "audio/s1318_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1318_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he does a spin, and then he kicks at the mirror.",
+  "file": "audio/s1318_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1318_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a camera in there, and it goes to a big TV in the lobby.",
+  "file": "audio/s1318_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1318_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's done this every morning for a year.",
+  "file": "audio/s1318_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1318_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "People come in early now, and they save each other seats.",
+  "file": "audio/s1318_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1318_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One lady gave up her vacation, because Mondays are his best.",
+  "file": "audio/s1318_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1318_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Today he tries a split, and he can't get back up.",
+  "file": "audio/s1318_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1318_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doors open, and three guards finish the dance for him.",
+  "file": "audio/s1318_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

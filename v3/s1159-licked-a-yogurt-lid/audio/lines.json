@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1159_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy licked a yogurt lid and ended up in the ER. Here's why.",
+  "file": "audio/s1159_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1159_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's on the bus, and the best part's on the lid.",
+  "file": "audio/s1159_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1159_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The edge of that foil's as thin as a blade.",
+  "file": "audio/s1159_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1159_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He licks it fast, from left to right.",
+  "file": "audio/s1159_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1159_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A tongue's packed with blood, so a small cut looks like a crime.",
+  "file": "audio/s1159_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1159_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He says, I'm fine, and it goes on the lady in front of him.",
+  "file": "audio/s1159_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1159_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor sews it up with three stitches.",
+  "file": "audio/s1159_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1159_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his tongue's huge, and nobody knows what he's saying.",
+  "file": "audio/s1159_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1159_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He orders a pizza, and forty minutes later, somebody delivers a ladder.",
+  "file": "audio/s1159_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

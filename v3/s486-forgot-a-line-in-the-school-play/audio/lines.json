@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s486_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl forgot a line, and nobody could go home. Here's why.",
+  "file": "audio/s486_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s486_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her line ends the scene, and without it, the scene can't stop.",
+  "file": "audio/s486_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s486_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the other actor goes back and starts it over.",
+  "file": "audio/s486_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s486_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They do the sword fight again, and the cardboard moon goes up again.",
+  "file": "audio/s486_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s486_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the fourth time, her mom's saying the words along with them.",
+  "file": "audio/s486_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s486_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the hall, the pizza man's still waiting to get paid.",
+  "file": "audio/s486_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s486_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At ten, the horse lies down.",
+  "file": "audio/s486_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s486_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Little kids are asleep on the coats, and nobody's allowed to clap yet.",
+  "file": "audio/s486_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s486_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, the janitor walks on, says her line, and gets thrown flowers.",
+  "file": "audio/s486_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1132_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy mowed the lawn and shot a hole in his house. Here's what happened.",
+  "file": "audio/s1132_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1132_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a little rock in the grass, and he doesn't see it.",
+  "file": "audio/s1132_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1132_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The blade hits it, and now it's a bullet.",
+  "file": "audio/s1132_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1132_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A mower can throw a rock at two hundred miles an hour.",
+  "file": "audio/s1132_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1132_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes through the window, and then through the TV.",
+  "file": "audio/s1132_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1132_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It was the last play of the game, and his dad missed it.",
+  "file": "audio/s1132_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1132_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it went through the kitchen wall, and nobody can find it.",
+  "file": "audio/s1132_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1132_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At dinner, his dad looks at him through the hole.",
+  "file": "audio/s1132_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1132_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At breakfast, it falls out of the cereal box, like a prize.",
+  "file": "audio/s1132_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

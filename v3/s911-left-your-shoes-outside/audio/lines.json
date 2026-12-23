@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s911_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy left his shoes outside, and something came for them. Here's what happened.",
+  "file": "audio/s911_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s911_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, there's only one.",
+  "file": "audio/s911_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s911_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next night, it's his neighbor's boots, and then a pair of roller skates.",
+  "file": "audio/s911_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s911_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By Friday, the whole street's in slippers, and nobody trusts anybody.",
+  "file": "audio/s911_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s911_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he puts one shoe on a string and waits in a bush.",
+  "file": "audio/s911_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s911_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At two, the shoe starts to walk.",
+  "file": "audio/s911_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s911_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He follows it through a hole in the fence and into the woods.",
+  "file": "audio/s911_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s911_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A fox in Berlin did this, and it had over a hundred.",
+  "file": "audio/s911_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s911_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This one has them in pairs, by size, and it's trying on his.",
+  "file": "audio/s911_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

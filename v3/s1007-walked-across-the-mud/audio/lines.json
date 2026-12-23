@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1007_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl walked across the mud, and it wouldn't give her back. Here's why.",
+  "file": "audio/s1007_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1007_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The best fishing spot's on the other side, so she takes a shortcut.",
+  "file": "audio/s1007_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1007_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her foot goes in, and then her knee.",
+  "file": "audio/s1007_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1007_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pulls one leg up, and that pushes the other one down.",
+  "file": "audio/s1007_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1007_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The mud grabs her like a giant suction cup.",
+  "file": "audio/s1007_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1007_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now it's up to her waist, and the ocean's coming back.",
+  "file": "audio/s1007_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1007_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two firemen crawl out on boards, and then they're stuck too.",
+  "file": "audio/s1007_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1007_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They spray water around her legs, and she pops out without her boots.",
+  "file": "audio/s1007_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1007_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A second team comes, and they bring a pizza for the first one.",
+  "file": "audio/s1007_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

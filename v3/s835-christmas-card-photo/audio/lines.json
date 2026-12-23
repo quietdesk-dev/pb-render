@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s835_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a family photo, and the whole country saw it. Here's what happened.",
+  "file": "audio/s835_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s835_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's for the Christmas card. Everybody's in the same red sweater.",
+  "file": "audio/s835_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s835_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sets the timer for ten seconds and runs back.",
+  "file": "audio/s835_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s835_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She trips over the dog and grabs her grandpa.",
+  "file": "audio/s835_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s835_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Grandpa grabs the tree, and the tree grabs the curtain.",
+  "file": "audio/s835_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s835_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The camera is still going, and it takes a picture every second.",
+  "file": "audio/s835_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s835_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the last one, nobody's touching the floor.",
+  "file": "audio/s835_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s835_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her aunt posts all ten, and by dinner, they're on the news.",
+  "file": "audio/s835_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s835_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They mail the card anyway. Everybody's upside down but the cat.",
+  "file": "audio/s835_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

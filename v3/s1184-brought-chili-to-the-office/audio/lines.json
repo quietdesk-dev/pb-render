@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1184_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy made chili and sent his whole office to the hospital. Here's why.",
+  "file": "audio/s1184_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1184_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the chili contest, and he really wants that gold spoon.",
+  "file": "audio/s1184_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1184_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He uses dry red beans, and he cooks them low and slow.",
+  "file": "audio/s1184_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1184_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Raw red beans have a poison in them, and only real boiling kills it.",
+  "file": "audio/s1184_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1184_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His pot never boiled. It was just nice and warm.",
+  "file": "audio/s1184_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1184_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Forty people eat it, and he wins the spoon.",
+  "file": "audio/s1184_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1184_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two hours later, his boss stands up, and he sits back down.",
+  "file": "audio/s1184_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1184_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are forty people, and there are two bathrooms.",
+  "file": "audio/s1184_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1184_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the next office party, he's in charge of napkins.",
+  "file": "audio/s1184_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

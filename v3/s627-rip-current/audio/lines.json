@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s627_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy swam toward the beach and kept getting farther away. Here's why.",
+  "file": "audio/s627_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s627_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts his towel down and swims out a little way.",
+  "file": "audio/s627_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s627_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he turns around and swims straight back to his towel.",
+  "file": "audio/s627_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s627_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He swims as hard as he can, and the towel gets smaller.",
+  "file": "audio/s627_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s627_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a rip current, a river in the ocean that runs away from the beach.",
+  "file": "audio/s627_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s627_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His arms quit, and he gets a mouth full of water.",
+  "file": "audio/s627_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s627_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A surfer yells at him to swim sideways.",
+  "file": "audio/s627_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s627_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He does it, and the pulling stops.",
+  "file": "audio/s627_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s627_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He crawls out a mile down the beach, and a volleyball team asks if he can play.",
+  "file": "audio/s627_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

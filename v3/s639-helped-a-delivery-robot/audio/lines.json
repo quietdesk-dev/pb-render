@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s639_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl helped a delivery robot, and it never left her alone. Here's why.",
+  "file": "audio/s639_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s639_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a little food robot, and it's stuck in the snow.",
+  "file": "audio/s639_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s639_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pushes it out, pats its lid, and says, there you go, buddy.",
+  "file": "audio/s639_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s639_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she hears wheels behind her, all the way to class.",
+  "file": "audio/s639_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s639_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes on a date, and it rolls up to the table.",
+  "file": "audio/s639_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s639_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are noodles inside, and they're not hers.",
+  "file": "audio/s639_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s639_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Across campus, a guy's been waiting for his dinner for two days.",
+  "file": "audio/s639_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s639_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she walks it over to him, and she tells it goodbye.",
+  "file": "audio/s639_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s639_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, six more are waiting at her door.",
+  "file": "audio/s639_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

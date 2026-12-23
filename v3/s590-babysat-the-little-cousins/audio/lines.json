@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s590_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy babysat his cousins, and nobody saw him until midnight. Here's why.",
+  "file": "audio/s590_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s590_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're six and eight, and they want to play cowboys.",
+  "file": "audio/s590_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s590_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sits in a chair and says, sure, tie me up.",
+  "file": "audio/s590_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s590_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Their dad's a sailor. They know every knot there is.",
+  "file": "audio/s590_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s590_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They roll him into the closet, wrapped in jump ropes.",
+  "file": "audio/s590_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s590_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then they hold his phone up to his face, and it unlocks.",
+  "file": "audio/s590_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s590_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They order nine pizzas and a trampoline.",
+  "file": "audio/s590_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s590_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At midnight, his aunt opens the closet to hang up her coat.",
+  "file": "audio/s590_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s590_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The kids are in there, too, reading him a bedtime story.",
+  "file": "audio/s590_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

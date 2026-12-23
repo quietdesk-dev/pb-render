@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s780_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy rubbed his cat's belly and almost lost his hand. Here's why.",
+  "file": "audio/s780_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s780_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She rolls over, and her belly looks so soft.",
+  "file": "audio/s780_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s780_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He touches it, and four paws and a mouth close on his hand.",
+  "file": "audio/s780_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s780_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's just two little holes, so he goes to bed.",
+  "file": "audio/s780_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s780_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But a cat's teeth are like needles, and they push germs in deep.",
+  "file": "audio/s780_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s780_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, his hand's a balloon.",
+  "file": "audio/s780_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s780_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, they have to open it up and wash it out.",
+  "file": "audio/s780_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s780_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's there for three days.",
+  "file": "audio/s780_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s780_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When he gets home, the cat rolls over and shows him her belly.",
+  "file": "audio/s780_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s531_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy changed his ringtone and became a mom. Here's why.",
+  "file": "audio/s531_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s531_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He picks a duck, because it makes his friends laugh.",
+  "file": "audio/s531_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s531_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his phone rings by a pond, right when some eggs are hatching.",
+  "file": "audio/s531_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s531_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "New ducklings follow the first moving thing they see.",
+  "file": "audio/s531_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s531_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks off quacking, so nine ducklings get in line behind him.",
+  "file": "audio/s531_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s531_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They follow him onto the bus, and he pays for all ten.",
+  "file": "audio/s531_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s531_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes a shower, and they think that's great.",
+  "file": "audio/s531_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s531_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At night, they won't sleep until somebody calls him.",
+  "file": "audio/s531_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s531_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At graduation, nine big ducks walk across the stage behind him.",
+  "file": "audio/s531_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s896_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl spilled her juice and lost her job. Here's why.",
+  "file": "audio/s896_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s896_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She works at an ice cream shop, and she's writing to her boss.",
+  "file": "audio/s896_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s896_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wants to say she'll be ten minutes late.",
+  "file": "audio/s896_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s896_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wipes it up, but sugar's sticky, and now the keys stay down.",
+  "file": "audio/s896_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s896_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The laptop starts to type all by itself.",
+  "file": "audio/s896_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s896_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It types a word she'd never say, then two hundred exclamation points.",
+  "file": "audio/s896_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s896_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hits the stop key, and the send key's stuck to it.",
+  "file": "audio/s896_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s896_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it sends it nine more times.",
+  "file": "audio/s896_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s896_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her boss prints it out, and he hangs it over the vanilla.",
+  "file": "audio/s896_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

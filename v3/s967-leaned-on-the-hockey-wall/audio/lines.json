@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s967_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went to a hockey game and ended up scoring. Here's what happened.",
+  "file": "audio/s967_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s967_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She buys nachos and leans on the wall to see better.",
+  "file": "audio/s967_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s967_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But that piece of the wall's a door, and somebody forgot to lock it.",
+  "file": "audio/s967_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s967_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Out she goes, in her sneakers, and she can't stop.",
+  "file": "audio/s967_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s967_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Right then, a player shoots, as hard as he can.",
+  "file": "audio/s967_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s967_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The puck hits her tray, turns left, and goes in the net.",
+  "file": "audio/s967_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s967_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The horn goes off, and her team just won.",
+  "file": "audio/s967_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s967_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The other team's really mad, but there's no rule about nachos.",
+  "file": "audio/s967_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s967_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now she has her own jersey, and on the back it says Nachos.",
+  "file": "audio/s967_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

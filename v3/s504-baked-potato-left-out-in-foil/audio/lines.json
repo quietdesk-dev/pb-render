@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s504_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a baked potato and almost died. Here's why.",
+  "file": "audio/s504_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s504_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's wrapped in foil, and it's been on the counter for days.",
+  "file": "audio/s504_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s504_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He doesn't even heat it up. He eats it cold.",
+  "file": "audio/s504_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s504_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "With no air in the foil, a rare germ grew and made a poison.",
+  "file": "audio/s504_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s504_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, he looks at his mom and sees two of her.",
+  "file": "audio/s504_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s504_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His eyelids won't stay up, and his arms won't lift.",
+  "file": "audio/s504_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s504_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, they give him the medicine that stops the poison.",
+  "file": "audio/s504_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s504_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes him weeks to get his strength back.",
+  "file": "audio/s504_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s504_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his little sister checks the fridge with a flashlight and a hockey stick.",
+  "file": "audio/s504_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

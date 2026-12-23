@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s994_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a sip of her drink, and it swam. Here's why.",
+  "file": "audio/s994_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s994_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are forty red cups on the table, all the same.",
+  "file": "audio/s994_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s994_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother won a goldfish, and he put it in one of them.",
+  "file": "audio/s994_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s994_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She takes a big gulp, and something tickles her tongue.",
+  "file": "audio/s994_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s994_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sprays it across the room, and the fish goes with it.",
+  "file": "audio/s994_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s994_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It lands in the punch bowl and starts doing laps.",
+  "file": "audio/s994_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s994_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes twenty people and a soup spoon to get it out.",
+  "file": "audio/s994_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s994_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The fish is fine, and it kind of likes punch.",
+  "file": "audio/s994_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s994_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now it's got a giant tank, with a sign that says, not a drink.",
+  "file": "audio/s994_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1287_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy played football and lost his smile. Here's what happened.",
+  "file": "audio/s1287_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1287_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mouthguard tastes like a shoe, so he leaves it in his bag.",
+  "file": "audio/s1287_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1287_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a knee hits him, and his front tooth flies away.",
+  "file": "audio/s1287_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1287_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole team crawls around in the grass and looks for it.",
+  "file": "audio/s1287_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1287_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "If you keep it in milk, a dentist can put it back in.",
+  "file": "audio/s1287_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1287_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the lunch lady gives them a cup, and off they go.",
+  "file": "audio/s1287_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1287_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're at the dentist in ten minutes, and everything's going great.",
+  "file": "audio/s1287_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1287_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes to the bathroom, and his friend gets thirsty.",
+  "file": "audio/s1287_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1287_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now they both need a doctor, and one's smiling on the inside.",
+  "file": "audio/s1287_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

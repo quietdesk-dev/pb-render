@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1114_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a french fry and lost both his jobs. Here's why.",
+  "file": "audio/s1114_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1114_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He cooks all day, and he delivers food at night.",
+  "file": "audio/s1114_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1114_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a red light, the bag smells so good that he takes a fry.",
+  "file": "audio/s1114_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1114_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now it looks uneven, so he evens it out.",
+  "file": "audio/s1114_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1114_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then there are six left, and that looks weird, so he eats those too.",
+  "file": "audio/s1114_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1114_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The burger has a bite in it, and he doesn't remember that.",
+  "file": "audio/s1114_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1114_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He folds the bag really nicely and rings the bell.",
+  "file": "audio/s1114_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1114_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's his boss from the burger place, and he takes a look inside.",
+  "file": "audio/s1114_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1114_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His boss finishes the pickle and hands him the apron to wash.",
+  "file": "audio/s1114_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

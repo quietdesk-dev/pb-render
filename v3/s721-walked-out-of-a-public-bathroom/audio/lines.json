@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s721_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl walked out of a bathroom and almost got married. Here's what happened.",
+  "file": "audio/s721_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s721_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's toilet paper on her shoe, and the whole roll's coming with her.",
+  "file": "audio/s721_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s721_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She walks through the restaurant in her white dress.",
+  "file": "audio/s721_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s721_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "People see a long white train, so they stand up.",
+  "file": "audio/s721_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s721_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Out front, a guy in a suit is waiting for a taxi.",
+  "file": "audio/s721_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s721_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody throws rice, and an old lady cries.",
+  "file": "audio/s721_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s721_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A pastor's eating lunch, and he puts down his soup.",
+  "file": "audio/s721_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s721_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He asks if she takes this man, and she says, I take the bus.",
+  "file": "audio/s721_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s721_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bus pulls away with her on it, and there are cans tied to the back.",
+  "file": "audio/s721_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1069_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl ate pickles, and her own phone didn't know her. Here's why.",
+  "file": "audio/s1069_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1069_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a scary movie, and she's got a whole jar in her lap.",
+  "file": "audio/s1069_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1069_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every time somebody screams, she eats one.",
+  "file": "audio/s1069_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1069_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she drinks the juice.",
+  "file": "audio/s1069_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1069_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's a ton of salt, and salt makes your body hold on to water.",
+  "file": "audio/s1069_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1069_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, her eyes are two lines, and her ring won't move.",
+  "file": "audio/s1069_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1069_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her phone says, try again, and it says it nine times.",
+  "file": "audio/s1069_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1069_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom walks in and says, can I help you?",
+  "file": "audio/s1069_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1069_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That's the morning they take the picture for her driver's license.",
+  "file": "audio/s1069_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

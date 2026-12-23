@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s979_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl shook a ketchup bottle and got chased out of town. Here's why.",
+  "file": "audio/s979_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s979_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her fries are getting cold, and nothing's coming out.",
+  "file": "audio/s979_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s979_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Ketchup sits there like it's solid, and then you shake it, and it runs.",
+  "file": "audio/s979_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s979_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she shakes it with both hands, and the cap's not on.",
+  "file": "audio/s979_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s979_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes over three tables, and it comes down on table four.",
+  "file": "audio/s979_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s979_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are six guys in leather at table four.",
+  "file": "audio/s979_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s979_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The leader stands up, and he keeps standing up.",
+  "file": "audio/s979_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s979_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They catch her at the light, and he holds out his hand.",
+  "file": "audio/s979_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s979_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants the bottle. He's got fries too.",
+  "file": "audio/s979_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

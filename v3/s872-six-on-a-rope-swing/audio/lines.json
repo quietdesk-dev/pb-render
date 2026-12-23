@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s872_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy grabbed a rope swing, and the tree came with him. Here's what happened.",
+  "file": "audio/s872_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s872_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's an old tree by the lake, with a rope on it.",
+  "file": "audio/s872_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s872_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Six friends grab the rope at the same time, because nobody wants to wait.",
+  "file": "audio/s872_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s872_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They swing out, and the tree goes crack.",
+  "file": "audio/s872_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s872_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole tree leans over, really slowly.",
+  "file": "audio/s872_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s872_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lands in the water, looks up, and it's getting dark.",
+  "file": "audio/s872_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s872_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He swims like a motorboat, and the tree lands right behind him.",
+  "file": "audio/s872_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s872_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The wave takes the dock, the snacks, and the grill.",
+  "file": "audio/s872_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s872_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By lunch, two old men are sitting on the tree, fishing.",
+  "file": "audio/s872_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

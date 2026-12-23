@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s457_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy barked at a dog, and nobody in town slept. Here's why.",
+  "file": "audio/s457_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s457_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's walking home late when a tiny dog barks at him.",
+  "file": "audio/s457_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s457_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He thinks it's cute, so he barks back.",
+  "file": "audio/s457_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s457_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tiny dog goes nuts, and the big dog next door joins in.",
+  "file": "audio/s457_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s457_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Dogs often bark when they hear other dogs, even far away.",
+  "file": "audio/s457_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s457_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So the next street starts, and then the whole city.",
+  "file": "audio/s457_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s457_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By three in the morning, every light in town is on.",
+  "file": "audio/s457_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s457_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police follow the noise back to him, and he's still barking.",
+  "file": "audio/s457_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s457_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, he barks an apology on TV, and the tiny dog watches from the couch.",
+  "file": "audio/s457_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

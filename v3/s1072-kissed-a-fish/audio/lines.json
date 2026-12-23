@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1072_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl kissed a fish, and it wouldn't let go. Here's what happened.",
+  "file": "audio/s1072_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1072_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the biggest one she's ever caught, and her friends want a funny photo.",
+  "file": "audio/s1072_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1072_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she closes her eyes and gives it a kiss.",
+  "file": "audio/s1072_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1072_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The fish bites down, and now they're a couple.",
+  "file": "audio/s1072_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1072_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She runs up and down the dock with a fish on her face.",
+  "file": "audio/s1072_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1072_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friends could help, but they're all filming.",
+  "file": "audio/s1072_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1072_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she jumps in the lake, and it lets go and swims home.",
+  "file": "audio/s1072_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1072_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By dinner, nine million people have watched it.",
+  "file": "audio/s1072_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1072_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next morning, her lips are huge, and she looks just like the fish.",
+  "file": "audio/s1072_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

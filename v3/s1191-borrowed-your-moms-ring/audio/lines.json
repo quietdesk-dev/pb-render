@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1191_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl borrowed a ring and spent a year digging at night. Here's why.",
+  "file": "audio/s1191_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1191_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's her mom's, it's a little big, and she's helping in the garden.",
+  "file": "audio/s1191_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1191_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That night, she looks at her hand, and it's just a hand.",
+  "file": "audio/s1191_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1191_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she waits until everyone's asleep, and she digs.",
+  "file": "audio/s1191_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1191_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, there are holes everywhere, and she says it's moles.",
+  "file": "audio/s1191_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1191_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her dad buys a book about moles and sits outside all night.",
+  "file": "audio/s1191_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1191_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She finds a spoon, a boot, and something old with teeth.",
+  "file": "audio/s1191_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1191_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it's summer, and her mom pulls up a carrot.",
+  "file": "audio/s1191_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1191_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's wearing the ring, and her mom says it looks better there.",
+  "file": "audio/s1191_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

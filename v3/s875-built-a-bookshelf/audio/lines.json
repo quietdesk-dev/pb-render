@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s875_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy built a bookshelf and couldn't leave his room for days. Here's why.",
+  "file": "audio/s875_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s875_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It comes in a box, so he builds it on the floor.",
+  "file": "audio/s875_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s875_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the tallest shelf in the store, and he glues every piece.",
+  "file": "audio/s875_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s875_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stands it up, and the top jams into the ceiling.",
+  "file": "audio/s875_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s875_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The bottom jams against the door, and the door opens in.",
+  "file": "audio/s875_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s875_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pushes. He kicks. It's really well built.",
+  "file": "audio/s875_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s875_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His window is three floors up, and his dad's away until Sunday.",
+  "file": "audio/s875_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s875_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By Friday, he's read every book he owns. Both of them.",
+  "file": "audio/s875_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s875_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Sunday, his dad saws a door in the shelf. He still uses it.",
+  "file": "audio/s875_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1258_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy looked in his trunk and ended up on the highway. Here's why.",
+  "file": "audio/s1258_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1258_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His soccer ball's all the way in the back.",
+  "file": "audio/s1258_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1258_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he climbs in, and the wind shuts the lid.",
+  "file": "audio/s1258_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1258_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His brother needs the car, and he likes his music loud.",
+  "file": "audio/s1258_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1258_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guy bangs on the lid, and his brother thinks it's a great beat.",
+  "file": "audio/s1258_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1258_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But there's a little handle in there, and it glows in the dark.",
+  "file": "audio/s1258_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1258_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pulls it, the lid flies up, and they're going sixty.",
+  "file": "audio/s1258_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1258_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a van right behind him, so he hugs the ball.",
+  "file": "audio/s1258_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s1258_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The kids in the van wave, so he waves back.",
+  "file": "audio/s1258_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s655_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy tried on handcuffs and spent a week with his cousin. Here's why.",
+  "file": "audio/s655_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s655_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Their uncle's a cop, and he leaves his handcuffs on the table.",
+  "file": "audio/s655_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s655_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Click. Now the guy's locked to the cousin he can't stand.",
+  "file": "audio/s655_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s655_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The key's on their uncle's belt, and he just left to go fishing.",
+  "file": "audio/s655_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s655_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They share one bathroom, one bike, and one very small bed.",
+  "file": "audio/s655_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s655_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Wednesday, they play goalie together, and nobody scores.",
+  "file": "audio/s655_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s655_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Friday, the guy has a date, and so does his cousin.",
+  "file": "audio/s655_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s655_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Sunday, their uncle comes home with the key and one fish.",
+  "file": "audio/s655_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s655_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cuffs come off, and the cousin starts to cry.",
+  "file": "audio/s655_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

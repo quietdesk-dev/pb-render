@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s923_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy wore all his clothes and left on a stretcher. Here's why.",
+  "file": "audio/s923_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s923_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A bag costs seventy dollars, and clothes on your body are free.",
+  "file": "audio/s923_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s923_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he puts on six shirts, four sweaters, and all of his pants.",
+  "file": "audio/s923_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s923_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks like a penguin, and he saved seventy dollars.",
+  "file": "audio/s923_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s923_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Your body cools off by sweating, but his sweat can't get out.",
+  "file": "audio/s923_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s923_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the plane, he goes red, then gray, then down.",
+  "file": "audio/s923_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s923_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes two people to roll him to the door.",
+  "file": "audio/s923_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s923_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the ER, they cut off sweaters for twenty minutes.",
+  "file": "audio/s923_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s923_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Under all of it, he's in a tuxedo, and nobody asks.",
+  "file": "audio/s923_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s837_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went down a slide, and nobody would touch her. Here's why.",
+  "file": "audio/s837_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s837_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a dry day, and she's wearing a fuzzy sweater.",
+  "file": "audio/s837_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s837_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes down a long plastic slide, ten times in a row.",
+  "file": "audio/s837_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s837_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every ride rubs more electricity onto her.",
+  "file": "audio/s837_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s837_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her hair stands up, and a leaf flies over and sticks to her face.",
+  "file": "audio/s837_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s837_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pokes her friend, and there's a loud zap.",
+  "file": "audio/s837_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s837_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She zaps her dad, the ice cream man, and a parking meter.",
+  "file": "audio/s837_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s837_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody at the park walks backward.",
+  "file": "audio/s837_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s837_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She goes home with a balloon, six leaves, and somebody's homework stuck to her.",
+  "file": "audio/s837_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

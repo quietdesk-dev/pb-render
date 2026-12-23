@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s713_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl bumped her elbow and emptied a whole pet store. Here's why.",
+  "file": "audio/s713_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s713_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's her first day, and she's got two hundred parrots to feed.",
+  "file": "audio/s713_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s713_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her elbow hits the counter, right on the funny bone.",
+  "file": "audio/s713_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s713_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It isn't a bone, it's a nerve, and there's nothing around to protect it.",
+  "file": "audio/s713_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s713_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her hand goes numb, and the bag falls on a big red switch.",
+  "file": "audio/s713_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s713_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That switch opens every cage.",
+  "file": "audio/s713_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s713_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She screams ow, my elbow, and they all fly out the door.",
+  "file": "audio/s713_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s713_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She catches one with a sandwich, and there's only one sandwich.",
+  "file": "audio/s713_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s713_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All over town, parrots sit on the power lines, saying ow, my elbow.",
+  "file": "audio/s713_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

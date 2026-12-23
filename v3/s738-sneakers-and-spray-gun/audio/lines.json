@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s738_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy washed his sneakers and ended up in surgery. Here's why.",
+  "file": "audio/s738_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s738_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're brand new, and he stepped in something.",
+  "file": "audio/s738_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s738_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he takes them to the car wash and grabs the big spray gun.",
+  "file": "audio/s738_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s738_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He holds the shoe in one hand and sprays with the other.",
+  "file": "audio/s738_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s738_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It slips, and the water goes through his finger like a needle.",
+  "file": "audio/s738_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s738_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a tiny hole, so he puts a bandage on it.",
+  "file": "audio/s738_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s738_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By dinner, his hand looks like a balloon with fingers.",
+  "file": "audio/s738_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s738_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor cuts it open, cleans it out, and saves the finger.",
+  "file": "audio/s738_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s738_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up, and the nurse brings in one shining sneaker on a pillow.",
+  "file": "audio/s738_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
