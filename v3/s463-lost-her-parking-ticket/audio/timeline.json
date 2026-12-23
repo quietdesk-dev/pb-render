@@ -1,0 +1,642 @@
+{
+ "s463_001": {
+  "start": 0.0,
+  "end": 3.735,
+  "onsets": [],
+  "text": "This girl lost her ticket and moved into a garage. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "lost",
+    0.551,
+    0.776
+   ],
+   [
+    "her",
+    0.801,
+    0.876
+   ],
+   [
+    "ticket",
+    0.951,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "moved",
+    1.451,
+    1.701
+   ],
+   [
+    "into",
+    1.726,
+    1.926
+   ],
+   [
+    "a",
+    1.976,
+    2.001
+   ],
+   [
+    "garage.",
+    2.051,
+    2.63
+   ],
+   [
+    "Here's",
+    2.951,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s463_002": {
+  "start": 3.735,
+  "end": 7.705,
+  "onsets": [],
+  "text": "She parks downtown, and the wind blows her parking ticket down a drain.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.026,
+    4.101
+   ],
+   [
+    "parks",
+    4.151,
+    4.45
+   ],
+   [
+    "downtown,",
+    4.501,
+    5.101
+   ],
+   [
+    "and",
+    5.151,
+    5.226
+   ],
+   [
+    "the",
+    5.251,
+    5.301
+   ],
+   [
+    "wind",
+    5.376,
+    5.651
+   ],
+   [
+    "blows",
+    5.701,
+    5.976
+   ],
+   [
+    "her",
+    6.001,
+    6.101
+   ],
+   [
+    "parking",
+    6.176,
+    6.551
+   ],
+   [
+    "ticket",
+    6.601,
+    6.89
+   ],
+   [
+    "down",
+    6.976,
+    7.126
+   ],
+   [
+    "a",
+    7.151,
+    7.176
+   ],
+   [
+    "drain.",
+    7.251,
+    7.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s463_003": {
+  "start": 7.705,
+  "end": 11.095,
+  "onsets": [],
+  "text": "Without it, the gate won't open, and this is her mom's car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Without",
+    8.101,
+    8.451
+   ],
+   [
+    "it,",
+    8.501,
+    8.576
+   ],
+   [
+    "the",
+    8.626,
+    8.701
+   ],
+   [
+    "gate",
+    8.776,
+    9.001
+   ],
+   [
+    "won't",
+    9.051,
+    9.22
+   ],
+   [
+    "open,",
+    9.301,
+    9.651
+   ],
+   [
+    "and",
+    9.726,
+    9.801
+   ],
+   [
+    "this",
+    9.851,
+    10.076
+   ],
+   [
+    "is",
+    10.126,
+    10.201
+   ],
+   [
+    "her",
+    10.226,
+    10.326
+   ],
+   [
+    "mom's",
+    10.401,
+    10.726
+   ],
+   [
+    "car.",
+    10.776,
+    11.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s463_004": {
+  "start": 11.095,
+  "end": 14.455,
+  "onsets": [],
+  "text": "She calls for help, but the office opens on Monday.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    11.476,
+    11.551
+   ],
+   [
+    "calls",
+    11.601,
+    11.876
+   ],
+   [
+    "for",
+    11.926,
+    12.026
+   ],
+   [
+    "help,",
+    12.076,
+    12.25
+   ],
+   [
+    "but",
+    12.376,
+    12.476
+   ],
+   [
+    "the",
+    12.501,
+    12.601
+   ],
+   [
+    "office",
+    12.676,
+    13.026
+   ],
+   [
+    "opens",
+    13.076,
+    13.426
+   ],
+   [
+    "on",
+    13.451,
+    13.576
+   ],
+   [
+    "Monday.",
+    13.626,
+    14.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s463_005": {
+  "start": 14.455,
+  "end": 18.215,
+  "onsets": [],
+  "text": "On the bottom floor, she finds nine more people who lost their tickets.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    14.743,
+    14.843
+   ],
+   [
+    "the",
+    14.843,
+    14.893
+   ],
+   [
+    "bottom",
+    14.943,
+    15.293
+   ],
+   [
+    "floor,",
+    15.368,
+    15.668
+   ],
+   [
+    "she",
+    15.743,
+    15.818
+   ],
+   [
+    "finds",
+    15.868,
+    16.168
+   ],
+   [
+    "nine",
+    16.243,
+    16.518
+   ],
+   [
+    "more",
+    16.568,
+    16.73
+   ],
+   [
+    "people",
+    16.793,
+    17.118
+   ],
+   [
+    "who",
+    17.143,
+    17.243
+   ],
+   [
+    "lost",
+    17.293,
+    17.53
+   ],
+   [
+    "their",
+    17.568,
+    17.67
+   ],
+   [
+    "tickets.",
+    17.743,
+    18.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s463_006": {
+  "start": 18.215,
+  "end": 20.785,
+  "onsets": [],
+  "text": "They've got a couch, a barber, and a mayor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They've",
+    18.568,
+    18.668
+   ],
+   [
+    "got",
+    18.718,
+    18.843
+   ],
+   [
+    "a",
+    18.868,
+    18.918
+   ],
+   [
+    "couch,",
+    18.993,
+    19.46
+   ],
+   [
+    "a",
+    19.593,
+    19.643
+   ],
+   [
+    "barber,",
+    19.718,
+    20.143
+   ],
+   [
+    "and",
+    20.218,
+    20.293
+   ],
+   [
+    "a",
+    20.318,
+    20.343
+   ],
+   [
+    "mayor.",
+    20.393,
+    20.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s463_007": {
+  "start": 20.785,
+  "end": 23.325,
+  "onsets": [],
+  "text": "By Sunday, she's got curtains and a cat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    21.168,
+    21.318
+   ],
+   [
+    "Sunday,",
+    21.393,
+    21.743
+   ],
+   [
+    "she's",
+    21.818,
+    21.943
+   ],
+   [
+    "got",
+    21.993,
+    22.14
+   ],
+   [
+    "curtains",
+    22.268,
+    22.718
+   ],
+   [
+    "and",
+    22.768,
+    22.843
+   ],
+   [
+    "a",
+    22.868,
+    22.893
+   ],
+   [
+    "cat.",
+    22.968,
+    23.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s463_008": {
+  "start": 23.325,
+  "end": 27.085,
+  "onsets": [],
+  "text": "On Monday, the gate opens, and nobody leaves, because it's taco night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    23.593,
+    23.718
+   ],
+   [
+    "Monday,",
+    23.768,
+    24.143
+   ],
+   [
+    "the",
+    24.193,
+    24.243
+   ],
+   [
+    "gate",
+    24.293,
+    24.49
+   ],
+   [
+    "opens,",
+    24.568,
+    24.993
+   ],
+   [
+    "and",
+    25.043,
+    25.118
+   ],
+   [
+    "nobody",
+    25.168,
+    25.568
+   ],
+   [
+    "leaves,",
+    25.618,
+    25.968
+   ],
+   [
+    "because",
+    26.018,
+    26.218
+   ],
+   [
+    "it's",
+    26.243,
+    26.38
+   ],
+   [
+    "taco",
+    26.443,
+    26.843
+   ],
+   [
+    "night.",
+    26.893,
+    27.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s463_009": {
+  "start": 27.085,
+  "end": 30.93,
+  "onsets": [],
+  "text": "Somebody knocks on her car window and asks to borrow some sugar.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Somebody",
+    27.568,
+    27.943
+   ],
+   [
+    "knocks",
+    27.993,
+    28.268
+   ],
+   [
+    "on",
+    28.293,
+    28.368
+   ],
+   [
+    "her",
+    28.393,
+    28.468
+   ],
+   [
+    "car",
+    28.543,
+    28.818
+   ],
+   [
+    "window",
+    28.868,
+    29.243
+   ],
+   [
+    "and",
+    29.293,
+    29.368
+   ],
+   [
+    "asks",
+    29.443,
+    29.71
+   ],
+   [
+    "to",
+    29.768,
+    29.843
+   ],
+   [
+    "borrow",
+    29.893,
+    30.243
+   ],
+   [
+    "some",
+    30.293,
+    30.443
+   ],
+   [
+    "sugar.",
+    30.518,
+    30.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

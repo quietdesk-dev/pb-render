@@ -1,0 +1,637 @@
+{
+ "s470_001": {
+  "start": 0.0,
+  "end": 3.625,
+  "onsets": [],
+  "text": "This girl put a camera on her cat and called the police. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.47
+   ],
+   [
+    "put",
+    0.526,
+    0.626
+   ],
+   [
+    "a",
+    0.651,
+    0.676
+   ],
+   [
+    "camera",
+    0.751,
+    1.076
+   ],
+   [
+    "on",
+    1.101,
+    1.201
+   ],
+   [
+    "her",
+    1.226,
+    1.326
+   ],
+   [
+    "cat",
+    1.401,
+    1.626
+   ],
+   [
+    "and",
+    1.651,
+    1.726
+   ],
+   [
+    "called",
+    1.776,
+    2.026
+   ],
+   [
+    "the",
+    2.051,
+    2.101
+   ],
+   [
+    "police.",
+    2.151,
+    2.67
+   ],
+   [
+    "Here's",
+    2.926,
+    3.176
+   ],
+   [
+    "why.",
+    3.251,
+    3.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s470_002": {
+  "start": 3.625,
+  "end": 6.495,
+  "onsets": [],
+  "text": "Her cat goes out every night, and she wants to know where.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    3.976,
+    4.051
+   ],
+   [
+    "cat",
+    4.101,
+    4.326
+   ],
+   [
+    "goes",
+    4.376,
+    4.551
+   ],
+   [
+    "out",
+    4.601,
+    4.751
+   ],
+   [
+    "every",
+    4.801,
+    5.051
+   ],
+   [
+    "night,",
+    5.101,
+    5.326
+   ],
+   [
+    "and",
+    5.376,
+    5.451
+   ],
+   [
+    "she",
+    5.501,
+    5.576
+   ],
+   [
+    "wants",
+    5.626,
+    5.826
+   ],
+   [
+    "to",
+    5.876,
+    5.926
+   ],
+   [
+    "know",
+    5.976,
+    6.151
+   ],
+   [
+    "where.",
+    6.201,
+    6.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s470_003": {
+  "start": 6.495,
+  "end": 9.825,
+  "onsets": [],
+  "text": "She clips a tiny camera to his collar and opens the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.851,
+    6.926
+   ],
+   [
+    "clips",
+    6.976,
+    7.201
+   ],
+   [
+    "a",
+    7.226,
+    7.276
+   ],
+   [
+    "tiny",
+    7.351,
+    7.676
+   ],
+   [
+    "camera",
+    7.751,
+    8.076
+   ],
+   [
+    "to",
+    8.126,
+    8.201
+   ],
+   [
+    "his",
+    8.226,
+    8.35
+   ],
+   [
+    "collar",
+    8.426,
+    8.801
+   ],
+   [
+    "and",
+    8.851,
+    8.926
+   ],
+   [
+    "opens",
+    8.976,
+    9.351
+   ],
+   [
+    "the",
+    9.401,
+    9.451
+   ],
+   [
+    "door.",
+    9.501,
+    9.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s470_004": {
+  "start": 9.825,
+  "end": 11.995,
+  "onsets": [],
+  "text": "At breakfast, she watches the video.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    10.226,
+    10.301
+   ],
+   [
+    "breakfast,",
+    10.351,
+    10.801
+   ],
+   [
+    "she",
+    10.876,
+    10.951
+   ],
+   [
+    "watches",
+    11.001,
+    11.376
+   ],
+   [
+    "the",
+    11.426,
+    11.476
+   ],
+   [
+    "video.",
+    11.526,
+    11.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s470_005": {
+  "start": 11.995,
+  "end": 15.435,
+  "onsets": [],
+  "text": "The cat goes under a fence and into a stranger's garage.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.301,
+    12.351
+   ],
+   [
+    "cat",
+    12.401,
+    12.626
+   ],
+   [
+    "goes",
+    12.676,
+    12.901
+   ],
+   [
+    "under",
+    12.926,
+    13.101
+   ],
+   [
+    "a",
+    13.126,
+    13.176
+   ],
+   [
+    "fence",
+    13.251,
+    13.551
+   ],
+   [
+    "and",
+    13.601,
+    13.676
+   ],
+   [
+    "into",
+    13.701,
+    13.901
+   ],
+   [
+    "a",
+    13.951,
+    13.976
+   ],
+   [
+    "stranger's",
+    14.026,
+    14.576
+   ],
+   [
+    "garage.",
+    14.626,
+    15.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s470_006": {
+  "start": 15.435,
+  "end": 18.465,
+  "onsets": [],
+  "text": "And there's her bike, the one somebody stole last summer.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    15.745,
+    15.82
+   ],
+   [
+    "there's",
+    15.845,
+    15.995
+   ],
+   [
+    "her",
+    16.02,
+    16.12
+   ],
+   [
+    "bike,",
+    16.195,
+    16.49
+   ],
+   [
+    "the",
+    16.57,
+    16.645
+   ],
+   [
+    "one",
+    16.72,
+    16.895
+   ],
+   [
+    "somebody",
+    16.97,
+    17.37
+   ],
+   [
+    "stole",
+    17.445,
+    17.77
+   ],
+   [
+    "last",
+    17.82,
+    18.07
+   ],
+   [
+    "summer.",
+    18.12,
+    18.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s470_007": {
+  "start": 18.465,
+  "end": 21.705,
+  "onsets": [],
+  "text": "There are thirty more behind it, so she calls the police.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There",
+    18.77,
+    18.87
+   ],
+   [
+    "are",
+    18.895,
+    18.995
+   ],
+   [
+    "thirty",
+    19.07,
+    19.32
+   ],
+   [
+    "more",
+    19.37,
+    19.545
+   ],
+   [
+    "behind",
+    19.595,
+    20.02
+   ],
+   [
+    "it,",
+    20.07,
+    20.145
+   ],
+   [
+    "so",
+    20.22,
+    20.32
+   ],
+   [
+    "she",
+    20.37,
+    20.445
+   ],
+   [
+    "calls",
+    20.495,
+    20.77
+   ],
+   [
+    "the",
+    20.82,
+    20.87
+   ],
+   [
+    "police.",
+    20.92,
+    21.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s470_008": {
+  "start": 21.705,
+  "end": 25.285,
+  "onsets": [],
+  "text": "Nobody knows the address, so two officers crawl after the cat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Nobody",
+    21.945,
+    22.32
+   ],
+   [
+    "knows",
+    22.37,
+    22.62
+   ],
+   [
+    "the",
+    22.67,
+    22.77
+   ],
+   [
+    "address,",
+    22.82,
+    23.245
+   ],
+   [
+    "so",
+    23.32,
+    23.445
+   ],
+   [
+    "two",
+    23.52,
+    23.695
+   ],
+   [
+    "officers",
+    23.745,
+    24.295
+   ],
+   [
+    "crawl",
+    24.37,
+    24.67
+   ],
+   [
+    "after",
+    24.72,
+    24.92
+   ],
+   [
+    "the",
+    24.945,
+    24.995
+   ],
+   [
+    "cat.",
+    25.045,
+    25.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s470_009": {
+  "start": 25.285,
+  "end": 28.22,
+  "onsets": [],
+  "text": "They give the cat a badge, and he pushes it off the table.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    25.645,
+    25.72
+   ],
+   [
+    "give",
+    25.77,
+    25.895
+   ],
+   [
+    "the",
+    25.92,
+    25.97
+   ],
+   [
+    "cat",
+    26.02,
+    26.22
+   ],
+   [
+    "a",
+    26.245,
+    26.27
+   ],
+   [
+    "badge,",
+    26.32,
+    26.695
+   ],
+   [
+    "and",
+    26.745,
+    26.82
+   ],
+   [
+    "he",
+    26.845,
+    26.92
+   ],
+   [
+    "pushes",
+    26.97,
+    27.295
+   ],
+   [
+    "it",
+    27.345,
+    27.395
+   ],
+   [
+    "off",
+    27.445,
+    27.62
+   ],
+   [
+    "the",
+    27.645,
+    27.695
+   ],
+   [
+    "table.",
+    27.745,
+    28.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
