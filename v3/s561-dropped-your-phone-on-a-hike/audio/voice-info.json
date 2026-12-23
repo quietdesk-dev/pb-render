@@ -1,0 +1,18 @@
+{
+ "stub": "s561-dropped-your-phone-on-a-hike",
+ "mode": "plain",
+ "phonemes": 558,
+ "batches": [
+  [
+   261,
+   296
+  ]
+ ],
+ "take_s": 30.727,
+ "words": 98,
+ "words_per_s": 3.19,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.652,
+ "problems": []
+}

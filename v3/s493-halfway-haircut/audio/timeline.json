@@ -1,0 +1,602 @@
+{
+ "s493_001": {
+  "start": 0.0,
+  "end": 3.715,
+  "onsets": [],
+  "text": "This guy cut his own hair and scared his whole street. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.52
+   ],
+   [
+    "cut",
+    0.576,
+    0.701
+   ],
+   [
+    "his",
+    0.726,
+    0.826
+   ],
+   [
+    "own",
+    0.876,
+    1.076
+   ],
+   [
+    "hair",
+    1.126,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "scared",
+    1.576,
+    1.851
+   ],
+   [
+    "his",
+    1.876,
+    1.976
+   ],
+   [
+    "whole",
+    2.026,
+    2.226
+   ],
+   [
+    "street.",
+    2.301,
+    2.56
+   ],
+   [
+    "Here's",
+    2.951,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s493_002": {
+  "start": 3.715,
+  "end": 6.505,
+  "onsets": [],
+  "text": "The biggest party of the year is in one hour.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.051,
+    4.101
+   ],
+   [
+    "biggest",
+    4.176,
+    4.46
+   ],
+   [
+    "party",
+    4.526,
+    4.876
+   ],
+   [
+    "of",
+    4.901,
+    5.001
+   ],
+   [
+    "the",
+    5.001,
+    5.076
+   ],
+   [
+    "year",
+    5.151,
+    5.401
+   ],
+   [
+    "is",
+    5.451,
+    5.551
+   ],
+   [
+    "in",
+    5.601,
+    5.701
+   ],
+   [
+    "one",
+    5.751,
+    5.926
+   ],
+   [
+    "hour.",
+    5.976,
+    6.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s493_003": {
+  "start": 6.505,
+  "end": 9.225,
+  "onsets": [],
+  "text": "He shaves one perfect side, and the clippers die.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.576,
+    6.651
+   ],
+   [
+    "shaves",
+    6.726,
+    7.076
+   ],
+   [
+    "one",
+    7.151,
+    7.326
+   ],
+   [
+    "perfect",
+    7.401,
+    7.826
+   ],
+   [
+    "side,",
+    7.901,
+    8.251
+   ],
+   [
+    "and",
+    8.301,
+    8.376
+   ],
+   [
+    "the",
+    8.401,
+    8.451
+   ],
+   [
+    "clippers",
+    8.501,
+    8.84
+   ],
+   [
+    "die.",
+    8.901,
+    9.225
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s493_004": {
+  "start": 9.225,
+  "end": 12.915,
+  "onsets": [],
+  "text": "His charger is at his dad's house, two hours away.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    9.576,
+    9.726
+   ],
+   [
+    "charger",
+    9.776,
+    10.276
+   ],
+   [
+    "is",
+    10.326,
+    10.401
+   ],
+   [
+    "at",
+    10.451,
+    10.501
+   ],
+   [
+    "his",
+    10.526,
+    10.651
+   ],
+   [
+    "dad's",
+    10.726,
+    11.051
+   ],
+   [
+    "house,",
+    11.101,
+    11.426
+   ],
+   [
+    "two",
+    11.501,
+    11.676
+   ],
+   [
+    "hours",
+    11.726,
+    12.026
+   ],
+   [
+    "away.",
+    12.076,
+    12.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s493_005": {
+  "start": 12.915,
+  "end": 16.955,
+  "onsets": [],
+  "text": "So he tries his mom's sewing scissors, and that makes it so much worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    13.221,
+    13.321
+   ],
+   [
+    "he",
+    13.346,
+    13.421
+   ],
+   [
+    "tries",
+    13.471,
+    13.746
+   ],
+   [
+    "his",
+    13.771,
+    13.896
+   ],
+   [
+    "mom's",
+    13.971,
+    14.346
+   ],
+   [
+    "sewing",
+    14.421,
+    14.721
+   ],
+   [
+    "scissors,",
+    14.796,
+    15.221
+   ],
+   [
+    "and",
+    15.271,
+    15.346
+   ],
+   [
+    "that",
+    15.396,
+    15.571
+   ],
+   [
+    "makes",
+    15.621,
+    15.821
+   ],
+   [
+    "it",
+    15.846,
+    15.946
+   ],
+   [
+    "so",
+    16.021,
+    16.171
+   ],
+   [
+    "much",
+    16.221,
+    16.39
+   ],
+   [
+    "worse.",
+    16.471,
+    16.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s493_006": {
+  "start": 16.955,
+  "end": 20.125,
+  "onsets": [],
+  "text": "He knocks on every door on the street and asks for clippers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    17.296,
+    17.371
+   ],
+   [
+    "knocks",
+    17.421,
+    17.721
+   ],
+   [
+    "on",
+    17.796,
+    17.871
+   ],
+   [
+    "every",
+    17.921,
+    18.171
+   ],
+   [
+    "door",
+    18.221,
+    18.446
+   ],
+   [
+    "on",
+    18.496,
+    18.596
+   ],
+   [
+    "the",
+    18.596,
+    18.646
+   ],
+   [
+    "street",
+    18.696,
+    18.971
+   ],
+   [
+    "and",
+    18.996,
+    19.071
+   ],
+   [
+    "asks",
+    19.146,
+    19.446
+   ],
+   [
+    "for",
+    19.496,
+    19.596
+   ],
+   [
+    "clippers.",
+    19.646,
+    20.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s493_007": {
+  "start": 20.125,
+  "end": 23.265,
+  "onsets": [],
+  "text": "One neighbor finally has a pair, but they're for a poodle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    20.546,
+    20.721
+   ],
+   [
+    "neighbor",
+    20.771,
+    21.071
+   ],
+   [
+    "finally",
+    21.146,
+    21.571
+   ],
+   [
+    "has",
+    21.621,
+    21.746
+   ],
+   [
+    "a",
+    21.746,
+    21.871
+   ],
+   [
+    "pair,",
+    21.871,
+    22.146
+   ],
+   [
+    "but",
+    22.196,
+    22.296
+   ],
+   [
+    "they're",
+    22.346,
+    22.596
+   ],
+   [
+    "for",
+    22.646,
+    22.796
+   ],
+   [
+    "a",
+    22.796,
+    22.921
+   ],
+   [
+    "poodle.",
+    22.921,
+    23.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s493_008": {
+  "start": 23.265,
+  "end": 24.845,
+  "onsets": [],
+  "text": "They're out of battery, too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They're",
+    23.596,
+    23.721
+   ],
+   [
+    "out",
+    23.796,
+    23.846
+   ],
+   [
+    "of",
+    23.896,
+    23.921
+   ],
+   [
+    "battery,",
+    23.971,
+    24.346
+   ],
+   [
+    "too.",
+    24.446,
+    24.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s493_009": {
+  "start": 24.845,
+  "end": 28.07,
+  "onsets": [],
+  "text": "In every photo from the party, he's standing sideways.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    25.121,
+    25.221
+   ],
+   [
+    "every",
+    25.271,
+    25.521
+   ],
+   [
+    "photo",
+    25.596,
+    25.946
+   ],
+   [
+    "from",
+    25.996,
+    26.146
+   ],
+   [
+    "the",
+    26.146,
+    26.196
+   ],
+   [
+    "party,",
+    26.246,
+    26.646
+   ],
+   [
+    "he's",
+    26.721,
+    26.821
+   ],
+   [
+    "standing",
+    26.871,
+    27.271
+   ],
+   [
+    "sideways.",
+    27.346,
+    27.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

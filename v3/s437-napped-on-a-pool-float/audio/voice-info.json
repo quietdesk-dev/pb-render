@@ -1,0 +1,18 @@
+{
+ "stub": "s437-napped-on-a-pool-float",
+ "mode": "plain",
+ "phonemes": 589,
+ "batches": [
+  [
+   270,
+   318
+  ]
+ ],
+ "take_s": 31.687,
+ "words": 105,
+ "words_per_s": 3.31,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.45,
+ "problems": []
+}

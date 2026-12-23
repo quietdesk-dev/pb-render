@@ -1,0 +1,627 @@
+{
+ "s561_001": {
+  "start": 0.0,
+  "end": 4.305,
+  "onsets": [],
+  "text": "This girl dropped her phone and spent the whole day upside down. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "dropped",
+    0.501,
+    0.751
+   ],
+   [
+    "her",
+    0.776,
+    0.851
+   ],
+   [
+    "phone",
+    0.926,
+    1.276
+   ],
+   [
+    "and",
+    1.301,
+    1.376
+   ],
+   [
+    "spent",
+    1.426,
+    1.626
+   ],
+   [
+    "the",
+    1.651,
+    1.701
+   ],
+   [
+    "whole",
+    1.751,
+    2.001
+   ],
+   [
+    "day",
+    2.051,
+    2.226
+   ],
+   [
+    "upside",
+    2.276,
+    2.701
+   ],
+   [
+    "down.",
+    2.751,
+    3.1
+   ],
+   [
+    "Here's",
+    3.401,
+    3.626
+   ],
+   [
+    "what",
+    3.676,
+    3.776
+   ],
+   [
+    "happened.",
+    3.826,
+    4.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s561_002": {
+  "start": 4.305,
+  "end": 7.185,
+  "onsets": [],
+  "text": "It slides down between two giant rocks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    4.651,
+    4.751
+   ],
+   [
+    "slides",
+    4.826,
+    5.251
+   ],
+   [
+    "down",
+    5.301,
+    5.576
+   ],
+   [
+    "between",
+    5.626,
+    5.901
+   ],
+   [
+    "two",
+    5.976,
+    6.176
+   ],
+   [
+    "giant",
+    6.226,
+    6.576
+   ],
+   [
+    "rocks.",
+    6.626,
+    7.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s561_003": {
+  "start": 7.185,
+  "end": 10.745,
+  "onsets": [],
+  "text": "She lies down, reaches in, and slips in headfirst.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.551,
+    7.626
+   ],
+   [
+    "lies",
+    7.676,
+    8.026
+   ],
+   [
+    "down,",
+    8.076,
+    8.426
+   ],
+   [
+    "reaches",
+    8.526,
+    8.901
+   ],
+   [
+    "in,",
+    8.951,
+    9.151
+   ],
+   [
+    "and",
+    9.201,
+    9.276
+   ],
+   [
+    "slips",
+    9.351,
+    9.651
+   ],
+   [
+    "in",
+    9.701,
+    9.751
+   ],
+   [
+    "headfirst.",
+    9.801,
+    10.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s561_004": {
+  "start": 10.745,
+  "end": 14.265,
+  "onsets": [],
+  "text": "Only her feet stick out, and her phone's one inch from her hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Only",
+    10.801,
+    11.101
+   ],
+   [
+    "her",
+    11.126,
+    11.226
+   ],
+   [
+    "feet",
+    11.301,
+    11.526
+   ],
+   [
+    "stick",
+    11.576,
+    11.801
+   ],
+   [
+    "out,",
+    11.851,
+    12.076
+   ],
+   [
+    "and",
+    12.126,
+    12.201
+   ],
+   [
+    "her",
+    12.226,
+    12.301
+   ],
+   [
+    "phone's",
+    12.376,
+    12.751
+   ],
+   [
+    "one",
+    12.826,
+    13.001
+   ],
+   [
+    "inch",
+    13.051,
+    13.201
+   ],
+   [
+    "from",
+    13.251,
+    13.351
+   ],
+   [
+    "her",
+    13.376,
+    13.451
+   ],
+   [
+    "hand.",
+    13.501,
+    13.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s561_005": {
+  "start": 14.265,
+  "end": 17.755,
+  "onsets": [],
+  "text": "Something like this really happened, and it took rescuers hours.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Something",
+    14.586,
+    14.861
+   ],
+   [
+    "like",
+    14.886,
+    15.0
+   ],
+   [
+    "this",
+    15.061,
+    15.236
+   ],
+   [
+    "really",
+    15.286,
+    15.536
+   ],
+   [
+    "happened,",
+    15.586,
+    15.961
+   ],
+   [
+    "and",
+    16.011,
+    16.086
+   ],
+   [
+    "it",
+    16.111,
+    16.161
+   ],
+   [
+    "took",
+    16.211,
+    16.386
+   ],
+   [
+    "rescuers",
+    16.436,
+    16.911
+   ],
+   [
+    "hours.",
+    16.986,
+    17.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s561_006": {
+  "start": 17.755,
+  "end": 19.955,
+  "onsets": [],
+  "text": "Ten people move the rocks one at a time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Ten",
+    17.811,
+    18.011
+   ],
+   [
+    "people",
+    18.061,
+    18.361
+   ],
+   [
+    "move",
+    18.411,
+    18.611
+   ],
+   [
+    "the",
+    18.636,
+    18.711
+   ],
+   [
+    "rocks",
+    18.761,
+    19.086
+   ],
+   [
+    "one",
+    19.161,
+    19.336
+   ],
+   [
+    "at",
+    19.386,
+    19.411
+   ],
+   [
+    "a",
+    19.411,
+    19.561
+   ],
+   [
+    "time.",
+    19.561,
+    19.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s561_007": {
+  "start": 19.955,
+  "end": 22.945,
+  "onsets": [],
+  "text": "Her friend feeds her crackers on a very long stick.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    20.311,
+    20.386
+   ],
+   [
+    "friend",
+    20.461,
+    20.736
+   ],
+   [
+    "feeds",
+    20.811,
+    21.036
+   ],
+   [
+    "her",
+    21.061,
+    21.136
+   ],
+   [
+    "crackers",
+    21.186,
+    21.661
+   ],
+   [
+    "on",
+    21.686,
+    21.761
+   ],
+   [
+    "a",
+    21.786,
+    21.811
+   ],
+   [
+    "very",
+    21.861,
+    22.111
+   ],
+   [
+    "long",
+    22.161,
+    22.436
+   ],
+   [
+    "stick.",
+    22.511,
+    22.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s561_008": {
+  "start": 22.945,
+  "end": 26.825,
+  "onsets": [],
+  "text": "At sunset, they pull her out like a carrot, with a very red face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    23.311,
+    23.411
+   ],
+   [
+    "sunset,",
+    23.486,
+    23.92
+   ],
+   [
+    "they",
+    24.111,
+    24.186
+   ],
+   [
+    "pull",
+    24.236,
+    24.436
+   ],
+   [
+    "her",
+    24.461,
+    24.561
+   ],
+   [
+    "out",
+    24.611,
+    24.761
+   ],
+   [
+    "like",
+    24.786,
+    24.911
+   ],
+   [
+    "a",
+    24.936,
+    24.986
+   ],
+   [
+    "carrot,",
+    25.061,
+    25.461
+   ],
+   [
+    "with",
+    25.511,
+    25.611
+   ],
+   [
+    "a",
+    25.636,
+    25.686
+   ],
+   [
+    "very",
+    25.761,
+    26.036
+   ],
+   [
+    "red",
+    26.086,
+    26.261
+   ],
+   [
+    "face.",
+    26.336,
+    26.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s561_009": {
+  "start": 26.825,
+  "end": 30.49,
+  "onsets": [],
+  "text": "Her phone's still down there, and a lizard's answered two calls.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    27.136,
+    27.211
+   ],
+   [
+    "phone's",
+    27.286,
+    27.686
+   ],
+   [
+    "still",
+    27.761,
+    27.986
+   ],
+   [
+    "down",
+    28.061,
+    28.361
+   ],
+   [
+    "there,",
+    28.411,
+    28.586
+   ],
+   [
+    "and",
+    28.636,
+    28.711
+   ],
+   [
+    "a",
+    28.736,
+    28.786
+   ],
+   [
+    "lizard's",
+    28.836,
+    29.236
+   ],
+   [
+    "answered",
+    29.286,
+    29.6
+   ],
+   [
+    "two",
+    29.686,
+    29.83
+   ],
+   [
+    "calls.",
+    29.911,
+    30.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

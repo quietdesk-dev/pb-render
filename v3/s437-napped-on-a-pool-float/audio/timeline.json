@@ -1,0 +1,662 @@
+{
+ "s437_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This girl napped on a pool float and woke up lost. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "napped",
+    0.576,
+    0.801
+   ],
+   [
+    "on",
+    0.826,
+    0.901
+   ],
+   [
+    "a",
+    0.926,
+    0.976
+   ],
+   [
+    "pool",
+    1.051,
+    1.326
+   ],
+   [
+    "float",
+    1.401,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "woke",
+    1.851,
+    2.051
+   ],
+   [
+    "up",
+    2.076,
+    2.226
+   ],
+   [
+    "lost.",
+    2.276,
+    2.68
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s437_002": {
+  "start": 3.725,
+  "end": 6.705,
+  "onsets": [],
+  "text": "She brings a giant pink flamingo to the beach.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.101,
+    4.176
+   ],
+   [
+    "brings",
+    4.226,
+    4.451
+   ],
+   [
+    "a",
+    4.501,
+    4.551
+   ],
+   [
+    "giant",
+    4.626,
+    5.01
+   ],
+   [
+    "pink",
+    5.126,
+    5.376
+   ],
+   [
+    "flamingo",
+    5.451,
+    5.976
+   ],
+   [
+    "to",
+    6.026,
+    6.076
+   ],
+   [
+    "the",
+    6.101,
+    6.151
+   ],
+   [
+    "beach.",
+    6.201,
+    6.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s437_003": {
+  "start": 6.705,
+  "end": 10.385,
+  "onsets": [],
+  "text": "The water's only up to her ankles, so she closes her eyes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    6.951,
+    7.026
+   ],
+   [
+    "water's",
+    7.076,
+    7.426
+   ],
+   [
+    "only",
+    7.476,
+    7.776
+   ],
+   [
+    "up",
+    7.801,
+    7.951
+   ],
+   [
+    "to",
+    8.001,
+    8.051
+   ],
+   [
+    "her",
+    8.076,
+    8.2
+   ],
+   [
+    "ankles,",
+    8.276,
+    8.676
+   ],
+   [
+    "so",
+    8.751,
+    8.851
+   ],
+   [
+    "she",
+    8.901,
+    8.976
+   ],
+   [
+    "closes",
+    9.026,
+    9.401
+   ],
+   [
+    "her",
+    9.426,
+    9.551
+   ],
+   [
+    "eyes.",
+    9.626,
+    10.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s437_004": {
+  "start": 10.385,
+  "end": 14.705,
+  "onsets": [],
+  "text": "But the wind blows away from the beach, and the flamingo works like a sail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    10.426,
+    10.526
+   ],
+   [
+    "the",
+    10.551,
+    10.626
+   ],
+   [
+    "wind",
+    10.701,
+    11.026
+   ],
+   [
+    "blows",
+    11.101,
+    11.401
+   ],
+   [
+    "away",
+    11.451,
+    11.701
+   ],
+   [
+    "from",
+    11.751,
+    11.901
+   ],
+   [
+    "the",
+    11.901,
+    11.951
+   ],
+   [
+    "beach,",
+    12.001,
+    12.301
+   ],
+   [
+    "and",
+    12.376,
+    12.451
+   ],
+   [
+    "the",
+    12.476,
+    12.526
+   ],
+   [
+    "flamingo",
+    12.576,
+    13.176
+   ],
+   [
+    "works",
+    13.251,
+    13.526
+   ],
+   [
+    "like",
+    13.576,
+    13.726
+   ],
+   [
+    "a",
+    13.726,
+    13.901
+   ],
+   [
+    "sail.",
+    13.901,
+    14.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s437_005": {
+  "start": 14.705,
+  "end": 17.515,
+  "onsets": [],
+  "text": "Two hours later, she wakes up, and there's no beach.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    14.991,
+    15.141
+   ],
+   [
+    "hours",
+    15.191,
+    15.491
+   ],
+   [
+    "later,",
+    15.541,
+    15.766
+   ],
+   [
+    "she",
+    15.841,
+    15.916
+   ],
+   [
+    "wakes",
+    15.966,
+    16.191
+   ],
+   [
+    "up,",
+    16.241,
+    16.391
+   ],
+   [
+    "and",
+    16.441,
+    16.516
+   ],
+   [
+    "there's",
+    16.541,
+    16.716
+   ],
+   [
+    "no",
+    16.766,
+    16.941
+   ],
+   [
+    "beach.",
+    17.016,
+    17.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s437_006": {
+  "start": 17.515,
+  "end": 20.785,
+  "onsets": [],
+  "text": "She yells, she waves, and she paddles with her flip-flops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    17.791,
+    17.916
+   ],
+   [
+    "yells,",
+    17.991,
+    18.416
+   ],
+   [
+    "she",
+    18.491,
+    18.591
+   ],
+   [
+    "waves,",
+    18.666,
+    19.091
+   ],
+   [
+    "and",
+    19.141,
+    19.216
+   ],
+   [
+    "she",
+    19.266,
+    19.341
+   ],
+   [
+    "paddles",
+    19.416,
+    19.841
+   ],
+   [
+    "with",
+    19.866,
+    19.966
+   ],
+   [
+    "her",
+    19.991,
+    20.066
+   ],
+   [
+    "flip-flops.",
+    20.141,
+    20.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s437_007": {
+  "start": 20.785,
+  "end": 24.155,
+  "onsets": [],
+  "text": "A seagull lands on the flamingo's head and stares at her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.131,
+    21.291
+   ],
+   [
+    "seagull",
+    21.291,
+    21.616
+   ],
+   [
+    "lands",
+    21.666,
+    21.941
+   ],
+   [
+    "on",
+    21.991,
+    22.091
+   ],
+   [
+    "the",
+    22.091,
+    22.141
+   ],
+   [
+    "flamingo's",
+    22.191,
+    22.741
+   ],
+   [
+    "head",
+    22.791,
+    23.041
+   ],
+   [
+    "and",
+    23.066,
+    23.141
+   ],
+   [
+    "stares",
+    23.216,
+    23.591
+   ],
+   [
+    "at",
+    23.666,
+    23.741
+   ],
+   [
+    "her.",
+    23.766,
+    23.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s437_008": {
+  "start": 24.155,
+  "end": 27.725,
+  "onsets": [],
+  "text": "At sunset, a fishing boat spots something pink and pulls her in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    24.316,
+    24.416
+   ],
+   [
+    "sunset,",
+    24.491,
+    24.93
+   ],
+   [
+    "a",
+    25.166,
+    25.216
+   ],
+   [
+    "fishing",
+    25.291,
+    25.591
+   ],
+   [
+    "boat",
+    25.641,
+    25.866
+   ],
+   [
+    "spots",
+    25.916,
+    26.166
+   ],
+   [
+    "something",
+    26.216,
+    26.491
+   ],
+   [
+    "pink",
+    26.566,
+    26.841
+   ],
+   [
+    "and",
+    26.891,
+    26.966
+   ],
+   [
+    "pulls",
+    27.016,
+    27.266
+   ],
+   [
+    "her",
+    27.291,
+    27.391
+   ],
+   [
+    "in.",
+    27.441,
+    27.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s437_009": {
+  "start": 27.725,
+  "end": 31.687,
+  "onsets": [],
+  "text": "The captain hangs the flamingo on his wall, next to his biggest fish.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.091,
+    28.141
+   ],
+   [
+    "captain",
+    28.191,
+    28.566
+   ],
+   [
+    "hangs",
+    28.616,
+    28.916
+   ],
+   [
+    "the",
+    28.941,
+    28.991
+   ],
+   [
+    "flamingo",
+    29.041,
+    29.591
+   ],
+   [
+    "on",
+    29.616,
+    29.716
+   ],
+   [
+    "his",
+    29.741,
+    29.866
+   ],
+   [
+    "wall,",
+    29.941,
+    30.266
+   ],
+   [
+    "next",
+    30.341,
+    30.566
+   ],
+   [
+    "to",
+    30.591,
+    30.641
+   ],
+   [
+    "his",
+    30.666,
+    30.791
+   ],
+   [
+    "biggest",
+    30.866,
+    31.191
+   ],
+   [
+    "fish.",
+    31.266,
+    31.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

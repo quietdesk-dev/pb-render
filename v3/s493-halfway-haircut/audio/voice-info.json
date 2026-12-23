@@ -1,0 +1,18 @@
+{
+ "stub": "s493-halfway-haircut",
+ "mode": "b300",
+ "phonemes": 509,
+ "batches": [
+  [
+   224,
+   284
+  ]
+ ],
+ "take_s": 28.316,
+ "words": 93,
+ "words_per_s": 3.28,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.281,
+ "problems": []
+}
