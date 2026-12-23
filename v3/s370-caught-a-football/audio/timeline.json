@@ -1,0 +1,657 @@
+{
+ "s370_001": {
+  "start": 0.0,
+  "end": 3.595,
+  "onsets": [],
+  "text": "This guy caught a football and ended up at the doctor. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "caught",
+    0.526,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.726
+   ],
+   [
+    "football",
+    0.801,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "ended",
+    1.451,
+    1.701
+   ],
+   [
+    "up",
+    1.726,
+    1.851
+   ],
+   [
+    "at",
+    1.876,
+    1.926
+   ],
+   [
+    "the",
+    1.951,
+    2.001
+   ],
+   [
+    "doctor.",
+    2.051,
+    2.53
+   ],
+   [
+    "Here's",
+    2.876,
+    3.151
+   ],
+   [
+    "why.",
+    3.226,
+    3.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s370_002": {
+  "start": 3.595,
+  "end": 6.095,
+  "onsets": [],
+  "text": "He's playing catch in the street with his friends.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.901,
+    4.04
+   ],
+   [
+    "playing",
+    4.101,
+    4.426
+   ],
+   [
+    "catch",
+    4.501,
+    4.801
+   ],
+   [
+    "in",
+    4.826,
+    4.926
+   ],
+   [
+    "the",
+    4.926,
+    4.976
+   ],
+   [
+    "street",
+    5.026,
+    5.301
+   ],
+   [
+    "with",
+    5.326,
+    5.426
+   ],
+   [
+    "his",
+    5.451,
+    5.576
+   ],
+   [
+    "friends.",
+    5.651,
+    6.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s370_003": {
+  "start": 6.095,
+  "end": 10.215,
+  "onsets": [],
+  "text": "A hard pass comes in, and the ball jams straight into his fingertip.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    6.476,
+    6.526
+   ],
+   [
+    "hard",
+    6.601,
+    6.9
+   ],
+   [
+    "pass",
+    6.976,
+    7.251
+   ],
+   [
+    "comes",
+    7.301,
+    7.576
+   ],
+   [
+    "in,",
+    7.626,
+    7.826
+   ],
+   [
+    "and",
+    7.876,
+    7.951
+   ],
+   [
+    "the",
+    7.976,
+    8.026
+   ],
+   [
+    "ball",
+    8.076,
+    8.376
+   ],
+   [
+    "jams",
+    8.451,
+    8.826
+   ],
+   [
+    "straight",
+    8.901,
+    9.226
+   ],
+   [
+    "into",
+    9.251,
+    9.401
+   ],
+   [
+    "his",
+    9.426,
+    9.551
+   ],
+   [
+    "fingertip.",
+    9.601,
+    10.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s370_004": {
+  "start": 10.215,
+  "end": 13.705,
+  "onsets": [],
+  "text": "Now the tip of his finger droops, and he can't straighten it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    10.601,
+    10.851
+   ],
+   [
+    "the",
+    10.901,
+    10.951
+   ],
+   [
+    "tip",
+    11.001,
+    11.176
+   ],
+   [
+    "of",
+    11.201,
+    11.251
+   ],
+   [
+    "his",
+    11.276,
+    11.401
+   ],
+   [
+    "finger",
+    11.451,
+    11.701
+   ],
+   [
+    "droops,",
+    11.776,
+    12.101
+   ],
+   [
+    "and",
+    12.151,
+    12.226
+   ],
+   [
+    "he",
+    12.251,
+    12.326
+   ],
+   [
+    "can't",
+    12.376,
+    12.626
+   ],
+   [
+    "straighten",
+    12.701,
+    13.126
+   ],
+   [
+    "it.",
+    13.176,
+    13.226
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s370_005": {
+  "start": 13.705,
+  "end": 17.095,
+  "onsets": [],
+  "text": "The ball tore the tiny cord that pulls the tip up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.985,
+    14.06
+   ],
+   [
+    "ball",
+    14.11,
+    14.38
+   ],
+   [
+    "tore",
+    14.46,
+    14.735
+   ],
+   [
+    "the",
+    14.785,
+    14.86
+   ],
+   [
+    "tiny",
+    14.935,
+    15.31
+   ],
+   [
+    "cord",
+    15.385,
+    15.71
+   ],
+   [
+    "that",
+    15.76,
+    15.835
+   ],
+   [
+    "pulls",
+    15.91,
+    16.21
+   ],
+   [
+    "the",
+    16.26,
+    16.31
+   ],
+   [
+    "tip",
+    16.36,
+    16.585
+   ],
+   [
+    "up.",
+    16.635,
+    16.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s370_006": {
+  "start": 17.095,
+  "end": 19.605,
+  "onsets": [],
+  "text": "At the clinic, the doctor calls it mallet finger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    17.26,
+    17.335
+   ],
+   [
+    "the",
+    17.36,
+    17.41
+   ],
+   [
+    "clinic,",
+    17.46,
+    17.78
+   ],
+   [
+    "the",
+    17.86,
+    17.91
+   ],
+   [
+    "doctor",
+    17.96,
+    18.335
+   ],
+   [
+    "calls",
+    18.41,
+    18.66
+   ],
+   [
+    "it",
+    18.71,
+    18.81
+   ],
+   [
+    "mallet",
+    18.86,
+    19.185
+   ],
+   [
+    "finger.",
+    19.26,
+    19.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s370_007": {
+  "start": 19.605,
+  "end": 22.705,
+  "onsets": [],
+  "text": "He has to wear a splint on it, day and night, for weeks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.96,
+    20.035
+   ],
+   [
+    "has",
+    20.06,
+    20.21
+   ],
+   [
+    "to",
+    20.26,
+    20.335
+   ],
+   [
+    "wear",
+    20.385,
+    20.56
+   ],
+   [
+    "a",
+    20.585,
+    20.61
+   ],
+   [
+    "splint",
+    20.685,
+    20.985
+   ],
+   [
+    "on",
+    21.01,
+    21.16
+   ],
+   [
+    "it,",
+    21.21,
+    21.31
+   ],
+   [
+    "day",
+    21.385,
+    21.635
+   ],
+   [
+    "and",
+    21.685,
+    21.76
+   ],
+   [
+    "night,",
+    21.81,
+    22.06
+   ],
+   [
+    "for",
+    22.135,
+    22.26
+   ],
+   [
+    "weeks.",
+    22.335,
+    22.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s370_008": {
+  "start": 22.705,
+  "end": 25.535,
+  "onsets": [],
+  "text": "If he bends it even once, the healing starts over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "If",
+    23.035,
+    23.11
+   ],
+   [
+    "he",
+    23.135,
+    23.21
+   ],
+   [
+    "bends",
+    23.26,
+    23.535
+   ],
+   [
+    "it",
+    23.56,
+    23.61
+   ],
+   [
+    "even",
+    23.66,
+    23.935
+   ],
+   [
+    "once,",
+    23.985,
+    24.285
+   ],
+   [
+    "the",
+    24.36,
+    24.41
+   ],
+   [
+    "healing",
+    24.46,
+    24.76
+   ],
+   [
+    "starts",
+    24.81,
+    25.11
+   ],
+   [
+    "over.",
+    25.135,
+    25.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s370_009": {
+  "start": 25.535,
+  "end": 29.063,
+  "onsets": [],
+  "text": "At the next game, his friends throw him a pillow instead of the ball.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    25.885,
+    25.96
+   ],
+   [
+    "the",
+    25.985,
+    26.035
+   ],
+   [
+    "next",
+    26.085,
+    26.32
+   ],
+   [
+    "game,",
+    26.385,
+    26.635
+   ],
+   [
+    "his",
+    26.685,
+    26.81
+   ],
+   [
+    "friends",
+    26.885,
+    27.235
+   ],
+   [
+    "throw",
+    27.31,
+    27.51
+   ],
+   [
+    "him",
+    27.535,
+    27.635
+   ],
+   [
+    "a",
+    27.635,
+    27.785
+   ],
+   [
+    "pillow",
+    27.785,
+    28.16
+   ],
+   [
+    "instead",
+    28.21,
+    28.51
+   ],
+   [
+    "of",
+    28.535,
+    28.61
+   ],
+   [
+    "the",
+    28.61,
+    28.66
+   ],
+   [
+    "ball.",
+    28.71,
+    29.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
