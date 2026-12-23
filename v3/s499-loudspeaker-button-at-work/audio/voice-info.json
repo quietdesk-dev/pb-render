@@ -1,0 +1,18 @@
+{
+ "stub": "s499-loudspeaker-button-at-work",
+ "mode": "plain",
+ "phonemes": 541,
+ "batches": [
+  [
+   272,
+   268
+  ]
+ ],
+ "take_s": 29.703,
+ "words": 100,
+ "words_per_s": 3.37,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.762,
+ "problems": []
+}

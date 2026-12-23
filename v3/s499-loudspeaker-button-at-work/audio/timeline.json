@@ -1,0 +1,637 @@
+{
+ "s499_001": {
+  "start": 0.0,
+  "end": 3.945,
+  "onsets": [],
+  "text": "This girl leaned on a button, and the store heard everything. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "leaned",
+    0.576,
+    0.851
+   ],
+   [
+    "on",
+    0.876,
+    0.976
+   ],
+   [
+    "a",
+    1.001,
+    1.051
+   ],
+   [
+    "button,",
+    1.126,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "the",
+    1.601,
+    1.651
+   ],
+   [
+    "store",
+    1.701,
+    2.026
+   ],
+   [
+    "heard",
+    2.076,
+    2.301
+   ],
+   [
+    "everything.",
+    2.351,
+    2.84
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s499_002": {
+  "start": 3.945,
+  "end": 7.375,
+  "onsets": [],
+  "text": "She's bored at the register, so she tells her friend some secrets.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.301,
+    4.451
+   ],
+   [
+    "bored",
+    4.526,
+    4.751
+   ],
+   [
+    "at",
+    4.776,
+    4.826
+   ],
+   [
+    "the",
+    4.851,
+    4.901
+   ],
+   [
+    "register,",
+    4.951,
+    5.401
+   ],
+   [
+    "so",
+    5.476,
+    5.576
+   ],
+   [
+    "she",
+    5.626,
+    5.701
+   ],
+   [
+    "tells",
+    5.751,
+    5.976
+   ],
+   [
+    "her",
+    6.001,
+    6.076
+   ],
+   [
+    "friend",
+    6.151,
+    6.451
+   ],
+   [
+    "some",
+    6.501,
+    6.651
+   ],
+   [
+    "secrets.",
+    6.726,
+    7.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s499_003": {
+  "start": 7.375,
+  "end": 10.675,
+  "onsets": [],
+  "text": "Her elbow's on the button that talks to the whole store.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    7.676,
+    7.751
+   ],
+   [
+    "elbow's",
+    7.876,
+    8.351
+   ],
+   [
+    "on",
+    8.401,
+    8.501
+   ],
+   [
+    "the",
+    8.501,
+    8.576
+   ],
+   [
+    "button",
+    8.651,
+    8.976
+   ],
+   [
+    "that",
+    9.026,
+    9.12
+   ],
+   [
+    "talks",
+    9.201,
+    9.526
+   ],
+   [
+    "to",
+    9.576,
+    9.601
+   ],
+   [
+    "the",
+    9.651,
+    9.701
+   ],
+   [
+    "whole",
+    9.751,
+    9.951
+   ],
+   [
+    "store.",
+    10.026,
+    10.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s499_004": {
+  "start": 10.675,
+  "end": 14.705,
+  "onsets": [],
+  "text": "She says the bakery guy's so cute, she buys bread she doesn't eat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    10.776,
+    10.851
+   ],
+   [
+    "says",
+    10.901,
+    11.076
+   ],
+   [
+    "the",
+    11.101,
+    11.151
+   ],
+   [
+    "bakery",
+    11.201,
+    11.601
+   ],
+   [
+    "guy's",
+    11.676,
+    12.026
+   ],
+   [
+    "so",
+    12.076,
+    12.22
+   ],
+   [
+    "cute,",
+    12.301,
+    12.55
+   ],
+   [
+    "she",
+    12.801,
+    12.876
+   ],
+   [
+    "buys",
+    12.926,
+    13.276
+   ],
+   [
+    "bread",
+    13.351,
+    13.626
+   ],
+   [
+    "she",
+    13.676,
+    13.751
+   ],
+   [
+    "doesn't",
+    13.776,
+    14.001
+   ],
+   [
+    "eat.",
+    14.051,
+    14.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s499_005": {
+  "start": 14.705,
+  "end": 17.715,
+  "onsets": [],
+  "text": "In the bakery, a guy drops a whole wedding cake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    14.974,
+    15.074
+   ],
+   [
+    "the",
+    15.074,
+    15.124
+   ],
+   [
+    "bakery,",
+    15.174,
+    15.624
+   ],
+   [
+    "a",
+    15.624,
+    15.824
+   ],
+   [
+    "guy",
+    15.824,
+    16.124
+   ],
+   [
+    "drops",
+    16.174,
+    16.449
+   ],
+   [
+    "a",
+    16.449,
+    16.549
+   ],
+   [
+    "whole",
+    16.549,
+    16.799
+   ],
+   [
+    "wedding",
+    16.849,
+    17.124
+   ],
+   [
+    "cake.",
+    17.174,
+    17.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s499_006": {
+  "start": 17.715,
+  "end": 20.195,
+  "onsets": [],
+  "text": "Then she says her boss's wig is on backwards.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    17.749,
+    17.899
+   ],
+   [
+    "she",
+    17.949,
+    18.024
+   ],
+   [
+    "says",
+    18.074,
+    18.249
+   ],
+   [
+    "her",
+    18.274,
+    18.349
+   ],
+   [
+    "boss's",
+    18.424,
+    18.849
+   ],
+   [
+    "wig",
+    18.924,
+    19.149
+   ],
+   [
+    "is",
+    19.199,
+    19.274
+   ],
+   [
+    "on",
+    19.324,
+    19.499
+   ],
+   [
+    "backwards.",
+    19.549,
+    20.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s499_007": {
+  "start": 20.195,
+  "end": 23.285,
+  "onsets": [],
+  "text": "In his office, the boss slowly turns his hair around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    20.474,
+    20.524
+   ],
+   [
+    "his",
+    20.549,
+    20.674
+   ],
+   [
+    "office,",
+    20.724,
+    21.149
+   ],
+   [
+    "the",
+    21.224,
+    21.299
+   ],
+   [
+    "boss",
+    21.374,
+    21.649
+   ],
+   [
+    "slowly",
+    21.749,
+    22.12
+   ],
+   [
+    "turns",
+    22.174,
+    22.449
+   ],
+   [
+    "his",
+    22.474,
+    22.574
+   ],
+   [
+    "hair",
+    22.624,
+    22.799
+   ],
+   [
+    "around.",
+    22.849,
+    23.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s499_008": {
+  "start": 23.285,
+  "end": 26.285,
+  "onsets": [],
+  "text": "She looks up, and the whole store's staring at her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.674,
+    23.749
+   ],
+   [
+    "looks",
+    23.799,
+    23.999
+   ],
+   [
+    "up,",
+    24.049,
+    24.249
+   ],
+   [
+    "and",
+    24.299,
+    24.374
+   ],
+   [
+    "the",
+    24.399,
+    24.449
+   ],
+   [
+    "whole",
+    24.499,
+    24.724
+   ],
+   [
+    "store's",
+    24.799,
+    25.199
+   ],
+   [
+    "staring",
+    25.274,
+    25.674
+   ],
+   [
+    "at",
+    25.749,
+    25.824
+   ],
+   [
+    "her.",
+    25.849,
+    25.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s499_009": {
+  "start": 26.285,
+  "end": 29.38,
+  "onsets": [],
+  "text": "The bakery guy walks up and hands her a loaf of bread.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.449,
+    26.499
+   ],
+   [
+    "bakery",
+    26.549,
+    26.924
+   ],
+   [
+    "guy",
+    26.974,
+    27.249
+   ],
+   [
+    "walks",
+    27.299,
+    27.574
+   ],
+   [
+    "up",
+    27.624,
+    27.799
+   ],
+   [
+    "and",
+    27.824,
+    27.899
+   ],
+   [
+    "hands",
+    27.949,
+    28.199
+   ],
+   [
+    "her",
+    28.224,
+    28.324
+   ],
+   [
+    "a",
+    28.374,
+    28.424
+   ],
+   [
+    "loaf",
+    28.499,
+    28.749
+   ],
+   [
+    "of",
+    28.774,
+    28.849
+   ],
+   [
+    "bread.",
+    28.924,
+    29.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
