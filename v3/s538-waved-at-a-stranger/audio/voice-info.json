@@ -1,0 +1,18 @@
+{
+ "stub": "s538-waved-at-a-stranger",
+ "mode": "plain",
+ "phonemes": 538,
+ "batches": [
+  [
+   241,
+   296
+  ]
+ ],
+ "take_s": 28.593,
+ "words": 97,
+ "words_per_s": 3.39,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.714,
+ "problems": []
+}

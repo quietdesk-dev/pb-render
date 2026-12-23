@@ -1,0 +1,622 @@
+{
+ "s538_001": {
+  "start": 0.0,
+  "end": 4.315,
+  "onsets": [],
+  "text": "This guy waved at a stranger and ended up in another country. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.576
+   ],
+   [
+    "waved",
+    0.651,
+    0.976
+   ],
+   [
+    "at",
+    1.026,
+    1.051
+   ],
+   [
+    "a",
+    1.051,
+    1.226
+   ],
+   [
+    "stranger",
+    1.226,
+    1.776
+   ],
+   [
+    "and",
+    1.826,
+    1.901
+   ],
+   [
+    "ended",
+    1.951,
+    2.201
+   ],
+   [
+    "up",
+    2.276,
+    2.376
+   ],
+   [
+    "in",
+    2.401,
+    2.451
+   ],
+   [
+    "another",
+    2.476,
+    2.74
+   ],
+   [
+    "country.",
+    2.801,
+    3.26
+   ],
+   [
+    "Here's",
+    3.551,
+    3.801
+   ],
+   [
+    "why.",
+    3.876,
+    4.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s538_002": {
+  "start": 4.315,
+  "end": 7.725,
+  "onsets": [],
+  "text": "A girl smiles and waves at him, so he waves back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    4.626,
+    4.676
+   ],
+   [
+    "girl",
+    4.726,
+    4.976
+   ],
+   [
+    "smiles",
+    5.076,
+    5.651
+   ],
+   [
+    "and",
+    5.701,
+    5.776
+   ],
+   [
+    "waves",
+    5.851,
+    6.151
+   ],
+   [
+    "at",
+    6.201,
+    6.251
+   ],
+   [
+    "him,",
+    6.276,
+    6.451
+   ],
+   [
+    "so",
+    6.526,
+    6.626
+   ],
+   [
+    "he",
+    6.651,
+    6.726
+   ],
+   [
+    "waves",
+    6.776,
+    7.08
+   ],
+   [
+    "back.",
+    7.151,
+    7.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s538_003": {
+  "start": 7.725,
+  "end": 9.725,
+  "onsets": [],
+  "text": "She was waving at the guy behind him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.826,
+    7.901
+   ],
+   [
+    "was",
+    7.926,
+    8.026
+   ],
+   [
+    "waving",
+    8.101,
+    8.451
+   ],
+   [
+    "at",
+    8.501,
+    8.551
+   ],
+   [
+    "the",
+    8.576,
+    8.626
+   ],
+   [
+    "guy",
+    8.676,
+    8.951
+   ],
+   [
+    "behind",
+    9.001,
+    9.426
+   ],
+   [
+    "him.",
+    9.451,
+    9.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s538_004": {
+  "start": 9.725,
+  "end": 13.385,
+  "onsets": [],
+  "text": "Now his arm's up, so he acts like he's calling a taxi.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    10.051,
+    10.301
+   ],
+   [
+    "his",
+    10.351,
+    10.476
+   ],
+   [
+    "arm's",
+    10.551,
+    10.876
+   ],
+   [
+    "up,",
+    10.926,
+    11.126
+   ],
+   [
+    "so",
+    11.201,
+    11.301
+   ],
+   [
+    "he",
+    11.326,
+    11.426
+   ],
+   [
+    "acts",
+    11.501,
+    11.726
+   ],
+   [
+    "like",
+    11.751,
+    11.876
+   ],
+   [
+    "he's",
+    11.901,
+    12.05
+   ],
+   [
+    "calling",
+    12.101,
+    12.401
+   ],
+   [
+    "a",
+    12.426,
+    12.451
+   ],
+   [
+    "taxi.",
+    12.501,
+    12.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s538_005": {
+  "start": 13.385,
+  "end": 16.305,
+  "onsets": [],
+  "text": "A taxi stops, and she's still looking, so he gets in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    13.669,
+    13.719
+   ],
+   [
+    "taxi",
+    13.769,
+    14.119
+   ],
+   [
+    "stops,",
+    14.194,
+    14.569
+   ],
+   [
+    "and",
+    14.619,
+    14.694
+   ],
+   [
+    "she's",
+    14.744,
+    14.844
+   ],
+   [
+    "still",
+    14.894,
+    15.119
+   ],
+   [
+    "looking,",
+    15.169,
+    15.494
+   ],
+   [
+    "so",
+    15.569,
+    15.669
+   ],
+   [
+    "he",
+    15.694,
+    15.769
+   ],
+   [
+    "gets",
+    15.819,
+    16.044
+   ],
+   [
+    "in.",
+    16.094,
+    16.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s538_006": {
+  "start": 16.305,
+  "end": 18.955,
+  "onsets": [],
+  "text": "He says airport, because it sounds real.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.669,
+    16.744
+   ],
+   [
+    "says",
+    16.794,
+    16.994
+   ],
+   [
+    "airport,",
+    17.044,
+    17.47
+   ],
+   [
+    "because",
+    17.544,
+    17.744
+   ],
+   [
+    "it",
+    17.769,
+    17.869
+   ],
+   [
+    "sounds",
+    17.944,
+    18.244
+   ],
+   [
+    "real.",
+    18.319,
+    18.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s538_007": {
+  "start": 18.955,
+  "end": 21.845,
+  "onsets": [],
+  "text": "She's at the airport, too, two people behind him in line.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    19.069,
+    19.194
+   ],
+   [
+    "at",
+    19.244,
+    19.294
+   ],
+   [
+    "the",
+    19.319,
+    19.394
+   ],
+   [
+    "airport,",
+    19.444,
+    19.84
+   ],
+   [
+    "too,",
+    19.994,
+    20.244
+   ],
+   [
+    "two",
+    20.319,
+    20.46
+   ],
+   [
+    "people",
+    20.519,
+    20.819
+   ],
+   [
+    "behind",
+    20.869,
+    21.194
+   ],
+   [
+    "him",
+    21.219,
+    21.344
+   ],
+   [
+    "in",
+    21.369,
+    21.419
+   ],
+   [
+    "line.",
+    21.469,
+    21.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s538_008": {
+  "start": 21.845,
+  "end": 24.955,
+  "onsets": [],
+  "text": "Nine hours later, he's on a mountain in Peru.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Nine",
+    22.219,
+    22.469
+   ],
+   [
+    "hours",
+    22.519,
+    22.844
+   ],
+   [
+    "later,",
+    22.894,
+    23.194
+   ],
+   [
+    "he's",
+    23.269,
+    23.394
+   ],
+   [
+    "on",
+    23.419,
+    23.519
+   ],
+   [
+    "a",
+    23.544,
+    23.594
+   ],
+   [
+    "mountain",
+    23.669,
+    24.144
+   ],
+   [
+    "in",
+    24.194,
+    24.294
+   ],
+   [
+    "Peru.",
+    24.344,
+    24.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s538_009": {
+  "start": 24.955,
+  "end": 28.593,
+  "onsets": [],
+  "text": "A whole village waves at him, and he puts both hands in his pockets.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    25.194,
+    25.244
+   ],
+   [
+    "whole",
+    25.294,
+    25.544
+   ],
+   [
+    "village",
+    25.619,
+    25.969
+   ],
+   [
+    "waves",
+    26.044,
+    26.344
+   ],
+   [
+    "at",
+    26.394,
+    26.469
+   ],
+   [
+    "him,",
+    26.494,
+    26.644
+   ],
+   [
+    "and",
+    26.694,
+    26.769
+   ],
+   [
+    "he",
+    26.794,
+    26.869
+   ],
+   [
+    "puts",
+    26.919,
+    27.119
+   ],
+   [
+    "both",
+    27.194,
+    27.444
+   ],
+   [
+    "hands",
+    27.494,
+    27.744
+   ],
+   [
+    "in",
+    27.769,
+    27.819
+   ],
+   [
+    "his",
+    27.844,
+    27.95
+   ],
+   [
+    "pockets.",
+    28.019,
+    28.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
