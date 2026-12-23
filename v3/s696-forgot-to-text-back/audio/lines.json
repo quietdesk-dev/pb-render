@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s696_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy forgot to text back, and the whole town went looking. Here's what happened.",
+  "file": "audio/s696_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s696_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom texts, did you get there?",
+  "file": "audio/s696_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s696_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His phone's on silent, and it's a very long movie.",
+  "file": "audio/s696_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s696_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She calls his friends, then the school, then the police.",
+  "file": "audio/s696_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s696_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By nine, there are flashlights in the park and boats on the lake.",
+  "file": "audio/s696_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s696_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The movie ends, and he sees a crowd, so he walks over.",
+  "file": "audio/s696_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s696_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He asks who they're looking for, and he grabs a flashlight.",
+  "file": "audio/s696_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s696_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells his own name for twenty minutes.",
+  "file": "audio/s696_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s696_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then his flashlight finds a poster, and it's his fourth-grade photo.",
+  "file": "audio/s696_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

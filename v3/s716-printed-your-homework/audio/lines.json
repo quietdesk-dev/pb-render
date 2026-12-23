@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s716_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy printed his homework and trapped the whole school. Here's why.",
+  "file": "audio/s716_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s716_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants page nine hundred, so he types it in the box for copies.",
+  "file": "audio/s716_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s716_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he hits it again, because nothing's coming out.",
+  "file": "audio/s716_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s716_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The printer wakes up.",
+  "file": "audio/s716_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s716_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It doesn't stop, so he sits on it, and it prints under him.",
+  "file": "audio/s716_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s716_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Paper fills the library, goes down the hall, and piles up on every door.",
+  "file": "audio/s716_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s716_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doors open out, so now nobody can open them.",
+  "file": "audio/s716_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s716_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters dig for three hours, and they find two seniors and a cat.",
+  "file": "audio/s716_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s716_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's all the same page, so everybody gets an A in Egypt.",
+  "file": "audio/s716_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

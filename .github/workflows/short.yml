@@ -88,7 +88,7 @@ jobs:
           set -euo pipefail
           if grep -q "lib/clips.js" "kit/wide/$SPEC.js"; then
             V=$(python -c "import json; print(json.load(open('kit/lib/cliplib.json'))['version'])")
-            gh release download "cliplib-$V" -R "${{ github.repository }}" -p "cliplib-$V.zip" -D /tmp/cl
+            mkdir -p /tmp/cl; curl -fsSL --retry 6 --retry-all-errors --retry-delay 5 -o "/tmp/cl/cliplib-$V.zip" "https://github.com/$GITHUB_REPOSITORY/releases/download/cliplib-$V/cliplib-$V.zip"
             mkdir -p cliplib && unzip -q -o "/tmp/cl/cliplib-$V.zip" -d cliplib && rm -rf /tmp/cl
             echo "PB_CLIPLIB=$GITHUB_WORKSPACE/cliplib" >> "$GITHUB_ENV"; echo "clip library cliplib-$V: $(ls cliplib | wc -l) entries"
           else echo "no clips in this spec"; fi

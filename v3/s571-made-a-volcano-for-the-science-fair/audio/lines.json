@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s571_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy made a school project and shut down the gym. Here's why.",
+  "file": "audio/s571_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s571_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Last year, he got a ribbon for trying.",
+  "file": "audio/s571_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s571_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So this year, his volcano's as big as a car.",
+  "file": "audio/s571_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s571_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Baking soda and vinegar make gas, and the gas pushes the foam out.",
+  "file": "audio/s571_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s571_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His recipe calls for a spoon, and he uses a wheelbarrow.",
+  "file": "audio/s571_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s571_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The foam takes the potato clock, the ant farm, and two judges.",
+  "file": "audio/s571_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s571_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Kids climb the bleachers, and it climbs after them.",
+  "file": "audio/s571_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s571_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When the doors open, it slides down the hall like a train.",
+  "file": "audio/s571_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s571_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His blue ribbon's stuck to the gym ceiling, and he needs a ladder.",
+  "file": "audio/s571_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

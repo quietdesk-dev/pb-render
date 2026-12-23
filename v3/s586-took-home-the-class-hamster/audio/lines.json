@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s586_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took the class hamster home, and it wasn't alone. Here's what happened.",
+  "file": "audio/s586_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s586_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The pet store said it's a boy, so they named him Frank.",
+  "file": "audio/s586_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s586_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Frank's fat, grumpy, and he keeps stealing her socks.",
+  "file": "audio/s586_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s586_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Saturday night, he moves into the sock drawer and won't come out.",
+  "file": "audio/s586_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s586_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A hamster's pregnant for only about sixteen days, and Frank's on day sixteen.",
+  "file": "audio/s586_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s586_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By breakfast, there are eight pink babies in there.",
+  "file": "audio/s586_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s586_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She writes on Frank's cage, and now it says Francine.",
+  "file": "audio/s586_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s586_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She has to tell the teacher that the class pet had a class.",
+  "file": "audio/s586_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s586_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the next school picture, every kid's holding a hamster.",
+  "file": "audio/s586_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

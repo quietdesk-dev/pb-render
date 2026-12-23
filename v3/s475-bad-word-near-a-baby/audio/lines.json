@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s475_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl stubbed her toe and lost her babysitting job. Here's why.",
+  "file": "audio/s475_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s475_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The baby she's watching has never said a word.",
+  "file": "audio/s475_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s475_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She walks past the crib and kicks the table leg, hard.",
+  "file": "audio/s475_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s475_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hops on one foot and yells a very bad word.",
+  "file": "audio/s475_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s475_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The baby sits up, smiles, and says it back. Perfectly.",
+  "file": "audio/s475_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s475_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She spends three hours trying to teach it \"duck\" instead.",
+  "file": "audio/s475_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s475_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At ten, the parents walk in, and the baby claps for them.",
+  "file": "audio/s475_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s475_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it says its very first word, loud and clear.",
+  "file": "audio/s475_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s475_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the baby's birthday party, it looks at the cake and says it again.",
+  "file": "audio/s475_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

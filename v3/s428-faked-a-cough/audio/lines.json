@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s428_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy fake coughed and ended up in a plastic bubble. Here's what happened.",
+  "file": "audio/s428_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s428_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's got a math test, so he practices coughing in the mirror.",
+  "file": "audio/s428_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s428_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The last cough sounds like a goose stuck in a bucket.",
+  "file": "audio/s428_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s428_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom hears it and drives him to the doctor.",
+  "file": "audio/s428_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s428_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The doctor's never heard anything like it, so he calls four more doctors.",
+  "file": "audio/s428_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s428_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They all back up, and two people walk in wearing space suits.",
+  "file": "audio/s428_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s428_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They zip him inside a clear plastic tent.",
+  "file": "audio/s428_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s428_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He yells that he's faking, but through the plastic, they can't hear him.",
+  "file": "audio/s428_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s428_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom pushes his math test in through the little glove hole.",
+  "file": "audio/s428_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

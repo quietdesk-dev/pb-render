@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s616_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy brought his snake to school, and everybody went home early. Here's what happened.",
+  "file": "audio/s616_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s616_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He shows it to everybody, then he forgets to clip the lid.",
+  "file": "audio/s616_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s616_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "After math, the tank's empty.",
+  "file": "audio/s616_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s616_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The school goes quiet, then all the doors open at once.",
+  "file": "audio/s616_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s616_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Teachers check the lockers with broom handles, and they find a lot of old sandwiches.",
+  "file": "audio/s616_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s616_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Snakes can't warm themselves up, so they go find something warm.",
+  "file": "audio/s616_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s616_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The principal's back hurts, so he's got a heated cushion on his chair.",
+  "file": "audio/s616_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s616_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sits down, and the cushion moves.",
+  "file": "audio/s616_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s616_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The snake gets its own yearbook photo, and it's the only one with its tongue out.",
+  "file": "audio/s616_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

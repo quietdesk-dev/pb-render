@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s563_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy forgot his deodorant and emptied a whole train. Here's why.",
+  "file": "audio/s563_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s563_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's the hottest day of the year, and he's just run six blocks.",
+  "file": "audio/s563_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s563_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Sweat doesn't smell, but the germs on your skin eat it, and that does.",
+  "file": "audio/s563_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s563_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The train's packed, so he reaches up for the bar.",
+  "file": "audio/s563_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s563_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man gets off, and it's not even his stop.",
+  "file": "audio/s563_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s563_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A whole baseball team gets off after him.",
+  "file": "audio/s563_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s563_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Even the driver has her head out of the window.",
+  "file": "audio/s563_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s563_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He thinks it's his lucky day, so he puts his feet up.",
+  "file": "audio/s563_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s563_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A fly gets on, does one lap, and gets off at the next stop.",
+  "file": "audio/s563_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

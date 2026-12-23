@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s692_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy poked a jellyfish, and his friends made it worse. Here's why.",
+  "file": "audio/s692_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s692_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's on the sand, it looks like a pancake, and it's dead.",
+  "file": "audio/s692_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s692_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Dead jellyfish can still sting, and this one gets him good.",
+  "file": "audio/s692_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s692_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Red lines burn all the way up his arm.",
+  "file": "audio/s692_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s692_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "One friend pours his drinking water on it, and it burns more.",
+  "file": "audio/s692_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s692_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Another friend puts mustard on it.",
+  "file": "audio/s692_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s692_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A lifeguard pushes them away and puts his arm in hot water.",
+  "file": "audio/s692_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s692_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The burning stops, and the red lines stay for two weeks.",
+  "file": "audio/s692_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s692_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The seagulls follow him to the car, because he smells like a hot dog.",
+  "file": "audio/s692_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s663_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl left her car window open and couldn't get back in. Here's why.",
+  "file": "audio/s663_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s663_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hot out, and she only needs milk.",
+  "file": "audio/s663_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s663_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Outside, a queen bee gets tired and flies in the window.",
+  "file": "audio/s663_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s663_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Bees go where their queen goes, and she's got fifteen thousand of them.",
+  "file": "audio/s663_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s663_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl comes back with her milk and hears her car humming.",
+  "file": "audio/s663_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s663_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The man parked next to her climbs out his other window.",
+  "file": "audio/s663_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s663_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A firefighter who keeps bees at home shows up with a white box.",
+  "file": "audio/s663_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s663_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes two hours, and by then, the milk is yogurt.",
+  "file": "audio/s663_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s663_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She drives home with one bee in the back seat, looking out the window.",
+  "file": "audio/s663_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

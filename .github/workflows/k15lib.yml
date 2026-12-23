@@ -114,12 +114,15 @@ jobs:
           case "${{ inputs.tag }}" in t*) echo "tag t...: a test, nothing released"; exit 0;; esac
           [ -f "$RUNNER_TEMP/lib/RELEASE" ] || { echo "a test render: nothing released"; exit 0; }
           N=$(cat "$RUNNER_TEMP/lib/RELEASE"); umask 077; mkdir -p "$RUNNER_TEMP/up"; cd "$RUNNER_TEMP/up"
-          gh release download k15-clips -R "${{ github.repository }}" -p key.k8 -O key.k8
+          curl -fsSL --retry 8 --retry-delay 5 --retry-all-errors "https://github.com/${{ github.repository }}/releases/download/k15-clips/key.k8" -o key.k8   # plain, not the API
           openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:K8_MX_KEY -in key.k8 -out "$RUNNER_TEMP/rk"
           tar -c -C "$RUNNER_TEMP/lib" "$N" | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass file:"$RUNNER_TEMP/rk" -out "$N.tar.enc"; rm -f "$RUNNER_TEMP/rk"
           head -c 8 "$N.tar.enc" | grep -q Salted || { echo "::error::not encrypted"; exit 1; }
           [ $(stat -c %s "$N.tar.enc") -lt 1900000000 ] || { echo "::error::package over 1.9 GB"; exit 1; }
-          for i in 1 2 3 4; do gh release upload k15-clips "$N.tar.enc" -R "${{ github.repository }}" --clobber && break; sleep $((i * 7)); [ $i = 4 ] && exit 1; done; ls -la "$N.tar.enc"
+          for i in 1 2 3 4 5 6 7 8; do gh release upload k15-clips "$N.tar.enc" -R "${{ github.repository }}" --clobber && break; [ $i = 8 ] && exit 1; sleep $((i * 40)); done; ls -la "$N.tar.enc"   # up to 19 min: the API limit per repo comes back
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: { name: "k15pack-${{ strategy.job-index }}-${{ github.run_id }}", path: "${{ runner.temp }}/up/*.tar.enc", retention-days: 3, if-no-files-found: ignore }   # the encrypted package is not lost
       - name: Encrypt the output
         if: always()
         env:
