@@ -1,0 +1,18 @@
+{
+ "stub": "s545-buzzing-in-the-wall",
+ "mode": "plain",
+ "phonemes": 524,
+ "batches": [
+  [
+   261,
+   262
+  ]
+ ],
+ "take_s": 29.02,
+ "words": 98,
+ "words_per_s": 3.38,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.394,
+ "problems": []
+}

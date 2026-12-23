@@ -1,0 +1,627 @@
+{
+ "s545_001": {
+  "start": 0.0,
+  "end": 3.645,
+  "onsets": [],
+  "text": "This girl heard a noise in her wall and moved out. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "heard",
+    0.551,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.776
+   ],
+   [
+    "noise",
+    0.826,
+    1.176
+   ],
+   [
+    "in",
+    1.201,
+    1.251
+   ],
+   [
+    "her",
+    1.276,
+    1.376
+   ],
+   [
+    "wall",
+    1.451,
+    1.776
+   ],
+   [
+    "and",
+    1.826,
+    1.901
+   ],
+   [
+    "moved",
+    1.951,
+    2.201
+   ],
+   [
+    "out.",
+    2.251,
+    2.46
+   ],
+   [
+    "Here's",
+    2.751,
+    2.976
+   ],
+   [
+    "why.",
+    3.051,
+    3.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s545_002": {
+  "start": 3.645,
+  "end": 6.035,
+  "onsets": [],
+  "text": "It's a soft humming, right behind her pillow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.701,
+    3.826
+   ],
+   [
+    "a",
+    3.851,
+    3.901
+   ],
+   [
+    "soft",
+    4.001,
+    4.326
+   ],
+   [
+    "humming,",
+    4.401,
+    4.726
+   ],
+   [
+    "right",
+    4.801,
+    4.99
+   ],
+   [
+    "behind",
+    5.051,
+    5.301
+   ],
+   [
+    "her",
+    5.326,
+    5.401
+   ],
+   [
+    "pillow.",
+    5.451,
+    5.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s545_003": {
+  "start": 6.035,
+  "end": 7.705,
+  "onsets": [],
+  "text": "Her dad says it's the pipes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    6.101,
+    6.201
+   ],
+   [
+    "dad",
+    6.276,
+    6.576
+   ],
+   [
+    "says",
+    6.626,
+    6.826
+   ],
+   [
+    "it's",
+    6.851,
+    7.001
+   ],
+   [
+    "the",
+    7.051,
+    7.101
+   ],
+   [
+    "pipes.",
+    7.151,
+    7.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s545_004": {
+  "start": 7.705,
+  "end": 10.785,
+  "onsets": [],
+  "text": "A month later, a brown stain runs down the paint.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    8.051,
+    8.101
+   ],
+   [
+    "month",
+    8.151,
+    8.401
+   ],
+   [
+    "later,",
+    8.451,
+    8.751
+   ],
+   [
+    "a",
+    8.826,
+    8.876
+   ],
+   [
+    "brown",
+    8.951,
+    9.326
+   ],
+   [
+    "stain",
+    9.401,
+    9.801
+   ],
+   [
+    "runs",
+    9.851,
+    10.126
+   ],
+   [
+    "down",
+    10.176,
+    10.351
+   ],
+   [
+    "the",
+    10.376,
+    10.426
+   ],
+   [
+    "paint.",
+    10.476,
+    10.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s545_005": {
+  "start": 10.785,
+  "end": 14.625,
+  "onsets": [],
+  "text": "She touches it, and it's sticky. She licks her finger. It's honey.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    11.126,
+    11.201
+   ],
+   [
+    "touches",
+    11.251,
+    11.601
+   ],
+   [
+    "it,",
+    11.651,
+    11.726
+   ],
+   [
+    "and",
+    11.776,
+    11.851
+   ],
+   [
+    "it's",
+    11.876,
+    11.976
+   ],
+   [
+    "sticky.",
+    12.026,
+    12.41
+   ],
+   [
+    "She",
+    12.826,
+    12.901
+   ],
+   [
+    "licks",
+    12.951,
+    13.126
+   ],
+   [
+    "her",
+    13.151,
+    13.226
+   ],
+   [
+    "finger.",
+    13.301,
+    13.626
+   ],
+   [
+    "It's",
+    13.701,
+    13.826
+   ],
+   [
+    "honey.",
+    13.876,
+    14.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s545_006": {
+  "start": 14.625,
+  "end": 18.885,
+  "onsets": [],
+  "text": "In one real house, there were a hundred and twenty thousand bees in the ceiling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    14.913,
+    15.013
+   ],
+   [
+    "one",
+    15.088,
+    15.288
+   ],
+   [
+    "real",
+    15.363,
+    15.638
+   ],
+   [
+    "house,",
+    15.688,
+    15.988
+   ],
+   [
+    "there",
+    16.063,
+    16.188
+   ],
+   [
+    "were",
+    16.188,
+    16.288
+   ],
+   [
+    "a",
+    16.288,
+    16.488
+   ],
+   [
+    "hundred",
+    16.488,
+    16.863
+   ],
+   [
+    "and",
+    16.888,
+    16.963
+   ],
+   [
+    "twenty",
+    17.013,
+    17.313
+   ],
+   [
+    "thousand",
+    17.388,
+    17.763
+   ],
+   [
+    "bees",
+    17.838,
+    18.188
+   ],
+   [
+    "in",
+    18.213,
+    18.313
+   ],
+   [
+    "the",
+    18.313,
+    18.388
+   ],
+   [
+    "ceiling.",
+    18.463,
+    18.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s545_007": {
+  "start": 18.885,
+  "end": 22.185,
+  "onsets": [],
+  "text": "The beekeeper knocks on the wall, and the wall buzzes back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.313,
+    19.363
+   ],
+   [
+    "beekeeper",
+    19.413,
+    19.863
+   ],
+   [
+    "knocks",
+    19.938,
+    20.288
+   ],
+   [
+    "on",
+    20.338,
+    20.438
+   ],
+   [
+    "the",
+    20.438,
+    20.513
+   ],
+   [
+    "wall,",
+    20.588,
+    20.913
+   ],
+   [
+    "and",
+    20.963,
+    21.038
+   ],
+   [
+    "the",
+    21.063,
+    21.113
+   ],
+   [
+    "wall",
+    21.188,
+    21.488
+   ],
+   [
+    "buzzes",
+    21.563,
+    21.85
+   ],
+   [
+    "back.",
+    21.913,
+    22.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s545_008": {
+  "start": 22.185,
+  "end": 24.865,
+  "onsets": [],
+  "text": "He opens it up, and even he takes a step back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.513,
+    22.588
+   ],
+   [
+    "opens",
+    22.638,
+    22.988
+   ],
+   [
+    "it",
+    23.013,
+    23.063
+   ],
+   [
+    "up,",
+    23.113,
+    23.313
+   ],
+   [
+    "and",
+    23.363,
+    23.438
+   ],
+   [
+    "even",
+    23.488,
+    23.688
+   ],
+   [
+    "he",
+    23.713,
+    23.788
+   ],
+   [
+    "takes",
+    23.838,
+    24.063
+   ],
+   [
+    "a",
+    24.088,
+    24.113
+   ],
+   [
+    "step",
+    24.163,
+    24.34
+   ],
+   [
+    "back.",
+    24.463,
+    24.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s545_009": {
+  "start": 24.865,
+  "end": 28.78,
+  "onsets": [],
+  "text": "She eats breakfast on the lawn. The honey's really good on toast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    25.213,
+    25.288
+   ],
+   [
+    "eats",
+    25.338,
+    25.55
+   ],
+   [
+    "breakfast",
+    25.638,
+    26.113
+   ],
+   [
+    "on",
+    26.163,
+    26.263
+   ],
+   [
+    "the",
+    26.263,
+    26.338
+   ],
+   [
+    "lawn.",
+    26.388,
+    26.76
+   ],
+   [
+    "The",
+    27.063,
+    27.113
+   ],
+   [
+    "honey's",
+    27.163,
+    27.513
+   ],
+   [
+    "really",
+    27.563,
+    27.813
+   ],
+   [
+    "good",
+    27.863,
+    28.013
+   ],
+   [
+    "on",
+    28.088,
+    28.188
+   ],
+   [
+    "toast.",
+    28.238,
+    28.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
