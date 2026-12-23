@@ -26,7 +26,7 @@ import { REAL_CAST } from '../lib/real.js';
 import { useClips } from '../lib/clips.js';
 import { useHybrid } from '../lib/hybrid.js';
 import { loadRegions } from '../lib/hybridbody13.js';
-const ANG = ['living_a_party', 'er2_a', 'hall_b', 'living_c_party', 'living_b_party', 'kitchen_b', 'living_v_party', 'street_a', 'hosp_h', 'er2_w', 'er2_c'];
+const ANG = ['kitchen_w', 'living_a_party', 'er2_a', 'hall_b', 'living_c_party', 'living_b_party', 'kitchen_b', 'living_v_party', 'street_a', 'hosp_h', 'er2_w', 'er2_c'];
 const X = await S0('s335-breathed-helium', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
