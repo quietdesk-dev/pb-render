@@ -1,0 +1,18 @@
+{
+ "stub": "s559-ugly-clown-picture",
+ "mode": "plain",
+ "phonemes": 559,
+ "batches": [
+  [
+   290,
+   268
+  ]
+ ],
+ "take_s": 30.129,
+ "words": 106,
+ "words_per_s": 3.52,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.58,
+ "problems": []
+}

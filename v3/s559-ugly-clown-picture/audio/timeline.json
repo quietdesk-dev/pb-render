@@ -1,0 +1,667 @@
+{
+ "s559_001": {
+  "start": 0.0,
+  "end": 4.125,
+  "onsets": [],
+  "text": "This girl bought an ugly picture and woke up to the FBI. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "bought",
+    0.551,
+    0.701
+   ],
+   [
+    "an",
+    0.726,
+    0.801
+   ],
+   [
+    "ugly",
+    0.876,
+    1.151
+   ],
+   [
+    "picture",
+    1.226,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "woke",
+    1.801,
+    2.001
+   ],
+   [
+    "up",
+    2.026,
+    2.176
+   ],
+   [
+    "to",
+    2.226,
+    2.276
+   ],
+   [
+    "the",
+    2.301,
+    2.401
+   ],
+   [
+    "FBI.",
+    2.451,
+    3.13
+   ],
+   [
+    "Here's",
+    3.401,
+    3.651
+   ],
+   [
+    "why.",
+    3.726,
+    4.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s559_002": {
+  "start": 4.125,
+  "end": 7.845,
+  "onsets": [],
+  "text": "It's a sad clown at a yard sale, and it's four dollars.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.426,
+    4.551
+   ],
+   [
+    "a",
+    4.551,
+    4.701
+   ],
+   [
+    "sad",
+    4.701,
+    4.99
+   ],
+   [
+    "clown",
+    5.076,
+    5.476
+   ],
+   [
+    "at",
+    5.526,
+    5.551
+   ],
+   [
+    "a",
+    5.551,
+    5.726
+   ],
+   [
+    "yard",
+    5.726,
+    6.051
+   ],
+   [
+    "sale,",
+    6.126,
+    6.476
+   ],
+   [
+    "and",
+    6.526,
+    6.601
+   ],
+   [
+    "it's",
+    6.626,
+    6.751
+   ],
+   [
+    "four",
+    6.801,
+    7.001
+   ],
+   [
+    "dollars.",
+    7.051,
+    7.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s559_003": {
+  "start": 7.845,
+  "end": 10.235,
+  "onsets": [],
+  "text": "She hangs it over her bed and posts a picture of it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.951,
+    8.026
+   ],
+   [
+    "hangs",
+    8.076,
+    8.351
+   ],
+   [
+    "it",
+    8.376,
+    8.426
+   ],
+   [
+    "over",
+    8.451,
+    8.626
+   ],
+   [
+    "her",
+    8.651,
+    8.751
+   ],
+   [
+    "bed",
+    8.801,
+    9.026
+   ],
+   [
+    "and",
+    9.051,
+    9.126
+   ],
+   [
+    "posts",
+    9.176,
+    9.501
+   ],
+   [
+    "a",
+    9.526,
+    9.551
+   ],
+   [
+    "picture",
+    9.601,
+    9.951
+   ],
+   [
+    "of",
+    10.001,
+    10.076
+   ],
+   [
+    "it.",
+    10.126,
+    10.176
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s559_004": {
+  "start": 10.235,
+  "end": 13.715,
+  "onsets": [],
+  "text": "That night, a piece of the clown's nose falls on her pillow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    10.701,
+    10.851
+   ],
+   [
+    "night,",
+    10.901,
+    11.13
+   ],
+   [
+    "a",
+    11.201,
+    11.401
+   ],
+   [
+    "piece",
+    11.401,
+    11.651
+   ],
+   [
+    "of",
+    11.676,
+    11.751
+   ],
+   [
+    "the",
+    11.751,
+    11.801
+   ],
+   [
+    "clown's",
+    11.851,
+    12.301
+   ],
+   [
+    "nose",
+    12.376,
+    12.726
+   ],
+   [
+    "falls",
+    12.801,
+    13.101
+   ],
+   [
+    "on",
+    13.176,
+    13.226
+   ],
+   [
+    "her",
+    13.251,
+    13.326
+   ],
+   [
+    "pillow.",
+    13.376,
+    13.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s559_005": {
+  "start": 13.715,
+  "end": 15.815,
+  "onsets": [],
+  "text": "And there's another painting under it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    14.026,
+    14.101
+   ],
+   [
+    "there's",
+    14.126,
+    14.251
+   ],
+   [
+    "another",
+    14.301,
+    14.6
+   ],
+   [
+    "painting",
+    14.651,
+    15.026
+   ],
+   [
+    "under",
+    15.076,
+    15.301
+   ],
+   [
+    "it.",
+    15.351,
+    15.808
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s559_006": {
+  "start": 15.815,
+  "end": 19.875,
+  "onsets": [],
+  "text": "Somebody stole it from a museum and painted a clown on top to hide it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Somebody",
+    16.147,
+    16.547
+   ],
+   [
+    "stole",
+    16.622,
+    16.872
+   ],
+   [
+    "it",
+    16.897,
+    16.947
+   ],
+   [
+    "from",
+    16.997,
+    17.097
+   ],
+   [
+    "a",
+    17.122,
+    17.147
+   ],
+   [
+    "museum",
+    17.197,
+    17.747
+   ],
+   [
+    "and",
+    17.797,
+    17.872
+   ],
+   [
+    "painted",
+    17.922,
+    18.222
+   ],
+   [
+    "a",
+    18.247,
+    18.297
+   ],
+   [
+    "clown",
+    18.372,
+    18.747
+   ],
+   [
+    "on",
+    18.772,
+    18.922
+   ],
+   [
+    "top",
+    18.972,
+    19.247
+   ],
+   [
+    "to",
+    19.297,
+    19.372
+   ],
+   [
+    "hide",
+    19.422,
+    19.647
+   ],
+   [
+    "it.",
+    19.697,
+    19.747
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s559_007": {
+  "start": 19.875,
+  "end": 24.465,
+  "onsets": [],
+  "text": "An agent saw her post, and now they're in the hallway with white gloves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    20.297,
+    20.347
+   ],
+   [
+    "agent",
+    20.422,
+    20.847
+   ],
+   [
+    "saw",
+    20.922,
+    21.122
+   ],
+   [
+    "her",
+    21.147,
+    21.222
+   ],
+   [
+    "post,",
+    21.297,
+    21.7
+   ],
+   [
+    "and",
+    21.822,
+    21.897
+   ],
+   [
+    "now",
+    21.947,
+    22.147
+   ],
+   [
+    "they're",
+    22.197,
+    22.397
+   ],
+   [
+    "in",
+    22.447,
+    22.522
+   ],
+   [
+    "the",
+    22.522,
+    22.572
+   ],
+   [
+    "hallway",
+    22.647,
+    23.097
+   ],
+   [
+    "with",
+    23.147,
+    23.272
+   ],
+   [
+    "white",
+    23.347,
+    23.53
+   ],
+   [
+    "gloves.",
+    23.622,
+    24.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s559_008": {
+  "start": 24.465,
+  "end": 26.575,
+  "onsets": [],
+  "text": "They wrap up the painting like it's a baby.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    24.497,
+    24.622
+   ],
+   [
+    "wrap",
+    24.672,
+    24.872
+   ],
+   [
+    "up",
+    24.897,
+    25.047
+   ],
+   [
+    "the",
+    25.072,
+    25.122
+   ],
+   [
+    "painting",
+    25.172,
+    25.622
+   ],
+   [
+    "like",
+    25.672,
+    25.822
+   ],
+   [
+    "it's",
+    25.847,
+    25.922
+   ],
+   [
+    "a",
+    25.947,
+    25.997
+   ],
+   [
+    "baby.",
+    26.047,
+    26.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s559_009": {
+  "start": 26.575,
+  "end": 29.89,
+  "onsets": [],
+  "text": "The museum keeps the painting, and she gets to keep the nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.847,
+    26.897
+   ],
+   [
+    "museum",
+    26.947,
+    27.397
+   ],
+   [
+    "keeps",
+    27.447,
+    27.672
+   ],
+   [
+    "the",
+    27.722,
+    27.772
+   ],
+   [
+    "painting,",
+    27.822,
+    28.322
+   ],
+   [
+    "and",
+    28.397,
+    28.472
+   ],
+   [
+    "she",
+    28.522,
+    28.597
+   ],
+   [
+    "gets",
+    28.647,
+    28.872
+   ],
+   [
+    "to",
+    28.922,
+    28.972
+   ],
+   [
+    "keep",
+    29.022,
+    29.172
+   ],
+   [
+    "the",
+    29.197,
+    29.247
+   ],
+   [
+    "nose.",
+    29.297,
+    29.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
