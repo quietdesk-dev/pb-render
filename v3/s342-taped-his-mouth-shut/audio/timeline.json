@@ -1,0 +1,657 @@
+{
+ "s342_001": {
+  "start": 0.0,
+  "end": 3.995,
+  "onsets": [],
+  "text": "This guy taped his mouth shut, and it turned into a nightmare. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "taped",
+    0.551,
+    0.801
+   ],
+   [
+    "his",
+    0.826,
+    0.951
+   ],
+   [
+    "mouth",
+    1.001,
+    1.226
+   ],
+   [
+    "shut,",
+    1.301,
+    1.501
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "it",
+    1.651,
+    1.701
+   ],
+   [
+    "turned",
+    1.776,
+    2.051
+   ],
+   [
+    "into",
+    2.076,
+    2.276
+   ],
+   [
+    "a",
+    2.326,
+    2.376
+   ],
+   [
+    "nightmare.",
+    2.426,
+    2.88
+   ],
+   [
+    "Here's",
+    3.151,
+    3.401
+   ],
+   [
+    "why.",
+    3.476,
+    3.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s342_002": {
+  "start": 3.995,
+  "end": 7.365,
+  "onsets": [],
+  "text": "A video says taping your mouth shut makes you sleep better.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    4.276,
+    4.326
+   ],
+   [
+    "video",
+    4.376,
+    4.726
+   ],
+   [
+    "says",
+    4.801,
+    5.05
+   ],
+   [
+    "taping",
+    5.101,
+    5.401
+   ],
+   [
+    "your",
+    5.426,
+    5.501
+   ],
+   [
+    "mouth",
+    5.551,
+    5.776
+   ],
+   [
+    "shut",
+    5.851,
+    6.076
+   ],
+   [
+    "makes",
+    6.126,
+    6.326
+   ],
+   [
+    "you",
+    6.351,
+    6.426
+   ],
+   [
+    "sleep",
+    6.501,
+    6.71
+   ],
+   [
+    "better.",
+    6.826,
+    7.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s342_003": {
+  "start": 7.365,
+  "end": 10.115,
+  "onsets": [],
+  "text": "He has a stuffy nose, but he tapes his mouth anyway.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.426,
+    7.501
+   ],
+   [
+    "has",
+    7.526,
+    7.651
+   ],
+   [
+    "a",
+    7.676,
+    7.701
+   ],
+   [
+    "stuffy",
+    7.776,
+    8.101
+   ],
+   [
+    "nose,",
+    8.151,
+    8.551
+   ],
+   [
+    "but",
+    8.601,
+    8.701
+   ],
+   [
+    "he",
+    8.726,
+    8.801
+   ],
+   [
+    "tapes",
+    8.851,
+    9.101
+   ],
+   [
+    "his",
+    9.126,
+    9.251
+   ],
+   [
+    "mouth",
+    9.301,
+    9.526
+   ],
+   [
+    "anyway.",
+    9.576,
+    10.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s342_004": {
+  "start": 10.115,
+  "end": 13.285,
+  "onsets": [],
+  "text": "In the middle of the night, no air comes through his nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    10.476,
+    10.576
+   ],
+   [
+    "the",
+    10.576,
+    10.626
+   ],
+   [
+    "middle",
+    10.676,
+    10.851
+   ],
+   [
+    "of",
+    10.876,
+    10.976
+   ],
+   [
+    "the",
+    10.976,
+    11.026
+   ],
+   [
+    "night,",
+    11.076,
+    11.351
+   ],
+   [
+    "no",
+    11.426,
+    11.626
+   ],
+   [
+    "air",
+    11.701,
+    11.89
+   ],
+   [
+    "comes",
+    11.951,
+    12.176
+   ],
+   [
+    "through",
+    12.226,
+    12.376
+   ],
+   [
+    "his",
+    12.401,
+    12.526
+   ],
+   [
+    "nose.",
+    12.576,
+    13.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s342_005": {
+  "start": 13.285,
+  "end": 15.795,
+  "onsets": [],
+  "text": "He wakes up gasping and rips the tape off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.351,
+    13.426
+   ],
+   [
+    "wakes",
+    13.476,
+    13.676
+   ],
+   [
+    "up",
+    13.701,
+    13.851
+   ],
+   [
+    "gasping",
+    13.926,
+    14.401
+   ],
+   [
+    "and",
+    14.451,
+    14.526
+   ],
+   [
+    "rips",
+    14.576,
+    14.776
+   ],
+   [
+    "the",
+    14.826,
+    14.876
+   ],
+   [
+    "tape",
+    14.926,
+    15.201
+   ],
+   [
+    "off.",
+    15.251,
+    15.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s342_006": {
+  "start": 15.795,
+  "end": 19.035,
+  "onsets": [],
+  "text": "With a blocked nose and a sealed mouth, no air gets in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "With",
+    16.058,
+    16.158
+   ],
+   [
+    "a",
+    16.183,
+    16.208
+   ],
+   [
+    "blocked",
+    16.283,
+    16.633
+   ],
+   [
+    "nose",
+    16.683,
+    17.058
+   ],
+   [
+    "and",
+    17.108,
+    17.183
+   ],
+   [
+    "a",
+    17.208,
+    17.258
+   ],
+   [
+    "sealed",
+    17.358,
+    17.633
+   ],
+   [
+    "mouth,",
+    17.683,
+    18.033
+   ],
+   [
+    "no",
+    18.108,
+    18.283
+   ],
+   [
+    "air",
+    18.333,
+    18.483
+   ],
+   [
+    "gets",
+    18.533,
+    18.733
+   ],
+   [
+    "in.",
+    18.783,
+    18.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s342_007": {
+  "start": 19.035,
+  "end": 23.045,
+  "onsets": [],
+  "text": "At the clinic, the doctor says tape is risky when your nose is blocked.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.408,
+    19.483
+   ],
+   [
+    "the",
+    19.508,
+    19.558
+   ],
+   [
+    "clinic,",
+    19.608,
+    19.88
+   ],
+   [
+    "the",
+    19.958,
+    20.008
+   ],
+   [
+    "doctor",
+    20.058,
+    20.408
+   ],
+   [
+    "says",
+    20.483,
+    20.683
+   ],
+   [
+    "tape",
+    20.758,
+    21.033
+   ],
+   [
+    "is",
+    21.083,
+    21.183
+   ],
+   [
+    "risky",
+    21.258,
+    21.633
+   ],
+   [
+    "when",
+    21.683,
+    21.758
+   ],
+   [
+    "your",
+    21.808,
+    21.908
+   ],
+   [
+    "nose",
+    21.958,
+    22.258
+   ],
+   [
+    "is",
+    22.308,
+    22.408
+   ],
+   [
+    "blocked.",
+    22.483,
+    22.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s342_008": {
+  "start": 23.045,
+  "end": 26.535,
+  "onsets": [],
+  "text": "That night, he sleeps with his mouth wide open, snoring.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    23.383,
+    23.533
+   ],
+   [
+    "night,",
+    23.583,
+    23.808
+   ],
+   [
+    "he",
+    23.858,
+    23.933
+   ],
+   [
+    "sleeps",
+    24.008,
+    24.333
+   ],
+   [
+    "with",
+    24.358,
+    24.433
+   ],
+   [
+    "his",
+    24.458,
+    24.583
+   ],
+   [
+    "mouth",
+    24.658,
+    24.958
+   ],
+   [
+    "wide",
+    25.033,
+    25.333
+   ],
+   [
+    "open,",
+    25.383,
+    25.79
+   ],
+   [
+    "snoring.",
+    26.008,
+    26.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s342_009": {
+  "start": 26.535,
+  "end": 30.09,
+  "onsets": [],
+  "text": "His mom used the leftover tape to wrap his birthday present.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    26.908,
+    27.058
+   ],
+   [
+    "mom",
+    27.133,
+    27.483
+   ],
+   [
+    "used",
+    27.533,
+    27.758
+   ],
+   [
+    "the",
+    27.783,
+    27.858
+   ],
+   [
+    "leftover",
+    27.908,
+    28.358
+   ],
+   [
+    "tape",
+    28.408,
+    28.658
+   ],
+   [
+    "to",
+    28.708,
+    28.783
+   ],
+   [
+    "wrap",
+    28.833,
+    29.033
+   ],
+   [
+    "his",
+    29.058,
+    29.183
+   ],
+   [
+    "birthday",
+    29.233,
+    29.608
+   ],
+   [
+    "present.",
+    29.658,
+    29.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
