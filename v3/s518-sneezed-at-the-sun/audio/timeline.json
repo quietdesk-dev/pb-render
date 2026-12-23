@@ -1,0 +1,652 @@
+{
+ "s518_001": {
+  "start": 0.0,
+  "end": 3.665,
+  "onsets": [],
+  "text": "This girl looked up for a second and lost the championship. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "looked",
+    0.526,
+    0.701
+   ],
+   [
+    "up",
+    0.776,
+    0.876
+   ],
+   [
+    "for",
+    0.926,
+    1.001
+   ],
+   [
+    "a",
+    1.001,
+    1.126
+   ],
+   [
+    "second",
+    1.126,
+    1.426
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "lost",
+    1.576,
+    1.801
+   ],
+   [
+    "the",
+    1.826,
+    1.876
+   ],
+   [
+    "championship.",
+    1.926,
+    2.56
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s518_002": {
+  "start": 3.665,
+  "end": 6.925,
+  "onsets": [],
+  "text": "She's the goalie, and she hasn't let in one goal all year.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    3.976,
+    4.126
+   ],
+   [
+    "the",
+    4.151,
+    4.201
+   ],
+   [
+    "goalie,",
+    4.276,
+    4.701
+   ],
+   [
+    "and",
+    4.776,
+    4.851
+   ],
+   [
+    "she",
+    4.901,
+    4.976
+   ],
+   [
+    "hasn't",
+    5.001,
+    5.251
+   ],
+   [
+    "let",
+    5.301,
+    5.426
+   ],
+   [
+    "in",
+    5.451,
+    5.551
+   ],
+   [
+    "one",
+    5.601,
+    5.776
+   ],
+   [
+    "goal",
+    5.826,
+    6.076
+   ],
+   [
+    "all",
+    6.126,
+    6.301
+   ],
+   [
+    "year.",
+    6.376,
+    6.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s518_003": {
+  "start": 6.925,
+  "end": 8.885,
+  "onsets": [],
+  "text": "It's the last kick of the final game.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    6.976,
+    7.126
+   ],
+   [
+    "the",
+    7.151,
+    7.201
+   ],
+   [
+    "last",
+    7.251,
+    7.57
+   ],
+   [
+    "kick",
+    7.651,
+    7.851
+   ],
+   [
+    "of",
+    7.876,
+    7.976
+   ],
+   [
+    "the",
+    7.976,
+    8.026
+   ],
+   [
+    "final",
+    8.101,
+    8.476
+   ],
+   [
+    "game.",
+    8.526,
+    8.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s518_004": {
+  "start": 8.885,
+  "end": 12.235,
+  "onsets": [],
+  "text": "The clouds move, and the sun hits her right in the eyes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.226,
+    9.276
+   ],
+   [
+    "clouds",
+    9.326,
+    9.751
+   ],
+   [
+    "move,",
+    9.826,
+    10.126
+   ],
+   [
+    "and",
+    10.176,
+    10.251
+   ],
+   [
+    "the",
+    10.276,
+    10.326
+   ],
+   [
+    "sun",
+    10.401,
+    10.626
+   ],
+   [
+    "hits",
+    10.676,
+    10.851
+   ],
+   [
+    "her",
+    10.876,
+    10.976
+   ],
+   [
+    "right",
+    11.051,
+    11.276
+   ],
+   [
+    "in",
+    11.301,
+    11.401
+   ],
+   [
+    "the",
+    11.401,
+    11.451
+   ],
+   [
+    "eyes.",
+    11.576,
+    12.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s518_005": {
+  "start": 12.235,
+  "end": 15.095,
+  "onsets": [],
+  "text": "For some people, bright light sets off a sneeze.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    12.326,
+    12.426
+   ],
+   [
+    "some",
+    12.476,
+    12.651
+   ],
+   [
+    "people,",
+    12.701,
+    13.026
+   ],
+   [
+    "bright",
+    13.101,
+    13.376
+   ],
+   [
+    "light",
+    13.426,
+    13.651
+   ],
+   [
+    "sets",
+    13.701,
+    13.926
+   ],
+   [
+    "off",
+    13.951,
+    14.101
+   ],
+   [
+    "a",
+    14.126,
+    14.151
+   ],
+   [
+    "sneeze.",
+    14.226,
+    14.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s518_006": {
+  "start": 15.095,
+  "end": 18.605,
+  "onsets": [],
+  "text": "Her nose goes up, her eyes shut, and her arms go stiff.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.375,
+    15.45
+   ],
+   [
+    "nose",
+    15.5,
+    15.775
+   ],
+   [
+    "goes",
+    15.825,
+    16.075
+   ],
+   [
+    "up,",
+    16.125,
+    16.275
+   ],
+   [
+    "her",
+    16.325,
+    16.45
+   ],
+   [
+    "eyes",
+    16.525,
+    16.825
+   ],
+   [
+    "shut,",
+    16.925,
+    17.175
+   ],
+   [
+    "and",
+    17.225,
+    17.3
+   ],
+   [
+    "her",
+    17.325,
+    17.44
+   ],
+   [
+    "arms",
+    17.525,
+    17.875
+   ],
+   [
+    "go",
+    17.925,
+    18.075
+   ],
+   [
+    "stiff.",
+    18.15,
+    18.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s518_007": {
+  "start": 18.605,
+  "end": 22.655,
+  "onsets": [],
+  "text": "The ball rolls past her so slowly that a snail could catch it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.9,
+    18.95
+   ],
+   [
+    "ball",
+    19.0,
+    19.275
+   ],
+   [
+    "rolls",
+    19.325,
+    19.62
+   ],
+   [
+    "past",
+    19.7,
+    19.975
+   ],
+   [
+    "her",
+    20.0,
+    20.1
+   ],
+   [
+    "so",
+    20.175,
+    20.375
+   ],
+   [
+    "slowly",
+    20.475,
+    20.95
+   ],
+   [
+    "that",
+    21.0,
+    21.075
+   ],
+   [
+    "a",
+    21.075,
+    21.25
+   ],
+   [
+    "snail",
+    21.25,
+    21.59
+   ],
+   [
+    "could",
+    21.65,
+    21.775
+   ],
+   [
+    "catch",
+    21.825,
+    22.1
+   ],
+   [
+    "it.",
+    22.15,
+    22.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s518_008": {
+  "start": 22.655,
+  "end": 24.845,
+  "onsets": [],
+  "text": "On the bus home, nobody says bless you.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    22.725,
+    22.825
+   ],
+   [
+    "the",
+    22.825,
+    22.875
+   ],
+   [
+    "bus",
+    22.925,
+    23.15
+   ],
+   [
+    "home,",
+    23.2,
+    23.525
+   ],
+   [
+    "nobody",
+    23.625,
+    24.0
+   ],
+   [
+    "says",
+    24.075,
+    24.325
+   ],
+   [
+    "bless",
+    24.4,
+    24.65
+   ],
+   [
+    "you.",
+    24.7,
+    24.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s518_009": {
+  "start": 24.845,
+  "end": 28.95,
+  "onsets": [],
+  "text": "The other team hangs up a giant photo of her in the middle of the sneeze.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.2,
+    25.225
+   ],
+   [
+    "other",
+    25.325,
+    25.525
+   ],
+   [
+    "team",
+    25.575,
+    25.85
+   ],
+   [
+    "hangs",
+    25.925,
+    26.2
+   ],
+   [
+    "up",
+    26.275,
+    26.35
+   ],
+   [
+    "a",
+    26.35,
+    26.5
+   ],
+   [
+    "giant",
+    26.5,
+    26.875
+   ],
+   [
+    "photo",
+    26.95,
+    27.325
+   ],
+   [
+    "of",
+    27.35,
+    27.4
+   ],
+   [
+    "her",
+    27.45,
+    27.575
+   ],
+   [
+    "in",
+    27.675,
+    27.75
+   ],
+   [
+    "the",
+    27.75,
+    27.8
+   ],
+   [
+    "middle",
+    27.85,
+    28.05
+   ],
+   [
+    "of",
+    28.075,
+    28.175
+   ],
+   [
+    "the",
+    28.175,
+    28.25
+   ],
+   [
+    "sneeze.",
+    28.325,
+    28.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
