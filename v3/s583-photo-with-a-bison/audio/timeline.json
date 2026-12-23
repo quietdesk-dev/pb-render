@@ -1,0 +1,642 @@
+{
+ "s583_001": {
+  "start": 0.0,
+  "end": 3.825,
+  "onsets": [],
+  "text": "This girl stopped for a photo and got trapped until morning. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "stopped",
+    0.551,
+    0.851
+   ],
+   [
+    "for",
+    0.901,
+    0.976
+   ],
+   [
+    "a",
+    0.976,
+    1.101
+   ],
+   [
+    "photo",
+    1.101,
+    1.476
+   ],
+   [
+    "and",
+    1.526,
+    1.601
+   ],
+   [
+    "got",
+    1.651,
+    1.826
+   ],
+   [
+    "trapped",
+    1.876,
+    2.151
+   ],
+   [
+    "until",
+    2.176,
+    2.401
+   ],
+   [
+    "morning.",
+    2.451,
+    2.87
+   ],
+   [
+    "Here's",
+    3.151,
+    3.401
+   ],
+   [
+    "why.",
+    3.476,
+    3.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s583_002": {
+  "start": 3.825,
+  "end": 7.535,
+  "onsets": [],
+  "text": "She sees a bison by the road, and it looks like a big sleepy rug.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.201,
+    4.276
+   ],
+   [
+    "sees",
+    4.326,
+    4.501
+   ],
+   [
+    "a",
+    4.526,
+    4.551
+   ],
+   [
+    "bison",
+    4.601,
+    5.001
+   ],
+   [
+    "by",
+    5.051,
+    5.176
+   ],
+   [
+    "the",
+    5.201,
+    5.276
+   ],
+   [
+    "road,",
+    5.326,
+    5.651
+   ],
+   [
+    "and",
+    5.701,
+    5.776
+   ],
+   [
+    "it",
+    5.801,
+    5.851
+   ],
+   [
+    "looks",
+    5.901,
+    6.126
+   ],
+   [
+    "like",
+    6.151,
+    6.301
+   ],
+   [
+    "a",
+    6.326,
+    6.376
+   ],
+   [
+    "big",
+    6.451,
+    6.676
+   ],
+   [
+    "sleepy",
+    6.776,
+    7.151
+   ],
+   [
+    "rug.",
+    7.226,
+    7.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s583_003": {
+  "start": 7.535,
+  "end": 10.405,
+  "onsets": [],
+  "text": "She walks up close and turns around for the picture.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.976,
+    8.051
+   ],
+   [
+    "walks",
+    8.101,
+    8.326
+   ],
+   [
+    "up",
+    8.401,
+    8.501
+   ],
+   [
+    "close",
+    8.551,
+    8.876
+   ],
+   [
+    "and",
+    8.926,
+    9.001
+   ],
+   [
+    "turns",
+    9.051,
+    9.326
+   ],
+   [
+    "around",
+    9.376,
+    9.651
+   ],
+   [
+    "for",
+    9.701,
+    9.751
+   ],
+   [
+    "the",
+    9.801,
+    9.851
+   ],
+   [
+    "picture.",
+    9.901,
+    10.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s583_004": {
+  "start": 10.405,
+  "end": 13.855,
+  "onsets": [],
+  "text": "A bison can run three times faster than she can.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    10.776,
+    10.826
+   ],
+   [
+    "bison",
+    10.876,
+    11.301
+   ],
+   [
+    "can",
+    11.351,
+    11.476
+   ],
+   [
+    "run",
+    11.526,
+    11.701
+   ],
+   [
+    "three",
+    11.776,
+    11.97
+   ],
+   [
+    "times",
+    12.026,
+    12.351
+   ],
+   [
+    "faster",
+    12.401,
+    12.776
+   ],
+   [
+    "than",
+    12.826,
+    12.926
+   ],
+   [
+    "she",
+    12.976,
+    13.051
+   ],
+   [
+    "can.",
+    13.101,
+    13.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s583_005": {
+  "start": 13.855,
+  "end": 17.175,
+  "onsets": [],
+  "text": "It charges, and she goes up the side of her car like a squirrel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    14.138,
+    14.213
+   ],
+   [
+    "charges,",
+    14.263,
+    14.763
+   ],
+   [
+    "and",
+    14.813,
+    14.888
+   ],
+   [
+    "she",
+    14.938,
+    15.013
+   ],
+   [
+    "goes",
+    15.063,
+    15.263
+   ],
+   [
+    "up",
+    15.288,
+    15.413
+   ],
+   [
+    "the",
+    15.438,
+    15.488
+   ],
+   [
+    "side",
+    15.563,
+    15.788
+   ],
+   [
+    "of",
+    15.813,
+    15.863
+   ],
+   [
+    "her",
+    15.888,
+    15.988
+   ],
+   [
+    "car",
+    16.063,
+    16.388
+   ],
+   [
+    "like",
+    16.438,
+    16.563
+   ],
+   [
+    "a",
+    16.588,
+    16.613
+   ],
+   [
+    "squirrel.",
+    16.688,
+    17.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s583_006": {
+  "start": 17.175,
+  "end": 19.525,
+  "onsets": [],
+  "text": "Then his whole family comes to look at her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    17.563,
+    17.663
+   ],
+   [
+    "his",
+    17.688,
+    17.813
+   ],
+   [
+    "whole",
+    17.863,
+    18.113
+   ],
+   [
+    "family",
+    18.188,
+    18.56
+   ],
+   [
+    "comes",
+    18.613,
+    18.83
+   ],
+   [
+    "to",
+    18.888,
+    18.963
+   ],
+   [
+    "look",
+    19.013,
+    19.163
+   ],
+   [
+    "at",
+    19.213,
+    19.263
+   ],
+   [
+    "her.",
+    19.288,
+    19.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s583_007": {
+  "start": 19.525,
+  "end": 21.435,
+  "onsets": [],
+  "text": "They don't leave, they lie down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    19.763,
+    19.838
+   ],
+   [
+    "don't",
+    19.863,
+    20.013
+   ],
+   [
+    "leave,",
+    20.063,
+    20.363
+   ],
+   [
+    "they",
+    20.438,
+    20.563
+   ],
+   [
+    "lie",
+    20.613,
+    20.813
+   ],
+   [
+    "down.",
+    20.863,
+    21.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s583_008": {
+  "start": 21.435,
+  "end": 23.815,
+  "onsets": [],
+  "text": "She has half a granola bar and a jacket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    21.538,
+    21.613
+   ],
+   [
+    "has",
+    21.638,
+    21.788
+   ],
+   [
+    "half",
+    21.838,
+    22.038
+   ],
+   [
+    "a",
+    22.063,
+    22.088
+   ],
+   [
+    "granola",
+    22.138,
+    22.663
+   ],
+   [
+    "bar",
+    22.713,
+    23.063
+   ],
+   [
+    "and",
+    23.088,
+    23.163
+   ],
+   [
+    "a",
+    23.188,
+    23.213
+   ],
+   [
+    "jacket.",
+    23.263,
+    23.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s583_009": {
+  "start": 23.815,
+  "end": 27.87,
+  "onsets": [],
+  "text": "All night long, the big one sleeps with his chin on her hood and drools.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    24.163,
+    24.313
+   ],
+   [
+    "night",
+    24.363,
+    24.588
+   ],
+   [
+    "long,",
+    24.638,
+    24.988
+   ],
+   [
+    "the",
+    25.063,
+    25.113
+   ],
+   [
+    "big",
+    25.163,
+    25.338
+   ],
+   [
+    "one",
+    25.363,
+    25.513
+   ],
+   [
+    "sleeps",
+    25.588,
+    25.913
+   ],
+   [
+    "with",
+    25.938,
+    26.038
+   ],
+   [
+    "his",
+    26.063,
+    26.188
+   ],
+   [
+    "chin",
+    26.263,
+    26.513
+   ],
+   [
+    "on",
+    26.538,
+    26.613
+   ],
+   [
+    "her",
+    26.638,
+    26.738
+   ],
+   [
+    "hood",
+    26.788,
+    27.013
+   ],
+   [
+    "and",
+    27.063,
+    27.138
+   ],
+   [
+    "drools.",
+    27.213,
+    27.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

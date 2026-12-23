@@ -1,0 +1,18 @@
+{
+ "stub": "s583-photo-with-a-bison",
+ "mode": "plain",
+ "phonemes": 531,
+ "batches": [
+  [
+   257,
+   273
+  ]
+ ],
+ "take_s": 28.145,
+ "words": 101,
+ "words_per_s": 3.59,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.793,
+ "problems": []
+}
