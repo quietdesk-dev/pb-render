@@ -1,0 +1,18 @@
+{
+ "stub": "s474-drank-the-wrong-glass-of-water",
+ "mode": "plain",
+ "phonemes": 535,
+ "batches": [
+  [
+   244,
+   290
+  ]
+ ],
+ "take_s": 28.679,
+ "words": 100,
+ "words_per_s": 3.49,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.37,
+ "problems": []
+}

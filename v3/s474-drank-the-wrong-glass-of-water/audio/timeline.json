@@ -1,0 +1,637 @@
+{
+ "s474_001": {
+  "start": 0.0,
+  "end": 4.555,
+  "onsets": [],
+  "text": "This guy drank a glass of water, and his sister almost drowned. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "drank",
+    0.576,
+    0.826
+   ],
+   [
+    "a",
+    0.851,
+    0.876
+   ],
+   [
+    "glass",
+    0.926,
+    1.251
+   ],
+   [
+    "of",
+    1.276,
+    1.351
+   ],
+   [
+    "water,",
+    1.426,
+    1.751
+   ],
+   [
+    "and",
+    1.801,
+    1.876
+   ],
+   [
+    "his",
+    1.901,
+    1.976
+   ],
+   [
+    "sister",
+    2.051,
+    2.376
+   ],
+   [
+    "almost",
+    2.426,
+    2.78
+   ],
+   [
+    "drowned.",
+    2.876,
+    3.38
+   ],
+   [
+    "Here's",
+    3.726,
+    3.976
+   ],
+   [
+    "why.",
+    4.051,
+    4.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s474_002": {
+  "start": 4.555,
+  "end": 7.645,
+  "onsets": [],
+  "text": "In the middle of the night, at a hotel, he wakes up thirsty.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    4.851,
+    4.951
+   ],
+   [
+    "the",
+    4.951,
+    5.001
+   ],
+   [
+    "middle",
+    5.051,
+    5.226
+   ],
+   [
+    "of",
+    5.251,
+    5.351
+   ],
+   [
+    "the",
+    5.351,
+    5.401
+   ],
+   [
+    "night,",
+    5.451,
+    5.73
+   ],
+   [
+    "at",
+    5.826,
+    5.876
+   ],
+   [
+    "a",
+    5.876,
+    6.026
+   ],
+   [
+    "hotel,",
+    6.026,
+    6.551
+   ],
+   [
+    "he",
+    6.626,
+    6.701
+   ],
+   [
+    "wakes",
+    6.751,
+    6.951
+   ],
+   [
+    "up",
+    7.026,
+    7.126
+   ],
+   [
+    "thirsty.",
+    7.201,
+    7.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s474_003": {
+  "start": 7.645,
+  "end": 10.905,
+  "onsets": [],
+  "text": "He finds a glass by the sink and drinks the whole thing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.001,
+    8.076
+   ],
+   [
+    "finds",
+    8.126,
+    8.376
+   ],
+   [
+    "a",
+    8.401,
+    8.426
+   ],
+   [
+    "glass",
+    8.476,
+    8.826
+   ],
+   [
+    "by",
+    8.876,
+    9.001
+   ],
+   [
+    "the",
+    9.026,
+    9.076
+   ],
+   [
+    "sink",
+    9.151,
+    9.401
+   ],
+   [
+    "and",
+    9.451,
+    9.526
+   ],
+   [
+    "drinks",
+    9.576,
+    9.851
+   ],
+   [
+    "the",
+    9.901,
+    9.951
+   ],
+   [
+    "whole",
+    10.001,
+    10.176
+   ],
+   [
+    "thing.",
+    10.251,
+    10.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s474_004": {
+  "start": 10.905,
+  "end": 13.275,
+  "onsets": [],
+  "text": "But his sister's contacts were in there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    10.926,
+    11.026
+   ],
+   [
+    "his",
+    11.051,
+    11.151
+   ],
+   [
+    "sister's",
+    11.201,
+    11.55
+   ],
+   [
+    "contacts",
+    11.601,
+    12.22
+   ],
+   [
+    "were",
+    12.276,
+    12.376
+   ],
+   [
+    "in",
+    12.426,
+    12.551
+   ],
+   [
+    "there.",
+    12.601,
+    12.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s474_005": {
+  "start": 13.275,
+  "end": 16.415,
+  "onsets": [],
+  "text": "In the morning, she butters her phone and answers the toast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    13.566,
+    13.666
+   ],
+   [
+    "the",
+    13.666,
+    13.716
+   ],
+   [
+    "morning,",
+    13.766,
+    14.116
+   ],
+   [
+    "she",
+    14.191,
+    14.291
+   ],
+   [
+    "butters",
+    14.366,
+    14.666
+   ],
+   [
+    "her",
+    14.691,
+    14.791
+   ],
+   [
+    "phone",
+    14.891,
+    15.241
+   ],
+   [
+    "and",
+    15.266,
+    15.341
+   ],
+   [
+    "answers",
+    15.416,
+    15.816
+   ],
+   [
+    "the",
+    15.866,
+    15.916
+   ],
+   [
+    "toast.",
+    15.991,
+    16.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s474_006": {
+  "start": 16.415,
+  "end": 19.425,
+  "onsets": [],
+  "text": "She hugs somebody else's mom and won't let go.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    16.791,
+    16.866
+   ],
+   [
+    "hugs",
+    16.916,
+    17.116
+   ],
+   [
+    "somebody",
+    17.191,
+    17.566
+   ],
+   [
+    "else's",
+    17.616,
+    17.991
+   ],
+   [
+    "mom",
+    18.066,
+    18.441
+   ],
+   [
+    "and",
+    18.491,
+    18.566
+   ],
+   [
+    "won't",
+    18.616,
+    18.816
+   ],
+   [
+    "let",
+    18.866,
+    19.041
+   ],
+   [
+    "go.",
+    19.091,
+    19.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s474_007": {
+  "start": 19.425,
+  "end": 22.395,
+  "onsets": [],
+  "text": "Then she waves at him and walks right into the deep end.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    19.816,
+    19.941
+   ],
+   [
+    "she",
+    19.991,
+    20.091
+   ],
+   [
+    "waves",
+    20.141,
+    20.441
+   ],
+   [
+    "at",
+    20.491,
+    20.541
+   ],
+   [
+    "him",
+    20.566,
+    20.741
+   ],
+   [
+    "and",
+    20.791,
+    20.866
+   ],
+   [
+    "walks",
+    20.916,
+    21.191
+   ],
+   [
+    "right",
+    21.266,
+    21.466
+   ],
+   [
+    "into",
+    21.491,
+    21.641
+   ],
+   [
+    "the",
+    21.666,
+    21.716
+   ],
+   [
+    "deep",
+    21.791,
+    21.991
+   ],
+   [
+    "end.",
+    22.041,
+    22.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s474_008": {
+  "start": 22.395,
+  "end": 25.525,
+  "onsets": [],
+  "text": "The lifeguard pulls her out, and she thanks a palm tree.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.716,
+    22.791
+   ],
+   [
+    "lifeguard",
+    22.841,
+    23.4
+   ],
+   [
+    "pulls",
+    23.466,
+    23.691
+   ],
+   [
+    "her",
+    23.716,
+    23.816
+   ],
+   [
+    "out,",
+    23.866,
+    24.066
+   ],
+   [
+    "and",
+    24.116,
+    24.191
+   ],
+   [
+    "she",
+    24.241,
+    24.316
+   ],
+   [
+    "thanks",
+    24.366,
+    24.591
+   ],
+   [
+    "a",
+    24.616,
+    24.641
+   ],
+   [
+    "palm",
+    24.716,
+    25.016
+   ],
+   [
+    "tree.",
+    25.091,
+    25.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s474_009": {
+  "start": 25.525,
+  "end": 28.32,
+  "onsets": [],
+  "text": "At the eye doctor, she points his belly at the chart.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    25.866,
+    25.941
+   ],
+   [
+    "the",
+    25.966,
+    26.066
+   ],
+   [
+    "eye",
+    26.141,
+    26.316
+   ],
+   [
+    "doctor,",
+    26.366,
+    26.791
+   ],
+   [
+    "she",
+    26.891,
+    26.966
+   ],
+   [
+    "points",
+    27.016,
+    27.266
+   ],
+   [
+    "his",
+    27.291,
+    27.416
+   ],
+   [
+    "belly",
+    27.466,
+    27.741
+   ],
+   [
+    "at",
+    27.766,
+    27.816
+   ],
+   [
+    "the",
+    27.841,
+    27.891
+   ],
+   [
+    "chart.",
+    27.941,
+    28.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
