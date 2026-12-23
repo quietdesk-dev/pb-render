@@ -1,0 +1,642 @@
+{
+ "s558_001": {
+  "start": 0.0,
+  "end": 4.025,
+  "onsets": [],
+  "text": "This guy drove under a bridge and lost everything he owns. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "drove",
+    0.551,
+    0.801
+   ],
+   [
+    "under",
+    0.826,
+    0.976
+   ],
+   [
+    "a",
+    1.001,
+    1.026
+   ],
+   [
+    "bridge",
+    1.101,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "lost",
+    1.626,
+    1.901
+   ],
+   [
+    "everything",
+    1.951,
+    2.376
+   ],
+   [
+    "he",
+    2.426,
+    2.526
+   ],
+   [
+    "owns.",
+    2.576,
+    3.03
+   ],
+   [
+    "Here's",
+    3.351,
+    3.601
+   ],
+   [
+    "why.",
+    3.676,
+    4.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s558_002": {
+  "start": 4.025,
+  "end": 6.905,
+  "onsets": [],
+  "text": "He's moving into his first apartment, so he rents a truck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.326,
+    4.476
+   ],
+   [
+    "moving",
+    4.526,
+    4.801
+   ],
+   [
+    "into",
+    4.826,
+    4.976
+   ],
+   [
+    "his",
+    5.001,
+    5.126
+   ],
+   [
+    "first",
+    5.176,
+    5.426
+   ],
+   [
+    "apartment,",
+    5.451,
+    5.926
+   ],
+   [
+    "so",
+    6.001,
+    6.101
+   ],
+   [
+    "he",
+    6.126,
+    6.201
+   ],
+   [
+    "rents",
+    6.251,
+    6.451
+   ],
+   [
+    "a",
+    6.476,
+    6.501
+   ],
+   [
+    "truck.",
+    6.576,
+    6.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s558_003": {
+  "start": 6.905,
+  "end": 9.085,
+  "onsets": [],
+  "text": "He's used to driving a tiny car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    7.251,
+    7.376
+   ],
+   [
+    "used",
+    7.426,
+    7.626
+   ],
+   [
+    "to",
+    7.651,
+    7.701
+   ],
+   [
+    "driving",
+    7.751,
+    8.151
+   ],
+   [
+    "a",
+    8.201,
+    8.251
+   ],
+   [
+    "tiny",
+    8.326,
+    8.651
+   ],
+   [
+    "car.",
+    8.726,
+    9.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s558_004": {
+  "start": 9.085,
+  "end": 11.955,
+  "onsets": [],
+  "text": "The sign says ten feet, and the truck's twelve.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.451,
+    9.526
+   ],
+   [
+    "sign",
+    9.601,
+    9.926
+   ],
+   [
+    "says",
+    10.001,
+    10.25
+   ],
+   [
+    "ten",
+    10.326,
+    10.551
+   ],
+   [
+    "feet,",
+    10.651,
+    10.86
+   ],
+   [
+    "and",
+    10.951,
+    11.026
+   ],
+   [
+    "the",
+    11.051,
+    11.101
+   ],
+   [
+    "truck's",
+    11.151,
+    11.426
+   ],
+   [
+    "twelve.",
+    11.501,
+    11.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s558_005": {
+  "start": 11.955,
+  "end": 15.515,
+  "onsets": [],
+  "text": "The bridge peels the roof off like the lid on a can of soup.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.326,
+    12.376
+   ],
+   [
+    "bridge",
+    12.426,
+    12.71
+   ],
+   [
+    "peels",
+    12.801,
+    13.151
+   ],
+   [
+    "the",
+    13.201,
+    13.276
+   ],
+   [
+    "roof",
+    13.326,
+    13.526
+   ],
+   [
+    "off",
+    13.576,
+    13.751
+   ],
+   [
+    "like",
+    13.776,
+    13.88
+   ],
+   [
+    "the",
+    13.951,
+    14.026
+   ],
+   [
+    "lid",
+    14.101,
+    14.301
+   ],
+   [
+    "on",
+    14.326,
+    14.401
+   ],
+   [
+    "a",
+    14.426,
+    14.451
+   ],
+   [
+    "can",
+    14.526,
+    14.726
+   ],
+   [
+    "of",
+    14.751,
+    14.826
+   ],
+   [
+    "soup.",
+    14.926,
+    15.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s558_006": {
+  "start": 15.515,
+  "end": 19.135,
+  "onsets": [],
+  "text": "His mattress lands on a police car, and his toaster keeps going.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    15.802,
+    15.927
+   ],
+   [
+    "mattress",
+    16.002,
+    16.377
+   ],
+   [
+    "lands",
+    16.452,
+    16.752
+   ],
+   [
+    "on",
+    16.777,
+    16.852
+   ],
+   [
+    "a",
+    16.877,
+    16.902
+   ],
+   [
+    "police",
+    16.952,
+    17.277
+   ],
+   [
+    "car,",
+    17.327,
+    17.652
+   ],
+   [
+    "and",
+    17.702,
+    17.777
+   ],
+   [
+    "his",
+    17.802,
+    17.927
+   ],
+   [
+    "toaster",
+    18.002,
+    18.42
+   ],
+   [
+    "keeps",
+    18.477,
+    18.75
+   ],
+   [
+    "going.",
+    18.802,
+    19.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s558_007": {
+  "start": 19.135,
+  "end": 22.355,
+  "onsets": [],
+  "text": "A lamp goes through a man's sunroof, and he likes it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    19.552,
+    19.602
+   ],
+   [
+    "lamp",
+    19.677,
+    19.94
+   ],
+   [
+    "goes",
+    20.002,
+    20.252
+   ],
+   [
+    "through",
+    20.302,
+    20.477
+   ],
+   [
+    "a",
+    20.527,
+    20.577
+   ],
+   [
+    "man's",
+    20.627,
+    20.952
+   ],
+   [
+    "sunroof,",
+    21.027,
+    21.477
+   ],
+   [
+    "and",
+    21.527,
+    21.602
+   ],
+   [
+    "he",
+    21.627,
+    21.702
+   ],
+   [
+    "likes",
+    21.752,
+    22.027
+   ],
+   [
+    "it.",
+    22.077,
+    22.127
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s558_008": {
+  "start": 22.355,
+  "end": 24.535,
+  "onsets": [],
+  "text": "His new apartment has one chair in it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    22.577,
+    22.727
+   ],
+   [
+    "new",
+    22.802,
+    22.927
+   ],
+   [
+    "apartment",
+    22.977,
+    23.452
+   ],
+   [
+    "has",
+    23.502,
+    23.652
+   ],
+   [
+    "one",
+    23.727,
+    23.902
+   ],
+   [
+    "chair",
+    23.977,
+    24.252
+   ],
+   [
+    "in",
+    24.302,
+    24.377
+   ],
+   [
+    "it.",
+    24.427,
+    24.477
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s558_009": {
+  "start": 24.535,
+  "end": 29.022,
+  "onsets": [],
+  "text": "His grandma's couch is still up on the bridge, with two old men fishing from it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    24.927,
+    25.052
+   ],
+   [
+    "grandma's",
+    25.102,
+    25.652
+   ],
+   [
+    "couch",
+    25.727,
+    26.052
+   ],
+   [
+    "is",
+    26.102,
+    26.152
+   ],
+   [
+    "still",
+    26.227,
+    26.452
+   ],
+   [
+    "up",
+    26.527,
+    26.627
+   ],
+   [
+    "on",
+    26.677,
+    26.777
+   ],
+   [
+    "the",
+    26.777,
+    26.827
+   ],
+   [
+    "bridge,",
+    26.877,
+    27.227
+   ],
+   [
+    "with",
+    27.277,
+    27.37
+   ],
+   [
+    "two",
+    27.477,
+    27.652
+   ],
+   [
+    "old",
+    27.702,
+    27.927
+   ],
+   [
+    "men",
+    27.977,
+    28.202
+   ],
+   [
+    "fishing",
+    28.277,
+    28.602
+   ],
+   [
+    "from",
+    28.652,
+    28.802
+   ],
+   [
+    "it.",
+    28.852,
+    28.902
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
