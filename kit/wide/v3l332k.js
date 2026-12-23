@@ -6,7 +6,7 @@ import { REAL_CAST } from '../lib/real.js';
 import { useClips } from '../lib/clips.js';
 import { useHybrid } from '../lib/hybrid.js';
 import { loadRegions } from '../lib/hybridbody13.js';
-const ANG = ['kitchen_w', 'living_w', 'bed_door', 'living_a', 'er2_a', 'er2_b', 'er2_c', 'street_a', 'living_b', 'living_c'];
+const ANG = ['kitchen_w', 'living_w', 'bed_door', 'living_a', 'er2_a', 'er2_b', 'er2_c', 'street_a', 'living_b', 'living_c', 'kitchen_c'];
 const X = await S0('s332-scared-his-sister', ANG);
 HTMLImageElement.prototype.decode = async () => {};
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp } = Math;
