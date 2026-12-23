@@ -1,0 +1,652 @@
+{
+ "s563_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This guy forgot his deodorant and emptied a whole train. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "forgot",
+    0.576,
+    0.901
+   ],
+   [
+    "his",
+    0.926,
+    1.051
+   ],
+   [
+    "deodorant",
+    1.101,
+    1.651
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "emptied",
+    1.851,
+    2.176
+   ],
+   [
+    "a",
+    2.201,
+    2.226
+   ],
+   [
+    "whole",
+    2.276,
+    2.52
+   ],
+   [
+    "train.",
+    2.601,
+    3.02
+   ],
+   [
+    "Here's",
+    3.376,
+    3.626
+   ],
+   [
+    "why.",
+    3.701,
+    4.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s563_002": {
+  "start": 4.075,
+  "end": 7.795,
+  "onsets": [],
+  "text": "It's the hottest day of the year, and he's just run six blocks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.426,
+    4.576
+   ],
+   [
+    "the",
+    4.601,
+    4.651
+   ],
+   [
+    "hottest",
+    4.726,
+    5.11
+   ],
+   [
+    "day",
+    5.176,
+    5.351
+   ],
+   [
+    "of",
+    5.376,
+    5.476
+   ],
+   [
+    "the",
+    5.476,
+    5.551
+   ],
+   [
+    "year,",
+    5.626,
+    5.876
+   ],
+   [
+    "and",
+    5.926,
+    6.001
+   ],
+   [
+    "he's",
+    6.026,
+    6.17
+   ],
+   [
+    "just",
+    6.226,
+    6.476
+   ],
+   [
+    "run",
+    6.526,
+    6.701
+   ],
+   [
+    "six",
+    6.776,
+    6.98
+   ],
+   [
+    "blocks.",
+    7.051,
+    7.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s563_003": {
+  "start": 7.795,
+  "end": 11.265,
+  "onsets": [],
+  "text": "Sweat doesn't smell, but the germs on your skin eat it, and that does.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Sweat",
+    7.926,
+    8.151
+   ],
+   [
+    "doesn't",
+    8.201,
+    8.451
+   ],
+   [
+    "smell,",
+    8.526,
+    8.851
+   ],
+   [
+    "but",
+    8.901,
+    9.001
+   ],
+   [
+    "the",
+    9.026,
+    9.076
+   ],
+   [
+    "germs",
+    9.151,
+    9.526
+   ],
+   [
+    "on",
+    9.551,
+    9.651
+   ],
+   [
+    "your",
+    9.676,
+    9.776
+   ],
+   [
+    "skin",
+    9.851,
+    10.2
+   ],
+   [
+    "eat",
+    10.276,
+    10.426
+   ],
+   [
+    "it,",
+    10.476,
+    10.551
+   ],
+   [
+    "and",
+    10.601,
+    10.676
+   ],
+   [
+    "that",
+    10.726,
+    10.88
+   ],
+   [
+    "does.",
+    10.951,
+    11.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s563_004": {
+  "start": 11.265,
+  "end": 14.405,
+  "onsets": [],
+  "text": "The train's packed, so he reaches up for the bar.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.676,
+    11.726
+   ],
+   [
+    "train's",
+    11.776,
+    12.14
+   ],
+   [
+    "packed,",
+    12.226,
+    12.601
+   ],
+   [
+    "so",
+    12.676,
+    12.776
+   ],
+   [
+    "he",
+    12.801,
+    12.876
+   ],
+   [
+    "reaches",
+    12.926,
+    13.251
+   ],
+   [
+    "up",
+    13.326,
+    13.426
+   ],
+   [
+    "for",
+    13.476,
+    13.526
+   ],
+   [
+    "the",
+    13.576,
+    13.626
+   ],
+   [
+    "bar.",
+    13.676,
+    13.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s563_005": {
+  "start": 14.405,
+  "end": 17.155,
+  "onsets": [],
+  "text": "A man gets off, and it's not even his stop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    14.693,
+    14.743
+   ],
+   [
+    "man",
+    14.793,
+    15.068
+   ],
+   [
+    "gets",
+    15.118,
+    15.343
+   ],
+   [
+    "off,",
+    15.393,
+    15.643
+   ],
+   [
+    "and",
+    15.693,
+    15.768
+   ],
+   [
+    "it's",
+    15.793,
+    15.918
+   ],
+   [
+    "not",
+    15.968,
+    16.118
+   ],
+   [
+    "even",
+    16.143,
+    16.293
+   ],
+   [
+    "his",
+    16.343,
+    16.443
+   ],
+   [
+    "stop.",
+    16.518,
+    16.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s563_006": {
+  "start": 17.155,
+  "end": 19.885,
+  "onsets": [],
+  "text": "A whole baseball team gets off after him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    17.318,
+    17.368
+   ],
+   [
+    "whole",
+    17.418,
+    17.668
+   ],
+   [
+    "baseball",
+    17.743,
+    18.23
+   ],
+   [
+    "team",
+    18.293,
+    18.568
+   ],
+   [
+    "gets",
+    18.618,
+    18.818
+   ],
+   [
+    "off",
+    18.868,
+    19.043
+   ],
+   [
+    "after",
+    19.093,
+    19.368
+   ],
+   [
+    "him.",
+    19.418,
+    19.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s563_007": {
+  "start": 19.885,
+  "end": 22.275,
+  "onsets": [],
+  "text": "Even the driver has her head out of the window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Even",
+    19.943,
+    20.193
+   ],
+   [
+    "the",
+    20.218,
+    20.268
+   ],
+   [
+    "driver",
+    20.343,
+    20.743
+   ],
+   [
+    "has",
+    20.793,
+    20.918
+   ],
+   [
+    "her",
+    20.943,
+    21.068
+   ],
+   [
+    "head",
+    21.118,
+    21.293
+   ],
+   [
+    "out",
+    21.343,
+    21.393
+   ],
+   [
+    "of",
+    21.443,
+    21.468
+   ],
+   [
+    "the",
+    21.493,
+    21.543
+   ],
+   [
+    "window.",
+    21.593,
+    21.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s563_008": {
+  "start": 22.275,
+  "end": 24.755,
+  "onsets": [],
+  "text": "He thinks it's his lucky day, so he puts his feet up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.343,
+    22.418
+   ],
+   [
+    "thinks",
+    22.468,
+    22.643
+   ],
+   [
+    "it's",
+    22.668,
+    22.743
+   ],
+   [
+    "his",
+    22.768,
+    22.893
+   ],
+   [
+    "lucky",
+    22.968,
+    23.243
+   ],
+   [
+    "day,",
+    23.293,
+    23.593
+   ],
+   [
+    "so",
+    23.668,
+    23.768
+   ],
+   [
+    "he",
+    23.793,
+    23.868
+   ],
+   [
+    "puts",
+    23.918,
+    24.093
+   ],
+   [
+    "his",
+    24.118,
+    24.243
+   ],
+   [
+    "feet",
+    24.293,
+    24.443
+   ],
+   [
+    "up.",
+    24.468,
+    24.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s563_009": {
+  "start": 24.755,
+  "end": 28.6,
+  "onsets": [],
+  "text": "A fly gets on, does one lap, and gets off at the next stop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    25.118,
+    25.168
+   ],
+   [
+    "fly",
+    25.243,
+    25.568
+   ],
+   [
+    "gets",
+    25.618,
+    25.818
+   ],
+   [
+    "on,",
+    25.868,
+    26.193
+   ],
+   [
+    "does",
+    26.293,
+    26.468
+   ],
+   [
+    "one",
+    26.543,
+    26.718
+   ],
+   [
+    "lap,",
+    26.768,
+    27.018
+   ],
+   [
+    "and",
+    27.068,
+    27.143
+   ],
+   [
+    "gets",
+    27.193,
+    27.393
+   ],
+   [
+    "off",
+    27.443,
+    27.618
+   ],
+   [
+    "at",
+    27.643,
+    27.693
+   ],
+   [
+    "the",
+    27.718,
+    27.768
+   ],
+   [
+    "next",
+    27.818,
+    28.043
+   ],
+   [
+    "stop.",
+    28.093,
+    28.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
