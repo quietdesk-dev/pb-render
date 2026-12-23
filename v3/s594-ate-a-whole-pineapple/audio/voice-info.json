@@ -1,0 +1,18 @@
+{
+ "stub": "s594-ate-a-whole-pineapple",
+ "mode": "plain",
+ "phonemes": 522,
+ "batches": [
+  [
+   271,
+   250
+  ]
+ ],
+ "take_s": 27.847,
+ "words": 99,
+ "words_per_s": 3.56,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.723,
+ "problems": []
+}

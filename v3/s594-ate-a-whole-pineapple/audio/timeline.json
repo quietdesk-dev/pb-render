@@ -1,0 +1,632 @@
+{
+ "s594_001": {
+  "start": 0.0,
+  "end": 3.235,
+  "onsets": [],
+  "text": "This guy ate a pineapple, and it ate him back. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.526,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.726
+   ],
+   [
+    "pineapple,",
+    0.801,
+    1.351
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "it",
+    1.526,
+    1.576
+   ],
+   [
+    "ate",
+    1.626,
+    1.801
+   ],
+   [
+    "him",
+    1.826,
+    1.976
+   ],
+   [
+    "back.",
+    2.026,
+    2.29
+   ],
+   [
+    "Here's",
+    2.576,
+    2.801
+   ],
+   [
+    "why.",
+    2.876,
+    3.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s594_002": {
+  "start": 3.235,
+  "end": 6.245,
+  "onsets": [],
+  "text": "He's watching a movie, and he eats the whole thing with a spoon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.501,
+    3.651
+   ],
+   [
+    "watching",
+    3.701,
+    4.026
+   ],
+   [
+    "a",
+    4.051,
+    4.101
+   ],
+   [
+    "movie,",
+    4.151,
+    4.451
+   ],
+   [
+    "and",
+    4.501,
+    4.576
+   ],
+   [
+    "he",
+    4.601,
+    4.676
+   ],
+   [
+    "eats",
+    4.726,
+    4.951
+   ],
+   [
+    "the",
+    5.001,
+    5.051
+   ],
+   [
+    "whole",
+    5.101,
+    5.301
+   ],
+   [
+    "thing",
+    5.376,
+    5.576
+   ],
+   [
+    "with",
+    5.601,
+    5.701
+   ],
+   [
+    "a",
+    5.726,
+    5.751
+   ],
+   [
+    "spoon.",
+    5.826,
+    6.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s594_003": {
+  "start": 6.245,
+  "end": 10.185,
+  "onsets": [],
+  "text": "Halfway through, his tongue starts to burn, but it tastes so good.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Halfway",
+    6.651,
+    7.026
+   ],
+   [
+    "through,",
+    7.101,
+    7.376
+   ],
+   [
+    "his",
+    7.426,
+    7.551
+   ],
+   [
+    "tongue",
+    7.626,
+    7.876
+   ],
+   [
+    "starts",
+    7.926,
+    8.201
+   ],
+   [
+    "to",
+    8.251,
+    8.326
+   ],
+   [
+    "burn,",
+    8.376,
+    8.651
+   ],
+   [
+    "but",
+    8.701,
+    8.801
+   ],
+   [
+    "it",
+    8.826,
+    8.876
+   ],
+   [
+    "tastes",
+    8.951,
+    9.301
+   ],
+   [
+    "so",
+    9.376,
+    9.551
+   ],
+   [
+    "good.",
+    9.626,
+    9.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s594_004": {
+  "start": 10.185,
+  "end": 12.815,
+  "onsets": [],
+  "text": "Pineapple has something in it that breaks down meat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Pineapple",
+    10.276,
+    10.801
+   ],
+   [
+    "has",
+    10.851,
+    10.976
+   ],
+   [
+    "something",
+    11.051,
+    11.376
+   ],
+   [
+    "in",
+    11.426,
+    11.501
+   ],
+   [
+    "it",
+    11.551,
+    11.626
+   ],
+   [
+    "that",
+    11.676,
+    11.776
+   ],
+   [
+    "breaks",
+    11.826,
+    12.09
+   ],
+   [
+    "down",
+    12.151,
+    12.426
+   ],
+   [
+    "meat.",
+    12.476,
+    12.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s594_005": {
+  "start": 12.815,
+  "end": 14.405,
+  "onsets": [],
+  "text": "And a tongue is meat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    13.051,
+    13.126
+   ],
+   [
+    "a",
+    13.151,
+    13.201
+   ],
+   [
+    "tongue",
+    13.276,
+    13.526
+   ],
+   [
+    "is",
+    13.576,
+    13.676
+   ],
+   [
+    "meat.",
+    13.751,
+    13.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s594_006": {
+  "start": 14.405,
+  "end": 17.745,
+  "onsets": [],
+  "text": "By the end, his lips are stinging, and there's blood on the spoon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    14.671,
+    14.796
+   ],
+   [
+    "the",
+    14.821,
+    14.871
+   ],
+   [
+    "end,",
+    14.971,
+    15.196
+   ],
+   [
+    "his",
+    15.246,
+    15.371
+   ],
+   [
+    "lips",
+    15.421,
+    15.646
+   ],
+   [
+    "are",
+    15.671,
+    15.771
+   ],
+   [
+    "stinging,",
+    15.846,
+    16.271
+   ],
+   [
+    "and",
+    16.321,
+    16.396
+   ],
+   [
+    "there's",
+    16.421,
+    16.596
+   ],
+   [
+    "blood",
+    16.671,
+    16.996
+   ],
+   [
+    "on",
+    17.046,
+    17.146
+   ],
+   [
+    "the",
+    17.146,
+    17.196
+   ],
+   [
+    "spoon.",
+    17.271,
+    17.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s594_007": {
+  "start": 17.745,
+  "end": 21.515,
+  "onsets": [],
+  "text": "He texts his mom, because he can't say any words with an S.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    18.121,
+    18.196
+   ],
+   [
+    "texts",
+    18.271,
+    18.546
+   ],
+   [
+    "his",
+    18.571,
+    18.696
+   ],
+   [
+    "mom,",
+    18.771,
+    19.096
+   ],
+   [
+    "because",
+    19.146,
+    19.346
+   ],
+   [
+    "he",
+    19.371,
+    19.446
+   ],
+   [
+    "can't",
+    19.496,
+    19.746
+   ],
+   [
+    "say",
+    19.821,
+    20.071
+   ],
+   [
+    "any",
+    20.121,
+    20.271
+   ],
+   [
+    "words",
+    20.346,
+    20.696
+   ],
+   [
+    "with",
+    20.721,
+    20.821
+   ],
+   [
+    "an",
+    20.846,
+    20.896
+   ],
+   [
+    "S.",
+    20.946,
+    21.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s594_008": {
+  "start": 21.515,
+  "end": 23.975,
+  "onsets": [],
+  "text": "A few days later, his tongue's good as new.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.721,
+    21.746
+   ],
+   [
+    "few",
+    21.796,
+    21.946
+   ],
+   [
+    "days",
+    21.971,
+    22.196
+   ],
+   [
+    "later,",
+    22.246,
+    22.596
+   ],
+   [
+    "his",
+    22.671,
+    22.79
+   ],
+   [
+    "tongue's",
+    22.871,
+    23.221
+   ],
+   [
+    "good",
+    23.271,
+    23.421
+   ],
+   [
+    "as",
+    23.446,
+    23.546
+   ],
+   [
+    "new.",
+    23.621,
+    23.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s594_009": {
+  "start": 23.975,
+  "end": 27.5,
+  "onsets": [],
+  "text": "At the store, he crawls past the pineapples so they can't see him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    24.296,
+    24.371
+   ],
+   [
+    "the",
+    24.396,
+    24.446
+   ],
+   [
+    "store,",
+    24.521,
+    24.871
+   ],
+   [
+    "he",
+    24.921,
+    24.996
+   ],
+   [
+    "crawls",
+    25.046,
+    25.33
+   ],
+   [
+    "past",
+    25.396,
+    25.671
+   ],
+   [
+    "the",
+    25.696,
+    25.746
+   ],
+   [
+    "pineapples",
+    25.796,
+    26.346
+   ],
+   [
+    "so",
+    26.396,
+    26.496
+   ],
+   [
+    "they",
+    26.521,
+    26.621
+   ],
+   [
+    "can't",
+    26.671,
+    26.921
+   ],
+   [
+    "see",
+    26.996,
+    27.171
+   ],
+   [
+    "him.",
+    27.221,
+    27.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
