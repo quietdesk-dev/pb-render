@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s793_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy shaved his beard and couldn't get back home. Here's why.",
+  "file": "audio/s793_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s793_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's hot on vacation, and he's had this beard for nine years.",
+  "file": "audio/s793_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s793_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he shaves it off, and he feels like a new man.",
+  "file": "audio/s793_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s793_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In his passport photo, he's all beard.",
+  "file": "audio/s793_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s793_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The officer looks at the photo, then at him, then at the photo.",
+  "file": "audio/s793_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s793_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They put him in a little room with a lot of questions.",
+  "file": "audio/s793_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s793_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tries a mop, and he draws one on with a marker.",
+  "file": "audio/s793_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s793_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Eleven hours later, a lady walks by with a fluffy brown dog.",
+  "file": "audio/s793_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s793_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The officer holds the dog under his chin and stamps the passport.",
+  "file": "audio/s793_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

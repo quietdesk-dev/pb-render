@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s848_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl snored at a sleepover and got famous. Here's what happened.",
+  "file": "audio/s848_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s848_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody's asleep by two, and then it starts.",
+  "file": "audio/s848_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s848_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When you sleep, your throat gets loose, and the air makes it flap.",
+  "file": "audio/s848_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s848_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Hers sounds like a motorcycle that's in love.",
+  "file": "audio/s848_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s848_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her best friend records it, and she puts a drum under it.",
+  "file": "audio/s848_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s848_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By lunch, eleven million people have heard it.",
+  "file": "audio/s848_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s848_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's on the radio, and it's at her cousin's wedding.",
+  "file": "audio/s848_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s848_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At night, people stand outside her window with chairs.",
+  "file": "audio/s848_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s848_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At a red light, a truck stops next to her, playing her snore.",
+  "file": "audio/s848_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
