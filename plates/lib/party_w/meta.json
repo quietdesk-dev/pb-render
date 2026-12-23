@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.175,
+   0.975,
+   2.3
+  ],
+  "look": [
+   -0.01,
+   0.725,
+   -1.7
+  ],
+  "fov": 54
+ },
+ "focus": 2.4354157755915105,
+ "points": {
+  "standFeet": [
+   736.6,
+   2385.1,
+   0.9191
+  ],
+  "standChest": [
+   735.5,
+   1730.5,
+   0.9179
+  ],
+  "standHead": [
+   735.1,
+   1457.3,
+   0.9174
+  ],
+  "backFeet": [
+   883.8,
+   1980.1,
+   0.9485
+  ],
+  "backChest": [
+   884.5,
+   1560.3,
+   0.948
+  ],
+  "backHead": [
+   884.8,
+   1386.4,
+   0.9478
+  ],
+  "stageFeet": [
+   840.5,
+   1672.3,
+   0.9603
+  ],
+  "stageChest": [
+   840.7,
+   1346.5,
+   0.96
+  ],
+  "stageHead": [
+   840.8,
+   1211.9,
+   0.9599
+  ],
+  "mic": [
+   579.4,
+   1248.8,
+   0.9588
+  ],
+  "floor": [
+   736.6,
+   2385.1,
+   0.9191
+  ]
+ },
+ "ppm": {
+  "standFeet": 1151.1,
+  "standChest": 1185.8,
+  "standHead": 1200.4,
+  "backFeet": 735.2,
+  "backChest": 749.3,
+  "backHead": 755,
+  "stageFeet": 569.7,
+  "stageChest": 578.1,
+  "stageHead": 581.4,
+  "mic": 596.3,
+  "floor": 1151.1
+ },
+ "quads": {},
+ "notes": "PARTY / WEDDING HALL wide: a person on the dance floor between the round tables (standFeet), the small stage with balloon arch + curtains behind (stageFeet = ON the stage, 0.51 m up)"
+}

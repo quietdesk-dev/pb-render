@@ -1,0 +1,82 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.25,
+   0.75,
+   -0.3
+  ],
+  "look": [
+   -0.025,
+   0.86,
+   -2.6
+  ],
+  "fov": 50
+ },
+ "focus": 1.6718253497300488,
+ "points": {
+  "standFeet": [
+   664.1,
+   3006.1,
+   0.8779
+  ],
+  "standChest": [
+   666.5,
+   1912.4,
+   0.88
+  ],
+  "standHead": [
+   667.5,
+   1475.7,
+   0.8808
+  ],
+  "nextFeet": [
+   1511.6,
+   2967.4,
+   0.8813
+  ],
+  "nextChest": [
+   1500.4,
+   1903.7,
+   0.8832
+  ],
+  "nextHead": [
+   1495.9,
+   1478.7,
+   0.8839
+  ],
+  "hoop": [
+   861.5,
+   623,
+   0.9199
+  ],
+  "board": [
+   878.1,
+   442.6,
+   0.9245
+  ],
+  "floor": [
+   710.9,
+   3008.7,
+   0.8777
+  ]
+ },
+ "ppm": {
+  "standFeet": 1879.2,
+  "standChest": 1818.8,
+  "standHead": 1795,
+  "nextFeet": 1828.4,
+  "nextChest": 1771.2,
+  "nextHead": 1748.6,
+  "hoop": 1202,
+  "board": 1132.4,
+  "floor": 1882.7
+ },
+ "quads": {},
+ "notes": "school GYM closer: a person standing under the basketball hoop (standFeet), red + blue wall pads behind"
+}

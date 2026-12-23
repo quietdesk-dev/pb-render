@@ -1,0 +1,124 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "seats"
+ ],
+ "cam": {
+  "pos": [
+   0.075,
+   0.975,
+   1.15
+  ],
+  "look": [
+   0,
+   0.81,
+   -3
+  ],
+  "fov": 50
+ },
+ "focus": 2.77015342535391,
+ "points": {
+  "standFeet": [
+   780.4,
+   2418,
+   0.9273
+  ],
+  "standChest": [
+   780.2,
+   1772.6,
+   0.9267
+  ],
+  "standHead": [
+   780.1,
+   1505.7,
+   0.9265
+  ],
+  "leftFeet": [
+   274.5,
+   2414.7,
+   0.9275
+  ],
+  "leftChest": [
+   270,
+   1771.3,
+   0.9269
+  ],
+  "leftHead": [
+   268.1,
+   1505.2,
+   0.9267
+  ],
+  "screen": [
+   812.6,
+   1146.2,
+   0.9543
+  ],
+  "rowBack": [
+   755.9,
+   1908.9,
+   0.9058
+  ],
+  "stageFeet": [
+   807.2,
+   1876.9,
+   0.9501
+  ],
+  "stageChest": [
+   807.2,
+   1430.6,
+   0.9498
+  ],
+  "stageHead": [
+   807.2,
+   1246.7,
+   0.9497
+  ],
+  "floor": [
+   780.4,
+   2418,
+   0.9273
+  ]
+ },
+ "ppm": {
+  "standFeet": 1129.4,
+  "standChest": 1148.6,
+  "standHead": 1156.6,
+  "leftFeet": 1126,
+  "leftChest": 1145.2,
+  "leftHead": 1153.1,
+  "screen": 720.6,
+  "rowBack": 1477.6,
+  "stageFeet": 779.5,
+  "stageChest": 788.5,
+  "stageHead": 792.3,
+  "floor": 1129.4
+ },
+ "quads": {
+  "screen": [
+   [
+    -23.8,
+    672.4,
+    0.9543
+   ],
+   [
+    1657.3,
+    666,
+    0.9538
+   ],
+   [
+    1647,
+    1619.3,
+    0.9544
+   ],
+   [
+    -13.7,
+    1616.4,
+    0.9548
+   ]
+  ]
+ },
+ "notes": "theater SCREEN side: a person standing between the first row and the glowing screen (standFeet), the seat backs (layer seats) in front of the legs; quad screen = the picture (TL TR BR BL) so a spec can draw its own movie"
+}

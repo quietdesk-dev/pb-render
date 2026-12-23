@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   -0.21,
+   0.71,
+   0.875
+  ],
+  "look": [
+   -0.33,
+   0.52,
+   -0.7
+  ],
+  "fov": 46
+ },
+ "focus": 1.349527695158569,
+ "points": {
+  "seatHip": [
+   815.1,
+   2139.8,
+   0.8563
+  ],
+  "seatHead": [
+   815.3,
+   1031.9,
+   0.8505
+  ],
+  "seatWinHip": [
+   332.8,
+   2127.9,
+   0.8578
+  ],
+  "seatWinHead": [
+   313.8,
+   1031.9,
+   0.8521
+  ],
+  "acrossHip": [
+   2379.1,
+   2178.5,
+   0.8512
+  ],
+  "acrossHead": [
+   2444.6,
+   1031.9,
+   0.845
+  ],
+  "window": [
+   -17.3,
+   1057.3,
+   0.8517
+  ],
+  "floor": [
+   727.6,
+   3564.8,
+   0.7915
+  ]
+ },
+ "ppm": {
+  "seatHip": 2589.5,
+  "seatHead": 2812.9,
+  "seatWinHip": 2560.5,
+  "seatWinHead": 2778.8,
+  "acrossHip": 2689.3,
+  "acrossHead": 2930.4,
+  "window": 2785.9,
+  "floor": 3714.8
+ },
+ "quads": {},
+ "notes": "BUS seat from the front: the hero on the green seat (seatHip; a 2nd rider at the window = seatWinHip), legs in view, windows + rows behind"
+}
