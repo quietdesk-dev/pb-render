@@ -1,0 +1,617 @@
+{
+ "s390_001": {
+  "start": 0.0,
+  "end": 4.375,
+  "onsets": [],
+  "text": "This girl wore high heels all night and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "wore",
+    0.551,
+    0.726
+   ],
+   [
+    "high",
+    0.801,
+    1.076
+   ],
+   [
+    "heels",
+    1.126,
+    1.476
+   ],
+   [
+    "all",
+    1.526,
+    1.701
+   ],
+   [
+    "night",
+    1.751,
+    1.976
+   ],
+   [
+    "and",
+    2.026,
+    2.101
+   ],
+   [
+    "landed",
+    2.151,
+    2.551
+   ],
+   [
+    "in",
+    2.601,
+    2.701
+   ],
+   [
+    "the",
+    2.701,
+    2.751
+   ],
+   [
+    "ER.",
+    3.051,
+    3.301
+   ],
+   [
+    "Here's",
+    3.676,
+    3.926
+   ],
+   [
+    "why.",
+    4.001,
+    4.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s390_002": {
+  "start": 4.375,
+  "end": 8.225,
+  "onsets": [],
+  "text": "It's her cousin's wedding, and she has brand-new, super tall heels.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.701,
+    4.801
+   ],
+   [
+    "her",
+    4.826,
+    4.901
+   ],
+   [
+    "cousin's",
+    4.976,
+    5.401
+   ],
+   [
+    "wedding,",
+    5.476,
+    5.776
+   ],
+   [
+    "and",
+    5.826,
+    5.901
+   ],
+   [
+    "she",
+    5.951,
+    6.026
+   ],
+   [
+    "has",
+    6.051,
+    6.201
+   ],
+   [
+    "brand-new,",
+    6.276,
+    6.901
+   ],
+   [
+    "super",
+    7.026,
+    7.32
+   ],
+   [
+    "tall",
+    7.376,
+    7.626
+   ],
+   [
+    "heels.",
+    7.676,
+    8.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s390_003": {
+  "start": 8.225,
+  "end": 11.455,
+  "onsets": [],
+  "text": "She dances all night, even when her feet start to burn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    8.576,
+    8.651
+   ],
+   [
+    "dances",
+    8.701,
+    9.101
+   ],
+   [
+    "all",
+    9.151,
+    9.326
+   ],
+   [
+    "night,",
+    9.376,
+    9.58
+   ],
+   [
+    "even",
+    9.776,
+    10.026
+   ],
+   [
+    "when",
+    10.076,
+    10.151
+   ],
+   [
+    "her",
+    10.176,
+    10.276
+   ],
+   [
+    "feet",
+    10.351,
+    10.576
+   ],
+   [
+    "start",
+    10.626,
+    10.82
+   ],
+   [
+    "to",
+    10.901,
+    10.976
+   ],
+   [
+    "burn.",
+    11.026,
+    11.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s390_004": {
+  "start": 11.455,
+  "end": 14.815,
+  "onsets": [],
+  "text": "Then the DJ plays her song, and she spins hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    11.801,
+    11.951
+   ],
+   [
+    "the",
+    11.976,
+    12.026
+   ],
+   [
+    "DJ",
+    12.101,
+    12.55
+   ],
+   [
+    "plays",
+    12.601,
+    12.851
+   ],
+   [
+    "her",
+    12.876,
+    12.951
+   ],
+   [
+    "song,",
+    13.026,
+    13.351
+   ],
+   [
+    "and",
+    13.401,
+    13.476
+   ],
+   [
+    "she",
+    13.526,
+    13.601
+   ],
+   [
+    "spins",
+    13.651,
+    14.001
+   ],
+   [
+    "hard.",
+    14.051,
+    14.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s390_005": {
+  "start": 14.815,
+  "end": 17.335,
+  "onsets": [],
+  "text": "Her ankle rolls over, and she hears a crack.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.098,
+    15.223
+   ],
+   [
+    "ankle",
+    15.273,
+    15.548
+   ],
+   [
+    "rolls",
+    15.598,
+    15.898
+   ],
+   [
+    "over,",
+    15.948,
+    16.198
+   ],
+   [
+    "and",
+    16.248,
+    16.323
+   ],
+   [
+    "she",
+    16.373,
+    16.448
+   ],
+   [
+    "hears",
+    16.498,
+    16.698
+   ],
+   [
+    "a",
+    16.723,
+    16.773
+   ],
+   [
+    "crack.",
+    16.848,
+    17.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s390_006": {
+  "start": 17.335,
+  "end": 20.005,
+  "onsets": [],
+  "text": "The bone on the outside of her foot snapped.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.598,
+    17.673
+   ],
+   [
+    "bone",
+    17.748,
+    18.098
+   ],
+   [
+    "on",
+    18.148,
+    18.248
+   ],
+   [
+    "the",
+    18.248,
+    18.298
+   ],
+   [
+    "outside",
+    18.423,
+    18.823
+   ],
+   [
+    "of",
+    18.848,
+    18.898
+   ],
+   [
+    "her",
+    18.923,
+    18.998
+   ],
+   [
+    "foot",
+    19.073,
+    19.248
+   ],
+   [
+    "snapped.",
+    19.323,
+    19.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s390_007": {
+  "start": 20.005,
+  "end": 22.965,
+  "onsets": [],
+  "text": "Her mom drives her to the ER, still in her dress.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    20.073,
+    20.173
+   ],
+   [
+    "mom",
+    20.223,
+    20.573
+   ],
+   [
+    "drives",
+    20.623,
+    20.998
+   ],
+   [
+    "her",
+    21.023,
+    21.098
+   ],
+   [
+    "to",
+    21.148,
+    21.198
+   ],
+   [
+    "the",
+    21.223,
+    21.323
+   ],
+   [
+    "ER,",
+    21.398,
+    21.923
+   ],
+   [
+    "still",
+    22.023,
+    22.248
+   ],
+   [
+    "in",
+    22.273,
+    22.323
+   ],
+   [
+    "her",
+    22.348,
+    22.423
+   ],
+   [
+    "dress.",
+    22.473,
+    22.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s390_008": {
+  "start": 22.965,
+  "end": 25.385,
+  "onsets": [],
+  "text": "She spends six weeks in a walking boot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.323,
+    23.398
+   ],
+   [
+    "spends",
+    23.448,
+    23.723
+   ],
+   [
+    "six",
+    23.798,
+    24.023
+   ],
+   [
+    "weeks",
+    24.073,
+    24.348
+   ],
+   [
+    "in",
+    24.373,
+    24.423
+   ],
+   [
+    "a",
+    24.448,
+    24.498
+   ],
+   [
+    "walking",
+    24.548,
+    24.873
+   ],
+   [
+    "boot.",
+    24.923,
+    25.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s390_009": {
+  "start": 25.385,
+  "end": 29.15,
+  "onsets": [],
+  "text": "At the next wedding, she wears giant fuzzy bunny slippers with her dress.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    25.548,
+    25.623
+   ],
+   [
+    "the",
+    25.648,
+    25.698
+   ],
+   [
+    "next",
+    25.748,
+    26.023
+   ],
+   [
+    "wedding,",
+    26.073,
+    26.398
+   ],
+   [
+    "she",
+    26.473,
+    26.548
+   ],
+   [
+    "wears",
+    26.598,
+    26.848
+   ],
+   [
+    "giant",
+    26.923,
+    27.348
+   ],
+   [
+    "fuzzy",
+    27.423,
+    27.673
+   ],
+   [
+    "bunny",
+    27.723,
+    27.973
+   ],
+   [
+    "slippers",
+    28.023,
+    28.373
+   ],
+   [
+    "with",
+    28.398,
+    28.498
+   ],
+   [
+    "her",
+    28.523,
+    28.598
+   ],
+   [
+    "dress.",
+    28.648,
+    29.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
