@@ -1,0 +1,607 @@
+{
+ "s533_001": {
+  "start": 0.0,
+  "end": 3.995,
+  "onsets": [],
+  "text": "This girl danced all night and left marks on everyone. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "danced",
+    0.526,
+    0.876
+   ],
+   [
+    "all",
+    0.926,
+    1.126
+   ],
+   [
+    "night",
+    1.176,
+    1.376
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "left",
+    1.526,
+    1.751
+   ],
+   [
+    "marks",
+    1.801,
+    2.051
+   ],
+   [
+    "on",
+    2.076,
+    2.176
+   ],
+   [
+    "everyone.",
+    2.226,
+    2.7
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s533_002": {
+  "start": 3.995,
+  "end": 7.575,
+  "onsets": [],
+  "text": "It's the school dance, so she gets a spray tan that afternoon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.051,
+    4.201
+   ],
+   [
+    "the",
+    4.226,
+    4.276
+   ],
+   [
+    "school",
+    4.326,
+    4.651
+   ],
+   [
+    "dance,",
+    4.726,
+    5.101
+   ],
+   [
+    "so",
+    5.176,
+    5.276
+   ],
+   [
+    "she",
+    5.326,
+    5.401
+   ],
+   [
+    "gets",
+    5.451,
+    5.651
+   ],
+   [
+    "a",
+    5.676,
+    5.701
+   ],
+   [
+    "spray",
+    5.776,
+    6.101
+   ],
+   [
+    "tan",
+    6.176,
+    6.476
+   ],
+   [
+    "that",
+    6.526,
+    6.651
+   ],
+   [
+    "afternoon.",
+    6.701,
+    7.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s533_003": {
+  "start": 7.575,
+  "end": 10.485,
+  "onsets": [],
+  "text": "You're supposed to stay dry for hours, or it streaks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "You're",
+    7.651,
+    7.726
+   ],
+   [
+    "supposed",
+    7.776,
+    8.126
+   ],
+   [
+    "to",
+    8.151,
+    8.201
+   ],
+   [
+    "stay",
+    8.251,
+    8.476
+   ],
+   [
+    "dry",
+    8.551,
+    8.876
+   ],
+   [
+    "for",
+    8.926,
+    9.05
+   ],
+   [
+    "hours,",
+    9.126,
+    9.551
+   ],
+   [
+    "or",
+    9.626,
+    9.751
+   ],
+   [
+    "it",
+    9.801,
+    9.876
+   ],
+   [
+    "streaks.",
+    9.926,
+    10.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s533_004": {
+  "start": 10.485,
+  "end": 13.385,
+  "onsets": [],
+  "text": "But the gym's hot, and she's a great dancer.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    10.801,
+    10.901
+   ],
+   [
+    "the",
+    10.926,
+    10.976
+   ],
+   [
+    "gym's",
+    11.051,
+    11.376
+   ],
+   [
+    "hot,",
+    11.426,
+    11.7
+   ],
+   [
+    "and",
+    11.826,
+    11.901
+   ],
+   [
+    "she's",
+    11.951,
+    12.076
+   ],
+   [
+    "a",
+    12.101,
+    12.126
+   ],
+   [
+    "great",
+    12.176,
+    12.451
+   ],
+   [
+    "dancer.",
+    12.501,
+    12.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s533_005": {
+  "start": 13.385,
+  "end": 15.685,
+  "onsets": [],
+  "text": "The tan starts running down her arms.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.665,
+    13.715
+   ],
+   [
+    "tan",
+    13.79,
+    14.09
+   ],
+   [
+    "starts",
+    14.14,
+    14.465
+   ],
+   [
+    "running",
+    14.54,
+    14.815
+   ],
+   [
+    "down",
+    14.865,
+    15.04
+   ],
+   [
+    "her",
+    15.065,
+    15.19
+   ],
+   [
+    "arms.",
+    15.265,
+    15.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s533_006": {
+  "start": 15.685,
+  "end": 19.655,
+  "onsets": [],
+  "text": "She hugs her friends, she leans on the wall, and she high-fives the principal.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    16.04,
+    16.115
+   ],
+   [
+    "hugs",
+    16.165,
+    16.365
+   ],
+   [
+    "her",
+    16.39,
+    16.465
+   ],
+   [
+    "friends,",
+    16.54,
+    16.965
+   ],
+   [
+    "she",
+    17.04,
+    17.14
+   ],
+   [
+    "leans",
+    17.19,
+    17.515
+   ],
+   [
+    "on",
+    17.565,
+    17.665
+   ],
+   [
+    "the",
+    17.665,
+    17.74
+   ],
+   [
+    "wall,",
+    17.815,
+    18.14
+   ],
+   [
+    "and",
+    18.19,
+    18.265
+   ],
+   [
+    "she",
+    18.315,
+    18.39
+   ],
+   [
+    "high-fives",
+    18.44,
+    19.06
+   ],
+   [
+    "the",
+    19.09,
+    19.14
+   ],
+   [
+    "principal.",
+    19.19,
+    19.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s533_007": {
+  "start": 19.655,
+  "end": 23.485,
+  "onsets": [],
+  "text": "By ten o'clock, the whole dance looks like a bag of cheese puffs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    20.09,
+    20.24
+   ],
+   [
+    "ten",
+    20.315,
+    20.465
+   ],
+   [
+    "o'clock,",
+    20.515,
+    20.965
+   ],
+   [
+    "the",
+    21.04,
+    21.09
+   ],
+   [
+    "whole",
+    21.14,
+    21.39
+   ],
+   [
+    "dance",
+    21.465,
+    21.765
+   ],
+   [
+    "looks",
+    21.815,
+    22.015
+   ],
+   [
+    "like",
+    22.04,
+    22.165
+   ],
+   [
+    "a",
+    22.19,
+    22.215
+   ],
+   [
+    "bag",
+    22.29,
+    22.54
+   ],
+   [
+    "of",
+    22.565,
+    22.64
+   ],
+   [
+    "cheese",
+    22.715,
+    23.03
+   ],
+   [
+    "puffs.",
+    23.115,
+    23.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s533_008": {
+  "start": 23.485,
+  "end": 25.325,
+  "onsets": [],
+  "text": "She goes home in stripes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.865,
+    23.94
+   ],
+   [
+    "goes",
+    23.99,
+    24.19
+   ],
+   [
+    "home",
+    24.24,
+    24.54
+   ],
+   [
+    "in",
+    24.59,
+    24.69
+   ],
+   [
+    "stripes.",
+    24.765,
+    25.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s533_009": {
+  "start": 25.325,
+  "end": 28.82,
+  "onsets": [],
+  "text": "Her date's white jacket has a perfect orange hug on the back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    25.615,
+    25.69
+   ],
+   [
+    "date's",
+    25.74,
+    26.015
+   ],
+   [
+    "white",
+    26.09,
+    26.315
+   ],
+   [
+    "jacket",
+    26.365,
+    26.79
+   ],
+   [
+    "has",
+    26.84,
+    26.965
+   ],
+   [
+    "a",
+    26.965,
+    27.115
+   ],
+   [
+    "perfect",
+    27.115,
+    27.53
+   ],
+   [
+    "orange",
+    27.615,
+    27.99
+   ],
+   [
+    "hug",
+    28.04,
+    28.265
+   ],
+   [
+    "on",
+    28.315,
+    28.415
+   ],
+   [
+    "the",
+    28.415,
+    28.465
+   ],
+   [
+    "back.",
+    28.515,
+    28.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

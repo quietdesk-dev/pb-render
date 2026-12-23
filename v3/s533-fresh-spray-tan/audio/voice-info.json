@@ -1,0 +1,18 @@
+{
+ "stub": "s533-fresh-spray-tan",
+ "mode": "plain",
+ "phonemes": 527,
+ "batches": [
+  [
+   243,
+   283
+  ]
+ ],
+ "take_s": 29.169,
+ "words": 94,
+ "words_per_s": 3.22,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.438,
+ "problems": []
+}
