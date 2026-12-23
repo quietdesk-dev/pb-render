@@ -1,0 +1,18 @@
+{
+ "stub": "s504-baked-potato-left-out-in-foil",
+ "mode": "plain",
+ "phonemes": 553,
+ "batches": [
+  [
+   305,
+   247
+  ]
+ ],
+ "take_s": 29.383,
+ "words": 105,
+ "words_per_s": 3.57,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.293,
+ "problems": []
+}

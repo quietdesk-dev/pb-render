@@ -1,0 +1,662 @@
+{
+ "s504_001": {
+  "start": 0.0,
+  "end": 3.845,
+  "onsets": [],
+  "text": "This guy ate a baked potato and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "ate",
+    0.526,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.776
+   ],
+   [
+    "baked",
+    0.851,
+    1.08
+   ],
+   [
+    "potato",
+    1.151,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "almost",
+    1.876,
+    2.18
+   ],
+   [
+    "died.",
+    2.276,
+    2.65
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s504_002": {
+  "start": 3.845,
+  "end": 6.745,
+  "onsets": [],
+  "text": "It's wrapped in foil, and it's been on the counter for days.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.901,
+    4.051
+   ],
+   [
+    "wrapped",
+    4.101,
+    4.351
+   ],
+   [
+    "in",
+    4.376,
+    4.476
+   ],
+   [
+    "foil,",
+    4.576,
+    4.926
+   ],
+   [
+    "and",
+    4.976,
+    5.051
+   ],
+   [
+    "it's",
+    5.076,
+    5.176
+   ],
+   [
+    "been",
+    5.226,
+    5.376
+   ],
+   [
+    "on",
+    5.426,
+    5.526
+   ],
+   [
+    "the",
+    5.526,
+    5.576
+   ],
+   [
+    "counter",
+    5.626,
+    5.951
+   ],
+   [
+    "for",
+    6.001,
+    6.101
+   ],
+   [
+    "days.",
+    6.151,
+    6.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s504_003": {
+  "start": 6.745,
+  "end": 9.135,
+  "onsets": [],
+  "text": "He doesn't even heat it up. He eats it cold.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.801,
+    6.876
+   ],
+   [
+    "doesn't",
+    6.901,
+    7.076
+   ],
+   [
+    "even",
+    7.101,
+    7.276
+   ],
+   [
+    "heat",
+    7.351,
+    7.526
+   ],
+   [
+    "it",
+    7.551,
+    7.601
+   ],
+   [
+    "up.",
+    7.626,
+    7.82
+   ],
+   [
+    "He",
+    8.101,
+    8.176
+   ],
+   [
+    "eats",
+    8.226,
+    8.426
+   ],
+   [
+    "it",
+    8.451,
+    8.526
+   ],
+   [
+    "cold.",
+    8.601,
+    9.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s504_004": {
+  "start": 9.135,
+  "end": 12.675,
+  "onsets": [],
+  "text": "With no air in the foil, a rare germ grew and made a poison.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "With",
+    9.476,
+    9.601
+   ],
+   [
+    "no",
+    9.651,
+    9.851
+   ],
+   [
+    "air",
+    9.926,
+    10.101
+   ],
+   [
+    "in",
+    10.126,
+    10.226
+   ],
+   [
+    "the",
+    10.226,
+    10.276
+   ],
+   [
+    "foil,",
+    10.351,
+    10.701
+   ],
+   [
+    "a",
+    10.701,
+    10.901
+   ],
+   [
+    "rare",
+    10.901,
+    11.151
+   ],
+   [
+    "germ",
+    11.201,
+    11.526
+   ],
+   [
+    "grew",
+    11.576,
+    11.801
+   ],
+   [
+    "and",
+    11.851,
+    11.926
+   ],
+   [
+    "made",
+    11.951,
+    12.076
+   ],
+   [
+    "a",
+    12.076,
+    12.176
+   ],
+   [
+    "poison.",
+    12.176,
+    12.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s504_005": {
+  "start": 12.675,
+  "end": 15.905,
+  "onsets": [],
+  "text": "The next day, he looks at his mom and sees two of her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.076,
+    13.126
+   ],
+   [
+    "next",
+    13.176,
+    13.41
+   ],
+   [
+    "day,",
+    13.476,
+    13.701
+   ],
+   [
+    "he",
+    13.751,
+    13.826
+   ],
+   [
+    "looks",
+    13.876,
+    14.051
+   ],
+   [
+    "at",
+    14.076,
+    14.126
+   ],
+   [
+    "his",
+    14.151,
+    14.276
+   ],
+   [
+    "mom",
+    14.351,
+    14.651
+   ],
+   [
+    "and",
+    14.676,
+    14.751
+   ],
+   [
+    "sees",
+    14.826,
+    15.076
+   ],
+   [
+    "two",
+    15.151,
+    15.301
+   ],
+   [
+    "of",
+    15.326,
+    15.401
+   ],
+   [
+    "her.",
+    15.426,
+    15.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s504_006": {
+  "start": 15.905,
+  "end": 19.235,
+  "onsets": [],
+  "text": "His eyelids won't stay up, and his arms won't lift.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.207,
+    16.357
+   ],
+   [
+    "eyelids",
+    16.432,
+    16.832
+   ],
+   [
+    "won't",
+    16.882,
+    17.082
+   ],
+   [
+    "stay",
+    17.132,
+    17.357
+   ],
+   [
+    "up,",
+    17.407,
+    17.582
+   ],
+   [
+    "and",
+    17.632,
+    17.707
+   ],
+   [
+    "his",
+    17.732,
+    17.857
+   ],
+   [
+    "arms",
+    17.932,
+    18.307
+   ],
+   [
+    "won't",
+    18.357,
+    18.607
+   ],
+   [
+    "lift.",
+    18.682,
+    19.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s504_007": {
+  "start": 19.235,
+  "end": 22.565,
+  "onsets": [],
+  "text": "At the hospital, they give him the medicine that stops the poison.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.457,
+    19.532
+   ],
+   [
+    "the",
+    19.557,
+    19.607
+   ],
+   [
+    "hospital,",
+    19.657,
+    20.182
+   ],
+   [
+    "they",
+    20.257,
+    20.357
+   ],
+   [
+    "give",
+    20.407,
+    20.557
+   ],
+   [
+    "him",
+    20.582,
+    20.707
+   ],
+   [
+    "the",
+    20.732,
+    20.782
+   ],
+   [
+    "medicine",
+    20.857,
+    21.282
+   ],
+   [
+    "that",
+    21.332,
+    21.482
+   ],
+   [
+    "stops",
+    21.557,
+    21.907
+   ],
+   [
+    "the",
+    21.957,
+    22.007
+   ],
+   [
+    "poison.",
+    22.057,
+    22.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s504_008": {
+  "start": 22.565,
+  "end": 24.865,
+  "onsets": [],
+  "text": "It takes him weeks to get his strength back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    22.907,
+    22.982
+   ],
+   [
+    "takes",
+    23.032,
+    23.257
+   ],
+   [
+    "him",
+    23.282,
+    23.432
+   ],
+   [
+    "weeks",
+    23.482,
+    23.732
+   ],
+   [
+    "to",
+    23.782,
+    23.832
+   ],
+   [
+    "get",
+    23.882,
+    24.007
+   ],
+   [
+    "his",
+    24.032,
+    24.132
+   ],
+   [
+    "strength",
+    24.182,
+    24.49
+   ],
+   [
+    "back.",
+    24.557,
+    24.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s504_009": {
+  "start": 24.865,
+  "end": 29.06,
+  "onsets": [],
+  "text": "Now his little sister checks the fridge with a flashlight and a hockey stick.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    25.282,
+    25.557
+   ],
+   [
+    "his",
+    25.607,
+    25.732
+   ],
+   [
+    "little",
+    25.782,
+    25.957
+   ],
+   [
+    "sister",
+    26.032,
+    26.332
+   ],
+   [
+    "checks",
+    26.407,
+    26.682
+   ],
+   [
+    "the",
+    26.732,
+    26.782
+   ],
+   [
+    "fridge",
+    26.857,
+    27.182
+   ],
+   [
+    "with",
+    27.207,
+    27.307
+   ],
+   [
+    "a",
+    27.332,
+    27.357
+   ],
+   [
+    "flashlight",
+    27.432,
+    28.007
+   ],
+   [
+    "and",
+    28.057,
+    28.132
+   ],
+   [
+    "a",
+    28.157,
+    28.182
+   ],
+   [
+    "hockey",
+    28.232,
+    28.557
+   ],
+   [
+    "stick.",
+    28.632,
+    28.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
