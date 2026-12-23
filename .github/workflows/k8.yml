@@ -3,7 +3,7 @@ run-name: k8 ${{ inputs.script }} ${{ inputs.tag }}
 # K8 (2026-12-21): toon-3D people STILLS in Blender 4.5 (Cycles CPU, transparent PNG), MakeHuman/MPFB2 bodies (CC0 output).
 # K8b: Mixamo clips are stored ONLY encrypted (k8/mx/mx.tar.enc, AES-256 + PBKDF2). The key is the K8_MX_KEY secret, given only to
 # the decrypt step; clips are decrypted to $RUNNER_TEMP/mx (never out/, never cached) and deleted after Blender. Artifacts = rendered PNGs only.
-#   gh workflow run k8.yml -R yaruch-beep/pb-render -f script=k8/k8.py -f args="res=0.5" -f matrix='["hero","doctor"]' -f tag=t1
+#   gh workflow run k8.yml -R quietdesk-dev/pb-render -f script=k8/k8.py -f args="res=0.5" -f matrix='["hero","doctor"]' -f tag=t1
 # Each matrix entry = one job; the script gets part=<entry>. Artifact k8-<tag>-<n>-<run id>: out/ (PNGs, logs, timings).
 on:
   workflow_dispatch:
