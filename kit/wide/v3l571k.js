@@ -15,7 +15,7 @@ const K = { reach: 'f_reach_34_k13', stand: 'g_stand_34_k13', hold: 'f_hold_up_f
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 await loadRegions(C, IDS.filter((id) => C.meta(id).region));
 const RC = REAL_CAST;
-CAST.hero = { ...RC.guyC, hair: 'short', beard: undefined, glasses: '#2A2A30', kind: 'tee', top: '#2FB45A', pants: '#3A4A8A' };
+CAST.hero = { ...RC.guyC, hair: 'short', beard: undefined, glasses: '#2A2A30', kind: 'tee', top: '#2FB45A', pants: '#A4AAB2' };
 CAST.mom = { ...RC.girlD, skin: RC.guyC.skin, hairCol: '#2A2030', brow: '#2A2030', kind: 'tee', top: '#E8548C', pants: '#5A4A7A' };
 CAST.win = { ...RC.girlB, kind: 'tee', top: '#FFD21F', pants: '#8A5AF2' };
 CAST.k1 = { ...RC.kidA, kind: 'tee', top: '#FF7A2E', pants: '#3A3F58' };
