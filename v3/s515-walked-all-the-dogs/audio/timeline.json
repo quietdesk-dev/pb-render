@@ -1,0 +1,622 @@
+{
+ "s515_001": {
+  "start": 0.0,
+  "end": 4.255,
+  "onsets": [],
+  "text": "This girl walked some dogs and ended up in the next town. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "walked",
+    0.551,
+    0.776
+   ],
+   [
+    "some",
+    0.826,
+    0.976
+   ],
+   [
+    "dogs",
+    1.051,
+    1.501
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "ended",
+    1.676,
+    1.926
+   ],
+   [
+    "up",
+    2.001,
+    2.101
+   ],
+   [
+    "in",
+    2.126,
+    2.226
+   ],
+   [
+    "the",
+    2.226,
+    2.276
+   ],
+   [
+    "next",
+    2.326,
+    2.576
+   ],
+   [
+    "town.",
+    2.626,
+    3.0
+   ],
+   [
+    "Here's",
+    3.301,
+    3.526
+   ],
+   [
+    "what",
+    3.576,
+    3.701
+   ],
+   [
+    "happened.",
+    3.751,
+    4.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s515_002": {
+  "start": 4.255,
+  "end": 7.565,
+  "onsets": [],
+  "text": "She gets paid by the dog, so she takes eleven at once.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.576,
+    4.651
+   ],
+   [
+    "gets",
+    4.701,
+    4.91
+   ],
+   [
+    "paid",
+    4.976,
+    5.251
+   ],
+   [
+    "by",
+    5.301,
+    5.426
+   ],
+   [
+    "the",
+    5.451,
+    5.501
+   ],
+   [
+    "dog,",
+    5.551,
+    5.926
+   ],
+   [
+    "so",
+    6.001,
+    6.101
+   ],
+   [
+    "she",
+    6.151,
+    6.226
+   ],
+   [
+    "takes",
+    6.276,
+    6.526
+   ],
+   [
+    "eleven",
+    6.576,
+    6.901
+   ],
+   [
+    "at",
+    7.001,
+    7.076
+   ],
+   [
+    "once.",
+    7.076,
+    7.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s515_003": {
+  "start": 7.565,
+  "end": 11.145,
+  "onsets": [],
+  "text": "She needs her hands for her phone, so she clips every leash to her belt.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.876,
+    7.951
+   ],
+   [
+    "needs",
+    8.001,
+    8.201
+   ],
+   [
+    "her",
+    8.226,
+    8.301
+   ],
+   [
+    "hands",
+    8.351,
+    8.601
+   ],
+   [
+    "for",
+    8.651,
+    8.751
+   ],
+   [
+    "her",
+    8.776,
+    8.876
+   ],
+   [
+    "phone,",
+    8.951,
+    9.326
+   ],
+   [
+    "so",
+    9.401,
+    9.501
+   ],
+   [
+    "she",
+    9.551,
+    9.626
+   ],
+   [
+    "clips",
+    9.676,
+    9.926
+   ],
+   [
+    "every",
+    10.001,
+    10.251
+   ],
+   [
+    "leash",
+    10.301,
+    10.55
+   ],
+   [
+    "to",
+    10.601,
+    10.676
+   ],
+   [
+    "her",
+    10.701,
+    10.776
+   ],
+   [
+    "belt.",
+    10.826,
+    11.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s515_004": {
+  "start": 11.145,
+  "end": 13.555,
+  "onsets": [],
+  "text": "They walk nicely for one block.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    11.526,
+    11.626
+   ],
+   [
+    "walk",
+    11.676,
+    11.876
+   ],
+   [
+    "nicely",
+    11.951,
+    12.351
+   ],
+   [
+    "for",
+    12.401,
+    12.501
+   ],
+   [
+    "one",
+    12.551,
+    12.726
+   ],
+   [
+    "block.",
+    12.776,
+    13.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s515_005": {
+  "start": 13.555,
+  "end": 15.675,
+  "onsets": [],
+  "text": "Then a squirrel runs across the road.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    13.818,
+    13.918
+   ],
+   [
+    "a",
+    13.943,
+    13.968
+   ],
+   [
+    "squirrel",
+    14.043,
+    14.493
+   ],
+   [
+    "runs",
+    14.543,
+    14.768
+   ],
+   [
+    "across",
+    14.793,
+    15.093
+   ],
+   [
+    "the",
+    15.143,
+    15.193
+   ],
+   [
+    "road.",
+    15.243,
+    15.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s515_006": {
+  "start": 15.675,
+  "end": 19.315,
+  "onsets": [],
+  "text": "Eleven dogs take off, and she's skiing behind them on her sneakers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Eleven",
+    15.968,
+    16.318
+   ],
+   [
+    "dogs",
+    16.368,
+    16.74
+   ],
+   [
+    "take",
+    16.793,
+    16.993
+   ],
+   [
+    "off,",
+    17.043,
+    17.268
+   ],
+   [
+    "and",
+    17.318,
+    17.393
+   ],
+   [
+    "she's",
+    17.443,
+    17.543
+   ],
+   [
+    "skiing",
+    17.618,
+    17.968
+   ],
+   [
+    "behind",
+    18.018,
+    18.343
+   ],
+   [
+    "them",
+    18.368,
+    18.468
+   ],
+   [
+    "on",
+    18.493,
+    18.568
+   ],
+   [
+    "her",
+    18.593,
+    18.668
+   ],
+   [
+    "sneakers.",
+    18.743,
+    19.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s515_007": {
+  "start": 19.315,
+  "end": 21.975,
+  "onsets": [],
+  "text": "They go through the car wash and come out fluffy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    19.643,
+    19.718
+   ],
+   [
+    "go",
+    19.768,
+    19.918
+   ],
+   [
+    "through",
+    19.993,
+    20.118
+   ],
+   [
+    "the",
+    20.143,
+    20.218
+   ],
+   [
+    "car",
+    20.293,
+    20.568
+   ],
+   [
+    "wash",
+    20.643,
+    20.993
+   ],
+   [
+    "and",
+    21.018,
+    21.093
+   ],
+   [
+    "come",
+    21.143,
+    21.293
+   ],
+   [
+    "out",
+    21.318,
+    21.518
+   ],
+   [
+    "fluffy.",
+    21.593,
+    21.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s515_008": {
+  "start": 21.975,
+  "end": 24.755,
+  "onsets": [],
+  "text": "They go through a soccer game, and she scores.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    22.318,
+    22.393
+   ],
+   [
+    "go",
+    22.443,
+    22.593
+   ],
+   [
+    "through",
+    22.668,
+    22.843
+   ],
+   [
+    "a",
+    22.893,
+    22.943
+   ],
+   [
+    "soccer",
+    23.018,
+    23.368
+   ],
+   [
+    "game,",
+    23.418,
+    23.668
+   ],
+   [
+    "and",
+    23.718,
+    23.793
+   ],
+   [
+    "she",
+    23.843,
+    23.918
+   ],
+   [
+    "scores.",
+    23.993,
+    24.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s515_009": {
+  "start": 24.755,
+  "end": 27.88,
+  "onsets": [],
+  "text": "On the bus home, the squirrel's sitting two rows behind her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    24.993,
+    25.093
+   ],
+   [
+    "the",
+    25.093,
+    25.143
+   ],
+   [
+    "bus",
+    25.193,
+    25.418
+   ],
+   [
+    "home,",
+    25.468,
+    25.768
+   ],
+   [
+    "the",
+    25.818,
+    25.868
+   ],
+   [
+    "squirrel's",
+    25.918,
+    26.318
+   ],
+   [
+    "sitting",
+    26.368,
+    26.593
+   ],
+   [
+    "two",
+    26.668,
+    26.843
+   ],
+   [
+    "rows",
+    26.893,
+    27.19
+   ],
+   [
+    "behind",
+    27.243,
+    27.643
+   ],
+   [
+    "her.",
+    27.668,
+    27.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

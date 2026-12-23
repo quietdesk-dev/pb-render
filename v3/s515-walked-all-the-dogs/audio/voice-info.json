@@ -1,0 +1,18 @@
+{
+ "stub": "s515-walked-all-the-dogs",
+ "mode": "plain",
+ "phonemes": 533,
+ "batches": [
+  [
+   260,
+   272
+  ]
+ ],
+ "take_s": 28.188,
+ "words": 97,
+ "words_per_s": 3.44,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.796,
+ "problems": []
+}
