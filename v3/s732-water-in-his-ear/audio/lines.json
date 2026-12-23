@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s732_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went for a swim and couldn't hear a thing. Here's why.",
+  "file": "audio/s732_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s732_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets out of the pool, and everything sounds like it's under a blanket.",
+  "file": "audio/s732_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s732_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He shakes his head, he jumps on one foot, and nothing comes out.",
+  "file": "audio/s732_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s732_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Earwax can soak up water, swell, and plug your ear.",
+  "file": "audio/s732_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s732_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he can't hear how loud he is.",
+  "file": "audio/s732_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s732_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He whispers to his friend that he likes the girl at the snack bar.",
+  "file": "audio/s732_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s732_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The whole pool hears it, and so does she.",
+  "file": "audio/s732_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s732_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A nurse pulls out something that looks like a raisin.",
+  "file": "audio/s732_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s732_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hears his sister chewing, and he asks for the plug back.",
+  "file": "audio/s732_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

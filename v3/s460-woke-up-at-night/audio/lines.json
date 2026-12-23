@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s460_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl woke up at night and couldn't move at all. Here's why.",
+  "file": "audio/s460_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s460_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's three in the morning, and a tall man's standing in the corner.",
+  "file": "audio/s460_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s460_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She tries to scream, but nothing comes out.",
+  "file": "audio/s460_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s460_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When you dream, your brain turns your muscles off, so you don't act it out.",
+  "file": "audio/s460_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s460_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brain woke up, but her body's still asleep.",
+  "file": "audio/s460_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s460_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She stares at the man, and he doesn't move either.",
+  "file": "audio/s460_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s460_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then her toe moves. Then her leg. She runs for the door.",
+  "file": "audio/s460_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s460_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hits the light and looks back. It's her winter coat.",
+  "file": "audio/s460_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s460_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The coat spends the next night in the garage, facing the wall.",
+  "file": "audio/s460_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

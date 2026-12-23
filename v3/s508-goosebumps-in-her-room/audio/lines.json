@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s508_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl got goosebumps and found something behind her wall. Here's what happened.",
+  "file": "audio/s508_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s508_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It happens every night, and only next to the closet.",
+  "file": "audio/s508_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s508_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When your skin gets cold, tiny muscles pull every little hair up.",
+  "file": "audio/s508_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s508_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She touches the closet wall, and it's freezing.",
+  "file": "audio/s508_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s508_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pushes, and the whole wall swings open.",
+  "file": "audio/s508_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s508_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind it, there are old stairs, and a light's on at the top.",
+  "file": "audio/s508_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s508_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Something up there's purring.",
+  "file": "audio/s508_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s508_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a tiny room with a lamp, a rug, and all of her missing socks.",
+  "file": "audio/s508_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s508_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her cat's sitting on top of the pile, wearing one.",
+  "file": "audio/s508_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

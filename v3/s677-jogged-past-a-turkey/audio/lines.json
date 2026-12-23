@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s677_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went for a run and couldn't stop. Here's why.",
+  "file": "audio/s677_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s677_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs past a wild turkey, and he looks it right in the eye.",
+  "file": "audio/s677_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s677_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The turkey puts its feathers up and runs after him.",
+  "file": "audio/s677_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s677_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Turkeys always want to know who's boss, even with people.",
+  "file": "audio/s677_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s677_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two more turkeys come out of a yard and join in.",
+  "file": "audio/s677_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s677_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes left, they go left, and he runs through the library.",
+  "file": "audio/s677_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s677_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They come out the other side, and one has a book.",
+  "file": "audio/s677_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s677_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He climbs on a mailbox, and his watch says it's his best run ever.",
+  "file": "audio/s677_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s677_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On race day, his coach shows up with a turkey on a leash.",
+  "file": "audio/s677_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

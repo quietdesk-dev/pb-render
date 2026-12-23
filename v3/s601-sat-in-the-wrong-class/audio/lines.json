@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s601_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat in the wrong class and became somebody else. Here's what happened.",
+  "file": "audio/s601_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s601_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher calls out Kevin, and nobody answers.",
+  "file": "audio/s601_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s601_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's too embarrassed to walk out, so he says, here.",
+  "file": "audio/s601_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s601_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now he has Kevin's homework, Kevin's locker, and Kevin's lunch.",
+  "file": "audio/s601_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s601_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Kevin's on the wrestling team, so on Friday, he gets thrown around the gym.",
+  "file": "audio/s601_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s601_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's not very good, but Kevin's grandma comes to every match.",
+  "file": "audio/s601_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s601_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In May, Kevin wins student of the year, and he cries on stage.",
+  "file": "audio/s601_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s601_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a tan guy with a suitcase walks in and says he's Kevin.",
+  "file": "audio/s601_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s601_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher shakes his head and puts him down as the new kid.",
+  "file": "audio/s601_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

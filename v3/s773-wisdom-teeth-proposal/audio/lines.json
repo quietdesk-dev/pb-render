@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s773_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got his wisdom teeth out and ended up engaged. Here's what happened.",
+  "file": "audio/s773_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s773_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dentist gives him sleepy medicine, and he's gone in four seconds.",
+  "file": "audio/s773_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s773_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wakes up, his body's back, but his brain isn't.",
+  "file": "audio/s773_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s773_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He won't remember this, so his sister gets her phone out.",
+  "file": "audio/s773_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s773_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tells the elevator it's beautiful.",
+  "file": "audio/s773_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s773_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Outside, he meets a parking meter, and it's a good listener.",
+  "file": "audio/s773_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s773_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He takes his grandma's ring off his necklace and gets down on one knee.",
+  "file": "audio/s773_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s773_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The meter blinks, and he starts crying, because that's a yes.",
+  "file": "audio/s773_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s773_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The next day, a lady puts a coin in, and the meter's still wearing the ring.",
+  "file": "audio/s773_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

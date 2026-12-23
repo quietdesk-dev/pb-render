@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s824_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl fell asleep with gum and lost her hair. Here's what happened.",
+  "file": "audio/s824_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s824_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's chewing gum in bed, and her mouth falls open.",
+  "file": "audio/s824_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s824_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All night she rolls left, then right, then left.",
+  "file": "audio/s824_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s824_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the morning, she gets up, and the pillow gets up too.",
+  "file": "audio/s824_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s824_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom tries ice, and her dad tries peanut butter.",
+  "file": "audio/s824_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s824_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now there's gum, ice and peanut butter, and the dog's helping.",
+  "file": "audio/s824_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s824_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother walks in with scissors, and he's way too happy.",
+  "file": "audio/s824_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s824_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her school photo is in ten minutes, and half her hair's gone.",
+  "file": "audio/s824_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s824_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dog walks by with her ponytail stuck to its back.",
+  "file": "audio/s824_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

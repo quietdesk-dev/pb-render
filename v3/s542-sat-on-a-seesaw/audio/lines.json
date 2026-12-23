@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s542_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy sat on a seesaw and ended up on a roof. Here's what happened.",
+  "file": "audio/s542_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s542_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's sitting on one end, and there's nobody for the other end.",
+  "file": "audio/s542_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s542_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the whole football team walks by, and they all want a turn.",
+  "file": "audio/s542_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s542_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They run, they jump, and they land on the other end together.",
+  "file": "audio/s542_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s542_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He goes up like toast out of a toaster.",
+  "file": "audio/s542_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s542_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He flies over the swings, over the fence, and over the principal's car.",
+  "file": "audio/s542_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s542_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The principal watches him go by and writes down his name.",
+  "file": "audio/s542_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s542_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He lands on the roof of the school, still sitting down.",
+  "file": "audio/s542_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s542_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are already three kids up there, eating sandwiches.",
+  "file": "audio/s542_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s769_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hid his money in a shoe, and it ran away. Here's what happened.",
+  "file": "audio/s769_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s769_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All his summer money's flat under the inside of an old sneaker.",
+  "file": "audio/s769_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s769_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he gets home, and his mom's having a yard sale.",
+  "file": "audio/s769_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s769_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She sold the shoes to a guy with a number on his shirt.",
+  "file": "audio/s769_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s769_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a race downtown, and the guy's right at the front.",
+  "file": "audio/s769_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s769_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he jumps the rope and runs in slippers.",
+  "file": "audio/s769_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s769_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At mile five, he yells, that's my shoe, and the guy runs faster.",
+  "file": "audio/s769_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s769_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Every step, a twenty falls out, and the crowd loves it.",
+  "file": "audio/s769_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s769_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He never gets the shoes, but somebody hangs a medal on him.",
+  "file": "audio/s769_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

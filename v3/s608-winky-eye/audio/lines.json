@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s608_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy skipped sleep and ended up with too many prom dates. Here's why.",
+  "file": "audio/s608_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s608_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He stays up all night, and in the morning he drinks three coffees.",
+  "file": "audio/s608_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s608_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Now his eyelid won't stop twitching.",
+  "file": "audio/s608_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s608_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It looks exactly like he's winking.",
+  "file": "audio/s608_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s608_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He winks at the girl next to him, his math teacher, and the lunch lady.",
+  "file": "audio/s608_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s608_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By the last bell, five girls have asked him to prom.",
+  "file": "audio/s608_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s608_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He tries to say no, but his eye says yes.",
+  "file": "audio/s608_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s608_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he rents a very long car.",
+  "file": "audio/s608_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s608_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They all slow dance in one big circle, and he keeps winking at the DJ.",
+  "file": "audio/s608_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

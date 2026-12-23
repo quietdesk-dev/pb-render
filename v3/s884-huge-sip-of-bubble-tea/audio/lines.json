@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s884_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a sip of bubble tea and stopped breathing. Here's why.",
+  "file": "audio/s884_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s884_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a single pearl left at the bottom, and it won't come up.",
+  "file": "audio/s884_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s884_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she sucks as hard as she can.",
+  "file": "audio/s884_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s884_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It skips her mouth and goes right down her throat.",
+  "file": "audio/s884_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s884_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She can't cough, she can't yell, and nobody's looking.",
+  "file": "audio/s884_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s884_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She slaps the table, and the pretzel guy sees her face.",
+  "file": "audio/s884_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s884_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He jumps the counter, gets behind her, and squeezes.",
+  "file": "audio/s884_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s884_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The pearl comes out so fast that nobody sees where it goes.",
+  "file": "audio/s884_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s884_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's still stuck to the ceiling of the mall, and people take pictures with it.",
+  "file": "audio/s884_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s515_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl walked some dogs and ended up in the next town. Here's what happened.",
+  "file": "audio/s515_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s515_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets paid by the dog, so she takes eleven at once.",
+  "file": "audio/s515_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s515_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She needs her hands for her phone, so she clips every leash to her belt.",
+  "file": "audio/s515_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s515_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They walk nicely for one block.",
+  "file": "audio/s515_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s515_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then a squirrel runs across the road.",
+  "file": "audio/s515_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s515_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Eleven dogs take off, and she's skiing behind them on her sneakers.",
+  "file": "audio/s515_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s515_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go through the car wash and come out fluffy.",
+  "file": "audio/s515_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s515_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They go through a soccer game, and she scores.",
+  "file": "audio/s515_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s515_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the bus home, the squirrel's sitting two rows behind her.",
+  "file": "audio/s515_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s599_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl made decaf by mistake, and the whole town fell asleep. Here's why.",
+  "file": "audio/s599_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s599_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She opens the coffee shop in the dark and grabs the wrong bag.",
+  "file": "audio/s599_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s599_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody in town gets their cup and goes to work.",
+  "file": "audio/s599_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s599_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Your brain makes a tired signal all day, and caffeine blocks it.",
+  "file": "audio/s599_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s599_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But there's no caffeine in there, so the signal goes right through.",
+  "file": "audio/s599_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s599_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The teacher goes down on his desk, and so does the class.",
+  "file": "audio/s599_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s599_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A cop's snoring at a green light, and nobody honks, because they're all asleep.",
+  "file": "audio/s599_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s599_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the dentist, the patient's asleep, and the dentist's asleep on him.",
+  "file": "audio/s599_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s599_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Even the rooster doesn't come out until noon.",
+  "file": "audio/s599_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

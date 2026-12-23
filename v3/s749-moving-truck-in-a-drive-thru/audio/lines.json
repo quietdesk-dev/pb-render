@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s749_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy hit a drive-thru and took the roof with him. Here's why.",
+  "file": "audio/s749_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s749_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's moving day, he's been lifting couches, and he wants a burger.",
+  "file": "audio/s749_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s749_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's never driven a truck this tall, and he forgets that.",
+  "file": "audio/s749_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s749_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a bar that shows how tall you can be, and he hits it.",
+  "file": "audio/s749_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s749_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He thinks it was a speed bump, so he keeps going.",
+  "file": "audio/s749_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s749_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the truck stops, and it's wedged in there.",
+  "file": "audio/s749_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s749_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl in the window yells stop, and he hears go.",
+  "file": "audio/s749_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s749_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He hits the gas, and the whole roof comes with him.",
+  "file": "audio/s749_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s749_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The speaker is still dragging behind him, asking if he wants fries.",
+  "file": "audio/s749_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s674_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl bit an apple and pulled her braces off. Here's why.",
+  "file": "audio/s674_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s674_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her orthodontist gave her a list of things she can't eat.",
+  "file": "audio/s674_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s674_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the fair, she can't remember if caramel was on it.",
+  "file": "audio/s674_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s674_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She takes a huge bite, and her teeth don't come back out.",
+  "file": "audio/s674_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s674_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Caramel sets hard, and it's wrapped around every wire.",
+  "file": "audio/s674_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s674_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she pulls with two hands, and there's a loud pop.",
+  "file": "audio/s674_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s674_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Little brackets go flying, and a kid gets a wire in his cotton candy.",
+  "file": "audio/s674_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s674_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The fix hurts, and she has to wear them for six more months.",
+  "file": "audio/s674_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s674_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The apple's on a shelf in his office, and its teeth are perfect.",
+  "file": "audio/s674_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

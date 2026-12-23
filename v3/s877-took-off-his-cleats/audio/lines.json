@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s877_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy took off his shoes, and the whole bus pulled over. Here's why.",
+  "file": "audio/s877_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s877_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's had the same socks on for three soccer games.",
+  "file": "audio/s877_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s877_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It rained, it got hot, and it rained again.",
+  "file": "audio/s877_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s877_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the bus home, he takes his shoes off.",
+  "file": "audio/s877_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s877_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The windows get foggy, and the driver's eyes start to water.",
+  "file": "audio/s877_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s877_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The germs that eat foot sweat are cousins of the ones that make stinky cheese.",
+  "file": "audio/s877_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s877_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The driver stops and calls it in as a gas leak.",
+  "file": "audio/s877_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s877_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Firefighters in masks carry out one sock with a very long stick.",
+  "file": "audio/s877_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s877_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A cheese shop puts his shoes in the window, and people line up.",
+  "file": "audio/s877_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

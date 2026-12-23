@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s662_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy kicked a soccer ball and shut down his whole town. Here's what happened.",
+  "file": "audio/s662_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s662_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He misses the goal, and the ball goes over the fence.",
+  "file": "audio/s662_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s662_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It bounces into the road, right in front of a truck.",
+  "file": "audio/s662_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s662_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The truck stops hard, and the back doors fly open.",
+  "file": "audio/s662_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s662_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's full of chickens.",
+  "file": "audio/s662_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s662_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Five hundred of them walk into the bank, the bus, and the barbershop.",
+  "file": "audio/s662_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s662_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Nobody can drive, because the chickens keep crossing the road.",
+  "file": "audio/s662_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s662_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs around with a soccer net, and he catches the mayor.",
+  "file": "audio/s662_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s662_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the middle of the traffic jam, a chicken lays an egg on a police car.",
+  "file": "audio/s662_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

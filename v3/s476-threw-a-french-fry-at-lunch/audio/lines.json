@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s476_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy threw a French fry and started a war. Here's what happened.",
+  "file": "audio/s476_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s476_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His friend's holding his mouth open, and it's an easy shot.",
+  "file": "audio/s476_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s476_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He misses, and the fry lands in the quarterback's milk.",
+  "file": "audio/s476_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s476_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The quarterback throws back a carrot, and it hits the wrong girl.",
+  "file": "audio/s476_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s476_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She doesn't look for a carrot, she throws the whole tray.",
+  "file": "audio/s476_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s476_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then three hundred kids stand up, and there's spaghetti on the lights.",
+  "file": "audio/s476_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s476_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The lunch lady locks her window.",
+  "file": "audio/s476_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s476_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The principal opens the door and gets a pudding right in the face.",
+  "file": "audio/s476_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s476_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Saturday, three hundred kids in raincoats are mopping the ceiling.",
+  "file": "audio/s476_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

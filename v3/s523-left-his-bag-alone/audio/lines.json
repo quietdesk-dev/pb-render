@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s523_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went to pee at the airport and lost everything. Here's why.",
+  "file": "audio/s523_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s523_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His suitcase is heavy, so he leaves it next to a bench.",
+  "file": "audio/s523_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s523_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A guard sees a bag with nobody around it.",
+  "file": "audio/s523_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s523_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two hundred people get pushed back behind a rope.",
+  "file": "audio/s523_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s523_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A little robot rolls up and looks at the bag.",
+  "file": "audio/s523_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s523_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The police can blow up a bag nobody claims, and that's what they do.",
+  "file": "audio/s523_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s523_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He comes out of the bathroom drying his hands, right on the boom.",
+  "file": "audio/s523_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s523_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's snowing socks.",
+  "file": "audio/s523_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s523_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His underwear's still hanging on the airport clock.",
+  "file": "audio/s523_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s723_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy honked his horn and lost his dream job. Here's why.",
+  "file": "audio/s723_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s723_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His interview is in five minutes, and the car in front is doing twelve.",
+  "file": "audio/s723_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s723_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He honks at the light, and he honks at the stop sign.",
+  "file": "audio/s723_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s723_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he takes the man's parking spot.",
+  "file": "audio/s723_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s723_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He runs up nine floors, and he fixes his hair on the way.",
+  "file": "audio/s723_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s723_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sits down in front of a big desk, and he looks great.",
+  "file": "audio/s723_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s723_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The door opens, and it's the man from the little car.",
+  "file": "audio/s723_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s723_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He doesn't say one word, he just sits down.",
+  "file": "audio/s723_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s723_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then he reaches under the desk, pulls out an air horn, and honks.",
+  "file": "audio/s723_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
