@@ -1,0 +1,88 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.05,
+   0.75,
+   1.375
+  ],
+  "look": [
+   0,
+   0.66,
+   -0.7
+  ],
+  "fov": 46
+ },
+ "focus": 1.6326741867255694,
+ "points": {
+  "standFeet": [
+   734.3,
+   2853.1,
+   0.8779
+  ],
+  "standChest": [
+   733.1,
+   1662.6,
+   0.876
+  ],
+  "standHead": [
+   732.6,
+   1165.3,
+   0.8752
+  ],
+  "rightFeet": [
+   1456.2,
+   2837.4,
+   0.8791
+  ],
+  "rightChest": [
+   1466.1,
+   1658.8,
+   0.8772
+  ],
+  "rightHead": [
+   1470.2,
+   1166.7,
+   0.8764
+  ],
+  "shelfMid": [
+   1097.4,
+   1408.1,
+   0.9034
+  ],
+  "shelfTop": [
+   1098.5,
+   1094.5,
+   0.903
+  ],
+  "sign": [
+   892.9,
+   304.7,
+   0.905
+  ],
+  "floor": [
+   786.2,
+   2853.6,
+   0.8778
+  ]
+ },
+ "ppm": {
+  "standFeet": 2094.4,
+  "standChest": 2160.7,
+  "standHead": 2188.7,
+  "rightFeet": 2073.3,
+  "rightChest": 2138.3,
+  "rightHead": 2165.8,
+  "shelfMid": 1679.2,
+  "shelfTop": 1692.8,
+  "sign": 1675.2,
+  "floor": 2095.1
+ },
+ "quads": {},
+ "notes": "store SHELF front: a person standing in front of the full shelf (standFeet), SALE sign over it"
+}
