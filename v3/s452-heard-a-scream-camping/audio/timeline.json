@@ -1,0 +1,647 @@
+{
+ "s452_001": {
+  "start": 0.0,
+  "end": 4.125,
+  "onsets": [],
+  "text": "This girl went camping and ended up surrounded by police. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "girl",
+    0.248,
+    0.473
+   ],
+   [
+    "went",
+    0.523,
+    0.623
+   ],
+   [
+    "camping",
+    0.698,
+    1.098
+   ],
+   [
+    "and",
+    1.148,
+    1.223
+   ],
+   [
+    "ended",
+    1.273,
+    1.523
+   ],
+   [
+    "up",
+    1.548,
+    1.698
+   ],
+   [
+    "surrounded",
+    1.748,
+    2.223
+   ],
+   [
+    "by",
+    2.273,
+    2.42
+   ],
+   [
+    "police.",
+    2.473,
+    2.99
+   ],
+   [
+    "Here's",
+    3.298,
+    3.548
+   ],
+   [
+    "why.",
+    3.623,
+    3.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s452_002": {
+  "start": 4.125,
+  "end": 6.885,
+  "onsets": [],
+  "text": "At two in the morning, something in the woods starts screaming.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    4.373,
+    4.448
+   ],
+   [
+    "two",
+    4.523,
+    4.673
+   ],
+   [
+    "in",
+    4.698,
+    4.773
+   ],
+   [
+    "the",
+    4.773,
+    4.823
+   ],
+   [
+    "morning,",
+    4.873,
+    5.173
+   ],
+   [
+    "something",
+    5.248,
+    5.548
+   ],
+   [
+    "in",
+    5.573,
+    5.673
+   ],
+   [
+    "the",
+    5.673,
+    5.723
+   ],
+   [
+    "woods",
+    5.798,
+    6.048
+   ],
+   [
+    "starts",
+    6.098,
+    6.398
+   ],
+   [
+    "screaming.",
+    6.448,
+    6.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s452_003": {
+  "start": 6.885,
+  "end": 9.775,
+  "onsets": [],
+  "text": "It sounds exactly like a woman who needs help.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.223,
+    7.298
+   ],
+   [
+    "sounds",
+    7.348,
+    7.623
+   ],
+   [
+    "exactly",
+    7.673,
+    8.198
+   ],
+   [
+    "like",
+    8.223,
+    8.348
+   ],
+   [
+    "a",
+    8.373,
+    8.423
+   ],
+   [
+    "woman",
+    8.473,
+    8.748
+   ],
+   [
+    "who",
+    8.773,
+    8.873
+   ],
+   [
+    "needs",
+    8.923,
+    9.173
+   ],
+   [
+    "help.",
+    9.223,
+    9.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s452_004": {
+  "start": 9.775,
+  "end": 13.485,
+  "onsets": [],
+  "text": "She hides in the bottom of her sleeping bag and calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    9.948,
+    10.023
+   ],
+   [
+    "hides",
+    10.073,
+    10.448
+   ],
+   [
+    "in",
+    10.473,
+    10.548
+   ],
+   [
+    "the",
+    10.548,
+    10.598
+   ],
+   [
+    "bottom",
+    10.648,
+    10.948
+   ],
+   [
+    "of",
+    10.973,
+    11.023
+   ],
+   [
+    "her",
+    11.048,
+    11.123
+   ],
+   [
+    "sleeping",
+    11.198,
+    11.573
+   ],
+   [
+    "bag",
+    11.623,
+    11.923
+   ],
+   [
+    "and",
+    11.948,
+    12.023
+   ],
+   [
+    "calls",
+    12.073,
+    12.348
+   ],
+   [
+    "nine-one-one.",
+    12.423,
+    13.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s452_005": {
+  "start": 13.485,
+  "end": 17.205,
+  "onsets": [],
+  "text": "Ten minutes later, there are police cars, dogs, and a helicopter.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Ten",
+    13.548,
+    13.698
+   ],
+   [
+    "minutes",
+    13.723,
+    13.998
+   ],
+   [
+    "later,",
+    14.048,
+    14.373
+   ],
+   [
+    "there",
+    14.448,
+    14.573
+   ],
+   [
+    "are",
+    14.598,
+    14.673
+   ],
+   [
+    "police",
+    14.723,
+    15.023
+   ],
+   [
+    "cars,",
+    15.098,
+    15.56
+   ],
+   [
+    "dogs,",
+    15.648,
+    16.073
+   ],
+   [
+    "and",
+    16.123,
+    16.198
+   ],
+   [
+    "a",
+    16.198,
+    16.298
+   ],
+   [
+    "helicopter.",
+    16.298,
+    16.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s452_006": {
+  "start": 17.205,
+  "end": 21.265,
+  "onsets": [],
+  "text": "They look behind every tree, and then it screams again, right behind them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    17.466,
+    17.566
+   ],
+   [
+    "look",
+    17.616,
+    17.71
+   ],
+   [
+    "behind",
+    17.816,
+    18.166
+   ],
+   [
+    "every",
+    18.216,
+    18.466
+   ],
+   [
+    "tree,",
+    18.541,
+    18.841
+   ],
+   [
+    "and",
+    18.891,
+    18.966
+   ],
+   [
+    "then",
+    18.991,
+    19.091
+   ],
+   [
+    "it",
+    19.116,
+    19.166
+   ],
+   [
+    "screams",
+    19.216,
+    19.591
+   ],
+   [
+    "again,",
+    19.641,
+    19.941
+   ],
+   [
+    "right",
+    20.016,
+    20.2
+   ],
+   [
+    "behind",
+    20.266,
+    20.666
+   ],
+   [
+    "them.",
+    20.691,
+    20.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s452_007": {
+  "start": 21.265,
+  "end": 24.395,
+  "onsets": [],
+  "text": "Everybody turns around with their flashlights, and it's a fox.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everybody",
+    21.316,
+    21.791
+   ],
+   [
+    "turns",
+    21.866,
+    22.141
+   ],
+   [
+    "around",
+    22.191,
+    22.516
+   ],
+   [
+    "with",
+    22.541,
+    22.616
+   ],
+   [
+    "their",
+    22.641,
+    22.766
+   ],
+   [
+    "flashlights,",
+    22.841,
+    23.466
+   ],
+   [
+    "and",
+    23.516,
+    23.591
+   ],
+   [
+    "it's",
+    23.616,
+    23.716
+   ],
+   [
+    "a",
+    23.741,
+    23.791
+   ],
+   [
+    "fox.",
+    23.891,
+    24.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s452_008": {
+  "start": 24.395,
+  "end": 27.775,
+  "onsets": [],
+  "text": "That's how a fox tells other foxes that she's single.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That's",
+    24.741,
+    24.941
+   ],
+   [
+    "how",
+    24.966,
+    25.116
+   ],
+   [
+    "a",
+    25.141,
+    25.166
+   ],
+   [
+    "fox",
+    25.241,
+    25.56
+   ],
+   [
+    "tells",
+    25.616,
+    25.866
+   ],
+   [
+    "other",
+    25.916,
+    26.091
+   ],
+   [
+    "foxes",
+    26.166,
+    26.641
+   ],
+   [
+    "that",
+    26.691,
+    26.816
+   ],
+   [
+    "she's",
+    26.866,
+    27.016
+   ],
+   [
+    "single.",
+    27.091,
+    27.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s452_009": {
+  "start": 27.775,
+  "end": 32.31,
+  "onsets": [],
+  "text": "At sunrise, the fox is still sitting on a police car, screaming at everybody.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    27.941,
+    28.041
+   ],
+   [
+    "sunrise,",
+    28.116,
+    28.7
+   ],
+   [
+    "the",
+    28.891,
+    28.966
+   ],
+   [
+    "fox",
+    29.041,
+    29.366
+   ],
+   [
+    "is",
+    29.416,
+    29.466
+   ],
+   [
+    "still",
+    29.516,
+    29.741
+   ],
+   [
+    "sitting",
+    29.816,
+    30.016
+   ],
+   [
+    "on",
+    30.041,
+    30.116
+   ],
+   [
+    "a",
+    30.141,
+    30.166
+   ],
+   [
+    "police",
+    30.216,
+    30.54
+   ],
+   [
+    "car,",
+    30.591,
+    30.891
+   ],
+   [
+    "screaming",
+    30.991,
+    31.466
+   ],
+   [
+    "at",
+    31.516,
+    31.566
+   ],
+   [
+    "everybody.",
+    31.616,
+    32.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

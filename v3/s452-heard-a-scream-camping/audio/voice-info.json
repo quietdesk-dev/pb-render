@@ -1,0 +1,18 @@
+{
+ "stub": "s452-heard-a-scream-camping",
+ "mode": "plain",
+ "phonemes": 622,
+ "batches": [
+  [
+   334,
+   287
+  ]
+ ],
+ "take_s": 32.604,
+ "words": 102,
+ "words_per_s": 3.13,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.624,
+ "problems": []
+}
