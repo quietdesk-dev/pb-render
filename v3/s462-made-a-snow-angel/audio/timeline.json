@@ -1,0 +1,672 @@
+{
+ "s462_001": {
+  "start": 0.0,
+  "end": 3.855,
+  "onsets": [],
+  "text": "This girl made a snow angel and fell through the ground. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "made",
+    0.526,
+    0.651
+   ],
+   [
+    "a",
+    0.676,
+    0.726
+   ],
+   [
+    "snow",
+    0.826,
+    1.176
+   ],
+   [
+    "angel",
+    1.251,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "fell",
+    1.876,
+    2.051
+   ],
+   [
+    "through",
+    2.101,
+    2.226
+   ],
+   [
+    "the",
+    2.251,
+    2.301
+   ],
+   [
+    "ground.",
+    2.351,
+    2.76
+   ],
+   [
+    "Here's",
+    3.076,
+    3.326
+   ],
+   [
+    "why.",
+    3.401,
+    3.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s462_002": {
+  "start": 3.855,
+  "end": 7.505,
+  "onsets": [],
+  "text": "It snowed all night, and her neighbor's backyard is perfectly smooth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    4.101,
+    4.201
+   ],
+   [
+    "snowed",
+    4.276,
+    4.601
+   ],
+   [
+    "all",
+    4.651,
+    4.826
+   ],
+   [
+    "night,",
+    4.876,
+    5.076
+   ],
+   [
+    "and",
+    5.126,
+    5.201
+   ],
+   [
+    "her",
+    5.226,
+    5.301
+   ],
+   [
+    "neighbor's",
+    5.351,
+    5.701
+   ],
+   [
+    "backyard",
+    5.751,
+    6.276
+   ],
+   [
+    "is",
+    6.326,
+    6.426
+   ],
+   [
+    "perfectly",
+    6.501,
+    6.951
+   ],
+   [
+    "smooth.",
+    7.026,
+    7.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s462_003": {
+  "start": 7.505,
+  "end": 11.865,
+  "onsets": [],
+  "text": "She picks the flattest spot, falls back, and swings her arms and legs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.951,
+    8.026
+   ],
+   [
+    "picks",
+    8.076,
+    8.301
+   ],
+   [
+    "the",
+    8.351,
+    8.401
+   ],
+   [
+    "flattest",
+    8.476,
+    8.876
+   ],
+   [
+    "spot,",
+    8.926,
+    9.326
+   ],
+   [
+    "falls",
+    9.426,
+    9.701
+   ],
+   [
+    "back,",
+    9.751,
+    10.001
+   ],
+   [
+    "and",
+    10.051,
+    10.126
+   ],
+   [
+    "swings",
+    10.201,
+    10.501
+   ],
+   [
+    "her",
+    10.526,
+    10.651
+   ],
+   [
+    "arms",
+    10.726,
+    11.076
+   ],
+   [
+    "and",
+    11.101,
+    11.176
+   ],
+   [
+    "legs.",
+    11.226,
+    11.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s462_004": {
+  "start": 11.865,
+  "end": 13.685,
+  "onsets": [],
+  "text": "Something under her goes creak.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Something",
+    11.976,
+    12.301
+   ],
+   [
+    "under",
+    12.326,
+    12.526
+   ],
+   [
+    "her",
+    12.576,
+    12.651
+   ],
+   [
+    "goes",
+    12.701,
+    12.951
+   ],
+   [
+    "creak.",
+    13.026,
+    13.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s462_005": {
+  "start": 13.685,
+  "end": 17.225,
+  "onsets": [],
+  "text": "It's the neighbor's pool, with a plastic cover hiding under the snow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    13.751,
+    13.901
+   ],
+   [
+    "the",
+    13.926,
+    13.976
+   ],
+   [
+    "neighbor's",
+    14.026,
+    14.39
+   ],
+   [
+    "pool,",
+    14.476,
+    14.826
+   ],
+   [
+    "with",
+    14.876,
+    14.976
+   ],
+   [
+    "a",
+    15.001,
+    15.026
+   ],
+   [
+    "plastic",
+    15.101,
+    15.45
+   ],
+   [
+    "cover",
+    15.551,
+    15.851
+   ],
+   [
+    "hiding",
+    15.926,
+    16.226
+   ],
+   [
+    "under",
+    16.251,
+    16.376
+   ],
+   [
+    "the",
+    16.401,
+    16.451
+   ],
+   [
+    "snow.",
+    16.526,
+    16.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s462_006": {
+  "start": 17.225,
+  "end": 20.585,
+  "onsets": [],
+  "text": "The cover rips, and she drops into freezing water up to her neck.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.505,
+    17.555
+   ],
+   [
+    "cover",
+    17.605,
+    17.855
+   ],
+   [
+    "rips,",
+    17.93,
+    18.23
+   ],
+   [
+    "and",
+    18.28,
+    18.355
+   ],
+   [
+    "she",
+    18.405,
+    18.48
+   ],
+   [
+    "drops",
+    18.53,
+    18.83
+   ],
+   [
+    "into",
+    18.855,
+    19.03
+   ],
+   [
+    "freezing",
+    19.13,
+    19.53
+   ],
+   [
+    "water",
+    19.58,
+    19.855
+   ],
+   [
+    "up",
+    19.88,
+    20.005
+   ],
+   [
+    "to",
+    20.055,
+    20.13
+   ],
+   [
+    "her",
+    20.18,
+    20.28
+   ],
+   [
+    "neck.",
+    20.33,
+    20.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s462_007": {
+  "start": 20.585,
+  "end": 23.905,
+  "onsets": [],
+  "text": "Her neighbor looks out his window and sees one mitten waving.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    21.005,
+    21.08
+   ],
+   [
+    "neighbor",
+    21.13,
+    21.455
+   ],
+   [
+    "looks",
+    21.505,
+    21.68
+   ],
+   [
+    "out",
+    21.705,
+    21.83
+   ],
+   [
+    "his",
+    21.855,
+    21.98
+   ],
+   [
+    "window",
+    22.03,
+    22.405
+   ],
+   [
+    "and",
+    22.455,
+    22.53
+   ],
+   [
+    "sees",
+    22.605,
+    22.855
+   ],
+   [
+    "one",
+    22.93,
+    23.105
+   ],
+   [
+    "mitten",
+    23.155,
+    23.405
+   ],
+   [
+    "waving.",
+    23.48,
+    23.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s462_008": {
+  "start": 23.905,
+  "end": 27.765,
+  "onsets": [],
+  "text": "He pulls her out with a snow shovel and wraps her in five towels.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.28,
+    24.355
+   ],
+   [
+    "pulls",
+    24.405,
+    24.63
+   ],
+   [
+    "her",
+    24.655,
+    24.755
+   ],
+   [
+    "out",
+    24.805,
+    25.005
+   ],
+   [
+    "with",
+    25.03,
+    25.13
+   ],
+   [
+    "a",
+    25.155,
+    25.205
+   ],
+   [
+    "snow",
+    25.305,
+    25.63
+   ],
+   [
+    "shovel",
+    25.73,
+    26.03
+   ],
+   [
+    "and",
+    26.08,
+    26.155
+   ],
+   [
+    "wraps",
+    26.205,
+    26.455
+   ],
+   [
+    "her",
+    26.48,
+    26.605
+   ],
+   [
+    "in",
+    26.655,
+    26.755
+   ],
+   [
+    "five",
+    26.83,
+    27.105
+   ],
+   [
+    "towels.",
+    27.155,
+    27.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s462_009": {
+  "start": 27.765,
+  "end": 31.97,
+  "onsets": [],
+  "text": "The next morning, her angel's still there, with a big hole where her butt was.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.155,
+    28.205
+   ],
+   [
+    "next",
+    28.255,
+    28.53
+   ],
+   [
+    "morning,",
+    28.58,
+    28.93
+   ],
+   [
+    "her",
+    28.98,
+    29.1
+   ],
+   [
+    "angel's",
+    29.155,
+    29.58
+   ],
+   [
+    "still",
+    29.63,
+    29.855
+   ],
+   [
+    "there,",
+    29.905,
+    30.155
+   ],
+   [
+    "with",
+    30.205,
+    30.305
+   ],
+   [
+    "a",
+    30.33,
+    30.38
+   ],
+   [
+    "big",
+    30.455,
+    30.63
+   ],
+   [
+    "hole",
+    30.68,
+    30.98
+   ],
+   [
+    "where",
+    31.03,
+    31.13
+   ],
+   [
+    "her",
+    31.155,
+    31.23
+   ],
+   [
+    "butt",
+    31.28,
+    31.455
+   ],
+   [
+    "was.",
+    31.505,
+    31.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

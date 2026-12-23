@@ -1,0 +1,18 @@
+{
+ "stub": "s462-made-a-snow-angel",
+ "mode": "plain",
+ "phonemes": 606,
+ "batches": [
+  [
+   315,
+   290
+  ]
+ ],
+ "take_s": 32.22,
+ "words": 107,
+ "words_per_s": 3.32,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.32,
+ "problems": []
+}
