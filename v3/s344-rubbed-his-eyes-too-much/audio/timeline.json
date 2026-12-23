@@ -1,0 +1,672 @@
+{
+ "s344_001": {
+  "start": 0.0,
+  "end": 3.685,
+  "onsets": [],
+  "text": "This guy rubbed his eyes too much, and he paid for it. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "rubbed",
+    0.551,
+    0.751
+   ],
+   [
+    "his",
+    0.776,
+    0.901
+   ],
+   [
+    "eyes",
+    0.951,
+    1.251
+   ],
+   [
+    "too",
+    1.301,
+    1.426
+   ],
+   [
+    "much,",
+    1.476,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "he",
+    1.851,
+    1.926
+   ],
+   [
+    "paid",
+    1.976,
+    2.251
+   ],
+   [
+    "for",
+    2.301,
+    2.451
+   ],
+   [
+    "it.",
+    2.501,
+    2.776
+   ],
+   [
+    "Here's",
+    2.901,
+    3.151
+   ],
+   [
+    "why.",
+    3.226,
+    3.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s344_002": {
+  "start": 3.685,
+  "end": 7.495,
+  "onsets": [],
+  "text": "Every night, he games for hours, then rubs his tired eyes hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    4.001,
+    4.251
+   ],
+   [
+    "night,",
+    4.301,
+    4.526
+   ],
+   [
+    "he",
+    4.576,
+    4.651
+   ],
+   [
+    "games",
+    4.701,
+    4.976
+   ],
+   [
+    "for",
+    5.026,
+    5.14
+   ],
+   [
+    "hours,",
+    5.226,
+    5.626
+   ],
+   [
+    "then",
+    5.676,
+    5.826
+   ],
+   [
+    "rubs",
+    5.901,
+    6.101
+   ],
+   [
+    "his",
+    6.126,
+    6.25
+   ],
+   [
+    "tired",
+    6.326,
+    6.726
+   ],
+   [
+    "eyes",
+    6.776,
+    7.076
+   ],
+   [
+    "hard.",
+    7.126,
+    7.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s344_003": {
+  "start": 7.495,
+  "end": 10.655,
+  "onsets": [],
+  "text": "At dinner, he rubs them again, harder, with his knuckles.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    7.901,
+    7.976
+   ],
+   [
+    "dinner,",
+    8.026,
+    8.351
+   ],
+   [
+    "he",
+    8.426,
+    8.526
+   ],
+   [
+    "rubs",
+    8.576,
+    8.801
+   ],
+   [
+    "them",
+    8.826,
+    8.926
+   ],
+   [
+    "again,",
+    8.976,
+    9.276
+   ],
+   [
+    "harder,",
+    9.351,
+    9.701
+   ],
+   [
+    "with",
+    9.751,
+    9.851
+   ],
+   [
+    "his",
+    9.876,
+    10.001
+   ],
+   [
+    "knuckles.",
+    10.051,
+    10.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s344_004": {
+  "start": 10.655,
+  "end": 14.405,
+  "onsets": [],
+  "text": "Months pass, and the board starts to look blurry and doubled.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Months",
+    11.051,
+    11.31
+   ],
+   [
+    "pass,",
+    11.401,
+    11.801
+   ],
+   [
+    "and",
+    11.851,
+    11.926
+   ],
+   [
+    "the",
+    11.951,
+    12.001
+   ],
+   [
+    "board",
+    12.076,
+    12.351
+   ],
+   [
+    "starts",
+    12.401,
+    12.676
+   ],
+   [
+    "to",
+    12.726,
+    12.776
+   ],
+   [
+    "look",
+    12.826,
+    12.96
+   ],
+   [
+    "blurry",
+    13.051,
+    13.451
+   ],
+   [
+    "and",
+    13.501,
+    13.576
+   ],
+   [
+    "doubled.",
+    13.626,
+    13.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s344_005": {
+  "start": 14.405,
+  "end": 18.315,
+  "onsets": [],
+  "text": "Inside his eyes, the clear front is thinning and bulging into a cone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    14.696,
+    15.071
+   ],
+   [
+    "his",
+    15.096,
+    15.221
+   ],
+   [
+    "eyes,",
+    15.296,
+    15.646
+   ],
+   [
+    "the",
+    15.696,
+    15.746
+   ],
+   [
+    "clear",
+    15.821,
+    16.071
+   ],
+   [
+    "front",
+    16.146,
+    16.396
+   ],
+   [
+    "is",
+    16.446,
+    16.571
+   ],
+   [
+    "thinning",
+    16.646,
+    16.971
+   ],
+   [
+    "and",
+    17.021,
+    17.096
+   ],
+   [
+    "bulging",
+    17.171,
+    17.521
+   ],
+   [
+    "into",
+    17.546,
+    17.746
+   ],
+   [
+    "a",
+    17.796,
+    17.846
+   ],
+   [
+    "cone.",
+    17.921,
+    18.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s344_006": {
+  "start": 18.315,
+  "end": 20.905,
+  "onsets": [],
+  "text": "His mom drives him to an eye doctor.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.721,
+    18.871
+   ],
+   [
+    "mom",
+    18.946,
+    19.296
+   ],
+   [
+    "drives",
+    19.346,
+    19.696
+   ],
+   [
+    "him",
+    19.721,
+    19.871
+   ],
+   [
+    "to",
+    19.921,
+    20.021
+   ],
+   [
+    "an",
+    20.071,
+    20.146
+   ],
+   [
+    "eye",
+    20.221,
+    20.421
+   ],
+   [
+    "doctor.",
+    20.471,
+    20.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s344_007": {
+  "start": 20.905,
+  "end": 25.065,
+  "onsets": [],
+  "text": "The doctor says the rubbing is a big part of it, and it can keep getting worse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.271,
+    21.321
+   ],
+   [
+    "doctor",
+    21.371,
+    21.721
+   ],
+   [
+    "says",
+    21.796,
+    22.021
+   ],
+   [
+    "the",
+    22.071,
+    22.146
+   ],
+   [
+    "rubbing",
+    22.196,
+    22.496
+   ],
+   [
+    "is",
+    22.546,
+    22.621
+   ],
+   [
+    "a",
+    22.646,
+    22.696
+   ],
+   [
+    "big",
+    22.771,
+    22.94
+   ],
+   [
+    "part",
+    23.021,
+    23.221
+   ],
+   [
+    "of",
+    23.246,
+    23.296
+   ],
+   [
+    "it,",
+    23.346,
+    23.421
+   ],
+   [
+    "and",
+    23.496,
+    23.571
+   ],
+   [
+    "it",
+    23.596,
+    23.646
+   ],
+   [
+    "can",
+    23.696,
+    23.821
+   ],
+   [
+    "keep",
+    23.871,
+    24.09
+   ],
+   [
+    "getting",
+    24.146,
+    24.371
+   ],
+   [
+    "worse.",
+    24.421,
+    24.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s344_008": {
+  "start": 25.065,
+  "end": 28.605,
+  "onsets": [],
+  "text": "A quick treatment makes the front of his eyes stronger, and it stops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    25.271,
+    25.321
+   ],
+   [
+    "quick",
+    25.371,
+    25.51
+   ],
+   [
+    "treatment",
+    25.646,
+    26.046
+   ],
+   [
+    "makes",
+    26.096,
+    26.321
+   ],
+   [
+    "the",
+    26.346,
+    26.396
+   ],
+   [
+    "front",
+    26.471,
+    26.646
+   ],
+   [
+    "of",
+    26.671,
+    26.721
+   ],
+   [
+    "his",
+    26.746,
+    26.871
+   ],
+   [
+    "eyes",
+    26.946,
+    27.221
+   ],
+   [
+    "stronger,",
+    27.271,
+    27.746
+   ],
+   [
+    "and",
+    27.796,
+    27.871
+   ],
+   [
+    "it",
+    27.896,
+    27.946
+   ],
+   [
+    "stops.",
+    28.021,
+    28.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s344_009": {
+  "start": 28.605,
+  "end": 31.473,
+  "onsets": [],
+  "text": "Every night, he goes to sleep wearing oven mitts.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    28.921,
+    29.171
+   ],
+   [
+    "night,",
+    29.221,
+    29.41
+   ],
+   [
+    "he",
+    29.521,
+    29.596
+   ],
+   [
+    "goes",
+    29.646,
+    29.896
+   ],
+   [
+    "to",
+    29.946,
+    30.021
+   ],
+   [
+    "sleep",
+    30.096,
+    30.371
+   ],
+   [
+    "wearing",
+    30.421,
+    30.721
+   ],
+   [
+    "oven",
+    30.771,
+    31.021
+   ],
+   [
+    "mitts.",
+    31.071,
+    31.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
