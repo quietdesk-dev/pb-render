@@ -2,7 +2,7 @@
 //   SAUNA (sauna_a / sauna_w / sauna_s): a cedar contest sauna, tiered benches, a rock stove, a bucket + ladle, a thermometer dial + a red contest timer (hands/digits drawn by the spec).
 //   SPA   (spa_a / spa_b / spa_c): the lobby outside it: the sauna cabin front (glass door, SAUNA CONTEST banner, a big thermometer dial), a sign-up COUNTER (layer 'counter'),
 //         a row of lockers on the facing wall, a bench by the door.
-// Render: gh workflow run plates.yml -R yaruch-beep/pb-render -f sets=sets204 -f only=sauna_a,... (kit/plates/<name>.js is loaded by plates.mjs when sets != lib).
+// Render: gh workflow run plates.yml -R quietdesk-dev/pb-render -f sets=sets204 -f only=sauna_a,... (kit/plates/<name>.js is loaded by plates.mjs when sets != lib).
 // RIG SCALE like the bathroom / living room: real metres inside a group scaled S = 0.5, so the 0.95 m big-head rig reads as an adult. Points + cameras in FINAL metres.
 // Seated people: X.place(ang, '<k>Hip', who, act, {seated: 1, dangle: 1}, 0.25, f, {by: 'hip'}) + a SEATS mark. Standing at the counter: by the head (<k>Head), clipBelow the counter top.
 const S = 0.5;
