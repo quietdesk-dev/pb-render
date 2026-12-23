@@ -1,0 +1,642 @@
+{
+ "s363_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This guy rode his bike without a helmet and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.21
+   ],
+   [
+    "guy",
+    0.301,
+    0.601
+   ],
+   [
+    "rode",
+    0.651,
+    0.851
+   ],
+   [
+    "his",
+    0.876,
+    1.001
+   ],
+   [
+    "bike",
+    1.051,
+    1.301
+   ],
+   [
+    "without",
+    1.326,
+    1.551
+   ],
+   [
+    "a",
+    1.576,
+    1.601
+   ],
+   [
+    "helmet",
+    1.676,
+    2.026
+   ],
+   [
+    "and",
+    2.076,
+    2.151
+   ],
+   [
+    "almost",
+    2.201,
+    2.56
+   ],
+   [
+    "died.",
+    2.626,
+    3.0
+   ],
+   [
+    "Here's",
+    3.351,
+    3.601
+   ],
+   [
+    "why.",
+    3.676,
+    4.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s363_002": {
+  "start": 4.075,
+  "end": 7.685,
+  "onsets": [],
+  "text": "It's just a quick ride to his friend's house, so he leaves the helmet home.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.401,
+    4.501
+   ],
+   [
+    "just",
+    4.526,
+    4.701
+   ],
+   [
+    "a",
+    4.726,
+    4.776
+   ],
+   [
+    "quick",
+    4.826,
+    5.026
+   ],
+   [
+    "ride",
+    5.076,
+    5.351
+   ],
+   [
+    "to",
+    5.401,
+    5.451
+   ],
+   [
+    "his",
+    5.476,
+    5.601
+   ],
+   [
+    "friend's",
+    5.651,
+    5.901
+   ],
+   [
+    "house,",
+    5.951,
+    6.251
+   ],
+   [
+    "so",
+    6.326,
+    6.426
+   ],
+   [
+    "he",
+    6.451,
+    6.526
+   ],
+   [
+    "leaves",
+    6.576,
+    6.851
+   ],
+   [
+    "the",
+    6.876,
+    6.926
+   ],
+   [
+    "helmet",
+    6.976,
+    7.276
+   ],
+   [
+    "home.",
+    7.326,
+    7.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s363_003": {
+  "start": 7.685,
+  "end": 11.685,
+  "onsets": [],
+  "text": "He's flying down a hill when a car door swings open in front of him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    8.126,
+    8.276
+   ],
+   [
+    "flying",
+    8.351,
+    8.701
+   ],
+   [
+    "down",
+    8.751,
+    8.976
+   ],
+   [
+    "a",
+    9.026,
+    9.051
+   ],
+   [
+    "hill",
+    9.126,
+    9.376
+   ],
+   [
+    "when",
+    9.426,
+    9.501
+   ],
+   [
+    "a",
+    9.526,
+    9.576
+   ],
+   [
+    "car",
+    9.651,
+    9.951
+   ],
+   [
+    "door",
+    10.001,
+    10.251
+   ],
+   [
+    "swings",
+    10.326,
+    10.651
+   ],
+   [
+    "open",
+    10.726,
+    11.026
+   ],
+   [
+    "in",
+    11.051,
+    11.151
+   ],
+   [
+    "front",
+    11.201,
+    11.376
+   ],
+   [
+    "of",
+    11.401,
+    11.451
+   ],
+   [
+    "him.",
+    11.476,
+    11.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s363_004": {
+  "start": 11.685,
+  "end": 14.815,
+  "onsets": [],
+  "text": "He slams into it and flies over the handlebars.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.051,
+    12.126
+   ],
+   [
+    "slams",
+    12.201,
+    12.576
+   ],
+   [
+    "into",
+    12.601,
+    12.826
+   ],
+   [
+    "it",
+    12.876,
+    12.951
+   ],
+   [
+    "and",
+    13.001,
+    13.076
+   ],
+   [
+    "flies",
+    13.151,
+    13.526
+   ],
+   [
+    "over",
+    13.551,
+    13.676
+   ],
+   [
+    "the",
+    13.701,
+    13.751
+   ],
+   [
+    "handlebars.",
+    13.801,
+    14.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s363_005": {
+  "start": 14.815,
+  "end": 16.405,
+  "onsets": [],
+  "text": "His head hits the curb.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    15.094,
+    15.244
+   ],
+   [
+    "head",
+    15.294,
+    15.494
+   ],
+   [
+    "hits",
+    15.544,
+    15.769
+   ],
+   [
+    "the",
+    15.819,
+    15.869
+   ],
+   [
+    "curb.",
+    15.944,
+    16.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s363_006": {
+  "start": 16.405,
+  "end": 19.895,
+  "onsets": [],
+  "text": "Inside his skull, a blood vessel tears and starts to bleed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Inside",
+    16.694,
+    17.069
+   ],
+   [
+    "his",
+    17.094,
+    17.194
+   ],
+   [
+    "skull,",
+    17.269,
+    17.644
+   ],
+   [
+    "a",
+    17.719,
+    17.769
+   ],
+   [
+    "blood",
+    17.844,
+    18.069
+   ],
+   [
+    "vessel",
+    18.119,
+    18.41
+   ],
+   [
+    "tears",
+    18.494,
+    18.844
+   ],
+   [
+    "and",
+    18.869,
+    18.944
+   ],
+   [
+    "starts",
+    18.994,
+    19.31
+   ],
+   [
+    "to",
+    19.369,
+    19.444
+   ],
+   [
+    "bleed.",
+    19.494,
+    19.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s363_007": {
+  "start": 19.895,
+  "end": 23.235,
+  "onsets": [],
+  "text": "An ambulance rushes him in, and surgeons stop the bleeding.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    20.294,
+    20.394
+   ],
+   [
+    "ambulance",
+    20.469,
+    20.969
+   ],
+   [
+    "rushes",
+    21.044,
+    21.344
+   ],
+   [
+    "him",
+    21.369,
+    21.494
+   ],
+   [
+    "in,",
+    21.544,
+    21.744
+   ],
+   [
+    "and",
+    21.819,
+    21.894
+   ],
+   [
+    "surgeons",
+    21.969,
+    22.394
+   ],
+   [
+    "stop",
+    22.444,
+    22.65
+   ],
+   [
+    "the",
+    22.744,
+    22.794
+   ],
+   [
+    "bleeding.",
+    22.844,
+    23.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s363_008": {
+  "start": 23.235,
+  "end": 25.705,
+  "onsets": [],
+  "text": "After weeks of rest, he's back to normal.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    23.644,
+    23.894
+   ],
+   [
+    "weeks",
+    23.944,
+    24.194
+   ],
+   [
+    "of",
+    24.219,
+    24.294
+   ],
+   [
+    "rest,",
+    24.344,
+    24.644
+   ],
+   [
+    "he's",
+    24.719,
+    24.869
+   ],
+   [
+    "back",
+    24.919,
+    25.144
+   ],
+   [
+    "to",
+    25.194,
+    25.269
+   ],
+   [
+    "normal.",
+    25.319,
+    25.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s363_009": {
+  "start": 25.705,
+  "end": 30.05,
+  "onsets": [],
+  "text": "The guy who opened the car door buys him a new bike, with training wheels.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.069,
+    26.144
+   ],
+   [
+    "guy",
+    26.194,
+    26.469
+   ],
+   [
+    "who",
+    26.494,
+    26.619
+   ],
+   [
+    "opened",
+    26.669,
+    26.994
+   ],
+   [
+    "the",
+    27.019,
+    27.069
+   ],
+   [
+    "car",
+    27.144,
+    27.419
+   ],
+   [
+    "door",
+    27.469,
+    27.719
+   ],
+   [
+    "buys",
+    27.794,
+    28.119
+   ],
+   [
+    "him",
+    28.144,
+    28.244
+   ],
+   [
+    "a",
+    28.269,
+    28.294
+   ],
+   [
+    "new",
+    28.344,
+    28.494
+   ],
+   [
+    "bike,",
+    28.544,
+    28.84
+   ],
+   [
+    "with",
+    28.894,
+    29.019
+   ],
+   [
+    "training",
+    29.069,
+    29.444
+   ],
+   [
+    "wheels.",
+    29.494,
+    29.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
