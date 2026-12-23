@@ -1,0 +1,82 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   0.75,
+   0.3
+  ],
+  "look": [
+   -0.075,
+   0.725,
+   -2
+  ],
+  "fov": 47
+ },
+ "focus": 1.6155494421403511,
+ "points": {
+  "standFeet": [
+   910,
+   2968,
+   0.8745
+  ],
+  "standChest": [
+   910.4,
+   1770.6,
+   0.874
+  ],
+  "standHead": [
+   910.6,
+   1278.5,
+   0.8738
+  ],
+  "snowmanHead": [
+   -664.9,
+   1464.5,
+   0.8791
+  ],
+  "porchFeet": [
+   1000.4,
+   2065.1,
+   0.939
+  ],
+  "porchChest": [
+   1000.7,
+   1480.7,
+   0.9389
+  ],
+  "porchHead": [
+   1000.9,
+   1241.1,
+   0.9388
+  ],
+  "door": [
+   1017.9,
+   1590.8,
+   0.9441
+  ],
+  "floor": [
+   779.3,
+   2985.6,
+   0.873
+  ]
+ },
+ "ppm": {
+  "standFeet": 2088.6,
+  "standChest": 2105.1,
+  "standHead": 2111.8,
+  "snowmanHead": 2021.2,
+  "porchFeet": 1017.9,
+  "porchChest": 1021.8,
+  "porchHead": 1023.3,
+  "door": 935.1,
+  "floor": 2112.1
+ },
+ "quads": {},
+ "notes": "SNOWY FRONT YARD closer: a person on the path in front of the red house door (standFeet; porchFeet = on the porch, 0.2 m up)"
+}
