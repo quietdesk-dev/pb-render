@@ -1,0 +1,18 @@
+{
+ "stub": "s434-ate-beans-before-a-flight",
+ "mode": "plain",
+ "phonemes": 579,
+ "batches": [
+  [
+   260,
+   318
+  ]
+ ],
+ "take_s": 30.961,
+ "words": 106,
+ "words_per_s": 3.42,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.45,
+ "problems": []
+}

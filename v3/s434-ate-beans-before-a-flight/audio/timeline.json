@@ -1,0 +1,667 @@
+{
+ "s434_001": {
+  "start": 0.0,
+  "end": 4.185,
+  "onsets": [],
+  "text": "This guy ate beans, and the whole plane had to land. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "ate",
+    0.576,
+    0.776
+   ],
+   [
+    "beans,",
+    0.851,
+    1.301
+   ],
+   [
+    "and",
+    1.351,
+    1.426
+   ],
+   [
+    "the",
+    1.451,
+    1.501
+   ],
+   [
+    "whole",
+    1.551,
+    1.79
+   ],
+   [
+    "plane",
+    1.876,
+    2.176
+   ],
+   [
+    "had",
+    2.226,
+    2.376
+   ],
+   [
+    "to",
+    2.376,
+    2.426
+   ],
+   [
+    "land.",
+    2.526,
+    2.88
+   ],
+   [
+    "Here's",
+    3.176,
+    3.426
+   ],
+   [
+    "why.",
+    3.501,
+    3.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s434_002": {
+  "start": 4.185,
+  "end": 7.335,
+  "onsets": [],
+  "text": "Before his flight, he eats three bowls of chili beans.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Before",
+    4.226,
+    4.476
+   ],
+   [
+    "his",
+    4.501,
+    4.626
+   ],
+   [
+    "flight,",
+    4.701,
+    4.951
+   ],
+   [
+    "he",
+    5.001,
+    5.076
+   ],
+   [
+    "eats",
+    5.126,
+    5.351
+   ],
+   [
+    "three",
+    5.426,
+    5.651
+   ],
+   [
+    "bowls",
+    5.701,
+    6.126
+   ],
+   [
+    "of",
+    6.151,
+    6.226
+   ],
+   [
+    "chili",
+    6.276,
+    6.551
+   ],
+   [
+    "beans.",
+    6.601,
+    7.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s434_003": {
+  "start": 7.335,
+  "end": 10.835,
+  "onsets": [],
+  "text": "Up high, the air pressure drops, and the gas in his belly swells.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Up",
+    7.376,
+    7.526
+   ],
+   [
+    "high,",
+    7.576,
+    7.876
+   ],
+   [
+    "the",
+    7.926,
+    8.026
+   ],
+   [
+    "air",
+    8.101,
+    8.24
+   ],
+   [
+    "pressure",
+    8.301,
+    8.601
+   ],
+   [
+    "drops,",
+    8.676,
+    9.051
+   ],
+   [
+    "and",
+    9.101,
+    9.176
+   ],
+   [
+    "the",
+    9.201,
+    9.251
+   ],
+   [
+    "gas",
+    9.301,
+    9.601
+   ],
+   [
+    "in",
+    9.651,
+    9.701
+   ],
+   [
+    "his",
+    9.726,
+    9.851
+   ],
+   [
+    "belly",
+    9.901,
+    10.151
+   ],
+   [
+    "swells.",
+    10.226,
+    10.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s434_004": {
+  "start": 10.835,
+  "end": 14.475,
+  "onsets": [],
+  "text": "His belt buckle shoots off, and he can't hold it in anymore.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    11.176,
+    11.326
+   ],
+   [
+    "belt",
+    11.401,
+    11.626
+   ],
+   [
+    "buckle",
+    11.676,
+    11.951
+   ],
+   [
+    "shoots",
+    12.026,
+    12.276
+   ],
+   [
+    "off,",
+    12.326,
+    12.551
+   ],
+   [
+    "and",
+    12.601,
+    12.676
+   ],
+   [
+    "he",
+    12.701,
+    12.776
+   ],
+   [
+    "can't",
+    12.826,
+    13.051
+   ],
+   [
+    "hold",
+    13.101,
+    13.376
+   ],
+   [
+    "it",
+    13.401,
+    13.451
+   ],
+   [
+    "in",
+    13.501,
+    13.551
+   ],
+   [
+    "anymore.",
+    13.576,
+    14.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s434_005": {
+  "start": 14.475,
+  "end": 17.355,
+  "onsets": [],
+  "text": "The lady next to him sticks her whole head in her purse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    14.732,
+    14.807
+   ],
+   [
+    "lady",
+    14.857,
+    15.107
+   ],
+   [
+    "next",
+    15.157,
+    15.382
+   ],
+   [
+    "to",
+    15.407,
+    15.482
+   ],
+   [
+    "him",
+    15.532,
+    15.732
+   ],
+   [
+    "sticks",
+    15.807,
+    16.032
+   ],
+   [
+    "her",
+    16.057,
+    16.157
+   ],
+   [
+    "whole",
+    16.232,
+    16.482
+   ],
+   [
+    "head",
+    16.532,
+    16.707
+   ],
+   [
+    "in",
+    16.732,
+    16.782
+   ],
+   [
+    "her",
+    16.807,
+    16.882
+   ],
+   [
+    "purse.",
+    16.932,
+    17.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s434_006": {
+  "start": 17.355,
+  "end": 20.615,
+  "onsets": [],
+  "text": "His row runs to the back, then the next ten rows.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.707,
+    17.857
+   ],
+   [
+    "row",
+    17.932,
+    18.207
+   ],
+   [
+    "runs",
+    18.282,
+    18.532
+   ],
+   [
+    "to",
+    18.582,
+    18.632
+   ],
+   [
+    "the",
+    18.657,
+    18.707
+   ],
+   [
+    "back,",
+    18.757,
+    19.05
+   ],
+   [
+    "then",
+    19.107,
+    19.232
+   ],
+   [
+    "the",
+    19.257,
+    19.307
+   ],
+   [
+    "next",
+    19.357,
+    19.607
+   ],
+   [
+    "ten",
+    19.657,
+    19.857
+   ],
+   [
+    "rows.",
+    19.907,
+    20.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s434_007": {
+  "start": 20.615,
+  "end": 23.325,
+  "onsets": [],
+  "text": "The smell keeps going, right under the cockpit door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.657,
+    20.707
+   ],
+   [
+    "smell",
+    20.782,
+    21.05
+   ],
+   [
+    "keeps",
+    21.107,
+    21.38
+   ],
+   [
+    "going,",
+    21.432,
+    21.8
+   ],
+   [
+    "right",
+    21.982,
+    22.207
+   ],
+   [
+    "under",
+    22.232,
+    22.382
+   ],
+   [
+    "the",
+    22.407,
+    22.457
+   ],
+   [
+    "cockpit",
+    22.507,
+    22.86
+   ],
+   [
+    "door.",
+    22.957,
+    23.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s434_008": {
+  "start": 23.325,
+  "end": 27.335,
+  "onsets": [],
+  "text": "The pilot pulls his shirt over his nose and turns the plane around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.657,
+    23.707
+   ],
+   [
+    "pilot",
+    23.757,
+    24.11
+   ],
+   [
+    "pulls",
+    24.207,
+    24.457
+   ],
+   [
+    "his",
+    24.482,
+    24.607
+   ],
+   [
+    "shirt",
+    24.682,
+    24.907
+   ],
+   [
+    "over",
+    24.932,
+    25.057
+   ],
+   [
+    "his",
+    25.082,
+    25.207
+   ],
+   [
+    "nose",
+    25.282,
+    25.657
+   ],
+   [
+    "and",
+    25.707,
+    25.782
+   ],
+   [
+    "turns",
+    25.832,
+    26.132
+   ],
+   [
+    "the",
+    26.157,
+    26.207
+   ],
+   [
+    "plane",
+    26.257,
+    26.507
+   ],
+   [
+    "around.",
+    26.557,
+    26.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s434_009": {
+  "start": 27.335,
+  "end": 30.76,
+  "onsets": [],
+  "text": "On the runway, he hangs his head out the cockpit window, just breathing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    27.407,
+    27.507
+   ],
+   [
+    "the",
+    27.507,
+    27.557
+   ],
+   [
+    "runway,",
+    27.607,
+    28.032
+   ],
+   [
+    "he",
+    28.107,
+    28.182
+   ],
+   [
+    "hangs",
+    28.232,
+    28.482
+   ],
+   [
+    "his",
+    28.507,
+    28.632
+   ],
+   [
+    "head",
+    28.682,
+    28.832
+   ],
+   [
+    "out",
+    28.857,
+    28.982
+   ],
+   [
+    "the",
+    29.007,
+    29.057
+   ],
+   [
+    "cockpit",
+    29.107,
+    29.507
+   ],
+   [
+    "window,",
+    29.557,
+    29.932
+   ],
+   [
+    "just",
+    29.982,
+    30.15
+   ],
+   [
+    "breathing.",
+    30.282,
+    30.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
