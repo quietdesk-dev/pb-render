@@ -1,0 +1,642 @@
+{
+ "s500_001": {
+  "start": 0.0,
+  "end": 4.125,
+  "onsets": [],
+  "text": "This guy touched the thermostat and got kicked out of the house. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.523
+   ],
+   [
+    "touched",
+    0.598,
+    0.873
+   ],
+   [
+    "the",
+    0.898,
+    0.973
+   ],
+   [
+    "thermostat",
+    1.048,
+    1.623
+   ],
+   [
+    "and",
+    1.648,
+    1.723
+   ],
+   [
+    "got",
+    1.773,
+    1.93
+   ],
+   [
+    "kicked",
+    2.048,
+    2.273
+   ],
+   [
+    "out",
+    2.323,
+    2.373
+   ],
+   [
+    "of",
+    2.423,
+    2.448
+   ],
+   [
+    "the",
+    2.473,
+    2.523
+   ],
+   [
+    "house.",
+    2.573,
+    2.97
+   ],
+   [
+    "Here's",
+    3.323,
+    3.573
+   ],
+   [
+    "why.",
+    3.648,
+    4.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s500_002": {
+  "start": 4.125,
+  "end": 7.185,
+  "onsets": [],
+  "text": "In his house, only dad touches the thermostat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    4.373,
+    4.448
+   ],
+   [
+    "his",
+    4.473,
+    4.598
+   ],
+   [
+    "house,",
+    4.648,
+    4.973
+   ],
+   [
+    "only",
+    5.073,
+    5.373
+   ],
+   [
+    "dad",
+    5.448,
+    5.748
+   ],
+   [
+    "touches",
+    5.798,
+    6.148
+   ],
+   [
+    "the",
+    6.198,
+    6.273
+   ],
+   [
+    "thermostat.",
+    6.348,
+    6.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s500_003": {
+  "start": 7.185,
+  "end": 10.515,
+  "onsets": [],
+  "text": "But dad's at work, and he's cold, so he turns it up to ninety.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    7.223,
+    7.323
+   ],
+   [
+    "dad's",
+    7.398,
+    7.723
+   ],
+   [
+    "at",
+    7.773,
+    7.873
+   ],
+   [
+    "work,",
+    7.948,
+    8.248
+   ],
+   [
+    "and",
+    8.298,
+    8.373
+   ],
+   [
+    "he's",
+    8.398,
+    8.548
+   ],
+   [
+    "cold,",
+    8.623,
+    9.048
+   ],
+   [
+    "so",
+    9.123,
+    9.223
+   ],
+   [
+    "he",
+    9.248,
+    9.323
+   ],
+   [
+    "turns",
+    9.373,
+    9.648
+   ],
+   [
+    "it",
+    9.673,
+    9.723
+   ],
+   [
+    "up",
+    9.748,
+    9.873
+   ],
+   [
+    "to",
+    9.923,
+    9.998
+   ],
+   [
+    "ninety.",
+    10.048,
+    10.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s500_004": {
+  "start": 10.515,
+  "end": 13.405,
+  "onsets": [],
+  "text": "Then he gets under a blanket and falls asleep.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    10.898,
+    11.023
+   ],
+   [
+    "he",
+    11.048,
+    11.123
+   ],
+   [
+    "gets",
+    11.173,
+    11.373
+   ],
+   [
+    "under",
+    11.398,
+    11.548
+   ],
+   [
+    "a",
+    11.573,
+    11.598
+   ],
+   [
+    "blanket",
+    11.648,
+    12.098
+   ],
+   [
+    "and",
+    12.148,
+    12.223
+   ],
+   [
+    "falls",
+    12.298,
+    12.523
+   ],
+   [
+    "asleep.",
+    12.573,
+    12.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s500_005": {
+  "start": 13.405,
+  "end": 16.945,
+  "onsets": [],
+  "text": "The candles bend over, and the chocolate bunny turns into a puddle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.686,
+    13.736
+   ],
+   [
+    "candles",
+    13.786,
+    14.211
+   ],
+   [
+    "bend",
+    14.286,
+    14.511
+   ],
+   [
+    "over,",
+    14.536,
+    14.811
+   ],
+   [
+    "and",
+    14.861,
+    14.936
+   ],
+   [
+    "the",
+    14.961,
+    15.011
+   ],
+   [
+    "chocolate",
+    15.061,
+    15.536
+   ],
+   [
+    "bunny",
+    15.586,
+    15.86
+   ],
+   [
+    "turns",
+    15.936,
+    16.261
+   ],
+   [
+    "into",
+    16.286,
+    16.486
+   ],
+   [
+    "a",
+    16.536,
+    16.561
+   ],
+   [
+    "puddle.",
+    16.611,
+    16.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s500_006": {
+  "start": 16.945,
+  "end": 20.055,
+  "onsets": [],
+  "text": "Across town, his dad stops in the middle of a meeting.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Across",
+    17.361,
+    17.661
+   ],
+   [
+    "town,",
+    17.736,
+    18.086
+   ],
+   [
+    "his",
+    18.136,
+    18.261
+   ],
+   [
+    "dad",
+    18.336,
+    18.636
+   ],
+   [
+    "stops",
+    18.711,
+    19.086
+   ],
+   [
+    "in",
+    19.111,
+    19.211
+   ],
+   [
+    "the",
+    19.211,
+    19.261
+   ],
+   [
+    "middle",
+    19.311,
+    19.511
+   ],
+   [
+    "of",
+    19.561,
+    19.611
+   ],
+   [
+    "a",
+    19.611,
+    19.711
+   ],
+   [
+    "meeting.",
+    19.711,
+    20.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s500_007": {
+  "start": 20.055,
+  "end": 22.615,
+  "onsets": [],
+  "text": "He sniffs the air. Somebody touched it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.336,
+    20.411
+   ],
+   [
+    "sniffs",
+    20.486,
+    20.786
+   ],
+   [
+    "the",
+    20.836,
+    20.936
+   ],
+   [
+    "air.",
+    21.011,
+    21.27
+   ],
+   [
+    "Somebody",
+    21.636,
+    22.011
+   ],
+   [
+    "touched",
+    22.061,
+    22.336
+   ],
+   [
+    "it.",
+    22.386,
+    22.436
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s500_008": {
+  "start": 22.615,
+  "end": 25.775,
+  "onsets": [],
+  "text": "He drives home, and the guy spends the night on the porch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.861,
+    22.936
+   ],
+   [
+    "drives",
+    22.986,
+    23.386
+   ],
+   [
+    "home,",
+    23.436,
+    23.761
+   ],
+   [
+    "and",
+    23.811,
+    23.886
+   ],
+   [
+    "the",
+    23.911,
+    23.961
+   ],
+   [
+    "guy",
+    24.011,
+    24.286
+   ],
+   [
+    "spends",
+    24.336,
+    24.611
+   ],
+   [
+    "the",
+    24.661,
+    24.711
+   ],
+   [
+    "night",
+    24.761,
+    24.986
+   ],
+   [
+    "on",
+    25.036,
+    25.136
+   ],
+   [
+    "the",
+    25.136,
+    25.186
+   ],
+   [
+    "porch.",
+    25.236,
+    25.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s500_009": {
+  "start": 25.775,
+  "end": 29.71,
+  "onsets": [],
+  "text": "There's a padlock on the thermostat, and the dog sleeps under it on guard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    26.086,
+    26.236
+   ],
+   [
+    "a",
+    26.236,
+    26.336
+   ],
+   [
+    "padlock",
+    26.336,
+    26.861
+   ],
+   [
+    "on",
+    26.911,
+    27.011
+   ],
+   [
+    "the",
+    27.011,
+    27.086
+   ],
+   [
+    "thermostat,",
+    27.161,
+    27.736
+   ],
+   [
+    "and",
+    27.786,
+    27.861
+   ],
+   [
+    "the",
+    27.886,
+    27.936
+   ],
+   [
+    "dog",
+    28.011,
+    28.336
+   ],
+   [
+    "sleeps",
+    28.411,
+    28.711
+   ],
+   [
+    "under",
+    28.761,
+    28.886
+   ],
+   [
+    "it",
+    28.936,
+    28.961
+   ],
+   [
+    "on",
+    29.061,
+    29.161
+   ],
+   [
+    "guard.",
+    29.211,
+    29.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
