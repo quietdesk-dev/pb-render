@@ -1,0 +1,657 @@
+{
+ "s566_001": {
+  "start": 0.0,
+  "end": 3.715,
+  "onsets": [],
+  "text": "This girl talked into a fan and had to be cut free. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.49
+   ],
+   [
+    "talked",
+    0.551,
+    0.826
+   ],
+   [
+    "into",
+    0.851,
+    1.051
+   ],
+   [
+    "a",
+    1.051,
+    1.226
+   ],
+   [
+    "fan",
+    1.226,
+    1.526
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "had",
+    1.701,
+    1.851
+   ],
+   [
+    "to",
+    1.851,
+    1.876
+   ],
+   [
+    "be",
+    1.926,
+    2.001
+   ],
+   [
+    "cut",
+    2.051,
+    2.251
+   ],
+   [
+    "free.",
+    2.326,
+    2.65
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s566_002": {
+  "start": 3.715,
+  "end": 7.205,
+  "onsets": [],
+  "text": "It makes her sound like a robot, so she does it all afternoon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    4.051,
+    4.126
+   ],
+   [
+    "makes",
+    4.176,
+    4.376
+   ],
+   [
+    "her",
+    4.401,
+    4.501
+   ],
+   [
+    "sound",
+    4.576,
+    4.901
+   ],
+   [
+    "like",
+    4.926,
+    5.076
+   ],
+   [
+    "a",
+    5.101,
+    5.151
+   ],
+   [
+    "robot,",
+    5.226,
+    5.701
+   ],
+   [
+    "so",
+    5.776,
+    5.876
+   ],
+   [
+    "she",
+    5.926,
+    6.001
+   ],
+   [
+    "does",
+    6.051,
+    6.201
+   ],
+   [
+    "it",
+    6.226,
+    6.276
+   ],
+   [
+    "all",
+    6.326,
+    6.526
+   ],
+   [
+    "afternoon.",
+    6.576,
+    7.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s566_003": {
+  "start": 7.205,
+  "end": 9.865,
+  "onsets": [],
+  "text": "Then she goes around and tries it from the back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.601,
+    7.776
+   ],
+   [
+    "she",
+    7.826,
+    7.901
+   ],
+   [
+    "goes",
+    7.951,
+    8.201
+   ],
+   [
+    "around",
+    8.251,
+    8.601
+   ],
+   [
+    "and",
+    8.626,
+    8.701
+   ],
+   [
+    "tries",
+    8.751,
+    9.026
+   ],
+   [
+    "it",
+    9.051,
+    9.101
+   ],
+   [
+    "from",
+    9.151,
+    9.301
+   ],
+   [
+    "the",
+    9.301,
+    9.351
+   ],
+   [
+    "back.",
+    9.401,
+    9.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s566_004": {
+  "start": 9.865,
+  "end": 13.365,
+  "onsets": [],
+  "text": "The back of a fan pulls air in, and her hair goes with it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.126,
+    10.176
+   ],
+   [
+    "back",
+    10.226,
+    10.426
+   ],
+   [
+    "of",
+    10.476,
+    10.526
+   ],
+   [
+    "a",
+    10.526,
+    10.651
+   ],
+   [
+    "fan",
+    10.651,
+    10.901
+   ],
+   [
+    "pulls",
+    10.951,
+    11.251
+   ],
+   [
+    "air",
+    11.326,
+    11.526
+   ],
+   [
+    "in,",
+    11.576,
+    11.776
+   ],
+   [
+    "and",
+    11.826,
+    11.901
+   ],
+   [
+    "her",
+    11.926,
+    12.001
+   ],
+   [
+    "hair",
+    12.051,
+    12.276
+   ],
+   [
+    "goes",
+    12.326,
+    12.576
+   ],
+   [
+    "with",
+    12.626,
+    12.776
+   ],
+   [
+    "it.",
+    12.826,
+    12.876
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s566_005": {
+  "start": 13.365,
+  "end": 16.235,
+  "onsets": [],
+  "text": "It winds up fast, and her head stops at the metal.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    13.647,
+    13.747
+   ],
+   [
+    "winds",
+    13.822,
+    14.147
+   ],
+   [
+    "up",
+    14.172,
+    14.322
+   ],
+   [
+    "fast,",
+    14.397,
+    14.747
+   ],
+   [
+    "and",
+    14.797,
+    14.872
+   ],
+   [
+    "her",
+    14.897,
+    14.972
+   ],
+   [
+    "head",
+    15.022,
+    15.247
+   ],
+   [
+    "stops",
+    15.297,
+    15.647
+   ],
+   [
+    "at",
+    15.672,
+    15.722
+   ],
+   [
+    "the",
+    15.747,
+    15.797
+   ],
+   [
+    "metal.",
+    15.847,
+    16.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s566_006": {
+  "start": 16.235,
+  "end": 18.295,
+  "onsets": [],
+  "text": "Her brother pulls the plug out of the wall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    16.547,
+    16.622
+   ],
+   [
+    "brother",
+    16.672,
+    16.897
+   ],
+   [
+    "pulls",
+    16.972,
+    17.247
+   ],
+   [
+    "the",
+    17.297,
+    17.347
+   ],
+   [
+    "plug",
+    17.397,
+    17.622
+   ],
+   [
+    "out",
+    17.672,
+    17.722
+   ],
+   [
+    "of",
+    17.772,
+    17.797
+   ],
+   [
+    "the",
+    17.822,
+    17.897
+   ],
+   [
+    "wall.",
+    17.972,
+    18.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s566_007": {
+  "start": 18.295,
+  "end": 20.735,
+  "onsets": [],
+  "text": "They try to turn it backward, but it's wrapped tight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    18.547,
+    18.622
+   ],
+   [
+    "try",
+    18.672,
+    18.847
+   ],
+   [
+    "to",
+    18.872,
+    18.922
+   ],
+   [
+    "turn",
+    18.972,
+    19.147
+   ],
+   [
+    "it",
+    19.172,
+    19.222
+   ],
+   [
+    "backward,",
+    19.272,
+    19.722
+   ],
+   [
+    "but",
+    19.772,
+    19.872
+   ],
+   [
+    "it's",
+    19.897,
+    20.047
+   ],
+   [
+    "wrapped",
+    20.122,
+    20.33
+   ],
+   [
+    "tight.",
+    20.472,
+    20.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s566_008": {
+  "start": 20.735,
+  "end": 23.475,
+  "onsets": [],
+  "text": "Then her mom comes in with the big scissors.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    21.197,
+    21.297
+   ],
+   [
+    "her",
+    21.322,
+    21.422
+   ],
+   [
+    "mom",
+    21.472,
+    21.822
+   ],
+   [
+    "comes",
+    21.872,
+    22.147
+   ],
+   [
+    "in",
+    22.222,
+    22.347
+   ],
+   [
+    "with",
+    22.397,
+    22.522
+   ],
+   [
+    "the",
+    22.522,
+    22.572
+   ],
+   [
+    "big",
+    22.622,
+    22.797
+   ],
+   [
+    "scissors.",
+    22.872,
+    23.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s566_009": {
+  "start": 23.475,
+  "end": 27.86,
+  "onsets": [],
+  "text": "All summer, the fan spins her ponytail around, and it keeps the flies away.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    23.772,
+    23.972
+   ],
+   [
+    "summer,",
+    24.047,
+    24.397
+   ],
+   [
+    "the",
+    24.497,
+    24.547
+   ],
+   [
+    "fan",
+    24.622,
+    24.872
+   ],
+   [
+    "spins",
+    24.947,
+    25.247
+   ],
+   [
+    "her",
+    25.272,
+    25.347
+   ],
+   [
+    "ponytail",
+    25.397,
+    25.972
+   ],
+   [
+    "around,",
+    26.022,
+    26.397
+   ],
+   [
+    "and",
+    26.447,
+    26.522
+   ],
+   [
+    "it",
+    26.547,
+    26.597
+   ],
+   [
+    "keeps",
+    26.647,
+    26.922
+   ],
+   [
+    "the",
+    26.947,
+    26.997
+   ],
+   [
+    "flies",
+    27.072,
+    27.372
+   ],
+   [
+    "away.",
+    27.422,
+    27.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
