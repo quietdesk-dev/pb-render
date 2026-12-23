@@ -1,0 +1,88 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.075,
+   0.725,
+   1.2
+  ],
+  "look": [
+   0,
+   0.6,
+   -1.3
+  ],
+  "fov": 47
+ },
+ "focus": 1.7106285394556,
+ "points": {
+  "seatHip": [
+   766,
+   2156.8,
+   0.8859
+  ],
+  "seatHead": [
+   765.4,
+   1303.3,
+   0.8844
+  ],
+  "seatLHip": [
+   294.6,
+   2153,
+   0.8864
+  ],
+  "seatLHead": [
+   287.9,
+   1303.2,
+   0.8849
+  ],
+  "seatRHip": [
+   1241.4,
+   2160.6,
+   0.8854
+  ],
+  "seatRHead": [
+   1247,
+   1303.4,
+   0.8839
+  ],
+  "standFeet": [
+   727.6,
+   3008.8,
+   0.8561
+  ],
+  "standChest": [
+   725.9,
+   1640.9,
+   0.853
+  ],
+  "standHead": [
+   725.1,
+   1065,
+   0.8518
+  ],
+  "floor": [
+   727.6,
+   3008.8,
+   0.8561
+  ]
+ },
+ "ppm": {
+  "seatHip": 1927.3,
+  "seatHead": 1978.6,
+  "seatLHip": 1919,
+  "seatLHead": 1969.9,
+  "seatRHip": 1935.7,
+  "seatRHead": 1987.4,
+  "standFeet": 2416.7,
+  "standChest": 2522,
+  "standHead": 2567,
+  "floor": 2416.7
+ },
+ "quads": {},
+ "notes": "WOODS closer: sitting on a fallen log (seatHip, two people seatLHip + seatRHip; legs in view) or standing before it (standFeet)"
+}

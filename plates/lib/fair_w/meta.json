@@ -1,0 +1,82 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   0.95,
+   2.3
+  ],
+  "look": [
+   0,
+   1.2,
+   -3
+  ],
+  "fov": 56
+ },
+ "focus": 2.53229145242012,
+ "points": {
+  "standFeet": [
+   693.7,
+   2615.4,
+   0.919
+  ],
+  "standChest": [
+   694.9,
+   1976.7,
+   0.9199
+  ],
+  "standHead": [
+   695.5,
+   1719.7,
+   0.9203
+  ],
+  "backFeet": [
+   853.8,
+   2133.7,
+   0.9564
+  ],
+  "backChest": [
+   853.5,
+   1789.8,
+   0.9567
+  ],
+  "backHead": [
+   853.4,
+   1650.4,
+   0.9568
+  ],
+  "wheel": [
+   737.5,
+   996.3,
+   0.9821
+  ],
+  "popcorn": [
+   247.5,
+   1672.7,
+   0.9487
+  ],
+  "floor": [
+   693.7,
+   2615.4,
+   0.919
+  ]
+ },
+ "ppm": {
+  "standFeet": 1101.9,
+  "standChest": 1078.2,
+  "standHead": 1068.8,
+  "backFeet": 595.5,
+  "backChest": 588.5,
+  "backHead": 585.7,
+  "wheel": 244.8,
+  "popcorn": 693.1,
+  "floor": 1101.9
+ },
+ "quads": {},
+ "notes": "FAIR wide (day): a person on the path (standFeet), the ferris wheel, striped tents, POPCORN cart left, prize booth right, flags + lights"
+}
