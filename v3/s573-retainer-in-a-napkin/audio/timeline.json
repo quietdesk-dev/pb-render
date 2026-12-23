@@ -1,0 +1,622 @@
+{
+ "s573_001": {
+  "start": 0.0,
+  "end": 3.525,
+  "onsets": [],
+  "text": "This girl finished her lunch and ended up in a dumpster. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "finished",
+    0.551,
+    0.801
+   ],
+   [
+    "her",
+    0.826,
+    0.926
+   ],
+   [
+    "lunch",
+    0.976,
+    1.301
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "ended",
+    1.451,
+    1.701
+   ],
+   [
+    "up",
+    1.726,
+    1.876
+   ],
+   [
+    "in",
+    1.901,
+    1.951
+   ],
+   [
+    "a",
+    1.976,
+    2.026
+   ],
+   [
+    "dumpster.",
+    2.101,
+    2.54
+   ],
+   [
+    "Here's",
+    2.826,
+    3.076
+   ],
+   [
+    "why.",
+    3.151,
+    3.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s573_002": {
+  "start": 3.525,
+  "end": 6.545,
+  "onsets": [],
+  "text": "She wraps her retainer in a napkin and puts it on her tray.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    3.901,
+    3.976
+   ],
+   [
+    "wraps",
+    4.026,
+    4.276
+   ],
+   [
+    "her",
+    4.301,
+    4.376
+   ],
+   [
+    "retainer",
+    4.426,
+    4.876
+   ],
+   [
+    "in",
+    4.901,
+    4.951
+   ],
+   [
+    "a",
+    4.976,
+    5.001
+   ],
+   [
+    "napkin",
+    5.051,
+    5.476
+   ],
+   [
+    "and",
+    5.501,
+    5.576
+   ],
+   [
+    "puts",
+    5.626,
+    5.801
+   ],
+   [
+    "it",
+    5.826,
+    5.876
+   ],
+   [
+    "on",
+    5.901,
+    6.001
+   ],
+   [
+    "her",
+    6.026,
+    6.101
+   ],
+   [
+    "tray.",
+    6.176,
+    6.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s573_003": {
+  "start": 6.545,
+  "end": 8.265,
+  "onsets": [],
+  "text": "Then she dumps the tray.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    6.926,
+    7.101
+   ],
+   [
+    "she",
+    7.176,
+    7.276
+   ],
+   [
+    "dumps",
+    7.351,
+    7.626
+   ],
+   [
+    "the",
+    7.676,
+    7.726
+   ],
+   [
+    "tray.",
+    7.801,
+    8.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s573_004": {
+  "start": 8.265,
+  "end": 11.285,
+  "onsets": [],
+  "text": "It hits her in the middle of math class, and she runs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    8.551,
+    8.601
+   ],
+   [
+    "hits",
+    8.651,
+    8.851
+   ],
+   [
+    "her",
+    8.876,
+    8.976
+   ],
+   [
+    "in",
+    9.076,
+    9.151
+   ],
+   [
+    "the",
+    9.151,
+    9.201
+   ],
+   [
+    "middle",
+    9.251,
+    9.451
+   ],
+   [
+    "of",
+    9.476,
+    9.551
+   ],
+   [
+    "math",
+    9.601,
+    9.851
+   ],
+   [
+    "class,",
+    9.901,
+    10.251
+   ],
+   [
+    "and",
+    10.301,
+    10.376
+   ],
+   [
+    "she",
+    10.426,
+    10.501
+   ],
+   [
+    "runs.",
+    10.551,
+    10.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s573_005": {
+  "start": 11.285,
+  "end": 14.875,
+  "onsets": [],
+  "text": "By now, the bag's in the dumpster, with four hundred other lunches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    11.326,
+    11.476
+   ],
+   [
+    "now,",
+    11.526,
+    11.826
+   ],
+   [
+    "the",
+    11.876,
+    11.926
+   ],
+   [
+    "bag's",
+    12.001,
+    12.351
+   ],
+   [
+    "in",
+    12.376,
+    12.476
+   ],
+   [
+    "the",
+    12.476,
+    12.526
+   ],
+   [
+    "dumpster,",
+    12.576,
+    13.001
+   ],
+   [
+    "with",
+    13.051,
+    13.176
+   ],
+   [
+    "four",
+    13.251,
+    13.476
+   ],
+   [
+    "hundred",
+    13.526,
+    13.776
+   ],
+   [
+    "other",
+    13.801,
+    14.001
+   ],
+   [
+    "lunches.",
+    14.051,
+    14.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s573_006": {
+  "start": 14.875,
+  "end": 17.545,
+  "onsets": [],
+  "text": "She climbs in to look for it, and the truck comes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    15.208,
+    15.283
+   ],
+   [
+    "climbs",
+    15.333,
+    15.683
+   ],
+   [
+    "in",
+    15.733,
+    15.833
+   ],
+   [
+    "to",
+    15.883,
+    15.958
+   ],
+   [
+    "look",
+    16.008,
+    16.158
+   ],
+   [
+    "for",
+    16.208,
+    16.358
+   ],
+   [
+    "it,",
+    16.408,
+    16.483
+   ],
+   [
+    "and",
+    16.533,
+    16.608
+   ],
+   [
+    "the",
+    16.633,
+    16.683
+   ],
+   [
+    "truck",
+    16.733,
+    16.89
+   ],
+   [
+    "comes.",
+    17.008,
+    17.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s573_007": {
+  "start": 17.545,
+  "end": 20.425,
+  "onsets": [],
+  "text": "At the dump, a man hands her a rake and a helmet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    17.883,
+    17.958
+   ],
+   [
+    "the",
+    18.008,
+    18.083
+   ],
+   [
+    "dump,",
+    18.158,
+    18.49
+   ],
+   [
+    "a",
+    18.608,
+    18.658
+   ],
+   [
+    "man",
+    18.708,
+    18.958
+   ],
+   [
+    "hands",
+    19.008,
+    19.258
+   ],
+   [
+    "her",
+    19.283,
+    19.383
+   ],
+   [
+    "a",
+    19.433,
+    19.483
+   ],
+   [
+    "rake",
+    19.558,
+    19.833
+   ],
+   [
+    "and",
+    19.883,
+    19.958
+   ],
+   [
+    "a",
+    19.983,
+    20.008
+   ],
+   [
+    "helmet.",
+    20.058,
+    20.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s573_008": {
+  "start": 20.425,
+  "end": 24.305,
+  "onsets": [],
+  "text": "She digs through half-eaten sandwiches until the sun goes down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    20.833,
+    20.908
+   ],
+   [
+    "digs",
+    20.983,
+    21.233
+   ],
+   [
+    "through",
+    21.283,
+    21.483
+   ],
+   [
+    "half-eaten",
+    21.558,
+    22.083
+   ],
+   [
+    "sandwiches",
+    22.158,
+    22.733
+   ],
+   [
+    "until",
+    22.783,
+    22.958
+   ],
+   [
+    "the",
+    22.983,
+    23.058
+   ],
+   [
+    "sun",
+    23.133,
+    23.358
+   ],
+   [
+    "goes",
+    23.408,
+    23.633
+   ],
+   [
+    "down.",
+    23.683,
+    24.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s573_009": {
+  "start": 24.305,
+  "end": 27.11,
+  "onsets": [],
+  "text": "She finds six retainers, and the third one fits.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    24.408,
+    24.483
+   ],
+   [
+    "finds",
+    24.533,
+    24.808
+   ],
+   [
+    "six",
+    24.883,
+    25.108
+   ],
+   [
+    "retainers,",
+    25.158,
+    25.733
+   ],
+   [
+    "and",
+    25.783,
+    25.858
+   ],
+   [
+    "the",
+    25.883,
+    25.933
+   ],
+   [
+    "third",
+    26.008,
+    26.308
+   ],
+   [
+    "one",
+    26.358,
+    26.533
+   ],
+   [
+    "fits.",
+    26.608,
+    26.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

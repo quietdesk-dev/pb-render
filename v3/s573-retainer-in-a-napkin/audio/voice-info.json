@@ -1,0 +1,18 @@
+{
+ "stub": "s573-retainer-in-a-napkin",
+ "mode": "b300",
+ "phonemes": 510,
+ "batches": [
+  [
+   285,
+   224
+  ]
+ ],
+ "take_s": 27.356,
+ "words": 97,
+ "words_per_s": 3.55,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.794,
+ "problems": []
+}
