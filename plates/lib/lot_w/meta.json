@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   0.975,
+   2.3
+  ],
+  "look": [
+   0,
+   0.75,
+   -2.5
+  ],
+  "fov": 54
+ },
+ "focus": 2.5358677015964375,
+ "points": {
+  "standFeet": [
+   703.8,
+   2389.8,
+   0.9219
+  ],
+  "standChest": [
+   702.7,
+   1756.3,
+   0.9211
+  ],
+  "standHead": [
+   702.2,
+   1493.5,
+   0.9207
+  ],
+  "backFeet": [
+   894.1,
+   1943.4,
+   0.9543
+  ],
+  "backChest": [
+   894.6,
+   1570.1,
+   0.954
+  ],
+  "backHead": [
+   894.8,
+   1416.2,
+   0.9539
+  ],
+  "store": [
+   876.3,
+   1378.4,
+   0.9822
+  ],
+  "floor": [
+   703.8,
+   2389.8,
+   0.9219
+  ]
+ },
+ "ppm": {
+  "standFeet": 1110.4,
+  "standChest": 1134.4,
+  "standHead": 1144.5,
+  "backFeet": 652.2,
+  "backChest": 660.4,
+  "backHead": 663.8,
+  "store": 258,
+  "floor": 1110.4
+ },
+ "quads": {},
+ "notes": "PARKING LOT wide (day): a person in the driving lane (standFeet) between rows of parked cars, a shopping cart, the store behind"
+}

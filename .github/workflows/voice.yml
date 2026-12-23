@@ -1,6 +1,6 @@
 name: voice
 # The locked Shorts voice (Kokoro am_michael 0.6 + am_puck 0.4, x1.15, one whole-script take = kv3.py) + exact word times, in the cloud.
-#   gh workflow run voice.yml -R yaruch-beep/pb-render -f stubs=s210-foo,s211-bar
+#   gh workflow run voice.yml -R quietdesk-dev/pb-render -f stubs=s210-foo,s211-bar
 # Input per stub: v3/<stub>/audio/lines.json (pushed). Output artifact voice-<tag>-<run id>: <stub>/audio/{_take.wav,*_N.wav,timeline.json,...}.
 # See shorts2d/CLOUD-VOICE.md. The repo's own v3/<stub>/audio is never changed (work happens in out/).
 on:

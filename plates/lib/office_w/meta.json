@@ -1,0 +1,88 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.15,
+   0.9,
+   2.1
+  ],
+  "look": [
+   -0.015,
+   0.575,
+   -1.5
+  ],
+  "fov": 54
+ },
+ "focus": 2.126617031813674,
+ "points": {
+  "standFeet": [
+   744.8,
+   2332,
+   0.9106
+  ],
+  "standChest": [
+   743.2,
+   1609.1,
+   0.9084
+  ],
+  "standHead": [
+   742.6,
+   1303.7,
+   0.9075
+  ],
+  "backFeet": [
+   843.4,
+   1863,
+   0.9473
+  ],
+  "backChest": [
+   843.9,
+   1433.3,
+   0.9466
+  ],
+  "backHead": [
+   844.1,
+   1254.2,
+   0.9463
+  ],
+  "floor": [
+   744.8,
+   2332,
+   0.9106
+  ],
+  "clock": [
+   852,
+   992.1,
+   0.9585
+  ],
+  "clockR": [
+   911.2,
+   991.9,
+   0.9585
+  ],
+  "window": [
+   1329.7,
+   1170.3,
+   0.9587
+  ]
+ },
+ "ppm": {
+  "standFeet": 1279.7,
+  "standChest": 1342.5,
+  "standHead": 1369.6,
+  "backFeet": 755,
+  "backChest": 776.4,
+  "backHead": 785.3,
+  "floor": 1279.7,
+  "clock": 608.9,
+  "clockR": 609.5,
+  "window": 603.7
+ },
+ "quads": {},
+ "notes": "OFFICE wide: a person in the aisle between the cubicles (standFeet), monitors + red chairs at both sides, city windows behind"
+}

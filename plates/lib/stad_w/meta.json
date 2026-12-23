@@ -1,0 +1,82 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.2,
+   0.85,
+   2.2
+  ],
+  "look": [
+   0,
+   1.25,
+   -4.5
+  ],
+  "fov": 54
+ },
+ "focus": 2.4212600025606505,
+ "points": {
+  "standFeet": [
+   655.7,
+   2632.7,
+   0.9153
+  ],
+  "standChest": [
+   657.9,
+   1935.2,
+   0.9165
+  ],
+  "standHead": [
+   658.8,
+   1655.9,
+   0.917
+  ],
+  "backFeet": [
+   531.1,
+   2125.4,
+   0.9574
+  ],
+  "backChest": [
+   533.2,
+   1774.6,
+   0.9578
+  ],
+  "backHead": [
+   534,
+   1632.7,
+   0.9579
+  ],
+  "goal": [
+   853.8,
+   1517.3,
+   0.9861
+  ],
+  "score": [
+   866.7,
+   905,
+   0.991
+  ],
+  "floor": [
+   655.7,
+   2632.7,
+   0.9153
+  ]
+ },
+ "ppm": {
+  "standFeet": 1200.3,
+  "standChest": 1166.5,
+  "standHead": 1153.1,
+  "backFeet": 606.8,
+  "backChest": 598,
+  "backHead": 594.5,
+  "goal": 201.6,
+  "score": 130.4,
+  "floor": 1200.3
+ },
+ "quads": {},
+ "notes": "STADIUM FIELD wide (day): a player on the grass (standFeet), field lines, the yellow goal post, full stands of colored seats + scoreboard behind"
+}

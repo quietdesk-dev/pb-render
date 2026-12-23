@@ -1,0 +1,101 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "counter"
+ ],
+ "cam": {
+  "pos": [
+   0.025,
+   0.775,
+   1.25
+  ],
+  "look": [
+   -0.025,
+   0.65,
+   -0.8
+  ],
+  "fov": 46
+ },
+ "focus": 1.629992331270304,
+ "points": {
+  "standFeet": [
+   860.1,
+   2811.4,
+   0.8805
+  ],
+  "standChest": [
+   861.1,
+   1649.2,
+   0.878
+  ],
+  "standHead": [
+   861.6,
+   1159.8,
+   0.8769
+  ],
+  "rightFeet": [
+   1472.5,
+   2818.3,
+   0.88
+  ],
+  "rightChest": [
+   1486.8,
+   1651.1,
+   0.8774
+  ],
+  "rightHead": [
+   1492.8,
+   1159.4,
+   0.8763
+  ],
+  "counterTop": [
+   824.7,
+   2078.1,
+   0.8425
+  ],
+  "belt": [
+   224.9,
+   2061.3,
+   0.8432
+  ],
+  "reader": [
+   1561.5,
+   2098,
+   0.8249
+  ],
+  "register": [
+   1491.5,
+   1566.6,
+   0.8434
+  ],
+  "window": [
+   440.2,
+   1119.8,
+   0.9337
+  ],
+  "floor": [
+   839.7,
+   2811.1,
+   0.8806
+  ]
+ },
+ "ppm": {
+  "standFeet": 2053.7,
+  "standChest": 2144.3,
+  "standHead": 2183.1,
+  "rightFeet": 2063,
+  "rightChest": 2154.5,
+  "rightHead": 2193.5,
+  "counterTop": 2775,
+  "belt": 2764.1,
+  "reader": 3101.7,
+  "register": 2784.2,
+  "window": 1159.8,
+  "floor": 2053.3
+ },
+ "quads": {},
+ "notes": "store CHECKOUT: the cashier (or the hero) standing behind the counter (standFeet, layer counter hides the legs): belt with groceries, register, card reader; shop window + candy rack behind"
+}

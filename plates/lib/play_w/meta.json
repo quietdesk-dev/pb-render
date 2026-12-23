@@ -1,0 +1,88 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.15,
+   0.95,
+   2.4
+  ],
+  "look": [
+   -0.05,
+   0.8,
+   -2.25
+  ],
+  "fov": 54
+ },
+ "focus": 2.5782746168707473,
+ "points": {
+  "standFeet": [
+   742.3,
+   2368.6,
+   0.9245
+  ],
+  "standChest": [
+   741.8,
+   1754.3,
+   0.9239
+  ],
+  "standHead": [
+   741.6,
+   1500.7,
+   0.9237
+  ],
+  "backFeet": [
+   715.2,
+   2031.1,
+   0.9496
+  ],
+  "backChest": [
+   714.7,
+   1619.5,
+   0.9494
+  ],
+  "backHead": [
+   714.5,
+   1450.1,
+   0.9493
+  ],
+  "slideTop": [
+   1248.8,
+   1500,
+   0.9576
+  ],
+  "slideEnd": [
+   1395.1,
+   2038.6,
+   0.9378
+  ],
+  "swing": [
+   397.3,
+   1784,
+   0.9555
+  ],
+  "floor": [
+   769.1,
+   2369,
+   0.9244
+  ]
+ },
+ "ppm": {
+  "standFeet": 1074,
+  "standChest": 1089.4,
+  "standHead": 1095.8,
+  "backFeet": 718.4,
+  "backChest": 725.2,
+  "backHead": 728,
+  "slideTop": 607.5,
+  "slideEnd": 886.2,
+  "swing": 636.6,
+  "floor": 1074.4
+ },
+ "quads": {},
+ "notes": "PLAYGROUND wide: a person on the soft ground (standFeet), the swing set left, the red-roof slide tower right, trees + the school behind"
+}

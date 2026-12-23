@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.075,
+   0.95,
+   2.3
+  ],
+  "look": [
+   -0.35,
+   0.875,
+   -3
+  ],
+  "fov": 54
+ },
+ "focus": 2.5343884864006148,
+ "points": {
+  "standFeet": [
+   782.6,
+   2464.3,
+   0.9211
+  ],
+  "standChest": [
+   782.5,
+   1821.6,
+   0.9209
+  ],
+  "standHead": [
+   782.5,
+   1557.7,
+   0.9208
+  ],
+  "laneFeet": [
+   74.3,
+   2087.4,
+   0.9492
+  ],
+  "laneChest": [
+   72.8,
+   1672,
+   0.9491
+  ],
+  "laneHead": [
+   72.1,
+   1501.7,
+   0.949
+  ],
+  "sign": [
+   882.8,
+   754.4,
+   0.9796
+  ],
+  "floor": [
+   782.6,
+   2464.3,
+   0.9211
+  ]
+ },
+ "ppm": {
+  "standFeet": 1120.5,
+  "standChest": 1127.8,
+  "standHead": 1130.8,
+  "laneFeet": 723.6,
+  "laneChest": 726.6,
+  "laneHead": 727.8,
+  "sign": 294.9,
+  "floor": 1120.5
+ },
+ "quads": {},
+ "notes": "HIGHWAY wide (day): a person on the shoulder (standFeet), cars in the lanes, guard rail, the green EXIT 12 sign, speed limit sign"
+}

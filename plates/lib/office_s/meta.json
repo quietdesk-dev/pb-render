@@ -1,0 +1,89 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "desk"
+ ],
+ "cam": {
+  "pos": [
+   0.06,
+   0.725,
+   1.55
+  ],
+  "look": [
+   0.05,
+   0.55,
+   -1
+  ],
+  "fov": 48
+ },
+ "focus": 1.8094819700676763,
+ "points": {
+  "seatHip": [
+   345.1,
+   2059.8,
+   0.891
+  ],
+  "seatHead": [
+   337.2,
+   1263.1,
+   0.8892
+  ],
+  "deskTop": [
+   1160.6,
+   1806.6,
+   0.8903
+  ],
+  "keyboard": [
+   1053.9,
+   1788.9,
+   0.8903
+  ],
+  "monitor": [
+   1492,
+   1527,
+   0.8915
+  ],
+  "mug": [
+   1237.8,
+   1769.7,
+   0.881
+  ],
+  "floor": [
+   696.8,
+   2738,
+   0.871
+  ],
+  "clock": [
+   776.9,
+   834.9,
+   0.9531
+  ],
+  "clockR": [
+   853.4,
+   834.9,
+   0.9531
+  ],
+  "window": [
+   1390.4,
+   1066.3,
+   0.9536
+  ]
+ },
+ "ppm": {
+  "seatHip": 1808.4,
+  "seatHead": 1872.2,
+  "deskTop": 1830.4,
+  "keyboard": 1831.5,
+  "monitor": 1822.2,
+  "mug": 1994.8,
+  "floor": 2123.2,
+  "clock": 785.1,
+  "clockR": 785.2,
+  "window": 773.6
+ },
+ "quads": {},
+ "notes": "OFFICE desk from the SIDE: the hero in profile facing right on the red chair (seatHip), hands on the keyboard, his glowing monitor at the right (layer desk)"
+}

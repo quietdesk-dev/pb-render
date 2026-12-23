@@ -1,0 +1,76 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.15,
+   0.875,
+   2.2
+  ],
+  "look": [
+   0,
+   0.75,
+   -2
+  ],
+  "fov": 54
+ },
+ "focus": 2.3707857347301546,
+ "points": {
+  "standFeet": [
+   731.6,
+   2395.9,
+   0.9163
+  ],
+  "standChest": [
+   731,
+   1715.1,
+   0.9157
+  ],
+  "standHead": [
+   730.8,
+   1434,
+   0.9154
+  ],
+  "backFeet": [
+   739.2,
+   1954.9,
+   0.952
+  ],
+  "backChest": [
+   738.9,
+   1562.2,
+   0.9518
+  ],
+  "backHead": [
+   738.8,
+   1400.7,
+   0.9517
+  ],
+  "tree": [
+   -84.5,
+   1477.3,
+   0.9317
+  ],
+  "floor": [
+   731.6,
+   2395.9,
+   0.9163
+  ]
+ },
+ "ppm": {
+  "standFeet": 1190.4,
+  "standChest": 1207.9,
+  "standHead": 1215.1,
+  "backFeet": 685.1,
+  "backChest": 690.9,
+  "backHead": 693.2,
+  "tree": 979.6,
+  "floor": 1190.4
+ },
+ "quads": {},
+ "notes": "WOODS wide (day): a person on the forest path (standFeet), big trunks at both sides, ferns, red mushrooms, light beams"
+}
