@@ -1,0 +1,687 @@
+{
+ "s351_001": {
+  "start": 0.0,
+  "end": 3.985,
+  "onsets": [],
+  "text": "This guy ate way too much sour candy and paid for it. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.551
+   ],
+   [
+    "ate",
+    0.601,
+    0.801
+   ],
+   [
+    "way",
+    0.851,
+    1.026
+   ],
+   [
+    "too",
+    1.101,
+    1.226
+   ],
+   [
+    "much",
+    1.251,
+    1.426
+   ],
+   [
+    "sour",
+    1.501,
+    1.8
+   ],
+   [
+    "candy",
+    1.851,
+    2.151
+   ],
+   [
+    "and",
+    2.201,
+    2.276
+   ],
+   [
+    "paid",
+    2.326,
+    2.576
+   ],
+   [
+    "for",
+    2.626,
+    2.801
+   ],
+   [
+    "it.",
+    2.851,
+    3.101
+   ],
+   [
+    "Here's",
+    3.201,
+    3.451
+   ],
+   [
+    "why.",
+    3.526,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s351_002": {
+  "start": 3.985,
+  "end": 8.195,
+  "onsets": [],
+  "text": "It's movie night, and he grabs a giant bag of sour candy all for himself.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.251,
+    4.401
+   ],
+   [
+    "movie",
+    4.451,
+    4.751
+   ],
+   [
+    "night,",
+    4.826,
+    5.051
+   ],
+   [
+    "and",
+    5.101,
+    5.176
+   ],
+   [
+    "he",
+    5.201,
+    5.276
+   ],
+   [
+    "grabs",
+    5.326,
+    5.651
+   ],
+   [
+    "a",
+    5.676,
+    5.701
+   ],
+   [
+    "giant",
+    5.776,
+    6.126
+   ],
+   [
+    "bag",
+    6.176,
+    6.426
+   ],
+   [
+    "of",
+    6.451,
+    6.526
+   ],
+   [
+    "sour",
+    6.601,
+    6.9
+   ],
+   [
+    "candy",
+    6.951,
+    7.226
+   ],
+   [
+    "all",
+    7.276,
+    7.451
+   ],
+   [
+    "for",
+    7.501,
+    7.601
+   ],
+   [
+    "himself.",
+    7.626,
+    8.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s351_003": {
+  "start": 8.195,
+  "end": 11.185,
+  "onsets": [],
+  "text": "He eats them by the handful, faster and faster.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.576,
+    8.676
+   ],
+   [
+    "eats",
+    8.726,
+    8.951
+   ],
+   [
+    "them",
+    9.001,
+    9.151
+   ],
+   [
+    "by",
+    9.201,
+    9.326
+   ],
+   [
+    "the",
+    9.351,
+    9.401
+   ],
+   [
+    "handful,",
+    9.476,
+    9.951
+   ],
+   [
+    "faster",
+    10.051,
+    10.501
+   ],
+   [
+    "and",
+    10.551,
+    10.626
+   ],
+   [
+    "faster.",
+    10.701,
+    11.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s351_004": {
+  "start": 11.185,
+  "end": 14.365,
+  "onsets": [],
+  "text": "His tongue starts to sting, and then it burns.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    11.576,
+    11.7
+   ],
+   [
+    "tongue",
+    11.776,
+    12.001
+   ],
+   [
+    "starts",
+    12.051,
+    12.351
+   ],
+   [
+    "to",
+    12.401,
+    12.476
+   ],
+   [
+    "sting,",
+    12.551,
+    12.96
+   ],
+   [
+    "and",
+    13.076,
+    13.151
+   ],
+   [
+    "then",
+    13.176,
+    13.276
+   ],
+   [
+    "it",
+    13.301,
+    13.376
+   ],
+   [
+    "burns.",
+    13.426,
+    13.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s351_005": {
+  "start": 14.365,
+  "end": 18.365,
+  "onsets": [],
+  "text": "The sour coating is acid, and it eats away the top layer of his tongue.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    14.625,
+    14.7
+   ],
+   [
+    "sour",
+    14.775,
+    15.06
+   ],
+   [
+    "coating",
+    15.125,
+    15.5
+   ],
+   [
+    "is",
+    15.55,
+    15.65
+   ],
+   [
+    "acid,",
+    15.75,
+    16.125
+   ],
+   [
+    "and",
+    16.175,
+    16.25
+   ],
+   [
+    "it",
+    16.275,
+    16.325
+   ],
+   [
+    "eats",
+    16.375,
+    16.575
+   ],
+   [
+    "away",
+    16.625,
+    16.875
+   ],
+   [
+    "the",
+    16.925,
+    16.975
+   ],
+   [
+    "top",
+    17.025,
+    17.3
+   ],
+   [
+    "layer",
+    17.35,
+    17.625
+   ],
+   [
+    "of",
+    17.65,
+    17.7
+   ],
+   [
+    "his",
+    17.725,
+    17.85
+   ],
+   [
+    "tongue.",
+    17.925,
+    18.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s351_006": {
+  "start": 18.365,
+  "end": 21.425,
+  "onsets": [],
+  "text": "The next morning, his tongue is raw, and it is peeling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.75,
+    18.8
+   ],
+   [
+    "next",
+    18.85,
+    19.1
+   ],
+   [
+    "morning,",
+    19.15,
+    19.5
+   ],
+   [
+    "his",
+    19.55,
+    19.675
+   ],
+   [
+    "tongue",
+    19.75,
+    20.0
+   ],
+   [
+    "is",
+    20.05,
+    20.15
+   ],
+   [
+    "raw,",
+    20.225,
+    20.55
+   ],
+   [
+    "and",
+    20.625,
+    20.7
+   ],
+   [
+    "it",
+    20.725,
+    20.775
+   ],
+   [
+    "is",
+    20.825,
+    20.925
+   ],
+   [
+    "peeling.",
+    21.0,
+    21.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s351_007": {
+  "start": 21.425,
+  "end": 24.515,
+  "onsets": [],
+  "text": "At the clinic, the doctor says it will heal in about a week.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    21.825,
+    21.9
+   ],
+   [
+    "the",
+    21.925,
+    21.975
+   ],
+   [
+    "clinic,",
+    22.025,
+    22.25
+   ],
+   [
+    "the",
+    22.325,
+    22.375
+   ],
+   [
+    "doctor",
+    22.425,
+    22.775
+   ],
+   [
+    "says",
+    22.85,
+    23.05
+   ],
+   [
+    "it",
+    23.1,
+    23.15
+   ],
+   [
+    "will",
+    23.175,
+    23.3
+   ],
+   [
+    "heal",
+    23.375,
+    23.65
+   ],
+   [
+    "in",
+    23.725,
+    23.85
+   ],
+   [
+    "about",
+    23.9,
+    24.1
+   ],
+   [
+    "a",
+    24.125,
+    24.175
+   ],
+   [
+    "week.",
+    24.25,
+    24.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s351_008": {
+  "start": 24.515,
+  "end": 27.115,
+  "onsets": [],
+  "text": "For days, all he can eat is ice cream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    24.875,
+    24.975
+   ],
+   [
+    "days,",
+    25.025,
+    25.475
+   ],
+   [
+    "all",
+    25.575,
+    25.75
+   ],
+   [
+    "he",
+    25.775,
+    25.85
+   ],
+   [
+    "can",
+    25.9,
+    26.0
+   ],
+   [
+    "eat",
+    26.075,
+    26.275
+   ],
+   [
+    "is",
+    26.325,
+    26.425
+   ],
+   [
+    "ice",
+    26.5,
+    26.72
+   ],
+   [
+    "cream.",
+    26.775,
+    27.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s351_009": {
+  "start": 27.115,
+  "end": 30.96,
+  "onsets": [],
+  "text": "His little sister finishes the bag in front of him, one piece at a time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    27.525,
+    27.65
+   ],
+   [
+    "little",
+    27.7,
+    27.875
+   ],
+   [
+    "sister",
+    27.95,
+    28.225
+   ],
+   [
+    "finishes",
+    28.3,
+    28.65
+   ],
+   [
+    "the",
+    28.7,
+    28.75
+   ],
+   [
+    "bag",
+    28.8,
+    29.075
+   ],
+   [
+    "in",
+    29.1,
+    29.175
+   ],
+   [
+    "front",
+    29.225,
+    29.4
+   ],
+   [
+    "of",
+    29.425,
+    29.475
+   ],
+   [
+    "him,",
+    29.5,
+    29.725
+   ],
+   [
+    "one",
+    29.825,
+    30.0
+   ],
+   [
+    "piece",
+    30.05,
+    30.3
+   ],
+   [
+    "at",
+    30.35,
+    30.375
+   ],
+   [
+    "a",
+    30.375,
+    30.525
+   ],
+   [
+    "time.",
+    30.525,
+    30.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
