@@ -1,0 +1,667 @@
+{
+ "s449_001": {
+  "start": 0.0,
+  "end": 3.715,
+  "onsets": [],
+  "text": "This girl bought a pack of gum and left in handcuffs. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "bought",
+    0.501,
+    0.651
+   ],
+   [
+    "a",
+    0.676,
+    0.701
+   ],
+   [
+    "pack",
+    0.776,
+    1.001
+   ],
+   [
+    "of",
+    1.026,
+    1.101
+   ],
+   [
+    "gum",
+    1.176,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "left",
+    1.626,
+    1.826
+   ],
+   [
+    "in",
+    1.851,
+    1.926
+   ],
+   [
+    "handcuffs.",
+    1.976,
+    2.59
+   ],
+   [
+    "Here's",
+    2.926,
+    3.176
+   ],
+   [
+    "why.",
+    3.251,
+    3.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s449_002": {
+  "start": 3.715,
+  "end": 6.945,
+  "onsets": [],
+  "text": "She scans it, and her elbow's resting where the bags go.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.026,
+    4.101
+   ],
+   [
+    "scans",
+    4.176,
+    4.601
+   ],
+   [
+    "it,",
+    4.651,
+    4.726
+   ],
+   [
+    "and",
+    4.776,
+    4.851
+   ],
+   [
+    "her",
+    4.876,
+    5.0
+   ],
+   [
+    "elbow's",
+    5.076,
+    5.551
+   ],
+   [
+    "resting",
+    5.601,
+    5.976
+   ],
+   [
+    "where",
+    6.026,
+    6.126
+   ],
+   [
+    "the",
+    6.151,
+    6.201
+   ],
+   [
+    "bags",
+    6.251,
+    6.6
+   ],
+   [
+    "go.",
+    6.651,
+    6.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s449_003": {
+  "start": 6.945,
+  "end": 10.325,
+  "onsets": [],
+  "text": "The machine weighs that spot, so it thinks she's hiding something.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.351,
+    7.401
+   ],
+   [
+    "machine",
+    7.426,
+    7.826
+   ],
+   [
+    "weighs",
+    7.876,
+    8.151
+   ],
+   [
+    "that",
+    8.201,
+    8.376
+   ],
+   [
+    "spot,",
+    8.451,
+    8.826
+   ],
+   [
+    "so",
+    8.901,
+    9.001
+   ],
+   [
+    "it",
+    9.026,
+    9.076
+   ],
+   [
+    "thinks",
+    9.126,
+    9.276
+   ],
+   [
+    "she's",
+    9.326,
+    9.476
+   ],
+   [
+    "hiding",
+    9.526,
+    9.851
+   ],
+   [
+    "something.",
+    9.901,
+    10.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s449_004": {
+  "start": 10.325,
+  "end": 14.135,
+  "onsets": [],
+  "text": "It locks up, flashes red, and tells her to wait for help.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    10.701,
+    10.776
+   ],
+   [
+    "locks",
+    10.826,
+    11.151
+   ],
+   [
+    "up,",
+    11.201,
+    11.41
+   ],
+   [
+    "flashes",
+    11.576,
+    12.001
+   ],
+   [
+    "red,",
+    12.076,
+    12.326
+   ],
+   [
+    "and",
+    12.376,
+    12.451
+   ],
+   [
+    "tells",
+    12.501,
+    12.751
+   ],
+   [
+    "her",
+    12.776,
+    12.851
+   ],
+   [
+    "to",
+    12.901,
+    12.976
+   ],
+   [
+    "wait",
+    13.026,
+    13.251
+   ],
+   [
+    "for",
+    13.301,
+    13.401
+   ],
+   [
+    "help.",
+    13.451,
+    13.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s449_005": {
+  "start": 14.135,
+  "end": 16.955,
+  "onsets": [],
+  "text": "Nobody comes, so she leaves a dollar and walks out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Nobody",
+    14.419,
+    14.79
+   ],
+   [
+    "comes,",
+    14.869,
+    15.194
+   ],
+   [
+    "so",
+    15.244,
+    15.344
+   ],
+   [
+    "she",
+    15.394,
+    15.469
+   ],
+   [
+    "leaves",
+    15.519,
+    15.769
+   ],
+   [
+    "a",
+    15.794,
+    15.844
+   ],
+   [
+    "dollar",
+    15.894,
+    16.244
+   ],
+   [
+    "and",
+    16.294,
+    16.369
+   ],
+   [
+    "walks",
+    16.419,
+    16.694
+   ],
+   [
+    "out.",
+    16.744,
+    16.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s449_006": {
+  "start": 16.955,
+  "end": 20.595,
+  "onsets": [],
+  "text": "The exit gate closes on her backpack, and a siren goes off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.394,
+    17.494
+   ],
+   [
+    "exit",
+    17.544,
+    17.844
+   ],
+   [
+    "gate",
+    17.894,
+    18.06
+   ],
+   [
+    "closes",
+    18.169,
+    18.544
+   ],
+   [
+    "on",
+    18.569,
+    18.644
+   ],
+   [
+    "her",
+    18.669,
+    18.744
+   ],
+   [
+    "backpack,",
+    18.794,
+    19.269
+   ],
+   [
+    "and",
+    19.319,
+    19.394
+   ],
+   [
+    "a",
+    19.419,
+    19.469
+   ],
+   [
+    "siren",
+    19.544,
+    19.944
+   ],
+   [
+    "goes",
+    19.994,
+    20.244
+   ],
+   [
+    "off.",
+    20.294,
+    20.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s449_007": {
+  "start": 20.595,
+  "end": 23.135,
+  "onsets": [],
+  "text": "She pulls so hard that the gate comes with her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    20.994,
+    21.069
+   ],
+   [
+    "pulls",
+    21.119,
+    21.344
+   ],
+   [
+    "so",
+    21.419,
+    21.594
+   ],
+   [
+    "hard",
+    21.644,
+    21.919
+   ],
+   [
+    "that",
+    21.969,
+    22.119
+   ],
+   [
+    "the",
+    22.119,
+    22.194
+   ],
+   [
+    "gate",
+    22.244,
+    22.41
+   ],
+   [
+    "comes",
+    22.519,
+    22.794
+   ],
+   [
+    "with",
+    22.844,
+    22.944
+   ],
+   [
+    "her.",
+    22.969,
+    23.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s449_008": {
+  "start": 23.135,
+  "end": 25.965,
+  "onsets": [],
+  "text": "The cops cuff her with the gate still on her back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.469,
+    23.519
+   ],
+   [
+    "cops",
+    23.569,
+    23.894
+   ],
+   [
+    "cuff",
+    23.944,
+    24.144
+   ],
+   [
+    "her",
+    24.169,
+    24.269
+   ],
+   [
+    "with",
+    24.319,
+    24.444
+   ],
+   [
+    "the",
+    24.444,
+    24.519
+   ],
+   [
+    "gate",
+    24.569,
+    24.794
+   ],
+   [
+    "still",
+    24.869,
+    25.094
+   ],
+   [
+    "on",
+    25.169,
+    25.219
+   ],
+   [
+    "her",
+    25.244,
+    25.319
+   ],
+   [
+    "back.",
+    25.369,
+    25.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s449_009": {
+  "start": 25.965,
+  "end": 29.73,
+  "onsets": [],
+  "text": "At the station, the door won't open, and a voice tells her to wait for help.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.144,
+    26.219
+   ],
+   [
+    "the",
+    26.244,
+    26.294
+   ],
+   [
+    "station,",
+    26.344,
+    26.794
+   ],
+   [
+    "the",
+    26.844,
+    26.894
+   ],
+   [
+    "door",
+    26.944,
+    27.194
+   ],
+   [
+    "won't",
+    27.244,
+    27.394
+   ],
+   [
+    "open,",
+    27.444,
+    27.844
+   ],
+   [
+    "and",
+    27.919,
+    27.994
+   ],
+   [
+    "a",
+    28.019,
+    28.044
+   ],
+   [
+    "voice",
+    28.094,
+    28.344
+   ],
+   [
+    "tells",
+    28.394,
+    28.619
+   ],
+   [
+    "her",
+    28.644,
+    28.719
+   ],
+   [
+    "to",
+    28.769,
+    28.844
+   ],
+   [
+    "wait",
+    28.894,
+    29.119
+   ],
+   [
+    "for",
+    29.169,
+    29.269
+   ],
+   [
+    "help.",
+    29.319,
+    29.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
