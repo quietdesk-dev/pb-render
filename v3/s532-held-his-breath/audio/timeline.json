@@ -1,0 +1,652 @@
+{
+ "s532_001": {
+  "start": 0.0,
+  "end": 3.615,
+  "onsets": [],
+  "text": "This guy held his breath underwater and didn't come back up. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "held",
+    0.526,
+    0.726
+   ],
+   [
+    "his",
+    0.751,
+    0.876
+   ],
+   [
+    "breath",
+    0.951,
+    1.176
+   ],
+   [
+    "underwater",
+    1.226,
+    1.751
+   ],
+   [
+    "and",
+    1.801,
+    1.876
+   ],
+   [
+    "didn't",
+    1.926,
+    2.101
+   ],
+   [
+    "come",
+    2.151,
+    2.301
+   ],
+   [
+    "back",
+    2.351,
+    2.576
+   ],
+   [
+    "up.",
+    2.601,
+    2.8
+   ],
+   [
+    "Here's",
+    2.951,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s532_002": {
+  "start": 3.615,
+  "end": 6.635,
+  "onsets": [],
+  "text": "He wants to swim the whole pool underwater, there and back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.951,
+    4.026
+   ],
+   [
+    "wants",
+    4.076,
+    4.251
+   ],
+   [
+    "to",
+    4.301,
+    4.376
+   ],
+   [
+    "swim",
+    4.451,
+    4.701
+   ],
+   [
+    "the",
+    4.726,
+    4.776
+   ],
+   [
+    "whole",
+    4.826,
+    5.07
+   ],
+   [
+    "pool",
+    5.151,
+    5.451
+   ],
+   [
+    "underwater,",
+    5.501,
+    5.976
+   ],
+   [
+    "there",
+    6.051,
+    6.201
+   ],
+   [
+    "and",
+    6.226,
+    6.301
+   ],
+   [
+    "back.",
+    6.351,
+    6.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s532_003": {
+  "start": 6.635,
+  "end": 10.105,
+  "onsets": [],
+  "text": "First he breathes in and out, really fast, over and over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "First",
+    7.026,
+    7.276
+   ],
+   [
+    "he",
+    7.301,
+    7.376
+   ],
+   [
+    "breathes",
+    7.426,
+    7.776
+   ],
+   [
+    "in",
+    7.851,
+    7.951
+   ],
+   [
+    "and",
+    7.976,
+    8.051
+   ],
+   [
+    "out,",
+    8.101,
+    8.351
+   ],
+   [
+    "really",
+    8.426,
+    8.676
+   ],
+   [
+    "fast,",
+    8.751,
+    9.101
+   ],
+   [
+    "over",
+    9.176,
+    9.476
+   ],
+   [
+    "and",
+    9.526,
+    9.601
+   ],
+   [
+    "over.",
+    9.651,
+    9.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s532_004": {
+  "start": 10.105,
+  "end": 12.695,
+  "onsets": [],
+  "text": "Now his body can't warn him when he's out of air.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    10.426,
+    10.676
+   ],
+   [
+    "his",
+    10.726,
+    10.851
+   ],
+   [
+    "body",
+    10.901,
+    11.17
+   ],
+   [
+    "can't",
+    11.226,
+    11.476
+   ],
+   [
+    "warn",
+    11.526,
+    11.701
+   ],
+   [
+    "him",
+    11.726,
+    11.851
+   ],
+   [
+    "when",
+    11.876,
+    11.951
+   ],
+   [
+    "he's",
+    11.976,
+    12.101
+   ],
+   [
+    "out",
+    12.176,
+    12.226
+   ],
+   [
+    "of",
+    12.301,
+    12.351
+   ],
+   [
+    "air.",
+    12.426,
+    12.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s532_005": {
+  "start": 12.695,
+  "end": 16.005,
+  "onsets": [],
+  "text": "So he feels great, right until everything goes black.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    13.026,
+    13.126
+   ],
+   [
+    "he",
+    13.151,
+    13.226
+   ],
+   [
+    "feels",
+    13.276,
+    13.526
+   ],
+   [
+    "great,",
+    13.601,
+    13.84
+   ],
+   [
+    "right",
+    14.076,
+    14.326
+   ],
+   [
+    "until",
+    14.376,
+    14.576
+   ],
+   [
+    "everything",
+    14.626,
+    15.051
+   ],
+   [
+    "goes",
+    15.101,
+    15.31
+   ],
+   [
+    "black.",
+    15.376,
+    15.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s532_006": {
+  "start": 16.005,
+  "end": 18.865,
+  "onsets": [],
+  "text": "His friends see him on the bottom, and they think he's playing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.293,
+    16.418
+   ],
+   [
+    "friends",
+    16.468,
+    16.768
+   ],
+   [
+    "see",
+    16.843,
+    16.993
+   ],
+   [
+    "him",
+    17.018,
+    17.168
+   ],
+   [
+    "on",
+    17.218,
+    17.318
+   ],
+   [
+    "the",
+    17.318,
+    17.368
+   ],
+   [
+    "bottom,",
+    17.418,
+    17.768
+   ],
+   [
+    "and",
+    17.818,
+    17.893
+   ],
+   [
+    "they",
+    17.918,
+    18.018
+   ],
+   [
+    "think",
+    18.093,
+    18.243
+   ],
+   [
+    "he's",
+    18.268,
+    18.4
+   ],
+   [
+    "playing.",
+    18.468,
+    18.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s532_007": {
+  "start": 18.865,
+  "end": 22.725,
+  "onsets": [],
+  "text": "The lifeguard doesn't, and she's in the water before her hat lands.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.268,
+    19.343
+   ],
+   [
+    "lifeguard",
+    19.393,
+    19.993
+   ],
+   [
+    "doesn't,",
+    20.043,
+    20.33
+   ],
+   [
+    "and",
+    20.443,
+    20.518
+   ],
+   [
+    "she's",
+    20.568,
+    20.743
+   ],
+   [
+    "in",
+    20.793,
+    20.893
+   ],
+   [
+    "the",
+    20.893,
+    20.968
+   ],
+   [
+    "water",
+    21.043,
+    21.343
+   ],
+   [
+    "before",
+    21.393,
+    21.643
+   ],
+   [
+    "her",
+    21.668,
+    21.743
+   ],
+   [
+    "hat",
+    21.793,
+    21.993
+   ],
+   [
+    "lands.",
+    22.043,
+    22.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s532_008": {
+  "start": 22.725,
+  "end": 25.805,
+  "onsets": [],
+  "text": "He coughs, he opens his eyes, and he asks if he won.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.793,
+    22.868
+   ],
+   [
+    "coughs,",
+    22.943,
+    23.343
+   ],
+   [
+    "he",
+    23.418,
+    23.518
+   ],
+   [
+    "opens",
+    23.568,
+    23.918
+   ],
+   [
+    "his",
+    23.943,
+    24.068
+   ],
+   [
+    "eyes,",
+    24.143,
+    24.493
+   ],
+   [
+    "and",
+    24.543,
+    24.618
+   ],
+   [
+    "he",
+    24.643,
+    24.743
+   ],
+   [
+    "asks",
+    24.818,
+    25.168
+   ],
+   [
+    "if",
+    25.218,
+    25.293
+   ],
+   [
+    "he",
+    25.318,
+    25.393
+   ],
+   [
+    "won.",
+    25.443,
+    25.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s532_009": {
+  "start": 25.805,
+  "end": 29.62,
+  "onsets": [],
+  "text": "At home, his mom sits next to the bathtub, wearing a whistle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.268,
+    26.343
+   ],
+   [
+    "home,",
+    26.393,
+    26.743
+   ],
+   [
+    "his",
+    26.818,
+    26.943
+   ],
+   [
+    "mom",
+    27.018,
+    27.368
+   ],
+   [
+    "sits",
+    27.443,
+    27.668
+   ],
+   [
+    "next",
+    27.718,
+    27.943
+   ],
+   [
+    "to",
+    27.968,
+    28.018
+   ],
+   [
+    "the",
+    28.043,
+    28.093
+   ],
+   [
+    "bathtub,",
+    28.143,
+    28.618
+   ],
+   [
+    "wearing",
+    28.718,
+    28.993
+   ],
+   [
+    "a",
+    29.043,
+    29.093
+   ],
+   [
+    "whistle.",
+    29.168,
+    29.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
