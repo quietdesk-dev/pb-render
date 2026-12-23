@@ -1,0 +1,657 @@
+{
+ "s478_001": {
+  "start": 0.0,
+  "end": 4.065,
+  "onsets": [],
+  "text": "This girl lay down in a hotel, and nobody could find her. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "lay",
+    0.551,
+    0.726
+   ],
+   [
+    "down",
+    0.776,
+    1.051
+   ],
+   [
+    "in",
+    1.076,
+    1.126
+   ],
+   [
+    "a",
+    1.151,
+    1.176
+   ],
+   [
+    "hotel,",
+    1.226,
+    1.726
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "nobody",
+    1.901,
+    2.326
+   ],
+   [
+    "could",
+    2.376,
+    2.501
+   ],
+   [
+    "find",
+    2.551,
+    2.826
+   ],
+   [
+    "her.",
+    2.851,
+    2.97
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s478_002": {
+  "start": 4.065,
+  "end": 6.215,
+  "onsets": [],
+  "text": "She pulls the bed down out of the wall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.326,
+    4.401
+   ],
+   [
+    "pulls",
+    4.451,
+    4.726
+   ],
+   [
+    "the",
+    4.776,
+    4.826
+   ],
+   [
+    "bed",
+    4.876,
+    5.051
+   ],
+   [
+    "down",
+    5.101,
+    5.351
+   ],
+   [
+    "out",
+    5.401,
+    5.451
+   ],
+   [
+    "of",
+    5.501,
+    5.526
+   ],
+   [
+    "the",
+    5.551,
+    5.601
+   ],
+   [
+    "wall.",
+    5.676,
+    5.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s478_003": {
+  "start": 6.215,
+  "end": 8.955,
+  "onsets": [],
+  "text": "She's so tired that she takes a running jump onto it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    6.326,
+    6.426
+   ],
+   [
+    "so",
+    6.476,
+    6.65
+   ],
+   [
+    "tired",
+    6.726,
+    7.151
+   ],
+   [
+    "that",
+    7.201,
+    7.276
+   ],
+   [
+    "she",
+    7.326,
+    7.401
+   ],
+   [
+    "takes",
+    7.451,
+    7.701
+   ],
+   [
+    "a",
+    7.751,
+    7.801
+   ],
+   [
+    "running",
+    7.851,
+    8.101
+   ],
+   [
+    "jump",
+    8.151,
+    8.376
+   ],
+   [
+    "onto",
+    8.426,
+    8.701
+   ],
+   [
+    "it.",
+    8.751,
+    8.801
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s478_004": {
+  "start": 8.955,
+  "end": 11.175,
+  "onsets": [],
+  "text": "The bed snaps shut with her inside.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.251,
+    9.301
+   ],
+   [
+    "bed",
+    9.351,
+    9.551
+   ],
+   [
+    "snaps",
+    9.626,
+    10.026
+   ],
+   [
+    "shut",
+    10.126,
+    10.326
+   ],
+   [
+    "with",
+    10.376,
+    10.476
+   ],
+   [
+    "her",
+    10.501,
+    10.601
+   ],
+   [
+    "inside.",
+    10.651,
+    11.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s478_005": {
+  "start": 11.175,
+  "end": 14.605,
+  "onsets": [],
+  "text": "Her mom comes back with ice, and the room's empty.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    11.526,
+    11.626
+   ],
+   [
+    "mom",
+    11.701,
+    12.051
+   ],
+   [
+    "comes",
+    12.101,
+    12.326
+   ],
+   [
+    "back",
+    12.376,
+    12.601
+   ],
+   [
+    "with",
+    12.626,
+    12.751
+   ],
+   [
+    "ice,",
+    12.826,
+    13.126
+   ],
+   [
+    "and",
+    13.201,
+    13.276
+   ],
+   [
+    "the",
+    13.301,
+    13.351
+   ],
+   [
+    "room's",
+    13.426,
+    13.726
+   ],
+   [
+    "empty.",
+    13.801,
+    14.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s478_006": {
+  "start": 14.605,
+  "end": 17.765,
+  "onsets": [],
+  "text": "They search the pool, the kitchen, and all twelve floors.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    14.86,
+    14.96
+   ],
+   [
+    "search",
+    15.035,
+    15.31
+   ],
+   [
+    "the",
+    15.36,
+    15.41
+   ],
+   [
+    "pool,",
+    15.485,
+    15.86
+   ],
+   [
+    "the",
+    15.91,
+    15.985
+   ],
+   [
+    "kitchen,",
+    16.035,
+    16.46
+   ],
+   [
+    "and",
+    16.535,
+    16.61
+   ],
+   [
+    "all",
+    16.685,
+    16.85
+   ],
+   [
+    "twelve",
+    16.91,
+    17.185
+   ],
+   [
+    "floors.",
+    17.26,
+    17.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s478_007": {
+  "start": 17.765,
+  "end": 21.775,
+  "onsets": [],
+  "text": "She yells all night, but the people next door just turn up their TV.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    18.16,
+    18.235
+   ],
+   [
+    "yells",
+    18.285,
+    18.61
+   ],
+   [
+    "all",
+    18.66,
+    18.835
+   ],
+   [
+    "night,",
+    18.885,
+    19.09
+   ],
+   [
+    "but",
+    19.16,
+    19.26
+   ],
+   [
+    "the",
+    19.285,
+    19.335
+   ],
+   [
+    "people",
+    19.385,
+    19.71
+   ],
+   [
+    "next",
+    19.76,
+    19.97
+   ],
+   [
+    "door",
+    20.035,
+    20.285
+   ],
+   [
+    "just",
+    20.335,
+    20.51
+   ],
+   [
+    "turn",
+    20.585,
+    20.785
+   ],
+   [
+    "up",
+    20.81,
+    20.88
+   ],
+   [
+    "their",
+    20.985,
+    21.13
+   ],
+   [
+    "TV.",
+    21.21,
+    21.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s478_008": {
+  "start": 21.775,
+  "end": 25.425,
+  "onsets": [],
+  "text": "In the morning, the maid pulls the bed down to change the sheets.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    22.185,
+    22.285
+   ],
+   [
+    "the",
+    22.285,
+    22.335
+   ],
+   [
+    "morning,",
+    22.385,
+    22.835
+   ],
+   [
+    "the",
+    22.91,
+    22.985
+   ],
+   [
+    "maid",
+    23.035,
+    23.29
+   ],
+   [
+    "pulls",
+    23.36,
+    23.635
+   ],
+   [
+    "the",
+    23.685,
+    23.735
+   ],
+   [
+    "bed",
+    23.785,
+    23.96
+   ],
+   [
+    "down",
+    24.01,
+    24.235
+   ],
+   [
+    "to",
+    24.285,
+    24.31
+   ],
+   [
+    "change",
+    24.41,
+    24.735
+   ],
+   [
+    "the",
+    24.76,
+    24.81
+   ],
+   [
+    "sheets.",
+    24.885,
+    25.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s478_009": {
+  "start": 25.425,
+  "end": 29.1,
+  "onsets": [],
+  "text": "She makes the bed with the girl still in it, and leaves a mint on top.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    25.76,
+    25.835
+   ],
+   [
+    "makes",
+    25.885,
+    26.11
+   ],
+   [
+    "the",
+    26.16,
+    26.21
+   ],
+   [
+    "bed",
+    26.285,
+    26.51
+   ],
+   [
+    "with",
+    26.56,
+    26.685
+   ],
+   [
+    "the",
+    26.685,
+    26.735
+   ],
+   [
+    "girl",
+    26.785,
+    27.035
+   ],
+   [
+    "still",
+    27.11,
+    27.335
+   ],
+   [
+    "in",
+    27.385,
+    27.435
+   ],
+   [
+    "it,",
+    27.485,
+    27.56
+   ],
+   [
+    "and",
+    27.635,
+    27.71
+   ],
+   [
+    "leaves",
+    27.76,
+    28.01
+   ],
+   [
+    "a",
+    28.01,
+    28.16
+   ],
+   [
+    "mint",
+    28.16,
+    28.385
+   ],
+   [
+    "on",
+    28.485,
+    28.585
+   ],
+   [
+    "top.",
+    28.635,
+    28.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
