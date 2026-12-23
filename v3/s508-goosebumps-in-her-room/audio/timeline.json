@@ -1,0 +1,602 @@
+{
+ "s508_001": {
+  "start": 0.0,
+  "end": 4.025,
+  "onsets": [],
+  "text": "This girl got goosebumps and found something behind her wall. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "got",
+    0.526,
+    0.726
+   ],
+   [
+    "goosebumps",
+    0.801,
+    1.276
+   ],
+   [
+    "and",
+    1.301,
+    1.376
+   ],
+   [
+    "found",
+    1.426,
+    1.651
+   ],
+   [
+    "something",
+    1.701,
+    1.976
+   ],
+   [
+    "behind",
+    2.026,
+    2.326
+   ],
+   [
+    "her",
+    2.351,
+    2.451
+   ],
+   [
+    "wall.",
+    2.526,
+    2.84
+   ],
+   [
+    "Here's",
+    3.101,
+    3.351
+   ],
+   [
+    "what",
+    3.401,
+    3.526
+   ],
+   [
+    "happened.",
+    3.576,
+    3.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s508_002": {
+  "start": 4.025,
+  "end": 6.745,
+  "onsets": [],
+  "text": "It happens every night, and only next to the closet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    4.351,
+    4.401
+   ],
+   [
+    "happens",
+    4.451,
+    4.801
+   ],
+   [
+    "every",
+    4.851,
+    5.101
+   ],
+   [
+    "night,",
+    5.151,
+    5.376
+   ],
+   [
+    "and",
+    5.426,
+    5.501
+   ],
+   [
+    "only",
+    5.551,
+    5.851
+   ],
+   [
+    "next",
+    5.901,
+    6.126
+   ],
+   [
+    "to",
+    6.151,
+    6.201
+   ],
+   [
+    "the",
+    6.226,
+    6.276
+   ],
+   [
+    "closet.",
+    6.326,
+    6.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s508_003": {
+  "start": 6.745,
+  "end": 10.835,
+  "onsets": [],
+  "text": "When your skin gets cold, tiny muscles pull every little hair up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    7.201,
+    7.301
+   ],
+   [
+    "your",
+    7.326,
+    7.401
+   ],
+   [
+    "skin",
+    7.476,
+    7.776
+   ],
+   [
+    "gets",
+    7.826,
+    8.05
+   ],
+   [
+    "cold,",
+    8.126,
+    8.59
+   ],
+   [
+    "tiny",
+    8.726,
+    9.051
+   ],
+   [
+    "muscles",
+    9.101,
+    9.46
+   ],
+   [
+    "pull",
+    9.526,
+    9.726
+   ],
+   [
+    "every",
+    9.801,
+    10.051
+   ],
+   [
+    "little",
+    10.101,
+    10.276
+   ],
+   [
+    "hair",
+    10.326,
+    10.526
+   ],
+   [
+    "up.",
+    10.576,
+    10.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s508_004": {
+  "start": 10.835,
+  "end": 13.835,
+  "onsets": [],
+  "text": "She touches the closet wall, and it's freezing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    11.201,
+    11.276
+   ],
+   [
+    "touches",
+    11.326,
+    11.651
+   ],
+   [
+    "the",
+    11.701,
+    11.751
+   ],
+   [
+    "closet",
+    11.801,
+    12.226
+   ],
+   [
+    "wall,",
+    12.301,
+    12.626
+   ],
+   [
+    "and",
+    12.676,
+    12.751
+   ],
+   [
+    "it's",
+    12.776,
+    12.901
+   ],
+   [
+    "freezing.",
+    12.976,
+    13.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s508_005": {
+  "start": 13.835,
+  "end": 16.525,
+  "onsets": [],
+  "text": "She pushes, and the whole wall swings open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    14.163,
+    14.263
+   ],
+   [
+    "pushes,",
+    14.313,
+    14.688
+   ],
+   [
+    "and",
+    14.738,
+    14.813
+   ],
+   [
+    "the",
+    14.838,
+    14.888
+   ],
+   [
+    "whole",
+    14.938,
+    15.188
+   ],
+   [
+    "wall",
+    15.263,
+    15.538
+   ],
+   [
+    "swings",
+    15.613,
+    15.963
+   ],
+   [
+    "open.",
+    16.013,
+    16.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s508_006": {
+  "start": 16.525,
+  "end": 19.995,
+  "onsets": [],
+  "text": "Behind it, there are old stairs, and a light's on at the top.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Behind",
+    16.788,
+    17.188
+   ],
+   [
+    "it,",
+    17.238,
+    17.313
+   ],
+   [
+    "there",
+    17.388,
+    17.488
+   ],
+   [
+    "are",
+    17.513,
+    17.613
+   ],
+   [
+    "old",
+    17.663,
+    17.888
+   ],
+   [
+    "stairs,",
+    17.963,
+    18.413
+   ],
+   [
+    "and",
+    18.463,
+    18.538
+   ],
+   [
+    "a",
+    18.538,
+    18.663
+   ],
+   [
+    "light's",
+    18.663,
+    18.938
+   ],
+   [
+    "on",
+    19.088,
+    19.163
+   ],
+   [
+    "at",
+    19.188,
+    19.238
+   ],
+   [
+    "the",
+    19.263,
+    19.313
+   ],
+   [
+    "top.",
+    19.388,
+    19.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s508_007": {
+  "start": 19.995,
+  "end": 21.335,
+  "onsets": [],
+  "text": "Something up there's purring.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Something",
+    20.113,
+    20.438
+   ],
+   [
+    "up",
+    20.463,
+    20.55
+   ],
+   [
+    "there's",
+    20.663,
+    20.83
+   ],
+   [
+    "purring.",
+    20.913,
+    21.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s508_008": {
+  "start": 21.335,
+  "end": 25.365,
+  "onsets": [],
+  "text": "It's a tiny room with a lamp, a rug, and all of her missing socks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    21.688,
+    21.788
+   ],
+   [
+    "a",
+    21.813,
+    21.838
+   ],
+   [
+    "tiny",
+    21.913,
+    22.238
+   ],
+   [
+    "room",
+    22.288,
+    22.513
+   ],
+   [
+    "with",
+    22.538,
+    22.638
+   ],
+   [
+    "a",
+    22.663,
+    22.713
+   ],
+   [
+    "lamp,",
+    22.788,
+    23.138
+   ],
+   [
+    "a",
+    23.213,
+    23.263
+   ],
+   [
+    "rug,",
+    23.338,
+    23.638
+   ],
+   [
+    "and",
+    23.713,
+    23.788
+   ],
+   [
+    "all",
+    23.863,
+    24.038
+   ],
+   [
+    "of",
+    24.063,
+    24.113
+   ],
+   [
+    "her",
+    24.138,
+    24.213
+   ],
+   [
+    "missing",
+    24.263,
+    24.538
+   ],
+   [
+    "socks.",
+    24.613,
+    25.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s508_009": {
+  "start": 25.365,
+  "end": 27.85,
+  "onsets": [],
+  "text": "Her cat's sitting on top of the pile, wearing one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    25.438,
+    25.513
+   ],
+   [
+    "cat's",
+    25.588,
+    25.888
+   ],
+   [
+    "sitting",
+    25.963,
+    26.163
+   ],
+   [
+    "on",
+    26.213,
+    26.263
+   ],
+   [
+    "top",
+    26.313,
+    26.513
+   ],
+   [
+    "of",
+    26.538,
+    26.613
+   ],
+   [
+    "the",
+    26.613,
+    26.663
+   ],
+   [
+    "pile,",
+    26.738,
+    27.088
+   ],
+   [
+    "wearing",
+    27.163,
+    27.463
+   ],
+   [
+    "one.",
+    27.513,
+    27.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
