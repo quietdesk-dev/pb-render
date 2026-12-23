@@ -61,6 +61,10 @@ jobs:
           echo "PLATES_SECONDS=$(( $(date +%s) - T0 ))" | tee -a out.log
           grep -q "^DONE" out.log || { echo "::error::plates failed"; exit 1; }
           cp out.log out/plates/plates.log
+      - name: Contact sheet
+        run: |
+          pip install -q pillow
+          python3 kit/plates/sheet.py out/plates/_sheet.jpg 6 340 plates/lib/living_a plates/lib/class_a $(ls -d out/plates/*/)
       - uses: actions/upload-artifact@v4
         with:
           name: plates-${{ inputs.tag }}-${{ github.run_id }}
