@@ -1,0 +1,647 @@
+{
+ "s489_001": {
+  "start": 0.0,
+  "end": 4.005,
+  "onsets": [],
+  "text": "This girl dropped a jar of mayo and trapped the whole building. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "dropped",
+    0.551,
+    0.851
+   ],
+   [
+    "a",
+    0.876,
+    0.901
+   ],
+   [
+    "jar",
+    0.951,
+    1.251
+   ],
+   [
+    "of",
+    1.276,
+    1.351
+   ],
+   [
+    "mayo",
+    1.401,
+    1.776
+   ],
+   [
+    "and",
+    1.826,
+    1.901
+   ],
+   [
+    "trapped",
+    1.951,
+    2.226
+   ],
+   [
+    "the",
+    2.251,
+    2.301
+   ],
+   [
+    "whole",
+    2.351,
+    2.526
+   ],
+   [
+    "building.",
+    2.576,
+    2.96
+   ],
+   [
+    "Here's",
+    3.276,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s489_002": {
+  "start": 4.005,
+  "end": 7.365,
+  "onsets": [],
+  "text": "She carries the biggest jar in the store up five floors.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.351,
+    4.426
+   ],
+   [
+    "carries",
+    4.476,
+    4.826
+   ],
+   [
+    "the",
+    4.876,
+    4.926
+   ],
+   [
+    "biggest",
+    5.001,
+    5.26
+   ],
+   [
+    "jar",
+    5.326,
+    5.676
+   ],
+   [
+    "in",
+    5.701,
+    5.776
+   ],
+   [
+    "the",
+    5.776,
+    5.826
+   ],
+   [
+    "store",
+    5.876,
+    6.151
+   ],
+   [
+    "up",
+    6.201,
+    6.301
+   ],
+   [
+    "five",
+    6.376,
+    6.651
+   ],
+   [
+    "floors.",
+    6.726,
+    7.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s489_003": {
+  "start": 7.365,
+  "end": 9.085,
+  "onsets": [],
+  "text": "Right at the top, the bag rips.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Right",
+    7.476,
+    7.651
+   ],
+   [
+    "at",
+    7.676,
+    7.726
+   ],
+   [
+    "the",
+    7.751,
+    7.801
+   ],
+   [
+    "top,",
+    7.876,
+    8.11
+   ],
+   [
+    "the",
+    8.226,
+    8.276
+   ],
+   [
+    "bag",
+    8.326,
+    8.626
+   ],
+   [
+    "rips.",
+    8.676,
+    9.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s489_004": {
+  "start": 9.085,
+  "end": 12.285,
+  "onsets": [],
+  "text": "The jar cracks open, and mayo glugs down the stairs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.426,
+    9.476
+   ],
+   [
+    "jar",
+    9.526,
+    9.84
+   ],
+   [
+    "cracks",
+    9.901,
+    10.201
+   ],
+   [
+    "open,",
+    10.251,
+    10.576
+   ],
+   [
+    "and",
+    10.626,
+    10.701
+   ],
+   [
+    "mayo",
+    10.751,
+    11.076
+   ],
+   [
+    "glugs",
+    11.151,
+    11.476
+   ],
+   [
+    "down",
+    11.526,
+    11.676
+   ],
+   [
+    "the",
+    11.701,
+    11.751
+   ],
+   [
+    "stairs.",
+    11.801,
+    12.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s489_005": {
+  "start": 12.285,
+  "end": 16.265,
+  "onsets": [],
+  "text": "A pizza guy takes a single step and rides it all the way down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    12.626,
+    12.676
+   ],
+   [
+    "pizza",
+    12.726,
+    13.051
+   ],
+   [
+    "guy",
+    13.101,
+    13.376
+   ],
+   [
+    "takes",
+    13.426,
+    13.626
+   ],
+   [
+    "a",
+    13.651,
+    13.701
+   ],
+   [
+    "single",
+    13.776,
+    14.076
+   ],
+   [
+    "step",
+    14.126,
+    14.426
+   ],
+   [
+    "and",
+    14.476,
+    14.551
+   ],
+   [
+    "rides",
+    14.601,
+    14.901
+   ],
+   [
+    "it",
+    14.926,
+    14.976
+   ],
+   [
+    "all",
+    15.026,
+    15.226
+   ],
+   [
+    "the",
+    15.251,
+    15.301
+   ],
+   [
+    "way",
+    15.351,
+    15.526
+   ],
+   [
+    "down.",
+    15.576,
+    15.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s489_006": {
+  "start": 16.265,
+  "end": 19.535,
+  "onsets": [],
+  "text": "A piano teacher comes out to look, and down he goes too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    16.549,
+    16.599
+   ],
+   [
+    "piano",
+    16.649,
+    17.04
+   ],
+   [
+    "teacher",
+    17.099,
+    17.42
+   ],
+   [
+    "comes",
+    17.474,
+    17.674
+   ],
+   [
+    "out",
+    17.699,
+    17.82
+   ],
+   [
+    "to",
+    17.899,
+    17.974
+   ],
+   [
+    "look,",
+    18.024,
+    18.249
+   ],
+   [
+    "and",
+    18.299,
+    18.374
+   ],
+   [
+    "down",
+    18.424,
+    18.699
+   ],
+   [
+    "he",
+    18.724,
+    18.799
+   ],
+   [
+    "goes",
+    18.849,
+    19.099
+   ],
+   [
+    "too.",
+    19.174,
+    19.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s489_007": {
+  "start": 19.535,
+  "end": 23.885,
+  "onsets": [],
+  "text": "Now nobody upstairs can get out, and nobody downstairs can get up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    19.899,
+    20.124
+   ],
+   [
+    "nobody",
+    20.199,
+    20.574
+   ],
+   [
+    "upstairs",
+    20.649,
+    21.17
+   ],
+   [
+    "can",
+    21.224,
+    21.324
+   ],
+   [
+    "get",
+    21.374,
+    21.499
+   ],
+   [
+    "out,",
+    21.549,
+    21.749
+   ],
+   [
+    "and",
+    21.824,
+    21.899
+   ],
+   [
+    "nobody",
+    21.949,
+    22.324
+   ],
+   [
+    "downstairs",
+    22.374,
+    22.97
+   ],
+   [
+    "can",
+    23.024,
+    23.124
+   ],
+   [
+    "get",
+    23.174,
+    23.299
+   ],
+   [
+    "up.",
+    23.324,
+    23.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s489_008": {
+  "start": 23.885,
+  "end": 26.085,
+  "onsets": [],
+  "text": "Two cops come to help, and they join the pile.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    23.949,
+    24.049
+   ],
+   [
+    "cops",
+    24.099,
+    24.424
+   ],
+   [
+    "come",
+    24.474,
+    24.599
+   ],
+   [
+    "to",
+    24.649,
+    24.724
+   ],
+   [
+    "help,",
+    24.774,
+    25.024
+   ],
+   [
+    "and",
+    25.074,
+    25.149
+   ],
+   [
+    "they",
+    25.174,
+    25.274
+   ],
+   [
+    "join",
+    25.324,
+    25.599
+   ],
+   [
+    "the",
+    25.624,
+    25.674
+   ],
+   [
+    "pile.",
+    25.724,
+    26.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s489_009": {
+  "start": 26.085,
+  "end": 29.93,
+  "onsets": [],
+  "text": "The landlord slides by on his back, holding a slice of bread.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.474,
+    26.549
+   ],
+   [
+    "landlord",
+    26.599,
+    27.049
+   ],
+   [
+    "slides",
+    27.124,
+    27.574
+   ],
+   [
+    "by",
+    27.624,
+    27.824
+   ],
+   [
+    "on",
+    27.849,
+    27.924
+   ],
+   [
+    "his",
+    27.949,
+    28.074
+   ],
+   [
+    "back,",
+    28.124,
+    28.424
+   ],
+   [
+    "holding",
+    28.499,
+    28.824
+   ],
+   [
+    "a",
+    28.849,
+    28.899
+   ],
+   [
+    "slice",
+    28.974,
+    29.299
+   ],
+   [
+    "of",
+    29.324,
+    29.399
+   ],
+   [
+    "bread.",
+    29.474,
+    29.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
