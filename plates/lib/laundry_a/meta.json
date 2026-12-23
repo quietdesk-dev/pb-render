@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   -0.1,
+   0.75,
+   0.875
+  ],
+  "look": [
+   -0.16,
+   0.67,
+   -1.1
+  ],
+  "fov": 47
+ },
+ "focus": 1.4792312192487016,
+ "points": {
+  "standFeet": [
+   800.4,
+   2930.7,
+   0.8696
+  ],
+  "standChest": [
+   800.3,
+   1690.9,
+   0.8676
+  ],
+  "standHead": [
+   800.2,
+   1173.1,
+   0.8668
+  ],
+  "rightFeet": [
+   1606.4,
+   2916.4,
+   0.8708
+  ],
+  "rightChest": [
+   1618.5,
+   1687.4,
+   0.8688
+  ],
+  "rightHead": [
+   1623.6,
+   1174.3,
+   0.868
+  ],
+  "washerDoor": [
+   233.3,
+   2349.4,
+   0.8838
+  ],
+  "dryerDoor": [
+   987.2,
+   2356.6,
+   0.883
+  ],
+  "topBasket": [
+   248.9,
+   1482.4,
+   0.8939
+  ],
+  "shelf": [
+   658.9,
+   1095.8,
+   0.899
+  ],
+  "floor": [
+   798.6,
+   2957.7,
+   0.8675
+  ]
+ },
+ "ppm": {
+  "standFeet": 2181.1,
+  "standChest": 2249.9,
+  "standHead": 2279,
+  "rightFeet": 2161.9,
+  "rightChest": 2229.4,
+  "rightHead": 2258,
+  "washerDoor": 1953.8,
+  "dryerDoor": 1967.5,
+  "topBasket": 1799.8,
+  "shelf": 1720.4,
+  "floor": 2217.6
+ },
+ "quads": {},
+ "notes": "LAUNDRY ROOM waist-up: a person right at the machines (standFeet), detergent shelf + clothes line behind the head"
+}
