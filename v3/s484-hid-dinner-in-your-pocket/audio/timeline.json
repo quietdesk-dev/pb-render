@@ -1,0 +1,662 @@
+{
+ "s484_001": {
+  "start": 0.0,
+  "end": 4.135,
+  "onsets": [],
+  "text": "This guy pocketed his dinner and got dragged through the house. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "pocketed",
+    0.576,
+    0.976
+   ],
+   [
+    "his",
+    1.001,
+    1.126
+   ],
+   [
+    "dinner",
+    1.201,
+    1.476
+   ],
+   [
+    "and",
+    1.526,
+    1.601
+   ],
+   [
+    "got",
+    1.651,
+    1.851
+   ],
+   [
+    "dragged",
+    1.926,
+    2.326
+   ],
+   [
+    "through",
+    2.376,
+    2.501
+   ],
+   [
+    "the",
+    2.526,
+    2.576
+   ],
+   [
+    "house.",
+    2.626,
+    3.02
+   ],
+   [
+    "Here's",
+    3.376,
+    3.626
+   ],
+   [
+    "why.",
+    3.701,
+    4.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s484_002": {
+  "start": 4.135,
+  "end": 7.015,
+  "onsets": [],
+  "text": "He's meeting his girlfriend's parents, and it's meatloaf night.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.401,
+    4.551
+   ],
+   [
+    "meeting",
+    4.626,
+    4.901
+   ],
+   [
+    "his",
+    4.926,
+    5.051
+   ],
+   [
+    "girlfriend's",
+    5.101,
+    5.56
+   ],
+   [
+    "parents,",
+    5.651,
+    6.051
+   ],
+   [
+    "and",
+    6.101,
+    6.176
+   ],
+   [
+    "it's",
+    6.201,
+    6.301
+   ],
+   [
+    "meatloaf",
+    6.376,
+    6.776
+   ],
+   [
+    "night.",
+    6.826,
+    7.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s484_003": {
+  "start": 7.015,
+  "end": 10.415,
+  "onsets": [],
+  "text": "It tastes like a wet shoe, but they're all watching him chew.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.451,
+    7.526
+   ],
+   [
+    "tastes",
+    7.601,
+    8.001
+   ],
+   [
+    "like",
+    8.026,
+    8.151
+   ],
+   [
+    "a",
+    8.176,
+    8.226
+   ],
+   [
+    "wet",
+    8.276,
+    8.451
+   ],
+   [
+    "shoe,",
+    8.551,
+    8.826
+   ],
+   [
+    "but",
+    8.876,
+    8.976
+   ],
+   [
+    "they're",
+    9.001,
+    9.15
+   ],
+   [
+    "all",
+    9.226,
+    9.401
+   ],
+   [
+    "watching",
+    9.451,
+    9.801
+   ],
+   [
+    "him",
+    9.826,
+    9.976
+   ],
+   [
+    "chew.",
+    10.051,
+    10.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s484_004": {
+  "start": 10.415,
+  "end": 14.475,
+  "onsets": [],
+  "text": "So when they look away, he slides the whole slice in his pocket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    10.851,
+    10.951
+   ],
+   [
+    "when",
+    11.001,
+    11.126
+   ],
+   [
+    "they",
+    11.151,
+    11.251
+   ],
+   [
+    "look",
+    11.301,
+    11.426
+   ],
+   [
+    "away,",
+    11.476,
+    11.851
+   ],
+   [
+    "he",
+    11.926,
+    12.026
+   ],
+   [
+    "slides",
+    12.101,
+    12.55
+   ],
+   [
+    "the",
+    12.601,
+    12.651
+   ],
+   [
+    "whole",
+    12.701,
+    12.926
+   ],
+   [
+    "slice",
+    13.001,
+    13.351
+   ],
+   [
+    "in",
+    13.376,
+    13.426
+   ],
+   [
+    "his",
+    13.451,
+    13.56
+   ],
+   [
+    "pocket.",
+    13.626,
+    13.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s484_005": {
+  "start": 14.475,
+  "end": 17.935,
+  "onsets": [],
+  "text": "Hot gravy starts running down his leg and into his sock.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hot",
+    14.757,
+    15.007
+   ],
+   [
+    "gravy",
+    15.057,
+    15.407
+   ],
+   [
+    "starts",
+    15.457,
+    15.782
+   ],
+   [
+    "running",
+    15.857,
+    16.107
+   ],
+   [
+    "down",
+    16.157,
+    16.332
+   ],
+   [
+    "his",
+    16.357,
+    16.482
+   ],
+   [
+    "leg",
+    16.557,
+    16.832
+   ],
+   [
+    "and",
+    16.882,
+    16.957
+   ],
+   [
+    "into",
+    16.982,
+    17.182
+   ],
+   [
+    "his",
+    17.207,
+    17.307
+   ],
+   [
+    "sock.",
+    17.382,
+    17.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s484_006": {
+  "start": 17.935,
+  "end": 21.325,
+  "onsets": [],
+  "text": "Their dog smells it, bites his pocket, and pulls him off the chair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Their",
+    18.132,
+    18.257
+   ],
+   [
+    "dog",
+    18.307,
+    18.632
+   ],
+   [
+    "smells",
+    18.707,
+    19.082
+   ],
+   [
+    "it,",
+    19.132,
+    19.232
+   ],
+   [
+    "bites",
+    19.307,
+    19.557
+   ],
+   [
+    "his",
+    19.582,
+    19.69
+   ],
+   [
+    "pocket,",
+    19.757,
+    20.132
+   ],
+   [
+    "and",
+    20.182,
+    20.257
+   ],
+   [
+    "pulls",
+    20.307,
+    20.532
+   ],
+   [
+    "him",
+    20.557,
+    20.657
+   ],
+   [
+    "off",
+    20.682,
+    20.832
+   ],
+   [
+    "the",
+    20.857,
+    20.907
+   ],
+   [
+    "chair.",
+    20.957,
+    21.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s484_007": {
+  "start": 21.325,
+  "end": 24.635,
+  "onsets": [],
+  "text": "They go around the table twice, then the pocket rips open.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    21.732,
+    21.807
+   ],
+   [
+    "go",
+    21.857,
+    21.982
+   ],
+   [
+    "around",
+    22.032,
+    22.257
+   ],
+   [
+    "the",
+    22.282,
+    22.332
+   ],
+   [
+    "table",
+    22.382,
+    22.72
+   ],
+   [
+    "twice,",
+    22.807,
+    23.257
+   ],
+   [
+    "then",
+    23.332,
+    23.432
+   ],
+   [
+    "the",
+    23.457,
+    23.507
+   ],
+   [
+    "pocket",
+    23.557,
+    23.932
+   ],
+   [
+    "rips",
+    23.982,
+    24.182
+   ],
+   [
+    "open.",
+    24.232,
+    24.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s484_008": {
+  "start": 24.635,
+  "end": 28.105,
+  "onsets": [],
+  "text": "It lands right at her mom's feet, and nobody says a word.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    25.007,
+    25.082
+   ],
+   [
+    "lands",
+    25.132,
+    25.457
+   ],
+   [
+    "right",
+    25.532,
+    25.757
+   ],
+   [
+    "at",
+    25.782,
+    25.832
+   ],
+   [
+    "her",
+    25.857,
+    25.932
+   ],
+   [
+    "mom's",
+    25.982,
+    26.307
+   ],
+   [
+    "feet,",
+    26.382,
+    26.582
+   ],
+   [
+    "and",
+    26.632,
+    26.707
+   ],
+   [
+    "nobody",
+    26.757,
+    27.132
+   ],
+   [
+    "says",
+    27.182,
+    27.332
+   ],
+   [
+    "a",
+    27.382,
+    27.432
+   ],
+   [
+    "word.",
+    27.507,
+    27.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s484_009": {
+  "start": 28.105,
+  "end": 31.345,
+  "onsets": [],
+  "text": "Her mom packs him the leftovers, right into his other pocket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    28.257,
+    28.332
+   ],
+   [
+    "mom",
+    28.382,
+    28.682
+   ],
+   [
+    "packs",
+    28.757,
+    29.007
+   ],
+   [
+    "him",
+    29.032,
+    29.132
+   ],
+   [
+    "the",
+    29.157,
+    29.207
+   ],
+   [
+    "leftovers,",
+    29.257,
+    29.94
+   ],
+   [
+    "right",
+    30.107,
+    30.307
+   ],
+   [
+    "into",
+    30.332,
+    30.532
+   ],
+   [
+    "his",
+    30.557,
+    30.657
+   ],
+   [
+    "other",
+    30.682,
+    30.88
+   ],
+   [
+    "pocket.",
+    30.932,
+    31.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
