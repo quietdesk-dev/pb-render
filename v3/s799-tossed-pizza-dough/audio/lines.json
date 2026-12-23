@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s799_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy threw a pizza, and the whole restaurant hit the floor. Here's why.",
+  "file": "audio/s799_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s799_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's new at the pizza place, and people are watching him.",
+  "file": "audio/s799_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s799_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So he throws it as high as he can.",
+  "file": "audio/s799_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s799_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It lands on the ceiling fan, and it doesn't come down.",
+  "file": "audio/s799_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s799_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The faster it spins, the longer it gets.",
+  "file": "audio/s799_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s799_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It takes a man's glasses, then a lady's wig, then a candle.",
+  "file": "audio/s799_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s799_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Everybody gets under the tables, and the baby thinks it's great.",
+  "file": "audio/s799_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s799_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The boss reaches for the switch, and it wraps around him.",
+  "file": "audio/s799_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s799_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The health inspector looks up, and a mushroom lands on her forehead.",
+  "file": "audio/s799_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

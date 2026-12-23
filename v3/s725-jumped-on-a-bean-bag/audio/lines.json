@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s725_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy jumped on a bean bag and disappeared. Here's what happened.",
+  "file": "audio/s725_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s725_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's huge, and he jumps on it from the top of the couch.",
+  "file": "audio/s725_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s725_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The zipper bursts, and about a million little white beads shoot out.",
+  "file": "audio/s725_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s725_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They're so light and so full of static that they stick to everything.",
+  "file": "audio/s725_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s725_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They fill the room up to his chin.",
+  "file": "audio/s725_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s725_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His mom opens the door, and now they fill the hallway.",
+  "file": "audio/s725_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s725_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets the vacuum, and it blows them out the back.",
+  "file": "audio/s725_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s725_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a snowstorm in there. The dog comes out white.",
+  "file": "audio/s725_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s725_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Three months later, he sneezes at graduation, and a little white bead flies out.",
+  "file": "audio/s725_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

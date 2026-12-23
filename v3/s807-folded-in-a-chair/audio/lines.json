@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s807_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl sat down at a campsite and had to be unfolded. Here's what happened.",
+  "file": "audio/s807_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s807_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She's tired, so she opens a folding chair and sits.",
+  "file": "audio/s807_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s807_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It wasn't open all the way.",
+  "file": "audio/s807_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s807_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It snaps shut with her in it, and now her knees are next to her ears.",
+  "file": "audio/s807_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s807_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She falls over, and she starts to roll down the hill.",
+  "file": "audio/s807_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s807_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She rolls past two tents and stops in the lake.",
+  "file": "audio/s807_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s807_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her friends pull on her arms, and the chair just gets tighter.",
+  "file": "audio/s807_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s807_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A ranger reads the instructions out loud, twice.",
+  "file": "audio/s807_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s807_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He finally gets her into the little carry bag, and nobody knows how.",
+  "file": "audio/s807_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

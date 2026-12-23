@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s849_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy ate a fortune cookie, and agents came for him. Here's why.",
+  "file": "audio/s849_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s849_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are lucky numbers on the back, so he plays them.",
+  "file": "audio/s849_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s849_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets almost all of them, and he wins a hundred thousand dollars.",
+  "file": "audio/s849_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s849_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But that same night, a hundred other people win too.",
+  "file": "audio/s849_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s849_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "That never happens, so the lottery thinks somebody cheated.",
+  "file": "audio/s849_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s849_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They ask him where he got the numbers, and he says, a cookie.",
+  "file": "audio/s849_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s849_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the next guy says it, and the next lady, and the next.",
+  "file": "audio/s849_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s849_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So they go to the cookie factory, and the machine is still printing them.",
+  "file": "audio/s849_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s849_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He gets his money, and his next cookie says, nice try.",
+  "file": "audio/s849_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

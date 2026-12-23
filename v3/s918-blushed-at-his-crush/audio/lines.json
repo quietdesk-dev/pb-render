@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s918_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy blushed, and somebody called an ambulance. Here's why.",
+  "file": "audio/s918_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s918_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The girl he's liked for three years turns around, and she says hi.",
+  "file": "audio/s918_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s918_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When you're embarrassed, extra blood runs to your face.",
+  "file": "audio/s918_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s918_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Somebody says he's turning red, so he turns redder.",
+  "file": "audio/s918_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s918_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The nurse has a thermometer, and guess who's holding it.",
+  "file": "audio/s918_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s918_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She puts her hand on his forehead, and the thermometer goes all the way up.",
+  "file": "audio/s918_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s918_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two men roll him out, and he can't say why he's like this.",
+  "file": "audio/s918_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s918_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She asks if she can ride with him.",
+  "file": "audio/s918_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s918_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They turn off the lights on the ambulance, because they don't need them.",
+  "file": "audio/s918_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s820_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy got a ride to school and ran for his life. Here's why.",
+  "file": "audio/s820_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s820_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He asks his dad to let him out one block away.",
+  "file": "audio/s820_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s820_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad says sure, and he even winks.",
+  "file": "audio/s820_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s820_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then the car rolls along right next to him, at walking speed.",
+  "file": "audio/s820_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s820_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The window comes down, and his baby song comes out, very loud.",
+  "file": "audio/s820_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s820_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks faster. The car goes faster.",
+  "file": "audio/s820_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s820_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He cuts across the grass, and his dad gets out and runs, too.",
+  "file": "audio/s820_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s820_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad's in slippers, holding up a lunch bag with a heart on it.",
+  "file": "audio/s820_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s820_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By spring, five other kids are paying his dad for a ride.",
+  "file": "audio/s820_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

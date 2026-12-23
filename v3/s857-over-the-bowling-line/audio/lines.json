@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s857_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl went bowling and vanished in front of everyone. Here's what happened.",
+  "file": "audio/s857_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s857_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She wants to throw it hard, so she takes a running start.",
+  "file": "audio/s857_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s857_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her foot goes over the line.",
+  "file": "audio/s857_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s857_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Past that line, the floor's covered in oil.",
+  "file": "audio/s857_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s857_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her feet go up, and she slides down the lane on her back.",
+  "file": "audio/s857_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s857_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She hits the pins, and all ten of them go down.",
+  "file": "audio/s857_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s857_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she slides into the dark hole at the end, and a gate comes down.",
+  "file": "audio/s857_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s857_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a lot of noise, and one shoe comes back with the balls.",
+  "file": "audio/s857_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s857_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The machine sets her up with the pins, and her friends still need a spare.",
+  "file": "audio/s857_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

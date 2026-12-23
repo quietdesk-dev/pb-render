@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s675_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy slid down the stairs and didn't stop until downtown. Here's what happened.",
+  "file": "audio/s675_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s675_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts his mattress on the stairs and gets on, headfirst.",
+  "file": "audio/s675_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s675_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's much faster than he thought.",
+  "file": "audio/s675_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s675_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad's at the front door, paying for a pizza.",
+  "file": "audio/s675_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s675_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His dad jumps left, the pizza guy jumps right, and the mattress goes between them.",
+  "file": "audio/s675_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s675_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Outside, the whole street's covered in ice, and it's all downhill.",
+  "file": "audio/s675_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s675_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He passes his school, and his teacher waves.",
+  "file": "audio/s675_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s675_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He passes a snowplow, and the driver moves over for him.",
+  "file": "audio/s675_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s675_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the bottom, a bus opens its doors, and he shows the driver his pass.",
+  "file": "audio/s675_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

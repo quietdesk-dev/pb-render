@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s907_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy went to the gym alone and almost didn't leave. Here's why.",
+  "file": "audio/s907_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s907_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's midnight, and he's got the whole gym to himself.",
+  "file": "audio/s907_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s907_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He wants to lift one more, and one more is too many.",
+  "file": "audio/s907_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s907_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His arms quit, and the bar comes down on his chest.",
+  "file": "audio/s907_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s907_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't breathe in all the way, so he can't yell.",
+  "file": "audio/s907_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s907_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then it rolls toward his neck.",
+  "file": "audio/s907_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s907_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "People really do get trapped like that when there's nobody to help.",
+  "file": "audio/s907_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s907_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He kicks his shoe at the door, and the cleaning lady looks in.",
+  "file": "audio/s907_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s907_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She lifts it off with one hand and keeps vacuuming.",
+  "file": "audio/s907_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

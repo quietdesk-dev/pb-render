@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s737_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy rented a paddleboat and almost drowned on a date. Here's why.",
+  "file": "audio/s737_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s737_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a first date, and he wants to show her the baby swans.",
+  "file": "audio/s737_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s737_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He pedals right up to the nest.",
+  "file": "audio/s737_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s737_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When swans have a nest, they'll go after people in small boats.",
+  "file": "audio/s737_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s737_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Dad swan comes across the water like a fighter jet.",
+  "file": "audio/s737_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s737_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He falls in, and every time he comes up, the swan pushes him down.",
+  "file": "audio/s737_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s737_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The dock guy throws him a ring and pulls him in.",
+  "file": "audio/s737_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s737_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His date's still in the boat, because the swan doesn't mind her.",
+  "file": "audio/s737_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s737_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The swan rides back to the dock in his seat, next to his date.",
+  "file": "audio/s737_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

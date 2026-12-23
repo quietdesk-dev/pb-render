@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s628_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl stepped in a puddle and disappeared. Here's why.",
+  "file": "audio/s628_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s628_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It rained all night, and the whole street is full of puddles.",
+  "file": "audio/s628_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s628_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "But under this one, water froze in the cracks and broke the road apart.",
+  "file": "audio/s628_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s628_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So it isn't a puddle, and she goes in up to her neck.",
+  "file": "audio/s628_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s628_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A bus drives by and puts the rest of the puddle on her head.",
+  "file": "audio/s628_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s628_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man in a vest shows up, and he's from the city.",
+  "file": "audio/s628_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s628_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He puts the cone on her head and goes to lunch.",
+  "file": "audio/s628_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s628_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Cars drive around her very carefully.",
+  "file": "audio/s628_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s628_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man asks her if the water's warm, and he starts taking off his shoes.",
+  "file": "audio/s628_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

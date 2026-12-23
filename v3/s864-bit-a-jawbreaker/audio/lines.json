@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s864_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl bit a candy and couldn't open her mouth for weeks. Here's why.",
+  "file": "audio/s864_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s864_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's as big as a tennis ball, and she's been licking it for days.",
+  "file": "audio/s864_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s864_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gets bored, and she wants to know what's in the middle.",
+  "file": "audio/s864_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s864_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So she puts it in her back teeth and bites with everything she's got.",
+  "file": "audio/s864_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s864_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There's a crack, and it's not the candy.",
+  "file": "audio/s864_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s864_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the hospital, the doctor shows her the picture of her jaw.",
+  "file": "audio/s864_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s864_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They wire her mouth shut, and it stays shut for weeks.",
+  "file": "audio/s864_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s864_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She has pizza through a straw.",
+  "file": "audio/s864_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s864_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother uses the candy as a doorstop, and it dents the door.",
+  "file": "audio/s864_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

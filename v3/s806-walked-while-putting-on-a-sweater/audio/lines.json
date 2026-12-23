@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s806_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy pulled on a sweater and had to be rescued. Here's what happened.",
+  "file": "audio/s806_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s806_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He's late for a movie, so he puts it on while he walks.",
+  "file": "audio/s806_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s806_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His head goes in, and it doesn't come out.",
+  "file": "audio/s806_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s806_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't see, and both his arms are straight up.",
+  "file": "audio/s806_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s806_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A lady thinks he's waving, so she waves back.",
+  "file": "audio/s806_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s806_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He steps on the escalator, and it takes him up, then he turns around.",
+  "file": "audio/s806_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s806_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He walks for ten minutes and doesn't get anywhere.",
+  "file": "audio/s806_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s806_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At last, he falls off the side and into the fountain.",
+  "file": "audio/s806_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s806_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The guard pulls him out, and his head's sticking out of the sleeve.",
+  "file": "audio/s806_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

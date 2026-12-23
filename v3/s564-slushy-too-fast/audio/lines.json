@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s564_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy drank a slushy and dropped to the floor. Here's why.",
+  "file": "audio/s564_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s564_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It's a hot day, and the slushy's as big as his head.",
+  "file": "audio/s564_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s564_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He sucks the whole thing down in ten seconds.",
+  "file": "audio/s564_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s564_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cold hits the roof of his mouth, and it hurts so bad.",
+  "file": "audio/s564_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s564_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His brain thinks the pain's in his forehead.",
+  "file": "audio/s564_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s564_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He grabs his head, grabs the candy rack, and they both go down.",
+  "file": "audio/s564_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s564_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The cashier thinks he's dying and calls for help.",
+  "file": "audio/s564_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s564_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When the ambulance gets there, he's fine, and he wants another.",
+  "file": "audio/s564_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s564_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A nice old lady puts a tiny winter hat on his forehead.",
+  "file": "audio/s564_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

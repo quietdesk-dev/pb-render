@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s566_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl talked into a fan and had to be cut free. Here's why.",
+  "file": "audio/s566_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s566_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It makes her sound like a robot, so she does it all afternoon.",
+  "file": "audio/s566_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s566_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then she goes around and tries it from the back.",
+  "file": "audio/s566_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s566_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The back of a fan pulls air in, and her hair goes with it.",
+  "file": "audio/s566_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s566_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It winds up fast, and her head stops at the metal.",
+  "file": "audio/s566_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s566_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her brother pulls the plug out of the wall.",
+  "file": "audio/s566_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s566_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They try to turn it backward, but it's wrapped tight.",
+  "file": "audio/s566_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s566_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Then her mom comes in with the big scissors.",
+  "file": "audio/s566_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s566_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "All summer, the fan spins her ponytail around, and it keeps the flies away.",
+  "file": "audio/s566_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

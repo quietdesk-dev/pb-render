@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s528_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl used an airplane bathroom and didn't come out until landing. Here's why.",
+  "file": "audio/s528_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s528_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The door folds in the middle, and it folds the wrong way.",
+  "file": "audio/s528_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s528_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She pushes, the crew pulls, and the handle comes off.",
+  "file": "audio/s528_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s528_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "There are four hours left.",
+  "file": "audio/s528_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s528_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They pass her notes under the door, so she passes notes back.",
+  "file": "audio/s528_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s528_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The last note says to sit down and hold on, because they're landing.",
+  "file": "audio/s528_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s528_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "When they land, a man with a drill takes the whole door off.",
+  "file": "audio/s528_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s528_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "At the gate, she walks out with the toilet paper stuck to her shoe.",
+  "file": "audio/s528_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s528_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Behind her, two hundred people are standing in line with their legs crossed.",
+  "file": "audio/s528_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

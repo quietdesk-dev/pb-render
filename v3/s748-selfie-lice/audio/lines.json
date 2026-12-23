@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s748_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl took a selfie and brought something home. Here's why.",
+  "file": "audio/s748_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s748_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her best friend wants to be in it, so they push their heads together.",
+  "file": "audio/s748_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s748_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Lice can't jump, but they can walk.",
+  "file": "audio/s748_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s748_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On Monday, she scratches, and she thinks it's the shampoo.",
+  "file": "audio/s748_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s748_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "By Friday, the whole class is scratching to the same beat.",
+  "file": "audio/s748_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s748_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The school nurse looks at her head and puts on a second hat.",
+  "file": "audio/s748_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s748_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Her mom combs her hair for five hours.",
+  "file": "audio/s748_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s748_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Even her teddy bears have to live in plastic bags.",
+  "file": "audio/s748_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s748_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "If you zoom in on the photo, a tiny family's in it, too, and they're posing.",
+  "file": "audio/s748_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

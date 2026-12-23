@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s787_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This girl fed a squirrel and shut down her whole school. Here's what happened.",
+  "file": "audio/s787_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s787_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "She gives it half of her granola bar, and it wants the rest.",
+  "file": "audio/s787_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s787_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "So it climbs into her backpack while she's not looking.",
+  "file": "audio/s787_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s787_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "In the middle of a math test, her bag moves.",
+  "file": "audio/s787_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s787_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The squirrel comes out, runs up the teacher, and sits on his head.",
+  "file": "audio/s787_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s787_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It goes into the ceiling, and they can hear it run from room to room.",
+  "file": "audio/s787_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s787_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "It comes down in the choir, and everybody hits a very high note.",
+  "file": "audio/s787_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s787_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The principal sends the whole school home.",
+  "file": "audio/s787_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s787_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "They find it asleep in the salad bar.",
+  "file": "audio/s787_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]

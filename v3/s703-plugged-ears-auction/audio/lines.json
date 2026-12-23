@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s703_001",
+  "panel": "short",
+  "speaker": "N",
+  "text": "This guy flew with a cold and lost all his money. Here's why.",
+  "file": "audio/s703_001_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s703_002",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His nose is stuffed, and his ears won't pop on the way down.",
+  "file": "audio/s703_002_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s703_003",
+  "panel": "short",
+  "speaker": "N",
+  "text": "The tubes to his ears are blocked, so everything sounds like it's under water.",
+  "file": "audio/s703_003_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s703_004",
+  "panel": "short",
+  "speaker": "N",
+  "text": "His grandpa takes him to a farm sale and tells him something important.",
+  "file": "audio/s703_004_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s703_005",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He can't hear a word, so he just nods.",
+  "file": "audio/s703_005_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s703_006",
+  "panel": "short",
+  "speaker": "N",
+  "text": "A man with a little hammer looks at him, so he nods again.",
+  "file": "audio/s703_006_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s703_007",
+  "panel": "short",
+  "speaker": "N",
+  "text": "He nods eleven times.",
+  "file": "audio/s703_007_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s703_008",
+  "panel": "short",
+  "speaker": "N",
+  "text": "Two days later, his ears pop, and he hears a moo.",
+  "file": "audio/s703_008_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ },
+ {
+  "id": "s703_009",
+  "panel": "short",
+  "speaker": "N",
+  "text": "On the flight home, his cow won't fit under the seat.",
+  "file": "audio/s703_009_N.wav",
+  "check": false,
+  "tone": 1,
+  "shorts": true,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15"
+ }
+]
