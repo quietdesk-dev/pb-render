@@ -1,0 +1,642 @@
+{
+ "s604_001": {
+  "start": 0.0,
+  "end": 4.315,
+  "onsets": [],
+  "text": "This guy ate pizza off the floor and landed in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.226
+   ],
+   [
+    "guy",
+    0.301,
+    0.576
+   ],
+   [
+    "ate",
+    0.626,
+    0.78
+   ],
+   [
+    "pizza",
+    0.876,
+    1.201
+   ],
+   [
+    "off",
+    1.251,
+    1.426
+   ],
+   [
+    "the",
+    1.451,
+    1.501
+   ],
+   [
+    "floor",
+    1.576,
+    1.876
+   ],
+   [
+    "and",
+    1.926,
+    2.001
+   ],
+   [
+    "landed",
+    2.051,
+    2.426
+   ],
+   [
+    "in",
+    2.451,
+    2.551
+   ],
+   [
+    "the",
+    2.551,
+    2.601
+   ],
+   [
+    "hospital.",
+    2.651,
+    3.18
+   ],
+   [
+    "Here's",
+    3.476,
+    3.726
+   ],
+   [
+    "why.",
+    3.801,
+    4.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s604_002": {
+  "start": 4.315,
+  "end": 7.875,
+  "onsets": [],
+  "text": "His last slice slides off the plate and lands cheese down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    4.576,
+    4.726
+   ],
+   [
+    "last",
+    4.776,
+    5.051
+   ],
+   [
+    "slice",
+    5.126,
+    5.476
+   ],
+   [
+    "slides",
+    5.551,
+    5.976
+   ],
+   [
+    "off",
+    6.026,
+    6.201
+   ],
+   [
+    "the",
+    6.226,
+    6.276
+   ],
+   [
+    "plate",
+    6.351,
+    6.626
+   ],
+   [
+    "and",
+    6.676,
+    6.751
+   ],
+   [
+    "lands",
+    6.801,
+    7.151
+   ],
+   [
+    "cheese",
+    7.201,
+    7.476
+   ],
+   [
+    "down.",
+    7.526,
+    7.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s604_003": {
+  "start": 7.875,
+  "end": 10.265,
+  "onsets": [],
+  "text": "He counts to three, picks it up, and eats it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.226,
+    8.301
+   ],
+   [
+    "counts",
+    8.351,
+    8.651
+   ],
+   [
+    "to",
+    8.701,
+    8.776
+   ],
+   [
+    "three,",
+    8.851,
+    9.2
+   ],
+   [
+    "picks",
+    9.276,
+    9.451
+   ],
+   [
+    "it",
+    9.476,
+    9.526
+   ],
+   [
+    "up,",
+    9.576,
+    9.726
+   ],
+   [
+    "and",
+    9.776,
+    9.851
+   ],
+   [
+    "eats",
+    9.901,
+    10.126
+   ],
+   [
+    "it.",
+    10.176,
+    10.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s604_004": {
+  "start": 10.265,
+  "end": 13.535,
+  "onsets": [],
+  "text": "But germs can jump on in less than a second.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    10.701,
+    10.801
+   ],
+   [
+    "germs",
+    10.851,
+    11.276
+   ],
+   [
+    "can",
+    11.326,
+    11.451
+   ],
+   [
+    "jump",
+    11.501,
+    11.776
+   ],
+   [
+    "on",
+    11.926,
+    12.026
+   ],
+   [
+    "in",
+    12.076,
+    12.151
+   ],
+   [
+    "less",
+    12.201,
+    12.401
+   ],
+   [
+    "than",
+    12.451,
+    12.576
+   ],
+   [
+    "a",
+    12.576,
+    12.701
+   ],
+   [
+    "second.",
+    12.701,
+    13.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s604_005": {
+  "start": 13.535,
+  "end": 16.845,
+  "onsets": [],
+  "text": "And an hour ago, his mom dropped raw chicken right there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    13.818,
+    13.893
+   ],
+   [
+    "an",
+    13.918,
+    13.968
+   ],
+   [
+    "hour",
+    14.018,
+    14.268
+   ],
+   [
+    "ago,",
+    14.318,
+    14.593
+   ],
+   [
+    "his",
+    14.643,
+    14.768
+   ],
+   [
+    "mom",
+    14.843,
+    15.168
+   ],
+   [
+    "dropped",
+    15.218,
+    15.543
+   ],
+   [
+    "raw",
+    15.593,
+    15.793
+   ],
+   [
+    "chicken",
+    15.843,
+    16.193
+   ],
+   [
+    "right",
+    16.243,
+    16.41
+   ],
+   [
+    "there.",
+    16.518,
+    16.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s604_006": {
+  "start": 16.845,
+  "end": 19.005,
+  "onsets": [],
+  "text": "By the next night, he's hugging the toilet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    17.193,
+    17.293
+   ],
+   [
+    "the",
+    17.318,
+    17.368
+   ],
+   [
+    "next",
+    17.418,
+    17.668
+   ],
+   [
+    "night,",
+    17.718,
+    17.918
+   ],
+   [
+    "he's",
+    17.993,
+    18.143
+   ],
+   [
+    "hugging",
+    18.193,
+    18.468
+   ],
+   [
+    "the",
+    18.493,
+    18.543
+   ],
+   [
+    "toilet.",
+    18.618,
+    18.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s604_007": {
+  "start": 19.005,
+  "end": 22.115,
+  "onsets": [],
+  "text": "He can't keep water down, so his mom drives him in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.368,
+    19.443
+   ],
+   [
+    "can't",
+    19.493,
+    19.7
+   ],
+   [
+    "keep",
+    19.768,
+    19.993
+   ],
+   [
+    "water",
+    20.043,
+    20.268
+   ],
+   [
+    "down,",
+    20.318,
+    20.618
+   ],
+   [
+    "so",
+    20.693,
+    20.793
+   ],
+   [
+    "his",
+    20.818,
+    20.943
+   ],
+   [
+    "mom",
+    21.018,
+    21.343
+   ],
+   [
+    "drives",
+    21.393,
+    21.718
+   ],
+   [
+    "him",
+    21.743,
+    21.868
+   ],
+   [
+    "in.",
+    21.893,
+    22.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s604_008": {
+  "start": 22.115,
+  "end": 25.055,
+  "onsets": [],
+  "text": "They hook him up to a bag, and he's there for days.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    22.468,
+    22.543
+   ],
+   [
+    "hook",
+    22.593,
+    22.718
+   ],
+   [
+    "him",
+    22.743,
+    22.843
+   ],
+   [
+    "up",
+    22.868,
+    22.968
+   ],
+   [
+    "to",
+    23.018,
+    23.093
+   ],
+   [
+    "a",
+    23.143,
+    23.193
+   ],
+   [
+    "bag,",
+    23.243,
+    23.568
+   ],
+   [
+    "and",
+    23.618,
+    23.693
+   ],
+   [
+    "he's",
+    23.743,
+    23.918
+   ],
+   [
+    "there",
+    23.968,
+    24.118
+   ],
+   [
+    "for",
+    24.168,
+    24.268
+   ],
+   [
+    "days.",
+    24.318,
+    24.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s604_009": {
+  "start": 25.055,
+  "end": 28.66,
+  "onsets": [],
+  "text": "The next time he drops a slice, the dog sniffs it and backs away.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.193,
+    25.243
+   ],
+   [
+    "next",
+    25.293,
+    25.518
+   ],
+   [
+    "time",
+    25.568,
+    25.768
+   ],
+   [
+    "he",
+    25.793,
+    25.868
+   ],
+   [
+    "drops",
+    25.918,
+    26.218
+   ],
+   [
+    "a",
+    26.243,
+    26.268
+   ],
+   [
+    "slice,",
+    26.343,
+    26.768
+   ],
+   [
+    "the",
+    26.818,
+    26.868
+   ],
+   [
+    "dog",
+    26.918,
+    27.193
+   ],
+   [
+    "sniffs",
+    27.268,
+    27.618
+   ],
+   [
+    "it",
+    27.668,
+    27.743
+   ],
+   [
+    "and",
+    27.768,
+    27.843
+   ],
+   [
+    "backs",
+    27.893,
+    28.168
+   ],
+   [
+    "away.",
+    28.218,
+    28.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
