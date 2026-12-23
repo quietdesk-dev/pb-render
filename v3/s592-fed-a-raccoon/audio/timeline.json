@@ -1,0 +1,617 @@
+{
+ "s592_001": {
+  "start": 0.0,
+  "end": 3.595,
+  "onsets": [],
+  "text": "This girl fed a raccoon and had to call the police. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "fed",
+    0.551,
+    0.676
+   ],
+   [
+    "a",
+    0.676,
+    0.776
+   ],
+   [
+    "raccoon",
+    0.776,
+    1.301
+   ],
+   [
+    "and",
+    1.351,
+    1.426
+   ],
+   [
+    "had",
+    1.476,
+    1.626
+   ],
+   [
+    "to",
+    1.626,
+    1.651
+   ],
+   [
+    "call",
+    1.751,
+    1.976
+   ],
+   [
+    "the",
+    2.001,
+    2.051
+   ],
+   [
+    "police.",
+    2.101,
+    2.62
+   ],
+   [
+    "Here's",
+    2.901,
+    3.151
+   ],
+   [
+    "why.",
+    3.226,
+    3.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s592_002": {
+  "start": 3.595,
+  "end": 7.215,
+  "onsets": [],
+  "text": "A raccoon knocks on her back door, and it's so cute that she feeds it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    3.951,
+    4.001
+   ],
+   [
+    "raccoon",
+    4.051,
+    4.576
+   ],
+   [
+    "knocks",
+    4.626,
+    4.901
+   ],
+   [
+    "on",
+    4.926,
+    5.001
+   ],
+   [
+    "her",
+    5.026,
+    5.101
+   ],
+   [
+    "back",
+    5.151,
+    5.32
+   ],
+   [
+    "door,",
+    5.426,
+    5.651
+   ],
+   [
+    "and",
+    5.701,
+    5.776
+   ],
+   [
+    "it's",
+    5.801,
+    5.876
+   ],
+   [
+    "so",
+    5.926,
+    6.1
+   ],
+   [
+    "cute",
+    6.201,
+    6.44
+   ],
+   [
+    "that",
+    6.551,
+    6.626
+   ],
+   [
+    "she",
+    6.676,
+    6.751
+   ],
+   [
+    "feeds",
+    6.826,
+    7.101
+   ],
+   [
+    "it.",
+    7.151,
+    7.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s592_003": {
+  "start": 7.215,
+  "end": 9.465,
+  "onsets": [],
+  "text": "The next night, it brings its kids.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.701,
+    7.751
+   ],
+   [
+    "next",
+    7.801,
+    8.051
+   ],
+   [
+    "night,",
+    8.101,
+    8.301
+   ],
+   [
+    "it",
+    8.351,
+    8.401
+   ],
+   [
+    "brings",
+    8.451,
+    8.701
+   ],
+   [
+    "its",
+    8.726,
+    8.87
+   ],
+   [
+    "kids.",
+    8.951,
+    9.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s592_004": {
+  "start": 9.465,
+  "end": 12.985,
+  "onsets": [],
+  "text": "A week later, there are a hundred raccoons on the lawn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    9.691,
+    9.851
+   ],
+   [
+    "week",
+    9.851,
+    10.051
+   ],
+   [
+    "later,",
+    10.101,
+    10.426
+   ],
+   [
+    "there",
+    10.501,
+    10.626
+   ],
+   [
+    "are",
+    10.676,
+    10.751
+   ],
+   [
+    "a",
+    10.751,
+    10.876
+   ],
+   [
+    "hundred",
+    10.876,
+    11.251
+   ],
+   [
+    "raccoons",
+    11.301,
+    11.901
+   ],
+   [
+    "on",
+    11.951,
+    12.051
+   ],
+   [
+    "the",
+    12.051,
+    12.126
+   ],
+   [
+    "lawn.",
+    12.176,
+    12.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s592_005": {
+  "start": 12.985,
+  "end": 15.725,
+  "onsets": [],
+  "text": "It really happened to a woman in Washington State.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    13.263,
+    13.338
+   ],
+   [
+    "really",
+    13.388,
+    13.638
+   ],
+   [
+    "happened",
+    13.688,
+    13.988
+   ],
+   [
+    "to",
+    14.038,
+    14.138
+   ],
+   [
+    "a",
+    14.188,
+    14.238
+   ],
+   [
+    "woman",
+    14.313,
+    14.613
+   ],
+   [
+    "in",
+    14.663,
+    14.763
+   ],
+   [
+    "Washington",
+    14.838,
+    15.413
+   ],
+   [
+    "State.",
+    15.463,
+    15.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s592_006": {
+  "start": 15.725,
+  "end": 18.725,
+  "onsets": [],
+  "text": "They scratch at every door, and she can't get to her car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    16.038,
+    16.138
+   ],
+   [
+    "scratch",
+    16.213,
+    16.588
+   ],
+   [
+    "at",
+    16.613,
+    16.663
+   ],
+   [
+    "every",
+    16.713,
+    16.963
+   ],
+   [
+    "door,",
+    17.038,
+    17.313
+   ],
+   [
+    "and",
+    17.363,
+    17.438
+   ],
+   [
+    "she",
+    17.488,
+    17.563
+   ],
+   [
+    "can't",
+    17.613,
+    17.813
+   ],
+   [
+    "get",
+    17.863,
+    17.988
+   ],
+   [
+    "to",
+    18.038,
+    18.088
+   ],
+   [
+    "her",
+    18.113,
+    18.188
+   ],
+   [
+    "car.",
+    18.263,
+    18.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s592_007": {
+  "start": 18.725,
+  "end": 21.355,
+  "onsets": [],
+  "text": "The police send one guy with a flashlight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.063,
+    19.113
+   ],
+   [
+    "police",
+    19.163,
+    19.538
+   ],
+   [
+    "send",
+    19.613,
+    19.888
+   ],
+   [
+    "one",
+    19.963,
+    20.138
+   ],
+   [
+    "guy",
+    20.188,
+    20.488
+   ],
+   [
+    "with",
+    20.538,
+    20.638
+   ],
+   [
+    "a",
+    20.663,
+    20.688
+   ],
+   [
+    "flashlight.",
+    20.763,
+    21.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s592_008": {
+  "start": 21.355,
+  "end": 24.425,
+  "onsets": [],
+  "text": "He tells them all to go home, and nobody moves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    21.713,
+    21.788
+   ],
+   [
+    "tells",
+    21.838,
+    22.088
+   ],
+   [
+    "them",
+    22.113,
+    22.213
+   ],
+   [
+    "all",
+    22.263,
+    22.413
+   ],
+   [
+    "to",
+    22.463,
+    22.513
+   ],
+   [
+    "go",
+    22.563,
+    22.738
+   ],
+   [
+    "home,",
+    22.788,
+    23.113
+   ],
+   [
+    "and",
+    23.188,
+    23.263
+   ],
+   [
+    "nobody",
+    23.313,
+    23.688
+   ],
+   [
+    "moves.",
+    23.738,
+    24.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s592_009": {
+  "start": 24.425,
+  "end": 27.62,
+  "onsets": [],
+  "text": "Then he unwraps his sandwich, and a hundred little heads turn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    24.588,
+    24.738
+   ],
+   [
+    "he",
+    24.788,
+    24.888
+   ],
+   [
+    "unwraps",
+    24.963,
+    25.363
+   ],
+   [
+    "his",
+    25.388,
+    25.488
+   ],
+   [
+    "sandwich,",
+    25.563,
+    26.063
+   ],
+   [
+    "and",
+    26.113,
+    26.188
+   ],
+   [
+    "a",
+    26.213,
+    26.238
+   ],
+   [
+    "hundred",
+    26.288,
+    26.613
+   ],
+   [
+    "little",
+    26.638,
+    26.788
+   ],
+   [
+    "heads",
+    26.838,
+    27.063
+   ],
+   [
+    "turn.",
+    27.138,
+    27.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

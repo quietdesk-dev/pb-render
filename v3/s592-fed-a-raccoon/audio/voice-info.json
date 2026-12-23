@@ -1,0 +1,18 @@
+{
+ "stub": "s592-fed-a-raccoon",
+ "mode": "plain",
+ "phonemes": 514,
+ "batches": [
+  [
+   234,
+   279
+  ]
+ ],
+ "take_s": 27.932,
+ "words": 96,
+ "words_per_s": 3.44,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.849,
+ "problems": []
+}
