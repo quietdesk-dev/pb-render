@@ -1,0 +1,647 @@
+{
+ "s427_001": {
+  "start": 0.0,
+  "end": 3.305,
+  "onsets": [],
+  "text": "This girl picked up a stick and needed an ambulance. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.49
+   ],
+   [
+    "picked",
+    0.551,
+    0.726
+   ],
+   [
+    "up",
+    0.751,
+    0.851
+   ],
+   [
+    "a",
+    0.876,
+    0.901
+   ],
+   [
+    "stick",
+    0.976,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "needed",
+    1.451,
+    1.676
+   ],
+   [
+    "an",
+    1.701,
+    1.751
+   ],
+   [
+    "ambulance.",
+    1.801,
+    2.42
+   ],
+   [
+    "Here's",
+    2.576,
+    2.826
+   ],
+   [
+    "why.",
+    2.901,
+    3.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s427_002": {
+  "start": 3.305,
+  "end": 5.565,
+  "onsets": [],
+  "text": "Her mom asks her to clean up the yard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    3.626,
+    3.726
+   ],
+   [
+    "mom",
+    3.776,
+    4.101
+   ],
+   [
+    "asks",
+    4.176,
+    4.451
+   ],
+   [
+    "her",
+    4.476,
+    4.551
+   ],
+   [
+    "to",
+    4.576,
+    4.651
+   ],
+   [
+    "clean",
+    4.701,
+    4.901
+   ],
+   [
+    "up",
+    4.926,
+    5.051
+   ],
+   [
+    "the",
+    5.076,
+    5.126
+   ],
+   [
+    "yard.",
+    5.176,
+    5.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s427_003": {
+  "start": 5.565,
+  "end": 8.705,
+  "onsets": [],
+  "text": "She grabs a pile of leaves and a thick brown stick.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    5.901,
+    5.976
+   ],
+   [
+    "grabs",
+    6.026,
+    6.351
+   ],
+   [
+    "a",
+    6.376,
+    6.401
+   ],
+   [
+    "pile",
+    6.476,
+    6.801
+   ],
+   [
+    "of",
+    6.826,
+    6.901
+   ],
+   [
+    "leaves",
+    6.976,
+    7.376
+   ],
+   [
+    "and",
+    7.426,
+    7.501
+   ],
+   [
+    "a",
+    7.526,
+    7.576
+   ],
+   [
+    "thick",
+    7.676,
+    7.84
+   ],
+   [
+    "brown",
+    7.926,
+    8.301
+   ],
+   [
+    "stick.",
+    8.376,
+    8.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s427_004": {
+  "start": 8.705,
+  "end": 11.015,
+  "onsets": [],
+  "text": "The stick bends, and then it bites her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.076,
+    9.126
+   ],
+   [
+    "stick",
+    9.176,
+    9.401
+   ],
+   [
+    "bends,",
+    9.476,
+    9.851
+   ],
+   [
+    "and",
+    9.901,
+    9.976
+   ],
+   [
+    "then",
+    10.001,
+    10.101
+   ],
+   [
+    "it",
+    10.126,
+    10.176
+   ],
+   [
+    "bites",
+    10.226,
+    10.476
+   ],
+   [
+    "her.",
+    10.501,
+    10.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s427_005": {
+  "start": 11.015,
+  "end": 14.385,
+  "onsets": [],
+  "text": "It's a copperhead, a snake that looks like dead leaves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    11.076,
+    11.201
+   ],
+   [
+    "a",
+    11.226,
+    11.276
+   ],
+   [
+    "copperhead,",
+    11.351,
+    11.976
+   ],
+   [
+    "a",
+    12.051,
+    12.101
+   ],
+   [
+    "snake",
+    12.176,
+    12.49
+   ],
+   [
+    "that",
+    12.551,
+    12.701
+   ],
+   [
+    "looks",
+    12.751,
+    12.976
+   ],
+   [
+    "like",
+    13.026,
+    13.201
+   ],
+   [
+    "dead",
+    13.276,
+    13.501
+   ],
+   [
+    "leaves.",
+    13.551,
+    14.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s427_006": {
+  "start": 14.385,
+  "end": 18.255,
+  "onsets": [],
+  "text": "Her hand puffs up like a rubber glove, and then her arm does too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    14.671,
+    14.771
+   ],
+   [
+    "hand",
+    14.821,
+    15.08
+   ],
+   [
+    "puffs",
+    15.146,
+    15.421
+   ],
+   [
+    "up",
+    15.446,
+    15.596
+   ],
+   [
+    "like",
+    15.621,
+    15.746
+   ],
+   [
+    "a",
+    15.771,
+    15.821
+   ],
+   [
+    "rubber",
+    15.896,
+    16.146
+   ],
+   [
+    "glove,",
+    16.221,
+    16.571
+   ],
+   [
+    "and",
+    16.621,
+    16.696
+   ],
+   [
+    "then",
+    16.721,
+    16.821
+   ],
+   [
+    "her",
+    16.846,
+    16.97
+   ],
+   [
+    "arm",
+    17.046,
+    17.321
+   ],
+   [
+    "does",
+    17.371,
+    17.59
+   ],
+   [
+    "too.",
+    17.671,
+    17.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s427_007": {
+  "start": 18.255,
+  "end": 21.555,
+  "onsets": [],
+  "text": "Her mom calls nine-one-one, and an ambulance flies over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    18.321,
+    18.421
+   ],
+   [
+    "mom",
+    18.496,
+    18.846
+   ],
+   [
+    "calls",
+    18.896,
+    19.196
+   ],
+   [
+    "nine-one-one,",
+    19.271,
+    19.921
+   ],
+   [
+    "and",
+    19.971,
+    20.046
+   ],
+   [
+    "an",
+    20.071,
+    20.146
+   ],
+   [
+    "ambulance",
+    20.221,
+    20.721
+   ],
+   [
+    "flies",
+    20.796,
+    21.146
+   ],
+   [
+    "over.",
+    21.196,
+    21.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s427_008": {
+  "start": 21.555,
+  "end": 26.085,
+  "onsets": [],
+  "text": "The hospital gives her medicine that fights the venom, and the swelling stops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.921,
+    21.971
+   ],
+   [
+    "hospital",
+    22.021,
+    22.521
+   ],
+   [
+    "gives",
+    22.571,
+    22.771
+   ],
+   [
+    "her",
+    22.796,
+    22.896
+   ],
+   [
+    "medicine",
+    22.946,
+    23.371
+   ],
+   [
+    "that",
+    23.421,
+    23.571
+   ],
+   [
+    "fights",
+    23.646,
+    23.921
+   ],
+   [
+    "the",
+    23.971,
+    24.021
+   ],
+   [
+    "venom,",
+    24.071,
+    24.4
+   ],
+   [
+    "and",
+    24.571,
+    24.646
+   ],
+   [
+    "the",
+    24.671,
+    24.721
+   ],
+   [
+    "swelling",
+    24.796,
+    25.171
+   ],
+   [
+    "stops.",
+    25.246,
+    25.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s427_009": {
+  "start": 26.085,
+  "end": 29.81,
+  "onsets": [],
+  "text": "The next day, her dog brings her a stick, and she's on top of the fridge.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.246,
+    26.296
+   ],
+   [
+    "next",
+    26.346,
+    26.58
+   ],
+   [
+    "day,",
+    26.646,
+    26.846
+   ],
+   [
+    "her",
+    26.896,
+    26.996
+   ],
+   [
+    "dog",
+    27.071,
+    27.396
+   ],
+   [
+    "brings",
+    27.446,
+    27.696
+   ],
+   [
+    "her",
+    27.721,
+    27.796
+   ],
+   [
+    "a",
+    27.796,
+    27.946
+   ],
+   [
+    "stick,",
+    27.946,
+    28.271
+   ],
+   [
+    "and",
+    28.346,
+    28.421
+   ],
+   [
+    "she's",
+    28.471,
+    28.646
+   ],
+   [
+    "on",
+    28.721,
+    28.796
+   ],
+   [
+    "top",
+    28.846,
+    29.071
+   ],
+   [
+    "of",
+    29.096,
+    29.171
+   ],
+   [
+    "the",
+    29.171,
+    29.221
+   ],
+   [
+    "fridge.",
+    29.296,
+    29.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
