@@ -1,0 +1,622 @@
+{
+ "s512_001": {
+  "start": 0.0,
+  "end": 3.745,
+  "onsets": [],
+  "text": "This girl took a funny hair picture and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "girl",
+    0.273,
+    0.498
+   ],
+   [
+    "took",
+    0.548,
+    0.673
+   ],
+   [
+    "a",
+    0.698,
+    0.748
+   ],
+   [
+    "funny",
+    0.823,
+    1.073
+   ],
+   [
+    "hair",
+    1.123,
+    1.29
+   ],
+   [
+    "picture",
+    1.348,
+    1.723
+   ],
+   [
+    "and",
+    1.773,
+    1.848
+   ],
+   [
+    "almost",
+    1.898,
+    2.273
+   ],
+   [
+    "died.",
+    2.348,
+    2.73
+   ],
+   [
+    "Here's",
+    3.048,
+    3.298
+   ],
+   [
+    "why.",
+    3.373,
+    3.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s512_002": {
+  "start": 3.745,
+  "end": 7.285,
+  "onsets": [],
+  "text": "She's hiking with her brother, and a dark cloud rolls in.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.073,
+    4.223
+   ],
+   [
+    "hiking",
+    4.298,
+    4.673
+   ],
+   [
+    "with",
+    4.698,
+    4.798
+   ],
+   [
+    "her",
+    4.823,
+    4.898
+   ],
+   [
+    "brother,",
+    4.948,
+    5.248
+   ],
+   [
+    "and",
+    5.323,
+    5.398
+   ],
+   [
+    "a",
+    5.423,
+    5.473
+   ],
+   [
+    "dark",
+    5.548,
+    5.78
+   ],
+   [
+    "cloud",
+    5.923,
+    6.298
+   ],
+   [
+    "rolls",
+    6.348,
+    6.673
+   ],
+   [
+    "in.",
+    6.723,
+    6.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s512_003": {
+  "start": 7.285,
+  "end": 10.195,
+  "onsets": [],
+  "text": "Their hair floats straight up, and they can't stop laughing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Their",
+    7.423,
+    7.573
+   ],
+   [
+    "hair",
+    7.623,
+    7.848
+   ],
+   [
+    "floats",
+    7.923,
+    8.223
+   ],
+   [
+    "straight",
+    8.273,
+    8.573
+   ],
+   [
+    "up,",
+    8.623,
+    8.798
+   ],
+   [
+    "and",
+    8.848,
+    8.923
+   ],
+   [
+    "they",
+    8.948,
+    9.023
+   ],
+   [
+    "can't",
+    9.073,
+    9.323
+   ],
+   [
+    "stop",
+    9.373,
+    9.698
+   ],
+   [
+    "laughing.",
+    9.748,
+    10.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s512_004": {
+  "start": 10.195,
+  "end": 13.405,
+  "onsets": [],
+  "text": "They pose like scarecrows, and she takes the picture.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    10.523,
+    10.623
+   ],
+   [
+    "pose",
+    10.698,
+    11.023
+   ],
+   [
+    "like",
+    11.048,
+    11.198
+   ],
+   [
+    "scarecrows,",
+    11.248,
+    11.848
+   ],
+   [
+    "and",
+    11.898,
+    11.973
+   ],
+   [
+    "she",
+    12.023,
+    12.098
+   ],
+   [
+    "takes",
+    12.148,
+    12.423
+   ],
+   [
+    "the",
+    12.448,
+    12.498
+   ],
+   [
+    "picture.",
+    12.548,
+    12.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s512_005": {
+  "start": 13.405,
+  "end": 16.485,
+  "onsets": [],
+  "text": "Hair standing up is a warning that lightning's about to hit.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hair",
+    13.69,
+    13.89
+   ],
+   [
+    "standing",
+    13.94,
+    14.315
+   ],
+   [
+    "up",
+    14.365,
+    14.515
+   ],
+   [
+    "is",
+    14.54,
+    14.615
+   ],
+   [
+    "a",
+    14.665,
+    14.715
+   ],
+   [
+    "warning",
+    14.79,
+    15.24
+   ],
+   [
+    "that",
+    15.29,
+    15.44
+   ],
+   [
+    "lightning's",
+    15.515,
+    15.915
+   ],
+   [
+    "about",
+    15.94,
+    16.14
+   ],
+   [
+    "to",
+    16.19,
+    16.265
+   ],
+   [
+    "hit.",
+    16.315,
+    16.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s512_006": {
+  "start": 16.485,
+  "end": 20.095,
+  "onsets": [],
+  "text": "The sky goes white, and it throws them both on the ground.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.915,
+    16.965
+   ],
+   [
+    "sky",
+    17.015,
+    17.34
+   ],
+   [
+    "goes",
+    17.39,
+    17.615
+   ],
+   [
+    "white,",
+    17.715,
+    17.99
+   ],
+   [
+    "and",
+    18.04,
+    18.115
+   ],
+   [
+    "it",
+    18.14,
+    18.19
+   ],
+   [
+    "throws",
+    18.265,
+    18.565
+   ],
+   [
+    "them",
+    18.615,
+    18.765
+   ],
+   [
+    "both",
+    18.815,
+    19.065
+   ],
+   [
+    "on",
+    19.14,
+    19.24
+   ],
+   [
+    "the",
+    19.24,
+    19.29
+   ],
+   [
+    "ground.",
+    19.34,
+    19.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s512_007": {
+  "start": 20.095,
+  "end": 23.285,
+  "onsets": [],
+  "text": "Other hikers carry them down, and her shoes are still smoking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Other",
+    20.165,
+    20.365
+   ],
+   [
+    "hikers",
+    20.415,
+    20.84
+   ],
+   [
+    "carry",
+    20.89,
+    21.14
+   ],
+   [
+    "them",
+    21.165,
+    21.315
+   ],
+   [
+    "down,",
+    21.365,
+    21.69
+   ],
+   [
+    "and",
+    21.74,
+    21.815
+   ],
+   [
+    "her",
+    21.84,
+    21.94
+   ],
+   [
+    "shoes",
+    22.04,
+    22.365
+   ],
+   [
+    "are",
+    22.39,
+    22.465
+   ],
+   [
+    "still",
+    22.515,
+    22.74
+   ],
+   [
+    "smoking.",
+    22.815,
+    23.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s512_008": {
+  "start": 23.285,
+  "end": 26.695,
+  "onsets": [],
+  "text": "The doctor says a few feet closer, and that would've been it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.69,
+    23.74
+   ],
+   [
+    "doctor",
+    23.79,
+    24.09
+   ],
+   [
+    "says",
+    24.165,
+    24.415
+   ],
+   [
+    "a",
+    24.44,
+    24.465
+   ],
+   [
+    "few",
+    24.515,
+    24.665
+   ],
+   [
+    "feet",
+    24.74,
+    24.87
+   ],
+   [
+    "closer,",
+    24.99,
+    25.44
+   ],
+   [
+    "and",
+    25.515,
+    25.59
+   ],
+   [
+    "that",
+    25.64,
+    25.79
+   ],
+   [
+    "would've",
+    25.84,
+    26.04
+   ],
+   [
+    "been",
+    26.09,
+    26.265
+   ],
+   [
+    "it.",
+    26.315,
+    26.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s512_009": {
+  "start": 26.695,
+  "end": 29.28,
+  "onsets": [],
+  "text": "A hair salon hangs the picture in its window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    26.84,
+    26.89
+   ],
+   [
+    "hair",
+    26.94,
+    27.115
+   ],
+   [
+    "salon",
+    27.19,
+    27.59
+   ],
+   [
+    "hangs",
+    27.665,
+    27.965
+   ],
+   [
+    "the",
+    28.015,
+    28.065
+   ],
+   [
+    "picture",
+    28.115,
+    28.515
+   ],
+   [
+    "in",
+    28.54,
+    28.59
+   ],
+   [
+    "its",
+    28.615,
+    28.74
+   ],
+   [
+    "window.",
+    28.79,
+    29.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
