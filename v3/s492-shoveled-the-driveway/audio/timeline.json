@@ -1,0 +1,642 @@
+{
+ "s492_001": {
+  "start": 0.0,
+  "end": 4.265,
+  "onsets": [],
+  "text": "This guy cleaned his driveway and ended up fighting for his life. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "guy",
+    0.248,
+    0.47
+   ],
+   [
+    "cleaned",
+    0.548,
+    0.773
+   ],
+   [
+    "his",
+    0.798,
+    0.923
+   ],
+   [
+    "driveway",
+    0.973,
+    1.523
+   ],
+   [
+    "and",
+    1.573,
+    1.648
+   ],
+   [
+    "ended",
+    1.698,
+    1.898
+   ],
+   [
+    "up",
+    1.923,
+    2.073
+   ],
+   [
+    "fighting",
+    2.148,
+    2.523
+   ],
+   [
+    "for",
+    2.573,
+    2.673
+   ],
+   [
+    "his",
+    2.698,
+    2.823
+   ],
+   [
+    "life.",
+    2.873,
+    3.2
+   ],
+   [
+    "Here's",
+    3.573,
+    3.823
+   ],
+   [
+    "why.",
+    3.898,
+    4.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s492_002": {
+  "start": 4.265,
+  "end": 6.665,
+  "onsets": [],
+  "text": "He hasn't gotten off the couch since Thanksgiving.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.523,
+    4.598
+   ],
+   [
+    "hasn't",
+    4.623,
+    4.873
+   ],
+   [
+    "gotten",
+    4.923,
+    5.198
+   ],
+   [
+    "off",
+    5.248,
+    5.398
+   ],
+   [
+    "the",
+    5.423,
+    5.473
+   ],
+   [
+    "couch",
+    5.523,
+    5.823
+   ],
+   [
+    "since",
+    5.873,
+    6.048
+   ],
+   [
+    "Thanksgiving.",
+    6.098,
+    6.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s492_003": {
+  "start": 6.665,
+  "end": 9.535,
+  "onsets": [],
+  "text": "It snows two feet, and his wife hands him a shovel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.048,
+    7.148
+   ],
+   [
+    "snows",
+    7.198,
+    7.57
+   ],
+   [
+    "two",
+    7.648,
+    7.823
+   ],
+   [
+    "feet,",
+    7.898,
+    8.098
+   ],
+   [
+    "and",
+    8.148,
+    8.223
+   ],
+   [
+    "his",
+    8.248,
+    8.348
+   ],
+   [
+    "wife",
+    8.398,
+    8.623
+   ],
+   [
+    "hands",
+    8.673,
+    8.898
+   ],
+   [
+    "him",
+    8.923,
+    9.023
+   ],
+   [
+    "a",
+    9.073,
+    9.123
+   ],
+   [
+    "shovel.",
+    9.223,
+    9.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s492_004": {
+  "start": 9.535,
+  "end": 12.835,
+  "onsets": [],
+  "text": "The snow's wet and heavy, and he throws it really fast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.898,
+    9.973
+   ],
+   [
+    "snow's",
+    10.048,
+    10.423
+   ],
+   [
+    "wet",
+    10.523,
+    10.748
+   ],
+   [
+    "and",
+    10.798,
+    10.873
+   ],
+   [
+    "heavy,",
+    10.948,
+    11.223
+   ],
+   [
+    "and",
+    11.273,
+    11.348
+   ],
+   [
+    "he",
+    11.373,
+    11.448
+   ],
+   [
+    "throws",
+    11.523,
+    11.823
+   ],
+   [
+    "it",
+    11.873,
+    11.973
+   ],
+   [
+    "really",
+    12.023,
+    12.273
+   ],
+   [
+    "fast.",
+    12.348,
+    12.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s492_005": {
+  "start": 12.835,
+  "end": 17.355,
+  "onsets": [],
+  "text": "Cold air squeezes the blood vessels in the heart, right when it needs more blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Cold",
+    13.248,
+    13.573
+   ],
+   [
+    "air",
+    13.623,
+    13.823
+   ],
+   [
+    "squeezes",
+    13.898,
+    14.348
+   ],
+   [
+    "the",
+    14.398,
+    14.448
+   ],
+   [
+    "blood",
+    14.498,
+    14.723
+   ],
+   [
+    "vessels",
+    14.773,
+    15.148
+   ],
+   [
+    "in",
+    15.198,
+    15.298
+   ],
+   [
+    "the",
+    15.298,
+    15.348
+   ],
+   [
+    "heart,",
+    15.398,
+    15.65
+   ],
+   [
+    "right",
+    15.923,
+    16.173
+   ],
+   [
+    "when",
+    16.198,
+    16.273
+   ],
+   [
+    "it",
+    16.298,
+    16.348
+   ],
+   [
+    "needs",
+    16.398,
+    16.648
+   ],
+   [
+    "more",
+    16.698,
+    16.873
+   ],
+   [
+    "blood.",
+    16.923,
+    17.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s492_006": {
+  "start": 17.355,
+  "end": 20.095,
+  "onsets": [],
+  "text": "His chest gets tight, and he drops to his knees.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    17.637,
+    17.762
+   ],
+   [
+    "chest",
+    17.837,
+    18.12
+   ],
+   [
+    "gets",
+    18.187,
+    18.41
+   ],
+   [
+    "tight,",
+    18.487,
+    18.762
+   ],
+   [
+    "and",
+    18.812,
+    18.887
+   ],
+   [
+    "he",
+    18.912,
+    18.987
+   ],
+   [
+    "drops",
+    19.037,
+    19.362
+   ],
+   [
+    "to",
+    19.412,
+    19.462
+   ],
+   [
+    "his",
+    19.487,
+    19.612
+   ],
+   [
+    "knees.",
+    19.662,
+    20.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s492_007": {
+  "start": 20.095,
+  "end": 24.565,
+  "onsets": [],
+  "text": "His neighbor sees the shovel standing there alone and calls nine-one-one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    20.487,
+    20.637
+   ],
+   [
+    "neighbor",
+    20.687,
+    21.037
+   ],
+   [
+    "sees",
+    21.137,
+    21.387
+   ],
+   [
+    "the",
+    21.437,
+    21.512
+   ],
+   [
+    "shovel",
+    21.612,
+    21.912
+   ],
+   [
+    "standing",
+    21.962,
+    22.362
+   ],
+   [
+    "there",
+    22.412,
+    22.562
+   ],
+   [
+    "alone",
+    22.612,
+    23.012
+   ],
+   [
+    "and",
+    23.062,
+    23.137
+   ],
+   [
+    "calls",
+    23.187,
+    23.462
+   ],
+   [
+    "nine-one-one.",
+    23.537,
+    24.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s492_008": {
+  "start": 24.565,
+  "end": 27.675,
+  "onsets": [],
+  "text": "Doctors open the blocked vessel, and the pain stops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Doctors",
+    24.612,
+    25.087
+   ],
+   [
+    "open",
+    25.137,
+    25.437
+   ],
+   [
+    "the",
+    25.462,
+    25.512
+   ],
+   [
+    "blocked",
+    25.562,
+    25.912
+   ],
+   [
+    "vessel,",
+    25.962,
+    26.312
+   ],
+   [
+    "and",
+    26.362,
+    26.437
+   ],
+   [
+    "the",
+    26.462,
+    26.512
+   ],
+   [
+    "pain",
+    26.562,
+    26.862
+   ],
+   [
+    "stops.",
+    26.937,
+    27.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s492_009": {
+  "start": 27.675,
+  "end": 31.41,
+  "onsets": [],
+  "text": "That night, the snowplow comes by and fills the driveway back up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    27.837,
+    27.987
+   ],
+   [
+    "night,",
+    28.037,
+    28.24
+   ],
+   [
+    "the",
+    28.462,
+    28.537
+   ],
+   [
+    "snowplow",
+    28.612,
+    29.11
+   ],
+   [
+    "comes",
+    29.162,
+    29.412
+   ],
+   [
+    "by",
+    29.462,
+    29.737
+   ],
+   [
+    "and",
+    29.787,
+    29.862
+   ],
+   [
+    "fills",
+    29.962,
+    30.237
+   ],
+   [
+    "the",
+    30.287,
+    30.337
+   ],
+   [
+    "driveway",
+    30.387,
+    30.862
+   ],
+   [
+    "back",
+    30.912,
+    31.137
+   ],
+   [
+    "up.",
+    31.187,
+    31.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
