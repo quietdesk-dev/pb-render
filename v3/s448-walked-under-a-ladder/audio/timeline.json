@@ -1,0 +1,627 @@
+{
+ "s448_001": {
+  "start": 0.0,
+  "end": 3.815,
+  "onsets": [],
+  "text": "This guy walked under a ladder and turned into a statue. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.055,
+    0.205
+   ],
+   [
+    "guy",
+    0.255,
+    0.53
+   ],
+   [
+    "walked",
+    0.58,
+    0.805
+   ],
+   [
+    "under",
+    0.83,
+    0.98
+   ],
+   [
+    "a",
+    1.005,
+    1.055
+   ],
+   [
+    "ladder",
+    1.105,
+    1.43
+   ],
+   [
+    "and",
+    1.48,
+    1.555
+   ],
+   [
+    "turned",
+    1.63,
+    1.905
+   ],
+   [
+    "into",
+    1.93,
+    2.13
+   ],
+   [
+    "a",
+    2.155,
+    2.18
+   ],
+   [
+    "statue.",
+    2.23,
+    2.73
+   ],
+   [
+    "Here's",
+    3.005,
+    3.255
+   ],
+   [
+    "why.",
+    3.33,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s448_002": {
+  "start": 3.815,
+  "end": 7.175,
+  "onsets": [],
+  "text": "A man on the ladder drops a whole bucket of silver paint.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    4.07,
+    4.23
+   ],
+   [
+    "man",
+    4.23,
+    4.48
+   ],
+   [
+    "on",
+    4.555,
+    4.655
+   ],
+   [
+    "the",
+    4.655,
+    4.73
+   ],
+   [
+    "ladder",
+    4.78,
+    5.08
+   ],
+   [
+    "drops",
+    5.13,
+    5.405
+   ],
+   [
+    "a",
+    5.405,
+    5.58
+   ],
+   [
+    "whole",
+    5.58,
+    5.83
+   ],
+   [
+    "bucket",
+    5.905,
+    6.23
+   ],
+   [
+    "of",
+    6.28,
+    6.355
+   ],
+   [
+    "silver",
+    6.43,
+    6.755
+   ],
+   [
+    "paint.",
+    6.83,
+    7.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s448_003": {
+  "start": 7.175,
+  "end": 10.415,
+  "onsets": [],
+  "text": "The guy can't see, so he stands there with his arms out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.555,
+    7.605
+   ],
+   [
+    "guy",
+    7.655,
+    7.88
+   ],
+   [
+    "can't",
+    7.955,
+    8.23
+   ],
+   [
+    "see,",
+    8.33,
+    8.655
+   ],
+   [
+    "so",
+    8.755,
+    8.855
+   ],
+   [
+    "he",
+    8.88,
+    8.955
+   ],
+   [
+    "stands",
+    9.005,
+    9.33
+   ],
+   [
+    "there",
+    9.38,
+    9.53
+   ],
+   [
+    "with",
+    9.58,
+    9.655
+   ],
+   [
+    "his",
+    9.68,
+    9.805
+   ],
+   [
+    "arms",
+    9.855,
+    10.18
+   ],
+   [
+    "out.",
+    10.23,
+    10.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s448_004": {
+  "start": 10.415,
+  "end": 14.005,
+  "onsets": [],
+  "text": "A family thinks he's a street performer and leaves a dollar.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    10.855,
+    10.905
+   ],
+   [
+    "family",
+    10.98,
+    11.33
+   ],
+   [
+    "thinks",
+    11.405,
+    11.605
+   ],
+   [
+    "he's",
+    11.63,
+    11.755
+   ],
+   [
+    "a",
+    11.78,
+    11.805
+   ],
+   [
+    "street",
+    11.855,
+    12.08
+   ],
+   [
+    "performer",
+    12.155,
+    12.705
+   ],
+   [
+    "and",
+    12.755,
+    12.83
+   ],
+   [
+    "leaves",
+    12.88,
+    13.105
+   ],
+   [
+    "a",
+    13.13,
+    13.155
+   ],
+   [
+    "dollar.",
+    13.205,
+    13.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s448_005": {
+  "start": 14.005,
+  "end": 16.545,
+  "onsets": [],
+  "text": "He yells for help, and people give him more money.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.287,
+    14.362
+   ],
+   [
+    "yells",
+    14.412,
+    14.712
+   ],
+   [
+    "for",
+    14.762,
+    14.862
+   ],
+   [
+    "help,",
+    14.912,
+    15.137
+   ],
+   [
+    "and",
+    15.187,
+    15.262
+   ],
+   [
+    "people",
+    15.312,
+    15.587
+   ],
+   [
+    "give",
+    15.637,
+    15.787
+   ],
+   [
+    "him",
+    15.812,
+    15.962
+   ],
+   [
+    "more",
+    16.012,
+    16.212
+   ],
+   [
+    "money.",
+    16.262,
+    16.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s448_006": {
+  "start": 16.545,
+  "end": 18.965,
+  "onsets": [],
+  "text": "A tour bus stops to take pictures.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    16.887,
+    16.937
+   ],
+   [
+    "tour",
+    17.012,
+    17.212
+   ],
+   [
+    "bus",
+    17.287,
+    17.462
+   ],
+   [
+    "stops",
+    17.512,
+    17.862
+   ],
+   [
+    "to",
+    17.912,
+    17.962
+   ],
+   [
+    "take",
+    18.012,
+    18.16
+   ],
+   [
+    "pictures.",
+    18.262,
+    18.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s448_007": {
+  "start": 18.965,
+  "end": 22.595,
+  "onsets": [],
+  "text": "At home, his dinner's cold, and his mom keeps calling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.237,
+    19.312
+   ],
+   [
+    "home,",
+    19.362,
+    19.712
+   ],
+   [
+    "his",
+    19.787,
+    19.912
+   ],
+   [
+    "dinner's",
+    19.987,
+    20.31
+   ],
+   [
+    "cold,",
+    20.387,
+    20.812
+   ],
+   [
+    "and",
+    20.862,
+    20.937
+   ],
+   [
+    "his",
+    20.962,
+    21.087
+   ],
+   [
+    "mom",
+    21.162,
+    21.487
+   ],
+   [
+    "keeps",
+    21.537,
+    21.78
+   ],
+   [
+    "calling.",
+    21.837,
+    22.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s448_008": {
+  "start": 22.595,
+  "end": 26.095,
+  "onsets": [],
+  "text": "By sunset, the paint's so dry he can't bend his knees.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    22.637,
+    22.787
+   ],
+   [
+    "sunset,",
+    22.862,
+    23.29
+   ],
+   [
+    "the",
+    23.487,
+    23.537
+   ],
+   [
+    "paint's",
+    23.587,
+    23.862
+   ],
+   [
+    "so",
+    23.912,
+    24.087
+   ],
+   [
+    "dry",
+    24.162,
+    24.487
+   ],
+   [
+    "he",
+    24.512,
+    24.587
+   ],
+   [
+    "can't",
+    24.637,
+    24.887
+   ],
+   [
+    "bend",
+    24.937,
+    25.162
+   ],
+   [
+    "his",
+    25.187,
+    25.312
+   ],
+   [
+    "knees.",
+    25.362,
+    25.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s448_009": {
+  "start": 26.095,
+  "end": 29.25,
+  "onsets": [],
+  "text": "A pigeon lands on his head, and he makes another five dollars.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    26.162,
+    26.212
+   ],
+   [
+    "pigeon",
+    26.262,
+    26.612
+   ],
+   [
+    "lands",
+    26.662,
+    26.937
+   ],
+   [
+    "on",
+    26.962,
+    27.062
+   ],
+   [
+    "his",
+    27.087,
+    27.212
+   ],
+   [
+    "head,",
+    27.262,
+    27.462
+   ],
+   [
+    "and",
+    27.512,
+    27.587
+   ],
+   [
+    "he",
+    27.612,
+    27.687
+   ],
+   [
+    "makes",
+    27.737,
+    27.937
+   ],
+   [
+    "another",
+    27.962,
+    28.212
+   ],
+   [
+    "five",
+    28.287,
+    28.562
+   ],
+   [
+    "dollars.",
+    28.612,
+    29.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
