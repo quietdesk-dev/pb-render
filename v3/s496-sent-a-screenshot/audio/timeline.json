@@ -1,0 +1,657 @@
+{
+ "s496_001": {
+  "start": 0.0,
+  "end": 4.385,
+  "onsets": [],
+  "text": "This girl took a screenshot and almost lost her best friend. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "girl",
+    0.273,
+    0.473
+   ],
+   [
+    "took",
+    0.523,
+    0.648
+   ],
+   [
+    "a",
+    0.673,
+    0.698
+   ],
+   [
+    "screenshot",
+    0.748,
+    1.348
+   ],
+   [
+    "and",
+    1.398,
+    1.473
+   ],
+   [
+    "almost",
+    1.523,
+    1.898
+   ],
+   [
+    "lost",
+    1.948,
+    2.223
+   ],
+   [
+    "her",
+    2.248,
+    2.323
+   ],
+   [
+    "best",
+    2.373,
+    2.598
+   ],
+   [
+    "friend.",
+    2.648,
+    3.0
+   ],
+   [
+    "Here's",
+    3.398,
+    3.648
+   ],
+   [
+    "what",
+    3.698,
+    3.823
+   ],
+   [
+    "happened.",
+    3.873,
+    4.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s496_002": {
+  "start": 4.385,
+  "end": 8.065,
+  "onsets": [],
+  "text": "It's a chat where she calls her best friend's haircut a wet mop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.673,
+    4.773
+   ],
+   [
+    "a",
+    4.798,
+    4.848
+   ],
+   [
+    "chat",
+    4.923,
+    5.248
+   ],
+   [
+    "where",
+    5.273,
+    5.373
+   ],
+   [
+    "she",
+    5.423,
+    5.498
+   ],
+   [
+    "calls",
+    5.548,
+    5.798
+   ],
+   [
+    "her",
+    5.823,
+    5.923
+   ],
+   [
+    "best",
+    5.998,
+    6.248
+   ],
+   [
+    "friend's",
+    6.298,
+    6.598
+   ],
+   [
+    "haircut",
+    6.648,
+    7.048
+   ],
+   [
+    "a",
+    7.098,
+    7.148
+   ],
+   [
+    "wet",
+    7.198,
+    7.373
+   ],
+   [
+    "mop.",
+    7.423,
+    7.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s496_003": {
+  "start": 8.065,
+  "end": 11.375,
+  "onsets": [],
+  "text": "She means to send it to her cousin, but she sends it to her best friend.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    8.173,
+    8.248
+   ],
+   [
+    "means",
+    8.298,
+    8.54
+   ],
+   [
+    "to",
+    8.598,
+    8.673
+   ],
+   [
+    "send",
+    8.748,
+    8.923
+   ],
+   [
+    "it",
+    8.948,
+    8.998
+   ],
+   [
+    "to",
+    9.048,
+    9.123
+   ],
+   [
+    "her",
+    9.148,
+    9.248
+   ],
+   [
+    "cousin,",
+    9.323,
+    9.673
+   ],
+   [
+    "but",
+    9.723,
+    9.823
+   ],
+   [
+    "she",
+    9.873,
+    9.948
+   ],
+   [
+    "sends",
+    10.023,
+    10.273
+   ],
+   [
+    "it",
+    10.298,
+    10.373
+   ],
+   [
+    "to",
+    10.423,
+    10.498
+   ],
+   [
+    "her",
+    10.523,
+    10.623
+   ],
+   [
+    "best",
+    10.673,
+    10.923
+   ],
+   [
+    "friend.",
+    10.973,
+    11.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s496_004": {
+  "start": 11.375,
+  "end": 14.235,
+  "onsets": [],
+  "text": "Her friend's asleep, so there's still time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    11.773,
+    11.848
+   ],
+   [
+    "friend's",
+    11.923,
+    12.198
+   ],
+   [
+    "asleep,",
+    12.248,
+    12.723
+   ],
+   [
+    "so",
+    12.798,
+    12.898
+   ],
+   [
+    "there's",
+    12.948,
+    13.098
+   ],
+   [
+    "still",
+    13.148,
+    13.37
+   ],
+   [
+    "time.",
+    13.448,
+    13.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s496_005": {
+  "start": 14.235,
+  "end": 16.965,
+  "onsets": [],
+  "text": "At midnight, she runs four blocks in her slippers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    14.526,
+    14.601
+   ],
+   [
+    "midnight,",
+    14.651,
+    15.051
+   ],
+   [
+    "she",
+    15.126,
+    15.201
+   ],
+   [
+    "runs",
+    15.251,
+    15.476
+   ],
+   [
+    "four",
+    15.551,
+    15.751
+   ],
+   [
+    "blocks",
+    15.801,
+    16.151
+   ],
+   [
+    "in",
+    16.176,
+    16.226
+   ],
+   [
+    "her",
+    16.251,
+    16.326
+   ],
+   [
+    "slippers.",
+    16.401,
+    16.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s496_006": {
+  "start": 16.965,
+  "end": 19.885,
+  "onsets": [],
+  "text": "She climbs up the drainpipe and squeezes in the window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    17.251,
+    17.326
+   ],
+   [
+    "climbs",
+    17.376,
+    17.701
+   ],
+   [
+    "up",
+    17.751,
+    17.851
+   ],
+   [
+    "the",
+    17.876,
+    17.926
+   ],
+   [
+    "drainpipe",
+    17.976,
+    18.551
+   ],
+   [
+    "and",
+    18.576,
+    18.651
+   ],
+   [
+    "squeezes",
+    18.726,
+    19.226
+   ],
+   [
+    "in",
+    19.276,
+    19.376
+   ],
+   [
+    "the",
+    19.376,
+    19.426
+   ],
+   [
+    "window.",
+    19.476,
+    19.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s496_007": {
+  "start": 19.885,
+  "end": 22.865,
+  "onsets": [],
+  "text": "She gets stuck halfway, with her head in and her legs out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    20.251,
+    20.326
+   ],
+   [
+    "gets",
+    20.376,
+    20.551
+   ],
+   [
+    "stuck",
+    20.601,
+    20.826
+   ],
+   [
+    "halfway,",
+    20.901,
+    21.401
+   ],
+   [
+    "with",
+    21.451,
+    21.551
+   ],
+   [
+    "her",
+    21.576,
+    21.676
+   ],
+   [
+    "head",
+    21.726,
+    21.926
+   ],
+   [
+    "in",
+    22.001,
+    22.126
+   ],
+   [
+    "and",
+    22.151,
+    22.226
+   ],
+   [
+    "her",
+    22.251,
+    22.326
+   ],
+   [
+    "legs",
+    22.376,
+    22.601
+   ],
+   [
+    "out.",
+    22.651,
+    22.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s496_008": {
+  "start": 22.865,
+  "end": 25.785,
+  "onsets": [],
+  "text": "She reaches for the phone, and the flash goes off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.326,
+    23.401
+   ],
+   [
+    "reaches",
+    23.451,
+    23.801
+   ],
+   [
+    "for",
+    23.851,
+    23.901
+   ],
+   [
+    "the",
+    23.951,
+    24.026
+   ],
+   [
+    "phone,",
+    24.101,
+    24.451
+   ],
+   [
+    "and",
+    24.501,
+    24.576
+   ],
+   [
+    "the",
+    24.601,
+    24.651
+   ],
+   [
+    "flash",
+    24.726,
+    25.05
+   ],
+   [
+    "goes",
+    25.101,
+    25.326
+   ],
+   [
+    "off.",
+    25.376,
+    25.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s496_009": {
+  "start": 25.785,
+  "end": 29.99,
+  "onsets": [],
+  "text": "Now that photo's on her friend's birthday cake, upside down in the window.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.126,
+    26.376
+   ],
+   [
+    "that",
+    26.426,
+    26.576
+   ],
+   [
+    "photo's",
+    26.651,
+    27.026
+   ],
+   [
+    "on",
+    27.101,
+    27.151
+   ],
+   [
+    "her",
+    27.176,
+    27.251
+   ],
+   [
+    "friend's",
+    27.326,
+    27.601
+   ],
+   [
+    "birthday",
+    27.651,
+    28.02
+   ],
+   [
+    "cake,",
+    28.076,
+    28.34
+   ],
+   [
+    "upside",
+    28.526,
+    28.976
+   ],
+   [
+    "down",
+    29.026,
+    29.276
+   ],
+   [
+    "in",
+    29.301,
+    29.376
+   ],
+   [
+    "the",
+    29.376,
+    29.426
+   ],
+   [
+    "window.",
+    29.476,
+    29.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
