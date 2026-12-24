@@ -8,7 +8,7 @@ import { useHybrid } from '../lib/hybrid.js';
 import { HOLD } from '../lib/hold.js';
 import { loadRegions } from '../lib/hybridbody13.js';
 const ANG = ['yard_b', 'living_a', 'kitchen_e', 'stairs_w', 'bath_m', 'living_c', 'yard_a_dusk', 'kitchen_a', 'laundry_w', 'kitchen2_b', 'living_b', 'kitchen_w', 'yard_w_dusk', 'living_v', 'street_a', 'stairs_s', 'living_w', 'street_c_night', 'street_a_night', 'car_d_night', 'car_ps_night', 'er2_a', 'clinic_a', 'er_adult_a', 'hosp_h', 'er2_b'];
-const X = await S0('s788-girlfriends-cats', ANG); X.dur = 30.2;
+const X = await S0('s788-girlfriends-cats', ANG); X.dur = 29.9;
 HTMLImageElement.prototype.decode = async () => {};   // many plates + clips: decode on draw
 const { sin, cos, max, min, PI, abs, atan2, hypot, floor, exp, pow } = Math;
 const K = { sit: 'g_sit_34_k13', up: 'g_hold_up_front_k13', shock: 'g_shocked_front_k13', walk: 'g_walk_side_k13', arms: 'g_arms_up_front_k13', push: 'g_push_cart_side_k13', shrug: 'g_shrug_front_k13', stand: 'g_stand_34_k13', carry: 'g_carry_side_k13', eat: 'g_eat_34_k13', ear: 'g_hold_face_front_k13', gstand: 's_stand_34_k13', gshock: 's_shocked_front_k13', gpoint: 'g_point_34_k13', doc: 'dr_hold_up_front_k13' };
