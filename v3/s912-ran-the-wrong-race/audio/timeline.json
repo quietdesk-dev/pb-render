@@ -1,0 +1,652 @@
+{
+ "s912_001": {
+  "start": 0.0,
+  "end": 3.845,
+  "onsets": [],
+  "text": "This girl ran a little race, and her mom called the police. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "ran",
+    0.551,
+    0.776
+   ],
+   [
+    "a",
+    0.801,
+    0.826
+   ],
+   [
+    "little",
+    0.851,
+    1.051
+   ],
+   [
+    "race,",
+    1.101,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "her",
+    1.551,
+    1.626
+   ],
+   [
+    "mom",
+    1.676,
+    1.951
+   ],
+   [
+    "called",
+    2.001,
+    2.251
+   ],
+   [
+    "the",
+    2.276,
+    2.326
+   ],
+   [
+    "police.",
+    2.376,
+    2.87
+   ],
+   [
+    "Here's",
+    3.176,
+    3.401
+   ],
+   [
+    "why.",
+    3.476,
+    3.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s912_002": {
+  "start": 3.845,
+  "end": 8.195,
+  "onsets": [],
+  "text": "She's twelve, and she's late, so she jumps in with the first runners she sees.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.201,
+    4.35
+   ],
+   [
+    "twelve,",
+    4.426,
+    4.826
+   ],
+   [
+    "and",
+    4.876,
+    4.951
+   ],
+   [
+    "she's",
+    5.001,
+    5.176
+   ],
+   [
+    "late,",
+    5.251,
+    5.476
+   ],
+   [
+    "so",
+    5.551,
+    5.651
+   ],
+   [
+    "she",
+    5.701,
+    5.776
+   ],
+   [
+    "jumps",
+    5.826,
+    6.151
+   ],
+   [
+    "in",
+    6.226,
+    6.351
+   ],
+   [
+    "with",
+    6.376,
+    6.501
+   ],
+   [
+    "the",
+    6.501,
+    6.551
+   ],
+   [
+    "first",
+    6.626,
+    6.901
+   ],
+   [
+    "runners",
+    6.951,
+    7.251
+   ],
+   [
+    "she",
+    7.301,
+    7.376
+   ],
+   [
+    "sees.",
+    7.451,
+    7.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s912_003": {
+  "start": 8.195,
+  "end": 9.385,
+  "onsets": [],
+  "text": "It's the wrong race.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    8.251,
+    8.401
+   ],
+   [
+    "the",
+    8.451,
+    8.526
+   ],
+   [
+    "wrong",
+    8.576,
+    8.851
+   ],
+   [
+    "race.",
+    8.901,
+    9.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s912_004": {
+  "start": 9.385,
+  "end": 12.055,
+  "onsets": [],
+  "text": "Hers is three miles, and this one's thirteen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hers",
+    9.751,
+    9.976
+   ],
+   [
+    "is",
+    10.026,
+    10.126
+   ],
+   [
+    "three",
+    10.201,
+    10.426
+   ],
+   [
+    "miles,",
+    10.476,
+    10.901
+   ],
+   [
+    "and",
+    10.951,
+    11.026
+   ],
+   [
+    "this",
+    11.051,
+    11.201
+   ],
+   [
+    "one's",
+    11.251,
+    11.476
+   ],
+   [
+    "thirteen.",
+    11.551,
+    12.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s912_005": {
+  "start": 12.055,
+  "end": 15.625,
+  "onsets": [],
+  "text": "She runs and runs, and she keeps looking for the finish line.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    12.401,
+    12.501
+   ],
+   [
+    "runs",
+    12.551,
+    12.901
+   ],
+   [
+    "and",
+    12.951,
+    13.026
+   ],
+   [
+    "runs,",
+    13.101,
+    13.451
+   ],
+   [
+    "and",
+    13.501,
+    13.576
+   ],
+   [
+    "she",
+    13.626,
+    13.701
+   ],
+   [
+    "keeps",
+    13.751,
+    14.026
+   ],
+   [
+    "looking",
+    14.076,
+    14.326
+   ],
+   [
+    "for",
+    14.376,
+    14.426
+   ],
+   [
+    "the",
+    14.476,
+    14.526
+   ],
+   [
+    "finish",
+    14.601,
+    14.826
+   ],
+   [
+    "line.",
+    14.876,
+    15.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s912_006": {
+  "start": 15.625,
+  "end": 19.845,
+  "onsets": [],
+  "text": "Her mom's at the other finish line, holding a sign, and nobody comes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.909,
+    16.009
+   ],
+   [
+    "mom's",
+    16.084,
+    16.484
+   ],
+   [
+    "at",
+    16.509,
+    16.559
+   ],
+   [
+    "the",
+    16.584,
+    16.659
+   ],
+   [
+    "other",
+    16.709,
+    16.909
+   ],
+   [
+    "finish",
+    16.984,
+    17.209
+   ],
+   [
+    "line,",
+    17.259,
+    17.559
+   ],
+   [
+    "holding",
+    17.634,
+    17.959
+   ],
+   [
+    "a",
+    17.984,
+    18.034
+   ],
+   [
+    "sign,",
+    18.134,
+    18.484
+   ],
+   [
+    "and",
+    18.534,
+    18.609
+   ],
+   [
+    "nobody",
+    18.659,
+    19.02
+   ],
+   [
+    "comes.",
+    19.109,
+    19.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s912_007": {
+  "start": 19.845,
+  "end": 23.345,
+  "onsets": [],
+  "text": "The police look in the woods, in the bathrooms, and under the snack table.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.884,
+    19.934
+   ],
+   [
+    "police",
+    19.984,
+    20.359
+   ],
+   [
+    "look",
+    20.409,
+    20.534
+   ],
+   [
+    "in",
+    20.559,
+    20.659
+   ],
+   [
+    "the",
+    20.659,
+    20.734
+   ],
+   [
+    "woods,",
+    20.809,
+    21.159
+   ],
+   [
+    "in",
+    21.209,
+    21.309
+   ],
+   [
+    "the",
+    21.309,
+    21.359
+   ],
+   [
+    "bathrooms,",
+    21.409,
+    22.034
+   ],
+   [
+    "and",
+    22.084,
+    22.159
+   ],
+   [
+    "under",
+    22.209,
+    22.384
+   ],
+   [
+    "the",
+    22.409,
+    22.484
+   ],
+   [
+    "snack",
+    22.559,
+    22.79
+   ],
+   [
+    "table.",
+    22.909,
+    23.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s912_008": {
+  "start": 23.345,
+  "end": 26.645,
+  "onsets": [],
+  "text": "Two hours later, somebody tells mom to look over there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    23.709,
+    23.859
+   ],
+   [
+    "hours",
+    23.909,
+    24.234
+   ],
+   [
+    "later,",
+    24.284,
+    24.609
+   ],
+   [
+    "somebody",
+    24.734,
+    25.109
+   ],
+   [
+    "tells",
+    25.159,
+    25.409
+   ],
+   [
+    "mom",
+    25.484,
+    25.784
+   ],
+   [
+    "to",
+    25.834,
+    25.884
+   ],
+   [
+    "look",
+    25.934,
+    26.059
+   ],
+   [
+    "over",
+    26.084,
+    26.284
+   ],
+   [
+    "there.",
+    26.334,
+    26.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s912_009": {
+  "start": 26.645,
+  "end": 30.65,
+  "onsets": [],
+  "text": "She crosses the finish line and gets a medal, a banana, and grounded.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    27.034,
+    27.109
+   ],
+   [
+    "crosses",
+    27.159,
+    27.559
+   ],
+   [
+    "the",
+    27.609,
+    27.659
+   ],
+   [
+    "finish",
+    27.734,
+    27.959
+   ],
+   [
+    "line",
+    28.009,
+    28.309
+   ],
+   [
+    "and",
+    28.334,
+    28.409
+   ],
+   [
+    "gets",
+    28.459,
+    28.659
+   ],
+   [
+    "a",
+    28.684,
+    28.734
+   ],
+   [
+    "medal,",
+    28.809,
+    29.12
+   ],
+   [
+    "a",
+    29.284,
+    29.309
+   ],
+   [
+    "banana,",
+    29.359,
+    29.84
+   ],
+   [
+    "and",
+    29.959,
+    30.034
+   ],
+   [
+    "grounded.",
+    30.084,
+    30.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
