@@ -1,0 +1,632 @@
+{
+ "s1302_001": {
+  "start": 0.0,
+  "end": 3.935,
+  "onsets": [],
+  "text": "This guy went bowling and had to take the ball home. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "went",
+    0.576,
+    0.726
+   ],
+   [
+    "bowling",
+    0.801,
+    1.251
+   ],
+   [
+    "and",
+    1.276,
+    1.351
+   ],
+   [
+    "had",
+    1.401,
+    1.551
+   ],
+   [
+    "to",
+    1.551,
+    1.576
+   ],
+   [
+    "take",
+    1.676,
+    1.901
+   ],
+   [
+    "the",
+    1.926,
+    1.976
+   ],
+   [
+    "ball",
+    2.026,
+    2.301
+   ],
+   [
+    "home.",
+    2.351,
+    2.7
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1302_002": {
+  "start": 3.935,
+  "end": 6.595,
+  "onsets": [],
+  "text": "All the big ones are gone, so he takes a kid's ball.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    4.001,
+    4.176
+   ],
+   [
+    "the",
+    4.201,
+    4.251
+   ],
+   [
+    "big",
+    4.301,
+    4.476
+   ],
+   [
+    "ones",
+    4.526,
+    4.701
+   ],
+   [
+    "are",
+    4.726,
+    4.826
+   ],
+   [
+    "gone,",
+    4.901,
+    5.226
+   ],
+   [
+    "so",
+    5.301,
+    5.401
+   ],
+   [
+    "he",
+    5.426,
+    5.501
+   ],
+   [
+    "takes",
+    5.551,
+    5.801
+   ],
+   [
+    "a",
+    5.826,
+    5.876
+   ],
+   [
+    "kid's",
+    5.951,
+    6.201
+   ],
+   [
+    "ball.",
+    6.276,
+    6.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1302_003": {
+  "start": 6.595,
+  "end": 8.765,
+  "onsets": [],
+  "text": "His fingers go in, and they don't come out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.001,
+    7.126
+   ],
+   [
+    "fingers",
+    7.176,
+    7.526
+   ],
+   [
+    "go",
+    7.576,
+    7.751
+   ],
+   [
+    "in,",
+    7.801,
+    7.951
+   ],
+   [
+    "and",
+    8.001,
+    8.076
+   ],
+   [
+    "they",
+    8.101,
+    8.176
+   ],
+   [
+    "don't",
+    8.201,
+    8.34
+   ],
+   [
+    "come",
+    8.401,
+    8.551
+   ],
+   [
+    "out.",
+    8.601,
+    8.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1302_004": {
+  "start": 8.765,
+  "end": 11.085,
+  "onsets": [],
+  "text": "And the more he pulls, the fatter they get.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    9.126,
+    9.201
+   ],
+   [
+    "the",
+    9.226,
+    9.276
+   ],
+   [
+    "more",
+    9.326,
+    9.501
+   ],
+   [
+    "he",
+    9.526,
+    9.601
+   ],
+   [
+    "pulls,",
+    9.676,
+    10.076
+   ],
+   [
+    "the",
+    10.126,
+    10.176
+   ],
+   [
+    "fatter",
+    10.251,
+    10.526
+   ],
+   [
+    "they",
+    10.576,
+    10.701
+   ],
+   [
+    "get.",
+    10.751,
+    10.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1302_005": {
+  "start": 11.085,
+  "end": 14.285,
+  "onsets": [],
+  "text": "But it's his turn, so he throws it, and he goes with it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    11.401,
+    11.501
+   ],
+   [
+    "it's",
+    11.526,
+    11.626
+   ],
+   [
+    "his",
+    11.651,
+    11.826
+   ],
+   [
+    "turn,",
+    11.901,
+    12.251
+   ],
+   [
+    "so",
+    12.326,
+    12.426
+   ],
+   [
+    "he",
+    12.451,
+    12.526
+   ],
+   [
+    "throws",
+    12.601,
+    12.926
+   ],
+   [
+    "it,",
+    12.976,
+    13.051
+   ],
+   [
+    "and",
+    13.101,
+    13.176
+   ],
+   [
+    "he",
+    13.201,
+    13.276
+   ],
+   [
+    "goes",
+    13.326,
+    13.576
+   ],
+   [
+    "with",
+    13.626,
+    13.751
+   ],
+   [
+    "it.",
+    13.801,
+    13.851
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1302_006": {
+  "start": 14.285,
+  "end": 17.895,
+  "onsets": [],
+  "text": "He gets nine pins, and the last one hits him on the head.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.565,
+    14.64
+   ],
+   [
+    "gets",
+    14.69,
+    14.915
+   ],
+   [
+    "nine",
+    14.99,
+    15.29
+   ],
+   [
+    "pins,",
+    15.365,
+    15.74
+   ],
+   [
+    "and",
+    15.79,
+    15.865
+   ],
+   [
+    "the",
+    15.89,
+    15.94
+   ],
+   [
+    "last",
+    15.99,
+    16.29
+   ],
+   [
+    "one",
+    16.34,
+    16.515
+   ],
+   [
+    "hits",
+    16.565,
+    16.765
+   ],
+   [
+    "him",
+    16.79,
+    16.94
+   ],
+   [
+    "on",
+    16.99,
+    17.09
+   ],
+   [
+    "the",
+    17.09,
+    17.14
+   ],
+   [
+    "head.",
+    17.19,
+    17.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1302_007": {
+  "start": 17.895,
+  "end": 20.635,
+  "onsets": [],
+  "text": "On the bus, the driver makes him pay for two.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    17.99,
+    18.09
+   ],
+   [
+    "the",
+    18.09,
+    18.165
+   ],
+   [
+    "bus,",
+    18.24,
+    18.565
+   ],
+   [
+    "the",
+    18.64,
+    18.69
+   ],
+   [
+    "driver",
+    18.74,
+    19.115
+   ],
+   [
+    "makes",
+    19.165,
+    19.365
+   ],
+   [
+    "him",
+    19.39,
+    19.515
+   ],
+   [
+    "pay",
+    19.565,
+    19.79
+   ],
+   [
+    "for",
+    19.84,
+    19.94
+   ],
+   [
+    "two.",
+    20.015,
+    20.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1302_008": {
+  "start": 20.635,
+  "end": 22.175,
+  "onsets": [],
+  "text": "At dinner, the ball gets a plate.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    20.715,
+    20.79
+   ],
+   [
+    "dinner,",
+    20.84,
+    21.115
+   ],
+   [
+    "the",
+    21.19,
+    21.24
+   ],
+   [
+    "ball",
+    21.29,
+    21.565
+   ],
+   [
+    "gets",
+    21.615,
+    21.815
+   ],
+   [
+    "a",
+    21.84,
+    21.865
+   ],
+   [
+    "plate.",
+    21.94,
+    22.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1302_009": {
+  "start": 22.175,
+  "end": 25.51,
+  "onsets": [],
+  "text": "The doctor gets it off, and that night, he can't sleep without it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.54,
+    22.59
+   ],
+   [
+    "doctor",
+    22.64,
+    22.965
+   ],
+   [
+    "gets",
+    23.015,
+    23.215
+   ],
+   [
+    "it",
+    23.24,
+    23.29
+   ],
+   [
+    "off,",
+    23.34,
+    23.565
+   ],
+   [
+    "and",
+    23.615,
+    23.69
+   ],
+   [
+    "that",
+    23.74,
+    23.915
+   ],
+   [
+    "night,",
+    23.965,
+    24.19
+   ],
+   [
+    "he",
+    24.24,
+    24.315
+   ],
+   [
+    "can't",
+    24.365,
+    24.59
+   ],
+   [
+    "sleep",
+    24.665,
+    24.94
+   ],
+   [
+    "without",
+    24.965,
+    25.29
+   ],
+   [
+    "it.",
+    25.34,
+    25.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
