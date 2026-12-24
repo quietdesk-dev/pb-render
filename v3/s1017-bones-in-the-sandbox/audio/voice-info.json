@@ -1,0 +1,18 @@
+{
+ "stub": "s1017-bones-in-the-sandbox",
+ "mode": "plain",
+ "phonemes": 552,
+ "batches": [
+  [
+   259,
+   292
+  ]
+ ],
+ "take_s": 29.809,
+ "words": 104,
+ "words_per_s": 3.49,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.747,
+ "problems": []
+}

@@ -1,0 +1,657 @@
+{
+ "s1017_001": {
+  "start": 0.0,
+  "end": 4.175,
+  "onsets": [],
+  "text": "This girl dug in a sandbox, and the police closed the park. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "dug",
+    0.576,
+    0.826
+   ],
+   [
+    "in",
+    0.851,
+    0.901
+   ],
+   [
+    "a",
+    0.926,
+    0.951
+   ],
+   [
+    "sandbox,",
+    1.026,
+    1.601
+   ],
+   [
+    "and",
+    1.651,
+    1.726
+   ],
+   [
+    "the",
+    1.751,
+    1.801
+   ],
+   [
+    "police",
+    1.851,
+    2.176
+   ],
+   [
+    "closed",
+    2.251,
+    2.576
+   ],
+   [
+    "the",
+    2.601,
+    2.651
+   ],
+   [
+    "park.",
+    2.701,
+    3.04
+   ],
+   [
+    "Here's",
+    3.476,
+    3.726
+   ],
+   [
+    "why.",
+    3.801,
+    4.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1017_002": {
+  "start": 4.175,
+  "end": 7.695,
+  "onsets": [],
+  "text": "She's making a castle for her little cousin when she hits something hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.501,
+    4.626
+   ],
+   [
+    "making",
+    4.676,
+    4.926
+   ],
+   [
+    "a",
+    4.951,
+    5.001
+   ],
+   [
+    "castle",
+    5.076,
+    5.501
+   ],
+   [
+    "for",
+    5.551,
+    5.651
+   ],
+   [
+    "her",
+    5.676,
+    5.751
+   ],
+   [
+    "little",
+    5.801,
+    5.97
+   ],
+   [
+    "cousin",
+    6.051,
+    6.426
+   ],
+   [
+    "when",
+    6.476,
+    6.551
+   ],
+   [
+    "she",
+    6.601,
+    6.676
+   ],
+   [
+    "hits",
+    6.726,
+    6.926
+   ],
+   [
+    "something",
+    6.976,
+    7.276
+   ],
+   [
+    "hard.",
+    7.351,
+    7.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1017_003": {
+  "start": 7.695,
+  "end": 10.215,
+  "onsets": [],
+  "text": "It's a bone, and there's another one under it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    8.026,
+    8.151
+   ],
+   [
+    "a",
+    8.176,
+    8.226
+   ],
+   [
+    "bone,",
+    8.301,
+    8.751
+   ],
+   [
+    "and",
+    8.851,
+    8.926
+   ],
+   [
+    "there's",
+    8.951,
+    9.126
+   ],
+   [
+    "another",
+    9.176,
+    9.501
+   ],
+   [
+    "one",
+    9.551,
+    9.676
+   ],
+   [
+    "under",
+    9.726,
+    9.976
+   ],
+   [
+    "it.",
+    10.026,
+    10.076
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1017_004": {
+  "start": 10.215,
+  "end": 13.985,
+  "onsets": [],
+  "text": "The police put yellow tape around the slide and the swings.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.551,
+    10.601
+   ],
+   [
+    "police",
+    10.651,
+    11.02
+   ],
+   [
+    "put",
+    11.076,
+    11.226
+   ],
+   [
+    "yellow",
+    11.301,
+    11.57
+   ],
+   [
+    "tape",
+    11.651,
+    11.926
+   ],
+   [
+    "around",
+    11.976,
+    12.201
+   ],
+   [
+    "the",
+    12.226,
+    12.276
+   ],
+   [
+    "slide",
+    12.351,
+    12.801
+   ],
+   [
+    "and",
+    12.851,
+    12.926
+   ],
+   [
+    "the",
+    12.951,
+    13.001
+   ],
+   [
+    "swings.",
+    13.076,
+    13.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1017_005": {
+  "start": 13.985,
+  "end": 17.605,
+  "onsets": [],
+  "text": "Then a man comes with a tiny brush, and he digs for two days.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    14.266,
+    14.366
+   ],
+   [
+    "a",
+    14.391,
+    14.416
+   ],
+   [
+    "man",
+    14.466,
+    14.741
+   ],
+   [
+    "comes",
+    14.791,
+    15.091
+   ],
+   [
+    "with",
+    15.116,
+    15.216
+   ],
+   [
+    "a",
+    15.241,
+    15.291
+   ],
+   [
+    "tiny",
+    15.366,
+    15.716
+   ],
+   [
+    "brush,",
+    15.791,
+    16.091
+   ],
+   [
+    "and",
+    16.141,
+    16.216
+   ],
+   [
+    "he",
+    16.241,
+    16.316
+   ],
+   [
+    "digs",
+    16.391,
+    16.666
+   ],
+   [
+    "for",
+    16.716,
+    16.816
+   ],
+   [
+    "two",
+    16.891,
+    17.066
+   ],
+   [
+    "days.",
+    17.116,
+    17.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1017_006": {
+  "start": 17.605,
+  "end": 20.075,
+  "onsets": [],
+  "text": "On the news, they say it could be a dinosaur.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    17.966,
+    18.066
+   ],
+   [
+    "the",
+    18.066,
+    18.141
+   ],
+   [
+    "news,",
+    18.216,
+    18.591
+   ],
+   [
+    "they",
+    18.641,
+    18.766
+   ],
+   [
+    "say",
+    18.841,
+    19.041
+   ],
+   [
+    "it",
+    19.066,
+    19.116
+   ],
+   [
+    "could",
+    19.166,
+    19.241
+   ],
+   [
+    "be",
+    19.291,
+    19.366
+   ],
+   [
+    "a",
+    19.366,
+    19.466
+   ],
+   [
+    "dinosaur.",
+    19.466,
+    20.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1017_007": {
+  "start": 20.075,
+  "end": 22.995,
+  "onsets": [],
+  "text": "They find forty bones, and they send them to a lab.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    20.341,
+    20.441
+   ],
+   [
+    "find",
+    20.491,
+    20.791
+   ],
+   [
+    "forty",
+    20.866,
+    21.116
+   ],
+   [
+    "bones,",
+    21.166,
+    21.591
+   ],
+   [
+    "and",
+    21.641,
+    21.716
+   ],
+   [
+    "they",
+    21.741,
+    21.841
+   ],
+   [
+    "send",
+    21.916,
+    22.116
+   ],
+   [
+    "them",
+    22.141,
+    22.291
+   ],
+   [
+    "to",
+    22.341,
+    22.441
+   ],
+   [
+    "a",
+    22.491,
+    22.541
+   ],
+   [
+    "lab.",
+    22.616,
+    22.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1017_008": {
+  "start": 22.995,
+  "end": 25.905,
+  "onsets": [],
+  "text": "The lab calls back, and it's all pot roast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.291,
+    23.366
+   ],
+   [
+    "lab",
+    23.416,
+    23.68
+   ],
+   [
+    "calls",
+    23.741,
+    24.01
+   ],
+   [
+    "back,",
+    24.066,
+    24.366
+   ],
+   [
+    "and",
+    24.416,
+    24.491
+   ],
+   [
+    "it's",
+    24.516,
+    24.591
+   ],
+   [
+    "all",
+    24.641,
+    24.8
+   ],
+   [
+    "pot",
+    24.866,
+    25.141
+   ],
+   [
+    "roast.",
+    25.191,
+    25.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1017_009": {
+  "start": 25.905,
+  "end": 29.44,
+  "onsets": [],
+  "text": "Behind the yellow tape, a big dog's waiting to get his bones back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Behind",
+    26.041,
+    26.341
+   ],
+   [
+    "the",
+    26.366,
+    26.416
+   ],
+   [
+    "yellow",
+    26.466,
+    26.73
+   ],
+   [
+    "tape,",
+    26.816,
+    27.11
+   ],
+   [
+    "a",
+    27.191,
+    27.241
+   ],
+   [
+    "big",
+    27.316,
+    27.491
+   ],
+   [
+    "dog's",
+    27.566,
+    27.966
+   ],
+   [
+    "waiting",
+    28.016,
+    28.291
+   ],
+   [
+    "to",
+    28.341,
+    28.391
+   ],
+   [
+    "get",
+    28.441,
+    28.541
+   ],
+   [
+    "his",
+    28.566,
+    28.691
+   ],
+   [
+    "bones",
+    28.741,
+    29.08
+   ],
+   [
+    "back.",
+    29.141,
+    29.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
