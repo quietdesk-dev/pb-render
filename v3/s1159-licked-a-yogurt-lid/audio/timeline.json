@@ -1,0 +1,637 @@
+{
+ "s1159_001": {
+  "start": 0.0,
+  "end": 4.095,
+  "onsets": [],
+  "text": "This guy licked a yogurt lid and ended up in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "licked",
+    0.576,
+    0.751
+   ],
+   [
+    "a",
+    0.751,
+    0.901
+   ],
+   [
+    "yogurt",
+    0.901,
+    1.251
+   ],
+   [
+    "lid",
+    1.326,
+    1.551
+   ],
+   [
+    "and",
+    1.601,
+    1.676
+   ],
+   [
+    "ended",
+    1.726,
+    1.976
+   ],
+   [
+    "up",
+    2.051,
+    2.151
+   ],
+   [
+    "in",
+    2.176,
+    2.276
+   ],
+   [
+    "the",
+    2.276,
+    2.326
+   ],
+   [
+    "ER.",
+    2.626,
+    2.876
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1159_002": {
+  "start": 4.095,
+  "end": 6.235,
+  "onsets": [],
+  "text": "He's on the bus, and the best part's on the lid.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.176,
+    4.301
+   ],
+   [
+    "on",
+    4.351,
+    4.451
+   ],
+   [
+    "the",
+    4.451,
+    4.526
+   ],
+   [
+    "bus,",
+    4.601,
+    4.901
+   ],
+   [
+    "and",
+    4.951,
+    5.026
+   ],
+   [
+    "the",
+    5.051,
+    5.101
+   ],
+   [
+    "best",
+    5.151,
+    5.33
+   ],
+   [
+    "part's",
+    5.401,
+    5.701
+   ],
+   [
+    "on",
+    5.751,
+    5.851
+   ],
+   [
+    "the",
+    5.851,
+    5.926
+   ],
+   [
+    "lid.",
+    5.976,
+    6.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1159_003": {
+  "start": 6.235,
+  "end": 8.945,
+  "onsets": [],
+  "text": "The edge of that foil's as thin as a blade.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    6.626,
+    6.726
+   ],
+   [
+    "edge",
+    6.801,
+    6.976
+   ],
+   [
+    "of",
+    7.001,
+    7.051
+   ],
+   [
+    "that",
+    7.101,
+    7.276
+   ],
+   [
+    "foil's",
+    7.351,
+    7.776
+   ],
+   [
+    "as",
+    7.826,
+    7.951
+   ],
+   [
+    "thin",
+    8.051,
+    8.226
+   ],
+   [
+    "as",
+    8.276,
+    8.351
+   ],
+   [
+    "a",
+    8.376,
+    8.426
+   ],
+   [
+    "blade.",
+    8.501,
+    8.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1159_004": {
+  "start": 8.945,
+  "end": 11.085,
+  "onsets": [],
+  "text": "He licks it fast, from left to right.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.226,
+    9.301
+   ],
+   [
+    "licks",
+    9.351,
+    9.551
+   ],
+   [
+    "it",
+    9.601,
+    9.701
+   ],
+   [
+    "fast,",
+    9.776,
+    10.126
+   ],
+   [
+    "from",
+    10.176,
+    10.301
+   ],
+   [
+    "left",
+    10.351,
+    10.551
+   ],
+   [
+    "to",
+    10.601,
+    10.676
+   ],
+   [
+    "right.",
+    10.726,
+    10.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1159_005": {
+  "start": 11.085,
+  "end": 15.025,
+  "onsets": [],
+  "text": "A tongue's packed with blood, so a small cut looks like a crime.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    11.451,
+    11.501
+   ],
+   [
+    "tongue's",
+    11.576,
+    11.92
+   ],
+   [
+    "packed",
+    12.001,
+    12.251
+   ],
+   [
+    "with",
+    12.276,
+    12.38
+   ],
+   [
+    "blood,",
+    12.476,
+    12.801
+   ],
+   [
+    "so",
+    12.876,
+    12.976
+   ],
+   [
+    "a",
+    13.001,
+    13.026
+   ],
+   [
+    "small",
+    13.101,
+    13.36
+   ],
+   [
+    "cut",
+    13.451,
+    13.676
+   ],
+   [
+    "looks",
+    13.726,
+    13.901
+   ],
+   [
+    "like",
+    13.926,
+    14.051
+   ],
+   [
+    "a",
+    14.076,
+    14.101
+   ],
+   [
+    "crime.",
+    14.176,
+    14.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1159_006": {
+  "start": 15.025,
+  "end": 18.305,
+  "onsets": [],
+  "text": "He says, I'm fine, and it goes on the lady in front of him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    15.311,
+    15.386
+   ],
+   [
+    "says,",
+    15.461,
+    15.811
+   ],
+   [
+    "I'm",
+    15.886,
+    16.036
+   ],
+   [
+    "fine,",
+    16.136,
+    16.536
+   ],
+   [
+    "and",
+    16.611,
+    16.686
+   ],
+   [
+    "it",
+    16.711,
+    16.761
+   ],
+   [
+    "goes",
+    16.811,
+    17.061
+   ],
+   [
+    "on",
+    17.136,
+    17.236
+   ],
+   [
+    "the",
+    17.236,
+    17.311
+   ],
+   [
+    "lady",
+    17.361,
+    17.636
+   ],
+   [
+    "in",
+    17.661,
+    17.761
+   ],
+   [
+    "front",
+    17.836,
+    18.036
+   ],
+   [
+    "of",
+    18.061,
+    18.111
+   ],
+   [
+    "him.",
+    18.136,
+    18.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1159_007": {
+  "start": 18.305,
+  "end": 20.845,
+  "onsets": [],
+  "text": "The doctor sews it up with three stitches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.711,
+    18.761
+   ],
+   [
+    "doctor",
+    18.811,
+    19.161
+   ],
+   [
+    "sews",
+    19.261,
+    19.511
+   ],
+   [
+    "it",
+    19.536,
+    19.586
+   ],
+   [
+    "up",
+    19.611,
+    19.761
+   ],
+   [
+    "with",
+    19.786,
+    19.911
+   ],
+   [
+    "three",
+    19.986,
+    20.161
+   ],
+   [
+    "stitches.",
+    20.211,
+    20.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1159_008": {
+  "start": 20.845,
+  "end": 24.235,
+  "onsets": [],
+  "text": "Now his tongue's huge, and nobody knows what he's saying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    21.236,
+    21.486
+   ],
+   [
+    "his",
+    21.536,
+    21.66
+   ],
+   [
+    "tongue's",
+    21.736,
+    22.061
+   ],
+   [
+    "huge,",
+    22.136,
+    22.561
+   ],
+   [
+    "and",
+    22.611,
+    22.686
+   ],
+   [
+    "nobody",
+    22.736,
+    23.136
+   ],
+   [
+    "knows",
+    23.186,
+    23.461
+   ],
+   [
+    "what",
+    23.511,
+    23.611
+   ],
+   [
+    "he's",
+    23.636,
+    23.761
+   ],
+   [
+    "saying.",
+    23.836,
+    24.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1159_009": {
+  "start": 24.235,
+  "end": 28.25,
+  "onsets": [],
+  "text": "He orders a pizza, and forty minutes later, somebody delivers a ladder.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    24.611,
+    24.686
+   ],
+   [
+    "orders",
+    24.736,
+    24.986
+   ],
+   [
+    "a",
+    25.011,
+    25.036
+   ],
+   [
+    "pizza,",
+    25.111,
+    25.57
+   ],
+   [
+    "and",
+    25.686,
+    25.761
+   ],
+   [
+    "forty",
+    25.836,
+    26.086
+   ],
+   [
+    "minutes",
+    26.111,
+    26.386
+   ],
+   [
+    "later,",
+    26.436,
+    26.736
+   ],
+   [
+    "somebody",
+    26.861,
+    27.236
+   ],
+   [
+    "delivers",
+    27.286,
+    27.661
+   ],
+   [
+    "a",
+    27.711,
+    27.761
+   ],
+   [
+    "ladder.",
+    27.811,
+    28.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
