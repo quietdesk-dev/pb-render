@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   -0.04,
+   0.81,
+   1.375
+  ],
+  "look": [
+   0.08,
+   0.51,
+   -0.85
+  ],
+  "fov": 54
+ },
+ "focus": 1.9992060924276918,
+ "points": {
+  "bedHip": [
+   605.2,
+   1689.4,
+   0.9022
+  ],
+  "bedHead": [
+   598.9,
+   1059.5,
+   0.8992
+  ],
+  "benchHip": [
+   1246.8,
+   1823.2,
+   0.9064
+  ],
+  "benchHead": [
+   1259.5,
+   1225,
+   0.9037
+  ],
+  "bench2Hip": [
+   1214.9,
+   1736.2,
+   0.9171
+  ],
+  "bench2Head": [
+   1225.3,
+   1205.6,
+   0.915
+  ],
+  "medicFeet": [
+   308.3,
+   2024.8,
+   0.9168
+  ],
+  "medicChest": [
+   291.7,
+   1348.8,
+   0.914
+  ],
+  "medicHead": [
+   284.6,
+   1059.5,
+   0.9128
+  ],
+  "monitor": [
+   66,
+   1279.8,
+   0.9095
+  ],
+  "floor": [
+   744.5,
+   2629.8,
+   0.8644
+  ]
+ },
+ "ppm": {
+  "bedHip": 1453.9,
+  "bedHead": 1546.8,
+  "benchHip": 1378.7,
+  "benchHead": 1462.8,
+  "bench2Hip": 1217.4,
+  "bench2Head": 1282.6,
+  "medicFeet": 1205.5,
+  "medicChest": 1289.1,
+  "medicHead": 1325.9,
+  "monitor": 1366.4,
+  "floor": 1975.4
+ },
+ "quads": {},
+ "notes": "AMBULANCE inside, wide from the back doors: the patient sits up on the stretcher (bedHip), somebody on the red bench at the right (benchHip, bench2Hip = further in), a medic standing at the left (medicFeet), monitor shelf left (monitor)"
+}

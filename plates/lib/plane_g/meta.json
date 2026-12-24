@@ -1,0 +1,112 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   0.025,
+   0.75,
+   1.85
+  ],
+  "look": [
+   0,
+   0.46,
+   -0.8
+  ],
+  "fov": 54
+ },
+ "focus": 2.0989580748552368,
+ "points": {
+  "standFeet": [
+   802.5,
+   2136.7,
+   0.906
+  ],
+  "standChest": [
+   802.2,
+   1372.6,
+   0.9032
+  ],
+  "standHead": [
+   802.1,
+   1046.8,
+   0.9019
+  ],
+  "backFeet": [
+   809,
+   1945.6,
+   0.9239
+  ],
+  "backChest": [
+   809,
+   1325.5,
+   0.9221
+  ],
+  "backHead": [
+   808.9,
+   1063.3,
+   0.9213
+  ],
+  "leftFeet": [
+   283,
+   2112,
+   0.9083
+  ],
+  "leftChest": [
+   267.4,
+   1366.5,
+   0.9056
+  ],
+  "leftHead": [
+   260.8,
+   1048.9,
+   0.9045
+  ],
+  "rightFeet": [
+   1325.2,
+   2115.4,
+   0.908
+  ],
+  "rightChest": [
+   1340.6,
+   1367.3,
+   0.9053
+  ],
+  "rightHead": [
+   1347.1,
+   1048.6,
+   0.9041
+  ],
+  "door": [
+   294.1,
+   1378.8,
+   0.9306
+  ],
+  "floor": [
+   802.5,
+   2136.7,
+   0.906
+  ]
+ },
+ "ppm": {
+  "standFeet": 1359.4,
+  "standChest": 1445.8,
+  "standHead": 1483.5,
+  "backFeet": 1098.3,
+  "backChest": 1154,
+  "backHead": 1178,
+  "leftFeet": 1325.9,
+  "leftChest": 1407.8,
+  "leftHead": 1443.5,
+  "rightFeet": 1330.5,
+  "rightChest": 1413,
+  "rightHead": 1449,
+  "door": 1021.8,
+  "floor": 1359.4
+ },
+ "quads": {},
+ "notes": "AIRPLANE front area: open floor before the plane door (EXIT, left) and the galley (right): room for a person lying across (floor) and the crew (leftFeet, rightFeet)"
+}

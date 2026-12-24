@@ -1,0 +1,94 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back"
+ ],
+ "cam": {
+  "pos": [
+   -0.25,
+   0.75,
+   0.85
+  ],
+  "look": [
+   0.21,
+   0.49,
+   -0.85
+  ],
+  "fov": 52
+ },
+ "focus": 1.4773286702694157,
+ "points": {
+  "bedHip": [
+   377.4,
+   1775.2,
+   0.8679
+  ],
+  "bedHead": [
+   357.7,
+   880.1,
+   0.8618
+  ],
+  "benchHip": [
+   1208.2,
+   1900.1,
+   0.8826
+  ],
+  "benchHead": [
+   1224.2,
+   1113.8,
+   0.8779
+  ],
+  "bench2Hip": [
+   1089.3,
+   1777.1,
+   0.8988
+  ],
+  "bench2Head": [
+   1098.9,
+   1098.2,
+   0.8953
+  ],
+  "medicFeet": [
+   -101,
+   2244.1,
+   0.8896
+  ],
+  "medicChest": [
+   -145.5,
+   1307.6,
+   0.8842
+  ],
+  "medicHead": [
+   -164.9,
+   898,
+   0.8818
+  ],
+  "monitor": [
+   -474.9,
+   1212.6,
+   0.8734
+  ],
+  "floor": [
+   867.8,
+   3274.6,
+   0.7975
+  ]
+ },
+ "ppm": {
+  "bedHip": 2106.9,
+  "bedHead": 2314.5,
+  "benchHip": 1838.2,
+  "benchHead": 1996.7,
+  "bench2Hip": 1575.3,
+  "bench2Head": 1690.7,
+  "medicFeet": 1691.6,
+  "medicChest": 1868.7,
+  "medicHead": 1949.2,
+  "monitor": 2071.7,
+  "floor": 3158.9
+ },
+ "quads": {},
+ "notes": "AMBULANCE inside, closer, toward the red bench: patient (bedHip) left, somebody on the bench (benchHip) right, side windows behind"
+}
