@@ -1,0 +1,672 @@
+{
+ "s1052_001": {
+  "start": 0.0,
+  "end": 4.165,
+  "onsets": [],
+  "text": "This girl ate nachos at a game and got kicked out forever. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "ate",
+    0.551,
+    0.751
+   ],
+   [
+    "nachos",
+    0.801,
+    1.276
+   ],
+   [
+    "at",
+    1.326,
+    1.351
+   ],
+   [
+    "a",
+    1.351,
+    1.476
+   ],
+   [
+    "game",
+    1.476,
+    1.701
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "got",
+    1.851,
+    2.01
+   ],
+   [
+    "kicked",
+    2.101,
+    2.276
+   ],
+   [
+    "out",
+    2.301,
+    2.501
+   ],
+   [
+    "forever.",
+    2.551,
+    2.97
+   ],
+   [
+    "Here's",
+    3.226,
+    3.451
+   ],
+   [
+    "what",
+    3.501,
+    3.601
+   ],
+   [
+    "happened.",
+    3.651,
+    4.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1052_002": {
+  "start": 4.165,
+  "end": 6.475,
+  "onsets": [],
+  "text": "She's so close that her feet are on the court.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.476,
+    4.576
+   ],
+   [
+    "so",
+    4.626,
+    4.8
+   ],
+   [
+    "close",
+    4.876,
+    5.151
+   ],
+   [
+    "that",
+    5.201,
+    5.301
+   ],
+   [
+    "her",
+    5.326,
+    5.426
+   ],
+   [
+    "feet",
+    5.526,
+    5.776
+   ],
+   [
+    "are",
+    5.826,
+    5.901
+   ],
+   [
+    "on",
+    5.976,
+    6.076
+   ],
+   [
+    "the",
+    6.076,
+    6.126
+   ],
+   [
+    "court.",
+    6.201,
+    6.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1052_003": {
+  "start": 6.475,
+  "end": 9.945,
+  "onsets": [],
+  "text": "Her team scores, she jumps up, and the cheese keeps going.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    6.926,
+    7.026
+   ],
+   [
+    "team",
+    7.101,
+    7.376
+   ],
+   [
+    "scores,",
+    7.451,
+    7.926
+   ],
+   [
+    "she",
+    8.001,
+    8.076
+   ],
+   [
+    "jumps",
+    8.126,
+    8.451
+   ],
+   [
+    "up,",
+    8.501,
+    8.676
+   ],
+   [
+    "and",
+    8.726,
+    8.801
+   ],
+   [
+    "the",
+    8.826,
+    8.876
+   ],
+   [
+    "cheese",
+    8.951,
+    9.276
+   ],
+   [
+    "keeps",
+    9.326,
+    9.57
+   ],
+   [
+    "going.",
+    9.626,
+    9.945
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1052_004": {
+  "start": 9.945,
+  "end": 13.385,
+  "onsets": [],
+  "text": "Now there's a big yellow puddle, right under the basket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    10.351,
+    10.626
+   ],
+   [
+    "there's",
+    10.676,
+    10.826
+   ],
+   [
+    "a",
+    10.851,
+    10.901
+   ],
+   [
+    "big",
+    10.976,
+    11.151
+   ],
+   [
+    "yellow",
+    11.226,
+    11.526
+   ],
+   [
+    "puddle,",
+    11.601,
+    11.951
+   ],
+   [
+    "right",
+    12.051,
+    12.226
+   ],
+   [
+    "under",
+    12.251,
+    12.376
+   ],
+   [
+    "the",
+    12.401,
+    12.451
+   ],
+   [
+    "basket.",
+    12.501,
+    12.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1052_005": {
+  "start": 13.385,
+  "end": 17.295,
+  "onsets": [],
+  "text": "The star player runs in, and his feet go one way and he goes the other.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.644,
+    13.694
+   ],
+   [
+    "star",
+    13.744,
+    14.06
+   ],
+   [
+    "player",
+    14.119,
+    14.419
+   ],
+   [
+    "runs",
+    14.469,
+    14.719
+   ],
+   [
+    "in,",
+    14.769,
+    14.969
+   ],
+   [
+    "and",
+    15.019,
+    15.094
+   ],
+   [
+    "his",
+    15.119,
+    15.244
+   ],
+   [
+    "feet",
+    15.319,
+    15.48
+   ],
+   [
+    "go",
+    15.594,
+    15.744
+   ],
+   [
+    "one",
+    15.794,
+    15.969
+   ],
+   [
+    "way",
+    16.044,
+    16.319
+   ],
+   [
+    "and",
+    16.369,
+    16.444
+   ],
+   [
+    "he",
+    16.469,
+    16.544
+   ],
+   [
+    "goes",
+    16.594,
+    16.844
+   ],
+   [
+    "the",
+    16.869,
+    16.969
+   ],
+   [
+    "other.",
+    17.019,
+    17.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1052_006": {
+  "start": 17.295,
+  "end": 21.065,
+  "onsets": [],
+  "text": "He knocks over the referee, the bench, and a man dressed as a chicken.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    17.694,
+    17.769
+   ],
+   [
+    "knocks",
+    17.819,
+    18.119
+   ],
+   [
+    "over",
+    18.144,
+    18.269
+   ],
+   [
+    "the",
+    18.294,
+    18.344
+   ],
+   [
+    "referee,",
+    18.394,
+    18.969
+   ],
+   [
+    "the",
+    19.044,
+    19.119
+   ],
+   [
+    "bench,",
+    19.194,
+    19.519
+   ],
+   [
+    "and",
+    19.569,
+    19.644
+   ],
+   [
+    "a",
+    19.669,
+    19.694
+   ],
+   [
+    "man",
+    19.744,
+    20.044
+   ],
+   [
+    "dressed",
+    20.094,
+    20.369
+   ],
+   [
+    "as",
+    20.419,
+    20.494
+   ],
+   [
+    "a",
+    20.519,
+    20.569
+   ],
+   [
+    "chicken.",
+    20.644,
+    21.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1052_007": {
+  "start": 21.065,
+  "end": 24.345,
+  "onsets": [],
+  "text": "They stop the game, and everybody at home watches a mop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    21.494,
+    21.594
+   ],
+   [
+    "stop",
+    21.644,
+    21.969
+   ],
+   [
+    "the",
+    21.994,
+    22.044
+   ],
+   [
+    "game,",
+    22.094,
+    22.369
+   ],
+   [
+    "and",
+    22.419,
+    22.494
+   ],
+   [
+    "everybody",
+    22.544,
+    23.069
+   ],
+   [
+    "at",
+    23.119,
+    23.169
+   ],
+   [
+    "home",
+    23.219,
+    23.494
+   ],
+   [
+    "watches",
+    23.544,
+    23.869
+   ],
+   [
+    "a",
+    23.894,
+    23.944
+   ],
+   [
+    "mop.",
+    23.994,
+    24.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1052_008": {
+  "start": 24.345,
+  "end": 27.165,
+  "onsets": [],
+  "text": "They ban her for life, and they keep the nachos.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    24.669,
+    24.744
+   ],
+   [
+    "ban",
+    24.794,
+    24.994
+   ],
+   [
+    "her",
+    25.019,
+    25.094
+   ],
+   [
+    "for",
+    25.144,
+    25.269
+   ],
+   [
+    "life,",
+    25.319,
+    25.644
+   ],
+   [
+    "and",
+    25.694,
+    25.769
+   ],
+   [
+    "they",
+    25.794,
+    25.869
+   ],
+   [
+    "keep",
+    25.919,
+    26.094
+   ],
+   [
+    "the",
+    26.119,
+    26.169
+   ],
+   [
+    "nachos.",
+    26.219,
+    26.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1052_009": {
+  "start": 27.165,
+  "end": 30.09,
+  "onsets": [],
+  "text": "The guy with the mop gets his own basketball card.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.319,
+    27.394
+   ],
+   [
+    "guy",
+    27.469,
+    27.744
+   ],
+   [
+    "with",
+    27.794,
+    27.919
+   ],
+   [
+    "the",
+    27.919,
+    27.994
+   ],
+   [
+    "mop",
+    28.044,
+    28.31
+   ],
+   [
+    "gets",
+    28.369,
+    28.569
+   ],
+   [
+    "his",
+    28.594,
+    28.719
+   ],
+   [
+    "own",
+    28.769,
+    28.969
+   ],
+   [
+    "basketball",
+    29.019,
+    29.57
+   ],
+   [
+    "card.",
+    29.644,
+    29.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
