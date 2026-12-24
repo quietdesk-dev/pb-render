@@ -1,0 +1,18 @@
+{
+ "stub": "s1236-went-outside-with-wet-hair",
+ "mode": "plain",
+ "phonemes": 552,
+ "batches": [
+  [
+   289,
+   262
+  ]
+ ],
+ "take_s": 29.191,
+ "words": 101,
+ "words_per_s": 3.46,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.397,
+ "problems": []
+}

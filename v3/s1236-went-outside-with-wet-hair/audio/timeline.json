@@ -1,0 +1,642 @@
+{
+ "s1236_001": {
+  "start": 0.0,
+  "end": 4.205,
+  "onsets": [],
+  "text": "This girl went outside with wet hair and turned into a statue. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "went",
+    0.526,
+    0.626
+   ],
+   [
+    "outside",
+    0.676,
+    1.176
+   ],
+   [
+    "with",
+    1.201,
+    1.326
+   ],
+   [
+    "wet",
+    1.376,
+    1.551
+   ],
+   [
+    "hair",
+    1.601,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "turned",
+    2.026,
+    2.301
+   ],
+   [
+    "into",
+    2.326,
+    2.526
+   ],
+   [
+    "a",
+    2.551,
+    2.576
+   ],
+   [
+    "statue.",
+    2.626,
+    3.13
+   ],
+   [
+    "Here's",
+    3.426,
+    3.676
+   ],
+   [
+    "why.",
+    3.751,
+    4.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1236_002": {
+  "start": 4.205,
+  "end": 7.165,
+  "onsets": [],
+  "text": "It's twenty below, and the bus comes in two minutes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.476,
+    4.601
+   ],
+   [
+    "twenty",
+    4.651,
+    4.901
+   ],
+   [
+    "below,",
+    4.951,
+    5.376
+   ],
+   [
+    "and",
+    5.426,
+    5.501
+   ],
+   [
+    "the",
+    5.526,
+    5.576
+   ],
+   [
+    "bus",
+    5.626,
+    5.826
+   ],
+   [
+    "comes",
+    5.876,
+    6.126
+   ],
+   [
+    "in",
+    6.176,
+    6.276
+   ],
+   [
+    "two",
+    6.351,
+    6.501
+   ],
+   [
+    "minutes.",
+    6.551,
+    6.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1236_003": {
+  "start": 7.165,
+  "end": 8.775,
+  "onsets": [],
+  "text": "Then the wind comes from under her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.326,
+    7.476
+   ],
+   [
+    "the",
+    7.501,
+    7.576
+   ],
+   [
+    "wind",
+    7.651,
+    7.87
+   ],
+   [
+    "comes",
+    7.926,
+    8.151
+   ],
+   [
+    "from",
+    8.201,
+    8.326
+   ],
+   [
+    "under",
+    8.376,
+    8.601
+   ],
+   [
+    "her.",
+    8.651,
+    8.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1236_004": {
+  "start": 8.775,
+  "end": 11.515,
+  "onsets": [],
+  "text": "It freezes like that, and it's three feet tall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    9.076,
+    9.176
+   ],
+   [
+    "freezes",
+    9.251,
+    9.626
+   ],
+   [
+    "like",
+    9.676,
+    9.86
+   ],
+   [
+    "that,",
+    9.926,
+    10.151
+   ],
+   [
+    "and",
+    10.226,
+    10.301
+   ],
+   [
+    "it's",
+    10.326,
+    10.451
+   ],
+   [
+    "three",
+    10.526,
+    10.751
+   ],
+   [
+    "feet",
+    10.826,
+    10.97
+   ],
+   [
+    "tall.",
+    11.101,
+    11.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1236_005": {
+  "start": 11.515,
+  "end": 15.175,
+  "onsets": [],
+  "text": "Frozen hair can break, so the whole street yells, don't move!",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Frozen",
+    11.876,
+    12.251
+   ],
+   [
+    "hair",
+    12.301,
+    12.5
+   ],
+   [
+    "can",
+    12.551,
+    12.676
+   ],
+   [
+    "break,",
+    12.726,
+    13.026
+   ],
+   [
+    "so",
+    13.101,
+    13.201
+   ],
+   [
+    "the",
+    13.226,
+    13.276
+   ],
+   [
+    "whole",
+    13.326,
+    13.526
+   ],
+   [
+    "street",
+    13.576,
+    13.876
+   ],
+   [
+    "yells,",
+    13.926,
+    14.251
+   ],
+   [
+    "don't",
+    14.301,
+    14.451
+   ],
+   [
+    "move!",
+    14.501,
+    14.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1236_006": {
+  "start": 15.175,
+  "end": 17.335,
+  "onsets": [],
+  "text": "So she doesn't, and it starts to snow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    15.482,
+    15.582
+   ],
+   [
+    "she",
+    15.632,
+    15.707
+   ],
+   [
+    "doesn't,",
+    15.757,
+    16.07
+   ],
+   [
+    "and",
+    16.157,
+    16.232
+   ],
+   [
+    "it",
+    16.257,
+    16.307
+   ],
+   [
+    "starts",
+    16.357,
+    16.682
+   ],
+   [
+    "to",
+    16.732,
+    16.807
+   ],
+   [
+    "snow.",
+    16.882,
+    17.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1236_007": {
+  "start": 17.335,
+  "end": 19.975,
+  "onsets": [],
+  "text": "The bus stops, but she doesn't fit through the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.682,
+    17.732
+   ],
+   [
+    "bus",
+    17.782,
+    17.932
+   ],
+   [
+    "stops,",
+    18.007,
+    18.43
+   ],
+   [
+    "but",
+    18.482,
+    18.582
+   ],
+   [
+    "she",
+    18.632,
+    18.707
+   ],
+   [
+    "doesn't",
+    18.757,
+    19.007
+   ],
+   [
+    "fit",
+    19.057,
+    19.232
+   ],
+   [
+    "through",
+    19.282,
+    19.432
+   ],
+   [
+    "the",
+    19.482,
+    19.557
+   ],
+   [
+    "door.",
+    19.632,
+    19.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1236_008": {
+  "start": 19.975,
+  "end": 23.775,
+  "onsets": [],
+  "text": "A tour group comes by, and a guide says she's from eighteen fifty.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    20.332,
+    20.382
+   ],
+   [
+    "tour",
+    20.457,
+    20.657
+   ],
+   [
+    "group",
+    20.707,
+    20.932
+   ],
+   [
+    "comes",
+    20.982,
+    21.207
+   ],
+   [
+    "by,",
+    21.257,
+    21.557
+   ],
+   [
+    "and",
+    21.607,
+    21.682
+   ],
+   [
+    "a",
+    21.707,
+    21.757
+   ],
+   [
+    "guide",
+    21.832,
+    22.207
+   ],
+   [
+    "says",
+    22.282,
+    22.532
+   ],
+   [
+    "she's",
+    22.607,
+    22.832
+   ],
+   [
+    "from",
+    22.882,
+    23.007
+   ],
+   [
+    "eighteen",
+    23.057,
+    23.332
+   ],
+   [
+    "fifty.",
+    23.407,
+    23.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1236_009": {
+  "start": 23.775,
+  "end": 28.9,
+  "onsets": [],
+  "text": "Her mom comes with a hair dryer and a very long cord, and there's a pigeon asleep up there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    24.207,
+    24.307
+   ],
+   [
+    "mom",
+    24.357,
+    24.682
+   ],
+   [
+    "comes",
+    24.732,
+    25.007
+   ],
+   [
+    "with",
+    25.032,
+    25.132
+   ],
+   [
+    "a",
+    25.157,
+    25.182
+   ],
+   [
+    "hair",
+    25.232,
+    25.457
+   ],
+   [
+    "dryer",
+    25.507,
+    25.932
+   ],
+   [
+    "and",
+    25.982,
+    26.057
+   ],
+   [
+    "a",
+    26.082,
+    26.107
+   ],
+   [
+    "very",
+    26.157,
+    26.382
+   ],
+   [
+    "long",
+    26.432,
+    26.707
+   ],
+   [
+    "cord,",
+    26.782,
+    27.18
+   ],
+   [
+    "and",
+    27.257,
+    27.332
+   ],
+   [
+    "there's",
+    27.357,
+    27.507
+   ],
+   [
+    "a",
+    27.532,
+    27.557
+   ],
+   [
+    "pigeon",
+    27.632,
+    27.982
+   ],
+   [
+    "asleep",
+    28.032,
+    28.357
+   ],
+   [
+    "up",
+    28.382,
+    28.45
+   ],
+   [
+    "there.",
+    28.582,
+    28.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
