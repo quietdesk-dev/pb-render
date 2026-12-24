@@ -1,0 +1,642 @@
+{
+ "s1204_001": {
+  "start": 0.0,
+  "end": 4.375,
+  "onsets": [],
+  "text": "This guy blew some leaves next door, and his house disappeared. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "blew",
+    0.576,
+    0.776
+   ],
+   [
+    "some",
+    0.826,
+    0.976
+   ],
+   [
+    "leaves",
+    1.026,
+    1.351
+   ],
+   [
+    "next",
+    1.401,
+    1.63
+   ],
+   [
+    "door,",
+    1.701,
+    2.001
+   ],
+   [
+    "and",
+    2.051,
+    2.126
+   ],
+   [
+    "his",
+    2.151,
+    2.276
+   ],
+   [
+    "house",
+    2.326,
+    2.57
+   ],
+   [
+    "disappeared.",
+    2.626,
+    3.23
+   ],
+   [
+    "Here's",
+    3.576,
+    3.826
+   ],
+   [
+    "why.",
+    3.901,
+    4.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1204_002": {
+  "start": 4.375,
+  "end": 6.785,
+  "onsets": [],
+  "text": "It's a lot of leaves, and the neighbor isn't looking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.601,
+    4.726
+   ],
+   [
+    "a",
+    4.751,
+    4.776
+   ],
+   [
+    "lot",
+    4.826,
+    4.976
+   ],
+   [
+    "of",
+    5.001,
+    5.076
+   ],
+   [
+    "leaves,",
+    5.151,
+    5.576
+   ],
+   [
+    "and",
+    5.626,
+    5.701
+   ],
+   [
+    "the",
+    5.726,
+    5.776
+   ],
+   [
+    "neighbor",
+    5.826,
+    6.126
+   ],
+   [
+    "isn't",
+    6.151,
+    6.351
+   ],
+   [
+    "looking.",
+    6.401,
+    6.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1204_003": {
+  "start": 6.785,
+  "end": 10.365,
+  "onsets": [],
+  "text": "The neighbor blows them into the next yard, and that guy does it too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.201,
+    7.251
+   ],
+   [
+    "neighbor",
+    7.301,
+    7.576
+   ],
+   [
+    "blows",
+    7.626,
+    7.951
+   ],
+   [
+    "them",
+    8.001,
+    8.101
+   ],
+   [
+    "into",
+    8.126,
+    8.276
+   ],
+   [
+    "the",
+    8.301,
+    8.351
+   ],
+   [
+    "next",
+    8.401,
+    8.651
+   ],
+   [
+    "yard,",
+    8.701,
+    9.001
+   ],
+   [
+    "and",
+    9.051,
+    9.126
+   ],
+   [
+    "that",
+    9.151,
+    9.301
+   ],
+   [
+    "guy",
+    9.376,
+    9.651
+   ],
+   [
+    "does",
+    9.701,
+    9.851
+   ],
+   [
+    "it",
+    9.901,
+    10.001
+   ],
+   [
+    "too.",
+    10.076,
+    10.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1204_004": {
+  "start": 10.365,
+  "end": 13.705,
+  "onsets": [],
+  "text": "They go all the way around the block, and it's getting taller.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    10.726,
+    10.801
+   ],
+   [
+    "go",
+    10.851,
+    11.001
+   ],
+   [
+    "all",
+    11.051,
+    11.201
+   ],
+   [
+    "the",
+    11.226,
+    11.276
+   ],
+   [
+    "way",
+    11.326,
+    11.501
+   ],
+   [
+    "around",
+    11.551,
+    11.776
+   ],
+   [
+    "the",
+    11.801,
+    11.851
+   ],
+   [
+    "block,",
+    11.901,
+    12.226
+   ],
+   [
+    "and",
+    12.276,
+    12.351
+   ],
+   [
+    "it's",
+    12.376,
+    12.476
+   ],
+   [
+    "getting",
+    12.526,
+    12.801
+   ],
+   [
+    "taller.",
+    12.876,
+    13.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1204_005": {
+  "start": 13.705,
+  "end": 17.065,
+  "onsets": [],
+  "text": "By dinner, it's as high as a bus, and everybody's tired.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    13.967,
+    14.117
+   ],
+   [
+    "dinner,",
+    14.167,
+    14.417
+   ],
+   [
+    "it's",
+    14.492,
+    14.617
+   ],
+   [
+    "as",
+    14.667,
+    14.767
+   ],
+   [
+    "high",
+    14.842,
+    15.142
+   ],
+   [
+    "as",
+    15.192,
+    15.267
+   ],
+   [
+    "a",
+    15.292,
+    15.342
+   ],
+   [
+    "bus,",
+    15.417,
+    15.692
+   ],
+   [
+    "and",
+    15.767,
+    15.842
+   ],
+   [
+    "everybody's",
+    15.917,
+    16.492
+   ],
+   [
+    "tired.",
+    16.567,
+    17.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1204_006": {
+  "start": 17.065,
+  "end": 19.925,
+  "onsets": [],
+  "text": "They go in to eat, and the wind turns around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    17.442,
+    17.517
+   ],
+   [
+    "go",
+    17.567,
+    17.717
+   ],
+   [
+    "in",
+    17.767,
+    17.842
+   ],
+   [
+    "to",
+    17.892,
+    17.967
+   ],
+   [
+    "eat,",
+    18.042,
+    18.242
+   ],
+   [
+    "and",
+    18.292,
+    18.367
+   ],
+   [
+    "the",
+    18.392,
+    18.442
+   ],
+   [
+    "wind",
+    18.517,
+    18.78
+   ],
+   [
+    "turns",
+    18.867,
+    19.142
+   ],
+   [
+    "around.",
+    19.192,
+    19.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1204_007": {
+  "start": 19.925,
+  "end": 21.925,
+  "onsets": [],
+  "text": "Every leaf on the street comes home.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    19.992,
+    20.242
+   ],
+   [
+    "leaf",
+    20.317,
+    20.542
+   ],
+   [
+    "on",
+    20.592,
+    20.692
+   ],
+   [
+    "the",
+    20.692,
+    20.742
+   ],
+   [
+    "street",
+    20.792,
+    21.01
+   ],
+   [
+    "comes",
+    21.092,
+    21.317
+   ],
+   [
+    "home.",
+    21.367,
+    21.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1204_008": {
+  "start": 21.925,
+  "end": 24.755,
+  "onsets": [],
+  "text": "He opens the front door, and it's dark, and it crunches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    21.992,
+    22.067
+   ],
+   [
+    "opens",
+    22.117,
+    22.492
+   ],
+   [
+    "the",
+    22.517,
+    22.567
+   ],
+   [
+    "front",
+    22.617,
+    22.817
+   ],
+   [
+    "door,",
+    22.867,
+    23.192
+   ],
+   [
+    "and",
+    23.242,
+    23.317
+   ],
+   [
+    "it's",
+    23.342,
+    23.492
+   ],
+   [
+    "dark,",
+    23.567,
+    23.892
+   ],
+   [
+    "and",
+    23.942,
+    24.017
+   ],
+   [
+    "it",
+    24.042,
+    24.092
+   ],
+   [
+    "crunches.",
+    24.142,
+    24.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1204_009": {
+  "start": 24.755,
+  "end": 28.59,
+  "onsets": [],
+  "text": "A tunnel opens up, and the pizza guy hands him a cold pizza.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    25.167,
+    25.217
+   ],
+   [
+    "tunnel",
+    25.292,
+    25.592
+   ],
+   [
+    "opens",
+    25.642,
+    26.017
+   ],
+   [
+    "up,",
+    26.067,
+    26.267
+   ],
+   [
+    "and",
+    26.317,
+    26.392
+   ],
+   [
+    "the",
+    26.417,
+    26.467
+   ],
+   [
+    "pizza",
+    26.517,
+    26.842
+   ],
+   [
+    "guy",
+    26.892,
+    27.167
+   ],
+   [
+    "hands",
+    27.217,
+    27.442
+   ],
+   [
+    "him",
+    27.467,
+    27.567
+   ],
+   [
+    "a",
+    27.592,
+    27.642
+   ],
+   [
+    "cold",
+    27.717,
+    28.02
+   ],
+   [
+    "pizza.",
+    28.092,
+    28.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
