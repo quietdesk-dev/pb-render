@@ -1,7 +1,7 @@
 // kit/wide/v3l792k.js (K16 12-24, builder C11): s792 "What If You Dropped Your Phone at the Zoo". Started from v3l330k.js (the squirrel Short of the good stack): same camera, cuts and helpers.
 // SHOT TABLE (t = word times; each picture continues the last one)
 //  1  0.0 This girl dropped her phone     monkey house: the monkey has her phone at its ear, she holds her head
-//  2  1.7 and the police came             the zoo gate: a police car slides in, an officer jumps up behind it
+//  2  1.7 and the police came             the zoo gate: a police car slides in, an officer runs in behind it
 //  3  2.9 Here's why                      the phone falls and screams
 //  4  4.0 It falls right                  park pier: she takes a selfie, the phone slips
 //  5  4.7 through the fence               low: it bounces between the bars into the grass
@@ -178,7 +178,7 @@ export default function spec() {
   { const A = 'woods_a', t0 = 0, t1 = T[2], P = bust(A, 'girl', K.heads, t0, 400, 1420, 1250, { speed: 1.1, mv: (t) => [12 * sin(t * 9), 0] }), fa = fc('shocked', 0.6, { a: 0.06, v: 10 });
     big(A, t0, t1, '1 frame 0: the monkey is on her phone', [750, 1540, 0.8], [800, 1520, 0.9], [F((g, t) => { const s = 2.05, b = 10 * abs(sin(t * 8)); sh(g, 1120, 1240, s); const R = [-92, 40 + 4 * sin(t * 9)]; monkey(g, 1120, 1240 - b, s, t, { L: R, eL: [-190, 210], R: [120, 150 - 40 * abs(sin(t * 7))], eR: [190, 250], tilt: -0.1 + 0.05 * sin(t * 7), look: [-0.4, 0.2], mouth: sin(t * 15) > 0 ? 'smile' : 'o', hold: (q) => phoneG(q, -118, 6, 0.72, 0.2, null, 1) }); bars(g, 760, 2040, { x0: 690, step: 215 }); }), ...C.fore([W(P, 'girl', fa, (g, y) => yell(g, y, 0.85))])]); }
   // ---------- 2 "and the police came." ----------
-  { const A = 'farm_w', t0 = T[2], t1 = T[3], u = (t) => out3((t - t0) / 0.5), P = bust(A, 'cop', K.arms, t0, 1130, 1640, 1000, { trim: [10, 40], speed: 1.4, mv: (t) => [0, 620 * (1 - back((t - t0 - 0.36) / 0.24)) - 26 * abs(sin(t * 10))] }); X.whip(t0, { dx: 180 });
+  { const A = 'farm_w', t0 = T[2], t1 = T[3], u = (t) => out3((t - t0) / 0.5), P = man(A, 'cop', K.arms, t0, { at: [1090, 2400, 1230], k: 0.9, trim: [10, 40], speed: 1.4, mv: (t) => [900 * (1 - out3((t - t0 - 0.3) / 0.26)), -30 * abs(sin(t * 10))] }); X.whip(t0, { dx: 180 });
     big(A, t0, t1, '2 a police car slides in at the zoo gate', [810, 1560, 0.68], [810, 1580, 0.78], [F((g, t) => { arch(g, 810, 2130, 1.12, t); siren(g, t); }), ...C.fore([cop(P, 'cop', fc('curious', -0.2, { a: 0.07, v: 12 }), (g, y) => yell(g, y, 0.8))]), F((g, t) => { const x = lerp(-900, 800, u(t)), r = 0.05 * sin((t - t0) * 20) * exp(-(t - t0) * 4); g.save(); g.translate(x, 2420); g.rotate(-r); police(g, 0, 0, 1.0, u(t) < 0.98 ? t : t0); g.restore(); if (t > t0 + 0.3) puffAt(g, x - 620, 2420, (t - t0 - 0.3) * 0.9, 210, 8, '#F0DDB4'); })]); X.shake(t0 + 0.42, 14, 0.3); }
   // ---------- 3 "Here's why." ----------
   { const t0 = T[3], t1 = T[4]; X.whip(t0, { zoom: 0.2 });
