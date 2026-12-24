@@ -1,0 +1,18 @@
+{
+ "stub": "s1251-jumped-for-a-group-photo",
+ "mode": "plain",
+ "phonemes": 579,
+ "batches": [
+  [
+   315,
+   263
+  ]
+ ],
+ "take_s": 30.748,
+ "words": 103,
+ "words_per_s": 3.35,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.513,
+ "problems": []
+}

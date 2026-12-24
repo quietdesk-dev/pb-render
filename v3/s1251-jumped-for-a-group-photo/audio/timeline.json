@@ -1,0 +1,652 @@
+{
+ "s1251_001": {
+  "start": 0.0,
+  "end": 4.175,
+  "onsets": [],
+  "text": "This girl jumped for a photo and sent everyone to the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "jumped",
+    0.551,
+    0.776
+   ],
+   [
+    "for",
+    0.826,
+    0.901
+   ],
+   [
+    "a",
+    0.901,
+    1.026
+   ],
+   [
+    "photo",
+    1.026,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "sent",
+    1.576,
+    1.75
+   ],
+   [
+    "everyone",
+    1.826,
+    2.301
+   ],
+   [
+    "to",
+    2.351,
+    2.801
+   ],
+   [
+    "the",
+    2.801,
+    2.801
+   ],
+   [
+    "ER.",
+    2.801,
+    3.026
+   ],
+   [
+    "Here's",
+    3.401,
+    3.651
+   ],
+   [
+    "why.",
+    3.726,
+    4.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1251_002": {
+  "start": 4.175,
+  "end": 7.425,
+  "onsets": [],
+  "text": "It's her birthday, and grandpa built the deck forty years ago.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.426,
+    4.526
+   ],
+   [
+    "her",
+    4.551,
+    4.626
+   ],
+   [
+    "birthday,",
+    4.676,
+    5.126
+   ],
+   [
+    "and",
+    5.201,
+    5.276
+   ],
+   [
+    "grandpa",
+    5.326,
+    5.776
+   ],
+   [
+    "built",
+    5.826,
+    5.98
+   ],
+   [
+    "the",
+    6.076,
+    6.151
+   ],
+   [
+    "deck",
+    6.226,
+    6.451
+   ],
+   [
+    "forty",
+    6.526,
+    6.776
+   ],
+   [
+    "years",
+    6.826,
+    7.076
+   ],
+   [
+    "ago.",
+    7.126,
+    7.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1251_003": {
+  "start": 7.425,
+  "end": 11.235,
+  "onsets": [],
+  "text": "She says, everybody jump, and grandma gives her cane to the dog.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.801,
+    7.876
+   ],
+   [
+    "says,",
+    7.951,
+    8.31
+   ],
+   [
+    "everybody",
+    8.426,
+    8.951
+   ],
+   [
+    "jump,",
+    9.026,
+    9.326
+   ],
+   [
+    "and",
+    9.376,
+    9.451
+   ],
+   [
+    "grandma",
+    9.501,
+    9.951
+   ],
+   [
+    "gives",
+    10.001,
+    10.176
+   ],
+   [
+    "her",
+    10.201,
+    10.301
+   ],
+   [
+    "cane",
+    10.376,
+    10.676
+   ],
+   [
+    "to",
+    10.726,
+    10.776
+   ],
+   [
+    "the",
+    10.801,
+    10.851
+   ],
+   [
+    "dog.",
+    10.901,
+    11.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1251_004": {
+  "start": 11.235,
+  "end": 13.765,
+  "onsets": [],
+  "text": "They all go up, and it's a great picture.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    11.576,
+    11.676
+   ],
+   [
+    "all",
+    11.726,
+    11.901
+   ],
+   [
+    "go",
+    11.951,
+    12.126
+   ],
+   [
+    "up,",
+    12.176,
+    12.376
+   ],
+   [
+    "and",
+    12.426,
+    12.501
+   ],
+   [
+    "it's",
+    12.526,
+    12.601
+   ],
+   [
+    "a",
+    12.626,
+    12.651
+   ],
+   [
+    "great",
+    12.701,
+    12.9
+   ],
+   [
+    "picture.",
+    13.001,
+    13.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1251_005": {
+  "start": 13.765,
+  "end": 16.675,
+  "onsets": [],
+  "text": "Then fourteen people come down on the same board.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    13.926,
+    14.076
+   ],
+   [
+    "fourteen",
+    14.151,
+    14.551
+   ],
+   [
+    "people",
+    14.601,
+    14.92
+   ],
+   [
+    "come",
+    14.976,
+    15.151
+   ],
+   [
+    "down",
+    15.201,
+    15.476
+   ],
+   [
+    "on",
+    15.526,
+    15.626
+   ],
+   [
+    "the",
+    15.626,
+    15.676
+   ],
+   [
+    "same",
+    15.751,
+    16.001
+   ],
+   [
+    "board.",
+    16.051,
+    16.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1251_006": {
+  "start": 16.675,
+  "end": 19.485,
+  "onsets": [],
+  "text": "The deck goes with them, all the way to the grass.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.933,
+    17.008
+   ],
+   [
+    "deck",
+    17.083,
+    17.19
+   ],
+   [
+    "goes",
+    17.308,
+    17.558
+   ],
+   [
+    "with",
+    17.608,
+    17.733
+   ],
+   [
+    "them,",
+    17.783,
+    18.0
+   ],
+   [
+    "all",
+    18.108,
+    18.308
+   ],
+   [
+    "the",
+    18.358,
+    18.433
+   ],
+   [
+    "way",
+    18.483,
+    18.658
+   ],
+   [
+    "to",
+    18.708,
+    18.758
+   ],
+   [
+    "the",
+    18.783,
+    18.833
+   ],
+   [
+    "grass.",
+    18.883,
+    19.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1251_007": {
+  "start": 19.485,
+  "end": 22.595,
+  "onsets": [],
+  "text": "It happens to old decks, because nobody looks under them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    19.708,
+    19.758
+   ],
+   [
+    "happens",
+    19.808,
+    20.158
+   ],
+   [
+    "to",
+    20.208,
+    20.283
+   ],
+   [
+    "old",
+    20.333,
+    20.608
+   ],
+   [
+    "decks,",
+    20.683,
+    20.98
+   ],
+   [
+    "because",
+    21.033,
+    21.283
+   ],
+   [
+    "nobody",
+    21.358,
+    21.758
+   ],
+   [
+    "looks",
+    21.808,
+    22.008
+   ],
+   [
+    "under",
+    22.058,
+    22.283
+   ],
+   [
+    "them.",
+    22.333,
+    22.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1251_008": {
+  "start": 22.595,
+  "end": 26.565,
+  "onsets": [],
+  "text": "At the ER, there's no room, so they sing happy birthday in the hall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    22.933,
+    23.008
+   ],
+   [
+    "the",
+    23.033,
+    23.083
+   ],
+   [
+    "ER,",
+    23.433,
+    23.708
+   ],
+   [
+    "there's",
+    23.858,
+    24.033
+   ],
+   [
+    "no",
+    24.083,
+    24.258
+   ],
+   [
+    "room,",
+    24.333,
+    24.658
+   ],
+   [
+    "so",
+    24.733,
+    24.833
+   ],
+   [
+    "they",
+    24.858,
+    24.983
+   ],
+   [
+    "sing",
+    25.083,
+    25.283
+   ],
+   [
+    "happy",
+    25.333,
+    25.608
+   ],
+   [
+    "birthday",
+    25.658,
+    26.058
+   ],
+   [
+    "in",
+    26.108,
+    26.208
+   ],
+   [
+    "the",
+    26.208,
+    26.258
+   ],
+   [
+    "hall.",
+    26.308,
+    26.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1251_009": {
+  "start": 26.565,
+  "end": 30.47,
+  "onsets": [],
+  "text": "The doctor takes the new group photo, and everybody holds up a cast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.983,
+    27.033
+   ],
+   [
+    "doctor",
+    27.083,
+    27.383
+   ],
+   [
+    "takes",
+    27.433,
+    27.683
+   ],
+   [
+    "the",
+    27.733,
+    27.783
+   ],
+   [
+    "new",
+    27.833,
+    27.958
+   ],
+   [
+    "group",
+    28.008,
+    28.233
+   ],
+   [
+    "photo,",
+    28.308,
+    28.708
+   ],
+   [
+    "and",
+    28.783,
+    28.858
+   ],
+   [
+    "everybody",
+    28.908,
+    29.408
+   ],
+   [
+    "holds",
+    29.458,
+    29.733
+   ],
+   [
+    "up",
+    29.758,
+    29.858
+   ],
+   [
+    "a",
+    29.883,
+    29.908
+   ],
+   [
+    "cast.",
+    29.958,
+    30.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
