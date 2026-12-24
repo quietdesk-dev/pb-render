@@ -1,0 +1,652 @@
+{
+ "s607_001": {
+  "start": 0.0,
+  "end": 3.715,
+  "onsets": [],
+  "text": "This guy hid his keys on the beach and got stranded. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "hid",
+    0.576,
+    0.676
+   ],
+   [
+    "his",
+    0.701,
+    0.82
+   ],
+   [
+    "keys",
+    0.876,
+    1.151
+   ],
+   [
+    "on",
+    1.201,
+    1.301
+   ],
+   [
+    "the",
+    1.301,
+    1.351
+   ],
+   [
+    "beach",
+    1.401,
+    1.651
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "got",
+    1.801,
+    2.001
+   ],
+   [
+    "stranded.",
+    2.051,
+    2.52
+   ],
+   [
+    "Here's",
+    2.876,
+    3.101
+   ],
+   [
+    "what",
+    3.151,
+    3.276
+   ],
+   [
+    "happened.",
+    3.326,
+    3.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s607_002": {
+  "start": 3.715,
+  "end": 6.785,
+  "onsets": [],
+  "text": "He wants to swim, so he buries his keys under his towel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.001,
+    4.076
+   ],
+   [
+    "wants",
+    4.126,
+    4.326
+   ],
+   [
+    "to",
+    4.376,
+    4.451
+   ],
+   [
+    "swim,",
+    4.526,
+    4.876
+   ],
+   [
+    "so",
+    4.951,
+    5.051
+   ],
+   [
+    "he",
+    5.076,
+    5.151
+   ],
+   [
+    "buries",
+    5.201,
+    5.501
+   ],
+   [
+    "his",
+    5.526,
+    5.65
+   ],
+   [
+    "keys",
+    5.726,
+    6.026
+   ],
+   [
+    "under",
+    6.051,
+    6.201
+   ],
+   [
+    "his",
+    6.226,
+    6.34
+   ],
+   [
+    "towel.",
+    6.401,
+    6.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s607_003": {
+  "start": 6.785,
+  "end": 9.715,
+  "onsets": [],
+  "text": "It's a perfect plan, until the wind takes the towel.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    7.201,
+    7.301
+   ],
+   [
+    "a",
+    7.326,
+    7.351
+   ],
+   [
+    "perfect",
+    7.426,
+    7.77
+   ],
+   [
+    "plan,",
+    7.926,
+    8.251
+   ],
+   [
+    "until",
+    8.301,
+    8.476
+   ],
+   [
+    "the",
+    8.501,
+    8.576
+   ],
+   [
+    "wind",
+    8.651,
+    8.876
+   ],
+   [
+    "takes",
+    8.926,
+    9.176
+   ],
+   [
+    "the",
+    9.201,
+    9.251
+   ],
+   [
+    "towel.",
+    9.301,
+    9.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s607_004": {
+  "start": 9.715,
+  "end": 12.345,
+  "onsets": [],
+  "text": "Now it's just sand, and it all looks the same.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    10.151,
+    10.376
+   ],
+   [
+    "it's",
+    10.426,
+    10.501
+   ],
+   [
+    "just",
+    10.526,
+    10.701
+   ],
+   [
+    "sand,",
+    10.776,
+    11.126
+   ],
+   [
+    "and",
+    11.176,
+    11.251
+   ],
+   [
+    "it",
+    11.276,
+    11.326
+   ],
+   [
+    "all",
+    11.376,
+    11.551
+   ],
+   [
+    "looks",
+    11.601,
+    11.801
+   ],
+   [
+    "the",
+    11.851,
+    11.901
+   ],
+   [
+    "same.",
+    11.976,
+    12.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s607_005": {
+  "start": 12.345,
+  "end": 16.305,
+  "onsets": [],
+  "text": "He digs, then a family digs, then a guy with a metal detector digs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.726,
+    12.801
+   ],
+   [
+    "digs,",
+    12.876,
+    13.226
+   ],
+   [
+    "then",
+    13.276,
+    13.376
+   ],
+   [
+    "a",
+    13.401,
+    13.426
+   ],
+   [
+    "family",
+    13.501,
+    13.851
+   ],
+   [
+    "digs,",
+    13.926,
+    14.251
+   ],
+   [
+    "then",
+    14.301,
+    14.401
+   ],
+   [
+    "a",
+    14.426,
+    14.476
+   ],
+   [
+    "guy",
+    14.551,
+    14.876
+   ],
+   [
+    "with",
+    14.926,
+    15.026
+   ],
+   [
+    "a",
+    15.051,
+    15.076
+   ],
+   [
+    "metal",
+    15.126,
+    15.401
+   ],
+   [
+    "detector",
+    15.451,
+    15.851
+   ],
+   [
+    "digs.",
+    15.901,
+    16.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s607_006": {
+  "start": 16.305,
+  "end": 19.845,
+  "onsets": [],
+  "text": "They find eleven bottle caps, a fork, and somebody's teeth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    16.591,
+    16.691
+   ],
+   [
+    "find",
+    16.741,
+    16.991
+   ],
+   [
+    "eleven",
+    17.041,
+    17.416
+   ],
+   [
+    "bottle",
+    17.466,
+    17.83
+   ],
+   [
+    "caps,",
+    17.916,
+    18.241
+   ],
+   [
+    "a",
+    18.291,
+    18.341
+   ],
+   [
+    "fork,",
+    18.441,
+    18.766
+   ],
+   [
+    "and",
+    18.816,
+    18.891
+   ],
+   [
+    "somebody's",
+    18.966,
+    19.44
+   ],
+   [
+    "teeth.",
+    19.516,
+    19.74
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s607_007": {
+  "start": 19.845,
+  "end": 23.255,
+  "onsets": [],
+  "text": "He can't drive home, so he sleeps in the lifeguard chair.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.216,
+    20.291
+   ],
+   [
+    "can't",
+    20.341,
+    20.541
+   ],
+   [
+    "drive",
+    20.591,
+    20.941
+   ],
+   [
+    "home,",
+    20.991,
+    21.316
+   ],
+   [
+    "so",
+    21.391,
+    21.491
+   ],
+   [
+    "he",
+    21.516,
+    21.591
+   ],
+   [
+    "sleeps",
+    21.666,
+    22.016
+   ],
+   [
+    "in",
+    22.066,
+    22.166
+   ],
+   [
+    "the",
+    22.166,
+    22.216
+   ],
+   [
+    "lifeguard",
+    22.266,
+    22.791
+   ],
+   [
+    "chair.",
+    22.841,
+    23.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s607_008": {
+  "start": 23.255,
+  "end": 25.705,
+  "onsets": [],
+  "text": "In the morning, he has two parking tickets.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    23.616,
+    23.716
+   ],
+   [
+    "the",
+    23.716,
+    23.766
+   ],
+   [
+    "morning,",
+    23.816,
+    24.141
+   ],
+   [
+    "he",
+    24.191,
+    24.266
+   ],
+   [
+    "has",
+    24.316,
+    24.46
+   ],
+   [
+    "two",
+    24.541,
+    24.71
+   ],
+   [
+    "parking",
+    24.766,
+    25.116
+   ],
+   [
+    "tickets.",
+    25.166,
+    25.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s607_009": {
+  "start": 25.705,
+  "end": 30.1,
+  "onsets": [],
+  "text": "A seagull flies over with something shiny in its mouth, and his car beeps.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    26.041,
+    26.091
+   ],
+   [
+    "seagull",
+    26.166,
+    26.491
+   ],
+   [
+    "flies",
+    26.566,
+    26.966
+   ],
+   [
+    "over",
+    27.016,
+    27.266
+   ],
+   [
+    "with",
+    27.316,
+    27.416
+   ],
+   [
+    "something",
+    27.466,
+    27.741
+   ],
+   [
+    "shiny",
+    27.841,
+    28.191
+   ],
+   [
+    "in",
+    28.241,
+    28.291
+   ],
+   [
+    "its",
+    28.316,
+    28.466
+   ],
+   [
+    "mouth,",
+    28.541,
+    28.891
+   ],
+   [
+    "and",
+    28.966,
+    29.041
+   ],
+   [
+    "his",
+    29.066,
+    29.19
+   ],
+   [
+    "car",
+    29.266,
+    29.541
+   ],
+   [
+    "beeps.",
+    29.616,
+    29.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
