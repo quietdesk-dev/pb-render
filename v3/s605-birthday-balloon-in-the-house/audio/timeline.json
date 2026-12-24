@@ -1,0 +1,662 @@
+{
+ "s605_001": {
+  "start": 0.0,
+  "end": 3.975,
+  "onsets": [],
+  "text": "This girl went to bed and woke up surrounded by police. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "went",
+    0.526,
+    0.626
+   ],
+   [
+    "to",
+    0.651,
+    0.726
+   ],
+   [
+    "bed",
+    0.776,
+    1.051
+   ],
+   [
+    "and",
+    1.101,
+    1.176
+   ],
+   [
+    "woke",
+    1.226,
+    1.426
+   ],
+   [
+    "up",
+    1.451,
+    1.601
+   ],
+   [
+    "surrounded",
+    1.651,
+    2.126
+   ],
+   [
+    "by",
+    2.176,
+    2.32
+   ],
+   [
+    "police.",
+    2.376,
+    2.91
+   ],
+   [
+    "Here's",
+    3.276,
+    3.526
+   ],
+   [
+    "why.",
+    3.601,
+    3.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s605_002": {
+  "start": 3.975,
+  "end": 7.705,
+  "onsets": [],
+  "text": "It's her birthday, and there's one shiny balloon left in the living room.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.276,
+    4.376
+   ],
+   [
+    "her",
+    4.401,
+    4.501
+   ],
+   [
+    "birthday,",
+    4.551,
+    5.051
+   ],
+   [
+    "and",
+    5.126,
+    5.201
+   ],
+   [
+    "there's",
+    5.226,
+    5.401
+   ],
+   [
+    "one",
+    5.476,
+    5.701
+   ],
+   [
+    "shiny",
+    5.801,
+    6.126
+   ],
+   [
+    "balloon",
+    6.176,
+    6.551
+   ],
+   [
+    "left",
+    6.601,
+    6.851
+   ],
+   [
+    "in",
+    6.876,
+    6.976
+   ],
+   [
+    "the",
+    6.976,
+    7.026
+   ],
+   [
+    "living",
+    7.076,
+    7.351
+   ],
+   [
+    "room.",
+    7.401,
+    7.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s605_003": {
+  "start": 7.705,
+  "end": 11.395,
+  "onsets": [],
+  "text": "Her dad turns on the alarm, and everybody goes to sleep.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    8.101,
+    8.201
+   ],
+   [
+    "dad",
+    8.276,
+    8.57
+   ],
+   [
+    "turns",
+    8.651,
+    9.026
+   ],
+   [
+    "on",
+    9.101,
+    9.201
+   ],
+   [
+    "the",
+    9.201,
+    9.251
+   ],
+   [
+    "alarm,",
+    9.351,
+    9.751
+   ],
+   [
+    "and",
+    9.801,
+    9.876
+   ],
+   [
+    "everybody",
+    9.926,
+    10.451
+   ],
+   [
+    "goes",
+    10.501,
+    10.726
+   ],
+   [
+    "to",
+    10.776,
+    10.801
+   ],
+   [
+    "sleep.",
+    10.926,
+    11.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s605_004": {
+  "start": 11.395,
+  "end": 15.545,
+  "onsets": [],
+  "text": "At three, the heat comes on, and the balloon starts to float around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    11.676,
+    11.776
+   ],
+   [
+    "three,",
+    11.851,
+    12.251
+   ],
+   [
+    "the",
+    12.326,
+    12.376
+   ],
+   [
+    "heat",
+    12.426,
+    12.651
+   ],
+   [
+    "comes",
+    12.701,
+    12.951
+   ],
+   [
+    "on,",
+    13.001,
+    13.226
+   ],
+   [
+    "and",
+    13.276,
+    13.351
+   ],
+   [
+    "the",
+    13.376,
+    13.426
+   ],
+   [
+    "balloon",
+    13.476,
+    13.876
+   ],
+   [
+    "starts",
+    13.926,
+    14.251
+   ],
+   [
+    "to",
+    14.301,
+    14.376
+   ],
+   [
+    "float",
+    14.426,
+    14.651
+   ],
+   [
+    "around.",
+    14.701,
+    15.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s605_005": {
+  "start": 15.545,
+  "end": 17.995,
+  "onsets": [],
+  "text": "The alarm sees something moving in the dark.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.798,
+    15.848
+   ],
+   [
+    "alarm",
+    15.948,
+    16.348
+   ],
+   [
+    "sees",
+    16.423,
+    16.623
+   ],
+   [
+    "something",
+    16.673,
+    16.973
+   ],
+   [
+    "moving",
+    17.023,
+    17.323
+   ],
+   [
+    "in",
+    17.348,
+    17.448
+   ],
+   [
+    "the",
+    17.448,
+    17.498
+   ],
+   [
+    "dark.",
+    17.548,
+    17.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s605_006": {
+  "start": 17.995,
+  "end": 22.345,
+  "onsets": [],
+  "text": "Balloons are famous for this. The alarm company doesn't know it's a balloon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Balloons",
+    18.273,
+    18.723
+   ],
+   [
+    "are",
+    18.773,
+    18.873
+   ],
+   [
+    "famous",
+    18.948,
+    19.298
+   ],
+   [
+    "for",
+    19.348,
+    19.448
+   ],
+   [
+    "this.",
+    19.498,
+    19.79
+   ],
+   [
+    "The",
+    20.048,
+    20.148
+   ],
+   [
+    "alarm",
+    20.198,
+    20.548
+   ],
+   [
+    "company",
+    20.598,
+    20.923
+   ],
+   [
+    "doesn't",
+    20.973,
+    21.198
+   ],
+   [
+    "know",
+    21.248,
+    21.423
+   ],
+   [
+    "it's",
+    21.448,
+    21.548
+   ],
+   [
+    "a",
+    21.573,
+    21.598
+   ],
+   [
+    "balloon.",
+    21.648,
+    22.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s605_007": {
+  "start": 22.345,
+  "end": 26.055,
+  "onsets": [],
+  "text": "Lights, sirens, and a loudspeaker. Come out with your hands up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Lights,",
+    22.548,
+    22.96
+   ],
+   [
+    "sirens,",
+    23.173,
+    23.723
+   ],
+   [
+    "and",
+    23.773,
+    23.848
+   ],
+   [
+    "a",
+    23.873,
+    23.923
+   ],
+   [
+    "loudspeaker.",
+    23.973,
+    24.65
+   ],
+   [
+    "Come",
+    24.898,
+    25.073
+   ],
+   [
+    "out",
+    25.098,
+    25.273
+   ],
+   [
+    "with",
+    25.298,
+    25.373
+   ],
+   [
+    "your",
+    25.398,
+    25.473
+   ],
+   [
+    "hands",
+    25.523,
+    25.798
+   ],
+   [
+    "up.",
+    25.848,
+    26.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s605_008": {
+  "start": 26.055,
+  "end": 29.535,
+  "onsets": [],
+  "text": "The family walks out in pajamas, and so does the balloon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.423,
+    26.473
+   ],
+   [
+    "family",
+    26.523,
+    26.898
+   ],
+   [
+    "walks",
+    26.948,
+    27.173
+   ],
+   [
+    "out",
+    27.198,
+    27.348
+   ],
+   [
+    "in",
+    27.373,
+    27.423
+   ],
+   [
+    "pajamas,",
+    27.473,
+    28.098
+   ],
+   [
+    "and",
+    28.148,
+    28.223
+   ],
+   [
+    "so",
+    28.273,
+    28.448
+   ],
+   [
+    "does",
+    28.498,
+    28.673
+   ],
+   [
+    "the",
+    28.698,
+    28.748
+   ],
+   [
+    "balloon.",
+    28.798,
+    29.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s605_009": {
+  "start": 29.535,
+  "end": 32.52,
+  "onsets": [],
+  "text": "An officer puts it in handcuffs and helps it into the car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    29.698,
+    29.798
+   ],
+   [
+    "officer",
+    29.873,
+    30.29
+   ],
+   [
+    "puts",
+    30.348,
+    30.523
+   ],
+   [
+    "it",
+    30.548,
+    30.598
+   ],
+   [
+    "in",
+    30.623,
+    30.673
+   ],
+   [
+    "handcuffs",
+    30.723,
+    31.248
+   ],
+   [
+    "and",
+    31.298,
+    31.373
+   ],
+   [
+    "helps",
+    31.423,
+    31.698
+   ],
+   [
+    "it",
+    31.723,
+    31.773
+   ],
+   [
+    "into",
+    31.798,
+    31.948
+   ],
+   [
+    "the",
+    31.973,
+    32.023
+   ],
+   [
+    "car.",
+    32.073,
+    32.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
