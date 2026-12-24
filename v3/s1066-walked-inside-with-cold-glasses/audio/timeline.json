@@ -1,0 +1,637 @@
+{
+ "s1066_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This guy came in from the cold and almost drowned. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.5
+   ],
+   [
+    "came",
+    0.551,
+    0.751
+   ],
+   [
+    "in",
+    0.801,
+    0.901
+   ],
+   [
+    "from",
+    0.951,
+    1.101
+   ],
+   [
+    "the",
+    1.101,
+    1.151
+   ],
+   [
+    "cold",
+    1.226,
+    1.601
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "almost",
+    1.726,
+    2.08
+   ],
+   [
+    "drowned.",
+    2.176,
+    2.68
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1066_002": {
+  "start": 3.725,
+  "end": 6.575,
+  "onsets": [],
+  "text": "It's ten degrees out, and he's late to pick up his sister.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.051,
+    4.2
+   ],
+   [
+    "ten",
+    4.251,
+    4.426
+   ],
+   [
+    "degrees",
+    4.451,
+    4.801
+   ],
+   [
+    "out,",
+    4.851,
+    5.051
+   ],
+   [
+    "and",
+    5.101,
+    5.176
+   ],
+   [
+    "he's",
+    5.201,
+    5.351
+   ],
+   [
+    "late",
+    5.401,
+    5.601
+   ],
+   [
+    "to",
+    5.651,
+    5.701
+   ],
+   [
+    "pick",
+    5.751,
+    5.901
+   ],
+   [
+    "up",
+    5.926,
+    6.026
+   ],
+   [
+    "his",
+    6.051,
+    6.126
+   ],
+   [
+    "sister.",
+    6.201,
+    6.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1066_003": {
+  "start": 6.575,
+  "end": 9.665,
+  "onsets": [],
+  "text": "He opens the door, and the air's warm and wet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.951,
+    7.026
+   ],
+   [
+    "opens",
+    7.076,
+    7.451
+   ],
+   [
+    "the",
+    7.501,
+    7.576
+   ],
+   [
+    "door,",
+    7.651,
+    8.001
+   ],
+   [
+    "and",
+    8.051,
+    8.126
+   ],
+   [
+    "the",
+    8.151,
+    8.226
+   ],
+   [
+    "air's",
+    8.301,
+    8.601
+   ],
+   [
+    "warm",
+    8.701,
+    9.101
+   ],
+   [
+    "and",
+    9.151,
+    9.226
+   ],
+   [
+    "wet.",
+    9.301,
+    9.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1066_004": {
+  "start": 9.665,
+  "end": 13.665,
+  "onsets": [],
+  "text": "Wet air hits cold glass, and it turns to fog in a second.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Wet",
+    10.026,
+    10.201
+   ],
+   [
+    "air",
+    10.251,
+    10.451
+   ],
+   [
+    "hits",
+    10.501,
+    10.72
+   ],
+   [
+    "cold",
+    10.801,
+    11.126
+   ],
+   [
+    "glass,",
+    11.176,
+    11.576
+   ],
+   [
+    "and",
+    11.626,
+    11.701
+   ],
+   [
+    "it",
+    11.726,
+    11.776
+   ],
+   [
+    "turns",
+    11.826,
+    12.126
+   ],
+   [
+    "to",
+    12.176,
+    12.251
+   ],
+   [
+    "fog",
+    12.326,
+    12.651
+   ],
+   [
+    "in",
+    12.676,
+    12.726
+   ],
+   [
+    "a",
+    12.751,
+    12.776
+   ],
+   [
+    "second.",
+    12.851,
+    13.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1066_005": {
+  "start": 13.665,
+  "end": 16.885,
+  "onsets": [],
+  "text": "He can't see a thing, but he looks cool, so he keeps walking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.942,
+    14.017
+   ],
+   [
+    "can't",
+    14.067,
+    14.267
+   ],
+   [
+    "see",
+    14.342,
+    14.467
+   ],
+   [
+    "a",
+    14.492,
+    14.517
+   ],
+   [
+    "thing,",
+    14.592,
+    14.792
+   ],
+   [
+    "but",
+    14.842,
+    14.942
+   ],
+   [
+    "he",
+    14.967,
+    15.042
+   ],
+   [
+    "looks",
+    15.092,
+    15.31
+   ],
+   [
+    "cool,",
+    15.392,
+    15.742
+   ],
+   [
+    "so",
+    15.817,
+    15.917
+   ],
+   [
+    "he",
+    15.942,
+    16.017
+   ],
+   [
+    "keeps",
+    16.067,
+    16.342
+   ],
+   [
+    "walking.",
+    16.392,
+    16.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1066_006": {
+  "start": 16.885,
+  "end": 18.565,
+  "onsets": [],
+  "text": "It's a swim school.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    17.217,
+    17.342
+   ],
+   [
+    "a",
+    17.367,
+    17.417
+   ],
+   [
+    "swim",
+    17.492,
+    17.792
+   ],
+   [
+    "school.",
+    17.867,
+    18.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1066_007": {
+  "start": 18.565,
+  "end": 21.975,
+  "onsets": [],
+  "text": "His coat fills up, his boots fill up, and down he goes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    18.642,
+    18.767
+   ],
+   [
+    "coat",
+    18.842,
+    19.092
+   ],
+   [
+    "fills",
+    19.167,
+    19.442
+   ],
+   [
+    "up,",
+    19.492,
+    19.692
+   ],
+   [
+    "his",
+    19.742,
+    19.867
+   ],
+   [
+    "boots",
+    19.942,
+    20.192
+   ],
+   [
+    "fill",
+    20.267,
+    20.442
+   ],
+   [
+    "up,",
+    20.467,
+    20.617
+   ],
+   [
+    "and",
+    20.667,
+    20.742
+   ],
+   [
+    "down",
+    20.792,
+    21.017
+   ],
+   [
+    "he",
+    21.042,
+    21.117
+   ],
+   [
+    "goes.",
+    21.167,
+    21.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1066_008": {
+  "start": 21.975,
+  "end": 24.525,
+  "onsets": [],
+  "text": "His sister's nine, and she pulls him out by the hood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    22.042,
+    22.142
+   ],
+   [
+    "sister's",
+    22.217,
+    22.592
+   ],
+   [
+    "nine,",
+    22.667,
+    23.067
+   ],
+   [
+    "and",
+    23.117,
+    23.192
+   ],
+   [
+    "she",
+    23.242,
+    23.317
+   ],
+   [
+    "pulls",
+    23.367,
+    23.592
+   ],
+   [
+    "him",
+    23.617,
+    23.717
+   ],
+   [
+    "out",
+    23.742,
+    23.917
+   ],
+   [
+    "by",
+    23.967,
+    24.092
+   ],
+   [
+    "the",
+    24.117,
+    24.167
+   ],
+   [
+    "hood.",
+    24.217,
+    24.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1066_009": {
+  "start": 24.525,
+  "end": 28.33,
+  "onsets": [],
+  "text": "She hands him a certificate for beginners, and his glasses are still white.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    24.917,
+    24.992
+   ],
+   [
+    "hands",
+    25.042,
+    25.267
+   ],
+   [
+    "him",
+    25.292,
+    25.392
+   ],
+   [
+    "a",
+    25.417,
+    25.442
+   ],
+   [
+    "certificate",
+    25.492,
+    25.992
+   ],
+   [
+    "for",
+    26.042,
+    26.142
+   ],
+   [
+    "beginners,",
+    26.192,
+    26.717
+   ],
+   [
+    "and",
+    26.767,
+    26.842
+   ],
+   [
+    "his",
+    26.867,
+    26.992
+   ],
+   [
+    "glasses",
+    27.067,
+    27.542
+   ],
+   [
+    "are",
+    27.592,
+    27.667
+   ],
+   [
+    "still",
+    27.717,
+    27.942
+   ],
+   [
+    "white.",
+    28.017,
+    28.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
