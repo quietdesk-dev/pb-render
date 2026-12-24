@@ -114,7 +114,7 @@ export default function spec() {
   const pic = (i, A, label, c0, c1, under, fore, e) => X.shot(A, T[i], T[i + 1], { label, so: { pov: true, under: F(under) }, cam: Array.isArray(c0) ? (e ? cam(T[i], T[i + 1], c0, c1, e) : cam(T[i], T[i + 1], c0, c1)) : c0, people: [], fore });
   const uu = (i, t) => cl((t - T[i]) / (T[i + 1] - T[i]));
   const hands = (P, t) => { const a = P.handAt(t, 'R'), b = P.handAt(t, 'L'); return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
-  const clipR = (list, f) => list.map((W) => ({ ...W, draw: (g, tl, v, t) => { g.save(); g.beginPath(); f(g, t); g.clip(); W.draw(g, tl, v, t); g.restore(); } }));
+  const clipR = (list, f) => list.map((W) => (g, tl, v, t) => { g.save(); g.beginPath(); f(g, t); g.clip(); W(g, tl, v, t); g.restore(); });
   // ---------- 1 FRAME 0 "This guy flew with a cold" : he sneezes in his seat ----------
   { const A = 'plane_a', t0 = 0, sn = w(1, 'cold') + 0.02, P = man(A, 'me', K.sit, t0, { at: [640, 1960, 1180] }), s = (t) => (t < sn ? ss((t - sn + 0.4) / 0.36) * -0.22 : 0.42 * exp(-(t - sn) * 5)), fa = (t) => ({ ex: t < sn ? 'sick' : 'pain', mouth: t < sn ? 0.35 + 0.3 * ss((t - sn + 0.4) / 0.36) : 0.8, mouthO: 1, yaw: 0.45, tilt: s(t), blink: t < sn - 0.12 ? 0.75 : 0, browUp: 0.8 });
     pic(1, A, '1 he sneezes on the plane (frame 0)', [800, 1480, 0.82], [810, 1450, 0.96], (g) => lit(g, 'plane_a'), [...C.fore([me(P, fa, { plug: 0 })]), F((g, t) => { if (t < sn) return; const u = cl((t - sn) / 0.4), [x, y] = P.headAt(t); for (let i = 0; i < 16; i++) { const a = -0.35 + 0.95 * n1(i * 3), d = 640 * (0.35 + 0.8 * n1(i * 7)) * out3(u); el(g, x + 90 + d * cos(a), y + 110 + d * sin(a) + 90 * u * u, 26 * (1 - 0.5 * u), 20 * (1 - 0.5 * u), a, '#BFF6C8', 8); } })]); }
