@@ -1,0 +1,18 @@
+{
+ "stub": "s1288-pool-on-a-ship",
+ "mode": "b300",
+ "phonemes": 509,
+ "batches": [
+  [
+   264,
+   244
+  ]
+ ],
+ "take_s": 27.356,
+ "words": 98,
+ "words_per_s": 3.58,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.482,
+ "problems": []
+}

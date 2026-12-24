@@ -1,0 +1,627 @@
+{
+ "s1288_001": {
+  "start": 0.0,
+  "end": 4.065,
+  "onsets": [],
+  "text": "This guy jumped in a pool and got thrown through a window. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "jumped",
+    0.576,
+    0.851
+   ],
+   [
+    "in",
+    0.876,
+    0.926
+   ],
+   [
+    "a",
+    0.951,
+    1.001
+   ],
+   [
+    "pool",
+    1.076,
+    1.426
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "got",
+    1.576,
+    1.776
+   ],
+   [
+    "thrown",
+    1.851,
+    2.176
+   ],
+   [
+    "through",
+    2.226,
+    2.401
+   ],
+   [
+    "a",
+    2.451,
+    2.501
+   ],
+   [
+    "window.",
+    2.551,
+    2.95
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1288_002": {
+  "start": 4.065,
+  "end": 7.125,
+  "onsets": [],
+  "text": "He's on a big ship, it's windy, and the pool's all his.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.251,
+    4.376
+   ],
+   [
+    "on",
+    4.401,
+    4.501
+   ],
+   [
+    "a",
+    4.526,
+    4.551
+   ],
+   [
+    "big",
+    4.626,
+    4.801
+   ],
+   [
+    "ship,",
+    4.876,
+    5.076
+   ],
+   [
+    "it's",
+    5.151,
+    5.301
+   ],
+   [
+    "windy,",
+    5.376,
+    5.726
+   ],
+   [
+    "and",
+    5.776,
+    5.851
+   ],
+   [
+    "the",
+    5.876,
+    5.926
+   ],
+   [
+    "pool's",
+    6.001,
+    6.376
+   ],
+   [
+    "all",
+    6.426,
+    6.626
+   ],
+   [
+    "his.",
+    6.676,
+    7.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1288_003": {
+  "start": 7.125,
+  "end": 9.475,
+  "onsets": [],
+  "text": "The lifeguard went to get the closed sign.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.451,
+    7.526
+   ],
+   [
+    "lifeguard",
+    7.576,
+    8.151
+   ],
+   [
+    "went",
+    8.201,
+    8.301
+   ],
+   [
+    "to",
+    8.326,
+    8.376
+   ],
+   [
+    "get",
+    8.401,
+    8.526
+   ],
+   [
+    "the",
+    8.551,
+    8.601
+   ],
+   [
+    "closed",
+    8.651,
+    9.026
+   ],
+   [
+    "sign.",
+    9.101,
+    9.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1288_004": {
+  "start": 9.475,
+  "end": 11.985,
+  "onsets": [],
+  "text": "When a ship rocks, the pool water rocks with it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    9.776,
+    9.876
+   ],
+   [
+    "a",
+    9.901,
+    9.926
+   ],
+   [
+    "ship",
+    10.001,
+    10.201
+   ],
+   [
+    "rocks,",
+    10.276,
+    10.626
+   ],
+   [
+    "the",
+    10.676,
+    10.726
+   ],
+   [
+    "pool",
+    10.801,
+    11.076
+   ],
+   [
+    "water",
+    11.126,
+    11.351
+   ],
+   [
+    "rocks",
+    11.401,
+    11.726
+   ],
+   [
+    "with",
+    11.776,
+    11.876
+   ],
+   [
+    "it.",
+    11.926,
+    11.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1288_005": {
+  "start": 11.985,
+  "end": 14.705,
+  "onsets": [],
+  "text": "And every time, the wave gets bigger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "And",
+    12.351,
+    12.426
+   ],
+   [
+    "every",
+    12.476,
+    12.726
+   ],
+   [
+    "time,",
+    12.801,
+    13.176
+   ],
+   [
+    "the",
+    13.226,
+    13.301
+   ],
+   [
+    "wave",
+    13.376,
+    13.65
+   ],
+   [
+    "gets",
+    13.701,
+    13.91
+   ],
+   [
+    "bigger.",
+    13.976,
+    14.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1288_006": {
+  "start": 14.705,
+  "end": 17.925,
+  "onsets": [],
+  "text": "He yells woo, then he yells woo, and then he yells help.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.991,
+    15.066
+   ],
+   [
+    "yells",
+    15.116,
+    15.416
+   ],
+   [
+    "woo,",
+    15.491,
+    15.766
+   ],
+   [
+    "then",
+    15.841,
+    15.941
+   ],
+   [
+    "he",
+    15.966,
+    16.066
+   ],
+   [
+    "yells",
+    16.141,
+    16.466
+   ],
+   [
+    "woo,",
+    16.541,
+    16.766
+   ],
+   [
+    "and",
+    16.841,
+    16.916
+   ],
+   [
+    "then",
+    16.941,
+    17.041
+   ],
+   [
+    "he",
+    17.091,
+    17.166
+   ],
+   [
+    "yells",
+    17.216,
+    17.516
+   ],
+   [
+    "help.",
+    17.566,
+    17.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1288_007": {
+  "start": 17.925,
+  "end": 20.995,
+  "onsets": [],
+  "text": "The last one picks him up and takes him past the minigolf.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.266,
+    18.316
+   ],
+   [
+    "last",
+    18.366,
+    18.641
+   ],
+   [
+    "one",
+    18.666,
+    18.816
+   ],
+   [
+    "picks",
+    18.866,
+    19.066
+   ],
+   [
+    "him",
+    19.091,
+    19.191
+   ],
+   [
+    "up",
+    19.216,
+    19.366
+   ],
+   [
+    "and",
+    19.391,
+    19.466
+   ],
+   [
+    "takes",
+    19.516,
+    19.741
+   ],
+   [
+    "him",
+    19.766,
+    19.891
+   ],
+   [
+    "past",
+    19.941,
+    20.2
+   ],
+   [
+    "the",
+    20.241,
+    20.291
+   ],
+   [
+    "minigolf.",
+    20.341,
+    20.9
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1288_008": {
+  "start": 20.995,
+  "end": 24.835,
+  "onsets": [],
+  "text": "He goes in the window, and a salad bar breaks his fall and his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    21.291,
+    21.366
+   ],
+   [
+    "goes",
+    21.416,
+    21.716
+   ],
+   [
+    "in",
+    21.741,
+    21.841
+   ],
+   [
+    "the",
+    21.841,
+    21.891
+   ],
+   [
+    "window,",
+    21.941,
+    22.316
+   ],
+   [
+    "and",
+    22.391,
+    22.466
+   ],
+   [
+    "a",
+    22.466,
+    22.641
+   ],
+   [
+    "salad",
+    22.641,
+    22.966
+   ],
+   [
+    "bar",
+    23.016,
+    23.291
+   ],
+   [
+    "breaks",
+    23.341,
+    23.591
+   ],
+   [
+    "his",
+    23.616,
+    23.766
+   ],
+   [
+    "fall",
+    23.841,
+    24.166
+   ],
+   [
+    "and",
+    24.216,
+    24.291
+   ],
+   [
+    "his",
+    24.316,
+    24.441
+   ],
+   [
+    "arm.",
+    24.516,
+    24.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1288_009": {
+  "start": 24.835,
+  "end": 27.11,
+  "onsets": [],
+  "text": "The waiter puts a napkin on his lap.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.191,
+    25.266
+   ],
+   [
+    "waiter",
+    25.341,
+    25.64
+   ],
+   [
+    "puts",
+    25.691,
+    25.866
+   ],
+   [
+    "a",
+    25.891,
+    25.941
+   ],
+   [
+    "napkin",
+    25.991,
+    26.391
+   ],
+   [
+    "on",
+    26.416,
+    26.491
+   ],
+   [
+    "his",
+    26.516,
+    26.641
+   ],
+   [
+    "lap.",
+    26.691,
+    26.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
