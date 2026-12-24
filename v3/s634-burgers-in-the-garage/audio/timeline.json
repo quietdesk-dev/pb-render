@@ -1,0 +1,652 @@
+{
+ "s634_001": {
+  "start": 0.0,
+  "end": 3.845,
+  "onsets": [],
+  "text": "This guy grilled burgers in the garage and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.526
+   ],
+   [
+    "grilled",
+    0.576,
+    0.876
+   ],
+   [
+    "burgers",
+    0.951,
+    1.326
+   ],
+   [
+    "in",
+    1.351,
+    1.451
+   ],
+   [
+    "the",
+    1.451,
+    1.501
+   ],
+   [
+    "garage",
+    1.551,
+    2.026
+   ],
+   [
+    "and",
+    2.051,
+    2.126
+   ],
+   [
+    "almost",
+    2.176,
+    2.48
+   ],
+   [
+    "died.",
+    2.551,
+    2.93
+   ],
+   [
+    "Here's",
+    3.176,
+    3.426
+   ],
+   [
+    "why.",
+    3.501,
+    3.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s634_002": {
+  "start": 3.845,
+  "end": 7.485,
+  "onsets": [],
+  "text": "It's pouring outside, so he rolls the grill in and shuts the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.126,
+    4.24
+   ],
+   [
+    "pouring",
+    4.301,
+    4.601
+   ],
+   [
+    "outside,",
+    4.651,
+    5.151
+   ],
+   [
+    "so",
+    5.201,
+    5.301
+   ],
+   [
+    "he",
+    5.326,
+    5.426
+   ],
+   [
+    "rolls",
+    5.501,
+    5.801
+   ],
+   [
+    "the",
+    5.851,
+    5.901
+   ],
+   [
+    "grill",
+    5.976,
+    6.251
+   ],
+   [
+    "in",
+    6.351,
+    6.501
+   ],
+   [
+    "and",
+    6.526,
+    6.601
+   ],
+   [
+    "shuts",
+    6.676,
+    6.926
+   ],
+   [
+    "the",
+    6.976,
+    7.026
+   ],
+   [
+    "door.",
+    7.076,
+    7.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s634_003": {
+  "start": 7.485,
+  "end": 10.935,
+  "onsets": [],
+  "text": "Burning charcoal makes a gas you can't see or smell.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Burning",
+    7.926,
+    8.201
+   ],
+   [
+    "charcoal",
+    8.251,
+    8.726
+   ],
+   [
+    "makes",
+    8.776,
+    8.951
+   ],
+   [
+    "a",
+    8.976,
+    9.001
+   ],
+   [
+    "gas",
+    9.051,
+    9.351
+   ],
+   [
+    "you",
+    9.401,
+    9.476
+   ],
+   [
+    "can't",
+    9.526,
+    9.751
+   ],
+   [
+    "see",
+    9.851,
+    10.101
+   ],
+   [
+    "or",
+    10.151,
+    10.276
+   ],
+   [
+    "smell.",
+    10.376,
+    10.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s634_004": {
+  "start": 10.935,
+  "end": 13.085,
+  "onsets": [],
+  "text": "He gets a headache, but the burgers look great.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.001,
+    11.076
+   ],
+   [
+    "gets",
+    11.126,
+    11.326
+   ],
+   [
+    "a",
+    11.351,
+    11.376
+   ],
+   [
+    "headache,",
+    11.426,
+    11.826
+   ],
+   [
+    "but",
+    11.901,
+    12.001
+   ],
+   [
+    "the",
+    12.026,
+    12.076
+   ],
+   [
+    "burgers",
+    12.151,
+    12.526
+   ],
+   [
+    "look",
+    12.576,
+    12.66
+   ],
+   [
+    "great.",
+    12.801,
+    13.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s634_005": {
+  "start": 13.085,
+  "end": 16.355,
+  "onsets": [],
+  "text": "Then the room starts to spin, and his knees give out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    13.501,
+    13.651
+   ],
+   [
+    "the",
+    13.676,
+    13.726
+   ],
+   [
+    "room",
+    13.776,
+    14.001
+   ],
+   [
+    "starts",
+    14.051,
+    14.351
+   ],
+   [
+    "to",
+    14.401,
+    14.476
+   ],
+   [
+    "spin,",
+    14.551,
+    14.926
+   ],
+   [
+    "and",
+    14.976,
+    15.051
+   ],
+   [
+    "his",
+    15.076,
+    15.201
+   ],
+   [
+    "knees",
+    15.276,
+    15.526
+   ],
+   [
+    "give",
+    15.576,
+    15.726
+   ],
+   [
+    "out.",
+    15.776,
+    15.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s634_006": {
+  "start": 16.355,
+  "end": 20.005,
+  "onsets": [],
+  "text": "His dog won't stop barking, so his mom comes to see why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    16.634,
+    16.784
+   ],
+   [
+    "dog",
+    16.859,
+    17.184
+   ],
+   [
+    "won't",
+    17.234,
+    17.434
+   ],
+   [
+    "stop",
+    17.484,
+    17.7
+   ],
+   [
+    "barking,",
+    17.809,
+    18.259
+   ],
+   [
+    "so",
+    18.334,
+    18.434
+   ],
+   [
+    "his",
+    18.459,
+    18.584
+   ],
+   [
+    "mom",
+    18.659,
+    18.984
+   ],
+   [
+    "comes",
+    19.034,
+    19.259
+   ],
+   [
+    "to",
+    19.309,
+    19.384
+   ],
+   [
+    "see",
+    19.434,
+    19.609
+   ],
+   [
+    "why.",
+    19.659,
+    19.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s634_007": {
+  "start": 20.005,
+  "end": 23.165,
+  "onsets": [],
+  "text": "She hits the button, the door goes up, and she drags him out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    20.459,
+    20.534
+   ],
+   [
+    "hits",
+    20.584,
+    20.784
+   ],
+   [
+    "the",
+    20.834,
+    20.884
+   ],
+   [
+    "button,",
+    20.934,
+    21.259
+   ],
+   [
+    "the",
+    21.334,
+    21.409
+   ],
+   [
+    "door",
+    21.459,
+    21.709
+   ],
+   [
+    "goes",
+    21.759,
+    21.984
+   ],
+   [
+    "up,",
+    22.034,
+    22.184
+   ],
+   [
+    "and",
+    22.234,
+    22.309
+   ],
+   [
+    "she",
+    22.359,
+    22.434
+   ],
+   [
+    "drags",
+    22.484,
+    22.809
+   ],
+   [
+    "him",
+    22.834,
+    22.934
+   ],
+   [
+    "out.",
+    22.984,
+    23.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s634_008": {
+  "start": 23.165,
+  "end": 26.875,
+  "onsets": [],
+  "text": "He breathes oxygen for hours, and the dog gets the burgers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.609,
+    23.684
+   ],
+   [
+    "breathes",
+    23.734,
+    24.059
+   ],
+   [
+    "oxygen",
+    24.134,
+    24.634
+   ],
+   [
+    "for",
+    24.684,
+    24.8
+   ],
+   [
+    "hours,",
+    24.884,
+    25.309
+   ],
+   [
+    "and",
+    25.359,
+    25.434
+   ],
+   [
+    "the",
+    25.459,
+    25.509
+   ],
+   [
+    "dog",
+    25.559,
+    25.884
+   ],
+   [
+    "gets",
+    25.934,
+    26.159
+   ],
+   [
+    "the",
+    26.209,
+    26.259
+   ],
+   [
+    "burgers.",
+    26.309,
+    26.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s634_009": {
+  "start": 26.875,
+  "end": 31.03,
+  "onsets": [],
+  "text": "The next time it rains, four neighbors hold umbrellas over his grill.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.234,
+    27.284
+   ],
+   [
+    "next",
+    27.334,
+    27.559
+   ],
+   [
+    "time",
+    27.609,
+    27.834
+   ],
+   [
+    "it",
+    27.859,
+    27.909
+   ],
+   [
+    "rains,",
+    27.959,
+    28.42
+   ],
+   [
+    "four",
+    28.659,
+    28.884
+   ],
+   [
+    "neighbors",
+    28.934,
+    29.334
+   ],
+   [
+    "hold",
+    29.384,
+    29.634
+   ],
+   [
+    "umbrellas",
+    29.684,
+    30.184
+   ],
+   [
+    "over",
+    30.209,
+    30.384
+   ],
+   [
+    "his",
+    30.409,
+    30.53
+   ],
+   [
+    "grill.",
+    30.609,
+    30.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
