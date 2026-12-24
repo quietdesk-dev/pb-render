@@ -1,0 +1,657 @@
+{
+ "s964_001": {
+  "start": 0.0,
+  "end": 3.895,
+  "onsets": [],
+  "text": "This guy ate spicy chips and thought he was dying. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.276,
+    0.57
+   ],
+   [
+    "ate",
+    0.626,
+    0.826
+   ],
+   [
+    "spicy",
+    0.901,
+    1.301
+   ],
+   [
+    "chips",
+    1.351,
+    1.676
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "thought",
+    1.826,
+    1.976
+   ],
+   [
+    "he",
+    2.001,
+    2.076
+   ],
+   [
+    "was",
+    2.101,
+    2.226
+   ],
+   [
+    "dying.",
+    2.276,
+    2.68
+   ],
+   [
+    "Here's",
+    3.001,
+    3.251
+   ],
+   [
+    "why.",
+    3.326,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s964_002": {
+  "start": 3.895,
+  "end": 7.485,
+  "onsets": [],
+  "text": "It's midnight, it's the family size, and he's the only one home.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.951,
+    4.101
+   ],
+   [
+    "midnight,",
+    4.176,
+    4.59
+   ],
+   [
+    "it's",
+    4.676,
+    4.826
+   ],
+   [
+    "the",
+    4.851,
+    4.901
+   ],
+   [
+    "family",
+    4.951,
+    5.301
+   ],
+   [
+    "size,",
+    5.401,
+    5.776
+   ],
+   [
+    "and",
+    5.826,
+    5.901
+   ],
+   [
+    "he's",
+    5.951,
+    6.126
+   ],
+   [
+    "the",
+    6.151,
+    6.226
+   ],
+   [
+    "only",
+    6.301,
+    6.601
+   ],
+   [
+    "one",
+    6.651,
+    6.776
+   ],
+   [
+    "home.",
+    6.826,
+    7.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s964_003": {
+  "start": 7.485,
+  "end": 10.105,
+  "onsets": [],
+  "text": "His mouth's on fire, so he eats faster.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.551,
+    7.701
+   ],
+   [
+    "mouth's",
+    7.776,
+    8.151
+   ],
+   [
+    "on",
+    8.176,
+    8.326
+   ],
+   [
+    "fire,",
+    8.401,
+    8.776
+   ],
+   [
+    "so",
+    8.851,
+    8.951
+   ],
+   [
+    "he",
+    8.976,
+    9.051
+   ],
+   [
+    "eats",
+    9.101,
+    9.326
+   ],
+   [
+    "faster.",
+    9.376,
+    9.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s964_004": {
+  "start": 10.105,
+  "end": 12.675,
+  "onsets": [],
+  "text": "In the morning, he goes to the bathroom, and it's red.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    10.301,
+    10.401
+   ],
+   [
+    "the",
+    10.401,
+    10.451
+   ],
+   [
+    "morning,",
+    10.501,
+    10.851
+   ],
+   [
+    "he",
+    10.901,
+    10.976
+   ],
+   [
+    "goes",
+    11.026,
+    11.276
+   ],
+   [
+    "to",
+    11.326,
+    11.351
+   ],
+   [
+    "the",
+    11.401,
+    11.451
+   ],
+   [
+    "bathroom,",
+    11.501,
+    12.001
+   ],
+   [
+    "and",
+    12.051,
+    12.126
+   ],
+   [
+    "it's",
+    12.151,
+    12.276
+   ],
+   [
+    "red.",
+    12.351,
+    12.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s964_005": {
+  "start": 12.675,
+  "end": 15.835,
+  "onsets": [],
+  "text": "His mom drives him in with her hair in curlers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    13.026,
+    13.176
+   ],
+   [
+    "mom",
+    13.251,
+    13.601
+   ],
+   [
+    "drives",
+    13.651,
+    14.001
+   ],
+   [
+    "him",
+    14.026,
+    14.126
+   ],
+   [
+    "in",
+    14.176,
+    14.251
+   ],
+   [
+    "with",
+    14.276,
+    14.376
+   ],
+   [
+    "her",
+    14.401,
+    14.476
+   ],
+   [
+    "hair",
+    14.526,
+    14.751
+   ],
+   [
+    "in",
+    14.801,
+    14.901
+   ],
+   [
+    "curlers.",
+    14.951,
+    15.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s964_006": {
+  "start": 15.835,
+  "end": 18.715,
+  "onsets": [],
+  "text": "The doctor asks what he ate, and he says, nothing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.101,
+    16.151
+   ],
+   [
+    "doctor",
+    16.201,
+    16.626
+   ],
+   [
+    "asks",
+    16.701,
+    17.026
+   ],
+   [
+    "what",
+    17.076,
+    17.176
+   ],
+   [
+    "he",
+    17.201,
+    17.301
+   ],
+   [
+    "ate,",
+    17.376,
+    17.601
+   ],
+   [
+    "and",
+    17.651,
+    17.726
+   ],
+   [
+    "he",
+    17.751,
+    17.826
+   ],
+   [
+    "says,",
+    17.901,
+    18.201
+   ],
+   [
+    "nothing.",
+    18.276,
+    18.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s964_007": {
+  "start": 18.715,
+  "end": 22.375,
+  "onsets": [],
+  "text": "Red food dye can go all the way through you, and it looks like blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Red",
+    19.126,
+    19.301
+   ],
+   [
+    "food",
+    19.376,
+    19.576
+   ],
+   [
+    "dye",
+    19.626,
+    19.901
+   ],
+   [
+    "can",
+    19.951,
+    20.026
+   ],
+   [
+    "go",
+    20.076,
+    20.226
+   ],
+   [
+    "all",
+    20.276,
+    20.426
+   ],
+   [
+    "the",
+    20.451,
+    20.501
+   ],
+   [
+    "way",
+    20.551,
+    20.726
+   ],
+   [
+    "through",
+    20.801,
+    21.001
+   ],
+   [
+    "you,",
+    21.076,
+    21.251
+   ],
+   [
+    "and",
+    21.326,
+    21.401
+   ],
+   [
+    "it",
+    21.426,
+    21.476
+   ],
+   [
+    "looks",
+    21.526,
+    21.726
+   ],
+   [
+    "like",
+    21.751,
+    21.88
+   ],
+   [
+    "blood.",
+    22.001,
+    22.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s964_008": {
+  "start": 22.375,
+  "end": 25.505,
+  "onsets": [],
+  "text": "So he's not dying, and his mom's not talking to him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    22.751,
+    22.851
+   ],
+   [
+    "he's",
+    22.876,
+    23.026
+   ],
+   [
+    "not",
+    23.076,
+    23.301
+   ],
+   [
+    "dying,",
+    23.376,
+    23.776
+   ],
+   [
+    "and",
+    23.826,
+    23.901
+   ],
+   [
+    "his",
+    23.926,
+    24.051
+   ],
+   [
+    "mom's",
+    24.126,
+    24.526
+   ],
+   [
+    "not",
+    24.576,
+    24.71
+   ],
+   [
+    "talking",
+    24.776,
+    25.126
+   ],
+   [
+    "to",
+    25.176,
+    25.251
+   ],
+   [
+    "him.",
+    25.301,
+    25.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s964_009": {
+  "start": 25.505,
+  "end": 29.39,
+  "onsets": [],
+  "text": "The doctor writes it all down, and then she asks if he's got any left.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.851,
+    25.901
+   ],
+   [
+    "doctor",
+    25.951,
+    26.276
+   ],
+   [
+    "writes",
+    26.326,
+    26.576
+   ],
+   [
+    "it",
+    26.601,
+    26.651
+   ],
+   [
+    "all",
+    26.701,
+    26.876
+   ],
+   [
+    "down,",
+    26.926,
+    27.326
+   ],
+   [
+    "and",
+    27.376,
+    27.451
+   ],
+   [
+    "then",
+    27.476,
+    27.601
+   ],
+   [
+    "she",
+    27.651,
+    27.751
+   ],
+   [
+    "asks",
+    27.826,
+    28.201
+   ],
+   [
+    "if",
+    28.251,
+    28.326
+   ],
+   [
+    "he's",
+    28.351,
+    28.5
+   ],
+   [
+    "got",
+    28.551,
+    28.701
+   ],
+   [
+    "any",
+    28.726,
+    28.876
+   ],
+   [
+    "left.",
+    28.926,
+    29.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
