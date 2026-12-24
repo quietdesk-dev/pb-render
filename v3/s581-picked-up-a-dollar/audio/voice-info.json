@@ -1,0 +1,18 @@
+{
+ "stub": "s581-picked-up-a-dollar",
+ "mode": "plain",
+ "phonemes": 566,
+ "batches": [
+  [
+   293,
+   272
+  ]
+ ],
+ "take_s": 30.065,
+ "words": 106,
+ "words_per_s": 3.53,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.678,
+ "problems": []
+}

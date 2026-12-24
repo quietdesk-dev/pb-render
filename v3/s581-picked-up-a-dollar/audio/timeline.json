@@ -1,0 +1,667 @@
+{
+ "s581_001": {
+  "start": 0.0,
+  "end": 3.735,
+  "onsets": [],
+  "text": "This guy picked up a dollar and had to be rescued. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "picked",
+    0.601,
+    0.776
+   ],
+   [
+    "up",
+    0.851,
+    0.926
+   ],
+   [
+    "a",
+    0.926,
+    1.026
+   ],
+   [
+    "dollar",
+    1.026,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "had",
+    1.551,
+    1.701
+   ],
+   [
+    "to",
+    1.701,
+    1.726
+   ],
+   [
+    "be",
+    1.776,
+    1.851
+   ],
+   [
+    "rescued.",
+    1.901,
+    2.38
+   ],
+   [
+    "Here's",
+    2.751,
+    2.976
+   ],
+   [
+    "what",
+    3.026,
+    3.151
+   ],
+   [
+    "happened.",
+    3.201,
+    3.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s581_002": {
+  "start": 3.735,
+  "end": 6.695,
+  "onsets": [],
+  "text": "Every time he bends down, it hops a little farther.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    4.001,
+    4.251
+   ],
+   [
+    "time",
+    4.301,
+    4.551
+   ],
+   [
+    "he",
+    4.576,
+    4.651
+   ],
+   [
+    "bends",
+    4.701,
+    5.0
+   ],
+   [
+    "down,",
+    5.051,
+    5.351
+   ],
+   [
+    "it",
+    5.426,
+    5.476
+   ],
+   [
+    "hops",
+    5.526,
+    5.776
+   ],
+   [
+    "a",
+    5.801,
+    5.826
+   ],
+   [
+    "little",
+    5.851,
+    6.026
+   ],
+   [
+    "farther.",
+    6.101,
+    6.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s581_003": {
+  "start": 6.695,
+  "end": 9.165,
+  "onsets": [],
+  "text": "It's tied to a fishing line, and he doesn't see it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    6.801,
+    6.95
+   ],
+   [
+    "tied",
+    7.026,
+    7.326
+   ],
+   [
+    "to",
+    7.376,
+    7.451
+   ],
+   [
+    "a",
+    7.501,
+    7.551
+   ],
+   [
+    "fishing",
+    7.626,
+    7.951
+   ],
+   [
+    "line,",
+    8.001,
+    8.301
+   ],
+   [
+    "and",
+    8.351,
+    8.426
+   ],
+   [
+    "he",
+    8.451,
+    8.526
+   ],
+   [
+    "doesn't",
+    8.576,
+    8.826
+   ],
+   [
+    "see",
+    8.901,
+    9.051
+   ],
+   [
+    "it.",
+    9.101,
+    9.151
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s581_004": {
+  "start": 9.165,
+  "end": 12.555,
+  "onsets": [],
+  "text": "He follows it across the park, over a wall, and up a ladder.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.601,
+    9.676
+   ],
+   [
+    "follows",
+    9.751,
+    10.126
+   ],
+   [
+    "it",
+    10.151,
+    10.201
+   ],
+   [
+    "across",
+    10.226,
+    10.551
+   ],
+   [
+    "the",
+    10.601,
+    10.651
+   ],
+   [
+    "park,",
+    10.701,
+    11.001
+   ],
+   [
+    "over",
+    11.051,
+    11.251
+   ],
+   [
+    "a",
+    11.301,
+    11.351
+   ],
+   [
+    "wall,",
+    11.426,
+    11.776
+   ],
+   [
+    "and",
+    11.851,
+    11.926
+   ],
+   [
+    "up",
+    11.951,
+    12.051
+   ],
+   [
+    "a",
+    12.076,
+    12.126
+   ],
+   [
+    "ladder.",
+    12.176,
+    12.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s581_005": {
+  "start": 12.555,
+  "end": 15.195,
+  "onsets": [],
+  "text": "He grabs it, and the ladder falls over.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.901,
+    12.976
+   ],
+   [
+    "grabs",
+    13.026,
+    13.376
+   ],
+   [
+    "it,",
+    13.426,
+    13.526
+   ],
+   [
+    "and",
+    13.601,
+    13.676
+   ],
+   [
+    "the",
+    13.701,
+    13.751
+   ],
+   [
+    "ladder",
+    13.801,
+    14.076
+   ],
+   [
+    "falls",
+    14.151,
+    14.451
+   ],
+   [
+    "over.",
+    14.501,
+    14.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s581_006": {
+  "start": 15.195,
+  "end": 17.875,
+  "onsets": [],
+  "text": "He's forty feet up, on a sign for mattresses.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    15.482,
+    15.657
+   ],
+   [
+    "forty",
+    15.732,
+    15.982
+   ],
+   [
+    "feet",
+    16.057,
+    16.207
+   ],
+   [
+    "up,",
+    16.257,
+    16.36
+   ],
+   [
+    "on",
+    16.457,
+    16.557
+   ],
+   [
+    "a",
+    16.582,
+    16.607
+   ],
+   [
+    "sign",
+    16.682,
+    17.007
+   ],
+   [
+    "for",
+    17.057,
+    17.157
+   ],
+   [
+    "mattresses.",
+    17.207,
+    17.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s581_007": {
+  "start": 17.875,
+  "end": 21.995,
+  "onsets": [],
+  "text": "Firefighters send up the big ladder, and half the town comes to watch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Firefighters",
+    18.257,
+    19.007
+   ],
+   [
+    "send",
+    19.082,
+    19.282
+   ],
+   [
+    "up",
+    19.307,
+    19.432
+   ],
+   [
+    "the",
+    19.457,
+    19.507
+   ],
+   [
+    "big",
+    19.557,
+    19.732
+   ],
+   [
+    "ladder,",
+    19.782,
+    20.107
+   ],
+   [
+    "and",
+    20.182,
+    20.257
+   ],
+   [
+    "half",
+    20.307,
+    20.5
+   ],
+   [
+    "the",
+    20.557,
+    20.607
+   ],
+   [
+    "town",
+    20.682,
+    21.007
+   ],
+   [
+    "comes",
+    21.057,
+    21.282
+   ],
+   [
+    "to",
+    21.332,
+    21.407
+   ],
+   [
+    "watch.",
+    21.457,
+    21.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s581_008": {
+  "start": 21.995,
+  "end": 25.045,
+  "onsets": [],
+  "text": "On the next roof, two kids are holding a fishing pole.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    22.382,
+    22.482
+   ],
+   [
+    "the",
+    22.482,
+    22.532
+   ],
+   [
+    "next",
+    22.582,
+    22.857
+   ],
+   [
+    "roof,",
+    22.907,
+    23.15
+   ],
+   [
+    "two",
+    23.257,
+    23.43
+   ],
+   [
+    "kids",
+    23.507,
+    23.782
+   ],
+   [
+    "are",
+    23.807,
+    23.882
+   ],
+   [
+    "holding",
+    23.932,
+    24.257
+   ],
+   [
+    "a",
+    24.257,
+    24.407
+   ],
+   [
+    "fishing",
+    24.407,
+    24.732
+   ],
+   [
+    "pole.",
+    24.782,
+    25.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s581_009": {
+  "start": 25.045,
+  "end": 29.727,
+  "onsets": [],
+  "text": "They've got a new one down there already, and it's a twenty with a firefighter behind it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They've",
+    25.382,
+    25.482
+   ],
+   [
+    "got",
+    25.532,
+    25.682
+   ],
+   [
+    "a",
+    25.707,
+    25.732
+   ],
+   [
+    "new",
+    25.782,
+    25.907
+   ],
+   [
+    "one",
+    25.957,
+    26.132
+   ],
+   [
+    "down",
+    26.182,
+    26.382
+   ],
+   [
+    "there",
+    26.432,
+    26.582
+   ],
+   [
+    "already,",
+    26.657,
+    27.11
+   ],
+   [
+    "and",
+    27.332,
+    27.407
+   ],
+   [
+    "it's",
+    27.432,
+    27.507
+   ],
+   [
+    "a",
+    27.532,
+    27.582
+   ],
+   [
+    "twenty",
+    27.657,
+    28.032
+   ],
+   [
+    "with",
+    28.082,
+    28.182
+   ],
+   [
+    "a",
+    28.207,
+    28.257
+   ],
+   [
+    "firefighter",
+    28.332,
+    29.032
+   ],
+   [
+    "behind",
+    29.082,
+    29.507
+   ],
+   [
+    "it.",
+    29.557,
+    29.607
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
