@@ -1,0 +1,657 @@
+{
+ "s953_001": {
+  "start": 0.0,
+  "end": 4.235,
+  "onsets": [],
+  "text": "This guy talked too loud at the movies and got chased home. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "talked",
+    0.526,
+    0.69
+   ],
+   [
+    "too",
+    0.851,
+    1.026
+   ],
+   [
+    "loud",
+    1.076,
+    1.376
+   ],
+   [
+    "at",
+    1.401,
+    1.451
+   ],
+   [
+    "the",
+    1.476,
+    1.526
+   ],
+   [
+    "movies",
+    1.576,
+    1.951
+   ],
+   [
+    "and",
+    1.976,
+    2.051
+   ],
+   [
+    "got",
+    2.101,
+    2.301
+   ],
+   [
+    "chased",
+    2.351,
+    2.651
+   ],
+   [
+    "home.",
+    2.701,
+    3.02
+   ],
+   [
+    "Here's",
+    3.426,
+    3.676
+   ],
+   [
+    "why.",
+    3.751,
+    4.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s953_002": {
+  "start": 4.235,
+  "end": 7.765,
+  "onsets": [],
+  "text": "He's walking out of a superhero movie with his friend, and he loves it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.501,
+    4.651
+   ],
+   [
+    "walking",
+    4.701,
+    5.001
+   ],
+   [
+    "out",
+    5.076,
+    5.126
+   ],
+   [
+    "of",
+    5.176,
+    5.201
+   ],
+   [
+    "a",
+    5.201,
+    5.376
+   ],
+   [
+    "superhero",
+    5.376,
+    6.051
+   ],
+   [
+    "movie",
+    6.101,
+    6.401
+   ],
+   [
+    "with",
+    6.451,
+    6.551
+   ],
+   [
+    "his",
+    6.576,
+    6.701
+   ],
+   [
+    "friend,",
+    6.776,
+    7.126
+   ],
+   [
+    "and",
+    7.176,
+    7.251
+   ],
+   [
+    "he",
+    7.276,
+    7.351
+   ],
+   [
+    "loves",
+    7.401,
+    7.651
+   ],
+   [
+    "it.",
+    7.701,
+    7.751
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s953_003": {
+  "start": 7.765,
+  "end": 11.065,
+  "onsets": [],
+  "text": "He says, I can't believe the bad guy was his mom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.176,
+    8.251
+   ],
+   [
+    "says,",
+    8.326,
+    8.72
+   ],
+   [
+    "I",
+    8.826,
+    8.926
+   ],
+   [
+    "can't",
+    9.001,
+    9.226
+   ],
+   [
+    "believe",
+    9.276,
+    9.626
+   ],
+   [
+    "the",
+    9.651,
+    9.701
+   ],
+   [
+    "bad",
+    9.751,
+    10.001
+   ],
+   [
+    "guy",
+    10.051,
+    10.326
+   ],
+   [
+    "was",
+    10.376,
+    10.476
+   ],
+   [
+    "his",
+    10.501,
+    10.626
+   ],
+   [
+    "mom.",
+    10.701,
+    11.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s953_004": {
+  "start": 11.065,
+  "end": 14.285,
+  "onsets": [],
+  "text": "The lobby's full of people waiting for the next show.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.451,
+    11.526
+   ],
+   [
+    "lobby's",
+    11.576,
+    12.001
+   ],
+   [
+    "full",
+    12.076,
+    12.226
+   ],
+   [
+    "of",
+    12.251,
+    12.301
+   ],
+   [
+    "people",
+    12.351,
+    12.676
+   ],
+   [
+    "waiting",
+    12.726,
+    13.051
+   ],
+   [
+    "for",
+    13.101,
+    13.151
+   ],
+   [
+    "the",
+    13.201,
+    13.251
+   ],
+   [
+    "next",
+    13.301,
+    13.526
+   ],
+   [
+    "show.",
+    13.601,
+    13.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s953_005": {
+  "start": 14.285,
+  "end": 17.215,
+  "onsets": [],
+  "text": "Somebody drops a soda, and it's the only sound.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Somebody",
+    14.611,
+    15.011
+   ],
+   [
+    "drops",
+    15.061,
+    15.336
+   ],
+   [
+    "a",
+    15.361,
+    15.411
+   ],
+   [
+    "soda,",
+    15.486,
+    15.861
+   ],
+   [
+    "and",
+    15.936,
+    16.011
+   ],
+   [
+    "it's",
+    16.036,
+    16.136
+   ],
+   [
+    "the",
+    16.186,
+    16.261
+   ],
+   [
+    "only",
+    16.311,
+    16.611
+   ],
+   [
+    "sound.",
+    16.686,
+    17.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s953_006": {
+  "start": 17.215,
+  "end": 19.345,
+  "onsets": [],
+  "text": "Then they all put down their popcorn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    17.536,
+    17.686
+   ],
+   [
+    "they",
+    17.736,
+    17.861
+   ],
+   [
+    "all",
+    17.911,
+    18.08
+   ],
+   [
+    "put",
+    18.136,
+    18.26
+   ],
+   [
+    "down",
+    18.311,
+    18.486
+   ],
+   [
+    "their",
+    18.511,
+    18.611
+   ],
+   [
+    "popcorn.",
+    18.661,
+    19.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s953_007": {
+  "start": 19.345,
+  "end": 22.255,
+  "onsets": [],
+  "text": "He goes over a fence, through a yard, and into the bushes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.611,
+    19.686
+   ],
+   [
+    "goes",
+    19.736,
+    19.911
+   ],
+   [
+    "over",
+    19.936,
+    20.111
+   ],
+   [
+    "a",
+    20.136,
+    20.161
+   ],
+   [
+    "fence,",
+    20.236,
+    20.586
+   ],
+   [
+    "through",
+    20.661,
+    20.836
+   ],
+   [
+    "a",
+    20.886,
+    20.936
+   ],
+   [
+    "yard,",
+    21.011,
+    21.361
+   ],
+   [
+    "and",
+    21.411,
+    21.486
+   ],
+   [
+    "into",
+    21.511,
+    21.661
+   ],
+   [
+    "the",
+    21.686,
+    21.736
+   ],
+   [
+    "bushes.",
+    21.786,
+    22.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s953_008": {
+  "start": 22.255,
+  "end": 26.035,
+  "onsets": [],
+  "text": "It takes him three hours to go four blocks, but he gets home.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    22.636,
+    22.711
+   ],
+   [
+    "takes",
+    22.761,
+    22.986
+   ],
+   [
+    "him",
+    23.011,
+    23.136
+   ],
+   [
+    "three",
+    23.211,
+    23.436
+   ],
+   [
+    "hours",
+    23.486,
+    23.83
+   ],
+   [
+    "to",
+    23.886,
+    23.936
+   ],
+   [
+    "go",
+    23.986,
+    24.136
+   ],
+   [
+    "four",
+    24.211,
+    24.386
+   ],
+   [
+    "blocks,",
+    24.436,
+    24.811
+   ],
+   [
+    "but",
+    24.861,
+    24.961
+   ],
+   [
+    "he",
+    24.986,
+    25.061
+   ],
+   [
+    "gets",
+    25.111,
+    25.311
+   ],
+   [
+    "home.",
+    25.361,
+    25.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s953_009": {
+  "start": 26.035,
+  "end": 29.76,
+  "onsets": [],
+  "text": "His grandma's on the couch in a cape, and she's got tickets for tomorrow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    26.111,
+    26.236
+   ],
+   [
+    "grandma's",
+    26.286,
+    26.836
+   ],
+   [
+    "on",
+    26.911,
+    27.011
+   ],
+   [
+    "the",
+    27.011,
+    27.086
+   ],
+   [
+    "couch",
+    27.161,
+    27.461
+   ],
+   [
+    "in",
+    27.486,
+    27.536
+   ],
+   [
+    "a",
+    27.536,
+    27.661
+   ],
+   [
+    "cape,",
+    27.661,
+    27.961
+   ],
+   [
+    "and",
+    28.011,
+    28.086
+   ],
+   [
+    "she's",
+    28.136,
+    28.261
+   ],
+   [
+    "got",
+    28.311,
+    28.46
+   ],
+   [
+    "tickets",
+    28.586,
+    28.936
+   ],
+   [
+    "for",
+    28.986,
+    29.086
+   ],
+   [
+    "tomorrow.",
+    29.136,
+    29.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
