@@ -1,0 +1,18 @@
+{
+ "stub": "s791-grabbed-the-wrong-backpack",
+ "mode": "plain",
+ "phonemes": 546,
+ "batches": [
+  [
+   296,
+   249
+  ]
+ ],
+ "take_s": 29.255,
+ "words": 102,
+ "words_per_s": 3.49,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.788,
+ "problems": []
+}
