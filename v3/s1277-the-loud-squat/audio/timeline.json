@@ -1,0 +1,622 @@
+{
+ "s1277_001": {
+  "start": 0.0,
+  "end": 3.725,
+  "onsets": [],
+  "text": "This guy did a squat at the gym, and everybody ran. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "did",
+    0.551,
+    0.651
+   ],
+   [
+    "a",
+    0.676,
+    0.701
+   ],
+   [
+    "squat",
+    0.776,
+    1.151
+   ],
+   [
+    "at",
+    1.176,
+    1.226
+   ],
+   [
+    "the",
+    1.251,
+    1.301
+   ],
+   [
+    "gym,",
+    1.351,
+    1.676
+   ],
+   [
+    "and",
+    1.726,
+    1.801
+   ],
+   [
+    "everybody",
+    1.851,
+    2.376
+   ],
+   [
+    "ran.",
+    2.426,
+    2.75
+   ],
+   [
+    "Here's",
+    3.026,
+    3.276
+   ],
+   [
+    "why.",
+    3.351,
+    3.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1277_002": {
+  "start": 3.725,
+  "end": 6.885,
+  "onsets": [],
+  "text": "He has a bean burrito for lunch, and then he has another one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.051,
+    4.126
+   ],
+   [
+    "has",
+    4.151,
+    4.276
+   ],
+   [
+    "a",
+    4.301,
+    4.351
+   ],
+   [
+    "bean",
+    4.426,
+    4.701
+   ],
+   [
+    "burrito",
+    4.751,
+    5.276
+   ],
+   [
+    "for",
+    5.326,
+    5.451
+   ],
+   [
+    "lunch,",
+    5.501,
+    5.776
+   ],
+   [
+    "and",
+    5.826,
+    5.901
+   ],
+   [
+    "then",
+    5.926,
+    6.026
+   ],
+   [
+    "he",
+    6.051,
+    6.126
+   ],
+   [
+    "has",
+    6.151,
+    6.276
+   ],
+   [
+    "another",
+    6.326,
+    6.626
+   ],
+   [
+    "one.",
+    6.676,
+    6.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1277_003": {
+  "start": 6.885,
+  "end": 10.165,
+  "onsets": [],
+  "text": "It's his heaviest bar ever, so people stop to watch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    7.176,
+    7.276
+   ],
+   [
+    "his",
+    7.301,
+    7.426
+   ],
+   [
+    "heaviest",
+    7.501,
+    7.9
+   ],
+   [
+    "bar",
+    7.976,
+    8.251
+   ],
+   [
+    "ever,",
+    8.301,
+    8.551
+   ],
+   [
+    "so",
+    8.626,
+    8.726
+   ],
+   [
+    "people",
+    8.776,
+    9.101
+   ],
+   [
+    "stop",
+    9.151,
+    9.426
+   ],
+   [
+    "to",
+    9.476,
+    9.551
+   ],
+   [
+    "watch.",
+    9.601,
+    10.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1277_004": {
+  "start": 10.165,
+  "end": 13.495,
+  "onsets": [],
+  "text": "He goes down, and he holds his breath, and he pushes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.501,
+    10.576
+   ],
+   [
+    "goes",
+    10.626,
+    10.876
+   ],
+   [
+    "down,",
+    10.926,
+    11.251
+   ],
+   [
+    "and",
+    11.301,
+    11.376
+   ],
+   [
+    "he",
+    11.401,
+    11.476
+   ],
+   [
+    "holds",
+    11.526,
+    11.826
+   ],
+   [
+    "his",
+    11.851,
+    11.976
+   ],
+   [
+    "breath,",
+    12.051,
+    12.351
+   ],
+   [
+    "and",
+    12.401,
+    12.476
+   ],
+   [
+    "he",
+    12.501,
+    12.576
+   ],
+   [
+    "pushes.",
+    12.626,
+    13.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1277_005": {
+  "start": 13.495,
+  "end": 16.175,
+  "onsets": [],
+  "text": "Right then, the song ends, and it's really quiet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Right",
+    13.758,
+    13.93
+   ],
+   [
+    "then,",
+    14.008,
+    14.183
+   ],
+   [
+    "the",
+    14.233,
+    14.308
+   ],
+   [
+    "song",
+    14.383,
+    14.658
+   ],
+   [
+    "ends,",
+    14.733,
+    15.083
+   ],
+   [
+    "and",
+    15.133,
+    15.208
+   ],
+   [
+    "it's",
+    15.233,
+    15.333
+   ],
+   [
+    "really",
+    15.383,
+    15.63
+   ],
+   [
+    "quiet.",
+    15.708,
+    16.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1277_006": {
+  "start": 16.175,
+  "end": 18.835,
+  "onsets": [],
+  "text": "It sounds like somebody's moving a couch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    16.558,
+    16.633
+   ],
+   [
+    "sounds",
+    16.708,
+    16.983
+   ],
+   [
+    "like",
+    17.008,
+    17.183
+   ],
+   [
+    "somebody's",
+    17.258,
+    17.808
+   ],
+   [
+    "moving",
+    17.858,
+    18.133
+   ],
+   [
+    "a",
+    18.158,
+    18.208
+   ],
+   [
+    "couch.",
+    18.283,
+    18.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1277_007": {
+  "start": 18.835,
+  "end": 21.935,
+  "onsets": [],
+  "text": "People put down their weights and leave without their bags.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "People",
+    19.133,
+    19.45
+   ],
+   [
+    "put",
+    19.508,
+    19.62
+   ],
+   [
+    "down",
+    19.683,
+    19.858
+   ],
+   [
+    "their",
+    19.883,
+    20.008
+   ],
+   [
+    "weights",
+    20.083,
+    20.358
+   ],
+   [
+    "and",
+    20.408,
+    20.483
+   ],
+   [
+    "leave",
+    20.533,
+    20.758
+   ],
+   [
+    "without",
+    20.783,
+    20.99
+   ],
+   [
+    "their",
+    21.033,
+    21.158
+   ],
+   [
+    "bags.",
+    21.208,
+    21.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1277_008": {
+  "start": 21.935,
+  "end": 24.585,
+  "onsets": [],
+  "text": "He does nine more, because he paid for the month.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.008,
+    22.083
+   ],
+   [
+    "does",
+    22.133,
+    22.358
+   ],
+   [
+    "nine",
+    22.433,
+    22.708
+   ],
+   [
+    "more,",
+    22.758,
+    22.983
+   ],
+   [
+    "because",
+    23.033,
+    23.233
+   ],
+   [
+    "he",
+    23.258,
+    23.333
+   ],
+   [
+    "paid",
+    23.383,
+    23.658
+   ],
+   [
+    "for",
+    23.708,
+    23.758
+   ],
+   [
+    "the",
+    23.808,
+    23.883
+   ],
+   [
+    "month.",
+    23.933,
+    24.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1277_009": {
+  "start": 24.585,
+  "end": 28.34,
+  "onsets": [],
+  "text": "Only the guy on the treadmill's still there, running as fast as he can.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Only",
+    24.633,
+    24.933
+   ],
+   [
+    "the",
+    24.983,
+    25.058
+   ],
+   [
+    "guy",
+    25.133,
+    25.433
+   ],
+   [
+    "on",
+    25.483,
+    25.583
+   ],
+   [
+    "the",
+    25.583,
+    25.633
+   ],
+   [
+    "treadmill's",
+    25.683,
+    26.108
+   ],
+   [
+    "still",
+    26.158,
+    26.383
+   ],
+   [
+    "there,",
+    26.433,
+    26.733
+   ],
+   [
+    "running",
+    26.833,
+    27.133
+   ],
+   [
+    "as",
+    27.183,
+    27.283
+   ],
+   [
+    "fast",
+    27.358,
+    27.683
+   ],
+   [
+    "as",
+    27.708,
+    27.783
+   ],
+   [
+    "he",
+    27.808,
+    27.883
+   ],
+   [
+    "can.",
+    27.933,
+    28.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
