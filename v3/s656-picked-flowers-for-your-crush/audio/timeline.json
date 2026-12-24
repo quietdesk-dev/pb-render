@@ -1,0 +1,667 @@
+{
+ "s656_001": {
+  "start": 0.0,
+  "end": 4.275,
+  "onsets": [],
+  "text": "This guy picked some flowers and got chased by the police. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.52
+   ],
+   [
+    "picked",
+    0.576,
+    0.776
+   ],
+   [
+    "some",
+    0.826,
+    0.976
+   ],
+   [
+    "flowers",
+    1.051,
+    1.551
+   ],
+   [
+    "and",
+    1.601,
+    1.676
+   ],
+   [
+    "got",
+    1.726,
+    1.926
+   ],
+   [
+    "chased",
+    2.001,
+    2.376
+   ],
+   [
+    "by",
+    2.426,
+    2.551
+   ],
+   [
+    "the",
+    2.576,
+    2.626
+   ],
+   [
+    "police.",
+    2.676,
+    3.19
+   ],
+   [
+    "Here's",
+    3.576,
+    3.826
+   ],
+   [
+    "why.",
+    3.901,
+    4.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s656_002": {
+  "start": 4.275,
+  "end": 7.325,
+  "onsets": [],
+  "text": "He's late for his first date, and he forgot to bring something.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    4.601,
+    4.751
+   ],
+   [
+    "late",
+    4.826,
+    5.051
+   ],
+   [
+    "for",
+    5.101,
+    5.201
+   ],
+   [
+    "his",
+    5.226,
+    5.351
+   ],
+   [
+    "first",
+    5.401,
+    5.63
+   ],
+   [
+    "date,",
+    5.701,
+    5.951
+   ],
+   [
+    "and",
+    6.001,
+    6.076
+   ],
+   [
+    "he",
+    6.101,
+    6.176
+   ],
+   [
+    "forgot",
+    6.226,
+    6.526
+   ],
+   [
+    "to",
+    6.551,
+    6.601
+   ],
+   [
+    "bring",
+    6.651,
+    6.851
+   ],
+   [
+    "something.",
+    6.926,
+    7.31
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s656_003": {
+  "start": 7.325,
+  "end": 10.045,
+  "onsets": [],
+  "text": "Then he sees a big garden with nobody in it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.726,
+    7.826
+   ],
+   [
+    "he",
+    7.851,
+    7.926
+   ],
+   [
+    "sees",
+    8.001,
+    8.251
+   ],
+   [
+    "a",
+    8.301,
+    8.351
+   ],
+   [
+    "big",
+    8.426,
+    8.601
+   ],
+   [
+    "garden",
+    8.676,
+    9.101
+   ],
+   [
+    "with",
+    9.151,
+    9.276
+   ],
+   [
+    "nobody",
+    9.351,
+    9.801
+   ],
+   [
+    "in",
+    9.851,
+    9.901
+   ],
+   [
+    "it.",
+    9.951,
+    10.001
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s656_004": {
+  "start": 10.045,
+  "end": 14.005,
+  "onsets": [],
+  "text": "He takes the biggest ones, and there's a blue ribbon on the last one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.451,
+    10.526
+   ],
+   [
+    "takes",
+    10.576,
+    10.851
+   ],
+   [
+    "the",
+    10.901,
+    10.951
+   ],
+   [
+    "biggest",
+    11.026,
+    11.376
+   ],
+   [
+    "ones,",
+    11.426,
+    11.726
+   ],
+   [
+    "and",
+    11.801,
+    11.876
+   ],
+   [
+    "there's",
+    11.901,
+    12.051
+   ],
+   [
+    "a",
+    12.051,
+    12.226
+   ],
+   [
+    "blue",
+    12.226,
+    12.451
+   ],
+   [
+    "ribbon",
+    12.526,
+    12.826
+   ],
+   [
+    "on",
+    12.876,
+    12.976
+   ],
+   [
+    "the",
+    12.976,
+    13.026
+   ],
+   [
+    "last",
+    13.076,
+    13.376
+   ],
+   [
+    "one.",
+    13.401,
+    13.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s656_005": {
+  "start": 14.005,
+  "end": 17.485,
+  "onsets": [],
+  "text": "It's the town's prize garden, and the judges come at eight in the morning.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    14.262,
+    14.412
+   ],
+   [
+    "the",
+    14.437,
+    14.487
+   ],
+   [
+    "town's",
+    14.537,
+    14.92
+   ],
+   [
+    "prize",
+    14.987,
+    15.337
+   ],
+   [
+    "garden,",
+    15.387,
+    15.762
+   ],
+   [
+    "and",
+    15.812,
+    15.887
+   ],
+   [
+    "the",
+    15.912,
+    15.962
+   ],
+   [
+    "judges",
+    16.012,
+    16.387
+   ],
+   [
+    "come",
+    16.437,
+    16.562
+   ],
+   [
+    "at",
+    16.612,
+    16.637
+   ],
+   [
+    "eight",
+    16.712,
+    16.887
+   ],
+   [
+    "in",
+    16.912,
+    17.012
+   ],
+   [
+    "the",
+    17.012,
+    17.062
+   ],
+   [
+    "morning.",
+    17.112,
+    17.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s656_006": {
+  "start": 17.485,
+  "end": 20.305,
+  "onsets": [],
+  "text": "Three police cars take that very seriously.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Three",
+    17.937,
+    18.13
+   ],
+   [
+    "police",
+    18.187,
+    18.487
+   ],
+   [
+    "cars",
+    18.537,
+    18.91
+   ],
+   [
+    "take",
+    18.962,
+    19.09
+   ],
+   [
+    "that",
+    19.187,
+    19.337
+   ],
+   [
+    "very",
+    19.387,
+    19.612
+   ],
+   [
+    "seriously.",
+    19.712,
+    20.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s656_007": {
+  "start": 20.305,
+  "end": 23.405,
+  "onsets": [],
+  "text": "He rings her doorbell, out of breath, with a sprinkler on his foot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.612,
+    20.687
+   ],
+   [
+    "rings",
+    20.737,
+    20.962
+   ],
+   [
+    "her",
+    20.987,
+    21.087
+   ],
+   [
+    "doorbell,",
+    21.162,
+    21.587
+   ],
+   [
+    "out",
+    21.687,
+    21.737
+   ],
+   [
+    "of",
+    21.787,
+    21.837
+   ],
+   [
+    "breath,",
+    21.912,
+    22.212
+   ],
+   [
+    "with",
+    22.262,
+    22.362
+   ],
+   [
+    "a",
+    22.362,
+    22.462
+   ],
+   [
+    "sprinkler",
+    22.462,
+    22.862
+   ],
+   [
+    "on",
+    22.937,
+    22.987
+   ],
+   [
+    "his",
+    23.012,
+    23.137
+   ],
+   [
+    "foot.",
+    23.212,
+    23.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s656_008": {
+  "start": 23.405,
+  "end": 26.545,
+  "onsets": [],
+  "text": "She says they're beautiful, and then she sees the lights.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.912,
+    23.987
+   ],
+   [
+    "says",
+    24.037,
+    24.237
+   ],
+   [
+    "they're",
+    24.262,
+    24.412
+   ],
+   [
+    "beautiful,",
+    24.487,
+    25.037
+   ],
+   [
+    "and",
+    25.112,
+    25.187
+   ],
+   [
+    "then",
+    25.212,
+    25.362
+   ],
+   [
+    "she",
+    25.412,
+    25.487
+   ],
+   [
+    "sees",
+    25.562,
+    25.812
+   ],
+   [
+    "the",
+    25.862,
+    25.937
+   ],
+   [
+    "lights.",
+    25.987,
+    26.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s656_009": {
+  "start": 26.545,
+  "end": 30.727,
+  "onsets": [],
+  "text": "Their second date's in that garden, in matching orange vests, planting new ones.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Their",
+    26.762,
+    26.887
+   ],
+   [
+    "second",
+    26.962,
+    27.262
+   ],
+   [
+    "date's",
+    27.312,
+    27.562
+   ],
+   [
+    "in",
+    27.587,
+    27.637
+   ],
+   [
+    "that",
+    27.662,
+    27.837
+   ],
+   [
+    "garden,",
+    27.887,
+    28.287
+   ],
+   [
+    "in",
+    28.362,
+    28.437
+   ],
+   [
+    "matching",
+    28.487,
+    28.837
+   ],
+   [
+    "orange",
+    28.912,
+    29.237
+   ],
+   [
+    "vests,",
+    29.287,
+    29.68
+   ],
+   [
+    "planting",
+    29.762,
+    30.137
+   ],
+   [
+    "new",
+    30.187,
+    30.312
+   ],
+   [
+    "ones.",
+    30.362,
+    30.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

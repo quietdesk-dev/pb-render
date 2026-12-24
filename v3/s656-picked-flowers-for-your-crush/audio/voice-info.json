@@ -1,0 +1,18 @@
+{
+ "stub": "s656-picked-flowers-for-your-crush",
+ "mode": "plain",
+ "phonemes": 594,
+ "batches": [
+  [
+   262,
+   331
+  ]
+ ],
+ "take_s": 30.727,
+ "words": 106,
+ "words_per_s": 3.45,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.38,
+ "problems": []
+}
