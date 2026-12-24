@@ -1,0 +1,637 @@
+{
+ "s1171_001": {
+  "start": 0.0,
+  "end": 3.825,
+  "onsets": [],
+  "text": "This girl went to an escape room and left in handcuffs. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "went",
+    0.551,
+    0.651
+   ],
+   [
+    "to",
+    0.701,
+    0.751
+   ],
+   [
+    "an",
+    0.776,
+    0.826
+   ],
+   [
+    "escape",
+    0.876,
+    1.276
+   ],
+   [
+    "room",
+    1.326,
+    1.601
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "left",
+    1.751,
+    1.951
+   ],
+   [
+    "in",
+    1.976,
+    2.051
+   ],
+   [
+    "handcuffs.",
+    2.101,
+    2.72
+   ],
+   [
+    "Here's",
+    3.076,
+    3.326
+   ],
+   [
+    "why.",
+    3.401,
+    3.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1171_002": {
+  "start": 3.825,
+  "end": 6.865,
+  "onsets": [],
+  "text": "There's an hour on the clock, and they've found one shoe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    4.101,
+    4.251
+   ],
+   [
+    "an",
+    4.301,
+    4.351
+   ],
+   [
+    "hour",
+    4.426,
+    4.701
+   ],
+   [
+    "on",
+    4.801,
+    4.901
+   ],
+   [
+    "the",
+    4.901,
+    4.951
+   ],
+   [
+    "clock,",
+    5.026,
+    5.376
+   ],
+   [
+    "and",
+    5.426,
+    5.501
+   ],
+   [
+    "they've",
+    5.526,
+    5.651
+   ],
+   [
+    "found",
+    5.701,
+    5.926
+   ],
+   [
+    "one",
+    5.976,
+    6.151
+   ],
+   [
+    "shoe.",
+    6.251,
+    6.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1171_003": {
+  "start": 6.865,
+  "end": 9.215,
+  "onsets": [],
+  "text": "Then she sees a vent, and one screw's loose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    6.901,
+    7.051
+   ],
+   [
+    "she",
+    7.101,
+    7.176
+   ],
+   [
+    "sees",
+    7.251,
+    7.451
+   ],
+   [
+    "a",
+    7.476,
+    7.526
+   ],
+   [
+    "vent,",
+    7.601,
+    7.876
+   ],
+   [
+    "and",
+    7.951,
+    8.026
+   ],
+   [
+    "one",
+    8.076,
+    8.251
+   ],
+   [
+    "screw's",
+    8.326,
+    8.676
+   ],
+   [
+    "loose.",
+    8.751,
+    9.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1171_004": {
+  "start": 9.215,
+  "end": 11.515,
+  "onsets": [],
+  "text": "They think it's a clue, but it's just an old vent.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    9.476,
+    9.551
+   ],
+   [
+    "think",
+    9.601,
+    9.726
+   ],
+   [
+    "it's",
+    9.751,
+    9.851
+   ],
+   [
+    "a",
+    9.876,
+    9.926
+   ],
+   [
+    "clue,",
+    10.001,
+    10.301
+   ],
+   [
+    "but",
+    10.351,
+    10.451
+   ],
+   [
+    "it's",
+    10.476,
+    10.551
+   ],
+   [
+    "just",
+    10.576,
+    10.801
+   ],
+   [
+    "an",
+    10.826,
+    10.876
+   ],
+   [
+    "old",
+    10.926,
+    11.151
+   ],
+   [
+    "vent.",
+    11.226,
+    11.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1171_005": {
+  "start": 11.515,
+  "end": 14.985,
+  "onsets": [],
+  "text": "It goes next door, and next door's a jewelry store.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    11.851,
+    11.901
+   ],
+   [
+    "goes",
+    11.951,
+    12.201
+   ],
+   [
+    "next",
+    12.251,
+    12.48
+   ],
+   [
+    "door,",
+    12.551,
+    12.826
+   ],
+   [
+    "and",
+    12.876,
+    12.951
+   ],
+   [
+    "next",
+    13.001,
+    13.21
+   ],
+   [
+    "door's",
+    13.276,
+    13.576
+   ],
+   [
+    "a",
+    13.626,
+    13.676
+   ],
+   [
+    "jewelry",
+    13.751,
+    14.126
+   ],
+   [
+    "store.",
+    14.176,
+    14.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1171_006": {
+  "start": 14.985,
+  "end": 17.695,
+  "onsets": [],
+  "text": "They climb out, the alarm goes off, and they hug.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    15.269,
+    15.344
+   ],
+   [
+    "climb",
+    15.394,
+    15.669
+   ],
+   [
+    "out,",
+    15.694,
+    15.84
+   ],
+   [
+    "the",
+    15.919,
+    16.019
+   ],
+   [
+    "alarm",
+    16.069,
+    16.444
+   ],
+   [
+    "goes",
+    16.494,
+    16.744
+   ],
+   [
+    "off,",
+    16.794,
+    17.044
+   ],
+   [
+    "and",
+    17.094,
+    17.169
+   ],
+   [
+    "they",
+    17.194,
+    17.319
+   ],
+   [
+    "hug.",
+    17.394,
+    17.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1171_007": {
+  "start": 17.695,
+  "end": 20.805,
+  "onsets": [],
+  "text": "She tells the police they did it in thirty-one minutes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    18.094,
+    18.169
+   ],
+   [
+    "tells",
+    18.219,
+    18.469
+   ],
+   [
+    "the",
+    18.494,
+    18.544
+   ],
+   [
+    "police",
+    18.594,
+    18.969
+   ],
+   [
+    "they",
+    19.019,
+    19.144
+   ],
+   [
+    "did",
+    19.219,
+    19.369
+   ],
+   [
+    "it",
+    19.419,
+    19.494
+   ],
+   [
+    "in",
+    19.544,
+    19.644
+   ],
+   [
+    "thirty-one",
+    19.719,
+    20.244
+   ],
+   [
+    "minutes.",
+    20.294,
+    20.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1171_008": {
+  "start": 20.805,
+  "end": 24.555,
+  "onsets": [],
+  "text": "He puts handcuffs on her, and she says, okay, level two.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    21.069,
+    21.144
+   ],
+   [
+    "puts",
+    21.194,
+    21.369
+   ],
+   [
+    "handcuffs",
+    21.419,
+    21.869
+   ],
+   [
+    "on",
+    21.919,
+    22.069
+   ],
+   [
+    "her,",
+    22.094,
+    22.194
+   ],
+   [
+    "and",
+    22.269,
+    22.344
+   ],
+   [
+    "she",
+    22.394,
+    22.469
+   ],
+   [
+    "says,",
+    22.544,
+    22.869
+   ],
+   [
+    "okay,",
+    22.944,
+    23.419
+   ],
+   [
+    "level",
+    23.494,
+    23.74
+   ],
+   [
+    "two.",
+    23.844,
+    24.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1171_009": {
+  "start": 24.555,
+  "end": 27.97,
+  "onsets": [],
+  "text": "By midnight, she's out of the cell, and she's asking the guard how she did.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    24.594,
+    24.744
+   ],
+   [
+    "midnight,",
+    24.794,
+    25.244
+   ],
+   [
+    "she's",
+    25.319,
+    25.444
+   ],
+   [
+    "out",
+    25.519,
+    25.569
+   ],
+   [
+    "of",
+    25.619,
+    25.644
+   ],
+   [
+    "the",
+    25.669,
+    25.719
+   ],
+   [
+    "cell,",
+    25.794,
+    26.044
+   ],
+   [
+    "and",
+    26.094,
+    26.169
+   ],
+   [
+    "she's",
+    26.219,
+    26.369
+   ],
+   [
+    "asking",
+    26.444,
+    26.769
+   ],
+   [
+    "the",
+    26.794,
+    26.844
+   ],
+   [
+    "guard",
+    26.894,
+    27.219
+   ],
+   [
+    "how",
+    27.269,
+    27.444
+   ],
+   [
+    "she",
+    27.494,
+    27.569
+   ],
+   [
+    "did.",
+    27.619,
+    27.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
