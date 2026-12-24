@@ -1285,3 +1285,5 @@ anglesBoat.rescue_a = (K) => ({ stage: BOAT_STAGE, add: [...seaWorld(K), tourBoa
   light(K, 'dir', '#FFF0D0', 2.6, [6, 9, 4], { at: [0, 0.3, 1], shadow: true }), light(K, 'dir', '#9AD8FF', 1.0, [-5, 5, -8], { at: [0, 0.3, 1] })],
   cam: { pos: [2.35, 0.02, 1.15], look: [0.3, -0.05, 2.05], fov: 46, focus: 2.2 }, focus: 2.3, exposure: 0.8, points: RESC_PTS, quads: {}, notes: 'rescue boat (orange hull, swim platform at the stern): the crewman on the platform (crewFeet, standOn, f -1 = facing the stern, screen left) hauls the swimmer (swimFeet, clipBelow at swimWater) out of the water' });
 Object.assign(angles, anglesBoat);
+
+export { car as _car, carBar as _carBar, carStage as _carStage, CAR_PTS as _CAR_PTS, CAR_Q as _CAR_Q, grp as _grp, shadeC as _shadeC };   // bp 12-23: for kit/plates/setsBP.js (the yellow taxi)
