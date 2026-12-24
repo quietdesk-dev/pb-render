@@ -1,0 +1,642 @@
+{
+ "s724_001": {
+  "start": 0.0,
+  "end": 3.925,
+  "onsets": [],
+  "text": "This girl licked a soda bottle and got rushed to the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "licked",
+    0.551,
+    0.726
+   ],
+   [
+    "a",
+    0.751,
+    0.801
+   ],
+   [
+    "soda",
+    0.876,
+    1.176
+   ],
+   [
+    "bottle",
+    1.226,
+    1.576
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "got",
+    1.751,
+    1.951
+   ],
+   [
+    "rushed",
+    2.001,
+    2.276
+   ],
+   [
+    "to",
+    2.326,
+    2.376
+   ],
+   [
+    "the",
+    2.401,
+    2.501
+   ],
+   [
+    "ER.",
+    2.576,
+    3.126
+   ],
+   [
+    "Here's",
+    3.226,
+    3.476
+   ],
+   [
+    "why.",
+    3.551,
+    3.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s724_002": {
+  "start": 3.925,
+  "end": 6.585,
+  "onsets": [],
+  "text": "There's a last drop at the bottom, and she wants it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    4.301,
+    4.451
+   ],
+   [
+    "a",
+    4.476,
+    4.501
+   ],
+   [
+    "last",
+    4.551,
+    4.83
+   ],
+   [
+    "drop",
+    4.901,
+    5.151
+   ],
+   [
+    "at",
+    5.176,
+    5.226
+   ],
+   [
+    "the",
+    5.251,
+    5.301
+   ],
+   [
+    "bottom,",
+    5.351,
+    5.701
+   ],
+   [
+    "and",
+    5.751,
+    5.826
+   ],
+   [
+    "she",
+    5.876,
+    5.951
+   ],
+   [
+    "wants",
+    6.001,
+    6.326
+   ],
+   [
+    "it.",
+    6.376,
+    6.426
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s724_003": {
+  "start": 6.585,
+  "end": 9.155,
+  "onsets": [],
+  "text": "So she sticks her tongue in the bottle and sucks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    6.876,
+    6.976
+   ],
+   [
+    "she",
+    7.026,
+    7.101
+   ],
+   [
+    "sticks",
+    7.151,
+    7.376
+   ],
+   [
+    "her",
+    7.401,
+    7.501
+   ],
+   [
+    "tongue",
+    7.576,
+    7.826
+   ],
+   [
+    "in",
+    7.851,
+    7.951
+   ],
+   [
+    "the",
+    7.951,
+    8.001
+   ],
+   [
+    "bottle",
+    8.051,
+    8.426
+   ],
+   [
+    "and",
+    8.476,
+    8.551
+   ],
+   [
+    "sucks.",
+    8.651,
+    9.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s724_004": {
+  "start": 9.155,
+  "end": 12.305,
+  "onsets": [],
+  "text": "That pulls the air out, so now it's holding on to her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    9.426,
+    9.57
+   ],
+   [
+    "pulls",
+    9.651,
+    9.926
+   ],
+   [
+    "the",
+    9.951,
+    10.051
+   ],
+   [
+    "air",
+    10.101,
+    10.251
+   ],
+   [
+    "out,",
+    10.301,
+    10.551
+   ],
+   [
+    "so",
+    10.626,
+    10.726
+   ],
+   [
+    "now",
+    10.776,
+    10.976
+   ],
+   [
+    "it's",
+    11.026,
+    11.101
+   ],
+   [
+    "holding",
+    11.151,
+    11.476
+   ],
+   [
+    "on",
+    11.526,
+    11.701
+   ],
+   [
+    "to",
+    11.751,
+    11.826
+   ],
+   [
+    "her.",
+    11.876,
+    12.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s724_005": {
+  "start": 12.305,
+  "end": 15.225,
+  "onsets": [],
+  "text": "Her tongue swells up inside, and it turns purple.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    12.376,
+    12.451
+   ],
+   [
+    "tongue",
+    12.501,
+    12.801
+   ],
+   [
+    "swells",
+    12.876,
+    13.176
+   ],
+   [
+    "up",
+    13.201,
+    13.326
+   ],
+   [
+    "inside,",
+    13.376,
+    13.876
+   ],
+   [
+    "and",
+    13.926,
+    14.001
+   ],
+   [
+    "it",
+    14.026,
+    14.076
+   ],
+   [
+    "turns",
+    14.126,
+    14.41
+   ],
+   [
+    "purple.",
+    14.476,
+    14.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s724_006": {
+  "start": 15.225,
+  "end": 18.015,
+  "onsets": [],
+  "text": "Her mom pulls, and only her head moves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    15.503,
+    15.578
+   ],
+   [
+    "mom",
+    15.628,
+    15.903
+   ],
+   [
+    "pulls,",
+    15.978,
+    16.378
+   ],
+   [
+    "and",
+    16.428,
+    16.503
+   ],
+   [
+    "only",
+    16.553,
+    16.853
+   ],
+   [
+    "her",
+    16.903,
+    16.978
+   ],
+   [
+    "head",
+    17.028,
+    17.203
+   ],
+   [
+    "moves.",
+    17.253,
+    17.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s724_007": {
+  "start": 18.015,
+  "end": 21.305,
+  "onsets": [],
+  "text": "She calls nine-one-one herself, and they can't understand a word.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    18.128,
+    18.203
+   ],
+   [
+    "calls",
+    18.253,
+    18.528
+   ],
+   [
+    "nine-one-one",
+    18.603,
+    19.228
+   ],
+   [
+    "herself,",
+    19.278,
+    19.703
+   ],
+   [
+    "and",
+    19.753,
+    19.828
+   ],
+   [
+    "they",
+    19.853,
+    19.953
+   ],
+   [
+    "can't",
+    20.028,
+    20.25
+   ],
+   [
+    "understand",
+    20.303,
+    20.828
+   ],
+   [
+    "a",
+    20.853,
+    20.903
+   ],
+   [
+    "word.",
+    20.978,
+    21.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s724_008": {
+  "start": 21.305,
+  "end": 25.635,
+  "onsets": [],
+  "text": "The doctor slides a tiny tube in, blows in some air, and pop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.678,
+    21.728
+   ],
+   [
+    "doctor",
+    21.778,
+    22.078
+   ],
+   [
+    "slides",
+    22.153,
+    22.528
+   ],
+   [
+    "a",
+    22.553,
+    22.578
+   ],
+   [
+    "tiny",
+    22.653,
+    23.003
+   ],
+   [
+    "tube",
+    23.078,
+    23.328
+   ],
+   [
+    "in,",
+    23.353,
+    23.578
+   ],
+   [
+    "blows",
+    23.653,
+    24.003
+   ],
+   [
+    "in",
+    24.053,
+    24.153
+   ],
+   [
+    "some",
+    24.203,
+    24.35
+   ],
+   [
+    "air,",
+    24.478,
+    24.753
+   ],
+   [
+    "and",
+    24.828,
+    24.903
+   ],
+   [
+    "pop.",
+    24.953,
+    25.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s724_009": {
+  "start": 25.635,
+  "end": 28.76,
+  "onsets": [],
+  "text": "All week, she drinks her water from a bowl, right next to the dog.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "All",
+    25.703,
+    25.903
+   ],
+   [
+    "week,",
+    25.953,
+    26.203
+   ],
+   [
+    "she",
+    26.278,
+    26.353
+   ],
+   [
+    "drinks",
+    26.403,
+    26.628
+   ],
+   [
+    "her",
+    26.653,
+    26.753
+   ],
+   [
+    "water",
+    26.803,
+    27.028
+   ],
+   [
+    "from",
+    27.078,
+    27.178
+   ],
+   [
+    "a",
+    27.203,
+    27.228
+   ],
+   [
+    "bowl,",
+    27.303,
+    27.678
+   ],
+   [
+    "right",
+    27.753,
+    27.903
+   ],
+   [
+    "next",
+    27.928,
+    28.153
+   ],
+   [
+    "to",
+    28.178,
+    28.228
+   ],
+   [
+    "the",
+    28.253,
+    28.303
+   ],
+   [
+    "dog.",
+    28.353,
+    28.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
