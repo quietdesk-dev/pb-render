@@ -172,9 +172,13 @@ jobs:
               await step('short', 'Render + mix', S); await step('short', 'Gates on the render', S);
               if (!fs.existsSync(`${WS}/out/${S.title}.mp4`)) throw new Error('no film came out');
             }
+            async function claim(i) {   // who takes Short i: two jobs may upload the same artifact name, so every machine puts its own card down and the card with the lowest id wins
+              const n = `claim-${i}-a${process.env.GITHUB_RUN_ATTEMPT}-m`, cards = async () => (await list()).filter((a) => a.name.startsWith(n)).sort((x, y) => x.id - y.id); if ((await cards()).length) return false;
+              const c = TMP + '/claim'; fs.mkdirSync(c, { recursive: true }); fs.writeFileSync(c + '/who.txt', process.env.ROLE);
+              try { await A.uploadArtifact(n + ME, [c + '/who.txt'], c, { retentionDays: 1 }); } catch (e) { core.info('claim: ' + e.message); }
+              await sleep(10e3); const w = (await cards())[0]; return !w || w.name === n + ME; }
             async function joiner() { for (const [i, S] of SHORTS.entries()) { const t = Date.now(); if (t - T0 > LAST_START) return core.warning('out of time'); if (finished(await list(), S)) continue;
-              const c = TMP + '/claim'; fs.mkdirSync(c, { recursive: true }); fs.writeFileSync(c + '/who.txt', process.env.ROLE);   // the first machine that takes the name gets the Short
-              try { await A.uploadArtifact(`claim-${i}-a${process.env.GITHUB_RUN_ATTEMPT}`, [c + '/who.txt'], c, { retentionDays: 1 }); } catch (e) { if (/409|already exists|conflict/i.test(e.message)) continue; core.info('claim: ' + e.message); }
+              if (!(await claim(i))) continue;
               core.info(`\n===== Short ${i + 1}/${SHORTS.length} ${S.spec}: join =====`); let why = '';
               try { await joinOne(i, S); } catch (e) { why = e.message; core.error(`${S.spec}: ${why}`); note(WS + '/out', why); rm(WS + '/out/silent.mp4'); }
               await upload(why ? failed(S) : film(S), WS + '/out', 30, 6).catch((e) => core.error(`${S.spec}: upload: ${e.message}`));
