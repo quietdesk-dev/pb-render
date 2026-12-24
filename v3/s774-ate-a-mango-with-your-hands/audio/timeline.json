@@ -1,0 +1,637 @@
+{
+ "s774_001": {
+  "start": 0.0,
+  "end": 3.565,
+  "onsets": [],
+  "text": "This girl ate a mango and couldn't open her eyes. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "ate",
+    0.551,
+    0.701
+   ],
+   [
+    "a",
+    0.726,
+    0.751
+   ],
+   [
+    "mango",
+    0.801,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "couldn't",
+    1.451,
+    1.626
+   ],
+   [
+    "open",
+    1.676,
+    1.901
+   ],
+   [
+    "her",
+    1.926,
+    2.076
+   ],
+   [
+    "eyes.",
+    2.151,
+    2.59
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s774_002": {
+  "start": 3.565,
+  "end": 5.765,
+  "onsets": [],
+  "text": "She's at the beach, and she's got no knife.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    3.926,
+    4.051
+   ],
+   [
+    "at",
+    4.101,
+    4.176
+   ],
+   [
+    "the",
+    4.201,
+    4.251
+   ],
+   [
+    "beach,",
+    4.326,
+    4.601
+   ],
+   [
+    "and",
+    4.676,
+    4.751
+   ],
+   [
+    "she's",
+    4.801,
+    4.95
+   ],
+   [
+    "got",
+    5.001,
+    5.176
+   ],
+   [
+    "no",
+    5.226,
+    5.351
+   ],
+   [
+    "knife.",
+    5.401,
+    5.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s774_003": {
+  "start": 5.765,
+  "end": 9.165,
+  "onsets": [],
+  "text": "So she bites right through the skin, and juice goes everywhere.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    6.101,
+    6.201
+   ],
+   [
+    "she",
+    6.251,
+    6.326
+   ],
+   [
+    "bites",
+    6.376,
+    6.651
+   ],
+   [
+    "right",
+    6.726,
+    6.951
+   ],
+   [
+    "through",
+    7.001,
+    7.176
+   ],
+   [
+    "the",
+    7.226,
+    7.276
+   ],
+   [
+    "skin,",
+    7.351,
+    7.751
+   ],
+   [
+    "and",
+    7.826,
+    7.901
+   ],
+   [
+    "juice",
+    7.951,
+    8.201
+   ],
+   [
+    "goes",
+    8.251,
+    8.501
+   ],
+   [
+    "everywhere.",
+    8.576,
+    9.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s774_004": {
+  "start": 9.165,
+  "end": 13.475,
+  "onsets": [],
+  "text": "Mango skin has an oil a lot like the one in poison ivy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Mango",
+    9.626,
+    9.976
+   ],
+   [
+    "skin",
+    10.051,
+    10.376
+   ],
+   [
+    "has",
+    10.426,
+    10.551
+   ],
+   [
+    "an",
+    10.576,
+    10.651
+   ],
+   [
+    "oil",
+    10.751,
+    11.051
+   ],
+   [
+    "a",
+    11.101,
+    11.151
+   ],
+   [
+    "lot",
+    11.201,
+    11.476
+   ],
+   [
+    "like",
+    11.526,
+    11.651
+   ],
+   [
+    "the",
+    11.676,
+    11.726
+   ],
+   [
+    "one",
+    11.776,
+    11.976
+   ],
+   [
+    "in",
+    12.026,
+    12.126
+   ],
+   [
+    "poison",
+    12.201,
+    12.626
+   ],
+   [
+    "ivy.",
+    12.676,
+    13.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s774_005": {
+  "start": 13.475,
+  "end": 16.765,
+  "onsets": [],
+  "text": "Two days later, her lips itch, and then her whole face does.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    13.754,
+    13.904
+   ],
+   [
+    "days",
+    13.929,
+    14.154
+   ],
+   [
+    "later,",
+    14.204,
+    14.479
+   ],
+   [
+    "her",
+    14.529,
+    14.629
+   ],
+   [
+    "lips",
+    14.679,
+    14.904
+   ],
+   [
+    "itch,",
+    14.954,
+    15.179
+   ],
+   [
+    "and",
+    15.229,
+    15.304
+   ],
+   [
+    "then",
+    15.329,
+    15.429
+   ],
+   [
+    "her",
+    15.454,
+    15.529
+   ],
+   [
+    "whole",
+    15.579,
+    15.829
+   ],
+   [
+    "face",
+    15.904,
+    16.16
+   ],
+   [
+    "does.",
+    16.229,
+    16.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s774_006": {
+  "start": 16.765,
+  "end": 19.755,
+  "onsets": [],
+  "text": "By night, she looks like she lost a fight with a bee farm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    17.029,
+    17.179
+   ],
+   [
+    "night,",
+    17.229,
+    17.504
+   ],
+   [
+    "she",
+    17.579,
+    17.654
+   ],
+   [
+    "looks",
+    17.704,
+    17.904
+   ],
+   [
+    "like",
+    17.929,
+    18.054
+   ],
+   [
+    "she",
+    18.104,
+    18.179
+   ],
+   [
+    "lost",
+    18.229,
+    18.504
+   ],
+   [
+    "a",
+    18.529,
+    18.579
+   ],
+   [
+    "fight",
+    18.679,
+    18.929
+   ],
+   [
+    "with",
+    18.954,
+    19.054
+   ],
+   [
+    "a",
+    19.079,
+    19.104
+   ],
+   [
+    "bee",
+    19.154,
+    19.304
+   ],
+   [
+    "farm.",
+    19.379,
+    19.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s774_007": {
+  "start": 19.755,
+  "end": 22.785,
+  "onsets": [],
+  "text": "The doctor asks what she touched, and she points at the fruit.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.079,
+    20.129
+   ],
+   [
+    "doctor",
+    20.179,
+    20.604
+   ],
+   [
+    "asks",
+    20.679,
+    21.004
+   ],
+   [
+    "what",
+    21.054,
+    21.129
+   ],
+   [
+    "she",
+    21.179,
+    21.254
+   ],
+   [
+    "touched,",
+    21.329,
+    21.679
+   ],
+   [
+    "and",
+    21.729,
+    21.804
+   ],
+   [
+    "she",
+    21.854,
+    21.929
+   ],
+   [
+    "points",
+    21.979,
+    22.279
+   ],
+   [
+    "at",
+    22.304,
+    22.354
+   ],
+   [
+    "the",
+    22.379,
+    22.429
+   ],
+   [
+    "fruit.",
+    22.504,
+    22.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s774_008": {
+  "start": 22.785,
+  "end": 26.005,
+  "onsets": [],
+  "text": "It goes down in a week, but picture day's tomorrow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    23.229,
+    23.279
+   ],
+   [
+    "goes",
+    23.329,
+    23.554
+   ],
+   [
+    "down",
+    23.604,
+    23.879
+   ],
+   [
+    "in",
+    23.904,
+    23.954
+   ],
+   [
+    "a",
+    23.979,
+    24.029
+   ],
+   [
+    "week,",
+    24.104,
+    24.35
+   ],
+   [
+    "but",
+    24.404,
+    24.504
+   ],
+   [
+    "picture",
+    24.554,
+    24.879
+   ],
+   [
+    "day's",
+    24.929,
+    25.2
+   ],
+   [
+    "tomorrow.",
+    25.254,
+    25.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s774_009": {
+  "start": 26.005,
+  "end": 28.29,
+  "onsets": [],
+  "text": "So her brother draws eyes on her eyelids.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    26.104,
+    26.204
+   ],
+   [
+    "her",
+    26.229,
+    26.304
+   ],
+   [
+    "brother",
+    26.354,
+    26.579
+   ],
+   [
+    "draws",
+    26.629,
+    26.929
+   ],
+   [
+    "eyes",
+    27.004,
+    27.379
+   ],
+   [
+    "on",
+    27.404,
+    27.504
+   ],
+   [
+    "her",
+    27.529,
+    27.654
+   ],
+   [
+    "eyelids.",
+    27.704,
+    28.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

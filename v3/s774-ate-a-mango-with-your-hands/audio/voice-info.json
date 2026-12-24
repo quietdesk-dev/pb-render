@@ -1,0 +1,18 @@
+{
+ "stub": "s774-ate-a-mango-with-your-hands",
+ "mode": "plain",
+ "phonemes": 537,
+ "batches": [
+  [
+   241,
+   295
+  ]
+ ],
+ "take_s": 28.487,
+ "words": 100,
+ "words_per_s": 3.51,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.48,
+ "problems": []
+}
