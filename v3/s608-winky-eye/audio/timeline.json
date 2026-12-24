@@ -1,0 +1,622 @@
+{
+ "s608_001": {
+  "start": 0.0,
+  "end": 4.185,
+  "onsets": [],
+  "text": "This guy skipped sleep and ended up with too many prom dates. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.523
+   ],
+   [
+    "skipped",
+    0.598,
+    0.898
+   ],
+   [
+    "sleep",
+    0.973,
+    1.298
+   ],
+   [
+    "and",
+    1.348,
+    1.423
+   ],
+   [
+    "ended",
+    1.473,
+    1.698
+   ],
+   [
+    "up",
+    1.723,
+    1.873
+   ],
+   [
+    "with",
+    1.898,
+    2.0
+   ],
+   [
+    "too",
+    2.098,
+    2.198
+   ],
+   [
+    "many",
+    2.223,
+    2.373
+   ],
+   [
+    "prom",
+    2.423,
+    2.723
+   ],
+   [
+    "dates.",
+    2.773,
+    3.14
+   ],
+   [
+    "Here's",
+    3.373,
+    3.623
+   ],
+   [
+    "why.",
+    3.698,
+    4.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s608_002": {
+  "start": 4.185,
+  "end": 7.485,
+  "onsets": [],
+  "text": "He stays up all night, and in the morning he drinks three coffees.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.423,
+    4.498
+   ],
+   [
+    "stays",
+    4.548,
+    4.798
+   ],
+   [
+    "up",
+    4.873,
+    4.973
+   ],
+   [
+    "all",
+    5.023,
+    5.198
+   ],
+   [
+    "night,",
+    5.248,
+    5.448
+   ],
+   [
+    "and",
+    5.498,
+    5.573
+   ],
+   [
+    "in",
+    5.598,
+    5.673
+   ],
+   [
+    "the",
+    5.673,
+    5.723
+   ],
+   [
+    "morning",
+    5.773,
+    6.073
+   ],
+   [
+    "he",
+    6.098,
+    6.173
+   ],
+   [
+    "drinks",
+    6.223,
+    6.498
+   ],
+   [
+    "three",
+    6.573,
+    6.773
+   ],
+   [
+    "coffees.",
+    6.823,
+    7.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s608_003": {
+  "start": 7.485,
+  "end": 9.795,
+  "onsets": [],
+  "text": "Now his eyelid won't stop twitching.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    7.823,
+    8.098
+   ],
+   [
+    "his",
+    8.148,
+    8.273
+   ],
+   [
+    "eyelid",
+    8.373,
+    8.748
+   ],
+   [
+    "won't",
+    8.798,
+    8.998
+   ],
+   [
+    "stop",
+    9.048,
+    9.31
+   ],
+   [
+    "twitching.",
+    9.373,
+    9.795
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s608_004": {
+  "start": 9.795,
+  "end": 12.255,
+  "onsets": [],
+  "text": "It looks exactly like he's winking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    10.123,
+    10.198
+   ],
+   [
+    "looks",
+    10.248,
+    10.448
+   ],
+   [
+    "exactly",
+    10.498,
+    11.023
+   ],
+   [
+    "like",
+    11.073,
+    11.198
+   ],
+   [
+    "he's",
+    11.223,
+    11.373
+   ],
+   [
+    "winking.",
+    11.448,
+    11.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s608_005": {
+  "start": 12.255,
+  "end": 16.265,
+  "onsets": [],
+  "text": "He winks at the girl next to him, his math teacher, and the lunch lady.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    12.534,
+    12.609
+   ],
+   [
+    "winks",
+    12.659,
+    12.859
+   ],
+   [
+    "at",
+    12.884,
+    12.934
+   ],
+   [
+    "the",
+    12.959,
+    13.009
+   ],
+   [
+    "girl",
+    13.059,
+    13.284
+   ],
+   [
+    "next",
+    13.334,
+    13.559
+   ],
+   [
+    "to",
+    13.584,
+    13.634
+   ],
+   [
+    "him,",
+    13.684,
+    13.909
+   ],
+   [
+    "his",
+    13.984,
+    14.109
+   ],
+   [
+    "math",
+    14.184,
+    14.44
+   ],
+   [
+    "teacher,",
+    14.509,
+    14.909
+   ],
+   [
+    "and",
+    14.984,
+    15.059
+   ],
+   [
+    "the",
+    15.084,
+    15.134
+   ],
+   [
+    "lunch",
+    15.184,
+    15.434
+   ],
+   [
+    "lady.",
+    15.484,
+    15.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s608_006": {
+  "start": 16.265,
+  "end": 19.035,
+  "onsets": [],
+  "text": "By the last bell, five girls have asked him to prom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    16.309,
+    16.434
+   ],
+   [
+    "the",
+    16.459,
+    16.509
+   ],
+   [
+    "last",
+    16.559,
+    16.84
+   ],
+   [
+    "bell,",
+    16.909,
+    17.159
+   ],
+   [
+    "five",
+    17.259,
+    17.559
+   ],
+   [
+    "girls",
+    17.609,
+    17.884
+   ],
+   [
+    "have",
+    17.909,
+    18.009
+   ],
+   [
+    "asked",
+    18.084,
+    18.309
+   ],
+   [
+    "him",
+    18.334,
+    18.434
+   ],
+   [
+    "to",
+    18.484,
+    18.559
+   ],
+   [
+    "prom.",
+    18.609,
+    19.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s608_007": {
+  "start": 19.035,
+  "end": 22.035,
+  "onsets": [],
+  "text": "He tries to say no, but his eye says yes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.384,
+    19.459
+   ],
+   [
+    "tries",
+    19.509,
+    19.78
+   ],
+   [
+    "to",
+    19.834,
+    19.909
+   ],
+   [
+    "say",
+    19.984,
+    20.184
+   ],
+   [
+    "no,",
+    20.234,
+    20.509
+   ],
+   [
+    "but",
+    20.559,
+    20.659
+   ],
+   [
+    "his",
+    20.684,
+    20.809
+   ],
+   [
+    "eye",
+    20.884,
+    21.109
+   ],
+   [
+    "says",
+    21.184,
+    21.434
+   ],
+   [
+    "yes.",
+    21.484,
+    21.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s608_008": {
+  "start": 22.035,
+  "end": 23.745,
+  "onsets": [],
+  "text": "So he rents a very long car.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    22.134,
+    22.234
+   ],
+   [
+    "he",
+    22.259,
+    22.334
+   ],
+   [
+    "rents",
+    22.384,
+    22.584
+   ],
+   [
+    "a",
+    22.609,
+    22.634
+   ],
+   [
+    "very",
+    22.684,
+    22.909
+   ],
+   [
+    "long",
+    22.984,
+    23.259
+   ],
+   [
+    "car.",
+    23.334,
+    23.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s608_009": {
+  "start": 23.745,
+  "end": 27.81,
+  "onsets": [],
+  "text": "They all slow dance in one big circle, and he keeps winking at the DJ.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    24.059,
+    24.134
+   ],
+   [
+    "all",
+    24.184,
+    24.359
+   ],
+   [
+    "slow",
+    24.409,
+    24.634
+   ],
+   [
+    "dance",
+    24.709,
+    25.034
+   ],
+   [
+    "in",
+    25.084,
+    25.184
+   ],
+   [
+    "one",
+    25.234,
+    25.409
+   ],
+   [
+    "big",
+    25.459,
+    25.634
+   ],
+   [
+    "circle,",
+    25.709,
+    26.059
+   ],
+   [
+    "and",
+    26.109,
+    26.184
+   ],
+   [
+    "he",
+    26.209,
+    26.284
+   ],
+   [
+    "keeps",
+    26.334,
+    26.609
+   ],
+   [
+    "winking",
+    26.684,
+    26.984
+   ],
+   [
+    "at",
+    27.009,
+    27.059
+   ],
+   [
+    "the",
+    27.084,
+    27.134
+   ],
+   [
+    "DJ.",
+    27.184,
+    27.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
