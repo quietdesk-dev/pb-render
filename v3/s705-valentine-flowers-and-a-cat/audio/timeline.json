@@ -1,0 +1,662 @@
+{
+ "s705_001": {
+  "start": 0.0,
+  "end": 4.675,
+  "onsets": [],
+  "text": "This girl got flowers for Valentine's Day and rushed to the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "got",
+    0.501,
+    0.701
+   ],
+   [
+    "flowers",
+    0.776,
+    1.176
+   ],
+   [
+    "for",
+    1.226,
+    1.326
+   ],
+   [
+    "Valentine's",
+    1.376,
+    2.051
+   ],
+   [
+    "Day",
+    2.101,
+    2.351
+   ],
+   [
+    "and",
+    2.401,
+    2.476
+   ],
+   [
+    "rushed",
+    2.551,
+    2.801
+   ],
+   [
+    "to",
+    2.851,
+    2.901
+   ],
+   [
+    "the",
+    2.926,
+    2.976
+   ],
+   [
+    "hospital.",
+    3.026,
+    3.53
+   ],
+   [
+    "Here's",
+    3.901,
+    4.151
+   ],
+   [
+    "why.",
+    4.226,
+    4.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s705_002": {
+  "start": 4.675,
+  "end": 7.855,
+  "onsets": [],
+  "text": "They're white lilies, and her boyfriend is very proud of himself.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They're",
+    4.901,
+    5.051
+   ],
+   [
+    "white",
+    5.126,
+    5.351
+   ],
+   [
+    "lilies,",
+    5.426,
+    5.751
+   ],
+   [
+    "and",
+    5.801,
+    5.876
+   ],
+   [
+    "her",
+    5.901,
+    5.976
+   ],
+   [
+    "boyfriend",
+    6.051,
+    6.576
+   ],
+   [
+    "is",
+    6.601,
+    6.701
+   ],
+   [
+    "very",
+    6.751,
+    6.976
+   ],
+   [
+    "proud",
+    7.026,
+    7.276
+   ],
+   [
+    "of",
+    7.301,
+    7.351
+   ],
+   [
+    "himself.",
+    7.376,
+    7.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s705_003": {
+  "start": 7.855,
+  "end": 10.565,
+  "onsets": [],
+  "text": "She puts them on the table, and her cat sniffs them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    8.251,
+    8.326
+   ],
+   [
+    "puts",
+    8.376,
+    8.551
+   ],
+   [
+    "them",
+    8.576,
+    8.676
+   ],
+   [
+    "on",
+    8.726,
+    8.826
+   ],
+   [
+    "the",
+    8.826,
+    8.876
+   ],
+   [
+    "table,",
+    8.951,
+    9.326
+   ],
+   [
+    "and",
+    9.376,
+    9.451
+   ],
+   [
+    "her",
+    9.476,
+    9.576
+   ],
+   [
+    "cat",
+    9.651,
+    9.926
+   ],
+   [
+    "sniffs",
+    10.001,
+    10.326
+   ],
+   [
+    "them.",
+    10.376,
+    10.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s705_004": {
+  "start": 10.565,
+  "end": 13.485,
+  "onsets": [],
+  "text": "He gets yellow dust on his nose, and he licks it off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.951,
+    11.026
+   ],
+   [
+    "gets",
+    11.076,
+    11.301
+   ],
+   [
+    "yellow",
+    11.376,
+    11.651
+   ],
+   [
+    "dust",
+    11.726,
+    12.001
+   ],
+   [
+    "on",
+    12.026,
+    12.101
+   ],
+   [
+    "his",
+    12.126,
+    12.251
+   ],
+   [
+    "nose,",
+    12.301,
+    12.676
+   ],
+   [
+    "and",
+    12.726,
+    12.801
+   ],
+   [
+    "he",
+    12.826,
+    12.901
+   ],
+   [
+    "licks",
+    12.951,
+    13.126
+   ],
+   [
+    "it",
+    13.151,
+    13.201
+   ],
+   [
+    "off.",
+    13.251,
+    13.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s705_005": {
+  "start": 13.485,
+  "end": 18.275,
+  "onsets": [],
+  "text": "Lilies are poison to cats. Even that dust can shut their kidneys down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Lilies",
+    13.851,
+    14.151
+   ],
+   [
+    "are",
+    14.201,
+    14.301
+   ],
+   [
+    "poison",
+    14.376,
+    14.801
+   ],
+   [
+    "to",
+    14.851,
+    14.926
+   ],
+   [
+    "cats.",
+    14.976,
+    15.37
+   ],
+   [
+    "Even",
+    15.93,
+    16.205
+   ],
+   [
+    "that",
+    16.255,
+    16.43
+   ],
+   [
+    "dust",
+    16.505,
+    16.77
+   ],
+   [
+    "can",
+    16.83,
+    16.955
+   ],
+   [
+    "shut",
+    17.055,
+    17.19
+   ],
+   [
+    "their",
+    17.305,
+    17.42
+   ],
+   [
+    "kidneys",
+    17.48,
+    17.87
+   ],
+   [
+    "down.",
+    17.93,
+    18.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s705_006": {
+  "start": 18.275,
+  "end": 21.515,
+  "onsets": [],
+  "text": "She reads that on her phone, grabs the cat, and runs.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    18.63,
+    18.705
+   ],
+   [
+    "reads",
+    18.755,
+    19.03
+   ],
+   [
+    "that",
+    19.08,
+    19.23
+   ],
+   [
+    "on",
+    19.255,
+    19.355
+   ],
+   [
+    "her",
+    19.38,
+    19.48
+   ],
+   [
+    "phone,",
+    19.58,
+    19.955
+   ],
+   [
+    "grabs",
+    20.03,
+    20.405
+   ],
+   [
+    "the",
+    20.455,
+    20.505
+   ],
+   [
+    "cat,",
+    20.58,
+    20.805
+   ],
+   [
+    "and",
+    20.855,
+    20.93
+   ],
+   [
+    "runs.",
+    21.005,
+    21.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s705_007": {
+  "start": 21.515,
+  "end": 25.205,
+  "onsets": [],
+  "text": "The cat spends three days in the animal hospital on a drip.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.905,
+    21.955
+   ],
+   [
+    "cat",
+    22.03,
+    22.255
+   ],
+   [
+    "spends",
+    22.305,
+    22.58
+   ],
+   [
+    "three",
+    22.655,
+    22.88
+   ],
+   [
+    "days",
+    22.93,
+    23.23
+   ],
+   [
+    "in",
+    23.255,
+    23.355
+   ],
+   [
+    "the",
+    23.355,
+    23.405
+   ],
+   [
+    "animal",
+    23.53,
+    23.905
+   ],
+   [
+    "hospital",
+    23.955,
+    24.48
+   ],
+   [
+    "on",
+    24.53,
+    24.58
+   ],
+   [
+    "a",
+    24.58,
+    24.73
+   ],
+   [
+    "drip.",
+    24.73,
+    25.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s705_008": {
+  "start": 25.205,
+  "end": 28.445,
+  "onsets": [],
+  "text": "He's going to be fine. Her boyfriend can't stop crying.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    25.28,
+    25.405
+   ],
+   [
+    "going",
+    25.455,
+    25.63
+   ],
+   [
+    "to",
+    25.68,
+    25.705
+   ],
+   [
+    "be",
+    25.755,
+    25.855
+   ],
+   [
+    "fine.",
+    25.93,
+    26.31
+   ],
+   [
+    "Her",
+    26.655,
+    26.73
+   ],
+   [
+    "boyfriend",
+    26.78,
+    27.23
+   ],
+   [
+    "can't",
+    27.28,
+    27.505
+   ],
+   [
+    "stop",
+    27.555,
+    27.83
+   ],
+   [
+    "crying.",
+    27.88,
+    28.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s705_009": {
+  "start": 28.445,
+  "end": 31.92,
+  "onsets": [],
+  "text": "The next Valentine's Day, he brings her a bouquet of broccoli.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    28.755,
+    28.805
+   ],
+   [
+    "next",
+    28.855,
+    29.105
+   ],
+   [
+    "Valentine's",
+    29.155,
+    29.83
+   ],
+   [
+    "Day,",
+    29.88,
+    30.105
+   ],
+   [
+    "he",
+    30.155,
+    30.23
+   ],
+   [
+    "brings",
+    30.28,
+    30.53
+   ],
+   [
+    "her",
+    30.555,
+    30.655
+   ],
+   [
+    "a",
+    30.68,
+    30.705
+   ],
+   [
+    "bouquet",
+    30.755,
+    31.155
+   ],
+   [
+    "of",
+    31.205,
+    31.28
+   ],
+   [
+    "broccoli.",
+    31.33,
+    31.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
