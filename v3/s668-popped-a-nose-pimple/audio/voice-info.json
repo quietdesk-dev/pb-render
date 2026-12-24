@@ -1,0 +1,18 @@
+{
+ "stub": "s668-popped-a-nose-pimple",
+ "mode": "plain",
+ "phonemes": 543,
+ "batches": [
+  [
+   235,
+   307
+  ]
+ ],
+ "take_s": 29.66,
+ "words": 97,
+ "words_per_s": 3.27,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.345,
+ "problems": []
+}

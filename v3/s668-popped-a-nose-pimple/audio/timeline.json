@@ -1,0 +1,622 @@
+{
+ "s668_001": {
+  "start": 0.0,
+  "end": 3.565,
+  "onsets": [],
+  "text": "This girl popped a pimple and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.49
+   ],
+   [
+    "popped",
+    0.551,
+    0.801
+   ],
+   [
+    "a",
+    0.826,
+    0.851
+   ],
+   [
+    "pimple",
+    0.901,
+    1.301
+   ],
+   [
+    "and",
+    1.351,
+    1.426
+   ],
+   [
+    "almost",
+    1.476,
+    1.81
+   ],
+   [
+    "died.",
+    1.901,
+    2.28
+   ],
+   [
+    "Here's",
+    2.651,
+    2.901
+   ],
+   [
+    "why.",
+    2.976,
+    3.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s668_002": {
+  "start": 3.565,
+  "end": 6.205,
+  "onsets": [],
+  "text": "It's picture day, and it's right on the side of her nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.626,
+    3.76
+   ],
+   [
+    "picture",
+    3.826,
+    4.151
+   ],
+   [
+    "day,",
+    4.201,
+    4.426
+   ],
+   [
+    "and",
+    4.501,
+    4.576
+   ],
+   [
+    "it's",
+    4.601,
+    4.726
+   ],
+   [
+    "right",
+    4.801,
+    5.001
+   ],
+   [
+    "on",
+    5.051,
+    5.151
+   ],
+   [
+    "the",
+    5.151,
+    5.201
+   ],
+   [
+    "side",
+    5.276,
+    5.501
+   ],
+   [
+    "of",
+    5.526,
+    5.576
+   ],
+   [
+    "her",
+    5.601,
+    5.676
+   ],
+   [
+    "nose.",
+    5.726,
+    6.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s668_003": {
+  "start": 6.205,
+  "end": 9.145,
+  "onsets": [],
+  "text": "She squeezes it with dirty fingers, and it's gone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.626,
+    6.701
+   ],
+   [
+    "squeezes",
+    6.751,
+    7.226
+   ],
+   [
+    "it",
+    7.276,
+    7.376
+   ],
+   [
+    "with",
+    7.426,
+    7.551
+   ],
+   [
+    "dirty",
+    7.626,
+    7.901
+   ],
+   [
+    "fingers,",
+    7.976,
+    8.426
+   ],
+   [
+    "and",
+    8.476,
+    8.551
+   ],
+   [
+    "it's",
+    8.576,
+    8.68
+   ],
+   [
+    "gone.",
+    8.751,
+    9.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s668_004": {
+  "start": 9.145,
+  "end": 13.085,
+  "onsets": [],
+  "text": "Germs get in, and by the weekend, her cheek's hot and hard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Germs",
+    9.551,
+    9.901
+   ],
+   [
+    "get",
+    9.951,
+    10.076
+   ],
+   [
+    "in,",
+    10.126,
+    10.326
+   ],
+   [
+    "and",
+    10.376,
+    10.451
+   ],
+   [
+    "by",
+    10.476,
+    10.601
+   ],
+   [
+    "the",
+    10.626,
+    10.676
+   ],
+   [
+    "weekend,",
+    10.726,
+    11.176
+   ],
+   [
+    "her",
+    11.226,
+    11.326
+   ],
+   [
+    "cheek's",
+    11.401,
+    11.701
+   ],
+   [
+    "hot",
+    11.776,
+    12.051
+   ],
+   [
+    "and",
+    12.101,
+    12.176
+   ],
+   [
+    "hard.",
+    12.251,
+    12.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s668_005": {
+  "start": 13.085,
+  "end": 17.905,
+  "onsets": [],
+  "text": "Veins near your nose lead back toward your brain, and in rare cases, germs do, too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Veins",
+    13.377,
+    13.752
+   ],
+   [
+    "near",
+    13.802,
+    13.977
+   ],
+   [
+    "your",
+    14.027,
+    14.152
+   ],
+   [
+    "nose",
+    14.202,
+    14.502
+   ],
+   [
+    "lead",
+    14.552,
+    14.752
+   ],
+   [
+    "back",
+    14.802,
+    14.97
+   ],
+   [
+    "toward",
+    15.077,
+    15.302
+   ],
+   [
+    "your",
+    15.327,
+    15.427
+   ],
+   [
+    "brain,",
+    15.477,
+    15.852
+   ],
+   [
+    "and",
+    15.902,
+    15.977
+   ],
+   [
+    "in",
+    16.002,
+    16.102
+   ],
+   [
+    "rare",
+    16.152,
+    16.31
+   ],
+   [
+    "cases,",
+    16.377,
+    16.827
+   ],
+   [
+    "germs",
+    16.902,
+    17.27
+   ],
+   [
+    "do,",
+    17.327,
+    17.5
+   ],
+   [
+    "too.",
+    17.602,
+    17.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s668_006": {
+  "start": 17.905,
+  "end": 21.225,
+  "onsets": [],
+  "text": "Her eye swells shut, and her mom drives very fast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    18.327,
+    18.45
+   ],
+   [
+    "eye",
+    18.527,
+    18.752
+   ],
+   [
+    "swells",
+    18.827,
+    19.127
+   ],
+   [
+    "shut,",
+    19.227,
+    19.41
+   ],
+   [
+    "and",
+    19.502,
+    19.577
+   ],
+   [
+    "her",
+    19.602,
+    19.677
+   ],
+   [
+    "mom",
+    19.727,
+    20.052
+   ],
+   [
+    "drives",
+    20.102,
+    20.477
+   ],
+   [
+    "very",
+    20.527,
+    20.752
+   ],
+   [
+    "fast.",
+    20.827,
+    21.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s668_007": {
+  "start": 21.225,
+  "end": 24.085,
+  "onsets": [],
+  "text": "The doctor puts strong medicine right in her arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.602,
+    21.652
+   ],
+   [
+    "doctor",
+    21.702,
+    22.0
+   ],
+   [
+    "puts",
+    22.052,
+    22.227
+   ],
+   [
+    "strong",
+    22.277,
+    22.652
+   ],
+   [
+    "medicine",
+    22.702,
+    23.127
+   ],
+   [
+    "right",
+    23.202,
+    23.402
+   ],
+   [
+    "in",
+    23.427,
+    23.477
+   ],
+   [
+    "her",
+    23.502,
+    23.627
+   ],
+   [
+    "arm.",
+    23.677,
+    23.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s668_008": {
+  "start": 24.085,
+  "end": 26.365,
+  "onsets": [],
+  "text": "A week later, she can open both eyes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    24.352,
+    24.402
+   ],
+   [
+    "week",
+    24.452,
+    24.652
+   ],
+   [
+    "later,",
+    24.702,
+    24.977
+   ],
+   [
+    "she",
+    25.052,
+    25.127
+   ],
+   [
+    "can",
+    25.152,
+    25.227
+   ],
+   [
+    "open",
+    25.277,
+    25.527
+   ],
+   [
+    "both",
+    25.577,
+    25.827
+   ],
+   [
+    "eyes.",
+    25.877,
+    26.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s668_009": {
+  "start": 26.365,
+  "end": 29.52,
+  "onsets": [],
+  "text": "When she gets home, there's a padlock on the bathroom mirror.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    26.652,
+    26.752
+   ],
+   [
+    "she",
+    26.802,
+    26.877
+   ],
+   [
+    "gets",
+    26.927,
+    27.127
+   ],
+   [
+    "home,",
+    27.177,
+    27.502
+   ],
+   [
+    "there's",
+    27.577,
+    27.727
+   ],
+   [
+    "a",
+    27.727,
+    27.852
+   ],
+   [
+    "padlock",
+    27.852,
+    28.402
+   ],
+   [
+    "on",
+    28.452,
+    28.527
+   ],
+   [
+    "the",
+    28.527,
+    28.577
+   ],
+   [
+    "bathroom",
+    28.627,
+    29.077
+   ],
+   [
+    "mirror.",
+    29.127,
+    29.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
