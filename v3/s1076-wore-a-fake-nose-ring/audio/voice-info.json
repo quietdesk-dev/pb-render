@@ -1,0 +1,18 @@
+{
+ "stub": "s1076-wore-a-fake-nose-ring",
+ "mode": "plain",
+ "phonemes": 582,
+ "batches": [
+  [
+   265,
+   316
+  ]
+ ],
+ "take_s": 29.788,
+ "words": 107,
+ "words_per_s": 3.59,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.48,
+ "problems": []
+}

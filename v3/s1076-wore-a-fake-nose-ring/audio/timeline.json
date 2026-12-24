@@ -1,0 +1,672 @@
+{
+ "s1076_001": {
+  "start": 0.0,
+  "end": 3.975,
+  "onsets": [],
+  "text": "This guy tried on a fake nose ring and needed a doctor. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "tried",
+    0.576,
+    0.826
+   ],
+   [
+    "on",
+    0.851,
+    0.926
+   ],
+   [
+    "a",
+    0.951,
+    1.001
+   ],
+   [
+    "fake",
+    1.101,
+    1.326
+   ],
+   [
+    "nose",
+    1.376,
+    1.676
+   ],
+   [
+    "ring",
+    1.751,
+    2.001
+   ],
+   [
+    "and",
+    2.051,
+    2.126
+   ],
+   [
+    "needed",
+    2.176,
+    2.376
+   ],
+   [
+    "a",
+    2.401,
+    2.426
+   ],
+   [
+    "doctor.",
+    2.476,
+    2.9
+   ],
+   [
+    "Here's",
+    3.276,
+    3.526
+   ],
+   [
+    "why.",
+    3.601,
+    3.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1076_002": {
+  "start": 3.975,
+  "end": 7.195,
+  "onsets": [],
+  "text": "It's two little magnets, one on each side, and it looks real.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.276,
+    4.42
+   ],
+   [
+    "two",
+    4.501,
+    4.601
+   ],
+   [
+    "little",
+    4.626,
+    4.801
+   ],
+   [
+    "magnets,",
+    4.851,
+    5.376
+   ],
+   [
+    "one",
+    5.451,
+    5.601
+   ],
+   [
+    "on",
+    5.626,
+    5.701
+   ],
+   [
+    "each",
+    5.726,
+    5.926
+   ],
+   [
+    "side,",
+    6.001,
+    6.326
+   ],
+   [
+    "and",
+    6.376,
+    6.451
+   ],
+   [
+    "it",
+    6.476,
+    6.526
+   ],
+   [
+    "looks",
+    6.576,
+    6.776
+   ],
+   [
+    "real.",
+    6.851,
+    7.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1076_003": {
+  "start": 7.195,
+  "end": 11.105,
+  "onsets": [],
+  "text": "He wants to scare his mom at dinner, so he breathes in, very proud.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.601,
+    7.676
+   ],
+   [
+    "wants",
+    7.726,
+    7.901
+   ],
+   [
+    "to",
+    7.951,
+    8.001
+   ],
+   [
+    "scare",
+    8.051,
+    8.301
+   ],
+   [
+    "his",
+    8.326,
+    8.451
+   ],
+   [
+    "mom",
+    8.526,
+    8.801
+   ],
+   [
+    "at",
+    8.826,
+    8.876
+   ],
+   [
+    "dinner,",
+    8.926,
+    9.201
+   ],
+   [
+    "so",
+    9.276,
+    9.376
+   ],
+   [
+    "he",
+    9.401,
+    9.476
+   ],
+   [
+    "breathes",
+    9.526,
+    9.851
+   ],
+   [
+    "in,",
+    9.901,
+    10.101
+   ],
+   [
+    "very",
+    10.176,
+    10.401
+   ],
+   [
+    "proud.",
+    10.476,
+    10.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1076_004": {
+  "start": 11.105,
+  "end": 13.705,
+  "onsets": [],
+  "text": "Both magnets go up and find each other.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Both",
+    11.401,
+    11.651
+   ],
+   [
+    "magnets",
+    11.701,
+    12.12
+   ],
+   [
+    "go",
+    12.176,
+    12.301
+   ],
+   [
+    "up",
+    12.326,
+    12.451
+   ],
+   [
+    "and",
+    12.476,
+    12.551
+   ],
+   [
+    "find",
+    12.601,
+    12.851
+   ],
+   [
+    "each",
+    12.876,
+    13.026
+   ],
+   [
+    "other.",
+    13.051,
+    13.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1076_005": {
+  "start": 13.705,
+  "end": 16.625,
+  "onsets": [],
+  "text": "Now they won't let go, and his nose turns purple.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    13.992,
+    14.217
+   ],
+   [
+    "they",
+    14.267,
+    14.342
+   ],
+   [
+    "won't",
+    14.392,
+    14.567
+   ],
+   [
+    "let",
+    14.617,
+    14.792
+   ],
+   [
+    "go,",
+    14.842,
+    15.142
+   ],
+   [
+    "and",
+    15.217,
+    15.292
+   ],
+   [
+    "his",
+    15.317,
+    15.442
+   ],
+   [
+    "nose",
+    15.517,
+    15.84
+   ],
+   [
+    "turns",
+    15.892,
+    16.18
+   ],
+   [
+    "purple.",
+    16.242,
+    16.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1076_006": {
+  "start": 16.625,
+  "end": 19.625,
+  "onsets": [],
+  "text": "He goes in with tweezers, and the tweezers stick too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.992,
+    17.067
+   ],
+   [
+    "goes",
+    17.117,
+    17.367
+   ],
+   [
+    "in",
+    17.417,
+    17.492
+   ],
+   [
+    "with",
+    17.517,
+    17.63
+   ],
+   [
+    "tweezers,",
+    17.717,
+    18.242
+   ],
+   [
+    "and",
+    18.292,
+    18.367
+   ],
+   [
+    "the",
+    18.392,
+    18.442
+   ],
+   [
+    "tweezers",
+    18.492,
+    18.917
+   ],
+   [
+    "stick",
+    18.967,
+    19.12
+   ],
+   [
+    "too.",
+    19.267,
+    19.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1076_007": {
+  "start": 19.625,
+  "end": 23.185,
+  "onsets": [],
+  "text": "On the bus to the hospital, he picks up a paper clip and two dimes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    19.992,
+    20.092
+   ],
+   [
+    "the",
+    20.092,
+    20.142
+   ],
+   [
+    "bus",
+    20.192,
+    20.367
+   ],
+   [
+    "to",
+    20.417,
+    20.442
+   ],
+   [
+    "the",
+    20.492,
+    20.542
+   ],
+   [
+    "hospital,",
+    20.592,
+    21.092
+   ],
+   [
+    "he",
+    21.142,
+    21.217
+   ],
+   [
+    "picks",
+    21.267,
+    21.442
+   ],
+   [
+    "up",
+    21.517,
+    21.592
+   ],
+   [
+    "a",
+    21.592,
+    21.692
+   ],
+   [
+    "paper",
+    21.692,
+    21.99
+   ],
+   [
+    "clip",
+    22.042,
+    22.267
+   ],
+   [
+    "and",
+    22.317,
+    22.392
+   ],
+   [
+    "two",
+    22.467,
+    22.642
+   ],
+   [
+    "dimes.",
+    22.692,
+    23.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1076_008": {
+  "start": 23.185,
+  "end": 26.125,
+  "onsets": [],
+  "text": "It takes two doctors, and one of them loses a pen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    23.517,
+    23.592
+   ],
+   [
+    "takes",
+    23.642,
+    23.89
+   ],
+   [
+    "two",
+    23.967,
+    24.142
+   ],
+   [
+    "doctors,",
+    24.192,
+    24.717
+   ],
+   [
+    "and",
+    24.792,
+    24.867
+   ],
+   [
+    "one",
+    24.917,
+    25.017
+   ],
+   [
+    "of",
+    25.042,
+    25.092
+   ],
+   [
+    "them",
+    25.117,
+    25.267
+   ],
+   [
+    "loses",
+    25.317,
+    25.592
+   ],
+   [
+    "a",
+    25.617,
+    25.642
+   ],
+   [
+    "pen.",
+    25.717,
+    26.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1076_009": {
+  "start": 26.125,
+  "end": 29.788,
+  "onsets": [],
+  "text": "Now the magnets hold up a pizza menu, and nobody will touch it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    26.542,
+    26.792
+   ],
+   [
+    "the",
+    26.842,
+    26.892
+   ],
+   [
+    "magnets",
+    26.942,
+    27.367
+   ],
+   [
+    "hold",
+    27.417,
+    27.642
+   ],
+   [
+    "up",
+    27.667,
+    27.767
+   ],
+   [
+    "a",
+    27.792,
+    27.817
+   ],
+   [
+    "pizza",
+    27.867,
+    28.192
+   ],
+   [
+    "menu,",
+    28.242,
+    28.567
+   ],
+   [
+    "and",
+    28.642,
+    28.717
+   ],
+   [
+    "nobody",
+    28.767,
+    29.192
+   ],
+   [
+    "will",
+    29.242,
+    29.342
+   ],
+   [
+    "touch",
+    29.392,
+    29.642
+   ],
+   [
+    "it.",
+    29.692,
+    29.788
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
