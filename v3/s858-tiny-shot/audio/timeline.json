@@ -1,0 +1,652 @@
+{
+ "s858_001": {
+  "start": 0.0,
+  "end": 4.255,
+  "onsets": [],
+  "text": "This girl got a tiny shot and wrecked the doctor's office. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "got",
+    0.551,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.726
+   ],
+   [
+    "tiny",
+    0.801,
+    1.126
+   ],
+   [
+    "shot",
+    1.226,
+    1.501
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "wrecked",
+    1.676,
+    1.876
+   ],
+   [
+    "the",
+    1.901,
+    1.951
+   ],
+   [
+    "doctor's",
+    2.001,
+    2.451
+   ],
+   [
+    "office.",
+    2.501,
+    2.98
+   ],
+   [
+    "Here's",
+    3.301,
+    3.526
+   ],
+   [
+    "what",
+    3.576,
+    3.701
+   ],
+   [
+    "happened.",
+    3.751,
+    4.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s858_002": {
+  "start": 4.255,
+  "end": 7.745,
+  "onsets": [],
+  "text": "She says needles don't bother her, and she says it four times.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.576,
+    4.651
+   ],
+   [
+    "says",
+    4.701,
+    4.901
+   ],
+   [
+    "needles",
+    4.976,
+    5.32
+   ],
+   [
+    "don't",
+    5.376,
+    5.526
+   ],
+   [
+    "bother",
+    5.576,
+    5.926
+   ],
+   [
+    "her,",
+    5.976,
+    6.076
+   ],
+   [
+    "and",
+    6.126,
+    6.201
+   ],
+   [
+    "she",
+    6.251,
+    6.326
+   ],
+   [
+    "says",
+    6.401,
+    6.576
+   ],
+   [
+    "it",
+    6.626,
+    6.726
+   ],
+   [
+    "four",
+    6.801,
+    7.001
+   ],
+   [
+    "times.",
+    7.051,
+    7.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s858_003": {
+  "start": 7.745,
+  "end": 8.915,
+  "onsets": [],
+  "text": "Then she looks at the needle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.776,
+    7.901
+   ],
+   [
+    "she",
+    7.951,
+    8.026
+   ],
+   [
+    "looks",
+    8.076,
+    8.301
+   ],
+   [
+    "at",
+    8.326,
+    8.376
+   ],
+   [
+    "the",
+    8.401,
+    8.451
+   ],
+   [
+    "needle.",
+    8.501,
+    8.81
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s858_004": {
+  "start": 8.915,
+  "end": 12.785,
+  "onsets": [],
+  "text": "Some people see one, and their heart slows down, and the lights go out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Some",
+    9.276,
+    9.451
+   ],
+   [
+    "people",
+    9.501,
+    9.801
+   ],
+   [
+    "see",
+    9.876,
+    10.076
+   ],
+   [
+    "one,",
+    10.126,
+    10.376
+   ],
+   [
+    "and",
+    10.451,
+    10.526
+   ],
+   [
+    "their",
+    10.551,
+    10.676
+   ],
+   [
+    "heart",
+    10.726,
+    10.976
+   ],
+   [
+    "slows",
+    11.051,
+    11.426
+   ],
+   [
+    "down,",
+    11.476,
+    11.801
+   ],
+   [
+    "and",
+    11.851,
+    11.926
+   ],
+   [
+    "the",
+    11.951,
+    12.001
+   ],
+   [
+    "lights",
+    12.051,
+    12.32
+   ],
+   [
+    "go",
+    12.376,
+    12.526
+   ],
+   [
+    "out.",
+    12.576,
+    12.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s858_005": {
+  "start": 12.785,
+  "end": 15.645,
+  "onsets": [],
+  "text": "She falls to the left and grabs the curtain.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    13.226,
+    13.301
+   ],
+   [
+    "falls",
+    13.376,
+    13.651
+   ],
+   [
+    "to",
+    13.701,
+    13.751
+   ],
+   [
+    "the",
+    13.776,
+    13.851
+   ],
+   [
+    "left",
+    13.901,
+    14.201
+   ],
+   [
+    "and",
+    14.251,
+    14.326
+   ],
+   [
+    "grabs",
+    14.376,
+    14.726
+   ],
+   [
+    "the",
+    14.776,
+    14.826
+   ],
+   [
+    "curtain.",
+    14.876,
+    15.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s858_006": {
+  "start": 15.645,
+  "end": 19.325,
+  "onsets": [],
+  "text": "The curtain takes the shelf with it, and it's raining cotton balls.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.909,
+    15.984
+   ],
+   [
+    "curtain",
+    16.034,
+    16.384
+   ],
+   [
+    "takes",
+    16.434,
+    16.709
+   ],
+   [
+    "the",
+    16.759,
+    16.809
+   ],
+   [
+    "shelf",
+    16.884,
+    17.134
+   ],
+   [
+    "with",
+    17.184,
+    17.334
+   ],
+   [
+    "it,",
+    17.384,
+    17.459
+   ],
+   [
+    "and",
+    17.534,
+    17.609
+   ],
+   [
+    "it's",
+    17.634,
+    17.759
+   ],
+   [
+    "raining",
+    17.834,
+    18.209
+   ],
+   [
+    "cotton",
+    18.284,
+    18.634
+   ],
+   [
+    "balls.",
+    18.709,
+    19.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s858_007": {
+  "start": 19.325,
+  "end": 22.675,
+  "onsets": [],
+  "text": "She grabs the skeleton, and they go around the room twice.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    19.684,
+    19.759
+   ],
+   [
+    "grabs",
+    19.809,
+    20.209
+   ],
+   [
+    "the",
+    20.259,
+    20.309
+   ],
+   [
+    "skeleton,",
+    20.384,
+    20.909
+   ],
+   [
+    "and",
+    20.959,
+    21.034
+   ],
+   [
+    "they",
+    21.059,
+    21.159
+   ],
+   [
+    "go",
+    21.209,
+    21.384
+   ],
+   [
+    "around",
+    21.434,
+    21.684
+   ],
+   [
+    "the",
+    21.709,
+    21.759
+   ],
+   [
+    "room",
+    21.809,
+    22.009
+   ],
+   [
+    "twice.",
+    22.084,
+    22.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s858_008": {
+  "start": 22.675,
+  "end": 26.095,
+  "onsets": [],
+  "text": "She wakes up, and her mom's fanning her with a leg bone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    23.034,
+    23.109
+   ],
+   [
+    "wakes",
+    23.159,
+    23.409
+   ],
+   [
+    "up,",
+    23.459,
+    23.659
+   ],
+   [
+    "and",
+    23.709,
+    23.784
+   ],
+   [
+    "her",
+    23.809,
+    23.884
+   ],
+   [
+    "mom's",
+    23.959,
+    24.359
+   ],
+   [
+    "fanning",
+    24.434,
+    24.759
+   ],
+   [
+    "her",
+    24.784,
+    24.909
+   ],
+   [
+    "with",
+    24.959,
+    25.059
+   ],
+   [
+    "a",
+    25.084,
+    25.134
+   ],
+   [
+    "leg",
+    25.184,
+    25.359
+   ],
+   [
+    "bone.",
+    25.409,
+    25.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s858_009": {
+  "start": 26.095,
+  "end": 29.11,
+  "onsets": [],
+  "text": "Then it's her brother's turn, and he doesn't put down his ice cream.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    26.134,
+    26.284
+   ],
+   [
+    "it's",
+    26.309,
+    26.384
+   ],
+   [
+    "her",
+    26.409,
+    26.484
+   ],
+   [
+    "brother's",
+    26.534,
+    26.909
+   ],
+   [
+    "turn,",
+    26.984,
+    27.359
+   ],
+   [
+    "and",
+    27.409,
+    27.484
+   ],
+   [
+    "he",
+    27.509,
+    27.584
+   ],
+   [
+    "doesn't",
+    27.634,
+    27.884
+   ],
+   [
+    "put",
+    27.934,
+    28.04
+   ],
+   [
+    "down",
+    28.109,
+    28.284
+   ],
+   [
+    "his",
+    28.309,
+    28.434
+   ],
+   [
+    "ice",
+    28.484,
+    28.684
+   ],
+   [
+    "cream.",
+    28.734,
+    28.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
