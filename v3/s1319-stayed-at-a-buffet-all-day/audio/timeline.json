@@ -1,0 +1,652 @@
+{
+ "s1319_001": {
+  "start": 0.0,
+  "end": 3.575,
+  "onsets": [],
+  "text": "This guy stayed at a buffet and left in an ambulance. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "stayed",
+    0.526,
+    0.776
+   ],
+   [
+    "at",
+    0.801,
+    0.826
+   ],
+   [
+    "a",
+    0.826,
+    0.951
+   ],
+   [
+    "buffet",
+    0.951,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "left",
+    1.551,
+    1.801
+   ],
+   [
+    "in",
+    1.826,
+    1.876
+   ],
+   [
+    "an",
+    1.926,
+    1.951
+   ],
+   [
+    "ambulance.",
+    2.001,
+    2.6
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1319_002": {
+  "start": 3.575,
+  "end": 6.565,
+  "onsets": [],
+  "text": "It's all you can eat till closing, so he brings a pillow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.851,
+    3.951
+   ],
+   [
+    "all",
+    4.001,
+    4.151
+   ],
+   [
+    "you",
+    4.201,
+    4.276
+   ],
+   [
+    "can",
+    4.326,
+    4.426
+   ],
+   [
+    "eat",
+    4.476,
+    4.651
+   ],
+   [
+    "till",
+    4.701,
+    4.84
+   ],
+   [
+    "closing,",
+    4.926,
+    5.376
+   ],
+   [
+    "so",
+    5.451,
+    5.551
+   ],
+   [
+    "he",
+    5.576,
+    5.651
+   ],
+   [
+    "brings",
+    5.701,
+    5.951
+   ],
+   [
+    "a",
+    5.976,
+    6.001
+   ],
+   [
+    "pillow.",
+    6.076,
+    6.48
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1319_003": {
+  "start": 6.565,
+  "end": 10.095,
+  "onsets": [],
+  "text": "By noon, he's had breakfast twice and lunch three times.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    6.951,
+    7.101
+   ],
+   [
+    "noon,",
+    7.176,
+    7.526
+   ],
+   [
+    "he's",
+    7.601,
+    7.751
+   ],
+   [
+    "had",
+    7.751,
+    7.926
+   ],
+   [
+    "breakfast",
+    7.976,
+    8.38
+   ],
+   [
+    "twice",
+    8.476,
+    8.876
+   ],
+   [
+    "and",
+    8.926,
+    9.001
+   ],
+   [
+    "lunch",
+    9.051,
+    9.301
+   ],
+   [
+    "three",
+    9.376,
+    9.551
+   ],
+   [
+    "times.",
+    9.601,
+    10.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1319_004": {
+  "start": 10.095,
+  "end": 13.255,
+  "onsets": [],
+  "text": "A stomach stretches as you eat, but there's a limit.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    10.451,
+    10.501
+   ],
+   [
+    "stomach",
+    10.576,
+    10.901
+   ],
+   [
+    "stretches",
+    10.951,
+    11.401
+   ],
+   [
+    "as",
+    11.476,
+    11.551
+   ],
+   [
+    "you",
+    11.601,
+    11.701
+   ],
+   [
+    "eat,",
+    11.776,
+    11.94
+   ],
+   [
+    "but",
+    12.026,
+    12.126
+   ],
+   [
+    "there's",
+    12.176,
+    12.351
+   ],
+   [
+    "a",
+    12.401,
+    12.451
+   ],
+   [
+    "limit.",
+    12.526,
+    12.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1319_005": {
+  "start": 13.255,
+  "end": 16.535,
+  "onsets": [],
+  "text": "The cook comes out to see who's doing this, and he cries.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.516,
+    13.591
+   ],
+   [
+    "cook",
+    13.666,
+    13.81
+   ],
+   [
+    "comes",
+    13.916,
+    14.116
+   ],
+   [
+    "out",
+    14.141,
+    14.29
+   ],
+   [
+    "to",
+    14.366,
+    14.441
+   ],
+   [
+    "see",
+    14.491,
+    14.616
+   ],
+   [
+    "who's",
+    14.666,
+    14.916
+   ],
+   [
+    "doing",
+    14.991,
+    15.291
+   ],
+   [
+    "this,",
+    15.341,
+    15.516
+   ],
+   [
+    "and",
+    15.566,
+    15.641
+   ],
+   [
+    "he",
+    15.666,
+    15.741
+   ],
+   [
+    "cries.",
+    15.791,
+    16.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1319_006": {
+  "start": 16.535,
+  "end": 18.175,
+  "onsets": [],
+  "text": "Then he has one more shrimp.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    16.691,
+    16.866
+   ],
+   [
+    "he",
+    16.916,
+    16.991
+   ],
+   [
+    "has",
+    17.016,
+    17.166
+   ],
+   [
+    "one",
+    17.241,
+    17.416
+   ],
+   [
+    "more",
+    17.466,
+    17.641
+   ],
+   [
+    "shrimp.",
+    17.741,
+    18.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1319_007": {
+  "start": 18.175,
+  "end": 21.315,
+  "onsets": [],
+  "text": "Now his stomach's so big that he can't take a full breath.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    18.466,
+    18.741
+   ],
+   [
+    "his",
+    18.791,
+    18.891
+   ],
+   [
+    "stomach's",
+    18.941,
+    19.291
+   ],
+   [
+    "so",
+    19.366,
+    19.541
+   ],
+   [
+    "big",
+    19.616,
+    19.866
+   ],
+   [
+    "that",
+    19.916,
+    19.991
+   ],
+   [
+    "he",
+    20.016,
+    20.091
+   ],
+   [
+    "can't",
+    20.141,
+    20.35
+   ],
+   [
+    "take",
+    20.416,
+    20.616
+   ],
+   [
+    "a",
+    20.641,
+    20.666
+   ],
+   [
+    "full",
+    20.716,
+    20.891
+   ],
+   [
+    "breath.",
+    20.941,
+    21.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1319_008": {
+  "start": 21.315,
+  "end": 24.705,
+  "onsets": [],
+  "text": "At the hospital, they put a tube down his nose and let some out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    21.641,
+    21.716
+   ],
+   [
+    "the",
+    21.741,
+    21.791
+   ],
+   [
+    "hospital,",
+    21.841,
+    22.341
+   ],
+   [
+    "they",
+    22.391,
+    22.466
+   ],
+   [
+    "put",
+    22.516,
+    22.616
+   ],
+   [
+    "a",
+    22.641,
+    22.691
+   ],
+   [
+    "tube",
+    22.766,
+    23.041
+   ],
+   [
+    "down",
+    23.091,
+    23.266
+   ],
+   [
+    "his",
+    23.291,
+    23.416
+   ],
+   [
+    "nose",
+    23.491,
+    23.866
+   ],
+   [
+    "and",
+    23.916,
+    23.991
+   ],
+   [
+    "let",
+    24.041,
+    24.216
+   ],
+   [
+    "some",
+    24.266,
+    24.416
+   ],
+   [
+    "out.",
+    24.466,
+    24.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1319_009": {
+  "start": 24.705,
+  "end": 28.81,
+  "onsets": [],
+  "text": "The next time he walks up, the buffet turns off its lights and hides.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.166,
+    25.216
+   ],
+   [
+    "next",
+    25.266,
+    25.491
+   ],
+   [
+    "time",
+    25.541,
+    25.741
+   ],
+   [
+    "he",
+    25.766,
+    25.841
+   ],
+   [
+    "walks",
+    25.891,
+    26.141
+   ],
+   [
+    "up,",
+    26.191,
+    26.31
+   ],
+   [
+    "the",
+    26.466,
+    26.516
+   ],
+   [
+    "buffet",
+    26.566,
+    26.916
+   ],
+   [
+    "turns",
+    26.966,
+    27.241
+   ],
+   [
+    "off",
+    27.291,
+    27.441
+   ],
+   [
+    "its",
+    27.466,
+    27.616
+   ],
+   [
+    "lights",
+    27.691,
+    27.991
+   ],
+   [
+    "and",
+    28.041,
+    28.116
+   ],
+   [
+    "hides.",
+    28.191,
+    28.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
