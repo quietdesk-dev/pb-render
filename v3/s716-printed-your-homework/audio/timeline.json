@@ -1,0 +1,642 @@
+{
+ "s716_001": {
+  "start": 0.0,
+  "end": 3.645,
+  "onsets": [],
+  "text": "This guy printed his homework and trapped the whole school. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.223
+   ],
+   [
+    "guy",
+    0.273,
+    0.523
+   ],
+   [
+    "printed",
+    0.573,
+    0.873
+   ],
+   [
+    "his",
+    0.898,
+    1.023
+   ],
+   [
+    "homework",
+    1.073,
+    1.523
+   ],
+   [
+    "and",
+    1.548,
+    1.623
+   ],
+   [
+    "trapped",
+    1.698,
+    1.973
+   ],
+   [
+    "the",
+    1.998,
+    2.048
+   ],
+   [
+    "whole",
+    2.098,
+    2.323
+   ],
+   [
+    "school.",
+    2.398,
+    2.78
+   ],
+   [
+    "Here's",
+    2.998,
+    3.223
+   ],
+   [
+    "why.",
+    3.298,
+    3.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s716_002": {
+  "start": 3.645,
+  "end": 7.445,
+  "onsets": [],
+  "text": "He wants page nine hundred, so he types it in the box for copies.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.973,
+    4.048
+   ],
+   [
+    "wants",
+    4.098,
+    4.34
+   ],
+   [
+    "page",
+    4.398,
+    4.748
+   ],
+   [
+    "nine",
+    4.823,
+    5.048
+   ],
+   [
+    "hundred,",
+    5.098,
+    5.448
+   ],
+   [
+    "so",
+    5.498,
+    5.598
+   ],
+   [
+    "he",
+    5.623,
+    5.698
+   ],
+   [
+    "types",
+    5.773,
+    6.073
+   ],
+   [
+    "it",
+    6.123,
+    6.148
+   ],
+   [
+    "in",
+    6.198,
+    6.298
+   ],
+   [
+    "the",
+    6.298,
+    6.348
+   ],
+   [
+    "box",
+    6.398,
+    6.723
+   ],
+   [
+    "for",
+    6.773,
+    6.873
+   ],
+   [
+    "copies.",
+    6.923,
+    7.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s716_003": {
+  "start": 7.445,
+  "end": 10.185,
+  "onsets": [],
+  "text": "Then he hits it again, because nothing's coming out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    7.823,
+    7.923
+   ],
+   [
+    "he",
+    7.948,
+    8.023
+   ],
+   [
+    "hits",
+    8.073,
+    8.248
+   ],
+   [
+    "it",
+    8.273,
+    8.323
+   ],
+   [
+    "again,",
+    8.373,
+    8.698
+   ],
+   [
+    "because",
+    8.773,
+    8.998
+   ],
+   [
+    "nothing's",
+    9.073,
+    9.448
+   ],
+   [
+    "coming",
+    9.498,
+    9.773
+   ],
+   [
+    "out.",
+    9.823,
+    10.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s716_004": {
+  "start": 10.185,
+  "end": 11.595,
+  "onsets": [],
+  "text": "The printer wakes up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.423,
+    10.473
+   ],
+   [
+    "printer",
+    10.523,
+    10.798
+   ],
+   [
+    "wakes",
+    10.848,
+    11.073
+   ],
+   [
+    "up.",
+    11.123,
+    11.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s716_005": {
+  "start": 11.595,
+  "end": 14.815,
+  "onsets": [],
+  "text": "It doesn't stop, so he sits on it, and it prints under him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    11.773,
+    11.823
+   ],
+   [
+    "doesn't",
+    11.848,
+    12.098
+   ],
+   [
+    "stop,",
+    12.173,
+    12.548
+   ],
+   [
+    "so",
+    12.623,
+    12.723
+   ],
+   [
+    "he",
+    12.748,
+    12.823
+   ],
+   [
+    "sits",
+    12.898,
+    13.148
+   ],
+   [
+    "on",
+    13.198,
+    13.348
+   ],
+   [
+    "it,",
+    13.398,
+    13.473
+   ],
+   [
+    "and",
+    13.523,
+    13.598
+   ],
+   [
+    "it",
+    13.623,
+    13.673
+   ],
+   [
+    "prints",
+    13.723,
+    13.948
+   ],
+   [
+    "under",
+    13.973,
+    14.198
+   ],
+   [
+    "him.",
+    14.248,
+    14.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s716_006": {
+  "start": 14.815,
+  "end": 19.005,
+  "onsets": [],
+  "text": "Paper fills the library, goes down the hall, and piles up on every door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Paper",
+    15.094,
+    15.369
+   ],
+   [
+    "fills",
+    15.444,
+    15.694
+   ],
+   [
+    "the",
+    15.744,
+    15.819
+   ],
+   [
+    "library,",
+    15.869,
+    16.469
+   ],
+   [
+    "goes",
+    16.544,
+    16.79
+   ],
+   [
+    "down",
+    16.844,
+    17.019
+   ],
+   [
+    "the",
+    17.044,
+    17.094
+   ],
+   [
+    "hall,",
+    17.144,
+    17.419
+   ],
+   [
+    "and",
+    17.469,
+    17.544
+   ],
+   [
+    "piles",
+    17.619,
+    18.019
+   ],
+   [
+    "up",
+    18.044,
+    18.169
+   ],
+   [
+    "on",
+    18.194,
+    18.294
+   ],
+   [
+    "every",
+    18.344,
+    18.594
+   ],
+   [
+    "door.",
+    18.644,
+    18.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s716_007": {
+  "start": 19.005,
+  "end": 22.085,
+  "onsets": [],
+  "text": "The doors open out, so now nobody can open them.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.369,
+    19.419
+   ],
+   [
+    "doors",
+    19.469,
+    19.794
+   ],
+   [
+    "open",
+    19.844,
+    20.144
+   ],
+   [
+    "out,",
+    20.194,
+    20.419
+   ],
+   [
+    "so",
+    20.494,
+    20.594
+   ],
+   [
+    "now",
+    20.644,
+    20.819
+   ],
+   [
+    "nobody",
+    20.894,
+    21.294
+   ],
+   [
+    "can",
+    21.344,
+    21.419
+   ],
+   [
+    "open",
+    21.469,
+    21.769
+   ],
+   [
+    "them.",
+    21.819,
+    21.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s716_008": {
+  "start": 22.085,
+  "end": 26.135,
+  "onsets": [],
+  "text": "Firefighters dig for three hours, and they find two seniors and a cat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Firefighters",
+    22.519,
+    23.294
+   ],
+   [
+    "dig",
+    23.369,
+    23.544
+   ],
+   [
+    "for",
+    23.594,
+    23.694
+   ],
+   [
+    "three",
+    23.769,
+    23.969
+   ],
+   [
+    "hours,",
+    24.019,
+    24.419
+   ],
+   [
+    "and",
+    24.469,
+    24.544
+   ],
+   [
+    "they",
+    24.569,
+    24.644
+   ],
+   [
+    "find",
+    24.694,
+    24.919
+   ],
+   [
+    "two",
+    24.994,
+    25.169
+   ],
+   [
+    "seniors",
+    25.244,
+    25.669
+   ],
+   [
+    "and",
+    25.719,
+    25.794
+   ],
+   [
+    "a",
+    25.819,
+    25.844
+   ],
+   [
+    "cat.",
+    25.919,
+    26.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s716_009": {
+  "start": 26.135,
+  "end": 29.64,
+  "onsets": [],
+  "text": "It's all the same page, so everybody gets an A in Egypt.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    26.544,
+    26.644
+   ],
+   [
+    "all",
+    26.694,
+    26.844
+   ],
+   [
+    "the",
+    26.869,
+    26.919
+   ],
+   [
+    "same",
+    26.994,
+    27.244
+   ],
+   [
+    "page,",
+    27.294,
+    27.719
+   ],
+   [
+    "so",
+    27.794,
+    27.919
+   ],
+   [
+    "everybody",
+    27.969,
+    28.444
+   ],
+   [
+    "gets",
+    28.494,
+    28.694
+   ],
+   [
+    "an",
+    28.719,
+    28.769
+   ],
+   [
+    "A",
+    28.819,
+    28.844
+   ],
+   [
+    "in",
+    28.894,
+    28.994
+   ],
+   [
+    "Egypt.",
+    29.069,
+    29.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
