@@ -1,0 +1,18 @@
+{
+ "stub": "s1093-slid-over-on-the-bench",
+ "mode": "plain",
+ "phonemes": 579,
+ "batches": [
+  [
+   312,
+   266
+  ]
+ ],
+ "take_s": 30.556,
+ "words": 106,
+ "words_per_s": 3.47,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.844,
+ "problems": []
+}

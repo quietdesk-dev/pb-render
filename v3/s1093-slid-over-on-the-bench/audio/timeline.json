@@ -1,0 +1,667 @@
+{
+ "s1093_001": {
+  "start": 0.0,
+  "end": 3.575,
+  "onsets": [],
+  "text": "This guy slid over on a bench and needed a surgeon. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "slid",
+    0.576,
+    0.801
+   ],
+   [
+    "over",
+    0.826,
+    1.076
+   ],
+   [
+    "on",
+    1.101,
+    1.176
+   ],
+   [
+    "a",
+    1.201,
+    1.226
+   ],
+   [
+    "bench",
+    1.276,
+    1.601
+   ],
+   [
+    "and",
+    1.626,
+    1.701
+   ],
+   [
+    "needed",
+    1.751,
+    1.951
+   ],
+   [
+    "a",
+    1.976,
+    2.026
+   ],
+   [
+    "surgeon.",
+    2.101,
+    2.54
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.56
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1093_002": {
+  "start": 3.575,
+  "end": 6.795,
+  "onsets": [],
+  "text": "He's at a baseball game, and the bench is older than his grandpa.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.851,
+    3.976
+   ],
+   [
+    "at",
+    4.001,
+    4.026
+   ],
+   [
+    "a",
+    4.026,
+    4.151
+   ],
+   [
+    "baseball",
+    4.151,
+    4.651
+   ],
+   [
+    "game,",
+    4.701,
+    4.926
+   ],
+   [
+    "and",
+    4.976,
+    5.051
+   ],
+   [
+    "the",
+    5.076,
+    5.126
+   ],
+   [
+    "bench",
+    5.176,
+    5.426
+   ],
+   [
+    "is",
+    5.451,
+    5.551
+   ],
+   [
+    "older",
+    5.626,
+    5.976
+   ],
+   [
+    "than",
+    6.026,
+    6.101
+   ],
+   [
+    "his",
+    6.126,
+    6.25
+   ],
+   [
+    "grandpa.",
+    6.301,
+    6.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1093_003": {
+  "start": 6.795,
+  "end": 9.185,
+  "onsets": [],
+  "text": "A girl asks if that seat's taken.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    7.201,
+    7.226
+   ],
+   [
+    "girl",
+    7.276,
+    7.526
+   ],
+   [
+    "asks",
+    7.601,
+    7.951
+   ],
+   [
+    "if",
+    8.001,
+    8.076
+   ],
+   [
+    "that",
+    8.126,
+    8.301
+   ],
+   [
+    "seat's",
+    8.376,
+    8.62
+   ],
+   [
+    "taken.",
+    8.676,
+    9.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1093_004": {
+  "start": 9.185,
+  "end": 12.835,
+  "onsets": [],
+  "text": "He says no, and he slides over in one big, fast move.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.501,
+    9.576
+   ],
+   [
+    "says",
+    9.651,
+    9.901
+   ],
+   [
+    "no,",
+    9.951,
+    10.251
+   ],
+   [
+    "and",
+    10.326,
+    10.401
+   ],
+   [
+    "he",
+    10.426,
+    10.501
+   ],
+   [
+    "slides",
+    10.576,
+    10.951
+   ],
+   [
+    "over",
+    10.976,
+    11.251
+   ],
+   [
+    "in",
+    11.301,
+    11.401
+   ],
+   [
+    "one",
+    11.476,
+    11.676
+   ],
+   [
+    "big,",
+    11.751,
+    12.001
+   ],
+   [
+    "fast",
+    12.126,
+    12.451
+   ],
+   [
+    "move.",
+    12.501,
+    12.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1093_005": {
+  "start": 12.835,
+  "end": 16.675,
+  "onsets": [],
+  "text": "He stands up and screams so loud that the pitcher drops the ball.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.226,
+    13.301
+   ],
+   [
+    "stands",
+    13.351,
+    13.651
+   ],
+   [
+    "up",
+    13.751,
+    13.851
+   ],
+   [
+    "and",
+    13.876,
+    13.951
+   ],
+   [
+    "screams",
+    14.001,
+    14.351
+   ],
+   [
+    "so",
+    14.426,
+    14.626
+   ],
+   [
+    "loud",
+    14.701,
+    15.076
+   ],
+   [
+    "that",
+    15.101,
+    15.201
+   ],
+   [
+    "the",
+    15.201,
+    15.251
+   ],
+   [
+    "pitcher",
+    15.301,
+    15.601
+   ],
+   [
+    "drops",
+    15.651,
+    15.951
+   ],
+   [
+    "the",
+    16.001,
+    16.051
+   ],
+   [
+    "ball.",
+    16.101,
+    16.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1093_006": {
+  "start": 16.675,
+  "end": 20.165,
+  "onsets": [],
+  "text": "The girl drives him, and he rides standing up through the sunroof.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    16.929,
+    16.979
+   ],
+   [
+    "girl",
+    17.029,
+    17.254
+   ],
+   [
+    "drives",
+    17.304,
+    17.679
+   ],
+   [
+    "him,",
+    17.704,
+    17.854
+   ],
+   [
+    "and",
+    17.904,
+    17.979
+   ],
+   [
+    "he",
+    18.004,
+    18.079
+   ],
+   [
+    "rides",
+    18.154,
+    18.504
+   ],
+   [
+    "standing",
+    18.554,
+    18.954
+   ],
+   [
+    "up",
+    18.979,
+    19.129
+   ],
+   [
+    "through",
+    19.179,
+    19.354
+   ],
+   [
+    "the",
+    19.404,
+    19.479
+   ],
+   [
+    "sunroof.",
+    19.554,
+    20.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1093_007": {
+  "start": 20.165,
+  "end": 23.765,
+  "onsets": [],
+  "text": "The surgeon works for two hours, and he runs out of bowls.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.479,
+    20.554
+   ],
+   [
+    "surgeon",
+    20.629,
+    21.029
+   ],
+   [
+    "works",
+    21.079,
+    21.329
+   ],
+   [
+    "for",
+    21.379,
+    21.479
+   ],
+   [
+    "two",
+    21.554,
+    21.729
+   ],
+   [
+    "hours,",
+    21.779,
+    22.179
+   ],
+   [
+    "and",
+    22.229,
+    22.304
+   ],
+   [
+    "he",
+    22.329,
+    22.404
+   ],
+   [
+    "runs",
+    22.479,
+    22.779
+   ],
+   [
+    "out",
+    22.829,
+    22.879
+   ],
+   [
+    "of",
+    22.929,
+    22.979
+   ],
+   [
+    "bowls.",
+    23.029,
+    23.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1093_008": {
+  "start": 23.765,
+  "end": 26.755,
+  "onsets": [],
+  "text": "The girl's still there, so he asks her out, lying down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.879,
+    23.929
+   ],
+   [
+    "girl's",
+    23.979,
+    24.254
+   ],
+   [
+    "still",
+    24.329,
+    24.579
+   ],
+   [
+    "there,",
+    24.629,
+    24.879
+   ],
+   [
+    "so",
+    24.954,
+    25.054
+   ],
+   [
+    "he",
+    25.079,
+    25.179
+   ],
+   [
+    "asks",
+    25.254,
+    25.504
+   ],
+   [
+    "her",
+    25.529,
+    25.629
+   ],
+   [
+    "out,",
+    25.679,
+    25.904
+   ],
+   [
+    "lying",
+    25.979,
+    26.304
+   ],
+   [
+    "down.",
+    26.354,
+    26.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1093_009": {
+  "start": 26.755,
+  "end": 30.27,
+  "onsets": [],
+  "text": "The surgeon gives him his wood back, and he builds her a birdhouse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    27.129,
+    27.204
+   ],
+   [
+    "surgeon",
+    27.279,
+    27.679
+   ],
+   [
+    "gives",
+    27.729,
+    27.929
+   ],
+   [
+    "him",
+    27.954,
+    28.079
+   ],
+   [
+    "his",
+    28.104,
+    28.229
+   ],
+   [
+    "wood",
+    28.304,
+    28.479
+   ],
+   [
+    "back,",
+    28.529,
+    28.829
+   ],
+   [
+    "and",
+    28.879,
+    28.954
+   ],
+   [
+    "he",
+    28.979,
+    29.054
+   ],
+   [
+    "builds",
+    29.104,
+    29.354
+   ],
+   [
+    "her",
+    29.379,
+    29.479
+   ],
+   [
+    "a",
+    29.504,
+    29.529
+   ],
+   [
+    "birdhouse.",
+    29.579,
+    30.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
