@@ -291,8 +291,8 @@ export default function spec() {
   { const A = 'er2_a', t0 = T.b9, t1 = T.c9, tO = t0 + 0.3, fa = (t) => (t < tO ? { ex: 'neutral', mouth: 0, yaw: -0.2, browUp: 0.6, blink: 1 } : { ex: 'shocked', mouth: 0.55, mouthO: 1, yaw: 0.45, browUp: 1, eyeX: 2, eyeY: -5, tilt: -0.06, blink: 1 }), P = bust(A, 'me', K.stand, t0, 800, 1250, 1800, { speed: 0.8, mv: (t) => [0, -34 * popHit(t, tO)] });
     shot(A, t0, t1, '9b he looks up at the man, his smile is gone', cam(t0, t1, [800, 1400, 0.8], [815, 1330, 0.95]), Lf(R(P, CAST.hero, fa, (g, t, y) => { if (t < tO) smileF(0.5)(g, t, y); }))); X.whip(t0, { zoom: 0.24 }); }
   // ---------- 9c "gum in his beard." ----------
-  { const A = 'er2_c', t0 = T.c9, t1 = END, P = bust(A, 'man', K.hup, t0, 760, 1080, 2000, { speed: 0.45 }), Q = bust(A, 'me', K.stand, t0, 1235, 1500, 1020, { flip: true, speed: 0.8 }), fa = (t) => ({ ex: 'worried', mouth: 0.05, yaw: -0.12, eyeX: 0, eyeY: 6, browUp: 0.9, tilt: 0.02 * sin(t * 5) });
-    shot(A, t0, t1, '9c PUNCHLINE: the gum hangs in the big man\'s beard', cam(t0, t1, [830, 1370, 0.8], [810, 1310, 0.95], (u) => ss(u)), [...Lf(R(Q, CAST.hero, (t) => ({ ex: 'shocked', mouth: 0.35, mouthO: 1, yaw: 0.6, browUp: 1, eyeY: -3 })), R(P, CAST.man, fa, beardF(() => 1)))]); slide(t0); }
+  { const A = 'er2_c', t0 = T.c9, t1 = END, P = bust(A, 'man', K.hup, t0, 760, 1080, 2000, { speed: 0.45 }), fa = (t) => ({ ex: 'worried', mouth: 0.05, yaw: -0.12, eyeX: 0, eyeY: 6, browUp: 0.9, tilt: 0.02 * sin(t * 5) });
+    shot(A, t0, t1, '9c PUNCHLINE: the gum hangs in the big man\'s beard', cam(t0, t1, [830, 1370, 0.8], [810, 1310, 0.95], (u) => ss(u)), Lf(R(P, CAST.man, fa, beardF(() => 1)))); slide(t0); }
   for (const a of ANG) regPlate(a, () => {});
   X.caps({ em: ['gum', 'roller', 'coaster', 'died', "here's", 'why', 'scared', 'slowly', 'cool', 'top', 'breath', 'scream', 'shuts', 'pipe', 'lungs', 'sound', 'nobody', 'screaming', 'picture', 'face', 'huge', 'blue', 'grabs', 'squeezes', 'flies', 'doctor', 'fine', 'beard'], yAt: () => 1500 });
   X.S.sort((a, b) => a.t0 - b.t0);
