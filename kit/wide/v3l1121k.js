@@ -18,7 +18,7 @@ const K = { point: 'g_point_34_k13', hold: 's_hold_hand_34_k13', ghold: 'g_hold_
 const IDS = [...new Set(Object.values(K))], C = await useClips(X, IDS), BODY = 0.87, HY = useHybrid(C, { flat: true, body: BODY });
 await loadRegions(C, IDS.filter((id) => C.meta(id).region));
 CAST.hero = { ...REAL_CAST.girlB, skin: SKIN.s2, hair: 'long', hairCol: '#E8B24A', brow: '#A9782A', eye: EYEC.blue, freckles: 1, kind: 'tee', top: '#8A4BE8', pants: '#FFD84A', bare: 1 };
-CAST.man = { ...REAL_CAST.guyD, skin: SKIN.s4, hair: 'bald', beard: 'tash', hairCol: '#1A1412', brow: '#1A1412', glasses: null, kind: 'tee', top: '#FF7A1E', pants: '#2A3A6A' };
+CAST.man = { ...REAL_CAST.guyD, skin: SKIN.s1, hair: 'short', beard: 'tash', hairCol: '#AEB4C0', brow: '#8A909C', glasses: null, kind: 'tee', top: '#FF7A1E', pants: '#2A3A6A' };
 CAST.mom = { ...REAL_CAST.girlD, skin: SKIN.s2, hair: 'bun', hairCol: '#D6A040', brow: '#9A7A34', age: 0.5, kind: 'sweater', top: '#E3354A', pants: '#2F3A6A' };
 CAST.pal = { ...REAL_CAST.girlE, kind: 'tee', top: '#FFFFFF', pants: '#E3354A' };
 CAST.pal2 = { ...REAL_CAST.guyC, beard: null, hair: 'curly', kind: 'tee', top: '#2FB85A', pants: '#2F3A6A' };
