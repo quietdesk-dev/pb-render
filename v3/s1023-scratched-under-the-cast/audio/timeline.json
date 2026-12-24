@@ -1,0 +1,672 @@
+{
+ "s1023_001": {
+  "start": 0.0,
+  "end": 3.975,
+  "onsets": [],
+  "text": "This girl scratched an itch and ended up back in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "scratched",
+    0.526,
+    0.901
+   ],
+   [
+    "an",
+    0.951,
+    1.001
+   ],
+   [
+    "itch",
+    1.076,
+    1.326
+   ],
+   [
+    "and",
+    1.376,
+    1.451
+   ],
+   [
+    "ended",
+    1.501,
+    1.751
+   ],
+   [
+    "up",
+    1.826,
+    1.926
+   ],
+   [
+    "back",
+    1.976,
+    2.201
+   ],
+   [
+    "in",
+    2.226,
+    2.301
+   ],
+   [
+    "the",
+    2.301,
+    2.351
+   ],
+   [
+    "hospital.",
+    2.401,
+    2.91
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1023_002": {
+  "start": 3.975,
+  "end": 7.175,
+  "onsets": [],
+  "text": "It's under her cast, and it's the worst itch in the world.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.251,
+    4.351
+   ],
+   [
+    "under",
+    4.401,
+    4.576
+   ],
+   [
+    "her",
+    4.626,
+    4.726
+   ],
+   [
+    "cast,",
+    4.801,
+    5.201
+   ],
+   [
+    "and",
+    5.276,
+    5.351
+   ],
+   [
+    "it's",
+    5.376,
+    5.526
+   ],
+   [
+    "the",
+    5.576,
+    5.651
+   ],
+   [
+    "worst",
+    5.726,
+    6.0
+   ],
+   [
+    "itch",
+    6.076,
+    6.276
+   ],
+   [
+    "in",
+    6.301,
+    6.401
+   ],
+   [
+    "the",
+    6.401,
+    6.451
+   ],
+   [
+    "world.",
+    6.501,
+    6.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1023_003": {
+  "start": 7.175,
+  "end": 9.885,
+  "onsets": [],
+  "text": "So she slides in a ruler, and it feels amazing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.276,
+    7.376
+   ],
+   [
+    "she",
+    7.426,
+    7.526
+   ],
+   [
+    "slides",
+    7.601,
+    8.076
+   ],
+   [
+    "in",
+    8.101,
+    8.151
+   ],
+   [
+    "a",
+    8.176,
+    8.226
+   ],
+   [
+    "ruler,",
+    8.301,
+    8.676
+   ],
+   [
+    "and",
+    8.751,
+    8.826
+   ],
+   [
+    "it",
+    8.851,
+    8.901
+   ],
+   [
+    "feels",
+    8.951,
+    9.176
+   ],
+   [
+    "amazing.",
+    9.226,
+    9.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1023_004": {
+  "start": 9.885,
+  "end": 13.625,
+  "onsets": [],
+  "text": "Then the ruler's stuck, so she goes in after it with a fork.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    10.226,
+    10.376
+   ],
+   [
+    "the",
+    10.426,
+    10.501
+   ],
+   [
+    "ruler's",
+    10.576,
+    10.926
+   ],
+   [
+    "stuck,",
+    11.001,
+    11.326
+   ],
+   [
+    "so",
+    11.401,
+    11.501
+   ],
+   [
+    "she",
+    11.551,
+    11.626
+   ],
+   [
+    "goes",
+    11.676,
+    11.901
+   ],
+   [
+    "in",
+    11.951,
+    12.051
+   ],
+   [
+    "after",
+    12.101,
+    12.376
+   ],
+   [
+    "it",
+    12.426,
+    12.501
+   ],
+   [
+    "with",
+    12.551,
+    12.651
+   ],
+   [
+    "a",
+    12.676,
+    12.726
+   ],
+   [
+    "fork.",
+    12.826,
+    13.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1023_005": {
+  "start": 13.625,
+  "end": 17.695,
+  "onsets": [],
+  "text": "It scratches her skin, and it's warm and dark in there, and germs love that.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    13.903,
+    13.978
+   ],
+   [
+    "scratches",
+    14.028,
+    14.453
+   ],
+   [
+    "her",
+    14.478,
+    14.553
+   ],
+   [
+    "skin,",
+    14.628,
+    15.003
+   ],
+   [
+    "and",
+    15.053,
+    15.128
+   ],
+   [
+    "it's",
+    15.153,
+    15.278
+   ],
+   [
+    "warm",
+    15.378,
+    15.778
+   ],
+   [
+    "and",
+    15.828,
+    15.903
+   ],
+   [
+    "dark",
+    15.953,
+    16.278
+   ],
+   [
+    "in",
+    16.328,
+    16.428
+   ],
+   [
+    "there,",
+    16.478,
+    16.628
+   ],
+   [
+    "and",
+    16.678,
+    16.753
+   ],
+   [
+    "germs",
+    16.803,
+    17.228
+   ],
+   [
+    "love",
+    17.303,
+    17.478
+   ],
+   [
+    "that.",
+    17.528,
+    17.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1023_006": {
+  "start": 17.695,
+  "end": 20.475,
+  "onsets": [],
+  "text": "By Friday, the dog won't sit next to her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    18.203,
+    18.353
+   ],
+   [
+    "Friday,",
+    18.428,
+    18.828
+   ],
+   [
+    "the",
+    18.903,
+    18.978
+   ],
+   [
+    "dog",
+    19.053,
+    19.353
+   ],
+   [
+    "won't",
+    19.403,
+    19.628
+   ],
+   [
+    "sit",
+    19.703,
+    19.878
+   ],
+   [
+    "next",
+    19.928,
+    20.153
+   ],
+   [
+    "to",
+    20.178,
+    20.253
+   ],
+   [
+    "her.",
+    20.303,
+    20.41
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1023_007": {
+  "start": 20.475,
+  "end": 23.015,
+  "onsets": [],
+  "text": "The doctor cuts it open with a tiny saw.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.803,
+    20.853
+   ],
+   [
+    "doctor",
+    20.903,
+    21.228
+   ],
+   [
+    "cuts",
+    21.303,
+    21.528
+   ],
+   [
+    "it",
+    21.553,
+    21.603
+   ],
+   [
+    "open",
+    21.653,
+    21.978
+   ],
+   [
+    "with",
+    22.003,
+    22.103
+   ],
+   [
+    "a",
+    22.128,
+    22.178
+   ],
+   [
+    "tiny",
+    22.253,
+    22.628
+   ],
+   [
+    "saw.",
+    22.703,
+    23.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1023_008": {
+  "start": 23.015,
+  "end": 26.045,
+  "onsets": [],
+  "text": "He takes out a ruler, a fork, and a gummy worm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.353,
+    23.428
+   ],
+   [
+    "takes",
+    23.478,
+    23.703
+   ],
+   [
+    "out",
+    23.728,
+    23.853
+   ],
+   [
+    "a",
+    23.878,
+    23.928
+   ],
+   [
+    "ruler,",
+    24.028,
+    24.47
+   ],
+   [
+    "a",
+    24.578,
+    24.628
+   ],
+   [
+    "fork,",
+    24.728,
+    25.078
+   ],
+   [
+    "and",
+    25.128,
+    25.203
+   ],
+   [
+    "a",
+    25.228,
+    25.278
+   ],
+   [
+    "gummy",
+    25.353,
+    25.653
+   ],
+   [
+    "worm.",
+    25.728,
+    26.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1023_009": {
+  "start": 26.045,
+  "end": 29.49,
+  "onsets": [],
+  "text": "She gets medicine and a new cast, and he gives her the worm back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    26.478,
+    26.553
+   ],
+   [
+    "gets",
+    26.603,
+    26.828
+   ],
+   [
+    "medicine",
+    26.903,
+    27.353
+   ],
+   [
+    "and",
+    27.403,
+    27.478
+   ],
+   [
+    "a",
+    27.503,
+    27.528
+   ],
+   [
+    "new",
+    27.578,
+    27.72
+   ],
+   [
+    "cast,",
+    27.803,
+    28.153
+   ],
+   [
+    "and",
+    28.203,
+    28.278
+   ],
+   [
+    "he",
+    28.303,
+    28.378
+   ],
+   [
+    "gives",
+    28.428,
+    28.628
+   ],
+   [
+    "her",
+    28.653,
+    28.728
+   ],
+   [
+    "the",
+    28.753,
+    28.828
+   ],
+   [
+    "worm",
+    28.878,
+    29.128
+   ],
+   [
+    "back.",
+    29.178,
+    29.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
