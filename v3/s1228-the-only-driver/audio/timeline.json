@@ -1,0 +1,667 @@
+{
+ "s1228_001": {
+  "start": 0.0,
+  "end": 3.745,
+  "onsets": [],
+  "text": "This guy left a bad rating and got stranded for a month. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "left",
+    0.526,
+    0.726
+   ],
+   [
+    "a",
+    0.726,
+    0.826
+   ],
+   [
+    "bad",
+    0.826,
+    1.076
+   ],
+   [
+    "rating",
+    1.126,
+    1.476
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "got",
+    1.626,
+    1.826
+   ],
+   [
+    "stranded",
+    1.876,
+    2.326
+   ],
+   [
+    "for",
+    2.376,
+    2.476
+   ],
+   [
+    "a",
+    2.476,
+    2.576
+   ],
+   [
+    "month.",
+    2.576,
+    2.74
+   ],
+   [
+    "Here's",
+    3.051,
+    3.301
+   ],
+   [
+    "why.",
+    3.376,
+    3.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1228_002": {
+  "start": 3.745,
+  "end": 6.955,
+  "onsets": [],
+  "text": "He gets a ride home, and the driver hums the whole way.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    4.101,
+    4.176
+   ],
+   [
+    "gets",
+    4.226,
+    4.426
+   ],
+   [
+    "a",
+    4.451,
+    4.501
+   ],
+   [
+    "ride",
+    4.576,
+    4.901
+   ],
+   [
+    "home,",
+    4.951,
+    5.301
+   ],
+   [
+    "and",
+    5.351,
+    5.426
+   ],
+   [
+    "the",
+    5.451,
+    5.501
+   ],
+   [
+    "driver",
+    5.551,
+    5.926
+   ],
+   [
+    "hums",
+    5.976,
+    6.251
+   ],
+   [
+    "the",
+    6.301,
+    6.351
+   ],
+   [
+    "whole",
+    6.401,
+    6.651
+   ],
+   [
+    "way.",
+    6.701,
+    6.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1228_003": {
+  "start": 6.955,
+  "end": 10.615,
+  "onsets": [],
+  "text": "So he gives her two stars, and she's the only driver in town.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    7.326,
+    7.426
+   ],
+   [
+    "he",
+    7.451,
+    7.526
+   ],
+   [
+    "gives",
+    7.576,
+    7.776
+   ],
+   [
+    "her",
+    7.801,
+    7.901
+   ],
+   [
+    "two",
+    7.976,
+    8.151
+   ],
+   [
+    "stars,",
+    8.226,
+    8.676
+   ],
+   [
+    "and",
+    8.726,
+    8.801
+   ],
+   [
+    "she's",
+    8.851,
+    8.976
+   ],
+   [
+    "the",
+    9.001,
+    9.076
+   ],
+   [
+    "only",
+    9.151,
+    9.451
+   ],
+   [
+    "driver",
+    9.526,
+    9.926
+   ],
+   [
+    "in",
+    9.976,
+    10.076
+   ],
+   [
+    "town.",
+    10.126,
+    10.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1228_004": {
+  "start": 10.615,
+  "end": 14.705,
+  "onsets": [],
+  "text": "The next day, the bus comes, she's driving it, and it doesn't stop.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    11.051,
+    11.101
+   ],
+   [
+    "next",
+    11.151,
+    11.38
+   ],
+   [
+    "day,",
+    11.451,
+    11.676
+   ],
+   [
+    "the",
+    11.726,
+    11.776
+   ],
+   [
+    "bus",
+    11.826,
+    12.05
+   ],
+   [
+    "comes,",
+    12.126,
+    12.53
+   ],
+   [
+    "she's",
+    12.676,
+    12.826
+   ],
+   [
+    "driving",
+    12.901,
+    13.326
+   ],
+   [
+    "it,",
+    13.376,
+    13.451
+   ],
+   [
+    "and",
+    13.501,
+    13.576
+   ],
+   [
+    "it",
+    13.601,
+    13.651
+   ],
+   [
+    "doesn't",
+    13.676,
+    13.926
+   ],
+   [
+    "stop.",
+    13.976,
+    14.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1228_005": {
+  "start": 14.705,
+  "end": 17.395,
+  "onsets": [],
+  "text": "He calls a tow truck, and that's her, too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    14.988,
+    15.063
+   ],
+   [
+    "calls",
+    15.113,
+    15.338
+   ],
+   [
+    "a",
+    15.363,
+    15.413
+   ],
+   [
+    "tow",
+    15.488,
+    15.763
+   ],
+   [
+    "truck,",
+    15.838,
+    16.063
+   ],
+   [
+    "and",
+    16.113,
+    16.188
+   ],
+   [
+    "that's",
+    16.213,
+    16.438
+   ],
+   [
+    "her,",
+    16.488,
+    16.66
+   ],
+   [
+    "too.",
+    16.763,
+    17.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1228_006": {
+  "start": 17.395,
+  "end": 20.075,
+  "onsets": [],
+  "text": "Even the ice cream truck sees him and speeds up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Even",
+    17.463,
+    17.713
+   ],
+   [
+    "the",
+    17.738,
+    17.813
+   ],
+   [
+    "ice",
+    17.888,
+    18.138
+   ],
+   [
+    "cream",
+    18.188,
+    18.463
+   ],
+   [
+    "truck",
+    18.513,
+    18.738
+   ],
+   [
+    "sees",
+    18.813,
+    19.038
+   ],
+   [
+    "him",
+    19.063,
+    19.213
+   ],
+   [
+    "and",
+    19.263,
+    19.338
+   ],
+   [
+    "speeds",
+    19.388,
+    19.738
+   ],
+   [
+    "up.",
+    19.788,
+    19.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1228_007": {
+  "start": 20.075,
+  "end": 23.255,
+  "onsets": [],
+  "text": "He walks everywhere, and on day thirty, he twists his ankle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    20.363,
+    20.438
+   ],
+   [
+    "walks",
+    20.488,
+    20.738
+   ],
+   [
+    "everywhere,",
+    20.788,
+    21.313
+   ],
+   [
+    "and",
+    21.363,
+    21.438
+   ],
+   [
+    "on",
+    21.463,
+    21.588
+   ],
+   [
+    "day",
+    21.638,
+    21.813
+   ],
+   [
+    "thirty,",
+    21.888,
+    22.188
+   ],
+   [
+    "he",
+    22.238,
+    22.313
+   ],
+   [
+    "twists",
+    22.388,
+    22.713
+   ],
+   [
+    "his",
+    22.738,
+    22.863
+   ],
+   [
+    "ankle.",
+    22.913,
+    23.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1228_008": {
+  "start": 23.255,
+  "end": 26.295,
+  "onsets": [],
+  "text": "He calls an ambulance, and it gets there really fast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.638,
+    23.713
+   ],
+   [
+    "calls",
+    23.763,
+    23.988
+   ],
+   [
+    "an",
+    24.013,
+    24.063
+   ],
+   [
+    "ambulance,",
+    24.138,
+    24.663
+   ],
+   [
+    "and",
+    24.713,
+    24.788
+   ],
+   [
+    "it",
+    24.813,
+    24.863
+   ],
+   [
+    "gets",
+    24.913,
+    25.138
+   ],
+   [
+    "there",
+    25.188,
+    25.338
+   ],
+   [
+    "really",
+    25.413,
+    25.688
+   ],
+   [
+    "fast.",
+    25.763,
+    26.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1228_009": {
+  "start": 26.295,
+  "end": 29.66,
+  "onsets": [],
+  "text": "He lies down in the back, and she turns around from the front seat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    26.563,
+    26.638
+   ],
+   [
+    "lies",
+    26.688,
+    27.038
+   ],
+   [
+    "down",
+    27.088,
+    27.338
+   ],
+   [
+    "in",
+    27.363,
+    27.463
+   ],
+   [
+    "the",
+    27.463,
+    27.513
+   ],
+   [
+    "back,",
+    27.563,
+    27.863
+   ],
+   [
+    "and",
+    27.913,
+    27.988
+   ],
+   [
+    "she",
+    28.038,
+    28.113
+   ],
+   [
+    "turns",
+    28.163,
+    28.438
+   ],
+   [
+    "around",
+    28.488,
+    28.788
+   ],
+   [
+    "from",
+    28.813,
+    28.963
+   ],
+   [
+    "the",
+    28.963,
+    29.013
+   ],
+   [
+    "front",
+    29.063,
+    29.288
+   ],
+   [
+    "seat.",
+    29.363,
+    29.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
