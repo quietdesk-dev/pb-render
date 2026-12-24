@@ -1,0 +1,617 @@
+{
+ "s1033_001": {
+  "start": 0.0,
+  "end": 4.235,
+  "onsets": [],
+  "text": "This girl took a funny vacation photo, and the police came. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.49
+   ],
+   [
+    "took",
+    0.551,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.751
+   ],
+   [
+    "funny",
+    0.851,
+    1.101
+   ],
+   [
+    "vacation",
+    1.151,
+    1.701
+   ],
+   [
+    "photo,",
+    1.776,
+    2.151
+   ],
+   [
+    "and",
+    2.201,
+    2.276
+   ],
+   [
+    "the",
+    2.301,
+    2.351
+   ],
+   [
+    "police",
+    2.401,
+    2.726
+   ],
+   [
+    "came.",
+    2.776,
+    3.08
+   ],
+   [
+    "Here's",
+    3.451,
+    3.701
+   ],
+   [
+    "why.",
+    3.776,
+    4.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1033_002": {
+  "start": 4.235,
+  "end": 7.995,
+  "onsets": [],
+  "text": "Everybody does it, so she stands in front of an old tower and pushes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everybody",
+    4.501,
+    5.001
+   ],
+   [
+    "does",
+    5.076,
+    5.301
+   ],
+   [
+    "it,",
+    5.351,
+    5.426
+   ],
+   [
+    "so",
+    5.501,
+    5.601
+   ],
+   [
+    "she",
+    5.651,
+    5.726
+   ],
+   [
+    "stands",
+    5.776,
+    6.101
+   ],
+   [
+    "in",
+    6.126,
+    6.226
+   ],
+   [
+    "front",
+    6.301,
+    6.476
+   ],
+   [
+    "of",
+    6.526,
+    6.576
+   ],
+   [
+    "an",
+    6.601,
+    6.651
+   ],
+   [
+    "old",
+    6.701,
+    6.9
+   ],
+   [
+    "tower",
+    6.976,
+    7.326
+   ],
+   [
+    "and",
+    7.376,
+    7.451
+   ],
+   [
+    "pushes.",
+    7.501,
+    7.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1033_003": {
+  "start": 7.995,
+  "end": 10.665,
+  "onsets": [],
+  "text": "There's a big sign next to her, and she can't read it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    8.401,
+    8.551
+   ],
+   [
+    "a",
+    8.576,
+    8.601
+   ],
+   [
+    "big",
+    8.651,
+    8.826
+   ],
+   [
+    "sign",
+    8.901,
+    9.226
+   ],
+   [
+    "next",
+    9.276,
+    9.501
+   ],
+   [
+    "to",
+    9.526,
+    9.601
+   ],
+   [
+    "her,",
+    9.651,
+    9.751
+   ],
+   [
+    "and",
+    9.801,
+    9.876
+   ],
+   [
+    "she",
+    9.926,
+    10.001
+   ],
+   [
+    "can't",
+    10.051,
+    10.301
+   ],
+   [
+    "read",
+    10.351,
+    10.551
+   ],
+   [
+    "it.",
+    10.601,
+    10.651
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1033_004": {
+  "start": 10.665,
+  "end": 13.915,
+  "onsets": [],
+  "text": "It says the tower's coming down today, at noon.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    11.051,
+    11.126
+   ],
+   [
+    "says",
+    11.176,
+    11.351
+   ],
+   [
+    "the",
+    11.401,
+    11.451
+   ],
+   [
+    "tower's",
+    11.526,
+    11.976
+   ],
+   [
+    "coming",
+    12.026,
+    12.251
+   ],
+   [
+    "down",
+    12.301,
+    12.501
+   ],
+   [
+    "today,",
+    12.551,
+    12.926
+   ],
+   [
+    "at",
+    13.001,
+    13.101
+   ],
+   [
+    "noon.",
+    13.176,
+    13.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1033_005": {
+  "start": 13.915,
+  "end": 15.815,
+  "onsets": [],
+  "text": "Her friend counts to three.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    14.202,
+    14.277
+   ],
+   [
+    "friend",
+    14.352,
+    14.65
+   ],
+   [
+    "counts",
+    14.727,
+    15.002
+   ],
+   [
+    "to",
+    15.052,
+    15.127
+   ],
+   [
+    "three.",
+    15.202,
+    15.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1033_006": {
+  "start": 15.815,
+  "end": 18.125,
+  "onsets": [],
+  "text": "Somebody far away pushes a button.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Somebody",
+    16.027,
+    16.427
+   ],
+   [
+    "far",
+    16.502,
+    16.752
+   ],
+   [
+    "away",
+    16.802,
+    17.127
+   ],
+   [
+    "pushes",
+    17.177,
+    17.427
+   ],
+   [
+    "a",
+    17.452,
+    17.477
+   ],
+   [
+    "button.",
+    17.527,
+    17.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1033_007": {
+  "start": 18.125,
+  "end": 21.245,
+  "onsets": [],
+  "text": "The tower goes over, right off the tips of her fingers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.177,
+    18.227
+   ],
+   [
+    "tower",
+    18.277,
+    18.602
+   ],
+   [
+    "goes",
+    18.652,
+    18.877
+   ],
+   [
+    "over,",
+    18.927,
+    19.277
+   ],
+   [
+    "right",
+    19.402,
+    19.602
+   ],
+   [
+    "off",
+    19.652,
+    19.82
+   ],
+   [
+    "the",
+    19.877,
+    19.927
+   ],
+   [
+    "tips",
+    20.002,
+    20.227
+   ],
+   [
+    "of",
+    20.252,
+    20.302
+   ],
+   [
+    "her",
+    20.327,
+    20.402
+   ],
+   [
+    "fingers.",
+    20.477,
+    20.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1033_008": {
+  "start": 21.245,
+  "end": 23.895,
+  "onsets": [],
+  "text": "The dust clears, and the whole square is looking at her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.302,
+    21.377
+   ],
+   [
+    "dust",
+    21.452,
+    21.68
+   ],
+   [
+    "clears,",
+    21.777,
+    22.252
+   ],
+   [
+    "and",
+    22.302,
+    22.377
+   ],
+   [
+    "the",
+    22.402,
+    22.452
+   ],
+   [
+    "whole",
+    22.502,
+    22.727
+   ],
+   [
+    "square",
+    22.802,
+    23.177
+   ],
+   [
+    "is",
+    23.227,
+    23.327
+   ],
+   [
+    "looking",
+    23.377,
+    23.652
+   ],
+   [
+    "at",
+    23.702,
+    23.752
+   ],
+   [
+    "her.",
+    23.777,
+    23.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1033_009": {
+  "start": 23.895,
+  "end": 27.97,
+  "onsets": [],
+  "text": "The police let her go, and a man asks her to push his old garage.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.277,
+    24.327
+   ],
+   [
+    "police",
+    24.377,
+    24.752
+   ],
+   [
+    "let",
+    24.802,
+    24.902
+   ],
+   [
+    "her",
+    24.927,
+    25.027
+   ],
+   [
+    "go,",
+    25.102,
+    25.452
+   ],
+   [
+    "and",
+    25.527,
+    25.602
+   ],
+   [
+    "a",
+    25.627,
+    25.652
+   ],
+   [
+    "man",
+    25.702,
+    26.002
+   ],
+   [
+    "asks",
+    26.077,
+    26.352
+   ],
+   [
+    "her",
+    26.377,
+    26.452
+   ],
+   [
+    "to",
+    26.502,
+    26.577
+   ],
+   [
+    "push",
+    26.627,
+    26.827
+   ],
+   [
+    "his",
+    26.852,
+    26.977
+   ],
+   [
+    "old",
+    27.027,
+    27.227
+   ],
+   [
+    "garage.",
+    27.277,
+    27.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
