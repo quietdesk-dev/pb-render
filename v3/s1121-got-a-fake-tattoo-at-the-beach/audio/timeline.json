@@ -1,0 +1,647 @@
+{
+ "s1121_001": {
+  "start": 0.0,
+  "end": 3.615,
+  "onsets": [],
+  "text": "This girl got a fake tattoo, and it came alive. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "got",
+    0.526,
+    0.651
+   ],
+   [
+    "a",
+    0.676,
+    0.701
+   ],
+   [
+    "fake",
+    0.776,
+    1.001
+   ],
+   [
+    "tattoo,",
+    1.051,
+    1.501
+   ],
+   [
+    "and",
+    1.551,
+    1.626
+   ],
+   [
+    "it",
+    1.651,
+    1.701
+   ],
+   [
+    "came",
+    1.751,
+    1.926
+   ],
+   [
+    "alive.",
+    1.976,
+    2.41
+   ],
+   [
+    "Here's",
+    2.801,
+    3.051
+   ],
+   [
+    "why.",
+    3.126,
+    3.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1121_002": {
+  "start": 3.615,
+  "end": 7.295,
+  "onsets": [],
+  "text": "The man says it washes off in a week, and he's gone by lunch.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    3.951,
+    4.001
+   ],
+   [
+    "man",
+    4.051,
+    4.326
+   ],
+   [
+    "says",
+    4.376,
+    4.551
+   ],
+   [
+    "it",
+    4.601,
+    4.651
+   ],
+   [
+    "washes",
+    4.701,
+    5.101
+   ],
+   [
+    "off",
+    5.151,
+    5.351
+   ],
+   [
+    "in",
+    5.376,
+    5.426
+   ],
+   [
+    "a",
+    5.451,
+    5.501
+   ],
+   [
+    "week,",
+    5.576,
+    5.801
+   ],
+   [
+    "and",
+    5.851,
+    5.926
+   ],
+   [
+    "he's",
+    5.951,
+    6.101
+   ],
+   [
+    "gone",
+    6.151,
+    6.401
+   ],
+   [
+    "by",
+    6.451,
+    6.626
+   ],
+   [
+    "lunch.",
+    6.701,
+    7.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1121_003": {
+  "start": 7.295,
+  "end": 9.785,
+  "onsets": [],
+  "text": "It's called black henna, and it can have hair dye in it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    7.351,
+    7.5
+   ],
+   [
+    "called",
+    7.551,
+    7.801
+   ],
+   [
+    "black",
+    7.851,
+    8.101
+   ],
+   [
+    "henna,",
+    8.151,
+    8.426
+   ],
+   [
+    "and",
+    8.501,
+    8.576
+   ],
+   [
+    "it",
+    8.601,
+    8.651
+   ],
+   [
+    "can",
+    8.676,
+    8.751
+   ],
+   [
+    "have",
+    8.801,
+    8.951
+   ],
+   [
+    "hair",
+    9.001,
+    9.226
+   ],
+   [
+    "dye",
+    9.301,
+    9.576
+   ],
+   [
+    "in",
+    9.626,
+    9.676
+   ],
+   [
+    "it.",
+    9.726,
+    9.776
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1121_004": {
+  "start": 9.785,
+  "end": 13.425,
+  "onsets": [],
+  "text": "That can hurt your skin, and three days later, it itches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That",
+    10.201,
+    10.34
+   ],
+   [
+    "can",
+    10.401,
+    10.476
+   ],
+   [
+    "hurt",
+    10.526,
+    10.701
+   ],
+   [
+    "your",
+    10.726,
+    10.801
+   ],
+   [
+    "skin,",
+    10.876,
+    11.276
+   ],
+   [
+    "and",
+    11.351,
+    11.426
+   ],
+   [
+    "three",
+    11.501,
+    11.676
+   ],
+   [
+    "days",
+    11.726,
+    11.976
+   ],
+   [
+    "later,",
+    12.026,
+    12.326
+   ],
+   [
+    "it",
+    12.401,
+    12.451
+   ],
+   [
+    "itches.",
+    12.501,
+    12.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1121_005": {
+  "start": 13.425,
+  "end": 16.105,
+  "onsets": [],
+  "text": "The black comes off, but the dolphin gets bigger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    13.708,
+    13.758
+   ],
+   [
+    "black",
+    13.808,
+    14.0
+   ],
+   [
+    "comes",
+    14.108,
+    14.358
+   ],
+   [
+    "off,",
+    14.408,
+    14.58
+   ],
+   [
+    "but",
+    14.633,
+    14.733
+   ],
+   [
+    "the",
+    14.758,
+    14.833
+   ],
+   [
+    "dolphin",
+    14.908,
+    15.383
+   ],
+   [
+    "gets",
+    15.433,
+    15.64
+   ],
+   [
+    "bigger.",
+    15.708,
+    15.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1121_006": {
+  "start": 16.105,
+  "end": 18.625,
+  "onsets": [],
+  "text": "It's got a nose now, and you can feel its tail.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    16.358,
+    16.458
+   ],
+   [
+    "got",
+    16.483,
+    16.633
+   ],
+   [
+    "a",
+    16.658,
+    16.683
+   ],
+   [
+    "nose",
+    16.733,
+    17.058
+   ],
+   [
+    "now,",
+    17.108,
+    17.408
+   ],
+   [
+    "and",
+    17.458,
+    17.533
+   ],
+   [
+    "you",
+    17.583,
+    17.658
+   ],
+   [
+    "can",
+    17.708,
+    17.833
+   ],
+   [
+    "feel",
+    17.908,
+    18.083
+   ],
+   [
+    "its",
+    18.108,
+    18.25
+   ],
+   [
+    "tail.",
+    18.308,
+    18.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1121_007": {
+  "start": 18.625,
+  "end": 21.075,
+  "onsets": [],
+  "text": "The doctor gives her cream and covers it up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.008,
+    19.058
+   ],
+   [
+    "doctor",
+    19.108,
+    19.433
+   ],
+   [
+    "gives",
+    19.483,
+    19.658
+   ],
+   [
+    "her",
+    19.683,
+    19.783
+   ],
+   [
+    "cream",
+    19.858,
+    20.233
+   ],
+   [
+    "and",
+    20.258,
+    20.333
+   ],
+   [
+    "covers",
+    20.383,
+    20.658
+   ],
+   [
+    "it",
+    20.683,
+    20.733
+   ],
+   [
+    "up.",
+    20.783,
+    20.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1121_008": {
+  "start": 21.075,
+  "end": 24.195,
+  "onsets": [],
+  "text": "It goes down, but there's still a pale dolphin there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    21.358,
+    21.433
+   ],
+   [
+    "goes",
+    21.483,
+    21.733
+   ],
+   [
+    "down,",
+    21.808,
+    22.158
+   ],
+   [
+    "but",
+    22.208,
+    22.308
+   ],
+   [
+    "there's",
+    22.358,
+    22.508
+   ],
+   [
+    "still",
+    22.583,
+    22.808
+   ],
+   [
+    "a",
+    22.858,
+    22.908
+   ],
+   [
+    "pale",
+    22.983,
+    23.283
+   ],
+   [
+    "dolphin",
+    23.358,
+    23.833
+   ],
+   [
+    "there.",
+    23.883,
+    24.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1121_009": {
+  "start": 24.195,
+  "end": 28.0,
+  "onsets": [],
+  "text": "When she bends her elbow, it swims, and a kid throws it a fish.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    24.558,
+    24.658
+   ],
+   [
+    "she",
+    24.708,
+    24.783
+   ],
+   [
+    "bends",
+    24.833,
+    25.058
+   ],
+   [
+    "her",
+    25.083,
+    25.183
+   ],
+   [
+    "elbow,",
+    25.233,
+    25.633
+   ],
+   [
+    "it",
+    25.708,
+    25.808
+   ],
+   [
+    "swims,",
+    25.908,
+    26.408
+   ],
+   [
+    "and",
+    26.458,
+    26.533
+   ],
+   [
+    "a",
+    26.558,
+    26.608
+   ],
+   [
+    "kid",
+    26.683,
+    26.93
+   ],
+   [
+    "throws",
+    27.008,
+    27.283
+   ],
+   [
+    "it",
+    27.308,
+    27.358
+   ],
+   [
+    "a",
+    27.383,
+    27.433
+   ],
+   [
+    "fish.",
+    27.508,
+    27.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
