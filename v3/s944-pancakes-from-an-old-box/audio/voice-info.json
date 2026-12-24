@@ -1,0 +1,18 @@
+{
+ "stub": "s944-pancakes-from-an-old-box",
+ "mode": "plain",
+ "phonemes": 576,
+ "batches": [
+  [
+   310,
+   265
+  ]
+ ],
+ "take_s": 31.153,
+ "words": 103,
+ "words_per_s": 3.31,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.374,
+ "problems": []
+}
