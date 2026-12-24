@@ -1,0 +1,602 @@
+{
+ "s996_001": {
+  "start": 0.0,
+  "end": 4.145,
+  "onsets": [],
+  "text": "This guy wore the school mascot suit and almost died. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.21
+   ],
+   [
+    "guy",
+    0.301,
+    0.576
+   ],
+   [
+    "wore",
+    0.626,
+    0.801
+   ],
+   [
+    "the",
+    0.826,
+    0.876
+   ],
+   [
+    "school",
+    0.926,
+    1.201
+   ],
+   [
+    "mascot",
+    1.251,
+    1.776
+   ],
+   [
+    "suit",
+    1.851,
+    2.101
+   ],
+   [
+    "and",
+    2.151,
+    2.226
+   ],
+   [
+    "almost",
+    2.276,
+    2.61
+   ],
+   [
+    "died.",
+    2.701,
+    3.08
+   ],
+   [
+    "Here's",
+    3.376,
+    3.626
+   ],
+   [
+    "why.",
+    3.701,
+    4.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s996_002": {
+  "start": 4.145,
+  "end": 7.005,
+  "onsets": [],
+  "text": "It's ninety-five degrees out, and he's wearing a rug.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.401,
+    4.551
+   ],
+   [
+    "ninety-five",
+    4.626,
+    5.201
+   ],
+   [
+    "degrees",
+    5.251,
+    5.626
+   ],
+   [
+    "out,",
+    5.676,
+    5.876
+   ],
+   [
+    "and",
+    5.926,
+    6.001
+   ],
+   [
+    "he's",
+    6.026,
+    6.176
+   ],
+   [
+    "wearing",
+    6.226,
+    6.476
+   ],
+   [
+    "a",
+    6.526,
+    6.576
+   ],
+   [
+    "rug.",
+    6.651,
+    6.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s996_003": {
+  "start": 7.005,
+  "end": 10.195,
+  "onsets": [],
+  "text": "He does cartwheels for an hour, and no air gets in there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.376,
+    7.451
+   ],
+   [
+    "does",
+    7.501,
+    7.676
+   ],
+   [
+    "cartwheels",
+    7.726,
+    8.251
+   ],
+   [
+    "for",
+    8.301,
+    8.401
+   ],
+   [
+    "an",
+    8.451,
+    8.501
+   ],
+   [
+    "hour,",
+    8.576,
+    8.876
+   ],
+   [
+    "and",
+    8.951,
+    9.026
+   ],
+   [
+    "no",
+    9.076,
+    9.251
+   ],
+   [
+    "air",
+    9.301,
+    9.501
+   ],
+   [
+    "gets",
+    9.551,
+    9.751
+   ],
+   [
+    "in",
+    9.801,
+    9.876
+   ],
+   [
+    "there.",
+    9.926,
+    10.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s996_004": {
+  "start": 10.195,
+  "end": 13.515,
+  "onsets": [],
+  "text": "His legs go soft, and the band thinks it's a new dance.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    10.526,
+    10.676
+   ],
+   [
+    "legs",
+    10.726,
+    10.976
+   ],
+   [
+    "go",
+    11.026,
+    11.151
+   ],
+   [
+    "soft,",
+    11.251,
+    11.576
+   ],
+   [
+    "and",
+    11.626,
+    11.701
+   ],
+   [
+    "the",
+    11.726,
+    11.776
+   ],
+   [
+    "band",
+    11.826,
+    12.076
+   ],
+   [
+    "thinks",
+    12.126,
+    12.326
+   ],
+   [
+    "it's",
+    12.351,
+    12.451
+   ],
+   [
+    "a",
+    12.476,
+    12.501
+   ],
+   [
+    "new",
+    12.551,
+    12.701
+   ],
+   [
+    "dance.",
+    12.751,
+    13.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s996_005": {
+  "start": 13.515,
+  "end": 15.395,
+  "onsets": [],
+  "text": "So the cheerleaders do it too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    13.818,
+    13.918
+   ],
+   [
+    "the",
+    13.943,
+    13.993
+   ],
+   [
+    "cheerleaders",
+    14.043,
+    14.59
+   ],
+   [
+    "do",
+    14.643,
+    14.768
+   ],
+   [
+    "it",
+    14.793,
+    14.893
+   ],
+   [
+    "too.",
+    14.968,
+    15.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s996_006": {
+  "start": 15.395,
+  "end": 17.185,
+  "onsets": [],
+  "text": "Then he drops, and he doesn't get up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    15.518,
+    15.618
+   ],
+   [
+    "he",
+    15.643,
+    15.718
+   ],
+   [
+    "drops,",
+    15.793,
+    16.168
+   ],
+   [
+    "and",
+    16.218,
+    16.293
+   ],
+   [
+    "he",
+    16.318,
+    16.393
+   ],
+   [
+    "doesn't",
+    16.443,
+    16.693
+   ],
+   [
+    "get",
+    16.743,
+    16.868
+   ],
+   [
+    "up.",
+    16.893,
+    17.09
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s996_007": {
+  "start": 17.185,
+  "end": 20.785,
+  "onsets": [],
+  "text": "A nurse runs down, pulls off the head, and yells for ice.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    17.493,
+    17.543
+   ],
+   [
+    "nurse",
+    17.618,
+    17.943
+   ],
+   [
+    "runs",
+    18.018,
+    18.318
+   ],
+   [
+    "down,",
+    18.368,
+    18.693
+   ],
+   [
+    "pulls",
+    18.768,
+    19.018
+   ],
+   [
+    "off",
+    19.068,
+    19.24
+   ],
+   [
+    "the",
+    19.293,
+    19.343
+   ],
+   [
+    "head,",
+    19.393,
+    19.618
+   ],
+   [
+    "and",
+    19.693,
+    19.768
+   ],
+   [
+    "yells",
+    19.843,
+    20.168
+   ],
+   [
+    "for",
+    20.218,
+    20.33
+   ],
+   [
+    "ice.",
+    20.418,
+    20.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s996_008": {
+  "start": 20.785,
+  "end": 24.175,
+  "onsets": [],
+  "text": "They put him in the players' ice bath, feathers and all.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    21.168,
+    21.243
+   ],
+   [
+    "put",
+    21.293,
+    21.393
+   ],
+   [
+    "him",
+    21.418,
+    21.518
+   ],
+   [
+    "in",
+    21.543,
+    21.618
+   ],
+   [
+    "the",
+    21.618,
+    21.668
+   ],
+   [
+    "players'",
+    21.718,
+    22.093
+   ],
+   [
+    "ice",
+    22.168,
+    22.43
+   ],
+   [
+    "bath,",
+    22.518,
+    22.868
+   ],
+   [
+    "feathers",
+    22.993,
+    23.393
+   ],
+   [
+    "and",
+    23.443,
+    23.518
+   ],
+   [
+    "all.",
+    23.593,
+    23.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s996_009": {
+  "start": 24.175,
+  "end": 27.29,
+  "onsets": [],
+  "text": "At the hospital, the other team's bear is holding his hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    24.243,
+    24.318
+   ],
+   [
+    "the",
+    24.343,
+    24.393
+   ],
+   [
+    "hospital,",
+    24.443,
+    24.943
+   ],
+   [
+    "the",
+    24.993,
+    25.068
+   ],
+   [
+    "other",
+    25.118,
+    25.318
+   ],
+   [
+    "team's",
+    25.368,
+    25.693
+   ],
+   [
+    "bear",
+    25.768,
+    26.043
+   ],
+   [
+    "is",
+    26.093,
+    26.193
+   ],
+   [
+    "holding",
+    26.243,
+    26.593
+   ],
+   [
+    "his",
+    26.618,
+    26.743
+   ],
+   [
+    "hand.",
+    26.793,
+    27.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
