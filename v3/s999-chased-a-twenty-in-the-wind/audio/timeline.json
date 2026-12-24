@@ -1,0 +1,637 @@
+{
+ "s999_001": {
+  "start": 0.0,
+  "end": 4.045,
+  "onsets": [],
+  "text": "This girl chased some money and ended up far out at sea. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "chased",
+    0.526,
+    0.826
+   ],
+   [
+    "some",
+    0.876,
+    1.051
+   ],
+   [
+    "money",
+    1.101,
+    1.376
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "ended",
+    1.551,
+    1.801
+   ],
+   [
+    "up",
+    1.826,
+    1.976
+   ],
+   [
+    "far",
+    2.051,
+    2.301
+   ],
+   [
+    "out",
+    2.351,
+    2.501
+   ],
+   [
+    "at",
+    2.526,
+    2.626
+   ],
+   [
+    "sea.",
+    2.726,
+    3.01
+   ],
+   [
+    "Here's",
+    3.351,
+    3.601
+   ],
+   [
+    "why.",
+    3.676,
+    4.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s999_002": {
+  "start": 4.045,
+  "end": 6.795,
+  "onsets": [],
+  "text": "It's all she's got till Friday, and the wind takes it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.326,
+    4.426
+   ],
+   [
+    "all",
+    4.476,
+    4.651
+   ],
+   [
+    "she's",
+    4.701,
+    4.851
+   ],
+   [
+    "got",
+    4.901,
+    5.08
+   ],
+   [
+    "till",
+    5.151,
+    5.276
+   ],
+   [
+    "Friday,",
+    5.351,
+    5.801
+   ],
+   [
+    "and",
+    5.851,
+    5.926
+   ],
+   [
+    "the",
+    5.951,
+    6.001
+   ],
+   [
+    "wind",
+    6.076,
+    6.29
+   ],
+   [
+    "takes",
+    6.351,
+    6.651
+   ],
+   [
+    "it.",
+    6.701,
+    6.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s999_003": {
+  "start": 6.795,
+  "end": 9.515,
+  "onsets": [],
+  "text": "It goes under a bench, and she goes under the bench.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.201,
+    7.276
+   ],
+   [
+    "goes",
+    7.326,
+    7.551
+   ],
+   [
+    "under",
+    7.576,
+    7.751
+   ],
+   [
+    "a",
+    7.776,
+    7.826
+   ],
+   [
+    "bench,",
+    7.901,
+    8.201
+   ],
+   [
+    "and",
+    8.251,
+    8.326
+   ],
+   [
+    "she",
+    8.376,
+    8.451
+   ],
+   [
+    "goes",
+    8.501,
+    8.751
+   ],
+   [
+    "under",
+    8.776,
+    8.926
+   ],
+   [
+    "the",
+    8.951,
+    9.001
+   ],
+   [
+    "bench.",
+    9.051,
+    9.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s999_004": {
+  "start": 9.515,
+  "end": 12.425,
+  "onsets": [],
+  "text": "It goes over a fence, and she goes over the fence.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    9.801,
+    9.851
+   ],
+   [
+    "goes",
+    9.901,
+    10.076
+   ],
+   [
+    "over",
+    10.101,
+    10.276
+   ],
+   [
+    "a",
+    10.301,
+    10.351
+   ],
+   [
+    "fence,",
+    10.426,
+    10.726
+   ],
+   [
+    "and",
+    10.776,
+    10.851
+   ],
+   [
+    "she",
+    10.901,
+    10.976
+   ],
+   [
+    "goes",
+    11.026,
+    11.251
+   ],
+   [
+    "over",
+    11.276,
+    11.426
+   ],
+   [
+    "the",
+    11.451,
+    11.501
+   ],
+   [
+    "fence.",
+    11.576,
+    11.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s999_005": {
+  "start": 12.425,
+  "end": 15.745,
+  "onsets": [],
+  "text": "It slides down to the water and up a long metal ramp.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    12.709,
+    12.809
+   ],
+   [
+    "slides",
+    12.884,
+    13.309
+   ],
+   [
+    "down",
+    13.359,
+    13.609
+   ],
+   [
+    "to",
+    13.659,
+    13.709
+   ],
+   [
+    "the",
+    13.734,
+    13.784
+   ],
+   [
+    "water",
+    13.834,
+    14.134
+   ],
+   [
+    "and",
+    14.184,
+    14.259
+   ],
+   [
+    "up",
+    14.284,
+    14.434
+   ],
+   [
+    "a",
+    14.484,
+    14.534
+   ],
+   [
+    "long",
+    14.609,
+    14.959
+   ],
+   [
+    "metal",
+    15.009,
+    15.284
+   ],
+   [
+    "ramp.",
+    15.334,
+    15.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s999_006": {
+  "start": 15.745,
+  "end": 19.055,
+  "onsets": [],
+  "text": "She dives on it, she's got it, and the ramp goes up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    16.109,
+    16.184
+   ],
+   [
+    "dives",
+    16.259,
+    16.634
+   ],
+   [
+    "on",
+    16.684,
+    16.834
+   ],
+   [
+    "it,",
+    16.884,
+    16.984
+   ],
+   [
+    "she's",
+    17.059,
+    17.234
+   ],
+   [
+    "got",
+    17.309,
+    17.559
+   ],
+   [
+    "it,",
+    17.609,
+    17.684
+   ],
+   [
+    "and",
+    17.734,
+    17.809
+   ],
+   [
+    "the",
+    17.834,
+    17.884
+   ],
+   [
+    "ramp",
+    17.934,
+    18.19
+   ],
+   [
+    "goes",
+    18.259,
+    18.484
+   ],
+   [
+    "up.",
+    18.534,
+    18.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s999_007": {
+  "start": 19.055,
+  "end": 21.405,
+  "onsets": [],
+  "text": "It's a ship, it's full of cars, and it's leaving.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    19.109,
+    19.234
+   ],
+   [
+    "a",
+    19.259,
+    19.309
+   ],
+   [
+    "ship,",
+    19.409,
+    19.68
+   ],
+   [
+    "it's",
+    19.809,
+    19.959
+   ],
+   [
+    "full",
+    20.009,
+    20.134
+   ],
+   [
+    "of",
+    20.159,
+    20.234
+   ],
+   [
+    "cars,",
+    20.309,
+    20.709
+   ],
+   [
+    "and",
+    20.759,
+    20.834
+   ],
+   [
+    "it's",
+    20.859,
+    20.984
+   ],
+   [
+    "leaving.",
+    21.034,
+    21.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s999_008": {
+  "start": 21.405,
+  "end": 23.945,
+  "onsets": [],
+  "text": "The captain says a ticket's twenty dollars.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.809,
+    21.859
+   ],
+   [
+    "captain",
+    21.909,
+    22.284
+   ],
+   [
+    "says",
+    22.334,
+    22.484
+   ],
+   [
+    "a",
+    22.509,
+    22.559
+   ],
+   [
+    "ticket's",
+    22.634,
+    23.009
+   ],
+   [
+    "twenty",
+    23.059,
+    23.309
+   ],
+   [
+    "dollars.",
+    23.359,
+    23.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s999_009": {
+  "start": 23.945,
+  "end": 27.35,
+  "onsets": [],
+  "text": "A seagull lands, takes it out of her hand, and flies home.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    24.199,
+    24.359
+   ],
+   [
+    "seagull",
+    24.359,
+    24.684
+   ],
+   [
+    "lands,",
+    24.734,
+    25.159
+   ],
+   [
+    "takes",
+    25.234,
+    25.459
+   ],
+   [
+    "it",
+    25.484,
+    25.509
+   ],
+   [
+    "out",
+    25.609,
+    25.659
+   ],
+   [
+    "of",
+    25.709,
+    25.734
+   ],
+   [
+    "her",
+    25.759,
+    25.859
+   ],
+   [
+    "hand,",
+    25.909,
+    26.234
+   ],
+   [
+    "and",
+    26.284,
+    26.359
+   ],
+   [
+    "flies",
+    26.434,
+    26.834
+   ],
+   [
+    "home.",
+    26.884,
+    27.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
