@@ -1,0 +1,18 @@
+{
+ "stub": "s735-built-a-blanket-fort",
+ "mode": "plain",
+ "phonemes": 562,
+ "batches": [
+  [
+   273,
+   288
+  ]
+ ],
+ "take_s": 29.617,
+ "words": 104,
+ "words_per_s": 3.51,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.404,
+ "problems": []
+}

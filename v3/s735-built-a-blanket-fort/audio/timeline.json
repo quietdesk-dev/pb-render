@@ -1,0 +1,657 @@
+{
+ "s735_001": {
+  "start": 0.0,
+  "end": 4.075,
+  "onsets": [],
+  "text": "This guy built a blanket fort, and the fire department came. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "built",
+    0.551,
+    0.751
+   ],
+   [
+    "a",
+    0.776,
+    0.826
+   ],
+   [
+    "blanket",
+    0.901,
+    1.276
+   ],
+   [
+    "fort,",
+    1.351,
+    1.626
+   ],
+   [
+    "and",
+    1.676,
+    1.751
+   ],
+   [
+    "the",
+    1.776,
+    1.826
+   ],
+   [
+    "fire",
+    1.901,
+    2.201
+   ],
+   [
+    "department",
+    2.251,
+    2.67
+   ],
+   [
+    "came.",
+    2.726,
+    3.02
+   ],
+   [
+    "Here's",
+    3.401,
+    3.651
+   ],
+   [
+    "why.",
+    3.726,
+    4.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s735_002": {
+  "start": 4.075,
+  "end": 7.985,
+  "onsets": [],
+  "text": "It has three rooms, a snack bar, and a roof made of blankets.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    4.401,
+    4.451
+   ],
+   [
+    "has",
+    4.476,
+    4.626
+   ],
+   [
+    "three",
+    4.701,
+    4.926
+   ],
+   [
+    "rooms,",
+    5.001,
+    5.426
+   ],
+   [
+    "a",
+    5.501,
+    5.551
+   ],
+   [
+    "snack",
+    5.626,
+    5.91
+   ],
+   [
+    "bar,",
+    5.976,
+    6.301
+   ],
+   [
+    "and",
+    6.351,
+    6.426
+   ],
+   [
+    "a",
+    6.451,
+    6.501
+   ],
+   [
+    "roof",
+    6.576,
+    6.801
+   ],
+   [
+    "made",
+    6.851,
+    7.026
+   ],
+   [
+    "of",
+    7.051,
+    7.101
+   ],
+   [
+    "blankets.",
+    7.151,
+    7.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s735_003": {
+  "start": 7.985,
+  "end": 11.245,
+  "onsets": [],
+  "text": "It's dark in there, so he pulls a lamp inside and leaves it on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    8.051,
+    8.201
+   ],
+   [
+    "dark",
+    8.276,
+    8.551
+   ],
+   [
+    "in",
+    8.601,
+    8.701
+   ],
+   [
+    "there,",
+    8.751,
+    8.926
+   ],
+   [
+    "so",
+    9.001,
+    9.101
+   ],
+   [
+    "he",
+    9.126,
+    9.201
+   ],
+   [
+    "pulls",
+    9.251,
+    9.476
+   ],
+   [
+    "a",
+    9.501,
+    9.551
+   ],
+   [
+    "lamp",
+    9.601,
+    9.851
+   ],
+   [
+    "inside",
+    9.901,
+    10.376
+   ],
+   [
+    "and",
+    10.401,
+    10.476
+   ],
+   [
+    "leaves",
+    10.526,
+    10.751
+   ],
+   [
+    "it",
+    10.776,
+    10.826
+   ],
+   [
+    "on.",
+    10.876,
+    11.14
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s735_004": {
+  "start": 11.245,
+  "end": 14.495,
+  "onsets": [],
+  "text": "An old light bulb can get to four hundred degrees.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "An",
+    11.601,
+    11.676
+   ],
+   [
+    "old",
+    11.726,
+    11.951
+   ],
+   [
+    "light",
+    12.001,
+    12.226
+   ],
+   [
+    "bulb",
+    12.276,
+    12.501
+   ],
+   [
+    "can",
+    12.551,
+    12.626
+   ],
+   [
+    "get",
+    12.676,
+    12.801
+   ],
+   [
+    "to",
+    12.851,
+    12.926
+   ],
+   [
+    "four",
+    13.001,
+    13.201
+   ],
+   [
+    "hundred",
+    13.251,
+    13.501
+   ],
+   [
+    "degrees.",
+    13.551,
+    14.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s735_005": {
+  "start": 14.495,
+  "end": 16.985,
+  "onsets": [],
+  "text": "He's asleep when the roof starts to smoke.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    14.778,
+    14.903
+   ],
+   [
+    "asleep",
+    14.953,
+    15.378
+   ],
+   [
+    "when",
+    15.428,
+    15.503
+   ],
+   [
+    "the",
+    15.528,
+    15.603
+   ],
+   [
+    "roof",
+    15.678,
+    15.903
+   ],
+   [
+    "starts",
+    15.953,
+    16.27
+   ],
+   [
+    "to",
+    16.328,
+    16.403
+   ],
+   [
+    "smoke.",
+    16.478,
+    16.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s735_006": {
+  "start": 16.985,
+  "end": 20.225,
+  "onsets": [],
+  "text": "The alarm goes off, and he crawls out the back door of the fort.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.228,
+    17.278
+   ],
+   [
+    "alarm",
+    17.378,
+    17.778
+   ],
+   [
+    "goes",
+    17.828,
+    18.078
+   ],
+   [
+    "off,",
+    18.128,
+    18.378
+   ],
+   [
+    "and",
+    18.428,
+    18.503
+   ],
+   [
+    "he",
+    18.528,
+    18.603
+   ],
+   [
+    "crawls",
+    18.678,
+    18.953
+   ],
+   [
+    "out",
+    18.978,
+    19.103
+   ],
+   [
+    "the",
+    19.128,
+    19.178
+   ],
+   [
+    "back",
+    19.228,
+    19.4
+   ],
+   [
+    "door",
+    19.503,
+    19.728
+   ],
+   [
+    "of",
+    19.753,
+    19.828
+   ],
+   [
+    "the",
+    19.828,
+    19.878
+   ],
+   [
+    "fort.",
+    19.953,
+    20.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s735_007": {
+  "start": 20.225,
+  "end": 23.645,
+  "onsets": [],
+  "text": "The firefighters drag the smoking blanket into the snow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.703,
+    20.753
+   ],
+   [
+    "firefighters",
+    20.828,
+    21.553
+   ],
+   [
+    "drag",
+    21.628,
+    21.928
+   ],
+   [
+    "the",
+    21.953,
+    22.003
+   ],
+   [
+    "smoking",
+    22.078,
+    22.503
+   ],
+   [
+    "blanket",
+    22.553,
+    22.903
+   ],
+   [
+    "into",
+    22.928,
+    23.078
+   ],
+   [
+    "the",
+    23.103,
+    23.178
+   ],
+   [
+    "snow.",
+    23.253,
+    23.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s735_008": {
+  "start": 23.645,
+  "end": 26.665,
+  "onsets": [],
+  "text": "Then one of them looks inside, and he doesn't come back out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    24.003,
+    24.178
+   ],
+   [
+    "one",
+    24.228,
+    24.328
+   ],
+   [
+    "of",
+    24.353,
+    24.403
+   ],
+   [
+    "them",
+    24.428,
+    24.578
+   ],
+   [
+    "looks",
+    24.628,
+    24.828
+   ],
+   [
+    "inside,",
+    24.878,
+    25.428
+   ],
+   [
+    "and",
+    25.478,
+    25.553
+   ],
+   [
+    "he",
+    25.578,
+    25.653
+   ],
+   [
+    "doesn't",
+    25.703,
+    25.953
+   ],
+   [
+    "come",
+    26.003,
+    26.153
+   ],
+   [
+    "back",
+    26.203,
+    26.428
+   ],
+   [
+    "out.",
+    26.478,
+    26.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s735_009": {
+  "start": 26.665,
+  "end": 29.32,
+  "onsets": [],
+  "text": "He and his partner stay for the rest of the movie.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    27.078,
+    27.253
+   ],
+   [
+    "and",
+    27.278,
+    27.353
+   ],
+   [
+    "his",
+    27.378,
+    27.478
+   ],
+   [
+    "partner",
+    27.528,
+    27.903
+   ],
+   [
+    "stay",
+    27.953,
+    28.178
+   ],
+   [
+    "for",
+    28.228,
+    28.278
+   ],
+   [
+    "the",
+    28.328,
+    28.403
+   ],
+   [
+    "rest",
+    28.453,
+    28.653
+   ],
+   [
+    "of",
+    28.678,
+    28.778
+   ],
+   [
+    "the",
+    28.778,
+    28.828
+   ],
+   [
+    "movie.",
+    28.878,
+    29.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
