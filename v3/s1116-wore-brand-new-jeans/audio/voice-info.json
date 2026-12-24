@@ -1,0 +1,18 @@
+{
+ "stub": "s1116-wore-brand-new-jeans",
+ "mode": "plain",
+ "phonemes": 550,
+ "batches": [
+  [
+   290,
+   259
+  ]
+ ],
+ "take_s": 29.681,
+ "words": 106,
+ "words_per_s": 3.57,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.342,
+ "problems": []
+}

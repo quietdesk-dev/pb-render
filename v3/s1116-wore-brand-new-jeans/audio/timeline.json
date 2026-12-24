@@ -1,0 +1,667 @@
+{
+ "s1116_001": {
+  "start": 0.0,
+  "end": 3.495,
+  "onsets": [],
+  "text": "This guy wore new jeans and turned blue. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "wore",
+    0.551,
+    0.751
+   ],
+   [
+    "new",
+    0.801,
+    0.951
+   ],
+   [
+    "jeans",
+    1.001,
+    1.451
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "turned",
+    1.651,
+    1.951
+   ],
+   [
+    "blue.",
+    2.026,
+    2.33
+   ],
+   [
+    "Here's",
+    2.526,
+    2.776
+   ],
+   [
+    "why.",
+    2.851,
+    3.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1116_002": {
+  "start": 3.495,
+  "end": 6.125,
+  "onsets": [],
+  "text": "The tag says wash first, so he pulls off the tag.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    3.551,
+    3.601
+   ],
+   [
+    "tag",
+    3.651,
+    3.901
+   ],
+   [
+    "says",
+    3.951,
+    4.151
+   ],
+   [
+    "wash",
+    4.226,
+    4.526
+   ],
+   [
+    "first,",
+    4.601,
+    4.876
+   ],
+   [
+    "so",
+    4.926,
+    5.026
+   ],
+   [
+    "he",
+    5.051,
+    5.126
+   ],
+   [
+    "pulls",
+    5.176,
+    5.401
+   ],
+   [
+    "off",
+    5.451,
+    5.62
+   ],
+   [
+    "the",
+    5.676,
+    5.726
+   ],
+   [
+    "tag.",
+    5.776,
+    6.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1116_003": {
+  "start": 6.125,
+  "end": 9.345,
+  "onsets": [],
+  "text": "It's a hot day, and dark dye comes off on wet skin.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    6.526,
+    6.651
+   ],
+   [
+    "a",
+    6.676,
+    6.701
+   ],
+   [
+    "hot",
+    6.751,
+    7.001
+   ],
+   [
+    "day,",
+    7.051,
+    7.276
+   ],
+   [
+    "and",
+    7.326,
+    7.401
+   ],
+   [
+    "dark",
+    7.451,
+    7.63
+   ],
+   [
+    "dye",
+    7.751,
+    8.0
+   ],
+   [
+    "comes",
+    8.051,
+    8.251
+   ],
+   [
+    "off",
+    8.301,
+    8.476
+   ],
+   [
+    "on",
+    8.501,
+    8.651
+   ],
+   [
+    "wet",
+    8.701,
+    8.876
+   ],
+   [
+    "skin.",
+    8.951,
+    9.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1116_004": {
+  "start": 9.345,
+  "end": 12.415,
+  "onsets": [],
+  "text": "He wipes his hands on his legs, then he wipes his face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.701,
+    9.776
+   ],
+   [
+    "wipes",
+    9.826,
+    10.076
+   ],
+   [
+    "his",
+    10.101,
+    10.226
+   ],
+   [
+    "hands",
+    10.276,
+    10.526
+   ],
+   [
+    "on",
+    10.551,
+    10.626
+   ],
+   [
+    "his",
+    10.651,
+    10.776
+   ],
+   [
+    "legs,",
+    10.851,
+    11.176
+   ],
+   [
+    "then",
+    11.226,
+    11.326
+   ],
+   [
+    "he",
+    11.351,
+    11.426
+   ],
+   [
+    "wipes",
+    11.476,
+    11.726
+   ],
+   [
+    "his",
+    11.751,
+    11.876
+   ],
+   [
+    "face.",
+    11.926,
+    12.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1116_005": {
+  "start": 12.415,
+  "end": 15.325,
+  "onsets": [],
+  "text": "His mom looks up, and she thinks he can't breathe.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    12.751,
+    12.901
+   ],
+   [
+    "mom",
+    12.976,
+    13.276
+   ],
+   [
+    "looks",
+    13.326,
+    13.526
+   ],
+   [
+    "up,",
+    13.576,
+    13.726
+   ],
+   [
+    "and",
+    13.776,
+    13.851
+   ],
+   [
+    "she",
+    13.901,
+    13.976
+   ],
+   [
+    "thinks",
+    14.026,
+    14.176
+   ],
+   [
+    "he",
+    14.201,
+    14.276
+   ],
+   [
+    "can't",
+    14.326,
+    14.55
+   ],
+   [
+    "breathe.",
+    14.601,
+    14.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1116_006": {
+  "start": 15.325,
+  "end": 17.935,
+  "onsets": [],
+  "text": "She drives him to the ER on the sidewalk.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    15.656,
+    15.731
+   ],
+   [
+    "drives",
+    15.781,
+    16.131
+   ],
+   [
+    "him",
+    16.156,
+    16.306
+   ],
+   [
+    "to",
+    16.356,
+    16.381
+   ],
+   [
+    "the",
+    16.431,
+    16.481
+   ],
+   [
+    "ER",
+    16.756,
+    16.806
+   ],
+   [
+    "on",
+    16.806,
+    17.206
+   ],
+   [
+    "the",
+    17.206,
+    17.281
+   ],
+   [
+    "sidewalk.",
+    17.356,
+    17.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1116_007": {
+  "start": 17.935,
+  "end": 20.975,
+  "onsets": [],
+  "text": "Four nurses run in, and one of them wipes his arm.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Four",
+    18.356,
+    18.556
+   ],
+   [
+    "nurses",
+    18.606,
+    19.006
+   ],
+   [
+    "run",
+    19.081,
+    19.256
+   ],
+   [
+    "in,",
+    19.306,
+    19.506
+   ],
+   [
+    "and",
+    19.581,
+    19.656
+   ],
+   [
+    "one",
+    19.706,
+    19.806
+   ],
+   [
+    "of",
+    19.831,
+    19.881
+   ],
+   [
+    "them",
+    19.931,
+    20.106
+   ],
+   [
+    "wipes",
+    20.181,
+    20.431
+   ],
+   [
+    "his",
+    20.456,
+    20.581
+   ],
+   [
+    "arm.",
+    20.656,
+    20.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1116_008": {
+  "start": 20.975,
+  "end": 24.765,
+  "onsets": [],
+  "text": "A man went to the ER for this once, and it was his pants too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.406,
+    21.456
+   ],
+   [
+    "man",
+    21.506,
+    21.781
+   ],
+   [
+    "went",
+    21.831,
+    21.956
+   ],
+   [
+    "to",
+    22.006,
+    22.056
+   ],
+   [
+    "the",
+    22.081,
+    22.181
+   ],
+   [
+    "ER",
+    22.231,
+    22.631
+   ],
+   [
+    "for",
+    22.681,
+    22.781
+   ],
+   [
+    "this",
+    22.831,
+    23.006
+   ],
+   [
+    "once,",
+    23.081,
+    23.381
+   ],
+   [
+    "and",
+    23.456,
+    23.531
+   ],
+   [
+    "it",
+    23.556,
+    23.606
+   ],
+   [
+    "was",
+    23.656,
+    23.756
+   ],
+   [
+    "his",
+    23.781,
+    23.89
+   ],
+   [
+    "pants",
+    23.981,
+    24.3
+   ],
+   [
+    "too.",
+    24.381,
+    24.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1116_009": {
+  "start": 24.765,
+  "end": 29.42,
+  "onsets": [],
+  "text": "In the morning, there's a perfect blue guy on his white sheets, with his arms up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    25.206,
+    25.306
+   ],
+   [
+    "the",
+    25.306,
+    25.356
+   ],
+   [
+    "morning,",
+    25.406,
+    25.86
+   ],
+   [
+    "there's",
+    25.981,
+    26.131
+   ],
+   [
+    "a",
+    26.131,
+    26.281
+   ],
+   [
+    "perfect",
+    26.281,
+    26.731
+   ],
+   [
+    "blue",
+    26.806,
+    27.031
+   ],
+   [
+    "guy",
+    27.106,
+    27.431
+   ],
+   [
+    "on",
+    27.531,
+    27.581
+   ],
+   [
+    "his",
+    27.606,
+    27.731
+   ],
+   [
+    "white",
+    27.781,
+    28.006
+   ],
+   [
+    "sheets,",
+    28.081,
+    28.431
+   ],
+   [
+    "with",
+    28.481,
+    28.556
+   ],
+   [
+    "his",
+    28.581,
+    28.706
+   ],
+   [
+    "arms",
+    28.756,
+    29.056
+   ],
+   [
+    "up.",
+    29.106,
+    29.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
