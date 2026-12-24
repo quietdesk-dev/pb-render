@@ -1,0 +1,206 @@
+name: train
+run-name: train ${{ inputs.tag }}
+# TRAIN (2026-12-23): several FINISHED Shorts in one run. The machines are set up once, then draw their part of Short 1, 2, 3 ...; other machines join each Short as soon as its parts are in,
+# run the gates and upload it at once as its own artifact short-<spec>-<run id>. How to use it: finish/TRAIN.md. The old way (one Short per run) = k15short.yml, unchanged.
+# The work itself is NOT copied here: for every Short the train checks out that Short's own commit and runs the steps of the k15short.yml in that commit, by their names (KEEP THOSE NAMES), so drawing,
+# clips, encoder, mix and gates are always the same as the old way. If a name is missing, that Short fails with a clear message and the others go on.
+# Parts travel AES-256 encrypted (K8_MX_KEY secret), kept 1 day, like k15short.yml. The list of artifacts is read with the run's own token, not with the shared GitHub API limit.
+on:
+  workflow_dispatch:
+    inputs:
+      list: { description: "one Short per line (or ;; between them): branch | spec | stub | title | force (1 = render even if a cheap gate FAILs)", required: true }
+      draw: { description: "machines that draw (1-12)", required: false, default: "6" }
+      join: { description: "machines that join + check (1-4)", required: false, default: "2" }
+      tag: { description: "your own word, to find the run", required: false, default: "" }
+permissions:
+  contents: read
+  actions: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs: { shorts: "${{ steps.p.outputs.shorts }}", machines: "${{ steps.p.outputs.machines }}" }
+    steps:
+      - id: p
+        env: { LIST: "${{ inputs.list }}", DRAW: "${{ inputs.draw }}", JOIN: "${{ inputs.join }}" }
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.error, urllib.parse, urllib.request
+          repo = os.environ['GITHUB_REPOSITORY']; bad = []; shorts = []
+          heads = dict(reversed(l.split('\t')) for l in subprocess.check_output(['git', 'ls-remote', '--heads', f'https://github.com/{repo}'], text=True).splitlines())
+          for n, line in enumerate(l.strip() for l in re.split(r'\n|;;', os.environ['LIST'])):
+              if not line or line.startswith('#'): continue
+              f = [x.strip() for x in line.split('|')]
+              if len(f) not in (4, 5): bad.append(f'line {n + 1}: need branch | spec | stub | title | force: {line}'); continue
+              ref, spec, stub, title = f[:4]; force = f[4] if len(f) == 5 else ''
+              sha = ref if re.fullmatch(r'[0-9a-f]{40}', ref) else heads.get('refs/heads/' + ref, '')
+              if not sha: bad.append(f'{spec}: no branch "{ref}" (a commit needs all 40 characters)')
+              if not re.fullmatch(r'[A-Za-z0-9_]+', spec): bad.append(f'bad spec name: {spec}')
+              if not re.fullmatch(r'[A-Za-z0-9._-]+', stub): bad.append(f'{spec}: bad stub: {stub}')
+              if not title or re.search(r'[<>:"/\\|?*]', title): bad.append(f'{spec}: the title is a file name: none of < > : " / \\ | ? *')
+              if force not in ('', '0', '1'): bad.append(f'{spec}: force is 1 or empty')
+              if any(s['spec'] == spec for s in shorts): bad.append(f'{spec}: twice in the list')
+              if sha and not bad:
+                  for p in (f'kit/wide/{spec}.js', f'v3/{stub}/audio/timeline.json'):
+                      try: urllib.request.urlopen(urllib.request.Request(f'https://raw.githubusercontent.com/{repo}/{sha}/{urllib.parse.quote(p)}', method='HEAD'), timeout=20)
+                      except urllib.error.HTTPError as e:
+                          if e.code == 404: bad.append(f'{spec}: {p} is not on {ref}')
+                      except Exception: pass
+              shorts.append(dict(ref=ref, sha=sha, spec=spec, stub=stub, title=title, force='1' if force == '1' else '0'))
+          if not shorts: bad.append('the list is empty')
+          if len(shorts) > 60: bad.append('more than 60 Shorts: make two trains')
+          if bad: print('\n'.join('::error::' + b for b in bad)); raise SystemExit(1)
+          D = max(1, min(12, int(os.environ['DRAW']))); J = max(1, min(4, int(os.environ['JOIN'])))
+          for s in shorts: print(s)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as o:
+              o.write('shorts=' + json.dumps(shorts) + '\nmachines=' + json.dumps([f'draw {i}/{D}' for i in range(D)] + [f'join {i}/{J} of {D}' for i in range(J)]) + '\n')
+          PY
+  machine:
+    needs: plan
+    name: ${{ matrix.role }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    continue-on-error: true   # one lost machine does not stop the train; the report job decides if the run is green
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix: { role: "${{ fromJSON(needs.plan.outputs.machines) }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: "24" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Cache ffmpeg
+        id: ffcache
+        uses: actions/cache@v4
+        with: { path: ~/ffmpeg, key: ffmpeg-btbn-n9.0-linux64-gpl-v1 }
+      - name: Get ffmpeg
+        if: steps.ffcache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/ffmpeg
+          curl -sSL -o /tmp/ff.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-linux64-gpl-9.1.tar.xz
+          tar -xJf /tmp/ff.tar.xz -C ~/ffmpeg --strip-components=2 --wildcards '*/bin/ffmpeg' '*/bin/ffprobe'
+          rm /tmp/ff.tar.xz
+      - name: Cache Playwright browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ hashFiles('package.json') }}-v1
+      - name: Tools (fonts, numpy, Playwright)
+        run: |
+          set -euo pipefail
+          echo "$HOME/ffmpeg" >> "$GITHUB_PATH"
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          for i in 1 2 3; do sudo timeout -k 5 100 apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive timeout -k 5 150 apt-get install -y -qq ttf-mscorefonts-installer fontconfig fonts-dejavu-core > /dev/null && break; echo "apt try $i failed"; sudo dpkg --configure -a > /dev/null 2>&1 || true; sleep 5; done
+          sudo fc-cache -f > /dev/null
+          for f in "Arial Black" "Arial"; do m=$(fc-match "$f" --format '%{family}'); case "$m" in "$f"*) ;; *) echo "::error::font $f -> $m"; exit 1;; esac; done
+          pip install -q numpy==2.5.4 opencv-python-headless pillow scipy
+          npm install --no-audit --no-fund --silent
+          for i in 1 2 3; do timeout -k 5 240 npx playwright install --with-deps chromium > /dev/null && break; echo "playwright try $i failed"; sleep 5; done
+          cp package.json "$RUNNER_TEMP/package.setup.json"
+          mkdir -p "$RUNNER_TEMP/trainlib"; cd "$RUNNER_TEMP/trainlib"; npm install --no-audit --no-fund --silent --ignore-scripts --prefix . @actions/artifact@2.3.2 js-yaml@4.1.0
+      - name: Ride
+        uses: actions/github-script@v7
+        env:
+          SHORTS: ${{ needs.plan.outputs.shorts }}
+          ROLE: ${{ matrix.role }}
+          TOKEN_GH: ${{ github.token }}
+          K8_MX_KEY: ${{ secrets.K8_MX_KEY }}
+        with:
+          script: |
+            const fs = require('fs'), path = require('path'), { spawn } = require('child_process');
+            const TMP = process.env.RUNNER_TEMP, WS = process.env.GITHUB_WORKSPACE, RUN = process.env.GITHUB_RUN_ID, T0 = Date.now();
+            const { DefaultArtifactClient } = require(TMP + '/trainlib/node_modules/@actions/artifact'), yaml = require(TMP + '/trainlib/node_modules/js-yaml');
+            const A = new DefaultArtifactClient(), SHORTS = JSON.parse(process.env.SHORTS), [, KIND, me, of, d] = process.env.ROLE.match(/^(\w+) (\d+)\/(\d+)(?: of (\d+))?$/), ME = +me, D = +(d || of);
+            const LAST_START = 315 * 60e3, STALL = 10 * 60e3;   // no new Short after 5 h 15 (the job ends at 5 h 55); a part that is 10 min late is drawn by the joining machine itself
+            const KEY = process.env.K8_MX_KEY, TOKEN = process.env.TOKEN_GH, sleep = (ms) => new Promise((r) => setTimeout(r, ms)), rm = (...p) => p.forEach((x) => fs.rmSync(x, { recursive: true, force: true }));
+            const sec = (t) => Math.round((Date.now() - t) / 1000) + ' s';
+            // the programs we start get no tokens and no key (only the steps that ask for one, as in k15short.yml)
+            const BASE = Object.fromEntries(Object.entries(process.env).filter(([k]) => !/^(ACTIONS_|INPUT_|K8_MX_KEY$|TOKEN_GH$|SHORTS$)/.test(k)));
+            Object.assign(BASE, { PB_BROWSER_CHANNEL: 'chromium', PB_PLATES_BASE: WS + '/plates', PB_PLAYWRIGHT: WS + '/node_modules/playwright/index.mjs', PB_CLIPLIB: WS + '/cliplib' });
+            const sh = (args, env) => new Promise((res) => { const c = spawn('bash', args, { cwd: WS, env, stdio: ['ignore', 'inherit', 'inherit'] }); c.on('close', (code, sig) => res(code === null ? 'signal ' + sig : code)); c.on('error', (e) => res(String(e))); });
+            let Y = null, libV = null;
+            async function step(job, name, S, extra = {}) {   // run one step of the Short's own k15short.yml
+              const st = ((Y.jobs[job] || {}).steps || []).find((x) => (x.name || '').startsWith(name)); if (!st || !st.run) throw new Error(`k15short.yml on ${S.ref} has no step "${name}" in job ${job}`);
+              const f = TMP + '/step.sh', out = TMP + '/step.out'; fs.writeFileSync(f, st.run); fs.writeFileSync(out, '');
+              const env = { ...BASE, SPEC: S.spec, STUB: S.stub, TITLE: S.title, FORCE: S.force, MODE: 'full', STILLS: '', STEP: '2', PLATES: 'lib', MIXER: 'v3lmix.py', GITHUB_OUTPUT: out, GITHUB_ENV: TMP + '/step.env', ...extra };
+              if (st.env && 'K8_MX_KEY' in st.env) env.K8_MX_KEY = KEY; if (st.env && 'GH_TOKEN' in st.env) env.GH_TOKEN = TOKEN;
+              const t = Date.now(), c = await sh(['-e', f], env); core.info(`-- ${S.spec} ${name}: ${sec(t)}`); if (c !== 0) throw new Error(`step "${name}" stopped (${c})`);
+              return Object.fromEntries(fs.readFileSync(out, 'utf8').split('\n').filter((l) => l.includes('=')).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1)]));
+            }
+            async function prepare(S) {   // a clean folder on the Short's own commit + its clips
+              rm(...['out', 'part', 'parts', 'penc', 'encparts', 'draw.log', '../tools'].map((x) => path.join(WS, x))); const t = Date.now();
+              const c = await sh(['-c', `for i in 1 2 3; do git fetch -q --depth 1 origin ${S.sha} && break; sleep 10; done; git checkout -q -f --detach ${S.sha} && git clean -fdq -e /cliplib && mkdir -p ../tools out/gates && cp tools/*.py ../tools/`], BASE);
+              if (c !== 0) throw new Error(`could not check out ${S.ref} ${S.sha}`); core.info(`-- ${S.spec} checkout: ${sec(t)}`);
+              if (fs.readFileSync(WS + '/package.json', 'utf8') !== fs.readFileSync(TMP + '/package.setup.json', 'utf8')) throw new Error(`package.json on ${S.ref} is not the one on this train's branch: render this Short with k15short.yml`);
+              Y = yaml.load(fs.readFileSync(WS + '/.github/workflows/k15short.yml', 'utf8')); await step('draw', 'Check inputs', S);
+              if (fs.readFileSync(`${WS}/kit/wide/${S.spec}.js`, 'utf8').includes('lib/clips.js')) { const v = JSON.parse(fs.readFileSync(WS + '/kit/lib/cliplib.json', 'utf8')).version;
+                if (v !== libV) { rm(WS + '/cliplib'); libV = null; await step('draw', 'Clip library', S); libV = v; } }   // the big library once; it is the same for every Short
+              await step('draw', 'K13-body clips', S);
+            }
+            async function draw(S, k) { rm(WS + '/part', WS + '/penc'); await step('draw', 'Draw this part', S, { PART: `${k}/${D}` }); await step('draw', 'Encrypt this part', S); rm(WS + '/part'); }
+            // artifacts of this run
+            const list = async () => { for (let t = 1; ; t++) try { return (await A.listArtifacts()).artifacts; } catch (e) { if (t === 6) throw e; await sleep(10e3 * t); } };
+            const find = (L, n) => L.find((a) => a.name === n || a.name.startsWith(n + '-r'));
+            const files = (dir) => fs.readdirSync(dir, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => path.join(e.parentPath || e.path, e.name));
+            async function upload(name, dir, days, level) { for (let t = 1; ; t++) try { await A.uploadArtifact(t === 1 ? name : `${name}-r${t}`, files(dir), dir, { retentionDays: days, compressionLevel: level }); return; }
+              catch (e) { if (t === 1 && /409|already exists|conflict/i.test(e.message)) return core.info(name + ' is already there'); core.info(`upload ${name}, try ${t}: ${e.message}`); if (t === 4) throw e; await sleep(10e3 * t); } }   // a half upload blocks its name: next try = -r2
+            const film = (S) => `short-${S.spec}-${RUN}`, failed = (S) => `FAILED-${S.spec}-${RUN}`, part = (i, k) => `tpart-${i}-${k}`, finished = (L, S) => find(L, film(S)) || find(L, failed(S));
+            const note = (dir, text) => { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(dir + '/WHY.txt', text + '\n'); if (fs.existsSync(WS + '/draw.log')) fs.copyFileSync(WS + '/draw.log', dir + '/draw.log'); };
+
+            async function drawer() { for (const [i, S] of SHORTS.entries()) { const k = (ME + i) % D, t = Date.now(); if (t - T0 > LAST_START) return core.warning('out of time');   // the part moves on by one each Short, so no machine always gets the heavy part
+              const L = await list(); if (finished(L, S) || find(L, part(i, k))) { core.info(`Short ${i + 1} ${S.spec}: nothing to draw any more`); continue; }
+              core.info(`\n===== Short ${i + 1}/${SHORTS.length} ${S.spec}: part ${k}/${D} =====`);
+              try { await prepare(S); await draw(S, k); await upload(part(i, k), WS + '/penc', 1, 0); core.info(`TRAIN Short ${i + 1} ${S.spec} part ${k}: ${sec(t)}`); }
+              catch (e) { core.warning(`${S.spec} part ${k}: ${e.message}`); const dir = TMP + '/partfail'; rm(dir); note(dir, e.message); await upload(part(i, k) + '-FAIL', dir, 1, 6).catch(() => {}); } } }
+
+            async function joinOne(i, S) {
+              await prepare(S); const got = new Set(), tried = new Set(), enc = (k) => `${WS}/encparts/part-${k}`; let last = Date.now();
+              const self = async (k, why) => { core.info(`part ${k} ${why}: drawing it here`); tried.add(k); await draw(S, k); fs.mkdirSync(enc(k), { recursive: true }); fs.renameSync(WS + '/penc/part.tar.enc', enc(k) + '/part.tar.enc'); got.add(k); };
+              for (;;) { const L = await list(); let news = false;
+                for (let k = 0; k < D; k++) { const a = !got.has(k) && find(L, part(i, k)); if (!a) continue;
+                  for (let t = 1; ; t++) try { rm(enc(k)); await A.downloadArtifact(a.id, { path: enc(k) }); if (!fs.existsSync(enc(k) + '/part.tar.enc')) throw new Error('empty'); break; } catch (e) { if (t === 4) throw e; await sleep(10e3 * t); }
+                  got.add(k); last = Date.now(); news = true; }
+                if (got.size === D) break; if (news) continue;
+                const miss = [...Array(D).keys()].filter((k) => !got.has(k)), f = miss.find((k) => find(L, part(i, k) + '-FAIL'));
+                if (f !== undefined) await self(f, 'failed on its machine'); else if (Date.now() - last > STALL) await self(miss[0], 'is late'); else await sleep(12e3); }
+              core.info(`all ${D} parts are in`); await step('short', 'Open the parts', S);
+              const cheap = (await step('short', 'Cheap gates', S)).cheap; if (cheap !== 'PASS' && S.force !== '1') throw new Error('a cheap gate FAILed and force is not 1 (see summary.txt)');
+              await step('short', 'Render + mix', S); await step('short', 'Gates on the render', S);
+              if (!fs.existsSync(`${WS}/out/${S.title}.mp4`)) throw new Error('no film came out');
+            }
+            async function joiner() { for (const [i, S] of SHORTS.entries()) { const t = Date.now(); if (t - T0 > LAST_START) return core.warning('out of time'); if (finished(await list(), S)) continue;
+              const c = TMP + '/claim'; fs.mkdirSync(c, { recursive: true }); fs.writeFileSync(c + '/who.txt', process.env.ROLE);   // the first machine that takes the name gets the Short
+              try { await A.uploadArtifact(`claim-${i}-a${process.env.GITHUB_RUN_ATTEMPT}`, [c + '/who.txt'], c, { retentionDays: 1 }); } catch (e) { if (/409|already exists|conflict/i.test(e.message)) continue; core.info('claim: ' + e.message); }
+              core.info(`\n===== Short ${i + 1}/${SHORTS.length} ${S.spec}: join =====`); let why = '';
+              try { await joinOne(i, S); } catch (e) { why = e.message; core.error(`${S.spec}: ${why}`); note(WS + '/out', why); rm(WS + '/out/silent.mp4'); }
+              await upload(why ? failed(S) : film(S), WS + '/out', 30, 6).catch((e) => core.error(`${S.spec}: upload: ${e.message}`));
+              const sum = fs.existsSync(WS + '/out/summary.txt') ? fs.readFileSync(WS + '/out/summary.txt', 'utf8') : '';
+              await core.summary.addHeading(`${S.title} (${S.spec})`, 3).addRaw(why ? 'NO FILM: ' + why : 'film ready').addCodeBlock(sum).write(); core.info(`TRAIN Short ${i + 1} ${S.spec} ${why ? 'FAILED' : 'READY'} after ${sec(T0)} of riding, join ${sec(t)}`); } }
+            await (KIND === 'draw' ? drawer() : joiner());
+  report:
+    needs: [plan, machine]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Which Shorts are ready
+        env: { SHORTS: "${{ needs.plan.outputs.shorts }}", GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          for i in 1 2 3 4 5; do gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '.artifacts[].name' > names.txt && break; sleep 30; done
+          python3 - <<'PY'
+          import json, os
+          N = open('names.txt').read().split('\n'); run = os.environ['GITHUB_RUN_ID']; again = []
+          has = lambda n: next((x for x in N if x == n or x.startswith(n + '-r')), None)
+          out = ['### Train', '```']
+          for s in json.loads(os.environ['SHORTS']):
+              f = has(f"short-{s['spec']}-{run}"); e = has(f"FAILED-{s['spec']}-{run}"); out.append(f"{'READY  ' + f if f else 'NO FILM ' + (e or '(not reached)')}  {s['title']}")
+              if not f: again.append(' | '.join([s['ref'], s['spec'], s['stub'], s['title'], s['force']]))
+          if again: out += ['', 'Without a film. Repair (see WHY.txt in the FAILED artifact), then start a new train with these lines:'] + again
+          out.append('```'); print('\n'.join(out)); open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write('\n'.join(out) + '\n')
+          raise SystemExit(1 if again else 0)
+          PY
