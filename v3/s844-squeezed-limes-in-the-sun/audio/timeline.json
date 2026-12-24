@@ -1,0 +1,652 @@
+{
+ "s844_001": {
+  "start": 0.0,
+  "end": 4.025,
+  "onsets": [],
+  "text": "This girl made lemonade and woke up covered in burns. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "made",
+    0.551,
+    0.751
+   ],
+   [
+    "lemonade",
+    0.801,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "woke",
+    1.576,
+    1.776
+   ],
+   [
+    "up",
+    1.801,
+    1.94
+   ],
+   [
+    "covered",
+    2.001,
+    2.276
+   ],
+   [
+    "in",
+    2.326,
+    2.426
+   ],
+   [
+    "burns.",
+    2.476,
+    3.0
+   ],
+   [
+    "Here's",
+    3.326,
+    3.576
+   ],
+   [
+    "why.",
+    3.651,
+    4.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s844_002": {
+  "start": 4.025,
+  "end": 8.155,
+  "onsets": [],
+  "text": "It's a hot day by the pool, and she squeezes a whole bag of limes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.351,
+    4.426
+   ],
+   [
+    "a",
+    4.451,
+    4.476
+   ],
+   [
+    "hot",
+    4.526,
+    4.776
+   ],
+   [
+    "day",
+    4.826,
+    5.001
+   ],
+   [
+    "by",
+    5.051,
+    5.176
+   ],
+   [
+    "the",
+    5.201,
+    5.251
+   ],
+   [
+    "pool,",
+    5.326,
+    5.651
+   ],
+   [
+    "and",
+    5.701,
+    5.776
+   ],
+   [
+    "she",
+    5.826,
+    5.901
+   ],
+   [
+    "squeezes",
+    5.976,
+    6.476
+   ],
+   [
+    "a",
+    6.526,
+    6.576
+   ],
+   [
+    "whole",
+    6.651,
+    6.901
+   ],
+   [
+    "bag",
+    6.951,
+    7.151
+   ],
+   [
+    "of",
+    7.176,
+    7.251
+   ],
+   [
+    "limes.",
+    7.301,
+    7.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s844_003": {
+  "start": 8.155,
+  "end": 10.845,
+  "onsets": [],
+  "text": "She doesn't wash it off, because it smells so good.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    8.251,
+    8.326
+   ],
+   [
+    "doesn't",
+    8.351,
+    8.576
+   ],
+   [
+    "wash",
+    8.626,
+    8.876
+   ],
+   [
+    "it",
+    8.901,
+    8.951
+   ],
+   [
+    "off,",
+    9.001,
+    9.21
+   ],
+   [
+    "because",
+    9.276,
+    9.476
+   ],
+   [
+    "it",
+    9.526,
+    9.626
+   ],
+   [
+    "smells",
+    9.701,
+    10.101
+   ],
+   [
+    "so",
+    10.176,
+    10.351
+   ],
+   [
+    "good.",
+    10.426,
+    10.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s844_004": {
+  "start": 10.845,
+  "end": 14.025,
+  "onsets": [],
+  "text": "Then she slaps her brother on the back with a wet hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    11.126,
+    11.301
+   ],
+   [
+    "she",
+    11.351,
+    11.426
+   ],
+   [
+    "slaps",
+    11.501,
+    11.826
+   ],
+   [
+    "her",
+    11.851,
+    11.926
+   ],
+   [
+    "brother",
+    11.976,
+    12.251
+   ],
+   [
+    "on",
+    12.326,
+    12.426
+   ],
+   [
+    "the",
+    12.426,
+    12.476
+   ],
+   [
+    "back",
+    12.526,
+    12.776
+   ],
+   [
+    "with",
+    12.801,
+    12.901
+   ],
+   [
+    "a",
+    12.901,
+    13.026
+   ],
+   [
+    "wet",
+    13.026,
+    13.176
+   ],
+   [
+    "hand.",
+    13.226,
+    13.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s844_005": {
+  "start": 14.025,
+  "end": 17.265,
+  "onsets": [],
+  "text": "Lime juice on your skin turns sunlight into a burn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Lime",
+    14.316,
+    14.591
+   ],
+   [
+    "juice",
+    14.666,
+    14.941
+   ],
+   [
+    "on",
+    14.966,
+    15.041
+   ],
+   [
+    "your",
+    15.066,
+    15.141
+   ],
+   [
+    "skin",
+    15.216,
+    15.591
+   ],
+   [
+    "turns",
+    15.641,
+    15.941
+   ],
+   [
+    "sunlight",
+    16.016,
+    16.441
+   ],
+   [
+    "into",
+    16.466,
+    16.666
+   ],
+   [
+    "a",
+    16.716,
+    16.766
+   ],
+   [
+    "burn.",
+    16.841,
+    17.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s844_006": {
+  "start": 17.265,
+  "end": 20.235,
+  "onsets": [],
+  "text": "The next day, she's got blisters everywhere it dripped.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.641,
+    17.691
+   ],
+   [
+    "next",
+    17.741,
+    17.97
+   ],
+   [
+    "day,",
+    18.041,
+    18.241
+   ],
+   [
+    "she's",
+    18.316,
+    18.441
+   ],
+   [
+    "got",
+    18.491,
+    18.691
+   ],
+   [
+    "blisters",
+    18.741,
+    19.191
+   ],
+   [
+    "everywhere",
+    19.241,
+    19.616
+   ],
+   [
+    "it",
+    19.641,
+    19.716
+   ],
+   [
+    "dripped.",
+    19.791,
+    20.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s844_007": {
+  "start": 20.235,
+  "end": 23.235,
+  "onsets": [],
+  "text": "Her brother walks in with a perfect red hand on his back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    20.516,
+    20.591
+   ],
+   [
+    "brother",
+    20.641,
+    20.866
+   ],
+   [
+    "walks",
+    20.916,
+    21.191
+   ],
+   [
+    "in",
+    21.266,
+    21.391
+   ],
+   [
+    "with",
+    21.416,
+    21.516
+   ],
+   [
+    "a",
+    21.541,
+    21.591
+   ],
+   [
+    "perfect",
+    21.666,
+    22.116
+   ],
+   [
+    "red",
+    22.166,
+    22.366
+   ],
+   [
+    "hand",
+    22.416,
+    22.641
+   ],
+   [
+    "on",
+    22.666,
+    22.741
+   ],
+   [
+    "his",
+    22.766,
+    22.891
+   ],
+   [
+    "back.",
+    22.941,
+    23.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s844_008": {
+  "start": 23.235,
+  "end": 25.855,
+  "onsets": [],
+  "text": "The doctor holds her hand up to it, and it fits.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.566,
+    23.616
+   ],
+   [
+    "doctor",
+    23.666,
+    23.966
+   ],
+   [
+    "holds",
+    24.016,
+    24.266
+   ],
+   [
+    "her",
+    24.291,
+    24.366
+   ],
+   [
+    "hand",
+    24.416,
+    24.641
+   ],
+   [
+    "up",
+    24.691,
+    24.841
+   ],
+   [
+    "to",
+    24.891,
+    24.991
+   ],
+   [
+    "it,",
+    25.041,
+    25.116
+   ],
+   [
+    "and",
+    25.166,
+    25.241
+   ],
+   [
+    "it",
+    25.266,
+    25.341
+   ],
+   [
+    "fits.",
+    25.416,
+    25.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s844_009": {
+  "start": 25.855,
+  "end": 29.57,
+  "onsets": [],
+  "text": "At the next cookout, she serves lemonade in a full beekeeper suit.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.191,
+    26.266
+   ],
+   [
+    "the",
+    26.291,
+    26.341
+   ],
+   [
+    "next",
+    26.391,
+    26.62
+   ],
+   [
+    "cookout,",
+    26.691,
+    27.141
+   ],
+   [
+    "she",
+    27.241,
+    27.316
+   ],
+   [
+    "serves",
+    27.391,
+    27.666
+   ],
+   [
+    "lemonade",
+    27.716,
+    28.216
+   ],
+   [
+    "in",
+    28.241,
+    28.291
+   ],
+   [
+    "a",
+    28.316,
+    28.341
+   ],
+   [
+    "full",
+    28.441,
+    28.666
+   ],
+   [
+    "beekeeper",
+    28.741,
+    29.166
+   ],
+   [
+    "suit.",
+    29.266,
+    29.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

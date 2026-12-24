@@ -1,0 +1,18 @@
+{
+ "stub": "s844-squeezed-limes-in-the-sun",
+ "mode": "plain",
+ "phonemes": 553,
+ "batches": [
+  [
+   253,
+   299
+  ]
+ ],
+ "take_s": 29.809,
+ "words": 103,
+ "words_per_s": 3.46,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.267,
+ "problems": []
+}
