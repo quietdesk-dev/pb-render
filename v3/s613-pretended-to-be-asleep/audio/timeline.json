@@ -1,0 +1,667 @@
+{
+ "s613_001": {
+  "start": 0.0,
+  "end": 3.735,
+  "onsets": [],
+  "text": "This girl pretended to be asleep and left in an ambulance. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "girl",
+    0.248,
+    0.46
+   ],
+   [
+    "pretended",
+    0.523,
+    0.948
+   ],
+   [
+    "to",
+    0.998,
+    1.023
+   ],
+   [
+    "be",
+    1.073,
+    1.173
+   ],
+   [
+    "asleep",
+    1.223,
+    1.598
+   ],
+   [
+    "and",
+    1.648,
+    1.723
+   ],
+   [
+    "left",
+    1.773,
+    1.973
+   ],
+   [
+    "in",
+    1.998,
+    2.048
+   ],
+   [
+    "an",
+    2.098,
+    2.123
+   ],
+   [
+    "ambulance.",
+    2.173,
+    2.74
+   ],
+   [
+    "Here's",
+    2.973,
+    3.223
+   ],
+   [
+    "why.",
+    3.298,
+    3.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s613_002": {
+  "start": 3.735,
+  "end": 6.885,
+  "onsets": [],
+  "text": "The man next to her won't stop talking about his knees.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.073,
+    4.123
+   ],
+   [
+    "man",
+    4.173,
+    4.373
+   ],
+   [
+    "next",
+    4.423,
+    4.648
+   ],
+   [
+    "to",
+    4.673,
+    4.748
+   ],
+   [
+    "her",
+    4.798,
+    4.923
+   ],
+   [
+    "won't",
+    4.973,
+    5.173
+   ],
+   [
+    "stop",
+    5.223,
+    5.46
+   ],
+   [
+    "talking",
+    5.573,
+    5.873
+   ],
+   [
+    "about",
+    5.898,
+    6.098
+   ],
+   [
+    "his",
+    6.123,
+    6.248
+   ],
+   [
+    "knees.",
+    6.298,
+    6.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s613_003": {
+  "start": 6.885,
+  "end": 9.315,
+  "onsets": [],
+  "text": "So she shuts her eyes and fakes a little snore.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    6.973,
+    7.073
+   ],
+   [
+    "she",
+    7.123,
+    7.198
+   ],
+   [
+    "shuts",
+    7.273,
+    7.498
+   ],
+   [
+    "her",
+    7.523,
+    7.648
+   ],
+   [
+    "eyes",
+    7.723,
+    8.098
+   ],
+   [
+    "and",
+    8.148,
+    8.223
+   ],
+   [
+    "fakes",
+    8.298,
+    8.548
+   ],
+   [
+    "a",
+    8.573,
+    8.598
+   ],
+   [
+    "little",
+    8.623,
+    8.798
+   ],
+   [
+    "snore.",
+    8.873,
+    9.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s613_004": {
+  "start": 9.315,
+  "end": 12.375,
+  "onsets": [],
+  "text": "He taps her arm, she doesn't move, and he screams for help.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    9.623,
+    9.698
+   ],
+   [
+    "taps",
+    9.748,
+    9.998
+   ],
+   [
+    "her",
+    10.023,
+    10.123
+   ],
+   [
+    "arm,",
+    10.173,
+    10.473
+   ],
+   [
+    "she",
+    10.548,
+    10.623
+   ],
+   [
+    "doesn't",
+    10.648,
+    10.873
+   ],
+   [
+    "move,",
+    10.923,
+    11.198
+   ],
+   [
+    "and",
+    11.248,
+    11.323
+   ],
+   [
+    "he",
+    11.348,
+    11.423
+   ],
+   [
+    "screams",
+    11.498,
+    11.898
+   ],
+   [
+    "for",
+    11.948,
+    12.048
+   ],
+   [
+    "help.",
+    12.098,
+    12.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s613_005": {
+  "start": 12.375,
+  "end": 15.625,
+  "onsets": [],
+  "text": "Now everybody's watching, and it's too late to wake up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    12.723,
+    12.898
+   ],
+   [
+    "everybody's",
+    12.948,
+    13.498
+   ],
+   [
+    "watching,",
+    13.573,
+    14.023
+   ],
+   [
+    "and",
+    14.073,
+    14.148
+   ],
+   [
+    "it's",
+    14.173,
+    14.298
+   ],
+   [
+    "too",
+    14.373,
+    14.498
+   ],
+   [
+    "late",
+    14.548,
+    14.748
+   ],
+   [
+    "to",
+    14.798,
+    14.848
+   ],
+   [
+    "wake",
+    14.898,
+    15.123
+   ],
+   [
+    "up.",
+    15.173,
+    15.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s613_006": {
+  "start": 15.625,
+  "end": 19.075,
+  "onsets": [],
+  "text": "The crew puts a wet towel on her face and lifts her feet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    15.909,
+    15.984
+   ],
+   [
+    "crew",
+    16.059,
+    16.28
+   ],
+   [
+    "puts",
+    16.334,
+    16.509
+   ],
+   [
+    "a",
+    16.534,
+    16.584
+   ],
+   [
+    "wet",
+    16.634,
+    16.75
+   ],
+   [
+    "towel",
+    16.884,
+    17.184
+   ],
+   [
+    "on",
+    17.209,
+    17.284
+   ],
+   [
+    "her",
+    17.309,
+    17.409
+   ],
+   [
+    "face",
+    17.484,
+    17.784
+   ],
+   [
+    "and",
+    17.834,
+    17.909
+   ],
+   [
+    "lifts",
+    17.959,
+    18.184
+   ],
+   [
+    "her",
+    18.209,
+    18.309
+   ],
+   [
+    "feet.",
+    18.384,
+    18.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s613_007": {
+  "start": 19.075,
+  "end": 21.345,
+  "onsets": [],
+  "text": "Two men carry her off the plane on a stretcher.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    19.134,
+    19.284
+   ],
+   [
+    "men",
+    19.334,
+    19.559
+   ],
+   [
+    "carry",
+    19.609,
+    19.859
+   ],
+   [
+    "her",
+    19.884,
+    19.984
+   ],
+   [
+    "off",
+    20.034,
+    20.184
+   ],
+   [
+    "the",
+    20.209,
+    20.259
+   ],
+   [
+    "plane",
+    20.309,
+    20.584
+   ],
+   [
+    "on",
+    20.609,
+    20.684
+   ],
+   [
+    "a",
+    20.709,
+    20.734
+   ],
+   [
+    "stretcher.",
+    20.784,
+    21.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s613_008": {
+  "start": 21.345,
+  "end": 24.885,
+  "onsets": [],
+  "text": "In the ambulance, her heart's fine, but her ears are bright red.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    21.659,
+    21.759
+   ],
+   [
+    "the",
+    21.759,
+    21.809
+   ],
+   [
+    "ambulance,",
+    21.934,
+    22.484
+   ],
+   [
+    "her",
+    22.534,
+    22.609
+   ],
+   [
+    "heart's",
+    22.659,
+    22.959
+   ],
+   [
+    "fine,",
+    23.034,
+    23.409
+   ],
+   [
+    "but",
+    23.459,
+    23.559
+   ],
+   [
+    "her",
+    23.584,
+    23.659
+   ],
+   [
+    "ears",
+    23.784,
+    24.084
+   ],
+   [
+    "are",
+    24.134,
+    24.209
+   ],
+   [
+    "bright",
+    24.259,
+    24.534
+   ],
+   [
+    "red.",
+    24.584,
+    24.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s613_009": {
+  "start": 24.885,
+  "end": 28.99,
+  "onsets": [],
+  "text": "The man's in there, too, holding her hand, and he's only on the left knee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    25.309,
+    25.359
+   ],
+   [
+    "man's",
+    25.409,
+    25.709
+   ],
+   [
+    "in",
+    25.759,
+    25.834
+   ],
+   [
+    "there,",
+    25.884,
+    26.059
+   ],
+   [
+    "too,",
+    26.159,
+    26.484
+   ],
+   [
+    "holding",
+    26.584,
+    26.934
+   ],
+   [
+    "her",
+    26.959,
+    27.059
+   ],
+   [
+    "hand,",
+    27.109,
+    27.459
+   ],
+   [
+    "and",
+    27.534,
+    27.609
+   ],
+   [
+    "he's",
+    27.634,
+    27.784
+   ],
+   [
+    "only",
+    27.859,
+    28.159
+   ],
+   [
+    "on",
+    28.209,
+    28.309
+   ],
+   [
+    "the",
+    28.309,
+    28.359
+   ],
+   [
+    "left",
+    28.409,
+    28.634
+   ],
+   [
+    "knee.",
+    28.684,
+    28.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
