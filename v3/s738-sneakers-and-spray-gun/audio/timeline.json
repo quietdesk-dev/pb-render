@@ -1,0 +1,662 @@
+{
+ "s738_001": {
+  "start": 0.0,
+  "end": 3.915,
+  "onsets": [],
+  "text": "This guy washed his sneakers and ended up in surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "washed",
+    0.576,
+    0.851
+   ],
+   [
+    "his",
+    0.876,
+    0.976
+   ],
+   [
+    "sneakers",
+    1.051,
+    1.526
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "ended",
+    1.701,
+    1.951
+   ],
+   [
+    "up",
+    1.976,
+    2.126
+   ],
+   [
+    "in",
+    2.151,
+    2.251
+   ],
+   [
+    "surgery.",
+    2.326,
+    2.81
+   ],
+   [
+    "Here's",
+    3.126,
+    3.376
+   ],
+   [
+    "why.",
+    3.451,
+    3.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s738_002": {
+  "start": 3.915,
+  "end": 6.025,
+  "onsets": [],
+  "text": "They're brand new, and he stepped in something.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They're",
+    4.151,
+    4.276
+   ],
+   [
+    "brand",
+    4.326,
+    4.626
+   ],
+   [
+    "new,",
+    4.701,
+    4.926
+   ],
+   [
+    "and",
+    4.976,
+    5.051
+   ],
+   [
+    "he",
+    5.076,
+    5.151
+   ],
+   [
+    "stepped",
+    5.201,
+    5.451
+   ],
+   [
+    "in",
+    5.476,
+    5.576
+   ],
+   [
+    "something.",
+    5.626,
+    6.01
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s738_003": {
+  "start": 6.025,
+  "end": 9.695,
+  "onsets": [],
+  "text": "So he takes them to the car wash and grabs the big spray gun.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    6.401,
+    6.501
+   ],
+   [
+    "he",
+    6.526,
+    6.601
+   ],
+   [
+    "takes",
+    6.651,
+    6.926
+   ],
+   [
+    "them",
+    6.951,
+    7.101
+   ],
+   [
+    "to",
+    7.151,
+    7.201
+   ],
+   [
+    "the",
+    7.226,
+    7.276
+   ],
+   [
+    "car",
+    7.351,
+    7.626
+   ],
+   [
+    "wash",
+    7.701,
+    8.051
+   ],
+   [
+    "and",
+    8.101,
+    8.176
+   ],
+   [
+    "grabs",
+    8.251,
+    8.651
+   ],
+   [
+    "the",
+    8.701,
+    8.751
+   ],
+   [
+    "big",
+    8.826,
+    9.001
+   ],
+   [
+    "spray",
+    9.051,
+    9.351
+   ],
+   [
+    "gun.",
+    9.401,
+    9.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s738_004": {
+  "start": 9.695,
+  "end": 13.085,
+  "onsets": [],
+  "text": "He holds the shoe in one hand and sprays with the other.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    10.101,
+    10.176
+   ],
+   [
+    "holds",
+    10.226,
+    10.526
+   ],
+   [
+    "the",
+    10.576,
+    10.651
+   ],
+   [
+    "shoe",
+    10.751,
+    11.001
+   ],
+   [
+    "in",
+    11.051,
+    11.151
+   ],
+   [
+    "one",
+    11.201,
+    11.376
+   ],
+   [
+    "hand",
+    11.426,
+    11.651
+   ],
+   [
+    "and",
+    11.676,
+    11.751
+   ],
+   [
+    "sprays",
+    11.826,
+    12.226
+   ],
+   [
+    "with",
+    12.276,
+    12.401
+   ],
+   [
+    "the",
+    12.401,
+    12.451
+   ],
+   [
+    "other.",
+    12.551,
+    12.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s738_005": {
+  "start": 13.085,
+  "end": 16.305,
+  "onsets": [],
+  "text": "It slips, and the water goes through his finger like a needle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    13.151,
+    13.251
+   ],
+   [
+    "slips,",
+    13.326,
+    13.701
+   ],
+   [
+    "and",
+    13.776,
+    13.851
+   ],
+   [
+    "the",
+    13.876,
+    13.926
+   ],
+   [
+    "water",
+    14.001,
+    14.276
+   ],
+   [
+    "goes",
+    14.326,
+    14.576
+   ],
+   [
+    "through",
+    14.626,
+    14.801
+   ],
+   [
+    "his",
+    14.826,
+    14.951
+   ],
+   [
+    "finger",
+    15.001,
+    15.301
+   ],
+   [
+    "like",
+    15.351,
+    15.501
+   ],
+   [
+    "a",
+    15.526,
+    15.576
+   ],
+   [
+    "needle.",
+    15.651,
+    15.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s738_006": {
+  "start": 16.305,
+  "end": 19.045,
+  "onsets": [],
+  "text": "It's a tiny hole, so he puts a bandage on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    16.591,
+    16.716
+   ],
+   [
+    "a",
+    16.741,
+    16.791
+   ],
+   [
+    "tiny",
+    16.866,
+    17.216
+   ],
+   [
+    "hole,",
+    17.266,
+    17.591
+   ],
+   [
+    "so",
+    17.666,
+    17.766
+   ],
+   [
+    "he",
+    17.791,
+    17.866
+   ],
+   [
+    "puts",
+    17.916,
+    18.091
+   ],
+   [
+    "a",
+    18.116,
+    18.141
+   ],
+   [
+    "bandage",
+    18.191,
+    18.616
+   ],
+   [
+    "on",
+    18.666,
+    18.816
+   ],
+   [
+    "it.",
+    18.866,
+    18.916
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s738_007": {
+  "start": 19.045,
+  "end": 22.135,
+  "onsets": [],
+  "text": "By dinner, his hand looks like a balloon with fingers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    19.341,
+    19.491
+   ],
+   [
+    "dinner,",
+    19.566,
+    19.93
+   ],
+   [
+    "his",
+    20.041,
+    20.166
+   ],
+   [
+    "hand",
+    20.216,
+    20.516
+   ],
+   [
+    "looks",
+    20.566,
+    20.791
+   ],
+   [
+    "like",
+    20.816,
+    20.941
+   ],
+   [
+    "a",
+    20.966,
+    20.991
+   ],
+   [
+    "balloon",
+    21.041,
+    21.441
+   ],
+   [
+    "with",
+    21.466,
+    21.591
+   ],
+   [
+    "fingers.",
+    21.666,
+    22.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s738_008": {
+  "start": 22.135,
+  "end": 25.765,
+  "onsets": [],
+  "text": "The doctor cuts it open, cleans it out, and saves the finger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.516,
+    22.566
+   ],
+   [
+    "doctor",
+    22.616,
+    22.94
+   ],
+   [
+    "cuts",
+    23.016,
+    23.241
+   ],
+   [
+    "it",
+    23.266,
+    23.316
+   ],
+   [
+    "open,",
+    23.366,
+    23.791
+   ],
+   [
+    "cleans",
+    23.916,
+    24.216
+   ],
+   [
+    "it",
+    24.266,
+    24.366
+   ],
+   [
+    "out,",
+    24.416,
+    24.616
+   ],
+   [
+    "and",
+    24.666,
+    24.741
+   ],
+   [
+    "saves",
+    24.816,
+    25.141
+   ],
+   [
+    "the",
+    25.191,
+    25.241
+   ],
+   [
+    "finger.",
+    25.316,
+    25.65
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s738_009": {
+  "start": 25.765,
+  "end": 29.63,
+  "onsets": [],
+  "text": "He wakes up, and the nurse brings in one shining sneaker on a pillow.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    26.091,
+    26.166
+   ],
+   [
+    "wakes",
+    26.216,
+    26.441
+   ],
+   [
+    "up,",
+    26.491,
+    26.691
+   ],
+   [
+    "and",
+    26.741,
+    26.816
+   ],
+   [
+    "the",
+    26.841,
+    26.891
+   ],
+   [
+    "nurse",
+    26.941,
+    27.16
+   ],
+   [
+    "brings",
+    27.216,
+    27.516
+   ],
+   [
+    "in",
+    27.566,
+    27.666
+   ],
+   [
+    "one",
+    27.741,
+    27.966
+   ],
+   [
+    "shining",
+    28.066,
+    28.441
+   ],
+   [
+    "sneaker",
+    28.516,
+    28.891
+   ],
+   [
+    "on",
+    28.916,
+    29.016
+   ],
+   [
+    "a",
+    29.041,
+    29.066
+   ],
+   [
+    "pillow.",
+    29.116,
+    29.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "stub": "s738-sneakers-and-spray-gun",
+ "mode": "plain",
+ "phonemes": 558,
+ "batches": [
+  [
+   306,
+   251
+  ]
+ ],
+ "take_s": 29.937,
+ "words": 105,
+ "words_per_s": 3.51,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.631,
+ "problems": []
+}
