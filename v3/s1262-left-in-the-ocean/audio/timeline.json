@@ -1,0 +1,647 @@
+{
+ "s1262_001": {
+  "start": 0.0,
+  "end": 3.645,
+  "onsets": [],
+  "text": "This girl went snorkeling and got left in the ocean. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "went",
+    0.551,
+    0.676
+   ],
+   [
+    "snorkeling",
+    0.751,
+    1.326
+   ],
+   [
+    "and",
+    1.376,
+    1.451
+   ],
+   [
+    "got",
+    1.501,
+    1.701
+   ],
+   [
+    "left",
+    1.751,
+    1.951
+   ],
+   [
+    "in",
+    1.976,
+    2.076
+   ],
+   [
+    "the",
+    2.076,
+    2.126
+   ],
+   [
+    "ocean.",
+    2.226,
+    2.62
+   ],
+   [
+    "Here's",
+    2.951,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1262_002": {
+  "start": 3.645,
+  "end": 7.365,
+  "onsets": [],
+  "text": "She sees a turtle, and she follows it, because it's a really good turtle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.026,
+    4.101
+   ],
+   [
+    "sees",
+    4.176,
+    4.376
+   ],
+   [
+    "a",
+    4.401,
+    4.451
+   ],
+   [
+    "turtle,",
+    4.526,
+    4.851
+   ],
+   [
+    "and",
+    4.901,
+    4.976
+   ],
+   [
+    "she",
+    5.026,
+    5.101
+   ],
+   [
+    "follows",
+    5.176,
+    5.626
+   ],
+   [
+    "it,",
+    5.676,
+    5.751
+   ],
+   [
+    "because",
+    5.801,
+    6.026
+   ],
+   [
+    "it's",
+    6.051,
+    6.151
+   ],
+   [
+    "a",
+    6.201,
+    6.251
+   ],
+   [
+    "really",
+    6.326,
+    6.601
+   ],
+   [
+    "good",
+    6.651,
+    6.82
+   ],
+   [
+    "turtle.",
+    6.901,
+    7.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1262_003": {
+  "start": 7.365,
+  "end": 10.835,
+  "onsets": [],
+  "text": "On the boat, they count everybody before they go home.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    7.776,
+    7.876
+   ],
+   [
+    "the",
+    7.876,
+    7.926
+   ],
+   [
+    "boat,",
+    8.001,
+    8.25
+   ],
+   [
+    "they",
+    8.376,
+    8.476
+   ],
+   [
+    "count",
+    8.551,
+    8.8
+   ],
+   [
+    "everybody",
+    8.901,
+    9.451
+   ],
+   [
+    "before",
+    9.501,
+    9.751
+   ],
+   [
+    "they",
+    9.776,
+    9.901
+   ],
+   [
+    "go",
+    9.951,
+    10.101
+   ],
+   [
+    "home.",
+    10.151,
+    10.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1262_004": {
+  "start": 10.835,
+  "end": 14.025,
+  "onsets": [],
+  "text": "But one guy gets up for chips, so they count him twice.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    10.876,
+    10.976
+   ],
+   [
+    "one",
+    11.026,
+    11.201
+   ],
+   [
+    "guy",
+    11.251,
+    11.501
+   ],
+   [
+    "gets",
+    11.551,
+    11.751
+   ],
+   [
+    "up",
+    11.776,
+    11.926
+   ],
+   [
+    "for",
+    11.976,
+    12.076
+   ],
+   [
+    "chips,",
+    12.126,
+    12.476
+   ],
+   [
+    "so",
+    12.551,
+    12.651
+   ],
+   [
+    "they",
+    12.676,
+    12.776
+   ],
+   [
+    "count",
+    12.826,
+    13.051
+   ],
+   [
+    "him",
+    13.076,
+    13.176
+   ],
+   [
+    "twice.",
+    13.226,
+    13.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1262_005": {
+  "start": 14.025,
+  "end": 16.145,
+  "onsets": [],
+  "text": "The number's right, so the boat leaves.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    14.305,
+    14.355
+   ],
+   [
+    "number's",
+    14.405,
+    14.73
+   ],
+   [
+    "right,",
+    14.78,
+    15.055
+   ],
+   [
+    "so",
+    15.13,
+    15.23
+   ],
+   [
+    "the",
+    15.255,
+    15.305
+   ],
+   [
+    "boat",
+    15.355,
+    15.58
+   ],
+   [
+    "leaves.",
+    15.63,
+    16.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1262_006": {
+  "start": 16.145,
+  "end": 18.795,
+  "onsets": [],
+  "text": "It's really happened, because somebody counted wrong.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    16.405,
+    16.53
+   ],
+   [
+    "really",
+    16.58,
+    16.83
+   ],
+   [
+    "happened,",
+    16.88,
+    17.255
+   ],
+   [
+    "because",
+    17.305,
+    17.53
+   ],
+   [
+    "somebody",
+    17.605,
+    17.98
+   ],
+   [
+    "counted",
+    18.03,
+    18.405
+   ],
+   [
+    "wrong.",
+    18.455,
+    18.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1262_007": {
+  "start": 18.795,
+  "end": 22.295,
+  "onsets": [],
+  "text": "She lies on her back for five hours and sings to the turtle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    19.23,
+    19.305
+   ],
+   [
+    "lies",
+    19.355,
+    19.68
+   ],
+   [
+    "on",
+    19.705,
+    19.78
+   ],
+   [
+    "her",
+    19.805,
+    19.88
+   ],
+   [
+    "back",
+    19.93,
+    20.155
+   ],
+   [
+    "for",
+    20.205,
+    20.305
+   ],
+   [
+    "five",
+    20.38,
+    20.655
+   ],
+   [
+    "hours",
+    20.705,
+    21.08
+   ],
+   [
+    "and",
+    21.13,
+    21.205
+   ],
+   [
+    "sings",
+    21.305,
+    21.605
+   ],
+   [
+    "to",
+    21.655,
+    21.705
+   ],
+   [
+    "the",
+    21.73,
+    21.78
+   ],
+   [
+    "turtle.",
+    21.83,
+    22.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1262_008": {
+  "start": 22.295,
+  "end": 26.095,
+  "onsets": [],
+  "text": "At the dock, there's one pair of shoes that nobody takes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    22.63,
+    22.705
+   ],
+   [
+    "the",
+    22.73,
+    22.78
+   ],
+   [
+    "dock,",
+    22.855,
+    23.19
+   ],
+   [
+    "there's",
+    23.38,
+    23.555
+   ],
+   [
+    "one",
+    23.63,
+    23.83
+   ],
+   [
+    "pair",
+    23.88,
+    24.08
+   ],
+   [
+    "of",
+    24.105,
+    24.18
+   ],
+   [
+    "shoes",
+    24.28,
+    24.63
+   ],
+   [
+    "that",
+    24.68,
+    24.83
+   ],
+   [
+    "nobody",
+    24.905,
+    25.305
+   ],
+   [
+    "takes.",
+    25.38,
+    25.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1262_009": {
+  "start": 26.095,
+  "end": 29.76,
+  "onsets": [],
+  "text": "Then a new boat stops next to her, and the guide wants to see her ticket.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    26.205,
+    26.38
+   ],
+   [
+    "a",
+    26.43,
+    26.48
+   ],
+   [
+    "new",
+    26.555,
+    26.705
+   ],
+   [
+    "boat",
+    26.78,
+    27.005
+   ],
+   [
+    "stops",
+    27.055,
+    27.43
+   ],
+   [
+    "next",
+    27.48,
+    27.705
+   ],
+   [
+    "to",
+    27.73,
+    27.805
+   ],
+   [
+    "her,",
+    27.855,
+    28.005
+   ],
+   [
+    "and",
+    28.08,
+    28.155
+   ],
+   [
+    "the",
+    28.18,
+    28.23
+   ],
+   [
+    "guide",
+    28.305,
+    28.655
+   ],
+   [
+    "wants",
+    28.705,
+    28.905
+   ],
+   [
+    "to",
+    28.955,
+    29.005
+   ],
+   [
+    "see",
+    29.055,
+    29.18
+   ],
+   [
+    "her",
+    29.205,
+    29.28
+   ],
+   [
+    "ticket.",
+    29.355,
+    29.64
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
