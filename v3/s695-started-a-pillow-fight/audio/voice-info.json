@@ -1,0 +1,18 @@
+{
+ "stub": "s695-started-a-pillow-fight",
+ "mode": "plain",
+ "phonemes": 556,
+ "batches": [
+  [
+   244,
+   311
+  ]
+ ],
+ "take_s": 29.489,
+ "words": 100,
+ "words_per_s": 3.39,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.503,
+ "problems": []
+}

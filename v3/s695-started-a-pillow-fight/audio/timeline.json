@@ -1,0 +1,637 @@
+{
+ "s695_001": {
+  "start": 0.0,
+  "end": 4.195,
+  "onsets": [],
+  "text": "This girl started a pillow fight and ended up in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.073,
+    0.22
+   ],
+   [
+    "girl",
+    0.273,
+    0.498
+   ],
+   [
+    "started",
+    0.548,
+    0.823
+   ],
+   [
+    "a",
+    0.823,
+    0.923
+   ],
+   [
+    "pillow",
+    0.923,
+    1.248
+   ],
+   [
+    "fight",
+    1.323,
+    1.598
+   ],
+   [
+    "and",
+    1.648,
+    1.723
+   ],
+   [
+    "ended",
+    1.773,
+    2.023
+   ],
+   [
+    "up",
+    2.098,
+    2.173
+   ],
+   [
+    "in",
+    2.198,
+    2.298
+   ],
+   [
+    "the",
+    2.298,
+    2.348
+   ],
+   [
+    "hospital.",
+    2.398,
+    2.93
+   ],
+   [
+    "Here's",
+    3.273,
+    3.523
+   ],
+   [
+    "why.",
+    3.598,
+    3.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s695_002": {
+  "start": 4.195,
+  "end": 7.085,
+  "onsets": [],
+  "text": "It's a sleepover, and she hits her best friend in the face.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.248,
+    4.373
+   ],
+   [
+    "a",
+    4.373,
+    4.523
+   ],
+   [
+    "sleepover,",
+    4.523,
+    5.123
+   ],
+   [
+    "and",
+    5.198,
+    5.273
+   ],
+   [
+    "she",
+    5.323,
+    5.398
+   ],
+   [
+    "hits",
+    5.448,
+    5.648
+   ],
+   [
+    "her",
+    5.673,
+    5.748
+   ],
+   [
+    "best",
+    5.798,
+    6.048
+   ],
+   [
+    "friend",
+    6.098,
+    6.348
+   ],
+   [
+    "in",
+    6.373,
+    6.473
+   ],
+   [
+    "the",
+    6.473,
+    6.523
+   ],
+   [
+    "face.",
+    6.598,
+    6.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s695_003": {
+  "start": 7.085,
+  "end": 9.865,
+  "onsets": [],
+  "text": "Her friend stuffs two pillows into one and swings it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    7.398,
+    7.473
+   ],
+   [
+    "friend",
+    7.523,
+    7.748
+   ],
+   [
+    "stuffs",
+    7.798,
+    8.06
+   ],
+   [
+    "two",
+    8.148,
+    8.298
+   ],
+   [
+    "pillows",
+    8.348,
+    8.723
+   ],
+   [
+    "into",
+    8.748,
+    8.948
+   ],
+   [
+    "one",
+    8.998,
+    9.198
+   ],
+   [
+    "and",
+    9.223,
+    9.298
+   ],
+   [
+    "swings",
+    9.373,
+    9.698
+   ],
+   [
+    "it.",
+    9.748,
+    9.798
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s695_004": {
+  "start": 9.865,
+  "end": 13.105,
+  "onsets": [],
+  "text": "The pillow breaks, and now it's snowing feathers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    10.223,
+    10.273
+   ],
+   [
+    "pillow",
+    10.323,
+    10.623
+   ],
+   [
+    "breaks,",
+    10.698,
+    11.048
+   ],
+   [
+    "and",
+    11.123,
+    11.198
+   ],
+   [
+    "now",
+    11.248,
+    11.523
+   ],
+   [
+    "it's",
+    11.573,
+    11.673
+   ],
+   [
+    "snowing",
+    11.748,
+    12.148
+   ],
+   [
+    "feathers.",
+    12.223,
+    12.69
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s695_005": {
+  "start": 13.105,
+  "end": 16.835,
+  "onsets": [],
+  "text": "Nobody can see, so she swings at a shape and spins right around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Nobody",
+    13.395,
+    13.77
+   ],
+   [
+    "can",
+    13.82,
+    13.945
+   ],
+   [
+    "see,",
+    14.02,
+    14.27
+   ],
+   [
+    "so",
+    14.345,
+    14.445
+   ],
+   [
+    "she",
+    14.495,
+    14.57
+   ],
+   [
+    "swings",
+    14.645,
+    14.97
+   ],
+   [
+    "at",
+    14.995,
+    15.02
+   ],
+   [
+    "a",
+    15.02,
+    15.195
+   ],
+   [
+    "shape",
+    15.195,
+    15.47
+   ],
+   [
+    "and",
+    15.495,
+    15.57
+   ],
+   [
+    "spins",
+    15.645,
+    16.045
+   ],
+   [
+    "right",
+    16.12,
+    16.32
+   ],
+   [
+    "around.",
+    16.37,
+    16.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s695_006": {
+  "start": 16.835,
+  "end": 19.735,
+  "onsets": [],
+  "text": "The shape's a lamp. Her head hits the bedpost.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.17,
+    17.245
+   ],
+   [
+    "shape's",
+    17.32,
+    17.62
+   ],
+   [
+    "a",
+    17.67,
+    17.72
+   ],
+   [
+    "lamp.",
+    17.795,
+    18.11
+   ],
+   [
+    "Her",
+    18.445,
+    18.52
+   ],
+   [
+    "head",
+    18.57,
+    18.77
+   ],
+   [
+    "hits",
+    18.82,
+    19.045
+   ],
+   [
+    "the",
+    19.095,
+    19.145
+   ],
+   [
+    "bedpost.",
+    19.195,
+    19.73
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s695_007": {
+  "start": 19.735,
+  "end": 22.845,
+  "onsets": [],
+  "text": "Her brain gets shaken up, and the room won't stop spinning.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    20.07,
+    20.145
+   ],
+   [
+    "brain",
+    20.195,
+    20.495
+   ],
+   [
+    "gets",
+    20.545,
+    20.745
+   ],
+   [
+    "shaken",
+    20.82,
+    21.12
+   ],
+   [
+    "up,",
+    21.17,
+    21.32
+   ],
+   [
+    "and",
+    21.37,
+    21.445
+   ],
+   [
+    "the",
+    21.47,
+    21.52
+   ],
+   [
+    "room",
+    21.57,
+    21.77
+   ],
+   [
+    "won't",
+    21.82,
+    22.045
+   ],
+   [
+    "stop",
+    22.095,
+    22.345
+   ],
+   [
+    "spinning.",
+    22.395,
+    22.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s695_008": {
+  "start": 22.845,
+  "end": 25.995,
+  "onsets": [],
+  "text": "The doctor says to rest, and a week later, she's fine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.195,
+    23.245
+   ],
+   [
+    "doctor",
+    23.295,
+    23.595
+   ],
+   [
+    "says",
+    23.645,
+    23.845
+   ],
+   [
+    "to",
+    23.895,
+    23.97
+   ],
+   [
+    "rest,",
+    24.02,
+    24.345
+   ],
+   [
+    "and",
+    24.395,
+    24.47
+   ],
+   [
+    "a",
+    24.495,
+    24.52
+   ],
+   [
+    "week",
+    24.57,
+    24.77
+   ],
+   [
+    "later,",
+    24.82,
+    25.145
+   ],
+   [
+    "she's",
+    25.22,
+    25.37
+   ],
+   [
+    "fine.",
+    25.42,
+    25.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s695_009": {
+  "start": 25.995,
+  "end": 29.32,
+  "onsets": [],
+  "text": "At lunch, the doctor opens his sandwich and pulls out a feather.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    26.195,
+    26.295
+   ],
+   [
+    "lunch,",
+    26.345,
+    26.67
+   ],
+   [
+    "the",
+    26.745,
+    26.795
+   ],
+   [
+    "doctor",
+    26.845,
+    27.22
+   ],
+   [
+    "opens",
+    27.27,
+    27.595
+   ],
+   [
+    "his",
+    27.62,
+    27.72
+   ],
+   [
+    "sandwich",
+    27.795,
+    28.245
+   ],
+   [
+    "and",
+    28.27,
+    28.345
+   ],
+   [
+    "pulls",
+    28.395,
+    28.645
+   ],
+   [
+    "out",
+    28.67,
+    28.795
+   ],
+   [
+    "a",
+    28.82,
+    28.845
+   ],
+   [
+    "feather.",
+    28.92,
+    29.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
