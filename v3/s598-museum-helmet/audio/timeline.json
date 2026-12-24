@@ -1,0 +1,657 @@
+{
+ "s598_001": {
+  "start": 0.0,
+  "end": 3.635,
+  "onsets": [],
+  "text": "This girl tried on a helmet and wore it to the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "tried",
+    0.551,
+    0.801
+   ],
+   [
+    "on",
+    0.826,
+    0.901
+   ],
+   [
+    "a",
+    0.926,
+    0.951
+   ],
+   [
+    "helmet",
+    1.001,
+    1.351
+   ],
+   [
+    "and",
+    1.401,
+    1.476
+   ],
+   [
+    "wore",
+    1.551,
+    1.776
+   ],
+   [
+    "it",
+    1.801,
+    1.851
+   ],
+   [
+    "to",
+    1.901,
+    1.951
+   ],
+   [
+    "the",
+    1.976,
+    2.076
+   ],
+   [
+    "ER.",
+    2.151,
+    2.67
+   ],
+   [
+    "Here's",
+    2.876,
+    3.126
+   ],
+   [
+    "why.",
+    3.201,
+    3.52
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s598_002": {
+  "start": 3.635,
+  "end": 6.875,
+  "onsets": [],
+  "text": "The museum has a real knight helmet that you can try on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.026,
+    4.076
+   ],
+   [
+    "museum",
+    4.126,
+    4.601
+   ],
+   [
+    "has",
+    4.651,
+    4.776
+   ],
+   [
+    "a",
+    4.826,
+    4.876
+   ],
+   [
+    "real",
+    4.951,
+    5.176
+   ],
+   [
+    "knight",
+    5.226,
+    5.451
+   ],
+   [
+    "helmet",
+    5.501,
+    5.81
+   ],
+   [
+    "that",
+    5.901,
+    5.976
+   ],
+   [
+    "you",
+    6.026,
+    6.101
+   ],
+   [
+    "can",
+    6.151,
+    6.251
+   ],
+   [
+    "try",
+    6.301,
+    6.551
+   ],
+   [
+    "on.",
+    6.601,
+    6.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s598_003": {
+  "start": 6.875,
+  "end": 10.485,
+  "onsets": [],
+  "text": "It slides on easy, but her ears fold up when she pulls.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    7.201,
+    7.301
+   ],
+   [
+    "slides",
+    7.376,
+    7.801
+   ],
+   [
+    "on",
+    7.851,
+    8.02
+   ],
+   [
+    "easy,",
+    8.101,
+    8.476
+   ],
+   [
+    "but",
+    8.526,
+    8.626
+   ],
+   [
+    "her",
+    8.651,
+    8.77
+   ],
+   [
+    "ears",
+    8.851,
+    9.126
+   ],
+   [
+    "fold",
+    9.201,
+    9.426
+   ],
+   [
+    "up",
+    9.451,
+    9.601
+   ],
+   [
+    "when",
+    9.626,
+    9.726
+   ],
+   [
+    "she",
+    9.776,
+    9.851
+   ],
+   [
+    "pulls.",
+    9.926,
+    10.37
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s598_004": {
+  "start": 10.485,
+  "end": 14.265,
+  "onsets": [],
+  "text": "Her brother pulls, a guard pulls, and even a nun pulls.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    10.826,
+    10.901
+   ],
+   [
+    "brother",
+    10.951,
+    11.176
+   ],
+   [
+    "pulls,",
+    11.251,
+    11.701
+   ],
+   [
+    "a",
+    11.801,
+    11.851
+   ],
+   [
+    "guard",
+    11.901,
+    12.21
+   ],
+   [
+    "pulls,",
+    12.301,
+    12.651
+   ],
+   [
+    "and",
+    12.726,
+    12.801
+   ],
+   [
+    "even",
+    12.851,
+    13.076
+   ],
+   [
+    "a",
+    13.101,
+    13.126
+   ],
+   [
+    "nun",
+    13.176,
+    13.351
+   ],
+   [
+    "pulls.",
+    13.401,
+    13.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s598_005": {
+  "start": 14.265,
+  "end": 17.385,
+  "onsets": [],
+  "text": "They try butter from the cafe, and now she's a shiny knight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    14.522,
+    14.597
+   ],
+   [
+    "try",
+    14.647,
+    14.897
+   ],
+   [
+    "butter",
+    14.947,
+    15.197
+   ],
+   [
+    "from",
+    15.247,
+    15.397
+   ],
+   [
+    "the",
+    15.397,
+    15.447
+   ],
+   [
+    "cafe,",
+    15.497,
+    15.947
+   ],
+   [
+    "and",
+    16.022,
+    16.097
+   ],
+   [
+    "now",
+    16.147,
+    16.422
+   ],
+   [
+    "she's",
+    16.472,
+    16.597
+   ],
+   [
+    "a",
+    16.597,
+    16.797
+   ],
+   [
+    "shiny",
+    16.797,
+    17.147
+   ],
+   [
+    "knight.",
+    17.197,
+    17.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s598_006": {
+  "start": 17.385,
+  "end": 20.935,
+  "onsets": [],
+  "text": "The visor falls shut, and she walks into a glass case.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.822,
+    17.872
+   ],
+   [
+    "visor",
+    17.922,
+    18.322
+   ],
+   [
+    "falls",
+    18.397,
+    18.697
+   ],
+   [
+    "shut,",
+    18.797,
+    18.997
+   ],
+   [
+    "and",
+    19.047,
+    19.122
+   ],
+   [
+    "she",
+    19.172,
+    19.272
+   ],
+   [
+    "walks",
+    19.322,
+    19.572
+   ],
+   [
+    "into",
+    19.597,
+    19.797
+   ],
+   [
+    "a",
+    19.822,
+    19.847
+   ],
+   [
+    "glass",
+    19.897,
+    20.222
+   ],
+   [
+    "case.",
+    20.272,
+    20.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s598_007": {
+  "start": 20.935,
+  "end": 23.885,
+  "onsets": [],
+  "text": "There's no taxi that wants her, so she takes the bus.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    20.972,
+    21.147
+   ],
+   [
+    "no",
+    21.197,
+    21.37
+   ],
+   [
+    "taxi",
+    21.447,
+    21.872
+   ],
+   [
+    "that",
+    21.922,
+    22.022
+   ],
+   [
+    "wants",
+    22.072,
+    22.322
+   ],
+   [
+    "her,",
+    22.347,
+    22.472
+   ],
+   [
+    "so",
+    22.547,
+    22.647
+   ],
+   [
+    "she",
+    22.697,
+    22.772
+   ],
+   [
+    "takes",
+    22.822,
+    23.097
+   ],
+   [
+    "the",
+    23.147,
+    23.197
+   ],
+   [
+    "bus.",
+    23.247,
+    23.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s598_008": {
+  "start": 23.885,
+  "end": 26.265,
+  "onsets": [],
+  "text": "On the bus, a little boy stares at her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    24.097,
+    24.197
+   ],
+   [
+    "the",
+    24.197,
+    24.247
+   ],
+   [
+    "bus,",
+    24.297,
+    24.647
+   ],
+   [
+    "a",
+    24.647,
+    24.797
+   ],
+   [
+    "little",
+    24.797,
+    24.972
+   ],
+   [
+    "boy",
+    25.022,
+    25.247
+   ],
+   [
+    "stares",
+    25.322,
+    25.697
+   ],
+   [
+    "at",
+    25.772,
+    25.847
+   ],
+   [
+    "her.",
+    25.872,
+    26.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s598_009": {
+  "start": 26.265,
+  "end": 28.62,
+  "onsets": [],
+  "text": "Then he gets down on one knee and hands her a stick.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    26.297,
+    26.422
+   ],
+   [
+    "he",
+    26.447,
+    26.522
+   ],
+   [
+    "gets",
+    26.572,
+    26.79
+   ],
+   [
+    "down",
+    26.847,
+    27.097
+   ],
+   [
+    "on",
+    27.122,
+    27.222
+   ],
+   [
+    "one",
+    27.272,
+    27.447
+   ],
+   [
+    "knee",
+    27.497,
+    27.647
+   ],
+   [
+    "and",
+    27.672,
+    27.747
+   ],
+   [
+    "hands",
+    27.797,
+    28.047
+   ],
+   [
+    "her",
+    28.072,
+    28.172
+   ],
+   [
+    "a",
+    28.197,
+    28.222
+   ],
+   [
+    "stick.",
+    28.297,
+    28.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
