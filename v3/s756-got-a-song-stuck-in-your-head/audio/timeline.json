@@ -1,0 +1,662 @@
+{
+ "s756_001": {
+  "start": 0.0,
+  "end": 3.865,
+  "onsets": [],
+  "text": "This girl got a song stuck in her head, and it spread. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "got",
+    0.526,
+    0.651
+   ],
+   [
+    "a",
+    0.676,
+    0.701
+   ],
+   [
+    "song",
+    0.776,
+    1.076
+   ],
+   [
+    "stuck",
+    1.126,
+    1.351
+   ],
+   [
+    "in",
+    1.376,
+    1.426
+   ],
+   [
+    "her",
+    1.451,
+    1.576
+   ],
+   [
+    "head,",
+    1.626,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "it",
+    2.001,
+    2.051
+   ],
+   [
+    "spread.",
+    2.101,
+    2.51
+   ],
+   [
+    "Here's",
+    2.901,
+    3.126
+   ],
+   [
+    "what",
+    3.176,
+    3.301
+   ],
+   [
+    "happened.",
+    3.351,
+    3.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s756_002": {
+  "start": 3.865,
+  "end": 7.225,
+  "onsets": [],
+  "text": "It's from an ad for toilet cleaner, and it's four words long.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.126,
+    4.226
+   ],
+   [
+    "from",
+    4.276,
+    4.376
+   ],
+   [
+    "an",
+    4.401,
+    4.476
+   ],
+   [
+    "ad",
+    4.551,
+    4.801
+   ],
+   [
+    "for",
+    4.851,
+    4.97
+   ],
+   [
+    "toilet",
+    5.051,
+    5.38
+   ],
+   [
+    "cleaner,",
+    5.501,
+    5.876
+   ],
+   [
+    "and",
+    5.951,
+    6.026
+   ],
+   [
+    "it's",
+    6.051,
+    6.176
+   ],
+   [
+    "four",
+    6.251,
+    6.501
+   ],
+   [
+    "words",
+    6.551,
+    6.826
+   ],
+   [
+    "long.",
+    6.876,
+    7.21
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s756_003": {
+  "start": 7.225,
+  "end": 10.575,
+  "onsets": [],
+  "text": "She hums it at breakfast, so her mom takes it to work.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    7.601,
+    7.676
+   ],
+   [
+    "hums",
+    7.726,
+    7.951
+   ],
+   [
+    "it",
+    7.976,
+    8.026
+   ],
+   [
+    "at",
+    8.051,
+    8.101
+   ],
+   [
+    "breakfast,",
+    8.151,
+    8.626
+   ],
+   [
+    "so",
+    8.701,
+    8.801
+   ],
+   [
+    "her",
+    8.826,
+    8.926
+   ],
+   [
+    "mom",
+    9.001,
+    9.351
+   ],
+   [
+    "takes",
+    9.401,
+    9.601
+   ],
+   [
+    "it",
+    9.626,
+    9.676
+   ],
+   [
+    "to",
+    9.726,
+    9.801
+   ],
+   [
+    "work.",
+    9.851,
+    10.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s756_004": {
+  "start": 10.575,
+  "end": 14.945,
+  "onsets": [],
+  "text": "Almost everybody gets songs stuck, and this one jumps from person to person.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Almost",
+    10.626,
+    10.976
+   ],
+   [
+    "everybody",
+    11.026,
+    11.501
+   ],
+   [
+    "gets",
+    11.551,
+    11.751
+   ],
+   [
+    "songs",
+    11.826,
+    12.126
+   ],
+   [
+    "stuck,",
+    12.201,
+    12.501
+   ],
+   [
+    "and",
+    12.551,
+    12.626
+   ],
+   [
+    "this",
+    12.651,
+    12.826
+   ],
+   [
+    "one",
+    12.826,
+    13.001
+   ],
+   [
+    "jumps",
+    13.051,
+    13.326
+   ],
+   [
+    "from",
+    13.376,
+    13.526
+   ],
+   [
+    "person",
+    13.576,
+    13.951
+   ],
+   [
+    "to",
+    14.001,
+    14.026
+   ],
+   [
+    "person.",
+    14.126,
+    14.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s756_005": {
+  "start": 14.945,
+  "end": 18.075,
+  "onsets": [],
+  "text": "On the bus, forty people are humming it, and they look worn out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    15.233,
+    15.333
+   ],
+   [
+    "the",
+    15.333,
+    15.383
+   ],
+   [
+    "bus,",
+    15.433,
+    15.708
+   ],
+   [
+    "forty",
+    15.808,
+    16.058
+   ],
+   [
+    "people",
+    16.108,
+    16.408
+   ],
+   [
+    "are",
+    16.458,
+    16.533
+   ],
+   [
+    "humming",
+    16.583,
+    16.883
+   ],
+   [
+    "it,",
+    16.933,
+    17.008
+   ],
+   [
+    "and",
+    17.058,
+    17.133
+   ],
+   [
+    "they",
+    17.158,
+    17.258
+   ],
+   [
+    "look",
+    17.308,
+    17.483
+   ],
+   [
+    "worn",
+    17.558,
+    17.808
+   ],
+   [
+    "out.",
+    17.858,
+    18.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s756_006": {
+  "start": 18.075,
+  "end": 20.915,
+  "onsets": [],
+  "text": "The mayor stops in the middle of a speech and sings it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    18.533,
+    18.583
+   ],
+   [
+    "mayor",
+    18.633,
+    18.908
+   ],
+   [
+    "stops",
+    18.983,
+    19.358
+   ],
+   [
+    "in",
+    19.383,
+    19.483
+   ],
+   [
+    "the",
+    19.483,
+    19.533
+   ],
+   [
+    "middle",
+    19.583,
+    19.783
+   ],
+   [
+    "of",
+    19.833,
+    19.858
+   ],
+   [
+    "a",
+    19.858,
+    19.958
+   ],
+   [
+    "speech",
+    19.958,
+    20.308
+   ],
+   [
+    "and",
+    20.358,
+    20.433
+   ],
+   [
+    "sings",
+    20.508,
+    20.808
+   ],
+   [
+    "it.",
+    20.858,
+    20.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s756_007": {
+  "start": 20.915,
+  "end": 23.795,
+  "onsets": [],
+  "text": "Chewing gum can help a little, so the stores sell out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Chewing",
+    21.358,
+    21.683
+   ],
+   [
+    "gum",
+    21.733,
+    21.983
+   ],
+   [
+    "can",
+    22.033,
+    22.108
+   ],
+   [
+    "help",
+    22.158,
+    22.333
+   ],
+   [
+    "a",
+    22.358,
+    22.383
+   ],
+   [
+    "little,",
+    22.408,
+    22.633
+   ],
+   [
+    "so",
+    22.708,
+    22.808
+   ],
+   [
+    "the",
+    22.833,
+    22.883
+   ],
+   [
+    "stores",
+    22.933,
+    23.283
+   ],
+   [
+    "sell",
+    23.358,
+    23.558
+   ],
+   [
+    "out.",
+    23.608,
+    23.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s756_008": {
+  "start": 23.795,
+  "end": 27.045,
+  "onsets": [],
+  "text": "By Friday, everybody's chewing, and it's quiet.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    24.208,
+    24.358
+   ],
+   [
+    "Friday,",
+    24.433,
+    24.89
+   ],
+   [
+    "everybody's",
+    25.008,
+    25.583
+   ],
+   [
+    "chewing,",
+    25.658,
+    26.058
+   ],
+   [
+    "and",
+    26.133,
+    26.208
+   ],
+   [
+    "it's",
+    26.233,
+    26.35
+   ],
+   [
+    "quiet.",
+    26.433,
+    26.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s756_009": {
+  "start": 27.045,
+  "end": 29.478,
+  "onsets": [],
+  "text": "Then a bird lands on her window and sings it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    27.283,
+    27.383
+   ],
+   [
+    "a",
+    27.408,
+    27.458
+   ],
+   [
+    "bird",
+    27.533,
+    27.833
+   ],
+   [
+    "lands",
+    27.883,
+    28.158
+   ],
+   [
+    "on",
+    28.183,
+    28.283
+   ],
+   [
+    "her",
+    28.308,
+    28.383
+   ],
+   [
+    "window",
+    28.433,
+    28.808
+   ],
+   [
+    "and",
+    28.833,
+    28.908
+   ],
+   [
+    "sings",
+    28.983,
+    29.258
+   ],
+   [
+    "it.",
+    29.308,
+    29.358
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
