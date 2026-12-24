@@ -1,0 +1,627 @@
+{
+ "s959_001": {
+  "start": 0.0,
+  "end": 3.955,
+  "onsets": [],
+  "text": "This girl ordered toilet paper and got trapped in her house. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "ordered",
+    0.551,
+    0.82
+   ],
+   [
+    "toilet",
+    0.901,
+    1.22
+   ],
+   [
+    "paper",
+    1.301,
+    1.651
+   ],
+   [
+    "and",
+    1.701,
+    1.776
+   ],
+   [
+    "got",
+    1.826,
+    2.001
+   ],
+   [
+    "trapped",
+    2.051,
+    2.326
+   ],
+   [
+    "in",
+    2.351,
+    2.401
+   ],
+   [
+    "her",
+    2.426,
+    2.501
+   ],
+   [
+    "house.",
+    2.551,
+    2.92
+   ],
+   [
+    "Here's",
+    3.226,
+    3.451
+   ],
+   [
+    "why.",
+    3.526,
+    3.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s959_002": {
+  "start": 3.955,
+  "end": 7.275,
+  "onsets": [],
+  "text": "She wants forty-eight rolls, so she types in forty-eight.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.251,
+    4.326
+   ],
+   [
+    "wants",
+    4.376,
+    4.601
+   ],
+   [
+    "forty-eight",
+    4.676,
+    5.201
+   ],
+   [
+    "rolls,",
+    5.251,
+    5.576
+   ],
+   [
+    "so",
+    5.626,
+    5.726
+   ],
+   [
+    "she",
+    5.776,
+    5.851
+   ],
+   [
+    "types",
+    5.901,
+    6.201
+   ],
+   [
+    "in",
+    6.251,
+    6.351
+   ],
+   [
+    "forty-eight.",
+    6.426,
+    6.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s959_003": {
+  "start": 7.275,
+  "end": 9.665,
+  "onsets": [],
+  "text": "But that's not rolls. That's boxes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    7.301,
+    7.401
+   ],
+   [
+    "that's",
+    7.451,
+    7.676
+   ],
+   [
+    "not",
+    7.726,
+    7.926
+   ],
+   [
+    "rolls.",
+    7.976,
+    8.45
+   ],
+   [
+    "That's",
+    8.601,
+    8.78
+   ],
+   [
+    "boxes.",
+    8.851,
+    9.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s959_004": {
+  "start": 9.665,
+  "end": 12.275,
+  "onsets": [],
+  "text": "They come at five in the morning, and they stack it against the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    9.701,
+    9.776
+   ],
+   [
+    "come",
+    9.826,
+    9.976
+   ],
+   [
+    "at",
+    10.001,
+    10.051
+   ],
+   [
+    "five",
+    10.126,
+    10.376
+   ],
+   [
+    "in",
+    10.401,
+    10.476
+   ],
+   [
+    "the",
+    10.476,
+    10.526
+   ],
+   [
+    "morning,",
+    10.576,
+    10.926
+   ],
+   [
+    "and",
+    10.976,
+    11.051
+   ],
+   [
+    "they",
+    11.076,
+    11.176
+   ],
+   [
+    "stack",
+    11.251,
+    11.501
+   ],
+   [
+    "it",
+    11.526,
+    11.551
+   ],
+   [
+    "against",
+    11.601,
+    11.86
+   ],
+   [
+    "the",
+    11.901,
+    11.951
+   ],
+   [
+    "door.",
+    12.001,
+    12.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s959_005": {
+  "start": 12.275,
+  "end": 15.345,
+  "onsets": [],
+  "text": "The windows are blocked, so it's night in the kitchen.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.651,
+    12.726
+   ],
+   [
+    "windows",
+    12.776,
+    13.101
+   ],
+   [
+    "are",
+    13.126,
+    13.226
+   ],
+   [
+    "blocked,",
+    13.301,
+    13.676
+   ],
+   [
+    "so",
+    13.751,
+    13.851
+   ],
+   [
+    "it's",
+    13.876,
+    14.026
+   ],
+   [
+    "night",
+    14.101,
+    14.301
+   ],
+   [
+    "in",
+    14.326,
+    14.426
+   ],
+   [
+    "the",
+    14.426,
+    14.476
+   ],
+   [
+    "kitchen.",
+    14.526,
+    14.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s959_006": {
+  "start": 15.345,
+  "end": 19.355,
+  "onsets": [],
+  "text": "She calls for help, and they ask how she's doing on toilet paper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    15.678,
+    15.753
+   ],
+   [
+    "calls",
+    15.803,
+    16.078
+   ],
+   [
+    "for",
+    16.128,
+    16.228
+   ],
+   [
+    "help,",
+    16.278,
+    16.528
+   ],
+   [
+    "and",
+    16.578,
+    16.653
+   ],
+   [
+    "they",
+    16.678,
+    16.778
+   ],
+   [
+    "ask",
+    16.853,
+    17.078
+   ],
+   [
+    "how",
+    17.128,
+    17.303
+   ],
+   [
+    "she's",
+    17.378,
+    17.578
+   ],
+   [
+    "doing",
+    17.653,
+    17.953
+   ],
+   [
+    "on",
+    18.003,
+    18.178
+   ],
+   [
+    "toilet",
+    18.253,
+    18.57
+   ],
+   [
+    "paper.",
+    18.653,
+    19.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s959_007": {
+  "start": 19.355,
+  "end": 22.935,
+  "onsets": [],
+  "text": "So she digs, and she puts the rolls behind her as she goes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    19.453,
+    19.578
+   ],
+   [
+    "she",
+    19.628,
+    19.728
+   ],
+   [
+    "digs,",
+    19.803,
+    20.178
+   ],
+   [
+    "and",
+    20.228,
+    20.303
+   ],
+   [
+    "she",
+    20.353,
+    20.428
+   ],
+   [
+    "puts",
+    20.478,
+    20.703
+   ],
+   [
+    "the",
+    20.753,
+    20.803
+   ],
+   [
+    "rolls",
+    20.853,
+    21.14
+   ],
+   [
+    "behind",
+    21.203,
+    21.603
+   ],
+   [
+    "her",
+    21.628,
+    21.778
+   ],
+   [
+    "as",
+    21.828,
+    21.903
+   ],
+   [
+    "she",
+    21.953,
+    22.028
+   ],
+   [
+    "goes.",
+    22.078,
+    22.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s959_008": {
+  "start": 22.935,
+  "end": 25.555,
+  "onsets": [],
+  "text": "Two hours later, a hand comes up in the yard.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    23.003,
+    23.153
+   ],
+   [
+    "hours",
+    23.203,
+    23.528
+   ],
+   [
+    "later,",
+    23.578,
+    23.828
+   ],
+   [
+    "a",
+    23.828,
+    24.028
+   ],
+   [
+    "hand",
+    24.028,
+    24.36
+   ],
+   [
+    "comes",
+    24.428,
+    24.678
+   ],
+   [
+    "up",
+    24.753,
+    24.828
+   ],
+   [
+    "in",
+    24.853,
+    24.953
+   ],
+   [
+    "the",
+    24.953,
+    25.003
+   ],
+   [
+    "yard.",
+    25.053,
+    25.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s959_009": {
+  "start": 25.555,
+  "end": 28.52,
+  "onsets": [],
+  "text": "On Halloween, every kid on her street is a mummy.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    25.803,
+    25.928
+   ],
+   [
+    "Halloween,",
+    25.978,
+    26.64
+   ],
+   [
+    "every",
+    26.803,
+    27.05
+   ],
+   [
+    "kid",
+    27.128,
+    27.303
+   ],
+   [
+    "on",
+    27.328,
+    27.428
+   ],
+   [
+    "her",
+    27.453,
+    27.528
+   ],
+   [
+    "street",
+    27.578,
+    27.853
+   ],
+   [
+    "is",
+    27.903,
+    27.978
+   ],
+   [
+    "a",
+    28.003,
+    28.053
+   ],
+   [
+    "mummy.",
+    28.128,
+    28.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
