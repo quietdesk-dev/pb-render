@@ -107,7 +107,7 @@ const dusty = (P, t, g) => { const h = P.headAt(t), M = P.M(t); for (let i = 0; 
 
 export default function spec() {
   const { w } = X, END = X.dur, lin = (u) => u;
-  const T = [0, w(1, 'and') - 0.05, 3.18, 4.4, w(2, 'so') - 0.05, w(2, 'pushes') - 0.14, 8.24, w(3, 'she') - 0.05, 10.92, w(4, 'at') - 0.05, 14.02, w(5, 'to') - 0.05, 15.9, w(6, 'pushes') - 0.05, 18.12, w(7, 'right') - 0.05, w(7, 'fingers') - 0.45, 21.3, w(8, 'the', 2) - 0.05, w(8, 'at') - 0.05, 24.26, w(9, 'and') - 0.05, w(9, 'push') - 0.12, END];
+  const T = [0, w(1, 'and') - 0.05, 3.18, 4.4, w(2, 'so') - 0.05, w(2, 'pushes') - 0.14, 8.24, w(3, 'she') - 0.05, 10.92, w(4, 'at') - 0.05, 14.02, w(5, 'to') - 0.05, 15.9, w(6, 'pushes') - 0.05, 18.12, w(7, 'right') - 0.05, w(7, 'fingers') - 0.45, 21.3, w(8, 'and') - 0.05, w(8, 'at') - 0.05, 24.26, w(9, 'and') - 0.05, w(9, 'push') - 0.12, END];
   const ca = (t0, t1, a, b) => X.KC(t0, [[t0, ...a], [t1, ...b, (u) => 0.65 * u + 0.35 * ss(u)]]), full = (t0, t1) => ca(t0, t1, [810, 1440, 0.667], [810, 1385, 0.72]);
   const slide = (t, dx = -150, dy = 0) => X.whip(t, { dx, dy });
   const shot = (n, A, label, o) => { const t0 = T[n - 1], t1 = T[n]; X.shot(A, t0, t1, { label: n + ' ' + label, cam: o.cam ? (Array.isArray(o.cam) ? ca(t0, t1, ...o.cam) : o.cam) : full(t0, t1), people: [], so: { ...(o.pov ? { pov: true } : {}), ...(o.under ? { under: U((g, t) => o.under(g, t), t0) } : {}) }, fore: [...(o.who ? C.fore(o.who, [F((g, t) => o.over && o.over(g, t))]) : [F((g, t) => o.over && o.over(g, t))])] }); };
