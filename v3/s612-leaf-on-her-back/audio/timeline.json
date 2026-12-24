@@ -1,0 +1,672 @@
+{
+ "s612_001": {
+  "start": 0.0,
+  "end": 3.925,
+  "onsets": [],
+  "text": "This girl swam in a lake and came out with something extra. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.476
+   ],
+   [
+    "swam",
+    0.551,
+    0.851
+   ],
+   [
+    "in",
+    0.876,
+    0.926
+   ],
+   [
+    "a",
+    0.951,
+    0.976
+   ],
+   [
+    "lake",
+    1.026,
+    1.276
+   ],
+   [
+    "and",
+    1.301,
+    1.376
+   ],
+   [
+    "came",
+    1.426,
+    1.651
+   ],
+   [
+    "out",
+    1.676,
+    1.851
+   ],
+   [
+    "with",
+    1.876,
+    1.976
+   ],
+   [
+    "something",
+    2.026,
+    2.326
+   ],
+   [
+    "extra.",
+    2.376,
+    2.76
+   ],
+   [
+    "Here's",
+    3.026,
+    3.251
+   ],
+   [
+    "what",
+    3.301,
+    3.426
+   ],
+   [
+    "happened.",
+    3.476,
+    3.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s612_002": {
+  "start": 3.925,
+  "end": 6.885,
+  "onsets": [],
+  "text": "She climbs out, and there's a wet leaf stuck to her shoulder.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.301,
+    4.376
+   ],
+   [
+    "climbs",
+    4.426,
+    4.751
+   ],
+   [
+    "out,",
+    4.801,
+    5.001
+   ],
+   [
+    "and",
+    5.051,
+    5.126
+   ],
+   [
+    "there's",
+    5.151,
+    5.301
+   ],
+   [
+    "a",
+    5.351,
+    5.401
+   ],
+   [
+    "wet",
+    5.476,
+    5.651
+   ],
+   [
+    "leaf",
+    5.701,
+    5.926
+   ],
+   [
+    "stuck",
+    5.976,
+    6.201
+   ],
+   [
+    "to",
+    6.251,
+    6.301
+   ],
+   [
+    "her",
+    6.326,
+    6.401
+   ],
+   [
+    "shoulder.",
+    6.476,
+    6.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s612_003": {
+  "start": 6.885,
+  "end": 9.885,
+  "onsets": [],
+  "text": "Her brother tries to pull it off, and the leaf pulls back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    7.276,
+    7.351
+   ],
+   [
+    "brother",
+    7.401,
+    7.626
+   ],
+   [
+    "tries",
+    7.676,
+    7.97
+   ],
+   [
+    "to",
+    8.026,
+    8.076
+   ],
+   [
+    "pull",
+    8.126,
+    8.301
+   ],
+   [
+    "it",
+    8.326,
+    8.376
+   ],
+   [
+    "off,",
+    8.426,
+    8.676
+   ],
+   [
+    "and",
+    8.726,
+    8.801
+   ],
+   [
+    "the",
+    8.826,
+    8.876
+   ],
+   [
+    "leaf",
+    8.926,
+    9.1
+   ],
+   [
+    "pulls",
+    9.176,
+    9.426
+   ],
+   [
+    "back.",
+    9.476,
+    9.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s612_004": {
+  "start": 9.885,
+  "end": 11.985,
+  "onsets": [],
+  "text": "It's a leech, and it's drinking her blood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    10.176,
+    10.301
+   ],
+   [
+    "a",
+    10.326,
+    10.376
+   ],
+   [
+    "leech,",
+    10.451,
+    10.801
+   ],
+   [
+    "and",
+    10.876,
+    10.951
+   ],
+   [
+    "it's",
+    10.976,
+    11.09
+   ],
+   [
+    "drinking",
+    11.151,
+    11.451
+   ],
+   [
+    "her",
+    11.476,
+    11.576
+   ],
+   [
+    "blood.",
+    11.651,
+    11.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s612_005": {
+  "start": 11.985,
+  "end": 15.605,
+  "onsets": [],
+  "text": "It gets fatter and fatter, and everybody on the boat screams.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    12.301,
+    12.351
+   ],
+   [
+    "gets",
+    12.401,
+    12.626
+   ],
+   [
+    "fatter",
+    12.701,
+    13.051
+   ],
+   [
+    "and",
+    13.101,
+    13.176
+   ],
+   [
+    "fatter,",
+    13.251,
+    13.601
+   ],
+   [
+    "and",
+    13.676,
+    13.751
+   ],
+   [
+    "everybody",
+    13.801,
+    14.376
+   ],
+   [
+    "on",
+    14.426,
+    14.526
+   ],
+   [
+    "the",
+    14.526,
+    14.576
+   ],
+   [
+    "boat",
+    14.626,
+    14.851
+   ],
+   [
+    "screams.",
+    14.901,
+    15.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s612_006": {
+  "start": 15.605,
+  "end": 18.545,
+  "onsets": [],
+  "text": "When it's full, it lets go, and it drops on her foot.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    15.866,
+    15.966
+   ],
+   [
+    "it's",
+    15.991,
+    16.141
+   ],
+   [
+    "full,",
+    16.216,
+    16.466
+   ],
+   [
+    "it",
+    16.541,
+    16.616
+   ],
+   [
+    "lets",
+    16.666,
+    16.88
+   ],
+   [
+    "go,",
+    16.941,
+    17.291
+   ],
+   [
+    "and",
+    17.366,
+    17.441
+   ],
+   [
+    "it",
+    17.466,
+    17.516
+   ],
+   [
+    "drops",
+    17.566,
+    17.866
+   ],
+   [
+    "on",
+    17.891,
+    17.966
+   ],
+   [
+    "her",
+    17.991,
+    18.091
+   ],
+   [
+    "foot.",
+    18.191,
+    18.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s612_007": {
+  "start": 18.545,
+  "end": 22.115,
+  "onsets": [],
+  "text": "But she keeps bleeding, because leech spit keeps blood from clotting.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    18.891,
+    18.991
+   ],
+   [
+    "she",
+    19.041,
+    19.116
+   ],
+   [
+    "keeps",
+    19.166,
+    19.441
+   ],
+   [
+    "bleeding,",
+    19.516,
+    19.916
+   ],
+   [
+    "because",
+    19.966,
+    20.191
+   ],
+   [
+    "leech",
+    20.266,
+    20.491
+   ],
+   [
+    "spit",
+    20.541,
+    20.73
+   ],
+   [
+    "keeps",
+    20.841,
+    21.066
+   ],
+   [
+    "blood",
+    21.141,
+    21.391
+   ],
+   [
+    "from",
+    21.441,
+    21.591
+   ],
+   [
+    "clotting.",
+    21.666,
+    22.11
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s612_008": {
+  "start": 22.115,
+  "end": 25.345,
+  "onsets": [],
+  "text": "It takes till midnight and a whole box of bandages.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    22.491,
+    22.566
+   ],
+   [
+    "takes",
+    22.616,
+    22.891
+   ],
+   [
+    "till",
+    22.941,
+    23.091
+   ],
+   [
+    "midnight",
+    23.166,
+    23.616
+   ],
+   [
+    "and",
+    23.666,
+    23.741
+   ],
+   [
+    "a",
+    23.766,
+    23.791
+   ],
+   [
+    "whole",
+    23.841,
+    24.091
+   ],
+   [
+    "box",
+    24.141,
+    24.466
+   ],
+   [
+    "of",
+    24.491,
+    24.541
+   ],
+   [
+    "bandages.",
+    24.591,
+    25.26
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s612_009": {
+  "start": 25.345,
+  "end": 29.25,
+  "onsets": [],
+  "text": "Her brother keeps the leech in a jar, and it's the fattest pet on the block.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    25.691,
+    25.766
+   ],
+   [
+    "brother",
+    25.816,
+    26.04
+   ],
+   [
+    "keeps",
+    26.091,
+    26.316
+   ],
+   [
+    "the",
+    26.366,
+    26.441
+   ],
+   [
+    "leech",
+    26.491,
+    26.766
+   ],
+   [
+    "in",
+    26.791,
+    26.841
+   ],
+   [
+    "a",
+    26.841,
+    26.941
+   ],
+   [
+    "jar,",
+    26.941,
+    27.391
+   ],
+   [
+    "and",
+    27.466,
+    27.541
+   ],
+   [
+    "it's",
+    27.566,
+    27.716
+   ],
+   [
+    "the",
+    27.766,
+    27.816
+   ],
+   [
+    "fattest",
+    27.891,
+    28.26
+   ],
+   [
+    "pet",
+    28.341,
+    28.541
+   ],
+   [
+    "on",
+    28.591,
+    28.691
+   ],
+   [
+    "the",
+    28.691,
+    28.741
+   ],
+   [
+    "block.",
+    28.791,
+    29.13
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
