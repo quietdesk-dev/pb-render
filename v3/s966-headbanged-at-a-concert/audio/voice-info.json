@@ -1,0 +1,18 @@
+{
+ "stub": "s966-headbanged-at-a-concert",
+ "mode": "plain",
+ "phonemes": 538,
+ "batches": [
+  [
+   288,
+   249
+  ]
+ ],
+ "take_s": 29.148,
+ "words": 101,
+ "words_per_s": 3.47,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.33,
+ "problems": []
+}
