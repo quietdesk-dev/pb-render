@@ -1,0 +1,18 @@
+{
+ "stub": "s703-plugged-ears-auction",
+ "mode": "plain",
+ "phonemes": 541,
+ "batches": [
+  [
+   290,
+   250
+  ]
+ ],
+ "take_s": 29.404,
+ "words": 101,
+ "words_per_s": 3.43,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.883,
+ "problems": []
+}

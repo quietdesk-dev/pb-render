@@ -1,0 +1,642 @@
+{
+ "s703_001": {
+  "start": 0.0,
+  "end": 3.525,
+  "onsets": [],
+  "text": "This guy flew with a cold and lost all his money. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "flew",
+    0.601,
+    0.776
+   ],
+   [
+    "with",
+    0.801,
+    0.901
+   ],
+   [
+    "a",
+    0.926,
+    0.976
+   ],
+   [
+    "cold",
+    1.051,
+    1.401
+   ],
+   [
+    "and",
+    1.426,
+    1.501
+   ],
+   [
+    "lost",
+    1.551,
+    1.851
+   ],
+   [
+    "all",
+    1.901,
+    2.051
+   ],
+   [
+    "his",
+    2.076,
+    2.201
+   ],
+   [
+    "money.",
+    2.251,
+    2.53
+   ],
+   [
+    "Here's",
+    2.826,
+    3.076
+   ],
+   [
+    "why.",
+    3.151,
+    3.5
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s703_002": {
+  "start": 3.525,
+  "end": 7.315,
+  "onsets": [],
+  "text": "His nose is stuffed, and his ears won't pop on the way down.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    3.851,
+    4.001
+   ],
+   [
+    "nose",
+    4.076,
+    4.426
+   ],
+   [
+    "is",
+    4.476,
+    4.551
+   ],
+   [
+    "stuffed,",
+    4.626,
+    5.051
+   ],
+   [
+    "and",
+    5.126,
+    5.201
+   ],
+   [
+    "his",
+    5.226,
+    5.351
+   ],
+   [
+    "ears",
+    5.426,
+    5.726
+   ],
+   [
+    "won't",
+    5.776,
+    5.95
+   ],
+   [
+    "pop",
+    6.051,
+    6.326
+   ],
+   [
+    "on",
+    6.401,
+    6.501
+   ],
+   [
+    "the",
+    6.501,
+    6.551
+   ],
+   [
+    "way",
+    6.601,
+    6.776
+   ],
+   [
+    "down.",
+    6.826,
+    7.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s703_003": {
+  "start": 7.315,
+  "end": 11.305,
+  "onsets": [],
+  "text": "The tubes to his ears are blocked, so everything sounds like it's under water.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.651,
+    7.726
+   ],
+   [
+    "tubes",
+    7.801,
+    8.126
+   ],
+   [
+    "to",
+    8.176,
+    8.251
+   ],
+   [
+    "his",
+    8.276,
+    8.401
+   ],
+   [
+    "ears",
+    8.476,
+    8.751
+   ],
+   [
+    "are",
+    8.776,
+    8.851
+   ],
+   [
+    "blocked,",
+    8.926,
+    9.351
+   ],
+   [
+    "so",
+    9.426,
+    9.551
+   ],
+   [
+    "everything",
+    9.601,
+    10.001
+   ],
+   [
+    "sounds",
+    10.076,
+    10.351
+   ],
+   [
+    "like",
+    10.376,
+    10.526
+   ],
+   [
+    "it's",
+    10.551,
+    10.676
+   ],
+   [
+    "under",
+    10.701,
+    10.876
+   ],
+   [
+    "water.",
+    10.951,
+    11.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s703_004": {
+  "start": 11.305,
+  "end": 15.755,
+  "onsets": [],
+  "text": "His grandpa takes him to a farm sale and tells him something important.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    11.676,
+    11.826
+   ],
+   [
+    "grandpa",
+    11.876,
+    12.35
+   ],
+   [
+    "takes",
+    12.401,
+    12.626
+   ],
+   [
+    "him",
+    12.651,
+    12.751
+   ],
+   [
+    "to",
+    12.801,
+    12.876
+   ],
+   [
+    "a",
+    12.926,
+    12.976
+   ],
+   [
+    "farm",
+    13.051,
+    13.376
+   ],
+   [
+    "sale",
+    13.476,
+    13.801
+   ],
+   [
+    "and",
+    13.851,
+    13.926
+   ],
+   [
+    "tells",
+    13.976,
+    14.201
+   ],
+   [
+    "him",
+    14.226,
+    14.376
+   ],
+   [
+    "something",
+    14.451,
+    14.776
+   ],
+   [
+    "important.",
+    14.826,
+    15.29
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s703_005": {
+  "start": 15.755,
+  "end": 18.245,
+  "onsets": [],
+  "text": "He can't hear a word, so he just nods.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.033,
+    16.108
+   ],
+   [
+    "can't",
+    16.158,
+    16.358
+   ],
+   [
+    "hear",
+    16.408,
+    16.583
+   ],
+   [
+    "a",
+    16.608,
+    16.658
+   ],
+   [
+    "word,",
+    16.733,
+    17.083
+   ],
+   [
+    "so",
+    17.158,
+    17.258
+   ],
+   [
+    "he",
+    17.283,
+    17.358
+   ],
+   [
+    "just",
+    17.408,
+    17.633
+   ],
+   [
+    "nods.",
+    17.683,
+    18.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s703_006": {
+  "start": 18.245,
+  "end": 21.515,
+  "onsets": [],
+  "text": "A man with a little hammer looks at him, so he nods again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    18.533,
+    18.583
+   ],
+   [
+    "man",
+    18.633,
+    18.883
+   ],
+   [
+    "with",
+    18.908,
+    19.008
+   ],
+   [
+    "a",
+    19.033,
+    19.058
+   ],
+   [
+    "little",
+    19.108,
+    19.308
+   ],
+   [
+    "hammer",
+    19.358,
+    19.658
+   ],
+   [
+    "looks",
+    19.708,
+    19.908
+   ],
+   [
+    "at",
+    19.983,
+    20.033
+   ],
+   [
+    "him,",
+    20.083,
+    20.258
+   ],
+   [
+    "so",
+    20.333,
+    20.433
+   ],
+   [
+    "he",
+    20.458,
+    20.533
+   ],
+   [
+    "nods",
+    20.583,
+    20.883
+   ],
+   [
+    "again.",
+    20.933,
+    21.23
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s703_007": {
+  "start": 21.515,
+  "end": 23.315,
+  "onsets": [],
+  "text": "He nods eleven times.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    21.583,
+    21.658
+   ],
+   [
+    "nods",
+    21.708,
+    22.058
+   ],
+   [
+    "eleven",
+    22.133,
+    22.508
+   ],
+   [
+    "times.",
+    22.558,
+    23.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s703_008": {
+  "start": 23.315,
+  "end": 26.085,
+  "onsets": [],
+  "text": "Two days later, his ears pop, and he hears a moo.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    23.383,
+    23.533
+   ],
+   [
+    "days",
+    23.558,
+    23.783
+   ],
+   [
+    "later,",
+    23.833,
+    24.108
+   ],
+   [
+    "his",
+    24.158,
+    24.283
+   ],
+   [
+    "ears",
+    24.358,
+    24.62
+   ],
+   [
+    "pop,",
+    24.708,
+    25.058
+   ],
+   [
+    "and",
+    25.108,
+    25.183
+   ],
+   [
+    "he",
+    25.208,
+    25.283
+   ],
+   [
+    "hears",
+    25.333,
+    25.558
+   ],
+   [
+    "a",
+    25.583,
+    25.633
+   ],
+   [
+    "moo.",
+    25.708,
+    25.99
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s703_009": {
+  "start": 26.085,
+  "end": 29.01,
+  "onsets": [],
+  "text": "On the flight home, his cow won't fit under the seat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    26.483,
+    26.583
+   ],
+   [
+    "the",
+    26.583,
+    26.633
+   ],
+   [
+    "flight",
+    26.708,
+    26.958
+   ],
+   [
+    "home,",
+    27.008,
+    27.308
+   ],
+   [
+    "his",
+    27.383,
+    27.508
+   ],
+   [
+    "cow",
+    27.583,
+    27.858
+   ],
+   [
+    "won't",
+    27.908,
+    28.158
+   ],
+   [
+    "fit",
+    28.233,
+    28.383
+   ],
+   [
+    "under",
+    28.433,
+    28.558
+   ],
+   [
+    "the",
+    28.583,
+    28.633
+   ],
+   [
+    "seat.",
+    28.708,
+    28.89
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
