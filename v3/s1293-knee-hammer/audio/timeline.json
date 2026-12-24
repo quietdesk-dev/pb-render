@@ -1,0 +1,672 @@
+{
+ "s1293_001": {
+  "start": 0.0,
+  "end": 3.635,
+  "onsets": [],
+  "text": "This guy went for a checkup and knocked out his doctor. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "went",
+    0.576,
+    0.701
+   ],
+   [
+    "for",
+    0.751,
+    0.826
+   ],
+   [
+    "a",
+    0.826,
+    0.926
+   ],
+   [
+    "checkup",
+    0.926,
+    1.326
+   ],
+   [
+    "and",
+    1.376,
+    1.451
+   ],
+   [
+    "knocked",
+    1.501,
+    1.776
+   ],
+   [
+    "out",
+    1.801,
+    1.926
+   ],
+   [
+    "his",
+    1.951,
+    2.051
+   ],
+   [
+    "doctor.",
+    2.101,
+    2.53
+   ],
+   [
+    "Here's",
+    2.926,
+    3.201
+   ],
+   [
+    "why.",
+    3.276,
+    3.63
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1293_002": {
+  "start": 3.635,
+  "end": 6.755,
+  "onsets": [],
+  "text": "He's got a game at four, so he's already got his cleats on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.901,
+    4.026
+   ],
+   [
+    "got",
+    4.076,
+    4.201
+   ],
+   [
+    "a",
+    4.226,
+    4.251
+   ],
+   [
+    "game",
+    4.301,
+    4.501
+   ],
+   [
+    "at",
+    4.526,
+    4.601
+   ],
+   [
+    "four,",
+    4.676,
+    5.001
+   ],
+   [
+    "so",
+    5.076,
+    5.176
+   ],
+   [
+    "he's",
+    5.201,
+    5.351
+   ],
+   [
+    "already",
+    5.426,
+    5.726
+   ],
+   [
+    "got",
+    5.776,
+    5.926
+   ],
+   [
+    "his",
+    5.951,
+    6.076
+   ],
+   [
+    "cleats",
+    6.126,
+    6.426
+   ],
+   [
+    "on.",
+    6.476,
+    6.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1293_003": {
+  "start": 6.755,
+  "end": 10.495,
+  "onsets": [],
+  "text": "The doctor sits on a stool with wheels and takes out a tiny hammer.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.101,
+    7.151
+   ],
+   [
+    "doctor",
+    7.201,
+    7.501
+   ],
+   [
+    "sits",
+    7.576,
+    7.751
+   ],
+   [
+    "on",
+    7.776,
+    7.851
+   ],
+   [
+    "a",
+    7.876,
+    7.901
+   ],
+   [
+    "stool",
+    7.976,
+    8.326
+   ],
+   [
+    "with",
+    8.351,
+    8.476
+   ],
+   [
+    "wheels",
+    8.551,
+    8.951
+   ],
+   [
+    "and",
+    8.976,
+    9.051
+   ],
+   [
+    "takes",
+    9.101,
+    9.351
+   ],
+   [
+    "out",
+    9.376,
+    9.501
+   ],
+   [
+    "a",
+    9.526,
+    9.551
+   ],
+   [
+    "tiny",
+    9.626,
+    10.001
+   ],
+   [
+    "hammer.",
+    10.051,
+    10.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1293_004": {
+  "start": 10.495,
+  "end": 14.135,
+  "onsets": [],
+  "text": "When it taps your knee, your leg kicks before your brain knows.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    10.826,
+    10.926
+   ],
+   [
+    "it",
+    10.951,
+    11.001
+   ],
+   [
+    "taps",
+    11.051,
+    11.301
+   ],
+   [
+    "your",
+    11.326,
+    11.426
+   ],
+   [
+    "knee,",
+    11.476,
+    11.776
+   ],
+   [
+    "your",
+    11.876,
+    12.001
+   ],
+   [
+    "leg",
+    12.051,
+    12.24
+   ],
+   [
+    "kicks",
+    12.326,
+    12.56
+   ],
+   [
+    "before",
+    12.626,
+    12.851
+   ],
+   [
+    "your",
+    12.901,
+    12.976
+   ],
+   [
+    "brain",
+    13.026,
+    13.301
+   ],
+   [
+    "knows.",
+    13.351,
+    13.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1293_005": {
+  "start": 14.135,
+  "end": 16.825,
+  "onsets": [],
+  "text": "His brain finds out when everybody else does.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    14.412,
+    14.537
+   ],
+   [
+    "brain",
+    14.612,
+    14.937
+   ],
+   [
+    "finds",
+    15.012,
+    15.287
+   ],
+   [
+    "out",
+    15.337,
+    15.537
+   ],
+   [
+    "when",
+    15.562,
+    15.637
+   ],
+   [
+    "everybody",
+    15.687,
+    16.187
+   ],
+   [
+    "else",
+    16.212,
+    16.41
+   ],
+   [
+    "does.",
+    16.462,
+    16.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1293_006": {
+  "start": 16.825,
+  "end": 19.225,
+  "onsets": [],
+  "text": "The doctor rolls out the door and down the hall.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.087,
+    17.137
+   ],
+   [
+    "doctor",
+    17.187,
+    17.487
+   ],
+   [
+    "rolls",
+    17.562,
+    17.837
+   ],
+   [
+    "out",
+    17.887,
+    17.98
+   ],
+   [
+    "the",
+    18.037,
+    18.112
+   ],
+   [
+    "door",
+    18.187,
+    18.487
+   ],
+   [
+    "and",
+    18.537,
+    18.612
+   ],
+   [
+    "down",
+    18.662,
+    18.837
+   ],
+   [
+    "the",
+    18.862,
+    18.912
+   ],
+   [
+    "hall.",
+    18.962,
+    19.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1293_007": {
+  "start": 19.225,
+  "end": 22.775,
+  "onsets": [],
+  "text": "He hits the candy machine, and he's out, and so is a candy bar.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.562,
+    19.637
+   ],
+   [
+    "hits",
+    19.687,
+    19.887
+   ],
+   [
+    "the",
+    19.937,
+    19.987
+   ],
+   [
+    "candy",
+    20.037,
+    20.362
+   ],
+   [
+    "machine,",
+    20.412,
+    20.812
+   ],
+   [
+    "and",
+    20.862,
+    20.937
+   ],
+   [
+    "he's",
+    20.962,
+    21.112
+   ],
+   [
+    "out,",
+    21.162,
+    21.362
+   ],
+   [
+    "and",
+    21.412,
+    21.487
+   ],
+   [
+    "so",
+    21.562,
+    21.737
+   ],
+   [
+    "is",
+    21.787,
+    21.862
+   ],
+   [
+    "a",
+    21.887,
+    21.937
+   ],
+   [
+    "candy",
+    22.012,
+    22.337
+   ],
+   [
+    "bar.",
+    22.387,
+    22.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1293_008": {
+  "start": 22.775,
+  "end": 26.245,
+  "onsets": [],
+  "text": "The next patient walks in, looks at the floor, and walks back out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    23.137,
+    23.187
+   ],
+   [
+    "next",
+    23.237,
+    23.45
+   ],
+   [
+    "patient",
+    23.512,
+    23.887
+   ],
+   [
+    "walks",
+    23.937,
+    24.212
+   ],
+   [
+    "in,",
+    24.262,
+    24.487
+   ],
+   [
+    "looks",
+    24.587,
+    24.762
+   ],
+   [
+    "at",
+    24.787,
+    24.837
+   ],
+   [
+    "the",
+    24.862,
+    24.912
+   ],
+   [
+    "floor,",
+    24.987,
+    25.287
+   ],
+   [
+    "and",
+    25.337,
+    25.412
+   ],
+   [
+    "walks",
+    25.462,
+    25.7
+   ],
+   [
+    "back",
+    25.762,
+    25.987
+   ],
+   [
+    "out.",
+    26.037,
+    26.22
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1293_009": {
+  "start": 26.245,
+  "end": 29.46,
+  "onsets": [],
+  "text": "The doctor wakes up and writes down, knees, very good.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.687,
+    26.737
+   ],
+   [
+    "doctor",
+    26.787,
+    27.087
+   ],
+   [
+    "wakes",
+    27.137,
+    27.362
+   ],
+   [
+    "up",
+    27.387,
+    27.537
+   ],
+   [
+    "and",
+    27.562,
+    27.637
+   ],
+   [
+    "writes",
+    27.687,
+    27.96
+   ],
+   [
+    "down,",
+    28.012,
+    28.337
+   ],
+   [
+    "knees,",
+    28.412,
+    28.737
+   ],
+   [
+    "very",
+    28.837,
+    29.062
+   ],
+   [
+    "good.",
+    29.112,
+    29.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
