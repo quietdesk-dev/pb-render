@@ -1,0 +1,18 @@
+{
+ "stub": "s606-sang-karaoke-all-night",
+ "mode": "plain",
+ "phonemes": 569,
+ "batches": [
+  [
+   248,
+   320
+  ]
+ ],
+ "take_s": 30.001,
+ "words": 100,
+ "words_per_s": 3.33,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.399,
+ "problems": []
+}

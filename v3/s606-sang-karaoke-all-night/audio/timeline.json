@@ -1,0 +1,637 @@
+{
+ "s606_001": {
+  "start": 0.0,
+  "end": 3.675,
+  "onsets": [],
+  "text": "This girl sang karaoke and didn't talk for weeks. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.451
+   ],
+   [
+    "sang",
+    0.526,
+    0.751
+   ],
+   [
+    "karaoke",
+    0.801,
+    1.401
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "didn't",
+    1.576,
+    1.751
+   ],
+   [
+    "talk",
+    1.801,
+    2.076
+   ],
+   [
+    "for",
+    2.126,
+    2.251
+   ],
+   [
+    "weeks.",
+    2.326,
+    2.7
+   ],
+   [
+    "Here's",
+    2.976,
+    3.226
+   ],
+   [
+    "why.",
+    3.301,
+    3.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s606_002": {
+  "start": 3.675,
+  "end": 7.985,
+  "onsets": [],
+  "text": "She sings nineteen songs, and she screams the high part in every one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    4.026,
+    4.101
+   ],
+   [
+    "sings",
+    4.176,
+    4.451
+   ],
+   [
+    "nineteen",
+    4.526,
+    5.001
+   ],
+   [
+    "songs,",
+    5.076,
+    5.476
+   ],
+   [
+    "and",
+    5.526,
+    5.601
+   ],
+   [
+    "she",
+    5.651,
+    5.726
+   ],
+   [
+    "screams",
+    5.801,
+    6.2
+   ],
+   [
+    "the",
+    6.251,
+    6.301
+   ],
+   [
+    "high",
+    6.351,
+    6.576
+   ],
+   [
+    "part",
+    6.651,
+    6.951
+   ],
+   [
+    "in",
+    6.976,
+    7.026
+   ],
+   [
+    "every",
+    7.076,
+    7.326
+   ],
+   [
+    "one.",
+    7.376,
+    7.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s606_003": {
+  "start": 7.985,
+  "end": 10.055,
+  "onsets": [],
+  "text": "On the last note, her voice just stops.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "On",
+    8.051,
+    8.151
+   ],
+   [
+    "the",
+    8.151,
+    8.201
+   ],
+   [
+    "last",
+    8.251,
+    8.551
+   ],
+   [
+    "note,",
+    8.601,
+    8.801
+   ],
+   [
+    "her",
+    8.851,
+    8.951
+   ],
+   [
+    "voice",
+    9.026,
+    9.3
+   ],
+   [
+    "just",
+    9.351,
+    9.526
+   ],
+   [
+    "stops.",
+    9.576,
+    10.055
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s606_004": {
+  "start": 10.055,
+  "end": 13.405,
+  "onsets": [],
+  "text": "She's not sad, and it doesn't even hurt, it's just gone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    10.426,
+    10.551
+   ],
+   [
+    "not",
+    10.601,
+    10.826
+   ],
+   [
+    "sad,",
+    10.901,
+    11.226
+   ],
+   [
+    "and",
+    11.276,
+    11.351
+   ],
+   [
+    "it",
+    11.376,
+    11.426
+   ],
+   [
+    "doesn't",
+    11.451,
+    11.651
+   ],
+   [
+    "even",
+    11.676,
+    11.876
+   ],
+   [
+    "hurt,",
+    11.951,
+    12.176
+   ],
+   [
+    "it's",
+    12.226,
+    12.326
+   ],
+   [
+    "just",
+    12.351,
+    12.52
+   ],
+   [
+    "gone.",
+    12.626,
+    12.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s606_005": {
+  "start": 13.405,
+  "end": 17.375,
+  "onsets": [],
+  "text": "Screaming like that can pop a tiny blood vessel in your vocal cords.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Screaming",
+    13.711,
+    14.111
+   ],
+   [
+    "like",
+    14.136,
+    14.25
+   ],
+   [
+    "that",
+    14.336,
+    14.47
+   ],
+   [
+    "can",
+    14.536,
+    14.611
+   ],
+   [
+    "pop",
+    14.661,
+    14.861
+   ],
+   [
+    "a",
+    14.886,
+    14.936
+   ],
+   [
+    "tiny",
+    15.011,
+    15.361
+   ],
+   [
+    "blood",
+    15.411,
+    15.636
+   ],
+   [
+    "vessel",
+    15.686,
+    15.986
+   ],
+   [
+    "in",
+    16.011,
+    16.061
+   ],
+   [
+    "your",
+    16.086,
+    16.161
+   ],
+   [
+    "vocal",
+    16.211,
+    16.53
+   ],
+   [
+    "cords.",
+    16.586,
+    17.02
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s606_006": {
+  "start": 17.375,
+  "end": 19.825,
+  "onsets": [],
+  "text": "The doctor looks down her throat with a tiny camera.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    17.411,
+    17.461
+   ],
+   [
+    "doctor",
+    17.511,
+    17.811
+   ],
+   [
+    "looks",
+    17.861,
+    18.06
+   ],
+   [
+    "down",
+    18.111,
+    18.286
+   ],
+   [
+    "her",
+    18.311,
+    18.411
+   ],
+   [
+    "throat",
+    18.511,
+    18.786
+   ],
+   [
+    "with",
+    18.811,
+    18.911
+   ],
+   [
+    "a",
+    18.936,
+    18.986
+   ],
+   [
+    "tiny",
+    19.061,
+    19.411
+   ],
+   [
+    "camera.",
+    19.461,
+    19.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s606_007": {
+  "start": 19.825,
+  "end": 23.365,
+  "onsets": [],
+  "text": "The cure is to be completely quiet, so she can't even whisper.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    20.161,
+    20.236
+   ],
+   [
+    "cure",
+    20.311,
+    20.586
+   ],
+   [
+    "is",
+    20.636,
+    20.736
+   ],
+   [
+    "to",
+    20.786,
+    20.811
+   ],
+   [
+    "be",
+    20.861,
+    20.961
+   ],
+   [
+    "completely",
+    21.011,
+    21.51
+   ],
+   [
+    "quiet,",
+    21.586,
+    22.011
+   ],
+   [
+    "so",
+    22.086,
+    22.186
+   ],
+   [
+    "she",
+    22.236,
+    22.311
+   ],
+   [
+    "can't",
+    22.361,
+    22.586
+   ],
+   [
+    "even",
+    22.636,
+    22.861
+   ],
+   [
+    "whisper.",
+    22.911,
+    23.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s606_008": {
+  "start": 23.365,
+  "end": 26.715,
+  "onsets": [],
+  "text": "At dinner, she wants the salt, and it takes twenty minutes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    23.711,
+    23.786
+   ],
+   [
+    "dinner,",
+    23.836,
+    24.17
+   ],
+   [
+    "she",
+    24.361,
+    24.436
+   ],
+   [
+    "wants",
+    24.486,
+    24.736
+   ],
+   [
+    "the",
+    24.786,
+    24.836
+   ],
+   [
+    "salt,",
+    24.911,
+    25.211
+   ],
+   [
+    "and",
+    25.261,
+    25.336
+   ],
+   [
+    "it",
+    25.361,
+    25.411
+   ],
+   [
+    "takes",
+    25.461,
+    25.736
+   ],
+   [
+    "twenty",
+    25.786,
+    26.036
+   ],
+   [
+    "minutes.",
+    26.086,
+    26.46
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s606_009": {
+  "start": 26.715,
+  "end": 29.87,
+  "onsets": [],
+  "text": "When her phone rings, she answers it with a bicycle horn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    26.911,
+    27.011
+   ],
+   [
+    "her",
+    27.036,
+    27.111
+   ],
+   [
+    "phone",
+    27.186,
+    27.486
+   ],
+   [
+    "rings,",
+    27.536,
+    27.911
+   ],
+   [
+    "she",
+    27.986,
+    28.086
+   ],
+   [
+    "answers",
+    28.161,
+    28.561
+   ],
+   [
+    "it",
+    28.611,
+    28.686
+   ],
+   [
+    "with",
+    28.711,
+    28.811
+   ],
+   [
+    "a",
+    28.836,
+    28.861
+   ],
+   [
+    "bicycle",
+    28.911,
+    29.361
+   ],
+   [
+    "horn.",
+    29.411,
+    29.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
