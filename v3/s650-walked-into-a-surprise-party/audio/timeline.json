@@ -1,0 +1,627 @@
+{
+ "s650_001": {
+  "start": 0.0,
+  "end": 4.095,
+  "onsets": [],
+  "text": "This girl came home early and called police on her family. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "girl",
+    0.248,
+    0.46
+   ],
+   [
+    "came",
+    0.523,
+    0.673
+   ],
+   [
+    "home",
+    0.723,
+    0.998
+   ],
+   [
+    "early",
+    1.073,
+    1.398
+   ],
+   [
+    "and",
+    1.448,
+    1.523
+   ],
+   [
+    "called",
+    1.573,
+    1.82
+   ],
+   [
+    "police",
+    1.898,
+    2.273
+   ],
+   [
+    "on",
+    2.298,
+    2.398
+   ],
+   [
+    "her",
+    2.423,
+    2.498
+   ],
+   [
+    "family.",
+    2.573,
+    3.01
+   ],
+   [
+    "Here's",
+    3.398,
+    3.648
+   ],
+   [
+    "why.",
+    3.723,
+    4.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s650_002": {
+  "start": 4.095,
+  "end": 6.585,
+  "onsets": [],
+  "text": "It's her birthday, and nobody said a word about it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.348,
+    4.448
+   ],
+   [
+    "her",
+    4.473,
+    4.548
+   ],
+   [
+    "birthday,",
+    4.598,
+    5.073
+   ],
+   [
+    "and",
+    5.148,
+    5.223
+   ],
+   [
+    "nobody",
+    5.273,
+    5.698
+   ],
+   [
+    "said",
+    5.748,
+    5.873
+   ],
+   [
+    "a",
+    5.898,
+    5.923
+   ],
+   [
+    "word",
+    5.973,
+    6.173
+   ],
+   [
+    "about",
+    6.198,
+    6.473
+   ],
+   [
+    "it.",
+    6.523,
+    6.573
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s650_003": {
+  "start": 6.585,
+  "end": 10.255,
+  "onsets": [],
+  "text": "She opens the door. The house is dark, and somebody's whispering.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    6.798,
+    6.873
+   ],
+   [
+    "opens",
+    6.923,
+    7.298
+   ],
+   [
+    "the",
+    7.348,
+    7.398
+   ],
+   [
+    "door.",
+    7.448,
+    7.76
+   ],
+   [
+    "The",
+    8.173,
+    8.223
+   ],
+   [
+    "house",
+    8.273,
+    8.523
+   ],
+   [
+    "is",
+    8.573,
+    8.673
+   ],
+   [
+    "dark,",
+    8.748,
+    9.048
+   ],
+   [
+    "and",
+    9.098,
+    9.173
+   ],
+   [
+    "somebody's",
+    9.248,
+    9.748
+   ],
+   [
+    "whispering.",
+    9.798,
+    10.25
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s650_004": {
+  "start": 10.255,
+  "end": 12.525,
+  "onsets": [],
+  "text": "Then she sees a man with a big knife.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    10.573,
+    10.748
+   ],
+   [
+    "she",
+    10.798,
+    10.873
+   ],
+   [
+    "sees",
+    10.948,
+    11.148
+   ],
+   [
+    "a",
+    11.173,
+    11.198
+   ],
+   [
+    "man",
+    11.248,
+    11.523
+   ],
+   [
+    "with",
+    11.573,
+    11.673
+   ],
+   [
+    "a",
+    11.698,
+    11.723
+   ],
+   [
+    "big",
+    11.773,
+    11.948
+   ],
+   [
+    "knife.",
+    11.998,
+    12.36
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s650_005": {
+  "start": 12.525,
+  "end": 16.305,
+  "onsets": [],
+  "text": "She backs out, hides behind the trash cans, and calls for help.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    12.798,
+    12.873
+   ],
+   [
+    "backs",
+    12.923,
+    13.198
+   ],
+   [
+    "out,",
+    13.248,
+    13.473
+   ],
+   [
+    "hides",
+    13.548,
+    13.88
+   ],
+   [
+    "behind",
+    13.948,
+    14.223
+   ],
+   [
+    "the",
+    14.248,
+    14.298
+   ],
+   [
+    "trash",
+    14.348,
+    14.67
+   ],
+   [
+    "cans,",
+    14.748,
+    15.098
+   ],
+   [
+    "and",
+    15.148,
+    15.223
+   ],
+   [
+    "calls",
+    15.273,
+    15.548
+   ],
+   [
+    "for",
+    15.598,
+    15.698
+   ],
+   [
+    "help.",
+    15.748,
+    16.04
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s650_006": {
+  "start": 16.305,
+  "end": 18.775,
+  "onsets": [],
+  "text": "It's her dad, and the knife's for the cake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    16.591,
+    16.716
+   ],
+   [
+    "her",
+    16.741,
+    16.841
+   ],
+   [
+    "dad,",
+    16.916,
+    17.266
+   ],
+   [
+    "and",
+    17.341,
+    17.416
+   ],
+   [
+    "the",
+    17.441,
+    17.491
+   ],
+   [
+    "knife's",
+    17.566,
+    17.916
+   ],
+   [
+    "for",
+    17.966,
+    18.016
+   ],
+   [
+    "the",
+    18.066,
+    18.141
+   ],
+   [
+    "cake.",
+    18.191,
+    18.49
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s650_007": {
+  "start": 18.775,
+  "end": 22.265,
+  "onsets": [],
+  "text": "Forty people are in there, holding their breath, for twenty minutes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Forty",
+    18.991,
+    19.241
+   ],
+   [
+    "people",
+    19.291,
+    19.616
+   ],
+   [
+    "are",
+    19.666,
+    19.791
+   ],
+   [
+    "in",
+    19.866,
+    19.991
+   ],
+   [
+    "there,",
+    20.041,
+    20.266
+   ],
+   [
+    "holding",
+    20.341,
+    20.691
+   ],
+   [
+    "their",
+    20.716,
+    20.841
+   ],
+   [
+    "breath,",
+    20.916,
+    21.216
+   ],
+   [
+    "for",
+    21.291,
+    21.391
+   ],
+   [
+    "twenty",
+    21.441,
+    21.691
+   ],
+   [
+    "minutes.",
+    21.741,
+    22.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s650_008": {
+  "start": 22.265,
+  "end": 25.485,
+  "onsets": [],
+  "text": "The police kick the door in with their flashlights on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    22.566,
+    22.616
+   ],
+   [
+    "police",
+    22.666,
+    23.04
+   ],
+   [
+    "kick",
+    23.116,
+    23.24
+   ],
+   [
+    "the",
+    23.366,
+    23.441
+   ],
+   [
+    "door",
+    23.516,
+    23.766
+   ],
+   [
+    "in",
+    23.816,
+    23.941
+   ],
+   [
+    "with",
+    23.966,
+    24.066
+   ],
+   [
+    "their",
+    24.091,
+    24.216
+   ],
+   [
+    "flashlights",
+    24.291,
+    24.916
+   ],
+   [
+    "on.",
+    24.966,
+    25.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s650_009": {
+  "start": 25.485,
+  "end": 29.56,
+  "onsets": [],
+  "text": "Everybody jumps up and yells surprise, and one officer faints into the cake.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Everybody",
+    25.541,
+    26.041
+   ],
+   [
+    "jumps",
+    26.116,
+    26.441
+   ],
+   [
+    "up",
+    26.466,
+    26.641
+   ],
+   [
+    "and",
+    26.666,
+    26.741
+   ],
+   [
+    "yells",
+    26.791,
+    27.041
+   ],
+   [
+    "surprise,",
+    27.091,
+    27.716
+   ],
+   [
+    "and",
+    27.766,
+    27.841
+   ],
+   [
+    "one",
+    27.891,
+    28.066
+   ],
+   [
+    "officer",
+    28.116,
+    28.491
+   ],
+   [
+    "faints",
+    28.566,
+    28.841
+   ],
+   [
+    "into",
+    28.866,
+    29.016
+   ],
+   [
+    "the",
+    29.041,
+    29.091
+   ],
+   [
+    "cake.",
+    29.141,
+    29.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
