@@ -1,0 +1,18 @@
+{
+ "stub": "s890-shared-a-bunk-bed",
+ "mode": "plain",
+ "phonemes": 546,
+ "batches": [
+  [
+   285,
+   260
+  ]
+ ],
+ "take_s": 29.319,
+ "words": 103,
+ "words_per_s": 3.51,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.485,
+ "problems": []
+}
