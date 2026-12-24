@@ -116,7 +116,7 @@ export default function spec() {
   const slide = (t, dx = -150, dy = 0) => X.whip(t, { dx, dy });
   const shot = (n, A, label, o) => { const t0 = T[n - 1], t1 = T[n]; X.shot(A, t0, t1, { label: n + ' ' + label, cam: Array.isArray(o.cam) ? ca(t0, t1, ...o.cam) : o.cam, people: [], so: o.so || { ...(o.pov ? { pov: true } : {}), ...(o.under ? { under: U((g, t) => o.under(g, t), t0) } : {}) }, fore: [...(o.back ? [F((g, t) => o.back(g, t))] : []), ...(o.who ? C.fore(o.who, o.lay || []) : []), F((g, t) => o.over && o.over(g, t))] }); };
   const board = (n, label, fn, o = {}) => { const t0 = T[n - 1], t1 = T[n]; X.board(fn, t0, t1, { label: n + ' board: ' + label, bg: o.bg || '#1D95E6', cam: X.KC(t0, [[t0, 540, 960, 1.0], [t1, 540, 975, 1.09, lin]], false) }); };
-  const more = (n) => X.S.find((s) => (s.label || '').startsWith(n + ' ')).fore;
+  const more = () => X.S[X.S.length - 1].fore;
   const uu = (n) => (t) => cl((t - T[n - 1]) / (T[n] - T[n - 1]));
   const happy = (P, c, fa, k = 0.8, o = {}) => wear(P, c, fa, { under: joy(fa, k), ...o });
   // walks / runs across at the clip's own stride (feet stay planted): s = px per metre
