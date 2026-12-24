@@ -1,7 +1,7 @@
 // kit/wide/v3l684k.js (12-24, builder C19): s684 "What If You Drank a Giant Iced Coffee at Night". BASE = v3l393k (good stack: one night at home, bed, garden): same camera, cutting and kind of movement; small shared helpers as in v3l999k / v3l954k.
 // Only DRAWINGS taken from other specs: police car + police cap (1171). New drawings: the giant cup, the lawn mower, coffee shop front, attic, tub.
 // RUNS THROUGH THE SHORT: the giant iced coffee with the red straw (on the mower, on the police car), yellow pajamas, eyes that never close. 8 PM, midnight, 1, 3, sunrise.
-import { S0, ss, cl, lerp, glow, contact, regPlate, CAST, INK, PL } from '../lib/short.js';
+import { S0, ss, cl, lerp, glow, contact, pt, ppm, layer, fitText, regPlate, CAST, INK, PL } from '../lib/short.js';
 import { REAL_CAST, SKIN, HAIRC, EYEC } from '../lib/real.js';
 import { useClips } from '../lib/clips.js';
 import { useHybrid } from '../lib/hybrid.js';
