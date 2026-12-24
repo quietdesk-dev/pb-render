@@ -1,0 +1,667 @@
+{
+ "s684_001": {
+  "start": 0.0,
+  "end": 4.345,
+  "onsets": [],
+  "text": "This girl drank an iced coffee, and the neighbors called the police. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "drank",
+    0.551,
+    0.801
+   ],
+   [
+    "an",
+    0.826,
+    0.901
+   ],
+   [
+    "iced",
+    0.976,
+    1.25
+   ],
+   [
+    "coffee,",
+    1.326,
+    1.726
+   ],
+   [
+    "and",
+    1.776,
+    1.851
+   ],
+   [
+    "the",
+    1.876,
+    1.926
+   ],
+   [
+    "neighbors",
+    1.976,
+    2.376
+   ],
+   [
+    "called",
+    2.426,
+    2.676
+   ],
+   [
+    "the",
+    2.701,
+    2.751
+   ],
+   [
+    "police.",
+    2.801,
+    3.32
+   ],
+   [
+    "Here's",
+    3.676,
+    3.926
+   ],
+   [
+    "why.",
+    4.001,
+    4.34
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s684_002": {
+  "start": 4.345,
+  "end": 7.185,
+  "onsets": [],
+  "text": "It's eight at night, and she gets the biggest cup they've got.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.651,
+    4.8
+   ],
+   [
+    "eight",
+    4.851,
+    5.026
+   ],
+   [
+    "at",
+    5.076,
+    5.151
+   ],
+   [
+    "night,",
+    5.201,
+    5.426
+   ],
+   [
+    "and",
+    5.476,
+    5.551
+   ],
+   [
+    "she",
+    5.601,
+    5.676
+   ],
+   [
+    "gets",
+    5.726,
+    5.951
+   ],
+   [
+    "the",
+    6.001,
+    6.051
+   ],
+   [
+    "biggest",
+    6.126,
+    6.41
+   ],
+   [
+    "cup",
+    6.476,
+    6.61
+   ],
+   [
+    "they've",
+    6.726,
+    6.876
+   ],
+   [
+    "got.",
+    6.926,
+    7.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s684_003": {
+  "start": 7.185,
+  "end": 11.215,
+  "onsets": [],
+  "text": "Your brain has a signal that says go to sleep, and caffeine blocks it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Your",
+    7.651,
+    7.776
+   ],
+   [
+    "brain",
+    7.851,
+    8.151
+   ],
+   [
+    "has",
+    8.201,
+    8.326
+   ],
+   [
+    "a",
+    8.351,
+    8.401
+   ],
+   [
+    "signal",
+    8.501,
+    8.876
+   ],
+   [
+    "that",
+    8.926,
+    9.076
+   ],
+   [
+    "says",
+    9.151,
+    9.401
+   ],
+   [
+    "go",
+    9.451,
+    9.626
+   ],
+   [
+    "to",
+    9.676,
+    9.751
+   ],
+   [
+    "sleep,",
+    9.826,
+    10.101
+   ],
+   [
+    "and",
+    10.151,
+    10.226
+   ],
+   [
+    "caffeine",
+    10.276,
+    10.701
+   ],
+   [
+    "blocks",
+    10.751,
+    11.101
+   ],
+   [
+    "it.",
+    11.151,
+    11.201
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s684_004": {
+  "start": 11.215,
+  "end": 14.795,
+  "onsets": [],
+  "text": "At midnight, she's in bed, and her eyes won't close.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    11.676,
+    11.751
+   ],
+   [
+    "midnight,",
+    11.801,
+    12.301
+   ],
+   [
+    "she's",
+    12.401,
+    12.526
+   ],
+   [
+    "in",
+    12.576,
+    12.676
+   ],
+   [
+    "bed,",
+    12.726,
+    13.026
+   ],
+   [
+    "and",
+    13.076,
+    13.151
+   ],
+   [
+    "her",
+    13.176,
+    13.301
+   ],
+   [
+    "eyes",
+    13.376,
+    13.676
+   ],
+   [
+    "won't",
+    13.726,
+    13.89
+   ],
+   [
+    "close.",
+    13.951,
+    14.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s684_005": {
+  "start": 14.795,
+  "end": 17.735,
+  "onsets": [],
+  "text": "At one, she cleans her room, then the attic, then her brother.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    15.084,
+    15.159
+   ],
+   [
+    "one,",
+    15.209,
+    15.434
+   ],
+   [
+    "she",
+    15.509,
+    15.584
+   ],
+   [
+    "cleans",
+    15.634,
+    15.909
+   ],
+   [
+    "her",
+    15.934,
+    16.034
+   ],
+   [
+    "room,",
+    16.109,
+    16.384
+   ],
+   [
+    "then",
+    16.434,
+    16.534
+   ],
+   [
+    "the",
+    16.559,
+    16.659
+   ],
+   [
+    "attic,",
+    16.734,
+    17.03
+   ],
+   [
+    "then",
+    17.084,
+    17.209
+   ],
+   [
+    "her",
+    17.259,
+    17.334
+   ],
+   [
+    "brother.",
+    17.384,
+    17.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s684_006": {
+  "start": 17.735,
+  "end": 21.405,
+  "onsets": [],
+  "text": "At three, she mows the lawn, and then everybody else's lawn.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    18.109,
+    18.209
+   ],
+   [
+    "three,",
+    18.284,
+    18.709
+   ],
+   [
+    "she",
+    18.809,
+    18.884
+   ],
+   [
+    "mows",
+    18.934,
+    19.184
+   ],
+   [
+    "the",
+    19.234,
+    19.309
+   ],
+   [
+    "lawn,",
+    19.384,
+    19.709
+   ],
+   [
+    "and",
+    19.759,
+    19.834
+   ],
+   [
+    "then",
+    19.859,
+    19.98
+   ],
+   [
+    "everybody",
+    20.059,
+    20.559
+   ],
+   [
+    "else's",
+    20.609,
+    20.959
+   ],
+   [
+    "lawn.",
+    21.034,
+    21.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s684_007": {
+  "start": 21.405,
+  "end": 24.995,
+  "onsets": [],
+  "text": "The cops ask what she's doing, and she answers for forty minutes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    21.809,
+    21.859
+   ],
+   [
+    "cops",
+    21.909,
+    22.234
+   ],
+   [
+    "ask",
+    22.309,
+    22.559
+   ],
+   [
+    "what",
+    22.584,
+    22.659
+   ],
+   [
+    "she's",
+    22.709,
+    22.884
+   ],
+   [
+    "doing,",
+    22.959,
+    23.234
+   ],
+   [
+    "and",
+    23.284,
+    23.359
+   ],
+   [
+    "she",
+    23.409,
+    23.509
+   ],
+   [
+    "answers",
+    23.584,
+    23.984
+   ],
+   [
+    "for",
+    24.034,
+    24.134
+   ],
+   [
+    "forty",
+    24.209,
+    24.459
+   ],
+   [
+    "minutes.",
+    24.509,
+    24.87
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s684_008": {
+  "start": 24.995,
+  "end": 27.895,
+  "onsets": [],
+  "text": "They tell her to go to bed, so she asks for their keys.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    25.259,
+    25.334
+   ],
+   [
+    "tell",
+    25.384,
+    25.559
+   ],
+   [
+    "her",
+    25.584,
+    25.659
+   ],
+   [
+    "to",
+    25.684,
+    25.734
+   ],
+   [
+    "go",
+    25.759,
+    25.859
+   ],
+   [
+    "to",
+    25.884,
+    25.934
+   ],
+   [
+    "bed,",
+    25.984,
+    26.259
+   ],
+   [
+    "so",
+    26.334,
+    26.434
+   ],
+   [
+    "she",
+    26.484,
+    26.584
+   ],
+   [
+    "asks",
+    26.659,
+    26.934
+   ],
+   [
+    "for",
+    26.984,
+    27.084
+   ],
+   [
+    "their",
+    27.109,
+    27.22
+   ],
+   [
+    "keys.",
+    27.309,
+    27.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s684_009": {
+  "start": 27.895,
+  "end": 30.74,
+  "onsets": [],
+  "text": "By sunrise, the police car's washed and waxed.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    28.084,
+    28.234
+   ],
+   [
+    "sunrise,",
+    28.309,
+    28.884
+   ],
+   [
+    "the",
+    28.934,
+    28.984
+   ],
+   [
+    "police",
+    29.034,
+    29.33
+   ],
+   [
+    "car's",
+    29.384,
+    29.709
+   ],
+   [
+    "washed",
+    29.784,
+    30.109
+   ],
+   [
+    "and",
+    30.134,
+    30.209
+   ],
+   [
+    "waxed.",
+    30.259,
+    30.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
