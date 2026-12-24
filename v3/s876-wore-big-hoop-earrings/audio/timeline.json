@@ -1,0 +1,642 @@
+{
+ "s876_001": {
+  "start": 0.0,
+  "end": 4.205,
+  "onsets": [],
+  "text": "This girl wore big earrings and got stuck to a stranger. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "wore",
+    0.551,
+    0.751
+   ],
+   [
+    "big",
+    0.826,
+    1.001
+   ],
+   [
+    "earrings",
+    1.076,
+    1.476
+   ],
+   [
+    "and",
+    1.501,
+    1.576
+   ],
+   [
+    "got",
+    1.626,
+    1.826
+   ],
+   [
+    "stuck",
+    1.876,
+    2.101
+   ],
+   [
+    "to",
+    2.151,
+    2.226
+   ],
+   [
+    "a",
+    2.251,
+    2.276
+   ],
+   [
+    "stranger.",
+    2.326,
+    2.9
+   ],
+   [
+    "Here's",
+    3.226,
+    3.451
+   ],
+   [
+    "what",
+    3.501,
+    3.626
+   ],
+   [
+    "happened.",
+    3.676,
+    4.1
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s876_002": {
+  "start": 4.205,
+  "end": 7.295,
+  "onsets": [],
+  "text": "The train jerks, and one of them hooks onto a man's coat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.501,
+    4.551
+   ],
+   [
+    "train",
+    4.601,
+    4.926
+   ],
+   [
+    "jerks,",
+    5.001,
+    5.376
+   ],
+   [
+    "and",
+    5.451,
+    5.526
+   ],
+   [
+    "one",
+    5.576,
+    5.676
+   ],
+   [
+    "of",
+    5.701,
+    5.751
+   ],
+   [
+    "them",
+    5.776,
+    5.926
+   ],
+   [
+    "hooks",
+    6.001,
+    6.226
+   ],
+   [
+    "onto",
+    6.251,
+    6.476
+   ],
+   [
+    "a",
+    6.501,
+    6.551
+   ],
+   [
+    "man's",
+    6.601,
+    6.9
+   ],
+   [
+    "coat.",
+    6.976,
+    7.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s876_003": {
+  "start": 7.295,
+  "end": 9.825,
+  "onsets": [],
+  "text": "His stop is first, and the doors are closing.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.651,
+    7.751
+   ],
+   [
+    "stop",
+    7.801,
+    8.126
+   ],
+   [
+    "is",
+    8.151,
+    8.276
+   ],
+   [
+    "first,",
+    8.351,
+    8.651
+   ],
+   [
+    "and",
+    8.701,
+    8.776
+   ],
+   [
+    "the",
+    8.801,
+    8.851
+   ],
+   [
+    "doors",
+    8.926,
+    9.201
+   ],
+   [
+    "are",
+    9.226,
+    9.301
+   ],
+   [
+    "closing.",
+    9.351,
+    9.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s876_004": {
+  "start": 9.825,
+  "end": 13.515,
+  "onsets": [],
+  "text": "He's late for his kid's birthday, so he can't stop walking.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    10.176,
+    10.326
+   ],
+   [
+    "late",
+    10.401,
+    10.626
+   ],
+   [
+    "for",
+    10.676,
+    10.776
+   ],
+   [
+    "his",
+    10.801,
+    10.92
+   ],
+   [
+    "kid's",
+    10.976,
+    11.226
+   ],
+   [
+    "birthday,",
+    11.276,
+    11.751
+   ],
+   [
+    "so",
+    11.801,
+    11.901
+   ],
+   [
+    "he",
+    11.926,
+    12.001
+   ],
+   [
+    "can't",
+    12.051,
+    12.276
+   ],
+   [
+    "stop",
+    12.326,
+    12.626
+   ],
+   [
+    "walking.",
+    12.676,
+    13.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s876_005": {
+  "start": 13.515,
+  "end": 16.665,
+  "onsets": [],
+  "text": "She tries to open the hoop, and it catches his scarf too.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    13.843,
+    13.918
+   ],
+   [
+    "tries",
+    13.968,
+    14.243
+   ],
+   [
+    "to",
+    14.293,
+    14.368
+   ],
+   [
+    "open",
+    14.418,
+    14.693
+   ],
+   [
+    "the",
+    14.718,
+    14.768
+   ],
+   [
+    "hoop,",
+    14.818,
+    15.043
+   ],
+   [
+    "and",
+    15.093,
+    15.168
+   ],
+   [
+    "it",
+    15.193,
+    15.243
+   ],
+   [
+    "catches",
+    15.293,
+    15.643
+   ],
+   [
+    "his",
+    15.668,
+    15.768
+   ],
+   [
+    "scarf",
+    15.818,
+    16.12
+   ],
+   [
+    "too.",
+    16.218,
+    16.47
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s876_006": {
+  "start": 16.665,
+  "end": 19.095,
+  "onsets": [],
+  "text": "At the door, his wife looks at her, then at him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    16.893,
+    16.968
+   ],
+   [
+    "the",
+    16.993,
+    17.043
+   ],
+   [
+    "door,",
+    17.118,
+    17.393
+   ],
+   [
+    "his",
+    17.443,
+    17.568
+   ],
+   [
+    "wife",
+    17.618,
+    17.843
+   ],
+   [
+    "looks",
+    17.893,
+    18.093
+   ],
+   [
+    "at",
+    18.143,
+    18.218
+   ],
+   [
+    "her,",
+    18.243,
+    18.368
+   ],
+   [
+    "then",
+    18.443,
+    18.593
+   ],
+   [
+    "at",
+    18.668,
+    18.743
+   ],
+   [
+    "him.",
+    18.793,
+    19.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s876_007": {
+  "start": 19.095,
+  "end": 21.805,
+  "onsets": [],
+  "text": "They sing, and she's in the video the whole time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    19.468,
+    19.593
+   ],
+   [
+    "sing,",
+    19.693,
+    20.018
+   ],
+   [
+    "and",
+    20.093,
+    20.168
+   ],
+   [
+    "she's",
+    20.243,
+    20.418
+   ],
+   [
+    "in",
+    20.468,
+    20.568
+   ],
+   [
+    "the",
+    20.568,
+    20.618
+   ],
+   [
+    "video",
+    20.668,
+    21.018
+   ],
+   [
+    "the",
+    21.043,
+    21.093
+   ],
+   [
+    "whole",
+    21.143,
+    21.393
+   ],
+   [
+    "time.",
+    21.443,
+    21.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s876_008": {
+  "start": 21.805,
+  "end": 24.725,
+  "onsets": [],
+  "text": "Then a five-year-old fixes it with one finger.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    22.193,
+    22.293
+   ],
+   [
+    "a",
+    22.343,
+    22.393
+   ],
+   [
+    "five-year-old",
+    22.493,
+    23.268
+   ],
+   [
+    "fixes",
+    23.343,
+    23.693
+   ],
+   [
+    "it",
+    23.743,
+    23.818
+   ],
+   [
+    "with",
+    23.843,
+    23.968
+   ],
+   [
+    "one",
+    24.018,
+    24.193
+   ],
+   [
+    "finger.",
+    24.268,
+    24.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s876_009": {
+  "start": 24.725,
+  "end": 28.44,
+  "onsets": [],
+  "text": "She gets to stay for cake, and the kids throw grapes through her earring.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    25.018,
+    25.093
+   ],
+   [
+    "gets",
+    25.143,
+    25.368
+   ],
+   [
+    "to",
+    25.418,
+    25.468
+   ],
+   [
+    "stay",
+    25.518,
+    25.743
+   ],
+   [
+    "for",
+    25.793,
+    25.893
+   ],
+   [
+    "cake,",
+    25.943,
+    26.243
+   ],
+   [
+    "and",
+    26.293,
+    26.368
+   ],
+   [
+    "the",
+    26.393,
+    26.443
+   ],
+   [
+    "kids",
+    26.518,
+    26.818
+   ],
+   [
+    "throw",
+    26.893,
+    27.118
+   ],
+   [
+    "grapes",
+    27.193,
+    27.518
+   ],
+   [
+    "through",
+    27.568,
+    27.743
+   ],
+   [
+    "her",
+    27.793,
+    27.91
+   ],
+   [
+    "earring.",
+    27.993,
+    28.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
