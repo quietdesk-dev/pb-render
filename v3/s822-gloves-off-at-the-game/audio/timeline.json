@@ -1,0 +1,672 @@
+{
+ "s822_001": {
+  "start": 0.0,
+  "end": 3.975,
+  "onsets": [],
+  "text": "This guy took his gloves off and almost lost his fingers. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.476
+   ],
+   [
+    "took",
+    0.526,
+    0.651
+   ],
+   [
+    "his",
+    0.676,
+    0.801
+   ],
+   [
+    "gloves",
+    0.851,
+    1.151
+   ],
+   [
+    "off",
+    1.201,
+    1.426
+   ],
+   [
+    "and",
+    1.451,
+    1.526
+   ],
+   [
+    "almost",
+    1.576,
+    1.951
+   ],
+   [
+    "lost",
+    2.001,
+    2.251
+   ],
+   [
+    "his",
+    2.276,
+    2.401
+   ],
+   [
+    "fingers.",
+    2.451,
+    2.91
+   ],
+   [
+    "Here's",
+    3.251,
+    3.501
+   ],
+   [
+    "why.",
+    3.576,
+    3.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s822_002": {
+  "start": 3.975,
+  "end": 7.245,
+  "onsets": [],
+  "text": "It's the coldest football game of the year, and he wants to film it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.276,
+    4.426
+   ],
+   [
+    "the",
+    4.451,
+    4.501
+   ],
+   [
+    "coldest",
+    4.576,
+    5.001
+   ],
+   [
+    "football",
+    5.051,
+    5.426
+   ],
+   [
+    "game",
+    5.476,
+    5.676
+   ],
+   [
+    "of",
+    5.701,
+    5.801
+   ],
+   [
+    "the",
+    5.801,
+    5.876
+   ],
+   [
+    "year,",
+    5.951,
+    6.201
+   ],
+   [
+    "and",
+    6.251,
+    6.326
+   ],
+   [
+    "he",
+    6.351,
+    6.426
+   ],
+   [
+    "wants",
+    6.476,
+    6.676
+   ],
+   [
+    "to",
+    6.726,
+    6.751
+   ],
+   [
+    "film",
+    6.876,
+    7.101
+   ],
+   [
+    "it.",
+    7.151,
+    7.201
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s822_003": {
+  "start": 7.245,
+  "end": 10.365,
+  "onsets": [],
+  "text": "His phone doesn't work with gloves, so he takes them off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    7.651,
+    7.826
+   ],
+   [
+    "phone",
+    7.901,
+    8.201
+   ],
+   [
+    "doesn't",
+    8.251,
+    8.501
+   ],
+   [
+    "work",
+    8.551,
+    8.751
+   ],
+   [
+    "with",
+    8.776,
+    8.89
+   ],
+   [
+    "gloves,",
+    8.951,
+    9.326
+   ],
+   [
+    "so",
+    9.401,
+    9.501
+   ],
+   [
+    "he",
+    9.526,
+    9.601
+   ],
+   [
+    "takes",
+    9.651,
+    9.926
+   ],
+   [
+    "them",
+    9.951,
+    10.076
+   ],
+   [
+    "off.",
+    10.126,
+    10.35
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s822_004": {
+  "start": 10.365,
+  "end": 13.355,
+  "onsets": [],
+  "text": "First his fingers hurt, and then they don't feel like anything.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "First",
+    10.801,
+    11.051
+   ],
+   [
+    "his",
+    11.076,
+    11.201
+   ],
+   [
+    "fingers",
+    11.251,
+    11.601
+   ],
+   [
+    "hurt,",
+    11.651,
+    11.901
+   ],
+   [
+    "and",
+    11.951,
+    12.026
+   ],
+   [
+    "then",
+    12.051,
+    12.151
+   ],
+   [
+    "they",
+    12.176,
+    12.251
+   ],
+   [
+    "don't",
+    12.276,
+    12.426
+   ],
+   [
+    "feel",
+    12.501,
+    12.701
+   ],
+   [
+    "like",
+    12.726,
+    12.876
+   ],
+   [
+    "anything.",
+    12.926,
+    13.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s822_005": {
+  "start": 13.355,
+  "end": 16.435,
+  "onsets": [],
+  "text": "That's worse, because the skin's starting to freeze.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "That's",
+    13.676,
+    13.901
+   ],
+   [
+    "worse,",
+    13.976,
+    14.276
+   ],
+   [
+    "because",
+    14.351,
+    14.601
+   ],
+   [
+    "the",
+    14.651,
+    14.701
+   ],
+   [
+    "skin's",
+    14.776,
+    15.151
+   ],
+   [
+    "starting",
+    15.201,
+    15.526
+   ],
+   [
+    "to",
+    15.576,
+    15.651
+   ],
+   [
+    "freeze.",
+    15.726,
+    16.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s822_006": {
+  "start": 16.435,
+  "end": 19.105,
+  "onsets": [],
+  "text": "He claps, and it sounds like two pieces of wood.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.719,
+    16.794
+   ],
+   [
+    "claps,",
+    16.844,
+    17.194
+   ],
+   [
+    "and",
+    17.244,
+    17.319
+   ],
+   [
+    "it",
+    17.344,
+    17.394
+   ],
+   [
+    "sounds",
+    17.469,
+    17.769
+   ],
+   [
+    "like",
+    17.794,
+    17.91
+   ],
+   [
+    "two",
+    18.019,
+    18.19
+   ],
+   [
+    "pieces",
+    18.244,
+    18.569
+   ],
+   [
+    "of",
+    18.594,
+    18.669
+   ],
+   [
+    "wood.",
+    18.744,
+    18.98
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s822_007": {
+  "start": 19.105,
+  "end": 24.825,
+  "onsets": [],
+  "text": "After a frozen playoff game in Kansas City, some fans needed surgery on their fingers.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "After",
+    19.469,
+    19.694
+   ],
+   [
+    "a",
+    19.719,
+    19.744
+   ],
+   [
+    "frozen",
+    19.819,
+    20.244
+   ],
+   [
+    "playoff",
+    20.319,
+    20.71
+   ],
+   [
+    "game",
+    20.769,
+    20.994
+   ],
+   [
+    "in",
+    21.019,
+    21.094
+   ],
+   [
+    "Kansas",
+    21.144,
+    21.494
+   ],
+   [
+    "City,",
+    21.569,
+    21.87
+   ],
+   [
+    "some",
+    22.169,
+    22.369
+   ],
+   [
+    "fans",
+    22.444,
+    22.819
+   ],
+   [
+    "needed",
+    22.869,
+    23.144
+   ],
+   [
+    "surgery",
+    23.219,
+    23.669
+   ],
+   [
+    "on",
+    23.694,
+    23.769
+   ],
+   [
+    "their",
+    23.794,
+    23.919
+   ],
+   [
+    "fingers.",
+    23.994,
+    24.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s822_008": {
+  "start": 24.825,
+  "end": 28.185,
+  "onsets": [],
+  "text": "Doctors warm his hands up slowly, and they save all ten.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Doctors",
+    24.869,
+    25.344
+   ],
+   [
+    "warm",
+    25.419,
+    25.644
+   ],
+   [
+    "his",
+    25.669,
+    25.794
+   ],
+   [
+    "hands",
+    25.844,
+    26.094
+   ],
+   [
+    "up",
+    26.119,
+    26.269
+   ],
+   [
+    "slowly,",
+    26.344,
+    26.794
+   ],
+   [
+    "and",
+    26.869,
+    26.944
+   ],
+   [
+    "they",
+    26.969,
+    27.094
+   ],
+   [
+    "save",
+    27.169,
+    27.469
+   ],
+   [
+    "all",
+    27.519,
+    27.68
+   ],
+   [
+    "ten.",
+    27.769,
+    28.06
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s822_009": {
+  "start": 28.185,
+  "end": 31.84,
+  "onsets": [],
+  "text": "For two months, the only finger he can hold up is the foam one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "For",
+    28.519,
+    28.619
+   ],
+   [
+    "two",
+    28.694,
+    28.869
+   ],
+   [
+    "months,",
+    28.919,
+    29.28
+   ],
+   [
+    "the",
+    29.369,
+    29.469
+   ],
+   [
+    "only",
+    29.519,
+    29.819
+   ],
+   [
+    "finger",
+    29.894,
+    30.169
+   ],
+   [
+    "he",
+    30.219,
+    30.294
+   ],
+   [
+    "can",
+    30.319,
+    30.394
+   ],
+   [
+    "hold",
+    30.444,
+    30.669
+   ],
+   [
+    "up",
+    30.694,
+    30.869
+   ],
+   [
+    "is",
+    30.919,
+    31.019
+   ],
+   [
+    "the",
+    31.069,
+    31.119
+   ],
+   [
+    "foam",
+    31.194,
+    31.519
+   ],
+   [
+    "one.",
+    31.569,
+    31.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
