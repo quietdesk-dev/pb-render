@@ -1,0 +1,59 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "bench"
+ ],
+ "cam": {
+  "pos": [
+   0.05,
+   0.875,
+   1.35
+  ],
+  "look": [
+   0,
+   0.925,
+   -1
+  ],
+  "fov": 50
+ },
+ "focus": 1.700918869317405,
+ "points": {
+  "judgeFeet": [
+   785.2,
+   2716.7,
+   0.8825
+  ],
+  "judgeChest": [
+   785.4,
+   1668.4,
+   0.8833
+  ],
+  "judgeHead": [
+   785.5,
+   1244.3,
+   0.8836
+  ],
+  "block": [
+   1267,
+   1811.3,
+   0.8421
+  ],
+  "floor": [
+   784.6,
+   3112.8,
+   0.8814
+  ]
+ },
+ "ppm": {
+  "judgeFeet": 1813.5,
+  "judgeChest": 1787.8,
+  "judgeHead": 1777.5,
+  "block": 2409.5,
+  "floor": 1833.8
+ },
+ "quads": {},
+ "notes": "COURTROOM, the judge: standing behind the high bench (judgeFeet = on the platform, layer bench hides the legs), scales of justice + flags behind"
+}

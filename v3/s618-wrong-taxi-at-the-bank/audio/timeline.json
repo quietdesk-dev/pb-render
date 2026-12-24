@@ -1,0 +1,637 @@
+{
+ "s618_001": {
+  "start": 0.0,
+  "end": 3.715,
+  "onsets": [],
+  "text": "This guy got in the wrong taxi and robbed a bank. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "got",
+    0.551,
+    0.701
+   ],
+   [
+    "in",
+    0.726,
+    0.801
+   ],
+   [
+    "the",
+    0.801,
+    0.851
+   ],
+   [
+    "wrong",
+    0.901,
+    1.151
+   ],
+   [
+    "taxi",
+    1.201,
+    1.601
+   ],
+   [
+    "and",
+    1.651,
+    1.726
+   ],
+   [
+    "robbed",
+    1.776,
+    2.076
+   ],
+   [
+    "a",
+    2.076,
+    2.176
+   ],
+   [
+    "bank.",
+    2.176,
+    2.45
+   ],
+   [
+    "Here's",
+    2.751,
+    2.976
+   ],
+   [
+    "what",
+    3.026,
+    3.151
+   ],
+   [
+    "happened.",
+    3.201,
+    3.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s618_002": {
+  "start": 3.715,
+  "end": 6.725,
+  "onsets": [],
+  "text": "He's late, and there's a car waiting right outside the bank.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He's",
+    3.976,
+    4.126
+   ],
+   [
+    "late,",
+    4.201,
+    4.46
+   ],
+   [
+    "and",
+    4.526,
+    4.601
+   ],
+   [
+    "there's",
+    4.626,
+    4.751
+   ],
+   [
+    "a",
+    4.776,
+    4.826
+   ],
+   [
+    "car",
+    4.901,
+    5.226
+   ],
+   [
+    "waiting",
+    5.276,
+    5.576
+   ],
+   [
+    "right",
+    5.651,
+    5.851
+   ],
+   [
+    "outside",
+    5.901,
+    6.301
+   ],
+   [
+    "the",
+    6.326,
+    6.376
+   ],
+   [
+    "bank.",
+    6.426,
+    6.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s618_003": {
+  "start": 6.725,
+  "end": 9.775,
+  "onsets": [],
+  "text": "He jumps in and yells, go, go, go!",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.076,
+    7.151
+   ],
+   [
+    "jumps",
+    7.201,
+    7.526
+   ],
+   [
+    "in",
+    7.626,
+    7.776
+   ],
+   [
+    "and",
+    7.826,
+    7.901
+   ],
+   [
+    "yells,",
+    7.951,
+    8.301
+   ],
+   [
+    "go,",
+    8.376,
+    8.676
+   ],
+   [
+    "go,",
+    8.751,
+    9.051
+   ],
+   [
+    "go!",
+    9.126,
+    9.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s618_004": {
+  "start": 9.775,
+  "end": 12.515,
+  "onsets": [],
+  "text": "The driver's waiting for a bank robber, so he goes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    9.826,
+    9.876
+   ],
+   [
+    "driver's",
+    9.926,
+    10.376
+   ],
+   [
+    "waiting",
+    10.451,
+    10.776
+   ],
+   [
+    "for",
+    10.826,
+    10.901
+   ],
+   [
+    "a",
+    10.901,
+    11.001
+   ],
+   [
+    "bank",
+    11.001,
+    11.226
+   ],
+   [
+    "robber,",
+    11.276,
+    11.626
+   ],
+   [
+    "so",
+    11.701,
+    11.801
+   ],
+   [
+    "he",
+    11.826,
+    11.901
+   ],
+   [
+    "goes.",
+    11.951,
+    12.42
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s618_005": {
+  "start": 12.515,
+  "end": 15.685,
+  "onsets": [],
+  "text": "The robber runs out and stands there with his bags.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.876,
+    12.951
+   ],
+   [
+    "robber",
+    13.001,
+    13.326
+   ],
+   [
+    "runs",
+    13.376,
+    13.626
+   ],
+   [
+    "out",
+    13.676,
+    13.876
+   ],
+   [
+    "and",
+    13.901,
+    13.976
+   ],
+   [
+    "stands",
+    14.026,
+    14.351
+   ],
+   [
+    "there",
+    14.401,
+    14.551
+   ],
+   [
+    "with",
+    14.576,
+    14.651
+   ],
+   [
+    "his",
+    14.676,
+    14.78
+   ],
+   [
+    "bags.",
+    14.851,
+    15.32
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s618_006": {
+  "start": 15.685,
+  "end": 19.795,
+  "onsets": [],
+  "text": "Five police cars come up behind them, and the guy looks at his phone.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Five",
+    16.019,
+    16.3
+   ],
+   [
+    "police",
+    16.369,
+    16.669
+   ],
+   [
+    "cars",
+    16.719,
+    17.094
+   ],
+   [
+    "come",
+    17.144,
+    17.269
+   ],
+   [
+    "up",
+    17.294,
+    17.38
+   ],
+   [
+    "behind",
+    17.469,
+    17.869
+   ],
+   [
+    "them,",
+    17.894,
+    18.019
+   ],
+   [
+    "and",
+    18.069,
+    18.144
+   ],
+   [
+    "the",
+    18.169,
+    18.219
+   ],
+   [
+    "guy",
+    18.294,
+    18.594
+   ],
+   [
+    "looks",
+    18.644,
+    18.869
+   ],
+   [
+    "at",
+    18.919,
+    18.969
+   ],
+   [
+    "his",
+    18.994,
+    19.119
+   ],
+   [
+    "phone.",
+    19.194,
+    19.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s618_007": {
+  "start": 19.795,
+  "end": 22.145,
+  "onsets": [],
+  "text": "He asks if they can stop for coffee.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    19.869,
+    19.969
+   ],
+   [
+    "asks",
+    20.044,
+    20.419
+   ],
+   [
+    "if",
+    20.469,
+    20.544
+   ],
+   [
+    "they",
+    20.569,
+    20.644
+   ],
+   [
+    "can",
+    20.694,
+    20.819
+   ],
+   [
+    "stop",
+    20.869,
+    21.194
+   ],
+   [
+    "for",
+    21.244,
+    21.344
+   ],
+   [
+    "coffee.",
+    21.394,
+    21.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s618_008": {
+  "start": 22.145,
+  "end": 25.045,
+  "onsets": [],
+  "text": "They drive into a fountain, and he still gives him a tip.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    22.319,
+    22.394
+   ],
+   [
+    "drive",
+    22.444,
+    22.769
+   ],
+   [
+    "into",
+    22.794,
+    22.994
+   ],
+   [
+    "a",
+    23.044,
+    23.094
+   ],
+   [
+    "fountain,",
+    23.169,
+    23.644
+   ],
+   [
+    "and",
+    23.694,
+    23.769
+   ],
+   [
+    "he",
+    23.794,
+    23.869
+   ],
+   [
+    "still",
+    23.919,
+    24.144
+   ],
+   [
+    "gives",
+    24.194,
+    24.394
+   ],
+   [
+    "him",
+    24.419,
+    24.519
+   ],
+   [
+    "a",
+    24.544,
+    24.594
+   ],
+   [
+    "tip.",
+    24.669,
+    24.92
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s618_009": {
+  "start": 25.045,
+  "end": 28.89,
+  "onsets": [],
+  "text": "In court, the judge asks him how many stars he gives the ride.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "In",
+    25.344,
+    25.444
+   ],
+   [
+    "court,",
+    25.519,
+    25.8
+   ],
+   [
+    "the",
+    26.019,
+    26.069
+   ],
+   [
+    "judge",
+    26.144,
+    26.444
+   ],
+   [
+    "asks",
+    26.494,
+    26.769
+   ],
+   [
+    "him",
+    26.794,
+    26.944
+   ],
+   [
+    "how",
+    26.994,
+    27.169
+   ],
+   [
+    "many",
+    27.194,
+    27.369
+   ],
+   [
+    "stars",
+    27.444,
+    27.869
+   ],
+   [
+    "he",
+    27.894,
+    27.969
+   ],
+   [
+    "gives",
+    28.019,
+    28.244
+   ],
+   [
+    "the",
+    28.294,
+    28.344
+   ],
+   [
+    "ride.",
+    28.394,
+    28.77
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

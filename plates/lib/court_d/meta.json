@@ -1,0 +1,89 @@
+{
+ "w": 1620,
+ "h": 2880,
+ "px": 1,
+ "layers": [
+  "back",
+  "table"
+ ],
+ "cam": {
+  "pos": [
+   0.05,
+   0.8,
+   1.35
+  ],
+  "look": [
+   0,
+   0.71,
+   -1
+  ],
+  "fov": 48
+ },
+ "focus": 1.6787271964199544,
+ "points": {
+  "leftFeet": [
+   315.1,
+   2816.9,
+   0.8845
+  ],
+  "leftChest": [
+   308.8,
+   1743.7,
+   0.883
+  ],
+  "leftHead": [
+   306.1,
+   1297.1,
+   0.8823
+  ],
+  "rightFeet": [
+   1297.4,
+   2809.3,
+   0.885
+  ],
+  "rightChest": [
+   1303.6,
+   1741.5,
+   0.8836
+  ],
+  "rightHead": [
+   1306.2,
+   1297.2,
+   0.883
+  ],
+  "midFeet": [
+   783.6,
+   2821.5,
+   0.8841
+  ],
+  "midChest": [
+   783.3,
+   1745,
+   0.8826
+  ],
+  "midHead": [
+   783.1,
+   1297,
+   0.882
+  ],
+  "floor": [
+   784.2,
+   2812.8,
+   0.8848
+  ]
+ },
+ "ppm": {
+  "leftFeet": 1884.4,
+  "leftChest": 1934,
+  "leftHead": 1954.9,
+  "rightFeet": 1874.8,
+  "rightChest": 1923.9,
+  "rightHead": 1944.5,
+  "midFeet": 1890.2,
+  "midChest": 1940.1,
+  "midHead": 1961.1,
+  "floor": 1879.3
+ },
+ "quads": {},
+ "notes": "COURTROOM, the table: one or two people standing behind the table (leftFeet, rightFeet, layer table hides the legs), benches + the big doors behind"
+}
