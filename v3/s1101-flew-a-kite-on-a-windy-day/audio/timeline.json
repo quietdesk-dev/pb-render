@@ -1,0 +1,642 @@
+{
+ "s1101_001": {
+  "start": 0.0,
+  "end": 3.195,
+  "onsets": [],
+  "text": "This girl flew a kite, and then it flew her. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "flew",
+    0.551,
+    0.726
+   ],
+   [
+    "a",
+    0.751,
+    0.801
+   ],
+   [
+    "kite,",
+    0.876,
+    1.126
+   ],
+   [
+    "and",
+    1.176,
+    1.251
+   ],
+   [
+    "then",
+    1.276,
+    1.376
+   ],
+   [
+    "it",
+    1.401,
+    1.476
+   ],
+   [
+    "flew",
+    1.551,
+    1.776
+   ],
+   [
+    "her.",
+    1.826,
+    1.99
+   ],
+   [
+    "Here's",
+    2.251,
+    2.476
+   ],
+   [
+    "what",
+    2.526,
+    2.651
+   ],
+   [
+    "happened.",
+    2.701,
+    3.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1101_002": {
+  "start": 3.195,
+  "end": 5.935,
+  "onsets": [],
+  "text": "It's a giant kite from her grandpa's garage.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.376,
+    3.476
+   ],
+   [
+    "a",
+    3.501,
+    3.551
+   ],
+   [
+    "giant",
+    3.626,
+    3.99
+   ],
+   [
+    "kite",
+    4.101,
+    4.351
+   ],
+   [
+    "from",
+    4.401,
+    4.501
+   ],
+   [
+    "her",
+    4.526,
+    4.601
+   ],
+   [
+    "grandpa's",
+    4.651,
+    5.201
+   ],
+   [
+    "garage.",
+    5.251,
+    5.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1101_003": {
+  "start": 5.935,
+  "end": 9.045,
+  "onsets": [],
+  "text": "The string hurts her hands, so she ties it around her waist.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    6.201,
+    6.251
+   ],
+   [
+    "string",
+    6.301,
+    6.576
+   ],
+   [
+    "hurts",
+    6.626,
+    6.876
+   ],
+   [
+    "her",
+    6.901,
+    6.976
+   ],
+   [
+    "hands,",
+    7.026,
+    7.401
+   ],
+   [
+    "so",
+    7.451,
+    7.551
+   ],
+   [
+    "she",
+    7.601,
+    7.676
+   ],
+   [
+    "ties",
+    7.751,
+    8.101
+   ],
+   [
+    "it",
+    8.151,
+    8.201
+   ],
+   [
+    "around",
+    8.251,
+    8.476
+   ],
+   [
+    "her",
+    8.501,
+    8.601
+   ],
+   [
+    "waist.",
+    8.676,
+    9.045
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1101_004": {
+  "start": 9.045,
+  "end": 12.135,
+  "onsets": [],
+  "text": "Then a gust comes, and the sand's not there anymore.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    9.401,
+    9.501
+   ],
+   [
+    "a",
+    9.526,
+    9.576
+   ],
+   [
+    "gust",
+    9.651,
+    9.95
+   ],
+   [
+    "comes,",
+    10.026,
+    10.351
+   ],
+   [
+    "and",
+    10.401,
+    10.476
+   ],
+   [
+    "the",
+    10.501,
+    10.551
+   ],
+   [
+    "sand's",
+    10.626,
+    10.976
+   ],
+   [
+    "not",
+    11.026,
+    11.17
+   ],
+   [
+    "there",
+    11.251,
+    11.376
+   ],
+   [
+    "anymore.",
+    11.401,
+    11.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1101_005": {
+  "start": 12.135,
+  "end": 14.835,
+  "onsets": [],
+  "text": "Her brother grabs her shoes, and he gets the shoes.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    12.201,
+    12.276
+   ],
+   [
+    "brother",
+    12.326,
+    12.526
+   ],
+   [
+    "grabs",
+    12.576,
+    12.876
+   ],
+   [
+    "her",
+    12.901,
+    12.976
+   ],
+   [
+    "shoes,",
+    13.076,
+    13.426
+   ],
+   [
+    "and",
+    13.476,
+    13.551
+   ],
+   [
+    "he",
+    13.576,
+    13.651
+   ],
+   [
+    "gets",
+    13.701,
+    13.926
+   ],
+   [
+    "the",
+    13.976,
+    14.026
+   ],
+   [
+    "shoes.",
+    14.101,
+    14.51
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1101_006": {
+  "start": 14.835,
+  "end": 18.215,
+  "onsets": [],
+  "text": "A girl in Taiwan went up like this, and she came down fine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    15.119,
+    15.169
+   ],
+   [
+    "girl",
+    15.219,
+    15.469
+   ],
+   [
+    "in",
+    15.494,
+    15.544
+   ],
+   [
+    "Taiwan",
+    15.594,
+    16.094
+   ],
+   [
+    "went",
+    16.144,
+    16.244
+   ],
+   [
+    "up",
+    16.269,
+    16.419
+   ],
+   [
+    "like",
+    16.444,
+    16.58
+   ],
+   [
+    "this,",
+    16.694,
+    16.869
+   ],
+   [
+    "and",
+    16.919,
+    16.994
+   ],
+   [
+    "she",
+    17.044,
+    17.119
+   ],
+   [
+    "came",
+    17.169,
+    17.394
+   ],
+   [
+    "down",
+    17.444,
+    17.719
+   ],
+   [
+    "fine.",
+    17.794,
+    18.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1101_007": {
+  "start": 18.215,
+  "end": 21.405,
+  "onsets": [],
+  "text": "She goes over the hot dog stand and the lighthouse.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    18.619,
+    18.694
+   ],
+   [
+    "goes",
+    18.744,
+    18.969
+   ],
+   [
+    "over",
+    18.994,
+    19.119
+   ],
+   [
+    "the",
+    19.144,
+    19.194
+   ],
+   [
+    "hot",
+    19.269,
+    19.519
+   ],
+   [
+    "dog",
+    19.594,
+    19.919
+   ],
+   [
+    "stand",
+    19.969,
+    20.394
+   ],
+   [
+    "and",
+    20.444,
+    20.519
+   ],
+   [
+    "the",
+    20.544,
+    20.594
+   ],
+   [
+    "lighthouse.",
+    20.644,
+    21.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1101_008": {
+  "start": 21.405,
+  "end": 25.025,
+  "onsets": [],
+  "text": "A seagull flies next to her for a while, and it's very awkward.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    21.684,
+    21.844
+   ],
+   [
+    "seagull",
+    21.844,
+    22.169
+   ],
+   [
+    "flies",
+    22.269,
+    22.669
+   ],
+   [
+    "next",
+    22.719,
+    22.944
+   ],
+   [
+    "to",
+    22.969,
+    22.994
+   ],
+   [
+    "her",
+    23.044,
+    23.144
+   ],
+   [
+    "for",
+    23.194,
+    23.344
+   ],
+   [
+    "a",
+    23.344,
+    23.444
+   ],
+   [
+    "while,",
+    23.444,
+    23.844
+   ],
+   [
+    "and",
+    23.919,
+    23.994
+   ],
+   [
+    "it's",
+    24.019,
+    24.119
+   ],
+   [
+    "very",
+    24.194,
+    24.469
+   ],
+   [
+    "awkward.",
+    24.544,
+    24.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1101_009": {
+  "start": 25.025,
+  "end": 28.32,
+  "onsets": [],
+  "text": "She lands in a tennis game, and the umpire says it's out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    25.419,
+    25.494
+   ],
+   [
+    "lands",
+    25.544,
+    25.894
+   ],
+   [
+    "in",
+    25.944,
+    25.994
+   ],
+   [
+    "a",
+    26.019,
+    26.069
+   ],
+   [
+    "tennis",
+    26.144,
+    26.444
+   ],
+   [
+    "game,",
+    26.494,
+    26.819
+   ],
+   [
+    "and",
+    26.869,
+    26.944
+   ],
+   [
+    "the",
+    26.969,
+    27.044
+   ],
+   [
+    "umpire",
+    27.094,
+    27.569
+   ],
+   [
+    "says",
+    27.644,
+    27.819
+   ],
+   [
+    "it's",
+    27.869,
+    27.994
+   ],
+   [
+    "out.",
+    28.044,
+    28.2
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
