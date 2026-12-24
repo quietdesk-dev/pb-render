@@ -1,0 +1,652 @@
+{
+ "s788_001": {
+  "start": 0.0,
+  "end": 4.155,
+  "onsets": [],
+  "text": "This guy went to his girlfriend's house, and his face disappeared. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.526
+   ],
+   [
+    "went",
+    0.576,
+    0.701
+   ],
+   [
+    "to",
+    0.751,
+    0.801
+   ],
+   [
+    "his",
+    0.826,
+    0.951
+   ],
+   [
+    "girlfriend's",
+    1.001,
+    1.451
+   ],
+   [
+    "house,",
+    1.501,
+    1.801
+   ],
+   [
+    "and",
+    1.851,
+    1.926
+   ],
+   [
+    "his",
+    1.951,
+    2.076
+   ],
+   [
+    "face",
+    2.151,
+    2.37
+   ],
+   [
+    "disappeared.",
+    2.426,
+    3.03
+   ],
+   [
+    "Here's",
+    3.351,
+    3.601
+   ],
+   [
+    "why.",
+    3.676,
+    4.03
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s788_002": {
+  "start": 4.155,
+  "end": 7.665,
+  "onsets": [],
+  "text": "She's got six cats, and he's allergic, and he doesn't want to be rude.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She's",
+    4.426,
+    4.526
+   ],
+   [
+    "got",
+    4.576,
+    4.776
+   ],
+   [
+    "six",
+    4.851,
+    5.07
+   ],
+   [
+    "cats,",
+    5.151,
+    5.476
+   ],
+   [
+    "and",
+    5.526,
+    5.601
+   ],
+   [
+    "he's",
+    5.626,
+    5.751
+   ],
+   [
+    "allergic,",
+    5.801,
+    6.301
+   ],
+   [
+    "and",
+    6.351,
+    6.426
+   ],
+   [
+    "he",
+    6.451,
+    6.526
+   ],
+   [
+    "doesn't",
+    6.576,
+    6.826
+   ],
+   [
+    "want",
+    6.876,
+    7.026
+   ],
+   [
+    "to",
+    7.051,
+    7.076
+   ],
+   [
+    "be",
+    7.126,
+    7.251
+   ],
+   [
+    "rude.",
+    7.326,
+    7.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s788_003": {
+  "start": 7.665,
+  "end": 10.715,
+  "onsets": [],
+  "text": "He says they're beautiful, and then he sneezes on her mom.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    8.026,
+    8.101
+   ],
+   [
+    "says",
+    8.151,
+    8.351
+   ],
+   [
+    "they're",
+    8.376,
+    8.526
+   ],
+   [
+    "beautiful,",
+    8.601,
+    9.126
+   ],
+   [
+    "and",
+    9.176,
+    9.251
+   ],
+   [
+    "then",
+    9.276,
+    9.376
+   ],
+   [
+    "he",
+    9.401,
+    9.476
+   ],
+   [
+    "sneezes",
+    9.576,
+    10.001
+   ],
+   [
+    "on",
+    10.026,
+    10.126
+   ],
+   [
+    "her",
+    10.151,
+    10.226
+   ],
+   [
+    "mom.",
+    10.276,
+    10.62
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s788_004": {
+  "start": 10.715,
+  "end": 13.835,
+  "onsets": [],
+  "text": "By the salad, his eyes are two little lines.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    11.001,
+    11.126
+   ],
+   [
+    "the",
+    11.151,
+    11.201
+   ],
+   [
+    "salad,",
+    11.276,
+    11.601
+   ],
+   [
+    "his",
+    11.651,
+    11.776
+   ],
+   [
+    "eyes",
+    11.851,
+    12.201
+   ],
+   [
+    "are",
+    12.226,
+    12.326
+   ],
+   [
+    "two",
+    12.401,
+    12.551
+   ],
+   [
+    "little",
+    12.601,
+    12.826
+   ],
+   [
+    "lines.",
+    12.876,
+    13.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s788_005": {
+  "start": 13.835,
+  "end": 16.415,
+  "onsets": [],
+  "text": "By dessert, nobody can find his nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    14.07,
+    14.195
+   ],
+   [
+    "dessert,",
+    14.245,
+    14.595
+   ],
+   [
+    "nobody",
+    14.695,
+    15.07
+   ],
+   [
+    "can",
+    15.12,
+    15.245
+   ],
+   [
+    "find",
+    15.295,
+    15.545
+   ],
+   [
+    "his",
+    15.57,
+    15.695
+   ],
+   [
+    "nose.",
+    15.745,
+    16.19
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s788_006": {
+  "start": 16.415,
+  "end": 19.455,
+  "onsets": [],
+  "text": "He gets up to say goodbye, and he shakes hands with a lamp.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    16.57,
+    16.645
+   ],
+   [
+    "gets",
+    16.695,
+    16.895
+   ],
+   [
+    "up",
+    16.92,
+    17.07
+   ],
+   [
+    "to",
+    17.12,
+    17.17
+   ],
+   [
+    "say",
+    17.22,
+    17.395
+   ],
+   [
+    "goodbye,",
+    17.445,
+    17.895
+   ],
+   [
+    "and",
+    17.945,
+    18.02
+   ],
+   [
+    "he",
+    18.045,
+    18.145
+   ],
+   [
+    "shakes",
+    18.245,
+    18.545
+   ],
+   [
+    "hands",
+    18.595,
+    18.895
+   ],
+   [
+    "with",
+    18.92,
+    19.02
+   ],
+   [
+    "a",
+    19.045,
+    19.095
+   ],
+   [
+    "lamp.",
+    19.145,
+    19.45
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s788_007": {
+  "start": 19.455,
+  "end": 23.395,
+  "onsets": [],
+  "text": "Her dad drives him to the ER, and he thanks the wrong seat belt.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    19.82,
+    19.92
+   ],
+   [
+    "dad",
+    19.995,
+    20.295
+   ],
+   [
+    "drives",
+    20.37,
+    20.745
+   ],
+   [
+    "him",
+    20.77,
+    20.92
+   ],
+   [
+    "to",
+    20.97,
+    21.02
+   ],
+   [
+    "the",
+    21.045,
+    21.145
+   ],
+   [
+    "ER,",
+    21.22,
+    21.695
+   ],
+   [
+    "and",
+    21.745,
+    21.82
+   ],
+   [
+    "he",
+    21.845,
+    21.92
+   ],
+   [
+    "thanks",
+    21.995,
+    22.245
+   ],
+   [
+    "the",
+    22.295,
+    22.37
+   ],
+   [
+    "wrong",
+    22.445,
+    22.72
+   ],
+   [
+    "seat",
+    22.795,
+    23.045
+   ],
+   [
+    "belt.",
+    23.095,
+    23.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s788_008": {
+  "start": 23.395,
+  "end": 26.545,
+  "onsets": [],
+  "text": "They give him a shot, and an hour later, his face comes back.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    23.77,
+    23.845
+   ],
+   [
+    "give",
+    23.895,
+    23.995
+   ],
+   [
+    "him",
+    24.02,
+    24.12
+   ],
+   [
+    "a",
+    24.145,
+    24.195
+   ],
+   [
+    "shot,",
+    24.295,
+    24.58
+   ],
+   [
+    "and",
+    24.695,
+    24.77
+   ],
+   [
+    "an",
+    24.795,
+    24.845
+   ],
+   [
+    "hour",
+    24.895,
+    25.145
+   ],
+   [
+    "later,",
+    25.195,
+    25.495
+   ],
+   [
+    "his",
+    25.545,
+    25.67
+   ],
+   [
+    "face",
+    25.72,
+    25.945
+   ],
+   [
+    "comes",
+    25.995,
+    26.21
+   ],
+   [
+    "back.",
+    26.27,
+    26.54
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s788_009": {
+  "start": 26.545,
+  "end": 28.65,
+  "onsets": [],
+  "text": "There's a cat in the pocket of his coat.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    26.895,
+    27.045
+   ],
+   [
+    "a",
+    27.045,
+    27.195
+   ],
+   [
+    "cat",
+    27.195,
+    27.445
+   ],
+   [
+    "in",
+    27.495,
+    27.595
+   ],
+   [
+    "the",
+    27.595,
+    27.645
+   ],
+   [
+    "pocket",
+    27.695,
+    28.02
+   ],
+   [
+    "of",
+    28.045,
+    28.095
+   ],
+   [
+    "his",
+    28.12,
+    28.245
+   ],
+   [
+    "coat.",
+    28.32,
+    28.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
