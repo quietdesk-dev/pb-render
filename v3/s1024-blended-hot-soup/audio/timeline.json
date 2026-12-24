@@ -1,0 +1,652 @@
+{
+ "s1024_001": {
+  "start": 0.0,
+  "end": 3.805,
+  "onsets": [],
+  "text": "This girl blended some soup and ended up in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.048,
+    0.198
+   ],
+   [
+    "girl",
+    0.248,
+    0.448
+   ],
+   [
+    "blended",
+    0.498,
+    0.823
+   ],
+   [
+    "some",
+    0.873,
+    1.023
+   ],
+   [
+    "soup",
+    1.123,
+    1.373
+   ],
+   [
+    "and",
+    1.398,
+    1.473
+   ],
+   [
+    "ended",
+    1.523,
+    1.773
+   ],
+   [
+    "up",
+    1.848,
+    1.948
+   ],
+   [
+    "in",
+    1.973,
+    2.073
+   ],
+   [
+    "the",
+    2.073,
+    2.123
+   ],
+   [
+    "ER.",
+    2.448,
+    2.673
+   ],
+   [
+    "Here's",
+    3.023,
+    3.273
+   ],
+   [
+    "why.",
+    3.348,
+    3.71
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1024_002": {
+  "start": 3.805,
+  "end": 6.915,
+  "onsets": [],
+  "text": "It's boiling, she fills it to the top, and she locks the lid.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.023,
+    4.173
+   ],
+   [
+    "boiling,",
+    4.248,
+    4.723
+   ],
+   [
+    "she",
+    4.798,
+    4.873
+   ],
+   [
+    "fills",
+    4.948,
+    5.173
+   ],
+   [
+    "it",
+    5.198,
+    5.248
+   ],
+   [
+    "to",
+    5.298,
+    5.348
+   ],
+   [
+    "the",
+    5.373,
+    5.423
+   ],
+   [
+    "top,",
+    5.498,
+    5.798
+   ],
+   [
+    "and",
+    5.848,
+    5.923
+   ],
+   [
+    "she",
+    5.973,
+    6.048
+   ],
+   [
+    "locks",
+    6.098,
+    6.398
+   ],
+   [
+    "the",
+    6.448,
+    6.523
+   ],
+   [
+    "lid.",
+    6.573,
+    6.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1024_003": {
+  "start": 6.915,
+  "end": 9.785,
+  "onsets": [],
+  "text": "Hot soup makes steam, and the steam can't get out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Hot",
+    7.298,
+    7.498
+   ],
+   [
+    "soup",
+    7.573,
+    7.773
+   ],
+   [
+    "makes",
+    7.823,
+    8.023
+   ],
+   [
+    "steam,",
+    8.098,
+    8.498
+   ],
+   [
+    "and",
+    8.548,
+    8.623
+   ],
+   [
+    "the",
+    8.648,
+    8.698
+   ],
+   [
+    "steam",
+    8.773,
+    9.098
+   ],
+   [
+    "can't",
+    9.148,
+    9.373
+   ],
+   [
+    "get",
+    9.423,
+    9.548
+   ],
+   [
+    "out.",
+    9.598,
+    9.76
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1024_004": {
+  "start": 9.785,
+  "end": 12.565,
+  "onsets": [],
+  "text": "She hits the button, and it makes a lot more, fast.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    10.223,
+    10.298
+   ],
+   [
+    "hits",
+    10.348,
+    10.548
+   ],
+   [
+    "the",
+    10.598,
+    10.648
+   ],
+   [
+    "button,",
+    10.698,
+    11.023
+   ],
+   [
+    "and",
+    11.073,
+    11.148
+   ],
+   [
+    "it",
+    11.173,
+    11.223
+   ],
+   [
+    "makes",
+    11.248,
+    11.448
+   ],
+   [
+    "a",
+    11.473,
+    11.523
+   ],
+   [
+    "lot",
+    11.573,
+    11.823
+   ],
+   [
+    "more,",
+    11.873,
+    12.098
+   ],
+   [
+    "fast.",
+    12.173,
+    12.565
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1024_005": {
+  "start": 12.565,
+  "end": 15.735,
+  "onsets": [],
+  "text": "The lid hits the ceiling, and the soup's right behind it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    12.923,
+    12.998
+   ],
+   [
+    "lid",
+    13.048,
+    13.223
+   ],
+   [
+    "hits",
+    13.273,
+    13.473
+   ],
+   [
+    "the",
+    13.523,
+    13.598
+   ],
+   [
+    "ceiling,",
+    13.698,
+    14.123
+   ],
+   [
+    "and",
+    14.173,
+    14.248
+   ],
+   [
+    "the",
+    14.273,
+    14.323
+   ],
+   [
+    "soup's",
+    14.398,
+    14.673
+   ],
+   [
+    "right",
+    14.748,
+    14.93
+   ],
+   [
+    "behind",
+    14.998,
+    15.423
+   ],
+   [
+    "it.",
+    15.473,
+    15.523
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1024_006": {
+  "start": 15.735,
+  "end": 18.665,
+  "onsets": [],
+  "text": "It's on the lamp, the walls, and all over her hands.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    16.015,
+    16.14
+   ],
+   [
+    "on",
+    16.215,
+    16.34
+   ],
+   [
+    "the",
+    16.34,
+    16.415
+   ],
+   [
+    "lamp,",
+    16.49,
+    16.79
+   ],
+   [
+    "the",
+    16.865,
+    16.94
+   ],
+   [
+    "walls,",
+    17.015,
+    17.44
+   ],
+   [
+    "and",
+    17.49,
+    17.565
+   ],
+   [
+    "all",
+    17.64,
+    17.84
+   ],
+   [
+    "over",
+    17.89,
+    18.04
+   ],
+   [
+    "her",
+    18.065,
+    18.165
+   ],
+   [
+    "hands.",
+    18.215,
+    18.66
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1024_007": {
+  "start": 18.665,
+  "end": 22.215,
+  "onsets": [],
+  "text": "Her mom puts her hands under cold water for a long time.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    19.04,
+    19.14
+   ],
+   [
+    "mom",
+    19.215,
+    19.565
+   ],
+   [
+    "puts",
+    19.615,
+    19.79
+   ],
+   [
+    "her",
+    19.815,
+    19.89
+   ],
+   [
+    "hands",
+    19.94,
+    20.265
+   ],
+   [
+    "under",
+    20.315,
+    20.45
+   ],
+   [
+    "cold",
+    20.54,
+    20.865
+   ],
+   [
+    "water",
+    20.915,
+    21.19
+   ],
+   [
+    "for",
+    21.24,
+    21.39
+   ],
+   [
+    "a",
+    21.39,
+    21.49
+   ],
+   [
+    "long",
+    21.49,
+    21.765
+   ],
+   [
+    "time.",
+    21.815,
+    22.15
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1024_008": {
+  "start": 22.215,
+  "end": 26.015,
+  "onsets": [],
+  "text": "Now she's got two giant white mittens, and her nose itches.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Now",
+    22.615,
+    22.865
+   ],
+   [
+    "she's",
+    22.915,
+    23.06
+   ],
+   [
+    "got",
+    23.115,
+    23.26
+   ],
+   [
+    "two",
+    23.39,
+    23.565
+   ],
+   [
+    "giant",
+    23.64,
+    24.065
+   ],
+   [
+    "white",
+    24.115,
+    24.34
+   ],
+   [
+    "mittens,",
+    24.39,
+    24.765
+   ],
+   [
+    "and",
+    24.84,
+    24.915
+   ],
+   [
+    "her",
+    24.94,
+    25.015
+   ],
+   [
+    "nose",
+    25.065,
+    25.365
+   ],
+   [
+    "itches.",
+    25.44,
+    25.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1024_009": {
+  "start": 26.015,
+  "end": 29.19,
+  "onsets": [],
+  "text": "Her brother scrolls her phone for her, and he's liking everything.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    26.315,
+    26.39
+   ],
+   [
+    "brother",
+    26.44,
+    26.665
+   ],
+   [
+    "scrolls",
+    26.74,
+    27.14
+   ],
+   [
+    "her",
+    27.165,
+    27.24
+   ],
+   [
+    "phone",
+    27.315,
+    27.565
+   ],
+   [
+    "for",
+    27.615,
+    27.715
+   ],
+   [
+    "her,",
+    27.765,
+    27.89
+   ],
+   [
+    "and",
+    27.965,
+    28.04
+   ],
+   [
+    "he's",
+    28.065,
+    28.215
+   ],
+   [
+    "liking",
+    28.265,
+    28.565
+   ],
+   [
+    "everything.",
+    28.615,
+    29.07
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
