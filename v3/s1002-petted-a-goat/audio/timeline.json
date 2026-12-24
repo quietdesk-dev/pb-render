@@ -1,0 +1,657 @@
+{
+ "s1002_001": {
+  "start": 0.0,
+  "end": 3.715,
+  "onsets": [],
+  "text": "This girl petted a goat and landed in the hospital. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "girl",
+    0.251,
+    0.49
+   ],
+   [
+    "petted",
+    0.551,
+    0.801
+   ],
+   [
+    "a",
+    0.801,
+    0.951
+   ],
+   [
+    "goat",
+    0.951,
+    1.276
+   ],
+   [
+    "and",
+    1.326,
+    1.401
+   ],
+   [
+    "landed",
+    1.451,
+    1.826
+   ],
+   [
+    "in",
+    1.851,
+    1.951
+   ],
+   [
+    "the",
+    1.951,
+    2.001
+   ],
+   [
+    "hospital.",
+    2.051,
+    2.56
+   ],
+   [
+    "Here's",
+    2.901,
+    3.151
+   ],
+   [
+    "why.",
+    3.226,
+    3.58
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1002_002": {
+  "start": 3.715,
+  "end": 6.105,
+  "onsets": [],
+  "text": "It's the cutest goat ever, and it licks her hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    3.901,
+    4.026
+   ],
+   [
+    "the",
+    4.051,
+    4.101
+   ],
+   [
+    "cutest",
+    4.176,
+    4.5
+   ],
+   [
+    "goat",
+    4.576,
+    4.801
+   ],
+   [
+    "ever,",
+    4.851,
+    5.076
+   ],
+   [
+    "and",
+    5.151,
+    5.226
+   ],
+   [
+    "it",
+    5.251,
+    5.301
+   ],
+   [
+    "licks",
+    5.351,
+    5.526
+   ],
+   [
+    "her",
+    5.551,
+    5.626
+   ],
+   [
+    "hand.",
+    5.676,
+    6.05
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1002_003": {
+  "start": 6.105,
+  "end": 8.885,
+  "onsets": [],
+  "text": "Then she eats cotton candy with that same hand.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    6.476,
+    6.601
+   ],
+   [
+    "she",
+    6.651,
+    6.726
+   ],
+   [
+    "eats",
+    6.776,
+    7.0
+   ],
+   [
+    "cotton",
+    7.051,
+    7.376
+   ],
+   [
+    "candy",
+    7.451,
+    7.776
+   ],
+   [
+    "with",
+    7.826,
+    7.926
+   ],
+   [
+    "that",
+    7.976,
+    8.151
+   ],
+   [
+    "same",
+    8.226,
+    8.476
+   ],
+   [
+    "hand.",
+    8.526,
+    8.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1002_004": {
+  "start": 8.885,
+  "end": 12.165,
+  "onsets": [],
+  "text": "There's a germ that lives in goats, and it doesn't hurt them at all.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "There's",
+    9.201,
+    9.351
+   ],
+   [
+    "a",
+    9.376,
+    9.426
+   ],
+   [
+    "germ",
+    9.501,
+    9.901
+   ],
+   [
+    "that",
+    9.951,
+    10.101
+   ],
+   [
+    "lives",
+    10.151,
+    10.376
+   ],
+   [
+    "in",
+    10.426,
+    10.526
+   ],
+   [
+    "goats,",
+    10.601,
+    10.926
+   ],
+   [
+    "and",
+    10.976,
+    11.051
+   ],
+   [
+    "it",
+    11.076,
+    11.126
+   ],
+   [
+    "doesn't",
+    11.176,
+    11.426
+   ],
+   [
+    "hurt",
+    11.476,
+    11.63
+   ],
+   [
+    "them",
+    11.701,
+    11.801
+   ],
+   [
+    "at",
+    11.826,
+    11.876
+   ],
+   [
+    "all.",
+    11.926,
+    12.16
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1002_005": {
+  "start": 12.165,
+  "end": 15.245,
+  "onsets": [],
+  "text": "But now it's inside her, and it's making poison.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "But",
+    12.526,
+    12.626
+   ],
+   [
+    "now",
+    12.676,
+    12.926
+   ],
+   [
+    "it's",
+    12.976,
+    13.076
+   ],
+   [
+    "inside",
+    13.126,
+    13.601
+   ],
+   [
+    "her,",
+    13.626,
+    13.751
+   ],
+   [
+    "and",
+    13.826,
+    13.901
+   ],
+   [
+    "it's",
+    13.926,
+    14.026
+   ],
+   [
+    "making",
+    14.076,
+    14.351
+   ],
+   [
+    "poison.",
+    14.401,
+    14.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1002_006": {
+  "start": 15.245,
+  "end": 18.845,
+  "onsets": [],
+  "text": "Three days later, it feels like somebody's wringing out her stomach.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Three",
+    15.567,
+    15.742
+   ],
+   [
+    "days",
+    15.792,
+    16.042
+   ],
+   [
+    "later,",
+    16.092,
+    16.367
+   ],
+   [
+    "it",
+    16.442,
+    16.542
+   ],
+   [
+    "feels",
+    16.617,
+    16.867
+   ],
+   [
+    "like",
+    16.917,
+    17.117
+   ],
+   [
+    "somebody's",
+    17.192,
+    17.742
+   ],
+   [
+    "wringing",
+    17.817,
+    18.092
+   ],
+   [
+    "out",
+    18.117,
+    18.242
+   ],
+   [
+    "her",
+    18.267,
+    18.342
+   ],
+   [
+    "stomach.",
+    18.417,
+    18.72
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1002_007": {
+  "start": 18.845,
+  "end": 22.415,
+  "onsets": [],
+  "text": "At the hospital, the doctor asks if she touched any animals.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    19.267,
+    19.342
+   ],
+   [
+    "the",
+    19.367,
+    19.417
+   ],
+   [
+    "hospital,",
+    19.467,
+    19.992
+   ],
+   [
+    "the",
+    20.067,
+    20.117
+   ],
+   [
+    "doctor",
+    20.167,
+    20.592
+   ],
+   [
+    "asks",
+    20.667,
+    21.042
+   ],
+   [
+    "if",
+    21.092,
+    21.167
+   ],
+   [
+    "she",
+    21.217,
+    21.292
+   ],
+   [
+    "touched",
+    21.367,
+    21.642
+   ],
+   [
+    "any",
+    21.667,
+    21.817
+   ],
+   [
+    "animals.",
+    21.892,
+    22.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1002_008": {
+  "start": 22.415,
+  "end": 25.845,
+  "onsets": [],
+  "text": "It takes a week, but she goes home, and the farm gets a sink.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It",
+    22.792,
+    22.867
+   ],
+   [
+    "takes",
+    22.917,
+    23.142
+   ],
+   [
+    "a",
+    23.167,
+    23.217
+   ],
+   [
+    "week,",
+    23.292,
+    23.54
+   ],
+   [
+    "but",
+    23.617,
+    23.717
+   ],
+   [
+    "she",
+    23.767,
+    23.842
+   ],
+   [
+    "goes",
+    23.892,
+    24.142
+   ],
+   [
+    "home,",
+    24.192,
+    24.542
+   ],
+   [
+    "and",
+    24.592,
+    24.667
+   ],
+   [
+    "the",
+    24.692,
+    24.742
+   ],
+   [
+    "farm",
+    24.817,
+    25.142
+   ],
+   [
+    "gets",
+    25.192,
+    25.392
+   ],
+   [
+    "a",
+    25.417,
+    25.467
+   ],
+   [
+    "sink.",
+    25.567,
+    25.82
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1002_009": {
+  "start": 25.845,
+  "end": 29.512,
+  "onsets": [],
+  "text": "They send her a get-well card, and the goat already ate half of it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    26.292,
+    26.392
+   ],
+   [
+    "send",
+    26.467,
+    26.692
+   ],
+   [
+    "her",
+    26.717,
+    26.817
+   ],
+   [
+    "a",
+    26.867,
+    26.917
+   ],
+   [
+    "get-well",
+    26.967,
+    27.34
+   ],
+   [
+    "card,",
+    27.417,
+    27.817
+   ],
+   [
+    "and",
+    27.867,
+    27.942
+   ],
+   [
+    "the",
+    27.967,
+    28.017
+   ],
+   [
+    "goat",
+    28.092,
+    28.392
+   ],
+   [
+    "already",
+    28.442,
+    28.742
+   ],
+   [
+    "ate",
+    28.792,
+    28.967
+   ],
+   [
+    "half",
+    29.017,
+    29.217
+   ],
+   [
+    "of",
+    29.242,
+    29.292
+   ],
+   [
+    "it.",
+    29.342,
+    29.392
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
