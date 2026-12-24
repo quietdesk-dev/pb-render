@@ -1,0 +1,662 @@
+{
+ "s831_001": {
+  "start": 0.0,
+  "end": 3.845,
+  "onsets": [],
+  "text": "This guy played a phone game all day and needed surgery. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "guy",
+    0.251,
+    0.45
+   ],
+   [
+    "played",
+    0.501,
+    0.676
+   ],
+   [
+    "a",
+    0.701,
+    0.726
+   ],
+   [
+    "phone",
+    0.801,
+    1.026
+   ],
+   [
+    "game",
+    1.076,
+    1.301
+   ],
+   [
+    "all",
+    1.351,
+    1.551
+   ],
+   [
+    "day",
+    1.601,
+    1.851
+   ],
+   [
+    "and",
+    1.901,
+    1.976
+   ],
+   [
+    "needed",
+    2.026,
+    2.301
+   ],
+   [
+    "surgery.",
+    2.376,
+    2.86
+   ],
+   [
+    "Here's",
+    3.201,
+    3.426
+   ],
+   [
+    "why.",
+    3.501,
+    3.83
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s831_002": {
+  "start": 3.845,
+  "end": 6.695,
+  "onsets": [],
+  "text": "It's candy in rows, and he's on level nine hundred.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.126,
+    4.26
+   ],
+   [
+    "candy",
+    4.326,
+    4.651
+   ],
+   [
+    "in",
+    4.701,
+    4.801
+   ],
+   [
+    "rows,",
+    4.851,
+    5.226
+   ],
+   [
+    "and",
+    5.276,
+    5.351
+   ],
+   [
+    "he's",
+    5.376,
+    5.526
+   ],
+   [
+    "on",
+    5.551,
+    5.651
+   ],
+   [
+    "level",
+    5.701,
+    5.976
+   ],
+   [
+    "nine",
+    6.026,
+    6.251
+   ],
+   [
+    "hundred.",
+    6.301,
+    6.68
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s831_003": {
+  "start": 6.695,
+  "end": 9.945,
+  "onsets": [],
+  "text": "He plays at breakfast, on the bus, and under his desk.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    6.976,
+    7.051
+   ],
+   [
+    "plays",
+    7.101,
+    7.351
+   ],
+   [
+    "at",
+    7.401,
+    7.476
+   ],
+   [
+    "breakfast,",
+    7.526,
+    8.001
+   ],
+   [
+    "on",
+    8.076,
+    8.176
+   ],
+   [
+    "the",
+    8.176,
+    8.251
+   ],
+   [
+    "bus,",
+    8.326,
+    8.601
+   ],
+   [
+    "and",
+    8.676,
+    8.751
+   ],
+   [
+    "under",
+    8.801,
+    8.976
+   ],
+   [
+    "his",
+    9.001,
+    9.12
+   ],
+   [
+    "desk.",
+    9.176,
+    9.55
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s831_004": {
+  "start": 9.945,
+  "end": 13.105,
+  "onsets": [],
+  "text": "It's the same swipe, ten thousand times, with the same thumb.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    10.001,
+    10.126
+   ],
+   [
+    "the",
+    10.151,
+    10.201
+   ],
+   [
+    "same",
+    10.276,
+    10.526
+   ],
+   [
+    "swipe,",
+    10.601,
+    10.89
+   ],
+   [
+    "ten",
+    11.051,
+    11.251
+   ],
+   [
+    "thousand",
+    11.301,
+    11.626
+   ],
+   [
+    "times,",
+    11.676,
+    12.076
+   ],
+   [
+    "with",
+    12.126,
+    12.251
+   ],
+   [
+    "the",
+    12.251,
+    12.301
+   ],
+   [
+    "same",
+    12.376,
+    12.626
+   ],
+   [
+    "thumb.",
+    12.701,
+    13.0
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s831_005": {
+  "start": 13.105,
+  "end": 16.585,
+  "onsets": [],
+  "text": "His thumb hurts, but he's winning, so he doesn't really notice.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "His",
+    13.476,
+    13.651
+   ],
+   [
+    "thumb",
+    13.701,
+    13.876
+   ],
+   [
+    "hurts,",
+    13.926,
+    14.226
+   ],
+   [
+    "but",
+    14.276,
+    14.376
+   ],
+   [
+    "he's",
+    14.401,
+    14.551
+   ],
+   [
+    "winning,",
+    14.626,
+    14.951
+   ],
+   [
+    "so",
+    15.026,
+    15.126
+   ],
+   [
+    "he",
+    15.151,
+    15.226
+   ],
+   [
+    "doesn't",
+    15.276,
+    15.501
+   ],
+   [
+    "really",
+    15.551,
+    15.801
+   ],
+   [
+    "notice.",
+    15.851,
+    16.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s831_006": {
+  "start": 16.585,
+  "end": 19.325,
+  "onsets": [],
+  "text": "Then he goes to give a thumbs-up, and nothing goes up.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    16.847,
+    16.947
+   ],
+   [
+    "he",
+    16.972,
+    17.047
+   ],
+   [
+    "goes",
+    17.097,
+    17.34
+   ],
+   [
+    "to",
+    17.397,
+    17.447
+   ],
+   [
+    "give",
+    17.497,
+    17.622
+   ],
+   [
+    "a",
+    17.647,
+    17.697
+   ],
+   [
+    "thumbs-up,",
+    17.772,
+    18.247
+   ],
+   [
+    "and",
+    18.297,
+    18.372
+   ],
+   [
+    "nothing",
+    18.422,
+    18.747
+   ],
+   [
+    "goes",
+    18.797,
+    19.022
+   ],
+   [
+    "up.",
+    19.072,
+    19.27
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s831_007": {
+  "start": 19.325,
+  "end": 21.875,
+  "onsets": [],
+  "text": "The cord that lifts it has snapped in two.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.672,
+    19.747
+   ],
+   [
+    "cord",
+    19.822,
+    20.122
+   ],
+   [
+    "that",
+    20.172,
+    20.322
+   ],
+   [
+    "lifts",
+    20.397,
+    20.672
+   ],
+   [
+    "it",
+    20.722,
+    20.797
+   ],
+   [
+    "has",
+    20.847,
+    20.947
+   ],
+   [
+    "snapped",
+    21.022,
+    21.347
+   ],
+   [
+    "in",
+    21.397,
+    21.497
+   ],
+   [
+    "two.",
+    21.572,
+    21.84
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s831_008": {
+  "start": 21.875,
+  "end": 25.475,
+  "onsets": [],
+  "text": "So a surgeon borrows one from another finger and ties it on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "So",
+    22.247,
+    22.347
+   ],
+   [
+    "a",
+    22.372,
+    22.422
+   ],
+   [
+    "surgeon",
+    22.497,
+    22.897
+   ],
+   [
+    "borrows",
+    22.947,
+    23.347
+   ],
+   [
+    "one",
+    23.397,
+    23.572
+   ],
+   [
+    "from",
+    23.622,
+    23.722
+   ],
+   [
+    "another",
+    23.747,
+    24.022
+   ],
+   [
+    "finger",
+    24.097,
+    24.422
+   ],
+   [
+    "and",
+    24.472,
+    24.547
+   ],
+   [
+    "ties",
+    24.622,
+    24.972
+   ],
+   [
+    "it",
+    25.022,
+    25.122
+   ],
+   [
+    "on.",
+    25.172,
+    25.43
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s831_009": {
+  "start": 25.475,
+  "end": 29.98,
+  "onsets": [],
+  "text": "When he wakes up, the surgeon's got his phone, and he's on level nine hundred and one.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "When",
+    25.872,
+    25.972
+   ],
+   [
+    "he",
+    25.997,
+    26.072
+   ],
+   [
+    "wakes",
+    26.122,
+    26.347
+   ],
+   [
+    "up,",
+    26.397,
+    26.51
+   ],
+   [
+    "the",
+    26.672,
+    26.722
+   ],
+   [
+    "surgeon's",
+    26.797,
+    27.247
+   ],
+   [
+    "got",
+    27.297,
+    27.447
+   ],
+   [
+    "his",
+    27.472,
+    27.597
+   ],
+   [
+    "phone,",
+    27.672,
+    28.022
+   ],
+   [
+    "and",
+    28.072,
+    28.147
+   ],
+   [
+    "he's",
+    28.172,
+    28.322
+   ],
+   [
+    "on",
+    28.347,
+    28.447
+   ],
+   [
+    "level",
+    28.497,
+    28.772
+   ],
+   [
+    "nine",
+    28.847,
+    29.122
+   ],
+   [
+    "hundred",
+    29.172,
+    29.472
+   ],
+   [
+    "and",
+    29.497,
+    29.572
+   ],
+   [
+    "one.",
+    29.622,
+    29.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}

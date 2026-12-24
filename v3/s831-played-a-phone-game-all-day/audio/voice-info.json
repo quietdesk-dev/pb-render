@@ -1,0 +1,18 @@
+{
+ "stub": "s831-played-a-phone-game-all-day",
+ "mode": "plain",
+ "phonemes": 578,
+ "batches": [
+  [
+   317,
+   260
+  ]
+ ],
+ "take_s": 30.3,
+ "words": 105,
+ "words_per_s": 3.47,
+ "duration_output": true,
+ "words_exact": true,
+ "max_line_start_shift_vs_kv3_s": 0.678,
+ "problems": []
+}
