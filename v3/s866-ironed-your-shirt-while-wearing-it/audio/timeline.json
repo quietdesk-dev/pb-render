@@ -1,0 +1,642 @@
+{
+ "s866_001": {
+  "start": 0.0,
+  "end": 4.375,
+  "onsets": [],
+  "text": "This guy fixed his wrinkled shirt and landed in the ER. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "fixed",
+    0.576,
+    0.826
+   ],
+   [
+    "his",
+    0.851,
+    0.976
+   ],
+   [
+    "wrinkled",
+    1.051,
+    1.376
+   ],
+   [
+    "shirt",
+    1.451,
+    1.701
+   ],
+   [
+    "and",
+    1.751,
+    1.826
+   ],
+   [
+    "landed",
+    1.876,
+    2.276
+   ],
+   [
+    "in",
+    2.326,
+    2.426
+   ],
+   [
+    "the",
+    2.426,
+    2.476
+   ],
+   [
+    "ER.",
+    2.826,
+    3.076
+   ],
+   [
+    "Here's",
+    3.426,
+    3.676
+   ],
+   [
+    "why.",
+    3.751,
+    4.12
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s866_002": {
+  "start": 4.375,
+  "end": 6.785,
+  "onsets": [],
+  "text": "It's his first date, he's late, and there's one wrinkle.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.426,
+    4.526
+   ],
+   [
+    "his",
+    4.551,
+    4.676
+   ],
+   [
+    "first",
+    4.751,
+    4.98
+   ],
+   [
+    "date,",
+    5.051,
+    5.301
+   ],
+   [
+    "he's",
+    5.376,
+    5.526
+   ],
+   [
+    "late,",
+    5.601,
+    5.801
+   ],
+   [
+    "and",
+    5.851,
+    5.926
+   ],
+   [
+    "there's",
+    5.951,
+    6.126
+   ],
+   [
+    "one",
+    6.176,
+    6.351
+   ],
+   [
+    "wrinkle.",
+    6.426,
+    6.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s866_003": {
+  "start": 6.785,
+  "end": 9.435,
+  "onsets": [],
+  "text": "The shirt's already on, so he doesn't take it off.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    7.151,
+    7.226
+   ],
+   [
+    "shirt's",
+    7.301,
+    7.551
+   ],
+   [
+    "already",
+    7.601,
+    7.901
+   ],
+   [
+    "on,",
+    7.951,
+    8.201
+   ],
+   [
+    "so",
+    8.276,
+    8.376
+   ],
+   [
+    "he",
+    8.401,
+    8.476
+   ],
+   [
+    "doesn't",
+    8.501,
+    8.751
+   ],
+   [
+    "take",
+    8.801,
+    8.976
+   ],
+   [
+    "it",
+    9.001,
+    9.051
+   ],
+   [
+    "off.",
+    9.101,
+    9.33
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s866_004": {
+  "start": 9.435,
+  "end": 11.765,
+  "onsets": [],
+  "text": "Steam goes right through thin cloth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Steam",
+    9.801,
+    10.101
+   ],
+   [
+    "goes",
+    10.151,
+    10.351
+   ],
+   [
+    "right",
+    10.426,
+    10.62
+   ],
+   [
+    "through",
+    10.726,
+    10.901
+   ],
+   [
+    "thin",
+    11.001,
+    11.226
+   ],
+   [
+    "cloth.",
+    11.301,
+    11.67
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s866_005": {
+  "start": 11.765,
+  "end": 14.685,
+  "onsets": [],
+  "text": "He jumps, and the iron pulls down the curtain.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    11.976,
+    12.051
+   ],
+   [
+    "jumps,",
+    12.126,
+    12.501
+   ],
+   [
+    "and",
+    12.551,
+    12.626
+   ],
+   [
+    "the",
+    12.651,
+    12.726
+   ],
+   [
+    "iron",
+    12.801,
+    13.151
+   ],
+   [
+    "pulls",
+    13.226,
+    13.52
+   ],
+   [
+    "down",
+    13.576,
+    13.751
+   ],
+   [
+    "the",
+    13.776,
+    13.826
+   ],
+   [
+    "curtain.",
+    13.876,
+    14.24
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s866_006": {
+  "start": 14.685,
+  "end": 17.795,
+  "onsets": [],
+  "text": "At the ER, they cool it down and put on a big bandage.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "At",
+    14.974,
+    15.049
+   ],
+   [
+    "the",
+    15.074,
+    15.174
+   ],
+   [
+    "ER,",
+    15.249,
+    15.699
+   ],
+   [
+    "they",
+    15.749,
+    15.849
+   ],
+   [
+    "cool",
+    15.924,
+    16.124
+   ],
+   [
+    "it",
+    16.149,
+    16.224
+   ],
+   [
+    "down",
+    16.274,
+    16.574
+   ],
+   [
+    "and",
+    16.599,
+    16.674
+   ],
+   [
+    "put",
+    16.724,
+    16.824
+   ],
+   [
+    "on",
+    16.849,
+    16.924
+   ],
+   [
+    "a",
+    16.949,
+    16.974
+   ],
+   [
+    "big",
+    17.049,
+    17.224
+   ],
+   [
+    "bandage.",
+    17.274,
+    17.79
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s866_007": {
+  "start": 17.795,
+  "end": 20.235,
+  "onsets": [],
+  "text": "He calls her, and he says he'll be a little late.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    18.149,
+    18.224
+   ],
+   [
+    "calls",
+    18.274,
+    18.574
+   ],
+   [
+    "her,",
+    18.599,
+    18.724
+   ],
+   [
+    "and",
+    18.799,
+    18.874
+   ],
+   [
+    "he",
+    18.899,
+    18.974
+   ],
+   [
+    "says",
+    19.049,
+    19.299
+   ],
+   [
+    "he'll",
+    19.324,
+    19.424
+   ],
+   [
+    "be",
+    19.474,
+    19.549
+   ],
+   [
+    "a",
+    19.574,
+    19.599
+   ],
+   [
+    "little",
+    19.649,
+    19.849
+   ],
+   [
+    "late.",
+    19.899,
+    20.08
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s866_008": {
+  "start": 20.235,
+  "end": 23.795,
+  "onsets": [],
+  "text": "She brings dinner to the ER, and they eat under the bright lights.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    20.649,
+    20.724
+   ],
+   [
+    "brings",
+    20.774,
+    21.049
+   ],
+   [
+    "dinner",
+    21.124,
+    21.374
+   ],
+   [
+    "to",
+    21.424,
+    21.474
+   ],
+   [
+    "the",
+    21.499,
+    21.599
+   ],
+   [
+    "ER,",
+    21.674,
+    22.174
+   ],
+   [
+    "and",
+    22.224,
+    22.299
+   ],
+   [
+    "they",
+    22.324,
+    22.43
+   ],
+   [
+    "eat",
+    22.524,
+    22.724
+   ],
+   [
+    "under",
+    22.749,
+    22.874
+   ],
+   [
+    "the",
+    22.899,
+    22.949
+   ],
+   [
+    "bright",
+    22.999,
+    23.274
+   ],
+   [
+    "lights.",
+    23.324,
+    23.7
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s866_009": {
+  "start": 23.795,
+  "end": 27.98,
+  "onsets": [],
+  "text": "The burn is shaped like a little boat, so she draws a sailor on the bandage.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.099,
+    24.174
+   ],
+   [
+    "burn",
+    24.249,
+    24.574
+   ],
+   [
+    "is",
+    24.624,
+    24.724
+   ],
+   [
+    "shaped",
+    24.824,
+    25.099
+   ],
+   [
+    "like",
+    25.124,
+    25.249
+   ],
+   [
+    "a",
+    25.249,
+    25.349
+   ],
+   [
+    "little",
+    25.349,
+    25.524
+   ],
+   [
+    "boat,",
+    25.599,
+    25.874
+   ],
+   [
+    "so",
+    25.949,
+    26.049
+   ],
+   [
+    "she",
+    26.099,
+    26.174
+   ],
+   [
+    "draws",
+    26.224,
+    26.499
+   ],
+   [
+    "a",
+    26.499,
+    26.674
+   ],
+   [
+    "sailor",
+    26.674,
+    27.024
+   ],
+   [
+    "on",
+    27.124,
+    27.224
+   ],
+   [
+    "the",
+    27.224,
+    27.274
+   ],
+   [
+    "bandage.",
+    27.324,
+    27.86
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
