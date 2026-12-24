@@ -1,0 +1,627 @@
+{
+ "s954_001": {
+  "start": 0.0,
+  "end": 3.715,
+  "onsets": [],
+  "text": "This guy chased an ice cream truck and vanished. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.201
+   ],
+   [
+    "guy",
+    0.251,
+    0.501
+   ],
+   [
+    "chased",
+    0.551,
+    0.851
+   ],
+   [
+    "an",
+    0.876,
+    0.951
+   ],
+   [
+    "ice",
+    1.026,
+    1.27
+   ],
+   [
+    "cream",
+    1.351,
+    1.626
+   ],
+   [
+    "truck",
+    1.676,
+    1.926
+   ],
+   [
+    "and",
+    1.951,
+    2.026
+   ],
+   [
+    "vanished.",
+    2.076,
+    2.57
+   ],
+   [
+    "Here's",
+    2.926,
+    3.176
+   ],
+   [
+    "why.",
+    3.251,
+    3.6
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s954_002": {
+  "start": 3.715,
+  "end": 6.945,
+  "onsets": [],
+  "text": "He hears the song, he's got two dollars, and he's out the door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    3.976,
+    4.051
+   ],
+   [
+    "hears",
+    4.101,
+    4.351
+   ],
+   [
+    "the",
+    4.401,
+    4.476
+   ],
+   [
+    "song,",
+    4.551,
+    4.876
+   ],
+   [
+    "he's",
+    4.951,
+    5.076
+   ],
+   [
+    "got",
+    5.126,
+    5.28
+   ],
+   [
+    "two",
+    5.401,
+    5.576
+   ],
+   [
+    "dollars,",
+    5.626,
+    6.051
+   ],
+   [
+    "and",
+    6.101,
+    6.176
+   ],
+   [
+    "he's",
+    6.201,
+    6.326
+   ],
+   [
+    "out",
+    6.351,
+    6.501
+   ],
+   [
+    "the",
+    6.526,
+    6.576
+   ],
+   [
+    "door.",
+    6.626,
+    6.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s954_003": {
+  "start": 6.945,
+  "end": 10.245,
+  "onsets": [],
+  "text": "He almost gets it at the light, and the light turns green.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    7.301,
+    7.376
+   ],
+   [
+    "almost",
+    7.401,
+    7.71
+   ],
+   [
+    "gets",
+    7.776,
+    7.976
+   ],
+   [
+    "it",
+    8.001,
+    8.051
+   ],
+   [
+    "at",
+    8.076,
+    8.126
+   ],
+   [
+    "the",
+    8.176,
+    8.251
+   ],
+   [
+    "light,",
+    8.326,
+    8.576
+   ],
+   [
+    "and",
+    8.626,
+    8.701
+   ],
+   [
+    "the",
+    8.726,
+    8.776
+   ],
+   [
+    "light",
+    8.826,
+    9.01
+   ],
+   [
+    "turns",
+    9.101,
+    9.426
+   ],
+   [
+    "green.",
+    9.501,
+    9.91
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s954_004": {
+  "start": 10.245,
+  "end": 12.915,
+  "onsets": [],
+  "text": "Every time he gets close, it does that again.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Every",
+    10.301,
+    10.551
+   ],
+   [
+    "time",
+    10.601,
+    10.851
+   ],
+   [
+    "he",
+    10.876,
+    10.951
+   ],
+   [
+    "gets",
+    11.001,
+    11.22
+   ],
+   [
+    "close,",
+    11.276,
+    11.626
+   ],
+   [
+    "it",
+    11.701,
+    11.751
+   ],
+   [
+    "does",
+    11.776,
+    11.901
+   ],
+   [
+    "that",
+    11.951,
+    12.101
+   ],
+   [
+    "again.",
+    12.126,
+    12.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s954_005": {
+  "start": 12.915,
+  "end": 16.275,
+  "onsets": [],
+  "text": "He goes past his school, over the bridge, and through a wedding.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    13.196,
+    13.271
+   ],
+   [
+    "goes",
+    13.321,
+    13.56
+   ],
+   [
+    "past",
+    13.646,
+    13.921
+   ],
+   [
+    "his",
+    13.946,
+    14.046
+   ],
+   [
+    "school,",
+    14.121,
+    14.521
+   ],
+   [
+    "over",
+    14.571,
+    14.771
+   ],
+   [
+    "the",
+    14.796,
+    14.846
+   ],
+   [
+    "bridge,",
+    14.921,
+    15.296
+   ],
+   [
+    "and",
+    15.346,
+    15.421
+   ],
+   [
+    "through",
+    15.496,
+    15.696
+   ],
+   [
+    "a",
+    15.746,
+    15.796
+   ],
+   [
+    "wedding.",
+    15.871,
+    16.18
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s954_006": {
+  "start": 16.275,
+  "end": 19.395,
+  "onsets": [],
+  "text": "It's getting dark, and he's crying, but he's not stopping.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    16.596,
+    16.73
+   ],
+   [
+    "getting",
+    16.796,
+    17.021
+   ],
+   [
+    "dark,",
+    17.096,
+    17.446
+   ],
+   [
+    "and",
+    17.496,
+    17.571
+   ],
+   [
+    "he's",
+    17.596,
+    17.746
+   ],
+   [
+    "crying,",
+    17.821,
+    18.271
+   ],
+   [
+    "but",
+    18.321,
+    18.421
+   ],
+   [
+    "he's",
+    18.446,
+    18.596
+   ],
+   [
+    "not",
+    18.646,
+    18.871
+   ],
+   [
+    "stopping.",
+    18.921,
+    19.38
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s954_007": {
+  "start": 19.395,
+  "end": 22.475,
+  "onsets": [],
+  "text": "The driver looks in his mirror, and he finally sees him.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    19.796,
+    19.846
+   ],
+   [
+    "driver",
+    19.896,
+    20.246
+   ],
+   [
+    "looks",
+    20.296,
+    20.496
+   ],
+   [
+    "in",
+    20.521,
+    20.571
+   ],
+   [
+    "his",
+    20.596,
+    20.721
+   ],
+   [
+    "mirror,",
+    20.796,
+    21.071
+   ],
+   [
+    "and",
+    21.121,
+    21.196
+   ],
+   [
+    "he",
+    21.221,
+    21.296
+   ],
+   [
+    "finally",
+    21.371,
+    21.796
+   ],
+   [
+    "sees",
+    21.871,
+    22.171
+   ],
+   [
+    "him.",
+    22.196,
+    22.39
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s954_008": {
+  "start": 22.475,
+  "end": 24.575,
+  "onsets": [],
+  "text": "He pulls over, and he's sold out.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    22.771,
+    22.846
+   ],
+   [
+    "pulls",
+    22.896,
+    23.171
+   ],
+   [
+    "over,",
+    23.221,
+    23.546
+   ],
+   [
+    "and",
+    23.621,
+    23.696
+   ],
+   [
+    "he's",
+    23.721,
+    23.846
+   ],
+   [
+    "sold",
+    23.921,
+    24.171
+   ],
+   [
+    "out.",
+    24.221,
+    24.4
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s954_009": {
+  "start": 24.575,
+  "end": 27.87,
+  "onsets": [],
+  "text": "The driver takes him home, and they play the music the whole way.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    24.871,
+    24.921
+   ],
+   [
+    "driver",
+    24.971,
+    25.29
+   ],
+   [
+    "takes",
+    25.346,
+    25.571
+   ],
+   [
+    "him",
+    25.596,
+    25.696
+   ],
+   [
+    "home,",
+    25.746,
+    26.071
+   ],
+   [
+    "and",
+    26.121,
+    26.196
+   ],
+   [
+    "they",
+    26.221,
+    26.296
+   ],
+   [
+    "play",
+    26.346,
+    26.571
+   ],
+   [
+    "the",
+    26.596,
+    26.646
+   ],
+   [
+    "music",
+    26.696,
+    27.06
+   ],
+   [
+    "the",
+    27.121,
+    27.171
+   ],
+   [
+    "whole",
+    27.221,
+    27.471
+   ],
+   [
+    "way.",
+    27.521,
+    27.75
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
