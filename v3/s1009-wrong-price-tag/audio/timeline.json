@@ -1,0 +1,647 @@
+{
+ "s1009_001": {
+  "start": 0.0,
+  "end": 4.035,
+  "onsets": [],
+  "text": "This girl put on a price tag, and people emptied the store. Here's what happened.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.47
+   ],
+   [
+    "put",
+    0.526,
+    0.626
+   ],
+   [
+    "on",
+    0.651,
+    0.726
+   ],
+   [
+    "a",
+    0.751,
+    0.776
+   ],
+   [
+    "price",
+    0.826,
+    1.126
+   ],
+   [
+    "tag,",
+    1.201,
+    1.526
+   ],
+   [
+    "and",
+    1.576,
+    1.651
+   ],
+   [
+    "people",
+    1.701,
+    2.026
+   ],
+   [
+    "emptied",
+    2.076,
+    2.351
+   ],
+   [
+    "the",
+    2.376,
+    2.426
+   ],
+   [
+    "store.",
+    2.476,
+    2.84
+   ],
+   [
+    "Here's",
+    3.051,
+    3.301
+   ],
+   [
+    "what",
+    3.351,
+    3.476
+   ],
+   [
+    "happened.",
+    3.526,
+    3.93
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1009_002": {
+  "start": 4.035,
+  "end": 7.595,
+  "onsets": [],
+  "text": "The TVs are nine hundred dollars, and she types in nine.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    4.401,
+    4.476
+   ],
+   [
+    "TVs",
+    4.551,
+    5.101
+   ],
+   [
+    "are",
+    5.151,
+    5.251
+   ],
+   [
+    "nine",
+    5.326,
+    5.601
+   ],
+   [
+    "hundred",
+    5.651,
+    5.926
+   ],
+   [
+    "dollars,",
+    5.976,
+    6.401
+   ],
+   [
+    "and",
+    6.451,
+    6.526
+   ],
+   [
+    "she",
+    6.576,
+    6.651
+   ],
+   [
+    "types",
+    6.701,
+    7.001
+   ],
+   [
+    "in",
+    7.051,
+    7.151
+   ],
+   [
+    "nine.",
+    7.201,
+    7.59
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1009_003": {
+  "start": 7.595,
+  "end": 10.615,
+  "onsets": [],
+  "text": "A man reads it, he reads it again, and he looks around.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "A",
+    7.976,
+    8.026
+   ],
+   [
+    "man",
+    8.076,
+    8.351
+   ],
+   [
+    "reads",
+    8.426,
+    8.676
+   ],
+   [
+    "it,",
+    8.726,
+    8.801
+   ],
+   [
+    "he",
+    8.876,
+    8.951
+   ],
+   [
+    "reads",
+    9.001,
+    9.226
+   ],
+   [
+    "it",
+    9.251,
+    9.301
+   ],
+   [
+    "again,",
+    9.351,
+    9.676
+   ],
+   [
+    "and",
+    9.726,
+    9.801
+   ],
+   [
+    "he",
+    9.826,
+    9.901
+   ],
+   [
+    "looks",
+    9.951,
+    10.126
+   ],
+   [
+    "around.",
+    10.176,
+    10.61
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1009_004": {
+  "start": 10.615,
+  "end": 13.595,
+  "onsets": [],
+  "text": "Then he goes outside and makes a phone call.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Then",
+    11.026,
+    11.151
+   ],
+   [
+    "he",
+    11.176,
+    11.251
+   ],
+   [
+    "goes",
+    11.301,
+    11.501
+   ],
+   [
+    "outside",
+    11.576,
+    12.151
+   ],
+   [
+    "and",
+    12.176,
+    12.251
+   ],
+   [
+    "makes",
+    12.276,
+    12.476
+   ],
+   [
+    "a",
+    12.501,
+    12.526
+   ],
+   [
+    "phone",
+    12.601,
+    12.851
+   ],
+   [
+    "call.",
+    12.901,
+    13.17
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1009_005": {
+  "start": 13.595,
+  "end": 16.015,
+  "onsets": [],
+  "text": "Ten minutes later, there's a line of trucks.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Ten",
+    13.882,
+    14.057
+   ],
+   [
+    "minutes",
+    14.082,
+    14.357
+   ],
+   [
+    "later,",
+    14.407,
+    14.707
+   ],
+   [
+    "there's",
+    14.782,
+    14.932
+   ],
+   [
+    "a",
+    14.982,
+    15.032
+   ],
+   [
+    "line",
+    15.082,
+    15.307
+   ],
+   [
+    "of",
+    15.332,
+    15.407
+   ],
+   [
+    "trucks.",
+    15.482,
+    15.88
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1009_006": {
+  "start": 16.015,
+  "end": 20.005,
+  "onsets": [],
+  "text": "They're taking TVs, then couches, then the shelves the TVs were on.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They're",
+    16.157,
+    16.3
+   ],
+   [
+    "taking",
+    16.357,
+    16.657
+   ],
+   [
+    "TVs,",
+    16.732,
+    17.282
+   ],
+   [
+    "then",
+    17.332,
+    17.482
+   ],
+   [
+    "couches,",
+    17.557,
+    18.1
+   ],
+   [
+    "then",
+    18.182,
+    18.282
+   ],
+   [
+    "the",
+    18.307,
+    18.382
+   ],
+   [
+    "shelves",
+    18.482,
+    18.857
+   ],
+   [
+    "the",
+    18.907,
+    18.982
+   ],
+   [
+    "TVs",
+    19.057,
+    19.507
+   ],
+   [
+    "were",
+    19.557,
+    19.657
+   ],
+   [
+    "on.",
+    19.707,
+    19.97
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1009_007": {
+  "start": 20.005,
+  "end": 23.335,
+  "onsets": [],
+  "text": "Her boss is at lunch, and he sees his own desk go by.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Her",
+    20.357,
+    20.457
+   ],
+   [
+    "boss",
+    20.532,
+    20.832
+   ],
+   [
+    "is",
+    20.882,
+    20.957
+   ],
+   [
+    "at",
+    21.007,
+    21.107
+   ],
+   [
+    "lunch,",
+    21.182,
+    21.457
+   ],
+   [
+    "and",
+    21.507,
+    21.582
+   ],
+   [
+    "he",
+    21.607,
+    21.682
+   ],
+   [
+    "sees",
+    21.757,
+    21.982
+   ],
+   [
+    "his",
+    22.007,
+    22.132
+   ],
+   [
+    "own",
+    22.207,
+    22.457
+   ],
+   [
+    "desk",
+    22.507,
+    22.71
+   ],
+   [
+    "go",
+    22.807,
+    22.932
+   ],
+   [
+    "by.",
+    22.982,
+    23.28
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1009_008": {
+  "start": 23.335,
+  "end": 25.875,
+  "onsets": [],
+  "text": "He runs in, and there's nobody there but her.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "He",
+    23.657,
+    23.732
+   ],
+   [
+    "runs",
+    23.782,
+    24.082
+   ],
+   [
+    "in,",
+    24.132,
+    24.357
+   ],
+   [
+    "and",
+    24.432,
+    24.507
+   ],
+   [
+    "there's",
+    24.532,
+    24.707
+   ],
+   [
+    "nobody",
+    24.782,
+    25.207
+   ],
+   [
+    "there",
+    25.257,
+    25.432
+   ],
+   [
+    "but",
+    25.482,
+    25.582
+   ],
+   [
+    "her.",
+    25.632,
+    25.78
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s1009_009": {
+  "start": 25.875,
+  "end": 30.193,
+  "onsets": [],
+  "text": "The last customer buys the register, with her name tag still on it.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "The",
+    26.307,
+    26.382
+   ],
+   [
+    "last",
+    26.432,
+    26.73
+   ],
+   [
+    "customer",
+    26.782,
+    27.257
+   ],
+   [
+    "buys",
+    27.332,
+    27.682
+   ],
+   [
+    "the",
+    27.732,
+    27.782
+   ],
+   [
+    "register,",
+    27.832,
+    28.332
+   ],
+   [
+    "with",
+    28.382,
+    28.482
+   ],
+   [
+    "her",
+    28.507,
+    28.582
+   ],
+   [
+    "name",
+    28.632,
+    28.882
+   ],
+   [
+    "tag",
+    28.957,
+    29.257
+   ],
+   [
+    "still",
+    29.307,
+    29.532
+   ],
+   [
+    "on",
+    29.582,
+    29.732
+   ],
+   [
+    "it.",
+    29.782,
+    30.193
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
