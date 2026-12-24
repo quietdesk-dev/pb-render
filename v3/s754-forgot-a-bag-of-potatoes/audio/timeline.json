@@ -1,0 +1,642 @@
+{
+ "s754_001": {
+  "start": 0.0,
+  "end": 3.965,
+  "onsets": [],
+  "text": "This girl forgot a bag of potatoes, and police broke in. Here's why.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "This",
+    0.051,
+    0.2
+   ],
+   [
+    "girl",
+    0.251,
+    0.501
+   ],
+   [
+    "forgot",
+    0.551,
+    0.826
+   ],
+   [
+    "a",
+    0.851,
+    0.876
+   ],
+   [
+    "bag",
+    0.926,
+    1.151
+   ],
+   [
+    "of",
+    1.176,
+    1.226
+   ],
+   [
+    "potatoes,",
+    1.276,
+    1.876
+   ],
+   [
+    "and",
+    1.926,
+    2.001
+   ],
+   [
+    "police",
+    2.051,
+    2.34
+   ],
+   [
+    "broke",
+    2.401,
+    2.701
+   ],
+   [
+    "in.",
+    2.751,
+    2.95
+   ],
+   [
+    "Here's",
+    3.276,
+    3.526
+   ],
+   [
+    "why.",
+    3.601,
+    3.95
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s754_002": {
+  "start": 3.965,
+  "end": 6.915,
+  "onsets": [],
+  "text": "It's under the sink, and she's at her mom's for the summer.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "It's",
+    4.276,
+    4.376
+   ],
+   [
+    "under",
+    4.426,
+    4.576
+   ],
+   [
+    "the",
+    4.626,
+    4.701
+   ],
+   [
+    "sink,",
+    4.801,
+    5.076
+   ],
+   [
+    "and",
+    5.151,
+    5.226
+   ],
+   [
+    "she's",
+    5.301,
+    5.501
+   ],
+   [
+    "at",
+    5.551,
+    5.601
+   ],
+   [
+    "her",
+    5.626,
+    5.726
+   ],
+   [
+    "mom's",
+    5.801,
+    6.201
+   ],
+   [
+    "for",
+    6.251,
+    6.301
+   ],
+   [
+    "the",
+    6.351,
+    6.426
+   ],
+   [
+    "summer.",
+    6.501,
+    6.8
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s754_003": {
+  "start": 6.915,
+  "end": 10.985,
+  "onsets": [],
+  "text": "Potatoes rot from the inside, and the smell's like nothing on earth.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Potatoes",
+    7.226,
+    7.801
+   ],
+   [
+    "rot",
+    7.876,
+    8.151
+   ],
+   [
+    "from",
+    8.201,
+    8.351
+   ],
+   [
+    "the",
+    8.351,
+    8.401
+   ],
+   [
+    "inside,",
+    8.501,
+    9.076
+   ],
+   [
+    "and",
+    9.126,
+    9.201
+   ],
+   [
+    "the",
+    9.226,
+    9.276
+   ],
+   [
+    "smell's",
+    9.351,
+    9.776
+   ],
+   [
+    "like",
+    9.826,
+    10.001
+   ],
+   [
+    "nothing",
+    10.076,
+    10.376
+   ],
+   [
+    "on",
+    10.451,
+    10.526
+   ],
+   [
+    "earth.",
+    10.576,
+    10.85
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s754_004": {
+  "start": 10.985,
+  "end": 15.325,
+  "onsets": [],
+  "text": "By July, the lady next door sleeps with a clothespin on her nose.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    11.326,
+    11.476
+   ],
+   [
+    "July,",
+    11.526,
+    12.026
+   ],
+   [
+    "the",
+    12.101,
+    12.151
+   ],
+   [
+    "lady",
+    12.201,
+    12.451
+   ],
+   [
+    "next",
+    12.501,
+    12.71
+   ],
+   [
+    "door",
+    12.776,
+    13.001
+   ],
+   [
+    "sleeps",
+    13.101,
+    13.426
+   ],
+   [
+    "with",
+    13.451,
+    13.551
+   ],
+   [
+    "a",
+    13.576,
+    13.626
+   ],
+   [
+    "clothespin",
+    13.701,
+    14.251
+   ],
+   [
+    "on",
+    14.276,
+    14.376
+   ],
+   [
+    "her",
+    14.401,
+    14.476
+   ],
+   [
+    "nose.",
+    14.526,
+    14.96
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s754_005": {
+  "start": 15.325,
+  "end": 18.625,
+  "onsets": [],
+  "text": "By August, the whole hallway thinks somebody died in there.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "By",
+    15.589,
+    15.739
+   ],
+   [
+    "August,",
+    15.814,
+    16.2
+   ],
+   [
+    "the",
+    16.264,
+    16.314
+   ],
+   [
+    "whole",
+    16.364,
+    16.614
+   ],
+   [
+    "hallway",
+    16.664,
+    17.089
+   ],
+   [
+    "thinks",
+    17.164,
+    17.364
+   ],
+   [
+    "somebody",
+    17.439,
+    17.839
+   ],
+   [
+    "died",
+    17.889,
+    18.189
+   ],
+   [
+    "in",
+    18.214,
+    18.289
+   ],
+   [
+    "there.",
+    18.339,
+    18.53
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s754_006": {
+  "start": 18.625,
+  "end": 21.575,
+  "onsets": [],
+  "text": "Two cops kick the door in, and one throws up in a plant.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "Two",
+    18.964,
+    19.1
+   ],
+   [
+    "cops",
+    19.164,
+    19.48
+   ],
+   [
+    "kick",
+    19.539,
+    19.63
+   ],
+   [
+    "the",
+    19.739,
+    19.789
+   ],
+   [
+    "door",
+    19.839,
+    20.089
+   ],
+   [
+    "in,",
+    20.139,
+    20.314
+   ],
+   [
+    "and",
+    20.364,
+    20.439
+   ],
+   [
+    "one",
+    20.489,
+    20.664
+   ],
+   [
+    "throws",
+    20.739,
+    20.989
+   ],
+   [
+    "up",
+    21.014,
+    21.139
+   ],
+   [
+    "in",
+    21.164,
+    21.214
+   ],
+   [
+    "a",
+    21.239,
+    21.264
+   ],
+   [
+    "plant.",
+    21.314,
+    21.57
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s754_007": {
+  "start": 21.575,
+  "end": 24.575,
+  "onsets": [],
+  "text": "They follow the smell, and something is touching the ceiling.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "They",
+    21.889,
+    21.989
+   ],
+   [
+    "follow",
+    22.064,
+    22.364
+   ],
+   [
+    "the",
+    22.389,
+    22.439
+   ],
+   [
+    "smell,",
+    22.514,
+    22.839
+   ],
+   [
+    "and",
+    22.889,
+    22.964
+   ],
+   [
+    "something",
+    23.039,
+    23.364
+   ],
+   [
+    "is",
+    23.414,
+    23.514
+   ],
+   [
+    "touching",
+    23.564,
+    23.889
+   ],
+   [
+    "the",
+    23.914,
+    23.964
+   ],
+   [
+    "ceiling.",
+    24.039,
+    24.44
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s754_008": {
+  "start": 24.575,
+  "end": 27.345,
+  "onsets": [],
+  "text": "She comes home, and there's yellow tape on her door.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "She",
+    24.939,
+    25.014
+   ],
+   [
+    "comes",
+    25.064,
+    25.289
+   ],
+   [
+    "home,",
+    25.339,
+    25.664
+   ],
+   [
+    "and",
+    25.739,
+    25.814
+   ],
+   [
+    "there's",
+    25.839,
+    26.014
+   ],
+   [
+    "yellow",
+    26.089,
+    26.36
+   ],
+   [
+    "tape",
+    26.439,
+    26.689
+   ],
+   [
+    "on",
+    26.714,
+    26.814
+   ],
+   [
+    "her",
+    26.839,
+    26.939
+   ],
+   [
+    "door.",
+    26.989,
+    27.3
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ },
+ "s754_009": {
+  "start": 27.345,
+  "end": 30.06,
+  "onsets": [],
+  "text": "One potato is still in the window, waving.",
+  "tone": 1,
+  "pause_before": 0,
+  "visual": "",
+  "caption": null,
+  "voice": "kokoro am_michael:0.6,am_puck:0.4 x1.15",
+  "take": true,
+  "words": [
+   [
+    "One",
+    27.739,
+    27.914
+   ],
+   [
+    "potato",
+    27.964,
+    28.489
+   ],
+   [
+    "is",
+    28.539,
+    28.614
+   ],
+   [
+    "still",
+    28.664,
+    28.889
+   ],
+   [
+    "in",
+    28.914,
+    28.989
+   ],
+   [
+    "the",
+    28.989,
+    29.039
+   ],
+   [
+    "window,",
+    29.089,
+    29.489
+   ],
+   [
+    "waving.",
+    29.589,
+    29.94
+   ]
+  ],
+  "words_src": "kv3cloud.py: Kokoro phoneme durations of the take (exact) 2026-12-16"
+ }
+}
